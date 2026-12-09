@@ -254,6 +254,11 @@ td.detail { padding: 14px 16px 18px 40px !important; background: var(--bg-2); }
 .cal-q h2 { font-size: 13px; font-weight: 600; padding-bottom: 5px; border-bottom: 1px solid var(--rule-2); }
 .passed { opacity: 0.6; }
 
+/* event briefs */
+.event-line { margin: -4px 0 12px; color: var(--ink-2); }
+td.ev-title { min-width: 260px; max-width: 620px; }
+td.ev-affects { min-width: 90px; max-width: 200px; }
+
 /* tooltip */
 .tip { position: fixed; z-index: 50; max-width: 320px; padding: 7px 9px; background: var(--bg); color: var(--ink); border: 1px solid var(--rule-2); border-radius: var(--r-2); font-size: 12px; pointer-events: none; }
 .has-tip { border-bottom: 1px dotted var(--ink-3); cursor: help; }
@@ -278,6 +283,16 @@ td.why { min-width: 220px; max-width: 380px; white-space: normal; }
 tr.fp-detail > td { padding: 10px 14px 16px; white-space: normal; }
 table.fp-drugs { margin: 8px 0 10px; }
 button.linkish { border: 0; background: none; padding: 0; color: var(--link); cursor: pointer; text-decoration: underline; font: inherit; }
+/* AI biotechs: what opens under a row */
+.ai-detail { max-width: 940px; }
+.ai-detail h3 { margin: 14px 0 4px; font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
+.ai-detail .kv { margin-top: 8px; max-width: 980px; }
+table.grid td.co { min-width: 170px; }
+table.ai-crit { margin: 8px 0 10px; }
+table.ai-crit td { white-space: normal; vertical-align: top; }
+table.ai-crit td:first-child { min-width: 190px; max-width: 280px; }
+table.ai-crit td.why { min-width: 0; max-width: none; }
+table.ai-crit td.why .l2 { margin-top: 3px; }
 details.fp-out { margin-top: 12px; color: var(--ink-2); }
 details.fp-out summary { cursor: pointer; }
 @media (max-width: 760px) { .tabs { flex-wrap: wrap; } }   /* five tabs do not fit one row on a phone */

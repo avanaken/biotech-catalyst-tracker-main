@@ -1,0 +1,69 @@
+{
+ "ticker": "GANX",
+ "name": "Gain Therapeutics, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "medium",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 11.7,
+ "debtUSDm": 0.3,
+ "sharesBasicM": 44.6,
+ "quarterlyBurnUSDm": 3.0,
+ "revenueTTMUSDm": 0,
+ "analystTargetUSD": 6.6,
+ "assets": [
+  {
+   "name": "Rexaceract (GT-02287, oral allosteric GCase modulator)",
+   "indication": "Parkinson's disease, with or without GBA1 mutations (disease modification)",
+   "stage": "Phase 1",
+   "modality": "small molecule",
+   "economics": "Wholly owned; royalties of 3% to 8% of net sales owed to Minoryx (a related party) under the 2017 platform licence, so margin is shown net of about 5 points",
+   "aiOrigin": true,
+   "netMarginPct": 40,
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate: a disease-modifying oral drug in early Parkinson's (about 1M US patients, GBA1 carriers about 10%) would have a large market, haircut heavily because the effect is unproven and the company would need a partner for a broad launch",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "posApprovalPct": 7,
+   "posReason": "Base 10 (Phase 1b complete, Phase 2a not started); -3 for disease-modifying Parkinson's, a field with no approvals, and open-label 13-patient evidence (stable motor scores, biomarker changes) only",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "",
+ "thesis": "A small Bethesda developer whose Magellan computational platform (licensed from Minoryx) found rexaceract, an oral small molecule that stabilises the enzyme GCase, now heading into a 111-patient randomised Phase 2a in early Parkinson's disease. The value rests entirely on that one Phase 1 asset; cash is $11.7M.",
+ "whyCheap": "The company has a going-concern warning and cash only into Q2 2027, so a dilutive raise is near certain before the Phase 2a (moved from Q3 2026 to Q1 2027) can read out; human data so far are open-label in 13 patients.",
+ "keyRisk": "Funding: without new money before mid-2027 the Phase 2a cannot run, and any raise at a sub-$1 price will heavily dilute holders.",
+ "nextCatalyst": "Phase 2a start in early Parkinson's (NCT07280299), guided for Q1 2027; a financing is needed before mid-2027",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "ATM sales of 205,579 shares from 1 Oct to 6 Nov 2026 overlap the 30 Oct cover count, so the count may be off by up to 0.2M; ATM sales after 6 Nov not known. Which Minoryx royalty rate (3% or 8%) applies to rexaceract is not stated in what I read. No Nasdaq deficiency notice found in filings to 17 Nov 2026 although the price is under $1. Outstanding warrants from the July 2025 offering not counted; diluted count not computed. Peak sales are my estimate.",
+ "sources": [
+  {
+   "name": "Gain Therapeutics 10-Q for the quarter ended 30 Sep 2026 (balance sheet, going concern, ATM, Minoryx royalties)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-20260930x10q.htm"
+  },
+  {
+   "name": "Gain Therapeutics 8-K of 17 Nov 2026 (Phase 1b 12-month data)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926129142/tm2630095d1_8k.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07280299 (randomised Phase 2a, not yet recruiting, 111 planned)",
+   "url": "https://clinicaltrials.gov/study/NCT07280299"
+  },
+  {
+   "name": "stockanalysis.com forecast page (mean target $6.60, 5 analysts)",
+   "url": "https://stockanalysis.com/stocks/ganx/forecast/"
+  }
+ ],
+ "price": 0.9052,
+ "priceDate": "2026-12-08",
+ "addedOn": "2026-12-09",
+ "marketCapUSDm": 40.4,
+ "country": "United States",
+ "_since25Nov": "",
+ "_notes": "Going-concern warning in the 10-Q: $11.7M of cash at 30 Sep 2026 is not enough for 12 months; the company needs more money to operate beyond Q2 2027 (operating outflow about $3.0M in Q3 2026, $12.5M in nine months). Shares: 44,525,347 on the 30 Oct 2026 cover, plus ATM sales through 6 Nov (part of 205,579 sold since 1 Oct) = about 44.6M; no offering, reverse split or pre-funded warrants found since. Market cap matches the quoted market value of $40.3M. Debt is $0.3M of small government-type loans. Price is below $1 but no Nasdaq deficiency 8-K was filed through 8 Dec 2026 (the 10-Q lists Nasdaq compliance as a risk). Lead drug still developed by the company: FDA cleared the Phase 2 IND in June 2026; the Phase 2a protocol was redesigned and the start moved to Q1 2027. Magellan platform components are licensed from Minoryx, whose chair is Gain's founder; the company says Magellan found its pipeline molecules."
+}

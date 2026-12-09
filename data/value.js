@@ -2,6 +2,7 @@
 window.BT = window.BT || {};
 window.BT.value = {
  "asOf": "2026-11-26",
+ "priceDate": "2026-11-25",
  "universe": {
   "source": "Nasdaq stock screener, biotechnology and pharmaceutical industries",
   "sizeRange": "$200M to $15B market cap",
@@ -11,7 +12,46 @@ window.BT.value = {
   "screened": 267,
   "notReturned": [],
   "otherShareClasses": 3,
-  "note": "listed = alreadyOnCatalystList (in the size range) + droppedBeforeScreen (tools, diagnostics, generics, animal health and similar) + otherShareClasses (warrants and preferred shares) + screened"
+  "note": "listed = alreadyOnCatalystList (in the size range) + droppedBeforeScreen (tools, diagnostics, generics, animal health and similar) + otherShareClasses (warrants and preferred shares) + screened",
+  "added": {
+   "on": "2026-12-08",
+   "priceDate": "2026-12-07",
+   "count": 17,
+   "source": "Nasdaq stock screener, every health-care category, read again on 8 Dec 2026",
+   "filedOutsideDrugCategories": [
+    "ORKA",
+    "LNTH",
+    "AXGN",
+    "ABSI",
+    "OABI",
+    "SGP",
+    "QUIT",
+    "DCTH"
+   ],
+   "belowFloorAtFirstScreen": [
+    "SLGL",
+    "VRXA",
+    "ADCT",
+    "PALI",
+    "CGEN",
+    "SIGA",
+    "MDWD",
+    "ARTV"
+   ],
+   "newTickerAtFirstScreen": [
+    "AVZO"
+   ],
+   "researchedInFullInstead": [
+    "CLDX"
+   ],
+   "rule": "In: a company whose main product is, or is meant to be, approved as a drug or biologic, and royalty businesses on such drugs, whatever category the screener files them under. Out: devices, diagnostics, tissue products sold without a drug or biologic licence, tools, services, generics, animal health and consumer products, and hybrids where branded drugs are a minority of sales.",
+   "closestCallsLeftOut": [
+    "DRTS (Alpha Tau Medical: a radiation source for tumours, on the device approval route)",
+    "OBIO (Orchestra BioMed: device therapies)",
+    "BLCO (Bausch + Lomb: branded eye drugs are a minority of sales)"
+   ],
+   "note": "A second read of the screener on 8 Dec 2026, this time across every health-care category, added 17 companies: eight that the screener files under diagnostics, research services or medical equipment although their value lies in drugs, eight that were under or at the edge of the $200M floor at the first screen and are above it now, and one that had taken a new ticker through a reverse merger three days before it. These 17 are priced at the 7 Dec 2026 close. Celldex, found the same way, was researched in full instead."
+  }
  },
  "notes": [],
  "firstPass": [
@@ -118,7 +158,9 @@ window.BT.value = {
      "First-pass rNPV $32.09 is 8x the price on a low-confidence run with cash burn and a declining base; looks inflated, and imsidolimab is also credited to ANAB.",
      "Imsidolimab is licensed from AnaptysBio (milestones and royalties owed) but modeled wholly owned; Fanapt and Hetlioz generic erosion; cash about a year of burn; +723% gap implausible."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "KYTX",
@@ -183,7 +225,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "OCGN",
@@ -276,7 +320,9 @@ window.BT.value = {
     "problems": [
      "Debt $89M about equals cash $85M; price under $1; OCU400 peak $1B and 55% odds generous; basic share count ignores raises."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AUTL",
@@ -359,7 +405,9 @@ window.BT.value = {
     "problems": [
      "$441M of obligations against $248M cash; runway assumes an undrawn second credit tranche; sub-$1 price brings dilution and Nasdaq risk."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "KROS",
@@ -424,7 +472,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SNDX",
@@ -534,7 +584,9 @@ window.BT.value = {
      "Revuforj relapsed and frontline rows both carry $800M peak, which looks like duplicated peak sales; Niktimvo uses Incyte's full sales, not Syndax's profit share.",
      "Revenue-linked financing and royalty burden are not netted; Niktimvo is a profit share, not sales; menin competition from Komzifti."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RNAC",
@@ -614,7 +666,9 @@ window.BT.value = {
      "Thesis says market cap sits just above net cash, but $218.7M cap is 3.5x net cash of about $63M; asset shares sum to only 10% of value.",
      "Descartes-08 rows sum to only 10% of value; preferred and warrants not in basic count; $60M debt with under six quarters of cash."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "LXEO",
@@ -679,7 +733,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "LRMR",
@@ -734,7 +790,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CABA",
@@ -818,7 +876,9 @@ window.BT.value = {
      "Warrant dilution cited as a concern but basic shares used.",
      "Warrant dilution not captured by basic shares; financing needed before the 1Q28 BLA."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "APMD",
@@ -871,7 +931,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SPRY",
@@ -926,7 +988,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ARDX",
@@ -986,7 +1050,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ALLO",
@@ -1076,7 +1142,9 @@ window.BT.value = {
      "Stock fell from about $4.3 to $0.66 with cause unexplained in the notes; interim EFS timing (mid-2027) contradicts the risk saying not until 2028.",
      "Unexplained 85% price fall; cema-cel 35% odds for a novel allogeneic product; $500M shelf overhang."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "NGNE",
@@ -1136,7 +1204,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CRMD",
@@ -1220,7 +1290,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/crmd/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 54,
     "picked": false,
@@ -1241,7 +1311,9 @@ window.BT.value = {
      "DefenCath peak $350M is above current $220M although TDAPA ended; thesis EV about $90M conflicts with cap $452.6M less cash $355M plus debt $147.5M.",
      "DefenCath $220M run-rate predates the post-TDAPA payment drop; $145M cash outflow for Heron not netted; 66% weight on one product."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ALMS",
@@ -1326,7 +1398,9 @@ window.BT.value = {
      "Both drugs show 0% of first-pass value while rNPV is 3.5x price; value attribution does not reconcile.",
      "Psoriasis asset shows 0% of value (model broken); going-concern warning; oral IL-23 and Sotyktu competition; funding gap before launch."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "VERA",
@@ -1391,7 +1465,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "LEGN",
@@ -1446,7 +1522,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ZVRA",
@@ -1534,7 +1612,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "GERN",
@@ -1605,7 +1685,9 @@ window.BT.value = {
     "problems": [
      "Peak $800M and 100% weight on Rytelo kept after IMpactMF stopped; royalty-backed loan; large option and warrant overhang on a basic count."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IMRX",
@@ -1675,7 +1757,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "INO",
@@ -1749,7 +1833,9 @@ window.BT.value = {
      "Labelled approved with launch 2027 and no sales; cash $120M is pre the November $75M offering.",
      "Peak $400M with 100% approval for the second product behind marketed Papzimeos; November $75M raise not in the share count."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ALT",
@@ -1834,7 +1920,9 @@ window.BT.value = {
      "Pemvidutide MASH labelled Phase 3 although the next event is an end-of-Phase 2 meeting and readout is 2029; stage appears overstated.",
      "60% odds before Phase 3 starts; partner economics assumed but not charged; EV note ($300M) conflicts with cap minus cash (about $17M)."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "VALN",
@@ -1924,7 +2012,9 @@ window.BT.value = {
      "Lyme royalty (about 17%) is assumed and carries 71% of value; Ixchiq counted at 100% probability despite suspended US licence; balance sheet dated 2026-06-30.",
      "Lyme royalty assumed 17% at 65% odds under US vaccine-policy risk; Ixchiq sales $30M after US licence suspension; ADS-to-share count risk."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PHAT",
@@ -1997,7 +2087,9 @@ window.BT.value = {
     "problems": [
      "$555M term debt swamps equity; generic-filer challenge to exclusivity may pull entry forward from 2032."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RGNX",
@@ -2082,7 +2174,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "XFOR",
@@ -2165,7 +2259,9 @@ window.BT.value = {
     "problems": [
      "WHIM ($100M peak) and chronic neutropenia both carry 41% of value, which looks double counted; debt facility."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "MLTX",
@@ -2230,7 +2326,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "KLRA",
@@ -2320,7 +2418,9 @@ window.BT.value = {
      "KAI-9531 labelled Phase 3 yet next event is a US Phase 2b high-dose study; Phase 3 readout 2028 contradicts launch 2029 at 65% odds.",
      "Hengrui milestones and royalties unmodeled; $6B peak in crowded obesity field; Phase 3 cost exceeds cash funding to mid-2028."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BCYC",
@@ -2389,7 +2489,7 @@ window.BT.value = {
      "url": "https://finviz.com/quote.ashx?t=BCYC"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 13,
     "picked": false,
@@ -2406,7 +2506,9 @@ window.BT.value = {
      "reason": "$470M cash vs $14M debt and $175M annual burn funds Duravelo-2 pivotal and BLA; below net cash."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AGEN",
@@ -2489,7 +2591,9 @@ window.BT.value = {
     "problems": [
      "Debt of $39.5M likely understates liabilities; BOT/BAL 40% odds after FDA setbacks; cash covers three quarters."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PHAR",
@@ -2549,7 +2653,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "NKTR",
@@ -2614,7 +2720,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RCKT",
@@ -2694,7 +2802,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IMCR",
@@ -2769,7 +2879,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AAPG",
@@ -2874,7 +2986,9 @@ window.BT.value = {
      "Balance sheet dated 2026-06-30 (5 months stale); ADS count unconfirmed; China-priced sales used as global comparators.",
      "China and global rows repeat the same value share per drug (13/13, 24/24); ADS-to-ordinary ratio risk; debt $308M roughly equals cash."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "GPCR",
@@ -2967,7 +3081,9 @@ window.BT.value = {
     "problems": [
      "Partner assumed but economics not shared; about $1.2B Phase 3 spend consumes the cash; ADS and pre-funded warrant count."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TRDA",
@@ -3061,7 +3177,9 @@ window.BT.value = {
      "Runway 'into Q4 2027' conflicts with $193M cash at $30M quarterly burn (about six quarters, mid-2028).",
      "EV stated at $130M but cap minus cash is about $32M; Vertex royalty rate assumed; cash runway only into Q4 2027."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AVIR",
@@ -3135,7 +3253,9 @@ window.BT.value = {
      "Thesis cites a $200M Hercules facility but debt is shown as $0M.",
      "$500M HCV peak ignores cheap generic regimens and price pressure; no partner for a commercial build."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BCAX",
@@ -3190,7 +3310,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "HELP",
@@ -3254,7 +3376,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/help/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 69,
     "picked": false,
@@ -3273,7 +3395,9 @@ window.BT.value = {
     "problems": [
      "Warrants from the former Cybin not in basic count; second pivotal (EMBRACE) still needed; REMS burden; $500M-plus raise likely."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "EBS",
@@ -3368,7 +3492,9 @@ window.BT.value = {
      "Peak sales (naloxone $175M, anthrax $250M, smallpox $200M) are at or above current sales while revenue is falling; listed lines total about $380M vs $649M revenue.",
      "Lumpy government contracts and falling revenue make sales-based value stale; $520M debt."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "MESO",
@@ -3468,7 +3594,9 @@ window.BT.value = {
      "Cash and debt dated 2026-06-30, five months stale; ADS share basis; Ryoncil sales-now may be annualised from a strong quarter.",
      "Back-pain economics assume own launch though a partner is likely; ADS ratio; Ryoncil $112M run-rate is a launch spike."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RIGL",
@@ -3581,7 +3709,9 @@ window.BT.value = {
      "Veppanu 48% of value; Arvinas/Pfizer milestones (up to $320M) and Gavreto terms 'not checked' may not be netted.",
      "Veppanu 48% weight omits royalties and $320M milestones owed to Arvinas and Pfizer; same asset counted again in Arvinas."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ANNX",
@@ -3639,7 +3769,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "URGN",
@@ -3737,7 +3869,9 @@ window.BT.value = {
     "problems": [
      "UGN-103 ($250M peak) largely cannibalizes Zusduri, so counted twice; royalty financing inside the $196M debt."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "KURA",
@@ -3831,7 +3965,9 @@ window.BT.value = {
      "$25M quarterly burn looks low for two Phase 3 programmes plus launch, overstating runway.",
      "Komzifti carries 68% of value though profits are shared with Kyowa Kirin; new shelf signals dilution."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "MNPR",
@@ -3925,7 +4061,9 @@ window.BT.value = {
      "70% approval and $700M peak for Wilson disease look generous given prior Alexion Phase 3 failure and a biomarker primary endpoint.",
      "ALXN1840 at 70% odds ignores the prior Phase 3 primary-endpoint history under Alexion; Wilson disease peak of $700M is high."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "HRMY",
@@ -4009,7 +4147,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/hrmy/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 7,
     "picked": false,
@@ -4026,7 +4164,9 @@ window.BT.value = {
      "reason": "About $1B Wakix revenue, $1.05B cash, $155M debt; fully self-funded through the 2030 generic entry."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PLX",
@@ -4110,7 +4250,9 @@ window.BT.value = {
      "Elfabrio 'sales now $170M' is end-market sales while Protalix receives about 40% and LTM revenue is $85M.",
      "Elfabrio sales $170M are Chiesi end-market; Protalix receives about 40%; unclear the model applies this."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CADL",
@@ -4191,7 +4333,9 @@ window.BT.value = {
      "reason": "$203M cash vs $50M debt, $17M burn funds BLA completion mid-2027; commercial build for prostate launch may need partner."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ACAD",
@@ -4290,7 +4434,9 @@ window.BT.value = {
      "Nuplazid exclusivity shown to 2032, the favourable case; risk text says generics could start October 2030 and IRA negotiation 2029.",
      "Daybue valued at about 4.6x peak sales; Nuplazid exclusivity assumed to 2032 despite patent appeal."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SRPT",
@@ -4394,7 +4540,9 @@ window.BT.value = {
      "LTM revenue $1.96B conflicts with $1.25B product guidance and $1.3B product run-rate; looks like includes collaboration or one-off revenue.",
      "PMO exon-skippers at 100% approval odds despite failed confirmatory trial and revocation risk; $1.1B converts due for refinancing."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "DBVT",
@@ -4477,7 +4625,9 @@ window.BT.value = {
     "problems": [
      "2025 financing warrants not in basic share count; both indications weighted 43%; Fareva manufacturing risk."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ANIP",
@@ -4569,7 +4719,9 @@ window.BT.value = {
      "Cortrophin Gel exclusivity to 2038 looks doubtful for a legacy ACTH product; Egetis deal and its debt not in numbers.",
      "Adjusted EPS excludes amortization and stock compensation; debt-funded Egetis deal not in $617M debt; converts."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ETRA",
@@ -4650,7 +4802,9 @@ window.BT.value = {
      "reason": "$403M cash, $2M debt, runway into 2029 funds ELA026 registrational trial and BLA without dilution."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CUVL",
@@ -4734,7 +4888,9 @@ window.BT.value = {
      "Cash and debt dated June; AUD versus USD basis for price, market cap and $164M cash not confirmed.",
      "Balance sheet dated 2026-06-30 and share/currency basis unconfirmed; vitiligo Phase 3 date already slipped from 2H 2026."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "OCUL",
@@ -4827,7 +4983,9 @@ window.BT.value = {
     "problems": [
      "65% odds and $1.8B peak after a competitor win and trial amendments; commercial launch cost not funded by cash into 2028."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AMRN",
@@ -4881,7 +5039,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/amrn/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 9,
     "picked": false,
@@ -4900,7 +5058,9 @@ window.BT.value = {
     "problems": [
      "Peak sales set equal to current declining sales; rNPV +80% ignores 20-23% annual decay."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RZLT",
@@ -4983,7 +5143,9 @@ window.BT.value = {
      "Congenital HI 45% approval rests on a trial whose primary endpoint is doubted; low confidence.",
      "45% odds in congenital HI despite sunRIZE endpoint doubts; both indications show the same 49% weight."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ACIU",
@@ -5077,7 +5239,9 @@ window.BT.value = {
      "ACI-35.030 described as 'Preclinical/early' but tagged Phase 2; $3B peaks on royalty-only assets at 15% odds look generous.",
      "Partnered vaccines valued as if full economics (28% each) though AC Immune receives royalties only."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PRTA",
@@ -5159,7 +5323,9 @@ window.BT.value = {
      "Coramitug royalty (10%) assumed, not confirmed, yet 76% of value.",
      "10% royalty assumed, not confirmed; coramitug 50% odds at Phase 3 start; guided cash decline in 2026."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CGEM",
@@ -5253,7 +5419,9 @@ window.BT.value = {
      "Thesis EV $560M does not match cap $653.8M less cash $313.8M, about $340M.",
      "Zipalertinib weight (90%) exceeds Cullinan's 50% US profit share; first-line indication listed as filed looks premature."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AXSM",
@@ -5356,7 +5524,9 @@ window.BT.value = {
     "problems": [
      "Auvelity valued about 2.8x a $3.5B peak; gross-to-net erosion and $224M debt not charged."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "WVE",
@@ -5452,7 +5622,9 @@ window.BT.value = {
      "reason": "$431M cash, no debt, runway into Q3 2028; GSK collaboration revenue helps fund WVE-006/007 data."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "LYEL",
@@ -5543,7 +5715,9 @@ window.BT.value = {
     "problems": [
      "Cash $213M cannot fund pivotal plus Phase 3; ronde-cel peak ignores bispecific competition in 3L+ LBCL."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "OLMA",
@@ -5626,7 +5800,9 @@ window.BT.value = {
     "problems": [
      "Palazestrant 45% odds and $1.5B peak ignore ESR1-wild-type weakness shown by prior oral SERD trials."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "QURE",
@@ -5701,7 +5877,9 @@ window.BT.value = {
      "78% approval odds look high given FDA doubts on an external-control comparison and non-significant cUHDRS.",
      "AMT-130 approval odds of 78% ignore FDA external-control doubts and non-significant cUHDRS; $200M debt."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ARCT",
@@ -5796,7 +5974,9 @@ window.BT.value = {
      "Thesis cites warehouse EV $60M but cap $269.4M less cash $184.8M plus debt $21.9M gives about $106M.",
      "Kostaive $150M peak after CSL collaboration ended; revenue collapsing; CF data not yet showing benefit."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BCRX",
@@ -5873,7 +6053,9 @@ window.BT.value = {
      "Navenibart ownership via Astria deal is 'per memory', unverified, yet carries 29% of value; debt $830M.",
      "Astria acquisition adds shares and debt not in basic count; navenibart competes with own Orladeyo."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BIOA",
@@ -5954,7 +6136,9 @@ window.BT.value = {
      "reason": "$352M cash above $251M market cap, $3M debt, about 13 quarters of burn funds BGE-102 programmes."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "INVA",
@@ -6045,7 +6229,9 @@ window.BT.value = {
      "reason": "GSK royalty annuity, $590M cash vs $331M debt, $438M revenue; strongly cash generative."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "NUVB",
@@ -6138,7 +6324,9 @@ window.BT.value = {
     "problems": [
      "ROS1 patient pool too small for $700M peak; $468M debt offsets cash."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IMMX",
@@ -6213,7 +6401,9 @@ window.BT.value = {
      "NXC-201 labelled Phase 3 for a single-arm pivotal; stage label may overstate evidence.",
      "$700M peak exceeds the relapsed AL amyloidosis patient pool; single-arm pivotal labelled Phase 3."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "JANX",
@@ -6289,7 +6479,9 @@ window.BT.value = {
     "problems": [
      "Net cash $946M above market cap on low confidence; cash figure unverified and stock fall cause not established."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IVA",
@@ -6363,7 +6555,9 @@ window.BT.value = {
      "Burn $40M a quarter conflicts with stated runway into Q2 2027 on $225M cash; share count basis (ADS) unclear.",
      "NATiV3 binary this month with 236M shares and $160M debt; China rights sit with Chia Tai Tianqing; $2B peak too high."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RARE",
@@ -6461,7 +6655,9 @@ window.BT.value = {
      "Low confidence; Aspire date from memory, UX111 status 'not confirmed'; setrusumab setback not reflected in asset list.",
      "UX111 and DTX401 at 75% odds after CRL; Crysvita is a 50/50 profit share; $1.19B debt."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BEAM",
@@ -6552,7 +6748,9 @@ window.BT.value = {
     "problems": [
      "Ex vivo sickle cell peak of $1.2B too high given Casgevy uptake; $390M annual burn."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IKT",
@@ -6627,7 +6825,96 @@ window.BT.value = {
      "Share count taken from market cap; diluted market cap about $320M versus $229M, which would erase the gap to cash.",
      "Share count taken from market cap; fully diluted count is about 40% higher, removing most of the gap."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "CGEN",
+   "name": "Compugen Ltd.",
+   "businessType": "platform or royalty",
+   "profile": "clinical_stage",
+   "price": 2.29,
+   "marketCapUSDm": 217,
+   "cashUSDm": 117.5,
+   "debtUSDm": 0,
+   "evUSDm": 100,
+   "netCashPct": 0.5412252418240442,
+   "quarterlyBurnUSDm": 7.8,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 3.437108017547669,
+   "gap": 0.5009205316802048,
+   "pipelineUSDm": 208,
+   "otherUSDm": 0,
+   "drugs": [
+    {
+     "drug": "Rilvegostomig (AstraZeneca's PD-1/TIGIT bispecific; TIGIT arm derived from Compugen's COM902)",
+     "indication": "Lung, biliary tract, gastric, liver and endometrial cancers (12 ongoing Phase 3 trials run by AstraZeneca)",
+     "stage": "Phase 3",
+     "peakSalesUSDm": 3000,
+     "approvalPct": 45,
+     "rNPVUSDm": 182,
+     "share": 0.8730478501489584,
+     "peakSalesBasis": "AstraZeneca's non-risk-adjusted peak-year estimate of more than $5B, as relayed by Compugen, cut by 40% because reaching it needs wins in several tumour types, some head to head against pembrolizumab."
+    },
+    {
+     "drug": "GS-0321 (formerly COM503, antibody against IL-18 binding protein)",
+     "indication": "Advanced solid tumours, alone and with the PD-1 antibody zimberelimab",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 1500,
+     "approvalPct": 8,
+     "rNPVUSDm": 16,
+     "share": 0.07876296946839279,
+     "peakSalesBasis": "My estimate for a first-in-class immune-activating antibody added to PD-1 therapy in solid tumours; no clinical data have been disclosed, so this is a placeholder."
+    },
+    {
+     "drug": "COM701 (anti-PVRIG antibody)",
+     "indication": "Maintenance treatment of relapsed platinum-sensitive ovarian cancer",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 500,
+     "approvalPct": 12,
+     "rNPVUSDm": 10,
+     "share": 0.048189180382648786,
+     "peakSalesBasis": "My estimate: about 4,000 patients a year in the US and Europe on maintenance after second or third-line platinum, at about $125K net."
+    }
+   ],
+   "analystTargetUSD": 4.8,
+   "thesis": "Compugen is an Israeli antibody-discovery company whose value sits mostly in two partnered drugs: AstraZeneca's PD-1/TIGIT bispecific rilvegostomig, in 12 Phase 3 trials, and Gilead's GS-0321, in Phase 1. It also owns COM701, with a randomized ovarian cancer result due by the end of Q1 2027, and holds $117.5M of cash and investments with no debt.",
+   "whyCheap": "The royalty Compugen kept on rilvegostomig is small and its rates are undisclosed, after it sold part back to AstraZeneca for $65M in December 2025, and the first Phase 3 readout has moved to the second half of 2027. Its own pipeline is early.",
+   "keyRisk": "Most of the value depends on AstraZeneca's Phase 3 programme for a TIGIT-based drug succeeding, on a target that has not yet produced a convincing pivotal result.",
+   "nextCatalyst": "COM701 MAIA-ovarian randomized results, by the end of Q1 2027 (first rilvegostomig Phase 3 readout in H2 2027)",
+   "nextCatalystDate": "2027-03-31",
+   "confidence": "medium",
+   "unverified": "Royalty rates and tier thresholds for rilvegostomig are redacted in the filed amendment: 4% blended is my assumption. The split and timing of the $195M (AstraZeneca) and $758M (Gilead) milestones are not disclosed, so the amounts entered are assumptions. AstraZeneca's peak-year figure of more than $5B comes from Compugen's Q4 2025 call through a search summary, not from an AstraZeneca document. Quarterly burn is the fall in cash and investments during Q3 2026 ($125.3M to $117.5M); the release has no cash flow statement. The share count at 30 Sep 2026 is not stated: 94,727,926 at 30 Jul 2026 and a Q3 weighted average of 94,768,232. Option strikes were not found, so there is no diluted count (8.35M options and 0.9M stock units at 30 Jul 2026). Loss-of-exclusivity years are 12 years from assumed approval, not patent dates. A search result reported AstraZeneca ending a Phase 3 lung trial of a different bispecific, volrustomig; I could not open the article.",
+   "flags": [
+    "basic shares used (no diluted count found)"
+   ],
+   "sources": [
+    {
+     "name": "Third quarter 2026 results press release, 9 Nov 2026 (6-K exhibit 99.1)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326005086/exhibit_99-1.htm"
+    },
+    {
+     "name": "20-F for 2025 (cover: ordinary shares on Nasdaq, share count; licence terms)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326000663/zk2634416.htm"
+    },
+    {
+     "name": "Press release of 17 Dec 2025 on the sale of part of the rilvegostomig royalty to AstraZeneca (6-K exhibit 99.1)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891325004077/exhibit_99-1.htm"
+    },
+    {
+     "name": "Proxy statement of 3 Aug 2026 (shares, options and stock units outstanding at 30 Jul 2026)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326003756/exhibit_99-1.htm"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "IMTX",
@@ -6713,7 +7000,86 @@ window.BT.value = {
     "problems": [
      "Anzu-cel $1.5B peak at 50% odds; August raise and further equity likely; partner rights on IMA402 not checked."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "QUIT",
+   "name": "Achieve Life Sciences, Inc.",
+   "businessType": "clinical-stage developer",
+   "profile": "clinical_stage",
+   "price": 6.01,
+   "marketCapUSDm": 663,
+   "cashUSDm": 201.5,
+   "debtUSDm": 13.1,
+   "evUSDm": 474,
+   "netCashPct": 0.2842486421243211,
+   "quarterlyBurnUSDm": 8.4,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 8.932666835251833,
+   "gap": 0.48630063814506386,
+   "pipelineUSDm": 1075,
+   "otherUSDm": 1.2,
+   "drugs": [
+    {
+     "drug": "Cytisinicline (3 mg tablets, nicotinic receptor partial agonist)",
+     "indication": "Smoking cessation in adults",
+     "stage": "Filed",
+     "peakSalesUSDm": 800,
+     "approvalPct": 80,
+     "rNPVUSDm": 975,
+     "share": 0.9068796548681741,
+     "peakSalesBasis": "My estimate: about three quarters of Chantix's best year ($1,107M worldwide in 2019, Pfizer) for the 29M US adult smokers the company cites; cut for cheap generic varenicline, likely payer step edits and no ex-US partner"
+    },
+    {
+     "drug": "Cytisinicline (second use)",
+     "indication": "Nicotine e-cigarette (vaping) cessation in adults",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 400,
+     "approvalPct": 35,
+     "rNPVUSDm": 100,
+     "share": 0.09312034513182595,
+     "peakSalesBasis": "My estimate: half the smoking figure. The company cites 17M US adults using e-cigarettes and no drug is approved for vaping cessation, but demand for a prescription and payer coverage are untested"
+    }
+   ],
+   "analystTargetUSD": 13.75,
+   "thesis": "Achieve (now trading as AchieveRx under the ticker QUIT) is a one-drug company: cytisinicline, a plant-derived tablet for quitting smoking with two completed Phase 3 trials and a long-term safety study behind an NDA that the FDA turned back in June 2026 for manufacturing-site reasons only. The value rests on approval after resubmission (guided for Q4 2026, decision anticipated by mid-2027) and on a self-funded US launch, with vaping cessation as a second use.",
+   "whyCheap": "The Complete Response Letter pushed approval back by about a year, and the April 2026 placement added 49.4M shares plus 49.5M warrants at $3.51, so the diluted count is about 142M against 110M basic. The company also has to fund a primary-care launch against cheap generic varenicline while defending an arbitration brought by its original supplier, Sopharma.",
+   "keyRisk": "The resubmission slips or the new manufacturing site fails inspection, or the Sopharma arbitration restricts supply or the right to name another manufacturer.",
+   "nextCatalyst": "NDA resubmission, guided for Q4 2026 (not announced as of 8 Dec 2026); FDA decision anticipated by end of Q2 2027",
+   "nextCatalystDate": "2026-12-31",
+   "confidence": "medium",
+   "unverified": "Whether the NDA has been resubmitted (no filing or release found after 10 Nov 2026), the review class and the new FDA action date; the face value of the convertible loan (taken as $15.0M drawn less $1.875M repaid; carrying value $13.0M); individual option strikes (the treasury method uses the $5.31 average); whether the Bristol royalty applies to the tablet as marketed; loeYear 2040 is the middle of a stated 2037 to 2042 patent range (no composition patent; up to 7.5 years of data exclusivity); peak sales and vaping timing are my estimates.",
+   "flags": [
+    "share count 28% away from the market cap"
+   ],
+   "sources": [
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526455463/achv-20260930.htm"
+    },
+    {
+     "name": "Press release of 10 Nov 2026 (Q3 2026 results, regulatory update)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526455404/achv-ex99_1.htm"
+    },
+    {
+     "name": "8-K of 16 Apr 2026 (private placement and warrants)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526159189/achv-20260415.htm"
+    },
+    {
+     "name": "10-K for 2025 (licences, patents, ORCA-V1 data)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526120690/achv-20251231.htm"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "VSTM",
@@ -6809,7 +7175,9 @@ window.BT.value = {
     "problems": [
      "Approved LGSOC drug ($350M peak) valued about 3x peak; GenFleet royalties and milestones on VS-7375 not charged; $125M debt."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "MNKD",
@@ -6902,7 +7270,9 @@ window.BT.value = {
     "problems": [
      "Listed products total about $245M versus $413M revenue; royalty and other streams unmodelled."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "KMDA",
@@ -6978,7 +7348,9 @@ window.BT.value = {
      "reason": "Profitable on $197M revenue with $12M debt and $75M cash; inhaled AAT Phase 3 fundable internally."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "GLSI",
@@ -7053,7 +7425,9 @@ window.BT.value = {
      "Cash $6M looks too low for a $281M company and may be stale; funding need drives valuation.",
      "Cash $6M with near-certain dilution; 35% odds and $1.5B peak ignore failed peptide-vaccine precedent."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "OCS",
@@ -7149,7 +7523,9 @@ window.BT.value = {
      "reason": "$252M cash, $3M debt, runway into 2H 2029 funds two Phase 3s; launch capital still needed."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ARVN",
@@ -7249,7 +7625,9 @@ window.BT.value = {
      "Vepdegestrant royalty rate unconfirmed but 96% of drug value; Rigel's milestones and royalty burden not checked.",
      "Vepdegestrant is 96% of value though Rigel holds economics and Arvinas gets a small royalty; same asset counted in Rigel."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AGMB",
@@ -7334,7 +7712,9 @@ window.BT.value = {
      "Cash $288M and debt dated 2026-06-30, five months stale; low confidence and basic share count.",
      "Cash figure is from June 30; novel Phase 2b endpoint and ALK5 class safety history."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "MPLT",
@@ -7403,7 +7783,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/mplt/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 92,
     "picked": false,
@@ -7420,7 +7800,9 @@ window.BT.value = {
      "reason": "$284M cash at $45M burn about six quarters; Phase 3 reads 2028, beyond runway without a raise."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "COLL",
@@ -7521,7 +7903,9 @@ window.BT.value = {
      "reason": "$815M revenue cash generative, but $1.21B debt vs $145M cash; leverage about 2.3x EBITDA."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "FULC",
@@ -7585,7 +7969,9 @@ window.BT.value = {
      "reason": "$307M cash above $289M market cap, $14M burn; pociredir funded for years but approval needs more capital."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TARS",
@@ -7669,7 +8055,9 @@ window.BT.value = {
      "reason": "Xdemvy about $750M annualised and profitable, $75M debt; cash only $137M but self-funding."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "NVAX",
@@ -7753,7 +8141,9 @@ window.BT.value = {
      "Nuvaxovid 'sales now $600M' is Sanofi end-market; Novavax only receives royalties and milestones.",
      "Nuvaxovid weighted as if full sales though Novavax only gets Sanofi royalties and milestones; revenue includes lumpy milestones."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PGEN",
@@ -7836,7 +8226,9 @@ window.BT.value = {
     "problems": [
      "Papzimeos $292M run-rate includes prevalent-patient backlog; Inovio enters; 99% of receivables from one wholesaler."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TVTX",
@@ -7927,7 +8319,9 @@ window.BT.value = {
      "reason": "Filspari about $800M run-rate; $472M cash vs $616M debt; ramp funds itself but converts rank ahead."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "QTTB",
@@ -8000,7 +8394,9 @@ window.BT.value = {
     "problems": [
      "Cash $290M is mostly earmarked for the pivotal trial, so it is not free; 20% odds against JAK inhibitors."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "FDMT",
@@ -8070,7 +8466,9 @@ window.BT.value = {
      "Share count 28% away from market cap; value gap not reliable.",
      "Share count 28% off the market cap, which likely removes most of the gap; non-inferiority Phase 3 at 50% odds."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BHVN",
@@ -8175,7 +8573,9 @@ window.BT.value = {
      "BHV-7000 shown as licensed to SK with royalties, but thesis mentions a $400M licence payment and clinical hold; ownership and rates unclear.",
      "Troriluzole 78% odds after CRL; $164M cash against about $470M yearly burn; BHV-7000 licensed to SK Biopharm so royalty only."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SLDB",
@@ -8256,7 +8656,9 @@ window.BT.value = {
      "reason": "$349M cash about seven quarters; SGT-003 accelerated-approval path and launch require further equity."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "OMER",
@@ -8342,7 +8744,9 @@ window.BT.value = {
      "reason": "YARTEMLEA positive operating cash flow, Novo $100M milestone pending, but $95M cash vs $71M debt, single product."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AVTX",
@@ -8425,7 +8829,9 @@ window.BT.value = {
     "problems": [
      "Cash is needed for a Phase 3 in HS to 2029 against IL-17 competition; 2025 financing warrants likely."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ORIC",
@@ -8508,7 +8914,9 @@ window.BT.value = {
     "problems": [
      "40% odds for a first-in-class PRC2 Phase 3 in mCRPC; launch date 2029 aggressive."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "HCM",
@@ -8603,7 +9011,9 @@ window.BT.value = {
      "Balance sheet dated 2026-06-30; ADS count unconfirmed; royalty rates only 'low to mid teens'.",
      "Cash $1.38B is from June 30 and may be partly returned; consolidated revenue includes JV lines."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "LTGO",
@@ -8689,7 +9099,9 @@ window.BT.value = {
      "reason": "$401M cash, $1M debt, runway into 2029 covers 2H 2027 Phase 3 bunionectomy topline."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "HROW",
@@ -8768,7 +9180,9 @@ window.BT.value = {
      "Branded lines total about $250M versus $340M revenue; compounded ImprimisRx base not valued though cited as key risk.",
      "Compounded ImprimisRx regulatory risk not modeled; $300M debt; Vevye 67% weight."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "LXRX",
@@ -8871,7 +9285,9 @@ window.BT.value = {
     "problems": [
      "$12M quarterly burn looks low against Inpefa commercial spend and Phase 3; understates funding need."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "LBRX",
@@ -8952,7 +9368,9 @@ window.BT.value = {
      "reason": "$404M cash, $5M debt funds NOVA-2 Phase 3 and filing into 2029; material control weaknesses disclosed."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CRSP",
@@ -9045,7 +9463,9 @@ window.BT.value = {
     "problems": [
      "Casgevy counted at 92% of value though CRISPR gets 40% of program profit, not sales; $780M debt."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CCCC",
@@ -9126,7 +9546,9 @@ window.BT.value = {
      "reason": "$275M cash, no debt, funds cemsidomide data to mid-2027; pivotal combination study 2028 needs more."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "EOLS",
@@ -9209,7 +9631,9 @@ window.BT.value = {
     "problems": [
      "Evolysse fillers carry 64% of value on $60M sales with exclusivity to 2040, though fillers are devices made by Symatese."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PEPG",
@@ -9285,7 +9709,9 @@ window.BT.value = {
      "Share count 27% away from market cap; model value per share unreliable.",
      "Share count 27% off the market cap; stock already up on DM1 data."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "DMAC",
@@ -9381,7 +9807,9 @@ window.BT.value = {
      "Share count taken from market cap, so per-share value is circular.",
      "Share count taken from market cap; November raise at $8 not in basic count."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "VRDN",
@@ -9475,7 +9903,9 @@ window.BT.value = {
      "Share count 11% off market cap, so per-share rNPV and gap are imprecise.",
      "Share count 11% away from market cap, comparable with the 18% gap to value."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RLMD",
@@ -9556,7 +9986,9 @@ window.BT.value = {
      "reason": "$202M cash, no debt, $14M burn; NDV-01 Phase 3 will need financing beyond $200M."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "MGTX",
@@ -9650,7 +10082,9 @@ window.BT.value = {
      "Bota-vec carries 44% of value after a past pivotal miss with J&J; MAA/BLA path and JV profit share are guesses.",
      "Bota-vec 30% odds after a pivotal miss and J&J returning rights; $134M debt."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IRD",
@@ -9743,7 +10177,9 @@ window.BT.value = {
     "problems": [
      "Funding into 2029 claim conflicts with $89M cash at $12M quarterly burn (about seven quarters)."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "GYRE",
@@ -9827,7 +10263,9 @@ window.BT.value = {
      "reason": "Near-breakeven $125M China revenue, $67M cash, no debt; US MASH programme unfunded."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "DRUG",
@@ -9901,7 +10339,9 @@ window.BT.value = {
      "Cash dated June; $4M quarterly burn looks too low for clinical-stage company with a partial hold; rNPV only 14% above price.",
      "Cash $217M dated 2026-06-30, before the partial hold; price $22.80 gap of 14% sits inside the data uncertainty."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PROK",
@@ -9975,7 +10415,9 @@ window.BT.value = {
      "$1B peak conflicts with manufacturing limit of about 350 doses a year at launch.",
      "$1B peak conflicts with about 350 doses a year at launch; Up-C share classes; $650M shelf."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TLX",
@@ -10084,7 +10526,9 @@ window.BT.value = {
      "Pending ITM merger dilution not in share count or EV; imaging exclusivity to 2036 questionable.",
      "ITM merger dilution not in share count; Zircaix CRL; $650M debt against $252M cash."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AUPH",
@@ -10168,7 +10612,9 @@ window.BT.value = {
      "Exclusivity to 2037 assumed while Teva settlement terms unknown; thesis sentence about cash 'flexibility' is garbled.",
      "Teva settlement may allow generic entry before 2037; peak $550M ignores Benlysta and Gazyva in lupus nephritis."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IONS",
@@ -10272,7 +10718,9 @@ window.BT.value = {
     "problems": [
      "Wainua is approved yet carries 70% probability; Spinraza and Wainua sales are partner end-market, not Ionis royalties."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ADRX",
@@ -10363,7 +10811,9 @@ window.BT.value = {
      "reason": "$901M cash, no debt funds Phase 3 HAE siRNA and two earlier programmes years beyond 2027 topline."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ENTA",
@@ -10446,7 +10896,9 @@ window.BT.value = {
     "problems": [
      "Maviret royalty about 4% effective and declining to 2032 carries 75% of value; $178M debt."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BNTC",
@@ -10514,7 +10966,76 @@ window.BT.value = {
     "problems": [
      "OPMD $500M peak too large for the patient pool; warrants not in basic count."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "SIGA",
+   "name": "SIGA Technologies, Inc.",
+   "businessType": "commercial-stage biotech",
+   "profile": "commercial_stage",
+   "price": 2.96,
+   "marketCapUSDm": 213,
+   "cashUSDm": 116.4,
+   "debtUSDm": 0,
+   "evUSDm": 96,
+   "netCashPct": 0.5472496473906912,
+   "quarterlyBurnUSDm": 1.2,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 3.255057179508486,
+   "gap": 0.09968147956367779,
+   "pipelineUSDm": 118,
+   "otherUSDm": 0,
+   "drugs": [
+    {
+     "drug": "TPOXX (tecovirimat), oral and IV",
+     "indication": "Treatment of smallpox (US and Canada); smallpox, cowpox and vaccinia complications in the EU, UK and Japan",
+     "stage": "Approved",
+     "peakSalesUSDm": 85,
+     "approvalPct": 100,
+     "rNPVUSDm": 118,
+     "share": 1,
+     "peakSalesBasis": "My probability-weighted estimate of average annual revenue for 2027 to 2031 (the model holds it flat from 2027, though 2027 itself may be low if the award comes late), not a contracted figure: about $96M a year if a follow-on US contract matches the 19C pace ($527M of product over eight years, about $66M a year, plus about $20M international and $10M of funded development), about $30M a year without one, weighted 80/20. Total revenue averaged $124M a year in 2020 to 2025. Current sales are the trailing twelve months to 30 Sep 2026 ($52M: quarters of 3.8, 6.2, 41.0 and 1.3), not the latest quarter annualised"
+    }
+   ],
+   "analystTargetUSD": null,
+   "thesis": "SIGA sells one product, the smallpox antiviral TPOXX, to government stockpiles; it has $116M of cash, no debt and, since the 19C BARDA contract was fully delivered in 2026, no US procurement contract in force. Value rests on a follow-on US contract plus international orders such as Canada's.",
+   "whyCheap": "The shares have roughly halved in a year because the follow-on US procurement contract has slipped with no date given, revenue fell to $52M over the last twelve months and operating income turned negative. Europe also withdrew the mpox indication in May 2026.",
+   "keyRisk": "The US Government delays, shrinks or does not award a follow-on TPOXX contract, leaving small international orders against about $34M a year of operating costs.",
+   "nextCatalyst": "Award of a follow-on US TPOXX procurement contract (no date given); next scheduled update is Q4 2026 results, about 10 Mar 2027",
+   "nextCatalystDate": "2027-03-10",
+   "confidence": "medium",
+   "unverified": "Timing and size of the follow-on US contract are not disclosed; the 80% weight and the $85M sales level are my judgment. The reason for the delay (HHS reorganisation), the US price of about $310 a course and the estimate that about 363,000 stockpiled courses expire in 2027 come from Edison's company-sponsored research of 11 Aug 2026, not from a filing. No analyst targets found (none listed on stockanalysis.com). Diluted share count not found. How generic entry after 2032 would work in a government-only market is unclear; the last Orange Book patent runs to August 2032 and the main polymorph and method-of-use patents to 2031. Q4 2026 results date is assumed from last year's 10 March. Filings were read through a text summary tool; revenue, operating income, cash and share figures come from the SEC's structured data.",
+   "flags": [
+    "basic shares used (no diluted count found)"
+   ],
+   "sources": [
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1010086/000143774926035925/siga20260930_10q.htm"
+    },
+    {
+     "name": "8-K of 2 Dec 2026: Public Health Agency of Canada contract dated 25 Nov 2026",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1010086/000114036126046463/ef20086917_8k.htm"
+    },
+    {
+     "name": "Q3 2026 results press release, 9 Nov 2026 (8-K exhibit 99.1)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1010086/000114036126042783/ef20085184_ex99-1.htm"
+    },
+    {
+     "name": "FDA Orange Book patent listing for TPOXX capsules (NDA 208627)",
+     "date": "",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=208627&Appl_type=N"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "AURA",
@@ -10588,7 +11109,9 @@ window.BT.value = {
      "$800M peak for early-stage choroidal melanoma looks high for a very small patient pool.",
      "Bel-sar $800M peak exceeds the choroidal melanoma population; one binary Phase 3."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "KNSA",
@@ -10669,7 +11192,9 @@ window.BT.value = {
      "reason": "Arcalyst about $1.1B run-rate, $569M cash, no debt; fully self-funded."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "LKFT",
@@ -10759,7 +11284,9 @@ window.BT.value = {
      "Pipeline carries 0% of value, so rNPV is just cash; shows a gap with the tiny premium rather than an asset-based value.",
      "EUR 740M Ouro acquisition may not be deducted from the $2.55B cash; $70M quarterly burn."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ARQT",
@@ -10823,7 +11350,9 @@ window.BT.value = {
      "reason": "Zoryve about $575M annualised, cash generative, $260M cash vs $124M debt; self-funding."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AQST",
@@ -10901,7 +11430,9 @@ window.BT.value = {
     "problems": [
      "Anaphylm 70% odds and $400M peak after regulatory setback; Neffy competition and dilution."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ZLAB",
@@ -11006,7 +11537,9 @@ window.BT.value = {
      "Share count 11% away from market cap, larger than the 6% gap to value.",
      "Share count 11% off the market cap; China price cuts; NRDL gains not yet in sales."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "GLUE",
@@ -11087,7 +11620,9 @@ window.BT.value = {
      "reason": "$578M cash, $36M debt, 14 quarters of burn; Novartis-funded MRT-6160 plus $50M milestone received."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SUPN",
@@ -11200,7 +11735,9 @@ window.BT.value = {
      "Merger closed Nov 2026; share count, cap and Sublocade sales may mix pre- and post-merger figures; low confidence.",
      "Pro forma all-stock Indivior merger share count; Sublocade 44% of revenue; integration and $1.35B debt."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IRWD",
@@ -11284,7 +11821,9 @@ window.BT.value = {
      "Linzess peak equals current sales with US generics due 2029; value timing sensitive to cliff assumption.",
      "Linzess Medicare negotiated price from 2027 not modeled; 2029 generic cliff; $336M debt."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "NRIX",
@@ -11367,7 +11906,9 @@ window.BT.value = {
      "Balance sheet dated 2026-08-31; Roche cost-split and profit share not modelled, so bexobrutideg 90% of value may overstate Nurix's economics.",
      "Roche splits development and presumably economics, but bexobrutideg modeled at 90% of value with full ownership."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "REPL",
@@ -11463,7 +12004,9 @@ window.BT.value = {
      "reason": "$308M cash vs $127M debt, $62M burn is about 12 months; Tudriqev launch needs equity soon."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "DTIL",
@@ -11548,7 +12091,9 @@ window.BT.value = {
      "Model value $8.16 equals price exactly; share count taken from market cap, so output is circular.",
      "Share count taken from market cap; recent raise at $7.75 not captured."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "LQDA",
@@ -11632,7 +12177,9 @@ window.BT.value = {
      "Settlement payments or royalties to United Therapeutics not netted in value; terms truncated.",
      "United Therapeutics settlement royalties or payments not modeled; $5B cap already at rNPV."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "VIR",
@@ -11722,7 +12269,9 @@ window.BT.value = {
      "Thesis calls the Phase 3 positive but next event and risk say ECLIPSE 2/3 data still pending; stage contradiction.",
      "15M-share secondary at $10 not in basic count; hepatitis delta Phase 3 odds of 75% already high."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SVRA",
@@ -11802,7 +12351,9 @@ window.BT.value = {
      "Share count 22% away from market cap, larger than the -1% gap; next event date 2026-12-31 is a guess after missed PDUFA.",
      "Share count 22% off the market cap; FDA missed its PDUFA date after an extension."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RAPP",
@@ -11887,7 +12438,9 @@ window.BT.value = {
      "Share count 21% away from market cap, warehouse cap $1.2B vs $1.5B; drug shares sum to only 10% of value.",
      "Batch market cap $1.5B versus warehouse $1.2B (share count 21% off); $150M convertible."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TECX",
@@ -11983,7 +12536,76 @@ window.BT.value = {
      "reason": "$235M cash, no debt, about 12 quarters; funds APEX Phase 2 and TX2100 Phase 1b."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "DCTH",
+   "name": "Delcath Systems, Inc.",
+   "businessType": "commercial-stage biotech",
+   "profile": "profitable_commercial",
+   "price": 20.05,
+   "marketCapUSDm": 724,
+   "cashUSDm": 104.3,
+   "debtUSDm": 0,
+   "evUSDm": 620,
+   "netCashPct": 0.1439812258420762,
+   "quarterlyBurnUSDm": 0,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 19.20271990688514,
+   "gap": -0.04225835875884598,
+   "pipelineUSDm": 721,
+   "otherUSDm": 0,
+   "drugs": [
+    {
+     "drug": "HEPZATO KIT (melphalan with hepatic delivery system; CHEMOSAT in Europe)",
+     "indication": "Uveal melanoma with unresectable liver metastases (liver-directed treatment)",
+     "stage": "Approved",
+     "peakSalesUSDm": 300,
+     "approvalPct": 100,
+     "rNPVUSDm": 721,
+     "share": 1,
+     "peakSalesBasis": "My estimate: about half of the company's roughly $600M a year addressable market for this use in the US and Europe (about 800 eligible US and 1,200 European patients a year), reached around 2030; Q3 2026 sales of $35.1M annualise to $140M, up 71% on a year earlier, from 33 active centres"
+    }
+   ],
+   "analystTargetUSD": 28.6,
+   "thesis": "Delcath sells HEPZATO KIT (melphalan delivered to the liver through its own filtration system, approved under an NDA in August 2023) in the US and CHEMOSAT in Europe for uveal melanoma that has spread to the liver. Q3 2026 revenue was $35.1M (+71%) at an 89% gross margin with positive operating income, $104.3M of cash and no debt, so the value rests on how far this one use can grow before the listed patents end in 2032 to 2034; Phase 2 trials in colorectal and breast cancer liver metastases are not in the model.",
+   "whyCheap": "It is not obviously cheap at about 5.6 times trailing revenue net of cash. What appears to hold it back is a small approved market (about 800 eligible US patients a year), growth that depends on activating hospital centres for a demanding procedure, lower net pricing since it entered the 340B and Medicaid rebate programmes in 2025, and patents that expire in 2032 to 2034.",
+   "keyRisk": "Growth stalls at the current centre base or net price per kit falls further, leaving few years of sales before orphan exclusivity (August 2030) and the Orange Book patents (2032 to 2034) run out.",
+   "nextCatalyst": "Q4 and full-year 2026 results with 2027 guidance (2026 revenue guided to $115M to $117M), about late February 2027; Phase 2 colorectal readout by end of 2027",
+   "nextCatalystDate": "2027-02-25",
+   "confidence": "medium",
+   "unverified": "Diluted count assumes a $1,000 stated value per preferred share and uses the $10.09 average option strike; net price per kit and treated-patient numbers are not disclosed, so peak sales is my estimate built on the company's market-size figures; whether the patent term extension requested in October 2023 was granted (it could move the last patent beyond 2034); the results date is approximate; share repurchases after 30 Sep 2026.",
+   "flags": [
+    "share count 19% away from the market cap"
+   ],
+   "sources": [
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026071915/dcth-20260930.htm"
+    },
+    {
+     "name": "Press release of 9 Nov 2026 (Q3 2026 results and 2026 guidance)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026071894/dcth-q32026erex991.htm"
+    },
+    {
+     "name": "FDA Orange Book, NDA 201848 patents and exclusivity",
+     "date": "",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=201848&Appl_type=N"
+    },
+    {
+     "name": "10-K for 2025 (market size, trials, pricing agreements)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026012019/dcth-20251231.htm"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "ANAB",
@@ -12073,7 +12695,9 @@ window.BT.value = {
      "Imsidolimab shown as wholly owned although the VNDA entry holds it; same asset counted in both companies.",
      "Imsidolimab is out-licensed to Vanda but modeled as wholly owned (double counted); Jemperli royalty partly monetised to Sagard."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PTCT",
@@ -12163,7 +12787,9 @@ window.BT.value = {
      "Debt $2.15B may include royalty financing; thesis itself flags the figure as uncertain.",
      "Debt figure uncertain because royalty financing may be counted; Emflaza generics."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CLYM",
@@ -12254,7 +12880,9 @@ window.BT.value = {
      "reason": "$228M cash, $1M debt, $15M quarterly burn about 15 quarters; Phase 2 programmes funded."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "FTH",
@@ -12340,7 +12968,9 @@ window.BT.value = {
      "reason": "$175M cash, $13M burn, no debt; about 13 quarters but Phase 3 endometrial cost needs new financing."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PBYI",
@@ -12434,7 +13064,9 @@ window.BT.value = {
      "Nerlynx peak set equal to current sales; generic erosion 2031 treated as step, not decay.",
      "Royalty owed to Pfizer on Nerlynx; Nerlynx generics from 2031."
     ]
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ASMB",
@@ -12510,7 +13142,9 @@ window.BT.value = {
      "reason": "$314M cash, $2M debt, $10M burn; Gilead collaboration revenue funds herpes and HDV Phase 2."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TGTX",
@@ -12601,7 +13235,9 @@ window.BT.value = {
      "reason": "Briumvi about $1B revenue profitable, $505M cash vs $754M debt; self-funding."
     },
     "problems": []
-   }
+   },
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CORT",
@@ -12679,7 +13315,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "YARW",
@@ -12744,7 +13382,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IRON",
@@ -12819,7 +13459,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ADMA",
@@ -12884,7 +13526,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IOVA",
@@ -12964,7 +13608,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SABS",
@@ -13012,7 +13658,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SCTX",
@@ -13067,7 +13715,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "NGEN",
@@ -13117,7 +13767,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "DNLI",
@@ -13184,8 +13836,10 @@ window.BT.value = {
      "url": "https://www.artemisanalytics.com"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "VCEL",
@@ -13258,7 +13912,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ENTX",
@@ -13313,7 +13969,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PYXS",
@@ -13363,7 +14021,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PVLA",
@@ -13428,7 +14088,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BMRN",
@@ -13516,7 +14178,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IRLA",
@@ -13596,7 +14260,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "GENB",
@@ -13661,7 +14327,9 @@ window.BT.value = {
     }
    ],
    "deep": true,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CTMX",
@@ -13721,7 +14389,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IDYA",
@@ -13805,8 +14475,10 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/idya/statistics/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "MBX",
@@ -13881,7 +14553,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BLSM",
@@ -13945,8 +14619,10 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/blsm/statistics/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AVBP",
@@ -14011,7 +14687,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ALEC",
@@ -14076,7 +14754,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BRVE",
@@ -14141,7 +14821,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CAMP",
@@ -14211,7 +14893,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "EDIT",
@@ -14264,7 +14948,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "EIKN",
@@ -14343,8 +15029,85 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/eikn/statistics/"
     }
    ],
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "SLGL",
+   "name": "Sol-Gel Technologies Ltd.",
+   "businessType": "clinical-stage developer",
+   "profile": "clinical_stage",
+   "price": 213.56,
+   "marketCapUSDm": 761,
+   "cashUSDm": 45.7,
+   "debtUSDm": 0,
+   "evUSDm": 716,
+   "netCashPct": 0.060028897937738086,
+   "quarterlyBurnUSDm": 3.6,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 159.23964196238848,
+   "gap": -0.2543564246001664,
+   "pipelineUSDm": 551,
+   "otherUSDm": 16.8,
+   "drugs": [
+    {
+     "drug": "SGT-610 (patidegib gel 2%, topical hedgehog inhibitor)",
+     "indication": "Prevention of new basal cell carcinomas in adults with Gorlin syndrome",
+     "stage": "Phase 3",
+     "peakSalesUSDm": 400,
+     "approvalPct": 78,
+     "rNPVUSDm": 542,
+     "share": 0.9842364256063767,
+     "peakSalesBasis": "Company estimate of more than $600M a year at peak (about 11,000 US patients; expected net cost of treatment about $270,000 a year), cut by a third for a modest absolute effect (0.76 vs 1.61 new facial lesions a year), a missed key secondary endpoint and an untested price. The haircut is my estimate"
+    },
+    {
+     "drug": "SGT-610 (second use)",
+     "indication": "High-frequency basal cell carcinoma in patients without Gorlin syndrome",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 300,
+     "approvalPct": 15,
+     "rNPVUSDm": 9,
+     "share": 0.01576357439362329,
+     "peakSalesBasis": "My estimate, low confidence: the company cites US prevalence of 51 per 100,000 (about 170,000 people) and expects even the most severe subset to exceed the Gorlin opportunity; I assume about 2,000 treated patients at about $150,000 net a year. No trial data yet"
+    }
+   ],
+   "analystTargetUSD": 305,
+   "thesis": "Sol-Gel is an Israeli dermatology developer whose value now rests on SGT-610, a patidegib gel that on 30 Nov 2026 met the primary endpoint of its pivotal Phase 3 in Gorlin syndrome (53% fewer new facial basal cell carcinomas over 12 months, p=0.0135). It plans to file in Q2 2027, sees possible approval in Q4 2027 and intends to sell the gel itself in the US; its two approved products, Twyneo and Epsolay, are licensed out and bring in about $1M a year.",
+   "whyCheap": "It is not cheap after the move: the shares rose from $54.78 to $213.56 in six sessions, to about $760M for a gel the company says could reach $600M of yearly sales at a net price near $270,000. What weighs on it is reliance on one 113-patient trial whose key secondary endpoint missed, a controlling shareholder with about half of the 3.6M shares, and about $62M of cash to fund a filing and launch.",
+   "keyRisk": "The FDA asks for more than one modest-sized trial, or payers resist an orphan price of roughly $270,000 a year for a preventive gel.",
+   "nextCatalyst": "NDA submission for SGT-610 planned for Q2 2027; possible FDA approval in Q4 2027",
+   "nextCatalystDate": "2027-06-30",
+   "confidence": "medium",
+   "unverified": "Share count after 4 Dec 2026 (only officers' and directors' option exercises are visible, on Form 4); whether the controlling shareholder's 200,000 warrants are still unexercised; the remaining option count and average strike (the 20-F option table is internally inconsistent), so the diluted count is good to about 0.5%; Q3 operating cash flow is not published, so burn is the fall in cash and securities during the quarter; full Phase 3 data and FDA feedback on a single-trial filing; whether a patent term extension from 2036 to 2041 will be granted; the peak sales haircut and all inputs for the second use are my estimates.",
+   "flags": [],
+   "sources": [
+    {
+     "name": "Press release of 30 Nov 2026, Phase 3 top-line results (6-K exhibit)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005420/exhibit_99-1.htm"
+    },
+    {
+     "name": "Press release of 12 Nov 2026, Q3 2026 results and balance sheet (6-K exhibit)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005177/exhibit_99-1.htm"
+    },
+    {
+     "name": "Press release of 1 Dec 2026, $15 million warrant exercise (6-K exhibit)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005444/exhibit_99-1.htm"
+    },
+    {
+     "name": "Annual report on Form 20-F for 2025 (PellePharm terms, patents, market estimate)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326001552/zk2634571.htm"
+    }
+   ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "DSGN",
@@ -14409,7 +15172,104 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "ADCT",
+   "name": "ADC Therapeutics SA",
+   "businessType": "commercial-stage biotech",
+   "profile": "commercial_stage",
+   "price": 1.58,
+   "marketCapUSDm": 342,
+   "cashUSDm": 189.2,
+   "debtUSDm": 50,
+   "evUSDm": 203,
+   "netCashPct": 0.40713658964609534,
+   "quarterlyBurnUSDm": 27.9,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 1.1712272452653523,
+   "gap": -0.25871693337635937,
+   "pipelineUSDm": 131,
+   "otherUSDm": 6.7,
+   "drugs": [
+    {
+     "drug": "Zynlonta (loncastuximab tesirine, CD19 antibody-drug conjugate), monotherapy",
+     "indication": "Relapsed or refractory large B-cell lymphoma after two or more prior lines (US accelerated approval)",
+     "stage": "Approved",
+     "peakSalesUSDm": 90,
+     "approvalPct": 100,
+     "rNPVUSDm": 144,
+     "share": 0.9577992326034633,
+     "peakSalesBasis": "My estimate: Q3 2026 net sales of $21.0M (an $84M yearly rate) with little growth in the approved third-line use, where bispecific antibodies and CAR-T compete; growth from new uses is in the entries below."
+    },
+    {
+     "drug": "Zynlonta + rituximab (LOTIS-5)",
+     "indication": "Relapsed or refractory diffuse large B-cell lymphoma, second line and later (confirmatory Phase 3)",
+     "stage": "Phase 3",
+     "peakSalesUSDm": 100,
+     "approvalPct": 15,
+     "rNPVUSDm": 6,
+     "share": 0.04220076739653672,
+     "peakSalesBasis": "My estimate: a modest share of second-line patients not suited to transplant or CAR-T, given a 1.4-month gain in median progression-free survival (6.1 v 4.7 months)."
+    },
+    {
+     "drug": "Zynlonta + glofitamab (LOTIS-7)",
+     "indication": "Relapsed or refractory large B-cell lymphoma, second line and later, combined with Roche's bispecific glofitamab",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 300,
+     "approvalPct": 25,
+     "rNPVUSDm": -3,
+     "share": 0,
+     "peakSalesBasis": "My estimate: about 1,800 US patients a year (roughly a tenth of second-line-and-later patients) at about $150K net of Zynlonta per course, plus a small royalty-bearing amount outside the US. The company's own figure of $600M to $1B US peak across all new uses is not used."
+    },
+    {
+     "drug": "Zynlonta in indolent lymphomas",
+     "indication": "Relapsed marginal zone and follicular lymphoma (investigator-led Phase 2 studies; company Phase 3 planned in marginal zone lymphoma)",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 120,
+     "approvalPct": 20,
+     "rNPVUSDm": -17,
+     "share": 0,
+     "peakSalesBasis": "My estimate: a few hundred US patients a year across relapsed marginal zone and follicular lymphoma at about $150K net per course."
+    }
+   ],
+   "analystTargetUSD": 3.33,
+   "thesis": "ADC Therapeutics sells Zynlonta, an antibody-drug conjugate with US accelerated approval for third-line large B-cell lymphoma, at a rate of about $84M a year. The value rests on that franchise and on widening its use, mainly the combination with glofitamab, after an October 2026 recapitalisation that left about $196M of cash and $50M of term debt.",
+   "whyCheap": "LOTIS-5, the confirmatory trial meant to move Zynlonta into second-line use, met its endpoint in June 2026 but with more fatal adverse events, and FDA voiced substantial concerns at the pre-filing meeting. The October 2026 placement at $1.42 then added 61M shares and pre-funded warrants, and HealthCare Royalty's royalty (carried at $326M) is paid before shareholders see profit.",
+   "keyRisk": "If FDA does not accept LOTIS-5 as confirming clinical benefit, the second-line label fails and the existing accelerated approval could come into question, leaving growth dependent on guideline listings and a Phase 3 that has not started.",
+   "nextCatalyst": "Full LOTIS-5 results and updated LOTIS-7 data at the ASH meeting, 12-15 Dec 2026 (LOTIS-7 oral presentation on 13 Dec)",
+   "nextCatalystDate": "2026-12-13",
+   "confidence": "medium",
+   "unverified": "HealthCare Royalty's royalty rate is not in the 10-Q text I could read: 7% rising to as much as 10% comes from press coverage of the 2021 deal, and 10 points are deducted. The 10-Q classes $22.3M of that obligation as current, which I could not reconcile with such a rate. Loss of exclusivity uses the 12-year biologic rule (April 2033); the 2025 10-K, seen only through a search summary, says Zynlonta patents expire between 2033 and 2042. First sales for the new uses in 2028 assume guideline listing; the company gives no date. Response rates in the investigator-led indolent lymphoma studies were not re-checked. The LOTIS-7 figures and the ASH dates come from a search summary of the company's November release. The April 2021 approval date is from background knowledge.",
+   "flags": [],
+   "sources": [
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet, pre-funded warrants, subsequent events)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm"
+    },
+    {
+     "name": "Third quarter 2026 results press release, 9 Nov 2026",
+     "date": "",
+     "url": "https://biospace.com/press-releases/adc-therapeutics-reports-third-quarter-2026-financial-results-and-provides-operational-updates"
+    },
+    {
+     "name": "Financial restructuring press release, 8 Oct 2026 (placement, term loan, HealthCare Royalty amendment)",
+     "date": "",
+     "url": "https://finviz.com/news/400428/adc-therapeutics-announces-comprehensive-strategic-financial-restructuring-marking-key-capital-structure-improvements"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Jun 2026 (LOTIS-5 results and FDA feedback)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001771910/000162828026056711/adc-20260630.htm"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "EVMN",
@@ -14474,7 +15334,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "JBIO",
@@ -14532,7 +15394,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CTNM",
@@ -14592,7 +15456,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "LCTX",
@@ -14650,7 +15516,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ZBIO",
@@ -14725,7 +15593,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AMLX",
@@ -14785,7 +15655,86 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "MDWD",
+   "name": "MediWound Ltd.",
+   "businessType": "commercial-stage biotech",
+   "profile": "commercial_stage",
+   "price": 14.28,
+   "marketCapUSDm": 226,
+   "cashUSDm": 27.9,
+   "debtUSDm": 0,
+   "evUSDm": 198,
+   "netCashPct": 0.12356067316209034,
+   "quarterlyBurnUSDm": 7.7,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 10.0329082761132,
+   "gap": -0.2974153868268067,
+   "pipelineUSDm": 96,
+   "otherUSDm": 34.9,
+   "drugs": [
+    {
+     "drug": "NexoBrid (anacaulase-bcdb)",
+     "indication": "Eschar removal in deep partial- and full-thickness thermal burns",
+     "stage": "Approved",
+     "peakSalesUSDm": 80,
+     "approvalPct": 100,
+     "rNPVUSDm": 59,
+     "share": 0.620616039428319,
+     "peakSalesBasis": "My estimate: Vericel's US commercial sales were $2.3M in Q3 2026 (up 54% on the year, about $9M annualised) and I put sales outside the US at about $5M a year. Growth is capped until the enlarged plant (six times the output) is cleared for commercial supply, expected in H2 2027. Assumes about $55M in the US and $25M elsewhere by 2031; lumpy BARDA stockpile purchases ($3.0M in Q3 2026) are left out"
+    },
+    {
+     "drug": "EscharEx (bromelain-based enzymatic debridement gel)",
+     "indication": "Debridement of venous leg ulcers (first chronic-wound use)",
+     "stage": "Phase 3",
+     "peakSalesUSDm": 250,
+     "approvalPct": 45,
+     "rNPVUSDm": 36,
+     "share": 0.37938396057168106,
+     "peakSalesBasis": "My estimate: about 10% of the roughly 1.16M US venous leg ulcers a year that need debridement (company figure for 2028) at about $2,000 net per course, plus a little outside the US. The company puts the US market for all chronic wounds at $2.5B and its own peak opportunity at about $831M including diabetic foot ulcers, which need their own trials"
+    }
+   ],
+   "analystTargetUSD": 29.67,
+   "thesis": "MediWound makes NexoBrid, an enzymatic burn-debridement product sold in the US by Vericel, and is running a Phase 3 trial of EscharEx, the same enzyme mixture formulated for chronic wounds. Most of the value rests on EscharEx in venous leg ulcers, where it would compete with Smith+Nephew's collagenase ointment.",
+   "whyCheap": "Revenue fell to about $10M over the last twelve months as US government development funding ended, the company uses about $8M of cash a quarter, and it sold shares at $12.50 in November 2026. EscharEx enrolment and its interim check have slipped from the end of 2026 to the end of Q1 2027.",
+   "keyRisk": "The single VALUE Phase 3 study has to meet both the debridement and the wound-closure endpoints, and the company will need more capital or a partner to launch EscharEx.",
+   "nextCatalyst": "VALUE Phase 3 interim sample-size reassessment and completion of enrolment, by end of Q1 2027",
+   "nextCatalystDate": "2027-03-31",
+   "confidence": "medium",
+   "unverified": "VALUE topline date and filing timing are not stated; the 2030 launch is my assumption, set by two supporting Phase 2 studies that ClinicalTrials.gov lists with primary completion in August and November 2028. The Israel Innovation Authority royalty rate, and any payments owed to Teva or under the Klein licence, were not found. NexoBrid sales outside the US (about $5M) and the 20% blended margin are my estimates. The 2034 exclusivity year for NexoBrid assumes 12 years from a December 2022 US approval that I did not re-check; US patents expire in 2029 and 2030. EscharEx patents expire in January 2037 and it may not earn its own 12-year exclusivity because it shares NexoBrid's active substance. The share count after the warrant exercises is my sum, not a published figure. Diluted count not computed (1.48M options at an average $15.79, tranche detail not found; 53,394 stock units). Filings were read through a text summary tool.",
+   "flags": [
+    "basic shares used (no diluted count found)"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results press release, 12 Nov 2026 (6-K exhibit 99.1)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1593984/000117891326005154/exhibit_99-1.htm"
+    },
+    {
+     "name": "Prospectus supplement (424B5) for the November 2026 offering",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1593984/000117891326005042/zk2636333.htm"
+    },
+    {
+     "name": "6-K of 30 Nov 2026: Series A warrant exercises",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1593984/000117891326005430/exhibit_99-1.htm"
+    },
+    {
+     "name": "20-F for 2025",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1593984/000117891326000749/zk2634458.htm"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "ATTO",
@@ -14840,7 +15789,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SRRK",
@@ -14905,7 +15856,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "WWB",
@@ -14980,7 +15933,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IAM",
@@ -15059,8 +16014,10 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/iam/statistics/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "MIRM",
@@ -15145,7 +16102,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AKTS",
@@ -15210,7 +16169,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ALKS",
@@ -15298,7 +16259,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RLAY",
@@ -15367,8 +16330,10 @@ window.BT.value = {
      "url": "https://app.artemis.xyz"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ODTX",
@@ -15438,7 +16403,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SPTX",
@@ -15503,7 +16470,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IBRX",
@@ -15578,7 +16547,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SGMT",
@@ -15643,7 +16614,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "DNTH",
@@ -15723,7 +16696,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "KARD",
@@ -15798,7 +16773,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TYRA",
@@ -15878,7 +16855,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "IPSC",
@@ -15928,7 +16907,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "COAG",
@@ -15993,7 +16974,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "FENC",
@@ -16041,7 +17024,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "MTRI",
@@ -16104,7 +17089,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ACRS",
@@ -16169,7 +17156,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "STTK",
@@ -16234,7 +17223,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BLTE",
@@ -16304,7 +17295,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "INBX",
@@ -16371,8 +17364,10 @@ window.BT.value = {
      "url": "https://app.artemisanalytics.com"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "KRYS",
@@ -16462,7 +17457,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "GHRS",
@@ -16527,7 +17524,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TRVI",
@@ -16602,7 +17601,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "HALO",
@@ -16665,7 +17666,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RYTM",
@@ -16745,7 +17748,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "MAZE",
@@ -16800,7 +17805,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PTGX",
@@ -16888,7 +17895,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "XERS",
@@ -16973,7 +17982,76 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "SGP",
+   "name": "SpyGlass Pharma, Inc.",
+   "businessType": "clinical-stage developer",
+   "profile": "clinical_stage",
+   "price": 34.69,
+   "marketCapUSDm": 1161,
+   "cashUSDm": 215.8,
+   "debtUSDm": 0,
+   "evUSDm": 945,
+   "netCashPct": 0.18592228827431723,
+   "quarterlyBurnUSDm": 16,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 16.28385988618218,
+   "gap": -0.5305892220760398,
+   "pipelineUSDm": 401,
+   "otherUSDm": -13,
+   "drugs": [
+    {
+     "drug": "BIM-IOL System (bimatoprost drug pads on an intraocular lens)",
+     "indication": "Lowering eye pressure in open-angle glaucoma or ocular hypertension patients having cataract surgery",
+     "stage": "Phase 3",
+     "peakSalesUSDm": 800,
+     "approvalPct": 60,
+     "rNPVUSDm": 401,
+     "share": 1,
+     "peakSalesBasis": "My estimate: about 8% of the roughly one million US cataract procedures a year in glaucoma or ocular hypertension patients (company figure) at about $10,000 net per implant = about $800M. The company's own market figure is $13B, priced off the list price of Glaukos's iDose TR implant. Cross-check: iDose TR is selling about $280M to $300M a year (Glaukos 2026 guidance and Q3 2026 run-rate, from a secondary summary)"
+    }
+   ],
+   "analystTargetUSD": 49.14,
+   "thesis": "SpyGlass is developing the BIM-IOL System, bimatoprost-releasing pads attached to an intraocular lens and implanted during cataract surgery to lower eye pressure for about three years in glaucoma patients. Two 400-patient Phase 3 trials against timolol are enrolling, with an NDA planned for 2028; the company listed in February 2026 at $16 and holds about $216M of cash with no debt.",
+   "whyCheap": "It is priced well above its February 2026 IPO price of $16.00, so the $1.16B market value already assumes Phase 3 success and wide use. What holds it back is that pivotal data are more than a year away and Glaukos is suing for trade-secret misappropriation (trial set for 26 Jan 2027), with legal costs adding about $11M to Q3 2026 G&A.",
+   "keyRisk": "Pivotal results are not due until after enrolment completes in 2027, and an adverse outcome in the Glaukos trade-secret case or tighter Medicare coverage of sustained-release glaucoma implants could limit the product.",
+   "nextCatalyst": "Glaukos trade-secret trial set for 26 Jan 2027; Phase 3 enrolment due to complete in 2027",
+   "nextCatalystDate": "2027-01-26",
+   "confidence": "medium",
+   "unverified": "Timing of Phase 3 topline data is not stated by the company; ClinicalTrials.gov lists primary completion in March and May 2029 for the two trials, later than the planned 2028 NDA, so the 2030 launch year is my assumption. iDose TR list price behind the company's $13B market figure not confirmed, and my $10,000 net price and 8% share are assumptions. Which patents cover BIM-IOL (the licensed portfolio expires 2039 to 2043; 2040 used). Court, damages and any injunction sought in the Glaukos case not read. Possible Medicare contractor coverage limits on iDose TR come from a secondary summary of Glaukos's Q3 call. Diluted count uses the 4.81M options at 30 Sep 2026 (average exercise price $8.70) by the treasury method; no warrants or stock units are disclosed. The 10-Q was read through a text summary tool, not line by line.",
+   "flags": [
+    "share count 11% away from the market cap"
+   ],
+   "sources": [
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000056/sgp-20260930.htm"
+    },
+    {
+     "name": "Q3 2026 results press release, 11 Nov 2026 (8-K exhibit 99.1)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000055/exhibit991-8kprx111126.htm"
+    },
+    {
+     "name": "IPO prospectus (424B4), 6 Feb 2026",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778922/000162828026006068/spyglass-424b4.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07218783 (Phase 3 against timolol)",
+     "date": "",
+     "url": "https://clinicaltrials.gov/study/NCT07218783"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "SLS",
@@ -17042,8 +18120,10 @@ window.BT.value = {
      "url": "https://finviz.com/news/410013/sellas-life-sciences-reaches-80th-event-in-phase-3-regal-trial-of-galinpepimut-s-gps-in-acute-myeloid-leukemia"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ZYME",
@@ -17127,8 +18207,10 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/zyme/statistics/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PRLD",
@@ -17192,8 +18274,10 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/prld/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AVLN",
@@ -17258,7 +18342,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "MANE",
@@ -17328,7 +18414,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SEPN",
@@ -17403,7 +18491,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "EWTX",
@@ -17473,7 +18563,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TRXB",
@@ -17523,7 +18615,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "OVID",
@@ -17578,7 +18672,104 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "AVZO",
+   "name": "Avenzo Therapeutics, Inc.",
+   "businessType": "clinical-stage developer",
+   "profile": "clinical_stage",
+   "price": 7.55,
+   "marketCapUSDm": 789,
+   "cashUSDm": 126.4,
+   "debtUSDm": 0,
+   "evUSDm": 662,
+   "netCashPct": 0.16030437539632214,
+   "quarterlyBurnUSDm": 14.9,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 3.1860568845499357,
+   "gap": -0.5780057106556377,
+   "pipelineUSDm": 27,
+   "otherUSDm": 204.3,
+   "drugs": [
+    {
+     "drug": "AVZO-023 (oral selective CDK4 inhibitor)",
+     "indication": "HR+/HER2- metastatic breast cancer, with endocrine therapy with or without AVZO-021",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 1500,
+     "approvalPct": 10,
+     "rNPVUSDm": 39,
+     "share": 0.7514904126476534,
+     "peakSalesBasis": "My estimate: about 10% of the CDK4/6 inhibitor class (about $15B of sales in 2025, as cited by the company) for a third selective CDK4 entrant behind Pfizer's atirmociclib and BeOne's BGB-43395, both already in Phase 3. No market study opened"
+    },
+    {
+     "drug": "AVZO-1418 (EGFR/HER3 bispecific antibody-drug conjugate)",
+     "indication": "Advanced solid tumours; first focus EGFR-mutant non-small cell lung cancer after a TKI (Fast Track), also biliary and urothelial cancer",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 1000,
+     "approvalPct": 10,
+     "rNPVUSDm": 13,
+     "share": 0.24850958735234666,
+     "peakSalesBasis": "My estimate: second-line EGFR-mutant lung cancer plus one or two other tumour types for a follower to BMS and SystImmune's iza-bren, which is approved in China and in Phase 3 elsewhere. No market study opened"
+    },
+    {
+     "drug": "AVZO-021 (oral selective CDK2 inhibitor)",
+     "indication": "HR+/HER2- metastatic breast cancer after CDK4/6 inhibitors; CCNE1-amplified tumours",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 750,
+     "approvalPct": 10,
+     "rNPVUSDm": -3,
+     "share": 0,
+     "peakSalesBasis": "My estimate: half the AVZO-023 figure, since it is being developed mainly as an add-on to AVZO-023 and endocrine therapy for patients whose disease resists CDK4 inhibition. No market study opened"
+    },
+    {
+     "drug": "AVZO-103 (Nectin4/TROP2 bispecific antibody-drug conjugate; VBC103 in China)",
+     "indication": "Urothelial cancer previously treated with enfortumab vedotin (Fast Track) and other solid tumours",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 500,
+     "approvalPct": 8,
+     "rNPVUSDm": -21,
+     "share": 0,
+     "peakSalesBasis": "My estimate: urothelial cancer after enfortumab vedotin is a small later-line setting, so $500M assumes some use beyond it. No market study opened"
+    }
+   ],
+   "analystTargetUSD": 17,
+   "thesis": "Avenzo is a San Diego cancer drug developer that became listed on 20 Nov 2026 by merging into Rallybio; it has four in-licensed drugs in Phase 1/2: selective CDK4 and CDK2 inhibitors for HR+/HER2- breast cancer and two bispecific antibody-drug conjugates. The value rests on about $331M of pro forma cash (runway guided into late 2028) and on early response data that have not yet been tested in Phase 2 or randomized studies.",
+   "whyCheap": "It is not cheap on these inputs: the financing that closed with the merger was priced at about $4.99 a share and the stock is roughly 50% above that. All four drugs are in Phase 1, licensed from Chinese originators without Greater China rights, and behind larger rivals (Pfizer and BeOne in selective CDK4, BMS/SystImmune in EGFR/HER3 conjugates).",
+   "keyRisk": "Response rates seen in a few dozen Phase 1 patients do not hold up in larger studies, or competitors already in Phase 3 reach the market years earlier.",
+   "nextCatalyst": "AVZO-023 Phase 1 poster at the San Antonio Breast Cancer Symposium on 9 Dec 2026 (headline data released 24 Nov); then AVZO-1418 Phase 2 start mid-2027 and Phase 1 updates for the triplet, AVZO-1418 and AVZO-103 in 2H 2027",
+   "nextCatalystDate": "2026-12-09",
+   "confidence": "medium",
+   "unverified": "Whether the 208,336 legacy Rallybio pre-funded warrants are still outstanding; the closing share count is the company's estimate; option grants under the 2026 plan beyond the four executives' 7.86M at $4.19; cash after 30 Sep 2026 (the pro forma is as of that date); peak sales, launch years and development costs are my rough estimates; the $17 mean target is stockanalysis.com's figure (shown with a $16 to $18 range, although one of the three listed brokers has $14); what drove the 4 to 7 Dec rise beyond the items listed. The company presentation was a PDF I could not read.",
+   "flags": [],
+   "sources": [
+    {
+     "name": "8-K filed 25 Nov 2026 (merger closing, share count, licence terms)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039d8k.htm"
+    },
+    {
+     "name": "Pro forma combined financial information, Exhibit 99.2",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039dex992.htm"
+    },
+    {
+     "name": "Avenzo financial statements at 30 Sep 2026, Exhibit 99.4",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039dex994.htm"
+    },
+    {
+     "name": "Proxy statement/prospectus (424B3) of 15 Oct 2026 (business, patents, cash flows)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526422924/d71655d424b3.htm"
+    }
+   ],
+   "deep": true,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "LGND",
@@ -17653,7 +18844,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ETON",
@@ -17713,7 +18906,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "DMRA",
@@ -17767,8 +18962,10 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/dmra/statistics/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BBTX",
@@ -17833,7 +19030,76 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "PALI",
+   "name": "Palisade Bio, Inc.",
+   "businessType": "clinical-stage developer",
+   "profile": "clinical_stage",
+   "price": 1.22,
+   "marketCapUSDm": 265,
+   "cashUSDm": 113.6,
+   "debtUSDm": 0,
+   "evUSDm": 151,
+   "netCashPct": 0.4288410721026803,
+   "quarterlyBurnUSDm": 11.8,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 0.5017970766828602,
+   "gap": -0.5886909207517539,
+   "pipelineUSDm": -5,
+   "otherUSDm": 0,
+   "drugs": [
+    {
+     "drug": "PALI-2108 (oral PDE4 inhibitor prodrug activated in the lower gut)",
+     "indication": "Moderately to severely active ulcerative colitis",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 1000,
+     "approvalPct": 18,
+     "rNPVUSDm": -5,
+     "share": 0,
+     "peakSalesBasis": "My estimate: about a tenth of the eight-major-market ulcerative colitis drug market, which the company's 10-K puts above $9.5B by 2031, for a once-daily oral drug used before or alongside biologics."
+    }
+   ],
+   "analystTargetUSD": 8.7,
+   "thesis": "Palisade Bio is a single-drug company developing PALI-2108, an oral PDE4 inhibitor prodrug that gut bacteria activate in the lower intestine, licensed from Giiant Pharma. The value rests on the 204-patient ASCENTRA-UC Phase 2b in ulcerative colitis (topline Q4 2027), with $113.6M of cash meant to fund that and an open-label Crohn's disease study (readout Q1 2028).",
+   "whyCheap": "The readouts are a year or more away and the efficacy evidence so far comes from two open-label cohorts of five patients each. The October 2025 offering at $0.70 added 113M shares and 84M pre-funded warrants, and analysts lowered targets after the Q3 update on 10 Nov 2026.",
+   "keyRisk": "One molecule with no placebo-controlled efficacy data yet; a failed Phase 2b would leave little besides the remaining cash.",
+   "nextCatalyst": "ASCENTRA-UC Phase 2b 12-week induction topline, expected Q4 2027 (Crohn's Phase 2a enrolment due to start Q1 2027)",
+   "nextCatalystDate": "2027-12-31",
+   "confidence": "medium",
+   "unverified": "The royalty and milestone terms owed to Giiant are redacted in the filings; the five-point margin deduction is an assumption. Patent expiry for PALI-2108 is not stated (US and international applications pending, a Japanese patent granted in December 2025), so loss of exclusivity is set at about launch plus 12 years, 2044, not at a patent date. Warrants other than pre-funded, options and stock units were not found, so there is no diluted count; the 10-K counted 248.5M shares and convertible securities at 31 Dec 2025, against 217.1M shares and pre-funded warrants now. The 4.8M shares issued between 30 Sep and 6 Nov 2026, and any cash from them, are unexplained. Why the shares fell from about $2 in September to under $1 in late November was not established.",
+   "flags": [
+    "basic shares used (no diluted count found)"
+   ],
+   "sources": [
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026 (cover share count, pre-funded warrants, balance sheet, cash flow)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1357459/000135745926000024/pali-20260930.htm"
+    },
+    {
+     "name": "Third quarter 2026 results press release, 10 Nov 2026 (8-K exhibit 99.1)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1357459/000135745926000025/pali-ex99_1.htm"
+    },
+    {
+     "name": "10-K for 2025 (licence, Phase 1 results, October 2025 offering)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1357459/000135745926000004/pali-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07845487: ASCENTRA-UC Phase 2, recruiting, 204 patients",
+     "date": "",
+     "url": "https://clinicaltrials.gov/study/NCT07845487"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "OPK",
@@ -17893,7 +19159,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RCUS",
@@ -17960,8 +19228,10 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/rcus/statistics/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ANRO",
@@ -18021,7 +19291,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ANTX",
@@ -18081,7 +19353,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "XNCR",
@@ -18166,7 +19440,106 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "OABI",
+   "name": "OmniAb, Inc.",
+   "businessType": "platform or royalty",
+   "profile": "clinical_stage",
+   "price": 4.92,
+   "marketCapUSDm": 718,
+   "cashUSDm": 64.2,
+   "debtUSDm": 0,
+   "evUSDm": 653,
+   "netCashPct": 0.08946488294314381,
+   "quarterlyBurnUSDm": 0,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 1.862723922605594,
+   "gap": -0.6213975767061801,
+   "pipelineUSDm": 202,
+   "otherUSDm": 5,
+   "drugs": [
+    {
+     "drug": "IMVT-1402 (imeroprubart, anti-FcRn antibody; HanAll Biopharma / Immunovant) - myasthenia gravis and CIDP",
+     "indication": "Generalized myasthenia gravis (Phase 3) and chronic inflammatory demyelinating polyneuropathy (Phase 2b)",
+     "stage": "Phase 3",
+     "peakSalesUSDm": 1500,
+     "approvalPct": 60,
+     "rNPVUSDm": 72,
+     "share": 0.3574867546472836,
+     "peakSalesBasis": "My estimate. Vyvgart, the first FcRn antibody approved in these diseases, sold $4.53bn across all its uses in the first nine months of 2026 ($1.72bn in Q3, about $6.9bn annualised); IMVT-1402 would launch several years after it as a later entrant, so I take about a fifth of Vyvgart's current annualised sales."
+    },
+    {
+     "drug": "IMVT-1402 (imeroprubart) - Graves' disease",
+     "indication": "Graves' disease in adults",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 2500,
+     "approvalPct": 35,
+     "rNPVUSDm": 68,
+     "share": 0.3355645879801777,
+     "peakSalesBasis": "My estimate. No FcRn antibody is approved in Graves' disease. Analogue: Vyvgart at about $6.9bn of annualised sales (Q3 2026 x 4); I take a little over a third of that for the first FcRn antibody in a disease without a targeted therapy. Patient numbers were not sourced."
+    },
+    {
+     "drug": "Precemtabart tocentecan (M9140, anti-CEACAM5 antibody-drug conjugate; Merck KGaA)",
+     "indication": "Metastatic colorectal cancer after earlier systemic therapies, alone or with bevacizumab",
+     "stage": "Phase 3",
+     "peakSalesUSDm": 1000,
+     "approvalPct": 45,
+     "rNPVUSDm": 31,
+     "share": 0.15408578019497957,
+     "peakSalesBasis": "My estimate, not sourced: a first antibody-drug conjugate for third-line colorectal cancer if it beats trifluridine/tipiracil plus bevacizumab in the Phase 3. The pan-tumour study in gastric, lung and pancreatic cancer is not included."
+    },
+    {
+     "drug": "TEV-'408 (TEV-53408, anti-IL-15 antibody; Teva)",
+     "indication": "Celiac disease and non-segmental vitiligo",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 2000,
+     "approvalPct": 25,
+     "rNPVUSDm": 31,
+     "share": 0.1528628771775591,
+     "peakSalesBasis": "Teva's own peak-sales estimates, as cited on OmniAb's Q1 2026 call, are $1bn in vitiligo and $1.5bn to $2bn in celiac disease; I take $2bn for the two together, a cut of a fifth to a third from the sponsor's figures."
+    }
+   ],
+   "analystTargetUSD": 8.33,
+   "thesis": "OmniAb licenses antibody-discovery technology (transgenic animals and screening tools) to 111 partners in return for licence and service fees, milestones and royalties that are typically in the low- to mid-single digits; partners have 34 OmniAb-derived antibodies in the clinic or approved. The value rests on future royalties on partners' drugs, above all Immunovant's anti-FcRn antibody IMVT-1402, because royalty revenue today is only about $1.1M a year and the platform's other revenue does not cover its costs.",
+   "whyCheap": "Not obviously cheap. The shares rose from a one-year low of $1.36 (the August 2025 private placement was priced at $1.40) to about $5 after milestone payments more than tripled first-half 2026 revenue, three guidance raises, and the August 2026 ion-channel collaboration with Eli Lilly ($12.5M upfront, up to $370M in milestones), on which the stock was up 21% in early trading on 17 Aug 2026. The price now rests on royalty streams that have not started.",
+   "keyRisk": "The royalty rates are small and undisclosed (portfolio average about 3.4%), the best-known OmniAb-derived drug, Tecvayli, pays no royalty, and the largest potential stream, IMVT-1402, has no registrational data before 2027, while the company spends about $50M of cash a year.",
+   "nextCatalyst": "Q4 2026 results and 2027 guidance, expected early March 2027 (date not announced; last year 4 March). The larger events are Immunovant's IMVT-1402 toplines in Graves' disease and myasthenia gravis, guided for calendar 2027.",
+   "nextCatalystDate": "2027-03-04",
+   "confidence": "low",
+   "unverified": "Royalty rates are not disclosed for any of the four entries: 3% is my point inside the company's stated range (low- to mid-single digits; portfolio average about 3.4% per the Q1 2026 call transcript), and older contracts such as these may sit below the average. OmniAb's slide deck of May 2025 lists these drugs as having downstream economics but does not say, drug by drug, whether that means royalties or only milestones. Milestone amounts per drug are not disclosed and are set to zero; the $350M figure for remaining milestones on clinical programmes comes from a summary of the call transcript. All four peak-sales figures are my estimates; the Vyvgart sales used as the analogue come from a search result quoting argenx's 6-K, which I did not open. Not found or not checked: Immunovant's second-half 2026 update on the rheumatoid arthritis study; the detail of batoclimab's thyroid eye disease Phase 3 results; whether shares were sold under the $100M at-the-market programme after 23 Oct 2026. Diluted share count not computed. Analyst target from stockanalysis.com (seven analysts).",
+   "flags": [
+    "basic shares used (no diluted count found)"
+   ],
+   "sources": [
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026 (cover share count, cash, earnout shares, royalty terms)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1846253/000184625326000051/oabi-20260930.htm"
+    },
+    {
+     "name": "Q3 2026 results release, 30 Oct 2026 (guidance, Lilly deal, partner programmes)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1846253/000184625326000049/a2026q3ex991.htm"
+    },
+    {
+     "name": "Ligand release of 24 Aug 2022, Form 425 (the J&J licence pays no royalties on Tecvayli)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1846253/000110465922094075/tm2224508d2_425.htm"
+    },
+    {
+     "name": "OmniAb Q1 2026 earnings call transcript (average contracted royalty about 3.4%)",
+     "date": "",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/08/omniab-oabi-q1-2026-earnings-transcript/"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "TNGX",
@@ -18230,8 +19603,10 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/tngx/statistics/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ASPE",
@@ -18286,7 +19661,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "RXRX",
@@ -18360,8 +19737,10 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/rxrx/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "OBX",
@@ -18416,7 +19795,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ELVN",
@@ -18481,7 +19862,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TRAX",
@@ -18561,7 +19944,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CRVS",
@@ -18626,7 +20011,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "NVCT",
@@ -18691,7 +20078,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PBLS",
@@ -18761,7 +20150,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "LYCA",
@@ -18831,7 +20222,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "AMPH",
@@ -18901,7 +20294,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "PRME",
@@ -18965,8 +20360,95 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/prme/statistics/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "ORKA",
+   "name": "Oruka Therapeutics, Inc.",
+   "businessType": "clinical-stage developer",
+   "profile": "clinical_stage",
+   "price": 99.62,
+   "marketCapUSDm": 8109,
+   "cashUSDm": 1206.6,
+   "debtUSDm": 0,
+   "evUSDm": 6903,
+   "netCashPct": 0.14879579731412856,
+   "quarterlyBurnUSDm": 44.3,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 29.304374226459043,
+   "gap": -0.705838443821933,
+   "pipelineUSDm": 1381,
+   "otherUSDm": 0,
+   "drugs": [
+    {
+     "drug": "ORKA-001 (half-life-extended IL-23p19 antibody)",
+     "indication": "Moderate-to-severe plaque psoriasis",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 4000,
+     "approvalPct": 35,
+     "rNPVUSDm": 1054,
+     "share": 0.762883262100031,
+     "peakSalesBasis": "My estimate: about 18% of what the two leading IL-23 antibodies sold in 2025 (Skyrizi $17.5bn and Tremfya $5.2bn, all uses), earned by once- or twice-yearly dosing and higher complete-clearance rates; held back because those figures include bowel disease, an oral IL-23 drug is already sold and IL-23 biosimilars are likely in the 2030s."
+    },
+    {
+     "drug": "ORKA-002 (half-life-extended IL-17A/F antibody)",
+     "indication": "Moderate-to-severe plaque psoriasis and psoriatic arthritis",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 2000,
+     "approvalPct": 25,
+     "rNPVUSDm": 244,
+     "share": 0.1763986769128105,
+     "peakSalesBasis": "My estimate from the one approved IL-17A/F antibody: Bimzelx sold EUR 2.22bn ($2.6bn) in 2025, about 53% of it in psoriasis, and is still growing fast; ORKA-002 is assumed to reach a little more than today's psoriasis part of that as a later entrant with less frequent dosing."
+    },
+    {
+     "drug": "ORKA-002 (half-life-extended IL-17A/F antibody), hidradenitis suppurativa",
+     "indication": "Moderate-to-severe hidradenitis suppurativa",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 1200,
+     "approvalPct": 20,
+     "rNPVUSDm": 84,
+     "share": 0.06071806098715835,
+     "peakSalesBasis": "My estimate: about half of Bimzelx's 2025 sales ($2.6bn) came from uses other than psoriasis, with hidradenitis the newest and fastest growing; a later entrant with 12-weekly dosing is assumed to take roughly $1.2bn of a market that is still expanding."
+    }
+   ],
+   "analystTargetUSD": 156.17,
+   "thesis": "Oruka develops long-acting antibodies against proven psoriasis targets, aiming at dosing once or twice a year. The value rests on ORKA-001 (IL-23p19), which cleared skin completely in 61% to 64% of patients at Week 16 in two placebo-controlled Phase 2 trials and in 71% at Week 28 after only two doses, with $1.2bn of cash to fund Phase 3 from 1H 2027.",
+   "whyCheap": "It is not priced as cheap: the shares are about four times their 52-week low ($25.23; high $115.52) after the EVERLAST-A and EVERLAST-B results, and a market value of about $8.1bn on the full share count already assumes ORKA-001 takes a large part of the IL-23 market. On the tracker's Phase 2 odds the model value comes out far below the price.",
+   "keyRisk": "Phase 3 has not started, once-yearly maintenance is unproven until 52-week data, and ORKA-001 would reach the market around 2030 against Skyrizi, Tremfya, an oral IL-23 drug and, later, IL-23 biosimilars.",
+   "nextCatalyst": "EVERLAST-A 52-week data for ORKA-001 (durability after two doses), expected December 2026; ORKA-002 psoriasis Week 16 data in 1Q 2027",
+   "nextCatalystDate": "2026-12-31",
+   "confidence": "medium",
+   "unverified": "Pre-funded warrant and Series B preferred counts are as of 30 Sep 2026 while the cover count is 31 Oct 2026, so up to 0.6M shares could be counted twice if any were exercised or converted in October. At-the-market sales after 30 Sep 2026 (and the cash from them) were not found. The diluted count uses the aggregate weighted-average option price ($23.12). Not found: the exact Paragon royalty rate, whether the product that is sold will carry the Halozyme royalty, the Phase 3 design and dosing interval, any filing timetable, and patent expiry (loss of exclusivity is taken as 12 years from approval). The placebo response in EVERLAST-A before crossover was not in the release read. Peak sales, launch years and development costs are my estimates; the ORKA-001 cost is set above the tracker's usual Phase 2 range because a psoriasis Phase 3 programme is large. No 52-week EVERLAST-A release had appeared by 8 Dec 2026 on the SEC filing list or the StockAnalysis news feed. The 2025 sales figures used as analogues (Skyrizi, Tremfya, Bimzelx) come from search-result summaries of trade-press articles, not from company reports, and the oral IL-23 drug on the market is taken from the tracker's own Protagonist record.",
+   "flags": [],
+   "sources": [
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026 (filed 9 Nov 2026)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026117518/ea0304345-10q_oruka.htm"
+    },
+    {
+     "name": "Third quarter 2026 results press release, 9 Nov 2026 (Finviz copy)",
+     "date": "",
+     "url": "https://finviz.com/news/419444/oruka-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "EVERLAST-B Week 16 results press release, 26 Oct 2026 (Finviz copy)",
+     "date": "",
+     "url": "https://finviz.com/news/407561/oruka-therapeutics-announces-positive-week-16-results-for-orka-001-from-the-ongoing-everlast-b-trial-in-moderate-to-severe-psoriasis"
+    },
+    {
+     "name": "StockAnalysis ORKA forecast (mean analyst target, 13 analysts)",
+     "date": "",
+     "url": "https://stockanalysis.com/stocks/orka/forecast/"
+    }
+   ],
+   "deep": true,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "CTY",
@@ -19031,7 +20513,86 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "AXGN",
+   "name": "Axogen, Inc.",
+   "businessType": "commercial-stage biotech",
+   "profile": "commercial_stage",
+   "price": 63.03,
+   "marketCapUSDm": 3765,
+   "cashUSDm": 348.1,
+   "debtUSDm": 0,
+   "evUSDm": 3417,
+   "netCashPct": 0.0924617509562261,
+   "quarterlyBurnUSDm": 0,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 15.79480972221919,
+   "gap": -0.7494080640612535,
+   "pipelineUSDm": 901,
+   "otherUSDm": -205,
+   "drugs": [
+    {
+     "drug": "Avance (acellular nerve allograft-arwx)",
+     "indication": "Surgical repair of peripheral nerve discontinuities in adults and children aged one month or older: sensory nerve gaps of 25 mm or less (traditional approval); sensory gaps over 25 mm and mixed and motor nerves (accelerated approval)",
+     "stage": "Approved",
+     "peakSalesUSDm": 400,
+     "approvalPct": 100,
+     "rNPVUSDm": 517,
+     "share": 0.5743974150191641,
+     "peakSalesBasis": "My estimate: about 2.2 times today's run-rate of about $182M, reached around 2032 and held to the end of exclusivity. It corresponds to total company sales, growing from the $283M organic 2026 guidance at a rate that fades from the high teens to single digits, of about $650M to $700M, roughly 12% of the company's own estimate of a US market of at least $5.6B (about 5% today), with Avance kept at 60% of the total. Consensus revenue for 2027 is $373M for the whole company"
+    },
+    {
+     "drug": "Axoguard nerve connectors, protectors and caps, Avive+ and NerveTape (devices and a tissue membrane)",
+     "indication": "Connecting, protecting and capping peripheral nerves and sutureless nerve repair, used with or instead of a graft in the same operations; cleared or marketed as devices and human tissue, not licensed drugs",
+     "stage": "Approved",
+     "peakSalesUSDm": 330,
+     "approvalPct": 100,
+     "rNPVUSDm": 383,
+     "share": 0.4256025849808359,
+     "peakSalesBasis": "My estimate: the same 2.2 times multiple as Avance applied to a pro forma run-rate of about $149M (40% of Q3 2026 revenue x 4 = $121M, plus NerveTape at the 'at least $7M' guided for Q4 2026 x 4 = $28M), reached around 2032. These products are used in the same operations as Avance, and NerveTape now goes through a much larger sales force"
+    }
+   ],
+   "analystTargetUSD": 60.09,
+   "thesis": "Axogen sells Avance, a processed human nerve graft that the FDA licensed as a biologic on 3 Dec 2025 (the company calls it the only implantable biologic indicated for peripheral nerve discontinuities), together with nerve connectors, protectors and (since 1 Oct 2026) the NerveTape sutureless repair device, to surgeons through its own US sales force. Revenue is growing about 26% (2026 guidance at least $290M) at a 74% to 75% gross margin with no debt, so the value rests on how long surgical nerve repair keeps growing at that pace and on how much operating margin appears as it does: operating income was $1.0M in Q3 2026 and negative over the last four quarters.",
+   "whyCheap": "It is not obviously cheap. The shares have more than doubled from a one-year low of $28.55 (the January 2026 offering was priced at $31.00, the September one at $42.50) as growth rose from 20% in 2025 to 26% in Q3 2026, revenue guidance was raised with each quarterly report (from at least 18% in February to at least 29%, or 26% organic, in October), the Oberland loan was repaid, commercial insurance coverage of Avance reached about 96% of covered lives and Medicare hospital outpatient payment for the procedure rose about 40% from January 2026. At about 13.6 times trailing revenue net of the cash left after the BioCircuit purchase, and above the mean analyst target of $60.09, the price already assumes years of growth above 20% and a large rise in margins.",
+   "keyRisk": "Growth slowing from the mid-20s, or operating margin failing to rise from about 1%, would undercut a price of about 13.6 times revenue; and the FDA could narrow or withdraw the accelerated-approval uses of Avance (sensory gaps over 25 mm, mixed and motor nerves) if the Nerve-RESTORE confirmatory study against autograft (178 patients, recruiting since June 2026, due by 5 Dec 2030) fails or slips, with Avance about 60% of revenue.",
+   "nextCatalyst": "Q4 and full-year 2026 results with the first 2027 guidance including BioCircuit, about late February 2027 (preliminary revenue came in mid-January last year)",
+   "nextCatalystDate": "2027-02-23",
+   "confidence": "medium",
+   "unverified": "Sales by product are not reported: the 60% share for Avance is from the 2025 10-K and may have moved in 2026 (breast grew fastest), so both assets' current sales are estimates, as are peak sales and margins (not reported by product). The 12 years of exclusivity to 3 Dec 2037 is the company's stated belief, not checked against the FDA Purple Book; a copy of a processed human-tissue graft may be harder to make and license than that date suggests, so sales could last longer than the model allows, while a rival graft with its own full BLA would not be blocked by it. I did not open the FDA approval letter, so I cannot confirm that Nerve-RESTORE (mixed and motor nerves with gaps over 25 mm; it excludes sensory-only repairs) is the only required confirmatory study or that it covers the long sensory-gap use. That the licensed-biologic version of Avance went on sale early in Q2 2026 is the 10-K's expectation, not confirmed in a later filing. Option and stock-unit balances at 30 Sep 2026 are not disclosed, so the diluted count leans on the company's Q3 earnings-per-share calculation. The final BioCircuit price after adjustments, NerveTape's past sales and its regulatory file were not found (the company calls it FDA-cleared). The 9 Nov 2026 prostate presentation is filed as images and was not read. The date of the one-year low and first-sale years of the Axoguard products were not checked; the results date is approximate.",
+   "flags": [
+    "share count 11% away from the market cap"
+   ],
+   "sources": [
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000108/axgn-20260930.htm"
+    },
+    {
+     "name": "Press release of 28 Oct 2026 (Q3 2026 results and raised 2026 guidance)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000106/ex991axgnearningsreleaseda.htm"
+    },
+    {
+     "name": "10-K for 2025 (BLA terms, confirmatory study, Avance share of revenue, exclusivity, share awards)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000031/axgn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07657182 (Nerve-RESTORE confirmatory study)",
+     "date": "",
+     "url": "https://clinicaltrials.gov/study/NCT07657182"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "ABCL",
@@ -19090,8 +20651,10 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/abcl/statistics/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ERAS",
@@ -19166,7 +20729,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "CBIO",
@@ -19232,7 +20797,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ALVO",
@@ -19305,7 +20872,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SRZN",
@@ -19353,7 +20922,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ABUS",
@@ -19423,7 +20994,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "ANL",
@@ -19487,8 +21060,10 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/anl/statistics/"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SYRE",
@@ -19567,8 +21142,10 @@ window.BT.value = {
      "url": "https://www.sec.gov/Archives/edgar/data/0001636282/000163628226000132/spyre-20260930xexx991pd.htm"
     }
    ],
-   "deep": false,
-   "triage": null
+   "deep": true,
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "SANA",
@@ -19628,7 +21205,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "NBTX",
@@ -19693,7 +21272,86 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "ABSI",
+   "name": "Absci Corporation",
+   "businessType": "clinical-stage developer",
+   "profile": "clinical_stage",
+   "price": 10.85,
+   "marketCapUSDm": 1874,
+   "cashUSDm": 173.7,
+   "debtUSDm": 0.1,
+   "evUSDm": 1700,
+   "netCashPct": 0.09264596008111858,
+   "quarterlyBurnUSDm": 29.5,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 1.5142182205476291,
+   "gap": -0.8604407170002185,
+   "pipelineUSDm": 117,
+   "otherUSDm": 0,
+   "drugs": [
+    {
+     "drug": "ABS-201 (long-acting anti-prolactin receptor antibody)",
+     "indication": "Pattern hair loss (androgenetic alopecia)",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 2000,
+     "approvalPct": 10,
+     "rNPVUSDm": 120,
+     "share": 1,
+     "peakSalesBasis": "My estimate: about 400,000 US patients paying roughly $4,000 a year for four to six injections, plus a quarter more outside the US. Hair-loss drugs are mostly paid out of pocket; the tracker's entry for the nearest late-stage rival (Veradermics' oral minoxidil) carries $2.0bn across men and women."
+    },
+    {
+     "drug": "ABS-201 (long-acting anti-prolactin receptor antibody), endometriosis",
+     "indication": "Endometriosis-associated pain",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 1000,
+     "approvalPct": 8,
+     "rNPVUSDm": -2,
+     "share": 0,
+     "peakSalesBasis": "My estimate: about 80,000 US women with surgically diagnosed moderate-to-severe pain on a non-hormonal injectable at roughly $10,000 a year net, plus a quarter more outside the US; set low because the disease has been a hard market for new drugs (my judgement, not checked against sales figures)."
+    }
+   ],
+   "analystTargetUSD": 15.18,
+   "thesis": "Absci started as an AI antibody-design platform selling drug-creation deals and is now in effect a one-drug clinical company: ABS-201, its own long-acting antibody against the prolactin receptor, is in a Phase 1/2a study for pattern hair loss, with endometriosis to follow. The value rests on whether ABS-201 regrows hair in the first proof-of-concept readouts; the platform deals bring in about $1.5M a year.",
+   "whyCheap": "It is not priced as cheap: the shares went from a 52-week low of $2.24 to $10.85 after the June 2026 interim Phase 1 data and ahead of the December 2026 hair-growth readout, so about $1.9bn rests on a Phase 1 drug with no efficacy data in people yet. On the tracker's Phase 1 odds the model value comes out far below the price.",
+   "keyRisk": "The 13-week interim in December 2026 or the 26-week data in early 2027 may show little or no hair growth, which would remove most of what the market is paying for.",
+   "nextCatalyst": "ABS-201 HEADLINE interim 13-week proof-of-concept data in pattern hair loss, expected December 2026 (full 26-week data in early 2027)",
+   "nextCatalystDate": "2026-12-31",
+   "confidence": "medium",
+   "unverified": "Whether ABS-201 carries any licensor royalty (none found in the parts of the 10-Q read) and its patent expiry (loss of exclusivity taken as 12 years from approval). The size and sex mix of the multiple-dose cohorts in HEADLINE that will give the hair-growth data (the trial enrols up to 227 participants in all). Shares sold under the at-the-market programme after 30 Sep 2026. Absci's investor site refused the fetch, so the finding that no interim data had been released by 8 Dec 2026 rests on the SEC filing list and the StockAnalysis news feed. The diluted count uses the aggregate weighted-average option price ($3.44), so any options above $10.85 are not separated out. Peak sales, launch years and development costs are my estimates; the company hopes to go straight from Phase 1/2a to Phase 3 in hair loss, which would bring the launch forward.",
+   "flags": [
+    "share count 11% away from the market cap"
+   ],
+   "sources": [
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026 (filed 12 Nov 2026)",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000152/absi-20260930.htm"
+    },
+    {
+     "name": "Third quarter 2026 results press release, 12 Nov 2026 (Finviz copy)",
+     "date": "",
+     "url": "https://finviz.com/news/421520/absci-reports-business-updates-and-third-quarter-2026-financial-and-operating-results"
+    },
+    {
+     "name": "StockAnalysis ABSI overview and news feed (headlines to 8 Dec 2026, 52-week range)",
+     "date": "",
+     "url": "https://stockanalysis.com/stocks/absi/"
+    },
+    {
+     "name": "StockAnalysis ABSI forecast (mean analyst target, 12 analysts)",
+     "date": "",
+     "url": "https://stockanalysis.com/stocks/absi/forecast/"
+    }
+   ],
+   "deep": true,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "VCRE",
@@ -19748,7 +21406,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TTRX",
@@ -19808,7 +21468,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "TVGN",
@@ -19863,7 +21525,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "GALT",
@@ -19913,7 +21577,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "BHC",
@@ -19986,7 +21652,76 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
+  },
+  {
+   "ticker": "VRXA",
+   "name": "Veraxa Biotech AG",
+   "businessType": "clinical-stage developer",
+   "profile": "clinical_stage",
+   "price": 1.87,
+   "marketCapUSDm": 264,
+   "cashUSDm": 22.5,
+   "debtUSDm": 9.25,
+   "evUSDm": 251,
+   "netCashPct": 0.05011346444780636,
+   "quarterlyBurnUSDm": 3.1,
+   "balanceSheetDate": "2025-12-31",
+   "perShare": 0,
+   "gap": -1,
+   "pipelineUSDm": -17,
+   "otherUSDm": -18.25,
+   "drugs": [
+    {
+     "drug": "VXA-102 (BiTAC conditionally active T-cell engager)",
+     "indication": "Solid tumours (target and first indication not disclosed in the sources read)",
+     "stage": "Preclinical",
+     "peakSalesUSDm": 1000,
+     "approvalPct": 5,
+     "rNPVUSDm": -17,
+     "share": 0,
+     "peakSalesBasis": "My estimate: a placeholder of $1B for a solid-tumour T-cell engager whose target and indication are not disclosed."
+    }
+   ],
+   "analystTargetUSD": null,
+   "thesis": "Veraxa is a preclinical antibody company, listed since June 2026 through a merger with a shell, built on its BiTAC technology for conditionally active T-cell engagers and antibody-drug conjugates. Any value rests on the lead T-cell engager VXA-102 reaching the clinic (IND or CTA readiness is targeted for the beginning of 2028) and on partnering deals, against a thin balance sheet.",
+   "whyCheap": "It is not priced as cheap: $1.87 a share is a market cap of about $264M for a company with no drug in the clinic and roughly no net cash. The shares are far below their level after listing (the one-year high is above $24), following the redemption of about $273M of the shell's cash and a deal funded by a secured note instead.",
+   "keyRisk": "Financing: $9.25M of secured debt is due by 31 Dec 2026 and several years of preclinical and early clinical work are unfunded, which points to heavy share issuance before the lead drug has any human data.",
+   "nextCatalyst": "Remaining $9.25M of the senior secured note due by 31 Dec 2026 (VXA-102 IND or CTA readiness is targeted for the beginning of 2028)",
+   "nextCatalystDate": "2026-12-31",
+   "confidence": "low",
+   "unverified": "No 2026 balance sheet is on EDGAR. Cash is the pro forma CHF 17.9M at 31 Dec 2025, which assumes the June 2026 merger and note had already closed, converted at $1.262 per franc, the rate implied by the prospectus's own figures (CHF 19.1M = $24.1M). Current cash is unknown and probably lower: eleven months of spending are not reflected, and neither is anything raised since. The 6-K gives $10.0M prepaid and $9.25M remaining but does not say how the note fell from $27.5M to $19.25M before that; if the $8.25M was settled in shares, not cash, cash is higher than assumed but the share count is higher too. Use of the $50M Lincoln Park equity line is unknown, and the share count is not confirmed after 10 Aug 2026. Debt leaves out other pro forma indebtedness (CHF 1.0M of related-party notes and about CHF 5.8M I could not identify). Quarterly burn is 2025's operating cash outflow (CHF 9.9M) divided by four; 2026 is probably higher. Employee options and stock units were not found, so there is no diluted count. Peak sales, margin and cost for VXA-102 are placeholders. No analyst target was looked up. The auditor is changing (BDO resigned; KPMG proposed), and the parent Xlife Sciences is named only in press coverage.",
+   "flags": [
+    "basic shares used (no diluted count found)"
+   ],
+   "sources": [
+    {
+     "name": "Prospectus dated 10 Aug 2026 (Form F-1, filed as 424B5): share count, pro forma cash, 2025 results, senior secured note, pipeline",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626008548/veraxabiotech_424b5.htm"
+    },
+    {
+     "name": "6-K filed 1 Dec 2026: note prepayment, payoff by 31 Dec 2026, warrant exchange",
+     "date": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/2079109/000182912626012974/veraxabiotechag_6k.htm"
+    },
+    {
+     "name": "Company pipeline and partnering update of 6 Jul 2026 (copy on Quiver Quantitative)",
+     "date": "",
+     "url": "https://www.quiverquant.com/news/VERAXA+Biotech+AG+Provides+Pipeline+and+Partnering+Update%2C+Advances+BiTAC+Development+Strategy"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT02789254: FLYSYN (now VXA-901) Phase 1/2, sponsored by Synimmune, completed 2021",
+     "date": "",
+     "url": "https://clinicaltrials.gov/study/NCT02789254"
+    }
+   ],
+   "deep": false,
+   "triage": null,
+   "priceDate": "2026-12-07",
+   "addedOn": "2026-12-08"
   },
   {
    "ticker": "VOGX",
@@ -20026,7 +21761,9 @@ window.BT.value = {
     }
    ],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   },
   {
    "ticker": "KRSA",
@@ -20061,7 +21798,9 @@ window.BT.value = {
    ],
    "sources": [],
    "deep": false,
-   "triage": null
+   "triage": null,
+   "priceDate": null,
+   "addedOn": null
   }
  ],
  "excluded": [
@@ -20094,6 +21833,16 @@ window.BT.value = {
    "ticker": "SLBT",
    "name": "SL Science Holding Limited",
    "reason": "Mainly sells cosmetic skin and scalp care products and research services; not a branded prescription drug business."
+  },
+  {
+   "ticker": "LNTH",
+   "name": "Lantheus Holdings, Inc.",
+   "reason": "Agreed on 3 Aug 2026 to be acquired by Curium for $102.50 a share in cash plus a non-tradeable contingent value right of up to $12.00; stockholders approved on 14 Oct 2026 and the shares trade just under the cash price."
+  },
+  {
+   "ticker": "ARTV",
+   "name": "Artiva Biotherapeutics, Inc.",
+   "reason": "Shell in wind-down: on 27 Oct 2026 Artiva halted all development of AlloNK (AB-101), its only clinical programme, is cutting about 94% of its staff and is reviewing a merger, a sale or a liquidation, so there is no drug left to value. It held $319M of cash at 30 Sep 2026 against a market value of about $213M, before wind-down costs the company puts at $27M to $35M."
   }
  ]
 };

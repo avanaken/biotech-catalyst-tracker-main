@@ -1,0 +1,1062 @@
+{
+ "ticker": "CLDX",
+ "name": "Celldex Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Hampton, New Jersey",
+ "website": "https://www.celldex.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. Celldex's EDGAR file since 1 Jan 2025 (checked 8 Dec 2026) holds no Schedule 13D, tender-offer schedule, merger proxy or Form 425, and no 8-K has been filed since the results 8-K of 5 Nov 2026. A plaintiffs' law firm notice of 12 Oct 2026 is a solicitation that names no action. No other company holds rights in barzolvolimab or CDX-622. The chief financial officer retires about 31 Mar 2027 and a successor is being sought.",
+ "profile": "clinical_stage",
+ "oneLiner": "Celldex develops barzolvolimab, an antibody that removes mast cells by blocking the KIT receptor, for chronic hives: both Phase 3 trials in chronic spontaneous urticaria were positive on 22 Sep 2026 and a US filing is planned for 2027.",
+ "whyOnList": "Researched on request on 8 Dec 2026; the value screen had not picked it (the Nasdaq screener files Celldex under diagnostics, so the first pass missed it). At $31.41 the market cap is $2.47B, about $1.82B above cash of $650M, for a hives drug with two positive Phase 3 trials and a US filing planned for 2027. The model values the drugs at $1.16B and the shares at $22.42 (-29% against the price), or $16.92 after overhead and the raise a launch needs, so the price already assumes peak sales of about $2.0B to $2.5B in chronic spontaneous urticaria against the $1.25B modelled. The next 18 months turn on the 52-week safety data, the filing and the FDA's view of the label.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Dermatology"
+ ],
+ "market": {
+  "price": 31.41,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 2469.5,
+  "sharesBasicM": 78.62,
+  "sharesDilutedM": 80.6,
+  "sharesNote": "Basic: 78,545,051 shares at 28 Oct 2026 (10-Q cover) and about 78,561,886 at 31 Oct 2026 (Form S-3ASR), plus 58,815 from the chief financial officer's option exercise on 24 Nov 2026 (Form 4) = about 78.62M; $31.41 x 78.62M = $2,469M. No warrants, pre-funded warrants, restricted or performance stock units are outstanding (10-Q notes). Diluted adds options by the treasury method: 11,575,649 options at a weighted average exercise price of $27.98 at 30 Sep 2026. Using that one average understates dilution, because it nets options above the share price against those below it (it gives 1.26M net shares). The 10-Q's intrinsic value of $69.7M at the $32.41 quarter-end price implies 1.86M to 2.22M net shares at $31.41; I take about 2.0M after removing the options exercised since. Diluted = 78.62 + 2.0 = about 80.6M. Not counted: about 1.67M shares if the $52.5M Kolltan approval payment is made in stock at $31.41 (it is charged as a cost of the urticaria drug instead), and 3.5M shares still available for grant. The exact count cannot be computed because the company does not give options by exercise price.",
+  "cashUSDm": 650.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes or convertible debt on the 30 Sep 2026 balance sheet; total liabilities were $72.1M (payables $11.2M, accruals $46.6M, operating leases $9.9M, other $4.3M). Operating leases are left out of debt by the tracker's definition. Owed but not on the balance sheet: $52.5M to former Kolltan stockholders on the first FDA or EMA approval of barzolvolimab, in cash or stock at Celldex's election (counted in the urticaria drug's remaining cost, weighted by the approval odds), and to Yale a $3.0M sales milestone and a low single-digit royalty on barzolvolimab sales (counted in the margin).",
+  "quarterlyOpexUSDm": 82.3,
+  "runwayGuidance": "Q3 2026 release and 10-Q (5 Nov 2026): cash, equivalents and marketable securities of $650.3M are expected to fund planned operations through 2028; the 10-Q adds that paying the Kolltan milestone in cash could shorten this. Management said on 9 Nov 2026 that this takes the company up to the initial launch. Operating cash use was $188.0M in the nine months to 30 Sep 2026 (about $63M a quarter) and $210.9M in 2025. No dollar guidance for spending is given; the 10-Q says operating cash use and G&A are expected to rise as the company prepares to sell barzolvolimab.",
+  "ltmRevenueUSDm": 0.2,
+  "consensusPriceTargetUSD": 61.57,
+  "analystRatingSummary": "15 analysts (S&P Global data on stockanalysis.com, ratings updated 20 Nov 2026): 12 Strong Buy, 2 Buy, 1 Hold; mean target $61.57, median $62.50, range $29 to $100. Latest named targets, all dated 20 Nov 2026: Cantor $72, Wells Fargo $72, Stifel $68, Morgan Stanley $61, H.C. Wainwright $58 (cut from $64). Nasdaq.com shows 11 analysts and a mean of $66.36."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Federal tax losses of $842.9M (31 Dec 2025, after a Section 382 write-off) would shelter early profits; the tracker taxes all profit at 21% and does not value tax losses, so this is unvalued upside. Not valued for lack of data: the new barzolvolimab uses the company said it would name by the end of 2026 (none named as of 8 Dec 2026), CDX-637 (a TL1A x SCF bispecific, preclinical) and the older cancer antibodies (CDX-585, CDX-1140, varlilumab), which no longer appear in the 10-K. The Fall River plant makes early-stage material only. No royalty interests, listed stakes or priority review voucher found.",
+ "thesis": {
+  "bull": [
+   "Two randomized Phase 3 trials in 1,939 patients met the primary endpoint (p<.00001) and every key secondary endpoint at week 12 at both doses: the weekly urticaria activity score fell 8.3 to 9.8 points more than on placebo, and 42% to 46% of patients were completely free of hives and itch against 9% to 13% on placebo, rising to 45% to 54% at week 24.",
+   "On complete clearance it is level with the best of Xolair's three trials (34% to 44% at week 12) and above Dupixent (30% to 32%) and Rhapsido (28% to 31%), each in its own trials, and it worked in patients whom Xolair had failed (42% to 55% complete response against 9% to 15% on placebo), a group in which Dupixent missed its trial.",
+   "In Phase 2, 35% to 41% of patients were still completely clear seven months after the last dose, and dosing every eight weeks is the least frequent of any option.",
+   "Wholly owned worldwide with no partner, US exclusivity to about 2040, $650M of cash and no debt; a second use in cold urticaria and symptomatic dermographism is in Phase 3 after a positive 196-patient Phase 2.",
+   "The market for advanced hives drugs is growing: Novartis's oral Rhapsido reached more than 15,000 US patients and $101M of quarterly sales within a year of approval, and the payer policies read ask only for failure of antihistamines before any of the approved drugs."
+  ],
+  "bear": [
+   "Hair colour changed in 45% to 52% of treated patients by week 24 (4.5% on placebo), skin lightened in 10% to 11% and darkened in 9%, neutropenia was reported in 9% to 12%, taste was altered or dulled in 5% to 10%, and two cases of anaphylaxis judged probable followed the first dose. 16% of patients left the trials by week 24, about half of them for side effects. A boxed warning, as Xolair carries, is possible.",
+   "The effect on the main score was smaller than in Phase 2 (8.3 to 9.8 points against 12.6 to 13.4) and below the 10 points the trials were powered to detect. Across trials it is not clearly ahead of Xolair on that score or on complete clearance in patients new to advanced therapy, so its case rests on patients other drugs have failed and on how long the effect lasts.",
+   "It would be the fourth class to reach the market, about three years after Rhapsido (a pill with no boxed warning that already takes 26% of new-to-brand prescriptions) and after Xolair's first interchangeable biosimilar. At launch it must be injected in a clinic; an autoinjector is planned about 18 months later.",
+   "Three attempts to widen the drug beyond hives failed in 15 months (eosinophilic esophagitis, prurigo nodularis, atopic dermatitis), so the value rests on one disease area and the claim that mast cells drive many diseases is weaker.",
+   "Celldex has never sold a drug. Cash lasts through 2028, about when the drug would launch, so a raise of several hundred million dollars before or at launch is likely; the 52-week safety data, the human study of sperm production and the FDA's view of the label are still to come.",
+   "The Phase 3 safety table and the anaphylaxis cases were disclosed in a slide deck and on a call, not in the press release or the 10-Q, and the death in the prurigo nodularis trial (judged unrelated) was mentioned only on a call."
+  ],
+  "keyDebate": "Is barzolvolimab a drug that most specialists reserve for patients whom a pill or Xolair has failed (about $0.6B to $2.2B a year, depending on the label), or does its efficacy make it a first choice despite hair colour change, neutropenia and an anaphylaxis warning ($3B or more)? The model takes the first answer at $1.25B; the share price needs about $2.0B to $2.5B."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Celldex names additional diseases in which it will test barzolvolimab (promised by year end in the 5 Nov and 19 Nov 2026 releases; none named as of 8 Dec 2026)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "One or two diseases with a clear mast-cell rationale, small Phase 2 trials and no change to the cash guidance of through 2028; a broad new programme after three failed expansions would be read badly.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/744218/000117184326007174/exh_991.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Dec 2026 to Feb 2027",
+   "certainty": "guided",
+   "event": "Guidance on when the Phase 3 trial in cold urticaria and symptomatic dermographism will report (management said on 1 Dec 2026 an update would come in the next week or so, or on the year-end call)",
+   "assetId": "barzolvolimab-chronic-inducible-urticaria",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Enrolment complete or nearly so, with topline guided for 2027 rather than the registry's June 2028 primary completion date.",
+   "sourceUrl": "https://stockanalysis.com/stocks/cldx/transcripts/795574-9th-annual-evercore-isi-healthconx-conference/"
+  },
+  {
+   "date": "2027-02-20",
+   "windowEnd": "2027-02-22",
+   "dateLabel": "19-22 Feb 2027 (AAAAI annual meeting)",
+   "certainty": "guided",
+   "event": "Full 24-week Phase 3 data for barzolvolimab in chronic spontaneous urticaria at the AAAAI annual meeting in New Orleans, with a company meeting at the congress",
+   "assetId": "barzolvolimab-chronic-spontaneous-urticaria",
+   "type": "Medical meeting",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "No anaphylaxis case beyond the three disclosed; neutropenia almost all Grade 1 or 2 with no link to infection; discontinuation for side effects near 8% and similar between the two regimens; well-controlled disease (UAS7 of 6 or less) in 60% or more.",
+   "sourceUrl": "https://ir.celldex.com/static-files/2a5b3af9-c496-4dd6-a011-6490b86c7bc2"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated from the last three years)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results with the year-end call: results of the human study of sperm production, 2027 plans and cash",
+   "assetId": "barzolvolimab-chronic-spontaneous-urticaria",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Sperm counts and hormone levels recover fully after dosing stops, with numbers shown; cash guidance still through 2028; a quarter given for the BLA.",
+   "sourceUrl": "https://stockanalysis.com/stocks/cldx/transcripts/795574-9th-annual-evercore-isi-healthconx-conference/"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By 31 Mar 2027",
+   "certainty": "guided",
+   "event": "Chief financial officer Sam Martin retires; successor to be named",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "A successor with experience of funding a first drug launch is named before he leaves.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/744218/000110465926083880/tm2620527d1_8k.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Mid to late 2027 (estimated; not guided)",
+   "certainty": "estimated",
+   "event": "First data from the CDX-622 proof-of-mechanism study in asthma (12 patients, open label, one dose; the registry estimates primary completion in March 2027)",
+   "assetId": "cdx-622-severe-asthma",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Clear falls in exhaled nitric oxide, blood eosinophils and serum tryptase, the markers the study measures, with no pigment or blood-count changes, and a controlled Phase 2 announced.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07330778"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated; not guided)",
+   "certainty": "estimated",
+   "event": "52-week efficacy and safety data from EMBARQ-CSU1 and EMBARQ-CSU2 (the last patient's week-52 visit falls about February 2027; the company has not said where or when the data will be shown)",
+   "assetId": "barzolvolimab-chronic-spontaneous-urticaria",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "Complete response held or improved to week 52 (Phase 2 reached 52% to 71%); no further anaphylaxis cases; no neutropenia with serious infection; pigment changes not increasing in severity.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/744218/000117184326007174/exh_991.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; quarter not given, Q3 is my estimate)",
+   "certainty": "guided",
+   "event": "BLA submission to the FDA for barzolvolimab in chronic spontaneous urticaria (the releases guide only to 2027; management has said at conferences that it will carry both regimens and the full 52-week data)",
+   "assetId": "barzolvolimab-chronic-spontaneous-urticaria",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Submitted by the third quarter of 2027 with both regimens and drug substance validation complete; the model assumes a decision by the end of 2028 and a launch at the start of 2029, so a slip into 2028 would push the launch later than that.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/744218/000110465926109465/tm2625892d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "About 60 days after submission (estimated)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the BLA: acceptance, standard or priority review, goal date and whether an advisory committee is planned",
+   "assetId": "barzolvolimab-chronic-spontaneous-urticaria",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Accepted with a standard 10-month review and no advisory committee planned.",
+   "sourceUrl": "https://www.fda.gov/media/151712/download"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Late 2027 to 2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise, partnership outside the US or borrowing to fund the launch (cash is guided through 2028; I assume about $400M of new equity)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Money raised after the filing is accepted, at a price above today's, or an ex-US partner paying a large sum up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/744218/000110465926123322/cldx-20260930x10q.htm"
+  },
+  {
+   "date": "2028-08-31",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "H2 2028 (estimated from the registry; guidance pending)",
+   "certainty": "estimated",
+   "event": "Topline from the Phase 3 trial in cold urticaria and symptomatic dermographism (EMBARQ-ColdU and SD; registry primary completion June 2028)",
+   "assetId": "barzolvolimab-chronic-inducible-urticaria",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "A negative provocation test at week 12 in significantly more patients than placebo in both cohorts, near the Phase 2 rates of 42% to 58%.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07266402"
+  },
+  {
+   "date": "2028-09-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "H2 2028 (estimated: 2027 submission plus a standard review)",
+   "certainty": "estimated",
+   "event": "FDA decision on barzolvolimab in chronic spontaneous urticaria (the odds shown are for approval with a label that does not restrict use; approval of any kind is modelled at 77%)",
+   "assetId": "barzolvolimab-chronic-spontaneous-urticaria",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Approval of both regimens for adults who remain symptomatic despite antihistamines, with hypersensitivity in warnings and precautions rather than a boxed warning, no required blood-count monitoring and the omalizumab-refractory data in the label.",
+   "sourceUrl": "https://www.fda.gov/media/151712/download"
+  }
+ ],
+ "assets": [
+  {
+   "id": "barzolvolimab-chronic-spontaneous-urticaria",
+   "drug": "barzolvolimab",
+   "brand": "none yet",
+   "codes": "CDX-0159",
+   "indication": "Chronic spontaneous urticaria in adults who remain symptomatic despite H1 antihistamines",
+   "modality": "antibody",
+   "target": "KIT",
+   "mechanism": "Humanized monoclonal antibody that binds the KIT receptor and blocks its activation by stem cell factor. Mast cells need that signal to survive, so the drug removes them from the skin; serum tryptase, a marker of mast cells, falls sharply. Injected under the skin every 4 or 8 weeks.",
+   "stage": "Phase 3",
+   "stageDetail": "Both Phase 3 trials (EMBARQ-CSU1, 963 patients; EMBARQ-CSU2, 976 patients) met the primary endpoint and all key secondary endpoints at week 12, reported 22 Sep 2026 from a 9 Sep 2026 data cut. Treatment runs to week 52 with follow-up to week 68 (registry study completion June 2027); no week-52 Phase 3 data yet. Celldex plans a US BLA in 2027 (releases and 10-Q); management has said at investor conferences that it will carry the full 52-week data and both regimens. No quarter, review type, FDA goal date or European filing date has been given.",
+   "designations": "None found: the 10-K, the 10-Q and the 2025 to 2026 releases name no breakthrough therapy, fast track, orphan or PRIME designation for barzolvolimab.",
+   "rights": "Wholly owned worldwide; no partner, option or out-licence in any territory. Owed: $52.5M to former Kolltan stockholders on the first FDA or EMA approval, in cash or stock at Celldex's election; to Yale a one-time $3.0M sales milestone and a low single-digit royalty on worldwide net sales until the licence ends, no later than May 2038 (rate redacted in the filed agreement). Late-stage and commercial supply comes from contract manufacturers the company does not name, some of them single-source.",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "US sales (about 88% of the total) at a 55% operating margin, the tracker's benchmark for an immunology launch that needs a full field force, plus sales outside the US (about 12%) at about 30% through a partner or at lower prices (no plan stated) = 52%, less 2 to 3 points for the Yale royalty (the 10-K says low single-digit; the rate is redacted) = about 49%. I use 47%: Celldex has never sold a drug, a first launch against Novartis, Sanofi and Regeneron, and Roche will cost more than an established seller's, and the model applies the full margin from the fourth year on the market. The $52.5M Kolltan approval payment is in the remaining cost, not the margin.",
+   "peakSalesUSDm": 1250,
+   "peakSalesBasis": "My estimate, not consensus. US: Novartis's 2026 patient funnel counts about 508,000 US adults uncontrolled on antihistamines and 158,000 on an advanced therapy, but the second figure counts anyone treated during the year. Celldex's commercial head and trade coverage of the Rhapsido approval both put the share of eligible patients on an advanced therapy below 20%, and in US claims data patients starting omalizumab took 8.3 of 13 doses in their first year and fewer than half stayed on it without a break, so I take today's use as about 70,000 to 90,000 patient-years. The pool is growing: Celldex says new starts across all CSU drugs roughly doubled from the end of 2024 to mid-2026, and Rhapsido reached more than 15,000 US patients and 26% of new-to-brand prescriptions in its first year. I assume about 85,000 new starts a year today, growing 5% a year to about 125,000 by 2034, and that barzolvolimab takes about 18% of them: about 7% of first starts after antihistamines (management itself aims first-line use at severe disease and angioedema) and about 40% of switches after another advanced therapy has failed. That is about 22,500 starts a year and, at about 1.4 years on the drug, about 31,000 patient-years. At about $35,000 net a year (Dupixent and Rhapsido list at about $54,000 and management speaks of a premium price; I allow for discounts and for doses not taken) that is about $1.1B. Outside the US: about 15,000 patients at about $10,000 = $0.15B. Japan's list prices work out to about $3,500 a year for Xolair and $8,800 for Dupixent in this use, and Germany's benefit assessment of Rhapsido, decided 19 Nov 2026, is reported to have found no proven added benefit over omalizumab (outcome seen in a search summary); barzolvolimab has no head-to-head trial either. Total about $1.25B, which is also what a 70% chance of an unrestricted label at $1.6B and a 30% chance of a boxed warning or blood-count monitoring at about $0.55B give. Range: $0.6B (restricted label, use after two other drugs) to $2.2B (unrestricted label, a quarter of new starts). Published figures: Morgan Stanley $1.7B risk-adjusted at 85% for all chronic urticaria, about $2.0B before that adjustment (23 Sep 2026); Barclays $1.4B for CSU (April 2026, seen only in a search summary, unverified); Mizuho $2.6B risk-adjusted in all chronic urticaria by 2035 (Oct 2025); Cantor $4.8B for the whole drug (22 Sep 2026, before atopic dermatitis failed). Novartis guides Rhapsido alone to more than $4B in CSU and inducible urticaria.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Twelve years of US reference-product exclusivity from a first approval assumed for late 2028, which ends about the end of 2040 (2041.0 in the model); a later use added by supplement gets no new period. The US composition-of-matter patent expires in 2034 before any term extension (10-K) and could reach about 2039 with the maximum five-year extension; applications on the Fc sequences and uses would expire in 2042 if granted. Outside the US the patents expire in 2032 to 2033 before supplementary protection, and European data protection would run about ten years from approval, so sales outside the US (about an eighth of the total) may lose protection a year or two earlier. The 10-K names proposals to shorten the 12-year period as a risk.",
+   "remainingDevCostUSDm": 270,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 77,
+   "posBaseRatePct": 58,
+   "posRationale": "Base rate from Phase 3 is about 58% and about 90% once filed; the tracker's rule after a positive pivotal readout is 85% to 92% when no safety signal threatens approval, and 10 to 30 points less when there is one. Up: two large trials, both doses, p<.00001 on the primary endpoint and every key secondary endpoint met, including complete response in omalizumab-refractory patients (p from below .00001 to .0089 across the four comparisons); more than 2,400 patients dosed across the programme and more than 500 treated for a year; toxicology complete and drug product validation runs done; management says it has been aligned with the FDA throughout. Down, about 10 points from the middle of that range: two probable anaphylaxis cases after the first dose among the 1,289 patients randomized to drug (the company counts two in more than 2,400 treated; Xolair carries a boxed warning for anaphylaxis and was still approved for this use), pigment changes in half of patients and neutropenia in a tenth in a disease that is not life-threatening, a profound but reversible effect on sperm production in monkeys with the human study not yet published, 52-week Phase 3 safety data not yet seen, drug substance validation runs not yet reported complete, single-source contract manufacturers, a first filing by this company, and no FDA designation or stated agreement on the size of the safety database. I put approval at 77%, between the tracker's 85% for a clean positive Phase 3 (Alumis) and its 75% where a safety imbalance is open (Abivax). Next step 90%: that the 52-week data bring no new safety problem and the BLA is submitted in 2027. The placebo patients had crossed over to drug before the September data cut (the registry's primary completion dates in August 2026 are the last week-24 visits), so their first doses appear to be in the two-case count already; that is an inference from the dates, not a company statement. The larger uncertainty is the label (a boxed warning, blood-count monitoring, contraception wording), which affects sales more than approval and is weighted in the peak-sales estimate.",
+   "keyTrial": "EMBARQ-CSU1 (NCT06445023, n=963) and EMBARQ-CSU2 (NCT06455202, n=976): randomized, double-blind, placebo-controlled Phase 3 trials in adults symptomatic despite H1 antihistamines, with or without earlier biologic use (13% to 17% were omalizumab-refractory); barzolvolimab 150 mg every 4 weeks after a 300 mg loading dose, or 300 mg every 8 weeks after a 450 mg loading dose, against placebo; primary endpoint the change in the weekly urticaria activity score (UAS7) at week 12; placebo patients switch to drug at week 24; treatment to week 52, follow-up to week 68. Phase 2 (NCT05368285, n=208) is published (J Allergy Clin Immunol, Nov 2026). A Phase 3b extension (NCT07256392, about 1,370 patients) studies time off treatment and retreatment.",
+   "efficacy": "Phase 3, week 12, change in UAS7 against placebo: -9.5 (150 mg every 4 weeks) and -9.8 (300 mg every 8 weeks) in CSU1; -8.9 and -8.3 in CSU2; all p<.00001 (drug arms fell about 20 points, placebo 10.7 and 11.4). Complete response (UAS7 of 0) at week 12: 42.4% and 42.1% against 9.3% (CSU1); 45.7% and 44.0% against 12.6% (CSU2). At week 24: 49.0% and 45.1% against 15.4%; 54.0% and 48.4% against 17.6%. Omalizumab-refractory patients, complete response at week 12: 55.3% and 44.3% against 9.3% (CSU1); 41.7% and 46.4% against 15.1% (CSU2). Free of angioedema at week 12 among those who had it: 62.7% to 74.3% against about 34%. Phase 2: UAS7 difference -12.55 and -13.41 at week 12; complete response 71% and 52% at week 52, and 41% and 35% at week 76, seven months after the last dose.",
+   "safety": "Phase 3, pooled to week 24 (placebo, 150 mg, 300 mg): any adverse event 52.7%, 75.6%, 76.8%; hair colour changes 4.5%, 45.1%, 51.5%; skin hypopigmentation 2.5%, 11.0%, 10.0%; skin hyperpigmentation 0.8%, 9.1%, 9.1%; neutropenia 0.6%, 9.1%, 11.7%; altered taste 1.4%, 6.8%, 9.8%; reduced taste 1.6%, 5.1%, 8.3%; anemia 0.6%, 3.1%, 3.1%; serious adverse events 2.3%, 0.9%, 2.2%; infections about 24% in every arm. Two cases of anaphylaxis judged probable by a blinded committee followed the first barzolvolimab dose (onset at 10 minutes and at 2.5 hours; one patient hospitalized; both recovered and stopped), and one followed a placebo injection in the 300 mg arm. 16% of patients left by week 24, about half of them for adverse events (mostly hair colour, skin pigment and neutropenia). One patient had Grade 3 anemia and neutropenia. Monkeys showed a profound effect on sperm production that fully reversed; a human study is complete and management calls the result good, without numbers. In Phase 2, neutrophil counts, hair colour and skin pigment returned to normal after treatment stopped. No clinical hold and no concern raised by a regulator were found.",
+   "evidenceGaps": "No week-52 Phase 3 efficacy or safety data yet, and none off treatment. Not disclosed for Phase 3: well-controlled disease (UAS7 of 6 or less), itch and hive scores, neutropenia by grade, injection-site reactions, discontinuations by arm, an explicit statement on deaths, and the anaphylaxis rate adjusted for exposure. The safety figures come from a slide deck and a call, not from the press release or a filing. The human study of sperm production has no registry record and no published result. No head-to-head trial against Xolair, Dupixent or Rhapsido. No FDA statement on the label, the safety database or the review type.",
+   "nextCatalyst": "Full 24-week Phase 3 data at the AAAAI meeting, 19 to 22 Feb 2027; 52-week data and the BLA in 2027; an FDA decision about the second half of 2028 on a standard review.",
+   "competition": "Three advanced therapies are approved for the same patients. Xolair (omalizumab, Roche and Novartis; since 2014; every 4 weeks; boxed warning for anaphylaxis) cleared 34% to 44% completely at week 12 against 5% to 9% on placebo across its three trials (36% against 9% in the trial the US label reports); an interchangeable biosimilar, Omlyclo, launched in the US on 5 Oct 2026 about 15% cheaper. Dupixent (dupilumab; April 2025; every 2 weeks) cleared 30% to 32% against 13% to 17% and missed its trial in patients omalizumab had failed. Rhapsido (remibrutinib, Novartis; September 2025; a pill twice a day, no boxed warning) cleared 28% to 31% against 7% to 11%, reached $101M of sales in its fourth quarter and 26% of new-to-brand prescriptions, and Novartis guides it to more than $4B at peak with inducible urticaria. The payer policies read (UnitedHealthcare, Cigna, Aetna, CVS Caremark, FEP Blue) ask only for failure of antihistamines before any of them; both 2026 guidelines rank omalizumab first. Behind barzolvolimab the pipeline has thinned: EVO756 failed, EP262 was stopped, Jasper turned away from its KIT antibody briquilimab, and Sanofi's oral KIT inhibitor BLU-808 finished Phase 2 in October 2026 with no data yet.",
+   "categoryName": "Chronic spontaneous urticaria",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Xolair (omalizumab) and its biosimilar Omlyclo, Dupixent (dupilumab), Rhapsido (remibrutinib), BLU-808 (Sanofi, oral KIT inhibitor, Phase 2), briquilimab (Jasper, anti-KIT antibody, Phase 1b/2a), povorcitinib (Incyte, Phase 2), ritlecitinib (Pfizer, Phase 2b), THB335 (Calixis, oral KIT inhibitor, Phase 2).",
+   "risks": [
+    "The label carries a boxed warning for anaphylaxis, required blood-count monitoring or restrictive wording on fertility and contraception",
+    "Specialists keep it for patients whom Rhapsido or omalizumab has failed, because hair colour changes in about half of patients",
+    "The 52-week data add anaphylaxis cases, or show neutropenia with infection",
+    "A late launch by a first-time seller against Novartis, Sanofi and Regeneron, and Roche, with injection in a clinic until an autoinjector arrives",
+    "Payers add a step through the cheaper omalizumab biosimilar, or an oral KIT inhibitor reaches the same patients",
+    "Manufacturing or inspection findings at unnamed single-source contractors delay approval"
+   ],
+   "sources": [
+    {
+     "name": "Celldex Phase 3 EMBARQ-CSU1 and EMBARQ-CSU2 topline press release (8-K exhibit)",
+     "date": "2026.09.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926109465/tm2625892d1_ex99-1.htm"
+    },
+    {
+     "name": "Celldex Phase 3 CSU topline slide deck (efficacy, safety table, anaphylaxis cases)",
+     "date": "2026.09.22",
+     "url": "https://ir.celldex.com/static-files/2a5b3af9-c496-4dd6-a011-6490b86c7bc2"
+    },
+    {
+     "name": "Phase 3 topline call transcript (stockanalysis.com; secondary source)",
+     "date": "2026.09.22",
+     "url": "https://stockanalysis.com/stocks/cldx/transcripts/758826-study-result/"
+    },
+    {
+     "name": "Celldex 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926123322/cldx-20260930x10q.htm"
+    },
+    {
+     "name": "Celldex Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/744218/000117184326007174/exh_991.htm"
+    },
+    {
+     "name": "Celldex 10-K for 2025",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926019652/cldx-20251231x10k.htm"
+    },
+    {
+     "name": "Metz et al., Phase 2 dose-finding study of barzolvolimab in CSU, J Allergy Clin Immunol",
+     "date": "2026.11.01",
+     "url": "https://www.jacionline.org/article/S0091-6749(26)00129-6/fulltext"
+    },
+    {
+     "name": "Celldex release: 52-week Phase 2 CSU results",
+     "date": "2024.09.25",
+     "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-therapeutics-presents-landmark-52-week-results"
+    },
+    {
+     "name": "Celldex release: long-term (week 76, off treatment) Phase 2 CSU results",
+     "date": "2026.06.14",
+     "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-presents-long-term-barzolvolimab-results-demonstrating"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06445023 (EMBARQ-CSU1)",
+     "date": "2026.11.12",
+     "url": "https://clinicaltrials.gov/study/NCT06445023"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06455202 (EMBARQ-CSU2)",
+     "date": "2026.11.12",
+     "url": "https://clinicaltrials.gov/study/NCT06455202"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07256392 (Phase 3b long-term extension)",
+     "date": "2026.11.02",
+     "url": "https://clinicaltrials.gov/study/NCT07256392"
+    },
+    {
+     "name": "Guggenheim Healthcare Innovation Conference transcript (stockanalysis.com; secondary source)",
+     "date": "2026.11.09",
+     "url": "https://stockanalysis.com/stocks/cldx/transcripts/795470-3rd-annual-guggenheim-healthcare-innovation-conference/"
+    },
+    {
+     "name": "Evercore ISI HealthCONx transcript (stockanalysis.com; secondary source)",
+     "date": "2026.12.01",
+     "url": "https://stockanalysis.com/stocks/cldx/transcripts/795574-9th-annual-evercore-isi-healthconx-conference/"
+    },
+    {
+     "name": "TD Cowen Health Care Conference transcript (stockanalysis.com; secondary source)",
+     "date": "2026.03.04",
+     "url": "https://stockanalysis.com/stocks/cldx/transcripts/554752-td-cowen-46th-annual-health-care-conference/"
+    },
+    {
+     "name": "Novartis target patient populations 2026 (CSU and CIndU patient funnels)",
+     "date": "2026.10.27",
+     "url": "https://www.novartis.com/sites/novartis_com/files/novartis-target-patient-populations-2026.pdf"
+    },
+    {
+     "name": "Novartis Q3 2026 investor presentation (Rhapsido uptake and peak-sales guidance)",
+     "date": "2026.10.27",
+     "url": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf"
+    },
+    {
+     "name": "Xolair (omalizumab) US prescribing information",
+     "date": "2026.08.01",
+     "url": "https://www.gene.com/download/pdf/xolair_prescribing.pdf"
+    },
+    {
+     "name": "Xolair EU product information (complete response across the three CSU trials; read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://www.ema.europa.eu/en/documents/product-information/xolair-epar-product-information_en.pdf"
+    },
+    {
+     "name": "Kaplan et al., omalizumab complete response by trial, J Allergy Clin Immunol",
+     "date": "2016.02.01",
+     "url": "https://doi.org/10.1016/j.jaci.2015.08.023"
+    },
+    {
+     "name": "Dupixent (dupilumab) US prescribing information",
+     "date": "2026.04.01",
+     "url": "https://www.regeneron.com/downloads/dupixent_fpi.pdf"
+    },
+    {
+     "name": "Rhapsido (remibrutinib) US prescribing information",
+     "date": "2026.10.01",
+     "url": "https://www.novartis.com/us-en/sites/novartis_us/files/rhapsido.pdf"
+    },
+    {
+     "name": "Oregon Prescription Drug Affordability Board review of Xolair (list price and net discount)",
+     "date": "2026.09.08",
+     "url": "https://dfr.oregon.gov/pdab/Documents/Xolair-2026.pdf"
+    },
+    {
+     "name": "Healio: Xolair biosimilar Omlyclo available in the US",
+     "date": "2026.10.21",
+     "url": "https://www.healio.com/news/allergy-asthma/20261020/xolair-biosimilar-omlyclo-commercially-available-in-us"
+    },
+    {
+     "name": "BioPharma Dive: Phase 3 results, share reaction and analyst comments",
+     "date": "2026.09.22",
+     "url": "https://www.biopharmadive.com/news/celldex-barzolimab-urticaria-study-results-embarq/830982/"
+    },
+    {
+     "name": "HCPLive: EMBARQ-CSU results and management on where the drug fits",
+     "date": "2026.09.22",
+     "url": "https://www.hcplive.com/view/embarq-csu-barzolvolimab-primary-secondary-endpoints-csu-trials"
+    },
+    {
+     "name": "pharmaphorum: FDA clears Rhapsido (share of eligible patients on an advanced therapy)",
+     "date": "2025.10.01",
+     "url": "https://pharmaphorum.com/news/fda-clears-novartis-oral-drug-chronic-hives"
+    },
+    {
+     "name": "Investing.com: Celldex at the Cantor conference (growth in new starts across CSU drugs)",
+     "date": "2026.09.11",
+     "url": "https://au.investing.com/news/stock-market-news/celldex-at-cantor-conference-barzolvolimab-data-loom-93CH-4637374"
+    },
+    {
+     "name": "Eghrari-Sabet et al., real-world omalizumab use in CSU (US claims), Allergy Asthma Proc",
+     "date": "2018.05.01",
+     "url": "https://doi.org/10.2500/aap.2018.39.4132"
+    },
+    {
+     "name": "Investing.com: Morgan Stanley risk-adjusted peak sales in chronic urticaria",
+     "date": "2026.09.23",
+     "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-raises-celldex-therapeutics-price-target-on-urticaria-drug-progress-93CH-4912677"
+    },
+    {
+     "name": "MedPeer: Xolair list price in Japan",
+     "date": "2026.06.03",
+     "url": "https://medpeer.jp/drug/d659/product/25354"
+    },
+    {
+     "name": "KEGG (JAPIC): Dupixent list price in Japan",
+     "date": "2026.11.18",
+     "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071058"
+    },
+    {
+     "name": "G-BA benefit assessment of remibrutinib in CSU (decision 19 Nov 2026; outcome seen in a search summary)",
+     "date": "2026.11.19",
+     "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1359/"
+    }
+   ]
+  },
+  {
+   "id": "barzolvolimab-chronic-inducible-urticaria",
+   "drug": "barzolvolimab",
+   "brand": "none yet",
+   "codes": "CDX-0159",
+   "indication": "Chronic inducible urticaria: cold urticaria and symptomatic dermographism in adults not controlled by antihistamines",
+   "modality": "antibody",
+   "target": "KIT",
+   "mechanism": "The same antibody: it blocks KIT, removes skin mast cells, and so stops the hives that cold or friction would trigger.",
+   "stage": "Phase 3",
+   "stageDetail": "One Phase 3 protocol with two cohorts (EMBARQ-ColdU and SD, NCT07266402; about 120 patients each) started in January 2026 and is recruiting; the registry estimates primary completion in June 2028. The company has not guided data timing; on 1 Dec 2026 it said an update would come in the next week or so, and none had been issued by 8 Dec 2026. The 196-patient Phase 2 was positive in both diseases.",
+   "designations": "None found.",
+   "rights": "Wholly owned worldwide, as for the spontaneous form; the same Yale royalty applies. The Kolltan payment falls due once, on the first approval, and is counted in the spontaneous urticaria line.",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "The same 47% as the spontaneous urticaria line, where the build-up is given, and the same Yale royalty. The same field force would sell both uses, so the extra sales could carry a higher margin; I have not counted that.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate; no verified published figure. Novartis counts about 101,000 US adults with inducible urticaria uncontrolled on antihistamines, about two thirds of them with symptomatic dermographism. Little advanced therapy is used today (omalizumab off label); Rhapsido was approved for dermographism in October 2026 and is being filed for cold urticaria. I assume about 30,000 US patients on an advanced therapy by the mid-2030s and a quarter of them on barzolvolimab, which arrives about three years after Rhapsido but showed higher complete-response rates in dermographism in Phase 2 (42% to 58% against 3% on placebo; Rhapsido 29% against 14% in its label): about 7,500 patients at about $35,000 net = about $0.26B, plus about $0.04B outside the US at the lower prices assumed for the spontaneous form = about $0.3B. Barclays is reported at $541M (April 2026, unverified).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Same molecule and the same clock as the spontaneous urticaria line: US reference-product exclusivity runs 12 years from the first approval, assumed for late 2028, so it ends about the end of 2040 whatever the date of this second use. Timeline: registry primary completion June 2028, topline about the second half of 2028, supplemental filing about early 2029, approval about the end of 2029.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 62,
+   "posBaseRatePct": 58,
+   "posRationale": "Base rate from Phase 3 is about 58%. Up: the 196-patient Phase 2 was placebo-controlled and clearly positive in both diseases at week 12 (cold urticaria 46.9% and 53.1% complete response against 12.5%; dermographism 57.6% and 42.4% against 3.2%); the same drug has now succeeded in two Phase 3 trials in the related spontaneous form; the Phase 3 uses the same endpoint, a negative provocation test at week 12, with about 60 patients per arm against 32 in Phase 2; and patients who relapsed responded again on retreatment. Down: one protocol with two cohorts instead of two trials per disease, although the FDA added dermographism to Rhapsido's label in October 2026 on a single cohort of 58 patients against 57; the 450 mg loading dose is higher than any first dose in the Phase 2; and approval also needs the first approval in spontaneous urticaria, with the same safety and manufacturing questions (77%). I put a positive result in both cohorts at 80% and approval at about 62% (0.80 x 0.77).",
+   "keyTrial": "EMBARQ-ColdU and SD (NCT07266402): one Phase 3 protocol, about 240 patients in two cohorts (cold urticaria and symptomatic dermographism), each randomized 1:1 to barzolvolimab 150 mg every 4 weeks after a 450 mg loading dose or placebo for 24 weeks, then open-label 300 mg every 8 weeks to week 52; primary endpoint a negative provocation test at week 12. Phase 2 (NCT05405660): 196 patients randomized to 150 mg every 4 weeks, 300 mg every 8 weeks or placebo for 20 weeks.",
+   "efficacy": "Phase 2, complete response (negative provocation test) at week 12: cold urticaria 46.9% (150 mg) and 53.1% (300 mg) against 12.5% on placebo; symptomatic dermographism 57.6% and 42.4% against 3.2%. At week 20: up to 66% and 49% against 16% and 10%. In the open-label extension, 82% to 86% of patients who had responded and then relapsed had a complete response again.",
+   "safety": "Phase 2 through week 20: hair colour changes 18% and neutropenia 12%, all Grade 1 or 2; 2% stopped for adverse events against 3% on placebo. An earlier single intravenous dose study saw infusion reactions in 43%. The safety questions of the spontaneous urticaria trials apply equally.",
+   "evidenceGaps": "The Phase 2 is not published in a journal. No Phase 3 data and no guided date. Whether the FDA accepts one two-cohort protocol for a label, and whether this would be a supplemental filing, is not stated. Cholinergic urticaria, which Rhapsido is also pursuing, is not in the trial.",
+   "nextCatalyst": "Company guidance on timing (due December 2026 to February 2027); Phase 3 topline about the second half of 2028 on the registry dates.",
+   "competition": "Rhapsido (remibrutinib) became the first approved drug for symptomatic dermographism in October 2026 (complete response 29.3% against 14.0% in its label) and reported 56.3% against 14.6% in cold urticaria, with filings for the other forms expected in the fourth quarter of 2026; it will have been sold for about three years before barzolvolimab can be approved here. Omalizumab is used off label. Dupilumab failed in cold urticaria. Sanofi's BLU-808 finished a Phase 2 part in inducible urticaria in October 2026 with no data yet; Jasper's briquilimab trial was terminated.",
+   "categoryName": "Chronic inducible urticaria",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Rhapsido (remibrutinib; approved for symptomatic dermographism), omalizumab (off label), BLU-808 (Sanofi, Phase 2), briquilimab (Jasper, trial terminated), dupilumab (failed in cold urticaria).",
+   "risks": [
+    "The first approval in spontaneous urticaria is refused or delayed, which stops this use as well",
+    "The FDA asks for a second trial in each disease",
+    "Rhapsido, a pill, is established in the same patients about three years earlier",
+    "Many patients manage by avoiding the trigger, so fewer start an injected drug than the patient counts suggest"
+   ],
+   "sources": [
+    {
+     "name": "Celldex 10-K for 2025",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926019652/cldx-20251231x10k.htm"
+    },
+    {
+     "name": "Celldex Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/744218/000117184326007174/exh_991.htm"
+    },
+    {
+     "name": "Celldex release: Phase 2 results in cold urticaria and symptomatic dermographism",
+     "date": "2024.10.26",
+     "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-announces-barzolvolimab-met-all-primary-and-secondary"
+    },
+    {
+     "name": "Celldex release: retreatment data from the inducible urticaria open-label extension",
+     "date": "2026.03.01",
+     "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-presents-positive-data-demonstrating-barzolvolimab"
+    },
+    {
+     "name": "Celldex release: Phase 3 programme in cold urticaria and symptomatic dermographism initiated",
+     "date": "2025.12.09",
+     "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-initiates-global-registrational-phase-3-program"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07266402 (EMBARQ-ColdU and SD)",
+     "date": "2026.11.27",
+     "url": "https://clinicaltrials.gov/study/NCT07266402"
+    },
+    {
+     "name": "Evercore ISI HealthCONx transcript (stockanalysis.com; secondary source)",
+     "date": "2026.12.01",
+     "url": "https://stockanalysis.com/stocks/cldx/transcripts/795574-9th-annual-evercore-isi-healthconx-conference/"
+    },
+    {
+     "name": "Guggenheim Healthcare Innovation Conference transcript (stockanalysis.com; secondary source)",
+     "date": "2026.11.09",
+     "url": "https://stockanalysis.com/stocks/cldx/transcripts/795470-3rd-annual-guggenheim-healthcare-innovation-conference/"
+    },
+    {
+     "name": "Novartis target patient populations 2026 (CSU and CIndU patient funnels)",
+     "date": "2026.10.27",
+     "url": "https://www.novartis.com/sites/novartis_com/files/novartis-target-patient-populations-2026.pdf"
+    },
+    {
+     "name": "Novartis Q3 2026 investor presentation (Rhapsido uptake and peak-sales guidance)",
+     "date": "2026.10.27",
+     "url": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf"
+    },
+    {
+     "name": "Rhapsido (remibrutinib) US prescribing information",
+     "date": "2026.10.01",
+     "url": "https://www.novartis.com/us-en/sites/novartis_us/files/rhapsido.pdf"
+    },
+    {
+     "name": "Novartis release: RemIND data for Rhapsido in chronic inducible urticaria",
+     "date": "2026.06.12",
+     "url": "https://www.novartis.com/news/media-releases/novartis-remind-data-eaaci-show-rhapsido-potential-first-targeted-therapy-chronic-inducible-urticaria-cindu"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06931405 (BLU-808 Phase 2 in CIndU and CSU)",
+     "date": "2026.12.08",
+     "url": "https://clinicaltrials.gov/study/NCT06931405"
+    }
+   ]
+  },
+  {
+   "id": "cdx-622-severe-asthma",
+   "drug": "CDX-622",
+   "brand": "none yet",
+   "codes": "CDX-622",
+   "indication": "Severe asthma (allergic rhinitis and food allergy named as later uses)",
+   "modality": "bispecific antibody",
+   "target": "Stem cell factor (SCF) and TSLP",
+   "mechanism": "One antibody with two actions: it neutralizes TSLP, an alarm signal already validated as a target in severe asthma, and it binds stem cell factor, the growth signal mast cells depend on, so that they die off. It is engineered for a long half-life. Because it removes the growth signal instead of blocking KIT itself, the company expects it to spare hair and skin pigment and blood counts.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1a in 85 healthy volunteers is complete (single and repeated intravenous doses and single subcutaneous doses; data presented June 2026). A 12-patient, open-label, single-dose proof-of-mechanism study in mild to moderate asthma (NCT07330778) is recruiting; the registry estimates primary completion in March 2027 and the company has given no date for data. No controlled trial in patients has started.",
+   "designations": "None.",
+   "rights": "Wholly owned; the patent applications are the company's own and no licence with royalties or milestones is disclosed (the Yale licence does not cover it).",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "Wholly owned, no licence payments disclosed. A respiratory biologic in a large, crowded class, on the benchmark this tracker uses for its other severe-asthma antibody: 50, less about 8 points because sales outside the US, and probably the launch itself, would need a partner = 42. No partner exists today; this is an assumption.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate; no published figure found. Severe-asthma biologics sold about $9B in 2024 and may reach about $13B by 2034, and Tezspire, the only TSLP antibody on the market, sells about $1.7B a year on AstraZeneca's line (figures taken from this tracker's Generate Biomedicines record, which cites that company's prospectus and AstraZeneca's reports). A launch about 2034, behind Tezspire and several long-acting TSLP antibodies, supports about 7% of that market, about $1.0B, before any use in allergic rhinitis or food allergy, where nothing has been tested.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034,
+   "yearsToPeak": 6,
+   "loeYear": 2046,
+   "loeBasis": "Twelve years of US reference-product exclusivity from an approval assumed for about 2034. The composition-of-matter applications are pending and would expire in 2044 if granted (10-K), so exclusivity, not the patents, sets the date.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 11,
+   "posRationale": "Base rate from Phase 1 is about 11% in immunology. Up: TSLP blockade is validated in severe asthma by an approved drug; in healthy volunteers one dose cut serum tryptase by about half with a half-life of about 18 days at the top dose, with no meaningful change in hair or skin pigment or in blood counts, the drawbacks of barzolvolimab. Down: no patient has been treated in a controlled study, and the asthma study is 12 patients, open label, one dose; removing mast cells has helped only in hives so far and gave no clinical benefit in three other diseases; whether it adds anything to TSLP blockade alone is untested; and long-acting TSLP antibodies are years ahead. I put approval at 6% and a supportive asthma readout at 50%.",
+   "keyTrial": "Phase 1a (NCT06650761): randomized, double-blind, placebo-controlled dose escalation in 85 healthy volunteers, in three parts (single intravenous doses of 0.3 to 9 mg/kg; four intravenous doses two weeks apart; single subcutaneous doses of 290 to 870 mg). Asthma proof-of-mechanism study (NCT07330778): open label, one intravenous dose, about 12 adults with mild to moderate asthma, 12 weeks of follow-up.",
+   "efficacy": "No efficacy data in patients. In healthy volunteers: a rapid, dose-dependent and lasting fall in serum tryptase (about 50% after one dose), comparable after repeated doses to blocking KIT; skin biopsies suggested a larger effect on mucosal than on skin mast cells; half-life about 18 days at 9 mg/kg.",
+   "safety": "Healthy volunteers: no dose-limiting toxicity, no related serious adverse event, no infusion reactions, no antibodies against the drug; the most common event was Grade 1 headache; no meaningful change in hair or skin pigment or in blood counts. In monkeys, removing soluble stem cell factor depleted mast cells without a measurable effect on sperm production or pigment.",
+   "evidenceGaps": "No patient data and no controlled trial. Not disclosed: the size of the tryptase fall after repeated doses, subcutaneous bioavailability and half-life. No date for asthma data and no start dates for allergic rhinitis or food allergy trials. The company gives January 2026 as the asthma study start and the registry gives June 2026.",
+   "nextCatalyst": "First data from the 12-patient asthma study, not guided; the registry points to the middle of 2027 at the earliest.",
+   "competition": "Tezspire (tezepelumab, AstraZeneca and Amgen) is the approved TSLP antibody. Long-acting TSLP antibodies are in late development, among them Generate Biomedicines' GB-0895 (Phase 3, dosed every six months) and verekitug (both as described in this tracker's Generate Biomedicines record), and GSK's long-acting IL-5 antibody depemokimab competes for the same patients. No other drug combines TSLP blockade with mast-cell depletion.",
+   "categoryName": "Severe asthma",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Tezspire (tezepelumab), GB-0895 (Generate Biomedicines), verekitug, depemokimab (GSK), Dupixent (dupilumab), Xolair (omalizumab).",
+   "risks": [
+    "Mast-cell depletion adds nothing to TSLP blockade in asthma, as it added nothing in three diseases outside hives",
+    "Phase 2 and Phase 3 in asthma cost several hundred million dollars that the hives launch will compete for",
+    "It would reach a crowded class a decade after Tezspire"
+   ],
+   "sources": [
+    {
+     "name": "Celldex 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926123322/cldx-20260930x10q.htm"
+    },
+    {
+     "name": "Celldex Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/744218/000117184326007174/exh_991.htm"
+    },
+    {
+     "name": "Celldex 10-K for 2025",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926019652/cldx-20251231x10k.htm"
+    },
+    {
+     "name": "Celldex release: CDX-622 first-in-human results (EAACI)",
+     "date": "2026.06.14",
+     "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-presents-positive-first-human-results-phase-1-study"
+    },
+    {
+     "name": "Celldex release: initial CDX-622 Phase 1 results",
+     "date": "2025.10.30",
+     "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-announces-initial-positive-results-phase-1-trial-cdx-622"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07330778 (CDX-622 asthma proof-of-mechanism study)",
+     "date": "2026.07.02",
+     "url": "https://clinicaltrials.gov/study/NCT07330778"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06650761 (CDX-622 Phase 1a in healthy volunteers)",
+     "date": "2026.05.04",
+     "url": "https://clinicaltrials.gov/study/NCT06650761"
+    },
+    {
+     "name": "Evercore ISI HealthCONx transcript (stockanalysis.com; secondary source)",
+     "date": "2026.12.01",
+     "url": "https://stockanalysis.com/stocks/cldx/transcripts/795574-9th-annual-evercore-isi-healthconx-conference/"
+    },
+    {
+     "name": "Guggenheim Healthcare Innovation Conference transcript (stockanalysis.com; secondary source)",
+     "date": "2026.11.09",
+     "url": "https://stockanalysis.com/stocks/cldx/transcripts/795470-3rd-annual-guggenheim-healthcare-innovation-conference/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Celldex 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926123322/cldx-20260930x10q.htm"
+  },
+  {
+   "name": "Celldex Q3 2026 results press release (8-K exhibit)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/744218/000117184326007174/exh_991.htm"
+  },
+  {
+   "name": "Celldex 10-K for 2025",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926019652/cldx-20251231x10k.htm"
+  },
+  {
+   "name": "Celldex Phase 3 EMBARQ-CSU1 and EMBARQ-CSU2 topline press release (8-K exhibit)",
+   "date": "2026.09.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926109465/tm2625892d1_ex99-1.htm"
+  },
+  {
+   "name": "Celldex Phase 3 CSU topline slide deck (efficacy, safety table, anaphylaxis cases)",
+   "date": "2026.09.22",
+   "url": "https://ir.celldex.com/static-files/2a5b3af9-c496-4dd6-a011-6490b86c7bc2"
+  },
+  {
+   "name": "Phase 3 topline call transcript (stockanalysis.com; secondary source)",
+   "date": "2026.09.22",
+   "url": "https://stockanalysis.com/stocks/cldx/transcripts/758826-study-result/"
+  },
+  {
+   "name": "Guggenheim Healthcare Innovation Conference transcript (stockanalysis.com; secondary source)",
+   "date": "2026.11.09",
+   "url": "https://stockanalysis.com/stocks/cldx/transcripts/795470-3rd-annual-guggenheim-healthcare-innovation-conference/"
+  },
+  {
+   "name": "Evercore ISI HealthCONx transcript (stockanalysis.com; secondary source)",
+   "date": "2026.12.01",
+   "url": "https://stockanalysis.com/stocks/cldx/transcripts/795574-9th-annual-evercore-isi-healthconx-conference/"
+  },
+  {
+   "name": "TD Cowen Health Care Conference transcript (stockanalysis.com; secondary source)",
+   "date": "2026.03.04",
+   "url": "https://stockanalysis.com/stocks/cldx/transcripts/554752-td-cowen-46th-annual-health-care-conference/"
+  },
+  {
+   "name": "Metz et al., Phase 2 dose-finding study of barzolvolimab in CSU, J Allergy Clin Immunol",
+   "date": "2026.11.01",
+   "url": "https://www.jacionline.org/article/S0091-6749(26)00129-6/fulltext"
+  },
+  {
+   "name": "Celldex release: 52-week Phase 2 CSU results",
+   "date": "2024.09.25",
+   "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-therapeutics-presents-landmark-52-week-results"
+  },
+  {
+   "name": "Celldex release: long-term (week 76, off treatment) Phase 2 CSU results",
+   "date": "2026.06.14",
+   "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-presents-long-term-barzolvolimab-results-demonstrating"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06445023 (EMBARQ-CSU1)",
+   "date": "2026.11.12",
+   "url": "https://clinicaltrials.gov/study/NCT06445023"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06455202 (EMBARQ-CSU2)",
+   "date": "2026.11.12",
+   "url": "https://clinicaltrials.gov/study/NCT06455202"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07256392 (Phase 3b long-term extension)",
+   "date": "2026.11.02",
+   "url": "https://clinicaltrials.gov/study/NCT07256392"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07266402 (EMBARQ-ColdU and SD)",
+   "date": "2026.11.27",
+   "url": "https://clinicaltrials.gov/study/NCT07266402"
+  },
+  {
+   "name": "Celldex release: Phase 3 programme in cold urticaria and symptomatic dermographism initiated",
+   "date": "2025.12.09",
+   "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-initiates-global-registrational-phase-3-program"
+  },
+  {
+   "name": "Celldex release: Phase 2 results in cold urticaria and symptomatic dermographism",
+   "date": "2024.10.26",
+   "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-announces-barzolvolimab-met-all-primary-and-secondary"
+  },
+  {
+   "name": "Celldex release: retreatment data from the inducible urticaria open-label extension",
+   "date": "2026.03.01",
+   "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-presents-positive-data-demonstrating-barzolvolimab"
+  },
+  {
+   "name": "Celldex release: atopic dermatitis Phase 2 missed its primary endpoint",
+   "date": "2026.11.19",
+   "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-reports-results-phase-2-study-barzolvolimab-atopic"
+  },
+  {
+   "name": "Celldex release: prurigo nodularis Phase 2 missed its primary endpoint",
+   "date": "2026.07.21",
+   "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-reports-results-phase-2-study-barzolvolimab-prurigo"
+  },
+  {
+   "name": "Prurigo nodularis results call transcript (stockanalysis.com; secondary source)",
+   "date": "2026.07.21",
+   "url": "https://stockanalysis.com/stocks/cldx/transcripts/713215-study-result/"
+  },
+  {
+   "name": "Celldex release: eosinophilic esophagitis Phase 2 results, development stopped",
+   "date": "2025.08.19",
+   "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-reports-results-phase-2-study-barzolvolimab-eosinophilic"
+  },
+  {
+   "name": "Celldex release: CDX-622 first-in-human results (EAACI)",
+   "date": "2026.06.14",
+   "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-presents-positive-first-human-results-phase-1-study"
+  },
+  {
+   "name": "Celldex release: initial CDX-622 Phase 1 results",
+   "date": "2025.10.30",
+   "url": "https://ir.celldex.com/news-releases/news-release-details/celldex-announces-initial-positive-results-phase-1-trial-cdx-622"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07330778 (CDX-622 asthma proof-of-mechanism study)",
+   "date": "2026.07.02",
+   "url": "https://clinicaltrials.gov/study/NCT07330778"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06650761 (CDX-622 Phase 1a in healthy volunteers)",
+   "date": "2026.05.04",
+   "url": "https://clinicaltrials.gov/study/NCT06650761"
+  },
+  {
+   "name": "April 2026 offering prospectus supplement (424B5)",
+   "date": "2026.04.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926039255/tm267111-4_424b5.htm"
+  },
+  {
+   "name": "Form 4: chief financial officer option exercise and sale",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926132062/xslF345X06/tm2630676-1_4seq1.xml"
+  },
+  {
+   "name": "Form S-3ASR (new shelf; share count at 31 Oct 2026)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926123391/tm2628540-1_s3asr.htm"
+  },
+  {
+   "name": "8-K: chief financial officer to retire about 31 Mar 2027",
+   "date": "2026.07.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926083880/tm2620527d1_8k.htm"
+  },
+  {
+   "name": "Kolltan settlement agreement (8-K exhibit)",
+   "date": "2022.07.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465922080483/tm2221215d1_ex10-1.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Celldex (checked 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000744218"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.11.20",
+   "url": "https://stockanalysis.com/stocks/cldx/forecast/"
+  },
+  {
+   "name": "Celldex daily share prices (stockanalysis.com)",
+   "date": "2026.12.08",
+   "url": "https://stockanalysis.com/stocks/cldx/history/"
+  },
+  {
+   "name": "BioPharma Dive: Phase 3 results, share reaction and analyst comments",
+   "date": "2026.09.22",
+   "url": "https://www.biopharmadive.com/news/celldex-barzolimab-urticaria-study-results-embarq/830982/"
+  },
+  {
+   "name": "Investing.com: Mizuho initiation (risk-adjusted sales estimate)",
+   "date": "2025.10.20",
+   "url": "https://ng.investing.com/news/analyst-ratings/mizuho-initiates-coverage-on-celldex-stock-with-outperform-rating-93CH-2154401"
+  },
+  {
+   "name": "Novartis target patient populations 2026 (CSU and CIndU patient funnels)",
+   "date": "2026.10.27",
+   "url": "https://www.novartis.com/sites/novartis_com/files/novartis-target-patient-populations-2026.pdf"
+  },
+  {
+   "name": "Novartis Q3 2026 investor presentation (Rhapsido uptake and peak-sales guidance)",
+   "date": "2026.10.27",
+   "url": "https://www.novartis.com/sites/novartis_com/files/q3-2026-investor-presentation.pdf"
+  },
+  {
+   "name": "Novartis Q3 2026 results release (Rhapsido sales)",
+   "date": "2026.10.27",
+   "url": "https://www.novartis.com/news/media-releases/novartis-delivered-sales-growth-and-core-margin-expansion-q3-raised-fy-core-operating-income-guidance"
+  },
+  {
+   "name": "Novartis release: RemIND data for Rhapsido in chronic inducible urticaria",
+   "date": "2026.06.12",
+   "url": "https://www.novartis.com/news/media-releases/novartis-remind-data-eaaci-show-rhapsido-potential-first-targeted-therapy-chronic-inducible-urticaria-cindu"
+  },
+  {
+   "name": "Xolair (omalizumab) US prescribing information",
+   "date": "2026.08.01",
+   "url": "https://www.gene.com/download/pdf/xolair_prescribing.pdf"
+  },
+  {
+   "name": "Dupixent (dupilumab) US prescribing information",
+   "date": "2026.04.01",
+   "url": "https://www.regeneron.com/downloads/dupixent_fpi.pdf"
+  },
+  {
+   "name": "Rhapsido (remibrutinib) US prescribing information",
+   "date": "2026.10.01",
+   "url": "https://www.novartis.com/us-en/sites/novartis_us/files/rhapsido.pdf"
+  },
+  {
+   "name": "Oregon Prescription Drug Affordability Board review of Xolair (list price and net discount)",
+   "date": "2026.09.08",
+   "url": "https://dfr.oregon.gov/pdab/Documents/Xolair-2026.pdf"
+  },
+  {
+   "name": "Dupixent list price (Regeneron cost information)",
+   "date": "2026.01.01",
+   "url": "https://www.regeneron.com/downloads/codrugcosteducation_dupixent.pdf"
+  },
+  {
+   "name": "Rhapsido list price (rhapsido.com)",
+   "date": "2026.01.07",
+   "url": "https://www.rhapsido.com/savings-support"
+  },
+  {
+   "name": "Roche nine-month 2026 sales release (US Xolair sales)",
+   "date": "2026.10.22",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-10-22"
+  },
+  {
+   "name": "Healio: Xolair biosimilar Omlyclo available in the US",
+   "date": "2026.10.21",
+   "url": "https://www.healio.com/news/allergy-asthma/20261020/xolair-biosimilar-omlyclo-commercially-available-in-us"
+  },
+  {
+   "name": "Money Today: Omlyclo US price and formulary position",
+   "date": "2026.10.06",
+   "url": "https://www.mt.co.kr/index.php/en/thebio/2026/10/06/2026100608014424895"
+  },
+  {
+   "name": "UnitedHealthcare prior authorisation policy for Rhapsido (CSU)",
+   "date": "2026.05.01",
+   "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/prior-auth/drugs-pharmacy/commercial/r-z/PA-Med-Nec-Rhapsido.pdf"
+  },
+  {
+   "name": "Dermatology Times: 2026 AAAAI/ACAAI chronic urticaria guideline summary",
+   "date": "2026.12.03",
+   "url": "https://www.dermatologytimes.com/view/what-do-2026-aaaai-acaai-chronic-urticaria-guidelines-recommend-"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06931405 (BLU-808 Phase 2 in CIndU and CSU)",
+   "date": "2026.12.08",
+   "url": "https://clinicaltrials.gov/study/NCT06931405"
+  },
+  {
+   "name": "HCPLive: briquilimab BEACON results",
+   "date": "2026.01.08",
+   "url": "https://www.hcplive.com/view/beacon-positive-results-announced-briquilimab-chronic-spontaneous-urticaria"
+  },
+  {
+   "name": "AAAAI annual meeting dates",
+   "date": "2026.12.08",
+   "url": "https://annualmeeting.aaaai.org/attendee/future-dates-locations"
+  },
+  {
+   "name": "FDA PDUFA VII goals letter (review clocks)",
+   "date": "2021.08.01",
+   "url": "https://www.fda.gov/media/151712/download"
+  },
+  {
+   "name": "Kaplan et al., omalizumab complete response by trial, J Allergy Clin Immunol",
+   "date": "2016.02.01",
+   "url": "https://doi.org/10.1016/j.jaci.2015.08.023"
+  },
+  {
+   "name": "Xolair EU product information (complete response across the three CSU trials; read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.ema.europa.eu/en/documents/product-information/xolair-epar-product-information_en.pdf"
+  },
+  {
+   "name": "HCPLive: EMBARQ-CSU results and management on where the drug fits",
+   "date": "2026.09.22",
+   "url": "https://www.hcplive.com/view/embarq-csu-barzolvolimab-primary-secondary-endpoints-csu-trials"
+  },
+  {
+   "name": "pharmaphorum: FDA clears Rhapsido (share of eligible patients on an advanced therapy)",
+   "date": "2025.10.01",
+   "url": "https://pharmaphorum.com/news/fda-clears-novartis-oral-drug-chronic-hives"
+  },
+  {
+   "name": "Investing.com: Celldex at the Cantor conference (growth in new starts across CSU drugs)",
+   "date": "2026.09.11",
+   "url": "https://au.investing.com/news/stock-market-news/celldex-at-cantor-conference-barzolvolimab-data-loom-93CH-4637374"
+  },
+  {
+   "name": "Eghrari-Sabet et al., real-world omalizumab use in CSU (US claims), Allergy Asthma Proc",
+   "date": "2018.05.01",
+   "url": "https://doi.org/10.2500/aap.2018.39.4132"
+  },
+  {
+   "name": "Investing.com: Morgan Stanley risk-adjusted peak sales in chronic urticaria",
+   "date": "2026.09.23",
+   "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-raises-celldex-therapeutics-price-target-on-urticaria-drug-progress-93CH-4912677"
+  },
+  {
+   "name": "MedPeer: Xolair list price in Japan",
+   "date": "2026.06.03",
+   "url": "https://medpeer.jp/drug/d659/product/25354"
+  },
+  {
+   "name": "KEGG (JAPIC): Dupixent list price in Japan",
+   "date": "2026.11.18",
+   "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071058"
+  },
+  {
+   "name": "G-BA benefit assessment of remibrutinib in CSU (decision 19 Nov 2026; outcome seen in a search summary)",
+   "date": "2026.11.19",
+   "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1359/"
+  }
+ ],
+ "researchNotes": "Researched on request on 8 Dec 2026 from three fact files (finances; trials and regulatory; market and competitors) compiled that day from SEC filings, company releases, ClinicalTrials.gov, FDA labels, Novartis and Roche reports and PubMed. Conference-call and fireside-chat transcripts are secondary sources and are marked so in the source list. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): spontaneous urticaria $1,038M, inducible urticaria $143M, CDX-622 -$25M; drugs $1,157M; plus cash $650M = equity $1,807M; $22.42 per diluted share (-29% against $31.41). After costs $16.92 (-46%); stress test $13.49 (-57%); stress test after costs $8.95 (-71%). Sensitivity: each $200M of peak sales in spontaneous urticaria is worth about $2.54 a share. The $31.41 price equals the model value at about $2.0B of peak sales and the value after costs at about $2.5B; at the 7 Dec 2026 close of $28.88 the figures are about $1.8B and $2.3B. At $0.6B the model value is $14.18; at $2.2B it is $34.47; at $3.0B it is $44.61. Approval odds of 70% instead of 77% take about $1.4 off; a launch six months later takes about $0.6 off; seven years to peak instead of six takes about $1.0 off; a 55% margin adds about $2.7. Choices that follow the tracker's conventions: 47% margin (large-salesforce immunology launch, as for Abivax); tax losses not valued; the Yale royalty taken off the margin; the Kolltan payment ($52.5M x 77% = about $40M) added to the remaining cost of the spontaneous urticaria line, which is otherwise about $230M (the end of the two Phase 3 trials, the 1,370-patient extension, the filing, validation batches and pre-approval stock, and the autoinjector); stock compensation counted as a cost. Cash is the 30 Sep 2026 figure; about $40M more will have been spent by the 25 Nov 2026 price date, which the model does not deduct (the same treatment as the other records). The share price fell from $31.41 on 25 Nov 2026 to $28.88 on 7 Dec 2026 with no company news or filing in between. Not found, and it matters: the quarter of the BLA, the review type and any FDA view of the label; 52-week Phase 3 data; neutropenia by grade and discontinuations by arm; the human sperm-production results; a sales force size or launch budget; a named-broker sales estimate by use dated after 19 Nov 2026; net prices of Dupixent and Rhapsido; the number of US patients on each approved drug; the Yale royalty rate. Unresolved: the Barclays peak-sales figures ($1.4B and $541M) were seen only in a search summary; Roche's 2025 US Xolair sales (CHF 3,075M) were recorded from Roche reporting but the annual report was not re-opened; the CDX-622 asthma study start (company January 2026, registry June 2026). The Nasdaq screener classes Celldex under diagnostic substances, not under the drug categories the first-pass value screen was drawn from, which is why the screen did not include it. Second check, 8 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: peak sales in spontaneous urticaria cut from $1.6B to $1.25B (fewer US patient-years, lower prices outside the US, and a weighting for a restricted label) and in inducible urticaria from $350M to $300M; launch moved from 2028.75 to the start of 2029 and loss of exclusivity to 2041; approval odds cut from 80% to 77%; the cost block raised from $140M to $165M a year (trials in the new uses) and extended to 2031; the odds on the two FDA catalysts restated for what each defines as a win. Corrected: the first draft said no approved drug had matched barzolvolimab's complete-response rate, but Xolair reached 34% to 44% across its three trials; it overstated the risk of new anaphylaxis cases from placebo patients crossing over; and it applied p<.00001 to every key secondary endpoint. Both reviewers kept the grades and the verdict. The first draft's model value was $28.95 a share and $24.32 after costs (its inputs run on the engine as it stands). Not taken: the second reviewer's further charge for launch selling cost beyond what the model's margin covers, because the tracker's cost definition leaves selling cost after launch to the margin in every record; it would take about $1.8 a share off the value after costs. Not re-checked: the second reviewer could not open the Phase 3 slide deck (HTTP 403), so the safety table and the arm of each anaphylaxis case rest on the research file and a call transcript; the German decision on Rhapsido and the launch figures for other companies were seen only in search summaries. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $17.85 to $16.92 and the stress test after costs from $9.44 to $8.95. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares fell from $37.89 to $31.12 in the two days after the Phase 3 results of 22 Sep 2026, when two probable anaphylaxis cases and hair colour change in about half of patients were disclosed, and at $31.41 they are 30% below the 12 Aug 2026 high of $45.14, after prurigo nodularis (July) and atopic dermatitis (November) failed. The market pays about $1.82B above cash for the drugs. The model puts them at $1.16B (spontaneous urticaria $1,038M, inducible urticaria $143M, CDX-622 -$25M), which with $650M of cash gives $22.42 per diluted share, -29% against the price, before overhead the model does not charge. The 15 analysts who cover it have a mean target of $61.57, which on this model needs peak sales of about $4.3B in spontaneous urticaria.",
+  "marketFears": [
+   "Hair colour change in about half of patients, skin pigment changes and neutropenia make it a drug of last resort",
+   "A boxed warning for anaphylaxis after two probable first-dose cases",
+   "A launch about the start of 2029 into a market where a pill (Rhapsido) and a cheaper omalizumab biosimilar are already established",
+   "Nothing beyond hives: three failed attempts to widen the drug in 15 months",
+   "A first launch by a company with no sales force, and a raise before it",
+   "52-week safety data and the human study of sperm production not yet published"
+  ],
+  "closesGap": [
+   {
+    "event": "New barzolvolimab uses named (guided by year end)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Full 24-week Phase 3 data at the AAAAI meeting, 19 to 22 Feb 2027 (guided)",
+    "date": "2027-02-20"
+   },
+   {
+    "event": "Year-end results and call: human sperm-production study, 2027 plans, cash (estimated date)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "52-week Phase 3 data (not guided; estimated)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "BLA submission (guided for 2027; the third quarter is my estimate)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "FDA filing decision: review type, goal date, advisory committee or not (estimated)",
+    "date": "2027-11-30"
+   },
+   {
+    "event": "Financing for the launch (estimated)",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "FDA decision and label (estimated from a 2027 submission and a standard review)",
+    "date": "2028-09-30"
+   }
+  ],
+  "trapRisks": [
+   "The label carries a boxed warning or blood-count monitoring and specialists keep the drug for patients two other drugs have failed: at $0.6B of peak sales the model value is about $14.18 a share and about $9.20 after costs.",
+   "The 52-week data add anaphylaxis cases or show neutropenia with infection.",
+   "Launch costs exceed the estimate: the model charges $165M a year of overhead, new trials and pre-launch cost to the start of 2031 and leaves selling cost after launch to a margin that steps up to 47% by the fourth year; a first launch against Novartis, Sanofi and Regeneron, and Roche could cost about $220M more than that allows, about $1.8 a share off the value after costs.",
+   "A raise of $400M or more at or below today's price (about 12.7M shares at $31.41, 16% of the basic count).",
+   "New uses named by year end restart Phase 2 spending after three earlier attempts outside hives failed.",
+   "An oral KIT inhibitor (Sanofi's BLU-808 finished Phase 2 in October 2026, no data yet) or a payer step through biosimilar omalizumab narrows the group of patients left for it."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $650.3M at 30 Sep 2026 with no debt. Operating cash use was $188.0M in nine months (about $63M a quarter); Q3 operating expenses were $82.3M (R&D $67.4M, G&A $14.8M), including $11.0M of stock compensation. The company guides cash through 2028, about the date of a first launch, and says paying the $52.5M Kolltan approval milestone in cash would shorten that. It raised $345M gross in April 2026 at $29.00 (11.9M shares) and filed a new automatic shelf on 5 Nov 2026; the earlier $300M at-the-market programme expired unused. Selling the drug in the US needs a field force Celldex does not have. On the costs assumed here the company needs about $440M more than it has before sales cover its costs, and about $660M if a first launch costs more than the model's stepped margin allows. I assume $400M of new equity (about 12.7M shares at $31.41, 16% of the basic count, though the tracker counts the new shares at the model value of $22.42, about 17.8M shares); a partner outside the US or borrowing once the drug is approved could supply the rest.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $1.81B, or $22.42 per diluted share (80.6M shares), against the $31.41 price, a gap of -29%; after $165M a year of overhead, new trials and pre-launch cost to the start of 2031 and a $400M raise it is $16.92 (-46%), and the stress test gives $13.49 (-57%). The price equals the model value at about $2.0B of peak sales in spontaneous urticaria and the value after costs at about $2.5B, against the $1.25B modelled, so the market pays for more than a drug used mainly after others have failed. At the 7 Dec 2026 close of $28.88 the gaps are -22% and -41%. Even $2.2B of peak sales, the top of the range I think plausible with an unrestricted label, gives about $34.47 a share and $28.25 after costs. The shares are cheap on this model only if the drug becomes a first choice ($3B gives about $44.61 a share, $37.01 after costs) or the company is bought."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "barzolvolimab (CDX-0159), anti-KIT antibody, chronic spontaneous urticaria",
+  "reason": "Barzolvolimab has controlled proof: two Phase 3 trials in 1,939 patients met every primary and key secondary endpoint, with complete clearance level with Xolair's best trial and above the two newer drugs, each in its own trials, and activity after Xolair has failed, and Celldex owns it outright with US exclusivity to the end of 2040. Its weaknesses are that it is one drug in one disease area after three failed attempts to widen it, that it is not yet filed or approved, and that pigment changes, neutropenia and an anaphylaxis warning may confine it to patients other drugs have failed. Graded Solid as a real, long-lived, wholly owned asset with a single-product weakness; the label risk argues for a lower grade until the FDA has ruled.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "A label with a boxed warning, blood-count monitoring or fertility wording that keeps the drug to patients whom Rhapsido or omalizumab has failed",
+   "Rhapsido (a pill, about three years ahead, guided by Novartis to more than $4B) and cheaper omalizumab biosimilars take the first-line patients, and an oral KIT inhibitor could follow",
+   "A first launch by a company with no sales force and cash only through 2028, so a raise of about $400M or more, or a partnership on weaker terms"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Solid by the second check: controlled proof, exclusivity to about 2041 and no second leg. The reason no longer claims the highest complete-response rate, which Xolair matches across its trials."
+ },
+ "spending": {
+  "date": "2026-12-08",
+  "checked": true,
+  "_checkNote": "The second check found the first draft's $140M a year too low and proposed $195M (range $175M to $215M), adding trials in the new uses, launch selling cost that the stepped margin does not cover, and the gap between option grants and the expense booked. Taken: the new-use trials ($25M a year) and the later cut-off (2031, with the launch), which give $165M. Not taken, and given as a sensitivity in the basis instead: the launch selling cost, because the tracker leaves selling cost after launch to the margin in every record, and the option-grant gap, because the tracker counts stock compensation as expensed. The $400M raise was kept: a larger raise, counted at the model value of $22.42 a share, would lift, not lower, the per-share figure.",
+  "annualUSDm": 165,
+  "annualBasis": "Q3 2026 G&A was $14.8M, about $59M a year, including about $21M a year of stock compensation and the first commercial planning costs (10-Q). Research outside the three modelled drugs: the 10-Q's other programmes line was $10.1M in Q3, about $40M a year, plus about $25M a year for trials in the new barzolvolimab uses the company has said it will name (my estimate) = $65M. Selling, market access and medical affairs before launch, beyond today's G&A: about $40M in 2027 and about $125M in 2028 (my estimate; the company gives no budget), about $165M in all, or about $40M a year spread over the 4.1 years to the start of 2031. Total about $59M + $65M + $40M = $165M a year. After launch the tracker leaves selling cost to the model's stepped margin and does not charge it here. That is generous for a first launch: about $190M a year of selling cost beyond G&A in 2029 and 2030 would exceed the room the margin leaves on modelled sales of $25M and $195M by about $220M, and charging that as well would take about $1.8 a share off the value after costs. Also not counted: options granted in the first nine months of 2026 were worth $59M at grant against $27.9M of stock compensation expensed (10-Q). The development of the three modelled drugs ($270M, $80M and $350M) is charged by the model and is not in this figure.",
+  "untilYear": 2031,
+  "untilBasis": "The lead drug is modelled to launch at the start of 2029, and the tracker charges corporate cost for two years after a first launch, until sales cover it (modelled sales are about $25M in 2029, $195M in 2030 and $470M in 2031), so the cost is charged to the start of 2031. The company's own guidance, cash through 2028 and up to the initial launch, fits that launch date.",
+  "raiseUSDm": 400,
+  "raiseBasis": "From 30 Sep 2026 to the start of 2031 is 4.25 years. The cash need on these inputs is about $350M of development for the two hives uses, about $100M that CDX-622 would absorb by then, and $165M x 4.25 = $700M of the costs above, about $1,150M in all, less about $60M of early launch contribution, against $650M of cash: a gap of about $440M. I assume $400M of equity, in line with the $345M raised in April 2026 (about 12.7M shares at $31.41, 16% of the basic count); interest income (about $26M a year today, not counted) would cover the rest. The tracker counts the new shares at the model value of $22.42 a share, because that is below the share price: about 17.8M new shares, 22% more than today's diluted count. A launch that costs more than the stepped margin allows would widen the gap by about $220M, to be borrowed against an approved drug, paid by a partner outside the US or raised. A larger raise would not be the cautious assumption here: at a model value above the value after costs, each extra dollar raised lifts the per-share figure."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-08",
+  "checked": true,
+  "_checkNote": "Kept at Proven in a controlled trial by the second check. Contested was tested and does not fit: no regulator has disputed the data and the anaphylaxis rate is at or below Xolair's. Revisit if the 52-week data add cases or the FDA calls an advisory committee.",
+  "grade": "Proven in a controlled trial",
+  "assetId": "barzolvolimab-chronic-spontaneous-urticaria",
+  "drug": "barzolvolimab",
+  "indication": "Chronic spontaneous urticaria in adults who remain symptomatic despite H1 antihistamines",
+  "evidence": "EMBARQ-CSU1 and EMBARQ-CSU2 were randomized, double-blind, placebo-controlled Phase 3 trials (n=963 and n=976) that met the primary endpoint at both doses with p<.00001: the weekly urticaria activity score at week 12 fell 8.3 to 9.8 points more than on placebo, and 42% to 46% of patients had a complete response against 9% to 13%, with every key secondary endpoint met.",
+  "vsStandard": "No head-to-head trial. In their own trials Xolair cleared 34% to 44% of patients completely at week 12 against 5% to 9% on placebo, Dupixent 30% to 32% against 13% to 17% and Rhapsido 28% to 31% against 7% to 11%. Barzolvolimab's 42% to 46% against 9% to 13% is above the two newer drugs and level with Xolair's best trial, and it held in patients omalizumab had failed (42% to 55%), a group in which Dupixent missed its trial. On the change in the main score it is ahead of Dupixent and Rhapsido but not clearly ahead of Xolair, and it has more visible side effects than any of the three.",
+  "mechanism": "Validated by its own pivotal trials: removing mast cells by blocking KIT clears hives. Mast cells are the cell that omalizumab, the standard biologic, acts on by another route. The same mechanism gave no clinical benefit in eosinophilic esophagitis, prurigo nodularis or atopic dermatitis.",
+  "path": "A US BLA is planned for 2027; management has said at investor conferences that it will carry the full 52-week data for both regimens, that there are no gating items, that toxicology is complete and that it has been aligned with the FDA throughout. No designation, review type or goal date; a decision about the second half of 2028 is inferred from a standard review.",
+  "risk": "Two probable anaphylaxis cases after the first dose could bring a boxed warning, as Xolair carries, and pigment changes, neutropenia and the effect on sperm production in animals could bring monitoring or restrictive wording; the 52-week safety data are not yet in.",
+  "provesIt": {
+   "event": "Full 24-week Phase 3 data at the AAAAI meeting (19 to 22 Feb 2027), then the 52-week data and the BLA submission in 2027",
+   "date": "2027-02-20"
+  }
+ }
+}

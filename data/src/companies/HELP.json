@@ -1,0 +1,1392 @@
+{
+ "ticker": "HELP",
+ "name": "Helus Pharma Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Toronto, Ontario",
+ "website": "https://www.helus.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer or strategic review found. Helus's EDGAR file (471 filings, checked 8 Dec 2026) holds no tender-offer or merger form (no Schedule TO, 14D-9, Form 425, F-4, F-8, F-80 or 13E-3), and no press release filed on Form 6-K from October 2025 to 3 Dec 2026 announces a sale process. The two Schedule 13Ds filed on 9 Sep 2026 report the two co-founders' own holdings (5.8% each at 1 Sep 2026) and are not activist or bid filings; no holder owned 10% or more at 14 Aug 2026, and a shareholder rights plan has been in place since 2021. A Schedule 13G filed on 8 Dec 2026 reports a fund group with 5,002,721 shares (5.1%), 666,985 of them issuable on warrants, at the 7 Dec close; it is a passive holder's form, not a bid. The company was Cybin Inc. until 2026: its US listing moved from NYSE American (CYBN) to Nasdaq (HELP) on 5 Jan 2026 and the legal name changed on 1 Oct 2026; it also trades on Cboe Canada. It is a Canadian foreign private issuer (Forms 40-F and 6-K, IFRS in US dollars, fiscal year to 31 March). It has had three chief executives in 2026: one appointed on 10 Feb stepped down on 20 Apr at the board's request, a co-founder served in the interim, and a former president of Intra-Cellular Therapies took over on 3 Aug. The two co-founders left their executive and consulting roles on 26 Oct 2026, were paid $4.8M on termination and stay on the board. No other company holds rights in HLP003 or HLP004.",
+ "profile": "clinical_stage",
+ "oneLiner": "Helus (formerly Cybin) develops HLP003, a deuterated analogue of psilocin given in two supervised sessions as an add-on to an antidepressant in major depression: the first Phase 3 trial was positive on 16 Nov 2026 with three serious adverse events on the drug, the second reads out in Q4 2027, and a US filing is guided for 2028.",
+ "whyOnList": "Researched on request on 8 Dec 2026; the value screen's first pass had scored its assets 3 of 5, ranked it 69th and not picked it for full research. At $8.13 the market cap is $795M on the share count after the offering that closed on 3 Dec 2026, about $490M above pro forma cash of $305M, for a psychedelic depression drug with one positive Phase 3 trial, three serious adverse events to explain and a second trial due in Q4 2027. The model values the drugs at $117M and the shares at $4.09 (-50% against the price), or $1.80 after overhead, pre-launch cost and the raise a launch needs. The price assumes peak sales of about $1.7B for HLP003, or about $2.9B once those costs are counted, against the $750M modelled for a drug that would be the third to fifth psychedelic on the market. The next 18 months turn on the EMBRACE readout, the first FDA decisions on other psychedelics and how the company funds itself.",
+ "therapeuticAreas": [
+  "Psychiatry",
+  "Major depressive disorder",
+  "Generalized anxiety disorder"
+ ],
+ "market": {
+  "price": 8.13,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 795.4,
+  "sharesBasicM": 97.841,
+  "sharesDilutedM": 103.3,
+  "sharesNote": "Counted as it stands on 8 Dec 2026, after the offering that closed on 3 Dec 2026, not at the 30 Sep 2026 balance sheet. Basic: 79,550,749 shares at 30 Sep 2026 (interim statements), plus 41,668 (restricted stock units settled 5 Oct), 215,250 (warrants exercised at US$8.14 on 6 to 7 Oct) and 64,582 (units settled 20 Nov) = 79,872,249 at 1 Dec 2026 (prospectus supplement), plus 17,968,750 sold at US$8.00 on 3 Dec 2026 with the underwriters' option exercised in full (closing release) = 97,840,999; $8.13 x 97.841M = $795.4M. No filing covers 1 to 8 Dec, so exercises or grants in those days are not known. Cash is pro forma on the same basis and is not a reported balance: $171.1M at 30 Sep 2026 (interim statements) plus $133.8M of net proceeds from the offering that closed on 3 Dec 2026 ($143.75M gross less the 6.0% underwriting fee of $8.6M and estimated expenses of $1.3M) = $304.9M, with nothing deducted for spending since 30 Sep because no later balance is published (the estimated balance on 8 Dec 2026 is about $275M; see the runway note). The date shown beside the cash figure is the balance-sheet date, as in the tracker's Abivax record. Diluted, by the treasury method at $8.13, is 103,298,533, entered as 103.3M and built as follows. (a) The 9,004,888 warrants struck at US$8.14 from the October 2025 financing expire on 16 Dec 2026, 30 days after the Phase 3 topline release. At $8.13 they are one cent out of the money and add nothing. If all were exercised before they lapse, the basic count would rise to 106.85M and cash by $73.3M (9,004,888 x 8.14), and the diluted count to about 112.3M, or to about 113.7M if the exercise also counts as a financing under the co-founders' arrangement (my inference; earlier warrant exercises did produce such awards). On the model that is $4.41 a share, or $4.36 with those awards, against $4.09 here. If they lapse, 2,796,197 warrants remain. The closes of 7 Dec ($8.43) and 8 Dec ($8.10) sit either side of the strike. (b) The two co-founders are entitled to awards equal to 16% of the shares issued in financings completed on or before 31 Dec 2026: each is entitled to 40% of the room a financing opens under the 20% rolling incentive plan, once financings since 26 Sep 2025 total C$75M (circular). The 16% is my arithmetic; it fits all eight awards traced, 9,386,478 units in all, though the filings do not name the recipients award by award. Their consulting agreements ended on 26 Oct 2026 but the entitlement survives to 31 Dec 2026. The December offering created 2,875,000 such units, which vest at once and had not been granted at 1 Dec 2026; they are counted in full, as are 34,440 units owed to certain directors and former officers, a number equal to 16% of the October warrant exercise. The prospectus supplement describes the co-founders' entitlement as performance-based awards from the equity pool or cash in lieu, subject to the board's approval; the eight earlier awards were made in units, so these are counted as shares. Settled in cash, the December award would cost about $23M in place of 2,875,000 shares, and the model value would be $3.98 a share instead of $4.09. Any further share sale completed by 31 Dec 2026 would add 16% more shares on top of those sold; one completed after that date would not. (c) Every other class: 2,129,553 restricted stock units outstanding at 1 Dec 2026, counted in full; 283,334 performance units that vest on share-price targets over three years (the first target was met on 15 Sep 2026), counted in full although conditional (without them the count is 103.0M); 766,462 options at 1 Dec 2026, of which 413,496 are in the money (144,240 at C$8.39, 48,800 at C$10.00, 35,000 at C$10.45, 95,000 at C$11.00 and 90,456 at US$6.61, from the 30 Sep 2026 table) and add 70,437 net shares, the other 352,966 being out of the money (the supplement does not say which 59,473 options lapsed or were cancelled after 30 Sep, and I assume none of them was in the money); 367,106 warrants at C$9.50 expiring in 2030, which add 64,770 net shares; 635,887 warrants at US$15.20 (August 2028), 1,754,386 at US$19.38 (May 2029) and 38,818 at C$24.32 (2030), all out of the money; no pre-funded warrants and no preferred shares. Canadian-dollar strikes are converted at US$0.7048, the 30 Sep 2026 rate in the statements. Sum: 97,840,999 + 2,129,553 + 34,440 + 2,875,000 + 283,334 + 70,437 + 64,770 = 103,298,533. Every instrument counted in full whatever its strike would be 115.7M. Not counted: the shares from the $500M raise assumed in the cost block (about 122.3M at the model value of $4.09), which the value after costs adds, and awards still to be made under the plan, which allows awards up to 20% of issued shares (19.6M today, far more than are outstanding). In the six months to 30 Sep 2026, 11.2M shares, 14% of the count at that date, came from settling restricted stock units, so older share counts and data-vendor counts are a poor guide.",
+  "cashUSDm": 304.9,
+  "cashDate": "2026-09-30",
+  "cashNote": "Pro forma, not a reported balance. $171.071M of cash at 30 Sep 2026 (interim statements filed 13 Nov 2026; all cash, no investments) plus $133.825M of net proceeds from the offering that closed on 3 Dec 2026 (17,968,750 shares at US$8.00 = $143.75M gross, less the 6.0% underwriting fee of $8.625M and estimated expenses of $1.3M; prospectus supplement and closing release) = $304.896M, entered as $304.9M. Nothing is deducted for cash spent since 30 Sep, because no later balance has been published. Operating cash use has run at $32M to $37M a quarter, $4.8M was paid to the co-founders on termination on 26 Oct 2026, and $1.75M came in from the warrants exercised on 6 to 7 Oct 2026 (not added), so cash on 8 Dec 2026 is probably about $275M, the financial file's estimate. At $275M the model value would be $3.80 a share and the value after costs $1.61. The $73.3M the US$8.14 warrants would bring if exercised by 16 Dec 2026 is not counted. The cash date is left at the balance-sheet date, as in the tracker's Abivax record, which was also written just after an offering.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings: loans and borrowings were nil at 30 Sep 2026 and in the December 2026 prospectus supplement. The $50M of convertible debentures issued in June 2025 were converted ($29.85M into 4.58M shares) or repaid ($20.15M plus a $2.6M fee) by 3 Nov 2025. Total liabilities were $18.8M at 30 Sep 2026 (payables and accruals $17.8M; lease liabilities $1.0M, left out of debt by the tracker's definition). All warrants are classed as equity; there is no warrant or derivative liability and no contingent consideration. Committed but not on the balance sheet: study agreements of up to $84.8M over the 24 months to 30 Sep 2028, cancellable with fees (they are part of the remaining development cost of HLP003, not debt). Nothing the filings disclose is owed to third parties on HLP003 or HLP004: the Adelia milestones were met in 2023 and Small Pharma was bought for shares. The only royalty in the filings is about 2%, with up to $9.5M of milestones, owed to Mindset Pharma on a licensed class of tryptamines whose scope the filings do not tie to a programme; I take it to cover preclinical compounds, not HLP003. The second check supports that reading: the interim statements say the licence supports early-stage research programmes, Mindset's own release of September 2022 limits it to preclinical compounds in one family of its portfolio, and all $9.5M of the milestones was still outstanding at 30 Sep 2026 although the first falls due when a Phase 1 trial is completed, which HLP003 did in January 2024. If the 2% did apply to HLP003 the model value would be $3.93 a share.",
+  "quarterlyOpexUSDm": 39.6,
+  "runwayGuidance": "No dated cash runway is given in any document read (MD&A of 12 Nov 2026, the Q2 results release, the prospectus supplement, the December releases, the October and November decks). The MD&A, written before the December offering, says the company believes its working capital is sufficient for its short- and long-term needs and that it expects further financings. The supplement assigns $49.4M of the December proceeds to the EMBRACE trial up to its topline, anticipated in the fourth quarter of 2027, $4.2M to starting the HLP004 Phase 2 study and the rest to working capital, which it says also funds other HLP003 work in amounts not yet determined, and says more capital will be needed. Operating cash use was $35.3M in the quarter ended 30 Sep 2026 and $37.1M, $37.3M and $31.9M in the three quarters before. The $39.6M shown is operating expenses excluding share-based compensation (research $30.3M, G&A $9.3M), the company's own cash-based figure; reported operating expenses were $104.5M including $65.0M of share-based compensation, $58.7M of it for awards that vested at once, and with the remaining $6.2M of share-based compensation the quarter would be $45.8M. My arithmetic, not guidance: about $275M of cash today at $36M to $45M a quarter lasts six to seven and a half quarters, which ends about the middle or the second half of 2028, after the EMBRACE readout and before a filing could be reviewed or the drug launched.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 43.46,
+  "analystRatingSummary": "12 analysts, consensus Strong Buy; mean target $43.46, median $47.23, range $14.87 to $69.99 (S&P Global data on stockanalysis.com, 8 Dec 2026). TipRanks shows 9 analysts over three months with a mean of $48.67 (range $22 to $70). Latest named targets: Mizuho $36 (8 Dec 2026, new coverage), H.C. Wainwright $70 (4 Dec), Lucid Capital $64 (4 Dec, cut from $79), Canaccord Genuity $50 (3 Dec, cut from $58), Guggenheim $49 (19 Nov), Bloom Burton $47 (18 Nov), TD Cowen $65 (16 Nov), Barclays $35 (16 Nov), Jefferies $22 (16 Nov). Several of these firms were underwriters or agents in the company's 2025 and 2026 offerings. Consensus revenue is $8.4M for the year to March 2028 and $143.0M for the year to March 2029 (Simply Wall St, 7 analysts)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax losses of $338.8M at 31 Mar 2026 (Ireland $190.8M, Canada $94.0M, United Kingdom $33.5M, United States $20.4M), with more added since, would shelter early profits; the tracker taxes all profit at 21% and does not value tax losses, so this is unvalued upside (the intellectual property sits in the Irish subsidiary, where the largest pool is). Not valued for lack of data: HLP005, a preclinical series of tryptamines and phenethylamines with a development candidate guided for the second half of 2027 (its cost is in the cost block); the older DMT assets that came with Small Pharma (SPL026, SPL028) and the phenethylamine CYB210010, none in an active company trial; and the stated aim of developing HLP003 in alcohol use disorder, for which no trial is registered. An investigator study of HLP003 at Ohio State University (40 patients, brain imaging) is not a registration study. No royalty interests, listed stakes or priority review voucher; the company says its candidates may not qualify for a national priority voucher.",
+ "thesis": {
+  "bull": [
+   "The first Phase 3 trial, APPROACH (222 patients analysed, 45 US sites), met its primary endpoint on 16 Nov 2026: two 16 mg doses three weeks apart, added to a stable antidepressant, cut the MADRS depression score at week 6 by 7.6 points more than placebo (p<0.0001) and by 7.0 points more at week 12 (p<0.0001). Remission was 50.9% against 18.2% at week 6 and 40.2% against 15.5% at week 12.",
+   "That difference is larger than the 2 to 5 points cited for the antipsychotics approved as add-ons (Vraylar alone sold $3.6B in 2025 across its uses) and larger than the 4 to 6 points expected before the readout; it was already 5.0 points the day after the first dose.",
+   "The dosing is light: two sessions gave a 12-week effect in the trial, and re-dosing every three months or less often is being studied, against 34 to 56 clinic visits in a first year of Spravato on its label schedule. Spravato reached $2.2B of sales in the last four quarters through clinics that already exist.",
+   "Wholly owned worldwide, with no partner and no royalty that the filings tie to HLP003; FDA Breakthrough Therapy designation since March 2024; US patents to mid-2041 (the company says at least 2042); about $305M of pro forma cash after the December 2026 offering and no debt.",
+   "The second pivotal trial, EMBRACE, repeats the 16 mg against placebo comparison on the same endpoint with about the same number of patients per arm, so anything like the first result would again be significant, and it adds the low-dose arm the FDA's guidance asks for.",
+   "Federal policy has turned favourable: the FDA's July 2026 final guidance sets out what a psychedelic filing needs, and an April 2026 executive order tells the DEA to begin its scheduling review when Phase 3 is complete instead of at approval."
+  ],
+  "bear": [
+   "All three treatment-related serious adverse events in APPROACH were on HLP003 (112 patients): a suicide attempt 55 days after the last dose and two admissions for worsening depression 45 and 54 days after. The company rates them possibly related and consistent with background risk; the FDA has given no view, and a warning or a restrictive risk programme is possible.",
+   "APPROACH used an inactive placebo, and perceptual disturbance (42.9% against 11.8%) and visual hallucination (33.0% against 6.4%) will have told many patients which arm they were in. The FDA's guidance calls an inert placebo problematic for judging efficacy. No blinding or expectancy data, confidence intervals or discontinuation figures have been published, and nothing on HLP003 is peer-reviewed.",
+   "Filing needs the second trial (topline guided for Q4 2027; no enrolment count published), one-year follow-up and clinical pharmacology studies not yet seen, so a complete NDA falls about late 2028, an FDA decision in 2029 and, after DEA and state rescheduling, a launch in early 2030 (my estimates; the company guides only to a filing in 2028).",
+   "By then it would be the third to fifth psychedelic on the market: COMP360 is filed with a priority voucher and guided to launch in the first half of 2027, DT120 is to be filed in the first half of 2027, Eli Lilly owns BPL-003, and a non-profit's psilocybin for major depression, reported filed, aims at low cost.",
+   "Helus has never sold a drug, has fewer than 100 staff and has given no price, payer plan or sales-force size. A supervised session of about eight hours (EU trial register) needs certified sites, two monitors under the FDA's guidance and billing codes that have no payment rates.",
+   "It funds itself by selling shares: 79.6M shares at 30 Sep 2026 became 97.8M on 3 Dec, the co-founders are entitled to awards equal to 16% of every financing completed in 2026, $65.0M of share awards were expensed in one quarter, and on the costs assumed here about $500M more is needed before sales cover costs.",
+   "HLP004 has no placebo-controlled evidence: its Phase 2 reported only a change within the 20 mg arm, the 2 mg arm responded at 30%, the shares fell 34% that day, and the programme has been restarted as monotherapy at a higher dose."
+  ],
+  "keyDebate": "Is HLP003 a drug that interventional psychiatry clinics add for patients an antidepressant has not helped, late to a crowded class and priced for an add-on use (about $0.3B to $1.5B a year), or does the size of its effect make it the preferred psychedelic in the largest depression population despite arriving third or later ($3B or more)? And does the 7.6-point effect hold against a low-dose control, with safety clean enough for a workable label? The model takes $750M at 55% odds; the share price needs about $1.7B before the costs the model leaves out and about $2.9B after them."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Dec 2026 to Mar 2027 (my inference; not a Helus event)",
+   "certainty": "estimated",
+   "event": "First FDA decision on a psychedelic: COMP360 (psilocybin, Compass Pathways) in treatment-resistant depression, reported filed in full on 9 Nov 2026 with a priority voucher that targets a review of one to two months; no acceptance or decision announced as of 8 Dec 2026",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Approval with a risk programme modelled on Spravato's and DEA rescheduling within about 90 days, which would show that the path HLP003 must follow is open. A refusal or a long delay over unblinding, suicidality or monitoring would count against the whole class. The 65% is my estimate: this tracker gives COMP360 an 80% chance of approval, and the figure here also asks for a decision in this window and a workable risk programme.",
+   "sourceUrl": "https://biospace.com/press-releases/compass-pathways-completes-comp360-psilocybin-new-drug-application-to-u-s-fda-for-treatment-resistant-depression"
+  },
+  {
+   "date": "2026-12-16",
+   "windowEnd": "2026-12-16",
+   "dateLabel": "16 Dec 2026 (fixed by the warrant terms)",
+   "certainty": "fixed",
+   "event": "Expiry of 9,004,888 warrants struck at US$8.14 (from the October 2025 financing), 30 days after the APPROACH topline release; exercise in full would add 9.0M shares and $73.3M of cash",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "The shares trade above US$8.14 and most of the warrants are exercised: about $73M of cash at no discount, which would reduce the raise needed later. The 7 Dec 2026 close was $8.43 and the 8 Dec close $8.10. An exercise may also give the co-founders units equal to 16% of the shares issued (my inference).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018736/dp258073_suppl.htm"
+  },
+  {
+   "date": "2027-01-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (my inference; filing not confirmed; not a Helus event)",
+   "certainty": "estimated",
+   "event": "Possible FDA action on PSIL201, the psilocybin of the non-profit Usona Institute, in major depressive disorder: an NDA was reported complete on 2 Nov 2026 with a priority voucher (one newsletter, relayed by trade press; Usona declined to comment and the FDA has not confirmed it). Its Phase 3 trial uAspire (238 enrolled; 25 mg against 5 mg and placebo) has posted no results, and the registry estimates study completion on 30 Jan 2027",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For Helus the better outcomes are no approval in this period, or an approved product priced near the range other sponsors speak of ($30,000 or more a year). The worse ones are a low-priced psilocybin for major depression on the market two to three years before HLP003, which is why the price assumed here sits at the bottom of that range, and a refusal over blinding, which would count against the class. The 50% is a placeholder: no data are public and the filing is not confirmed.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06308653"
+  },
+  {
+   "date": "2027-02-12",
+   "windowEnd": "2027-02-19",
+   "dateLabel": "Mid-Feb 2027 (estimated from last year's 13 Feb filing)",
+   "certainty": "estimated",
+   "event": "Results for the quarter ended 31 Dec 2026: the first balance sheet after the December offering, the outcome of the warrant expiry, the charge for the co-founders' December awards and any update on EMBRACE enrolment",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Cash of about $265M or more (about $340M if the warrants were exercised), operating cash use still near $35M to $40M a quarter, an enrolment figure for EMBRACE that supports a Q4 2027 topline, and no new awards that vest at once beyond those owed on the December offering.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000012/cybin-financialstatementsx.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By end of Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Start of the Phase 2 monotherapy study of HLP004 30 mg against placebo in generalized anxiety disorder (about 144 patients); no registry record as of 8 Dec 2026",
+   "assetId": "hlp004-generalized-anxiety-disorder",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed by the end of March 2027, a registry record with enough sites to finish enrolment in about a year (the earlier 36-patient study took 16 months at six sites), and a guided date for the topline.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000100/helus-mdaxq2x27.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-09-15",
+   "dateLabel": "Mid-Jun to mid-Sep 2027 (my inference from the Q4 2027 topline; not guided)",
+   "certainty": "estimated",
+   "event": "EMBRACE enrolment complete: the last of 330 patients must receive a first dose in this window for a topline in Q4 2027 (the registry still estimates primary completion on 7 Jun 2027 and study completion on 9 Aug 2027; no enrolment count has been published)",
+   "assetId": "hlp003-adjunctive-mdd",
+   "type": "Enrollment",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "The company announces full enrolment by about August 2027 and repeats the Q4 2027 topline. APPROACH enrolled 223 patients in 19 months at 45 US sites; EMBRACE needs 330 in about the same time at about 70 sites in eight countries.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06793397"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (my inference; not guided)",
+   "certainty": "estimated",
+   "event": "Fuller APPROACH data at a medical meeting or in a journal: confidence intervals, discontinuations by arm, blinding and expectancy results, vital signs and all serious adverse events by arm (the company has guided nothing; this would be usual practice)",
+   "assetId": "hlp003-adjunctive-mdd",
+   "type": "Data update",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "A confidence interval for the week 6 difference that excludes about 4 points, few and balanced discontinuations, an effect that holds in patients who guessed their arm wrongly or had used psychedelics before, no serious adverse event beyond the three disclosed, and a peer-reviewed paper.",
+   "sourceUrl": "https://ir.helus.com/static-files/1c513f94-dfdb-4229-b622-6b5f2d8f35c0"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided)",
+   "certainty": "guided",
+   "event": "Development candidate named from the HLP005 research series (tryptamines and phenethylamines, preclinical)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "A candidate with a stated use and a shorter or non-hallucinogenic profile, at a cost that does not add to the raise. It is not in the model.",
+   "sourceUrl": "https://ir.helus.com/static-files/4793d114-24aa-48d6-a04e-a028156a17d1"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027 (guided)",
+   "certainty": "guided",
+   "event": "Topline from EMBRACE, the second pivotal Phase 3 trial of HLP003 (330 patients; 16 mg, 8 mg or placebo; MADRS at week 6, key secondary at week 12). On the registry's dates it could come as early as September 2027; the company's guidance is newer",
+   "assetId": "hlp003-adjunctive-mdd",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "16 mg beats placebo on MADRS at week 6 by 5 points or more and holds at week 12, 8 mg gives a smaller effect than 16 mg, and there is no cluster of suicide-related serious adverse events on the drug. In the model a positive result takes the odds of approval from 55% to about 69% and the value from $4.09 to about $4.88 a share; a failure leaves about $0.93.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018035/dp257414_ex9901.htm"
+  },
+  {
+   "date": "2027-12-01",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Late 2027 to 2028 (my estimate; after the EMBRACE readout)",
+   "certainty": "estimated",
+   "event": "Equity raise or partnership outside the US to fund the filing and the launch (the company says it will need more capital; I assume about $500M of new equity)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Money raised after a positive EMBRACE at a price well above today's, or a partner outside the US paying a large sum up front. The co-founders' 16% award does not apply to financings completed after 31 Dec 2026.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018736/dp258073_suppl.htm"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (my inference; not guided)",
+   "certainty": "estimated",
+   "event": "Pre-NDA meeting with the FDA and the first parts of a rolling NDA for HLP003: the first public sign of what the FDA wants on the safety database, the serious adverse events, a risk programme and scheduling",
+   "assetId": "hlp003-adjunctive-mdd",
+   "type": "Regulatory meeting",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "The company reports agreement that the two trials and the EXTEND data support a filing, with no new study required, and starts the rolling submission.",
+   "sourceUrl": "https://www.fda.gov/media/169694/download"
+  },
+  {
+   "date": "2028-11-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (guided; no quarter given, late 2028 is my estimate)",
+   "certainty": "guided",
+   "event": "NDA submission to the FDA for HLP003 as adjunctive treatment of major depressive disorder (the company expects to file in 2028; a complete filing with one-year data on all patients points to late 2028, and a slip of more than about a quarter in EMBRACE would push it into 2029)",
+   "assetId": "hlp003-adjunctive-mdd",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A complete NDA submitted in 2028 with both pivotal trials, one-year EXTEND data and the clinical pharmacology studies, and a request for priority review. The model assumes a decision in 2029 and a launch in early 2030.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1833141/000106299326005468/exhibit99-1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "hlp003-adjunctive-mdd",
+   "drug": "HLP003",
+   "brand": "none yet",
+   "codes": "CYB003 (former code)",
+   "indication": "Adjunctive treatment of major depressive disorder in adults with an inadequate response to an antidepressant",
+   "modality": "small molecule",
+   "target": "Serotonin 5-HT2A receptor (agonist)",
+   "mechanism": "A deuterated analogue of psilocin, the active form of psilocybin, taken by mouth. It is a serotonin receptor agonist of the classic psychedelic class and produces a psychedelic experience, so it is given in a supervised session with psychological support (the protocols allow for up to 8 hours; the company has not published the usual length). In the Phase 3 trials it is given twice, three weeks apart, on top of the patient's existing antidepressant. No drug of this class is approved.",
+   "stage": "Phase 3",
+   "stageDetail": "The first of two pivotal trials, APPROACH (NCT06564818; 223 enrolled, 222 analysed), met its primary and key secondary endpoints, reported on 16 Nov 2026 as topline data only. The second, EMBRACE (NCT06793397; 330 planned, randomized 1:1:1 to 16 mg, 8 mg or placebo; about 70 sites in eight countries), started on 10 Dec 2025 and is recruiting; the company guides its topline to Q4 2027, while the registry still estimates primary completion on 7 Jun 2027. The extension study EXTEND (NCT06605105; up to 550 patients) has run since July 2025 and follows patients for about a year from the first dose, with re-dosing on relapse. The company expects to file a US NDA in 2028 and gives no quarter; it has not said it would file on APPROACH alone. No FDA comment on the APPROACH data, no pre-NDA meeting and no filing plan outside the US were found.",
+   "designations": "FDA Breakthrough Therapy designation for adjunctive treatment of major depressive disorder, granted 13 Mar 2024 on the Phase 2 data and still held; the company notes that it brings the fast-track features, including rolling review. No national priority voucher: the company says its candidates may not qualify. No designation from a regulator outside the US was found.",
+   "rights": "Wholly owned worldwide; no partner, option or out-licence in any territory. The deuterated psilocin work came with Adelia Therapeutics, whose milestones were all met by June 2023, and no royalty on it is disclosed. The one royalty in the filings (about 2%, with up to $9.5M of milestones) is owed to Mindset Pharma on a licensed class of tryptamines; the filings do not say which programme it covers and describe it as access to preclinical compounds, so I take it not to apply to HLP003. Thermo Fisher makes drug substance and capsules in the US under a May 2025 agreement (sites in South Carolina and Ohio); there is no commercial supply agreement yet, and one supplier makes the active ingredient. Osmind, a network of about 800 psychiatry clinics, is a logistics and reimbursement partner; Worldwide Clinical Trials runs the studies.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "My estimate: 40%, cut from 45% by the second check. The first draft took US sales (about 92% of the total) at the 50% this tracker uses for COMP360 and sales outside the US (about 8%) at about 25%, through partners or at lower prices (an assumption: Helus has no partner, price or filing plan abroad), about 48% blended, less about 3 points because Helus has never sold a drug and would launch third or later against Compass, Definium and Eli Lilly: 45%, the same as the tracker's Definium record. At a $750M peak, half of what those two records assume, the fixed cost of a clinic sales force, site certification under a risk programme and a reimbursement service while the monitoring codes have no payment rates is spread over fewer sales, so 5 points more come off. Companies of this size in psychiatry spend heavily: selling and administrative cost took 89% of Axsome's 2025 revenue and 74% of Intra-Cellular's in 2024, each on $640M to $680M of sales, and Harmony, lean and mature, kept 24% of $868M after research (their own filings and releases). A sales force that calls only on about 600 high-volume clinics is smaller than theirs, so I go no lower. No royalty is deducted; if the Mindset royalty of about 2% applied to HLP003 the margin would be 38%. The model applies the full margin only from the fourth year on the market.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "My estimate, cut from $1.2B by the second check on 8 Dec 2026; it is well below the analysts' figures. Patients: 21.0M US adults had a major depressive episode in the past year (2021 national survey); 8.9M (a 2021 claims-based estimate) to about 12M (Compass's estimate) are treated with drugs; about 63% do not remit on a first antidepressant (STAR*D), which is 5.6M to 7.6M people, of whom 2.8M to 4M count as treatment-resistant. That leaves 2.8M to 3.6M who have failed one antidepressant and are not yet treatment-resistant, the group the trials enrol. The trials also required a MADRS score of 24 or more (the share that severe is not published) and excluded patients already on an antipsychotic or a similar add-on, so the evidence sits where payers can ask for a generic add-on first. Treated share: after seven years Spravato reaches under 3% of treatment-resistant patients by Compass's account, and in German claims only 27% of patients get any add-on after a first failure. I assume about 30,000 US patients a year on HLP003 at peak in 2037: 0.8% to 1.1% of the not-yet-resistant group, and 60% of the 50,000 this tracker gives each of COMP360 and DT120 in depression, because HLP003 would be the third to fifth psychedelic on the market and its session runs about eight hours (the EU trial register entry for EMBRACE says patients are discharged no sooner than eight hours after dosing). Most of them would be new patients each year, since the extension study re-doses only on relapse or non-response; for scale, 58,483 US patients had 1,486,213 Spravato sessions in that drug's first 58 months (Sanacora and others, 2025), though its US sales have more than tripled since. Price: Helus has said nothing. Rivals speak of $30,000 to $75,000 a year for Spravato, but that is the label schedule at list price: the same study gives about 25 sessions per patient in all, about $22,000 to $33,000 at today's prices, and an industry analyst puts COMP360's list price at about $34,000 a year. I take about $12,500 list and $10,000 net a dose and 2.5 doses a year (two to start, then re-dosing every three months or less often), $25,000, less 8% for price competition among four or five psychedelics and possibly a low-cost psilocybin: about $23,000 net per patient-year. That is about level with a real Spravato patient and above the branded add-on pills ($18,000 to $21,000 a year at pharmacy acquisition cost). 30,000 x $23,000 = about $690M. Outside the US about $60M: Spravato's international sales are 12% of its total after six years, and each country must reschedule the drug. Total about $750M. Site capacity is a shared limit, not a private one: HLP003 alone needs about 75,000 sessions a year, about 300 treatment rooms in full-time use at one session per room per day, but with the patients this tracker gives COMP360 and DT120 the psychedelics together need about 0.5M long sessions a year, about 2,100 rooms, as many as all of Spravato occupies today (1,500 to 2,200 rooms for about 1.5M to 2.2M two-hour sessions a year). The FDA's guidance asks for two monitors, and the monitoring codes have no payment rates. Range: $0.3B (a restrictive label or a price war) to $1.5B (45,000 patients at $30,000 plus $0.1B abroad). Cross-checks: Spravato sold $374M, $689M, $1,077M and $1,696M in its fourth to seventh years; the model's curve gives HLP003 $335M, $494M, $633M and $726M in the same years, at or below Spravato in each. J&J has guided Spravato to $1B to $5B at peak. Mizuho (8 Dec 2026) puts peak-year revenue for HLP003 and HLP004 together at $2.2B before risk adjustment and $1.3B after; RBC puts COMP360 at about $1.9B in treatment-resistant depression; this tracker carries $1.5B each for COMP360 and for DT120 in depression, so HLP003 is entered at half of each. A TD Cowen figure of $1.3B of US peak sales was seen only in a search summary. The first draft's $1.2B (45,000 patients at $25,000) gave a late entrant nearly the leaders' patient count; at $1.2B and the first draft's 45% margin the model value would be $6.61 a share. Consensus revenue of $143M for the year to March 2029 implies an earlier launch than I think possible.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.25,
+   "yearsToPeak": 7,
+   "loeYear": 2041.4,
+   "loeBasis": "Launch in early 2030 (my estimate; 2030.25 in the model): the company guides only to an NDA in 2028. A complete filing needs the EMBRACE topline (Q4 2027) and one-year follow-up, which the last EMBRACE patients reach between about July and October 2028, so about late 2028; a decision then falls about mid-2029 on a priority review or late 2029 on a standard one (review clocks from general knowledge, not from a source opened); DEA rescheduling has taken 75 to 110 days after approval for eight recent drugs, with no precedent for a Schedule I psychedelic; and state rescheduling and site certification follow. That chain gives about the start of 2030 if the NDA goes in during 2028, which this record puts at 50%; a quarter is added for the chance that it slips into 2029 (second check). The tracker's Definium record allows 12 to 15 months from NDA to launch. Seven years to peak, as in the tracker's two other psychedelic records: slower than an oral launch, and on this peak no faster than Spravato was. Loss of exclusivity in mid-2041 (2041.4): the five US composition-of-matter patents named (US 11,724,985; 11,746,088; 11,834,410; 11,958,807; 12,291,499) expire between 19 May and 13 Jun 2041 on Google Patents' estimates, and no patent found runs to 2042, though the company's later documents say coverage runs to at least 2042 without naming one; pending applications could reach 2046 if granted. Five-year new-chemical-entity exclusivity, which the company expects, would end about 2034 and is not the binding date. Patent term extension is not assumed; it could carry the date to about mid-2043 (14 years from approval at most), at which the model value would be $4.49 a share. The risk runs the other way as well: deuterated versions of known compounds are open to challenge (in August 2023 the Federal Circuit upheld a finding that claims to deuterated ruxolitinib were obvious), and a Mindset Pharma filing with an earlier priority date (4 Feb 2020, against 19 May 2020 for Helus's) describes deuterated psilocin derivatives. If a challenge succeeded and copies arrived in 2036, the model value would be $2.42 a share. No challenge to the patents was found, but patent office and court records were not searched.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 55,
+   "posRationale": "Base rate from Phase 3 is about 60% in the tracker's general rule and 45% to 55% in its psychiatry records (55% is entered), and about 90% once filed. After a positive pivotal readout the rule is 85% to 92% when no safety signal threatens approval, and 10 to 30 points less when there is one. HLP003 has one positive pivotal trial of the two a filing needs, so I build the figure in two steps. First, that EMBRACE comes out well (16 mg beats placebo on MADRS at week 6, with no new safety problem): 80%. Up: APPROACH's effect was large (7.6 points, effect size 0.65, p<0.0001) and EMBRACE repeats the same dose, schedule and endpoint with 110 patients per arm; my arithmetic from the reported effect size puts the standard error at about 1.6 points and the 95% range of the APPROACH difference at about 4.5 to 10.7, and EMBRACE would have about 80% power at the bottom of that range on a two-sided 5% test, and about 73% if the 5% is split between the two doses. Down: it has three arms in eight countries against 45 US sites, part of the APPROACH effect may reflect patients knowing their arm, the 8 mg arm may not separate from 16 mg, no enrolment count is published, and further suicide-related events are possible in a trial of 330 depressed patients. Second, approval if EMBRACE is positive: 68% (second check; the first draft took 13 points off the middle of the rule's range and had 75%). The tracker gives no psychedelic that range even for its cleanest packages: 77% for DT120 in anxiety (two positive Phase 3 trials, no serious adverse events, a low-dose control) and 80% for COMP360 once filed. From about 78% I take off 10 points, the rule's smallest step for a safety signal (three treatment-related serious adverse events, all on the drug and one a suicide attempt, in add-on patients who are less ill than those the rival drugs treat), and 2 for an inactive placebo in the first trial with no blinding data shown, which the FDA's guidance calls problematic. Also open, and not separately deducted: topline data only, with no confidence intervals or discontinuations; clinical pharmacology studies the guidance expects (abuse potential, QT, food effect, organ impairment, driving) not yet seen; one supplier of the active ingredient and no commercial supply agreement; and no psychedelic yet approved, so the label, the risk programme and the scheduling have no precedent. 0.80 x 0.68 = 54%, entered as 55%. That is below the 70% and 75% that two analysts assumed after the result, below this tracker's 68% for DT120 in depression (three positive Phase 3 trials for the drug and no serious adverse events) and below its 60% for Candel's drug after one positive Phase 3. Next step 80%: the EMBRACE topline, guided for Q4 2027. A clean approval of COMP360 before then would raise the second figure; a refusal or a restrictive label would lower it.",
+   "keyTrial": "APPROACH (NCT06564818): randomized, double-blind, placebo-controlled Phase 3 at 45 US sites in adults with moderate to severe major depression (MADRS 24 or more, CGI-S 4 or more) and less than 50% improvement on a stable dose of a single antidepressant; 223 enrolled, 222 analysed (112 on HLP003 16 mg, 110 on inactive placebo); doses on Day 1 and Day 22 with psychological support; primary endpoint the change in MADRS at week 6, key secondary at week 12; remote raters blinded to dose and to the session. Excluded: treatment-resistant depression, psychosis, bipolar disorder, significant suicide risk, and recent or frequent psychedelic use. EMBRACE (NCT06793397): 330 planned, 1:1:1 to 16 mg, 8 mg or placebo on the same schedule and endpoints; the 8 mg arm is the control for dose response and for patients guessing their arm. EXTEND (NCT06605105): up to 550 patients from either trial (468 on the registry), followed to Day 301, with up to three further 16 mg doses on non-response or relapse. Phase 2 (NCT05385783): 57 enrolled including healthy volunteers at three US sites; the placebo arm crossed to drug at the second session, so only the three-week comparison is controlled.",
+   "efficacy": "APPROACH, fall in MADRS from baseline (HLP003 against placebo): Day 2, the day after the first dose, 16.1 against 11.0 points, difference 5.0 (p=0.0013, effect size 0.44); week 6, the primary endpoint, 19.5 against 11.9, difference 7.6 (p<0.0001, effect size 0.65); week 12, 16.9 against 9.9, difference 7.0 (p<0.0001, effect size 0.58). Response (a fall of 50% or more): 50.0% against 23.6% at Day 2, 56.3% against 28.2% at week 6 and 45.5% against 19.1% at week 12. Remission (MADRS of 10 or less): 39.3% against 15.5%, 50.9% against 18.2% and 40.2% against 15.5%. CGI-S and CGI-I were significant at every timepoint. Baseline MADRS was 32.7 and 33.8. Phase 2: 12 mg against placebo at three weeks, 14.08 points (p=0.0005), and 16 mg about 13 points, in 34 patients (24 on drug, 10 on placebo; the October 2026 deck restates these as 14.11 and 12.99); at 12 months, uncontrolled, all 7 patients given two 16 mg doses were responders and 71% were in remission.",
+   "safety": "APPROACH (HLP003 112 patients, placebo 110): perceptual disturbance 42.9% against 11.8%, nausea 40.2% against 12.7%, headache 34.8% against 23.6%, visual hallucination 33.0% against 6.4%, altered time perception 23.2% against 4.5%, crying 22.3% against 5.5%, anxiety 15.2% against 5.5%, inappropriate affect 14.3% against 0.9%, raised blood pressure 11.6% against 3.6%. Most events were mild to moderate and began and ended on the dosing day. Three serious adverse events were judged possibly related, all on HLP003 and all after week 6: a suicide attempt 55 days after the last dose (a 24-year-old woman who overdosed on her background antidepressant; one earlier attempt about eight years before; her suicidality rating had been normal less than a week earlier), and two admissions for worsening depression 54 and 45 days after the last dose. All three patients were discharged. On the suicidality scale no patient in either arm had ideation at level 4 or 5 or suicidal behaviour at a scheduled assessment; an adverse event of suicidal ideation judged drug-related was reported in 1 patient on HLP003 and 2 on placebo. At baseline 16.1% of the HLP003 arm and 12.7% of the placebo arm had made a suicide attempt before. The company's reading is that this is consistent with background risk. Secondary accounts of the results call say two patients stopped for adverse events and that the placebo arm had no serious adverse events; no primary document gives either. Phase 2: no treatment-related serious adverse events, no suicidality and no discontinuations for adverse events. No clinical hold was found.",
+   "evidenceGaps": "Topline only: no confidence intervals, standard errors or analysis model; no discontinuations or completers by arm; no blinding or expectancy questionnaire results; no vital-sign, ECG or laboratory data; no count of all serious adverse events by arm; no subgroup results; no figures for the patient-reported scales. The week 12 endpoint the company calls key secondary is not on the registry record, so whether it was pre-specified with control for multiple testing cannot be confirmed. The suicide attempt does not appear in the suicidality-scale table, which the company has not explained. The company has not published the length of a dosing session; the EU trial register entry for EMBRACE gives about eight hours, with discharge no sooner than eight hours after dosing. The registry lists EXTEND as open label while the company calls it blinded, so it may not give blinded durability, and the number of APPROACH patients who entered it is not disclosed. Nothing on HLP003 is peer-reviewed. Not found: a human abuse potential study, a thorough QT study, food-effect, hepatic or renal impairment studies or a driving study (a drug-interaction study was completed in August 2026); any FDA statement since the data on the serious adverse events, the number of pivotal trials, the safety database, the label or a risk programme; an enrolment count for EMBRACE.",
+   "nextCatalyst": "EMBRACE topline, guided for Q4 2027. Before it: the first FDA decision on another psychedelic (COMP360, possible from December 2026) and, if the company shows them, fuller APPROACH data during 2027. NDA guided for 2028.",
+   "competition": "No psychedelic is approved as of 8 Dec 2026. In its own indication HLP003 would compete for the add-on slot with daily antipsychotics: Vraylar (AbbVie, $3.6B of sales in 2025 across its uses), Rexulti, and Caplyta (approved as an add-on in November 2025; its quarterly sales rose from $249M to $398M in the three quarters after), which show about 2 to 5 MADRS points over placebo. APPROACH excluded patients already on one. Spravato (esketamine, J&J) is the clinic-delivered precedent: $2.2B of sales in the last four quarters, about 8,500 registered sites of which about half are active and about 600 give 75% to 80% of the volume. Psychedelics ahead of HLP003: COMP360 (psilocybin, Compass) in treatment-resistant depression, with differences of 3.6 and 3.8 points, an NDA reported complete on 9 Nov 2026 with a priority voucher and a launch guided for the first half of 2027; DT120 (LSD, Definium), with two positive Phase 3 trials in anxiety and one in depression (8.1 points at week 6, no serious adverse events) and an NDA guided for the first half of 2027; and a psilocybin for major depression from the non-profit Usona, reported on 2 Nov 2026 to have been filed with a voucher (not confirmed by Usona or the FDA), which aims at low cost. Beside or behind it: BPL-003 (nasal mebufotenin, now Eli Lilly's, Phase 3 since 2026, a visit of about two hours) and GH001 (GH Research, pivotal trials to start in 2027, a visit of about one hour). None of these results can be compared directly: the trials differ in patients, comparator and dosing.",
+   "categoryName": "Major depressive disorder: interventional and psychedelic therapies",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "COMP360 (psilocybin, Compass Pathways), DT120 (LSD, Definium Therapeutics), PSIL201 (psilocybin, Usona Institute), BPL-003 (mebufotenin nasal spray, Eli Lilly), GH001 (inhaled mebufotenin, GH Research), Spravato (esketamine, J&J), and the adjunctive antipsychotics Vraylar (cariprazine), Rexulti (brexpiprazole) and Caplyta (lumateperone).",
+   "risks": [
+    "EMBRACE misses, or the 8 mg arm does as well as 16 mg and the FDA reads the effect as expectancy",
+    "More suicide-related serious adverse events in EMBRACE or EXTEND bring a boxed warning or a restrictive risk programme, or the FDA asks for a larger safety database",
+    "The filing slips into 2029: EMBRACE enrolment has no published count, and one-year data, clinical pharmacology studies and commercial supply are still to come",
+    "Three psychedelics and a low-cost psilocybin reach the market first and set a price below the Spravato range",
+    "Sessions of up to 8 hours with two monitors and monitoring codes without payment rates limit how many clinics take it up",
+    "DEA and state rescheduling of a new Schedule I analogue takes longer than the 90 days seen for other drugs; state laws written for psilocybin may not cover it",
+    "Further share sales at low prices: about $500M more is needed before sales cover costs",
+    "The patents, which run to mid-2041, are challenged as obvious over known psilocin chemistry: courts have held claims to a deuterated version of a known drug obvious before"
+   ],
+   "sources": [
+    {
+     "name": "Helus APPROACH Phase 3 topline press release (6-K exhibit)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326017524/dp256929_ex9901.htm"
+    },
+    {
+     "name": "Helus APPROACH Phase 3 topline slide deck (design, efficacy, adverse-event table)",
+     "date": "2026.11.16",
+     "url": "https://ir.helus.com/static-files/1c513f94-dfdb-4229-b622-6b5f2d8f35c0"
+    },
+    {
+     "name": "Helus clinical-perspectives deck (detail of the serious adverse events, suicidality table, baseline suicide attempts)",
+     "date": "2026.12.02",
+     "url": "https://ir.helus.com/static-files/326a9c40-8a26-47aa-af4a-331fe42db600"
+    },
+    {
+     "name": "Prospectus supplement as filed 1 Dec 2026 (trial results, risk factors, patents)",
+     "date": "2026.12.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018592/dp256770_suppl.htm"
+    },
+    {
+     "name": "Final prospectus supplement for the December 2026 offering (share counts, warrants, use of proceeds)",
+     "date": "2026.12.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018736/dp258073_suppl.htm"
+    },
+    {
+     "name": "Helus MD&A for the quarter ended 30 Sep 2026 (programme spending, trial costs, designation, scheduling)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000100/helus-mdaxq2x27.htm"
+    },
+    {
+     "name": "Helus interim financial statements for the quarter ended 30 Sep 2026 (study commitments)",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000100/helus-financialstatementsx.htm"
+    },
+    {
+     "name": "Annual MD&A for the year ended 31 Mar 2026 (programme spending, EMBRACE and EXTEND budgets)",
+     "date": "2026.06.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000046/cybin-mdaxq4x26exhibit993.htm"
+    },
+    {
+     "name": "Annual information form for fiscal 2026 (trial design, patents, licences, supply)",
+     "date": "2026.06.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000046/cybin-annualinformationfor.htm"
+    },
+    {
+     "name": "Helus corporate presentation, November 2026",
+     "date": "2026.11.17",
+     "url": "https://ir.helus.com/static-files/4793d114-24aa-48d6-a04e-a028156a17d1"
+    },
+    {
+     "name": "Helus investor presentation, October 2026 (Phase 2 data restated, pivotal programme)",
+     "date": "2026.10.21",
+     "url": "https://ir.helus.com/static-files/df04a1a2-ce9b-4e2f-a6a5-d8c03407fe9a"
+    },
+    {
+     "name": "Helus release: investor presentation, NDA expected in 2028",
+     "date": "2026.10.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000106299326005468/exhibit99-1.htm"
+    },
+    {
+     "name": "Helus release: notice of the 2 Dec 2026 clinical-perspectives event (EMBRACE topline in Q4 2027)",
+     "date": "2026.11.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018035/dp257414_ex9901.htm"
+    },
+    {
+     "name": "Helus release: APPROACH enrolment completed",
+     "date": "2026.07.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000050/final2026-07x21approachenr.htm"
+    },
+    {
+     "name": "Helus Q1 fiscal 2027 results release (drug-interaction study)",
+     "date": "2026.08.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000058/q12027financialresultspres.htm"
+    },
+    {
+     "name": "Cybin release: Phase 2 topline for CYB003",
+     "date": "2023.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000162828023040305/a11-30x2023phase2cyb003top.htm"
+    },
+    {
+     "name": "Cybin release: Breakthrough Therapy designation and four-month Phase 2 data",
+     "date": "2024.03.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000162828024010894/pr-btdandefficacydatamarch.htm"
+    },
+    {
+     "name": "Cybin release: FDA Type B meeting and measures against unblinding",
+     "date": "2024.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000162828024036880/a08-13x2024fdameetingprfin.htm"
+    },
+    {
+     "name": "Cybin release: 12-month Phase 2 data and alignment with the FDA on trial design",
+     "date": "2024.11.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000106299324019233/exhibit99-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06564818 (APPROACH)",
+     "date": "2026.10.27",
+     "url": "https://clinicaltrials.gov/study/NCT06564818"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06793397 (EMBRACE)",
+     "date": "2026.12.08",
+     "url": "https://clinicaltrials.gov/study/NCT06793397"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06605105 (EXTEND)",
+     "date": "2026.09.25",
+     "url": "https://clinicaltrials.gov/study/NCT06605105"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05385783 (Phase 1/2a study of CYB003)",
+     "date": "2024.03.25",
+     "url": "https://clinicaltrials.gov/study/NCT05385783"
+    },
+    {
+     "name": "FDA final guidance: Psychedelic Drugs, Considerations for Clinical Investigations",
+     "date": "2026.07.01",
+     "url": "https://www.fda.gov/media/169694/download"
+    },
+    {
+     "name": "Executive Order 14401, Accelerating Medical Treatments for Serious Mental Illness",
+     "date": "2026.04.18",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/04/accelerating-medical-treatments-for-serious-mental-illness/"
+    },
+    {
+     "name": "BioSpace: serious adverse events and the APPROACH readout, analyst comments (secondary source)",
+     "date": "2026.11.16",
+     "url": "https://biospace.com/drug-development/serious-adverse-events-mar-robust-efficacy-data-for-helus-psychedelic-in-major-depression"
+    },
+    {
+     "name": "Stocktwits: share fall on the readout, analysts' probability assumptions (secondary source)",
+     "date": "2026.11.16",
+     "url": "https://stocktwits.com/news-articles/markets/equity/help-stock-slides-as-suicide-attempt-overshadows-strong-late-stage-depression-trial-data/cNb764SR9gi"
+    },
+    {
+     "name": "pharmaphorum: Helus shares slide on the readout (secondary source)",
+     "date": "2026.11.16",
+     "url": "https://pharmaphorum.com/news/helus-shares-slide-psychedelic-readout-depression"
+    },
+    {
+     "name": "Quartr: summary of the 16 Nov 2026 results call (machine-written; secondary source)",
+     "date": "2026.11.19",
+     "url": "https://quartr.com/events/helus-pharma-help-study-result_F9jOtsRZ"
+    },
+    {
+     "name": "Investing.com: summary of the Guggenheim fireside chat of 9 Nov 2026 (machine-written; secondary source)",
+     "date": "2026.11.09",
+     "url": "https://www.investing.com/news/transcripts/helus-pharma-at-guggenheim-phase-iii-data-cash-runway-in-focus-93CH-5013636"
+    },
+    {
+     "name": "Investing.com: Mizuho initiation, peak revenue and probability assumptions (secondary source)",
+     "date": "2026.12.08",
+     "url": "https://www.investing.com/news/analyst-ratings/mizuho-initiates-helus-pharma-stock-with-outperform-on-psychedelics-momentum-93CH-5072965"
+    },
+    {
+     "name": "Simply Wall St: consensus revenue estimates (secondary source)",
+     "date": "2026.12.07",
+     "url": "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-help/helus-pharma/future"
+    },
+    {
+     "name": "Psychiatric Times: Helus's head of medical affairs on the adjunctive population (secondary source)",
+     "date": "2026.08.17",
+     "url": "https://www.psychiatrictimes.com/view/hlp003-deuterated-psilocin-as-an-adjunctive-therapy-for-major-depressive-disorder"
+    },
+    {
+     "name": "Psychiatric Times: HLP003 dosing and re-dosing interval (secondary source)",
+     "date": "2026.08.30",
+     "url": "https://www.psychiatrictimes.com/view/novel-serotonergic-agonist-hlp003-targets-the-adjunctive-mdd-treatment-gap"
+    },
+    {
+     "name": "PharmaVoice: interview with Helus's chief executive on building a sales force (secondary source)",
+     "date": "2026.08.18",
+     "url": "https://www.pharmavoice.com/news/helus-pharma-ceo-michael-halstead-psychedelic-drug-pipeline/828108/"
+    },
+    {
+     "name": "MarketBeat via Yahoo Finance: Helus ahead of the readout, efficacy of approved add-ons and trial exclusions (secondary source)",
+     "date": "2026.09.24",
+     "url": "https://finance.yahoo.com/healthcare/articles/helus-pharma-eyes-q4-phase-100255390.html"
+    },
+    {
+     "name": "Compass Pathways Q3 2026 results release (COMP360 filing, sites, share of patients treated)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000078/q32026pressrelease.htm"
+    },
+    {
+     "name": "Compass Pathways 10-K for 2025 (patient estimates, session length, scheduling)",
+     "date": "2026.03.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000020/cmps-20251231.htm"
+    },
+    {
+     "name": "Compass Pathways 8-K: COMP005 and COMP006 Phase 3 results",
+     "date": "2026.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000007/cmps-20260217.htm"
+    },
+    {
+     "name": "Compass release: COMP360 NDA submission completed (BioSpace copy)",
+     "date": "2026.11.09",
+     "url": "https://biospace.com/press-releases/compass-pathways-completes-comp360-psilocybin-new-drug-application-to-u-s-fda-for-treatment-resistant-depression"
+    },
+    {
+     "name": "Investing.com: Compass Q3 2026 slides, doses a year, sites and payment route (secondary source)",
+     "date": "2026.11.03",
+     "url": "https://www.investing.com/news/company-news/compass-q3-2026-slides-psilocybin-drug-nears-approval-for-depression-93CH-4995379"
+    },
+    {
+     "name": "Definium release: Emerge Phase 3 results for DT120 in major depression",
+     "date": "2026.06.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926076091/tm2618434d1_ex99-1.htm"
+    },
+    {
+     "name": "Definium Q3 2026 results release",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526453595/dftx-ex99_1.htm"
+    },
+    {
+     "name": "Investing.com: Definium at the Piper Sandler conference, Spravato site counts and price range (secondary source)",
+     "date": "2026.12.02",
+     "url": "https://au.investing.com/news/stock-market-news/definium-therapeutics-at-piper-sandler-conference-launch-prep-builds-93CH-4808692"
+    },
+    {
+     "name": "Investing.com: Definium Q3 2026 call report, payer price corridor (secondary source)",
+     "date": "2026.11.09",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-definium-therapeutics-jumps-on-q3-2026-trial-wins-93CH-5013546"
+    },
+    {
+     "name": "GH Research release: GH001 plans",
+     "date": "2026.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126043544/ef20080548_ex99-3.htm"
+    },
+    {
+     "name": "Lilly and AtaiBeckley acquisition release (BioSpace copy)",
+     "date": "2026.07.16",
+     "url": "https://www.biospace.com/press-releases/lilly-to-acquire-ataibeckley-to-advance-therapies-for-treatment-resistant-depression-and-other-mental-health-conditions"
+    },
+    {
+     "name": "PharmaVoice: the race for the first psilocybin approval, Usona, list-price and peak-sales estimates (secondary source)",
+     "date": "2026.11.20",
+     "url": "https://www.pharmavoice.com/news/race-first-psilocybin-blockbuster-compass-usona/875270/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06308653 (Usona uAspire Phase 3 of psilocybin in major depression)",
+     "date": "2026.11.24",
+     "url": "https://clinicaltrials.gov/study/NCT06308653"
+    },
+    {
+     "name": "J&J Q3 2026 sales by product (8-K exhibit; Spravato and Caplyta)",
+     "date": "2026.10.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+    },
+    {
+     "name": "J&J Q4 2025 sales by product (8-K exhibit; Spravato and Caplyta)",
+     "date": "2026.01.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000002/a2025q4exhibit992.htm"
+    },
+    {
+     "name": "J&J Q4 2024 sales by product (8-K exhibit; Spravato)",
+     "date": "2025.01.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000003/a2024q4exhibit992.htm"
+    },
+    {
+     "name": "J&J Q4 2023 sales by product (8-K exhibit; Spravato in 2023 and 2022)",
+     "date": "2024.01.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000004/a2023q4exhibit992.htm"
+    },
+    {
+     "name": "BioPharma Dive: J&J's peak-sales guidance for Spravato (secondary source)",
+     "date": "2024.07.17",
+     "url": "https://www.biopharmadive.com/news/johnson-johnson-spravato-depression-second-quarter-sales/721634/"
+    },
+    {
+     "name": "Medicaid NADAC dataset: Spravato acquisition cost per device",
+     "date": "2026.11.18",
+     "url": "https://data.medicaid.gov/api/1/datastore/query/fbb83258-11c7-47f5-8b18-5f8e79f7e704/0?conditions%5B0%5D%5Bproperty%5D=ndc_description&conditions%5B0%5D%5Bvalue%5D=%25SPRAVATO%25&conditions%5B0%5D%5Boperator%5D=LIKE&limit=500"
+    },
+    {
+     "name": "FDA Spravato REMS page (monitoring and site requirements)",
+     "date": "2026.06.24",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm?event=IndvRemsDetails.page&REMS=386"
+    },
+    {
+     "name": "BioSpace: psychedelics as Compass and Definium prepare to file, clinic throughput and DEA timing (secondary source)",
+     "date": "2026.02.02",
+     "url": "https://www.biospace.com/drug-development/psychedelics-space-at-a-tipping-point-as-compass-definium-gear-up-to-file-for-approval"
+    },
+    {
+     "name": "NIMH major depression statistics (2021 national survey)",
+     "date": "2023.07.01",
+     "url": "https://www.nimh.nih.gov/health/statistics/major-depression"
+    },
+    {
+     "name": "Zhdanava et al., prevalence of medication-treated and treatment-resistant depression in the US, J Clin Psychiatry",
+     "date": "2021.03.16",
+     "url": "https://doi.org/10.4088/JCP.20m13699"
+    },
+    {
+     "name": "Rush et al., STAR*D remission rates by treatment step, Am J Psychiatry",
+     "date": "2006.11.01",
+     "url": "https://doi.org/10.1176/ajp.2006.163.11.1905"
+    },
+    {
+     "name": "German claims study of treatment-resistant depression and use of augmentation, Eur Neuropsychopharmacol",
+     "date": "2026.09.01",
+     "url": "https://doi.org/10.1016/j.euroneuro.2026.112846"
+    },
+    {
+     "name": "AbbVie full-year 2025 results release (Vraylar sales; BioSpace copy, read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://www.biospace.com/press-releases/abbvie-reports-full-year-and-fourth-quarter-2025-financial-results"
+    },
+    {
+     "name": "DEA scheduling notice for ganaxolone (75 days after approval)",
+     "date": "2022.06.01",
+     "url": "https://www.federalregister.gov/documents/2022/06/01/2022-11735/schedules-of-controlled-substances-placement-of-ganaxolone-in-schedule-v"
+    },
+    {
+     "name": "DEA scheduling notice for cenobamate (110 days after approval)",
+     "date": "2020.03.10",
+     "url": "https://www.federalregister.gov/documents/2020/03/10/2020-04963/schedules-of-controlled-substances-placement-of-cenobamate-in-schedule-v"
+    },
+    {
+     "name": "DEA scheduling notice for cipepofol (90 days after approval)",
+     "date": "2026.08.27",
+     "url": "https://www.federalregister.gov/documents/2026/08/27/2026-17536/schedules-of-controlled-substances-placement-of-cipepofol-in-schedule-iv"
+    },
+    {
+     "name": "AMA CPT Assistant summary of psychedelic monitoring codes 0820T to 0822T (Find-A-Code; secondary source)",
+     "date": "2024.03.01",
+     "url": "https://findacode.com/newsletters/ama-cpt-assistant/psychedelic-drug-monitoring-services-0820t-0822t-march-2024-3-17303.html"
+    },
+    {
+     "name": "UC Berkeley psychedelics law and policy tracker (state trigger laws; read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://psychedelics.berkeley.edu/law-and-policy-iframe/"
+    }
+   ]
+  },
+  {
+   "id": "hlp004-generalized-anxiety-disorder",
+   "drug": "HLP004",
+   "brand": "none yet",
+   "codes": "CYB004 (former code)",
+   "indication": "Generalized anxiety disorder in adults, as monotherapy",
+   "modality": "small molecule",
+   "target": "Serotonin 5-HT2A receptor (agonist)",
+   "mechanism": "Deuterated DMT (dimethyltryptamine), a short-acting classic psychedelic, given by intramuscular injection in a supervised session. Company data put its half-life at about 60 minutes against about 15 minutes for intravenous DMT, with acute effects of about 90 minutes and patients ready for discharge in about three hours, a visit much shorter than the six hours or more of the oral psychedelics. A published Phase 1 study of the intravenous form found that deuteration did not reduce the variability of drug levels.",
+   "stage": "Phase 2",
+   "stageDetail": "A 36-patient Phase 2 signal study as an add-on to standard treatment (NCT06051721) reported on 5 Mar 2026 with a within-arm result only. On 21 Oct 2026 the company changed the plan to monotherapy at a higher dose: a new Phase 2 of about 144 patients, randomized 1:1 to 30 mg or placebo with injections on Day 1 and Day 22 and the HAM-A anxiety score at week 6 as primary endpoint, is guided to start by the end of the first quarter of 2027. It has no registry record yet and no readout date; I do not expect a topline before the second half of 2028. No Phase 3 is designed or funded.",
+   "designations": "None found.",
+   "rights": "Wholly owned worldwide. The DMT programmes came with Small Pharma, bought for shares in October 2023; no contingent payment or royalty is disclosed. Whether the Mindset royalty of about 2% could apply is not stated; I take it not to.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "45%, the first draft's figure for both drugs. HLP003 was cut to 40% by the second check because its fixed selling cost is spread over a smaller peak; HLP004 would be sold by a field force that already exists, so its figure is left. The same field force and site support would sell both drugs, so the extra sales could carry a higher margin; I have not counted that, because a drug this early may be partnered or sold on other terms.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate; no published forecast for HLP004 alone was found (Mizuho includes it, without a split, in $2.2B of unadjusted peak revenue for both drugs). Generalized anxiety disorder affected 2.7% of US adults in a year in the survey the national institute cites (2001 to 2003), about 7M people on today's adult population (my arithmetic), and Helus cites a paper saying about half do not respond to initial therapy; no count of drug-treated patients was found. DT120 has two positive Phase 3 trials in this disease, an NDA guided for the first half of 2027 and price talk of $35,000 to $75,000 a year, so it could be on the market four to five years before HLP004. I assume HLP004 reaches about 25,000 US patients a year as a second or third entrant whose advantage is a three-hour visit, at about $22,000 net a year, a little below HLP003 for a later entrant = about $0.55B, plus about $0.05B outside the US = $0.6B. This tracker carries $2.0B for DT120 in anxiety. The range is wide: little if DT120 and its followers settle the market first, $1B or more if the short visit proves decisive.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041.3,
+   "loeBasis": "Launch about mid-2033 (my estimate; nothing is guided beyond the Phase 2 start): Phase 2 from early 2027 with a topline in the second half of 2028 or in 2029 (the 36-patient study took 16 months to enrol at six sites), two Phase 3 trials from about 2029 to 2031 with one-year follow-up, an NDA about 2032, a standard review and DEA rescheduling. Six years to peak, a year faster than HLP003, because sites, codes and Helus's own field force would exist by then. Loss of exclusivity in spring 2041 (2041.3): the US patent named for HLP004 (US 11,773,062) expires on 11 Apr 2041 on Google Patents' estimate, and the company says its granted US patents give composition-of-matter protection through 2041; pending applications could reach 2045. Patent term extension is not assumed, which matters more here than for HLP003: with a 2033 approval it could add up to five years, and at 2046 the model value would be $4.22 a share instead of $4.09.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 13,
+   "posRationale": "Base rate from Phase 2 is about 25% across all drugs in the tracker's general rule and lower in psychiatry: its psychiatry records use 10% to 13% as the base (Acadia 10% and 13%, Rapport 12%, Definium 13%), and 13% is entered as the base rate. The rule after a positive Phase 2 is to move about halfway toward the Phase 3 base rate, and after a mixed or partly positive one to add 5 to 10 points or to leave the figure and say why. I enter 10%, below the base (second check; the first draft had 15%), because HLP004 has no placebo-controlled efficacy evidence and the tracker enters psychiatry drugs without controlled data at 5% to 12%: the Phase 2 reported a fall of 10.4 HAM-A points within the 20 mg arm (p<0.0001) with no comparison between arms, the 2 mg control arm also had subjective effects and a 30% response, and the next study changes the dose (30 mg), the setting (monotherapy) and the control (placebo) at once, so the first says little about the second. Up: the drug is active and tolerated, with no drug-related serious adverse events; the class has shown effects in anxiety (DT120, 5.1 and 5.4 points over placebo in two Phase 3 trials); the short visit is a real practical advantage. Down: two Phase 3 trials and a long-term study are still to be designed and funded; any class-wide warning on suicidality or a restrictive risk programme would apply; DT120 will be years ahead. Next step 50%: that the 144-patient Phase 2, when it reads out (not guided; not before 2028), shows a clear advantage over placebo. A placebo comparison is easier to win than the low-dose comparison just run, but there is no controlled signal to lean on.",
+   "keyTrial": "Phase 2 signal study (NCT06051721): 36 patients with generalized anxiety disorder on standard antidepressant treatment, randomized 2:1 to 20 mg or 2 mg, two intramuscular injections three weeks apart, six US sites; enrolment ran from May 2024 to September 2025. Planned Phase 2 (no registry record yet): about 144 patients, 1:1 to 30 mg or placebo as monotherapy, injections on Day 1 and Day 22, primary endpoint the change in HAM-A at week 6 against placebo, key secondary at week 12; entry needs a HAM-A score of 20 or more. Phase 1: intramuscular doses of 2 to 30 mg.",
+   "efficacy": "Phase 2 signal study, reported 5 Mar 2026: baseline HAM-A 22; in the 20 mg arm the score fell 10.4 points from baseline at week 6 (p<0.0001 within the arm); no comparison between the arms was reported. Response 59% and remission 32% on 20 mg at week 6; the 2 mg arm had a 30% responder and remitter rate. At six months, pooled across arms, 67% were responders and 39% in remission. Both arms had meaningful subjective effects, so the low dose was not an inert control.",
+   "safety": "No drug-related serious adverse events and no suicidality signal in the 36-patient study; adverse events in Phase 1 (2 to 30 mg) were mild to moderate. The planned 30 mg dose has been given only in Phase 1. A published Phase 1 study of the intravenous form reported intense experiences and withdrawals at high doses.",
+   "evidenceGaps": "No placebo-controlled efficacy data. Between-arm statistics and 12-week data from the signal study were never reported, and the study has no results on the registry. The new Phase 2 has no registry record, no readout date and no stated power. No Phase 3 design, cost or FDA view. The company gives two figures for the cost of starting the Phase 2 ($4.2M in the prospectus supplement, about $6.3M in the MD&A).",
+   "nextCatalyst": "Start of the 144-patient Phase 2 by the end of the first quarter of 2027 (guided). A topline is not guided and I do not expect it before the second half of 2028.",
+   "competition": "DT120 (LSD, Definium) is far ahead: two positive Phase 3 trials in generalized anxiety disorder (5.4 and 5.1 HAM-A points over placebo at week 12), Breakthrough designation, an NDA guided for the first half of 2027, one to four doses a year in sessions of about six hours, and about $1.05B of cash. Standard treatment is SSRIs, SNRIs and benzodiazepines. J&J's Intra-Cellular unit is developing ITI-1284 for the same disease. HLP004's difference is the short visit, close to a Spravato appointment.",
+   "categoryName": "Generalized anxiety disorder",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "DT120 (LSD, Definium Therapeutics; NDA guided for the first half of 2027), SSRIs and SNRIs, benzodiazepines, ITI-1284 (J&J).",
+   "risks": [
+    "The placebo-controlled Phase 2 shows no clear effect, as the low-dose comparison did not",
+    "Two Phase 3 trials cost about $150M that the HLP003 launch will compete for",
+    "DT120 is established in the same patients four to five years earlier",
+    "The patents end in 2041, about eight years after a launch, unless extended"
+   ],
+   "sources": [
+    {
+     "name": "Helus release: HLP004 Phase 2 topline in generalized anxiety disorder",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000106299326001306/exhibit99-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06051721 (HLP004 Phase 2 signal study)",
+     "date": "2026.08.13",
+     "url": "https://clinicaltrials.gov/study/NCT06051721"
+    },
+    {
+     "name": "Helus release: investor presentation, HLP004 moved to monotherapy",
+     "date": "2026.10.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000106299326005468/exhibit99-1.htm"
+    },
+    {
+     "name": "Helus investor presentation, October 2026 (design of the new HLP004 Phase 2)",
+     "date": "2026.10.21",
+     "url": "https://ir.helus.com/static-files/df04a1a2-ce9b-4e2f-a6a5-d8c03407fe9a"
+    },
+    {
+     "name": "Helus corporate presentation, November 2026",
+     "date": "2026.11.17",
+     "url": "https://ir.helus.com/static-files/4793d114-24aa-48d6-a04e-a028156a17d1"
+    },
+    {
+     "name": "Helus MD&A for the quarter ended 30 Sep 2026 (programme spending, start date and cost)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000100/helus-mdaxq2x27.htm"
+    },
+    {
+     "name": "Final prospectus supplement for the December 2026 offering (use of proceeds)",
+     "date": "2026.12.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018736/dp258073_suppl.htm"
+    },
+    {
+     "name": "Prospectus supplement as filed 1 Dec 2026 (trial results, patents)",
+     "date": "2026.12.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018592/dp256770_suppl.htm"
+    },
+    {
+     "name": "Annual information form for fiscal 2026 (Phase 1 data, patents, Small Pharma)",
+     "date": "2026.06.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000046/cybin-annualinformationfor.htm"
+    },
+    {
+     "name": "Phase 1 study of intravenous CYB004 in healthy volunteers, J Psychopharmacol (abstract)",
+     "date": "2026.09.03",
+     "url": "https://doi.org/10.1177/02698811261478616"
+    },
+    {
+     "name": "Stocktwits: share fall on the HLP004 result (secondary source)",
+     "date": "2026.03.05",
+     "url": "https://stocktwits.com/news-articles/markets/equity/help-stock-crashes-anxiety-trial-jefferies-sees-upside/cZdhVj4RIE4"
+    },
+    {
+     "name": "Definium Q3 2026 results release (DT120 Phase 3 results in anxiety, cash)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526453595/dftx-ex99_1.htm"
+    },
+    {
+     "name": "Definium 10-K for 2025 (anxiety treatments, session, rivals)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526076742/dftx-20251231.htm"
+    },
+    {
+     "name": "Investing.com: Definium at the Piper Sandler conference, doses a year and price range (secondary source)",
+     "date": "2026.12.02",
+     "url": "https://au.investing.com/news/stock-market-news/definium-therapeutics-at-piper-sandler-conference-launch-prep-builds-93CH-4808692"
+    },
+    {
+     "name": "NIMH generalized anxiety disorder statistics (2001 to 2003 survey; read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://www.nimh.nih.gov/health/statistics/generalized-anxiety-disorder"
+    },
+    {
+     "name": "Investing.com: Mizuho initiation, peak revenue for both drugs (secondary source)",
+     "date": "2026.12.08",
+     "url": "https://www.investing.com/news/analyst-ratings/mizuho-initiates-helus-pharma-stock-with-outperform-on-psychedelics-momentum-93CH-5072965"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Helus interim financial statements for the quarter ended 30 Sep 2026 (6-K)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000100/helus-financialstatementsx.htm"
+  },
+  {
+   "name": "Helus MD&A for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000100/helus-mdaxq2x27.htm"
+  },
+  {
+   "name": "Helus Q2 fiscal 2027 results press release",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000102/q22027financialresultspres.htm"
+  },
+  {
+   "name": "Final prospectus supplement for the December 2026 offering (share counts, warrants, units owed, use of proceeds)",
+   "date": "2026.12.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018736/dp258073_suppl.htm"
+  },
+  {
+   "name": "Prospectus supplement as filed 1 Dec 2026 (trial results, risk factors, patents)",
+   "date": "2026.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018592/dp256770_suppl.htm"
+  },
+  {
+   "name": "Helus release: offering launched",
+   "date": "2026.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018575/dp256922_ex9901.htm"
+  },
+  {
+   "name": "Helus release: offering priced at US$8.00",
+   "date": "2026.12.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018633/dp257902_ex9901.htm"
+  },
+  {
+   "name": "Helus release: offering closed, underwriters' option exercised in full",
+   "date": "2026.12.03",
+   "url": "https://ir.helus.com/news-releases/news-release-details/helus-pharma-announces-closing-us1438-million-public-offering"
+  },
+  {
+   "name": "Form 6-K with the underwriting agreement (latest filing on EDGAR)",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018759/dp258097_6k.htm"
+  },
+  {
+   "name": "Annual financial statements for the year ended 31 Mar 2026 (Form 40-F; tax losses, debentures)",
+   "date": "2026.06.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000046/cybn-20260331_d2.htm"
+  },
+  {
+   "name": "Annual MD&A for the year ended 31 Mar 2026 (programme spending, EMBRACE and EXTEND budgets)",
+   "date": "2026.06.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000046/cybin-mdaxq4x26exhibit993.htm"
+  },
+  {
+   "name": "Annual information form for fiscal 2026 (trial design, patents, licences, supply, staff)",
+   "date": "2026.06.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000046/cybin-annualinformationfor.htm"
+  },
+  {
+   "name": "Fiscal 2026 results press release",
+   "date": "2026.06.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000048/finalfiscalyear2026financi.htm"
+  },
+  {
+   "name": "Management information circular for the 22 Sep 2026 meeting (co-founders' award terms, holders)",
+   "date": "2026.08.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000067/agm2026-managementinformat.htm"
+  },
+  {
+   "name": "Interim financial statements for 31 Dec 2025 (filing date of last year's third quarter)",
+   "date": "2026.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000012/cybin-financialstatementsx.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Helus Pharma (checked 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://data.sec.gov/submissions/CIK0001833141.json"
+  },
+  {
+   "name": "Helus APPROACH Phase 3 topline press release (6-K exhibit)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326017524/dp256929_ex9901.htm"
+  },
+  {
+   "name": "Helus APPROACH Phase 3 topline slide deck (design, efficacy, adverse-event table)",
+   "date": "2026.11.16",
+   "url": "https://ir.helus.com/static-files/1c513f94-dfdb-4229-b622-6b5f2d8f35c0"
+  },
+  {
+   "name": "Helus clinical-perspectives deck (detail of the serious adverse events, suicidality table, baseline suicide attempts)",
+   "date": "2026.12.02",
+   "url": "https://ir.helus.com/static-files/326a9c40-8a26-47aa-af4a-331fe42db600"
+  },
+  {
+   "name": "Helus corporate presentation, November 2026",
+   "date": "2026.11.17",
+   "url": "https://ir.helus.com/static-files/4793d114-24aa-48d6-a04e-a028156a17d1"
+  },
+  {
+   "name": "Helus investor presentation, October 2026",
+   "date": "2026.10.21",
+   "url": "https://ir.helus.com/static-files/df04a1a2-ce9b-4e2f-a6a5-d8c03407fe9a"
+  },
+  {
+   "name": "Helus release: investor presentation, HLP004 moved to monotherapy, NDA expected in 2028",
+   "date": "2026.10.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000106299326005468/exhibit99-1.htm"
+  },
+  {
+   "name": "Helus release: notice of the 2 Dec 2026 clinical-perspectives event (EMBRACE topline in Q4 2027)",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018035/dp257414_ex9901.htm"
+  },
+  {
+   "name": "Helus release: APPROACH enrolment completed",
+   "date": "2026.07.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000050/final2026-07x21approachenr.htm"
+  },
+  {
+   "name": "Helus Q1 fiscal 2027 results release (drug-interaction study)",
+   "date": "2026.08.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000058/q12027financialresultspres.htm"
+  },
+  {
+   "name": "Helus release: HLP004 Phase 2 topline in generalized anxiety disorder",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000106299326001306/exhibit99-1.htm"
+  },
+  {
+   "name": "Cybin release: Phase 2 topline for CYB003",
+   "date": "2023.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000162828023040305/a11-30x2023phase2cyb003top.htm"
+  },
+  {
+   "name": "Cybin release: Breakthrough Therapy designation and four-month Phase 2 data",
+   "date": "2024.03.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000162828024010894/pr-btdandefficacydatamarch.htm"
+  },
+  {
+   "name": "Cybin release: FDA Type B meeting and measures against unblinding",
+   "date": "2024.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000162828024036880/a08-13x2024fdameetingprfin.htm"
+  },
+  {
+   "name": "Cybin release: 12-month Phase 2 data and alignment with the FDA on trial design",
+   "date": "2024.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000106299324019233/exhibit99-1.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06564818 (APPROACH)",
+   "date": "2026.10.27",
+   "url": "https://clinicaltrials.gov/study/NCT06564818"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06793397 (EMBRACE)",
+   "date": "2026.12.08",
+   "url": "https://clinicaltrials.gov/study/NCT06793397"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06605105 (EXTEND)",
+   "date": "2026.09.25",
+   "url": "https://clinicaltrials.gov/study/NCT06605105"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05385783 (Phase 1/2a study of CYB003)",
+   "date": "2024.03.25",
+   "url": "https://clinicaltrials.gov/study/NCT05385783"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06051721 (HLP004 Phase 2 signal study)",
+   "date": "2026.08.13",
+   "url": "https://clinicaltrials.gov/study/NCT06051721"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06820723 (Ohio State investigator study of CYB003)",
+   "date": "2026.10.20",
+   "url": "https://clinicaltrials.gov/study/NCT06820723"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06308653 (Usona uAspire Phase 3 of psilocybin in major depression)",
+   "date": "2026.11.24",
+   "url": "https://clinicaltrials.gov/study/NCT06308653"
+  },
+  {
+   "name": "Phase 1 study of intravenous CYB004 in healthy volunteers, J Psychopharmacol (abstract)",
+   "date": "2026.09.03",
+   "url": "https://doi.org/10.1177/02698811261478616"
+  },
+  {
+   "name": "FDA final guidance: Psychedelic Drugs, Considerations for Clinical Investigations",
+   "date": "2026.07.01",
+   "url": "https://www.fda.gov/media/169694/download"
+  },
+  {
+   "name": "Executive Order 14401, Accelerating Medical Treatments for Serious Mental Illness",
+   "date": "2026.04.18",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/04/accelerating-medical-treatments-for-serious-mental-illness/"
+  },
+  {
+   "name": "Federal Register notice of the FDA hearing on psychedelics, with the priority vouchers issued (FR Doc. 2026-14155)",
+   "date": "2026.07.14",
+   "url": "https://www.federalregister.gov/d/2026-14155"
+  },
+  {
+   "name": "Helus release: rebrand and move of the US listing to Nasdaq",
+   "date": "2026.01.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000002/helusrebrandprfinal.htm"
+  },
+  {
+   "name": "Helus release: legal name change completed",
+   "date": "2026.10.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314126000084/pressreleaseannouncingname.htm"
+  },
+  {
+   "name": "Helus release: chief executive appointed",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000106299326003976/exhibit99-1.htm"
+  },
+  {
+   "name": "Helus release: co-founders leave executive roles",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000106299326005562/exhibit99-1.htm"
+  },
+  {
+   "name": "Material change report: at-the-market programme of up to US$100M",
+   "date": "2025.12.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000106299325017536/exhibit99-1.htm"
+  },
+  {
+   "name": "Cybin release: US$175M registered direct offering with warrants at US$8.14",
+   "date": "2025.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000183314125000027/finalpressreleaserelauncho.htm"
+  },
+  {
+   "name": "Helus release: US$50M offering at US$4.85",
+   "date": "2026.06.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000106299326003338/exhibit99-1.htm"
+  },
+  {
+   "name": "Analyst ratings, targets and estimates (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.12.08",
+   "url": "https://stockanalysis.com/stocks/help/forecast/"
+  },
+  {
+   "name": "stockanalysis.com statistics page (vendor share count and enterprise value; secondary source)",
+   "date": "2026.12.08",
+   "url": "https://stockanalysis.com/stocks/help/statistics/"
+  },
+  {
+   "name": "TipRanks analyst forecast page (secondary source)",
+   "date": "2026.12.08",
+   "url": "https://www.tipranks.com/stocks/help/forecast"
+  },
+  {
+   "name": "Simply Wall St: consensus revenue estimates (secondary source)",
+   "date": "2026.12.07",
+   "url": "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-help/helus-pharma/future"
+  },
+  {
+   "name": "Investing.com: Mizuho initiation, peak revenue and probability assumptions (secondary source)",
+   "date": "2026.12.08",
+   "url": "https://www.investing.com/news/analyst-ratings/mizuho-initiates-helus-pharma-stock-with-outperform-on-psychedelics-momentum-93CH-5072965"
+  },
+  {
+   "name": "BioSpace: serious adverse events and the APPROACH readout, analyst comments (secondary source)",
+   "date": "2026.11.16",
+   "url": "https://biospace.com/drug-development/serious-adverse-events-mar-robust-efficacy-data-for-helus-psychedelic-in-major-depression"
+  },
+  {
+   "name": "Stocktwits: share fall on the readout, analysts' probability assumptions (secondary source)",
+   "date": "2026.11.16",
+   "url": "https://stocktwits.com/news-articles/markets/equity/help-stock-slides-as-suicide-attempt-overshadows-strong-late-stage-depression-trial-data/cNb764SR9gi"
+  },
+  {
+   "name": "pharmaphorum: Helus shares slide on the readout (secondary source)",
+   "date": "2026.11.16",
+   "url": "https://pharmaphorum.com/news/helus-shares-slide-psychedelic-readout-depression"
+  },
+  {
+   "name": "Quartr: summary of the 16 Nov 2026 results call (machine-written; secondary source)",
+   "date": "2026.11.19",
+   "url": "https://quartr.com/events/helus-pharma-help-study-result_F9jOtsRZ"
+  },
+  {
+   "name": "Investing.com: summary of the Guggenheim fireside chat of 9 Nov 2026 (machine-written; secondary source)",
+   "date": "2026.11.09",
+   "url": "https://www.investing.com/news/transcripts/helus-pharma-at-guggenheim-phase-iii-data-cash-runway-in-focus-93CH-5013636"
+  },
+  {
+   "name": "Stocktwits: Compass and Helus shares fall on the report of a Usona filing (secondary source)",
+   "date": "2026.11.02",
+   "url": "https://stocktwits.com/news-articles/markets/equity/cmps-help-stocks-on-track-for-worst-day-in-months-on-competitive-fda-psychedelic-race-fears/cNGaI8nR9Pr"
+  },
+  {
+   "name": "kapitalmarktexperten.de: Helus shares down 17% on 2 Nov 2026 (secondary source)",
+   "date": "2026.11.03",
+   "url": "https://www.kapitalmarktexperten.de/helus-pharma-aktie-minus-17-in-einer-einzigen-sitzung/"
+  },
+  {
+   "name": "Stocktwits: Barclays initiation and the 52-week high (secondary source)",
+   "date": "2026.09.18",
+   "url": "https://stocktwits.com/news-articles/markets/equity/help-stock-gaps-higher-then-fades-on-35-barclays-target-ahead-of-q4-psychedelic-drug-trial-results/cZtHdi5RBEB"
+  },
+  {
+   "name": "Stocktwits: share fall on the HLP004 result (secondary source)",
+   "date": "2026.03.05",
+   "url": "https://stocktwits.com/news-articles/markets/equity/help-stock-crashes-anxiety-trial-jefferies-sees-upside/cZdhVj4RIE4"
+  },
+  {
+   "name": "Psychiatric Times: Helus's head of medical affairs on the adjunctive population (secondary source)",
+   "date": "2026.08.17",
+   "url": "https://www.psychiatrictimes.com/view/hlp003-deuterated-psilocin-as-an-adjunctive-therapy-for-major-depressive-disorder"
+  },
+  {
+   "name": "Psychiatric Times: HLP003 dosing and re-dosing interval (secondary source)",
+   "date": "2026.08.30",
+   "url": "https://www.psychiatrictimes.com/view/novel-serotonergic-agonist-hlp003-targets-the-adjunctive-mdd-treatment-gap"
+  },
+  {
+   "name": "PharmaVoice: interview with Helus's chief executive on building a sales force (secondary source)",
+   "date": "2026.08.18",
+   "url": "https://www.pharmavoice.com/news/helus-pharma-ceo-michael-halstead-psychedelic-drug-pipeline/828108/"
+  },
+  {
+   "name": "MarketBeat via Yahoo Finance: Helus ahead of the readout, efficacy of approved add-ons and trial exclusions (secondary source)",
+   "date": "2026.09.24",
+   "url": "https://finance.yahoo.com/healthcare/articles/helus-pharma-eyes-q4-phase-100255390.html"
+  },
+  {
+   "name": "Compass Pathways Q3 2026 results release (COMP360 filing, sites, share of patients treated)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000078/q32026pressrelease.htm"
+  },
+  {
+   "name": "Compass Pathways 10-Q for the quarter ended 30 Sep 2026 (Schedule I and state rescheduling)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000076/cmps-20260930.htm"
+  },
+  {
+   "name": "Compass Pathways 10-K for 2025 (patient estimates, session length, scheduling outside the US)",
+   "date": "2026.03.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000020/cmps-20251231.htm"
+  },
+  {
+   "name": "Compass Pathways 8-K: COMP005 and COMP006 Phase 3 results",
+   "date": "2026.02.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000007/cmps-20260217.htm"
+  },
+  {
+   "name": "Compass release: COMP360 NDA submission completed (BioSpace copy)",
+   "date": "2026.11.09",
+   "url": "https://biospace.com/press-releases/compass-pathways-completes-comp360-psilocybin-new-drug-application-to-u-s-fda-for-treatment-resistant-depression"
+  },
+  {
+   "name": "Investing.com: Compass Q3 2026 slides, doses a year, sites and payment route (secondary source)",
+   "date": "2026.11.03",
+   "url": "https://www.investing.com/news/company-news/compass-q3-2026-slides-psilocybin-drug-nears-approval-for-depression-93CH-4995379"
+  },
+  {
+   "name": "Definium release: Emerge Phase 3 results for DT120 in major depression",
+   "date": "2026.06.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926076091/tm2618434d1_ex99-1.htm"
+  },
+  {
+   "name": "Definium Q3 2026 results release (DT120 Phase 3 results in anxiety, filing plans, cash)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526453595/dftx-ex99_1.htm"
+  },
+  {
+   "name": "Definium 10-K for 2025 (anxiety treatments, session, rivals)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526076742/dftx-20251231.htm"
+  },
+  {
+   "name": "Investing.com: Definium at the Piper Sandler conference, Spravato site counts and price range (secondary source)",
+   "date": "2026.12.02",
+   "url": "https://au.investing.com/news/stock-market-news/definium-therapeutics-at-piper-sandler-conference-launch-prep-builds-93CH-4808692"
+  },
+  {
+   "name": "Investing.com: Definium Q3 2026 call report, payer price corridor (secondary source)",
+   "date": "2026.11.09",
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-definium-therapeutics-jumps-on-q3-2026-trial-wins-93CH-5013546"
+  },
+  {
+   "name": "GH Research release: GH001 plans",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855129/000114036126043544/ef20080548_ex99-3.htm"
+  },
+  {
+   "name": "Lilly and AtaiBeckley acquisition release (BioSpace copy)",
+   "date": "2026.07.16",
+   "url": "https://www.biospace.com/press-releases/lilly-to-acquire-ataibeckley-to-advance-therapies-for-treatment-resistant-depression-and-other-mental-health-conditions"
+  },
+  {
+   "name": "PharmaVoice: the race for the first psilocybin approval, Usona, list-price and peak-sales estimates (secondary source)",
+   "date": "2026.11.20",
+   "url": "https://www.pharmavoice.com/news/race-first-psilocybin-blockbuster-compass-usona/875270/"
+  },
+  {
+   "name": "BioSpace: psychedelics as Compass and Definium prepare to file, clinic throughput and DEA timing (secondary source)",
+   "date": "2026.02.02",
+   "url": "https://www.biospace.com/drug-development/psychedelics-space-at-a-tipping-point-as-compass-definium-gear-up-to-file-for-approval"
+  },
+  {
+   "name": "J&J Q3 2026 sales by product (8-K exhibit; Spravato and Caplyta)",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+  },
+  {
+   "name": "J&J Q4 2025 sales by product (8-K exhibit; Spravato and Caplyta)",
+   "date": "2026.01.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000002/a2025q4exhibit992.htm"
+  },
+  {
+   "name": "J&J Q4 2024 sales by product (8-K exhibit; Spravato)",
+   "date": "2025.01.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000003/a2024q4exhibit992.htm"
+  },
+  {
+   "name": "J&J Q4 2023 sales by product (8-K exhibit; Spravato in 2023 and 2022)",
+   "date": "2024.01.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000004/a2023q4exhibit992.htm"
+  },
+  {
+   "name": "BioPharma Dive: J&J's peak-sales guidance for Spravato (secondary source)",
+   "date": "2024.07.17",
+   "url": "https://www.biopharmadive.com/news/johnson-johnson-spravato-depression-second-quarter-sales/721634/"
+  },
+  {
+   "name": "PharmaVoice: Spravato's slow start, site counts and UK coverage (secondary source)",
+   "date": "2024.10.25",
+   "url": "https://www.pharmavoice.com/news/jnj-spravato-blockbuster-depression/730988/"
+  },
+  {
+   "name": "Medicaid NADAC dataset: Spravato acquisition cost per device",
+   "date": "2026.11.18",
+   "url": "https://data.medicaid.gov/api/1/datastore/query/fbb83258-11c7-47f5-8b18-5f8e79f7e704/0?conditions%5B0%5D%5Bproperty%5D=ndc_description&conditions%5B0%5D%5Bvalue%5D=%25SPRAVATO%25&conditions%5B0%5D%5Boperator%5D=LIKE&limit=500"
+  },
+  {
+   "name": "FDA Spravato REMS page (monitoring and site requirements)",
+   "date": "2026.06.24",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm?event=IndvRemsDetails.page&REMS=386"
+  },
+  {
+   "name": "ICER review of esketamine (discount needed to meet its value benchmark)",
+   "date": "2019.06.20",
+   "url": "https://icer.org/assessment/depression-2019/"
+  },
+  {
+   "name": "NIMH major depression statistics (2021 national survey)",
+   "date": "2023.07.01",
+   "url": "https://www.nimh.nih.gov/health/statistics/major-depression"
+  },
+  {
+   "name": "NIMH generalized anxiety disorder statistics (2001 to 2003 survey; read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.nimh.nih.gov/health/statistics/generalized-anxiety-disorder"
+  },
+  {
+   "name": "Zhdanava et al., prevalence of medication-treated and treatment-resistant depression in the US, J Clin Psychiatry",
+   "date": "2021.03.16",
+   "url": "https://doi.org/10.4088/JCP.20m13699"
+  },
+  {
+   "name": "Rush et al., STAR*D remission rates by treatment step, Am J Psychiatry",
+   "date": "2006.11.01",
+   "url": "https://doi.org/10.1176/ajp.2006.163.11.1905"
+  },
+  {
+   "name": "German claims study of treatment-resistant depression and use of augmentation, Eur Neuropsychopharmacol",
+   "date": "2026.09.01",
+   "url": "https://doi.org/10.1016/j.euroneuro.2026.112846"
+  },
+  {
+   "name": "AbbVie full-year 2025 results release (Vraylar sales; BioSpace copy, read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.biospace.com/press-releases/abbvie-reports-full-year-and-fourth-quarter-2025-financial-results"
+  },
+  {
+   "name": "DEA scheduling notice for ganaxolone (75 days after approval)",
+   "date": "2022.06.01",
+   "url": "https://www.federalregister.gov/documents/2022/06/01/2022-11735/schedules-of-controlled-substances-placement-of-ganaxolone-in-schedule-v"
+  },
+  {
+   "name": "DEA scheduling notice for cenobamate (110 days after approval)",
+   "date": "2020.03.10",
+   "url": "https://www.federalregister.gov/documents/2020/03/10/2020-04963/schedules-of-controlled-substances-placement-of-cenobamate-in-schedule-v"
+  },
+  {
+   "name": "DEA scheduling notice for cipepofol (90 days after approval)",
+   "date": "2026.08.27",
+   "url": "https://www.federalregister.gov/documents/2026/08/27/2026-17536/schedules-of-controlled-substances-placement-of-cipepofol-in-schedule-iv"
+  },
+  {
+   "name": "AMA CPT Assistant summary of psychedelic monitoring codes 0820T to 0822T (Find-A-Code; secondary source)",
+   "date": "2024.03.01",
+   "url": "https://findacode.com/newsletters/ama-cpt-assistant/psychedelic-drug-monitoring-services-0820t-0822t-march-2024-3-17303.html"
+  },
+  {
+   "name": "UC Berkeley psychedelics law and policy tracker (state trigger laws; read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://psychedelics.berkeley.edu/law-and-policy-iframe/"
+  },
+  {
+   "name": "Schedule 13G filed 8 Dec 2026: a fund group with 5,002,721 shares (5.1%), including 666,985 issuable on warrants",
+   "date": "2026.12.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833141/000091957426008389/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "Sanacora and others, Real-World Safety of Esketamine Nasal Spray, Am J Psychiatry 2025;182(10):913-921, via PubMed (58,483 US patients and 1,486,213 sessions, March 2019 to January 2024)",
+   "date": "2025.10.01",
+   "url": "https://doi.org/10.1176/appi.ajp.20240655"
+  },
+  {
+   "name": "EU clinical trials register, EMBRACE (2024-519270-40-00): session length and time to discharge (read by the second check)",
+   "date": "2026.11.25",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519270-40-00"
+  },
+  {
+   "name": "Google Patents, US 11,724,985 B2, Cybin IRL (adjusted expiration 13 Jun 2041; the second check also read US 11,746,088, 11,834,410, 11,958,807, 12,291,499 and, for HLP004, 11,773,062)",
+   "date": "2026.12.08",
+   "url": "https://patents.google.com/patent/US11724985B2/en"
+  },
+  {
+   "name": "Google Patents, US 11,427,604 B2, Mindset Pharma (priority 4 Feb 2020; deuterated psilocin derivatives; read by the second check)",
+   "date": "2026.12.08",
+   "url": "https://patents.google.com/patent/US11427604B2/en"
+  },
+  {
+   "name": "Jones Day note on Sun v. Incyte (Federal Circuit, 22 Aug 2023): claims to deuterated ruxolitinib held obvious (secondary source)",
+   "date": "2023.09",
+   "url": "https://www.jonesday.com/en/insights/2023/09/federal-circuit-finds-deuterated-analogs-of-small-molecule-drug-obvious"
+  },
+  {
+   "name": "Mindset Pharma release on its licence to Cybin, 27 Sep 2022 (copy on Yahoo Finance; secondary source)",
+   "date": "2022.09.27",
+   "url": "https://ca.finance.yahoo.com/news/mindset-pharma-provides-strategic-intellectual-113000192.html"
+  },
+  {
+   "name": "Axsome Therapeutics 2025 results (Form 8-K exhibit): revenue and selling, general and administrative expense",
+   "date": "2026.02.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526062421/axsm-ex99_1.htm"
+  },
+  {
+   "name": "Intra-Cellular Therapies 2024 results release: revenue and selling, general and administrative expense",
+   "date": "2025.02.21",
+   "url": "https://www.biospace.com/press-releases/intra-cellular-therapies-reports-fourth-quarter-and-full-year-2024-financial-results"
+  },
+  {
+   "name": "Harmony Biosciences operating income, SEC XBRL data from the Form 10-K filed 24 Feb 2026",
+   "date": "2026.02.24",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001802665/us-gaap/OperatingIncomeLoss.json"
+  },
+  {
+   "name": "Medicaid NADAC dataset, effective 18 Nov 2026: pharmacy acquisition cost of Vraylar, Rexulti and Caplyta (read by the second check)",
+   "date": "2026.11.18",
+   "url": "https://data.medicaid.gov/api/1/datastore/query/fbb83258-11c7-47f5-8b18-5f8e79f7e704/0"
+  }
+ ],
+ "researchNotes": "Researched on request on 8 Dec 2026 from three fact files (finances; trials and regulatory; market and competitors) compiled that day from SEC filings on EDGAR (Helus is a Canadian foreign private issuer: Forms 40-F and 6-K, IFRS in US dollars, fiscal year to 31 March), company releases and slide decks, ClinicalTrials.gov, FDA and Federal Register documents, other companies' filings and PubMed. Trade press, analyst pages and summaries of company events are secondary sources and are marked so in the source list; the summaries of the 9 Nov 2026 fireside chat and the 16 Nov 2026 results call are machine-written by third parties. Share prices are the Nasdaq closes supplied with the research request (the 52-week range is intraday) and were not looked up again. Capital structure: the record uses the share count after the offering that closed on 3 Dec 2026 and adds its net proceeds to the 30 Sep 2026 cash, so cash is pro forma ($171.1M + $133.8M = $304.9M); the cash date is left at the balance-sheet date, as in the Abivax record. Nothing is deducted for spending since 30 Sep; the financial file estimates about $275M on 8 Dec 2026, at which the model value would be $3.80 and the value after costs $1.61. The first-pass screen record used the count before the offering (79.8M shares, a $649M market cap) and September cash. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): HLP003 about $160M, HLP004 about -$43M; drugs $117M; plus cash $305M = equity $422M; $4.09 per diluted share (-50% against $8.13). The market pays $490M above cash for the drugs on the market cap the page shows, $795M ($490.5M before that rounding). After costs $1.80 (-78%): the cost block has a present value of $515M and the $500M raise adds 122.3M shares. Stress test $2.93 (-64%); stress test after costs $0.95 (-88%). HLP003 is the whole of the positive value; HLP004 is worth less than its remaining cost on these inputs, and leaving it out gives $4.51 a share ($2.10 after costs). Sensitivity: each $100M of peak sales for HLP003 is worth about $0.42 a share, or $0.30 after costs. The $8.13 price equals the model value at about $1.71B of peak sales and the value after costs at about $2.90B; at the 7 Dec 2026 close of $8.43 the figures are about $1.78B and $2.97B. The mean analyst target of $43.46 needs about $10.1B. At $0.3B the model value is $2.19; at $0.5B it is $3.04; at $1.2B it is $5.98, or $6.61 with the first draft's 45% margin as well; at $1.5B it is $7.24; at $2.2B it is $10.19; at $3.0B it is $13.55. Odds of approval of 45% instead of 55% give $3.51 ($1.42 after costs) and 65% gives $4.66 ($2.21); a launch one year later gives $3.62 ($1.49, or $1.26 if the cost block also runs a year longer); a margin of 32% gives $3.46 ($1.38) and 48% gives $4.72 ($2.26); eight years to peak instead of seven gives $3.84 and six gives $4.35; exclusivity ending a year earlier gives $3.85 and two years later, as a patent term extension could give, $4.49. The engine's own figures for the EMBRACE readout: a positive result adds about $0.79 a share (to $4.88) and a failure takes off about $3.16 (to $0.93). If the US$8.14 warrants are exercised the model value is $4.41 ($2.13 after costs), or $4.36 ($2.10) if the exercise also brings co-founder awards. Remaining development cost is my estimate for both drugs; the company gives no cost to approval. HLP003, $200M (raised from $170M by the second check): the prospectus supplement assigns $49.4M of the December 2026 proceeds to the EMBRACE trial up to its topline in Q4 2027 and leaves other HLP003 work to working capital in amounts not yet determined, so I add about $30M for that work in 2027 (the extension study EXTEND, budgeted at $28.3M for 14 months in the October 2025 plan, drug supply and clinical pharmacology), about $75M for 2028 (the end of EMBRACE and EXTEND, the clinical pharmacology studies the FDA's guidance expects, registration batches and the NDA) and about $45M for 2029 (the review and its fee, the risk programme, long-term follow-up and supply before launch). Cross-checks: study agreements commit up to $84.8M in the 24 months to 30 Sep 2028, and spending on HLP003 outside APPROACH ran at about $42M a year in the six months to 30 Sep 2026 ($43.2M less $22.0M). HLP004, $220M: about $30M for the 144-patient Phase 2 (APPROACH cost $51.1M for 223 patients, about $230,000 each), about $150M for two Phase 3 trials and about $40M for a long-term study, clinical pharmacology and the filing; the engine charges 48% of it, the weight it gives a Phase 2 drug at 10% odds. Choices that follow the tracker's conventions: seven years to peak (as for Compass and Definium); tax losses not valued; patent term extension not assumed; selling cost after launch left to the stepped margin and given as a sensitivity (about $200M, which charged in the cost block would take the value after costs to about $1.16 a share); stock compensation counted as a cost as expensed, at $25M a year (the $65.0M expensed in the September quarter less the $58.7M for awards that vested at once, annualised); units owed but not yet granted counted in the diluted shares. The margin for HLP003 is 40%, below the 45% of the Definium record and the 50% of the Compass record, because its peak is half theirs. One departure: the quarterly operating expense shown ($39.6M) excludes share-based compensation, because the reported $104.5M would misstate the run-rate. The record has one field the template lacks, market.cashNote, which holds the pro forma cash arithmetic. Where the fact files disagree or leave a gap, and the reading taken: the HLP003 patents expire in 2041 in the annual information form and in at least 2042 in later documents (mid-2041 is used, the expiry of the five patents named); EMBRACE's registry dates point to a topline about September 2027 and the company guides Q4 2027 (the company's later date is used); the registry lists EXTEND as open label with 468 patients and the company calls it blinded with up to 550 (it is treated as not giving blinded durability); APPROACH has 223 enrolled, 222 analysed and 220 planned (222 is used); the market file infers a launch in 2029 and I use early 2030 after adding one-year follow-up, review and scheduling; the start of the HLP004 study costs $4.2M in the supplement and $6.3M in the MD&A; EMBRACE has about 60, about 70 or 79 sites depending on the document (the registry entry updated on 8 Dec 2026 lists 79, of which 12 are withdrawn); reports of the 16 Nov 2026 fall range from 11% to 21%; the mean target is $43.46 on one page and $48.67 on another, and the $46.3 in the first-pass record was not confirmed. The pipeline file cites the prospectus supplement as filed on 1 Dec 2026 and the financial file the final version filed on 2 Dec; both are listed. Not found, and it matters: confidence intervals, discontinuations and blinding results for APPROACH; an enrolment count for EMBRACE; any FDA view of the serious adverse events, the safety database or the label; a quarter for the NDA; the length of a dosing session in any company document; any price, payer, sales-force or ex-US plan; payment rates for the monitoring codes; a dated cash runway; the share count on 8 Dec 2026; the scope of the Mindset licence; a net price for Spravato; a count of drug-treated anxiety patients. Unresolved: whether a psilocybin from the non-profit Usona has in fact been filed (one newsletter report, relayed by trade press; it is on the catalyst list with the registry's study completion date and a window that is my inference, and its 50% is a placeholder); whether the FDA has accepted the COMP360 filing, whose completion on 9 Nov 2026 rests on a copy of Compass's release and trade press; Eli Lilly's purchase of AtaiBeckley rests on a copy of the release and one trade article; the FDA review clocks used for timing come from general knowledge, not from a source opened; the TD Cowen sales figure and the consensus revenue figures in the first-pass record ($59M for 2028, $898M for 2030, $2.05B for 2032) were not found on any page opened and are not used. The catalyst list runs to 31 May 2028; the NDA is on it because the company's guidance (2028, no quarter) opens inside that period, though my estimate is late 2028. Later events are in the text only: EXTEND completion (6 Jun 2028 on the registry), an HLP004 Phase 2 readout (not before the second half of 2028, my inference), an FDA decision (2029) and a launch (early 2030). Second check, 8 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: peak sales of HLP003 cut from $1.2B to $750M (30,000 US patients a year in place of 45,000, because a third to fifth entrant with an eight-hour session should not nearly match the 50,000 the tracker gives each of the two leaders, and $23,000 net per patient in place of $25,000) and its margin from 45% to 40%; loss of exclusivity moved from the start of 2042 to mid-2041 for HLP003 and spring 2041 for HLP004, the expiry of the patents named; approval odds cut from 60% to 55% for HLP003 (the step after a positive EMBRACE rebuilt from the tracker's other psychedelic records, 68% in place of 75%) and from 15% to 10% for HLP004, with its base rate at 13%; development cost of HLP003 raised from $170M to $200M; launch moved from the start of 2030 to 2030.25. The cost block was then rebuilt on the lower sales: $117M a year to the start of 2033, the first year modelled profit covers it, and a $500M raise, in place of $120M a year to the start of 2032 and $400M. Corrected: the first draft called $30,000 to $75,000 what payers pay for a year of Spravato, but that is the label schedule at list price, and real patients averaged about 25 sessions in all over its first 58 months; it gave the base rates in the tracker's psychiatry records as 13% to 15% for Phase 2 and 50% to 55% for Phase 3, when they are 10% to 13% and 45% to 55%; it said the $49.4M in the supplement carries HLP003 to the EMBRACE topline, when that sum is for the EMBRACE trial alone; it described the co-founders' awards as units owed, when the supplement allows cash in lieu and requires the board's approval; it gave the launch-cost overrun per share without discounting; it said site capacity was not the limit, which holds for HLP003 alone but not once the tracker's own patient counts for the other psychedelics are added; and it listed only the upside to the patent term. Both reviewers kept the grades and the verdict. The first draft's model value was $7.95 a share and $4.92 after costs (its inputs run on the engine as it stands); with the odds, cost and timing changes alone it would be $6.88, and with the commercial changes alone $4.78. The peak-sales cut is the largest change and the least certain: the commercial reviewer rated the direction medium confidence and the size low, with a range of $300M to $1.5B ($2.19 to $7.24 a share). Not taken: charging the launch build in the cost block for two years after launch, as the tracker's Compass record does, which the second reviewer noted and did not propose; it is given as a sensitivity ($1.16 after costs). New since the research files were compiled: a Schedule 13G filed on 8 Dec 2026 (a fund group with 5.1%) and an update to the EMBRACE registry entry on 8 Dec 2026 with its dates unchanged. Checked again when the changes were applied: the Spravato session count (PubMed) and the expiry of the first patent named (13 Jun 2041 on Google Patents). Not re-checked: the other patent dates, which are Google Patents' estimates, and patent office and court records were not searched; the Mindset licence itself was not found on EDGAR; EMBRACE's statistical plan and enrolment count are not published; the session length comes from the EU trial register entry, read by the first reviewer through its data interface; the account of the deuterated ruxolitinib decision comes from a law firm's note. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $2.47 to $1.80 and the stress test after costs from $1.30 to $0.95. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $8.13 the shares are 46% below the 18 Sep 2026 high of $15.15 and about level with the US$8.00 at which the company sold 18.0M shares on 3 Dec 2026. They fell 17% on 2 Nov 2026 on a report that a non-profit had filed a psilocybin for the same disease, and by 11% to 21%, in different reports, on 16 Nov 2026, the day of the Phase 3 result, when three serious adverse events on the drug were explained on the call; the low since the result was a close of $6.11 on 20 Nov. The market pays about $490M above pro forma cash for the drugs. The model puts them at $117M (HLP003 about $160M, HLP004 about -$43M), which with $305M of cash gives $4.09 per diluted share, -50% against the price, before overhead the model does not charge. The 12 analysts who cover it have a mean target of $43.46, which on this model needs peak sales of about $10B for HLP003.",
+  "marketFears": [
+   "Three serious adverse events on the drug, one a suicide attempt, bring a boxed warning or a restrictive risk programme",
+   "The effect owes something to patients knowing their arm, and the trial with a low-dose control, due in Q4 2027, shows less",
+   "Third to fifth psychedelic to market, in early 2030, behind Compass, Definium and possibly a low-cost non-profit psilocybin",
+   "A first launch by a company with fewer than 100 staff, no price and no sales force, in clinics that need long sessions, two monitors and codes without payment rates",
+   "Repeated share sales: 18.0M shares on 3 Dec 2026, 9.0M warrants at US$8.14 expiring on 16 Dec 2026, and more to raise before a launch",
+   "Governance: three chief executives in 2026 and $65.0M of share awards expensed in one quarter, most of it for management and the co-founders"
+  ],
+  "closesGap": [
+   {
+    "event": "First FDA decision on a psychedelic, COMP360 (my inference; not a Helus event)",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "Expiry of the US$8.14 warrants: up to $73.3M of cash if exercised (fixed)",
+    "date": "2026-12-16"
+   },
+   {
+    "event": "Results for the quarter ended 31 Dec 2026: cash after the offering, EMBRACE enrolment (estimated date)",
+    "date": "2027-02-12"
+   },
+   {
+    "event": "EMBRACE enrolment complete (not guided; estimated)",
+    "date": "2027-06-15"
+   },
+   {
+    "event": "Fuller APPROACH data: confidence intervals, discontinuations, blinding results (not guided; estimated)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "EMBRACE topline (guided for Q4 2027)",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "Financing after the readout (estimated)",
+    "date": "2027-12-01"
+   },
+   {
+    "event": "NDA submission (guided for 2028; late 2028 is my estimate)",
+    "date": "2028-11-30"
+   }
+  ],
+  "trapRisks": [
+   "EMBRACE fails: the model's own failure case leaves about $0.93 a share, and about $0.13 after costs, because the remaining development spend is still charged.",
+   "The label is restrictive or a price war follows: at $0.3B of peak sales the model value is about $2.19 a share and about $0.64 after costs.",
+   "The launch slips a year, to 2031: the model value is about $3.62 a share and, with the cost block also running a year longer, about $1.26 after costs.",
+   "Launch costs exceed the estimate: the model charges $117M a year of overhead, other research and pre-launch cost to the start of 2033 and leaves selling cost after launch to a margin that steps up to 40% by the fourth year; a first launch of a clinic-delivered drug could cost about $200M more than that allows, which charged in the cost block, as the tracker's Compass record does, would take the value after costs from $1.80 to about $1.16 a share.",
+   "A raise of $500M or more at or below today's price (about 61.5M shares at $8.13, 63% of the basic count); a share sale completed by 31 Dec 2026 would also add 16% for the co-founders.",
+   "Share awards keep running well above the $25M a year assumed: $76.5M was expensed in the six months to 30 Sep 2026, and grants like the $31.7M of immediately vested awards made in July and September 2026, if repeated every year, would take the value after costs to about $1.19 a share."
+  ],
+  "financing": "Cash was $171.1M at 30 Sep 2026 with no debt; the offering that closed on 3 Dec 2026 (18.0M shares at US$8.00, $143.75M gross) added $133.8M net, so pro forma cash is $304.9M, and about $275M after spending since September (an estimate). Operating cash use was $35.3M in the quarter ended 30 Sep 2026; operating expenses were $104.5M including $65.0M of share-based compensation (research $30.3M, G&A $9.3M). The company gives no dated runway: $49.4M of the December proceeds is assigned to the EMBRACE trial up to its topline, other HLP003 work is left to working capital, and it says it will need more capital. It has raised about $629M gross since inception, sold shares at $6.51 (October 2025), $4.85 (June 2026), an average of $13.30 (September 2026, at the market) and $8.00 (December 2026), and has $58.8M unused on its at-the-market programme, on hold under a 60-day lock-up from 1 Dec 2026. The 9.0M warrants at US$8.14 would bring $73.3M if exercised by 16 Dec 2026. Selling the drug in the US needs a field force and site support that Helus does not have. On the costs assumed here the company needs about $425M more than it has before sales cover its costs, about $600M if the Phase 3 trials of HLP004 go ahead in that time, and about $200M more again if a first launch costs more than the model's stepped margin allows. I assume $500M of new equity (about 61.5M shares at $8.13, 63% of the basic count, though the tracker counts the new shares at the model value of $4.09, about 122.3M shares), most likely after the EMBRACE readout; a partner outside the US could supply part of it.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $422M, or $4.09 per diluted share (103.3M shares), against the $8.13 price, a gap of -50%; cash is $2.95 of that and the drugs $1.14. After $117M a year of overhead, other research and pre-launch cost to the start of 2033 and a $500M raise the value is $1.80 (-78%), and the stress test gives $2.93 (-64%), or $0.95 (-88%) after costs. The price equals the model value at about $1.7B of peak sales for HLP003 and the value after costs at about $2.9B, against the $750M modelled, so the market pays for a drug larger than this tracker assumes for either of the two psychedelics that will reach the market years earlier ($1.5B each), from a later entrant with a second trial and a safety question outstanding. Peak sales are the least certain input and were cut from $1.2B by the second check: at $1.2B and the first draft's 45% margin the model value is $6.61 (-19%) and the value after costs $3.73, still below the price. At the 7 Dec 2026 close of $8.43 the gaps are -52% and -79%; at the 8 Dec close of $8.10 they are -50% and -78%. A positive EMBRACE would lift the odds to about 69% and the model value to about $4.88 a share ($2.37 after costs); a failure would leave about $0.93. The shares are cheap on this model only if EMBRACE is positive and the drug then sells far more than modelled ($2.2B at 69% odds gives about $12.50 a share and $7.74 after costs), or the company is bought. It is not a value trap either: the asset is real and the cash is there, but the price holds more than the value I can find."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "HLP003 (deuterated psilocin analogue), adjunctive treatment of major depressive disorder",
+  "reason": "HLP003 has controlled proof from one of the two pivotal trials a filing needs: a randomized, double-blind Phase 3 in 222 patients met its primary endpoint with a 7.6-point difference and held most of it at week 12. Helus owns it outright, with no royalty the filings tie to it and US patents to mid-2041, in the largest depression population. Its weaknesses are that it is a single product in a class where three or four rivals will launch first; that the second pivotal trial, the only one with a low-dose control, has not read out; that three serious adverse events on the drug leave the label open; and that a launch in 2030 leaves about eleven years of exclusivity. Graded Solid as a real, long-lived, wholly owned asset with strong data awaiting its confirming trial. The pending trial and the safety question argue for Unproven until EMBRACE reads out, and a miss there would make it so.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "EMBRACE, due in Q4 2027, misses or shows no dose response, or more suicide-related events bring a restrictive label",
+   "COMP360, DT120 and possibly a low-cost psilocybin are on the market two to three years earlier, and Eli Lilly's short-visit BPL-003 arrives about the same time",
+   "A first launch by a company with no sales force that must raise about $500M more, after share awards that have diluted holders heavily in 2026"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Solid by the second check, as the weakest Solid in the tracker: there is controlled proof, and the tracker grades Solid on Phase 2b proof (Latigo) and on one Phase 3 trial (Candel). The reason lists four weaknesses where the definition allows one, exclusivity now ends in mid-2041, and a miss in EMBRACE would make it Unproven."
+ },
+ "spending": {
+  "date": "2026-12-08",
+  "checked": true,
+  "annualUSDm": 117,
+  "annualBasis": "G&A was $9.3M in the quarter ended 30 Sep 2026, about $37M a year (interim statements; the six months annualise to $32M, and the $4.8M paid to the co-founders in October is a one-off and left out). Share-based compensation: $25M a year. The tracker counts it as expensed, but the $65.0M expensed in the September quarter cannot stand for a year: $58.7M of it came from five events that vested at once (accelerated vesting, immediately vested grants to directors, officers, employees and consultants, and the co-founders' awards on financings, which end with 2026), and the units owed on the December offering are already in the share count. What is left of the quarter is $6.2M, about $25M a year, and that is the figure used; the year to March 2026 expensed $10.9M and the year before $31.3M. It may be light or heavy: grants like the $31.7M of immediately vested awards made in July and September 2026, if repeated every year, would take the value after costs to about $1.19 a share, and charging the $86.3M expensed in the last four quarters, those one-off events included, would make the block about $178M a year and the value after costs about $0.61; against that, the September quarter also holds $2.1M of replacement-award charges taken at once, so the recurring rate may be nearer $17M a year ($1.96 after costs). Research outside the two modelled drugs: research expense of $61.0M in the six months to 30 Sep 2026 less the $43.2M the company assigns to HLP003 and the $1.8M to HLP004 = $16.0M, about $32M a year (unallocated staff, laboratory and discovery cost, including HLP005; the basis of the company's allocation is not stated). Selling, market access and medical affairs before launch, beyond today's G&A: about $10M in 2027, $30M in 2028 and $100M in 2029 (my estimate; the company gives no budget), about $140M in all, or about $23M a year spread over the 6.1 years to the start of 2033. Total about $37M + $25M + $32M + $23M = $117M a year. After launch the tracker leaves selling cost to the model's stepped margin and does not charge it here. That is generous for a first launch of a clinic-delivered drug: about $140M a year of selling and site-support cost in the two years after launch would exceed the room the margin leaves on modelled sales of $3M in 2030, $63M in 2031 and $183M in 2032 by about $200M, and charging that in this block, as the tracker's Compass record charges its launch build, would make it about $150M a year and the value after costs about $1.16 a share. Each $10M a year more or less in this block moves the value after costs by about $0.20 a share; with no share-based compensation at all it would be $2.29. The development of the two modelled drugs ($200M and $220M) is charged by the model and is not in this figure.",
+  "untilYear": 2033,
+  "untilBasis": "HLP003 is modelled to launch in early 2030 (2030.25). The tracker charges corporate cost after a first launch until sales cover it: modelled sales are about $3M in 2030, $63M in 2031, $183M in 2032 and $335M in 2033, and the profit the model credits on them first exceeds this block in 2033 (about $134M against $117M), so the cost is charged to the start of 2033. The first draft, on a $1.2B peak, stopped at the start of 2032. The company gives no date at which it expects to fund itself; it says only that $49.4M of the December 2026 proceeds is for the EMBRACE trial up to its topline in Q4 2027 and that it will need more capital. A launch a year later would extend the block by a year: the value after costs would then be $1.26 a share.",
+  "raiseUSDm": 500,
+  "raiseBasis": "From 30 Sep 2026 to the start of 2033 is 6.25 years. The cash need on these inputs is the cost block less its non-cash share awards, $92M x 6.25 = about $575M, plus $200M of development for HLP003 and about $30M for the HLP004 Phase 2, about $805M in all, or about $975M if the Phase 3 trials of HLP004 follow on the modelled timeline (about $170M more by the start of 2033), less about $75M of early launch contribution, against $304.9M of pro forma cash: a gap of about $425M to $600M. I assume $500M of equity (about 61.5M shares at $8.13, 63% of the basic count), most likely sold after the EMBRACE readout: the Phase 3 trials of HLP004 would follow only a positive Phase 2, which the model puts at 50%, and the company sold $143.75M in December 2026 and $175M in October 2025. The tracker counts the new shares at the model value of $4.09 a share, because that is below the share price: about 122.3M new shares, 118% more than today's diluted count. Not counted as sources: $73.3M if the US$8.14 warrants are exercised by 16 Dec 2026, the $58.8M unused on the at-the-market programme, interest income (about $6M a year at the last quarter's rate) and a partner outside the US. A raise completed after 31 Dec 2026 would not carry the co-founders' 16% award, because that entitlement covers only financings completed on or before that date; one completed before it would add 16% more shares. A launch that costs more than the stepped margin allows would widen the gap by about $200M. A larger raise would not be the cautious assumption here: at a model value above the value after costs, each extra dollar raised lifts the per-share figure ($600M gives $2.03, $400M gives $1.53).",
+  "_checkNote": "The second check reproduced every sum in the three basis fields, found no double count with the development cost of HLP003 and kept the first draft's $120M a year and $400M raise on the first draft's sales. The block was then rebuilt, because the commercial check halved the early sales: it now runs to the start of 2033, the first year modelled profit covers it (2032 on the first draft's $1.2B peak), which spreads the same pre-launch selling cost over 6.1 years ($117M a year), and the raise is $500M against a gap of about $425M to $600M. Noted by the reviewer and given as sensitivities in the basis, not taken: charging the launch build for two years after launch as the Compass record does (about $150M a year, $1.16 after costs), and share awards recurring nearer $17M than $25M a year ($1.96)."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-08",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "hlp003-adjunctive-mdd",
+  "drug": "HLP003",
+  "indication": "Adjunctive treatment of major depressive disorder in adults with an inadequate response to an antidepressant",
+  "evidence": "APPROACH was a randomized, double-blind, placebo-controlled Phase 3 trial (222 analysed) that met its primary endpoint with p<0.0001: the MADRS score at week 6 fell 7.6 points more than on placebo after two 16 mg doses, and 7.0 points more at week 12, with remission in 50.9% against 18.2% at week 6. That outranks the Phase 2 evidence this grade assumes. It is graded Strong signal and not Proven in a controlled trial because the filing cannot rest on it yet: the second pivotal trial, the only one with a low-dose control, reads out in Q4 2027; the data are topline, with no confidence intervals, discontinuations or blinding results; and the placebo was inactive. Contested does not fit: no pivotal trial has missed and no regulator has disputed the data, though three serious adverse events in 112 patients leave a safety question open.",
+  "vsStandard": "No head-to-head trial. The antipsychotics approved as add-ons show about 2 to 5 MADRS points over placebo in their own trials, taken daily; HLP003 showed 7.6 points after two sessions, in patients not on an antipsychotic. Among psychedelics, each in its own trial, COMP360 showed 3.6 and 3.8 points in treatment-resistant depression and DT120 8.1 points in major depression after one dose. The populations, comparators and dosing differ, so none of these is a like-for-like comparison, and the company says so of its own chart.",
+  "mechanism": "Not yet validated by an approved drug: no classic psychedelic is approved, and the only FDA decision on a psychedelic-assisted treatment so far is a refusal (MDMA for PTSD, August 2024). The mechanism has positive Phase 3 trials in depression from two other sponsors (psilocybin and LSD), and the first FDA decision, on COMP360, is possible within months.",
+  "path": "Breakthrough Therapy designation since March 2024; an End-of-Phase 2 meeting in March 2024 and a Type B meeting in August 2024, after which the company said it had aligned the trial design with the FDA (the FDA's own view is not published). The company expects to file an NDA in 2028, after EMBRACE and with one-year data from EXTEND; I estimate a complete filing about late 2028, a decision in 2029 and, after DEA rescheduling, a launch in early 2030. The FDA's July 2026 guidance expects a 12-week double-blind result, which APPROACH supplies, a control for unblinding, which only EMBRACE has, 12 months of follow-up and several clinical pharmacology studies not yet seen.",
+  "risk": "A suicide attempt and two admissions for worsening depression, all on the drug, could bring a warning or a restrictive risk programme; the effect may shrink against a low-dose control; and the first approvals in the class will set label, monitoring and scheduling terms that Helus does not control.",
+  "provesIt": {
+   "event": "EMBRACE topline (guided for Q4 2027): 16 mg against placebo on MADRS at week 6, with the 8 mg arm as a control for unblinding",
+   "date": "2027-11-15"
+  },
+  "_checkNote": "Kept at Strong signal by the second check: one of two pivotal trials is positive, the mechanism has no approved drug, and the agreement on trial design is the company's account only. It becomes Contested if EMBRACE or EXTEND repeat the imbalance in suicide-related events."
+ }
+}

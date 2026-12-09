@@ -1,0 +1,1111 @@
+{
+ "ticker": "HRMY",
+ "name": "Harmony Biosciences Holdings, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Plymouth Meeting, Pennsylvania",
+ "website": "https://www.harmonybiosciences.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found: no Schedule 13D since 2025 and no merger filing on EDGAR (checked 9 Dec 2026). BlackRock holds 12.6% and a trust at the address of Paragon Biosciences, a related party, 10.5%; directors and officers 11.0% (proxy, March 2026). The chief executive retires on 31 Dec 2026 and the chief operating officer succeeds him on 1 Jan 2027; a new chief financial officer starts on 18 Dec 2026 after two departures in 2026 (Form 8-K of 3 Dec 2026). A $200M buyback authorised in October 2023 has $150M unused and no shares were bought in 2025 or 2026.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Harmony sells WAKIX (pitolisant), a non-scheduled pill for narcolepsy, in the US ($868.5M in 2025, guided to $1.0B to $1.04B in 2026); six of seven generic filers have settled (five for entry in March or July 2030, one on a confidential date), the seventh awaits rulings due in February 2027, and the pipeline (a GR form under FDA review, a higher-dose HD form and the epilepsy drug EPX-100 in Phase 3, an orexin agonist in Phase 1) must replace it.",
+ "whyOnList": "Researched on request on 9 Dec 2026; the first pass had a quick model only. At $35.26 the market value is $2.07B, about $1.20B above cash net of debt of $867M (after the $35M of milestones due in Q4 2026), for a company that earned $156.1M in nine months. The model values the drugs at $1.29B and the shares at $35.71 (+1% against the price), but $25.55 after overhead and research the drug lines do not carry (-28%), because WAKIX's exclusivity ends about 2030 in the settled cases and possibly in 2027 if the last generic filer wins in February 2027, and none of the successors is protected by a granted patent.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Sleep medicine",
+  "Rare epilepsy"
+ ],
+ "market": {
+  "price": 35.26,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 2070.6,
+  "sharesBasicM": 58.72,
+  "sharesDilutedM": 60.5,
+  "sharesNote": "Basic: 58,723,199 shares on the cover of the Q3 10-Q (2 Nov 2026); none issued since was found. $35.26 x 58.72M = $2,070.6M. One class, no American depositary shares, no warrants, no convertible debt. Diluted adds, at 30 Sep 2026: 862,275 restricted stock units in full (the 10-Q does not separate performance units, so all are counted); 29,820 stock appreciation rights at $8.78 (about 22,000 net by the treasury method); and 8,058,445 options at a weighted average of $34.11. On that average the treasury method gives only 262,825 net shares at $35.26 (the finance file's 59.87M total), but one average nets options above the price against those below it. The 10-Q gives an aggregate intrinsic value of $58.5M at the 30 Sep 2026 price of $39.26 (my arithmetic: the single average would give only $41.5M), which fits about 6.0M options at an average of about $29.50 in the money and about 2.1M above $47 (my inference; the 10-Q has no table by exercise price). On that split the options add about 0.98M net shares at $35.26. Diluted = 58.72 + 0.98 + 0.02 + 0.86 = about 60.5M. The count moves with the price: options at $34.00 (1.69M were granted at that price in 2026) sit just in the money. At the mean analyst target of $48.08 almost all options are in the money and the treasury method gives about 2.34M net shares, about 61.95M diluted. At 59.87M the model value would be $36.08 a share. The second check read 60.2M to 60.5M; the higher is kept (at 60.2M, $35.88). Not counted: 7.35M shares available under the 2020 plan, which grows by up to 4% of the outstanding shares each January.",
+  "cashUSDm": 1016.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 150,
+  "debtNote": "Term Loan A under the July 2023 credit agreement (JPMorgan as agent): $150.0M of principal at 30 Sep 2026 (carrying value $149.1M, fair value $145.4M), $5.0M due each quarter and $115.0M at maturity on 26 Jul 2028 (2026 remainder $5M, 2027 $20M, 2028 $125M), interest at SOFR plus 3.5% to 4.0%; secured, with covenants; a non-financial default from July 2025 was waived in May 2026. Counted at principal. No other borrowings. Leases ($5.8M) are left out by the tracker's definition. Milestones that had fallen due are taken off cash, not added here.",
+  "cashNote": "Reported at 30 Sep 2026: cash and equivalents $647.1M, short-term investments $124.0M and long-term investments $280.5M = $1,051.6M (company total). Restricted cash of $0.27M held against letters of credit is left out. Pro forma: less the $25.0M MSN patent milestone (accrued at 30 Sep 2026, payable in Q4 2026) and the $10.0M Novitium development milestone (triggered October 2026, payable in Q4 2026) = $1,016.6M. The $5.0M loan payment due 31 Dec 2026 would lower cash and debt equally and is not adjusted. Operating cash flow of the fourth quarter (about $77M in Q3) is not added, as in the other records.",
+  "quarterlyOpexUSDm": 134.0,
+  "runwayGuidance": "Profitable and self-funding: each 10-Q says cash, equivalents and investments will meet liquidity needs for at least 12 months; no longer statement, no cost or cash guidance for 2026 or 2027. Operating cash flow was $348.2M in 2025 and $196.9M in nine months of 2026; Q3 2026 operating expenses were $134.0M (R&D $71.7M including a $25.0M milestone charge, selling $34.7M, G&A $27.7M). Capital priorities named on 4 Nov 2026: the BP-205 development plan, success-based milestones and business development aimed at revenue in 2028 to 2032.",
+  "ltmRevenueUSDm": 989.4,
+  "consensusPriceTargetUSD": 48.08,
+  "analystRatingSummary": "12 analysts (S&P Global data on stockanalysis.com, updated 7 Dec 2026; secondary): consensus Buy, mean target $48.08, median $49.50, range $32 to $70; revenue estimates $1.03B for 2026 and $1.18B for 2027 (Yahoo: 2027 range $1.07B to $1.27B). Named targets seen only in a search summary: Needham $50 (19 Oct 2026), H.C. Wainwright $55 (13 Oct 2026). Truist cut its rating to Hold on 20 Feb 2026, the day after the patent trial ended (secondary report). Estimates beyond 2027 were not found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Federal tax losses of $203.8M and state losses of $110.6M at 31 Dec 2025, and $3.5M of federal credits, mostly acquired with Zynerba and Epygenix and limited by Section 382 (10-K); the company already pays cash tax ($51.4M in nine months of 2026, effective rate 18.8% with an orphan drug credit of $9.0M). The tracker taxes every drug's profit at 21% and does not value tax losses or credits, so they are unvalued upside. Not valued for lack of a basis: pitolisant in Prader-Willi syndrome (TEMPO), pitolisant HD in idiopathic hypersomnia, amorphous pitolisant for fatigue in multiple sclerosis (Phase 1), the CiRC cell therapy options, HBS-102 and EPX-200 (preclinical), and any rare paediatric disease priority review voucher for EPX-100, which the company has not claimed. No partner revenue, royalty interests or listed stakes. The unused $150M buyback is not assumed.",
+ "thesis": {
+  "bull": [
+   "WAKIX is growing: patients on drug rose from about 7,600 in Q2 2025 to 9,350 in Q3 2026, net revenue rose 19% in nine months to $745.6M, and the company guides $1.0B to $1.04B for 2026; it is the only non-scheduled narcolepsy drug.",
+   "Six of seven generic filers have settled, five of them for entry in March or July 2030 if paediatric exclusivity is granted (MSN's date is confidential), and the Prader-Willi trial that completes the requirement reads out in the middle of 2027 (the registry still lists 134 patients to recruit, primary completion April 2027).",
+   "The company earned $156.1M in nine months of 2026 and holds $1,051.6M of cash and investments against a $150M loan; cash covers about half the market value.",
+   "Three ways to extend the franchise or add to it read out or reach the FDA in 2027: GR (decision 1 Apr 2027), HD (two Phase 3 trials) and EPX-100 in two rare epilepsies (two Phase 3 trials by the middle of 2027).",
+   "If the GR and HD formulation patents are granted to 2044, the model value rises to $46.27 a share ($36.11 after costs)."
+  ],
+  "bear": [
+   "One product supplies all revenue and its exclusivity ends about 2030 at best; the last filer, AET with Sandoz, could launch in 2027 if it wins a ruling due about February 2027, and the shares fell 15% on 20 Feb 2026, the day after the trial ended, when an analyst's reading of the judge's comments was reported as unfavourable (secondary report).",
+   "None of the successors is protected by a granted patent: GR rests on bioequivalence, HD on at most three years of exclusivity, EPX-100 on orphan exclusivity, and BP-205 has no listed patent.",
+   "Cost of sales rose to 30.0% of revenue in Q3 2026 with the Novitium licence (royalties $78.3M, 29.1%); operating income was $54.2M in Q3 on $268.9M of sales.",
+   "Orzeyful, the first orexin agonist, launched in November 2026 in narcolepsy type 1 and four more agonists follow; BP-205 is in Phase 1 behind all of them.",
+   "EPX-100 has only open-label data in 17 to 18 patients, a trial that has enrolled since 2020 and a stronger rival in the same mechanism a year ahead; ZYN002 failed its Phase 3 in 2025 and pitolisant failed in idiopathic hypersomnia.",
+   "Management turnover: three finance chiefs in 2026 (the third from 18 Dec, Form 8-K of 3 Dec 2026) and a new chief executive from January 2027."
+  ],
+  "keyDebate": "When do copies of WAKIX arrive, and what keeps any of the business after that? The model weights copies in 2027 at 30%, about the end of 2029 at 17.5% and March 2030 at 52.5%, which give $19.66, $40.97 and $43.11 a share ($9.50, $30.81 and $32.95 after costs), $35.71 blended ($25.55); the outcome will be one of them, not the blend. It gives the successors only the protection already granted or set by statute; on that the drugs are worth $1.29B against the $1.20B the market pays for them, but overhead and research to March 2030 leave $25.55 a share, and even the best case is below the price after costs."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-18",
+   "windowEnd": "2026-12-18",
+   "dateLabel": "18 Dec 2026",
+   "certainty": "fixed",
+   "event": "New chief financial officer starts (the third holder of the role in 2026, after departures in April and July)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "An orderly handover with the 2026 results on time and 2027 guidance that includes costs.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926134108/hrmy-20261203x8k.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "31 Dec 2026 to 1 Jan 2027",
+   "certainty": "fixed",
+   "event": "Chief executive retires; the chief operating officer becomes chief executive on 1 Jan 2027",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "No change to strategic priorities (the company says none) and no change in the patent strategy.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926115282/hrmy-20261012x8k.htm"
+  },
+  {
+   "date": "2027-01-26",
+   "windowEnd": "2027-02-14",
+   "dateLabel": "Hearing 26 Jan 2027; decision expected by 14 Feb 2027",
+   "certainty": "guided",
+   "event": "Preliminary injunction decision under the amorphous-form '920 patent against AET and Sandoz; the 30-month stay on AET's generic ends about 14 Feb 2027",
+   "assetId": "wakix-narcolepsy",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "The injunction is granted, or AET cannot launch because it loses the ruling on '947 and '197. The 70% is the chance that no copy reaches the market early, the same figure for both February 2027 rulings; my chance that the court grants this injunction on its own is 30%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "About February 2027 (company: around the end of the 30-month stay)",
+   "certainty": "guided",
+   "event": "District court ruling in the AET case on the '947 (method of use, to September 2029) and '197 (crystal form, to March 2030) patents; bench trial 17 to 19 Feb 2026, oral argument 22 Oct 2026",
+   "assetId": "wakix-narcolepsy",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Both patents held valid and infringed, so AET is blocked to September 2029 or later. The 70% is the chance that no copy reaches the market early; my chance that Harmony wins on '947 is 50%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122390/hrmy-20260930x10q.htm"
+  },
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated from 2026's date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and 2027 guidance",
+   "assetId": "wakix-narcolepsy",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "2026 sales within the $1.0B to $1.04B guidance, Q4 patient adds near 400 despite Orzeyful, and 2027 revenue guidance near the $1.18B mean of analysts.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926018858/hrmy-20260224xex99d1.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "BP-205 Phase 1b data in sleep-deprived healthy volunteers",
+   "assetId": "bp-205-narcolepsy",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "A clear, dose-related increase in sleep latency on the maintenance of wakefulness test against placebo, with insomnia and urinary effects still mild.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-04-01",
+   "dateLabel": "1 Apr 2027 (FDA goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on pitolisant GR",
+   "assetId": "pitolisant-gr-narcolepsy",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "Approval with start at 17.8 mg without titration, launch in the first half of 2027 and a price at or above WAKIX's.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122390/hrmy-20260930x10q.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By the middle of 2027 (guided)",
+   "certainty": "guided",
+   "event": "EPX-100 Phase 3 topline in Dravet syndrome (ARGUS) and Lennox-Gastaut syndrome (LIGHTHOUSE)",
+   "assetId": "epx-100-dravet-lgs",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "ARGUS: a median reduction in countable motor seizures at least 25 points better than placebo with no cardiac or QT signal; LIGHTHOUSE: a significant effect on major motor seizures. The 40% is the chance of a positive ARGUS; in December 2026 the registry still lists 13 ARGUS sites not yet recruiting, so the date may slip.",
+   "sourceUrl": "https://finviz.com/news/430629/harmony-biosciences-announces-clinically-meaningful-durable-18-month-open-label-extension-data-from-epx-100-phase-3-dravet-syndrome-trial"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Middle of 2027 (guided)",
+   "certainty": "guided",
+   "event": "TEMPO topline: pitolisant for sleepiness in Prader-Willi syndrome; completing the trial is the last requirement the FDA set for six months of paediatric exclusivity on WAKIX",
+   "assetId": "wakix-narcolepsy",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "The trial completes on the agreed terms; the registry still lists 134 patients to recruit toward a primary completion in April 2027, so a slip is possible, and whether a trial that fails still earns the extension is not confirmed (75% is my chance that paediatric exclusivity is granted, moving the settled entry dates to March and July 2030); a positive result on the sleep-related impairment score would also support a 2028 filing in Prader-Willi syndrome, which is not modelled.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By the middle of 2027 (guided)",
+   "certainty": "guided",
+   "event": "BP-205 Phase 2 trials start in several indications",
+   "assetId": "bp-205-narcolepsy",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Placebo-controlled Phase 2 trials in narcolepsy type 1 and type 2 with doses chosen from the Phase 1b.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 guided; Q4 2027 estimated from registry completion in October 2027",
+   "certainty": "estimated",
+   "event": "Pitolisant HD topline from ONSTRIDE1 (narcolepsy) and ONSTRIDE2 (idiopathic hypersomnia)",
+   "assetId": "pitolisant-hd-narcolepsy",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "ONSTRIDE1 beats placebo on the Epworth sleepiness scale with a fatigue benefit and no QT signal at the higher dose; ONSTRIDE2 positive in idiopathic hypersomnia (not modelled).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07675135"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to early 2028 (estimated from the 2028 decision guidance)",
+   "certainty": "estimated",
+   "event": "NDA submissions for EPX-100, and filings for pitolisant HD and for pitolisant in Prader-Willi syndrome, needed for the 2028 FDA decisions the company guides",
+   "assetId": "epx-100-dravet-lgs",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "All three filed by the first quarter of 2028 and accepted, with priority review for EPX-100 under its rare paediatric designation.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "wakix-narcolepsy",
+   "drug": "pitolisant",
+   "brand": "WAKIX",
+   "codes": "BF2.649",
+   "indication": "Excessive daytime sleepiness and cataplexy in narcolepsy, adults and children aged 6 and older (US)",
+   "modality": "small molecule",
+   "target": "Histamine H3 receptor",
+   "mechanism": "Oral pill once a day that blocks the histamine H3 receptor (an antagonist and inverse agonist), which raises the release of histamine and other wake-promoting signals in the brain. It is the only narcolepsy drug in the US that is not a controlled substance.",
+   "stage": "Approved",
+   "stageDetail": "US approval for adult excessive daytime sleepiness in August 2019, adult cataplexy in October 2020, paediatric sleepiness in June 2024 and paediatric cataplexy on 13 Feb 2026 (10-K; Feb 2026 release). Net revenue $868.5M in 2025, then $215.4M, $261.3M and $268.9M in the first three quarters of 2026; 2026 guidance of $1.0B to $1.04B, reiterated on 4 Nov 2026. About 9,350 patients on drug on average in Q3 2026, up from about 8,100 a year earlier. An extended-release form (GR) is under FDA review and a higher-dose form (HD) is in Phase 3; both are modelled on their own lines from the end of WAKIX's exclusivity.",
+   "designations": "Orphan drug exclusivity received for adult sleepiness, adult cataplexy and paediatric sleepiness in narcolepsy (10-K); my arithmetic puts their seven-year ends at August 2026, October 2027 and June 2031. Five-year new chemical entity exclusivity ended in August 2024. Orphan designation for Prader-Willi syndrome (February 2024). The Orange Book (checked 9 Dec 2026) also lists orphan exclusivity for paediatric cataplexy to 13 Feb 2033; it covers one use that a generic label can leave out (my reading), so it does not change the end date.",
+   "rights": "Exclusive US licence from Bioprojet (2017), which holds Europe. Harmony pays Bioprojet a tiered royalty of 13% to 24% on annual net sales and 3% for the trademark; all approval and sales milestones are paid ($500M cumulative-sales milestone paid March 2022). Since January 2026 it also pays Novitium a low single-digit royalty on all pitolisant products, and it will pay MSN a low single-digit royalty on any new form covered by the MSN patents. Milestones of $25.0M (MSN) and $10.0M (Novitium) fall due in Q4 2026 and are deducted from cash. Contract manufacturers make the drug substance and product; none is named.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Sold by Harmony in the US only; no sales outside the US are counted (Bioprojet owns Europe). Cost of sales was 25.3% of revenue in the first nine months of 2026 ($188.4M on $745.6M) and 30.0% in Q3 2026, because the Bioprojet royalty steps up through the year as sales pass each tier and the Novitium royalty began in 2026. Royalties were $78.3M of the $80.7M cost of sales in Q3 (10-Q). The Novitium rate is not disclosed; the tracker's ANI Pharmaceuticals record shows ANI booking $9.5M of pitolisant royalties in Q3 2026, about 3.5% of WAKIX sales, which fits the low single-digit wording. At peak sales more of each year falls in the 24% top tier, so I take cost of sales at about 28%. Sales and marketing were $100.5M in nine months, about $134M a year or 13% of sales, rising with the sales-force expansion; about $150M at $1.28B (12%). Margin = 100 - 28 - 12 = 60. Check: on 2026's guided $1.02B the same arithmetic (cost of sales about 26.5% for the full year, selling about $134M) gives 60%. General and administrative cost and research are in the spending block, not here. The second check kept 60% (cost of sales about 26.6% and selling about 13% for 2026 as a whole) but noted that the third quarter alone gives 57% and that management reportedly called about 30% the cost of sales to expect from here (a secondary report); at 57% the model value is $34.45 a share and $24.29 after costs.",
+   "peakSalesUSDm": 1280,
+   "peakSalesBasis": "My estimate, built from patients and revenue per patient, not from a market share. Patients on drug: about 7,600 (Q2 2025), 8,100 (Q3 2025), 8,500 (Q4 2025 and Q1 2026), 8,950 (Q2 2026) and 9,350 (Q3 2026), so about 400 added a quarter. Revenue per average patient: $268.9M / 9,350 x 4 = about $115,000 a year at the Q3 2026 rate, but about $110,600 for 2025 ($868.5M on an average of about 7,850) and about $112,000 for 2026 ($1,020M guidance midpoint on about 9,125), because each first quarter loses revenue to insurance resets; the 7% list price rise of January 2026 was largely offset by about 2 points more rebates (10-Q). Revenue per average patient rose only about 1% from 2025 to 2026 despite that price rise, and between the third quarters it fell from about $118,000 to $115,000, while in Q3 2026 units grew 7.5% against 15% more patients; so I assume revenue per patient grows only about 1% a year. I assume the adds slow from about 1,600 a year to 800 in 2027, 500 in 2028 and 200 in 2029, because Orzeyful, the first orexin agonist, launched on 12 Nov 2026 in narcolepsy type 1 (the patients with cataplexy, about whom Harmony gives no share), more of the class report in 2027, revenue growth slowed to 12% in Q3 2026, and some new patients will start on GR. That gives about $1,140M in 2027, $1,226M in 2028 and $1,279M in 2029 (the second check's path; the first draft had $1,169M, $1,293M and $1,398M with adds of 1,000, 800 and 600 and net price up about 2% a year, which the record of 2025 to 2026 does not support). Peak $1.28B in 2029, the last full year before copies in the settled cases; it is 25% above the 2026 guidance midpoint and includes patients who will have moved to GR or HD before then. The engine glides from today's $1,076M run rate (Q3 x 4) to $1,129M in 2027, $1,227M in 2028 and $1.28B in 2029 (yearsToPeak 10 from a 2019 launch sets 2029 as the peak year). The 2027 figure is near the analysts' mean; the gap from the first draft opens in 2028 and 2029. Range: $1.15B if adds stop sooner ($34.04 a share) to $1.4B if they hold near 1,000 a year ($37.24). Cross-checks: the mean of 12 analysts is $1.18B for 2027 (stockanalysis.com and Yahoo, secondary); no published peak figure was found; Xywav, the leading oxybate, sold $1.66B in 2025 with about 16,175 patients. Nothing is added outside the US. If copies come in early 2027 the peak is never reached; that is in the end date, not here.",
+   "currentAnnualSalesUSDm": 1076,
+   "launchYear": 2019,
+   "yearsToPeak": 10,
+   "loeYear": 2029.2,
+   "loeBasis": "An equivalent date, not a patent date: 2029.2 is the date that gives the probability-weighted value of three end cases, each run through the engine on these inputs. (A) Copies from about March 2027 (2027.2): AET, the one generic filer that has not settled, wins the ruling on the two Orange Book patents still in force ('947, method of treating sleepiness, to September 2029; '197, crystal form, to March 2030; ruling expected about February 2027), the court refuses a preliminary injunction under the separate '920 amorphous-form patent (hearing 26 Jan 2027, decision by 14 Feb 2027, when the 30-month stay ends), AET and Sandoz launch at risk once the FDA gives final approval, and the six settled filers use their clauses allowing entry earlier under certain circumstances; two of them hold tentative approvals (Lupin since 25 Mar 2026, by its own release, read through a secondary copy; Novitium, date not confirmed), so they could launch quickly if those clauses are triggered, and the approval status of AET, the unsettled filer, was not found. The '920 suit is before Judge Hall (her initials are on the case number in the 10-Q; that she also heard the bench trial rests on the secondary report of Truist's note), who set the injunction schedule the company had proposed (Q3 2026 release). WAKIX line $545M. (B) Copies from about the end of 2029 (2029.9) without paediatric exclusivity: Lupin's licence starts in January 2030 without it (company release via a secondary copy); Novugen, Annora and Novitium hold the same July 2030 date with it, so January 2030 without it is my inference; Hikma's March 2030 date with it implies about September 2029 without it (my inference). $1,834M. (C) Copies from March 2030 (2030.2) with paediatric exclusivity, the company's own stated date (Hikma March 2030, the other four July 2030; MSN's date is confidential). $1,964M. Paediatric exclusivity is not yet granted: the company says completing the Prader-Willi trial TEMPO, now due to read out in the middle of 2027, meets the last requirement agreed with the FDA; the registry still lists 134 patients to recruit toward a primary completion in April 2027, so a slip is possible, and whether a trial that fails still earns the extension is not confirmed. Weights: early copies 30% (see posRationale); of the remaining 70%, paediatric exclusivity granted 75% and not granted 25%, so 0.30 x $545M + 0.175 x $1,834M + 0.525 x $1,964M = $1,516M; the engine gives $1,516M at 2029.2. Per share the cases give $19.66, $40.97 and $43.11 ($9.50, $30.81 and $32.95 after costs), $35.71 blended; the result will be one case, not the blend, and the single date makes the engine show 2029 WAKIX sales of about $666M, a figure no case produces. After copies the engine keeps 40% of sales in the first year and 20% in the second; reported cases kept more (Vanda's Hetlioz kept 63% in its first year; Amarin's VASCEPA fell 4% and then 38%), but both had few or supply-limited entrants, and five or six settled filers entering together justify the steeper default. Two years shorter (2027.2) is case A. Medicare: WAKIX was approved in August 2019, so as a pill it reached the seven-year mark in 2026, but every approved use is an orphan use within narcolepsy and the 2025 law excludes drugs with only orphan uses (KFF); Harmony is also a specified small manufacturer for 2026 to 2028 (10-K). Whether WAKIX qualifies for the orphan exclusion is my inference, not a company statement. No negotiated price is modelled before copies arrive. The second crystal-form patent '916 (to March 2044) is not named in the generic suits and is not counted.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so approval is 100%. The judgment is the chance that copies come early, which I put at 30%. Early entry needs three things. First, AET must win on the '947 method patent (and the '197 crystal-form patent unless its product avoids that form; the separate suit on the amorphous '920 patent suggests AET's product is amorphous, my inference, which would leave '947 as the patent that decides). Published figures on Paragraph IV trials that reach a decision put the generic side's win rate at about 48% (DrugPatentWatch, February 2026, citing an unnamed study; secondary), so roughly an even chance; the evidence here tilts toward AET: Truist downgraded the shares on 20 Feb 2026, the day after the bench trial ended (it ran from 17 to 19 Feb, 10-Q), citing, by a secondary report, the judge's early comments after trial as raising the possibility of a bad outcome, the shares fell 15% that day and 8% the next trading day, and since then the company has licensed the '920 and MSN amorphous-form patents and sued AET and Sandoz on '920, a second line of defence that I read as a sign it does not count on winning the first (my inference). The company's own headline, exclusivity to March 2030 including paediatric exclusivity, equals the '947 expiry plus six months (the research file's inference). I put AET's chance on '947 at 50%. Second, the court must refuse a preliminary injunction on '920: the patent was licensed in 2026 from a former generic filer, AET has filed antitrust counterclaims, and an injunction needs a likely win and irreparable harm; I found no base rate and put refusal at 70%. Third, AET and Sandoz must launch at risk before an appeal and the settled filers must follow under their undisclosed early-entry clauses: 85%. 0.50 x 0.70 x 0.85 = 0.30. At an even chance the model value is $31.12 a share and $20.96 after costs. Next catalyst 70%: the chance that no copy reaches the market early, which needs Harmony to win either the patent ruling or the injunction; the two February 2027 catalysts carry the same 70%.",
+   "keyTrial": "HARMONY 1 and HARMONY CTP, placebo-controlled trials in adults with narcolepsy (label); the paediatric Phase 3 run by Bioprojet supported the 2024 and 2026 paediatric approvals. Label trial figures were not gathered in the fact files.",
+   "efficacy": "Commercial record rather than trial data: net revenue $714.7M (2024), $868.5M (2025), $745.6M in nine months of 2026 (+19%); patients on drug about 9,350 in Q3 2026. The 10-K notes that WAKIX did not show non-inferiority to modafinil in its trial. Label efficacy figures were not in the fact files.",
+   "safety": "Label: QT prolongation warning (+4.2 ms at 35.6 mg in the thorough QT study); avoid with other QT-prolonging drugs; contraindicated in severe liver impairment; reduces the effect of hormonal contraceptives. In adult placebo-controlled trials up to 8 weeks: insomnia 6% against 2%, nausea 6% against 3%, anxiety 5% against 1%, headache 18% against 15%; 3.9% stopped for adverse events against 3.5% on placebo. Maximum adult dose 35.6 mg a day; not a controlled substance.",
+   "evidenceGaps": "The licensed entry dates without paediatric exclusivity for Novugen, Annora, Novitium and Hikma; the circumstances that allow earlier entry under every settlement; MSN's date; whether AET's ANDA has final or tentative approval; the share of WAKIX patients with narcolepsy type 1; WAKIX's net price and Medicaid share; any consensus beyond 2027. There is no conflict on the crystal-form patent: the 10-K is right that '197 runs to March 2030 (7 Mar 2030 in the Orange Book) before any paediatric extension, and the November 2026 release's March 2030 including it is the method patent '947 (26 Sep 2029) plus six months.",
+   "nextCatalyst": "Preliminary injunction decision on the '920 patent by 14 Feb 2027 and the ruling on '947 and '197 about February 2027; GR decision 1 Apr 2027; TEMPO topline in the middle of 2027, which decides paediatric exclusivity.",
+   "competition": "Oxybates: Jazz's Xywav (about 11,375 narcolepsy and 6,175 idiopathic hypersomnia patients at the end of Q3 2026; $1.66B of sales in 2025), Xyrem and its authorised generics, Alkermes's once-nightly Lumryz (about 4,100 patients, $89.9M in Q3 2026) and generic high-sodium oxybate. Sunosi (solriamfetol) and generic modafinil. Takeda's Orzeyful (oveporexton), the first orexin-2 agonist, was approved on 5 Aug 2026 for narcolepsy type 1 and launched on 12 Nov 2026 at $16,500 a bottle of 60 tablets, Schedule IV, with insomnia and urinary frequency as the main side effects. Behind it: Alkermes's alixorexton (Phase 3, readouts May to June 2027), Lilly's cleminorexton (Phase 2/3 to September 2027), Takeda's TAK-360 (Phase 2 in type 2 and idiopathic hypersomnia), Eisai's E2086 (Phase 2), and Suven's samelisant, another H3 inverse agonist, in Phase 3 since 23 Nov 2026. Generic pitolisant from seven filers is the larger threat.",
+   "categoryName": "Narcolepsy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Xywav and Xyrem (Jazz), Lumryz (Alkermes), Orzeyful (oveporexton, Takeda), Sunosi (solriamfetol, Axsome), modafinil and armodafinil (generic), alixorexton (Alkermes, Phase 3), cleminorexton (Lilly, Phase 2/3), samelisant (Suven, Phase 3)",
+   "risks": [
+    "AET wins the February 2027 patent ruling and the court refuses an injunction, so copies arrive in 2027 and the settled filers follow",
+    "Paediatric exclusivity is not granted after TEMPO, moving the settled entry dates to about the end of 2029",
+    "Orzeyful and later orexin agonists take new patients with narcolepsy type 1 faster than the slowing of patient adds to 800, 500 and 200 a year allows",
+    "Royalty cost keeps rising as sales pass the top Bioprojet tier and the Novitium royalty applies to every pitolisant product",
+    "Copies take the market faster than the engine's curve (40% of sales left in the first year), as with seven filers it may"
+   ],
+   "sources": [
+    {
+     "name": "Harmony 10-K for 2025",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926018859/hrmy-20251231x10k.htm"
+    },
+    {
+     "name": "Harmony 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122390/hrmy-20260930x10q.htm"
+    },
+    {
+     "name": "Harmony Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm"
+    },
+    {
+     "name": "Harmony Q2 2026 results release (8-K exhibit)",
+     "date": "2026.08.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926090086/hrmy-20260804xex99d1.htm"
+    },
+    {
+     "name": "Harmony Q1 2026 results release (8-K exhibit)",
+     "date": "2026.05.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926056786/hrmy-20260507xex99d1.htm"
+    },
+    {
+     "name": "Harmony Q4 and full-year 2025 results release (8-K exhibit)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926018858/hrmy-20260224xex99d1.htm"
+    },
+    {
+     "name": "Harmony Q3 2025 results release (8-K exhibit)",
+     "date": "2025.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465925105942/hrmy-20251104xex99d1.htm"
+    },
+    {
+     "name": "Harmony Q2 2025 results release (8-K exhibit)",
+     "date": "2025.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000155837025010182/hrmy-20250805xex99d1.htm"
+    },
+    {
+     "name": "MyChesCo copy of the Lupin settlement release (entry dates with and without paediatric exclusivity; secondary source)",
+     "date": "2025.06.09",
+     "url": "https://www.mychesco.com/a/news/regional/harmony-biosciences-reaches-settlement-with-lupin-over-wakix-patent-litigation"
+    },
+    {
+     "name": "8-K: settlement with Lupin",
+     "date": "2025.06.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000155837025008415/hrmy-20250605x8k.htm"
+    },
+    {
+     "name": "WAKIX (pitolisant) prescribing information, DailyMed (revised Feb 2026)",
+     "date": "2026.02.13",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8daa5562-824e-476c-9652-26ceef3d4b0e"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06366464 (TEMPO, pitolisant in Prader-Willi syndrome)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06366464"
+    },
+    {
+     "name": "TheFly via Yahoo: Truist downgrade after the patent trial (secondary source)",
+     "date": "2026.02.26",
+     "url": "https://finance.yahoo.com/news/truist-securities-downgrades-harmony-biosciences-135726092.html"
+    },
+    {
+     "name": "DrugPatentWatch: success patterns in Paragraph IV litigation (share of trials generics win; secondary source)",
+     "date": "2026.02.10",
+     "url": "https://www.drugpatentwatch.com/blog/uncovering-the-success-patterns-in-modern-paragraph-iv-litigation/"
+    },
+    {
+     "name": "KFF: key facts about Medicare drug price negotiation",
+     "date": "2026.03.01",
+     "url": "https://www.kff.org/medicare/issue-brief/key-facts-about-medicare-drug-price-negotiation/"
+    },
+    {
+     "name": "Jazz Pharmaceuticals Q3 2026 results release (Xywav patients, Xyrem and Epidiolex sales)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Jazz Pharmaceuticals Q4 2025 results release (Xyrem and Xywav annual sales)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+    },
+    {
+     "name": "Alkermes Q3 2026 results release (Lumryz patients and sales)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526444381/alks-ex99_1.htm"
+    },
+    {
+     "name": "FDA press release: first orexin agonist approved for narcolepsy type 1",
+     "date": "2026.08.05",
+     "url": "https://fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-full-range-narcolepsy-type-1-symptoms"
+    },
+    {
+     "name": "STAT: Orzeyful scheduling, launch and price (secondary source)",
+     "date": "2026.11.13",
+     "url": "https://www.statnews.com/pharmalot/2026/11/13/lilly-conflict-questions-dea-okays-takeda-narcolepsy-pill/"
+    },
+    {
+     "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary source)",
+     "date": "2026.12.07",
+     "url": "https://stockanalysis.com/stocks/hrmy/forecast/"
+    },
+    {
+     "name": "Yahoo Finance analysis page: revenue estimates for 2026 and 2027 (secondary source)",
+     "date": "2026.12.09",
+     "url": "https://finance.yahoo.com/quote/HRMY/analysis/"
+    }
+   ]
+  },
+  {
+   "id": "pitolisant-gr-narcolepsy",
+   "drug": "pitolisant GR (gastro-resistant)",
+   "brand": "none yet",
+   "codes": "HBS-201",
+   "indication": "Narcolepsy in adults: the patients who remain on GR after copies of WAKIX arrive (US)",
+   "modality": "small molecule",
+   "target": "Histamine H3 receptor",
+   "mechanism": "The same molecule as WAKIX in an enteric-coated (delayed-release) tablet that can be started at the full 17.8 mg dose without the titration WAKIX needs.",
+   "stage": "Filed",
+   "stageDetail": "NDA submitted in June 2026 and accepted for full review; FDA goal date 1 Apr 2027; the company plans a launch in the first half of 2027 (10-Q; Q3 release). The filing rests on a pivotal bioequivalence study (GR 17.8 mg against WAKIX 17.8 mg: AUC ratio 108.46%, 90% interval 103.74 to 113.41; Cmax ratio 99.65%, 91.95 to 108.00) and a dosing study in which every patient started at 17.8 mg (10-K). Before WAKIX's exclusivity ends, GR sales are counted in the WAKIX line; this line counts only what GR keeps after that, from 2030.",
+   "designations": "None stated.",
+   "rights": "Licensed from Bioprojet under the 2022 agreement for the US and Latin America: $30.0M paid in 2022, up to $155M of development and sales milestones for GR and HD (split not disclosed), a fixed trademark royalty and a tiered royalty at rates not disclosed. The Novitium royalty applies to all pitolisant products.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "The same economics as WAKIX (60%): the 2022 Bioprojet royalty rates are not disclosed and I assume they are no higher than the 2017 ones. After copies of WAKIX arrive the selling cost per patient should fall, but price pressure from generic pitolisant would rise; I keep 60%. The engine starts the line at 40% of that margin in its first year, which understates a product already on the market.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "My estimate of the business GR keeps after copies of WAKIX arrive, if it were protected, cut by the second check (see the end). About 12,000 patients would be on pitolisant at the end of 2029 on the first draft's WAKIX build; I assume 15% of them are on GR then (another 25% on HD, on its own line), about 1,800 patients at about $117,000 a year = about $210M in the first draft. Basis: Jazz moved most Xyrem patients to its low-sodium Xywav before authorised generics of Xyrem launched in 2023 (Xyrem fell from $1,020.5M in 2022 to $569.7M in 2023 and $146.0M in 2025 while Xywav rose to $1.66B), but that switch rested on 92% less sodium and on Xywav's own exclusivity; GR's difference is only the lack of titration and possibly stomach tolerance, so I assume far less. The second check cut this to $100M (about 850 patients). After 2030 the engine keeps 40% and then 20% of WAKIX's full peak as a tail, and that peak includes the patients moved to GR and HD, so the same patients would be counted twice from 2030; cutting the two successor lines is the simplest offset. And a form with no clinical advantage, protected about one quarter longer than WAKIX, should keep few patients once insurers can move them to generic pitolisant (the commercial checker's judgment, low confidence). At $210M the model value would be $36.38 a share with HD at $360M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 2,
+   "loeYear": 2030.25,
+   "loeBasis": "The tracker does not count patents that have not been granted. GR's own patents are applications (to October 2044 if granted, 10-K). An approval based on bioequivalence alone should earn no three-year new clinical investigation exclusivity (my reading of the rule; the company has not said whether it expects any). Copies of GR itself are held back only by WAKIX's own '947 method patent and the settlements, so I give GR one quarter after WAKIX's settled date in the base case (2030.0 start, 2030.25 end), for copies of the delayed-release form to follow those of WAKIX (my assumption). Higher case: protection to October 2044 if the applications are granted, which adds $225M to this line and $3.72 a share ($39.43 a share, $29.27 after costs).",
+   "remainingDevCostUSDm": 26,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 92,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed, base rate about 90% (daily rules). Up: bioequivalence to an approved drug was met with the 90% intervals well inside the usual 80% to 125% bounds; the molecule has seven years of US use; the application was accepted for full review with a goal date. Down: a first delayed-release form from this company, unnamed contract manufacturers, and no FDA statement on the pathway. 92%, and the same for the decision on 1 Apr 2027. The remaining cost is my estimate: about $3M to finish the review and launch stock, plus an assumed $25M Bioprojet milestone on approval (the $155M of GR and HD milestones is not split; I assume $50M falls on the two approvals) weighted at 92% = $26M.",
+   "keyTrial": "Pivotal bioequivalence study of GR 17.8 mg against WAKIX 17.8 mg (started Q1 2025, topline November 2025; registry number not found) and an open-label dosing study in 46 adults with narcolepsy (NCT07051252, completed October 2025); food-effect study NCT07860736 (12 volunteers, June 2026).",
+   "efficacy": "No efficacy trial: approval relies on bioequivalence to WAKIX. In the dosing study 100% of patients started at 17.8 mg without titration (10-K).",
+   "safety": "No new safety or tolerability issue in the bioequivalence or dosing studies (10-K); the WAKIX label warnings would apply.",
+   "evidenceGaps": "Regulatory pathway and any exclusivity; the registry number of the pivotal study; the GR price; Bioprojet's milestone and royalty terms; whether the generic settlements cover GR; whether the GR patent applications will be granted.",
+   "nextCatalyst": "FDA decision by 1 Apr 2027; launch planned for the first half of 2027.",
+   "competition": "Generic immediate-release pitolisant once WAKIX's exclusivity ends, at a fraction of the price; the same oxybates and orexin agonists as WAKIX.",
+   "categoryName": "Narcolepsy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "WAKIX and its generics, Xywav (Jazz), Lumryz (Alkermes), Orzeyful (Takeda)",
+   "risks": [
+    "Payers move GR patients to generic WAKIX at the same dose once it exists",
+    "The GR patent applications are not granted, so copies of GR follow those of WAKIX",
+    "Few patients switch before copies arrive because the benefit over WAKIX is modest"
+   ],
+   "sources": [
+    {
+     "name": "Harmony 10-K for 2025",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926018859/hrmy-20251231x10k.htm"
+    },
+    {
+     "name": "Harmony 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122390/hrmy-20260930x10q.htm"
+    },
+    {
+     "name": "Harmony Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm"
+    },
+    {
+     "name": "Harmony Q2 2026 results release (8-K exhibit)",
+     "date": "2026.08.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926090086/hrmy-20260804xex99d1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07051252 (pitolisant GR open-label study in narcolepsy)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07051252"
+    },
+    {
+     "name": "Jazz Pharmaceuticals Q4 2023 results release (Xyrem 2022 and 2023 sales)",
+     "date": "2024.02.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252424000014/a4q23financialpr.htm"
+    },
+    {
+     "name": "Jazz Pharmaceuticals Q4 2025 results release (Xyrem and Xywav annual sales)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+    },
+    {
+     "name": "Jazz Pharmaceuticals 10-K for 2025 (oxybate generics and authorised generics)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    },
+    {
+     "name": "FDA: frequently asked questions on patents and exclusivity",
+     "date": "2026.12.09",
+     "url": "https://www.fda.gov/drugs/development-approval-process-drugs/frequently-asked-questions-patents-and-exclusivity"
+    }
+   ]
+  },
+  {
+   "id": "pitolisant-hd-narcolepsy",
+   "drug": "pitolisant HD (higher dose)",
+   "brand": "none yet",
+   "codes": "HBS-301",
+   "indication": "Excessive daytime sleepiness and fatigue in narcolepsy in adults: the patients on HD after copies of WAKIX arrive (US)",
+   "modality": "small molecule",
+   "target": "Histamine H3 receptor",
+   "mechanism": "A higher-dose, enteric-coated form of pitolisant with a release profile tuned to give more effect through the day; the doses have not been published. The current label's maximum is 35.6 mg a day.",
+   "stage": "Phase 3",
+   "stageDetail": "ONSTRIDE1 in narcolepsy (NCT07675135, 258 adults, started 4 Jun 2026, primary completion October 2027) and ONSTRIDE2 in idiopathic hypersomnia (NCT07500090, 248 adults, started 16 Mar 2026, primary completion October 2027) are recruiting; the company guides topline from both in 2027 and an FDA decision in 2028, and seeks labels for fatigue in narcolepsy and sleep inertia in idiopathic hypersomnia. The FDA let the studies proceed after the Q4 2025 IND; no statement on endpoints or on whether one trial per use suffices. This line covers narcolepsy only; the idiopathic hypersomnia use has no line (see researchNotes).",
+   "designations": "None stated.",
+   "rights": "As for GR: Bioprojet 2022 licence for the US and Latin America, milestones within the $155M for GR and HD, royalty rates not disclosed.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "The same 60% as WAKIX and GR, on the same assumption about the undisclosed 2022 royalty rates. The engine's launch ramp (40%, 60%, 80% of the margin in the first three years) understates a product whose patients are moved across before the line starts.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate of the narcolepsy business HD keeps while its own exclusivity lasts. About 12,000 patients on pitolisant at the end of 2029 (the first draft's WAKIX build); I assume 25% are on HD by then (the share Harmony can move in about a year after a launch at the start of 2029, helped by a fatigue claim no other narcolepsy drug carries), about 3,000 patients at about $120,000 = $360M in the first draft; the second check cut it to $250M (about 2,100 patients, see below). The Xyrem to Xywav switch is the nearest evidence that a company can move most of its patients to a protected successor; I assume a quarter because HD's advantage over WAKIX is not yet shown and payers will push generic pitolisant at up to 35.6 mg. The line begins in 2030, when WAKIX's settled exclusivity ends; HD sales before then are inside the WAKIX line, so no patient-year is counted twice before 2030. After 2030 it is: the engine keeps 40% and then 20% of WAKIX's full peak as a tail, and that peak includes the patients moved to HD and GR, which are also in these two lines (about $1.5 a share before weighting on the first draft's figures, by the commercial checker's sum). The second check cut HD from $360M to $250M and GR from $210M to $100M to offset it; on the final inputs GR and HD together reach $219M in 2031 against a franchise of $1.28B. Three years of exclusivity would also block only HD's new strength and claim, not generic pitolisant at the old strengths, which insurers will push.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 2,
+   "loeYear": 2031.9,
+   "loeBasis": "Three years of new clinical investigation exclusivity (FDA exclusivity guidance) for the new strength and the fatigue claim, which rest on new Phase 3 trials, from an approval I assume for late 2028 (topline late 2027 on the registry dates, filing early 2028, a standard review; the company guides a 2028 decision): about the end of 2031. That HD qualifies is my reading of the rule; the company has not said. The formulation patents are applications to October 2044 and are not counted; with them this line is worth $419M and the shares $42.54 ($32.38 after costs).",
+   "remainingDevCostUSDm": 70,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate about 60% (daily rules). Up: the molecule already works in narcolepsy on the same endpoint (Epworth sleepiness scale) the trial uses as primary, so the question is whether a higher dose does better than placebo over 8 weeks, which a placebo-controlled trial of an active drug should show; the FDA let the studies proceed. Down: no HD efficacy data at all (the pilot pharmacokinetic study of June 2024 has no published figures); the dose rises above today's maximum, and QT prolongation is the label's main warning; pitolisant failed in idiopathic hypersomnia in a 2023 trial and failed non-inferiority to modafinil, so its effect size is modest. Peers: the tracker's Phase 3 lines for new forms of known drugs sit at 70% to 80%; I put approval in narcolepsy at 75% and a positive ONSTRIDE1 at 80%. Remaining cost: ONSTRIDE1 and ONSTRIDE2 (about 506 patients) and their extensions, about $35M, plus about $15M for the filing (my estimate from the $10.0M a quarter Harmony spent on GR and HD in Q3 2026), plus an assumed $25M Bioprojet milestone on approval at 75% (about $19M) = about $70M.",
+   "keyTrial": "ONSTRIDE1 (NCT07675135): randomized, double-blind, placebo-controlled, 258 adults with narcolepsy type 1 or 2; 8 weeks, then an optional one-year open-label extension; primary endpoint the change in the Epworth sleepiness scale; secondaries include weekly cataplexy, the maintenance of wakefulness test and a fatigue score.",
+   "efficacy": "No HD efficacy data. Pilot pharmacokinetic data (June 2024) were said to support advancing it, without figures.",
+   "safety": "No HD safety data published. The WAKIX label's QT warning is the obvious limit on dose (my inference).",
+   "evidenceGaps": "Doses, the pilot data, the regulatory pathway, any FDA agreement on endpoints, the price and the Bioprojet terms.",
+   "nextCatalyst": "ONSTRIDE1 and ONSTRIDE2 topline, guided for 2027 (primary completion October 2027 on the registry).",
+   "competition": "Generic pitolisant from 2030 in the settled cases; oxybates; orexin agonists (Orzeyful approved in type 1; alixorexton, cleminorexton and TAK-360 in late or mid-stage trials, including in type 2).",
+   "categoryName": "Narcolepsy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "WAKIX and its generics, Xywav (Jazz), Lumryz (Alkermes), Orzeyful (Takeda), alixorexton (Alkermes)",
+   "risks": [
+    "ONSTRIDE1 misses or the higher dose brings a QT finding that limits the label",
+    "The FDA grants no three-year exclusivity, or payers substitute generic pitolisant",
+    "Approval slips into 2029, after copies of WAKIX arrive, so few patients have moved",
+    "Orexin agonists in type 2 narcolepsy take the patients HD is meant to keep"
+   ],
+   "sources": [
+    {
+     "name": "Harmony 10-K for 2025",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926018859/hrmy-20251231x10k.htm"
+    },
+    {
+     "name": "Harmony 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122390/hrmy-20260930x10q.htm"
+    },
+    {
+     "name": "Harmony Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07675135 (ONSTRIDE1, pitolisant HD in narcolepsy)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07675135"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07500090 (ONSTRIDE2, pitolisant HD in idiopathic hypersomnia)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07500090"
+    },
+    {
+     "name": "WAKIX (pitolisant) prescribing information, DailyMed (revised Feb 2026)",
+     "date": "2026.02.13",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8daa5562-824e-476c-9652-26ceef3d4b0e"
+    },
+    {
+     "name": "FDA: frequently asked questions on patents and exclusivity",
+     "date": "2026.12.09",
+     "url": "https://www.fda.gov/drugs/development-approval-process-drugs/frequently-asked-questions-patents-and-exclusivity"
+    },
+    {
+     "name": "Jazz Pharmaceuticals Q4 2025 results release (Xyrem and Xywav annual sales)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+    }
+   ]
+  },
+  {
+   "id": "epx-100-dravet-lgs",
+   "drug": "clemizole hydrochloride",
+   "brand": "none yet",
+   "codes": "EPX-100",
+   "indication": "Seizures in Dravet syndrome (ages 2 and older) and Lennox-Gastaut syndrome (ages 2 to 55), as add-on treatment",
+   "modality": "small molecule",
+   "target": "Serotonin 5-HT2 receptors",
+   "mechanism": "An old antihistamine found in a zebrafish screen to suppress seizures; its anti-seizure effect is attributed to agonism at serotonin 5-HT2 receptors, the pathway fenfluramine also acts on. Oral liquid twice a day.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials, one per disease, both recruiting: ARGUS in Dravet syndrome (NCT04462770, 150 planned, started September 2020, registry primary completion April 2027; in December 2026 the registry still lists 13 sites not yet recruiting, four each in Argentina, Brazil and India and one in Wisconsin, so enrolment is not finished) and LIGHTHOUSE in Lennox-Gastaut syndrome (NCT05066217, 260 planned, started April 2025; the registry's November 2026 primary completion has passed while still recruiting). Topline guidance moved from the first half of 2027 to the middle of 2027 and then to by the middle of 2027 (7 Dec 2026); an FDA decision is guided for 2028. A QT study with a moxifloxacin arm (NCT07879170, 88 volunteers) completes on 30 Dec 2026. Open-label data from ARGUS's extension: about a 57% median reduction in countable motor seizures in 17 patients treated 18 months or more (AES, December 2026).",
+   "designations": "Orphan drug and rare paediatric disease designations in Dravet and Lennox-Gastaut syndromes (10-K; 10-Q).",
+   "rights": "Global rights through Epygenix, bought in April 2024 for $35.0M; Epygenix holds an exclusive licence to the use of clemizole from an upstream licensor whose terms were not found. Owed to Epygenix's former holders: up to $130.0M on development and regulatory milestones and up to $515.0M on sales milestones.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Rare-disease drug sold by Harmony itself: the tracker's rare epilepsy lines use 65% (Praxis's relutrigine) with an established team. Harmony sells to sleep specialists and would need a new epilepsy team at small scale: minus 10 points = 55. The upstream clemizole royalty is not disclosed; I assume about 4% (low to mid single digits, my assumption) = 51. Sales milestones of up to $515M on a drug I model at $160M of peak sales would mostly not be reached; I assume about $40M paid over the life, about 3 points of margin = 48. Sales outside the US (about a fifth) at a lower margin through a partner or at lower prices take it to about 45%. The $130M of development and regulatory milestones are in the remaining cost, weighted.",
+   "peakSalesUSDm": 160,
+   "peakSalesBasis": "My estimate, from patients. US patients per the 10-K: Dravet about 8,600 (7,000 diagnosed), Lennox-Gastaut about 48,000 (44,000 diagnosed). The tracker's Stoke record uses about 16,000 US Dravet patients from Stoke's own estimate; I use Harmony's lower figure for its own drug and note the difference. Share: in Dravet, where serotonergic drugs work best (fenfluramine cut convulsive seizures by a median 74.9% against 19.2% on placebo in its label trial, per the tracker's class record), EPX-100 would arrive after Fintepla, Epidiolex, Diacomit and probably after bexicaserin and zorevunersen; I take 15% of diagnosed patients = about 1,050. In Lennox-Gastaut, with no controlled or open-label data yet and many add-ons, 3% = about 1,320. About 2,370 patients at about $55,000 net a year (my assumption; the fact files hold no net price for Fintepla or Epidiolex) = about $130M in the US, plus about a quarter more outside the US at lower prices (global rights, no partner; an EU endpoint on the ARGUS registry suggests a European filing, my inference) = about $160M. Cross-checks: Epidiolex sold $837.3M in nine months of 2026 across three uses; Fintepla about EUR 427M in 2025 (the tracker's class record, unverified there). No published estimate found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 6,
+   "loeYear": 2035.9,
+   "loeBasis": "Seven years of orphan exclusivity from an approval assumed for late 2028 (FDA exclusivity guidance), so about the end of 2035. Clemizole was approved decades ago as an antihistamine (the research file's inference, unverified), so no new chemical entity exclusivity is assumed. Patents are applications to June 2042 and are not counted; with 2042 the line is worth -$60M and the shares $36.41. Timeline: topline by the middle of 2027, NDA late 2027 or early 2028, a standard review, launch at the start of 2029; the company guides a 2028 decision. The launch is at risk: with ARGUS still adding sites it would be 2030 if enrolment slips ($35.75 a share and $25.59 after costs, with the exclusivity a year later too). Two years shorter (2033.9) gives $35.40.",
+   "remainingDevCostUSDm": 165,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate about 60% (daily rules); the tracker's other rare epilepsy lines start from 50 to 55 (Stoke's zorevunersen 54%, Praxis's broad DEE use 46%). Down: there is no controlled result of any kind, only open-label extension data in 17 to 18 self-selected Dravet patients (about 50% median reduction at AES 2025, about 57% at 18 months at AES 2026), which says little about a drug effect against placebo; no data at all in Lennox-Gastaut; ARGUS has been enrolling since 2020 for 150 patients and has had US sites terminated or withdrawn (registry, no reason given); the LIGHTHOUSE registry date has lapsed; a QT study is still running and LIGHTHOUSE excludes patients with long QT. Up: serotonergic drugs are proven in these diseases (fenfluramine; bexicaserin's Phase 3 in 367 patients with a 43-point median difference); orphan and rare paediatric designations; two trials. The first draft put a positive ARGUS at 45% and a positive LIGHTHOUSE at 35%, 40% weighted by sales. The second check cut the line to 35%: the odds checker puts the two at 40% and 30% (medium confidence), because the only human data are open-label in 17 patients and ARGUS still lists sites not yet recruiting with primary completion in April 2027, and the tracker's other Phase 3 drugs in comparable positions carry 54% (Stoke, on stronger data), 42% (Zevra) and 25% (Vanda). At 40% the model value would be $35.82. Next catalyst: ARGUS topline by the middle of 2027, 40% (the first draft's ratio of the two figures kept). Remaining cost: the two trials and their extensions, the QT study and the filing, about $100M (Harmony spent $16.1M on EPX-100 in Q3 2026 and $37.6M in nine months), plus the $130M of development and regulatory milestones, half assumed due on filing steps (weighted 60%) and half on approval (weighted 40%), about $65M = $165M.",
+   "keyTrial": "ARGUS (NCT04462770): randomized, double-blind, placebo-controlled, 150 patients aged 2 and older with SCN1A-confirmed Dravet syndrome; primary endpoint the percent change in countable motor seizures per 28 days from baseline to week 16, over a titration and a maintenance period that follow an observational phase (registry; the first draft said 20 weeks); fenfluramine and lorcaserin not allowed. LIGHTHOUSE (NCT05066217): randomized, double-blind, placebo-controlled, 260 patients aged 2 to 55 with Lennox-Gastaut syndrome; primary endpoint the percent change in countable major motor seizures over 16 weeks.",
+   "efficacy": "Open-label only. ARGUS extension, AES 2025: 18 patients, median reduction in countable motor seizures about 50%, 9 of 18 with at least a 50% reduction (NeurologyLive, secondary). AES 2026: 17 patients with 18 months or more of treatment, median reduction about 57%, about 60% with at least 50% and about 20% with at least 80% (company release via Finviz, secondary). No placebo-controlled data.",
+   "safety": "Open-label: pyrexia the most common event (about 20% at 18 months); diarrhoea and fatigue under 3%; serious adverse events, discontinuations and cardiac data not reported. An earlier ARGUS safety summary counted 139 events in 21 patients, 28 judged related (cohort unclear). LIGHTHOUSE excludes long QT and a family history of sudden cardiac death.",
+   "evidenceGaps": "Any controlled result; doses; serious events and cardiac findings; the upstream licence terms; the split and triggers of the $130M and $515M milestones; whether a priority review voucher would follow; patient numbers outside the US.",
+   "nextCatalyst": "ARGUS and LIGHTHOUSE topline, guided by the middle of 2027.",
+   "competition": "Approved: Fintepla (fenfluramine, UCB; boxed warning for heart valve disease and pulmonary hypertension), Epidiolex (cannabidiol, Jazz; $837.3M in nine months of 2026), Diacomit, clobazam, valproate. Coming: Lundbeck's bexicaserin, a 5-HT2C agonist, met its Phase 3 in 367 patients with developmental epileptic encephalopathies on 1 Dec 2026 (median 47% against 4%), reads out in Dravet in Q1 2027 and plans filings from the middle of 2027, about a year ahead of EPX-100; Stoke's zorevunersen in Dravet reads out in Q3 2027 with a launch planned for early 2028.",
+   "categoryName": "Developmental and epileptic encephalopathies (Dravet, Lennox-Gastaut, SCN2A and SCN8A)",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Fintepla (fenfluramine, UCB), Epidiolex (cannabidiol, Jazz), Diacomit (stiripentol), bexicaserin (Lundbeck), zorevunersen (Stoke), relutrigine (Praxis)",
+   "risks": [
+    "ARGUS or LIGHTHOUSE misses against placebo, as small open-label cohorts often overstate",
+    "A cardiac or QT finding, given the serotonergic mechanism and the exclusions in LIGHTHOUSE",
+    "Bexicaserin, with strong Phase 3 data, reaches the same patients a year earlier",
+    "Milestones of up to $645M to Epygenix's former holders and an undisclosed upstream royalty take more of the margin than assumed"
+   ],
+   "sources": [
+    {
+     "name": "Harmony 10-K for 2025",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926018859/hrmy-20251231x10k.htm"
+    },
+    {
+     "name": "Harmony 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122390/hrmy-20260930x10q.htm"
+    },
+    {
+     "name": "Harmony Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04462770 (ARGUS, EPX-100 in Dravet syndrome)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT04462770"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05066217 (LIGHTHOUSE, EPX-100 in Lennox-Gastaut syndrome)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT05066217"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07879170 (EPX-100 single and multiple dose study with a moxifloxacin arm)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07879170"
+    },
+    {
+     "name": "Harmony release: 18-month open-label ARGUS data at AES 2026 (Finviz copy; secondary source)",
+     "date": "2026.12.07",
+     "url": "https://finviz.com/news/430629/harmony-biosciences-announces-clinically-meaningful-durable-18-month-open-label-extension-data-from-epx-100-phase-3-dravet-syndrome-trial"
+    },
+    {
+     "name": "NeurologyLive: EPX-100 open-label extension data at AES 2025 (secondary source)",
+     "date": "2025.12.11",
+     "url": "https://www.neurologylive.com/view/epx-100-shows-promising-seizure-reduction-ongoing-open-label-extension"
+    },
+    {
+     "name": "PharmaTimes: bexicaserin Phase 3 DEEp OCEAN results (secondary source)",
+     "date": "2026.12.01",
+     "url": "https://pharmatimes.com/news/bexicaserin-succeeds-in-broad-dee-trial/"
+    },
+    {
+     "name": "Stoke Therapeutics Q3 2026 results release (zorevunersen Phase 3 timing)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526437775/stok-ex99_1.htm"
+    },
+    {
+     "name": "Jazz Pharmaceuticals Q3 2026 results release (Xywav patients, Xyrem and Epidiolex sales)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "FDA: frequently asked questions on patents and exclusivity",
+     "date": "2026.12.09",
+     "url": "https://www.fda.gov/drugs/development-approval-process-drugs/frequently-asked-questions-patents-and-exclusivity"
+    }
+   ]
+  },
+  {
+   "id": "bp-205-narcolepsy",
+   "drug": "BP1.15205",
+   "brand": "none yet",
+   "codes": "BP-205; probably HBS-104 on ClinicalTrials.gov",
+   "indication": "Narcolepsy (type 1 and type 2) and other disorders of sleepiness, US and Latin America",
+   "modality": "small molecule",
+   "target": "Orexin-2 receptor",
+   "mechanism": "An oral orexin-2 receptor agonist that stands in for the orexin signal lost in narcolepsy type 1; discovered by Teijin Pharma. Once a day, with a half-life of about 29 hours after 14 days.",
+   "stage": "Phase 1",
+   "stageDetail": "First-in-human single and multiple dose studies in Europe from Q4 2025. Multiple-dose results (4 Nov 2026): 94 healthy volunteers, 0.1 to 3 mg once daily for 14 days, no liver or visual events, no clinically significant heart or ECG findings, no serious or severe events. A Phase 1b in sleep-deprived healthy volunteers (probably NCT07848659, 12 people, crossover) reports in Q1 2027, and Phase 2 trials in several indications are to start by the middle of 2027. No patient has been treated.",
+   "designations": "None.",
+   "rights": "Sublicensed from Bioprojet in April 2024 for the US and Latin America: $25.5M upfront, a $4.25M milestone paid in December 2025, up to $123.25M of development and regulatory milestones, up to $240M of sales milestones and royalties in the mid-teens. Bioprojet and Teijin hold the rest of the world (my inference from the territory).",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "US sales by Harmony's existing sleep field force: about 60% before royalties (as for WAKIX), less a mid-teens royalty (15%) = 45, less about 3 points for the sales milestones that a $250M drug would partly trigger = 42%.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate. There is no orexin agonist sales record yet (Orzeyful launched 12 Nov 2026 at $16,500 a bottle of 60, about $100,000 a year at list). US patients: about 120,000 with narcolepsy (STAT, secondary) or about 185,000 (Axsome's deck, in the tracker's Axsome record); the company itself says about 170,000, about 80,000 of them diagnosed (Q3 2026 release); about 40,000 diagnosed with idiopathic hypersomnia (10-K). About 31,000 patients are on Xywav, Lumryz or WAKIX today. If orexin agonists reach about 40,000 US patients by the late 2030s at about $80,000 net, the class sells about $3.2B; BP-205 would be the fifth or sixth to market (after Takeda's Orzeyful and TAK-360, Alkermes's alixorexton, Lilly's cleminorexton and possibly Eisai's E2086) and I give it about 7%, about 2,800 patients = about $225M, plus Latin America = about $250M. Range $0 (no patient benefit or a class problem) to about $600M (a clearly better tolerability profile). The company calls it the most potent agonist in development; potency is not an outcome.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2038,
+   "loeBasis": "Five years of new chemical entity exclusivity from an approval assumed for early 2033 (FDA exclusivity guidance). The 10-K's patent section lists no patent for BP-205, so none is counted. I expect a new molecule to have composition patents somewhere in the Teijin and Bioprojet chain, but that is an expectation, not a finding: searches of the European Patent Office and Google Patents on 9 Dec 2026 found none tied to the compound. With protection to 2043 the line is worth -$95M and the shares $36.01. Timeline: Phase 2 from the middle of 2027 (company), Phase 3 about 2029 to 2031, filing about 2032 (my estimate).",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 10,
+   "posRationale": "Phase 1 base rate about 10% (daily rules). Up: the mechanism is validated in people: Orzeyful was approved in August 2026 on two placebo-controlled trials and alixorexton's Phase 2 raised wakefulness by 22 to 26 minutes over placebo; the healthy-volunteer data show none of the liver injury that stopped an earlier Takeda compound (that history is from memory and unverified) and lower rates of insomnia and urinary urgency (under 20%) than reported for Orzeyful (up to 60% insomnia), though at low doses in volunteers. Down: no patient data, no proof yet that these doses keep people awake, and four or five agonists ahead. Peer: the tracker's Celldex record puts a Phase 1 asthma antibody at 6% from 11%; a validated mechanism justifies more here. 15%. Next catalyst (Phase 1b in sleep-deprived volunteers, Q1 2027, a positive effect on the maintenance of wakefulness test) 75%. Remaining cost: Phase 2 in several indications about $80M, Phase 3 in type 1, type 2 and idiopathic hypersomnia about $150M, and the $123.25M of development and regulatory milestones = about $350M, which the engine charges at 47% for a Phase 1 drug at 15%. The line is negative, and it stays negative with approval certain (-$180M) because five years of exclusivity from 2033 do not repay $350M; it would need patent protection the 10-K does not show.",
+   "keyTrial": "Phase 1 single and multiple ascending dose studies in healthy volunteers in Europe (registry number not found); Phase 1b crossover in 12 sleep-deprived volunteers with the maintenance of wakefulness test, sleepiness scale and vigilance test as endpoints (probably NCT07848659).",
+   "efficacy": "None in patients. Pharmacokinetics: peak level at about 60 minutes, half-life about 29 hours after 14 days, exposure proportional to dose.",
+   "safety": "Multiple-dose study in 94 volunteers: headache about 25%; insomnia under 20% at all doses, mild, no one stopped; urinary frequency or urgency under 20% at 1 and 3 mg only, mild; no liver or visual events; no clinically significant heart or ECG findings; no serious or severe events. Single-dose study: headache about 10%, fatigue about 4%, diarrhoea about 3%.",
+   "evidenceGaps": "Patents; numbers and doses in the single-dose study; any patient data; Phase 2 design and cost; Bioprojet's and Teijin's own plans.",
+   "nextCatalyst": "Phase 1b data in sleep-deprived volunteers in Q1 2027; Phase 2 starts by the middle of 2027.",
+   "competition": "Orzeyful (oveporexton, Takeda) approved in narcolepsy type 1; TAK-360 (Takeda, Phase 2 in type 2 and idiopathic hypersomnia); alixorexton (Alkermes, Phase 3 readouts May to June 2027); cleminorexton (Lilly, Phase 2/3 to September 2027); E2086 (Eisai, Phase 2).",
+   "categoryName": "Narcolepsy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Orzeyful (oveporexton, Takeda), TAK-360 (Takeda), alixorexton (Alkermes), cleminorexton (Lilly), E2086 (Eisai)",
+   "risks": [
+    "The doses that are tolerated do not keep patients awake, or higher doses bring the class's insomnia and urinary effects",
+    "Arriving fifth or sixth into a class led by Takeda, Alkermes and Lilly",
+    "Development and milestones of about $350M against protection the record cannot show beyond five years"
+   ],
+   "sources": [
+    {
+     "name": "Harmony 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122390/hrmy-20260930x10q.htm"
+    },
+    {
+     "name": "Harmony Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm"
+    },
+    {
+     "name": "Harmony Q2 2026 results release (8-K exhibit)",
+     "date": "2026.08.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926090086/hrmy-20260804xex99d1.htm"
+    },
+    {
+     "name": "Harmony Q1 2026 results release (8-K exhibit)",
+     "date": "2026.05.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926056786/hrmy-20260507xex99d1.htm"
+    },
+    {
+     "name": "Harmony 10-K for 2025",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926018859/hrmy-20251231x10k.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07848659 (HBS-104 sleep-deprivation study in healthy volunteers)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07848659"
+    },
+    {
+     "name": "FDA press release: first orexin agonist approved for narcolepsy type 1",
+     "date": "2026.08.05",
+     "url": "https://fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-full-range-narcolepsy-type-1-symptoms"
+    },
+    {
+     "name": "AJMC: FDA approves first orexin agonist for narcolepsy type 1 (secondary source)",
+     "date": "2026.08.21",
+     "url": "https://www.ajmc.com/view/fda-approves-first-orexin-agonist-narcolepsy-type-1"
+    },
+    {
+     "name": "STAT: Orzeyful scheduling, launch and price (secondary source)",
+     "date": "2026.11.13",
+     "url": "https://www.statnews.com/pharmalot/2026/11/13/lilly-conflict-questions-dea-okays-takeda-narcolepsy-pill/"
+    },
+    {
+     "name": "Alkermes World Sleep 2025 presentation (alixorexton Phase 2 Vibrance-1)",
+     "date": "2025.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000095017025113379/alks-ex99_3.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Harmony 10-K for 2025",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926018859/hrmy-20251231x10k.htm"
+  },
+  {
+   "name": "Harmony 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122390/hrmy-20260930x10q.htm"
+  },
+  {
+   "name": "Harmony 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926090090/hrmy-20260630x10q.htm"
+  },
+  {
+   "name": "Harmony 10-Q for the quarter ended 31 Mar 2026",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926056720/hrmy-20260331x10q.htm"
+  },
+  {
+   "name": "Harmony Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm"
+  },
+  {
+   "name": "Harmony Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926090086/hrmy-20260804xex99d1.htm"
+  },
+  {
+   "name": "Harmony preliminary Q2 2026 revenue and finance chief change (8-K exhibit)",
+   "date": "2026.07.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926084095/hrmy-20260716xex99d1.htm"
+  },
+  {
+   "name": "Harmony Q1 2026 results release (8-K exhibit)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926056786/hrmy-20260507xex99d1.htm"
+  },
+  {
+   "name": "Harmony Q4 and full-year 2025 results release (8-K exhibit)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926018858/hrmy-20260224xex99d1.htm"
+  },
+  {
+   "name": "Harmony preliminary 2025 revenue and 2026 guidance release (8-K exhibit)",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926002731/hrmy-20260112xex99d1.htm"
+  },
+  {
+   "name": "Harmony Q3 2025 results release (8-K exhibit)",
+   "date": "2025.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465925105942/hrmy-20251104xex99d1.htm"
+  },
+  {
+   "name": "Harmony Q2 2025 results release (8-K exhibit)",
+   "date": "2025.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000155837025010182/hrmy-20250805xex99d1.htm"
+  },
+  {
+   "name": "8-K: chief executive to retire 31 Dec 2026; chief operating officer to succeed him",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926115282/hrmy-20261012x8k.htm"
+  },
+  {
+   "name": "8-K: new chief financial officer from 18 Dec 2026",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926134108/hrmy-20261203x8k.htm"
+  },
+  {
+   "name": "8-K: ZYN002 RECONNECT Phase 3 topline",
+   "date": "2025.09.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465925092776/hrmy-20250924x8k.htm"
+  },
+  {
+   "name": "8-K: settlement with Lupin",
+   "date": "2025.06.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000155837025008415/hrmy-20250605x8k.htm"
+  },
+  {
+   "name": "MyChesCo copy of the Lupin settlement release (entry dates with and without paediatric exclusivity; secondary source)",
+   "date": "2025.06.09",
+   "url": "https://www.mychesco.com/a/news/regional/harmony-biosciences-reaches-settlement-with-lupin-over-wakix-patent-litigation"
+  },
+  {
+   "name": "Harmony 2026 proxy statement (DEF 14A)",
+   "date": "2026.04.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926039449/hrmy-20260514xdef14a.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Harmony (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001802665.json"
+  },
+  {
+   "name": "SEC EDGAR filing index for Harmony (checked 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001802665.json"
+  },
+  {
+   "name": "WAKIX (pitolisant) prescribing information, DailyMed (revised Feb 2026)",
+   "date": "2026.02.13",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8daa5562-824e-476c-9652-26ceef3d4b0e"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06366464 (TEMPO, pitolisant in Prader-Willi syndrome)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06366464"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07675135 (ONSTRIDE1, pitolisant HD in narcolepsy)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07675135"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07500090 (ONSTRIDE2, pitolisant HD in idiopathic hypersomnia)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07500090"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07051252 (pitolisant GR open-label study in narcolepsy)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07051252"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04462770 (ARGUS, EPX-100 in Dravet syndrome)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT04462770"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05066217 (LIGHTHOUSE, EPX-100 in Lennox-Gastaut syndrome)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT05066217"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07879170 (EPX-100 single and multiple dose study with a moxifloxacin arm)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07879170"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07848659 (HBS-104 sleep-deprivation study in healthy volunteers)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07848659"
+  },
+  {
+   "name": "Harmony release: 18-month open-label ARGUS data at AES 2026 (Finviz copy; secondary source)",
+   "date": "2026.12.07",
+   "url": "https://finviz.com/news/430629/harmony-biosciences-announces-clinically-meaningful-durable-18-month-open-label-extension-data-from-epx-100-phase-3-dravet-syndrome-trial"
+  },
+  {
+   "name": "NeurologyLive: EPX-100 open-label extension data at AES 2025 (secondary source)",
+   "date": "2025.12.11",
+   "url": "https://www.neurologylive.com/view/epx-100-shows-promising-seizure-reduction-ongoing-open-label-extension"
+  },
+  {
+   "name": "Jazz Pharmaceuticals Q3 2026 results release (Xywav patients, Xyrem and Epidiolex sales)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000056/a3q26earningsrelease.htm"
+  },
+  {
+   "name": "Jazz Pharmaceuticals Q4 2025 results release (Xyrem and Xywav annual sales)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000012/a4q25financialpr.htm"
+  },
+  {
+   "name": "Jazz Pharmaceuticals Q4 2023 results release (Xyrem 2022 and 2023 sales)",
+   "date": "2024.02.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252424000014/a4q23financialpr.htm"
+  },
+  {
+   "name": "Jazz Pharmaceuticals 10-K for 2025 (oxybate generics and authorised generics)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+  },
+  {
+   "name": "Vanda Q4 2023 results release (Hetlioz sales after generic launch)",
+   "date": "2024.02.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828024003693/vnda8-k272024exhibit991.htm"
+  },
+  {
+   "name": "Vanda Q4 2024 results release (Hetlioz sales)",
+   "date": "2025.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828025005406/vnda8-k2132025exhibit991.htm"
+  },
+  {
+   "name": "Alkermes Q3 2026 results release (Lumryz patients and sales)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526444381/alks-ex99_1.htm"
+  },
+  {
+   "name": "Alkermes World Sleep 2025 presentation (alixorexton Phase 2 Vibrance-1)",
+   "date": "2025.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000095017025113379/alks-ex99_3.htm"
+  },
+  {
+   "name": "FDA press release: first orexin agonist approved for narcolepsy type 1",
+   "date": "2026.08.05",
+   "url": "https://fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-full-range-narcolepsy-type-1-symptoms"
+  },
+  {
+   "name": "AJMC: FDA approves first orexin agonist for narcolepsy type 1 (secondary source)",
+   "date": "2026.08.21",
+   "url": "https://www.ajmc.com/view/fda-approves-first-orexin-agonist-narcolepsy-type-1"
+  },
+  {
+   "name": "STAT: Orzeyful scheduling, launch and price (secondary source)",
+   "date": "2026.11.13",
+   "url": "https://www.statnews.com/pharmalot/2026/11/13/lilly-conflict-questions-dea-okays-takeda-narcolepsy-pill/"
+  },
+  {
+   "name": "PharmaTimes: bexicaserin Phase 3 DEEp OCEAN results (secondary source)",
+   "date": "2026.12.01",
+   "url": "https://pharmatimes.com/news/bexicaserin-succeeds-in-broad-dee-trial/"
+  },
+  {
+   "name": "Stoke Therapeutics Q3 2026 results release (zorevunersen Phase 3 timing)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526437775/stok-ex99_1.htm"
+  },
+  {
+   "name": "Soleno Therapeutics Q4 2025 results release (Vykat XR patients and sales)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1484565/000119312526071528/d251192dex991.htm"
+  },
+  {
+   "name": "KFF: key facts about Medicare drug price negotiation",
+   "date": "2026.03.01",
+   "url": "https://www.kff.org/medicare/issue-brief/key-facts-about-medicare-drug-price-negotiation/"
+  },
+  {
+   "name": "FDA: frequently asked questions on patents and exclusivity",
+   "date": "2026.12.09",
+   "url": "https://www.fda.gov/drugs/development-approval-process-drugs/frequently-asked-questions-patents-and-exclusivity"
+  },
+  {
+   "name": "DrugPatentWatch: success patterns in Paragraph IV litigation (share of trials generics win; secondary source)",
+   "date": "2026.02.10",
+   "url": "https://www.drugpatentwatch.com/blog/uncovering-the-success-patterns-in-modern-paragraph-iv-litigation/"
+  },
+  {
+   "name": "TheFly via Yahoo: Truist downgrade after the patent trial (secondary source)",
+   "date": "2026.02.26",
+   "url": "https://finance.yahoo.com/news/truist-securities-downgrades-harmony-biosciences-135726092.html"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.12.07",
+   "url": "https://stockanalysis.com/stocks/hrmy/forecast/"
+  },
+  {
+   "name": "Yahoo Finance analysis page: revenue estimates for 2026 and 2027 (secondary source)",
+   "date": "2026.12.09",
+   "url": "https://finance.yahoo.com/quote/HRMY/analysis/"
+  },
+  {
+   "name": "FDA Orange Book, patents and exclusivity for WAKIX (NDA 211150): method patent to 26 Sep 2029, crystal-form patent to 7 Mar 2030, orphan exclusivities (read by the second check)",
+   "date": "2026.12.09",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=211150&Appl_type=N"
+  }
+ ],
+ "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; drugs, trials, patents and regulation; market and rivals) compiled that day from SEC filings, company releases, ClinicalTrials.gov, the WAKIX label and rivals' filings. Trade-press pages, a copy of a company release on Finviz, analyst pages and a litigation-statistics blog are secondary sources and are marked so. Model check (engine run on these inputs, valuation date 2026.9, discount rate 9% for a profitable commercial company, tax 21%): WAKIX $1,516M (more than 99% of the positive value), pitolisant HD $6M, pitolisant GR -$12M, EPX-100 -$103M, BP-205 -$113M; drugs $1,294M; plus cash of $1,016.6M less debt of $150M = equity $2,160M; $35.71 per diluted share (60.5M), +1.3% against $35.26. After costs $25.55 (-27.6%; present value of the spending $615M, no raise, so the figure with no raise is the same); stress test $30.27 (-14.2%); stress test after costs $18.03 (-48.9%, including $126M of development on BP-205 that the stress test drops). At the 27 Nov 2026 close of $35.50 the gaps are +0.6% and -28.0%; at the 9 Dec 2026 close of $35.27 (secondary source) they are +1.2% and -27.6%. Profile: profitable_commercial (9%), because Harmony has reported a net profit every year since 2020 and $156.1M in nine months of 2026, funds itself from WAKIX and has sold no shares in an offering since at least January 2025 (EDGAR index); the rate does not reflect that its only product loses exclusivity in about three years, which is carried in the end date instead. The end date of WAKIX is the largest judgment. Three end cases on the engine, company value per share and after costs: copies from about March 2027 $19.66 and $9.50 (WAKIX $545M); copies from about the end of 2029 without paediatric exclusivity $40.97 and $30.81 ($1,834M); copies from March 2030 with it $43.11 and $32.95 ($1,964M). Weights 30%, 17.5% and 52.5% give $1,516M for WAKIX, matched by an equivalent end date of 2029.2 ($1,516M). If Harmony wins in February 2027 (no early copies, the other two cases at 25% and 75%): $42.57 and $32.41; if it loses: $19.66 and $9.50. With the chance of early copies at 20%: $37.99 and $27.83; at 40%: $33.41 and $23.25; at an even chance: $31.12 and $20.96. The price equals the model value at about a 32% chance of early copies; the value after costs stays below the price even with no chance of early copies. Exclusivity two years shorter (2027.2) is the early case. Sensitivities (company value per share, then after costs where given): WAKIX peak at half ($640M) $27.49 and $17.34; held at today's $1,076M run rate $33.09 and $22.93; at $1,150M $34.04 and $23.88; at the first draft's $1,400M $37.24 and $27.08; the model value equals the price at a peak of about $1,245M and the value after costs at about $2,039M; the mean analyst target of $48.08 needs about $2,247M (no published peak estimate was found). Margin 68% $39.05 and $28.89; 57% $34.45 and $24.29; 52% $32.36 and $22.21. Novitium royalty at half (about 1.75%) $36.44 and at twice (about 7%) $34.24. GR protected to October 2044 $39.43 and $29.27; HD to 2044 $42.54 and $32.38; both $46.27 and $36.11. GR and HD at the first draft's peaks ($210M and $360M) $36.38 and $26.22. Each smaller line at zero: GR $35.91, HD $35.61, EPX-100 $37.41, BP-205 $37.57. EPX-100: approval 40% (the first draft) $35.82 and $25.66, 50% $36.04, 30% $35.59, certain $37.18 (the line is still -$14M), failed $34.91; launch in 2030 with its exclusivity a year later $35.75 and $25.59; upstream royalty at half (2%) $35.74 and twice (8%) $35.64; patents to 2042 counted $36.41; exclusivity two years shorter $35.40; peak doubled to $320M $36.50. HD: approval 85% $35.85, 65% $35.56; launch a year later $35.14 (the line turns to -$29M). BP-205: 25% $34.91, 5% $36.50 (the line loses value as its odds rise, because its exclusivity cannot repay its cost); approval certain -$180M for the line; protection to 2043 $36.01. Diluted count of 59.87M (the single-average treasury method) $36.08; 60.2M $35.88. Spending without stock compensation ($180M a year) $27.16 after costs; at $185M $26.92; the first draft's treatment ($162M a year to 2031.9) $24.83; charged to 2029.2, the blended WAKIX date, $28.33. Pitolisant HD in idiopathic hypersomnia as a sixth line ($230M peak, 55% margin, launch 2029, 40% approval, exclusivity to 2031.9, $25M cost) would add $14M, $35.94 a share. Lines and why: five lines, the most the tracker allows. GR and HD begin in 2030, where WAKIX's settled exclusivity ends; before that every pitolisant patient, on WAKIX, GR or HD, is in the WAKIX line, so no patient-year is sold twice before 2030; after 2030 the WAKIX tail is taken on the full peak, which includes the patients moved to GR and HD, and the second check cut those two lines to offset it (the --schedule check shows WAKIX's tail plus GR and HD at $373M in 2031 against a $1.28B franchise). In the early case GR and HD would keep less, because few patients would have moved; that is not modelled. HD in idiopathic hypersomnia has no line: pitolisant failed a randomized-withdrawal Phase 3 in that disease in 2023 and the FDA refused to file it in February 2025, the use would have at most three years of exclusivity, and the sixth line would be worth only $14M. Pitolisant in Prader-Willi syndrome has no line: the 10-K counts 15,000 to 20,000 US patients, more than half with sleepiness, and Soleno's Vykat XR (hyperphagia) shows these patients are treated ($190.4M in its first nine months), but the Phase 2 figures were not found (only a positive signal in November 2022), a 2028 approval would leave about two years before copies of pitolisant, and orphan exclusivity for one use would not stop substitution by generic pitolisant; TEMPO's value to the model is paediatric exclusivity, which is in the WAKIX end date. ZYN002 has no line (failed in Fragile X in September 2025, being phased out). Amorphous pitolisant for fatigue in multiple sclerosis (Phase 1 pharmacokinetics, no registry entry found), the CiRC cell therapies, HBS-102 and EPX-200 have no line; their cost is in the spending block. Costs charged once: the $25M MSN and $10M Novitium milestones come off cash; the Bioprojet 2017 royalties and the Novitium royalty are in the WAKIX margin; $50M of the $155M of GR and HD milestones (my assumption) is in those lines' remaining cost, weighted by approval; the $130M of EPX-100 development and regulatory milestones is in its remaining cost, weighted ($65M), and an assumed $40M of the $515M of sales milestones is in its margin; BP-205's $123.25M of development milestones is in its remaining cost and its royalty and sales milestones in its margin. Intangible amortisation ($23.8M a year) stays in the spending under the tracker's rule: it stands in for payments that are in neither the model nor the costs, namely option fees of $16M on the CiRC cell therapies, the sales part (about $105M) of the $155M owed on GR and HD, and the milestones on HBS-102. Differences from other tracker records: Stoke's record counts about 16,000 US Dravet patients (Stoke's estimate); Harmony's 10-K counts about 8,600, which I use for EPX-100. Axsome's record cites about 185,000 US narcolepsy patients (Axsome's deck); STAT cites about 120,000; the company itself says about 170,000, about 80,000 diagnosed (Q3 2026 release); none enters the WAKIX build, which rests on patients on drug. The class record for developmental epileptic encephalopathies describes ARGUS's endpoint through week 16 and says Harmony gives no dates; the registry agrees that the primary endpoint runs from baseline to week 16 (the first draft said 20 weeks), and the company now guides topline by the middle of 2027. ANI's record assumes its pitolisant royalty runs to about 2030 (unverified there), consistent with this record's settled dates; its derived royalty rate (about 3.5%) is used here. Harmony is not on the New mechanisms tab (no entry in mechanisms.json): WAKIX is approved, GR and HD are new forms, BP-205 now follows an approved orexin agonist, and EPX-100 acts on the serotonin pathway that fenfluramine already uses in Dravet syndrome, so none would qualify under the tab's rules. The first-pass row (peak $1,080M, margin 50%) is replaced by this record. Not found, and it matters: the entry dates without paediatric exclusivity for four settled filers and the circumstances that allow earlier entry; MSN's date; whether AET's ANDA has final approval; the FDA's terms for paediatric exclusivity; any exclusivity for GR; HD doses and data; EPX-100 controlled data, cardiac safety, upstream licence and milestone triggers; any patent on BP-205; WAKIX's net price and the share of patients with narcolepsy type 1; analyst estimates after 2027; the Q3 2026 investor slides (images only). Resolved by the second check: the 10-K says '197 runs to March 2030 before paediatric exclusivity and the November 2026 release says exclusivity to March 2030 including it; the release's date is the method patent '947 (September 2029) plus six months, so the two agree. The published win rate for generic filers at trial comes from a blog summary of an unnamed study (secondary). Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: WAKIX peak sales cut from $1.4B to $1.28B, because revenue per patient rose only about 1% from 2025 to 2026 despite a 7% list price rise and patient adds of 800, 500 and 200 in 2027 to 2029 replace 1,000, 800 and 600 now that the first orexin agonist is on the market; peak sales of pitolisant HD cut from $360M to $250M and of GR from $210M to $100M, because after 2030 the engine keeps a tail of WAKIX's full peak, which includes the patients moved to those forms, so the same patients were counted twice; EPX-100's approval odds cut from 40% to 35% and its next-catalyst odds from 45% to 40%, because its only human data are open-label in 17 patients and its Phase 3 trial is still adding sites; the cost block now ends in March 2030 (2030.2), the latest of the WAKIX cases, in place of the end of 2031, because the tracker's rule for companies with drugs on the market stops the charge at the end of exclusivity of the largest drug; and its yearly figure is the rule's, $214M from the cost calculator, in place of the bottom-up $162M: the gap today is $192M, and it widens in 2029 and 2030 when the model stops charging development at launch while the cost base is held. Corrected: the bench trial ran from 17 to 19 Feb 2026, so the 15% fall and Truist's downgrade came the day after it ended, not on its last day, and Truist's reading of the judge's comments and the 48% win rate for generic filers are secondary reports; cost of sales, not royalties, was 30.0% of Q3 revenue (royalties $78.3M, 29.1%); five, not six, settled filers have entry in March or July 2030, the seventh settled filer's date (MSN) being confidential; there is no conflict on the crystal-form patent; the $35.50 close was on 27 Nov 2026, not 9 Dec; ARGUS's primary endpoint runs to week 16, not a 20-week trial; 'no patient-year is counted twice' holds only before 2030; the WAKIX path no longer assumes net price up 2% a year; composition patents on BP-205 are an expectation, not a finding; amortisation of licensed rights is now kept in the costs, where it stands in for payments in neither the model nor the costs; and the company's own narcolepsy figures are added. Both reviewers kept the read, Not cheap on closer look, which holds with the charge ending in 2030.2 or in 2031.9, and the grades: Short-lived for the long-term assets, because WAKIX loses exclusivity before 2032, and Early signal for EPX-100, which describes open-label evidence, not a source of value (the unapproved drugs add up to about -$222M in the model). The first draft's model value was $38.03 a share (+7.9%) and $27.15 after costs (-23.0%), with a stress test of $31.82 and $18.85 after costs; the final figures are $35.71 (+1.3%), $25.55 (-27.6%), $30.27 (-14.2%) and $18.03 (-48.9%). No raise is assumed, so the figure after costs with no raise is the same. The three WAKIX cases are now $19.66, $40.97 and $43.11 a share ($9.50, $30.81 and $32.95 after costs), against $20.88, $43.79 and $46.13 ($10.00, $32.91 and $35.25) in the first draft; even the best case is now below the price after costs. Not taken: the commercial checker's round $185M a year for the cost block, replaced by the calculator's figure ($26.92 after costs at $185M); a WAKIX margin of 57%, the third quarter's rate, because 60% fits 2026 as a whole ($34.45 and $24.29); a 2030 launch for EPX-100, a low-confidence call kept as a stated risk ($35.75 and $25.59); 60.2M diluted shares, the lower end of the odds checker's reading, where the more cautious higher count is kept ($35.88); and replacing the single WAKIX end date, which reproduces the weighted value of the three cases ($35.70 by the blend against $35.71); the cases are shown in the text instead. New since the draft: the Form 8-K of 3 Dec 2026 naming a new chief financial officer from 18 Dec 2026, which the record already reflected; no other filing and no court ruling was found (the SEC's filing list was read on 9 Dec 2026). Checked again when the changes were applied: the 10-Q (bench trial 17 to 19 Feb 2026, oral argument 22 Oct 2026; royalties of $78.3M within cost of sales of $80.7M in Q3; cash $647.1M, short-term investments $124.0M and long-term investments $280.5M; the '920 suit filed on 20 Apr 2026 against AET and Sandoz as case 26-cv-00453-JLH; the 10-Q does not name the judge who heard the trial); the Q3 release (9,350 patients on drug on average, the 2026 guidance of $1.0B to $1.04B reiterated, about 170,000 Americans with narcolepsy and about 80,000 diagnosed, an injunction schedule identical to the company's proposal); the registry entries for ARGUS (recruiting, 13 sites not yet recruiting, primary completion April 2027, primary endpoint to week 16) and TEMPO (134 patients, primary completion April 2027); the release of 7 Dec 2026 through its Finviz copy (17 patients, about 57% median reduction, topline from both trials by the middle of 2027); the Form 8-K of 3 Dec 2026; and the Orange Book (the method patent to 26 Sep 2029 and the crystal-form patent to 7 Mar 2030, plus orphan exclusivity for paediatric cataplexy to 13 Feb 2033, which the first draft did not list and which does not change the end date). SEC EDGAR refused scripted requests, so the filings were read through a browser. Not re-checked: the FDA's written request for the paediatric studies and its deadline; the unsettled filer's approval status; the terms that allow earlier entry under the settlements; the seventh filer's date; options by exercise price; enrolment counts in the EPX-100 trials; a court docket (none was found); uptake of the first orexin agonist; the share of WAKIX patients who have cataplexy; WAKIX's net and list price; any published peak estimate for WAKIX; net prices of the approved drugs for these epilepsies.",
+ "valueCase": {
+  "whyCheap": "The market pays about $1.20B above cash net of debt ($2,070.6M of market value against $866.6M) for WAKIX's remaining exclusivity and the pipeline, while the whole company is valued at about 10 times its earnings ($156.1M in nine months of 2026, about $208M a year). The shares fell 15% on 20 Feb 2026, the day after the patent trial against the last generic filer ended (it ran from 17 to 19 Feb), and 8% the next trading day; they are 19% below the 52-week high of $43.49. The model puts the drugs at $1.29B (WAKIX $1,516M at an equivalent end date of 2029.2, pitolisant HD $6M, GR -$12M, EPX-100 -$103M, BP-205 -$113M), $35.71 per diluted share, +1.3% against the price, before overhead and research the drug lines do not carry. After those costs the value is $25.55 (-27.6%). The 12 analysts who cover it have a mean target of $48.08, which on this model needs WAKIX peak sales of about $2.25B; the GR and HD patents granted to 2044 would give $46.27.",
+  "marketFears": [
+   "AET wins the February 2027 rulings and copies of WAKIX arrive in 2027",
+   "Exclusivity ends about 2030 even in the settled cases, with nothing granted to protect GR or HD",
+   "Orzeyful and the orexin agonists behind it take new narcolepsy patients",
+   "Royalty cost rising to 30% of sales",
+   "A pipeline with only open-label data (EPX-100) or volunteer data (BP-205) and a failed Phase 3 (ZYN002) behind it",
+   "A new chief executive and a third finance chief in a year"
+  ],
+  "closesGap": [
+   {
+    "event": "Preliminary injunction decision on the '920 patent and end of the 30-month stay (by 14 Feb 2027)",
+    "date": "2027-02-14"
+   },
+   {
+    "event": "Ruling on the '947 and '197 patents in the AET case (about February 2027)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "2026 results and 2027 guidance (estimated late February 2027)",
+    "date": "2027-02-24"
+   },
+   {
+    "event": "FDA decision on pitolisant GR (1 Apr 2027)",
+    "date": "2027-04-01"
+   },
+   {
+    "event": "EPX-100 Phase 3 topline in Dravet and Lennox-Gastaut syndromes (by the middle of 2027)",
+    "date": "2027-06-15"
+   },
+   {
+    "event": "TEMPO topline and the paediatric exclusivity requirement (middle of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Pitolisant HD Phase 3 topline (2027; Q4 estimated)",
+    "date": "2027-11-30"
+   }
+  ],
+  "trapRisks": [
+   "Copies from early 2027: the model value falls to $19.66 a share and $9.50 after costs.",
+   "Even if Harmony wins in February 2027, the value after costs is $32.41, below the price; the cash flow ends about 2030 and the company keeps spending on overhead and research while it lasts.",
+   "Cash is spent on business development aimed at revenue in 2028 to 2032 at prices the model would not support; past deals (Zynerba, the CiRC option) have not produced value yet.",
+   "EPX-100 fails or arrives behind bexicaserin, and BP-205 absorbs about $350M of development and milestones against five years of exclusivity the record can show.",
+   "Patients move to orexin agonists faster than assumed, so WAKIX peaks below $1.28B (at $1,076M the shares are worth $33.09 and $22.93 after costs)."
+  ],
+  "financing": "No financing need. Cash, equivalents and investments were $1,051.6M at 30 Sep 2026 ($1,016.6M after the $35M of milestones due in Q4 2026) against a $150M term loan repaid $5M a quarter with $115M due in July 2028. Operating cash flow was $348.2M in 2025 and $196.9M in nine months of 2026. On the model's own figures cash grows by about $270M in 2027 and $215M in 2028 after the loan is repaid; with copies from early 2027 it would still be about $760M at the end of 2028. An automatic shelf is on file (February 2025) and has not been used; $150M of buyback authority is unused and not assumed.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $2.16B, or $35.71 per diluted share (60.5M), against $35.26, a gap of +1.3%, but after $214M a year of overhead and research the drug lines do not carry, charged to March 2030, it is $25.55 (-27.6%); the stress test gives $30.27 (-14.2%) and $18.03 after costs (-48.9%). No raise is assumed, so the figure after costs with no raise is the same. The read is taken after costs. Almost all the value is WAKIX, and its end will be one of three outcomes, not the blended date of 2029.2: copies from about March 2027 (30%) give $19.66 a share and $9.50 after costs; the settled dates without paediatric exclusivity, about the end of 2029 (17.5%), $40.97 and $30.81; the settled dates with it, March 2030 (52.5%), $43.11 and $32.95; the blend is $35.71 and $25.55. The single date makes the engine's schedule show 2029 WAKIX sales of about $666M, a figure no case produces, and in the early-copies case the successor lines and the spending are left as in the base case, which is a simplification. Even in the best of the three cases the value after costs is below the price (-6.6%); it reaches the price only if WAKIX peaks near $2.0B or the GR and HD formulation patents are granted ($36.11 after costs with both to 2044). The low earnings multiple reflects an end date, not a mispricing on this evidence."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "WAKIX (pitolisant), narcolepsy, US",
+  "reason": "The one product loses exclusivity in March or July 2030 in the settled cases and about the end of 2029 without paediatric exclusivity, with about a 30% chance on my estimate that copies come in 2027 if the last filer wins in February 2027, so the main asset ends before 2032. Nothing granted protects its successors: GR rests on bioequivalence and pending patents, HD on at most three years of exclusivity from about 2028, EPX-100 on seven years of orphan exclusivity for a drug with only open-label data, and BP-205 has no listed patent and four agonists ahead. The tracker's grade for a main asset that loses exclusivity before 2032 is Short-lived; it would move up only if the GR and HD patents are granted and patients move across before copies arrive.",
+  "exclusivityThrough": "2030 (settled cases; 2027 if the last generic filer wins)",
+  "threats": [
+   "Copies of WAKIX in 2027 after the February 2027 rulings, or about 2030 under the settlements",
+   "Orexin agonists (Orzeyful launched November 2026; alixorexton and cleminorexton in late trials) take new narcolepsy patients",
+   "GR and HD patents not granted, leaving the successors without protection"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Short-lived by the second check: WAKIX's exclusivity ends by March 2030 in the settled cases and possibly in 2027, and the Orange Book confirms the method patent to 26 Sep 2029 and the crystal-form patent to 7 Mar 2030. Nothing granted protects GR, HD or BP-205; no patent tied to BP-205 was found on 9 Dec 2026, and the GR and HD lines were cut because their patients were also in the WAKIX tail."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 214,
+  "annualBasis": "The tracker's rule for companies with drugs on the market (README, cost estimates for companies with drugs on the market), worked out with its cost calculator on 9 Dec 2026. The gap today is the pre-tax profit the model credits at today's sales ($646M) less the development it charges in the next twelve months ($136M) less the operating result at the Q3 2026 annual rate ($317M: revenue $1,075.7M less costs of $758.9M, which leave out the $25.0M MSN milestone the release names and keep $23.8M a year of amortisation of licensed rights and $32.5M of stock compensation) = $192M. Followed along the model's sales with WAKIX's exclusivity ending in March 2030, it runs $192M, $187M, $177M, $251M and $275M a year from 2026 to 2030 with the cost base flat, and $192M, $192M, $192M, $274M and $305M with it growing 3% a year; it rises in 2029 and 2030 because the model stops charging the development of EPX-100 and then of GR and HD at launch while the company's cost base is held. The midpoint of the two present values, $614M, is $214M a year to 2030.2. Without stock compensation the figure is $180M a year ($27.16 after costs). The amortisation kept in stands in for payments that are in neither the model nor the costs: option fees of $16M on the CiRC cell therapies, the sales part of the $155M owed on GR and HD (about $105M) and the milestones on HBS-102. Cross-check, the first draft's bottom-up figure: general and administrative cost without amortisation about $86.8M a year, research outside the five modelled lines about $72.0M and pre-launch selling for EPX-100 about $3M, $162M in all; the rule's figure is higher because it keeps the amortisation and because the gap widens when development ends. At $162M a year to the same date the value after costs would be $28.01, and at the commercial checker's round $185M, $26.92. Each $10M a year more or less moves the value after costs by about $0.47 a share. Not in it: EPX-100, GR and HD and BP-205 development, which the model charges to their lines; the $25.0M milestone charge in Q3 (taken off cash); selling cost of WAKIX, GR and HD (in the 60% margin).",
+  "untilYear": 2030.2,
+  "untilBasis": "Harmony already funds itself, so the launch-plus-two-years rule does not apply. For companies with drugs on the market the tracker charges the gap until it closes or to the end of exclusivity of the largest marketed drug, for five years at most, and it stops the charge there at Acadia and Innoviva with the gap still open. Here the gap does not close, so the charge ends with WAKIX's exclusivity. 2030.2 is the latest of the three WAKIX cases (the settled dates with paediatric exclusivity), the cautious reading of the rule; the record's own blended date, 2029.2, would charge less ($28.33 after costs). The first draft charged $162M a year for the full five years to 2031.9, on the ground that overhead and research go on after WAKIX's exclusivity ends; that departs from the rule the other records follow, and on the final inputs it would give $24.83 after costs ($21.34 at $214M a year).",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash at 30 Sep 2026 $1,051.6M; less $35M of milestones and a $5M loan payment in Q4 2026 = about $1,012M at the end of 2026 before the quarter's operating cash. 2027 on the model: WAKIX profit $677M, less the $214M above (of which about $33M is stock compensation that uses no cash), less about $136M of development, less tax of about $69M, less $20M of loan repayments = about +$270M. 2028: $736M, less $214M plus $33M, less $136M, less about $81M of tax, less $125M of loan repayments including the $115M at maturity = about +$215M. Cash about $1.5B at the end of 2028. With copies from early 2027 the same schedule gives about +$15M in 2027 and -$265M in 2028, about $760M at the end of 2028, still no need for equity. No new shares are counted, so the figure after costs with no raise is the same.",
+  "_checkNote": "The second check applied the tracker's rule for companies with drugs on the market, which the first draft described and then departed from: the gap is now charged to March 2030 (2030.2), the latest WAKIX case, not for five years to 2031.9. The yearly figure is the cost calculator's, $214M with stock compensation counted ($180M without), in place of the bottom-up $162M, which stays in the basis as a cross-check; it is higher because the rule keeps amortisation of licensed rights, standing in for milestones in neither the model nor the costs, and because the gap widens when development stops at launch. Both reviewers confirmed that cash covers every payment, so no raise is assumed."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "epx-100-dravet-lgs",
+  "drug": "clemizole hydrochloride (EPX-100)",
+  "indication": "Seizures in Dravet syndrome and Lennox-Gastaut syndrome",
+  "evidence": "Open-label only: in ARGUS's extension 17 Dravet patients treated 18 months or more had about a 57% median reduction in countable motor seizures, about 60% had at least a 50% reduction and about 20% at least 80% (AES, December 2026); at AES 2025, 18 patients had about a 50% median reduction. No placebo-controlled result and no data in Lennox-Gastaut syndrome. Chosen as the lead unapproved drug because it is the only one that would add a new market; GR and HD extend WAKIX and are worth about -$7M together on the model, and BP-205 is in Phase 1. The unapproved drugs add up to less than nothing in the model (about -$222M), so the grade describes the evidence, not a source of value.",
+  "vsStandard": "No comparison possible yet. Fintepla cut convulsive seizures by a median 74.9% against 19.2% on placebo in its Dravet trial, and bexicaserin, a 5-HT2C agonist, by a median 47% against 4% in a Phase 3 across 367 patients with developmental epileptic encephalopathies; open-label figures in self-selected patients are not comparable with these.",
+  "mechanism": "Agonism at serotonin 5-HT2 receptors, the pathway fenfluramine acts on and bexicaserin targets more selectively; validated in Dravet syndrome by those drugs, not yet by clemizole itself.",
+  "path": "Two Phase 3 trials, ARGUS (150 patients, Dravet) and LIGHTHOUSE (260, Lennox-Gastaut), report by the middle of 2027 (ARGUS still lists 13 sites not yet recruiting, with primary completion in April 2027, so a 2029 launch is at risk); the company guides an FDA decision in 2028; orphan and rare paediatric designations. No FDA statement on the package beyond the registrational designs.",
+  "risk": "Small open-label cohorts often overstate the effect; ARGUS has enrolled since 2020; a QT study is running; and bexicaserin reaches the same patients about a year earlier.",
+  "provesIt": {
+   "event": "ARGUS and LIGHTHOUSE Phase 3 topline (by the middle of 2027)",
+   "date": "2027-06-15"
+  },
+  "_checkNote": "Kept at Early signal by the second check: the only human data are open-label in 17 Dravet patients, confirmed in the release of 7 Dec 2026, and ARGUS still lists sites not yet recruiting. The approval odds were cut from 40% to 35%; the unapproved drugs add up to about -$222M in the model, so the grade describes the evidence, not a source of value."
+ }
+}

@@ -1,0 +1,817 @@
+{
+ "ticker": "DMRA",
+ "name": "Damora Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Waltham, Massachusetts",
+ "website": "https://damoratx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. Damora is the former Galecto, Inc., which bought the private Damora Therapeutics in a stock-for-stock asset acquisition on 10 Nov 2025 with a $285M private placement, took the Damora name and the DMRA ticker on 10 Mar 2026 and moved its incorporation from Delaware to the Cayman Islands on 16 Jul 2026; the shares are ordinary shares, not depositary shares, and the company is still taxed as a US corporation. EDGAR (checked 9 Dec 2026) shows nothing after the 4 Nov 2026 10-Q other than Forms 3, 4 and 144. Fairmount Funds holds 19.99% as converted (capped by ownership limits), has three of seven board seats, has a consent right over a change of control through the Series B preferred and is also a large holder of Paragon Therapeutics, the related party that discovered and licenses the company's antibodies. The Cayman articles carry anti-takeover provisions. Officers changed through 2026: a new chief executive from 30 Mar 2026; the chief financial officer left on 1 May 2026 and a senior vice president of finance is the principal financial officer.",
+ "profile": "clinical_stage",
+ "oneLiner": "Damora (the former Galecto) develops DMR-001, a monthly antibody under the skin against mutant calreticulin, the driver of about a quarter of essential thrombocythaemia and a third of myelofibrosis; its first trial in patients began in September 2026, about three years behind Incyte's antibody against the same target, which is in Phase 3.",
+ "whyOnList": "Researched on 9 Dec 2026 for the value screen, replacing the quick first-pass row; its legacy LOXL2 drug GB2064 is on the New mechanisms list. At $25.04 the market cap is $2.00B on 79.99M shares counting the convertible preferred, about $1.48B above cash net of a $2.5M milestone owed on the first dosing of a patient ($526M), for one antibody that entered its first trial in September 2026 with no human data, two antibodies not yet in people and a licence-based model with seven employees at the end of 2025. The model values DMR-001 at -$89M and the shares at $5.33 per diluted share (-79%), or $2.36 after overhead, early research and the $580M of new cash a launch about 2033 needs. Even with approval certain, the price needs about $2.5B of peak sales against the $400M modelled; at my 12% odds it needs about $18.9B. The next 18 months turn on the first patient data from mid-2027 and on Incyte's results with the rival antibody.",
+ "therapeuticAreas": [
+  "Hematology",
+  "Oncology"
+ ],
+ "market": {
+  "price": 25.04,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 2003.0,
+  "sharesBasicM": 79.993,
+  "sharesDilutedM": 81.95,
+  "sharesNote": "Basic: 61,904,742 ordinary shares at 2 Nov 2026 (10-Q cover) plus the non-voting convertible preferred counted as shares, as the 10-Q allocates losses to them: 16,366 Series B into 16,366,000 and 1,722 Series C into 1,722,000 ordinary shares = 79,992,742, about 79.99M; $25.04 x 79.99M = $2,003.0M. There are no depositary shares: one traded share is one ordinary share. Shares issued after 2 Nov 2026 are not known: no filing since reports them, and sales under the at-the-market programme ($114.7M of capacity left at 30 Sep 2026) in the fourth quarter are not disclosed. The 250,725 unvested restricted shares of the Damora 2025 Plan are probably in the cover count (my inference). Diluted, an estimate, because the 10-Q gives no options by exercise price: 5,563,401 options at a weighted average of $24.23 would add 179,966 net shares by the treasury method at $25.04 if taken at that one average, but the 1,940,208 exercisable options average $21.00 and add 313,037, while the other 3,623,193 (implied average $25.96, my arithmetic) are out of the money; I take the larger, 313,037, because a single average nets options above the price against those below it. Restricted stock units 955,869 in full. The Paramora warrant of 31 Dec 2025 over 628,302 shares at $23.01 adds 50,937. The second Paramora warrant, for 1% of the fully diluted ordinary shares, falls due on the last business day of 2026 at the board's fair market value; it is a contractual obligation already carried as an $11.9M liability, so I count it: about 871,000 shares (1% of about 87.1M fully diluted), whose strike is not yet set, so instead of the treasury method I count its estimated fair value of about $15.9M (10-Q) at $25.04 = 634,984 share equivalents. The option agreement provides grants on 31 Dec 2025 and 31 Dec 2026 only (pro-rated if the research term ends earlier), so it does not repeat; if it did, each grant would cost holders about 1% of the company, about $16M or $0.19 a share a year. Total 79,992,742 + 313,037 + 955,869 + 50,937 + 634,984 = 81,947,569, about 81.95M (81.81M with the single option average; the model value would be $5.34 instead of $5.33). No performance units or pre-funded warrants are disclosed. At the mean analyst target of $46.78 all options are in the money: options add 2,681,770, warrants 319,240, the 2026 Paramora warrant about 405,000 (at an assumed strike of $25.04), units 955,869: about 84.36M. At the 8 Dec 2026 close of $26.28 options add about 0.39M and the warrant 0.08M: about 82.0M; I use 81.95M for the figures at that price, a difference under one cent a share.",
+  "cashUSDm": 528.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported, 30 Sep 2026 balance sheet (10-Q): cash and cash equivalents $349.7M plus marketable securities $178.8M (US Treasuries $154.0M, agencies $24.9M, all maturing within 24 months) = $528.5M, the company's own figure. Less $0.1M of restricted cash held as collateral for the Waltham lease's letter of credit until the lease ends in November 2029, which is not free to spend = $528.4M. No financing after the balance-sheet date is reported, and none is added; the share count likewise adds nothing after 2 Nov 2026. The $2.5M Paragon milestone owed on the first dosing of a human in a Phase 1 trial under the licence of 3 Nov 2026, which CLARITY-101 has reached, is carried as debt (below) rather than deducted here; the 10-Q describes it as an obligation and does not say whether it has been paid or accrued. The $5.0M owed to Paragon for research at 30 Sep 2026 is ordinary working capital and is left in. Operating cash use since 30 Sep (about $17M to $25M a quarter) is not deducted, as in the other records.",
+  "debtUSDm": 2.5,
+  "debtNote": "No borrowings, notes, convertible debt or royalty financing at 30 Sep 2026 (10-Q). Counted as debt: the $2.5M Paragon milestone owed on the first dosing of a human in a Phase 1 trial of a licensed product (licence of 3 Nov 2026; dosing began in CLARITY-101 in the third quarter); the 10-Q (Note 3) states the obligation but not whether it has been paid, so it is kept here either way. Not counted: the Paramora warrant obligation of $11.9M, which is settled in warrants and is in the diluted share count instead; operating lease liabilities of $1.1M (excluded by the tracker's definition); accounts payable and accruals. Owed in future and charged elsewhere: up to $18.0M of further Paragon milestones on DMR-001 (in its remaining development cost) and up to $20.5M on DMR-002 (in the yearly spending), and a royalty of low to mid single digits on sales (off the margin).",
+  "quarterlyOpexUSDm": 36.9,
+  "runwayGuidance": "Q3 2026 10-Q and release (4 Nov 2026): cash, equivalents and marketable securities of $528.5M will fund operations into the second half of 2029. Earlier: into 2029 (November 2025, January and May 2026), into the second half of 2029 (August 2026); the 10-K said into Phase 3 development of DMR-001. No dollar guidance for costs; the 10-Qs say research and G&A will increase substantially. Operating cash use was $59.7M in the nine months to 30 Sep 2026 ($20.6M, $21.9M and $17.2M by quarter), after interest income of $11.3M; Q3 operating expenses were $36.9M (R&D $25.5M, of which $2.3M was the non-cash Paramora warrant charge, and G&A $11.4M), including $9.9M of stock compensation and warrant cost.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 46.78,
+  "analystRatingSummary": "10 analysts (S&P Global data on stockanalysis.com, updated 18 Nov 2026; secondary): 9 Strong Buy, 1 Buy; mean target $46.78, median $45, range $40 to $59. Latest named: Wedbush $40 (18 Nov 2026), H.C. Wainwright $45 and LifeSci Capital $45 (16 Nov), Guggenheim $59 from $60 (6 Nov), Leerink $51 (5 Nov). No published peak-sales estimate for DMR-001 was found; consensus revenue for 2027 and later is behind a paywall."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. The legacy Galecto drugs carry no value: GB3226 (preclinical AML drug) and \"certain of its other legacy assets\" were sold in the third quarter of 2026 to an unnamed buyer for $750,000 upfront, already in cash, plus milestones and royalties whose amounts are not disclosed and so cannot be dated or weighted; which other assets went with it is not stated. GB2064 (oral LOXL2 inhibitor, myelofibrosis; on the tracker's New mechanisms list) and GB1211 (galectin-3 inhibitor) were offered for partnering in the 10-K and are not mentioned in any 2026 10-Q; GB2064 was stopped in October 2024 and its last trial ended. If either is still owned, its value is small and unquantifiable; I count nothing. No contracted partner payments to Damora exist: it has no out-licence, no collaboration revenue and no deferred revenue. The platform as such is given no value: the antibodies come from Paragon Therapeutics, and DMR-003 is still an option Damora has not exercised. Tax: at 31 Dec 2025 US federal operating losses of $65.6M (no expiry), state losses of $57.0M, Danish losses of $208.2M (no expiry; of little use to a US-taxed company with no Danish income, my inference), federal research credits of $1.2M and orphan drug credits of $9.0M, all under a full valuation allowance and with a Section 382 review not completed after the 2025 merger; the tracker taxes all profit at 21% and does not value them. A Danish research tax credit receivable of $0.8M is small and left out.",
+ "thesis": {
+  "bull": [
+   "The target is validated in patients by a same-epitope antibody: Incyte's INCA033989 gave a blood-count response lasting 12 weeks or more in 63% of 113 patients with essential thrombocythaemia and remission by the standard European criteria in 31% (ASH 2026 abstract 1034; a secondary report of EHA 2026 gave a best response of 87%, 70% complete), and in myelofibrosis a 35% spleen-volume reduction at week 24 in 27.6% of patients after a JAK inhibitor and in 48% of 21 new to or unsuited for one (abstract 409); it has breakthrough designation and a Phase 3 under way.",
+   "DMR-001 is designed for a monthly injection under the skin, and its trial allows the interval to be stretched to 8 or 12 weeks (Incyte's is given into a vein every two weeks in its trials, though 18 ET patients moved to every four weeks after week 48 and most kept their response) and in the laboratory was 26- to 95-fold more potent than a reference antibody against the non-Type 1 mutations that make up nearly half of patients, where Incyte's antibody does less (in ET it lowered mutant cells by 16% on average in non-Type 1 against 44% in Type 1, abstract 1034); the half-life in monkeys was 15 days against 3.1.",
+   "The first patient data come from mid-2027, the trial is designed to escalate quickly, and Phase 3 could start as early as mid-2028.",
+   "Cash of $528M, no debt and guidance into the second half of 2029, enough to reach Phase 3; a lean licence model in which Paragon does the research at cost plus a mark-up.",
+   "The patients are a defined, tested group (CALR testing is part of the diagnostic criteria), about 42,000 in the US by the company's count, in chronic diseases treated for years; Lilly agreed on 16 Nov 2026 to pay up to $1.5B for Calytrix, whose mutCALR antibody is not yet in people."
+  ],
+  "bear": [
+   "No person's data: the dose, the drug levels reached by a monthly injection under the skin, immune reactions against the drug and safety are all untested, and the laboratory comparison is against an unnamed reference antibody, not Incyte's drug.",
+   "Incyte is about three years ahead with the same mechanism, in Phase 3 in ET since September 2026 with myelofibrosis to follow, has licensed Halozyme's technology to give its antibody under the skin and has a longer-acting successor (INCA041798) in the laboratory; Lilly now owns Calytrix and Janssen and Incyte have T-cell engagers in trials. A second entrant can win share only by showing what the first cannot.",
+   "Most people with ET are watched or take cheap hydroxyurea: in US claims about two thirds had no drug treatment, so the treated market is far smaller than the 42,000 diagnosed, and the company's own figures (at least $5B addressable, management's \"well above $10B\") are claims, not estimates.",
+   "Everything runs through Paragon, a related party controlled by Damora's largest holder: discovery, the licence, milestones up to $22.0M per product and royalties; supply comes from a single source, WuXi Biologics in Hong Kong, which the BIOSECURE Act puts at risk.",
+   "No patent is granted; a launch about 2033 needs about $580M more cash on my costs, about 23M shares (29% of the basic count) at today's price."
+  ],
+  "keyDebate": "Can a second antibody against mutant calreticulin, three years behind Incyte's, show something the first cannot (clearly better control of non-Type 1 mutations, or a monthly injection Incyte cannot match) and so win a quarter or more of a class whose treated pool is about 15,000 US patients in ET and a few thousand in myelofibrosis? The model takes that answer at 12% odds and $400M of peak sales; the price needs about $2.5B even if approval were certain."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "dateLabel": "12 Dec 2026 (ASH, New Orleans)",
+   "certainty": "fixed",
+   "event": "ASH 2026 poster (publication 1969): DMR-001 preclinical activity across Type 1 and ten non-Type 1 CALR mutations",
+   "assetId": "dmr-001-mutcalr-et-mf",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "The full comparison names the reference antibody or shows it has the same epitope as INCA033989, with drug-level modelling for a monthly dose under the skin.",
+   "sourceUrl": "https://ir.damoratx.com/news-releases/news-release-details/damora-therapeutics-present-new-preclinical-data-highlighting"
+  },
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-15",
+   "dateLabel": "12-15 Dec 2026 (ASH)",
+   "certainty": "fixed",
+   "event": "Incyte presents INCA033989 at ASH 2026: myelofibrosis without prior JAK inhibitor (oral, 12 Dec), molecular responses in ET (oral, 14 Dec), relapsed myelofibrosis alone or with ruxolitinib, the EXCALIBUR-ET2 design, and the next-generation INCA041798 in the laboratory (rival's event; the abstracts, 409 in myelofibrosis and 1034 in ET, are in the online programme; Johnson & Johnson's T-cell engager, abstract 1033, is in the same session)",
+   "assetId": "dmr-001-mutcalr-et-mf",
+   "type": "Medical meeting",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Durable responses and clean safety for the class, with weaker results in non-Type 1 mutations, the gap DMR-001 aims at; a strong INCA041798 profile would narrow it.",
+   "sourceUrl": "https://biospace.com/press-releases/incyte-to-present-new-data-highlighting-progress-across-its-hematology-portfolio-at-ash-2026"
+  },
+  {
+   "date": "2026-12-13",
+   "windowEnd": "2026-12-13",
+   "dateLabel": "13 Dec 2026 (ASH)",
+   "certainty": "fixed",
+   "event": "ASH 2026 trial-in-progress poster (publication 3777) on the CLARITY-101 design",
+   "assetId": "dmr-001-mutcalr-et-mf",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Patients dosed, the dose levels opened and the sites active in the US as well as Australia.",
+   "sourceUrl": "https://ir.damoratx.com/news-releases/news-release-details/damora-therapeutics-present-new-preclinical-data-highlighting"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "Further CLARITY-101 regulatory applications in more countries (the US was cleared in the third quarter)",
+   "assetId": "dmr-001-mutcalr-et-mf",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Applications filed and the 25 US sites opening, so enrolment is not limited to three Australian sites.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026",
+   "certainty": "guided",
+   "event": "First regulatory submission (IND or equivalent) for DMR-002, the Fc-enhanced antibody against mutant calreticulin; no asset in the model",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Submitted on time, with a trial start in 2027 and no change to the cash guidance.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "31 Dec 2026 (last business day)",
+   "certainty": "fixed",
+   "event": "Second Paramora warrant granted to Paragon's affiliate: 1% of fully diluted shares at fair market value (counted in the diluted shares)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Granted as described, with no further annual grant agreed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026 (Incyte guidance)",
+   "certainty": "guided",
+   "event": "Incyte starts EXCALIBUR-MF2, its Phase 3 of INCA033989 against best available therapy in CALR-mutant myelofibrosis after a JAK inhibitor (rival's event)",
+   "assetId": "dmr-001-mutcalr-et-mf",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "For Damora, a slower or narrower Incyte programme; the start itself widens Incyte's lead in myelofibrosis.",
+   "sourceUrl": "https://www.stocktitan.net/news/INCY/incyte-reports-third-quarter-2026-financial-results-and-provides-yp60duvg1y6x.html"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mid to late March 2027 (estimated from the 2026 filing date)",
+   "certainty": "estimated",
+   "event": "10-K for 2026, with the Paragon licence filed as an exhibit, CLARITY-101 enrolment and the 2027 plan",
+   "assetId": "dmr-001-mutcalr-et-mf",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Patients dosed across several dose levels, the royalty tiers readable in the licence, and runway still into the second half of 2029.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided)",
+   "certainty": "guided",
+   "event": "First regulatory submission for DMR-003 (mutCALR x CD3 T-cell engager) and, before it, exercise of the Paragon option; no asset in the model",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Option exercised on terms like the licence and an IND filed, without crowding out DMR-001's budget.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided)",
+   "certainty": "guided",
+   "event": "CLARITY-101 expansion cohorts open in several ET and myelofibrosis groups, including earlier-line disease and the combination with ruxolitinib",
+   "assetId": "dmr-001-mutcalr-et-mf",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "A recommended dose chosen from escalation with expansion in earlier-line ET.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided: proof-of-concept data \"beginning mid-2027\")",
+   "certainty": "guided",
+   "event": "First DMR-001 patient data from CLARITY-101: safety, drug levels with monthly dosing under the skin, platelet and haematologic responses, mutant allele burden",
+   "assetId": "dmr-001-mutcalr-et-mf",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Haematologic responses in most ET patients at tolerable monthly doses, near Incyte's (a response lasting 12 weeks or more in 63% of 113 ET patients, abstract 1034), with responses in Type 2 mutations at least as good as in Type 1, no dose-limiting toxicity and no neutralising antibodies.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+  },
+  {
+   "date": "2027-12-01",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to early 2028 (my inference: the second of two readouts guided to begin mid-2027)",
+   "certainty": "estimated",
+   "event": "Second DMR-001 proof-of-concept dataset, expected to include myelofibrosis (spleen and symptom responses) and more ET patients",
+   "assetId": "dmr-001-mutcalr-et-mf",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "In myelofibrosis after a JAK inhibitor, spleen responses at or above Incyte's 27.6% at week 24, with better results than Incyte's in non-Type 1 mutations.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+  },
+  {
+   "date": "2027-12-01",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Late 2027 to mid-2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise after the first data (cash is guided into the second half of 2029, before a Phase 3 could finish)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Raised after good data at or above today's price; my cash schedule needs about $580M before about 2035.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Early 2028 (my inference; not guided)",
+   "certainty": "estimated",
+   "event": "FDA meeting on the Phase 3 design ahead of a start \"as early as mid-2028\": comparator, endpoint, size and whether one trial in each disease suffices",
+   "assetId": "dmr-001-mutcalr-et-mf",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "An agreed Phase 3 against best available therapy in ET after hydroxyurea, as Incyte's EXCALIBUR-ET2, with a start in 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "dmr-001-mutcalr-et-mf",
+   "drug": "DMR-001",
+   "brand": "none yet",
+   "codes": "DMR-001",
+   "indication": "Essential thrombocythaemia and myelofibrosis driven by a CALR exon 9 mutation (ET first; myelofibrosis included in the peak, without a line of its own)",
+   "modality": "antibody",
+   "target": "Mutant calreticulin (mutCALR)",
+   "mechanism": "Monoclonal antibody that binds the new C-terminus that every CALR exon 9 mutation creates, Type 1 and non-Type 1 alike, blocking mutant calreticulin from switching on the thrombopoietin receptor (MPL) that drives the disease, while sparing normal calreticulin. Fc-null (no immune effector function) with a YTE change that lengthens its half-life, for an injection under the skin once a month.",
+   "stage": "Phase 1",
+   "stageDetail": "CLARITY-101 (NCT07849231), a Phase 1/1b started in September 2026 after Australian approval; the FDA has since cleared the US trial. Dose escalation from 100 mg once a month under the skin, in a combined ET and myelofibrosis group (ET after at least one cytoreductive drug, myelofibrosis after at least one JAK inhibitor), then expansion cohorts in 2027, including earlier-line disease and a combination with ruxolitinib in myelofibrosis. 250 patients planned at 36 sites (11 in Australia, three recruiting; 25 in the US, none yet recruiting at 27 Oct 2026). No patient data yet; two proof-of-concept readouts are guided to begin in mid-2027 and a Phase 3 \"as early as mid-2028\". The number of patients dosed is not disclosed. Myelofibrosis has no line of its own: the company has given no separate trial plan, timing or odds for it, so I include it in the peak and in the development cost of this line, which is led by ET.",
+   "designations": "None disclosed (10-K, 10-Qs): no orphan, fast track or breakthrough designation. Incyte's rival antibody has breakthrough designation in Type 1 CALR ET.",
+   "rights": "Exclusive worldwide licence from Paragon Therapeutics (related party; Fairmount holds more than 5% of Paragon), signed 3 Nov 2026. Damora pays all development. Owed: milestones up to $22.0M per product including the $1.5M paid ($2.5M owed on the first dosing of a patient, not stated as paid, so up to $18.0M more); tiered royalties of low to mid single digits on net sales of monospecific antibodies, stepping down without a valid claim, for the later of the last valid claim or 12 years from first sale in each country. Paragon will not develop competing monospecific mutCALR antibodies for five years. Damora may end the licence on 60 days' notice. Phase 1 material is made by WuXi Biologics (Hong Kong), a single source.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Sold by Damora everywhere in my base case (no plan or partner is stated). US sales, about 73% of the peak ($300M of $410M), at about 58%: a specialty haematology launch to concentrated prescribers, with antibody cost of goods of about 5%; sales outside the US, about 27%, at about 30%, through a partner or at lower prices; 0.73 x 58 + 0.27 x 30 = about 50%. Less the Paragon royalty, which I take at 4% of sales (the licence says low to mid single digits; the rate is not disclosed): about 46%. I use 45%: Damora has never sold a drug and would launch against Incyte's established haematology field force. Peers: Celcuity 46%, Iambic 44%, Relay 42%, Denali 47%. Royalty at half my rate (2%, margin 47%): $5.35 a share, $2.37 after costs; at twice (8%, margin 41%): $5.29 and $2.33. The Paragon milestones are in the remaining cost, not here.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate, not consensus; it is the worldwide peak if DMR-001 is approved, before any probability. US patients: ET prevalence of 38 to 57 per 100,000 and myelofibrosis of 4 to 6 per 100,000 in US claims (Mehta 2014) on a US population of about 335 million (my assumption) give about 127,000 to 191,000 with ET and 13,000 to 20,000 with myelofibrosis; at the company's mutation shares (25% and 35%) that is 32,000 to 48,000 and 4,700 to 7,000, which brackets the company's 42,000. I use about 36,000 in ET and 6,000 in myelofibrosis. Testing: CALR testing is part of the diagnostic criteria for both diseases, but no population testing rate was found; I assume the mutation is known in nearly all treated patients by the time a drug is sold. Treated, not diagnosed: in US claims for 41,400 prevalent ET patients in 2023, two thirds had no drug treatment observed, 30% took hydroxyurea, 3% anagrelide and about 1% each ruxolitinib and interferon (ISPOR 2025 poster); a second estimate from the eight largest US health plans puts about 20 per 100,000 covered lives as eligible for cytoreduction under the 2025 guidelines, about 40% of prevalence (ISPOR Europe 2025 poster, my arithmetic). CALR patients are younger with fewer clots but higher platelet counts. I take 40% of mutCALR ET patients on a drug at peak, allowing a well-tolerated disease-modifying drug to widen use slightly: about 14,400. A mutCALR antibody's share of them by the late 2030s: 50% (hydroxyurea is cheap and stays first, and Incyte's Phase 3 is in patients after one cytoreductive drug; Besremi, approved for ET in August 2026, competes for the same patients): about 7,200. Damora's share of the class: 25%. It would be the second antibody, about three years after Incyte's, which also plans a version under the skin (Halozyme licence, July 2026) and a longer-acting successor, and behind Lilly's Calytrix and the T-cell engagers in timing or modality. A second entrant wins share only on what it can show that the first cannot: clearly better control of non-Type 1 mutations (nearly half of patients; Incyte's myelofibrosis patients with them did worse) or a monthly injection that Incyte's subcutaneous version cannot match. I put the chance of a clinically clear advantage of that kind at about one in three (my judgment from preclinical data only), with about 40% of the class if it shows one and about 15% if it does not, about 25% in expectation. That is 1,800 ET patients; with prevalence about 15% higher by about 2040 (long survival, median 152 months in SEER, so prevalence rises; my assumption) about 2,070, and at 90% of doses taken (95% of Incyte's ET patients stayed on treatment) about 1,860 patient-years. Myelofibrosis: 6,000 x 70% on a drug x 40% of them on a mutCALR antibody (JAK inhibitors stay the backbone, and generic ruxolitinib arrives from 2028) x 25% = 420, x 1.15 x 0.9 = about 435 patient-years. Price: no price was found for any medicine DMR-001 would compete with in this use. Comparables: Jakafi lists at $17,600 for 60 tablets, about $211,000 a year at two a day (Incyte state filing, seen only in a search summary), and Besremi at about $252,000 to $286,000 a year at average wholesale price (secondary). I assume a list price of about $200,000 and about $130,000 net after rebates, Medicare and 340B discounts. US: (1,860 + 435) x $130,000 = about $300M. Outside the US: European and Japanese patient counts were not found; Japan's nationwide ET cohort has the same 25% CALR share. I assume about 1.5 times the US patients (the EU, the UK and Japan have about 1.7 times the US population; lower diagnosis), prices about 35% of the US net and uptake about 70% of the US rate: 1.5 x 0.35 x 0.7 = about 0.37 of US sales, about $110M. Total about $410M; I use $400M. Range: about $200M (15% of the class, nothing outside the US) to about $1.2B (40% of a class used before hydroxyurea fails). Against comparables: Jakafi, first in myelofibrosis and later polycythaemia vera, took six years to pass $1B; Ojjaara, first for myelofibrosis with anaemia, sold £554m in its second full year; Vonjo shrank and was written down. A second antibody in a mutation-defined subset sits well below those on my build. Upside case (second check): the commercial reviewer's own build, made before reading this record, gives $400M to $430M; he would enter $500M on a net price of about $165,000 instead of $130,000, from a price database read through a search (secondary; list prices not opened), which is not taken. At $500M the model value is $5.43 a share and $2.43 after costs; at his high case of about $1.2B it is $6.18 and $2.96. Published figures: none found; the earlier pass's unverified \"$384M of 2032 consensus revenue\" could not be confirmed, and the company's \"at least $5 billion addressable\" and management's \"well above $10B\" for the US are claims, not estimates, and are not used.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.25,
+   "yearsToPeak": 7,
+   "loeYear": 2045,
+   "loeBasis": "Twelve years of US reference-product exclusivity for a biologic from first licensure, assumed for about the start of 2033, to about the start of 2045. No patent is granted: Paragon's licensed applications on the antibody, its formulation and uses would expire in 2046 before any extension if they issue, so the exclusivity period, not the patents, sets the date on what is known. Europe gives eight years of data and ten of market protection. Medicare can set a price for a biologic from about the thirteenth year after licensure (selection at eleven years, price two years later), about 2046, after the exclusivity ends; and a drug approved only for rare diseases with designations in more than one may be excluded altogether under the 2025 change, though DMR-001 holds no orphan designation yet. With exclusivity two years shorter (2043) the value is $5.28 a share and $2.33 after costs. Launch: escalation began September 2026; data from mid-2027; expansion through 2027; Phase 3 \"as early as mid-2028\" (company), which I take as late 2028; a Phase 3 in ET about 2.8 years from start to primary completion, as Incyte's EXCALIBUR-ET2 on the registry (8 Sep 2026 to 15 Jun 2029), to about mid-2031; topline late 2031; a filing about the start of 2032; a standard review of about 12 months to about the start of 2033; launch about 2033.25. Nothing is agreed with the FDA. Seven years to peak, because myelofibrosis would follow ET by a year or more and a second entrant takes longer.",
+   "remainingDevCostUSDm": 440,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate: 10%, the general Phase 1 rate in the tracker's rules. DMR-001 is an antibody for chronic blood disorders judged on blood counts, not a solid tumour, for which the tracker's records start from 5% (IMNM's IM-1617, IMCR's IMC-P115C, NRIX's NX-1607); the tracker's Agios record starts its line in a related disease, polycythaemia vera, from 24%. (Second check: the first draft started from 5% and doubled it for a mutation-selected drug under a rule the tracker does not have.) Up 4: the mechanism is validated in patients by a same-epitope antibody, which is the reason to sit above the starting rate: INCA033989 gave a blood-count response lasting 12 weeks or more in 63% of 113 ET patients (ASH 2026 abstract 1034) and a 35% spleen reduction at week 24 in 27.6% of myelofibrosis patients after a JAK inhibitor (ASH 2025) and in 48% of 21 new to or unsuited for one (abstract 409), with no dose-limiting toxicity and no maximum dose reached up to 3,500 mg, breakthrough designation and a Phase 3 in ET started in September 2026; the positive end-of-Phase 2 meetings with the FDA that Incyte reports concern its myelofibrosis Phase 3, due to start by the end of 2026. Down 2: none of that is DMR-001's own; its dose, whether a monthly injection under the skin reaches the drug levels Incyte needed (the company's modelling matched Incyte's 2,500 mg intravenous every two weeks), immune reactions against the drug and the effect of a long half-life on any side effects are untested; the Phase 3 design and comparator are not agreed; supply is single-source from WuXi Biologics; and the class's success is correlated with Incyte's own Phase 3, so a failure there would hit this drug too. Result: 12%. Against peers: above IM-1617 (6%) and REC-1245 (5%), whose targets have no clinical validation, and below IMNM's IM-1021 (15%), which has its own 64% response rate in patients. Next decisive event: the first CLARITY-101 data from mid-2027, 55% that they show drug levels at a monthly dose under the skin near those Incyte's antibody reaches and a blood-count response in ET near the rival's. To count as that, they must show responses in most ET patients at tolerable monthly doses, near Incyte's durable 63%; responses in non-Type 1 mutations at least as good as in Type 1; no dose-limiting toxicity; and no neutralising antibodies against the drug. From a good result, about 22% to approval: a follower about three years behind that still needs its own Phase 3, with no agreed design. 0.55 x 22% = 12%. The tracker's daily rule would lift a good Phase 1 result about halfway to the Phase 3 rate of 60%, to about 36%, more than the 22% here, so the pair is on the cautious side. A clear advantage in non-Type 1 mutations is not needed for approval and is weighted in the peak, not here. Remaining cost $440M, my estimate (raised from $380M by the second check): the rest of CLARITY-101 and the work before a Phase 3 about $100M, because at the third-quarter rate DMR-001 already costs about $59M a year ($23.1M of research a quarter after the warrant charge, times its 64% share of Paragon's research) against the $8M and $35M the first draft phased for the fourth quarter of 2026 and 2027; a Phase 3 in ET against best available therapy of about 430 patients, as Incyte's EXCALIBUR-ET2 (426), at about $250,000 a patient = $110M; a Phase 3 in myelofibrosis after a JAK inhibitor of about 350 patients at about $300,000 = $105M; long-term safety follow-up and extension about $30M; commercial-scale manufacture, process validation and a second supplier about $60M; filing and regulatory about $15M; and the remaining Paragon milestones on DMR-001, up to $18.0M ($22.0M less the $1.5M paid and the $2.5M owed on first dosing, counted as debt) = $438M, about $440M. It is still on the low side if myelofibrosis needs a full programme of its own rather than one trial. The engine charges 41% of its present value at these odds. The royalty is in the margin, so each payment to Paragon is counted once. If approval were certain the line would be worth about -$15M: even then the profits do not pay for the development, because the peak, the cost and the long road to a 2033 launch leave nothing over at a 12% discount rate. I looked again at each: the cost follows the rival's trial sizes, the timing follows its registry dates, and the peak follows the treated pool; I keep them. The line is negative at 12% odds because the development the engine charges outweighs the expected profit.",
+   "keyTrial": "CLARITY-101 (NCT07849231): Phase 1/1b, open label, no comparator, 250 patients planned with documented CALR exon 9 mutations; Part 1 adaptive Bayesian dose escalation of DMR-001 under the skin every 4 weeks from 100 mg in ET and myelofibrosis; Part 2 expansion at the recommended dose(s); Part 3 with ruxolitinib in myelofibrosis. Primary endpoints safety, dose-limiting toxicities and the recommended dose; secondary endpoints response in ET by MPN criteria, response, spleen volume and anaemia in myelofibrosis, drug levels and antibodies against the drug. Registry primary completion June 2030.",
+   "efficacy": "No human data. Laboratory: about 3-fold (Type 1) and 10-fold (Type 2) greater inhibition of mutant-cell growth than a reference antibody described as having Incyte's mechanism (10-K); up to 30-fold higher binding and 26-fold greater activity in Type 2 (EHA 2026); an average 95-fold greater potency across ten non-Type 1 mutations (ASH 2026); half-life in monkeys 15 days against 3.1. Modelling in the 10-K suggested a monthly dose under the skin could match the trough levels of INCA033989 at 2,500 mg intravenously every two weeks. The benchmark it must meet (Incyte, single-arm Phase 1; ASH 2026 abstracts, to be presented on 12 and 14 Dec): in 114 ET patients a blood-count response lasting 12 weeks or more in 63% (71 of 113), remission by the standard European criteria in 31%, and mutant cells lower by 44% on average in Type 1 and 16% in other types (abstract 1034); earlier reports gave a haematologic response of 80% (41 of 51, ASH 2025) and a best response of 87% with 70% complete (EHA 2026, a secondary report not verified). Myelofibrosis after a JAK inhibitor: 35% spleen reduction at week 24 in 27.6% (8 of 29, ASH 2025); symptom score halved in 39.4%; anaemia response 56%. Myelofibrosis in patients new to or unsuited for a JAK inhibitor, on the antibody alone: 35% spleen reduction at week 24 in 48% (10 of 21), symptom response in 32% (6 of 19) and an anaemia response in 63% (abstract 409). Johnson & Johnson's T-cell engager JNJ-88549968 in ET: a durable complete or partial response in 18 of 31 (58%), complete in 42% (abstract 1033).",
+   "safety": "No human data. The company warns that a long half-life could prolong side effects. Same target (Incyte, EHA 2026): in 114 ET patients grade 3 or worse events in 19%, mostly neutropenia (4.4%) and raised lipase (3.5%); 95% still on treatment. In 83 myelofibrosis patients given it alone, grade 3 or worse in 27%, mostly low blood counts, two stopped for side effects; with ruxolitinib grade 3 or worse in 67%, mostly anaemia. Damora's 10-Q lists different most-frequent grade 3 events for Incyte's ET patients (fatigue, headache, lipase, constipation); I use Incyte's own release.",
+   "evidenceGaps": "Everything in people: dose, drug levels, immunogenicity, safety and responses. The reference antibody in the laboratory comparisons is not named. Not disclosed: patients dosed, the date of first dosing, the IND clearance date, the countries of the new applications, the Phase 3 design and any FDA agreement. The 4 Nov 2026 corporate presentation could not be read (HTTP 403).",
+   "nextCatalyst": "First CLARITY-101 data from mid-2027 (guided), a second dataset late 2027 to early 2028 (my inference), then a Phase 3 \"as early as mid-2028\".",
+   "competition": "Incyte's INCA033989 (Fc-silenced, same epitope by analysts' and management's account, intravenous every two weeks in trials, though 18 ET patients moved to every four weeks after week 48 and most kept their response) is about three years ahead: Phase 3 EXCALIBUR-ET2 (426 patients, against best available therapy after a cytoreductive drug) started 8 Sep 2026 with primary completion June 2029; EXCALIBUR-MF2 is due to start by the end of 2026; it has breakthrough designation, a Halozyme licence for a version under the skin and a longer-acting successor, INCA041798, in the laboratory. Lilly agreed on 16 Nov 2026 to buy Calytrix (preclinical biparatopic mutCALR antibody) for up to $1.5B; the upfront part is not disclosed, and an \"up to\" figure is not a price paid. T-cell engagers: Janssen's JNJ-88549968 (Phase 1 since December 2023, 300 planned; ASH 2026 abstract 1033 in 49 ET patients: a durable complete or partial response in 18 of 31, 58%, complete in 42%, cytokine release in 43%, all grade 1 or 2, and grade 3 or worse neutropenia in 29%, a depth of response an antibody may not reach, with a heavier safety profile) and Incyte's INCA035784 (Phase 1 since October 2025, modality unconfirmed). Today's treatments: hydroxyurea and anagrelide, Besremi (approved for ET in August 2026; 37.4% durable response against 3.6% on anagrelide after hydroxyurea), off-label peginterferon; in myelofibrosis the JAK inhibitors Jakafi ($3.09B in 2025, US exclusivity to 2028), Ojjaara, Inrebic and Vonjo.",
+   "categoryName": "Myeloproliferative neoplasms with CALR mutation",
+   "categoryArea": "Hematology",
+   "categoryComparators": "INCA033989 and INCA041798 (Incyte), Calytrix antibody (Lilly), JNJ-88549968 (Janssen), INCA035784 (Incyte), Besremi (ropeginterferon alfa-2b), hydroxyurea, anagrelide, Jakafi (ruxolitinib), Ojjaara (momelotinib).",
+   "risks": [
+    "The first data show lower drug levels or weaker responses than Incyte's, or neutralising antibodies, with monthly dosing under the skin",
+    "Incyte's version under the skin or its longer-acting successor removes DMR-001's dosing advantage before it can launch",
+    "No clear advantage in non-Type 1 mutations, leaving a late second entrant with a small share",
+    "Incyte's Phase 3 against best available therapy fails or shows a safety problem that hits the whole class",
+    "Supply from a single Hong Kong source is disrupted by the BIOSECURE Act",
+    "A large raise before Phase 3 data, or royalty and milestone terms to Paragon that are larger than modelled"
+   ],
+   "sources": [
+    {
+     "name": "Damora 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+    },
+    {
+     "name": "Damora (formerly Galecto) 10-K for 2025",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526115922/dmra-20251231.htm"
+    },
+    {
+     "name": "Damora Q3 2026 results release (BioSpace copy; secondary host)",
+     "date": "2026.11.04",
+     "url": "https://biospace.com/press-releases/damora-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
+    },
+    {
+     "name": "Damora release: ASH 2026 preclinical and trial-in-progress posters",
+     "date": "2026.11.04",
+     "url": "https://ir.damoratx.com/news-releases/news-release-details/damora-therapeutics-present-new-preclinical-data-highlighting"
+    },
+    {
+     "name": "Damora release: CLARITY-101 Phase 1/1b initiated (BioSpace copy; secondary host)",
+     "date": "2026.08.05",
+     "url": "https://www.biospace.com/press-releases/damora-therapeutics-initiates-phase-1-1b-clarity-101-clinical-trial-of-dmr-001-in-patients-with-mutant-calreticulin-driven-essential-thrombocythemia-and-myelofibrosis"
+    },
+    {
+     "name": "Damora Q2 2026 results release (EHA 2026 preclinical data)",
+     "date": "2026.08.10",
+     "url": "https://ir.damoratx.com/news-releases/news-release-details/damora-therapeutics-reports-second-quarter-2026-financial"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07849231 (CLARITY-101)",
+     "date": "2026.10.27",
+     "url": "https://clinicaltrials.gov/study/NCT07849231"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07623200 (Incyte EXCALIBUR-ET2, Phase 3)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07623200"
+    },
+    {
+     "name": "Incyte Q3 2026 results release (StockTitan copy; secondary): EXCALIBUR trials, Jakafi sales",
+     "date": "2026.10.29",
+     "url": "https://www.stocktitan.net/news/INCY/incyte-reports-third-quarter-2026-financial-results-and-provides-yp60duvg1y6x.html"
+    },
+    {
+     "name": "Incyte release: ASH 2026 presentations, including INCA041798",
+     "date": "2026.11.04",
+     "url": "https://biospace.com/press-releases/incyte-to-present-new-data-highlighting-progress-across-its-hematology-portfolio-at-ash-2026"
+    },
+    {
+     "name": "Incyte release: INCA033989 data at EHA 2026 (BioSpace copy)",
+     "date": "2026.06.13",
+     "url": "https://www.biospace.com/press-releases/incyte-announces-new-positive-data-at-eha-2026-showed-inca033989-achieved-rapid-robust-and-sustained-clinical-and-molecular-responses-and-was-well-tolerated-in-patients-with-myelofibrosis-and-essential-thrombocythemia"
+    },
+    {
+     "name": "ASCO Post: INCA033989 in myelofibrosis, ASH 2025 abstract 484 (secondary)",
+     "date": "2026.03.27",
+     "url": "https://ascopost.com/news/march-2026/early-results-demonstrate-safety-and-efficacy-of-mutant-calreticulin-specific-monoclonal-antibody-in-myelofibrosis"
+    },
+    {
+     "name": "AJMC: INCA033989 ET and MF data at ASH 2025 (secondary)",
+     "date": "2025.12.08",
+     "url": "https://www.ajmc.com/view/investigative-mutated-calr-inhibitor-shows-promise-in-mpns"
+    },
+    {
+     "name": "BioPharm International: Incyte licenses Halozyme ENHANZE for subcutaneous INCA033989",
+     "date": "2026.07.20",
+     "url": "https://www.biopharminternational.com/view/halozyme-incyte-enhanze-collaboration-subcutaneous-inca033989-mpns"
+    },
+    {
+     "name": "pharmaphorum: Lilly to acquire Calytrix Bio for up to $1.5 billion",
+     "date": "2026.11.16",
+     "url": "https://pharmaphorum.com/news/lilly-strikes-again-buying-calytrix-15bn-deal"
+    },
+    {
+     "name": "Mehta et al., Epidemiology of myeloproliferative neoplasms in the United States, Leuk Lymphoma",
+     "date": "2014.01.01",
+     "url": "https://doi.org/10.3109/10428194.2013.813500"
+    },
+    {
+     "name": "SEER-17 incidence and survival of ET and PMF, 2000-2021, Leukemia (PMID 42675140)",
+     "date": "2026.01.01",
+     "url": "https://doi.org/10.1038/s41375-026-03124-9"
+    },
+    {
+     "name": "Hashimoto et al., JSH-MPN-R18 nationwide ET cohort in Japan, Int J Hematol",
+     "date": "2021.11.02",
+     "url": "https://doi.org/10.1007/s12185-021-03253-0"
+    },
+    {
+     "name": "ISPOR 2025 poster: treatment patterns in essential thrombocythemia, US claims (Veeva Compass)",
+     "date": "2025.05.13",
+     "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-2025/poster-session-2/identifying-treatment-patterns-for-essential-thrombocythemia-using-real-world-data"
+    },
+    {
+     "name": "ISPOR Europe 2025 poster: ET patients eligible for cytoreductive therapy in major US health plans",
+     "date": "2025.11.10",
+     "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2025/poster-session-2-2/estimating-rare-disease-incidence-and-prevalence-of-essential-thrombocythemia-in-major-health-plans-in-the-united-states"
+    },
+    {
+     "name": "medfinder: Besremi cash price by average wholesale price (secondary)",
+     "date": "2026.03.12",
+     "url": "https://www.medfinder.com/blog/how-to-save-money-on-besremi-coupons-discounts-patient-assistance"
+    },
+    {
+     "name": "Incyte Colorado price-transparency filing for Jakafi (WAC; seen in a search summary)",
+     "date": "2025.01.01",
+     "url": "https://cdn.incyte.com/Assets/Jakafi-Colorado_01.01.2025.pdf"
+    },
+    {
+     "name": "FDA: Besremi approved for essential thrombocythemia",
+     "date": "2026.08.31",
+     "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-essential-thrombocythemia"
+    },
+    {
+     "name": "Yacoub et al., MPD-RC 111, peginterferon alfa-2a in ET and PV, Blood",
+     "date": "2019.09.12",
+     "url": "https://doi.org/10.1182/blood.2019000428"
+    },
+    {
+     "name": "Incyte 10-K for 2025 (Jakafi sales and exclusivity)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+    },
+    {
+     "name": "Incyte 10-K for 2014 (Jakafi launch sales)",
+     "date": "2015.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000104746915000858/a2223029z10-k.htm"
+    },
+    {
+     "name": "GSK FY2025 results (Ojjaara sales; Form 6-K)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/a5979rv2.htm"
+    },
+    {
+     "name": "GSK Q3 2026 results (Ojjaara sales; Form 6-K)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/a6993a.htm"
+    },
+    {
+     "name": "Sobi Q4 and FY2025 report (Vonjo sales)",
+     "date": "2026.02.05",
+     "url": "https://news.cision.com/swedish-orphan-biovitrum-ab/r/sobi-q4-and-fy-2025-report--closing-the-year-with-significant-growth-and-strategic-progress,c4302724"
+    },
+    {
+     "name": "KFF: FAQs on Medicare drug price negotiation",
+     "date": "2026.03.11",
+     "url": "https://www.kff.org/medicare/issue-brief/faqs-about-the-inflation-reduction-acts-medicare-drug-price-negotiation-program/"
+    },
+    {
+     "name": "Damora at the Jefferies Global Healthcare Conference (quartr summary; secondary)",
+     "date": "2026.11.18",
+     "url": "https://quartr.com/events/damora-therapeutics-inc-dmra-jefferies-global-healthcare-conference_Fk61i6xu"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06150157 (JNJ-88549968, mutCALR x CD3)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06150157"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07008118 (Incyte INCA035784)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07008118"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Damora 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm"
+  },
+  {
+   "name": "Damora (formerly Galecto) 10-K for 2025",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526115922/dmra-20251231.htm"
+  },
+  {
+   "name": "Damora 10-Q for the quarter ended 31 Mar 2026",
+   "date": "2026.05.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526219327/dmra-20260331.htm"
+  },
+  {
+   "name": "Damora 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526342307/dmra-20260630.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Damora",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001800315.json"
+  },
+  {
+   "name": "SEC EDGAR filing list for Damora (checked 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001800315.json"
+  },
+  {
+   "name": "Galecto 8-K: acquisition of Damora and $285M private placement",
+   "date": "2025.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312525273342/d53983d8k.htm"
+  },
+  {
+   "name": "Galecto release: acquisition of Damora Therapeutics (8-K exhibit)",
+   "date": "2025.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312525273342/d53983dex991.htm"
+  },
+  {
+   "name": "Damora release: name change and cash update (8-K exhibit)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526099404/dmra-ex99_1.htm"
+  },
+  {
+   "name": "8-K: Paramora warrant issued 31 Dec 2025",
+   "date": "2026.01.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526003490/glto-20251231.htm"
+  },
+  {
+   "name": "8-K: redomestication to the Cayman Islands",
+   "date": "2026.07.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526308899/dmra-20260716.htm"
+  },
+  {
+   "name": "Damora Q3 2026 results release (BioSpace copy; secondary host)",
+   "date": "2026.11.04",
+   "url": "https://biospace.com/press-releases/damora-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
+  },
+  {
+   "name": "Damora release: ASH 2026 preclinical and trial-in-progress posters",
+   "date": "2026.11.04",
+   "url": "https://ir.damoratx.com/news-releases/news-release-details/damora-therapeutics-present-new-preclinical-data-highlighting"
+  },
+  {
+   "name": "Damora release: CLARITY-101 Phase 1/1b initiated (BioSpace copy; secondary host)",
+   "date": "2026.08.05",
+   "url": "https://www.biospace.com/press-releases/damora-therapeutics-initiates-phase-1-1b-clarity-101-clinical-trial-of-dmr-001-in-patients-with-mutant-calreticulin-driven-essential-thrombocythemia-and-myelofibrosis"
+  },
+  {
+   "name": "Damora Q2 2026 results release (EHA 2026 preclinical data)",
+   "date": "2026.08.10",
+   "url": "https://ir.damoratx.com/news-releases/news-release-details/damora-therapeutics-reports-second-quarter-2026-financial"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07849231 (CLARITY-101)",
+   "date": "2026.10.27",
+   "url": "https://clinicaltrials.gov/study/NCT07849231"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07623200 (Incyte EXCALIBUR-ET2, Phase 3)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07623200"
+  },
+  {
+   "name": "Incyte Q3 2026 results release (StockTitan copy; secondary): EXCALIBUR trials, Jakafi sales",
+   "date": "2026.10.29",
+   "url": "https://www.stocktitan.net/news/INCY/incyte-reports-third-quarter-2026-financial-results-and-provides-yp60duvg1y6x.html"
+  },
+  {
+   "name": "Incyte release: ASH 2026 presentations, including INCA041798",
+   "date": "2026.11.04",
+   "url": "https://biospace.com/press-releases/incyte-to-present-new-data-highlighting-progress-across-its-hematology-portfolio-at-ash-2026"
+  },
+  {
+   "name": "Incyte release: INCA033989 data at EHA 2026 (BioSpace copy)",
+   "date": "2026.06.13",
+   "url": "https://www.biospace.com/press-releases/incyte-announces-new-positive-data-at-eha-2026-showed-inca033989-achieved-rapid-robust-and-sustained-clinical-and-molecular-responses-and-was-well-tolerated-in-patients-with-myelofibrosis-and-essential-thrombocythemia"
+  },
+  {
+   "name": "ASCO Post: INCA033989 in myelofibrosis, ASH 2025 abstract 484 (secondary)",
+   "date": "2026.03.27",
+   "url": "https://ascopost.com/news/march-2026/early-results-demonstrate-safety-and-efficacy-of-mutant-calreticulin-specific-monoclonal-antibody-in-myelofibrosis"
+  },
+  {
+   "name": "AJMC: INCA033989 ET and MF data at ASH 2025 (secondary)",
+   "date": "2025.12.08",
+   "url": "https://www.ajmc.com/view/investigative-mutated-calr-inhibitor-shows-promise-in-mpns"
+  },
+  {
+   "name": "BioPharm International: Incyte licenses Halozyme ENHANZE for subcutaneous INCA033989",
+   "date": "2026.07.20",
+   "url": "https://www.biopharminternational.com/view/halozyme-incyte-enhanze-collaboration-subcutaneous-inca033989-mpns"
+  },
+  {
+   "name": "pharmaphorum: Lilly to acquire Calytrix Bio for up to $1.5 billion",
+   "date": "2026.11.16",
+   "url": "https://pharmaphorum.com/news/lilly-strikes-again-buying-calytrix-15bn-deal"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06150157 (JNJ-88549968, mutCALR x CD3)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06150157"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07008118 (Incyte INCA035784)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07008118"
+  },
+  {
+   "name": "Mehta et al., Epidemiology of myeloproliferative neoplasms in the United States, Leuk Lymphoma",
+   "date": "2014.01.01",
+   "url": "https://doi.org/10.3109/10428194.2013.813500"
+  },
+  {
+   "name": "SEER-17 incidence and survival of ET and PMF, 2000-2021, Leukemia (PMID 42675140)",
+   "date": "2026.01.01",
+   "url": "https://doi.org/10.1038/s41375-026-03124-9"
+  },
+  {
+   "name": "Hashimoto et al., JSH-MPN-R18 nationwide ET cohort in Japan, Int J Hematol",
+   "date": "2021.11.02",
+   "url": "https://doi.org/10.1007/s12185-021-03253-0"
+  },
+  {
+   "name": "ISPOR 2025 poster: treatment patterns in essential thrombocythemia, US claims (Veeva Compass)",
+   "date": "2025.05.13",
+   "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-2025/poster-session-2/identifying-treatment-patterns-for-essential-thrombocythemia-using-real-world-data"
+  },
+  {
+   "name": "ISPOR Europe 2025 poster: ET patients eligible for cytoreductive therapy in major US health plans",
+   "date": "2025.11.10",
+   "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2025/poster-session-2-2/estimating-rare-disease-incidence-and-prevalence-of-essential-thrombocythemia-in-major-health-plans-in-the-united-states"
+  },
+  {
+   "name": "medfinder: Besremi cash price by average wholesale price (secondary)",
+   "date": "2026.03.12",
+   "url": "https://www.medfinder.com/blog/how-to-save-money-on-besremi-coupons-discounts-patient-assistance"
+  },
+  {
+   "name": "Incyte Colorado price-transparency filing for Jakafi (WAC; seen in a search summary)",
+   "date": "2025.01.01",
+   "url": "https://cdn.incyte.com/Assets/Jakafi-Colorado_01.01.2025.pdf"
+  },
+  {
+   "name": "FDA: Besremi approved for essential thrombocythemia",
+   "date": "2026.08.31",
+   "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-essential-thrombocythemia"
+  },
+  {
+   "name": "Yacoub et al., MPD-RC 111, peginterferon alfa-2a in ET and PV, Blood",
+   "date": "2019.09.12",
+   "url": "https://doi.org/10.1182/blood.2019000428"
+  },
+  {
+   "name": "Incyte 10-K for 2025 (Jakafi sales and exclusivity)",
+   "date": "2026.02.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+  },
+  {
+   "name": "Incyte 10-K for 2014 (Jakafi launch sales)",
+   "date": "2015.02.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000104746915000858/a2223029z10-k.htm"
+  },
+  {
+   "name": "GSK FY2025 results (Ojjaara sales; Form 6-K)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/a5979rv2.htm"
+  },
+  {
+   "name": "GSK Q3 2026 results (Ojjaara sales; Form 6-K)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/a6993a.htm"
+  },
+  {
+   "name": "Sobi Q4 and FY2025 report (Vonjo sales)",
+   "date": "2026.02.05",
+   "url": "https://news.cision.com/swedish-orphan-biovitrum-ab/r/sobi-q4-and-fy-2025-report--closing-the-year-with-significant-growth-and-strategic-progress,c4302724"
+  },
+  {
+   "name": "KFF: FAQs on Medicare drug price negotiation",
+   "date": "2026.03.11",
+   "url": "https://www.kff.org/medicare/issue-brief/faqs-about-the-inflation-reduction-acts-medicare-drug-price-negotiation-program/"
+  },
+  {
+   "name": "Damora at the Jefferies Global Healthcare Conference (quartr summary; secondary)",
+   "date": "2026.11.18",
+   "url": "https://quartr.com/events/damora-therapeutics-inc-dmra-jefferies-global-healthcare-conference_Fk61i6xu"
+  },
+  {
+   "name": "Analyst ratings and targets for DMRA (stockanalysis.com, S&P Global data)",
+   "date": "2026.11.18",
+   "url": "https://stockanalysis.com/stocks/dmra/forecast/"
+  },
+  {
+   "name": "Galecto 10-K for 2023 (GB2064 MYLOX-1 topline, patents)",
+   "date": "2024.03.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000095017024028610/glto-20231231.htm"
+  },
+  {
+   "name": "Galecto 10-K for 2024 (GB2064 not advanced)",
+   "date": "2025.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000095017025041981/glto-20241231.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04679870 (GB2064 MYLOX-1)",
+   "date": "2024.04.03",
+   "url": "https://clinicaltrials.gov/study/NCT04679870"
+  },
+  {
+   "name": "ASH 2026 abstract 1034: INCA033989 in essential thrombocythemia, molecular responses (online programme; read 9 Dec 2026)",
+   "date": "2026.11",
+   "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684585"
+  },
+  {
+   "name": "ASH 2026 abstract 409: INCA033989 in JAK-inhibitor-naive or ineligible myelofibrosis (online programme; read 9 Dec 2026)",
+   "date": "2026.11",
+   "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684590"
+  },
+  {
+   "name": "ASH 2026 abstract 1033: JNJ-88549968, first Phase 1 data in ET (online programme; read 9 Dec 2026)",
+   "date": "2026.11",
+   "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684584"
+  },
+  {
+   "name": "ASH 2026 publication 1969: DMR-001 preclinical poster (online programme)",
+   "date": "2026.11",
+   "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691632"
+  },
+  {
+   "name": "ASH 2026 publication 3777: CLARITY-101 trial in progress, dosing every 4 weeks with extension to 8 or 12 (online programme)",
+   "date": "2026.11",
+   "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=692319"
+  },
+  {
+   "name": "Damora 10-Q for Q3 2026, Note 3 Related party (Paramora warrant, Paragon milestones)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/R12.htm"
+  }
+ ],
+ "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances and corporate position; drugs, trials, regulatory path and patents; market, rivals and deals) compiled that day from SEC filings (the 10-K for 2025, the three 2026 10-Qs, 8-Ks and XBRL data), company releases, ClinicalTrials.gov, Incyte's, GSK's and Sobi's reports, FDA pages, PubMed and trade press, plus two searches of my own on the share of ET patients treated and on a comparable price (two ISPOR posters and a secondary price page, cited). Analyst figures, the Jefferies conference summary, Incyte's Q3 release copy and several rival data come from secondary pages and are marked so in the sources. The 4 Nov 2026 corporate presentation and the EHA 2026 poster could not be read (HTTP 403). This record replaces the quick first-pass row, which assumed $2.5B of peak sales, a 2032 launch, 10% odds, a 65% margin and $700M of remaining cost; none of those inputs is used.\n\nModel check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): DMR-001 -$89M (profits if approved worth $292M today x 12% = $35M, less 41% of a discounted development cost of $307M = $124M); plus cash $528.4M less debt $2.5M = equity $437M; $5.33 per diluted share (81.95M shares; -78.7% against $25.04). The only line is below zero, so it has no positive share of the total: the model value is cash, less the expected development cost of a drug whose odds and sales do not pay for its trials. After costs (present value of spending $567M over 8.35 years; $580M raise, counted as 108.9M new shares at the model value of $5.33 because it is below the share price) $2.36 (-90.6%); stress test $6.42 (-74.4%), the cash alone, because DMR-001 has not reached Phase 3 and is dropped with its negative value; stress test after costs $2.17 (-91.3%), which takes off the $124M of development the model sets against it. At the 8 Dec 2026 close of $26.28: model $5.33 (-79.7%), after costs $2.36 (-91.0%), stress test after costs $2.17.\n\nSensitivities, one input changed at a time (model value per share, then value after costs). Peak sales of DMR-001 at which the model value equals $25.04: about $18.9B; at which the value after costs equals it: about $25.3B; at $26.28, about $20.0B and $26.5B. The mean analyst target of $46.78 needs about $40.5B (on 84.36M shares, the count at that price). With approval certain the price needs about $2.5B ($3.3B after costs). The line is zero at about $1.42B. Peak $200M (half mine): $5.11 and $2.21; $500M: $5.43 and $2.43; $1.0B: $5.97 and $2.80; $1.2B: $6.18 and $2.96; $2.0B: $7.04 and $3.59. No published peak-sales estimate was found; the first pass's $2.5B (not evidence) would give $7.57 and $3.99. Approval certain: $6.23 and $2.99; trial fails (0%): $5.86 and $2.72, above the base because a failure ends the development spending. Approval 22% (10 points more): $4.89 and $2.06; 15%: $5.19 and $2.27; 2% (10 points less): $5.77 and $2.66. Higher odds lower the value, because the engine charges more of the development cost as they rise (41% at 12%, 62% at 22%) while the line's profits remain small; no probability of approval brings the model value near the price. Launch a year later (2034.25): $5.35 and $2.37; with exclusivity, the cost block and the raise moved by a year as well (raise $670M by the same rule), $5.36 and $2.44 (higher after costs, because the larger raise is counted at the model value, above the value after costs). Margin 53%: $5.40 and $2.41; 37%: $5.25 and $2.30. Royalty to Paragon at 2% instead of 4%: $5.35 and $2.37; at 8%: $5.29 and $2.33. Exclusivity two years shorter (2043): $5.28 and $2.33. Remaining development cost at the first draft's $380M: $5.53 and $2.50. Without stock compensation in the spending ($81M a year): after costs $3.04. With no raise: after costs -$1.59. With the single option average in the share count (81.81M): $5.34.\n\nChoices and why. One line for DMR-001, led by ET, with myelofibrosis in its peak ($57M of the $300M US figure) and in its cost (one Phase 3 of about 350 patients): the company has given no separate trial plan, timing or odds for myelofibrosis, and the one trial enrols both diseases. Each patient is counted once: ET and myelofibrosis are separate groups by diagnosis (the 17% of mutCALR ET patients who progress to myelofibrosis over years are counted only in ET at the peak). The risk that the drug fails, or that its Phase 3 loses to best available therapy, is in the 12%, not in the peak; the peak's 25% share is the expected share if it is approved, weighted by whether it shows an advantage over Incyte's antibody, which approval does not require. The Paragon milestones on DMR-001 are in its remaining cost ($18.0M) and the one owed on first dosing ($2.5M) in debt; the royalty is in the margin; the DMR-002 milestones are in the spending: each once. The 2026 Paramora warrant is in the share count at its estimated fair value and its expense is taken out of the research cost behind the spending. Stock compensation is counted as expensed, as the README asks. Cash excludes the $0.1M restricted for the lease.\n\nWhere the files disagree. The February 2026 offering: the 10-K says 14,473,685 shares including the 2,171,052 option shares and net $297.3M; the Q3 10-Q says 16,644,737 including them and net $295.5M after $20.8M of costs. 14,473,685 + 2,171,052 = 16,644,737, so the 10-K figure is the base deal; I use the later 10-Q. US patients: 42,000 on the company's site and 4 Nov release, about 45,000 in management's remarks at the Jefferies conference (secondary); I build from claims prevalence. Incyte's grade 3 or worse events in ET: Damora's 10-Q lists fatigue, headache, lipase and constipation, Incyte's own release neutropenia and lipase; I use Incyte's. The registry calls CLARITY-101 Phase 1, the company Phase 1/1b; the tracker stage is Phase 1. Other tracker records: Keros's record counts about 12,000 anaemic myelofibrosis patients on a JAK inhibitor in the US, the five large EU countries and Japan, at about $95,000 net for elritercept, an add-on; that is a different group (all mutations, anaemic, on a JAK inhibitor) and a different kind of drug, and does not conflict with my 6,000 US patients with mutCALR myelofibrosis at $130,000. Syndax's record mentions revumenib and SNDX-62122 in myelofibrosis without patient numbers; Agios's and Ionis's records give no ET or myelofibrosis figures.\n\nWhat is left of Galecto. GB3226 (oral ENL-YEATS and FLT3 inhibitor for AML, bought from Bridge Medicines in 2024) was deprioritised in March 2026, its trial withdrawn with no patients, and it was sold with \"certain of its other legacy assets\" to an unnamed buyer in the third quarter for $750,000 upfront (in cash) plus undisclosed milestones and royalties, which cannot be valued. GB2064 (lenumlostat, an oral selective LOXL2 inhibitor, on the tracker's New mechanisms list as a Phase 2 drug in myelofibrosis, NCT04679870, sponsor Galecto Biotech AB) gets no line: Galecto decided in October 2024 not to advance it; its Phase 2a MYLOX-1 in 18 myelofibrosis patients showed a one-grade fall in marrow fibrosis in 6 of 10 evaluable after six months but a 35% spleen reduction in only one patient, and 10 of 18 stopped for side effects or progression; the registry record has not been updated since April 2024 and shows a completion date of 30 Jun 2026; the company offered it for partnering in the 10-K and has not mentioned it since; whether it went in the legacy sale is not disclosed. Its patents run to 2036 and 2037. An anti-LOXL2 antibody, simtuzumab, failed in myelofibrosis. It has no value here and no catalyst. GB1211 (galectin-3 inhibitor) is in an investigator-led Phase 2 with pembrolizumab (NCT05913388, 12 patients, primary completion July 2027); whether Damora still owns it is not disclosed; no value. GB0139 (inhaled galectin-3, IPF) finished Phase 2b in 2023 and is not in current filings.\n\nDrugs not yet in people, with no line and their cost in the spending: DMR-002, an afucosylated (Fc-enhanced, so it also kills mutant cells through immune cells) long-acting antibody against mutant calreticulin under the same licence, with a first regulatory submission guided for Q4 2026; and DMR-003, a mutCALR x CD3 T-cell engager, still an unexercised Paragon option, with a submission guided for 2027. Rivals: Incyte's INCA041798 and Lilly's Calytrix antibody for DMR-002; Janssen's JNJ-88549968 (Phase 1 since December 2023) and probably Incyte's INCA035784 for DMR-003. The company's homepage shows a fourth programme in an image that could not be read.\n\nNot found, and it matters: any human data for DMR-001; patients dosed; the Phase 3 design and any FDA agreement; designations; the royalty tiers (the licence will be filed with the 2026 10-K); whether the $2.5M milestone is paid; shares issued after 2 Nov 2026 and fourth-quarter at-the-market sales; options by exercise price; any published peak-sales estimate or consensus revenue after 2026 (the first pass's $384M for 2032 could not be verified); the prices of Besremi and the JAK inhibitors from a primary source (the figures used are secondary); European and Japanese patient counts; a population CALR testing rate; the upfront part of Lilly's Calytrix deal; the buyer of the legacy assets and the owner of GB2064 and GB1211; 2026 headcount (seven employees at the end of 2025). Share-price moves: the 38% rise on 12 Feb 2026 came the day the February offering closed, with no other event found; the 27% rise on 23 Mar 2026, the moves in late December 2025 and the 13% fall on 23 Jan 2026 have no cause found.\n\nSecond check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, costs, finances and facts. Changes: remaining development cost of DMR-001 raised from $380M to $440M, because at the third-quarter rate the drug already costs about $59M a year against the $8M and $35M phased for the fourth quarter of 2026 and 2027, and $380M was lean for Phase 3 trials in two diseases; the base rate from 5% to 10%, the general Phase 1 rate in the tracker's rules, because the first draft doubled a cancer base under a rule the tracker does not have, with approval left at 12% (10 plus 4 for a rival's validation, less 2 for no data of its own) and the next event at 55%; and the raise from $730M to $580M, because the schedule now counts cash only (about $24M a year of stock compensation in the $105M block left out, as it uses no cash) and adds the $60M of development in 2027 and 2028. Corrected: Incyte's ET results now come from ASH 2026 abstract 1034 (a response lasting 12 weeks or more in 63% of 113, remission in 31%, mutant cells lower by 44% in Type 1 and 16% in other types), and the 87% with 70% complete is marked as a best-response figure from a secondary report; the first draft's \"intravenous every two weeks\" now notes that 18 patients moved to every four weeks and that Damora's own trial allows every 8 or 12 weeks; its myelofibrosis figure of 57.1% in 7 patients is replaced by abstract 409 (48% of 21); Johnson & Johnson's T-cell engager data (abstract 1033) are added to the competition; Damora's posters are publications 1969 and 3777, not 13746 and 13906, and Incyte's data are released; the meeting is in New Orleans, not San Diego; the $2.5M milestone is owed on first dosing and not shown as paid, not \"fallen due\"; the positive FDA meetings concern Incyte's myelofibrosis Phase 3, not the ET trial; the price range and daily moves were checked against the tracker's price file; and every figure after costs follows the script as changed on 9 Dec 2026, which counts new shares at the model value when it is below the share price, so the first draft's explanation that a larger raise lifts the value because shares are sold at $25.04 is removed. Both reviewers kept the grades (Unproven; Early signal) and the read (Not cheap on closer look), and found no risk counted twice: the 25% share is an expected share kept out of the odds. The first draft's values on the current script were $5.53 a share, $2.88 after costs, $6.42 under the stress test and $2.72 under both (its text gave $5.55 and $5.24 after costs, from the script before the change); the final values are $5.33, $2.36, $6.42 and $2.17. Not taken: approval odds of 15%, which the odds reviewer proposed at low to medium confidence ($5.19 a share, $2.27 after costs); and peak sales of $500M on a net price of about $165,000 from a secondary price database, which the commercial reviewer proposed ($5.43 and $2.43), given as the upside case in the peak basis with his high case of $1.2B ($6.18 and $2.96). New since the draft: Incyte's and Johnson & Johnson's ASH 2026 abstracts read in the meeting's online programme, and the change to the script. Checked again when the changes were applied: abstracts 1034, 409 and 1033 and Damora's 1969 and 3777 in the ASH online programme (which also gives New Orleans); Note 3 of the Q3 10-Q (warrant grants for 2025 and 2026 only; $2.5M on first dosing, not stated as paid; up to $22.0M per product); the registry entry for CLARITY-101 (Phase 1, 250 patients, start September 2026, primary completion June 2030, 25 US sites not yet recruiting, three of 11 Australian sites recruiting); and the price range and moves in the tracker's price file. Not re-checked: Incyte's EHA 2026 figures (the release could not be fetched); the prices of Besremi and Jakafi (secondary); the per-patient trial costs behind the $440M; the average 95-fold potency figure for DMR-001 (the ASH abstract gives 4- to more than 200-fold in binding); the upfront part of Lilly's Calytrix deal.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $25.04 the market cap is $2,003M on 79.99M shares (the preferred counted as shares) and cash net of the $2.5M milestone owed on first dosing is $526M, so the market pays about $1,477M ($1,526M on the diluted count) for one antibody with no human data, two antibodies not yet in people and the licence from Paragon. The shares have ranged from $16.42 to $38.33 in the year to 25 Nov 2026 (the tracker's price file), rising 38% on 12 Feb 2026, the day the $316M offering at $19.00 closed, and moving 13% to 25% on several days in December 2025 and January 2026 with no company news found; the 14% and 20% rises of 3 and 5 Dec 2025 came in the days before Incyte presented its rival's data at ASH 2025, though no source links them. The model values DMR-001 at -$89M: if approved its profits are worth $292M today, and at 12% odds that is $35M, less 41% of a discounted development cost of $307M ($124M). With cash that gives $437M, or $5.33 per diluted share, -79% against the price. After $105M a year of overhead and early research to 2035.25 and a $580M raise it is $2.36; under the stress test, which drops a drug before Phase 3, $6.42 (cash alone); under both, $2.17. The ten analysts' mean target of $46.78 would need about $40.5B of peak sales at my odds.",
+  "marketFears": [
+   "Incyte's same-target antibody is about three years ahead, in Phase 3, with a subcutaneous version and a longer-acting successor coming",
+   "No patient data until mid-2027; the dose, drug levels and immune reactions with monthly injections are untested",
+   "Most ET patients are watched or take cheap hydroxyurea, so the treated market is far smaller than the 42,000 diagnosed",
+   "Lilly's purchase of Calytrix and two T-cell engagers in trials crowd the target",
+   "A related-party licence with milestones and royalties, single-source supply from Hong Kong under the BIOSECURE Act, and no granted patent",
+   "Cash into the second half of 2029, before a Phase 3 could report"
+  ],
+  "closesGap": [
+   {
+    "event": "ASH 2026: DMR-001 preclinical poster (12 Dec) and Incyte's INCA033989 data (12 to 15 Dec)",
+    "date": "2026-12-12"
+   },
+   {
+    "event": "DMR-002 first regulatory submission (guided Q4 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "10-K for 2026 with the Paragon licence (estimated)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "First CLARITY-101 patient data (guided from mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Second DMR-001 dataset, including myelofibrosis (my inference)",
+    "date": "2027-12-01"
+   },
+   {
+    "event": "Equity raise after the first data (my estimate)",
+    "date": "2027-12-01"
+   },
+   {
+    "event": "FDA meeting on the Phase 3 design (my inference)",
+    "date": "2028-03-31"
+   },
+   {
+    "event": "Phase 3 start \"as early as mid-2028\" (guided)",
+    "date": "2028-06-30"
+   },
+   {
+    "event": "Incyte EXCALIBUR-ET2 primary completion (registry), the first controlled test of the class",
+    "date": "2029-06-15"
+   }
+  ],
+  "trapRisks": [
+   "The risk here is the reverse of a trap: the price is nearly five times the model value and rests on a drug with no human data; even with approval certain the price needs about $2.5B of peak sales against the $400M modelled.",
+   "First data in mid-2027 that match Incyte but show no advantage in non-Type 1 mutations would leave a late second entrant with a small share, nearer the $200M end of my range ($5.11 a share, $2.21 after costs).",
+   "A raise of about $580M is needed before a launch on my costs: about 23.2M shares at $25.04 (29% of the basic count), more at a lower price; the model counts it as about 108.9M shares at its own value of $5.33.",
+   "Incyte's Phase 3 against best available therapy, reading out about mid-2029, sets the path and the risk for the whole class."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $528.5M at 30 Sep 2026 ($0.1M restricted) with no debt; a $2.5M Paragon milestone is owed on the first dosing of a patient, which has happened, and the 10-Q does not say whether it has been paid. Operating cash use was $59.7M in nine months after $11.3M of interest income; the company guides cash into the second half of 2029. Since November 2025 it has raised $285M gross in the private placement, about $316M gross in February 2026 (16,644,737 shares at $19.00, net about $295.5M on the Q3 10-Q; the 10-K's 14,473,685 shares and $297.3M are the base deal and earlier cost estimate, so I use the later figures) and $34.3M net at the market ($114.7M of capacity left). On my costs, counting cash only, the cash runs out early in 2030 and the company needs about $580M more before 2035.25; I assume that much equity, about 23.2M shares at $25.04 (29% of the basic count), which the model counts as about 108.9M shares at its value per share of $5.33. A partner outside the US, or for the whole drug, could replace part of it; none is in view.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $437M, or $5.33 per diluted share (81.95M shares), against the $25.04 price, a gap of -79%; after $105M a year of overhead and early research to 2035.25 and a $580M raise it is $2.36 (-91%), the stress test gives $6.42 (-74%) and the stress test after costs $2.17 (-91%). The market pays about $1.48B above net cash for DMR-001 and two programmes not yet in people. On my inputs the price needs about $18.9B of peak sales at 12% odds (about $25.3B after costs), or, with approval certain, about $2.5B, against the $400M modelled for a second entrant behind Incyte; approval odds alone cannot close it, because certain approval at $400M gives only $6.23. At the 8 Dec 2026 close of $26.28 the gaps are -80% and -91%. The shares look cheap on this model only if DMR-001 proves clearly better than Incyte's antibody and takes most of a market much larger than the treated pool suggests, or the company is bought."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "DMR-001, antibody against mutant calreticulin, essential thrombocythaemia and myelofibrosis",
+  "reason": "The value rests on one antibody that entered its first trial in September 2026 and has no human data, against a validated mechanism where Incyte's antibody is about three years ahead and in Phase 3, with a subcutaneous version and a longer-acting successor coming. If it works the asset would be long-lived (biologic exclusivity to about 2045 on my dates, patent applications to 2046) in chronic diseases, but it is licensed from a related party with milestones and royalties, no patent is granted, and supply is single-source. DMR-002 and DMR-003 are not yet in people, and the legacy Galecto drugs are sold or stopped. Unproven, not Short-lived, because the exclusivity would be long if the drug reaches the market.",
+  "exclusivityThrough": "2045",
+  "threats": [
+   "Incyte's INCA033989, three years ahead in Phase 3, a subcutaneous version and the longer-acting INCA041798; Lilly's Calytrix antibody",
+   "First patient data that fail to show drug levels and responses at least equal to Incyte's with monthly dosing under the skin",
+   "About $580M of new cash before a launch about 2033, and dependence on Paragon and a single Hong Kong manufacturer"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: the value rests on one antibody with no human data, three years behind a rival in Phase 3. The check confirmed in the 10-Q that the warrant to Paragon's affiliate is owed for 2025 and 2026 only, and in the ASH programme that the rival's newest data are a durable response in 63% of ET patients rather than the 87% best response the draft gave. Exclusivity to about 2045 is unchanged."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 105,
+  "annualBasis": "The company gives no cost guidance, only that research and G&A will rise substantially, so this is built from the 10-Q at the Q3 2026 rate (x4), with stock compensation counted as expensed. General and administrative: $11.4M in Q3 = $45.6M a year, of which $21.4M is stock compensation; I use about $50M for growth (the company loses smaller-reporting-company status from the first quarter of 2027 and has a new headquarters). Research that belongs to no modelled drug: Q3 research cost was $25.5M, less the $2.3M non-cash Paramora warrant charge (the 2026 grant is in the diluted share count instead) = $23.1M; the company does not track research by programme, but Paragon's 2025 research split was DMR-001 $8.1M of $12.6M (64%), DMR-002 $2.2M, DMR-003 $1.6M and shared work $0.7M, so about 36%, $8.3M a quarter or $33M a year, belongs to DMR-002, DMR-003 and shared research; I add about $12M a year for DMR-002's first trial from 2027, DMR-003's work towards an IND in 2027 and the DMR-002 Paragon milestones (up to $20.5M, $2.5M of it at first dosing) = about $45M. Selling and market preparation before launch: about $40M in 2032 and $45M in 2033 before the modelled launch (my estimate; no budget given), $85M in all, about $10M a year over the 8.35 years to 2035.25. Total about $50M + $45M + $10M = $105M a year. Without stock compensation (about $21M in G&A and about $3M of the research share) it is about $81M, and the value after costs would be $3.04 instead of $2.36; the cash schedule behind the raise uses that $81M. Not in this figure: the development of DMR-001 ($440M, charged by the model, including the remaining Paragon milestones on it) and selling cost after launch, which the tracker leaves to the margin. Cross-check: $105M plus DMR-001's $440M spread over the 6.35 years to launch (about $69M) is about $175M a year, against about $138M of operating cost a year at the Q3 rate (excluding the warrant charge) and about $95M a year of cash cost before interest income (operating cash use of $59.7M in nine months plus $11.3M of interest received, my arithmetic); the difference is the Phase 3 trials, which cost far more than today's Phase 1, and the two new programmes entering the clinic.",
+  "untilYear": 2035.25,
+  "untilBasis": "DMR-001 is modelled to launch about 2033.25, and the tracker charges corporate cost until two years after a first launch, so to 2035.25. That is generous to the company: modelled sales are only about $34M in 2034 and $97M in 2035, so it would not yet fund itself; the costs after that date are left to the margin.",
+  "raiseUSDm": 580,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 (cash $528.4M less the $2.5M milestone owed = $525.9M), counting cash only. Spending: the $105M a year block less the stock compensation in it, which uses no cash (about $21.4M a year in general and administrative cost and about $3M in the research share, about $24M left out), = $81M a year ($20M in the last quarter of 2026 and in the first quarter of 2035), $688M over the 8.5 years. DMR-001 development as I phase it: $8M in Q4 2026, $65M in 2027, $80M in 2028, $75M in 2029, $80M in 2030, $70M in 2031, $42M in 2032 and $20M in 2033, $440M in all (the $60M added by the second check falls in 2027 and 2028). Less pre-tax profit at the model's stepped margin after launch ($9M in 2034, $9M in Q1 2035). $688M + $440M - $18M = $1,110M against $525.9M: short by about $585M. Cash at year end: 2026 $498M, 2027 $352M, 2028 $191M, 2029 $35M, then short by $126M at the end of 2030, $277M in 2031, $400M in 2032, $501M in 2033, $573M in 2034 and $585M at 2035.25. Interest income (about $16M a year today) is not counted, by convention, and no partner payments are contracted. I assume a raise of $580M. On this schedule the cash runs out early in 2030, a little later than the company's own statement that its cash lasts into the second half of 2029, which also counts interest income; the company therefore plans to spend more in 2027 to 2029 than the $146M to $161M a year here, so the raise may be light. The tracker counts the new shares of a raise at the share price or, when it is lower, at the model value per share; here the model value ($5.33) is far below the price, so the $580M is counted as about 108.9M new shares (136% of the basic count). At today's price the same sum would buy about 23.2M shares (29% of the basic count), a market fact that is not what the model counts. With no raise the value after costs would be -$1.59 a share; because the new shares are counted at a value above the value after costs, a larger raise would show a higher figure, so an overstated raise is not the cautious error, and the schedule leaves out costs that use no cash.",
+  "_checkNote": "The second check kept the $105M a year block and its end at 2035.25, and rebuilt the raise on cash: stock compensation of about $24M a year is left out of the schedule and the $60M added to DMR-001's development falls in 2027 and 2028, so the raise is $580M in place of $730M. The schedule runs out of cash early in 2030, against the company's statement of the second half of 2029. The figures after costs follow the script as changed on 9 Dec 2026, which counts the new shares at the model value ($5.33), not at $25.04."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "dmr-001-mutcalr-et-mf",
+  "drug": "DMR-001",
+  "indication": "Essential thrombocythaemia and myelofibrosis driven by a CALR exon 9 mutation",
+  "evidence": "None in people yet. CLARITY-101 began dosing in the third quarter of 2026 and has reported no safety, drug-level or response data; the case rests on laboratory comparisons the company ran against an unnamed reference antibody (3- to 95-fold more potent, longer half-life in monkeys) and on another company's clinical results with the same mechanism. Early signal is the lowest grade that is not Contested, as for Adlai Nortye's lead with no human data; it marks evidence that is early, not a signal in patients.",
+  "vsStandard": "No comparison possible. The bar is Incyte's same-epitope antibody in single-arm Phase 1: a blood-count response lasting 12 weeks or more in 63% of 113 ET patients and remission in 31% (ASH 2026 abstract 1034), and a 27.6% spleen response at week 24 in myelofibrosis after a JAK inhibitor; Johnson & Johnson's T-cell engager gave a durable complete or partial response in 18 of 31 ET patients (58%), complete in 42%, with cytokine release in 43% (abstract 1033). Besremi, approved for ET in August 2026, gave a durable response in 37.4% against 3.6% on anagrelide after hydroxyurea.",
+  "mechanism": "Validated in patients by Incyte's INCA033989, which has breakthrough designation and is in Phase 3, but not yet by an approved drug. Whether DMR-001's monthly dose under the skin matches it, and whether its greater laboratory potency against non-Type 1 mutations shows up in patients, is untested.",
+  "path": "Not agreed. Data from mid-2027, expansion through 2027, a Phase 3 \"as early as mid-2028\" subject to the results; no FDA agreement on design, comparator or endpoints and no designation. I model a Phase 3 in ET starting late 2028 and a launch about 2033.",
+  "risk": "The first data show weaker drug levels or responses than Incyte's, or immune reactions to the drug; and even good data leave it three years behind a rival that is adding an injection under the skin and a longer-acting successor.",
+  "provesIt": {
+   "event": "First CLARITY-101 patient data (guided to begin mid-2027): drug levels, safety and haematologic responses with monthly dosing under the skin",
+   "date": "2027-06-30"
+  },
+  "_checkNote": "Kept at Early signal by both reviewers: DMR-001 has no data in people, and Early signal is the lowest grade that is not Contested. The rival benchmarks were corrected to the ASH 2026 abstracts and the T-cell engager's data added. The mid-2027 data must show drug levels with monthly dosing under the skin and blood-count responses near the rival's to move the grade."
+ }
+}

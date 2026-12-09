@@ -1,0 +1,1085 @@
+{
+ "ticker": "IDYA",
+ "name": "IDEAYA Biosciences, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "South San Francisco, California",
+ "website": "https://www.ideayabio.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. IDEAYA's EDGAR file since 1 Jan 2025 (read 9 Dec 2026) holds no Schedule 13D, tender-offer schedule or merger proxy, only Schedule 13G filings by passive holders (Janus Henderson 8.3%, Capital Research 6.0%, Baker Bros. 5.2%, Vanguard 5.08%), and no 8-K has been filed since the results 8-K of 3 Nov 2026; the FDA's acceptance of the darovasertib application was announced by press release on 30 Nov 2026 without an 8-K. No report of takeover interest was found. Servier holds darovasertib outside the US (licence of Aug 2025) and Jiangsu Hengrui holds IDE849 in Greater China. The chief executive also became chairman, with a lead independent director, from 16 Jun 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "IDEAYA develops targeted cancer drugs: its lead, darovasertib, an oral PKC inhibitor taken with Pfizer's crizotinib, is under FDA priority review for first-line metastatic uveal melanoma in patients without the HLA-A*02:01 marker (decision date 30 May 2027), and it is starting registrational trials of IDE849, a DLL3 antibody-drug conjugate licensed from Hengrui, in small-cell lung cancer and neuroendocrine carcinoma.",
+ "whyOnList": "Researched on request on 9 Dec 2026 because three of its drugs (IDE161, a PARG inhibitor; IDE397, a MAT2A inhibitor; IDE892, a PRMT5 inhibitor) are on the tracker's New mechanisms list; this record replaces the quick first-pass row, whose inputs were not used. At $29.45 the market value is $3,037M (103.1M shares, counting the pre-funded warrants), $1,886M above cash of $1,151M and no debt. The model values the four modelled drug uses at $64M and the shares at $11.45 (-61% against the price), or $3.56 after overhead and the raise, so the price assumes darovasertib sales of about $2.9B a year against the $240M modelled, or value in IDE849 and the early MTAP and PARG programmes well beyond what their data support today. The next 18 months turn on IDEAYA's own IDE849 data (end 2026 or early 2027), the FDA decision on 30 May 2027 and the first sales.",
+ "therapeuticAreas": [
+  "Oncology"
+ ],
+ "market": {
+  "price": 29.45,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 3037.0,
+  "sharesBasicM": 103.125,
+  "sharesDilutedM": 106.1,
+  "sharesNote": "Basic: 96,694,575 common shares at 30 Oct 2026 (Q3 10-Q cover; 96,649,978 at 30 Sep 2026) plus 6,430,711 pre-funded warrants outstanding at 30 Sep 2026 (exercise price $0.0001, no expiry, subject to an ownership cap; 5,555,576 of them sold in the June 2026 offering; assumed none exercised since) = 103,125,286, about 103.125M. The warrants are counted as shares, as the company does in its own per-share figures (Q3 2026 weighted basic shares were 102,944,175) and as the DNLI and ABCL records do; on the cover count alone the market value would be $2,848M. $29.45 x 103.125M = $3,037M. No other warrants, no restricted or performance stock units and no convertible debt are outstanding (10-Q stock and stock-compensation notes; the antidilutive table lists options only). No filing reports shares issued after 30 Oct 2026, and at-the-market sales after 30 Sep 2026 are not known. Diluted adds options by the treasury method. There were 15,444,372 options at a weighted average exercise price of $27.06 at 30 Sep 2026; on that one average they add only 1.25M net shares at $29.45 (proceeds of $417.9M buy back 14.19M shares), and the exercisable block alone (7,123,845 at $23.50) adds 1.44M. One average understates dilution because it nets options above the price against those below it, and the filings give no table by exercise price. The 10-Q's aggregate intrinsic value of $191.55M at the 30 Sep 2026 close of $38.42 is $16.1M more than the average implies, which fits about 2.45M options struck near $45 (my assumption) and, after the 5,057,941 granted in 2026 at $32.38, about 7.94M older options averaging about $18.1 (my arithmetic). At $29.45 those older options add about 3.05M net shares and the 2026 grants and the high block none, so I take 3.0M: diluted = 103.125 + 3.0 = about 106.1M. That 3.0M rests on one assumed split of exercise prices; on the single average (1.25M) the diluted count would be about 104.4M and the model value $11.64 a share instead of $11.45, and on the exercisable block alone (1.44M) about 104.6M and $11.62. At the mean analyst target of $50 the same blocks add about 7.1M (older 5.06M, 2026 grants 1.78M, high block 0.25M), a diluted count of about 110.2M. Not counted: 2,074,507 shares available under the employee purchase plan and 6.15M shares available for grant.",
+  "cashUSDm": 1150.8,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported: cash and cash equivalents $261.5M, short-term marketable securities $577.1M and long-term marketable securities $312.3M at 30 Sep 2026 = $1,150.8M (10-Q balance sheet; the Q3 release says about $1.15B). Restricted cash of $1.3M (non-current, purpose not stated, probably a lease deposit) is left out. No pro forma adjustment: the June 2026 offering ($323.4M net) is already in the balance and its shares and pre-funded warrants are in the count, the 10-Q reports no subsequent events, and EDGAR shows no financing, 8-K or 424B filing after 3 Nov 2026. Operating cash use was $93.5M in Q3 2026, so about $55M will have been spent between 30 Sep and the 25 Nov price date, which the model does not deduct (the same treatment as the other records).",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, convertible debt, royalty financing or contingent acquisition consideration on the 30 Sep 2026 balance sheet; total liabilities were $124.0M (payables $22.0M, accrued liabilities $72.2M of which accrued research $54.4M, operating leases $29.7M). Leases are left out of debt by the tracker's definition, and there is no deferred revenue (the Servier contract shows as a $10.2M asset). No payment had fallen due: the $2.0M owed to Novartis on the NDA submission was paid in Q3 2026. Owed later and charged to the drug lines, not to debt: to Novartis up to $6.0M of clinical and regulatory milestones, up to $20.0M of sales milestones and a mid to high single-digit royalty on darovasertib (in the darovasertib cost and margin); to Hengrui up to $198.0M of development and regulatory milestones, sales milestones and a mid-single to low-double-digit royalty on IDE849 (in the IDE849 cost and margin); to Biocytogen up to $395.0M on IDE034 and to Cancer Research Technology up to GBP18.75M on IDE161 (programmes not modelled; contingent on success).",
+  "quarterlyOpexUSDm": 147.9,
+  "runwayGuidance": "Q3 2026 release (3 Nov 2026): cash runway guidance into 2030 is unchanged on the current operating plan; the same words were used in January, February, May and August 2026, including after the $323.4M June offering. No dollar guidance for spending or cash use is given for 2026 or 2027. The Q3 release said the Phase 3 neoadjuvant trial OptimUM-10 would be closed, saving an estimated $100M to $125M to be redirected to other programmes, including possible registrational trials of IDE849 and IDE892. Operating cash use was $75.2M, $88.2M and $93.5M in the three quarters of 2026 ($256.9M in nine months); operating expense was $147.9M in Q3 (R&D $121.6M, G&A $26.3M), including $17.7M of stock compensation.",
+  "ltmRevenueUSDm": 36.5,
+  "consensusPriceTargetUSD": 50,
+  "analystRatingSummary": "15 analysts (stockanalysis.com forecast page, updated 2 Dec 2026, read 9 Dec 2026; secondary source): consensus Strong Buy; mean target $50, median $51, range $30 to $66. Recent: Wedbush Buy $63 (2 Dec 2026), Citi Buy $66 (1 Dec), Mizuho $39 (1 Dec; cut from $44 on 18 Nov per IBTimes), LifeSci Capital Buy $54 (30 Nov), J.P. Morgan Buy, cut from $62 to $55 (20 Nov). Revenue for 2026 averages $43.4M; estimates for 2027 and later were behind a paywall and not found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Servier owes up to $100.0M of development and regulatory milestones and up to $220.0M of sales milestones on darovasertib outside the US, but no filing gives the amount or trigger of any single payment and none has been received, so none can be dated and weighted; this is unvalued upside (an approval in Europe would probably trigger part of the $100.0M). Servier's remaining $139.8M of contracted research services (10-Q revenue note, $32.5M within twelve months) reimburses darovasertib trial costs and is netted in the darovasertib development costs, not counted again. Tax: federal net operating losses of $145.8M ($134.2M do not expire), state losses of $93.9M, federal research credits of $17.1M, state research credits of $13.6M and orphan drug credits of $27.3M for darovasertib at 31 Dec 2025 (10-K tax note), with no Section 382 ownership change in 2025. The engine taxes every drug's profit at 21% and does not value tax losses or credits, so they are unvalued upside, as in the RIGL and ZVRA records. No value is given to the discovery platform as such, to the programmes without a line (IDE397, IDE892, IDE161, IDE034, IDE574, IDE101, described in researchNotes), to the neoadjuvant use of darovasertib, which no trial now supports, or to IDE275 and IDE705, returned by GSK and being discontinued. No royalty interests, listed stakes or priority review vouchers found.",
+ "thesis": {
+  "bull": [
+   "Darovasertib with crizotinib met its primary endpoint in a randomized trial of 313 patients: progression-free survival by blinded review of 6.9 against 3.1 months (hazard ratio 0.42, p<0.0001) against mostly ipilimumab plus nivolumab, with responses in 37.1% against 5.8% and five complete responses against none; the FDA accepted the application with priority review and plans no advisory committee.",
+   "Patients without the HLA-A*02:01 marker, about two-thirds of those with metastatic uveal melanoma by the company's count from trial screening and 50% to 55% on independent sources (a NICE appraisal and a clinical review), have no approved drug; Kimmtrak, approved only for patients with the marker, sold $400M in 2025, which shows what a first drug in this rare cancer can sell.",
+   "It is a pill with low discontinuation for side effects (2.5% for darovasertib, 10.0% for crizotinib, against 19.0% on the control arm) and fewer serious treatment-related events than the immunotherapy it replaces (9.2% against 25.0%).",
+   "IDE849 gave confirmed responses in 54.5% of 101 previously treated small-cell lung cancer patients in Hengrui's Phase 1 in China (60.8% in second line, with median survival of 17.4 months) and 65.4% in patients with brain metastases; the FDA's Type C feedback supports registrational designs with response-rate endpoints for accelerated approval, which the company calls preliminary and non-binding.",
+   "Cash of $1.15B and no debt fund the plan into 2030 by the company's guidance, and darovasertib's orphan status keeps it outside Medicare price-setting while it is approved only for rare cancers."
+  ],
+  "bear": [
+   "Survival in OptimUM-02 is immature, the trial is open label, and the company planned the filing for accelerated approval on progression-free survival, so continued approval rests on a survival result; Kimmtrak's proven survival benefit is the bar, and the 6.9-month median did not improve on the 7.0 months of the single-arm Phase 1/2.",
+   "The market is small: about 1,100 to 1,200 eligible patients a year in the US and Europe on the figures used here, Servier keeps most of the economics outside the US (IDEAYA gets a mid-teens to low-twenties royalty and pays Novartis a mid to high single-digit royalty on all sales), and darovasertib must be taken with crizotinib, another company's drug bought separately.",
+   "The uses before and after surgery that would enlarge the market have weakened: the Phase 3 trial before surgery was closed in November 2026 for slow enrolment, and the adjuvant Phase 3 runs to 2034 on the registry, while the compound patent expires in August 2035 before any extension, so the adjuvant use has protected sales only if a term extension or later patents hold.",
+   "IDE849's data come from a single-arm Chinese Phase 1 in patients who had mostly not received tarlatamab; its first Phase 3 tests patients after tarlatamab, for whom there are no data, the dose has not been chosen, grade 3 or worse treatment-related events reached 59.8% (mostly blood counts) with one death, and DLL3 is crowded (Amgen's Imdelltra sold $627M in 2025 and is moving to first-line maintenance; Zai Lab's DLL3 conjugate starts first-line Phase 3 at about the same time).",
+   "The MTAP-deleted programmes have no clinical data in their current form: the IDE397 combination with Trodelvy was stopped in March 2026, IDE892 is in dose escalation and the PRMT5 rival vopimetostat (Tango) plans a Phase 3 in 2027, roughly two to three years ahead.",
+   "Spending is rising quickly (operating expense up from $115.1M in Q1 to $147.9M in Q3 2026) as two IDE849 Phase 3 trials, an adjuvant Phase 3 and a US launch start together."
+  ],
+  "keyDebate": "Is IDEAYA a rare-cancer launch company with one modest drug (darovasertib in about 1,100 to 1,200 US and European patients a year, $240M of peak sales on these inputs, with the compound patent expiring in 2035) and an early pipeline, or the owner of a DLL3 conjugate and MTAP programmes worth billions? The model takes the first view and values the shares at $11.45; the $29.45 price needs about $2.9B of darovasertib sales, or most of the $1.9B the market pays above cash to rest on IDE849 and drugs with no controlled data."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Start of the IDE849 registrational trials: a Phase 3 of about 400 patients with extensive-stage small-cell lung cancer after tarlatamab (1:1 against investigator's choice; response rate by blinded review for accelerated approval, survival for full approval), and a randomized Phase 3 in neuroendocrine carcinoma with a single-arm cohort of about 90 gastroenteropancreatic patients (Q3 release and 16 Nov 2026 release; none announced as started by 9 Dec 2026)",
+   "assetId": "ide849-previously-treated-sclc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Both trials open by early 2027 with the dose chosen and no change to the designs the FDA reviewed; a slip of a quarter or more would move the modelled launches.",
+   "sourceUrl": "https://ir.ideayabio.com/2026-11-16-IDEAYA-Biosciences-Announces-Successful-US-FDA-Type-C-Meeting-on-Phase-2-3-Registrational-Trial-Designs-to-Support-Potential-Accelerated-and-Full-Approval-for-IDE849,-a-Potential-Best-in-Class-DLL3-TOP1-ADC,-in-Neuroendocrine-Carcinomas"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Hengrui starts a Phase 3 of SHR-4849 (IDE849) in refractory small-cell lung cancer in China (Q2 2026 release)",
+   "assetId": "ide849-previously-treated-sclc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Started on time; a randomized Chinese trial would give the first controlled data on the drug, though not in patients after tarlatamab.",
+   "sourceUrl": "https://ir.ideayabio.com/2026-08-04-IDEAYA-Biosciences-Reports-Second-Quarter-2026-Financial-Results-and-Provides-Business-Update"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "First patient in the Phase 1 of IDE892 with Roche's pan-RAS inhibitor RG6505 in MTAP-deleted, RAS-mutant pancreatic cancer (IDEAYA sponsors and pays; each company keeps its own drug)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Dosing starts by year end; the case for IDE892 rests on matching the 82% to 92% response rates Tango reported with its PRMT5 inhibitor and Revolution's daraxonrasib.",
+   "sourceUrl": "https://ir.ideayabio.com/2026-11-03-IDEAYA-Biosciences-Reports-Financial-Results-for-the-Third-Quarter-2026-and-Provides-a-Business-Update"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "End of 2026 or early 2027",
+   "certainty": "guided",
+   "event": "First efficacy and safety data from IDEAYA's global Phase 1/2 of IDE849 (NCT07174583), in patients outside China, with the choice between 2.4 and 3.5 mg/kg every three weeks",
+   "assetId": "ide849-previously-treated-sclc",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Confirmed response rate of 40% or more in previously treated small-cell lung cancer outside China, some responses after tarlatamab, and grade 3 or worse treatment-related events near the 33% seen at 2.4 mg/kg in China rather than the 59.8% across all doses; no new lung toxicity.",
+   "sourceUrl": "https://ir.ideayabio.com/2026-10-23-IDE849-SHR-4849-DLL3-TOP1-ADC-Updated-Phase-1-Results-at-ESMO-2026-Demonstrates-Promising-Anti-Tumor-Activity-and-Preliminary-Overall-Survival-Results-in-Relapsed-Small-Cell-Lung-Cancer-and-Neuroendocrine-Carcinomas"
+  },
+  {
+   "date": "2027-02-17",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Mid to late Feb 2027 (estimated from the 17 Feb 2026 date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results: cash, 2027 plans, the launch budget and whether the runway into 2030 holds with two IDE849 Phase 3 trials running",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Runway still into 2030, a quarterly cash use near $100M, and dates for the IDE849 trial starts and the first IDE892 data.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526052741/idya-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "Expansion of the IDE397 plus IDE892 combination in MTAP-deleted non-small cell lung cancer (Q3 2026 release), and an IND for IDE101, a CDK inhibitor for CDKN2A-deficient tumours (15 Nov 2026 release)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "The combination reaches expansion with a tolerable dose and the company shows first response data; the IND clears on time.",
+   "sourceUrl": "https://ir.ideayabio.com/2026-11-03-IDEAYA-Biosciences-Reports-Financial-Results-for-the-Third-Quarter-2026-and-Provides-a-Business-Update"
+  },
+  {
+   "date": "2027-05-30",
+   "windowEnd": "2027-05-30",
+   "dateLabel": "30 May 2027 (PDUFA goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on darovasertib with crizotinib in adults with previously untreated HLA-A*02:01-negative metastatic uveal melanoma (priority review under the Real-Time Oncology Review programme; no advisory committee planned)",
+   "assetId": "darovasertib-1l-hla-a2-negative-mum",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "Approval for HLA-A*02:01-negative first-line patients at the 300 mg twice-daily dose with crizotinib, with survival in OptimUM-02 as the confirmatory requirement if it is accelerated, no boxed warning and no restriction beyond the HLA test.",
+   "sourceUrl": "https://ir.ideayabio.com/2026-11-30-IDEAYA-Biosciences-Announces-FDA-Acceptance-of-New-Drug-Application-for-Darovasertib-in-Combination-with-Crizotinib-for-Patients-with-Metastatic-Uveal-Melanoma"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated; the company gives no date)",
+   "certainty": "estimated",
+   "event": "Interim overall survival analysis of OptimUM-02 (the registry's primary completion date is 15 Jan 2027; the company says only that survival will be updated at a pre-specified interim analysis)",
+   "assetId": "darovasertib-1l-hla-a2-negative-mum",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "A survival hazard ratio clearly below 1 despite crossover after progression, enough for full approval in the US and a filing in Europe by Servier.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05987332"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided)",
+   "certainty": "guided",
+   "event": "First clinical data on IDE034, the B7-H3 and PTK7 bispecific antibody-drug conjugate (Phase 1, NCT07503808)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Responses at tolerable doses in more than one tumour type and no lung toxicity signal; the B7-H3 rival I-DXd had its small-cell lung cancer filing withdrawn in September 2026.",
+   "sourceUrl": "https://ir.ideayabio.com/2026-11-03-IDEAYA-Biosciences-Reports-Financial-Results-for-the-Third-Quarter-2026-and-Provides-a-Business-Update"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to early 2028 (estimated; not dated by the company)",
+   "certainty": "estimated",
+   "event": "Submission of the published OptimUM-09 Phase 2 data for a guideline listing of darovasertib before surgery for primary uveal melanoma (registry primary completion 30 Apr 2027), to support US payer coverage without a further registrational trial",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A national guideline lists neoadjuvant darovasertib for tumours that would otherwise need enucleation, so that payers cover use outside the label; not modelled.",
+   "sourceUrl": "https://ir.ideayabio.com/2026-11-03-IDEAYA-Biosciences-Reports-Financial-Results-for-the-Third-Quarter-2026-and-Provides-a-Business-Update"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-15",
+   "dateLabel": "Early Nov 2027 (estimated from the 3 Nov 2026 date)",
+   "certainty": "estimated",
+   "event": "Third-quarter 2027 results with the first full quarter of US darovasertib sales, if approved on 30 May 2027",
+   "assetId": "darovasertib-1l-hla-a2-negative-mum",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Quarterly sales of $5M or more in the first full quarter (the model has $27M, US and Servier's together, for all of 2028), most HLA-negative patients tested and treated in first line, and a price that payers accept.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526444225/idya-ex99_1.htm"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "By 30 Apr 2028 (registry primary completion; data not guided)",
+   "certainty": "estimated",
+   "event": "Completion of the IDE892 Phase 1 (NCT07277413: alone, with IDE397 and with Roche's compound in MTAP-deleted mesothelioma, pancreatic, lung and bladder cancer)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Response rates in MTAP-deleted lung or pancreatic cancer at least level with Tango's vopimetostat (25% in second-line pancreatic cancer alone) and a plan for a registrational trial.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07277413"
+  }
+ ],
+ "assets": [
+  {
+   "id": "darovasertib-1l-hla-a2-negative-mum",
+   "drug": "darovasertib",
+   "brand": "none yet",
+   "codes": "IDE196, LXS196",
+   "indication": "First-line metastatic uveal melanoma in adults without the HLA-A*02:01 marker, with crizotinib",
+   "modality": "small molecule",
+   "target": "Protein kinase C (PKC)",
+   "mechanism": "An oral inhibitor of protein kinase C. More than 90% of uveal melanomas carry a mutation in GNAQ or GNA11, which drives the tumour through PKC; crizotinib (Pfizer's Xalkori, a MET inhibitor) is added because MET signalling is a route of escape. Taken as tablets twice a day (300 mg darovasertib with 200 mg crizotinib).",
+   "stage": "Filed",
+   "stageDetail": "NDA accepted with priority review on 30 Nov 2026, after the 25 Nov price date; PDUFA goal date 30 May 2027; submitted in Q3 2026 under the Real-Time Oncology Review programme; the FDA is not currently planning an advisory committee (company release). The acceptance release does not say whether accelerated or regular approval is sought; the topline release of 13 Apr 2026 said the filing would seek US accelerated approval on progression-free survival, with mature survival to support full approval in the US and elsewhere. OptimUM-02 is still running (registry primary completion 15 Jan 2027, completion 15 Jan 2028), and survival is a primary endpoint of its Phase 3 part. The acceptance release describes the application as for patients with metastatic uveal melanoma, without naming the HLA type or the line of treatment, so the scope of any label is not yet known. The NDA also carries OptimUM-01 data in HLA-A*02:01-positive patients to support talks on a wider label. Servier holds the rights outside the US; no European filing date has been given by either company.",
+   "designations": "Orphan drug designation for darovasertib in uveal melanoma (Apr 2022); Fast Track for darovasertib with crizotinib in metastatic uveal melanoma (Nov 2022); priority review; Breakthrough Therapy for neoadjuvant use (Mar 2025), which belongs to the use before surgery, not to this filing (10-K; NDA release).",
+   "rights": "Licensed from Novartis in Sep 2018 (worldwide). IDEAYA keeps the US; Servier has an exclusive licence to all other countries (agreement of 29 Aug 2025: $210.0M paid up front in 2025; up to $100.0M of development and regulatory and $220.0M of sales milestones, none received; royalties from the mid-teens to the low twenties on Servier's sales; development costs shared at a split not disclosed; Servier may end it on notice). IDEAYA owes Novartis up to $6.0M more of clinical and regulatory milestones, up to $20.0M of sales milestones and tiered royalties in the mid to high single digits on worldwide net sales (10-Q licence note). Crizotinib is Pfizer's drug, sold separately; Pfizer supplies it for the trials, partly at cost, and two US patent applications on the combination are owned jointly with Pfizer. IDEAYA owns no manufacturing and uses contract manufacturers.",
+   "econType": "mixed",
+   "netMarginPct": 33,
+   "econNote": "Share of peak sales by region times the margin or royalty there (my estimates; 33%, raised from 27% by the second check as a consequence of the lower European patient count, not a separate judgement). US, about 65% of sales, sold by IDEAYA: 55% before royalties (cost of goods of a few per cent for a small molecule, a small field force calling on ocular oncology and melanoma centres, market access and medical affairs; the tracker uses 58% for Kimmtrak at $550M and 46% to 55% for larger oncology launches in CELC, OLMA and RLAY, and a small US business carries its fixed costs on fewer sales), less about 7% to Novartis = 48%. Outside the US, about 35%, sold by Servier: a royalty I take at 16% (the agreement gives the mid-teens to the low twenties; at these sales Servier should be in the lower tiers), less the same 7% to Novartis, whose royalty is on worldwide net sales = 9%. Blended: 0.65 x 48 + 0.35 x 9 = 31.2 + 3.2 = about 34%, taken as 33% (rounded down). The first draft had about 47% of sales in the US and 27%. Sensitivity: at half the Servier rate (8%) the margin is about 31% and the value $11.35 a share; at twice (32%) about 39% and $11.75. The model ramps the margin in the first three years after launch as for a company-sold drug; the royalty part needs no ramp, so this is slightly cautious. Novartis's milestones are in the remaining cost, not the margin.",
+   "peakSalesUSDm": 240,
+   "peakSalesBasis": "My estimate of worldwide end-market sales in the peak year if approved for this label; the risk that approval fails is in the probability, not here. Cut from $380M by the second check, which found the share of HLA-negative patients overstated. Patients: IDEAYA says about two-thirds of patients screened in its trials are HLA-A*02:01-negative (company figure, Stifel forum, 19 May 2026, secondary summary), but independent sources put the HLA-A*02:01-positive share at about 45% to 50% in the US and Europe (NICE's appraisal of tebentafusp says around half; a 2026 clinical review in AJMC says about 45% of metastatic patients), so about 50% to 55% are negative. US: about 1,700 uveal melanoma diagnoses a year (Immunocore, 2022) or about 1,460 at 0.43 per 100,000 (Rossi et al., 2021), about half of whom develop metastases, 50% to 55% of them HLA-negative = about 370 to 470; I take about 500, nearer the higher count, and about 650 in Europe, where incidence is higher (0.8 to 0.2 per 100,000 from north to south): about 1,100 to 1,200 a year in the US and Europe. The first draft applied the company's two-thirds to the tracker's Immunocore count and had about 2,000; the independent split fits the Immunocore record's about 1,000 HLA-positive patients a year. Testing: HLA typing is already standard for metastatic patients because Kimmtrak needs it (the share actually tested was not found). Share treated: no approved drug exists for these patients, the control arm's ipilimumab plus nivolumab responded in 5.8%, and Hepzato treats the liver only, so I assume 75% of US patients receive darovasertib in first or later line by peak and 60% in Europe, where access and price negotiations are slower. Time on drug: median progression-free survival 6.9 months and median response 6.8 months; with the tail of responders I take a mean of about 10 months in the US and 9 in Europe. Price: no US price is set; I assume about $35,000 a month net in the US and $18,000 in Europe (Kimmtrak's UK list per microgram is about 60% of the US list before a confidential discount). Crizotinib is paid for separately: Pfizer's list price is $23,773 for 60 capsules, about a month (Pfizer's price disclosure, March 2026), so a month of the combination would cost about $59,000 at $35,000 and about $64,000 at the first draft's $40,000, against about $91,000 a month for Kimmtrak at its list price; the first draft's $40,000 is the top of the plausible range. US: 500 x 75% x 10 months x $35,000 = $131M. Europe: 650 x 60% x 9 x $18,000 = $63M. Other markets (Japan and Asia have rates of 0.2 to 0.64 per million): about $12M. HLA-positive patients after Kimmtrak (OptimUM-01: responses in 5 of 14), through a guideline listing or a wider label: about $20M. Total about $226M, rounded up to $240M; range $160M to $380M. Against the hard evidence: Kimmtrak sold $400M in 2025 ($324.8M in nine months of 2026, 63% in the US) on about 1,000 eligible patients a year, about $400,000 per eligible patient; this estimate is about $210,000 per eligible HLA-negative patient, lower because darovasertib is a pill priced alongside another paid drug, Kimmtrak's weekly infusion lists at about $1.09M a year, and outside the US the sales are Servier's at lower prices. Published figures (secondary): Leerink $415M in HLA-negative patients sits at the top of the range and fits the company's two-to-one split ($12.65 a share at that figure); Truist about $800M (would need HLA-positive patients after Kimmtrak, a label talk the NDA opens but no trial supports yet, and a price near Kimmtrak's; $15.28); GlobalData's consensus of $709M worldwide by 2032 (would need about $600,000 per eligible patient a year, above Kimmtrak's $400,000, or early adjuvant use, which cannot launch by 2032 on the registry dates; $14.66); J.P. Morgan $500M in the US alone (would need about 1,250 US patients a year, more than twice the count used here, or a price near $130,000 a month; $13.23). At the first draft's $380M and 27% margin the model value would be $11.94 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.45,
+   "yearsToPeak": 5,
+   "loeYear": 2035.6,
+   "loeBasis": "Loss of exclusivity in August 2035 (2035.6), the expiry of the composition-of-matter patent before any extension: US 9,845,309 (Novartis, protein kinase C inhibitors, priority 6 Aug 2014) has an anticipated expiry of 5 Aug 2035 on Google Patents (found by the second check; the first draft had no date and took 2039). The tracker does not assume patent term extensions (the NRIX, RLAY and Tango records mention them only as upside): an extension of up to five years, capped at 14 years after approval, could reach about August 2040 (2040.6), at which the model value would be $12.22 a share ($4.30 after costs) instead of $11.45. Google Patents flags litigation in the patent family; the cases were not read. The 10-K says about 7 US and 34 foreign patents are issued for darovasertib (owned or licensed from Novartis, covering the compound, compositions and methods including uveal melanoma) and that pending applications would expire from 2035 to 2045 if granted; the licence dates from 2018 and the compound was Novartis's LXS196. Regulatory protection: seven years of US orphan exclusivity for the approved use from approval (to about 2034) and five years for a new chemical entity, both earlier than the patent. Medicare can set a price for a pill from the ninth year after approval (about 2036), after the patent date; under the 2025 law a drug designated and approved only for rare diseases is excluded anyway, and uveal melanoma is an orphan disease, so the exclusion holds while every approved use is in rare diseases and ends if a use outside them is approved (the clock would then start at that approval). Generic erosion follows the small-molecule curve. With exclusivity two years shorter (2033.6) the value is $11.05 a share.",
+   "remainingDevCostUSDm": 65,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 88,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate once filed is about 90% (rnpv-daily-prompt.md: Filed about 90%; a positive pivotal readout with no safety signal threatening approval puts approval at 85 to 92). Up: a randomized, controlled Phase 2/3 met its primary endpoint by blinded central review with a large effect (hazard ratio 0.42, 95% CI 0.30 to 0.59, p<0.0001; investigator-assessed 0.36), consistent across subgroups (ESMO 2026); response rate 37.1% against 5.8%; priority review, the Real-Time Oncology Review programme and no advisory committee planned; Fast Track and orphan designations; fewer serious treatment-related events and discontinuations than the control arm. Down: open label; survival immature with only an early trend; the company planned the filing for accelerated approval on progression-free survival, so the FDA must accept that endpoint now and survival later; a combination with another company's drug, whose dose intensity was 77.1% and which was stopped for side effects in 10.0%; grade 3 syncope in 7.1% and hypotension in 3.8%, and dose reductions in about a quarter of patients (23.4% and 26.4% per one trade report; the company releases do not give them); the company's first filing and launch. I put approval at 88% (second check; the first draft had 90%): a first filing, probably for accelerated approval on progression-free survival from an open-label trial with survival immature, in a regimen whose second medicine belongs to another company, and the scope of the label is not yet known (the acceptance release says only metastatic uveal melanoma). That sits between the tracker's 85% for Cogent's bezuclastinib in non-advanced systemic mastocytosis (filed) and its 90% for Cullinan's zipalertinib (filed on single-arm data) and Immunome's varegacestat (randomized Phase 3), and below Celcuity's gedatolisib in PIK3CA-mutant breast cancer (92%, randomized Phase 3 with a mature package). The next catalyst is the same event, the FDA decision on 30 May 2027, so it is also 88%: 88% x 100% = 88%.",
+   "keyTrial": "OptimUM-02 (NCT05987332): randomized, open-label Phase 2/3 in previously untreated HLA-A*02:01-negative metastatic uveal melanoma; darovasertib 300 mg twice daily with crizotinib 200 mg twice daily against investigator's choice (76% ipilimumab plus nivolumab, 24% pembrolizumab, no dacarbazine), 2:1; 313 patients in the Phase 2b/3 efficacy analysis (210 against 103; 239 and 100 in the safety set); primary endpoint progression-free survival by blinded central review for the Phase 2 part and overall survival for the Phase 3 part; registry enrolment 420 (a secondary headline says 435, unverified). OptimUM-01 (NCT03947385): Phase 1/2, including 44 previously untreated patients of all HLA types (Journal of Clinical Oncology, 28 Oct 2026) and about 100 HLA-A*02:01-positive patients.",
+   "efficacy": "OptimUM-02 (data cut 23 Jan 2026, median follow-up 7.4 months, 159 progression events): median progression-free survival by blinded review 6.9 against 3.1 months, hazard ratio 0.42 (0.30 to 0.59), p<0.0001; by investigator 6.7 against 2.7 months, hazard ratio 0.36. Response rate by blinded review 37.1% (78 of 210) against 5.8% (6 of 103), with five complete responses against none; the split between confirmed and unconfirmed responses was not reported. Disease control 73.3% against 31.1%; median duration of response 6.8 months (5.5 to 11.3). Survival immature with an early trend favouring the combination. OptimUM-01 first line, all HLA types (n=44): response 34.1%, median progression-free survival 7.0 months, median survival 21.1 months.",
+   "safety": "OptimUM-02 (combination n=239, control n=100): grade 3 or worse treatment-related events 40.6% against 37.0%; serious treatment-related events 9.2% against 25.0%; grade 3 or worse diarrhoea 10.0%, syncope 7.1%, hypotension 3.8%; any-grade diarrhoea 84.9%, nausea 74.9%, peripheral oedema 66.9%, vomiting 49.8% (trade report). Stopped for side effects: darovasertib 2.5%, crizotinib 10.0%, control 19.0%. Median dose intensity 91.0% for darovasertib and 77.1% for crizotinib. One grade 5 treatment-related event in each arm (trade report; not in the company releases). In OptimUM-01 first line, grade 3 or worse pulmonary embolism occurred in 9.1%. Crizotinib's US label warns of liver toxicity, lung inflammation, QT prolongation, slow heart rate and vision loss, with no boxed warning.",
+   "evidenceGaps": "No survival figures; no date for the interim survival analysis; confirmed against unconfirmed responses not given; dose reductions and deaths are only in a trade report. Whether the FDA agreed that one trial suffices, and whether the approval sought is accelerated or regular, is not stated in the acceptance release. No US price, no European filing date and no Servier statement on plans. The share of patients tested for HLA type was not found. The composition-of-matter patent expiry (5 Aug 2035 before any extension) and the crizotinib list price were found by the second check; the litigation flagged in the patent family was not read.",
+   "nextCatalyst": "FDA decision by 30 May 2027 (priority review); the interim survival analysis of OptimUM-02, not dated.",
+   "competition": "No drug is approved for HLA-A*02:01-negative metastatic uveal melanoma; doctors use ipilimumab plus nivolumab or pembrolizumab, and Hepzato (Delcath; $78.8M of sales in 2025, 2026 guidance raised to $115M to $117M for the company) treats liver metastases and is complementary rather than a direct rival (GlobalData). Kimmtrak (tebentafusp, Immunocore) is approved only for HLA-A*02:01-positive patients: median survival 21.6 against 16.9 months and five-year survival 16% against 8%, but responses in about 11%; it sold $400M in 2025. In development: Replimune's RP2 with nivolumab (REVEAL, about 280 patients against ipilimumab plus nivolumab, still enrolling, not HLA-restricted) is the closest challenger and is behind; brenetafusp with Kimmtrak (Immunocore) and Immatics' PRAME T-cell therapy are for HLA-A*02:01-positive patients; roginolisib (iOnctura) is in a randomized Phase 2 after immunotherapy.",
+   "categoryName": "Metastatic uveal melanoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Kimmtrak (tebentafusp; HLA-A*02:01-positive only), ipilimumab plus nivolumab, pembrolizumab, Hepzato Kit (liver-directed melphalan), RP2 plus nivolumab (Replimune, Phase 2/3), brenetafusp (Immunocore, Phase 1/2), roginolisib (iOnctura, Phase 2).",
+   "risks": [
+    "The FDA asks for survival data before approval, delays the decision or narrows the label",
+    "Survival in OptimUM-02 fails to separate, which would threaten an accelerated approval and the European filing",
+    "A US price well below the assumed $35,000 a month, as payers weigh the combined cost with crizotinib",
+    "Diarrhoea, syncope and the dose reductions of the combination shorten time on drug in practice",
+    "The patient count is smaller than the incidence-based figure used here, or fewer patients are typed for HLA",
+    "The compound patent, which expires in August 2035 before any extension, falls to a challenge (the patent family is flagged for litigation)"
+   ],
+   "sources": [
+    {
+     "name": "IDEAYA release: FDA accepts the darovasertib NDA with priority review",
+     "date": "2026.11.30",
+     "url": "https://ir.ideayabio.com/2026-11-30-IDEAYA-Biosciences-Announces-FDA-Acceptance-of-New-Drug-Application-for-Darovasertib-in-Combination-with-Crizotinib-for-Patients-with-Metastatic-Uveal-Melanoma"
+    },
+    {
+     "name": "IDEAYA and Servier release: OptimUM-02 positive topline results",
+     "date": "2026.04.13",
+     "url": "https://media.ideayabio.com/2026-04-13-IDEAYA-Biosciences-and-Servier-Announce-Positive-Topline-Results-from-Phase-2-3-Registrational-Trial-OptimUM-02-of-Darovasertib-in-Combination-with-Crizotinib-in-First-line-HLA-A-02-01-Negative-Metastatic-Uveal-Melanoma"
+    },
+    {
+     "name": "IDEAYA and Servier release: OptimUM-02 complete data at ASCO",
+     "date": "2026.06.01",
+     "url": "https://media.ideayabio.com/2026-06-01-IDEAYA-Biosciences-and-Servier-Provide-Complete-Data-from-Phase-2-3-Registrational-OptimUM-02-Trial-of-the-Darovasertib-Combination-in-First-Line-HLA-A2-01-Negative-Metastatic-Uveal-Melanoma-in-a-Late-Breaking-Oral-Presentation-at-ASCO"
+    },
+    {
+     "name": "IDEAYA and Servier release: darovasertib data at ESMO 2026",
+     "date": "2026.10.19",
+     "url": "https://ir.ideayabio.com/2026-10-19-IDEAYA-Biosciences-and-Servier-Announce-Data-From-Three-Clinical-Trials-at-ESMO-2026-Supporting-the-Potential-of-Darovasertib-to-Become-a-Foundational-New-Therapy-for-Patients-Across-the-Treatment-Journey-of-Uveal-Melanoma"
+    },
+    {
+     "name": "OptimUM-01 first-line results, Journal of Clinical Oncology",
+     "date": "2026.10.28",
+     "url": "https://doi.org/10.1200/JCO-26-00802"
+    },
+    {
+     "name": "OncLive: FDA accepts NDA for darovasertib plus crizotinib (safety detail)",
+     "date": "2026.11.30",
+     "url": "https://www.onclive.com/view/fda-accepts-nda-grants-priority-review-to-darovasertib-plus-crizotinib-in-metastatic-uveal"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05987332 (OptimUM-02)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT05987332"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03947385 (OptimUM-01)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT03947385"
+    },
+    {
+     "name": "IDEAYA 10-Q for the quarter ended 30 Sep 2026 (licence note)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526445294/R18.htm"
+    },
+    {
+     "name": "IDEAYA 10-K for 2025",
+     "date": "2026.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526054533/idya-20251231.htm"
+    },
+    {
+     "name": "8-K: Servier licence of darovasertib outside the US",
+     "date": "2025.09.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312525193238/d800731d8k.htm"
+    },
+    {
+     "name": "Rossi et al., Uveal melanoma metastasis, Cancers",
+     "date": "2021.11.13",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8616038"
+    },
+    {
+     "name": "Inside Precision Medicine: Kimmtrak approval, US cases and launch price",
+     "date": "2022.01.26",
+     "url": "https://www.insideprecisionmedicine.com/topics/oncology/oncologics/immunocores-kimmtrak-for-unresectable-or-metastatic-uveal-melanoma-gets-fda-approval/"
+    },
+    {
+     "name": "Quartr summary of IDEAYA at the Stifel Targeted Oncology Forum (secondary source)",
+     "date": "2026.05.19",
+     "url": "https://quartr.com/events/ideaya-biosciences-inc-idya-stifel-2026-targeted-oncology-virtual-forum_FkPPFHuW"
+    },
+    {
+     "name": "Immunocore Q3 2026 results release (8-K exhibit; Kimmtrak sales)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001671927/000167192726000034/pressrelease-q32026.htm"
+    },
+    {
+     "name": "Immunocore 2025 results release (Kimmtrak $400.0M)",
+     "date": "2026.02.26",
+     "url": "https://www.biospace.com/press-releases/immunocore-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-a-business-update"
+    },
+    {
+     "name": "OnCLive: five-year tebentafusp survival data",
+     "date": "2026.04.21",
+     "url": "https://www.onclive.com/view/tebentafusp-displays-long-term-survival-benefit-in-hla-a-02-01-uveal-melanoma"
+    },
+    {
+     "name": "NICE TA1027: tebentafusp list price in the UK",
+     "date": "2026.12.09",
+     "url": "https://nice.org.uk/guidance/TA1027/chapter/information-about-tebentafusp"
+    },
+    {
+     "name": "Clinical Trials Arena (GlobalData): darovasertib at ASCO 2026 and consensus sales",
+     "date": "2026.06.05",
+     "url": "https://www.clinicaltrialsarena.com/analyst-comment/asco-2026-darovasertib-metastatic-uveal-melanoma/"
+    },
+    {
+     "name": "BioSpace: OptimUM-02 results, Leerink and Truist peak estimates",
+     "date": "2026.04.13",
+     "url": "https://www.biospace.com/drug-development/ideaya-and-serviers-eye-cancer-drug-heads-to-fda-after-delivering-best-in-class-efficacy"
+    },
+    {
+     "name": "rallies.ai: J.P. Morgan US peak-sales estimate (secondary; date not checked)",
+     "date": "2026.11.20",
+     "url": "https://rallies.ai/news/ideaya-biosciences-price-target-cuts-to-45-as-darovasertib-eyes-500m-peak-sales"
+    },
+    {
+     "name": "Delcath 2025 results (Hepzato sales)",
+     "date": "2026.02.26",
+     "url": "https://www.businesswire.com/news/home/20260226305802/en/Delcath-Systems-Reports-Fourth-Quarter-and-Full-Year-2025-Results"
+    },
+    {
+     "name": "KFF: orphan drugs and Medicare negotiation under the 2025 law",
+     "date": "2025.10.20",
+     "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+    },
+    {
+     "name": "Xalkori (crizotinib) US label, DailyMed",
+     "date": "2023.09.01",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7"
+    }
+   ]
+  },
+  {
+   "id": "darovasertib-adjuvant-primary-um",
+   "drug": "darovasertib",
+   "brand": "none yet",
+   "codes": "IDE196",
+   "indication": "Adjuvant treatment of high-risk (AJCC stage II or III) primary uveal melanoma after local therapy, with crizotinib for 12 months, any HLA type",
+   "modality": "small molecule",
+   "target": "Protein kinase C (PKC)",
+   "mechanism": "The same combination given for 12 months after the eye tumour has been treated by enucleation or radiation, to kill microscopic metastases before they grow; about half of patients with uveal melanoma develop metastases, usually in the liver.",
+   "stage": "Phase 3",
+   "stageDetail": "OptimUM-11 (NCT07804186) started on 4 Sep 2026 after a Type C meeting with the FDA (whose feedback was not disclosed) and is recruiting: about 450 patients regardless of HLA type, 1:1 to darovasertib with crizotinib for 12 months or observation, primary endpoint relapse-free survival by blinded review (about five years); registry primary completion March 2034. It is run with Servier. The neoadjuvant use (before surgery) has no line: its Phase 3 (OptimUM-10) was closed in November 2026 for slow site activation and enrolment, and the company now seeks a guideline listing on the Phase 2 OptimUM-09 data, which no approval would follow.",
+   "designations": "Orphan drug designation covers darovasertib in uveal melanoma. The Breakthrough Therapy designation is for the neoadjuvant use, not this one.",
+   "rights": "As for the metastatic line: IDEAYA in the US, Servier elsewhere, Novartis royalties and milestones.",
+   "econType": "mixed",
+   "netMarginPct": 27,
+   "econNote": "The same build as the metastatic line (US share at 55% less the Novartis royalty, outside the US the Servier royalty less the Novartis royalty), kept at the first draft's 27%: about 48% of these sales would be in the US (below), so 0.48 x 48 + 0.52 x 9 = 23.0 + 4.7 = about 27%. The same field force would sell both uses, so this use could earn more; not counted.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate of the sales this use would add, net of what it would take from the metastatic line; cut from $230M by the second check with the same correction to the HLA split. Patients: Immunocore estimates up to 1,200 adjuvant-eligible HLA-A*02:01-positive patients a year in the US and Europe; with 45% to 50% of patients HLA-positive on independent sources, that is about 2,500 adjuvant-eligible patients of any HLA type, not the first draft's 3,600 (which used the company's two-thirds negative), about 700 of them in the US (the company counts 10,000 to 12,000 primary uveal melanomas a year worldwide). US: 700 x 40% treated (12 months of a combination that causes diarrhoea in most patients, given to people without visible disease, and against Kimmtrak if the ATOM trial is positive for HLA-positive patients) x 10 months on drug on average x $35,000 = $98M; Europe: 1,800 x 30% x 10 x $18,000 = $97M; other markets about $10M; gross about $205M. Patients who relapse after adjuvant darovasertib are unlikely to receive it again for metastases, and fewer patients would relapse, so about $55M would come out of the metastatic line in the years after an adjuvant launch; net about $150M. No published estimate for this use alone (Truist's about $1.7B and Goldman Sachs's $3B cover all settings and predate the closure of the neoadjuvant trial).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2035.5,
+   "yearsToPeak": 4,
+   "loeYear": 2035.6,
+   "loeBasis": "The same molecule and patent as the metastatic line: exclusivity ends in August 2035 (2035.6) before any extension. Timeline from the registry: primary completion March 2034, topline about mid-2034, supplemental filing late 2034, priority review, launch about mid-2035 (2035.5); an interim analysis could come earlier but none is guided. So on these inputs the use has almost no protected sales: the adjuvant trial is worth running only if a term extension or later patents hold, and its cost is kept because the company is running it. Even with the full extension to 2040.6 the line would be worth about -$2M if approval were certain. A new seven-year orphan exclusivity for this use could block a generic label for adjuvant use until about 2042, but generic darovasertib sold for the metastatic use could still be substituted, so I do not extend the date. With exclusivity two years shorter for every line (darovasertib 2033.6, IDE849 2039.6): $10.93 a share.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 47,
+   "posRationale": "Base rate for a cancer drug in Phase 3 is 45 to 48 in the peer records (CELC, BCAX, IMRX, ORIC, RLAY); I start from 47. Up: the combination works in metastatic disease in a randomized trial (hazard ratio 0.42), single-agent darovasertib shrank 80% of primary tumours before surgery (OptimUM-09), and more than 90% of tumours carry the GNAQ or GNA11 mutation that the drug targets. Down: no randomized data in the adjuvant setting; the effect on metastases that cannot yet be seen is untested, and metastasis-free survival at 15 months was 79.7% in the enucleation cohort of OptimUM-09 without a control arm; 12 months of a combination with diarrhoea in more than 80% of patients and a dose intensity of 77% for crizotinib may not be completed by patients without symptoms; open label against observation; the trial runs about eight years and the FDA's feedback on its design was not disclosed. I put approval at 35%, near IMRX's atebimetinib (36%) and below ORIC's rinzimetostat (38%), both in Phase 3 without randomized data in the setting. The next decisive event is the relapse-free survival readout (40%), with approval after a positive readout at 87.5%: 40% x 87.5% = 35%. On the registry dates the line is worth less than its cost even if approval were certain (-$29M), because a launch about mid-2035 comes as the compound patent expires; it stands on those dates. A launch in 2032 after an interim analysis would make the company worth $11.47 a share, or $11.62 if approval were also certain, and $12.29 with a 2032 launch and the full term extension.",
+   "keyTrial": "OptimUM-11 (NCT07804186): randomized, open-label Phase 3; about 450 patients with high-risk (AJCC stage II or III) primary uveal melanoma within 120 days of local therapy, regardless of HLA; darovasertib with crizotinib for 12 months against observation, 1:1; primary endpoint relapse-free survival by blinded review; secondary metastasis-free, overall and melanoma-specific survival; start 4 Sep 2026, primary completion March 2034.",
+   "efficacy": "No adjuvant data. Neoadjuvant single agent (OptimUM-09, 116 to 119 patients): about 80% had some tumour shrinkage and 57.8% shrank by 20% or more; 57% of patients who would have needed enucleation kept the eye; metastasis-free survival at 15 months 86.3% (79.7% in the enucleation cohort, 94.4% in the plaque cohort), without a control arm.",
+   "safety": "The metastatic combination's profile applies (see the metastatic line). Neoadjuvant single agent: diarrhoea 64%, nausea 58%, fatigue 33%; serious treatment-related events 6.0%; dose changes 10%; discontinuations 9%.",
+   "evidenceGaps": "No randomized adjuvant data and no interim analysis plan disclosed; Servier's share of the trial cost is not disclosed; the FDA's view of relapse-free survival as an approval endpoint in this disease is not stated; the share of primary tumours that are stage II or III and the US count of eligible patients were not found. The $50M of remaining cost may be light for an eight-year trial of about 450 patients (registry: started 4 Sep 2026, primary completion March 2034).",
+   "nextCatalyst": "Enrolment of OptimUM-11 (no date guided); relapse-free survival readout about 2034 on the registry.",
+   "competition": "No drug is approved before or after surgery for uveal melanoma (IDEAYA). Kimmtrak is being tested after surgery in HLA-A*02:01-positive patients (ATOM, EORTC, about 290 patients, enrolling). Aura's bel-sar (Phase 3 CoMpass, topline second half of 2027) treats small early tumours inside the eye, an earlier and different group.",
+   "categoryName": "Adjuvant uveal melanoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Observation (standard), tebentafusp adjuvant (ATOM, Phase 3, HLA-A*02:01-positive only), bel-sar (Aura, Phase 3, early choroidal melanoma).",
+   "risks": [
+    "Relapse-free survival does not improve, or improves without a survival benefit the FDA accepts",
+    "Patients without symptoms stop a toxic 12-month combination early",
+    "The readout comes too late for meaningful sales before generics",
+    "Kimmtrak succeeds in ATOM and takes HLA-positive patients"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07804186 (OptimUM-11)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07804186"
+    },
+    {
+     "name": "IDEAYA Q3 2026 results and business update (OptimUM-10 closed, OptimUM-11 design)",
+     "date": "2026.11.03",
+     "url": "https://ir.ideayabio.com/2026-11-03-IDEAYA-Biosciences-Reports-Financial-Results-for-the-Third-Quarter-2026-and-Provides-a-Business-Update"
+    },
+    {
+     "name": "IDEAYA and Servier release: darovasertib data at ESMO 2026 (OptimUM-09)",
+     "date": "2026.10.19",
+     "url": "https://ir.ideayabio.com/2026-10-19-IDEAYA-Biosciences-and-Servier-Announce-Data-From-Three-Clinical-Trials-at-ESMO-2026-Supporting-the-Potential-of-Darovasertib-to-Become-a-Foundational-New-Therapy-for-Patients-Across-the-Treatment-Journey-of-Uveal-Melanoma"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05907954 (OptimUM-09)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT05907954"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07015190 (OptimUM-10, closing)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07015190"
+    },
+    {
+     "name": "Immunocore Q3 2026 results release (adjuvant-eligible patients, ATOM)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001671927/000167192726000034/pressrelease-q32026.htm"
+    },
+    {
+     "name": "Quartr summary of IDEAYA at the Stifel Targeted Oncology Forum (secondary source)",
+     "date": "2026.05.19",
+     "url": "https://quartr.com/events/ideaya-biosciences-inc-idya-stifel-2026-targeted-oncology-virtual-forum_FkPPFHuW"
+    }
+   ]
+  },
+  {
+   "id": "ide849-previously-treated-sclc",
+   "drug": "IDE849",
+   "brand": "none yet",
+   "codes": "SHR-4849",
+   "indication": "Extensive-stage small-cell lung cancer after earlier treatment, starting with patients previously treated with tarlatamab",
+   "modality": "antibody-drug conjugate",
+   "target": "DLL3",
+   "mechanism": "An antibody against DLL3, a protein on the surface of most small-cell lung cancers and neuroendocrine carcinomas and rare on normal cells, joined to a topoisomerase-1 inhibitor that kills the cell once the conjugate is taken in. Given by infusion every three weeks.",
+   "stage": "Phase 1",
+   "stageDetail": "Taken at the stage it stands today: IDEAYA's global Phase 1/2 (NCT07174583, started Oct 2025, 262 planned) is in dose escalation and combination parts and has reported safety only; Hengrui's Phase 1 in China reported efficacy at ESMO 2026. The registrational Phase 3 in about 400 patients after tarlatamab (1:1 against topotecan or amrubicin per Targeted Oncology, or investigator's choice per the company; response rate by blinded review for accelerated approval, survival for full approval) was to start by the end of 2026 and had not been announced as started on 9 Dec 2026. The FDA's Type C feedback (31 Aug 2026 for this trial) aligned on that design; the company calls the FDA's feedback preliminary and non-binding. The Phase 3 dose (2.4 or 3.5 mg/kg) is not chosen, and the company has said that could delay the start. Front-line combinations with durvalumab or IDE161 are being designed.",
+   "designations": "None found.",
+   "rights": "Exclusive licence from Jiangsu Hengrui (Dec 2024) for all countries outside Greater China: $75.0M paid up front and $2.0M on the first patient dosed (Oct 2025); up to $198.0M more of development and regulatory milestones and sales milestones (up to $1.045B in all); royalties from the mid-single to the low-double digits on sales outside Greater China; IDEAYA may end it at will. AstraZeneca supplies durvalumab for the combination arm.",
+   "econType": "owned",
+   "netMarginPct": 37,
+   "econNote": "My estimates. US, about 72% of sales: 55% (an antibody-drug conjugate costs more to make than a pill, about 8% of sales, and a thoracic-oncology field force separate from the darovasertib team). Outside the US and Greater China, about 28%: 30%, through a partner or at lower European and Japanese prices (no plan stated). Blended 0.72 x 55 + 0.28 x 30 = 39.6 + 8.4 = 48%, less a Hengrui royalty I take at 10% (mid-single to low-double digits; at these sales the middle of the range) = 38%; I use 37% because the cost of making a conjugate at small scale could be above the 8% assumed. Zai Lab's record uses 50% for its wholly owned DLL3 conjugate (60% less a 10% royalty); mine is lower because IDEAYA must also cover sales outside the US. At half the royalty (5%) the margin is 42% and the value $11.61 a share; at twice (20%) it is 27% and $11.15.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate of worldwide sales outside Greater China in the peak year if approved. US: about 229,410 new lung cancers expected in 2026, about 13% small-cell = about 29,800, about 70% extensive stage; the first draft used the tracker's Zai Lab figure of about 12,000 US patients a year treated in second line or later (the fact files give no count of second-line or post-tarlatamab patients); the second check judged that generous against about 20,900 extensive-stage cases a year (low confidence) and the peak is cut to the cautious $400M, which at the same share and price implies about 9,500 US patients treated after first line. What Imdelltra leaves: tarlatamab sold $627M in 2025 and $406M in Q3 2026 alone, has full approval in second line and, with durvalumab, improved survival as first-line maintenance (21.1 against 12.7 months), so most patients will have had it before second line; that creates the post-tarlatamab group IDE849's first Phase 3 targets, where topotecan (responses in 17% to 22%) and lurbinectedin are the options, but it also means IDE849 must work after a DLL3 drug has failed. I assume IDE849 reaches 20% of second-line and later patients by about 2035 (about 1,900 US patients a year), against lurbinectedin, ifinatamab deruxtecan if its Phase 3 succeeds, Zai Lab's DLL3 conjugate, which aims at first line, and DLL3 T-cell engagers. Price: about $150,000 net per course (about six months at about $25,000 a month, below Imdelltra's $391,500 a year WAC); the Zai Lab record uses $90,000 a course without a build; at Imdelltra's list price that buys under three months, against the 6.8-month median progression-free survival reported for IDE849, so this record keeps $150,000 for about six months and the two records differ on price. US: 1,900 x $150,000 = $285M. Europe and Japan at about 40% of the US figure: about $115M. Total about $400M (the first draft had $500M; at $1B the model value would be $12.75 a share). Against the evidence: Zepzelca, the second-line chemotherapy-class drug, levelled off at about $300M a year ($320.3M in 2024, $307M in 2025) before its first-line label, and Imdelltra reached $627M in its first full year; no published estimate for IDE849 was found. A first-line approval, which no trial yet tests, would be upside and is not counted.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 5,
+   "loeYear": 2041.6,
+   "loeBasis": "Twelve years of US reference-product exclusivity for a biologic from the first approval, which I now assume in neuroendocrine carcinoma about early 2030; the date is kept at the first draft's 2041.6 (2029.6 + 12), a few months earlier than 12 years from the later approval (about 2042.2, which would give $11.48 a share). Patent applications on the compound exist but no expiry is given (10-K). Medicare can set a price for a biologic from the thirteenth year after approval (about 2043), after this date. Timeline (my estimate, moved half a year later by the second check because neither registrational trial has started and the dose is not chosen): the Phase 3 starts about mid-2027 and enrols 400 patients over about two years; an interim response analysis by blinded review about mid-2029, a filing about late 2029, priority review and accelerated approval about mid-2030, launch mid-2030 (2030.5). Nothing in this timeline has been agreed with the FDA beyond the trial design.",
+   "remainingDevCostUSDm": 175,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate from Phase 1 is about 10% (rnpv-daily-prompt.md); the written rule for a positive early result moves the figure about halfway toward the Phase 3 base rate, which the rule sets at 60%, by at most 25 points: 10 + 25 = 35% (the first draft said about 28, using the peer records' 47 as the Phase 3 base). Up: 101 previously treated small-cell patients in China with confirmed responses in 54.5% (60.8% in second line, 65.4% with brain metastases), median survival 17.4 months in second line against 13.6 months for tarlatamab in its Phase 3 (different trials and patients); DLL3 is validated as a target by tarlatamab's approval and survival benefit; an FDA-reviewed design with an accelerated-approval endpoint. Down: single-arm data from China only, 78.6% previously treated with immunotherapy but almost none with tarlatamab, while the Phase 3 enrols patients after tarlatamab; no efficacy yet from IDEAYA's own trial and the dose not chosen; grade 3 or worse treatment-related events in 59.8% (33.3% at 2.4 mg/kg), serious events in 21.3%, lung inflammation in 7.4% and one treatment-related death; the earlier DLL3 conjugate Rova-T failed two Phase 3 trials (a different payload); the FDA judged ifinatamab deruxtecan's Phase 2 insufficient for accelerated approval in the same disease in September 2026; the FDA's feedback is non-binding. I put approval at 25%, below the rule's 35%, on the tracker's peer lines with single-arm data and a Phase 3 planned: ORIC's enozertinib (25%, Phase 2) and Verastem's VS-7375 in lung cancer (25%, Phase 2); at 35% the value would be $11.51 a share. It is above Nurix's bexobrutideg combinations (15%, Phase 1), and well below the Zai Lab record's 50% for its DLL3 conjugate in second line, which counts that trial as Phase 3 already. The next catalyst is IDEAYA's global Phase 1/2 data at the end of 2026 or early 2027 (60% that they support the Chinese data in Western patients; approval after that at about 42%: 60% x 41.7% = 25%).",
+   "keyTrial": "Hengrui Phase 1 in China (ESMO 2026 poster 3815P; registry number not given): 122 patients at 1.8 mg/kg or more every three weeks (103 small-cell, 19 other neuroendocrine carcinoma), median follow-up 12.1 months, data cut 21 Aug 2026. IDEAYA global Phase 1/2 (NCT07174583): escalation alone and with durvalumab or IDE161, then expansion in small-cell lung cancer, neuroendocrine carcinoma and other DLL3-positive tumours; 262 planned. Planned registrational Phase 3: about 400 patients after tarlatamab, 1:1.",
+   "efficacy": "Hengrui Phase 1, previously treated small-cell (n=101): response 68.3%, confirmed 54.5%; second line (n=51): confirmed 60.8%, median progression-free survival 6.9 months, median survival 17.4 months (9.9 to not reached); third line (n=34): confirmed 50.0%; brain metastases (n=26): confirmed 65.4%; all previously treated: median progression-free survival 6.8 months, median survival 14.7 months (11.9 to 18.3). The second- and third-line counts add to 85 of 101; the rest are not explained.",
+   "safety": "Hengrui Phase 1 (n=122): grade 3 or worse treatment-related events 59.8%, mostly blood counts (33.3% at 2.4 mg/kg); serious treatment-related events 21.3%; dose reductions 18.9%; discontinuations 2.5%; one treatment-related death (pneumonia); interstitial lung disease grade 1 to 2 in 6.6% and grade 3 or worse in 0.8%. IDEAYA's global trial: grade 3 or worse treatment-related events 5% at 2.4 mg/kg (1 of 20) and 22.2% at 3.5 mg/kg (4 of 18); maximum tolerated dose 4.2 mg/kg.",
+   "evidenceGaps": "No efficacy data outside China and none after tarlatamab; no randomized data; the Phase 3 dose, comparator details and start date not confirmed; the Hengrui registry number; any FDA designation; IDE849's patent expiry; the split of Hengrui's milestones by event.",
+   "nextCatalyst": "IDEAYA's global Phase 1/2 data at the end of 2026 or early 2027; Phase 3 start targeted by the end of 2026.",
+   "competition": "Imdelltra (tarlatamab, Amgen; DLL3 T-cell engager) is approved in second line (median survival 13.6 against 8.4 months on chemotherapy, response 35%) and improved survival as first-line maintenance with durvalumab; it sold $627M in 2025 and $406M in Q3 2026. Zepzelca (lurbinectedin, Jazz) in second line and first-line maintenance. Zai Lab's zocilurtatug pelitecan (DLL3 conjugate) starts a front-line Phase 3 about the end of 2026 and has Fast Track in extrapulmonary neuroendocrine carcinoma. Others: obrixtamig (Boehringer), gocatamig (Merck and Daiichi Sankyo), alveltamig (Zelgen, pivotal in China), Roche's RG6810 conjugate; ifinatamab deruxtecan (B7-H3) is in Phase 3 after its accelerated filing was withdrawn.",
+   "categoryName": "Small-cell lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Imdelltra (tarlatamab), Zepzelca (lurbinectedin), topotecan, amrubicin, zocilurtatug pelitecan (Zai Lab, Phase 3), ifinatamab deruxtecan (Daiichi Sankyo and Merck, Phase 3), obrixtamig (Boehringer Ingelheim, Phase 2), gocatamig (Merck and Daiichi Sankyo, Phase 1/2).",
+   "risks": [
+    "Responses are much lower after tarlatamab than in the mostly tarlatamab-naive Chinese patients",
+    "Blood-count toxicity or lung inflammation forces a lower dose and weaker activity",
+    "The FDA does not accept an accelerated approval on response rate, as with ifinatamab deruxtecan",
+    "Zai Lab's DLL3 conjugate wins first line and DLL3 T-cell engagers crowd later lines"
+   ],
+   "sources": [
+    {
+     "name": "IDEAYA release: IDE849 updated Phase 1 results at ESMO 2026",
+     "date": "2026.10.23",
+     "url": "https://ir.ideayabio.com/2026-10-23-IDE849-SHR-4849-DLL3-TOP1-ADC-Updated-Phase-1-Results-at-ESMO-2026-Demonstrates-Promising-Anti-Tumor-Activity-and-Preliminary-Overall-Survival-Results-in-Relapsed-Small-Cell-Lung-Cancer-and-Neuroendocrine-Carcinomas"
+    },
+    {
+     "name": "IDEAYA release: FDA Type C meetings on IDE849 registrational designs",
+     "date": "2026.11.16",
+     "url": "https://ir.ideayabio.com/2026-11-16-IDEAYA-Biosciences-Announces-Successful-US-FDA-Type-C-Meeting-on-Phase-2-3-Registrational-Trial-Designs-to-Support-Potential-Accelerated-and-Full-Approval-for-IDE849,-a-Potential-Best-in-Class-DLL3-TOP1-ADC,-in-Neuroendocrine-Carcinomas"
+    },
+    {
+     "name": "Targeted Oncology: Type C meeting supports Phase 3 design in ES-SCLC",
+     "date": "2026.09.01",
+     "url": "https://www.targetedonc.com/view/fda-type-c-meeting-supports-phase-3-design-for-dll3-targeted-adc-in-es-sclc"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07174583 (IDE849 global Phase 1/2)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07174583"
+    },
+    {
+     "name": "pharmaphorum: DLL3 drugs at ESMO 2026 (Boehringer, Zai Lab, IDEAYA)",
+     "date": "2026.10.24",
+     "url": "https://pharmaphorum.com/news/esmo26-boehringer-zai-and-ideaya-showcase-dll3-drugs"
+    },
+    {
+     "name": "American Cancer Society: lung cancer key statistics",
+     "date": "2026.01.13",
+     "url": "https://www.cancer.org/cancer/types/lung-cancer/about/key-statistics.html"
+    },
+    {
+     "name": "OnCLive: DeLLphi-304 extended follow-up (tarlatamab)",
+     "date": "2026.10.26",
+     "url": "https://www.onclive.com/view/extended-dellphi-304-follow-up-durable-survival-tarlatamab-previously-treated-sclc"
+    },
+    {
+     "name": "AJMC: tarlatamab plus durvalumab as first-line maintenance (DeLLphi-305; search summary)",
+     "date": "2026.11.12",
+     "url": "https://www.ajmc.com/view/tarlatamab-plus-durvalumab-cuts-risk-of-death-by-58-as-first-line-maintenance-in-es-sclc"
+    },
+    {
+     "name": "Amgen 2025 results (Imdelltra sales)",
+     "date": "2026.02.03",
+     "url": "https://investors.amgen.com/news-releases/news-release-details/amgen-reports-fourth-quarter-and-full-year-2025-financial"
+    },
+    {
+     "name": "StreetInsider copy of Amgen Q3 2026 results (Imdelltra $406M; secondary source)",
+     "date": "2026.11.04",
+     "url": "https://www.streetinsider.com/PRNewswire/AMGEN+REPORTS+THIRD+QUARTER+2026+FINANCIAL+RESULTS/27281452.html"
+    },
+    {
+     "name": "Prime Therapeutics: Imdelltra WAC (search summary)",
+     "date": "2024.06.01",
+     "url": "https://www.primetherapeutics.com/oncology-insights-transformative-treatment-for-small-cell-lung-cancer"
+    },
+    {
+     "name": "Jazz Pharmaceuticals 2025 results (Zepzelca sales)",
+     "date": "2026.02.24",
+     "url": "https://investor.jazzpharma.com/news-releases/news-release-details/jazz-pharmaceuticals-announces-full-year-and-fourth-quarter-2025"
+    },
+    {
+     "name": "OnCLive: ifinatamab deruxtecan BLA withdrawn in ES-SCLC (search summary)",
+     "date": "2026.09.25",
+     "url": "https://www.onclive.com/view/ifinatamab-deruxtecan-bla-voluntarily-withdrawn-in-previously-treated-extensive-stage-sclc"
+    },
+    {
+     "name": "AbbVie: Rova-T programme discontinued",
+     "date": "2019.08.29",
+     "url": "https://news.abbvie.com/2019-08-29-AbbVie-Discontinues-Rovalpituzumab-Tesirine-Rova-T-Research-and-Development-Program"
+    },
+    {
+     "name": "IDEAYA 10-Q for the quarter ended 30 Sep 2026 (Hengrui licence terms)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526445294/R18.htm"
+    }
+   ]
+  },
+  {
+   "id": "ide849-neuroendocrine-carcinoma",
+   "drug": "IDE849",
+   "brand": "none yet",
+   "codes": "SHR-4849",
+   "indication": "Previously treated high-grade neuroendocrine carcinoma (gastroenteropancreatic first, then lung large-cell)",
+   "modality": "antibody-drug conjugate",
+   "target": "DLL3",
+   "mechanism": "The same DLL3 antibody-drug conjugate; DLL3 is found on most neuroendocrine carcinomas as well as small-cell lung cancer.",
+   "stage": "Phase 1",
+   "stageDetail": "Taken at the stage it stands today: data come from 19 patients in Hengrui's Phase 1 in China. After two Type C meetings the company plans a single-arm cohort of about 90 previously treated gastroenteropancreatic patients inside the global Phase 1/2 (confirmed response by blinded review, supported by duration, at 2.4 and 3.5 mg/kg) to support accelerated approval, and a randomized Phase 3 in gastroenteropancreatic and lung large-cell carcinoma (progression-free survival for accelerated and survival for full approval; comparator and size not disclosed), which the FDA expects to be well under way or fully enrolled when the single-arm cohort reports. Both were to start by the end of 2026. The company calls the FDA's feedback preliminary and non-binding.",
+   "designations": "None found.",
+   "rights": "As for the small-cell line: licensed from Hengrui outside Greater China, with the milestones and royalty described there.",
+   "econType": "owned",
+   "netMarginPct": 37,
+   "econNote": "The same build as the small-cell line: US 72% at 55%, elsewhere 28% at 30%, less a 10% Hengrui royalty = about 37%; the same field force would call on oncologists treating both cancers.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate, worldwide outside Greater China, if approved. Patients: the tracker's Zai Lab record counts 4,000 to 5,000 previously treated extrapulmonary neuroendocrine carcinoma patients a year in the US; lung large-cell neuroendocrine carcinoma adds to that (no count found). No drug is approved for these patients after first-line platinum. I assume IDE849 reaches about 20% of about 4,500 (about 900 patients a year), behind Zai Lab's DLL3 conjugate, which has Fast Track here and is further along: 900 x $150,000 a course = $135M in the US, plus about $65M in Europe and Japan = about $200M. The Zai Lab record has $250M for its drug in the extrapulmonary group alone at $90,000 a course; the patient counts are the same and the difference is share and price. No published estimate found. These patients are separate from the small-cell line; none is counted twice.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.2,
+   "yearsToPeak": 5,
+   "loeYear": 2041.6,
+   "loeBasis": "Twelve years of US biologic exclusivity from this first approval, now assumed about early 2030; kept at 2041.6 (see the small-cell line). Timeline (my estimate, moved later by the second check because neither registrational trial has started and the dose is not chosen): the single-arm cohort starts about mid-2027 after the dose is chosen, enrols about 90 patients in about a year, reports confirmed response with six months of follow-up about mid-2029, filing about mid-2029 with the Phase 3 under way, priority review and accelerated approval about early 2030, launch 2030.2. None of this is agreed beyond the FDA's non-binding feedback.",
+   "remainingDevCostUSDm": 103,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 41,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate from Phase 1 is about 10%. Up: confirmed responses in 7 of 19 (36.8%), disease control in 84.2%, median progression-free survival 7.0 months and survival at nine months of 82.4%, in a setting with no approved drug; an FDA-reviewed single-arm route to accelerated approval. Down: 19 patients in China, mixed tumour types; the 36.8% confirmed rate is about the bar a single-arm filing must clear; the dose is not set; Zai Lab's DLL3 conjugate is ahead with Fast Track (the Zai Lab record gives it 55% on 60 patients with 40% responses); the toxicity seen in small-cell applies. I put approval at 15% (second check; the first draft had 20%): nineteen patients of mixed tumour types and a dose not yet set, below the small-cell line (smaller and less mature data) and well below the Zai Lab record's 55%, which counts its trial as Phase 3. Next catalyst: the global trial's first data and the start of the single-arm cohort, at 41%, set so that the first draft's link between the two figures still holds: it had 20% after 55%, or about 36.4% for approval after a good first readout, and 41% x 36.6% = 15%. The line is negative at these odds (-$11M) because the risk-weighted development cost exceeds the weighted sales; with approval certain it would be worth about $106M before risk, so it stands.",
+   "keyTrial": "Hengrui Phase 1 in China: 19 patients with neuroendocrine carcinoma other than small-cell lung cancer at 1.8 mg/kg or more. Planned: a single-arm cohort of about 90 gastroenteropancreatic patients in NCT07174583, and a randomized Phase 3 in gastroenteropancreatic and lung large-cell carcinoma.",
+   "efficacy": "Hengrui Phase 1, other neuroendocrine carcinoma (n=19): response 52.6%, confirmed 36.8%; disease control 84.2%; median progression-free survival 7.0 months; survival at nine months 82.4%.",
+   "safety": "As for the small-cell line: grade 3 or worse treatment-related events 59.8% of 122 patients, mostly blood counts; one treatment-related death; interstitial lung disease in 7.4% of all grades.",
+   "evidenceGaps": "No data outside China; 19 patients; the Phase 3 comparator and size; the dose; US patient counts for lung large-cell carcinoma.",
+   "nextCatalyst": "Start of the single-arm cohort and the randomized Phase 3, targeted by the end of 2026; the global trial's first data at the end of 2026 or early 2027.",
+   "competition": "No approved drug after first-line platinum. Zai Lab's zocilurtatug pelitecan has Fast Track in previously treated extrapulmonary neuroendocrine carcinoma (May 2026); Boehringer's obrixtamig is in Phase 2 in second-line neuroendocrine carcinoma (DAREON-5); tarlatamab is not approved here.",
+   "categoryName": "Neuroendocrine carcinoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Chemotherapy after platinum (no approved drug), zocilurtatug pelitecan (Zai Lab, Phase 3), obrixtamig (Boehringer Ingelheim, Phase 2).",
+   "risks": [
+    "The single-arm cohort's confirmed response rate falls below what the FDA accepts for accelerated approval",
+    "Zai Lab reaches the market first",
+    "The randomized Phase 3 is not far enough along when the single-arm cohort reports"
+   ],
+   "sources": [
+    {
+     "name": "IDEAYA release: FDA Type C meetings on IDE849 registrational designs",
+     "date": "2026.11.16",
+     "url": "https://ir.ideayabio.com/2026-11-16-IDEAYA-Biosciences-Announces-Successful-US-FDA-Type-C-Meeting-on-Phase-2-3-Registrational-Trial-Designs-to-Support-Potential-Accelerated-and-Full-Approval-for-IDE849,-a-Potential-Best-in-Class-DLL3-TOP1-ADC,-in-Neuroendocrine-Carcinomas"
+    },
+    {
+     "name": "IDEAYA release: IDE849 updated Phase 1 results at ESMO 2026",
+     "date": "2026.10.23",
+     "url": "https://ir.ideayabio.com/2026-10-23-IDE849-SHR-4849-DLL3-TOP1-ADC-Updated-Phase-1-Results-at-ESMO-2026-Demonstrates-Promising-Anti-Tumor-Activity-and-Preliminary-Overall-Survival-Results-in-Relapsed-Small-Cell-Lung-Cancer-and-Neuroendocrine-Carcinomas"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07174583 (IDE849 global Phase 1/2)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT07174583"
+    },
+    {
+     "name": "pharmaphorum: DLL3 drugs at ESMO 2026 (Boehringer, Zai Lab, IDEAYA)",
+     "date": "2026.10.24",
+     "url": "https://pharmaphorum.com/news/esmo26-boehringer-zai-and-ideaya-showcase-dll3-drugs"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "IDEAYA 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526445294/idya-20260930.htm"
+  },
+  {
+   "name": "IDEAYA 10-Q Q3 2026: common stock and pre-funded warrants note",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526445294/R16.htm"
+  },
+  {
+   "name": "IDEAYA 10-Q Q3 2026: stock compensation note (options)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526445294/R17.htm"
+  },
+  {
+   "name": "IDEAYA 10-Q Q3 2026: licence and collaboration agreements note",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526445294/R18.htm"
+  },
+  {
+   "name": "IDEAYA 10-Q Q3 2026: revenue note (Servier performance obligations)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526445294/R19.htm"
+  },
+  {
+   "name": "IDEAYA 10-Q Q3 2026: research cost by programme",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526445294/R59.htm"
+  },
+  {
+   "name": "IDEAYA Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526444225/idya-ex99_1.htm"
+  },
+  {
+   "name": "IDEAYA Q3 2026 results and business update (company site)",
+   "date": "2026.11.03",
+   "url": "https://ir.ideayabio.com/2026-11-03-IDEAYA-Biosciences-Reports-Financial-Results-for-the-Third-Quarter-2026-and-Provides-a-Business-Update"
+  },
+  {
+   "name": "IDEAYA Q2 2026 results and business update",
+   "date": "2026.08.04",
+   "url": "https://ir.ideayabio.com/2026-08-04-IDEAYA-Biosciences-Reports-Second-Quarter-2026-Financial-Results-and-Provides-Business-Update"
+  },
+  {
+   "name": "IDEAYA Q1 2026 results and business update",
+   "date": "2026.05.05",
+   "url": "https://ir.ideayabio.com/2026-05-05-IDEAYA-Biosciences-Reports-First-Quarter-2026-Financial-Results-and-Provides-Business-Update"
+  },
+  {
+   "name": "IDEAYA 2025 results release (8-K exhibit)",
+   "date": "2026.02.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526052741/idya-ex99_1.htm"
+  },
+  {
+   "name": "IDEAYA 10-K for 2025",
+   "date": "2026.02.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526054533/idya-20251231.htm"
+  },
+  {
+   "name": "IDEAYA 10-K for 2025: income tax note",
+   "date": "2026.02.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526054533/R17.htm"
+  },
+  {
+   "name": "8-K: 2026 corporate objectives",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526009653/d93674d8k.htm"
+  },
+  {
+   "name": "8-K: June 2026 offering closed (underwriting agreement)",
+   "date": "2026.06.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526265833/d110954d8k.htm"
+  },
+  {
+   "name": "8-K: Servier licence of darovasertib outside the US",
+   "date": "2025.09.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312525193238/d800731d8k.htm"
+  },
+  {
+   "name": "8-K: GSK notice of termination of the 2020 collaboration",
+   "date": "2025.12.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312525317541/d800445d8k.htm"
+  },
+  {
+   "name": "8-K: Roche collaboration on IDE892",
+   "date": "2026.06.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526254476/d53214d8k.htm"
+  },
+  {
+   "name": "8-K: annual meeting votes and board roles",
+   "date": "2026.06.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676725/000119312526279427/d39019d8k.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for IDEAYA (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001676725.json"
+  },
+  {
+   "name": "IDEAYA release: FDA accepts the darovasertib NDA with priority review",
+   "date": "2026.11.30",
+   "url": "https://ir.ideayabio.com/2026-11-30-IDEAYA-Biosciences-Announces-FDA-Acceptance-of-New-Drug-Application-for-Darovasertib-in-Combination-with-Crizotinib-for-Patients-with-Metastatic-Uveal-Melanoma"
+  },
+  {
+   "name": "IDEAYA and Servier release: OptimUM-02 positive topline results",
+   "date": "2026.04.13",
+   "url": "https://media.ideayabio.com/2026-04-13-IDEAYA-Biosciences-and-Servier-Announce-Positive-Topline-Results-from-Phase-2-3-Registrational-Trial-OptimUM-02-of-Darovasertib-in-Combination-with-Crizotinib-in-First-line-HLA-A-02-01-Negative-Metastatic-Uveal-Melanoma"
+  },
+  {
+   "name": "IDEAYA and Servier release: OptimUM-02 complete data at ASCO",
+   "date": "2026.06.01",
+   "url": "https://media.ideayabio.com/2026-06-01-IDEAYA-Biosciences-and-Servier-Provide-Complete-Data-from-Phase-2-3-Registrational-OptimUM-02-Trial-of-the-Darovasertib-Combination-in-First-Line-HLA-A2-01-Negative-Metastatic-Uveal-Melanoma-in-a-Late-Breaking-Oral-Presentation-at-ASCO"
+  },
+  {
+   "name": "IDEAYA and Servier release: darovasertib data at ESMO 2026",
+   "date": "2026.10.19",
+   "url": "https://ir.ideayabio.com/2026-10-19-IDEAYA-Biosciences-and-Servier-Announce-Data-From-Three-Clinical-Trials-at-ESMO-2026-Supporting-the-Potential-of-Darovasertib-to-Become-a-Foundational-New-Therapy-for-Patients-Across-the-Treatment-Journey-of-Uveal-Melanoma"
+  },
+  {
+   "name": "IDEAYA release: IDE849 updated Phase 1 results at ESMO 2026",
+   "date": "2026.10.23",
+   "url": "https://ir.ideayabio.com/2026-10-23-IDE849-SHR-4849-DLL3-TOP1-ADC-Updated-Phase-1-Results-at-ESMO-2026-Demonstrates-Promising-Anti-Tumor-Activity-and-Preliminary-Overall-Survival-Results-in-Relapsed-Small-Cell-Lung-Cancer-and-Neuroendocrine-Carcinomas"
+  },
+  {
+   "name": "IDEAYA release: FDA Type C meetings on IDE849 registrational designs",
+   "date": "2026.11.16",
+   "url": "https://ir.ideayabio.com/2026-11-16-IDEAYA-Biosciences-Announces-Successful-US-FDA-Type-C-Meeting-on-Phase-2-3-Registrational-Trial-Designs-to-Support-Potential-Accelerated-and-Full-Approval-for-IDE849,-a-Potential-Best-in-Class-DLL3-TOP1-ADC,-in-Neuroendocrine-Carcinomas"
+  },
+  {
+   "name": "IDEAYA release: IDE101 development candidate",
+   "date": "2026.11.15",
+   "url": "https://ir.ideayabio.com/2026-11-15-IDEAYA-Biosciences-Announces-Development-Candidate-Nomination-of-IDE101,-a-Potential-First-In-Class-Inhibitor-Targeting-CDKN2A-Deficiency-in-Solid-Tumors"
+  },
+  {
+   "name": "IDEAYA release: first patient in the IDE892 Phase 1 and MTAP pipeline update",
+   "date": "2026.03.09",
+   "url": "https://ir.ideayabio.com/2026-03-09-IDEAYA-Biosciences-Announces-First-Patient-In-for-Phase-1-Trial-of-IDE892,-a-Potential-Best-In-Class-PRMT5-Inhibitor-for-MTAP-Deleted-Solid-Tumors,-and-Provides-MTAP-and-CDKN2A-Pipeline-Update"
+  },
+  {
+   "name": "IDEAYA release: IDE397 Phase 1 expansion data (EORTC-NCI-AACR 2024)",
+   "date": "2024.10.25",
+   "url": "https://ir.ideayabio.com/2024-10-25-IDEAYA-Announces-Positive-Interim-Phase-1-Expansion-Data-of-IDE397-in-MTAP-Deletion-Urothelial-and-Lung-Cancer-as-Late-Breaker-Oral-Presentation-at-EORTC-NCI-AACR-2024"
+  },
+  {
+   "name": "IDEAYA release: IDE397 with Trodelvy in MTAP-deleted urothelial cancer",
+   "date": "2025.09.08",
+   "url": "https://ir.ideayabio.com/2025-09-08-IDEAYA-Biosciences-Announces-Positive-Data-From-Phase-1-2-Combination-Trial-of-IDE397,-a-potential-first-in-class-MAT2A-inhibitor,-and-Trodelvy-R-in-MTAP-Deletion-Urothelial-Cancer"
+  },
+  {
+   "name": "IDEAYA pipeline page (footer code MAT-0035 05/26; read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://www.ideayabio.com/pipeline/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05987332 (OptimUM-02)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT05987332"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07804186 (OptimUM-11)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07804186"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07015190 (OptimUM-10)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07015190"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05907954 (OptimUM-09)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT05907954"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07174583 (IDE849 global Phase 1/2)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07174583"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04794699 (IDE397 Phase 1)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT04794699"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07277413 (IDE892 Phase 1)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07277413"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05787587 (IDE161 Phase 1)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT05787587"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07503808 (IDE034 Phase 1)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07503808"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07540572 (IDE574 Phase 1)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07540572"
+  },
+  {
+   "name": "OptimUM-01 first-line results, Journal of Clinical Oncology",
+   "date": "2026.10.28",
+   "url": "https://doi.org/10.1200/JCO-26-00802"
+  },
+  {
+   "name": "OncLive: FDA accepts NDA for darovasertib plus crizotinib",
+   "date": "2026.11.30",
+   "url": "https://www.onclive.com/view/fda-accepts-nda-grants-priority-review-to-darovasertib-plus-crizotinib-in-metastatic-uveal"
+  },
+  {
+   "name": "Clinical Trials Arena (GlobalData): darovasertib at ASCO 2026 and consensus sales",
+   "date": "2026.06.05",
+   "url": "https://www.clinicaltrialsarena.com/analyst-comment/asco-2026-darovasertib-metastatic-uveal-melanoma/"
+  },
+  {
+   "name": "BioSpace: OptimUM-02 results, Leerink and Truist peak estimates",
+   "date": "2026.04.13",
+   "url": "https://www.biospace.com/drug-development/ideaya-and-serviers-eye-cancer-drug-heads-to-fda-after-delivering-best-in-class-efficacy"
+  },
+  {
+   "name": "Quartr summary of IDEAYA at the Stifel Targeted Oncology Forum (secondary source)",
+   "date": "2026.05.19",
+   "url": "https://quartr.com/events/ideaya-biosciences-inc-idya-stifel-2026-targeted-oncology-virtual-forum_FkPPFHuW"
+  },
+  {
+   "name": "Rossi et al., Uveal melanoma metastasis, Cancers",
+   "date": "2021.11.13",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8616038"
+  },
+  {
+   "name": "Immunocore Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001671927/000167192726000034/pressrelease-q32026.htm"
+  },
+  {
+   "name": "Immunocore 2025 results release (Kimmtrak $400.0M)",
+   "date": "2026.02.26",
+   "url": "https://www.biospace.com/press-releases/immunocore-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-a-business-update"
+  },
+  {
+   "name": "Inside Precision Medicine: Kimmtrak approval, US cases and launch price",
+   "date": "2022.01.26",
+   "url": "https://www.insideprecisionmedicine.com/topics/oncology/oncologics/immunocores-kimmtrak-for-unresectable-or-metastatic-uveal-melanoma-gets-fda-approval/"
+  },
+  {
+   "name": "OnCLive: uveal melanoma T-cell receptor strategies at SITC 2026",
+   "date": "2026.11.17",
+   "url": "https://www.onclive.com/view/tcr-based-strategies-and-tolerable-combinations-begin-to-narrow-the-outcome-gap-in-uveal-melanoma"
+  },
+  {
+   "name": "Delcath Q3 2026 results (secondary copy)",
+   "date": "2026.11.09",
+   "url": "https://finviz.com/news/419283/delcath-systems-reports-70-revenue-growth-in-q3-2026-and-raises-full-year-guidance-to-115-million-117-million"
+  },
+  {
+   "name": "pharmaphorum: DLL3 drugs at ESMO 2026 (Boehringer, Zai Lab, IDEAYA)",
+   "date": "2026.10.24",
+   "url": "https://pharmaphorum.com/news/esmo26-boehringer-zai-and-ideaya-showcase-dll3-drugs"
+  },
+  {
+   "name": "Targeted Oncology: Type C meeting supports Phase 3 design in ES-SCLC",
+   "date": "2026.09.01",
+   "url": "https://www.targetedonc.com/view/fda-type-c-meeting-supports-phase-3-design-for-dll3-targeted-adc-in-es-sclc"
+  },
+  {
+   "name": "Amgen 2025 results (Imdelltra sales)",
+   "date": "2026.02.03",
+   "url": "https://investors.amgen.com/news-releases/news-release-details/amgen-reports-fourth-quarter-and-full-year-2025-financial"
+  },
+  {
+   "name": "OnCLive: DeLLphi-304 extended follow-up (tarlatamab)",
+   "date": "2026.10.26",
+   "url": "https://www.onclive.com/view/extended-dellphi-304-follow-up-durable-survival-tarlatamab-previously-treated-sclc"
+  },
+  {
+   "name": "OnCLive: vopimetostat in MTAP-deleted solid tumours",
+   "date": "2025.10.23",
+   "url": "https://www.onclive.com/view/vopimetostat-demonstrates-early-evidence-of-efficacy-in-mtap-deleted-solid-tumors"
+  },
+  {
+   "name": "OnCLive: vopimetostat plus daraxonrasib in MTAP-deleted pancreatic cancer",
+   "date": "2026.06.08",
+   "url": "https://www.onclive.com/view/vopimetostat-plus-daraxonrasib-yields-92-orr-in-mtap-deleted-ras-mutant-pancreatic-cancer"
+  },
+  {
+   "name": "KFF: orphan drugs and Medicare negotiation under the 2025 law",
+   "date": "2025.10.20",
+   "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+  },
+  {
+   "name": "White House fact sheet: Section 232 tariffs on patented pharmaceuticals",
+   "date": "2026.04.02",
+   "url": "https://whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-bolsters-national-security-and-strengthens-u-s-supply-chains-by-imposing-tariffs-on-patented-pharmaceutical-products"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com; secondary source)",
+   "date": "2026.12.02",
+   "url": "https://stockanalysis.com/stocks/idya/forecast/"
+  },
+  {
+   "name": "IBTimes AU: IDEAYA shares fall during the FDA review (Mizuho target cut)",
+   "date": "2026.11.18",
+   "url": "https://www.ibtimes.com.au/ideaya-shares-fall-darovasertib-fda-review-1878798"
+  },
+  {
+   "name": "TIKR: shares fall after the June 2026 offering (secondary source)",
+   "date": "2026.06.11",
+   "url": "https://www.tikr.com/blog/ideaya-biosciences-nasdaq-stock-crashes-10-despite-citizens-reiterating-highly-bullish-price-target-on-oncology-pipeline"
+  },
+  {
+   "name": "Google Patents, US 9,845,309 B2, Novartis, protein kinase C inhibitors (priority 6 Aug 2014; anticipated expiry 5 Aug 2035; litigation flagged in the family; read by the second check)",
+   "date": "2026.12.09",
+   "url": "https://patents.google.com/patent/US9845309B2/en"
+  },
+  {
+   "name": "NICE TA1027, tebentafusp for advanced uveal melanoma, committee discussion (HLA-A*02:01-positive around half of patients)",
+   "date": "2025.01.09",
+   "url": "https://www.nice.org.uk/guidance/TA1027/chapter/committee-discussion"
+  },
+  {
+   "name": "AJMC, considerations for use of tebentafusp (about 45% of metastatic uveal melanoma patients in the US and Europe HLA-A*02:01-positive)",
+   "date": "2026.08.04",
+   "url": "https://www.ajmc.com/view/considerations-for-use-of-tebentafusp-a-bite-approved-for-rare-high-risk-uveal-melanoma"
+  },
+  {
+   "name": "Pfizer price disclosure for Connecticut prescribers, Xalkori (list price $23,773.10 for 60 capsules; seen through a search summary)",
+   "date": "2026.03",
+   "url": "https://www.pfizer.com/ctprescribers"
+  }
+ ],
+ "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances and corporate position; drugs, trials, regulatory and patents; market and competitors) compiled that day from SEC filings and XBRL note pages on EDGAR, company releases, ClinicalTrials.gov, PubMed, other companies' filings and trade press. The most recent investor presentation (PDF only) was not read, and the session's web-search allowance ran short, so some market figures rest on search summaries and are marked so in the sources. This record replaces the quick first-pass row (model value $23.69 a share), whose inputs were not used: it treated the neoadjuvant use as filed and the metastatic use as in Phase 3, the reverse of the facts. The NDA accepted on 30 Nov 2026 is for darovasertib with crizotinib in first-line HLA-A*02:01-negative metastatic uveal melanoma (OptimUM-02), not for use before surgery; the neoadjuvant Phase 3 (OptimUM-10) was closed on 3 Nov 2026 (the registry still showed it recruiting on 9 Dec 2026); the adjuvant Phase 3 (OptimUM-11) started on 4 Sep 2026. The acceptance came after the 25 Nov price date, and this record does not anticipate the FDA's decision. Capital structure: the basic count includes the 6.43M pre-funded warrants; options are counted by an intrinsic-value method (see sharesNote); cash as reported at 30 Sep 2026, restricted cash left out, no debt. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): darovasertib first line $111M, adjuvant darovasertib -$30M, IDE849 small-cell -$5M, IDE849 neuroendocrine -$11M; drugs $64M; plus cash $1,151M = equity $1,215M; $11.45 per diluted share (-61% against $29.45). Market value $3,037M, $1,886M above cash. After costs $3.56 (-88%): the spending has a present value of $886M and the $70M raise adds 6.1M shares, counted at the model value of $11.45. Stress test $10.79 (-63%); stress test after costs $1.71 (-94%), with $137M of development on the two IDE849 lines, which the stress test drops as drugs before Phase 3, charged. At the 8 Dec close of $27.87: -59% and -87%. Sensitivities (each from val.js on a copy of the record with one input changed): the darovasertib peak sales at which the model value equals the price are about $2.87B, and at which the value after costs equals it about $4.09B ($2.64B and $3.86B at $27.87); the mean analyst target of $50 (diluted count about 110.2M at that price) would need about $6.16B. Darovasertib at half the peak ($120M) gives $10.63; at $380M (the first draft) $12.41; at $415M (Leerink) $12.65; at $500M $13.23; at $709M (GlobalData consensus) $14.66; at $800M (Truist) $15.28. Approval certain $11.68; 10 points more (98%) $11.64; 10 points less (78%) $11.27; approval failing $9.81. Launch one year later $11.14. Margin 8 points more (41%) $11.85, 8 points less (25%) $11.05. Exclusivity: with the full term extension to 2040.6 on both darovasertib lines $12.22 ($4.30 after costs), and the price would then equal the model value at about $2.02B of peak sales; at the first draft's 2039 $12.01; two years shorter (2033.6) $11.05, every line two years shorter $10.93. Servier royalty at half (8%) or twice (32%): $11.35 and $11.75; Hengrui royalty at half (5%) or twice (20%): $11.61 and $11.15. Each smaller line at zero: adjuvant $11.73, IDE849 small-cell $11.50, IDE849 neuroendocrine $11.56 (removing a negative line raises the value). If approval were certain: adjuvant $11.47 (the line itself -$29M), IDE849 small-cell $13.62 (the line $225M), IDE849 neuroendocrine $12.55 (the line $106M); adjuvant launched in 2032 after an interim analysis $11.47 ($11.62 if also certain); IDE849 small-cell at $1B of peak sales $12.75. Spending without stock compensation ($346M a year): $4.62 after costs. A raise of none or $400M: $3.10 and $5.17 after costs (shares counted at the model value of $11.45 add value per share when the value after costs before any raise is below it). Choices: darovasertib is mixed economics (sold by IDEAYA in the US, a Servier royalty elsewhere, a Novartis royalty on all sales); Hengrui's expected milestones are entered in the IDE849 development costs at their expected amounts (small-cell $35M, neuroendocrine $18M), and the engine weights them as it weights any development cost (the first draft grossed them up to $50M and $30M to offset the engine's Phase 1 weight, which the second check removed; my split of an undisclosed schedule: about $20M on starting the Phase 3 trials at 90%, about $100M on filings and approvals at about 25%, about $50M of first sales milestones at about 20%); Novartis's remaining $6.0M regulatory milestone and about half of its $20.0M of sales milestones, weighted at 90%, are about $15M of darovasertib's $65M; IDE849 is taken at Phase 1 because its registrational trials had not started, so the stress test drops it; stock compensation is counted as a cost; tax losses are not valued. Patient figures against other tracker records: the first draft took the Immunocore record's about 1,000 HLA-A*02:01-positive uveal melanoma patients a year in the US and Europe and the company's two-thirds HLA-negative to get about 2,000 HLA-negative patients; the second check used independent figures for the split (45% to 50% positive), which give about 1,100 to 1,200 HLA-negative patients, about level with the Immunocore record's positive count. Small-cell patients: the Zai Lab record's about 12,000 US patients treated in second line or later was judged generous and the IDE849 peak cut (about 9,500 implied); neuroendocrine uses its 4,000 to 5,000 previously treated extrapulmonary patients. I price IDE849 at $150,000 a course against that record's $90,000 because Imdelltra's WAC is $391,500 a year and $90,000 buys under three months at that price. The Zai Lab record gives its DLL3 conjugate 25% to 30% of second-line small-cell patients and this record gives IDE849 20%; next to Imdelltra, which holds this setting, both cannot be right, and the two records should be read together. The Aura record notes that company's 11,000 choroidal melanoma cases a year in the US and Europe look high; IDEAYA's 10,000 to 12,000 primary cases a year worldwide are not used for the adjuvant estimate, which rests on Immunocore's adjuvant-eligible count. MTAP-deleted cancers, for comparison with the Tango record: IDEAYA puts MTAP deletion at about 15% of all solid tumours, 15% to 20% of non-small cell lung cancer and up to 40% of pancreatic cancer (company figures, 9 Mar 2026; no independent figure found); on the American Cancer Society's 229,410 US lung cancers expected in 2026, about 87% of them non-small cell, that is about 30,000 to 40,000 MTAP-deleted non-small cell lung cancers a year (my arithmetic); US pancreatic counts and the share of patients tested for MTAP were not found. The Tango record uses 25% for MTAP deletion in pancreatic cancer, from an independent series, against the up to 40% cited here from the company; no line here depends on it. Programmes without a line: IDE397 (MAT2A inhibitor; New mechanisms list) at 30 mg alone gave confirmed responses in 9 of 27 MTAP-deleted urothelial and lung cancer patients (about 33%; a search summary gives about 39% of 18, probably an earlier subset) with grade 3 or worse drug-related events in about 18% (Oct 2024), and with Trodelvy in urothelial cancer responses in 3 of 9 and 4 of 7 (whether the fourth was confirmed differs between sources); the Gilead combination was deprioritised in March 2026 and the drug now goes forward only with IDE892, with no data, so there is no basis for a peak or a probability in its current use. IDE892 (MTA-cooperative PRMT5 inhibitor; on the list): Phase 1 since March 2026 (NCT07277413, 570 planned), monotherapy expansion in lung and pancreatic cancer started, maximum tolerated dose not reached, no efficacy figures; combinations with IDE397, Roche's RG6505 and Genentech's KRAS G12D inhibitor; Tango's vopimetostat (25% response alone in second-line pancreatic cancer, 82% to 92% with daraxonrasib, Phase 3 planned for the first half of 2027) and Amgen's AMG 193 are ahead. IDE161 (PARG inhibitor; on the list): Phase 1 (NCT05787587, active and not recruiting, primary completion Oct 2026) alone in BRCA or HRD tumours and with pembrolizumab in endometrial cancer, two Fast Track designations (Sep 2023), no efficacy figures published, now tested with IDE849 (NCT07174583 Part 1B); 858 Therapeutics' ETX-19477 is ahead as a single agent. IDE034 (B7-H3 and PTK7 bispecific conjugate from Biocytogen; Phase 1, data in 2027), IDE574 (KAT6 and KAT7 inhibitor; Phase 1; Pfizer's KAT6 inhibitor is in Phase 3) and IDE101 (CDK inhibitor for CDKN2A loss; IND in the first half of 2027, not yet given to people) have no data. IDE275 (WRN) and IDE705 (Pol theta), returned by GSK with effect from 9 Mar 2026, are being discontinued with strategic options under review. The costs of all of these are in the yearly spending. The neoadjuvant use of darovasertib (Breakthrough designation; in OptimUM-09, 57% of enucleation candidates kept the eye) has no line because the company now seeks a guideline listing rather than approval; any sales from it are unvalued upside, as is HLA-positive use after Kimmtrak. Policy: darovasertib holds orphan designation in uveal melanoma; under the 2025 law a drug designated and approved only for rare diseases is excluded from Medicare negotiation, so the exclusion holds for darovasertib in both modelled uses and would end if a use outside rare diseases were approved (the clock would then start at that approval); IDE849, a biologic, could be selected from the thirteenth year after approval, after its modelled exclusivity ends. The April 2026 tariff proclamation (100% on patented drugs, 15% from the EU and Japan, exemptions for companies with pricing and onshoring agreements) could reach IDE849, which comes from a Chinese partner; manufacturing sites were not found. Conflicts between the fact files, and the reading taken: dose reductions in OptimUM-02 (23.4% and 26.4%) and one grade 5 event per arm come from OnCLive while the company releases give none, so they are quoted as a trade report; registry enrolment for OptimUM-02 is 420 and a secondary headline says 435 (registry used); Biocytogen's remaining milestones are up to $395.0M in the Q3 10-Q against $400.0M in the 10-K, and its $5.0M first-patient milestone is reported paid in the 10-Q (10-Q used); Cancer Research Technology's milestones are up to GBP18.75M in the 10-Q and GBP19.5M in the 10-K (10-Q used); the Q3 10-Q research table labels a column June 2026 that sums to the Q3 2025 total (treated as Q3 2025); the IDE849 small-cell comparator is topotecan or amrubicin per Targeted Oncology and investigator's choice per the company. Share price: the shares fell 10% on 17 Nov 2026, the day after a London R&D day, and rose 9% on 24 Nov; no source explains either move. The 13 Apr 2026 rise (+8%) followed the OptimUM-02 topline and the 9 Jun fall (-11%) the offering at $27.00. Not found, and it matters: survival data and the date of the interim analysis; whether accelerated or regular approval is sought (the April topline release planned accelerated approval); a US price; Servier's European filing plan and the amounts and triggers of its milestones; the Servier cost split; the share of patients tested for HLA type or MTAP; IDE849 efficacy outside China; Hengrui's milestone schedule; analyst sales estimates after 2026; headcount after 2025; options by exercise price. Second check, 9 Dec 2026: two independent reviewers went through the draft, one on the commercial case and one on odds, timing, costs and facts. Changes: darovasertib first-line peak sales cut from $380M to $240M (independent sources put the HLA-A*02:01-positive share at 45% to 50%, not the company's one-third, so about 1,100 to 1,200 HLA-negative patients a year in the US and Europe, not 2,000) and its margin raised from 27% to 33% as a consequence (the US is now about 65% of sales: 0.65 x 48 + 0.35 x 9 = about 34); its approval odds cut from 90% to 88% (a first filing, probably accelerated, open label with survival immature, a second medicine owned by another company and the label's scope not yet known); loss of exclusivity for both darovasertib lines moved from 2039, which had no source, to 2035.6, the expiry of the composition-of-matter patent US 9,845,309 before any extension, following the tracker's convention of assuming no term extension; adjuvant peak sales cut from $230M to $150M with the same HLA correction (about 2,500 eligible patients of any type, not 3,600); IDE849 small-cell peak sales cut from $500M to $400M (12,000 US second-line patients looked generous; low confidence, cautious figure); IDE849 neuroendocrine approval odds cut from 20% to 15% (nineteen patients, mixed tumour types, dose not set), with its next-event figure from 55% to 41% so that the draft's link still holds (41% x 36.6% = 15%); IDE849 launches moved from 2030.0 to 2030.5 (small-cell) and from 2029.6 to 2030.2 (neuroendocrine), because neither registrational trial has started and the dose is not chosen; IDE849 development costs restated from $190M and $115M to $175M and $103M, the Hengrui milestones entered at their expected amounts ($35M and $18M) and weighted by the engine like any development cost, in place of the draft's gross-up to $50M and $30M; the yearly spending raised from $360M to $400M (both reviewers: the savings from closing OptimUM-10 go to registrational trials of IDE849 and IDE892 by the company's 3 Nov 2026 release, so they are not a saving; total spending in Q3 2026 ran at about $590M a year before Servier's reimbursement); and the raise rebuilt from $160M to $70M on a cash basis, as in the Tango record (about $54M a year of stock compensation inside the $400M taken out of the cash need; interest income still left out, as in the RLAY and IAM records). Corrected: the two-thirds HLA-negative is the company's figure from trial screening, and independent sources give 50% to 55%; the darovasertib patent date was found (5 Aug 2035 before any extension), so the long-term-assets reason no longer says patents protect the drug to the late 2030s; crizotinib lists at $23,773 for 60 capsules, about a month, so with the first draft's $40,000 a month the combination would cost about $64,000 a month, the top of the plausible range (the decision note's figure of about $70,000 does not follow from those two numbers, and Kimmtrak lists at about $91,000 a month); the dose reductions in about a quarter of patients are attributed to the one trade report they come from; the written probability rule gives 35% for the IDE849 small-cell line, not about 28%, and the record takes 25% on the peer lines (ORIC, VSTM); the value after costs is now given with the raise priced at the model value; and two cross-record conflicts are noted above (the DLL3 shares in this record and the Zai Lab record; MTAP deletion in pancreatic cancer at 25% in the Tango record against the company's 40% here). Both reviewers kept the read (Not cheap on closer look) and the pipeline-promise grade; the long-term-assets grade, kept at the edge of Solid, was reviewed against the exclusivity decision and moved to Unproven, because protection now ends in 2035 and the anchor no longer fits a long-lived asset with one weakness. The first draft's values were $12.89 a share (-56.2%), $6.16 after costs, $11.43 in the stress test and $3.46 in the stress test after costs; the final values are $11.45 (-61.1%), $3.56 (-87.9%), $10.79 (-63.4%) and $1.71 (-94.2%). The value with the full term extension (2040.6 for both darovasertib lines) is $12.22 a share, $4.30 after costs; on the convention's 2035.6 it is $11.45. Not taken: the commercial reviewer's loss of exclusivity at 2040.6 with a full term extension, because the tracker assumes none (given as the upside case above); his raise of $270M, which counted stock compensation as cash, replaced by the cash-basis rebuild; and a later IDE849 exclusivity date to match the later first approval (about 2042.2, $11.48 a share), which the decisions did not ask for, so 2041.6 is kept as the cautious date. New since the draft: nothing that changes an input was looked for beyond the points above. Checked again when the changes were applied: the Google Patents page for US 9,845,309 (Novartis, priority 6 Aug 2014, anticipated expiry 5 Aug 2035, active, litigation flagged in the family); NICE's appraisal of tebentafusp (HLA-A*02:01-positive patients around half of the uveal melanoma population); the AJMC clinical review of 4 Aug 2026 (about 45% of metastatic patients in the US and Europe); the 3 Nov 2026 results release (closing OptimUM-10 saves an estimated $100M to $125M, redirected to potential registrational trials of IDE849 and IDE892; $17.7M of stock compensation in Q3); the registry entry of OptimUM-11 (450 patients, started 4 Sep 2026, primary completion March 2034); and the acceptance release (patients with metastatic uveal melanoma; no approval pathway stated). Not re-checked: whether the claims of US 9,845,309 cover darovasertib itself (the page's claims were not read in full; the commercial reviewer identified it as the compound patent) and the litigation in its family; Pfizer's price disclosure itself, seen only through a search summary; the published peak estimates, which are secondary; and the Zai Lab record's price and share. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $3.68 to $3.56 and the stress test after costs from $1.76 to $1.71. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $29.45 the market value is $3,037M (103.1M shares including the pre-funded warrants), so the market pays about $1,886M above cash of $1,151M for the drugs and the platform. The model puts the four modelled drug uses at $64M: darovasertib in first-line metastatic uveal melanoma $111M (all of the positive value), IDE849 in small-cell lung cancer -$5M, IDE849 in neuroendocrine carcinoma -$11M and adjuvant darovasertib -$30M; with cash that is $1,215M, or $11.45 per diluted share (106.1M), -61% against the price, before overhead. The shares fell from a closing high of $42.48 on 25 Aug 2026 to $25.56 on 20 Nov, including 10% on 17 Nov, the day after a London R&D day, for which no source gives a cause; the FDA's acceptance of the application came on 30 Nov, after the price date, and the shares closed at $27.87 on 8 Dec. The analysts' mean target of $50 would need about $6.2B of darovasertib peak sales on this model, and the price about $2.9B, against $240M modelled and published estimates of $415M to $800M. So the market is paying mainly for something other than darovasertib in this use: IDE849 beyond the two uses modelled (first line, a best-in-class claim), the MTAP and PARG programmes, which have no data in their current form, and the platform, which the tracker does not value.",
+  "marketFears": [
+   "Survival in OptimUM-02 is immature and the approval sought on progression-free survival may be accelerated, with survival still to show",
+   "A small market: about 1,100 to 1,200 HLA-negative patients a year in the US and Europe, with Servier holding the sales outside the US",
+   "The uses before and after surgery have weakened: the neoadjuvant Phase 3 was closed for slow enrolment and the adjuvant Phase 3 runs to 2034",
+   "IDE849's data are single-arm and Chinese, and its first Phase 3 is in patients after tarlatamab, in a crowded DLL3 field",
+   "Spending rose from $115.1M to $147.9M a quarter in 2026, ahead of two IDE849 Phase 3 trials and a launch",
+   "The MTAP programmes have no data in their current form and Tango's PRMT5 inhibitor is two to three years ahead"
+  ],
+  "closesGap": [
+   {
+    "event": "IDEAYA's own IDE849 data outside China, and the Phase 3 dose (guided for the end of 2026 or early 2027)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "IDE849 Phase 3 trials in small-cell lung cancer and neuroendocrine carcinoma start (guided by the end of 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Year-end results: cash, spending and 2027 plans (estimated date)",
+    "date": "2027-02-17"
+   },
+   {
+    "event": "FDA decision on darovasertib with crizotinib (PDUFA goal date)",
+    "date": "2027-05-30"
+   },
+   {
+    "event": "IDE397 plus IDE892 expansion in MTAP-deleted lung cancer (guided for the first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Interim survival analysis of OptimUM-02 (not dated; estimated)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "First full quarter of US darovasertib sales (estimated)",
+    "date": "2027-11-04"
+   }
+  ],
+  "trapRisks": [
+   "Survival in OptimUM-02 fails to separate, or the FDA delays or narrows the approval: with approval failing the model value is $9.81 a share and $1.99 after costs.",
+   "The darovasertib price or uptake disappoints: at half the modelled peak ($120M) the value is $10.63 a share and $2.77 after costs.",
+   "IDEAYA's own IDE849 data outside China, and the first results after tarlatamab, fall short of the Chinese single-arm results, which would remove most of what the price appears to pay for IDE849.",
+   "Costs run ahead of the estimate: two IDE849 Phase 3 trials, the IDE892 expansion and a launch together could push spending well above the $400M a year plus about $85M to $150M a year of line development assumed, and the runway short of 2030.",
+   "The darovasertib compound patent, which expires in August 2035 before any extension and whose family is flagged for litigation, falls to a challenge: two years shorter gives $11.05 a share. A granted term extension to about 2040 would instead give $12.22.",
+   "Tango's PRMT5 inhibitor reaches a pivotal readout in MTAP-deleted pancreatic cancer about two to three years ahead of IDE892."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $1,150.8M at 30 Sep 2026 with no debt. Operating cash use was $75.2M, $88.2M and $93.5M in the three quarters of 2026; Q3 operating expense was $147.9M (research $121.6M, G&A $26.3M), including $17.7M of stock compensation, against $10.2M of Servier revenue and $11.9M of interest and other income. The company guides cash into 2030 on its current plan and gives no spending figures. It raised $345.0M gross ($323.4M net) in June 2026 at $27.00 (7,222,225 shares and pre-funded warrants for 5,555,576), sold $32.9M net at the market in the first nine months of 2026 at about $28.38, and has an automatic shelf and about $122.6M left on the at-the-market programme. Servier paid $210.0M up front in 2025 and could pay up to $320.0M of milestones that are not dated. On the costs assumed here, counted in cash, the company needs about $70M more than it has before mid-2029, about 2.4M shares at $29.45 (2.3% of the basic count); interest income, which the schedule leaves out, would cover that, which is consistent with the guidance. Starting two IDE849 Phase 3 trials, the IDE892 expansion and a US launch at the same time is the main risk to the runway.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $1,215M, or $11.45 per diluted share (106.1M shares), against the $29.45 price, a gap of -61%; cash is $10.85 of that and the drugs $0.60. After $400M a year of overhead, unmodelled research and pre-launch cost to 2029.45 and a $70M raise it is $3.56 (-88%), with the new shares counted at the model value, and the stress test gives $10.79 (-63%) and $1.71 after costs (-94%). The price equals the model value only at about $2.9B of darovasertib peak sales, and the value after costs at about $4.1B, against $240M modelled and a highest published estimate of about $800M ($15.28 a share at that figure). With darovasertib certain to be approved the value is $11.68; with a full patent term extension to 2040.6 it is $12.22; with IDE849 certain in small-cell lung cancer $13.62. At the 8 Dec 2026 close of $27.87 the gaps are -59% and -87%. The price asks IDE849, the MTAP and PARG programmes and the platform to be worth about $1.8B more than the model gives the modelled drugs, which single-arm Chinese data and programmes with no current results do not yet support. Not cheap on closer look."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "darovasertib (IDE196), PKC inhibitor with crizotinib, first-line HLA-A*02:01-negative metastatic uveal melanoma",
+  "reason": "Darovasertib has controlled proof: a randomized trial met its primary endpoint by blinded review with a hazard ratio of 0.42, the FDA is reviewing it with priority, and it would be the first drug for the HLA-A*02:01-negative half of patients with metastatic uveal melanoma (about two-thirds by the company's count). But its documented protection is short for a ten-year holding: the compound patent expires in August 2035 before any extension and orphan exclusivity about 2034, so generic erosion starts about eight years after launch; a term extension could reach about 2040 but is not assumed, and the patent family is flagged for litigation that has not been read. Its other weaknesses are a small market (about $240M of sales a year at peak on these inputs), Servier holding the sales outside the US for a royalty, survival not yet shown, and the uses before and after surgery having slipped (one Phase 3 closed; the adjuvant one reads out about 2034, when little or no protection would be left). What would last beyond 2035, IDE849 and the MTAP programmes, has no controlled data. Graded Unproven by the second check (the first draft had Solid): the anchor is proven but not long-lived on the protection documented, so the one-weakness test for Solid is not met; a granted term extension and a confirmed survival benefit would argue for Solid.",
+  "exclusivityThrough": "2035",
+  "threats": [
+   "Survival in OptimUM-02 does not confirm the progression-free survival benefit",
+   "No term extension is granted, or the August 2035 compound patent falls to a challenge (the family is flagged for litigation)",
+   "Price and uptake below Kimmtrak's per patient, as a pill taken with another paid drug in a few thousand patients a year"
+  ],
+  "checked": true,
+  "_checkNote": "Changed from Solid to Unproven by the second check. The composition-of-matter patent the first draft could not find, US 9,845,309, expires on 5 Aug 2035 on Google Patents' estimate, and the tracker assumes no term extension, so protection ends about eight years after launch, short of a ten-year holding, and the draft's reason that patents protect the drug to the late 2030s no longer holds. The controlled proof of the anchor is confirmed, but with a small market, Servier holding the sales outside the US and survival immature beside the short protection, the one-weakness test for Solid fails."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 400,
+  "annualBasis": "General and administrative cost: $26.3M in Q3 2026, about $105M a year, including about $30M a year of stock compensation and the commercial preparation for darovasertib (G&A was $68.1M in the first nine months of 2026). Research that belongs to no modelled drug, about $240M a year (my estimate from the 10-Q's split of research cost by programme): external cost of IDE397, IDE161, IDE892, IDE034 and IDE574 was $16.2M in Q3 ($2.2M, $1.4M, $5.2M, $3.6M and $3.8M), about $65M a year, to which I add about $35M a year as IDE892 and IDE397 enter expansion and the Roche combination starts (the company is redirecting part of the OptimUM-10 savings to IDE892) = about $100M; research staff and other research cost was $55.3M in Q3 ($23.0M and $32.4M), about $221M a year, of which I attribute about 60% (about $133M) to discovery, IDE101 and the unmodelled programmes and leave about 40% inside the development costs of the modelled lines; and about $8M a year to finish OptimUM-09 and close OptimUM-10, the neoadjuvant use that is not modelled. Selling cost before the modelled launch (mid-2027), beyond today's G&A: about $35M for a small field force, market access and medical affairs (my estimate; no budget given), spread over the 2.55 years to 2029.45 = about $14M a year. Total about $105M + $240M + $14M = $359M, which the first draft entered as $360M. The second check raised it to $400M: the first draft's check against the company's spending took $30M to $40M a year off for the savings from closing OptimUM-10, but the 3 Nov 2026 release says those savings ($100M to $125M) are redirected to possible registrational trials of IDE849 and IDE892, so they are not a saving; IDE892 has no line, so its share stays in this block, and about $40M a year is added: $359M + about $40M = about $400M. After launch the margin covers selling cost, which the model ramps in over the first three years. Stock compensation is counted as expensed (about $30M a year in G&A and about $24M in the research share, $54M); without it the figure is $346M and the value after costs $4.62 rather than $3.56. Check against what the company spends: this figure plus the development the model charges to the four lines, spread evenly to each launch (darovasertib first line $65M to mid-2027, adjuvant $50M to 2035.5, IDE849 $175M to 2030.5 and $103M to 2030.2), comes to about $550M in 2027 and about $485M a year in 2028 and 2029. The company spent $394.1M on research and G&A in the first nine months of 2026 (about $525M a year) and $147.9M in Q3 alone (about $590M a year), or about $550M after Servier's reimbursement of darovasertib trial costs (about $40M of revenue a year at the 2026 rate), which is netted out of the line costs. The figures match in 2027; the gap of about $65M in 2028 and 2029 is mostly the end of the darovasertib first-line charge at launch while OptimUM-02's survival follow-up runs to January 2028. If the two IDE849 Phase 3 trials and IDE892 grow faster than assumed, as the rise from $115.1M to $147.9M a quarter in 2026 suggests, the figure is too low.",
+  "untilYear": 2029.45,
+  "untilBasis": "The lead drug is modelled to launch about mid-2027 (2027.45, after the 30 May 2027 goal date), and the tracker charges corporate cost for two years after a first launch, so the cost is charged to 2029.45. On these inputs the company would not cover its costs by then: modelled darovasertib sales, US and Servier's together, are about $27M in 2028 and $88M in 2029 before probability, against $400M a year of costs and the IDE849 trials, and the IDE849 launches are modelled for 2030.2 and 2030.5. The company's guidance of cash into 2030 fits the date. Charging the spending for longer would lower the value after costs; the rule's date is used and the point is noted here.",
+  "raiseUSDm": 70,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to 2029.45 (2.7 years), my estimates, rebuilt by the second check on a cash basis as the Tango record now does. What the yearly $400M contains: general cost of about $105M (about $30M of it stock compensation), research outside the modelled lines of about $280M (about $24M of it stock compensation) and pre-launch selling cost of about $14M; so about $54M a year is stock compensation, which is not cash. Start: $1,150.8M (no debt; no Servier milestone has a stated amount or date, and Servier's research reimbursements are already netted in the line costs). Out: spending in cash $346M a year ($400M less $54M) x 2.7 = about $934M; development the model charges to the lines by then, in full because the company pays it while the trials run: darovasertib first line $65M, adjuvant about $15M of its $50M (spread to 2035.5), IDE849 small-cell about $124M of $175M (to 2030.5) and neuroendocrine about $80M of $103M (to 2030.2) = about $284M; capital spending about $15M (about $3M a year plus fitting out the 24,909 square feet added to the headquarters from Q1 2027; no other committed capital spending found); total about $1,233M. In: darovasertib pre-tax profit at the model's stepped margin to 2029.45, about $16M (about $5M in 2028 and $11M in the first half of 2029). Need $934M + $284M + $15M - $16M = about $1,217M against $1,150.8M: a shortfall of about $66M, entered as $70M (rounded to $10M), which would be 2.4M new shares at $29.45 (2.3% of the 103.1M basic count; the tracker counts them at the model value, below); the first draft had $160M, with stock compensation counted as cash and the yearly figure at $360M. Interest income ($31.7M in the first nine months of 2026, about $40M a year and falling as cash is spent) is not counted, following the RLAY and IAM records; counting it would remove the raise, which is consistent with the company's guidance of cash into 2030. About $122.6M was left on the at-the-market programme at 30 Sep 2026. The tracker counts the new shares at the model value of $11.45 a share, because that is below the $29.45 share price: 6.1M new shares, about 6% more than today's diluted count, which gives a value after costs of $3.56. A larger raise is still not the cautious choice: $11.45 is well above the value after costs before any raise ($3.10), so each extra dollar raised lifts the per-share figure after costs (none gives $3.10, $400M gives $5.17).",
+  "_checkNote": "Both reviewers raised the yearly figure from $360M to $400M: the first draft took $30M to $40M a year off for closing OptimUM-10, but the company's 3 Nov 2026 release says those savings go to registrational trials of IDE849 and IDE892, and spending in Q3 2026 ran at about $590M a year before Servier's reimbursement. The end of the block stays at 2029.45, launch plus two years. The raise was rebuilt on a cash basis, as in the Tango record: about $54M a year of stock compensation inside the $400M is taken out of the cash need and interest income is still left out (RLAY, IAM), so it falls from $160M to $70M; the value after costs counts the raise at the model value ($3.56)."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "darovasertib-1l-hla-a2-negative-mum",
+  "drug": "darovasertib",
+  "indication": "First-line metastatic uveal melanoma in adults without the HLA-A*02:01 marker, with crizotinib",
+  "evidence": "OptimUM-02 was a randomized, open-label Phase 2/3 trial (313 patients in the efficacy analysis, 2:1) that met its primary endpoint: median progression-free survival by blinded central review of 6.9 against 3.1 months on investigator's choice (hazard ratio 0.42, 95% CI 0.30 to 0.59, p<0.0001), with responses in 37.1% against 5.8%. The NDA rests on it and was accepted with priority review.",
+  "vsStandard": "Against the control arm, mostly ipilimumab plus nivolumab, the effect on progression and response is large and serious treatment-related events were fewer (9.2% against 25.0%). No drug is approved for these patients. Kimmtrak, approved for the HLA-positive third, proved a survival benefit (hazard ratio 0.51 at the primary analysis, 0.67 at the five-year update) with few responses; darovasertib has not yet shown survival, which is the bar.",
+  "mechanism": "PKC is downstream of the GNAQ and GNA11 mutations present in more than 90% of uveal melanomas; the randomized result validates blocking it, with crizotinib, in this disease. No approved PKC inhibitor exists.",
+  "path": "NDA accepted 30 Nov 2026 with priority review under the Real-Time Oncology Review programme; PDUFA goal date 30 May 2027; no advisory committee planned. The company planned to seek accelerated approval on progression-free survival, with survival from the same trial for full approval; the acceptance release names neither pathway, and says only metastatic uveal melanoma, so the scope of a label is not yet known.",
+  "risk": "Survival is immature; if it does not separate, an accelerated approval could be questioned and the European filing weakened. The combination causes diarrhoea in most patients, syncope and low blood pressure in some, and, by one trade report (the company releases give no figure), dose reductions in about a quarter.",
+  "provesIt": {
+   "event": "FDA decision by 30 May 2027, then the interim survival analysis of OptimUM-02",
+   "date": "2027-05-30"
+  },
+  "_checkNote": "Kept at Proven in a controlled trial by the second check: OptimUM-02 is randomized and met its primary endpoint by blinded central review. The check cut the approval odds from 90% to 88% (a first filing, open label, survival immature, probably accelerated, a second medicine owned by another company, label scope not yet known) and attributed the dose-reduction figure to the trade report it comes from."
+ }
+}

@@ -210,11 +210,12 @@
    "name": "Agios Pharmaceuticals, Inc."
   },
   "COGT": {
-   "price": 36.08,
-   "date": "2026-11-25",
-   "week52High": 43.73,
-   "week52Low": 26.36,
-   "name": "Cogent Biosciences, Inc."
+   "price": 26.2,
+   "date": "2026-12-08",
+   "week52High": 43.39,
+   "week52Low": 24.771,
+   "name": "Cogent Biosciences, Inc.",
+   "exchange": "NasdaqGS"
   },
   "UTHR": {
    "price": 590.67,
@@ -823,6 +824,216 @@
    "week52High": 10.31,
    "week52Low": 2.71,
    "name": "Agenus Inc."
+  },
+  "CLDX": {
+   "price": 31.41,
+   "date": "2026-11-25",
+   "week52High": 45.14,
+   "week52Low": 22.33,
+   "name": "Celldex Therapeutics, Inc."
+  },
+  "HELP": {
+   "price": 8.13,
+   "date": "2026-11-25",
+   "week52High": 15.15,
+   "week52Low": 3.76,
+   "name": "Helus Pharma Inc."
+  },
+  "ABCL": {
+   "price": 10.59,
+   "date": "2026-11-25",
+   "week52High": 15.015,
+   "week52Low": 2.745,
+   "name": "AbCellera Biologics Inc."
+  },
+  "ALNY": {
+   "price": 164.73,
+   "date": "2026-11-25",
+   "week52High": 479.79,
+   "week52Low": 143.4,
+   "name": "Alnylam Pharmaceuticals, Inc."
+  },
+  "ABSI": {
+   "price": 9.0,
+   "date": "2026-11-25",
+   "week52High": 12.545,
+   "week52Low": 2.24,
+   "name": "Absci Corporation"
+  },
+  "ASND": {
+   "price": 276.8,
+   "date": "2026-11-25",
+   "week52High": 282.15,
+   "week52Low": 188.08,
+   "name": "Ascendis Pharma A/S"
+  },
+  "DNLI": {
+   "price": 21.01,
+   "date": "2026-11-25",
+   "week52High": 27.3,
+   "week52Low": 15.34,
+   "name": "Denali Therapeutics Inc."
+  },
+  "RXRX": {
+   "price": 2.635,
+   "date": "2026-11-25",
+   "week52High": 5.24,
+   "week52Low": 2.4,
+   "name": "Recursion Pharmaceuticals, Inc."
+  },
+  "IAM": {
+   "price": 15.51,
+   "date": "2026-11-25",
+   "week52High": 25.0,
+   "week52Low": 9.6,
+   "name": "Iambic Therapeutics, Inc."
+  },
+  "RLAY": {
+   "price": 18.24,
+   "date": "2026-11-25",
+   "week52High": 21.27,
+   "week52Low": 7.01,
+   "name": "Relay Therapeutics, Inc."
+  },
+  "TNGX": {
+   "price": 25,
+   "date": "2026-11-25",
+   "week52High": 34.39,
+   "week52Low": 8.3,
+   "name": "Tango Therapeutics, Inc."
+  },
+  "PRME": {
+   "price": 4.04,
+   "date": "2026-11-25",
+   "week52High": 5.91,
+   "week52Low": 2.67,
+   "name": "Prime Medicine, Inc."
+  },
+  "RCUS": {
+   "price": 17.84,
+   "date": "2026-11-25",
+   "week52High": 31.735,
+   "week52Low": 15.32,
+   "name": "Arcus Biosciences, Inc."
+  },
+  "IDYA": {
+   "price": 29.45,
+   "date": "2026-11-25",
+   "week52High": 42.68,
+   "week52Low": 25.46,
+   "name": "IDEAYA Biosciences, Inc."
+  },
+  "INBX": {
+   "price": 79.84,
+   "date": "2026-11-25",
+   "week52High": 155.29,
+   "week52Low": 57.3,
+   "name": "Inhibrx Biosciences, Inc."
+  },
+  "ANL": {
+   "price": 9.47,
+   "date": "2026-11-25",
+   "week52High": 17.25,
+   "week52Low": 0.879,
+   "name": "Adlai Nortye Group Ltd."
+  },
+  "SLS": {
+   "price": 12.77,
+   "date": "2026-11-25",
+   "week52High": 24.89,
+   "week52Low": 1.39,
+   "name": "SELLAS Life Sciences Group, Inc."
+  },
+  "AVZO": {
+   "price": 5.19,
+   "date": "2026-11-25",
+   "week52High": 6.228,
+   "week52Low": 3.55,
+   "name": "Avenzo Therapeutics, Inc."
+  },
+  "DMRA": {
+   "price": 25.04,
+   "date": "2026-11-25",
+   "week52High": 38.325,
+   "week52Low": 16.417,
+   "name": "Damora Therapeutics, Inc."
+  },
+  "BLSM": {
+   "price": 14.58,
+   "date": "2026-11-25",
+   "week52High": 27.99,
+   "week52Low": 11.02,
+   "name": "BlossomHill Therapeutics, Inc."
+  },
+  "PRLD": {
+   "price": 4.52,
+   "date": "2026-11-25",
+   "week52High": 6.83,
+   "week52Low": 1.295,
+   "name": "Prelude Therapeutics Incorporated"
+  },
+  "BCYC": {
+   "price": 3.23,
+   "date": "2026-11-25",
+   "week52High": 7.83,
+   "week52Low": 2.85,
+   "name": "Bicycle Therapeutics plc"
+  },
+  "MPLT": {
+   "price": 7.18,
+   "date": "2026-11-25",
+   "week52High": 40.43,
+   "week52Low": 5.79,
+   "name": "MapLight Therapeutics, Inc."
+  },
+  "EIKN": {
+   "price": 5.41,
+   "date": "2026-11-25",
+   "week52High": 17.4,
+   "week52Low": 4.72,
+   "name": "Eikon Therapeutics, Inc."
+  },
+  "ZYME": {
+   "price": 28.49,
+   "date": "2026-11-25",
+   "week52High": 31.97,
+   "week52Low": 21.52,
+   "name": "Zymeworks Inc."
+  },
+  "ORKA": {
+   "price": 106.01,
+   "date": "2026-11-25",
+   "week52High": 115.52,
+   "week52Low": 25.23,
+   "name": "Oruka Therapeutics, Inc."
+  },
+  "SYRE": {
+   "price": 102.36,
+   "date": "2026-11-25",
+   "week52High": 110.64,
+   "week52Low": 28,
+   "name": "Spyre Therapeutics, Inc."
+  },
+  "AMRN": {
+   "price": 11.15,
+   "date": "2026-11-25",
+   "week52High": 17.31,
+   "week52Low": 10.51,
+   "name": "Amarin Corporation plc"
+  },
+  "CRMD": {
+   "price": 5.69,
+   "date": "2026-11-25",
+   "week52High": 13.02,
+   "week52Low": 4.47,
+   "name": "CorMedix Inc."
+  },
+  "HRMY": {
+   "price": 35.26,
+   "date": "2026-11-25",
+   "week52High": 43.49,
+   "week52Low": 25.902,
+   "name": "Harmony Biosciences Holdings, Inc."
   }
  },
  "categoryMap": {
@@ -950,37 +1161,56 @@
  ],
  "bench": [],
  "valueRanking": [
+  "ABCL",
+  "ABSI",
   "ACAD",
   "ADRX",
   "AGEN",
   "ALLO",
   "ALMS",
+  "ALNY",
+  "AMRN",
   "ANIP",
+  "ANL",
   "ANNX",
   "APMD",
   "ARDX",
   "ARQT",
+  "ASND",
   "AUPH",
   "AURA",
   "AVIR",
+  "AVZO",
   "AXSM",
   "BCAX",
   "BCRX",
+  "BCYC",
   "BEAM",
+  "BLSM",
   "BNTC",
   "CADL",
   "CGEM",
+  "CLDX",
+  "CRMD",
   "CRSP",
   "DBVT",
+  "DMRA",
+  "DNLI",
+  "EIKN",
   "FDMT",
   "GENB",
   "GLUE",
   "GPCR",
   "HCM",
+  "HELP",
+  "HRMY",
+  "IAM",
+  "IDYA",
   "IMCR",
   "IMMX",
   "IMRX",
   "IMTX",
+  "INBX",
   "INVA",
   "IONS",
   "KLRA",
@@ -996,6 +1226,7 @@
   "MESO",
   "MLTX",
   "MNKD",
+  "MPLT",
   "NGNE",
   "NKTR",
   "NRIX",
@@ -1004,22 +1235,31 @@
   "OLMA",
   "OMER",
   "ORIC",
+  "ORKA",
   "PGEN",
   "PHAR",
   "PHAT",
+  "PRLD",
+  "PRME",
   "PTCT",
   "QURE",
   "RAPP",
   "RCKT",
+  "RCUS",
   "RGNX",
   "RIGL",
+  "RLAY",
+  "RXRX",
   "RZLT",
+  "SLS",
   "SNDX",
   "SPRY",
   "SUPN",
+  "SYRE",
   "TARS",
   "TGTX",
   "TLX",
+  "TNGX",
   "TVTX",
   "URGN",
   "VERA",
@@ -1030,6 +1270,7 @@
   "WVE",
   "XFOR",
   "ZLAB",
-  "ZVRA"
+  "ZVRA",
+  "ZYME"
  ]
 }

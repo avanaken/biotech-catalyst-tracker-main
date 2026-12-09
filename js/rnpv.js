@@ -16,7 +16,8 @@
  * Two harsher readings of the same sum, per company (README, "Stress test and value after costs"):
  *   after costs   = the sum less the spending the drug-by-drug model leaves out, with the shares
  *                   the company will probably have to sell (company.spending, or the figure
- *                   researched in a gap-closing case)
+ *                   researched in a gap-closing case); the new shares are counted at the share
+ *                   price, or at the model value per share when that is lower
  *   stress test   = odds of approval cut by a third for drugs not yet approved, the commercial
  *                   value of every drug cut by a quarter, nothing for a drug before Phase 3
  *   both together = the stress test less the same costs, and less the development the sum sets
@@ -264,20 +265,31 @@
     var positive = assets.reduce(function (s, v) { return s + Math.max(0, v.rNPV); }, 0);
     assets.forEach(function (v) { v.shareOfPipeline = positive > 0 ? Math.max(0, v.rNPV) / positive : 0; });
     // Spending the drug-by-drug sum leaves out (README, "Pipeline promise and spending"): corporate overhead and research that belongs to
-    // no modelled drug, charged at a flat yearly rate until the company funds itself, and the equity it must sell to get there, issued at
-    // the share price. The three inputs are researched per company (company.spending); null when the record has none.
+    // no modelled drug, charged at a flat yearly rate until the company funds itself, and the equity it must sell to get there. The three
+    // inputs are researched per company (company.spending); null when the record has none.
+    // The new shares are counted at the share price, or at the model value per share when that is lower (since 9 Dec 2026). A buyer who
+    // paid more than the model value would hand the difference to today's holders, and the value after costs could then come out above
+    // the value before them. With a model value of zero or less no price on the model sells the shares, so the spending comes off and
+    // nothing is raised (issueBasis 'unsold').
     var sp = null, sIn = company.spending;
     if (sIn && num(sIn.annualUSDm) >= 0 && num(sIn.untilYear) > 0 && shares) {
       var tNow = o.valuationDate || DEFAULTS.valuationDate;
       var T = clamp(num(sIn.untilYear) - tNow, 0, 12);
       var pvSpend = T > 0 ? num(sIn.annualUSDm) * (1 - Math.pow(1 + r, -T)) / Math.log(1 + r) : 0; // a level yearly flow, discounted continuously
       var raise = Math.max(0, num(sIn.raiseUSDm));
-      var newShares = raise > 0 && price > 0 ? raise / price : 0;
-      var equityAfter = equity - pvSpend + raise;
+      var atPrice = price > 0 && price <= perShare;                                // the market asks no more than the model value
+      var issuePrice = raise > 0 ? (atPrice ? price : Math.max(0, perShare)) : 0;  // 0: nothing to sell, or no price that sells it
+      var raised = issuePrice > 0 ? raise : 0;
+      var newShares = issuePrice > 0 ? raise / issuePrice : 0;
+      var equityAfter = equity - pvSpend + raised;
       var perShareAfter = equityAfter / (shares + newShares);
       sp = {
-        annual: num(sIn.annualUSDm), untilYear: num(sIn.untilYear), years: T, pv: pvSpend, raise: raise, newShares: newShares,
-        dilution: newShares / shares, equityAfter: equityAfter, perShareAfter: perShareAfter, upsideAfter: price ? perShareAfter / price - 1 : null
+        annual: num(sIn.annualUSDm), untilYear: num(sIn.untilYear), years: T, pv: pvSpend,
+        raise: raise,                 // the equity the record says must be sold
+        raised: raised,               // what the reading counts: the same, or nothing when the shares cannot be priced
+        issuePrice: issuePrice, issueBasis: raise > 0 ? (atPrice ? 'price' : issuePrice > 0 ? 'model' : 'unsold') : 'none',
+        newShares: newShares, dilution: newShares / shares,
+        equityAfter: equityAfter, perShareAfter: perShareAfter, upsideAfter: price ? perShareAfter / price - 1 : null
       };
     }
     // Value after costs: from the spending inputs when the record has them, so that it moves with the model; otherwise the figure a
@@ -300,7 +312,7 @@
     var sFirst = STAGES.indexOf(S.firstStage);
     var sDropped = assets.reduce(function (s, v, i) { return s + (STAGES.indexOf(company.assets[i].stage) < sFirst ? v.devRiskWeight * v.pvDevCost : 0); }, 0);
     var sAfter = null;
-    if (sPerShare != null && costs) sAfter = sp ? (sEquity - sp.pv + sp.raise - sDropped) / (shares + sp.newShares) : sPerShare - (perShare - vac) - sDropped / shares;
+    if (sPerShare != null && costs) sAfter = sp ? (sEquity - sp.pv + sp.raised - sDropped) / (shares + sp.newShares) : sPerShare - (perShare - vac) - sDropped / shares;
     var stress = {
       oddsFactor: S.oddsFactor, valueFactor: S.valueFactor, firstStage: S.firstStage,
       pipelineRNPV: sPipeline, equityValue: sEquity, perShare: sPerShare, upside: price && sPerShare != null ? sPerShare / price - 1 : null,

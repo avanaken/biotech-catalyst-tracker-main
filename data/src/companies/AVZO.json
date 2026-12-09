@@ -1,0 +1,843 @@
+{
+ "ticker": "AVZO",
+ "name": "Avenzo Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Diego, California",
+ "website": "https://avenzotx.com",
+ "status": "independent",
+ "statusNote": "Avenzo listed through a reverse merger into Rallybio Corporation that closed on 20 Nov 2026 (merger agreement of 31 May 2026; Avenzo is the accounting acquirer; renamed Avenzo Therapeutics, Inc. the same day); the shares first traded as AVZO on 23 Nov 2026. No further acquisition, tender offer, strategic review or activist was found in the EDGAR filing list to 7 Dec 2026 or in the merger prospectus. Rallybio's own programmes (RLYB116, RLYB332 and the Recursion payments for REV102) pass to holders of contingent value rights and give AVZO shareholders nothing. All four drugs are licensed in from Chinese companies, which keep Greater China. The chief executive became chair at closing, and a new chief financial officer, chief medical officer and chief legal officer were appointed.",
+ "profile": "clinical_stage",
+ "oneLiner": "Avenzo develops four licensed cancer drugs, all in Phase 1: AVZO-1418, an EGFR and HER3 antibody-drug conjugate (12 responses in 19 patients with EGFR-mutant lung cancer after a targeted pill), AVZO-023, a selective CDK4 pill for hormone-receptor-positive breast cancer, AVZO-021, a selective CDK2 pill, and AVZO-103, a Nectin-4 and TROP2 conjugate.",
+ "whyOnList": "Researched on 9 Dec 2026 because AVZO-021, a selective CDK2 inhibitor, is on the tracker's New mechanisms list and the company had only a first-pass row. At $5.19 (25 Nov 2026, the third day of trading) the market cap is $541M on 104.24M shares, about $210M above pro forma cash of $330.7M, for four Phase 1 drugs whose rivals are one to four years ahead. The model values the two drugs it can model at -$114M (each is worth less than the development and licence milestones the engine charges it, at Phase 1 odds and even with approval certain) and the shares at $2.00 (-61%), or $0.68 after overhead, the two unmodelled drugs and the raise a 2032 launch needs. The price would need about $6.1B of peak sales for AVZO-1418 alone, against $450M modelled.",
+ "therapeuticAreas": [
+  "Oncology"
+ ],
+ "market": {
+  "price": 5.19,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 541.0,
+  "sharesBasicM": 104.24,
+  "sharesDilutedM": 108.2,
+  "sharesNote": "Basic: 104,236,380 shares outstanding at 20 Nov 2026, the count the issuer reported in its closing 8-K and that every Schedule 13D and 13G since cites; no 10-Q of the combined company exists yet. It builds up as 101,438,857 shares issued at closing to Avenzo holders and the financing investors (388,501,148 Avenzo shares x 0.2611) plus about 2,797,524 legacy Rallybio shares after the 1-for-2 split. $5.19 x 104.24M = $541.0M. Diluted adds, in full, 208,336 legacy pre-funded warrants (416,673 before the split, exercise price nominal; whether any were exercised after 30 Sep 2026 was not found), and by the treasury method at $5.19: 9,097,754 assumed Avenzo options at a weighted average of about $4.02 ($1.05 before the 0.2611 exchange; no price-range table is given, but the 2024 and 2025 grants averaged $0.96 and $1.06 before exchange, so the spread is narrow) = 2,048,485 net shares; 7,855,296 options granted to four executives on 23 Nov 2026 at $4.19 = 1,513,545; 276,914 options to two directors at $4.19 = 53,355; initial director grants of 116,744 options each at $4.19, counted for six directors because the number of recipients is not stated = 700,464 options, 134,964 net. Sum: 104,236,380 + 208,336 + 2,048,485 + 1,513,545 + 53,355 + 134,964 = 108,195,065, about 108.2M. Not counted: about 298,811 legacy Rallybio options at about $86.20 (far out of the money); no restricted or performance stock units are outstanding (Rallybio's vested at closing; Avenzo reports none). At the mean analyst target of $16 the same awards give 13,330,765 net shares and about 117.8M diluted. Units: one class of common stock, no depositary shares. Lock-up: officers, directors and Avenzo holders of about 90.1% of Avenzo's stock at 31 May 2026 agreed to 180 days from 20 Nov 2026, to about 19 May 2027 (my arithmetic); that is about 52.6M shares (90.1% of about 58.35M former Avenzo shares), about half of the count. The 43,088,187 financing shares (41% of the count), bought at about $4.99 a share ($215.0M gross; about $1.30 per Avenzo share before the 0.2611 exchange), are not locked up and carry resale registration rights; no resale registration statement had been filed by 7 Dec 2026.",
+  "cashUSDm": 330.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "Pro forma at 30 Sep 2026, the company's own combined figure (unaudited pro forma balance sheet, Ex. 99.2 to the closing 8-K); not a reported balance. Reported parts at 30 Sep 2026: Avenzo cash and equivalents $62.6M and short-term investments $63.8M ($126.4M; interim statements, Ex. 99.4) and Rallybio cash and equivalents $90.7M (Rallybio 10-Q for Q3 2026). Pro forma steps, all after the balance-sheet date and all reflected in the share count: + $204.25M net from the $215.0M private placement of 20 Nov 2026 (estimated costs $10.7M); - $4.0M severance for the former Rallybio chief executive and chief financial officer; - $0.8M directors' and officers' insurance; - $2.4M of Rallybio payables and liabilities; - $83.4M for the special distribution to Rallybio holders (declared at $83.6M, $13.90 a share, paid about 30 Nov 2026). 126.4 + 90.7 + 204.25 - 4.0 - 0.8 - 2.4 - 83.4 = $330.7M. So the figure is after the payout and the financing costs. Not deducted, the tracker's usual treatment: Avenzo's operating cash use from 1 Oct to the price date (about $12M at the Q3 rate of $14.9M a quarter), Rallybio's own costs in October and November, and the $0.2M by which the declared payout exceeds the pro forma deduction. Nor is the $1.2M of Avenzo's merger costs, which the pro forma exhibit (note D) records as an accrued liability rather than taking from cash; it would lower the cash to about $329.5M. Left out: Avenzo's restricted cash of $1.0M (it secures a letter of credit for the San Diego lease) and Rallybio's $2.2M receivable from Recursion, which belongs to the holders of contingent value rights. No figure for actual cash at closing has been published.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, convertible debt or royalty financing at Avenzo or Rallybio (Ex. 99.4, Rallybio 10-Q). Left out by the tracker's definition: operating leases of $6.7M (San Diego, to August 2031). Not debt: the contingent value rights (estimated liability $2.2M) are paid only out of what Rallybio's legacy assets and the Recursion agreement bring in, so they pass money through rather than draw on Avenzo's cash. Owed under the three licences, not on the balance sheet: development and regulatory milestones of up to $337.5M to Allorion (both CDK programmes), $155M to DualityBio and $144M to VelaVigo still unpaid, sales milestones of up to $1.05B, $985M and $590M, and royalties from the mid-single digits to the low teens; those on the two modelled drugs are counted in their lines and the rest in the spending.",
+  "quarterlyOpexUSDm": 25.6,
+  "runwayGuidance": "Q3 2026 management discussion (Ex. 99.5, 25 Nov 2026): cash, equivalents and short-term investments at 30 Sep 2026 with the net financing proceeds fund planned operations into late 2028; the closing release (20 Nov 2026) and the November presentation say the same, as did the 1 Jun 2026 merger release and the merger prospectus. No dollar guidance for spending; research and G&A are expected to increase substantially. Avenzo's operating cash use was $52.0M in the nine months to 30 Sep 2026 and $57.2M in 2025; Q3 2026 operating expenses were $25.6M (R&D $20.8M, G&A $4.8M). The prospectus had carried a going-concern warning before the financing closed.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 16,
+  "analystRatingSummary": "Three analysts, all rated Buy, per stockanalysis.com (S&P Global data, read 9 Dec 2026; secondary): Piper Sandler $14 (25 Nov 2026), Guggenheim $16 and Leerink Partners $18 (both 7 Dec 2026). The page gives a mean of $17 and a range of $16 to $18, which does not fit its own list; the mean of the three listed targets is $16.00, used here. All three firms, and Goldman Sachs, were placement agents in the $215.0M financing that closed with the merger (closing release, 20 Nov 2026), and Leerink advised Avenzo on the merger. Fintel and Benzinga list the Piper Sandler initiation; the two 7 Dec initiations were not confirmed beyond stockanalysis. No analyst's written argument, peak-sales figure or revenue forecast was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. No partner pays Avenzo anything: all three agreements are licences in, Avenzo has no revenue or deferred revenue, and the 2024 collaboration with Gilead only supplies Trodelvy for a trial arm. The contingent value rights give former Rallybio holders the net proceeds of RLYB116, RLYB332 and the Recursion payments for REV102; none of that value belongs to AVZO holders, and the only cost left with the company is the effort to sell those assets for four months after closing (small, in G&A). Tax: Avenzo had federal tax losses of $57.8M (31 Dec 2025, no expiry), state losses of $7.1M and research credits of $3.5M, all under a full valuation allowance; Rallybio had federal losses of about $185.8M, state losses of $168.9M and credits of $24.8M at 30 Sep 2026, whose use after a change of ownership this large will be limited (Section 382). The tracker taxes all profit at 21% and does not value tax losses. Not valued for lack of data: AVZO-021 and AVZO-103, described in the research notes and costed in the spending; other uses of AVZO-1418 (urothelial, head and neck, colorectal and lung cancer without a driver mutation, where 1 of 14 responded). Interest on the cash (about $1.3M in Q3 2026 at Avenzo before the financing) is not counted.",
+ "thesis": {
+  "bull": [
+   "AVZO-1418 produced 12 responses in 19 patients with EGFR-mutant lung cancer after a third-generation EGFR pill (10 confirmed, 53%, as assessed by the trial's investigators), and it has Fast Track designation. The leading EGFR and HER3 conjugate, iza-bren, reached a 60.2% confirmed rate read centrally in a positive Phase 3 run in China only, and 30% to 33% at its chosen dose in its global Phase 1, so the comparison is loose.",
+   "At 2 to 5.5 mg/kg AVZO-1418 caused Grade 3 or worse treatment-related events in 23% of 48 patients, Grade 3 or 4 neutropenia in 6% and no need for growth-factor support, against 78.7% and 46.3% for iza-bren in its Phase 3 (different trials and patients).",
+   "The target pair and the payload class are validated in the exact patients AVZO-1418 is aimed at: iza-bren beat chemotherapy in Phase 3 (median progression-free survival 11.1 against 5.7 months) and Datroway is approved there on response rate.",
+   "AVZO-023 spares CDK6 by design and caused no Grade 3 diarrhoea; 4 of 8 patients responded at 100 mg twice daily with fulvestrant (one of the four responses unconfirmed) after a median of four earlier treatments, and a rival selective CDK4 drug beat standard second-line treatment in a randomized Phase 2 (hazard ratio 0.60).",
+   "Four drugs, $330.7M of pro forma cash with no debt, and a runway the company puts into late 2028, past the 2027 data on all four."
+  ],
+  "bear": [
+   "Every drug is in Phase 1 with small, investigator-assessed, single-arm data, and nothing has been agreed with the FDA on any registrational trial.",
+   "Rivals are years ahead: iza-bren (Bristol Myers Squibb) has a positive Phase 3 and global registrational trials running, Datroway is approved in EGFR-mutant lung cancer, and two selective CDK4 drugs (Pfizer's atirmociclib, BeOne's BGB-43395) are in first-line Phase 3 trials against today's CDK4/6 drugs.",
+   "All four drugs are licensed, with Greater China kept by the licensors and up to about $3.3B of milestones and royalties of mid-single digits to the low teens still owed; that takes about a quarter of a drug's margin.",
+   "On the model neither modelled drug is worth its development and licence milestones, at Phase 1 odds or even with approval certain (AVZO-1418 about -$26M, AVZO-023 about -$31M); both figures charge the licensors' full \"up to\" development and regulatory amounts, part of which are payable only on approval or belong to uses this record does not value.",
+   "Cash runs out about 2029 on the tracker's costs, about three years before a first launch, so the company will need to sell roughly as many shares again as it has now, or partner a drug.",
+   "About half the shares come out of lock-up about 19 May 2027, and the 43.1M financing shares bought at about $4.99 can be sold once a resale registration is effective; all three analysts with targets were placement agents in that financing."
+  ],
+  "keyDebate": "Can a later EGFR and HER3 conjugate with gentler blood toxicity take a real share of second-line EGFR-mutant lung cancer from iza-bren and Datroway, and can a third selective CDK4 drug find room behind Pfizer and BeOne? The model gives AVZO-1418 $450M of peak sales at 10% odds and AVZO-023 $250M at 4%; the price needs about $6.1B from AVZO-1418 alone."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-09",
+   "windowEnd": "2026-12-12",
+   "dateLabel": "9 Dec 2026 (San Antonio Breast Cancer Symposium)",
+   "certainty": "guided",
+   "event": "AVZO-023 ORION-1 doublet poster at the San Antonio Breast Cancer Symposium (the 23 Oct 2026 data were released on 24 Nov 2026; no newer data had been announced by 9 Dec 2026)",
+   "assetId": "avzo-023-2l-hr-positive-breast-cancer",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "The unconfirmed response confirmed (4 of 15), duration data for the four responders, and the dose question narrowed between 100 and 150 mg twice daily without new neutropenia signals.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526473372/d503862d8k.htm"
+  },
+  {
+   "date": "2026-12-20",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Late 2026 to Jan 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Resale registration statement for the 43.1M financing shares (the original agreement required filing within 30 days of closing; a 4 Nov 2026 waiver changed the initial filing terms; none filed by 7 Dec 2026)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Holders who bought at about $4.99 keep their shares after the registration becomes effective; the stock is not pressed by sales.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039d8k.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Second half of 2026 (guided in the merger prospectus; no start announced by 9 Dec 2026)",
+   "certainty": "guided",
+   "event": "Start of the AVZO-1418 plus pembrolizumab part (Part 1b) of AVENTINE-1 in lung cancer without a driver mutation and other tumours",
+   "assetId": "avzo-1418-egfr-mutant-nsclc-post-tki",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "First patient dosed by early 2027 at a dose below the 6 mg/kg that exceeded the maximum tolerated dose.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526422924/d71655d424b3.htm"
+  },
+  {
+   "date": "2027-03-26",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Mar 2027 (estimated; first annual report of the combined company)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results with the first 10-K of the combined company: actual cash after closing, 2027 plans and cost guidance",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Cash near $310M at the end of 2026, runway still into late 2028 or longer, and dated plans for the Phase 2 parts and the registrational trials.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039dex995.htm"
+  },
+  {
+   "date": "2027-05-19",
+   "windowEnd": "2027-05-19",
+   "dateLabel": "About 19 May 2027 (180 days after closing; my arithmetic)",
+   "certainty": "estimated",
+   "event": "Lock-up ends on about 52.6M shares held by officers, directors and the main former Avenzo holders (about half of the shares)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "The venture holders (OrbiMed, SR One, Foresite, NEA and others) keep their stakes.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526422924/d71655d424b3.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "Start of the Phase 2 part of AVENTINE-1 (dose optimisation and tumour-specific expansions, alone and with pembrolizumab)",
+   "assetId": "avzo-1418-egfr-mutant-nsclc-post-tki",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "A recommended dose announced, with an EGFR-mutant lung cancer cohort large enough to support talks with the FDA about a registrational trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526473372/d503862dex991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; no quarter given)",
+   "certainty": "guided",
+   "event": "Start of the Phase 2 part of ORION-1 (AVZO-023 with letrozole or fulvestrant, with or without AVZO-021)",
+   "assetId": "avzo-023-2l-hr-positive-breast-cancer",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "A settled dose and schedule (twice or once daily) and a randomized or clearly sized second-line cohort.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526422924/d71655d424b3.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided in the merger prospectus)",
+   "certainty": "guided",
+   "event": "Start of the Phase 2 part of BEACON-1 for AVZO-103 (Nectin-4 and TROP2 conjugate) in urothelial cancer after enfortumab vedotin",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "A dose chosen below the 5 to 6 mg/kg at which the licensor's China study saw stomatitis as dose-limiting.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526422924/d71655d424b3.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Updated AVENTINE-1 Phase 1 data for AVZO-1418, the first with durability in EGFR-mutant lung cancer",
+   "assetId": "avzo-1418-egfr-mutant-nsclc-post-tki",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "In 30 or more EGFR-mutant patients after a third-generation pill: a confirmed response rate of 40% or more, median progression-free survival of 8 months or more (iza-bren reached 11.1 months in Phase 3), Grade 3 or worse neutropenia still under 10% and no rise in lung inflammation.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526473372/d503862dex991.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Updated ORION-1 data for AVZO-023 with fulvestrant and the first data for the triplet with AVZO-021",
+   "assetId": "avzo-023-2l-hr-positive-breast-cancer",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "At a settled dose in patients after a CDK4/6 drug: a confirmed response rate of 20% or more and median progression-free survival of 8 months or more (atirmociclib with fulvestrant reached 9.4 months in a randomized Phase 2), and a triplet that adds activity without much more toxicity.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526473372/d503862dex991.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided; the merger prospectus had said the second half of 2026)",
+   "certainty": "guided",
+   "event": "First Avenzo-run data for AVZO-103 from BEACON-1 in the US",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Confirmed responses in a quarter or more of patients with urothelial cancer after enfortumab vedotin and pembrolizumab, with manageable stomatitis.",
+   "sourceUrl": "https://avenzotherapeutics2026ir.q4web.com/investors/news/news-details/2026/Avenzo-Therapeutics-Announces-Preliminary-Results-from-Partner-VelaVigos-Phase-1-China-Based-Study-of-VBC103-AVZO-103-a-Potential-First-in-Class-Nectin-4TROP2-Bispecific-ADC-Presented-at-ESMO-Asia-Congress-2026/default.aspx"
+  },
+  {
+   "date": "2027-12-01",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "About Dec 2027 (registry estimate of primary completion)",
+   "certainty": "estimated",
+   "event": "Primary completion of VelaVigo's China Phase 1/2a study of AVZO-103 (VBC103-01-01, NCT07299747); fuller licensor data could follow",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "An overall confirmed response rate by tumour type, including more than 11 urothelial patients.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07299747"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Late 2027 to mid-2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise or partnership (cash runs out about 2029 on the model's costs; the company guides into late 2028; I assume $530M of new equity in all before a 2032 launch)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Money raised after good 2027 data at a price above $5.19, or a partner paying cash up front for one drug outside the US.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039dex995.htm"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "31 Jan 2028 (registry estimate of primary completion)",
+   "certainty": "estimated",
+   "event": "Primary completion of the AVZO-021 Phase 1/2 study (NCT05867251), including its combinations with CDK4/6 drugs, carboplatin and Trodelvy, none of which has reported",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Data from the combination arms showing a reason to keep AVZO-021 beyond the triplet, or a clear decision to stop the standalone study.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05867251"
+  }
+ ],
+ "assets": [
+  {
+   "id": "avzo-1418-egfr-mutant-nsclc-post-tki",
+   "drug": "AVZO-1418",
+   "brand": "none yet",
+   "codes": "AVZO-1418 (DualityBio's EGFR x HER3 bispecific conjugate)",
+   "indication": "Locally advanced or metastatic non-small cell lung cancer with an EGFR exon 19 deletion or L858R mutation after a third-generation EGFR pill",
+   "modality": "antibody-drug conjugate (bispecific antibody)",
+   "target": "EGFR and HER3",
+   "mechanism": "A bispecific antibody that binds EGFR and HER3 on the tumour cell, carries a topoisomerase I inhibitor inside it and releases it there. HER3 signalling is one way EGFR-mutant tumours escape EGFR pills, so the pair is aimed at tumours that have progressed on them. Given by vein every two or three weeks.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 part of the Phase 1/2 AVENTINE-1 (NCT07038343; started 4 Jun 2025; 480 patients planned; primary completion June 2030 on the registry). 61 patients treated at the 19 Oct 2026 cut-off; 6 mg/kg exceeded the maximum tolerated dose on both schedules, and no recommended dose has been announced. A combination part with pembrolizumab was planned for the second half of 2026; the Phase 2 part is guided for mid-2027 and updated Phase 1 data for the second half of 2027. The company then plans one or more registrational trials, second line first. DualityBio enrols China patients under the same protocol. Nothing has been agreed with the FDA on a registrational design.",
+   "designations": "Fast Track (November 2025) for EGFR exon 19 deletion or L858R non-small cell lung cancer that has progressed on or after EGFR pills. No breakthrough, orphan or other designation.",
+   "rights": "Licensed from Duality Biologics (Suzhou) on 23 Dec 2024 for the world outside Mainland China, Hong Kong, Macau and Taiwan; $50M paid up front and $10M of milestones so far. Still owed: development and regulatory milestones of up to $155M, sales milestones of up to $985M and tiered royalties from the mid-single digits to the low teens on net sales, country by country for the longest of patent life, regulatory exclusivity or ten years from first sale. DualityBio supplies the drug until Avenzo takes over manufacturing; Avenzo owns no plants.",
+   "econType": "owned",
+   "netMarginPct": 32,
+   "econNote": "My estimate. Avenzo would sell in the US itself (it has stated no plan, has never sold a drug and has no partner); outside the US I assume a licensee or distributor. US sales (about 62% of the total on the peak build) at 52%: the tracker's 55% to 65% for an owned oncology drug, cut for a first launch by a small company and for the cost of making an antibody-drug conjugate (higher than for a pill, bought from the licensor at first); sales outside the US (about 38%) at about 25% (royalty and supply terms, or own sales at lower prices): 0.62 x 52 + 0.38 x 25 = 41.7%. Less the DualityBio royalty, which I take at about 9% of sales on average at about $450M of sales (tiers from the mid-single digits to the low teens; rates not disclosed), and about 1 point for the sales milestones (up to $985M, of which I expect only the lower thresholds to be reached) = about 32%. With the royalty at half my rate (4.5%) the value is $2.04 a share; at twice (18%) it is $1.93. The tracker's records use 51% for ORIC's enozertinib (owned, about a 9% royalty) and 42% for Relay's zovegalisib (US own sales, a partner abroad, a 2.5-point royalty); this line is lower because of the larger royalty and the cost of goods. The development and regulatory milestones are in the remaining cost, not the margin.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "My estimate, not consensus; no published figure for any Avenzo drug was found. The company's ~$7B is 2025 sales of Tagrisso and other drugs, not a count of patients, and is not used. US: about 15,800 patients a year with advanced EGFR-mutant lung cancer (229,410 new lung cancers in 2026, SEER, x about 85% non-small cell x about 60% advanced at diagnosis or later x 12% to 15% with the mutation gives about 14,000 to 17,500, my arithmetic, corrected by the second check from the first draft's 17,500 to 22,000); about 75% progress on a third-generation pill and are treated again = about 11,850. The tracker's ORIC record assumes 25,000 patients with the mutation, an unsourced figure about twice what this arithmetic supports; the Summit record's about 13,000 US patients after osimertinib, also unverified, is close to it (on that count this peak would be about $490M and the value $2.02 a share). By the mid-2030s I assume about 55% of these get an antibody-drug conjugate next (iza-bren, if approved in the US; Datroway, approved after an EGFR drug and platinum; sacituzumab tirumotecan, in Phase 3), the rest chemotherapy with or without amivantamab, trials or supportive care = about 6,500. AVZO-1418 would arrive about four years after iza-bren and seven after Datroway; its case is gentler blood toxicity (no growth-factor support, Grade 3 or 4 neutropenia 6% against 46% for iza-bren) at a similar response rate, so I give it about 20% of conjugate use = about 1,300 starts a year. Time on drug about 0.75 years (iza-bren's Phase 3 median progression-free survival 11.1 months and duration of response 10.4 months; AVZO-1418's median time on treatment so far is 17.4 weeks with 26 patients still on it) = about 980 patient-years, at about $280,000 net a year (Datroway's launch price of nearly $4,900 per 100 mg vial is about $24,500 a three-weekly dose at 6 mg/kg for 70 kg, about $420,000 a year at list; I take off about a third for discounts, dose reductions and the US pricing agreements large companies have signed) = about $275M in the US. Both the 0.75 years on treatment and the 20% share for a third or fourth conjugate to market are generous: iza-bren's global Phase 1 gave 6.9 months of median progression-free survival at its chosen dose, and the commercial reviewer's own build, with a 15% share and about 0.65 years, gives about $370M. Outside the US (Europe, Japan, Korea and the rest of Avenzo's territory): the EGFR mutation is far more common in Asia (about 49% of advanced non-small cell lung cancer against 12.8% in Europe), and Tagrisso's 2025 sales in Europe and the established rest of the world were $2.2B against $3.1B in the US; with lower prices and a later launch through a partner I add 60% of US sales (about $165M), the less well supported figure. Total about $440M, entered as $450M. Against actual sales: Datroway, the approved conjugate here, sold $413M worldwide in nine months of 2026 across three uses; Padcev $1.94B in 2025 and Trodelvy about $1.4B, each as the first conjugate in its disease. Range: $180M (conjugates take less of second line as iza-bren and Datroway move into first line, and AVZO-1418 takes about 8% of what is left; $1.85 a share) to $750M (a 25% share, or use in an earlier line; $2.17 a share). Other uses (urothelial cancer 2 of 3, colorectal 2 of 6, head and neck 1 of 2, lung cancer without a driver mutation 1 of 14) are not counted.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.5,
+   "loeBasis": "A biologic licence application would give 12 years of US reference-product exclusivity from an approval assumed about mid-2032, to about mid-2044 (2044.5). The composition-of-matter applications on the bispecific antibody and conjugate are pending and would expire in 2041 to 2044 before any extension; only the linker-payload family has issued US patents (merger prospectus, portfolio at 10 Jul 2026). So exclusivity, not the patents, sets the date. Medicare could set a price for a biologic from the thirteenth year after approval, about 2045, after the exclusivity ends. With exclusivity two years shorter (2042.5) the value is $1.98 a share. Timeline, my estimates on company guidance: recommended dose and Phase 2 start mid-2027 (guided); Phase 2 data about mid-2028; a randomized Phase 3 against platinum chemotherapy or an approved conjugate, about 550 patients, from late 2028 with a progression-free survival readout about early 2031 (iza-bren's Phase 3 randomized 432 and Datroway's TROPION-Lung15 744); filing about mid-2031 and approval about mid-2032 on a standard 12-month review. Fast Track allows a rolling submission. No registrational design has been agreed with the FDA. A faster route through accelerated approval on response rate, which Datroway took, is less likely for a follower once iza-bren is approved on a randomized trial.",
+   "remainingDevCostUSDm": 415,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate from Phase 1 5%, the tracker's starting point for Phase 1 cancer lines (its records for Vir's VIR-5500, Immatics' IMA402 and IMA203CD8, Immunocore's IMC-P115C, Recursion's REC-1245, Kura's darlifarnib and Nurix's NX-1607 all start there). Up 4: the class has an approved medicine in this setting (Datroway's accelerated approval after an EGFR drug and platinum), and the same target pair and payload class beat platinum chemotherapy in iza-bren's Phase 3 (hazard ratio 0.40 for progression, 26 Oct 2026), though that trial was run in China only. Up 2: 10 confirmed responses in 19 EGFR-mutant patients (53%; 63% counting 2 unconfirmed), as the investigators assessed them, and Fast Track. Down 1: no recommended dose (6 mg/kg exceeded the maximum tolerated dose), no progression-free survival or duration data, about 17 weeks of median treatment and 19 patients. Result 10% (5 + 4 + 2 - 1). The 53% is not directly comparable with iza-bren's 60.2%: that figure was read centrally in a China-only Phase 3, Avenzo's are its investigators' own, and iza-bren's global Phase 1 gave 30% to 33% at its chosen dose (29.6% confirmed). Peers among the tracker's Phase 1 solid-tumour lines: Vir's VIR-5500 16% (on PSA responses in 82% of 17 patients), Immatics' IMA402 8%, Kura's darlifarnib 5% to 15%, Recursion's REC-1245 and Immunocore's IMC-P115C 5%, Nurix's NX-1607 4%; this sits in the middle because the class has already succeeded in the same patients. Next step 50%: that the updated Phase 1 data in the second half of 2027 show both a confirmed response rate of 40% or more and median progression-free survival of 8 months or more, with the blood-toxicity edge intact; iza-bren's global Phase 1 was below both (6.9 months at its chosen dose). Success would lift approval to 20%: 50% x 20% = 10%. On these odds the line's value is below zero (-$82M), because the engine charges development at a Phase 1 weight of 36% while the profits count at 10%: a good readout, which raises the odds and the development the engine expects to be spent, lowers the value by about $0.34 a share, and a bad one, which ends the line, raises it by about $0.34. With approval certain the line is still worth about -$26M and the shares $2.52: at a $450M peak the profits do not cover the full $415M of development and DualityBio milestones the line is charged (with approval certain it breaks even at a peak of about $490M).",
+   "keyTrial": "AVENTINE-1 (NCT07038343): open-label Phase 1/2; Phase 1 dose escalation and backfill alone (part 1a) and with pembrolizumab (part 1b), Phase 2 dose optimisation and tumour-specific expansions alone and in combination; primary endpoints dose-limiting toxicity, maximum tolerated or recommended dose and adverse events (Phase 1), response rate (Phase 2); US and China sites; no comparator. Patients with a prior topoisomerase I conjugate or drug-induced lung inflammation are excluded.",
+   "efficacy": "Cut-off 19 Oct 2026 (EORTC-NCI-AACR, 18 Nov 2026), investigator-assessed: 48 evaluable patients at 2 to 5.5 mg/kg, response rate 38% (18 of 48; 16 confirmed). EGFR-mutant lung cancer after a third-generation EGFR pill (19 patients, 58% after platinum): 12 responses (63%; 10 confirmed, 53%), disease control 95%, 15 of 19 still on treatment. Other tumours: urothelial 2 of 3, colorectal 2 of 6, head and neck 1 of 2, lung cancer without a driver mutation 1 of 14. No progression-free survival or duration of response yet. At the 13 May 2026 cut-off 5 of 18 had responded.",
+   "safety": "At 2 to 5.5 mg/kg (48 patients): no dose-limiting toxicity; treatment-related Grade 3 or worse events 23%, serious events 10%, dose reductions 15%, discontinuation 2%; anaemia 33% (Grade 3 or 4, 4%), neutropenia 19% (Grade 3 or 4, 6%) without growth-factor prophylaxis; one Grade 2 pneumonitis. At 6 mg/kg (13 patients) dose-limiting events on both schedules (diarrhoea, gastroenteritis with pancytopenia, raised liver enzymes with Grade 3 pneumonitis, neutropenia). Infusion reactions in 5 of the first 32 patients (15.6%), which the company calls a class risk. Deaths so far judged unrelated (opioid overdose, cardiorespiratory arrest, aspiration). For comparison, iza-bren's Phase 3: Grade 3 or worse treatment-related events 78.7%, Grade 3 or worse neutropenia 46.3%, dose reductions 60.2%.",
+   "evidenceGaps": "No recommended dose; no progression-free survival, duration of response or central review; 19 EGFR-mutant patients; no FDA view of a registrational design; no data with pembrolizumab; lung inflammation, the main risk of the payload class (Datroway: fatal in 1.7% of 484 lung cancer patients), needs far more patients to judge. The two decks the company filed in November disagree in places on the AVZO-023 safety figures, so slide figures are taken from the 24 Nov deck and the 8-K text.",
+   "nextCatalyst": "Phase 2 start mid-2027 and updated Phase 1 data in the second half of 2027 (both guided).",
+   "competition": "Iza-bren (izalontamab brengitecan; SystImmune and Bristol Myers Squibb, which paid $800M up front): the same EGFR and HER3 bispecific idea; its China Phase 3 after a third-generation pill (432 patients) gave median progression-free survival of 11.1 against 5.7 months on platinum chemotherapy and a confirmed response rate of 60.2% against 34.5% (Lancet, 26 Oct 2026); breakthrough designation in the US; global registrational trials after a pill and in first line are running; not approved in the US and no filing date found. Datroway (datopotamab deruxtecan, AstraZeneca and Daiichi Sankyo; TROP2): US accelerated approval after an EGFR drug and platinum (response 45% in 114 patients by central review, median duration 6.5 months); its Phase 3 TROPION-Lung15 had a primary completion about June 2026 with no result found. Sacituzumab tirumotecan (Merck and Kelun; TROP2) is in Phase 3. Patritumab deruxtecan (HER3) was withdrawn in this use in May 2025 after its Phase 3 missed overall survival. Other EGFR and HER3 conjugates are in Phase 1 or 2 (Junshi JS212, BioNTech BNT3212, Innovent IBI3005, CStone CS5007, ALX Oncology ALX2004). Amivantamab-based treatment and its share after a pill were not researched. A later entrant can take patients for whom iza-bren's blood toxicity or Datroway's mouth sores matter, and centres that want an option without growth-factor support; it cannot claim first or best efficacy, and as iza-bren and Datroway move into first line, fewer patients reach second line without a conjugate.",
+   "categoryName": "EGFR-mutant non-small cell lung cancer after EGFR inhibitors",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Iza-bren (izalontamab brengitecan; SystImmune and Bristol Myers Squibb; positive China Phase 3), Datroway (datopotamab deruxtecan; approved), sacituzumab tirumotecan (Merck and Kelun; Phase 3), patritumab deruxtecan (withdrawn in this use), platinum chemotherapy, amivantamab-based regimens.",
+   "risks": [
+    "Iza-bren is approved in the US years earlier with BMS behind it, and conjugates move into first line, so second-line use is smaller and already taken",
+    "The tolerability edge narrows at the dose chosen for Phase 2, or lung inflammation appears in larger numbers",
+    "The FDA asks for a randomized trial against an approved conjugate rather than chemotherapy, making the trial larger and slower",
+    "Manufacturing depends on the licensor in China until Avenzo transfers it; the merger prospectus names the BIOSECURE Act as a risk to one of its manufacturers",
+    "Royalties and up to $1.14B of milestones to DualityBio take about a quarter of the margin"
+   ],
+   "sources": [
+    {
+     "name": "Avenzo release: AVZO-1418 Phase 1 results at EORTC-NCI-AACR",
+     "date": "2026.11.18",
+     "url": "https://investors.avenzotx.com/investors/news/news-details/2026/Avenzo-Therapeutics-Presents-Positive-Preliminary-Results-from-the-Phase-1-Study-of-AVZO-1418-a-Potentially-Best-in-Class-EGFRHER3-Bispecific-Antibody-Drug-Conjugate-at-the-38th-EORTC-NCI-AACR-Symposium/default.aspx"
+    },
+    {
+     "name": "Avenzo corporate presentation (Ex. 99.1 to the 8-K of 24 Nov 2026)",
+     "date": "2026.11.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526473372/d503862dex991.htm"
+    },
+    {
+     "name": "Rallybio and Avenzo merger proxy statement and prospectus (424B3), Avenzo business, risk factors and licences",
+     "date": "2026.10.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526422924/d71655d424b3.htm"
+    },
+    {
+     "name": "Form 8-K: merger closing, licence summaries and recent developments",
+     "date": "2026.11.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039d8k.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07038343 (AVENTINE-1)",
+     "date": "2026.10.16",
+     "url": "https://clinicaltrials.gov/study/NCT07038343"
+    },
+    {
+     "name": "OncLive: iza-bren PANKU-Lung01 Phase 3 results after a third-generation EGFR pill",
+     "date": "2026.10.26",
+     "url": "https://www.onclive.com/view/iza-bren-improves-pfs-vs-platinum-chemo-in-egfr-mutated-nsclc-after-third-generation-tki"
+    },
+    {
+     "name": "Bristol Myers Squibb Q3 2026 results release (iza-bren Phase 3 interim results)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm"
+    },
+    {
+     "name": "Datroway (datopotamab deruxtecan) US prescribing information, DailyMed",
+     "date": "2026.05.27",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2950227c-6230-4ca4-a135-46e44d9424a0"
+    },
+    {
+     "name": "AstraZeneca nine-month 2026 results (Tagrisso and Datroway sales)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm"
+    },
+    {
+     "name": "AstraZeneca full-year 2025 results (Tagrisso sales by region)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426001073/a3234s.htm"
+    },
+    {
+     "name": "SEER cancer stat facts: lung and bronchus",
+     "date": "2026.12.09",
+     "url": "https://seer.cancer.gov/statfacts/html/lungb.html"
+    },
+    {
+     "name": "Melosky et al., EGFR mutation prevalence in advanced NSCLC (meta-analysis), Mol Diagn Ther",
+     "date": "2021.11.23",
+     "url": "https://doi.org/10.1007/s40291-021-00563-1"
+    },
+    {
+     "name": "BioSpace: Datroway first approval and launch price",
+     "date": "2025.01.17",
+     "url": "https://www.biospace.com/fda/astrazeneca-daiichi-sankyos-adc-wins-first-approval-despite-mixed-data"
+    },
+    {
+     "name": "OncLive: patritumab deruxtecan BLA withdrawn in EGFR-mutated NSCLC",
+     "date": "2025.05.29",
+     "url": "https://www.onclive.com/view/bla-is-withdrawn-for-patritumab-deruxtecan-in-egfr-mutated-nsclc"
+    },
+    {
+     "name": "OncLive: iza-bren global Phase 1 dose expansion after a third-generation EGFR pill (2.5 mg/kg: 33.3% responses, 29.6% confirmed, median progression-free survival 6.9 months; read by the second check)",
+     "date": "2026.09.12",
+     "url": "https://www.onclive.com/view/iza-bren-orr-pfs-post-osimertinib-egfr-mutated-nsclc"
+    }
+   ]
+  },
+  {
+   "id": "avzo-023-2l-hr-positive-breast-cancer",
+   "drug": "AVZO-023",
+   "brand": "none yet",
+   "codes": "AVZO-023 (ARTS-023, from Allorion Therapeutics)",
+   "indication": "Hormone-receptor-positive, HER2-negative metastatic breast cancer after a CDK4/6 inhibitor, with fulvestrant (with or without AVZO-021)",
+   "modality": "small molecule (oral)",
+   "target": "CDK4",
+   "mechanism": "A pill taken twice daily that blocks CDK4, the kinase that drives the cell cycle in hormone-receptor-positive breast cancer, while sparing CDK6 (about 59-fold selectivity in the company's assays). Blocking CDK6 is thought to cause most of the neutropenia of today's CDK4/6 drugs, so a selective drug may allow fuller, continuous dosing. Combined with fulvestrant, and in a triplet with the CDK2 inhibitor AVZO-021, to delay resistance.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 part of the Phase 1/2 ORION-1 (NCT06998407; registry start 20 Aug 2025, the company says June 2025; 380 patients planned; primary completion August 2028 on the registry). 23 patients treated at 25 to 150 mg twice daily by 23 Oct 2026; the company says 100 mg twice daily may be the dose to develop and is still testing 150 mg and a once-daily schedule. The triplet with AVZO-021 and fulvestrant has been enrolling since May 2026. The Phase 2 part (letrozole or fulvestrant, with or without AVZO-021) is guided for 2027 and updated data and the first triplet data for the second half of 2027; the company then plans one or more registrational Phase 3 trials in second and or first line. Sites in Europe, Korea and Australia are listed but not yet recruiting. Allorion runs its own study in China. Nothing has been agreed with the FDA.",
+   "designations": "None.",
+   "rights": "Licensed from Allorion Therapeutics under the agreement of 3 Jan 2024 (option exercised in the second quarter of 2025, $15M) for the world outside Mainland China, Hong Kong, Macau and Taiwan. Across the CDK4 and CDK2 programmes together Avenzo has paid $40M up front, $15M for the option and $15M of milestones, and still owes development and regulatory milestones of up to $337.5M, sales milestones of up to $1.05B and tiered royalties from the mid-single digits to the low teens. Avenzo must also supply Allorion's trials outside its territory.",
+   "econType": "owned",
+   "netMarginPct": 36,
+   "econNote": "My estimate. US sales by Avenzo (about 62% of the total on the peak build) at 57%, within the tracker's 55% to 65% for an owned oncology pill but at the lower end for a first launch against Pfizer, Novartis and Lilly; sales outside the US (about 38%) at about 25% through a licensee or at lower prices: 0.62 x 57 + 0.38 x 25 = 44.8%. Less the Allorion royalty at about 8% on average at this sales level (tiers from the mid-single digits to the low teens; rates not disclosed) and about 1 point for sales milestones = about 36%. With the royalty at half my rate the value is $2.01 a share; at twice it is $1.99. The tracker uses 42% for Relay's zovegalisib and 46% for Celcuity's gedatolisib in the same second-line patients (both with smaller royalties) and 50% to 55% for Olema's palazestrant (no royalty).",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate, not consensus; none was found. The company's ~$15B is today's sales of Ibrance, Kisqali and Verzenio ($14.6B in 2025 on their sellers' reports), not a count of patients, and is not used. US: about 37,000 patients a year reach second-line treatment after a CDK4/6 inhibitor, the figure the tracker's Celcuity and Relay records use (Olema's record assumes 30,000; no named source gives a national count). About 50% are given an endocrine-based treatment rather than chemotherapy (51% in a French cohort of 538, 33% in an Italian one of 254; I assume the share rises with oral oestrogen-receptor drugs and selective CDK4 data) = about 18,500, and about 35% of those a regimen that keeps blocking CDK4 (CDK4/6 rechallenge is 9% in the French cohort today; abemaciclib after a CDK4/6 drug and atirmociclib's randomized Phase 2, hazard ratio 0.60, give it support; about half of these patients have no ESR1 or PI3K pathway target) = about 6,500. AVZO-023 would be the third selective CDK4 drug, behind Pfizer's atirmociclib and BeOne's BGB-43395, both in first-line Phase 3 now: I give it about 20% = about 1,300 starts a year, for about 0.75 years (atirmociclib with fulvestrant 9.4 months median progression-free survival in its randomized Phase 2; AVZO-023's median time on treatment so far 16.7 weeks) = about 970 patient-years at about $160,000 net a year (Ibrance lists at $15,741 for 30 days, about $189,000 a year, and its Medicare negotiated price from 2027 is half that; I take a new drug near Ibrance's list less about 15%) = about $155M in the US. Outside the US (Europe, Japan, where ribociclib is not approved, and the rest of Avenzo's territory) I add 60%, as the tracker's Relay record does (about $95M). Total about $250M. Against actual sales: Truqap, a second-line drug for a biomarker-selected half of these patients, sold $728M in 2025; RBC estimates $2.6B of peak sales for atirmociclib, led by first line. If the triplet with AVZO-021 became the regimen Avenzo would sell two drugs per patient; that is not counted. First-line use, which the company names as a goal, is not counted either: it needs a Phase 3 of about 1,000 patients against a CDK4/6 drug, about five years behind two large rivals already running theirs. Range: $100M (atirmociclib is approved for second line first and the class stays small) to $1.5B (a first-line win).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "The composition-of-matter application on AVZO-023 and its US and international counterparts are pending (no issued patent) and would expire in 2043 to 2045 before any extension (merger prospectus). New chemical entity exclusivity would run only five years from approval, about 2038. I use 2043, the earliest expiry of the pending family without extension, which assumes a patent issues. Medicare could set a price for a pill from about the ninth year after an approval at the end of 2032, so about 2042, a year before; that would cut the price on the Medicare share of patients for about a year. With exclusivity two years shorter on both lines the value is $1.97 a share. Timeline, my estimates on company guidance: Phase 2 part from 2027 (guided), data about late 2028, a randomized second-line Phase 3 of about 450 patients from early 2029 with a readout about mid-2031, filing late 2031 and approval about the end of 2032 on a standard review = launch 2033. Nothing has been agreed with the FDA.",
+   "remainingDevCostUSDm": 225,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 4,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate from Phase 1 5%, the tracker's starting point for Phase 1 cancer lines (as for AVZO-1418). Up 2: the approach is supported in these patients by a randomized trial of a rival selective CDK4 drug (atirmociclib with fulvestrant against fulvestrant or everolimus with exemestane: hazard ratio 0.60, p=0.0007, median 9.4 against 6.6 months), and CDK4 is the validated half of a class that sold $14.6B in 2025. Down 2: 15 evaluable patients (3 confirmed and 1 unconfirmed responses at 100 mg or more twice daily, 20% confirmed, after a median of four earlier treatments), no chosen dose, and neutropenia that was dose-limiting at 100 mg twice daily in one patient and occurred in 48% overall; the company's two November decks also disagree on the safety figures. Down 1: a third selective CDK4 drug will need a randomized Phase 3 against an active control in a line where its rivals may already be approved, and nothing is agreed with the FDA. Result 4% (5 + 2 - 2 - 1). Peers among the tracker's Phase 1 solid-tumour lines: Olema's OP-3136 in breast cancer 7%, Recursion's REC-1245 5%, Nurix's NX-1607 4%. Next step 35%: that the updated data in the second half of 2027, at a settled dose, show a confirmed response rate of 20% or more and median progression-free survival of 8 months or more after a CDK4/6 drug; eight months is a high bar in patients with a median of four earlier treatments (AVZO-021 alone gave 5.3 months in a similar group). Success would lift approval to about 11.4%: 35% x 11.4% = 4%. On these odds the line is worth about -$32M; a good readout would lower the value by about $0.14 a share and a bad one raise it by about $0.08. With approval certain it is still worth about -$31M: a third entrant's second-line sales, after the royalty, do not pay for the trials and the about $120M of Allorion milestones I attribute to it. That depends on the share of Allorion's total assigned to this line, which no filing gives: with approval certain the line breaks even at about $77M of the $120M, and on the commercial reviewer's split ($60M of it treated as payable on approval and weighted by the odds) it would be worth about $12M. Use in first line, which is not modelled, is the only route to a clearly positive value.",
+   "keyTrial": "ORION-1 (NCT06998407): open-label Phase 1/2; part 1A AVZO-023 twice daily with fulvestrant (colorectal patients alone), part 1B with AVZO-021 and fulvestrant, part 1C with AVZO-021 and letrozole; Phase 2 cohorts with letrozole or fulvestrant, with or without AVZO-021; Phase 2 primary endpoint confirmed response rate by investigator; up to two earlier CDK4/6 drugs allowed, no earlier selective CDK2 or CDK4 drug.",
+   "efficacy": "Cut-off 23 Oct 2026 (8-K, 24 Nov 2026), investigator-assessed: 15 evaluable breast cancer patients at 100 mg or more twice daily, 95% after a CDK4/6 drug, median four earlier treatments: 4 partial responses (27%; 3 confirmed, 20%), all at 100 mg twice daily (4 of 8, one of them unconfirmed); disease control 73%; tumour shrinkage in 10 of 15; median time on treatment 16.7 weeks, 10 of 15 still on treatment, 6 for 24 weeks or more. No progression-free survival. At the earlier 14 May 2026 cut-off 1 unconfirmed response in 6.",
+   "safety": "23 patients (25 to 150 mg twice daily): one dose-limiting event (Grade 3 neutrophil decrease at 100 mg twice daily, Grade 4 on rechallenge), none at 150 mg; neutrophil decrease 48% overall (at 100 mg, 33%, Grade 3 or 4 in 11%); diarrhoea 9%, all Grade 1 or 2; treatment-related Grade 3 or 4 events 22%; dose reductions 13%; no discontinuations and no serious adverse events. Half-life about 10 hours. For comparison, palbociclib's first-line label shows Grade 3 or 4 neutropenia in 66%; BGB-43395 had diarrhoea in 84% in its Phase 1 (company's citation).",
+   "evidenceGaps": "No progression-free survival; 15 evaluable patients; dose and schedule not settled; no randomized data; the triplet with AVZO-021 has reported nothing; slide 25 and slide 31 of the November deck give different neutropenia and diarrhoea rates; no FDA view; whether a Phase 3 would be in second line, first line or both is not decided.",
+   "nextCatalyst": "Phase 2 part of ORION-1 in 2027; updated doublet data and the first triplet data in the second half of 2027 (guided).",
+   "competition": "Atirmociclib (Pfizer): randomized Phase 2 FOURLIGHT-1 after a CDK4/6 drug was positive (hazard ratio 0.60, March 2026); the first-line Phase 3 FourLight-3 against a CDK4/6 drug with letrozole is enrolling; RBC expects a launch in 2027 and peak sales of $2.6B. BGB-43395 (BeOne): first-line Phase 3 against a CDK4/6 drug, about 1,056 patients, started in the second quarter of 2026; 63% to 68% confirmed responses with letrozole in first-line Phase 1. Roche's GDC-4198 and GDC-0587 and NiKang's NKT5097 are earlier. In second line after a CDK4/6 drug: chemotherapy (47% to 67% of patients in European cohorts), abemaciclib rechallenge, capivasertib (Truqap, $728M in 2025), gedatolisib, oral oestrogen-receptor drugs for ESR1 mutations (elacestrant; imlunestrant with abemaciclib), and conjugates (Datroway, Enhertu, Trodelvy); iza-bren was also positive in Phase 3 in pretreated hormone-receptor-positive breast cancer. A later entrant can take patients who need continued CDK4 blockade with less neutropenia and diarrhoea than the older drugs; if selective CDK4 drugs become first-line standard, the second-line case for another CDK4 drug weakens.",
+   "categoryName": "HR-positive, HER2-negative breast cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Atirmociclib (Pfizer; randomized Phase 2 positive, first-line Phase 3), BGB-43395 (BeOne; first-line Phase 3), Ibrance, Kisqali and Verzenio (CDK4/6), Truqap (capivasertib), gedatolisib, elacestrant, imlunestrant, Datroway, Enhertu, Trodelvy.",
+   "risks": [
+    "Atirmociclib or BGB-43395 reaches first line and second line years earlier, leaving little room for a third selective CDK4 drug",
+    "The dose that controls the cancer also brings back the neutropenia the drug was designed to avoid",
+    "The triplet with AVZO-021 adds toxicity without enough benefit, leaving the CDK2 programme without a use",
+    "A Phase 3 needs a partner or more equity; the development and Allorion milestones exceed what second-line sales return"
+   ],
+   "sources": [
+    {
+     "name": "Form 8-K: AVZO-023 ORION-1 preliminary Phase 1 data",
+     "date": "2026.11.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526473372/d503862d8k.htm"
+    },
+    {
+     "name": "Avenzo corporate presentation (Ex. 99.1 to the 8-K of 24 Nov 2026)",
+     "date": "2026.11.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526473372/d503862dex991.htm"
+    },
+    {
+     "name": "Rallybio and Avenzo merger proxy statement and prospectus (424B3), Avenzo business, risk factors and licences",
+     "date": "2026.10.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526422924/d71655d424b3.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06998407 (ORION-1)",
+     "date": "2026.12.07",
+     "url": "https://clinicaltrials.gov/study/NCT06998407"
+    },
+    {
+     "name": "BioPharma Dive: atirmociclib FOURLIGHT-1 results, Phase 3 plans and RBC estimate",
+     "date": "2026.03.17",
+     "url": "https://www.biopharmadive.com/news/pfizer-breast-cancer-atirmociclib-cdk-results/814919/"
+    },
+    {
+     "name": "Pfizer Q1 2026 results release (FOURLIGHT-1, Ibrance sales)",
+     "date": "2026.05.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000053/pfe-3292026xex99.htm"
+    },
+    {
+     "name": "BeOne ASCO 2026 release (BGB-43395 first-line data and Phase 3)",
+     "date": "2026.06.01",
+     "url": "https://www.nasdaq.com/press-release/beone-medicines-highlights-accelerating-solid-tumor-pipeline-new-data-asco-2026-2026"
+    },
+    {
+     "name": "SEER cancer stat facts: female breast cancer subtypes",
+     "date": "2026.12.09",
+     "url": "https://seer.cancer.gov/statfacts/html/breast-subtypes.html"
+    },
+    {
+     "name": "Varnier et al., treatment after CDK4/6 inhibitors in ESME-MBC, ESMO Open",
+     "date": "2025.09.17",
+     "url": "https://doi.org/10.1016/j.esmoop.2025.105803"
+    },
+    {
+     "name": "Cazzaniga et al., second line after CDK4/6 inhibitors (HERMIONE-13), ESMO Real World Data Digit Oncol",
+     "date": "2026.01.06",
+     "url": "https://doi.org/10.1016/j.esmorw.2025.100665"
+    },
+    {
+     "name": "Ibrance (palbociclib) US prescribing information, DailyMed",
+     "date": "2026.11.30",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fecbdd7d-b729-41b5-9872-231b8fe104ce"
+    },
+    {
+     "name": "Becker's Hospital Review: Medicare negotiated prices for 2027 (Ibrance)",
+     "date": "2025.11.25",
+     "url": "https://www.beckershospitalreview.com/pharmacy/cms-to-cut-prices-on-15-costly-drugs-in-2027"
+    },
+    {
+     "name": "Novartis Q4 and full-year 2025 results (Kisqali sales)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-99_1.htm"
+    },
+    {
+     "name": "Eli Lilly Q4 and full-year 2025 results (Verzenio sales)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000008/q425lillysalesandearningsp.htm"
+    },
+    {
+     "name": "pharmaphorum: AstraZeneca 2025 results (Truqap sales; secondary source)",
+     "date": "2026.02.10",
+     "url": "https://pharmaphorum.com/news/astrazeneca-raises-guidance-stellar-cancer-drugs-growth"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Form 8-K: merger closing, share count, equity awards, licence summaries (Avenzo Therapeutics, formerly Rallybio)",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039d8k.htm"
+  },
+  {
+   "name": "Closing press release (Ex. 99.1 to the 8-K of 25 Nov 2026)",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039dex991.htm"
+  },
+  {
+   "name": "Unaudited pro forma combined financial information (Ex. 99.2)",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039dex992.htm"
+  },
+  {
+   "name": "Avenzo corporate presentation, November 2026 (Ex. 99.3)",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039dex993.htm"
+  },
+  {
+   "name": "Avenzo unaudited interim financial statements at 30 Sep 2026 (Ex. 99.4)",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039dex994.htm"
+  },
+  {
+   "name": "Avenzo management discussion and analysis, Q3 2026 (Ex. 99.5)",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039dex995.htm"
+  },
+  {
+   "name": "Rallybio and Avenzo merger proxy statement and prospectus (424B3)",
+   "date": "2026.10.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526422924/d71655d424b3.htm"
+  },
+  {
+   "name": "Form S-4 (Avenzo first-quarter 2026 statements)",
+   "date": "2026.07.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526304966/d71655ds4.htm"
+  },
+  {
+   "name": "Form 8-K: AVZO-023 ORION-1 preliminary Phase 1 data",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526473372/d503862d8k.htm"
+  },
+  {
+   "name": "Avenzo corporate presentation (Ex. 99.1 to the 8-K of 24 Nov 2026)",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526473372/d503862dex991.htm"
+  },
+  {
+   "name": "Merger announcement release (Ex. 99.1 to the 8-K of 1 Jun 2026)",
+   "date": "2026.06.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526249790/d19106dex991.htm"
+  },
+  {
+   "name": "Merger announcement presentation (Ex. 99.2 to the 8-K of 1 Jun 2026)",
+   "date": "2026.06.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526249790/d19106dex992.htm"
+  },
+  {
+   "name": "Rallybio 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000162828026067422/rlyb-20260930.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Avenzo Therapeutics, formerly Rallybio (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001739410.json"
+  },
+  {
+   "name": "Schedule 13D, OrbiMed (share count at 20 Nov 2026)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739410/000094787126001068/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Avenzo pipeline page",
+   "date": "2026.12.09",
+   "url": "https://avenzotx.com/pipeline"
+  },
+  {
+   "name": "Avenzo release: AVZO-1418 Phase 1 results at EORTC-NCI-AACR",
+   "date": "2026.11.18",
+   "url": "https://investors.avenzotx.com/investors/news/news-details/2026/Avenzo-Therapeutics-Presents-Positive-Preliminary-Results-from-the-Phase-1-Study-of-AVZO-1418-a-Potentially-Best-in-Class-EGFRHER3-Bispecific-Antibody-Drug-Conjugate-at-the-38th-EORTC-NCI-AACR-Symposium/default.aspx"
+  },
+  {
+   "name": "Avenzo release: VelaVigo's China data for AVZO-103 (VBC103) at ESMO Asia",
+   "date": "2026.12.04",
+   "url": "https://avenzotherapeutics2026ir.q4web.com/investors/news/news-details/2026/Avenzo-Therapeutics-Announces-Preliminary-Results-from-Partner-VelaVigos-Phase-1-China-Based-Study-of-VBC103-AVZO-103-a-Potential-First-in-Class-Nectin-4TROP2-Bispecific-ADC-Presented-at-ESMO-Asia-Congress-2026/default.aspx"
+  },
+  {
+   "name": "Avenzo release: clinical collaboration with Gilead (AVZO-021 and Trodelvy)",
+   "date": "2024.09.03",
+   "url": "https://investors.avenzotx.com/investors/news/news-details/2024/AVENZO-THERAPEUTICS-ANNOUNCES-CLINICAL-STUDY-COLLABORATION-WITH-GILEAD-SCIENCES-TO-EVALUATE-AVZO-021-AND-TRODELVY-IN-HRHER2-METASTATIC-BREAST-CANCER-09-03-2024/default.aspx"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07038343 (AVENTINE-1, AVZO-1418)",
+   "date": "2026.10.16",
+   "url": "https://clinicaltrials.gov/study/NCT07038343"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06998407 (ORION-1, AVZO-023)",
+   "date": "2026.12.07",
+   "url": "https://clinicaltrials.gov/study/NCT06998407"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05867251 (AVZO-021 Phase 1/2)",
+   "date": "2026.09.28",
+   "url": "https://clinicaltrials.gov/study/NCT05867251"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07193511 (BEACON-1, AVZO-103)",
+   "date": "2026.10.05",
+   "url": "https://clinicaltrials.gov/study/NCT07193511"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07299747 (VelaVigo's China study of VBC103)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07299747"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.12.07",
+   "url": "https://stockanalysis.com/stocks/avzo/forecast/"
+  },
+  {
+   "name": "BioPharma Dive: Avenzo and Rallybio reverse merger",
+   "date": "2026.06.01",
+   "url": "https://www.biopharmadive.com/news/avenzo-rallybio-reverse-merger-cancer-drugs/821613/"
+  },
+  {
+   "name": "OncLive: iza-bren PANKU-Lung01 Phase 3 results after a third-generation EGFR pill",
+   "date": "2026.10.26",
+   "url": "https://www.onclive.com/view/iza-bren-improves-pfs-vs-platinum-chemo-in-egfr-mutated-nsclc-after-third-generation-tki"
+  },
+  {
+   "name": "Bristol Myers Squibb Q3 2026 results release (iza-bren Phase 3 interim results)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb 10-Q for Q1 2024 (SystImmune licence terms)",
+   "date": "2024.04.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427224000096/bmy-20240331.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb 10-K for 2025 (Medicare negotiation timing; pricing agreement)",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm"
+  },
+  {
+   "name": "Datroway (datopotamab deruxtecan) US prescribing information, DailyMed",
+   "date": "2026.05.27",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2950227c-6230-4ca4-a135-46e44d9424a0"
+  },
+  {
+   "name": "AstraZeneca nine-month 2026 results (Tagrisso and Datroway sales)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm"
+  },
+  {
+   "name": "AstraZeneca full-year 2025 results (Tagrisso sales by region)",
+   "date": "2026.02.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426001073/a3234s.htm"
+  },
+  {
+   "name": "Pfizer Q4 and full-year 2025 results (Ibrance and Padcev sales)",
+   "date": "2026.02.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000005/pfe-12312025xex99.htm"
+  },
+  {
+   "name": "Pfizer Q1 2026 results release (FOURLIGHT-1, Ibrance and Padcev sales)",
+   "date": "2026.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000053/pfe-3292026xex99.htm"
+  },
+  {
+   "name": "Pfizer Q3 2026 results release (Ibrance and Padcev sales)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm"
+  },
+  {
+   "name": "Novartis Q4 and full-year 2025 results (Kisqali sales)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-99_1.htm"
+  },
+  {
+   "name": "Eli Lilly Q4 and full-year 2025 results (Verzenio sales)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000008/q425lillysalesandearningsp.htm"
+  },
+  {
+   "name": "BioPharma Dive: atirmociclib FOURLIGHT-1 results, Phase 3 plans and RBC estimate",
+   "date": "2026.03.17",
+   "url": "https://www.biopharmadive.com/news/pfizer-breast-cancer-atirmociclib-cdk-results/814919/"
+  },
+  {
+   "name": "BeOne ASCO 2026 release (BGB-43395 first-line data and Phase 3)",
+   "date": "2026.06.01",
+   "url": "https://www.nasdaq.com/press-release/beone-medicines-highlights-accelerating-solid-tumor-pipeline-new-data-asco-2026-2026"
+  },
+  {
+   "name": "OncLive: INCB123667 (CDK2) advances to Phase 3 in ovarian cancer",
+   "date": "2026.07.08",
+   "url": "https://www.onclive.com/view/incb123667-advances-to-phase-3-following-encouraging-activity-in-platinum-resistant-ovarian-cancer"
+  },
+  {
+   "name": "Padcev (enfortumab vedotin) US prescribing information, DailyMed",
+   "date": "2026.08.04",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5631d3e-4604-4363-8f20-11dfc5a4a8ed"
+  },
+  {
+   "name": "SEER cancer stat facts: female breast cancer subtypes",
+   "date": "2026.12.09",
+   "url": "https://seer.cancer.gov/statfacts/html/breast-subtypes.html"
+  },
+  {
+   "name": "SEER cancer stat facts: lung and bronchus",
+   "date": "2026.12.09",
+   "url": "https://seer.cancer.gov/statfacts/html/lungb.html"
+  },
+  {
+   "name": "SEER cancer stat facts: bladder",
+   "date": "2026.12.09",
+   "url": "https://seer.cancer.gov/statfacts/html/urinb.html"
+  },
+  {
+   "name": "Melosky et al., EGFR mutation prevalence in advanced NSCLC (meta-analysis), Mol Diagn Ther",
+   "date": "2021.11.23",
+   "url": "https://doi.org/10.1007/s40291-021-00563-1"
+  },
+  {
+   "name": "Varnier et al., treatment after CDK4/6 inhibitors in ESME-MBC, ESMO Open",
+   "date": "2025.09.17",
+   "url": "https://doi.org/10.1016/j.esmoop.2025.105803"
+  },
+  {
+   "name": "Cazzaniga et al., second line after CDK4/6 inhibitors (HERMIONE-13), ESMO Real World Data Digit Oncol",
+   "date": "2026.01.06",
+   "url": "https://doi.org/10.1016/j.esmorw.2025.100665"
+  },
+  {
+   "name": "Becker's Hospital Review: Medicare negotiated prices for 2027 (Ibrance)",
+   "date": "2025.11.25",
+   "url": "https://www.beckershospitalreview.com/pharmacy/cms-to-cut-prices-on-15-costly-drugs-in-2027"
+  },
+  {
+   "name": "BioSpace: Datroway first approval and launch price",
+   "date": "2025.01.17",
+   "url": "https://www.biospace.com/fda/astrazeneca-daiichi-sankyos-adc-wins-first-approval-despite-mixed-data"
+  },
+  {
+   "name": "DIA Global Forum: China out-licensing deals in 2025",
+   "date": "2026.03.01",
+   "url": "https://globalforum.diaglobal.org/issue/march-2026/chinas-out-licensing-deals-bear-fruit-in-2025/"
+  },
+  {
+   "name": "ALX Oncology statistics (stockanalysis.com; secondary source)",
+   "date": "2026.12.09",
+   "url": "https://stockanalysis.com/stocks/alxo/statistics/"
+  },
+  {
+   "name": "OncLive: iza-bren global Phase 1 dose expansion after a third-generation EGFR pill (2.5 mg/kg: 33.3% responses, 29.6% confirmed, median progression-free survival 6.9 months; read by the second check)",
+   "date": "2026.09.12",
+   "url": "https://www.onclive.com/view/iza-bren-orr-pfs-post-osimertinib-egfr-mutated-nsclc"
+  }
+ ],
+ "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances; trials, regulatory and patents; market and competitors with a top-up) compiled that day from the merger prospectus and closing 8-K exhibits, Rallybio's filings, company releases, ClinicalTrials.gov, FDA labels, rivals' reports, SEER and PubMed. Avenzo was private until 20 Nov 2026, so its only financial statements are in the merger prospectus and the closing 8-K; no 10-Q or 10-K of the combined company exists yet. Model check (engine run on these inputs after the second check, valuation date 2026.9, discount rate 12%, tax 21%): AVZO-1418 -$82M, AVZO-023 -$32M; drugs -$114M; plus cash $330.7M = equity $217M; $2.00 per diluted share (108.2M), -61% against $5.19. After costs $0.68 (-87%; the new shares counted at the model value of $2.00, which is below the price); stress test $3.06 (-41%; both lines are dropped as pre-Phase 3, which leaves cash alone, so it is not upside); stress test after costs $0.59 (-89%). Sensitivities (AVZO-1418 is the lead): the price equals the model value at about $6.1B of AVZO-1418 peak sales and the value after costs at about $14.1B; the mean analyst target of $16 needs about $25.1B on today's diluted count (more on the 117.8M shares the treasury method gives at $16); with AVZO-1418's next data certain to succeed the value is $1.66, and with them failing $2.34 (the engine's development charge goes with the line); for AVZO-023 $1.86 and $2.08; at the 8 Dec 2026 close of $6.51 the figures are about $8.4B and $16.4B. AVZO-1418 approval odds of 20% give $1.66, of 5% give $2.17, and certain approval $2.52 ($0.97 after costs); a launch a year later gives $2.02, and $0.72 after costs with the cost period and the raise ($610M) moved by a year; a margin 8 points higher or lower gives $2.07 or $1.94; half the peak gives $1.87, and the range of $180M to $750M gives $1.85 to $2.17; the royalty at half or twice my rate gives $2.04 or $1.93 (AVZO-023: $2.01 or $1.99); AVZO-023 at zero gives $2.30 ($0.84 after costs); exclusivity two years shorter on both lines gives $1.97 (on AVZO-1418 alone $1.98); without stock compensation the value after costs is $0.84. On the commercial reviewer's split of the licensors' milestones (the regulatory parts moved into milestones and weighted by the approval odds: $100M of DualityBio's $155M and $60M of the $120M Allorion share, both his assumptions) the value would be $2.34 a share and $0.88 after costs. No published peak-sales estimate exists to test. Choices that follow the tracker's conventions: tax losses not valued; royalties taken off the margin; the licensors' development and regulatory milestones attributed to a modelled line are in its remaining cost (AVZO-1418: $260M of my estimated own cost plus DualityBio's full $155M; AVZO-023: $105M plus $120M of Allorion's $337.5M, which covers both CDK programmes; the split is my assumption, roughly half to each programme less about $50M tied to later CDK4 uses; this charges the full \"up to\" amounts, part of which are payable only on approval or belong to uses this record does not value, and is kept as the more cautious treatment because no filing splits development from regulatory amounts), and the rest of the milestones on the unmodelled drugs are in the spending at their expected value; stock compensation counted as a cost; cash is the 30 Sep 2026 pro forma figure with no deduction for spending to the price date. Remaining cost of AVZO-1418, my estimate: finish Phase 1 with the pembrolizumab part about $25M, Phase 2 dose optimisation and expansions about 150 patients at about $150,000 = about $25M, a randomized Phase 3 of about 550 patients at about $240,000 = about $133M (the second check raised this from $160,000 a patient, light for a global conjugate trial), manufacturing transfer from DualityBio, validation and launch supply about $45M, long-term safety follow-up and filing about $32M = $260M, plus DualityBio's $155M = $415M. Of AVZO-023: finish Phase 1 about $10M, Phase 2 about 160 patients at about $100,000 = $16M, a randomized second-line Phase 3 of about 450 patients at about $120,000 = $54M, supply, scale-up, follow-up and filing about $25M = $105M. Drugs without a line: AVZO-021 (ARTS-021, an oral selective CDK2 inhibitor licensed from Allorion; on the tracker's New mechanisms list) gave 3 confirmed and 1 unconfirmed responses in 26 patients alone at 150 mg or more daily (company 15%; 11.5% confirmed), median progression-free survival 5.3 months in 33 breast cancer patients after a median of four treatments, and 2 confirmed responses in 13 with fulvestrant; nausea 52%, fatigue 48%, anaemia 39% and dose reductions in 22%; enrolment in its own study is complete, combinations with CDK4/6 drugs, carboplatin and Trodelvy have not reported, and it now continues only in the ORION-1 triplet with AVZO-023, with data in the second half of 2027. There is no standalone registrational plan, the leading CDK2 rival (Incyte's INCB123667) is in Phase 3 in ovarian cancer with cyclin E1 overexpression, and Pfizer, AstraZeneca, Novartis and BeOne have CDK2 drugs in Phase 1, so no peak, timing or probability has a real basis and it has no line; its direct cost (about $8M a year) and its expected milestones are in the spending, and if the triplet succeeds its value would show in a larger AVZO-023 peak. AVZO-103 (VBC103, a Nectin-4 and TROP2 bispecific conjugate with a topoisomerase I payload, licensed from VelaVigo; Fast Track for urothelial cancer after enfortumab vedotin): Avenzo's US study had treated 6 patients by 4 May 2026 and has reported nothing; the licensor's China study (48 patients, cut-off 28 Aug 2026) saw 4 responses in 11 urothelial patients who had all had an MMAE conjugate, 2 confirmed (18%), with stomatitis as the main dose-limiting event and no overall response rate given. The number of patients who progress after enfortumab vedotin was not found and the dose is not set, so it has no line; its direct cost (about $20M a year on average as it moves into Phase 2) and its expected milestones are in the spending. Lilly's LY4052031 (12 of 36 responses after Padcev, company's citation) and Akeso's AK146D1 are ahead or level. Rallybio's own programmes pass to the contingent value rights and are not valued. Not found, and it matters: actual cash at or after closing; any FDA agreement on a registrational trial; a recommended dose for AVZO-1418 or AVZO-023; progression-free survival for either; US, European and Japanese counts of patients after a CDK4/6 drug, after an EGFR pill and after enfortumab vedotin (the peak builds rest on the tracker's earlier assumptions and SEER arithmetic); net prices of any comparator; the royalty rates and milestone triggers in the three licences; amivantamab's place after a pill; any published peak-sales figure or revenue forecast for an Avenzo drug; the analysts' written arguments. Unresolved: the analyst page's mean of $17 against $16 from its own three targets; the number of directors who received the initial option grant (six assumed); whether the pre-funded warrants were exercised; the cause of the 14% fall on 8 Dec 2026 (no news found). Prices: every close before 23 Nov 2026 is Rallybio's, before the 1-for-2 split at closing (and a 1-for-8 split in February 2026 reported in search summaries) and with the $13.90 distribution and the contingent value right attached, so none of it is used; the 52-week range shown is that of the three trading days since listing, 23 to 25 Nov 2026. After the price date the shares closed at $5.385 (27 Nov), $5.30 (30 Nov), $5.33 (1 Dec), $5.60 (2 Dec), $6.04 (3 Dec), $6.90 (4 Dec, the day of VelaVigo's China data), $7.55 (7 Dec, when Leerink and Guggenheim began coverage) and $6.51 (8 Dec). The first-pass row valued AVZO at a higher figure on larger peaks ($1.5B and $1.0B), launches in 2033 and 10% odds; this record replaces it. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, finances and facts. Changes: AVZO-1418 peak sales cut from $600M to $450M, because the first draft's patient count did not follow from its own inputs (229,410 x 0.85 x 0.60 x 12% to 15% gives about 14,000 to 17,500, not 17,500 to 22,000, and about 11,850 after a third-generation pill, not 16,500); the base rates cut from 10% to 5%, the tracker's starting point for Phase 1 cancer lines, which takes the approval odds from 12% to 10% for AVZO-1418 and from 7% to 4% for AVZO-023; the next-event odds cut from 55% to 50% and from 45% to 35%, because each bar needs both a response rate and eight months of progression-free survival, which the rivals' early data did not reach; AVZO-1418's remaining cost raised from $370M to $415M, because $160,000 a patient was light for a global conjugate Phase 3 (low confidence, taken as the cautious side); and the raise rebuilt on those inputs, from $540M to $530M, with stock compensation out of the cash need and no interest income, as in the tracker's Relay, Iambic and Tango records. Corrected: the comparison with iza-bren's 60.2%, which was read centrally in a China-only Phase 3, while Avenzo's figures are its investigators' and iza-bren's global Phase 1 gave 30% to 33%; the peers in the probability rationales, which included two autoimmune lines and a blood-cancer line with a higher base rate; \"more than any conjugate sold as a first entrant\", which no fact file supported, now the $1.94 billion Padcev sold in 2025 on its maker's report; the price range, which covers 23 to 25 Nov 2026 only; the 4 of 8 AVZO-023 responses, one of them unconfirmed; the stress test, which is cash alone and is not upside; and the value after costs, which now states the price at which the new shares are counted. Both reviewers kept the grades (long-term assets Unproven, pipeline promise Early signal), the two lines and the read. The first draft's model value was $2.10 a share and $0.75 after costs (stress test $3.06, $0.60 after costs; its inputs run on the engine as it stands); the final figures are $2.00 and $0.68 ($3.06 and $0.59). With the odds changes alone the value would be $2.20 (it rises because both lines are worth less than they cost), and with the peak and cost changes alone $1.88. Not taken: the commercial reviewer's move of the regulatory milestones into the milestone input, weighted by the approval odds; it is right in principle and the rules allow it, but no filing splits development from regulatory amounts and his split ($100M of $155M; $60M of $120M) is a guess, so the more cautious treatment is kept. On the final inputs his split gives $2.34 a share and $0.88 after costs, and AVZO-023 would be worth about $12M with approval certain instead of about -$31M. New since the draft: nothing found; the odds reviewer reports that the AVZO-023 poster at the San Antonio meeting on 9 Dec 2026 repeats the data released on 24 Nov. Checked again when the changes were applied: the base rates in the tracker's Vir and Immatics records (5% for each Phase 1 cancer line), and that the Cullinan lines the draft cited are autoimmune and Nurix's 15% is a leukaemia line on a base of 24%; the patient arithmetic from the draft's own inputs (14,040 to 17,550; 11,846 at the midpoint after a pill; about $438M of peak sales with the other steps unchanged); the pro forma exhibit (Ex. 99.2), whose cash adjustments give $330,696 thousand and whose note D records $1.2M of Avenzo's merger costs as an accrued liability, not taken from cash, and $4.2M of deferred offering costs against paid-in capital; and iza-bren's global Phase 1 at its chosen 2.5 mg/kg dose (27 patients, 33.3% responses, 29.6% confirmed, median progression-free survival 6.9 months; OncLive, 12 Sep 2026). Not re-checked: Padcev's 2025 sales and the iza-bren Phase 3 figures (both in the fact files from the companies' and OncLive's reports); whether the iza-bren Phase 1 responses were centrally reviewed (the report does not say); and the licences' split of development and regulatory milestones, which is not disclosed. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $1.20 to $0.68 and the stress test after costs from $1.04 to $0.59. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares have traded only since 23 Nov 2026, so the high and low on the page ($6.228 and $3.55, intraday) are those of 23 to 25 Nov 2026 only, not a year; earlier prices are Rallybio's on a different share basis and with a $13.90 distribution attached. The first close was $4.19, the price at which the new executives' options were struck, below the $4.99 a share the financing investors paid; after the price date the shares rose to a close of $7.55 on 7 Dec and closed at $6.51 on 8 Dec. At $5.19 the market value is $541M on 104.24M shares, and pro forma cash is $330.7M with no debt, so the market pays about $210M for four Phase 1 drugs and the licences behind them. The model does not agree: it values AVZO-1418 at -$82M and AVZO-023 at -$32M, because at Phase 1 odds each is worth less than the development and licence milestones the engine charges it, and it gives nothing to AVZO-021 and AVZO-103, which have no line. That leaves less than cash: $2.00 per diluted share (108.2M), -61% against the price, before about $97M a year of overhead and unmodelled research. Because both lines are worth less than they cost at these odds, lower odds or a failed next result would raise the model value; the stress test, $3.06, is cash alone and not upside. After the costs and a $530M raise, with the new shares counted at the model value of $2.00, it is $0.68 (-87%). The price equals the model value at about $6.1B of peak sales for AVZO-1418, more than the 2025 sales of the best-selling comparable conjugate as its maker reports them ($1.94 billion), against $450M modelled; the three analysts' mean target of $16, all set by placement agents of the financing, would need about $25B. At the 8 Dec 2026 close of $6.51 the market pays about $350M for the drugs and the gap is -69%.",
+  "marketFears": [
+   "Every drug is in Phase 1, with small, investigator-assessed data and no FDA agreement on a registrational trial",
+   "Iza-bren has a positive Phase 3 in AVZO-1418's patients and Datroway is approved there; two selective CDK4 rivals to AVZO-023 are in first-line Phase 3",
+   "All four drugs are licensed, with Greater China kept by the licensors, about $3.3B of milestones and royalties up to the low teens owed",
+   "Cash into late 2028 against a first launch about 2032: large raises or partnerships ahead",
+   "Supply overhang: about half the shares leave lock-up about 19 May 2027, and the 43.1M financing shares can be sold once registered",
+   "A reverse merger into a shell whose own programmes failed, and coverage only by the banks that placed the financing"
+  ],
+  "closesGap": [
+   {
+    "event": "Resale registration of the financing shares (estimated)",
+    "date": "2026-12-20"
+   },
+   {
+    "event": "First 10-K of the combined company: actual cash and 2027 plans (estimated date)",
+    "date": "2027-03-26"
+   },
+   {
+    "event": "Lock-up ends on about half the shares (my arithmetic from the lock-up terms)",
+    "date": "2027-05-19"
+   },
+   {
+    "event": "Phase 2 starts for AVZO-1418 and AVZO-103 (guided for mid-2027) and AVZO-023 (guided for 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Updated AVZO-1418 and AVZO-023 data, first triplet data and first AVZO-103 data from Avenzo's own study (guided for the second half of 2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Equity raise or partnership (estimated)",
+    "date": "2027-12-15"
+   }
+  ],
+  "trapRisks": [
+   "The 2027 data do not hold up: on this model a failure of AVZO-1418's next data adds about $0.34 a share, because the engine's charge for its development goes with it, so the model value per share cannot show the fall a failure would bring to a price that pays $210M for the drugs.",
+   "A raise of about $530M or more at or below today's price, about 102M new shares, nearly as many as there are now.",
+   "Iza-bren reaches the US market and first line years ahead, leaving a smaller and occupied second line for AVZO-1418.",
+   "Atirmociclib or BGB-43395 wins in first line and moves selective CDK4 drugs ahead of AVZO-023 in every line.",
+   "Sales by financing investors who paid about $4.99, and by venture holders when the lock-up ends.",
+   "Manufacturing and supply depend on the Chinese licensors until transferred, and the BIOSECURE Act is named as a risk to one manufacturer."
+  ],
+  "financing": "Pro forma cash, equivalents and short-term investments were $330.7M at 30 Sep 2026, after the $204.25M net financing and the $83.4M distribution to Rallybio holders, with no debt. Avenzo's operating cash use was $52.0M in the nine months to 30 Sep 2026; Q3 operating expenses were $25.6M (R&D $20.8M, G&A $4.8M, stock compensation $1.2M), and the company says research and G&A will rise substantially. It guides cash into late 2028. On the tracker's costs (about $85M a year in cash outside the modelled drugs, plus their development at the model's weight) the cash runs out about mid-2029 (about mid-2028 with development at full cost), about three years before the modelled 2032 launch, and the shortfall to mid-2034 is about $530M. I assume $530M of new equity, which at $5.19 would be about 102M shares, 98% of the shares outstanding now; the tracker counts it at the model value of $2.00, about 265M new shares. For the investors who paid about $4.99 a share in the placement, that would nearly double the share count at today's price, and at the model value it would make about 3.5 times today's count in all. A partner for a drug outside the US, or for AVZO-023 or AVZO-103, could supply part of it. No shelf, at-the-market programme or debt facility exists; the company will not be able to use a short-form shelf until it has reported for 12 months.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The market pays about $210M above cash for four Phase 1 drugs; the model values the two it can model at -$114M and the shares at $2.00 per diluted share (108.2M shares), against the $5.19 price, a gap of -61%. Both lines are worth less than they cost at these odds, so in this model lower odds, or a failed next result, would raise the value; that is an effect of the engine's development charge, not hidden worth. After $97M a year of overhead and unmodelled research to mid-2034 and a $530M raise counted at the model value it is $0.68 (-87%). The stress test, which drops both Phase 1 lines with their development charge, leaves cash alone: $3.06 (-41%), and $0.59 (-89%) after costs; it is not upside. The price needs about $6.1B of AVZO-1418 peak sales (more than the 2025 sales of the best-selling comparable conjugate as its maker reports them, $1.94 billion) against $450M modelled, and even with AVZO-1418's approval certain the shares are worth $2.52. Nothing in the data yet supports the larger figure: the drugs follow rivals that are one to four years ahead, and the 2027 readouts are single-arm updates. The read is the cautious one: the price is above what the evidence supports, not a discount to it."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "AVZO-1418, EGFR and HER3 bispecific antibody-drug conjugate, EGFR-mutant non-small cell lung cancer after EGFR pills",
+  "reason": "No drug has controlled data or a settled dose: AVZO-1418 has 10 confirmed responses in 19 EGFR-mutant patients and a tolerability profile that looks gentler than iza-bren's across trials, AVZO-023 has 3 confirmed responses in 15, and AVZO-021 and AVZO-103 have less. All four are licensed with Greater China kept by the licensors and royalties up to the low teens owed, and each follows a rival with a positive randomized trial or an approval. Exclusivity would be long if they reached the market (biologic exclusivity to about 2044 for AVZO-1418; pending patents to 2043 to 2045 for AVZO-023), but none of that is earned yet. Graded Unproven: real targets in large cancers, no proof that these drugs are better than what will be there when they arrive.",
+  "exclusivityThrough": "2044",
+  "threats": [
+   "Iza-bren and Datroway set the standard in EGFR-mutant lung cancer years earlier and move into first line",
+   "Atirmociclib and BGB-43395 reach first line before AVZO-023 finishes Phase 2",
+   "Funding: about $530M of new equity before a 2032 launch, or partnerships that give away part of the economics"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: no drug has controlled data or a settled dose, and each follows a rival with a randomized result or an approval. The check corrected the comparison behind AVZO-1418's case: iza-bren's 60.2% was read centrally in a China-only Phase 3, against Avenzo's investigator-assessed figures, and iza-bren's global Phase 1 gave 30% to 33%. The funding threat now carries the rebuilt $530M raise."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 97,
+  "annualBasis": "No cost guidance in dollars, so this is built from Avenzo's own accounts as a private company (interim statements and management discussion for Q3 2026) at the Q3 2026 rate, the latest and highest quarter. General and administrative: $4.8M in Q3, about $19M a year, plus about $5M a year of public-company costs (audit, listing, insurance, investor relations, a larger board) and about $6M a year of stock compensation on the options granted to the new executives and directors on 23 Nov 2026 (about 8.8M options at $4.19, about $26M at grant on my estimate of about $2.90 an option, over three to four years) = about $30M. Research that belongs to no modelled drug: the indirect R&D lines (staff $4.8M and other $1.0M in Q3, about $23M a year, rising with the larger trials to about $28M on average); AVZO-021's direct cost (Q3 $2.2M, about $8M a year as it continues in the triplet); AVZO-103's direct cost (Q3 $3.1M, rising with the Phase 2 part from mid-2027, about $20M a year on average; a registrational trial would need more); and the expected value of milestones on these two drugs (VelaVigo has $144M of development and regulatory milestones unpaid and Allorion's CDK2 share is about half of $337.5M; I expect about $25M to be paid by 2034, about $3M a year) = about $59M. Selling cost before launch: about $60M in 2031 and 2032 (my estimate; the company gives no budget), about $8M a year spread over the 7.6 years to mid-2034. Total about $30M + $59M + $8M = $97M a year. Stock compensation, about $12M a year (Avenzo expensed $4.4M in nine months of 2026, plus the new grants), is counted as expensed; without it the figure is $85M and the value after costs $0.84 instead of $0.68. Not in this figure: the development of the two modelled drugs ($415M and $225M, including the licensors' milestones I attribute to them), which the model charges; selling cost after launch, which the tracker leaves to the margin; the Rallybio severance, already in the pro forma cash. Check against today's spending: this figure plus the modelled drugs' own development at full cost spread evenly to launch (about $45M a year for AVZO-1418 and $17M for AVZO-023, before their milestones) is about $160M a year, against about $102M a year at the Q3 2026 rate; the difference is the larger Phase 2 and Phase 3 trials and the public-company costs to come, which the company says will raise research and G&A substantially. Check against the runway: about $85M a year in cash plus the two drugs at full cost, about $145M a year before milestones, uses $330.7M in about two and a quarter years, about the end of 2028, in line with the company's into late 2028.",
+  "untilYear": 2034.5,
+  "untilBasis": "AVZO-1418 is modelled to launch about mid-2032, and the tracker charges corporate cost for two years after a first launch, so the cost runs to mid-2034, 7.6 years from the valuation date. Modelled AVZO-1418 sales if approved are about $33M in 2033 and $117M in 2034 (the engine's ramp starts at the mid-2032 launch), and AVZO-023's about $5M and $39M, so neither drug would carry this cost by then; the rule's date is kept and the cost after it is not charged. The company's runway, into late 2028, ends about four years before that launch.",
+  "raiseUSDm": 530,
+  "raiseBasis": "Followed year by year from 30 Sep 2026 to mid-2034 (my arithmetic, rebuilt by the second check on the final odds and cost, on the convention of the tracker's Relay, Iambic and Tango records: stock compensation out of the cash need, no interest income). Start: pro forma cash of $330.7M, with no committed funding (no shelf, at-the-market programme, debt facility or partner payment due to Avenzo). Out each year: the spending above in cash, $85M a year (the $97M less about $12M of stock compensation), $85M x 7.75 years = about $659M; and the development of the two modelled drugs as the model charges it, spread evenly to launch at the model's weights (AVZO-1418 36% of $415M = about $150M, about $26M a year to mid-2032; AVZO-023 23.5% of $225M = about $53M, about $8.5M a year to the start of 2033), about $203M in all. In: the small probability-weighted profit of the modelled drugs after launch (about $0.5M in 2033 and $1M in 2034), about $2M. Cash at each year end: $301M (2026, one quarter), $181M (2027), $62M (2028), -$58M (2029), -$178M (2030), -$297M (2031), -$404M (2032), -$488M (2033), -$530M (mid-2034). Sum: $330.7M - $659M - $203M + $2M = about -$530M. The money runs out about mid-2029 on the model's charge, and about mid-2028 with development at full cost. The shortfall is about $530M, entered as $530M (rounded to the nearest $10M; the first draft had $540M on its inputs): 102.1M shares at $5.19, 98% of the basic count. The tracker counts the new shares at the model value of $2.00 a share, because that is below the share price: 264.8M new shares, 245% more than today's diluted count. With the development at full cost ($640M against the $203M the model's weights charge) the shortfall would be about $950M, about $420M larger. For the investors who paid about $4.99 a share in the placement, the raise means about 102M new shares at today's price, nearly doubling the count, or about 265M at the model value of $2.00, about two and a half times today's count. With a launch a year later, the cost period to mid-2035 and a $610M raise, the value after costs is $0.72 against $0.68: the larger raise, counted at the model value, lifts the per-share figure a little because $2.00 is above the value after costs, which is not a sign that the costs are covered.",
+  "_checkNote": "The second check found no double count with the development cost of the modelled lines and kept $97M a year to mid-2034; about $12M of that is stock compensation, which is left out of the cash need. The raise was rebuilt on the final odds and the higher AVZO-1418 cost, on the convention of the Relay, Iambic and Tango records (no interest income): the shortfall is about $530M, in place of $540M. The value after costs counts the new shares at the model value of $2.00, which gives $0.68 a share."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "avzo-1418-egfr-mutant-nsclc-post-tki",
+  "drug": "AVZO-1418",
+  "indication": "EGFR-mutant non-small cell lung cancer after a third-generation EGFR pill",
+  "evidence": "Single-arm Phase 1, investigator-assessed: 12 responses in 19 EGFR-mutant patients after a third-generation EGFR pill (10 confirmed, 53%), disease control 95%, at 2 to 5.5 mg/kg; across 48 patients with several tumours 18 responses (38%). Grade 3 or worse treatment-related events 23%, Grade 3 or 4 neutropenia 6% without growth-factor support. No progression-free survival, no recommended dose, about 17 weeks of median treatment.",
+  "vsStandard": "No comparative data. Cross-trial: iza-bren reached a confirmed response rate of 60.2% and median progression-free survival of 11.1 months against 34.5% and 5.7 months on platinum chemotherapy in a 432-patient Phase 3 in the same setting, run in China only and read centrally, with Grade 3 or worse treatment-related events in 78.7%; Datroway's label shows 45% responses (median duration 6.5 months) by central review in 114 patients. AVZO-1418's investigator-assessed response rate is in the same range on far fewer patients, and above the 30% to 33% iza-bren gave at its chosen dose in its global Phase 1 (29.6% confirmed; median progression-free survival 6.9 months); its blood toxicity looks lower.",
+  "mechanism": "Validated in these patients by another drug: an EGFR and HER3 bispecific conjugate with a topoisomerase I payload (iza-bren) has beaten chemotherapy in Phase 3, and a TROP2 conjugate with the same kind of payload (Datroway) is approved. AVZO-1418's own evidence is response rate only.",
+  "path": "Phase 2 dose optimisation and expansions from mid-2027 and updated Phase 1 data in the second half of 2027 (guided); then one or more registrational trials, second line first (company intention). Fast Track in this use. No FDA agreement on design, comparator or size; a launch about mid-2032 is my estimate from a randomized Phase 3 starting about late 2028.",
+  "risk": "That the response rate falls with more patients and longer follow-up, that the dose chosen for Phase 2 loses the tolerability edge, and that iza-bren and Datroway are entrenched, possibly in first line, before AVZO-1418 reaches the market.",
+  "provesIt": {
+   "event": "Updated AVENTINE-1 data with durability in EGFR-mutant lung cancer and a recommended dose (guided for the second half of 2027)",
+   "date": "2027-09-30"
+  },
+  "_checkNote": "Kept at Early signal by both reviewers: 10 confirmed responses in 19 patients is a signal, not proof. The check corrected the cross-trial comparison: iza-bren's 60.2% was read centrally in a China-only Phase 3, AVZO-1418's figures are its investigators', and iza-bren's global Phase 1 gave 30% to 33% at its chosen dose. The approval odds behind this line are now 10% (from 12%), and the next readout must show both a 40% confirmed response rate and eight months of progression-free survival."
+ }
+}

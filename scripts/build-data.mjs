@@ -5,9 +5,12 @@
  *   data/src/companies/<TICKER>.json   one file per company (flat research schema, see README)
  *   data/src/categories/<id>.json      one file per therapeutic category
  *   data/src/config.json               ranking, as-of dates, price snapshot, asset -> category map
+ *   data/src/events/<id>.json          one file per meeting with an event brief (optional)
+ *   data/src/ai/ai.json                the AI list: scores and evidence (optional); data/src/ai/quick/<TICKER>.json its quick records
+ *   data/src/ai/drugs.json             AI-designed drugs owned by companies outside that list, each with a quick model of the drug (optional)
  *
- *   -> data/companies.js, data/categories.js, data/meta.js, data/changes.js, data/judgment.js, data/mechanisms.js, data/registry.js   (plain
- *      scripts, so index.html works when opened straight from disk as well as from the local server)
+ *   -> data/companies.js, data/categories.js, data/meta.js, data/changes.js, data/judgment.js, data/mechanisms.js, data/registry.js,
+ *      data/events.js, data/ai.js   (plain scripts, so index.html works when opened straight from disk as well as from the local server)
  *
  * Usage: node scripts/build-data.mjs [--src <dir>] [--strict] [--export <file.json>]
  * --export writes every researched company, bench included, with model values to a JSON file
@@ -144,6 +147,7 @@ function gapCaseOf(g, where) {
   const three = (o, f) => (o && typeof o === 'object' ? { payoff: f(o.payoff), timing: f(o.timing), regret: f(o.regret) } : null);
   return {
     date: isISO(str(g.date)) ? str(g.date) : null, rank: num(g.rank), of: num(g.of), ranks: three(g.ranks, num), reasons: three(g.reasons, str),
+    singlePass: g.singlePass === true, // written later in one pass: no skeptic challenge and no place in the ranking
     // the same case can also be placed in the pipeline ranking (companies whose lead unapproved drug is promising and that are priced below the value after spending)
     pipeline: g.pipeline && typeof g.pipeline === 'object' ? { rank: num(g.pipeline.rank), of: num(g.pipeline.of), ranks: three(g.pipeline.ranks, num), reasons: three(g.pipeline.reasons, str) } : null,
     cause: str(g.cause), causeType: str(g.causeType), structuralPart: str(g.structuralPart),
@@ -501,17 +505,75 @@ for (const key of Object.keys(categoryMap)) {
 // ---------- value screen: first pass ----------
 // data/src/value/firstpass.json holds one quick record per screened company: balance sheet and up to four drugs, from one analyst
 // pass with no second check. The same engine values them, so first-pass figures and full records are on one scale.
-const value = { asOf: null, universe: null, notes: [], firstPass: [], excluded: [] };
+const value = { asOf: null, priceDate: null, universe: null, notes: [], firstPass: [], excluded: [] };
 /** The second round's quick read of a first-pass company: three judges' 1 to 5 scores from the first-pass notes (not research). */
 const triageOf = (t) => {
   if (!t || typeof t !== 'object') return null;
   const one = (x) => (x && isNum(x.score) ? { score: x.score, reason: str(x.reason) } : null);
   return { rank: isNum(t.rank) ? t.rank : null, picked: t.picked === true, assets: one(t.assets), discount: one(t.skeptic), staying: one(t.stayingPower), problems: (Array.isArray(t.artifacts) ? t.artifacts : []).map(str).filter(Boolean).slice(0, 4) };
 };
+/** One drug of a quick record (the first-pass format), in the shape the engine values. quickAssetOk says whether it has what the
+ *  engine needs. Shared by the quick records and by the drug list of the AI tab (data/src/ai/drugs.json), so both follow one set of rules. */
+const quickAssetOk = (a) => !!a && STAGES.includes(a.stage) && isNum(a.peakSalesUSDm) && a.peakSalesUSDm > 0 && isNum(a.launchYear) && isNum(a.netMarginPct);
+const quickAsset = (a, i) => ({
+  // An approved drug the analyst still marked down: the engine values Approved at 100%, so the discount is applied to peak sales by the caller.
+  cut: a.stage === 'Approved' && isNum(a.posApprovalPct) && a.posApprovalPct > 0 && a.posApprovalPct < 100 ? a.posApprovalPct / 100 : 1,
+  id: `${slug(a.name) || 'drug'}-${i + 1}`, drug: str(a.name), indication: str(a.indication), stage: a.stage, modality: str(a.modality), peakSalesBasis: str(a.peakSalesBasis),
+  peakSalesUSDm: a.peakSalesUSDm, currentAnnualSalesUSDm: isNum(a.currentAnnualSalesUSDm) && a.currentAnnualSalesUSDm > 0 ? a.currentAnnualSalesUSDm : 0,
+  launchYear: a.launchYear, yearsToPeak: isNum(a.yearsToPeak) && a.yearsToPeak > 0 ? a.yearsToPeak : 6, loeYear: isNum(a.loeYear) && a.loeYear > 2020 ? a.loeYear : a.launchYear + 12,
+  remainingDevCostUSDm: isNum(a.remainingDevCostUSDm) ? Math.max(0, a.remainingDevCostUSDm) : 0, milestonesUSDm: isNum(a.milestonesUSDm) ? Math.max(0, a.milestonesUSDm) : 0,
+  econ: { type: a.netMarginPct <= 25 ? 'royalty' : 'own', netMarginPct: Math.max(0, Math.min(90, a.netMarginPct)) },
+  pos: { approvalPct: Math.max(0, Math.min(100, isNum(a.posApprovalPct) ? a.posApprovalPct : 0)), nextCatalystPct: null },
+});
+/** One quick record (the first-pass format) valued by the engine: the row the app shows, or null, with a warning, when it has no
+ *  price or cannot be valued. Used for the first pass and for the quick records of the AI list (data/src/ai/quick). */
+function quickRow(r, T, where) {
+  const price = isNum(r.price) && r.price > 0 ? r.price : null, mcap = isNum(r.marketCapUSDm) && r.marketCapUSDm > 0 ? r.marketCapUSDm : null;
+  if (!price || !mcap) { warn(where, 'no price or market cap; left out'); return null; }
+  if (r.priceDate != null && !isISO(r.priceDate)) warn(where, 'priceDate is not a date; ignored');
+  const implied = mcap / price; // the share count the market cap implies
+  const said = isNum(r.sharesDilutedM) && r.sharesDilutedM > 0 ? r.sharesDilutedM : isNum(r.sharesBasicM) && r.sharesBasicM > 0 ? r.sharesBasicM : null;
+  const sharesOk = !!said && said / implied > 0.9 && said / implied < 1.35; // diluted can sit above basic; further off is a unit or ADR mix-up
+  const shares = sharesOk ? said : implied;
+  const cash = isNum(r.cashUSDm) && r.cashUSDm >= 0 ? r.cashUSDm : null, debt = isNum(r.debtUSDm) && r.debtUSDm >= 0 ? r.debtUSDm : 0;
+  const flags = [];
+  if (!sharesOk) flags.push('share count taken from the market cap');
+  else if (Math.abs(said / implied - 1) > 0.1) flags.push(`share count ${Math.round((said / implied - 1) * 100)}% away from the market cap`);
+  if (!(isNum(r.sharesDilutedM) && r.sharesDilutedM > 0)) flags.push('basic shares used (no diluted count found)');
+  const assets = [].concat(r.assets || []).filter(quickAssetOk).slice(0, 4).map(quickAsset);
+  assets.forEach((a) => { if (a.cut < 1) { a.peakSalesUSDm = Math.round(a.peakSalesUSDm * a.cut); flags.push(`${a.drug}: approved, peak sales marked down to ${Math.round(a.cut * 100)}% as the analyst did`); } });
+  if (!assets.length) flags.push('no drug could be valued');
+  const cashShown = cash === 0 && !assets.length ? null : cash; // a zero beside no drugs is a placeholder, not a balance sheet
+  if (cashShown === null) flags.push('cash not found');
+  const co = {
+    ticker: T, profile: r.profitable === true ? 'profitable_commercial' : /commercial|specialty/i.test(str(r.businessType)) ? 'commercial_stage' : 'clinical_stage',
+    market: { price, marketCapUSDm: mcap, sharesBasicM: shares, sharesDilutedM: shares, cashUSDm: cash ?? 0, debtUSDm: debt },
+    valuation: { otherAssetsUSDm: isNum(r.otherValueUSDm) ? r.otherValueUSDm : 0 }, assets,
+  };
+  let v;
+  try { v = RNPV.valueCompany(co); } catch (e) { warn(where, `could not be valued: ${e.message}`); return null; }
+  const drugs = assets.map((a) => {
+    const x = (v.assets || []).find((y) => y.id === a.id) || {};
+    return { drug: a.drug, indication: a.indication, stage: a.stage, peakSalesUSDm: a.peakSalesUSDm, approvalPct: a.stage === 'Approved' ? 100 : a.pos.approvalPct, rNPVUSDm: isNum(x.rNPV) ? Math.round(x.rNPV) : null, share: isNum(x.shareOfPipeline) ? x.shareOfPipeline : null, peakSalesBasis: a.peakSalesBasis };
+  }).sort((a, b) => (b.rNPVUSDm ?? -1e9) - (a.rNPVUSDm ?? -1e9));
+  return {
+    ticker: T, name: str(r.name), businessType: str(r.businessType), profile: co.profile, price, marketCapUSDm: Math.round(mcap),
+    cashUSDm: cashShown, debtUSDm: debt, evUSDm: Math.round(mcap - (cashShown ?? 0) + debt), netCashPct: cashShown === null ? null : (cashShown - debt) / mcap,
+    quarterlyBurnUSDm: isNum(r.quarterlyBurnUSDm) ? r.quarterlyBurnUSDm : null, balanceSheetDate: isISO(str(r.balanceSheetDate)) ? str(r.balanceSheetDate) : null,
+    // no figure without a drug to value; equity cannot be worth less than nothing to shareholders
+    perShare: assets.length && isNum(v.perShare) ? Math.max(0, v.perShare) : null, gap: assets.length && isNum(v.upside) ? Math.max(-1, v.upside) : null, pipelineUSDm: isNum(v.pipelineRNPV) ? Math.round(v.pipelineRNPV) : null, otherUSDm: co.valuation.otherAssetsUSDm,
+    drugs, analystTargetUSD: isNum(r.analystTargetUSD) && r.analystTargetUSD > 0 ? r.analystTargetUSD : null,
+    thesis: str(r.thesis), whyCheap: str(r.whyCheap), keyRisk: str(r.keyRisk), nextCatalyst: str(r.nextCatalyst), nextCatalystDate: isISO(str(r.nextCatalystDate)) ? str(r.nextCatalystDate) : null,
+    confidence: pick(r.confidence, ['high', 'medium', 'low'], 'low', where, 'confidence'), unverified: str(r.unverified), flags,
+    sources: cleanSources(r.sources).slice(0, 4), deep: published.has(T), triage: triageOf(r.triage),
+    priceDate: isISO(r.priceDate) ? str(r.priceDate) : null, addedOn: isISO(r.addedOn) ? str(r.addedOn) : null, // set on a record added after the screen
+  };
+}
 const fpPath = path.join(src, 'value', 'firstpass.json');
 if (fs.existsSync(fpPath)) {
   const fp = readJSON(fpPath) || {};
   value.asOf = str(fp.asOf) || null;
+  value.priceDate = isISO(fp.priceDate) ? str(fp.priceDate) : null; // the close the first-pass prices were taken at; a record added later carries its own
   value.universe = fp.universe || null;
   value.notes = [].concat(fp.notes || []).map(str).filter(Boolean);
   const seenFp = new Set();
@@ -521,53 +583,8 @@ if (fs.existsSync(fpPath)) {
     if (seenFp.has(T)) { warn(where, 'listed twice; first entry kept'); continue; }
     seenFp.add(T);
     if (r.exclude) { value.excluded.push({ ticker: T, name: str(r.name), reason: str(r.excludeReason) }); continue; }
-    const price = isNum(r.price) && r.price > 0 ? r.price : null, mcap = isNum(r.marketCapUSDm) && r.marketCapUSDm > 0 ? r.marketCapUSDm : null;
-    if (!price || !mcap) { warn(where, 'no price or market cap; left out'); continue; }
-    const implied = mcap / price; // the share count the market cap implies
-    const said = isNum(r.sharesDilutedM) && r.sharesDilutedM > 0 ? r.sharesDilutedM : isNum(r.sharesBasicM) && r.sharesBasicM > 0 ? r.sharesBasicM : null;
-    const sharesOk = !!said && said / implied > 0.9 && said / implied < 1.35; // diluted can sit above basic; further off is a unit or ADR mix-up
-    const shares = sharesOk ? said : implied;
-    const cash = isNum(r.cashUSDm) && r.cashUSDm >= 0 ? r.cashUSDm : null, debt = isNum(r.debtUSDm) && r.debtUSDm >= 0 ? r.debtUSDm : 0;
-    const flags = [];
-    if (!sharesOk) flags.push('share count taken from the market cap');
-    else if (Math.abs(said / implied - 1) > 0.1) flags.push(`share count ${Math.round((said / implied - 1) * 100)}% away from the market cap`);
-    if (!(isNum(r.sharesDilutedM) && r.sharesDilutedM > 0)) flags.push('basic shares used (no diluted count found)');
-    const assets = [].concat(r.assets || []).filter((a) => a && STAGES.includes(a.stage) && isNum(a.peakSalesUSDm) && a.peakSalesUSDm > 0 && isNum(a.launchYear) && isNum(a.netMarginPct)).slice(0, 4).map((a, i) => ({
-      // An approved drug the analyst still marked down: the engine values Approved at 100%, so the discount is applied to peak sales below.
-      cut: a.stage === 'Approved' && isNum(a.posApprovalPct) && a.posApprovalPct > 0 && a.posApprovalPct < 100 ? a.posApprovalPct / 100 : 1,
-      id: `${slug(a.name) || 'drug'}-${i + 1}`, drug: str(a.name), indication: str(a.indication), stage: a.stage, modality: str(a.modality), peakSalesBasis: str(a.peakSalesBasis),
-      peakSalesUSDm: a.peakSalesUSDm, currentAnnualSalesUSDm: isNum(a.currentAnnualSalesUSDm) && a.currentAnnualSalesUSDm > 0 ? a.currentAnnualSalesUSDm : 0,
-      launchYear: a.launchYear, yearsToPeak: isNum(a.yearsToPeak) && a.yearsToPeak > 0 ? a.yearsToPeak : 6, loeYear: isNum(a.loeYear) && a.loeYear > 2020 ? a.loeYear : a.launchYear + 12,
-      remainingDevCostUSDm: isNum(a.remainingDevCostUSDm) ? Math.max(0, a.remainingDevCostUSDm) : 0, milestonesUSDm: isNum(a.milestonesUSDm) ? Math.max(0, a.milestonesUSDm) : 0,
-      econ: { type: a.netMarginPct <= 25 ? 'royalty' : 'own', netMarginPct: Math.max(0, Math.min(90, a.netMarginPct)) },
-      pos: { approvalPct: Math.max(0, Math.min(100, isNum(a.posApprovalPct) ? a.posApprovalPct : 0)), nextCatalystPct: null },
-    }));
-    assets.forEach((a) => { if (a.cut < 1) { a.peakSalesUSDm = Math.round(a.peakSalesUSDm * a.cut); flags.push(`${a.drug}: approved, peak sales marked down to ${Math.round(a.cut * 100)}% as the analyst did`); } });
-    if (!assets.length) flags.push('no drug could be valued');
-    const cashShown = cash === 0 && !assets.length ? null : cash; // a zero beside no drugs is a placeholder, not a balance sheet
-    if (cashShown === null) flags.push('cash not found');
-    const co = {
-      ticker: T, profile: r.profitable === true ? 'profitable_commercial' : /commercial|specialty/i.test(str(r.businessType)) ? 'commercial_stage' : 'clinical_stage',
-      market: { price, marketCapUSDm: mcap, sharesBasicM: shares, sharesDilutedM: shares, cashUSDm: cash ?? 0, debtUSDm: debt },
-      valuation: { otherAssetsUSDm: isNum(r.otherValueUSDm) ? r.otherValueUSDm : 0 }, assets,
-    };
-    let v;
-    try { v = RNPV.valueCompany(co); } catch (e) { warn(where, `could not be valued: ${e.message}`); continue; }
-    const drugs = assets.map((a) => {
-      const x = (v.assets || []).find((y) => y.id === a.id) || {};
-      return { drug: a.drug, indication: a.indication, stage: a.stage, peakSalesUSDm: a.peakSalesUSDm, approvalPct: a.stage === 'Approved' ? 100 : a.pos.approvalPct, rNPVUSDm: isNum(x.rNPV) ? Math.round(x.rNPV) : null, share: isNum(x.shareOfPipeline) ? x.shareOfPipeline : null, peakSalesBasis: a.peakSalesBasis };
-    }).sort((a, b) => (b.rNPVUSDm ?? -1e9) - (a.rNPVUSDm ?? -1e9));
-    value.firstPass.push({
-      ticker: T, name: str(r.name), businessType: str(r.businessType), profile: co.profile, price, marketCapUSDm: Math.round(mcap),
-      cashUSDm: cashShown, debtUSDm: debt, evUSDm: Math.round(mcap - (cashShown ?? 0) + debt), netCashPct: cashShown === null ? null : (cashShown - debt) / mcap,
-      quarterlyBurnUSDm: isNum(r.quarterlyBurnUSDm) ? r.quarterlyBurnUSDm : null, balanceSheetDate: isISO(str(r.balanceSheetDate)) ? str(r.balanceSheetDate) : null,
-      // no figure without a drug to value; equity cannot be worth less than nothing to shareholders
-      perShare: assets.length && isNum(v.perShare) ? Math.max(0, v.perShare) : null, gap: assets.length && isNum(v.upside) ? Math.max(-1, v.upside) : null, pipelineUSDm: isNum(v.pipelineRNPV) ? Math.round(v.pipelineRNPV) : null, otherUSDm: co.valuation.otherAssetsUSDm,
-      drugs, analystTargetUSD: isNum(r.analystTargetUSD) && r.analystTargetUSD > 0 ? r.analystTargetUSD : null,
-      thesis: str(r.thesis), whyCheap: str(r.whyCheap), keyRisk: str(r.keyRisk), nextCatalyst: str(r.nextCatalyst), nextCatalystDate: isISO(str(r.nextCatalystDate)) ? str(r.nextCatalystDate) : null,
-      confidence: pick(r.confidence, ['high', 'medium', 'low'], 'low', where, 'confidence'), unverified: str(r.unverified), flags,
-      sources: cleanSources(r.sources).slice(0, 4), deep: published.has(T), triage: triageOf(r.triage),
-    });
+    const row = quickRow(r, T, where);
+    if (row) value.firstPass.push(row);
   }
   value.firstPass.sort((a, b) => (b.gap ?? -9) - (a.gap ?? -9));
 }
@@ -780,6 +797,260 @@ function buildRegistry() {
 }
 const registry = buildRegistry();
 
+// ---------- event briefs (data/src/events/<id>.json) ----------
+// One file per meeting: the companies with the most riding on it, in the order the brief ranks them, and the drugs most watched there
+// whoever owns them. The order and each tier are judgments written into the file with their reasons; the page adds the tracker's own
+// figures for a company with a research record (the drug's share of the model's value, the price). Nothing here feeds a valuation.
+// A mistake in a file (a label outside the lists below, a date that is not a date, a drug id the company's record does not have) is
+// an error. No events folder gives an empty view.
+const EVENT = {
+  tier: ['High', 'Medium', 'Lower'],
+  newData: ['First clinical results', 'Pivotal results', 'New cut or new patients', 'Longer follow-up', 'A rival\'s results', 'Supporting data only'],
+  type: ['Plenary', 'Late-breaking', 'Oral', 'Poster', 'Company event', 'Other'],
+};
+/** "5:00 pm", "10:45 a.m." or "6:00 to 8:00 pm" (the start counts) as minutes after midnight; null when it is not a time. */
+const minutesOf = (t) => {
+  const s = str(t).toLowerCase().replace(/\./g, '');
+  const m = /(\d{1,2})(?::(\d{2}))?\s*(am|pm)?/.exec(s);
+  if (!m) return null;
+  let hr = +m[1];
+  const min = m[2] ? +m[2] : 0;
+  const half = m[3] || (/(am|pm)/.exec(s.slice(m.index + m[0].length)) || [])[1];   // "6:00 to 8:00 pm" starts in the evening
+  if (!half || hr < 1 || hr > 12 || min > 59) return null;
+  if (half === 'pm' && hr !== 12) hr += 12;
+  if (half === 'am' && hr === 12) hr = 0;
+  return hr * 60 + min;
+};
+function buildEvents() {
+  const paras = (x) => [].concat(x || []).map(str).filter(Boolean);
+  const oneOf = (v, allowed) => allowed.find((a) => a.toLowerCase() === str(v).toLowerCase()) || null;
+  const fpByTicker = new Map(value.firstPass.filter((r) => !r.deep).map((r) => [r.ticker, r]));
+  const trackOf = (ticker) => {   // how the tracker knows a company: a full research record, a first-pass row, or not at all
+    const T = str(ticker).toUpperCase(), c = T ? companyOf(T) : null, r = T ? fpByTicker.get(T) : null;
+    return c ? { ticker: T, tracked: 'researched', name: c.name } : r ? { ticker: T, tracked: 'firstpass', name: r.name } : { ticker: T, tracked: '', name: '' };
+  };
+  const out = [], seen = new Set();
+  for (const f of listJSON(path.join(src, 'events'))) {
+    const rel = path.relative(root, f), raw = readJSON(f);
+    if (!raw) continue;
+    if (typeof raw !== 'object' || Array.isArray(raw)) { err(rel, 'must be an object'); continue; }
+    const id = str(raw.id);
+    if (!id || id !== slug(id) || seen.has(id)) { err(rel, 'id is missing, repeated, or not lower-case letters, digits and hyphens'); continue; }
+    seen.add(id);
+    if (path.basename(f, '.json') !== id) warn(rel, `the file name does not match the id "${id}"`);
+    if (!str(raw.name)) { err(rel, 'name missing'); continue; }
+    if (!isISO(raw.start) || !isISO(raw.end) || str(raw.end) < str(raw.start)) { err(rel, 'start and end must be YYYY-MM-DD dates, with end not before start'); continue; }
+    const ev = {
+      id, name: str(raw.name), fullName: str(raw.fullName), start: str(raw.start), end: str(raw.end), place: str(raw.place), timeNote: str(raw.timeNote),
+      asOf: isISO(raw.asOf) ? str(raw.asOf) : '', summary: paras(raw.summary), howBuilt: paras(raw.howBuilt), stakes: [], watched: [], sources: cleanSources(raw.sources),
+    };
+    if (!ev.asOf) warn(rel, 'asOf is missing or not a date');
+    if (!ev.summary.length) warn(rel, 'summary is empty');
+    const presentationsOf = (arr, where) => [].concat(arr || []).map((p, i) => {
+      const w = `${where} presentation ${i + 1}`;
+      if (!p || typeof p !== 'object') { err(w, 'must be an object'); return null; }
+      const date = str(p.date), time = str(p.time), url = str(p.url), mins = minutesOf(time);
+      if (!isISO(date)) { err(w, `date "${date}" is not a YYYY-MM-DD date`); return null; }
+      if (dayDiff(date, ev.start) < -3 || dayDiff(date, ev.end) > 3) warn(w, `${date} is more than three days outside the meeting`);
+      if (time && mins == null) warn(w, `time "${time}" was not understood (write it like 5:00 pm)`);
+      if (url && !/^https?:\/\//i.test(url)) err(w, 'url must start with http:// or https://');
+      const type = oneOf(p.type, EVENT.type);
+      if (!type) err(w, `type must be one of ${EVENT.type.join(', ')}`);
+      return { date, time, mins, type: type || 'Other', number: str(p.number), title: str(p.title), url: /^https?:\/\//i.test(url) ? url : '' };
+    }).filter(Boolean);
+    [].concat(raw.stakes || []).forEach((s, i) => {
+      const w = `${rel} stakes[${i}]`;
+      if (!s || typeof s !== 'object') { err(w, 'must be an object'); return; }
+      const t = trackOf(s.ticker), company = str(s.company) || t.name;
+      const tier = oneOf(s.tier, EVENT.tier), newData = oneOf(s.newData, EVENT.newData);
+      if (!company || !str(s.drug)) { err(w, 'company (or a tracked ticker) and drug are required'); return; }
+      if (!tier) { err(w, `tier must be one of ${EVENT.tier.join(', ')}`); return; }
+      if (!newData) { err(w, `newData must be one of ${EVENT.newData.join(' | ')}`); return; }
+      const last = ev.stakes[ev.stakes.length - 1];
+      if (last && EVENT.tier.indexOf(tier) < EVENT.tier.indexOf(last.tier)) warn(w, `${company} is ${tier} but is listed after a ${last.tier} entry: the list is shown in file order`);
+      const c = t.tracked === 'researched' ? companyOf(t.ticker) : null;
+      const given = [].concat(s.assetIds || []).map(str).filter(Boolean);
+      if (given.length && !c) warn(w, `assetIds are given but ${t.ticker || company} has no research record: ignored`);
+      const assetIds = c ? given.filter((a) => { if (c.assets.some((x) => x.id === a)) return true; err(w, `${c.ticker} has no drug "${a}"`); return false; }) : [];
+      if (c && !given.length) warn(w, `${c.ticker} has a research record but no assetIds, so the page cannot show the drug's share of its value`);
+      for (const k of ['headline', 'why']) if (!str(s[k])) warn(w, `${k} is missing`);
+      ev.stakes.push({
+        company, ticker: t.ticker, tracked: t.tracked, tier, drug: str(s.drug), setting: str(s.setting), assetIds, place: str(s.place), newData, headline: str(s.headline),
+        presentations: presentationsOf(s.presentations, w), investorEvent: str(s.investorEvent), alreadyPublic: str(s.alreadyPublic), newAtMeeting: str(s.newAtMeeting),
+        good: str(s.good), poor: str(s.poor), why: str(s.why), readAcross: str(s.readAcross),
+        marketCapUSDm: isNum(s.marketCapUSDm) && s.marketCapUSDm > 0 ? s.marketCapUSDm : null, sizeNote: str(s.sizeNote), sources: cleanSources(s.sources),
+      });
+    });
+    [].concat(raw.watched || []).forEach((d, i) => {
+      const w = `${rel} watched[${i}]`;
+      if (!d || typeof d !== 'object') { err(w, 'must be an object'); return; }
+      if (!str(d.drug) || !str(d.owner)) { err(w, 'drug and owner are required'); return; }
+      if (!str(d.why)) warn(w, 'why is missing');
+      const t = trackOf(d.ticker);
+      const affects = [].concat(d.affects || []).filter((a) => a && str(a.ticker)).map((a) => { const x = trackOf(a.ticker); return { ticker: x.ticker, tracked: x.tracked, name: x.name || str(a.name), note: str(a.note) }; });
+      ev.watched.push({
+        drug: str(d.drug), owner: str(d.owner), ticker: t.ticker, tracked: t.tracked, setting: str(d.setting), presentations: presentationsOf(d.presentations, w),
+        why: str(d.why), watchFor: str(d.watchFor), affects, sources: cleanSources(d.sources),
+      });
+    });
+    if (!ev.stakes.length && !ev.watched.length) warn(rel, 'lists no company and no drug');
+    out.push(ev);
+  }
+  return out.sort((a, b) => a.start.localeCompare(b.start) || a.id.localeCompare(b.id));
+}
+const events = buildEvents();
+
+// ---------- AI biotechs (data/src/ai/ai.json, data/src/ai/quick/<TICKER>.json) ----------
+// The listed drug developers that use AI the most. ai.json holds, for each, a score of 0 to 5 on each criterion with its reason and
+// the evidence behind it; the scores are judgments written into the file, and the build only adds them up and ranks. Beside each
+// company the page shows the model's value of its pipeline, taken from wherever the tracker already has one: the full research
+// record, else the first-pass row, else a quick record in the first-pass format kept under ai/quick (for a company outside the first
+// pass's size range), valued by the same quickRow(). Nothing here feeds a valuation. A score that is not a whole number from 0 to 5
+// is an error. No ai folder gives an empty view.
+const AI_GROUPS = ['Built on AI', 'Material use'];
+function buildAI() {
+  const empty = { asOf: '', criteria: [], companies: [], leftOut: [], notes: [] };
+  const f = path.join(src, 'ai', 'ai.json');
+  if (!fs.existsSync(f)) return empty;
+  const rel = path.relative(root, f), raw = readJSON(f);
+  if (!raw) return empty;
+  const criteria = [].concat(raw.criteria || []).map((k) => ({ key: str(k && k.key), name: str(k && k.name), short: str(k && k.short), what: str(k && k.what), levels: [].concat((k && k.levels) || []).map(str).filter(Boolean) })).filter((k) => k.key && k.name);
+  if (!criteria.length) { err(rel, 'no criteria'); return empty; }
+  const quick = new Map();
+  for (const q of listJSON(path.join(src, 'ai', 'quick'))) {
+    const r = readJSON(q), T = str(r && r.ticker).toUpperCase();
+    if (!T) { err(path.relative(root, q), 'no ticker'); continue; }
+    quick.set(T, r);
+  }
+  const fpByTicker = new Map(value.firstPass.filter((r) => !r.deep).map((r) => [r.ticker, r]));
+  const seen = new Set(), list = [];
+  for (const c of [].concat(raw.companies || [])) {
+    const T = str(c && c.ticker).toUpperCase(), where = `${rel} ${T}`;
+    if (!T) { err(rel, 'a company has no ticker'); continue; }
+    if (seen.has(T)) { err(where, 'listed twice'); continue; }
+    seen.add(T);
+    const scores = {}, evidence = {};
+    let total = 0, ok = true;
+    for (const k of criteria) {
+      const sc = c.scores && c.scores[k.key];
+      if (!sc || !Number.isInteger(sc.score) || sc.score < 0 || sc.score > 5) { err(where, `score "${k.key}" must be a whole number from 0 to 5`); ok = false; continue; }
+      if (!str(sc.why)) warn(where, `score "${k.key}" has no reason`);
+      scores[k.key] = { score: sc.score, why: str(sc.why) };
+      evidence[k.key] = str(c.evidence && c.evidence[k.key]);
+      total += sc.score;
+    }
+    if (!ok) continue;
+    const full = published.has(T) ? companyOf(T) : null, fpRow = fpByTicker.get(T), q = quick.get(T);
+    let model = 'none', row = null;
+    if (full) model = 'full';
+    else if (fpRow) model = 'firstpass';
+    else if (q) { row = quickRow(q, T, `ai/quick ${T}`); if (row) model = 'quick'; }
+    if (model === 'none') warn(where, 'no model value: no research record, no first-pass row and no usable quick record');
+    if (q && (full || fpRow)) warn(`ai/quick ${T}`, 'ignored: the tracker already has a model for this company');
+    const lead = (c && c.leadDrug) || {};
+    list.push({
+      ticker: T, name: str(c.name) || (full ? full.name : fpRow ? fpRow.name : T), group: pick(c.group, AI_GROUPS, AI_GROUPS[1], where, 'group'), kind: str(c.kind),
+      oneLine: str(c.oneLine), leadDrug: { name: str(lead.name), what: str(lead.what), stage: str(lead.stage) },
+      drugsInHumans: isNum(c.drugsInHumans) ? c.drugsInHumans : null, aiOriginDrugsInHumans: isNum(c.aiOriginDrugsInHumans) ? c.aiOriginDrugsInHumans : null,
+      scores, evidence, total, use: criteria.slice(0, 3).reduce((sum, k) => sum + scores[k.key].score, 0),
+      against: str(c.against), notEstablished: str(c.gaps), scoreNote: str(c.scoreNote), sources: cleanSources(c.sources).slice(0, 8),
+      model, quick: row, quickNote: row ? str(q._notes) : '',
+    });
+  }
+  for (const T of quick.keys()) if (!seen.has(T)) warn(`ai/quick ${T}`, 'not on the AI list; ignored');
+  // Ranked by the total. A tie goes to the higher sum of the first three criteria, which measure use (the fourth measures proof); companies
+  // level on both share a rank and are listed by name.
+  list.sort((a, b) => b.total - a.total || b.use - a.use || a.name.localeCompare(b.name));
+  list.forEach((x, i) => { const up = list[i - 1]; x.rank = up && up.total === x.total && up.use === x.use ? up.rank : i + 1; });
+  return {
+    asOf: isISO(raw.asOf) ? str(raw.asOf) : '', criteria, companies: list,
+    leftOut: [].concat(raw.leftOut || []).map((x) => ({ name: str(x && x.name), why: str(x && x.why) })).filter((x) => x.name),
+    notes: [].concat(raw.notes || []).map(str).filter(Boolean),
+  };
+}
+const ai = buildAI();
+
+// ---------- AI-designed drugs at other companies (data/src/ai/drugs.json) ----------
+// Drugs in human trials, filed or approved for which AI or computational design had a stated role, and whose owner is not on the list
+// above. Each carries what the AI did, how well that is evidenced, and a quick model of the drug alone, written in the first-pass asset
+// format (quickAsset) and valued by the engine at the discount rate of the kind of company that owns it. The figure is the value of the
+// whole drug to everyone with a share in it: it is not split between owner, partner and originator, and it is set against no share
+// price. A stopped drug has no model. Nothing here feeds a valuation. No file gives an empty section.
+const AI_DRUG_GROUPS = ['AI or machine learning', 'Computation, not clearly machine learning'];
+const AI_DRUG_STATUS = ['Approved', 'Filed', 'Phase 3', 'Phase 2', 'Phase 1', 'Stopped'];
+const AI_DRUG_EVIDENCE = ['Paper or filing', 'Company statement', 'Not re-checked'];
+const AI_DRUG_PROFILES = Object.keys(RNPV.DISCOUNT_BY_PROFILE);
+function buildAIDrugs() {
+  const empty = { asOf: '', groups: AI_DRUG_GROUPS, rows: [], notes: [], leftOut: [] };
+  const f = path.join(src, 'ai', 'drugs.json');
+  if (!fs.existsSync(f)) return empty;
+  const rel = path.relative(root, f), raw = readJSON(f);
+  if (!raw) return empty;
+  const seen = new Set(), rows = [];
+  for (const d of [].concat(raw.drugs || [])) {
+    const name = str(d && d.name), id = slug(d && d.id) || slug(name), where = `${rel} ${id || '?'}`;
+    if (!name || !id) { err(rel, 'a drug has no name'); continue; }
+    if (seen.has(id)) { err(where, 'listed twice'); continue; }
+    seen.add(id);
+    const status = AI_DRUG_STATUS.find((s) => s.toLowerCase() === str(d.status).toLowerCase());
+    if (!status) { err(where, `status "${str(d.status)}" is not one of ${AI_DRUG_STATUS.join(' | ')}`); continue; }
+    if (!str(d.owner)) warn(where, 'no owner');
+    if (!str(d.aiRole)) warn(where, 'nothing on what the AI did');
+    const sources = cleanSources(d.sources).slice(0, 8);
+    if (!sources.length) warn(where, 'no source');
+    const m = d.model && typeof d.model === 'object' ? d.model : null;
+    let model = null;
+    if (status === 'Stopped') { if (m) warn(where, 'stopped: its model is ignored'); }
+    else if (m) {
+      const stage = str(m.stage) || status, mm = { ...m, name, stage };
+      if (stage !== status && !str(m.stageNote)) warn(where, `the model's stage "${stage}" differs from the status "${status}" and no stageNote says why`);
+      if (!quickAssetOk(mm)) warn(where, 'model left out: it needs a stage, peak sales, a launch year and a margin');
+      else if (stage !== 'Approved' && !(isNum(m.posApprovalPct) && m.posApprovalPct > 0 && m.posApprovalPct <= 100)) err(where, 'model: posApprovalPct must be above 0 and at most 100');
+      else {
+        const a = quickAsset(mm, 0);
+        if (a.cut < 1) a.peakSalesUSDm = Math.round(a.peakSalesUSDm * a.cut);
+        if (!str(m.modality)) warn(where, 'model: no modality, so the engine erodes sales after exclusivity as it does for a biologic');
+        if (stage !== 'Approved' && a.launchYear < RNPV.DEFAULTS.valuationDate) warn(where, `model: launch year ${a.launchYear} is in the past for a drug not yet approved`);
+        if (a.loeYear <= a.launchYear) warn(where, `model: exclusivity ends (${a.loeYear}) before the launch (${a.launchYear})`);
+        if (!str(m.peakSalesBasis)) warn(where, 'model: peak sales have no basis');
+        if (stage !== 'Approved' && !str(m.posReason)) warn(where, 'model: the odds have no reason');
+        const profile = pick(m.ownerProfile, AI_DRUG_PROFILES, 'clinical_stage', where, 'ownerProfile');
+        const ratePct = RNPV.DISCOUNT_BY_PROFILE[profile];
+        let v = null;
+        try { v = RNPV.valueAsset(a, { discountRate: ratePct / 100 }); } catch (e) { warn(where, `could not be valued: ${e.message}`); }
+        if (v && isNum(v.rNPV)) {
+          model = {
+            indication: str(m.indication), stage, stageNote: str(m.stageNote), modality: a.modality, peakSalesUSDm: a.peakSalesUSDm, peakSalesBasis: a.peakSalesBasis, currentAnnualSalesUSDm: a.currentAnnualSalesUSDm,
+            approvalPct: stage === 'Approved' ? 100 : a.pos.approvalPct, posReason: str(m.posReason), markedDownTo: a.cut < 1 ? Math.round(a.cut * 100) : null,
+            launchYear: a.launchYear, yearsToPeak: a.yearsToPeak, loeYear: a.loeYear, loeBasis: str(m.loeBasis),
+            netMarginPct: a.econ.netMarginPct, royalty: a.econ.type === 'royalty', marginBasis: str(m.marginBasis),
+            remainingDevCostUSDm: a.remainingDevCostUSDm, devCostBasis: str(m.devCostBasis),
+            ownerProfile: profile, discountRatePct: ratePct,
+            rNPVUSDm: Math.round(v.rNPV), ifApprovedUSDm: Math.round(v.pvCommercial + v.pvMilestones), devCostPVUSDm: Math.round(v.devRiskWeight * v.pvDevCost),
+            whoGetsIt: str(m.whoGetsIt), notConfirmed: str(m.notConfirmed), confidence: pick(m.confidence, ['high', 'medium', 'low'], 'low', where, 'confidence'),
+          };
+        }
+      }
+    } else if (!str(d.noModel)) warn(where, 'no model and no reason why');
+    // the tracker's own page for the owner or the originator, where it has one
+    const links = [].concat(d.trackerTickers || []).map((t) => str(t).toUpperCase()).filter((t) => t && published.has(t));
+    rows.push({
+      id, name, code: str(d.code), owner: str(d.owner), ownerListing: str(d.ownerListing), originator: str(d.originator),
+      group: pick(d.group, AI_DRUG_GROUPS, AI_DRUG_GROUPS[0], where, 'group'), status, what: str(d.what), disease: str(d.disease), latest: str(d.latest),
+      aiKind: str(d.aiKind), aiRole: str(d.aiRole), evidence: pick(d.evidence, AI_DRUG_EVIDENCE, 'Company statement', where, 'evidence'), evidenceNote: str(d.evidenceNote),
+      caveat: str(d.caveat), sources, links, model, noModel: model ? '' : str(d.noModel) || (status === 'Stopped' ? 'Stopped, so it has no value in the model.' : ''),
+    });
+  }
+  // By stage, the most advanced first and the stopped last; within a stage by the model's value, then by name.
+  rows.sort((a, b) => AI_DRUG_STATUS.indexOf(a.status) - AI_DRUG_STATUS.indexOf(b.status) || ((b.model ? b.model.rNPVUSDm : -1e12) - (a.model ? a.model.rNPVUSDm : -1e12)) || a.name.localeCompare(b.name));
+  return {
+    asOf: isISO(raw.asOf) ? str(raw.asOf) : '', groups: AI_DRUG_GROUPS, rows,
+    notes: [].concat(raw.notes || []).map(str).filter(Boolean),
+    leftOut: [].concat(raw.leftOut || []).map((x) => ({ name: str(x && x.name), why: str(x && x.why) })).filter((x) => x.name),
+  };
+}
+ai.otherDrugs = buildAIDrugs();
+
 const meta = {
   asOf: isISO(config.asOf) ? config.asOf : localToday,
   priceDate: isISO(config.priceDate) ? config.priceDate : (isISO(config.asOf) ? config.asOf : localToday),
@@ -835,6 +1106,8 @@ try { changes = (JSON.parse(fs.readFileSync(path.join(src, 'rnpv-log.json'), 'ut
 fs.writeFileSync(path.join(out, 'judgment.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.judgment = ${JSON.stringify(judgment, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'changes.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.changes = ${JSON.stringify(changes, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'mechanisms.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.mechanisms = ${JSON.stringify(mechanisms, null, 1)};\n`);
+fs.writeFileSync(path.join(out, 'events.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.events = ${JSON.stringify(events, null, 1)};\n`);
+fs.writeFileSync(path.join(out, 'ai.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.ai = ${JSON.stringify(ai, null, 1)};\n`);
 // one drug to a line, so a new scan changes only the lines of the drugs that changed
 const { drugs: registryDrugs, ...registryHead } = registry;
 fs.writeFileSync(path.join(out, 'registry.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.registry = ${JSON.stringify(registryHead, null, 1).replace(/\n}$/, '')},\n "drugs": [${registryDrugs.length ? '\n' + registryDrugs.map((d) => '  ' + JSON.stringify(d)).join(',\n') + '\n ' : ''}]\n};\n`);

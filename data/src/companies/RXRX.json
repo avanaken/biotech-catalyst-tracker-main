@@ -1,0 +1,922 @@
+{
+ "ticker": "RXRX",
+ "name": "Recursion Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Salt Lake City, Utah",
+ "website": "https://www.recursion.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. The EDGAR filing list to 9 Dec 2026 holds no Schedule 13D other than the exit amendment of the Mubadala group (signed 23 Dec 2025, about 1.9% left), and the last 8-K is that of 2 Nov 2026; later filings are Forms 3, 4, 144 and 13G only. A new chief executive took over on 1 Jan 2026, a new chief medical officer on 6 Apr 2026 and a new chair on 31 Oct 2026. All Class B shares (10 votes each) converted to Class A during 2026, so the co-founder's extra voting power has gone. Partners hold options on programmes from Recursion's research (Roche and Genentech, Sanofi, Bayer, Merck KGaA), but no partner holds rights in REC-4881 or REC-1245.",
+ "profile": "clinical_stage",
+ "oneLiner": "Recursion runs an automated biology and computing platform that finds drug targets and designs molecules for itself and for Roche, Sanofi, Bayer and Merck KGaA; its lead drug, REC-4881, is a MEK inhibitor licensed from Takeda for familial adenomatous polyposis, with a placebo-controlled Phase 3 agreed with the FDA and due to start in the second half of 2027.",
+ "whyOnList": "Researched on request on 9 Dec 2026 to replace the quick first-pass row. At $2.635 the market value is $1.64B against cash net of debt of $725M after the October 2026 offering, so the market pays about $917M for the drugs, the partnerships and the platform. The model values REC-4881 at -$46M and REC-1245 at -$30M, counts $40M of near-term partner payments and gives no value to the platform as such: $1.04 per diluted share (-60%). After about $425M a year of research and overhead outside the two modelled drugs to the start of 2035 and the $2.29B raise that needs, it is $0.25 (-90%). The price assumes the platform keeps producing partner money and new drugs; the record finds no dated, contracted basis for that beyond about $40M.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Gastroenterology",
+  "Rare disease"
+ ],
+ "market": {
+  "price": 2.635,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1642.6,
+  "sharesBasicM": 623.368,
+  "sharesDilutedM": 662.3,
+  "sharesNote": "Basic: 622,759,259 Class A shares at 26 Oct 2026 (Q3 10-Q cover) plus 608,590 exchangeable shares at 30 Sep 2026 (from the Valence purchase; they convert 1:1 and the cover does not list them) = 623,367,849, or 623.368M; $2.635 x 623.368M = $1,642.6M. The cover count already holds the October offering: Class A was 560,458,465 at 30 Sep 2026, and 560,458,465 + 61,540,000 offering shares (closed 16 Oct 2026) = 621,998,465, which leaves 760,794 further shares issued between 30 Sep and 26 Oct (cause not stated; my inference is stock-unit vesting and exchanges). So at most 0.76M shares can have been sold on the at-the-market facility in that time; no sales after 30 Sep are reported, $213.3M of the facility remained at 30 Sep, and I assume none were sold. Shares issued after 26 Oct 2026, including any paid to Tempus for the fee due 3 Nov 2026: not found. The October prospectus supplement gave the underwriters no option to buy more shares, so none can be added from the offering. The Tempus fee due on 3 Nov 2026 could have been paid with up to $10M of shares (about 3.4M at the prices of that time), which would need no Form 8-K; they are not counted, and the spending already carries that fee (with 3.4M more diluted shares the value is $1.04 and $0.25 after costs). Diluted: restricted stock units count in full, 36,906,310 at 30 Sep 2026 (a few hundred thousand of these may have vested into the October count, a small double count). Options by the treasury method at $2.635: 17,315,721 options at 31 Dec 2025 at a weighted average exercise price of $6.53, mostly far out of the money, but some carry very low strikes (options exercised in 2025 averaged $1.03). No table by exercise price is given; the 10-K's intrinsic value of $13.7M at the $4.09 year-end price bounds the net shares at about 3.35M ($13.7M / $4.09), and at $2.635 there are fewer. If the in-the-money options have strikes near $1.00, about 4.4M of them add 4.4M x (2.635 - 1.00) / 2.635 = about 2.75M; I take 2.0M, between that and zero. Diluted = 623.368 + 36.906 + 2.0 = 662.3M. At the mean analyst target of $6.80 more options are in the money and the count is about 664.8M (my estimate). No warrants, pre-funded warrants or convertible notes. Not counted: Tempus fees that may be paid in shares (at most $10M a year in 2026 to 2028; charged as a cost in the spending), about 1.2M shares that may have to be repurchased under the Gates Foundation agreement on an uncured breach, and 26.7M shares available for grant.",
+  "cashUSDm": 737.1,
+  "cashDate": "2026-09-30",
+  "cashNote": "Pro forma, not a reported balance. Cash and cash equivalents of $549.853M at 30 Sep 2026 (Q3 10-Q; no marketable securities) plus about $187.2M net from the offering of 61,540,000 Class A shares at $3.25 that closed on 16 Oct 2026 (gross about $200M) = $737.1M; the company's own pro forma, $748.7M, also includes restricted cash. Restricted cash of $11.677M ($6.657M current, $5.020M non-current) is left out: the 10-Q says it secures the company's credit cards, a letter of credit for tenant improvements, and obligations under a lease and several grant agreements, so it is not free to spend. The offering is counted on both sides: its shares are in the 26 Oct cover count above. Nothing is deducted for cash spent between 30 Sep and the price date (about $70M at the Q3 rate of operating cash use), the treatment the other records use. Deferred revenue of $135.8M ($15.8M current, $120.0M non-current) is not a debt: it is cash already received from Roche and Genentech, Sanofi and Merck KGaA for research still to be done, and the cost of that research is in the spending.",
+  "debtUSDm": 11.9,
+  "debtNote": "Notes payable and finance lease liabilities of $11.901M at 30 Sep 2026 ($11.808M current, $0.093M non-current): the finance lease on the BioHive-2 supercomputer is $11.700M (payments of $10.055M due in 2026 and $9.707M in 2027, nothing later; 7.6% rate; $12.4M of lab equipment pledged) and small notes payable about $0.2M. No convertible notes, term loan or royalty financing. Operating lease liabilities of $62.8M are left out, because rent is in the cost base charged in the spending; the 'debt about $74.7M' in the first-pass row was the two added together. Contingent amounts not on the balance sheet: up to $39.5M of development and regulatory milestones to Takeda on REC-4881 (counted in that drug's remaining cost), further payments to Rallybio on REC-102 (amounts not stated, not counted), the remaining Tempus fees of $14.0M a year in November 2026, 2027 and 2028 (in the spending), and the Gates Foundation commitment to spend $55.4M on anti-infective research (in the cost base).",
+  "quarterlyOpexUSDm": 141.7,
+  "runwayGuidance": "Q3 2026 release (2 Nov 2026): cash runway expected to extend into 2029; 2026 cash operating expense under $375M (lowered from under $390M on 5 Aug 2026) and 2027 under $360M. The company's measure is operating cash use plus partnership inflows, excluding transaction costs: $271.5M in the nine months to 30 Sep 2026 (operating cash use $264.5M, partnership inflows $7.0M), so the 2026 guide implies under about $103.5M in the fourth quarter. Before the October offering the runway was guided into early 2028. The 10-Q says the company will need to raise more money in the future. Q3 2026 operating costs were $141.7M (R&D $99.1M, G&A $32.6M, cost of revenue $10.0M), including $23.0M of stock compensation and $16.5M of depreciation and amortisation.",
+  "ltmRevenueUSDm": 68.2,
+  "consensusPriceTargetUSD": 6.8,
+  "analystRatingSummary": "8 analysts on stockanalysis.com (S&P Global data, last updated 23 Nov 2026; secondary): consensus Buy, mean target $6.80, median $7.00, range $4 to $10. Latest actions listed there: Citi initiated at Buy, $7 (23 Nov 2026); Morgan Stanley Hold, $5.90 to $5.60 (18 Nov 2026); Needham Buy, $8 (18 Nov 2026); J.P. Morgan Buy, $10 to $7 (16 Nov 2026); Bank of America Hold, $6 (4 Nov 2026). A search summary of Investing.com gives a mean of $7.25 from 6 analysts (range $4 to $10), not opened. I use the stockanalysis.com figure, which was read in full and is the more recent."
+ },
+ "otherAssetsUSDm": 40,
+ "otherAssetsNote": "$40M: the risk-weighted present value, at 12%, of the nearer partner payments that are contracted and can be dated, my estimates throughout. The platform as such is given no value, by the tracker's convention; its running cost is charged in the spending block. (1) Sanofi, about $18M: the option on the first development candidate (September 2026) leaves more than $300M of further milestones on that programme, and Sanofi plans its Phase 1 for 2027; the amount due at that step is not disclosed, so I assume $10M at 80% in late 2027 (about $7M). Six discovery milestones across five programmes have paid $4M to $11M each since 2024 (about $44M in all), and the company says more are possible in the next 12 months; I assume $10M a year in 2027 and 2028 at 60% (about $11M). (2) Roche and Genentech, about $17M: acceptance fees of $30M came for the neuron map (September 2024) and the microglia map (October 2025), and further fees could exceed $250M for 16 maps; the 10-Q now expects the research to be complete by 2028. I assume one more $30M fee in late 2027 at 50% (about $13M) and validated-target option fees of about $3M (the only one so far appears to have been about that size) in 2027 and 2028 at 70% (about $4M). (3) Tempus, about $5M: the second $6M instalment of the $12M licence of the TxFM model falls due at the first anniversary, about September 2027, counted at 95%. Not counted: Bayer (no payment found in any filing, programmes at lead-series stage, and Bayer may end the agreement at any time); Merck KGaA (no milestone in three years after the $20.1M upfront); the headline totals (about $5.2B for Sanofi, more than $300M per Roche programme, about $1.5B for Bayer, $674M for Merck KGaA), which are ceilings on events that have not happened: the market file's record of platform deals shows upfronts of 2% to 6% of headline values and small milestone receipts (Schrödinger received $32.0M in five years from a 2020 deal with a $55.0M upfront); royalties on partners' preclinical programmes; and the cash already received, which is in the balance sheet. REC-617 (CDK7) and REC-3565 (MALT1), offered for partnering since 15 Oct 2026, are counted at zero: no deal for either target with disclosed terms was found, REC-617 has one confirmed response in 29 patients behind samuraciclib, REC-3565 has no human data behind three other MALT1 drugs, the company's own trials of both are no longer recruiting (an investigator-run REC-617 study in leiomyosarcoma, NCT07633756, is recruiting), and Apeiron takes a single-digit share of any REC-617 licence income. The deals the market file lists for platform-made clinical assets (Exelixis paid $80M up front for an AI-designed Phase 1 USP1 inhibitor in 2023; Novartis $150M for a Phase 1 molecular glue in 2024) suggest a licence might bring $10M to $30M up front for REC-617; at a one-in-three chance that is about $5M to $10M, which I leave out until a deal is signed. Tax: federal tax losses of $1.1B (almost all without expiry), state losses of $894.4M, foreign losses of $174.8M, federal research credits of $60.3M and federal orphan-drug credits of $45.5M at 31 Dec 2025 (10-K), subject to Section 382 limits; the tracker taxes all profit at 21% and does not value tax losses, so they are unvalued upside. Also not valued: REC-4539 (LSD1), REC-7735 (PI3K-alpha H1047R), REC-102 (ENPP1, preclinical), the 49% stake in the former Exscientia GmbH (carried at $4.4M) and the IPR&D carried at $136.2M from the Exscientia purchase.",
+ "thesis": {
+  "bull": [
+   "REC-4881 reduced total polyp burden in 13 of 15 patients after 13 weeks (median 47%), with 11 of 13 still below baseline 12 weeks after stopping, in a disease with no approved drug, where matched untreated patients in the Amsterdam registry gained 33% (upper tract) to 88% (lower tract) a year.",
+   "The FDA has agreed the design of a registrational, placebo-controlled Phase 3 of about 200 patients with an interim analysis (18 Nov 2026); the drug has orphan designation in the US and Europe and fast track in the US.",
+   "Partners have paid real money: $216M from Roche and Genentech and $144M from Sanofi to date, and Sanofi optioned its first development candidate in September 2026 with more than $300M of further milestones on it.",
+   "REC-1245, a molecular glue designed on the platform, produced two confirmed partial responses in endometrial cancer at the dose chosen for expansion, with disease control in 11 of 12 patients at 45 mg or above.",
+   "Cash of about $737M after the October offering, almost no debt, and guided cash costs falling from $399M in 2025 to under $375M in 2026 and under $360M in 2027; the company says the cash lasts into 2029."
+  ],
+  "bear": [
+   "The REC-4881 evidence is an open-label study read on polyp burden in 15 patients with no control arm; the Phase 3 reads on surgery, large adenomas, cancer or death, a harder test, and TUPELO grouped all polyps above 5 mm, so how many patients had adenomas of 10 mm or more is not shown.",
+   "The field has a poor record: celecoxib's accelerated approval in this use was withdrawn in 2012 because the confirming study was never finished, and eflornithine with sulindac missed its Phase 3 event endpoint in 2020 and was refused in Europe.",
+   "A rival pill, eRapa, is already in a placebo-controlled Phase 3 with 112 of 168 patients enrolled: its sponsor described a data lock after 75 events around the end of 2027 (Biodexa's release of 9 Nov 2026, read through a secondary copy), with a futility look in early 2027, while the registry (NCT06950385) gives a primary completion of July 2030. Either is before the REC-4881 Phase 3 could read out, and it also enrols patients who still have their colon (100 to 500 colon polyps), so its label could reach patients before colectomy, whom the REC-4881 Phase 3 does not enrol.",
+   "The Takeda patents expire in 2029, before any launch, so protection rests on orphan exclusivity (seven years in the US from approval) and on method-of-use applications not yet granted; on a launch about 2033 that leaves about seven years of protected sales in the US, where most of the sales are. European orphan exclusivity runs ten years (to about 2043, on roughly 30% of sales), and the Form 10-K names patent applications on methods of reducing polyp burden that would extend protection if granted.",
+   "These are otherwise well people asked to take a MEK inhibitor for years: acneiform rash in 57.9% of the first 19 patients (no rates given for all 26), Grade 3 events in about one in six, four of 26 stopped for low-grade events, and asymptomatic falls in heart pumping function among the common events.",
+   "Spending of about $425M a year (with stock compensation) against two modelled drugs years from sales: the company has raised $85.5M on its at-the-market facility and $187.2M in October 2026 at $3.25, and on this record it needs about $2.3B more before 2035."
+  ],
+  "keyDebate": "Is Recursion a drug company with one Phase 3-ready asset and a costly research engine, or a platform whose partner payments and future drugs will repay that engine? The market pays about $917M above net cash; the record can count about $40M of dated partner payments, values both modelled drugs below their remaining cost, and charges about $2.25B (present value) of research and overhead to 2035."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026 (guided for 2H 2026 in the 15 Oct 2026 business update; not yet reported on 9 Dec 2026)",
+   "certainty": "guided",
+   "event": "Further REC-1245 monotherapy data from the DAHLIA Phase 1/2 dose escalation and the 45 mg expansion",
+   "assetId": "rec-1245-endometrial-cancer",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "The two endometrial partial responses still confirmed and lasting, at least one further response at 45 mg, and Grade 3 events at 45 mg no higher than the 20% seen so far.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/exhibit992-businessupdate.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026 (guided for 2H 2026)",
+   "certainty": "guided",
+   "event": "REC-102 (ENPP1 inhibitor, hypophosphatasia): IND-enabling studies complete and a decision whether to start Phase 1",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "A clean toxicology package and a Phase 1 start planned for 2027, without new payments to Rallybio beyond those already disclosed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/rxrx_octoberx2026xfinal.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-11-02",
+   "dateLabel": "Next 12 months from 2 Nov 2026 (company's words: possible)",
+   "certainty": "guided",
+   "event": "Further Sanofi development-candidate or late-discovery milestones, and further Roche and Genentech target options or map acceptances",
+   "assetId": "",
+   "type": "Partnership milestone",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "At least $20M of new milestone or acceptance payments in 2027, in line with the roughly $40M of risk-weighted payments counted in the model.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000144/exhibit991-q0326.htm"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated from the 25 Feb 2026 date of last year's results)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results: 2026 cash operating expense against the under-$375M guide, 2027 guidance and runway",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "2026 cash operating expense under $375M, the 2027 guide of under $360M kept or lowered, runway still into 2029, and any at-the-market sales since 30 Sep 2026 disclosed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000038/exhibit991-10xk25.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Early 2027 (Biodexa's guidance; a rival's event)",
+   "certainty": "estimated",
+   "event": "Futility analysis of the rival eRapa Phase 3 (SERENTA, 168 patients) after 25 progression events",
+   "assetId": "rec-4881-familial-adenomatous-polyposis",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "For Recursion the readings cut both ways: a stop for futility would leave REC-4881 the only drug in late development but raise doubt about event endpoints in FAP; continuation keeps a rival about five years ahead. The 50% is a placeholder, not a forecast.",
+   "sourceUrl": "https://finviz.com/news/419087/biodexa-provides-rd-update"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; Sanofi runs the trial)",
+   "certainty": "guided",
+   "event": "Sanofi starts Phase 1 of the oral dual-target immunology candidate it optioned in 2026",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "First patient dosed in 2027 with a milestone payment to Recursion (amount not disclosed; the model assumes $10M at 80%).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/exhibit992-businessupdate.htm"
+  },
+  {
+   "date": "2027-09-15",
+   "windowEnd": "2027-11-03",
+   "dateLabel": "Sep to Nov 2027 (contract dates)",
+   "certainty": "fixed",
+   "event": "Tempus pays the second $6.0M instalment of the TxFM licence (about the first anniversary of 15 Sep 2026); Recursion owes Tempus its $14.0M annual data fee on 3 Nov 2027, at least $4.0M of it in cash",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Both paid as contracted, with the share portion of the fee small enough not to matter to the count.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000112/rxrx-20260915.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided in the October 2026 deck; earlier releases said 1H 2027)",
+   "certainty": "guided",
+   "event": "Additional TUPELO Phase 1b/2 data for REC-4881, including the alternative dosing schedules that will set the Phase 3 regimen (registry primary completion June 2027)",
+   "assetId": "rec-4881-familial-adenomatous-polyposis",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "An intermittent schedule (such as 7 days on, 7 off) that keeps most of the 47% median polyp-burden reduction with fewer skin events and no further discontinuations, and a count of adenomas of 10 mm or more at baseline and after treatment.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/rxrx_octoberx2026xfinal.htm"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided; the month is my estimate)",
+   "certainty": "guided",
+   "event": "First patient in the REC-4881 registrational Phase 3: randomized, double-blind, placebo-controlled and event-driven, about 200 adults after colectomy, 4 mg",
+   "assetId": "rec-4881-familial-adenomatous-polyposis",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Started in 2027 with a registry entry that states the sample size, the number of events and the timing of the interim analysis, and sites in Europe as well as the US.",
+   "sourceUrl": "https://ir.recursion.com/news-releases/news-release-details/recursion-announces-alignment-fda-registrational-phase-3-trial"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided)",
+   "certainty": "guided",
+   "event": "Preliminary data from the REC-1245 endometrial cancer expansion cohort at 45 mg",
+   "assetId": "rec-1245-endometrial-cancer",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "A confirmed response rate of 20% or more in patients who have had immunotherapy, with durations of six months or longer and Grade 3 events at about 20% or less.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000144/exhibit991-q0326.htm"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided)",
+   "certainty": "guided",
+   "event": "First safety and pharmacokinetic data for REC-4539 (LSD1 inhibitor) from the Phase 1 dose escalation (not modelled)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Doses reached without the falls in platelets that limit irreversible LSD1 inhibitors such as bomedemstat, and a Phase 1b in small-cell lung cancer planned.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/rxrx_octoberx2026xfinal.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Around end of 2027 (data lock after 75 events in Biodexa's release of 9 Nov 2026, read through a secondary copy; the registry's primary completion is July 2030; a rival's event)",
+   "certainty": "estimated",
+   "event": "Data lock and topline of the rival eRapa Phase 3 after 75 progression-free-survival events, by the sponsor's account",
+   "assetId": "rec-4881-familial-adenomatous-polyposis",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Either result matters: a positive eRapa trial would give FAP its first approved drug years before REC-4881 and show that an event endpoint can be met (the model keeps about 60% of REC-4881's sales in that case); a failure would leave REC-4881 alone but deepen doubt that drugs change events in FAP. The 50% is the record's even weighting of the two, not a forecast.",
+   "sourceUrl": "https://finviz.com/news/419087/biodexa-provides-rd-update"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise, partnership or licence to fund operations: on the record's costs the cash lasts to about the fourth quarter of 2028 (the company says into 2029)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Money from a partner (an upfront on a licensed programme or REC-617, or a large milestone) rather than shares sold near today's price, or a cut in research spending that lowers the yearly cost.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000145/rxrx-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "rec-4881-familial-adenomatous-polyposis",
+   "drug": "REC-4881",
+   "brand": "none yet",
+   "codes": "REC-4881, TAK-733",
+   "indication": "Familial adenomatous polyposis in adults after colectomy or proctocolectomy with polyps still growing in the remaining bowel or upper gut",
+   "modality": "small molecule",
+   "target": "MEK1/2",
+   "mechanism": "An oral, allosteric inhibitor of MEK1 and MEK2, kinases in the MAPK signalling pathway that drives the growth of the adenomas in this inherited condition. Recursion found the use by screening its compound library on cells lacking the APC gene; the molecule itself is Takeda's TAK-733, first tested in cancer patients from 2009.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1b/2 TUPELO (NCT05552755; open label, non-randomized; 26 patients dosed, recruiting; registry primary completion June 2027) has read out at 4 mg once daily for 12 weeks on and 12 weeks off: 15 patients evaluable for efficacy at the 2 Nov 2026 update. The age limit was widened from 55 to 18, and 8 mg and 7-days-on/7-days-off arms were added. On 18 Nov 2026 the company announced alignment with the FDA on a registrational Phase 3: randomized, double-blind, placebo-controlled and event-driven, about 200 adults after colectomy or proctocolectomy, 4 mg with the schedule to be set from TUPELO, a prespecified interim analysis, start in the second half of 2027. The company has not said whether one trial is enough for approval, how long the trial will take, or when it would file; meeting type, number of events and sample-size assumptions are not stated. An earlier Phase 2 in AXIN1- or APC-mutant cancers (18 enrolled) was ended in February 2025 by the sponsor's decision; the registry says only that this was not related to safety.",
+   "designations": "FDA Orphan Drug and Fast Track designations for FAP; EU orphan designation. No breakthrough designation found.",
+   "rights": "Wholly owned under an exclusive worldwide licence from Takeda (May 2020): $1.5M paid up front; up to $39.5M of development and regulatory milestones and low-to-mid single-digit royalties on net sales still owed, country by country to the latest of patent expiry, regulatory exclusivity or ten years after first sale. The licence requires commercially reasonable efforts in the US, at least three of the UK, France, Germany, Italy and Spain, and Japan. No partner holds any rights.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Sold by Recursion in the US, about 70% of modelled sales, at about 60%: the tracker's owned rare-disease drugs earn 62% (AGIO's mitapivat in PK deficiency) to 65% (mitapivat's US thalassemia sales), and FAP patients are followed at a limited number of specialist polyposis and endoscopy centres. Outside the US, about 30%, through a partner at about 30% to Recursion (no plan stated; my assumption, since the company has no presence there and the Takeda licence requires efforts in Europe and Japan). Blended: 0.70 x 60 + 0.30 x 30 = 51%. Less the Takeda royalty, low-to-mid single digit, about 4 points = 47%. I use 45%, two points lower, because Recursion has never sold a drug, would build a field force and patient support for a chronic oral drug given to otherwise well people, and the model applies the full margin from the fourth year on the market; CLDX's first launch uses 47% on the same reasoning. The Takeda milestones are in the remaining development cost, not the margin. Licensing the drug out instead is given as a sensitivity in researchNotes.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate, built from patients; worldwide end-market sales in the peak year (about 2038), before probability weighting. Diagnosed and followed: the company counts 55,700 in the US and the five largest European markets (prevalence of 1 in 10,000 times 82.7% diagnosed); the only complete national register found, Denmark's, records 6.11 per 100,000 (about 1 in 16,400), and applied to about 335M people in the US and 327M in the five European markets (my round population figures) that gives about 20,500 and 20,000, about 40,500 in all, which I use. After colectomy: 66.8% (company) or 60.9% (a 443-patient Japanese series); I take 63%, about 12,900 US and 12,600 European. Still growing polyps in what remains and meeting entry criteria like TUPELO's (Spigelman stage II or worse, or polyps in the rectum or pouch): no independent figure was found; 54% of the Japanese series had duodenal adenomas, and I take 50%, about 6,450 US and 6,300 European. On the drug at any one time: these are well people under lifelong endoscopic surveillance, and in TUPELO 57.9% of the first 19 patients had acneiform rash, about one in six had a Grade 3 event and four of 26 stopped for low-grade events; polyp burden stayed below baseline 12 weeks after stopping, so intermittent use is likely. I take 35% in the US (about 2,260 patients) and 25% in Europe (about 1,575). Price: chronic oral drugs for rare hereditary tumour conditions list at $12,500 a month (Koselugo, 2020) to $26,400 (Welireg, 2021), $29,000 (Ogsiveo, 2023) and about $30,000 for adults (Gomekli, 2025), the company's own benchmark; I take $25,000 a month at list less 20% gross-to-net (the Medicaid basic rebate alone is at least 23.1% of the average manufacturer price; the company assumes 10%) = $20,000 net, and with intermittent schedules, drug holidays and interruptions about 60% of days on drug, about $150,000 per patient-year in the US. US: 2,260 x $150,000 = about $340M. Europe at about 45% of the US net price per patient (the company assumes 70%; German and French reference pricing usually cuts deeper for a drug read on polyp burden and events): 1,575 x $65,000 = about $100M. Japan and other markets: about $40M (Japan's prevalence is about 1 in 17,400, about 7,100 people; not built in detail). Total about $480M. The rival eRapa is in Phase 3: its sponsor described a data lock after 75 events around the end of 2027 (Biodexa's release of 9 Nov 2026, read through a secondary copy), with a futility look in early 2027, while the registry (NCT06950385) gives a primary completion of July 2030; either is years before REC-4881 could launch, and it also enrols patients who still have their colon (100 to 500 colon polyps), so its label could reach patients before colectomy, whom the REC-4881 Phase 3 does not enrol: if it succeeds I leave REC-4881 about 60% of its sales (a stronger effect on polyps, but a less tolerable drug class), if it fails all of them; at even odds that is 0.5 x 100% + 0.5 x 60% = 80%, so about $385M, which I round to $400M. Tests: Koselugo reached $331M in its fourth year worldwide, Ogsiveo $172M in its first full US year and Welireg $123M in its first full year in VHL, so $400M in the sixth year is within the range of these launches. J.P. Morgan put US peak sales above $1B at 60% odds (December 2025, repeated November 2026; secondary): that needs roughly three times my US patient-years at continuous dosing, which TUPELO's discontinuations and intermittent schedules do not support. The company's market of about $15B in the US and Europe (about $5B after colectomy) multiplies every patient by about $30,000 a month with 10% gross-to-net; it says itself that this is not a forecast, and the independent counts of patients are about a quarter thinner than its own. Two drugs failed in this use (celecoxib withdrawn, eflornithine with sulindac refused in Europe), which is why no launch record exists. Not counted: patients before colectomy (about 18,500 in the company's count), whom the Phase 3 does not enrol. Range: $150M (a narrow label, low persistence, eRapa first) to $1B (continuous dosing in most eligible patients at the company's price).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "US orphan exclusivity of seven years from an approval assumed at the end of 2032 ends about the end of 2039, 2040.0 in the model. The licensed Takeda composition-of-matter patents generally expire in 2029, before any launch, and the 10-K says so; five-year new-chemical-entity exclusivity is shorter than orphan exclusivity; the Form 10-K names patent applications on methods of reducing polyp burden in FAP, with no expiry given; they would extend protection if granted, and are not counted. European orphan exclusivity would run ten years from approval, to about 2043, but Europe is a minority of modelled sales (roughly 30%) and is valued through a partner's margin, so 2040, the end of US orphan exclusivity, where most of the sales are, is kept. The commercial reviewer proposed 2041 as a blend of the two (medium confidence; not taken): $1.05 a share and $0.26 after costs. The engine erodes a small molecule fast after exclusivity (sales keep 40% in the first year, 20% in the second, 10% in the third). Two years more, as a granted method-of-use patent might give, is worth $0.02 a share ($1.06); two years less $0.02 ($1.02). Timeline behind the launch year: Phase 3 start about October 2027 (guided for 2H 2027); enrolment of about 200 patients with a rare condition over about two years, to about the third quarter of 2029 (eRapa enrolled 112 of 168 in about 16 months at 29 sites); events accrue to a topline about mid-2031 (eRapa's sponsor expected its 75 events about 2.5 years after the start, but its event-driven Phase 3 has a registry primary completion of July 2030, five years after its July 2025 start; the same pace from a late-2027 start would put the REC-4881 result in about 2032 and a launch in about 2034, so the date used here needs the prespecified interim analysis or faster accrual of events); NDA about the end of 2031; a standard review for a new molecular entity to about the end of 2032 (priority review, possible with fast track, would bring it to about mid-2032). Launch at the start of 2033. A launch in 2034, which the odds reviewer proposed (medium confidence; not taken, because the commercial reviewer's own timeline gave 2033 within a range of 2031 to 2034), with exclusivity to 2041, the cost block to the start of 2036 and the raise recomputed to $2,630M, gives $1.04 a share and $0.28 after costs. The value after costs is higher than the record's $0.25 only because the tracker counts the larger raise at the model value of $1.04 a share, well above the value after costs before any raise; a later launch is not good news.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 24,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% under the tracker's rules (scripts/rnpv-daily-prompt.md). Up, about 3 points: a consistent signal across patients (13 of 15 at week 13, median 47%; upper tract 12 of 13, median 55%; lower tract 9 of 11, median 50%; polyps above 5 mm fewer in 6 of 8), lasting 12 weeks off drug (11 of 13 still below baseline), against matched untreated registry patients whose burden rose 33% to 88% a year; and a registrational Phase 3 design, with an interim analysis, that the company says is agreed with the FDA. Down, about 8 points: the evidence is open label with no control arm, in 15 evaluable patients, on polyp burden, which the FDA no longer treats as enough on its own in this disease; the Phase 3 reads on an event endpoint (excision of an adenoma of 10 mm or more, surgery, high-grade dysplasia or cancer, death) that TUPELO so far did not measure, and it does not show how many patients had adenomas that size; the history of the use is poor (celecoxib's accelerated approval withdrawn in 2012 after the confirming study was not finished; eflornithine with sulindac missed its Phase 3 event endpoint in 2020); and years of a MEK inhibitor in otherwise well people bring skin, muscle-enzyme and heart effects (four of 26 stopped, 15% Grade 3, asymptomatic falls in ejection fraction), which a 200-patient trial will test only thinly; whether one trial is enough is not stated, and it is the company's first Phase 3 and first filing. Orphan and fast-track designations earn nothing under the rules (they speed review, not success). The result is 20% (25 + 3 - 8). The first draft had 22%, with 5 points up; the odds reviewer proposed 20% with low confidence, and it is taken as the more cautious figure and the one in line with the tracker's comparable records (BNTC 25% on a base of 25, BBIO's infigratinib 20% on a base of 30, ADRX 18%). J.P. Morgan's 60% is an opinion, reported here and not used. Next decisive event: the Phase 3 is run and meets its primary endpoint. The tracker's rules put approval at 85% to 92% after a positive pivotal trial, so that chance is the approval figure divided by about 0.85: 20 / 0.85 = 23.5, rounded to 24%. The nearer events (TUPELO updates in 2027, the Phase 3 start) are not decisive. The remaining cost is $200M: TUPELO to completion, about $25M; the Phase 3 of about 200 patients with endoscopy every few months for three to four years, about $90M (about $450,000 per patient including sites, CRO and central reading; my estimate); a long-term extension, two-year carcinogenicity studies a chronic drug needs, registration batches and the NDA, about $45M; and the Takeda development and regulatory milestones of $39.5M, counted here in full (the engine weights the whole cost at 61% for a Phase 2 drug at 20% odds). Today's spending on the drug is $5.75M a quarter (Q3 2026), about $23M a year, before the Phase 3.",
+   "keyTrial": "TUPELO (NCT05552755): Phase 1b/2, open label, non-randomized; Part 1 pharmacokinetics; Part 2 arms of 4 mg once daily for 12 weeks then 12 weeks off, 8 mg on the same schedule, and 4 mg 7 days on and 7 off for 24 weeks; adults 18 or older after colectomy with Spigelman stage II or worse; primary endpoints safety and percent change in polyp burden to week 37; planned enrolment 67. Phase 3 (no registry entry yet): about 200 adults, placebo-controlled, double-blind, event-driven, primary endpoint event-free survival to the first of excision of an adenoma of 10 mm or more in the upper or lower tract, FAP-related surgery meeting prespecified criteria, high-grade dysplasia or cancer, or death; secondary endpoints Spigelman stage and total polyp burden.",
+   "efficacy": "2 Nov 2026 (Presidential Plenary, Collaborative Group of the Americas on Inherited Gastrointestinal Cancer meeting; cut-off 10 Sep 2026), 4 mg once daily for 12 weeks: total polyp burden fell in 13 of 15 (87%), median 47%, and by 65% or more in 5 of 15; upper tract 12 of 13 (92%), median 55%, 6 of 13 by 65% or more, two by 98% or more, Spigelman stage improved by at least one stage in 6 of 12; lower tract 9 of 11 (82%), median 50%; polyps above 5 mm fewer in 6 of 8, by 80% or more in 4 of 8. Twelve weeks after stopping (week 25): 11 of 13 below baseline overall, 11 of 12 in the upper tract, 70% in the lower tract. Comparator: 47 matched patients from the about 200-patient Amsterdam registry, untreated, whose burden rose by a mean of 33% a year in the upper tract and 88% in the lower. Earlier cuts: median 43% at week 13 in 6 (May 2025) and 12 patients (December 2025).",
+   "safety": "26 patients (5 Phase 1b, 21 Phase 2): highest-grade treatment-related event Grade 1 or 2 in 21 (80.8%), Grade 3 in 4 (15.4%: two skin reactions and two rises in creatine kinase, per the call, a secondary source), none Grade 4 or 5. Common events: acneiform dermatitis (57.9% of the first 19), rash (31.6%), creatine kinase rise (36.8%), diarrhoea and asymptomatic falls in left-ventricular ejection fraction. Four patients stopped for Grade 1 or 2 events, none since the previous cut-off. The trial excludes retinal disease and an ejection fraction of 50% or less. The same molecule in cancer patients (51, up to 22 mg) had Grade 3 or worse events in 53% and a maximum tolerated dose of 16 mg; MEK inhibitors as a class carry skin, eye and heart effects.",
+   "evidenceGaps": "No controlled data. Serious adverse events and dose reductions not reported for the latest cut; the rate of each common event not given for all 26. No count of adenomas of 10 mm or more, the Phase 3's main event. No data beyond one 12-week course and 12 weeks off, and none on repeated courses. Phase 3 sample-size assumptions, number of events, interim timing, duration and whether one trial suffices: not stated. No filing date, no EMA scientific advice. Independent counts of patients after colectomy with residual polyps, and of those meeting trial criteria: not found.",
+   "nextCatalyst": "Further TUPELO data on the alternative schedules (2H 2027) and the Phase 3 start (2H 2027); the rival eRapa Phase 3 data lock, which its sponsor describes for around the end of 2027 (registry primary completion July 2030).",
+   "competition": "No drug is approved for FAP; care is colectomy, lifelong endoscopy and polyp removal, with duodenal surgery when needed, and sulindac is sometimes used off label. eRapa (encapsulated rapamycin, Biodexa with Rapamycin Holdings) is in Phase 3 SERENTA (NCT06950385; 168 patients, 2:1 against placebo, progression-free survival over three years; 112 enrolled at 9 Nov 2026), with a futility analysis expected in early 2027 and a data lock after 75 events around the end of 2027 by Biodexa's account (release of 9 Nov 2026, read through a secondary copy), against a registry primary completion of July 2030; it also enrols patients who still have their colon (100 to 500 colon polyps), so its label could reach patients before colectomy, whom the REC-4881 Phase 3 does not enrol; its Phase 2 regimen cut polyp burden by a median 26% at 12 months, not significantly. Earlier: TPST-1495 (EP2/EP4 antagonist, NCI Phase 2, 38 patients), ONC201 (NCI Phase 1), ST316 (Phase 1b, not yet recruiting), FOG-001 (Wnt pathway, Phase 1/2) and rapamycin in children (Phase 2). Sulindac with erlotinib cut duodenal polyp burden in a 92-patient randomized trial in 2016 but caused acne-like rash in 87%. Celecoxib's FAP approval was withdrawn in 2012 and eflornithine with sulindac failed in Phase 3.",
+   "categoryName": "Familial adenomatous polyposis",
+   "categoryArea": "Gastroenterology and hereditary cancer",
+   "categoryComparators": "eRapa (encapsulated rapamycin, Phase 3), TPST-1495 (Phase 2), ONC201 (Phase 1), ST316 (Phase 1b), sulindac with erlotinib (investigator trial), celecoxib (withdrawn), eflornithine with sulindac (failed Phase 3).",
+   "risks": [
+    "The Phase 3 misses its event endpoint, as eflornithine with sulindac did, even though polyp burden falls",
+    "Patients and doctors stop a MEK inhibitor in otherwise well people because of rash, eye or heart effects, so persistence and revenue per patient are lower than modelled",
+    "eRapa succeeds (data lock described for around the end of 2027; registry primary completion July 2030) and becomes the first approved drug years ahead, possibly with a label that reaches patients before colectomy",
+    "Enrolment of about 200 patients with a rare condition takes longer than two years, or events accrue slowly, delaying the launch beyond 2033",
+    "The FDA asks for a second trial or a larger safety database before approval",
+    "Protection rests on orphan exclusivity alone if the method-of-use applications are not granted",
+    "Recursion cannot fund the Phase 3 and its research at once, and licenses the drug on weak terms"
+   ],
+   "sources": [
+    {
+     "name": "Recursion release: alignment with FDA on registrational Phase 3 design for REC-4881 in FAP",
+     "date": "2026.11.18",
+     "url": "https://ir.recursion.com/news-releases/news-release-details/recursion-announces-alignment-fda-registrational-phase-3-trial"
+    },
+    {
+     "name": "Recursion release: REC-4881 TUPELO update at the CGA-IGC meeting (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000144/exhibit993-cgapr.htm"
+    },
+    {
+     "name": "Recursion release: TUPELO data (8-K exhibit)",
+     "date": "2025.12.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183025000174/exhibit991-fappr.htm"
+    },
+    {
+     "name": "Recursion corporate presentation, October 2026 (8-K exhibit; FAP patient numbers and market model)",
+     "date": "2026.10.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/rxrx_octoberx2026xfinal.htm"
+    },
+    {
+     "name": "Recursion 10-K for 2025 (Takeda licence, patents, orphan exclusivity, safety)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+    },
+    {
+     "name": "Recursion 10-Q for the quarter ended 30 Sep 2026 (REC-4881 spending)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000145/rxrx-20260930.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05552755 (TUPELO)",
+     "date": "2026.12.04",
+     "url": "https://clinicaltrials.gov/study/NCT05552755"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (Earnings Whispers; secondary source)",
+     "date": "2026.11.03",
+     "url": "https://www.earningswhispers.com/transcript/RXRX/Q32026"
+    },
+    {
+     "name": "Drug Discovery & Development: the Phase 3 will count large polyp removals as events",
+     "date": "2026.11.19",
+     "url": "https://www.drugdiscoverytrends.com/recursions-phase-3-fap-trial-will-count-large-polyp-removals-as-events-under-fda-agreed-design/"
+    },
+    {
+     "name": "Pharmaceutical Technology: the novel Phase 3 endpoint",
+     "date": "2026.11.19",
+     "url": "https://www.pharmaceutical-technology.com/newsletters/recursion-ceo-details-novel-phase-iii-endpoint-for-rare-disease-drug/"
+    },
+    {
+     "name": "Karstensen et al., FAP prevalence in the Danish national registry, Clin Gastroenterol Hepatol",
+     "date": "2019.10.01",
+     "url": "https://doi.org/10.1016/j.cgh.2019.02.008"
+    },
+    {
+     "name": "Sasaki et al., gastric neoplasia in FAP in Japan (colectomy and duodenal adenoma shares), J Gastroenterol",
+     "date": "2024.01.23",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904405"
+    },
+    {
+     "name": "MedlinePlus Genetics: familial adenomatous polyposis",
+     "date": "2025.08.26",
+     "url": "https://medlineplus.gov/genetics/condition/familial-adenomatous-polyposis/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06950385 (eRapa Phase 3 SERENTA)",
+     "date": "2026.06.02",
+     "url": "https://clinicaltrials.gov/study/NCT06950385"
+    },
+    {
+     "name": "Biodexa R&D update (Finviz copy of the company release; secondary source)",
+     "date": "2026.11.09",
+     "url": "https://finviz.com/news/419087/biodexa-provides-rd-update"
+    },
+    {
+     "name": "Phase II trial of encapsulated rapamycin in FAP, Clin Cancer Res (EDRN listing)",
+     "date": "2026.08.01",
+     "url": "https://edrn.cancer.gov/data-and-resources/publications/42048421-phase-ii-trial-of-encapsulated-rapamycin-to-reduce-polyp-burden-associated-with-familial-adenomatous-polyposis/"
+    },
+    {
+     "name": "Federal Register: withdrawal of the FAP indication of Celebrex (celecoxib)",
+     "date": "2012.06.08",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2012-06-08/html/2012-13900.htm"
+    },
+    {
+     "name": "MHRA Drug Safety Update: Onsenal (celecoxib) withdrawn from the EU market",
+     "date": "2011.08.01",
+     "url": "https://www.gov.uk/drug-safety-update/onsenal-celecoxib-withdrawn-from-eu-market"
+    },
+    {
+     "name": "Burke et al., eflornithine plus sulindac in FAP, N Engl J Med",
+     "date": "2020.09.10",
+     "url": "https://doi.org/10.1056/NEJMoa1916063"
+    },
+    {
+     "name": "EMA: Flynpovi (eflornithine/sulindac) application withdrawn",
+     "date": "2021.12.07",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/flynpovi"
+    },
+    {
+     "name": "Samadder et al., sulindac and erlotinib in FAP, JAMA",
+     "date": "2016.03.22",
+     "url": "https://doi.org/10.1001/jama.2016.2522"
+    },
+    {
+     "name": "Adjei et al., Phase 1 of TAK-733 in advanced solid tumours, Invest New Drugs",
+     "date": "2017.02.01",
+     "url": "https://doi.org/10.1007/s10637-016-0391-2"
+    },
+    {
+     "name": "MedCity News: Gomekli approval and price",
+     "date": "2025.02.12",
+     "url": "https://medcitynews.com/2025/02/springworks-fda-approval-gomekli-neurofibromatosis-type1-nf1-mek-inhibitor-swtx/"
+    },
+    {
+     "name": "Citeline/Scrip: Ogsiveo approval and list price",
+     "date": "2023.11.29",
+     "url": "https://insights.citeline.com/SC149425/SpringWorks-Ogsiveo-Is-First-Ever-US-FDA-Approved-Drug-For-Desmoid-Tumors/link-DUYP5VHPIJFOPHASZNJGJ7GADM"
+    },
+    {
+     "name": "Citeline/Scrip: Welireg launch price",
+     "date": "2021.08.16",
+     "url": "https://insights.citeline.com/SC144907/Mercks-Welireg-Gets-Orphan-Pricing-Ahead-Of-Broader-RCC-Indications/"
+    },
+    {
+     "name": "BioPharma Dive: Koselugo approval and price",
+     "date": "2020.04.13",
+     "url": "https://www.biopharmadive.com/news/astrazeneca-merck-koselugo-approval-rare-cancer/575918/"
+    },
+    {
+     "name": "AstraZeneca FY2023 results (Koselugo sales; 6-K)",
+     "date": "2024.02.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495424001467/a4081c.htm"
+    },
+    {
+     "name": "Merck & Co. FY2023 sales table (Welireg; 8-K exhibit)",
+     "date": "2024.02.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-2.htm"
+    },
+    {
+     "name": "SpringWorks FY2024 results (Ogsiveo sales; BioSpace copy, secondary source)",
+     "date": "2025.02.20",
+     "url": "https://www.biospace.com/press-releases/springworks-therapeutics-reports-fourth-quarter-and-full-year-2024-financial-results-and-highlights-recent-business-updates"
+    },
+    {
+     "name": "Motley Fool: J.P. Morgan upgrade, REC-4881 peak sales and odds (secondary source)",
+     "date": "2025.12.17",
+     "url": "https://www.fool.com/investing/2025/12/17/why-recursion-pharmaceuticals-stock-vaulted-11-hig"
+    },
+    {
+     "name": "42 U.S.C. 1396r-8 (Medicaid drug rebate)",
+     "date": "2026.12.09",
+     "url": "https://www.law.cornell.edu/uscode/text/42/1396r-8"
+    }
+   ]
+  },
+  {
+   "id": "rec-1245-endometrial-cancer",
+   "drug": "REC-1245",
+   "brand": "none yet",
+   "codes": "REC-1245",
+   "indication": "Advanced endometrial cancer after standard therapy (expansion cohort), with dose escalation continuing in other solid tumours and lymphoma",
+   "modality": "small molecule",
+   "target": "RBM39",
+   "mechanism": "An oral molecular glue that brings the RNA-splicing factor RBM39 to the cell's protein-disposal machinery (the DCAF15 ligase) so that it is destroyed; tumours that depend on RBM39 then mis-splice essential genes. Recursion picked the target from its own maps and made the molecule after 204 compounds.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1/2 DAHLIA (NCT06678659; open label; started November 2024; 310 planned; primary completion July 2029). Dose escalation through six once-daily levels: 30 patients for safety, 21 for efficacy (cut-off 21 Aug 2026). At 65 mg three of four patients evaluable for dose-limiting effects had one, so the maximum tolerated dose was exceeded; 45 mg was chosen for expansion, and an endometrial cancer cohort is enrolling. More monotherapy data are guided for the second half of 2026 and preliminary endometrial expansion data for the second half of 2027.",
+   "designations": "None found.",
+   "rights": "Wholly owned; the patent applications are Recursion's own and no in-licence with royalties or milestones was found.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned, no royalty owed. A targeted oral cancer drug sold by Recursion in the US at about 60%, the margin NRIX uses for its owned oncology drug less a few points for a first launch, and outside the US through a partner at about 30%, with about two thirds of sales in the US: about 50%. Recursion has said it will partner programmes; if REC-1245 were licensed before a pivotal trial the line would carry a royalty and no further development cost, which I do not assume.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate; no published forecast found. The company's deck counts about 68,000 new US endometrial cancer cases a year (American Cancer Society) and about 20% five-year survival for distant disease, and claims more than 100,000 addressable patients a year in the US and Europe across tumours it does not name. Endometrial cancer after immunotherapy-based treatment: I assume about 10,000 US patients a year reach a later line (about 15% of new cases recur or present with distant disease; my estimate, not from a source). Against lenvatinib with pembrolizumab, dostarlimab, the HER2 antibody-drug conjugate and incoming conjugates such as sac-TMT, a monotherapy with two confirmed responses so far might take about 10%: about 1,000 patients, treated about five months at about $25,000 a month net = about $125M in the US, plus about $50M outside it. That is about $175M for endometrial cancer. Other tumours: a small allowance of about $25M. The first draft had $125M here; the commercial reviewer found that it rested on one unconfirmed response in liver cancer, in a patient who may have left the study for toxicity, and on lymphoma cohorts with no response reported, and the second check cut it. About $200M. Range: zero to about $700M, the first-pass figure, which assumed several tumour types.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Composition-of-matter and method applications would expire no earlier than 2043 if granted (10-K); none is granted yet, and five-year new-chemical-entity exclusivity from a 2032 approval would end in 2037, so the date depends on the patents issuing. 2043.0 is used. Timeline: expansion data in the second half of 2027; a registrational study (single arm for accelerated approval, with a randomized confirmatory study started before approval) from about mid-2028; filing about 2030 to 2031; launch at the start of 2032.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate: the tracker's rules give about 10% from Phase 1, and the tracker's oncology records use about 5% for a cancer drug in Phase 1 (NRIX's NX-1607 line); I use 5%. Up, about 1 point: three partial responses at 45 mg or above in 12 patients evaluable for efficacy (two confirmed, in endometrial cancer, target lesions down 48.9% and 38.2%; one unconfirmed in liver cancer, down 55.9%), and disease control at eight weeks in 11 of 12 at those doses. Down, about 1 point: a narrow margin of safety, since three of four patients had dose-limiting effects at 65 mg (stomatitis, neutropenia with fever, low platelets), one step above the expansion dose, and Grade 3 or worse events occurred in 20% at 45 mg and 26.7% across all doses; one confirmatory scan was not yet source-verified at the cut-off; earlier RBM39-degrading sulfonamides (indisulam, tasisulam, E7820) failed for limited efficacy, and tasisulam was halted for safety. The result stays at 5%, the Phase 1 base rate with small adjustments. Next decisive event: the preliminary endometrial expansion data in the second half of 2027 support a registrational study, 40%. Remaining cost $200M, my estimate: the expansion through 2028, about $40M (today's spending on the drug is $4.0M a quarter); a registrational single-arm study and a randomized confirmatory study started before approval, about $150M; manufacturing and filing, about $10M. The engine weights it at 26% for a Phase 1 drug at 5% odds.",
+   "keyTrial": "DAHLIA (NCT06678659): Phase 1/2, open label, ages 12 and over, US and Canada; Part 1 dose escalation (dose-limiting effects over four weeks), then expansion at 45 mg once daily including endometrial cancer; Phase 2 primary endpoint objective response rate; 310 planned.",
+   "efficacy": "Cut-off 21 Aug 2026: three partial responses at 45 mg or above (two confirmed in endometrial cancer, target lesions -48.9% and -38.2%; one unconfirmed in hepatocellular carcinoma, -55.9%); disease control at eight weeks in 11 of 12 (91.7%) at 45 mg or above and 14 of 21 (66.7%) across all doses. Earlier update (6 May 2026): 16 patients, no responses reported.",
+   "safety": "All doses (30 patients): any treatment-related event 73.3%, Grade 3 or worse 26.7%; fatigue 30%, anaemia 30% (Grade 3 or worse 10%), nausea 20%, low platelets 20% (10%), stomatitis 16.7% (10%). At 45 mg (10 patients): 70%, Grade 3 or worse 20% (raised creatinine, low potassium per the call), no dose-limiting effects, no serious related events. At 65 mg: three of four with dose-limiting effects.",
+   "evidenceGaps": "Durations of response; the number of endometrial patients treated at 45 mg and their prior therapies; whether the liver-cancer patient left the trial for toxicity (an unconfirmed lead); any biomarker that selects responders; the cost and design of a registrational study.",
+   "nextCatalyst": "More monotherapy data by the end of 2026; preliminary endometrial expansion data in the second half of 2027.",
+   "competition": "No RBM39 degrader is approved; SEED Therapeutics' ST-01156 (oral) began Phase 1/1b in January 2026 with orphan designation in Ewing sarcoma and no efficacy reported. In endometrial cancer after first-line treatment: lenvatinib with pembrolizumab, dostarlimab, the HER2 antibody-drug conjugate for HER2-expressing tumours, and incoming conjugates such as sac-TMT.",
+   "categoryName": "Endometrial cancer, later lines",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Lenvatinib with pembrolizumab, dostarlimab, trastuzumab deruxtecan (HER2-expressing), sacituzumab tirumotecan (sac-TMT, in development), ST-01156 (SEED, RBM39 degrader, Phase 1).",
+   "risks": [
+    "Responses in the expansion are fewer or shorter than the two seen so far",
+    "The 45 mg dose proves too toxic over months of treatment, given the dose-limiting effects one step above it",
+    "Antibody-drug conjugates take the later-line endometrial market first",
+    "Recursion partners the drug before a pivotal trial, leaving it a royalty"
+   ],
+   "sources": [
+    {
+     "name": "Recursion business and clinical update (8-K exhibit; REC-1245 data)",
+     "date": "2026.10.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/exhibit992-businessupdate.htm"
+    },
+    {
+     "name": "Recursion corporate presentation, October 2026 (8-K exhibit; REC-1245 efficacy and safety slides)",
+     "date": "2026.10.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/rxrx_octoberx2026xfinal.htm"
+    },
+    {
+     "name": "Recursion Q1 2026 results release (8-K exhibit)",
+     "date": "2026.05.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000077/exhibit991-q0126.htm"
+    },
+    {
+     "name": "Recursion Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000144/exhibit991-q0326.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06678659 (DAHLIA)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06678659"
+    },
+    {
+     "name": "Jang et al., RBM39 degraders review, Genes Genomics",
+     "date": "2024.10.01",
+     "url": "https://doi.org/10.1007/s13258-024-01565-z"
+    },
+    {
+     "name": "Recursion 10-K for 2025 (patents)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (Earnings Whispers; secondary source)",
+     "date": "2026.11.03",
+     "url": "https://www.earningswhispers.com/transcript/RXRX/Q32026"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Recursion 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000145/rxrx-20260930.htm"
+  },
+  {
+   "name": "Recursion Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000144/exhibit991-q0326.htm"
+  },
+  {
+   "name": "Recursion 10-K for 2025",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+  },
+  {
+   "name": "Recursion Q4 and FY2025 results release (8-K exhibit)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000038/exhibit991-10xk25.htm"
+  },
+  {
+   "name": "Recursion Q1 2026 results release (8-K exhibit)",
+   "date": "2026.05.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000077/exhibit991-q0126.htm"
+  },
+  {
+   "name": "Recursion Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000097/exhibit991-q0226.htm"
+  },
+  {
+   "name": "8-K: underwritten offering, preliminary Q3 cash, Sanofi option, runway",
+   "date": "2026.10.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/rxrx-20261015.htm"
+  },
+  {
+   "name": "Recursion business and clinical update (8-K exhibit)",
+   "date": "2026.10.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/exhibit992-businessupdate.htm"
+  },
+  {
+   "name": "Recursion corporate presentation, October 2026 (8-K exhibit)",
+   "date": "2026.10.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/rxrx_octoberx2026xfinal.htm"
+  },
+  {
+   "name": "8-K: Tempus amendment and TxFM licence",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000112/rxrx-20260915.htm"
+  },
+  {
+   "name": "8-K: new chair appointed",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000144/rxrx-20261031.htm"
+  },
+  {
+   "name": "8-K: chief executive succession",
+   "date": "2025.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183025000164/rxrx-20251104.htm"
+  },
+  {
+   "name": "8-K: chief medical officer change",
+   "date": "2026.03.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000054/rxrx-20260325.htm"
+  },
+  {
+   "name": "8-K: Tempus shares issued for the 2025 fee",
+   "date": "2025.11.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183025000172/rxrx-20251126.htm"
+  },
+  {
+   "name": "DEF 14A, 2026 proxy (ownership)",
+   "date": "2026.04.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000065/rxrx-20260430.htm"
+  },
+  {
+   "name": "Schedule 13D/A: Mubadala group exit",
+   "date": "2025.12.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000199937125021183/xslSCHEDULE_13D_X01/primary_doc.xml"
+  },
+  {
+   "name": "SEC XBRL company facts for Recursion (tagged figures, 10-K and 2026 10-Qs)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001601830.json"
+  },
+  {
+   "name": "SEC EDGAR filing list for Recursion (checked 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001601830.json"
+  },
+  {
+   "name": "Recursion release: alignment with FDA on registrational Phase 3 design for REC-4881 in FAP",
+   "date": "2026.11.18",
+   "url": "https://ir.recursion.com/news-releases/news-release-details/recursion-announces-alignment-fda-registrational-phase-3-trial"
+  },
+  {
+   "name": "Recursion release: REC-4881 TUPELO update at the CGA-IGC meeting (8-K exhibit)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000144/exhibit993-cgapr.htm"
+  },
+  {
+   "name": "Recursion release: TUPELO data (8-K exhibit)",
+   "date": "2025.12.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183025000174/exhibit991-fappr.htm"
+  },
+  {
+   "name": "Recursion Q1 2025 results release (portfolio changes; 8-K exhibit)",
+   "date": "2025.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183025000074/exhibit991-q0125.htm"
+  },
+  {
+   "name": "Recursion pipeline page (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://recursion.com/pipeline"
+  },
+  {
+   "name": "Recursion press-release list (read 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://ir.recursion.com/news-events/press-releases"
+  },
+  {
+   "name": "Q3 2026 earnings call transcript (Earnings Whispers; secondary source)",
+   "date": "2026.11.03",
+   "url": "https://www.earningswhispers.com/transcript/RXRX/Q32026"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05552755 (TUPELO)",
+   "date": "2026.12.04",
+   "url": "https://clinicaltrials.gov/study/NCT05552755"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06678659 (DAHLIA, REC-1245)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06678659"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07517198 (REC-4539 Phase 1)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07517198"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07819136 (ZINNIA, REC-7735)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07819136"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05985655 (ELUCIDATE, REC-617)",
+   "date": "2026.11.20",
+   "url": "https://clinicaltrials.gov/study/NCT05985655"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06980116 (REC-3565 Phase 1)",
+   "date": "2026.12.07",
+   "url": "https://clinicaltrials.gov/study/NCT06980116"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06950385 (eRapa Phase 3 SERENTA)",
+   "date": "2026.06.02",
+   "url": "https://clinicaltrials.gov/study/NCT06950385"
+  },
+  {
+   "name": "Biodexa R&D update (Finviz copy of the company release; secondary source)",
+   "date": "2026.11.09",
+   "url": "https://finviz.com/news/419087/biodexa-provides-rd-update"
+  },
+  {
+   "name": "Phase II trial of encapsulated rapamycin in FAP, Clin Cancer Res (EDRN listing)",
+   "date": "2026.08.01",
+   "url": "https://edrn.cancer.gov/data-and-resources/publications/42048421-phase-ii-trial-of-encapsulated-rapamycin-to-reduce-polyp-burden-associated-with-familial-adenomatous-polyposis/"
+  },
+  {
+   "name": "Federal Register: withdrawal of the FAP indication of Celebrex (celecoxib)",
+   "date": "2012.06.08",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-06-08/html/2012-13900.htm"
+  },
+  {
+   "name": "Burke et al., eflornithine plus sulindac in FAP, N Engl J Med",
+   "date": "2020.09.10",
+   "url": "https://doi.org/10.1056/NEJMoa1916063"
+  },
+  {
+   "name": "EMA: Flynpovi (eflornithine/sulindac) application withdrawn",
+   "date": "2021.12.07",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/flynpovi"
+  },
+  {
+   "name": "Karstensen et al., FAP prevalence in the Danish national registry, Clin Gastroenterol Hepatol",
+   "date": "2019.10.01",
+   "url": "https://doi.org/10.1016/j.cgh.2019.02.008"
+  },
+  {
+   "name": "Sasaki et al., gastric neoplasia in FAP in Japan, J Gastroenterol",
+   "date": "2024.01.23",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904405"
+  },
+  {
+   "name": "MedCity News: Gomekli approval and price",
+   "date": "2025.02.12",
+   "url": "https://medcitynews.com/2025/02/springworks-fda-approval-gomekli-neurofibromatosis-type1-nf1-mek-inhibitor-swtx/"
+  },
+  {
+   "name": "Citeline/Scrip: Ogsiveo approval and list price",
+   "date": "2023.11.29",
+   "url": "https://insights.citeline.com/SC149425/SpringWorks-Ogsiveo-Is-First-Ever-US-FDA-Approved-Drug-For-Desmoid-Tumors/link-DUYP5VHPIJFOPHASZNJGJ7GADM"
+  },
+  {
+   "name": "Citeline/Scrip: Welireg launch price",
+   "date": "2021.08.16",
+   "url": "https://insights.citeline.com/SC144907/Mercks-Welireg-Gets-Orphan-Pricing-Ahead-Of-Broader-RCC-Indications/"
+  },
+  {
+   "name": "BioPharma Dive: Koselugo approval and price",
+   "date": "2020.04.13",
+   "url": "https://www.biopharmadive.com/news/astrazeneca-merck-koselugo-approval-rare-cancer/575918/"
+  },
+  {
+   "name": "AstraZeneca FY2023 results (Koselugo sales; 6-K)",
+   "date": "2024.02.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495424001467/a4081c.htm"
+  },
+  {
+   "name": "Merck & Co. FY2023 sales table (Welireg; 8-K exhibit)",
+   "date": "2024.02.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-2.htm"
+  },
+  {
+   "name": "Schrödinger 10-K for 2025 (platform deal receipts)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm"
+  },
+  {
+   "name": "Isomorphic Labs: Eli Lilly and Novartis collaborations",
+   "date": "2024.01.07",
+   "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-kicks-off-2024-with-two-pharmaceutical-collaborations"
+  },
+  {
+   "name": "Exelixis Q3 2023 release (XL309 licence from Insilico; 8-K exhibit)",
+   "date": "2023.11.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976723000112/exel20230930exhibit991.htm"
+  },
+  {
+   "name": "Monte Rosa: Novartis licence of MRT-6160 (8-K exhibit)",
+   "date": "2024.12.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826457/000095017024133525/glue-ex99_2.htm"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.11.23",
+   "url": "https://stockanalysis.com/stocks/rxrx/forecast/"
+  },
+  {
+   "name": "Motley Fool: J.P. Morgan upgrade, REC-4881 peak sales and odds (secondary source)",
+   "date": "2025.12.17",
+   "url": "https://www.fool.com/investing/2025/12/17/why-recursion-pharmaceuticals-stock-vaulted-11-hig"
+  },
+  {
+   "name": "Insider Monkey via Finviz: Bank of America cuts target (secondary source)",
+   "date": "2026.03.06",
+   "url": "https://finviz.com/news/332473/bofa-lowers-pt-on-recursion-pharmaceuticals-rxrx-keeps-a-hold-rating"
+  },
+  {
+   "name": "Motley Fool via Yahoo Finance: shares after the FDA alignment (secondary source)",
+   "date": "2026.11.18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-recursion-pharmaceuticals-stock-today-172301357.html"
+  },
+  {
+   "name": "Investing.com: Recursion at the Citi healthcare conference (secondary source)",
+   "date": "2026.12.02",
+   "url": "https://in.investing.com/news/stock-market-news/recursion-at-citi-healthcare-conference-fda-win-lifts-fap-push-93CH-5733465"
+  },
+  {
+   "name": "Simply Wall St via Webull: arguments for and against (secondary source)",
+   "date": "2026.11.23",
+   "url": "https://www.webull.com/news/15970226761232384"
+  },
+  {
+   "name": "Drug Discovery & Development: the Phase 3 will count large polyp removals as events",
+   "date": "2026.11.19",
+   "url": "https://www.drugdiscoverytrends.com/recursions-phase-3-fap-trial-will-count-large-polyp-removals-as-events-under-fda-agreed-design/"
+  },
+  {
+   "name": "Recursion offering pricing release (Finviz copy; secondary source)",
+   "date": "2026.10.15",
+   "url": "https://finviz.com/news/403012/recursion-announces-pricing-of-200-million-underwritten-offering-of-class-a-common-stock"
+  },
+  {
+   "name": "CMS final guidance for initial price applicability year 2028 (orphan exclusion)",
+   "date": "2025.09.30",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-releases-final-guidance-initial-price-applicability-year-2028"
+  },
+  {
+   "name": "Recursion final prospectus supplement (424B5) for the October 2026 offering: 61,540,000 shares at $3.25, no underwriters' option to buy more shares (read by the second check)",
+   "date": "2026.10.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000134/rxrx-finalprosuppxoct2026o.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07633756 (investigator-run REC-617 Phase 1b in leiomyosarcoma, MD Anderson; recruiting; read by the second check)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT07633756"
+  },
+  {
+   "name": "ClinicalTrials.gov API record of NCT06950385 (eRapa Phase 3): start 18 Jul 2025, primary completion July 2030, entry criteria (read by the second check)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT06950385"
+  }
+ ],
+ "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; drugs, trials, regulatory and patents; market and competitors) compiled that day from SEC filings and XBRL data on EDGAR, company releases and decks, ClinicalTrials.gov, the Federal Register, EMA and MHRA pages, PubMed and other companies' filings. Call transcripts, copies of releases on Finviz, analyst pages and trade press are secondary sources and are marked so in the source list. The price is the 25 Nov 2026 close of $2.635 supplied with the request (the fact files used $2.63; every count here uses $2.635); later closes ($2.71 on 27 Nov, $3.04 on 30 Nov, $3.49 on 3 Dec, $3.21 on 4 Dec, $3.11 on 7 Dec, $3.12 on 8 Dec) are for the text only. No company filing or release explains the rise from 25 Nov to 3 Dec; the company presented at investor conferences on 30 Nov and 1 Dec, Citi began coverage at Buy on 23 Nov, and the 45-day lock-up of the October offering ended about 29 Nov. This record replaces the quick first-pass row, whose inputs were not used (it set the 30 Sep cash of $549.9M against a share count that already held the October offering, and counted operating leases as debt). Capital structure: the October offering is counted on both sides (its 61.54M shares are in the 26 Oct cover count, its $187.2M net in cash); restricted cash is left out; the exchangeable shares are counted as shares. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): REC-4881 -$46M, REC-1245 -$30M; drugs -$75M; net cash $725M; partner payments $40M; equity $690M; $1.04 per diluted share (-60% against $2.635). Both drugs are worth less than their risk-weighted remaining cost, so neither has a positive share of the total. The page's market value of $1,643M is $917M above net cash, $877M above net cash and the partner payments. After costs $0.25 (-90%): the spending has a present value of $2,253M and the $2,290M raise adds 2,198.7M shares, counted at the model value of $1.04. Stress test $1.16 (-56%); stress test after costs $0.24 (-91%), with $125M of development on the two dropped drugs charged. The stress test is above the model value because it drops two drugs whose value is negative. At the 8 Dec close of $3.12: -67% and -92%. Sensitivities (each from run.js on a copy of the record with one input changed): REC-4881 peak sales of $200M give $1.01, $600M $1.07, $1B $1.13; the model value equals the price at about $10.8B of peak sales and the value after costs at about $32.9B; the mean analyst target of $6.80 (diluted shares about 664.8M at that price) would need about $38.1B. These figures are extreme because the drug's protected life is short: with exclusivity to 2045 the value is $1.08 and the price needs about $6.9B. Approval odds of 30% or 10% instead of 20% leave the value at $1.04 (the engine raises or lowers the weight on development cost with the odds, which offsets most of the change; $0.26 and $0.25 after costs); REC-4881 at certain approval gives $1.20 (the drug at $62M). A launch one year later (2034) gives $1.03 ($0.25 after costs) with exclusivity held at 2040, and $1.04 ($0.25) with exclusivity moving with the launch to 2041, since orphan exclusivity runs from approval; if the cost block also runs a year longer, to the start of 2036, the value after costs is $0.20 with the raise held at $2,290M, or $0.28 with the raise recomputed to $2,630M ($0.28 with exclusivity moving); a margin of 53% gives $1.05 and 37% gives $1.03; exclusivity two years later gives $1.06, two years earlier $1.02. REC-1245 at zero gives $1.09 (it is negative) and at twice the peak ($400M) $1.05. Spending a quarter lower from 2028 (an equal-present-value yearly figure of $339.5M) with the raise cut to $1,710M gives $0.26 after costs, or $0.41 with the raise kept at $2,290M; a half lower ($254.0M, raise $1,120M) gives $0.27, or $0.57 with the raise kept. Why lower spending with the raise cut to match lifts the value after costs so little: the tracker counts the new shares at the model value of $1.04 a share, well above the value after costs before any raise, so each new share still brings in more than the value per share it takes; a smaller raise therefore lifts the figure less, and that offsets most of the saving. It is an effect of the convention, not a sign that the lower spending is worth little. Without stock compensation (raise held) the value after costs is $0.41. Partner payments of $100M a year from 2027 to 2030 (present value $318M, added to other assets) with the raise cut by $400M give $1.52 (-42%) and $0.34 after costs. REC-4881 licensed out at a 14% royalty (a mid-teens royalty less the Takeda royalty; my assumption), with no development cost and the raise cut by $200M, gives $1.13 and $0.23 after costs; the drug is then worth $13M. The engine's own figures for the REC-4881 Phase 3: a positive result lifts the drug to about $28M (+$0.11 a share), a miss takes it to -$69M (-$0.04). Choices that follow the tracker's conventions: no value for the platform; partner payments only where contracted and dated, weighted and discounted; tax losses not valued; the Takeda royalty taken off the margin and its $39.5M of milestones added to REC-4881's remaining cost; stock compensation counted as a cost as expensed; selling cost after launch left to the margin; cash at the balance-sheet date with nothing deducted for spending since. Drugs left out and why: REC-4539 (LSD1, Phase 1 since April 2026, no human data, first safety data 2H 2027) and REC-7735 (PI3K-alpha H1047R, Phase 1/2 starting December 2026, no human data, several years behind mutant-selective rivals from Relay and Eli Lilly already in Phase 3) give no basis for peak sales or a probability beyond the base rate; their cost is in the spending. REC-617 and REC-3565 have been offered for partnering since 15 Oct 2026 and are no longer advanced by the company; counted at zero (see other assets). REC-102 is preclinical. Where the fact files disagree or leave a gap, and the reading taken: post-colectomy patients are about 37,200 in the company's deck and about 35,000 in its releases, and the Danish register implies about a quarter fewer diagnosed patients than the company's 1-in-10,000 prevalence, so the register is used; the TUPELO data update was guided for 1H 2027 in February and May 2026 and for 2H 2027 in the October deck (the later is used); the mean analyst target is $6.80 from 8 analysts on stockanalysis.com and $7.25 from 6 on Investing.com (seen only in a search summary; the former is used for the target arithmetic); the Roche total is $213M in the 10-K and $216M from August 2026, the $3M difference not itemised; Roche's research is to finish by 2027 (10-K) or 2028 (10-Q; the later is used); Sanofi royalties are high single digits to mid-teens in the filings and low double digits for the optioned candidate; the Sanofi $10M milestone is booked in September but announced on 15 Oct 2026; the October deck counts REC-1245's three responses among 12 evaluable patients at 45 mg or above, and the call names slightly different dose-limiting effects (the deck is used). Not found, and it matters: revenue and deferred revenue by partner; any payment, option or milestone amount under the Bayer and Merck KGaA agreements; the milestone due when Sanofi's candidate enters Phase 1; whether one Phase 3 is enough for REC-4881, its duration, number of events and sample-size assumptions, and when a filing could come; whether the method-of-use applications on REC-4881 will be granted and when they would expire; an independent count of FAP patients after colectomy with residual polyps or meeting trial criteria; a 2026 price for any comparable drug; at-the-market sales and shares issued after 26 Oct 2026, including any shares paid to Tempus in November 2026; options by exercise price; a 2026 headcount; any published peak-sales figure for the cancer drugs. The FDA review clocks used for the launch year (about 12 months for a standard review of a new molecular entity, 8 for priority) and the population figures used to scale the Danish prevalence are general knowledge, not from a source opened. The first-pass row's consensus revenue figures ($564M for 2030, $1,580M for 2032) were not found on any page opened and are not used. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs, shares, cash and facts. Changes: REC-1245 peak sales cut from $300M to $200M (the $125M for tumours other than endometrial cancer rested on one unconfirmed response in liver cancer, in a patient who may have left the study for toxicity, while the endometrial part of about $175M is supported); REC-4881 approval odds cut from 22% to 20% (5 points up became 3, from the base rate of 25%; taken with the reviewer's low confidence as the more cautious figure, in line with BNTC, BBIO and ADRX); and its chance of a positive Phase 3 from 30% to 24% (approval divided by about 0.85, the tracker's step after a positive pivotal trial, in place of a stated 73%). The raise was recomputed by the record's own rule: the input changes move no year of the cash schedule, but the first draft had charged about $33M a year of REC-4881 development from the fourth quarter of 2026, $206M in all against the $200M the model charges; at $32M a year the shortfall at the start of 2035 is $2,291M, so the raise is $2,290M (869.1M shares) in place of $2,300M (872.9M). Corrected: the 10-Q does say what the restricted cash secures (credit cards, a letter of credit for tenant improvements, a lease and grant agreements), now given as the reason it is left out; the reconciliation of the segment costs in the spending basis left out the two modelled drugs ($39M) and added cost of revenue that is already inside the segment lines (the full third-quarter run rate is about $409M after the UK tax credit); eRapa's end-2027 date is the sponsor's data lock after 75 events, read through a secondary copy, and the registry's primary completion is July 2030, both now given and labelled, with the catalyst that cited the registry re-sourced to the release, and its Phase 3 also enrols patients before colectomy; not both REC-617 trials have stopped recruiting (an investigator-run study is recruiting); the 58% acneiform rash is 57.9% of the first 19 patients, and the 26-patient cut gives no rates; the registry says only that the stopped REC-4881 cancer study ended by the sponsor's decision, not for safety, not for business reasons; the launch-delay sensitivity now says which figure holds exclusivity fixed and which moves it with the launch; the first draft's figure for the cost block running a year longer did not match its own inputs, and it is now given both with the raise held ($0.20) and with it recomputed ($0.28); and the way the raise moves the value after costs is explained once, plainly. The guidance for more REC-1245 monotherapy data in the second half of 2026, which the odds reviewer could not find in the third-quarter release, is in the 15 Oct 2026 business update; the catalyst is kept with that source. Both reviewers confirmed the share count (622,759,259 Class A shares at 26 Oct 2026, holding the 61.54M sold in October, plus 608,590 exchangeable shares), the stock units, the cash ($549.853M plus $187.2M net from the offering), the debt ($11.9M), the Takeda terms, the REC-4881 results and Phase 3 design, the patient arithmetic behind the $400M peak (the commercial reviewer's own build gave about $430M, range $175M to $1.2B), the 45% margin, the $40M of partner payments, the cash schedule and its end date, the read \"Not cheap on closer look\" and both grades (Unproven, Early signal). One broker's US peak above $1B would need about half of all eligible US patients after colectomy on continuous treatment at list price, or use before colectomy, which the Phase 3 does not test. The first draft's model value was $1.05 a share (-60.2%), $0.26 after costs (-90.1%), $1.16 in the stress test (-56.2%) and $0.24 in the stress test after costs (-90.9%); the final figures are $1.04 (-60.5%), $0.25 (-90.4%), $1.16 (-56.2%) and $0.24 (-91.0%). With the odds changes alone the value would be $1.05 ($0.26 after costs), with the commercial change alone $1.04 ($0.26), and with all the changes but the draft's $2,300M raise $1.04 ($0.26). Not taken: a launch in 2034 (odds reviewer, medium confidence), because the commercial reviewer's timeline gave 2033 within 2031 to 2034; the rival's registry pace argues for it and is stated in the launch reasoning; with exclusivity to 2041, the cost block to 2036 and the raise recomputed to $2,630M it gives $1.04 and $0.28 after costs, higher than the record only because the larger raise is counted at the model value, well above the value after costs before any raise. Exclusivity to 2041 in place of 2040 (commercial reviewer, medium confidence), because US orphan exclusivity ends in 2040 and the US carries most of the sales: $1.05 and $0.26. A different yearly cost: one reviewer's rebuild reached about $418M ($0.25 after costs with the raise at $2,230M), the other put the range at $425M to $455M ($0.26 at $455M with the raise at $2,540M); both straddle the $425M kept. A higher diluted count for Tempus fee shares (up to about 3.4M, not reported): $1.04 and $0.25. New since the draft: nothing; the EDGAR filing list to 8 Dec 2026 shows only Forms 4 and 144 after the 2 Nov 2026 filings, and the eRapa registry entry is unchanged since 2 Jun 2026. Checked again at the primary source when the changes were applied: the 10-Q cover count and its note on what the restricted cash secures; the final prospectus supplement of 15 Oct 2026, which states that the underwriters were granted no option to buy more shares; the Takeda licence passage in the Form 10-K ($39.5M of development and regulatory milestones, low-to-mid single-digit royalties, licensed patents that generally expire in 2029) and its passage on patent applications for methods of reducing polyp burden; the registry record of NCT06950385 (start 18 Jul 2025, primary completion July 2030, 168 patients, entry criteria that include an intact colon with 100 to 500 polyps) and of NCT07633756 (recruiting); the 2 Nov 2026 release (13 of 15 patients, median 47%, 26 dosed, four with Grade 3 events, no rash rate); and the 15 Oct 2026 business update for the REC-1245 guidance. Not re-checked: Biodexa's own release (only the secondary copy was read); the Amsterdam registry comparison; the segment run rates behind the reviewers' spending ranges; the comparable records' odds; and whether shares were issued to Tempus in November 2026, which no filing reports. The odds reviewer's notes file was not found in the scratch folder; its findings are taken from the lead's decisions and its scripts. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $0.47 to $0.25 and the stress test after costs from $0.44 to $0.24. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares fell from $4.63 at the end of November 2025 to $2.635 on 25 Nov 2026, near the 52-week low of $2.40 (intraday) and below the $3.25 at which the company sold 61.5M shares in October 2026. At $2.635 the market value is $1,642.6M (623.4M basic shares, the October shares included) against cash net of debt of $725.2M ($737.1M of cash pro forma for the offering less $11.9M of finance lease and notes), so the market pays about $917M for everything else: REC-4881, the rest of the pipeline, the partnerships and the platform. What it doubts, from the analyst and press views in the market file: that the platform reliably produces drugs that differ (Bank of America), the cash use and reliance on share sales (Leerink; an InvestingPro flag; the October offering), whether TUPELO shows any effect on the adenomas of 10 mm or more that the Phase 3 counts (trade press), and how much the FDA agreement adds (one commentator called it no surprise). Brokers still see REC-4881 as the main value: J.P. Morgan puts US peak sales above $1B at 60% odds. The model does not agree: REC-4881 is worth -$46M and REC-1245 -$30M on these inputs, because both cost more to develop, weighted by the odds, than their sales are worth, and REC-4881's sales from about 2033 are protected only by seven years of orphan exclusivity. With $40M of dated partner payments, the value is $1.04 per diluted share (662.3M), -60% against the price, before about $425M a year of research and overhead the model does not charge.",
+  "marketFears": [
+   "The platform has not shown it reliably produces differentiated drugs: two programmes stopped and two more put up for partnering in 18 months",
+   "Cash use of about $360M a year against $737M of cash, and repeated share sales ($85.5M at about $3.61 net in Q3 2026, $187.2M at $3.25 in October)",
+   "REC-4881's polyp-burden data may not translate into fewer large adenomas, operations or cancers, the Phase 3's events",
+   "A rival pill (eRapa) is further ahead: its sponsor describes a Phase 3 data lock around the end of 2027 (the registry's primary completion is July 2030), and its trial also enrols patients before colectomy",
+   "Partner payments are lumpy and mostly up front: revenue fell to $32.7M in nine months of 2026",
+   "A new chief executive, chief medical officer and chair within a year"
+  ],
+  "closesGap": [
+   {
+    "event": "Further REC-1245 monotherapy data (guided by the end of 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "2026 results and 2027 guidance (estimated late February 2027)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "Sanofi Phase 1 start on the optioned candidate and other partner milestones (2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "TUPELO data on the dosing schedule and the REC-4881 Phase 3 start (guided 2H 2027)",
+    "date": "2027-10-31"
+   },
+   {
+    "event": "REC-1245 endometrial expansion data (guided 2H 2027)",
+    "date": "2027-10-31"
+   },
+   {
+    "event": "Rival eRapa Phase 3 database lock (around the end of 2027 by the rival's account; registry primary completion July 2030)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "REC-4881 Phase 3 topline (my estimate, about mid-2031; interim earlier)",
+    "date": "2031-06-30"
+   }
+  ],
+  "trapRisks": [
+   "The research engine keeps spending about $425M a year (with stock compensation) without a second drug reaching a pivotal trial: charged to the start of 2035 that is a present value of $2,253M, three times the cash.",
+   "Share sales near today's price: the record's $2.29B shortfall to 2035 would be 869.1M shares at $2.635, 139% of the basic count (the tracker counts it at the model value of $1.04 a share, 2,198.7M new shares); the shortfall to the end of 2029 alone, about $490M, would be about 186M shares, 30% of the basic count.",
+   "The REC-4881 Phase 3 misses on events, as eflornithine with sulindac did: the engine puts the drug at -$69M after a miss, against $28M after a positive trial, so the lead drug cannot carry the value even if it works.",
+   "eRapa is approved years earlier and takes the patients who tolerate a MEK inhibitor least well.",
+   "Partner payments slow as Roche's research ends in 2028 and Bayer, which may end its agreement at any time, has paid nothing disclosed."
+  ],
+  "financing": "Cash and equivalents were $549.9M at 30 Sep 2026, $737.1M with the $187.2M net from the October offering (61.54M shares at $3.25), plus $11.7M of restricted cash not counted; debt is $11.9M, mostly the supercomputer lease, which ends in 2027. Operating cash use was $264.5M in nine months ($77.4M in Q3). The company guides 2027 cash operating expense under $360M and cash into 2029. $213.3M remained on the at-the-market facility at 30 Sep 2026, and it is a well-known seasoned issuer with an automatic shelf. On the record's costs (about $335M a year of cash outside the modelled drugs, plus their development) the cash runs out about the fourth quarter of 2028, and the shortfall reaches about $2.3B by the start of 2035, the tracker's charging date two years after the modelled REC-4881 launch. I assume $2,290M of new equity at $2.635 (869.1M shares). Partner payments of $100M a year from 2027 to 2030 would lift the model value to $1.52 and the value after costs only to $0.34 once the raise is cut by the same $400M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $690M, or $1.04 per diluted share, against the $2.635 price, a gap of -60%: net cash of $725M, $40M of risk-weighted partner payments, and two modelled drugs worth less than their remaining cost (REC-4881 -$46M, REC-1245 -$30M). After $425M a year of research and overhead to the start of 2035 (present value $2,253M) and a $2,290M raise it is $0.25 (-90%); the stress test gives $1.16 (-56%, higher than the model because it drops the two drugs with their cost) and the stress test after costs $0.24 (-91%). At the 8 Dec 2026 close of $3.12 the gaps are -67% and -83%. No single input closes the gap: REC-4881 at certain approval gives $1.20; peak sales of $1B give $1.13; the model value equals the price only at about $10.8B of REC-4881 peak sales ($6.9B if its exclusivity ran to 2045), because its protected life is short. The market's $917M above net cash is a price for the platform's future partner income and drugs, which the tracker does not value and the record can date only to about $40M; $100M a year of partner money from 2027 to 2030 would bring the model to $1.52. Judged after costs, the more cautious read applies: the shares are not cheap on this evidence."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "REC-4881 (MEK1/2 inhibitor), familial adenomatous polyposis",
+  "reason": "The value Recursion can show rests on drugs without controlled proof. REC-4881 has open-label polyp-burden data in 15 patients and an agreed Phase 3 that has not started, in a use where an earlier approval was withdrawn and the only completed event-driven Phase 3 failed; its licensed patents expire in 2029, so it would have about seven years of US orphan exclusivity from a launch about 2033, where most of the sales are; European orphan exclusivity would run ten years (to about 2043, on roughly 30% of sales), and the Form 10-K names patent applications on methods of reducing polyp burden that would extend protection if granted. REC-1245 has three partial responses in Phase 1 with a narrow dosing margin. The partnerships have paid $216M (Roche and Genentech) and $144M (Sanofi) over five years, mostly up front, and no partner programme is in human trials yet. The platform is not graded as an asset by the tracker's convention. Unproven, not Short-lived, because nothing is yet shrinking or lost and the Phase 3 could still prove the lead drug.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "The REC-4881 Phase 3 misses its event endpoint, or eRapa reaches the market about five years earlier",
+   "Orphan exclusivity alone, from a launch about 2033, leaves the lead drug about seven years of protected sales",
+   "Research spending of about $425M a year, with stock compensation, against cash of $737M forces repeated share sales near today's price or licences on weak terms"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by the second check: both reviewers agreed that the lead drug has only open-label polyp-burden data in 15 patients and patents that expire before launch. The exclusivity date stays at 2040, the end of US orphan exclusivity; the commercial reviewer's 2041, for European exclusivity on about 30% of sales, was not taken ($1.05 a share). It becomes Solid only on a positive Phase 3 on events."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 425,
+  "annualBasis": "Start from the company's guidance: 2027 cash operating expense under $360M (2 Nov 2026). That measure is operating cash use plus partnership inflows, so it is already net of interest received ($16.1M in the nine months to 30 Sep 2026); the tracker credits no interest on cash, so I add back about $18M = $378M of cash costs. Plus stock compensation as expensed, $86M a year ($64.7M in the nine months x 4/3). Plus the Tempus fees that may be paid in shares and so fall outside the cash measure: of $14.0M due on each of 3 Nov 2026, 2027 and 2028, at least $4.0M is cash, so up to $30M in shares, about $4M a year over the 8.1 years charged. Less the development of the two modelled drugs that sits in today's cost, which the model charges separately: REC-4881 $5.75M and REC-1245 $4.0M in Q3 2026 (about $39M a year) plus about $10M a year of the R&D staff line that works on them (my estimate) = $49M. Plus selling cost before the REC-4881 launch, about $60M over 2031 and 2032 (my estimate; no budget given), about $7M a year over the period. Total $378M + $86M + $4M - $49M + $7M = $426M, rounded to $425M. What is in it, from the Q3 2026 segment table at an annual rate (expense before stock compensation and depreciation): internal and partnered discovery about $132M, platform technology and infrastructure about $82M, general and administrative about $83M, the other clinical programmes (REC-4539, REC-7735, the wind-down of REC-617 and REC-3565, REC-102) about $57M of the $96M clinical line, and Tempus data records about $23M, $377M in all; that list leaves out the two modelled drugs ($39M), cost of revenue is already inside the segment lines, and the full third-quarter run rate is about $409M after the UK tax credit, or about $370M without the two modelled drugs. Both reviewers rebuilt the figure and it stands: one reached about $418M (the Tempus fees end with the November 2028 payment, so holding them to 2035 overstates 2029 to 2034 by about $14M a year, and winding down REC-617 and REC-3565 should save about $15M a year from 2028; against that, the selling cost before launch looks light, about $60M here against about $100M for an orphan launch, and capital spending of about $3M a year sits only in the raise); the other put the plausible range at $425M to $455M, because the segment run rate without the two modelled drugs, about $370M, is well above the cash-based $329M the figure starts from ($378M less the $49M for the two modelled drugs). At $418M the value after costs is $0.25 (raise $2,230M), at $455M $0.26 (raise $2,540M). Cross-checks: the 2026 guide is under $375M; actual cash operating expense was $271.5M in nine months (about $362M a year) and operating cash use $264.5M (about $353M a year); the company's statement that its cash lasts into 2029 fits about $360M a year less partner inflows against the $748.7M pro forma. The figure falls only if the platform shrinks: discovery and platform research are about $214M a year and the other clinical programmes about $57M, and halving those two and partnering REC-4539 and REC-7735 would bring it to about $260M; the sensitivity with the yearly figure a half lower from 2028 shows what that is worth. Without stock compensation the figure is $339M and the value after costs, with the raise held, $0.41 a share instead of $0.25. Not in this figure: the development of the two modelled drugs ($200M each), which the model charges; finance lease payments (in debt); capital spending of about $3M a year (in the raise); and selling cost after launch, which the tracker leaves to the margin. Partner income is credited only where contracted and dated, in other assets ($40M).",
+  "untilYear": 2035,
+  "untilBasis": "REC-4881 is modelled to launch at the start of 2033, and the tracker charges corporate cost for two years after a first launch, so the cost runs to the start of 2035. On these inputs the rule stops long before sales could carry the cost: modelled REC-4881 sales are about $11M in 2033, $86M in 2034 and $200M in 2035, rising to $400M in 2038, and the pre-tax profit at 45% on $400M is about $180M, less than half of $425M a year. Unless partner income or a further drug fills the gap, or the research budget is cut, the company does not fund itself at any date the model reaches. The company guides its cash into 2029.",
+  "raiseUSDm": 2290,
+  "raiseBasis": "Followed year by year from cash of $737.1M (30 Sep 2026, pro forma for the October offering, restricted cash excluded). Cash out: the yearly figure less its non-cash parts ($425M - $86M stock compensation - $4M Tempus shares = $335M); REC-4881 development of $200M spread evenly to 2033 ($32M a year from the fourth quarter of 2026, counted in full because the company plans to run the Phase 3); REC-1245 about $40M for the expansion to the end of 2028 (about $18M a year) and then, weighted at the 40% chance of good expansion data, $64M of a $160M registrational programme in 2029 to 2031 (about $21M a year); the finance lease ($2.5M in Q4 2026, $9.7M in 2027); capital spending about $3M a year. Cash in: the $6M Tempus instalment (September 2027) and the weighted partner payments counted in other assets (about $37M in 2027, $8M in 2028); from 2033 the modelled REC-4881 profit if approved (about $2M in 2033, $23M in 2034). By year: Q4 2026 -$99M, leaving $638M at the end of 2026; 2027 -$355M, leaving $283M; 2028 -$380M, -$97M, so the cash runs out about the fourth quarter of 2028 (the company says into 2029; the difference is mostly interest income, not counted, and its lower costs); 2029 to 2031 -$391M a year, -$1,271M at the end of 2031; 2032 -$370M, -$1,641M; 2033 -$336M, -$1,977M; 2034 -$315M, -$2,291M at the start of 2035. The raise is that shortfall rounded to $10M: $2,290M, which would be 869.1M shares at $2.635, 139% of the basic count. The tracker counts the new shares at the model value of $1.04 a share, because that is below the share price: 2,198.7M new shares, 332% more than today's diluted count. (The first draft charged about $33M a year of REC-4881 development from the fourth quarter of 2026, about $206M in all, and reached $2,296M and a $2,300M raise; the second check's input changes move no year of the schedule.) Against it: $213.3M left on the at-the-market facility at 30 Sep 2026 (sales since not reported) and an automatic shelf as a well-known seasoned issuer; no committed funding, no debt facility, and partner payments beyond those counted are not contracted to any date. Much of this would be raised later and at other prices, or replaced by partner money or cuts. Counted at the $1.04 model value, the raise still lifts the per-share figure, because without it the value after costs is -$2.36; so a smaller raise from lower spending gives only a slightly higher figure ($0.26 with the yearly cost a quarter lower from 2028 and the raise cut to $1,710M, against $0.25). That is an effect of the convention, not a sign that the costs are covered.",
+  "_checkNote": "The second check kept $425M a year to the start of 2035: the two reviewers' rebuilds gave about $418M and a range of $425M to $455M, and the sentence reconciling the segment costs was corrected. The raise was recomputed by the same rule after the input changes, which move no year; the schedule now charges REC-4881 development at $32M a year ($200M in all, not about $206M), so the shortfall is $2,291M and the raise $2,290M in place of $2,300M. A smaller raise from lower spending lifts the value after costs only slightly because the tracker counts new shares at the model value per share, well above the value after costs before any raise."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "rec-4881-familial-adenomatous-polyposis",
+  "drug": "REC-4881",
+  "indication": "Familial adenomatous polyposis in adults after colectomy with residual polyps",
+  "evidence": "Open-label, single-arm Phase 1b/2 (TUPELO): at 4 mg once daily for 12 weeks, total polyp burden fell in 13 of 15 patients (median 47%) and stayed below baseline in 11 of 13 twelve weeks after stopping, against a matched natural-history registry in which burden rose 33% to 88% a year. No control arm, 15 evaluable patients, and a polyp-burden endpoint, not the events the Phase 3 will count.",
+  "vsStandard": "No drug is approved; the standard is surgery and lifelong endoscopy. No head-to-head or cross-trial comparison on events is possible. On polyp burden its 47% median at 13 weeks is larger than the 26% median at 12 months for the rival eRapa's Phase 3 regimen in its Phase 2 (not significant), but both are small studies of different length, and eRapa is already in a placebo-controlled Phase 3 whose sponsor describes a data lock around the end of 2027 (registry primary completion July 2030).",
+  "mechanism": "MEK inhibition acts on the MAPK pathway that APC loss drives; MEK inhibitors are approved in other tumours (selumetinib and mirdametinib in plexiform neurofibromas), but no drug has been shown to change events in FAP, and the two earlier attempts (celecoxib, eflornithine with sulindac) were withdrawn or failed.",
+  "path": "A registrational, randomized, double-blind, placebo-controlled, event-driven Phase 3 of about 200 patients, with an interim analysis, agreed with the FDA (18 Nov 2026) and due to start in the second half of 2027; whether one trial is enough and when a filing could come are not stated. Orphan and fast-track designations.",
+  "risk": "The evidence is uncontrolled and on a surrogate; the Phase 3 reads on a harder endpoint where the field's only completed Phase 3 failed; years of a MEK inhibitor in well people may not be tolerated; and a rival may reach the market first.",
+  "provesIt": {
+   "event": "Topline of the REC-4881 Phase 3 on its event endpoint (my estimate about mid-2031; the interim could come earlier); before it, the 2H 2027 TUPELO data on the dosing schedule and the Phase 3 start",
+   "date": "2031-06-30"
+  },
+  "_checkNote": "Kept at Early signal by the second check: both reviewers agreed the evidence is an uncontrolled 15-patient study on a surrogate, with a Phase 3 design the company says is agreed with the FDA. The approval odds fell from 22% to 20% and the chance of a positive Phase 3 from 30% to 24%. The rival eRapa's data lock is the sponsor's end-2027 account against a registry date of July 2030."
+ }
+}

@@ -522,7 +522,7 @@ window.BT.categories = [
   "area": "Rare genetic disease",
   "factChecked": true,
   "definition": "Achondroplasia and hypochondroplasia are inherited skeletal dysplasias caused by gain-of-function variants in the FGFR3 gene (mainly G380R in achondroplasia, N540K in hypochondroplasia) that slow bone growth and cause disproportionate short stature. Treatment targets children with open growth plates.",
-  "epidemiology": "Achondroplasia affects roughly 1 in 25,000 live births, mostly from new FGFR3 variants (unverified, from memory); hypochondroplasia is milder, less often diagnosed and has a similar or higher birth prevalence (unverified). BioMarin reports children on Voxzogo in 58 countries (end Q3 2026), and Ascendis reported about 340 unique US Yuviwel enrollments by 31 Oct 2026, so only a fraction of eligible children is on therapy.",
+  "epidemiology": "Achondroplasia affects about 4.6 per 100,000 live births worldwide (a 2020 meta-analysis, https://doi.org/10.1002/ajmg.a.61787), lower in Europe and the Americas, mostly from new FGFR3 variants; hypochondroplasia is milder, less often diagnosed and has a similar or higher birth prevalence (unverified). BioMarin reports children on Voxzogo in 58 countries (end Q3 2026), and Ascendis reported about 340 unique US Yuviwel enrollments by 31 Oct 2026, so only a fraction of eligible children is on therapy.",
   "standardOfCare": "Vosoritide (Voxzogo, BioMarin), a once-daily C-type natriuretic peptide (CNP) analog injection, has been the only approved growth therapy since its 2021 US accelerated approval; the label covers pediatric patients with open growth plates and sets no lower age limit. Ascendis's once-weekly Yuviwel (navepegritide) won US accelerated approval on 27 Feb 2026 for ages 2 and older. No drug is approved for hypochondroplasia yet, and growth hormone is used off-label.",
   "standardOfCareShort": "Voxzogo daily injection; Yuviwel weekly injection",
   "marketSize": "Voxzogo sold $927M in 2025 (up 26% from $735M in 2024); 9-month 2026 sales were $717M (Q3 $245M, up 12%) and BioMarin cut 2026 guidance to $975M to $1,025M from $1,000M to $1,050M. Yuviwel booked EUR 23.2M in the first nine months of 2026 (EUR 15.6M in Q3), so the class runs at roughly $1.0B a year, about 90% Voxzogo.",
@@ -605,7 +605,7 @@ window.BT.categories = [
     "safety": "Pooled placebo-controlled data (n=68 versus 42): vomiting 21% versus 14%, injection-site reaction 19% versus 14%, limb pain 12% versus 7%, nausea 6% versus 0%, hypertrichosis 3% versus 0%. The label warns of transient blood pressure drops; in ApproaCH 2 navepegritide patients discontinued and no serious event was treatment-related.",
     "differentiation": "Weekly dosing instead of daily, on the US market since April 2026, with a Phase 3 combination with growth hormone under way.",
     "annualSalesUSDm": 73,
-    "salesYear": "Q3 2026 annualised (EUR 15.6M x 4, converted at an assumed 1.16 EUR/USD; derived, not reported)",
+    "salesYear": "Q3 2026 annualised (EUR 15.6M x 4, converted at an assumed 1.16 EUR/USD; derived, not reported). At the ECB rate of 30 Sep 2026: EUR 15.640M x 4 x 1.1355 = $71.0M",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e01c1197-338f-414c-b804-808e129ebc8c&type=display"
    },
    {
@@ -621,7 +621,7 @@ window.BT.categories = [
     "statusDetail": "Ascendis reports the cAtCH Phase 3 (NCT07924059) has started, but ClinicalTrials.gov still lists it as not yet recruiting with an estimated November 2026 start. Enrollment completion guided for Q2 2027; primary completion estimated Sept 2028.",
     "dosing": "Two subcutaneous injections once weekly.",
     "keyTrial": "cAtCH, Phase 3, about 144 children aged 2 to 17, randomized to the combination, navepegritide plus placebo, or lonapegsomatropin plus placebo; primary endpoint is annualized growth velocity of the combination versus navepegritide alone at week 52.",
-    "efficacy": "Phase 2 COACH (n=21, ages 2 to 11, single arm, no placebo): in the 12 treatment-naive children, week 52 growth velocity was 8.69 cm per year versus 5.95 for matched navepegritide-alone controls (difference 2.74; p<0.0001). The 9 children previously on navepegritide reached 8.42 cm per year; the company reports gains held at week 78.",
+    "efficacy": "Phase 2 COACH (n=21, ages 2 to 11, single arm, no placebo): in the 12 treatment-naive children, week 52 growth velocity was 8.69 cm per year (the least-squares mean in the paper; the 8.80 the company quotes is the observed mean) versus 5.95 for matched navepegritide-alone controls (difference 2.74; p<0.0001). The 9 children previously on navepegritide reached 8.42 cm per year; the company reports gains held at week 78.",
     "safety": "COACH adverse events were mostly mild with no discontinuations, and all 21 children remained on therapy at week 78 (company release); full adverse event rates not retrieved. Growth hormone adds its own monitoring (glucose, intracranial pressure).",
     "differentiation": "The only combination with a growth hormone arm, with a possible path to height gains well above CNP monotherapy.",
     "annualSalesUSDm": null,
@@ -678,7 +678,7 @@ window.BT.categories = [
     "mechanism": "Oral FGFR inhibitor aimed at FGFR3-driven achondroplasia.",
     "modality": "Small molecule (oral)",
     "status": "Phase 1",
-    "statusDetail": "Phase 1/2 in China (NCT07297875) is still listed as not yet recruiting (record last updated 22 Dec 2025, estimated start Dec 2025); primary completion estimated Dec 2028.",
+    "statusDetail": "Phase 1/2 in China (NCT07297875) is still listed as not yet recruiting (record last updated 22 Dec 2025, estimated start Dec 2025); primary completion estimated Dec 2028. The registry record has not been updated since 22 Dec 2025: trade press (secondary) reports first dosing in December 2025 and first Phase 2 data in September 2026 (7 children, +2.4 cm a year from their own baseline at week 27).",
     "dosing": "Oral once daily, fasting, starting at 0.064 mg/kg with up to 5 dose levels.",
     "keyTrial": "NCT07297875, open-label Phase 1/2, estimated n=110, ages 3 to under 12.",
     "efficacy": "No efficacy data disclosed.",
@@ -816,7 +816,7 @@ window.BT.categories = [
     "company": "Ascendis Pharma",
     "drug": "navepegritide plus lonapegsomatropin",
     "event": "Enrollment completion expected for the cAtCH Phase 3 (primary completion estimated Sept 2028).",
-    "whyItMatters": "The COACH Phase 2 showed 8.69 cm per year versus 5.95 on navepegritide alone in 12 treatment-naive children; a confirmed gain would raise the efficacy bar above infigratinib."
+    "whyItMatters": "The COACH Phase 2 showed 8.69 cm per year (least-squares mean; observed mean 8.80) versus 5.95 on navepegritide alone in 12 treatment-naive children; a confirmed gain would raise the efficacy bar above infigratinib."
    },
    {
     "date": "2027-09-30",
@@ -842,7 +842,7 @@ window.BT.categories = [
     "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=228e8560-04a4-4bb1-a81f-29531a9e4d27&type=display"
    },
    {
-    "name": "Yuviwel (navepegritide) FDA label, DailyMed (revised 3/2026)",
+    "name": "Yuviwel (navepegritide) FDA label, DailyMed (prescribing information revised 2/2026; 3/2026 is the DailyMed document date)",
     "date": "2026.03.25",
     "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e01c1197-338f-414c-b804-808e129ebc8c&type=display"
    },
@@ -952,7 +952,7 @@ window.BT.categories = [
     "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=hypochondroplasia&pageSize=30&fields=NCTId,BriefTitle,Phase,OverallStatus,LeadSponsorName,InterventionName,PrimaryCompletionDate,EnrollmentCount"
    }
   ],
-  "researchNotes": "Verified this session: PROPEL 3 abstract (NEJM), ApproaCH and COACH abstracts, CANOPY hypochondroplasia abstract, both FDA labels, BioMarin Q3 and FY2025 releases, Ascendis Q3 and CHMP releases, BridgeBio Q3 release (4 Feb 2027 PDUFA), Tyra Q3 release, and the ClinicalTrials.gov records. Unverified: epidemiology figures (from memory); the Yuviwel USD sales figure (Q3 EUR 15.6M x 4 at an assumed 1.16 EUR/USD); the reference chart behind infigratinib's height z-score; the discontinuation counts in PROPEL 3 (the abstract gives only relatedness), so the draft's discontinuation metric was dropped; and the retinal/corneal safety statement, which rests on a company release. Cross-trial caveats: the three achondroplasia pivotal trials differ in age, baseline growth and statistical method; COACH has no placebo arm and its 2.74 cm per year gain is against matched navepegritide-alone controls, not placebo; ApproaCH is labelled Phase 2b in JAMA Pediatrics but Phase 2/3 on ClinicalTrials.gov; label age range (2 to 12) differs from the publication (2 to 11). The draft's TYRA-300 'end Q1 2027' sentinel guidance could not be confirmed and the November release says only 2027. Left out: RBM-007 (Ribomic; no achondroplasia trial found in the ClinicalTrials.gov listing), off-label growth hormone alone, and any failed competitor (none needed for read-across); SYSNAV and registry entries in the listing are not drugs.",
+  "researchNotes": "Verified this session: PROPEL 3 abstract (NEJM), ApproaCH and COACH abstracts, CANOPY hypochondroplasia abstract, both FDA labels, BioMarin Q3 and FY2025 releases, Ascendis Q3 and CHMP releases, BridgeBio Q3 release (4 Feb 2027 PDUFA), Tyra Q3 release, and the ClinicalTrials.gov records. Unverified: epidemiology figures (from memory); the Yuviwel USD sales figure (Q3 EUR 15.6M x 4 at an assumed 1.16 EUR/USD); the reference chart behind infigratinib's height z-score; the discontinuation counts in PROPEL 3 (the abstract gives only relatedness), so the draft's discontinuation metric was dropped; and the retinal/corneal safety statement, which rests on a company release. Cross-trial caveats: the three achondroplasia pivotal trials differ in age, baseline growth and statistical method; COACH has no placebo arm and its 2.74 cm per year gain is against matched navepegritide-alone controls, not placebo; ApproaCH is labelled Phase 2b in JAMA Pediatrics but Phase 2/3 on ClinicalTrials.gov; label age range (2 to 12) differs from the publication (2 to 11). The draft's TYRA-300 'end Q1 2027' sentinel guidance could not be confirmed and the November release says only 2027. Left out: RBM-007 (Ribomic; no achondroplasia trial found in the ClinicalTrials.gov listing), off-label growth hormone alone, and any failed competitor (none needed for read-across); SYSNAV and registry entries in the listing are not drugs. Corrected on 9 Dec 2026 from the Ascendis research (text only; no value changed): birth prevalence now from the 2020 meta-analysis, the COACH statistic named, the Yuviwel dollar sales worked out at the ECB rate, the Yuviwel label revision date, and the ABSK061 registry record marked stale. The \"2 navepegritide patients discontinued\" in ApproaCH stands: it does not contradict the absence of adverse events leading to discontinuation.",
   "phase2Sweep": {
    "date": "2026-11-27",
    "checked": false,
@@ -12827,7 +12827,7 @@ window.BT.categories = [
     "url": "https://www.businesswire.com/news/home/20241113773722/en/IDRx-Announces-Updated-Phase-1-Data-from-Ongoing-Phase-11b-StrateGIST-1-Trial-of-IDRX-42-in-Advanced-Gastrointestinal-Stromal-Tumors-GIST-at-CTOS-2024"
    }
   ],
-  "researchNotes": "Confirmed from pages fetched in this session: Ekitna approval on 24 Nov 2026 (FDA novel approvals page, Cogent release); PEAK progression-free survival, hazard ratio, response rate, time to second progression, grade 3+ events and discontinuations (ASCO release); label ALT/AST 43% (8% grade 3), bilirubin 13% (0.5% grade 3) and 23.3-month mean duration (approval release; the ASCO release says 21.4 months at an earlier cutoff); $791.1 million cash and PDUFA dates (Q3 release); sunitinib 37.5 mg in both PEAK arms (ClinicalTrials.gov); INTRIGUE, INVICTUS, GRID, VOYAGER and 2006 sunitinib figures (PubMed, PMC, DailyMed labels); trial designs and dates for velzatinib, NB003, INSIGHT and DCC-3009 (ClinicalTrials.gov). Not confirmed in any fetched page: PEAK n=413 and 61% crossover (registry lists 388 planned for Part 2), the 600 mg bezuclastinib dose, the $49,000 monthly price, label figures for 387 patients, serious and fatal reactions and dose interruptions, the European 2027 filing plan, and Plexxikon licence terms; these come from the company record. Unverified: all brand sales except Ayvakit 2024 (Sutent, Stivarga and Qinlock figures not found in Pfizer, Bayer or Ono pages), Stivarga response rate and discontinuation, sunitinib serious adverse events 20% versus 5% and generic entry year, US incidence, and all velzatinib company-reported data. Cross-trial caveats: PEAK and INTRIGUE differ in sunitinib dose and mutation selection, and later-line trials used placebo or regorafenib controls. Left out: imatinib (first line only), pimitespib (approved in Japan, US Phase 1 with imatinib, not verified further), KQB198 and DCC-3009 (early stage, catalyst list only), THE-630 (discontinued before this window), SDH-deficient GIST work (different subtype), and NB003's Aug 2028 primary completion, which falls after the catalyst window. Ono filed ripretinib in Japan in Mar 2026 (Ono news list), which does not affect the US. Cogent's other PDUFA dates (30 Dec 2026 and 29 Jun 2027 for systemic mastocytosis) concern its own pipeline.",
+  "researchNotes": "Confirmed from pages fetched in this session: Ekitna approval on 24 Nov 2026 (FDA novel approvals page, Cogent release); PEAK progression-free survival, hazard ratio, response rate, time to second progression, grade 3+ events and discontinuations (ASCO release); label ALT/AST 43% (8% grade 3), bilirubin 13% (0.5% grade 3) and 23.3-month mean duration (approval release; the ASCO release says 21.4 months at an earlier cutoff); $791.1 million cash and PDUFA dates (Q3 release); sunitinib 37.5 mg in both PEAK arms (ClinicalTrials.gov); INTRIGUE, INVICTUS, GRID, VOYAGER and 2006 sunitinib figures (PubMed, PMC, DailyMed labels); trial designs and dates for velzatinib, NB003, INSIGHT and DCC-3009 (ClinicalTrials.gov). Not confirmed in any fetched page: PEAK n=413 and 61% crossover (registry lists 388 planned for Part 2), the 600 mg bezuclastinib dose, the $49,000 monthly price, label figures for 387 patients, serious and fatal reactions and dose interruptions, the European 2027 filing plan, and Plexxikon licence terms; these come from the company record. Unverified: all brand sales except Ayvakit 2024 (Sutent, Stivarga and Qinlock figures not found in Pfizer, Bayer or Ono pages), Stivarga response rate and discontinuation, sunitinib serious adverse events 20% versus 5% and generic entry year, US incidence, and all velzatinib company-reported data. Cross-trial caveats: PEAK and INTRIGUE differ in sunitinib dose and mutation selection, and later-line trials used placebo or regorafenib controls. Left out: imatinib (first line only), pimitespib (approved in Japan, US Phase 1 with imatinib, not verified further), KQB198 and DCC-3009 (early stage, catalyst list only), THE-630 (discontinued before this window), SDH-deficient GIST work (different subtype), and NB003's Aug 2028 primary completion, which falls after the catalyst window. Ono filed ripretinib in Japan in Mar 2026 (Ono news list), which does not affect the US. Cogent's other PDUFA dates (30 Dec 2026, which Cogent said on 7 Dec 2026 it expects to be extended, and 29 Jun 2027, both for systemic mastocytosis) concern its own pipeline.",
   "phase2Sweep": {
    "date": "2026-11-27",
    "checked": false,
@@ -20128,7 +20128,7 @@ window.BT.categories = [
   "area": "Metabolic and endocrine",
   "factChecked": true,
   "definition": "Chronic hypoparathyroidism is a deficiency of parathyroid hormone (PTH) that causes low blood calcium and high urine calcium, most often after neck surgery. Autosomal dominant hypocalcemia type 1 (ADH1) is a genetic form caused by an overactive calcium-sensing receptor (CASR) that suppresses PTH and wastes calcium in the urine.",
-  "epidemiology": "Chronic hypoparathyroidism affects over 200,000 people in the US and EU combined (AstraZeneca and BridgeBio figures) and about 70,000 in the US (National Organization for Rare Disorders estimate); roughly 75% of cases follow neck surgery and about 80% of patients are women. Ascendis reported more than 5,300 unique US patient enrollments on Yorvipath by end 2025. For ADH1, BridgeBio reported nearly 2,000 US diagnoses of autosomal dominant hypocalcemia since October 2023 in claims data (May 2026 release, not split by subtype) and more than 600 genetically confirmed patients identified by its own program (Q3 2026); the draft's 25,000 carrier estimate was not confirmed (unverified).",
+  "epidemiology": "Chronic hypoparathyroidism affects over 200,000 people in the US and EU combined (AstraZeneca and BridgeBio figures) and about 70,000 in the US (National Organization for Rare Disorders estimate; Ascendis counts 70,000 to 90,000 in its third-quarter 2026 6-K); roughly 75% of cases follow neck surgery and about 80% of patients are women. Ascendis reported more than 5,300 unique US patient enrollments on Yorvipath by end 2025. For ADH1, BridgeBio reported nearly 2,000 US diagnoses of autosomal dominant hypocalcemia since October 2023 in claims data (May 2026 release, not split by subtype) and more than 600 genetically confirmed patients identified by its own program (Q3 2026); the draft's 25,000 carrier estimate was not confirmed (unverified).",
   "standardOfCare": "Most chronic hypoparathyroidism patients take oral calcium and active vitamin D (calcitriol or alfacalcidol), which raise blood calcium but increase urine calcium and the risk of kidney stones, calcification and lower kidney function. Since August 2024 the daily PTH prodrug Yorvipath (palopegteriparatide) is the approved hormone replacement, and Takeda stopped making Natpara (PTH 1-84) at the end of 2024. ADH1 patients get the same calcium and vitamin D regimen, which worsens hypercalciuria, and no drug is approved for ADH1.",
   "standardOfCareShort": "Calcium, active vitamin D, Yorvipath (PTH prodrug)",
   "marketSize": "Yorvipath is the only branded product with meaningful sales: EUR 477 million in 2025 (first full year), EUR 740 million in the first nine months of 2026, and EUR 291 million in Q3 2026, up 103% year on year (Ascendis). Conventional calcium and vitamin D are generic, Natpara is withdrawn, and ADH1 has no approved drug.",
@@ -20184,14 +20184,14 @@ window.BT.categories = [
     "mechanism": "Long-acting prodrug of PTH(1-34) that releases active PTH continuously over 24 hours; replaces the missing hormone.",
     "modality": "Peptide prodrug (PEGylated PTH)",
     "status": "Approved",
-    "statusDetail": "FDA approved August 2024 for adults with hypoparathyroidism (EU approved November 2023); label updated Oct 2026 (hypersensitivity warning added Aug 2026). Adolescent and above-30 mcg/day Phase 3 trials are ongoing.",
+    "statusDetail": "FDA approved August 2024 for adults with hypoparathyroidism (EU approved November 2023); label revised 11/2026, effective 3 Dec 2026 (hypersensitivity warning added Aug 2026). Adolescent and above-30 mcg/day Phase 3 trials are ongoing.",
     "dosing": "Once-daily subcutaneous pen injection, 6 to 30 mcg/day (start 18 mcg), titrated in 3 mcg steps no more often than every 7 days; serum calcium checked 7 to 10 days after the first dose and after any dose change.",
     "keyTrial": "PaTHway (NCT04701203), Phase 3, n=82 adults (19 to 78 years), randomized 3:1 double-blind versus placebo (both on conventional therapy), 26 weeks, then open-label extension",
-    "efficacy": "68.9% (42/61) met the Week 26 composite (normal calcium, no active vitamin D, calcium at or below 600 mg/day, dose at or below 30 mcg) versus 4.8% (1/21) on placebo, a 64.2-point difference (95% CI 49.5 to 78.8); 95.1% were free of active vitamin D. The label reports 39.3% (24/61) responders at Weeks 52 and 78 on its strict definition, while the journal analysis (looser definition) gave 81% (63/78) at Week 52 with 24-hour urine calcium falling from 376 to 195 mg/day.",
+    "efficacy": "68.9% (42/61) met the Week 26 composite on the label's definition (normal calcium, no active vitamin D, calcium at or below 600 mg/day, dose at or below 30 mcg) versus 4.8% (1/21) on placebo; the published primary endpoint, on the company's definition, was 78.7% (48/61); a 64.2-point difference (95% CI 49.5 to 78.8); 95.1% were free of active vitamin D. The label reports 39.3% (24/61) responders at Weeks 52 and 78 on its strict definition, while the journal analysis (looser definition) gave 81% (63/78) at Week 52 with 24-hour urine calcium falling from 376 to 195 mg/day.",
     "safety": "Versus placebo over 26 weeks: injection site reactions 39% vs 5%, vasodilatory symptoms 28% vs 0%, headache 21% vs 10%, hypercalcemia 8% vs 0%; albumin-corrected calcium above 10.6 mg/dL occurred in 54.1% vs 9.5%. No boxed warning; warnings cover hypersensitivity, hypercalcemia, hypocalcemia on abrupt stop, osteosarcoma (not recommended in at-risk patients), orthostatic hypotension and digoxin toxicity; 78 of 82 patients completed Week 52.",
     "differentiation": "The only branded PTH replacement now marketed, with up to 5 years of data and a pooled analysis (139 patients) showing sustained kidney function gains.",
     "annualSalesUSDm": 1134,
-    "salesYear": "2026 (9M annualised, FX assumed)",
+    "salesYear": "2026 (nine months annualised, FX assumed); the third quarter at an annual rate is $1,320M at the ECB rate of 30 Sep 2026",
     "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1fa23fd-c434-443e-9a17-5750578c8602"
    },
    {
@@ -20224,7 +20224,7 @@ window.BT.categories = [
     "mechanism": "Once-weekly PTH(1-34) prodrug that converts to the active peptide by temperature- and pH-controlled cyclization (formerly MBX 2109).",
     "modality": "Peptide prodrug",
     "status": "Phase 3",
-    "statusDetail": "Phase 3 oPTimize first patient dosed 27 Aug 2026; primary completion estimated January 2028; no filing date given.",
+    "statusDetail": "Phase 3 oPTimize first patient dosed 27 Aug 2026 (company announcement; the registry start date is 26 Aug 2026); primary completion estimated January 2028; no filing date given.",
     "dosing": "Once-weekly subcutaneous injection (600 mcg in Phase 3)",
     "keyTrial": "oPTimize (NCT07699471), Phase 3, about 160 adults, randomized 3:1 (120 vs 40) double-blind versus placebo, 26 weeks, then 78-week open-label extension (Phase 2 Avail: n=64, 48 on drug and 16 on placebo, 12 weeks)",
     "efficacy": "Phase 2 Week 12: 63% (30/48) met the composite of normal calcium, no active vitamin D and calcium at or below 600 mg/day versus 31% (5/16) on placebo (p=0.042). In the open-label extension 57% (31/54) were responders at one year, with eGFR up 5.3 mL/min/1.73 m2.",
@@ -20391,11 +20391,11 @@ window.BT.categories = [
     "whyItMatters": "A higher dose ceiling could raise the share of patients reaching the composite target and widen the efficacy gap."
    },
    {
-    "date": "2027-08-31",
-    "dateLabel": "Aug 2027 (ClinicalTrials.gov estimate)",
+    "date": "2027-10-31",
+    "dateLabel": "Oct 2027 (ClinicalTrials.gov estimate)",
     "company": "Ascendis Pharma",
     "drug": "Yorvipath (palopegteriparatide)",
-    "event": "Primary completion of the Phase 3 adolescent study (NCT07706764, n=12).",
+    "event": "Primary completion of the Phase 3 adolescent study (NCT07706764, n=15).",
     "whyItMatters": "Label expansion to adolescents would overlap with the RECLAIM-HP population (adults and adolescents)."
    },
    {
@@ -20409,7 +20409,7 @@ window.BT.categories = [
   ],
   "sources": [
    {
-    "name": "YORVIPATH prescribing information (DailyMed, revised 10/2026)",
+    "name": "YORVIPATH prescribing information (DailyMed, revised 11/2026, version effective 3 Dec 2026; 10/2026 is the Medication Guide date)",
     "date": "2026.11.03",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1fa23fd-c434-443e-9a17-5750578c8602"
    },
@@ -20519,7 +20519,7 @@ window.BT.categories = [
     "url": "https://en.wikipedia.org/wiki/Palopegteriparatide"
    }
   ],
-  "researchNotes": "Verified this session against the Yorvipath label, Ascendis and BridgeBio releases, the AstraZeneca CALYPSO release, MBX filings, ClinicalTrials.gov and PubMed. Unverified: Yorvipath USD sales (EUR 986 million annualised from 9M 2026 at an assumed 1.15 USD per EUR); the Natpara boxed warning (from memory); the 80% encaleret Phase 2 normalization and Phase 2 details (taken from the company record, not re-opened in the 10-K); the 25,000 ADH1 carrier estimate; eneboparatide adverse event rates and antibody incidence. Priority Review for encaleret appears in the Q3 2026 release but not in the 22 Jul acceptance release, and the 8 May 2027 date fits a standard 12-month clock. The responder definitions in the metric differ slightly across trials, and the canvuparatide placebo arm has only 16 patients. A tolerability metric was dropped because only canvuparatide had a published discontinuation rate. No Phase 2 or 3 competitor beyond those listed was found on ClinicalTrials.gov. Left out: off-label teriparatide, AMOR-1 (oral calcium carbonate, Phase 2, primary completion Dec 2026), parathyroid allotransplant studies, and registries, because they have no competing efficacy data. No eneboparatide filing status was found.",
+  "researchNotes": "Verified this session against the Yorvipath label, Ascendis and BridgeBio releases, the AstraZeneca CALYPSO release, MBX filings, ClinicalTrials.gov and PubMed. Unverified: Yorvipath USD sales (EUR 986 million annualised from 9M 2026 at an assumed 1.15 USD per EUR); the Natpara boxed warning (from memory); the 80% encaleret Phase 2 normalization and Phase 2 details (taken from the company record, not re-opened in the 10-K); the 25,000 ADH1 carrier estimate; eneboparatide adverse event rates and antibody incidence. Priority Review for encaleret appears in the Q3 2026 release but not in the 22 Jul acceptance release, and the 8 May 2027 date fits a standard 12-month clock. The responder definitions in the metric differ slightly across trials, and the canvuparatide placebo arm has only 16 patients. A tolerability metric was dropped because only canvuparatide had a published discontinuation rate. No Phase 2 or 3 competitor beyond those listed was found on ClinicalTrials.gov. Left out: off-label teriparatide, AMOR-1 (oral calcium carbonate, Phase 2, primary completion Dec 2026), parathyroid allotransplant studies, and registries, because they have no competing efficacy data. No eneboparatide filing status was found. Corrected on 9 Dec 2026 from the Ascendis research (text only; no value or date field changed): both PaTHway response rates given, the company's US prevalence count, the label revision date, the Yorvipath sales basis, the adolescent trial's registry size and date (15 patients; the catalyst moved from August to October 2027), and the canvuparatide start dates.",
   "phase2Sweep": {
    "date": "2026-11-27",
    "checked": false,
@@ -41059,7 +41059,7 @@ window.BT.categories = [
   "factChecked": true,
   "definition": "Systemic mastocytosis (SM) is a clonal mast cell neoplasm, driven by the KIT D816V mutation in about 95% of cases (unverified), that infiltrates bone marrow and other organs. The class covers non-advanced SM (indolent and smoldering, with symptoms from mast cell mediator release) and advanced SM (aggressive SM, SM with an associated hematologic neoplasm, mast cell leukemia), where organ damage and reduced survival occur.",
   "epidemiology": "SM is an orphan disease with no firm incidence or prevalence figure; indolent SM makes up more than 90% of systemic cases (unverified) and advanced SM is a small minority. A Danish registry estimate of about 10 cases per 100,000 people (unverified, from memory) is the figure most often cited, and a November 2026 review notes diagnostic delays approaching 7 years, so many patients are undiagnosed. I did not find a sourced count of diagnosed or drug-treated patients for the US, EU or Japan.",
-  "standardOfCare": "Non-advanced SM is managed with supportive care (H1 and H2 antihistamines, cromolyn, leukotriene blockers, epinephrine for anaphylaxis); avapritinib 25 mg once daily is the only approved KIT inhibitor for indolent SM, and bezuclastinib has an FDA decision due 30 Dec 2026. Advanced SM is treated with avapritinib 200 mg once daily or midostaurin 100 mg twice daily; imatinib covers rare KIT D816V-negative cases, and some patients go to transplant.",
+  "standardOfCare": "Non-advanced SM is managed with supportive care (H1 and H2 antihistamines, cromolyn, leukotriene blockers, epinephrine for anaphylaxis); avapritinib 25 mg once daily is the only approved KIT inhibitor for indolent SM, and bezuclastinib is under FDA review for non-advanced SM (Cogent said on 7 Dec 2026 that the FDA will require a REMS and that it expects the 30 Dec 2026 decision date to be extended). Advanced SM is treated with avapritinib 200 mg once daily or midostaurin 100 mg twice daily; imatinib covers rare KIT D816V-negative cases, and some patients go to transplant.",
   "standardOfCareShort": "Ayvakit; midostaurin; antihistamines and cromolyn",
   "marketSize": "Sanofi reported Ayvakit sales of EUR 203M in Q3 2026 (US EUR 178M) and EUR 570M for the first nine months; Sanofi's market pro-forma Q3 figure was USD 234M, about USD 0.9B annualised across all indications (the SM share is not split out). Blueprint reported USD 479M for 2024. Midostaurin SM sales are not split out in any source I could open.",
   "unmetNeed": "Ayvakit is the only approved KIT inhibitor for indolent SM, so patients who cannot tolerate edema or cognitive effects have no approved alternative. Symptom response is partial: only 25% of PIONEER patients reached a 50% symptom reduction at week 24 (10% on placebo), and no approved drug is shown to eradicate the clone.",
@@ -41074,12 +41074,12 @@ window.BT.categories = [
     "mechanism": "Selective type I KIT inhibitor targeting D816V and other exon 17 mutations, sparing PDGFR alpha and FLT3.",
     "modality": "Small molecule",
     "status": "Filed",
-    "statusDetail": "NDA accepted 16 Mar 2026; PDUFA date 30 Dec 2026, no advisory committee planned and no review issues identified at acceptance.",
-    "dosing": "Oral tablet, once daily (100 mg per HCPLive only; the registry and company releases do not state the dose).",
-    "keyTrial": "SUMMIT Part 2 (NCT05186753), randomized 2:1 double-blind registrational Phase 2, n=178 or 179 (118 or 119 bezuclastinib, 60 placebo; sources differ) in indolent or smoldering SM, plus best supportive care in both arms, 24 weeks then open-label.",
+    "statusDetail": "NDA accepted 16 Mar 2026 with a PDUFA date of 30 Dec 2026 and no advisory committee planned. On 7 Dec 2026 Cogent said the FDA will require a REMS with Elements to Assure Safe Use and that it expects the PDUFA date to be extended; no new date given.",
+    "dosing": "Oral tablet, 100 mg once daily in SUMMIT (Boggs and others, Blood, online 30 Nov 2026).",
+    "keyTrial": "SUMMIT Part 2 (NCT05186753), randomized 2:1 double-blind registrational Phase 2, 179 patients (119 on bezuclastinib 100 mg, 60 on placebo; the safety percentages are on 118 treated) in indolent or smoldering SM, plus best supportive care in both arms, 24 weeks then open-label.",
     "efficacy": "Week 24 MS2D2 total symptom score change -24.3 (-43%) vs -15.4 (-29%), placebo-adjusted -8.9 points (p=0.0002). At least 50% symptom reduction 34.3% vs 18.1% (company record; not in the releases I opened); at least 50% tryptase reduction 87.4% vs 0% (p<0.0001).",
-    "safety": "ALT/AST elevation 22.0% vs 6.6% (grade 3 or higher 5.9% vs 0%); 5.9% stopped for treatment-related events by week 24, all liver enzyme rises that resolved. Hair color change 69.5% vs 5.0%, altered taste 23.7%, nausea 22.0%; serious adverse events 4.2% vs 5.0%; the GIST label carries a boxed hepatotoxicity warning.",
-    "differentiation": "Deeper tryptase reduction than Ayvakit in separate trials and no intracranial bleeding or cognitive signal in the releases, at the cost of liver enzyme elevations and frequent hair color change.",
+    "safety": "ALT/AST elevation 22.0% vs 6.6% (grade 3 or higher 5.9% vs 0%); 5.9% stopped for treatment-related events by week 24, all liver enzyme rises that resolved. Hair color change 69.5% vs 5.0%, altered taste 23.7%, nausea 22.0%; serious adverse events 4.2% vs 5.0%; the GIST label carries a boxed hepatotoxicity warning. For non-advanced SM the FDA will require a REMS with Elements to Assure Safe Use, citing the potential for severe liver injury (Cogent, 7 Dec 2026); Cogent reports no Hy's law or other severe liver injury case in SM patients. Adverse events of grade 3 or higher of any kind were 22.0% vs 10.0% (Boggs and others, Blood, online 30 Nov 2026).",
+    "differentiation": "Deeper tryptase reduction than Ayvakit in separate trials and no intracranial bleeding or cognitive signal in the releases, at the cost of liver enzyme elevations, frequent hair color change and a REMS that Ayvakit does not have.",
     "annualSalesUSDm": null,
     "salesYear": "Not marketed in SM",
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1622229/000119312525157390/d92808dex991.htm"
@@ -41238,13 +41238,13 @@ window.BT.categories = [
     "ticker": "COGT",
     "assetId": "bezuclastinib-nonadvsm",
     "drug": "bezuclastinib (non-advanced SM)",
-    "verdict": "Differentiated",
-    "summary": "SUMMIT shows a placebo-controlled symptom benefit and a much deeper tryptase response than Ayvakit's PIONEER, but the symptom gap is modest on a baseline-adjusted view and the liver enzyme signal is a cost. There is no head-to-head test, and the 30 Dec 2026 FDA decision is the key event.",
+    "verdict": "Comparable",
+    "summary": "SUMMIT shows a placebo-controlled symptom benefit and a much deeper tryptase response than Ayvakit's PIONEER, but the symptom gap is modest on a baseline-adjusted view, and the liver enzyme signal now has a regulatory cost: on 7 Dec 2026 Cogent said the FDA will require a REMS with Elements to Assure Safe Use, which Ayvakit does not have, and that the 30 Dec 2026 decision date will slip. There is no head-to-head test. The verdict moved from Differentiated to Comparable on 8 Dec 2026, the change this entry had said a restrictive liver monitoring requirement would bring.",
     "efficacyVs": "Placebo-adjusted symptom change was -8.9 points on MS2D2 (SUMMIT) versus -5.69 on ISM-SAF (PIONEER), but the scales differ; as a share of baseline, bezuclastinib gained about 14 points over placebo (-43% vs -29%) and avapritinib about 12 (-31% vs -19%, my calculation). At least 50% tryptase reduction was 87.4% vs 53.9%.",
-    "safetyVs": "Bezuclastinib adds ALT/AST elevation (22.0%, grade 3 or higher 5.9%, 5.9% discontinuation) and hair color change (69.5%); Ayvakit's ISM label shows edema and flushing, with 0.7% discontinuation and no intracranial hemorrhage in 246 ISM patients. The GIST label's boxed hepatotoxicity warning (ALT/AST rise 43% with sunitinib) may carry into the SM label.",
-    "convenienceVs": "Both are oral once-daily tablets; Ayvakit offers 25 mg with a 50 mg step-up, while bezuclastinib will likely need baseline and serial liver tests. Cogent has not disclosed the SM dose, price or label wording.",
-    "timingAndCommercial": "Cogent has no partner and a commercial team in place after the Ekitna GIST approval of 24 Nov 2026; cash was USD 791.1M at 30 Sep 2026, funded into late 2028. Sanofi can defend with Ayvakit's established base (USD 234M market pro-forma in Q3 2026), the new 50 mg option and about 3 years of safety follow-up.",
-    "whatWouldChangeView": "A label without a liver boxed warning, or ASH 2026 switch data showing responses in avapritinib-treated patients, would support Best-in-class potential. A restrictive liver monitoring requirement or a complete response letter would move the view to Comparable or Behind."
+    "safetyVs": "Bezuclastinib adds ALT/AST elevation (22.0%, grade 3 or higher 5.9%, 5.9% discontinuation) and hair color change (69.5%); Ayvakit's ISM label shows edema and flushing, with 0.7% discontinuation and no intracranial hemorrhage in 246 ISM patients. The GIST label has a boxed hepatotoxicity warning (ALT/AST rise 43% with sunitinib), and for non-advanced SM the FDA will require a REMS with Elements to Assure Safe Use because of the potential for severe liver injury (Cogent, 7 Dec 2026). Cogent reports no Hy's law or other severe liver injury case in SM patients.",
+    "convenienceVs": "Both are oral once-daily tablets. Ayvakit offers 25 mg with a 50 mg step-up and has no REMS; bezuclastinib would be prescribed under a REMS that the FDA wants for prescriber knowledge of, and adherence to, liver tests early in treatment. The REMS design, price and label wording are not public; every liver REMS read on the FDA's site certifies prescribers and pharmacies and enrols patients.",
+    "timingAndCommercial": "Cogent has no partner and a commercial team in place after the Ekitna GIST approval of 24 Nov 2026; cash was USD 791.1M at 30 Sep 2026, funded into late 2028. Sanofi can defend with Ayvakit's established base (USD 234M market pro-forma in Q3 2026), the new 50 mg option and about 3 years of safety follow-up. The FDA decision, due 30 Dec 2026, is expected to be extended with no new date given, which leaves Ayvakit alone in the market for longer.",
+    "whatWouldChangeView": "Responses in avapritinib-treated patients from the switch sub-study (no abstract on the ASH 2026 programme, though Cogent says more clinical data will be shared there; otherwise early 2027), together with a REMS whose documented liver tests stop after a fixed period (the Aqvesme REMS asks for tests every four weeks for 24 weeks), would move the view back to Differentiated. A REMS that makes each refill depend on documented liver tests for as long as the patient is treated (as the Filspari, Turalio and tolvaptan programmes do), or a complete response letter, would move it to Behind. Certified prescribers and pharmacies, patient enrolment and a boxed warning are common to all four liver REMS read on the FDA's site, so they are the base case and not the bad one."
    },
    {
     "ticker": "COGT",
@@ -41262,11 +41262,11 @@ window.BT.categories = [
   "competitorCatalysts": [
    {
     "date": "2026-12-12",
-    "dateLabel": "ASH, 12-15 Dec 2026, New Orleans",
+    "dateLabel": "ASH, 12 and 14 Dec 2026, New Orleans",
     "company": "Cogent Biosciences",
-    "drug": "bezuclastinib (avapritinib switch cohort)",
-    "event": "First clinical results from the SUMMIT sub-study of about 30 patients switched from avapritinib to bezuclastinib, plus skin and neurocognitive symptom posters.",
-    "whyItMatters": "Tests whether bezuclastinib works in avapritinib-treated patients, the Ayvakit-experienced group that Sanofi defends."
+    "drug": "bezuclastinib (SUMMIT extension and APEX posters)",
+    "event": "Five bezuclastinib posters: SUMMIT extension data on bone-marrow mast cells at 72 weeks and on neurocognitive symptoms, symptom burden against a general-population sample, skin lesions and symptoms, and APEX patient-reported outcomes in advanced SM. The sub-study switching patients from avapritinib has no abstract on the programme, though Cogent said on 7 Dec that more clinical data would be shared at the meeting.",
+    "whyItMatters": "Longer follow-up is now read for liver safety, after the FDA said it will require a REMS; the switch data that would test use after Ayvakit are still to come."
    },
    {
     "date": "2027-01-28",
@@ -41411,9 +41411,29 @@ window.BT.categories = [
     "name": "Wikipedia: Avapritinib (FDA approval dates, orientation only)",
     "date": "",
     "url": "https://en.wikipedia.org/wiki/Avapritinib"
+   },
+   {
+    "name": "Cogent: FDA update on the review of bezuclastinib in non-advanced SM (REMS required; PDUFA date expected to be extended)",
+    "date": "2026.12.07",
+    "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-update-on-ongoing-review-of-ynqwhp4f5drc.html"
+   },
+   {
+    "name": "FDA list of approved REMS (no entry for Ayvakit), read 8 Dec 2026",
+    "date": "2026.12.08",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm"
+   },
+   {
+    "name": "Boggs and others, Bezuclastinib versus placebo in nonadvanced systemic mastocytosis, Blood, online 30 Nov 2026 (abstract on PubMed)",
+    "date": "2026.11.30",
+    "url": "https://doi.org/10.1182/blood.2026035031"
+   },
+   {
+    "name": "FDA REMS page for Aqvesme (a liver REMS; one of four read for design), read 8 Dec 2026",
+    "date": "2026.12.08",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm?event=IndvRemsDetails.page&REMS=452"
    }
   ],
-  "researchNotes": "Unverified: SM prevalence (about 10 per 100,000), KIT D816V share (about 95%), indolent share (over 90%), midostaurin's advanced SM approval year (2017) and sales, masitinib's earlier Phase 3 result and dosing. The 34.3% vs 18.1% (at least 50% symptom reduction) and 65.4% vs 38.6% (at least 30%) SUMMIT rates come from the company record and were not found in any release I opened; the SEC topline gives only p=0.0142 and p=0.0004. SUMMIT n differs by source (178 per the company record, 179 per HCPLive), and the 100 mg dose appears only in HCPLive. Ayvakit sales are converted using Sanofi's own USD pro-forma figure, not an assumed exchange rate; the nine-month EUR 570M growth of 329% reflects the Blueprint acquisition and is not organic. Cross-trial caveats: MS2D2 and ISM-SAF scales differ, and APEX's 65% includes clinical improvement while Ayvakit's label and midostaurin's re-analysis do not. Left out: imatinib (KIT D816V-negative niche), cromolyn and antihistamines (generic supportive care), cladribine and interferon (rarely used), BLU-808 and other anti-KIT agents (no SM Phase 2 or 3 registry trials found), and elenestinib's terminated advanced SM Phase 1. A second tolerability metric was dropped because only two drugs per setting had comparable discontinuation data.",
+  "researchNotes": "Unverified: SM prevalence (about 10 per 100,000), KIT D816V share (about 95%), indolent share (over 90%), midostaurin's advanced SM approval year (2017) and sales, masitinib's earlier Phase 3 result and dosing. The 34.3% vs 18.1% (at least 50% symptom reduction) and 65.4% vs 38.6% (at least 30%) SUMMIT rates come from the company record and were not found in any release I opened; the SEC topline gives only p=0.0142 and p=0.0004. SUMMIT randomized 179 patients (119 and 60) at 100 mg per the Blood paper of 30 Nov 2026; the company releases' 178 is the treated group. Ayvakit sales are converted using Sanofi's own USD pro-forma figure, not an assumed exchange rate; the nine-month EUR 570M growth of 329% reflects the Blueprint acquisition and is not organic. Cross-trial caveats: MS2D2 and ISM-SAF scales differ, and APEX's 65% includes clinical improvement while Ayvakit's label and midostaurin's re-analysis do not. Left out: imatinib (KIT D816V-negative niche), cromolyn and antihistamines (generic supportive care), cladribine and interferon (rarely used), BLU-808 and other anti-KIT agents (no SM Phase 2 or 3 registry trials found), and elenestinib's terminated advanced SM Phase 1. A second tolerability metric was dropped because only two drugs per setting had comparable discontinuation data. 8 Dec 2026: updated for Cogent's release of 7 Dec 2026 (the FDA will require a REMS with Elements to Assure Safe Use for bezuclastinib in non-advanced SM; the 30 Dec 2026 decision date is expected to be extended, no new date). The bezuclastinib (non-advanced SM) verdict moved from Differentiated to Comparable under this file's own stated test; a second check the same day kept the change, and the REMS design is not public. The ASH entry was corrected against the meeting programme: five posters, no abstract on the switch sub-study. Second check, 8 Dec 2026: the verdict stays Comparable. The test for a change of view was rewritten, because certified pharmacies and a boxed warning are common to every liver REMS read on the FDA's site (Aqvesme, Filspari, Turalio, tolvaptan); what differs is how long liver tests must be documented. Dose, patient numbers and the rate of grade 3 or higher events were added from the Blood paper.",
   "phase2Sweep": {
    "date": "2026-11-27",
    "checked": false,
@@ -41480,9 +41500,9 @@ window.BT.categories = [
      "tracked": true,
      "efficacy": 3,
      "safety": 3,
-     "convenience": 4,
+     "convenience": 3,
      "evidence": 3,
-     "note": "SUMMIT randomized Phase 2: week 24 symptom change -24.3 vs -15.4 (MS2D2, different scale from PIONEER), 87.4% vs 0% with 50% tryptase reduction; ALT/AST elevation 22.0% (grade 3 or higher 5.9%), 5.9% stopped for liver enzymes, hair color change 69.5%. Efficacy is 3 because the symptom gap versus avapritinib is not shown to be larger; only tryptase depth is."
+     "note": "SUMMIT randomized Phase 2: week 24 symptom change -24.3 vs -15.4 (MS2D2, different scale from PIONEER), 87.4% vs 0% with 50% tryptase reduction; ALT/AST elevation 22.0% (grade 3 or higher 5.9%), 5.9% stopped for liver enzymes, hair color change 69.5%. Efficacy is 3 because the symptom gap versus avapritinib is not shown to be larger; only tryptase depth is. On 7 Dec 2026 Cogent said the FDA will require a REMS with Elements to Assure Safe Use for non-advanced SM, which Ayvakit does not have: convenience was lowered from 4 to 3 on 8 Dec 2026, and safety is unchanged because the trial data are."
     },
     {
      "drug": "bezuclastinib (advanced SM)",
@@ -41511,14 +41531,14 @@ window.BT.categories = [
      "ticker": "COGT",
      "assetId": "bezuclastinib-nonadvsm",
      "drug": "bezuclastinib (non-advanced SM)",
-     "status": "Possible candidate",
+     "status": "Not a candidate",
      "evidenceGrade": "Cross-trial comparison",
      "edge": "Deeper tryptase reduction: 87.4% of SUMMIT patients had a 50% or more reduction versus 53.9% in PIONEER, but tryptase is a biomarker, not the main endpoint. On symptoms the gap is small and not like-for-like: placebo-adjusted -8.9 MS2D2 points versus -5.69 ISM-SAF points on different scales, or about 14 versus 12 points of baseline (calculated), and 50% responder gaps of about 16 versus 15 points (34.3% vs 18.1% against 25% vs 10%; SUMMIT figures from the company record, unverified).",
      "against": "avapritinib (Ayvakit) in indolent SM",
-     "proofEvent": "FDA decision on the non-advanced SM NDA, with the label's liver warning and monitoring wording as the real test; ASH 2026 first data from the avapritinib-to-bezuclastinib switch sub-study (patient number not stated in the Q3 release; the class record says about 30) in mid-December.",
-     "proofDate": "2026-12-30",
-     "proofDateLabel": "PDUFA date, 30 Dec 2026",
-     "whatWouldDisprove": "A complete response letter, or an SM label with a boxed hepatotoxicity warning and mandatory serial liver testing (the GIST label already has one, with ALT/AST rises in 43% on the combination), would end the safety-parity case; no response in the ASH switch cohort would also weaken it. A randomized head-to-head is not planned, so the symptom edge stays unproven."
+     "proofEvent": "Data from the avapritinib-to-bezuclastinib switch sub-study (no abstract on the ASH 2026 programme; Cogent said on 7 Dec 2026 that more clinical data would be shared there, and otherwise early 2027; patient number not stated in the Q3 release, the class record says about 30), and the FDA decision with the design of the REMS: how long liver tests must be documented, and whether each refill depends on them.",
+     "proofDate": "2027-03-30",
+     "proofDateLabel": "FDA decision, about 30 Mar 2027 (estimate; the 30 Dec 2026 date is expected to be extended)",
+     "whatWouldDisprove": "It no longer meets the test for a candidate: on this file's scores it is level with Ayvakit on efficacy and evidence and behind on safety and convenience, and the REMS, which Ayvakit does not have, will bring certified prescribers and pharmacies, patient enrolment and very likely a boxed warning, as every liver REMS read on the FDA's site does. It would become a Possible candidate again if the switch sub-study showed responses in patients who had not done well on Ayvakit and the REMS documented liver tests only for a fixed period (Aqvesme's stop at 24 weeks). No head-to-head trial is planned."
     },
     {
      "ticker": "COGT",
@@ -41636,9 +41656,29 @@ window.BT.categories = [
      "name": "Sanofi Q3 2026 results, Form 6-K",
      "date": "2026-10-30",
      "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm"
+    },
+    {
+     "name": "Cogent: FDA update on the review of bezuclastinib in non-advanced SM (REMS required; PDUFA date expected to be extended)",
+     "date": "2026-12-07",
+     "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-update-on-ongoing-review-of-ynqwhp4f5drc.html"
+    },
+    {
+     "name": "FDA list of approved REMS (no entry for Ayvakit), read 8 Dec 2026",
+     "date": "2026-12-08",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm"
+    },
+    {
+     "name": "Boggs and others, Bezuclastinib versus placebo in nonadvanced systemic mastocytosis, Blood, online 30 Nov 2026 (abstract on PubMed)",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.1182/blood.2026035031"
+    },
+    {
+     "name": "FDA REMS page for Aqvesme (a liver REMS; one of four read for design), read 8 Dec 2026",
+     "date": "2026-12-08",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm?event=IndvRemsDetails.page&REMS=452"
     }
    ],
-   "notes": "No randomized trial compares two active drugs in systemic mastocytosis, completed or ongoing: SUMMIT, PIONEER and HARBOR are all placebo-controlled, and APEX, PATHFINDER, EXPLORER and the midostaurin studies are single-arm (registry searches on bezuclastinib, avapritinib, midostaurin and elenestinib, 26 Nov 2026; the randomized-study search was read only in its first 100,000 of about 1 million characters, so a missed study cannot be fully excluded). Indirect evidence exists only for avapritinib versus midostaurin: a 2022 unanchored matching-adjusted comparison in Future Oncology (overall survival hazard ratio 0.44, 95% CI 0.25-0.76; response odds ratio 4.06, 95% CI 3.09-5.33; complete remission odds ratio 9.56, 95% CI 0.97-93.81, not significant) and a retrospective pooled analysis in Blood (23 Nov 2026) linking avapritinib to better survival after risk-score adjustment (no numbers in the abstract). NCT04695431 compared avapritinib with an external control group, not a randomized arm. There is no indirect comparison of bezuclastinib with avapritinib, and a Nov 2026 review abstract reports none, so all bezuclastinib-versus-avapritinib claims are cross-trial. Rating change: bezuclastinib in non-advanced SM was downgraded from Leading candidate to Possible candidate because its only large gap is tryptase depth (a biomarker), the symptom gap is small, the scales differ, SUMMIT also enrolled smoldering SM while PIONEER enrolled indolent SM only, and its safety is worse (liver enzyme rises, 5.9% versus 0.7% early discontinuation). Cross-trial caveats: SUMMIT used the MS2D2 symptom scale and PIONEER used ISM-SAF, so symptom gaps (-8.9 vs -5.69 points) are not comparable, and the baseline-percentage figures are our calculation; APEX's 65% response includes clinical improvement while the 57% figures for both drugs exclude it, and avapritinib's 57% comes from a 53-patient label population with 11.6 months median follow-up versus APEX's 68 evaluable patients. The 34.3% vs 18.1% SUMMIT symptom responder rates are from the company record and were not in the releases opened (only p=0.0142 was). Unverified: SUMMIT dose in mg (not in the registry or releases), SUMMIT arm sizes (not in the SEC release), the size of the ASH switch cohort, masitinib's current status, midostaurin sales, and any BLU-808 or other KIT inhibitor in SM (none found in the registry search). The elenestinib score row was removed because no efficacy or safety data exist to score. Proof dates are PDUFA dates, not guaranteed outcomes."
+   "notes": "No randomized trial compares two active drugs in systemic mastocytosis, completed or ongoing: SUMMIT, PIONEER and HARBOR are all placebo-controlled, and APEX, PATHFINDER, EXPLORER and the midostaurin studies are single-arm (registry searches on bezuclastinib, avapritinib, midostaurin and elenestinib, 26 Nov 2026; the randomized-study search was read only in its first 100,000 of about 1 million characters, so a missed study cannot be fully excluded). Indirect evidence exists only for avapritinib versus midostaurin: a 2022 unanchored matching-adjusted comparison in Future Oncology (overall survival hazard ratio 0.44, 95% CI 0.25-0.76; response odds ratio 4.06, 95% CI 3.09-5.33; complete remission odds ratio 9.56, 95% CI 0.97-93.81, not significant) and a retrospective pooled analysis in Blood (23 Nov 2026) linking avapritinib to better survival after risk-score adjustment (no numbers in the abstract). NCT04695431 compared avapritinib with an external control group, not a randomized arm. There is no indirect comparison of bezuclastinib with avapritinib, and a Nov 2026 review abstract reports none, so all bezuclastinib-versus-avapritinib claims are cross-trial. Rating change: bezuclastinib in non-advanced SM was downgraded from Leading candidate to Possible candidate because its only large gap is tryptase depth (a biomarker), the symptom gap is small, the scales differ, SUMMIT also enrolled smoldering SM while PIONEER enrolled indolent SM only, and its safety is worse (liver enzyme rises, 5.9% versus 0.7% early discontinuation). Cross-trial caveats: SUMMIT used the MS2D2 symptom scale and PIONEER used ISM-SAF, so symptom gaps (-8.9 vs -5.69 points) are not comparable, and the baseline-percentage figures are our calculation; APEX's 65% response includes clinical improvement while the 57% figures for both drugs exclude it, and avapritinib's 57% comes from a 53-patient label population with 11.6 months median follow-up versus APEX's 68 evaluable patients. The 34.3% vs 18.1% SUMMIT symptom responder rates are from the company record and were not in the releases opened (only p=0.0142 was). Verified since from the Blood paper of 30 Nov 2026: the SUMMIT dose (100 mg) and arm sizes (119 and 60 randomized). Unverified: the size of the ASH switch cohort, masitinib's current status, midostaurin sales, and any BLU-808 or other KIT inhibitor in SM (none found in the registry search). The elenestinib score row was removed because no efficacy or safety data exist to score. Proof dates are PDUFA dates, not guaranteed outcomes. On 8 Dec 2026, after a second check of the REMS news, bezuclastinib in non-advanced SM moved from Possible candidate to Not a candidate (see the change list)."
   }
  },
  {

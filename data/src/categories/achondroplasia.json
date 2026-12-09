@@ -3,7 +3,7 @@
  "name": "Achondroplasia and hypochondroplasia",
  "area": "Rare genetic disease",
  "definition": "Achondroplasia and hypochondroplasia are inherited skeletal dysplasias caused by gain-of-function variants in the FGFR3 gene (mainly G380R in achondroplasia, N540K in hypochondroplasia) that slow bone growth and cause disproportionate short stature. Treatment targets children with open growth plates.",
- "epidemiology": "Achondroplasia affects roughly 1 in 25,000 live births, mostly from new FGFR3 variants (unverified, from memory); hypochondroplasia is milder, less often diagnosed and has a similar or higher birth prevalence (unverified). BioMarin reports children on Voxzogo in 58 countries (end Q3 2026), and Ascendis reported about 340 unique US Yuviwel enrollments by 31 Oct 2026, so only a fraction of eligible children is on therapy.",
+ "epidemiology": "Achondroplasia affects about 4.6 per 100,000 live births worldwide (a 2020 meta-analysis, https://doi.org/10.1002/ajmg.a.61787), lower in Europe and the Americas, mostly from new FGFR3 variants; hypochondroplasia is milder, less often diagnosed and has a similar or higher birth prevalence (unverified). BioMarin reports children on Voxzogo in 58 countries (end Q3 2026), and Ascendis reported about 340 unique US Yuviwel enrollments by 31 Oct 2026, so only a fraction of eligible children is on therapy.",
  "standardOfCare": "Vosoritide (Voxzogo, BioMarin), a once-daily C-type natriuretic peptide (CNP) analog injection, has been the only approved growth therapy since its 2021 US accelerated approval; the label covers pediatric patients with open growth plates and sets no lower age limit. Ascendis's once-weekly Yuviwel (navepegritide) won US accelerated approval on 27 Feb 2026 for ages 2 and older. No drug is approved for hypochondroplasia yet, and growth hormone is used off-label.",
  "standardOfCareShort": "Voxzogo daily injection; Yuviwel weekly injection",
  "marketSize": "Voxzogo sold $927M in 2025 (up 26% from $735M in 2024); 9-month 2026 sales were $717M (Q3 $245M, up 12%) and BioMarin cut 2026 guidance to $975M to $1,025M from $1,000M to $1,050M. Yuviwel booked EUR 23.2M in the first nine months of 2026 (EUR 15.6M in Q3), so the class runs at roughly $1.0B a year, about 90% Voxzogo.",
@@ -86,7 +86,7 @@
    "safety": "Pooled placebo-controlled data (n=68 versus 42): vomiting 21% versus 14%, injection-site reaction 19% versus 14%, limb pain 12% versus 7%, nausea 6% versus 0%, hypertrichosis 3% versus 0%. The label warns of transient blood pressure drops; in ApproaCH 2 navepegritide patients discontinued and no serious event was treatment-related.",
    "differentiation": "Weekly dosing instead of daily, on the US market since April 2026, with a Phase 3 combination with growth hormone under way.",
    "annualSalesUSDm": 73,
-   "salesYear": "Q3 2026 annualised (EUR 15.6M x 4, converted at an assumed 1.16 EUR/USD; derived, not reported)",
+   "salesYear": "Q3 2026 annualised (EUR 15.6M x 4, converted at an assumed 1.16 EUR/USD; derived, not reported). At the ECB rate of 30 Sep 2026: EUR 15.640M x 4 x 1.1355 = $71.0M",
    "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e01c1197-338f-414c-b804-808e129ebc8c&type=display"
   },
   {
@@ -102,7 +102,7 @@
    "statusDetail": "Ascendis reports the cAtCH Phase 3 (NCT07924059) has started, but ClinicalTrials.gov still lists it as not yet recruiting with an estimated November 2026 start. Enrollment completion guided for Q2 2027; primary completion estimated Sept 2028.",
    "dosing": "Two subcutaneous injections once weekly.",
    "keyTrial": "cAtCH, Phase 3, about 144 children aged 2 to 17, randomized to the combination, navepegritide plus placebo, or lonapegsomatropin plus placebo; primary endpoint is annualized growth velocity of the combination versus navepegritide alone at week 52.",
-   "efficacy": "Phase 2 COACH (n=21, ages 2 to 11, single arm, no placebo): in the 12 treatment-naive children, week 52 growth velocity was 8.69 cm per year versus 5.95 for matched navepegritide-alone controls (difference 2.74; p<0.0001). The 9 children previously on navepegritide reached 8.42 cm per year; the company reports gains held at week 78.",
+   "efficacy": "Phase 2 COACH (n=21, ages 2 to 11, single arm, no placebo): in the 12 treatment-naive children, week 52 growth velocity was 8.69 cm per year (the least-squares mean in the paper; the 8.80 the company quotes is the observed mean) versus 5.95 for matched navepegritide-alone controls (difference 2.74; p<0.0001). The 9 children previously on navepegritide reached 8.42 cm per year; the company reports gains held at week 78.",
    "safety": "COACH adverse events were mostly mild with no discontinuations, and all 21 children remained on therapy at week 78 (company release); full adverse event rates not retrieved. Growth hormone adds its own monitoring (glucose, intracranial pressure).",
    "differentiation": "The only combination with a growth hormone arm, with a possible path to height gains well above CNP monotherapy.",
    "annualSalesUSDm": 0,
@@ -159,7 +159,7 @@
    "mechanism": "Oral FGFR inhibitor aimed at FGFR3-driven achondroplasia.",
    "modality": "Small molecule (oral)",
    "status": "Phase 1",
-   "statusDetail": "Phase 1/2 in China (NCT07297875) is still listed as not yet recruiting (record last updated 22 Dec 2025, estimated start Dec 2025); primary completion estimated Dec 2028.",
+   "statusDetail": "Phase 1/2 in China (NCT07297875) is still listed as not yet recruiting (record last updated 22 Dec 2025, estimated start Dec 2025); primary completion estimated Dec 2028. The registry record has not been updated since 22 Dec 2025: trade press (secondary) reports first dosing in December 2025 and first Phase 2 data in September 2026 (7 children, +2.4 cm a year from their own baseline at week 27).",
    "dosing": "Oral once daily, fasting, starting at 0.064 mg/kg with up to 5 dose levels.",
    "keyTrial": "NCT07297875, open-label Phase 1/2, estimated n=110, ages 3 to under 12.",
    "efficacy": "No efficacy data disclosed.",
@@ -291,7 +291,7 @@
    "company": "Ascendis Pharma",
    "drug": "navepegritide plus lonapegsomatropin",
    "event": "Enrollment completion expected for the cAtCH Phase 3 (primary completion estimated Sept 2028).",
-   "whyItMatters": "The COACH Phase 2 showed 8.69 cm per year versus 5.95 on navepegritide alone in 12 treatment-naive children; a confirmed gain would raise the efficacy bar above infigratinib."
+   "whyItMatters": "The COACH Phase 2 showed 8.69 cm per year (least-squares mean; observed mean 8.80) versus 5.95 on navepegritide alone in 12 treatment-naive children; a confirmed gain would raise the efficacy bar above infigratinib."
   },
   {
    "date": "2027-09-30",
@@ -317,7 +317,7 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=228e8560-04a4-4bb1-a81f-29531a9e4d27&type=display"
   },
   {
-   "name": "Yuviwel (navepegritide) FDA label, DailyMed (revised 3/2026)",
+   "name": "Yuviwel (navepegritide) FDA label, DailyMed (prescribing information revised 2/2026; 3/2026 is the DailyMed document date)",
    "date": "2026.03.25",
    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e01c1197-338f-414c-b804-808e129ebc8c&type=display"
   },
@@ -427,7 +427,7 @@
    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=hypochondroplasia&pageSize=30&fields=NCTId,BriefTitle,Phase,OverallStatus,LeadSponsorName,InterventionName,PrimaryCompletionDate,EnrollmentCount"
   }
  ],
- "researchNotes": "Verified this session: PROPEL 3 abstract (NEJM), ApproaCH and COACH abstracts, CANOPY hypochondroplasia abstract, both FDA labels, BioMarin Q3 and FY2025 releases, Ascendis Q3 and CHMP releases, BridgeBio Q3 release (4 Feb 2027 PDUFA), Tyra Q3 release, and the ClinicalTrials.gov records. Unverified: epidemiology figures (from memory); the Yuviwel USD sales figure (Q3 EUR 15.6M x 4 at an assumed 1.16 EUR/USD); the reference chart behind infigratinib's height z-score; the discontinuation counts in PROPEL 3 (the abstract gives only relatedness), so the draft's discontinuation metric was dropped; and the retinal/corneal safety statement, which rests on a company release. Cross-trial caveats: the three achondroplasia pivotal trials differ in age, baseline growth and statistical method; COACH has no placebo arm and its 2.74 cm per year gain is against matched navepegritide-alone controls, not placebo; ApproaCH is labelled Phase 2b in JAMA Pediatrics but Phase 2/3 on ClinicalTrials.gov; label age range (2 to 12) differs from the publication (2 to 11). The draft's TYRA-300 'end Q1 2027' sentinel guidance could not be confirmed and the November release says only 2027. Left out: RBM-007 (Ribomic; no achondroplasia trial found in the ClinicalTrials.gov listing), off-label growth hormone alone, and any failed competitor (none needed for read-across); SYSNAV and registry entries in the listing are not drugs.",
+ "researchNotes": "Verified this session: PROPEL 3 abstract (NEJM), ApproaCH and COACH abstracts, CANOPY hypochondroplasia abstract, both FDA labels, BioMarin Q3 and FY2025 releases, Ascendis Q3 and CHMP releases, BridgeBio Q3 release (4 Feb 2027 PDUFA), Tyra Q3 release, and the ClinicalTrials.gov records. Unverified: epidemiology figures (from memory); the Yuviwel USD sales figure (Q3 EUR 15.6M x 4 at an assumed 1.16 EUR/USD); the reference chart behind infigratinib's height z-score; the discontinuation counts in PROPEL 3 (the abstract gives only relatedness), so the draft's discontinuation metric was dropped; and the retinal/corneal safety statement, which rests on a company release. Cross-trial caveats: the three achondroplasia pivotal trials differ in age, baseline growth and statistical method; COACH has no placebo arm and its 2.74 cm per year gain is against matched navepegritide-alone controls, not placebo; ApproaCH is labelled Phase 2b in JAMA Pediatrics but Phase 2/3 on ClinicalTrials.gov; label age range (2 to 12) differs from the publication (2 to 11). The draft's TYRA-300 'end Q1 2027' sentinel guidance could not be confirmed and the November release says only 2027. Left out: RBM-007 (Ribomic; no achondroplasia trial found in the ClinicalTrials.gov listing), off-label growth hormone alone, and any failed competitor (none needed for read-across); SYSNAV and registry entries in the listing are not drugs. Corrected on 9 Dec 2026 from the Ascendis research (text only; no value changed): birth prevalence now from the 2020 meta-analysis, the COACH statistic named, the Yuviwel dollar sales worked out at the ECB rate, the Yuviwel label revision date, and the ABSK061 registry record marked stale. The \"2 navepegritide patients discontinued\" in ApproaCH stands: it does not contradict the absence of adverse events leading to discontinuation.",
  "_verified": true,
  "_phase2Sweep": {
   "date": "2026-11-27",

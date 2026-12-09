@@ -1,0 +1,1027 @@
+{
+ "ticker": "RLAY",
+ "name": "Relay Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://relaytx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. Every large holder files Schedule 13G (passive); no Schedule 13D appears in Relay's EDGAR filing list since 2025 (checked 9 Dec 2026). Relay keeps full worldwide rights to zovegalisib and RLY-8161; lirafugratinib has been licensed worldwide to Elevar Therapeutics (a US subsidiary of the Korean group HLB) since December 2024. Pfizer supplies atirmociclib, and palbociclib for the control arms, for the planned front-line trial and holds no rights. A shareholder's derivative suit over director pay (Delaware Chancery) has a settlement awaiting court approval.",
+ "profile": "clinical_stage",
+ "oneLiner": "Relay develops zovegalisib, a pill that blocks the mutant form of the PI3K-alpha enzyme and spares the normal one, for breast cancer with a PIK3CA mutation (Phase 3 against capivasertib, readout about mid-2028) and for vascular anomalies driven by the same mutation; its FGFR2 drug lirafugratinib was approved in bile-duct cancer on 23 Sep 2026 and is sold by a licensee.",
+ "whyOnList": "Researched in full on 9 Dec 2026 to replace the tracker's quick first-pass row. The shares rose from $7.92 at the end of November 2025 to $18.24 on 25 Nov 2026, a market value of $4.03B against $848.6M of cash, so the market pays about $3.19B for the drugs, nearly all of it for zovegalisib. The model values the drugs at $26M (the second-line, vascular and lirafugratinib lines are largely offset by the cost of the front-line trial) and the shares at $3.71 (-80% against the price), or $2.35 after overhead and the raise a launch needs. The price equals the model value only at about $7.3B of peak sales in second-line breast cancer against the $650M modelled, or at the analysts' published peaks with higher odds than the evidence supports. The next 18 months bring the vascular-anomalies update (14 Dec 2026), the start of the front-line Phase 3, full enrolment of the second-line Phase 3 and, about mid-2028, its readout.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Rare disease"
+ ],
+ "market": {
+  "price": 18.24,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 4030.3,
+  "sharesBasicM": 220.96,
+  "sharesDilutedM": 234.28,
+  "sharesNote": "Basic: 220,959,470 shares at 30 Oct 2026 (Q3 10-Q cover); $18.24 x 220.96M = $4,030M. No warrants, pre-funded warrants or preferred stock (10-Q notes). Diluted adds 2,767,255 unvested RSUs in full (30 Sep 2026) and 23,874,580 options (30 Sep 2026) by the treasury-stock method. The 10-Q gives no average exercise price; the latest are $10.18 on 25,148,617 options at 31 Mar 2026 (May 2026 prospectus) and $11.72 at 31 Dec 2025 (proxy). At $10.18 the options add 10.55M net shares (23,874,580 x $10.18 = $243.0M of proceeds buys back 13.32M shares at $18.24) and the diluted count is 234.28M; at $11.72 they add 8.53M and the count is 232.26M. I take the more dilutive 234.28M. Pooling the options at one average price overstates dilution slightly, because some vested options (averaging $15.84 at 31 Dec 2025) are probably above $18.24; the company does not give options by price range. At the mean analyst target of $28.25 the options add 15.27M net shares and the count is 239.00M. The $13.63 average in the August 2026 ATM prospectus covers only 11.9M options and does not reconcile with the 10-Q totals, so it is not used. No at-the-market sales were made in Q3 2026; whether any were made after 30 Sep 2026 is not known (the cover count rose 1,457,672 from 30 Sep to 30 Oct with no cause stated; any Q4 sales would first appear in the 2026 10-K). Not counted: about $300M of capacity left on the at-the-market programme and the 5% yearly evergreen on the 2020 stock plan.",
+  "cashUSDm": 848.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 4.8,
+  "debtNote": "No borrowings, notes or convertible debt; total liabilities were $82.7M at 30 Sep 2026, including $27.0M of operating lease liabilities, which the tracker leaves out of debt. Carried here as debt: the $4.8M owed to D. E. Shaw Research on the 23 Sep 2026 approval of lirafugratinib, accrued at 30 Sep 2026 and payable after that date (10-Q Note 9); it is taken off the value as debt rather than off the cash, so the cash figure stays the reported $848.6M. Restricted cash of $1.2M is not counted. Owed but not on the balance sheet: to D. E. Shaw Research, development and regulatory milestones of up to $7.3M per product for the first three products, sales milestones of up to $36.0M per product, a low single-digit royalty on sales of products Relay sells, and a low- to high-single-digit share of what Relay receives from licensees such as Elevar (all counted in the drug lines); to the former owners of ZebiAI, contingent milestones of up to $85.0M carried at $0 fair value since 2024 (the $100.0M earnout lapsed in 2024); how much of the $85.0M could still fall due is not stated, and none is counted.",
+  "quarterlyOpexUSDm": 90.2,
+  "runwayGuidance": "Q3 2026 release and 10-Q (4 Nov 2026): cash, cash equivalents and investments of $848.6M will fund operating expenses and capital spending into 2029. Every 2026 statement says into 2029, including those made after the May 2026 raise of $296.8M net. The 7 Dec 2026 release on the front-line Phase 3 (about 1,000 patients, start early 2027) gives no cash or runway statement, so the into-2029 guidance has not been restated since Relay chose to run and pay for that trial (Relay said in April 2026 it would sponsor and fund it). No guidance for spending or cash use is given. Operating cash use was $51.1M, $54.1M and $63.9M in the first three quarters of 2026 ($169.2M in nine months) and $235.5M in 2025.",
+  "ltmRevenueUSDm": 10.4,
+  "consensusPriceTargetUSD": 28.25,
+  "analystRatingSummary": "13 analysts (S&P Global data on stockanalysis.com, updated 8 Dec 2026): consensus Strong Buy; mean target $28.25, median $29, range $25 to $32. Latest named ratings: Canaccord Genuity Buy, $29 (8 Dec 2026); J.P. Morgan Buy (3 Dec 2026); JonesTrading Buy, $31 (2 Dec 2026); H.C. Wainwright Buy, $29 (9 Nov 2026); BofA Buy (5 Nov 2026). Published peak sales: J.P. Morgan about $4B in breast cancer and about $4.3B in vascular anomalies (initiation, 8 Jul 2026, secondary); BofA more than $1B for zovegalisib at a 65% chance of success (December 2024, secondary). Consensus revenue is $6.86M for 2026 and $10.59M for 2027; later years are behind a paywall."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. RLY-8161 (NRAS-selective inhibitor, Phase 1/2 since March 2026, no data), the mutant-selective TIE2 inhibitor (late preclinical) and the Fabry chaperone (no stage given) carry no value; their costs are in the spending estimate. The tracker gives no value to a technology platform as such (the Dynamo platform and its use of D. E. Shaw Research computing). Migoprotafib (returned by Genentech in January 2025) and RLY-5836 (deprioritised in 2024) are stopped. Tax: federal net operating losses of $923.9M at 31 Dec 2025 ($880.8M of them do not expire), state losses of $625.6M, federal research credits of $55.9M, state research credits of $29.9M and federal orphan drug credits of $17.0M (10-K Note 13); about 47M new shares issued in 2026 could limit their use under Section 382. The engine taxes every drug's profit at 21% and does not value tax losses or credits, so they are unvalued upside. No royalty interests, listed stakes or priority review vouchers found.",
+ "thesis": {
+  "bull": [
+   "At the Phase 3 dose (400 mg twice daily with food) zovegalisib with fulvestrant gave a median of 11.1 months without progression in 57 patients after a CDK4/6 inhibitor, the same in kinase-domain (11.2) and other (11.0) mutations, with a 43% confirmed response rate (52% in second line only) and 4 of 60 patients stopping for side effects; in the approved drugs' own trials capivasertib gave 7.3 months and alpelisib 11.0 months, most of those patients without a prior CDK4/6 inhibitor.",
+   "Sparing the normal enzyme shows in the side effects: Grade 3 high blood sugar was 3% at the earlier dose and 0% in the three-drug combination, against 33% Grade 3 and 3.9% Grade 4 on alpelisib's label, where 21% stopped treatment; the FDA granted breakthrough therapy designation for the Phase 3 population (3 Feb 2026).",
+   "The pathway is proven by three approved drugs that sell about $1.5B a year between them, and the class has been held back by tolerability: Piqray and Vijoice peaked at $505M in 2023 and fell, while Truqap reached about $0.85B to $0.93B a year within about two years.",
+   "Three uses from one wholly owned molecule: second-line breast cancer (Phase 3, enrolment complete mid-2027), front-line breast cancer (a roughly 1,000-patient Phase 3 to start early 2027, with Pfizer supplying the CDK4 drug) and PIK3CA-driven vascular anomalies, where 62% to 69% of patients at 100 or 300 mg had a 20% or larger fall in lesion volume against 27% for alpelisib in its accelerated approval.",
+   "$848.6M of cash, no debt, guidance into 2029, and a first approved medicine (lirafugratinib, 23 Sep 2026) that brings royalties and up to $485M of further milestones with no development cost to Relay (D. E. Shaw Research takes a low- to high-single-digit share of what Relay receives, and $4.8M is owed to it on the approval)."
+  ],
+  "bear": [
+   "All the zovegalisib evidence comes from single-arm cohorts compared across trials; the Phase 3 must beat an approved active drug (capivasertib) head to head, and the company calls capivasertib the bar to beat. A miss leaves no route in second-line breast cancer.",
+   "The field is crowded: Lilly's mutant-selective tersolisib is already dosing in a front-line Phase 3, Novartis paid $2B up front for SNV4818, gedatolisib beat alpelisib with a hazard ratio of 0.50 and is reported to have filed in PIK3CA-mutant disease, and oral oestrogen-receptor drugs take patients with ESR1 mutations.",
+   "The front-line Phase 3 of about 1,000 patients will be paid for by Relay; the FDA discussed the design rather than agreed it, the combination partner atirmociclib is itself unapproved, and the comparable front-line trial of an oral oestrogen-receptor drug (SERENA-4) failed. Results are unlikely before about 2030 to 2031.",
+   "In vascular anomalies the higher dose was dropped because 70% of patients needed dose cuts (36% at 300 mg), only 20 patients were evaluable, the accelerated-approval path is not agreed, and alpelisib's own confirmatory trial reported 17% and 23% response rates at week 48 with its accelerated approval still unconverted.",
+   "Relay has never sold a drug; breast cancer needs a large sales force, and on these inputs the company needs about $620M more before it can fund itself. A Medicare negotiated price would apply about nine years after approval, about 2038 to 2039, before the 2041 patent expiry.",
+   "Lirafugratinib is a small market in the hands of a first-time seller: the rival pemigatinib sells under $100M a year, and the royalty tiers (up to the low teens) and milestone triggers are not disclosed."
+  ],
+  "keyDebate": "Is zovegalisib a better-tolerated member of a class that sells about $1.5B a year, taking 40% of the second-line patients who are given such a drug (about $0.65B at peak on this record's count) with smaller front-line and vascular uses, or a multi-billion-dollar franchise across two breast cancer lines and vascular anomalies (J.P. Morgan about $4B plus $4.3B)? The model takes the first at a 48% chance of approval; the share price needs about $7.3B of second-line peak sales on the model's odds, or the analysts' peaks with odds well above the evidence."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-14",
+   "windowEnd": "2026-12-14",
+   "dateLabel": "14 Dec 2026 (ASH, oral presentation, Abstract 878)",
+   "certainty": "fixed",
+   "event": "Updated ReInspire Part 1 results for zovegalisib in PIK3CA-driven vascular anomalies at the ASH annual meeting, with a company call and a regulatory update the same day (after the research date; not anticipated in the model)",
+   "assetId": "zovegalisib-vascular-anomalies",
+   "type": "Medical meeting",
+   "importance": "high",
+   "posPct": 57,
+   "winLooksLike": "Response rates at 300 mg twice daily or 400 mg once daily holding near the 62% to 69% seen at cut-off, with responses deepening on later scans and dose reductions below the 36% seen at 300 mg; and a stated FDA view that a single-arm, pooled study of PROS and lymphatic malformations with volumetric response can support accelerated approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "December 2026 (Elevar's plan, reported in trade press)",
+   "certainty": "guided",
+   "event": "US launch of Lyrfigtu (lirafugratinib) by Elevar Therapeutics in previously treated FGFR2 fusion cholangiocarcinoma (the launch plan comes from Korean trade press, a secondary source)",
+   "assetId": "lirafugratinib-cholangiocarcinoma",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Drug available through specialty pharmacy with payer coverage in place by early 2027, and a list price at or above pemigatinib's.",
+   "sourceUrl": "https://mbiz.heraldcorp.com/article/10951188"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "Early 2027 (guided)",
+   "certainty": "guided",
+   "event": "Start of the front-line Phase 3 of zovegalisib with atirmociclib and endocrine therapy (two portions: 640 endocrine-sensitive and 360 endocrine-resistant patients, each against a CDK4/6 inhibitor with endocrine therapy; Relay said on 27 Apr 2026 that it will sponsor and fund it)",
+   "assetId": "zovegalisib-1l-breast-cancer",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed on time, a registry record with the design as discussed with the FDA, and a cost or runway statement that shows the trial is funded.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated from the 26 Feb 2026 date of last year's results)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and 10-K: first cash and runway statement since the decision to fund the front-line Phase 3, at-the-market sales in Q4 2026, option prices by range",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Runway still stated into 2029 or later with the front-line trial included, and no at-the-market sales below the 25 Nov 2026 price.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447250/rlay-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided in the May 2026 slide deck)",
+   "certainty": "guided",
+   "event": "ReInspire Phase 1/2 data in vascular anomalies at the expansion doses (300 mg twice daily and 400 mg once daily), including children",
+   "assetId": "zovegalisib-vascular-anomalies",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Volumetric response above 50% at the chosen dose in a larger group, with the lower confidence bound above the 15% management has named, few dose cuts and no Grade 3 high blood sugar in children.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526229770/rlay-ex99_2.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; 1H 2027 in the August 2026 release)",
+   "certainty": "guided",
+   "event": "Update on the three-drug combination (zovegalisib, atirmociclib, endocrine therapy) from ReDiscover, with the first progression-free survival estimate",
+   "assetId": "zovegalisib-1l-breast-cancer",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 57,
+   "winLooksLike": "A median progression-free survival of a year or more in these mostly second- and third-line patients, response near the 44% reported, and Grade 3 or worse side effects no higher than the 40% seen, mostly neutropenia from atirmociclib.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "ReDiscover-2 (zovegalisib with fulvestrant against capivasertib with fulvestrant, 540 patients) completes enrolment",
+   "assetId": "zovegalisib-2l-breast-cancer",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Enrolment closed by mid-2027 as guided, with a stated timing for the primary analysis; a machine-written summary of a management call says no interim analysis is planned (secondary, unconfirmed).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447250/rlay-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Mid-2027 to mid-2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise or at-the-market sales to fund the front-line Phase 3 and a launch (on my inputs about $620M is needed before the company funds itself; about $300M is left on the at-the-market programme)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Money raised at or above today's price, or a partner outside the US paying for rights up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447294/rlay-20260930.htm"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to early 2028 (my estimate from a September 2026 filing and a normal EU review)",
+   "certainty": "estimated",
+   "event": "EU decision on lirafugratinib in FGFR2 fusion cholangiocarcinoma (Elevar's marketing application was reported in September 2026; no CHMP date found)",
+   "assetId": "lirafugratinib-cholangiocarcinoma",
+   "type": "Regulatory decision",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "A positive CHMP opinion and an EU approval milestone paid to Relay (milestone triggers are not disclosed).",
+   "sourceUrl": "https://www.onclive.com/view/european-approval-is-sought-for-lirafugratinib-in-fgfr2-altered-metastatic-cholangiocarcinoma"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Primary completion 30 Apr 2028 (registry estimate); topline about mid-2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "ReDiscover-2 primary analysis: progression-free survival by blinded central review in all patients and in those with kinase-domain mutations, zovegalisib with fulvestrant against capivasertib with fulvestrant",
+   "assetId": "zovegalisib-2l-breast-cancer",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 52,
+   "winLooksLike": "A statistically significant gain in progression-free survival in all patients or the kinase-domain group, or both (the success rule has not been disclosed), with a hazard ratio near 0.6 or better (a median near the 11 months seen in Phase 1/2 against the 5.5 to 7.3 months capivasertib has shown), fewer discontinuations than capivasertib, and no worsening trend in overall survival.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06982521"
+  }
+ ],
+ "assets": [
+  {
+   "id": "zovegalisib-2l-breast-cancer",
+   "drug": "zovegalisib",
+   "brand": "none yet",
+   "codes": "RLY-2608",
+   "indication": "HR-positive, HER2-negative advanced breast cancer with a PIK3CA mutation after a CDK4/6 inhibitor (second line), with fulvestrant",
+   "modality": "small molecule",
+   "target": "PI3K-alpha (mutant PIK3CA)",
+   "mechanism": "An oral allosteric inhibitor of PI3K-alpha that binds the mutant forms of the enzyme, in the kinase domain and elsewhere, in preference to the normal enzyme. The approved drugs of this pathway block the normal enzyme too, which disturbs insulin signalling and causes high blood sugar, rash and diarrhoea; sparing it is meant to allow a full dose with fewer of those effects.",
+   "stage": "Phase 3",
+   "stageDetail": "ReDiscover-2 (NCT06982521), a global open-label randomised Phase 3 of about 540 patients, zovegalisib 400 mg twice daily with food plus fulvestrant against capivasertib plus fulvestrant, began in 2025 (registry start 26 Aug 2025) and is recruiting at 254 sites. The company expects enrolment to complete in mid-2027; the registry gives a primary completion of 30 Apr 2028. No filing date has been given, and no statement was found that the FDA agreed the design or that one trial is enough for approval; the FDA has said a companion diagnostic will be needed. The supporting data come from the Phase 1/2 ReDiscover trial (NCT05216432).",
+   "designations": "Breakthrough therapy designation for zovegalisib with fulvestrant in adults with PIK3CA-mutant HR-positive, HER2-negative advanced breast cancer after a CDK4/6 inhibitor (announced 3 Feb 2026). No orphan designation (not applicable) and no separate fast track grant found.",
+   "rights": "Wholly owned worldwide; no partner or option in any territory. Relay has sole ownership of the zovegalisib patent estate except a co-owned composition-of-matter family shared with D. E. Shaw Research. Owed to D. E. Shaw Research (the PI3K programme is a Category 1 target): development and regulatory milestones of up to $7.3M per product for the first three products, sales milestones of up to $36.0M per product, and a low single-digit royalty on worldwide net sales for 12 years from first sale or to the end of regulatory exclusivity, whichever is later.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "My estimate, corrected from 44% to 42% by the second check. Relay has hired a head of commercial and keeps all rights, so I model it as selling in the US itself; it has never sold a drug and has stated no plan outside the US, so I assume sales there go through a licensee or distributor. US sales (about 62% of the total on the peak build) at 57%, a little below the tracker's 55% to 65% range for an owned oncology drug, because a first launch in breast cancer needs a large field force against AstraZeneca, Novartis, Roche and Lilly, plus sales outside the US (about 38%) at about 25% (royalty and supply economics, or own sales at lower prices) = about 45%; less about 2 points for the low single-digit D. E. Shaw Research royalty (rate not disclosed; 2% assumed) and about half a point for its sales milestones of up to $36.0M : 0.62 x 57 + 0.38 x 25 - 2.5 = 42.3, entered as 42% (the first draft rounded the same sum to 44%). With 25% added for sales outside the US in place of 60%, the US share would be about 80% and the margin about 48%. The tracker's Celcuity record uses 46% for gedatolisib (60% for an owned oncology drug less a Pfizer royalty of about 13% and Pfizer milestones) and Olema's uses 50% to 55% for palazestrant; both assume the company sells worldwide on its own account, which I do not assume here for a company with no sales organisation. The D. E. Shaw Research development milestone is in the remaining cost, not the margin.",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "Cut from $850M to $650M by the second check on 9 Dec 2026, which rebuilt it from patients; not consensus. US: no source gives the number of patients reaching second line after a CDK4/6 inhibitor (the market file searched and found none). I take about 37,000 a year, the figure Celcuity cites and the tracker's Celcuity record uses (the first draft took 33,000, between that and Olema's assumed 30,000): about 45,000 start first-line treatment for metastatic HR-positive, HER2-negative disease (an assumption, against about 225,700 new HR-positive, HER2-negative cases a year: 321,910 x 70.1%, SEER and the American Cancer Society), less about 17% lost before second line (Canadian real-world cohort). About 40% carry a PIK3CA mutation (Relay, Lilly, Novartis) = 14,800; about 80% tested by the mid-2030s (the only published rate, 31.8% in Canada from 2015 to 2022, is old and from before three drugs needed the test) = about 11,800; about 20% not eligible (AKT or PTEN co-alterations, which the Phase 3 excludes, uncontrolled diabetes, and a PI3K-alpha drug already given in first line, such as inavolisib or tersolisib) = about 9,500. Some of these get an oral oestrogen-receptor drug (ESR1 mutations reach 59% by third line), everolimus, chemotherapy or an antibody-drug conjugate; about 55% are given a drug of this class = about 5,200, and 40% of those take zovegalisib if it beats capivasertib = about 2,100 starts a year. Time on treatment about 0.9 years (median 11.1 months without progression in 57 patients at the Phase 3 dose, single-arm) at about $215,000 net a year (ICER's net estimates: Truqap $186,658, Itovebi $259,038) = about $400M in the United States. Outside the US: Europe's five largest markets and Japan have more new cases than the US but prices about half and slower uptake; 60% of US sales is added (about $240M). That is the less well supported figure: inavolisib sells 79% to 89% of its total in the United States and the tracker's Celcuity record adds 20% to 25%; with 25% added the peak would be about $500M. Total about $650M. The first draft's $850M gave 65% of eligible patients a drug of the class, half the class to zovegalisib as the fifth entrant, the class growing to $1.5B and 15% more for later lines; those were assumptions. The class sells about $1.1B to $1.3B worldwide today, and the tracker's Celcuity record already places $850M of gedatolisib in the same PIK3CA-mutant second-line patients, so the two records together claimed more than the class sells. Why the class has sold what it has: alpelisib caused Grade 3 or 4 high blood sugar in about 37% and 21% stopped, so Piqray and Vijoice together peaked at $505M (2023) and fell to $382M (2025); Truqap, with diarrhoea in 72% and skin reactions in 58% of 355 patients on its label but little high blood sugar, reached $728M in 2025 and $641M in nine months of 2026, and AstraZeneca says it has reached peak US share in second line; Itovebi (first line only) sold CHF 163M in nine months of 2026. A drug that spares the normal enzyme can widen use as well as take share, but most of its sales would come from the existing drugs. Range: $0.3B (a narrow win, or a loss of share to gedatolisib and later mutant-selective drugs) to $1.1B (a clear win on progression-free survival and tolerability in a growing class), the commercial reviewer's figures; the first draft gave $0.4B to $1.4B. Published figures: J.P. Morgan about $4B for zovegalisib in breast cancer, both lines (8 Jul 2026, secondary); BofA more than $1B for the drug (December 2024, secondary). About $4B would need zovegalisib to lead first line (roughly 30% or more of about 13,000 tested US patients for about two years at about $250,000) and to dominate second line; about $1B would need about 70% of the second-line class, or half of it plus a modest first-line business. No consensus revenue past 2027 was found (the tracker's first-pass row carried warehouse consensus of $560M for 2030 and $1.8B for 2032 for the whole company, source not named and not verified).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.6,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "The composition-of-matter family co-owned with D. E. Shaw Research is granted in the US, Japan, Korea, Chile and Eurasia and pending elsewhere; pending applications would expire in 2041 before any extension, and Relay's own later filings (isotopologues, methods, solid forms, manufacturing) in 2042. The number and expiry of the granted US patent were not found; I assume it belongs to the 2041 family. A patent term extension of up to five years, capped at 14 years from approval, could reach about 2043 to 2046. Medicare negotiation: a small molecule approved about mid-2029 would be eligible after seven years and carry a negotiated price from about the ninth year, about 2038 to 2039, before the patent expires; the EPIC Act, which would extend this to 13 years, has not passed. I set loss of exclusivity at 2041: the patent date without extension, as a middle course between a possible extension and the Medicare price on about half of US sales from about 2038.6. With exclusivity two years shorter (2039) on all three zovegalisib lines the value is $3.36 a share ($2.06 after costs). The second check kept 2041: the tracker's peer records keep the patent date, which is lenient where a Medicare price would apply from about the ninth year after approval. Timeline: enrolment complete mid-2027, primary completion 30 Apr 2028 (registry), topline about mid-2028, filing about the end of 2028 (my estimate; no filing date found), and approval about eight months later on a priority review, which breakthrough designation makes likely but does not guarantee = launch about 2029.6. A standard review would put it about 2029.9.",
+   "remainingDevCostUSDm": 330,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 52,
+   "posApprovalPct": 48,
+   "posBaseRatePct": 48,
+   "posRationale": "Set by the second check on 9 Dec 2026 (the first draft had 55%, built from the rules file's generic 60% for Phase 3; the base-rate field now carries 48%, as the peer records' fields carry the oncology base their rationale starts from). Base 48%, the figure the tracker's peer records use for a cancer drug in Phase 3 (CELC 48, BCAX 48, IMRX 45, ORIC 47). Up 5 points: the pathway is proven by three approved drugs (alpelisib, capivasertib, inavolisib), the trial enrols a group defined by a marker, and the Phase 1/2 results at the Phase 3 dose (11.1 months without progression, 43% response, few stopping for side effects) sit above what capivasertib has shown after a CDK4/6 inhibitor. Up 3 points for the breakthrough therapy designation granted for the Phase 3 population: this is this record's judgment, since the rules file gives no credit for a designation as such. Down 5 points: no controlled data of its own; all the evidence is from studies with no control arm, set against other drugs' trials in which patients had different prior treatment and follow-up (the company itself warns against these comparisons), and the 11.1-month median has a wide confidence interval (7.3 to 13.0) on 57 patients. Down 3 points: the Phase 3 is open-label and compares the drug with an approved active drug, not a placebo. Its primary endpoint is progression-free survival in all patients and in those with kinase-domain mutations; how the two analyses combine, and any hazard-ratio assumption, power or FDA agreement on the design, have not been disclosed. A miss leaves no route in this use. Net 48%: a positive readout at 52% (the next decisive event, the ReDiscover-2 primary analysis about mid-2028), then approval at about 92% given breakthrough status and an approved class (0.52 x 0.92 = 48%). The risk of a win that changes little in practice is carried in the peak, not here.",
+   "keyTrial": "ReDiscover-2 (NCT06982521): global, open-label, randomised 1:1 Phase 3, about 540 patients with PIK3CA-mutant HR-positive, HER2-negative advanced breast cancer after exactly one CDK4/6 inhibitor and no more than two endocrine lines; zovegalisib 400 mg twice daily with food plus fulvestrant against capivasertib 400 mg twice daily (four days on, three off) plus fulvestrant; primary endpoint progression-free survival by blinded central review in all patients and in those with kinase-domain mutations; key secondary overall survival; excludes AKT or PTEN alterations, earlier PI3K, AKT or mTOR drugs and HbA1c of 7.0% or more; stratified by mutation type, visceral disease and region. Supporting: ReDiscover (NCT05216432), Phase 1/2, 930 patients planned.",
+   "efficacy": "ReDiscover, 400 mg twice daily with food plus fulvestrant (cut-off 13 Jan 2026, ESMO Targeted Anticancer Therapies, 16 Mar 2026): 60 treated, 57 evaluable, all after a CDK4/6 inhibitor, median follow-up 12.0 months; median progression-free survival 11.1 months (95% CI 7.3 to 13.0), 11.2 months with kinase-domain mutations (n=33) and 11.0 months with others (n=24); confirmed response 43% (15/35 with measurable disease), 52% in second line only (11/21). Earlier dose, 600 mg twice daily fasted (SABCS 2025, cut-off 15 Oct 2025, 52 evaluable): 10.3 months overall, 11.4 months in second line; response 39%, 47% in second line; 8.8 months with an ESR1 mutation. For comparison, in their own randomised trials: capivasertib 7.3 against 3.1 months (CAPItello-291, altered population, few after a CDK4/6 inhibitor); alpelisib 11.0 against 5.7 months (SOLAR-1, few after a CDK4/6 inhibitor) and 5.6 months as the control in VIKTORIA-1 (all after a CDK4/6 inhibitor); gedatolisib triplet 11.1 and doublet 11.3 months in VIKTORIA-1. Relay cites about 5.5 months for capivasertib after a CDK4/6 inhibitor from its own slide; the source of that figure was not traced.",
+   "safety": "At 400 mg with food: side effects mainly low grade; high blood sugar mostly Grade 1 with limited Grade 2 or 3, mostly in patients pre-diabetic at entry; no Grade 4 or 5 high blood sugar; 4 of 60 (6.7%) stopped for treatment-related events. Rates of rash, diarrhoea, stomatitis and dose reductions were not published for this cohort. At 600 mg fasted (64 patients): Grade 3 high blood sugar 3%, any Grade 3 treatment-related event 36%, two discontinuations. Against the approved drugs' labels: alpelisib high blood sugar 65% (Grade 3 33%, Grade 4 3.9%), rash 52%, 21% stopped; capivasertib diarrhoea 72% (Grade 3 or 4 9%) and skin reactions 58% (17%) in 355 patients, 10% stopped (label revised September 2026); inavolisib raised fasting glucose 85% (Grade 3 or 4 12%). A Cancer Discovery study (November 2026) of 32 patients on zovegalisib or tersolisib found secondary PIK3CA mutations at the drugs' binding pocket as a route of resistance.",
+   "evidenceGaps": "No randomised data. Not disclosed for the Phase 3 dose: rates of high blood sugar by grade, rash, diarrhoea, stomatitis and dose reductions. No hazard-ratio assumption, power, interim analysis plan or success rule across the two primary analyses for ReDiscover-2. No statement that the FDA agreed the design or that one trial suffices; no filing date; no plan outside the US. The granted US patent's expiry was not found. No named-source count of second-line PIK3CA-mutant patients in the US, Europe or Japan and no US testing rate.",
+   "nextCatalyst": "Enrolment complete mid-2027 (guided); primary analysis about mid-2028 (registry primary completion 30 Apr 2028).",
+   "competition": "Approved in this line: Truqap (capivasertib, AstraZeneca; PIK3CA, AKT1 or PTEN alterations; $728M in 2025, $641M in nine months of 2026, at peak US share in second line by AstraZeneca's account) and Piqray (alpelisib, Novartis; with Vijoice $382M in 2025). Itovebi (inavolisib, Roche) is approved with palbociclib and fulvestrant in endocrine-resistant first line and shrinks the pool of patients new to the pathway in second line. Gedatolisib (Celcuity, a weekly infusion) was approved on 14 Jul 2026 for tumours without a PIK3CA mutation and beat alpelisib in PIK3CA-mutant disease (hazard ratio 0.50); its filing there is reported to carry a goal date of 25 Jun 2027 (search snippet, unverified), so it would reach this line about two years before zovegalisib. Other mutant-selective inhibitors: tersolisib (Lilly, from Scorpion; in a front-line Phase 3, PIKALO-2, dosing since 2026, and so ahead of Relay's front-line trial; no second-line Phase 3 found, so ReDiscover-2 should read out first in this line), SNV4818 (Novartis, bought for $2B up front in March 2026, Phase 1/2) and OKI-219 (OnKure, reportedly deprioritised). Oral oestrogen-receptor drugs compete for the same line in ESR1-mutant disease: elacestrant, imlunestrant (also with abemaciclib), vepdegestrant, camizestrant and giredestrant (goal date 18 Dec 2026 in advanced disease); elacestrant with capivasertib is reported to have given 10.9 months in ESR1-mutant, PIK3CA-pathway-altered patients (ELEVATE, non-randomised, 8 Dec 2026; from a search snippet, not opened, so secondary).",
+   "categoryName": "PI3K-alpha pathway inhibitors in HR-positive breast cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Truqap (capivasertib), Piqray (alpelisib), Itovebi (inavolisib), gedatolisib (Celcuity), tersolisib (Lilly), SNV4818 (Novartis), OKI-219 (OnKure), oral oestrogen-receptor drugs (elacestrant, imlunestrant, vepdegestrant, camizestrant, giredestrant).",
+   "risks": [
+    "ReDiscover-2 fails to show superiority over capivasertib on progression-free survival (analysed in all patients and in the kinase-domain group; the success rule is not disclosed); a miss leaves no route in this use",
+    "A narrow win that does not change practice against an established, now familiar drug with AstraZeneca's sales force behind it",
+    "Gedatolisib, tersolisib or SNV4818 reach patients first or with stronger data, and first-line PI3K-alpha use shrinks the second-line pool",
+    "A first launch by a company with no sales organisation, and no plan yet outside the US",
+    "Medicare negotiation from about 2038 and a granted US patent whose expiry is not disclosed"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06982521 (ReDiscover-2)",
+     "date": "2026.11.05",
+     "url": "https://clinicaltrials.gov/study/NCT06982521"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05216432 (ReDiscover)",
+     "date": "2025.09.22",
+     "url": "https://clinicaltrials.gov/study/NCT05216432"
+    },
+    {
+     "name": "Relay release: data at the Phase 3 dose, ESMO Targeted Anticancer Therapies (8-K exhibit)",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526107312/rlay-ex99_1.htm"
+    },
+    {
+     "name": "Relay release: breakthrough therapy designation (8-K exhibit)",
+     "date": "2026.02.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526034422/rlay-ex99_1.htm"
+    },
+    {
+     "name": "Relay 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526076739/rlay-20251231.htm"
+    },
+    {
+     "name": "Relay Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447250/rlay-ex99_1.htm"
+    },
+    {
+     "name": "CancerNetwork: TIP125, ReDiscover-2 trial in progress",
+     "date": "2026.05.08",
+     "url": "https://www.cancernetwork.com/view/tip125-rediscover-2-a-phase-3-study-of-zovegalisib-rly-2608-fulvestrant-versus-capivasertib-fulvestrant-as-treatment-for-locally-advanced-or-metastatic-pik3ca-mutant-hr-her2--breast-cancer-following-recurrence-or-progression-on-or-after-treatment-with-a-cdk4-6-inhibitor-trial-in-progress-"
+    },
+    {
+     "name": "Investing.com: Relay at the Wells Fargo conference (secondary)",
+     "date": "2026.09.08",
+     "url": "https://ca.investing.com/news/stock-market-news/relay-therapeutics-at-wells-fargo-conference-pipeline-nears-key-tests-93CH-4831325"
+    },
+    {
+     "name": "Truqap (capivasertib) US label (DailyMed)",
+     "date": "2026.10.30",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d698c106-2322-401e-b738-cbd83c843ecf"
+    },
+    {
+     "name": "Piqray (alpelisib) US label (DailyMed)",
+     "date": "2026.11.05",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b"
+    },
+    {
+     "name": "Itovebi (inavolisib) US label (DailyMed)",
+     "date": "2026.04.28",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5de59f5b-e5db-410f-b692-658686ef4107"
+    },
+    {
+     "name": "AstraZeneca nine-month 2026 results (Truqap sales)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm"
+    },
+    {
+     "name": "AstraZeneca full-year 2025 results (Truqap sales)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426001073/a3234s.htm"
+    },
+    {
+     "name": "Novartis Q4 and full-year 2025 report (Piqray and Vijoice sales)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-99_2.htm"
+    },
+    {
+     "name": "Roche nine-month 2026 appendix tables (Itovebi sales; hosted copy)",
+     "date": "2026.10.22",
+     "url": "https://via.ritzau.dk/files/90446/15240075/582398/en"
+    },
+    {
+     "name": "ICER 2026 Launch Price and Access Report (list and net prices)",
+     "date": "2026.10.01",
+     "url": "https://icer.org/wp-content/uploads/2026/10/ICER_2026_Launch-Price-and-Access-Final-Report_ForPublication-1.pdf"
+    },
+    {
+     "name": "SEER Cancer Stat Facts: female breast cancer subtypes",
+     "date": "2026.12.09",
+     "url": "https://seer.cancer.gov/statfacts/html/breast-subtypes.html"
+    },
+    {
+     "name": "Gambaro et al., HER2- TRENDS real-world cohort (lines of therapy, testing), Adv Ther",
+     "date": "2026.03.10",
+     "url": "https://doi.org/10.1007/s12325-026-03545-z"
+    },
+    {
+     "name": "Targeted Oncology: VIKTORIA-1 PIK3CA-mutant cohort results (gedatolisib)",
+     "date": "2026.06.02",
+     "url": "https://www.targetedonc.com/view/gedatolisib-combinations-double-pfs-in-pik3ca-mutant-breast-cancer"
+    },
+    {
+     "name": "Lilly release: SABCS 2026 data, tersolisib and PIKALO-2 (Finviz copy)",
+     "date": "2026.11.23",
+     "url": "https://finviz.com/news/426490/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium"
+    },
+    {
+     "name": "Novartis release: acquisition of SNV4818",
+     "date": "2026.03.20",
+     "url": "https://www.novartis.com/news/media-releases/novartis-agrees-acquire-pan-mutant-selective-pi3ka-inhibitor-strengthening-its-breast-cancer-pipeline"
+    },
+    {
+     "name": "Investing.com: J.P. Morgan initiation with peak-sales estimates (secondary)",
+     "date": "2026.07.08",
+     "url": "https://www.investing.com/news/analyst-ratings/jpmorgan-initiates-relay-therapeutics-stock-coverage-with-overweight-rating-93CH-4780785"
+    },
+    {
+     "name": "EurekAlert: Cancer Discovery study of resistance to mutant-selective PI3K-alpha inhibitors",
+     "date": "2026.11.23",
+     "url": "https://www.eurekalert.org/news-releases/1152813"
+    }
+   ]
+  },
+  {
+   "id": "zovegalisib-1l-breast-cancer",
+   "drug": "zovegalisib",
+   "brand": "none yet",
+   "codes": "RLY-2608",
+   "indication": "HR-positive, HER2-negative advanced breast cancer with a PIK3CA mutation in first line, endocrine-sensitive and endocrine-resistant, with atirmociclib and endocrine therapy",
+   "modality": "small molecule",
+   "target": "PI3K-alpha (mutant PIK3CA), with CDK4 (atirmociclib, Pfizer)",
+   "mechanism": "The same mutant-selective PI3K-alpha inhibitor given with atirmociclib, Pfizer's CDK4-selective inhibitor, and an aromatase inhibitor or fulvestrant. Atirmociclib raises zovegalisib exposure about 2.5-fold, so the proposed Phase 3 dose of zovegalisib is 150 mg twice daily.",
+   "stage": "Phase 2",
+   "stageDetail": "Today the evidence is the three-drug cohorts of the Phase 1/2 ReDiscover trial (69 enrolled, 62 at or below the proposed Phase 3 dose, all after a CDK4/6 inhibitor). After an FDA meeting the company announced on 7 Dec 2026 a Phase 3 with two first-line portions (640 endocrine-sensitive patients, zovegalisib with atirmociclib and an aromatase inhibitor against a CDK4/6 inhibitor of the investigator's choice with an aromatase inhibitor; 360 endocrine-resistant patients, with fulvestrant against a CDK4/6 inhibitor with fulvestrant), primary endpoint progression-free survival and key secondary overall survival, to start in early 2027. Relay said on 27 Apr 2026 (Form 8-K) that it will sponsor and fund it; Pfizer supplies atirmociclib for the experimental arms and palbociclib for the control arms, so another CDK4/6 inhibitor chosen by an investigator would be bought. The release says the design was discussed with the FDA, not that it was agreed; there is no special protocol assessment and no registry record yet. The stage is set at Phase 2 because the Phase 3 has not started.",
+   "designations": "None for this use.",
+   "rights": "Wholly owned; Pfizer supplies drug under a clinical trial collaboration and supply agreement (June 2024) and holds no rights or payments that were disclosed. The same D. E. Shaw Research royalty and sales milestones apply to zovegalisib sales; its milestones per product are counted once, in the second-line line.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "The same 42% as the second-line line (corrected from 44% by the second check, on the same arithmetic), where the build-up is given (US sales by Relay, outside the US through a licensee, less about 2.5 points for D. E. Shaw Research). The same sales force would carry both uses, so the added sales could earn more; I have not counted that, because Relay sells only zovegalisib in a three-drug regimen and atirmociclib's owner sells its own drug.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "My estimate of the sales this line adds, net of the second-line use it would replace; the first draft's $750M, kept by the second check. US: about 40,000 patients a year start first-line treatment for metastatic HR-positive, HER2-negative disease (my estimate; the tracker's Celcuity record uses 45,000), about 40% with a PIK3CA mutation = 16,000, about 80% tested at that point = 12,800. Zovegalisib would be the third PI3K-alpha option in first line at best: inavolisib is already approved in endocrine-resistant first line (INAVO120, overall survival 34 against 27 months) and Lilly's tersolisib is already dosing in a first-line Phase 3; I take a 12% share at peak = about 1,540 starts a year, about 2 years on treatment (first-line regimens run a median of about two years) at about $180,000 net a year (below the second-line price, for a three-drug regimen sold beside another company's drug) = about $555M. Less the second-line use these patients would otherwise have had, now on the second check's second-line build: 55% given a drug of the class x 40% on zovegalisib = 22% of them, for about 0.9 years at $215,000 = about $65M (the first draft had about $85M). US net about $490M; outside the US about 60% of that (as for second line) = about $295M. That sums to about $780M; $750M, the first draft's figure, is kept. The commercial reviewer proposed $500M (about an 8% share), because inavolisib and tersolisib are ahead and the partner drug atirmociclib is unapproved. That was not taken: the 18% odds of approval already carry both risks, so the cut would count them twice; and at $500M the line would be negative even if approval were certain ($308M of discounted profit against $328M of discounted cost), which cannot describe a trial the company has just committed to pay for. With $500M the model value would be $3.59 a share ($2.25 after costs). The longer time on treatment is what makes first line worth having: each patient is worth about 1.9 times a second-line patient. Range: $0.3B (the endocrine-resistant portion only, behind inavolisib and tersolisib) to $1.5B (both portions positive with an overall survival gain and a 20% share). Published: J.P. Morgan's about $4B for breast cancer covers both lines (secondary).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "Same molecule and patents as the second-line line (2041 before any extension; granted US patent expiry not found); the Medicare price would follow the first approval of zovegalisib, about 2038.6, whatever the date of this use. Timeline, my estimate: Phase 3 start early 2027; about 1,000 patients enrolled by about the end of 2029 (ReDiscover-2 enrols 540 in about two years); the endocrine-resistant portion would read out about 2030 to 2031 and the endocrine-sensitive portion, against a control that runs about two years, about 2031; filing and approval about mid-2032 (2032.5 in the model, moved from 2032 by the second check for the two-year control and enrolment to about the end of 2029). Atirmociclib must also be approved for the combination to be sold.",
+   "remainingDevCostUSDm": 450,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 57,
+   "posApprovalPct": 18,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% (rnpv-daily-prompt.md), the stage as it stands today, since the Phase 3 has not started. Up: the pathway works in first line (inavolisib improved overall survival in endocrine-resistant first line), the three-drug cohort gave a 44% response rate (15/34) in patients who had already had a CDK4/6 inhibitor and a median of two earlier treatments, with 0% Grade 3 high blood sugar and 3% stopping zovegalisib, and the design follows an FDA meeting. Down: no progression-free survival estimate yet; the evidence is uncontrolled and in later-line patients, not the first-line patients the Phase 3 will enrol; the endocrine-sensitive portion must beat a CDK4/6 inhibitor with an aromatase inhibitor, a control that runs about two years and that an oral oestrogen-receptor drug failed to beat in SERENA-4; atirmociclib is itself unapproved, so approval needs two drugs; Grade 3 or worse side effects were 40%, mostly neutropenia; and the second-line Phase 3 has not yet read out. Net 18% (second check; the first draft had 22%): uncontrolled later-line evidence, no progression-free survival yet and an unapproved partner drug. Next decisive event: the triplet update with the first progression-free survival estimate in 2027, which I put at 57% to come out well (70% in the first draft, lowered with the odds of approval so that the odds of approval after a good update stay at about 31%); the 2L readout in 2028 matters as much.",
+   "keyTrial": "Planned Phase 3 (no registry number yet): two first-line portions, endocrine-sensitive (640 patients; zovegalisib + atirmociclib + aromatase inhibitor against investigator's-choice CDK4/6 inhibitor + aromatase inhibitor) and endocrine-resistant (360 patients; zovegalisib + atirmociclib + fulvestrant against CDK4/6 inhibitor + fulvestrant); primary endpoint progression-free survival, key secondary overall survival, in each portion; 1:1 in the April 2026 preliminary design; start early 2027. Supporting: ReDiscover (NCT05216432) three-drug cohorts.",
+   "efficacy": "Three-drug cohorts (cut-off 13 Apr 2026, released 27 Apr 2026): 69 enrolled, 62 at or below the proposed Phase 3 dose, all after a CDK4/6 inhibitor, median two earlier treatments, 63% with visceral disease; median follow-up 7.4 months. Confirmed response 44% (15/34 measurable), 44% in kinase-domain and in other mutations; tumour shrinkage in 85%; 77% still on study. Progression-free survival not yet mature. Relay cites 53% to 55% response for current first-line two-drug regimens, in a different, untreated population.",
+   "safety": "Three-drug cohorts (n=62): Grade 3 or worse treatment-related events 40%, mostly neutropenia, no febrile neutropenia; Grade 3 high blood sugar 0% (any grade 23%); diarrhoea 58% (Grade 3 or worse 7%), rash 34% (7%), fatigue 42%, nausea 26%, alopecia 24%; dose reductions for side effects 9.7%; zovegalisib stopped for side effects 3.2%. The 200 mg with 300 mg atirmociclib combination was dropped (n=7).",
+   "evidenceGaps": "No progression-free survival; no data in untreated first-line patients; no registry record, power or hazard-ratio assumption for the Phase 3; no FDA agreement stated; no cost estimate from the company; atirmociclib's own approval status and timeline (Pfizer) not covered in the fact files.",
+   "nextCatalyst": "Phase 3 start early 2027 (guided); three-drug update in 2027 (guided); Phase 3 results not before about 2030 to 2031 (my estimate).",
+   "competition": "Standard first line is a CDK4/6 inhibitor (ribociclib, abemaciclib, palbociclib) with endocrine therapy; Relay's management expects that to remain the control for about five years. Itovebi (inavolisib) with palbociclib and fulvestrant is approved in endocrine-resistant PIK3CA-mutant first line. Tersolisib (Lilly) is in a placebo-controlled first-line Phase 3 with a CDK4/6 inhibitor and endocrine therapy (PIKALO-2), dosing since 2026. Gedatolisib (Celcuity) is in a first-line Phase 3, VIKTORIA-2 (NCT06757634, recruiting since July 2025). Oral oestrogen-receptor drugs have failed in first line so far (SERENA-4); camizestrant is approved with a CDK4/6 inhibitor on ESR1 mutations found during first-line treatment (SERENA-6).",
+   "categoryName": "PI3K-alpha pathway inhibitors in HR-positive breast cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Itovebi (inavolisib) with palbociclib and fulvestrant, tersolisib (Lilly, PIKALO-2), gedatolisib (Celcuity), CDK4/6 inhibitors with endocrine therapy (Kisqali, Verzenio, Ibrance).",
+   "risks": [
+    "The endocrine-sensitive portion fails against a CDK4/6 inhibitor with an aromatase inhibitor, as the oestrogen-receptor drugs did",
+    "Atirmociclib is not approved, or Pfizer changes course",
+    "Tersolisib and inavolisib take first-line PIK3CA-mutant patients before about 2032",
+    "The trial costs more than estimated and Relay must raise money before the second-line readout"
+   ],
+   "sources": [
+    {
+     "name": "Relay release: FDA meeting and front-line Phase 3 design (8-K exhibit)",
+     "date": "2026.12.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm"
+    },
+    {
+     "name": "Relay release: three-drug combination data and front-line plan (8-K exhibit)",
+     "date": "2026.04.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526179404/rlay-ex99_1.htm"
+    },
+    {
+     "name": "Relay slide deck: three-drug combination data (8-K exhibit)",
+     "date": "2026.04.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526179404/rlay-ex99_2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05216432 (ReDiscover)",
+     "date": "2025.09.22",
+     "url": "https://clinicaltrials.gov/study/NCT05216432"
+    },
+    {
+     "name": "Itovebi (inavolisib) US label (DailyMed)",
+     "date": "2026.04.28",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5de59f5b-e5db-410f-b692-658686ef4107"
+    },
+    {
+     "name": "Lilly release: SABCS 2026 data, tersolisib and PIKALO-2 (Finviz copy)",
+     "date": "2026.11.23",
+     "url": "https://finviz.com/news/426490/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium"
+    },
+    {
+     "name": "AstraZeneca nine-month 2026 results (SERENA-4, Etcamah)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm"
+    },
+    {
+     "name": "RTTNews: Relay to launch front-line Phase 3 in early 2027",
+     "date": "2026.12.08",
+     "url": "https://www.rttnews.com/3721437/relay-rlay-to-launch-phase-3-trial-of-zovegalisib-triplet-in-breast-cancer-in-early-2027.aspx"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06757634 (VIKTORIA-2, gedatolisib first-line Phase 3; recruiting since 24 Jul 2025; read by the second check)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06757634"
+    }
+   ]
+  },
+  {
+   "id": "zovegalisib-vascular-anomalies",
+   "drug": "zovegalisib",
+   "brand": "none yet",
+   "codes": "RLY-2608",
+   "indication": "PIK3CA-driven vascular anomalies (PIK3CA-related overgrowth spectrum, lymphatic and venous malformations) in adults and children",
+   "modality": "small molecule",
+   "target": "PI3K-alpha (mutant PIK3CA)",
+   "mechanism": "The same mutant-selective PI3K-alpha inhibitor at lower doses, given to shrink overgrown and malformed tissue driven by a PIK3CA mutation present from birth in part of the body.",
+   "stage": "Phase 2",
+   "stageDetail": "ReInspire (NCT06789913; Phase 1/2 per the company, Phase 2 in the registry; about 277 patients): Part 1 randomised dose selection (results on 32 patients, cut-off 15 Apr 2026), Part 2 open-label basket expansion, Part 3 randomised placebo-controlled in adults and children aged 6 to under 18; registry primary completion July 2031. The 400 mg twice-daily dose was dropped because 70% of patients needed dose reductions; the expansion doses are 300 mg twice daily and 400 mg once daily. The company shows an accelerated-approval path on a pooled single-arm basket subject to FDA discussion; updated data and a regulatory update are due on 14 Dec 2026, after the research date, and are not anticipated here.",
+   "designations": "None found (AdisInsight lists no orphan designation; not confirmed by the company).",
+   "rights": "Wholly owned; the same D. E. Shaw Research royalty and sales milestones apply to zovegalisib sales and are counted per product once.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate. A rare-disease use sold to a few hundred vascular-anomaly centres and specialists needs a small sales force: US sales (about 70%) at about 62%, the middle of the tracker's owned-specialty range, plus sales outside the US (about 30%) at about 30% through a licensee = about 52%, less about 2 points for the D. E. Shaw Research royalty = 50%. If this use launched first, a breast cancer launch would share some costs; not counted.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "My estimate. Relay's figure of about 170,000 US patients mixes a yearly and a prevalent basis and counts everyone with the anomaly; its narrower commercial figure is about 15,000 US patients with moderate to severe PROS or lymphatic malformation (management, secondary). No count of diagnosed or treated patients was found. I take about 15% of the 15,000 on a systemic drug at peak (today alpelisib under accelerated approval and sirolimus off label; 72% of ReInspire patients had had one or both) = 2,250, and a 55% share for zovegalisib on its higher response rate = about 1,240 patients, with about 75% persistence on a chronic drug at doses where 23% to 36% needed reductions = about 930 patient-years, at about $280,000 net a year (Vijoice is about $36,000 a month at list per management, secondary and unverified; I allow about a quarter for discounts and doses not taken) = about $260M in the US. Outside the US about 40% of that (alpelisib has had an EU conditional approval since 15 Jul 2026) = about $100M. Total about $350M. Precedent: Vijoice sales are reported only with Piqray and could not be separated; its accelerated approval rests on 27% (10/37) volumetric response, and its confirmatory trial EPIK-P2 reported 16.7% (adults) and 23.2% (children) at week 48 with the accelerated approval still unconverted. Not relied on: a broker's $2.8B for this use (search snippet, unverified). Published: J.P. Morgan about $4.3B (secondary); management's illustration of 2,500 to 3,000 chronically treated patients at Vijoice-like prices, about $1B. Mine is lower because I count far fewer patients treated for years at a reduced price and dose, with topical sirolimus (Palvella, goal date 28 Feb 2027) taking part of the lymphatic malformations.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Same molecule and patents as the breast cancer lines (2041 before extension). If zovegalisib were approved only for rare diseases it would be excluded from Medicare negotiation under the 2025 law, but its breast cancer approval would come first or alongside, so the exclusion is unlikely to apply. Timeline, my estimate: if the FDA accepts a pooled single-arm basket for accelerated approval, data from Parts 1 and 2 in 2027 to 2028, filing about the end of 2028 and approval about 2029.5; if it wants the randomised Part 3 (registry primary completion July 2031), about 2032. The first draft took 2030.0 as between the two, but their midpoint is about 2030.75; the second check takes 2031, because the registry lists a randomised, double-blind, placebo-controlled Part 3 (volumetric response at week 24, primary completion July 2031) and the path without it has not been agreed.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 57,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% (rnpv-daily-prompt.md). Up, under the rule for a positive Phase 2 result (raise about halfway toward the Phase 3 rate): 62% to 69% volumetric response at 100 and 300 mg in 13 patients and 62% in patients who had had alpelisib or sirolimus, against 27% for alpelisib in its accelerated approval on the same endpoint; 95% had some shrinkage; symptoms improved in most; no discontinuations at the two lower doses; the FDA has approved a drug of this class in PROS on volumetric response. Down: 20 evaluable patients; dose reductions in 36% at 300 mg and 70% at 400 mg, which was dropped; the regulatory path is not agreed and pooling PROS with lymphatic malformations is untested; alpelisib's confirmatory trial gave weak week-48 results and its accelerated approval is unconverted, so the FDA may want the randomised Part 3. Net 35% (second check; the first draft applied the positive-Phase-2 rule in full for 40%): the result is treated as partly positive, 25% plus 10 points, because there are 20 evaluable patients in a dose-finding part with no control, dose reductions in 36% to 70%, no agreed path, and the confirmatory trial of alpelisib in the related conditions missed its response threshold. Next decisive event: the 14 Dec 2026 update and regulatory statement, which I put at 57% to show a path the FDA has endorsed (65% in the first draft, lowered with the odds of approval so that the odds of approval after a good update stay at about 61%).",
+   "keyTrial": "ReInspire (NCT06789913): Part 1 randomised dose selection in patients aged 12 and over (100, 300, 400 mg twice daily), stratified by prior alpelisib, with paediatric dose escalation at ages 6 to under 12 and 2 to under 6; Part 2 open-label basket expansion; Part 3 randomised placebo-controlled at the chosen doses, primary endpoint volumetric response (20% or more by blinded central MRI) at week 24. About 277 patients; start June 2025 (registry); primary completion July 2031.",
+   "efficacy": "Part 1 (cut-off 15 Apr 2026, released 19 May 2026): 32 randomised (22 PROS, 8 lymphatic, 2 venous malformation), 20 evaluable; volumetric response 60% (12/20) at cut-off, 65% with one later unconfirmed response; by dose 100 mg 29% to 43% (n=7), 300 mg 100% (6/6), 400 mg 57% (4/7); 100 and 300 mg together 62% to 69% (n=13); 62% (8/13) after prior alpelisib or sirolimus. All responses came at the first scan; 95% had some shrinkage; at week 12 89% improved on the investigator's global impression and 79% on the patient's.",
+   "safety": "At 100 and 300 mg (n=22): Grade 3 or worse treatment-related events 9%, dose reductions 23%, no discontinuations, no rash or stomatitis, no Grade 3 high blood sugar or diarrhoea. By dose: any treatment-related event 82%, 91%, 90% and Grade 3 or worse 0%, 18%, 20% (100, 300, 400 mg); high blood sugar 0%, 45%, 40% (one Grade 3 at 400 mg); dose reductions 9%, 36%, 70%. Alpelisib's Vijoice label lists high blood sugar in 12%, diarrhoea 16% and stomatitis 16%.",
+   "evidenceGaps": "20 evaluable patients, short follow-up; no data at 400 mg once daily; no paediatric data; no FDA statement on the endpoint or on pooling; no count of diagnosed or treated patients in any region; no Vijoice-only sales or primary price source; the ASH abstract text was not found.",
+   "nextCatalyst": "ASH oral presentation and regulatory update on 14 Dec 2026; Phase 1/2 data in 1H 2027 (May 2026 deck).",
+   "competition": "Vijoice (alpelisib, Novartis): US accelerated approval in severe PROS from age 2 (27% response), EU conditional approval 15 Jul 2026. Sirolimus is used off label. Palvella's topical QTORIN rapamycin for microcystic lymphatic malformations has a goal date of 28 Feb 2027 and a Phase 3 in venous malformations starting. Kaken has an oral PI3K-alpha inhibitor in development. Relay's own mutant-selective TIE2 inhibitor (preclinical) targets venous malformations.",
+   "categoryName": "PIK3CA-related overgrowth and vascular malformations",
+   "categoryArea": "Rare disease",
+   "categoryComparators": "Vijoice (alpelisib), sirolimus (off label), QTORIN rapamycin (Palvella), Kaken's PI3K-alpha inhibitor.",
+   "risks": [
+    "The FDA requires the randomised placebo-controlled Part 3, pushing approval to about 2032",
+    "Responses fade, or dose reductions at 300 mg limit long-term use in children",
+    "Pooling PROS with lymphatic malformations is refused and the label is narrow",
+    "Topical sirolimus takes the lymphatic malformation patients"
+   ],
+   "sources": [
+    {
+     "name": "Relay release: initial ReInspire data (8-K exhibit)",
+     "date": "2026.05.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526229770/rlay-ex99_1.htm"
+    },
+    {
+     "name": "Relay slide deck: ReInspire data and regulatory path (8-K exhibit)",
+     "date": "2026.05.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526229770/rlay-ex99_2.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06789913 (ReInspire)",
+     "date": "2026.11.19",
+     "url": "https://clinicaltrials.gov/study/NCT06789913"
+    },
+    {
+     "name": "Vijoice (alpelisib) US label (DailyMed)",
+     "date": "2026.10.29",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=638069a4-aee0-46c9-9e21-54ad449c163c"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04589650 (EPIK-P2, alpelisib confirmatory trial)",
+     "date": "2025.02.10",
+     "url": "https://clinicaltrials.gov/study/NCT04589650"
+    },
+    {
+     "name": "EMA EPAR: Vijoice (EU conditional approval)",
+     "date": "2026.12.09",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vijoice"
+    },
+    {
+     "name": "Palvella 8-K exhibit (QTORIN rapamycin goal date)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001583648/000119312526448594/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Relay release: FDA meeting, front-line Phase 3 and ASH presentation (8-K exhibit)",
+     "date": "2026.12.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm"
+    },
+    {
+     "name": "Investing.com: Relay at the Wells Fargo conference (secondary)",
+     "date": "2026.09.08",
+     "url": "https://ca.investing.com/news/stock-market-news/relay-therapeutics-at-wells-fargo-conference-pipeline-nears-key-tests-93CH-4831325"
+    }
+   ]
+  },
+  {
+   "id": "lirafugratinib-cholangiocarcinoma",
+   "drug": "lirafugratinib",
+   "brand": "Lyrfigtu",
+   "codes": "RLY-4008",
+   "indication": "Previously treated, unresectable locally advanced or metastatic cholangiocarcinoma with an FGFR2 fusion or other rearrangement (royalty to Relay; sold by Elevar Therapeutics)",
+   "modality": "small molecule",
+   "target": "FGFR2",
+   "mechanism": "An oral, once-daily FGFR2-selective inhibitor. Sparing FGFR1 shows as less high blood phosphate than the pan-FGFR drugs (21% against 88% to 93%), at the cost of more nail, skin and mouth toxicity.",
+   "stage": "Approved",
+   "stageDetail": "FDA approval on 23 Sep 2026 (NDA 220425; priority review, breakthrough and orphan designations), a regular approval with no accelerated-approval wording. Post-marketing requirements: a randomised trial of 70 mg against a lower dose (protocol due January and May 2027, completion November 2031), a drug-interaction study and a companion diagnostic. Elevar plans a US launch in December 2026 (trade press) and filed in the EU in September 2026; a Phase 2 in other FGFR2-altered tumours (ReFocus202, 30 patients) is running. Only the approved use is valued.",
+   "designations": "Breakthrough therapy, priority review and orphan designations in the US; EU orphan designation EU/3/22/2721 held by Elevar (the substance is named chemically; the link to lirafugratinib is unconfirmed).",
+   "rights": "Exclusively licensed worldwide to Elevar Therapeutics (agreement of 2 Dec 2024), which runs and pays for all development and sales and controls the patents; Relay keeps reversion rights if Elevar ends the licence. Relay has received $18.7M ($5.0M upfront, $3.7M for drug substance and materials, $10.0M of milestones) and is eligible for up to $485.0M of regulatory and commercial milestones and tiered royalties (10-Q for the quarter to 30 Sep 2026). The joint release of 3 Dec 2024 put the deal at up to $500M: up to $75M of upfront and regulatory milestone payments together, up to $425M of commercial milestones, and tiered royalties up to the low teens (its subtitle says up to double digits); it gives no separate upfront figure. The figures reconcile: $500M less the $5.0M upfront and the $10.0M of milestones received is $485.0M, so up to about $60M of regulatory milestones remains if those received were regulatory. The royalty tiers and the milestone triggers are not disclosed. The approval produced no Elevar payment in Q3 2026 and no receivable; whether it triggers a milestone is not known. Relay owes D. E. Shaw Research $4.8M for the approval (carried as debt) and a low- to high-single-digit share of what it receives from Elevar. Elevar is the US subsidiary of the Korean group HLB; it has no approved drug of its own yet (rivoceranib has had three complete response letters tied to manufacturing and a goal date of 9 Apr 2027), and its finances are not public.",
+   "econType": "royalty",
+   "netMarginPct": 9,
+   "econNote": "My assumption: 10% blended royalty on Elevar's sales, less about 0.5 point for D. E. Shaw Research's share of proceeds, about 9%. Basis: the release of 3 Dec 2024 gives tiered royalties up to the low teens, without the tiers; a licence of a Phase 2-stage drug for a rare cancer with $5M up front and back-loaded milestones usually carries tiered royalties from the high single digits to the low teens, and at the sales I model Elevar would stay in the lowest tier. D. E. Shaw Research's share depends on the stage at which the deal was struck (low to high single digits of the proceeds); I take about 5%. At half the rate (4.5%) the value is $3.64 a share and at twice (18%) $3.86.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "My estimate of Elevar's worldwide end-market sales. The disease is rare: FGFR2 fusions occur in about 4% to 12% of biliary tract cancers by age (1,023 European patients), and a first-line FGFR trial pre-screened 1,127 patients to randomise 48; no count of patients by region was found. The established drug, Pemazyre (pemigatinib, Incyte), sold $81.7M in 2024, $86.7M in 2025 and $67.1M in nine months of 2026, flat below $100M; Lytgobi (futibatinib) sales are not disclosed. Lirafugratinib's response rate (46% by independent review in 116 patients, median duration 11.8 months) is above pemigatinib's and futibatinib's in their trials, with less high phosphate but more nail, hand-foot and mouth toxicity. The first draft assumed about half of a second-line FGFR2 market of about $150M to $200M in the US by the early 2030s, plus Europe after an EU approval, about $120M in all; the second check cut it to about $100M, because pemigatinib has stayed flat at about $87M a year with a rival on the market and Elevar has never launched a drug. Sales are held down by Elevar's lack of a launch record (I assume it can launch a specialty oncology drug through its own small US network, as it plans, but slowly). Other FGFR2-altered tumours are not counted until a filing.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2026.9,
+   "yearsToPeak": 5,
+   "loeYear": 2040.4,
+   "loeBasis": "Orange Book: US 11,780,845 (drug substance and product) expires 12 May 2040 and US 12,152,034 expires 18 Nov 2041; new chemical entity exclusivity to 23 Sep 2031; seven years of orphan exclusivity would run to 23 Sep 2033 if awarded (not yet listed). I take the first composition patent, 12 May 2040 (2040.4); the 2041 patent is a later filing and may be easier to design around. No patent challenge found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 24,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US on 23 Sep 2026 (regular approval); 100% for the approved use only. Milestones, each weighted by my own chance because the triggers are not disclosed: an EU approval milestone of about $10M at 70%; a US launch or first-sale payment of about $10M at 40% (the approval itself produced no payment in Q3 2026); other regulatory milestones (Japan, a second tumour type) of about $20M at 20%; and a first sales-threshold milestone of about $25M at 40% (Elevar's sales would need to pass about $100M) = $7M + $4M + $4M + $10M = $25M, less about 5% for D. E. Shaw Research = about $24M. The large remainder of the $485M would need sales far above those modelled.",
+   "keyTrial": "REFOCUS (NCT04526106): Phase 1/2, single arm, 490 patients in all; the efficacy group was 116 FGFR-inhibitor-naive patients with previously treated FGFR2 fusion or rearrangement cholangiocarcinoma at 70 mg once daily.",
+   "efficacy": "Response by independent review 46% (95% CI 36 to 55; 3 complete and 50 partial responses), median duration 11.8 months; 62% of responses lasted 6 months or more; progression-free survival 11.3 months and disease control 96.5% (registry); median overall survival 22.8 months (secondary report). For comparison, futibatinib reported 25.4% in a Phase 1 expansion.",
+   "safety": "Label (385 patients at 70 mg): serious adverse reactions 32%, one fatal haemorrhage; permanent discontinuation 5%; interruptions 88%; dose reductions 81% (secondary copy). Most common: nail toxicity 89%, hand-foot syndrome 82%, stomatitis 80%, alopecia 66%, dry eye 53%; retinal pigment epithelial detachment 31%; high phosphate 21% (binders in 1.8%), against 88% for futibatinib and 93% for pemigatinib.",
+   "evidenceGaps": "Royalty rates, tiers and milestone triggers; whether the approval triggers a payment; Elevar's and HLB's finances; US list price; a count of FGFR2 fusion patients by region; Lytgobi sales.",
+   "nextCatalyst": "US launch December 2026 (Elevar, secondary); EU decision about late 2027 to early 2028 (my estimate).",
+   "competition": "Pemazyre (pemigatinib, Incyte; under $100M a year) and Lytgobi (futibatinib, Taiho; sales not disclosed) in the same second-line use; chemotherapy and immunotherapy combinations before them.",
+   "categoryName": "FGFR2 inhibitors in cholangiocarcinoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Pemazyre (pemigatinib), Lytgobi (futibatinib).",
+   "risks": [
+    "Elevar, a first-time seller with no other approved drug, launches slowly or ends the licence",
+    "The skin, nail and eye toxicity limits use against pemigatinib and futibatinib",
+    "The royalty rate is below the 9% assumed"
+   ],
+   "sources": [
+    {
+     "name": "FDA: approval of lirafugratinib",
+     "date": "2026.09.23",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-lirafugratinib-previously-treated-unresectable-locally-advanced-or-metastatic"
+    },
+    {
+     "name": "FDA approval letter, NDA 220425",
+     "date": "2026.09.23",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220425Orig1s000ltr.pdf"
+    },
+    {
+     "name": "Lyrfigtu US label",
+     "date": "2026.09.23",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220425Orig1s000lbl.pdf"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity for NDA 220425",
+     "date": "2026.12.09",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220425&Appl_type=N"
+    },
+    {
+     "name": "Relay 10-Q for the quarter ended 30 Sep 2026, note on licence agreements",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447294/R17.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04526106 (REFOCUS)",
+     "date": "2026.12.01",
+     "url": "https://clinicaltrials.gov/study/NCT04526106"
+    },
+    {
+     "name": "Incyte 10-Q for Q3 2026 (Pemazyre sales)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm"
+    },
+    {
+     "name": "Incyte 10-K for 2025 (Pemazyre sales)",
+     "date": "2026.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm"
+    },
+    {
+     "name": "Herald Corp: Lyrfigtu US launch plan and payer coverage (secondary)",
+     "date": "2026.11.27",
+     "url": "https://mbiz.heraldcorp.com/article/10951188"
+    },
+    {
+     "name": "Korea Times: HLB and Elevar, rivoceranib review (secondary)",
+     "date": "2026.11.04",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261104/hlb-liver-cancer-drug-enters-fda-review-decision-expected-by-april"
+    },
+    {
+     "name": "OncLive: EU application for lirafugratinib (secondary)",
+     "date": "2026.09.16",
+     "url": "https://www.onclive.com/view/european-approval-is-sought-for-lirafugratinib-in-fgfr2-altered-metastatic-cholangiocarcinoma"
+    },
+    {
+     "name": "Relay and Elevar joint release on the lirafugratinib licence (BioSpace copy of the GlobeNewswire release): up to $500M, of which up to $75M upfront and regulatory milestones and up to $425M commercial milestones; tiered royalties up to the low teens",
+     "date": "2024.12.03",
+     "url": "https://www.biospace.com/press-releases/relay-therapeutics-and-elevar-therapeutics-announce-exclusive-global-licensing-agreement-for-lirafugratinib-in-fgfr2-driven-cholangiocarcinoma-and-other-solid-tumors"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Relay 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447294/rlay-20260930.htm"
+  },
+  {
+   "name": "Relay Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447250/rlay-ex99_1.htm"
+  },
+  {
+   "name": "Relay Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526338013/rlay-ex99_2.htm"
+  },
+  {
+   "name": "Relay Q1 2026 results release (8-K exhibit)",
+   "date": "2026.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526206398/rlay-ex99_1.htm"
+  },
+  {
+   "name": "Relay Q4 and full-year 2025 results release (8-K exhibit)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526076617/rlay-ex99_1.htm"
+  },
+  {
+   "name": "Relay 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526076739/rlay-20251231.htm"
+  },
+  {
+   "name": "Relay 10-K for 2025, note on commitments (D. E. Shaw Research)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526076739/R21.htm"
+  },
+  {
+   "name": "Relay 10-Q Q3 2026, note on commitments (D. E. Shaw Research payable)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447294/R18.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Relay (quarterly figures)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001812364.json"
+  },
+  {
+   "name": "SEC EDGAR filing list for Relay (checked 9 Dec 2026)",
+   "date": "2026.12.09",
+   "url": "https://data.sec.gov/submissions/CIK0001812364.json"
+  },
+  {
+   "name": "Prospectus supplement for the May 2026 offering (424B5; option count and average price)",
+   "date": "2026.05.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526231113/d139941d424b5.htm"
+  },
+  {
+   "name": "At-the-market prospectus supplement (424B5; remaining capacity)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526338292/d151325d424b5.htm"
+  },
+  {
+   "name": "Relay proxy statement (equity plan table)",
+   "date": "2026.04.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526186929/rlay-20260424.htm"
+  },
+  {
+   "name": "Relay release: FDA meeting and front-line Phase 3 design (8-K exhibit)",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm"
+  },
+  {
+   "name": "Relay release: three-drug combination data and front-line plan (8-K exhibit)",
+   "date": "2026.04.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526179404/rlay-ex99_1.htm"
+  },
+  {
+   "name": "Relay slide deck: three-drug combination data (8-K exhibit)",
+   "date": "2026.04.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526179404/rlay-ex99_2.htm"
+  },
+  {
+   "name": "Relay release: data at the Phase 3 dose, ESMO Targeted Anticancer Therapies (8-K exhibit)",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526107312/rlay-ex99_1.htm"
+  },
+  {
+   "name": "Relay release: breakthrough therapy designation (8-K exhibit)",
+   "date": "2026.02.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526034422/rlay-ex99_1.htm"
+  },
+  {
+   "name": "Relay release: initial ReInspire data (8-K exhibit)",
+   "date": "2026.05.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526229770/rlay-ex99_1.htm"
+  },
+  {
+   "name": "Relay slide deck: ReInspire data and regulatory path (8-K exhibit)",
+   "date": "2026.05.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526229770/rlay-ex99_2.htm"
+  },
+  {
+   "name": "Relay Q1 2025 results release (2025 restructuring)",
+   "date": "2025.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000095017025063539/rlay-ex99_1.htm"
+  },
+  {
+   "name": "Relay pipeline web page",
+   "date": "2026.12.09",
+   "url": "https://relaytx.com/pipeline/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06982521 (ReDiscover-2)",
+   "date": "2026.11.05",
+   "url": "https://clinicaltrials.gov/study/NCT06982521"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05216432 (ReDiscover)",
+   "date": "2025.09.22",
+   "url": "https://clinicaltrials.gov/study/NCT05216432"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06789913 (ReInspire)",
+   "date": "2026.11.19",
+   "url": "https://clinicaltrials.gov/study/NCT06789913"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07584226 (RLY-8161 Phase 1/2)",
+   "date": "2026.11.03",
+   "url": "https://clinicaltrials.gov/study/NCT07584226"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04526106 (REFOCUS, lirafugratinib)",
+   "date": "2026.12.01",
+   "url": "https://clinicaltrials.gov/study/NCT04526106"
+  },
+  {
+   "name": "FDA: approval of lirafugratinib",
+   "date": "2026.09.23",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-lirafugratinib-previously-treated-unresectable-locally-advanced-or-metastatic"
+  },
+  {
+   "name": "FDA approval letter, NDA 220425",
+   "date": "2026.09.23",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220425Orig1s000ltr.pdf"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity for NDA 220425",
+   "date": "2026.12.09",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220425&Appl_type=N"
+  },
+  {
+   "name": "Truqap (capivasertib) US label (DailyMed)",
+   "date": "2026.10.30",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d698c106-2322-401e-b738-cbd83c843ecf"
+  },
+  {
+   "name": "Piqray (alpelisib) US label (DailyMed)",
+   "date": "2026.11.05",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b"
+  },
+  {
+   "name": "Itovebi (inavolisib) US label (DailyMed)",
+   "date": "2026.04.28",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5de59f5b-e5db-410f-b692-658686ef4107"
+  },
+  {
+   "name": "Vijoice (alpelisib) US label (DailyMed)",
+   "date": "2026.10.29",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=638069a4-aee0-46c9-9e21-54ad449c163c"
+  },
+  {
+   "name": "AstraZeneca nine-month 2026 results (Truqap sales)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm"
+  },
+  {
+   "name": "AstraZeneca full-year 2025 results (Truqap sales)",
+   "date": "2026.02.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426001073/a3234s.htm"
+  },
+  {
+   "name": "Novartis Q4 and full-year 2025 report (Piqray and Vijoice sales)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-99_2.htm"
+  },
+  {
+   "name": "Novartis Q3 2026 financial report (Piqray and Vijoice sales)",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm"
+  },
+  {
+   "name": "Roche nine-month 2026 appendix tables (Itovebi sales; hosted copy)",
+   "date": "2026.10.22",
+   "url": "https://via.ritzau.dk/files/90446/15240075/582398/en"
+  },
+  {
+   "name": "ICER 2026 Launch Price and Access Report (list and net prices)",
+   "date": "2026.10.01",
+   "url": "https://icer.org/wp-content/uploads/2026/10/ICER_2026_Launch-Price-and-Access-Final-Report_ForPublication-1.pdf"
+  },
+  {
+   "name": "SEER Cancer Stat Facts: female breast cancer subtypes",
+   "date": "2026.12.09",
+   "url": "https://seer.cancer.gov/statfacts/html/breast-subtypes.html"
+  },
+  {
+   "name": "Gambaro et al., HER2- TRENDS real-world cohort (lines of therapy, testing), Adv Ther",
+   "date": "2026.03.10",
+   "url": "https://doi.org/10.1007/s12325-026-03545-z"
+  },
+  {
+   "name": "Targeted Oncology: VIKTORIA-1 PIK3CA-mutant cohort results (gedatolisib)",
+   "date": "2026.06.02",
+   "url": "https://www.targetedonc.com/view/gedatolisib-combinations-double-pfs-in-pik3ca-mutant-breast-cancer"
+  },
+  {
+   "name": "Lilly release: SABCS 2026 data, tersolisib and PIKALO-2 (Finviz copy)",
+   "date": "2026.11.23",
+   "url": "https://finviz.com/news/426490/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium"
+  },
+  {
+   "name": "Novartis release: acquisition of SNV4818",
+   "date": "2026.03.20",
+   "url": "https://www.novartis.com/news/media-releases/novartis-agrees-acquire-pan-mutant-selective-pi3ka-inhibitor-strengthening-its-breast-cancer-pipeline"
+  },
+  {
+   "name": "Incyte 10-Q for Q3 2026 (Pemazyre sales)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/incy-20260930.htm"
+  },
+  {
+   "name": "Jones Day: 2025 change to the orphan exclusion from Medicare negotiation",
+   "date": "2025.07.01",
+   "url": "https://www.jonesday.com/en/insights/2025/07/congress-expands-orphan-drug-exemptions-from-medicare-price-negotiations"
+  },
+  {
+   "name": "RealClearHealth: EPIC Act still before Congress",
+   "date": "2026.09.04",
+   "url": "https://www.realclearhealth.com/2026/09/04/congress_must_end_washingtons_penalty_on_prescription_pills_1204405.html"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.12.08",
+   "url": "https://stockanalysis.com/stocks/rlay/forecast/"
+  },
+  {
+   "name": "Investing.com: J.P. Morgan initiation with peak-sales estimates (secondary)",
+   "date": "2026.07.08",
+   "url": "https://www.investing.com/news/analyst-ratings/jpmorgan-initiates-relay-therapeutics-stock-coverage-with-overweight-rating-93CH-4780785"
+  },
+  {
+   "name": "Investing.com: BofA on RLY-2608 peak sales (secondary)",
+   "date": "2024.12.12",
+   "url": "https://investing.com/news/analyst-ratings/relay-therapeutics-stock-holds-buy-rating-bofa-highlights-1bn-peak-sales-potential-for-rly2608-93CH-3768564"
+  },
+  {
+   "name": "Investing.com: Relay at the Wells Fargo conference (secondary)",
+   "date": "2026.09.08",
+   "url": "https://ca.investing.com/news/stock-market-news/relay-therapeutics-at-wells-fargo-conference-pipeline-nears-key-tests-93CH-4831325"
+  },
+  {
+   "name": "RTTNews: Relay to launch front-line Phase 3 in early 2027",
+   "date": "2026.12.08",
+   "url": "https://www.rttnews.com/3721437/relay-rlay-to-launch-phase-3-trial-of-zovegalisib-triplet-in-breast-cancer-in-early-2027.aspx"
+  },
+  {
+   "name": "Quartr summary of the Jefferies conference talk (AI-generated; low weight)",
+   "date": "2026.11.18",
+   "url": "https://quartr.com/events/relay-therapeutics-inc-rlay-jefferies-global-healthcare-conference_FkP9qun9"
+  },
+  {
+   "name": "Schedule 13G/A: T. Rowe Price Investment Management",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000189761226000769/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "Relay and Elevar joint release on the lirafugratinib licence (BioSpace copy of the GlobeNewswire release): up to $500M, of which up to $75M upfront and regulatory milestones and up to $425M commercial milestones; tiered royalties up to the low teens",
+   "date": "2024.12.03",
+   "url": "https://www.biospace.com/press-releases/relay-therapeutics-and-elevar-therapeutics-announce-exclusive-global-licensing-agreement-for-lirafugratinib-in-fgfr2-driven-cholangiocarcinoma-and-other-solid-tumors"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06757634 (VIKTORIA-2, gedatolisib first-line Phase 3; recruiting since 24 Jul 2025; read by the second check)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06757634"
+  },
+  {
+   "name": "Relay 10-Q for the quarter ended 30 Sep 2026, note on the Elevar licence ($18.7M received; up to $485.0M more)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447294/R17.htm"
+  }
+ ],
+ "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances; drugs, trials, regulatory and patents; market and competitors) compiled that day from SEC filings, company releases and slide decks, ClinicalTrials.gov, FDA documents and the Orange Book, DailyMed labels, rivals' filings and PubMed; conference summaries and trade press are secondary and marked so. This record replaces the quick first-pass row, whose inputs were not reused. Model check (engine run on the inputs as changed by the second check, valuation date 2026.9, discount rate 12% for a clinical-stage company, tax 21%): zovegalisib second-line breast cancer $51M (38% of the positive value), first-line breast cancer -$108M, vascular anomalies $33M (25%), lirafugratinib royalty and milestones $50M (37%); drugs $26M; plus cash $848.6M less the $4.8M owed to D. E. Shaw Research = equity $870M; $3.71 per diluted share (234.28M), -79.6% against $18.24. After costs $2.35 (-87.1%; present value of the spending $547M, raise $620M = 167.0M new shares counted at the model value of $3.71); stress test $3.27 (-82.1%); stress test after costs $1.42 (-92.2%, with $268M of development on the two Phase 2 lines taken off). The price is from 25 Nov 2026, before the 7 Dec 2026 announcement of the Relay-funded front-line Phase 3 that the inputs include; at the 8 Dec close of $17.83 the gap is -79.2% and -86.8% after costs. The first-line line is negative because the Phase 3 has not started: it carries Phase 2 odds (18%) against the cost of a 1,000-patient trial, which the engine charges at 58% weight. It breaks even at about 71% odds of approval and is worth about $134M if approval were certain. As an illustration, not a forecast: if the line carried 40% once the first patient is dosed (planned for early 2027), and so its full cost as a Phase 3 line, the value would be $3.57 ($2.23 after costs), still below today's figure because 40% is below the break-even odds; without the line it is $4.18 ($2.75). Sensitivities (value per share, then after costs): second-line peak at $425M $3.22 / $1.94; at $1.0B (BofA) $4.48 / $3.01; at J.P. Morgan's $4B for all breast cancer put on this line alone $11.07 / $9.18; J.P. Morgan's peaks split $2B and $2B across the two breast cancer lines with $4.3B in vascular anomalies, at these odds, $12.56 / $10.63. The price equals the model value at about $7.3B of second-line peak sales and the value after costs at about $8.3B (at $17.83, about $7.1B and $8.1B); the mean target of $28.25 needs about $12.1B on the 239.0M shares diluted at that price. Approval odds of 58% or 38% in second line: $4.01 or $3.42; a second-line launch a year later $3.55 (all three zovegalisib launches a year later $3.45); margin of 50% or 34% in second line $3.99 or $3.44; second-line Phase 3 certain $5.26 / $3.71; failing (second line at 0% with its trial cost still paid, first-line line removed) $2.75 / $1.56; first line at zero $4.18 / $2.75; vascular anomalies at zero $3.57 / $2.23 and at twice my peak ($700M) $4.18 / $2.75 (at management's $1B illustration $4.58); lirafugratinib royalty at 4.5% or 18% $3.64 or $3.86; exclusivity two years shorter (2039) on all zovegalisib lines $3.36 / $2.06; spending without stock compensation ($128M a year) $2.55 after costs. Each $100M of second-line peak sales is worth about $0.22 a share. Choices: profile clinical_stage because Relay sells no drug itself (its approved drug is in a licensee's hands), so the spending runs to the lead drug's launch plus two years, not the rule for companies with drugs on the market; three zovegalisib lines with no patient counted twice (the first-line line is net of the second-line use it replaces, and the second-line line excludes patients already given a PI3K-alpha drug in first line); RLY-8161 left out (no results, no basis for peak sales, registry primary completion May 2029) with its cost in the spending; no value for the platform; the D. E. Shaw Research royalty and sales milestones taken off each zovegalisib margin (about 2.5 points), its development milestone (up to $7.3M) in the second-line remaining cost, its share of Elevar proceeds off the royalty rate and the milestones, and the $4.8M approval payment carried as debt; ZebiAI milestones (carried at $0) not counted; stock compensation counted as a cost. Remaining development cost, my estimates, since the company gives no split by drug: second line $330M (raised from $255M by the second check, low confidence). The first draft's build was about 540 patients at about $330,000 each all-in including purchased capivasertib and internal staff, of which about 35% already spent (the writer's estimate, not from a source), about $115M left; the rest of the ReDiscover cohorts about $40M; filing, companion diagnostic, validation and launch stock about $60M; staff allocation about $35M; D. E. Shaw Research milestone about $7M. The second check raised it because zovegalisib development runs at about $220M a year on the reviewers' reading of the Form 10-Q's cost lines (the company does not split them by drug), the trial buys capivasertib for its control arm and follows survival to December 2031, and the first draft's total planned spending (about $307M a year) sat below today's expensed rate of about $361M a year before the first-line trial and the commercial build; $330M is the more cautious of the two reviewers' figures ($330M and about $300M). First line $450M (1,000 patients at about $400,000 each over about four to five years of treatment and survival follow-up, with Pfizer supplying atirmociclib for the experimental arms and palbociclib for the control arms, while other CDK4/6 inhibitors chosen by investigators would be bought, plus about $30M for the three-drug cohorts and $20M for filing). Vascular anomalies $120M (raised from $90M by the second check, low confidence, on the same reasoning: about 240 remaining patients at about $200,000, paediatric formulation, extension and filing, with a placebo-controlled Part 3 to July 2031). Check against cash use: these give about $220M a year of zovegalisib development in 2027 to 2029 (about $115M second line, $80M first line, $30M vascular anomalies), plus about $150M of spending, about $370M a year, against about $361M a year of operating expense and $256M a year of operating cash use at the Q3 2026 rate, before the front-line trial starts. Where the files disagree or leave gaps: the 2L enrolment (a call summary says it finished; the company says mid-2027, which I use); the option average price (the August prospectus's $13.63 does not reconcile and is not used); the start of ReDiscover-2 (Q2 2025 per the company, 26 Aug 2025 per the registry); the vascular-anomalies patient figure (170,000 used on two bases in the 10-K). Not found, and it matters: the Elevar royalty tiers (the release says up to the low teens) and milestone triggers, and whether the September 2026 approval triggered a payment; any cost or cash-use guidance, and a runway restated after the front-line decision (the 7 Dec release has none); a filing date for zovegalisib and any statement that one Phase 3 is enough; the granted US zovegalisib patent's expiry; at-the-market sales after 30 Sep 2026; counts of second-line PIK3CA-mutant patients by region; Vijoice-only sales and price; Elevar's finances; atirmociclib's own regulatory path. The 8 Dec fall from $19.24 to $17.83 has no reported cause; linking it to the size and cost of the front-line trial is an inference. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: second-line peak sales cut from $850M to $650M (rebuilt from about 37,000 US second-line patients, 40% with the mutation, 80% tested, about 20% not eligible, 55% given a drug of the class and 40% of those on zovegalisib, for 0.9 years at $215,000 net, about $400M in the US, plus 60% for the rest of the world; the first draft's half of the class for a fifth entrant, a class growing to $1.5B and 15% added for later lines were assumptions, the class sells about $1.1B to $1.3B today, and with the tracker's Celcuity record the two records claimed more than the class sells) and its margin from 44% to 42% (the record's own sum gives 42.3), with the same correction to the first-line margin, which rests on the same sum; second-line approval odds from 55% to 48% and next-event odds from 60% to 52% (base 48% as the tracker's peer cancer records use it, +5 for a proven pathway and a marker-defined group, +3 for the breakthrough designation as this record's judgment, -5 for no controlled data, -3 for an open-label comparison with an active drug); second-line development cost from $255M to $330M (low confidence); first-line approval odds from 22% to 18%, its next-event odds from 70% to 57% and its launch from 2032 to 2032.5, with its peak kept at $750M and its deduction for second-line use recomputed on the new second-line build; vascular-anomaly approval odds from 40% to 35% and next-event odds from 65% to 57% (20 evaluable patients in an uncontrolled dose-finding part, dose cuts in 36% to 70%, no agreed path, and alpelisib's confirmatory trial missed its response threshold), its launch from 2030 to 2031 (the registry lists a placebo-controlled Part 3 to July 2031, and the first draft's own range has its midpoint at 2030.75) and its development cost from $90M to $120M (low confidence); lirafugratinib peak from $120M to $100M (pemigatinib is flat at about $87M with a rival on the market, and the seller has never launched a drug); the pipeline-promise grade from Strong signal to Early signal. The next-event odds of the first-line and vascular lines were lowered so that the odds of approval after a good next event stay where the first draft had them (about 31% and 61%). The raise was recomputed by the unchanged rule: $620M (a shortfall of $624M) in place of $520M. Corrected: the rules file does not credit a breakthrough designation (the +3 is this record's judgment); ReDiscover-2's success rule is not disclosed (the registry gives progression-free survival in all patients and in the kinase-domain group), so the text no longer says it must win in both; capivasertib's label gives diarrhoea in 72% (9% Grade 3 or 4) and skin reactions in 58% (17%) of 355 patients, with 10% stopping, not 77% and 56%; 'no Grade 4 or 5' at the Phase 3 dose applies to high blood sugar only; gedatolisib's filing in mutant disease is reported, not confirmed; tersolisib is shown to be already dosing in first line, not a year or more ahead; persevERA, which the fact files do not contain, is removed, and gedatolisib's first-line Phase 3 is now sourced to its registry entry (VIKTORIA-2); the 10.9-month ELEVATE figure is marked as a search snippet; 'no interim analysis' rests on a machine-written call summary and is marked unconfirmed; Relay's statement that it will sponsor and fund the first-line trial is from the Form 8-K of 27 Apr 2026, not the 7 Dec release; the Elevar milestones are not 'at no cost', since D. E. Shaw Research takes a share and $4.8M is owed to it on the approval; Pfizer supplies palbociclib for the control arms, and other CDK4/6 inhibitors chosen by investigators would be bought; '35% already spent' on ReDiscover-2 is labelled the writer's estimate; the margin note now shows its sum; a party to a lawsuit is no longer named. The Elevar terms were settled at source: the release of 3 Dec 2024 gives up to $500M, of which up to $75M is upfront and regulatory milestones together and up to $425M commercial milestones, with tiered royalties up to the low teens, and no separate upfront figure; the Form 10-Q gives $18.7M received ($5.0M on signing, $3.7M for materials, $10.0M of milestones) and up to $485.0M more; $500M less $5.0M and $10.0M is $485.0M, so the first draft's $5M up front stands and a reviewer's '$75M upfront' was not taken. The reviewers' conclusions: the odds reviewer moved the pipeline-promise grade to Early signal, as the definition needs controlled data and an agreed pivotal design; both kept long-term assets at Unproven and the read at Not cheap on closer look. They confirmed the cover share count (220,959,470 at 30 Oct 2026), the diluted count, cash and investments of $848.6M with restricted cash left out, the $4.8M owed to D. E. Shaw Research carried once, no at-the-market sales in the third quarter, the $124M of inflows in the first draft's raise schedule (none counted twice) and its arithmetic, the second-line launch of 2029.6, every model figure and sensitivity in the first draft against the script, the efficacy figures at the Phase 3 dose (release of 16 Mar 2026), the registry dates and sizes of the three zovegalisib trials, the Orange Book patents (12 May 2040 and 18 Nov 2041) and exclusivity to 23 Sep 2031 for lirafugratinib, the D. E. Shaw Research terms, and that the record does not anticipate the 14 Dec 2026 update. The first draft's values were $5.10 a share (-72.1%), $3.47 after costs (-81.0%), $3.97 in the stress test (-78.2%) and $1.85 in the stress test after costs (-89.8%); the final values are $3.71 (-79.6%), $2.35 (-87.1%), $3.27 (-82.1%) and $1.42 (-92.2%). On the first draft's raise, the odds, timing and cost changes alone would give $4.29 ($2.75 after costs) and the commercial changes alone $4.44 ($2.88). The peak-sales cuts are the least certain changes: the commercial reviewer's range for second line, $300M to $1.1B, gives $2.95 to $4.70 a share. Not taken: the commercial reviewer's cut of the first-line peak from $750M to $500M (about an 8% share, for rivals ahead and an unapproved partner drug), because the 18% odds already carry both risks, so the cut counted them twice, and at $500M the line was negative even if approval were certain ($308M of discounted profit against $328M of discounted cost), which cannot describe a trial the company has just committed to pay for: with it the value would be $3.59 ($2.25 after costs); four years to peak in second line (capivasertib reached about half its plateau in its first full year), because it raises the value and rests on one drug that was first in its class: $3.82 ($2.44 after costs); loss of exclusivity in 2039 on all zovegalisib lines, since Medicare can set a price for a pill from the ninth year after approval (about 2038): $3.36 ($2.06), kept at the patent date as the peer records keep it, which is lenient; 25% in place of 60% added for sales outside the US (inavolisib sells 79% to 89% in the United States; the Celcuity record adds 20% to 25%), which gives a second-line peak of about $500M at a margin of about 48%: $3.54 ($2.21); the odds reviewer's $300M for second-line development, as the lead took the more cautious $330M: $3.82; its vascular launch of 2030.75, as the lead took 2031: $3.74; the commercial reviewer's 38% second-line margin: $3.58. New since the draft: nothing on EDGAR after the Form 8-K of 7 Dec 2026 other than a fund manager's passive Schedule 13G/A of the same day; the 14 Dec 2026 vascular-anomalies update falls after this check. Checked again when the changes were applied: the release of 3 Dec 2024 (BioSpace copy of the GlobeNewswire release) and the Form 10-Q's Elevar note (as above); the ReInspire registry entry NCT06789913 (Part 3 randomised and double-blind against placebo, week-24 volumetric response, 277 patients, primary completion July 2031); the Truqap label on DailyMed (revised September 2026: 72% and 9%, 58% and 17% in 355 patients, 10% stopped); the release filed with the Form 8-K of 27 Apr 2026 (Relay will sponsor, run and fund the first-line Phase 3; Pfizer supplies atirmociclib for the experimental arm and palbociclib for the control arm); the Form 10-Q's cover count (220,959,470 at 30 Oct 2026) and its Q3 2026 operating expense ($77.1M research and development, $13.1M general and administrative, $90.2M in all, about $361M a year); and VIKTORIA-2 (NCT06757634, recruiting since 24 Jul 2025). All held. Not re-checked: the Form 10-Q's research cost lines by type, which the fetch tool did not reach, so the about $220M a year of zovegalisib development is the reviewers' estimate from the finance file; the result of alpelisib's confirmatory trial against its threshold; the class's worldwide sales and Itovebi's US share, taken from the commercial reviewer; and, checked by neither reviewer, whether zovegalisib could trigger a payment to the sellers of ZebiAI, the average option exercise price at 30 Sep 2026 and the expiry of the granted US patent on zovegalisib. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $3.52 to $2.35 and the stress test after costs from $2.13 to $1.42. No input changed.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares rose from $7.92 at the end of November 2025 to $18.24 on 25 Nov 2026 on breakthrough designation (February), data at the Phase 3 dose (March), the three-drug data (April), the vascular-anomalies data (May) and the lirafugratinib approval (September); the market value of $4,030M less $843.8M of cash net of the D. E. Shaw Research payable means the market pays about $3.19B for the drugs. With lirafugratinib worth about $50M on the model, about $3.14B of that is for zovegalisib: on the model's odds that needs about $7.3B of peak sales in second-line breast cancer, or the analysts' figures (about $4B in breast cancer and $4.3B in vascular anomalies) at higher odds. For the second-line use to carry that, the Phase 3 would have to show a clear gain over capivasertib in all patients or the kinase-domain group, or both (the success rule is not disclosed; management calls capivasertib the bar to beat; no hazard-ratio target was disclosed), with tolerability good enough to take most of the class, not the 40% modelled. The model puts the drugs at $26M and the shares at $3.71 per diluted share, -80% against the price, and $2.35 after overhead and a $620M raise. The 13 analysts have a mean target of $28.25.",
+  "marketFears": [
+   "ReDiscover-2 must beat capivasertib head to head; all evidence so far is single-arm and cross-trial",
+   "A crowded class: tersolisib (Lilly) ahead in front line, SNV4818 (Novartis), gedatolisib in PIK3CA-mutant disease, oral oestrogen-receptor drugs",
+   "A Relay-funded front-line Phase 3 of about 1,000 patients that the FDA discussed rather than agreed, with an unapproved partner drug",
+   "Vascular anomalies: the high dose dropped for tolerability and the accelerated-approval path not agreed",
+   "Dilution: the at-the-market programme has about $300M left, and the runway has not been restated since the front-line decision",
+   "A first launch in breast cancer by a company that has never sold a drug"
+  ],
+  "closesGap": [
+   {
+    "event": "ASH update and regulatory statement in vascular anomalies (fixed, 14 Dec 2026)",
+    "date": "2026-12-14"
+   },
+   {
+    "event": "Front-line Phase 3 starts (guided, early 2027)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "Full-year results and runway with the front-line trial included (estimated)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "Vascular-anomalies Phase 1/2 data (guided, 1H 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Three-drug update with first progression-free survival (guided, 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "ReDiscover-2 enrolment complete (guided, mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "ReDiscover-2 primary analysis (registry primary completion 30 Apr 2028; topline about mid-2028, my estimate)",
+    "date": "2028-04-30"
+   }
+  ],
+  "trapRisks": [
+   "ReDiscover-2 misses against capivasertib: with the second-line use at zero and the front-line line removed the model value is $2.75 a share ($1.56 after costs).",
+   "A narrow win that leaves zovegalisib one of several pathway drugs: at $425M of second-line peak sales the value is $3.22 ($1.94 after costs).",
+   "A raise of about $620M at or below today's price (34.0M shares at $18.24, 15.4% of the basic count), more if the front-line trial costs more than the $450M assumed. The tracker counts it at the model value of $3.71 a share, 167.0M new shares.",
+   "The FDA requires the randomised Part 3 in vascular anomalies, pushing that launch to about 2032.",
+   "Elevar launches lirafugratinib slowly or the royalty is below the 9% assumed (at 4.5% the value is $3.64)."
+  ],
+  "financing": "Cash, equivalents and investments were $848.6M at 30 Sep 2026 with no debt; $4.8M is owed to D. E. Shaw Research. Operating cash use was $169.2M in nine months ($63.9M in Q3); Q3 operating expenses were $90.2M (R&D $77.1M, G&A $13.1M, including $10.1M of stock compensation and $4.5M for ending a lease). The company guides cash into 2029 and has not restated that since it chose to fund the front-line Phase 3. It raised $296.8M net in May 2026 at $12.00 and $159.2M net through the at-the-market programme in early 2026; about $300M of at-the-market capacity is left, and sales after 30 Sep 2026 are not known. On the inputs after the second check the cash need to 2031.6 is about $1,557M (spending $728M, zovegalisib development $830M) less about $89M of inflows, against $843.8M: a shortfall of about $620M, or 34.0M shares at $18.24 (15.4% of the basic count).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $870M, or $3.71 per diluted share (234.28M shares), against the $18.24 price, a gap of -80%; the drugs together are worth $26M on the model, because the cost of the front-line Phase 3 largely offsets the second-line, vascular and lirafugratinib lines. After $150M a year of overhead, unmodelled research and pre-launch selling cost to 2031.6 and a $620M raise it is $2.35 (-87%), and the stress test gives $3.27 (-82%) and $1.42 after costs (-92%). At the 8 Dec 2026 close of $17.83, after the front-line news, the gaps are -79% and -80%. The price equals the model value at about $7.3B of second-line peak sales against $650M modelled, and the value after costs at about $8.3B; even with the second-line Phase 3 certain the value is $5.26, and without the front-line line it is $4.18. The second check lowered the zovegalisib lines (the first draft had $5.10, and $3.47 after costs). The market is paying for the analysts' multi-billion-dollar case across breast cancer and vascular anomalies at high odds; the evidence so far, single-arm data against a class whose best seller makes under $1B a year, does not support that on this model. The zovegalisib data are good and the assets are real, so this is a read on price, not on the science."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "zovegalisib (RLY-2608), mutant-selective PI3K-alpha inhibitor, second-line PIK3CA-mutant breast cancer",
+  "reason": "Zovegalisib is a wholly owned molecule with three uses, breakthrough designation, a tolerability profile that the single-arm data suggest is better than the approved drugs', and patents to about 2041 or later; but it has no randomised result, its Phase 3 must beat an approved drug head to head with a readout about mid-2028, and the class it would join sells under $1B a year per drug, with Lilly and Novartis developing rival mutant-selective drugs. The only approved asset, lirafugratinib, is a small royalty in a rare cancer in the hands of a first-time seller. Graded Unproven until the Phase 3 reads out; a clear win would argue for Solid.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "ReDiscover-2 fails to beat capivasertib, which ends the second-line use",
+   "Tersolisib, SNV4818 and gedatolisib reach the same patients first or with stronger data",
+   "Medicare negotiation from about 2038 and a granted US patent expiry not disclosed"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: zovegalisib carries nearly all the long-term value and rests on single-arm data, with the Phase 3 against capivasertib reading out about mid-2028; lirafugratinib is approved but is a small royalty. The second check confirmed the patent and exclusivity dates (zovegalisib applications to 2041; lirafugratinib's listed patents to 2040 and 2041 and exclusivity to 23 Sep 2031), which do not change the grade without controlled proof."
+ },
+ "spending": {
+  "date": "2026-12-09",
+  "checked": true,
+  "annualUSDm": 150,
+  "annualBasis": "General and administrative cost: $13.1M in Q3 2026 less $0.6M of the lease-ending charge = $12.5M, about $50M a year, including about $14M a year of stock compensation (9M 2026 G&A $38.8M, of which $10.8M stock compensation). Research that belongs to no modelled drug, about $70M a year (my estimate; the company splits R&D only by type): external platform and preclinical cost of $4.3M in Q3, about $17M a year (TIE2, Fabry and the platform); RLY-8161's Phase 1/2, inside the $45.2M a quarter of external clinical cost, about $25M a year; the share of R&D staff working on research and RLY-8161, about 30% of $20.4M a quarter (including stock compensation) = about $24M a year; and about 40% of other R&D cost (facilities) = about $6M. Selling cost before launch: a head of commercial was hired in November 2026; about $20M in 2027, $60M in 2028 and $70M in 2029 before the modelled launch, about $150M (my estimate; no budget given), spread over the 4.7 years to 2031.6 = about $32M a year. Total about $50M + $70M + $32M = about $152M, rounded to $150M. Stock compensation is counted as expensed; without the G&A and research share of it (about $22M a year) the figure is $128M, and the value after costs $2.55 rather than $2.35. The development of the three modelled zovegalisib lines ($330M, $450M and $120M) is charged by the model and is not in this figure; lirafugratinib costs Relay nothing (Elevar pays). After the 2025 cuts (about 70 people, research programmes four to one) most of today's R&D is zovegalisib development, which is why the figure is well below the $361M a year of R&D and G&A at the Q3 rate.",
+  "untilYear": 2031.6,
+  "untilBasis": "The lead use, second-line breast cancer, is modelled to launch at 2029.6 (readout about mid-2028, filing about the end of 2028, priority review), and the tracker charges corporate cost for two years after a first launch, until sales cover it: 2031.6. Relay sells no drug itself (lirafugratinib is sold by Elevar), so the clinical-stage rule applies, not the rule for companies with drugs on the market. Modelled zovegalisib sales by then are about $56M in 2030 and $210M in 2031 before probability weighting, so the company would still not cover its costs at 2031.6 on these inputs; the front-line trial runs past that date.",
+  "raiseUSDm": 620,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to 2031.6 (about 4.85 years), my estimates, recomputed by the second check on the changed inputs: start with $848.6M less the $4.8M owed to D. E. Shaw Research = $843.8M. Out: spending $150M a year x 4.85 = about $728M; zovegalisib development the model charges, in full rather than risk-weighted because the company pays it while the trials run: second line $330M, vascular anomalies $120M and first line about $380M of its $450M by 2031.6 (spread evenly to its launch in mid-2032) = about $830M; no committed capital spending was found. In: Elevar royalties at 9% on modelled sales to 2031.6 (about $221M) = about $20M, plus about $12M of the probability-weighted milestones; zovegalisib launch profit before 2031.6 at the stepped margin, about $56M in second line and $1M in vascular anomalies (which now launches in 2031), counted in full; about $89M in all. Need $1,557M less $89M = $1,468M against $843.8M: a shortfall of about $624M, entered as $620M (rounded to $10M), which would be 34.0M new shares at $18.24 (15.4% of the 220.96M basic). The tracker counts the new shares at the model value of $3.71 a share, because that is below the share price: 167.0M new shares, 71% more than today's diluted count; the first draft had $520M on its inputs. The modelled total averages about $321M a year over the schedule and about $370M a year in 2027 to 2029, while all three trials run (about $220M of zovegalisib development plus the $150M), against about $361M a year of operating expense at the Q3 2026 rate and the roughly $370M a year that the guidance of cash into 2029 implies; on this schedule the cash lasts to about the start of 2029, in line with that guidance. The cash need counts stock compensation (about $35M a year, which is not cash) and leaves out interest income (about $30M a year; $8.5M in Q3 2026); the two roughly offset. About $300M is left on the at-the-market programme and sales after 30 Sep 2026 are not known. A raise after a positive second-line readout would likely be at a higher price; the tracker's figure does not move with it while the model value stays below the price.",
+  "_checkNote": "The second check confirmed the arithmetic of the three basis fields on the first draft's inputs, including the $124M of inflows (none counted twice), and kept $150M a year to 2031.6. The raise was recomputed by the same rule on the changed inputs: higher development cost ($330M second line, $120M vascular anomalies) and lower early sales take the shortfall from about $520M to about $624M, entered as $620M. The basis now sets the modelled yearly total (about $321M on average, about $370M while all three trials run) beside today's expensed rate (about $361M) and the rate the guidance implies (about $370M), and notes that the non-cash stock compensation counted and the interest income left out roughly offset."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-09",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "zovegalisib-2l-breast-cancer",
+  "drug": "zovegalisib",
+  "indication": "HR-positive, HER2-negative advanced breast cancer with a PIK3CA mutation after a CDK4/6 inhibitor (second line), with fulvestrant",
+  "evidence": "In the Phase 1/2 ReDiscover trial at the Phase 3 dose, 57 evaluable patients after a CDK4/6 inhibitor had a median of 11.1 months without progression (95% CI 7.3 to 13.0), the same in kinase-domain and other mutations, with a 43% confirmed response rate and 6.7% stopping for side effects; an earlier dose gave 10.3 months in 52 patients. The FDA granted breakthrough therapy designation on these data. There is no control arm.",
+  "vsStandard": "No head-to-head data yet. In their own trials capivasertib gave 7.3 against 3.1 months (few patients after a CDK4/6 inhibitor) and alpelisib 5.6 months as the control in VIKTORIA-1 (all after a CDK4/6 inhibitor); gedatolisib gave 11.1 to 11.3 months in VIKTORIA-1. Zovegalisib's 11.1 months sits with the best of these, with far less Grade 3 high blood sugar than alpelisib (3% at the earlier dose against 33% plus 3.9% Grade 4), but the populations differ and the company itself warns against the comparison.",
+  "mechanism": "PI3K-alpha is a proven target in this disease (three approved drugs). Selective inhibition of the mutant enzyme is new; its benefit is tolerability that allows full dosing, shown so far only in single-arm data. Resistance through mutations at the binding pocket has been described in 32 patients on zovegalisib or tersolisib.",
+  "path": "ReDiscover-2, 540 patients against capivasertib with fulvestrant, completes enrolment in mid-2027 with a registry primary completion of 30 Apr 2028; breakthrough designation makes a priority review likely. No filing date, no statement that the FDA agreed the design, and no statement that one trial suffices. Graded Early signal by the second check (Strong signal in the first draft): the definition needs controlled data and a pivotal trial with an agreed design, and neither exists yet; a clear ReDiscover-2 win would argue for Strong signal.",
+  "risk": "The trial must beat an approved active drug on progression-free survival, analysed in all patients and in the kinase-domain group (how the two combine is not disclosed); capivasertib's real-world benefit after a CDK4/6 inhibitor may be larger than the 5.5 months Relay cites, and a miss leaves no route in this use.",
+  "provesIt": {
+   "event": "ReDiscover-2 primary analysis (registry primary completion 30 Apr 2028; topline about mid-2028)",
+   "date": "2028-04-30"
+  },
+  "_checkNote": "Changed from Strong signal to Early signal by the second check: the definition needs controlled data and a pivotal trial with an agreed design, the record itself says neither exists, and the tracker's peers with the same kind of evidence carry Early signal. The efficacy figures at the Phase 3 dose were confirmed against the release of 16 Mar 2026, and the text no longer says the trial must win in both primary analyses, since the success rule is not disclosed."
+ }
+}

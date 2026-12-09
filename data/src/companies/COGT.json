@@ -5,64 +5,77 @@
  "hq": "Waltham, Massachusetts (research site in Boulder, Colorado)",
  "website": "https://www.cogentbio.com",
  "status": "independent",
- "statusNote": "No deal found. EDGAR shows no filing after the 5 Nov 2026 10-Q and 8-K (no tender offer, merger proxy or new 13D), and press releases through 24 Nov 2026 show none. Buyout talk reported by Stocktwits on 24 Nov 2026 is retail speculation.",
+ "statusNote": "No deal found. EDGAR shows no filing after the 5 Nov 2026 10-Q and 8-K as of 8 Dec 2026 (no tender offer, merger proxy or new 13D), and the company's news list read on 8 Dec 2026 shows none. Buyout talk reported by Stocktwits on 24 Nov 2026 is retail speculation.",
  "profile": "commercial_stage",
  "oneLiner": "Cogent sells Ekitna (bezuclastinib), a selective KIT inhibitor approved on 24 Nov 2026 with sunitinib for gastrointestinal stromal tumors (GIST) after imatinib, and has two more bezuclastinib applications at the FDA for systemic mastocytosis (SM).",
- "whyOnList": "The FDA decides on bezuclastinib in non-advanced systemic mastocytosis (NonAdvSM), the largest indication, on 30 Dec 2026 and in advanced systemic mastocytosis (AdvSM) on 29 Jun 2027; at acceptance the FDA had flagged no review issues and planned no advisory committee for either. Ekitna launched in GIST on 24 Nov 2026 at a list price just over $49,000 a month, so the first prescription and sales prints (Feb and May 2027) and the SM label wording on liver monitoring will set the trajectory against Sanofi's Ayvakit, which runs at about $940 million a year. At about $6.8 billion as-converted market value, label quality and early uptake drive the next move.",
+ "whyOnList": "On 7 Dec 2026 Cogent said the FDA will require a REMS with Elements to Assure Safe Use, a restricted safety programme, as a condition of approving bezuclastinib in non-advanced systemic mastocytosis (NonAdvSM), the largest indication, and that it expects the 30 Dec 2026 decision date to be extended; no new date is given, and the shares fell 32% to $26.20 on 8 Dec 2026. What the REMS asks of prescribers, and when the FDA now decides, set how much of the market bezuclastinib can take from Sanofi's Ayvakit, which runs at about $940 million a year with no REMS. Ekitna launched in GIST on 24 Nov 2026 at a list price just over $49,000 a month, so its first prescription and sales prints (Feb and May 2027) carry more weight than before; the FDA decision in advanced systemic mastocytosis (AdvSM) is due on 29 Jun 2027. The share price on this page is the 8 Dec 2026 close, taken after the news (market value about $4.9 billion as converted); every other company in the tracker is priced at the 25 Nov 2026 close.",
  "therapeuticAreas": [
   "Rare hematology (systemic mastocytosis)",
   "Oncology (GIST)",
   "Precision kinase inhibitors"
  ],
  "market": {
-  "price": 36.08,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 6796,
+  "price": 26.2,
+  "priceDate": "2026-12-08",
+  "marketCapUSDm": 4935,
   "sharesBasicM": 188.36,
   "sharesDilutedM": 211,
-  "sharesNote": "Basic = 173,994,452 common shares (10-Q cover, 3 Nov 2026) + 9,853,500 common from 39,414 Series A non-voting convertible preferred (250:1) + 4,516,000 from 4,516 Series B preferred (1,000:1) = 188.36M as-converted. Data vendors show a $6.28B market cap on common only (174.0M). Diluted adds about 17.5M net shares from 26.70M options by the treasury method (weighted exercise price estimated at $12.50; neither the 10-Q data pages nor the 10-K text I could open gives it, so this is unverified), 1.50M restricted stock units and 3.65M performance stock units. No pre-funded warrants remain (last 606,060 exercised in Q1 2026). The 5.12M shares under the convertible notes are excluded because the $44.95 conversion price is above $36.08. Cash is the 30 Sep 2026 balance; no financing has been announced or filed since (cover share count is 10,733 above quarter end). $414.6M of at-the-market capacity remained at 30 Sep 2026; any use after 3 Nov 2026 would not show until the next filing.",
+  "sharesNote": "Basic = 173,994,452 common shares (10-Q cover, 3 Nov 2026) + 9,853,500 common from 39,414 Series A non-voting convertible preferred (250:1) + 4,516,000 from 4,516 Series B preferred (1,000:1) = 188.36M as-converted. Data vendors showed a $6.28B market cap on common only (174.0M) at the 25 Nov 2026 price. Diluted adds about 17.5M net shares from 26.70M options by the treasury method (weighted exercise price estimated at $12.50; neither the 10-Q data pages nor the 10-K text I could open gives it, so this is unverified), 1.50M restricted stock units and 3.65M performance stock units. No pre-funded warrants remain (last 606,060 exercised in Q1 2026). The 5.12M shares under the convertible notes are excluded because the $44.95 conversion price is above the share price ($26.20 at the 8 Dec 2026 close). The option dilution above was worked out at $36.08 and has not been redone at $26.20, where the same arithmetic gives about 3.5M fewer net shares (about 207.5M diluted, worth about $0.39 more per share). Cash is the 30 Sep 2026 balance; no financing has been announced or filed since (cover share count is 10,733 above quarter end). $414.6M of at-the-market capacity remained at 30 Sep 2026; any use after 3 Nov 2026 would not show until the next filing.",
   "cashUSDm": 791.1,
   "cashDate": "2026-09-30",
   "debtUSDm": 230,
-  "debtNote": "$230.0M face of 1.625% convertible senior notes due 15 Nov 2031 (carrying value $223.7M; conversion rate 22.2469 per $1,000, about $44.95 per share; redeemable from 20 Nov 2029 if the stock is above 130% of the conversion price). Out of the money at $36.08, so counted as debt and not in diluted shares. The SLR term loan ($50M drawn) was repaid in full on 18 Nov 2025. Vendor total debt of $244M adds about $20.5M of lease liabilities.",
+  "debtNote": "$230.0M face of 1.625% convertible senior notes due 15 Nov 2031 (carrying value $223.7M; conversion rate 22.2469 per $1,000, about $44.95 per share; redeemable from 20 Nov 2029 if the stock is above 130% of the conversion price). Out of the money at $26.20 (8 Dec 2026 close), so counted as debt and not in diluted shares. The SLR term loan ($50M drawn) was repaid in full on 18 Nov 2025. Vendor total debt of $244M adds about $20.5M of lease liabilities.",
   "quarterlyOpexUSDm": 117.2,
   "runwayGuidance": "Cash, cash equivalents and marketable securities of $791.1M are expected to fund operating expenses and capital expenditures into late 2028 (Q3 2026 results release, 5 Nov 2026).",
   "ltmRevenueUSDm": 0,
-  "consensusPriceTargetUSD": 57.73,
-  "analystRatingSummary": "12 analysts: 9 Strong Buy, 2 Buy, 1 Hold, 0 Sell; mean target $57.73, median $56, range $45 to $70, per stockanalysis.com, 25 Nov 2026 (finviz shows the same $57.73 mean)"
+  "consensusPriceTargetUSD": 53.64,
+  "analystRatingSummary": "12 analysts: 8 Strong Buy, 2 Buy, 2 Hold, 0 Sell; mean target $53.64, median $55, range $30 to $71, per stockanalysis.com, 8 Dec 2026 (the mean was $57.73 on 25 Nov 2026). Eight firms published on 8 Dec 2026 after the FDA news. Six cut their targets by 9% to 33%: Leerink to $45 from $66, Wedbush to $41 from $55, Raymond James to $50 from $60, LifeSci Capital to $50 from $55 and Jefferies to $50 from $70, all keeping Buy ratings, and Stifel to $30 from $45 with a downgrade to Hold. Piper Sandler held at $55 (Buy) and Needham kept Hold with no target. The seven targets shown average $45.86 (my arithmetic); the site's mean still includes targets not yet revised"
  },
  "otherAssetsUSDm": 0,
  "otherAssetsNote": "None. No royalty interests, listed equity stakes or priority review vouchers. Phase 1 programs CGT4255 and CGT6297 and preclinical KRAS and JAK2 programs carry no value in this record.",
  "thesis": {
   "bull": [
-   "FDA approves NonAdvSM on or before 30 Dec 2026 with liver monitoring in Warnings and Precautions and no boxed warning, giving a label without Ayvakit's intracranial bleeding and cognitive warnings.",
+   "The REMS documents liver tests only for a fixed period at the start of treatment (the Aqvesme REMS, the closest precedent, stops at 24 weeks), the FDA approves NonAdvSM by about the end of March 2027, and the label has none of the intracranial bleeding and cognitive warnings on Ayvakit's.",
    "Ekitna plus sunitinib becomes the default second-line GIST regimen: it is the first new option in over 20 years, with median progression-free survival of 16.5 versus 9.2 months, and about 70% of second-line patients already take sunitinib.",
-   "SM uptake comes from both new patients and Ayvakit switches; the avapritinib switch sub-study at ASH (12-15 Dec 2026) and the Breakthrough designation in avapritinib-experienced patients support that use.",
-   "2027 sales track toward or above the $278 million consensus, pushing the need for new equity beyond the late-2028 runway.",
+   "SM uptake comes from both new patients and Ayvakit switches; the Breakthrough designation in avapritinib-experienced patients and the switch sub-study (no abstract on the ASH 2026 programme, though Cogent says more clinical data will be shared there; otherwise early 2027) support use after Ayvakit, the group a REMS is least likely to deter.",
+   "The GIST launch is untouched by the news (Ekitna was approved on 24 Nov 2026 with a boxed warning and no REMS), and strong early sales push the need for new equity beyond the late-2028 runway.",
    "Cogent holds worldwide rights with no partner and plans its own European filings in 2027, so all economics stay in-house apart from a single-digit royalty."
   ],
   "bear": [
-   "The GIST label carries a boxed warning for hepatotoxicity; a similar box in NonAdvSM, a chronic non-fatal disease, would slow uptake against Ayvakit (SUMMIT: 22% ALT/AST elevations, 5.9% grade 3 or higher, 5.9% discontinuations).",
+   "The FDA will require a REMS with Elements to Assure Safe Use for NonAdvSM, citing the potential for severe liver injury in patients with near-normal life expectancy (7 Dec 2026). Ayvakit has no REMS, so new patients are likely to start there; the decision slips past 30 Dec 2026 with no new date, and a complete response letter is possible if the REMS cannot be agreed (SUMMIT: 22% ALT/AST elevations, 5.9% grade 3 or higher, 5.9% discontinuations). Drugs sold under a REMS against a rival in the same class without one have ended with about a fifth to a quarter of the two-drug market (Tegsedi, Turalio, bosentan).",
    "Ayvakit is entrenched with about $940 million annualized sales, a new 50 mg dose option and Sanofi's contracting power; Sanofi's follow-on elenestinib is in a 534-patient Phase 2/3 trial.",
    "GSK's velzatinib (IDRX-42) is in a 450-patient Phase 3 against sunitinib in second-line GIST (primary completion May 2028) and an 800-patient first-line trial against imatinib, which could cap Ekitna's GIST sales from about 2029.",
-   "Operating expenses run at $117 million a quarter and will rise with three launches; management expects first-year GIST treatment duration below the 23-month trial estimate, and slow uptake means an equity raise ($414.6 million of at-the-market capacity is on file).",
+   "Operating expenses run at $117 million a quarter and will rise with three launches; management expects first-year GIST treatment duration below the 23-month trial estimate, and a later, smaller SM launch brings an equity raise closer, after a 32% one-day fall in the shares ($414.6 million of at-the-market capacity is on file).",
    "Core composition patents expire in 2033 and 2034 before extension; exclusivity beyond about 2039 depends on pending formulation patents."
   ],
-  "keyDebate": "Can bezuclastinib take a large share of NonAdvSM from Ayvakit with a label that requires liver monitoring, and will the combined GIST and SM launches ramp fast enough to support a $6.8 billion valuation?"
+  "keyDebate": "How restrictive will the NonAdvSM REMS be, and how much of the market can bezuclastinib still take from Ayvakit, which has none? And can the GIST launch carry the company while the SM launch waits?"
  },
  "catalysts": [
   {
-   "date": "2026-12-13",
-   "windowEnd": "2026-12-15",
-   "dateLabel": "12-15 Dec 2026",
+   "date": "2026-12-09",
+   "windowEnd": "2026-12-30",
+   "dateLabel": "By 30 Dec 2026",
    "certainty": "guided",
-   "event": "ASH 2026 posters: first clinical results from the SUMMIT sub-study switching about 30 patients from avapritinib to bezuclastinib, plus longer-term SUMMIT symptom and pathobiology data",
+   "event": "New FDA decision date for NonAdvSM: the 30 Dec 2026 PDUFA date stands until the FDA formally extends it, which Cogent expects. The company has not said when it will submit the REMS or what it will contain",
+   "assetId": "bezuclastinib-nonadvsm",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "A three-month extension with no request for new clinical data, and a REMS whose documented liver tests stop after a fixed period, as Aqvesme's do at 24 weeks.",
+   "sourceUrl": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-update-on-ongoing-review-of-ynqwhp4f5drc.html"
+  },
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-14",
+   "dateLabel": "12 and 14 Dec 2026",
+   "certainty": "fixed",
+   "event": "ASH 2026: five bezuclastinib posters in systemic mastocytosis (SUMMIT extension data on bone-marrow mast cells at 72 weeks and on neurocognitive symptoms; symptom burden against a general-population sample; skin lesions and symptoms; APEX patient-reported outcomes in advanced disease). The sub-study switching patients from avapritinib, promised in November, has no abstract on the programme, and none of the five abstracts is a safety update; on 7 Dec Cogent said it would share more clinical data at the meeting, without saying which",
    "assetId": "bezuclastinib-nonadvsm",
    "type": "Phase 2 readout",
    "importance": "medium",
-   "posPct": 70,
-   "winLooksLike": "Switched patients hold or improve symptom scores and tryptase with no new liver signal, supporting use after Ayvakit.",
-   "sourceUrl": "https://finviz.com/news/417577/cogent-biosciences-reports-recent-business-highlights-and-third-quarter-2026-financial-results"
+   "posPct": 60,
+   "winLooksLike": "Symptom and mast-cell gains hold with longer follow-up, no late liver events are reported, and management describes the REMS and the new review timetable.",
+   "sourceUrl": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684680"
   },
   {
    "date": "2026-12-15",
@@ -76,32 +89,6 @@
    "posPct": 75,
    "winLooksLike": "Both filings submitted by year end and CGT4255 reaches a recommended dose.",
    "sourceUrl": "https://finviz.com/news/417577/cogent-biosciences-reports-recent-business-highlights-and-third-quarter-2026-financial-results"
-  },
-  {
-   "date": "2026-12-30",
-   "windowEnd": "2026-12-30",
-   "dateLabel": "30 Dec 2026",
-   "certainty": "fixed",
-   "event": "FDA decision (PDUFA date) on bezuclastinib for non-advanced systemic mastocytosis; the GIST approval came six days early, so an earlier action is possible",
-   "assetId": "bezuclastinib-nonadvsm",
-   "type": "FDA decision",
-   "importance": "high",
-   "posPct": 90,
-   "winLooksLike": "On-time approval for a broad NonAdvSM population (indolent and smoldering) with hepatotoxicity as a warning that needs routine monitoring, no boxed warning and no restriction to prior avapritinib use.",
-   "sourceUrl": "https://finviz.com/news/417577/cogent-biosciences-reports-recent-business-highlights-and-third-quarter-2026-financial-results"
-  },
-  {
-   "date": "2027-01-11",
-   "windowEnd": "2027-01-31",
-   "dateLabel": "Jan 2027",
-   "certainty": "estimated",
-   "event": "US launch of bezuclastinib in NonAdvSM under a separate brand name (if approved; management said very late 2026 or early 2027), SM price disclosure and 2027 milestones update, likely around the J.P. Morgan Healthcare Conference",
-   "assetId": "bezuclastinib-nonadvsm",
-   "type": "Launch",
-   "importance": "medium",
-   "posPct": 85,
-   "winLooksLike": "Drug available within days of approval, price in line with or above Ayvakit (about $44,000 a month), and early payer coverage without step edits through Ayvakit.",
-   "sourceUrl": "https://stockanalysis.com/stocks/cogt/transcripts/787751-3rd-annual-guggenheim-healthcare-innovation-conference/"
   },
   {
    "date": "2027-02-16",
@@ -121,25 +108,51 @@
    "windowEnd": "2027-03-31",
    "dateLabel": "Early 2027",
    "certainty": "guided",
-   "event": "Further data from the SUMMIT avapritinib switch sub-study (management guided more data in early 2027 after the first look at ASH; meeting not named)",
+   "event": "Data from the SUMMIT sub-study switching patients from avapritinib to bezuclastinib: management guided a first look at ASH 2026 and more in early 2027, but the sub-study is not on the ASH programme under any title found. If it is not shown there, early 2027 is the first look (meeting not named)",
    "assetId": "bezuclastinib-nonadvsm",
    "type": "Phase 2 readout",
-   "importance": "low",
+   "importance": "medium",
    "posPct": 65,
-   "winLooksLike": "Symptom and tryptase gains after switching hold with longer follow-up and more patients.",
+   "winLooksLike": "Switched patients hold or improve symptom scores and tryptase with no new liver signal, supporting use after Ayvakit, the group a REMS is least likely to deter.",
    "sourceUrl": "https://stockanalysis.com/stocks/cogt/transcripts/787751-3rd-annual-guggenheim-healthcare-innovation-conference/"
+  },
+  {
+   "date": "2027-03-30",
+   "windowEnd": "2027-03-30",
+   "dateLabel": "About 30 Mar 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "FDA decision on bezuclastinib for non-advanced systemic mastocytosis. Cogent said on 7 Dec 2026 that the FDA will require a REMS with Elements to Assure Safe Use and that it expects the 30 Dec 2026 PDUFA date to be extended; no new date has been given. About 30 Mar 2027 assumes the usual three-month extension after a major amendment (an inference, not a company statement)",
+   "assetId": "bezuclastinib-nonadvsm",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Approval for a broad NonAdvSM population (indolent and smoldering) with a REMS whose documented liver tests stop after a fixed period, and no restriction to prior avapritinib use. Certified prescribers and pharmacies, patient enrolment and a boxed liver warning are the base case: every liver REMS read on the FDA's site has them.",
+   "sourceUrl": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-update-on-ongoing-review-of-ynqwhp4f5drc.html"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (estimate)",
+   "certainty": "estimated",
+   "event": "US launch of bezuclastinib in NonAdvSM under a separate brand name, if approved on the extended timetable, with the REMS operating from the first prescription; SM price disclosure. Before the 7 Dec 2026 update management had said very late 2026 or early 2027",
+   "assetId": "bezuclastinib-nonadvsm",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Drug available within about five weeks of approval, as Aqvesme was while its REMS was set up, prescribers and pharmacies able to certify quickly, price in line with or above Ayvakit (about $43,000 a month at the last list price found), and payer coverage without step edits through Ayvakit.",
+   "sourceUrl": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-update-on-ongoing-review-of-ynqwhp4f5drc.html"
   },
   {
    "date": "2027-05-04",
    "windowEnd": "2027-05-15",
    "dateLabel": "May 2027",
    "certainty": "estimated",
-   "event": "Q1 2027 results: first full quarter of GIST sales and first quarter of NonAdvSM sales",
-   "assetId": "bezuclastinib-nonadvsm",
+   "event": "Q1 2027 results: first full quarter of GIST sales, and the state of the NonAdvSM review and launch",
+   "assetId": "bezuclastinib-gist-2l",
    "type": "Commercial update",
    "importance": "high",
    "posPct": 50,
-   "winLooksLike": "Net product revenue on a path to the $278 million 2027 consensus, with SM starts split between new patients and Ayvakit switches.",
+   "winLooksLike": "GIST net revenue and patient starts ahead of expectations, with NonAdvSM approved and its REMS running. The $278 million 2027 consensus was set before the 7 Dec 2026 update.",
    "sourceUrl": "https://stockanalysis.com/stocks/cogt/forecast/"
   },
   {
@@ -173,12 +186,12 @@
    "windowEnd": "2027-08-15",
    "dateLabel": "Aug 2027",
    "certainty": "estimated",
-   "event": "Q2 2027 results: second full quarter of GIST and first full quarter of NonAdvSM sales",
+   "event": "Q2 2027 results: second full quarter of GIST sales and, if NonAdvSM is approved on the extended timetable, its first weeks of sales",
    "assetId": "bezuclastinib-nonadvsm",
    "type": "Commercial update",
    "importance": "medium",
    "posPct": 50,
-   "winLooksLike": "Sequential growth above 40% and SM contributing at least a third of revenue.",
+   "winLooksLike": "Sequential growth above 40% and early NonAdvSM starts under the REMS.",
    "sourceUrl": "https://stockanalysis.com/stocks/cogt/forecast/"
   },
   {
@@ -199,12 +212,12 @@
    "windowEnd": "2027-11-15",
    "dateLabel": "Nov 2027",
    "certainty": "estimated",
-   "event": "Q3 2027 results: first quarter with all three indications on the market (if AdvSM is approved)",
+   "event": "Q3 2027 results: first quarter with all three indications on the market (if NonAdvSM and AdvSM are both approved by mid-2027)",
    "assetId": "bezuclastinib-nonadvsm",
    "type": "Commercial update",
    "importance": "medium",
    "posPct": 50,
-   "winLooksLike": "Annualized revenue run-rate above $400 million and operating loss narrowing.",
+   "winLooksLike": "Revenue growing across GIST and both SM indications, and the operating loss narrowing.",
    "sourceUrl": "https://stockanalysis.com/stocks/cogt/forecast/"
   },
   {
@@ -217,7 +230,7 @@
    "type": "Commercial update",
    "importance": "medium",
    "posPct": 50,
-   "winLooksLike": "2027 revenue at or above the $278 million consensus and a 2028 plan that does not need a large equity raise.",
+   "winLooksLike": "2027 revenue at or above consensus (the $278 million figure predates the 7 Dec 2026 update) and a 2028 plan that does not need a large equity raise.",
    "sourceUrl": "https://stockanalysis.com/stocks/cogt/forecast/"
   },
   {
@@ -245,36 +258,37 @@
    "target": "KIT D816V and other KIT exon 17 mutations",
    "mechanism": "Oral type I tyrosine kinase inhibitor that selectively blocks mutant KIT (D816V) and does not inhibit PDGFR alpha or FLT3 (Ekitna label), with limited brain penetration per the company.",
    "stage": "Filed",
-   "stageDetail": "NDA submitted 30 Dec 2025 and accepted 16 Mar 2026; PDUFA date 30 Dec 2026; at acceptance the FDA had identified no review issues and planned no advisory committee.",
+   "stageDetail": "NDA submitted 30 Dec 2025 and accepted 16 Mar 2026 with a PDUFA date of 30 Dec 2026, under Breakthrough Therapy designation. On 7 Dec 2026 Cogent said the FDA, late in the review, will require a Risk Evaluation and Mitigation Strategy (REMS) with Elements to Assure Safe Use as part of a potential approval, and that it expects the PDUFA date to be extended; no new date has been given.",
    "designations": "Breakthrough Therapy (Oct 2025) for NonAdvSM patients previously treated with avapritinib and for smoldering SM; orphan drug designation for mastocytosis (FDA and EMA)",
    "rights": "Cogent holds exclusive worldwide rights under a July 2020 license from Plexxikon (Daiichi Sankyo group); no commercial partner in any territory, and management plans to file outside the US on its own.",
    "econType": "owned",
    "netMarginPct": 56,
    "econNote": "Wholly owned rare-disease drug: 65% steady-state margin less about 7% average Plexxikon royalty (tiered low- to high-single digit) = 58%; less 2 points for lower-priced sales outside the US, which Cogent plans to handle itself = 56%.",
-   "peakSalesUSDm": 1250,
-   "peakSalesBasis": "Own estimate; no published consensus peak found. Anchor: Ayvakit runs at about $936M annualized worldwide (Sanofi Q3 2026 pro forma $234M, up 14.4%), about 88% in the US, which implies roughly 2,500-2,700 US patients at $300-330K net each. Assume bezuclastinib reaches about 3,200 US patients by 2032 (about 40% of new starts plus switches from Ayvakit) at about $330K net = $1.05B, plus about $200M outside the US. SM price not disclosed; Ayvakit lists at a little over $44,000 a month.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Own estimate, set after a second check on 8 Dec 2026. Anchor: Ayvakit runs at about $936M annualized worldwide (Sanofi Q3 2026 pro forma $234M, up 14.4%), about 88% in the US, which implies roughly 2,500 US patients at about $330K net each. Until 7 Dec 2026 this line assumed about 3,200 US patients by 2032 at about $330K net = $1.05B, plus about $200M outside the US = $1.25B. The FDA will now require a REMS with Elements to Assure Safe Use for liver injury, and Ayvakit has none (FDA list of approved REMS, read 8 Dec 2026). The first revision on 8 Dec 2026 cut the US patient count by about 30% to reach $0.90B. The second check found that too mild, on how drugs sold under a REMS have fared against a rival in the same class without one: Tegsedi took at most 19% of its two-drug market against Onpattro (2020); Turalio 26% against Romvimza (April to September 2026, from a press summary); and bosentan, which kept its monthly liver tests, fell from about 72% to about 21% of the patients on bosentan or ambrisentan between 2011 and 2018 after ambrisentan's were dropped (Feldman and others, JAMA Network Open 2024; the shares are the reviewer's reading of the full text). Now: about 6,500 US patients on a KIT inhibitor by about 2032 (about 2,500 on Ayvakit today, growing about 12% a year to about 4,900, plus about 1,600 added by a second company promoting the class) x 23% = about 1,500 patients x $330K = $0.50B, plus about $105M outside the US = about $0.60B. Range: $0.4B (15% of 6,000 patients, a Tegsedi-like share) to $0.9B (30% of 7,000, which needs a REMS whose liver tests stop after a fixed period and good data in patients switching from Ayvakit). The two analyst forecasts published after the news are both lower: Stifel $412M for 2035, cut from $909M, and Leerink about $540M worldwide (press reports of 8 Dec 2026). Confidence is medium in the direction of the cut and low in its size. Where there is no rival in the class, a liver REMS has not stopped uptake (Filspari, mitapivat), so the cut is about competition with Ayvakit, not about the REMS alone. SM price not disclosed; the last Ayvakit list price found is $42,838 for 30 tablets (a January 2026 price filing, seen only in a search extract), so the earlier figure of a little over $44,000 a month is not confirmed.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2027.1,
-   "yearsToPeak": 5,
+   "launchYear": 2027.4,
+   "yearsToPeak": 6,
    "loeYear": 2039,
    "loeBasis": "Issued US composition and use patents expire in 2033 and 2034 (10-K); assume up to 5 years of patent term extension on one patent, to about 2038-2039. New chemical entity exclusivity runs to Nov 2031 and orphan exclusivity to 7 years from approval. Pending formulation patents (2043) and administration patents (2046) are not counted.",
    "remainingDevCostUSDm": 10,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 90,
-   "posApprovalPct": 90,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 85,
    "posBaseRatePct": 90,
-   "posRationale": "Filed base rate is about 90%. SUMMIT hit the primary and all key secondary endpoints in a placebo-controlled trial, the FDA flagged no review issues and planned no advisory committee at acceptance, and the same molecule and supply chain cleared FDA review on 24 Nov 2026. Not raised above base because the GIST label carries a boxed hepatotoxicity warning and SUMMIT showed 5.9% grade 3 or higher ALT/AST elevations in a chronic, non-fatal disease.",
-   "keyTrial": "SUMMIT Part 2 (NCT05186753), registrational Phase 2, n=178 (118 bezuclastinib, 60 placebo), randomized double-blind, once-daily bezuclastinib plus best supportive care versus placebo plus best supportive care for 24 weeks, then open-label extension.",
+   "posRationale": "Filed base rate is about 90%. SUMMIT hit the primary and all key secondary endpoints in a placebo-controlled trial, and the same molecule and supply chain cleared FDA review in GIST on 24 Nov 2026. Lowered to 80% on 8 Dec 2026 and set at 85% after a second check the same day. Cogent said on 7 Dec that the FDA will require a REMS with Elements to Assure Safe Use, citing the potential for severe liver injury in patients with near-normal life expectancy, and that it expects the decision date to be extended. The FDA framed the REMS as part of a potential approval, and Cogent reports no Hy's law or other severe liver injury case in any SM patient. The second check looked for earlier reviews that were extended because a REMS came late: all six it found ended in approval in the same review cycle (Camzyos, Filspari, Zulresso, Vanflyta, Myqorzo and Aqvesme, the last a liver REMS approved 16 days after its extended date), and the FDA's review goals reserve such extensions for cases where the new material could lead to approval in the current cycle (goals letter, read in a search extract). The six are the cases found, not a full count. The figure stays below the 90% base rate because the REMS has still to be agreed, no new date is set, and one recent liver case went the other way: tolebrutinib was rejected in December 2025 after an extension, though with Hy's law cases and a death in its trials, which bezuclastinib does not have in SM. The 5-point step back up is a judgment.",
+   "keyTrial": "SUMMIT Part 2 (NCT05186753), registrational Phase 2, randomized double-blind: 179 patients, 119 on bezuclastinib 100 mg once daily and 60 on placebo, both with best supportive care, for 24 weeks, then open-label extension (Boggs and others, Blood, online 30 Nov 2026). The safety percentages in the company releases are on 118 treated patients (by the arithmetic of the percentages).",
    "efficacy": "Week 24 mean change in total symptom score (MS2D2): -24.3 (-43%) versus -15.4 (-29%), p<0.001. At least 50% symptom reduction: 34.3% versus 18.1% (p=0.01); at least 30%: 65.4% versus 38.6% (p<0.001); tryptase reduced by 50% or more in 87.4%. At 48 weeks on drug: -32.0 points, 86% with at least 30% improvement, tryptase normalized in 83%.",
-   "safety": "ALT/AST elevations 22.0% versus 6.6% (grade 3 or higher 5.9% versus 0%); 5.9% discontinued for treatment-related events, all liver enzyme elevations that resolved. Hair color change 69.5%, altered taste 23.7%, nausea 22.0%; serious adverse events 4.2% versus 5.0%. The releases do not mention intracranial bleeding or cognitive events. The GIST label (600 mg with sunitinib) has a boxed hepatotoxicity warning.",
-   "evidenceGaps": "No head-to-head data against Ayvakit and symptom scales differ (MS2D2 versus ISM-SAF). SM label wording on liver monitoring, SM brand and SM price are unknown; management declined to discuss read-across from the GIST boxed warning. SUMMIT dose in mg is not stated in the releases or registry record opened, and no peer-reviewed SUMMIT paper is on PubMed. Avapritinib switch data (about 30 patients) are due at ASH in Dec 2026.",
-   "nextCatalyst": "FDA decision on 30 Dec 2026 (PDUFA date).",
-   "competition": "Ayvakit (avapritinib, Sanofi after its Blueprint purchase) is the only approved KIT inhibitor for indolent SM, with Q3 2026 sales of EUR 203M and a new 50 mg dose option. Bezuclastinib shows deep tryptase reductions and no reported bleeding or cognitive signal, but more liver enzyme elevations and frequent hair color change. Sanofi's elenestinib is in the 534-patient Phase 2/3 HARBOR trial (primary completion Sep 2032).",
+   "safety": "ALT/AST elevations 22.0% versus 6.6% (grade 3 or higher 5.9% versus 0%); 5.9% discontinued for treatment-related events, all liver enzyme elevations that resolved. Hair color change 69.5%, altered taste 23.7%, nausea 22.0%; serious adverse events 4.2% versus 5.0%. Adverse events of grade 3 or higher of any kind: 22.0% versus 10.0%; the liver enzyme rises came without bilirubin or clotting abnormalities (Boggs and others, Blood, online 30 Nov 2026). The releases do not mention intracranial bleeding or cognitive events. The GIST label (600 mg with sunitinib) has a boxed hepatotoxicity warning. On 7 Dec 2026 Cogent said the FDA cited the SUMMIT liver data in requiring a REMS with Elements to Assure Safe Use for NonAdvSM; the company says no Hy's law or other severe liver injury case has been seen in any SM patient on bezuclastinib, and that the only hepatic events were transient, manageable lab abnormalities. Every liver REMS with Elements to Assure Safe Use read on the FDA's site on 8 Dec 2026 (Aqvesme, Filspari, Turalio, tolvaptan) goes with a boxed warning, so a boxed liver warning on the SM label is the base case.",
+   "evidenceGaps": "No head-to-head data against Ayvakit and symptom scales differ (MS2D2 versus ISM-SAF). Not public: the design of the REMS (which liver tests must be documented, for how long, and whether each refill depends on them), the new FDA decision date, the label wording, and the SM brand and price. The SUMMIT results were published in Blood on 30 Nov 2026 (Boggs and others; dose 100 mg once daily), which an earlier version of this record missed; only the abstract was read. Data from the sub-study switching about 30 patients from avapritinib were promised in November for ASH in Dec 2026 and have no abstract on the programme under any title found; on 7 Dec 2026 Cogent said it would share more clinical data at the meeting without saying which, and one conference summary has management pointing to early 2027 for more.",
+   "nextCatalyst": "New FDA decision date for NonAdvSM: Cogent expects the 30 Dec 2026 PDUFA date to be extended and has given no new date. The usual three-month extension after a major amendment would put the decision at about 30 Mar 2027 (an inference, not a company statement).",
+   "competition": "Ayvakit (avapritinib, Sanofi after its Blueprint purchase) is the only approved KIT inhibitor for indolent SM, with Q3 2026 sales of EUR 203M and a new 50 mg dose option; it has no REMS. Bezuclastinib shows deep tryptase reductions and no reported bleeding or cognitive signal, but more liver enzyme elevations and frequent hair color change, and the FDA has said any NonAdvSM approval will come with a REMS (Cogent, 7 Dec 2026). Sanofi's elenestinib is in the 534-patient Phase 2/3 HARBOR trial (primary completion Sep 2032).",
    "categoryName": "Systemic mastocytosis: KIT D816V inhibitors (non-advanced)",
    "categoryArea": "Hematology",
    "categoryComparators": "Ayvakit (avapritinib; Sanofi/Blueprint), elenestinib (BLU-263; Sanofi/Blueprint, Phase 2/3), masitinib (AB Science, Phase 3; status unverified), midostaurin (Rydapt; Novartis, advanced SM only), cromolyn sodium and antihistamines (generic supportive care)",
    "risks": [
-    "Boxed or restrictive liver warning in the SM label",
+    "REMS with Elements to Assure Safe Use required by the FDA for NonAdvSM (7 Dec 2026): its design is not public, and Ayvakit has none; drugs under a REMS have held about a fifth to a quarter of a two-drug market against a rival without one",
+    "FDA decision delayed beyond 30 Dec 2026 with no new date; a complete response letter or a request for more data is still possible",
     "Slow share gains against entrenched Ayvakit and Sanofi contracting",
     "Hair color change in about 70% of patients deters some chronic users",
     "Core patents expire 2033-2034 before extension"
@@ -324,6 +338,26 @@
      "name": "ClinicalTrials.gov: elenestinib studies including HARBOR (NCT04910685)",
      "date": "2026.11.24",
      "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=elenestinib&pageSize=20"
+    },
+    {
+     "name": "Cogent press release: FDA update on the NonAdvSM review (REMS required; PDUFA date expected to be extended)",
+     "date": "2026.12.07",
+     "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-update-on-ongoing-review-of-ynqwhp4f5drc.html"
+    },
+    {
+     "name": "FDA list of approved REMS (no entry for Ayvakit or Ekitna)",
+     "date": "2026.12.08",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm"
+    },
+    {
+     "name": "ASH 2026 programme: bezuclastinib posters 2009, 2015 and 2040 (12 Dec) and 5560 and 5562 (14 Dec); no switch sub-study abstract found",
+     "date": "2026.12.08",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684680"
+    },
+    {
+     "name": "Boggs and others, Bezuclastinib versus placebo in nonadvanced systemic mastocytosis, Blood, online 30 Nov 2026 (abstract on PubMed)",
+     "date": "2026.11.30",
+     "url": "https://doi.org/10.1182/blood.2026035031"
     }
    ]
   },
@@ -442,7 +476,7 @@
    "posNextCatalystPct": 90,
    "posApprovalPct": 90,
    "posBaseRatePct": 90,
-   "posRationale": "Filed base rate about 90%. APEX met its primary endpoint with a 65% response rate, the FDA flagged no review issues and planned no advisory committee at acceptance, avapritinib set the single-arm precedent in this disease, and the molecule is already approved in GIST. Held at base because the trial is single-arm with 81 patients and survival data are immature.",
+   "posRationale": "Filed base rate about 90%. APEX met its primary endpoint with a 65% response rate, the FDA flagged no review issues and planned no advisory committee at acceptance, avapritinib set the single-arm precedent in this disease, and the molecule is already approved in GIST. Held at base because the trial is single-arm with 81 patients and survival data are immature. Unchanged after Cogent's 7 Dec 2026 update on NonAdvSM: the release does not mention this application, and the FDA's stated reason for the REMS (severe liver injury risk in patients with near-normal life expectancy) is specific to non-advanced disease. A REMS attaches to a product and its brand, not to one use, so if both SM uses share a brand it would cover AdvSM prescribing too (Agios kept its older use of mitapivat free of a REMS by giving thalassemia its own brand, Aqvesme); the effect on AdvSM use should be small, because these patients are already monitored closely. Cogent has not said whether the two SM uses will share a brand.",
    "keyTrial": "APEX Part 2 (NCT04996875), registrational Phase 2, n=81 treated at 150 mg once daily (57 SM with associated hematologic neoplasm, 11 aggressive SM, 13 mast cell leukemia), open-label single arm, no comparator; data cutoff 31 Mar 2026.",
    "efficacy": "Overall response rate 65% by modified IWG-MRT-ECNM criteria in 68 evaluable patients (57% complete or partial response); 81% by pure pathologic response criteria in 81 patients. Twelve-month progression-free survival 79% and overall survival 87%. Tryptase reduced by 50% or more in 89%.",
    "safety": "Treatment-related events: neutropenia 31%, hair color change 31%, altered taste 28%, thrombocytopenia 25%, ALT/AST elevation 21% (two grade 3 cases, one discontinuation). Overall grade 3 or higher rates, deaths and bleeding events are not given in the release.",
@@ -455,7 +489,8 @@
    "risks": [
     "Small market already served by Ayvakit",
     "Single-arm dataset could draw a narrower label or post-marketing requirements",
-    "Cytopenias in a frail population"
+    "Cytopenias in a frail population",
+    "A REMS agreed for NonAdvSM would cover AdvSM prescribing too if both SM uses share one brand (not stated by the company)"
    ],
    "sources": [
     {
@@ -477,6 +512,11 @@
      "name": "ClinicalTrials.gov: bezuclastinib studies (APEX NCT04996875)",
      "date": "2026.11.19",
      "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=bezuclastinib&pageSize=20"
+    },
+    {
+     "name": "Cogent press release: FDA update on the NonAdvSM review (does not mention the AdvSM application)",
+     "date": "2026.12.07",
+     "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-update-on-ongoing-review-of-ynqwhp4f5drc.html"
     }
    ]
   }
@@ -538,13 +578,13 @@
    "url": "https://finviz.com/news/379818/cogent-biosciences-reports-recent-business-highlights-and-second-quarter-2026-financial-results"
   },
   {
-   "name": "SEC EDGAR filing index for Cogent (no filings after 5 Nov 2026)",
-   "date": "2026.11.25",
+   "name": "SEC EDGAR filing index for Cogent (no filings after 5 Nov 2026; checked again 8 Dec 2026)",
+   "date": "2026.12.08",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622229&type=&dateb=&owner=exclude&count=40"
   },
   {
-   "name": "stockanalysis.com COGT analyst forecast",
-   "date": "2026.11.25",
+   "name": "stockanalysis.com COGT analyst forecast (read 25 Nov and 8 Dec 2026)",
+   "date": "2026.12.08",
    "url": "https://stockanalysis.com/stocks/cogt/forecast/"
   },
   {
@@ -561,18 +601,88 @@
    "name": "Sanofi Q3 2026 results press release (SEC 6-K exhibit)",
    "date": "2026.10.30",
    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm"
+  },
+  {
+   "name": "Cogent press release: FDA update on the ongoing review of bezuclastinib in NonAdvSM",
+   "date": "2026.12.07",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-update-on-ongoing-review-of-ynqwhp4f5drc.html"
+  },
+  {
+   "name": "FDA list of approved REMS (no entry for Ayvakit or Ekitna)",
+   "date": "2026.12.08",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm"
+  },
+  {
+   "name": "ASH 2026 programme page for poster 2009 (one of five bezuclastinib posters)",
+   "date": "2026.12.08",
+   "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684680"
+  },
+  {
+   "name": "Yahoo Finance price history for COGT (closes of $38.47 on 7 Dec and $26.20 on 8 Dec 2026; 52-week range to 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://finance.yahoo.com/quote/COGT/history/"
+  },
+  {
+   "name": "Boggs and others, Bezuclastinib versus placebo in nonadvanced systemic mastocytosis, Blood, online 30 Nov 2026 (abstract on PubMed)",
+   "date": "2026.11.30",
+   "url": "https://doi.org/10.1182/blood.2026035031"
+  },
+  {
+   "name": "BioSpace: Leerink cuts its NonAdvSM forecast to about $540M; Aqvesme liver tests every four weeks for 24 weeks",
+   "date": "2026.12.08",
+   "url": "https://www.biospace.com/fda/cogent-braces-for-fda-delay-after-surprise-rems-request-for-rare-disease-drug"
+  },
+  {
+   "name": "Stocktwits via Yahoo Finance: Stifel cuts its NonAdvSM peak to $412M from $909M and downgrades to Hold",
+   "date": "2026.12.08",
+   "url": "https://finance.yahoo.com/healthcare/articles/cogt-stock-crashes-over-30-113033613.html"
+  },
+  {
+   "name": "stockanalysis.com analyst ratings history for COGT (eight actions dated 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://stockanalysis.com/stocks/cogt/ratings/"
+  },
+  {
+   "name": "FDA REMS page for Aqvesme (a liver REMS; one of four read for design by the second check)",
+   "date": "2026.12.08",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm?event=IndvRemsDetails.page&REMS=452"
+  },
+  {
+   "name": "Feldman and others, Removing the FDA's boxed hepatotoxicity warning and liver function testing requirement for ambrisentan, JAMA Network Open 2024",
+   "date": "2024.07",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2024.19873"
+  },
+  {
+   "name": "Agios release: FDA approves Aqvesme, with a REMS and its own brand",
+   "date": "2025.12.23",
+   "url": "https://finance.yahoo.com/news/u-fda-approves-agios-aqvesme-004500555.html"
+  },
+  {
+   "name": "21 CFR 314.60 (a major amendment late in a review extends it by three months)",
+   "date": "2026.12.08",
+   "url": "https://www.law.cornell.edu/cfr/text/21/314.60"
+  },
+  {
+   "name": "Bristol Myers Squibb release: new PDUFA date for mavacamten (extension to review the REMS)",
+   "date": "2021.11.19",
+   "url": "https://www.businesswire.com/news/home/20211119005267/en/Bristol-Myers-Squibb-Announces-New-PDUFA-Date-for-Mavacamten"
+  },
+  {
+   "name": "Agios release: update on the PDUFA goal date for mitapivat in thalassemia (REMS submitted)",
+   "date": "2025.09.04",
+   "url": "https://investor.agios.com/news-releases/news-release-details/agios-provides-update-us-pdufa-goal-date-pyrukyndr-mitapivat"
   }
  ],
- "researchNotes": "Verified this session: status (no EDGAR filing after 5 Nov 2026), the 24 Nov 2026 GIST approval (release and label text, including the boxed hepatotoxicity warning, 600 mg dose and n=413), PDUFA dates of 30 Dec 2026 and 29 Jun 2027 (Q3 release and acceptance releases), SUMMIT, PEAK and APEX numbers, share counts, cash, debt, operating expenses, runway and analyst targets. The 10-Q main document only rendered through the equity statement, so the notes were read from the filing's data pages (R17, R18, R34, R42) and the management discussion was not read.\n\nNew facts the draft missed: (1) Ekitna list price is just over $49,000 a month (approval call, 24 Nov 2026); the draft assumed $35,000. (2) Management said the SM applications were filed under a separate brand name and Ekitna is reserved for GIST. (3) Management plans a European filing in 2027 on its own, with GIST the focus, and cites most-favored-nation pricing as the reason not to partner. (4) Velzatinib is IDRX-42: both GSK trials list code GSK6042981. (5) Both the 10-K and 10-Q describe the Plexxikon royalty as low- to high-single digit; the draft's claim that the 10-K says mid- to high-single digit is wrong. The $5.0M regulatory milestone was paid in Q1 2026 and about $15.0M more may fall due within 12 months.\n\nShare count conflict: finviz and stockanalysis show 174.0M shares and a $6.28B market cap (common only). This record uses 188.36M, adding the Series A and Series B non-voting convertible preferred as converted, giving $6.80B. The 10-Q is the more credible source.\n\nProfile: commercial_stage because Ekitna has been on sale since 24 Nov 2026, although no product revenue has been reported yet (last twelve months revenue is zero and the 10-Q, filed before approval, calls the company clinical-stage). A strict reading of the definition would give clinical_stage and a 12% discount rate, which would lower the valuation further.\n\nSource conflicts: the Q3 release says the 40-patient first-line GIST cohort takes exon 9 or exon 11 patients, while ClinicalTrials.gov (updated 19 Nov 2026) says exon 9 only; the release is newer company wording and is used. Grade 3 ALT/AST is 10.8% in the PEAK release and 8% in the label. The APEX release's forward-looking section says IND where the body says NDA.\n\nUnverified: (1) option weighted exercise price (estimated $12.50); (2) SUMMIT dose in mg; (3) published analyst peak-sales estimates, so all peaks are my estimates; (4) the draft's $3.5B NonAdvSM and $500M AdvSM opportunity figures, which I could not trace and no longer rely on; (5) SM price, brand and label wording; (6) the exact FDA action date for GIST (the release is dated 24 Nov 2026); (7) any at-the-market share sales after 3 Nov 2026; (8) masitinib's current status; (9) the investor site and corporate deck returned HTTP 403, and DailyMed does not list the label yet. Conference facts come from stockanalysis.com transcript pages read through a summarizer, not the audio.\n\nPrograms left out of the asset lines: CGT4255 (brain-penetrant mutant ErbB2 inhibitor, Phase 1, NCT07361562), CGT6297 (PI3K alpha inhibitor, Phase 1 started Jul 2026, NCT07383506), CGT1815 (pan-KRAS(ON)) and CGT1145 (JAK2 V617F), both preclinical with filings guided for Q4 2026. None has human data or a dated readout. CGT4859 (FGFR2/3, NCT06777316) is active but not recruiting and absent from the Q3 release, so it looks deprioritized. First-line GIST and the investigator-run SARC044 study are upside within the GIST line; management says a larger first-line registration study will follow but gave no design or date. GSK's velzatinib Phase 3 against sunitinib has a 30 May 2028 primary completion date, so its readout probably falls just after the tracker window.\n\nModel check: I cut the NonAdvSM peak from $1,400M to $1,250M (the draft leaned on a $3.5-4B class market that Ayvakit's 14% growth does not support) and the GIST peak from $1,200M to $1,100M (rebuilt on the verified price and management's patient count with real-world duration). Scaling the draft read-out, the lines are worth roughly $2.36B (NonAdvSM after 90% probability), $2.43B (GIST) and $0.34B (AdvSM), about $5.1B; adding $791M cash and subtracting $230M debt gives about $5.7B, or about $27 per diluted share, against $36.08 and a $57.73 mean analyst target. The 25% gap to the share price is within tolerance. The gap to the analyst target probably reflects higher street peak sales (management cites a $2.5B US GIST opportunity), longer assumed exclusivity (formulation patents to 2043), first-line GIST and takeover value; I did not adjust inputs to close it.",
+ "researchNotes": "Verified this session: status (no EDGAR filing after 5 Nov 2026), the 24 Nov 2026 GIST approval (release and label text, including the boxed hepatotoxicity warning, 600 mg dose and n=413), PDUFA dates of 30 Dec 2026 and 29 Jun 2027 (Q3 release and acceptance releases), SUMMIT, PEAK and APEX numbers, share counts, cash, debt, operating expenses, runway and analyst targets. The 10-Q main document only rendered through the equity statement, so the notes were read from the filing's data pages (R17, R18, R34, R42) and the management discussion was not read.\n\nNew facts the draft missed: (1) Ekitna list price is just over $49,000 a month (approval call, 24 Nov 2026); the draft assumed $35,000. (2) Management said the SM applications were filed under a separate brand name and Ekitna is reserved for GIST. (3) Management plans a European filing in 2027 on its own, with GIST the focus, and cites most-favored-nation pricing as the reason not to partner. (4) Velzatinib is IDRX-42: both GSK trials list code GSK6042981. (5) Both the 10-K and 10-Q describe the Plexxikon royalty as low- to high-single digit; the draft's claim that the 10-K says mid- to high-single digit is wrong. The $5.0M regulatory milestone was paid in Q1 2026 and about $15.0M more may fall due within 12 months.\n\nShare count conflict: finviz and stockanalysis show 174.0M shares and a $6.28B market cap (common only). This record uses 188.36M, adding the Series A and Series B non-voting convertible preferred as converted, giving $6.80B. The 10-Q is the more credible source.\n\nProfile: commercial_stage because Ekitna has been on sale since 24 Nov 2026, although no product revenue has been reported yet (last twelve months revenue is zero and the 10-Q, filed before approval, calls the company clinical-stage). A strict reading of the definition would give clinical_stage and a 12% discount rate, which would lower the valuation further.\n\nSource conflicts: the Q3 release says the 40-patient first-line GIST cohort takes exon 9 or exon 11 patients, while ClinicalTrials.gov (updated 19 Nov 2026) says exon 9 only; the release is newer company wording and is used. Grade 3 ALT/AST is 10.8% in the PEAK release and 8% in the label. The APEX release's forward-looking section says IND where the body says NDA.\n\nUnverified: (1) option weighted exercise price (estimated $12.50); (2) SUMMIT dose in mg; (3) published analyst peak-sales estimates, so all peaks are my estimates; (4) the draft's $3.5B NonAdvSM and $500M AdvSM opportunity figures, which I could not trace and no longer rely on; (5) SM price, brand and label wording; (6) the exact FDA action date for GIST (the release is dated 24 Nov 2026); (7) any at-the-market share sales after 3 Nov 2026; (8) masitinib's current status; (9) the investor site and corporate deck returned HTTP 403, and DailyMed does not list the label yet. Conference facts come from stockanalysis.com transcript pages read through a summarizer, not the audio.\n\nPrograms left out of the asset lines: CGT4255 (brain-penetrant mutant ErbB2 inhibitor, Phase 1, NCT07361562), CGT6297 (PI3K alpha inhibitor, Phase 1 started Jul 2026, NCT07383506), CGT1815 (pan-KRAS(ON)) and CGT1145 (JAK2 V617F), both preclinical with filings guided for Q4 2026. None has human data or a dated readout. CGT4859 (FGFR2/3, NCT06777316) is active but not recruiting and absent from the Q3 release, so it looks deprioritized. First-line GIST and the investigator-run SARC044 study are upside within the GIST line; management says a larger first-line registration study will follow but gave no design or date. GSK's velzatinib Phase 3 against sunitinib has a 30 May 2028 primary completion date, so its readout probably falls just after the tracker window.\n\nModel check: I cut the NonAdvSM peak from $1,400M to $1,250M (the draft leaned on a $3.5-4B class market that Ayvakit's 14% growth does not support) and the GIST peak from $1,200M to $1,100M (rebuilt on the verified price and management's patient count with real-world duration). Scaling the draft read-out, the lines are worth roughly $2.36B (NonAdvSM after 90% probability), $2.43B (GIST) and $0.34B (AdvSM), about $5.1B; adding $791M cash and subtracting $230M debt gives about $5.7B, or about $27 per diluted share, against $36.08 and a $57.73 mean analyst target. The 25% gap to the share price is within tolerance. The gap to the analyst target probably reflects higher street peak sales (management cites a $2.5B US GIST opportunity), longer assumed exclusivity (formulation patents to 2043), first-line GIST and takeover value; I did not adjust inputs to close it.\n\n8 Dec 2026 update, after Cogent's release of 7 Dec 2026: the FDA, late in the review, will require a REMS with Elements to Assure Safe Use as part of a potential NonAdvSM approval, and Cogent expects the 30 Dec 2026 PDUFA date to be extended (no new date). The FDA's stated reason is the potential for severe liver injury in patients with near-normal life expectancy, and gaps in prescriber knowledge of, and adherence to, transaminase monitoring early in treatment; Cogent reports no Hy's law or other severe liver injury case in any SM patient. The release does not mention the AdvSM application. Changes, all my own judgment at the time (a second check later the same day changed three of them; see the last paragraph): NonAdvSM approval odds 90% to 80% (the standard 10-point step when the source is silent on odds); peak sales $1,250M to $900M (about 2,200 US patients in place of 3,200 because Ayvakit has no REMS; arithmetic in the peak-sales basis); launch 2027.1 to 2027.4, with the FDA decision catalyst moved to about 30 Mar 2027 on the assumption of the usual three-month extension after a major amendment (the company has given no date). Years to peak, margin, exclusivity and the AdvSM and GIST lines are unchanged. Model value per diluted share: $26.96 before, $22.64 after (NonAdvSM line $2,361M to $1,450M). Each 5 points of approval odds is worth about $0.43 a share and each $100M of peak sales about $0.77; with the peak left at $1,250M the value would be $25.34, and at $600M $20.34. Also corrected: the ASH catalyst (five posters on 12 and 14 Dec; the avapritinib switch sub-study is not on the programme) and the launch and quarterly-results catalysts that assumed a January 2027 SM launch. Checked on 8 Dec 2026: the release text; the FDA's list of approved REMS has no entry for Ayvakit or Ekitna; EDGAR shows no Cogent filing after 5 Nov 2026, so there is no 8-K for this update; closes of $38.47 on 7 Dec and $26.20 on 8 Dec (down 32%). Later on 8 Dec 2026 the price on this record was moved from the 25 Nov 2026 close ($36.08) to the 8 Dec close ($26.20; 52-week range $24.77 to $43.39), so that the model is compared with a price that reflects the news: the model value is 14% below $26.20, against 37% below $36.08. Every other company in the tracker stays priced at the 25 Nov 2026 close. The diluted share count (211M) was left as worked out at $36.08. Analyst targets read on 8 Dec 2026: mean $53.64 across 12 analysts (from $57.73 on 25 Nov), with six of the eight firms that published that day cutting their targets by 9% to 33%, one of them, Stifel, also moving to Hold. Not known: the REMS design, the new decision date, whether the label will carry a boxed warning, and whether a REMS would also apply to AdvSM.\n\nSecond check, 8 Dec 2026 (an independent review of the update above, then my decisions). Changes: NonAdvSM peak sales $900M to $600M, years to peak 5 to 6, approval odds 80% to 85%; the launch year (2027.4), the estimated decision date (about 30 Mar 2027), the AdvSM line (90%, $200M) and the GIST line are kept. Model value per diluted share: $22.64 before, $20.29 after, 23% below the $26.20 close (NonAdvSM line $1,450M to $953M). By step: peak -$2.30, odds +$0.29, years to peak -$0.34. Reasons. Peak: drugs sold under a REMS against a rival in the same class without one have held about a fifth to a quarter of the two-drug market (Tegsedi, Turalio, bosentan; figures in the peak-sales basis), and the two analyst forecasts published after the news are lower still (Stifel $412M, Leerink about $540M); where there is no rival, a liver REMS has not stopped uptake (Filspari $322M in its third year; US mitapivat sales $48.7M in Q3 2026 against $12.3M a year before). Years to peak: prescribers, pharmacies and patients must enrol before the first prescription and share has to come from Ayvakit; the reviewer gave this low confidence and I took it as a judgment. Odds: all six earlier reviews found that were extended for a late REMS ended in approval in the same cycle. Corrected: the SUMMIT paper (Blood, online 30 Nov 2026) had been missed, so the dose (100 mg), the randomized numbers (119 and 60) and the rate of grade 3 or higher events (22.0% versus 10.0%) are now in the record; the ASH wording now says that no abstract covers the switch sub-study but that Cogent has said more clinical data will be shared at the meeting; the analyst count (eight firms on 8 Dec, not five); the Ayvakit list price ($42,838 for 30 tablets is the last figure found); and the test for a good or bad REMS, which had treated certified pharmacies and a boxed warning as the bad case when every liver REMS read on the FDA's site has both (Aqvesme, Filspari, Turalio, tolvaptan). What differs between them is how long liver tests must be documented: Aqvesme's stop at 24 weeks, the others run as long as the patient is treated. Class files: the verdict stays Comparable with its test rewritten around that duration; the best-in-class status moves from Possible candidate to Not a candidate, because on that file's own scores bezuclastinib is ahead of Ayvakit on nothing. New since the update: Stifel cut its NonAdvSM peak to $412M from $909M and moved to Hold; Leerink cut to about $540M and said the FDA may ask for close monitoring only for a fixed period, citing Aqvesme; Raymond James reported doctors saying most patients already have regular blood tests; nothing new from Cogent (no date, no REMS detail, no filing). Sensitivities on the new inputs: each $100M of peak sales is worth about $0.76 a share and each 5 points of odds about $0.27; a peak of $400M gives $18.77, $900M $22.57 and $1,250M $25.23; odds of 80% give $20.02 and 90% $20.56; five years to peak gives $20.63 and seven $19.96; a launch at 2027.75 gives $20.06; the reviewer's low case (peak $400M, 80%, launch 2027.75) gives $18.45 and its high case (peak $900M, 90%, five years to peak) $23.51; with no NonAdvSM approval at all the model gives $15.73; the $26.20 price would need a NonAdvSM peak of about $1,380M. The stress test gives $14.30. Checked again by me on 8 Dec 2026: the Blood abstract on PubMed; the eight analyst actions on stockanalysis.com; the sentence in Cogent's release about data at ASH; the Stifel and Leerink figures in the two press reports; the bosentan paper's abstract on PubMed (its market shares are the reviewer's reading of the full text); the goal of the Aqvesme REMS on the FDA's page. Not re-checked by me: the Tegsedi, Turalio, Filspari and mitapivat sales figures, the six extension cases, and the REMS documents themselves. Not known: the REMS design, the new decision date, and whether Cogent will use one SM brand for both uses.",
  "_verified": true,
  "longTermAssets": {
   "grade": "Solid",
   "anchorAsset": "bezuclastinib (Ekitna in second-line GIST; unbranded in systemic mastocytosis)",
-  "reason": "Bezuclastinib is approved (24 Nov 2026) in second-line GIST with sunitinib on a positive 413-patient Phase 3 (median PFS 16.5 vs 9.2 months, HR 0.50), the first new second-line option in about 20 years, and has a positive placebo-controlled registrational Phase 2 in non-advanced SM (SUMMIT, p<0.001, PDUFA 30 Dec 2026) plus a single-arm AdvSM filing (PDUFA 29 Jun 2027); Cogent holds exclusive worldwide rights under a Plexxikon license with no partner and keeps about 52-56% of sales after a single-digit royalty. It stays Solid and not Franchise because the markets are niche (own peak estimates of about $1.1B GIST, $1.25B NonAdvSM, $0.2B AdvSM), all value sits in one molecule facing entrenched Ayvakit in SM and GSK's velzatinib in GIST, and the 2039 exclusivity year is an assumption (issued patents expire 2033-2034, so 2039 needs patent term extension).",
+  "reason": "Bezuclastinib is approved (24 Nov 2026) in second-line GIST with sunitinib on a positive 413-patient Phase 3 (median PFS 16.5 vs 9.2 months, HR 0.50), the first new second-line option in about 20 years, and has a positive placebo-controlled registrational Phase 2 in non-advanced SM (SUMMIT, p<0.001; the FDA decision is expected to slip past 30 Dec 2026 because the FDA will require a REMS) plus a single-arm AdvSM filing (PDUFA 29 Jun 2027); Cogent holds exclusive worldwide rights under a Plexxikon license with no partner and keeps about 52-56% of sales after a single-digit royalty. It stays Solid and not Franchise because the markets are niche (own peak estimates of about $1.1B GIST, $0.6B NonAdvSM, $0.2B AdvSM), all value sits in one molecule facing entrenched Ayvakit in SM and GSK's velzatinib in GIST, and the 2039 exclusivity year is an assumption (issued patents expire 2033-2034, so 2039 needs patent term extension).",
   "exclusivityThrough": "2039",
   "threats": [
    "GSK's velzatinib (IDRX-42) Phase 3 against sunitinib in second-line GIST (primary completion May 2028) and an 800-patient first-line trial against imatinib could displace or cap the Ekitna-plus-sunitinib combination from about 2029",
-   "Sanofi's Ayvakit (about $940M a year, new 50 mg dose, strong contracting) and follow-on elenestinib (Phase 2/3) could limit bezuclastinib's SM share, especially if the SM label carries a boxed or restrictive liver warning like the GIST boxed warning, on top of hair color change in about 70% of patients",
+   "Sanofi's Ayvakit (about $940M a year, new 50 mg dose, strong contracting) and follow-on elenestinib (Phase 2/3) could limit bezuclastinib's SM share, all the more because the FDA will require a REMS for NonAdvSM (7 Dec 2026) and Ayvakit has none, on top of hair color change in about 70% of patients",
    "Exclusivity is thinner than it looks: issued patents expire 2033-2034 and NCE exclusivity ends Nov 2031, so 2039 depends on patent term extension, and real-world GIST treatment duration is expected to fall below the 23-month trial estimate"
   ],
   "checked": true

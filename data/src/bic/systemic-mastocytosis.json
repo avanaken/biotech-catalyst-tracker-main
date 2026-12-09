@@ -33,9 +33,9 @@
    "tracked": true,
    "efficacy": 3,
    "safety": 3,
-   "convenience": 4,
+   "convenience": 3,
    "evidence": 3,
-   "note": "SUMMIT randomized Phase 2: week 24 symptom change -24.3 vs -15.4 (MS2D2, different scale from PIONEER), 87.4% vs 0% with 50% tryptase reduction; ALT/AST elevation 22.0% (grade 3 or higher 5.9%), 5.9% stopped for liver enzymes, hair color change 69.5%. Efficacy is 3 because the symptom gap versus avapritinib is not shown to be larger; only tryptase depth is."
+   "note": "SUMMIT randomized Phase 2: week 24 symptom change -24.3 vs -15.4 (MS2D2, different scale from PIONEER), 87.4% vs 0% with 50% tryptase reduction; ALT/AST elevation 22.0% (grade 3 or higher 5.9%), 5.9% stopped for liver enzymes, hair color change 69.5%. Efficacy is 3 because the symptom gap versus avapritinib is not shown to be larger; only tryptase depth is. On 7 Dec 2026 Cogent said the FDA will require a REMS with Elements to Assure Safe Use for non-advanced SM, which Ayvakit does not have: convenience was lowered from 4 to 3 on 8 Dec 2026, and safety is unchanged because the trial data are."
   },
   {
    "drug": "bezuclastinib (advanced SM)",
@@ -64,14 +64,14 @@
    "ticker": "COGT",
    "assetId": "bezuclastinib-nonadvsm",
    "drug": "bezuclastinib (non-advanced SM)",
-   "status": "Possible candidate",
+   "status": "Not a candidate",
    "evidenceGrade": "Cross-trial comparison",
    "edge": "Deeper tryptase reduction: 87.4% of SUMMIT patients had a 50% or more reduction versus 53.9% in PIONEER, but tryptase is a biomarker, not the main endpoint. On symptoms the gap is small and not like-for-like: placebo-adjusted -8.9 MS2D2 points versus -5.69 ISM-SAF points on different scales, or about 14 versus 12 points of baseline (calculated), and 50% responder gaps of about 16 versus 15 points (34.3% vs 18.1% against 25% vs 10%; SUMMIT figures from the company record, unverified).",
    "against": "avapritinib (Ayvakit) in indolent SM",
-   "proofEvent": "FDA decision on the non-advanced SM NDA, with the label's liver warning and monitoring wording as the real test; ASH 2026 first data from the avapritinib-to-bezuclastinib switch sub-study (patient number not stated in the Q3 release; the class record says about 30) in mid-December.",
-   "proofDate": "2026-12-30",
-   "proofDateLabel": "PDUFA date, 30 Dec 2026",
-   "whatWouldDisprove": "A complete response letter, or an SM label with a boxed hepatotoxicity warning and mandatory serial liver testing (the GIST label already has one, with ALT/AST rises in 43% on the combination), would end the safety-parity case; no response in the ASH switch cohort would also weaken it. A randomized head-to-head is not planned, so the symptom edge stays unproven."
+   "proofEvent": "Data from the avapritinib-to-bezuclastinib switch sub-study (no abstract on the ASH 2026 programme; Cogent said on 7 Dec 2026 that more clinical data would be shared there, and otherwise early 2027; patient number not stated in the Q3 release, the class record says about 30), and the FDA decision with the design of the REMS: how long liver tests must be documented, and whether each refill depends on them.",
+   "proofDate": "2027-03-30",
+   "proofDateLabel": "FDA decision, about 30 Mar 2027 (estimate; the 30 Dec 2026 date is expected to be extended)",
+   "whatWouldDisprove": "It no longer meets the test for a candidate: on this file's scores it is level with Ayvakit on efficacy and evidence and behind on safety and convenience, and the REMS, which Ayvakit does not have, will bring certified prescribers and pharmacies, patient enrolment and very likely a boxed warning, as every liver REMS read on the FDA's site does. It would become a Possible candidate again if the switch sub-study showed responses in patients who had not done well on Ayvakit and the REMS documented liver tests only for a fixed period (Aqvesme's stop at 24 weeks). No head-to-head trial is planned."
   },
   {
    "ticker": "COGT",
@@ -189,9 +189,29 @@
    "name": "Sanofi Q3 2026 results, Form 6-K",
    "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm",
    "date": "2026-10-30"
+  },
+  {
+   "name": "Cogent: FDA update on the review of bezuclastinib in non-advanced SM (REMS required; PDUFA date expected to be extended)",
+   "url": "https://www.stocktitan.net/news/COGT/cogent-biosciences-announces-fda-update-on-ongoing-review-of-ynqwhp4f5drc.html",
+   "date": "2026-12-07"
+  },
+  {
+   "name": "FDA list of approved REMS (no entry for Ayvakit), read 8 Dec 2026",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm",
+   "date": "2026-12-08"
+  },
+  {
+   "name": "Boggs and others, Bezuclastinib versus placebo in nonadvanced systemic mastocytosis, Blood, online 30 Nov 2026 (abstract on PubMed)",
+   "url": "https://doi.org/10.1182/blood.2026035031",
+   "date": "2026-11-30"
+  },
+  {
+   "name": "FDA REMS page for Aqvesme (a liver REMS; one of four read for design), read 8 Dec 2026",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm?event=IndvRemsDetails.page&REMS=452",
+   "date": "2026-12-08"
   }
  ],
- "notes": "No randomized trial compares two active drugs in systemic mastocytosis, completed or ongoing: SUMMIT, PIONEER and HARBOR are all placebo-controlled, and APEX, PATHFINDER, EXPLORER and the midostaurin studies are single-arm (registry searches on bezuclastinib, avapritinib, midostaurin and elenestinib, 26 Nov 2026; the randomized-study search was read only in its first 100,000 of about 1 million characters, so a missed study cannot be fully excluded). Indirect evidence exists only for avapritinib versus midostaurin: a 2022 unanchored matching-adjusted comparison in Future Oncology (overall survival hazard ratio 0.44, 95% CI 0.25-0.76; response odds ratio 4.06, 95% CI 3.09-5.33; complete remission odds ratio 9.56, 95% CI 0.97-93.81, not significant) and a retrospective pooled analysis in Blood (23 Nov 2026) linking avapritinib to better survival after risk-score adjustment (no numbers in the abstract). NCT04695431 compared avapritinib with an external control group, not a randomized arm. There is no indirect comparison of bezuclastinib with avapritinib, and a Nov 2026 review abstract reports none, so all bezuclastinib-versus-avapritinib claims are cross-trial. Rating change: bezuclastinib in non-advanced SM was downgraded from Leading candidate to Possible candidate because its only large gap is tryptase depth (a biomarker), the symptom gap is small, the scales differ, SUMMIT also enrolled smoldering SM while PIONEER enrolled indolent SM only, and its safety is worse (liver enzyme rises, 5.9% versus 0.7% early discontinuation). Cross-trial caveats: SUMMIT used the MS2D2 symptom scale and PIONEER used ISM-SAF, so symptom gaps (-8.9 vs -5.69 points) are not comparable, and the baseline-percentage figures are our calculation; APEX's 65% response includes clinical improvement while the 57% figures for both drugs exclude it, and avapritinib's 57% comes from a 53-patient label population with 11.6 months median follow-up versus APEX's 68 evaluable patients. The 34.3% vs 18.1% SUMMIT symptom responder rates are from the company record and were not in the releases opened (only p=0.0142 was). Unverified: SUMMIT dose in mg (not in the registry or releases), SUMMIT arm sizes (not in the SEC release), the size of the ASH switch cohort, masitinib's current status, midostaurin sales, and any BLU-808 or other KIT inhibitor in SM (none found in the registry search). The elenestinib score row was removed because no efficacy or safety data exist to score. Proof dates are PDUFA dates, not guaranteed outcomes.",
+ "notes": "No randomized trial compares two active drugs in systemic mastocytosis, completed or ongoing: SUMMIT, PIONEER and HARBOR are all placebo-controlled, and APEX, PATHFINDER, EXPLORER and the midostaurin studies are single-arm (registry searches on bezuclastinib, avapritinib, midostaurin and elenestinib, 26 Nov 2026; the randomized-study search was read only in its first 100,000 of about 1 million characters, so a missed study cannot be fully excluded). Indirect evidence exists only for avapritinib versus midostaurin: a 2022 unanchored matching-adjusted comparison in Future Oncology (overall survival hazard ratio 0.44, 95% CI 0.25-0.76; response odds ratio 4.06, 95% CI 3.09-5.33; complete remission odds ratio 9.56, 95% CI 0.97-93.81, not significant) and a retrospective pooled analysis in Blood (23 Nov 2026) linking avapritinib to better survival after risk-score adjustment (no numbers in the abstract). NCT04695431 compared avapritinib with an external control group, not a randomized arm. There is no indirect comparison of bezuclastinib with avapritinib, and a Nov 2026 review abstract reports none, so all bezuclastinib-versus-avapritinib claims are cross-trial. Rating change: bezuclastinib in non-advanced SM was downgraded from Leading candidate to Possible candidate because its only large gap is tryptase depth (a biomarker), the symptom gap is small, the scales differ, SUMMIT also enrolled smoldering SM while PIONEER enrolled indolent SM only, and its safety is worse (liver enzyme rises, 5.9% versus 0.7% early discontinuation). Cross-trial caveats: SUMMIT used the MS2D2 symptom scale and PIONEER used ISM-SAF, so symptom gaps (-8.9 vs -5.69 points) are not comparable, and the baseline-percentage figures are our calculation; APEX's 65% response includes clinical improvement while the 57% figures for both drugs exclude it, and avapritinib's 57% comes from a 53-patient label population with 11.6 months median follow-up versus APEX's 68 evaluable patients. The 34.3% vs 18.1% SUMMIT symptom responder rates are from the company record and were not in the releases opened (only p=0.0142 was). Verified since from the Blood paper of 30 Nov 2026: the SUMMIT dose (100 mg) and arm sizes (119 and 60 randomized). Unverified: the size of the ASH switch cohort, masitinib's current status, midostaurin sales, and any BLU-808 or other KIT inhibitor in SM (none found in the registry search). The elenestinib score row was removed because no efficacy or safety data exist to score. Proof dates are PDUFA dates, not guaranteed outcomes. On 8 Dec 2026, after a second check of the REMS news, bezuclastinib in non-advanced SM moved from Possible candidate to Not a candidate (see the change list).",
  "_challenged": true,
  "_changes": [
   {
@@ -223,6 +243,18 @@
    "was": "No head-to-head trials; avapritinib versus midostaurin comparison cited without the complete remission result",
    "now": "No head-to-head trials confirmed (SUMMIT, PIONEER, HARBOR placebo-controlled; the only ACTIVE_COMPARATOR in bezuclastinib studies is sunitinib in GIST); notes add the complete remission odds ratio 9.56 (95% CI 0.97-93.81, not significant), the unanchored MAIC design, and the limits of the registry search",
    "reason": "Verified against ClinicalTrials.gov and PubMed 35114819; corrects an omission that overstated the strength of the indirect comparison."
+  },
+  {
+   "drug": "bezuclastinib (non-advanced SM)",
+   "was": "convenience score 4; proof date 30 Dec 2026 (PDUFA date); disproof condition a boxed liver warning with mandatory serial testing; ASH 2026 named for the first switch data",
+   "now": "convenience score 3; proof date about 30 Mar 2027 (estimate); status kept at Possible candidate until the REMS design is known, with the safety-parity case recorded as ended in substance; switch data not on the ASH programme",
+   "reason": "Cogent release of 7 Dec 2026: the FDA will require a REMS with Elements to Assure Safe Use for non-advanced SM and the 30 Dec 2026 decision date is expected to be extended. Changed on 8 Dec 2026 without a second check."
+  },
+  {
+   "drug": "bezuclastinib (non-advanced SM)",
+   "was": "Possible candidate; disproof condition a pharmacy-controlled REMS with a boxed warning",
+   "now": "Not a candidate; it reopens on responses in the switch sub-study together with a REMS whose documented liver tests stop after a fixed period",
+   "reason": "Second check of 8 Dec 2026: all four liver REMS read on the FDA's site (Aqvesme, Filspari, Turalio, tolvaptan) certify pharmacies, enrol patients and go with a boxed warning, so the old condition described the normal case; and on this file's own scores bezuclastinib leads Ayvakit on nothing (efficacy 3 v 3, safety 3 v 4, convenience 3 v 5, evidence 3 v 3). Its only edge is tryptase depth, a biomarker, across trials."
   }
  ]
 }

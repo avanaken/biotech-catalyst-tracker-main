@@ -1,0 +1,1394 @@
+{
+ "ticker": "ABSI",
+ "name": "Absci Corporation",
+ "exchange": "Nasdaq",
+ "hq": "Vancouver, Washington",
+ "website": "https://www.absci.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. Absci's EDGAR file (checked after the close on 8 Dec 2026) shows no filing of any kind since a holder's amended Schedule 13G of 13 Nov 2026 and no company filing since the 10-Q, the results 8-K and the automatic shelf of 12 Nov 2026; the 2026 index holds no tender-offer schedule, merger proxy or Form S-4. The only company release since the 25 Nov 2026 price date is a 4 Dec 2026 notice of an option grant to the new chief commercial officer. No other company holds rights in ABS-201: Eli Lilly bought $40M of shares in the June 2026 offering (5,398,111 shares, 3.1% of the company) with no programme rights, and one of its representatives sits on Absci's endometriosis advisory board. Holders above 5% at 31 Mar 2026 (proxy): FMR 13.19%, ARK 8.52%, BlackRock 5.36%, Redmile 5.31%, Vanguard 5.09%; the chief executive held 7.20%. A chief medical officer joined on 3 Mar 2026, the chief innovation officer retired on 31 Mar 2026 and the first chief commercial officer, a former Galderma executive, was appointed on 12 Nov 2026. The company says it is party to no material legal proceeding.",
+ "profile": "clinical_stage",
+ "oneLiner": "Absci designs antibodies with its own AI platform and is now a clinical-stage company built around one of them: ABS-201, a long-acting antibody to the prolactin receptor in a Phase 1/2a trial for pattern hair loss, with the first hair-growth data guided for December 2026 and an endometriosis Phase 2 planned for mid-2027.",
+ "whyOnList": "Researched on request on 8 Dec 2026; this record replaces the quick first-pass entry. It is written before the first hair-growth data: the company has guided a 13-week interim look for December 2026, nothing was public after the close on 8 Dec 2026, and the record will be out of date the day the interim arrives. At $9.00 (25 Nov 2026) the market cap is $1,555M, about $1,381M above net cash of $174M, for one antibody whose human evidence is blinded single-dose safety and a long half-life in 32 healthy volunteers; the shares ended 2025 at $3.49. The model values the two ABS-201 uses at -$62M, because at an 8% and a 6% chance of approval the expected development cost outweighs the expected reward, and the shares at $0.59 (-93% against the price), or $0.25 after overhead and a $925M raise that the tracker counts at the model value of $0.59 a share. On the model's own sales and margin no probability of approval reaches the price (certain approval gives $1.66); on $2.5B of peak sales, the middle of the highest published forecast, with a 50% margin, the price needs about 86% odds.",
+ "therapeuticAreas": [
+  "Dermatology",
+  "Women's health"
+ ],
+ "market": {
+  "price": 9,
+  "priceDate": "2026-11-25",
+  "marketCapUSDm": 1554.7,
+  "sharesBasicM": 172.746,
+  "sharesDilutedM": 189.3,
+  "sharesNote": "Basic: 172,745,810 shares at 30 Oct 2026 (10-Q cover; 172,381,702 at 30 Sep 2026); $9.00 x 172.746M = $1,554.7M. No warrants or pre-funded warrants exist (10-Q). Diluted, by the treasury method at $9.00, anchored on 30 Sep 2026, where the share count and the award tables match: 22,357,227 options at a weighted average exercise price of $3.44 add 22,357,227 x (9.00 - 3.44) / 9.00 = 13,811,798 net shares; time-based stock units add about 2,789,782 (4,139,782 unvested units less the 1,350,000 performance units then outstanding, which I take to be inside that figure, as the proxy's plan table implies); and the $12 performance tranche that vested on 29 Oct 2026 added 120,140 shares net of 79,860 withheld for tax (Form 4). 172,381,702 + 13,811,798 + 2,789,782 + 120,140 = 189,103,422, plus about 0.2M because the single average nets a few options priced above $9.00 against the rest = about 189.3M. Starting from the 30 Oct 2026 cover count instead gives 189.35M, which may double-count up to 243,968 shares issued in October from awards already counted; if the performance units are not inside the stock-unit figure the count is about 190.6M. Not counted: the 1,150,000 performance units of the chief executive's 2024 market award that vest only on closing prices well above $9.00 and lapse on 19 Mar 2027: 225,000 at $14, 250,000 at $16, 300,000 at $18 and 375,000 at $20 (all four together would add 0.7% to the basic count, less shares withheld for tax). The $10 and $12 tranches (150,000 and 200,000 units) have vested and are in the basic count. Also not counted: 395,400 options at $10.77 granted on 2 Dec 2026 (out of the money at $9.00), about 9.6M shares reserved for future grants, and the plan's yearly 5% increase (about 8.6M shares on 1 Jan 2027, an inference from last year's step). The 108,700 performance-based units granted to the finance chief in March 2025 are not there to count: the proxy of 22 Apr 2026 says their conditions were not met within the performance period and the award was forfeited. Exercise of every in-the-money option would bring in about $76.9M; the treasury method assumes that money buys back shares, so it is not added to cash. At the 8 Dec 2026 close of $10.16 the diluted count is about 190.1M to 190.2M. The exact count cannot be computed because the company gives no table of options by exercise price.",
+  "cashUSDm": 173.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0.1,
+  "debtNote": "The only borrowing at 30 Sep 2026 is $61K of equipment financing, all current (rounded up to $0.1M here). No convertible notes or term loan; the contingent consideration for the Totient acquisition was settled in October 2025 (10-Q, 10-K). Operating lease obligations of $3.2M are left out of debt by the tracker's definition (the headquarters lease ends in April 2028; payments are about $2.1M in 2027 and $0.7M in 2028). Not on the balance sheet: a cloud-computing commitment to Oracle of $4.6M in 2026, $8.3M in 2027 and $2.3M in 2028 (10-K), which is inside the yearly cost charged in the spending block. Restricted cash of $1.1M is not counted in cash. Nothing is owed to a licensor on ABS-201 as far as the filings show: it was designed in-house and the company calls it wholly owned and unencumbered.",
+  "quarterlyOpexUSDm": 35.3,
+  "runwayGuidance": "Q3 2026 release (12 Nov 2026): cash, equivalents and marketable securities of $173.7M are expected to fund operating plans into the second half of 2028; the guidance was into the first half of 2028 before the June 2026 offering brought in $93.6M net. The 10-Q's formal statement is at least 12 months from the filing date. Neither says the cash pays for a Phase 3 in hair loss. Operating cash outflow was $29.5M in Q3 2026 and $83.3M in the nine months ($92.9M in 2025); at the Q3 rate the cash lasts 5.9 quarters, to about March 2028 (173.7 / 29.5), and the guidance needs an average of no more than about $24.8M a quarter while the 10-Q says research spending will rise for later-stage hair-loss trials and the endometriosis Phase 2. No dollar guidance for 2027 spending is given.",
+  "ltmRevenueUSDm": 1.5,
+  "consensusPriceTargetUSD": 15.18,
+  "analystRatingSummary": "12 analysts (stockanalysis.com, data updated 2 Dec 2026): 9 Strong Buy, 2 Buy, 1 Hold; mean target $15.18, median $15, range $10 to $20. MarketBeat (read 8 Dec 2026) shows 11 analysts and a mean of $14.90. Latest named targets: BTIG $16 (4 Dec 2026), Morgan Stanley $10 with a Hold rating (1 Dec 2026), Needham $15 (24 Nov 2026, from $11), JonesTrading $13 (20 Nov 2026), Guggenheim $14 (16 Nov 2026, from $15), H.C. Wainwright $16 (13 Nov 2026), Jefferies $14 at initiation (29 Oct 2026 on one page; another dates the initiation 1 Dec 2026), KeyBanc $20 (16 Oct 2026, from $16), JPMorgan $15 (12 Oct 2026, from $14). Four of the covering firms were bookrunners on the June 2026 offering. All of this is from secondary pages."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. ABS-101 (anti-TL1A antibody): a Phase 1 trial in healthy volunteers began in May 2025; an interim readout on 12 Nov 2025 reported an extended half-life and no serious adverse events, without figures; and the company decided the same day not to run later trials itself. About 13 months later no partner has been announced and the November 2026 release does not mention the drug. Three TL1A antibodies are in Phase 3 at Merck, Roche and Sanofi with Teva, and up-front payments to late entrants have fallen from $150M (AbbVie and FutureGen, June 2024) to $30M (Caldera and Qyuns, November 2026), both for preclinical assets; no Phase 1 TL1A licence with disclosed terms was found. A licence might fetch $20M to $30M up front (my estimate); at a one-in-five chance that is about $5M, 3 cents a share, and I count nothing until a deal is signed. Drug-creation partnerships: partner revenue was $0.8M in the first nine months of 2026 and $1.5M over the last twelve months; the company states that it has never received a milestone or royalty and that no partner has taken a licence for clinical or commercial use of anything it made, and no partnered molecule is in the clinic. The headline values (up to $610M from Merck if an option on three targets is exercised; up to about $650M from Almirall across two programmes) are ceilings on events that have not happened, so the facts support no figure. The platform as such is given no value, by the tracker's convention; its running cost is charged in the spending block. Federal tax losses of about $323.5M (31 Dec 2025) would shelter early profits; the tracker taxes all profit at 21% and does not value them. Not valued for lack of data: ABS-202 (a second prolactin-receptor antibody, preclinical, for an undisclosed immunology use) and early programmes in metabolism and healthy ageing. ABS-301 and ABS-501 (oncology) are no longer funded internally, as management said on the May 2026 call.",
+ "thesis": {
+  "bull": [
+   "A randomised, placebo-controlled answer is close: HEADLINE is planned to treat about 147 men with pattern hair loss and is still dosing, a 13-week look is guided for December 2026 and the full 26-week hair counts for early 2027, on the endpoint that earlier approvals and the current pivotal programmes rest on.",
+   "If the drug works as designed, two or three injections over six months would replace a daily pill or lotion. The half-life of at least 65 days in volunteers supports that schedule, and single-dose safety was clean in a blinded, pooled look at 32 people.",
+   "A rival is proving the category: Veradermics' extended-release oral minoxidil added 22 to 30 hairs per cm² over placebo in two pivotal trials in men (one registered as Phase 3, the other as Phase 2/3), and that company was valued at $5.37B on 8 Dec 2026, about $4.6B excluding cash, which shows what investors pay for a hair-loss drug with controlled proof.",
+   "ABS-201 is wholly owned with no royalty owed; a composition patent is shown in a patent database as granted to December 2045 (not confirmed by the company), and US biologic exclusivity would run 12 years from approval.",
+   "A second use, endometriosis pain, is due to enter Phase 2 in mid-2027, and Eli Lilly bought $40M of shares in June 2026.",
+   "Cash of $173.7M and almost no debt; the company guides its runway into the second half of 2028 and has sold $82M to $106M of stock in each of the last three years."
+  ],
+  "bear": [
+   "There are no hair-growth data in people for ABS-201. The human evidence is blinded single-dose safety and half-life in 32 healthy volunteers; the balding-monkey study the company shows used a different antibody, in 11 animals, with no control group.",
+   "The only other antibody to the target, HMI-115, has an uncontrolled gain of 14 hairs per cm² in 12 men, a 192-man placebo-controlled Phase 2 that finished in November 2024 and is still unreported, and a sponsor that then started another Phase 2b rather than a Phase 3.",
+   "The market pays about $1.38B above cash for this. On the model's sales and margin no probability of approval reaches $9.00 (certain approval gives $1.66 a share); on $2.5B of peak sales, the middle of the highest published forecast, with a 50% margin, the price needs about 86% odds, for a Phase 1 drug.",
+   "The road to approval is long and not agreed: no FDA meeting, US IND or Phase 3 design is disclosed, all the data are Australian, and the precedents are two trials of about 500 to 750 men each plus 12-month safety. I model a launch about 2033, four to five years after the oral rival.",
+   "The December interim is a part look: men only, all of one dose cohort and parts of two others, no stated target at 13 weeks and no promise of a comparison with placebo. Management's own bar, 30 to 35 hairs per cm², is at 26 weeks.",
+   "Cash-pay launches outside toxins and fillers have mostly disappointed (Kybella about $50M a year against expectations above $500M; Latisse about $100M), and Absci has never sold a drug, has named no price and has no partner; the oral rival points to a supplement that costs about $1,000 a year as the benchmark for its own price, well under the $1,750 or so a year that an ABS-201 course is assumed to cost.",
+   "The company spends about $141M a year against $1.5M of revenue. On the costs assumed here, taking ABS-201 to market needs about $0.9B more cash than it has by a 2033 launch; an automatic shelf was filed on 12 Nov 2026, a month before the data.",
+   "Blocking the prolactin receptor for months in otherwise healthy people raises questions on mood, fertility and periods, breast and bone that 32 single-dose volunteers cannot answer, and the drug takes most of a year to leave the body."
+  ],
+  "keyDebate": "Does blocking the prolactin receptor grow hair in men at all, and by enough (about 20 to 30 hairs per cm² over placebo at 26 weeks, which is what the oral drug showed) to matter beside a pill that will be on sale years earlier? Nothing in people answers that yet. The model gives the untested antibody an 8% chance of approval and $750M of peak sales and values it at less than its development cost; the share price needs something like $2.5B of peak sales at a 50% margin and 86% odds. The record is written before the first data and will be out of date the day the 13-week interim arrives."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-15",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "December 2026 (guided 12 Nov 2026; not out as of the close on 8 Dec 2026)",
+   "certainty": "guided",
+   "event": "13-week interim hair-growth data from the HEADLINE Phase 1/2a trial of ABS-201 in men: the first efficacy data in people. As described on the Q3 call only: all of the 300 mg cohort, most of the 600 mg cohort and a first look at 1,200 mg; target-area hair count, hair width and total hair count; safety pooled by dose group",
+   "assetId": "abs-201-pattern-hair-loss",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "Good: target-area hair count up by about 10 to 15 hairs per cm² or more over baseline at 13 weeks in the 300 mg and 600 mg cohorts (the range investors are said to expect), rising with dose, shown beside placebo with placebo near its usual range (about plus or minus 5 hairs on the chief executive's account; placebo gained 6.6 and 7.3 at six months in the oral rival's trials), hair width moving the same way and no safety finding. That would be on a path toward the company's own bar of 30 to 35 hairs at 26 weeks; oral minoxidil showed 22 to 30 over placebo at six months. Poor: a gain inside the placebo range or below about 10 hairs, no dose order, figures given without the placebo arm or for selected participants, or a mood, hormone or injection-site finding. The company has set no target for 13 weeks and has not said whether placebo will be shown or how many men are in the analysis; a 13-week look from part of a trial planned for 147 men can move the share price without settling the question.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027, most likely soon after the 13-week or the 26-week data (my estimate; nothing announced)",
+   "certainty": "estimated",
+   "event": "Equity raise to pay for a Phase 3 programme in hair loss and the endometriosis Phase 2. Cash was $173.7M at 30 Sep 2026; an automatic shelf was filed on 12 Nov 2026 and $83.9M of the at-the-market programme is unused; the June 2026 offering was priced on the day the volunteer data came out",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "Money raised after good hair-growth data at a price above $9.00, in a size that carries the Phase 3 programme to its first result (I assume $925M of equity in all before 2035). A raise after weak data, or at or below the June 2026 price of $7.41, would be read badly. The percentage is the chance of the good outcome, which needs the interim to come out well (35% in this record); a raise of some kind during 2027 is far more likely, about 80% on my estimate.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1672688/000119312526457130/d154240ds3asr.htm"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027 (guided by Cosmo, not by Absci)",
+   "certainty": "guided",
+   "event": "Rival: Cosmo plans its US filing for clascoterone 5% solution, a topical drug for male pattern hair loss with two completed Phase 3 trials in 1,465 men",
+   "assetId": "abs-201-pattern-hair-loss",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "The percentage is the chance the filing is made in the quarter (the date has moved before). For Absci it cuts both ways: an accepted filing shows the package the FDA takes for a hair-loss drug today (two placebo-controlled trials, six months plus a six-month extension, hair count with a patient-reported measure), and it puts a second new prescription product on the market about five years before ABS-201.",
+   "sourceUrl": "https://www.finanznachrichten.de/nachrichten-2026-07/69100283-cosmo-pharmaceuticals-n-v-cosmo-reports-double-digit-recurring-revenue-growth-in-h1-2026-advances-clascoterone-5-topical-solution-toward-regulator-296.htm"
+  },
+  {
+   "date": "2027-03-23",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late March 2027 (estimated from the 24 Mar 2026 date of last year's results; as a non-accelerated filer the company has until 31 Mar 2027 to file the 10-K)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results with the 10-K: cash and 2027 spending, the plan after HEADLINE, and the timing of STORYLINE results and any interim look, which management said it would clarify early in 2027",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Cash guidance still into the second half of 2028 with the first Phase 3 costs counted, a date for STORYLINE results, a stated plan for FDA engagement on hair loss, and confirmation in the 10-K of the patent a database shows as granted in November 2026.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/12/absci-absi-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Guided for early 2027; the window shown, the end of March to the end of June, is my estimate from the dosing dates",
+   "certainty": "estimated",
+   "event": "Full 26-week proof-of-concept data from HEADLINE in men: hair count and hair width against placebo at all three doses, with prolactin, antibody and safety data. If the last 1,200 mg participant was first dosed about 12 Nov 2026, the week-26 visit falls about 13 May 2027, so a complete set in the first quarter looks tight (my inference)",
+   "assetId": "abs-201-pattern-hair-loss",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 20,
+   "winLooksLike": "A gain of about 20 hairs per cm² or more over placebo at 26 weeks at one dose at least (oral minoxidil showed 22 to 30; the company's own bar is 30 to 35 over baseline), rising with dose, with hair width and patient-reported outcomes moving the same way, prolactin and anti-drug antibody figures shown by arm, no mood, hormone or reproductive finding, and Phase 3 doses chosen. A gain of 10 to 20 hairs would be approvable in time but a much smaller product; a gain inside the placebo range ends the case.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided by Veradermics, not by Absci)",
+   "certainty": "guided",
+   "event": "Rival: topline from Veradermics' trial of extended-release oral minoxidil (VDPHL01) in women, registered as Phase 3 with 552 planned (the company calls it Phase 2/3); its two trials in men were positive and no US filing date has been given",
+   "assetId": "abs-201-pattern-hair-loss",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "The percentage is the chance the women's trial is positive (an open-label study in 28 women showed gains of about 23 hairs per cm² at six months). For Absci a positive trial confirms the endpoints and trial size the FDA accepts in women, where ABS-201 has only open-label cohorts with no date, and it brings an effective oral drug to women as well as men years before ABS-201.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000041/ex991q326earnings.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided; it was the fourth quarter of 2026 until the release of 24 Sep 2026)",
+   "certainty": "guided",
+   "event": "Start of STORYLINE, the Phase 2 trial of ABS-201 in endometriosis pain: about 150 patients in about 10 or more countries, placebo-controlled, two or three dose levels to be fixed from HEADLINE data; subject to protocol finalisation and regulatory clearance",
+   "assetId": "abs-201-endometriosis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "First patient dosed by the third quarter of 2027, doses and treatment length disclosed, and a date given for results (I do not expect them before mid-2028). A second slip would put the readout further beyond the cash runway.",
+   "sourceUrl": "https://investors.absci.com/news-releases/news-release-details/absci-announces-preliminary-details-phase-2-storylinetm-trial-ai"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (my inference from a June 2026 start and 24 weeks of treatment; not guided, and it may not be published)",
+   "certainty": "estimated",
+   "event": "Same target: result of Hope Medicine's Phase 2b of HMI-115 in 160 men with pattern hair loss in China, its second controlled trial in this use; the first, in 192 men, finished in November 2024 and has not been reported",
+   "assetId": "abs-201-pattern-hair-loss",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 20,
+   "winLooksLike": "A published, placebo-controlled gain in hair count with numbers would be the first controlled evidence that blocking the prolactin receptor grows hair in men, and would support ABS-201. Continued silence, or a move to yet another Phase 2, would weigh against the mechanism.",
+   "sourceUrl": "https://www.pharnexcloud.com/data/lcsy_8a6f050ec7def46c085d22afd63394c9.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Mid to late 2027 (my inference; the company has given no date)",
+   "certainty": "estimated",
+   "event": "FDA meeting and US IND for ABS-201 in hair loss: the company speaks of planned engagement with the FDA and of a possible expedited path straight from the Phase 1/2a trial to Phase 3, and has disclosed no meeting, IND or Phase 3 design",
+   "assetId": "abs-201-pattern-hair-loss",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 20,
+   "winLooksLike": "The FDA agrees that registrational trials can follow HEADLINE without a Phase 2b, accepts the Australian data in support, and the company states the trial sizes, endpoints and safety database. The percentage is unconditional: it also needs 26-week data good enough to take to the FDA, which I put at about one in three.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Late 2027 to mid-2028 (my estimate; the March 2026 10-K said later in 2027, and the registry gives July 2028 for completion)",
+   "certainty": "estimated",
+   "event": "One-year follow-up from HEADLINE: safety as the drug washes out, and the first human evidence on whether hair growth lasts after the last injection. The date was stated once, in the March 2026 10-K, and not repeated in November 2026; if the last 1,200 mg participant was first dosed about 12 Nov 2026, the one-year visit falls about November 2027 (my inference)",
+   "assetId": "abs-201-pattern-hair-loss",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 15,
+   "winLooksLike": "Hair counts in the 300 mg and 600 mg cohorts hold most of their 26-week gain six months or more after the last dose, the first support for the claim of two to three years of growth from one course, with no late safety finding and prolactin back to baseline. The percentage is unconditional: there has to be a 26-week gain to hold.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000068/absi-20251231.htm"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Late 2027 to mid-2028 (my inference: about two quarters after the 26-week data; not guided)",
+   "certainty": "estimated",
+   "event": "First dosing in a registrational trial of ABS-201 in pattern hair loss, if the 26-week data and the FDA allow it. Precedents are two placebo-controlled trials of about 500 to 750 men each with hair count and a patient-reported outcome at 24 to 26 weeks, plus 12-month safety",
+   "assetId": "abs-201-pattern-hair-loss",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 15,
+   "winLooksLike": "Two adequately sized trials started by mid-2028 with the money to finish them, a US IND in place, and women either included or in a trial of their own. A start by then keeps a launch in 2032 in reach, a year ahead of the model, which puts the launch about the start of 2033 because it gives a Phase 2b first an even chance; a Phase 2b would add a year or more. The percentage is unconditional: it needs good 26-week data, the FDA's agreement and the money.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm"
+  },
+  {
+   "date": "2028-03-01",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Registry primary completion 1 Mar 2028 (estimated date on the registry; results would follow, perhaps after May 2028)",
+   "certainty": "estimated",
+   "event": "Same target: primary completion of Hope Medicine's Phase 3 trial of HMI-115 in about 540 women with endometriosis in China, the first pivotal test of prolactin-receptor blockade in any disease",
+   "assetId": "abs-201-endometriosis",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "A statistically significant reduction in period pain and other pelvic pain against placebo, with bone density and menstrual-cycle data, would validate the target in endometriosis ahead of Absci's own Phase 2 result. A miss would weigh on both ABS-201 uses.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07318688"
+  }
+ ],
+ "assets": [
+  {
+   "id": "abs-201-pattern-hair-loss",
+   "drug": "ABS-201",
+   "brand": "none yet",
+   "codes": "ABS-201",
+   "indication": "Pattern hair loss (androgenetic alopecia) in men; women are being studied only in open-label cohorts",
+   "modality": "antibody",
+   "target": "Prolactin receptor (PRLR)",
+   "mechanism": "Monoclonal IgG1 antibody, designed with the company's AI platform, that blocks the prolactin receptor; its constant region is engineered for a long half-life (at least 65 days on interim single-dose data; about 60 days as described on the November 2026 call). The company's case is that prolactin signalling pushes scalp follicles out of the growth phase, and that blocking it lengthens growth and may restore pigment; its 10-K adds that these effects have not been shown in patients. Intended use: two or three injections under the skin over six months, then stop, with growth hoped to last two to three years. Nothing in people supports that durability yet.",
+   "stage": "Phase 1",
+   "stageDetail": "HEADLINE (NCT07317544), a randomised, double-blind, placebo-controlled Phase 1/2a trial at five sites in Australia, started on 3 Dec 2025. The single-dose part (32 healthy volunteers, 150 to 1,800 mg into a vein) reported blinded, pooled safety and a half-life of at least 65 days on 24 Jun 2026. The multiple-dose part (planned for about 147 men with pattern hair loss; 300, 600 or 1,200 mg under the skin; 3 to 1 against placebo; hair assessed at 13 and 26 weeks) is still dosing. Management said on the 12 Nov 2026 call that the top-dose cohort had finished enrolling; the release of that day says only that dosing continues, the registry still shows the trial as recruiting, and the number of men enrolled has not been given. No hair-growth data in people have been released: a 13-week interim look is guided for December 2026 (not out after the close on 8 Dec 2026) and full 26-week data for early 2027. Two open-label cohorts of women are enrolling, with no date for data. The company has disclosed no FDA meeting, no US IND and no Phase 3 design; it speaks of a possible expedited path straight from this trial to registrational trials.",
+   "designations": "None found in the 10-K, the 10-Q or the 2026 releases.",
+   "rights": "Wholly owned worldwide. Designed in-house; no in-licence, royalty or milestone owed to anyone was found, and no partner, option or out-licence exists in any territory. Eli Lilly's $40M share purchase in June 2026 carries no programme rights. Selling it itself is the direction the company describes, not a commitment: on the November 2026 call it spoke of creating, developing and potentially commercialising wholly owned programmes and of building out direct-to-consumer commercial infrastructure, and it appointed its first chief commercial officer that month; the one account in which management says it would take ABS-201 to approval and sell it itself is a secondary conference write-up with date errors. Manufacturers and supply arrangements are not described in what was read.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "My assumption: 30%, cut from 35% by the second check; the company has given no price, no channel economics and no plan outside the US. Modelled as sold by Absci in the US, the direction it describes (a chief commercial officer hired, direct-to-consumer infrastructure being built), though its own words are that it may commercialise its programmes. The tracker's benchmark for a launch that needs a full field force is 55% of sales. The first draft took about 13 points off for the US, to 42%, because Absci has never sold a drug, because a cash-pay product has to be sold to consumers through advertising, clinics and telehealth as well as to prescribers (the oral rival plans a field force of more than 100 and direct-to-consumer advertising), and because a course uses 0.6 to 3.6 grams of antibody (two or three injections of 300 to 1,200 mg), dearer to make than a pill. None of the cash-pay sellers checked earns anything near 42% on its sales: Evolus, in the seventh year of its toxin, lost $32.7M from operations on $297M of revenue in 2025; Hims & Hers had an operating margin of 4.5% in 2025 with marketing at 39% of revenue; and Galderma's core EBITDA margin was 23.3%. Those are whole-company figures, which carry research and overhead that this tracker charges elsewhere, so I take 34% in the US, still above all three. US sales are 70% of the total. Outside the US (30%) I assume partners sell it and pay Absci about 20% of sales; no such partner exists and no terms are disclosed. 0.70 x 34 + 0.30 x 20 = 29.8, so 30%. The record of cash-pay launches outside toxins and fillers (see the peak-sales basis) argues against a higher figure. No royalty is owed to anyone. The model applies the full margin from the fourth year on the market. 8 points more gives a model value of $0.63 a share and 8 points less $0.55, against $0.59.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "My estimate, cut from $1.0B to $750M by the second check on 8 Dec 2026; not consensus: worldwide end-market sales in the peak year, if approved. What people pay today: about 80M Americans have pattern hair loss (about 50M men and 30M women) and about 15M treat it, 1M with prescription finasteride or oral minoxidil, about 4M with non-prescription topical minoxidil and about 10M with other non-prescription products (Veradermics 10-K). Veradermics puts the US commercial opportunity at about $9B a year, about $600 for each person treating; in its surveys over half of patients spend more than $40 a month and 21% more than $80, and men who use only non-prescription products average $76 a month ($912 a year). Telehealth sells generic pills at $20 to $40 a month and compounded mixes at $39 to $65; a transplant costs $8,000 to $14,000. Price: Absci has named none. Its own market slide (more than $25B a year from 5M to 9M people treated a year) implies about $2,800 to $5,000 for a course of two to three injections (arithmetic on its figures, not a company statement), and it compares itself with about $3,600 spent on supplements or $5,000 on platelet-rich plasma over three years; I take $3,500 a course to the seller, before any clinic fee. Over the two years a course is hoped to last that is about $1,750 a year. The oral rival has named no price either, but in October 2026 it called Nutrafol, a supplement that costs about $90 a month or about $1,000 a year, a good benchmark for its drug's price (a Reuters report of 19 Oct 2026; secondary). If the pill is priced at that benchmark, ABS-201 is assumed to cost about 1.75 times as much a year as the drug that reaches the market first, for at best the same hair count. Who would pay that: the first draft counted the 21% of 15M, about 3.2M people, who already spend $1,000 a year or more, and let that grow to about 4M by the mid-2030s as advertised prescription drugs enlarge the category. That is the pool for the oral drug's price, not for ABS-201's. At about $1,750 a year I take about 2.5M people by the mid-2030s (the commercial reviewer's estimate; the surveys give no count at that level of spending). Share: Veradermics' extended-release oral minoxidil has two positive pivotal trials in men, one registered as Phase 3 and one as Phase 2/3 (22 to 30 hairs per cm² over placebo at six months), $798M of cash and a field force of more than 100 planned, and is likely to be on sale about 2028, four to five years before ABS-201 (my inference; it has given no filing date); Cosmo plans to file its topical clascoterone in early 2027. Absci's own best case, 30 to 35 hairs, is on par with that oral drug, so an injected antibody would win on convenience and among people a pill does not suit, not on hair count. I assume 12% of the 2.5M, 300,000 people, each taking a course every two years on average (durability of two to three years is a target with no human data): 150,000 courses x $3,500 = $525M in the US. Outside the US I add $225M through partners, 30% of the total (Botox Cosmetic took about 40% of its 2019 sales outside the US, but Korea already has cheap generics and long-acting injections of older drugs in trials, and China has its own candidates). Total about $750M. The first draft had 10% of 4M people, 200,000 courses and $700M in the US plus $300M abroad, $1.0B, and reached the same figure by weighting the outcomes an approval could rest on: about 45% that the drug matches oral minoxidil and lasts two years or more (about $1.9B) and 55% that growth or durability is modest (about $0.25B). No human data stand behind a 45% weight on the full profile; the reviewer's own weights (30% at about $1.75B, 40% at about $0.5B and 30% at about $0.15B) give about $0.77B. One more thing holds the figure down: the oral drug's own protection is thin (method-of-use patents to 2043, no composition claim and three years of exclusivity, on its 10-K), so a cheap copy of it could be on sale during the years this model has ABS-201 climbing to its peak and holding it, 2033 to 2045. Eight years to peak, raised from six by the second check: cash-pay brands that kept growing took longer (Propecia peaked about twelve years after its launch, and Evolus's toxin is still growing in its seventh year). Test against cash-pay launches: the hits are toxins and fillers, which show a result in days and are repeated every few months (all Botox sales rose from $440M in 2002, the year of the cosmetic approval, to $1.2B in 2007; Botox Cosmetic sold $2.6B in 2022). The small steady ones are Latisse (about $74M in its first year, flat near $100M) and Upneeq. The failures are Kybella (never above about $50M a year against expectations above $500M, with a $1.6B write-down), Qwo (withdrawn), Addyi (under $10M in 2016) and Vyleesi (net sales of $4.9M in its best reported year). Propecia, the only branded hair-loss pill of scale, peaked at $447M worldwide. $750M would be about 1.7 times Propecia's peak and about 29% of Botox Cosmetic's. Published forecasts are higher: Jefferies $2B to $3B or more (29 Oct 2026; geography and risk adjustment not stated), BTIG up to $2.2B (seen only in a search excerpt) and Morgan Stanley about $400M risk-adjusted at a 25% probability, about $1.6B before that adjustment on my arithmetic (8 Jan 2026, stale); for the oral rival, brokers publish $2B to $3B. I am lower because those figures assume the full target profile, because the oral drug arrives first and at a lower price, and because launch-time forecasts for comparable products have run far above what was sold (Orilissa, with its sister drug counted in from 2020, sold 12% to 34% of its forecasts; Kybella about a tenth). Range: $0.2B (growth or durability modest; a Latisse-sized product) to $2.0B (30 to 35 hairs, two years or more of durability and a clean label for men and women), the commercial reviewer's low and high, at which the model value is $0.47 and $0.85 a share; the first draft's range was $0.15B to $2.5B. The reviewer rated the cut low confidence.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 8,
+   "loeYear": 2045.9,
+   "loeBasis": "Reported, not confirmed: Google Patents shows US 12,799,216 B2 (assignee Absci; filed 9 Dec 2025; granted 17 Nov 2026), a composition-of-matter patent on prolactin-receptor antibody sequences, with an anticipated expiry of 9 Dec 2045 before any adjustment or extension. At the second check the commercial reviewer read the record and its claims and found it as described (the first claim defines an antibody by its six binding-region sequences, with later claims on treating pattern hair loss and endometriosis; the page does not name ABS-201), and the dates were read again when the changes were applied; the status shown, active, is the database's own assumption. The company has not announced the grant, the 10-Q gives no patent numbers, and that the patented antibody is ABS-201 is an inference; the 10-K says only that the portfolio's patents expire between August 2033 and December 2045, which fits. I use the end of 2045 (2045.9). Without the patent the year would be about 2045.0: twelve years of US reference-product exclusivity from a first approval assumed for about the start of 2033 (2044.0 on the first draft's launch a year earlier). That would lower the model value from $0.59 to $0.58 a share. A patent term extension is capped at 14 years from approval, about the start of 2047 on that assumption, a year later than the date used; none is assumed. Nothing outside the US was checked. Freedom to operate against Bayer's older antibody patents, licensed to Hope Medicine, was not established: Bayer's application on using such antibodies for hair loss is shown as ceased and its US counterpart as abandoned, statuses the database itself calls assumptions.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate from Phase 1 is about 10% on the tracker's rule. The first thing to establish is whether ABS-201's own hair-growth data are out. They are not (no release as of the close on 8 Dec 2026), so the probability rests on animal data and on another company's antibody to the same target. Human evidence for ABS-201 today is blinded, pooled single-dose safety and a half-life of at least 65 days in 32 healthy volunteers: no efficacy, no prolactin data, no antibody incidence. Down 3 points: the mechanism has never been shown to beat placebo in hair loss. The other prolactin-receptor antibody, HMI-115, a different molecule, gave 14 more hairs per cm² than baseline in 12 men with no control arm; its 192-man placebo-controlled Phase 2 finished in November 2024 and has not been reported about two years later, and its sponsor then started another Phase 2b rather than a Phase 3. An unreported controlled trial is evidence against the size of the effect, not a gap to be filled; Absci's explanation (too little drug, too short a half-life) fits it, and so does a mechanism that does little. The balding-monkey study the company shows used a Bayer antibody, not ABS-201, in 11 animals with no control group. Down 2 points: no FDA meeting, US IND or Phase 3 design is disclosed, all the data are from Australia, and a long-lived blocker of a hormone receptor for a cosmetic use will be held to a high safety standard (mood, fertility and periods, breast and bone are open questions, and the effect cannot be switched off for most of a year). Up 2 points: the trial that answers the question is randomised and placebo-controlled, is planned for about 147 men and is still dosing (management said on the November 2026 call that the top-dose cohort had finished enrolling; the release says only that dosing continues, and the registry still shows the trial as recruiting), and its endpoint, hair count at 26 weeks, is objective, has a small placebo response and is the one that earlier approvals and the current pivotal programmes rest on, so a positive result would carry more weight than most Phase 1 data. Up 1 point: the half-life and the single-dose safety are what the design intended, and 26-week monkey toxicology was clean. 10 - 3 - 2 + 2 + 1 = 8%, between the 5% to 6% this tracker gives Phase 1 drugs with no controlled patient trial under way (for example CDX-622 in the Celldex record) and the base rate. Next step 35%: that the 13-week interim guided for December 2026 comes out well, meaning a dose-ordered gain of about 10 to 15 hairs per cm² or more, ahead of placebo, with no safety finding. I put the chance that the full 26-week data then show about 20 hairs or more over placebo at about one in five. Under the tracker's rule a positive result at this stage moves approval about halfway to the Phase 3 base rate and by no more than 25 points, to 33%, and a miss takes it to between 0% and 5%; 8% today is consistent with that (0.2 x 33% + 0.8 x about 2% = about 8%).",
+   "keyTrial": "HEADLINE (NCT07317544; sponsor Absci Pty Ltd): randomised, double-blind, placebo-controlled Phase 1/2a at five sites in Australia. Part 1: single doses of 150, 450, 900 or 1,800 mg into a vein in 32 healthy volunteers (8 per cohort, 3 to 1 against placebo). Part 2: repeated doses of 300, 600 or 1,200 mg under the skin in about 147 men with pattern hair loss (Norwood-Hamilton III vertex to V; about 49 per cohort, 3 to 1, so about 110 on drug and 37 on placebo), with the main hair assessment at 26 weeks and follow-up to about 18 months; the number and timing of injections are not disclosed. Optional cohorts of up to 48 include two open-label cohorts of women at 300 and 1,200 mg. Primary endpoint: safety. Secondary endpoints: drug levels, change in prolactin, anti-drug antibodies, and change in target-area hair count and hair width at week 26. Up to 227 participants; the registry gives July 2028 for primary completion.",
+   "efficacy": "No efficacy data in people. Laboratory and animal data only: in shaved mice ABS-201 gave full regrowth after 22 days against about one-third for 5% topical minoxidil (p<0.0001), and in cultured human scalp follicles it lengthened the growth phase (no statistics given). The balding-macaque result the company presents (terminal hairs in the bald area up 109%; more than 100 hairs per cm² gained at week 28 on Absci's slide) came from a Bayer antibody, not ABS-201, in 11 animals with no control group. Same target, different molecule: HMI-115 gave 14 more hairs per cm² than baseline in 12 men after a 24-week course, open label, with no result disclosed for the 4 women; its placebo-controlled Phase 2 in 192 men is unreported. For scale: oral minoxidil in Veradermics' two pivotal trials added 22 to 30 hairs per cm² over placebo at six months, finasteride's label shows about 21 over placebo at 12 months (107 hairs in a 5.1 cm² circle; my arithmetic), and Absci's own bar is 30 to 35 hairs at 26 weeks.",
+   "safety": "Blinded and pooled, single dose, 32 healthy volunteers (data cut 8 Jun 2026): no serious adverse event; 16 of 32 had at least one event; headache was the most common (4 participants); treatment-related events in 5, all mild; one moderate headache judged unlikely to be related; anti-drug antibodies had 'no apparent impact' on drug levels. Not given: events by arm, antibody incidence, prolactin, receptor occupancy, exposure figures. On the November 2026 call the chief medical officer called the emerging safety, drug-level and antibody data encouraging, without figures. Toxicology in rats (4 weeks) and monkeys (4 and 26 weeks) showed no finding of human relevance up to 600 mg/kg; no reproductive toxicology study was found. What the mechanism raises: prolactin signalling governs lactation and bears on fertility and periods (in the HMI-115 endometriosis trial amenorrhoea was listed in 1 of 27, 0 of 27 and 3 of 24 women on drug by rising dose against 0 of 30 on placebo, with one serious breast mass and more headache at the top dose), mood (HEADLINE excludes people with a psychiatric history and tracks depression and anxiety scores), bone, and injection-site reactions at volumes that could reach 6 to 8 mL for 1,200 mg at the 150 to 200 mg/mL the company targets. With a half-life of at least 65 days an unwanted effect would take most of a year to wash out (five half-lives is about 325 days).",
+   "evidenceGaps": "Everything that matters is still missing: any hair-growth result in people, with or without placebo; whether the 13-week interim will be shown against placebo and on how many participants; prolactin, receptor occupancy and antibody incidence; safety by arm; durability after the last dose (a one-year follow-up was guided for later in 2027 in the March 2026 10-K only); any data in women (open-label cohorts, no date); the injection schedule; reproductive toxicology; an FDA view on the path, the safety database and the use of Australian data; a Phase 3 design, size, cost or date; a price. The registry lists hair endpoints at week 26 only, with no 13-week, pigmentation or patient-reported endpoint. HMI-115's controlled hair-loss result is unpublished.",
+   "nextCatalyst": "13-week interim hair-growth data from HEADLINE, guided for December 2026 (not out as of the close on 8 Dec 2026); full 26-week data guided for early 2027.",
+   "competition": "Approved today: topical minoxidil and oral finasteride, both generic; low-dose oral minoxidil is widely used off label (about 3 million US prescriptions in 2024 on Veradermics' count). Ahead of ABS-201: VDPHL01 (Veradermics), an extended-release oral minoxidil with two positive pivotal trials in men (Study 304, registered as Phase 3: 28.6 and 36.4 more hairs per cm² at month 6 against 6.6 on placebo; Study 302, registered as Phase 2/3: 30.3 and 33.0 against 7.3; unwanted hair growth elsewhere in 2% to 9%), a Phase 3 trial in women (552 planned) reporting in the first half of 2027, $798M of cash, a cash-pay model, a stated price benchmark of about $1,000 a year (the supplement Nutrafol; a Reuters report of 19 Oct 2026) and a market value of $5.37B on 8 Dec 2026; no filing date is given, and third-party guesses put approval in late 2027 to 2028. Its own protection is thin: its issued and allowed patents are method-of-use patents that expire in 2043, nobody holds a composition claim on minoxidil, and the usual exclusivity for an approval of this kind is three years (its 10-K), so a cheap copy could follow in the 2030s, while ABS-201 is still climbing to its modelled peak. Clascoterone 5% solution (Cosmo), a topical with two completed Phase 3 trials in 1,465 men; US filing planned for the first quarter of 2027. Behind: PP405 (Pelage, topical, Phase 2/3 started in September 2026), KX-826 (Kintor, China), long-acting injections of dutasteride and finasteride from Korean companies, and an injectable hair-regrowth programme under option to Evolus. Same target: HMI-115 (Hope Medicine, licensed from Bayer), now in a 160-man Phase 2b in China after an unreported Phase 2. Outside drugs: supplements, platelet-rich plasma, lasers and transplants. Absci presents ABS-201 as complementary to oral minoxidil, but both ask the same customer to pay a premium over generics that cost $15 to $40 a month.",
+   "categoryName": "Pattern hair loss",
+   "categoryArea": "Dermatology",
+   "categoryComparators": "Topical minoxidil and oral finasteride (generic), low-dose oral minoxidil (off label), VDPHL01 (Veradermics, pivotal trials complete in men), clascoterone 5% solution (Cosmo, Phase 3 complete), PP405 (Pelage, Phase 2/3), KX-826 (Kintor), HMI-115 (Hope Medicine, same target, Phase 2b).",
+   "risks": [
+    "The 13-week or 26-week data show hair growth inside the placebo range, or no dose order, as the unreported HMI-115 trial may have",
+    "A safety finding tied to blocking prolactin signalling (mood, periods and fertility, breast, bone) in a cosmetic use, with a drug that takes most of a year to wash out",
+    "The FDA asks for a Phase 2b, US data or a larger and longer safety database, pushing a launch beyond 2033",
+    "An effective oral drug with a field force and telehealth distribution reaches the market four to five years earlier and sets the price ceiling, at about $1,000 a year on its maker's own benchmark",
+    "Durability of two to three years is not borne out, turning a course into a yearly cost close to that of a GLP-1 drug paid in cash",
+    "A Phase 3 programme and a consumer launch need several hundred million dollars the company does not have",
+    "The patent shown in a database proves narrower than it looks, or Bayer's older antibody patents constrain use"
+   ],
+   "sources": [
+    {
+     "name": "Absci Q3 2026 results press release (8-K exhibit 99.1): interim guided for December 2026, 26-week data early 2027",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm"
+    },
+    {
+     "name": "Absci 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000152/absi-20260930.htm"
+    },
+    {
+     "name": "Absci interim Phase 1 data release for HEADLINE (8-K exhibit)",
+     "date": "2026.06.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000118/exhibit991-26x06x23pr.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07317544, HEADLINE (last update posted 28 Oct 2026)",
+     "date": "2026.10.28",
+     "url": "https://clinicaltrials.gov/study/NCT07317544"
+    },
+    {
+     "name": "Absci Q3 2026 earnings call transcript (Motley Fool; secondary, machine transcript)",
+     "date": "2026.11.12",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/12/absci-absi-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Absci Q1 2026 earnings call transcript (Motley Fool; secondary, machine transcript)",
+     "date": "2026.05.07",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/absci-absi-q1-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Absci Q4 2025 earnings call transcript (Motley Fool; secondary): market funnel, price, channels, survey",
+     "date": "2026.03.25",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/25/absci-absi-q4-2025-earnings-call-transcript/"
+    },
+    {
+     "name": "Absci corporate presentation, November 2026 (8-K exhibit 99.2)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/corporatepresentationnov.htm"
+    },
+    {
+     "name": "Absci corporate presentation, May 2026 (8-K exhibit 99.2): animal data, macaque study, trial design",
+     "date": "2026.05.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000086/finalcorporatepresentati.htm"
+    },
+    {
+     "name": "Absci 10-K for 2025",
+     "date": "2026.03.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000068/absi-20251231.htm"
+    },
+    {
+     "name": "Absci web page on ABS-201 in hair loss (undated; read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://www.absci.com/abs-201-case-study/"
+    },
+    {
+     "name": "Google Patents record for US 12,799,216 B2, assignee Absci (shown as granted 17 Nov 2026; secondary copy of patent office data)",
+     "date": "2026.11.17",
+     "url": "https://patents.google.com/patent/US12799216B2/en"
+    },
+    {
+     "name": "Google Patents record for Bayer's WO 2019/011719 A1, the source of the macaque data (read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://patents.google.com/patent/WO2019011719A1/en"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06118866, HMI-115 Phase 2 in 192 men with hair loss (completed 28 Nov 2024; no results posted)",
+     "date": "2025.06.04",
+     "url": "https://clinicaltrials.gov/study/NCT06118866"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05324293, HMI-115 Phase 1b in hair loss (open label)",
+     "date": "2024.09.19",
+     "url": "https://clinicaltrials.gov/study/NCT05324293"
+    },
+    {
+     "name": "Hope Medicine release on the HMI-115 Phase 1b in hair loss (14 more hairs per cm² in 12 men)",
+     "date": "2024.01.14",
+     "url": "https://www.prnewswire.com/news-releases/positive-outcome-from-a-phase-ib-study-in-australia-treating-patients-with-androgenic-alopecia-302031051.html"
+    },
+    {
+     "name": "Chinese registry record CTR20261971, HMI-115 Phase 2b in 160 men (Pharnexcloud copy; secondary)",
+     "date": "2026.05.26",
+     "url": "https://www.pharnexcloud.com/data/lcsy_8a6f050ec7def46c085d22afd63394c9.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05101317, HMI-115 Phase 2 in endometriosis (posted results; adverse events)",
+     "date": "2026.01.21",
+     "url": "https://clinicaltrials.gov/study/NCT05101317"
+    },
+    {
+     "name": "PROPECIA (finasteride) label, DailyMed",
+     "date": "2024.10.14",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f904709-65aa-44ce-b144-b4c8a0416e36"
+    },
+    {
+     "name": "ICH E1A guideline on the extent of population exposure, as published by the FDA",
+     "date": "1995.03.01",
+     "url": "https://www.fda.gov/media/71180/download"
+    },
+    {
+     "name": "Veradermics 10-K for 2025: patients, spending, channels, competitors",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000013/mane-20251231.htm"
+    },
+    {
+     "name": "Veradermics Study 304 results release",
+     "date": "2026.10.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000036/exhibit991datarelease101926.htm"
+    },
+    {
+     "name": "Veradermics Study 302 Part B call slides (survey of spending by non-prescription users)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/study302partbcallslides-.htm"
+    },
+    {
+     "name": "Veradermics Q3 2026 results release (cash, women's trial timing)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000041/ex991q326earnings.htm"
+    },
+    {
+     "name": "StockAnalysis pages for Veradermics (market value and targets at the 8 Dec 2026 close; secondary)",
+     "date": "2026.12.08",
+     "url": "https://stockanalysis.com/stocks/mane/"
+    },
+    {
+     "name": "Cosmo H1 2026 release: clascoterone filing dates (copy)",
+     "date": "2026.07.23",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-07/69100283-cosmo-pharmaceuticals-n-v-cosmo-reports-double-digit-recurring-revenue-growth-in-h1-2026-advances-clascoterone-5-topical-solution-toward-regulator-296.htm"
+    },
+    {
+     "name": "Dermatology Times on the clascoterone Phase 3 topline",
+     "date": "2025.12.04",
+     "url": "https://www.dermatologytimes.com/view/clascoterone-5-delivers-strong-phase-3-hair-growth-results"
+    },
+    {
+     "name": "Investing.com: Jefferies initiates Absci, peak sales $2B to $3B (secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.investing.com/news/analyst-ratings/jefferies-initiates-absci-stock-with-buy-on-hair-loss-drug-potential-93CH-4981557"
+    },
+    {
+     "name": "Investing.com earnings preview: what investors are said to expect from the interim (secondary)",
+     "date": "2026.11.11",
+     "url": "https://www.investing.com/news/earnings/absci-earnings-on-deck-as-abs201-hair-loss-data-looms-93CH-5019266"
+    },
+    {
+     "name": "Investing.com on Absci at the Guggenheim conference: price comparators, channels, own launch (secondary)",
+     "date": "2026.11.10",
+     "url": "https://ca.investing.com/news/stock-market-news/absci-at-guggenheim-healthcare-conference-pipeline-push-gains-focus-93CH-4947553"
+    },
+    {
+     "name": "Insider Monkey (Finviz copy): Morgan Stanley's 25% probability and risk-adjusted peak sales (secondary; stale)",
+     "date": "2026.01.14",
+     "url": "https://finviz.com/news/276617/analysts-cut-absci-absi-target-spotlight-new-alopecia-therapy-in-early-trials"
+    },
+    {
+     "name": "Merck 10-K for 2011 (Propecia sales)",
+     "date": "2011.12.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/d274705d10k.htm"
+    },
+    {
+     "name": "Allergan 10-K for 2007 (Botox and filler sales, 2005 to 2007)",
+     "date": "2007.12.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/850693/000089256908000184/a38161e10vk.htm"
+    },
+    {
+     "name": "Allergan 10-K for 2004 (Botox sales from 2002)",
+     "date": "2004.12.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/850693/000095013705002808/a05924e10vk.htm"
+    },
+    {
+     "name": "Allergan 10-K for 2014 (Latisse sales)",
+     "date": "2014.12.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/850693/000085069315000002/agn10-k2014.htm"
+    },
+    {
+     "name": "Allergan plc Q4 2018 release (Kybella sales and the $1.6B impairment)",
+     "date": "2019.01.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1578845/000114420419003275/tv511761_ex99-1.htm"
+    },
+    {
+     "name": "Allergan plc Q4 2019 release (Botox Cosmetic, US and international)",
+     "date": "2020.02.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1578845/000156459020003950/d72547ex991.htm"
+    },
+    {
+     "name": "AbbVie full-year 2022 results release (Botox Cosmetic and Juvederm)",
+     "date": "2023.02.09",
+     "url": "https://news.abbvie.com/2023-02-09-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2022-Financial-Results"
+    },
+    {
+     "name": "RVL Pharmaceuticals 2022 results release (Upneeq)",
+     "date": "2023.03.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739426/000110465923034208/tm239961d1_ex99-1.htm"
+    },
+    {
+     "name": "Endo 10-K for 2022 (Qwo withdrawn)",
+     "date": "2022.12.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1593034/000159303423000007/endp-20221231.htm"
+    },
+    {
+     "name": "Fortune on Addyi sales and its return to its former owners",
+     "date": "2017.11.07",
+     "url": "https://fortune.com/2017/11/07/valeant-female-viagra-addyi-fda/"
+    },
+    {
+     "name": "Palatin fiscal 2023 results release (Vyleesi)",
+     "date": "2023.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/911216/000165495423012336/ptn_ex991.htm"
+    },
+    {
+     "name": "Innerbody comparison of telehealth hair-loss prices (secondary)",
+     "date": "2024.12.30",
+     "url": "https://www.innerbody.com/keeps-vs-hims"
+    },
+    {
+     "name": "BioSpace on Pelage and PP405",
+     "date": "2026.02.11",
+     "url": "https://www.biospace.com/business/were-scientists-pelage-takes-hair-loss-beyond-lotions-and-potions"
+    },
+    {
+     "name": "The Asia Business Daily on long-acting hair-loss injections in Korean trials",
+     "date": "2026.09.08",
+     "url": "https://view.asiae.co.kr/en/article/2026090807310787419"
+    },
+    {
+     "name": "Evolus 10-Q for the quarter ended 30 Sep 2026 (option on an injectable hair-regrowth programme)",
+     "date": "2026.09.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001570562/000162828026070250/eols-20260930.htm"
+    },
+    {
+     "name": "MarketBeat highlights of the Absci Q3 2026 call (secondary)",
+     "date": "2026.11.12",
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-absci-q3-earnings-call-highlights-2026-11-12/"
+    },
+    {
+     "name": "Hope Medicine release on FDA clearance of a Phase 2 hair-loss trial of HMI-115 (licence from Bayer)",
+     "date": "2022.01.26",
+     "url": "https://hopemedinc.com/company-release-5"
+    },
+    {
+     "name": "Dermatology Times on 12-month data for clascoterone and its US filing plan (secondary)",
+     "date": "2026.04.16",
+     "url": "https://www.dermatologytimes.com/view/cosmo-pharmaceuticals-reports-positive-12-month-safety-data-for-clascoterone-5-in-male-aga"
+    },
+    {
+     "name": "Cosmo release on 12-month Phase 3 data for clascoterone (copy)",
+     "date": "2026.04.15",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-04/68199444-cosmo-pharmaceuticals-n-v-phase-iii-12-month-data-for-clascoterone-5-topical-solution-confirm-positive-safety-for-chronic-use-and-continued-hair-gr-296.htm"
+    },
+    {
+     "name": "Investing.com on Veradermics at the Jefferies London conference (secondary)",
+     "date": "2026.11.19",
+     "url": "https://za.investing.com/news/stock-market-news/veradermics-at-jefferies-global-healthcare-conference-hairloss-push-93CH-4585583"
+    },
+    {
+     "name": "Investing.com: Jefferies initiates Veradermics, peak US sales about $2B (secondary)",
+     "date": "2026.03.02",
+     "url": "https://uk.investing.com/news/analyst-ratings/jefferies-initiates-veradermics-stock-with-buy-rating-on-phase-3-prospects-93CH-4533494"
+    },
+    {
+     "name": "TipRanks: Needham initiates Veradermics, peak sales $2.0B to $2.5B (secondary)",
+     "date": "2026.06.02",
+     "url": "https://www.tipranks.com/news/ratings/veradermics-initiated-at-buy-on-late-stage-oral-hair-loss-therapy-vdphl01-and-multi-billion-dollar-peak-sales-potential-ratings-news?amp="
+    },
+    {
+     "name": "Insider Monkey on Citi's forecast for Veradermics, risk-adjusted peak sales $3B (secondary)",
+     "date": "2026.05.10",
+     "url": "https://www.insidermonkey.com/blog/citi-remains-bullish-on-veradermics-incorporated-mane-1758217/"
+    },
+    {
+     "name": "BioPharma Dive on Veradermics' results in women (Cantor sales estimate)",
+     "date": "2026.07.16",
+     "url": "https://www.biopharmadive.com/news/veradermics-oral-minoxidil-female-pattern-hair-loss-results/825389/"
+    },
+    {
+     "name": "Third-party page on VDPHL01 and its filing timing (not the company; last reviewed September 2026; read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://anagen.xyz/treatment-science/vdphl01"
+    },
+    {
+     "name": "Pharmaceutical Executive on self-pay prices of Zepbound vials",
+     "date": "2025.12.01",
+     "url": "https://www.pharmexec.com/view/lilly-reduces-price-of-zepbound-single-dose-vials-for-self-pay-patients"
+    },
+    {
+     "name": "Allergan 10-K for 2011 (Latisse and Botox sales, 2009 to 2011)",
+     "date": "2011.12.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/850693/000085069312000003/agn10-k.htm"
+    },
+    {
+     "name": "Reuters report on Veradermics' Study 304 result: Nutrafol, at about $90 a month or $1,000 a year, named as a price benchmark for its drug (copy on SRN News; secondary)",
+     "date": "2026.10.19",
+     "url": "https://srnnews.com/veradermics-oral-hair-loss-drug-shown-to-boost-hair-growth-in-late-stage-study/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06724614, Veradermics Study 302 in men (registered as Phase 2/Phase 3; last update posted 6 Nov 2025)",
+     "date": "2025.11.06",
+     "url": "https://clinicaltrials.gov/study/NCT06724614"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07146022, Veradermics trial in women (registered as Phase 3; 552 planned; last update posted 17 Aug 2026)",
+     "date": "2026.08.17",
+     "url": "https://clinicaltrials.gov/study/NCT07146022"
+    },
+    {
+     "name": "Evolus 10-K for 2025 (revenue $297.2M, loss from operations $32.7M)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1570562/000162828026014001/eols-20251231.htm"
+    },
+    {
+     "name": "Hims & Hers fourth-quarter and full-year 2025 results (revenue, marketing expense, income from operations)",
+     "date": "2026.02.23",
+     "url": "https://investors.hims.com/news/news-details/2026/Hims--Hers-Health-Inc--Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx"
+    },
+    {
+     "name": "Galderma 2025 results (net sales, core EBITDA margin 23.3%)",
+     "date": "2026.03.05",
+     "url": "https://www.galderma.com/news/galderma-delivers-record-2025-results"
+    },
+    {
+     "name": "Merck 10-K for 2008 (Propecia sales, 2006 to 2008)",
+     "date": "2008.12.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012309003688/y74217e10vk.htm"
+    }
+   ]
+  },
+  {
+   "id": "abs-201-endometriosis",
+   "drug": "ABS-201",
+   "brand": "none yet",
+   "codes": "ABS-201",
+   "indication": "Pain associated with endometriosis (surgically diagnosed, moderate to severe pain)",
+   "modality": "antibody",
+   "target": "Prolactin receptor (PRLR)",
+   "mechanism": "The same antibody as in the hair-loss line. The company's case is that endometriosis lesions make prolactin locally, which promotes lesion growth, inflammation and pain, partly by sensitising pain nerves, so blocking the receptor would treat the disease without acting through sex hormones, the route of every approved drug.",
+   "stage": "Phase 1",
+   "stageDetail": "No patient with endometriosis has been dosed, and the evidence in this use is a mouse model. The Phase 2 trial, STORYLINE (about 150 patients in about 10 or more countries, placebo-controlled with a run-in, two or three dose levels to be fixed from HEADLINE data), is guided to start in mid-2027. As late as the release of 11 Aug 2026 it was guided for the fourth quarter of 2026 with possible proof of concept in the second half of 2027; the release of 24 Sep 2026 moved it, with no reason given. The shelf prospectus filed on 12 Nov 2026 still carries the older date, while the 10-Q and the release of the same day say mid-2027; I use the later date. No date for results has been given since the change, and management said it would clarify the timing early in 2027. The human safety and drug-level data come from HEADLINE, in healthy volunteers and men with hair loss.",
+   "designations": "None found.",
+   "rights": "Wholly owned worldwide, as for hair loss; no partner. A representative of Eli Lilly, which bought $40M of shares in June 2026, sits on the endometriosis advisory board; the company says the arrangement confers no programme rights.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "My assumption. The company expects this use to be insured and has named no partner, so it is modelled as owned. From the tracker's 55% benchmark I take about 20 points off for the US, to 35%: it would be a first launch, reaching gynaecologists takes a large field force for a product of this size, and insurers will ask for rebates and for a trial of generic hormonal drugs first (Orilissa and its sister drug for fibroids, Oriahnn, both sold by AbbVie, reached only $145M together). US sales are 85% of the total; outside the US (15%) I assume partners pay about 20% of sales: 0.85 x 35 + 0.15 x 20 = 32.75. I use 30%, because the company says it expects no price gap between the two uses, which holds an insured use to a cash-pay price. A licence to a company with a women's-health sales force is at least as likely as a launch by Absci; that would be my assumption, not a fact, since no partner exists. At a 15% royalty, with a partner paying for Phase 3 and Absci only for the Phase 2 (about $25M), the engine prints a line of about zero (+$0.4M) instead of -$28M, but only because it charges 28% of a $25M trial that the company says it will run; with that trial charged nearly in full (90%) the line is about -$14M.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: worldwide, peak year, if approved. What branded endometriosis drugs have sold: Orilissa (AbbVie, approved July 2018) $93M in 2019, $125M in 2020 and $145M in 2021, the last two for Orilissa and Oriahnn together (AbbVie reports them as one line, and Oriahnn is a drug for fibroids), against launch-time forecasts of $277M, about $576M and up to $1.23B, that is 34%, 22% and 12% of forecast, after which AbbVie stopped listing it; Myfembree's US revenue for all its uses (it was on sale before its endometriosis approval of August 2022) was $20.9M in the nine months to 31 Dec 2022 ($10.5M in the last of those quarters, about $42M a year; that is a 2022 run-rate, and its later sales were not checked). The two newest brands together therefore ran at under $200M a year (145 + 42 = $187M), fibroid sales included, so endometriosis alone was less. Both are drugs that act on GnRH, a class that Absci itself notes can cause menopausal symptoms and bone loss. An injected antibody that eased pain without those limits would be the first treatment that does not act through hormones, and I assume it could reach about twice what the two did together: $375M, rounded to $400M ($340M in the US and $60M elsewhere). That needs about 75,000 US women a year on a course at about $4,500 net (75,000 x $4,500 = $338M), a price in line with the hair-loss course, since the company says it expects no price gap between the two uses. The same-target antibody's Phase 2 points to a modest effect, about 1 point on a 10-point scale over placebo for period pain, which argues against more. The company's own figure is peak sales above $4B (calls) or $4.5B (slides) from 9 million US women with the disease, ten times mine. A search summary of a GlobalData forecast puts all US endometriosis drug sales at about $584M in 2030 (not opened). Range: $0.1B (an Orilissa-sized product) to $1.0B.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2035.5,
+   "yearsToPeak": 6,
+   "loeYear": 2045.9,
+   "loeBasis": "The same molecule and the same reported patent as the hair-loss line (US 12,799,216 B2, shown by a patent database as expiring on 9 Dec 2045; not confirmed by the company): 2045.9. US reference-product exclusivity runs 12 years from the molecule's first licensure whichever use comes first, and a later use gets no new period, so without the patent the year would be about 2045.0 if hair loss is approved first, or about 2047.5 if endometriosis is the first approval.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate from Phase 1 is about 10% on the tracker's rule. No patient with endometriosis has received ABS-201, so the probability rests on a mouse model and on the other company's antibody. Down 4 points: no human data in the disease, a Phase 2 that has not started and has already slipped from the fourth quarter of 2026 to mid-2027, and pain endpoints with a placebo response large enough that the company has raised it with the FDA. Up 1 point: the same-target antibody HMI-115 has a placebo-controlled Phase 2 on the registry (108 women analysed) in which period pain and other pelvic pain fell more than on placebo at every dose at week 12, and its sponsor has started a Phase 3 in about 540 women in China. That is weak support, not validation: the registry carries no p-values, the differences at the top dose are about 1 point and half a point on a 10-point scale (roughly 1.1 to 1.7 standard errors, none reaching 2), and the dose pattern is not clean at week 24. Down 1 point: the patients are women of child-bearing age, so missed periods (3 of 24 at the top HMI-115 dose against none on placebo), exposure in pregnancy and breastfeeding matter more here than in men with hair loss, for a drug that stays in the body for most of a year. 10 - 4 + 1 - 1 = 6%, the level this tracker gives Phase 1 drugs with no patient data. Next decisive event: the STORYLINE Phase 2 result, which I do not expect before mid-2028 at the earliest; 30% that it shows a clear, dose-related reduction in pain against placebo.",
+   "keyTrial": "STORYLINE (planned; no registry record found): global, multi-centre, randomised, double-blind, placebo-controlled Phase 2 with a run-in of two menstrual cycles before randomisation; about 150 women with surgically diagnosed endometriosis and moderate to severe pain, from about 10 or more countries; two or three dose levels; endpoints are patient-reported reductions in period pain and in non-menstrual pelvic pain; treatment length not stated. Start guided for mid-2027, subject to protocol finalisation and regulatory clearance.",
+   "efficacy": "No human data for ABS-201 in endometriosis. In mice with transplanted endometrial-like tissue, four weeks of ABS-201 improved a movement measure of spontaneous pain (P=0.001) and touch sensitivity (P=0.0003) and lowered inflammatory signals in abdominal fluid (P<0.0001) against untreated controls, and the company says it performed comparably to leuprolide. Same target, different molecule: in HMI-115's Phase 2 (142 randomised, 108 analysed), period pain at week 12 fell 27%, 35% and 42% at 60, 120 and 240 mg against 19% on placebo, and non-menstrual pelvic pain 34%, 47% and 52% against 28%, with no statistics posted; in points the top dose beat placebo by about 0.95 (period pain) and 0.56 (other pelvic pain) on a 10-point scale.",
+   "safety": "No endometriosis patient has been dosed with ABS-201; the healthy-volunteer data are in the hair-loss line. In HMI-115's Phase 2 (78 women on drug for 12 weeks), amenorrhoea was listed in 1 of 27, 0 of 27 and 3 of 24 women by rising dose against 0 of 30 on placebo, headache in 1, 1 and 4 against 0, and one serious event of breast mass occurred at the top dose; the sponsor reported no significant change in bone density or sex hormones over 12 weeks, and its Phase 3 takes women out of the extension if bone density falls by 8% or more. No reproductive toxicology study for ABS-201 was found.",
+   "evidenceGaps": "Any human data in endometriosis; the STORYLINE protocol, doses, treatment length, registration and date for results; reproductive toxicology and the plan for exposure in pregnancy with a half-life of at least 65 days; whether insurers would cover it and at what price; statistics for HMI-115's Phase 2 and any result from its Phase 3.",
+   "nextCatalyst": "Start of the STORYLINE Phase 2, guided for mid-2027; management said it would clarify early in 2027 when the trial could report. Results are not expected before mid-2028 (my inference; one broker is reported to expect 2028).",
+   "competition": "Standard treatment is anti-inflammatories and hormonal drugs (contraceptives, progestins and drugs that suppress GnRH). The branded GnRH antagonists have sold little: Orilissa with its sister drug for fibroids, Oriahnn (AbbVie), $145M in 2021, the best year reported, and Myfembree (Myovant with Pfizer, now Sumitomo) about $42M a year in the US at the end of 2022, the last figure checked. Antibodies that do not act through hormones, as named in Absci's 10-K: HMI-115 (Hope Medicine; same target; Phase 3 in about 540 women in China, registry primary completion 1 Mar 2028), Chugai's AMY-109 and GenSci's genakumab.",
+   "categoryName": "Endometriosis pain",
+   "categoryArea": "Women's health",
+   "categoryComparators": "Orilissa (elagolix, AbbVie), Myfembree (relugolix combination, Sumitomo and Pfizer), generic hormonal treatments, HMI-115 (Hope Medicine, same target, Phase 3 in China), AMY-109 (Chugai), genakumab (GenSci).",
+   "risks": [
+    "The Phase 2 shows no clear benefit over placebo; the same-target antibody's effect was about 1 point on a 10-point scale with no statistics posted",
+    "Missed periods, pregnancy exposure and breastfeeding are harder questions in women of child-bearing age, with a drug that takes most of a year to wash out",
+    "The trial has slipped once, and its results fall beyond the cash the company has",
+    "Branded endometriosis drugs have sold a fraction of their forecasts, and insurers ask for generic hormonal drugs first",
+    "One price for a cash-pay cosmetic use and an insured medical use is unlikely to suit both",
+    "Hope Medicine's Phase 3 in China fails, weighing on the target in both uses"
+   ],
+   "sources": [
+    {
+     "name": "Absci release on the Phase 2 STORYLINE trial (start moved to mid-2027)",
+     "date": "2026.09.24",
+     "url": "https://investors.absci.com/news-releases/news-release-details/absci-announces-preliminary-details-phase-2-storylinetm-trial-ai"
+    },
+    {
+     "name": "Absci Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm"
+    },
+    {
+     "name": "Absci 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000152/absi-20260930.htm"
+    },
+    {
+     "name": "Absci automatic shelf registration (Form S-3ASR), which still carries the earlier STORYLINE date",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000119312526457130/d154240ds3asr.htm"
+    },
+    {
+     "name": "Absci Q2 2026 results release (endometriosis advisory board; Lilly arrangement)",
+     "date": "2026.08.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000134/exhibit991-2026q210xqpr.htm"
+    },
+    {
+     "name": "Absci page on ABS-201 in endometriosis and its SEUD 2026 poster (mouse data; read 8 Dec 2026)",
+     "date": "2026.12.08",
+     "url": "https://www.absci.com/seud/"
+    },
+    {
+     "name": "Absci Q3 2026 earnings call transcript (Motley Fool; secondary, machine transcript)",
+     "date": "2026.11.12",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/12/absci-absi-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Absci Q4 2025 earnings call transcript (Motley Fool; secondary): insurance expected, no price gap between uses",
+     "date": "2026.03.25",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/25/absci-absi-q4-2025-earnings-call-transcript/"
+    },
+    {
+     "name": "Absci corporate presentation, November 2026 (8-K exhibit 99.2): endometriosis market claims",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/corporatepresentationnov.htm"
+    },
+    {
+     "name": "Absci 10-K for 2025",
+     "date": "2026.03.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000068/absi-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05101317, HMI-115 Phase 2 in endometriosis (results posted 18 Nov 2025; last update 21 Jan 2026)",
+     "date": "2026.01.21",
+     "url": "https://clinicaltrials.gov/study/NCT05101317"
+    },
+    {
+     "name": "Hope Medicine release on the HMI-115 endometriosis Phase 2 interim (BioSpace copy)",
+     "date": "2024.10.23",
+     "url": "https://www.biospace.com/press-releases/hope-medicine-inc-announces-positive-results-from-a-global-phase-2-study-of-a-first-in-class-endometriosis-treatment-and-breakthrough-therapy-designation"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07318688, HMI-115 Phase 3 in endometriosis, China",
+     "date": "2026.08.11",
+     "url": "https://clinicaltrials.gov/study/NCT07318688"
+    },
+    {
+     "name": "AbbVie full-year 2019 results release (Orilissa)",
+     "date": "2020.02.07",
+     "url": "https://news.abbvie.com/2020-02-07-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2019-Financial-Results"
+    },
+    {
+     "name": "AbbVie full-year 2020 results release (Orilissa and Oriahnn)",
+     "date": "2021.02.03",
+     "url": "https://news.abbvie.com/2021-02-03-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2020-Financial-Results"
+    },
+    {
+     "name": "AbbVie full-year 2021 results release (Orilissa and Oriahnn, reported as one line)",
+     "date": "2022.02.02",
+     "url": "https://news.abbvie.com/2022-02-02-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2021-Financial-Results"
+    },
+    {
+     "name": "Fortune (Bloomberg) on the Orilissa approval and launch-time forecasts",
+     "date": "2018.07.24",
+     "url": "https://fortune.com/2018/07/24/abbvie-endometriosis-elagolix-approved"
+    },
+    {
+     "name": "Myovant 10-Q for the quarter ended 31 Dec 2022 (Myfembree US revenue)",
+     "date": "2022.12.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1679082/000167908223000025/myov-20221231.htm"
+    },
+    {
+     "name": "Investing.com: Jefferies initiates Absci; a broker's expectation of STORYLINE data in 2028 (secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.investing.com/news/analyst-ratings/jefferies-initiates-absci-stock-with-buy-on-hair-loss-drug-potential-93CH-4981557"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT01620528, the first Phase 3 trial of elagolix (Orilissa) in endometriosis (started 22 May 2012)",
+     "date": "2018.09.18",
+     "url": "https://clinicaltrials.gov/study/NCT01620528"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03204318, SPIRIT 1, a Phase 3 trial of relugolix (Myfembree) in endometriosis (started 7 Dec 2017; 638 participants)",
+     "date": "2021.06.28",
+     "url": "https://clinicaltrials.gov/study/NCT03204318"
+    },
+    {
+     "name": "Myovant Sciences research and development expense by fiscal year, SEC XBRL data ($668.7M over the four years to March 2021; its five Phase 3 trials, NCT03049735, NCT03103087, NCT03085095, NCT03204318 and NCT03204331, had 3,165 participants)",
+     "date": "2022.05.11",
+     "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001679082/us-gaap/ResearchAndDevelopmentExpense.json"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Absci 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000152/absi-20260930.htm"
+  },
+  {
+   "name": "Absci Q3 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm"
+  },
+  {
+   "name": "Absci corporate presentation, November 2026 (8-K exhibit 99.2)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/corporatepresentationnov.htm"
+  },
+  {
+   "name": "Absci automatic shelf registration (Form S-3ASR)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000119312526457130/d154240ds3asr.htm"
+  },
+  {
+   "name": "Absci 10-K for 2025",
+   "date": "2026.03.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000068/absi-20251231.htm"
+  },
+  {
+   "name": "Absci proxy statement (DEF 14A): holders, the 2024 market award, plan table",
+   "date": "2026.04.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000078/absi-20260422.htm"
+  },
+  {
+   "name": "Absci interim Phase 1 data release for HEADLINE (8-K exhibit)",
+   "date": "2026.06.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000118/exhibit991-26x06x23pr.htm"
+  },
+  {
+   "name": "Absci prospectus supplement for the June 2026 offering (424B5)",
+   "date": "2026.06.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000119312526281131/d76291d424b5.htm"
+  },
+  {
+   "name": "Absci pricing release for the $100M offering",
+   "date": "2026.06.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000119312526281143/d139233dex991.htm"
+  },
+  {
+   "name": "Absci 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000136/absi-20260630.htm"
+  },
+  {
+   "name": "Absci Q2 2026 results release",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000134/exhibit991-2026q210xqpr.htm"
+  },
+  {
+   "name": "Absci Q1 2026 results release",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000086/exhibit991-2026q110xqpr.htm"
+  },
+  {
+   "name": "Absci corporate presentation, May 2026 (8-K exhibit 99.2)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000086/finalcorporatepresentati.htm"
+  },
+  {
+   "name": "Absci Q4 and full-year 2025 results release",
+   "date": "2026.03.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000066/exhibit991-2025q410xkpr.htm"
+  },
+  {
+   "name": "Absci corporate presentation, March 2026 (8-K exhibit 99.2): market funnel and survey",
+   "date": "2026.03.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000066/generalcorporatepresenta.htm"
+  },
+  {
+   "name": "Absci 8-K of 6 Mar 2026 (chief medical officer; indemnification agreements)",
+   "date": "2026.03.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000047/absc-20260303.htm"
+  },
+  {
+   "name": "Absci Q3 2025 results release (ABS-101 interim data and the decision to seek a partner)",
+   "date": "2025.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268825000082/exhibit991-2025q310xqpr.htm"
+  },
+  {
+   "name": "Form 4, chief executive (vesting of the $12 performance tranche)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000146/xslF345X06/wk-form4_1793391625.xml"
+  },
+  {
+   "name": "Absci release on the Phase 2 STORYLINE trial",
+   "date": "2026.09.24",
+   "url": "https://investors.absci.com/news-releases/news-release-details/absci-announces-preliminary-details-phase-2-storylinetm-trial-ai"
+  },
+  {
+   "name": "Absci inducement grant release (the latest company release as of 8 Dec 2026)",
+   "date": "2026.12.04",
+   "url": "https://investors.absci.com/news-releases/news-release-details/absci-announces-inducement-grant-under-nasdaq-listing-rule-3"
+  },
+  {
+   "name": "Absci list of news releases (read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://investors.absci.com/news-and-events/news-releases"
+  },
+  {
+   "name": "EDGAR filing index for Absci (read after the close on 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://data.sec.gov/submissions/CIK0001672688.json"
+  },
+  {
+   "name": "StockTitan list of Absci news (checked 8 Dec 2026 for an interim release; secondary)",
+   "date": "2026.12.08",
+   "url": "https://www.stocktitan.net/news/ABSI/"
+  },
+  {
+   "name": "Absci Q3 2026 earnings call transcript (Motley Fool; secondary, machine transcript)",
+   "date": "2026.11.12",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/12/absci-absi-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Absci Q1 2026 earnings call transcript (Motley Fool; secondary, machine transcript)",
+   "date": "2026.05.07",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/absci-absi-q1-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Absci Q4 2025 earnings call transcript (Motley Fool; secondary, machine transcript)",
+   "date": "2026.03.25",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/03/25/absci-absi-q4-2025-earnings-call-transcript/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07317544, HEADLINE (last update posted 28 Oct 2026)",
+   "date": "2026.10.28",
+   "url": "https://clinicaltrials.gov/study/NCT07317544"
+  },
+  {
+   "name": "Absci web page on ABS-201 in hair loss (undated; read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.absci.com/abs-201-case-study/"
+  },
+  {
+   "name": "Absci page on ABS-201 in endometriosis and its SEUD 2026 poster (read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://www.absci.com/seud/"
+  },
+  {
+   "name": "Google Patents record for US 12,799,216 B2, assignee Absci (shown as granted 17 Nov 2026; secondary copy of patent office data)",
+   "date": "2026.11.17",
+   "url": "https://patents.google.com/patent/US12799216B2/en"
+  },
+  {
+   "name": "Google Patents record for Bayer's WO 2019/011719 A1, the source of the macaque data (read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://patents.google.com/patent/WO2019011719A1/en"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06118866, HMI-115 Phase 2 in 192 men with hair loss (completed 28 Nov 2024; no results posted)",
+   "date": "2025.06.04",
+   "url": "https://clinicaltrials.gov/study/NCT06118866"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05324293, HMI-115 Phase 1b in hair loss (open label)",
+   "date": "2024.09.19",
+   "url": "https://clinicaltrials.gov/study/NCT05324293"
+  },
+  {
+   "name": "Hope Medicine release on the HMI-115 Phase 1b in hair loss",
+   "date": "2024.01.14",
+   "url": "https://www.prnewswire.com/news-releases/positive-outcome-from-a-phase-ib-study-in-australia-treating-patients-with-androgenic-alopecia-302031051.html"
+  },
+  {
+   "name": "Chinese registry record CTR20261971, HMI-115 Phase 2b in 160 men (Pharnexcloud copy; secondary)",
+   "date": "2026.05.26",
+   "url": "https://www.pharnexcloud.com/data/lcsy_8a6f050ec7def46c085d22afd63394c9.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05101317, HMI-115 Phase 2 in endometriosis (results posted 18 Nov 2025; last update 21 Jan 2026)",
+   "date": "2026.01.21",
+   "url": "https://clinicaltrials.gov/study/NCT05101317"
+  },
+  {
+   "name": "Hope Medicine release on the HMI-115 endometriosis Phase 2 interim (BioSpace copy)",
+   "date": "2024.10.23",
+   "url": "https://www.biospace.com/press-releases/hope-medicine-inc-announces-positive-results-from-a-global-phase-2-study-of-a-first-in-class-endometriosis-treatment-and-breakthrough-therapy-designation"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07318688, HMI-115 Phase 3 in endometriosis, China",
+   "date": "2026.08.11",
+   "url": "https://clinicaltrials.gov/study/NCT07318688"
+  },
+  {
+   "name": "BioInvent release on the HMI-115 Phase 3 milestone (ownership and licence of the older antibody)",
+   "date": "2026.03.26",
+   "url": "https://www.bioinvent.se/en/press/bioinvent-achieves-phase-3-milestone-hmi-115-endometriosis-2438078"
+  },
+  {
+   "name": "PROPECIA (finasteride) label, DailyMed",
+   "date": "2024.10.14",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f904709-65aa-44ce-b144-b4c8a0416e36"
+  },
+  {
+   "name": "ICH E1A guideline on the extent of population exposure, as published by the FDA",
+   "date": "1995.03.01",
+   "url": "https://www.fda.gov/media/71180/download"
+  },
+  {
+   "name": "Veradermics 10-K for 2025",
+   "date": "2026.03.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000013/mane-20251231.htm"
+  },
+  {
+   "name": "Veradermics 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000043/mane-20260930.htm"
+  },
+  {
+   "name": "Veradermics Q3 2026 results release",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000041/ex991q326earnings.htm"
+  },
+  {
+   "name": "Veradermics Study 304 results release",
+   "date": "2026.10.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000036/exhibit991datarelease101926.htm"
+  },
+  {
+   "name": "Veradermics Study 304 call slides (clinician survey)",
+   "date": "2026.10.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000036/a304acallslidesfinal130a.htm"
+  },
+  {
+   "name": "Veradermics Study 302 Part B call slides (survey of spending by non-prescription users)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/study302partbcallslides-.htm"
+  },
+  {
+   "name": "Veradermics Study 207 results release (open-label study in women)",
+   "date": "2026.07.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000023/exhibit991datarelease1.htm"
+  },
+  {
+   "name": "StockAnalysis pages for Veradermics (market value and targets at the 8 Dec 2026 close; secondary)",
+   "date": "2026.12.08",
+   "url": "https://stockanalysis.com/stocks/mane/"
+  },
+  {
+   "name": "Cosmo H1 2026 release: clascoterone filing dates (copy)",
+   "date": "2026.07.23",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-07/69100283-cosmo-pharmaceuticals-n-v-cosmo-reports-double-digit-recurring-revenue-growth-in-h1-2026-advances-clascoterone-5-topical-solution-toward-regulator-296.htm"
+  },
+  {
+   "name": "Dermatology Times on the clascoterone Phase 3 topline",
+   "date": "2025.12.04",
+   "url": "https://www.dermatologytimes.com/view/clascoterone-5-delivers-strong-phase-3-hair-growth-results"
+  },
+  {
+   "name": "BioSpace on Pelage and PP405",
+   "date": "2026.02.11",
+   "url": "https://www.biospace.com/business/were-scientists-pelage-takes-hair-loss-beyond-lotions-and-potions"
+  },
+  {
+   "name": "Kintor at the 2026 hair research congress (iTiger copy; secondary)",
+   "date": "2026.06.01",
+   "url": "https://www.itiger.com/hans/news/1106948834"
+  },
+  {
+   "name": "The Asia Business Daily on long-acting hair-loss injections in Korean trials",
+   "date": "2026.09.08",
+   "url": "https://view.asiae.co.kr/en/article/2026090807310787419"
+  },
+  {
+   "name": "Daily Pharm on new generic hair-loss products in South Korea",
+   "date": "2026.10.15",
+   "url": "https://www.dailypharm.com/eng/user/news/8560"
+  },
+  {
+   "name": "Evolus 10-Q for the quarter ended 30 Sep 2026 (option on an injectable hair-regrowth programme)",
+   "date": "2026.09.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001570562/000162828026070250/eols-20260930.htm"
+  },
+  {
+   "name": "Innerbody comparison of telehealth hair-loss prices (secondary)",
+   "date": "2024.12.30",
+   "url": "https://www.innerbody.com/keeps-vs-hims"
+  },
+  {
+   "name": "Merck 10-K for 2011 (Propecia sales)",
+   "date": "2011.12.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312512084319/d274705d10k.htm"
+  },
+  {
+   "name": "Allergan 10-K for 2004 (Botox sales from 2002)",
+   "date": "2004.12.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/850693/000095013705002808/a05924e10vk.htm"
+  },
+  {
+   "name": "Allergan 10-K for 2007 (Botox and filler sales, 2005 to 2007)",
+   "date": "2007.12.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/850693/000089256908000184/a38161e10vk.htm"
+  },
+  {
+   "name": "Allergan 10-K for 2014 (Latisse sales)",
+   "date": "2014.12.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/850693/000085069315000002/agn10-k2014.htm"
+  },
+  {
+   "name": "Allergan plc Q4 2018 release (Kybella sales and the $1.6B impairment)",
+   "date": "2019.01.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1578845/000114420419003275/tv511761_ex99-1.htm"
+  },
+  {
+   "name": "Allergan plc Q4 2019 release (Botox Cosmetic, US and international)",
+   "date": "2020.02.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1578845/000156459020003950/d72547ex991.htm"
+  },
+  {
+   "name": "AbbVie full-year 2019 results release (Orilissa)",
+   "date": "2020.02.07",
+   "url": "https://news.abbvie.com/2020-02-07-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2019-Financial-Results"
+  },
+  {
+   "name": "AbbVie full-year 2020 results release (Orilissa and Oriahnn)",
+   "date": "2021.02.03",
+   "url": "https://news.abbvie.com/2021-02-03-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2020-Financial-Results"
+  },
+  {
+   "name": "AbbVie full-year 2021 results release (Orilissa and Oriahnn, reported as one line)",
+   "date": "2022.02.02",
+   "url": "https://news.abbvie.com/2022-02-02-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2021-Financial-Results"
+  },
+  {
+   "name": "AbbVie full-year 2022 results release (Botox Cosmetic and Juvederm)",
+   "date": "2023.02.09",
+   "url": "https://news.abbvie.com/2023-02-09-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2022-Financial-Results"
+  },
+  {
+   "name": "Fortune (Bloomberg) on the Orilissa approval and launch-time forecasts",
+   "date": "2018.07.24",
+   "url": "https://fortune.com/2018/07/24/abbvie-endometriosis-elagolix-approved"
+  },
+  {
+   "name": "Myovant 10-Q for the quarter ended 31 Dec 2022 (Myfembree US revenue)",
+   "date": "2022.12.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679082/000167908223000025/myov-20221231.htm"
+  },
+  {
+   "name": "RVL Pharmaceuticals 2022 results release (Upneeq)",
+   "date": "2023.03.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739426/000110465923034208/tm239961d1_ex99-1.htm"
+  },
+  {
+   "name": "Endo 10-K for 2022 (Qwo withdrawn)",
+   "date": "2022.12.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1593034/000159303423000007/endp-20221231.htm"
+  },
+  {
+   "name": "Fortune on Addyi sales and its return to its former owners",
+   "date": "2017.11.07",
+   "url": "https://fortune.com/2017/11/07/valeant-female-viagra-addyi-fda/"
+  },
+  {
+   "name": "Palatin fiscal 2023 results release (Vyleesi)",
+   "date": "2023.09.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/911216/000165495423012336/ptn_ex991.htm"
+  },
+  {
+   "name": "Investing.com: Jefferies initiates Absci, peak sales $2B to $3B (secondary)",
+   "date": "2026.10.29",
+   "url": "https://www.investing.com/news/analyst-ratings/jefferies-initiates-absci-stock-with-buy-on-hair-loss-drug-potential-93CH-4981557"
+  },
+  {
+   "name": "Investing.com earnings preview: what investors are said to expect from the interim (secondary)",
+   "date": "2026.11.11",
+   "url": "https://www.investing.com/news/earnings/absci-earnings-on-deck-as-abs201-hair-loss-data-looms-93CH-5019266"
+  },
+  {
+   "name": "Investing.com on Absci at the Guggenheim conference (secondary)",
+   "date": "2026.11.10",
+   "url": "https://ca.investing.com/news/stock-market-news/absci-at-guggenheim-healthcare-conference-pipeline-push-gains-focus-93CH-4947553"
+  },
+  {
+   "name": "Insider Monkey (Finviz copy): Morgan Stanley's probability and peak sales for ABS-201 (secondary; stale)",
+   "date": "2026.01.14",
+   "url": "https://finviz.com/news/276617/analysts-cut-absci-absi-target-spotlight-new-alopecia-therapy-in-early-trials"
+  },
+  {
+   "name": "stockanalysis.com analyst forecast page for Absci (data updated 2 Dec 2026; secondary)",
+   "date": "2026.12.02",
+   "url": "https://stockanalysis.com/stocks/absi/forecast/"
+  },
+  {
+   "name": "MarketBeat analyst forecast page for Absci (read 8 Dec 2026; secondary)",
+   "date": "2026.12.08",
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/ABSI/forecast/"
+  },
+  {
+   "name": "Absci release on its collaboration with Merck (option on up to three targets)",
+   "date": "2022.01.07",
+   "url": "https://investors.absci.com/news-releases/news-release-details/absci-announces-research-collaboration-merck"
+  },
+  {
+   "name": "Almirall and Absci partnership release (two dermatology targets)",
+   "date": "2023.11.14",
+   "url": "https://investors.absci.com/news-releases/news-release-details/almirall-and-absci-announce-ai-drug-discovery-partnership"
+  },
+  {
+   "name": "BioPharma Dive on AbbVie's licence of a TL1A antibody from FutureGen",
+   "date": "2024.06.14",
+   "url": "https://www.biopharmadive.com/news/abbvie-futuregen-license-TL1A-bowel-disease/718988/"
+  },
+  {
+   "name": "TipRanks on Qyuns licensing a TL1A and IL-17 antibody programme to Caldera (secondary)",
+   "date": "2026.11.05",
+   "url": "https://www.tipranks.com/news/company-announcements/qyuns-licenses-tl1a-il-17-antibody-program-to-caldera"
+  },
+  {
+   "name": "pharmaphorum on the first Phase 3 result in the TL1A class (secondary)",
+   "date": "2026.06.23",
+   "url": "https://pharmaphorum.com/news/msds-tl1a-drug-tulisokibart-delivers-pivotal-ibd-trial"
+  },
+  {
+   "name": "MarketBeat highlights of the Absci Q3 2026 call (secondary)",
+   "date": "2026.11.12",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-absci-q3-earnings-call-highlights-2026-11-12/"
+  },
+  {
+   "name": "Hope Medicine release on FDA clearance of a Phase 2 hair-loss trial of HMI-115 (licence from Bayer)",
+   "date": "2022.01.26",
+   "url": "https://hopemedinc.com/company-release-5"
+  },
+  {
+   "name": "Dermatology Times on 12-month data for clascoterone and its US filing plan (secondary)",
+   "date": "2026.04.16",
+   "url": "https://www.dermatologytimes.com/view/cosmo-pharmaceuticals-reports-positive-12-month-safety-data-for-clascoterone-5-in-male-aga"
+  },
+  {
+   "name": "Cosmo release on 12-month Phase 3 data for clascoterone (copy)",
+   "date": "2026.04.15",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-04/68199444-cosmo-pharmaceuticals-n-v-phase-iii-12-month-data-for-clascoterone-5-topical-solution-confirm-positive-safety-for-chronic-use-and-continued-hair-gr-296.htm"
+  },
+  {
+   "name": "Investing.com on Veradermics at the Jefferies London conference (secondary)",
+   "date": "2026.11.19",
+   "url": "https://za.investing.com/news/stock-market-news/veradermics-at-jefferies-global-healthcare-conference-hairloss-push-93CH-4585583"
+  },
+  {
+   "name": "Investing.com: Jefferies initiates Veradermics, peak US sales about $2B (secondary)",
+   "date": "2026.03.02",
+   "url": "https://uk.investing.com/news/analyst-ratings/jefferies-initiates-veradermics-stock-with-buy-rating-on-phase-3-prospects-93CH-4533494"
+  },
+  {
+   "name": "TipRanks: Needham initiates Veradermics, peak sales $2.0B to $2.5B (secondary)",
+   "date": "2026.06.02",
+   "url": "https://www.tipranks.com/news/ratings/veradermics-initiated-at-buy-on-late-stage-oral-hair-loss-therapy-vdphl01-and-multi-billion-dollar-peak-sales-potential-ratings-news?amp="
+  },
+  {
+   "name": "Insider Monkey on Citi's forecast for Veradermics, risk-adjusted peak sales $3B (secondary)",
+   "date": "2026.05.10",
+   "url": "https://www.insidermonkey.com/blog/citi-remains-bullish-on-veradermics-incorporated-mane-1758217/"
+  },
+  {
+   "name": "BioPharma Dive on Veradermics' results in women (Cantor sales estimate)",
+   "date": "2026.07.16",
+   "url": "https://www.biopharmadive.com/news/veradermics-oral-minoxidil-female-pattern-hair-loss-results/825389/"
+  },
+  {
+   "name": "Third-party page on VDPHL01 and its filing timing (not the company; last reviewed September 2026; read 8 Dec 2026)",
+   "date": "2026.12.08",
+   "url": "https://anagen.xyz/treatment-science/vdphl01"
+  },
+  {
+   "name": "Pharmaceutical Executive on self-pay prices of Zepbound vials",
+   "date": "2025.12.01",
+   "url": "https://www.pharmexec.com/view/lilly-reduces-price-of-zepbound-single-dose-vials-for-self-pay-patients"
+  },
+  {
+   "name": "Allergan 10-K for 2011 (Latisse and Botox sales, 2009 to 2011)",
+   "date": "2011.12.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/850693/000085069312000003/agn10-k.htm"
+  },
+  {
+   "name": "Pharma Deals newsletter on the TL1A class (secondary)",
+   "date": "2026.03.21",
+   "url": "https://pharmadeals.substack.com/p/the-tl1a-gold-rush"
+  },
+  {
+   "name": "Reuters report on Veradermics' Study 304 result: Nutrafol, at about $90 a month or $1,000 a year, named as a price benchmark for its drug (copy on SRN News; secondary)",
+   "date": "2026.10.19",
+   "url": "https://srnnews.com/veradermics-oral-hair-loss-drug-shown-to-boost-hair-growth-in-late-stage-study/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06724614, Veradermics Study 302 in men (registered as Phase 2/Phase 3; last update posted 6 Nov 2025)",
+   "date": "2025.11.06",
+   "url": "https://clinicaltrials.gov/study/NCT06724614"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07146022, Veradermics trial in women (registered as Phase 3; 552 planned; last update posted 17 Aug 2026)",
+   "date": "2026.08.17",
+   "url": "https://clinicaltrials.gov/study/NCT07146022"
+  },
+  {
+   "name": "Evolus 10-K for 2025 (revenue $297.2M, loss from operations $32.7M)",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1570562/000162828026014001/eols-20251231.htm"
+  },
+  {
+   "name": "Hims & Hers fourth-quarter and full-year 2025 results (revenue, marketing expense, income from operations)",
+   "date": "2026.02.23",
+   "url": "https://investors.hims.com/news/news-details/2026/Hims--Hers-Health-Inc--Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx"
+  },
+  {
+   "name": "Galderma 2025 results (net sales, core EBITDA margin 23.3%)",
+   "date": "2026.03.05",
+   "url": "https://www.galderma.com/news/galderma-delivers-record-2025-results"
+  },
+  {
+   "name": "Merck 10-K for 2008 (Propecia sales, 2006 to 2008)",
+   "date": "2008.12.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012309003688/y74217e10vk.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT01620528, the first Phase 3 trial of elagolix (Orilissa) in endometriosis (started 22 May 2012)",
+   "date": "2018.09.18",
+   "url": "https://clinicaltrials.gov/study/NCT01620528"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03204318, SPIRIT 1, a Phase 3 trial of relugolix (Myfembree) in endometriosis (started 7 Dec 2017; 638 participants)",
+   "date": "2021.06.28",
+   "url": "https://clinicaltrials.gov/study/NCT03204318"
+  },
+  {
+   "name": "Myovant Sciences research and development expense by fiscal year, SEC XBRL data ($668.7M over the four years to March 2021; its five Phase 3 trials, NCT03049735, NCT03103087, NCT03085095, NCT03204318 and NCT03204331, had 3,165 participants)",
+   "date": "2022.05.11",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001679082/us-gaap/ResearchAndDevelopmentExpense.json"
+  },
+  {
+   "name": "SEC staff interpretation 130.05 (Exchange Act Rules): filer status after a company stops qualifying as a smaller reporting company",
+   "date": "2025.08.27",
+   "url": "https://www.sec.gov/rules-regulations/staff-guidance/compliance-disclosure-interpretations/exchange-act-rules"
+  }
+ ],
+ "researchNotes": "Researched on request on 8 Dec 2026 from three fact files (finances and corporate position; the drugs, trials, regulatory path and patents; market, rivals and forecasts) compiled that day from SEC filings, company releases and presentations, ClinicalTrials.gov and a copy of a Chinese registry record, a patent database, other companies' filings and trade press. Call transcripts are third-party machine copies with visible errors and are marked secondary in the source list; several pages were read through a summarising tool, so short quotations may not be word-perfect. The record is written before the first efficacy data. The fact files found no interim release as of 16:57 US Eastern on 8 Dec 2026, and a public list of the company's news checked again while writing showed the option-grant notice of 4 Dec 2026 as the newest item, with nothing on hair-growth data. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): hair loss -$34.1M (commercial value if approved $366.6M x 8% = $29.3M, less 32% of a discounted development cost of $198.2M = $63.4M); endometriosis -$28.4M ($152.0M x 6% = $9.1M, less 27.75% of $135.1M = $37.5M); drugs -$62.5M; plus net cash $173.6M = equity $111.1M; $0.59 per diluted share (-93% against $9.00). The market pays $1,381M above net cash. After costs (present value of spending $588M over 8.1 years; $925M raise, 1,575.6M new shares at the model value of $0.59) $0.25 (-97%); stress test $0.92 (-90%); stress test after costs $0.23 (-97%). Three things in those figures need saying. Both drug lines are negative because the engine charges a share of the development cost that rises with the odds, while the expected reward at 8% and 6% is small: the model is saying that these odds and sales do not pay for the trials. The hair-loss line reaches zero at about $1.6B of peak sales at 8% odds, or at about 54% odds on $750M; below 40% each extra point of odds brings in more development cost than expected reward, so on these sales better odds lower the line before they raise it. The stress test is above the model value because it drops both lines, which here removes two negative numbers and leaves net cash. And the value after costs is less than half the value before costs: the tracker counts the new shares at the model value of $0.59, not at the $9.00 price, so the raise needs more than eight times today's diluted count; with no raise the same costs leave -$2.52 a share, and with the first draft's $800M raise $0.21. Sensitivities, one input changed at a time (model value per share, then value after costs). Approval in hair loss at 18% instead of 8%: $0.56 and $0.24, lower than at 8% for the reason just given; ten points less is not possible from 8%, and at 3% the figures are $0.60 and $0.26 and at zero $0.61 and $0.27; at 33%, the level the tracker's rule gives after a positive result (halfway from 8% to the 60% base rate for Phase 3, and no more than 25 points), $0.52 and $0.22; at 100%, $1.66 and $0.87. Launch one year later: $0.58 and $0.25; one year earlier, $0.59 and $0.26. Margin 38% instead of 30%: $0.63 and $0.27; 22%: $0.55 and $0.23. Loss of exclusivity at 2045.0, without the reported patent: $0.58 and $0.25. Peak sales in hair loss of $0.15B: $0.46; $0.2B, the commercial reviewer's low: $0.47; $1.0B, the first draft's figure: $0.64; $2.0B, the reviewer's high: $0.85, or $1.02 with a 43% margin as well; $2.5B: $0.95; $3.0B: $1.05; each $100M is worth about 2 cents a share. The $9.00 price equals the model value at about $41.5B of peak sales in hair loss and the value after costs at about $56.5B; at the 7 Dec 2026 close of $10.85 the first figure is about $50.4B, and the mean analyst target of $15.18 needs about $71.4B. Those figures show only that sales alone cannot close the gap at 8% odds. The probability of approval at which the model value equals the price does not exist on the model's sales and margin (100% gives $1.66), nor with peak sales of $2.5B or $3.0B at the model's 30% margin (100% gives $6.18 and $7.47). At a 50% margin it is 86% with $2.5B and 72% with $3.0B; at each of those points the value after costs is $6.99 (-22%). A positive result valued by the tracker's rule (33% odds) gives $2.01 with $2.5B of peak sales, and $3.43 with a 50% margin as well. Hair loss licensed out instead of sold by Absci, on terms that are the commercial reviewer's alone (an 18% royalty, $300M of milestones, the partner paying for Phase 3 and Absci about $20M): the line would be +$20M and the model value $0.87; no such deal exists and it is not the company's stated plan. Endometriosis: peak sales of $1.0B instead of $0.4B bring the line to -$15M and the share value to $0.66; the company's own $4B gives +$54M and $1.02; ten points more on its approval odds lowers the line to -$42M, because more development cost is charged than reward is added. At $10.85 the model gap is -95% and the gap after costs -98% ($0.25 a share); at the 8 Dec 2026 close of $10.16, -94% and -98% ($0.25). Choices and conventions. Stage: HEADLINE is registered as Phase 1 and Phase 2, and both lines are staged Phase 1 because no efficacy result exists in either use; staged as Phase 2 with the same inputs the hair-loss line would give a model value of $0.45 a share, and $0.49 with 15% odds. Development cost of the hair-loss line, $280M (my estimate; the company has given no Phase 3 budget and has said only that such trials cost a fraction of those in large indications): finishing HEADLINE, up to 227 participants followed for about 18 months, about $20M (outside development costs are running at about $6M a quarter); a registrational programme sized on the precedents, two trials of about 550 men each and one of about 550 women, 1,650 participants (about three-quarters of them on drug, which with placebo patients crossing over in an extension and the 182 or so on drug in HEADLINE reaches the ICH scale of about 1,500 people exposed), at about $70,000 a participant for a year on study plus follow-up through a washout of most of a year = about $115M; a Phase 2b of about 300 patients if the FDA asks for one, weighted at 50% = about $10M; manufacturing scale-up, validation batches and an injection device for doses of 300 to 1,200 mg, about $70M; reproductive toxicology, the filing and fees, about $15M; programme staff at about $10M a year for five years, $50M. 20 + 115 + 10 + 70 + 15 + 50 = $280M. The second check kept the figure; with the launch now a year later a sixth year of programme staff would add about $10M, which is not added (it would take a cent off the model value). Endometriosis, $220M (raised from $160M by the second check; the odds reviewer's figure, from a range of $200M to $240M): STORYLINE (about 150 patients in 10 or more countries) about $20M; two Phase 3 trials of about 600 women each (the same-target antibody's Phase 3 in China has about 540), $150M, which is about $125,000 a participant (my arithmetic: what is left of the $220M after the other items); a 12-month extension with bone monitoring $15M; the filing as a second use, added manufacturing and staff $35M. The first draft took $75,000 a participant, $90M, which is light: Myovant's research spending was $669M over the four fiscal years to March 2021, in which it ran five Phase 3 trials with 3,165 participants, two of them in endometriosis, about $211,000 a participant all in. Phasing assumed when sizing the raise: hair loss $7M in the last quarter of 2026, then $28M, $50M, $70M, $65M, $40M and $20M in 2027 to 2032; endometriosis $5M, $10M, $10M, $35M, $60M and $55M in 2027 to 2032 and $45M after that. Launch years: hair loss about the start of 2033 (2032 in the first draft). The chain is full 26-week data in the first half of 2027, an FDA meeting, a US IND and first Phase 3 dosing between late 2027 and mid-2028, 19 to 29 months to a six-month topline on the two current precedents, 12-month safety and a filing between mid-2030 and late 2031, and about a year of review. With no FDA meeting or IND yet disclosed, first dosing is more likely in 2028 than in late 2027, which puts approval in 2032, and that is the case with no Phase 2b; the cost build gives a Phase 2b an even chance, and one would add a year to a year and a half. The start of 2033 is about the middle of the two cases. A launch in late 2030 would need Phase 3 dosing by about mid-2027 and a programme faster than either precedent, and the FDA has agreed to nothing. Endometriosis mid-2035 (2034 in the first draft): Phase 2 from mid-2027 to about mid-2029 and Phase 3 from 2030. From the start of Phase 3 to approval took 6.2 years for Orilissa (first trial started in May 2012, approved in July 2018) and 4.7 years for Myfembree in endometriosis (December 2017 to August 2022); about five and a half years from the start of 2030 gives mid-2035. ABS-101 and the partnerships are at zero for the reasons in the other-assets note. Stock compensation is counted as a cost (without it the yearly figure would be about $94M and the value after costs $0.30); depreciation and amortisation ($10.8M a year) is not charged because capital spending is negligible; tax losses are not valued. Cash is the 30 Sep 2026 figure; about $18M more will have been spent by the 25 Nov 2026 price date at the third-quarter rate, which the model does not deduct (the same treatment as the other records). Grades: the lead drug is graded Early signal because the case rests on small, uncontrolled and animal data, on a mechanism not validated in the disease and on a pivotal design not agreed; strictly there is no signal in people yet for this molecule, and Contested does not fit because no pivotal trial has missed and no regulator has objected. The assets are graded Unproven because the value rests on one antibody without controlled proof. Where the files disagree or leave a gap, and the reading taken. Half-life: at least 65 days in the June 2026 release, about 60 days on the November call; both are quoted. STORYLINE: the shelf prospectus of 12 Nov 2026 says it starts in the fourth quarter of 2026, the 10-Q and the release of the same day say mid-2027; the later date is used. Endometriosis peak sales in the company's words: above $4B on calls, above $4.5B on slides. Diluted shares: 189.1M to 190.6M, depending on whether the performance units are inside the stock-unit figure; 189.3M is used, and 190.6M changes the value by a cent. US prescription users: 1M in Veradermics' 10-K and about 3M in its November 2026 conference remarks, on a wider definition; the 10-K figure is used. Analyst counts: 12 on one page, 11 on another. Veradermics gives its trial sizes as 519 and 536 men, against 480 for each on the registry; the company's figures are used. Jefferies' initiation is dated 29 Oct 2026 on one page and 1 Dec 2026 on another; the earlier date is used. Absci's 10-K lists oral minoxidil among approved treatments for pattern hair loss; Veradermics' 10-K says it is approved for hypertension only, and I follow that. Absci's survey figures vary between tellings, and its market sizes are its own estimates from a survey that tested a hypothetical drug. The registry lists hair endpoints at week 26 only, and the content of the interim comes from one call. The patent comes from a patent database only. Seen only in search summaries and not opened: BTIG's $2.2B forecast, Kybella's yearly sales and the expectations above $500M, the GlobalData endometriosis forecast and Myfembree's later sales. Not found, and it matters: any efficacy result; a price for ABS-201; a price for the oral rival beyond the benchmark its maker has named (Nutrafol, about $1,000 a year, in a Reuters report of 19 Oct 2026); a Phase 3 design, budget or date; an FDA position; the rival's filing date; HMI-115's controlled result in hair loss; consensus revenue beyond 2027; a table of options by exercise price. The share price moved from $9.00 on 25 Nov 2026 to $9.56 on 27 Nov, $11.16 on 4 Dec, $10.85 on 7 Dec and $10.16 on 8 Dec with no company news except the option-grant notice. The build flags the model value as more than 75% below the price; that is the result of the inputs above, not an input error. Second check, 8 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes, hair loss: peak sales cut from $1.0B to $750M (the first draft's 4M buyers are people who spend $1,000 a year or more, but its course costs about $1,750 a year and the oral rival has named a supplement at about $1,000 a year as its price benchmark; at ABS-201's price the reviewer puts the pool at about 2.5M, of whom 12% is 300,000 people, 150,000 courses and $525M in the US plus $225M abroad; rated low confidence, with a range of $0.2B to $2.0B, $0.47 to $0.85 a share); margin from 35% to 30% (the 42% assumed in the US is above the whole-company margin of any cash-pay seller checked, so 34% in the US and 20% abroad; medium confidence); years to peak from six to eight (cash-pay brands that kept growing took longer; medium); launch from the start of 2032 to the start of 2033 (both reviewers: 2032 needs Phase 3 dosing by late 2027 with no FDA meeting or IND disclosed, and the cost build gave a Phase 2b an even chance while the timeline gave it none). Endometriosis: launch from 2034 to mid-2035 (Phase 3 start to approval took 6.2 and 4.7 years for the two precedents; the odds reviewer had 2035 and the later date was taken) and development cost from $160M to $220M ($75,000 a participant was light against about $211,000 at Myovant; low to medium confidence). Cost block, for the later launch: charged to the start of 2035 in place of 2034, $111M a year in place of $115M (the same $140M of pre-launch selling cost spread over 8.1 years) and a raise of $925M in place of $800M, rebuilt year by year when the changes were applied (a shortfall of about $0.90B at the launch and $1.08B by 2035). Three consequences of these changes are stated in the text: without the patent, exclusivity would now end about 2045.0, not 2044.0, because the 12 years run from an approval a year later; the launch-plus-two-years rule ends the cost block at the start of 2035, although on the lower sales the profit the model credits does not cover it until 2037 (charged to then, the value after costs would be $0.21); and at these sales the hair-loss line is negative at any odds below about 54%, so better odds lower the model value up to 40% ($0.56 at 18%, $0.52 at 33%) before they raise it ($1.66 at certainty). Corrected: the first draft said about 147 men were enrolled, which is the planned size (the release says only that dosing continues, the registry shows the trial as recruiting, and the enrolment remark comes from a call transcript); it called the oral rival's two trials in men Phase 3, when Study 302 is registered as Phase 2/3, and its women's trial Phase 2/3 with about 556 women, when the registry has Phase 3 with 552 planned; it said a positive result would lift the odds to about 35%, when the rule (halfway to 60%, at most 25 points) gives 33%; it quoted a base rate of about 8% from an industry study that is in none of the research files, now removed; it listed a price for the oral rival as not found, when its maker has named a benchmark of about $1,000 a year; it left out how thin the oral drug's protection is (method-of-use patents to 2043, no composition claim, three years of exclusivity); it said the company intends to sell ABS-201 itself on the strength of one conference write-up, when the call says only that it may commercialise its programmes; it counted 108,700 performance units of the finance chief as outstanding, when the proxy says they were forfeited; it gave Orilissa $145M when that is AbbVie's line for Orilissa and a fibroid drug together, and did not say that Myfembree's $42M run-rate dates from 2022; it put the partnered endometriosis case at +$1M, which the engine prints only because it charges 28% of a trial the company says it will run (charged nearly in full the line is about -$14M); and three catalyst entries are restated: the one-year follow-up is an estimate with a window into 2028, the 26-week window is marked as the writer's estimate, and the chance on the equity raise is 35%, the chance of a raise above $9.00 after good data, not the 80% chance of any raise. Both reviewers kept the grades (Unproven and Early signal) and the read. The odds reviewer rebuilt the 8% from the 10% base rate and got 7% to 9% (the tracker's Phase 1 drugs without controlled patient data sit at 4% to 6%), found the 35% for the interim defensible (30% to 35%), reconciled the yearly spending to the 10-Q's table of spending by type, and re-ran about 50 model figures quoted in the text, all of which matched. The commercial reviewer found the first draft right on the price of a course, the share for a late entrant, the 30% abroad, the patent, modelling the drug as owned, and zero for ABS-101 and the partnerships. Left as they were: approval odds of 8% and 6% and the 35% and 30% for the next events; the hair-loss development cost of $280M; endometriosis peak sales and margin; loss of exclusivity at the end of 2045 on both lines; nothing for ABS-101 or the partnerships; the share count, cash and debt. The first draft's model value was $0.79 a share, $0.32 after costs, with a stress test of $0.92 and $0.26 after costs (its inputs run on the engine as it stands); the final figures are $0.59, $0.25, $0.92 and $0.23. With the commercial reviewer's changes alone the model value would be $0.64, and with the odds reviewer's alone $0.71. With the raise held at the first draft's $800M the value after costs would be $0.21. The first draft's sensitivities on its own inputs were $3.70 for certain approval and $1.25 for $2.0B of peak sales at a 43% margin; on the final inputs they are $1.66 and $1.02. Not taken: the odds reviewer's 2035 for the endometriosis launch, because the later of the two reviewers' dates was used (2035 gives $0.58); and licensing ABS-201 out in hair loss, which the commercial reviewer costed on terms of its own ($1.01 a share on the first draft's inputs, $0.87 on these) and which is given as a sensitivity only, because the terms are the reviewer's alone and contradict the company's stated plan. Not applied, because the fact behind it did not hold when checked: moving the year-end results to by 1 Mar 2027. That change rested on the company having to file its 10-K within 60 days once it stops being a smaller reporting company. The 10-Q says otherwise: under an SEC staff interpretation of August 2025 the company remains a non-accelerated filer for filings due in the fiscal year after it loses that status, so the 10-K for 2026 is due in 90 days, by 31 Mar 2027, and the late-March estimate stands. New since the draft: nothing from the company. The December interim result had not been published when this was finished: EDGAR showed no filing after the holder's Schedule 13G/A of 13 Nov 2026 and a public list of the company's news showed the option-grant notice of 4 Dec 2026 as its newest item, both read at about 03:30 US Eastern on 9 Dec 2026. The record is still written before that result. Checked again when the changes were applied (9 Dec 2026): the Reuters report with the price benchmark (a copy; the call behind it was not found); the Veradermics 10-K on its patents and exclusivity; Google Patents for US 12,799,216 B2 (granted 17 Nov 2026, anticipated expiry 9 Dec 2045); the registry for the phase and size of the oral rival's trials, the start dates of the two endometriosis precedents and the status of HEADLINE; SEC data for Evolus's 2025 revenue and operating loss and for Myovant's research spending, with the registry for its five trials; the Hims & Hers and Galderma releases; the proxy footnote on the forfeited units; AbbVie's 2021 release for the combined Orilissa line; Merck's 10-K for 2008 for Propecia's sales; a transcript of the November 2026 call for the words on commercialising and on enrolment; and the 10-Q's passage on filer status with the SEC interpretation it describes, which is where the change to the results date failed. Not re-checked: the Veradermics call behind the price benchmark; Myfembree and Orilissa sales after 2022; the patent at the patent office itself, and its claims, which were read by the commercial reviewer only; investors.absci.com, which refused the reviewers' requests; the notes to the 10-K; and the approval dates of Orilissa and Myfembree, which are from general knowledge. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $1.53 to $0.25 and the stress test after costs from $1.40 to $0.23. No input changed.",
+ "valueCase": {
+  "whyCheap": "The question at this price is not why the shares are cheap but what the market is paying for. They ended 2025 at $3.49, traded as low as $2.24 in the 52 weeks to 25 Nov 2026 and stood at $9.00 on that date, about 2.6 times the year-end price (and at $10.16 on 8 Dec 2026), after rising 23% on 27 Apr 2026, the day the oral rival reported a positive trial (that link is an inference), and 36% on 24 Jun 2026, the day of the first volunteer data and the $100M raise. At $9.00 the market cap is $1,555M ($1,704M on the diluted count), about $1,381M above net cash of $174M. That sum is paid for ABS-201 before any hair-growth result in people, for an endometriosis trial that starts in mid-2027, and for a design platform that has not yet earned a milestone or put a partner's molecule in the clinic. The model does not agree with it. It puts the two ABS-201 uses at -$62M (hair loss -$34M, endometriosis -$28M: at 8% and 6% odds the expected reward is smaller than the expected development cost), which with net cash gives $0.59 per diluted share, -93% against the price. Even certain approval in hair loss gives $1.66 on the model's $750M of peak sales and 30% margin, so no probability of approval reaches $9.00 on these inputs, and at 8% odds the price would need about $41B of peak sales. On Jefferies' forecast ($2.5B, the middle of its $2B to $3B) certain approval gives $6.18 at the model's margin, and the price needs 86% odds at a 50% margin. The 12 analysts' mean target of $15.18 would need about $71B of peak sales at the model's odds. This is written before the 13-week interim guided for December 2026 and will be out of date the day it arrives: under the tracker's rule a clearly positive result would lift the odds to 33%, which gives $0.52 a share on the model's sales, less than today because more of the development cost is then charged, and $3.43 on $2.5B of peak sales with a 50% margin.",
+  "marketFears": [
+   "The 13-week interim disappoints: investors are said to expect about 10 to 15 hairs per cm², and the company has set no target for 13 weeks",
+   "A large equity raise soon after the data: an automatic shelf was filed on 12 Nov 2026 and the last offering was priced on the day data came out",
+   "The other prolactin-receptor antibody's placebo-controlled hair-loss trial has never been reported",
+   "An oral rival with two positive pivotal trials in men, $798M of cash and a price benchmark of about $1,000 a year reaches the market years earlier",
+   "No FDA meeting, no US IND, no Phase 3 design, and Australian data only",
+   "Cash guided only into the second half of 2028, before any Phase 3 result"
+  ],
+  "closesGap": [
+   {
+    "event": "13-week interim hair-growth data from HEADLINE (guided for December 2026; not out as of 8 Dec 2026)",
+    "date": "2026-12-15"
+   },
+   {
+    "event": "Equity raise after the data (my estimate; nothing announced)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "Year-end results: 2027 plans, cash and the timing of STORYLINE results (estimated date; the 10-K is due by 31 Mar 2027)",
+    "date": "2027-03-23"
+   },
+   {
+    "event": "Full 26-week data from HEADLINE against placebo (guided for early 2027; the date shown is my estimate, and the second quarter is possible)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Start of the STORYLINE Phase 2 in endometriosis (guided for mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA meeting and US IND for hair loss (my inference; not guided)",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "One-year follow-up from HEADLINE: durability and safety (my estimate, late 2027 to mid-2028; the March 2026 10-K said later in 2027)",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "First dosing in a registrational hair-loss trial (my inference; not guided)",
+    "date": "2027-12-15"
+   }
+  ],
+  "trapRisks": [
+   "The 26-week data show a gain inside the placebo range: the tracker's rule then puts approval at 0% to 5% and the model value at about $0.60 to $0.61 a share (a cent or two above today's, only because less of the development cost is then charged against a line that is negative at any odds below about 54%), and what is left is a platform that earns $1.5M a year against about $141M of costs.",
+   "A positive but modest result (10 to 20 hairs per cm²) is approvable in time but makes a Latisse-sized product that would not repay its development: at $150M of peak sales the model value is $0.46 a share at today's odds and about zero at 33% odds, because more of the development cost is then charged.",
+   "Dilution: the costs assumed here need $925M of new equity before 2035, which is 102.8M shares at $9.00 (59% of the basic count) and more if the price is lower when the money is raised; without the raise the same costs would take the value to -$2.52 a share.",
+   "The value after costs ($0.25) is less than half the value before costs ($0.59): the costs are not covered, and the raise that pays for them, counted at the model value of $0.59 a share, needs about 1,576M new shares, more than eight times today's diluted count. With the $800M raise of the first draft it would be $0.21.",
+   "The FDA asks for a Phase 2b or for US data before registrational trials: the model already allows an even chance of a Phase 2b, and a launch one year later than modelled takes the model value from $0.59 to $0.58 and, with the cost block running a year longer, the value after costs from $0.25 to $0.23; more money would be needed before the launch.",
+   "Even a good result does not close the gap on this model: 33% odds give $0.52 a share on the model's sales and $3.43 on $2.5B of peak sales with a 50% margin.",
+   "The endometriosis Phase 2 has slipped once and its results fall beyond the guided cash runway."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $173.7M at 30 Sep 2026, with $61K of equipment financing and no other debt. Operating cash outflow was $29.5M in Q3 2026 and $83.3M in the nine months; Q3 operating expenses were $35.3M (R&D $23.6M, SG&A $9.0M, depreciation and amortisation $2.7M), including $4.5M of stock compensation. The company guides cash into the second half of 2028; at the Q3 rate it lasts to about March 2028, and neither figure is stated to include a Phase 3. Equity sold: $82.4M in 2024, $105.8M in 2025 and $106.1M in the first nine months of 2026, including 13,495,277 shares at $7.41 in June 2026 ($100.0M gross, of which Eli Lilly took $40M), priced on the day the volunteer data were released. Capacity: $83.9M unused on the at-the-market programme, $200M on the August 2025 shelf, and an automatic shelf with no dollar limit filed on 12 Nov 2026. On the costs assumed here (about $77M a year of cash cost outside the modelled drugs, $140M of selling cost before launch and $500M to develop the two ABS-201 uses) the cash lasts to about March 2028, and the company needs about $0.90B more than it has by a launch at the start of 2033 and about $1.08B by 2035. I assume $925M of new equity (102.8M shares at $9.00, 59% of the basic count, though the tracker counts the new shares at the model value of $0.59, about 1,575.6M shares); borrowing against an approved drug, a partner for endometriosis or for territories outside the US, or interest on the cash would have to supply the rest. Most of that money would be raised only if the hair-loss data are good; if they are not, the company would cut spending instead.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $111M, or $0.59 per diluted share (189.3M shares), against the $9.00 price, a gap of -93%. After about $111M a year of overhead, platform research and pre-launch cost to 2035 and a $925M raise it is $0.25 (-97%), and the stress test, which counts no drug before Phase 3, gives $0.92 (-90%), or $0.23 (-97%) after costs; it is above the model value because both drug lines are negative. The tracker counts the new shares at the model value of $0.59, not at $9.00; with no raise the same costs would leave -$2.52 a share, and with the $800M raise of the first draft $0.21. At the 7 Dec 2026 close of $10.85 the gaps are -95% and -98%, and at the 8 Dec close of $10.16, -94% and -98%. The price equals the model value at about $41B of peak sales in hair loss and the value after costs at about $57B, against $750M modelled, and no probability of approval closes the gap on the model's sales: certain approval gives $1.66. On $2.5B of peak sales, the middle of the highest published forecast, with a 50% margin, the price needs about 86% odds, and the value after costs at those odds is $6.99, still 22% below the price. So the price already assumes that the first hair-growth data will be clearly positive, that the drug then sells like the best cash-pay franchises, and that the company keeps most of the profit. None of that is ruled out, and the record will be out of date the day the 13-week interim arrives. But on the evidence as it stands (no efficacy data in people, an unreported controlled trial of the same target, no agreed path to approval) the shares are not cheap, and they would not be cheap on this model after a good result either: 33% odds give $0.52 a share on the model's sales and $3.43 on $2.5B of peak sales with a 50% margin."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ABS-201, anti-prolactin-receptor antibody, pattern hair loss",
+  "reason": "The value rests on one antibody without controlled proof: no hair-growth data in people, a same-target antibody whose controlled trial is unreported, and no agreed path to approval. If it works the asset would be long-lived and wholly owned (a patent shown in a database to the end of 2045, 12 years of US biologic exclusivity from approval, no royalty owed), which is why the grade is Unproven and not Short-lived. The design platform is not counted as a long-term asset: its partnerships brought $1.5M of revenue in the last twelve months, no milestone or royalty has ever been received, no partner's molecule is in the clinic, and ABS-101 has found no partner in about 13 months.",
+  "exclusivityThrough": "2045",
+  "threats": [
+   "The 13-week and 26-week data show no clear effect over placebo, as the unreported HMI-115 trial may have",
+   "An oral drug with similar hair counts reaches the market four to five years earlier and at a lower price, with a field force and telehealth distribution",
+   "A safety question from blocking prolactin signalling in a cosmetic use, or an FDA request for a Phase 2b and US data",
+   "About $0.9B of new money is needed before a launch, most of it from shareholders"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both reviewers: the value rests on one antibody with no efficacy data in people, a same-target antibody whose controlled trial is unreported, and no agreed path to approval. The patent behind the 2045 date was read again on Google Patents (granted 17 Nov 2026, anticipated expiry 9 Dec 2045); it does not name ABS-201 and the company has not announced it, so it stays reported, not confirmed. The threats now say that the oral rival is modelled four to five years ahead and at a lower price, and that about $0.9B of new money is needed before a launch."
+ },
+ "spending": {
+  "date": "2026-12-08",
+  "checked": true,
+  "annualUSDm": 111,
+  "annualBasis": "General and administrative: SG&A was $9.0M in Q3 2026 and $27.3M in the nine months, about $36M a year, including about $11M a year of stock compensation (10-Q). Research outside the two modelled uses of ABS-201: research is not split by programme, so I take it from the 10-Q's table of spending by type. R&D was $23.6M in Q3 ($65.5M in the nine months). Of that, outside development cost after a candidate is nominated ($6.2M in Q3, $17.3M in the nine months) is mostly ABS-201 and is left to the model's development cost. So is about a quarter of R&D staff cost and stock compensation (my estimate; R&D less the two outside lines is $8.5M in Q3 and $27.1M in the nine months, so a quarter is about $8.5M to $9M a year, which is the programme staff counted inside the two development costs). What remains belongs to no modelled drug: drug creation programmes and platform ($8.9M in Q3, $21.0M in the nine months) plus three-quarters of R&D staff cost and stock compensation = $15.3M in Q3 and $41.4M in the nine months, or $61M and $55M a year; I take $58M. Selling cost before launch: the company appointed its first chief commercial officer in November 2026 and says it has begun building commercial infrastructure; I assume about $140M in all before a 2033 launch ($5M a year in 2027 and 2028, $10M a year in 2029 and 2030, $25M in 2031 and $85M in 2032, for a consumer launch with advertising and a field force; my estimate, since no budget is given), about $17M a year spread over the 8.1 years to 2035. Total $36M + $58M + $17M = $111M a year; the first draft, with a launch a year earlier, spread the same $140M over 7.1 years and had $115M. Stock compensation is counted as expensed; without it (about $11M in SG&A and about $6M in the research share) the figure would be about $94M a year and the value after costs $0.30 a share. Left out: depreciation and amortisation ($10.8M a year at the Q3 rate, not a cash cost; capital spending was $40K in nine months), other income ($1.7M in Q3) and partner revenue ($1.5M a year). Not in this figure: the development of the two ABS-201 uses ($280M and $220M), which the model charges, and selling cost after launch, which the tracker leaves to the margin. Total operating expenses today are about $141M a year ($35.3M in Q3), so the figure assumes the company goes on funding its platform and early programmes at about today's rate; headcount went from 140 at the end of 2025 to just over 100 in October 2026, and it could cut further.",
+  "untilYear": 2035,
+  "untilBasis": "The lead use, hair loss, is modelled to launch about the start of 2033 (2032 in the first draft), and the tracker's rule charges corporate cost for two years after a first launch, so the cost is charged to the start of 2035. On the lower and slower sales the second check took, the rule stops before sales can carry the cost: modelled sales are about $8M in 2033, $69M in 2034, $174M in 2035, $305M in 2036 and $445M in 2037, and the profit the model credits on them, if the drug is approved, first exceeds this block in 2037 (about $133M against $111M). Charged to the start of 2037 with the same raise, the value after costs would be $0.21 a share instead of $0.25. The company's own guidance, cash into the second half of 2028, ends about four and a half years before that launch.",
+  "raiseUSDm": 925,
+  "raiseBasis": "Sized from the cash need year by year, not from the company's runway statement, and rebuilt at the second check for a launch a year later. Cash costs (my estimates; the stock compensation inside the yearly figure, about $17M a year, is not cash and is left out here): corporate and research cost outside the modelled drugs of about $77M a year; selling cost before launch of $140M; the hair-loss development of $280M; and about $175M of the $220M for endometriosis before 2033. By year: about $26M in the last quarter of 2026, $115M in 2027, $142M in 2028, $167M in 2029, $187M in 2030, $202M in 2031 and $237M in 2032, about $1,076M to a launch at the start of 2033. Against that stand cash of $173.7M and no committed funding: no partner payments and no debt facility, and the $83.9M at-the-market programme and the automatic shelf of 12 Nov 2026 are capacity to sell shares, not funding. On this schedule the cash lasts to about March 2028 (the company guides into the second half of 2028, on plans not stated to include a Phase 3), and the shortfall is about $109M by the end of 2028, $276M by the end of 2029, $463M by the end of 2030, $665M by the end of 2031 and $902M at the launch. The two years to 2035 add about $154M of corporate cost and $40M of endometriosis development, less about $13M of early launch profit (modelled sales of $8M and $69M at launch margins of 12% and 18%): about $1,083M in all. I assume $925M of equity, which is 102.8M shares at $9.00, 59% of the basic count: enough to reach the launch, with the last $160M left to borrowing against an approved drug, a partner for endometriosis or for territories outside the US, or interest on the cash. Most of this money would be raised only after good hair-loss data, and probably at other prices. The tracker counts the new shares at the model value of $0.59 a share, because that is below the share price: about 1,575.6M new shares, 832% more than today's diluted count. At that price the raise still lifts the per-share figure, because $0.59 is above the value after costs: the value after costs is $0.25 with it and -$2.52 without it, and a larger raise would lift it further ($0.30 at $1,085M), which makes the smaller figure the more cautious one. With the first draft's $800M it would be $0.21. That is an effect of the convention, not a sign that the costs are covered.",
+  "_checkNote": "The odds reviewer reconciled the yearly figure to the 10-Q's table of spending by type ($36M + $58M + $20M) and found no double count with the development cost charged to the two drug lines. The block was then moved with the launch: it runs to the start of 2035, which spreads the same $140M of pre-launch selling cost over 8.1 years ($111M a year), and the raise is $925M, against a shortfall rebuilt year by year of about $0.90B at the launch and $1.08B by 2035. The larger raise lifts the value after costs ($0.25, against $0.21 with the first draft's $800M) only because the tracker counts the new shares at the model value of $0.59, above the value after costs. Given as a sensitivity and not taken: on the lower sales the profit the model credits does not cover the block until 2037, and charged to then the value after costs would be $0.21."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-08",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "abs-201-pattern-hair-loss",
+  "drug": "ABS-201",
+  "indication": "Pattern hair loss (androgenetic alopecia) in men; women are being studied only in open-label cohorts",
+  "evidence": "No hair-growth result, controlled or uncontrolled, exists for ABS-201 in people. The human data are blinded, pooled single-dose safety and a half-life of at least 65 days in 32 healthy volunteers (24 Jun 2026). The case for efficacy rests on a mouse regrowth study, cultured human follicles, a monkey study of a different (Bayer) antibody with no control group, and an uncontrolled gain of 14 hairs per cm² in 12 men on another company's antibody to the same target. The grade is the lowest that fits a drug with no missed trial; strictly, the signal in people is still to come.",
+  "vsStandard": "No comparison is possible yet. The bars: oral minoxidil in Veradermics' two pivotal trials added 22 to 30 hairs per cm² over placebo at six months; finasteride's label shows about 21 over placebo at 12 months; Absci's own bar is 30 to 35 hairs at 26 weeks, which it calls on par with high-dose oral minoxidil. The only human number for the target, 14 hairs with no control arm, is below all of these.",
+  "mechanism": "Not validated in the disease. Prolactin's effect on hair follicles is shown in culture and in animals. In people, the one placebo-controlled trial of a prolactin-receptor antibody in hair loss (HMI-115, 192 men, finished November 2024) has not been reported, and its sponsor started another Phase 2b rather than a Phase 3.",
+  "path": "Not agreed. The precedents (finasteride, and the current pivotal programmes for oral minoxidil and clascoterone) are two or three placebo-controlled trials of about 500 to 750 men each, with hair count and a patient-reported outcome at 24 to 26 weeks, plus 12-month safety and a database on the ICH scale of about 1,500 people. Absci has disclosed no FDA meeting, no US IND and no Phase 3 design, all its data are from Australia, and it hopes to go straight from the Phase 1/2a trial to registrational trials. I model a launch about the start of 2033, which allows an even chance that the FDA asks for a Phase 2b first.",
+  "risk": "The first efficacy data may show little: a part look at 13 weeks in December 2026, then 26 weeks in early 2027. Beyond that: the safety of long-lasting prolactin-receptor blockade in a cosmetic use, the FDA's requirements, an oral rival years ahead and cheaper, and about $0.9B of funding before a launch.",
+  "provesIt": {
+   "event": "Full 26-week hair-count data from HEADLINE against placebo (guided for early 2027), after the 13-week interim guided for December 2026",
+   "date": "2027-03-31"
+  },
+  "_checkNote": "Kept at Early signal by both reviewers: no hair-growth result exists in people, and the grade is the lowest that fits a drug with no missed trial. The odds reviewer rebuilt the 8% chance of approval from the 10% base rate and got 7% to 9% (the tracker's Phase 1 drugs without controlled patient data sit at 4% to 6%), and found the 35% for the interim defensible (30% to 35%). Corrected in the text: 147 men is the planned size of the trial, not a reported enrolment; the oral rival's two trials in men are one Phase 3 and one registered as Phase 2/3; and the path now gives a launch about the start of 2033."
+ }
+}
