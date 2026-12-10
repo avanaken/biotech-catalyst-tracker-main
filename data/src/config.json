@@ -1,6 +1,6 @@
 {
  "asOf": "2026-11-25",
- "priceDate": "2026-11-25",
+ "priceDate": "2026-12-09",
  "windowEnd": "2028-05-31",
  "ranking": [
   "MLYS",
@@ -35,1005 +35,1124 @@
  ],
  "prices": {
   "NTLA": {
-   "price": 10.31,
-   "date": "2026-11-25",
+   "price": 11.02,
+   "date": "2026-12-09",
    "week52High": 18.48,
-   "week52Low": 8.085,
-   "name": "Intellia Therapeutics, Inc."
+   "week52Low": 8.74,
+   "name": "Intellia Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
   },
   "IMNM": {
-   "price": 18.39,
-   "date": "2026-11-25",
+   "price": 18.68,
+   "date": "2026-12-09",
    "week52High": 30.06,
    "week52Low": 15.55,
-   "name": "Immunome, Inc."
+   "name": "Immunome, Inc.",
+   "exchange": "NasdaqCM"
   },
   "DYN": {
-   "price": 17.74,
-   "date": "2026-11-25",
+   "price": 18.71,
+   "date": "2026-12-09",
    "week52High": 27.305,
    "week52Low": 14,
-   "name": "Dyne Therapeutics, Inc."
+   "name": "Dyne Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "STOK": {
-   "price": 35.41,
-   "date": "2026-11-25",
+   "price": 34.38,
+   "date": "2026-12-09",
    "week52High": 40.22,
    "week52Low": 22.05,
-   "name": "Stoke Therapeutics, Inc."
+   "name": "Stoke Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "XENE": {
-   "price": 40.55,
-   "date": "2026-11-25",
+   "price": 41.01,
+   "date": "2026-12-09",
    "week52High": 72.66,
    "week52Low": 33.38,
-   "name": "Xenon Pharmaceuticals Inc."
+   "name": "Xenon Pharmaceuticals Inc.",
+   "exchange": "NasdaqGM"
   },
   "PHVS": {
-   "price": 34.06,
-   "date": "2026-11-25",
+   "price": 32.2,
+   "date": "2026-12-09",
    "week52High": 43.25,
    "week52Low": 23.15,
-   "name": "Pharvaris N.V."
+   "name": "Pharvaris N.V.",
+   "exchange": "NasdaqGS"
   },
   "CMPS": {
-   "price": 8.92,
-   "date": "2026-11-25",
+   "price": 9.13,
+   "date": "2026-12-09",
    "week52High": 15.87,
    "week52Low": 4.88,
-   "name": "COMPASS Pathways plc"
+   "name": "COMPASS Pathways plc",
+   "exchange": "NasdaqGS"
   },
   "IMVT": {
-   "price": 35.81,
-   "date": "2026-11-25",
+   "price": 35.3,
+   "date": "2026-12-09",
    "week52High": 45.42,
-   "week52Low": 21.93,
-   "name": "Immunovant, Inc."
+   "week52Low": 22.33,
+   "name": "Immunovant, Inc.",
+   "exchange": "NasdaqGS"
   },
   "CYTK": {
-   "price": 60.58,
-   "date": "2026-11-25",
+   "price": 53.25,
+   "date": "2026-12-09",
    "week52High": 88.31,
    "week52Low": 50.32,
-   "name": "Cytokinetics, Incorporated"
+   "name": "Cytokinetics, Incorporated",
+   "exchange": "NasdaqGS"
   },
   "VKTX": {
-   "price": 31.38,
-   "date": "2026-11-25",
+   "price": 34.95,
+   "date": "2026-12-09",
    "week52High": 43.1,
    "week52Low": 23.82,
-   "name": "Viking Therapeutics, Inc."
+   "name": "Viking Therapeutics, Inc.",
+   "exchange": "NasdaqCM"
   },
   "TSHA": {
-   "price": 4.03,
-   "date": "2026-11-25",
+   "price": 3.975,
+   "date": "2026-12-09",
    "week52High": 7.3,
    "week52Low": 3.455,
-   "name": "Taysha Gene Therapies, Inc."
+   "name": "Taysha Gene Therapies, Inc.",
+   "exchange": "NasdaqGS"
   },
   "DFTX": {
-   "price": 31.09,
-   "date": "2026-11-25",
+   "price": 33.1,
+   "date": "2026-12-09",
    "week52High": 49.7,
-   "week52Low": 11.69,
-   "name": "Definium Therapeutics, Inc."
+   "week52Low": 12,
+   "name": "Definium Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "KOD": {
-   "price": 110.38,
-   "date": "2026-11-25",
-   "week52High": 115.91,
+   "price": 115.04,
+   "date": "2026-12-09",
+   "week52High": 123,
    "week52Low": 20.88,
-   "name": "Kodiak Sciences Inc."
+   "name": "Kodiak Sciences Inc.",
+   "exchange": "NasdaqGM"
   },
   "VOR": {
-   "price": 20.39,
-   "date": "2026-11-25",
+   "price": 23.93,
+   "date": "2026-12-09",
    "week52High": 26,
-   "week52Low": 7.21,
-   "name": "Vor Biopharma Inc."
+   "week52Low": 9.83,
+   "name": "Vor Biopharma Inc.",
+   "exchange": "NasdaqGS"
   },
   "BBIO": {
-   "price": 89.79,
-   "date": "2026-11-25",
+   "price": 89.86,
+   "date": "2026-12-09",
    "week52High": 93.415,
    "week52Low": 62.5,
-   "name": "BridgeBio Pharma, Inc."
+   "name": "BridgeBio Pharma, Inc.",
+   "exchange": "NasdaqGS"
   },
   "PRAX": {
-   "price": 347.09,
-   "date": "2026-11-25",
-   "week52High": 392.7,
-   "week52Low": 171.2,
-   "name": "Praxis Precision Medicines, Inc."
+   "price": 373.58,
+   "date": "2026-12-09",
+   "week52High": 408.74,
+   "week52Low": 236.795,
+   "name": "Praxis Precision Medicines, Inc.",
+   "exchange": "NasdaqGS"
   },
   "PCVX": {
-   "price": 63.57,
-   "date": "2026-11-25",
+   "price": 48.6,
+   "date": "2026-12-09",
    "week52High": 90.75,
    "week52Low": 42.4,
-   "name": "Vaxcyte, Inc."
+   "name": "Vaxcyte, Inc.",
+   "exchange": "NasdaqGS"
   },
   "MDGL": {
-   "price": 429.75,
-   "date": "2026-11-25",
+   "price": 468.16,
+   "date": "2026-12-09",
    "week52High": 615,
    "week52Low": 353.54,
-   "name": "Madrigal Pharmaceuticals, Inc."
+   "name": "Madrigal Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "CGON": {
-   "price": 84.71,
-   "date": "2026-11-25",
-   "week52High": 93.95,
+   "price": 81.98,
+   "date": "2026-12-09",
+   "week52High": 94.98,
    "week52Low": 37.01,
-   "name": "CG Oncology, Inc."
+   "name": "CG Oncology, Inc.",
+   "exchange": "NasdaqGS"
   },
   "ARWR": {
-   "price": 49.59,
-   "date": "2026-11-25",
+   "price": 49.51,
+   "date": "2026-12-09",
    "week52High": 95.49,
    "week52Low": 41.17,
-   "name": "Arrowhead Pharmaceuticals, Inc."
+   "name": "Arrowhead Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "NAMS": {
-   "price": 24.18,
-   "date": "2026-11-25",
+   "price": 24,
+   "date": "2026-12-09",
    "week52High": 42.205,
    "week52Low": 17.9,
-   "name": "NewAmsterdam Pharma Company N.V."
+   "name": "NewAmsterdam Pharma Company N.V.",
+   "exchange": "NasdaqGM"
   },
   "MLYS": {
-   "price": 15.41,
-   "date": "2026-11-25",
-   "week52High": 44.13,
-   "week52Low": 13.57,
-   "name": "Mineralys Therapeutics, Inc."
+   "price": 13.99,
+   "date": "2026-12-09",
+   "week52High": 39.15,
+   "week52Low": 13.21,
+   "name": "Mineralys Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "RVMD": {
-   "price": 175.67,
-   "date": "2026-11-25",
+   "price": 185.34,
+   "date": "2026-12-09",
    "week52High": 224.31,
    "week52Low": 73,
-   "name": "Revolution Medicines, Inc."
+   "name": "Revolution Medicines, Inc.",
+   "exchange": "NasdaqGS"
   },
   "ABVX": {
-   "price": 84.05,
-   "date": "2026-11-25",
+   "price": 73.19,
+   "date": "2026-12-09",
    "week52High": 148.83,
    "week52Low": 62.7,
-   "name": "ABIVAX Société Anonyme"
+   "name": "ABIVAX Société Anonyme",
+   "exchange": "NasdaqGM"
   },
   "AGIO": {
-   "price": 31.5,
-   "date": "2026-11-25",
+   "price": 33.12,
+   "date": "2026-12-09",
    "week52High": 44.09,
    "week52Low": 24.16,
-   "name": "Agios Pharmaceuticals, Inc."
+   "name": "Agios Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "COGT": {
-   "price": 26.2,
-   "date": "2026-12-08",
+   "price": 26.19,
+   "date": "2026-12-09",
    "week52High": 43.39,
    "week52Low": 24.771,
    "name": "Cogent Biosciences, Inc.",
    "exchange": "NasdaqGS"
   },
   "UTHR": {
-   "price": 590.67,
-   "date": "2026-11-25",
+   "price": 554.61,
+   "date": "2026-12-09",
    "week52High": 614.23,
    "week52Low": 455.63,
-   "name": "United Therapeutics Corporation"
+   "name": "United Therapeutics Corporation",
+   "exchange": "NasdaqGS"
   },
   "CELC": {
-   "price": 71.74,
-   "date": "2026-11-25",
+   "price": 69.88,
+   "date": "2026-12-09",
    "week52High": 151.02,
    "week52Low": 53.2,
-   "name": "Celcuity Inc."
+   "name": "Celcuity Inc.",
+   "exchange": "NasdaqCM"
   },
   "SMMT": {
-   "price": 10.59,
-   "date": "2026-11-25",
+   "price": 25.7,
+   "date": "2026-12-09",
    "week52High": 29.23,
    "week52Low": 9.89,
-   "name": "Summit Therapeutics Inc."
+   "name": "Summit Therapeutics Inc.",
+   "exchange": "NasdaqGM"
   },
   "KYTX": {
    "price": 4.71,
-   "date": "2026-11-25",
+   "date": "2026-12-09",
    "week52High": 13.67,
    "week52Low": 4.175,
    "name": "Kyverna Therapeutics, Inc.",
    "exchange": "NasdaqGS"
   },
   "KROS": {
-   "price": 13.28,
-   "date": "2026-11-25",
-   "week52High": 22.55,
+   "price": 12.96,
+   "date": "2026-12-09",
+   "week52High": 22.2,
    "week52Low": 8.98,
    "name": "Keros Therapeutics, Inc.",
    "exchange": "NasdaqGM"
   },
   "LXEO": {
-   "price": 3.9,
-   "date": "2026-11-25",
+   "price": 3.47,
+   "date": "2026-12-09",
    "week52High": 10.99,
    "week52Low": 2.55,
    "name": "Lexeo Therapeutics, Inc.",
    "exchange": "NasdaqGM"
   },
   "LRMR": {
-   "price": 3.16,
-   "date": "2026-11-25",
+   "price": 2.76,
+   "date": "2026-12-09",
    "week52High": 6.42,
    "week52Low": 1.915,
    "name": "Larimar Therapeutics, Inc.",
    "exchange": "NasdaqGM"
   },
   "APMD": {
-   "price": 15.57,
-   "date": "2026-11-25",
+   "price": 18.35,
+   "date": "2026-12-09",
    "week52High": 35.29,
    "week52Low": 13.88,
    "name": "Apnimed, Inc.",
    "exchange": "NasdaqGS"
   },
   "SPRY": {
-   "price": 3.1,
-   "date": "2026-11-25",
+   "price": 3.86,
+   "date": "2026-12-09",
    "week52High": 13.15,
    "week52Low": 2.44,
    "name": "ARS Pharmaceuticals, Inc.",
    "exchange": "NasdaqGM"
   },
   "ARDX": {
-   "price": 3.08,
-   "date": "2026-11-25",
+   "price": 3.1,
+   "date": "2026-12-09",
    "week52High": 8.4,
    "week52Low": 2.8,
    "name": "Ardelyx, Inc.",
    "exchange": "NasdaqGM"
   },
   "NGNE": {
-   "price": 25.15,
-   "date": "2026-11-25",
+   "price": 21.9,
+   "date": "2026-12-09",
    "week52High": 43.66,
    "week52Low": 15.93,
    "name": "Neurogene Inc.",
    "exchange": "NasdaqGM"
   },
   "VERA": {
-   "price": 29.5,
-   "date": "2026-11-25",
+   "price": 30.09,
+   "date": "2026-12-09",
    "week52High": 56.05,
    "week52Low": 25.08,
    "name": "Vera Therapeutics, Inc.",
    "exchange": "NasdaqGM"
   },
   "LEGN": {
-   "price": 17.64,
-   "date": "2026-11-25",
+   "price": 17.01,
+   "date": "2026-12-09",
    "week52High": 37.5,
    "week52Low": 15.145,
    "name": "Legend Biotech Corporation",
    "exchange": "NasdaqGS"
   },
   "ZVRA": {
-   "price": 9.26,
-   "date": "2026-11-25",
+   "price": 9.5,
+   "date": "2026-12-09",
    "week52High": 15.035,
    "week52Low": 8.01,
    "name": "Zevra Therapeutics, Inc.",
    "exchange": "NasdaqGS"
   },
   "IMRX": {
-   "price": 4.06,
-   "date": "2026-11-25",
+   "price": 3.89,
+   "date": "2026-12-09",
    "week52High": 8.48,
    "week52Low": 3.289,
    "name": "Immuneering Corporation",
    "exchange": "NasdaqGM"
   },
   "RGNX": {
-   "price": 8.16,
-   "date": "2026-11-25",
+   "price": 7.03,
+   "date": "2026-12-09",
    "week52High": 16.19,
    "week52Low": 5.455,
    "name": "REGENXBIO Inc.",
    "exchange": "NasdaqGS"
   },
   "MLTX": {
-   "price": 13.22,
-   "date": "2026-11-25",
+   "price": 14.17,
+   "date": "2026-12-09",
    "week52High": 23.29,
    "week52Low": 9.46,
    "name": "MoonLake Immunotherapeutics",
    "exchange": "NasdaqCM"
   },
   "PHAR": {
-   "price": 10.05,
-   "date": "2026-11-25",
+   "price": 11.59,
+   "date": "2026-12-09",
    "week52High": 21.34,
    "week52Low": 9.11,
    "name": "Pharming Group N.V.",
    "exchange": "NasdaqGM"
   },
   "NKTR": {
-   "price": 32.62,
-   "date": "2026-11-25",
+   "price": 28.75,
+   "date": "2026-12-09",
    "week52High": 109,
-   "week52Low": 30.13,
+   "week52Low": 28.5,
    "name": "Nektar Therapeutics",
    "exchange": "NasdaqCM"
   },
   "RCKT": {
-   "price": 2.43,
-   "date": "2026-11-25",
+   "price": 2.41,
+   "date": "2026-12-09",
    "week52High": 5.45,
    "week52Low": 1.94,
    "name": "Rocket Pharmaceuticals, Inc.",
    "exchange": "NasdaqGM"
   },
   "IMCR": {
-   "price": 29.415,
-   "date": "2026-11-25",
-   "week52High": 40.715,
+   "price": 31.78,
+   "date": "2026-12-09",
+   "week52High": 38.4,
    "week52Low": 25.613,
    "name": "Immunocore Holdings plc",
    "exchange": "NasdaqGS"
   },
   "BCAX": {
-   "price": 9.94,
-   "date": "2026-11-25",
+   "price": 10.34,
+   "date": "2026-12-09",
    "week52High": 30.99,
    "week52Low": 7.87,
    "name": "Bicara Therapeutics Inc.",
    "exchange": "NasdaqGM"
   },
   "ANNX": {
-   "price": 3.48,
-   "date": "2026-11-25",
+   "price": 2.45,
+   "date": "2026-12-09",
    "week52High": 7.18,
-   "week52Low": 3.07,
+   "week52Low": 2.25,
    "name": "Annexon, Inc.",
    "exchange": "NasdaqGS"
   },
   "ACAD": {
-   "price": 18.31,
-   "date": "2026-11-25",
+   "price": 18.8,
+   "date": "2026-12-09",
    "week52High": 30.96,
    "week52Low": 15.86,
-   "name": "ACADIA Pharmaceuticals Inc."
+   "name": "Acadia Pharmaceuticals Inc.",
+   "exchange": "NasdaqGS"
   },
   "ANIP": {
-   "price": 69.67,
-   "date": "2026-11-25",
+   "price": 72.18,
+   "date": "2026-12-09",
    "week52High": 87.76,
    "week52Low": 67.14,
-   "name": "ANI Pharmaceuticals, Inc."
+   "name": "ANI Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGM"
   },
   "ARQT": {
-   "price": 29.59,
-   "date": "2026-11-25",
+   "price": 31.31,
+   "date": "2026-12-09",
    "week52High": 34.8,
    "week52Low": 19.295,
-   "name": "Arcutis Biotherapeutics Inc."
+   "name": "Arcutis Biotherapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "AUPH": {
-   "price": 14.82,
-   "date": "2026-11-25",
+   "price": 14.61,
+   "date": "2026-12-09",
    "week52High": 19.25,
    "week52Low": 13.52,
-   "name": "Aurinia Pharmaceuticals Inc"
+   "name": "Aurinia Pharmaceuticals Inc.",
+   "exchange": "NasdaqGM"
   },
   "AXSM": {
-   "price": 148.31,
-   "date": "2026-11-25",
+   "price": 151.99,
+   "date": "2026-12-09",
    "week52High": 260.19,
    "week52Low": 123,
-   "name": "Axsome Therapeutics, Inc."
+   "name": "Axsome Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
   },
   "BCRX": {
-   "price": 7.61,
-   "date": "2026-11-25",
+   "price": 7.37,
+   "date": "2026-12-09",
    "week52High": 11.22,
    "week52Low": 6.23,
-   "name": "BioCryst Pharmaceuticals Inc."
+   "name": "BioCryst Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "CRSP": {
-   "price": 42.56,
-   "date": "2026-11-25",
+   "price": 46.38,
+   "date": "2026-12-09",
    "week52High": 63.45,
    "week52Low": 38.15,
-   "name": "CRISPR Therapeutics AG"
+   "name": "CRISPR Therapeutics AG",
+   "exchange": "NasdaqGM"
   },
   "GPCR": {
-   "price": 18,
-   "date": "2026-11-25",
-   "week52High": 94.9,
+   "price": 20.36,
+   "date": "2026-12-09",
+   "week52High": 94.77,
    "week52Low": 16.06,
-   "name": "Structure Therapeutics Inc."
+   "name": "Structure Therapeutics Inc.",
+   "exchange": "NasdaqGM"
   },
   "HCM": {
-   "price": 13.49,
-   "date": "2026-11-25",
+   "price": 14.93,
+   "date": "2026-12-09",
    "week52High": 16.33,
    "week52Low": 9.77,
-   "name": "HUTCHMED (China) Limited"
+   "name": "HUTCHMED (China) Limited",
+   "exchange": "NasdaqGS"
   },
   "INVA": {
-   "price": 18.85,
-   "date": "2026-11-25",
+   "price": 19.34,
+   "date": "2026-12-09",
    "week52High": 25.15,
    "week52Low": 18.19,
-   "name": "Innoviva, Inc."
+   "name": "Innoviva, Inc.",
+   "exchange": "NasdaqGS"
   },
   "IONS": {
-   "price": 29.96,
-   "date": "2026-11-25",
+   "price": 29.66,
+   "date": "2026-12-09",
    "week52High": 86.74,
    "week52Low": 26.53,
-   "name": "Ionis Pharmaceuticals Inc."
+   "name": "Ionis Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "KLRA": {
-   "price": 12.34,
-   "date": "2026-11-25",
+   "price": 13.53,
+   "date": "2026-12-09",
    "week52High": 28.23,
    "week52Low": 9.76,
-   "name": "Kailera Therapeutics Inc."
+   "name": "Kailera Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "KNSA": {
-   "price": 100.985,
-   "date": "2026-11-25",
-   "week52High": 103.37,
+   "price": 110.89,
+   "date": "2026-12-09",
+   "week52High": 111.376,
    "week52Low": 37.02,
-   "name": "Kiniksa Pharmaceuticals International plc"
+   "name": "Kiniksa Pharmaceuticals International, plc",
+   "exchange": "NasdaqGS"
   },
   "KURA": {
-   "price": 8.35,
-   "date": "2026-11-25",
+   "price": 7.47,
+   "date": "2026-12-09",
    "week52High": 13.9,
    "week52Low": 6.75,
-   "name": "Kura Oncology Inc."
+   "name": "Kura Oncology, Inc.",
+   "exchange": "NasdaqGS"
   },
   "LQDA": {
-   "price": 56.28,
-   "date": "2026-11-25",
+   "price": 64.09,
+   "date": "2026-12-09",
    "week52High": 93.61,
    "week52Low": 22.31,
-   "name": "Liquidia Corporation"
+   "name": "Liquidia Corporation",
+   "exchange": "NasdaqCM"
   },
   "NRIX": {
-   "price": 14.76,
-   "date": "2026-11-25",
+   "price": 16.26,
+   "date": "2026-12-09",
    "week52High": 28.23,
    "week52Low": 12.825,
-   "name": "Nurix Therapeutics Inc."
+   "name": "Nurix Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
   },
   "OCUL": {
-   "price": 6.1,
-   "date": "2026-11-25",
-   "week52High": 16.44,
-   "week52Low": 5.54,
-   "name": "Ocular Therapeutix Inc."
+   "price": 5.44,
+   "date": "2026-12-09",
+   "week52High": 16.138,
+   "week52Low": 5.25,
+   "name": "Ocular Therapeutix, Inc.",
+   "exchange": "NasdaqGM"
   },
   "PTCT": {
-   "price": 62.05,
-   "date": "2026-11-25",
+   "price": 61.16,
+   "date": "2026-12-09",
    "week52High": 90.87,
    "week52Low": 56.18,
-   "name": "PTC Therapeutics Inc."
+   "name": "PTC Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "SNDX": {
-   "price": 9.77,
-   "date": "2026-11-25",
+   "price": 9.43,
+   "date": "2026-12-09",
    "week52High": 25.59,
    "week52Low": 8.41,
-   "name": "Syndax Pharmaceuticals Inc."
+   "name": "Syndax Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "TARS": {
-   "price": 79.39,
-   "date": "2026-11-25",
+   "price": 77.43,
+   "date": "2026-12-09",
    "week52High": 91.53,
    "week52Low": 53.89,
-   "name": "Tarsus Pharmaceuticals Inc."
+   "name": "Tarsus Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "TGTX": {
-   "price": 68.37,
-   "date": "2026-11-25",
-   "week52High": 71.24,
+   "price": 69.73,
+   "date": "2026-12-09",
+   "week52High": 71.71,
    "week52Low": 26.76,
-   "name": "TG Therapeutics Inc."
+   "name": "TG Therapeutics, Inc.",
+   "exchange": "NasdaqCM"
   },
   "TVTX": {
-   "price": 53.48,
-   "date": "2026-11-25",
+   "price": 56.66,
+   "date": "2026-12-09",
    "week52High": 68.73,
    "week52Low": 22.59,
-   "name": "Travere Therapeutics Inc."
+   "name": "Travere Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
   },
   "URGN": {
-   "price": 28.91,
-   "date": "2026-11-25",
+   "price": 29,
+   "date": "2026-12-09",
    "week52High": 50.81,
    "week52Low": 16.5,
-   "name": "UroGen Pharma Ltd."
+   "name": "UroGen Pharma Ltd.",
+   "exchange": "NasdaqGM"
   },
   "VRDN": {
-   "price": 37.91,
-   "date": "2026-11-25",
-   "week52High": 38.265,
+   "price": 38.51,
+   "date": "2026-12-09",
+   "week52High": 40,
    "week52Low": 13.18,
-   "name": "Viridian Therapeutics, Inc."
+   "name": "Viridian Therapeutics, Inc.",
+   "exchange": "NasdaqCM"
   },
   "ADRX": {
-   "price": 13.77,
-   "date": "2026-11-25",
+   "price": 14.22,
+   "date": "2026-12-09",
    "week52High": 23.21,
    "week52Low": 12.5,
-   "name": "ADARx Pharmaceuticals, Inc."
+   "name": "ADARx Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "AURA": {
-   "price": 7.75,
-   "date": "2026-11-25",
+   "price": 7.41,
+   "date": "2026-12-09",
    "week52High": 9.535,
    "week52Low": 4.73,
-   "name": "Aura Biosciences Inc."
+   "name": "Aura Biosciences, Inc.",
+   "exchange": "NasdaqGM"
   },
   "BEAM": {
-   "price": 23.83,
-   "date": "2026-11-25",
+   "price": 29.49,
+   "date": "2026-12-09",
    "week52High": 38.26,
    "week52Low": 20.44,
-   "name": "Beam Therapeutics Inc."
+   "name": "Beam Therapeutics Inc.",
+   "exchange": "NasdaqGS"
   },
   "CADL": {
-   "price": 5.72,
-   "date": "2026-11-25",
+   "price": 2.45,
+   "date": "2026-12-09",
    "week52High": 14,
-   "week52Low": 4.38,
-   "name": "Candel Therapeutics Inc."
+   "week52Low": 2,
+   "name": "Candel Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
   },
   "FDMT": {
-   "price": 11.8,
-   "date": "2026-11-25",
+   "price": 10.51,
+   "date": "2026-12-09",
    "week52High": 16.93,
    "week52Low": 6.96,
-   "name": "4D Molecular Therapeutics, Inc."
+   "name": "4D Molecular Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "IMMX": {
-   "price": 7.73,
-   "date": "2026-11-25",
+   "price": 7.34,
+   "date": "2026-12-09",
    "week52High": 15.1,
-   "week52Low": 3.78,
-   "name": "Immix Biopharma Inc."
+   "week52Low": 4.18,
+   "name": "Immix Biopharma, Inc.",
+   "exchange": "NasdaqCM"
   },
   "IMTX": {
-   "price": 6.96,
-   "date": "2026-11-25",
-   "week52High": 12.41,
+   "price": 6.32,
+   "date": "2026-12-09",
+   "week52High": 11.94,
    "week52Low": 5.715,
-   "name": "Immatics N.V."
+   "name": "Immatics N.V.",
+   "exchange": "NasdaqCM"
   },
   "LTGO": {
-   "price": 13.73,
-   "date": "2026-11-25",
+   "price": 11.7,
+   "date": "2026-12-09",
    "week52High": 25.93,
    "week52Low": 10.24,
-   "name": "Latigo Biotherapeutics Inc."
+   "name": "Latigo Biotherapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "MESO": {
-   "price": 11.61,
-   "date": "2026-11-25",
+   "price": 11.79,
+   "date": "2026-12-09",
    "week52High": 21.5,
    "week52Low": 10.87,
-   "name": "Mesoblast Limited"
+   "name": "Mesoblast Limited",
+   "exchange": "NasdaqGS"
   },
   "MNKD": {
-   "price": 4.06,
-   "date": "2026-11-25",
+   "price": 4.14,
+   "date": "2026-12-09",
    "week52High": 6.51,
    "week52Low": 2.23,
-   "name": "MannKind Corporation"
+   "name": "MannKind Corporation",
+   "exchange": "NasdaqGM"
   },
   "NUVB": {
-   "price": 4.31,
-   "date": "2026-11-25",
+   "price": 5.23,
+   "date": "2026-12-09",
    "week52High": 9.75,
    "week52Low": 3.71,
-   "name": "Nuvation Bio Inc."
+   "name": "Nuvation Bio Inc.",
+   "exchange": "NYSE"
   },
   "OMER": {
-   "price": 14.66,
-   "date": "2026-11-25",
+   "price": 15.23,
+   "date": "2026-12-09",
    "week52High": 21.24,
    "week52Low": 6.7,
-   "name": "Omeros Corporation"
+   "name": "Omeros Corporation",
+   "exchange": "NasdaqGM"
   },
   "PGEN": {
-   "price": 4.69,
-   "date": "2026-11-25",
+   "price": 4.68,
+   "date": "2026-12-09",
    "week52High": 8.98,
    "week52Low": 3.04,
-   "name": "Precigen, Inc."
+   "name": "Precigen, Inc.",
+   "exchange": "NasdaqGS"
   },
   "PHAT": {
-   "price": 5.645,
-   "date": "2026-11-25",
+   "price": 5.23,
+   "date": "2026-12-09",
    "week52High": 18.31,
    "week52Low": 4.585,
-   "name": "Phathom Pharmaceuticals Inc."
+   "name": "Phathom Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "QURE": {
-   "price": 22.4,
-   "date": "2026-11-25",
+   "price": 22.14,
+   "date": "2026-12-09",
    "week52High": 51.72,
    "week52Low": 8.73,
-   "name": "uniQure N.V."
+   "name": "uniQure N.V.",
+   "exchange": "NasdaqGS"
   },
   "RAPP": {
-   "price": 25.32,
-   "date": "2026-11-25",
+   "price": 23.11,
+   "date": "2026-12-09",
    "week52High": 52.93,
    "week52Low": 22.061,
-   "name": "Rapport Therapeutics Inc."
+   "name": "Rapport Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
   },
   "RZLT": {
-   "price": 4.58,
-   "date": "2026-11-25",
+   "price": 4.32,
+   "date": "2026-12-09",
    "week52High": 11.165,
    "week52Low": 1.07,
-   "name": "Rezolute, Inc."
+   "name": "Rezolute, Inc.",
+   "exchange": "NasdaqCM"
   },
   "SUPN": {
-   "price": 30.59,
-   "date": "2026-11-25",
+   "price": 30.92,
+   "date": "2026-12-09",
    "week52High": 42.81,
    "week52Low": 25.92,
-   "name": "Supernus, Inc."
+   "name": "Supernus, Inc.",
+   "exchange": "NasdaqGS"
   },
   "TLX": {
-   "price": 8.91,
-   "date": "2026-11-25",
+   "price": 8.7,
+   "date": "2026-12-09",
    "week52High": 13.11,
    "week52Low": 6.28,
-   "name": "Telix Pharmaceuticals Limited"
+   "name": "Telix Pharmaceuticals Limited",
+   "exchange": "NasdaqGS"
   },
   "VIR": {
-   "price": 9.81,
-   "date": "2026-11-25",
+   "price": 10.79,
+   "date": "2026-12-09",
    "week52High": 14.38,
-   "week52Low": 5.45,
-   "name": "Vir Biotechnology, Inc."
+   "week52Low": 5.55,
+   "name": "Vir Biotechnology, Inc.",
+   "exchange": "NasdaqGS"
   },
   "VSTM": {
-   "price": 7.73,
-   "date": "2026-11-25",
-   "week52High": 10.79,
+   "price": 7.93,
+   "date": "2026-12-09",
+   "week52High": 10.27,
    "week52Low": 3.43,
-   "name": "Verastem, Inc."
+   "name": "Verastem, Inc.",
+   "exchange": "NasdaqCM"
   },
   "WVE": {
-   "price": 3.04,
-   "date": "2026-11-25",
-   "week52High": 21.73,
+   "price": 2.89,
+   "date": "2026-12-09",
+   "week52High": 20.74,
    "week52Low": 2.55,
-   "name": "Wave Life Sciences Inc."
+   "name": "Wave Life Sciences, Inc.",
+   "exchange": "NasdaqGM"
   },
   "XFOR": {
-   "price": 3.14,
-   "date": "2026-11-25",
+   "price": 2.82,
+   "date": "2026-12-09",
    "week52High": 4.83,
    "week52Low": 2.43,
-   "name": "X4 Pharmaceuticals Inc."
+   "name": "X4 Pharmaceuticals, Inc.",
+   "exchange": "NasdaqCM"
   },
   "ZLAB": {
-   "price": 23.07,
-   "date": "2026-11-25",
+   "price": 24.7,
+   "date": "2026-12-09",
    "week52High": 29.02,
    "week52Low": 15.96,
-   "name": "Zai Lab Limited"
+   "name": "Zai Lab Limited",
+   "exchange": "NasdaqGM"
   },
   "GENB": {
-   "price": 11.31,
-   "date": "2026-11-25",
+   "price": 12.26,
+   "date": "2026-12-09",
    "week52High": 22.67,
    "week52Low": 9.4,
-   "name": "Generate Biomedicines, Inc."
+   "name": "Generate Biomedicines, Inc.",
+   "exchange": "NasdaqGS"
   },
   "OLMA": {
-   "price": 8.2,
-   "date": "2026-11-25",
-   "week52High": 36.26,
-   "week52Low": 6.24,
-   "name": "Olema Oncology Inc."
+   "price": 8.87,
+   "date": "2026-12-09",
+   "week52High": 36.259,
+   "week52Low": 6.235,
+   "name": "Olema Oncology, Inc.",
+   "exchange": "NasdaqGS"
   },
   "ALMS": {
-   "price": 4.54,
-   "date": "2026-11-25",
+   "price": 4.17,
+   "date": "2026-12-09",
    "week52High": 31.35,
    "week52Low": 3.935,
-   "name": "Alumis Inc."
+   "name": "Alumis Inc.",
+   "exchange": "NasdaqGS"
   },
   "AVIR": {
-   "price": 3.88,
-   "date": "2026-11-25",
+   "price": 4.3,
+   "date": "2026-12-09",
    "week52High": 6.45,
-   "week52Low": 3.03,
-   "name": "Atea Pharmaceuticals, Inc."
+   "week52Low": 3.105,
+   "name": "Atea Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "DBVT": {
-   "price": 10.09,
-   "date": "2026-11-25",
-   "week52High": 26.19,
-   "week52Low": 8.63,
-   "name": "DBV Technologies S.A."
+   "price": 7.73,
+   "date": "2026-12-09",
+   "week52High": 26.185,
+   "week52Low": 7.46,
+   "name": "DBV Technologies S.A.",
+   "exchange": "NasdaqCM"
   },
   "VNDA": {
-   "price": 3.9,
-   "date": "2026-11-25",
+   "price": 4.27,
+   "date": "2026-12-09",
    "week52High": 9.94,
    "week52Low": 3.35,
-   "name": "Vanda Pharmaceuticals Inc."
+   "name": "Vanda Pharmaceuticals Inc.",
+   "exchange": "NasdaqGM"
   },
   "BNTC": {
-   "price": 8.81,
-   "date": "2026-11-25",
+   "price": 8.27,
+   "date": "2026-12-09",
    "week52High": 14.39,
    "week52Low": 7.72,
-   "name": "Benitec Biopharma Inc."
+   "name": "Benitec Biopharma Inc.",
+   "exchange": "NasdaqCM"
   },
   "RIGL": {
-   "price": 44.63,
-   "date": "2026-11-25",
-   "week52High": 52.6,
+   "price": 40.48,
+   "date": "2026-12-09",
+   "week52High": 52.61,
    "week52Low": 24.95,
-   "name": "Rigel Pharmaceuticals, Inc."
+   "name": "Rigel Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "ORIC": {
-   "price": 8.25,
-   "date": "2026-11-25",
+   "price": 8.7,
+   "date": "2026-12-09",
    "week52High": 14.68,
    "week52Low": 7.23,
-   "name": "ORIC Pharmaceuticals, Inc."
+   "name": "ORIC Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "CGEM": {
-   "price": 10.07,
-   "date": "2026-11-25",
+   "price": 10.32,
+   "date": "2026-12-09",
    "week52High": 23.19,
    "week52Low": 8.47,
-   "name": "Cullinan Therapeutics, Inc."
+   "name": "Cullinan Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "GLUE": {
-   "price": 9.34,
-   "date": "2026-11-25",
+   "price": 9.66,
+   "date": "2026-12-09",
    "week52High": 25.77,
-   "week52Low": 8.44,
-   "name": "Monte Rosa Therapeutics, Inc."
+   "week52Low": 8.435,
+   "name": "Monte Rosa Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "ALLO": {
-   "price": 0.66,
-   "date": "2026-11-25",
+   "price": 0.6476,
+   "date": "2026-12-09",
    "week52High": 4.46,
-   "week52Low": 0.61,
-   "name": "Allogene Therapeutics, Inc."
+   "week52Low": 0.58,
+   "name": "Allogene Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "AGEN": {
-   "price": 5.97,
-   "date": "2026-11-25",
+   "price": 7.26,
+   "date": "2026-12-09",
    "week52High": 10.31,
    "week52Low": 2.71,
-   "name": "Agenus Inc."
+   "name": "Agenus Inc.",
+   "exchange": "NasdaqCM"
   },
   "CLDX": {
-   "price": 31.41,
-   "date": "2026-11-25",
+   "price": 28.12,
+   "date": "2026-12-09",
    "week52High": 45.14,
    "week52Low": 22.33,
-   "name": "Celldex Therapeutics, Inc."
+   "name": "Celldex Therapeutics, Inc.",
+   "exchange": "NasdaqCM"
   },
   "HELP": {
-   "price": 8.13,
-   "date": "2026-11-25",
+   "price": 8.23,
+   "date": "2026-12-09",
    "week52High": 15.15,
    "week52Low": 3.76,
-   "name": "Helus Pharma Inc."
+   "name": "Helus Pharma Inc",
+   "exchange": "NasdaqGM"
   },
   "ABCL": {
-   "price": 10.59,
-   "date": "2026-11-25",
+   "price": 11.77,
+   "date": "2026-12-09",
    "week52High": 15.015,
    "week52Low": 2.745,
-   "name": "AbCellera Biologics Inc."
+   "name": "AbCellera Biologics Inc.",
+   "exchange": "NasdaqGS"
   },
   "ALNY": {
-   "price": 164.73,
-   "date": "2026-11-25",
-   "week52High": 479.79,
+   "price": 179.55,
+   "date": "2026-12-09",
+   "week52High": 427.05,
    "week52Low": 143.4,
-   "name": "Alnylam Pharmaceuticals, Inc."
+   "name": "Alnylam Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "ABSI": {
-   "price": 9.0,
-   "date": "2026-11-25",
+   "price": 10.63,
+   "date": "2026-12-09",
    "week52High": 12.545,
    "week52Low": 2.24,
-   "name": "Absci Corporation"
+   "name": "Absci Corporation",
+   "exchange": "NasdaqGS"
   },
   "ASND": {
-   "price": 276.8,
-   "date": "2026-11-25",
-   "week52High": 282.15,
+   "price": 273.82,
+   "date": "2026-12-09",
+   "week52High": 286.15,
    "week52Low": 188.08,
-   "name": "Ascendis Pharma A/S"
+   "name": "Ascendis Pharma A/S",
+   "exchange": "NasdaqGS"
   },
   "DNLI": {
-   "price": 21.01,
-   "date": "2026-11-25",
+   "price": 22.92,
+   "date": "2026-12-09",
    "week52High": 27.3,
    "week52Low": 15.34,
-   "name": "Denali Therapeutics Inc."
+   "name": "Denali Therapeutics Inc.",
+   "exchange": "NasdaqGS"
   },
   "RXRX": {
-   "price": 2.635,
-   "date": "2026-11-25",
+   "price": 3.12,
+   "date": "2026-12-09",
    "week52High": 5.24,
    "week52Low": 2.4,
-   "name": "Recursion Pharmaceuticals, Inc."
+   "name": "Recursion Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
   },
   "IAM": {
-   "price": 15.51,
-   "date": "2026-11-25",
-   "week52High": 25.0,
+   "price": 16.95,
+   "date": "2026-12-09",
+   "week52High": 25,
    "week52Low": 9.6,
-   "name": "Iambic Therapeutics, Inc."
+   "name": "Iambic Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "RLAY": {
-   "price": 18.24,
-   "date": "2026-11-25",
+   "price": 19.23,
+   "date": "2026-12-09",
    "week52High": 21.27,
    "week52Low": 7.01,
-   "name": "Relay Therapeutics, Inc."
+   "name": "Relay Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
   },
   "TNGX": {
-   "price": 25,
-   "date": "2026-11-25",
+   "price": 27.52,
+   "date": "2026-12-09",
    "week52High": 34.39,
    "week52Low": 8.3,
-   "name": "Tango Therapeutics, Inc."
+   "name": "Tango Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
   },
   "PRME": {
-   "price": 4.04,
-   "date": "2026-11-25",
+   "price": 4.53,
+   "date": "2026-12-09",
    "week52High": 5.91,
    "week52Low": 2.67,
-   "name": "Prime Medicine, Inc."
+   "name": "Prime Medicine, Inc.",
+   "exchange": "NasdaqGM"
   },
   "RCUS": {
-   "price": 17.84,
-   "date": "2026-11-25",
+   "price": 18.65,
+   "date": "2026-12-09",
    "week52High": 31.735,
    "week52Low": 15.32,
-   "name": "Arcus Biosciences, Inc."
+   "name": "Arcus Biosciences, Inc.",
+   "exchange": "NYSE"
   },
   "IDYA": {
-   "price": 29.45,
-   "date": "2026-11-25",
+   "price": 27.82,
+   "date": "2026-12-09",
    "week52High": 42.68,
    "week52Low": 25.46,
-   "name": "IDEAYA Biosciences, Inc."
+   "name": "IDEAYA Biosciences, Inc.",
+   "exchange": "NasdaqGS"
   },
   "INBX": {
-   "price": 79.84,
-   "date": "2026-11-25",
+   "price": 77.57,
+   "date": "2026-12-09",
    "week52High": 155.29,
    "week52Low": 57.3,
-   "name": "Inhibrx Biosciences, Inc."
+   "name": "Inhibrx Biosciences, Inc.",
+   "exchange": "NasdaqGS"
   },
   "ANL": {
-   "price": 9.47,
-   "date": "2026-11-25",
+   "price": 10.59,
+   "date": "2026-12-09",
    "week52High": 17.25,
-   "week52Low": 0.879,
-   "name": "Adlai Nortye Group Ltd."
+   "week52Low": 1.12,
+   "name": "Adlai Nortye Group Ltd.",
+   "exchange": "NasdaqGM"
   },
   "SLS": {
-   "price": 12.77,
-   "date": "2026-11-25",
+   "price": 17.62,
+   "date": "2026-12-09",
    "week52High": 24.89,
-   "week52Low": 1.39,
-   "name": "SELLAS Life Sciences Group, Inc."
+   "week52Low": 1.84,
+   "name": "SELLAS Life Sciences Group, Inc.",
+   "exchange": "NasdaqCM"
   },
   "AVZO": {
-   "price": 5.19,
-   "date": "2026-11-25",
-   "week52High": 6.228,
+   "price": 6.9,
+   "date": "2026-12-09",
+   "week52High": 17.574,
    "week52Low": 3.55,
-   "name": "Avenzo Therapeutics, Inc."
+   "name": "Avenzo Therapeutics, Inc.",
+   "exchange": "NasdaqCM"
   },
   "DMRA": {
-   "price": 25.04,
-   "date": "2026-11-25",
+   "price": 26.72,
+   "date": "2026-12-09",
    "week52High": 38.325,
-   "week52Low": 16.417,
-   "name": "Damora Therapeutics, Inc."
+   "week52Low": 16.5,
+   "name": "Damora Therapeutics, Inc.",
+   "exchange": "NasdaqCM"
   },
   "BLSM": {
-   "price": 14.58,
-   "date": "2026-11-25",
+   "price": 10.94,
+   "date": "2026-12-09",
    "week52High": 27.99,
-   "week52Low": 11.02,
-   "name": "BlossomHill Therapeutics, Inc."
+   "week52Low": 10.01,
+   "name": "BlossomHill Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "PRLD": {
-   "price": 4.52,
-   "date": "2026-11-25",
+   "price": 3.83,
+   "date": "2026-12-09",
    "week52High": 6.83,
-   "week52Low": 1.295,
-   "name": "Prelude Therapeutics Incorporated"
+   "week52Low": 1.602,
+   "name": "Prelude Therapeutics Incorporated",
+   "exchange": "NasdaqGS"
   },
   "BCYC": {
-   "price": 3.23,
-   "date": "2026-11-25",
-   "week52High": 7.83,
+   "price": 3.14,
+   "date": "2026-12-09",
+   "week52High": 7.65,
    "week52Low": 2.85,
-   "name": "Bicycle Therapeutics plc"
+   "name": "Bicycle Therapeutics plc",
+   "exchange": "NasdaqGS"
   },
   "MPLT": {
-   "price": 7.18,
-   "date": "2026-11-25",
+   "price": 6.84,
+   "date": "2026-12-09",
    "week52High": 40.43,
    "week52Low": 5.79,
-   "name": "MapLight Therapeutics, Inc."
+   "name": "MapLight Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "EIKN": {
-   "price": 5.41,
-   "date": "2026-11-25",
+   "price": 5.05,
+   "date": "2026-12-09",
    "week52High": 17.4,
    "week52Low": 4.72,
-   "name": "Eikon Therapeutics, Inc."
+   "name": "Eikon Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "ZYME": {
-   "price": 28.49,
-   "date": "2026-11-25",
+   "price": 27.94,
+   "date": "2026-12-09",
    "week52High": 31.97,
    "week52Low": 21.52,
-   "name": "Zymeworks Inc."
+   "name": "Zymeworks Inc.",
+   "exchange": "NasdaqGS"
   },
   "ORKA": {
-   "price": 106.01,
-   "date": "2026-11-25",
+   "price": 95.6,
+   "date": "2026-12-09",
    "week52High": 115.52,
    "week52Low": 25.23,
-   "name": "Oruka Therapeutics, Inc."
+   "name": "Oruka Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
   },
   "SYRE": {
-   "price": 102.36,
-   "date": "2026-11-25",
+   "price": 101.76,
+   "date": "2026-12-09",
    "week52High": 110.64,
    "week52Low": 28,
-   "name": "Spyre Therapeutics, Inc."
+   "name": "Spyre Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   },
   "AMRN": {
-   "price": 11.15,
-   "date": "2026-11-25",
+   "price": 11.17,
+   "date": "2026-12-09",
    "week52High": 17.31,
    "week52Low": 10.51,
-   "name": "Amarin Corporation plc"
+   "name": "Amarin Corporation plc",
+   "exchange": "NasdaqCM"
   },
   "CRMD": {
-   "price": 5.69,
-   "date": "2026-11-25",
+   "price": 5.65,
+   "date": "2026-12-09",
    "week52High": 13.02,
    "week52Low": 4.47,
-   "name": "CorMedix Inc."
+   "name": "CorMedix Inc.",
+   "exchange": "NasdaqGM"
   },
   "HRMY": {
-   "price": 35.26,
-   "date": "2026-11-25",
+   "price": 35.35,
+   "date": "2026-12-09",
    "week52High": 43.49,
    "week52Low": 25.902,
-   "name": "Harmony Biosciences Holdings, Inc."
+   "name": "Harmony Biosciences Holdings, Inc.",
+   "exchange": "NasdaqGM"
   }
  },
  "categoryMap": {

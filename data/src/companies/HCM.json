@@ -52,32 +52,6 @@
  },
  "catalysts": [
   {
-   "date": "2026-12-08",
-   "windowEnd": "2026-12-08",
-   "dateLabel": "8 Dec 2026",
-   "certainty": "fixed",
-   "event": "HUTCHMED Corporate Day (Shanghai session and English webcast): Syvik launch and commercial strategy, pipeline priorities, ATTC strategy, HMPL-A830 preclinical data",
-   "assetId": "",
-   "type": "Other",
-   "importance": "medium",
-   "posPct": 70,
-   "winLooksLike": "Syvik pricing and launch targets, a credible 2027 revenue path, and a capital allocation plan that does not commit large cash to acquisitions.",
-   "sourceUrl": "https://www.stocktitan.net/news/HCM/save-the-date-hutchmed-to-host-corporate-day-on-december-8-e6i47o1jgui8.html"
-  },
-  {
-   "date": "2026-12-11",
-   "windowEnd": "2027-01-15",
-   "dateLabel": "Dec 2026 to mid Jan 2027",
-   "certainty": "estimated",
-   "event": "FDA acceptance of the savolitinib plus osimertinib NDA (AstraZeneca submitted in September 2026; day-60 filing date about 2026-11-27, day-74 letter about 2026-12-11; disclosure may lag; not disclosed as of 2026-11-27)",
-   "assetId": "savolitinib-egfrm-nsclc-post-tki",
-   "type": "Regulatory submission",
-   "importance": "medium",
-   "posPct": 93,
-   "winLooksLike": "Acceptance with no refuse-to-file; priority review (action date about May 2027) would be an upside surprise.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000064/hcm-ex99d1.htm"
-  },
-  {
    "date": "2026-12-15",
    "windowEnd": "2026-12-31",
    "dateLabel": "H2 2026",
@@ -156,17 +130,17 @@
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926088458/hcm-20260730xex99d1.htm"
   },
   {
-   "date": "2027-09-28",
-   "windowEnd": "2027-09-30",
-   "dateLabel": "Q3 2027 (standard-review goal about 28 Sep 2027; priority review would be about 28 May 2027)",
+   "date": "2027-05-28",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (PDUFA date under priority review, per AstraZeneca and HUTCHMED on 30 Nov 2026; exact date not disclosed)",
    "certainty": "estimated",
-   "event": "FDA decision on savolitinib plus osimertinib after EGFR-TKI progression with MET overexpression or amplification (12 months from a September 2026 submission for a new molecular entity under standard review)",
+   "event": "FDA decision on savolitinib plus osimertinib after EGFR-TKI progression with MET overexpression or amplification (NDA submitted September 2026, accepted with Priority Review, announced 30 Nov 2026)",
    "assetId": "savolitinib-egfrm-nsclc-post-tki",
    "type": "FDA decision",
    "importance": "high",
    "posPct": 82,
    "winLooksLike": "Approval for the SAFFRON high-MET population (IHC 3+ in at least 90% of cells and/or FISH 10 or more copies) with a companion diagnostic and no advisory committee.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000064/hcm-ex99d1.htm"
+   "sourceUrl": "https://www.astrazeneca.com/media-centre/press-releases/2026/orpathys-plus-tagrisso-granted-priority-review-in-the-us-for-patients-with-met-driven-egfr-mutated-lung-cancer-after-progression-on-tagrisso.html"
   },
   {
    "date": "2027-09-15",
@@ -258,7 +232,7 @@
    "target": "MET",
    "mechanism": "Oral MET kinase inhibitor that blocks MET-driven bypass resistance when added to osimertinib.",
    "stage": "Filed",
-   "stageDetail": "AstraZeneca submitted the US NDA in September 2026 (announced 2026.09.29); FDA acceptance and review class not yet disclosed. EMA validated and Japan accepted (announced 2026.11.02). Approved in China post-TKI in 2025 (SACHI; AstraZeneca paid HUTCHMED an $11.0M milestone) with NRDL coverage from 2027-01-01, and temporary authorization in Switzerland (SAVANNAH).",
+   "stageDetail": "AstraZeneca submitted the US NDA in September 2026 (announced 2026.09.29); FDA accepted the NDA with Priority Review (announced 2026.11.30); PDUFA date anticipated in Q2 2027. EMA validated and Japan accepted (announced 2026.11.02). Approved in China post-TKI in 2025 (SACHI; AstraZeneca paid HUTCHMED an $11.0M milestone) with NRDL coverage from 2027-01-01, and temporary authorization in Switzerland (SAVANNAH).",
    "designations": "None disclosed in the sources opened (FDA Fast Track and priority review status unverified).",
    "rights": "Jointly developed with AstraZeneca. AstraZeneca commercializes worldwide; HUTCHMED manufactures and receives royalties and milestones (rates undisclosed).",
    "econType": "royalty",
@@ -281,7 +255,7 @@
    "efficacy": "Median PFS 7.6 vs 5.4 months (blinded independent review), hazard ratio 0.55 (95% CI 0.42-0.72), p<0.001; 12-month PFS 36% vs 10%. Median OS 17.8 vs 12.9 months, hazard ratio 0.68 (0.50-0.91), p=0.010 (final analysis; data cut-off 2026-07-06); 12-month OS 70% vs 53%. Objective response rate not reported.",
    "safety": "Grade 3 or higher adverse events 64% vs 63%; most common events peripheral edema 49%, anemia 26%, diarrhea 26%. Median exposure 8.5 vs 3.5 months. Discontinuation and interstitial lung disease rates not reported in the releases or NEJM abstract.",
    "evidenceGaps": "Open-label design; no objective response rate, discontinuation or interstitial lung disease data disclosed; contribution of osimertinib versus savolitinib not isolated; companion diagnostic approval still needed; crossover not described.",
-   "nextCatalyst": "FDA filing acceptance, estimated mid-Dec 2026; FDA decision about 2027-09-28 under standard review.",
+   "nextCatalyst": "FDA decision expected Q2 2027 under Priority Review (PDUFA date not disclosed).",
    "competition": "Amivantamab regimens (Johnson & Johnson) and datopotamab deruxtecan (AstraZeneca/Daiichi Sankyo) treat post-osimertinib EGFR-mutated NSCLC regardless of MET status, and MET antibody-drug conjugates are in development. Savolitinib is an all-oral option for a high-MET subset, and AstraZeneca controls both drugs in the combination.",
    "categoryName": "EGFR-mutant NSCLC after osimertinib: MET-driven resistance",
    "categoryArea": "Oncology",
@@ -317,6 +291,11 @@
      "name": "HUTCHMED FY2025 results (AstraZeneca $11.0M China milestone)",
      "date": "2026.03.05",
      "url": "https://www.sec.gov/Archives/edgar/data/1648257/000110465926023831/tm2525075d2_ex99-1.htm"
+    },
+    {
+     "name": "AstraZeneca: Orpathys plus Tagrisso granted Priority Review in the US (HUTCHMED 6-K of 2026-11-30, exhibit 99.2)",
+     "date": "2026.11.30",
+     "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/orpathys-plus-tagrisso-granted-priority-review-in-the-us-for-patients-with-met-driven-egfr-mutated-lung-cancer-after-progression-on-tagrisso.html"
     }
    ]
   },
@@ -804,9 +783,14 @@
    "name": "SEC EDGAR 6-K list, CIK 0001648257",
    "date": "2026.11.27",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001648257&type=6-K&dateb=&owner=include&count=20"
+  },
+  {
+   "name": "AstraZeneca: Orpathys plus Tagrisso granted Priority Review in the US (HUTCHMED 6-K of 2026-11-30, exhibit 99.2)",
+   "date": "2026.11.30",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/orpathys-plus-tagrisso-granted-priority-review-in-the-us-for-patients-with-met-driven-egfr-mutated-lung-cancer-after-progression-on-tagrisso.html"
   }
  ],
- "researchNotes": "UNVERIFIED: (1) Royalty tiers and remaining milestones for Takeda (fruquintinib; up to $730M of milestones in total, some already received), AstraZeneca (savolitinib) and Lilly (Elunate) are not in the releases or 6-Ks I opened; the 20-F text available to me ended in risk factors. Margins of 19% (Fruzaqla), 15% and 20% (savolitinib) and 35% (Elunate) are estimates. No milestones are counted, which understates value. (2) Patent expiry years are estimates; no patent text found. (3) The $110M GSK upfront is in cash on the company's 'expects to receive shortly' wording; receipt not confirmed. (4) The reason for CEO Weiguo Su's leave is not disclosed; he was still on leave in the 2026-10-27 and 2026-11-19 releases. (5) The FDA acceptance and decision dates are my inference from a September 2026 submission (the 6-K gives no day; finviz dates the announcement 2026-09-28). (6) CK Hutchison's 38.1% stake not re-verified. CONFLICTS: stockanalysis lists 869.07M ordinary shares (trust shares excluded) vs 872.34M issued in the 6-K; I used issued, matching finviz's 174.47M ADS. finviz and stockanalysis show a $14.37 close on 2026-11-27 (+6.5%); the tracker price of $13.49 (2026-11-25) is used unchanged, and at $14.37 the model gap would be about 2% instead of 8%. The FY2025 release describes Fruzaqla revenue as royalties plus commercial milestones, but the revenue-to-sales ratio fell from 31% to 23% since 2024, which suggests supply revenue is included; I used 19%. ClinicalTrials.gov lists SANOVO at 412 patients and ESLIM-01 at 272, against 326 and 188 in company releases; I used company numbers. Profile: commercial_stage because trailing operating income is -$34.8M and trailing net income of about $18M rests on interest and other income; at 9% value would be about 5% higher. DRAFT ERRORS FIXED: Elunate is commercialized and consolidated by Lilly, not booked by HUTCHMED; first-line savolitinib peak did not follow from its stated arithmetic ($119M, not $250M); Atled peak ($48M) did not follow from $60M; Atled launch 2026.7 predated the 2026-08-28 announcement; sovleplenib orphan designation dates were announcement dates one day earlier than the 6-Ks; the 1L China event was typed as an FDA decision; Elunate RCC approval date of 2026-05-21 is not in the sources (H1 release says May 2026); ranosidenib launch of 2029.5 conflicts with registry primary completion 2031-09 and 2032-03; Fruzaqla designations omitted FDA Fast Track and its safety list omitted six label warnings; HMPL-A830 option value cut from $70M to $40M; savolitinib exclusivity cut from 2037 to 2034. MODEL CHECK: my corrected pipeline rNPVs, estimated by hand from the draft read-out (the model was not re-run), are about $1.07bn (savolitinib post-TKI about $185M, 1L China about $55M, Fruzaqla about $320M, Elunate $205M, Syvik $183M, Atled about $80M, Sulanda $67M, ranosidenib about -$25M) at 10.5%. Adding cash $1,485M, less debt $94.5M, plus other assets $108M gives about $2.57bn, or about $14.6 per diluted ADS, 8% above $13.49 and 31% below the $21.14 target. That ignores about $100M a year of unallocated early-pipeline R&D and corporate cost (ATTC platform, HMPL-760, surufatinib pancreatic Phase 3); capitalised at about $400M it gives about $2.17bn or $12.3 per ADS, below the price. I did not try to close the gap to the analyst target. Programs left out: HMPL-760 (BTK, Phase 3 DLBCL, NCT07409428, 240 patients, registry primary completion 2028-04, Phase 1 ORR 73.1% in CLL/NHL only), HMPL-A580 and HMPL-A251 ATTCs (first patient dosed March 2026 and December 2025), surufatinib pancreatic Phase 2/3, savolitinib gastric (conditionally approved in China June 2026) and MET exon 14 (China), IMG-007 (ImageneBio) and MAG-007 (Miragene) equity stakes, tazemetostat (withdrawn by Ipsen March 2026), SAMETA papillary renal cancer (missed primary endpoint March 2026), fruquintinib plus trifluridine/tipiracil Phase 3 in gastric cancer (NCT07270991, not HUTCHMED-run per registry title; not verified). No corporate presentation or Q3 results exist; HUTCHMED reports half-yearly as a foreign private issuer.",
+ "researchNotes": "UNVERIFIED: (1) Royalty tiers and remaining milestones for Takeda (fruquintinib; up to $730M of milestones in total, some already received), AstraZeneca (savolitinib) and Lilly (Elunate) are not in the releases or 6-Ks I opened; the 20-F text available to me ended in risk factors. Margins of 19% (Fruzaqla), 15% and 20% (savolitinib) and 35% (Elunate) are estimates. No milestones are counted, which understates value. (2) Patent expiry years are estimates; no patent text found. (3) The $110M GSK upfront is in cash on the company's 'expects to receive shortly' wording; receipt not confirmed. (4) The reason for CEO Weiguo Su's leave is not disclosed; he was still on leave in the 2026-10-27 and 2026-11-19 releases. (5) The FDA acceptance and decision dates are my inference from a September 2026 submission (the 6-K gives no day; finviz dates the announcement 2026-09-28). (6) CK Hutchison's 38.1% stake not re-verified. CONFLICTS: stockanalysis lists 869.07M ordinary shares (trust shares excluded) vs 872.34M issued in the 6-K; I used issued, matching finviz's 174.47M ADS. finviz and stockanalysis show a $14.37 close on 2026-11-27 (+6.5%); the tracker price of $13.49 (2026-11-25) is used unchanged, and at $14.37 the model gap would be about 2% instead of 8%. The FY2025 release describes Fruzaqla revenue as royalties plus commercial milestones, but the revenue-to-sales ratio fell from 31% to 23% since 2024, which suggests supply revenue is included; I used 19%. ClinicalTrials.gov lists SANOVO at 412 patients and ESLIM-01 at 272, against 326 and 188 in company releases; I used company numbers. Profile: commercial_stage because trailing operating income is -$34.8M and trailing net income of about $18M rests on interest and other income; at 9% value would be about 5% higher. DRAFT ERRORS FIXED: Elunate is commercialized and consolidated by Lilly, not booked by HUTCHMED; first-line savolitinib peak did not follow from its stated arithmetic ($119M, not $250M); Atled peak ($48M) did not follow from $60M; Atled launch 2026.7 predated the 2026-08-28 announcement; sovleplenib orphan designation dates were announcement dates one day earlier than the 6-Ks; the 1L China event was typed as an FDA decision; Elunate RCC approval date of 2026-05-21 is not in the sources (H1 release says May 2026); ranosidenib launch of 2029.5 conflicts with registry primary completion 2031-09 and 2032-03; Fruzaqla designations omitted FDA Fast Track and its safety list omitted six label warnings; HMPL-A830 option value cut from $70M to $40M; savolitinib exclusivity cut from 2037 to 2034. MODEL CHECK: my corrected pipeline rNPVs, estimated by hand from the draft read-out (the model was not re-run), are about $1.07bn (savolitinib post-TKI about $185M, 1L China about $55M, Fruzaqla about $320M, Elunate $205M, Syvik $183M, Atled about $80M, Sulanda $67M, ranosidenib about -$25M) at 10.5%. Adding cash $1,485M, less debt $94.5M, plus other assets $108M gives about $2.57bn, or about $14.6 per diluted ADS, 8% above $13.49 and 31% below the $21.14 target. That ignores about $100M a year of unallocated early-pipeline R&D and corporate cost (ATTC platform, HMPL-760, surufatinib pancreatic Phase 3); capitalised at about $400M it gives about $2.17bn or $12.3 per ADS, below the price. I did not try to close the gap to the analyst target. Programs left out: HMPL-760 (BTK, Phase 3 DLBCL, NCT07409428, 240 patients, registry primary completion 2028-04, Phase 1 ORR 73.1% in CLL/NHL only), HMPL-A580 and HMPL-A251 ATTCs (first patient dosed March 2026 and December 2025), surufatinib pancreatic Phase 2/3, savolitinib gastric (conditionally approved in China June 2026) and MET exon 14 (China), IMG-007 (ImageneBio) and MAG-007 (Miragene) equity stakes, tazemetostat (withdrawn by Ipsen March 2026), SAMETA papillary renal cancer (missed primary endpoint March 2026), fruquintinib plus trifluridine/tipiracil Phase 3 in gastric cancer (NCT07270991, not HUTCHMED-run per registry title; not verified). No corporate presentation or Q3 results exist; HUTCHMED reports half-yearly as a foreign private issuer. Daily update 9 Dec 2026: the FDA accepted the savolitinib plus osimertinib NDA (post-Tagrisso, MET-driven EGFR-mutated NSCLC) with Priority Review and a PDUFA date anticipated in Q2 2027 (AstraZeneca release and HUTCHMED 6-K, 30 Nov 2026); the acceptance catalyst is removed and the FDA decision catalyst moved from Q3 to Q2 2027, with odds unchanged at 82 and launchYear left at 2027.8 because the move is under half a year. The 27 Nov 6-K repeated the China first-line NDA acceptance already on file. The 8 Dec Corporate Day took place; no primary recap of what was said was found, so the catalyst is removed with no model change.",
  "valueCase": {
   "whyCheap": "The market values HUTCHMED as a China-based, partner-dependent royalty business with flat revenue (down 13% in 2025, flat in H1 2026), an operating loss, a CEO on unexplained leave and a stated plan to spend cash on antibody conjugate development and 'investment opportunities'. 2026 setbacks (Tazverik withdrawn, SAMETA failed) offset the SAFFRON win and the Syvik approval, and the stock fell 3.9% on the day of the Syvik approval. Net cash is 59% of market cap, so the operating business is priced at about $0.96bn.",
   "marketFears": [

@@ -51,19 +51,6 @@
  },
  "catalysts": [
   {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "Q4 2026",
-   "certainty": "guided",
-   "event": "Topline 12-week blinded results of Phase 2 pHalcon-EoE-201 (vonoprazan 20 mg vs placebo, n=95) in eosinophilic esophagitis; 12-week primary completion was 2026.09.11 (actual) per ClinicalTrials.gov; company guides topline in Q4 2026",
-   "assetId": "vonoprazan-eoe",
-   "type": "Phase 2 readout",
-   "importance": "medium",
-   "posPct": 65,
-   "winLooksLike": "Placebo-adjusted share of patients with peak eosinophil count below 15 per high-power field at week 12 of at least 30 points with p<0.05, plus a dysphagia-days benefit; PPIs historically clear about 50% of EoE patients versus about 10% on placebo (my recollection of published meta-analyses, not fetched).",
-   "sourceUrl": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-reports-third-quarter-2026-financial-results-1h960v4txzdz.html"
-  },
-  {
    "date": "2027-01-12",
    "windowEnd": "2027-03-31",
    "dateLabel": "Q1 2027",
@@ -94,12 +81,13 @@
    "windowEnd": "2027-06-30",
    "dateLabel": "H1 2027",
    "certainty": "estimated",
-   "event": "Company decision on an EoE Phase 3 after the Phase 2 topline (no company guidance; my inference)",
+   "event": "Company decision on an EoE Phase 3 after the full 24-week pHalcon-EoE-201 data and an FDA discussion of Phase 3 design, including pediatric evaluation (plan stated in the 30 Nov 2026 8-K; no date given; my estimate)",
    "assetId": "vonoprazan-eoe",
    "type": "Other",
    "importance": "low",
    "posPct": 45,
-   "winLooksLike": "Company commits to a Phase 3 after FDA feedback on endpoints; with under 1 year of exclusivity left at a 2031 launch, a decision not to proceed is a rational outcome."
+   "winLooksLike": "Company commits to a Phase 3 after FDA feedback on endpoints; with under 1 year of exclusivity left at a 2031 launch, a decision not to proceed is a rational outcome.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm"
   },
   {
    "date": "2027-04-29",
@@ -371,7 +359,7 @@
    "target": "H+/K+ ATPase (proton pump), potassium-competitive acid blocker",
    "mechanism": "Deeper acid suppression may reduce acid-driven esophageal inflammation in the roughly half of EoE patients who respond to PPIs.",
    "stage": "Phase 2",
-   "stageDetail": "Enrollment of 95 patients completed 2026.06.23; 12-week primary completion 2026.09.11 (actual); study completion December 2026 (estimated); topline from the 12-week blinded part guided for Q4 2026.",
+   "stageDetail": "Phase 2 pHalcon-EoE-201 (n=95) met its primary and key secondary endpoints at week 12 (8-K, 2026.11.30); 12-week open-label extension under way; the company plans to discuss a Phase 3 design with the FDA after the 24-week data and to present at a congress in 2027.",
    "designations": "None.",
    "rights": "Phathom owns US rights; Takeda royalties apply.",
    "econType": "owned",
@@ -386,15 +374,15 @@
    "loeBasis": "Same as the marketed line (probability-weighted 2031.4; statutory 2032.05.03). A pediatric extension is not modelled and no pediatric written request was found.",
    "remainingDevCostUSDm": 60,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 65,
-   "posApprovalPct": 25,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 42,
    "posBaseRatePct": 15,
-   "posRationale": "Phase 2 to approval base rate about 15%. No human EoE proof of concept for vonoprazan yet, but PPIs clear eosinophils in about half of EoE patients versus about 10% on placebo, so a win on a placebo-controlled histologic endpoint is likely (65%). Approval then needs a successful Phase 3 (about 60%) and FDA acceptance, giving about 25% cumulative.",
+   "posRationale": "Phase 2 to approval base rate about 15%. No human EoE proof of concept for vonoprazan yet, but PPIs clear eosinophils in about half of EoE patients versus about 10% on placebo, so a win on a placebo-controlled histologic endpoint is likely (65%). Approval then needs a successful Phase 3 (about 60%) and FDA acceptance, giving about 25% cumulative. Daily update 9 Dec 2026: the Phase 2 met its primary endpoint (30.7-point placebo-adjusted histologic response), so approval odds rise from 25 to 42 (about halfway to the Phase 3 base rate of 60); next-catalyst odds are now those of the Phase 3 decision (45).",
    "keyTrial": "pHalcon-EoE-201, Phase 2, n=95, randomised double-blind vonoprazan 20 mg daily vs placebo for 12 weeks, then 12 weeks of vonoprazan 20 mg in both arms (NCT06851559).",
-   "efficacy": "No data yet. Primary endpoint: participants at week 12 with peak esophageal eosinophil count below 15 per high-power field. Secondary: dysphagia days, EoE Endoscopic Reference Score, peak eosinophil count.",
+   "efficacy": "Week 12 (8-K, 2026.11.30): peak eosinophils below 15/hpf in 37.5% on vonoprazan 20 mg vs 6.8% on placebo (p=0.0005); 6/hpf or less 27.0% vs 2.1% (exploratory); mean eosinophil reduction 63.1 vs 8.5/hpf (p=0.0028); dysphagia days down by a mean of 6.4 vs 1.8 of 14 (p<0.0001), separating by weeks 1-2; EREFS endoscopic score numerically better but not significant. No serious adverse events, no new safety signals.",
    "safety": "No EoE-specific data; marketed-dose safety as above.",
-   "evidenceGaps": "No human EoE proof of concept for a potassium-competitive acid blocker; Phase 3 design, pediatric plan and FDA endpoint feedback not yet agreed.",
-   "nextCatalyst": "Topline 12-week results, Q4 2026 (estimated 2026.12.15).",
+   "evidenceGaps": "Histologic response of 37.5% is a single Phase 2; EREFS endoscopic score was not significant; no head-to-head against PPIs, which clear eosinophils in roughly half of patients in older studies; Phase 3 design, pediatric plan and FDA endpoint feedback not yet agreed; under a year of exclusivity left at a 2031 launch may deter a Phase 3.",
+   "nextCatalyst": "Full 24-week data, then an FDA discussion of Phase 3 design and a company decision (estimated H1 2027).",
    "competition": "Dupixent (Regeneron/Sanofi) and Eohilia (budesonide, Takeda) are approved; PPIs are first-line off label and generic. BMS's cendakimab and AstraZeneca's tezepelumab have completed Phase 3 trials (filing and result status unverified). Vonoprazan would compete as an oral once-daily option but must beat cheap PPIs on value.",
    "categoryName": "Eosinophilic esophagitis",
    "categoryArea": "Gastroenterology and hepatology",
@@ -419,6 +407,11 @@
      "name": "Phathom Q3 2026 results press release (Q4 2026 topline guidance)",
      "date": "2026.10.29",
      "url": "https://www.stocktitan.net/news/PHAT/phathom-pharmaceuticals-reports-third-quarter-2026-financial-results-1h960v4txzdz.html"
+    },
+    {
+     "name": "Phathom Form 8-K: pHalcon-EoE-201 Phase 2 topline results",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm"
     }
    ]
   }
@@ -523,9 +516,14 @@
    "name": "Sebela news page (tegoprazan NDA submitted 2026.01.12)",
    "date": "2026.11.28",
    "url": "https://www.sebelapharma.com/news-and-events"
+  },
+  {
+   "name": "Phathom Form 8-K: pHalcon-EoE-201 Phase 2 topline results",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm"
   }
  ],
- "researchNotes": "CORRECTIONS TO THE DRAFT: (1) The model value in the draft text ($8.5 a share, 1.7x market cap) did not match the model read-out ($6.25); I rebuilt it from corrected inputs (see below). (2) Pre-funded warrants are 3.86M, not 4.2M; RSUs and PSUs total 3.21M, not 3.0M (10-Q Note 7). (3) Cash covenants were wrong: the revenue interest minimum cash is $119.3M from 2026.10.01 (not $30M), stepping to 75% and 100% of a reference amount in 2027 and 2028; the Hercules minimum is 20% of principal (about $35M) plus a performance test. (4) The revenue interest investors are NovaQuest, Sagard, Hercules and OC III LVS LX LP; only $36.4M has been paid against the 100% minimum of $275M due 2028.12.31, so a gross-up is likely. My rough estimate: royalties of about 8-9% of sales on consensus revenue reach about $140M by end 2028, leaving a gross-up near $135M (unverified estimate). (5) Efficacy errors fixed: maintenance 79% vs 72% is the 10 mg arm (difference 7.2 points); the 20 mg difference is 8.7 points; safety omitted gastric malignancy, chromogranin A interference and the rilpivirine contraindication, and listed hypertension and 6% rates not in the label table. (6) NERD approval date is 2024.07.17, not 07.18. (7) The tegoprazan decision date moved from 2027.02.15 to about 2027.01.12 (12 months after the 2026.01.12 submission; Earnings Whispers says as early as January 2027). (8) The 2026.07.30 event was the first guidance cut, not a second. (9) Unsupported items removed: Craig-Hallum target cut, pediatric exclusivity as a catalyst, a positive as-needed Phase 2 study, the claim that FDA had not accepted the NERD endpoint for PPIs. (10) The principal accounting officer, not just a finance officer, resigned (effective 2026.12.04, no successor named). (11) yearsToPeak cut from 8 to 7 to fit the consensus path (2027 $488M verified; 2030 about $948M unverified); exclusivity-hold probability cut from 75% to 70% because FDA reopened the issue in a public docket; downside generic date 2029.3 retained.\\n\\nMODEL CHECK: the draft inputs read out at $975M for the marketed line and $6.25 a share. I scaled my own replication of the S-curve so the draft inputs reproduce that $975M, then re-ran with corrected inputs (peak $1.0B, 45% margin, 7 years to peak, loss of exclusivity 2031.4, 10.5% discount rate, 21% tax). Approximate result: marketed line about $1.04B, as-needed NERD about -$12M, EoE about -$27M; equity about $621M, or about $7.0 per diluted share (89.1M) against $5.645 (+24%). Scenarios per share: exclusivity holds to 2032.34 about $8.4; lost with generics from 2029.3 about $2.9; lost with generics from 2030.3 about $5.1; peak sales of $700M about $3.5 to $4.5. The price implies roughly a 35-40% chance of the favourable outcome against my 70%. A 10% change in marketed-line value moves equity about 17% because $562M of debt sits ahead of it. These are approximations of the tracker model, not its exact output. The gap to the $19.65 mean analyst target is not closed: the target appears to assume exclusivity holds, peak sales above $1.2B and no debt drag (my inference); the low target is $7.50 (Leerink), close to my base case.\\n\\nUNVERIFIED OR NOT FOUND: Takeda warrant status (appears exercised; see sharesNote); how many options are in the money; Takeda royalty tiers and milestones already paid; the revenue interest reference amount and royalty step-down thresholds; tegoprazan target action date; court schedule; whether the court granted intervention (the 2026.10.26 release says Phathom moved to intervene, the Q3 release and Earnings Whispers say it was granted; I used the later sources); consensus 2028 and 2030 revenue; tablet launch month; fexuprazan US plans; tezepelumab and cendakimab EoE outcomes; linaprazan glurate Phase 3 results. Short interest conflicts: 9.69M shares is 11.9% of shares outstanding and 14.7% of float (stockanalysis) or 18.8% of float (finviz); I used the range. Price: $5.645 fixed by the tracker (2026.11.25); $5.59 on 2026.11.27.\\n\\nPROGRAMS LEFT OUT: Barrett's esophagus, orally disintegrating tablet (Phase 1 completed), possible OTC product, pediatric and pregnancy studies, Europe and Canada launch (company only evaluating); H. pylori Paks are in the marketed line. Management said business development capacity begins in 2027, which is a cash-use risk. Linaprazan glurate Phase 3 readout (Cinclus) could land in the window but no date was found.",
+ "researchNotes": "CORRECTIONS TO THE DRAFT: (1) The model value in the draft text ($8.5 a share, 1.7x market cap) did not match the model read-out ($6.25); I rebuilt it from corrected inputs (see below). (2) Pre-funded warrants are 3.86M, not 4.2M; RSUs and PSUs total 3.21M, not 3.0M (10-Q Note 7). (3) Cash covenants were wrong: the revenue interest minimum cash is $119.3M from 2026.10.01 (not $30M), stepping to 75% and 100% of a reference amount in 2027 and 2028; the Hercules minimum is 20% of principal (about $35M) plus a performance test. (4) The revenue interest investors are NovaQuest, Sagard, Hercules and OC III LVS LX LP; only $36.4M has been paid against the 100% minimum of $275M due 2028.12.31, so a gross-up is likely. My rough estimate: royalties of about 8-9% of sales on consensus revenue reach about $140M by end 2028, leaving a gross-up near $135M (unverified estimate). (5) Efficacy errors fixed: maintenance 79% vs 72% is the 10 mg arm (difference 7.2 points); the 20 mg difference is 8.7 points; safety omitted gastric malignancy, chromogranin A interference and the rilpivirine contraindication, and listed hypertension and 6% rates not in the label table. (6) NERD approval date is 2024.07.17, not 07.18. (7) The tegoprazan decision date moved from 2027.02.15 to about 2027.01.12 (12 months after the 2026.01.12 submission; Earnings Whispers says as early as January 2027). (8) The 2026.07.30 event was the first guidance cut, not a second. (9) Unsupported items removed: Craig-Hallum target cut, pediatric exclusivity as a catalyst, a positive as-needed Phase 2 study, the claim that FDA had not accepted the NERD endpoint for PPIs. (10) The principal accounting officer, not just a finance officer, resigned (effective 2026.12.04, no successor named). (11) yearsToPeak cut from 8 to 7 to fit the consensus path (2027 $488M verified; 2030 about $948M unverified); exclusivity-hold probability cut from 75% to 70% because FDA reopened the issue in a public docket; downside generic date 2029.3 retained.\\n\\nMODEL CHECK: the draft inputs read out at $975M for the marketed line and $6.25 a share. I scaled my own replication of the S-curve so the draft inputs reproduce that $975M, then re-ran with corrected inputs (peak $1.0B, 45% margin, 7 years to peak, loss of exclusivity 2031.4, 10.5% discount rate, 21% tax). Approximate result: marketed line about $1.04B, as-needed NERD about -$12M, EoE about -$27M; equity about $621M, or about $7.0 per diluted share (89.1M) against $5.645 (+24%). Scenarios per share: exclusivity holds to 2032.34 about $8.4; lost with generics from 2029.3 about $2.9; lost with generics from 2030.3 about $5.1; peak sales of $700M about $3.5 to $4.5. The price implies roughly a 35-40% chance of the favourable outcome against my 70%. A 10% change in marketed-line value moves equity about 17% because $562M of debt sits ahead of it. These are approximations of the tracker model, not its exact output. The gap to the $19.65 mean analyst target is not closed: the target appears to assume exclusivity holds, peak sales above $1.2B and no debt drag (my inference); the low target is $7.50 (Leerink), close to my base case.\\n\\nUNVERIFIED OR NOT FOUND: Takeda warrant status (appears exercised; see sharesNote); how many options are in the money; Takeda royalty tiers and milestones already paid; the revenue interest reference amount and royalty step-down thresholds; tegoprazan target action date; court schedule; whether the court granted intervention (the 2026.10.26 release says Phathom moved to intervene, the Q3 release and Earnings Whispers say it was granted; I used the later sources); consensus 2028 and 2030 revenue; tablet launch month; fexuprazan US plans; tezepelumab and cendakimab EoE outcomes; linaprazan glurate Phase 3 results. Short interest conflicts: 9.69M shares is 11.9% of shares outstanding and 14.7% of float (stockanalysis) or 18.8% of float (finviz); I used the range. Price: $5.645 fixed by the tracker (2026.11.25); $5.59 on 2026.11.27.\\n\\nPROGRAMS LEFT OUT: Barrett's esophagus, orally disintegrating tablet (Phase 1 completed), possible OTC product, pediatric and pregnancy studies, Europe and Canada launch (company only evaluating); H. pylori Paks are in the marketed line. Management said business development capacity begins in 2027, which is a cash-use risk. Linaprazan glurate Phase 3 readout (Cinclus) could land in the window but no date was found. Daily update 9 Dec 2026: Phase 2 pHalcon-EoE-201 of vonoprazan 20 mg in eosinophilic esophagitis met its primary endpoint (histologic response 37.5% vs 6.8% placebo, p=0.0005, a 30.7-point difference) and its key secondary endpoints, including dysphagia days (p<0.0001), with no serious adverse events (8-K, 30 Nov 2026). This cleared the 30-point bar on file, narrowly; EREFS was not significant. Approval odds 25 to 42 by the Phase 2 rule; peak sales left at 150. The 8-K of 4 Dec records that the CFO took on the principal accounting officer role after Robert Breedlove resigned effective 4 Dec (no model effect).",
  "valueCase": {
   "whyCheap": "The market prices a levered equity (EV about $837M: debt $562M against cash $185M) tied to one drug whose exclusivity is now in court. The stock fell 22% on 2026.07.30 when 2026 revenue guidance was cut to $310-325M, then 18% on 2026.10.23 when BDR sued the FDA over the GAIN Act extension that gives VOQUEZNA exclusivity to May 2032. Short interest of 12-19%, a Leerink Hold at $7.50 and a Barclays cut to $10 add pressure.",
   "marketFears": [

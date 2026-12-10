@@ -138,6 +138,9 @@ const stageLabel = (r) => (r >= 4.5 ? 'Approved' : r >= 3 ? 'Phase 3' : r >= 2.5
 const DOWN = /INHIBITOR|ANTAGONIST|BLOCKER|NEGATIVE|INVERSE AGONIST|DEGRADER|DISRUPTING|PROTEOLYTIC|SEQUESTERING/, UP = /AGONIST|ACTIVATOR|POSITIVE|OPENER|STABILISER|EXOGENOUS|SUBSTITUTE/;
 const dirOfAction = (a) => { const t = String(a || '').toUpperCase(); return DOWN.test(t) ? 'down' : UP.test(t) ? 'up' : '?'; };
 const dirOfAct = (a) => (a === 'block' || a === 'lower' ? 'down' : a === 'activate' || a === 'replace' ? 'up' : '?');
+// The kind of medicine Open Targets gives a drug, as a short key in `known` (t): the page's Newness ranking asks whether a medicine of the same broad
+// kind is already approved on the target. Open Targets does not tell a bispecific from another antibody, nor a peptide from a protein; "Unknown" is left out.
+const DRUG_TYPE = { 'Small molecule': 'sm', Antibody: 'ab', 'Antibody drug conjugate': 'adc', Protein: 'pr', Enzyme: 'pr', Oligonucleotide: 'ol', Gene: 'ge', Cell: 'ce', Oligosaccharide: 'os', 'Vaccine component': 'va' };
 const title = (s) => String(s || '').toLowerCase().replace(/(^|[\s\-/(])([a-z])/g, (m, a, b) => a + b.toUpperCase());
 // Kinds of medicine (registry-rules.mjs) that use their target as an address on the cell: genetics of the target says nothing about them.
 // a drug's name can say it is a conjugate or a cell therapy where the registry's reading of its kind does not
@@ -152,7 +155,7 @@ const GREEK = { α: 'A', β: 'B', γ: 'G', δ: 'D', ε: 'E', ζ: 'Z', θ: 'T', �
 async function main() {
   const map = readJSON(mapPath);
   const cache = refresh ? {} : readJSON(cachePath, {});
-  for (const k of ['names', 'dzNames', 'dzSyn', 'dz', 'targets', 'drugTerms', 'drugInfo']) cache[k] = cache[k] || {};
+  for (const k of ['names', 'dzNames', 'dzSyn', 'dz', 'targets', 'drugTerms', 'drugInfo', 'drugInd']) cache[k] = cache[k] || {};
   delete cache.symbols; delete cache.drugNames;       // from an earlier form of this cache
   const saveCache = () => fs.writeFileSync(cachePath, JSON.stringify(cache));
   const stale = (e) => !e || !e.asked || daysBetween(e.asked, today) > RECHECK_DAYS;
@@ -441,6 +444,18 @@ async function main() {
   saveCache();
   if (failed > need.length * 0.1 && failed > 5) throw new Error(failed + ' genes could not be read: nothing written');
 
+  // the diseases each approved medicine on a tracked drug's gene is approved in (Open Targets' indications at approval or Phase 4): the Newness
+  // ranking's same-disease test. Trials in other diseases are not counted.
+  const apprIds = [...new Set([...mine.keys()].flatMap((ens) => ((cache.targets[ens] || {}).drugs || []).filter((d) => d.stage >= 4.5).map((d) => d.id)))].filter((id) => stale(cache.drugInd[id]));
+  console.log('Approved medicines whose approved diseases to read: ' + apprIds.length);
+  await each(chunks(apprIds, 40), async (part) => {
+    const d = await ot('query($ids: [String!]!) { drugs(chemblIds: $ids) { id indications { rows { maxClinicalStage disease { id name } } } } }', { ids: part });
+    for (const x of d.drugs || []) cache.drugInd[x.id] = { asked: today, appr: [...new Map((((x.indications || {}).rows) || []).filter((r) => r.disease && stageRank(r.maxClinicalStage) >= 4.5).map((r) => [r.disease.id, [r.disease.id, r.disease.name]])).values()] };
+    for (const id of part) if (!cache.drugInd[id]) cache.drugInd[id] = { asked: today, appr: [] };
+  }, '');
+  saveCache();
+  const apprDz = (d) => (cache.drugInd[d.id] || {}).appr || [];
+
   // (c) for the genes of tracked drugs: a registry drug whose own description names the gene beside a word such as "inhibitor" or "targeting"
   if (programs.length) {
     const names = new Map();        // gene -> the names it may be recognised by
@@ -502,6 +517,30 @@ async function main() {
     if (!t || t.missing) return [];
     return [...t.drugs, ...(extra.get(ens) || [])].filter((d) => d.stage >= 4.5 && (antigen || dir === '?' || d.dir === '?' || d.dir === dir)).sort((x, y) => x.nT - y.nT || (x.name < y.name ? -1 : 1));
   };
+  // The facts the page's Newness ranking needs, in full (`known` below is cut to eight drugs and two diseases each, for display).
+  // Per gene: ap, the approved medicines by the way they act (d blocks or lowers, u activates or replaces, q not known), each with its type and
+  // the diseases it is approved in; p3, other molecules at Phase 3 or Phase 2/3, by the same keys. Per tracked drug: sd, the approved
+  // medicines acting on its gene its way that are tied to its own disease, one of its forms or the next broader disease, by the disease tree.
+  const dirKey = (d) => (d === 'down' ? 'd' : d === 'up' ? 'u' : 'q');
+  const familyOf = (a) => {
+    const ids = new Set();
+    for (const D of [a.dz, ...a.wide].filter(Boolean)) {
+      ids.add(D.id);
+      const i = cache.dz[D.id];
+      if (i && !i.ta && i.n <= BROAD) { for (const x of i.desc || []) ids.add(x); for (const q of i.parents || []) ids.add(q.id); }
+    }
+    return ids;
+  };
+  function newnessOf(ens, trackedNames) {
+    const t = cache.targets[ens], ap = {}, p3 = {};
+    const all = [...t.drugs, ...(extra.get(ens) || [])].sort((x, y) => x.nT - y.nT || (x.name < y.name ? -1 : 1));
+    for (const d of all) {
+      const k = dirKey(d.dir);
+      if (d.stage >= 4.5) (ap[k] = ap[k] || []).push({ n: d.name, t: DRUG_TYPE[d.type] || undefined, dz: apprDz(d).map((x) => x[1]) });
+      else if (d.stage >= 2.5 && !(d.names || []).some((x) => trackedNames.has(x))) (p3[k] = p3[k] || []).push(d.name);
+    }
+    return { ap, p3 };
+  }
   const drugsOut = [];
   for (const a of wanted) {
     const m = mapped[a.id];
@@ -523,6 +562,12 @@ async function main() {
     }
     const proof = a.targets.filter(lead).flatMap((t) => approvedOn(t.ens, t.dir, t.role === 'antigen'));
     row.approved = { n: new Set(proof.map((d) => d.id)).size, names: [...new Set(proof.map((d) => d.name))].slice(0, 3) };
+    const fam = familyOf(a), sd = {};
+    for (const t of a.targets.filter(lead)) {
+      const hit = approvedOn(t.ens, t.dir, t.role === 'antigen').filter((d) => apprDz(d).some((x) => fam.has(x[0]))).map((d) => d.name);
+      if (hit.length) sd[t.s] = [...new Set(hit)];
+    }
+    if (Object.keys(sd).length) row.sd = sd;
     drugsOut.push(row);
   }
 
@@ -541,7 +586,8 @@ async function main() {
     const klass = (p) => (isAddress(p) ? 'a' : p.genes.get(ens).dir === 'down' ? 'd' : p.genes.get(ens).dir === 'up' ? 'u' : 'q');
     targetsOut[s] = { name: t.name, tracked, genetic: top,
       outside: outside.slice(0, 15).map((p) => ({ name: p.name, sponsor: p.sponsor, ticker: p.ticker || undefined, phaseLabel: phaseLabel(p.phase), how: p.genes.get(ens).how, k: klass(p), conds: p.conds.slice(0, 2), next: p.next ? p.next.pcd : undefined, nct: p.nct })), nOutside: outside.length,
-      known: known.slice(0, 8).map((d) => ({ name: d.name, stage: stageLabel(d.stage), k: d.dir === 'down' ? 'd' : d.dir === 'up' ? 'u' : undefined, dz: d.dz.slice(0, 2), many: d.nT > 3 || undefined })), nKnown: known.length };
+      known: known.slice(0, 8).map((d) => ({ name: d.name, stage: stageLabel(d.stage), t: DRUG_TYPE[d.type] || undefined, k:d.dir === 'down' ? 'd' : d.dir === 'up' ? 'u' : undefined, dz: d.dz.slice(0, 2), many: d.nT > 3 || undefined })), nKnown: known.length,
+      ...newnessOf(ens, new Set(assets.filter((a) => tracked.includes(a.id)).flatMap(namesOf))) };
   }
 
   // results due elsewhere: a Phase 2 or later trial of another company's drug on a tracked drug's gene, by its primary completion date.

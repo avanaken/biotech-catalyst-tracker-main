@@ -1,0 +1,952 @@
+{
+ "entries": [
+  {
+   "date": "2026-12-09",
+   "builtAt": "2026-12-10T00:17:24.904Z",
+   "checked": [
+    "ALMS",
+    "ANNX",
+    "ARDX",
+    "ARQT",
+    "AUPH",
+    "AURA",
+    "AVIR",
+    "BCYC",
+    "BEAM",
+    "CADL",
+    "CGON",
+    "CMPS",
+    "COGT",
+    "CYTK",
+    "DBVT",
+    "EIKN",
+    "GLUE",
+    "HCM",
+    "IMVT",
+    "INBX",
+    "MESO",
+    "MLTX",
+    "MPLT",
+    "NKTR",
+    "NRIX",
+    "NUVB",
+    "OLMA",
+    "PCVX",
+    "PHAR",
+    "PHAT",
+    "PRME",
+    "RAPP",
+    "RGNX",
+    "RIGL",
+    "SLS",
+    "SMMT",
+    "SNDX",
+    "SPRY",
+    "SYRE",
+    "TLX",
+    "VERA",
+    "VNDA",
+    "VSTM",
+    "XENE"
+   ],
+   "summary": "Catch-up for 25 Nov to 9 Dec 2026 (8 and 9 Dec for the 30 companies added this week): the 38 companies with SEC filings, catalysts that fell due, large share-price moves or trial-registry changes were read against primary sources. Biggest changes: Candel down 38% after the FDA said its prostate-cancer application as proposed cannot be filed; Summit up 21% after the squamous cohort of HARMONi-3 met progression-free survival, held at 60% approval odds until overall survival reads out; CG Oncology up 6% on the full PIVOT-006 data. Separately, six records had a second, independent review by a different model (Bicycle and Eikon, and four priced far above their model value: Inhibrx, Prime Medicine, SELLAS and Spyre): Bicycle up 8% and Spyre up 4% on corrected inputs, the other four by about 1% or less, and no read changed.",
+   "totals": {
+    "companies": 13,
+    "assets": 16,
+    "up": 9,
+    "down": 3
+   },
+   "companies": [
+    {
+     "ticker": "CADL",
+     "name": "Candel Therapeutics Inc.",
+     "perShareOld": 8.07,
+     "perShareNew": 5,
+     "deltaPerShare": -3.07,
+     "deltaPct": -38,
+     "pipelineOldM": 499.9,
+     "pipelineNewM": 252,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "aglatimagene-localized-prostate-cancer",
+       "drug": "aglatimagene besadenovec plus valacyclovir",
+       "indication": "Newly diagnosed intermediate- and high-risk localized prostate cancer, given with radiotherapy",
+       "rNPVOldM": 521.9,
+       "rNPVNewM": 274,
+       "deltaM": -247.9,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 60,
+         "new": 35
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 75,
+         "new": 50
+        }
+       ],
+       "why": "FDA Type B minutes: the application as proposed cannot be filed because missing biopsies undermine the disease-free survival result. Approval 60% to 35% (capped at 25 points), next event 75% to 50%.",
+       "sources": [
+        {
+         "title": "Candel GlobeNewswire release, 30 Nov 2026 (Finviz copy)",
+         "url": "https://finviz.com/news/427748/candel-therapeutics-provides-regulatory-update-on-aglatimagene-besadenovec-for-localized-prostate-cancer"
+        }
+       ]
+      }
+     ],
+     "why": "On 30 Nov 2026 Candel disclosed that FDA minutes of a Type B meeting (received 23 Nov) say its proposed application for aglatimagene in localized prostate cancer is insufficient to support filing: about 40% of protocol biopsies were not collected, which may have hidden recurrences and undermines the disease-free survival result. Candel disagrees and still plans to complete the application in mid-2027. Approval odds go from 60% to 35%, the largest move the rules allow without a binary event, and the odds of the next event (the outcome of further FDA dialogue) from 75% to 50%. Two readers agreed on 35%; read as a complete response letter the figure would be about 15% to 20%, which is left for the owner, as are the launch year and peak sales.",
+     "sources": [
+      {
+       "title": "Candel GlobeNewswire release, 30 Nov 2026 (Finviz copy; GlobeNewswire returned 403)",
+       "url": "https://finviz.com/news/427748/candel-therapeutics-provides-regulatory-update-on-aglatimagene-besadenovec-for-localized-prostate-cancer"
+      },
+      {
+       "title": "Candel inducement grants, 1 Dec 2026 (Finviz copy)",
+       "url": "https://finviz.com/news/428790/candel-therapeutics-announces-inducement-grants-under-nasdaq-listing-rule-5635c4"
+      }
+     ]
+    },
+    {
+     "ticker": "SMMT",
+     "name": "Summit Therapeutics Inc.",
+     "perShareOld": 6.8,
+     "perShareNew": 8.24,
+     "deltaPerShare": 1.44,
+     "deltaPct": 21.2,
+     "pipelineOldM": 4033.1,
+     "pipelineNewM": 5445.3,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "ivonescimab-1l-nsclc",
+       "drug": "ivonescimab",
+       "indication": "First-line metastatic non-small cell lung cancer (NSCLC) without driver mutations: with chemotherapy in squamous and non-squamous disease (HARMONi-3) and as monotherapy in PD-L1 high disease (HARMONi-7)",
+       "rNPVOldM": 3712.8,
+       "rNPVNewM": 5124.9,
+       "deltaM": 1412.2,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 45,
+         "new": 60
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 62,
+         "new": 55
+        }
+       ],
+       "why": "Squamous cohort met progression-free survival (hazard ratio 0.70); overall survival only a trend. Approval 45% to 60%: the squamous part of the file's blend rises to about 75%, the non-squamous and PD-L1 high parts are unchanged until they read out.",
+       "sources": [
+        {
+         "title": "Summit Business Wire release, 30 Nov 2026 (Finviz copy)",
+         "url": "https://finviz.com/news/427774/ivonescimab-plus-chemo-demonstrates-statistically-significant-clinically-meaningful-pfs-improvement-compared-to-pembrolizumab-plus-chemo-in-1l-squamous-nsclc-reducing-risk-of-disease-progression-or-death-by-30-improving-median-pfs-by-40-months"
+        }
+       ]
+      }
+     ],
+     "why": "On 30 Nov 2026 Summit reported that the squamous cohort of HARMONi-3 (603 patients) met progression-free survival against pembrolizumab plus chemotherapy (hazard ratio 0.70; median 10.4 against 6.4 months); overall survival was a favorable trend with no figure given. That is one cohort and one of the trial's two primary endpoints, so it was not treated as a complete pivotal success: approval odds for first-line lung cancer go from 45% to 60% and the odds of the next event from 62% to 55% (the non-squamous analysis in the first half of 2027). The rule for a positive pivotal readout would give 85%; two readers judged that too high while overall survival is only a trend, because the FDA's 13 Nov 2026 complete response letter on HARMONi turned on survival. The rest of the move waits for a significant survival result.",
+     "sources": [
+      {
+       "title": "Summit Business Wire release, 30 Nov 2026, reproduced on Finviz",
+       "url": "https://finviz.com/news/427774/ivonescimab-plus-chemo-demonstrates-statistically-significant-clinically-meaningful-pfs-improvement-compared-to-pembrolizumab-plus-chemo-in-1l-squamous-nsclc-reducing-risk-of-disease-progression-or-death-by-30-improving-median-pfs-by-40-months"
+      },
+      {
+       "title": "pharmaphorum: Summit scales new heights on ivonescimab data (30 Nov 2026)",
+       "url": "https://pharmaphorum.com/news/summit-scales-new-heights-ivonescimab-data"
+      },
+      {
+       "title": "Summit Therapeutics Form 8-K filed 1 Dec 2026 (HARMONi-3 squamous cohort topline)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000099/smmt-20261130.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "BCYC",
+     "name": "Bicycle Therapeutics plc",
+     "perShareOld": 5.88,
+     "perShareNew": 6.34,
+     "deltaPerShare": 0.46,
+     "deltaPct": 7.8,
+     "pipelineOldM": -43.8,
+     "pipelineNewM": -43.8,
+     "balanceSheetDeltaM": 35,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "nuzefatide-pevedotin-pdac",
+       "drug": "nuzefatide pevedotin",
+       "indication": "Metastatic pancreatic ductal adenocarcinoma after one or more earlier treatments (in practice, once RAS inhibitors are standard, after a RAS inhibitor)",
+       "rNPVOldM": -43.8,
+       "rNPVNewM": -43.8,
+       "deltaM": 0,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 25,
+         "new": 20
+        }
+       ],
+       "why": "Odds of the next readout 25% to 20%. The drug line itself is unchanged in value; the company moved through the balance sheet (a $35M UK research incentive claim now counted) and the share count.",
+       "sources": [
+        {
+         "title": "Bicycle Form 10-Q for the quarter to 30 Sep 2026, filed 29 Oct 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1761612/000110465926119864/bcyc-20260930x10q.htm"
+        },
+        {
+         "title": "Bicycle third-quarter 2026 results release, 29 Oct 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1761612/000110465926119858/tm2628394d1_ex99-1.htm"
+        },
+        {
+         "title": "US patent 11,484,602, with its adjusted expiry date",
+         "url": "https://patents.google.com/patent/US11484602B2/en"
+        }
+       ]
+      }
+     ],
+     "why": "No company news. On 9 Dec 2026 the record had a second, independent review by a different model from the one that first checked it. The planned fundraise falls from $600M to $480M: the old figure paid for development the model does not charge and left out UK research incentive receipts that arrive a year in arrears. The $35M incentive claim due this quarter now counts as an asset, the diluted share count is 72.70M (was 72.45M) and the odds of the next readout are 20% (were 25%). Model value $5.88 to $6.34 a share; value after costs $1.14 to $0.93. The read (not cheap on closer look) is unchanged.",
+     "sources": [
+      {
+       "title": "Bicycle Form 10-Q for the quarter to 30 Sep 2026, filed 29 Oct 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1761612/000110465926119864/bcyc-20260930x10q.htm"
+      },
+      {
+       "title": "Bicycle third-quarter 2026 results release, 29 Oct 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1761612/000110465926119858/tm2628394d1_ex99-1.htm"
+      },
+      {
+       "title": "US patent 11,484,602, with its adjusted expiry date",
+       "url": "https://patents.google.com/patent/US11484602B2/en"
+      }
+     ]
+    },
+    {
+     "ticker": "CGON",
+     "name": "CG Oncology, Inc.",
+     "perShareOld": 52.85,
+     "perShareNew": 55.96,
+     "deltaPerShare": 3.12,
+     "deltaPct": 5.9,
+     "pipelineOldM": 4010.3,
+     "pipelineNewM": 4304.9,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "cretostimogene-intermediate-risk-nmibc",
+       "drug": "cretostimogene grenadenorepvec",
+       "indication": "Adjuvant treatment of intermediate-risk and high-grade Ta (3 cm or smaller) non-muscle invasive bladder cancer after tumor resection",
+       "rNPVOldM": 2503.1,
+       "rNPVNewM": 2731.9,
+       "deltaM": 228.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 78,
+         "new": 85
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 82,
+         "new": 85
+        }
+       ],
+       "why": "33-point absolute RFS gap at 12 months, HRs 0.11 and 0.37 by grade, benefit with or without post-operative chemotherapy (no figures given), no new safety findings. The positive-pivotal rule sets at least 85; the topline had already been reported on 16 Nov.",
+       "sources": [
+        {
+         "title": "CG Oncology SUO release, 4 Dec 2026",
+         "url": "https://finviz.com/news/430385/late-breaking-cretostimogene-grenadenorepvec-data-at-the-society-of-urologic-oncologys-annual-meeting-continue-to-reinforce-its-potential-as-a-backbone-therapy-across-the-nmibc-disease-spectrum"
+        }
+       ]
+      },
+      {
+       "id": "cretostimogene-bcg-naive-exposed-nmibc",
+       "drug": "cretostimogene grenadenorepvec",
+       "indication": "High-risk BCG-naive and BCG-exposed non-muscle invasive bladder cancer, as monotherapy or with intravesical gemcitabine",
+       "rNPVOldM": 109.1,
+       "rNPVNewM": 175,
+       "deltaM": 65.9,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 30,
+         "new": 42
+        }
+       ],
+       "why": "12-month HG-EFS of 77.7% against a bar of about 75%, with no Grade 3+ treatment-related events. This is a 12-month update of a cohort that had already reported and a combination with gemcitabine, so the owner may prefer the smaller 5-to-10-point rise. posNextCatalystPct (70) was left alone.",
+       "sources": [
+        {
+         "title": "CG Oncology SUO release, 4 Dec 2026",
+         "url": "https://finviz.com/news/430385/late-breaking-cretostimogene-grenadenorepvec-data-at-the-society-of-urologic-oncologys-annual-meeting-continue-to-reinforce-its-potential-as-a-backbone-therapy-across-the-nmibc-disease-spectrum"
+        }
+       ]
+      }
+     ],
+     "why": "On 4 Dec 2026 CG Oncology released full PIVOT-006 data at SUO (12-month recurrence-free survival 75.1% vs 41.7%, HR 0.32; high-grade Ta HR 0.11, low-grade HR 0.37; no Grade 3+ treatment-related events) and CORE-008 Cohort CX 12-month high-grade event-free survival of 77.7% (80.9% alternating, 74.2% same-day, n=55). It also guided the Phase 3 XCEED trial in BCG-exposed NMIBC to start in Q1 2027 and kept the BCG-unresponsive BLA for March and the second BLA for Q2 2027. PIVOT-006 cleared the bar on file, so the positive-pivotal rule took intermediate-risk posApprovalPct 78 to 85 and posNextCatalystPct 82 to 85. Cohort CX cleared its bar, so the positive-Phase-2 rule took the BCG-naive/exposed line's posApprovalPct 30 to 42 (halfway to the file's 55 Phase 3 base rate). The two finished catalysts were removed and the Phase 3 start catalyst was moved to Q1 2027 (guided). Text and notes were updated.",
+     "sources": [
+      {
+       "title": "CG Oncology: late-breaking cretostimogene data at SUO 2026 (4 Dec 2026)",
+       "url": "https://finviz.com/news/430385/late-breaking-cretostimogene-grenadenorepvec-data-at-the-society-of-urologic-oncologys-annual-meeting-continue-to-reinforce-its-potential-as-a-backbone-therapy-across-the-nmibc-disease-spectrum"
+      }
+     ]
+    },
+    {
+     "ticker": "SYRE",
+     "name": "Spyre Therapeutics, Inc.",
+     "perShareOld": 9.84,
+     "perShareNew": 10.2,
+     "deltaPerShare": 0.36,
+     "deltaPct": 3.6,
+     "pipelineOldM": -292.3,
+     "pipelineNewM": -248.8,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "combination-ulcerative-colitis",
+       "drug": "SPY120 (SPY001 + SPY002), SPY130 (SPY001 + SPY003) or SPY230 (SPY002 + SPY003), co-formulated",
+       "indication": "Moderately to severely active ulcerative colitis in adults, as a co-formulated combination of two long-acting antibodies",
+       "rNPVOldM": -56.1,
+       "rNPVNewM": -35.8,
+       "deltaM": 20.3,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 10,
+         "new": 15
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 40,
+         "new": 50
+        }
+       ],
+       "why": "Approval odds 10% to 15% and next-readout odds 40% to 50%: the combination arms are already enrolling with a raised target, and an earlier combination study by another company showed a clear gain on remission (read from a secondary report).",
+       "sources": [
+        {
+         "title": "Spyre third-quarter 2026 results release, 3 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1636282/000163628226000132/spyre-20260930xexx991pd.htm"
+        },
+        {
+         "title": "Spyre Form 10-Q for the quarter to 30 Sep 2026, filed 3 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1636282/000163628226000131/syre-20260930.htm"
+        },
+        {
+         "title": "SKYLINE-UC trial record, ClinicalTrials.gov NCT07012395",
+         "url": "https://clinicaltrials.gov/study/NCT07012395"
+        },
+        {
+         "title": "Prospectus supplement, 5 Oct 2026 (options and warrants)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1636282/000162828026065249/spyre-final424b5.htm"
+        }
+       ]
+      },
+      {
+       "id": "spy072-hidradenitis-suppurativa",
+       "drug": "SPY072",
+       "indication": "Moderate to severe hidradenitis suppurativa in adults, as a single antibody",
+       "rNPVOldM": -67.2,
+       "rNPVNewM": -52.4,
+       "deltaM": 14.8,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 350,
+         "new": 450
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 12,
+         "new": 18
+        }
+       ],
+       "why": "Approval odds 12% to 18% and peak sales $350M to $450M: the add-on trial reading first is not the test of the drug alone, and no Phase 3 trial of the rival antibody in this disease is registered.",
+       "sources": [
+        {
+         "title": "Spyre third-quarter 2026 results release, 3 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1636282/000163628226000132/spyre-20260930xexx991pd.htm"
+        },
+        {
+         "title": "Spyre Form 10-Q for the quarter to 30 Sep 2026, filed 3 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1636282/000163628226000131/syre-20260930.htm"
+        },
+        {
+         "title": "SKYLINE-UC trial record, ClinicalTrials.gov NCT07012395",
+         "url": "https://clinicaltrials.gov/study/NCT07012395"
+        },
+        {
+         "title": "Prospectus supplement, 5 Oct 2026 (options and warrants)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1636282/000162828026065249/spyre-final424b5.htm"
+        }
+       ]
+      },
+      {
+       "id": "long-acting-monotherapy-ulcerative-colitis",
+       "drug": "SPY001 (anti-α4β7), or SPY002 (anti-TL1A) or SPY003 (anti-IL-23) if Part B favours it",
+       "indication": "Moderately to severely active ulcerative colitis in adults (induction and maintenance), as a long-acting single antibody",
+       "rNPVOldM": -169,
+       "rNPVNewM": -160.5,
+       "deltaM": 8.5,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 25,
+         "new": 35
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 60,
+         "new": 70
+        }
+       ],
+       "why": "Approval odds 25% to 35% and next-readout odds 60% to 70%: three antibodies on three proven targets with only one needed, six active arms, and endoscopy read centrally.",
+       "sources": [
+        {
+         "title": "Spyre third-quarter 2026 results release, 3 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1636282/000163628226000132/spyre-20260930xexx991pd.htm"
+        },
+        {
+         "title": "Spyre Form 10-Q for the quarter to 30 Sep 2026, filed 3 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1636282/000163628226000131/syre-20260930.htm"
+        },
+        {
+         "title": "SKYLINE-UC trial record, ClinicalTrials.gov NCT07012395",
+         "url": "https://clinicaltrials.gov/study/NCT07012395"
+        },
+        {
+         "title": "Prospectus supplement, 5 Oct 2026 (options and warrants)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1636282/000162828026065249/spyre-final424b5.htm"
+        }
+       ]
+      }
+     ],
+     "why": "No company news. On 9 Dec 2026 the record had a second, independent review by a different model from the one that first checked it. Approval odds were raised on all three lines (single antibody 25% to 35%, combination 10% to 15%, SPY072 12% to 18%) and SPY072's peak sales from $350M to $450M, reversing cuts made in the first check. The review found the gap to the share price is not an input error: with every approval treated as certain the model reaches $19.76 a share against a $101.76 price, so the price rests on what the rules do not count (a buyer's lower discount rate, higher margin and larger colitis sales). Model value $9.84 to $10.20 a share; value after costs $5.31 to $5.59.",
+     "sources": [
+      {
+       "title": "Spyre third-quarter 2026 results release, 3 Nov 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1636282/000163628226000132/spyre-20260930xexx991pd.htm"
+      },
+      {
+       "title": "Spyre Form 10-Q for the quarter to 30 Sep 2026, filed 3 Nov 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1636282/000163628226000131/syre-20260930.htm"
+      },
+      {
+       "title": "SKYLINE-UC trial record, ClinicalTrials.gov NCT07012395",
+       "url": "https://clinicaltrials.gov/study/NCT07012395"
+      },
+      {
+       "title": "Prospectus supplement, 5 Oct 2026 (options and warrants)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1636282/000162828026065249/spyre-final424b5.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "PHAR",
+     "name": "Pharming Group N.V.",
+     "perShareOld": 12.89,
+     "perShareNew": 13.16,
+     "deltaPerShare": 0.27,
+     "deltaPct": 2.1,
+     "pipelineOldM": 886,
+     "pipelineNewM": 906.2,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "leniolisib-cvid-immune-dysregulation",
+       "drug": "leniolisib",
+       "indication": "Immune dysregulation in common variable immunodeficiency (CVID) and genetically defined primary immunodeficiencies linked to PI3K signalling",
+       "rNPVOldM": 13.9,
+       "rNPVNewM": 34.1,
+       "deltaM": 20.2,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 20,
+         "new": 30
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 65,
+         "new": 60
+        }
+       ],
+       "why": "Bar on file: spleen and lymph node reductions of about 25% or more in most patients, lung or cytopenia benefit, clean safety, a stated path to a single Phase 3. Lymph nodes, cytopenias, lung and liver cleared it; spleen (median -19%) and safety (5 of 26 discontinued, 4 with SAEs) did not; Phase 3 is planned but FDA not yet met. Treated as mixed: +10 rather than the halfway move to 40.",
+       "sources": [
+        {
+         "title": "Pharming CVID Phase II topline release, 30 Nov 2026",
+         "url": "https://finviz.com/news/428052/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation"
+        }
+       ]
+      }
+     ],
+     "why": "On 30 Nov 2026 Pharming reported the CVID-with-immune-dysregulation Phase 2 topline: 26 patients, lymph nodes down a median 65% (12 of 13), spleen down a median 19% (17 of 19), cytopenias, lung and liver measures improved in most, but 4 patients had serious adverse events and 5 of 26 stopped for adverse events; an FDA meeting on a registrational Phase 3 is planned. The -24% move on 25 Nov was the Ruconest manufacturing pause, already in the file; no Ruconest restart news was found by 9 Dec. Partly positive Phase 2, short of the bar on file (spleen reduction below about 25%, safety not clean): posApprovalPct raised 10 points under the mixed-result rule; posNextCatalystPct set to the Phase 3 start catalyst's 60. Readout catalyst removed, text fixed, source added. Peak sales left alone per the short-of-bar rule.",
+     "sources": [
+      {
+       "title": "Pharming reports positive Phase II topline data for leniolisib in CVID with immune dysregulation (GlobeNewswire release republished on Finviz, 30 Nov 2026)",
+       "url": "https://finviz.com/news/428052/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation"
+      }
+     ]
+    },
+    {
+     "ticker": "PHAT",
+     "name": "Phathom Pharmaceuticals Inc.",
+     "perShareOld": 6.7,
+     "perShareNew": 6.59,
+     "deltaPerShare": -0.11,
+     "deltaPct": -1.6,
+     "pipelineOldM": 975,
+     "pipelineNewM": 965.4,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "vonoprazan-eoe",
+       "drug": "vonoprazan",
+       "indication": "Eosinophilic esophagitis in adults",
+       "rNPVOldM": -31.2,
+       "rNPVNewM": -40.8,
+       "deltaM": -9.6,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 25,
+         "new": 42
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 65,
+         "new": 45
+        }
+       ],
+       "why": "Bar on file: placebo-adjusted histologic response of at least 30 points with p<0.05 plus a dysphagia-days benefit. Result: 30.7 points, p=0.0005, dysphagia days p<0.0001, so it cleared, narrowly. Note that the file's winLooksLike cites PPIs at about 50% vs 10% (unsourced recollection), a larger gap than 30.7 points.",
+       "sources": [
+        {
+         "title": "Phathom Form 8-K, 30 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm"
+        }
+       ]
+      }
+     ],
+     "why": "30 Nov 2026: Phase 2 pHalcon-EoE-201 of vonoprazan 20 mg in eosinophilic esophagitis met its primary endpoint (peak eos <15/hpf 37.5% vs 6.8% placebo, p=0.0005) and key secondaries incl. dysphagia days (p<0.0001); EREFS not significant; no SAEs. 4 Dec 8-K: CFO Sanjeev Narula became principal accounting officer after Robert Breedlove's previously announced resignation. Positive Phase 2 rule: posApprovalPct raised about halfway toward the Phase 3 base rate (25 to 42). posNextCatalystPct set to the odds on file for the next catalyst, the Phase 3 decision (65 to 45). The readout catalyst was removed; the Phase 3-decision catalyst, stageDetail, efficacy, evidenceGaps, nextCatalyst and posRationale were updated. Peak sales left at 150.",
+     "sources": [
+      {
+       "title": "Phathom Form 8-K, 30 Nov 2026: pHalcon-EoE-201 topline",
+       "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm"
+      },
+      {
+       "title": "Phathom Form 8-K, 4 Dec 2026: principal accounting officer change",
+       "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526488369/d175603d8k.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "PCVX",
+     "name": "Vaxcyte, Inc.",
+     "perShareOld": 30.03,
+     "perShareNew": 30.34,
+     "deltaPerShare": 0.32,
+     "deltaPct": 1.1,
+     "pipelineOldM": 2204.5,
+     "pipelineNewM": 2257.1,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "vax-31-infant",
+       "drug": "VAX-31",
+       "indication": "Prevention of invasive pneumococcal disease and acute otitis media in infants and children",
+       "rNPVOldM": 107.9,
+       "rNPVNewM": 160.5,
+       "deltaM": 52.6,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 38,
+         "new": 43
+        }
+       ],
+       "why": "Post-dose 3 IgG met the 27-of-31 bar exactly at the Optimized Dose with Prevnar 20-like safety; booster, OPA and Phase 3 commitment are still to come, so partly-positive rule (+5) rather than halfway to 60 (which would give 49).",
+       "sources": [
+        {
+         "title": "Vaxcyte VAX-31 infant Phase 2 post-dose 3 release, 1 Dec 2026",
+         "url": "https://finviz.com/news/428267/vaxcyte-announces-positive-topline-safety-tolerability-and-post-dose-3-igg-results-from-vax-31-infant-phase-2-dose-finding-study"
+        }
+       ]
+      }
+     ],
+     "why": "On 1 Dec 2026 Vaxcyte reported VAX-31 infant Phase 2 post-dose 3 IgG and safety: the Optimized Dose met the company's descriptive benchmark versus Prevnar 20 (lower 95% bound of seroresponder difference above -15 points) for 27 of 31 serotypes, missing 6A, 6B, 12F and 18C; safety similar to Prevnar 20; two lower-dose cohorts triggered a supplemental Prevnar 20 dose; booster and OPA data come in Q2 2027, then an FDA End-of-Phase 2 meeting. Shares fell 23% that day. The post-dose 3 part of the bar on file (about 27 of 31 serotypes, safety like Prevnar 20) was met, but the booster data and Phase 3 commitment the bar also names are still pending, so it was treated as partly positive: posApprovalPct +5. The readout catalyst was moved to the Q2 2027 remaining data; texts and sources updated.",
+     "sources": [
+      {
+       "title": "Vaxcyte announces positive topline safety, tolerability and post-dose 3 IgG results from VAX-31 infant Phase 2 (GlobeNewswire release republished on Finviz, 1 Dec 2026)",
+       "url": "https://finviz.com/news/428267/vaxcyte-announces-positive-topline-safety-tolerability-and-post-dose-3-igg-results-from-vax-31-infant-phase-2-dose-finding-study"
+      }
+     ]
+    },
+    {
+     "ticker": "PRME",
+     "name": "Prime Medicine, Inc.",
+     "perShareOld": 0.71,
+     "perShareNew": 0.7,
+     "deltaPerShare": -0.01,
+     "deltaPct": -1.1,
+     "pipelineOldM": -48.8,
+     "pipelineNewM": -50.6,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "pm577a-wilson-h1069q",
+       "drug": "PM577a",
+       "indication": "Wilson disease in adults and adolescents carrying at least one ATP7B p.H1069Q allele",
+       "rNPVOldM": -24.7,
+       "rNPVNewM": -26.5,
+       "deltaM": -1.8,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 250,
+         "new": 220
+        }
+       ],
+       "why": "Peak sales $250M to $220M: Europe's diagnosed patients about 8,000, not 11,400 (French national insurance data, 1.5 per 100,000).",
+       "sources": [
+        {
+         "title": "Prime Medicine Form 10-Q for the quarter to 30 Sep 2026, filed 12 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073392/prme-20260930.htm"
+        },
+        {
+         "title": "Prime Medicine corporate presentation, 10 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026072713/nov_2026xcorpxpres.htm"
+        },
+        {
+         "title": "Poujois and others 2018: people managed for Wilson disease in French national insurance data",
+         "url": "https://doi.org/10.1016/j.clinre.2017.05.011"
+        }
+       ]
+      }
+     ],
+     "why": "No company news. On 9 Dec 2026 the record had a second, independent review by a different model from the one that first checked it. The planned fundraise falls from $1,280M to $1,120M, because stock compensation is a cost but uses no cash, and PM577a's peak sales fall from $250M to $220M on a lower count of diagnosed patients in Europe (about 8,000, not 11,400). The review found nothing countable missing: the next programme has not been dosed, no milestone is due and nothing has been filed since 13 Nov. The gap to the share price is the market pricing what the rules do not count. Model value $0.71 to $0.70 a share; value after costs $0.30 to $0.25.",
+     "sources": [
+      {
+       "title": "Prime Medicine Form 10-Q for the quarter to 30 Sep 2026, filed 12 Nov 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026073392/prme-20260930.htm"
+      },
+      {
+       "title": "Prime Medicine corporate presentation, 10 Nov 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828026072713/nov_2026xcorpxpres.htm"
+      },
+      {
+       "title": "Poujois and others 2018: people managed for Wilson disease in French national insurance data",
+       "url": "https://doi.org/10.1016/j.clinre.2017.05.011"
+      }
+     ]
+    },
+    {
+     "ticker": "INBX",
+     "name": "Inhibrx Biosciences, Inc.",
+     "perShareOld": -5.61,
+     "perShareNew": -5.57,
+     "deltaPerShare": 0.05,
+     "deltaPct": -0.8,
+     "pipelineOldM": -3.6,
+     "pipelineNewM": -2.7,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "ordastobart-hpv-positive-opscc",
+       "drug": "ordastobart",
+       "indication": "First-line recurrent or metastatic HPV-positive oropharyngeal squamous cell carcinoma with PD-L1 CPS 1 or more, with pembrolizumab",
+       "rNPVOldM": -27.2,
+       "rNPVNewM": -26.4,
+       "deltaM": 0.9,
+       "added": false,
+       "inputs": [
+        {
+         "field": "loss of exclusivity",
+         "old": 2041.5,
+         "new": 2042.5
+        }
+       ],
+       "why": "Loss of protection 2041.5 to 2042.5: twelve years from the modelled approval, the rule the other two lines already use.",
+       "sources": [
+        {
+         "title": "Inhibrx Biosciences Form 10-Q for the quarter to 30 Sep 2026, filed 13 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+        },
+        {
+         "title": "Inhibrx Biosciences Form 10-K for 2025, filed 19 Mar 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000006/inbx-20251231.htm"
+        },
+        {
+         "title": "HexAgon-HN trial record, ClinicalTrials.gov NCT06295731",
+         "url": "https://clinicaltrials.gov/study/NCT06295731"
+        }
+       ]
+      }
+     ],
+     "why": "No company news. On 9 Dec 2026 the record had a second, independent review by a different model from the one that first checked it. Yearly spending falls from $90M to $78M (loan interest had been counted in spending and again through the debt), the fundraise is $590M (was $580M) and ordastobart's protection runs to 2042.5 (was 2041.5: twelve years from the modelled approval). The review found nothing large missing: cash, the loan, the share count and the trials match the filings and the registry. The share price has been at this level since November 2025, after the chondrosarcoma result, so the market is paying for what the rules do not count. Model value -$5.61 to -$5.57 a share; value after costs -$23.05 to -$20.68.",
+     "sources": [
+      {
+       "title": "Inhibrx Biosciences Form 10-Q for the quarter to 30 Sep 2026, filed 13 Nov 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm"
+      },
+      {
+       "title": "Inhibrx Biosciences Form 10-K for 2025, filed 19 Mar 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000006/inbx-20251231.htm"
+      },
+      {
+       "title": "HexAgon-HN trial record, ClinicalTrials.gov NCT06295731",
+       "url": "https://clinicaltrials.gov/study/NCT06295731"
+      }
+     ]
+    },
+    {
+     "ticker": "ARQT",
+     "name": "Arcutis Biotherapeutics Inc.",
+     "perShareOld": 30.03,
+     "perShareNew": 30.21,
+     "deltaPerShare": 0.17,
+     "deltaPct": 0.6,
+     "pipelineOldM": 4072.3,
+     "pipelineNewM": 4096.9,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "roflumilast-foam-vitiligo",
+       "drug": "roflumilast foam 0.3%",
+       "indication": "Non-segmental vitiligo",
+       "rNPVOldM": -17,
+       "rNPVNewM": 7.7,
+       "deltaM": 24.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 12,
+         "new": 36
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 35,
+         "new": 75
+        }
+       ],
+       "why": "Met the file's winLooksLike (meaningful F-VASI response and a go decision). Uncontrolled, single-center, pediatric-only data, so the second reader may judge it 'partly positive' (+5 to +10) instead.",
+       "sources": [
+        {
+         "title": "Arcutis 8-K, 8 Dec 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1787306/000162828026077937/arqt-20261208.htm"
+        }
+       ]
+      }
+     ],
+     "why": "On 8 Dec 2026 Arcutis reported its open-label Phase 2 proof-of-concept of ZORYVE foam 0.3% in vitiligo (21 patients aged 5-18, 24 weeks): F-VASI50 42.9% (primary), F-VASI75 28.6%, T-VASI50 33.3%, no serious adverse events; it will seek FDA input and start a registrational program (adults and children) in late 2027 at $30M-$50M. Positive Phase 2 rule: result met the file's bar (clear facial repigmentation, decision to advance), so posApprovalPct moves about halfway toward the Phase 3 base of 60 (12 to 36, within the 25-point cap); the readout catalyst was replaced by the guided late-2027 registrational start (posNextCatalystPct 35 to 75). Peak sales unchanged. Stage text, keyTrial, efficacy, evidenceGaps and nextCatalyst updated.",
+     "sources": [
+      {
+       "title": "Arcutis 8-K, 8 Dec 2026 (vitiligo Phase 2 results)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1787306/000162828026077937/arqt-20261208.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "EIKN",
+     "name": "Eikon Therapeutics, Inc.",
+     "perShareOld": 5.18,
+     "perShareNew": 5.21,
+     "deltaPerShare": 0.02,
+     "deltaPct": 0.4,
+     "pipelineOldM": -180.8,
+     "pipelineNewM": -187.6,
+     "balanceSheetDeltaM": 8,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "eik1003-parp1",
+       "drug": "EIK1003",
+       "indication": "Cancers with faulty homologous recombination repair (breast, ovarian, prostate); no registrational use chosen yet",
+       "rNPVOldM": null,
+       "rNPVNewM": -35.7,
+       "deltaM": -35.7,
+       "added": true,
+       "inputs": [],
+       "why": "New line: a Phase 1 drug given to 166 patients, peak sales $400M at 5% odds of approval, development cost $250M moved out of general spending.",
+       "sources": [
+        {
+         "title": "Eikon Form 10-Q for the quarter to 30 Sep 2026, filed 12 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+        },
+        {
+         "title": "Eikon IPO prospectus, 5 Feb 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526039375/d99350d424b4.htm"
+        },
+        {
+         "title": "Licence agreement for EIK1001 (payment triggers redacted), exhibit 10.8",
+         "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526008888/d903262dex108.htm"
+        }
+       ]
+      },
+      {
+       "id": "eik1001-1l-melanoma",
+       "drug": "EIK1001",
+       "indication": "First-line unresectable or metastatic melanoma, with pembrolizumab",
+       "rNPVOldM": -105.9,
+       "rNPVNewM": -83.7,
+       "deltaM": 22.2,
+       "added": false,
+       "inputs": [
+        {
+         "field": "launch year",
+         "old": 2031.5,
+         "new": 2032
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2037,
+         "new": 2038.5
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 330,
+         "new": 285
+        }
+       ],
+       "why": "Loss of protection 2037.0 to 2038.5, launch 2031.5 to 2032.0, and the licensor payments re-read (remaining development cost $330M to $285M).",
+       "sources": [
+        {
+         "title": "Eikon Form 10-Q for the quarter to 30 Sep 2026, filed 12 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+        },
+        {
+         "title": "Eikon IPO prospectus, 5 Feb 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526039375/d99350d424b4.htm"
+        },
+        {
+         "title": "Licence agreement for EIK1001 (payment triggers redacted), exhibit 10.8",
+         "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526008888/d903262dex108.htm"
+        }
+       ]
+      },
+      {
+       "id": "eik1001-1l-nsclc",
+       "drug": "EIK1001",
+       "indication": "First-line metastatic non-small cell lung cancer, with pembrolizumab and platinum chemotherapy",
+       "rNPVOldM": -74.9,
+       "rNPVNewM": -68.2,
+       "deltaM": 6.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "launch year",
+         "old": 2032.5,
+         "new": 2033
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2037,
+         "new": 2038.5
+        }
+       ],
+       "why": "Loss of protection 2037.0 to 2038.5 and launch 2032.5 to 2033.0; development cost stays $275M on the new reading of the licensor payments.",
+       "sources": [
+        {
+         "title": "Eikon Form 10-Q for the quarter to 30 Sep 2026, filed 12 Nov 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+        },
+        {
+         "title": "Eikon IPO prospectus, 5 Feb 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526039375/d99350d424b4.htm"
+        },
+        {
+         "title": "Licence agreement for EIK1001 (payment triggers redacted), exhibit 10.8",
+         "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526008888/d903262dex108.htm"
+        }
+       ]
+      }
+     ],
+     "why": "No company news. On 9 Dec 2026 the record had a second, independent review by a different model from the one that first checked it. US protection is modelled to mid-2038, not the start of 2037 (no patent expires then). Of the four one-time licensor payments, one is taken as due at the start of the Phase 3 part and three on approval; all at Phase 3 would give $3.82 a share and all on approval $5.80. A line was added for EIK1003, a Phase 1 drug already given to 166 patients. Launches move to 2032.0 and 2033.0, yearly spending is $220M with EIK1003's cost in its own line, the fundraise is $1,350M (was $1,480M) and $8M is counted for a contracted $10M research payment due by mid-2029. Model value $5.18 to $5.21 a share; value after costs $1.59 to $1.74. The read (not cheap on closer look) is unchanged.",
+     "sources": [
+      {
+       "title": "Eikon Form 10-Q for the quarter to 30 Sep 2026, filed 12 Nov 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526456835/eikn-20260930.htm"
+      },
+      {
+       "title": "Eikon IPO prospectus, 5 Feb 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526039375/d99350d424b4.htm"
+      },
+      {
+       "title": "Licence agreement for EIK1001 (payment triggers redacted), exhibit 10.8",
+       "url": "https://www.sec.gov/Archives/edgar/data/1861123/000119312526008888/d903262dex108.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "ALMS",
+     "name": "Alumis Inc.",
+     "perShareOld": 4.92,
+     "perShareNew": 4.92,
+     "deltaPerShare": 0,
+     "deltaPct": 0,
+     "pipelineOldM": 226.9,
+     "pipelineNewM": 226.9,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "envudeucitinib-plaque-psoriasis",
+       "drug": "envudeucitinib",
+       "indication": "Moderate-to-severe plaque psoriasis in adults",
+       "rNPVOldM": 227.5,
+       "rNPVNewM": 227.5,
+       "deltaM": 0,
+       "added": false,
+       "inputs": [
+        {
+         "field": "stage",
+         "old": "Phase 3",
+         "new": "Filed"
+        }
+       ],
+       "why": "NDA submitted (not yet accepted). posApprovalPct left at 85: the rules move odds on readouts and FDA actions, not on a submission. posBaseRatePct is still 58 (the Phase 3 figure).",
+       "sources": [
+        {
+         "title": "Alumis release, 9 Dec 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1847367/000110465926135956/tm2631443d1_ex99-1.htm"
+        }
+       ]
+      }
+     ],
+     "why": "On 9 Dec Alumis announced the US NDA submission for envudeucitinib in plaque psoriasis (Q4 2026; exact date, acceptance and goal date not given). The same 8-K reports a restructuring authorised 8 Dec: about one-third of staff cut, about $9.0M charges mostly paid in H1 2027, a pause of envudeucitinib in interferon-driven diseases and a wind-down of LUMUS Part B. The CFO resigned effective 9 Dec and the CMO leaves 15 Mar 2027. Psoriasis stage Phase 3 to Filed (rule: set Filed when the filing is submitted); the submission catalyst was removed and the day-60 acceptance catalyst moved to Feb 2027. Lupus odds unchanged (a stop for a stated business reason changes nothing; the end-of-Phase 2 FDA meeting is still planned), stageDetail updated. No cash figure given, so market block unchanged.",
+     "sources": [
+      {
+       "title": "Alumis 8-K, 9 Dec 2026 (items 2.05, 5.02, 7.01)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1847367/000110465926135956/tm2631443d1_8k.htm"
+      },
+      {
+       "title": "Alumis release, 9 Dec 2026: US NDA submission and strategic reorganization (exhibit 99.1)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1847367/000110465926135956/tm2631443d1_ex99-1.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -323,6 +323,20 @@ table.grid tr.mech-how > td { padding-top: 0; padding-bottom: 10px; color: var(-
 table.grid tr.tgt-row > td.lead { overflow-wrap: anywhere; }
 table.grid tr.tgt-row.open > td { border-bottom: 0; padding-bottom: 4px; }
 table.grid tr.tgt-row > td .tag { white-space: normal; }
+/* Newness: the score and its label on one line, then the reason in plain words */
+table.grid td.tgt-new { min-width: 200px; max-width: 250px; }
+.tgt-new-parts { font-size: 11px; color: var(--ink-3); }      /* the three parts, precedent+crowding+type; spelled out in the title */
+table.grid.tgt-grid td { max-width: 200px; }                   /* the tracked-drugs table: long lines wrap instead of widening the table */
+table.grid.tgt-grid td.lead { max-width: 220px; }
+table.grid.tgt-grid td.tgt-new { max-width: 250px; }
+table.grid.tgt-grid tr.mech-how > td { max-width: none; }   /* the opened list of other drugs runs the full width */
+.tgt-new-head { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; margin-bottom: 2px; }
+.tgt-new-head .mech-score { margin-bottom: 0; }
+table.grid td .l2.tgt-new-mech { color: var(--ink-2); }
+@media (max-width: 760px) {
+  table.grid td.tgt-new { min-width: 190px; }
+  .mech-bar .seg { flex-wrap: wrap; max-width: 100%; }   /* a row of long choices wraps inside its box instead of running off a phone screen */
+}
 
 /* ---------- registry scan ---------- */
 .reg-find { font: inherit; font-size: 12.5px; color: var(--ink); background: var(--bg); border: 1px solid var(--rule-2); border-radius: var(--r-2); padding: 4px 9px; width: 260px; max-width: 100%; }
