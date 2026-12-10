@@ -9,12 +9,15 @@
  *   node scripts/rnpv-log.mjs --baseline                      record the current build as the baseline (first run, or after a deliberate re-base); no log entry
  *   node scripts/rnpv-log.mjs --log --notes <notes.json>      diff against the baseline, write today's entry, move the baseline to the current build
  *   node scripts/rnpv-log.mjs --check                         print the diff against the baseline and change nothing
- *   options: --date YYYY-MM-DD (default: today, local), --strict (exit 1 when a change has no reason), --dry (print the entry, write nothing)
+ *   options: --date YYYY-MM-DD (default: today, local), --strict (exit 1 when a change has no reason), --dry (print the entry, write nothing),
+ *            --fresh (on a date already logged, take nothing from that date's earlier entry)
  *
  * Run `node scripts/build-data.mjs` first: this reads the built data/*.js, not the sources.
  * Notes file: {"_meta": {"checked": ["TICKER", ...], "summary": "one sentence"},
  *              "TICKER": {"why": "...", "sources": [{"title": "...", "url": "..."}], "assets": {"<asset id>": {"why": "...", "sources": [...]}}}}
- * Running it again on the same date replaces that date's entry and still measures against the state before that date's first run.
+ * Running it again on the same date still measures against the state before that date's first run, and adds to that date's entry: the earlier run's
+ * reasons, sources and checked list are kept for whatever the new notes leave out, so a second run need only explain what it changed itself. A reason
+ * given again for the same company is added after the earlier one ("Later the same day: ..."). --fresh replaces the entry outright.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -147,16 +150,35 @@ if (!has('--log')) { console.error('use --baseline, --log or --check (see the he
 const notes = argOf('--notes') ? readJson(path.resolve(argOf('--notes')), null) : {};
 if (argOf('--notes') && !notes) { console.error(`could not read the notes file ${argOf('--notes')}`); process.exit(1); }
 const meta = (notes && notes._meta) || {};
+// A date that already has an entry (a second run that day, or records changed by hand earlier in the day): what that entry recorded is kept
+// unless these notes say more, because the companies it explained still show as moved and this run's notes do not cover them.
+const log = readJson(LOG, { entries: [] });
+const earlier = has('--fresh') ? null : (log.entries || []).find((e) => e.date === date) || null;
+const earlierCo = new Map(((earlier && earlier.companies) || []).map((c) => [c.ticker, c]));
+const cleanSources = (list) => (Array.isArray(list) ? list.filter((s) => s && s.url) : []);
+const joinText = (was, now) => {
+  const a = String(was || '').trim(), b = String(now || '').trim();
+  if (!a || b.includes(a)) return b || a;
+  if (!b || a.includes(b)) return a;
+  return `${a} Later the same day: ${b}`;
+};
+const joinSources = (was, now) => {
+  const seen = new Set(), out = [];
+  for (const s of [...cleanSources(was), ...cleanSources(now)]) if (!seen.has(s.url)) { seen.add(s.url); out.push(s); }
+  return out;
+};
 const missing = [];
 for (const c of companies) {
   const n = (notes && notes[c.ticker]) || {};
-  c.why = n.why || '';
-  c.sources = Array.isArray(n.sources) ? n.sources.filter((s) => s && s.url) : [];
+  const e = earlierCo.get(c.ticker) || {};
+  c.why = joinText(e.why, n.why);
+  c.sources = joinSources(e.sources, n.sources);
   if (!c.why) missing.push(c.ticker);
   for (const a of c.assets) {
     const an = (n.assets && n.assets[a.id]) || {};
-    a.why = an.why || '';
-    a.sources = Array.isArray(an.sources) ? an.sources.filter((s) => s && s.url) : [];
+    const ea = (e.assets || []).find((x) => x.id === a.id) || {};
+    a.why = joinText(ea.why, an.why);
+    a.sources = joinSources(ea.sources, an.sources);
     if (Math.abs(a.deltaM) >= 0.5 && !a.why && !c.why) missing.push(`${c.ticker}:${a.id}`);
   }
   if (!c.sources.length && !c.assets.some((a) => a.sources.length)) missing.push(`${c.ticker} (no source link)`);
@@ -164,17 +186,17 @@ for (const c of companies) {
 const up = companies.filter((c) => c.deltaPerShare > 0).length, down = companies.filter((c) => c.deltaPerShare < 0).length;
 const entry = {
   date, builtAt: new Date().toISOString(),
-  checked: Array.isArray(meta.checked) ? meta.checked : [],
-  summary: String(meta.summary || ''),
+  checked: [...new Set([...((earlier && earlier.checked) || []), ...(Array.isArray(meta.checked) ? meta.checked : [])])],
+  summary: joinText(earlier && earlier.summary, meta.summary),
   totals: { companies: companies.length, assets: companies.reduce((s, c) => s + c.assets.filter((a) => Math.abs(a.deltaM) >= 0.5).length, 0), up, down },
   companies,
 };
+if (earlier) console.log(`${date} already has an entry: its reasons, sources and checked list are kept where these notes add nothing (--fresh takes nothing from it).`);
 if (missing.length) console.log(`WARNING: a reason or a source link is missing for: ${missing.join(', ')}`);
 printDiff(companies);
 if (has('--dry')) { console.log(JSON.stringify(entry).slice(0, 600) + ' ...'); process.exit(0); }
 if (has('--strict') && missing.length) { console.error('--strict: not written'); process.exit(1); }
 
-const log = readJson(LOG, { entries: [] });
 log.entries = (log.entries || []).filter((e) => e.date !== date).concat(entry).sort((a, b) => (a.date < b.date ? -1 : 1));
 fs.writeFileSync(LOG, JSON.stringify(log, null, 1));
 fs.writeFileSync(BASE, JSON.stringify({ date, state: current, previous: before }));
