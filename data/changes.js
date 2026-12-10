@@ -948,5 +948,28 @@ window.BT.changes = [
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "builtAt": "2026-12-10T14:53:01.721Z",
+  "checked": [
+   "VNDA",
+   "OLMA",
+   "ASND",
+   "MESO",
+   "ABCL",
+   "AVZO",
+   "CELC",
+   "NTLA",
+   "PRLD"
+  ],
+  "summary": "No model value moved on 9 to 10 Dec 2026. Vanda rose 34% on Bausch Health's non-binding $7.00-a-share cash proposal, which this job does not model (left for the owner); Olema's SABCS poster catalysts were closed out with the data in the notes and no change to odds.",
+  "totals": {
+   "companies": 0,
+   "assets": 0,
+   "up": 0,
+   "down": 0
+  },
+  "companies": []
  }
 ];
