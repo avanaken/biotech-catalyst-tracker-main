@@ -343,7 +343,9 @@
     var late = COMPANIES.filter(pricedLate);
     if (late.length) priceTxt += late.length <= 3 ? ' (' + late.map(function (c) { return c.ticker + ' at ' + fmtDate(c.market.priceDate); }).join(', ') + ')' : ' (' + late.length + ' companies at a later close)';
     if (LIVE.on) priceTxt = (LIVE.count < COMPANIES.length ? 'live prices for ' + LIVE.count + ' of ' + COMPANIES.length : 'prices live') + ', fetched ' + LIVE.at;
-    add(el, [h('span', { class: 'dot' + (LIVE.on ? ' live' : '') }), 'Research as of ' + fmtDate(META.asOf) + ' · ' + priceTxt]);
+    // The daily update (scripts/rnpv-daily-prompt.md) reads each evening's news after the research date: its last logged day is shown.
+    var lastNews = (BT.changes || []).reduce(function (m, e) { return e && e.date > m ? e.date : m; }, '');
+    add(el, [h('span', { class: 'dot' + (LIVE.on ? ' live' : '') }), 'Research as of ' + fmtDate(META.asOf) + (lastNews ? ' · news read to ' + fmtDate(lastNews) : '') + ' · ' + priceTxt]);
     if (LIVE.on && LIVE.source) el.title = 'Live prices: ' + LIVE.source; else el.removeAttribute('title');
   }
 
@@ -1365,6 +1367,8 @@
       h('p', { text: 'The other drugs on a target come from three places: the tracker itself; active company trials on ClinicalTrials.gov; and Open Targets\' record of drugs by mechanism, which is curated and lags new drugs. A drug in a trial is tied to a gene in one of three ways: its trial record states the target, read with the registry scan\'s rules (about one drug in six); Open Targets has the drug under the same name with a mechanism; or the opening sentence of the drug\'s own description in a trial record names the gene beside a word such as inhibitor or targeting. A target name that several genes go by is matched only through a short hand-kept list. A further hand-kept list ties a few dozen well-known drugs to their gene where the records say nothing a rule can read, and takes off readings known to be wrong. The lists are therefore a floor, not a census: a rival that states no target in its records, and that nobody has added by hand, is missing.' }),
       h('p', { text: 'Approved on the target counts the medicines Open Targets records as approved on the same gene in the same direction, in any disease, including ones later withdrawn. Open Targets ties an enzyme replacement to no gene and can lag a new approval by a release or more, so a short hand-kept list adds the approved medicines it misses. None means the target is unproven in people as far as those two sources go.' }),
       h('p', { text: 'Results due elsewhere lists the Phase 2 and later trials of those other drugs by primary completion date, for two years ahead. A date in the last six months is kept while the registry still lists the trial as active, because the result may not be out; the page says the date has passed. Each drug gets a row for its nearest trial and one more for each later trial that is the first in a tracked drug\'s disease. A company\'s own drug under another name is left out. A result is taken to read through to a tracked drug only when the two push the gene the same way, as far as the records say, and never from a drug that merely uses the protein as an address to one that changes what it does. A row is marked same disease when the trial\'s condition is the tracked drug\'s disease, a form of it or the disease it is a form of, and unproven target when no approved medicine acts on the gene that way. The view opens on the most telling rows: those with an unproven target, and those in the same disease on a target with fewer than ' + TGT_CROWDED + ' approved medicines, which leaves out the crowded targets where one more result changes little. At other companies runs the genetics check on the registry\'s drugs, matching each trial\'s condition to a disease by name, and keeps those with strong or supported evidence.' }),
+      h('p', { text: 'Newness ranks the tracked drugs by how new their target is, from 0 to 100, from the facts above and nothing else. Precedent, up to 60 points: 60 if no approved medicine acts on the target the same way and no other drug doing so has reached Phase 3 (First on its target); 45 if none is approved but another has reached Phase 3 or been filed (First, with a rival close); 20 if approved medicines act on it the same way, but not in this disease (Proven target, new disease); 0 if one does in this disease or a closely related one (Follow-on). Crowding, up to 20: other drugs in company trials or on the tracker that act on the target the same way, each drug counted once however many diseases it is tried in: none 20, one 14, two or three 8, four to six 3, more 0. Type, up to 20: 20 if no approved medicine of any kind acts on the target, 12 if approved ones do but none of this drug\'s broad type (small molecule, antibody, antibody-drug conjugate, protein, oligonucleotide, gene therapy, cell therapy, radiopharmaceutical and so on), 0 if one of the same type is approved, and 6 if the type of the approved ones is not on file. A drug that acts on several genes is scored on the newest of them, and its reason says so. Drugs with no human gene target on file are not ranked and come last. Many drugs share the top score of 100, most of them gene or enzyme replacements for single-gene diseases, first on their gene almost by construction; drugs level on the score keep the genetic-support order.' }),
+      h('p', { text: 'The facts come in full from the scan: for each gene, every approved medicine by the way it acts, with its type and the diseases Open Targets records it as approved in, and the other molecules at Phase 3. An approved medicine counts as being in the same disease when one of its approved diseases is the drug\'s own disease, a form of it or the next broader disease in Open Targets\' disease tree; or when the disease names share a word that names a particular disease; or when the tracker\'s own research on the drug (its indication, competition, results, and its category\'s standard of care and approved drugs) names the medicine. Each part has limits. Open Targets\' record of approvals lags: in a check of 30 drugs called Proven target, new disease, 6 were wrong (one of them borderline), mostly because a newer approval in the same disease, such as a KRAS inhibitor in colorectal cancer, was not yet in the record. Open Targets does not tell a bispecific from another antibody, or a peptide from a protein, so those count as the same type; the few approved medicines it gives no type are typed from the stem of their name. And a new target is not always new biology: zilebesiran acts on AGT, the source of angiotensin, which no approved medicine targets, yet blood-pressure medicines already act further down the same pathway. Where the research model of the New mechanisms list has judged the same drug, its label and its novelty score from 1 to 5 are shown beside the score; they are not part of it.' }),
       h('p', { text: 'Limits: the check is one gene against one disease. It does not test whether the drug pushes the gene in the direction the genetics favours, and it gives no credit for support on a partner in the same pathway, such as the receptor when the drug binds its ligand, or for evidence filed under a measurement instead of a disease. So an inhibitor of a gene whose loss raises the risk of a cancer still shows support, and a drug such as an INHBE silencer, whose genetic case rests on body-fat distribution, shows none. A trial\'s condition is matched to a disease by name or synonym, and some are matched loosely or not at all. Completion dates are the sponsors\' own estimates. The scores are Open Targets\' own and move with its releases' + (has(TGT.openTargets) ? ' (release ' + TGT.openTargets + ', read ' + fmtDate(TGT.asOf) + ')' : '') + '. Nothing in the view feeds an rNPV.' }))));
     var AIM = BT.ai || {};
     if ((AIM.criteria || []).length) root.appendChild(section('AI biotechs', null, h('div', { class: 'prose' },
@@ -2362,7 +2366,7 @@
   var TGT_HOW = { described: 'its trial record describes it so', ot: 'by Open Targets\' record of the drug', hand: 'tied to the gene by hand' };
   var TGT_PAPER = 'https://doi.org/10.1038/s41586-024-07316-0';
   var TGT_LIMIT = 80;
-  var tgtState = { list: 'tracked', show: 'all', stage: 'all', when: 'ahead', find: '', all: false, open: {}, timer: null };
+  var tgtState = { list: 'tracked', show: 'all', stage: 'all', when: 'ahead', order: 'genetics', find: '', all: false, open: {}, timer: null };
   function tgtMonth(s) {
     var m = String(s || '').match(/^(\d{4})-(\d{2})/);
     return m ? MONTHS[+m[2] - 1] + ' ' + m[1] : String(s || '');
@@ -2405,6 +2409,164 @@
     var ok = function (x) { return unp.indexOf(x) >= 0 || (same.indexOf(x) >= 0 && few.indexOf(x) >= 0); };   // few: the least crowded gene the two share has fewer than TGT_CROWDED approved medicines
     return id ? ok(id) : (e.to || []).some(ok);
   }
+
+  // ---------- Newness: how new each tracked drug's target is, worked out from the facts on file and nothing else ----------
+  // Three parts. Precedent (0 to 60): is an approved medicine already acting on the gene the same way, and if so in this disease or only in
+  // others; short of approval, has another drug acting on it the same way reached Phase 3. Crowding (0 to 20): how many other drugs in trials act
+  // on the gene the same way, each drug counted once however many diseases it is tried in. Type (0 to 20): is a medicine of the same broad type
+  // approved on the gene, whichever way it acts. A drug acting on several genes through their function is scored on the newest of them.
+  // The research model's judgment in mechanisms.json is shown beside the score and never enters it.
+  var TGT_NEW = {
+    precedent: { first: 60, rival: 45, proven: 20, follow: 0 },
+    crowd: [[0, 20], [1, 14], [3, 8], [6, 3]],          // up to this many other drugs in trials: these points; more than the last: none
+    type: { none: 20, other: 12, unclear: 6, same: 0 }  // unclear: approved medicines are on the gene but the type of some is not on file
+  };
+  var TGT_NEW_LABEL = { first: 'First on its target', rival: 'First, with a rival close', proven: 'Proven target, new disease', follow: 'Follow-on' };
+  var TGT_NEW_TAG = { first: 'v-best', rival: 'v-diff', proven: 'v-comp', follow: 'v-early' };
+  var TGT_ORDER = { genetics: 'Genetic support', newest: 'Newest first', newsup: 'New and supported' };
+  // A tracked drug's broad type, from the modality in its record, and which of Open Targets' types (t in a known drug) count as the same.
+  // Open Targets files bispecifics with antibodies and peptides with proteins, so those pairs count as the same type: the safe side.
+  var TGT_KIND = { small: ['small molecule', ['sm']], antibody: ['antibody', ['ab']], bispecific: ['bispecific antibody', ['ab']], adc: ['antibody-drug conjugate', ['adc']],
+    protein: ['protein', ['pr']], peptide: ['peptide', ['pr']], oligo: ['oligonucleotide', ['ol']], gene: ['gene therapy', ['ge']], editing: ['gene-editing medicine', ['ge']],
+    cell: ['cell therapy', ['ce']], cellgene: ['cell or gene therapy', ['ce', 'ge']], radio: ['radiopharmaceutical', ['radio']], vaccine: ['vaccine', ['va']] };
+  function tgtKindOf(mod) {
+    var m = String(mod || '').toLowerCase();
+    if (/conjugate|toxin|mmae/.test(m)) return 'adc';
+    if (/radio/.test(m)) return 'radio';
+    if (/gene editing|prime edit|base edit|crispr/.test(m)) return 'editing';
+    if (/bispecific|t[- ]cell engager/.test(m)) return 'bispecific';
+    if (/antibod/.test(m)) return 'antibody';
+    if (/cell or gene/.test(m)) return 'cellgene';
+    if (/gene therapy/.test(m)) return 'gene';
+    if (/cell therapy|\bcar[- ]?t\b/.test(m)) return 'cell';
+    if (/sirna|antisense|oligonucleotide/.test(m)) return 'oligo';
+    if (/vaccine/.test(m)) return 'vaccine';
+    if (/peptide/.test(m)) return 'peptide';
+    if (/protein|enzyme/.test(m)) return 'protein';
+    if (/small molecule/.test(m)) return 'small';
+    return '';
+  }
+  // An approved medicine's type: a radioligand by its name (Open Targets files most as small molecules), otherwise Open Targets' own (t in ap).
+  // Last resort, for a medicine with no type on file (most are ones added by hand in targets-map.json): the stem of its international name
+  // (-mab an antibody, -siran an oligonucleotide and so on); a plain one-word name with no biologic stem is taken as a small molecule.
+  function tgtApKind(k) {
+    if (/lutetium|actinium|radium|yttrium|samarium|strontium|iodine i|\blu[- ]?177|177lu|225ac/i.test(k.n)) return 'radio';
+    return k.t || tgtStemKind(k.n);
+  }
+  function tgtStemKind(name) {
+    var n = String(name || '').toLowerCase();
+    if (/vedotin|deruxtecan|emtansine|govitecan|ozogamicin|mafodotin|tesirine|soravtansine|duocarmazine/.test(n)) return 'adc';
+    if (/mab\b/.test(n)) return 'ab';
+    if (/(?:rsen|siran|sen)\b/.test(n)) return 'ol';
+    if (/(?:vec|gene \w+)\b/.test(n)) return 'ge';
+    if (/cel\b/.test(n)) return 'ce';
+    if (/(?:cept|ase|alfa|beta|leukin|ermin|globulin|fusp|tide|relin|pressin|tocin)\b|insulin|interferon|toxin|pegol/.test(n)) return 'pr';
+    return /^[a-z]+(?: (?:hydrochloride|sodium|potassium|calcium|mesylate|maleate|citrate|tartrate|besylate|fumarate|succinate|acetate|bromide|sulfate|phosphate|anhydrous))?$/.test(n) ? 'sm' : '';
+  }
+  // Whether the tracker's own research on the drug names an approved medicine: the line's indication, competition and results, and its
+  // category's standard of care and approved drugs (the record's comparator list is not published to the page; the category carries the same names).
+  // The drug's own name is left out, so that an approved form of the same molecule does not count by its name alone.
+  var TGT_NAME_STOP = { human: 1, recombinant: 1, insulin: 1, sodium: 1, hydrochloride: 1 };
+  function tgtNamedIn(name, a) {
+    var cat = catById[a.categoryId] || {};
+    var approvedInCat = (cat.drugs || []).filter(function (x) { return /approv|market/i.test(x.status || ''); }).map(function (x) { return x.drug + ' ' + (x.brand || ''); });
+    var text = [a.indication, a.competition, (a.clinical || {}).efficacy, cat.standardOfCare].concat(approvedInCat).join(' ').toLowerCase(), own = String(a.drug || '').toLowerCase();
+    var full = String(name || '').toLowerCase(), first = full.split(/[\s,]+/)[0];
+    var hit = function (w) { return w.length >= 5 && !TGT_NAME_STOP[w] && own.indexOf(w) < 0 && new RegExp('(^|[^a-z])' + w.replace(/[^a-z0-9 ]/g, '.') + '([^a-z]|$)').test(text); };
+    return hit(full) || (first.length >= 6 && hit(first));
+  }
+  // Same disease or a closely related one, by the words of the disease names: a rough test (see the Method page). Words that name no disease
+  // in particular do not count, so "breast cancer" and "lung cancer" do not match, while "hypoparathyroidism" and "familial hypoparathyroidism" do.
+  var TGT_DZ_STOP = {};
+  ('disease disorder syndrome cancer carcinoma neoplasm tumor tumour malignant malignancy type chronic acute primary secondary adult child childhood pediatric ' +
+    'the and with due associated related cell solid advanced metastatic severe moderate mild familial hereditary congenital idiopathic inherited deficiency ' +
+    'infection symptom abnormal abnormality level increased decreased high low early late stage refractory relapsed recurrent resistant positive negative ' +
+    'autosomal dominant recessive form onset patient system human genetic rare progressive failure insufficiency inflammatory inflammation dysfunction function ' +
+    'non small large body induced other unspecified').split(' ').forEach(function (w) { TGT_DZ_STOP[w] = 1; });
+  function tgtWords(s) {
+    return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').split(' ').map(function (w) { return w.length > 4 && /s$/.test(w) && !/ss$/.test(w) ? w.slice(0, -1) : w; })
+      .filter(function (w) { return w.length >= 3 && !TGT_DZ_STOP[w]; });
+  }
+  function tgtSameDz(names, d) {
+    var mine = {};
+    tgtWords((d.disease || '') + ' ' + (d.note || '')).forEach(function (w) { mine[w] = 1; });
+    return (names || []).some(function (n) { return tgtWords(n).some(function (w) { return mine[w]; }); });
+  }
+  function tgtDir(act) { return act === 'block' || act === 'lower' ? 'd' : act === 'activate' || act === 'replace' ? 'u' : 'q'; }
+  function tgtNorm(s) { return String(s || '').toLowerCase().replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9]+/g, ''); }
+  var TGT_NUM = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
+  function tgtCount(n, one, many) { return (n < TGT_NUM.length ? TGT_NUM[n] : String(n)) + ' ' + (n === 1 ? one : many); }
+  function tgtCap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  var tgtById = null, tgtMech = null;
+  function tgtNewness(d, a) {
+    if (!tgtById) {
+      tgtById = {}; TGT.drugs.forEach(function (x) { tgtById[x.id] = x; });
+      tgtMech = {}; (MECH.entries || []).forEach(function (e) { (e.assets || []).forEach(function (id) { tgtMech[e.ticker + ':' + id] = e; }); });
+    }
+    var mech = tgtMech[d.id] || null;
+    var genes = (d.targets || []).filter(function (t) { return t.role === 'driver' || t.role === 'antigen'; });
+    if (!genes.length) return { score: null, mech: mech, why: 'Not ranked: no human gene target on file.' };
+    var kind = tgtKindOf(a.modality), own = tgtNorm(a.drug), sd = d.sd || {};
+    var best = null;
+    genes.forEach(function (t) {
+      // the scan's full record for the gene: approved medicines by the way they act (ap) and other molecules at Phase 3 (p3)
+      var T = TGT.targets[t.s] || {}, ap = T.ap || {}, p3 = T.p3 || {}, way = t.role === 'antigen' ? 'any' : tgtDir(t.act);
+      var pick = function (byWay) { return way === 'any' || way === 'q' ? [].concat(byWay.d || [], byWay.u || [], byWay.q || []) : [].concat(byWay[way] || [], byWay.q || []); };
+      var appr = [].concat(ap.d || [], ap.u || [], ap.q || []), same = pick(ap);
+      var nSame = same.length, nOther = appr.length - same.length;
+      // other drugs in trials acting on the gene the same way, by name, so that one drug tried in several diseases counts once
+      var rivals = {}, late = [];
+      (T.tracked || []).forEach(function (id) {
+        var x = id !== d.id ? tgtAsset(id) : null, nm = x ? tgtNorm(x.a.drug) : '';
+        if (!x || nm === own) return;
+        var ot = ((tgtById[id] || {}).targets || []).filter(function (y) { return y.s === t.s; })[0];
+        if (ot && t.role !== 'antigen' && ot.role !== 'antigen' && tgtDir(t.act) !== 'q' && tgtDir(ot.act) !== 'q' && tgtDir(t.act) !== tgtDir(ot.act)) return;
+        rivals[nm] = 1;
+        if (x.a.stage === 'Phase 3' || x.a.stage === 'Filed') late.push(x.a.drug);
+      });
+      (T.outside || []).forEach(function (o) {
+        var nm = tgtNorm(o.name);
+        if ((o.ticker && o.ticker === d.ticker) || nm === own || !tgtFits(t, o.k)) return;
+        rivals[nm] = 1;
+        if (o.phaseLabel === 'Phase 3' || o.phaseLabel === 'Phase 2/3') late.push(o.name);
+      });
+      var nRivals = Object.keys(rivals).length + Math.max(0, (T.nOutside || 0) - (T.outside || []).length);   // past the 15 listed, direction unknown: counted
+      pick(p3).forEach(function (nm) { if (tgtNorm(nm) !== own && late.indexOf(nm) < 0) late.push(nm); });
+      // Same disease: the disease tree says so (sd, from the scan), or the words of the medicine's diseases match, or the tracker's research on
+      // this drug names the medicine. A medicine with no disease on file cannot be placed.
+      var inTree = {}; (sd[t.s] || []).forEach(function (nm) { inTree[nm] = 1; });
+      var withDz = same.filter(function (k) { return (k.dz || []).length || inTree[k.n]; });
+      var inDz = same.filter(function (k) { return inTree[k.n] || tgtSameDz(k.dz, d) || tgtNamedIn(k.n, a); });
+      var step = !nSame ? (late.length ? 'rival' : 'first') : inDz.length || !withDz.length ? 'follow' : 'proven';
+      var crowd = 0;
+      for (var i = 0; i < TGT_NEW.crowd.length; i++) if (nRivals <= TGT_NEW.crowd[i][0]) { crowd = TGT_NEW.crowd[i][1]; break; }
+      // the type part: any approved medicine on the gene, whichever way it acts
+      var kinds = appr.map(tgtApKind).filter(Boolean), stem = appr.some(function (k) { return !k.t; });
+      var typeStep = !appr.length ? 'none' : !kind || !kinds.length ? 'unclear' : kinds.some(function (x) { return TGT_KIND[kind][1].indexOf(x) >= 0; }) ? 'same' : 'other';
+      var c = { t: t, step: step, prec: TGT_NEW.precedent[step], crowd: crowd, type: TGT_NEW.type[typeStep], typeStep: typeStep, nSame: nSame, nOther: nOther, late: late, nRivals: nRivals,
+        same: same, inDz: inDz, unknownDz: !inDz.length && !withDz.length, stem: stem && typeStep !== 'none' };
+      c.score = c.prec + c.crowd + c.type;
+      if (!best || c.prec > best.prec || (c.prec === best.prec && (c.crowd > best.crowd || (c.crowd === best.crowd && c.type > best.type)))) best = c;
+    });
+    var b = best, g = b.t.s;
+    var act = b.t.role === 'antigen' ? 'act on' : ({ block: 'block', lower: 'lower', activate: 'activate', replace: 'replace', kill: 'aim at' })[b.t.act] || 'act on';
+    var acts = act.replace(/^(\w+)/, function (v) { return v + 's'; });
+    var names = function (list) { return list.length ? ' (' + list.slice(0, 2).map(function (k) { return k.n; }).join(', ') + (list.length > 2 ? ' and others' : '') + ')' : ''; };
+    var why = [];
+    if (genes.length > 1) why.push('Scored on ' + g + ', the newest of its ' + genes.length + ' targets.');
+    if (b.step === 'first') why.push('No approved medicine ' + acts + ' ' + g + (b.nOther ? ' (' + tgtCount(b.nOther, 'approved one acts', 'approved ones act') + ' on it the other way)' : '') + ', and no other drug doing so has reached Phase 3.');
+    else if (b.step === 'rival') why.push('No approved medicine ' + acts + ' ' + g + ' yet, but ' + b.late[0] + (b.late.length > 1 ? ' and ' + (b.late.length - 1) + ' more have' : ' has') + ' reached Phase 3.');
+    else if (b.step === 'proven') why.push(tgtCap(tgtCount(b.nSame, 'approved medicine already ' + acts, 'approved medicines already ' + act)) + ' ' + g + names(b.same) + ', but not in this disease as far as the record shows.');
+    else if (b.unknownDz) why.push(tgtCap(tgtCount(b.nSame, 'approved medicine already ' + acts, 'approved medicines already ' + act)) + ' ' + g + '; their diseases are not on file, so it counts as a follow-on.');
+    else why.push(tgtCap(tgtCount(b.nSame, 'approved medicine already ' + acts, 'approved medicines already ' + act)) + ' ' + g + ' in the same or a related disease' + names(b.inDz) + '.');
+    why.push(b.nRivals ? tgtCap(tgtCount(b.nRivals, 'other drug in trials does', 'other drugs in trials do')) + ' the same.' : 'No other drug in trials does the same.');
+    if (b.typeStep === 'other') why.push('None of the approved ones is ' + (/^[aeio]/.test(TGT_KIND[kind][0]) ? 'an ' : 'a ') + TGT_KIND[kind][0] + '.');
+    else if (b.typeStep === 'same' && !b.nSame) why.push('An approved medicine of the same type acts on it the other way.');
+    else if (b.typeStep === 'unclear') why.push(kind ? 'The type of the approved ones is not on file.' : 'The drug\'s own type is not one of the broad types.');
+    var lvl = tgtLevel(d.genetics);
+    if (lvl !== 'na') why.push('Human genetics: ' + TGT_LEVEL[lvl].toLowerCase() + '.');
+    return { score: b.score, step: b.step, label: TGT_NEW_LABEL[b.step], gene: g, parts: [b.prec, b.crowd, b.type], mech: mech, why: why.join(' '), stem: b.stem };
+  }
   function tgtRows() {
     var dueTo = {};
     (TGT.due || []).forEach(function (e) { (e.to || []).forEach(function (id) { (dueTo[id] = dueTo[id] || []).push(e); }); });   // already in date order
@@ -2432,12 +2594,27 @@
       var telling = (dueTo[d.id] || []).filter(function (e) { return tgtTelling(e, d.id); });
       var next = telling.filter(function (e) { return !e.past; })[0] || telling[0] || null;      // one still to come before one whose date has passed
       var lvl = tgtLevel(d.genetics);
-      return { d: d, c: c, a: a, lvl: lvl, genes: genes, tracked: Object.keys(tracked), outside: outside, known: known, nOut: nOut, nKnown: nKnown, next: next, odds: v && isNum(v.loa) ? v.loa * 100 : null,
+      return { d: d, c: c, a: a, lvl: lvl, genes: genes, tracked: Object.keys(tracked), outside: outside, known: known, nOut: nOut, nKnown: nKnown, next: next, odds: v && isNum(v.loa) ? v.loa * 100 : null, nw: tgtNewness(d, a),
         support: lvl === 'strong' || lvl === 'supported' || lvl === 'tumour', unproven: !(d.approved && d.approved.n), stage: a.stage === 'Phase 3' || a.stage === 'Filed' ? 'late' : a.stage === 'Phase 2' ? 'mid' : 'early',
         hay: [a.drug, a.codes, c.name, c.ticker, d.disease, a.indication].concat((d.targets || []).map(function (t) { return t.s; })).join(' ').toLowerCase() };
     }).filter(Boolean).sort(function (x, y) {
       return TGT_RANK[y.lvl] - TGT_RANK[x.lvl] || (y.unproven - x.unproven) || (y.d.genetics.score || 0) - (x.d.genetics.score || 0) || (x.a.drug < y.a.drug ? -1 : 1);
-    });
+    }).map(function (r, i) { r.gi = i; return r; });
+  }
+  // The other two orders of the list: by Newness, a drug not ranked last; or drugs with genetic support first and by Newness within them.
+  // Ties keep the genetics order.
+  function tgtOrder(list) {
+    if (tgtState.order === 'genetics') return list;
+    var sc = function (r) { return r.nw.score == null ? -1 : r.nw.score; };
+    return list.slice().sort(function (x, y) { return (tgtState.order === 'newsup' ? y.support - x.support : 0) || sc(y) - sc(x) || x.gi - y.gi; });
+  }
+  function tgtNewCell(nw) {
+    if (nw.score == null) return [h('div', { class: 'l1 muted', text: 'Not ranked' }), h('div', { class: 'l2', text: 'No human gene target on file' })];
+    var parts = 'Precedent ' + nw.parts[0] + ' of 60 · crowding ' + nw.parts[1] + ' of 20 · type ' + nw.parts[2] + ' of 20';
+    return [h('div', { class: 'tgt-new-head', title: parts }, h('span', { class: 'num mech-score', text: String(nw.score) }),
+        h('span', { class: 'num tgt-new-parts', 'aria-label': parts, text: nw.parts.join('+') }), h('span', { class: 'tag ' + TGT_NEW_TAG[nw.step], text: nw.label })),
+      h('div', { class: 'l2', text: nw.why }),
+      nw.mech ? h('div', { class: 'l2 tgt-new-mech', text: 'Research model: ' + (MECH_KIND[nw.mech.kind] || nw.mech.kind) + ', novelty ' + nw.mech.scores.novelty + ' of 5' }) : null];
   }
   function viewTargets() {
     var rows = tgtRows(), leads = TGT.leads || [], due = TGT.due || [], root = h('div');
@@ -2496,7 +2673,10 @@
       mode === 'due' ? segOf('When', 'when', [['ahead', 'Still to come (' + dn.wAhead + ')'], ['past', 'Date passed (' + dn.wPast + ')']]) : null,
       mode === 'due' ? segOf('Stage', 'stage', [['all', 'All'], ['mid', 'Phase 2'], ['late', 'Phase 3']])
         : segOf('Stage', 'stage', [['all', 'All'], ['early', 'Phase 1'], ['mid', 'Phase 2'], ['late', mode === 'leads' ? 'Phase 3' : 'Phase 3 or filed']]),
+      mode === 'tracked' ? segOf('Order', 'order', Object.keys(TGT_ORDER).map(function (k) { return [k, TGT_ORDER[k]]; })) : null,
       h('span', null, find)));
+    if (mode === 'tracked' && tgtState.order !== 'genetics') root.appendChild(h('p', { class: 'note', text: 'Newness, 0 to 100, is worked out from the facts on file: whether an approved medicine already acts on the target the same way (up to 60), how many other drugs in trials do (up to 20), and whether a medicine of the same type is approved on it (up to 20). ' +
+      (tgtState.order === 'newsup' ? 'Drugs with genetic support (strong, supported or tumour genetics) come first. ' : '') + 'A new target is not always new biology. Most of the drugs at 100 replace a missing gene or enzyme in a single-gene disease, which makes them first on their gene almost by construction; drugs level on the score keep the genetic-support order. The research model\'s own view, where it has one, is shown beside the score and is not part of it.' }));
     if (mode === 'due') root.appendChild(h('p', { class: 'note', text: 'Most telling: no approved medicine acts on the shared target the same way, or the trial is in a tracked drug\'s own disease and the target has fewer than ' + TGT_CROWDED + ' approved medicines. A row is one trial: a drug\'s nearest, and any later one that is the first in a tracked drug\'s disease.' +
       (whenPast ? ' Date passed: the trial\'s primary completion date fell in the last six months and the registry still lists it as active, so its result may be awaited or may already have been announced. Check before relying on a row.' : '') }));
     var q = tgtState.find.trim().toLowerCase();
@@ -2509,16 +2689,19 @@
     var moreOf = function (shown) {
       return shown.length > TGT_LIMIT ? h('p', null, h('button', { type: 'button', class: 'linkish', 'data-fk': 'tgt-more', text: tgtState.all ? 'Show the first ' + TGT_LIMIT : 'Show all ' + shown.length, onclick: function () { tgtState.all = !tgtState.all; again(); } })) : null;
     };
-    var tableOf = function (shown, heads, tb) {
+    var tableOf = function (shown, heads, tb, cls) {
       if (!shown.length) { root.appendChild(h('p', { class: 'empty', text: 'Nothing on the list matches.' })); return; }
-      root.appendChild(h('div', { class: 'table-wrap' }, h('table', { class: 'grid' }, h('thead', null, h('tr', null, heads.map(function (x) { return h('th', null, tipSpan(x[0], x[1])); }))), tb)));
+      root.appendChild(h('div', { class: 'table-wrap' }, h('table', { class: 'grid' + (cls ? ' ' + cls : '') }, h('thead', null, h('tr', null, heads.map(function (x) { return h('th', null, tipSpan(x[0], x[1])); }))), tb)));
       var more = moreOf(shown);
       if (more) root.appendChild(more);
     };
     var tb = h('tbody'), shown;
 
+    // In a Newness order the Newness column comes straight after Drug, so that on a phone the score shows without scrolling sideways.
+    var newFirst = tgtState.order !== 'genetics';
+    var placeNew = function (cells) { if (newFirst) cells.splice(1, 0, cells.splice(3, 1)[0]); return cells; };
     if (mode === 'tracked') {
-      shown = rows.filter(function (r) {
+      shown = tgtOrder(rows).filter(function (r) {
         if (tgtState.show === 'support' && !r.support) return false;
         if (tgtState.show === 'unproven' && !(r.support && r.unproven)) return false;
         if (tgtState.show === 'shared' && !(r.tracked.length || r.nOut)) return false;
@@ -2535,7 +2718,7 @@
         if (r.nOut) others.push(r.nOut + ' in company trials');
         if (r.nKnown) others.push(r.nKnown + ' more on record');
         var open = !!tgtState.open[d.id];
-        tb.appendChild(h('tr', { class: 'tgt-row' + (open ? ' open' : '') },
+        tb.appendChild(h('tr', { class: 'tgt-row' + (open ? ' open' : '') }, placeNew([
           h('td', { class: 'lead' },
             h('div', { class: 'l1' }, h('a', { href: '#/company/' + encodeURIComponent(d.ticker) + '/' + encodeURIComponent(d.asset), text: a.drug })),
             h('div', { class: 'l2' }, clip(r.c.name, 40), ' ', tickOf(d.ticker)),
@@ -2547,13 +2730,14 @@
             has(d.note) ? h('div', { class: 'l2', title: d.note, text: clip(d.note, 70) }) : null),
           h('td', null, tgtGenetics(g, T0),
             (d.geneticsAlso || []).filter(function (x) { return TGT_RANK[x.level] >= 3; }).map(function (x) { return h('div', { class: 'l2', text: 'Also ' + x.gene + ': ' + TGT_LEVEL[x.level].toLowerCase() }); })),
+          h('td', { class: 'tgt-new' }, tgtNewCell(r.nw)),
           h('td', null, r.genes.length ? approvedCell(d.approved ? d.approved.n : 0, d.approved ? d.approved.names : []) : h('span', { class: 'muted', text: '–' })),
           h('td', null, others.length ? [h('div', { class: 'l1', text: others.join(' · ') }),
             h('button', { type: 'button', class: 'linkish', 'data-fk': 'tgt-open:' + d.id, 'aria-expanded': String(open), text: open ? 'Hide them' : 'Show them', onclick: function () { tgtState.open[d.id] = !open; again(); } })]
             : h('span', { class: 'muted', text: r.genes.length ? 'None found' : '–' })),
           h('td', null, r.next ? [h('div', { class: 'l1', text: tgtMonth(r.next.pcd) + (r.next.past ? ', date passed' : '') }), h('div', { class: 'l2', title: r.next.sponsor, text: clip(r.next.name + ', ' + r.next.sponsor, 44) }),
             h('div', { class: 'l2', text: (r.next.same || []).indexOf(d.id) >= 0 ? 'In the same disease' : 'On a target with no approved medicine' })] : h('span', { class: 'muted', text: '–' })),
-          h('td', null, h('div', null, stageChip(a.stage)), isNum(r.odds) ? h('div', { class: 'l2', text: 'Odds of approval in the model: ' + fmtPct(r.odds) }) : null)));
+          h('td', null, h('div', null, stageChip(a.stage)), isNum(r.odds) ? h('div', { class: 'l2', text: 'Odds of approval in the model: ' + fmtPct(r.odds) }) : null)])));
         if (open) {
           var lines = [];
           r.tracked.forEach(function (id) {
@@ -2570,17 +2754,18 @@
             lines.push(h('li', null, k.name + ' · ' + k.stage + ((k.dz || []).length ? ' · ' + clip(k.dz.join('; '), 60) : '') + (x.fits ? '' : ' · acts on it the other way') + (k.many ? ' · acts on several targets' : '') + ' · on record at Open Targets'));
           });
           var note = r.nOut > r.outside.length || r.nKnown > r.known.length ? h('p', { class: 'l2', text: 'The first ' + r.outside.length + ' of ' + r.nOut + ' in company trials and ' + r.known.length + ' of ' + r.nKnown + ' on record are shown, furthest along first.' }) : null;
-          tb.appendChild(h('tr', { class: 'mech-how' }, h('td', { colspan: '7' }, h('ul', { class: 'list' }, lines), note)));
+          tb.appendChild(h('tr', { class: 'mech-how' }, h('td', { colspan: '8' }, h('ul', { class: 'list' }, lines), note)));
         }
       });
-      tableOf(shown, [
+      tableOf(shown, placeNew([
         ['Drug', 'The drug, its company and the disease the check was run for: the lead use in the tracker\'s record.'],
         ['Target', 'The gene whose product the drug acts on, and how. Assigned from the tracker\'s record by two independent passes that were then compared; the gene name is the standard symbol.'],
         ['Human genetics', 'Open Targets\' direct evidence that the gene is tied to this disease or one of its forms, from population studies (GWAS), rare-variant studies and rare-disease genetics (ClinVar, Orphanet and others). Strong: 0.6 or more on its scale of 0 to 1. Supported: 0.3 or more. Tumour genetics: short of that, but a known cancer gene in this tumour (Cancer Gene Census, IntOGen), 0.3 or more. Broader disease only: 0.3 or more on the next wider disease. Weak: under 0.3.'],
+        ['Newness', 'How new the drug\'s target is, 0 to 100, from facts on file only. Precedent, up to 60: 60 if no approved medicine acts on the target the same way and no other drug doing so has reached Phase 3; 45 if one has reached Phase 3 or been filed; 20 if approved medicines act on it the same way but not in this disease as far as the record shows; 0 if they do in this disease. Crowding, up to 20: other drugs in trials acting on it the same way, each counted once (none 20, one 14, two or three 8, four to six 3, more 0). Type, up to 20: 20 if no approved medicine acts on the target, 12 if none of the approved ones is of this drug\'s type, 0 if one is. A drug acting on several genes is scored on the newest. The three small numbers beside the score are the three parts. The research model\'s label and novelty judgment are shown beside it and are not part of it.'],
         ['Approved on the target', 'Approved medicines that act on the same gene in the same direction, in any disease, as Open Targets records them. None means the target itself is still unproven in people.'],
         ['Others on the target', 'Other drugs on the same gene: on the tracker; in active company trials on ClinicalTrials.gov, where the trial record or Open Targets says what the drug acts on; and others on record at Open Targets at Phase 2 or later. The list is not complete.'],
         ['Next result elsewhere', 'The nearest primary completion date of a Phase 2 or later trial of another company\'s drug that acts on the same gene the same way, where the result tells something about this drug: the trial is in the same disease, or no approved medicine acts on the gene. The date is the sponsor\'s own, as last given to the registry.'],
-        ['Stage', 'The drug\'s stage and its odds of approval in the tracker\'s model. The genetics check does not change those odds.']], tb);
+        ['Stage', 'The drug\'s stage and its odds of approval in the tracker\'s model. The genetics check does not change those odds.']]), tb, 'tgt-grid');
     } else if (mode === 'due') {
       var dueRows = due.map(function (e) {
         var same = {}, unp = {}, mine = [];

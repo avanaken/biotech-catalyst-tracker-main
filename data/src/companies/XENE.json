@@ -52,32 +52,6 @@
  },
  "catalysts": [
   {
-   "date": "2026-12-04",
-   "windowEnd": "2027-01-31",
-   "dateLabel": "Dec 2026 (estimated; management: 'in the coming months')",
-   "certainty": "estimated",
-   "event": "FDA filing acceptance of the azetukalner NDA in focal seizures, with disclosure of the PDUFA date and review type",
-   "assetId": "azetukalner-focal-onset-seizures",
-   "type": "Regulatory submission",
-   "importance": "medium",
-   "posPct": 93,
-   "winLooksLike": "NDA accepted for standard review with a PDUFA date in or before September 2027 and no advisory committee flagged. No announcement by mid-December would be a warning sign, since the 74-day letter falls around 30 Nov 2026.",
-   "sourceUrl": "https://finviz.com/news/419675/xenons-narrow-per-share-beat-masks-a-wider-loss-as-a-psychiatry-safety-pause-overshadows-the-on-time-azetukalner-nda"
-  },
-  {
-   "date": "2026-12-07",
-   "windowEnd": "2026-12-08",
-   "dateLabel": "4-8 Dec 2026",
-   "certainty": "fixed",
-   "event": "American Epilepsy Society 2026 (Denver): integrated safety and efficacy analysis from the NDA (poster 5 Dec, oral 7 Dec), 60-month X-TOLE open-label extension data, focal seizure subtype analysis",
-   "assetId": "azetukalner-focal-onset-seizures",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "Pooled safety across 1,500 patient-years shows no new neuropsychiatric signal in epilepsy patients, and seizure reduction holds at 60 months.",
-   "sourceUrl": "https://www.stocktitan.net/news/XENE/xenon-to-present-new-azetukalner-data-in-focal-seizures-at-aes-u2ldo2fe360r.html"
-  },
-  {
    "date": "2026-12-15",
    "windowEnd": "2026-12-31",
    "dateLabel": "December 2026",
@@ -157,16 +131,16 @@
   },
   {
    "date": "2027-09-17",
-   "windowEnd": "2027-09-30",
-   "dateLabel": "About mid-Sep 2027 (estimated; PDUFA date not yet disclosed)",
-   "certainty": "estimated",
-   "event": "FDA decision on azetukalner for focal seizures (a standard review of a new molecular entity runs 10 months from the 60-day filing date, about 12 months after the September 2026 submission)",
+   "windowEnd": "2027-09-17",
+   "dateLabel": "17 Sep 2027 (PDUFA)",
+   "certainty": "fixed",
+   "event": "FDA decision on azetukalner NDA for focal seizures (PDUFA target action date 17 Sep 2027, set at filing acceptance announced 1 Dec 2026)",
    "assetId": "azetukalner-focal-onset-seizures",
    "type": "FDA decision",
    "importance": "high",
    "posPct": 85,
    "winLooksLike": "Approval of once-daily doses up to 25 mg without titration, no boxed warning, and psychiatric language limited to standard antiseizure class warnings.",
-   "sourceUrl": "https://www.stocktitan.net/news/XENE/xenon-announces-azetukalner-nda-submission-to-fda-for-focal-seizures-jfjsirt496ee.html"
+   "sourceUrl": "https://finviz.com/news/428771/xenon-announces-fda-acceptance-of-new-drug-application-for-azetukalner-as-a-treatment-for-focal-seizures"
   },
   {
    "date": "2027-12-31",
@@ -245,7 +219,7 @@
    "target": "Kv7.2/7.3 (KCNQ2/3) potassium channels",
    "mechanism": "Opens Kv7 potassium channels, which hyperpolarizes neurons and reduces the excitability that drives seizures.",
    "stage": "Filed",
-   "stageDetail": "Xenon announced the NDA submission on 17 Sep 2026 (the Q3 release says only 'September 2026'), based on X-TOLE and X-TOLE2 across four doses. FDA acceptance and a PDUFA date were not announced as of 25 Nov 2026; the 74-day letter falls around 30 Nov 2026.",
+   "stageDetail": "Xenon announced the NDA submission on 17 Sep 2026, based on X-TOLE and X-TOLE2 across four doses. The FDA accepted the NDA and set a PDUFA target action date of 17 Sep 2027 (company release, 1 Dec 2026); the release does not state the review type or mention an advisory committee.",
    "designations": "None disclosed in the sources read.",
    "rights": "Xenon owns worldwide rights. It owes 1st Order Pharmaceuticals up to $6.0M in regulatory milestones and no royalties; a $6.0M payment in September 2018 bought out Bausch Health's milestones (up to $39.6M) and mid-to-high single-digit royalty.",
    "econType": "owned",
@@ -268,7 +242,7 @@
    "efficacy": "X-TOLE2: median monthly focal seizure reduction 53.2% (25 mg) and 34.5% (15 mg) versus 10.4% placebo, both p<0.001; 50% responder rates 54.8% and 37.6% versus 20.8%. X-TOLE: 52.8% (25 mg), 46.4% (20 mg), 33.2% (10 mg, p=0.04) versus 18.2% placebo. Open-label extension at 20 mg: 83.2% median reduction at 24 months and 90.9% at 48 months (n=131 still on treatment).",
    "safety": "X-TOLE2: dizziness 20.5% (pooled doses) versus 3.2% placebo; discontinuation for adverse events 14.5% (25 mg), 4.8% (15 mg), 3.2% (placebo); serious events 5.6%, 3.2%, 2.4%; no notable weight gain or retinal findings reported. The extension study showed memory impairment in 10.9% and serious events in 12.7%. Neuropsychiatric events in the separate psychiatry Phase 3 studies led to an enrolment pause in Sep 2026; Xenon says epilepsy studies are unaffected.",
    "evidenceGaps": "No head-to-head data against cenobamate. Rates of psychiatric events and urinary retention in epilepsy patients were not in the sources read. Review type, scheduling status and label wording are unknown.",
-   "nextCatalyst": "FDA filing acceptance and PDUFA date, estimated December 2026; FDA decision estimated mid-September 2027.",
+   "nextCatalyst": "FDA decision, PDUFA target action date 17 Sep 2027.",
    "competition": "More than 20 antiseizure medicines are approved and most are generic. Cenobamate (Xcopri) is the branded efficacy benchmark but needs slow titration; azetukalner offers a new mechanism, once-daily dosing and no titration. SK Biopharmaceuticals licensed the rival Kv7 opener opakalim from Biohaven in August 2026 (up to $795M); its RISE-2 study has enrolment paused under an FDA partial hold and RISE-3 topline is due in H2 2026, while Rapport's RAP-219 Phase 3 trials are enrolling.",
    "categoryName": "Focal onset seizures: adjunctive branded antiseizure medicines",
    "categoryArea": "Neurology",
@@ -334,6 +308,11 @@
      "name": "Stocktitan Rapport Therapeutics news list (Q3 2026 update: Phase 3 focal seizure trials enrolling)",
      "date": "2026.11.04",
      "url": "https://www.stocktitan.net/news/RAPP/"
+    },
+    {
+     "name": "Xenon announces FDA acceptance of New Drug Application for azetukalner as a treatment for focal seizures (GlobeNewswire, via Finviz)",
+     "date": "2026.12.01",
+     "url": "https://finviz.com/news/428771/xenon-announces-fda-acceptance-of-new-drug-application-for-azetukalner-as-a-treatment-for-focal-seizures"
     }
    ]
   },
@@ -733,9 +712,14 @@
   {
    "name": "Xenon investor site (corporate presentation not reachable: HTTP 403)",
    "url": "https://investor.xenon-pharma.com/"
+  },
+  {
+   "name": "Xenon announces FDA acceptance of New Drug Application for azetukalner as a treatment for focal seizures (GlobeNewswire, via Finviz)",
+   "date": "2026.12.01",
+   "url": "https://finviz.com/news/428771/xenon-announces-fda-acceptance-of-new-drug-application-for-azetukalner-as-a-treatment-for-focal-seizures"
   }
  ],
- "researchNotes": "Unverified or estimated: (1) No PDUFA date exists yet. Xenon gives the submission only as 'September 2026' (announced 17 Sep); the mid-September 2027 decision date is my estimate from a standard 12-month clock, and review type, any advisory committee and any Drug Enforcement Administration scheduling step are undisclosed. 'Acceptance in the coming months' and the late-2027 to early-2028 launch base case come from Earnings Whispers summaries, not company releases. (2) The event types (confusion, somnolence, ataxia, rare psychosis) come from one TIKR article that attributes them to the company; Xenon's releases give no types, counts or rates. (3) X-ACKT, X-TOLE3 and pain Phase 2 readout dates are my estimates from ClinicalTrials.gov completion dates and study-start guidance. (4) Peak sales are my own builds; consensus peak estimates and cenobamate sales were not reachable. (5) NBI-921355: the 2019 8-K gives royalty tiers by compound class but no source read says which class applies, so 8% is an assumption; milestones of $390M assume the $7.5M paid in February 2025 counts against the $247.5M development and regulatory cap, plus $150M sales milestones. (6) Loss of exclusivity for the pain and Neurocrine lines is estimated; the 10-K text read does not identify which azetukalner patent expires in 2028 or any extension. (7) The XEN1701 syncope event appears only in the Earnings Whispers call summary; the press release reports no serious or dose-limiting treatment-related events. (8) The corporate presentation could not be opened (investor site HTTP 403); 10-Q notes were read through the SEC XBRL detail pages because the main page text truncates. (9) Competitor status for Vertex, Johnson & Johnson, Neumora, Latigo and Tris programs is from memory and unverified; the Biohaven and SK Biopharmaceuticals deal (announced 26 Aug 2026, closing not confirmed), the opakalim partial hold, Rapport's enrolling Phase 3 trials, Praxis's relutrigine target date and vormatrigine's 'mixed' POWER1 result were checked on headline lists only.\nConflicts: consensus target is $71.56 (18 analysts, stockanalysis.com) versus $70.60 (16 analysts, Finviz); I use stockanalysis.com. Stockanalysis.com shows $6.0M of debt, which is operating lease liabilities; the 10-Q shows no borrowings. ClinicalTrials.gov lists X-NOVA2 as 'Terminated' with 357 enrolled, reflecting the early stop to enrolment; the company still plans a December 2026 topline. The 17 Sep release guided X-NOVA2 topline to Q1 2027 and the 9 Nov release moved it to December 2026; the company releases are the more credible source. The X-TOLE2 press release counts 380 randomized while the JAMA Neurology abstract counts 374 randomized and treated.\nLeft out: bipolar depression (one X-CEED Phase 3 study plus its extension, paused, no Phase 2 data), XEN1720 (second NaV1.7 candidate, Phase 1 ongoing), the oral NaV1.1 potentiator XPC-837 for Dravet syndrome (IND-enabling), preclinical programs, and the X-FIRST open-label Phase 3b/4 first add-on study planned for Q1 2027. A competitor event to watch that is not in the catalyst list: opakalim RISE-3 topline, guided for H2 2026.\nModel check: with these inputs the model gives roughly $2.2B for focal seizures, $0.24B for generalized seizures, about zero for depression and the two pain lines after risk-weighted cost, and about $0.01B for NBI-921355, plus $1.15B cash and no debt: about $3.5B, or about $34.5 per diluted share, 15% below the $40.55 price. The gap is within tolerance and is explained by bipolar depression and earlier pipeline that I excluded. The model does not deduct unallocated corporate costs, which would lower the total.",
+ "researchNotes": "Unverified or estimated: (1) No PDUFA date existed at research time (since set for 17 Sep 2027; see the 9 Dec 2026 update). Xenon gives the submission only as 'September 2026' (announced 17 Sep); the mid-September 2027 decision date is my estimate from a standard 12-month clock, and review type, any advisory committee and any Drug Enforcement Administration scheduling step are undisclosed. 'Acceptance in the coming months' and the late-2027 to early-2028 launch base case come from Earnings Whispers summaries, not company releases. (2) The event types (confusion, somnolence, ataxia, rare psychosis) come from one TIKR article that attributes them to the company; Xenon's releases give no types, counts or rates. (3) X-ACKT, X-TOLE3 and pain Phase 2 readout dates are my estimates from ClinicalTrials.gov completion dates and study-start guidance. (4) Peak sales are my own builds; consensus peak estimates and cenobamate sales were not reachable. (5) NBI-921355: the 2019 8-K gives royalty tiers by compound class but no source read says which class applies, so 8% is an assumption; milestones of $390M assume the $7.5M paid in February 2025 counts against the $247.5M development and regulatory cap, plus $150M sales milestones. (6) Loss of exclusivity for the pain and Neurocrine lines is estimated; the 10-K text read does not identify which azetukalner patent expires in 2028 or any extension. (7) The XEN1701 syncope event appears only in the Earnings Whispers call summary; the press release reports no serious or dose-limiting treatment-related events. (8) The corporate presentation could not be opened (investor site HTTP 403); 10-Q notes were read through the SEC XBRL detail pages because the main page text truncates. (9) Competitor status for Vertex, Johnson & Johnson, Neumora, Latigo and Tris programs is from memory and unverified; the Biohaven and SK Biopharmaceuticals deal (announced 26 Aug 2026, closing not confirmed), the opakalim partial hold, Rapport's enrolling Phase 3 trials, Praxis's relutrigine target date and vormatrigine's 'mixed' POWER1 result were checked on headline lists only.\nConflicts: consensus target is $71.56 (18 analysts, stockanalysis.com) versus $70.60 (16 analysts, Finviz); I use stockanalysis.com. Stockanalysis.com shows $6.0M of debt, which is operating lease liabilities; the 10-Q shows no borrowings. ClinicalTrials.gov lists X-NOVA2 as 'Terminated' with 357 enrolled, reflecting the early stop to enrolment; the company still plans a December 2026 topline. The 17 Sep release guided X-NOVA2 topline to Q1 2027 and the 9 Nov release moved it to December 2026; the company releases are the more credible source. The X-TOLE2 press release counts 380 randomized while the JAMA Neurology abstract counts 374 randomized and treated.\nLeft out: bipolar depression (one X-CEED Phase 3 study plus its extension, paused, no Phase 2 data), XEN1720 (second NaV1.7 candidate, Phase 1 ongoing), the oral NaV1.1 potentiator XPC-837 for Dravet syndrome (IND-enabling), preclinical programs, and the X-FIRST open-label Phase 3b/4 first add-on study planned for Q1 2027. A competitor event to watch that is not in the catalyst list: opakalim RISE-3 topline, guided for H2 2026.\nModel check: with these inputs the model gives roughly $2.2B for focal seizures, $0.24B for generalized seizures, about zero for depression and the two pain lines after risk-weighted cost, and about $0.01B for NBI-921355, plus $1.15B cash and no debt: about $3.5B, or about $34.5 per diluted share, 15% below the $40.55 price. The gap is within tolerance and is explained by bipolar depression and earlier pipeline that I excluded. The model does not deduct unallocated corporate costs, which would lower the total. Daily update 9 Dec 2026: Xenon announced on 1 Dec 2026 (GlobeNewswire release) that the FDA accepted the azetukalner focal-seizure NDA with a PDUFA target action date of 17 Sep 2027, which meets the bar on file (in or before September 2027; no advisory committee mentioned); no probability changes because the rules give none for a filing acceptance. The acceptance and AES 2026 catalysts were removed as done: Xenon's 4 Dec 2026 AES release reported 60-month X-TOLE extension data with prolonged seizure freedom and safety comparable to the double-blind period, plus the integrated NDA analysis, with no new safety signal stated. X-NOVA2 (MDD) topline, guided for December 2026, was not reported by 9 Dec.",
  "_verified": true,
  "longTermAssets": {
   "grade": "Solid",

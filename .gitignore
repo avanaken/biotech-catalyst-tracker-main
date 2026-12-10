@@ -3,3 +3,5 @@ public/
 .claude/
 .DS_Store
 data/src/targets-cache.json
+# the daily rNPV update works in its own checkout here (a git worktree on the branch "daily"; see scripts/rnpv-daily-prompt.md)
+/.daily/

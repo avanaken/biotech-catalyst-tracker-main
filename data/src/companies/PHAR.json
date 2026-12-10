@@ -50,19 +50,6 @@
  },
  "catalysts": [
   {
-   "date": "2026-11-30",
-   "windowEnd": "2026-11-30",
-   "dateLabel": "November 2026 (guided; not reported as of 26 Nov)",
-   "certainty": "guided",
-   "event": "Leniolisib CVID with immune dysregulation Phase 2 topline (NCT06897358, n=27, open-label, 24 weeks).",
-   "assetId": "leniolisib-cvid-immune-dysregulation",
-   "type": "Phase 2 readout",
-   "importance": "high",
-   "posPct": 65,
-   "winLooksLike": "Spleen and lymph node reductions of about 25% or more in most of the 27 patients, benefit on lung or cytopenia measures, a clean safety profile, and a stated path to a single Phase 3.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000049/a2026q3pressrelease.htm"
-  },
-  {
    "date": "2026-12-15",
    "windowEnd": "2027-03-31",
    "dateLabel": "Mid-Dec 2026 (US stock runs out) to Q1 2027 (restart, estimated)",
@@ -171,7 +158,7 @@
    "windowEnd": "2027-12-31",
    "dateLabel": "H2 2027 (estimated; company gives no start date)",
    "certainty": "estimated",
-   "event": "First patient dosed in the single registrational Phase 3 of leniolisib in CVID with immune dysregulation, after FDA alignment on design.",
+   "event": "First patient dosed in the registrational Phase 3 of leniolisib in CVID with immune dysregulation, after the FDA meeting the company announced on 2026-11-30.",
    "assetId": "leniolisib-cvid-immune-dysregulation",
    "type": "Other",
    "importance": "medium",
@@ -450,7 +437,7 @@
    "target": "PI3K delta",
    "mechanism": "Oral PI3K delta inhibitor that reduces lymphoproliferation, splenomegaly and lung disease driven by overactive PI3K delta signalling outside APDS.",
    "stage": "Phase 2",
-   "stageDetail": "CVID Phase 2 (NCT06897358, n=27) finished dosing 2026-08-12 with topline guided for November 2026 and unreported as of 26 Nov; genetic PID Phase 2 (NCT06549114, n=13) reported positive topline at ESID on 2026-10-14. The company is working toward a single registrational Phase 3 in broader CVID, with no start date.",
+   "stageDetail": "CVID Phase 2 (NCT06897358, 26 enrolled) reported topline on 2026-11-30: lymph nodes and cytopenias improved in most patients, spleen volume fell a median 19%, five of 26 stopped for adverse events; 21 completers entered the three-year extension. Genetic PID Phase 2 (NCT06549114, n=13) reported positive topline at ESID on 2026-10-14. The company will meet the FDA on a planned registrational Phase 3 and seek EMA scientific advice, with no start date.",
    "designations": "None announced (none verified).",
    "rights": "Pharming, global, same Novartis license and royalty as the APDS line.",
    "econType": "owned",
@@ -465,15 +452,15 @@
    "loeBasis": "Same composition-of-matter family as APDS, protected to July 2036 or January 2037 with a pediatric extension; any new-indication orphan exclusivity would need an orphan designation, which none of these indications has.",
    "remainingDevCostUSDm": 90,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 65,
-   "posApprovalPct": 20,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 30,
    "posBaseRatePct": 15,
-   "posRationale": "Base rate for Phase 2 to approval is about 15% (immunology 11% from Phase 1). Adjusted up for a validated mechanism in APDS and a positive genetic PID signal, but held at 20% because both Phase 2 studies are open-label single-arm with a safety primary endpoint and the CVID population is heterogeneous. 65% for a topline that supports a Phase 3.",
+   "posRationale": "Base rate for Phase 2 to approval is about 15% (immunology 11% from Phase 1). Adjusted up for a validated mechanism in APDS and a positive genetic PID signal, but held at 20% because both Phase 2 studies are open-label single-arm with a safety primary endpoint and the CVID population is heterogeneous. 65% for a topline that supports a Phase 3. Daily update 9 Dec 2026: raised from 20 to 30 after the CVID topline, which was partly positive (lymph nodes, cytopenias, lung and liver improved) but short of the bar on file (spleen median -19% against about -25%, five of 26 discontinuations).",
    "keyTrial": "NCT06897358, Phase 2, n=27 (age 12 to 75), open-label single arm, leniolisib 10 mg then 30 mg then 70 mg twice daily over 24 weeks, no comparator; primary endpoint safety, secondary lymph node and spleen size, blood counts, CT lung scores, lung function.",
-   "efficacy": "CVID topline not reported. Genetic PID study (n=13; 9 also had CVID): mean spleen volume down 26.4% (n=11, 10 of 11 reduced), index lymph node lesions down 33.7% (n=4), DLCO up a mean 8.0% in 7 with impaired gas exchange, CT lung scores improved in 4 of 5; 12 of 12 completers entered a three-year extension (NCT06990529).",
-   "safety": "Genetic PID study: infections were the most common adverse event, all treatment-related events were Grade 1, two serious events were judged unrelated, and one patient with portal hypertension history stopped early for acute hepatitis. No new signals versus the APDS label.",
-   "evidenceGaps": "No randomized data; no CVID efficacy results yet; no FDA-agreed registrational endpoint; durability beyond 20 to 24 weeks unknown; effect on infections not tested.",
-   "nextCatalyst": "CVID Phase 2 topline, guided for November 2026 and still pending on 26 Nov.",
+   "efficacy": "CVID Phase 2 topline (2026-11-30, 26 patients, 24 weeks, open-label): spleen volume down in 17 of 19 (median -19%), index lymph nodes down in 12 of 13 (median -65%), platelets improved in 6 of 7 and neutrophils in 4 of 5 with low baseline counts, DLCO improved in 5 of 7 and CT lung scores in 6 of 10, liver stiffness improved in 8 of 9, IDDA disease-activity score down a median 50%, 17 of 21 reported overall improvement. Genetic PID study (n=13; 9 also had CVID): mean spleen volume down 26.4% (n=11, 10 of 11 reduced), index lymph node lesions down 33.7% (n=4), DLCO up a mean 8.0% in 7 with impaired gas exchange, CT lung scores improved in 4 of 5; 12 of 12 completers entered a three-year extension (NCT06990529).",
+   "safety": "CVID Phase 2: 94% of adverse events grade 1 or 2, no grade 4 or 5; four patients had 8 treatment-emergent serious adverse events; five of 26 discontinued for adverse events; diarrhea in 13 of 26 (69% had enteropathy at entry). Genetic PID study: infections were the most common adverse event, all treatment-related events were Grade 1, two serious events were judged unrelated, and one patient with portal hypertension history stopped early for acute hepatitis.",
+   "evidenceGaps": "No randomized data; CVID data are open-label single-arm over 24 weeks with a safety primary endpoint; no FDA-agreed registrational endpoint; durability beyond 24 weeks unknown; effect on infections not tested; tolerability (five of 26 stopped for adverse events) needs watching.",
+   "nextCatalyst": "FDA meeting on the registrational Phase 3 design, then first patient dosed (no date given).",
    "competition": "No targeted therapy is approved for CVID immune dysregulation. Patients are on immunoglobulin replacement plus off-label rituximab, sirolimus or abatacept (CTLA4 deficiency); the off-label list is background knowledge. Leniolisib would be an add-on to immunoglobulin, not a replacement.",
    "categoryName": "CVID and PID immune dysregulation (lymphoproliferation, ILD, cytopenias)",
    "categoryArea": "Immunology and inflammation",
@@ -509,6 +496,11 @@
      "name": "ClinicalTrials.gov leniolisib studies",
      "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=leniolisib&pageSize=20",
      "date": "2026.11.26"
+    },
+    {
+     "name": "Pharming reports positive Phase II topline data for leniolisib in CVID with immune dysregulation (GlobeNewswire, via Finviz)",
+     "url": "https://finviz.com/news/428052/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation",
+     "date": "2026.11.30"
     }
    ]
   },
@@ -670,9 +662,14 @@
    "name": "Convertible bond terms (EUR 100M 4.5% due 2029)",
    "url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831624000016/pharmingconvertiblebondref.htm",
    "date": "2024.04.18"
+  },
+  {
+   "name": "Pharming reports positive Phase II topline data for leniolisib in CVID with immune dysregulation (GlobeNewswire, via Finviz)",
+   "url": "https://finviz.com/news/428052/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation",
+   "date": "2026.11.30"
   }
  ],
- "researchNotes": "MODEL READ-OUT. My approximate replication of the model (not the harness run) puts pipeline rNPV at about $0.9B after my input changes (Joenja about $580M, Ruconest about $260M, CVID about $20M, napazimone about $35M), or about $980M of equity value and about $13 per diluted ADS, 30% above $10.05. The draft's $14.41 fell for three reasons: a slower Joenja ramp (8 years to peak instead of 6, because the S-curve put Joenja at about $180M of sales today against an actual $95M run-rate), a lower Joenja peak, and a later CVID launch. The share price was $13.22 before the 25 Nov news, so the model value is close to the pre-news price. The model has no term for the outage: each lost quarter of US Ruconest sales is about $70M to $90M of revenue and $30M to $40M of pre-tax profit, so a two-quarter outage costs roughly $1 per ADS after tax before any permanent patient loss. The analyst mean of $33.20 (4 analysts, mostly pre-news) is not used.\n\nCONFLICTS. Shares: stockanalysis.com shows 684.0M ordinary shares and a $811M market cap that does not reconcile with its own $10.05 price; the company's 707.8M at 30 Jun (10-Q equivalent not filed, 6-K/20-F filer) is used. Analyst targets: stockanalysis.com $33.20 (4 analysts) versus finviz $28.03 (2); stockanalysis.com used. LTM operating profit is $32.5M from company filings (FY2025 $25.8M less 9M 2025 $19.6M plus 9M 2026 $26.3M) versus $49.4M on stockanalysis.com; the company figure is more credible and still supports the profitable_commercial label, though the outage could erase profit. EUR/USD 1.0935 (25 Nov) used for the bond; 30 Sep was 1.1355.\n\nUNVERIFIED. FY2026 and later results dates (the company site lists no financial calendar; May 7 and July 30 dates come from the 2026 calendar in the FY2025 release); whether a preliminary revenue release was issued in January 2026 (not found; the 3 Feb 2026 release was guidance); Yungjin royalty terms and napazimone patent expiry (loeYear 2038 is an assumption); FALCON allocation ratio; the fill-finish manufacturer; the exact 30 Sep share count (about 708M inferred from share capital); option strikes; Ekterly competitors beyond Chiesi/KalVista and the mitochondrial competitor list (background knowledge). The November 2026 corporate presentation PDF could not be text-extracted, so any long-term Joenja or pipeline targets in it are not captured.\n\nDRAFT ERRORS FIXED. CRL was received 2026-01-30, not February; the draft's 'fiscal year preliminary release on 8 Jan' had no support; Q3 share capital rose $5k not $9k; diluted shares used 4.0M ADS when options, LTIP and RSUs total 4.28M; the burn if Ruconest stops is $55M to $70M a quarter (implied Q4 operating expenses are about $90M), not $45M to $50M; 'down 39% for the year' had no source and was dropped (52-week range is $9.11 to $21.34); the 84 new Ruconest enrollments figure was not in the sources and was removed; 'Phase 2 data support a Phase 3' overstated the CVID position because the CVID data are unreported; the verdict 'Mispriced on the evidence' relied on an unsourced claim that such outages usually resolve in months.\n\nLEFT OUT. Joenja ages 1 to 6 Phase 3 (folded into the APDS peak), the Joenja EU pediatric filing, Japan and Canada pediatric steps. FALCON topline (about mid-2028) is included as an estimated catalyst at the edge of the window; the program slipped from a late-2027 readout (February 2026 guidance) to about mid-2028. No financing found since 30 Sep 2026.",
+ "researchNotes": "MODEL READ-OUT. My approximate replication of the model (not the harness run) puts pipeline rNPV at about $0.9B after my input changes (Joenja about $580M, Ruconest about $260M, CVID about $20M, napazimone about $35M), or about $980M of equity value and about $13 per diluted ADS, 30% above $10.05. The draft's $14.41 fell for three reasons: a slower Joenja ramp (8 years to peak instead of 6, because the S-curve put Joenja at about $180M of sales today against an actual $95M run-rate), a lower Joenja peak, and a later CVID launch. The share price was $13.22 before the 25 Nov news, so the model value is close to the pre-news price. The model has no term for the outage: each lost quarter of US Ruconest sales is about $70M to $90M of revenue and $30M to $40M of pre-tax profit, so a two-quarter outage costs roughly $1 per ADS after tax before any permanent patient loss. The analyst mean of $33.20 (4 analysts, mostly pre-news) is not used.\n\nCONFLICTS. Shares: stockanalysis.com shows 684.0M ordinary shares and a $811M market cap that does not reconcile with its own $10.05 price; the company's 707.8M at 30 Jun (10-Q equivalent not filed, 6-K/20-F filer) is used. Analyst targets: stockanalysis.com $33.20 (4 analysts) versus finviz $28.03 (2); stockanalysis.com used. LTM operating profit is $32.5M from company filings (FY2025 $25.8M less 9M 2025 $19.6M plus 9M 2026 $26.3M) versus $49.4M on stockanalysis.com; the company figure is more credible and still supports the profitable_commercial label, though the outage could erase profit. EUR/USD 1.0935 (25 Nov) used for the bond; 30 Sep was 1.1355.\n\nUNVERIFIED. FY2026 and later results dates (the company site lists no financial calendar; May 7 and July 30 dates come from the 2026 calendar in the FY2025 release); whether a preliminary revenue release was issued in January 2026 (not found; the 3 Feb 2026 release was guidance); Yungjin royalty terms and napazimone patent expiry (loeYear 2038 is an assumption); FALCON allocation ratio; the fill-finish manufacturer; the exact 30 Sep share count (about 708M inferred from share capital); option strikes; Ekterly competitors beyond Chiesi/KalVista and the mitochondrial competitor list (background knowledge). The November 2026 corporate presentation PDF could not be text-extracted, so any long-term Joenja or pipeline targets in it are not captured.\n\nDRAFT ERRORS FIXED. CRL was received 2026-01-30, not February; the draft's 'fiscal year preliminary release on 8 Jan' had no support; Q3 share capital rose $5k not $9k; diluted shares used 4.0M ADS when options, LTIP and RSUs total 4.28M; the burn if Ruconest stops is $55M to $70M a quarter (implied Q4 operating expenses are about $90M), not $45M to $50M; 'down 39% for the year' had no source and was dropped (52-week range is $9.11 to $21.34); the 84 new Ruconest enrollments figure was not in the sources and was removed; 'Phase 2 data support a Phase 3' overstated the CVID position because the CVID data are unreported; the verdict 'Mispriced on the evidence' relied on an unsourced claim that such outages usually resolve in months.\n\nLEFT OUT. Joenja ages 1 to 6 Phase 3 (folded into the APDS peak), the Joenja EU pediatric filing, Japan and Canada pediatric steps. FALCON topline (about mid-2028) is included as an estimated catalyst at the edge of the window; the program slipped from a late-2027 readout (February 2026 guidance) to about mid-2028. No financing found since 30 Sep 2026. Daily update 9 Dec 2026: Pharming reported the CVID Phase 2 topline on 30 Nov 2026 (GlobeNewswire release): 26 patients, index lymph nodes down a median 65% (12 of 13), spleen down a median 19% (17 of 19), cytopenias, lung and liver measures improved in most, IDDA score down a median 50%, but four patients had serious adverse events and five stopped for adverse events; the company plans an FDA meeting on a registrational Phase 3. Judged met but short of the bar on file (spleen reduction below about 25%, safety not clean), so posApprovalPct went from 20 to 30 (partly positive rule) and posNextCatalystPct from 65 to 60 (next step: Phase 3 start); peak sales unchanged and flagged for the owner. The readout catalyst was removed. No Ruconest restart news was found by 9 Dec.",
  "valueCase": {
   "whyCheap": "The stock fell 24% on 2026-11-25, from $13.22 to $10.05, when Pharming paused Ruconest manufacturing after a failed media fill at its third-party fill-finish site; Ruconest is 80% of revenue, US supply lasts only to mid-December, and there is no restart date. Earlier pressure came from a $30M cut to 2026 revenue guidance in July, a February complete response letter on the pediatric label, the CEO's exit on 2026-09-29, oral HAE competition and the end of Ruconest patent and biologic exclusivity in 2026. The 52-week range is $9.11 to $21.34.",
   "marketFears": [
