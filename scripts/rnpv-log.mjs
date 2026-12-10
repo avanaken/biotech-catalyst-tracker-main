@@ -8,7 +8,8 @@
  *
  *   node scripts/rnpv-log.mjs --baseline                      record the current build as the baseline (first run, or after a deliberate re-base); no log entry
  *   node scripts/rnpv-log.mjs --log --notes <notes.json>      diff against the baseline, write today's entry, move the baseline to the current build
- *   node scripts/rnpv-log.mjs --check                         print the diff against the baseline and change nothing
+ *   node scripts/rnpv-log.mjs --check                         print the diff against the baseline and change nothing (on a date already logged: what
+ *                                                             moved since that date's entry was last written)
  *   options: --date YYYY-MM-DD (default: today, local), --strict (exit 1 when a change has no reason), --dry (print the entry, write nothing),
  *            --fresh (on a date already logged, take nothing from that date's earlier entry)
  *
@@ -17,7 +18,8 @@
  *              "TICKER": {"why": "...", "sources": [{"title": "...", "url": "..."}], "assets": {"<asset id>": {"why": "...", "sources": [...]}}}}
  * Running it again on the same date still measures against the state before that date's first run, and adds to that date's entry: the earlier run's
  * reasons, sources and checked list are kept for whatever the new notes leave out, so a second run need only explain what it changed itself. A reason
- * given again for the same company is added after the earlier one ("Later the same day: ..."). --fresh replaces the entry outright.
+ * given again for the same company is added after the earlier one ("Later the same day: ..."). A company the entry already records that has moved
+ * again since needs a reason of its own. --fresh replaces the entry outright.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -141,10 +143,18 @@ if (has('--baseline')) {
 if (!base) { console.error('no baseline yet: run node scripts/rnpv-log.mjs --baseline first'); process.exit(1); }
 
 // A second run on the date already logged measures against the state before that date's first run.
-const before = base.date === date && base.previous ? base.previous : base.state;
+const sameDay = base.date === date && !!base.previous;
+const before = sameDay ? base.previous : base.state;
 const companies = diff(before, current);
+const sinceLast = sameDay ? diff(base.state, current) : companies;             // what moved since a day was last logged
 
-if (has('--check')) { printDiff(companies); process.exit(0); }
+if (has('--check')) {
+  // On a date already logged the question is what moved since its entry was last written: what that entry records needs no new reason.
+  if (sameDay) console.log(`${date} already has an entry. Since it was last written:`);
+  printDiff(sinceLast);
+  if (sameDay) console.log(`(Over the whole of ${date}, ${companies.length} ${companies.length === 1 ? 'company has' : 'companies have'} moved so far. A new --log keeps what the entry records and adds to it.)`);
+  process.exit(0);
+}
 if (!has('--log')) { console.error('use --baseline, --log or --check (see the header of this file)'); process.exit(1); }
 
 const notes = argOf('--notes') ? readJson(path.resolve(argOf('--notes')), null) : {};
@@ -167,6 +177,7 @@ const joinSources = (was, now) => {
   for (const s of [...cleanSources(was), ...cleanSources(now)]) if (!seen.has(s.url)) { seen.add(s.url); out.push(s); }
   return out;
 };
+const movedAgain = new Set(sameDay ? sinceLast.map((c) => c.ticker) : []);
 const missing = [];
 for (const c of companies) {
   const n = (notes && notes[c.ticker]) || {};
@@ -174,6 +185,7 @@ for (const c of companies) {
   c.why = joinText(e.why, n.why);
   c.sources = joinSources(e.sources, n.sources);
   if (!c.why) missing.push(c.ticker);
+  else if (earlier && e.why && !n.why && movedAgain.has(c.ticker)) missing.push(`${c.ticker} (moved again since ${date}'s entry was written: no new reason)`);
   for (const a of c.assets) {
     const an = (n.assets && n.assets[a.id]) || {};
     const ea = (e.assets || []).find((x) => x.id === a.id) || {};
