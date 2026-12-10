@@ -1132,9 +1132,9 @@ fs.writeFileSync(path.join(out, 'meta.js'), `${banner}window.BT = window.BT || {
 fs.writeFileSync(path.join(out, 'value.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.value = ${JSON.stringify(value, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'companies.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.companies = ${JSON.stringify(companies, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'categories.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.categories = ${JSON.stringify(categories, null, 1)};\n`);
-// The daily rNPV change log (scripts/rnpv-log.mjs writes data/src/rnpv-log.json): the last 120 days, for the Daily changes tab.
+// The daily rNPV change log (scripts/rnpv-log.mjs writes data/src/rnpv-log.json): the last 400 logged days, for the Daily changes and All changes tabs.
 let changes = [];
-try { changes = (JSON.parse(fs.readFileSync(path.join(src, 'rnpv-log.json'), 'utf8')).entries || []).slice(-120); } catch { /* no log yet: the tab says so */ }
+try { changes = (JSON.parse(fs.readFileSync(path.join(src, 'rnpv-log.json'), 'utf8')).entries || []).slice(-400); } catch { /* no log yet: the tab says so */ }
 fs.writeFileSync(path.join(out, 'judgment.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.judgment = ${JSON.stringify(judgment, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'changes.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.changes = ${JSON.stringify(changes, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'mechanisms.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.mechanisms = ${JSON.stringify(mechanisms, null, 1)};\n`);

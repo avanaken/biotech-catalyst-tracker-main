@@ -2843,13 +2843,13 @@
 
   // ---------- daily changes: what moved the model values, day by day ----------
   // Written by scripts/rnpv-log.mjs (data/src/rnpv-log.json -> data/changes.js): the daily session edits the research files, the script values every company before and after with this same engine.
-  // One table row per company that moved. The Daily changes tab passes the log's own rows; the Weekly changes tab passes the same rows
-  // added up by week (weeklyChanges), where a reason is one dated line for each day (`reasons`) and not a single sentence (`why`).
+  // One table row per company that moved. The Daily changes tab passes the log's own rows; the All changes tab passes the same rows
+  // added up over every logged day (allChanges), where a reason is one dated line for each day (`reasons`) and not a single sentence (`why`).
   function chgSgn(x, f) { return (x > 0 ? '+' : x < 0 ? '−' : '') + f(Math.abs(x)); }
   function chgTone(x) { return x > 0 ? 'color:var(--pos)' : x < 0 ? 'color:var(--neg)' : ''; }
   function chgLinks(src) { return (src || []).map(function (s, i) { return h('span', null, i ? ' · ' : '', h('a', { href: s.url, target: '_blank', rel: 'noreferrer', text: clip(s.title || s.url.replace(/^https?:\/\//, ''), 48) })); }); }
   function chgReasons(x, cls) {
-    if (x.reasons) return x.reasons.map(function (r) { return h('div', { class: cls }, h('span', { class: 'muted', text: dayLabel(r.date) + ': ' }), r.text); });
+    if (x.reasons) return x.reasons.map(function (r) { return h('div', { class: cls }, h('span', { class: 'muted', text: fmtDate(r.date) + ': ' }), r.text); });
     return has(x.why) ? [h('div', { class: cls, text: x.why })] : [];
   }
   function changeRow(c, nLinks) {
@@ -2858,7 +2858,8 @@
     var why = chgReasons(c, null);
     var all = (c.sources || []).concat([].concat.apply([], c.assets.map(function (a) { return a.sources || []; })));
     return h('tr', null,
-      h('td', { class: 'lead' }, h('div', { class: 'l1' }, co ? h('a', { href: '#/company/' + encodeURIComponent(c.ticker), text: c.name }) : c.name), h('div', { class: 'l2' }, h('span', { class: 'tick', text: c.ticker }))),
+      h('td', { class: 'lead' }, h('div', { class: 'l1' }, co ? h('a', { href: '#/company/' + encodeURIComponent(c.ticker), text: c.name }) : c.name), h('div', { class: 'l2' }, h('span', { class: 'tick', text: c.ticker })),
+        has(c.when) ? h('div', { class: 'l2', text: c.when }) : null),
       h('td', { class: 'r num' }, h('div', { text: fmtPrice(c.perShareOld) + ' → ' + fmtPrice(c.perShareNew) }), h('div', { class: 'l2', style: chgTone(c.deltaPerShare), text: chgSgn(c.deltaPerShare, function (v) { return '$' + v.toFixed(2); }) + (isNum(c.deltaPct) ? ' (' + chgSgn(c.deltaPct, function (v) { return v.toFixed(1) + '%'; }) + ')' : '') })),
       h('td', { class: 'text' },
         drugs.map(function (a) {
@@ -2885,7 +2886,7 @@
     var root = h('div', { class: 'page' });
     root.appendChild(h('div', { class: 'page-head' }, h('h1', { text: 'Daily changes' }),
       h('span', { class: 'sub', text: log.length ? 'last run ' + fmtDate(log[0].date) + ' · how each day\'s results, approvals and sales updates moved the model values' : 'how each day\'s results, approvals and sales updates move the model values' })));
-    root.appendChild(h('p', { class: 'prose', text: 'Every day a session reads the news for the tracked companies (trial results, FDA decisions, quarterly sales, guidance) and, where something changes a drug\'s inputs, edits its record. The values below are the same model the rest of the tracker uses: value per share is risk-adjusted pipeline value plus cash, less debt, over diluted shares, and each drug is its risk-adjusted NPV. Prices do not enter, so a stock move alone never shows here. A change with no reason or source is flagged.' }));
+    root.appendChild(h('p', { class: 'prose' }, 'Every day a session reads the news for the tracked companies (trial results, FDA decisions, quarterly sales, guidance) and, where something changes a drug\'s inputs, edits its record. The values below are the same model the rest of the tracker uses: value per share is risk-adjusted pipeline value plus cash, less debt, over diluted shares, and each drug is its risk-adjusted NPV. Prices do not enter, so a stock move alone never shows here. A change with no reason or source is flagged. ', h('a', { href: '#/all-changes', text: 'All changes' }), ' adds the days up, company by company.'));
     if (!log.length) { root.appendChild(h('p', { class: 'empty', text: 'No day has been logged yet. The first daily run writes its entry here, including days when nothing moved.' })); mount(root, 'changes'); return; }
     log.forEach(function (e, idx) {
       var t = e.totals || {};
@@ -2901,28 +2902,25 @@
     mount(root, 'changes');
   }
 
-  // ---------- weekly changes: the daily log again, added up by week ----------
-  // A week is Monday to Sunday, in the dates the log itself carries.
+  // ---------- all changes: the daily log again, added up company by company ----------
   function isoDay(d) { var m = d.getMonth() + 1, n = d.getDate(); return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (n < 10 ? '0' : '') + n; }
   function addDays(s, n) { var d = parseISO(s); if (!d) return null; d.setDate(d.getDate() + n); return isoDay(d); }
-  function weekStartOf(s) { var d = parseISO(s); return d ? addDays(s, -((d.getDay() + 6) % 7)) : null; }
   function dayLabel(s) { var d = parseISO(s); return d ? ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][d.getDay()] + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()] : String(s || ''); }
   function fmtSpan(a, b) {   // "7 to 13 Dec 2026", "30 Nov to 6 Dec 2026", "28 Dec 2026 to 3 Jan 2027"
     var x = parseISO(a), y = parseISO(b);
     if (!x || !y || x.getFullYear() !== y.getFullYear()) return fmtDate(a) + ' to ' + fmtDate(b);
     return x.getDate() + (x.getMonth() !== y.getMonth() ? ' ' + MONTHS[x.getMonth()] : '') + ' to ' + fmtDate(b);
   }
-  // Nothing is measured again here. A company's week runs from its value before its first logged change that week to its value after its
-  // last one, and a drug's likewise, so a change that was reversed within the week nets out. A week with one change repeats that day's
-  // own figures, so the two tabs agree to the cent. Returns the weeks, newest first, each with rows shaped like the daily log's (see
-  // changeRow).
-  function weeklyChanges(log) {
-    var weeks = [], byStart = Object.create(null);
+  // Nothing is measured again here. A company's line runs from its value before its first logged change to its value after its last
+  // one, and a drug's likewise, so a change that was later reversed nets out. A company that changed on one day repeats that day's own
+  // figures, so the two tabs agree to the cent. Returns the days (oldest first), the companies (rows shaped like the daily log's, see
+  // changeRow) and the totals. The log on the page is the one build-data.mjs publishes, so `first` is the oldest day it still carries.
+  function allChanges(log) {
+    var w = { first: null, last: null, days: [], checked: Object.create(null), rows: Object.create(null), companies: [] };
     log.slice().sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).forEach(function (e) {
-      var start = weekStartOf(e.date);
-      if (!start) return;
-      var w = byStart[start];
-      if (!w) { w = byStart[start] = { start: start, end: addDays(start, 6), days: [], checked: Object.create(null), rows: Object.create(null), companies: [] }; weeks.push(w); }
+      if (!parseISO(e.date)) return;
+      if (!w.first) w.first = e.date;
+      w.last = e.date;
       w.days.push(e);
       (e.checked || []).forEach(function (t) { w.checked[t] = true; });
       (e.companies || []).forEach(function (c) {
@@ -2935,6 +2933,7 @@
         x.name = c.name;
         x.perShareNew = c.perShareNew;
         x.days++;
+        x.lastDay = e.date;
         x.deltaPerShare = isNum(c.deltaPerShare) ? c.deltaPerShare : 0;
         x.deltaPct = c.deltaPct;
         if (isNum(c.balanceSheetDeltaM)) x.balanceSheetDeltaM += c.balanceSheetDeltaM;
@@ -2961,58 +2960,83 @@
         });
       });
     });
-    weeks.forEach(function (w) {
-      var up = 0, down = 0, drugs = 0;
-      w.companies.forEach(function (x) {
-        if (x.days > 1) {
-          x.deltaPerShare = Math.round(((isNum(x.perShareNew) ? x.perShareNew : 0) - (isNum(x.perShareOld) ? x.perShareOld : 0)) * 100) / 100;
-          x.deltaPct = x.perShareOld > 0 ? Math.round(x.deltaPerShare / x.perShareOld * 100 * 10) / 10 : null;
-        }
-        x.balanceSheetDeltaM = Math.round(x.balanceSheetDeltaM * 10) / 10;
-        x.assets.forEach(function (y) {
-          if (y.days > 1) y.deltaM = Math.round((isNum(y.rNPVOldM) && isNum(y.rNPVNewM) ? y.rNPVNewM - y.rNPVOldM : y.sumM) * 10) / 10;   // a drug added or removed in the week has no first or last value
-          y.inputs = y.inputs.filter(function (i) { return String(i.old) !== String(i['new']); });   // changed and changed back is not a change over the week
-          if (Math.abs(y.deltaM) >= 0.5) drugs++;
-        });
-        x.assets.sort(function (a, b) { return Math.abs(b.deltaM) - Math.abs(a.deltaM); });
-        if (x.deltaPerShare > 0) up++; else if (x.deltaPerShare < 0) down++;
+    var up = 0, down = 0, drugs = 0;
+    w.companies.forEach(function (x) {
+      if (x.days > 1) {
+        x.deltaPerShare = Math.round(((isNum(x.perShareNew) ? x.perShareNew : 0) - (isNum(x.perShareOld) ? x.perShareOld : 0)) * 100) / 100;
+        x.deltaPct = x.perShareOld > 0 ? Math.round(x.deltaPerShare / x.perShareOld * 100 * 10) / 10 : null;
+      }
+      x.balanceSheetDeltaM = Math.round(x.balanceSheetDeltaM * 10) / 10;
+      x.assets.forEach(function (y) {
+        if (y.days > 1) y.deltaM = Math.round((isNum(y.rNPVOldM) && isNum(y.rNPVNewM) ? y.rNPVNewM - y.rNPVOldM : y.sumM) * 10) / 10;   // a drug added or removed along the way has no first or last value
+        y.inputs = y.inputs.filter(function (i) { return String(i.old) !== String(i['new']); });   // changed and changed back is not a change
+        if (Math.abs(y.deltaM) >= 0.5) drugs++;
       });
-      w.companies.sort(function (a, b) { return Math.abs(b.deltaPct || 0) - Math.abs(a.deltaPct || 0) || Math.abs(b.deltaPerShare) - Math.abs(a.deltaPerShare); });
-      w.totals = {
-        companies: w.companies.length, up: up, down: down, flat: w.companies.length - up - down, assets: drugs,
-        days: w.days.length, quiet: w.days.filter(function (e) { return !(e.companies || []).length; }).length, checked: Object.keys(w.checked).length
-      };
+      x.assets.sort(function (a, b) { return Math.abs(b.deltaM) - Math.abs(a.deltaM); });
+      x.when = x.days > 1 ? 'Changed on ' + x.days + ' days, last on ' + fmtDate(x.lastDay) : 'Changed on ' + fmtDate(x.lastDay);
+      x.dir = x.deltaPerShare > 0 ? 'up' : x.deltaPerShare < 0 ? 'down' : 'flat';
+      x.hay = [x.name, x.ticker].concat(x.assets.map(function (y) { return y.drug + ' ' + (y.indication || ''); })).join(' ').toLowerCase();
+      if (x.dir === 'up') up++; else if (x.dir === 'down') down++;
     });
-    return weeks.reverse();
+    w.totals = {
+      companies: w.companies.length, up: up, down: down, flat: w.companies.length - up - down, assets: drugs,
+      days: w.days.length, quiet: w.days.filter(function (e) { return !(e.companies || []).length; }).length, checked: Object.keys(w.checked).length
+    };
+    return w;
   }
 
-  function viewWeekly() {
-    var log = BT.changes || [];
-    var weeks = weeklyChanges(log);
-    var last = log.reduce(function (m, e) { return e.date > m ? e.date : m; }, '');
+  var allChgState = { show: 'all', order: 'size', find: '', timer: null };
+  function viewAllChanges() {
+    var w = allChanges(BT.changes || []), t = w.totals;
     var root = h('div', { class: 'page' });
-    root.appendChild(h('div', { class: 'page-head' }, h('h1', { text: 'Weekly changes' }),
-      h('span', { class: 'sub', text: (last ? 'last run ' + fmtDate(last) + ' · ' : '') + 'the daily changes added up by week, Monday to Sunday' })));
-    root.appendChild(h('p', { class: 'prose' }, 'Each week adds up the entries on the ', h('a', { href: '#/changes', text: 'Daily changes' }), ' tab. A company\'s line runs from its model value before its first change that week to its value after its last one, so a change that was reversed within the week shows only its net effect, and the reasons are listed by day. Nothing is measured again here, and prices do not enter, so a stock move alone never shows.'));
-    if (!weeks.length) { root.appendChild(h('p', { class: 'empty', text: 'No day has been logged yet. The first daily run starts the first week here.' })); mount(root, 'weekly'); return; }
-    var thisWeek = weekStartOf(isoDay(new Date()));
-    weeks.forEach(function (w, idx) {
-      var t = w.totals;
-      var head = fmtSpan(w.start, w.end) + (w.start === thisWeek ? ', so far' : '') + ' · '
-        + (t.companies ? t.companies + (t.companies === 1 ? ' company' : ' companies') + ' moved (' + t.up + ' up, ' + t.down + ' down' + (t.flat ? ', ' + t.flat + ' unchanged' : '') + '), ' + t.assets + (t.assets === 1 ? ' drug' : ' drugs') : 'no rNPV moved')
-        + ' · ' + t.days + (t.days === 1 ? ' day' : ' days') + ' logged' + (t.companies && t.quiet ? ', ' + t.quiet + ' with no change' : '') + (t.checked ? ' · ' + t.checked + ' checked' : '');
-      var body = h('div', null);
-      var busy = w.days.filter(function (e) { return (e.companies || []).length; });
-      if (busy.length) body.appendChild(h('ul', { class: 'list prose', style: 'margin-bottom:12px' }, busy.map(function (e) {
-        var n = e.companies.length;
-        return h('li', null, h('b', { text: dayLabel(e.date) }), ' · ' + n + (n === 1 ? ' company' : ' companies') + ' moved' + (has(e.summary) ? ': ' + e.summary : ''));
-      })));
-      body.appendChild(w.companies.length ? changesTable(w.companies, 6) : h('p', { class: 'empty', text: 'Nothing changed any drug\'s value that week.' }));
-      root.appendChild(idx === 0
-        ? h('section', { class: 'section' }, h('h2', { text: head }), body)
-        : h('details', { class: 'fp-out' }, h('summary', { text: head }), body));
+    root.appendChild(h('div', { class: 'page-head' }, h('h1', { text: 'All changes' }),
+      h('span', { class: 'sub', text: (w.last ? 'last run ' + fmtDate(w.last) + ' · ' : '') + 'every change to a model value, company by company, added to as new data comes in' })));
+    root.appendChild(h('p', { class: 'prose' }, 'Every change on the ', h('a', { href: '#/changes', text: 'Daily changes' }), ' tab, in one list. Whenever new data changes a model value (a trial result, an FDA decision, quarterly sales, a balance sheet, a fresh review of a record), that evening\'s run adds it here. ' +
+      'A company\'s line runs from its model value before its first logged change to its value now, and a drug\'s likewise, so a change that was later reversed shows only its net effect, and each reason is listed with its date. Nothing is measured again here, and prices do not enter, so a stock move alone never shows.'));
+    if (!w.days.length) { root.appendChild(h('p', { class: 'empty', text: 'No day has been logged yet. The first daily run starts the list.' })); mount(root, 'all-changes'); return; }
+    var head = 'Since ' + fmtDate(w.first) + ' · '
+      + (t.companies ? t.companies + (t.companies === 1 ? ' company' : ' companies') + ' moved (' + t.up + ' up, ' + t.down + ' down' + (t.flat ? ', ' + t.flat + ' with no net change' : '') + '), ' + t.assets + (t.assets === 1 ? ' drug' : ' drugs') : 'no rNPV moved')
+      + ' · ' + t.days + (t.days === 1 ? ' day' : ' days') + ' logged' + (t.checked ? ' · ' + t.checked + ' companies checked' : '');
+    var sec = h('section', { class: 'section' }, h('h2', { text: head }));
+    var again = function () { rerender(viewAllChanges); };
+    var segOf = function (label, key, options) {
+      var seg = h('div', { class: 'seg', role: 'group', 'aria-label': label });
+      options.forEach(function (o) {
+        seg.appendChild(h('button', { type: 'button', 'data-fk': 'allchg-' + key + ':' + o[0], 'aria-pressed': String(allChgState[key] === o[0]), text: o[1], onclick: function () { allChgState[key] = o[0]; again(); } }));
+      });
+      return h('span', null, h('span', { class: 'ctl-label', text: label }), seg);
+    };
+    if (allChgState.show === 'flat' && !t.flat) allChgState.show = 'all';
+    var find = h('input', { class: 'reg-find', type: 'search', value: allChgState.find, placeholder: 'Company, ticker or drug', 'aria-label': 'Find in the list', 'data-fk': 'allchg-find' });
+    find.addEventListener('input', function () {
+      var v = find.value;
+      clearTimeout(allChgState.timer);
+      allChgState.timer = setTimeout(function () {
+        allChgState.find = v;
+        if (location.hash.indexOf('#/all-changes') !== 0 && location.hash.indexOf('#/weekly') !== 0) return;   // the reader has gone to another view since typing: do not draw this one over it
+        again();
+        var el = view.querySelector('[data-fk="allchg-find"]');   // the box is rebuilt: put the caret back at the end of what was typed
+        if (el && document.activeElement === el) { try { el.setSelectionRange(v.length, v.length); } catch (e) { /* a field without a caret */ } }
+      }, 180);
     });
-    mount(root, 'weekly');
+    if (t.companies) sec.appendChild(h('div', { class: 'bar mech-bar' },
+      segOf('Show', 'show', [['all', 'All (' + t.companies + ')'], ['up', 'Up (' + t.up + ')'], ['down', 'Down (' + t.down + ')']].concat(t.flat ? [['flat', 'No net change (' + t.flat + ')']] : [])),
+      segOf('Order', 'order', [['size', 'Largest move'], ['recent', 'Most recent']]),
+      find));
+    var q = allChgState.find.trim().toLowerCase();
+    var size = function (a, b) { return Math.abs(b.deltaPct || 0) - Math.abs(a.deltaPct || 0) || Math.abs(b.deltaPerShare) - Math.abs(a.deltaPerShare); };
+    var rows = w.companies.filter(function (x) { return (allChgState.show === 'all' || x.dir === allChgState.show) && (!q || x.hay.indexOf(q) >= 0); })
+      .sort(allChgState.order === 'recent' ? function (a, b) { return a.lastDay < b.lastDay ? 1 : a.lastDay > b.lastDay ? -1 : size(a, b); } : size);
+    if (!t.companies) sec.appendChild(h('p', { class: 'empty', text: 'Nothing has changed any drug\'s value yet.' }));
+    else if (!rows.length) sec.appendChild(h('p', { class: 'empty', text: 'No company in the list matches.' }));
+    else sec.appendChild(changesTable(rows, 6));
+    root.appendChild(sec);
+    root.appendChild(h('details', { class: 'fp-out' }, h('summary', { text: 'The ' + (t.days === 1 ? 'day' : t.days + ' days') + ' behind this list' + (t.quiet ? ' (' + t.quiet + ' with no change)' : '') }),
+      h('ul', { class: 'list prose' }, w.days.slice().reverse().map(function (e) {
+        var n = (e.companies || []).length;
+        return h('li', null, h('b', { text: fmtDate(e.date) }), ' · ' + (n ? n + (n === 1 ? ' company' : ' companies') + ' moved' : 'no rNPV moved') + (has(e.summary) ? ': ' + e.summary : ''));
+      }))));
+    mount(root, 'all-changes');
   }
 
 
@@ -3375,7 +3399,7 @@
       case 'mechanisms': viewMechanisms(parts[1]); break;
       case 'ai': viewAI(); break;
       case 'changes': viewChanges(); break;
-      case 'weekly': viewWeekly(); break;
+      case 'all-changes': case 'weekly': viewAllChanges(); break;   // 'weekly' is the tab's address before it became one running list
       case 'judgment': viewJudgment(); break;
       case 'method': viewMethod(); break;
       default: if (oldCalendar) viewCatalyst('calendar'); else viewCompanies();
