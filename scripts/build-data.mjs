@@ -302,7 +302,7 @@ for (const file of companyFiles) {
     spending: spendingOf(c.spending, where),
     pipelinePromise: promiseOf(c.pipelinePromise, where, c.assets),
     ticker: T, name: str(c.name), exchange: str(c.exchange), hq: str(c.hq), website: str(c.website),
-    status: pick(c.status, ['independent', 'pending_acquisition', 'acquired_or_delisted'], 'independent', where, 'status'), statusNote: str(c.statusNote), profile,
+    status: pick(c.status, ['independent', 'proposal_received', 'pending_acquisition', 'acquired_or_delisted'], 'independent', where, 'status'), statusNote: str(c.statusNote), profile,
     oneLiner: str(c.oneLiner), whyOnList: str(c.whyOnList),
     therapeuticAreas: (c.therapeuticAreas || []).map(str).filter(Boolean),
     market: {
@@ -321,6 +321,7 @@ for (const file of companyFiles) {
     catalysts, assets,
     sources: cleanSources(c.sources), researchNotes: str(c.researchNotes),
   };
+  // proposal_received: a takeover proposal is public but nothing is signed. The company page shows the status and its note under the one-liner; the model is not changed by it.
   if (company.status !== 'independent') warn(where, `status is ${company.status}`);
 
   // model sanity check
