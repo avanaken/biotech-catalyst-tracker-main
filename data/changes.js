@@ -951,7 +951,7 @@ window.BT.changes = [
  },
  {
   "date": "2026-12-10",
-  "builtAt": "2026-12-10T14:53:01.721Z",
+  "builtAt": "2026-12-10T16:49:26.895Z",
   "checked": [
    "VNDA",
    "OLMA",
@@ -961,15 +961,99 @@ window.BT.changes = [
    "AVZO",
    "CELC",
    "NTLA",
-   "PRLD"
+   "PRLD",
+   "TNGX",
+   "RLAY"
   ],
-  "summary": "No model value moved on 9 to 10 Dec 2026. Vanda rose 34% on Bausch Health's non-binding $7.00-a-share cash proposal, which this job does not model (left for the owner); Olema's SABCS poster catalysts were closed out with the data in the notes and no change to odds.",
+  "summary": "No model value moved on 9 to 10 Dec 2026. Vanda rose 34% on Bausch Health's non-binding $7.00-a-share cash proposal, which this job does not model (left for the owner); Olema's SABCS poster catalysts were closed out with the data in the notes and no change to odds. Later the same day: Second reviews by a different model (Fable 5.2) of Tango and Relay, the two records priced furthest above their model value. Relay's model value rose from $3.71 to $3.98 a share on two changed inputs; Tango's review changed no input.",
   "totals": {
-   "companies": 0,
-   "assets": 0,
-   "up": 0,
+   "companies": 1,
+   "assets": 3,
+   "up": 1,
    "down": 0
   },
-  "companies": []
+  "companies": [
+   {
+    "ticker": "RLAY",
+    "name": "Relay Therapeutics, Inc.",
+    "perShareOld": 3.71,
+    "perShareNew": 3.98,
+    "deltaPerShare": 0.27,
+    "deltaPct": 7.2,
+    "pipelineOldM": 26.2,
+    "pipelineNewM": 88.9,
+    "balanceSheetDeltaM": 0,
+    "sharesChanged": false,
+    "assets": [
+     {
+      "id": "zovegalisib-2l-breast-cancer",
+      "drug": "zovegalisib",
+      "indication": "HR-positive, HER2-negative advanced breast cancer with a PIK3CA mutation after a CDK4/6 inhibitor (second line), with fulvestrant",
+      "rNPVOldM": 51.1,
+      "rNPVNewM": 77.5,
+      "deltaM": 26.4,
+      "added": false,
+      "inputs": [
+       {
+        "field": "loss of exclusivity",
+        "old": 2041,
+        "new": 2042.5
+       }
+      ],
+      "why": "Loss of exclusivity 2041 to 2042.5 (expected patent term extension, capped at about 2043.6, less about a year for a Medicare negotiated price).",
+      "sources": []
+     },
+     {
+      "id": "zovegalisib-1l-breast-cancer",
+      "drug": "zovegalisib",
+      "indication": "HR-positive, HER2-negative advanced breast cancer with a PIK3CA mutation in first line, endocrine-sensitive and endocrine-resistant, with atirmociclib and endocrine therapy",
+      "rNPVOldM": -108.2,
+      "rNPVNewM": -84.1,
+      "deltaM": 24,
+      "added": false,
+      "inputs": [
+       {
+        "field": "peak sales ($M)",
+        "old": 750,
+        "new": 850
+       },
+       {
+        "field": "loss of exclusivity",
+        "old": 2041,
+        "new": 2042.5
+       }
+      ],
+      "why": "Peak sales $750M to $850M (45,000 patients a year, as in the second-line build) and loss of exclusivity 2041 to 2042.5.",
+      "sources": []
+     },
+     {
+      "id": "zovegalisib-vascular-anomalies",
+      "drug": "zovegalisib",
+      "indication": "PIK3CA-driven vascular anomalies (PIK3CA-related overgrowth spectrum, lymphatic and venous malformations) in adults and children",
+      "rNPVOldM": 33.3,
+      "rNPVNewM": 45.6,
+      "deltaM": 12.3,
+      "added": false,
+      "inputs": [
+       {
+        "field": "loss of exclusivity",
+        "old": 2041,
+        "new": 2042.5
+       }
+      ],
+      "why": "Loss of exclusivity 2041 to 2042.5, as on the breast cancer lines.",
+      "sources": []
+     }
+    ],
+    "why": "Second review by a different model (Fable 5.2), 10 Dec 2026. Two inputs changed. Loss of exclusivity on the three zovegalisib lines moved from 2041 to 2042.5: Relay says in its annual report that it expects to seek a patent term extension, which the 14-year cap would end at about 2043.6, and about a year is taken off for a Medicare negotiated price. First-line peak sales moved from $750M to $850M: the build now uses the same 45,000 patients a year as the second-line build, where it had 40,000. No odds, costs or share count changed. The review found that the gap to the share price does not rest on an input error: with every approval treated as certain the model value is $8.04 a share.",
+    "sources": [
+     {
+      "title": "Relay 10-K for 2025",
+      "date": "2026.02.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526076739/rlay-20251231.htm"
+     }
+    ]
+   }
+  ]
  }
 ];
