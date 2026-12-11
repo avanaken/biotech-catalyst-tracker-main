@@ -216,6 +216,18 @@ A gap to the model value can rest on spending the model leaves out or on generou
   - A gap-case figure is fixed at the date of the case and in places already includes cuts to inputs, so the stress test on top of it counts some cuts twice.
   - The stress factors are round numbers, not estimates. The Excel export does not carry these two readings.
 
+## Price check
+
+Two figures that second reviews had been working out by hand, now computed for every company from the same price, engine call and browser edits as the company page:
+
+- Value if all approved: the model value per share of a deep copy of the company in which every drug line has P(approval) and P(next catalyst) at 100%, nothing else changed. At certain approval the engine charges the remaining development cost in full, so this can come out below the model value (MPLT does).
+- Peak needed: the lead line's peak sales at which the model value per share equals the share price, every other input unchanged. The lead line is the one named by `pipelinePromise.assetId`, else the line with the largest peak sales. Found by bisection between 0 and 200 times the modelled peak, to within half a cent a share. If the value at a peak of 0 already reaches the price the line is "covered without this drug"; if 200 times is not enough it says so; if the line has no peak or its value does not rise with the peak (2x tested against 1x) it is "not computed".
+- Reading, with ceiling = the larger of the model value and the value if all approved: at or below the model value; within reach of the modelled drugs (price above the model value and at or below the ceiling, so the odds matter); beyond the modelled drugs (price above the ceiling: the gap rests on what the model does not count, such as larger sales or uses and drugs it does not model, and a change to the odds cannot close it).
+
+Limits: the first figure changes only the odds and the second only the lead drug's peak sales; neither adds a drug or a use the record does not model. Both are model output, not forecasts or targets.
+
+Code: `js/pricecheck.js` (the calculation; it calls `js/rnpv.js` and does not change it; a browser script that also loads with `require` in Node). `js/app.js` shows a Price check block on each company page (after the stress test) and the `#/price-check` tab, and caches each company's result until its price or edits change. All companies take well under a second in Node.
+
 ## Best-in-class screen
 
 Each `data/src/bic/<id>.json` records, for one class: the drug to beat and its weak point, any head-to-head trials, 1 to 5 scores (efficacy, safety, convenience, evidence), and for each tracked drug a status, an evidence grade and the event that would prove or disprove it.
