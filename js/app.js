@@ -165,12 +165,25 @@
   // A company re-priced after the tracker's price date, because news made the older close misleading, says so on its row and in the top line.
   function pricedLate(c) { return !!(c && c.market && has(c.market.priceDate) && c.market.priceDate !== (META.priceDate || META.asOf)) && !liveQuote(c); }
   function lateNote(c) { return pricedLate(c) ? ' · price at ' + fmtDate(c.market.priceDate) : ''; }
-  function valuationOf(c) {
+  function valuationOpts(c) {
     var e = editsOf(c.ticker);
-    return RNPV.valueCompany(withLive(c), {
+    return {
       discountRate: e.discountRatePct != null ? e.discountRatePct / 100 : undefined,
       overrides: e.assets || {}
-    });
+    };
+  }
+  function valuationOf(c) { return RNPV.valueCompany(withLive(c), valuationOpts(c)); }
+  // Price check (js/pricecheck.js): the same company, price and engine call as valuationOf, worked out once per company and kept
+  // until its price or this browser's edits to it change, so redrawing a list does not work it out again.
+  var pcCache = {};
+  function priceCheckOf(c) {
+    if (typeof PriceCheck === 'undefined') return null;
+    var eff = withLive(c), key = eff.market.price + '|' + JSON.stringify(store[c.ticker] || null);
+    var hit = pcCache[c.ticker];
+    if (hit && hit.key === key) return hit.r;
+    var r = PriceCheck.compute(eff, valuationOpts(c));
+    pcCache[c.ticker] = { key: key, r: r };
+    return r;
   }
   function assetOf(c, id) { return (c.assets || []).filter(function (a) { return a.id === id; })[0] || null; }
   function isPassed(k) { var d = parseISO(k.windowEnd || k.date); return !!d && d < today(); }
@@ -915,6 +928,7 @@
         chartEl),
       null));
     add(root, stressSection(c, val, m.price));
+    add(root, priceCheckSection(c));
 
     // pipeline
     var ptb = h('tbody');
@@ -1348,6 +1362,10 @@
       h('p', { text: 'Gap-closing ranking (29 Nov 2026): the companies read as cheap for a reason whose assets grade Solid were taken one step further. For each, an analyst set out the reason for the low price, the dated events that would settle it, the odds of each, what a share would be worth on the model after a good and a bad outcome, and the money the company needs first, and checked for news since the research. Two skeptics challenged each case, one on the dates and odds and one on whether a good outcome would in fact close the gap, and an editor kept the more cautious figure wherever they differed, so the value after costs is the lowest of three estimates and in places includes a cut to an input the skeptics could not support (each case says how it was reached). Three judges then ranked the companies, each on a different question: the probability-weighted payoff, how soon and how cleanly the question is settled, and which would be least regretted if the event disappoints. The order shown adds the three ranks. The odds and values are judgments made by a research model on the lighter setting, the values rest on this page\'s model, and a company can rank first and still lose money.' }),
       h('p', { text: 'Pipeline cut (29 Nov 2026): a different question from the asset grade, which favours approved drugs. The companies priced below the model value with a quarter or more of their drug value in drugs not yet approved were taken, and two things were done for each from its research record. First, the spending the drug-by-drug model leaves out was estimated: general and administrative expense, research that belongs to none of the modelled drugs and pre-launch selling cost, as a yearly figure charged until the company can fund itself, and the shares it will probably have to sell before then. The page charges that spending at the company\'s discount rate, before tax, and issues the new shares at the share price; the result is the value after spending. Second, the lead unapproved drug was graded on its evidence. Proven in a controlled trial: a randomized, controlled trial met its primary endpoint with a meaningful effect and the filing rests on it. Strong signal: a controlled Phase 2, or a registrational single-arm study where the regulator accepts one, showed a clear effect on the pivotal endpoint, the mechanism is validated by an approved drug or by human genetics, and a pivotal trial is running with an agreed design. Early signal: the case rests on open-label, small or biomarker-only data, a mixed Phase 2, a mechanism not yet validated in the disease, or a pivotal design not yet agreed. Contested: a pivotal trial missed or gave a mixed result, the regulator has refused or disputed the package, or a safety problem threatens the label. A skeptic checked each estimate and each grade. The list shows the companies priced below the value after spending whose lead drug grades in the top two. The grade is read from the research record and not from a fresh comparison with competing drugs, and the spending estimate is the largest source of error in the value.' }),
       h('p', { text: 'Stress test and value after costs (8 Dec 2026): two harsher readings sit beside the gap on the Value tab and on each company page. After costs takes off the spending the model leaves out and adds the shares the company will probably have to sell; it comes from the spending estimate in the record or, where there is none, from the value a gap-closing case worked out by hand. Since 9 Dec 2026 the new shares are counted at the share price or, when it is lower, at the model value per share: sold for more than the model value they would add to the value of today\'s shares, and the value after costs could come out above the value before them. Where the model value is not above zero no price on the model would sell the shares, so the spending comes off and nothing is raised. The stress test cuts the odds of approval by a third for every drug not yet approved, cuts the commercial value of every drug by a quarter and counts nothing for a drug before Phase 3, neither its value nor its development cost; cash and debt are unchanged. With both applied, the development the model sets against the dropped drugs is taken off as well: the company still pays for it and no cost estimate covers it. Thirteen companies with drugs on the market had no cost estimate and were given one on 8 Dec 2026: the gap between the company\'s operating result and what the model credits at today\'s sales, with development taken as the model charges it and stock compensation counted as a cost, followed along the model\'s own sales with costs flat and with costs growing 3% a year, the midpoint taken, charged until the gap closes and for five years at most. Where the record already stated a larger figure for the same costs and a skeptic could support it, the record\'s figure was kept. Four second analysts checked the thirteen against the records and the quarterly filings the same day; nine estimates changed, four were kept, and all thirteen are marked as checked. Limits: the spending is charged before tax; stock compensation is charged at today\'s expense as a stand-in for the awards still to be made, which is too little where a company grants more than that (Arcutis granted about twice it in 2026) and too much where it grants less, and each of the thirteen says what it would be without it; for the thirteen the estimate assumes the cost base does not fall when a development programme ends; a gap-case figure is fixed at its date and can already include cuts to inputs, so the stress test on top of it counts some cuts twice; the stress factors are round numbers, not estimates; and a company that passes both readings by less than 10% is at the line, not clear of it.' }))));
+    root.appendChild(section('Price check', null, h('div', { class: 'prose' },
+      h('p', { text: 'Two figures sit on each company page and on the Price check tab, worked out from the same model and the same share price as the rest of the page, with any edits made in this browser. Value if all approved is the model value per share with the odds of approval and of the next catalyst set to 100% on every modelled drug line and nothing else changed; at certain approval the remaining development cost is charged in full, so for a few companies it comes out below the model value. Peak needed is the peak sales of the lead drug at which the model value per share equals the share price, with that drug\'s odds, timing, margin, exclusivity and costs and every other line as the record has them. The lead drug is the one named under Pipeline promise, or else the line with the largest peak sales. It is found by halving the interval between nothing and ' + (typeof PriceCheck !== 'undefined' ? PriceCheck.MAX_MULTIPLE : 200) + ' times the modelled peak until the value is within half a cent of the price. Where the rest of the model already reaches the price, the page says the price is covered without this drug.' }),
+      h('p', { text: 'The reading compares the price with the model value and with the larger of the model value and the value if all approved. At or below the model value: the price is no more than the model value. Within reach of the modelled drugs: the price lies between the two, so a different view of the odds could close the gap. Beyond the modelled drugs: the price is above both, so even with every approval certain the model does not reach it; the gap rests on what the model does not count, such as larger sales or uses and drugs it does not model, and a change to the odds cannot close it.' }),
+      h('p', { text: 'Limits: the first figure changes only the odds and the second only the lead drug\'s peak sales; neither adds a drug or a use the record does not model, and neither changes the discount rate, the timing or the costs. A peak several times the modelled one is a measure of the gap, not a judgment that such sales are possible or impossible. Both are model outputs, not forecasts or targets.' }))));
     var mw = MECH.weights || {};
     root.appendChild(section('New mechanisms', null, h('div', { class: 'prose' },
       h('p', { text: 'A separate question from value: which drugs on the tracker work in a way no approved medicine does, and how interesting is the mechanism. A drug is listed when it is not yet approved and fits one of four kinds. A new kind of medicine: none of its type is approved. A new target: no approved medicine acts on it. A known target hit in a new way: for example destroying a protein that approved drugs only block, hitting one subtype or one mutant form, or switching on what others switch off. A proven mechanism in a new disease: the mechanism is approved elsewhere and nothing of its kind is approved in this disease. Approved means approved by the FDA or, where a search found it, by the regulator in China, Europe or Japan. A drug that is itself approved abroad but not in the US stays on the list if it is the first of its kind. Left out: follow-on drugs in an approved class, new formulations, new ways of delivering an approved mechanism in the same disease, and drugs whose target the company has not disclosed.' }),
@@ -1565,6 +1583,37 @@
       h('p', { class: 'note', text: 'Estimated from the research record' + (sIn.date ? ' on ' + fmtDate(sIn.date) : '') + (sIn.checked ? ' and checked by a skeptic.' : '. It has not had a second check.') })));
     else if (sp && sIn) add(sec, h('p', { class: 'note', text: 'The three inputs behind the costs are set out under Pipeline promise above.' }));
     return sec;
+  }
+
+  // ---------- price check (js/pricecheck.js; README, "Price check") ----------
+  var PC_SHORT = { within: 'Within reach', beyond: 'Beyond', at: 'At or below' };
+  var PC_ORDER = { within: 0, beyond: 1, at: 2 };
+  function fmtTimes(x) { return isNum(x) ? (x >= 10 ? Math.round(x).toFixed(0) : x.toFixed(1)) : '–'; }
+  function pcChip(r) { return r && r.reading ? h('span', { class: 'chip', title: r.readingLabel, text: PC_SHORT[r.reading] }) : h('span', { class: 'muted', text: '–' }); }
+  // The peak sales the price needs on the lead line, in a few words: short for the table, a sentence for the company page.
+  function pcNeededText(r, long) {
+    var n = r.needed;
+    if (n.status === 'found') return long ? 'about ' + fmtM(n.peak) + ' a year at peak, against the ' + fmtM(r.lead.peak) + ' modelled (about ' + fmtTimes(n.multiple) + ' times)' : fmtM(n.peak);
+    if (n.status === 'covered') return long ? 'none: the rest of the model already reaches the price, so it is covered without this drug' : 'Covered without this drug';
+    if (n.status === 'above') return 'more than ' + PriceCheck.MAX_MULTIPLE + ' times the modelled figure';
+    return long ? 'not computed (the line has no peak figure, or its value does not rise with the peak)' : 'Not computed';
+  }
+  function pcReadingSentence(r) {
+    if (r.reading === 'at') return 'At or below the model value: the price of ' + fmtPrice(r.price) + ' is no more than the model value of ' + fmtPrice(r.value) + '.';
+    if (r.reading === 'within') return 'Within reach of the modelled drugs: the price lies between the model value and the value with every approval certain, so the odds of approval matter here.';
+    return 'Beyond the modelled drugs: even with every approval certain the model reaches only ' + fmtPrice(r.certain) + (r.certain < r.value ? ' (less than the model value, because the remaining development cost is then charged in full)' : '') + ', so the gap rests on what the model does not count (larger sales, or uses and drugs it does not model), and no change to the odds can close it.';
+  }
+  function priceCheckSection(c) {
+    var r = priceCheckOf(c);
+    if (!r || !r.reading) return null;
+    var L = r.lead;
+    return section('Price check', null,
+      kv([
+        ['If every approval were certain', [h('span', { class: 'num', text: fmtPrice(r.certain) }), ' a share, against a model value of ', h('span', { class: 'num', text: fmtPrice(r.value) }), ' and a price of ', h('span', { class: 'num', text: fmtPrice(r.price) })]],
+        ['Peak sales the price needs', L ? [h('b', { text: L.drug }), ': ' + pcNeededText(r, true)] : 'No drug line to test.'],
+        ['Reading', pcReadingSentence(r)]
+      ]),
+      h('p', { class: 'note' }, 'Model output, not a forecast or a target. The first figure changes only the odds; the second only the lead drug\'s peak sales. ', h('a', { href: '#/price-check', text: 'Every company' }), ' · ', h('a', { href: '#/method', text: 'Method' })));
   }
   function promiseSection(c) {
     var p = c.pipelinePromise, val = valuationOf(c), sp = val.spending, sIn = c.spending;
@@ -3039,6 +3088,80 @@
     mount(root, 'all-changes');
   }
 
+  // ---------- price check: every company, the value with every approval certain and the peak sales the price needs ----------
+  var pcState = { show: 'all', find: '', timer: null };
+  function viewPriceCheck() {
+    var root = h('div', { class: 'page' });
+    root.appendChild(h('div', { class: 'page-head' }, h('h1', { text: 'Price check' }),
+      h('span', { class: 'sub', text: 'where a review of the odds could close the gap to the price, and where it could not' })));
+    root.appendChild(h('p', { class: 'prose' }, 'Two figures for every company, from the same model and price as its page. Value if all approved is the model value per share with every modelled approval certain; nothing else changes. Peak needed is the peak sales the lead drug would need for the model value to equal the share price, with every other input as the record has it. ' +
+      'Within reach: the price lies between the model value and the value with every approval certain, so the odds matter. Beyond: the price is above both, so the gap rests on what the model does not count, and no change to the odds can close it. How each is worked out is on the ', h('a', { href: '#/method', text: 'Method' }), ' tab.'));
+    var rows = COMPANIES.map(function (c) { return { c: c, r: priceCheckOf(c) }; }).filter(function (x) { return x.r && x.r.reading; });
+    if (!rows.length) { root.appendChild(h('p', { class: 'empty', text: 'No company has a model value and a price to check.' })); mount(root, 'price-check'); return; }
+    var n = { all: rows.length, within: 0, beyond: 0, at: 0 };
+    rows.forEach(function (x) { n[x.r.reading]++; });
+    if (pcState.show !== 'all' && !n[pcState.show]) pcState.show = 'all';
+    var again = function () { rerender(viewPriceCheck); };
+    var seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Show' });
+    [['all', 'All'], ['within', PC_SHORT.within], ['beyond', PC_SHORT.beyond], ['at', PC_SHORT.at]].forEach(function (o) {
+      seg.appendChild(h('button', { type: 'button', 'data-fk': 'pc-show:' + o[0], 'aria-pressed': String(pcState.show === o[0]), text: o[1] + ' (' + n[o[0]] + ')', onclick: function () { pcState.show = o[0]; again(); } }));
+    });
+    var find = h('input', { class: 'reg-find', type: 'search', value: pcState.find, placeholder: 'Company, ticker or drug', 'aria-label': 'Find in the list', 'data-fk': 'pc-find' });
+    find.addEventListener('input', function () {
+      var v = find.value;
+      clearTimeout(pcState.timer);
+      pcState.timer = setTimeout(function () {
+        pcState.find = v;
+        if (location.hash.indexOf('#/price-check') !== 0) return;   // the reader has gone to another view since typing
+        again();
+        var el = view.querySelector('[data-fk="pc-find"]');   // the box is rebuilt: put the caret back at the end of what was typed
+        if (el && document.activeElement === el) { try { el.setSelectionRange(v.length, v.length); } catch (e) { /* a field without a caret */ } }
+      }, 180);
+    });
+    root.appendChild(h('div', { class: 'bar mech-bar' }, h('span', null, h('span', { class: 'ctl-label', text: 'Show' }), seg), find));
+    // The gap as the rest of the site measures it: the model value against the price.
+    var gap = function (r) { return r.price > 0 && isNum(r.value) ? r.value / r.price - 1 : null; };
+    var q = pcState.find.trim().toLowerCase();
+    var shown = rows.filter(function (x) {
+      if (pcState.show !== 'all' && x.r.reading !== pcState.show) return false;
+      if (!q) return true;
+      var L = x.r.lead;
+      return (x.c.name + ' ' + x.c.ticker + ' ' + (L ? L.drug + ' ' + (L.indication || '') : '')).toLowerCase().indexOf(q) >= 0;
+    }).sort(function (a, b) {
+      return PC_ORDER[a.r.reading] - PC_ORDER[b.r.reading] || Math.abs(gap(b.r) || 0) - Math.abs(gap(a.r) || 0) || a.c.name.localeCompare(b.c.name);
+    });
+    if (!shown.length) root.appendChild(h('p', { class: 'empty', text: 'No company in the list matches.' }));
+    else {
+      var tb = h('tbody');
+      shown.forEach(function (x) {
+        var r = x.r, co = x.c, L = r.lead, nd = r.needed;
+        tb.appendChild(clickable(h('tr', null,
+          h('td', { class: 'co' }, h('div', { class: 'l1' }, h('a', { href: '#/company/' + encodeURIComponent(co.ticker), text: co.name })), h('div', { class: 'l2' }, h('span', { class: 'tick', text: co.ticker }), (hasEdits(co.ticker) ? ' · edited' : '') + lateNote(co))),
+          h('td', { class: 'r num', text: fmtPrice(r.price) }),
+          h('td', { class: 'r num' }, h('div', { text: fmtPrice(r.value) }), h('div', { class: 'l2 nowrap', text: fmtSignedPct(isNum(gap(r)) ? gap(r) * 100 : null) + ' vs price' })),
+          h('td', { class: 'r num', text: fmtPrice(r.certain) }),
+          h('td', null, pcChip(r)),
+          h('td', { class: 'lead' }, L ? [h('div', { class: 'l1', title: L.drug, text: clip(L.drug, 30) }), h('div', { class: 'l2', title: L.indication, text: shortIndication(L.indication) })] : '–'),
+          h('td', { class: 'r num', text: L ? fmtM(L.peak) : '–' }),
+          h('td', { class: 'r num' }, nd.status === 'found' ? [h('div', { text: fmtM(nd.peak) }), h('div', { class: 'l2 nowrap', text: 'about ' + fmtTimes(nd.multiple) + ' times' })]
+            : h('span', { class: 'l2', text: nd.status === 'above' ? 'More than ' + PriceCheck.MAX_MULTIPLE + ' times' : pcNeededText(r, false) }))),
+          '#/company/' + encodeURIComponent(co.ticker)));
+      });
+      root.appendChild(h('div', { class: 'table-wrap' }, h('table', { class: 'grid' },
+        h('thead', null, h('tr', null,
+          h('th', { text: 'Company' }),
+          h('th', { class: 'r', text: 'Price' }),
+          h('th', { class: 'r' }, tipSpan('Model value', 'rNPV per share, as on the company page, with this browser\'s edits.')),
+          h('th', { class: 'r' }, tipSpan('If all approved', 'The model value per share with every modelled approval certain (odds at 100%), everything else unchanged.')),
+          h('th', null, tipSpan('Reading', 'At or below: the price is no more than the model value. Within reach: between the model value and the value with every approval certain. Beyond: above both.')),
+          h('th', null, tipSpan('Lead drug', 'The drug named under Pipeline promise on the company page; where there is none, the line with the largest peak sales.')),
+          h('th', { class: 'r', text: 'Modelled peak' }),
+          h('th', { class: 'r' }, tipSpan('Peak needed', 'The lead drug\'s peak sales at which the model value equals the price, every other input unchanged.')))), tb)));
+    }
+    root.appendChild(h('p', { class: 'note', text: 'Model output, not a forecast or a target. The first figure changes only the odds and the second only the lead drug\'s peak sales; neither adds a drug or a use the record does not model. Figures use live prices when they are available, and your edits on company pages. Research for discussion, not investment advice.' }));
+    mount(root, 'price-check');
+  }
+
 
   // ---------- agent view: the review agent's own adjustments, shown beside the model ----------
   // data/src/judgment.json -> data/judgment.js (scripts/build-data.mjs checks it). The model everywhere else in the tracker is rules and sources only; nothing here feeds it.
@@ -3385,6 +3508,7 @@
     if (parts[0] !== 'company') {
       listFrom = parts[0] === 'value' ? { href: '#/value', text: '← Value screen', tab: 'value' }
         : parts[0] === 'ai' ? { href: '#/ai', text: '← AI biotechs', tab: 'ai' }
+        : parts[0] === 'price-check' ? { href: '#/price-check', text: '← Price check', tab: 'price-check' }
         : parts[0] === 'catalyst' && parts[1] === 'events' ? { href: '#/catalyst/events' + (parts[2] ? '/' + encodeURIComponent(parts[2]) : ''), text: '← Event brief', tab: 'catalyst' }
         : parts[0] === 'catalyst' || oldCalendar ? { href: '#/catalyst' + (parts[1] === 'calendar' ? '/calendar' : ''), text: parts[1] === 'calendar' ? '← Catalyst calendar' : '← Catalyst list', tab: 'catalyst' }
         : null;
@@ -3395,6 +3519,7 @@
       case 'categories': viewCategories(parts[1]); break;
       case 'category': viewCategory(parts[1]); break;
       case 'value': viewValue(); break;
+      case 'price-check': viewPriceCheck(); break;
       case 'watch': viewWatch(); break;
       case 'mechanisms': viewMechanisms(parts[1]); break;
       case 'ai': viewAI(); break;
