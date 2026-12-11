@@ -1,0 +1,786 @@
+{
+ "ticker": "RNAC",
+ "name": "Cartesian Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Frederick, Maryland",
+ "website": "https://www.cartesiantherapeutics.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. Cartesian's EDGAR file since 1 Jan 2025 (read 11 Dec 2026) holds no merger proxy, tender-offer schedule or Form 425, and no 8-K after the results 8-K of 5 Nov 2026; the only later filing is Amendment No. 4 to the Schedule 13D of the largest holder (a director who co-founded the company, with a related trust), filed 3 Dec 2026: the trust sold 1,000,000 shares on 1 Dec 2026, about 997,000 of them in privately negotiated sales at $6.20 to $6.21, converted Series A preferred into 1,122,074 common shares on 2 Dec 2026, and states no plans regarding control. The individual and the trust report 18.8% and 17.2% of the common stock. Cartesian was formed when Selecta Biosciences merged with the private Cartesian in November 2023; former Selecta holders keep contingent value rights paid only from the Sobi gout licence and other legacy assets. The chief medical officer left on 31 May 2026; the chief executive, who also chairs the board, and the chief financial officer are unchanged.",
+ "profile": "clinical_stage",
+ "oneLiner": "Cartesian develops Descartes-08, a CAR-T made from the patient's own T cells with mRNA so that it fades within days, given as six weekly outpatient infusions without conditioning chemotherapy; its Phase 3 trial in myasthenia gravis (AURORA, run under an FDA Special Protocol Assessment) reads out in the first quarter of 2027.",
+ "whyOnList": "Found by the Candidates tab's sweep of newer kinds of medicine for Descartes-08 and researched in full on request on 11 Dec 2026, weeks before the AURORA Phase 3 readout that decides most of the value. At $5.64 the market value is $192.9M on 34.21M shares counted with the preferred stock as converted, and the market pays about $123M for the drug after $69.5M of cash net of the term loan. The model values Descartes-08 in myasthenia gravis at $236M and the shares at $8.72 (+55%), but the company must raise about $330M, 1.7 times its market value, to reach and fund a launch; after that and $95M a year of costs the drug line does not carry, the value is $3.63 (-36%). On a positive readout the model value rises to $16.17; on a miss it is below zero on the model's rules and about $0.4 to $0.8 of net cash per share by the time of the readout.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Immunology"
+ ],
+ "market": {
+  "price": 5.64,
+  "priceDate": "2026-12-10",
+  "marketCapUSDm": 192.9,
+  "sharesBasicM": 34.21,
+  "sharesDilutedM": 35.1,
+  "sharesNote": "Basic: 30,503,005 common shares at 31 Oct 2026 (cover of the Q3 10-Q, filed 5 Nov 2026) plus the common into which the non-voting convertible preferred converts at no cost, Series A 3,268,345 (98,050.372 preferred shares at about 33.33 each) and Series B 437,927 (one for one), at 30 Sep 2026 (10-Q note on reserved shares) = 34,209,277. The preferred is counted because it converts without payment, holders have converted it in tranches (758,001 common in April 2026; 1,122,074 on 2 Dec 2026 by the largest holder's trust, per its Schedule 13D/A of 3 Dec 2026) and its holders take part in the company's value as common holders would; the December conversion moves shares between the two classes and leaves the total unchanged. No at-the-market sales after 31 Oct 2026 were found. $5.64 x 34.21M = $192.9M. Diluted adds the 637,225 unvested restricted stock units in full = 34,846,502. Options: 3,547,608 at a weighted average exercise price of $10.72 (the 10-Q gives no table by exercise price; their intrinsic value was $2.1M at the higher September price, so at most about 0.37M net shares by the treasury method). The second check counts about 0.25M of them, because low-priced options exist and are being exercised ($1.2M of intrinsic value on vested options, 343,318 exercises at an average $2.30 in the nine months, and an officer's exercise of 19,369 options at $3.30 on 30 Nov 2026, per a Form 4), which gives a diluted count of about 35.10M, an estimate. The 19,369 new shares are not added to the basic count (0.06%). Left out at $5.64: 692,272 warrants at $46.76 (the 2022 warrants expire 11 Apr 2027); and the lenders' right to convert up to $15.0M of the term loan at $8.2526 (605,869 shares reserved; 1.82M shares at the full $15.0M). Not counted: replacement options over Series A preferred from the 2023 merger, whose remaining number is not disclosed. At the mean analyst target of $33.67 the diluted count would be about 39.1M: plus about 2.42M from the options by the treasury method on the single average price and about 1.82M from the lenders' conversion (which would retire $15.0M of debt). No pre-funded warrants, performance units or employee share purchase plan are disclosed. The shares trade directly on Nasdaq, not as depositary shares.",
+  "cashUSDm": 123.0,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported: cash and cash equivalents of $122,975K at 30 Sep 2026 (Q3 10-Q); the company holds no marketable securities. Left out: $1,735K of long-term restricted cash that secures letters of credit on leases (the company's own figure of $124.7M includes it). No financing or large payment after 30 Sep 2026 was found (the 10-Q's subsequent-events note reports none, and ATM sales after that date are not known). The figure already includes the $50.0M first tranche of the K2 HealthVentures loan (net proceeds $46.0M) and $22.8M of net ATM proceeds in 2026. As in the other records, the cash spent between 30 Sep 2026 and the price date (about $20M at the third quarter's rate of operating cash use) is not deducted.",
+  "debtUSDm": 53.5,
+  "debtNote": "Term loan from K2 HealthVentures under a loan and security agreement of 22 May 2026: $50.0M drawn of up to $150.0M; interest monthly at the greater of 8.95% or prime plus 2.20%; interest only for 36 months, then 12 equal monthly payments from 1 Jul 2029; maturity 1 Jun 2030; a final payment fee of 6.95% of funded principal, about $3.5M. Entered at $53.5M, the $50.0M principal plus the final fee, which is the total of the contractual payments the 10-Q lists for 2029 ($28.57M) and 2030 ($24.9M); the fee is counted at face and not discounted, which is cautious, and the interest (about $4.5M a year at the 8.95% floor) is charged in the spending, not here. The balance sheet's carrying amount of $50.2M nets an embedded derivative and issue discounts. The lenders may convert up to $15.0M at $8.2526 a share (above the price, so not counted). The lenders have a right to take part, for up to $5.0M in all, in future qualified financings, and the loan can be prepaid only in full, with a prepayment premium and an end-of-term fee (10-Q debt note). Later tranches: $25.0M drawable in 2027 on positive AURORA data plus at least $125M of new net cash (at least $75M from one equity financing); $25.0M in the first half of 2028 on a first US sale of Descartes-08; up to $50.0M more at the lenders' discretion. Covenants: from 1 Apr 2027, unrestricted cash of at least 80% of the amount owed while the market value is below $750M (50% once the second-tranche milestone is met); from 1 Jan 2029, net product revenue of at least $40.0M over each trailing three months, rising quarter on quarter. The modelled sales cannot meet the revenue test in 2029, so the loan would probably have to be repaid or renegotiated early; the cash schedule behind the raise repays it in full by mid-2030. Left out of debt: the contingent value right liability ($346.0M at 30 Sep 2026), which is paid only from the Sobi licence and other legacy proceeds and which the company has no duty to fund (see otherAssetsNote), operating leases ($10.1M), and the deferred tax liability ($6.9M), which is non-cash.",
+  "quarterlyOpexUSDm": 25.0,
+  "runwayGuidance": "Q3 2026 release (5 Nov 2026): cash, equivalents and restricted cash of $124.7M are expected to support planned operations, including completion of the AURORA trial, into 2028; the 10-Q says at least 12 months from filing and raises no going-concern doubt. Arithmetic from the 10-Q (second check): at the third quarter's rate of cash use ($27.7M a quarter) cash is about $95M at 31 Dec 2026, $68M at 31 Mar 2027 and $40M at 30 Jun 2027, which is below the loan's minimum-cash floor of about $43M (80% of $53.5M, from 1 Apr 2027 while the market value is under $750M) in June 2027. So \"into 2028\" holds only if the lenders waive the test, the market value passes $750M or shares are sold; the practical runway is to about mid-2027. The guidance was into mid-2027 until the loan of 22 May 2026, which the company said extended it into 2028, so the statement leans on the $50.0M already borrowed. Operating cash use was $70.9M in the first nine months of 2026 ($22.1M, $21.1M and $27.7M by quarter) and $73.9M in 2025. No dollar guidance for spending in 2026 or 2027 has been given; the releases say pre-commercial spending was accelerated and the medical affairs and commercial teams expanded. About $75.5M remained under the at-the-market programme at 30 Sep 2026.",
+  "ltmRevenueUSDm": 1.0,
+  "consensusPriceTargetUSD": 33.67,
+  "analystRatingSummary": "7 analysts (S&P Global data on stockanalysis.com, updated 24 Nov 2026, read 11 Dec 2026): consensus Strong Buy; mean target $33.67, median $38.50, range $16 to $44. Latest named actions, all Buy: H.C. Wainwright $25 (24 Nov 2026), Needham $40 (13 Nov 2026), Wedbush $38 and BTIG $44 (6 Nov 2026), TD Cowen with no target shown (5 Nov 2026), Cantor Fitzgerald $16 (7 Aug 2026). No published peak-sales figure for Descartes-08 was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. The contingent value rights and Sobi: under the CVR agreement of 6 Dec 2023, former Selecta holders receive the milestones and royalties from Sobi's licence of NASP (SEL-212, a gout treatment; up to $630.0M of milestones still possible and tiered royalties from the low double digits to the high teens) and other legacy proceeds, net of certain deductions, and the company has no contractual duty to fund any of it (10-K, 10-Q). The 10-K note on the licence says Sobi milestones and royalties must be distributed to CVR holders net of deductions, and the $30.0M BLA milestone of 2024 was distributed that way in March 2025; neither the 10-K nor the 10-Q names a share the company keeps, and the deductions are not itemized (the March 2025 distribution reimbursed lease payments on the Watertown building). So the $346.0M liability is not borrowing and the Sobi payments are not the shareholders': both are left out, and NASP gets no drug line (the FDA issued a complete response letter on manufacturing on 26 Jun 2026; Sobi's resubmission date is not known). Also not valued: the in vivo CAR-T programme licensed from WestGene in June 2026 (preclinical; its Phase 1 dates were dropped in November 2026), Descartes-08 in myositis and in the paediatric basket (no data yet; their cost is in the spending), Descartes-15 (paused), and a possible rare pediatric disease priority review voucher (the designation is for juvenile dermatomyositis, where the drug has no data). Tax: federal net operating losses of $209.0M at 31 Dec 2025, carried forward indefinitely with the 80% limit, state losses of $265.2M and research credits of $10.0M federal and $0.9M state, under a full valuation allowance (10-K); the tracker taxes all profit at 21% and does not value tax losses, so they are unvalued upside, and a large share issue could limit them under Section 382.",
+ "thesis": {
+  "bull": [
+   "The Phase 3 trial is run to a design the FDA agreed in writing under a Special Protocol Assessment in January 2025, which the FDA said is acceptable to support a BLA, subject to the outcome: about 100 AChR-antibody-positive patients, 1:1 against placebo, with the share improving by 3 points or more on MG-ADL at month 4 as the main measure. The registry puts primary completion at 30 Dec 2026, and Orphan Drug and RMAT designations are held.",
+   "In the AChR-positive patients of the randomized Phase 2b, 63.6% improved by 3 points or more on MG-ADL at month 3 against 25.0% on placebo, the Phase 3's own measure in its own population, and the mean MG-ADL change was -3.4 against +0.6 (P=0.04); of the Descartes-08 patients followed to month 12, 83% kept a clinically meaningful response (10 of 12 by the company's count; the paper gives 83.0% in its abstract and 80.0% in its discussion) after one six-week course.",
+   "Five relapsed patients responded again to a second course (MG-ADL -6.6 at month 12, four of five still responding), with no serious adverse events: the drug can be given again, which approved CAR-Ts that need conditioning chemotherapy cannot easily match.",
+   "It is outpatient, needs no conditioning chemotherapy, does not integrate into the genome and in more than 100 patients the company reports no cytokine release syndrome, neurotoxicity or infection related to the product, and no low antibody levels were seen in the Phase 2b, the retreatment data or the lupus data (the Phase 2b had a Grade 3 bacterial infection and herpes simplex reactivations on the drug, judged unrelated); the product is made in the company's own plant in Frederick, Maryland.",
+   "It is the only cell therapy in a randomized, double-blind, placebo-controlled Phase 3 in myasthenia gravis; Kyverna's CD19 CAR-T, which needs conditioning chemotherapy, finishes enrolling its open-label Phase 3 about mid-2027, roughly a year to 18 months behind.",
+   "The market for advanced drugs in myasthenia gravis is large and growing: Vyvgart alone sold $4,151M in 2025 at about $225,000 a year per patient."
+  ],
+  "bear": [
+   "The Phase 2b rests on few patients and a narrow analysis: the efficacy set was 26 of the 36 randomized (only patients at academic centres, defined in a protocol amendment dated on the day of the topline data cut-off), the primary result was P=0.0472 on the MG Composite, a scale the trial adopted as its primary outcome in January 2024 in place of MG-ADL, and on MG-ADL, the Phase 3's measure, the whole efficacy set improved by 4.1 points against 1.6 on placebo, a gap that was not tested; placebo arms in recent myasthenia gravis Phase 3s improved by up to about 3 points on MG-ADL, and a 100-patient Phase 3 has little room if the true effect is smaller.",
+   "The market is crowded and still filling: nine drugs are approved for generalised myasthenia gravis, two of them in November 2026 (AstraZeneca's Klygefa and, as reported, Regeneron's Livsayis), with a longer-acting FcRn drug (Immunovant's IMVT-1402, in Phase 3) and CD19 CAR-Ts behind them.",
+   "Durability is uncertain: the CAR fades within days, two of seven Phase 2a patients had lost their response by month 12 and a third relapsed later; all three were retreated, and the only repeat-dosing data are five patients, so the drug may work as an episodic treatment rather than a one-time one.",
+   "The company has about $123M of cash against a $53.5M loan, a cash covenant from April 2027 and a revenue covenant from 2029 that the modelled launch cannot meet; it will have to sell about $330M of equity, about 1.7 times its market value, to file, launch and reach its own funding. As arithmetic from the 10-Q, at the third quarter's rate of cash use ($27.7M a quarter) cash is about $95M at 31 Dec 2026, $68M at 31 Mar 2027 and $40M at 30 Jun 2027, which is below the loan's minimum-cash floor of about $43M (80% of $53.5M, from 1 Apr 2027 while the market value is under $750M) in June 2027, so the guidance of cash into 2028 holds only if the lenders waive the test, the market value passes $750M or shares are sold.",
+   "A first BLA for an autologous cell therapy from a company that has never sold a drug, with a single manufacturing site and FDA inspection of it still to come; the National Cancer Institute licence asks for reasonable efforts to file by the fourth quarter of 2026, which the mid-2027 filing misses, and no amendment has been disclosed; in the Phase 2b one collection in five did not yield the six doses.",
+   "Governance and holders: the chief medical officer left in May 2026, two directors received about 40% withheld votes in June 2026, and the largest holder's trust sold 1,000,000 shares at about $6.20 on 1 Dec 2026, days before the shares fell 15% and 13% on 7 and 8 Dec with no material company news."
+  ],
+  "keyDebate": "Will a six-week course of a fading mRNA CAR-T beat placebo clearly in a 100-patient Phase 3, in a disease where placebo patients often improve, on the strength of a Phase 2b whose efficacy set left out a quarter of the randomized patients? If it does, the model value is $16.17 a share before costs; if not, about $0.4 to $0.8 of net cash by the time of the readout. After the raise a launch needs, the value is $3.63 a share on today's 48% odds and $6.42 on a pass."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By 31 Dec 2026 (contract benchmark)",
+   "certainty": "fixed",
+   "event": "The National Cancer Institute licence for anti-BCMA CAR-T in myasthenia gravis asks for reasonable commercial efforts to submit a BLA by the fourth quarter of 2026; the company guides a BLA in mid-2027, and no waiver or amendment has been disclosed (10-K). The licence is non-exclusive; the NCI may terminate on a material default after notice and a cure period, and the filings do not say whether a missed date is a default.",
+   "assetId": "descartes-08-generalized-myasthenia-gravis",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "An amended benchmark disclosed in the 10-K for 2026, or no mention of a default; a notice of default would be read badly.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "1Q 2027 (guided; the registry's primary completion is 30 Dec 2026)",
+   "certainty": "guided",
+   "event": "Topline results of AURORA, the Phase 3 trial of Descartes-08 in AChR-antibody-positive generalised myasthenia gravis (about 100 patients, 1:1 against placebo, share with an MG-ADL improvement of 3 points or more at month 4)",
+   "assetId": "descartes-08-generalized-myasthenia-gravis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "The primary endpoint met with a responder gap of 25 points or more (the Phase 2b's AChR-positive patients: 63.6% against 25.0% on this measure at month 3), a placebo response near 30% or below, key secondary measures (MG Composite, QMG) supportive, and no cytokine release syndrome, neurotoxicity or serious infections in excess of placebo.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001453687/000145368726000110/exhibit991_earningsrelease.htm"
+  },
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early to mid March 2027 (estimated from the 9 Mar 2026 report)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the 10-K: cash at the end of 2026, runway, the status of the NCI licence benchmarks and any update on headcount and launch spending",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Cash near $100M at 31 Dec 2026 with runway still into 2028, an amended NCI benchmark disclosed, and a launch budget given.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000063/exhibit991_earningsrelease.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-04-01",
+   "dateLabel": "From 1 Apr 2027 (loan agreement)",
+   "certainty": "fixed",
+   "event": "The K2 HealthVentures minimum-cash covenant starts: unrestricted cash of at least 80% of the amount owed (about $43M on today's $53.5M) while the market value is below $750M",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Cash comfortably above the floor after the readout, or the floor falling away with a market value above $750M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q2 to Q3 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise after the AURORA readout to fund the filing and the launch (I assume about $330M in all before the company funds itself; the second loan tranche of $25.0M needs positive data plus at least $125M of new net cash, $75M of it from one equity financing)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A raise of $125M or more at a price well above $5.64 after a clean readout, unlocking the second tranche of the loan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/rnac-20260522.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided)",
+   "certainty": "guided",
+   "event": "Data from a subset of patients in TRITON, the randomized Phase 2 trial of Descartes-08 in dermatomyositis and antisynthetase syndrome, to inform the path to a pivotal trial (no drug line in the model)",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "A blinded interim on the first 10 patients at week 24 that keeps the trial going toward a pivotal size the FDA accepts, with total improvement scores well above placebo when unblinded.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001453687/000145368726000110/exhibit991_earningsrelease.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided)",
+   "certainty": "guided",
+   "event": "First data from HELIOS, the Phase 1/2 paediatric basket (childhood lupus, ANCA vasculitis, juvenile myasthenia gravis, juvenile dermatomyositis; no drug line in the model)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "A dose chosen with no dose-limiting toxicity and early responses in juvenile dermatomyositis or juvenile myasthenia gravis.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001453687/000145368726000110/exhibit991_earningsrelease.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "BLA submission to the FDA (CBER) for Descartes-08 in generalised myasthenia gravis (the odds shown include the chance that AURORA succeeds)",
+   "assetId": "descartes-08-generalized-myasthenia-gravis",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Submitted by mid-2027 with a request for priority review under the RMAT designation and manufacturing validation complete at the Frederick plant.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001453687/000145368726000110/exhibit991_earningsrelease.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "30 Sep 2027 (registry estimate)",
+   "certainty": "estimated",
+   "event": "AURORA study completion on the registry, after Part 2 (about 8 months of further follow-up and open-label treatment for eligible patients)",
+   "assetId": "descartes-08-generalized-myasthenia-gravis",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Responses holding to month 12 in Part 2 and placebo patients responding after crossover.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06799247"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "About 60 days after submission (estimated)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the BLA: acceptance, priority or standard review, goal date and whether an advisory committee is planned",
+   "assetId": "descartes-08-generalized-myasthenia-gravis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 46,
+   "winLooksLike": "Accepted with priority review, a goal date in the first quarter of 2028 and no advisory committee.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001453687/000145368726000110/exhibit991_earningsrelease.htm"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-07-31",
+   "dateLabel": "1Q to mid-2028 (estimated: a mid-2027 filing with priority or standard review)",
+   "certainty": "estimated",
+   "event": "FDA decision on Descartes-08 in generalised myasthenia gravis",
+   "assetId": "descartes-08-generalized-myasthenia-gravis",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 46,
+   "winLooksLike": "Approval for AChR-antibody-positive adults with outpatient administration, no boxed warning for T-cell malignancy and no REMS beyond certified treatment centres, and retreatment allowed in the label.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1453687/000145368725000050/pressrelease012725.htm"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-06-01",
+   "dateLabel": "By 1 Jun 2028 (loan agreement)",
+   "certainty": "fixed",
+   "event": "Deadline for the third K2 HealthVentures tranche ($25.0M): a first commercial sale of Descartes-08 in the US for generalised myasthenia gravis",
+   "assetId": "descartes-08-generalized-myasthenia-gravis",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 15,
+   "winLooksLike": "Approval and a first sale before 1 Jun 2028; the model's launch in the fourth quarter of 2028 misses it, so this needs priority review and a fast first sale.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/rnac-20260522.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "descartes-08-generalized-myasthenia-gravis",
+   "drug": "Descartes-08",
+   "brand": "none yet",
+   "codes": "Descartes-08",
+   "indication": "Generalised myasthenia gravis in adults with antibodies to the acetylcholine receptor (AChR), MGFA class 2 to 4, MG-ADL of 6 or more",
+   "modality": "cell therapy (autologous mRNA CAR-T)",
+   "target": "BCMA",
+   "mechanism": "The patient's own T cells are collected, given an mRNA that makes them express a chimeric antigen receptor against BCMA for a few days, and infused once a week for six weeks in an outpatient clinic, with no conditioning chemotherapy. The cells kill BCMA-bearing plasma cells and plasmacytoid dendritic cells that make the antibodies driving the disease; because the mRNA is not integrated into the genome and fades, the effect is transient and the course can be repeated. In the Phase 2b it lowered BCMA-positive plasma cells and IL-6 without lowering total antibody levels or vaccine antibodies, and AChR autoantibody levels did not differ from placebo at month 3, though an exploratory assay of all autoreactive antibodies did.",
+   "stage": "Phase 3",
+   "stageDetail": "AURORA (NCT06799247), a randomized, double-blind, placebo-controlled Phase 3 under a Special Protocol Assessment agreed in January 2025, started on 6 May 2025 and is active, not recruiting on the registry (128 entered on the registry; the company guides about 100 and has not announced the end of enrolment). The registry puts primary completion at 30 Dec 2026 and study completion at 30 Sep 2027; the company guides topline in the first quarter of 2027 and a BLA to CBER in mid-2027. No priority review, advisory committee or goal date has been discussed. 34 sites in the US, Canada, Italy, Poland, Serbia, Spain, Turkey and the UK; no interaction with a regulator outside the US was found. In the Phase 2b, 9 of the 45 patients who had cells collected (20%) could not be randomized because fewer than six doses were made from one collection; the registry's 128 against about 100 randomized fits the same loss (an inference).",
+   "designations": "FDA Orphan Drug and Regenerative Medicine Advanced Therapy (RMAT) designations in myasthenia gravis, both held by January 2025 (grant dates not found). Rare Pediatric Disease designation for juvenile dermatomyositis (a different use). No fast track or breakthrough designation was found.",
+   "rights": "Wholly owned worldwide; no partner or out-licence. The drug came with the private Cartesian in the November 2023 merger. In-licences: the National Cancer Institute's non-exclusive worldwide licence for anti-BCMA CAR-T in myasthenia gravis, pemphigus vulgaris and immune thrombocytopenia (16 Sep 2019; a low five-digit annual royalty, earned royalties at a low single-digit percentage of net sales, up to $0.8M of benchmark royalties; reasonable efforts to submit a BLA by the fourth quarter of 2026 and to make a first sale by the fourth quarter of 2028; substantial US manufacture); the filings do not say whether Descartes-08 uses the NCI's CAR, though the licence's field fits it. Biogen's non-exclusive, perpetual licence for mRNA-modified T cells in autoimmune disease (8 Sep 2023) carries no fees or royalties. The WestGene licence covers only the in vivo programme and the 3SBio milestones only products containing ImmTOR, so neither applies. Made in the company's own plant in Frederick, Maryland.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Sold by the company in the US (about 92% of the sales I model) at about 45% operating margin at maturity, the middle of the tracker's 35% to 50% range for an owned cell therapy (BEAM 50% before royalties, ALLO 45%, KYTX about 43%): the company makes each patient's product in its own Frederick plant, six doses a course, and needs apheresis and infusion centres and a neuromuscular sales force, but no conditioning chemotherapy and no hospital stay. Outside the US (about 8%) through a partner or at lower prices, about 20%. Blend: 0.92 x 45 + 0.08 x 20 = 43.0, less about 2 points for the NCI earned royalty (low single-digit, rate not disclosed) = about 41. I use 40, level with the tracker's Kyverna record for its myasthenia gravis CAR-T, because this would be a first launch by a company that has never sold a drug and the model applies the full margin from the fourth year. Biogen is owed nothing; the NCI's annual and benchmark royalties (under $1M) are too small to model. Pre-launch selling cost and plant capacity are in the spending, not here.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "My estimate, if approved; no published figure found. Patients: the company counts over 106,000 people with myasthenia gravis in the US; argenx's market research put generalised disease at about 65,000 in 2023; a claims study gives a diagnosed prevalence of 37 per 100,000 (about 124,000 on a US population of about 335 million, my arithmetic). Taking about 15% as ocular-only disease (my assumption) puts the company's figure near 90,000 generalised; I use about 70,000, between that and argenx's. AChR-antibody-positive: 77% in the ADAPT trial and about 85% in trade coverage; I take 80%, about 56,000. Eligible: patients who stay at MG-ADL 6 or more, AURORA's entry level, despite today's drugs; no source gives that share, and I take a quarter (my assumption), about 14,000. Nine drugs are approved and more are coming, the course needs apheresis, a manufacturing wait and six weekly infusions at a treatment centre (one collection in five in the Phase 2b did not yield the six doses), and the only controlled data are from 26 patients, so I assume Descartes-08 reaches about 20% of that pool at peak, about 2,800 patients under treatment in the US. Post hoc, in the Phase 2b the 6 treated patients who had already had a biologic did far worse than the 9 who had not (MG Composite responders 33.3% against 88.9%), and the pool this build draws on, patients still at MG-ADL 6 or more despite today's drugs, is mostly such patients, so the 20% share leans on patients in whom the only controlled data are weakest; the figure is kept and the risk is in the range. Time on treatment: in Phase 2a, 5 of 7 kept their response at month 12 and the retreated patients relapsed a median 16.6 months after the first course, so I assume a course about every two years for patients who stay on it, about 1,450 courses a year including new patients. Price: about $350,000 net a course (my assumption), about $175,000 a year at one course every two years, below the roughly $225,000 a year argenx gives for Vyvgart, because payers will compare it with the chronic drugs and the evidence is thinner. US: 1,450 x $350,000 = about $508M. Outside the US: no regulator interaction, partner or manufacturing outside Maryland has been disclosed, so I add only about $45M (about 8%), for Europe and Canada from about 2030. Total about $550M. Against what comparable drugs sell: UCB's two myasthenia gravis drugs sold EUR 332M (Rystiggo) and EUR 217M (Zilbrysq) in 2025, their second and third years; Vyvgart sold $4,151M in 2025 including CIDP; Abecma, a BCMA CAR-T in myeloma, peaked at about $472M; and Carvykti sold about $1.9B in 2025. The tracker's Kyverna record puts its conditioned CD19 CAR-T in the same disease at $500M on about 80,000 US patients and $500,000 a treatment. Range: about $250M (an effect near the approved drugs', used after two or three of them) to about $1.0B (a clear effect and one course lasting two years or more, used before chronic FcRn drugs). The risk that AURORA fails is in the odds, not here; the risk that responses are shorter than assumed is here, through the courses a year.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.75,
+   "yearsToPeak": 6,
+   "loeYear": 2040.5,
+   "loeBasis": "Twelve years of US reference-product exclusivity from an approval assumed about the first half of 2028, which ends about mid-2040 (2040.5 in the model); the 10-K says the company believes its products should qualify but calls the biosimilar pathway for them somewhat uncertain. Orphan exclusivity (seven years) ends sooner. The owned patents (seven issued, including US 10,934,337 on anti-BCMA CAR sequences, priority March 2019, expiring about 2040, and pending applications to 2044 and about 2046) are not tied to Descartes-08 in the filings; the in-licensed NCI and Biogen patents expire in 2030 to 2034. A copy of an autologous mRNA cell therapy is hard to make, which is why the engine erodes cell therapies slowly after exclusivity. Timeline: AURORA topline 1Q 2027 (guided), BLA mid-2027 (guided), then six months of priority review under RMAT after a 60-day filing period (decision about the first quarter of 2028) or ten months standard after the same filing period, twelve months from submission (about mid-2028); the model takes first sales in the fourth quarter of 2028 (2028.75; moved from mid-2028 at the second check): a decision in the first quarter of 2028 needs priority review, which has not been granted, and a standard review ends about mid-2028, after which centres must be certified and cells collected and made. The FDA has agreed only the trial design, not the review type or that one trial suffices. Newer cell therapies (CD19 CAR-Ts and in vivo CAR-Ts, the company's own among them) could replace the drug before 2040; neither the exclusivity date nor the peak holds that risk, and the sensitivity with exclusivity two years shorter shows its size. Medicare could set a price from about the thirteenth year after licensure for a biologic, about 2041, after exclusivity ends; and while the drug is approved only for orphan uses it is excluded from negotiation under the 2025 change to the law. Exclusivity two years shorter takes the value from $8.72 to $7.96 a share.",
+   "remainingDevCostUSDm": 95,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 48,
+   "posBaseRatePct": 58,
+   "posRationale": "Base rate from Phase 3 is about 60% in the tracker's rules (rnpv-daily-prompt.md); I start from 58, the tracker's figure for a Phase 3 outside cancer (CLDX) and between the 55 its Kyverna and Vor records use for the same disease and 60. Up, about 10 points: the design and endpoint are agreed with the FDA under a Special Protocol Assessment; MG-ADL is the measure on which eight of the nine approved drugs won their Phase 3s, mostly on a single trial (eculizumab's trial missed on it; two of the eight are known here from secondary reports); and in the Phase 2b's AChR-positive patients the Phase 3's own measure (3 points or more on MG-ADL) was met by 63.6% against 25.0% on placebo, with a mean change of -3.4 against +0.6 (P=0.04). Down, about 20 points: the Phase 2b was small and its primary result marginal (10 of 15 against 3 of 11 on the MG Composite, P=0.0472); the MG Composite became the primary outcome only in January 2024, in place of MG-ADL, and on MG-ADL the whole efficacy set improved by 4.1 points against 1.6, a gap that was not tested; the efficacy set was 26 of the 36 randomized, academic centres only, with the 10 community-clinic patients left out, a set defined in a protocol amendment dated 19 Jun 2024, the date of the topline data cut-off (the company called it pre-specified; the paper does not say whether the amendment came before unblinding), and a choice questioned in the trade press when the data came out; the topline release counted 10 of 14 against 3 of 12 (P=0.018, as reported in a copy of the release) where the paper has 10 of 15 against 3 of 11, so the result is sensitive to where one patient is counted; the AChR-positive comparison was a subgroup of 19 whose 8 placebo patients got worse by 0.6 point, which placebo arms in the recent Phase 3s did not do; post hoc, the 6 treated patients who had already had a biologic did poorly (MG Composite responders 33.3% against 88.9% of the 9 who had not), and AURORA admits such patients after a washout; placebo responses in this disease are high (placebo arms improved by 0.8 to 3.25 points on MG-ADL in the recent Phase 3s), and a 100-patient trial has little room if the true gap is nearer 20 points (the reviewer's arithmetic, at a 30% placebo response and about 50 patients a side: roughly 70% power at a true gap of 25 points and roughly 50% at 20 points); infusion reactions (80% against 56%) could unblind some patients, which cuts both ways (the authors list it as a limitation; fever was 55% against 6% and chills 60% against 0%); the placebo group had longer disease and more thymoma at baseline; and this is a first BLA for an autologous cell therapy from one plant, with the FDA's 2024 boxed warning on T-cell malignancy for integrating BCMA CAR-Ts a label question even if it does not apply. I put a positive AURORA at 55% (60% in the draft; lowered at the second check) and approval after a positive readout at about 87% (the low end of the tracker's 85% to 92% after a pivotal success, for the manufacturing inspection and a single trial): 0.55 x 0.87 = 48%. Peers at the same stage: Kyverna's miv-cel in the same disease is at 60% on seven open-label patients with large single-arm effects and an open-label Phase 3 against standard care, an easier bar than AURORA's blinded placebo; Vor's telitacicept is at 58% on a positive 114-patient Phase 3 in China; Immunovant's IMVT-1402 is at 75% in a class with three approvals. Mine sits below all three because the controlled evidence is smaller and more contested and the mechanism has no approval in the disease. The next catalyst is the AURORA topline (55%); a miss would take approval to 0% to 5% by the tracker's rule.",
+   "keyTrial": "AURORA (NCT06799247): randomized 1:1, double-blind, placebo-controlled Phase 3 in about 100 adults (128 on the registry) with AChR-antibody-positive generalised myasthenia gravis, MGFA class 2 to 4 and MG-ADL of 6 or more; prior BCMA therapy and rituximab or ocrelizumab within 12 months excluded, stable complement inhibitors allowed; six once-weekly outpatient infusions without conditioning chemotherapy, against infusions without cells; primary endpoint the share with an MG-ADL improvement of 3 points or more at month 4; key secondary endpoints MG Composite (4 points or more), QMG and MG-QoL15r. Part 1 about 6 months, Part 2 about 8 months for eligible patients. Earlier: MG-001 (NCT04146051) Phase 1b/2a (14 patients, Lancet Neurology 2023) and randomized Phase 2b with crossover (36 randomized, 26 in the efficacy set, Nature Medicine, January 2026).",
+   "efficacy": "Phase 2b (Nature Medicine 2026): MG Composite improvement of 5 points or more at month 3 in 66.7% (10/15) against 27.3% (3/11), P=0.0472; AChR-positive 63.6% (7/11) against 12.5% (1/8), P=0.0258; MG-ADL 3 points or more in AChR-positive patients 63.6% against 25.0%; mean MG-ADL change at month 3 -3.4 against +0.6 (P=0.0409). In the whole efficacy set the mean MG-ADL change at month 3 was -4.1 against -1.6 and QMG -3.9 against -1.5, not formally tested; MG-ADL was the trial's primary outcome until January 2024. Descartes-08 arm at month 4: MG-ADL -5.5, MG Composite -7.1, QMG -4.8; 83% kept a clinically meaningful response to month 12; 33% reached minimal symptom expression by month 6 and kept it to month 12 (55.6% of 9 biologic-naive patients, post hoc; the company quotes 57% of 7; post hoc, the 6 treated patients who had had a biologic against the 9 who had not: MG Composite responders 33.3% against 88.9%, mean MG Composite change +1.0 against -7.7, MG-ADL -2.5 against -5.2); median steroid dose down 55% at month 12. Phase 1b/2a (Lancet Neurology 2023, 14 patients, open label): mean MG-ADL -6 at week 12. Phase 2a 12-month follow-up (7 patients): all improved at month 3 and month 9, 5 of 7 at month 12. Retreatment (5 patients, September 2026): MG-ADL -6.6 and MG Composite -15 at month 12 after the second course; all 5 responded and 4 kept the response to month 12.",
+   "safety": "Phase 2b safety set (20 on drug, 16 on placebo): infusion-related reactions 80.0% against 56.3%; Grade 3 events 25.0% against 12.5% (on drug: a vasovagal reaction, a bacterial infection, fever, herpes simplex reactivation and a clot in an old central venous port; none judged related except the fever); serious adverse events 25.0% against 18.8%, one treatment-related (a Grade 3 infusion reaction with fever of 40 C after the fifth infusion, resolved in 48 hours without tocilizumab or steroids); no Grade 4 or 5 events; no hypogammaglobulinemia and no fall in vaccine antibodies or total B cells. From day 1 to month 3: fever 55% against 6%, chills 60% against 0%, muscle pain 35% against 0% and fatigue 35% against 6%; herpes simplex reactivation in 3 of 20 (15%) against none, all in patients with earlier cold sores who were on azathioprine; one patient in each arm stopped the study drug for an adverse event (5.0% and 6.3%). Across more than 100 patients dosed the company reports no product-related cytokine release syndrome, neurotoxicity or infection; the most common events (headache, nausea, fever) resolve within 24 hours. No serious adverse events on retreatment. No clinical hold found. The 10-K warns that the FDA could treat it like the integrating BCMA and CD19 CAR-Ts, which carry a boxed warning for T-cell malignancy, or require a REMS.",
+   "evidenceGaps": "No Phase 3 data. The Phase 2b's efficacy set left out the 10 randomized community-clinic patients, so the result in all randomized patients is not published, and the paper does not say whether the amendment that defined the efficacy set (19 Jun 2024) came before unblinding; dose reductions are not reported. Durability after a single course beyond 12 months and retreatment beyond five patients are not known. Enrolment and final size of AURORA not announced (registry 128, guidance about 100). No FDA statement that one trial suffices or on review type; no regulator outside the US. Plant capacity, cost per course, price and the size of the launch team are not disclosed. Whether the NCI's benchmark dates were amended is not disclosed.",
+   "nextCatalyst": "AURORA topline in the first quarter of 2027 (guided), then a BLA in mid-2027 (guided) and an FDA decision about the first half of 2028 (my estimate).",
+   "competition": "Approved in the US for generalised myasthenia gravis: three FcRn blockers (Vyvgart, argenx, $4,151M of sales in 2025 across its uses, label widened to all adults in May 2026, as reported; Rystiggo, UCB; Imaavy, Johnson & Johnson), complement inhibitors (Soliris and Ultomiris, AstraZeneca; Zilbrysq, UCB; Klygefa, AstraZeneca, approved 16 Nov 2026; Livsayis, Regeneron's siRNA dosed every three months, approved in November 2026 as reported) and Uplizna (inebilizumab, Amgen, a CD19 antibody). Their placebo-adjusted MG-ADL gains in their Phase 3s were about 1.5 to 2.6 points, each measured differently. Coming: Immunovant's IMVT-1402 (Phase 3, topline 2027, per the tracker's Immunovant record), telitacicept (Vor/RemeGen, global Phase 3), argenx's empasiprubart and an autoinjector. Cell therapies: Kyverna's miv-cel (CD19 CAR-T with conditioning; MG-ADL -8.3 at week 24 in 7 refractory patients; open-label Phase 3 of about 60 finishing enrolment in mid-2027, about 12 to 18 months behind), Cabaletta's rese-cel (CD19, RMAT, MG-ADL -7.9 in 10 patients off immunomodulators, no registrational trial) and Novartis's YTB323 (Phase 1/2). In vivo CAR-Ts, which need no cell collection, are in early development at AstraZeneca (EsoBiotec), Gilead (Interius), AbbVie (Capstan, as reported) and Cartesian itself.",
+   "categoryName": "Generalised myasthenia gravis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Vyvgart (efgartigimod), Rystiggo (rozanolixizumab), Imaavy (nipocalimab), Ultomiris (ravulizumab), Soliris (eculizumab), Zilbrysq (zilucoplan), Klygefa (gefurulimab), Livsayis (cemdisiran), Uplizna (inebilizumab), miv-cel (Kyverna, CD19 CAR-T, Phase 3), rese-cel (Cabaletta, CD19 CAR-T, Phase 1/2), IMVT-1402 (Immunovant, Phase 3), telitacicept (Phase 3).",
+   "risks": [
+    "AURORA misses, or wins narrowly with a high placebo response, after a Phase 2b whose efficacy set left out a quarter of the randomized patients",
+    "Responses fade within a year for many patients, so the drug becomes an episodic treatment priced against chronic FcRn drugs",
+    "The FDA asks for a second trial, a longer follow-up or a REMS, or finds problems at the single Frederick plant",
+    "Nine approved drugs, more coming, and CD19 CAR-Ts and in vivo CAR-Ts that may give deeper or longer responses",
+    "A raise of about $330M at or below today's price, and loan covenants the modelled launch cannot meet",
+    "The NCI licence's filing benchmark is missed with no amendment disclosed"
+   ],
+   "sources": [
+    {
+     "name": "Cartesian Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001453687/000145368726000110/exhibit991_earningsrelease.htm"
+    },
+    {
+     "name": "Cartesian 10-K for 2025",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm"
+    },
+    {
+     "name": "Cartesian 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm"
+    },
+    {
+     "name": "Cartesian release: Special Protocol Assessment agreement for AURORA (8-K exhibit)",
+     "date": "2025.01.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368725000050/pressrelease012725.htm"
+    },
+    {
+     "name": "Cartesian release: retreatment data at the MGFA Scientific Session (8-K exhibit)",
+     "date": "2026.09.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000105/pressrelease9292026.htm"
+    },
+    {
+     "name": "Vu et al., randomized Phase 2b of Descartes-08 in myasthenia gravis, Nature Medicine",
+     "date": "2026.01.09",
+     "url": "https://doi.org/10.1038/s41591-025-04171-y"
+    },
+    {
+     "name": "Biomarker analysis of the Phase 2b, Nature Medicine",
+     "date": "2026.01.09",
+     "url": "https://doi.org/10.1038/s41591-025-04170-z"
+    },
+    {
+     "name": "Granit et al., Phase 1b/2a of Descartes-08, Lancet Neurology",
+     "date": "2023.07.01",
+     "url": "https://doi.org/10.1016/S1474-4422(23)00194-1"
+    },
+    {
+     "name": "Chahin et al., Phase 2a 12-month follow-up and retreatment, Ann Clin Transl Neurol",
+     "date": "2025.08.26",
+     "url": "https://doi.org/10.1002/acn3.70167"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06799247 (AURORA)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06799247"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04146051 (MG-001 Phase 1b/2a/2b)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT04146051"
+    },
+    {
+     "name": "Cartesian 10-K note on in-licences (NCI, Biogen, 3SBio; read 11 Dec 2026)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R23.htm"
+    },
+    {
+     "name": "argenx Vyvgart Hytrulo approval call presentation (net price, US gMG prevalence; 6-K exhibit)",
+     "date": "2023.06.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465923073196/tm2319114d1_ex99-3.htm"
+    },
+    {
+     "name": "argenx full-year 2025 results (Vyvgart sales)",
+     "date": "2026.02.26",
+     "url": "https://live.euronext.com/en/products/equities/company-news/2026-02-26-argenx-reports-full-year-2025-financial-results-and"
+    },
+    {
+     "name": "Rodrigues et al., US myasthenia gravis prevalence in claims data, Muscle Nerve",
+     "date": "2024.02.01",
+     "url": "https://doi.org/10.1002/mus.28006"
+    },
+    {
+     "name": "Howard et al., ADAPT Phase 3 of efgartigimod, Lancet Neurology",
+     "date": "2021.07.01",
+     "url": "https://doi.org/10.1016/S1474-4422(21)00159-9"
+    },
+    {
+     "name": "UCB full-year 2025 results (Rystiggo and Zilbrysq sales; figures from a search extract)",
+     "date": "2026.02.26",
+     "url": "https://www.ucb.com/sites/default/files/2026-02/UCB-PR-2025-FY-Results-ENG.pdf"
+    },
+    {
+     "name": "NeurologyLive: FDA approves gefurulimab (Klygefa) in generalised myasthenia gravis",
+     "date": "2026.11.16",
+     "url": "https://www.neurologylive.com/view/fda-approves-gefurulimab-generalized-myasthenia-gravis"
+    },
+    {
+     "name": "NeurologyLive: Kyverna KYV-101 one-year data in myasthenia gravis",
+     "date": "2026.09.24",
+     "url": "https://www.neurologylive.com/view/car-t-agent-kyv-101-show-durable-remission-generalized-myasthenia-gravis-1-year-data"
+    },
+    {
+     "name": "Cabaletta Q3 2026 results release (BioSpace copy, November 2026)",
+     "date": "2026.11.01",
+     "url": "https://biospace.com/press-releases/cabaletta-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+     "name": "KFF: FAQs on the Medicare drug price negotiation programme",
+     "date": "2026.03.11",
+     "url": "https://www.kff.org/medicare/faqs-about-the-inflation-reduction-acts-medicare-drug-price-negotiation-program/"
+    },
+    {
+     "name": "Sidley: Inflation Reduction Act amendment broadens orphan drug exclusion",
+     "date": "2025.07.15",
+     "url": "https://www.sidley.com/en/insights/newsupdates/2025/07/key-inflation-reduction-act-amendment-broadens-us-protection-for-orphan-drugs"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Cartesian 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm"
+  },
+  {
+   "name": "Cartesian Q3 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001453687/000145368726000110/exhibit991_earningsrelease.htm"
+  },
+  {
+   "name": "Cartesian 10-K for 2025",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/rnac-20251231.htm"
+  },
+  {
+   "name": "Cartesian 10-K note on the Sobi licence and contingent value rights (read 11 Dec 2026)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R21.htm"
+  },
+  {
+   "name": "Cartesian 10-K note on in-licences (NCI, Biogen, 3SBio; read 11 Dec 2026)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R23.htm"
+  },
+  {
+   "name": "Cartesian 10-K note on income taxes",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000064/R24.htm"
+  },
+  {
+   "name": "Cartesian 10-Q note on the term loan",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R53.htm"
+  },
+  {
+   "name": "Cartesian 10-Q note on contingent value rights",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R44.htm"
+  },
+  {
+   "name": "Cartesian 10-Q note on shares reserved (preferred as converted, conversion option)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R60.htm"
+  },
+  {
+   "name": "Cartesian 10-Q note on stock options",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R64.htm"
+  },
+  {
+   "name": "Cartesian 10-Q segment note (R&D by programme)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R72.htm"
+  },
+  {
+   "name": "Cartesian 8-K: K2 HealthVentures loan and security agreement",
+   "date": "2026.05.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/rnac-20260522.htm"
+  },
+  {
+   "name": "Cartesian release: K2 HealthVentures financing and runway into 2028",
+   "date": "2026.05.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000087/pressrelease05262026.htm"
+  },
+  {
+   "name": "Cartesian Q2 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000100/exhibit991_earningsrelease.htm"
+  },
+  {
+   "name": "Cartesian Q1 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.04.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001453687/000145368726000081/exhibit991_earningsrelease.htm"
+  },
+  {
+   "name": "Cartesian full-year 2025 results press release (8-K exhibit 99.1)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000063/exhibit991_earningsrelease.htm"
+  },
+  {
+   "name": "Cartesian 2026 outlook release (8-K exhibit)",
+   "date": "2026.01.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000051/pressrelease1092026.htm"
+  },
+  {
+   "name": "Cartesian release: lupus, myositis and Descartes-15 update (8-K exhibit)",
+   "date": "2025.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368725000123/pressrelease11132025.htm"
+  },
+  {
+   "name": "Cartesian release: Special Protocol Assessment agreement for AURORA (8-K exhibit)",
+   "date": "2025.01.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368725000050/pressrelease012725.htm"
+  },
+  {
+   "name": "Cartesian release: WestGene in vivo CAR-T licence (8-K exhibit)",
+   "date": "2026.06.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000114036126024556/ef20075770_ex99-1.htm"
+  },
+  {
+   "name": "Cartesian release: retreatment data at the MGFA Scientific Session (8-K exhibit)",
+   "date": "2026.09.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000105/pressrelease9292026.htm"
+  },
+  {
+   "name": "Cartesian 8-K: annual meeting vote results",
+   "date": "2026.06.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000090/rnac-20260612.htm"
+  },
+  {
+   "name": "Schedule 13D/A No. 4 of the largest holder (share sale and preferred conversion)",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000119312526486940/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Cartesian pipeline page (read 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://www.cartesiantherapeutics.com/pipeline/"
+  },
+  {
+   "name": "SEC EDGAR filing index for Cartesian (read 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://data.sec.gov/submissions/CIK0001453687.json"
+  },
+  {
+   "name": "Vu et al., randomized Phase 2b of Descartes-08 in myasthenia gravis, Nature Medicine",
+   "date": "2026.01.09",
+   "url": "https://doi.org/10.1038/s41591-025-04171-y"
+  },
+  {
+   "name": "Biomarker analysis of the Phase 2b, Nature Medicine",
+   "date": "2026.01.09",
+   "url": "https://doi.org/10.1038/s41591-025-04170-z"
+  },
+  {
+   "name": "Granit et al., Phase 1b/2a of Descartes-08, Lancet Neurology",
+   "date": "2023.07.01",
+   "url": "https://doi.org/10.1016/S1474-4422(23)00194-1"
+  },
+  {
+   "name": "Chahin et al., Phase 2a 12-month follow-up and retreatment, Ann Clin Transl Neurol",
+   "date": "2025.08.26",
+   "url": "https://doi.org/10.1002/acn3.70167"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06799247 (AURORA)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06799247"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04146051 (MG-001 Phase 1b/2a/2b)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT04146051"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07391605 (TRITON, myositis)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07391605"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07089121 (HELIOS, paediatric basket)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07089121"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06038474 (lupus, follow-up only)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06038474"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06304636 (Descartes-15, terminated)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06304636"
+  },
+  {
+   "name": "argenx Vyvgart Hytrulo approval call presentation (net price, US gMG prevalence; 6-K exhibit)",
+   "date": "2023.06.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465923073196/tm2319114d1_ex99-3.htm"
+  },
+  {
+   "name": "argenx full-year 2025 results (Vyvgart sales)",
+   "date": "2026.02.26",
+   "url": "https://live.euronext.com/en/products/equities/company-news/2026-02-26-argenx-reports-full-year-2025-financial-results-and"
+  },
+  {
+   "name": "argenx Q3 2026 results release (6-K)",
+   "date": "2026.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "name": "UCB full-year 2025 results (Rystiggo and Zilbrysq sales; figures from a search extract)",
+   "date": "2026.02.26",
+   "url": "https://www.ucb.com/sites/default/files/2026-02/UCB-PR-2025-FY-Results-ENG.pdf"
+  },
+  {
+   "name": "UCB half-year 2026 results",
+   "date": "2026.07.30",
+   "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase"
+  },
+  {
+   "name": "Rodrigues et al., US myasthenia gravis prevalence in claims data, Muscle Nerve",
+   "date": "2024.02.01",
+   "url": "https://doi.org/10.1002/mus.28006"
+  },
+  {
+   "name": "Howard et al., ADAPT Phase 3 of efgartigimod, Lancet Neurology",
+   "date": "2021.07.01",
+   "url": "https://doi.org/10.1016/S1474-4422(21)00159-9"
+  },
+  {
+   "name": "MycarinG Phase 3 of rozanolixizumab, Lancet Neurology",
+   "date": "2023.05.01",
+   "url": "https://doi.org/10.1016/S1474-4422(23)00077-7"
+  },
+  {
+   "name": "Vivacity-MG3 Phase 3 of nipocalimab, Lancet Neurology",
+   "date": "2025.02.01",
+   "url": "https://doi.org/10.1016/S1474-4422(24)00498-8"
+  },
+  {
+   "name": "RAISE Phase 3 of zilucoplan, Lancet Neurology",
+   "date": "2023.05.01",
+   "url": "https://doi.org/10.1016/S1474-4422(23)00080-7"
+  },
+  {
+   "name": "MINT Phase 3 of inebilizumab in myasthenia gravis, NEJM",
+   "date": "2025.06.01",
+   "url": "https://doi.org/10.1056/NEJMoa2501561"
+  },
+  {
+   "name": "NeurologyLive: FDA approves gefurulimab (Klygefa) in generalised myasthenia gravis",
+   "date": "2026.11.16",
+   "url": "https://www.neurologylive.com/view/fda-approves-gefurulimab-generalized-myasthenia-gravis"
+  },
+  {
+   "name": "NeurologyLive: FDA approves cemdisiran (Livsayis) in generalised myasthenia gravis (seen in a search summary)",
+   "date": "2026.11.18",
+   "url": "https://www.neurologylive.com/view/fda-approves-cemdisiran-as-new-treatment-generalized-myasthenia-gravis"
+  },
+  {
+   "name": "NeurologyLive: Kyverna KYV-101 one-year data in myasthenia gravis",
+   "date": "2026.09.24",
+   "url": "https://www.neurologylive.com/view/car-t-agent-kyv-101-show-durable-remission-generalized-myasthenia-gravis-1-year-data"
+  },
+  {
+   "name": "Cabaletta Q3 2026 results release (BioSpace copy, November 2026)",
+   "date": "2026.11.01",
+   "url": "https://biospace.com/press-releases/cabaletta-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "BioSpace: rush of targeted myasthenia gravis therapies (seronegative share, market forecasts)",
+   "date": "2025.09.15",
+   "url": "https://www.biospace.com/drug-development/rush-of-targeted-myasthenia-gravis-therapies-hit-once-sparse-market"
+  },
+  {
+   "name": "BioPharma Dive: Phase 2b results and the efficacy-set question",
+   "date": "2024.07.01",
+   "url": "https://www.biopharmadive.com/news/cartesian-cell-therapy-myasthenia-gravis-study-results/720412/"
+  },
+  {
+   "name": "Oncology Pipeline (ApexOnco): Carvykti sales by year (secondary; read 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://www.oncologypipeline.com/apexonco/node/1857"
+  },
+  {
+   "name": "GEN: best-selling cell and gene therapies (Abecma sales; secondary; read 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://www.genengnews.com/a-lists/top-10-best-selling-cell-and-gene-therapies/"
+  },
+  {
+   "name": "KFF: FAQs on the Medicare drug price negotiation programme",
+   "date": "2026.03.11",
+   "url": "https://www.kff.org/medicare/faqs-about-the-inflation-reduction-acts-medicare-drug-price-negotiation-program/"
+  },
+  {
+   "name": "Sidley: Inflation Reduction Act amendment broadens orphan drug exclusion",
+   "date": "2025.07.15",
+   "url": "https://www.sidley.com/en/insights/newsupdates/2025/07/key-inflation-reduction-act-amendment-broadens-us-protection-for-orphan-drugs"
+  },
+  {
+   "name": "Fierce Pharma: FDA rejects Sobi's gout drug over manufacturing issues",
+   "date": "2026.06.26",
+   "url": "https://www.fiercepharma.com/manufacturing/fda-rejects-sobi-gout-drug-over-manufacturing-issues-sparing-amgen-blockbuster"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.11.24",
+   "url": "https://stockanalysis.com/stocks/rnac/forecast/"
+  },
+  {
+   "name": "Analyst rating actions (stockanalysis.com, TipRanks data)",
+   "date": "2026.11.24",
+   "url": "https://stockanalysis.com/stocks/rnac/ratings/"
+  },
+  {
+   "name": "Kyverna and Cabaletta market data (stockanalysis.com statistics pages)",
+   "date": "2026.12.11",
+   "url": "https://stockanalysis.com/stocks/kytx/statistics/"
+  },
+  {
+   "name": "Cartesian 10-Q debt note (K2 HealthVentures loan terms: covenants, payments, participation right, prepayment; read by the second check)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/R15.htm"
+  },
+  {
+   "name": "Form 4 filed 2 Dec 2026: an officer's option exercise (19,369 options at $3.30 on 30 Nov 2026)",
+   "date": "2026.12.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000114/wk-form4_1796245266.xml"
+  },
+  {
+   "name": "Cartesian release of 2 Jul 2024: Phase 2b topline results (copy on TipRanks; secondary source)",
+   "date": "2024.07.02",
+   "url": "https://www.tipranks.com/news/press-releases/cartesian-therapeutics-announces-positive-topline-results-from-phase-2b-trial-of-descartes-08-in-patients-with-myasthenia-gravis"
+  }
+ ],
+ "researchNotes": "Researched on request on 11 Dec 2026 from three fact files (finances; trials, regulatory and patents; market and competitors) compiled that day from SEC filings, company releases, ClinicalTrials.gov, PubMed and company reports of rivals. Trade-press and market-data pages are secondary and are marked so in the source list. I opened two sources myself: the 10-K notes on the Sobi licence and contingent value rights (R21) and on the in-licences (R23). The web-search allowance had run out before the research, so the market file could search policy, licence terms and the analysts' bear case less fully; what was not found is listed below. The record is written weeks before the AURORA readout (guided for the first quarter of 2027), which decides most of the value.\n\nModel check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): Descartes-08 in myasthenia gravis $236M (100% of the drug value); plus cash $123.0M less debt $53.5M = equity $306M; $8.72 per diluted share (35.10M), +55% against $5.64. After costs $3.63 (-36%): present value of the spending $296M, raise $330M as 58.5M new shares at $5.64. Stress test $4.13 (-27%); stress test after costs $1.91 (-66%). The stress test cuts the approval odds from 48% to 32% and the sales by a quarter, and drops nothing, because the one line is in Phase 3 (its development cost stays in full); the value is below the price under the stress test before costs as well as after, and the stress test equals the price only at about $731M of peak sales. At the 11 Dec 2026 close of $5.55: +57%, after costs $3.59 (-35%), stress test -26%, stress test after costs -66%. The market pays about $123M for the drug ($192.9M market value less $69.5M of cash net of debt). The value after costs blends a pass and a miss; by branches (arithmetic on the tool's figures, not a model value) it is about $7.7 a share on a pass if the new shares are sold for what they are then worth and $0.4 to $0.8 of net cash on a miss, about $4.4 to $4.6 weighted at 55% and 45%, and with no raise counted it is $0.27: both below the price.\n\nSensitivities (value per share, then after costs): AURORA certain to succeed and approval certain $18.65 and $7.35 (on the share count at that price, with the lenders' conversion and the options in the money, about 38.2M shares, and the $15.0M of debt the conversion retires, about $17.5); a positive readout (approval then about 87%) $16.17 and $6.42; AURORA fails -$0.46 on the model's rules (which charge the remaining $86M of development, in present value, as committed); in practice net cash of $69.5M at 30 Sep 2026 falls by about $28M a quarter, to about $28M by mid-February 2027 and about $14M by the end of March, $0.4 to $0.8 a share, before wind-down costs and $10.1M of leases (arithmetic from the 10-Q). Approval 58% instead of 48%: $10.63 and $4.34; 38%: $6.80 and $2.91; the first draft's odds (60% for the readout, 52% for approval): $9.48 and $3.91. Peak sales at half ($275M): $4.13 and $1.55 (the raise then priced at the model value, 79.9M new shares). Each $100M of peak sales is worth about $1.67 a share; $400M gives $6.21, $500M (the reviewer's own build) $7.88 and $3.31, $600M (the commercial checker's) $9.55 and $3.94, $800M $12.88, $1.0B $16.22. The price equals the model value at about $366M of peak sales and the value after costs at about $872M (at $5.55: about $360M and $867M); the stress test equals the price at about $731M, and with approval certain the value after costs equals the price at about $419M; the mean analyst target of $33.67 needs about $2.05B before costs. No published peak-sales estimate was found to test. Launch a year later (2029.75, nothing else changed): $7.55 and $3.19. Margin 48% instead of 40%: $10.55 and $4.31; 32%: $6.88 and $2.94. Exclusivity two years shorter (2038.5): $7.96 and $3.34. Seven years to peak instead of six: $8.11 (after costs $3.40). Spending without stock compensation ($85M a year): after costs $3.96; the commercial checker's $87M a year with a raise of $300M: $3.79; no raise counted: $0.27; the raise left at $310M: $3.55 (a larger raise at $5.64 lifts the figure, which is the convention's limit, not good news). Development left at $90M: $8.84 and $3.67; diluted shares left at 34.85M: $8.78 and $3.64. There is no smaller line and no royalty line to set at zero or to halve. A myositis line, if the rules gave one ($250M peak, 15% approval, launch 2031.5, $60M of development, my illustration only), would add about $0.12 a share.\n\nRemaining cost of the myasthenia gravis line, $95M (my estimate, raised from $90M at the second check for the later launch): AURORA has about 100 patients (128 on the registry), each with apheresis, manufacture of six doses or of a placebo, and about 14 months of follow-up; at about $350,000 a patient all in, about $45M for the trial, of which most has been spent (the line's direct cost was $22.9M in 2025 and $31.1M in nine months of 2026, including the end of the Phase 2b), leaving about $20M; Part 2 open-label treatment of placebo patients after crossover, about $12M; the BLA, process validation and comparability work at the Frederick plant, about $25M; the share of R&D staff and plant time to a launch in the fourth quarter of 2028, about $29M (60% of about $29M a year of shared cost for about 1.85 years, less what the items above already hold); long-term follow-up and post-marketing studies, about $10M. Total about $96M, taken as $95M. Nothing is owed to licensors before approval except the NCI's benchmark royalties of up to $0.8M, which are left out as too small.\n\nChoices that follow the tracker's conventions: one drug line. Descartes-08 in myositis (TRITON, randomized Phase 2 of 60 patients, started 28 Apr 2026, subset data guided for 1H 2027) gets no line: there are no data in the disease, the market file found no price for the drugs in this use, no count of multi-refractory patients and no figures outside the US, and the path to a pivotal trial is not agreed with the FDA, so the rules' test for a Phase 2 line (a basis for peak sales, a timeline and a probability) is not met; Cabaletta's CD19 CAR-T is ahead with a registrational cohort and a BLA planned for 1Q 2028. Its cost is in the spending. The paediatric basket (HELIOS, Phase 1/2), lupus (stopped, $56.7M impairment in 2025, trial in follow-up only), Descartes-15 (paused, trial terminated) and the in vivo CAR-T with WestGene (preclinical; the Phase 1 start in 2H 2026 and data in 1H 2027 guided in June and August 2026 were dropped from the November release) get no line and no value; their dated events are in the catalysts without a drug, and their cost is in the spending. Patients are not counted twice because there is one line; the myositis and paediatric patients are different diseases. Risks are not counted twice: the chance that AURORA fails or is too small to approve is in the odds; how long responses last and how often patients are retreated is in the peak (courses a year), not in the odds. Stock compensation is counted as a cost; tax losses are not valued; cash is the 30 Sep 2026 figure and about $20M spent since is not deducted, as in other records. The term loan is entered at $53.5M (principal plus the final fee, at face); its interest is in the spending and its repayment in the cash schedule behind the raise.\n\nThe contingent value rights and Sobi, in short: former Selecta holders receive, net of certain deductions, the milestones and royalties from Sobi's licence of NASP (SEL-212) and other legacy proceeds, and the company has no duty to fund the $346.0M liability; I found no share of those proceeds that the company keeps (the 10-K note says only that they are distributed net of deductions specified in the CVR agreement, which I did not read). So neither the liability nor the Sobi payments are counted, and NASP, which received a complete response letter on manufacturing on 26 Jun 2026, has no line.\n\nWhere the fact files disagree or leave gaps (cautious reading taken): AURORA's size (company about 100, registry 128; I use the company's design figure); TRITON's size (company up to 50, registry 60) and its IND date (December 2025 in the 10-K, January 2026 in the releases); minimal symptom expression in biologic-naive patients (paper 55.6% of 9, company 57% of 7; I quote the paper); the reconciliation of the $30.0M Sobi milestone with the $7.75M CVR distribution in 2025 cash flows (not resolved; it does not affect the model). Not found: an investor presentation from 2026 (the November 2025 deck is images only and the investor site refused the fetch); whether one Phase 3 suffices or which review type applies; any regulator outside the US; which patents cover Descartes-08 and whether it uses the NCI's CAR; any amendment of the NCI benchmark (a BLA by the fourth quarter of 2026, which the mid-2027 filing misses; the licence asks for reasonable commercial efforts and lets the NCI terminate on a material default after notice and a cure period, and the filings do not say whether a missed date is a default); Europe-specific prevalence and a population-level AChR-positive share; net prices of drugs other than Vyvgart; Imaavy sales and gMG-only sales of Soliris and Ultomiris; any published peak-sales estimate or consensus revenue after 2026; the analysts' bear case from 2026; option counts by exercise price (so the diluted count is an estimate); headcount after 2025; the plant's capacity and a launch budget; the WestGene payment terms. Figures seen only in search extracts: UCB's 2025 sales of Rystiggo and Zilbrysq, Vyvgart's 2025 sales in thousands, the Abecma and Carvykti sales by year, the cemdisiran approval details and the Kyverna Phase 3 design.\n\nOther tracker records with market figures for the same disease differ from my fact files: the Kyverna record (KYTX) uses about 80,000 US patients with generalised disease (Kyverna's figure) and $500,000 a treatment for its conditioned CD19 CAR-T at $500M peak; the Vor record (VOR) uses about 90,000 US gMG patients; the Immunovant record (IMVT) uses an addressable 20,000 to 35,000 and $230,000 a year net. My 70,000 sits between argenx's 65,000 and the company's 106,000 for all myasthenia gravis less ocular disease; my $350,000 a course is below Kyverna's $500,000 because this course is given again about every two years and payers will set it against $225,000 a year for Vyvgart. The Alnylam record (ALNY) values cemdisiran (Livsayis) at $700M of Regeneron's peak sales; I do not contradict it.\n\nShare-price moves, for the text only: 9 Mar 2026 +32% (same day as the 2025 results and, per an unverified snippet, a broker upgrade); 9 Jun 2026 +17% (the WestGene licence); 6 May, 12 Jun and 19 Aug 2026 not explained; 7 Dec -15%, 8 Dec -13% and 9 Dec +13% with no company release, after the largest holder's trust sold 1,000,000 shares on 1 Dec at about $6.20.\n\nSecond check, 11 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a review in Fable then read the Phase 2b paper in full and re-opened the 10-Q's balance sheet, debt, option and segment notes, the Special Protocol Assessment release, the registry entry, the Schedule 13D/A, a Form 4, argenx's slide and the 2024 topline release in a copy. Changes: approval odds from 52% to 48% and the AURORA readout from 60% to 55% (the Phase 2b's primary outcome was changed from MG-ADL to the MG Composite during the trial, the whole efficacy set's MG-ADL gap was not tested, the efficacy set was defined on the day of the data cut-off, the subgroup's placebo patients got worse and patients with a prior biologic did poorly; 0.55 x 0.87 = 48%); launch from 2028.5 to 2028.75 (a decision in the first quarter of 2028 needs priority review, which has not been granted, and centres and cell supply follow approval); remaining development from $90M to $95M (one more quarter of shared staff and plant cost); the end of the spending from 2030.5 to 2030.75 (the rule's launch plus two years); the raise from $310M to $330M (the draft's cash schedule carried to the later dates); diluted shares from 34.85M to 35.10M (in-the-money options exist and are being exercised); and the catalyst odds to match (the readout 55%, the raise and the filing 50%, the filing decision and the FDA decision 46%, the first US sale by 1 Jun 2028 15%). Corrected: the first draft said three of seven Phase 2a patients relapsed within about a year (two had lost their response by month 12 and a third relapsed later); that 83% of the efficacy set kept a response for 12 months (83% of those followed to month 12; the paper also gives 80.0%); that the drug has caused no cytokine release syndrome, neurotoxicity or low antibody levels (this is the company's report, and the Phase 2b had Grade 3 events on the drug); that six approved drugs won on MG-ADL (eight of nine); that the July 2024 sale was the last underwritten offering (it was a private placement); that the shares fell with no company news (no material news; an inducement-grant release came on 4 Dec 2026); that argenx put generalised disease at about 52,000 (its slide gives 65,000); that a miss would leave about $2 a share of net cash (about $0.4 to $0.8 by the readout, at the rate the company spends); and it paired $250M of peak sales with the figures for $275M. It also lacked the change of primary outcome, the date of the amendment that defined the efficacy set, the subgroup's worsening placebo arm, the unchanged AChR antibody levels, the poor result in patients with a prior biologic, the one collection in five that did not yield six doses, the Phase 2b's side-effect rates and the minimum-cash covenant's bite in June 2027; the text now has them, and the Livsayis approval, Vyvgart's label change and AbbVie's in vivo programme are marked as reported. Both checkers and the review kept the read, Not cheap on closer look, because after costs the value is below the price, and below it under the stress test even before costs; both grades were kept, Unproven and Early signal. The first draft's values were $9.98 a share, $4.20 after costs, $4.81 under the stress test and $2.19 under the stress test after costs; the final values are $8.72, $3.63, $4.13 and $1.91. Not taken: the commercial checker's spending of $87M a year with a raise of $280M, because it raises the value and rests on an estimate of what a trial costs rather than a source ($87M with a $300M raise on the final dates gives $3.79 after costs); and his keeping the launch at mid-2028, because a decision in the first quarter of 2028 needs priority review, which has not been granted (the draft's timing, development and raise at the final odds give $9.12 and $3.88 after costs). Kept: peak sales of $550M (the reviewer's own build gives about $500M, $7.88 a share, and the commercial checker's $600M, $9.55), the 40% margin, six years to peak, exclusivity to mid-2040, the $95M a year of spending, cash, debt and the basic share count. New since the draft: a Form 4 filed 2 Dec 2026 showing an officer's exercise of 19,369 options at $3.30 on 30 Nov 2026; nothing else. On 11 Dec 2026 EDGAR showed no 8-K after the results of 5 Nov 2026, and the AURORA registry entry was still active, not recruiting, with primary completion on 30 Dec 2026 and no update since 1 Sep 2026. Checked again when the changes were applied: in the Phase 2b paper, the change of primary outcome on 8 Jan 2024 after 44 patients and before unblinding, the protocol amendment of 19 Jun 2024 that defined the efficacy set, MG-ADL -4.1 against -1.6 and QMG -3.9 against -1.5 (which the paper says did not meet the hierarchical threshold for formal testing), one discontinuation in each arm and herpes simplex 3 of 20 against none, the 9 of 45 patients not randomized for want of six doses, and 33.3% against 88.9% by prior biologic; the 10-Q's debt note (the 80% minimum-cash test from 1 Apr 2027 while the market value is under $750.0M, falling to 50% on the second-tranche milestone; payments of $28,570K in 2029 and $24,905K in 2030; the lenders' $5.0M participation right; a prepayment premium); the 10-Q's option table (3,547,608 options at $10.72 with $2,109K of intrinsic value, 810,404 vested with $1,165K, 343,318 exercised at $2.30); argenx's slide (65K beside generalised myasthenia gravis; 52K belongs to another disease); the Form 4; and the filing list and the registry entry. The 8-K of 2 Jul 2024 on EDGAR carries only the purchase agreement, so the topline counts stay as reported from a copy of the release. Not re-checked: the result in all 36 randomized patients, which is not published; whether the amendment of 19 Jun 2024 came before unblinding; AURORA's powering assumptions, its final randomized count and how many of its patients had a prior biologic; the 2 Jul 2024 release itself (read in a copy on a news site); the company's price per course, plant capacity, cost of goods and launch budget, none of which it gives; option strikes, so the 35.10M diluted count is an estimate; at-the-market share sales after 31 Oct 2026, which cannot be known before the next report; the two Form 4s filed 3 Dec 2026; how many replacement options over Series A preferred remain; whether the FDA will grant priority review or accept one trial; the NCI licence wording and the 10-Q's cover and reserved-share pages (re-opened by the odds checker, not by the reviewer); the cemdisiran approval details and Kyverna's Phase 3 timing (secondary in the fact files); the company's investor site, which refused the earlier fetches. The one news search (11 Dec 2026) found nothing dated December 2026.",
+ "valueCase": {
+  "whyCheap": "What the market pays for: at $5.64 the market value is $192.9M (34.21M shares with the preferred as converted), and after $123.0M of cash less the $53.5M owed on the term loan it pays about $123M for Descartes-08, weeks before a Phase 3 readout. The shares are 49% below the 52-week high of $11.00 and fell 15% and 13% on 7 and 8 Dec 2026 with no material company news, after the largest holder's trust sold 1,000,000 shares at about $6.20 on 1 Dec. The model puts Descartes-08 in myasthenia gravis at $236M (all of the drug value), which with $69.5M of net cash gives $306M, or $8.72 per diluted share, +55% against the price. The gap closes once the costs the drug line does not carry are counted: $95M a year of overhead, research on unmodelled programmes, launch build-up and interest to the third quarter of 2030 (present value $296M), and about $330M of new equity, 58.5M new shares at $5.64, which take the value to $3.63 (-36%). The price equals the model value at about $366M of peak sales and the value after costs at about $872M, against $550M modelled. The seven analysts' mean target of $33.67 would need about $2.05B of peak sales before any cost.",
+  "marketFears": [
+   "AURORA fails or wins narrowly: the Phase 2b efficacy set left out the 10 community-clinic patients, and placebo responses in myasthenia gravis are high",
+   "A fading mRNA CAR-T gives responses that last about a year, so it competes as an episodic treatment against nine approved drugs, two of them approved in November 2026",
+   "A raise of about $330M, more than the company's market value, before sales cover costs, with loan covenants that tighten from April 2027",
+   "CD19 CAR-Ts (Kyverna, Cabaletta) and in vivo CAR-Ts show deeper responses and could overtake it",
+   "The largest holder's trust sold 1,000,000 shares at about $6.20 on 1 Dec 2026, and the shares fell 15% and 13% on 7 and 8 Dec with no material company news"
+  ],
+  "closesGap": [
+   {
+    "event": "AURORA Phase 3 topline (guided for 1Q 2027)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "Results for 2026: cash, runway and the NCI benchmark (estimated)",
+    "date": "2027-03-10"
+   },
+   {
+    "event": "Equity raise after the readout (estimated)",
+    "date": "2027-04-15"
+   },
+   {
+    "event": "TRITON subset data in myositis (guided for 1H 2027)",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "BLA submission (guided for mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA filing decision and review type (estimated)",
+    "date": "2027-08-31"
+   },
+   {
+    "event": "FDA decision (estimated for the first half of 2028)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "AURORA fails: on the model's rules the value is -$0.46 a share (the remaining development of the trial and filing is charged as committed); in practice net cash, which was $69.5M at 30 Sep 2026 and falls by about $28M a quarter, would be about $0.4 to $0.8 a share by the time of the readout, less the cost of winding down the plant and the trials.",
+   "AURORA passes narrowly, with an effect no larger than the approved drugs' and a high placebo response: approval odds near 87% but peak sales nearer $250M to $400M, where the model value is $3.71 to $6.21 a share and $1.32 to $2.69 after costs.",
+   "The raise of about $330M comes at or below today's price: 58.5M new shares at $5.64, 167% of today's diluted count; the K2 loan's second tranche needs at least $125M of new equity first, and the minimum-cash covenant from April 2027 and the revenue covenant from 2029 limit what the loan can carry.",
+   "Responses last about a year for many patients and payers price the course against chronic FcRn drugs, or CD19 and in vivo CAR-Ts overtake it; in the Phase 2b the six treated patients who had already had a biologic responded poorly, and they are most of the patients a late-line drug would reach.",
+   "The FDA asks for a second trial, a longer follow-up or a REMS, or the single Frederick plant needs fixes before approval; a launch one year later takes the value from $8.72 to $7.55 a share and $3.63 to $3.19 after costs.",
+   "The NCI licence's filing benchmark (fourth quarter of 2026) passes without a disclosed amendment; the licence is non-exclusive and the NCI may terminate for a material default after notice and a cure period."
+  ],
+  "financing": "Cash and equivalents were $123.0M at 30 Sep 2026 (plus $1.7M restricted), against a K2 HealthVentures term loan of $50.0M (with a 6.95% final fee, $53.5M in all, interest at least 8.95%, repaid in 12 monthly payments from July 2029 to June 2030). Operating cash use was $70.9M in nine months, rising to $27.7M in the third quarter; the company guides cash into 2028 including the end of AURORA. As arithmetic from the 10-Q, at the third quarter's rate of cash use ($27.7M a quarter) cash is about $95M at 31 Dec 2026, $68M at 31 Mar 2027 and $40M at 30 Jun 2027, which is below the loan's minimum-cash floor of about $43M (80% of $53.5M, from 1 Apr 2027 while the market value is under $750M) in June 2027, so the guidance holds only if the lenders waive the test, the market value passes $750M or shares are sold; the practical runway is to about mid-2027. It sold $22.8M of shares on its at-the-market programme in 2026, with about $75.5M left, and its last large sale of shares was a private placement in July 2024 ($130M at $20). On these inputs it needs about $330M of new equity before the launch can carry the company in the third quarter of 2030, 1.7 times its $192.9M market value; the loan's second tranche ($25.0M) needs positive AURORA data plus $125M of new money, and the third ($25.0M) a first US sale by 1 Jun 2028, which the model's launch in the fourth quarter of 2028 misses. A miss would leave about $15M to $30M of cash net of the loan by the time of the readout and a plant with no product to sell.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $306M, or $8.72 per diluted share (35.10M shares), against the $5.64 price, +55%. The gap does not survive the costs the drug line leaves out: after $95M a year of overhead, unmodelled research, launch build-up and interest to the third quarter of 2030 (present value $296M) and a $330M raise at $5.64 (58.5M new shares, 167% of today's count) the value is $3.63 (-36%). The stress test, which cuts the approval odds from 48% to 32% and the sales by a quarter and drops nothing because the one line is in Phase 3, gives $4.13 (-27%) and $1.91 after costs (-66%). At the 11 Dec 2026 close of $5.55 the figures are +57% and -35%. The read is made after costs, and after costs the price is above the model's value, not below it; under the stress test it is above it even before costs. The after-costs figure blends two outcomes and matches neither: on a miss most of the spending would not be made, and on a pass the shares would not be sold at $5.64. By branches (arithmetic on the tool's figures, not a model value): on a pass the model value is $16.17 a share, $6.42 after costs with the raise still at $5.64 (+14%) and about $7.7 if the new shares are sold for what they are then worth; on a miss about $0.4 to $0.8 a share of net cash is left by the time of the readout, before wind-down costs; weighted at 55% and 45% that is about $4.4 to $4.6, also below the price. With no raise counted, the drug and the cash ($306M) are worth little more than the spending ($296M): $0.27 a share. The value after costs equals the price at about $872M of peak sales against the $550M modelled, which needs a clearly better effect or longer responses than the Phase 2b shows. The record is written weeks before the readout that decides most of the value and will need redoing when AURORA reads out."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Descartes-08 (autologous mRNA anti-BCMA CAR-T), generalised myasthenia gravis",
+  "reason": "Descartes-08 has one small randomized Phase 2b in its favour (26 patients in the efficacy set, P=0.0472 on a primary endpoint adopted during the trial in place of MG-ADL, the Phase 3's measure, with 10 randomized community-clinic patients left out) and no Phase 3 data; the Phase 3 reads out in the first quarter of 2027. If approved it would be wholly owned, made in the company's own plant and protected by US reference-product exclusivity to about mid-2040, with retreatment data that suggest a durable, repeatable treatment. Against that: it is one drug in one disease (lupus was dropped, the myeloma follow-on paused, myositis and the in vivo programme are early), it would enter a market with nine approved drugs and CD19 and in vivo CAR-Ts behind it, and the company must raise more than its market value to launch. Graded Unproven: the value rests on an asset without controlled proof of the size a pivotal trial needs.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "AURORA fails or gives an effect no larger than the approved drugs', in a market with nine of them",
+   "Responses fade within about a year, so the drug competes as an episodic treatment and payers set its price against chronic FcRn drugs",
+   "CD19 and in vivo CAR-Ts from larger companies reach the same patients with deeper or longer responses, and the cash need of about $330M dilutes today's holders heavily"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by the second check: the value rests on one asset without controlled proof of the size a pivotal trial needs, and the Phase 2b's 26-patient efficacy set and P=0.0472 on a measure adopted during the trial are not the strong Phase 2 data Solid asks for. The reason now says the primary endpoint replaced MG-ADL, the Phase 3's measure, during the trial; exclusivity to 2040 is unchanged and the cash need in the threats is now about $330M."
+ },
+ "spending": {
+  "date": "2026-12-11",
+  "checked": true,
+  "annualUSDm": 95,
+  "annualBasis": "G&A was $9.4M in Q3 2026, about $37.5M a year, including about $7.0M a year of stock compensation and the medical affairs and commercial staff the company says it has added. Research on no modelled drug: of Q3 R&D of $15.6M, $6.5M was direct cost of Descartes-08 in myasthenia gravis, $0.6M dermatomyositis, $1.2M early programmes, and $7.2M staff, stock compensation and facilities (10-Q segment note); I assign about 60% of the shared $29M a year to the modelled line (it is in its $95M remaining cost) and about 40%, $11.5M a year, here, and add the unmodelled trials as they grow: myositis (TRITON, 60 patients, about $12M a year; $1.1M so far in 2026), the paediatric basket (about $5M), the in vivo programme with WestGene and the next-generation constructs (about $6M; $1.0M of WestGene cost and $2.6M of early-stage cost in nine months) and other early work (about $2.5M) = about $37M (my estimates). Launch build-up before sales beyond today's G&A: sales, market access and medical affairs about $15M in 2027 and $25M in 2028 before the launch, plus about $20M of plant capacity for commercial supply (capital spending was $5.5M in 2025 and $0.7M in nine months of 2026; my estimate), $60M in all, or about $16M a year over the 3.85 years to the third quarter of 2030. Interest on the $50.0M loan at the 8.95% floor: about $4.5M a year. Total about $37.5M + $37M + $16M + $4.5M = $95M a year. Stock compensation, $10.6M a year at the Q3 rate, is counted as a cost as expensed; without it the figure is about $85M and the value after costs $3.96 instead of $3.63. Against today's spending: the model charges the $95M remaining cost of the myasthenia gravis line evenly to the fourth quarter of 2028, about $51M a year, so model and spending together charge about $146M a year in 2027 and most of 2028, against operating expense of $100M a year at the Q3 rate and operating cash use of about $95M a year in 2026. The $46M difference is the launch build-up ($16M), interest ($4.5M), the one-off filing, validation and follow-up costs in the line (about $8M a year) and the growth of the unmodelled trials (about $18M a year above today's roughly $19M). After launch the development charge stops and the yearly figure is held flat; the selling cost after launch is left to the margin. At the second check the commercial checker put the unmodelled trials at about $16M a year, not $25.5M, which gives $87M a year and a raise of $300M on the same schedule; it was not taken, because it raises the value and rests on an estimate of a trial's cost, not on a source; at 87 and 300 the value after costs is $3.79. On a successful trial the figure is light for 2029 and 2030, when the margin's ramp leaves about $18M and $77M for cost of goods and selling together; on a miss it is far too high.",
+  "untilYear": 2030.75,
+  "untilBasis": "The lead drug is modelled to launch in the fourth quarter of 2028 (2028.75), and the tracker charges the costs until two years after a first launch, so to 2030.75. Modelled sales are about $24M in 2029, $113M in 2030 and $241M in 2031 (before probability), so at the stepped 40% margin the drug covers the $95M only in 2031 or later: the date is the rule's, and if anything early. The company's own guidance (cash into 2028) runs out around the launch.",
+  "raiseUSDm": 330,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to the third quarter of 2030 (4.0 years), on a successful AURORA (on a miss the launch spending would stop and no raise is modelled): cash $123.0M; cash cost of the spending above without stock compensation, about $85M a year; development of the modelled line, $95M evenly to the fourth quarter of 2028; the loan, repaid as contracted ($28.6M in 2029 and $24.9M in 2030 with the final fee); launch contribution at the model's 40% margin stepped to 60% and 80%. Q4 2026: $21M + $13M = $34M, leaving $89M. 2027: $85M + $51M = $136M, leaving -$47M. 2028: $85M + $31M = $116M, leaving -$163M. 2029: $85M + $28.6M - $6M of contribution (sales $24M) = $108M, leaving -$271M. First three quarters of 2030: $64M + $24.9M - $27M = $62M, leaving -$333M. The minimum-cash covenant (80% of the loan from April 2027) decides when the money is needed, about mid-2027 at today's rate of cash use, not how much. Raise: $333M rounded to $330M. Not counted: the loan's second and third tranches ($25.0M each, conditional on data, $125M of new money and a first sale by 1 Jun 2028, so they would replace part of the equity rather than add to it), interest income on the falling cash, at-the-market sales since 30 Sep 2026 and any partner outside the US. The model value ($8.72) is above the price, so the new shares are counted at the $5.64 share price: 58.5M new shares, 167% of today's diluted count of 35.10M. This figure blends a pass and a miss; by branches the value is about $4.4 to $4.6 a share, and with no raise counted it is $0.27 (see the read).",
+  "_checkNote": "The second check kept the $95M a year: with the end date a quarter later the launch build-up is about $16M a year and the build sums to about $95M. The end date moved from mid-2030 to the third quarter of 2030, two years after the later launch, and the raise was rebuilt on the draft's own cash schedule with $95M of development: $330M in place of $310M, counted at the $5.64 price as 58.5M new shares. The commercial checker's $87M a year with a smaller raise was not taken ($3.79 after costs at 87 and 300); the raise basis now says the after-costs figure blends a pass and a miss."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-11",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "descartes-08-generalized-myasthenia-gravis",
+  "drug": "Descartes-08",
+  "indication": "Generalised myasthenia gravis in adults with antibodies to the acetylcholine receptor",
+  "evidence": "One randomized, double-blind, placebo-controlled Phase 2b met its primary endpoint narrowly: 10 of 15 against 3 of 11 improved by 5 points or more on the MG Composite at month 3 (P=0.0472), and in the AChR-positive patients 63.6% against 25.0% improved by 3 points or more on MG-ADL, the Phase 3's measure. The efficacy set was 26 of the 36 randomized (academic centres only), and the AChR-positive comparison rests on 19 patients. MG-ADL was the trial's primary outcome until January 2024; on it the whole efficacy set improved by 4.1 points against 1.6 on placebo, a gap that was not tested. Open-label Phase 1b/2a and retreatment data (14 and 5 patients) support it.",
+  "vsStandard": "No head-to-head trial. The approved antibodies and peptides gained about 1.5 to 2.6 points on MG-ADL over placebo in their Phase 3s; Descartes-08 gained about 4 points over placebo (-3.4 against +0.6) at month 3 in 19 AChR-positive patients, and the treated arm fell 5.5 points at month 4. That gap rests on 8 placebo patients who got worse; in the whole efficacy set the gap was 2.5 points (-4.1 against -1.6), inside the range of the approved drugs. CD19 CAR-Ts with conditioning report falls of 7.9 to 8.3 points in 7 to 10 open-label patients. Its case is a six-week outpatient course with no conditioning that lasts about a year and can be repeated, against drugs given for life.",
+  "mechanism": "Not validated in this disease: no BCMA-directed drug is approved for myasthenia gravis. Removing the cells that make antibodies is validated indirectly by the CD19 antibody inebilizumab, and lowering the pathogenic antibodies by the FcRn blockers; BCMA CAR-Ts are approved in myeloma, with conditioning and integrating vectors. In the Phase 2b the AChR autoantibody level itself did not fall against placebo.",
+  "path": "AURORA, about 100 patients, runs to a design agreed with the FDA under a Special Protocol Assessment (January 2025), which the FDA said is acceptable to support a BLA, subject to the outcome; topline 1Q 2027 and a BLA to CBER in mid-2027 are guided; RMAT and Orphan Drug designations are held. Whether one trial suffices and the review type are not stated.",
+  "risk": "A 100-patient trial against a high placebo response on the strength of a small Phase 2b with a narrowed efficacy set; durability after one course; a first cell-therapy BLA from a single plant.",
+  "provesIt": {
+   "event": "AURORA Phase 3 topline (guided for the first quarter of 2027)",
+   "date": "2027-02-15"
+  },
+  "_checkNote": "Kept at Early signal by the second check: a small, mixed Phase 2b and a mechanism not validated in the disease; the pivotal trial runs to an agreed design. The evidence now says MG-ADL, the Phase 3's measure, was the trial's primary outcome until January 2024 and that the whole efficacy set's gap on it was not tested, and the comparison with approved drugs notes that the subgroup's 4-point gap rests on 8 placebo patients who got worse and that AChR antibody levels did not fall."
+ }
+}

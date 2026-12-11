@@ -1,0 +1,834 @@
+{
+ "ticker": "CABA",
+ "name": "Cabaletta Bio, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Philadelphia, Pennsylvania",
+ "website": "https://www.cabalettabio.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. The EDGAR filing list for 2025 and 2026 (checked 11 Dec 2026) holds no Schedule 13D, no merger or tender-offer document and no 8-K under item 2.05 (restructuring) or 3.01 (listing deficiency). The largest holders on their latest Schedule 13G filings are T. Rowe Price (13.1% at 31 Oct 2026), Prudential and Jennison (11.4% at 31 May 2026), Bain Capital Life Sciences (9.57% at 30 Sep 2026), Adage Capital (8.43% at 30 Jun 2026) and BlackRock (7.7% at 30 Sep 2026). Eli Lilly bought shares in the May 2026 offering as an investor; no collaboration is disclosed. No partner holds rights in rese-cel; IASO Biotherapeutics, which licensed the CD19 binder, has a right of first negotiation if Cabaletta grants an exclusive licence for Greater China.",
+ "profile": "clinical_stage",
+ "oneLiner": "Cabaletta Bio develops one product, rese-cel (resecabtagene autoleucel), an autologous CD19 CAR-T cell therapy given once, for autoimmune disease: a 17-patient registrational cohort in myositis is due to read out in the second half of 2027, with a US filing guided for the first quarter of 2028.",
+ "whyOnList": "Found by the Candidates tab for rese-cel and researched in full on 11 Dec 2026. At $0.933 the market value is $206.9M (221.72M shares including 6.0M pre-funded warrants), $92.5M below the $299.4M of cash at 30 Sep 2026, so the market pays less than nothing for the drug. The model values the two modelled uses at $1.9M (myositis $12.4M, systemic sclerosis with lung disease -$10.5M), which with the cash gives $1.36 a share, 46% above the price; but cash lasts only into the first quarter of 2028, and after $160M a year of costs the model leaves out and a $570M raise counted at the share price (about 611M new shares, about 2.8 times today's count) the value is $0.36 (-62%). The question is not what rese-cel is worth but how many shares it will take to get it to market.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Rheumatology",
+  "Neurology"
+ ],
+ "market": {
+  "price": 0.933,
+  "priceDate": "2026-12-10",
+  "marketCapUSDm": 206.9,
+  "sharesBasicM": 221.72,
+  "sharesDilutedM": 221.72,
+  "sharesNote": "Basic: 215,720,392 common shares at 30 Oct 2026 (Q3 10-Q cover) plus 6,000,000 pre-funded warrants (exercise price $0.00001, from the June 2025 offering) = 221,720,392. The pre-funded warrants are counted in basic, as the 10-Q's weighted share count does. The 10-Q text says 6,000,000 remain outstanding at 30 Sep 2026; the SEC's tagged data shows 3,090,190 warrants at $0.00001, which equals the count of over-allotment common warrants and looks mis-tagged, so the text is used. A cross-check by the second check supports 6.0M: the second quarter's weighted share count (151.16M), less the opening count (111.32M) and the May offering weighted for 57 of 91 days (32.4M), leaves 7.4M for the pre-funded warrants and the weighted part of 4.58M other new shares, which fits 6.0M and not 3.09M; 6.0M is also the more cautious count (at 3.09M the value would be $1.38 a share). The cover count ties to the quarter's movements (167,726,537 at 30 Jun 2026 plus 46,011,900 warrant shares, 1,924,835 at-the-market shares and 57,120 option shares), so nothing was issued between 30 Sep and 30 Oct 2026. Shares sold on the at-the-market programme after 30 Oct 2026: none found; they would first appear in the 2026 10-K. All 53,090,190 common warrants at $2.50 were exercised (51,287,000) or expired on 12 Sep 2026. No restricted or performance stock units are disclosed. Options for new employees were announced on 4 Nov 2026 (company release; the count was not read); they are not in the 30 Sep count and are out of the money at $0.933. Diluted = basic: 18,527,258 options at a weighted average exercise price of $2.20 (exercisable 9,978,389 at $1.83, many repriced to $1.92 in May 2025) are all out of the money at $0.933 as far as the 10-Q shows (it gives no price-range table, so a small number of old options below $0.933 cannot be ruled out). At the mean analyst target of $11.75 the treasury method adds 18.527 x (1 - 2.20/11.75) = 15.06M, a diluted count of 236.78M. Market value $0.933 x 221.72M = $206.9M ($201.3M on the 215.72M common shares alone).",
+  "cashUSDm": 299.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, credit facility or royalty financing (10-Q: no credit facility or committed sources of capital). Not counted as debt, under the tracker's rule that leases are not debt: finance lease liabilities of $18.4M ($13.7M current, $4.7M non-current) embedded in the Lonza Houston manufacturing agreement, the dedicated manufacturing capacity Lonza provides for rese-cel (undiscounted payments $4.4M in the fourth quarter of 2026 and $15.5M in 2027, 10% rate); those payments are a manufacturing cost and are carried in the myositis line's remaining cost and the cash schedule. Also left out: operating leases on the Philadelphia office and laboratory ($4.8M). Owed on events, not on the balance sheet: IASO development, regulatory and sales milestones of up to $162M in all (including the $2.5M upfront; $7.5M paid so far), Oxford Biomedica milestones in the low tens of millions, Autolus milestones of up to $12M per target plus $15M of sales milestones, and Penn milestones of about $21M across several products; the regulatory ones expected for rese-cel are in the remaining cost and the sales-linked ones in the margin (see the drug lines).",
+  "quarterlyOpexUSDm": 54.7,
+  "runwayGuidance": "Q3 2026 release and 10-Q (5 Nov 2026): cash and equivalents of $299.4M at 30 Sep 2026 should fund operations and capital spending into the first quarter of 2028; the going-concern doubt stated in the 2025 10-K and the first two 2026 10-Qs was lifted in the Q3 10-Q after $115.0M of warrant exercises and $6.0M of at-the-market sales in the quarter. Earlier guidance: into the fourth quarter of 2026 (23 Mar 2026), into mid-2027 (4 May, 14 May and 13 Aug 2026). Cash used in operations was $126.8M in the nine months to 30 Sep 2026 (about $42M a quarter), plus $11.0M of finance-lease principal. No dollar guidance for 2026 or 2027 spending; the 10-Q says research and G&A costs will keep rising.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 11.75,
+  "analystRatingSummary": "10 analysts (S&P Global data on stockanalysis.com, targets updated 9 Nov 2026): 7 Strong Buy, 1 Buy, 2 Hold; mean target $11.75, median $13.50, range $3 to $20. Latest named: Citi cut from $10 to $8 (9 Nov 2026), Morgan Stanley $13 and H.C. Wainwright $16 (6 Nov 2026). No revenue forecasts or peak-sales figure for rese-cel were visible (paywalled)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax: at 31 Dec 2025 federal net operating losses of $319.9M ($319.6M with no expiry), state $255.1M and local $257.6M, and federal credits of $25.0M (about $13.8M research and $11.2M orphan drug credits), all under a full valuation allowance and possibly limited by Section 382; the tracker taxes all profit at 21% and does not value tax losses, so this is unvalued upside. Priority review voucher: rese-cel holds Rare Pediatric Disease designation for juvenile dermatomyositis (March 2024), and the company plans to file juvenile data with the adult BLA in the hope of a voucher; nothing is counted, because the tracker does not value a voucher before it is granted and the voucher programme's status for an approval in 2029 was not checked. Not valued for lack of a basis: rese-cel in lupus and lupus nephritis, myasthenia gravis, pemphigus vulgaris and IMNM (no registrational path stated and funded; their cost is in the yearly spending), and the CAAR programmes DSG3-CAART (enrolment closed) and MuSK-CAART (not enrolling). No partner payments are contracted, so no partner income is counted.",
+ "thesis": {
+  "bull": [
+   "In the Phase 1/2 trial all 6 dermatomyositis patients with a year of follow-up held a moderate or major response off every immune drug, most of them off steroids by week 52, and 8 of 10 dermatomyositis and antisynthetase patients would have met the registrational endpoint.",
+   "The registrational bar is low: a moderate or major Total Improvement Score at week 16 off all immune drugs, judged against a background rate the company puts below 10%, in a 17-patient cohort; after a Type C meeting in 2025 the FDA aligned on single-arm registrational cohorts, either of which could support a filing if successful, and after a Type B interaction the FDA will allow multi-year Phase 1/2 durability data in the BLA.",
+   "One infusion that lets patients stop immune drugs is a different offer from a daily pill: Lisraya, the oral rival approved in August 2026, lists at $35,000 for 30 days, about $426,000 a year.",
+   "The same product is active in systemic sclerosis (6 of 7 rCRISS-25 at one year, a 9% improvement in mean percent-predicted FVC in 5 lung patients), lupus nephritis (5 of 5 biopsied patients in remission off immune drugs) and myasthenia gravis, with RMAT designation in five uses, and 71 patients dosed without IEC-HS or grade 3 CRS.",
+   "The shares trade $92.5M below the cash of 30 Sep 2026 (about $50M to $57M below the cash left at the price date, on an estimate of the spending since), and the going-concern doubt was lifted in November 2026."
+  ],
+  "bear": [
+   "Cash lasts into the first quarter of 2028, the quarter the BLA is due. On the inputs here the company needs about $570M more by mid-2031, about 611M new shares at today's price, about 2.8 times the current count and more than the 600M authorised shares leave room for (about 358M).",
+   "The pivotal evidence will be 17 patients with no control arm, read against a background rate from an outside registry that is not yet fixed; the FDA has not been said to agree to accelerated approval, and an oral drug tested in a 241-patient randomized trial is already approved in dermatomyositis.",
+   "Field safety: Novartis paused eight autoimmune CAR-T trials from 24 Aug 2026 after three deaths, reported as IEC-HS; Bristol Myers Squibb had paused its autoimmune CAR-T trials by early September out of caution and on 23 Oct 2026 announced the death of a patient in a multiple sclerosis trial; Cabaletta's own enrolment slowed in the third quarter. Among its 71 patients one had grade 4 and one grade 3 ICANS, and one myasthenia gravis patient died about a year after infusion of an event described as unrelated.",
+   "The filing date has moved twice (2027, then the second half of 2027, then the first quarter of 2028), and an agreed safety set of about 100 patients at the same dose, at least 35 of them with myositis (19 at 4 Sep 2026), still has to be completed.",
+   "Autologous manufacturing by contractors, fludarabine and cyclophosphamide before the infusion, and treatment at certified centres limit how many patients can be treated; the lupus, myasthenia and pemphigus plans wait on a dose without preconditioning that is still being explored."
+  ],
+  "keyDebate": "Rese-cel probably works in refractory myositis; the question is whether a one-time CAR-T for a non-fatal disease with an approved pill can sell more than a few hundred million dollars a year, and whether the company reaches that point without issuing several times its current share count. The model takes $300M of peak sales in myositis and a $570M raise at the share price; the value after costs equals the price only at about $1.25B of peak sales."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-26",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late January 2027 at the earliest (estimated; depends on the closing bid)",
+   "certainty": "estimated",
+   "event": "Possible Nasdaq notice that the shares have closed below the $1.00 minimum bid for 30 consecutive business days (on closing prices the present run began on 10 Dec 2026 at $0.933, after a close of $1.01 on 9 Dec, and its thirtieth business day is 25 Jan 2027; no notice and no reverse-split proposal found as of 11 Dec 2026)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "The shares close at $1.00 or more for ten consecutive business days, or no notice is received; a notice starts a 180-day period to regain compliance and does not by itself delist the shares.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001759138.json"
+  },
+  {
+   "date": "2027-03-20",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late March 2027 (estimated from the 23 Mar 2026 filing date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the 2026 10-K: cash at 31 Dec 2026, at-the-market sales since 30 Sep 2026, runway and any going-concern conclusion",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Cash of about $250M at year end, runway still into 2028, no going-concern doubt and few at-the-market shares sold below $1.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000046/caba-ex99_1.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Go-forward plan for rese-cel without preconditioning in lupus and lupus nephritis, myasthenia gravis and pemphigus vulgaris, after higher-dose cohorts",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Deep B-cell depletion and clinical responses at a dose given without fludarabine and cyclophosphamide, with no ICANS, and a registrational design agreed with the FDA in at least one use; a plan that needs much more cash before the myositis BLA would be read badly.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000050/caba-ex99_2.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "Enrolment of the 17-patient registrational myositis cohort completed (needed by about mid-2027 for a topline in the second half, given the week-16 endpoint)",
+   "assetId": "rese-cel-myositis",
+   "type": "Enrollment",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "The company says the cohort is fully enrolled and keeps the second-half 2027 topline and first-quarter 2028 filing; a third move would push the launch past the modelled 2029.5.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06154252"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Mid to late 2027 (estimated from Kyverna's November 2026 filing)",
+   "certainty": "estimated",
+   "event": "FDA decision on Kyverna's miv-cel (autologous CD19 CAR-T) in stiff person syndrome, the first autoimmune CAR-T the FDA would rule on",
+   "assetId": "",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Approval with a label and safety requirements (monitoring, certified centres) no heavier than for cancer CAR-Ts, which would set a workable path for rese-cel.",
+   "sourceUrl": "https://finviz.com/news/421631/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; cash lasts into the first quarter of 2028)",
+   "certainty": "estimated",
+   "event": "Equity raise (offering or at-the-market sales) to fund the BLA and launch; I assume about $570M is needed in all by mid-2031",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Money raised after a positive topline at a price well above $0.933, or a partner for sales outside the US paying cash up front; a large raise at today's price would more than double the share count.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000047/caba-20260930.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided; moved from mid-2027 in November 2026)",
+   "certainty": "guided",
+   "event": "Topline from the 17-patient registrational cohort of RESET-Myositis (14 dermatomyositis, 3 antisynthetase syndrome): moderate or major Total Improvement Score at week 16 off all immune drugs",
+   "assetId": "rese-cel-myositis",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "At least two-thirds of the 17 patients meet the endpoint (Phase 1/2: 8 of 10), well clear of the background rate the FDA accepts, with no grade 3 or higher CRS or ICANS and no IEC-HS, and the filing kept for the first quarter of 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000046/caba-ex99_1.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "November 2027 (estimated: ACR Convergence, where the company presented in 2025 and 2026)",
+   "certainty": "estimated",
+   "event": "Updated Phase 1/2 data across myositis, systemic sclerosis, lupus and myasthenia gravis, including longer follow-up in the systemic sclerosis lung cohort",
+   "assetId": "rese-cel-ssc-ild",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Responses off immune drugs holding at two years and more, lung function still improving in more than five systemic sclerosis patients, and the safety set growing without new severe events.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000050/caba-ex99_1.htm"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "First quarter of 2028 (guided; moved from 2027 and then the second half of 2027)",
+   "certainty": "guided",
+   "event": "BLA submission for rese-cel in adult dermatomyositis and antisynthetase syndrome, with juvenile dermatomyositis data and multi-year Phase 1/2 durability",
+   "assetId": "rese-cel-myositis",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Submitted in the quarter with the pooled safety set of about 100 patients at the same dose and Process B manufacturing data complete, and with cash raised to carry the company through the review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000050/caba-ex99_2.htm"
+  },
+  {
+   "date": "2028-04-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "About 60 days after submission (estimated)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the myositis BLA: acceptance, priority or standard review, goal date and whether an advisory committee is planned",
+   "assetId": "rese-cel-myositis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Accepted with priority review (RMAT makes it eligible) and no advisory committee planned, which would put a decision near the end of 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000047/caba-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "rese-cel-myositis",
+   "drug": "rese-cel (resecabtagene autoleucel)",
+   "brand": "none yet",
+   "codes": "CABA-201",
+   "indication": "Dermatomyositis and antisynthetase syndrome in adults (juvenile dermatomyositis data to be filed with the adult BLA), refractory to standard care",
+   "modality": "autologous CD19 CAR-T cell therapy",
+   "target": "CD19",
+   "mechanism": "The patient's own T cells are collected, given a chimeric antigen receptor with a fully human CD19 binder, a 4-1BB co-stimulatory domain and a CD3-zeta signalling domain (nine-day manufacturing), and returned in one weight-based infusion of 1 million cells per kg after fludarabine and cyclophosphamide. The cells remove B cells, which return after about two to three months; the aim is a reset of the immune system so that patients can stop all immune drugs.",
+   "stage": "Phase 3",
+   "stageDetail": "RESET-Myositis (NCT06154252) is registered as Phase 2/3. Its registrational part, a single-arm Phase 2b sub-study of 17 patients (14 dermatomyositis, 3 antisynthetase syndrome), began enrolling in December 2025; enrolment slowed in the third quarter of 2026, which the company ties to caution after safety events in rivals' trials, and several patients have enrolled since. Topline is guided for the second half of 2027 and the BLA for the first quarter of 2028; the filing date has moved twice (guided for 2027 from May 2025 to May 2026, the second half of 2027 in June and August 2026, the first quarter of 2028 since November 2026). The Phase 1/2 part (dermatomyositis, antisynthetase syndrome, IMNM and juvenile cohorts) continues. Staged Phase 3 here because the cohort is the registrational trial; it has no control arm.",
+   "designations": "FDA: RMAT (May 2025), Orphan Drug for myositis (February 2024), Fast Track for dermatomyositis (January 2024), Rare Pediatric Disease for juvenile dermatomyositis (March 2024). EU: PRIME for myositis (September 2025 per a search summary; the 10-Q lists PRIME without a date).",
+   "rights": "Wholly owned worldwide; no partner. The CD19 binder is licensed exclusively for autoimmune use from IASO Biotherapeutics (tiered mid-single-digit royalties, up to $162M of milestones including the upfront, of which $7.5M is paid, and a low double-digit share of any sublicence income; IASO has a right of first negotiation for Greater China). The lentiviral vector platform is licensed from Oxford Biomedica (milestones in the low tens of millions; its low single-digit royalty falls away while Oxford makes the vector, which it does). Autolus (RQR8, low single-digit royalties on products that use it) and Penn and CHOP (low single-digit royalties, in two subfields tied to the CAAR platform) are also licensors; the filings do not say whether either royalty applies to rese-cel. Manufactured by contractors: Lonza Houston and ElevateBio (Process B, for launch) and Cellares (automated Process C, planned about a year after launch).",
+   "econType": "owned",
+   "netMarginPct": 33,
+   "econNote": "My estimate. Sold by the company in the US (about 80% of sales in the peak build) at an operating margin of about 45% at maturity, the tracker's cell-therapy range (35 to 50; Allogene's lines start from 45 and Kyverna's from 43): cost of goods for a patient-specific product made by contractors at about a fifth of a $450,000 price (the filings give no figure; Process C is meant to lower it about a year after launch), plus apheresis logistics, certified-centre support, a specialist field force and market access. Outside the US (about 20%) the company says it may work with partners, so I take about 25%, a royalty-like share. Blended: 0.80 x 45 + 0.20 x 25 = 41. Less the IASO royalty on all net sales, mid-single-digit, taken at 5: 36. Less Penn and Autolus, low single-digit each, taken at 1 each: 34. Whether either applies is uncertain: the Autolus licence covers the RQR8 safety switch, and the construct as the company describes it (a CD19 binder with 4-1BB and CD3-zeta) has none, so its not applying is a deduction, not a stated term; the Penn and CHOP royalty is tied to the CAAR platform and could not be ruled out; the licence note in the 10-Q could not be opened. Without the Autolus point the margin would be 34 ($1.38 a share, $0.36 after costs). Less IASO sales milestones (up to low triple-digit millions; about $40M expected on these sales, spread over the product's life, about 1 point): 33. Oxford's royalty is not taken off because the June 2024 amendment removes it while Oxford makes the vector. Kyverna's record uses 40 for miv-cel (43 less a 3% NIH royalty); this line is lower because its royalty stack is larger and sales outside the US go through a partner. The royalty stack of 8 points is my reading of undisclosed rates: at half (margin 37) the value is $1.46 a share ($0.38 after costs) and at twice (margin 25) $1.15 ($0.30).",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, built from published prevalence; no consensus or published peak-sales figure was found. US patients: dermatomyositis prevalence was 13 per 100,000 in Olmsted County (Kronzer 2023; 95% interval 6 to 19), about 44,000 at a US population of about 340 million (my figure); BioPharma Dive gives about 34,000 and the company about 60,000. I take 40,000, of whom 41% have skin disease only (Kronzer) and would not fit a trial or label built on the Total Improvement Score: about 23,500 with muscle disease. Antisynthetase syndrome: 9.2 per 100,000 in Olmsted County (Coffey 2025, 13 patients, interval 3.4 to 15), about 31,000; the company's November 2026 deck shows about 15,000 (of about 80,000 US myositis patients, about 60,000 of them with dermatomyositis; an older company split, 70,000 and 60,000, implied about 10,000); I take 12,000. About 35,500 US patients in all, less than half the company's about 80,000 (which counts amyopathic patients) and close to the independent count once antisynthetase syndrome is added. Refractory share: not found in any named source; I assume 20% have active disease despite steroids, at least one immunosuppressant and IVIG, about 7,100 patients, plus about 800 a year newly refractory (incidence 1.1 and 0.56 per 100,000 a year, about 4,100 new cases with muscle disease, 20% of them refractory). The company calls 12,000 to 15,000 US adult dermatomyositis patients eligible for rese-cel (November 2026 deck, slide 14); the record's pool of about 7,100 refractory patients is about half that count for dermatomyositis alone, and the deck gives no method for it. Treated at peak: about 550 US patients a year, about 8% of the refractory pool, held down by the need to stop immune drugs, take fludarabine and cyclophosphamide and be treated at a certified centre, and by Lisraya, an approved daily pill (Kyverna's record has about 550 treatments a year in stiff person syndrome from 2,000 to 2,500 refractory patients and 900 in myasthenia gravis from 20,000 to 25,000). Price: $450,000 net, my assumption; Kyverna's record uses $500,000 to $550,000, a figure its chief executive aims for rather than one achieved, and Lisraya lists at about $426,000 a year. This record ($450,000) and Kyverna's ($500,000 to $550,000) differ on the price of the same kind of product, and no autoimmune CAR-T has a price yet; at $500,000 this line's peak would be about $345M (at $350M the value is $1.47 a share and $0.39 after costs). US: 550 x $0.45M = $248M. Outside the US I add a quarter of US sales, about $62M (Breyanzi sold 27% and Abecma 51% of their 2025 sales outside the US; rese-cel would launch there later, through a partner and at lower prices), about $310M, which I round to $300M with juvenile use included. Against what one-time cell therapies have sold: Abecma $388M to $472M a year in 2022 to 2025 in myeloma, a fatal cancer, and Breyanzi $1,358M in 2025 across several lymphomas; $300M for a non-fatal disease with an approved pill sits below Abecma. Range: about $150M (300 patients a year at $400,000 and little outside the US) to $600M (1,000 a year with an outpatient regimen without preconditioning). Not counted: IMNM, no longer in the company's registrational plan (still listed on the registry), and any patient also counted in the systemic sclerosis line (overlap syndromes are few).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Twelve years of US reference-product exclusivity from an approval assumed for about the second quarter of 2029 (the 10-K says a licensed product should qualify), so about 2041.3; 2041 is kept, and the difference is under one cent a share. Patents: the IASO family on the CD19 CAR and antibody is granted in the US, China, Japan and Canada and expires in 2040 before any term extension (none is counted); Cabaletta's own pending families on treatment methods and preconditioning would expire in 2044 and 2045 if granted. Seven-year orphan exclusivity in myositis would end earlier and adds nothing. Timeline: topline second half of 2027 and BLA first quarter of 2028 (guided; the filing date has moved twice in 2026), a review of ten to twelve months (a priority review, which RMAT makes possible, would end about October 2028 and a standard one about February 2029; no review type is agreed, and cell-therapy reviews are often extended by three months) with room for one more move of a quarter, approval about the second quarter of 2029 and a launch about mid-2029 (2029.5), allowing for certifying treatment centres. Medicare negotiation could set a price for a biologic from about the thirteenth year after approval, about 2042, after the modelled loss of exclusivity, and a drug designated only for rare diseases is now excluded altogether. With exclusivity two years shorter (2039) the value is $1.28 a share ($0.34 after costs). A copy of a patient-specific cell therapy is hard to make, so the engine's gentle erosion curve for cell therapies applies after 2041.",
+   "remainingDevCostUSDm": 160,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 58,
+   "posRationale": "Base rate from Phase 3 to approval is about 58% outside cancer (the rule's Phase 3 base is about 60; Celldex's and Kyverna's records use 58 and 55). Up 8 points: in Phase 1/2, 8 of 10 dermatomyositis and antisynthetase patients would have met the registrational endpoint and all 6 dermatomyositis patients with a year of follow-up held their response off immune drugs; the bar is a response rate against a background the company puts below 10%, so about 5 or 6 responders of 17 could suffice; after a Type C meeting the FDA aligned on single-arm registrational cohorts, either of which could support a filing if successful, with pooled safety data from about 100 patients at the same dose (company release, 15 May 2025), and after a separate Type B interaction the FDA will allow multi-year Phase 1/2 durability data in the BLA (5 Nov 2026); RMAT, orphan and PRIME designations apply. Down 6: 17 patients with no control arm, read against an outside registry rate that is not yet fixed (the 10-Q says a change in it would change the number of responders needed); antisynthetase durability was variable; no agreement on accelerated approval is stated; and much has changed since the alignment: an oral drug approved in August 2026 on a 241-patient randomized trial gives the FDA a reason to ask for more, the cohort is now 17 patients (14 dermatomyositis, 3 antisynthetase), the endpoint has moved from within 26 weeks to week 16, and IMNM is out of the company's registrational plan. Down 5: safety and manufacturing. One grade 4 and one grade 3 ICANS among 71 patients, Novartis's pause after three deaths, reported as IEC-HS, and Bristol Myers Squibb's pause and the later death of a patient in its multiple sclerosis trial, enrolment slowed in the third quarter, an agreed safety set of about 100 patients at the same dose, at least 35 of them with myositis (19 dosed at 4 Sep 2026), still to be completed, the FDA's first reviews of autoimmune CAR-T, and a first BLA from a company whose product is made by contractors. Result 58 + 8 - 6 - 5 = 55%. Next decisive event: the topline in the second half of 2027 meeting its endpoint without a new safety signal, 80%; approval given that, about 69%. Against peers: Kyverna's myasthenia gravis line (randomized Phase 3 still to read, n=7 Phase 2) is at 60 and its filed stiff person syndrome line (26-patient single-arm trial the FDA agreed suffices) at 82; Immix's NXC-201 (45-patient single-arm, Breakthrough, no approved therapy) is at 68; Nurix's single-arm pivotal is at 60. Rese-cel sits below them because its pivotal is smaller and has not read out, the FDA's alignment predates the approved oral drug and the changes to the cohort, and an approved drug exists. 55 is the cautious end of a range of about 52 to 64; the odds checker proposed 60 ($1.42 a share, $0.37 after costs), and the tracker's rule would lift approval to 75 or more on a clean topline.",
+   "keyTrial": "RESET-Myositis (NCT06154252, Phase 2/3, 74 planned, recruiting; registry primary completion July 2028, estimated). Registrational sub-study: single arm, 17 adults (14 dermatomyositis, 3 antisynthetase syndrome), one infusion of 1 million cells per kg after fludarabine 25 mg/m2 for three days and cyclophosphamide 1,000 mg/m2 if required; primary endpoint the proportion with at least a moderate Total Improvement Score (40 or more) at week 16 after stopping all immune drugs, off them and on no or low-dose steroids. The background rate comes from a retrospective external registry analysis. The BLA adds a pooled RESET safety set of about 100 autoimmune patients at the same dose with at least a month of follow-up, at least 35 of them with myositis (19 myositis patients and 71 in all dosed by 4 Sep 2026; November 2026 deck, slide 15), juvenile dermatomyositis data and multi-year Phase 1/2 durability.",
+   "efficacy": "Phase 1/2, single arm, company-reported. EULAR (3 Jun 2026): 8 of 10 (80%) dermatomyositis and antisynthetase patients would have met the registrational endpoint; dermatomyositis 5 of 6 (83%) moderate or major response off immune drugs at week 16, all held for up to 1.5 years; antisynthetase 3 of 4 (75%) at week 16 with variable durability; the first juvenile patient had a moderate response at week 16 held to week 32. ACR Convergence (8 Nov 2026, data to 4 Sep 2026): 6 of 6 dermatomyositis patients held a moderate or major response off immune drugs through one year, 5 of 6 by week 16, most off steroids at week 52. No antisynthetase one-year figures and no IMNM figures were given. For scale only (different designs): Lisraya's randomized trial gave a mean TIS of 46.5 against 31.2 on placebo at week 52 on continuous daily drug, with more than two-thirds reaching TIS 40; IVIG gave TIS 20 or more in 79% against 44% at week 16.",
+   "safety": "Pooled with preconditioning, 71 patients to 4 Sep 2026 (19 myositis, 19 lupus, 19 systemic sclerosis, 14 myasthenia gravis): CRS in 23 (32%), all grade 1 (19) or 2 (4), none grade 3 or higher; myositis 7 of 19, all grade 1. ICANS in 3 (4%): grade 1 in a myositis (IMNM) patient, grade 3 in a systemic sclerosis patient (March 2025) and grade 4 in a lupus nephritis patient (August 2024; a secondary summary says it resolved and the protocol then required a delay after any fever or infection and seizure prophylaxis). No IEC-HS. One death: a myasthenia gravis patient (AChR-antibody negative), followed for safety only from week 36, died about a year after infusion of an adverse event described as unrelated (November 2026 deck, slide 31). Serious infections, low blood counts and hospital stays in the 71 were not reported in the sources read. Fludarabine and cyclophosphamide carry infection and low-count risks. In the field: Novartis paused eight rap-cel autoimmune trials from 24 Aug 2026 after three deaths, reported as IEC-HS (Reuters, 11 Nov 2026, with Novartis still investigating; Healio on 3 Sep 2026 said the cause was not confirmed); Bristol Myers Squibb had already paused its zola-cel autoimmune trials by 3 Sep 2026, out of caution after the Novartis deaths and inflammatory events in its own patients that resolved (Healio), announced on 23 Oct 2026 the death of a patient in a multiple sclerosis trial (septic pneumonia 44 days after infusion according to BioPharm International; Reuters says the cause was not disclosed) and hopes to restart in 2027 (Reuters); cancer CAR-Ts carry FDA warnings for CRS, neurotoxicity and secondary T-cell cancers.",
+   "evidenceGaps": "The background rate the FDA will accept and the number of responders needed; whether one 17-patient cohort suffices for full approval; the antisynthetase one-year data; serious infections, cytopenias and hospital stays in the safety set (one death, described as unrelated, is reported); how many of the about 100 safety patients, at least 35 of them with myositis, are dosed beyond the 71 (19 with myositis) at 4 Sep 2026; the review type; the commercial price, cost of goods and treatment-centre plan; the share of myositis patients refractory to standard care (no source found).",
+   "nextCatalyst": "Registrational topline in the second half of 2027 (guided), then the BLA in the first quarter of 2028 (guided).",
+   "competition": "Approved: Lisraya (brepocitinib, Priovant), a daily pill approved on 27 Aug 2026 for adult dermatomyositis, the first oral drug for it, with a boxed warning (serious infections, death, cancer, heart events, clots), $35,000 per 30 days list and $31.0M of sales in its first five weeks with initial stocking; IVIG (Octagam 10%). Efgartigimod (argenx) met its goal in myositis overall and in IMNM but not in dermatomyositis alone (difference 14.5, not significant); argenx plans an IMNM filing. Cell therapy: no other CAR-T has a registrational myositis cohort as far as found (the market file could not complete a registry sweep). Cartesian's Descartes-08 (mRNA CAR-T, no preconditioning, outpatient) reports Phase 2 data in dermatomyositis and antisynthetase syndrome in the first half of 2027; Bristol Myers Squibb's zola-cel had a myositis cohort but autoimmune enrolment is paused; CRISPR's allogeneic zugo-cel reported 9 of 9 myositis patients with a moderate or major response in Phase 1, as the tracker's CRISPR record reports (secondary source). Kyverna (miv-cel) does not list myositis.",
+   "categoryName": "Myositis (dermatomyositis and antisynthetase syndrome)",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Lisraya (brepocitinib), IVIG (Octagam 10%), efgartigimod (argenx; IMNM), Descartes-08 (Cartesian, Phase 2), zola-cel (Bristol Myers Squibb, paused), zugo-cel (CRISPR Therapeutics), ALLO-329 (Allogene).",
+   "risks": [
+    "The registrational cohort misses the background rate the FDA fixes, or the FDA asks for a controlled trial now that an oral drug is approved",
+    "A death or IEC-HS case in the cohort or the safety set, or a class-wide FDA action after rivals' deaths",
+    "A third move in the filing, or a raise at or below today's price that more than doubles the share count",
+    "Few patients choose a one-time CAR-T with chemotherapy conditioning over a daily pill and IVIG, so uptake is a few hundred a year",
+    "Manufacturing or inspection findings at contract manufacturers delay approval"
+   ],
+   "sources": [
+    {
+     "name": "Cabaletta Bio 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000047/caba-20260930.htm"
+    },
+    {
+     "name": "Cabaletta Bio 10-K for 2025",
+     "date": "2026.03.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000011/caba-20251231.htm"
+    },
+    {
+     "name": "Cabaletta Bio Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000046/caba-ex99_1.htm"
+    },
+    {
+     "name": "Cabaletta Bio ACR Convergence 2026 data release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000050/caba-ex99_1.htm"
+    },
+    {
+     "name": "Cabaletta Bio investor presentation, November 2026 (8-K exhibit 99.2)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000050/caba-ex99_2.htm"
+    },
+    {
+     "name": "Cabaletta Bio EULAR 2026 data release (BioSpace copy; secondary source)",
+     "date": "2026.06.03",
+     "url": "https://www.biospace.com/press-releases/cabaletta-bio-announces-new-rese-cel-data-and-development-updates-across-autoimmune-portfolio-including-encouraging-early-pc-free-lupus-findings-at-eular-2026-congress"
+    },
+    {
+     "name": "Cabaletta Bio 2026 strategic priorities release (Finviz copy; secondary source)",
+     "date": "2026.01.12",
+     "url": "https://finviz.com/news/273347/cabaletta-bio-announces-2026-strategic-priorities"
+    },
+    {
+     "name": "Cabaletta Bio FDA alignment on registrational myositis cohorts (Finviz copy; secondary source)",
+     "date": "2025.05.15",
+     "url": "https://finviz.com/news/58221/cabaletta-bio-announces-2027-rese-cel-bla-submission-anticipated-in-myositis-following-recent-fda-alignment-on-registrational-cohorts"
+    },
+    {
+     "name": "Cabaletta Bio release on FDA alignment on registrational myositis cohorts (8-K exhibit 99.1)",
+     "date": "2025.05.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000095017025071966/caba-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06154252 (RESET-Myositis)",
+     "date": "2026.11.13",
+     "url": "https://clinicaltrials.gov/study/NCT06154252"
+    },
+    {
+     "name": "Kronzer et al., incidence and prevalence of dermatomyositis in Olmsted County, Arthritis Care Res",
+     "date": "2022.10.06",
+     "url": "https://doi.org/10.1002/acr.24786"
+    },
+    {
+     "name": "Coffey et al., epidemiology of antisynthetase syndrome in Olmsted County, J Rheumatol",
+     "date": "2025.01.26",
+     "url": "https://www.jrheum.org/node/46727"
+    },
+    {
+     "name": "FDA: approval of brepocitinib (Lisraya) for adult dermatomyositis",
+     "date": "2026.08.27",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-drug-indicated-treat-dermatomyositis-adults"
+    },
+    {
+     "name": "BioPharma Dive: Lisraya approval, list price and US dermatomyositis count",
+     "date": "2026.08.28",
+     "url": "https://www.biopharmadive.com/news/fda-priovant-pfizer-lisraya-brepocitinib-approved/829021/"
+    },
+    {
+     "name": "Roivant results release: Lisraya first sales (Finviz copy; secondary source)",
+     "date": "2026.11.09",
+     "url": "https://finviz.com/news/418882/roivant-reports-financial-results-for-the-second-quarter-ended-september-30-2026-and-provides-business-update"
+    },
+    {
+     "name": "Bogojevic et al., review of brepocitinib VALOR results, J Clin Med",
+     "date": "2026.11.13",
+     "url": "https://doi.org/10.3390/jcm15228894"
+    },
+    {
+     "name": "Aggarwal et al., ProDERM trial of IVIG in dermatomyositis, N Engl J Med",
+     "date": "2022.10.06",
+     "url": "https://doi.org/10.1056/NEJMoa2117912"
+    },
+    {
+     "name": "Healio: efgartigimod ALKIVIA results in myositis (ACR 2026)",
+     "date": "2026.11.24",
+     "url": "https://www.healio.com/news/rheumatology/20261123/efgartigimod-ph20-improves-idiopathic-inflammatory-myopathy-vs-placebo"
+    },
+    {
+     "name": "Bristol Myers Squibb Q4 2025 results (Abecma and Breyanzi sales, 8-K exhibit)",
+     "date": "2026.02.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm"
+    },
+    {
+     "name": "Healio: three deaths halt Novartis CAR-T trials in autoimmune diseases",
+     "date": "2026.09.03",
+     "url": "https://www.healio.com/news/rheumatology/20260902/three-deaths-halt-novartis-car-tcell-trials-in-autoimmune-diseases"
+    },
+    {
+     "name": "Cartesian Therapeutics Q3 2026 results (BioSpace copy; secondary source)",
+     "date": "2026.11.05",
+     "url": "https://biospace.com/press-releases/cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+     "name": "Reuters via bdnews24: CAR-T deaths and Bristol Myers Squibb's pause",
+     "date": "2026.11.11",
+     "url": "https://bdnews24.com/health/u5xgn1pvko"
+    },
+    {
+     "name": "BioPharm International: zola-cel patient death in multiple sclerosis trial",
+     "date": "2026.10.26",
+     "url": "https://www.biopharminternational.com/view/bms-zola-cel-car-t-multiple-sclerosis-phase-1-patient-death"
+    }
+   ]
+  },
+  {
+   "id": "rese-cel-ssc-ild",
+   "drug": "rese-cel (resecabtagene autoleucel)",
+   "brand": "none yet",
+   "codes": "CABA-201",
+   "indication": "Systemic sclerosis with interstitial lung disease in adults",
+   "modality": "autologous CD19 CAR-T cell therapy",
+   "target": "CD19",
+   "mechanism": "The same one-time CD19 CAR-T after fludarabine and cyclophosphamide; in systemic sclerosis the aim is to halt the autoimmune drive behind skin and lung fibrosis so that patients can stop immune and anti-fibrotic drugs.",
+   "stage": "Phase 3",
+   "stageDetail": "RESET-SSc (NCT06328777) is registered as Phase 2/3. A registrational single-arm sub-study of about 25 patients with lung disease has opened for enrolment (the 10-Q of 5 Nov 2026 says it has initiated; it was guided to start in the fourth quarter of 2026). Primary endpoint: mean change from baseline in percent-predicted FVC at week 52 without immune or anti-fibrotic drugs. The design is described as based on FDA feedback; the filings do not say the FDA agreed it, and the November 2026 deck (slide 22) still describes it as based on the Phase 1/2 data and discussions with the FDA. No readout date is guided; the registry estimates primary completion in July 2029. Phase 1/2 cohorts in severe skin and organ disease continue.",
+   "designations": "FDA: RMAT (January 2026), Orphan Drug (March 2024), Fast Track (January 2024).",
+   "rights": "Wholly owned; the same licences, royalties and contract manufacturers as the myositis line.",
+   "econType": "owned",
+   "netMarginPct": 33,
+   "econNote": "The same 33% as the myositis line, where the arithmetic is given (45% own margin in the US, about 25% through a partner outside it, less 8 points of royalties and IASO sales milestones). The same field force and treatment centres would serve both uses; I have not counted the saving.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate; the market file found no patient numbers for this use, so I opened two US claims studies. The company's November 2026 deck (slide 20) gives about 90,000 US systemic sclerosis patients, about 40% with clinically significant lung disease, and calls 12,000 to 15,000 with early, active disease eligible; those are the company's figures. US adults with systemic sclerosis lung disease: 7.3 per 100,000 adults (Fan 2020, commercially insured, adjusted) to 13.3 per 100,000 (Li 2021, two or more claims; 19.0 with one claim), about 19,000 to 35,000 at about 265 million US adults (my figure); I take 27,000. Allogene's record cites its 10-K figure of about 100,000 US systemic sclerosis patients of all kinds; only those with lung disease count here. Refractory or progressing despite mycophenolate, nintedanib or tocilizumab: not found; I assume a quarter, about 6,750. Treated at peak: about 350 a year (about 5% of that pool), fewer than in myositis because the launch comes about 18 months later and allogeneic CAR-Ts (CRISPR's zugo-cel, Allogene's ALLO-329) and, if they resume, Bristol Myers Squibb's and Novartis's products target the same patients. At $450,000 net: $158M in the US, plus a quarter for sales outside the US = about $200M. Patients are not counted twice: a myositis and systemic sclerosis overlap is rare and the labels would be separate. Range $100M to $400M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.75,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "The same molecule and clock as the myositis line: 12 years of reference-product exclusivity from the first approval, about the second quarter of 2029, so about 2041 whatever the date of this second use (orphan exclusivity in systemic sclerosis, seven years from about 2030, ends earlier); IASO composition patent 2040. Timeline, my estimate: enrolment of about 25 completes about the end of 2027 at the slowed pace, the 52-week endpoint and analysis give a topline about the third quarter of 2029 (registry primary completion July 2029), a supplemental filing about the end of 2029 and approval and launch about the third quarter of 2030.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 58,
+   "posRationale": "Base rate from Phase 3 to approval is about 58% outside cancer. Up 4: 6 of 7 patients reached rCRISS-25 and 5 of 7 rCRISS-50 at one year, and the release reports a 9% improvement in mean percent-predicted FVC in the 5 lung-disease patients off immune drugs (it does not say whether points or a relative change), where the approved nintedanib only slows decline (52 against 93 mL a year lost on placebo); RMAT and orphan designations. Down 37: the evidence is 5 lung patients; the endpoint is a mean FVC change in about 25 patients with no control arm, a basis on which no systemic sclerosis lung drug has been approved (nintedanib and tocilizumab rest on randomized trials); the design is still under discussion with the FDA (November 2026 deck, slide 22), not agreed; the cohort has just opened and must be funded to a readout about 2029, after cash runs out; and approval needs the myositis BLA to establish the product's safety, manufacturing and the about 100-patient safety set first, so this line fails with it. Result 58 + 4 - 37 = 25%. Built another way: the cohort enrols, is funded and shows a clear gain, about 50%; the myositis filing approved by then, about 68%; the FDA accepts a single-arm FVC result for a second use, about 72%; together about 24%. Next decisive event: the registrational cohort showing a clear mean FVC gain at week 52, 50%; approval given that, about 50%, held down by the dependence on the first approval. Peers: Kyverna's myasthenia gravis line (randomized Phase 3) is at 60 and Olema's weaker Phase 3 lines are cut to 10 to 12 from a base of 50; this sits between.",
+   "keyTrial": "RESET-SSc (NCT06328777, Phase 2/3, 37 planned, recruiting): Phase 1/2 cohorts (severe skin; organ involvement) and a registrational sub-study of about 25 patients with lung disease; one infusion of 1 million cells per kg after preconditioning; primary endpoint of the sub-study the mean change in percent-predicted FVC at week 52 without immune or anti-fibrotic drugs, off or on low-dose steroids. Single arm.",
+   "efficacy": "Phase 1/2, single arm, company-reported. EULAR (3 Jun 2026): median FVC gain 7.5 points at 36 weeks in the lung patients; rCRISS-25 in 5 of 6 and rCRISS-50 in 4 of 6 at 36 weeks. ACR Convergence (8 Nov 2026): at one year rCRISS-50 in 5 of 7 (71%) and rCRISS-25 in 6 of 7 (86%); the release reports a 9% improvement in mean percent-predicted FVC in the 5 lung-disease patients, off immune drugs, without saying whether that is points or a relative change. For scale only: in SENSCIS (576 patients) nintedanib slowed the yearly FVC loss to 52.4 mL from 93.3 mL on placebo.",
+   "safety": "Among 19 systemic sclerosis patients: CRS in 8 (6 grade 1, 2 grade 2) and one grade 3 ICANS (March 2025); no IEC-HS. Otherwise as in the myositis line. The 10-Q notes that a poster linked macrophage activation in dermatomyositis and systemic sclerosis patients to the safety events seen in the field.",
+   "evidenceGaps": "FVC data on only 5 lung patients; no agreed registrational design; no readout date; patient numbers outside the US; whether the FDA would accept a single-arm FVC result; rivals' plans in this use after the field pauses.",
+   "nextCatalyst": "Longer follow-up at a medical meeting (estimated November 2027); registrational topline about 2029 (my estimate; not guided).",
+   "competition": "Approved for systemic sclerosis lung disease: nintedanib (Ofev) and tocilizumab, which slow decline; mycophenolate is used off label. Cell therapy: Bristol Myers Squibb's zola-cel had its largest Phase 1 cohort in systemic sclerosis but autoimmune enrolment is paused; Novartis's rap-cel trials are paused; as the tracker's CRISPR and Allogene records report (secondary sources), CRISPR's allogeneic zugo-cel reported rCRISS-25 in 5 of 6 at month 3 and Allogene's ALLO-329 is in Phase 1 in scleroderma. The market file could not sweep the registry for others.",
+   "categoryName": "Systemic sclerosis with interstitial lung disease",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Ofev (nintedanib), tocilizumab, mycophenolate (off label), zola-cel (Bristol Myers Squibb, paused), rap-cel (Novartis, paused), zugo-cel (CRISPR Therapeutics), ALLO-329 (Allogene).",
+   "risks": [
+    "The FDA asks for a randomized trial with FVC decline as the endpoint",
+    "The myositis BLA fails or is delayed, which delays or stops this use",
+    "The company cannot fund the cohort to its 2029 readout without heavy dilution",
+    "Allogeneic or outpatient CAR-Ts reach these patients first"
+   ],
+   "sources": [
+    {
+     "name": "Cabaletta Bio 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000047/caba-20260930.htm"
+    },
+    {
+     "name": "Cabaletta Bio ACR Convergence 2026 data release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000050/caba-ex99_1.htm"
+    },
+    {
+     "name": "Cabaletta Bio Q2 2026 results release",
+     "date": "2026.08.13",
+     "url": "https://www.cabalettabio.com/investors/news-events/press-releases/detail/150/cabaletta-bio-reports-second-quarter-2026-financial-results"
+    },
+    {
+     "name": "Cabaletta Bio EULAR 2026 data release (BioSpace copy; secondary source)",
+     "date": "2026.06.03",
+     "url": "https://www.biospace.com/press-releases/cabaletta-bio-announces-new-rese-cel-data-and-development-updates-across-autoimmune-portfolio-including-encouraging-early-pc-free-lupus-findings-at-eular-2026-congress"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06328777 (RESET-SSc)",
+     "date": "2026.10.16",
+     "url": "https://clinicaltrials.gov/study/NCT06328777"
+    },
+    {
+     "name": "Fan et al., incidence and prevalence of systemic sclerosis and its lung disease in the US, J Manag Care Spec Pharm",
+     "date": "2020.09.30",
+     "url": "https://doi.org/10.18553/jmcp.2020.20136"
+    },
+    {
+     "name": "Li et al., systemic sclerosis and its lung disease in a US claims cohort, Rheumatology (Oxford)",
+     "date": "2021.04.06",
+     "url": "https://doi.org/10.1093/rheumatology/keaa547"
+    },
+    {
+     "name": "Distler et al., SENSCIS trial of nintedanib in systemic sclerosis lung disease, N Engl J Med",
+     "date": "2019.06.27",
+     "url": "https://doi.org/10.1056/NEJMoa1903076"
+    },
+    {
+     "name": "Reuters via bdnews24: CAR-T deaths and Bristol Myers Squibb's pause",
+     "date": "2026.11.11",
+     "url": "https://bdnews24.com/health/u5xgn1pvko"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Cabaletta Bio 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000047/caba-20260930.htm"
+  },
+  {
+   "name": "Cabaletta Bio 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000039/caba-20260630.htm"
+  },
+  {
+   "name": "Cabaletta Bio 10-Q for the quarter ended 31 Mar 2026",
+   "date": "2026.05.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000026/caba-20260331.htm"
+  },
+  {
+   "name": "Cabaletta Bio 10-K for 2025",
+   "date": "2026.03.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000011/caba-20251231.htm"
+  },
+  {
+   "name": "Cabaletta Bio Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000046/caba-ex99_1.htm"
+  },
+  {
+   "name": "Cabaletta Bio Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000038/caba-ex99_1.htm"
+  },
+  {
+   "name": "Cabaletta Bio Q1 2026 results release (8-K exhibit)",
+   "date": "2026.05.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000025/caba-ex99_1.htm"
+  },
+  {
+   "name": "Cabaletta Bio Q4 and 2025 results release (8-K exhibit)",
+   "date": "2026.03.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000010/caba-ex99_1.htm"
+  },
+  {
+   "name": "Cabaletta Bio 8-K: registered direct offering of 51,725,000 shares at $2.90",
+   "date": "2026.05.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526202446/d145767d8k.htm"
+  },
+  {
+   "name": "Cabaletta Bio 8-K: common warrant exercises and expiry",
+   "date": "2026.09.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000041/caba-20260914.htm"
+  },
+  {
+   "name": "Cabaletta Bio 8-K: 2026 annual meeting results (authorised shares raised to 600M)",
+   "date": "2026.06.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000033/caba-20260609.htm"
+  },
+  {
+   "name": "Cabaletta Bio proxy statement (DEF 14A)",
+   "date": "2026.04.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526183557/d922609ddef14a.htm"
+  },
+  {
+   "name": "Cabaletta Bio ACR Convergence 2026 data release (8-K exhibit 99.1)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000050/caba-ex99_1.htm"
+  },
+  {
+   "name": "Cabaletta Bio investor presentation, November 2026 (8-K exhibit 99.2)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000050/caba-ex99_2.htm"
+  },
+  {
+   "name": "Cabaletta Bio Q3 2026 results release (BioSpace copy; secondary source)",
+   "date": "2026.11.05",
+   "url": "https://biospace.com/press-releases/cabaletta-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Cabaletta Bio Q2 2026 results release",
+   "date": "2026.08.13",
+   "url": "https://www.cabalettabio.com/investors/news-events/press-releases/detail/150/cabaletta-bio-reports-second-quarter-2026-financial-results"
+  },
+  {
+   "name": "Cabaletta Bio EULAR 2026 data release (BioSpace copy; secondary source)",
+   "date": "2026.06.03",
+   "url": "https://www.biospace.com/press-releases/cabaletta-bio-announces-new-rese-cel-data-and-development-updates-across-autoimmune-portfolio-including-encouraging-early-pc-free-lupus-findings-at-eular-2026-congress"
+  },
+  {
+   "name": "Cabaletta Bio ASGCT 2026 data release (preconditioning-free pemphigus and Cellares product)",
+   "date": "2026.05.14",
+   "url": "https://www.cabalettabio.com/news-media/press-releases/detail/147/cabaletta-bio-presents-preconditioning-free-clinical-data"
+  },
+  {
+   "name": "Cabaletta Bio Q1 2026 results release (myasthenia gravis data)",
+   "date": "2026.05.14",
+   "url": "https://www.cabalettabio.com/investors/news-events/press-releases/detail/148/cabaletta-bio-reports-first-quarter-2026-financial-results"
+  },
+  {
+   "name": "Cabaletta Bio 2026 strategic priorities release",
+   "date": "2026.01.12",
+   "url": "https://www.cabalettabio.com/news-media/press-releases/detail/140/cabaletta-bio-announces-2026-strategic-priorities"
+  },
+  {
+   "name": "Cabaletta Bio 2026 strategic priorities release (Finviz copy; secondary source)",
+   "date": "2026.01.12",
+   "url": "https://finviz.com/news/273347/cabaletta-bio-announces-2026-strategic-priorities"
+  },
+  {
+   "name": "Cabaletta Bio FDA alignment on registrational myositis cohorts (Finviz copy; secondary source)",
+   "date": "2025.05.15",
+   "url": "https://finviz.com/news/58221/cabaletta-bio-announces-2027-rese-cel-bla-submission-anticipated-in-myositis-following-recent-fda-alignment-on-registrational-cohorts"
+  },
+  {
+   "name": "Cabaletta Bio release on FDA alignment on registrational myositis cohorts (8-K exhibit 99.1)",
+   "date": "2025.05.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000095017025071966/caba-ex99_1.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06154252 (RESET-Myositis)",
+   "date": "2026.11.13",
+   "url": "https://clinicaltrials.gov/study/NCT06154252"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06328777 (RESET-SSc)",
+   "date": "2026.10.16",
+   "url": "https://clinicaltrials.gov/study/NCT06328777"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06121297 (RESET-SLE)",
+   "date": "2026.12.03",
+   "url": "https://clinicaltrials.gov/study/NCT06121297"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06359041 (RESET-MG)",
+   "date": "2026.10.19",
+   "url": "https://clinicaltrials.gov/study/NCT06359041"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04422912 (RESET-PV and DSG3-CAART)",
+   "date": "2026.10.15",
+   "url": "https://clinicaltrials.gov/study/NCT04422912"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05451212 (MuSK-CAART)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/study/NCT05451212"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07006805 (RESET-MS, withdrawn)",
+   "date": "2026.06.25",
+   "url": "https://clinicaltrials.gov/study/NCT07006805"
+  },
+  {
+   "name": "SEC EDGAR filing index for Cabaletta Bio (checked 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://data.sec.gov/submissions/CIK0001759138.json"
+  },
+  {
+   "name": "SEC XBRL company facts for Cabaletta Bio (warrant tag)",
+   "date": "2026.12.11",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001759138.json"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.11.09",
+   "url": "https://stockanalysis.com/stocks/caba/forecast/"
+  },
+  {
+   "name": "Kronzer et al., incidence and prevalence of dermatomyositis in Olmsted County, Arthritis Care Res",
+   "date": "2022.10.06",
+   "url": "https://doi.org/10.1002/acr.24786"
+  },
+  {
+   "name": "Coffey et al., epidemiology of antisynthetase syndrome in Olmsted County, J Rheumatol",
+   "date": "2025.01.26",
+   "url": "https://www.jrheum.org/node/46727"
+  },
+  {
+   "name": "Fan et al., incidence and prevalence of systemic sclerosis and its lung disease in the US, J Manag Care Spec Pharm",
+   "date": "2020.09.30",
+   "url": "https://doi.org/10.18553/jmcp.2020.20136"
+  },
+  {
+   "name": "Li et al., systemic sclerosis and its lung disease in a US claims cohort, Rheumatology (Oxford)",
+   "date": "2021.04.06",
+   "url": "https://doi.org/10.1093/rheumatology/keaa547"
+  },
+  {
+   "name": "FDA: approval of brepocitinib (Lisraya) for adult dermatomyositis",
+   "date": "2026.08.27",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-drug-indicated-treat-dermatomyositis-adults"
+  },
+  {
+   "name": "BioPharma Dive: Lisraya approval, list price and US dermatomyositis count",
+   "date": "2026.08.28",
+   "url": "https://www.biopharmadive.com/news/fda-priovant-pfizer-lisraya-brepocitinib-approved/829021/"
+  },
+  {
+   "name": "Roivant results release: Lisraya first sales (Finviz copy; secondary source)",
+   "date": "2026.11.09",
+   "url": "https://finviz.com/news/418882/roivant-reports-financial-results-for-the-second-quarter-ended-september-30-2026-and-provides-business-update"
+  },
+  {
+   "name": "Bogojevic et al., review of brepocitinib VALOR results, J Clin Med",
+   "date": "2026.11.13",
+   "url": "https://doi.org/10.3390/jcm15228894"
+  },
+  {
+   "name": "Aggarwal et al., ProDERM trial of IVIG in dermatomyositis, N Engl J Med",
+   "date": "2022.10.06",
+   "url": "https://doi.org/10.1056/NEJMoa2117912"
+  },
+  {
+   "name": "Healio: efgartigimod ALKIVIA results in myositis (ACR 2026)",
+   "date": "2026.11.24",
+   "url": "https://www.healio.com/news/rheumatology/20261123/efgartigimod-ph20-improves-idiopathic-inflammatory-myopathy-vs-placebo"
+  },
+  {
+   "name": "Distler et al., SENSCIS trial of nintedanib in systemic sclerosis lung disease, N Engl J Med",
+   "date": "2019.06.27",
+   "url": "https://doi.org/10.1056/NEJMoa1903076"
+  },
+  {
+   "name": "Bristol Myers Squibb Q4 2021 results (Abecma and Breyanzi sales, 8-K exhibit)",
+   "date": "2022.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427222000047/q42021ex991.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb Q4 2023 results (Abecma and Breyanzi sales, 8-K exhibit)",
+   "date": "2024.02.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427224000020/q42023ex991-filing.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb Q4 2025 results (Abecma and Breyanzi sales, 8-K exhibit)",
+   "date": "2026.02.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm"
+  },
+  {
+   "name": "Healio: three deaths halt Novartis CAR-T trials in autoimmune diseases",
+   "date": "2026.09.03",
+   "url": "https://www.healio.com/news/rheumatology/20260902/three-deaths-halt-novartis-car-tcell-trials-in-autoimmune-diseases"
+  },
+  {
+   "name": "BioCentury: what CAR-T's new safety concern could mean for immune-reset competition",
+   "date": "2026.09.02",
+   "url": "https://www.biocentury.com/article/660667/what-car-t-s-new-safety-concern-could-mean-for-immune-reset-competition"
+  },
+  {
+   "name": "BioPharm International: zola-cel patient death in multiple sclerosis trial",
+   "date": "2026.10.26",
+   "url": "https://www.biopharminternational.com/view/bms-zola-cel-car-t-multiple-sclerosis-phase-1-patient-death"
+  },
+  {
+   "name": "Reuters via bdnews24: CAR-T deaths and Bristol Myers Squibb's pause",
+   "date": "2026.11.11",
+   "url": "https://bdnews24.com/health/u5xgn1pvko"
+  },
+  {
+   "name": "Kyverna Therapeutics BLA completion and Q3 2026 results (Finviz copy; secondary source)",
+   "date": "2026.11.12",
+   "url": "https://finviz.com/news/421631/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-cel-in-stiff-person-syndrome-and-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Cartesian Therapeutics Q3 2026 results (BioSpace copy; secondary source)",
+   "date": "2026.11.05",
+   "url": "https://biospace.com/press-releases/cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Jones Day: orphan drug exclusion from Medicare negotiation widened",
+   "date": "2025.07.15",
+   "url": "https://www.jonesday.com/ja/insights/2025/07/congress-expands-orphan-drug-exemptions-from-medicare-price-negotiations"
+  },
+  {
+   "name": "Covington: Section 232 tariffs on patented pharmaceuticals (cell and gene therapies at 0%)",
+   "date": "2026.04.09",
+   "url": "https://www.cov.com/en/news-and-insights/insights/2026/04/trump-administration-announces-section-232-tariffs-on-patented-pharmaceuticals-and-ingredients"
+  },
+  {
+   "name": "Stocktwits: share move on preconditioning-free data and the May 2026 offering (secondary source)",
+   "date": "2026.05.04",
+   "url": "https://stocktwits.com/news-articles/markets/equity/caba-stock-on-track-for-best-day-in-6-months-after-positive-early-study-results/cZQMzgoReJj"
+  },
+  {
+   "name": "RTTNews: share move on ACR 2026 data (secondary source)",
+   "date": "2026.11.09",
+   "url": "https://www.rttnews.com/3711707/cabaletta-bio-reports-positive-phase-1-2-data-for-rese-cel-in-autoimmune-diseases-stock-up.aspx"
+  },
+  {
+   "name": "Yahoo Finance: CABA daily closing prices (52-week high $4.23; closes of 20 Nov to 11 Dec 2026; read 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://finance.yahoo.com/quote/CABA/history/"
+  }
+ ],
+ "researchNotes": "Researched on 11 Dec 2026 from three fact files (finances; trials and regulatory; market and competitors) compiled that day from SEC filings and XBRL data, company releases and decks, ClinicalTrials.gov, the FDA, Bristol Myers Squibb's results, trade press and PubMed. To fill the gap in systemic sclerosis patient numbers I opened two US claims studies on PubMed (Fan 2020; Li 2021). Copies of releases on Finviz, BioSpace and similar sites, Stocktwits, RTTNews and stockanalysis.com are secondary sources and are marked so. People are referred to by role. Model check (engine run on the final inputs, valuation date 2026.9, discount rate 12%, tax 21%): myositis $12.4M, systemic sclerosis lung disease -$10.5M; drugs $1.9M; plus cash $299.4M = equity $301.3M; $1.36 per diluted share (221.72M), +45.6% against $0.933. After costs (spending $160M a year to 2031.5, present value $574M over 4.60 years; raise $570M at the share price, 610.9M new shares) $0.36 (-61.7%); stress test $0.93 (+0.1%); stress test after costs $0.24 (-73.8%). At $0.9185 (11 Dec 2026 close): +47.9%, $0.35 after costs (-61.5%), stress test +1.7%, 620.6M new shares. Sensitivities (each changes one input; value per share, then after costs): myositis approval certain $1.91, $0.51; myositis failing $0.68, $0.14; both lines failing $0.51, $0.08; both certain $2.42, $0.64; myositis approval 65% $1.48, $0.39, and 45% $1.24, $0.33; myositis peak at half ($150M) $1.02, $0.27 (no published estimate exists to test); systemic sclerosis line taken out $1.41, $0.37; launch one year later on both lines, nothing else changed, $1.28, $0.34; margin 8 points higher (41) $1.57, $0.41, and 8 lower (25) $1.15, $0.30; royalty stack at half (margin 37) $1.46, $0.38, and at twice (margin 25) $1.15, $0.30; exclusivity two years shorter (2039) $1.28, $0.34; stock compensation left out of the spending ($139M, raise unchanged) $0.45 after costs; new shares counted at the model value rather than the price (419.5M) $0.46 after costs. The model value equals the $0.933 price at about $112M of myositis peak sales and the value after costs at about $1.25B ($105M and $1.25B at $0.9185); the mean analyst target of $11.75 needs about $4.9B. Each $100M of myositis peak sales is worth about $0.23 a share before costs and about $0.06 after. Lines: two, both rese-cel. Myositis (adult dermatomyositis and antisynthetase syndrome, with juvenile use folded in) and systemic sclerosis lung disease each have a registrational cohort enrolling; their patients do not overlap in any number that matters. The systemic sclerosis line is negative (-$10.5M) because its approval odds (25%) are low against $60M of development charged in full; with approval certain it is worth $102.6M, so it stands. No line for lupus and lupus nephritis (FDA-agreed registrational designs with preconditioning exist since January 2026 but have not started and the company is prioritising a dose without preconditioning), myasthenia gravis (no registrational agreement; dose exploration), pemphigus vulgaris (Phase 1/2 without preconditioning, 4 patients), IMNM (registrational cohort announced in May 2025, no longer in the company's registrational plan; still listed on the registry; the company's reason was not found) or multiple sclerosis (trial withdrawn before enrolment in June 2026). Their cost is in the yearly spending. DSG3-CAART (enrolment closed) and MuSK-CAART (7 patients, not enrolling, registry completion July 2027) are not in the company's pipeline and are not valued. Conventions: 33% margin with the royalty stack taken off (see the myositis line); the IASO and Oxford regulatory milestones expected on the myositis filing and approval (about $20M, my estimate) are in that line's $160M remaining cost, and IASO sales milestones in the margin; the Lonza finance-lease payments ($19.9M undiscounted to the end of 2027) are a manufacturing cost carried in the development and spending, not debt; tax losses not valued; cash is the 30 Sep 2026 figure, and about $35M to $40M more will have been spent by the 10 Dec 2026 price date (so the market value is about $50M to $57M below the cash left then, not $92.5M), which the model does not deduct (the same treatment as the other records). Remaining cost of the myositis line, $160M, my estimate: about 45 more patients in myositis and toward the 100-patient safety set at about $0.6M each, $27M; process validation, comparability and commercial readiness (Oxford work orders of about $7M still to expense, half the Lonza payments), $45M; staff and development services for the filing through launch, about $25M a year for 2.6 years, $65M; filing fee and licensor milestones, $24M; total $161M, rounded to $160M. Systemic sclerosis, $60M: about 25 patients at $0.6M, $15M; staff and follow-up about $8M a year to 2030.75, $31M; supplemental filing, IASO milestones and follow-up, $14M. Where the fact files disagree or are thin: the pre-funded warrant count (10-Q text 6,000,000; XBRL 3,090,190; text used); the US dermatomyositis count (company about 60,000; BioPharma Dive about 34,000; Kronzer's rate gives about 44,000; 40,000 used, then only those with muscle disease); antisynthetase prevalence (Coffey's rate from 13 patients gives about 31,000, the company's split about 10,000; 12,000 used); the share refractory to standard care (not found; 20% assumed in myositis and 25% in systemic sclerosis lung disease); the myositis cohort size (12 Jan 2026 release about 14 dermatomyositis, the 10-Q 17 = 14 + 3; 10-Q used); the PRIME date (search summary only); whether the Penn and Autolus royalties apply to rese-cel (not stated; 1 point each taken off). Against other tracker records: Kyverna's record (the direct rival in autologous CD19 CAR-T, in other diseases) uses a 40% margin and net prices of $500,000 to $550,000, with about 550 and 900 treatments a year at peak; this record uses 33% (a larger royalty stack and a partner outside the US) and $450,000 (Kyverna's price is its chief executive's aim, not an achieved price, and an approved pill lists at about $426,000 a year here). Its odds for a single-arm filed trial the FDA agreed suffices (82%) and a randomized Phase 3 not yet read (60%) bracket this record's 55% for a single-arm registrational cohort not yet read. Allogene's record cites its 10-K counts of about 70,000 US myositis, 100,000 systemic sclerosis and 330,000 lupus patients and an allogeneic price of $150,000, and CRISPR's uses $250,000 for its allogeneic product; this record counts fewer patients because it takes only the uses with a registrational path and only patients with muscle disease or lung disease, and a higher price because the product is patient-specific. No record contradicts the Lisraya, efgartigimod or nintedanib figures used here. Not found, and it matters: the background rate the FDA will accept for the myositis cohort and the number of responders needed; any agreement on accelerated approval or priority review; serious infections, low blood counts and hospital stays in the 71-patient safety set (one death, described as unrelated, is on slide 31 of the November 2026 deck); the antisynthetase one-year and IMNM data; the share of patients refractory to standard care; the commercial price and cost of goods; the systemic sclerosis readout date; patient numbers outside the US; any published peak-sales estimate or consensus revenue; at-the-market sales after 30 Oct 2026; option exercise-price ranges; the Cellares payment terms; higher-dose data without preconditioning guided for the second half of 2026 (none released by 8 Nov 2026). Share-price moves: +26% on 22 Jan 2026 after open-market purchases by the chief executive and other insiders (my inference from the timing); +30% on 4 May 2026 on pemphigus data without preconditioning and the $2.90 offering; +15% on 9 Nov 2026 on the ACR data; the falls of 9 and 23 Sep and 16 Nov 2026 have no company news found. Morgan Stanley cut its target from $22 to $14 in January 2026 and Citi from $10 to $8 on 9 Nov 2026.\n\nSecond check, 11 Dec 2026 (two first checks, then a review in Fable): two independent first checkers went through the draft, one on odds, timing, costs, shares, grades and facts and one on the commercial case, and a reviewer in Fable decided between them. Changes: myositis launch from 2029.25 to 2029.5, because the filing has moved twice in 2026, no review type is agreed, cell-therapy reviews are often extended, enrolment slowed and the safety set needs at least 35 myositis patients (19 at 4 Sep 2026); myositis development cost from $155M to $160M, because the draft's own staff item runs a quarter longer; systemic sclerosis approval odds from 30% to 25% and next-event odds from 55% to 50%, because the evidence is five lung patients, the cohort has just opened and its design is still under discussion with the FDA; yearly spending from $145M to $160M, because the draft took $12M a year of manufacturing work off as already in the myositis line's cost when it is inside what the line is charged, so it was taken off twice; the charge from 2031.25 to 2031.5, the tracker's rule of lead launch plus two years; and the raise from $460M to $570M, from the draft's own cash schedule on the new inputs (the first checkers' correction of the draft's 2030 step, -$139M to -$135M, is overtaken by it). Corrected: the filing date has moved twice, not slipped three times; the systemic sclerosis FVC gain is a 9% improvement in mean percent-predicted FVC, not stated as points; the company's release of 15 May 2025 does report FDA alignment that either single-arm cohort could support a filing, so the draft's 'no stated FDA agreement' was wrong, and the durability data rest on a separate Type B interaction that allows them, not an agreement to take them; Bristol Myers Squibb's pause was already reported on 3 Sep 2026, before the death in a multiple sclerosis trial was announced on 23 Oct, and Reuters says that death's cause was not disclosed; Novartis paused rather than stopped its trials, and the three deaths are reported as IEC-HS with Novartis still investigating; the November 2026 deck reports one death (a myasthenia gravis patient, about a year after infusion, described as unrelated), where the draft said none was reported; IMNM is out of the company's registrational plan but still listed on the registry; the Autolus royalty point is an uncertain deduction, not a stated term; the Nasdaq rule tests the closing bid, and on closing prices the present run began on 10 Dec 2026, so the earliest notice is late January 2027, not mid-January; the cash spent between 30 Sep 2026 and the price date is about $35M to $40M, not about $30M, so the market value is then about $50M to $57M below the cash left; the draft's value with myositis failing rounded to $0.72, not $0.73; and the rivals' zugo-cel and ALLO-329 figures are marked as from the tracker's CRISPR and Allogene records. All three kept the grades, Unproven and Early signal. The odds checker would keep the read, Value trap risk; the reviewer changed it to Not cheap on closer look, because the tracker keeps Value trap risk for records whose value stays above the price after costs (Keros, Kyverna, Structure), records priced below their net cash with a value after costs far below the price read Not cheap on closer look (Bicycle, Eikon), and here the value after costs is 62% below the price and stays below it with both approvals certain. The first draft gave $1.43 a share (+52.8%), $0.39 after costs (-58.3%), a stress test of $0.97 (+4.3%) and $0.25 after costs (-73.3%); the final inputs give $1.36 (+45.6%), $0.36 (-61.7%), $0.93 (+0.1%) and $0.24 (-73.8%). On the draft's spending of $145M with a $490M raise the figure after costs would be $0.363 on 525M new shares, against $0.358 on 611M at $160M (the effect of the engine point below, not an improvement); on the draft's timing (launch 2029.25, cost 155, charge to 2031.25, raise $530M) $1.39 and $0.37; with the systemic sclerosis odds at 30% and 55% $1.39 and $0.37. Two points on the engine, applied as written: the value after costs counts the 610.9M new shares at the $0.933 price because that is below the model value of $1.36, although the model's own value after the raise is far lower (sold at $0.50 the raise would leave $0.22); and with spending held a larger raise gives a higher figure after costs ($0.26 at $460M, $0.36 at $570M, $0.41 at $650M), which is not an improvement, so the raise was set by the cash schedule and not moved to change the figure. Not taken: myositis approval at 60% (odds checker, medium-low confidence; it raises the value, and the reviewer's own build gives 58 within a range of 52 to 64, so the cautious figure stands), $1.42 a share and $0.37 after costs; myositis peak sales of $350M on a $500,000 price (commercial checker, low to medium; no source gives a price for an autoimmune CAR-T, and the reviewer's build gives about $275M), $1.47 and $0.39; five years to peak on both lines (commercial checker, medium; no source opened supports five years itself), $1.42 and $0.37; a 34% margin on both lines (commercial checker, low; the licence note could not be opened, and the doubt on 33 is downward), $1.38 and $0.36; the commercial checker's three together $1.57 and $0.41. The reviewer's own range on both lines: low (myositis 52%, $130M, margin 25, launch 2030.25; systemic sclerosis 15%, $100M, margin 25) $0.76 and $0.17 after costs; high (myositis 64%, $600M, margin 37, launch 2029.0; systemic sclerosis 35%, $400M, margin 37) $2.91 and $0.77. Other figures on the final inputs: 226.72M shares (5M at-the-market shares since 30 Oct with no cash counted) $1.33 and $0.36; exclusivity to 2041.25, under one cent more. New since the draft: from the November 2026 deck, the death on slide 31, the safety-set requirement on slide 15, the company's patient counts (about 80,000 US myositis patients, about 60,000 with dermatomyositis of whom 12,000 to 15,000 are called eligible, about 15,000 with antisynthetase syndrome; about 90,000 with systemic sclerosis, about 40% with significant lung disease, 12,000 to 15,000 eligible) and the FDA wording on slide 22; the reviewer's cross-check of the 6.0M pre-funded warrants against the second quarter's weighted share count; options for new employees announced on 4 Nov 2026. Checked again when the changes were applied (11 Dec 2026): the November 2026 deck, slides 31, 15, 13 and 14, 20 and 22 (the death, the 35 myositis patients, the patient counts, and the FDA discussions; the extracted text leaves the antisynthetase figure's slide position slightly ambiguous); the 15 May 2025 release (Type C meeting, two single-arm cohorts of about 15, either enough for a filing if successful, endpoint within 26 weeks, about 100 safety patients); Healio of 3 Sep 2026 (Novartis paused eight trials from 24 Aug, cause not confirmed; Bristol Myers Squibb's pause already reported) and Reuters of 11 Nov 2026 (deaths reported as IEC-HS, Novartis still investigating; the multiple sclerosis death announced 23 Oct with no cause stated; restart hoped for in 2027); the registry entry NCT06154252 (IMNM still listed as its own sub-study with its own primary endpoint, the dermatomyositis and antisynthetase endpoint at week 16, updated 13 Nov 2026); and the SEC filing list (nothing filed after 16 Nov 2026, no 8-K under item 3.01, no offering document). All held. The 10-Q's notes could not be read past the statements. Not re-checked: the 10-Q's notes, discussion and risk factors, so the pre-funded warrant count, the option table, the licence terms and events after the balance sheet rest on the finance file; whether the Penn and Autolus royalties apply to rese-cel; the comparison rate and the number of responders the FDA will ask for; any agreement on the review type or on accelerated approval; serious infections, low blood counts and hospital stays in the safety set; shares sold on the at-the-market programme after 30 Oct 2026 (first shown in the 10-K, about March 2027); the count of the November 2026 inducement options; the closing bid prices and the text of the Nasdaq rule (closing prices and the rule as known were used); whether Kyverna's filing was accepted (a trade-press headline says the FDA asked it for more natural-history analysis; the page could not be opened); the two claims studies behind the systemic sclerosis count; the status of the voucher programme; the cause of the Bristol Myers Squibb death beyond the trade-press report. No published peak-sales estimate exists for rese-cel. Nothing was filed after 16 Nov 2026 and the company has issued no release since 8 Nov 2026 (both read on 11 Dec 2026).",
+ "valueCase": {
+  "whyCheap": "The shares have fallen from a 52-week high of $4.23 to $0.933, below the $2.90 of the May 2026 offering and the $2.50 at which warrants were exercised in the third quarter. In that time Novartis paused eight autoimmune CAR-T trials after three deaths, reported as IEC-HS (from 24 Aug 2026), Bristol Myers Squibb paused its autoimmune CAR-T trials (reported by 3 Sep 2026) and on 23 Oct 2026 announced the death of a patient in a multiple sclerosis trial, Cabaletta's own registrational enrolment slowed, and its filing moved to the first quarter of 2028 (5 Nov 2026); falls of 11% on 9 Sep and 23 Sep and 13% on 16 Nov 2026 have no company news found to explain them. At $0.933 the market value is $206.9M, $92.5M below the cash of $299.4M at 30 Sep 2026 (about $50M to $57M below the cash left at the price date, on an estimate of the spending since): the market pays less than nothing for rese-cel. The model values the drug lines at $1.9M (myositis $12.4M, systemic sclerosis -$10.5M), so its $1.36 a share (+46%) is 99% cash ($1.35 a share). The cash does not stay with shareholders: on the model's own costs the company uses about $865M between 30 Sep 2026 and mid-2031 and must raise about $570M, about 611M new shares at the price, and the value after costs is $0.36 (-62%). The mean analyst target of $11.75 would need about $4.9B of myositis peak sales on this model.",
+  "marketFears": [
+   "Dilution: cash lasts into the first quarter of 2028 and the shares are below $1, so the money for the filing and launch would come at a large count of new shares",
+   "Class safety: three deaths, reported as IEC-HS, and a pause in Novartis's autoimmune CAR-T trials, a pause and then a death at Bristol Myers Squibb, and slowed enrolment at Cabaletta",
+   "A 17-patient single-arm pivotal read against an outside background rate, after the filing date has moved twice",
+   "An approved oral drug (Lisraya) in dermatomyositis since August 2026, and efgartigimod in IMNM",
+   "A one-time CAR-T with chemotherapy conditioning, made by contractors, may reach only a few hundred patients a year",
+   "Nasdaq's $1 minimum bid price and the possible reverse split or share authorisation that a large raise would need"
+  ],
+  "closesGap": [
+   {
+    "event": "2026 results and 10-K: cash, at-the-market sales since September, runway (estimated)",
+    "date": "2027-03-20"
+   },
+   {
+    "event": "Go-forward plan without preconditioning in lupus, myasthenia gravis and pemphigus (guided, first half of 2027)",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "Registrational myositis cohort fully enrolled (my estimate)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "FDA decision on Kyverna's miv-cel, the first autoimmune CAR-T (estimated)",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "Registrational myositis topline (guided, second half of 2027)",
+    "date": "2027-10-15"
+   },
+   {
+    "event": "Equity raise to fund the filing and launch (estimated, 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Myositis BLA submission (guided, first quarter of 2028)",
+    "date": "2028-02-15"
+   },
+   {
+    "event": "FDA filing decision and review type (estimated)",
+    "date": "2028-04-15"
+   }
+  ],
+  "trapRisks": [
+   "The discount to cash is not a margin of safety: the cash funds operations only into the first quarter of 2028, the model value of $1.36 is 99% cash, and after the costs to mid-2031 and the raise it is $0.36, a figure that assumes the new shares sell at $0.933, far above the model's own value after the raise.",
+   "A positive topline does not lift the price enough: a raise of about $570M at $0.933 would be about 611M new shares, about 2.8 times today's 221.72M and more than the 600M authorised shares leave room for (about 358M after options and plan reserves), so it would need a share vote or a reverse split.",
+   "The registrational cohort misses, or the FDA asks for a controlled trial: with myositis at zero the model value is $0.68 and the value after costs $0.14, the cash then going to a smaller company.",
+   "A death or IEC-HS case in Cabaletta's own trials, or class action by the FDA after rivals' deaths, halts enrolment of the safety set.",
+   "The company spends on registrational lupus or myasthenia gravis cohorts before the myositis filing, raising the yearly cost above the $160M assumed.",
+   "Uptake of a one-time CAR-T with chemotherapy conditioning stays at a few hundred patients a year against Lisraya and IVIG: at $150M of peak sales the model value is $1.02 and $0.27 after costs."
+  ],
+  "financing": "Cash and equivalents were $299.4M at 30 Sep 2026 (money market funds; no securities, no restricted cash) with no borrowings; finance leases of $18.4M embedded in the Lonza manufacturing agreement are left out of debt as leases. Cash used in operations was $126.8M in the nine months to 30 Sep 2026 and Q3 operating expenses were $54.7M (R&D $47.1M, G&A $7.6M), including $5.3M of stock compensation. In 2026 the company raised $140.2M net in May (51,725,000 shares at $2.90 in a registered direct offering, with Eli Lilly among the buyers), $128.2M from warrants at $2.50 (51,287,000 exercised before they expired on 12 Sep 2026) and $34.7M net on the at-the-market programme (12.06M shares at an average $2.88 net). Runway guidance moved from into the fourth quarter of 2026 (March) to mid-2027 (May and August) and into the first quarter of 2028 (November), and the going-concern doubt stated in the 2025 10-K and the first two 10-Qs of 2026 was withdrawn in the 10-Q of 5 Nov 2026. At-the-market capacity of up to about $105M may remain on the $150M programme (my arithmetic; not stated). On the costs assumed here the company uses about $865M between 30 Sep 2026 and mid-2031 and needs about $570M more, about 611M new shares at $0.933, about 2.8 times today's count and more than the 600M authorised shares leave room for (about 358M); the value after costs rests on those shares selling at $0.933 (see the read). Nasdaq's listing rules give a company whose closing bid is below $1.00 for 30 consecutive business days a deficiency notice and 180 calendar days to regain compliance with a closing bid of $1.00 or more for ten consecutive business days. Closing prices are used here because the bid was not seen: the first close under $1.00 was $0.936 on 20 Nov 2026, then $0.963 on 8 Dec; after $1.01 on 9 Dec the present run began with $0.933 on 10 Dec and $0.9185 on 11 Dec 2026, and its thirtieth business day would be 25 Jan 2027. No notice (8-K item 3.01) and no reverse-split proposal had been filed as of 11 Dec 2026. Authorised shares were doubled to 600M at the June 2026 annual meeting, where an equity plan amendment was withdrawn and the pay vote passed narrowly (27.5M for, 26.0M against).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The market pays -$92.5M for the pipeline (market value $206.9M less the cash of $299.4M at 30 Sep 2026). The model agrees that the drug is worth little on today's evidence: it values the two lines at $1.9M, so its $1.36 a share is 99% cash and 46% above the price only because of cash. After $160M a year of costs the model leaves out, to mid-2031 (present value $574M), and a $570M raise counted at the share price (610.9M new shares) the value is $0.36 (-62%). That figure rests on the new shares selling at $0.933: the lines and the cash together ($301M) are worth less than the present value of the costs outside the model ($574M), and less even with both approvals certain ($538M); sold at $0.50 a share the raise would leave $0.22. The stress test drops nothing, because both lines are staged Phase 3; odds cut to two-thirds and commercial value by a quarter take the lines to -$63M and -$29M, about the market's -$92.5M for the pipeline, and the result, $0.93 (+0.1%), is level with the price, so the model's 46% gap does not survive it; after costs it is $0.24 (-74%). At the 11 Dec 2026 close of $0.9185 the gaps are +47.9% and -61.5%. With every approval certain the value is $2.42 a share and $0.64 after costs; the value after costs equals the price only at about $1.25B of myositis peak sales, about four times the $300M modelled, or if the yearly cost outside the two lines were about $26M, less than today's general costs alone. The first draft read Value trap risk; the second check changed it to Not cheap on closer look, because the tracker keeps Value trap risk for records whose value stays above the price after costs, and here the value after costs is 62% below the price and stays below it with both approvals certain. A clean topline followed by funding on much better terms than today's price, or a partner who pays for the launch, is what would change the read."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "rese-cel (resecabtagene autoleucel, CABA-201), autologous CD19 CAR-T, myositis",
+  "reason": "The value rests on one product with no controlled data: the myositis evidence is 10 patients in an open-label Phase 1/2 and the pivotal is a 17-patient single-arm cohort still enrolling, read against an outside background rate. The product is wholly owned with US exclusivity to about 2041 and activity in four diseases, which would argue for Solid once a registrational result and an approval are in; until then the class safety events, an approved oral rival in dermatomyositis, the need for chemotherapy conditioning and a company whose cash lasts only to its filing keep it at Unproven.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "A single-arm pivotal that the FDA finds insufficient now that an oral drug is approved, or a class-wide safety action after rivals' deaths",
+   "Lisraya, efgartigimod and outpatient or allogeneic cell therapies (Descartes-08, zugo-cel) reach the same patients without chemotherapy conditioning",
+   "Funding: a raise at about today's price would more than double the share count before launch"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both first checkers and the reviewer: the value rests on one product with open-label data in 10 myositis patients and a 17-patient single-arm pivotal that has not read out. The check added that exclusivity from an approval about the second quarter of 2029 ends about 2041.3, kept at 2041."
+ },
+ "spending": {
+  "date": "2026-12-11",
+  "checked": true,
+  "annualUSDm": 160,
+  "annualBasis": "My estimate, rebuilt by the second check. G&A: Q3 2026 was $7.6M, about $30M a year, including about $9M of stock compensation (10-Q). Research: Q3 2026 R&D was $47.1M, about $189M a year including about $12M of stock compensation; research costs rose in every quarter of 2026 ($37.4M, $44.4M, $47.1M). The model charges the myositis line $160M over the 2.75 years from 30 Sep 2026 to its launch at mid-2029 (about $58M a year) and the systemic sclerosis line $60M over 4 years (about $15M a year), $73M a year in all; the $116M a year of research left pays for work that carries no line and no value: the lupus, lupus nephritis, myasthenia gravis and pemphigus cohorts without preconditioning, IMNM and juvenile cohorts, follow-up of every treated patient, the automated Process C and outpatient dosing. Selling, market access and medical affairs before launch, beyond today's G&A (a chief commercial officer joined in October 2025): about $15M in 2027, $40M in 2028 and $15M in early 2029, about $70M, or about $15M a year over the 4.6 years to mid-2031. Total $30M + $116M + $15M = $161M, rounded to $160M a year. Check against today: $160M plus the $73M a year the model charges the two lines is $233M, which is today's $219M a year (Q3 2026 operating expenses of $54.7M) plus the $15M of selling cost not yet in it. Stock compensation (about $21M a year) is counted as expensed; without it the figure is $139M and, with the raise unchanged, the value after costs is $0.45 a share instead of $0.36. At $170M a year with a $610M raise it would be $0.35. Selling cost after launch is left to the margin. The figure could rise: the go-forward plan due in the first half of 2027 may start registrational lupus or myasthenia gravis cohorts, which are not in it.",
+  "untilYear": 2031.5,
+  "untilBasis": "The myositis line is modelled to launch at mid-2029 (2029.5), and the tracker charges corporate cost to the lead launch plus two years: mid-2031 (2031.5). On these inputs the company is not self-funding even then: modelled myositis sales are about $78M in 2031 and $150M in 2032, which at the 33% margin cover well under half of the $139M a year of cash costs, so the rule leaves out one to three further years of losses and the shares they would cost. The company guides cash only into the first quarter of 2028.",
+  "raiseUSDm": 570,
+  "raiseBasis": "Cash schedule from 30 Sep 2026, cash $299.4M (reported; no financing found since). Yearly cash use: the spending above without stock compensation, $139M a year; the development the model charges, spread evenly from 30 Sep 2026 to launch ($58.2M a year for myositis to mid-2029, $15M a year for systemic sclerosis); less the contribution the model credits on launch sales if approved (sales x 33% x the margin ramp, before tax). Fourth quarter of 2026: out $53.0M (34.75 + 14.5 + 3.75), leaving $246.4M (the company reports about $42M a quarter of operating cash use plus about $4M of finance-lease principal; $299.4M lasting into the first quarter of 2028 implies $50M to $60M a quarter). 2027: out $212.2M (139 + 58.2 + 15), leaving $34.2M. 2028: out $212.2M, -$178.0M. 2029: out $183.1M (139 + 29.1 + 15), -$361.1M. 2030: out $150.3M (139 + 11.25) less $4.4M of contribution ($22M of sales x 33% x 0.6), -$507.0M. First half of 2031: out $69.5M less $11.1M of contribution from both lines, -$565.3M. In all the company uses about $865M between 30 Sep 2026 and mid-2031. No contracted inflows; interest income (about $8.6M a year at the Q3 rate, falling as cash is spent) is not counted. Rounded to the nearest $10M, $570M of new equity. The tracker counts the new shares at the share price of $0.933, because it is below the model value of $1.36: about 610.9M new shares, about 2.8 times today's 221.72M (about 620.6M at the 11 Dec 2026 close of $0.9185). The value after costs of $0.36 rests on those shares selling at $0.933, far above the model's own value after the raise: the lines and the cash together ($301M) are worth less than the present value of the costs outside the model ($574M), and less even with both approvals certain ($538M); sold at $0.50 a share the raise would leave $0.22 a share. With the spending held, a larger raise gives a higher figure after costs ($0.26 at $460M, $0.36 at $570M, $0.41 at $650M), because each new share brings in more than the model says it is worth; that is not an improvement, and the raise is set by the schedule, not by the figure. The 600M authorised shares leave room for only about 358M after the 241.8M outstanding or reserved (215.72M shares, 6.0M pre-funded warrants, 18.53M options and 1.59M of plan and purchase-plan reserves), so a raise of this size at this price would need a shareholder vote or a reverse split; neither has been proposed. The schedule assumes the programme proceeds; if the myositis cohort failed, the company would cut costs and the need would differ. A partner outside the US or the sale of a priority review voucher could reduce the raise; neither is counted.",
+  "_checkNote": "The second check rebuilt the yearly cost: the first draft took $12M a year of manufacturing work off as already in the myositis line's cost when it is inside what the line is charged, so $160M a year replaces $145M (today's $219M a year less the $73M charged to the two lines, plus about $15M a year of pre-launch selling). The charge now runs to mid-2031, two years after the later launch, and the raise is $570M from the draft's own cash schedule on the new inputs, about 611M new shares at $0.933. The value after costs, $0.36, assumes those shares sell at $0.933, far above the model's own value after the raise; sold at $0.50 it would be $0.22."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-11",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "rese-cel-myositis",
+  "drug": "rese-cel (resecabtagene autoleucel)",
+  "indication": "Dermatomyositis and antisynthetase syndrome in adults, refractory to standard care",
+  "evidence": "Open-label, single-arm Phase 1/2: 8 of 10 dermatomyositis and antisynthetase patients would have met the registrational endpoint, and all 6 dermatomyositis patients with a year of follow-up held a moderate or major Total Improvement Score response off every immune drug (5 of 6 by week 16). No controlled data; the 17-patient registrational cohort has not read out.",
+  "vsStandard": "No comparative trial. In its randomized trial Lisraya, a daily pill, raised the mean TIS to 46.5 against 31.2 on placebo at week 52 with patients on background therapy, and IVIG gave TIS 20 or more in 79% against 44% at week 16. Rese-cel's responses are larger in degree and come off all immune drugs after one infusion, but in 6 to 10 patients without a control, so the comparison is suggestive only.",
+  "mechanism": "B-cell depletion by CD19 CAR-T is not yet validated by an approved drug in any autoimmune disease; rituximab, which depletes B cells less deeply, is used off label in myositis. Rese-cel has shown activity in four autoimmune diseases, and the first autoimmune CAR-T filing (Kyverna, stiff person syndrome) is under FDA review.",
+  "path": "Registrational single-arm cohort of 17. After a Type C meeting in 2025 the FDA aligned on single-arm registrational cohorts, either of which could support a filing if successful, with pooled safety data from about 100 patients at the same dose (now at least 35 of them with myositis); after a separate Type B interaction it will allow multi-year Phase 1/2 durability data in the BLA. Since the alignment an oral drug has been approved, the cohort has become 17 patients, the endpoint has moved from within 26 weeks to week 16 and IMNM has left the registrational plan. Topline in the second half of 2027 and the BLA in the first quarter of 2028 (guided; the filing date has moved twice). No agreement on accelerated approval or the review type is stated.",
+  "risk": "The FDA may not accept 17 uncontrolled patients now that an oral drug is approved; class safety (three deaths, reported as IEC-HS, in Novartis's paused trials, a pause and then a death at Bristol Myers Squibb, grade 4 and 3 ICANS in Cabaletta's 71 patients) could slow the safety set or tighten the label; and the company must raise money before the filing.",
+  "provesIt": {
+   "event": "Registrational myositis topline (second half of 2027), then the BLA in the first quarter of 2028",
+   "date": "2027-10-15"
+  },
+  "_checkNote": "Kept at Early signal by both first checkers and the reviewer: open-label data in 10 patients, a mechanism not yet validated by an approved drug in any autoimmune disease, and a pivotal that has not read out. The check corrected the path: the FDA's 2025 alignment after a Type C meeting does say either single-arm cohort could support a filing, the durability data come from a separate Type B interaction, and the filing date has moved twice, not three times."
+ }
+}

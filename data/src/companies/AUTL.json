@@ -1,0 +1,1031 @@
+{
+ "ticker": "AUTL",
+ "name": "Autolus Therapeutics plc",
+ "exchange": "Nasdaq",
+ "hq": "London, United Kingdom",
+ "website": "https://www.autolus.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found in the filings read (10-K for 2025, the 2026 10-Qs and 8-Ks, and the 13D/13G filings to 16 Nov 2026); Blackstone's 13D/A of 10 Nov 2026 and PPF's of 28 Aug 2026 state no plans. Press reports of takeover interest were not checked (search allowance ran out). Holders above 5%: BioNTech (33.3M ADSs, more than 10%), MAK Capital (11.5%), Blackstone (7.6%), PPF (5.6%) and Armistice (5.2%). BioNTech and Blackstone each have a right to nominate a director. Autolus is a UK company whose American depositary shares trade on Nasdaq; it files US domestic forms and loses foreign private issuer status from 1 Jan 2027.",
+ "profile": "commercial_stage",
+ "oneLiner": "Autolus sells AUCATZYL (obecabtagene autoleucel, obe-cel), a CD19 CAR-T for adults with relapsed or refractory B-cell acute lymphoblastic leukaemia, approved in the US in November 2024, and is testing the same cells in lupus nephritis (a single-arm pivotal Phase 2, data in 2028), children's leukaemia and progressive multiple sclerosis.",
+ "whyOnList": "Researched on 11 Dec 2026 from the Candidates tab, which found the company through the registry sweep for obe-cel in autoimmune disease. At $0.86 the market cap is $229M and the market pays about $349M for the drugs: the market cap less cash of $248.4M plus debt of $368.3M, which holds the $75M of Perceptive notes and the $293.3M owed to Blackstone and BioNTech out of future sales. The model puts the drugs at $155M and the shares at $0.13 (-85% against the price), almost all of it AUCATZYL in adult leukaemia. After $161M a year of costs the model leaves out, to late 2031, and the $670M they need, about nothing is left. AUCATZYL at peak earns about $37M a year before tax on these inputs, against a company that loses about $170M a year today.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Haematology",
+  "Immunology"
+ ],
+ "market": {
+  "price": 0.86,
+  "priceDate": "2026-12-10",
+  "marketCapUSDm": 229.1,
+  "sharesBasicM": 266.34,
+  "sharesDilutedM": 270.35,
+  "sharesNote": "One American depositary share represents one ordinary share, so no conversion is needed and every per-share figure is per ADS. Basic: 266,340,330 ordinary shares at 9 Nov 2026 (cover of the Q3 2026 10-Q); no shares issued since that date were found, and none were sold for cash in 2025 or 2026 (the last offerings were in February 2024 at $6.00). $0.86 x 266.34M = $229.1M. Diluted adds 4,007,421 unvested restricted stock units in full = 270.35M. Not counted at $0.86: 35,951,526 options at a weighted average exercise price of $3.61 (the lowest grants seen are at $1.41 and $1.54; no table by exercise price was found, so a few options below $0.86 cannot be ruled out), and the Perceptive warrant for 3,500,000 ADSs at $1.9314 (to 30 Jul 2036). Blackstone's warrant for 3,265,306 ADSs at $7.35 expired unexercised on 6 Nov 2026 (10-Q and 13D/A). At the mean analyst target of $8.36 the treasury method adds about 20.4M option shares (on the average strike) and about 2.7M warrant shares: about 293.5M. Further Perceptive warrants (up to 2.5M ADSs each) come only with Tranches 3 and 4. The S-8 of 13 Nov 2026 registers 10,653,613 more plan shares; non-voting deferred shares carry no economic claim.",
+  "cashUSDm": 248.4,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 368.3,
+  "debtNote": "Counted, $368.3M. (a) The Perceptive senior secured notes at their $75.0M face (carried at $66.8M after discount and costs), issued 30 Jul 2026, due 30 Jul 2031 in one payment, interest monthly at 6.75% to 7.25% over the greater of one-month SOFR and 3.50% (about 10% to 11% a year), first-priority security over substantially all assets, a minimum-liquidity covenant of $12.5M to $50.0M that depends on revenue and on market capitalisation (10-Q note on the notes), so a lower share price can raise the cash the company must hold (the thresholds are not given), and minimum revenue tests (levels not disclosed). The interest is not in the spending: the notes are counted here at face, and the interest appears only in the cash schedule behind the raise. (b) The $293.3M of liabilities for future royalties and milestones (Blackstone $248.2M, BioNTech $45.1M; $40.6M due within a year) at the balance-sheet amount, which is the company's own estimate of what the two will receive out of future obe-cel sales, discounted at an imputed 15.8%. They are counted here and nowhere else: the margins of all three lines are before those two shares of sales, and no milestone is charged to the adult line. This is the tracker's way with financings repaid out of a company's own sales (BCRX, PHAT, BBIO, NUVB, RVMD and others), and the amount holds Blackstone's sales milestones, whose sizes and cap are not disclosed and which a margin cannot carry. The other choice, taking about 8 points off the adult margin and 7 off the others, charging $28M of milestones to the adult line and counting debt of $75.0M, gives $0.73 a share and $0.20 after costs, against $0.13 and $0.01 here. The doubt runs both ways: the amount rests on the company's own sales forecast, which is above the model's, and on a 15.8% rate, which is above the model's 10.5%; at half the amount the model value is $0.67. Undrawn: $25M of Tranche 2 at the company's option to 30 Jan 2027 and two $75M tranches tied to revenue targets not disclosed. Not counted: operating lease liabilities of $81.1M (mainly the Stevenage plant), left out as in the tracker's other records; accrued royalties of $2.9M, rebate accruals of $11.3M and payables, which are working capital like the $38.0M of receivables and $35.0M of inventory that are not counted either; $1.5M of restricted cash.",
+  "cashNote": "Reported: cash and cash equivalents $245.4M plus marketable securities $3.0M = $248.4M at 30 Sep 2026 (10-Q; the Q3 release gives $248.4M). Nothing pro forma: no financing or large payment after that date was found; the undrawn $25M of Tranche 2 is not added (the company's runway statement counts it). Restricted cash of $1.5M is left out. About two months of spending since the balance-sheet date are not deducted, as in the tracker's other records.",
+  "quarterlyOpexUSDm": 66.8,
+  "runwayGuidance": "Q3 2026 release (10 Nov 2026): cash of $248.4M plus 'the combined first and second tranches totaling $100 million' from Perceptive fund operations into Q2 2028; the 10-Q says resources last at least a year from issue with no substantial doubt, assuming higher sales and gross margin, the restructuring savings and the timing of UK research tax credits. Operating cash use was $108.9M in the nine months to 30 Sep 2026 ($65.3M, $25.1M and $18.5M by quarter), after $29.1M of UK research tax credits received. Operating expenses fall by about $15M a year from 2027 after a 13% cut in staff (releases of 14 May and 11 Aug 2026). The notes' minimum-liquidity covenant of $12.5M to $50M depends on revenue and on market capitalisation, so a lower share price can raise the cash the company must hold; the thresholds are not given. The shares closed at $0.86 on 10 Dec and $0.831 on 11 Dec 2026; the 30 Nov close was $1.01, so a run of 30 business days below $1.00 cannot have begun before 1 Dec 2026 and the earliest a deficiency notice could come is about mid-January 2027 (the daily closes in between were not checked). The rule, from the SEC's order of January 2025 approving Nasdaq's latest change: a closing bid below $1.00 for 30 business days in a row brings a notice; the company then has 180 calendar days to close at $1.00 or more for ten business days in a row; a second 180 days is open only on the Capital Market tier, with the other listing standards met and written notice of an intent to cure, by a reverse split if needed; a company that did a reverse split in the prior year gets no cure period. Which tier the depositary shares are listed on was not confirmed. No deficiency notice and no proposal for a reverse split or a change in the depositary-share ratio were found in the filings to 16 Nov 2026; the Nasdaq rulebook page itself could not be opened.",
+  "ltmRevenueUSDm": 137.4,
+  "consensusPriceTargetUSD": 8.36,
+  "analystRatingSummary": "9 analysts (S&P Global data on stockanalysis.com, updated 12 Nov 2026): 8 Strong Buy, 1 Buy; mean target $8.36, median $9.50, range $5.00 to $11. Recent: H.C. Wainwright $10 (12 Nov 2026), Wells Fargo $5 (11 Nov 2026), Needham $10 (11 Nov 2026), Goldman Sachs $5.80 (12 Aug 2026). Revenue consensus $152.3M for 2026 and $196.9M for 2027; later years not seen. Other aggregators (undated) show means of $7.97 to $9.27."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Not valued: BioNTech's unexercised options (AUTO6NG co-funding, binder, activity-enhancement and safety-switch options; up to $582M if all were exercised, terms of some still to be negotiated) and BioNTech's right to pay up to $100M of milestones on new obe-cel uses in exchange for a higher revenue share, both at BioNTech's election; binder-licence milestones of up to $32M per product and royalties; the Moderna commercial option (a $1.0M milestone in 2025, terms not found). Tax: UK trading losses of $953.6M at 31 Dec 2025, carried forward indefinitely subject to limits. UK research tax credits ($10.6M netted in 2025, $29.1M received in nine months of 2026, part of it a catch-up; an HMRC review of the 2023 claim is open) are booked inside the company's cost lines (other segment expenses, 10-Q segment note), so they are already counted in the spending and are not unvalued. The tracker taxes every drug's profit at 21% and does not value tax losses, so only the losses are unvalued upside, as in the RIGL and ZVRA records. No listed stakes, royalty interests or priority review voucher found.",
+ "thesis": {
+  "bull": [
+   "AUCATZYL is selling: $26.2M, $45.7M and $41.2M in the first three quarters of 2026, up 122% on nine months of 2025, with 2026 guidance raised twice (3 Aug and 10 Nov 2026) to at or above $150M, 90 US treatment centres, a UK launch in January 2026 and acceptance for NHS Scotland on 7 Dec 2026.",
+   "It is taking the market from Tecartus, the other CAR-T for adult leukaemia: Gilead's Tecartus US sales fell to $24M in Q3 2026 from $40M a year earlier, and Gilead cites competitive headwinds; AUCATZYL's quarter is now larger than Tecartus's US sales in both its uses.",
+   "In FELIX, 76.6% of the pivotal cohort reached complete remission with or without full blood-count recovery, grade 3 or worse cytokine release syndrome was 2.4% (3% on the label) and 38.4% of responders were in remission without further treatment at a median follow-up of 32.8 months.",
+   "Gross margin rose from -9% in Q4 2025 to 57% in Q3 2026 as the cost per batch fell, against a company aim of 65% to 70%; but cost of sales and product delivery together stayed at about $32M a quarter, so part of the gain is cost moving from one line to the other (my reading).",
+   "In lupus, CARLYSLE showed complete renal responses at any time after infusion in 6 of 9 patients with nephritis followed six months or more and no ICANS, no IEC-HS and no severe CRS in 15 patients, at a time when Novartis and Bristol Myers paused autoimmune CAR-T trials; the FDA granted RMAT designation in September 2026 and the pivotal LUMINA trial is enrolling."
+  ],
+  "bear": [
+   "The product still loses money: in Q3 2026 cost of sales ($17.9M), product delivery ($14.5M) and commercial and medical affairs ($17.0M) came to $49.4M against $41.2M of sales, before revenue-share payments; the company lost $55.1M in the quarter.",
+   "Sales fell from $45.7M in Q2 to $41.2M in Q3 2026, guidance implies about $37M or more in Q4, and management did not say when growth resumes. The patients are few (fewer than about 3,100 adult ALL cases a year in the US, of all kinds) and Blincyto, growing 27%, is moving into earlier treatment, which shrinks the relapsed pool.",
+   "An estimated tenth of sales (the rates are not disclosed) is owed out before any profit: UCL Business (low to mid single digits), Blackstone (mid single digits plus sales milestones under a cap that is not disclosed) and BioNTech (low single digits); the accounting value of the Blackstone and BioNTech claims is $293.3M, more than the company's cash, and the model counts it as debt.",
+   "Cash of $248.4M against $75M of secured notes due 2031 and an operating loss of about $170M a year at the third quarter's rate (the runway statement implies about $155M to $180M a year of cash use, my arithmetic): on my inputs about $670M must be raised before late 2031, about three times the market cap, at a share price under $1.",
+   "The EU launch is on hold and the EU orphan designation was withdrawn, so sales are US and UK only; the 10-K warns of other parties' US patents that may cover obe-cel, expiring between 2025 and 2038, with no licence in place.",
+   "Lupus nephritis rests on 9 patients, a single-arm 35-patient trial reading out in 2028 in a disease with three drugs approved on randomized trials, and a class in which three patients died in a rival's trials in August 2026."
+  ],
+  "keyDebate": "Does AUCATZYL grow from about $165M a year to well above $300M, and do costs fall far enough, for the product to carry the company's overhead, what is owed out of its sales and the 2031 loan before the shares are diluted at under $1? The model takes $220M at peak and a 17% margin before the Blackstone and BioNTech shares, about $37M a year before tax, against a company that loses about $170M a year; the value after costs equals the price only at about $1,255M of peak sales."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "dateLabel": "12 Dec 2026 (ASH oral)",
+   "certainty": "fixed",
+   "event": "ASH 2026 oral presentation: obe-cel in adult relapsed or refractory B-ALL, how responses measured by minimal residual disease deepen after the first month (abstract 4498)",
+   "assetId": "obe-cel-adult-b-all",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Patients who turn MRD-negative after month one do as well as early responders, with numbers, supporting use in more patients without consolidation; no new safety signal.",
+   "sourceUrl": "https://finviz.com/news/415527/autolus-therapeutics-to-present-clinical-data-updates-at-the-american-society-of-hematology-ash-annual-meeting-2026"
+  },
+  {
+   "date": "2026-12-12",
+   "windowEnd": "2026-12-12",
+   "dateLabel": "12 Dec 2026 (ASH poster)",
+   "certainty": "fixed",
+   "event": "ASH 2026 poster: first results of the UCL-sponsored ALARIC Phase 1 of BCMA (D8) and BCMA/CD19 (AUTO8) CAR-T in relapsed or refractory AL amyloidosis (abstract 11291; the abstract reports complete haematological responses in all of the first four patients treated with D8)",
+   "assetId": "",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Complete responses held with organ improvement and no severe CRS or neurotoxicity, and first data from the BCMA/CD19 cohort; this is a university study with no model line.",
+   "sourceUrl": "https://finviz.com/news/415527/autolus-therapeutics-to-present-clinical-data-updates-at-the-american-society-of-hematology-ash-annual-meeting-2026"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "From about mid-January 2027 (earliest)",
+   "certainty": "estimated",
+   "event": "Possible Nasdaq notice that the shares have closed below the $1.00 minimum bid price, and any reverse split or other response (no notice or company statement found as of 11 Dec 2026)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "The price recovers above $1 without a reverse split, or a reverse split is approved without new equity at the same time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autl-20260930.htm"
+  },
+  {
+   "date": "2027-01-30",
+   "windowEnd": "2027-01-30",
+   "dateLabel": "By 30 Jan 2027 (contract date)",
+   "certainty": "fixed",
+   "event": "Last day to draw Tranche 2 ($25M) of the Perceptive notes at the company's option; the runway into Q2 2028 assumes it is drawn",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Drawn, which adds $25M of cash and $25M of debt; the value per share barely moves, but cash lasts about two months longer.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-991pr111026.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mid to late March 2027 (estimated from the 2026 date of 27 Mar)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results: AUCATZYL sales against guidance of at or above $150M (needs about $36.9M or more in Q4), 2027 sales guidance, gross margin and the runway",
+   "assetId": "obe-cel-adult-b-all",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "2026 sales of $150M or more, which needs about $36.9M or more in the fourth quarter, with the runway kept into the second quarter of 2028 or later. Guidance for 2027 near the $197M consensus and a gross margin of 60% or more would be better still but are not part of this test.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-991pr111026.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided in the 10-K)",
+   "certainty": "guided",
+   "event": "CATULUS Phase 2 cohort in children with relapsed or refractory B-ALL fully enrolled",
+   "assetId": "obe-cel-paediatric-b-all",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Enrolment completed in the first half, keeping data at the end of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000038/autl-20251231.htm"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "From the second half of 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise or other financing: cash plus both Perceptive tranches is guided to last into Q2 2028, and on my inputs about $670M is needed before late 2031",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Money raised at a price above today's, or Tranche 3 of the Perceptive notes ($75M, tied to revenue targets not disclosed) unlocked, or a partner paying for the autoimmune programme.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-991pr111026.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "October 2027 (ECTRIMS; guided)",
+   "certainty": "guided",
+   "event": "First BOBCAT data in progressive multiple sclerosis at ECTRIMS: at least 12 months of follow-up in the first 12 patients and data on up to 24, comparing two lymphodepletion regimens (moved from the end of 2026)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Clean safety and signs of slowed disability on the EDSS, walking and hand tests at 12 months; this use has no model line, so a good result adds option value only.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-991pr111026.htm"
+  },
+  {
+   "date": "2027-12-10",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "End of 2027 (guided; ASH in December is my assumption)",
+   "certainty": "guided",
+   "event": "CATULUS Phase 2 data in children with relapsed or refractory B-ALL and aggressive B-cell lymphoma",
+   "assetId": "obe-cel-paediatric-b-all",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Complete remission within three months by independent review in about 80% or more with high-grade CRS and ICANS near the Phase 1b's 8.7%, and a filing plan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-991pr111026.htm"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Mid-2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Supplemental BLA for obe-cel in children with relapsed or refractory B-ALL (no filing date has been given)",
+   "assetId": "obe-cel-paediatric-b-all",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Filed by mid-2028 with priority review under the RMAT designation.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06173518"
+  },
+  {
+   "date": "2028-10-31",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (guided); late 2028 is my estimate from the registry's August 2028 primary completion",
+   "certainty": "guided",
+   "event": "LUMINA pivotal Phase 2 data in refractory lupus nephritis: complete renal response at month 6 in about 35 patients (the 10-K described about 30 patients and two primary measures)",
+   "assetId": "obe-cel-lupus-nephritis",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Complete renal response at month 6 in about half the patients or more, with no ICANS, IEC-HS or severe CRS. Whether the FDA takes one single-arm trial of 35 patients as the basis for approval is a separate step. CARLYSLE's 6 of 9 counts a response at any time after infusion, not at month 6.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07053800"
+  }
+ ],
+ "assets": [
+  {
+   "id": "obe-cel-adult-b-all",
+   "drug": "obecabtagene autoleucel (obe-cel)",
+   "brand": "AUCATZYL",
+   "codes": "AUTO1",
+   "indication": "Adults with relapsed or refractory B-cell precursor acute lymphoblastic leukaemia (US label 18 and over; UK 18 and over; EU 26 and over, not launched)",
+   "modality": "autologous CAR-T cell therapy",
+   "target": "CD19",
+   "mechanism": "The patient's own T cells are engineered with a CD19 receptor that binds with a fast off-rate (the CAT19 binder) and a 4-1BB signalling domain, then infused as a split dose on day 1 and day 10, sized by the leukaemia burden. The lower-affinity binder is meant to limit over-activation, and so CRS and neurotoxicity, while keeping the cells active and persistent.",
+   "stage": "Approved",
+   "stageDetail": "FDA approval 8 Nov 2024 (first US sale January 2025); UK conditional approval April 2025 and NICE recommendation November 2025 for adults 26 and over, UK launch January 2026; EU conditional approval 17 Jul 2025 for adults 26 and over, launch on hold and no EU sales expected in 2026. 90 authorised US treatment centres at Q3 2026. The FELIX trial (NCT04404660) continues to June 2029; two investigator trials test obe-cel as consolidation in first remission (MD Anderson NCT07053059, MSK NCT07400029). The Scottish Medicines Consortium accepted AUCATZYL for NHS Scotland for adults 18 and over on 7 Dec 2026, with a patient access scheme.",
+   "designations": "US orphan drug designation in B-ALL (November 2019); whether seven-year orphan exclusivity was granted at approval was not confirmed (the FDA database returned a bot check). The EU orphan designation was withdrawn by the company in June 2025.",
+   "rights": "Owned worldwide by Autolus. Owed out of sales: UCL Business a flat low to mid single-digit royalty on worldwide net sales (with reductions for competition and patent loss) and up to GBP 37.5M of regulatory, GBP 18.0M of commercial and GBP 51.0M of net-sales milestones still contingent across its licensed products; Blackstone a mid single-digit share of worldwide net sales plus sales milestones on cumulative sales, all under an aggregate cap that is not disclosed; BioNTech a low single-digit share of net sales, rising to mid single digits if BioNTech pays up to $100M of milestones on new uses. Made in-house at The Nucleus, Stevenage (capacity about 2,500 batches a year); lentiviral vector from AGC Biologics under a ten-year agreement of January 2026 with minimum purchases (14 batches in two years, then at least EUR 25M over five years).",
+   "econType": "owned",
+   "netMarginPct": 17,
+   "econNote": "My estimate, cut by the second check: a pre-tax margin at about $220M of sales, before the Blackstone and BioNTech shares of sales, which are counted as debt (the $293.3M liability; see the debt note). From the company's own cost lines (10-Q segment tables): cost of sales was $24.6M, $20.5M and $17.9M and product delivery $7.7M, $11.6M and $14.5M in the three quarters of 2026, together $32.3M, $32.1M and $32.4M on sales of $26.2M, $45.7M and $41.2M, about $129M a year whatever the sales, so part of the rise in gross margin is cost moving from one line to the other (my reading; the filings do not define product delivery). Commercial and medical affairs were $18.4M, $17.3M and $17.0M. At $220M: if those dollars hold and selling stays at $60M to $68M a year, the margin is 10% to 14%; with cost of sales at the company's aim of a 65% to 70% gross margin (no date given), delivery at today's $58M a year and selling at $52M to $60M, 14% to 18%. 17% is taken, which credits $7M to $15M a year of savings not yet in the reported figures; range 10% to 23%. The UCL royalty is an operating cost inside those lines (which line is not disclosed). That is well below the 35% to 50% the tracker uses for cell therapies (KYTX 40, ALLO 45 before royalties, BEAM 50 before royalties), because a $220M product carries a dedicated plant and a field force across 90 centres. Today the product loses money: cost of sales $71.7M, product delivery $57.9M, commercial and medical affairs $68.1M and inventory write-downs of about $7.6M came to about $205M a year at the third quarter's rate against $165M of sales; the gap is in the spending. Each point of margin is worth about 4 cents a share: at 10% the model value is -$0.18, at 23% $0.39, and it equals the price only at about 33.5%.",
+   "peakSalesUSDm": 220,
+   "peakSalesBasis": "My estimate, worldwide, in today's prices, peak about 2030; cut from $260M by the second check. United States: the American Cancer Society expects about 6,250 new ALL cases in 2026, a little under half in adults (the 10-K's figure of about 6,500 adults appears to be the all-ages count and is not used). I assume about three quarters are B-cell (my assumption; no source in the research files) and the 10-K says about half relapse, which gives about 1,100 adults a year with relapsed or refractory B-ALL. Today: Q3 2026 sales of $41.2M are a $165M annual rate; management puts UK sales at roughly a tenth of US sales, so the US rate is about $150M, which at a net price of about $470,000 (list $525,000 less about 10% for rebates and chargebacks: $14.9M accrued in nine months against $113.1M of net sales) is about 320 patients a year, about 29% of the pool; with Tecartus's leukaemia patients (about 100, an estimate) about 38% get a CAR-T. Revenue is recognised when the patient has had the second and final dose (10-Q accounting policies), so a quarter's sales depend on when infusions are completed. At peak the pool is 15% to 25% smaller as blinatumomab and inotuzumab move into earlier treatment (825 to 935 a year); 50% to 55% reach a CAR-T and AUCATZYL takes about nine in ten: 370 to 465 patients, 425 taken, at $470,000 = about $200M. No list-price increases are assumed, because the model is in today's dollars. United Kingdom, with Scotland: about $20M. European Union: nothing; the launch is on hold and the orphan designation was withdrawn. Total about $220M. Range $150M (sales settle at the $148M a year the fourth-quarter guidance implies) to $320M (60% reach, an EU launch and price rises). Against the evidence: Tecartus, the closest product, peaked at $403M in 2024 across mantle cell lymphoma and ALL ($234M in the US) and fell to $344M in 2025 and $206M in nine months of 2026; consensus is $152.3M for 2026 and $196.9M for 2027 (the model has $174M for 2027); a Jefferies-conference summary (17 Nov 2026, attribution unclear) puts the US adult relapsed market opportunity at $500M, a market size rather than a sales forecast; Truist put US and EU peak sales above $600M in April 2024, before the EU launch was shelved; William Blair about $300M before approval (seen only in a search summary). Mine is lower than all of them because Europe is off, the Q3 quarter fell from Q2 and earlier use of blinatumomab shrinks the relapsed pool. At $300M of peak sales the model value is $0.37 a share and $0.06 after costs; at $500M, $0.96 and $0.28; at $600M, $1.26 and $0.36; at half my figure, $110M, the equity is worth less than nothing.",
+   "currentAnnualSalesUSDm": 165,
+   "launchYear": 2025,
+   "yearsToPeak": 5,
+   "loeYear": 2036.9,
+   "loeBasis": "My arithmetic, not a filing's statement: twelve years of US reference-product exclusivity from the 8 Nov 2024 approval end on 8 Nov 2036 (2036.9). Seven years of orphan exclusivity, if granted, would end about November 2031, inside that period. The 10-K lists 76 patent families (39 issued US patents) but gives no expiry year for any family covering obe-cel; the only dated patent found is a safety-switch patent in Europe expiring April 2033, not shown to cover obe-cel. The 10-K also names other parties' US patents that may cover obe-cel, expiring between 2025 and 2038, with no licence in place. No EU orphan exclusivity (withdrawn); EU data protection runs from July 2025 but there are no EU sales. Medicare: a biologic can be selected for negotiation 11 years after licensure, with the price applying two years later (KFF), so about 2037, after the 2036.9 date. A cell-therapy copy has no precedent, which the engine reflects with its slow erosion curve for cell therapies. With exclusivity two years shorter (2034.9 on every line) the model value is $0.04 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US, UK and EU, so approval odds are 100% under the tracker's rules. No cost remains on this line: Blackstone's sales milestones, including the one the rise in the current part of the liability points to ($10.0M at 31 Dec 2025, $40.6M at 30 Sep 2026), are inside the $293.3M counted as debt. Next catalyst 80%: the 2026 results in March 2027 show sales at or above the $150M guided, which needs about $36.9M or more in Q4 against $41.2M in Q3 and a holiday quarter.",
+   "keyTrial": "FELIX (NCT04404660): single-arm Phase 1b/2 in adults with relapsed or refractory B-ALL, 153 enrolled and 127 infused; 410 million CAR-T cells split between day 1 and day 10; primary measure in cohort IIA overall complete remission (CR or CRi) by independent review. The US label rests on 65 efficacy-evaluable patients.",
+   "efficacy": "Pooled (10-K): CR/CRi 76.6% in cohort IIA (n=94); 99 of 127 infused responded; median duration of response 21.2 months; median event-free survival 11.9 months; median overall survival 15.6 months; 18 of 99 responders went on to a transplant in remission. Longer follow-up (EHA 2025, median 32.8 months): 24-month event-free survival 43% and overall survival 46%; 38.4% of responders in remission with no further treatment. US label: complete remission within three months 42% (27 of 65), CR or CRi at any time 63%, median duration of CR 14.1 months; among all 112 leukapheresed, 36% and 54%.",
+   "safety": "US label (n=100): CRS 75%, grade 3 3%; ICANS 24%, grade 3 or worse 7%; grade 3 or worse cytopenias beyond day 30 in 71% of responders; grade 3 or worse infections 41%; fatal adverse reactions in 9%. Boxed warning for CRS, neurotoxicity and T-cell malignancies after CD19- or BCMA-directed CAR-T. FELIX pooled: grade 3 or worse CRS 2.4% and ICANS 7.1%; 15.7% went to intensive care; no grade 3 or worse secondary malignancy reported at about three years.",
+   "evidenceGaps": "No randomized trial against blinatumomab, inotuzumab or Tecartus; comparisons are across single-arm trials with different patients (median overall survival is numerically lower in FELIX than in ZUMA-3, durable remission without transplant numerically higher). Not disclosed: US and UK sales separately, patients treated, net price, the Blackstone cap and milestone sizes, the royalty rates, patent expiries, and the reason for the Q3 dip.",
+   "nextCatalyst": "ASH oral on MRD deepening, 12 Dec 2026; 2026 results and 2027 guidance about March 2027.",
+   "competition": "Tecartus (brexucabtagene autoleucel, Gilead): the other CAR-T for adults, CR/CRi 71% in ZUMA-3, list price $462,000; US sales $24M in Q3 2026 against $40M a year earlier (mantle cell lymphoma and ALL together). Kymriah (Novartis): approved up to age 25. Blincyto (blinatumomab, Amgen): a T-cell engager with a randomized survival benefit (TOWER, median 7.7 against 4.0 months), $496M of sales in Q3 2026 (+27%) and moving into earlier treatment. Besponsa (inotuzumab, Pfizer): CR/CRi 73.8% against 30.9% in INO-VATE. No late-stage CAR-T rival for adult ALL was found; allogeneic and in vivo CD19 CAR-Ts are named in the 10-K as possible future rivals.",
+   "categoryName": "Relapsed or refractory adult B-cell ALL",
+   "categoryArea": "Haematological cancer",
+   "categoryComparators": "Tecartus (brexucabtagene autoleucel), Blincyto (blinatumomab), Besponsa (inotuzumab ozogamicin), Kymriah (tisagenlecleucel, up to age 25).",
+   "risks": [
+    "Sales stall near today's $165M rate as earlier use of blinatumomab shrinks the relapsed pool",
+    "Costs per batch and product delivery do not fall enough for the product to earn a margin near 17%",
+    "A US patent held by another party is asserted against obe-cel (the 10-K names patents to 2038 with no licence)",
+    "Class labelling on secondary T-cell malignancies tightens",
+    "Blackstone's and BioNTech's claims prove larger than the $293.3M carried (the cap and milestone sizes are not disclosed)"
+   ],
+   "sources": [
+    {
+     "name": "Autolus Q3 2026 results press release (8-K Exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-991pr111026.htm"
+    },
+    {
+     "name": "Autolus Q3 2026 results presentation (8-K Exhibit 99.2)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-992cp111026.htm"
+    },
+    {
+     "name": "Autolus 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autl-20260930.htm"
+    },
+    {
+     "name": "Autolus Q3 2026 10-Q, segment expense table (R85)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/R85.htm"
+    },
+    {
+     "name": "Autolus Q3 2026 10-Q, note on liabilities for future royalties and milestones (R20)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/R20.htm"
+    },
+    {
+     "name": "Autolus 10-K for 2025",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000038/autl-20251231.htm"
+    },
+    {
+     "name": "Autolus 10-K for 2025, note on royalty and milestone liabilities (R21)",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000038/R21.htm"
+    },
+    {
+     "name": "Autolus 10-K for 2025, note on the UCL Business licence (R26)",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000038/R26.htm"
+    },
+    {
+     "name": "AUCATZYL (obecabtagene autoleucel) US prescribing information (DailyMed)",
+     "date": "2026.07.06",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4fef6986-b988-45e4-8c20-b14f0ef1f538"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04404660 (FELIX)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT04404660"
+    },
+    {
+     "name": "FELIX trial publication, N Engl J Med (PubMed 39602653)",
+     "date": "2024.11.01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39602653/"
+    },
+    {
+     "name": "ASCO Post: obe-cel and brexu-cel in adult B-ALL, longer follow-up (secondary source)",
+     "date": "2025.10.25",
+     "url": "https://ascopost.com/issues/october-25-2025/use-of-obecabtagene-autoleucel-car-t-cell-therapy-for-b-cell-acute-lymphocytic-leukemia/"
+    },
+    {
+     "name": "Autolus release: ASH 2026 abstracts (Finviz copy; secondary source)",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415527/autolus-therapeutics-to-present-clinical-data-updates-at-the-american-society-of-hematology-ash-annual-meeting-2026"
+    },
+    {
+     "name": "American Cancer Society: key statistics for acute lymphocytic leukemia",
+     "date": "2026.01.13",
+     "url": "https://www.cancer.org/cancer/types/acute-lymphocytic-leukemia/about/key-statistics.html"
+    },
+    {
+     "name": "Gilead Q3 2026 results release (Tecartus sales)",
+     "date": "2026.10.29",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Gilead Q4 and full-year 2025 results release (Tecartus sales 2024 and 2025)",
+     "date": "2026.02.10",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    {
+     "name": "Amgen Q3 2026 results release (Blincyto sales; StreetInsider copy, secondary source)",
+     "date": "2026.11.03",
+     "url": "https://www.streetinsider.com/PRNewswire/AMGEN+REPORTS+THIRD+QUARTER+2026+FINANCIAL+RESULTS/27281452.html"
+    },
+    {
+     "name": "The Medical Letter: obecabtagene autoleucel (US list price; secondary source)",
+     "date": "2025.01.01",
+     "url": "https://secure.medicalletter.org/TML-article-1718f"
+    },
+    {
+     "name": "HMPI: CAR-T list price analysis (Tecartus price; secondary source)",
+     "date": "2025.01.01",
+     "url": "https://hmpi.org/?p=6087"
+    },
+    {
+     "name": "Quartr summary of Autolus at the Jefferies Global Healthcare Conference (secondary source)",
+     "date": "2026.11.17",
+     "url": "https://quartr.com/events/autolus-therapeutics-plc-autl-jefferies-global-healthcare-conference_FLfrkZFX"
+    },
+    {
+     "name": "TipRanks / The Fly: Truist on obe-cel peak sales (secondary source)",
+     "date": "2024.04.09",
+     "url": "https://www.tipranks.com/news/the-fly/autolus-therapeutics-price-target-raised-to-11-from-10-at-truist"
+    },
+    {
+     "name": "Earnings Whispers via Finviz: Q3 2026 results, sequential dip and delayed MS readout (secondary source)",
+     "date": "2026.11.10",
+     "url": "https://finviz.com/news/420334/autolus-beats-on-revenue-and-lifts-its-aucatzyl-outlook-but-a-sequential-sales-dip-and-a-delayed-ms-readout-complicate-the-story"
+    },
+    {
+     "name": "stockanalysis.com: Autolus analyst forecasts and targets (S&P Global data)",
+     "date": "2026.11.12",
+     "url": "https://stockanalysis.com/stocks/autl/forecast/"
+    },
+    {
+     "name": "KFF: FAQs on the Medicare drug price negotiation program",
+     "date": "2026.03.01",
+     "url": "https://www.kff.org/medicare/faqs-about-the-inflation-reduction-acts-medicare-drug-price-negotiation-program/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07053059 (MD Anderson obe-cel consolidation)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07053059"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07400029 (MSK obe-cel consolidation)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07400029"
+    },
+    {
+     "name": "Autolus 8-K: AGC Biologics lentiviral vector supply agreement",
+     "date": "2026.01.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000019/autl-20260121.htm"
+    },
+    {
+     "name": "Scottish Medicines Consortium advice: obecabtagene autoleucel (Aucatzyl), SMC2917, accepted for NHS Scotland with a patient access scheme",
+     "date": "2026.12.07",
+     "url": "https://scottishmedicines.org.uk/medicines-advice/obecabtagene-autoleucel-aucatzyl-full-smc2917/"
+    }
+   ]
+  },
+  {
+   "id": "obe-cel-lupus-nephritis",
+   "drug": "obecabtagene autoleucel (obe-cel)",
+   "brand": "AUCATZYL (approved in leukaemia only)",
+   "codes": "AUTO1",
+   "indication": "Severe systemic lupus erythematosus with active lupus nephritis (class III or IV, with or without V) refractory to standard therapy, ages 12 to 65",
+   "modality": "autologous CAR-T cell therapy",
+   "target": "CD19",
+   "mechanism": "The same cells, given once at a flat dose of 50 million after lymphodepletion, remove CD19-positive B cells, including those that make the autoantibodies driving lupus, so that the immune system can reset when B cells return (median 4 to 7 months in CARLYSLE), mostly as naive cells.",
+   "stage": "Phase 3",
+   "stageDetail": "LUMINA (NCT07053800), a single-arm, open-label pivotal Phase 2, started 16 Jan 2026 and is enrolling about 35 patients at 16 sites in five countries; data guided for 2028 (registry primary completion August 2028, completion October 2029). The company says it is 'following alignment with the FDA on a potential registrational path'; the registry gives complete renal response at month 6 as the sole primary measure, while the 10-K described about 30 patients with complete renal response and DORIS remission as co-primary measures. The design the FDA agreed to, whether one single-arm trial can support approval, and a filing date are not published. Supporting data: CARLYSLE (NCT06333483), a Phase 1 in 16 patients with severe SLE, enrolment closed. Staged Phase 3 here, as the tracker usually stages a single-arm trial that a company runs as its registrational trial once it has started (the registry lists Phase 2): its cost is charged in full and the stress test keeps the line. The FDA's agreement that this one trial can support approval is not published; staged Phase 2 the model value would be $0.22 and the stress test $0.12.",
+   "designations": "RMAT designation for SLE and lupus nephritis, 9 Sep 2026.",
+   "rights": "Owned by Autolus; no partner for autoimmune use. The UCL royalty covers obe-cel in any use; Blackstone's revenue share covers certain products in other indications, scope for autoimmune use not found, so I assume it applies; BioNTech's share covers obe-cel sales and could rise to mid single digits if BioNTech pays milestones for new uses.",
+   "econType": "owned",
+   "netMarginPct": 32,
+   "econNote": "About 35% before payments to others, the bottom of the tracker's 35% to 50% range for cell therapies (KYTX 40 in stiff person syndrome): the plant and the US centres are shared with the leukaemia product, which helps, but a launch to rheumatologists and nephrologists needs its own field force and the price is unproven. Less about 3 points for the UCL royalty = 32%. The Blackstone and BioNTech shares of sales are not taken off here: they are in the debt (the $293.3M liability). If BioNTech paid for a higher share, that would also bring Autolus milestones, which are not counted.",
+   "peakSalesUSDm": 120,
+   "peakSalesBasis": "My estimate; no published figure was found. United States: lupus nephritis prevalence was 21.2 per 100,000 in 2015 in a population-based study (a Medicaid claims study gives 30.9, an upper bound for a poorer population), about 71,000 people at about 335M (US population, my figure). The 10-K says about 15% of moderate to severe SLE is refractory to standard therapy; applied to nephritis (no source for nephritis itself) that is about 10,600. I assume about 7% of them receive a cell therapy each year by the mid-2030s, about 750, and that obe-cel takes about 30% against Novartis (179-patient Phase 2, primary completion February 2028), Bristol Myers (89 patients, May 2028), Cabaletta, Adicet, Fate, AstraZeneca and in vivo CAR-Ts that need no apheresis: about 225 patients a year at about $450,000 net (my assumption: below AUCATZYL's $525,000 list for a lower dose in a market with no price yet) = about $100M. Outside the US about a fifth more, mainly the UK (the EU launch in leukaemia was shelved on price) = about $120M. Against comparable drugs: Lupkynis, an oral drug for a much wider nephritis population, is guided to $305M to $315M in 2026, its sixth year. A one-time therapy reaches only the refractory end of the disease. Approval in nephritis would not by itself give a label in SLE without kidney disease. Range $50M to $300M. With the line left out, cost and value, the model value is $0.32 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2036.9,
+   "loeBasis": "The same molecule and the same date as the leukaemia line: US reference-product exclusivity, by my arithmetic 12 years from the 8 Nov 2024 approval, ends in November 2036, and a new use added by supplement gets no new period; no patent expiry is disclosed. Timeline: registry primary completion August 2028, data late 2028, supplemental filing about the second quarter of 2029 and approval about eight months later on a priority review (possible with RMAT; my assumptions, nothing agreed with the FDA is published), launch 2030.5, which leaves about six and a half years of sales before exclusivity ends.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate about 25%, the tracker's base from Phase 2 (rnpv-daily-prompt.md), kept although the line is staged Phase 3, because the evidence is that of a Phase 1 (as the RCUS record does). Up about 5 points: RMAT designation; the company's statement of FDA alignment on a potential registrational path; complete renal response in 6 of 9 CARLYSLE patients with nephritis followed six months or more, against 30% to 46% in the randomized trials of belimumab, voclosporin and obinutuzumab in less refractory patients; no ICANS, IEC-HS or severe CRS in 15 patients; B-cell depletion is validated in nephritis by obinutuzumab's approval; and the product is already made at commercial scale. Down about 10 points: no CAR-T is approved in any autoimmune disease and a single-arm 35-patient trial would be a first in a disease with three drugs approved on randomized trials; the evidence is 9 patients in an open-label Phase 1 with no published DORIS numerators; the primary measure differs between the registry and the 10-K; three patients died of IEC-HS in Novartis's autoimmune trials, which were paused with Bristol Myers's in August 2026, so the FDA may ask for more safety data; and Kyverna stopped its nephritis trials. Result 20%. Lines staged the same way: Cabaletta's rese-cel 25% (next catalyst 50%) in scleroderma lung disease and 55% (80%) in myositis, Kyverna 60% (70%) in myasthenia gravis; the tracker's early autoimmune CAR-T lines are lower (ALLO-329 6%, CRISPR zugo-cel 9%, both Phase 1). Next catalyst 50%: LUMINA shows complete renal response at month 6 in about half the patients or more with clean safety. Approval after that about 40%: below the 85% to 92% the odds rule gives after a positive pivotal result, because nothing published shows the FDA will approve on one single-arm trial of 35 patients in a disease with three drugs approved on randomized trials (the rule's case of a result the regulator may not approve on), and the deaths in rivals' trials may bring a request for more safety data. With approval certain the line is worth about +$13M; at 20% it is -$51M, because the whole $80M is charged whether or not the trial succeeds. Part of that $80M, the start of a confirmatory trial, would not be spent after a failed trial, so the charge is on the cautious side: at $60M the model value is $0.19 a share, at $35M $0.27. At 30% the model value is $0.16 a share and at 10% $0.10; with approval certain the company is worth $0.36 a share, and with the trial failing $0.07.",
+   "keyTrial": "LUMINA (NCT07053800): single-arm, open-label Phase 2 in about 35 patients aged 12 to 65 with severe refractory SLE and active class III or IV nephritis; one infusion of 50 million cells after lymphodepletion; primary measure complete renal response at month 6 (registry). CARLYSLE (NCT06333483): Phase 1 in 16 patients with severe refractory SLE (adults in the UK and Spain, adolescents in the UK), doses of 50 or 100 million cells.",
+   "efficacy": "CARLYSLE (cut-off 11 Aug 2026, ACR 10 Nov 2026): 15 infused (8 adults and 3 adolescents at 50 million, 4 adults at 100 million); two thirds had class III or IV nephritis. Complete renal response in 6 of 9 (66.7%) of those with nephritis followed six months or more, at any time after infusion, and a partial response in 1; DORIS remission in most patients, including all followed six months or more (denominator not given); median follow-up 19.0 months in adults at 50 million. Earlier cut (10-K): complete renal response 3 of 6 and DORIS 5 of 6 at 50 million. LUMINA has no data.",
+   "safety": "CARLYSLE (n=15): no ICANS, no IEC-HS and no severe CRS; earlier, grade 1 CRS in three patients at each dose, hypertension in five at 50 million (three with a history) and one transient grade 3 liver event at 100 million. Infection, cytopenia and serious adverse event counts not published. Class: in a pooled analysis of 243 SLE patients (31 studies, ACR 2026) CRS occurred in 64% and severe infections in 5%, with one death; three deaths from IEC-HS in Novartis's autoimmune trials led to pauses in August 2026.",
+   "evidenceGaps": "No controlled data; 9 nephritis patients; DORIS and LLDAS counts not published; no FDA statement on the endpoint, the size of the safety database or whether a confirmatory randomized trial is needed; registry and 10-K describe the primary measure differently; whether the Novartis and Bristol Myers pauses have been lifted is not known.",
+   "nextCatalyst": "LUMINA data in 2028 (late 2028 on the registry dates).",
+   "competition": "Standard care: mycophenolate or cyclophosphamide with steroids, plus belimumab (complete renal response 30% against 20% in BLISS-LN), voclosporin (41% against 23% in AURORA 1) and obinutuzumab (46.4% against 33.1% in REGENCY, approved October 2025). Cell therapies: Novartis rapcabtagene autoleucel (Phase 2, 179 patients, primary completion February 2028), Bristol Myers CD19 NEX-T (Phase 2, 89 patients, May 2028), Novartis and Bristol Myers paused autoimmune trials from late August 2026, and whether the pause covers the Novartis Phase 2 trial listed here is not confirmed; Cabaletta rese-cel (Phase 1/2); Adicet's allogeneic prula-cel (50% complete renal response at 12 months, pivotal study planned); Fate FT819 (Phase 2 in nephritis), AstraZeneca AZD0120 and in vivo CAR-Ts bought by AbbVie, Bristol Myers and others. Kyverna terminated its nephritis trials.",
+   "categoryName": "Refractory lupus nephritis",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Lupkynis (voclosporin), Benlysta (belimumab), Gazyva (obinutuzumab), rapcabtagene autoleucel (Novartis), CD19 NEX-T (Bristol Myers), rese-cel (Cabaletta), prula-cel (Adicet), FT819 (Fate).",
+   "risks": [
+    "The FDA does not accept a single-arm trial and asks for a randomized one",
+    "A death or IEC-HS case in the class or in LUMINA",
+    "In vivo or off-the-shelf rivals make autologous cell therapy uncompetitive by 2030",
+    "Payers resist a one-time price near $450,000 in a chronic disease with oral options"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07053800 (LUMINA)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07053800"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06333483 (CARLYSLE)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06333483"
+    },
+    {
+     "name": "Autolus release: CARLYSLE longer-term follow-up at ACR Convergence 2026 (Finviz copy; secondary source)",
+     "date": "2026.11.10",
+     "url": "https://finviz.com/news/420513/autolus-therapeutics-presents-longer-term-follow-up-data-from-carlysle-trial-at-the-american-college-of-rheumatology-convergence-2026"
+    },
+    {
+     "name": "Autolus release: FDA RMAT designation for obe-cel in SLE and lupus nephritis (Finviz copy; secondary source)",
+     "date": "2026.09.09",
+     "url": "https://finviz.com/news/390039/autolus-therapeutics-announces-fda-rmat-designation-granted-to-obe-cel-for-the-treatment-of-systemic-lupus-erythematosus-and-lupus-nephritis"
+    },
+    {
+     "name": "Autolus 10-K for 2025",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000038/autl-20251231.htm"
+    },
+    {
+     "name": "Autolus Q1 2026 results press release (8-K Exhibit 99.1)",
+     "date": "2026.05.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000058/autlex-991pr140526.htm"
+    },
+    {
+     "name": "Autolus 2025 results press release (8-K Exhibit 99.1)",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000032/autlex-991pr270326.htm"
+    },
+    {
+     "name": "Autolus Q3 2026 results press release (8-K Exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-991pr111026.htm"
+    },
+    {
+     "name": "BioPharma Dive: Novartis and Bristol Myers pause autoimmune CAR-T trials",
+     "date": "2026.08.31",
+     "url": "https://www.biopharmadive.com/news/novartis-bristol-myers-autoimmune-cell-therapy-trial-halt/829218/"
+    },
+    {
+     "name": "BioPharma Dive: autoimmune cell therapy safety, read-across to Kyverna and Cabaletta",
+     "date": "2026.09.02",
+     "url": "https://www.biopharmadive.com/news/autoimmune-cell-therapy-safety-novartis-bristol-kyverna-cabaletta/829413/"
+    },
+    {
+     "name": "BioPharma Dive: Adicet gamma-delta cell therapy lupus results",
+     "date": "2026.09.28",
+     "url": "https://www.biopharmadive.com/news/adicet-gamma-delta-cell-therapy-lupus-study-results/831483/"
+    },
+    {
+     "name": "Healio: pooled CAR-T data in lupus at ACR 2026",
+     "date": "2026.11.19",
+     "url": "https://www.healio.com/news/rheumatology/20261118/pooled-car-tcell-data-show-extraordinary-improvement-in-lupus-disease-activity"
+    },
+    {
+     "name": "Lupus nephritis incidence and prevalence, Lupus Midwest Network (PMC10065880)",
+     "date": "2023.01.01",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10065880"
+    },
+    {
+     "name": "Furie et al., belimumab in lupus nephritis (BLISS-LN), N Engl J Med",
+     "date": "2020.09.17",
+     "url": "https://doi.org/10.1056/NEJMoa2001180"
+    },
+    {
+     "name": "Rovin et al., voclosporin in lupus nephritis (AURORA 1), Lancet",
+     "date": "2021.05.07",
+     "url": "https://doi.org/10.1016/S0140-6736(21)00578-X"
+    },
+    {
+     "name": "Roche release: FDA approval of Gazyva in lupus nephritis (REGENCY)",
+     "date": "2025.10.20",
+     "url": "https://www.roche.com/media/releases/med-cor-2025-10-20.htm"
+    },
+    {
+     "name": "Aurinia 2025 results release (Lupkynis sales and 2026 guidance)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1600620/000160062026000015/exhibit991_q42025earningsr.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06581198 (Novartis rapcabtagene autoleucel, SLE/LN Phase 2)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06581198"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07015983 (BMS CD19 NEX-T, Breakfree-SLE)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07015983"
+    }
+   ]
+  },
+  {
+   "id": "obe-cel-paediatric-b-all",
+   "drug": "obecabtagene autoleucel (obe-cel)",
+   "brand": "AUCATZYL (approved in adults only)",
+   "codes": "AUTO1",
+   "indication": "Children under 18 with relapsed or refractory B-cell ALL (and aggressive B-cell lymphoma in the same trial)",
+   "modality": "autologous CAR-T cell therapy",
+   "target": "CD19",
+   "mechanism": "The same CD19 CAR-T cells as the adult product, given after fludarabine and cyclophosphamide.",
+   "stage": "Phase 3",
+   "stageDetail": "CATULUS (NCT06173518), single-arm Phase 1b/2 (the registry lists Phase 1); the Phase 2 cohort, which the company calls pivotal, is enrolling in the US, UK and Spain and was expected to be fully enrolled in the first half of 2027; data guided for the end of 2027 (registry primary completion November 2027). No filing date or FDA agreement on the design has been published. Staged Phase 3 here, as the tracker usually stages a single-arm registrational study: the Phase 2 cohort is the one the company calls pivotal and it is enrolling.",
+   "designations": "RMAT designation for paediatric relapsed or refractory B-ALL, October 2025.",
+   "rights": "Owned by Autolus; the same royalties as the adult line apply.",
+   "econType": "owned",
+   "netMarginPct": 32,
+   "econNote": "The adult product's costs, but sold through the same plant and largely the same centres, so selling cost is small: about 35% before royalties, less about 3 points for the UCL royalty = 32%. The Blackstone and BioNTech shares of sales are in the debt (the $293.3M liability). I have not given it the higher margin that extra volume through a shared plant might earn.",
+   "peakSalesUSDm": 30,
+   "peakSalesBasis": "My estimate; no published figure. The 10-K counts about 3,400 new paediatric B-ALL cases a year in the US, 10% to 20% of whom relapse with chemotherapy-resistant disease, 340 to 680 a year; I take about 500. Kymriah has been approved up to age 25 since 2017 and blinatumomab is used in children, so I assume about 40% reach a CAR-T (about 200) and obe-cel takes about a quarter (about 50) at about $520,000 net = about $26M, plus about $4M in the UK = about $30M. At today's $470,000, since the model is in today's prices, the same count gives about $28M; 30 is kept, a difference worth less than a cent. Patients aged 18 to 25 are in the adult line already and are not counted here. With this line at zero (its cost still charged) the model value is $0.06 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 4,
+   "loeYear": 2036.9,
+   "loeBasis": "The same molecule and date as the adult line (12 years from November 2024, my arithmetic). Timeline: data at the end of 2027 (guided), supplemental filing about mid-2028 and approval about the end of 2028 on a priority review (my estimates), launch 2029.0.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 50,
+   "posRationale": "Base 50%, the peer records' base for a Phase 3 line in a blood cancer; the line is staged Phase 3 because the Phase 2 cohort is the one the company calls pivotal. The first draft cited Nurix's bexobrutideg as a pivotal Phase 2 treated as close to Phase 3; it is a Phase 3 line with a randomized trial running. Up: the drug is approved in adults with the same manufacturing; CAR-T approvals in children's leukaemia have rested on single-arm trials (Kymriah; general knowledge, not in the research files); the Phase 1b gave a response in 21 of 22 and complete remission in 20 (95.5% and 90.9%) with 20 in ongoing remission at 8.8 months; RMAT designation. Down: high-grade CRS and ICANS each 8.7%, small numbers, short follow-up, no published FDA agreement or filing plan. Result 65%: the 75% for the result times about 87% for approval after it (the odds rule gives 85% to 92% after a positive pivotal result). Lines staged the same way: IMMX 68%, DNLI's Sanfilippo drug 70%, NRIX 60%, ZLAB 55%. Next catalyst 75%: the Phase 2 data at the end of 2027 support a filing. On the final inputs the line is worth about +$1M, and +$12M with approval certain.",
+   "keyTrial": "CATULUS (NCT06173518): single-arm Phase 1b/2 in about 30 children and adolescents with relapsed or refractory B-ALL or aggressive B-cell lymphoma; primary measures safety, severe low antibody levels and complete remission within three months by independent review.",
+   "efficacy": "Phase 1b (ASH December 2025, as reported in the 10-K): overall response 95.5% (21 patients), complete remission 90.9% (20), 20 in ongoing remission at a median follow-up of 8.8 months.",
+   "safety": "Phase 1b: high-grade CRS 8.7% and high-grade ICANS 8.7%. The adult label's boxed warning applies to the product.",
+   "evidenceGaps": "Denominators of the Phase 1b rates are not stated (about 22 evaluable by my arithmetic); no Phase 2 data; no filing date.",
+   "nextCatalyst": "Phase 2 cohort fully enrolled in the first half of 2027; data at the end of 2027.",
+   "competition": "Kymriah (tisagenlecleucel, Novartis) is approved up to age 25; blinatumomab is used in children; most children are cured with chemotherapy, which keeps the relapsed group small.",
+   "categoryName": "Relapsed or refractory paediatric B-cell ALL",
+   "categoryArea": "Haematological cancer",
+   "categoryComparators": "Kymriah (tisagenlecleucel), Blincyto (blinatumomab).",
+   "risks": [
+    "Centres already using Kymriah see no reason to switch",
+    "The FDA asks for longer follow-up before a filing"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06173518 (CATULUS)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06173518"
+    },
+    {
+     "name": "Autolus 10-K for 2025",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000038/autl-20251231.htm"
+    },
+    {
+     "name": "Autolus Q3 2026 results press release (8-K Exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-991pr111026.htm"
+    },
+    {
+     "name": "Autolus preliminary 2025 revenue and 2026 guidance (8-K Exhibit 99.1)",
+     "date": "2026.01.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000012/autlex-991pr120126.htm"
+    },
+    {
+     "name": "Autolus Q3 2026 results presentation (8-K Exhibit 99.2)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-992cp111026.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Autolus Q3 2026 results press release (8-K Exhibit 99.1)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-991pr111026.htm"
+  },
+  {
+   "name": "Autolus Q3 2026 results presentation (8-K Exhibit 99.2)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000141/autlex-992cp111026.htm"
+  },
+  {
+   "name": "Autolus 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autl-20260930.htm"
+  },
+  {
+   "name": "Autolus Q3 2026 10-Q, segment expense table (R85)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/R85.htm"
+  },
+  {
+   "name": "Autolus Q3 2026 10-Q, note on liabilities for future royalties and milestones (R20)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/R20.htm"
+  },
+  {
+   "name": "Autolus Q3 2026 10-Q, note on the Perceptive senior secured notes (R21)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/R21.htm"
+  },
+  {
+   "name": "Autolus 10-K for 2025",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000038/autl-20251231.htm"
+  },
+  {
+   "name": "Autolus 10-K for 2025, note on royalty and milestone liabilities (R21)",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000038/R21.htm"
+  },
+  {
+   "name": "Autolus 10-K for 2025, note on the UCL Business licence (R26)",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000038/R26.htm"
+  },
+  {
+   "name": "Autolus 10-K for 2025, income tax note (R27)",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000038/R27.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Autolus (financial statement figures)",
+   "date": "2026.12.11",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730463.json"
+  },
+  {
+   "name": "Autolus Q2 2026 results press release (8-K Exhibit 99.1)",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000119/autlex-991pr110826a01.htm"
+  },
+  {
+   "name": "Autolus Q1 2026 results press release (8-K Exhibit 99.1)",
+   "date": "2026.05.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000058/autlex-991pr140526.htm"
+  },
+  {
+   "name": "Autolus 2025 results press release (8-K Exhibit 99.1)",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000032/autlex-991pr270326.htm"
+  },
+  {
+   "name": "Autolus preliminary 2025 revenue and 2026 guidance (8-K Exhibit 99.1)",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000012/autlex-991pr120126.htm"
+  },
+  {
+   "name": "Autolus release: preliminary Q2 2026 revenue, raised guidance and Perceptive facility (8-K Exhibit 99.1)",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000112/autlex-991pr030826.htm"
+  },
+  {
+   "name": "Autolus 8-K: Perceptive note purchase agreement",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000119312526329526/d156965d8k.htm"
+  },
+  {
+   "name": "Autolus 8-K: workforce reduction of about 13%",
+   "date": "2026.04.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000119312526192362/d113906d8k.htm"
+  },
+  {
+   "name": "Autolus 8-K: AGC Biologics lentiviral vector supply agreement",
+   "date": "2026.01.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000019/autl-20260121.htm"
+  },
+  {
+   "name": "Autolus Form S-3 shelf registration ($150M)",
+   "date": "2026.04.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000119312526151507/d126400ds3.htm"
+  },
+  {
+   "name": "Autolus Form S-8 (2018 plan annual increase)",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000119312526460609/d265540ds8.htm"
+  },
+  {
+   "name": "Schedule 13D/A by Blackstone (BXLS V - Autobahn), warrant expiry",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000119312526455574/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "AUCATZYL (obecabtagene autoleucel) US prescribing information (DailyMed)",
+   "date": "2026.07.06",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4fef6986-b988-45e4-8c20-b14f0ef1f538"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04404660 (FELIX)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT04404660"
+  },
+  {
+   "name": "FELIX trial publication, N Engl J Med (PubMed 39602653)",
+   "date": "2024.11.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39602653/"
+  },
+  {
+   "name": "ASCO Post: obe-cel and brexu-cel in adult B-ALL, longer follow-up (secondary source)",
+   "date": "2025.10.25",
+   "url": "https://ascopost.com/issues/october-25-2025/use-of-obecabtagene-autoleucel-car-t-cell-therapy-for-b-cell-acute-lymphocytic-leukemia/"
+  },
+  {
+   "name": "Autolus release: ASH 2026 abstracts (Finviz copy; secondary source)",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/415527/autolus-therapeutics-to-present-clinical-data-updates-at-the-american-society-of-hematology-ash-annual-meeting-2026"
+  },
+  {
+   "name": "American Cancer Society: key statistics for acute lymphocytic leukemia",
+   "date": "2026.01.13",
+   "url": "https://www.cancer.org/cancer/types/acute-lymphocytic-leukemia/about/key-statistics.html"
+  },
+  {
+   "name": "Gilead Q3 2026 results release (Tecartus sales)",
+   "date": "2026.10.29",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Gilead Q4 and full-year 2025 results release (Tecartus sales 2024 and 2025)",
+   "date": "2026.02.10",
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "name": "Gilead Q4 and full-year 2023 results release (Tecartus sales 2023)",
+   "date": "2024.02.06",
+   "url": "https://www.gilead.com/news/news-details/2024/gilead-sciences-announces-fourth-quarter-and-full-year-2023-financial-results"
+  },
+  {
+   "name": "Amgen Q3 2026 results release (Blincyto sales; StreetInsider copy, secondary source)",
+   "date": "2026.11.03",
+   "url": "https://www.streetinsider.com/PRNewswire/AMGEN+REPORTS+THIRD+QUARTER+2026+FINANCIAL+RESULTS/27281452.html"
+  },
+  {
+   "name": "The Medical Letter: obecabtagene autoleucel (US list price; secondary source)",
+   "date": "2025.01.01",
+   "url": "https://secure.medicalletter.org/TML-article-1718f"
+  },
+  {
+   "name": "HMPI: CAR-T list price analysis (Tecartus price; secondary source)",
+   "date": "2025.01.01",
+   "url": "https://hmpi.org/?p=6087"
+  },
+  {
+   "name": "Quartr summary of Autolus at the Jefferies Global Healthcare Conference (secondary source)",
+   "date": "2026.11.17",
+   "url": "https://quartr.com/events/autolus-therapeutics-plc-autl-jefferies-global-healthcare-conference_FLfrkZFX"
+  },
+  {
+   "name": "TipRanks / The Fly: Truist on obe-cel peak sales (secondary source)",
+   "date": "2024.04.09",
+   "url": "https://www.tipranks.com/news/the-fly/autolus-therapeutics-price-target-raised-to-11-from-10-at-truist"
+  },
+  {
+   "name": "Earnings Whispers via Finviz: Q3 2026 results, sequential dip and delayed MS readout (secondary source)",
+   "date": "2026.11.10",
+   "url": "https://finviz.com/news/420334/autolus-beats-on-revenue-and-lifts-its-aucatzyl-outlook-but-a-sequential-sales-dip-and-a-delayed-ms-readout-complicate-the-story"
+  },
+  {
+   "name": "stockanalysis.com: Autolus analyst forecasts and targets (S&P Global data)",
+   "date": "2026.11.12",
+   "url": "https://stockanalysis.com/stocks/autl/forecast/"
+  },
+  {
+   "name": "stockanalysis.com: Autolus statistics",
+   "date": "2026.12.11",
+   "url": "https://stockanalysis.com/stocks/autl/statistics/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07053800 (LUMINA)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07053800"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06333483 (CARLYSLE)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06333483"
+  },
+  {
+   "name": "Autolus release: CARLYSLE longer-term follow-up at ACR Convergence 2026 (Finviz copy; secondary source)",
+   "date": "2026.11.10",
+   "url": "https://finviz.com/news/420513/autolus-therapeutics-presents-longer-term-follow-up-data-from-carlysle-trial-at-the-american-college-of-rheumatology-convergence-2026"
+  },
+  {
+   "name": "Autolus release: FDA RMAT designation for obe-cel in SLE and lupus nephritis (Finviz copy; secondary source)",
+   "date": "2026.09.09",
+   "url": "https://finviz.com/news/390039/autolus-therapeutics-announces-fda-rmat-designation-granted-to-obe-cel-for-the-treatment-of-systemic-lupus-erythematosus-and-lupus-nephritis"
+  },
+  {
+   "name": "BioPharma Dive: Novartis and Bristol Myers pause autoimmune CAR-T trials",
+   "date": "2026.08.31",
+   "url": "https://www.biopharmadive.com/news/novartis-bristol-myers-autoimmune-cell-therapy-trial-halt/829218/"
+  },
+  {
+   "name": "BioPharma Dive: autoimmune cell therapy safety, read-across to Kyverna and Cabaletta",
+   "date": "2026.09.02",
+   "url": "https://www.biopharmadive.com/news/autoimmune-cell-therapy-safety-novartis-bristol-kyverna-cabaletta/829413/"
+  },
+  {
+   "name": "BioPharma Dive: Adicet gamma-delta cell therapy lupus results",
+   "date": "2026.09.28",
+   "url": "https://www.biopharmadive.com/news/adicet-gamma-delta-cell-therapy-lupus-study-results/831483/"
+  },
+  {
+   "name": "Healio: pooled CAR-T data in lupus at ACR 2026",
+   "date": "2026.11.19",
+   "url": "https://www.healio.com/news/rheumatology/20261118/pooled-car-tcell-data-show-extraordinary-improvement-in-lupus-disease-activity"
+  },
+  {
+   "name": "Lupus nephritis incidence and prevalence, Lupus Midwest Network (PMC10065880)",
+   "date": "2023.01.01",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10065880"
+  },
+  {
+   "name": "Furie et al., belimumab in lupus nephritis (BLISS-LN), N Engl J Med",
+   "date": "2020.09.17",
+   "url": "https://doi.org/10.1056/NEJMoa2001180"
+  },
+  {
+   "name": "Rovin et al., voclosporin in lupus nephritis (AURORA 1), Lancet",
+   "date": "2021.05.07",
+   "url": "https://doi.org/10.1016/S0140-6736(21)00578-X"
+  },
+  {
+   "name": "Roche release: FDA approval of Gazyva in lupus nephritis (REGENCY)",
+   "date": "2025.10.20",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-10-20.htm"
+  },
+  {
+   "name": "Aurinia 2025 results release (Lupkynis sales and 2026 guidance)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600620/000160062026000015/exhibit991_q42025earningsr.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06581198 (Novartis rapcabtagene autoleucel, SLE/LN Phase 2)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06581198"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07015983 (BMS CD19 NEX-T, Breakfree-SLE)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07015983"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06173518 (CATULUS)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06173518"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07139743 (BOBCAT)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07139743"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04795882 (MCARTY, AUTO8 in myeloma)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT04795882"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT02443831 (CARPALL, AUTO1/22)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT02443831"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05990751 (MAGNETO, AUTO6NG)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT05990751"
+  },
+  {
+   "name": "HRA research summary: ALARIC (AUTO8 in AL amyloidosis)",
+   "date": "2025.05.02",
+   "url": "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/alaric/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07053059 (MD Anderson obe-cel consolidation)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07053059"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07400029 (MSK obe-cel consolidation)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07400029"
+  },
+  {
+   "name": "KFF: FAQs on the Medicare drug price negotiation program",
+   "date": "2026.03.01",
+   "url": "https://www.kff.org/medicare/faqs-about-the-inflation-reduction-acts-medicare-drug-price-negotiation-program/"
+  },
+  {
+   "name": "Autolus Q3 2026 10-Q, balance sheet (R2): liabilities for future royalties and milestones, current $40.6M and non-current $252.7M",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/R2.htm"
+  },
+  {
+   "name": "Autolus Q3 2026 10-Q, segment note (R26): UK research tax credits inside other segment expenses",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/R26.htm"
+  },
+  {
+   "name": "Scottish Medicines Consortium advice: obecabtagene autoleucel (Aucatzyl), SMC2917, accepted for NHS Scotland with a patient access scheme",
+   "date": "2026.12.07",
+   "url": "https://scottishmedicines.org.uk/medicines-advice/obecabtagene-autoleucel-aucatzyl-full-smc2917/"
+  },
+  {
+   "name": "SEC order approving Nasdaq's change to its bid price compliance periods (SR-NASDAQ-2024-045), Federal Register",
+   "date": "2025.01.23",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-23/html/2025-01621.htm"
+  }
+ ],
+ "researchNotes": "Researched on 11 Dec 2026 from three fact files (finances; drugs, trials and regulation; market and competition) compiled that day from SEC filings and their XBRL note pages, company releases, ClinicalTrials.gov, the AUCATZYL label, PubMed, Gilead, Amgen, Aurinia and Roche reports and trade press; Finviz copies of company releases, the Quartr call summary, stockanalysis.com and other aggregators are secondary sources and are marked so. Model check (engine run on these inputs, valuation date 2026.9, commercial-stage discount rate 10.5%, tax 21%): AUCATZYL in adult leukaemia $204M, lupus nephritis -$51M, children's leukaemia +$1M; drugs $155M; less debt beyond cash of $119.9M ($368.3M of debt, of which $293.3M is owed to Blackstone and BioNTech out of future sales, against cash of $248.4M) = equity $35M; $0.13 per diluted share (-85% against $0.86); the market pays about $349M for the drugs. After costs $0.01 (-98.5%): the spending has a present value of $634M over 5.00 years against equity of $35M, so before any share sale the value is about -$599M, -$2.22 a share, and the printed figure comes only from adding the $670M raised in full with about 5,223M new shares counted at the model value; the value after costs is about nothing. Stress test -$0.13 (-115%), nothing dropped because both unapproved lines are staged Phase 3; stress test after costs $0.00 printed (about -$668M before any share sale). At the 11 Dec 2026 close of $0.8306: -84.6%, -98.4%, -115.1% and -99.9%. Profile: commercial_stage, by the README's definitions (9% for profitable commercial companies, 10.5% commercial-stage, 12% clinical-stage): Autolus sells an approved drug but loses money. Sensitivities (model value, then after costs where given): every approval certain $0.40 and $0.07 (the Price check's value if all approved). The price equals the model value at about $466M of adult peak sales and the value after costs at about $1,255M; the model value equals it at an adult margin of about 33.5%; the mean analyst target of $8.36 would need about $2,991M of adult peak sales; the Price check, which leads with the lupus nephritis line, needs about $1,617M of peak sales there. Adult peak $110M (half my figure): the equity is worth less than nothing (-$0.20); $150M -$0.08; $165M (today's rate) -$0.04; $240M $0.19; $260M (the first draft's) $0.25; $300M (William Blair) $0.37 and $0.06; $320M $0.43; $500M (the Jefferies-conference market figure) $0.96 and $0.28; $600M (Truist) $1.26 and $0.36. Adult margin 10% -$0.18; 14% -$0.01; 20% $0.26; 23% $0.39; 28% $0.62; each point is worth about 4 cents a share. Years to peak six or seven: $0.12 or $0.11; current sales of $150M: $0.12. Exclusivity two years shorter on every line (2034.9): $0.04. Lupus nephritis: approval 10%, 25% or 30% instead of 20%: $0.10, $0.14 or $0.16; certain $0.36; failing $0.07; peak $50M, $300M or $500M: $0.09, $0.22 or $0.31; cost $60M or $35M: $0.19 or $0.27; launch a year later (2031.5): $0.13; line left out, cost and value: $0.32 and $0.05; staged Phase 2: $0.22. Children: approval 55%: $0.12; line at zero: $0.06; peak $10M or $60M: $0.08 or $0.20. Both unapproved lines staged Phase 2 with their own spending by the rule ($168M a year, raise $670M): $0.22 and $0.02, stress test $0.12 and -$0.01 after costs. Liabilities counted through the margins instead (debt $75.0M, adult margin 9%, the others 25%, $28M of milestones on the adult line): $0.73 and $0.20, stress test $0.58 and $0.16; at half the carrying amount: $0.67 and $0.17; the notes at their $66.8M carrying amount: $0.16. The commercial checker's adult figures on the debt basis (240 and 23%, spending $165M a year, raise $620M): $0.48 and $0.06; the first draft's (260 and 28%; $168M, $570M): $0.81 and $0.13; the reviewer's two highs (320 and 23%; $133M, $410M): $0.80 and $0.13. Spending without stock compensation ($150M a year): after costs $0.02; the other readings of the rule ($147M to $170M a year, raises of $600M to $720M): $0.01 each; the first draft's block ($125M to 2032.0, raise $410M): -$0.02; no raise: -$2.22; raise $500M -$0.02, $800M $0.03; no costs and no raise: $0.13. Tranche 2 drawn (cash and debt each $25M higher, raise $645M): $0.13 and $0.01. Basic shares in place of diluted: $0.13. The choices that matter most: (1) the $293.3M of Blackstone and BioNTech liabilities are counted as debt at the balance-sheet amount and not through the margins, as the tracker does with other financings repaid out of a company's own sales; the other choice gives $0.73 a share and $0.20 after costs; (2) the 17% adult margin, before those shares of sales, which credits $7M to $15M a year of savings not yet in the reported figures; (3) peak sales of $220M in today's prices, below every published figure; (4) the two unapproved lines staged Phase 3, as the tracker usually stages a registrational trial that has started (Phase 2 would give $0.22 and a stress test of $0.12); (5) the spending by the README's rule for companies with drugs on the market, $161M a year to 2031.9, which stops there although the costs do not. Gaps that matter: the Blackstone cap and milestone sizes; the royalty rates; patent expiries for obe-cel (none disclosed; the exclusivity date is arithmetic); net price; US and UK sales split; the composition of product delivery cost (manufacturing overhead or clinical supply); R&D by programme; the revenue thresholds for Perceptive Tranches 3 and 4 and the revenue covenants; whether Tranche 2 has been drawn; the MD&A of the 10-K and 10-Q, which the finance researcher could not open; any Nasdaq deficiency notice (the rule itself is now taken from the SEC's order of January 2025); the thresholds of the notes' minimum-liquidity covenant; whether the Novartis and Bristol Myers autoimmune pauses have been lifted. I opened no further sources beyond the fact files except that attempt on the Nasdaq rulebook. Unresolved discrepancies: LUMINA's size and primary measure (10-K about 30 patients with two co-primary measures; registry 35 patients with complete renal response at month 6 alone; I follow the registry); the 10-K's 6,500 US adults with ALL against the American Cancer Society's 6,250 new cases of all ages (I follow the Society); Blackstone's holding (17,985,611 ADSs in the April 2026 resale S-3, 20,485,611 in the 13D/A of 10 Nov 2026); the Q3 deck dates CATULUS data to 2027 on one slide and 2028 on another (the release says the end of 2027). Programmes without a line: obe-cel in progressive multiple sclerosis (BOBCAT, NCT07139743, Phase 1, 24 patients, no results; first data moved from the end of 2026 to ECTRIMS in October 2027; no count of progressive patients or price basis in the files), valued at zero as KYTX values its own progressive MS programme, its cost in the spending; obe-cel in SLE without nephritis (CARLYSLE), covered only through the nephritis line; AUTO8 in AL amyloidosis (ALARIC, a UCL-sponsored Phase 1 funded by Autolus, four patients reported, ASH poster 12 Dec 2026) and in myeloma (MCARTY, NCT04795882); AUTO1/22 (CARPALL, NCT02443831) and AUTO6NG (MAGNETO, NCT05990751), UCL-sponsored and absent from the 2026 releases; AUTO9, preclinical; the MD Anderson and MSK consolidation trials, investigator-sponsored and not in the label. Their costs are in the spending. Other tracker records: KYTX values its own progressive MS programme at zero and has no lupus line (its nephritis trials were terminated); AUPH models Lupkynis at $550M peak, consistent with the 2026 guidance used here; ALLO cites Allogene's 10-K figure of about 330,000 US lupus cases, while Autolus's 10-K gives about 550,000 across the US, UK, Germany and other markets with 60% moderate to severe; I use neither directly and build the nephritis pool from the population study. No record for Tecartus, Blincyto or Kymriah exists. Share-price moves tied to events by date only (my inference): -17% on 12 Jan 2026 with preliminary 2025 sales and 2026 guidance of $120M to $135M; +22% on 3 Aug 2026 with the raised guidance and the Perceptive notes; +13% on 11 Aug 2026 with the Q2 results. Second check, 11 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a reviewer then decided on their proposals and added changes of his own. Changes: debt raised from $75.0M to $368.3M, because the $293.3M of liabilities for future royalties and milestones is now counted as debt at the balance-sheet amount, the tracker's way with financings repaid out of a company's own sales, and not through the margins; counted once, so the margins are now before the Blackstone and BioNTech shares: adult margin 20% to 17% (28% on the new basis, cut because cost of sales and product delivery together stayed at about $32M a quarter whatever the sales), lupus nephritis and children's margins 25% to 32% (the draft's 35% less 3 points for UCL), and the adult line's $28M Blackstone milestone removed, since it is inside the liability; adult peak sales cut from $260M to $220M, because the draft priced the peak at $520,000 with list increases in a model that is in today's prices (about 425 patients at $470,000 plus $20M in the UK); the lupus nephritis and children's lines staged Phase 3 in place of Phase 2, as the tracker usually stages a registrational trial that has started (base rates unchanged); lupus nephritis launch 2030 to 2030.5 (registry primary completion August 2028, filing about the second quarter of 2029, eight months of priority review) and its next-catalyst odds 55% to 50%, in the catalyst too, because the registry measures complete renal response at month 6; children's approval odds 55% to 65%, by the odds rule after a positive pivotal result; the Q4 results catalyst's odds 75% to 80%, to match the adult line, with a narrower test; spending from $125M a year to 2032.0 to $161M a year to 2031.9, by the README's rule for companies with drugs on the market (the five-year limit applies because the gap never closes), and the raise from $410M to $670M on a cash schedule along the same path. Corrected: the draft said the notes' interest was in the spending (it was not; the notes are at face in the debt); its $0.80 figure for the liabilities as debt counted the $28M milestone twice; it priced the adult peak with list increases; guidance was raised twice, not three times; the FELIX remission figure is at a median follow-up of 32.8 months, not about three years; CARLYSLE's 6 of 9 counts a response at any time after infusion, while LUMINA measures it at month 6; most of the share-price fall came before the Q3 results, not after; UK research tax credits are already inside the cost lines, not unvalued; the $140M to $150M a year of cash use was not the company's statement; the royalty share of sales is an estimate; Nurix's bexobrutideg is a Phase 3 line with a randomized trial; the Kymriah precedent is general knowledge, not in the research files; the Novartis Phase 2 trial in lupus is not confirmed paused; the minimum-liquidity covenant also depends on market capitalisation; and the Nasdaq count restarted after the $1.01 close of 30 Nov 2026. Grades and read: the odds checker proposed Unproven for the long-term assets and it was taken (single-arm approval, several weaknesses, like OMER, KYTX, CABA and IMMX); both checkers kept Early signal for the pipeline; the odds checker would have kept the read, but it is now Not cheap on closer look, because the model value itself is below the price. The first draft gave $1.44 a share (+68%), $0.40 after costs, $1.31 in the stress test and $0.27 after costs; the final inputs give $0.13 (-85%), $0.01, -$0.13 and $0.00. Not taken: lupus nephritis approval at 25% and cost at $60M (low and low-to-medium confidence on changes that raise the value; together $0.20); higher margins on the two smaller lines (30% and 35% on the draft's basis, low confidence; $0.16); raises of $350M and $435M, built on the draft's $125M a year (-$0.08 and -$0.04 after costs); keeping the adult line's $28M, which would count the milestone twice ($0.03); keeping the read Value trap risk, which the tracker uses only where the value after costs is above the price. New since the draft: the Scottish Medicines Consortium accepted AUCATZYL for NHS Scotland on 7 Dec 2026; the shares closed at $0.831 on 11 Dec 2026; nothing has been filed since the two Schedule 13G/As of 16 Nov 2026 (no deficiency notice, reverse split, Tranche 2 draw or share sale). Checked again when the changes were applied: the $293.3M on the balance sheet ($40.6M current, $252.7M non-current), the 15.8% imputed rate and the undisclosed cap (10-Q note; the note page as read gives the combined balance only, so the $248.2M and $45.1M split is the reviewer's figure); the third quarter's cost of sales ($17.9M), product delivery ($14.5M), commercial and medical affairs ($17.0M) and operating costs of $84.773M (segment table and income statement; the $0.917M of restructuring was not shown on either page as read), and the footnote that puts UK research tax credits in other segment expenses; the notes' $12.5M to $50M liquidity covenant tied to revenue and market capitalisation and Tranche 2 to 30 Jan 2027; the Scottish acceptance of 7 Dec 2026 for adults 18 and over with a patient access scheme; LUMINA on the registry (Phase 2, 35 patients, complete renal response at month 6, primary completion August 2028); the Nasdaq rule in the SEC's order of 17 Jan 2025; and the SEC's filing list for Autolus. Not re-checked: the Blackstone cap and the sizes of its sales milestones (not disclosed); what product delivery holds and where the UCL royalty is booked, so the 17% margin rests on a reading of three quarters of cost lines; the US and UK split of sales, patients treated and net price; the Perceptive revenue tests and market-capitalisation thresholds, and whether a delisting would be a default; which Nasdaq tier the depositary shares are on and the daily closes between 30 Nov and 10 Dec 2026; orphan exclusivity and any patent expiry for obe-cel; whether the Novartis and Bristol Myers pauses have been lifted; Tecartus's split between its two diseases; the source of the 21 of 22 responses in children; the ASH abstracts; the Nasdaq rulebook itself, which refused the request. For the owner, two choices are open. Counting the $293.3M through the margins instead would put the model value at $0.73 and the value after costs at $0.20. Staging the two unapproved lines Phase 2, as the tracker does for Verastem's registration-directed trials, would put the model value at $0.22 and the stress test at $0.12. Neither changes the read.",
+ "valueCase": {
+  "whyCheap": "The shares fell from a high close of $2.54 on 19 Aug 2026 to $1.52 at the end of October and $0.86 on 10 Dec; most of the fall came before the Q3 results of 10 Nov 2026, which showed sales falling from $45.7M to $41.2M and the multiple sclerosis readout slipping to October 2027. The market cap is $229M; add the $368.3M of debt and take off the $248.4M of cash and the market pays about $349M for the drugs. The model puts them at $155M (AUCATZYL in adult leukaemia $204M, lupus nephritis -$51M, children's leukaemia +$1M), which after the debt beyond cash leaves equity of $35M, $0.13 per diluted share, 85% below the price, before the costs the model does not charge. Those costs are about $634M in present value, so before any share sale the value is about -$599M; the $0.01 the script prints after costs comes only from adding the $670M raised in full, and the value after costs is about nothing. The 9 analysts' mean target of $8.36 would need about $2,991M of peak sales in adult leukaemia on this model.",
+  "marketFears": [
+   "Sales fell in Q3 2026 and may plateau in a small relapsed leukaemia market that earlier use of blinatumomab is shrinking",
+   "The product still loses money and the company loses about $55M a quarter",
+   "A raise at under $1 that multiplies the share count, with royalty holders and secured lenders ahead of the shares",
+   "Nasdaq's $1 minimum bid price and a possible reverse split",
+   "The EU launch is shelved",
+   "Autoimmune CAR-T safety after rivals' deaths, and in vivo rivals that need no apheresis"
+  ],
+  "closesGap": [
+   {
+    "event": "ASH oral on MRD deepening and the ALARIC poster (12 Dec 2026)",
+    "date": "2026-12-12"
+   },
+   {
+    "event": "Perceptive Tranche 2 drawn by 30 Jan 2027 (contract date)",
+    "date": "2027-01-30"
+   },
+   {
+    "event": "2026 results and 2027 guidance (estimated mid to late March 2027)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "Financing (my estimate, from the second half of 2027)",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "CATULUS Phase 2 data (guided end of 2027)",
+    "date": "2027-12-10"
+   },
+   {
+    "event": "LUMINA data in lupus nephritis (guided 2028; late 2028 is my estimate)",
+    "date": "2028-10-31"
+   }
+  ],
+  "trapRisks": [
+   "Sales stay near today's $165M: at that peak the equity is worth less than nothing on the model (-$0.04 a share).",
+   "The raise: about $670M before late 2031, about three times the market cap; the costs the model leaves out are about $634M in present value against equity of $35M, so before any share sale the value is about -$2.22 a share, and no sale price makes the sums add up for a buyer of new shares.",
+   "What is owed to Blackstone and BioNTech: $293.3M carried, $40.6M of it due within a year, with the cap and the milestone sizes not disclosed; counted through the margins instead, the model value is $0.73 and $0.20 after costs.",
+   "Secured notes of $75M are due in July 2031, with a minimum-liquidity covenant of $12.5M to $50M that depends on revenue and on market capitalisation (thresholds not given), so a lower share price can raise the cash the company must hold, and revenue tests whose levels are not disclosed.",
+   "A US patent held by another party is asserted against obe-cel.",
+   "Costs run on after late 2031, still about $161M to $201M a year on the model's sales, which nothing in the model charges; and Nasdaq's $1.00 minimum bid: a notice could come from about mid-January 2027 at the earliest, and a company that did a reverse split in the prior year gets no cure period."
+  ],
+  "financing": "Cash and securities $248.4M at 30 Sep 2026; $75M of senior secured notes due July 2031; $25M more available until 30 Jan 2027 and two $75M tranches tied to revenue targets. Operating cash use was $108.9M in nine months after $29.1M of UK research tax credits. The company guides cash, with $100M from Perceptive, to last into Q2 2028 and expects operating costs to fall by about $15M a year from 2027. A $150M shelf has been effective since May 2026; no at-the-market programme was found and no shares were sold in 2025 or 2026. The company also owes $293.3M out of future sales to Blackstone and BioNTech ($40.6M within a year), and its operating loss was about $170M a year at the third quarter's rate. On my inputs about $670M must be raised before late 2031 (schedule in the spending basis); cash falls below $50M, the top of the notes' liquidity covenant, in the fourth quarter of 2027 without Tranche 2. The model value is below the price, so the new shares are counted at the model value of $0.13: about 5,223M shares, 19 times today's diluted count. BioNTech, a holder of more than 10%, has options on further programmes but no obligation to fund.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $35M, or $0.13 per diluted share (270.35M shares), against the $0.86 price, a gap of -85%. The drugs are worth $155M (AUCATZYL in adult leukaemia $204M, lupus nephritis -$51M, children's leukaemia +$1M), and the debt is $368.3M, of which $293.3M is what Blackstone and BioNTech are owed out of future obe-cel sales, counted as debt at the balance-sheet amount as the tracker does with other financings repaid out of a company's own sales, with the margins before those payments. The costs the model leaves out are about $634M in present value against that equity, so before any share sale the value is about -$599M, -$2.22 a share; the $0.01 the script prints after costs comes from adding the $670M raised in full and counting the new shares at the model value, and no sale price makes those sums add up for a buyer of new shares: the value after costs is about nothing. Even with no costs at all the value would be the model's $0.13. The stress test drops nothing, because both unapproved lines are staged Phase 3: it cuts the adult line's value by a quarter (to $153M) and the two other lines' odds by a third and sales value by a quarter with their cost kept (-$59M and -$8M), so the drugs are worth $86M against $119.9M of debt beyond cash and the result is -$0.13 a share, and about nothing after costs ($0.00 printed; about -$668M before any share sale). Neither the model value nor the value after costs survives it; with the two lines staged Phase 2 as first drafted the stress test would be $0.12. Every approval certain gives $0.40, so no trial result closes the gap. The value after costs reaches the price only at about $1,255M of adult peak sales, 5.7 times the $220M modelled and more than twice every US adult who relapses at $470,000 a patient. Counting the liabilities through the margins instead gives $0.73 and $0.20 after costs. The read is Not cheap on closer look because the price already pays $349M for drugs the model puts at $155M, and the costs and the raise leave nothing."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "AUCATZYL (obecabtagene autoleucel), CD19 CAR-T, adult relapsed or refractory B-cell ALL",
+  "reason": "AUCATZYL is an approved product that Autolus sells itself and that has overtaken Tecartus in the US, with US exclusivity by arithmetic to November 2036. But it was approved on a single-arm trial, with no controlled comparison against blinatumomab, inotuzumab or Tecartus, and it has several weaknesses, not one: a small and possibly shrinking market (about $220M at peak on this record's estimate; sales fell in the third quarter); costs the product does not yet cover; $293.3M owed out of its sales to Blackstone and BioNTech, and a royalty to UCL; no EU launch; no disclosed patent expiry and other parties' US patents that may cover it. The second leg, lupus nephritis, rests on 9 patients of open-label evidence. Graded Unproven: the value rests on an asset without controlled proof, as with the tracker's other drugs approved or filed on single-arm data, and the asset does not carry the company.",
+  "exclusivityThrough": "2036",
+  "threats": [
+   "Earlier use of blinatumomab and inotuzumab shrinks the relapsed adult pool",
+   "In vivo and off-the-shelf CD19 CAR-Ts reach leukaemia and lupus without apheresis",
+   "Other parties' US patents, expiring up to 2038, asserted against obe-cel"
+  ],
+  "checked": true,
+  "_checkNote": "The second check moved the grade from Solid to Unproven, as the odds checker proposed: AUCATZYL was approved on a single-arm trial and has several weaknesses rather than one, and the tracker grades the like cases Unproven (OMER, KYTX, CABA, IMMX). The first draft had called Solid a close call. The reason now gives the $220M peak and the $293.3M owed out of sales."
+ },
+ "spending": {
+  "date": "2026-12-11",
+  "checked": true,
+  "annualUSDm": 161,
+  "annualBasis": "The README's rule for companies with drugs on the market: the gap between what the model credits and what the company spends, followed along the model's sales. Third quarter of 2026: revenue $41.2M and operating costs $84.773M, $83.856M without $0.917M of restructuring; at an annual rate, revenue $165.0M, costs $335.4M, an operating loss of $170.5M (stock compensation of about $10.9M a year counted). The model credits $16.8M of profit at today's sales ($165M at 17% and the engine's 60% step for 2026) and charges $31.7M of development over the next twelve months (lupus nephritis $80M over 3.6 years, children's leukaemia $20M over 2.1 years, both in full). Gap today: 16.8 - 31.7 + 170.5 = $155.6M. Followed along the model's sales, each added dollar of sales costing 15 cents (cost of sales and delivery did not move with sales over three quarters, so most of them is fixed): with the rest of the cost base flat the gap is 156, 155, 148, 145, 150 and 161 in 2026 to 2031, $596M in present value; with it growing 3% a year, 156, 160, 162, 167, 181 and 201, $674M. Midpoint $635M, which is $161M a year for five years. Other readings: added sales costing the reported 43.5%, 170; costing nothing, 157; half the guided $15M cut still to come, 154; all of it, 147; without stock compensation, 150 (after costs $0.02). Counted once: the interest on the notes is not here (the notes are in the debt at face); payments to Blackstone and BioNTech are not here (in the debt); UK research tax credits are already inside the cost lines (10-Q segment note). Check against what the company spends: the model's own charges at today's sales (product costs of $148M implied by the credited profit, development of $31.7M) and today's gap of $155.6M add up to the $335.4M the company spends. The first draft's figure, $125M, assumed the product's own costs would fall to fit the margin by 2029; three quarters of flat costs say otherwise.",
+  "untilYear": 2031.9,
+  "untilBasis": "The rule charges the cost until the gap closes or to the end of the largest marketed drug's exclusivity, five years at most. The gap does not close on the model's sales, so the limit applies: 2031.9. The notes' repayment in July 2031 falls inside. The costs do not stop then: the gap is still about $161M to $201M a year, and nothing in the model charges it.",
+  "raiseUSDm": 670,
+  "raiseBasis": "A cash schedule on the same path from $248.4M at 30 Sep 2026, USD M: the operating result, plus stock compensation ($10.9M a year) and depreciation and amortisation ($11.6M), less capital spending ($6.5M), cash interest on the notes ($7.9M), payments to Blackstone and BioNTech (the $40.6M due within a year, then about 8.4% of the model's sales, the rate the payments of 2026 imply, an estimate because the rates are not disclosed) and the $75M of notes in July 2031. Cost base flat: cash 198 at the end of 2026, 9 at the end of 2027, then -146, -287, -421 and -617 at 2031.9. Growing 3% a year: 198, 4, -165, -328, -493 and -725. Midpoint $671M, rounded to $670M. Not counted: Tranche 2 ($25M at the company's option to 30 Jan 2027; drawn, it adds $25M to cash and to debt and takes $25M off the raise), Tranches 3 and 4 (revenue targets not disclosed), interest income, working capital, any BioNTech payment. Cash falls below $50M, the top of the notes' liquidity covenant, in the fourth quarter of 2027, about a quarter sooner than the company's 'into Q2 2028', which counts Tranche 2 and assumes higher sales and gross margin. The model value is below the price, so the new shares are counted at the model value of $0.13: about 5,223M shares, 19 times today's diluted count. Before any share sale the equity value less the spending is about -$599M (-$2.22 a share); the value after costs the script prints, $0.01, comes from adding the $670M in full, and the value after costs is about nothing.",
+  "_checkNote": "The second check replaced the first draft's build-up ($125M a year to 2032.0, raise $410M) with the README's rule for companies with drugs on the market, which neither the draft nor the two first checkers had applied: $161M a year to 2031.9, the five-year limit, and a $670M raise from a cash schedule on the same path. The draft's figure assumed the product's own costs would shrink to fit its margin by 2029, which three quarters of flat costs do not support. Interest on the notes and payments to Blackstone and BioNTech are out of the spending because both are in the debt, and the UK tax credits were found already inside the cost lines."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-11",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "obe-cel-lupus-nephritis",
+  "drug": "obecabtagene autoleucel (obe-cel)",
+  "indication": "Severe refractory SLE with active lupus nephritis",
+  "evidence": "CARLYSLE, an open-label Phase 1 in 15 patients: complete renal response at any time after infusion in 6 of 9 (66.7%) with nephritis followed six months or more (the pivotal trial measures it at month 6) and DORIS remission in all followed that long, with no ICANS, IEC-HS or severe CRS.",
+  "vsStandard": "No controlled trial. In their randomized trials in less refractory patients, belimumab, voclosporin and obinutuzumab reached complete renal response in 30%, 41% and 46.4% against 20%, 23% and 33.1%. Across trials obe-cel's 6 of 9 is higher, on 9 patients with different timing and definitions; Adicet's allogeneic product reported 50% at 12 months.",
+  "mechanism": "B-cell depletion is validated in lupus nephritis by obinutuzumab's approval, but no CAR-T is approved in any autoimmune disease.",
+  "path": "LUMINA, a single-arm 35-patient pivotal Phase 2, is enrolling after what the company calls alignment with the FDA on a potential registrational path; RMAT designation; data in 2028. The agreed endpoint and whether one single-arm trial suffices are not published.",
+  "risk": "The FDA may require a randomized trial; class safety after Novartis's IEC-HS deaths; in vivo rivals.",
+  "provesIt": {
+   "event": "LUMINA data (guided 2028; late 2028 on the registry dates)",
+   "date": "2028-10-31"
+  },
+  "_checkNote": "Kept at Early signal by both checkers and the review: nine patients, open label, and the design the FDA agreed to is not published. The evidence now says that the 6 of 9 counts a complete renal response at any time after infusion, while LUMINA measures it at month 6. Staging the line Phase 3 in the model does not change the grade."
+ }
+}

@@ -386,7 +386,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/autl/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 58,
     "picked": false,
@@ -645,7 +645,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/rnac/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 59,
     "picked": false,
@@ -856,7 +856,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/caba/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 34,
     "picked": false,
@@ -6460,7 +6460,7 @@ window.BT.value = {
      "url": "https://app.artemis.xyz"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 14,
     "picked": false,

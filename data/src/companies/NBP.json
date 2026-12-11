@@ -1,0 +1,892 @@
+{
+ "ticker": "NBP",
+ "name": "NovaBridge Biosciences",
+ "exchange": "Nasdaq",
+ "hq": "Rockville, Maryland",
+ "website": "https://www.novabridge.com",
+ "status": "independent",
+ "statusNote": "No acquisition, tender offer, strategic review or activist found (EDGAR index checked 11 Dec 2026: no 6-K after 28 Oct 2026). Formerly I-Mab; renamed NovaBridge on 29 Oct 2025. A Cayman Islands company and foreign private issuer that files a 20-F and reports twice a year; its American depositary shares (10 ADSs = 23 ordinary shares) trade on Nasdaq. Largest holders (March 2026): Everest Medicines 16.0%, CBC Group entities 11.5%, T Investment 7.1%; Hillhouse filed an exit 13D/A on 5 Nov 2026 at 4.9%. Everest's 13D reserves the right to propose a merger or asset sale. The filings call the Hong Kong listing previously proposed and do not say it was withdrawn; $5.0M of its costs were expensed in the first half of 2026, $3.8M of that a write-off of fees deferred at the end of 2025, so that it has been abandoned is my inference. New chief executive from 1 Jul 2026 and new chief financial officer from 2 Nov 2026; Deloitte replaced PwC as auditor in June 2026, and the filing reports no disagreements; material weaknesses in IT general controls at the end of 2025 and 2024 are reported separately. The 2026 annual meeting (8 Sep 2026) had one resolution, the removal of a director, which passed with 107.9M votes for and 13.3M against (who proposed it was not read); no reverse split, change in the ADS ratio or new share authority was proposed. The ADS closed below $1.00 on 15 trading days in a row from 5 to 25 Nov 2026 (low $0.79 on 16 Nov), at or above $1.00 on the seven trading days from 27 Nov to 7 Dec, and below it again from 8 Dec ($0.93 on 10 Dec, $0.91 on 11 Dec); no deficiency notice has been filed. Two Forms 4 (filed 3 and 8 Dec 2026) show officers selling 1,506 and 11,607 ADSs at about $1.04 and $1.03, the larger to cover tax on vesting share units; the other Forms 4 and the Form 144 were not read.",
+ "profile": "clinical_stage",
+ "oneLiner": "NovaBridge co-develops givastomig, a Claudin 18.2 x 4-1BB bispecific antibody, with ABL Bio for first-line gastric cancer (single-arm Phase 1b, randomised Phase 2 running, Phase 3 planned), and holds 58% of Visara, which has an eye drug for wet macular degeneration in Phase 2b.",
+ "whyOnList": "Found by the Candidates tab's registry sweep for givastomig and researched in full on 11 Dec 2026. At $0.93 an ADS the market value is $108M, about $41M below pro forma cash net of debt ($148.8M) and $58M below it with the $17.5M of other assets, so the market pays nothing for the drugs. On the model neither drug line is worth its remaining cost at these odds (givastomig -$5.0M, VIS-101 -$34.3M), and the shares are worth $1.07 a diluted ADS (+15%), all of it balance sheet; after the overhead and the $490M raise a Phase 3 and a launch need it is $0.41 (-56%). The gap is the spending: the cash is worth more than the price only if it is not spent.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Ophthalmology"
+ ],
+ "market": {
+  "price": 0.93,
+  "priceDate": "2026-12-10",
+  "marketCapUSDm": 107.9,
+  "sharesBasicM": 116.0,
+  "sharesDilutedM": 118.74,
+  "sharesNote": "All counts are in ADSs (10 ADSs = 23 ordinary shares; the $0.93 price is per ADS, $0.4043 an ordinary share). Basic: 266,798,199 ordinary shares outstanding at 30 Jun 2026 (270,740,388 issued less 3,942,189 in treasury; H1 2026 balance sheet; there is no quarterly cover page because the company files a 20-F) / 2.3 = 115,999,217 ADSs, about 116.0M; no share issue is reported since June; the annual meeting counted 270,740,383 shares at 27 Jul 2026, the June issued count; sales under the at-the-market programme after June would only show in the next report. The 20-F cover gave 265,377,891 at 31 Dec 2025 and the 20-F/A 265,991,561 at 24 Mar 2026; Hillhouse's 13D/A uses 270,740,383 at 27 Jul 2026, which matches the issued count including treasury shares. $0.93 x 116.0M = $107.9M. No warrants, pre-funded warrants or convertibles. Diluted: plus 6,299,535 unvested restricted units in full (2,738,928 ADSs) = 118.74M. Options add nothing at $0.93: 34,384,145 options at a weighted average exercise price of $1.35 an ordinary share ($3.105 an ADS; the exercisable 4,838,206 at $1.43), and 24,984,053 of them vest only on share-price hurdles that are not quantified; no table by exercise price is given, and even the options exercised in 2026 were at $0.58, above $0.4043. At the mean analyst target of $8.67 ($3.77 an ordinary share) the options add 34,384,145 x (1 - 1.35/3.77) = about 22.07M ordinary shares, about 9.6M ADSs, so the count is about 128.3M. Not counted: about 10.5M ordinary shares still available under the 2025 plan and 11.96M under the 2026 plan (with a 3% yearly increase from 2027), and Visara's own 2.7M-share staff pool, which dilutes at the subsidiary.",
+  "cashUSDm": 156.8,
+  "cashDate": "2026-06-30",
+  "cashNote": "Reported at 30 Jun 2026 (H1 2026 balance sheet): cash and equivalents $190.6M plus short-term investments $0.2M = $190.8M; no restricted cash and no debt securities. Of the cash, $25.2M sits in Visara, 42% of which belongs in effect to its minority holder (taken off under other assets, not here). Pro forma: less $7.0M of upfront and near-term payments Visara owes for the VIS-102 licence of 13 Oct 2026 = $183.8M; less about $27M probably spent from 1 Jul to the valuation date (late November 2026) at the first-half rate (operating cash use $32.9M plus capital spending $1.0M in six months, about $5.65M a month for about 4.8 months) = $156.8M. The second step is my estimate: the company reports only twice a year, the gap to the balance sheet is five months, and the model charges spending and development only from the valuation date, so without it about $0.23 a share of cash already spent would be counted. The $25.1M stake in TJ Biopharma is not cash (see other assets). The company's own figure of $215.9M includes that stake. The tracker's other records take cash at the balance sheet and adjust only for later financings and large payments (ANL, also on a June balance sheet, takes nothing off); this record also takes off the spending since June, so it is harsher than they are by about $0.23 a share. On the usual basis (cash $183.8M, and a $460M raise from the same cash schedule) the model value is $1.30 (+39.5%), the value after costs $0.43, the stress test $1.63 and the stress test after costs $0.29. Of the first half's $33.9M outflow, $5.7M was working capital (prepayments up $4.3M, payables down $1.4M; H1 discussion), so the $27M estimate may be about $5M too high.",
+  "debtUSDm": 8.0,
+  "debtNote": "No borrowings, notes, royalty financing or equipment loans (H1 2026 statements). Counted as debt: the $7.5M refundable deposit received in cash from TJ Biopharma under the September 2025 agreement to sell NovaBridge's TJ Biopharma preferred shares, which must be repaid if the sale fails and otherwise is part of the price, so it is set against the stake once here (the stake is in other assets at its full carrying value); and the $0.5M current portion of the fixed Bridge Health instalments (seller financing). Leases ($4.5M) are left out by the tracker's definition. Not on the balance sheet: Bridge Health milestones up to $3.875M (in givastomig's remaining cost) and the VIS-101 milestones of up to $115M for development (all in VIS-101's remaining cost before approval, at NovaBridge's 58%: the harshest reading, since such payments usually fall in part on approvals and the triggers are not disclosed; with half of them due only on approval, a remaining cost of about $110M, the model value is $1.15 a share, with all due only on approval, about $89M, $1.24, and with none counted, $65M, $1.33) and $360M on sales (in VIS-101's margin); VIS-102's further milestones of up to $104M (not modelled; VIS-102 has no line).",
+  "quarterlyOpexUSDm": 20.4,
+  "runwayGuidance": "20-F (7 Apr 2026): cash of $210.8M expected to fund working capital and capital spending into the fourth quarter of 2028. H1 2026 release (20 Aug 2026): cash sufficient to fund the portfolio through several milestones including givastomig's planned Phase 3 interim readout in 2028; the H1 MD&A says at least the next 12 months and that the company will need to raise more capital. The H1 2026 report has no going-concern or substantial-doubt statement. No spending guidance for 2026 or 2027. Operating cash use was $32.9M in the first half of 2026 (after $5.1M of ABL Bio reimbursements and $2.3M of interest income), against $7.8M a year earlier; costs in the half were $40.7M (R&D $14.3M, administrative $26.4M including $5.0M of costs for the dropped Hong Kong listing, of which $3.8M was a write-off of fees deferred at the end of 2025 and probably did not use cash in 2026, my inference).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 8.67,
+  "analystRatingSummary": "3 analysts on stockanalysis.com (targets updated 30 Oct 2026): consensus Strong Buy, mean target $8.67, median $9.00, range $8 to $9. Other aggregators show $8.33 from six analysts and $8.25 (search summaries, secondary). Named (secondary): H.C. Wainwright $9 (raised from $7, February 2026); BTIG $9 (January 2026). No analyst peak-sales figure for any NovaBridge drug was found."
+ },
+ "otherAssetsUSDm": 17.5,
+ "otherAssetsNote": "Counted: about 9.0% of TJ Biopharma (Hangzhou) in Series C preferred shares, carried at $25.1M fair value (level 3, option-pricing model) at 30 Jun 2026, less the minority's share of Visara's cash, 42% x ($25.2M - $7.0M for VIS-102) = $7.6M, which consolidated cash includes but NovaBridge does not own: $25.1M - $7.6M = $17.5M. The stake's value is supported by a sale of about 3.2% in January 2026 for $13.2M (which would value 9.0% at about $37M) and by the pending sale for which TJ Biopharma has paid the $7.5M deposit counted as debt; I take the lower carrying value because the stake is unlisted and the pending price is not disclosed. Not counted, because no amount can be dated or weighted: up to $80M of contingent consideration from the 2024 Greater China divestiture (regulatory and sales milestones and royalties); a right of first negotiation outside Greater China on three future TJ Biopharma drugs; uliledlimab (CD73 antibody, NovaBridge development paused since January 2025; TJ Biopharma's China Phase 2 data were due in 2026 and have not appeared), whose rights outside China NovaBridge holds; ragistomig (PD-L1 x 4-1BB, 50/50 with ABL Bio, which runs a Phase 1 that moved to dosing every six weeks after liver-enzyme rises in 35.5% on two-weekly dosing, per secondary press; no funded path to a pivotal trial disclosed); lemzoparlimab (inactive); VIS-102 (rhNGF eye drop for neurotrophic keratitis, licensed by Visara in October 2026 for $7.0M upfront and near-term and up to $104M of milestones with single-digit royalties; only the licensor's China Phase 1b, 50% complete healing against 14% on vehicle at week 4 without denominators; no Visara trial yet, so it has no line and its cost is in the spending); VIS-103 (an option on an eye-surface cancer drug, terms not found); and givastomig in biliary tract, pancreatic, double-low gastric and neoadjuvant use (Phase 1b cohorts without results or investigator studies; costs in the spending). Tax: US federal losses of $155.1M (indefinite), state losses of $107.8M, non-US losses of $40.4M and $4.5M of US R&D credits at 31 Dec 2025, under a full valuation allowance; the tracker taxes every drug's profit at 21% and does not value tax losses, as in the RIGL and ZVRA records, so they are unvalued upside. AffaMed's redeemable Series A in Visara carries a liquidation preference that is not quantified and could take more than 42% of Visara's value in a sale.",
+ "thesis": {
+  "bull": [
+   "Givastomig with nivolumab and chemotherapy produced responses in 79% (23 of 29) at the chosen dose and a median of 16.9 months without progression in a single-arm first-line cohort, against 60% and 8.3 months for nivolumab with chemotherapy in CheckMate 649 and 8.2 to 10.6 months for zolbetuximab with chemotherapy.",
+   "It responded in Claudin 18.2 low expressers (75%, 9 of 12, at 1% to 74% of cells), whom zolbetuximab's label does not reach, and the company reports FDA alignment on a registrational protocol and on potential accelerated approval on response rate, with Fast Track and orphan designation.",
+   "The 4-1BB signal is tied to Claudin 18.2 on the tumour: grade 3 liver enzyme rises occurred in 1%, unlike earlier 4-1BB agonists.",
+   "Pro forma cash of about $157M against a market value of $108M, no borrowings, and a $25.1M stake in TJ Biopharma, with randomised Phase 2 data guided for the second half of 2027.",
+   "VIS-101 blocks the same two targets as Vabysmo, a drug selling about CHF 4.1B a year, and is in a masked Phase 2b against aflibercept sponsored by its Asian partner."
+  ],
+  "bear": [
+   "All givastomig efficacy is single-arm and open-label, the 79% mixes confirmed and unconfirmed responses, and the drug's own contribution over nivolumab and chemotherapy has not been tested; the randomised Phase 2's registry completion is March 2030.",
+   "26% stopped givastomig for a side effect, 48% stopped some drug, and 39% had gastritis at the chosen dose.",
+   "The Phase 3, put as early as the end of 2026 in the August 2026 deck, is not registered and has no date in the 25 Oct 2026 release, and about fifteen Claudin 18.2 Phase 3 trials are running, including Astellas's zolbetuximab with pembrolizumab in the same PD-L1-positive group and a 2,130-patient AstraZeneca trial.",
+   "NovaBridge keeps only half of givastomig and 58% of Visara, pays half of a Phase 3 and most of a $43M-a-year administrative cost, and would on this model need about $490M more before a launch, about 527M new ADSs, about four and a half times today's count and market value.",
+   "The ADS has closed under Nasdaq's $1 minimum bid again since 8 Dec 2026, after seven closes at or above it, a large holder exited in November 2026, and the chief executive, chief financial officer and auditor all changed in 2026."
+  ],
+  "keyDebate": "Is givastomig's single-arm result a real step beyond nivolumab and chemotherapy that a partner will pay to take into Phase 3, or a small-cohort figure that a randomised trial will shrink? The model's value is all balance sheet: at these odds neither drug line is worth its remaining cost (givastomig is above zero only at approval odds of about 23% or more, against the 20% modelled), and the cash is spent long before any launch unless a partner pays for the Phase 3."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Year-end 2026 in the August 2026 deck; no date in the 25 Oct 2026 release; by mid-2027 is my estimate",
+   "certainty": "estimated",
+   "event": "Start of the registrational Phase 3 of givastomig with nivolumab and chemotherapy in first-line Claudin 18.2- and PD-L1-positive gastric cancer (not registered at 11 Dec 2026; the release of 25 Oct 2026 gives no start date, size or endpoints and says only that planning is in progress and that the FDA is aligned on a global registrational protocol)",
+   "assetId": "givastomig-1l-cldn18-2-gastric",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "A registry entry with a randomised design against nivolumab and chemotherapy, response rate for accelerated approval and survival endpoints, a size the company can fund or a partner paying for it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357817/nbp-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Guided for 2026 by the 20-F; not yet seen (my window)",
+   "certainty": "estimated",
+   "event": "TJ Biopharma's randomised China Phase 2 data for uliledlimab (CD73 antibody) in lung cancer, which decide whether NovaBridge restarts its own development outside China",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "A clear progression-free survival gain over the checkpoint inhibitor alone in CD73-high patients, and a partner for rights outside China.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778016/000177801626000002/nbp-20251231.htm"
+  },
+  {
+   "date": "2027-01-22",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "From about 22 Jan 2027 at the earliest (30 business days from 8 Dec 2026, my count on closing prices; the rule uses the closing bid)",
+   "certainty": "estimated",
+   "event": "Possible Nasdaq notice of a minimum bid price deficiency (30 consecutive business days below $1.00 under Rule 5810(c)(3)(A); seven closes at or above $1.00 from 27 Nov to 7 Dec 2026 reset the count, which began again on 8 Dec; if every close stays under $1.00 the thirtieth business day is 21 Jan 2027). After a notice the company has 180 calendar days and cures the deficiency with ten business days in a row at $1.00 or more; a second 180 days is open only to a company on, or moving to, the Nasdaq Capital Market, and a company that carried out a reverse split in the prior year gets no cure period. The price feed labels the ADS as Nasdaq Global Market (not checked at Nasdaq). An earlier deficiency was cured on 11 Jun 2025 (20-F, not re-opened)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "The ADS closes at $1.00 or more for ten business days in a row, so no notice or an early cure.",
+   "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2025-01-23/html/2025-01621.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; the company says talks are in progress)",
+   "certainty": "estimated",
+   "event": "Financing or a partnership for givastomig or Visara (the August 2026 deck says financing and partnership discussions are in progress for both)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A partner pays cash up front and a share of the Phase 3 for givastomig rights outside the US, or Visara raises outside money for the VIS-101 Phase 3 without NovaBridge's cash.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357817/nbp-ex99_1.htm"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "About mid-April 2027 (estimated from the 2026 filing date)",
+   "certainty": "estimated",
+   "event": "Form 20-F and 2026 results: the first balance sheet since June 2026, runway and the Phase 3 status",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Cash of about $150M or more at year-end, runway still into late 2028 with the Phase 3 running, and administrative cost falling from the first-half rate.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526145700/nbp-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; quarter not given)",
+   "certainty": "guided",
+   "event": "GIVA-2 randomised Phase 2 completes enrolment (180 patients)",
+   "assetId": "givastomig-1l-cldn18-2-gastric",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Enrolment complete by mid-2027 with the 8 mg/kg arm confirmed, keeping data in the second half of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357817/nbp-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (first half per the 20-F, second half per the August 2026 deck)",
+   "certainty": "guided",
+   "event": "Start of the global Phase 3 of VIS-101 in wet macular degeneration (US and China)",
+   "assetId": "vis-101-wet-amd",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "A single global trial agreed with regulators, financed at Visara by outside money or a partner.",
+   "sourceUrl": "https://finviz.com/news/424494/visara-announces-first-patient-dosed-in-ascend-phase-2b-trial-of-vis-101-in-wet-amd"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (company plan table; not guided in a release)",
+   "certainty": "estimated",
+   "event": "Start of a pivotal trial of givastomig in first-line biliary tract cancer (Phase 1b cohort results are guided only for 2028)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "Started only with early cohort data supporting it and with funding that does not shorten the gastric cancer runway.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357817/nbp-ex99_1.htm"
+  },
+  {
+   "date": "2027-08-20",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Late August 2027 (estimated from 20 Aug 2026)",
+   "certainty": "estimated",
+   "event": "First-half 2027 results: cash and spending with the Phase 3 running",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Operating cash use of about $65M or less for the half and the runway statement kept.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357819/nbp-ex99_1.htm"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided; the registry's primary completion is March 2030)",
+   "certainty": "guided",
+   "event": "GIVA-2 randomised Phase 2, first data: givastomig with nivolumab and chemotherapy against nivolumab and chemotherapy (an early look, probably response rate; the primary analysis of progression-free survival by central review comes later, registry primary completion March 2030)",
+   "assetId": "givastomig-1l-cldn18-2-gastric",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Confirmed response clearly above the control arm (the control should be near CheckMate 649's 60%), an early progression-free survival trend in the same direction, and givastomig discontinuation for side effects under 20%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357817/nbp-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "givastomig-1l-cldn18-2-gastric",
+   "drug": "givastomig",
+   "brand": "none yet",
+   "codes": "ABL111, TJ033721, TJ-CD4B",
+   "indication": "First-line HER2-negative, Claudin 18.2-positive, PD-L1-positive (CPS 1 or more) advanced gastric, gastroesophageal junction and esophageal adenocarcinoma, with nivolumab and chemotherapy",
+   "modality": "bispecific antibody",
+   "target": "Claudin 18.2 and 4-1BB (CD137)",
+   "mechanism": "A bispecific antibody: an anti-Claudin 18.2 antibody with its Fc disabled, carrying a 4-1BB-binding fragment at each end. It binds Claudin 18.2 on gastric tumour cells and switches on the 4-1BB co-stimulatory receptor of T cells only there, so the 4-1BB signal is meant to stay in the tumour rather than reach the liver, where free 4-1BB agonists have caused damage. Zolbetuximab, the approved Claudin 18.2 antibody, works instead by antibody effector functions. Given intravenously every two weeks (8 mg/kg, the dose chosen in October 2026) on top of nivolumab and chemotherapy.",
+   "stage": "Phase 2",
+   "stageDetail": "A randomised Phase 2 (GIVA-2, NCT07432295; 180 patients; two givastomig doses with nivolumab and chemotherapy against nivolumab and chemotherapy; primary endpoint progression-free survival by blinded central review) has been recruiting since February 2026; the company guides its data to the second half of 2027 and enrolment to be complete in 2027, while the registry gives primary completion in March 2030. The single-arm Phase 1b (NCT04900818) continues, with cohorts in biliary tract and pancreatic cancer. The registrational Phase 3 (givastomig, nivolumab and chemotherapy against nivolumab and chemotherapy, per the August 2026 deck) was guided to start as early as the fourth quarter of 2026 (March and June 2026) and then as early as year-end 2026 (August 2026); the release of 25 Oct 2026 gives no start date, size or endpoints and says only that planning is in progress; at 11 Dec 2026 it is neither on ClinicalTrials.gov nor announced, and its size is not disclosed. The stage is therefore taken as Phase 2. After a Type B meeting the company said in March 2026 that it had secured FDA alignment on the drug's potential eligibility for accelerated approval on response rate in this population, and in October 2026 FDA alignment on a global registrational protocol; these are the company's words, not a published agreed design. A Phase 3 interim analysis of progression-free survival is shown for June 2028 in the August 2026 deck, which assumed a year-end 2026 start.",
+   "designations": "Fast Track (June 2026) for givastomig with nivolumab and chemotherapy in previously untreated HER2-negative, Claudin 18.2-positive and PD-L1-positive advanced gastroesophageal adenocarcinoma; US orphan drug designation for gastric cancer including the gastroesophageal junction (announced March 2022). No breakthrough therapy designation found.",
+   "rights": "Co-developed with ABL Bio under a July 2018 collaboration (seven amendments to May 2024): worldwide rights outside Greater China and South Korea are split 50/50 and NovaBridge is the lead party. Greater China rights went to TJ Biopharma (Hangzhou) with the April 2024 divestiture; ABL Bio holds South Korea. The filings disclose no upfront, milestone, royalty or profit-share terms between NovaBridge and ABL Bio; ABL Bio reimbursed $5.9M of costs in 2025 and $5.1M in the first half of 2026, booked as a reduction of R&D. The Bridge Health acquisition (October 2025) brought rights to bispecific uses of the Claudin 18.2 parent antibody: $1.2M of fixed instalments through 2027 and up to $3.875M of development and regulatory milestones are owed to its sellers. Bristol Myers Squibb supplies nivolumab free for the Phase 1 under a June 2024 agreement with royalty-free cross-licences; whether it will supply the Phase 3 is not disclosed. The company says it is exploring global partnerships for givastomig and that financing and partnership talks are in progress.",
+   "econType": "mixed",
+   "netMarginPct": 21,
+   "econNote": "My estimate. NovaBridge keeps half of the profit and pays half of the cost outside Greater China and South Korea. United States (about 62% of sales on the peak build below): sold by the collaboration, with NovaBridge leading and a chief commercial officer hired in April 2026, at about 55% operating margin at maturity, the bottom of the tracker's 55% to 65% for an owned cancer drug (CELC uses 46% and OLMA 50% to 55% for owned drugs, BCAX 60%), because it would be a first launch by a company of about 30 staff and a high-dose bispecific costs more to make than a small molecule; NovaBridge's half is 27.5%. Outside the US (about 38%): no plan is stated and the company has no presence in Europe or Japan, so I assume a licensee paying the collaboration about 20% of sales in royalties and milestones together; NovaBridge's half is 10%. 0.62 x 27.5 + 0.38 x 10 = 20.9, about 21%. That is below NRIX's 25% for a comparable 50/50 profit share in the US plus an ex-US royalty, because Nurix keeps its ex-US royalty whole while NovaBridge shares it. Nothing is taken off for payments to ABL Bio beyond the split, since none is disclosed; the Bridge Health milestones are in the remaining cost. The 62/38 split is unchanged on the second check's lower peak ($340M of $545M in the US). At 13% or 29% (8 points either way) the value is $0.89 or $1.25 a share.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "My estimate, if approved, cut from $700M by the second check; no independent analyst figure was found. US funnel: the American Cancer Society expects about 31,510 stomach and 22,530 esophageal cancers in 2026; taking about 90% of stomach and about 65% of esophageal cancers as adenocarcinoma (my assumptions; the pages give no split) gives about 43,000 cases a year, of which about half reach first-line treatment for advanced disease (de novo metastatic plus recurrences, my assumption) = about 21,500, and about 80% are HER2-negative = about 17,200. Cut-off: I build on the trial's own population, Claudin 18.2 at 1+ in 1% or more of tumour cells and PD-L1 CPS 1 or more, which is what GIVA-2 enrols and what the accelerated-approval wording names. At that low cut-off I take about 65% Claudin 18.2-positive, between AstraZeneca's 60% at 25% or more of cells at any intensity and the roughly 70% of HER2-negative patients implied by the company's 105,000 of 180,000 first-line patients (58% of all, HER2-positive included); zolbetuximab's cut-off (75% of cells at moderate-to-strong staining) found only 38%. That leaves about 11,200; PD-L1 CPS 1 or more in about 75%: the drug's own Phase 1b expansion enrolled without regard to PD-L1, and 39 of 52 evaluable patients were at 1 or more (23 of 26 and 16 of 26; January 2026 release); an Austrian registry found about three-quarters of Claudin-positive patients at CPS 1 or more (31% with both markers against 42% Claudin-positive; Huemer and others, Eur J Cancer 2026, PubMed abstract); the October 2026 cut's 55 of 69 is not a prevalence, because a later cohort had to be CPS 1 or more. That gives about 8,400; tested and treated with immunotherapy plus a Claudin-directed drug about 90% = about 7,560. Share: about 25% of them (30% in the first draft), about 1,890 starts a year, against zolbetuximab with chemotherapy now, zolbetuximab with pembrolizumab if LUCERNA succeeds (primary completion September 2028, high expressers only), AstraZeneca's Claudin 18.2 antibody-drug conjugate (CLARITY-Gastric 02, 2,130 patients) and Astellas's Claudin 18.2 x CD3 bispecific, three large-company programmes already in Phase 3; its edge is in the 1% to 74% expressers whom zolbetuximab's label does not reach, where the result is 9 responders of 12 patients. Time on drug: about 9 months, below the single-arm 16.9-month median progression-free survival because 26% stopped givastomig for side effects and randomised trials run shorter than single-arm cohorts. Price: Vyloy lists at $1,600 per 100 mg vial; at 400 mg/m2 every two weeks for a 1.8 m2 patient that is about $11,500 a dose and about $300,000 a year at list (my arithmetic); I assume about $240,000 net and parity for givastomig, so about $180,000 a patient. US: 1,890 x $180,000 = about $340M. Outside the US (Europe, Japan and the rest of the world outside Greater China and South Korea): more patients than the US, Japan especially, but prices about a third of US list (UK list £410 per 100 mg vial) and slower reimbursement; I add about 60% of US sales, about $205M (my assumption). Total about $545M, entered as $550M. Hard evidence: Vyloy, the first Claudin 18.2 drug, approved for 38% of HER2-negative patients in Japan and the US in 2024 and sold worldwide by Astellas, sold ¥63.1bn in the year to March 2026 and ¥45.9bn in April to September 2026, an annual rate of about ¥92bn, about $0.6B at about ¥150 to the dollar (my rate), still growing; at $550M givastomig would sit a little below Vyloy's present yearly rate, as a later entrant sharing the market with it and with large-company rivals in fewer territories. Range: about $300M (a label limited to high expressers or a weaker randomised result) to $1.2B (a clear survival benefit that makes it standard across the low cut-off); the model value is $0.86 and $1.62 a share at the two ends. Not taken: the commercial reviewer's 60% PD-L1-positive (on CPS 5 or more in high expressers and a Chinese cohort with unclear cut-offs), which would give about $450M and $0.98 a share. Management's figure of $2B+ for this use, part of $5B+ across three uses, is a company estimate without a build and is not used; at $2B the model value is $2.30 a share and $0.64 after costs.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.0,
+   "yearsToPeak": 5,
+   "loeYear": 2043.0,
+   "loeBasis": "Twelve years of US reference-product exclusivity, counted from the modelled launch at the start of 2031 (approval about the end of 2030), ends about the start of 2043. The patents are applications only: four PCT applications co-owned with ABL Bio and eight provisionals, which if granted would expire in 2040 to 2047 before any extension (20-F); no issued patent is listed, so exclusivity, not the patents, sets the date. Orphan exclusivity (7 years) is shorter. Medicare could set a price from the thirteenth year after approval for a biologic, about 2043, after the modelled loss of exclusivity, and an orphan-only label may be excluded from negotiation altogether under the 2025 change. After that the engine applies its biologic erosion curve. With exclusivity two years shorter (2041.0) the value is $1.03 a share.",
+   "remainingDevCostUSDm": 125,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% (rules file); the planned Phase 3 has not started, so the stage is Phase 2. Up 5 points: the effect sizes are well above the standard of care, cross-trial: 79% response (23 of 29 evaluable at 8 mg/kg, confirmed and unconfirmed together, investigator-assessed) against 60% for nivolumab plus chemotherapy by central review in CheckMate 649 (CPS 5 or more), and 16.9 months median progression-free survival (13 events in 31 patients) against 8.3 months for nivolumab plus chemotherapy and 10.6 and 8.2 months for zolbetuximab plus chemotherapy (SPOTLIGHT, GLOW); the target is validated by zolbetuximab and the backbone by nivolumab. Up 2 points: the company reports FDA alignment on a registrational protocol and on potential accelerated approval on response rate, and Fast Track; the rules give no credit for a designation as such, so this is small. Down 5 points: no controlled data; the cohort is small, single-arm and open-label, the response figure mixes confirmed and unconfirmed responses (at 12 mg/kg in January 2026 confirmed responses were 62%, not 73%), and givastomig's own contribution on top of nivolumab and chemotherapy is unproven; the Japanese subgroup of the zolbetuximab trials (20.5 months) shows how much patient mix alone moves progression-free survival. Down 3 points: tolerability; 26% stopped givastomig for a side effect and 48% stopped some drug, against 42% stopping for side effects in CheckMate 649, gastritis (immune-related) in 39%, and 4-1BB agonists have a history of liver damage (urelumab) and of being stopped (acasunlimab). Down 2 points: the Phase 3 is neither registered nor funded beyond the company's runway, and the standard it must beat may change if LUCERNA or AstraZeneca's antibody-drug conjugate succeeds first. Net 22% on these steps; I take 20% so that approval after a good GIVA-2 result (20 / 50 = 40%) matches the approval odds the tracker's peer records give a cancer drug in Phase 3: IMRX 36, ORIC 38, CELC 40, BCAX 45, RLAY 48, median 40 (the first draft quoted 45 to 48 for them, which are their base rates). For scale, the tracker's 21 other Phase 2 cancer lines have a median of 12% (range 5% to 42%). Peers: it sits between RLAY's first-line zovegalisib (Phase 2, 18%) and ORIC's enozertinib (Phase 2, 25%), above INBX's colorectal ozekibart (8%), which has weaker single-arm data. Next decisive event: GIVA-2's first data, guided to the second half of 2027, at 50%: probably an early look at response, with the primary analysis of progression-free survival by central review later (registry primary completion March 2030). With approval at 30% or 10% (10 points either way) the value is $1.20 or $0.94 a share; with the trials certain to succeed it is $2.61 ($0.69 after costs), and if they fail $0.82 ($0.33 after costs). The line is above zero only at approval odds of about 23% or more; with approval certain it is worth $178M.",
+   "keyTrial": "GIVA-2 (NCT07432295): randomised 1:1:1, open-label Phase 2 in 180 previously untreated patients with HER2-negative advanced gastroesophageal adenocarcinoma, Claudin 18.2 at 1+ in 1% or more of cells and PD-L1 CPS 1 or more (high expressers capped at about half); givastomig 8 mg/kg every two weeks (or 12 mg/kg every three weeks with CAPOX) or the higher dose, each with nivolumab and chemotherapy, against nivolumab and chemotherapy; primary endpoint progression-free survival by blinded central review; started 11 Feb 2026, six sites listed (US, China, Japan). The registry still lists both dose arms after the company chose 8 mg/kg. Phase 1b (NCT04900818, Part 2): single-arm givastomig with nivolumab and mFOLFOX6 in first-line patients at 8 mg/kg (31 treated) and 12 mg/kg (40 treated). Registrational Phase 3: not registered; design per the August 2026 deck givastomig with nivolumab and chemotherapy against nivolumab and chemotherapy, response rate for accelerated approval and progression-free survival at an interim analysis.",
+   "efficacy": "Phase 1b, data cut 6 Aug 2026 (ESMO 2026 poster), 8 mg/kg / 12 mg/kg: response 79% (23/29) / 70% (28/40), confirmed and unconfirmed together (the unconfirmed are patients with one follow-up scan); disease control 97% / 95%; median duration of response 15.2 / 12.1 months; median progression-free survival 16.9 months (95% CI 7.3 to not calculable; 13 events, 58% censored; median follow-up 17.8 months) / 10.4 months (14 events, 65% censored; follow-up 10.1 months). By subgroup at 8 mg/kg: Claudin 18.2 at 75% or more 82% (14/17), 1% to 74% 75% (9/12); PD-L1 CPS 1 or more 77% (20/26). Overall survival was not reported in the poster; the August 2026 deck gave 12-month survival of 69% (2 Dec 2025 cut). Earlier: January 2026 cut, 77% (20/26) and 73% (19/26, of which 3 unconfirmed), and July 2025 escalation, 71% confirmed (12/17). Monotherapy in later lines: 18% confirmed response (8/45). Benchmarks: nivolumab plus chemotherapy 60% response and 8.3 months (CheckMate 649, CPS 5 or more, central review); zolbetuximab plus chemotherapy 10.6 months (SPOTLIGHT) and 8.2 months (GLOW, response 42.5%).",
+   "safety": "ESMO 2026 poster, 8 / 12 mg/kg: serious adverse events 58% / 55% (related to givastomig 10% / 30%); grade 3 or worse related to givastomig 23% / 40% (any drug 55% / 62%); givastomig stopped for a side effect 26% / 18%, any drug stopped 48% / 42%, givastomig delayed 55% / 68%; gastritis related to givastomig 39% / 48% (grade 3 6% / 15%); nausea 58% / 52%; vomiting 35% / 48%; decreased appetite 29% / 48%; infusion reactions 23% / 20%; grade 3 liver enzyme rise 1%; immune-related events 55% / 60%; no givastomig-related grade 4 or 5 event and no treatment-related death. Gastritis was not seen with givastomig alone. For comparison: CheckMate 649 had grade 3 to 4 treatment-related events in 60% and stopping for them in 42%; zolbetuximab plus mFOLFOX6 had grade 3 or worse events in 87% (SPOTLIGHT). 4-1BB agonist class: urelumab's liver toxicity was dose-related and severe at 1 mg/kg or more.",
+   "evidenceGaps": "No randomised data. Confirmed-only response for the October 2026 cut not given; overall survival not given in the poster; dose reductions not reported; response assessment by investigators. The Phase 3's size, comparator as agreed, whether one trial suffices and the filing date are not disclosed, and no regulator outside the US is mentioned. The company's GIVA-2 timing (data in the second half of 2027) does not match the registry's primary completion of March 2030; an earlier look, probably at response, is my inference. The PD-L1-positive share of Claudin 18.2-positive patients rests on 52 patients at US sites and one registry abstract; the share tested in practice, and Vyloy's net price and regional sales, were not found. No terms between NovaBridge and ABL Bio are disclosed.",
+   "nextCatalyst": "Registrational Phase 3 start (year-end 2026 in the August 2026 deck; no date in the 25 Oct 2026 release; not yet registered; by mid-2027 is my estimate); GIVA-2 first data in the second half of 2027 (guided; probably an early look at response, the primary analysis of progression-free survival later, registry primary completion March 2030); a Phase 3 interim analysis about the end of 2028 or later.",
+   "competition": "Zolbetuximab (Vyloy, Astellas) with chemotherapy is approved for high Claudin 18.2 expressers (about 38% of patients) and sold about ¥92bn a year at its latest half-year rate. About fifteen Phase 3 trials target Claudin 18.2 in gastric cancer: in the same first-line PD-L1-positive group, LUCERNA (zolbetuximab with pembrolizumab and chemotherapy, 500 patients, primary completion September 2028); AstraZeneca's antibody-drug conjugate sonesitatug vedotin, already positive on survival in later lines (CLARITY-Gastric01) and in a 2,130-patient first-line trial (CLARITY-Gastric 02, primary completion August 2029); Astellas's ASP2138, a Claudin 18.2 x CD3 bispecific (570 patients, first line); Transcenta's osemitamab with pembrolizumab; and in China AskGene's ASKB589, FutureGen's FG-M108, and conjugates from CTTQ, Junshi and RemeGen. Givastomig is the only one adding 4-1BB co-stimulation, and its case rests on the patients with low expression, where the result is 9 responders of 12 patients at the chosen dose.",
+   "categoryName": "First-line Claudin 18.2-positive gastric cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Vyloy (zolbetuximab) with chemotherapy; nivolumab or pembrolizumab with chemotherapy; zolbetuximab with pembrolizumab (LUCERNA, Phase 3); sonesitatug vedotin (AstraZeneca, Phase 3); ASP2138 (Astellas, Phase 3); osemitamab (Transcenta, Phase 3).",
+   "risks": [
+    "GIVA-2 shows little gain over nivolumab and chemotherapy, or the single-arm figures shrink under central review and randomisation",
+    "The Phase 3 slips further or is not funded without a partner on terms that cut NovaBridge's half",
+    "Gastritis and discontinuations limit time on drug, or a liver or other 4-1BB signal appears in a larger trial",
+    "Zolbetuximab with pembrolizumab, AstraZeneca's antibody-drug conjugate or a CD3 bispecific changes the standard before givastomig reaches market",
+    "The FDA does not accept response rate for accelerated approval in a randomised add-on design, pushing approval to progression-free or overall survival"
+   ],
+   "sources": [
+    {
+     "name": "NovaBridge ESMO 2026 poster 2945P (6-K Ex 99.2, image)",
+     "date": "2026.10.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526430974/nbp-ex99_2.htm"
+    },
+    {
+     "name": "NovaBridge release: mature Phase 1b givastomig data at ESMO 2026 (BioSpace copy; secondary)",
+     "date": "2026.10.25",
+     "url": "https://biospace.com/press-releases/novabridge-biosciences-reports-mature-phase-1b-data-at-esmo-2026-positioning-givastomig-for-registrational-development"
+    },
+    {
+     "name": "NovaBridge 6-K: givastomig ESMO 2026 release",
+     "date": "2026.10.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526430974/nbp-ex99_1.htm"
+    },
+    {
+     "name": "NovaBridge release: givastomig Phase 1b dose-expansion data (6-K Ex 99.1)",
+     "date": "2026.01.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526003444/nbp-ex99_1.htm"
+    },
+    {
+     "name": "NovaBridge release: FDA Type B meeting on a potential accelerated approval pathway (6-K Ex 99.1)",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526107313/nbp-ex99_1.htm"
+    },
+    {
+     "name": "NovaBridge release: Fast Track designation for givastomig (6-K Ex 99.1)",
+     "date": "2026.06.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526271793/nbp-ex99_1.htm"
+    },
+    {
+     "name": "NovaBridge investor presentation (6-K Ex 99.1)",
+     "date": "2026.08.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357817/nbp-ex99_1.htm"
+    },
+    {
+     "name": "NovaBridge H1 2026 results release (6-K Ex 99.1)",
+     "date": "2026.08.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357819/nbp-ex99_1.htm"
+    },
+    {
+     "name": "NovaBridge Form 20-F for 2025",
+     "date": "2026.04.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000177801626000002/nbp-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07432295 (GIVA-2 randomised Phase 2)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07432295"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04900818 (givastomig Phase 1/1b)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT04900818"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06901531 (LUCERNA: zolbetuximab plus pembrolizumab and chemotherapy)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06901531"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07431281 (CLARITY-Gastric 02: sonesitatug vedotin)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07431281"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07673887 (ASP2138 first-line Phase 3)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07673887"
+    },
+    {
+     "name": "Janjigian et al., CheckMate 649 three-year follow-up, J Clin Oncol",
+     "date": "2024.02.21",
+     "url": "https://doi.org/10.1200/JCO.23.01601"
+    },
+    {
+     "name": "Shitara et al., SPOTLIGHT (zolbetuximab plus mFOLFOX6), Lancet",
+     "date": "2023.04.15",
+     "url": "https://doi.org/10.1016/S0140-6736(23)00620-7"
+    },
+    {
+     "name": "Shah et al., GLOW (zolbetuximab plus CAPOX), Nat Med",
+     "date": "2023.07.01",
+     "url": "https://doi.org/10.1038/s41591-023-02465-7"
+    },
+    {
+     "name": "Yamaguchi et al., Japanese subgroup of SPOTLIGHT and GLOW, Gastric Cancer",
+     "date": "2026.05.07",
+     "url": "https://doi.org/10.1007/s10120-026-01738-7"
+    },
+    {
+     "name": "Segal et al., urelumab integrated safety analysis, Clin Cancer Res",
+     "date": "2017.04.15",
+     "url": "https://doi.org/10.1158/1078-0432.CCR-16-1272"
+    },
+    {
+     "name": "American Cancer Society: key statistics for stomach cancer",
+     "date": "2026.02.27",
+     "url": "https://www.cancer.org/cancer/types/stomach-cancer/about/key-statistics.html"
+    },
+    {
+     "name": "American Cancer Society: key statistics for esophageal cancer",
+     "date": "2026.01.13",
+     "url": "https://www.cancer.org/cancer/types/esophagus-cancer/about/key-statistics.html"
+    },
+    {
+     "name": "AstraZeneca 6-K: CLARITY-Gastric01 results and CLDN18.2 prevalence",
+     "date": "2026.07.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426006895/a9459n.htm"
+    },
+    {
+     "name": "Astellas WAC disclosure for Vyloy (read via a search summary; secondary)",
+     "date": "2025.04.01",
+     "url": "https://www.astellas.com/us/system/files/ct_wac_disclosure_vyloy_10.18.2024_0.pdf"
+    },
+    {
+     "name": "NICE TA1046: zolbetuximab list price (read via a search summary; secondary)",
+     "date": "2025.06.01",
+     "url": "https://www.nice.org.uk/guidance/TA1046/chapter/2-information-about-zolbetuximab"
+    },
+    {
+     "name": "Astellas FY2025 earnings call transcript (Investing.com; secondary)",
+     "date": "2026.04.27",
+     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-astellas-pharmas-record-fy2025-growth-in-q4-2026-93CH-4639522"
+    },
+    {
+     "name": "Astellas H1 FY2026 results (read via a search summary; secondary)",
+     "date": "2026.10.30",
+     "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_en.pdf"
+    },
+    {
+     "name": "NovaBridge August 2026 corporate presentation (StockTitan copy; secondary)",
+     "date": "2026.08.20",
+     "url": "https://www.stocktitan.net/sec-filings/NBP/6-k-nova-bridge-biosciences-current-report-foreign-issuer-54eed5ac509a.html"
+    },
+    {
+     "name": "Jones Day: orphan drug exclusions from Medicare price negotiation",
+     "date": "2025.07.15",
+     "url": "https://www.jonesday.com/en/insights/2025/07/congress-expands-orphan-drug-exemptions-from-medicare-price-negotiations"
+    }
+   ]
+  },
+  {
+   "id": "vis-101-wet-amd",
+   "drug": "VIS-101",
+   "brand": "none yet",
+   "codes": "AM712, ASKG712",
+   "indication": "Neovascular (wet) age-related macular degeneration",
+   "modality": "bispecific peptibody (antibody-peptide fusion protein)",
+   "target": "VEGF-A and angiopoietin-2",
+   "mechanism": "A four-armed fusion protein: a humanised anti-VEGF-A antibody carrying two angiopoietin-2-blocking peptides, with an Fc changed so that it is not recycled by FcRn and clears from the blood. It blocks the same two signals as Roche's approved Vabysmo (faricimab), and is injected into the eye; the company aims at intervals of up to seven months.",
+   "stage": "Phase 2",
+   "stageDetail": "ASCEND (NCT07798375), a quadruple-masked Phase 2b of about 244 patients at 62 sites in China, comparing three VIS-101 arms with aflibercept 2 mg, dosed its first patient in November 2026; Everest Medicines (which holds the Asian rights) is the sponsor and Visara a collaborator; primary endpoint change in visual acuity at week 36; registry primary completion July 2028. The company guides the readout to 2028 and a global Phase 3 to 2027 (first half in the 20-F, second half in the August 2026 deck, as early as 2027 in November 2026), with the Phase 3 dose chosen at an unmasked review of the Phase 2b. The Phase 3 plan is non-inferiority to aflibercept, one China/Asia trial and one global trial or a single global trial if regulators agree; the outcome of the 2026 meetings with regulators was not found. Earlier: a China Phase 2a (38 patients, uncontrolled) and Phase 1 trials in China and the US; a Phase 1 in diabetic macular edema is complete.",
+   "designations": "None found.",
+   "rights": "Held by Visara, Inc., 58% owned by NovaBridge at 30 Jun 2026 (the 20-F had said about 65%; the filings do not explain the change). AffaMed (a CBC Group affiliate and a principal NovaBridge shareholder) holds the rest through redeemable Series A preferred stock with a liquidation waterfall that is not quantified; Visara also reserved 2.7M of its shares for its own staff. Visara holds worldwide rights outside the Asian territories (China, Hong Kong, Macau, Taiwan, Korea, India, Singapore, Thailand, Malaysia, Indonesia and Vietnam), which Everest Medicines holds. Visara owes, under the AffaMed-AskGene licence of November 2021, up to $115.0M of development milestones and $360.0M of sales milestones; the royalty owed to AskGene, the originator, is not disclosed. Visara is seeking its own financing and partners (August 2026 deck).",
+   "econType": "profit_share",
+   "netMarginPct": 23,
+   "econNote": "My estimate. Visara's margin: about 50% for an owned wet AMD drug (the tracker's wet AMD records use 50% to 51%: OCUL axpaxli 50, KOD tarcocimab 51), less an assumed 8% royalty to AskGene (not disclosed; Visara's other in-licence, VIS-102, carries tiered single-digit royalties, and I take the top of that range), less about 1% for the sales milestones (up to $360M; at the modelled peak only the lower sales thresholds are likely to be reached, about $40M over the life, my estimate) = about 41%; I use 40% because Visara would sell outside the US through partners. NovaBridge's 58% of that is about 23%. The minority's 42% comes off the cost as well (the remaining cost below is NovaBridge's share). With the royalty at 4% or 16% (half or twice the assumption) the value is $1.10 or $1.02 a share.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate, if approved, cut from $400M by the second check; no published figure beyond the company's $8B market claim for wet AMD, diabetic macular edema and retinal vein occlusion together. Comparable sales: Vabysmo, the approved drug of the same mechanism, sold about CHF 4.1B in 2025 across its uses, with its first half-on-half decline in the second half; Eylea HD sold $1.6B in the US in 2025, while US sales of Eylea and Eylea HD together fell 27% to $4.4B (secondary sources). Vabysmo won US approval at the end of January 2022 (Roche release of 31 Jan 2022), so its twelve years of US reference-product exclusivity end about January 2034, about 18 months after VIS-101's modelled launch and before its modelled peak; lower-priced copies of faricimab could compete from then, patents allowing (not checked). The tracker's wet AMD records put the branded wet AMD market at about $8B (KOD) to about $12B by the mid-2030s (FDMT); I take about $10B worldwide, of which about $8.5B lies in Visara's territories (my estimate: the Asian territories held by Everest are a small part of sales by value). VIS-101 would launch about 2032 as at least the second VEGF-A/angiopoietin-2 drug, after aflibercept biosimilars, Eylea HD, Vabysmo and possibly Axpaxli (superior to aflibercept in SOL-1) and gene therapies, with only a non-inferiority claim planned and with copies of faricimab possible from about 2034; about 2.5% of the market gives about $250M in wet AMD alone (4% to 5% and $400M in the first draft). Diabetic macular edema and vein occlusion are not counted (no trial beyond a 10-patient Phase 1). Range: about $100M (no durability edge) to $600M (dosing every six months or longer shown in Phase 3); the model value is $0.93 and $1.40 a share at the two ends, and $1.21 at the first draft's $400M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 5,
+   "loeYear": 2044.5,
+   "loeBasis": "Twelve years of US reference-product exclusivity from an approval assumed for about the start of 2032 ends about 2044; Visara controls four US patents and applications that the company expects to expire in 2040 to 2045 before extensions, without saying which are composition-of-matter (20-F). Medicare could set a price from about 2045, after that date.",
+   "remainingDevCostUSDm": 130,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 24,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% (rules file). Up 4 points: the mechanism is validated in this disease by Vabysmo, and the Phase 3 plan seeks non-inferiority to aflibercept, a lower bar than superiority (the first draft's 10 points also credited the design of the Phase 2b, which dosed its first patient in November 2026 and has shown nothing yet). Down 3 points: the efficacy evidence is limited to a 38-patient uncontrolled Phase 2a in China with a mean gain of more than 10 letters and retreatment-free shares given without denominators. Down 2 points: the inflammation risk of a new scaffold (one case of uveitis in early trials, intraocular inflammation linked to anti-drug antibodies in monkeys, and reports of retinal vasculitis with faricimab in the same class), and a Phase 3 that Visara has still to finance. Net 24%. The tracker's other wet AMD drugs are all in Phase 3 (KOD tarcocimab 80%, OCUL axpaxli 72%, FDMT 4D-150 52%); its Phase 2 eye lines are at 6% (ADRX) and 14% and 30% (TARS). Next decisive event: the ASCEND Phase 2b readout (registry primary completion July 2028), with visual acuity close to aflibercept and longer intervals, at 55%, leaving approval at about 44% once it reads out well, below the rules file's 60% for Phase 3 because the durability claim is still to be shown. With approval certain the line is worth $23.5M, and it is above zero only at approval odds of about 80% or more, so its negative value comes from its cost as much as from its odds; at the first draft's 30% and 60% the model value is unchanged at $1.07, since at these inputs its odds hardly move the value.",
+   "keyTrial": "ASCEND (NCT07798375): Phase 2b, randomised, quadruple-masked, about 244 patients in China; VIS-101 6.0 mg at low and high concentration and 9.0 mg against aflibercept 2 mg every four weeks for three doses then every eight weeks; primary endpoint change in visual acuity from baseline to week 36, follow-up to week 52; sponsor Everest Medicines, Visara collaborator. Phase 2a (part 3 of NCT05456828): 38 patients randomised 2:1 to 6 mg or 3 mg, primary endpoint safety.",
+   "efficacy": "Phase 2a (China, uncontrolled, 44.7% previously treated with anti-VEGF): mean gain in visual acuity of more than 10 letters; median retinal thickness reduction of 100 to 150 microns (units as printed); about two-thirds free of retreatment at 4 months and about half at 6 months (denominators not given); at 6 mg about half retreatment-free to week 36.",
+   "safety": "No dose-limiting toxicity to 6 mg in China and 9 mg in the US; no retinal vasculitis or vascular occlusion; one case of uveitis. Phase 2a treatment-related events 0 of 13 at 3 mg and 2 of 25 (8%) at 6 mg. In monkeys, mild reversible intraocular inflammation linked to anti-drug antibodies at 6 mg per eye. Faricimab, the same class, has case reports of sterile inflammation with occlusive retinal vasculitis; the rate is not established.",
+   "evidenceGaps": "No controlled efficacy data; Phase 2a denominators not given; no data outside China in patients; the AskGene royalty, the timing of the $115M of development milestones (all counted before approval here, the harshest reading; such payments usually fall in part on approvals: with half due only on approval, a remaining cost of about $110M, the model value is $1.15, with all due only on approval, about $89M, $1.24, and with none counted, $65M, $1.33), who pays for the Phase 3, the outcome of the 2026 regulator meetings, and which US patents cover the molecule are all not disclosed.",
+   "nextCatalyst": "Global Phase 3 start (guided 2027, needs financing at Visara); ASCEND Phase 2b readout in 2028 (registry primary completion July 2028).",
+   "competition": "Vabysmo (faricimab, Roche) is the approved VEGF-A/angiopoietin-2 bispecific; approved in the US on 31 Jan 2022, its reference-product exclusivity ends about January 2034, about 18 months after VIS-101's modelled launch, after which lower-priced copies could compete, patents allowing (not checked); Eylea HD (aflibercept 8 mg) and aflibercept biosimilars; Axpaxli (Ocular Therapeutix) beat aflibercept in its first Phase 3; Duravyu (EyePoint) missed non-inferiority in both Phase 3s; gene therapies (4D-150, sura-vec) are in Phase 3. No other VEGF-A/angiopoietin-2 bispecific in late stage was found, but no dedicated search was run.",
+   "categoryName": "Wet age-related macular degeneration",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Vabysmo (faricimab), Eylea HD (aflibercept 8 mg), aflibercept biosimilars, Axpaxli (Phase 3), 4D-150 (Phase 3), sura-vec (Phase 3), tarcocimab (Phase 3).",
+   "risks": [
+    "Visara cannot finance a global Phase 3, or finances it on terms that dilute NovaBridge's 58%",
+    "The Phase 2b shows no durability edge over aflibercept, leaving a late me-too of Vabysmo",
+    "Intraocular inflammation or vasculitis in a larger trial",
+    "Undisclosed royalties to AskGene and up to $475M of milestones take more of the margin than assumed"
+   ],
+   "sources": [
+    {
+     "name": "NovaBridge/Visara release: VIS-101 Phase 2a results (6-K Ex 99.1)",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526097536/nbp-ex99_1.htm"
+    },
+    {
+     "name": "Visara release: first patient dosed in the ASCEND Phase 2b of VIS-101 (Finviz copy; secondary)",
+     "date": "2026.11.18",
+     "url": "https://finviz.com/news/424494/visara-announces-first-patient-dosed-in-ascend-phase-2b-trial-of-vis-101-in-wet-amd"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07798375 (ASCEND, VIS-101 Phase 2b)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07798375"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05456828 (VIS-101 China Phase 1/2)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT05456828"
+    },
+    {
+     "name": "NovaBridge Form 20-F for 2025",
+     "date": "2026.04.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000177801626000002/nbp-20251231.htm"
+    },
+    {
+     "name": "NovaBridge H1 2026 interim financial statements (6-K Ex 99.2)",
+     "date": "2026.08.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357819/nbp-ex99_2.htm"
+    },
+    {
+     "name": "NovaBridge investor presentation (6-K Ex 99.1)",
+     "date": "2026.08.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357817/nbp-ex99_1.htm"
+    },
+    {
+     "name": "NovaBridge August 2026 corporate presentation (StockTitan copy; secondary)",
+     "date": "2026.08.20",
+     "url": "https://www.stocktitan.net/sec-filings/NBP/6-k-nova-bridge-biosciences-current-report-foreign-issuer-54eed5ac509a.html"
+    },
+    {
+     "name": "Fierce Pharma: Vabysmo 2025 sales (read via a search summary; secondary)",
+     "date": "2026.02.01",
+     "url": "https://www.fiercepharma.com/pharma/roche-eyes-busy-2026-vabysmo-undershoots-targets-tecentriq-fails-early-lung-cancer-study"
+    },
+    {
+     "name": "Nasdaq/Zacks: Eylea and Eylea HD 2025 sales (read via a search summary; secondary)",
+     "date": "2026.02.01",
+     "url": "https://www.nasdaq.com/articles/will-eylea-sales-decline-weigh-regns-top-line-2026"
+    },
+    {
+     "name": "Healio: Axpaxli SOL-1 met superiority against aflibercept",
+     "date": "2026.02.18",
+     "url": "https://www.healio.com/news/ophthalmology/20260218/axpaxli-meets-superiority-primary-endpoint-vs-aflibercept-in-wet-amd"
+    },
+    {
+     "name": "Healio: Duravyu missed its Phase 3 primary endpoint (LUGANO)",
+     "date": "2026.08.18",
+     "url": "https://www.healio.com/news/ophthalmology/20260818/duravyu-misses-phase-3-primary-endpoint-in-wet-amd-achieves-secondary-endpoints"
+    },
+    {
+     "name": "Sterile intraocular inflammation and retinal vasculitis after faricimab, JAMA Ophthalmol",
+     "date": "2024.10.01",
+     "url": "https://doi.org/10.1001/jamaophthalmol.2024.3828"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "NovaBridge H1 2026 interim financial statements (6-K Ex 99.2)",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357819/nbp-ex99_2.htm"
+  },
+  {
+   "name": "NovaBridge H1 2026 results release (6-K Ex 99.1)",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357819/nbp-ex99_1.htm"
+  },
+  {
+   "name": "NovaBridge H1 2026 management's discussion and analysis (6-K Ex 99.3)",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357819/nbp-ex99_3.htm"
+  },
+  {
+   "name": "NovaBridge Form 20-F for 2025",
+   "date": "2026.04.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000177801626000002/nbp-20251231.htm"
+  },
+  {
+   "name": "NovaBridge Form 20-F/A for 2025 (beneficial ownership table)",
+   "date": "2026.06.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000177801626000006/nbp-20251231.htm"
+  },
+  {
+   "name": "NovaBridge 2025 results release (6-K Ex 99.1)",
+   "date": "2026.04.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526145700/nbp-ex99_1.htm"
+  },
+  {
+   "name": "NovaBridge investor presentation (6-K Ex 99.1)",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357817/nbp-ex99_1.htm"
+  },
+  {
+   "name": "NovaBridge August 2026 corporate presentation (StockTitan copy; secondary)",
+   "date": "2026.08.20",
+   "url": "https://www.stocktitan.net/sec-filings/NBP/6-k-nova-bridge-biosciences-current-report-foreign-issuer-54eed5ac509a.html"
+  },
+  {
+   "name": "NovaBridge release: givastomig Phase 1b dose-expansion data (6-K Ex 99.1)",
+   "date": "2026.01.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526003444/nbp-ex99_1.htm"
+  },
+  {
+   "name": "NovaBridge release: FDA Type B meeting on a potential accelerated approval pathway (6-K Ex 99.1)",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526107313/nbp-ex99_1.htm"
+  },
+  {
+   "name": "NovaBridge release: Fast Track designation for givastomig (6-K Ex 99.1)",
+   "date": "2026.06.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526271793/nbp-ex99_1.htm"
+  },
+  {
+   "name": "NovaBridge release: mature Phase 1b givastomig data at ESMO 2026 (BioSpace copy; secondary)",
+   "date": "2026.10.25",
+   "url": "https://biospace.com/press-releases/novabridge-biosciences-reports-mature-phase-1b-data-at-esmo-2026-positioning-givastomig-for-registrational-development"
+  },
+  {
+   "name": "NovaBridge 6-K: givastomig ESMO 2026 release",
+   "date": "2026.10.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526430974/nbp-ex99_1.htm"
+  },
+  {
+   "name": "NovaBridge ESMO 2026 poster 2945P (6-K Ex 99.2, image)",
+   "date": "2026.10.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526430974/nbp-ex99_2.htm"
+  },
+  {
+   "name": "NovaBridge/Visara release: VIS-101 Phase 2a results (6-K Ex 99.1)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526097536/nbp-ex99_1.htm"
+  },
+  {
+   "name": "Visara release: first patient dosed in the ASCEND Phase 2b of VIS-101 (Finviz copy; secondary)",
+   "date": "2026.11.18",
+   "url": "https://finviz.com/news/424494/visara-announces-first-patient-dosed-in-ascend-phase-2b-trial-of-vis-101-in-wet-amd"
+  },
+  {
+   "name": "NovaBridge 6-K: Visara in-licenses VIS-102",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526419669/6-k_-_vs_102.htm"
+  },
+  {
+   "name": "NovaBridge release: VIS-102 licence (6-K Ex 99.1)",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526419669/nbp-ex99_1.htm"
+  },
+  {
+   "name": "NovaBridge 6-K: ragistomig ESMO 2026 poster (image only)",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526429548/6-k_-_ragi.htm"
+  },
+  {
+   "name": "NovaBridge 6-K: appointment of a new chief executive",
+   "date": "2026.06.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526286812/6-k_-_appointment_of_sri.htm"
+  },
+  {
+   "name": "NovaBridge 6-K: new chief financial officer",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526435065/6-k_-_new_cfo.htm"
+  },
+  {
+   "name": "NovaBridge 6-K: change of auditor",
+   "date": "2026.06.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000177801626000005/nbp_-_6-k_-_change_of_au.htm"
+  },
+  {
+   "name": "424B5 prospectus supplement for the August 2025 offering",
+   "date": "2025.08.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312525172159/d24763d424b5.htm"
+  },
+  {
+   "name": "424B5 at-the-market programme, Amendment No. 1",
+   "date": "2025.07.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312525158201/d32469d424b5.htm"
+  },
+  {
+   "name": "Schedule 13D/A (Amendment No. 6) by Hillhouse entities, exit filing",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000091957426007454/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13D/A by CBC Group entities",
+   "date": "2026.02.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526035559/xslSCHEDULE_13D_X01/primary_doc.xml"
+  },
+  {
+   "name": "Schedule 13D by Everest Medicines",
+   "date": "2025.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000095017025102964/xslSCHEDULE_13D_X01/primary_doc.xml"
+  },
+  {
+   "name": "SEC EDGAR submissions index for NovaBridge (checked 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://data.sec.gov/submissions/CIK0001778016.json"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com; secondary)",
+   "date": "2026.10.30",
+   "url": "https://stockanalysis.com/stocks/nbp/forecast/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04900818 (givastomig Phase 1/1b)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT04900818"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07432295 (GIVA-2 randomised Phase 2)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07432295"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07798375 (ASCEND, VIS-101 Phase 2b)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07798375"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05456828 (VIS-101 China Phase 1/2)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT05456828"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06901531 (LUCERNA: zolbetuximab plus pembrolizumab and chemotherapy)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06901531"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07431281 (CLARITY-Gastric 02: sonesitatug vedotin)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07431281"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07673887 (ASP2138 first-line Phase 3)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07673887"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07005336 (uliledlimab Phase 2, TJ Biopharma)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07005336"
+  },
+  {
+   "name": "Janjigian et al., CheckMate 649 three-year follow-up, J Clin Oncol",
+   "date": "2024.02.21",
+   "url": "https://doi.org/10.1200/JCO.23.01601"
+  },
+  {
+   "name": "Shitara et al., SPOTLIGHT (zolbetuximab plus mFOLFOX6), Lancet",
+   "date": "2023.04.15",
+   "url": "https://doi.org/10.1016/S0140-6736(23)00620-7"
+  },
+  {
+   "name": "Shah et al., GLOW (zolbetuximab plus CAPOX), Nat Med",
+   "date": "2023.07.01",
+   "url": "https://doi.org/10.1038/s41591-023-02465-7"
+  },
+  {
+   "name": "Yamaguchi et al., Japanese subgroup of SPOTLIGHT and GLOW, Gastric Cancer",
+   "date": "2026.05.07",
+   "url": "https://doi.org/10.1007/s10120-026-01738-7"
+  },
+  {
+   "name": "Segal et al., urelumab integrated safety analysis, Clin Cancer Res",
+   "date": "2017.04.15",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-16-1272"
+  },
+  {
+   "name": "American Cancer Society: key statistics for stomach cancer",
+   "date": "2026.02.27",
+   "url": "https://www.cancer.org/cancer/types/stomach-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "American Cancer Society: key statistics for esophageal cancer",
+   "date": "2026.01.13",
+   "url": "https://www.cancer.org/cancer/types/esophagus-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "AstraZeneca 6-K: CLARITY-Gastric01 results and CLDN18.2 prevalence",
+   "date": "2026.07.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426006895/a9459n.htm"
+  },
+  {
+   "name": "Astellas WAC disclosure for Vyloy (read via a search summary; secondary)",
+   "date": "2025.04.01",
+   "url": "https://www.astellas.com/us/system/files/ct_wac_disclosure_vyloy_10.18.2024_0.pdf"
+  },
+  {
+   "name": "NICE TA1046: zolbetuximab list price (read via a search summary; secondary)",
+   "date": "2025.06.01",
+   "url": "https://www.nice.org.uk/guidance/TA1046/chapter/2-information-about-zolbetuximab"
+  },
+  {
+   "name": "Astellas FY2025 earnings call transcript (Investing.com; secondary)",
+   "date": "2026.04.27",
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-astellas-pharmas-record-fy2025-growth-in-q4-2026-93CH-4639522"
+  },
+  {
+   "name": "Astellas H1 FY2026 results (read via a search summary; secondary)",
+   "date": "2026.10.30",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_en.pdf"
+  },
+  {
+   "name": "Biotech Distilled: update on NovaBridge (secondary)",
+   "date": "2026.08.20",
+   "url": "https://biotechdistilled.substack.com/p/update-novabridge-biosciences-nbp-5bd"
+  },
+  {
+   "name": "Fierce Pharma: Vabysmo 2025 sales (read via a search summary; secondary)",
+   "date": "2026.02.01",
+   "url": "https://www.fiercepharma.com/pharma/roche-eyes-busy-2026-vabysmo-undershoots-targets-tecentriq-fails-early-lung-cancer-study"
+  },
+  {
+   "name": "Nasdaq/Zacks: Eylea and Eylea HD 2025 sales (read via a search summary; secondary)",
+   "date": "2026.02.01",
+   "url": "https://www.nasdaq.com/articles/will-eylea-sales-decline-weigh-regns-top-line-2026"
+  },
+  {
+   "name": "Healio: Axpaxli SOL-1 met superiority against aflibercept",
+   "date": "2026.02.18",
+   "url": "https://www.healio.com/news/ophthalmology/20260218/axpaxli-meets-superiority-primary-endpoint-vs-aflibercept-in-wet-amd"
+  },
+  {
+   "name": "Healio: Duravyu missed its Phase 3 primary endpoint (LUGANO)",
+   "date": "2026.08.18",
+   "url": "https://www.healio.com/news/ophthalmology/20260818/duravyu-misses-phase-3-primary-endpoint-in-wet-amd-achieves-secondary-endpoints"
+  },
+  {
+   "name": "Sterile intraocular inflammation and retinal vasculitis after faricimab, JAMA Ophthalmol",
+   "date": "2024.10.01",
+   "url": "https://doi.org/10.1001/jamaophthalmol.2024.3828"
+  },
+  {
+   "name": "Jones Day: orphan drug exclusions from Medicare price negotiation",
+   "date": "2025.07.15",
+   "url": "https://www.jonesday.com/en/insights/2025/07/congress-expands-orphan-drug-exemptions-from-medicare-price-negotiations"
+  },
+  {
+   "name": "Mintz: Inflation Reduction Act update, Part B negotiation and pricing policy",
+   "date": "2026.06.22",
+   "url": "https://www.mintz.com/insights-center/viewpoints/2026-06-22-inflation-reduction-act-update-whats-changing-drug-pricing"
+  },
+  {
+   "name": "Federal Register: SEC approval of the Nasdaq bid-price rule amendment, Rule 5810(c)(3)(A)",
+   "date": "2025.01.23",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-23/html/2025-01621.htm"
+  },
+  {
+   "name": "AstraZeneca 6-K: licence of CMG901 from KYM Biosciences",
+   "date": "2023.02.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495423001978/a7769q.htm"
+  },
+  {
+   "name": "Huemer et al., biomarker overlap in an Austrian gastroesophageal adenocarcinoma registry, Eur J Cancer (PubMed abstract)",
+   "date": "2026.11.04",
+   "url": "https://doi.org/10.1016/j.ejca.2026.117822"
+  },
+  {
+   "name": "Roche release: FDA approves Vabysmo for wet AMD and diabetic macular edema",
+   "date": "2022.01.31",
+   "url": "https://www.roche.com/media/releases/med-cor-2022-01-31"
+  },
+  {
+   "name": "NovaBridge 6-K: results of the 2026 annual general meeting",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526384356/6-k_agm.htm"
+  },
+  {
+   "name": "NovaBridge H1 2026 interim statements: note on other current liabilities",
+   "date": "2026.08.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357819/R56.htm"
+  }
+ ],
+ "researchNotes": "Researched on 11 Dec 2026 from three fact files (finances; drugs, trials, regulation and patents; market and competition) compiled that day from the 20-F for 2025 and its amendment, the H1 2026 interim report and other 6-Ks, NovaBridge releases, ClinicalTrials.gov, journal papers and rivals' filings, plus one search on Nasdaq's bid-price rule (seen in a search summary of the Federal Register notice, opened in the second check). Secondary sources (Finviz, BioSpace and StockTitan copies of company documents, trade press, stockanalysis.com, Substack) are marked in the source list. All per-share figures are per ADS (10 ADSs = 23 ordinary shares). Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): givastomig -$5.0M, VIS-101 -$34.3M; drugs -$39.3M; plus pro forma cash $156.8M, less debt $8.0M, plus other assets $17.5M = equity $127.0M; $1.07 per diluted ADS (118.74M), +15% against $0.93. Neither drug line is worth its remaining cost at these odds: givastomig is above zero only at approval odds of about 23% or more and is worth $178M with approval certain; VIS-101 is above zero only at about 80% or more and is worth $23.5M with approval certain, so its negative value comes from its cost as much as from its odds. After costs (present value of $80M a year to the start of 2033 = $352M over 6.10 years; a $490M raise at $0.93 = 526.9M new ADSs): $0.41 (-56%). Stress test $1.40 (+51%): it drops both drugs, and because both are below zero it is here net cash plus the stake, not a harsher reading; stress test after costs $0.28 (-70%), which also takes off the $123M of development the model sets against them. The value after costs counts the new ADSs at $0.93, while equity less the spending is about -$225M before any raise, so $0.41 is an upper reading. Cash basis: the tracker's other records take cash at the balance sheet and adjust only for later financings and large payments (ANL, also on a June balance sheet, takes nothing off); this record also takes off the spending since June, so it is harsher than they are by about $0.23 a share; on their basis (cash $183.8M, raise $460M) the model value is $1.30 (+39.5%), $0.43 after costs, the stress test $1.63 and $0.29 after costs. At the 11 Dec 2026 close of $0.91: $1.07 (+17.5%) and $0.40 after costs (538.2M new ADSs). Sensitivities (one input at a time, the raise held at $490M; value per share, then after costs where it matters; where the model value falls below $0.93 the engine counts the new ADSs at that lower value, as noted): givastomig approval 30% / 10%: $1.20 / $0.94; 28% / 12%: $1.17 / $0.97; givastomig trials certain to succeed (approval 100%): $2.61, $0.69 after costs; givastomig failing (approval 0%): $0.82, $0.33 after costs (597.9M new ADSs at the model value); givastomig launch a year later (2032.0, exclusivity left at 2043.0): $1.03; the first draft's launch (2030.5, exclusivity 2042.5): $1.09; margin 29% / 13%: $1.25 / $0.89 (549.4M new ADSs at the model value at 13%); peak at half ($275M): $0.84 (585.9M new ADSs at the model value); at $300M and $1.2B, the ends of the range: $0.86 / $1.62; at the commercial reviewer's $450M: $0.98, $0.39 after costs; at the first draft's $700M: $1.20; at management's $2B: $2.30, $0.64 after costs; at zero: $0.60 (813.1M new ADSs at the model value); givastomig exclusivity two years shorter (2041.0): $1.03, and both lines two years shorter $1.01; VIS-101 at zero (line removed): $1.36, $0.46 after costs; VIS-101 peak at the first draft's $400M: $1.21, at $100M / $600M: $0.93 / $1.40; VIS-101 at the first draft's odds (approval 30%, next event 60%): $1.07, no change, because at these inputs its odds hardly move the value; VIS-101 remaining cost $110M / $89M / $65M (half / all / none of the licence's development milestones due only on approval or not counted): $1.15 / $1.24 / $1.33; AskGene royalty at 4% / 16% (VIS-101 margin 25.5% / 18.6%): $1.10 / $1.02; VIS-101 approval certain: $1.56; both drugs certain: $3.10, $0.78 after costs; other assets at $29.5M (the stake at the January 2026 sale price): $1.17; diluted count with treasury shares (120.45M): $1.05; spending without stock compensation ($66.4M a year): $0.50 after costs; spending at $53M a year, today's rate, with a $320M raise: $0.46 after costs, and at $43M, overhead alone, with a $270M raise: $0.51; the value after costs equals the price only at a yearly cost of about $4M; with the raise at the first draft's $440M: $0.36 after costs; with no raise equity less the spending is about -$225M. The model value equals the $0.93 price at about $385M of givastomig peak sales and the value after costs equals it at about $3.9B; the mean analyst target of $8.67 would need about $9.5B, about seventeen times my figure and nearly five times management's own $2B+ for this use, so the target cannot be reached on this model's other inputs. Negative lines: givastomig is -$5.0M and VIS-101 -$34.3M because each line's remaining cost (NovaBridge's share) is charged at a weight above its chance of approval (0.61 against 20%, 0.66 against 24%); with approval certain they are worth $178M and $23.5M, so both lines stand. Remaining development cost, givastomig ($125M, NovaBridge's half, my estimate): registrational Phase 3 of about 700 patients (size not disclosed; LUCERNA enrols 500, SPOTLIGHT 565, GLOW 507, CheckMate 649 1,581) at about $175,000 a patient in a global cancer trial with long survival follow-up = about $122M; the rest of GIVA-2 (180 patients at about $150,000, about three-quarters still to pay) = about $20M; the gastric Phase 1b cohorts about $8M; commercial-scale manufacturing and process validation for a bispecific about $40M; filing and confirmatory follow-up about $20M; total about $210M, half $105M; plus about $15M for NovaBridge's half of nivolumab for the Phase 3 if Bristol Myers Squibb's free supply, which covers the Phase 1, is not extended (not disclosed); plus $3.9M of Bridge Health milestones, taken as NovaBridge's alone = about $124M, rounded to $125M. The Phase 3 cost is counted here once and not in the yearly spending. Against today: givastomig cost NovaBridge about $9M in the first half of 2026 after ABL Bio's reimbursements (my allocation of the $8.0M direct clinical cost and some staff), about $18M a year; the model charges $30.5M a year to the start of 2031. Remaining development cost, VIS-101 ($130M, NovaBridge's 58%, my estimate): a global non-inferiority Phase 3 of about 700 patients at about $75,000 a patient = about $52M; Visara's share of the Phase 2b and of a second or extended Phase 3 about $25M (Everest sponsors ASCEND; the cost split is not disclosed); manufacturing, long-term safety and filing about $35M; the development milestones owed under the AffaMed-AskGene licence, up to $115M, all counted because their triggers are not disclosed (the harshest reading, since such payments usually fall in part on approvals; with half due only on approval, a cost of about $110M, the model value is $1.15, with all due only on approval, about $89M, $1.24, and with none counted, $65M, $1.33); total about $227M; 58% = about $132M, rounded to $130M. Sales milestones (up to $360M) are in the margin. Launch years: givastomig, Phase 3 start about mid-2027 (my estimate: the August 2026 deck's year-end 2026 start has lapsed, the release of 25 Oct 2026 gives no start date, and no Phase 3 is on ClinicalTrials.gov at 11 Dec 2026); that gives interim data about the end of 2028 or early 2029 and approval in 2030 only if the FDA accepts response rate (the company's account of a meeting, not a published design); full approval on progression-free survival would come about a year later. I model launch at the start of 2031 (2031.0), between the two (mid-2030 in the first draft). VIS-101: Phase 2b readout about mid-2028 (registry July 2028), a Phase 3 started about 2027 to 2028 with a one-year endpoint reading out about 2030 to 2031, filing in 2031 and approval about the start of 2032; modelled launch 2032.5. Counting once: givastomig's line covers first-line gastric cancer only; the biliary, pancreatic, double-low and neoadjuvant uses have no line (no results) and their cost is in the spending, so no patient is in two lines. The risk that a trial fails or loses to its comparator is in the approval odds; the peak sales are what the drug would sell if approved, so the rivals reduce the share and not the odds, except for the 2 points taken for a changing standard of care. The minority's 42% of Visara comes off VIS-101's margin and cost and off Visara's cash (other assets), and Visara's spending on VIS-102 is charged at 58%. The TJ Biopharma stake is counted once at its carrying value with the deposit as debt. Where the fact files disagree or are open: the 79% response is labelled confirmed and unconfirmed by the ESMO poster, while the August 2026 deck called 77% at the earlier cut confirmed; the poster's label is used. The company guides GIVA-2 data to the second half of 2027 while the registry gives March 2030 for primary completion of its primary endpoint, progression-free survival by blinded central review, with response by central review a secondary endpoint and enrolment ending only in 2027; the 2027 data are therefore probably an early look at response, and calling them the progression-free survival readout, as the first draft did, was an inference. The finance file says the ADS has closed below $1 since about mid-November 2026, while the price history shows seven closes at or above $1.00 from 27 Nov to 7 Dec 2026, so the count began again on 8 Dec; if every close stays under $1.00 the thirtieth business day is 21 Jan 2027 (25 Dec, 1 Jan and 18 Jan are market holidays). Nasdaq's rule (Federal Register, 23 Jan 2025): a deficiency is a closing bid below $1.00 for 30 business days in a row; the company then has 180 calendar days and cures it with ten business days in a row at $1.00 or more; a second 180 days is open only to a company on, or moving to, the Nasdaq Capital Market; a company that carried out a reverse split in the prior year gets no cure period. The price feed labels the ADS as Nasdaq Global Market (not checked at Nasdaq). An earlier deficiency was cured on 11 Jun 2025 (20-F, from the fact file, not re-opened). Visara's ownership is 58% in the H1 2026 report and about 65% in the 20-F; 58% is used. The company's 105,000 first-line patients (58% of 180,000) use a cut-off it does not state; the peak is built on the trial's own cut-off. The H1 2026 one-off listing cost of $5.0M includes a $3.8M write-off of fees deferred at the end of 2025. Market figures against other tracker records: no tracker record covers a Claudin 18.2 or gastric cancer drug. For wet AMD, KOD puts the branded wet AMD market at about $8B and FDMT at about $12B by the mid-2030s; I use about $10B, the middle, because VIS-101 would launch in the 2030s, and I do not use OCUL's $8B, which is the US alone. Not found, and it matters: the Phase 3's size, start and agreed design; terms between NovaBridge and ABL Bio; the AskGene royalty and the timing of VIS-101's milestones; Vyloy's net price and regional split; any analyst peak-sales figure; option exercise-price ranges; sales under the at-the-market programme since June 2026; a balance sheet after 30 Jun 2026; spending guidance for 2026 and 2027; why Visara's ownership fell from 65% to 58%; the pending price of the TJ Biopharma stake. The PD-L1-positive share of Claudin 18.2-positive patients rests on 52 patients at US sites and one registry abstract. Earlier drugs and programmes without a line are described under other assets; VIS-102's licence cost ($7.0M) is taken off cash and its development is in the spending. Second check, 11 Dec 2026 (two first checks, then a review in Fable): two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts, and a review in Fable decided between them. Changes: givastomig's peak sales cut from $700M to $550M (share of eligible patients 30% to 25%, because its edge is in low expressers, where the result is 9 responders of 12 patients, and three large-company programmes are already in Phase 3; PD-L1-positive share of Claudin-positive patients 80% to 75%, on the drug's own Phase 1b and an Austrian registry); its approval odds cut from 22% to 20%, because the first draft matched its 44% after a good GIVA-2 result to the peers' base rates and not to their approval odds (median 40%); its launch moved from mid-2030 to the start of 2031 and its loss of exclusivity from mid-2042 to the start of 2043, because the Phase 3 has no start date in the latest release and is not registered; VIS-101's peak sales cut from $400M to $250M, because Vabysmo's US exclusivity ends about January 2034, before VIS-101's modelled peak; VIS-101's approval odds cut from 30% to 24% and its next-event odds from 60% to 55%, because the first draft gave credit for the design of a Phase 2b that has shown nothing; and the spending's end moved from mid-2032 to the start of 2033 (the lead drug's launch plus two years) and the raise from $440M to $490M, on the record's own cash schedule rebuilt for the later launch (shortfall $487.5M). Corrected: the peers' approval odds in givastomig's rationale, which were their base rates; the 2027 GIVA-2 data, called the progression-free survival readout, which are probably an early look at response; the Phase 3 start, called guided for year-end 2026, which only the August 2026 deck gave; the Eylea figure, which is US sales of Eylea and Eylea HD together; \"paid for\" by the Asian partner, which is only sponsored by it; the market's price for the drugs on the reported cash, about -$90M, not -$100M; the yearly cash spending, $66M in every place; the Hong Kong listing, which the filings do not call withdrawn; the auditor change, which the filing does not link to the material weaknesses; the Nasdaq count, which began again on 8 Dec 2026 after seven closes at or above $1.00; and the sentence that givastomig is all of the positive drug value, since both lines are now below zero. Both reviewers and the review kept the grades (Unproven, Early signal). The read changed from Value trap risk to Not cheap on closer look: the odds reviewer would have kept the first draft's read, but of the 23 records with a model value above the price and a value after costs below it, 19 read Not cheap on closer look, including the two closest cases, Bicycle and Eikon, and NovaBridge is 56% short after costs, where the read is decided; the commercial reviewer gave no read. The first draft's values were $1.44 a share (+55%), $0.47 after costs, a stress test of $1.40 and $0.24 after costs; the final ones are $1.07 (+15%), $0.41 (-56%), $1.40 and $0.28 (-70%). Not taken: the commercial reviewer's $450M peak (60% PD-L1-positive, resting on CPS 5 or more in high expressers and a cohort with unclear cut-offs; $0.98 a share, $0.39 after costs) and his keeping the launch at mid-2030 (the later date is the more cautious; with the first draft's dates and a $450M raise, $1.09 and $0.41 after costs); the odds reviewer's keeping the read at Value trap risk; cash on the tracker's usual basis, $183.8M (it raises the value by $0.23 a share, five months after the balance sheet, for a company where the cautious reading was asked for; $1.30, $0.43 after costs; the owner has been asked which basis the tracker should use); VIS-101's cost at about $110M with half its development milestones due only on approval (no source gives the triggers; $1.15); other assets at $29.5M, the stake at its January 2026 sale price (the lower carrying value is the cautious one; $1.17); and lower yearly spending (both reviewers kept $80M, the harsh end; at $53M with a $320M raise $0.46 after costs, at $43M with $270M $0.51). New since the draft: nothing; no filing since 28 Oct 2026 except insiders' forms (SEC filing list, 11 Dec 2026), no Phase 3 on the registry, and one news search found nothing after the 25 Oct 2026 release. Checked again when the changes were applied: the H1 2026 balance sheet (cash and equivalents $190,637K, short-term investments $210K, 270,740,388 shares issued and 3,942,189 in treasury); the January 2026 release (enrolment regardless of PD-L1; 23 of 26 and 16 of 26 at PD-L1 of 1 or more, the release not naming the score); ClinicalTrials.gov through its data service (GIVA-2's primary endpoint progression-free survival by blinded central review, response by central review secondary, primary completion March 2030; a search for givastomig, ABL111 and TJ033721 finds only GIVA-2 and the Phase 1, so no Phase 3 is registered); the release of 25 Oct 2026 (79%, 23 of 29; no Phase 3 start date, size or endpoints); Roche's release of 31 Jan 2022 on Vabysmo's US approval; and the annual meeting 6-K (meeting of 8 Sep 2026; one resolution, a director's removal, 107,925,508 for and 13,313,327 against; no reverse split, ADS ratio change or share authority proposed). All held. The odds reviewer's precedent of abicipar's refusal over eye inflammation was not confirmed at a source and is not used. Not re-checked: the ESMO poster image (the confirmed and unconfirmed label, the 14 of 17 and 9 of 12 subgroups, the safety table); the August 2026 deck and the March 2026 release on the FDA meeting; the 20-F (terms with ABL Bio, the price in the TJ Biopharma sale agreement, the terms of Visara's preferred stock, the June 2025 Nasdaq cure); the 6-K on the VIS-102 licence; the VIS-101 registry record and Phase 2a release; the Form 144 and three of the five insider Forms 4; sales of Vyloy, Vabysmo and Eylea; faricimab's patents and who is developing copies of it; the cancer incidence pages; the full text of the Austrian paper (PubMed's abstract only; its Claudin cut-off is its own); the listing tier at Nasdaq; the closing bid as against the closing price; the share-price moves on the days the first draft names. Not disclosed anywhere: the trigger of each VIS-101 licence milestone, the terms between NovaBridge and ABL Bio, and cash after 30 Jun 2026.",
+ "valueCase": {
+  "whyCheap": "The market pays nothing for the drugs. At $0.93 the ADSs are worth $107.9M against pro forma cash net of debt of $148.8M and $17.5M of other assets (the TJ Biopharma stake less the minority's share of Visara's cash), so the drugs are priced at about -$58M; on the reported 30 Jun 2026 cash, before the five months since and the VIS-102 payment, the figure is about -$90M. The ADS fell from a 52-week high of $5.19 to $0.93: by 11% on the day the January 2026 data disclosed gastritis, by 11% on the first trading day after the ESMO data of 25 Oct 2026 (no Phase 3 date, no survival data), by 10% on the day of the 2 Nov investor webcast and by 10% on 5 Nov, the day Hillhouse filed its exit (the links are coincidences in date; no source states a cause). The model puts both drug lines below zero, since at these odds neither is worth its remaining cost (givastomig -$5.0M, VIS-101 -$34.3M), and the shares at $1.07 a diluted ADS, +15%, which is cash at the valuation date plus the stake less the drugs' net cost. That cash is not free: after $80M a year of overhead and research outside the modelled drugs to the start of 2033 and a $490M raise at $0.93 the value is $0.41 (-56%). The mean analyst target of $8.67 would need givastomig peak sales of about $9.5B on this model.",
+  "marketFears": [
+   "Givastomig's results come from a single-arm cohort of 29 patients at the chosen dose, on top of nivolumab and chemotherapy, with confirmed and unconfirmed responses together",
+   "26% stopped givastomig for side effects and 39% had gastritis",
+   "The Phase 3 that the August 2026 deck put at the end of 2026 has not been registered and the October 2026 release gives no date, and the company would need a partner or a large raise to run it",
+   "About fifteen Claudin 18.2 Phase 3 trials, several run by Astellas and AstraZeneca, in the same patients",
+   "Overhead of about $43M a year, more than research, at a company with about 30 staff at the end of 2025, and management, finance chief and auditor all replaced in 2026",
+   "The ADS has closed below Nasdaq's $1 minimum bid again since 8 Dec 2026 and a large holder exited in November 2026"
+  ],
+  "closesGap": [
+   {
+    "event": "Registrational Phase 3 of givastomig registered and started (year-end 2026 in the August 2026 deck; no date in the 25 Oct 2026 release; by mid-2027 is my estimate)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Partnership or financing for givastomig or Visara (estimated; talks said to be in progress)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Form 20-F for 2026 with the year-end balance sheet (estimated)",
+    "date": "2027-04-15"
+   },
+   {
+    "event": "VIS-101 global Phase 3 start (guided for 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "GIVA-2 randomised Phase 2 data (guided for the second half of 2027)",
+    "date": "2027-10-31"
+   }
+  ],
+  "trapRisks": [
+   "The cash is spent before value is shown: on the costs assumed here cash lasts to about the first quarter of 2028 (the company says the fourth quarter of 2028), before any Phase 3 result, and about $490M more is needed to the start of 2033, about 527M new ADSs at $0.93, about four and a half times today's count and market value.",
+   "GIVA-2 shows little gain over nivolumab and chemotherapy: the model value falls to $0.82 and the value after costs to $0.33 (the new ADSs then counted at that lower model value, 597.9M of them).",
+   "A partner takes most of givastomig's value: NovaBridge keeps half today, and a licence of the US rights would cut the margin far below the 21% modelled.",
+   "Overhead stays at the first-half 2026 rate of about $43M a year, more than the company spends on research.",
+   "Visara's financing dilutes NovaBridge's 58%, or AffaMed's preference takes more than 42% of its value.",
+   "A Nasdaq deficiency: a closing bid below $1.00 for 30 business days in a row (from about 22 Jan 2027 at the earliest) starts 180 calendar days to cure with ten business days in a row at $1.00 or more; a second 180 days is open only to a company on, or moving to, the Nasdaq Capital Market, and a company that carried out a reverse split in the prior year gets no cure period."
+  ],
+  "financing": "Reported cash and short-term investments were $190.8M at 30 Jun 2026, with no debt; after the $7.0M VIS-102 payment and about $27M probably spent since, about $157M at the valuation date (my estimate). This is harsher than the tracker's other records, which take the balance sheet and adjust only for later financings and large payments; on that basis cash would be $183.8M and the model value $1.30 a share. $25.2M of the reported cash sits in Visara, 42% of which belongs in effect to its minority holder. Operating cash use was $32.9M in the first half of 2026 before any Phase 3. The company says cash lasts into the fourth quarter of 2028 and through the Phase 3 interim readout, and that it will need to raise more. The August 2025 offering raised $65.0M gross at $1.95 an ADS; an at-the-market programme with Leerink (up to $50M on its cover; the filing also names $21M) shows no sales. On the costs assumed here (overhead and other research of about $66M a year in cash, givastomig's half of the Phase 3 and VIS-101's Phase 3 at 58%) cash runs out about the first quarter of 2028 and the shortfall to the start of 2033 is about $490M. I assume that much new equity; a partner for givastomig or outside money at Visara is the likelier source, and would also take part of the value.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $1.07 per diluted ADS (118.74M) against the $0.93 price (+15%), and all of it is balance sheet: net cash of $148.8M and other assets of $17.5M are $1.40 an ADS, and the two drugs take off $0.33 (givastomig -$5.0M, VIS-101 -$34.3M). After $80M a year of overhead and unmodelled research to the start of 2033 and a $490M raise it is $0.41 (-56%). The stress test reads $1.40 only because it drops both drugs, which are below zero, and keeps the cash; after costs it is $0.28 (-70%). With both approvals certain the value after costs is still $0.78, and it reaches the price only at about $3.9B of givastomig peak sales against $0.55B modelled. The discount closes only if a partner pays for the Phase 3, overhead falls, or GIVA-2 gives a clear randomised result before the cash runs out; until then a holder owns cash that is being spent at about $120M a year on these inputs."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "givastomig (Claudin 18.2 x 4-1BB bispecific antibody), first-line Claudin 18.2- and PD-L1-positive gastric cancer",
+  "reason": "No NovaBridge drug has controlled data. Givastomig's case rests on a single-arm, open-label cohort of 29 evaluable patients at the chosen dose with nivolumab and chemotherapy, its own contribution untested; its randomised Phase 2 gives first data, probably an early look at response, in the second half of 2027 at the earliest, with its primary analysis later, and its Phase 3 has not started. NovaBridge keeps half of it outside Greater China and South Korea, faces about fifteen Claudin 18.2 Phase 3 trials from larger companies, and has no issued patent on it (exclusivity would rest on 12 years of biologic protection from approval). VIS-101 is an uncontrolled Phase 2a me-too of Vabysmo held through a 58% subsidiary. Graded Unproven because the value rests on assets without controlled proof; Short-lived does not fit because exclusivity would run to about the start of 2043 if approved.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "A randomised result that does not separate from nivolumab and chemotherapy",
+   "Larger rivals (zolbetuximab with pembrolizumab, AstraZeneca's Claudin 18.2 antibody-drug conjugate, Claudin 18.2 x CD3 bispecifics) setting a new standard first",
+   "Funding: a partner or a raise on terms that leave NovaBridge a smaller share of givastomig and of Visara"
+  ],
+  "checked": true,
+  "_checkNote": "Unproven confirmed by both reviewers and the review: no NovaBridge drug has controlled data. On the final inputs both lines are below zero (givastomig -$5.0M, VIS-101 -$34.3M). With the later launch givastomig's exclusivity would run to about the start of 2043."
+ },
+ "spending": {
+  "date": "2026-12-11",
+  "checked": true,
+  "annualUSDm": 80,
+  "annualBasis": "No spending guidance is given, so this is built from the first half of 2026. General and administrative: administrative expense $26.4M less $5.0M for the dropped Hong Kong listing = $21.4M, about $42.8M a year, including $12.9M a year of stock compensation; it rose $18.1M on a year earlier with the new chief executive's team, a commercial head and more staff, and Visara's own management is in it. Research that belongs to no modelled drug: R&D was $14.3M in the half after $5.1M of ABL Bio reimbursements; I put about $9.0M of it on the givastomig gastric line (most of the $8.0M of direct clinical cost, which the company attributes mainly to the Phase 1b and Phase 2, and about $1M of staff), whose future cost the model charges, leaving about $5.3M, $10.6M a year (ragistomig's share, the biliary, pancreatic and double-low cohorts, Visara's staff, other research); plus about $12M a year for NovaBridge's half of the further givastomig uses the company plans (a biliary pivotal trial from 2027 and others from 2028; my estimate, and low if they all start); plus VIS-102 development at Visara, about $8M a year, of which 58% is $4.6M = $27.2M. Selling and market access before a givastomig launch: about $95M for the collaboration from 2028 to the start of 2031 (my estimate; no budget given), NovaBridge's half $47.5M, about $7.8M a year over the 6.1 years to the start of 2033. Total 42.8 + 27.2 + 7.8 = $77.8M; I use $80M because headcount is still rising and the 2026 share plan adds 3% a year from 2027. Stock compensation (about $13.6M a year at the first-half rate) is counted as expensed; without it the figure is about $66M and the value after costs $0.50 instead of $0.41. Not in this figure: givastomig's remaining development ($125M, including NovaBridge's half of the Phase 3, counted there once) and VIS-101's ($130M), which the model charges, and selling cost after launch, which the margin covers. Check against today: this figure plus the development the model charges in 2027 ($30.5M for givastomig, $23.2M for VIS-101) is about $134M, against first-half 2026 costs of $40.7M, about $71M a year without the listing cost. The difference of about $63M is the Phase 3 (givastomig's half rises from about $18M a year today to $30.5M), VIS-101's Phase 3 at Visara ($23.2M), the further givastomig uses ($12M), pre-launch selling ($7.8M) and VIS-102 ($4.6M), none of which the first half carried. It is the harsh end: cash spending outside the drug lines was about $50M a year in the first half of 2026. At $53M a year, today's rate, with a $320M raise the value after costs is $0.46, and at $43M, overhead alone, with a $270M raise $0.51.",
+  "untilYear": 2033.0,
+  "untilBasis": "Givastomig, the lead drug, is modelled to launch at the start of 2031, and the tracker charges corporate cost for two years after a first launch, so to the start of 2033. Modelled givastomig sales are about $15M in 2031 and $119M in 2032 at NovaBridge's 21% margin, which would not cover the cost by then; VIS-101 launches only in mid-2032.",
+  "raiseUSDm": 490,
+  "raiseBasis": "Cash schedule from the valuation date (late November 2026) to the start of 2033, before interest income (about $4.7M a year today, not counted) and without the rest of the TJ Biopharma sale price, which cannot be dated: start $156.8M pro forma less the $0.5M of Bridge Health instalments = $156.3M. Yearly cash out: the spending above without stock compensation, about $66M ($66.4M); givastomig development $125M spread evenly to the start of 2031 (4.1 years), $30.5M a year; VIS-101 development $130M spread evenly to mid-2032 (5.6 years), $23.2M a year; $120.1M a year in all. December 2026: -$12.0M, $144.3M left. 2027: -$120.1M, $24.2M left. 2028: -$120.1M, -$95.9M. 2029: -$120.1M, -$216.0M. 2030: -$120.1M, -$336.1M. 2031: -$66.4M - $23.2M + about $1.3M of givastomig pre-tax profit on the model's sales (about $15M) = -$88.3M, -$424.4M. 2032: -$66.4M - $11.6M + about $15.0M (sales of about $119M) = -$63.0M, -$487.5M. The shortfall is about $487M, rounded to $490M. Cash runs out about March 2028 on these costs, against the company's into the fourth quarter of 2028; the difference is mainly VIS-101's Phase 3, which Visara is to finance on its own (without it cash lasts to about mid-2028), the further givastomig uses and the pre-launch cost. No contracted inflow can be dated. The model value ($1.07) is above the share price, so the new shares are counted at the price, $0.93: about 526.9M new ADSs, about four and a half times today's basic count; where a sensitivity takes the model value below $0.93 the engine counts them at the lower model value and more are needed. Equity less the spending is about -$225M before any raise, so the value after costs is an upper reading. The likelier source is a partner for givastomig or outside money at Visara, which would replace part of this raise with a share of the drugs. With the raise held at the first draft's $440M the value after costs would be $0.36.",
+  "_checkNote": "Both reviewers rebuilt the yearly figure against first-half 2026 spending and kept $80M, the harsh end of the range. With the later launch the end moved from mid-2032 to the start of 2033 and the raise from $440M to $490M, on the record's own cash schedule. The value after costs is below the price at any yearly cost above about $4M."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-11",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "givastomig-1l-cldn18-2-gastric",
+  "drug": "givastomig",
+  "indication": "First-line HER2-negative, Claudin 18.2-positive, PD-L1-positive (CPS 1 or more) advanced gastric, gastroesophageal junction and esophageal adenocarcinoma, with nivolumab and chemotherapy",
+  "evidence": "Single-arm, open-label Phase 1b: at 8 mg/kg with nivolumab and mFOLFOX6, 79% response (23 of 29 evaluable, confirmed and unconfirmed together), 97% disease control, median duration of response 15.2 months and median progression-free survival 16.9 months (13 events in 31 patients, 58% censored) at a median follow-up of 17.8 months; at 12 mg/kg 70% (28 of 40) and 10.4 months. No randomised data; the randomised Phase 2 (GIVA-2, 180 patients) gives first data in the second half of 2027 at the earliest, probably an early look at response, with the primary analysis of progression-free survival by central review later (registry primary completion March 2030).",
+  "vsStandard": "No head-to-head trial. Cross-trial, the response and progression-free survival are above nivolumab plus chemotherapy (60% and 8.3 months in CheckMate 649, central review) and zolbetuximab plus chemotherapy (10.6 months in SPOTLIGHT; 42.5% and 8.2 months in GLOW), but those were large randomised trials with blinded review and, for zolbetuximab, high expressers only, and the Japanese subgroup of the zolbetuximab trials alone reached 20.5 months. Tolerability is worse than the backbone: 26% stopped givastomig and 48% stopped some drug for side effects, against 42% stopping for side effects in CheckMate 649.",
+  "mechanism": "The target is validated: zolbetuximab is approved against Claudin 18.2 in this disease, and PD-1 antibodies are standard with chemotherapy. Tying 4-1BB co-stimulation to Claudin 18.2 is not validated: free 4-1BB agonists failed on liver toxicity (urelumab) or were dropped (acasunlimab), and givastomig's own contribution has not been isolated in a randomised trial.",
+  "path": "The company reports FDA alignment on potential accelerated approval on response rate in first-line HER2-negative, Claudin 18.2- and PD-L1-positive disease and on a global registrational protocol, with Fast Track and orphan designation; the Phase 3 (against nivolumab and chemotherapy) was put as early as year-end 2026 in the August 2026 deck, has no start date in the 25 Oct 2026 release and is not registered, its size is not disclosed, and the company has said it needs partners or financing.",
+  "risk": "A randomised comparison may shrink a single-arm result built on a small cohort with unconfirmed responses, and the side-effect discontinuation rate limits time on drug; the Phase 3 must be funded and started before rivals from Astellas and AstraZeneca change the standard.",
+  "provesIt": {
+   "event": "GIVA-2 randomised Phase 2 first data against nivolumab and chemotherapy (guided for the second half of 2027; probably an early look at response, with the primary analysis of progression-free survival later)",
+   "date": "2027-10-31"
+  },
+  "_checkNote": "Early signal confirmed by both reviewers and the review: open-label data in 29 evaluable patients, no published agreed pivotal design and no Phase 3 registered. Approval odds were cut from 22% to 20% because the first draft had quoted the peers' base rates as their odds. The 2027 GIVA-2 data are probably an early look at response, not the primary analysis of progression-free survival."
+ }
+}

@@ -1,0 +1,771 @@
+{
+ "ticker": "CATX",
+ "name": "Perspective Therapeutics, Inc.",
+ "exchange": "NYSE American",
+ "hq": "Seattle, Washington",
+ "website": "https://perspectivetherapeutics.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found (EDGAR index read 11 Dec 2026; the only Schedule 13D filer is Lantheus). Lantheus holds an exclusive option, bought in January 2024 for $28.0M, to negotiate a worldwide licence to VMT-alpha-NET, with no terms set; none of its options had been exercised at 30 Sep 2026 (Lantheus 10-Q), no deadline was found, and if talks fail it keeps a one-year right to re-enter them should a third party offer to buy or license the drug. Lantheus cut its holding from 10.0% to 3.9% between late August and 10 Nov 2026 (its last 3,000,000 shares sold at $0.80) and is itself being bought by Curium, which sells one of the two copies of Lutathera approved in September 2026. Its right of first offer and last look on a sale of the company expired on 8 Jan 2025. The shares have closed below $1 since early November 2026 (first on 3 Nov, at $0.88; the lowest close so far is $0.68, on 8 Dec 2026). NYSE American has no fixed $1 minimum price: its staff may act on a low price, and under a rule the SEC approved on 14 Aug 2026, from 1 Jul 2027 a close below $0.25 on any trading day brings immediate suspension and delisting proceedings with no cure period, as do reverse splits adding up to 200-to-1 or more within two years (a law firm's client alert of 27 Aug 2026, a secondary source; the SEC's order was not opened). No notice from the exchange and no reverse-split proposal is on EDGAR to 11 Dec 2026; the last split was 1-for-10 on 14 Jun 2024.",
+ "profile": "clinical_stage",
+ "oneLiner": "Perspective Therapeutics makes lead-212 radioligand medicines in its own plants; its lead, VMT-alpha-NET (bamzireotide navoxetan), is an alpha-emitting peptide for SSTR2-positive neuroendocrine tumours in a Phase 1/2a trial, with an end-of-Phase 2 meeting at the FDA aimed at the first quarter of 2027 and a Phase 3 planned to start in 2027.",
+ "whyOnList": "Found by the Candidates tab's registry sweep for [212Pb]bamzireotide navoxetan and researched in full on 11 Dec 2026. At $0.76 the market value is $92M against cash of $201.7M and a $1.6M note, so the market pays about -$108M for the drugs and the plans: it expects the cash to be spent. The model agrees. It values VMT-alpha-NET at -$96M, because at $230M of peak sales its profits do not cover its Phase 3 even if it is approved, which with cash gives $0.86 per share (+13.5% against the price). After $100M a year of overhead, other research, plant running cost and selling cost before launch to early 2035 and the $760M of new shares that a launch about spring 2033 would need, it is $0.29 (-62%). The next 18 months turn on the FDA's view of a Phase 3 design, the start of that trial, the plants and the raise that pays for both.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Radiopharmaceuticals"
+ ],
+ "market": {
+  "price": 0.76,
+  "priceDate": "2026-12-10",
+  "marketCapUSDm": 91.8,
+  "sharesBasicM": 120.76,
+  "sharesDilutedM": 120.76,
+  "sharesNote": "Basic: 120,758,815 shares at 4 Nov 2026 (cover of the Q3 2026 10-Q, filed 9 Nov 2026): 114,160,769 at 30 Sep 2026 plus 6,598,046 pre-funded warrants (exercise price $0.001) exercised in October 2026; no pre-funded warrants are left, and no shares issued since the cover date were found to 11 Dec 2026 (the Form 4s of 12-19 Nov 2026 are open-market purchases). $0.76 x 120.76M = $91.8M. Diluted by the treasury method at $0.76: 13,672,484 options at 30 Sep 2026 (weighted average exercise price $4.92 at 31 Dec 2025; the 2025 grants were at $1.80 to $4.83, and options are granted at the closing price, which was $2.75 to $5.40 at each month end from January to September 2026) and 338,715 warrants at a weighted $2.70 are all above the price, and no restricted or performance units are disclosed, so diluted = basic = 120.76M. Not counted: any options granted from October to December 2026 near the price (not found). At the mean analyst target of $8.42 the options and warrants would add about 6M shares by the treasury method on the 2025 average price (13.67M x (1 - 4.92/8.42) + 0.34M x (1 - 2.70/8.42) = about 5.9M), about 126.7M in all; the 2026 grant prices are not disclosed, so this is approximate. One class of common stock, traded directly (no depositary shares). The charter authorises 750,000,000 common shares (10-Q balance sheet): about 629M are unissued, about 615M after the 14.0M options and warrants, and at $0.76 they would bring in about $470M, less than the $760M raise assumed in the cost block, which is 1,000M shares; selling that many would need stockholders to approve more shares or a reverse split, and none is proposed. Shares sold through the at-the-market programme after the cover date would not show until the 10-K; none is disclosed.",
+  "cashUSDm": 201.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported, 30 Sep 2026 (10-Q): cash and equivalents $41.0M plus short-term investments $160.7M = $201.7M. No restricted cash on the balance sheet. Since then: the October 2026 pre-funded warrant exercise brought in at most about $6.6K at $0.001 a share (not stated; ignored), and no financing, large receipt or large payment is disclosed to 11 Dec 2026. Nothing pro forma. Cash spent since 30 Sep 2026 (about $35M a quarter of operating cash use and capital spending) is not deducted, as in the other records.",
+  "debtUSDm": 1.6,
+  "debtNote": "The only borrowing is a 6.15% promissory note on the Coralville, Iowa, land and building: $1,583K at 30 Sep 2026, a balloon of about $1.5M due 29 Dec 2027 (10-Q note 13). Left out by the tracker's definition: deferred income of $26.6M, the unrecognised part of Lantheus's $28.0M option payment, which the agreement says carries no repayment and which is released to income as the options expire; operating leases of $2.1M; accounts payable and accruals of $38.4M. Commitments not on the balance sheet, carried in the cash schedule under spending: about $54.5M to a general contractor for the Chicago-area and Los Angeles-area sites, about EUR 49.0M with Comecer for equipment (the part already paid is not stated), and about $9.9M of take-or-pay thorium-228 purchases from the Department of Energy through 2027.",
+  "quarterlyOpexUSDm": 34.3,
+  "runwayGuidance": "Q3 2026 release and 10-Q (9 Nov 2026): cash of about $202M is expected to fund planned clinical milestones and operations 'into 2028'. Every earlier statement in 2026 (the 424B5 of 2 Feb, the 10-K of 16 Mar, the releases of 11 May and 10 Aug) said 'into late 2027'; the runway lengthened by a few months between August and November with no new money and no reason given. No cost guidance in figures. Nine months of 2026: operating cash use $83.5M and capital spending $25.6M (about $36M a quarter together); Q3 operating expenses $34.3M (R&D $26.1M, G&A $8.3M) including $3.1M of stock compensation.",
+  "ltmRevenueUSDm": 0.2,
+  "consensusPriceTargetUSD": 8.42,
+  "analystRatingSummary": "14 analysts (S&P Global data on stockanalysis.com, updated 7 Dec 2026; secondary): consensus Strong Buy (11 Strong Buy, 1 Buy, 2 Hold); mean target $8.42, median $8.00, range $1 to $15. Cuts after the October data: UBS $8 to $3 (4 Dec), Bank of America $5 to $1 and Hold (13 Nov), Piper Sandler $14 to $8 (10 Nov); RBC Hold $4, BMO $11 and BTIG $14 (10 Nov), Truist $8 (7 Dec). Older aggregator figures of $12.79 to $13.46 predate those cuts. The reasons for the cuts are behind paywalls."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Lantheus's option is only a right to negotiate, with no milestone, royalty or option fee set, so no partner payment is counted; the $28.0M it paid in 2024 is already in cash. GT Medical royalties on the brachytherapy business sold in 2024 (about $0.2M a year, the last measurement period ending April 2028) and the 279,516 GT Medical shares (valued at $0.2M) are too small to count. NIH grant income ($0.2M in nine months of 2026) is not counted. Tax: federal operating losses of $139.3M at 31 Dec 2025 ($89.6M without expiry, $49.7M expiring 2026 to 2037), state losses of $34.2M and federal research credits of $6.0M would shelter early profits; no Section 382 study has been done. The tracker taxes every drug's profit at 21% and does not value tax losses. Not valued as lines, for lack of a basis for peak sales or timing: VMT01 in melanoma, PSV359 in FAP-positive tumours, PSV594 (CCK2R, not yet given as a therapy), the CB7-Adma pre-targeting platform, the PSMA and GRPR candidates and the lead-212 generator technology; their cost is in the yearly spending. The $40.0M of IPR&D and $117.9M of property on the balance sheet are not added: the plants earn their value only through the drugs.",
+ "thesis": {
+  "bull": [
+   "Confirmed responses of 30% at both doses in a single-arm trial: at the 10 Sep 2026 cut-off 14 of 46 patients at 5.0 mCi (15 of 46, 33%, with one unconfirmed) and 6 of 20 at 6.0 mCi (10 of 20, 50%, with four awaiting confirmation). That is above the 13% in Lutathera's label (NETTER-1, midgut tumours) but below the 43% Lutathera reached by central review in NETTER-2 (first line), so no edge over the standard drug is shown; 72% were free of progression at 18 months, against about 65% in the label of an approved radiotherapy the company does not name (by inference Lutathera in NETTER-1; not head to head).",
+   "No dose-limiting toxicity, no grade 4 or 5 events, no discontinuation for side effects, no dysphagia and no myelodysplasia in 68 patients; grade 3 blood events in 7.4%.",
+   "The target is proven: SSTR2 radioligands have won four randomized trials (NETTER-1, NETTER-2, COMPETE, ACTION-1), and Lutathera sold $816M in 2025.",
+   "Sanofi has reportedly set aside AlphaMedix, the only other lead-212 drug for SSTR2 (one paywalled trade report, seen in a search summary), which would leave Perspective's as the lead-212 option in neuroendocrine tumours.",
+   "Wholly owned with its own supply chain (thorium-228 from the Department of Energy, its own generator, a New Jersey plant with suites already fitted for a Phase 3 and three more regional sites); composition-of-matter patents to 2041 before extension; EU orphan designation; $201.7M of cash, about twice the market value."
+  ],
+  "bear": [
+   "Nothing is agreed with the FDA: the end-of-Phase 2 meeting is aimed at the first quarter of 2027, and the design, comparator and size of the Phase 3 are unknown. A randomized trial with progression-free survival as the endpoint would read out four to four and a half years after it starts, so a launch is unlikely before about 2033.",
+   "It would arrive years behind Lutathera, two cheaper copies approved in September 2026, ITM's edotreotide (turned down in August 2026 on manufacturing grounds only) and BMS's actinium drug RYZ101, which met its Phase 3 goal on 12 Oct 2026.",
+   "Kidney safety may cap the dose: two grade 3 kidney injuries in 68 patients (one began about two years after the patient's last dose, was judged possibly related and is ongoing), grade 1 creatinine rises in 11 of 64 at an earlier cut-off, and an Iowa investigator trial in patients already given a radioligand reported a fall in kidney function that raised concern for a dose-limiting toxicity. Grade 3 or worse events fell from 21 of 56 and 23 of 64 at earlier cut-offs to 20 of 68, which suggests the way of counting changed.",
+   "Cash lasts into 2028 while two plants and a Phase 3 must still be paid for: on the costs assumed here about $760M more is needed before a launch could pay its way, more than eight times today's market value.",
+   "Sanofi set aside the same isotope on the same target, reportedly over dysphagia, kidney effects and competition; Lantheus sold most of its stake at prices down to $0.80 without exercising its option; BMS ended its nivolumab supply for VMT01 for economic reasons.",
+   "The shares are below $1 on NYSE American, and a raise at these prices would multiply the share count several times."
+  ],
+  "keyDebate": "Is VMT-alpha-NET an alpha emitter that the FDA will let into a short, response-driven path and that wins share from Lutathera on response rate, or a later entrant that must run a long randomized trial against cheap copies and a positive actinium rival while its cash runs out? The model takes the second, longer path: at $230M of peak sales and 20% odds the drug is worth -$96M, and the value after costs is $0.29 a share; the value after costs reaches the price only at about $5.4B of peak sales."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Around year-end 2026",
+   "certainty": "guided",
+   "event": "Site start-up preparations for the VMT-alpha-NET Phase 3 (the 10 Aug 2026 release had targeted site activation around year-end 2026, subject to FDA feedback; the 23 Oct 2026 release speaks of preparations only)",
+   "assetId": "vmt-alpha-net-gep-net",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Sites named and contracted without waiting for the FDA meeting, with no change to the guided 2027 start.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/728387/000119312526429770/catx-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Late 2026",
+   "certainty": "guided",
+   "event": "VMT01 (melanoma): the six patients given VMT01 with nivolumab reach 24 weeks of follow-up (no line in the model; BMS ended the nivolumab supply agreement in September 2026)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Confirmed responses in at least two of the six, and a stated plan for the combination arm after the BMS wind-down.",
+   "sourceUrl": "https://finviz.com/news/380193/perspective-therapeutics-provides-recent-business-highlights-and-reports-2q-2026-results"
+  },
+  {
+   "date": "2027-03-16",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mid to late Mar 2027 (estimated from the 16 Mar 2026 filing)",
+   "certainty": "estimated",
+   "event": "2026 results and 10-K: cash at the end of 2026, the runway, the capital still to be spent on the plants, and any word on the FDA meeting",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Cash of about $165M or more at 31 Dec 2026, the runway still into 2028 with the remaining plant cost stated, and a date for the FDA meeting.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/728387/000072838726000004/catx-20251231.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027",
+   "certainty": "guided",
+   "event": "Construction of the Chicago-area manufacturing site complete",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Construction finished on time and within the contractor commitments, with a date for the site's first production for trials.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/728387/000119312526453708/catx-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "End-of-Phase 2 meeting with the FDA on VMT-alpha-NET in SSTR2-positive neuroendocrine tumours: the design, comparator, endpoint, size and dose of a registration trial (the company may propose patients whose every target lesion is SSTR2-positive)",
+   "assetId": "vmt-alpha-net-gep-net",
+   "type": "Regulatory",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "A single Phase 3 of about 300 to 400 patients agreed, against a control that does not have to be beaten head to head on progression (or with an interim on response that could support accelerated approval), at the planned cumulative 20 mCi, with no extra kidney monitoring or dose cap; the company says when the minutes arrive.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/728387/000119312526453712/catx-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By mid-2027",
+   "certainty": "guided",
+   "event": "VMT01 (melanoma): the five patients treated since the 3.0 mCi monotherapy cohort reopened reach 24 weeks of follow-up",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "Confirmed responses in at least two of the five, enough to set a dose and a registration plan; SITC 2026 showed 2 partial responses in 8 patients at that dose.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/728387/000119312526453712/catx-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (estimated; not guided)",
+   "certainty": "estimated",
+   "event": "Equity raise, partnership or licence for VMT-alpha-NET to pay for the Phase 3 and the plants (cash is guided into 2028; I assume about $760M of new equity before a launch, the first part during 2027)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A licence or partnership that pays for the Phase 3 with money up front, rather than shares sold near today's price.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/728387/000119312526453712/catx-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided for the programme; the cohort and the half-year are my estimate)",
+   "certainty": "guided",
+   "event": "VMT-alpha-NET: first data from the fourth cohort (20 patients given a cumulative 20 mCi in front-loaded doses; closed 30 Oct 2026), the dosing closest to the planned Phase 3 dose",
+   "assetId": "vmt-alpha-net-gep-net",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Confirmed responses at or above the 30% seen at 5.0 mCi, no dose-limiting toxicity and no new kidney signal on the front-loaded schedule, with the Phase 3 dose stated.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/728387/000119312526483713/catx-ex99_1.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; the quarter is my estimate)",
+   "certainty": "guided",
+   "event": "First patient in the VMT-alpha-NET Phase 3 (guided for 2027 after the FDA's feedback)",
+   "assetId": "vmt-alpha-net-gep-net",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "The trial registered on ClinicalTrials.gov with the design agreed at the FDA meeting and first patients dosed by the end of 2027, with supply from more than one site.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/728387/000119312526450709/catx-ex99_1.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (Los Angeles); end of 2027 (four regional sites)",
+   "certainty": "guided",
+   "event": "Los Angeles-area manufacturing site, and four regional sites operating by the end of 2027 (10 Aug 2026 release)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Los Angeles running in the second half of 2027; a slower Houston build would be read as a cut to save cash.",
+   "sourceUrl": "https://finviz.com/news/380193/perspective-therapeutics-provides-recent-business-highlights-and-reports-2q-2026-results"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided)",
+   "certainty": "guided",
+   "event": "PSV359 (FAP-positive solid tumours): next clinical update, the first with any response data (no line in the model)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "Confirmed responses at the 6.0 mCi dose in solitary fibrous tumour or another FAP-positive cancer, with no dose-limiting toxicity.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/728387/000119312526453712/catx-20260930.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "31 Dec 2027 (registry)",
+   "certainty": "estimated",
+   "event": "Primary completion of the VMT01 Phase 1/2a trial (NCT05655312) on the registry; balloon payment of about $1.5M on the Coralville note due 29 Dec 2027",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A recommended Phase 2 dose for VMT01 and a decision on whether to go on alone or seek a partner.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05655312"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-01-31",
+   "dateLabel": "31 Jan 2028 (registry)",
+   "certainty": "estimated",
+   "event": "Primary completion of the PSV359 Phase 1/2a trial (NCT06710756) on the registry",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A recommended Phase 2 dose and a plan, agreed with the FDA, for solitary fibrous tumour under the Fast Track designation.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06710756"
+  }
+ ],
+ "assets": [
+  {
+   "id": "vmt-alpha-net-gep-net",
+   "drug": "bamzireotide navoxetan",
+   "brand": "none yet",
+   "codes": "[212Pb]VMT-alpha-NET",
+   "indication": "SSTR2-positive unresectable or metastatic gastroenteropancreatic neuroendocrine tumours in patients not previously given a radioligand (bronchial NETs and paragangliomas included in the peak; meningioma not modelled)",
+   "modality": "radioligand (peptide)",
+   "target": "SSTR2",
+   "mechanism": "A peptide that binds somatostatin receptor 2, the receptor Lutathera targets, carrying lead-212. Lead-212 decays through bismuth-212 to emit alpha particles, which deposit far more energy over a few cell widths than the beta particles of Lutathera's lutetium-177. A lead-203 version of the same molecule is used for imaging to select patients and measure dose. Lead-212 has a half-life of about ten hours, so each dose is made close to the patient, in the company's own sites, from a generator loaded with thorium-228 bought from the Department of Energy.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1/2a (NCT05636618, open label, single arm, no comparator; 300 patients planned; registry primary completion 26 Nov 2029). 68 patients treated at the 10 Sep 2026 cut-off: 2 at 2.5 mCi per dose, 46 at 5.0 mCi and 20 at 6.0 mCi, up to four doses eight weeks apart; a fourth cohort of 20 patients given 20 mCi in front-loaded doses (6, 5, 5 and 4 mCi) closed on 30 Oct 2026 with no data yet, and a meningioma cohort has treated 2. The company plans a registration trial at a cumulative 20 mCi in up to four doses (10 Aug 2026 release) and targets an end-of-Phase 2 meeting with the FDA in the first quarter of 2027 and a Phase 3 start in 2027; no design, comparator, endpoint or size is agreed or disclosed, and no filing date is guided. Investigator trials run by the NCI (NCT06427798 after an earlier radioligand; NCT06479811 in other SSTR2-positive cancers) and the University of Iowa (NCT06148636, kidney-dose-capped dosing after an earlier radioligand) use the same drug. The stage is the one it stands at today, as the rules require while the Phase 3 has not started.",
+   "designations": "FDA Fast Track (2022, on preclinical data) for SSTR2-positive neuroendocrine tumours; EU orphan designation for gastroenteropancreatic NETs (European Commission, July 2026). No US orphan designation found (the 10-K says the company may seek it), no Breakthrough Therapy designation.",
+   "rights": "Wholly owned worldwide; no partner in any territory. Lantheus holds an exclusive option, bought for $28.0M in January 2024, to negotiate an exclusive worldwide licence carrying royalties and milestones; no terms are set, no exercise or expiry has been reported, and no deadline was found; if talks fail it may re-enter them for a year should a third party offer to buy or license the drug. The patents are licensed exclusively from the University of Iowa Research Foundation, which is owed a royalty on sales and a share of any sublicence income, at rates not disclosed (the 10-K says only that they are within market parameters), and performance and financial milestones of undisclosed size. Supply: thorium-228 nearly all from one source (the Department of Energy, take-or-pay of about $9.9M through 2027), single vendors for generator resin columns and generator assembly.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "My estimate: 30%, lowered from the first draft's 34% at the second check. Perspective would make and sell the drug itself in the US, about 75% of sales (the peak's split), about $170M at the peak and about 2,900 doses a year, made in four or five regional plants at two or three doses a working day each. Of US sales, the plants ($40M to $50M a year, my estimate), isotope, generators, quality release and couriers take about a third; selling, access and medical staff ($30M to $35M) about a fifth; the company's own overhead once the cost block ends about 8% (it is $33M a year today); and the University of Iowa about 3% (assumed; the royalty is not disclosed, and the 10-K says only that it is within market parameters). About 36% is left. The company has no plan, site or partner outside the US, so I assume sales there (about 25%) go through a licensee paying about 15%, about 13% after Iowa's share. 0.75 x 36 + 0.25 x 13 = 30%. The first draft had 34% (the US at 45% on 70% of sales); that left no room for the company's own overhead once the cost block ends ($33M a year today, about a fifth of US sales at this peak), and at $230M the plants' fixed cost is spread over about 2,900 doses a year, so it was lowered. Both are below the tracker's 55% to 65% for an owned cancer drug (CELC, OLMA, NRIX, IAM and RLAY use 42% to 60% after royalties), because a dose decaying in hours must be made for each patient, with the cost of isotope, generators, quality release and courier that a lutetium or small-molecule drug does not carry; Telix's PSMA radioligand in this tracker carries 50% after an assumed royalty, with a longer-lived isotope. Range 24% to 36%. With Iowa's share at half the margin would be about 31%, at twice about 27%. The plants' construction is a capital cost in the cash schedule, not in the margin; the plants' running cost before launch is in the yearly spending.",
+   "peakSalesUSDm": 230,
+   "peakSalesBasis": "My estimate, built from the bottom up; no published peak-sales figure was found (the Candidates tab's quick pass assumed $600M from 15,000 patients x 20% x 4 doses x $50,000, unchecked). Patients: US incidence of gastroenteropancreatic NETs was 3.56 per 100,000 in 2000-2012 (SEER), about 11,900 a year at today's population, and the disease is long-lived (171,321 US patients with a NET diagnosed in the past 20 years in 2014). The market file has no European count and no share of tumours that carry SSTR2, so I work from what the class sells: Lutathera, the only SSTR2 radioligand sold until September 2026, sold $816M in 2025. It is running at about $875M a year ($655M in nine months of 2026). The US was 72% of its sales in the fourth quarter of 2025 ($147M of $203M, Novartis report of 4 Feb 2026), about $590M of 2025 sales; at about $230,000 net per patient (four doses at a list price that rose from $55,896 in April 2024 to $67,044 a dose in January 2026, less discounts and doses not given) that is about 2,560 US patients a year starting a radioligand (the first draft had 2,100 on an assumed 60% US share). That number should grow about 4% a year, to about 4,100 by 2037 (my estimate): the list price rose about 20% from April 2024 to January 2026 while sales grew 13% in 2025 and 7% in nine months of 2026, so the count of patients is growing slowly today, and first-line use after NETTER-2, cheaper copies and incidence should add some. VMT-alpha-NET is aimed at patients not yet given a radioligand. By its launch about spring 2033 (my estimate) it would meet Lutathera, two cheaper copies approved in September 2026, probably ITM's edotreotide (Phase 3 positive, turned down in August 2026 on manufacturing only) and BMS's actinium RYZ101 (Phase 3 positive in October 2026 after Lutathera; no trial in patients never given a radioligand is registered (ClinicalTrials.gov, 11 Dec 2026)). I give it 18% of the patients starting a radioligand, not the first draft's 25%, which rested on a response rate about twice Lutathera's: that holds against the 13% of NETTER-1 only, and against the 43% Lutathera reached first line in NETTER-2 no edge is shown. The share depends on a Phase 3 whose comparator is not set: about 12% to 15% (about $150M) if the drug is approved against standard therapy with no claim over a lutetium radioligand, about 30% (about $450M) after a head-to-head win, and the first path is about three times as likely as the second if the drug is approved (0.5 x 55% against 0.5 x 20%, the split the odds use). 740 US patients x about 3.6 doses x about $58,000 net a dose (about $210,000 a patient, below Lutathera's list course of $268,000 because the copies will pull the benchmark down) = about $155M; plus about 10% for bronchial NETs and paragangliomas, which the Phase 1/2a includes = about $171M. Outside the US: 25% of the total through a licensee (Lutathera's was 28% in the fourth quarter of 2025; a lead-212 drug needs local production that no one has built in Europe) = about $230M, about 28% of Lutathera's 2025 sales. The blend of the two paths gives the same (0.73 x $150M + 0.27 x $450M). This is conditional on approval; the comparator is counted the same way in the odds and in the peak. Range: about $100M (12% share at about $150,000 a patient) to about $480M (a head-to-head win, about 30% of patients at $230,000, 30% of sales outside the US). Not counted: meningioma (2 patients treated, no data), patients given a radioligand before (the NCI trial; RYZ101's setting) and other SSTR2-positive cancers.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.25,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "Composition-of-matter patents licensed from Iowa expire in 2041 in the US (two issued US patents; also issued in China, Australia and Japan), 'subject to any applicable patent term extensions' (10-K, patent data at 10 Mar 2026). A drug first tested under an IND in 2022 and approved about 2033 would qualify for the full five-year extension, to about 2046 (the 14-year cap from approval, about 2047.25, does not bind). New-chemical-entity exclusivity (five years, to about 2038.25) ends before the patents. I take 2043, two of the five years: a peptide radioligand approved under an NDA, as Lutathera was, would be open to a Medicare price from about nine years after approval, about 2042.25, unless every approved use is orphan (the 2025 orphan exclusion; the drug has EU, not yet US, orphan designation); copies of Lutathera reached the market in September 2026 after a court found its patent invalid; and the tracker's records do not follow one rule on extensions. With exclusivity two years shorter (2041) the model value is $0.84 a share and $0.29 after costs; at 2046, $0.89 and $0.29. The engine erodes sales after 2043 on its curve for peptides and biologics, which fits a radioligand that copies must make in their own facilities (Lutathera grew 3% in the quarter its copies were approved).",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% (rnpv-daily-prompt.md), the stage as it stands today, since the Phase 3 has not started; the tracker's other cancer records put a Phase 2 base at 11% to 25% (CELC 11, ORIC and IAM 15, RLAY 25). Up: the target is validated four times over in randomized trials of SSTR2 radioligands (NETTER-1, NETTER-2, COMPETE and ACTION-1, the last with an alpha emitter); confirmed responses of 30% at both doses with more pending (14 of 46 at 5.0 mCi; 6 of 20 at 6.0 mCi, with 10 of 20 counting four unconfirmed) are above Lutathera's 13% in NETTER-1 (midgut tumours) but below the 43% it reached by central review in NETTER-2, across trials, so they show activity and no edge over the standard; 72% progression-free at 18 months; no dose-limiting toxicity, no grade 4 or 5 event and no discontinuation for side effects in 68 patients; Fast Track. Down: no design agreed with the FDA, and the comparator is unknown (beating a lutetium radioligand head to head on progression is a much higher bar than the single-arm data show); single-arm, open-label data with responses whose reader is not stated, mixed doses and a median follow-up of 34 weeks at the higher dose; a front-loaded fourth cohort still unreported, so the Phase 3 dose rests on 46 patients at the planned 20 mCi; kidney safety (two grade 3 acute kidney injuries, one of which began about two years after the patient's last dose, was judged possibly related and is still ongoing, creatinine rises in 11 of 64 at the March 2026 cut-off, and a concern for a kidney dose-limiting toxicity in the Iowa trial in patients already given a radioligand) in a treatment whose dose is limited by the kidney; grade 3 or worse counts that fall from 21 of 56 and 23 of 64 to 20 of 68, which suggests the counting changed; Sanofi set aside the other lead-212 SSTR2 drug, reportedly over dysphagia, kidney effects and competition; a first commercial-scale lead-212 supply chain that the FDA has not inspected, when ITM's lutetium drug was turned down on manufacturing alone. I put the chance that a Phase 3 is agreed with the FDA, paid for and started at about 65% (cash lasts into 2028 and the shares are below $1); a positive Phase 3 at about 37%, which is about 55% if the trial need not beat a lutetium radioligand head to head and about 20% if it must, the two designs taken as equally likely (ORIC's rule for a randomized trial after a single-arm Phase 2 gives 35% to 50% for the Phase 3 itself); and approval after a positive trial at about 85% (manufacturing at new sites, kidney follow-up): 0.65 x 0.37 x 0.85 = 20%. The next-event odds are lower, 45%, because they are for the narrower outcome the catalyst describes: the meeting held and reported (about 85%) and a design with no head-to-head requirement (about 50%). The peak sales use the same split between the two designs. Against peers at the same stage: above Iambic's IAM1363 (12%, confirmed responses of 23% in a crowded HER2 field, no FDA agreement), level with or a little above Relay's first-line zovegalisib (18%, uncontrolled later-line data, design discussed with the FDA) on the strength of the validated target, and below ORIC's enozertinib (25%, a registration design aligned with the FDA). The figures rest on confirmed responses, not best responses; there is no controlled data.",
+   "keyTrial": "NCT05636618: Phase 1/2a, multicentre, open label, single arm; Part 1 dose finding (adaptive, up to about 200 patients, up to four doses about eight weeks apart, amino acids given to protect the kidneys) and Part 2 expansion at the recommended dose (up to about 100: gastroenteropancreatic NETs, bronchial NETs, paragangliomas and meningioma); adults with SSTR2-positive unresectable or metastatic NETs never given a radioligand; primary endpoints dose-limiting toxicity in the first 42 days, response by RECIST 1.1 (RANO for meningioma) to week 96, and adverse events; 20 US sites; start 27 Sep 2023. The registration trial is not designed yet (end-of-Phase 2 meeting targeted Q1 2027).",
+   "efficacy": "Cut-off 10 Sep 2026 (ESMO, 23 Oct 2026; NANETS, 5 Nov 2026; 10-Q), RECIST 1.1; the releases do not say who read the scans and report no central review. Responses: 0 of 2 at 2.5 mCi; 15 of 46 (33%) at 5.0 mCi, 14 confirmed (30%) and one awaiting confirmation at 72 weeks; 10 of 20 (50%) at 6.0 mCi, 6 confirmed (30%) and 4 awaiting confirmation; 25 of 68 (37%) counting unconfirmed. Disease control 89% at 5.0 mCi and 95% at 6.0 mCi. Progression-free: 85%, 74% and 72% at 6, 12 and 18 months across cohorts (ESMO gave 86% at 6 months); 83%, 71% and 69% at 5.0 mCi. Median follow-up 128, 76 and 34 weeks by cohort. No median progression-free survival and no duration of response reported. A retrospective subgroup of gastroenteropancreatic NETs with SSTR2 in every target lesion (57 patients): responses 22 of 57 (39%; my arithmetic, 19 confirmed and 3 awaiting), 14 of 38 at 5.0 mCi all confirmed; 91%, 78% and 75% progression-free at 6, 12 and 18 months. Earlier cut-offs: 8 of 23 confirmed at 5.0 mCi (ESMO 2025); 9 confirmed and 1 unconfirmed of 23 (AACR, March 2026). For comparison, not head to head: Lutathera 13% response and a progression hazard ratio of 0.21 in NETTER-1 (label) and 43% by blinded central review in NETTER-2 (51% pancreatic, 33% gastrointestinal); Sanofi's lead-212 AlphaMedix 19% confirmed after an earlier radioligand (ESMO 2025, secondary).",
+   "safety": "At the 10 Sep 2026 cut-off (68 patients): no dose-limiting toxicity, no grade 4 or 5 adverse event, grade 3 events in 20 (29%), grade 3 blood events in 5 (7.4%, lymphopenia needing no treatment), no related serious event in the reporting window, no discontinuation for an adverse event, no dysphagia, no myelodysplasia so far. Kidney: two grade 3 acute kidney injuries (3%), one that began about two years after the patient's final treatment, judged possibly related and ongoing, the other unlikely related and resolved; one creatinine above 2 mg/dL in a patient who stopped early for progression, during later therapy. The late injury falls outside the treatment-emergent window in which the releases count related serious events; the window is not defined. At the March 2026 cut-off, creatinine rises were reported in 11 of 64 patients, all grade 1. The counts conflict: grade 3 or worse events were 21 of 56 (37.5%, including one transient grade 4 lymphopenia) at the December 2025 cut-off and 23 of 64 (36%) at March 2026, then 20 of 68 (29%, no grade 4) at September 2026. A count cannot fall in the same patients unless the way of counting changed; the later releases refer to a treatment-emergent window, but the sources do not explain the change, and both figures are given here. In the Iowa investigator trial (patients already given a radioligand, dose capped by kidney dose) one patient's creatinine clearance fell at six months, which the investigators said raised concern for a dose-limiting toxicity. Lutathera's label lists renal failure in under 1% (8 patients) and myelodysplasia in 2.3% at a median follow-up of 76 months, so kidney and marrow effects of an alpha emitter need years of follow-up.",
+   "evidenceGaps": "No controlled data. No agreed registration design, comparator, endpoint, size or dose; no filing date. No duration of response or median progression-free survival. Four of the ten responses at 6.0 mCi are unconfirmed. The front-loaded 20 mCi fourth cohort (20 patients) has no data yet. The ENA 2026 poster (20 Nov 2026) was not found. Dose reductions are not reported. No results from the NCI trials beyond a safety abstract seen in a search summary. The reason the grade 3 counts fell is not given. Whether the FDA will accept patients selected for SSTR2 in every target lesion as the registration population is not known. Lutathera's US share of sales is known for one quarter only (72% in the fourth quarter of 2025); the net prices of Lutathera and its copies and a European patient count were not found. The releases do not say who read the scans, and the patients' tumour grades and sites are not reported, so the fairer of the two Lutathera comparisons (13% in NETTER-1, 43% in NETTER-2) cannot be chosen.",
+   "nextCatalyst": "End-of-Phase 2 meeting with the FDA in the first quarter of 2027 (guided), then a Phase 3 start in 2027 (guided).",
+   "competition": "Lutathera (lutetium-177 dotatate, Novartis; approved 2018; $816M in 2025 and $655M in nine months of 2026, +3% in Q3 2026) is the standard radioligand, used after somatostatin analogues and, since NETTER-2 (median progression-free survival 22.8 against 8.5 months), first line in grade 2 and 3 disease. Two copies were approved in September 2026, Curium's Bexlutry and Lantheus's PNT2003, after a district court found Novartis's patent invalid (Novartis is appealing); their launch dates and prices were not found. ITM's edotreotide (COMPETE: median progression-free survival 23.9 against 14.1 months on everolimus) received a complete response letter in August 2026 on manufacturing grounds only, and Telix is buying ITM for $1.65B up front. BMS's actinium-225 RYZ101 met its Phase 3 primary endpoint (ACTION-1, 343 patients after a lutetium radioligand) on 12 Oct 2026, the first Phase 3 win for an alpha radioligand, years ahead of any Perspective Phase 3. No trial of RYZ101 in patients never given a radioligand is registered (ClinicalTrials.gov, 11 Dec 2026). AlphaMedix (lead-212 DOTAMTATE, Orano Med and Sanofi), the only other lead-212 SSTR2 drug, was set aside by Sanofi in early 2026 before its planned Phase 3. Ipsen's satoreotide and Ariceum's actinium SSO110 trials were stopped; Novartis licensed a preclinical SSTR2 radioligand from Ratio.",
+   "categoryName": "SSTR2-positive neuroendocrine tumours",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Lutathera (lutetium-177 dotatate) and its copies Bexlutry (Curium) and PNT2003 (Lantheus); ITM-11 (lutetium-177 edotreotide; ITM, being acquired by Telix); RYZ101 (actinium-225 dotatate; BMS/RayzeBio); AlphaMedix (lead-212 DOTAMTATE; Orano Med/Sanofi, deprioritised); everolimus, sunitinib and somatostatin analogues.",
+   "risks": [
+    "The FDA asks for a head-to-head trial against a lutetium radioligand on progression-free survival, which takes longer, costs more and is harder to win",
+    "Kidney toxicity limits the dose the Phase 3 can give, or a delayed kidney or marrow signal emerges with longer follow-up",
+    "RYZ101, an alpha radioligand with a positive Phase 3, moves into patients never given a radioligand before Perspective's trial reads out",
+    "Cheaper copies of Lutathera pull down the price any SSTR2 radioligand can charge",
+    "The lead-212 supply chain (a single thorium source, single-vendor generator parts, new plants) fails an inspection or cannot supply the trial",
+    "Cash runs out in 2028 and the Phase 3 is paid for with shares sold near today's price, or the drug is licensed on weak terms"
+   ],
+   "sources": [
+    {
+     "name": "Perspective 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526453712/catx-20260930.htm"
+    },
+    {
+     "name": "Perspective Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526453708/catx-ex99_1.htm"
+    },
+    {
+     "name": "Perspective release: VMT-alpha-NET at ESMO 2026 (8-K Exhibit 99.1)",
+     "date": "2026.10.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526429770/catx-ex99_1.htm"
+    },
+    {
+     "name": "Perspective release: VMT-alpha-NET at NANETS 2026 (8-K Exhibit 99.1, filed 6 Nov 2026)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526450709/catx-ex99_1.htm"
+    },
+    {
+     "name": "Perspective release: VMT-alpha-NET update at AACR 2026 (8-K Exhibit 99.1)",
+     "date": "2026.04.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526162578/catx-ex99_1.htm"
+    },
+    {
+     "name": "Perspective release: ASCO 2026 abstracts (8-K Exhibit 99.1)",
+     "date": "2026.05.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526234991/catx-ex99_1.htm"
+    },
+    {
+     "name": "Perspective Q2 2026 results release (planned Phase 3 dose; Finviz copy; secondary)",
+     "date": "2026.08.10",
+     "url": "https://finviz.com/news/380193/perspective-therapeutics-provides-recent-business-highlights-and-reports-2q-2026-results"
+    },
+    {
+     "name": "Perspective 10-K for 2025 (patents, Iowa licence, designations)",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/728387/000072838726000004/catx-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05636618 (VMT-alpha-NET Phase 1/2a)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT05636618"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06148636 (University of Iowa trial after an earlier radioligand)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06148636"
+    },
+    {
+     "name": "SNMMI 2026 abstract 261170, Iowa forward-dosimetry trial, J Nucl Med supplement",
+     "date": "2026.06.01",
+     "url": "https://jnm.snmjournals.org/content/67/supplement_1/261170"
+    },
+    {
+     "name": "Lutathera US prescribing information (DailyMed)",
+     "date": "2026.01.15",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72d1a024-00b7-418a-b36e-b2cb48f2ab55"
+    },
+    {
+     "name": "Singh et al., NETTER-2, Lancet",
+     "date": "2024.06.05",
+     "url": "https://doi.org/10.1016/S0140-6736(24)00701-3"
+    },
+    {
+     "name": "Ferone et al., NETTER-2 preplanned and post-hoc subgroup analyses, eClinicalMedicine (response 43%, 95% CI 35 to 51, against 9% by blinded central review; 51% pancreatic, 33% gastrointestinal)",
+     "date": "2026.08.07",
+     "url": "https://doi.org/10.1016/j.eclinm.2026.104109"
+    },
+    {
+     "name": "Dasari et al., US incidence and prevalence of neuroendocrine tumours, JAMA Oncol",
+     "date": "2017.04.27",
+     "url": "https://doi.org/10.1001/jamaoncol.2017.0589"
+    },
+    {
+     "name": "Novartis product sales (Lutathera 2025)",
+     "date": "2026.12.11",
+     "url": "https://www.novartis.com/Investors/financial-data/product-sales"
+    },
+    {
+     "name": "Novartis Q3 2026 interim financial report (6-K; Lutathera sales, copies approved, patent appeal)",
+     "date": "2026.10.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_2.htm"
+    },
+    {
+     "name": "Novartis Lutathera at a Glance (list price per dose; seen in a search summary)",
+     "date": "2025.11.01",
+     "url": "https://www.cdn.fuse.novartis.com/FA-11545599_LUTATHERA_At_a_Glance-Digital-11.25-weboptimized/FA-11545599.PDF"
+    },
+    {
+     "name": "OncLive: FDA approves Curium's lutetium Lu 177 dotatate (search summary; secondary)",
+     "date": "2026.09.14",
+     "url": "https://www.onclive.com/view/fda-approves-lutetium-lu-177-dotatate-injection-for-sstr-gep-nets"
+    },
+    {
+     "name": "OncLive: RYZ101 meets its primary endpoint in ACTION-1 (secondary)",
+     "date": "2026.10.12",
+     "url": "https://www.onclive.com/view/ryz101-meets-primary-pfs-end-point-in-phase-3-action-1-trial-for-post-lutetium-177-gep-nets"
+    },
+    {
+     "name": "OncLive: complete response letter for 177Lu-edotreotide (secondary)",
+     "date": "2026.08.10",
+     "url": "https://www.onclive.com/view/fda-issues-crl-to-177lu-edotreotide-for-gep-nets"
+    },
+    {
+     "name": "Apex Oncology: Sanofi deprioritises AlphaMedix (paywalled; search summary; secondary)",
+     "date": "2026.02.02",
+     "url": "https://www.apexonco.com/node/1878"
+    },
+    {
+     "name": "Delpassand et al., 212Pb-DOTAMTATE first-in-human dose escalation, J Nucl Med",
+     "date": "2022.09.01",
+     "url": "https://doi.org/10.2967/jnumed.121.263230"
+    },
+    {
+     "name": "Lantheus 10-Q for Q3 2026 (options on VMT-alpha-NET not exercised)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1521036/000119312526448622/lnth-20260930.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Perspective 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526453712/catx-20260930.htm"
+  },
+  {
+   "name": "Perspective Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526453708/catx-ex99_1.htm"
+  },
+  {
+   "name": "Perspective 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526342512/catx-20260630.htm"
+  },
+  {
+   "name": "Perspective 10-Q for the quarter ended 31 Mar 2026",
+   "date": "2026.05.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526216790/catx-20260331.htm"
+  },
+  {
+   "name": "Perspective 10-K for 2025",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000072838726000004/catx-20251231.htm"
+  },
+  {
+   "name": "Perspective FY2025 results release (8-K Exhibit 99.1)",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000072838726000003/catx-ex99_1.htm"
+  },
+  {
+   "name": "Perspective Q2 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526342495/catx-ex99_1.htm"
+  },
+  {
+   "name": "Prospectus supplement for the February 2026 offering (424B5)",
+   "date": "2026.02.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526034003/catx-20260202.htm"
+  },
+  {
+   "name": "Offering pricing release (8-K Exhibit 99.1)",
+   "date": "2026.02.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526035508/catx-ex99_1.htm"
+  },
+  {
+   "name": "SEC EDGAR submissions index for Perspective Therapeutics (read 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://data.sec.gov/submissions/CIK0000728387.json"
+  },
+  {
+   "name": "Perspective release: VMT-alpha-NET at ESMO 2026 (8-K Exhibit 99.1)",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526429770/catx-ex99_1.htm"
+  },
+  {
+   "name": "Perspective release: VMT-alpha-NET at NANETS 2026 (8-K Exhibit 99.1, filed 6 Nov 2026)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526450709/catx-ex99_1.htm"
+  },
+  {
+   "name": "Perspective release: VMT-alpha-NET update at AACR 2026 (8-K Exhibit 99.1)",
+   "date": "2026.04.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526162578/catx-ex99_1.htm"
+  },
+  {
+   "name": "Perspective release: ASCO 2026 abstracts (8-K Exhibit 99.1)",
+   "date": "2026.05.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526234991/catx-ex99_1.htm"
+  },
+  {
+   "name": "Perspective release: VMT01 at SITC 2026 (8-K Exhibit 99.1)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526451227/catx-ex99_1.htm"
+  },
+  {
+   "name": "Perspective release: Fast Track for PSV359 in solitary fibrous tumour (8-K Exhibit 99.1)",
+   "date": "2026.10.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526417384/catx-ex99_1.htm"
+  },
+  {
+   "name": "Perspective release: Merck collaboration on PSV359 with Keytruda (8-K Exhibit 99.1)",
+   "date": "2026.09.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526389785/catx-ex99_1.htm"
+  },
+  {
+   "name": "Perspective investor presentation (8-K Exhibit 99.1)",
+   "date": "2026.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526483713/catx-ex99_1.htm"
+  },
+  {
+   "name": "Perspective investor presentation (8-K Exhibit 99.1; registration at the current dose)",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526330599/catx-ex99_1.htm"
+  },
+  {
+   "name": "Perspective release: JPM 2026 business update (Finviz copy; secondary)",
+   "date": "2026.01.12",
+   "url": "https://finviz.com/news/273255/perspective-therapeutics-provides-business-updates-and-strategic-priorities-ahead-of-presentation-at-44th-annual-jp-morgan-healthcare-conference"
+  },
+  {
+   "name": "Perspective pipeline page (undated; read 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://perspectivetherapeutics.com/pipeline/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05636618 (VMT-alpha-NET Phase 1/2a)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT05636618"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05655312 (VMT01 Phase 1/2a)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT05655312"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06710756 (PSV359 Phase 1/2a)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06710756"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06148636 (University of Iowa trial after an earlier radioligand)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06148636"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06427798 (NCI trial after an earlier radioligand)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06427798"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06479811 (NCI trial in other SSTR2-positive cancers)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06479811"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05477576 (RYZ101 ACTION-1)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT05477576"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05153772 (AlphaMedix ALPHAMEDIX-02)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT05153772"
+  },
+  {
+   "name": "SNMMI 2026 abstract 261170, Iowa forward-dosimetry trial, J Nucl Med supplement",
+   "date": "2026.06.01",
+   "url": "https://jnm.snmjournals.org/content/67/supplement_1/261170"
+  },
+  {
+   "name": "Lantheus 10-Q for Q3 2026 (options on VMT-alpha-NET not exercised)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1521036/000119312526448622/lnth-20260930.htm"
+  },
+  {
+   "name": "Lantheus Schedule 13D/A No. 4 (holding cut to 3.9%)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1521036/000119312526458595/xslSCHEDULE_13D_X01/primary_doc.xml"
+  },
+  {
+   "name": "Lantheus Schedule 13D/A No. 2 (authorised to sell)",
+   "date": "2026.09.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1521036/000119312526383775/xslSCHEDULE_13D_X01/primary_doc.xml"
+  },
+  {
+   "name": "Lantheus release: agreements with Perspective (GlobeNewswire)",
+   "date": "2024.01.09",
+   "url": "https://www.globenewswire.com/news-release/2024/01/09/2806212/0/en/Lantheus-Expands-Radiopharmaceutical-Oncology-Pipeline-via-Strategic-Agreements-with-Perspective-Therapeutics.html"
+  },
+  {
+   "name": "Lutathera US prescribing information (DailyMed)",
+   "date": "2026.01.15",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72d1a024-00b7-418a-b36e-b2cb48f2ab55"
+  },
+  {
+   "name": "Singh et al., NETTER-2, Lancet",
+   "date": "2024.06.05",
+   "url": "https://doi.org/10.1016/S0140-6736(24)00701-3"
+  },
+  {
+   "name": "Dasari et al., US incidence and prevalence of neuroendocrine tumours, JAMA Oncol",
+   "date": "2017.04.27",
+   "url": "https://doi.org/10.1001/jamaoncol.2017.0589"
+  },
+  {
+   "name": "Delpassand et al., 212Pb-DOTAMTATE first-in-human dose escalation, J Nucl Med",
+   "date": "2022.09.01",
+   "url": "https://doi.org/10.2967/jnumed.121.263230"
+  },
+  {
+   "name": "Novartis product sales (Lutathera 2025)",
+   "date": "2026.12.11",
+   "url": "https://www.novartis.com/Investors/financial-data/product-sales"
+  },
+  {
+   "name": "Novartis Q3 2026 interim financial report (6-K; Lutathera sales, copies approved, patent appeal)",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_2.htm"
+  },
+  {
+   "name": "Novartis Q4/FY2019 interim report (6-K; Lutathera 2018-2019 sales)",
+   "date": "2020.01.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036820000007/a200129-99_2.htm"
+  },
+  {
+   "name": "Novartis Lutathera at a Glance (list price per dose; seen in a search summary)",
+   "date": "2025.11.01",
+   "url": "https://www.cdn.fuse.novartis.com/FA-11545599_LUTATHERA_At_a_Glance-Digital-11.25-weboptimized/FA-11545599.PDF"
+  },
+  {
+   "name": "Managed Healthcare Executive: Lutathera list price per dose (search summary; secondary)",
+   "date": "2024.04.23",
+   "url": "https://www.managedhealthcareexecutive.com/fda-approves-lutathera-for-adolescents-with-neuroendocrine-tumors"
+  },
+  {
+   "name": "OncLive: FDA approves Curium's lutetium Lu 177 dotatate (search summary; secondary)",
+   "date": "2026.09.14",
+   "url": "https://www.onclive.com/view/fda-approves-lutetium-lu-177-dotatate-injection-for-sstr-gep-nets"
+  },
+  {
+   "name": "CancerNetwork: final FDA approval of a second Lutathera copy (search summary; secondary)",
+   "date": "2026.09.22",
+   "url": "https://www.cancernetwork.com/view/lutetium-lu-177-dotatate-biosimilar-earns-final-fda-approval-in-gep-nets"
+  },
+  {
+   "name": "OncLive: RYZ101 meets its primary endpoint in ACTION-1 (secondary)",
+   "date": "2026.10.12",
+   "url": "https://www.onclive.com/view/ryz101-meets-primary-pfs-end-point-in-phase-3-action-1-trial-for-post-lutetium-177-gep-nets"
+  },
+  {
+   "name": "OncLive: complete response letter for 177Lu-edotreotide (secondary)",
+   "date": "2026.08.10",
+   "url": "https://www.onclive.com/view/fda-issues-crl-to-177lu-edotreotide-for-gep-nets"
+  },
+  {
+   "name": "BioPharma Dive: Telix to acquire ITM",
+   "date": "2026.09.21",
+   "url": "https://www.biopharmadive.com/news/telix-itm-radiopharmaceuticals-deal-acquire-lutetium-novartis/830859/"
+  },
+  {
+   "name": "Apex Oncology: Sanofi deprioritises AlphaMedix (paywalled; search summary; secondary)",
+   "date": "2026.02.02",
+   "url": "https://www.apexonco.com/node/1878"
+  },
+  {
+   "name": "Sanofi release: licence of AlphaMedix",
+   "date": "2024.09.12",
+   "url": "https://www.sanofi.com/en/media-room/press-releases/2024/2024-09-12-05-00-00-2944919"
+  },
+  {
+   "name": "Sidley: the 2025 orphan-drug amendment to Medicare price negotiation (search summary; secondary)",
+   "date": "2025.07.01",
+   "url": "https://www.sidley.com/en/insights/newsupdates/2025/07/key-inflation-reduction-act-amendment-broadens-us-protection-for-orphan-drugs"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary)",
+   "date": "2026.12.07",
+   "url": "https://stockanalysis.com/stocks/catx/forecast/"
+  },
+  {
+   "name": "Analyst rating changes (stockanalysis.com; secondary)",
+   "date": "2026.12.07",
+   "url": "https://stockanalysis.com/stocks/catx/ratings/"
+  },
+  {
+   "name": "StockTitan news list with day-of-release share moves (secondary)",
+   "date": "2026.12.11",
+   "url": "https://www.stocktitan.net/news/CATX"
+  },
+  {
+   "name": "Ferone et al., NETTER-2 preplanned and post-hoc subgroup analyses, eClinicalMedicine (response 43%, 95% CI 35 to 51, against 9% by blinded central review; 51% pancreatic, 33% gastrointestinal)",
+   "date": "2026.08.07",
+   "url": "https://doi.org/10.1016/j.eclinm.2026.104109"
+  },
+  {
+   "name": "Novartis Q4/FY2025 interim financial report (6-K; Lutathera $147M in the US of $203M in Q4 2025)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-99_2.htm"
+  },
+  {
+   "name": "Manatt client alert: SEC approves NYSE American $0.25 minimum trading price rule (secondary source)",
+   "date": "2026.08.27",
+   "url": "https://www.manatt.com/insights/newsletters/client-alert/sec-approves-nyse-american-0-25-minimum-trading-price-rule"
+  }
+ ],
+ "researchNotes": "Researched on 11 Dec 2026 from three fact files (finances and corporate position; drugs, trials, regulatory path and patents; market, rivals and deals) compiled that day from SEC filings (the 10-K for 2025, the three 2026 10-Qs, results releases and other 8-K exhibits, the February 2026 prospectus supplement, Lantheus's 10-Qs and 13D/As), ClinicalTrials.gov, the Lutathera label, Novartis reports, PubMed and trade press. The ESMO, NANETS, Q2 and JPM releases were read in Finviz copies (the ESMO and NANETS releases were re-read in the 8-K exhibits at the second check), and several market facts (the copies of Lutathera, AlphaMedix, list prices, policy) only in search summaries because the researchers' search allowance ran out; these are marked secondary in the source lists. I opened no further source except an attempt to read NYSE American's rule on low-priced shares, which failed (the Company Guide pages returned only navigation); the rule is given in the statusNote from a law firm's client alert of 27 Aug 2026 (secondary), found at the second check. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): VMT-alpha-NET -$95.9M (profits if approved worth $116.3M today x 20% = $23.3M, less 61% of a discounted development cost of $195.4M = $119.2M); drugs -$96M; plus cash $201.7M less the $1.6M note = equity $104.2M; $0.86 per share (120.76M shares; +13.5% against $0.76). The line is below zero, so it has no positive share of the total; the model value is cash less the expected cost of a drug whose sales do not pay for its trial even if it is approved (the line is -$79M with approval certain). Market value $91.8M, so the market pays about -$108M for the drugs. After costs (present value of the spending $540M over 8.35 years; $760M raise, 1,000.0M new shares at the share price) $0.29 (-62%); stress test $1.66 (+118%), higher than the model value because it drops a drug that has not reached Phase 3 together with its cost; stress test after costs $0.27 (-65%), which takes off the $119M of development the model sets against it. At the 11 Dec 2026 close of $0.711: model value +21.3%, after costs $0.27 (-62%; 1,068.9M new shares), stress test after costs $0.25. Sensitivities, one input changed at a time, the yearly figure and the raise held unless stated (model value per share, then value after costs). Where the model value falls below the price the engine counts the new shares at the model value, not the price; that is marked. Peak sales: zero, $0.67 and $0.24 (new shares at the model value); $100M, $0.75 and $0.28 (at the model value); $150M, $0.80 and $0.28; $300M (the first draft), $0.92 and $0.30; $480M (the top of the range), $1.07 and $0.31; $600M (the Candidates tab's quick pass; no published estimate exists), $1.17 and $0.32. Peak sales at which the model value equals $0.76: about $107M. Peak sales at which the value after costs equals $0.76: about $5.4B ($5,445M; $5,386M at $0.711); with approval certain, about $1.24B. The line is zero at about $1.18B of peak sales at 20% odds and about $390M with approval certain. The mean analyst target of $8.42 needs about $9.7B on the model value (on about 126.7M shares, the count at that price). Approval odds: 10%, $0.98 and $0.30; 28% (the top of the range), $0.77 and $0.28; 30%, $0.75 and $0.27 (at the model value); 50%, the lowest point, $0.52 and $0.18 (at the model value); the model value equals the price at about 29%. Better odds lower the value up to 50% because the line loses money even if approved and the engine charges more of the trial as the odds rise (61% at 20%, all of it from 50%). The Phase 3 succeeding (85%, the last step of the chain): $0.86 and $0.29 (the first draft used 88% for this case: $0.89 and $0.29); every approval certain: $1.00 (+31.9%) and $0.30 (-59.9%), with the line still -$79M; the Phase 3 failing (0%): $1.09 and $0.31, higher than today because the engine then charges only the development it treats as committed. Margin 34% (the first draft): $0.89 and $0.29; 24%: $0.82 and $0.29; 36%: $0.90 and $0.29; Iowa's share at half (31%): $0.87 and $0.29; at twice (27%): $0.84 and $0.29. Exclusivity to 2041: $0.84 and $0.29; to 2046 with the full extension: $0.89 and $0.29. Six years to peak instead of five: $0.85 and $0.29. Launch a year later (2034.25) alone: $0.89 and $0.29; with the cost block to 2036.25 and the raise rebuilt on the same schedule ($850M): $0.89 and $0.31. The first draft's launch (2032.75) with the block to 2034.75 and the schedule rebuilt ($97M a year, a $690M raise): $0.85 and $0.28. Development $340M (a head-to-head trial), all else held: $0.65 and $0.23; with the raise rebuilt ($800M): $0.65 and $0.25 (at the model value in both). The raise with development at full cost in the schedule ($870M): $0.34 after costs, stress test after costs $0.32; with $70M of plant capital ($790M): $0.31; the first draft's $730M: $0.27; $500M: $0.08; no raise: below zero (-$3.61). The yearly figure at the first draft's $95M with the raise rebuilt ($720M): $0.86 and $0.29; without stock compensation ($88.5M a year): $0.34 after costs. New shares sold at $0.50 instead of $0.76 (the engine run at a price of $0.50): $0.20 after costs. There are no smaller lines to set to zero. Remaining development cost of VMT-alpha-NET, $280M (my estimate, raised from $220M at the second check; low to medium confidence, no design disclosed): a randomized Phase 3 of about 360 patients (NETTER-2 had 226, COMPETE 309, ACTION-1 343) at about $300,000 each with imaging, dosimetry and five years of follow-up for kidney and marrow effects, about $108M; the control arm's drug if it is a lutetium radioligand, about 180 patients at about $230,000, about $41M (much less against somatostatin analogues or everolimus); finishing the Phase 1/2a, the fourth cohort and the meningioma cohort and their follow-up to the registry's 2029 completion, about $30M; validation of the commercial sites, the filing and the long-term safety follow-up after the readout, about $40M; 108 + 41 + 30 + 40 = about $220M, plus the plants' supply of the trial, about $10M a year for the six years to launch, about $60M: about $280M. Cross-check: the drug costs about $50M a year today by my estimate (trial about $40M, supply about $10M), and 6.35 years at that pace is about $318M. Range $220M (a control of standard therapy) to $340M (a head-to-head trial). The construction of the plants is not in it (cash schedule); the Iowa milestones are not disclosed and not counted. Launch timing (my estimate; nothing agreed with the FDA; moved half a year at the second check): end-of-Phase 2 meeting Q1 2027 (guided); first patient about the fourth quarter of 2027 (guided for 2027); four to four and a half years to a result on progression-free survival, as NETTER-2 took about four years from start to result and ACTION-1 about four and a half from its registry start of 24 Mar 2022, which includes its Phase 1b part, to its interim result of 12 Oct 2026 (the start of its Phase 3 part is not on the registry), so about the first half of 2032; filing in the second half of 2032; approval and launch about spring 2033 (2033.25), which allows a standard review after a four-year trial or a priority review after a longer one; a head-to-head trial against a lutetium radioligand would make it about 2034 or 2035. A faster route, an accelerated approval on response rate from an interim, has not been mentioned by the company. Choices that follow the tracker's conventions: clinical-stage discount rate of 12%; stage Phase 2 because the Phase 3 has not started, with the rules file's 25% base; the technology platform and the plants given no value; tax losses not valued; stock compensation counted as a cost; cash at 30 Sep 2026 with the cash spent since not deducted; the Lantheus payment in cash and its deferred income not treated as debt. One line only: VMT01 (2 partial responses in 8 patients at 3.0 mCi as monotherapy at the 18 Sep 2026 cut-off, no combination data, dose still being set, BMS ended the nivolumab supply in September 2026 for economic reasons; patents to 2037; the size of the MC1R-positive melanoma population was not found) and PSV359 (17 patients dosed across three cohorts, safety only, no response data; Fast Track in FAP-positive solitary fibrous tumour; Merck supplies Keytruda for a planned combination; patents to 2043-2044; no count of FAP-positive patients found) have no basis for peak sales or timing, so they are described here, their dated events are in the catalysts with no drug attached, and their cost is in the yearly spending. PSV594 (CCK2R) has not been given as a therapy and is treated the same way. Meningioma (VMT-alpha-NET, 2 patients) and patients already given a radioligand (the NCI trial) are not in the peak, so no patient is counted twice; bronchial NETs and paragangliomas, which the same trial enrols, add about 10% to the one line. The risk that the Phase 3 fails is in the odds; the comparator it must face is counted the same way in the odds and in the peak (no head-to-head requirement or a head-to-head trial, taken as equally likely); competition and price are in the peak only. Facts that conflict or are missing. Grade 3 or worse events: 21 of 56 (December 2025 cut-off), 23 of 64 (March 2026), 20 of 68 (September 2026); a count that falls as patients are added suggests the counting changed, and the sources do not explain it. ESMO gave 86% progression-free at 6 months and NANETS 85% for the same cut-off; I use NANETS. The 10-Q dates a VMT01 dose recommendation June 2026 although the next dose opened in September 2025 (probably a typo for 2025). Lantheus's option: no deadline or exercise window was found in Perspective's or Lantheus's filings, and Lantheus has said nothing about its plans for it; Lantheus is being bought by Curium, which sells a copy of Lutathera. No US orphan designation; no filing date; no European patient count, no share of tumours that carry SSTR2 and no share tested; Lutathera's US share of sales for any period but the fourth quarter of 2025, and its net price; the launch prices of the two copies; RYZ101's figures; the ENA 2026 poster; the Iowa royalty rate and milestones; the unpaid part of the equipment contract; 2026 option grant prices; the reasons for the analyst target cuts and for the 26 Oct, 3 Nov and 9 Dec 2026 share moves. NYSE American: no deficiency notice on EDGAR to 11 Dec 2026, and nothing found on a reverse split since the 1-for-10 split of June 2024; the exchange's rule is given in the statusNote from a law firm's summary (the SEC's order was not opened). Other tracker records: Immunome's record values its FAP radioligand IM-3050 at $800M of peak sales and calls that about half of Lutathera's scale, which implies about $1.6B; the market file has Lutathera at $816M in 2025 ($655M in nine months of 2026), so this record uses $816M. Telix's record dates ITM-11's complete response letter 7 Aug 2026; the market file has it announced on 10 Aug 2026 (the letter and the announcement may differ by those days). No tracker record models Lutathera, its copies, RYZ101 or AlphaMedix. Second check, 11 Dec 2026 (two first checks, then a review in Fable): two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts, and a review in Fable then weighed their proposals and the sources they opened. Changes: peak sales cut from $300M to $230M (a share of 18% of US patients starting a radioligand in place of 25%, because the first draft's response-rate edge holds against NETTER-1 only, partly offset by a US pool of 72% of Lutathera's sales in place of 60%); margin from 34% to 30% (the US at 45% left no room for the company's own overhead once the cost block ends, and the plants' fixed cost is spread over few doses); launch from 2032.75 to 2033.25 (ACTION-1 took about four and a half years to a result, not three and a half, and a priority review is not assured); remaining development cost from $220M to $280M (the plants' supply of the trial, about $10M a year, had been left out); next-event odds from 70% to 45%, in the asset and its catalyst (for the narrower outcome the catalyst describes); the yearly figure from $95M to $100M (the first draft's check counted future selling cost as today's spending, which left about $12M a year charged nowhere) and the block from 2034.75 to 2035.25 (the later launch plus two years); the raise from $730M to $760M (rebuilt on the new schedule with development counted at the engine's weight); the read from Value trap risk to Not cheap on closer look (the tracker keeps Value trap risk for records whose value after costs is at or near the price, and this one is 62% below it); and a catalyst added for the fourth cohort's first data in 2027. Corrected: the first draft called the 30% confirmed response rate about twice Lutathera's, but the 13% is NETTER-1, and Lutathera reached 43% by central review first line in NETTER-2; it worded the late kidney injury as lasting two years, when it began about two years after the last dose; it said the responses were read by investigators, which the releases do not say; it gave the 65% at 18 months as Lutathera's, when the company compares itself with an approved radiotherapy it does not name; it gave ACTION-1 about three and a half years to a result; it stated Sanofi's setting aside of AlphaMedix as fact, from one paywalled report; it dated the fall below $1 to late October, when October closed at $1.15 and the first close below $1 was on 3 Nov; it did not state the exchange's rule or the charter's 750M authorised shares, too few for the raise; it had no figure for Lutathera's US share; and the chain behind the 20% odds is rebuilt (0.65 x 0.37 x 0.85) with the same result. The ESMO and NANETS releases were re-read in the 8-K exhibits, which replace the Finviz copies. The commercial check lowered the peak and kept the rest; the odds check raised the development cost, moved the launch and the cost block and kept the grades and the read; the review in Fable took the peak, the launch and the block, raised the development cost further, raised the yearly figure, lowered the margin and the next-event odds, rebuilt the raise with development as the engine charges it, and changed the read. All three kept Unproven and Early signal. The review also noted, without changing any input, that the value after costs adds the raise at face value against discounted spending, so a larger raise raises it here; that better odds lower the value of a line that loses money even if approved; and that the stress test alone returns net cash for a company with one drug before Phase 3. The first draft's values were $1.17 a share (+54.4%), $0.35 after costs (-54.0%), a stress test of $1.66 and $0.31 after costs (-58.6%); the final ones are $0.86 (+13.5%), $0.29 (-61.9%), $1.66 (+118.0%) and $0.27 (-64.7%). Each change added in turn (model value, then after costs): peak 230, $1.10 and $0.34; margin 30, $1.07 and $0.34; launch 2033.25, $1.07 and $0.34; development 280, $0.86 and $0.31; yearly figure 100 to 2035.25, $0.86 and $0.27; raise 760, $0.86 and $0.29. Two-thirds of the fall in the model value comes from the development cost, the input with the least evidence (low to medium confidence): the model value depends on how much of today's research is counted as this drug's ($1.07 with $220M of development and $110M a year, $0.72 with $320M and $94M a year, for the same total), and the value after costs does not ($0.29 and $0.28). Not taken: the odds check's $260M of development and $810M raise with development counted in full (taken in part; the raise counts development at the engine's weight, as the tracker's Bicycle, Eikon and Iambic records do for a Phase 3 not yet started, and that is also the cautious figure: in full the raise is $870M and the value after costs $0.34); both checks' $95M a year (it left about $12M a year of today's spending charged nowhere; with the raise rebuilt it gives $0.86 and $0.29); the commercial check's launch of 2032.75 (the less cautious; $0.85 and $0.28 with the schedule rebuilt) and margin of 34% (no source supports either figure and the cautious one wins; $0.89 and $0.29); the odds check's 55% next-event odds (taken in part, 45%; not used in the value) and its keeping of the read; and both checks' doubt that $40M of plant capital is enough (low confidence; the filings do not say what is unpaid, and $70M would raise the value after costs to $0.31). The two first checks as proposed, with nothing from the review, would give $0.96 and $0.35. New since the draft: nothing. The last filing on EDGAR is the 8-K of 1 Dec 2026 (index read 11 Dec 2026), one news search found nothing dated December 2026, and the 11 Dec close was $0.711. Checked again when the changes were applied: the 10-Q (120,758,815 shares on the cover; cash $41,042K and short-term investments $160,653K; the note, $58K and $1,525K; 750,000,000 shares authorised; Q3 research $26,073K and administration $8,269K; note 1's cash into 2028 with no statement of substantial doubt; note 10's about $54.5M committed to the contractor, with no amount paid stated); the NANETS release in the 8-K exhibit (the kidney injury that began about two years after the final treatment, possibly related and ongoing; the comparison with an approved radiotherapy it does not name; 22 of 57 in the subgroup); the NETTER-2 subgroup paper (43%, 95% CI 35 to 51, against 9% by blinded central review; 51% in pancreatic and 33% in gastrointestinal tumours); Novartis's report of 4 Feb 2026 (Lutathera $147M in the US of $203M in the fourth quarter of 2025); ClinicalTrials.gov (ACTION-1's start on 24 Mar 2022; no RYZ101 trial in patients never given a radioligand is registered); and the law firm's alert on the exchange's rule. All held. Not re-checked: Lutathera's US share for any period but the fourth quarter of 2025, its net price, and the launch dates and prices of the two copies; the trial's patient mix (grade, tumour site, earlier treatment) and who read the scans; the ENA 2026 poster; the 1 Dec 2026 deck beyond its slide titles; the University of Iowa's royalty and milestones (not disclosed); the equipment contract of about EUR 49.0M and what is unpaid on it and on the contractor agreements; 2026 option grant prices, any grants since October and any at-the-market sales since 4 Nov 2026; every daily close since 3 Nov 2026 (the shared price file has month ends and large moves); the SEC's order on the exchange's rule; the 10-K's patent text; Lantheus's sale to Curium.",
+ "valueCase": {
+  "whyCheap": "It is cheap against its cash, not against the cost of its plans. The shares closed September at $2.75 and fell 29% to $1.61 on 23 Oct 2026, the day of the ESMO data release, which set confirmed and unconfirmed responses apart (6 of 20 confirmed at the higher dose), 11 days after BMS's actinium SSTR2 drug won its Phase 3; they fell another 25% on 26 Oct and 15% on 3 Nov with no company news found, and Lantheus sold 3M shares at $0.80 on 10 Nov (the link to the data is inferred from timing; no report gives reasons). At $0.76 the market value is $91.8M against cash of $201.7M and a $1.6M note, so the market pays about -$108M for the drugs: it expects much of the cash to be spent without a return. The model values VMT-alpha-NET at -$96M: approved, its profits are worth $116M today against $195M of discounted development cost, so the line is below zero even with approval certain (-$79M); at 20% odds the engine charges 61% of that cost and credits 20% of the profits. With cash that gives $104.2M, or $0.86 a share, +13.5% against the price; VMT01, PSV359 and the platform get no line. The model value equals the price at about $107M of peak sales and is $0.67 at zero (new shares then counted at the model value). The costs change the answer. Overhead, research on the unmodelled drugs, the plants' running cost and selling cost before launch ($100M a year to early 2035, present value $540M) and the $760M of shares a launch would need, sold at $0.76, give $0.29 a share (-62%). The stress test gives $1.66 (+118%), because it drops a drug that has not reached Phase 3 together with its cost, and $0.27 (-65%) after costs. The mean analyst target of $8.42 would need about $9.7B of peak sales on this model, about twelve times what Lutathera sold in 2025. On reported figures alone: at about $36M a quarter the cash per share ($1.67 at 30 Sep 2026) is about $1.37 at the end of 2026 and about $0.78 at mid-2027, so the price is about what the cash per share will be in the middle of 2027 with no raise.",
+  "marketFears": [
+   "Response rates that looked lower once unconfirmed responses were set apart, released 11 days after a rival alpha radioligand won its Phase 3",
+   "No design agreed with the FDA, so the length, cost and comparator of the Phase 3 are unknown",
+   "Kidney injuries and grade 3 counts that changed between releases",
+   "Two cheaper copies of Lutathera approved in September 2026, and ITM's drug close behind",
+   "Cash only into 2028 with plants and a Phase 3 still to pay for, so a raise near today's price",
+   "Sanofi set aside the same isotope on the same target; Lantheus sold most of its stake without using its option"
+  ],
+  "closesGap": [
+   {
+    "event": "End-of-Phase 2 meeting with the FDA (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "2026 results and 10-K: cash, runway, plant cost (estimated)",
+    "date": "2027-03-16"
+   },
+   {
+    "event": "Financing or licence for the Phase 3 (my estimate)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Phase 3 first patient (guided 2027; quarter estimated)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Four regional sites operating (guided by end of 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "The cash is what makes the shares look cheap, and it is committed: two plants (Los Angeles and Houston) and the equipment contract still to pay, a Phase 3 to start in 2027, and about $36M a quarter of spending today; the guided runway ends in 2028.",
+   "A raise near today's price multiplies the share count: $760M at $0.76 is about 1,000M new shares, about eight times today's count, which is why the value after costs ($0.29) is below the price although the model value ($0.86) is above it.",
+   "The FDA asks for a head-to-head trial against a lutetium radioligand: a longer, dearer trial ($340M of development instead of $280M takes the model value to $0.65, below the price, and the value after costs to $0.25 with the raise rebuilt to $800M, new shares counted at the model value; a launch a year later on its own changes the model value little, $0.89).",
+   "RYZ101 moves into patients never given a radioligand before Perspective's Phase 3 reads out, and cheap Lutathera copies set the price: at $150M of peak sales the model value is $0.80 and $0.28 after costs.",
+   "Kidney safety caps the dose, or a late kidney or marrow signal appears as follow-up lengthens.",
+   "The listing: the shares have closed below $1 since early November 2026 (first on 3 Nov, at $0.88; the lowest close so far $0.68 on 8 Dec) on NYSE American. NYSE American has no fixed $1 minimum price: its staff may act on a low price, and under a rule the SEC approved on 14 Aug 2026, from 1 Jul 2027 a close below $0.25 on any trading day brings immediate suspension and delisting proceedings with no cure period, as do reverse splits adding up to 200-to-1 or more within two years (a law firm's client alert of 27 Aug 2026, a secondary source; the SEC's order was not opened). No exchange notice or reverse-split proposal is on EDGAR to 11 Dec 2026. The charter authorises 750,000,000 common shares (10-Q balance sheet): about 629M are unissued, about 615M after the 14.0M options and warrants, and at $0.76 they would bring in about $470M, less than the $760M raise assumed in the cost block, which is 1,000M shares; selling that many would need stockholders to approve more shares or a reverse split, and none is proposed."
+  ],
+  "financing": "Cash, equivalents and investments were $201.7M at 30 Sep 2026; the only borrowing is a $1.6M note with a balloon of about $1.5M in December 2027. Nine months of 2026: operating cash use $83.5M and capital spending $25.6M; Q3 operating expenses $34.3M (R&D $26.1M, G&A $8.3M) with $3.1M of stock compensation. The company guides cash 'into 2028' (since 9 Nov 2026; 'into late 2027' in every statement before), which is about what today's pace of roughly $36M a quarter gives ($201.7M / $36M = about 5.6 quarters from 30 Sep 2026); capital spending fell from $14.2M in Q2 to $4.5M in Q3, and the filings give no other reason for the longer runway, name no cut and still say expenses may rise, so it does not appear to fund a full Phase 3 and the remaining plants. Signed commitments: about $54.5M with the general contractor (the company expects to spend more with it), about EUR 49.0M of equipment (amount unpaid not stated) and about $9.9M of thorium-228 take-or-pay. It raised $175.0M gross at $3.79 in February 2026 and has an at-the-market programme ($239.8M unused at 12 Mar 2026) on a shelf that I infer reaches its three-year limit about May 2027. On the costs assumed here the cash runs out about March 2028 (January 2028 with the Phase 3 at full cost) and about $760M more is needed before a launch about spring 2033 could pay its way, with the cost block ending in early 2035; at $0.76 that is about 1,000M new shares. The charter authorises 750M shares, of which about 615M are free after options and warrants, so a raise that size would need stockholders to approve more shares or a reverse split; none is proposed. A licence of VMT-alpha-NET (Lantheus holds an option to negotiate one) would cut the raise but give away part of the drug.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The market pays about -$108M for the drugs, that is $91.8M for a company holding $200.1M of cash net of debt, so it expects the cash to be spent. The model agrees: VMT-alpha-NET is worth -$96M on these inputs, and still -$79M if approval were certain, because at $230M of peak sales its profits do not cover its Phase 3. That leaves $0.86 a share (+13.5%), all of it cash. The tracker makes the read after costs: after $100M a year of overhead, other research and plant running cost to early 2035 and a $760M raise at the share price the value is $0.29 (-62%), and $0.27 (-65%) under the stress test after costs; before the new money it is below zero. The stress test alone ($1.66, +118%) is the cash with the drug and its trial dropped, which is not a downside case here. The value after costs reaches the price only at about $5.4B of peak sales on 20% odds, or about $1.2B with approval certain, against $230M modelled and about $875M a year for Lutathera. So the price is below the cash but well above the value after costs: not cheap on closer look. The tracker keeps Value trap risk for records whose value after costs is at or near the price; this one is far below it. The read would change with an FDA meeting that allows a short trial with an early response-based filing, a licence that pays for the Phase 3, or the company stopping the build-out and returning cash; none is in prospect in the filings."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "bamzireotide navoxetan ([212Pb]VMT-alpha-NET), lead-212 SSTR2 radioligand, neuroendocrine tumours",
+  "reason": "The value rests on one drug without controlled proof: a single-arm Phase 1/2a with confirmed responses of 30% and no agreed registration design, on a target where four randomized trials have succeeded and where Lutathera, two cheaper copies, ITM's edotreotide and BMS's actinium RYZ101 will all be ahead of it. If it reaches the market about 2033 it would be wholly owned, with composition-of-matter patents to 2041 that an extension could take to about 2046 (modelled to 2043 for the Medicare price rule and the copies), so the grade is Unproven and not Short-lived. VMT01 (2 partial responses in 8 at one dose) and PSV359 (safety only) are too early to count, and the plants and the lead-212 generator are a means of making the drugs, not an asset the tracker values on its own.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "RYZ101, an actinium SSTR2 radioligand with a positive Phase 3, and ITM's edotreotide reach patients years earlier, and cheap copies of Lutathera set the price",
+   "The FDA asks for a long head-to-head trial, or kidney safety caps the dose",
+   "The cash runs out in 2028 and the Phase 3 and plants are paid for with shares sold near $1 or a licence on weak terms"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both first checks and the review: the value rests on one drug with a single-arm Phase 1/2a, no controlled data and no agreed registration design. The check moved the expected launch to about spring 2033 and corrected the comparison with Lutathera, whose 43% response first line in NETTER-2 leaves no edge shown; exclusivity is still modelled to 2043."
+ },
+ "spending": {
+  "date": "2026-12-11",
+  "checked": true,
+  "annualUSDm": 100,
+  "annualBasis": "The company gives no cost guidance in figures and no R&D split by programme, so this is built from the Q3 2026 10-Q at the quarter's rate (x4): general and administrative $33.1M a year (stock compensation $7.5M) and research and development $104.3M a year (stock compensation $5.0M), $137.4M together. The model charges VMT-alpha-NET's own development, $280M over the 6.35 years to launch, about $44.1M a year (the trial, about $40M a year today by my estimate, and the plants' supply of it, about $10M). The rest of today's research, about $60.2M a year, belongs to no modelled drug: the VMT01 and PSV359 trials (about 50 patients dosed, both still enrolling), PSV594 and other discovery, the generator platform, and the staff and running cost of the plants beyond VMT-alpha-NET's supply (my estimate). Selling, market access and medical affairs before launch: $60M in the two years before launch (my estimate; no budget given), spread over the 8.35 years to 2035.25, about $7.2M a year. $33.1M + $60.2M + $7.2M = $100.5M, entered as $100M. Stock compensation in it is about $11.5M a year (G&A $7.5M and about $4M of research); without it the figure is $88.5M a year and the value after costs $0.34 instead of $0.29. After launch the selling cost is left to the margin. Check against today: $100M less the $7.2M of selling cost not yet being spent, plus the drug's $44.1M, is $136.9M against Q3 operating expenses of $137.4M a year ($123M a year over nine months; operating cash use $111M a year), so nothing is dropped. The first draft's $95M was checked as $95M plus $37M against $137M, which counted the future selling cost as today's and so left about $12M a year of today's spending charged nowhere (second check). The split between the drug and the rest is an estimate that moves the model value and not the value after costs: $220M of development with $110M a year gives $1.07 and $0.29 (raise $810M), and $320M with $94M a year gives $0.72 and $0.28 (raise $740M; new shares at the model value). Capital spending on the plants is not in this figure; it is in the cash schedule below. The model's development of VMT-alpha-NET ($280M) is not in this figure.",
+  "untilYear": 2035.25,
+  "untilBasis": "VMT-alpha-NET is modelled to launch about spring 2033 (2033.25), and the tracker charges corporate cost to the lead drug's launch plus two years, so to 2035.25 (2034.75 in the first draft). On the model's sales (about $2M in 2033, $36M in 2034 and $98M in 2035 if approved, before the margin ramp) the drug does not cover the company's costs before then. No partner payment or other income would end the charge sooner; the company's own guidance runs only into 2028.",
+  "raiseUSDm": 760,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 (my arithmetic): cash $201.7M. Out: the yearly figure in cash, $100M less about $11.5M of stock compensation, $88.5M a year; VMT-alpha-NET's development as the engine charges it, 61% of $280M = $170.8M, spread evenly to launch, about $26.3M a year; remaining plant capital, my estimate of $40M ($5M in Q4 2026, $25M in 2027 and $10M in 2028, for the Los Angeles and Houston sites and the rest of the equipment contract, against $25.6M spent in nine months of 2026 and $103.6M already in construction in progress); the note, $1.6M in 2027. Cash at each year end: $168.0M (2026), $26.6M (2027), -$98.1M (2028), -$212.9M (2029), -$327.7M (2030), -$442.5M (2031), -$557.3M (2032), -$652.3M (2033), -$740.8M (2034), -$763.0M at 2035.25. Raise $760M, rounded. The development is counted at the engine's weight, not in full, because the Phase 3 has not started and follows an FDA meeting and a financing, as in the tracker's records for Bicycle, Eikon and Iambic; a schedule that spent all of it would raise money the model never charges and count it as value. On this path the cash runs out about March 2028; with development at full cost ($43.1M a year) it runs out in January 2028, which fits the company's 'into 2028', and the shortfall is $870M ($0.34 after costs). Plant capital: note 10 of the 10-Q gives about $54.5M committed to a general contractor and no amount paid, and property and equipment rose $41.3M in nine months against $25.6M of cash capital spending, so $40M may be low; at $70M the raise would be $790M and the value after costs $0.31. Not counted: interest income (about $8M a year today, falling with the cash) and the launch's first profits (about $13M before tax to early 2035 if approved). The model value ($0.86) is above the price, so the new shares are counted at the share price of $0.76: 1,000.0M new shares, about eight times today's 120.76M, and today's holders would keep about 11%. The charter authorises 750M shares, about 615M of them free after options and warrants, so a raise this size would need stockholders to approve more shares or a reverse split; none is proposed. A smaller raise would lower the value after costs (at $500M it is $0.08), because each new share at $0.76 brings in more than the $0.29 a share is worth after costs; before any new money the value after costs is below zero (equity $104.2M less $539.9M of spending), so the $0.29 is what is left of the new buyers' money. A licence that paid for the Phase 3 would cut the raise and the development cost together.",
+  "_checkNote": "The second check raised the yearly figure from $95M to $100M: the first draft's check against today counted $7.6M a year of future selling cost as current spending and left about $12M a year of today's operating expenses charged nowhere. The block now runs to 2035.25, two years after the later launch, and the raise was rebuilt on the same schedule to $760M with development at the engine's 61% weight (in full it would be $870M and $0.34 after costs). Plant capital stays at the first draft's $40M, which may be low ($70M gives $0.31), and the 1,000M new shares exceed the about 615M the charter leaves free."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-11",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "vmt-alpha-net-gep-net",
+  "drug": "bamzireotide navoxetan",
+  "indication": "SSTR2-positive gastroenteropancreatic neuroendocrine tumours not previously treated with a radioligand",
+  "evidence": "One open-label, single-arm Phase 1/2a in 68 patients: confirmed responses in 14 of 46 at 5.0 mCi (30%; 15 of 46 counting one unconfirmed) and 6 of 20 at 6.0 mCi (30%; 10 of 20 counting four unconfirmed), 72% free of progression at 18 months, no dose-limiting toxicity. Activity on a validated target, but no control, responses whose reader is not stated, short follow-up at the higher dose and no design agreed for a pivotal trial, so Early signal rather than Strong signal.",
+  "vsStandard": "No comparison against a standard. Across trials the confirmed response rate of 30% is above Lutathera's 13% in NETTER-1 (midgut tumours after a somatostatin analogue) and below its 43% by blinded central review in NETTER-2 (first line, grade 2 and 3; 51% in pancreatic and 33% in gastrointestinal tumours), and the company's trial does not report its patients' grades or tumour sites, so no edge in response rate is shown. 72% to 75% free of progression at 18 months compares with about 65% in the label of an approved radiotherapy the company does not name (by inference Lutathera, NETTER-1); NETTER-2 gave a median of 22.8 months first line, and the company's trial reports no median.",
+  "mechanism": "Validated: SSTR2 radioligands have won four randomized trials and one (Lutathera) has sold since 2018; an alpha emitter (RYZ101) met its Phase 3 goal in October 2026. Lead-212 on this target is not yet proven in a controlled trial, and the other lead-212 SSTR2 drug was set aside by Sanofi.",
+  "path": "End-of-Phase 2 meeting with the FDA aimed at the first quarter of 2027 and a Phase 3 start in 2027 at a cumulative 20 mCi; no design, comparator or size disclosed; possible enrichment for tumours with SSTR2 in every target lesion. Fast Track; EU orphan designation. I model a randomized Phase 3 reading out in the first half of 2032 and a launch about spring 2033.",
+  "risk": "The FDA asks for a head-to-head trial against a lutetium radioligand, kidney safety caps the dose, or the cash runs out before the trial is paid for.",
+  "provesIt": {
+   "event": "End-of-Phase 2 meeting with the FDA, then the first patient in a Phase 3 with an agreed design",
+   "date": "2027-03-31"
+  },
+  "_checkNote": "Kept at Early signal by both first checks and the review: activity on a validated target, but no control, no agreed design and responses whose reader is not stated. The comparison with the standard was corrected: the 30% confirmed response rate is above Lutathera's 13% in NETTER-1 but below its 43% by central review first line in NETTER-2, so no edge is shown."
+ }
+}

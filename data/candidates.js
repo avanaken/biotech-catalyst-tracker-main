@@ -225,7 +225,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 3.1048606863187693,
    "gap": 2.3385598777621173,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -329,7 +329,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/nbp/statistics/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -470,7 +470,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 3.413533679874209,
    "gap": 2.6704663224453857,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -583,7 +583,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/caba/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -722,7 +722,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 16.40333502314176,
    "gap": 1.908392734599603,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -828,7 +828,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/rnac/statistics/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -996,7 +996,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 19.05836881059681,
    "gap": 0.8721383900389794,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -1102,7 +1102,7 @@ window.BT.candidates = {
       "url": "https://www.biopharminternational.com/view/janux-s-janx011-t-cell-engager-shows-deep-b-cell-depletion-in-phase-1-healthy-volunteer-study"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -1231,7 +1231,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 2.8423225892096724,
    "gap": 2.739898143696937,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -1345,7 +1345,7 @@ window.BT.candidates = {
       "url": "https://finviz.com/news/407320/perspectives-212pbbamzireotide-navoxetan-vmt-a-net-demonstrates-encouraging-safety-durable-disease-control-and-robust-tumor-response-across-multiple-dose-cohorts-in-phase-12a-trial-in-advanced-sstr2-expressing-nets"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -1465,7 +1465,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 2.3564040135990427,
    "gap": 1.740004666975631,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -1578,7 +1578,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/autl/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"

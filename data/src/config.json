@@ -1153,6 +1153,54 @@
    "week52Low": 25.902,
    "name": "Harmony Biosciences Holdings, Inc.",
    "exchange": "NasdaqGM"
+  },
+  "JANX": {
+   "price": 10.18,
+   "date": "2026-12-10",
+   "week52High": 20.31,
+   "week52Low": 10.05,
+   "name": "Janux Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "CABA": {
+   "price": 0.933,
+   "date": "2026-12-10",
+   "week52High": 4.23,
+   "week52Low": 0.93,
+   "name": "Cabaletta Bio, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "NBP": {
+   "price": 0.93,
+   "date": "2026-12-10",
+   "week52High": 5.19,
+   "week52Low": 0.751,
+   "name": "NovaBridge Biosciences",
+   "exchange": "NasdaqGM"
+  },
+  "CATX": {
+   "price": 0.76,
+   "date": "2026-12-10",
+   "week52High": 6.16,
+   "week52Low": 0.63,
+   "name": "Perspective Therapeutics, Inc.",
+   "exchange": "NYSE American"
+  },
+  "RNAC": {
+   "price": 5.64,
+   "date": "2026-12-10",
+   "week52High": 11,
+   "week52Low": 5.31,
+   "name": "Cartesian Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "AUTL": {
+   "price": 0.86,
+   "date": "2026-12-10",
+   "week52High": 2.58,
+   "week52Low": 0.852,
+   "name": "Autolus Therapeutics plc",
+   "exchange": "NasdaqGS"
   }
  },
  "categoryMap": {
@@ -1298,6 +1346,7 @@
   "ASND",
   "AUPH",
   "AURA",
+  "AUTL",
   "AVIR",
   "AVZO",
   "AXSM",
@@ -1307,7 +1356,9 @@
   "BEAM",
   "BLSM",
   "BNTC",
+  "CABA",
   "CADL",
+  "CATX",
   "CGEM",
   "CLDX",
   "CRMD",
@@ -1332,6 +1383,7 @@
   "INBX",
   "INVA",
   "IONS",
+  "JANX",
   "KLRA",
   "KNSA",
   "KROS",
@@ -1346,6 +1398,7 @@
   "MLTX",
   "MNKD",
   "MPLT",
+  "NBP",
   "NGNE",
   "NKTR",
   "NRIX",
@@ -1368,6 +1421,7 @@
   "RGNX",
   "RIGL",
   "RLAY",
+  "RNAC",
   "RXRX",
   "RZLT",
   "SLS",
