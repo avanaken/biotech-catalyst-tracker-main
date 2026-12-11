@@ -1054,6 +1054,57 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "builtAt": "2026-12-11T17:34:56.045Z",
+   "checked": [
+    "VNDA",
+    "CLDX",
+    "ALMS",
+    "GLUE",
+    "VKTX",
+    "ASND",
+    "EIKN",
+    "HCM",
+    "OLMA",
+    "PRLD",
+    "RIGL",
+    "IONS"
+   ],
+   "summary": "Only Celldex moved: its $250.6M share offering priced on 9 Dec 2026 added $235.3M of expected net cash and 8.95M shares (+1.7% a share). The European Commission authorised Ascendis's Yuviwel (already modelled as approved, no value change), and Vanda's board rejected Bausch Health's $7.00 proposal and adopted a rights plan, which the tracker does not model.",
+   "totals": {
+    "companies": 1,
+    "assets": 0,
+    "up": 1,
+    "down": 0
+   },
+   "companies": [
+    {
+     "ticker": "CLDX",
+     "name": "Celldex Therapeutics, Inc.",
+     "perShareOld": 22.42,
+     "perShareNew": 22.81,
+     "deltaPerShare": 0.39,
+     "deltaPct": 1.7,
+     "pipelineOldM": 1156.7,
+     "pipelineNewM": 1156.7,
+     "balanceSheetDeltaM": 235.3,
+     "sharesChanged": true,
+     "assets": [],
+     "why": "Celldex priced an underwritten offering of 8,950,000 shares at $28.00 on 9 Dec 2026 (gross $250.6M, expected net proceeds $235.3M, closing expected on or about 11 Dec 2026) to fund the potential US launch of barzolvolimab. Cash raised from $650.3M to $885.6M; 8.95M shares added to basic (78.62M to 87.57M) and diluted (80.6M to 89.55M) counts.",
+     "sources": [
+      {
+       "title": "Celldex Form 8-K, underwriting agreement (10 Dec 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926136287/tm2631501d3_8k.htm"
+      },
+      {
+       "title": "Celldex release: pricing of public offering of common stock (8-K Exhibit 99.1, 10 Dec 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000744218/000110465926136287/tm2631501d3_ex99-1.htm"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
