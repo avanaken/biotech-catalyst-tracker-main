@@ -1,0 +1,67 @@
+{
+ "ticker": "CLRB",
+ "name": "Cellectar Biosciences, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 24.6,
+ "debtUSDm": 0,
+ "sharesBasicM": 17.5,
+ "sharesDilutedM": null,
+ "quarterlyBurnUSDm": 6.8,
+ "revenueTTMUSDm": 0,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "Iopofosine I 131 (phospholipid ether radioconjugate)",
+   "indication": "Relapsed or refractory Waldenstrom macroglobulinaemia after a BTK inhibitor",
+   "stage": "Phase 3",
+   "modality": "small molecule",
+   "economics": "Wholly owned as far as read (no partner named); with about $25M of cash a launch would need new money or a partner, so margin is set below the owned level",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate: about 1,500 treated patients a year in the US and Europe with Waldenstrom relapsing after a BTK inhibitor at about $200,000 a course = 300; a rare lymphoma with several later-line options",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "posApprovalPct": 40,
+   "posReason": "Phase 3 (pivotal single-arm Phase 2 CLOVER-WaM, NDA for accelerated approval planned 1H 2027) oncology base 45; +5 for 87.5% response and 79.2% major response in 24 post-BTK patients and EMA PRIME; -10 because the FDA asked for a dosimetry trial, the confirmatory randomised Phase 3 has not started, the efficacy set is small, and the company has a going-concern warning",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Not valued: CLR 125 (iodine-125, triple-negative breast cancer, Phase 1b) and CLR 225 (actinium-225, preclinical), and the May 2026 Tranche A/B/C warrants (39.6M shares at $2.65, up to $105M, mandatory exercise only at milestones and a VWAP of at least $3.45); counting them would add cash and shares together.",
+ "thesis": "A small radiopharmaceutical developer whose iopofosine I 131 delivers iodine-131 through a phospholipid ether carrier; in Waldenstrom patients relapsing after a BTK inhibitor it showed high response rates, and the company plans an accelerated-approval NDA in 1H 2027 with a confirmatory Phase 3 starting Q1 2027.",
+ "whyCheap": "A going-concern warning with cash only into Q2 2027, a history of reverse splits and dilution, 39.6M milestone warrants overhanging 17.5M shares, and FDA requests (dosimetry, confirmatory trial) that delay the path.",
+ "keyRisk": "Running out of money before the NDA is accepted; a raise at under $1 would heavily dilute holders, and the FDA could refuse to file on a 24-patient post-BTK subset.",
+ "nextCatalyst": "First patient in the confirmatory Phase 3 (triggers mandatory exercise of Tranche A warrants if the price conditions are met); NDA submission 1H 2027",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "Efficacy figures (87.5% ORR, 79.2% major response, 16.0-month median duration in 24 post-BTK patients) are from the Q3 release; the release does not say the FDA has agreed to an accelerated-approval filing. The model counts no future financing, so with cash into Q2 2027 the value per share overstates what current holders would keep after the raises a launch needs. Royalties or licence obligations on iopofosine not found. Out-of-the-money warrants not counted. Peak sales, launch year, cost and patent expiry are my estimates.",
+ "sources": [
+  {
+   "name": "Cellectar Biosciences 10-Q for the quarter ended 30 Sep 2026 (cover shares, pre-funded and tranche warrants, operating cash use, going concern)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930x10q.htm"
+  },
+  {
+   "name": "Cellectar Biosciences Q3 2026 results and corporate updates (BioSpace)",
+   "url": "https://biospace.com/press-releases/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
+  },
+  {
+   "name": "stockanalysis.com CLRB price history (close 10 Dec 2026 $0.71)",
+   "url": "https://stockanalysis.com/stocks/clrb/history/"
+  }
+ ],
+ "price": 0.71,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 12.4,
+ "country": "United States",
+ "_notes": "Shares: 10,039,183 common on the 10-Q cover (6 Nov 2026) + 7,423,709 pre-funded warrants (exercise $0.00001) = 17.46M (Q3 weighted average 17,462,898 matches). Market cap = 17.46M x $0.71 = $12.4M. Cash $24.6M at 30 Sep 2026; no borrowings (leases only). Burn: nine-month operating cash use $20.27M = $6.8M a quarter, about 3.6 quarters of runway (company: into Q2 2027; going-concern doubt). May 2026 financing: $35.0M gross, $31.7M net, plus Tranche A/B/C warrants of 13,206,026 shares each at $2.65 tied to Phase 3 first patient, NDA acceptance and approval. Price: stockanalysis.com history, close $0.71 on 10 Dec 2026."
+}

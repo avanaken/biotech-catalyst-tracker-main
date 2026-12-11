@@ -1,0 +1,89 @@
+{
+ "ticker": "JANX",
+ "name": "Janux Therapeutics, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "medium",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 945.7,
+ "debtUSDm": 0,
+ "sharesBasicM": 61.18,
+ "sharesDilutedM": 63.09,
+ "quarterlyBurnUSDm": 22,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": 33.14,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "JANX007 (PSMA-TRACTr)",
+   "indication": "Metastatic castration-resistant prostate cancer",
+   "stage": "Phase 1",
+   "modality": "biologic",
+   "economics": "Wholly owned; Janux would sell it",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: about 50,000 US and EU patients a year with mCRPC after an androgen-receptor drug, 15% share = 7,500 patients x about $200,000 a course = about $1.5B",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "posApprovalPct": 15,
+   "posReason": "Phase 1 base 10; +5 for a large Phase 1 data set (PSA50 73% of 85 evaluable at 2 mg or more); radiographic PFS of 7.3 months is not clearly ahead of existing late-line options, so no more",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "JANX011 (CD19-ARM)",
+   "indication": "B-cell driven autoimmune disease",
+   "stage": "Phase 1",
+   "modality": "biologic",
+   "economics": "Wholly owned",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: refractory lupus and other B-cell autoimmune disease, about 20,000 treated patients in the US and EU x about $50,000 a year = about $1B, against CD19 cell therapies and other engagers",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "posApprovalPct": 10,
+   "posReason": "Phase 1 base 10; deep B-cell depletion in 3 of 5 healthy volunteers at 3 mg offsets no patient data yet",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Not valued: BMS and Merck collaboration milestones and royalties (a $35M BMS milestone was triggered in April 2026), JANX014 and JANX013 (Phase 1).",
+ "thesis": "A San Diego developer of masked (tumour-activated) T-cell engagers; JANX007 in prostate cancer is the lead and JANX011 opens autoimmune disease. Cash of $945.7M is worth more than the whole market value.",
+ "whyCheap": "JANX007 tumour control (rPFS 7.3 months) looked ordinary after a strong PSA response, and JANX008 was stopped in April 2026, so the market gives the platform little credit.",
+ "keyRisk": "JANX007 may not separate from Pluvicto and other late-line prostate drugs in randomised trials, and dose optimisation is still under way.",
+ "nextCatalyst": "More JANX007 Phase 1b data at a medical congress in 1H 2027",
+ "nextCatalystDate": "2027-06-30",
+ "unverified": "Shares: cover-page count not read; 61.18M from the quote page, 63.09M is the Q3 weighted average (assumed to include pre-funded warrants) and is used. Burn estimated from TTM operating cash flow of -$53.6M plus the $35M BMS milestone received. Peak sales and costs are my estimates. Partner programmes not valued.",
+ "sources": [
+  {
+   "name": "Janux Q3 2026 results release (5 Nov 2026)",
+   "url": "https://finviz.com/news/417618/janux-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights"
+  },
+  {
+   "name": "stockanalysis.com JANX price history (close 10 Dec 2026)",
+   "url": "https://stockanalysis.com/stocks/janx/history/"
+  },
+  {
+   "name": "stockanalysis.com JANX statistics (shares 61.18M, TTM operating cash flow)",
+   "url": "https://stockanalysis.com/stocks/janx/statistics/"
+  },
+  {
+   "name": "JANX011 Phase 1 healthy volunteer data (Nov 2026)",
+   "url": "https://www.biopharminternational.com/view/janux-s-janx011-t-cell-engager-shows-deep-b-cell-depletion-in-phase-1-healthy-volunteer-study"
+  }
+ ],
+ "price": 10.18,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 642.3,
+ "country": "United States",
+ "_notes": "Price $10.18 close 10 Dec 2026 (stockanalysis.com history). Market cap uses 63.09M (Q3 weighted-average basic, taken to include pre-funded warrants); at the 61.18M quote-page count it would be $622.8M. Cash $945.7M = $41.8M cash + $903.9M short-term investments; no borrowings (the quote page debt of $20.4M is taken as leases). Q3 net loss $21.6M with large interest income."
+}

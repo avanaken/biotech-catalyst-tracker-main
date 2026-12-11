@@ -1,0 +1,85 @@
+{
+ "ticker": "SANA",
+ "name": "Sana Biotechnology, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 121.7,
+ "debtUSDm": 0,
+ "sharesBasicM": 299.63,
+ "sharesDilutedM": 307.0,
+ "quarterlyBurnUSDm": 36.3,
+ "revenueTTMUSDm": 0,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "SC451 [type 1 diabetes]",
+   "indication": "Type 1 diabetes (hypoimmune iPSC-derived islet cells, no immunosuppression)",
+   "stage": "Preclinical",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned; Harvard and Cobalt success payments and Cobalt milestones not modelled in margin; margin 55 for an owned cell product needing scale-up",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate: about 2M US T1D patients; if 0.5% a year were treated across US+EU at about $400k one-time = about 2,000; Vertex's zimislecel (immunosuppressed) is the nearest reference",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "posApprovalPct": 7,
+   "posReason": "Preclinical base 5; +2 because UP421 primary HIP islets survived 14 months in a patient without immunosuppression (NEJM letter)",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "SG293 [B-cell lymphoma and autoimmune disease]",
+   "indication": "Non-Hodgkin lymphoma first, then B-cell autoimmune disease (in vivo CD19 CAR-T)",
+   "stage": "Preclinical",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: in vivo CAR-T removing manufacturing could reach about 4,000 patients a year across NHL and autoimmunity at about $350k = about 1,500",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "posApprovalPct": 5,
+   "posReason": "Preclinical base 5; first-in-human due 1Q27; no human data yet",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Contingent consideration and success payments ($111.9M at 30 Sep 2026; Cobalt milestones deferred until a change of control) not deducted; SG227 (BCMA) not valued.",
+ "thesis": "Sana is betting on hypoimmune cells that avoid rejection: SC451 islet cells for type 1 diabetes without immunosuppression and SG293, a vector that makes CAR-T cells inside the body; both are about to enter the clinic.",
+ "whyCheap": "The market pays about $630M above cash for two preclinical programmes because one patient's islet graft survived without immunosuppression; the model's preclinical odds give far less.",
+ "keyRisk": "Cash lasts only into mid-2027, so dilution is near certain before human data on SC451 or SG293 mature.",
+ "nextCatalyst": "SG293 first-in-human start (1Q27) and SC451 IND / Phase 1/2 start",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "Pre-funded warrants taken from the Q3 weighted basic count (307.0M) less 299.6M common; period-end count and any ATM sales after 30 Sep were not read. Peak sales and odds are my estimates and very uncertain. Contingent liabilities not deducted.",
+ "sources": [
+  {
+   "name": "Sana Q3 2026 results release (cash, cash use, contingent liabilities, timelines)",
+   "url": "https://biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates"
+  },
+  {
+   "name": "StockAnalysis SANA statistics (299.63M shares)",
+   "url": "https://stockanalysis.com/stocks/sana/statistics/"
+  },
+  {
+   "name": "StockAnalysis SANA price history (close 10 Dec 2026 $2.45)",
+   "url": "https://stockanalysis.com/stocks/sana/history/"
+  }
+ ],
+ "price": 2.45,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 752.2,
+ "country": "United States",
+ "_notes": "Price: close of 10 Dec 2026 $2.45 (stockanalysis.com history). Shares: 299.63M common (stockanalysis; the Q2 10-Q cover showed 299,360,637 on 3 Aug 2026); Q3 weighted basic 307.0M implies about 7.4M pre-funded warrants; diluted 307.0. Market cap 2.45 x 307.0 = 752.2 (common only 734.1). Cash $121.7M cash and marketable securities; no borrowings ($60.9M on stockanalysis taken to be leases). Burn: $108.9M nine-month operating cash use / 3 = 36.3. Runway guided into mid-2027."
+}

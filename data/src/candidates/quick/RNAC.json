@@ -1,0 +1,89 @@
+{
+ "ticker": "RNAC",
+ "name": "Cartesian Therapeutics, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 123.0,
+ "debtUSDm": 50.2,
+ "sharesBasicM": 30.49,
+ "sharesDilutedM": 34.2,
+ "quarterlyBurnUSDm": 22.0,
+ "revenueTTMUSDm": 0.1,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "Descartes-08 [myasthenia gravis]",
+   "indication": "Generalised myasthenia gravis (AChR antibody positive)",
+   "stage": "Phase 3",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned autologous mRNA BCMA CAR-T given as six weekly outpatient infusions without conditioning; margin set below owned-specialty level for autologous manufacturing",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: FcRn and complement drugs sell several billion dollars in gMG; a cell therapy for patients cycling through them, about 1,500 treated a year US+EU at about $400k = about 600",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.3,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "posApprovalPct": 55,
+   "posReason": "Phase 3 base 55 (general); +5 for a positive randomised placebo-controlled Phase 2b; -5 for a single ~100-patient Phase 3 and doubts on durability of transient mRNA CAR expression",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "Descartes-08 [myositis]",
+   "indication": "Dermatomyositis and antisynthetase syndrome (TRITON)",
+   "stage": "Phase 2",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned; as above",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate: refractory myositis, about 700 treated a year at about $400k = about 300",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "posApprovalPct": 20,
+   "posReason": "Phase 2 base 20 (general); randomised Phase 2 under way, no data yet; net 0",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "The CVR liability ($346.0M fair value at 30 Sep 2026) is owed to former Selecta holders and is paid only from proceeds of the Sobi licence and other legacy assets, so it is left out of both value and debt; the WestGene in vivo programme is not valued.",
+ "thesis": "Cartesian makes Descartes-08, an mRNA CAR-T given in outpatient infusions without chemotherapy; the AURORA Phase 3 in myasthenia gravis reads out in 1Q27 with a BLA planned for mid-2027.",
+ "whyCheap": "One binary Phase 3 decides most of the value, the myasthenia market is crowded with antibody drugs, and the balance sheet carries $50M of K2HV debt and a large CVR liability.",
+ "keyRisk": "AURORA fails or shows an effect too small to compete with FcRn and complement drugs in a crowded myasthenia market.",
+ "nextCatalyst": "AURORA Phase 3 topline in myasthenia gravis (1Q27)",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "Burn is TTM operating cash flow / 4 because Q3 net loss is distorted by fair-value gains. Peak sales, odds and margins are my estimates.",
+ "sources": [
+  {
+   "name": "Cartesian Q3 2026 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001453687/000145368726000110/exhibit991_earningsrelease.htm"
+  },
+  {
+   "name": "Cartesian FY2024 10-K (Series B preferred converts 1:1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368725000060/rnac-20241231.htm"
+  },
+  {
+   "name": "StockAnalysis RNAC price history (close 10 Dec 2026 $5.64)",
+   "url": "https://stockanalysis.com/stocks/rnac/history/"
+  },
+  {
+   "name": "StockAnalysis RNAC statistics (shares 30.50M, TTM operating cash flow -$88.7M)",
+   "url": "https://stockanalysis.com/stocks/rnac/statistics/"
+  }
+ ],
+ "price": 5.64,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 192.9,
+ "country": "United States",
+ "_notes": "Price: close of 10 Dec 2026 $5.64 (stockanalysis.com history). Shares: 30,487,384 common at 30 Sep 2026 (release); plus 437,927 Series B preferred (1:1) and 98,050 Series A preferred at about 33.33 each (the ratio the second reader confirmed against the 10-Q) = about 3.27M; as-converted total about 34.2M. Market cap at as-converted count 5.64 x 34.2 = 192.9 (common only: 172.0). Cash: $123.0M cash and equivalents, excluding $1.7M restricted. Debt: $50.2M K2HV term loan (net). Burn: TTM operating cash use $88.7M / 4 = about 22 a quarter; Q3 opex $25.0M. Runway guided into 2028."
+}

@@ -8,9 +8,11 @@
  *   data/src/events/<id>.json          one file per meeting with an event brief (optional)
  *   data/src/ai/ai.json                the AI list: scores and evidence (optional); data/src/ai/quick/<TICKER>.json its quick records
  *   data/src/ai/drugs.json             AI-designed drugs owned by companies outside that list, each with a quick model of the drug (optional)
+ *   data/src/candidates/candidates.json the Candidates tab: a registry sweep's companies with their research read (optional);
+ *                                      data/src/candidates/quick/<TICKER>.json their quick records
  *
  *   -> data/companies.js, data/categories.js, data/meta.js, data/changes.js, data/judgment.js, data/mechanisms.js, data/registry.js,
- *      data/targets.js, data/events.js, data/ai.js   (plain scripts, so index.html works when opened straight from disk as well as from the local server)
+ *      data/targets.js, data/events.js, data/ai.js, data/candidates.js   (plain scripts, so index.html works when opened straight from disk as well as from the local server)
  *
  * Usage: node scripts/build-data.mjs [--src <dir>] [--strict] [--export <file.json>]
  * --export writes every researched company, bench included, with model values to a JSON file
@@ -29,6 +31,7 @@ import { sponsorKey as registrySponsorKey, keyOf as registryKeyOf } from './regi
 
 const require = createRequire(import.meta.url);
 const RNPV = require('../js/rnpv.js');
+const PriceCheck = require('../js/pricecheck.js');
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -526,9 +529,10 @@ const quickAsset = (a, i) => ({
   econ: { type: a.netMarginPct <= 25 ? 'royalty' : 'own', netMarginPct: Math.max(0, Math.min(90, a.netMarginPct)) },
   pos: { approvalPct: Math.max(0, Math.min(100, isNum(a.posApprovalPct) ? a.posApprovalPct : 0)), nextCatalystPct: null },
 });
-/** One quick record (the first-pass format) valued by the engine: the row the app shows, or null, with a warning, when it has no
- *  price or cannot be valued. Used for the first pass and for the quick records of the AI list (data/src/ai/quick). */
-function quickRow(r, T, where) {
+/** One quick record (the first-pass format) valued by the engine: { row, co, v } (the row the app shows, the company object the engine
+ *  valued and the engine's result), or null, with a warning, when it has no price or cannot be valued. quickRow keeps only the row; the
+ *  Candidates tab also needs the company object, to run the spending test and the price check on exactly what was valued. */
+function quickModel(r, T, where) {
   const price = isNum(r.price) && r.price > 0 ? r.price : null, mcap = isNum(r.marketCapUSDm) && r.marketCapUSDm > 0 ? r.marketCapUSDm : null;
   if (!price || !mcap) { warn(where, 'no price or market cap; left out'); return null; }
   if (r.priceDate != null && !isISO(r.priceDate)) warn(where, 'priceDate is not a date; ignored');
@@ -557,7 +561,7 @@ function quickRow(r, T, where) {
     const x = (v.assets || []).find((y) => y.id === a.id) || {};
     return { drug: a.drug, indication: a.indication, stage: a.stage, peakSalesUSDm: a.peakSalesUSDm, approvalPct: a.stage === 'Approved' ? 100 : a.pos.approvalPct, rNPVUSDm: isNum(x.rNPV) ? Math.round(x.rNPV) : null, share: isNum(x.shareOfPipeline) ? x.shareOfPipeline : null, peakSalesBasis: a.peakSalesBasis };
   }).sort((a, b) => (b.rNPVUSDm ?? -1e9) - (a.rNPVUSDm ?? -1e9));
-  return {
+  const row = {
     ticker: T, name: str(r.name), businessType: str(r.businessType), profile: co.profile, price, marketCapUSDm: Math.round(mcap),
     cashUSDm: cashShown, debtUSDm: debt, evUSDm: Math.round(mcap - (cashShown ?? 0) + debt), netCashPct: cashShown === null ? null : (cashShown - debt) / mcap,
     quarterlyBurnUSDm: isNum(r.quarterlyBurnUSDm) ? r.quarterlyBurnUSDm : null, balanceSheetDate: isISO(str(r.balanceSheetDate)) ? str(r.balanceSheetDate) : null,
@@ -569,6 +573,12 @@ function quickRow(r, T, where) {
     sources: cleanSources(r.sources).slice(0, 4), deep: published.has(T), triage: triageOf(r.triage),
     priceDate: isISO(r.priceDate) ? str(r.priceDate) : null, addedOn: isISO(r.addedOn) ? str(r.addedOn) : null, // set on a record added after the screen
   };
+  return { row, co, v };
+}
+/** The row the app shows for one quick record, or null. Used for the first pass and for the quick records of the AI list (data/src/ai/quick). */
+function quickRow(r, T, where) {
+  const m = quickModel(r, T, where);
+  return m ? m.row : null;
 }
 const fpPath = path.join(src, 'value', 'firstpass.json');
 if (fs.existsSync(fpPath)) {
@@ -1084,6 +1094,138 @@ function buildAIDrugs() {
 }
 ai.otherDrugs = buildAIDrugs();
 
+// ---------- Candidates (data/src/candidates/candidates.json, data/src/candidates/quick/<TICKER>.json) ----------
+// Listed companies working on newer types of medicine that a sweep of ClinicalTrials.gov found and that the tracker has no full research
+// record for. candidates.json holds the sweep and, per company, the research read (what is new, human data, dose, newness, going concern,
+// a second reader's check, cash raised since the balance sheet); quick/<TICKER>.json holds a quick record in the first-pass format, valued here by the same quickModel() as
+// the first pass. Three figures are added to each: a rough spending test (the engine's own spending mechanism, with the quarterly burn
+// charged for spendingTest.years and the shortfall raised in new shares), the price check (js/pricecheck.js on the same company object)
+// and a group. Nothing here reads today's date or the price snapshot, so two builds give the same file. Nothing here feeds a valuation.
+// No candidates folder gives an empty view.
+const CANDIDATE_GROUPS = ['holds', 'fails', 'above'];
+function buildCandidates() {
+  const empty = { asOf: '', priceDate: null, sweep: null, spendingTest: { years: 2 }, notes: [], companies: [], notScreened: [] };
+  const f = path.join(src, 'candidates', 'candidates.json');
+  if (!fs.existsSync(f)) return empty;
+  const rel = path.relative(root, f), raw = readJSON(f);
+  if (!raw) return empty;
+  const sw = raw.sweep && typeof raw.sweep === 'object' ? raw.sweep : {};
+  const num = (x) => (isNum(x) ? x : null);
+  const areas = [].concat(sw.areas || []).map((a) => ({ key: str(a && a.key), label: str(a && a.label), short: str(a && a.short), trials: num(a && a.trials), sponsors: num(a && a.sponsors) })).filter((a) => a.key);
+  const areaLabel = new Map(areas.map((a) => [a.key, a.label || a.key])), areaShort = new Map(areas.map((a) => [a.key, a.short || a.label || a.key]));
+  const areaOf = (key, where) => {
+    const k = str(key);
+    if (!areaLabel.has(k)) warn(where, `area "${k}" is not one of the sweep's areas`);
+    return { area: k, areaLabel: areaLabel.get(k) || k, areaShort: areaShort.get(k) || k };
+  };
+  const years = isNum(raw.spendingTest && raw.spendingTest.years) && raw.spendingTest.years > 0 ? raw.spendingTest.years : 2;
+  const yearsText = ({ 1: 'one year', 2: 'two years', 3: 'three years' })[years] || `${years} years`;
+  const quick = new Map();
+  for (const q of listJSON(path.join(src, 'candidates', 'quick'))) {
+    const r = readJSON(q), T = str(r && r.ticker).toUpperCase();
+    if (!T) { err(path.relative(root, q), 'no ticker'); continue; }
+    quick.set(T, r);
+  }
+  const fpBy = new Map(value.firstPass.map((r) => [r.ticker, r]));
+  const seen = new Set(), list = [];
+  for (const c of [].concat(raw.companies || [])) {
+    const T = str(c && c.ticker).toUpperCase(), where = `${rel} ${T || '?'}`;
+    if (!T) { warn(rel, 'a company has no ticker; left out'); continue; }
+    if (seen.has(T)) { warn(where, 'listed twice; first entry kept'); continue; }
+    seen.add(T);
+    const q = quick.get(T);
+    if (!q) { warn(where, 'no quick record in candidates/quick; left out'); continue; }
+    const m = quickModel(q, T, `candidates/quick ${T}`);
+    if (!m) continue;   // quickModel has said why
+    const { row, co } = m;
+    if (!isNum(row.perShare)) { warn(where, 'no drug in the quick record could be valued; left out'); continue; }
+    if (row.deep) warn(where, 'now has a full research record; kept, with a link to its page');
+    // Cash runway in quarters, at the record's own burn. Cash raised after the balance-sheet date sits in the record's other value (so the
+    // value per share already counts it); candidates.json says how much of that is cash, and the runway and the spending test count it as cash.
+    const burn = row.quarterlyBurnUSDm, cashSinceUSDm = isNum(c.cashSinceUSDm) && c.cashSinceUSDm > 0 ? c.cashSinceUSDm : 0;
+    if (cashSinceUSDm > (row.otherUSDm ?? 0) + 1e-9) warn(where, 'cashSinceUSDm is more than the quick record holds as other value; the value per share does not count all of it');
+    const cash = isNum(row.cashUSDm) ? row.cashUSDm + cashSinceUSDm : cashSinceUSDm > 0 ? cashSinceUSDm : null;
+    const runwayQuarters = isNum(cash) && isNum(burn) && burn > 0 ? cash / burn : null;
+    // The spending test: the engine's spending mechanism (README, "Pipeline promise and spending") with the burn as the yearly spending.
+    let spend = null;
+    if (isNum(burn) && burn > 0) {
+      const annualUSDm = 4 * burn, raiseUSDm = Math.max(0, annualUSDm * years - (cash ?? 0));
+      let sv = null;
+      try { sv = RNPV.valueCompany({ ...co, spending: { annualUSDm, untilYear: RNPV.DEFAULTS.valuationDate + years, raiseUSDm } }); } catch (e) { warn(where, `spending test failed: ${e.message}`); }
+      const sp = sv && sv.spending;
+      if (sp && isNum(sp.perShareAfter)) {
+        const perShare = Math.max(0, sp.perShareAfter);
+        spend = { years, annualUSDm, cashUSDm: cash ?? 0, raiseUSDm, perShare, gap: perShare / row.price - 1, newSharesM: sp.newShares, issueBasis: sp.issueBasis };
+      }
+    } else if (!isNum(burn)) warn(where, 'no quarterly burn in the quick record; no spending test');
+    // The price check on the very object the engine valued, with no edits (none apply to a quick record).
+    let priceCheck = null;
+    try {
+      const pc = PriceCheck.compute(co, {});
+      priceCheck = {
+        certain: num(pc.certain), reading: pc.reading || null, readingLabel: pc.readingLabel || null,
+        lead: pc.lead ? { drug: str(pc.lead.drug), peakUSDm: num(pc.lead.peak) } : null,
+        needed: { status: pc.needed.status, peakUSDm: num(pc.needed.peak), multiple: num(pc.needed.multiple) },
+      };
+    } catch (e) { warn(where, `price check failed: ${e.message}`); }
+    const gcRaw = c.goingConcern && typeof c.goingConcern === 'object' ? c.goingConcern : null;
+    const goingConcern = gcRaw ? { stated: gcRaw.stated === true ? true : gcRaw.stated === false ? false : null, basis: str(gcRaw.basis), sources: cleanSources(gcRaw.sources) } : null;
+    let group, groupWhy;
+    if (row.perShare > row.price) {
+      const fails = [];
+      if (!spend) fails.push('there is no spending figure to test it with');
+      else if (!(spend.perShare > row.price)) fails.push(`it falls below the price after ${yearsText} of spending`);
+      if (goingConcern && goingConcern.stated === true) fails.push('the latest filing has a going-concern statement');
+      group = fails.length ? 'fails' : 'holds';
+      groupWhy = fails.length ? `Priced below the quick value, but ${fails.join(', and ')}.`
+        : `Priced below the quick value, and still below it after ${yearsText} of spending${goingConcern && goingConcern.stated === false ? '; no going-concern statement was found' : '; going concern not checked'}.`;
+    } else {
+      group = 'above';
+      groupWhy = 'Priced at or above the quick value.';
+    }
+    const fp = fpBy.get(T);
+    const newness = [].concat(c.newness || []).filter((n) => n && typeof n === 'object').map((n) => ({
+      drug: str(n.drug), disease: str(n.disease), type: str(n.type), score: num(n.score), label: str(n.label), reason: str(n.reason), caveat: str(n.caveat), sources: cleanSources(n.sources),
+    }));
+    const scored = newness.filter((n) => isNum(n.score));
+    const newnessTop = scored.length ? scored.reduce((a, b) => (b.score > a.score ? b : a)) : newness[0] || null;   // unscored: the first line, shown as not ranked
+    const d = c.dose && typeof c.dose === 'object' ? c.dose : null;
+    const ck = c.check && typeof c.check === 'object' ? c.check : null;
+    list.push({
+      ticker: T, name: row.name, exchange: str(c.exchange), ...areaOf(c.area, where),
+      drug: str(c.drug), mechanism: str(c.mechanism), whatIsNew: str(c.whatIsNew), stage: str(c.stage), humanData: str(c.humanData), nextEvent: str(c.nextEvent),
+      doseNote: str(c.doseNote), mainRisk: str(c.mainRisk), otherProgrammes: str(c.otherProgrammes),
+      trials: [].concat(c.trials || []).filter((t) => t && typeof t === 'object').map((t) => ({ nct: /^NCT\d{8}$/.test(str(t.nct)) ? str(t.nct) : '', phase: str(t.phase), status: str(t.status), note: str(t.note) })),
+      newness, newnessTop,
+      dose: d ? {
+        drug: str(d.drug), question: str(d.question), due: str(d.due), dueDate: isISO(str(d.dueDate)) ? str(d.dueDate) : null, why: str(d.why), material: d.material === true,
+        signals: [].concat(d.signals || []).filter((x) => x && typeof x === 'object').map((x) => Object.fromEntries(Object.entries(x).map(([k, val]) => [k, str(val)]))),
+        sources: cleanSources(d.sources),
+      } : null,
+      goingConcern, check: ck ? { date: isISO(str(ck.date)) ? str(ck.date) : null, verdict: str(ck.verdict), note: str(ck.note) } : null,
+      sources: cleanSources(c.sources),
+      price: row.price, priceDate: row.priceDate, perShare: row.perShare, gap: row.gap, deep: row.deep, belowOneDollar: row.price < 1,
+      cashSinceUSDm: cashSinceUSDm || null, cashSinceNote: cashSinceUSDm ? str(c.cashSinceNote) : '', runwayQuarters, spend, priceCheck, group, groupWhy,
+      firstPass: fp ? { perShare: fp.perShare, price: fp.price, priceDate: fp.priceDate || value.priceDate || null } : null,
+      quick: row,
+    });
+  }
+  for (const T of quick.keys()) if (!seen.has(T)) warn(`candidates/quick ${T}`, 'not in candidates.json; ignored');
+  // By group (holds, fails, above), then by the gap after spending, largest first (no spending figure last), then by ticker.
+  const sg = (x) => (x.spend ? x.spend.gap : -Infinity);
+  list.sort((a, b) => CANDIDATE_GROUPS.indexOf(a.group) - CANDIDATE_GROUPS.indexOf(b.group) || (sg(b) - sg(a) || 0) || a.ticker.localeCompare(b.ticker));
+  return {
+    asOf: isISO(raw.asOf) ? str(raw.asOf) : '', priceDate: isISO(raw.priceDate) ? str(raw.priceDate) : null,
+    sweep: { source: str(sw.source), startedSince: isISO(str(sw.startedSince)) ? str(sw.startedSince) : null, trials: num(sw.trials), found: num(sw.found), screened: num(sw.screened), areas },
+    spendingTest: { years }, notes: [].concat(raw.notes || []).map(str).filter(Boolean), companies: list,
+    notScreened: [].concat(raw.notScreened || []).filter((x) => x && str(x.ticker)).map((x) => {
+      const T = str(x.ticker).toUpperCase();
+      return { ticker: T, name: str(x.name), exchange: str(x.exchange), ...areaOf(x.area, `${rel} notScreened ${T}`), drug: str(x.drug), why: str(x.why) };
+    }),
+  };
+}
+const candidates = buildCandidates();
+
 const meta = {
   asOf: isISO(config.asOf) ? config.asOf : localToday,
   priceDate: isISO(config.priceDate) ? config.priceDate : (isISO(config.asOf) ? config.asOf : localToday),
@@ -1141,6 +1283,7 @@ fs.writeFileSync(path.join(out, 'changes.js'), `${banner}window.BT = window.BT |
 fs.writeFileSync(path.join(out, 'mechanisms.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.mechanisms = ${JSON.stringify(mechanisms, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'events.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.events = ${JSON.stringify(events, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'ai.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.ai = ${JSON.stringify(ai, null, 1)};\n`);
+fs.writeFileSync(path.join(out, 'candidates.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.candidates = ${JSON.stringify(candidates, null, 1)};\n`);
 // one drug to a line, so a new scan changes only the lines of the drugs that changed
 const { drugs: registryDrugs, ...registryHead } = registry;
 fs.writeFileSync(path.join(out, 'registry.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.registry = ${JSON.stringify(registryHead, null, 1).replace(/\n}$/, '')},\n "drugs": [${registryDrugs.length ? '\n' + registryDrugs.map((d) => '  ' + JSON.stringify(d)).join(',\n') + '\n ' : ''}]\n};\n`);

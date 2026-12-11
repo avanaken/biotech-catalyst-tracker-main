@@ -1,0 +1,71 @@
+{
+ "ticker": "PRQR",
+ "name": "ProQR Therapeutics N.V.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 111.8,
+ "debtUSDm": 5.5,
+ "sharesBasicM": 143.5,
+ "sharesDilutedM": null,
+ "quarterlyBurnUSDm": 13.4,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "AX-0811 / AX-0810 (Axiomer NTCP RNA editing)",
+   "indication": "Biliary atresia and other cholestatic liver disease (reducing bile-acid uptake into liver cells)",
+   "stage": "Phase 1",
+   "modality": "small molecule",
+   "economics": "Wholly owned (not part of the Lilly collaboration as far as read); a rare paediatric liver launch the company could run itself",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "My estimate: about 3,000 treated patients in the US, Europe and Japan (biliary atresia affects roughly 1 in 10,000-15,000 births; many children live with their native liver after Kasai surgery) at about $250,000 a year = 750; other cholestatic uses not counted",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "posApprovalPct": 10,
+   "posReason": "Phase 1 base 10; +5 for rare disease and target engagement on all three bile-acid measures in 33 healthy volunteers; -5 because the effect peaked at the middle dose and faded by week 12, ADAR RNA editing has no approved drug, and the Phase 2 in sick infants is not yet agreed with regulators",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Not valued: the Eli Lilly Axiomer collaboration (milestones and royalties not disclosed in what I read), AX-0422 (MPS I, CTA early 2027) and AX-2911 (MASH, investigator study) which at preclinical-to-Phase 1 cost and odds would subtract value. Lease liabilities (about EUR 9.5M) left out.",
+ "thesis": "A Dutch RNA-editing company whose Axiomer oligonucleotides recruit the cell's ADAR enzyme; its NTCP programme showed target engagement in healthy volunteers and a second-generation molecule reports in January 2027 ahead of a Phase 2 in biliary atresia. Value is about its EUR 103M of cash plus a small rare-disease option.",
+ "whyCheap": "The shares fell about 35% on 10 Dec 2026 after the full AX-0810 results showed the strongest effect at the middle dose, fading by week 12, and a discontinuation at the top dose.",
+ "keyRisk": "Bile-acid changes in healthy adults may not translate into benefit for infants with biliary atresia, and the Phase 2 design depends on regulators.",
+ "nextCatalyst": "AX-0811 initial target-engagement data",
+ "nextCatalystDate": "2027-01-15",
+ "unverified": "EUR converted at the ECB reference rate of 1.0855 on 10 Dec 2026. Shares are the 30 Sep 2026 count from the Q3 release; any ATM sales after that are unknown (35.8M shares were issued in 2026 for EUR 48.9M). Lilly terms not read. Oligonucleotide erosion is modelled as a small molecule. Peak sales, cost and patent expiry are my estimates.",
+ "sources": [
+  {
+   "name": "ProQR Q3 2026 results (Form 6-K exhibit 99.2: cash, borrowings, operating cash use, shares)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001612940/000110465926125795/prqr-ex99d2.htm"
+  },
+  {
+   "name": "ProQR full Phase 1 results for AX-0810, 9 Dec 2026 (finviz)",
+   "url": "https://finviz.com/news/431998/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease"
+  },
+  {
+   "name": "stockanalysis.com PRQR price history (close 10 Dec 2026 $0.79)",
+   "url": "https://stockanalysis.com/stocks/prqr/history/"
+  },
+  {
+   "name": "ECB euro reference rate for USD (1.0855 on 10 Dec 2026)",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+  }
+ ],
+ "price": 0.79,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 113.3,
+ "country": "Netherlands",
+ "_notes": "Shares 143,466,309 ordinary shares at 30 Sep 2026 (Q3 release). Market cap = 143.47M x $0.79 = $113.3M. Cash EUR 102.986M x 1.0855 = $111.8M; borrowings EUR 5.09M (current) = $5.5M. Burn: nine-month operating cash use EUR 37.0M = EUR 12.3M a quarter = $13.4M. Company runway: into mid-2028. Price: stockanalysis.com history, close $0.79 on 10 Dec 2026 (down from $1.21 on 9 Dec, volume 10.2M). The price is under Nasdaq's $1 minimum; no deficiency notice checked."
+}

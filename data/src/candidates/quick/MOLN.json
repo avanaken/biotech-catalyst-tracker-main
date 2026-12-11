@@ -1,0 +1,67 @@
+{
+ "ticker": "MOLN",
+ "name": "Molecular Partners AG",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 69.0,
+ "debtUSDm": 0,
+ "sharesBasicM": 38.3,
+ "sharesDilutedM": null,
+ "quarterlyBurnUSDm": 13.6,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "MP0712 ([212Pb]-DLL3 Radio-DARPin)",
+   "indication": "DLL3-positive small cell lung cancer (and other neuroendocrine tumours)",
+   "stage": "Phase 1",
+   "modality": "biologic",
+   "economics": "Co-developed with Orano Med (isotope supplier); terms not disclosed in what I read, so a 50:50 profit-share margin is assumed",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: about 5,000 treated patients a year in the US and Europe with relapsed DLL3-positive small cell lung cancer at about $200,000 a course = 1,000; competes with tarlatamab and other DLL3 drugs",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "posApprovalPct": 8,
+   "posReason": "Phase 1 base 10; -2 for no efficacy data (seven patients at the two lowest doses, no dose-limiting toxicity) and a crowded DLL3 field with an approved T-cell engager",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Not valued: MP0714 (DLL3 with 177Lu/225Ac), MP0730 (CD70, first-in-human mid-2027), any interest in Pentrix Bio (MP0533), legacy partner rights; the restructuring charge for cutting up to 55 roles is not yet estimated. Lease liabilities (about $3.3M per stockanalysis) left out.",
+ "thesis": "A Swiss DARPin protein company now focused on targeted radiotherapy; its lead MP0712 carries the alpha emitter lead-212 to DLL3 in small cell lung cancer and is in dose escalation with Orano Med. Value is mostly its CHF 57.5M of cash.",
+ "whyCheap": "No efficacy data yet, cash only into late 2027, a 44% workforce cut, and earlier DARPin programmes that did not reach the market.",
+ "keyRisk": "Runway ends in late 2027, before MP0712 is likely to have mature efficacy data, so more money or a partner is needed.",
+ "nextCatalyst": "MP0712 efficacy and further safety data through 2027; full-year results 5 Mar 2027 with the restructuring charge",
+ "nextCatalystDate": "2027-03-05",
+ "unverified": "Share count (38.34M) is from stockanalysis.com, not a company filing; ADS assumed 1:1 with ordinary shares. Cash in USD uses the company's own 'about USD 69 million'. Burn is the stockanalysis trailing operating cash flow (-$54.5M) divided by four; 2026 operating-expense guidance is CHF 50-55M and cuts take effect in 2H 2027. Orano Med economics not found. Peak sales, cost and patent expiry are my estimates.",
+ "sources": [
+  {
+   "name": "Molecular Partners Q3 2026 results and radiotherapy focus, 29 Oct 2026 (finviz)",
+   "url": "https://finviz.com/news/411092/molecular-partners-reports-q3-2026-financial-results-deepens-focus-on-targeted-radiotherapy"
+  },
+  {
+   "name": "stockanalysis.com MOLN statistics (shares 38.34M, operating cash flow TTM)",
+   "url": "https://stockanalysis.com/stocks/moln/statistics/"
+  },
+  {
+   "name": "stockanalysis.com MOLN price history (close 10 Dec 2026 $2.70)",
+   "url": "https://stockanalysis.com/stocks/moln/history/"
+  }
+ ],
+ "price": 2.7,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 103.5,
+ "country": "Switzerland",
+ "_notes": "Shares 38.34M (stockanalysis.com). Market cap = 38.34M x $2.70 = $103.5M (Nasdaq ADS close). Cash CHF 57.5M at 30 Sep 2026, about $69M per the company. Burn about $13.6M a quarter (TTM operating cash flow -$54.5M / 4); runway about 5 quarters at that rate (company: into late 2027). MP0712 human data so far (seven patients, no DLTs, dose level 3 opened Dec 2026) are from another researcher's note of a 4 Dec 2026 NACLC release, not re-read. Price: stockanalysis.com history, close $2.70 on 10 Dec 2026."
+}

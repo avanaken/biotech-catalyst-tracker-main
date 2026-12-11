@@ -1,0 +1,63 @@
+{
+ "ticker": "KRRO",
+ "name": "Korro Bio, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 124.8,
+ "debtUSDm": 0,
+ "sharesBasicM": 17.9,
+ "sharesDilutedM": null,
+ "quarterlyBurnUSDm": 16.0,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "KRRO-121 (GalNAc RNA-editing oligonucleotide, stabilised glutamine synthetase)",
+   "indication": "Hyperammonaemia in urea cycle disorders (hepatic encephalopathy later)",
+   "stage": "Phase 1",
+   "modality": "small molecule",
+   "economics": "Wholly owned (the Novo Nordisk collaboration covers other targets and is paused); a rare-disease launch the company could run itself",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: about 2,400 urea cycle disorder patients treated in the US and Europe at about $250,000 a year, priced against nitrogen scavengers = 600; hepatic encephalopathy, a much larger use, not counted until there are data",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "posApprovalPct": 10,
+   "posReason": "Phase 1 base 10; +5 for rare disease with an ammonia biomarker and FDA rare pediatric disease designation; -5 because the company's first RNA-editing drug (KRRO-110) was stopped and no human data exist yet for KRRO-121",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Not valued: the Novo Nordisk collaboration (paused 12 months; terms not disclosed in what I read) and KRRO-111 (AATD, preclinical, filing 1H 2027), which at preclinical cost and odds would subtract value.",
+ "thesis": "An RNA-editing company that dropped its first drug and now leads with KRRO-121, an editing oligonucleotide meant to give liver cells a more stable ammonia-clearing enzyme for urea cycle disorders; healthy-volunteer dosing began in Sep 2026. Value is mostly its $125M of cash.",
+ "whyCheap": "Its first RNA-editing drug (KRRO-110, AATD) was terminated for producing too little protein, the Novo Nordisk collaboration is paused, and KRRO-121 has no human data.",
+ "keyRisk": "RNA editing may again produce too little functional protein in people for a clinical effect.",
+ "nextCatalyst": "KRRO-121 dosing of urea cycle disorder patients (Part 2 of ANCHOR); interim data in 2H 2027",
+ "nextCatalystDate": "2027-06-30",
+ "unverified": "Share count is the Q3 weighted average of 17,867,091 from the results release, which matches 13.73M common plus 4.15M pre-funded warrants after the Aug 2026 VenRock exchange as summarised by a web search; the 10-Q cover was not read. Debt assumed nil (none named; total liabilities $59.7M include leases and deferred items). Burn estimated from Q3 operating expenses ($18.5M) less interest income. Peak sales, cost and patent expiry are my estimates.",
+ "sources": [
+  {
+   "name": "Korro Bio Q3 2026 results and corporate update (BioSpace)",
+   "url": "https://biospace.com/press-releases/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "name": "stockanalysis.com KRRO price history (close 10 Dec 2026 $11.75)",
+   "url": "https://stockanalysis.com/stocks/krro/history/"
+  }
+ ],
+ "price": 11.75,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 210.0,
+ "country": "United States",
+ "_notes": "Shares: 17.87M including pre-funded warrants (Q3 weighted average 17,867,091; 13,725,646 common after the Aug 2026 VenRock exchange plus 4,148,836 pre-funded warrants). Market cap = 17.87M x $11.75 = $210.0M (a common-only figure would be about $161M). Cash, equivalents and marketable securities $124.8M at 30 Sep 2026 (up from $85.2M at year end, so a 2026 raise is in the balance). Q3: R&D $12.1M, G&A $6.4M, net loss $17.5M, no revenue; burn estimated $16M a quarter. Company runway: into 2H 2028. Price: stockanalysis.com history, close $11.75 on 10 Dec 2026."
+}

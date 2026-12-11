@@ -1,0 +1,85 @@
+{
+ "ticker": "CNTX",
+ "name": "Context Therapeutics Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 34.4,
+ "debtUSDm": 0,
+ "sharesBasicM": 91.88,
+ "sharesDilutedM": 95.18,
+ "quarterlyBurnUSDm": 8.5,
+ "revenueTTMUSDm": 0,
+ "analystTargetUSD": 3.79,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "CTIM-76 (CLDN6 x CD3)",
+   "indication": "Platinum-resistant ovarian cancer and other CLDN6-positive tumours",
+   "stage": "Phase 1",
+   "modality": "biologic",
+   "economics": "In-licensed (licensor terms not read today); likely to need a partner, so profit-share level margin and half the remaining cost",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: 25,000 US and EU platinum-resistant ovarian patients x 30% CLDN6-positive x 25% share = about 1,900 x $250,000 = $470M, plus testicular and endometrial = $600M",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "posApprovalPct": 8,
+   "posReason": "Phase 1 base 10; -2 for grade 3 or worse adverse events in 22 of 27 and only 9 evaluable patients (2 confirmed responses); Fast Track noted",
+   "remainingDevCostUSDm": 125,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "CT-202 (Nectin-4 x CD3)",
+   "indication": "Urothelial, colorectal and triple-negative breast cancer",
+   "stage": "Phase 1",
+   "modality": "biologic",
+   "economics": "In-licensed (terms not read today); likely to need a partner",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: Nectin-4 tumours after enfortumab vedotin; 5,000 patients x $120,000",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "posApprovalPct": 8,
+   "posReason": "Phase 1 base 10; -2 for no human data yet (first patient dosed Sept 2026)",
+   "remainingDevCostUSDm": 125,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "None.",
+ "thesis": "A Philadelphia micro-cap with two T-cell engagers in Phase 1; CTIM-76 has early responses in ovarian cancer and cash of $34.4M lasts into early Q4 2027.",
+ "whyCheap": "Cash covers about four quarters, the share price is far below $1, and data on the new dosing schedule do not come until Q2 2027.",
+ "keyRisk": "It must raise money or partner before CTIM-76 has expansion data, and liver and other grade 3 side effects were common.",
+ "nextCatalyst": "Initial CTIM-76 every-3-week efficacy data in ovarian cancer",
+ "nextCatalystDate": "2027-06-30",
+ "unverified": "Price is shown to two decimals only ($0.17), so value per share and market cap carry about 3% rounding. Shares: quote page 91.88M; Q3 weighted average 95.18M (taken to include pre-funded warrants) used. Licensor royalties and milestones not read. No Nasdaq notice found in the Q3 release.",
+ "sources": [
+  {
+   "name": "Context Q3 2026 results release (10 Nov 2026)",
+   "url": "https://biospace.com/press-releases/context-therapeutics-reports-third-quarter-2026-financial-results-and-pipeline-progress"
+  },
+  {
+   "name": "stockanalysis.com CNTX price history (close 10 Dec 2026)",
+   "url": "https://stockanalysis.com/stocks/cntx/history/"
+  },
+  {
+   "name": "stockanalysis.com CNTX statistics (shares, cash flow, target)",
+   "url": "https://stockanalysis.com/stocks/cntx/statistics/"
+  }
+ ],
+ "price": 0.17,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 16.2,
+ "country": "United States",
+ "_notes": "Price $0.17 close 10 Dec 2026 (stockanalysis.com history). Burn: TTM operating cash flow -$34.0M / 4 = $8.5M. Q3 net loss $7.6M; runway to early Q4 2027."
+}

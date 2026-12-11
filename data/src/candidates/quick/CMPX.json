@@ -1,0 +1,103 @@
+{
+ "ticker": "CMPX",
+ "name": "Compass Therapeutics, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "medium",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 163.1,
+ "debtUSDm": 0,
+ "sharesBasicM": 180.09,
+ "sharesDilutedM": 186.8,
+ "quarterlyBurnUSDm": 16,
+ "revenueTTMUSDm": 0,
+ "analystTargetUSD": 5.26,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "Tovecimig (CTX-009, DLL4 x VEGF-A)",
+   "indication": "Second-line biliary tract cancer",
+   "stage": "Phase 3",
+   "modality": "biologic",
+   "economics": "Compass holds rights (licensed from ABL Bio; royalties owed not read today)",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate: about 15,000 US, EU and Japan second-line BTC patients a year x 30% share x about 6 months x $25,000 a month = about $675M, cut to $500M for a modest benefit",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "posApprovalPct": 25,
+   "posReason": "Oncology Phase 3 base 45; -20 because overall survival was not significant (crossover-adjusted HR 0.85, p=0.53) and the FDA asked in Sept 2026 for a further survival study before a BLA; positive response rate and PFS (HR 0.44) kept it above Phase 2 levels",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "CTX-8371 (PD-1 x PD-L1)",
+   "indication": "Cancers after checkpoint inhibitors (TNBC, NSCLC, Hodgkin)",
+   "stage": "Phase 1",
+   "modality": "biologic",
+   "economics": "Wholly owned; likely to need a partner",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: post-checkpoint NSCLC and TNBC; 10,000 patients x $100,000 a year",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "posApprovalPct": 10,
+   "posReason": "Phase 1 base 10; expansion cohorts enrolling, no efficacy data read",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "CTX-10726 (PD-1 x VEGF-A)",
+   "indication": "RCC, gastroesophageal, HCC, endometrial",
+   "stage": "Phase 1",
+   "modality": "biologic",
+   "economics": "Wholly owned; likely to need a partner",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate: a late entrant in a crowded PD-1 x VEGF class (ivonescimab and others); 8,000 patients x $100,000",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "posApprovalPct": 8,
+   "posReason": "Phase 1 base 10; -2 for a crowded class with larger companies ahead",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Not valued: CTX-471 (CD137 agonist, Phase 2 starting in CD56-positive neuroendocrine cancers).",
+ "thesis": "A Boston antibody developer whose lead, tovecimig, met response and PFS goals in biliary tract cancer but not survival; the FDA wants a survival study before filing. Cash of $163M is above the market value.",
+ "whyCheap": "The FDA request in Sept 2026 delays or blocks the BLA, and the other two bispecifics are early.",
+ "keyRisk": "A further survival study could cost more than the company has and take years.",
+ "nextCatalyst": "Further FDA engagement on the tovecimig BLA path; CTX-8371 and CTX-10726 updates",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "Shares: quote page 180.09M; Q3 weighted average 186.8M (taken to include pre-funded warrants) used. ABL Bio royalty and milestone terms not read. Peak sales and costs are my estimates.",
+ "sources": [
+  {
+   "name": "Compass Q3 2026 results release (Nov 2026)",
+   "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+  },
+  {
+   "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
+   "url": "https://stockanalysis.com/stocks/cmpx/history/"
+  },
+  {
+   "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
+   "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+  }
+ ],
+ "price": 0.67,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 125.2,
+ "country": "United States",
+ "_notes": "Price $0.67 close 10 Dec 2026 (stockanalysis.com history, two decimals). Cash $41.5M + $121.6M marketable securities. $48M used in operations in nine months = $16M a quarter; runway into 2028. Quote page debt $9.2M taken as leases."
+}

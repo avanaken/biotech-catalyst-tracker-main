@@ -1,0 +1,67 @@
+{
+ "ticker": "SCTX",
+ "name": "Scribe Therapeutics Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 174.2,
+ "debtUSDm": 0,
+ "sharesBasicM": 18.9,
+ "sharesDilutedM": null,
+ "quarterlyBurnUSDm": 12.0,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "STX-1150 (ELXR epigenetic PCSK9 silencer, LNP)",
+   "indication": "Elevated LDL cholesterol in adults at increased cardiovascular risk",
+   "stage": "Phase 1",
+   "modality": "cell or gene therapy",
+   "economics": "Treated as owned (the 10-Q does not say; Sanofi and Lilly deals are research collaborations on other targets as far as read); a cardiovascular launch would likely need a partner, so margin is set at a profit-share level",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: about 15,000 patients a year in the US and Europe choosing a one-time PCSK9 treatment over injectable PCSK9 drugs and inclisiran, at about $100,000 = 1,500",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "posApprovalPct": 8,
+   "posReason": "Phase 1 base 10; -2 for no human data yet and unproven durability of epigenetic silencing in people; NHP LDL-C cut above 50% for two years after one dose is the only efficacy evidence",
+   "remainingDevCostUSDm": 500,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Not valued: STX-1200 (LPA editing, preclinical; at standard preclinical cost and odds it would subtract value), Sanofi and Lilly collaboration milestones and royalties (terms not disclosed in what I read), $38.4M of deferred revenue (non-cash).",
+ "thesis": "A CRISPR-CasX and epigenetic-silencing company that listed in July 2026; its lead STX-1150 aims to switch off PCSK9 with one dose and is in a Phase 1 in Australia with first LDL-C data in 1H 2027. Value is mostly its $174M of cash.",
+ "whyCheap": "No human data yet, a newly listed company with a crowded field of one-time and long-acting cholesterol drugs, and falling collaboration revenue.",
+ "keyRisk": "Epigenetic silencing may not last in people, or may not lower LDL-C enough to compete with twice-yearly inclisiran.",
+ "nextCatalyst": "STX-1150 initial single-ascending-dose safety and LDL-C data",
+ "nextCatalystDate": "2027-06-30",
+ "unverified": "Quarterly burn is estimated from Q3 operating expenses ($12.5M) less revenue; the cash-flow statement was not read. Ownership and royalty obligations on STX-1150 (licences from the Regents, Prevail, Acuitas) not confirmed. Options and RSUs not counted. Peak sales, cost and patent expiry are my estimates.",
+ "sources": [
+  {
+   "name": "Scribe Therapeutics 10-Q for the quarter ended 30 Sep 2026 (cover shares, convertible note retired, IPO)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm"
+  },
+  {
+   "name": "Scribe Therapeutics Q3 2026 results and corporate highlights (BioSpace)",
+   "url": "https://biospace.com/press-releases/scribe-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
+  },
+  {
+   "name": "stockanalysis.com SCTX price history (close 10 Dec 2026 $11.58)",
+   "url": "https://stockanalysis.com/stocks/sctx/history/"
+  }
+ ],
+ "price": 11.58,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 219.3,
+ "country": "United States",
+ "_notes": "Shares 18,937,519 on the 10-Q cover (6 Nov 2026), one class. Market cap = 18.94M x $11.58 = $219.3M. Cash, equivalents and marketable securities $174.2M at 30 Sep 2026 (IPO net $132.8M plus $7.4M Sanofi placement in July). Convertible note converted at maturity; no debt. Q3: R&D $8.3M, G&A $4.2M, revenue $1.6M, net loss $9.9M; burn estimated at $12M a quarter. Company runway: into 1H 2029. Price: stockanalysis.com history, close $11.58 on 10 Dec 2026."
+}
