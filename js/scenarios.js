@@ -81,5 +81,16 @@
     return {...x, initialPct:start.pct, initialPeak:start.peak, approved:start.approved,
       capped:!start.approved && (start.pct + points < 0 || start.pct + points > 100)};
   }
-  return { cases, peer };
+  // Use the same zero equity floor as the displayed return. Dollar values
+  // retain deficits. Returning null lets the table keep missing data last.
+  function sortMetric(value, quote, metric, direction='asc') {
+    if (!number(value)) return null;
+    let result = value;
+    if (metric === 'percent') {
+      if (!number(quote) || quote <= 0) return null;
+      result = 100 * (Math.max(0,value) / quote - 1);
+    }
+    return direction === 'desc' && result !== 0 ? -result : result;
+  }
+  return { cases, peer, sortMetric };
 });

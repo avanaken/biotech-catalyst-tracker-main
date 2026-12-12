@@ -475,6 +475,13 @@ table.opp-table .tag:before { flex-shrink: 0; }
 .ax-table td { overflow-wrap: anywhere; }
 .ax-table .ax-small { margin-top: 3px; font-size: 11.5px; }
 .ax-table .ax-selected > td { background: var(--accent-wash); }
+.ax-case-sort { margin-left: auto; gap: 8px; color: var(--ink-2); font-size: 12px; }
+.ax-case-sort .ax-seg button { padding: 4px 9px; }
+table.ax-table th.ax-sort { padding: 0; }
+.ax-sort button { width: 100%; border: none; background: transparent; text-align: right; cursor: pointer; padding: 7px 10px; }
+.ax-sort[aria-sort] button { background: var(--accent-wash); color: var(--ink); font-weight: 600; }
+.ax-sort button:focus-visible { outline-offset: -2px; }
+.ax-sort .arrow { margin-left: 5px; }
 .ax-table tbody tr:hover { background: var(--bg-2); }
 .ax-odds th:first-child { width: 26%; }
 .ax-odds th:nth-child(6) { width: 14%; }
@@ -533,6 +540,8 @@ table.opp-table .tag:before { flex-shrink: 0; }
   .analysis .opp-toolbar select { flex: 1 1 140px; }
   .analysis .opp-toolbar input { flex: 1 1 100%; }
   .ax-table, .ax-table tbody { display: block; }
+  .ax-case-sort { margin: 3px 0; }
+  .ax-scenarios thead { display: none; }
   .ax-table thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
   .ax-table tbody tr { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); border-bottom: 1px solid var(--rule-2); padding: 6px 0; }
   table.ax-table tbody td { display: block; text-align: left; border-bottom: none; padding: 5px; }

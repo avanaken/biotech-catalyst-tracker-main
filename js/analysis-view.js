@@ -13,7 +13,7 @@ window.createAnalysisView = function (ui) {
   const pct = n => fmtPct(n,1);
   const signed = (n,unit) => num(n) ? (n>=0.05?'+':n<=-0.05?'−':'')+Math.abs(n).toFixed(1)+unit : '–';
   const pp = n => signed(n,' pp');
-  const change = (x,p) => num(x) && p>0 ? 100*(Math.max(0,x)/p-1) : null;
+  const change = (x,p) => CatalystScenarios.sortMetric(x,p,'percent');
   const tone = x => !num(x)||Math.abs(x)<1e-9 ? '' : x>0?' good':' bad';
   const div = (cls,...children) => h('div',{class:cls},children);
   const sub = (...xs) => div('ax-small',xs);
@@ -30,7 +30,7 @@ window.createAnalysisView = function (ui) {
   const catalogue = new Map(categories.map(cat=>[cat.id,cat]));
   const drafts = new Map();
   let graph, news, basis='before';
-  const screens = {implied:{q:'',filter:'',order:'gap'}, scenarios:{q:'',filter:'',order:'date'}};
+  const screens = {implied:{q:'',filter:'',order:'gap'}, scenarios:{q:'',filter:'',order:'date',metric:'percent'}};
   const stress = {outcome:'positive',points:0,sales:0,filter:''};
 
   function select(label, value, options, onChange, cls='') {
@@ -47,7 +47,12 @@ window.createAnalysisView = function (ui) {
   }
   function table(columns, rows, cls='') {
     return div('table-wrap',h('table',{class:'grid ax-table '+cls},
-      h('thead',null,h('tr',null,columns.map(([name,align])=>h('th',{scope:'col',class:align||'',text:name})))),
+      h('thead',null,h('tr',null,columns.map(([name,align,sort])=>{
+        if (!sort) return h('th',{scope:'col',class:align||'',text:name});
+        return h('th',{scope:'col',class:'sortable ax-sort '+align,'aria-sort':sort.direction},
+          h('button',{type:'button',onclick:sort.toggle,title:sort.title,'data-fk':'ax-sort-'+name},name,
+            h('span',{'aria-hidden':'true',class:'arrow',text:sort.direction==='ascending'?'↑':sort.direction?'↓':'↕'})));
+      }))),
       h('tbody',null,rows.map(({cells,active})=>h('tr',{class:active?'ax-selected':''},
         cells.map((cell,i)=>h('td',{class:columns[i][1]||'','data-label':columns[i][0]},cell)))))));
   }
@@ -252,20 +257,34 @@ window.createAnalysisView = function (ui) {
       ['above','Price above range'],['below','Price below range'],['many','Multiple fits'],['missing','Missing inputs']]:
       [['','All programs'],['linked','Linked upcoming events'],['trial','Trial readouts'],['decision','FDA decisions'],['unlinked','No linked event']];
     const orders=odds?[['gap','Largest positive gap'],['low','Most negative gap'],['absolute','Largest absolute gap'],['implied','Highest implied odds']]:
-      [['date','Soonest catalyst'],['bear','Largest bear loss vs. quote'],['bull','Largest bull gain vs. quote'],['spread','Widest spread / share']];
+      [['date','Soonest catalyst'],...Object.entries(cases).flatMap(([k,name])=>[
+        [k+'-desc',name+' · highest first'],[k+'-asc',name+' · lowest first']
+      ]),['spread','Widest spread / share']];
     orders.push(['ticker','Ticker'],['value','Highest asset rNPV']);
+    let orderSelect;
     function controls(){
+      orderSelect=select('Sort programs',s.order,orders,v=>{s.order=v;draw();});
       return div('opp-toolbar',search('Search ticker, drug, target or disease',s.q,v=>{s.q=v;draw();}),
-        select('Filter programs',s.filter,filters,v=>{s.filter=v;draw();}),select('Sort programs',s.order,orders,v=>{s.order=v;draw();}),
-        button('Reset filters',()=>{Object.assign(s,{q:'',filter:'',order:orders[0][0]});bar.replaceWith(bar=controls());draw();}),count);
+        select('Filter programs',s.filter,filters,v=>{s.filter=v;draw();}),orderSelect,
+        button('Reset filters',()=>{Object.assign(s,{q:'',filter:'',order:orders[0][0]});if(!odds) setMetric('percent');bar.replaceWith(bar=controls());draw();}),count);
     }
+    const metric=div('ax-inline ax-case-sort');
+    function setMetric(value) {
+      s.metric=value;
+      metric.replaceChildren('Sort cases by',segments('Sort cases by',value,[['percent','% vs. quote'],['price','$ / share']],v=>{
+        setMetric(v);
+        draw();
+        metric.querySelector('[aria-pressed="true"]').focus({preventScroll:true});
+      }));
+    }
+    if (!odds) setMetric(s.metric);
     let bar=controls();
     const topic=odds?'Approval odds across the pipeline':'Compare catalyst scenarios';
     const summary=odds?list.filter(x=>x.solve.status==='unique').length+' unique fits':
       list.filter(x=>x.k).length+' with a linked event';
-    root.append(div('ax-section',div('ax-inline',h('h2',{text:topic}),tag(summary)),
+    root.append(div('ax-section',div('ax-inline',h('h2',{text:topic}),tag(summary),!odds&&metric),
       sub(odds?'Each row solves for one approval probability with the rest of that company held fixed. Gaps are in percentage points.':
-        'Default company values per share and changes from the quote. Select a program to adjust its cases above.'),bar,result));
+        'Sort Bear, Base or Bull by selecting a column heading or using the menu. The table uses default cases.'),bar,result));
     function matches(x) {
       const z=x.solve;
       switch(s.filter) {
@@ -280,6 +299,16 @@ window.createAnalysisView = function (ui) {
         default:return z.status===s.filter;
       }
     }
+    function caseColumn([k,name]) {
+      const direction=s.order===k+'-asc'?'ascending':s.order===k+'-desc'?'descending':null;
+      const title='Sort '+name+' by '+(s.metric==='percent'?'change vs. quote':'value per share');
+      function toggle() {
+        orderSelect.value=s.order=k+(direction==='descending'?'-asc':'-desc');
+        draw();
+        result.querySelector('th[aria-sort] button').focus({preventScroll:true});
+      }
+      return [name,'r',{direction,title,toggle}];
+    }
     function sortValue(x) {
       const z=x.solve, a=x.cases;
       switch(s.order) {
@@ -290,9 +319,11 @@ window.createAnalysisView = function (ui) {
         case 'low':return z.gap;
         case 'absolute':return num(z.gap)?-Math.abs(z.gap):null;
         case 'implied':return num(z.implied)?-z.implied:null;
-        case 'bear':return change(a.bear[basis],x.price);
-        case 'bull':{const move=change(a.bull[basis],x.price);return num(move)?-move:null;}
         case 'spread':return num(a.bear[basis])?-Math.abs(a.bull[basis]-a.bear[basis]):null;
+        default:{
+          const [k,dir]=s.order.split('-');
+          return CatalystScenarios.sortMetric(a[k][basis],x.price,s.metric,dir);
+        }
       }
     }
     function draw() {
@@ -306,7 +337,7 @@ window.createAnalysisView = function (ui) {
       count.textContent=shown.length+' of '+list.length;
       if (!shown.length) {result.replaceChildren(div('empty','No programs match these filters.'));return;}
       const cols=odds?[['Program'],['Stage'],['Quote','r'],['Model / share','r'],['Approval','r'],['Implied','r'],['Gap','r'],['Company range / share','r']]:
-        [['Program'],['Catalyst'],['P(hit)','r'],['Quote','r'],['Bear','r'],['Base','r'],['Bull','r']];
+        [['Program'],['Catalyst'],['P(hit)','r'],['Quote','r'],...Object.entries(cases).map(caseColumn)];
       const entries=shown.map(x=>{
         const a=x.a, z=x.solve;
         const first=div('',h('a',{class:'ax-ticker',href:path(mode,x),title:a.drug+' · '+a.indication},
