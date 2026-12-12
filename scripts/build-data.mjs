@@ -22,6 +22,7 @@
  * A missing or empty source folder always stops the build, so good data is never overwritten
  * with nothing.
  */
+import { buildOpportunities } from './build-opportunities.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -1225,6 +1226,7 @@ function buildCandidates() {
   };
 }
 const candidates = buildCandidates();
+const opportunities = buildOpportunities({src, listJSON, readJSON, isISO, companyOf, candidates, quickModel, warn, err});
 
 const meta = {
   asOf: isISO(config.asOf) ? config.asOf : localToday,
@@ -1283,6 +1285,7 @@ fs.writeFileSync(path.join(out, 'changes.js'), `${banner}window.BT = window.BT |
 fs.writeFileSync(path.join(out, 'mechanisms.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.mechanisms = ${JSON.stringify(mechanisms, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'events.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.events = ${JSON.stringify(events, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'ai.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.ai = ${JSON.stringify(ai, null, 1)};\n`);
+fs.writeFileSync(path.join(out, 'opportunities.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.opportunities = ${JSON.stringify(opportunities, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'candidates.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.candidates = ${JSON.stringify(candidates, null, 1)};\n`);
 // one drug to a line, so a new scan changes only the lines of the drugs that changed
 const { drugs: registryDrugs, ...registryHead } = registry;

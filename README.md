@@ -3,6 +3,7 @@
 A local dashboard that tracks the biotech stocks with the most significant catalysts over the next 18 months, values each drug in their pipelines with a risk-adjusted NPV (rNPV) model, and compares each drug with the others in its therapeutic class.
 
 - **Companies** (the home page): every fully researched company, with each of its drugs valued, sorted by rNPV per share against the share price, so the largest gaps come first. Value after costs and the stress test are beside it, with the drug the value rests on and the next major catalyst; click a column heading to sort by it. The search box above the list finds a company by name, ticker, drug or disease, and says so when a name is only in the first-pass list, was looked at and left out of it (with the reason), or is not covered at all. Click a company for its pipeline, each drug's rNPV, probability of success and of FDA approval, catalysts and sources. Peak sales, probability of approval and the discount rate are editable; the valuation re-prices as you type.
+- **[Scientific opportunities](https://avanaken.github.io/biotech-catalyst-tracker-main/#/opportunities)** connects evidence for a particular medicine and disease to the company model. Browse the weekly selections, compare immune reset approaches, check the evidence behind AI dosing claims, or test a change in approval probability across the full pipeline.
 - **Catalyst**: the ranked list of the stocks with the most significant catalysts over the next 18 months, and the catalyst calendar. This was the Companies tab until 8 Dec 2026; the calendar's old address (`#/companies/calendar`) still opens it.
 - **Therapeutic categories**: every tracked drug against the approved and pipeline drugs it competes with: mechanism, dosing, efficacy, safety, and where the tracked drug stands. The best-in-class screen names the drug to beat in each class and grades the evidence that a tracked drug beats it.
 - **Value screen**: which companies are priced below the model value. Every fully researched company is ranked by rNPV per share against its price, with the reason it is priced there; below that, a first pass over the wider universe of US-listed biotechs.
@@ -13,6 +14,12 @@ A local dashboard that tracks the biotech stocks with the most significant catal
 - **Method**: how the list was chosen and how each number is built.
 
 Research is a snapshot dated in `data/src/config.json` (`asOf`). It is analysis for discussion, not investment advice.
+
+## Scientific opportunities
+
+Open a row for the primary sources, limits of the evidence, next milestone, funding risk and model assumptions. The scenario moves one indication's approval probability up ten percentage points, capped at 100%. It uses the existing engine, including expected development spending, user edits on full models and a separate per-share calculation after financing where available. A negative change is possible. An incomplete scenario receives no sensitivity grade. Scores help prioritize research and never change the company models.
+
+Run `npm run discover` for leads from ClinicalTrials.gov, PubMed via Europe PMC and the saved registry. Use `npm run discover -- --offline` for the backlog alone. The [weekly review guide](scripts/opportunities-weekly.md) explains verification, scoring and publication. A scheduled review is separate from the daily price refresh. The archive keeps each week's selections and displays current evidence and valuations. After editing the research, run `node scripts/build-data.mjs --strict`, `npm test` and `npm run build`.
 
 ## This copy
 

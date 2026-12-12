@@ -941,6 +941,7 @@
         refresh();
       });
       var approved = a.stage === 'Approved';
+      var oddsChange = approved ? null : Opportunities.scenario(eff, a.id, valuationOpts(c), val);
       var loaIn = approved ? h('span', { class: 'num muted', text: 'Approved' }) :
         h('input', { class: 'cell-in narrow' + (ae.approvalPct != null ? ' edited' : ''), type: 'number', min: '0', max: '100', step: '5', value: String(ae.approvalPct != null ? ae.approvalPct : a.pos.approvalPct), 'aria-label': 'Probability of FDA approval for ' + a.drug + ' in ' + a.indication + ', percent', 'data-fk': 'loa:' + a.id });
       if (!approved) loaIn.addEventListener('change', function () {
@@ -958,7 +959,9 @@
         h('td', { class: 'r' }, loaIn),
         h('td', { class: 'r num', text: fmtM(v.unriskedNPV) }),
         h('td', { class: 'r num', text: fmtM(v.rNPV) }),
-        h('td', { class: 'r num', text: fmtPrice(v.perShare) }));
+        h('td', { class: 'r num', text: fmtPrice(v.perShare) }),
+        h('td', { class: 'r num' }, oddsChange ? [fmtSignedPrice(oddsChange.perShare),
+          h('div', { class: 'l2', text: fmtPct(oddsChange.percent, 1) + (oddsChange.from > 90 ? ' capped' : '') })] : '–'));
       var toggle = function (ev2) {
         if (ev2.target.closest('input,a,button')) return;
         openAssets[key] = !openAssets[key];
@@ -967,7 +970,7 @@
       tr.addEventListener('click', toggle);
       tr.addEventListener('keydown', function (ev2) { if ((ev2.key === 'Enter' || ev2.key === ' ') && ev2.target === tr) { ev2.preventDefault(); toggle(ev2); } });
       ptb.appendChild(tr);
-      if (openAssets[key]) ptb.appendChild(h('tr', null, h('td', { class: 'detail', colspan: '10' }, assetDetail(c, a, v, val))));
+      if (openAssets[key]) ptb.appendChild(h('tr', null, h('td', { class: 'detail', colspan: '11' }, assetDetail(c, a, v, val))));
     });
     root.appendChild(section('Pipeline and drug-level value', 'One row per drug and indication. Peak sales and probability of FDA approval are editable; the valuation updates when you leave the field. Click a row for the evidence behind each number.',
       h('div', { class: 'table-wrap' }, h('table', { class: 'grid' },
@@ -978,7 +981,8 @@
           h('th', { class: 'r' }, tipSpan('P(FDA approval)', 'Cumulative probability the drug is approved by the FDA in this indication.')),
           h('th', { class: 'r' }, tipSpan('If approved', 'Net present value assuming approval (unrisked), after remaining development cost.')),
           h('th', { class: 'r' }, tipSpan('rNPV', 'Risk-adjusted net present value: value if approved times probability of approval, less risk-weighted development cost.')),
-          h('th', { class: 'r', text: 'Per share' }))), ptb))));
+          h('th', { class: 'r', text: 'Per share' }),
+          h('th', { class: 'r' }, tipSpan('Δ +10 pts', 'Change per share and as a share of price if FDA approval odds rise 10 percentage points, capped at 100%. Before additional financing.')))), ptb))));
 
     // catalysts
     var ktb = h('tbody'), keys = keyCatalysts(c);
@@ -1374,6 +1378,7 @@
       h('p', { text: 'The test leans both ways. It is harsh because the quick value already charges each drug\'s remaining trial cost, and the burn pays for those trials too, so some spending counts twice. It is kind because the spending is charged for ' + cyrs + (cy === 1 ? ' year' : ' years') + ' only, and most of these companies will spend for longer before a drug earns money.' }),
       h('p', { text: 'Three groups. Holds after spending: priced below the quick value and still below the value after spending, and no going-concern statement was found. Does not hold: priced below the quick value, but the value after spending is at or below the price, the latest filing has a going-concern statement, or there is no burn figure to test with. Priced above the quick value: the price is at or above it.' }),
       h('p', { text: 'Limits: every figure rests on a single pass, and most records are at low confidence. Prices are each record\'s own close and the daily update does not refresh them. Newness measures precedent on the target, not the quality of the drug or its data. No source found in the dose check showed AI choosing a dose. Where the Value screen\'s first pass has its own quick record for the same company, the tab shows both; two quick records by different analysts can differ a lot. A company researched in full after the sweep stays on the tab with a link to its record: the table keeps its quick figures and its group, and the row gives what the full record found. Model output, not a forecast or a target.' }))));
+    root.appendChild(section('Scientific opportunities', null, opportunityView.method()));
     var mw = MECH.weights || {};
     root.appendChild(section('New mechanisms', null, h('div', { class: 'prose' },
       h('p', { text: 'A separate question from value: which drugs on the tracker work in a way no approved medicine does, and how interesting is the mechanism. A drug is listed when it is not yet approved and fits one of four kinds. A new kind of medicine: none of its type is approved. A new target: no approved medicine acts on it. A known target hit in a new way: for example destroying a protein that approved drugs only block, hitting one subtype or one mutant form, or switching on what others switch off. A proven mechanism in a new disease: the mechanism is approved elsewhere and nothing of its kind is approved in this disease. Approved means approved by the FDA or, where a search found it, by the regulator in China, Europe or Japan. A drug that is itself approved abroad but not in the US stays on the list if it is the first of its kind. Left out: follow-on drugs in an approved class, new formulations, new ways of delivering an approved mechanism in the same disease, and drugs whose target the company has not disclosed.' }),
@@ -3740,6 +3745,11 @@
     mount(root, 'candidates');
   }
 
+  var opportunityView = window.createOpportunityView({
+    h, mount, fmtM, fmtPrice, fmtSignedPrice, fmtDate, fmtPct, parseISO, today, withLive, valuationOpts, hasEdits,
+    companies: COMPANIES, data: BT.opportunities
+  });
+
   // ---------- router ----------
   function route() {
     if (EMBEDDED && route.lastHash != null) seenScroll[routeKey(route.lastHash)] = window.scrollY;   // the view being left is still on screen here
@@ -3753,6 +3763,7 @@
     var oldCalendar = parts[0] === 'companies' && parts[1] === 'calendar';   // the calendar's address before the catalyst list had its own tab
     if (parts[0] !== 'company') {
       listFrom = parts[0] === 'value' ? { href: '#/value', text: '← Value screen', tab: 'value' }
+        : parts[0] === 'opportunities' ? { href: location.hash, text: '← Scientific opportunities', tab: 'opportunities' }
         : parts[0] === 'ai' ? { href: '#/ai', text: '← AI biotechs', tab: 'ai' }
         : parts[0] === 'price-check' ? { href: '#/price-check', text: '← Price check', tab: 'price-check' }
         : parts[0] === 'candidates' ? { href: '#/candidates', text: '← Candidates', tab: 'candidates' }
@@ -3770,6 +3781,7 @@
       case 'watch': viewWatch(); break;
       case 'mechanisms': viewMechanisms(parts[1]); break;
       case 'ai': viewAI(); break;
+      case 'opportunities': opportunityView.view(parts[1]); break;
       case 'candidates': viewCandidates(); break;
       case 'changes': viewChanges(); break;
       case 'all-changes': case 'weekly': viewAllChanges(); break;   // 'weekly' is the tab's address before it became one running list

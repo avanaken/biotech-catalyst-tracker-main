@@ -348,3 +348,79 @@ table.grid.reg-kinds { width: auto; min-width: 560px; }
 /* What opens under a row keeps to the width of the screen while the wide table scrolls sideways beneath it. */
 tr.fp-detail > td > .cand-detail { position: sticky; left: 14px; width: min(940px, calc(100vw - 84px)); }
 @media (max-width: 760px) { tr.fp-detail > td > .cand-detail { width: calc(100vw - 60px); } }
+
+/* Scientific opportunities */
+.opp-tabs { display: flex; flex-wrap: wrap; gap: 2px 22px; margin-bottom: 14px; border-bottom: 1px solid var(--rule); }
+.opp-tabs a { color: var(--ink-2); font-weight: 500; padding: 6px 0; border-bottom: 2px solid transparent; }
+.opp-tabs a[aria-current] { border-color: var(--accent); color: var(--ink); }
+.opp-intro { color: var(--ink-2); }
+.opp-help { margin-top: 4px; font-size: 12px; color: var(--link); }
+.opp-help summary { width: fit-content; cursor: pointer; }
+.opp-method { margin: 8px 0; }
+.opp-toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 16px 0 10px; }
+.opp-toolbar input, .opp-toolbar select { padding: 6px 8px; border: 1px solid var(--rule-2); border-radius: var(--r-2); color: var(--ink); background: var(--bg); height: 34px; max-width: 100%; }
+.opp-toolbar input { flex: 1; min-width: min(270px,100%); }
+.opp-toolbar .btn { height: 34px; }
+.opp-toolbar .num { font-size: 12px; margin-left: auto; }
+.opp-caption { max-width: none; margin: 0 0 8px; }
+.opp-table { table-layout: fixed; }
+.opp-table th:first-child { width: 18%; }
+.opp-table th:nth-child(2) { width: 21%; }
+.opp-table th:nth-child(3) { width: 15%; }
+.opp-table th:nth-child(4) { width: 20%; }
+.opp-table th:nth-child(5) { width: 6%; }
+.opp-table th:nth-child(6) { width: 7%; }
+.opp-table.opp-all th { width: auto; }
+.opp-table.opp-all th:first-child { width: 12%; }
+.opp-table.opp-all th:nth-child(2) { width: 22%; }
+.opp-table.opp-all th:nth-child(3) { width: 14%; }
+.opp-table.opp-all th:last-child { width: 12%; }
+table.opp-table th { white-space: normal; }
+table.opp-table td { overflow-wrap: anywhere; padding-top: 10px; padding-bottom: 10px; }
+table.opp-table .tag { white-space: normal; }
+table.opp-table .tag:before { flex-shrink: 0; }
+.opp-table .opp-val { font-variant-numeric: tabular-nums; }
+.opp-table .opp-val .num { white-space: nowrap; }
+.opp-toggle { background: transparent; text-align: left; cursor: pointer; padding: 0; border: 0; color: var(--link); font-weight: 600; overflow-wrap: anywhere; }
+.opp-toggle .chev { margin-right: 5px; }
+.opp-toggle:hover { text-decoration: underline; }
+.opp-score { font-weight: 500; }
+.opp-line { height: 4px; max-width: 54px; display: block; margin: 5px 0 0 auto; background: var(--bg-3); }
+.opp-line i { height: 100%; display: block; background: var(--accent); }
+.opp-warn { color: var(--neg); font-size: 12px; }
+.opp-detail { padding: 6px 8px 12px; }
+.opp-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 40px; margin: 16px 0; }
+.opp-block h3 { font-size: 13px; font-weight: 600; margin-bottom: 3px; }
+.opp-block p { max-width: 75ch; color: var(--ink-2); }
+.opp-links, .opp-metrics, .opp-scale { display: flex; flex-wrap: wrap; gap: 12px 22px; }
+.opp-metrics, .opp-scale { padding: 10px 0; border-bottom: 1px solid var(--rule); }
+.opp-scale > div, .opp-metrics > div { flex: 1 1 130px; }
+.opp-scale small, .opp-metrics small { display: block; font-size: 11.5px; color: var(--ink-2); margin-bottom: 3px; }
+.opp-metrics { background: var(--bg-2); padding: 12px; margin-bottom: 10px; }
+.opp-dots { display: inline-flex; gap: 3px; margin-right: 7px; vertical-align: 1px; }
+.opp-dots i { width: 10px; height: 8px; background: var(--bg-3); }
+.opp-dots .filled { background: var(--accent); }
+.opp-links { margin-top: 10px; }
+.opp-sources a { display: block; width: fit-content; text-decoration: underline; text-underline-offset: 2px; }
+.opp-ai { margin-bottom: 10px; border-top: 1px solid var(--rule); }
+@media (max-width: 1120px) {
+  .opp-table { min-width: 1050px; }
+}
+@media (max-width: 760px) {
+  body:has(.opps) .top { position: static; }
+  .opp-tabs { gap: 0 16px; }
+  .opp-toolbar input { flex: 1 1 100%; }
+  .opp-toolbar select { flex: 1 1 130px; min-width: 0; }
+  .opp-toolbar input, .opp-toolbar select, .opp-toolbar .btn { height: 40px; }
+  .opp-facts { grid-template-columns: 1fr; gap: 12px; }
+  .opp-detail { padding: 0 4px 16px; }
+  .opp-table, .opp-table tbody, .opp-table tr.opp-more, .opp-table tr.opp-more td { display: block; min-width: 0; }
+  .opp-table thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .opp-table tr:not(.opp-more) { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); padding: 9px 0; border-bottom: 1px solid var(--rule-2); }
+  table.opp-table tr:not(.opp-more) td { grid-column: 1/-1; padding: 4px; text-align: left; border: none; }
+  table.opp-table tr:not(.opp-more) td.opp-val { grid-column: auto; }
+  .opp-table td.opp-val::before, .opp-table:not(.opp-all) td:nth-child(4)::before { content: attr(data-label); display: block; font-size: 11.5px; color: var(--ink-3); }
+  .opp-table td .opp-line { display: none; }
+  .opp-table .opp-toggle { font-size: 14px; min-height: 28px; }
+  table.opp-table .opp-more td { padding: 4px 0; }
+}
