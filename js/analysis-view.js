@@ -335,7 +335,7 @@ window.createAnalysisView = function (ui) {
     function logged(n) {
       const row=rows.get(n.key), size=graph.get(n.key)?.length||0;
       return div('ax-story',div('ax-inline',jump(path('readthrough',row),row.label),tag(size+' peer '+(size===1?'line':'lines'))),
-        text(n.text),div('ax-inline ax-small','Logged '+fmtDate(n.date),direction[n.direction],n.url?outside(n.url,n.label):jump('#/changes','Daily changes →')));
+        text(n.text),div('ax-inline ax-small','Logged '+fmtDate(n.date)+' · '+direction[n.direction],n.url?outside(n.url,n.label):jump('#/changes','Daily changes →')));
     }
     const loggedKeys=new Set();
     const related=news.filter(n=>{
@@ -358,7 +358,7 @@ window.createAnalysisView = function (ui) {
         external.length>0 && more('Other drugs in the category ('+external.length+')',
           text('These are additional benchmarks. Check the indication and population before comparing.'),
           h('ul',{class:'list'},external.map(d=>h('li',null,d.company+' · '+d.drug+' · '+d.status+' ',outside(d.sourceUrl,'Source'))))))));
-    const title=div('ax-inline',h('h2',{text:'Potential effects on other companies'}),tag(peers.length+' related programs'),
+    const title=div('ax-inline',h('h2',{text:'Potential effects on other companies'}),tag(peers.length+' related program'+(peers.length===1?'':'s')),
       sub(count+' source programs have matches'));
     const linked=[...graph.keys()].map(k=>rows.get(k)).filter(Boolean).sort((a,b)=>a.label.localeCompare(b.label));
     const picker=select('Browse sources with matches','',[['','Browse linked programs'],...linked.map(a=>[a.id,a.label])],
