@@ -1,0 +1,1720 @@
+{
+ "ticker": "GMAB",
+ "name": "Genmab A/S",
+ "exchange": "Nasdaq",
+ "hq": "Copenhagen (Valby), Denmark",
+ "website": "https://www.genmab.com",
+ "status": "independent",
+ "statusNote": "No takeover approach, activist or strategic review found. Genmab completed the purchase of Merus (petosemtamab) for $8.0B on 12 Dec 2025, funded with cash and $5.5B of debt, and of ProfoundBio (Rina-S) in May 2024. The 52-week range to 11 Dec 2026 is $23.62 to $61.13; the ADS rose from $35.67 at the end of September to $57.06 at the end of October 2026 (+60%) on three Phase 3 results. The delay to the epcoritamab first-line filing was announced on 4 Dec 2026, the day of the Copenhagen share's highest close (DKK 4,174); it fell 9.3% on 7 Dec, to DKK 3,784. The ADS's highest close was $59.94 on 3 Dec, and $55.74 on 11 Dec is 7% below it; no daily move of the ADS in December is among its eight largest since November 2025 (the smallest of those is 5.6%). On 2 Dec 2026 the company reported sales of 18,093 shares by three executives and two board members (company announcement 54).",
+ "profile": "profitable_commercial",
+ "oneLiner": "Genmab is a Danish antibody company paid royalties on medicines its partners sell, above all Johnson & Johnson's Darzalex for multiple myeloma (US royalty ending in 2029), which sells epcoritamab with AbbVie and now owns two cancer drugs with positive Phase 3 results in October 2026: Rina-S in ovarian cancer and petosemtamab in head and neck cancer.",
+ "whyOnList": "Researched on the owner's request on 11 Dec 2026, like Alnylam and Ascendis; the tracker's first pass stopped at companies worth $15B. It reports an operating profit, so it is valued at the 9% rate for profitable companies, and it sits on the value screen.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Haematology",
+  "Neurology",
+  "Ophthalmology"
+ ],
+ "market": {
+  "price": 55.74,
+  "priceDate": "2026-12-11",
+  "marketCapUSDm": 34437.8,
+  "sharesBasicM": 617.83,
+  "sharesDilutedM": 643.74,
+  "sharesNote": "All counts in ADSs (ten ADSs are one ordinary share). Basic: 62,694,657 shares issued at 1 Dec 2026, after warrant exercises of 164,828 shares on 10 Nov and 123,974 on 1 Dec 2026, less 911,318 treasury shares at 30 Sep 2026 = 61,783,339 shares = 617.83M ADSs (RSU settlements from treasury after 30 Sep are not known). Diluted, treasury-stock method at the Copenhagen close of DKK 3,960: warrants estimated at 30 Sep 2026 at 1,986,799 (31 Dec 2025 1,531,625 plus 522,621 granted less 67,447 exercised; forfeitures in 2026 not disclosed) at a weighted exercise price of DKK 1,962.17, less the 288,802 exercised since, leaves 1,697,997, adding 856,644 shares; RSUs estimated at 1,733,761 (1,308,786 plus 655,202 granted less 230,227 vested), all added. Diluted 64,373,744 shares = 643.74M ADSs. At the company's planning rate of 6.2 kroner a dollar the count would be 642.5M; the two listings imply a different rate, so the Copenhagen price is used. The Copenhagen close of DKK 3,960 is from 10 Dec 2026, a day before the ADS price, so part of the gap between the two listings is a matter of dates. The warrants exercised in November and December had an average strike above the pool's, so the strike of those left is nearer DKK 1,915 and the count about 0.2M ADSs higher (second check's arithmetic; immaterial, and the count is kept). At the mean analyst target of $66.05 (scaled to DKK 4,692.5 by the ratio of the target to the ADS price) the warrant shares rise to 987,974 and the count to 645.05M ADSs.",
+  "cashUSDm": 1953.6,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported at 30 Sep 2026: cash and cash equivalents $1,860M, no marketable securities (Q3 interim report). Pro forma: + DKK 646.3M from the warrant exercises of 10 Nov (DKK 369.7M) and 1 Dec 2026 (DKK 276.6M), whose shares are in the count; at the ECB reference rates of 11 Dec 2026 (USD 1.0820 and DKK 7.4751 per euro, so 6.9086 kroner a dollar, my arithmetic) that is $93.6M. 1,860 + 93.6 = $1,953.6M. Not deducted, as in every record: the fourth quarter's operating cash flow (positive; $520M in Q3) and scheduled debt repayments since 30 Sep. Interest-rate swap asset ($16M) and working capital not counted.",
+  "debtUSDm": 5212,
+  "debtNote": "Principal still owed, not the $4,992M carrying value: $5,500M drawn in December 2025 to buy Merus (Term Loan A $1,000M, floating, due 12 Dec 2030; Term Loan B $2,000M, floating, due 12 Dec 2032; secured notes $1,500M at 6.25% due 15 Dec 2032; unsecured notes $1,000M at 7.25% due 15 Dec 2033) less $288M of principal repaid in nine months of 2026 = $5,212M. A $500M revolver is undrawn. Leases ($206M) and deferred revenue ($101M) are left out. Interest on borrowings was $82M in Q3 2026 and $256M in nine months, about $330M a year (cash interest paid $229M in nine months); four swaps fix $1,624M of the floating debt to June 2028. Ratings Ba2, BB+ and BB, stable; the company targets gross leverage below three times by the end of 2027. The model takes the debt off once, at principal, so the interest is not charged again.",
+  "quarterlyOpexUSDm": 647,
+  "runwayGuidance": "Profitable: 2026 guidance (6 Aug, kept 5 Nov 2026) is revenue $4,325M to $4,525M, adjusted operating expenses $2,810M to $2,950M (research and development plus selling and administrative cost, without $90M of acquisition and integration charges and $47M of amortisation) and adjusted operating profit $1,065M to $1,385M; the chief financial officer expects revenue in the upper part of the range and opex around the $2,880M midpoint with a step-up in Q4. Operating cash flow $1,186M in 2025 and $574M in nine months of 2026. No runway statement is needed or given.",
+  "ltmRevenueUSDm": 4296,
+  "consensusPriceTargetUSD": 66.05,
+  "analystRatingSummary": "12 analysts (S&P Global data on stockanalysis.com, price targets updated 7 Dec 2026): consensus Strong Buy; mean target $66.05 a share, median $65.60, low $56, high $80. Recent: Guggenheim Buy $80 (7 Dec), Jefferies Buy $61 (25 Nov), Morgan Stanley Hold $56 (13 Nov 2026). Consensus revenue and earnings beyond 2026 are behind a paywall."
+ },
+ "otherAssetsUSDm": -5749,
+ "otherAssetsNote": "-$5,749M: the royalty that the engine would pay after five royalty terms have ended, taken off because each ends on a date and stops completely. (1) Darzalex, United States: the royalty ends at mid-2029; the engine would go on paying on a fading tail. Discounted after-tax royalty the line shows after 2029.5 (pre-tax royalty, after tax at 21%, discount factor at 9% from 2026.9): 2029 second half $902M pre-tax, $712M after tax x 0.799 = $569.4M; 2030 $1,601M, $1,265M x 0.733 = $927.3M; 2031 $1,240M, $980M x 0.673 = $659.0M; 2032 $969M, $766M x 0.617 = $472.7M; 2033 $767M, $606M x 0.566 = $342.9M; 2034 $609M, $481M x 0.519 = $249.8M; 2035 $271M, $214M x 0.477 = $101.9M; total $3,322.9M. (2) Darzalex outside the United States, from the start of 2031: 2031 $1,056M, $834M x 0.673 = $561.2M; 2032 $818M, $647M x 0.617 = $399.0M; 2033 $634M, $501M x 0.566 = $283.4M; 2034 $502M, $396M x 0.519 = $205.8M; 2035 $396M, $313M x 0.477 = $149.1M; 2036 $317M, $250M x 0.437 = $109.4M; total $1,708.0M. (3) Tepezza, from mid-2030: 2030 $44M, $35M x 0.733 = $25.5M; 2031 $78M, $62M x 0.673 = $41.6M; 2032 $61M, $48M x 0.617 = $29.6M; 2033 $47M, $37M x 0.566 = $21.2M; 2034 $37M, $30M x 0.519 = $15.4M; 2035 $30M, $24M x 0.477 = $11.2M; 2036 $13M, $10M x 0.437 = $4.6M; total $149.0M. (4) Rybrevant, from the start of 2033: 2033 $207M, $164M x 0.566 = $92.7M; 2034 $161M, $127M x 0.519 = $65.9M; 2035 $124M, $98M x 0.477 = $46.8M; 2036 $98M, $78M x 0.437 = $34.0M; 2037 $78M, $61M x 0.401 = $24.6M; 2038 $62M, $49M x 0.368 = $18.1M; total $282.1M. (5) Tecvayli and Talvey, from mid-2033: 2033 $110M, $87M x 0.566 = $49.2M; 2034 $195M, $154M x 0.519 = $80.1M; 2035 $151M, $119M x 0.477 = $56.9M; 2036 $118M, $93M x 0.437 = $40.8M; 2037 $94M, $74M x 0.401 = $29.6M; 2038 $74M, $59M x 0.368 = $21.6M; 2039 $33M, $26M x 0.338 = $8.8M; total $287.1M. Sum of (1) to (5): $5,749.1M, entered as -$5,749M. In the year a royalty ends, the part counted after the end date is the engine's blended figure for that year less the share for the months still paid. Kesimpta has no such adjustment: its royalty runs as long as Novartis sells, so the fade is the right shape. Without this adjustment the model value would be $34.66 per share (-38%) instead of $25.73. Not valued, and why: up to $1.06B of milestones from AbbVie on epcoritamab and one other antibody and up to $95M on daratumumab from Johnson & Johnson (no events or dates given); about $2.7B of contingent milestones Genmab owes others at 31 Dec 2025 (20-F; not split by programme, and the finance file found no contingent payment to ProfoundBio's sellers, so it cannot say which belong to modelled lines; each $1B paid about 2028 at 85% odds would take about $1.2 a share off, my arithmetic); denecimig (Novo Nordisk's haemophilia A bispecific built on Genmab's technology, positive opinion in Europe, US review delayed, launch aimed for the first half of 2027; royalty rate not found): each point of royalty on $1B of peak sales would add about $40M, $0.06 a share, on the engine; amlenetug (Lundbeck) and INCA33890 (Incyte), partner Phase 3 drugs with economics not found; Tivdak (tisotumab vedotin; $131M worldwide in nine months, US sales falling), whose small profit is counted inside the cost estimate rather than as a line (see the spending); the small royalties and milestones that came with Merus ($28M of milestones in nine months); the early programmes (GEN1059, GEN3018, GEN1079, GEN1106, GEN1119), whose cost sits in the spending; and the technology platforms, which the tracker does not value as such. Tax: Denmark's rate is 22% and the 2026 effective rate about 3.4%, after tax assets that came with Merus were recognised (2025: 20.0%); the company expects it to normalise within 12 to 18 months. The engine taxes every line at 21%; a point of tax on the lines is worth about $0.40 a share (at 22%, with the adjustment scaled by 0.78/0.79, the value is $25.33). Unrecognised tax losses at 31 Dec 2025 (Netherlands about $1.6B, ProfoundBio $360M and $319M, US $100M; labels partly unclear in the 20-F) are not valued, as in every record. No listed stakes or priority review vouchers found.",
+ "thesis": {
+  "bull": [
+   "Two owned drugs won randomized Phase 3 trials in October 2026 with survival benefit: Rina-S in platinum-resistant ovarian cancer (progression-free survival hazard ratio 0.29 and survival 0.43 in all 584 patients, and 0.33 and 0.44 in the primary analysis set of 492, which includes the patients Elahere's label does not serve; no result by receptor level has been released) and petosemtamab with pembrolizumab in first-line head and neck cancer (survival 0.50 at a first interim analysis). Both are entered with exclusivity to about 2040; for Rina-S that is an assumed floor (twelve years of US biologic exclusivity from an approval assumed for the end of 2027), as no patent date was found.",
+   "Royalties of $2,699M in nine months of 2026 fund the company: Darzalex sales grew 21% in the US in Q3 2026, Kesimpta 21%, and Rybrevant, Tecvayli and Talvey more than 55%.",
+   "Epcoritamab has a positive first-line DLBCL trial (progression-free survival hazard ratio 0.49) and a positive second-line combination trial (DLBCL-4) on top of its approved uses.",
+   "The company reports an operating profit, generated $1,186M of operating cash in 2025, and has no large debt maturity before December 2030."
+  ],
+  "bear": [
+   "The Darzalex royalty, about three-quarters of royalty income, ends in the US in 2029 and outside it by about 2031; Johnson & Johnson will go on selling, but Genmab is not paid. The model takes $5,749M ($8.93 a share) off for that.",
+   "The company spends about $2.9B a year on research and overhead (2026 guidance), far more than the model charges to the modelled drugs; the gap, counted to the start of 2031, when the Darzalex royalty has ended everywhere as modelled, costs $12.87 a share.",
+   "Both new drugs have only top-line results: no medians, response rates, subgroups or safety figures, no filing, and the head and neck result is a first interim analysis.",
+   "The US filing for first-line epcoritamab was delayed on 4 Dec 2026 after FDA feedback, and the third-line DLBCL approval is still accelerated after its confirmatory trial missed its primary endpoint for the US, survival; the company led with the progression-free survival result, no FDA action is known, and the third-line share of US sales (not disclosed) is at risk of being withdrawn or narrowed.",
+   "$5.2B of debt taken on for Merus, and AbbVie is suing over the drug-linker of Rina-S."
+  ],
+  "keyDebate": "Can Rina-S, petosemtamab and epcoritamab replace the Darzalex royalty before it ends in 2029 to 2031? The market pays about $37.7B for the business (market value $34.4B plus net debt $3.26B). The model gives the medicines already on sale $13.0B after the royalty tails are taken off and the five late-stage lines $6.81B (Rina-S and petosemtamab $6,353M on four lines, first-line epcoritamab $460M), $19.8B in all before overhead; the analysts' mean target of $66.05 would need about $16.3B of peak sales from Rina-S in ovarian cancer alone (my figure $1.95B), or $15.4B from petosemtamab in first-line head and neck cancer (my figure $1.35B)."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-21",
+   "windowEnd": "2027-01-21",
+   "dateLabel": "About 21 Jan 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Johnson & Johnson's fourth-quarter 2026 sales: Darzalex by region, Rybrevant, Tecvayli and Talvey",
+   "assetId": "daratumumab-darzalex-us-royalty",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "US Darzalex growth above about 15% and outside sales growing again after Q3's 8%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+  },
+  {
+   "date": "2027-02-17",
+   "windowEnd": "2027-02-17",
+   "dateLabel": "Mid-February 2027 (estimated; guidance promised for February)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and 2027 guidance, including the Darzalex royalty assumption and operating expenses",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "Opex growth that the royalty growth covers, and dates for the Rina-S and petosemtamab filings.",
+   "sourceUrl": "https://www.globenewswire.com/news-release/2026/02/17/3239535/0/en/Genmab-Publishes-2025-Annual-Report.html"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided on calls, secondary; registry primary completion February 2028, so an early read-out would be an interim analysis)",
+   "certainty": "guided",
+   "event": "LiGeR-HN2 topline: petosemtamab alone against investigator's choice in second- and third-line head and neck cancer (621 patients; primary endpoint survival)",
+   "assetId": "petosemtamab-2l-head-and-neck",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "A survival benefit with a hazard ratio near 0.7 or better, consistent with Phase 2 response of 37%.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06496178"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (registry primary completion)",
+   "certainty": "estimated",
+   "event": "Celltrion's subcutaneous daratumumab biosimilar (CT-P44) finishes its Phase 3",
+   "assetId": "daratumumab-darzalex-ex-us-royalty",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "For Genmab, no launch before its patents end (2029 in the US, 2031 in Europe).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06952478"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (my estimate; the releases give no date; \"as soon as possible\" is from call summaries, secondary)",
+   "certainty": "estimated",
+   "event": "Rina-S BLA submission in platinum-resistant ovarian cancer, and the review type the FDA grants",
+   "assetId": "rina-s-platinum-resistant-ovarian",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 92,
+   "winLooksLike": "Submission by mid-2027 with priority review, which would put an FDA decision about the end of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000138/gmab_20261023xex99d1.htm"
+  },
+  {
+   "date": "2027-05-28",
+   "windowEnd": "2027-06-01",
+   "dateLabel": "ASCO 2027, about 28 May to 1 Jun (my estimate; company: a future meeting)",
+   "certainty": "estimated",
+   "event": "Full RAINFOL-02 and LiGeR-HN1 data: medians, response rates, PD-L1 and folate receptor subgroups, safety",
+   "assetId": "rina-s-platinum-resistant-ovarian",
+   "type": "Medical meeting",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Median progression-free survival for Rina-S well above chemotherapy's 3 to 4 months with no lung or eye signal; petosemtamab survival benefit across PD-L1 levels with manageable skin toxicity.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000140/gmab_20261028xex99d1.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (Novo Nordisk's aim; secondary)",
+   "certainty": "guided",
+   "event": "US launch of denecimig (Novo Nordisk), which uses Genmab technology (royalty not modelled)",
+   "assetId": "",
+   "type": "Launch",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "An FDA approval after the delayed review.",
+   "sourceUrl": "https://www.drugs.com/nda/mim8_261002.html"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-15",
+   "dateLabel": "15 Jun 2027 (FDA date)",
+   "certainty": "fixed",
+   "event": "FDA decision on sacituzumab tirumotecan (Merck) in endometrial cancer after platinum and PD-(L)1, ahead of Rina-S in the same patients",
+   "assetId": "rina-s-endometrial",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "For Genmab, a narrow label for the rival would leave more room for Rina-S later.",
+   "sourceUrl": "https://ascopost.com/articles/2026/12-december/trofuse-005-sacituzumab-tirumotecan-improves-overall-survival-in-previously-treated-endometrial-cancer/"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (my estimate; no date given)",
+   "certainty": "estimated",
+   "event": "Petosemtamab BLA submission in first-line head and neck cancer, after regulator engagement",
+   "assetId": "petosemtamab-1l-head-and-neck",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 92,
+   "winLooksLike": "Submission in 2027 on the interim analysis with priority review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000140/gmab_20261028xex99d1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (Bicara's guidance)",
+   "certainty": "guided",
+   "event": "Interim analysis of Bicara's ficerafusp alfa in first-line HPV-negative head and neck cancer",
+   "assetId": "petosemtamab-1l-head-and-neck",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "For Genmab, a weaker result for the rival.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026022010/bcax-20251231.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (my estimate; companies: delayed, no new date)",
+   "certainty": "estimated",
+   "event": "Independent assessment of the EPCORE DLBCL-2 data and the US submission for first-line DLBCL",
+   "assetId": "epcoritamab-1l-dlbcl",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "The assessment confirms the 0.49 hazard ratio and the BLA goes in.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204xex99d1.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 per management on the third-quarter call (secondary); registry primary completion August 2029",
+   "certainty": "estimated",
+   "event": "RAINFOL-03 read-out: Rina-S against chemotherapy in endometrial cancer after platinum and PD-(L)1",
+   "assetId": "rina-s-endometrial",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Progression-free survival and survival benefit against chemotherapy.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07166094"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to early 2028 (my estimate: priority or standard review)",
+   "certainty": "estimated",
+   "event": "FDA decision on Rina-S in platinum-resistant ovarian cancer",
+   "assetId": "rina-s-platinum-resistant-ovarian",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 92,
+   "winLooksLike": "Approval at every folate receptor level, without a boxed warning.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000138/gmab_20261023xex99d1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "About the end of 2027 (Roche, per the company call)",
+   "certainty": "estimated",
+   "event": "Roche's Columvi with Pola-R-CHP in first-line DLBCL reads out",
+   "assetId": "epcoritamab-1l-dlbcl",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "For Genmab, a weak result for the rival.",
+   "sourceUrl": "https://www.nasdaq.com/articles/genmab-gmab-q3-2026-earnings-call-transcript"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-01-31",
+   "dateLabel": "January 2028 (registry primary completion)",
+   "certainty": "estimated",
+   "event": "LiGeR-HN1 final analysis",
+   "assetId": "petosemtamab-1l-head-and-neck",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Survival benefit holds near the interim 0.50.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06525220"
+  },
+  {
+   "date": "2028-01-15",
+   "windowEnd": "2028-04-30",
+   "dateLabel": "Early 2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "FDA decision on petosemtamab in first-line head and neck cancer",
+   "assetId": "petosemtamab-1l-head-and-neck",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 92,
+   "winLooksLike": "Approval for PD-L1 CPS 1 or more with pembrolizumab.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000140/gmab_20261028xex99d1.htm"
+  },
+  {
+   "date": "2028-02-16",
+   "windowEnd": "2028-02-16",
+   "dateLabel": "Mid-February 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Full-year 2027 results and 2028 guidance: first launch sales of Rina-S, Darzalex royalty assumption",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Launch sales and royalty growth that cover the rising costs.",
+   "sourceUrl": "https://www.globenewswire.com/news-release/2026/02/17/3239535/0/en/Genmab-Publishes-2025-Annual-Report.html"
+  }
+ ],
+ "assets": [
+  {
+   "id": "daratumumab-darzalex-us-royalty",
+   "drug": "daratumumab",
+   "brand": "Darzalex and Darzalex Faspro (Johnson & Johnson)",
+   "codes": "HuMax-CD38 (historical)",
+   "indication": "Multiple myeloma in every line of treatment, high-risk smouldering myeloma and AL amyloidosis: Johnson & Johnson's sales in the United States",
+   "modality": "antibody",
+   "target": "CD38",
+   "mechanism": "Human antibody against CD38, a protein on myeloma cells, which kills them through the immune system; sold as an intravenous infusion and, as Darzalex Faspro, under the skin with Halozyme's enzyme. Genmab made the antibody and licensed it to Johnson & Johnson in 2012; it is paid a royalty and sells nothing itself.",
+   "stage": "Approved",
+   "stageDetail": "Sold by Johnson & Johnson since November 2015 in the United States. US sales were $8,266M in 2025 (+25.5%) and $2,208M, $2,435M and $2,528M in the first three quarters of 2026 (Q3 +21.1%). New uses approved in the US in 2025 and 2026 add to its use rather than replace it: high-risk smouldering myeloma (6 Nov 2025), the quadruplet with bortezomib, lenalidomide and dexamethasone for patients unfit for a transplant (27 Jan 2026), and combinations with teclistamab (5 Mar 2026), iberdomide (13 Aug 2026) and talquetamab (10 Dec 2026).",
+   "designations": "Orphan designations in its approved uses; the market file reads the July 2025 change to the Medicare negotiation rules as making it ineligible while all its approved uses are orphan uses.",
+   "rights": "Johnson & Johnson holds worldwide rights (2012 licence) and pays Genmab a royalty tiered on its worldwide net sales in a calendar year: 12% to $750M, 13% to $1.5B, 16% to $2.0B, 18% to $3.0B and 20% above. The royalty is reduced by Genmab's share of Johnson & Johnson's royalty to Halozyme on the subcutaneous form, where Genmab has no patent in a country, and on the first sale of a biosimilar in a country. It ends country by country at the later of 13 years from the first sale there (November 2028 in the US) and the expiry of Genmab's last daratumumab patent (2029 in the US). Genmab lost the arbitration over royalties on Johnson & Johnson's own patents for the subcutaneous form (final in 2023). Up to $95M of milestones remain (20-F), not dated and not counted.",
+   "econType": "royalty",
+   "netMarginPct": 16.7,
+   "econNote": "The rate Genmab keeps, as a share of Johnson & Johnson's US sales. My arithmetic: the tiers alone give $2,329.5M on the $12,410M of worldwide sales of the first nine months of 2026 ($447.5M on the first $3.0B and 20% above), and Genmab reported $2,057M, so the reductions left 88.3% of the tier figure (90.0% a year earlier: $1,744M against $1,937.1M on $10,448M). The reported rate was 16.6% for the nine months; guidance of about $2.83B on $16.5B to $16.9B of sales is about 16.9% for the year, since the rate climbs through the year as sales pass each tier. I scale the tiers by 87%, a little below today's 88.3%, because the Halozyme reduction grows as the subcutaneous form takes more of the sales and the ratio fell 1.7 points in a year (the share sold under the skin is not disclosed). On the model's worldwide sales of $18.0B to $20.0B in 2027 and 2028 the tiers give 19.2% and the scaled rate 16.7%; in 2029, with half a year of US sales still paying, 16.5%. I enter 16.7% for the whole term. Nothing is owed onward by Genmab on daratumumab (the Medarex royalty does not cover it).",
+   "peakSalesUSDm": 13500,
+   "peakSalesBasis": "Johnson & Johnson's US sales in 2029, the last year the royalty is paid, my estimate: $13.5B. US sales were $8,266M in 2025 and grew 20.7%, 20.7% and 21.1% in the first three quarters of 2026; the Q3 run-rate is $10,112M (2,528 x 4) and the year will be about $9.8B (Genmab's guidance of $16.5B to $16.9B worldwide less about $6.9B outside the US). I take growth of about 15% in 2027, 11% in 2028 and 8% in 2029 rather than extend the present 21%: the newest uses (smouldering myeloma, the quadruplet for unfit patients, the bispecific combinations) are still being adopted, but most newly diagnosed patients already receive a daratumumab regimen and subcutaneous isatuximab (Sarclisa Escena) was approved in July 2026. Johnson & Johnson said on 8 Dec 2026 that Darzalex Faspro has more than $15B of peak-year sales potential worldwide by 2032; the statement does not bound the peak, since Darzalex already sells about $16.7B in 2026; my worldwide figure for 2029 on the two lines is $21.3B ($13.5B plus $7.8B). At $12.8B the model value would be $25.55 a share; at $14.5B, $26.00. No Medicare negotiated price is assumed: Darzalex was not selected for 2026, 2027 or 2028, and since the July 2025 change to the orphan-drug exclusion it is not eligible while all its approved uses are orphan uses (Milliman, February 2026; a Health Affairs analysis reported by Managed Healthcare Executive; I did not open the CMS rule text). The CMS rule of 5 Nov 2026 that pools subcutaneous forms with the intravenous original from 2029 would matter only if Darzalex became eligible. Biosimilars cannot reach the US market before the royalty ends: Celltrion's subcutaneous copy finishes its Phase 3 in March 2027 and Henlius's intravenous copy in July 2027, and Johnson & Johnson's own patents on the subcutaneous form are separate from Genmab's. After mid-2029 Johnson & Johnson goes on selling Darzalex Faspro in the US, very likely for years, but Genmab is no longer paid on it: the sales go on and the royalty stops.",
+   "currentAnnualSalesUSDm": 10112,
+   "launchYear": 2015.9,
+   "yearsToPeak": 13.1,
+   "loeYear": 2029.5,
+   "loeBasis": "Genmab's US daratumumab patents, including term extension, expire in 2029 (20-F; Johnson & Johnson's 10-K says the same); the 13-year limb ends in November 2028, so the patent sets the end. Neither filing gives the month. Two Genmab US patent families show dates on Google Patents (a database, not a legal record): US 7,829,673 expires on 6 May 2029 (the patent named in the FDA's notice on Darzalex's regulatory review period, Federal Register, 20 Feb 2018) and US 9,040,050, on combination treatment, has an adjusted expiration of 25 Sep 2029. The licence runs to the last relevant Genmab patent to expire (20-F). I use mid-2029 (2029.5), between the two; which one sets the end is not confirmed. Ending on 6 May 2029 (2029.35) the model value would be $25.40 a share ($12.53 after costs); on 25 Sep 2029 (2029.73), $26.24 ($13.37), the adjustment recomputed in each case. The 20-F says the royalties will begin to decline materially in 2029. The royalty stops; the engine would instead let the sales fade over six years, so otherAssetsUSDm takes that tail off (item 1 of otherAssetsNote, $3,323M).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and sold since 2015: 100% by the tracker's rule (rnpv-daily-prompt.md). The risks are in the sales path and the royalty term, not approval.",
+   "keyTrial": "Not applicable: a royalty on a medicine approved in many uses. The latest additions are CEPHEUS (quadruplet for transplant-ineligible patients, 395 patients, PFS hazard ratio 0.60), AQUILA (smouldering myeloma) and MajesTEC-3 (teclistamab plus daratumumab against a daratumumab-based control, PFS hazard ratio 0.17).",
+   "efficacy": "Backbone of myeloma treatment from first line: used in regimens for more than 720,000 patients worldwide (Johnson & Johnson, January 2026). The regimens approved in 2026 add daratumumab to new drugs rather than replace it.",
+   "safety": "Infusion reactions (lower with the subcutaneous form), infections and low blood counts; long established.",
+   "evidenceGaps": "The month in 2029 when the US royalty ends; the share of sales sold under the skin, which drives the Halozyme reduction; Genmab's royalty by country outside the US; any settlement with biosimilar makers.",
+   "nextCatalyst": "Johnson & Johnson's fourth-quarter sales in January 2027; Genmab's 2027 guidance in February 2027.",
+   "competition": "Sarclisa (isatuximab, Sanofi), now also under the skin (Sarclisa Escena, approved 9 Jul 2026); bispecifics and CAR-T moving earlier (Carvykti $1,964M in nine months of 2026) mostly in combination with daratumumab so far, though teclistamab with talquetamab, without daratumumab, cut the risk of progression or death by 89% in earlier relapse. Biosimilars in development: Celltrion CT-P44 (subcutaneous, Phase 3 ends March 2027), Henlius HLX15 (intravenous Phase 3, subcutaneous Phase 1; licensed to Dr. Reddy's), BIOCAD (approved in Russia).",
+   "categoryName": "Multiple myeloma: CD38 antibodies",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Sarclisa and Sarclisa Escena (isatuximab), Tecvayli, Talvey, Elrexfio, Lynozyfic, Carvykti, Blenrep, daratumumab biosimilars (CT-P44, HLX15).",
+   "risks": [
+    "The US royalty ends earlier in 2029 than mid-year",
+    "The Halozyme reduction grows faster than assumed as nearly all sales move under the skin",
+    "A regimen without daratumumab, such as teclistamab with talquetamab, takes earlier lines before 2029",
+    "US growth slows faster than assumed once the 2026 uses are adopted"
+   ],
+   "sources": [
+    {
+     "name": "Genmab interim report for the first nine months of 2026 (Form 6-K)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm"
+    },
+    {
+     "name": "Genmab 2025 Form 20-F, note on collaborations and royalty terms (R11)",
+     "date": "2026.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/R11.htm"
+    },
+    {
+     "name": "Johnson & Johnson 2025 Form 10-K (Darzalex sales, Genmab patents)",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm"
+    },
+    {
+     "name": "Johnson & Johnson Q3 2026 sales supplement (8-K exhibit 99.2)",
+     "date": "2026.10.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+    },
+    {
+     "name": "Johnson & Johnson Q4 and full-year 2025 sales supplement (8-K exhibit 99.2)",
+     "date": "2026.01.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000002/a2025q4exhibit992.htm"
+    },
+    {
+     "name": "Johnson & Johnson release on its 2026 to 2032 outlook (8-K)",
+     "date": "2026.12.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm"
+    },
+    {
+     "name": "CMS: drugs selected for the third cycle of Medicare price negotiation",
+     "date": "2026.01.27",
+     "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-selection-drugs-third-cycle-medicare-drug-price-negotiation-program-including-first"
+    },
+    {
+     "name": "Milliman: key takeaways from the third Medicare negotiation cycle (secondary)",
+     "date": "2026.02.20",
+     "url": "https://www.milliman.com/fr-FR/insight/key-takeaways-third-medicare-drug-price-negotiation"
+    },
+    {
+     "name": "Managed Healthcare Executive: orphan-drug exclusion and Darzalex (secondary)",
+     "date": "2025.11.25",
+     "url": "https://www.managedhealthcareexecutive.com/view/orphan-drug-loophole-shields-blockbuster-drugs-from-price-negotiations"
+    },
+    {
+     "name": "FDA oncology and haematologic approval notifications (2025 to 2026)",
+     "date": "2026.12.11",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06952478 (Celltrion CT-P44, subcutaneous daratumumab biosimilar)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06952478"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06895512 (Henlius HLX15 intravenous daratumumab biosimilar)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06895512"
+    }
+   ]
+  },
+  {
+   "id": "daratumumab-darzalex-ex-us-royalty",
+   "drug": "daratumumab",
+   "brand": "Darzalex and Darzalex Faspro (Johnson & Johnson)",
+   "codes": "HuMax-CD38 (historical)",
+   "indication": "The same uses: Johnson & Johnson's sales outside the United States",
+   "modality": "antibody",
+   "target": "CD38",
+   "mechanism": "The same antibody, sold by Johnson & Johnson outside the US (Europe from 2016, Japan from 2017).",
+   "stage": "Approved",
+   "stageDetail": "Sales outside the US were $6,085M in 2025 (+19.7%) and $1,756M, $1,772M and $1,711M in the first three quarters of 2026; Q3 grew only 8.0% (8.5% at constant currency).",
+   "designations": "Orphan designations in Europe in its approved uses.",
+   "rights": "The same licence and tiers as the US line. The royalty ends country by country: 13 years from first sale (2029 in Europe, 2030 in Japan, my arithmetic from first sales in 2016 and 2017) or Genmab's last patent there (Europe 2031, with protection in select countries to 2031 or 2032 on Johnson & Johnson's reading; Japan from 2030), whichever is later; it is already reduced where Genmab has no patent.",
+   "econType": "royalty",
+   "netMarginPct": 16.5,
+   "econNote": "The rate is worked from the same tiers scaled by 87% (see the US line), but the tiers are set on the worldwide sales that still pay a royalty. While the US pays, outside sales earn 16.7%; in 2029, with half a year of US sales, 16.5%; from 2030, when only outside sales pay (about $8.0B), the tiers give 18.1% and the scaled rate 15.7%. Weighted by the discounted royalty of each year (2026 to 2030), the blended rate that gives the same value is about 16.4% (16.43%), a little below the 16.5% entered: tier-by-tier present value $3,366M after tax against $3,381M for the line as entered. At rates of 16.4% and 16.2% on the two Darzalex lines the model value would be $25.53 a share; at 17.0% and 16.8%, $25.93. If sales outside the US grew more slowly, the rate would fall a little faster after 2029. Genmab owes nothing onward on daratumumab.",
+   "peakSalesUSDm": 8000,
+   "peakSalesBasis": "Johnson & Johnson's sales outside the US in 2030, my estimate: $8.0B (cut from $8.6B by the second check). The Q3 2026 run-rate is $6,844M (1,711 x 4). Sales have been flat for three quarters ($1,756M, $1,772M and $1,711M, the third below the second), and growth at constant currency slowed from 14.0% in Q1 (24.7% reported) to 8.5% in Q3 (8.0% reported). The euro is about 6% below its mid-September level (ECB reference rates: 1.1551 dollars on 14 Sep and 1.0820 on 11 Dec 2026). I take about 4% a year in dollars from the third-quarter run-rate: the engine's path is $7,025M in 2027, $7,422M in 2028, $7,819M in 2029 and $8,000M in 2030, after which the royalty is ending; the second check's own path reaches about $7.8B in 2030 at today's exchange rates and $8.25B at the third quarter's. Range $7.4B to $8.6B (model value $25.49 to $25.97 a share). Prices outside the US are set by national bodies, so I assume no single price event. Biosimilars matter only where they launch before the royalty ends in a country: Celltrion's and Henlius's Phase 3 trials finish in 2027, so a European launch before Genmab's patents end in 2031 would need a launch at risk or a country without a patent, where the royalty is already reduced. BIOCAD sells a copy in Russia.",
+   "currentAnnualSalesUSDm": 6844,
+   "launchYear": 2016.4,
+   "yearsToPeak": 13.6,
+   "loeYear": 2031.0,
+   "loeBasis": "One representative end year for a royalty that ends country by country from about 2029 to 2032. My weighting, since sales by country are not disclosed: Europe about 60% of sales outside the US, ending about mid-2031 (patents to 2031, 2032 in some countries); Japan about 10%, from 2030 (2030.5); the rest about 30%, ending about 2030 at 13 years from first sale or already reduced without a patent. 0.6 x 2031.5 + 0.1 x 2030.5 + 0.3 x 2030.0 = 2030.95, so I enter 2031.0. A hard stop: otherAssetsUSDm takes off the engine's fade after it (item 2, $1,708M). Ending at mid-2030 the model value would be $25.14 a share; at mid-2031, $26.28 (the adjustment recomputed).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule.",
+   "keyTrial": "Not applicable (royalty on an approved medicine).",
+   "efficacy": "As for the US line.",
+   "safety": "As for the US line.",
+   "evidenceGaps": "Sales and royalty by country; the month of each patent expiry; how much of today's royalty is already reduced for want of a patent.",
+   "nextCatalyst": "Johnson & Johnson's fourth-quarter sales in January 2027; the CT-P44 Phase 3 result (primary completion March 2027).",
+   "competition": "As for the US line; biosimilars are more likely to arrive outside the US first, but not, on the dates found, before Genmab's patents end.",
+   "categoryName": "Multiple myeloma: CD38 antibodies",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Sarclisa (isatuximab), daratumumab biosimilars (CT-P44, HLX15, BIOCAD).",
+   "risks": [
+    "Growth outside the US keeps slowing from 8%",
+    "The royalty ends earlier than 2031 in more of Europe",
+    "Biosimilars launch at risk in countries without a Genmab patent"
+   ],
+   "sources": [
+    {
+     "name": "Genmab interim report for the first nine months of 2026 (Form 6-K)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm"
+    },
+    {
+     "name": "Genmab 2025 Form 20-F, note on collaborations and royalty terms (R11)",
+     "date": "2026.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/R11.htm"
+    },
+    {
+     "name": "Johnson & Johnson 2025 Form 10-K (Darzalex sales, Genmab patents)",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm"
+    },
+    {
+     "name": "Johnson & Johnson Q3 2026 sales supplement (8-K exhibit 99.2)",
+     "date": "2026.10.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06952478 (Celltrion CT-P44, subcutaneous daratumumab biosimilar)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06952478"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06895512 (Henlius HLX15 intravenous daratumumab biosimilar)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06895512"
+    }
+   ]
+  },
+  {
+   "id": "ofatumumab-kesimpta-royalty",
+   "drug": "ofatumumab",
+   "brand": "Kesimpta (Novartis)",
+   "codes": "OMB157 (Novartis)",
+   "indication": "Relapsing multiple sclerosis (self-injected monthly)",
+   "modality": "antibody",
+   "target": "CD20",
+   "mechanism": "Human antibody against CD20 that removes B cells; Novartis sells it as a monthly injection patients give themselves.",
+   "stage": "Approved",
+   "stageDetail": "Sold by Novartis since August 2020 (US). Sales were $4,426M in 2025 (+37%) and $1,164M, $1,424M and $1,484M in the first three quarters of 2026 ($4,072M, +27%; Q3 +21%). Novartis gives no split by region.",
+   "designations": "None relevant.",
+   "rights": "Novartis holds worldwide rights for non-cancer uses and pays Genmab 10% of net sales for as long as it sells the product in a country, reducible for significant competition or a needed third-party licence; all milestones have been paid. Genmab owes Medarex a low single-digit royalty on ofatumumab (20-F; rate not given).",
+   "econType": "royalty",
+   "netMarginPct": 9.0,
+   "econNote": "Genmab's royalty was $408M on $4,072M of sales in nine months of 2026, 10.0%. Less the Medarex royalty, which the 20-F calls low single-digit without a rate; I assume 1% of Novartis's sales, so Genmab keeps 9.0%. At 2% it would keep 8.0%, the line would be worth about one-ninth less and the model value would be $25.27 a share.",
+   "peakSalesUSDm": 7500,
+   "peakSalesBasis": "Novartis's worldwide sales, my estimate: $7.5B in 2030. The Q3 run-rate is $5,936M; growth slowed from 37% in 2025 to 21% in Q3 2026. I take about 11% in 2027, 9% in 2028 and flat sales from 2030, because the anti-CD20 market is maturing (Ocrevus +7% at constant rates in nine months; Briumvi $655M in nine months, +52% in Q3) and Roche's oral BTK inhibitor fenebrutinib was filed in the US for relapsing and primary progressive disease with priority review (22 Oct 2026). The WAC is $10,094.84 a dose (about $121,000 to $131,000 a year). No Novartis peak, consensus or regional split was found. Medicare: Kesimpta was not selected for 2028; a Health Affairs exhibit seen only in a search summary has it eligible in 2032 with a price from 2034, after the 2031 US patent expiry, so I assume none. At $6.5B the model value would be $25.31 a share; at $8.5B, $26.16.",
+   "currentAnnualSalesUSDm": 5936,
+   "launchYear": 2020.6,
+   "yearsToPeak": 9.4,
+   "loeYear": 2031.4,
+   "loeBasis": "Novartis lists US protection to 2031 (composition-of-matter patent extended to May 2031); the European compound patent has expired with no biosimilar on sale, and Japanese term extensions end in 2028. No ofatumumab biosimilar trial was found. I enter 2031.4. The royalty is paid as long as Novartis sells, so the engine's fade after exclusivity is the right shape (the royalty falls with the sales), and no hard-stop adjustment is made.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule.",
+   "keyTrial": "Not applicable (royalty on an approved medicine).",
+   "efficacy": "Approved on the ASCLEPIOS trials against teriflunomide.",
+   "safety": "Injection reactions and infections; long established.",
+   "evidenceGaps": "The Medarex royalty rate; sales by region; whether Novartis would claim the reduction for significant competition once copies or orals arrive.",
+   "nextCatalyst": "Novartis's fourth-quarter sales (early 2027); the FDA decision on fenebrutinib in 2027.",
+   "competition": "Ocrevus and Ocrevus Zunovo (Roche), Briumvi (TG Therapeutics; the tracker's TGTX record models it), fenebrutinib (filed, priority review), tolebrutinib (approved in Europe only for non-relapsing secondary progressive disease).",
+   "categoryName": "Relapsing multiple sclerosis: anti-CD20 antibodies",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Ocrevus (ocrelizumab), Briumvi (ublituximab), fenebrutinib, tolebrutinib.",
+   "risks": [
+    "An oral BTK inhibitor takes new patients from 2027",
+    "Novartis claims the royalty reduction for significant competition",
+    "The Medarex royalty is higher than the 1% assumed"
+   ],
+   "sources": [
+    {
+     "name": "Genmab interim report for the first nine months of 2026 (Form 6-K)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm"
+    },
+    {
+     "name": "Genmab 2025 Form 20-F, note on collaborations and royalty terms (R11)",
+     "date": "2026.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/R11.htm"
+    },
+    {
+     "name": "Novartis Q3 2026 results (Form 6-K exhibit)",
+     "date": "2026.10.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm"
+    },
+    {
+     "name": "Novartis 2025 Form 20-F (Kesimpta exclusivity)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm"
+    },
+    {
+     "name": "Kesimpta cost information (WAC per dose)",
+     "date": "2026.12.11",
+     "url": "https://www.kesimpta.com/savings-and-support/cost-information"
+    },
+    {
+     "name": "Roche nine-month 2026 sales release (Ocrevus, fenebrutinib, Columvi)",
+     "date": "2026.10.22",
+     "url": "https://www.roche.com/media/releases/med-cor-2026-10-22"
+    },
+    {
+     "name": "TG Therapeutics Q3 2026 results (8-K exhibit)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001001316/000162828026071870/q3-26earningsprxexx991.htm"
+    },
+    {
+     "name": "CMS: drugs selected for the third cycle of Medicare price negotiation",
+     "date": "2026.01.27",
+     "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-selection-drugs-third-cycle-medicare-drug-price-negotiation-program-including-first"
+    }
+   ]
+  },
+  {
+   "id": "teprotumumab-tepezza-royalty",
+   "drug": "teprotumumab",
+   "brand": "Tepezza (Amgen)",
+   "codes": "HZN-001, RV 001 (historical)",
+   "indication": "Thyroid eye disease",
+   "modality": "antibody",
+   "target": "IGF-1R",
+   "mechanism": "Antibody that blocks the insulin-like growth factor 1 receptor behind the eye; eight infusions over 21 weeks. Genmab made it under a Roche collaboration; Amgen holds it through Horizon.",
+   "stage": "Approved",
+   "stageDetail": "US launch January 2020, Japan 2024. Sales $1,903M in 2025 (+3%; US $1,758M) and $1,592M in nine months of 2026 (US $1,385M); Q3 2026 $526M, down 6%, which Amgen put down to lower inventory, the quarter in which Viridian's Lumvoa was launched.",
+   "designations": "Not relevant to the royalty.",
+   "rights": "A mid-single-digit royalty on net sales, country by country, for 10 years from the first sale in each country (20-F). Nothing found that Genmab owes onward.",
+   "econType": "royalty",
+   "netMarginPct": 5.8,
+   "econNote": "My arithmetic: $93M of royalty on $1,592M of sales in nine months of 2026 = 5.8%.",
+   "peakSalesUSDm": 1900,
+   "peakSalesBasis": "Amgen's sales, my estimate. The Q3 run-rate is $2,104M (526 x 4), but that quarter fell 6% after Lumvoa (veligrotug, five infusions over 12 weeks) was approved in June 2026, and Viridian plans a filing for a subcutaneous drug in the first quarter of 2027. I let sales fall to $1.9B by 2028 and hold there to the end of the US royalty in early 2030. The tracker's VRDN record gives veligrotug $1.2B of peak sales, about 55% to 60% of today's Tepezza market; much of that would come after Genmab's US royalty has ended.",
+   "currentAnnualSalesUSDm": 2104,
+   "launchYear": 2020.05,
+   "yearsToPeak": 8,
+   "loeYear": 2030.5,
+   "loeBasis": "The royalty ends 10 years after first sale in each country: January 2030 in the US (about 87% of sales in nine months of 2026), 2034 in Japan, later elsewhere. Weighted by sales: 0.87 x 2030.05 + 0.13 x 2034 = 2030.6; I enter 2030.5. Amgen's US biologic exclusivity runs to 2032, so the royalty ends first. A hard stop: otherAssetsUSDm takes the fade off (item 3, $149M).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule.",
+   "keyTrial": "Not applicable (royalty on an approved medicine).",
+   "efficacy": "Approved on OPTIC and OPTIC-X.",
+   "safety": "Hearing impairment, high blood sugar and inflammatory bowel disease warnings.",
+   "evidenceGaps": "The exact royalty rate and Japan's and Europe's first-sale dates.",
+   "nextCatalyst": "Amgen's fourth-quarter sales (early 2027).",
+   "competition": "Lumvoa (veligrotug, Viridian; Q3 2026 sales $24.7M), Viridian's subcutaneous elegrobart (filing planned for Q1 2027), Amgen's own subcutaneous teprotumumab.",
+   "categoryName": "Thyroid eye disease",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Lumvoa (veligrotug), elegrobart, subcutaneous teprotumumab.",
+   "risks": [
+    "Lumvoa takes share faster than assumed before 2030"
+   ],
+   "sources": [
+    {
+     "name": "Genmab interim report for the first nine months of 2026 (Form 6-K)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm"
+    },
+    {
+     "name": "Genmab 2025 Form 20-F, note on collaborations and royalty terms (R11)",
+     "date": "2026.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/R11.htm"
+    },
+    {
+     "name": "Amgen 2025 Form 10-K (Tepezza patents and exclusivity)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+    },
+    {
+     "name": "Amgen Q3 2026 earnings release (8-K)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm"
+    },
+    {
+     "name": "Viridian Q3 2026 results (BioSpace copy of the release; secondary)",
+     "date": "2026.11.04",
+     "url": "https://biospace.com/press-releases/viridian-therapeutics-reports-third-quarter-2026-financial-results-and-highlights-recent-business-progress"
+    }
+   ]
+  },
+  {
+   "id": "amivantamab-rybrevant-royalty",
+   "drug": "amivantamab",
+   "brand": "Rybrevant and Rybrevant Faspro (Johnson & Johnson)",
+   "codes": "JNJ-61186372",
+   "indication": "EGFR-mutant non-small cell lung cancer (with lazertinib in first line, and exon 20 insertions); head and neck cancer after platinum and a PD-(L)1 drug (accelerated approval, 5 Nov 2026)",
+   "modality": "bispecific antibody",
+   "target": "EGFR and MET",
+   "mechanism": "Bispecific antibody built on Genmab's DuoBody technology; Johnson & Johnson sells it intravenously and, since December 2025, under the skin.",
+   "stage": "Approved",
+   "stageDetail": "Johnson & Johnson reports Rybrevant with the pill Lazcluze: $734M in 2025 and $257M, $289M and $320M in the first three quarters of 2026 ($866M, +67%). The subcutaneous form was approved on 17 Dec 2025 and in recurrent or metastatic head and neck cancer on 5 Nov 2026; trials run in colorectal cancer.",
+   "designations": "Not relevant to the royalty.",
+   "rights": "Royalty of 8% to 10% on net sales of Rybrevant, reduced for Genmab's share of the Halozyme royalty on the subcutaneous form; Genmab pays a royalty to Medarex on it (rate not given). The term runs country by country to the later of 10 years from first sale (May 2031 in the US) and the last relevant patent (year not found).",
+   "econType": "royalty",
+   "netMarginPct": 7.4,
+   "econNote": "Genmab reports Rybrevant, Tecvayli, Talvey, Tepkinly and Bizengri royalties only as one line: $141M in nine months of 2026. My split, which reproduces it: Tepkinly 22% (the bottom of AbbVie's 22% to 26% tiers) of $110M = $24M; Bizengri about $2M (sales not found); Tecvayli and Talvey at an assumed 5% of $1,271M = $64M; leaving $51M for Rybrevant. Amivantamab is not reported apart from Lazcluze; I assume it is 80% of the line ($693M of $866M), so the rate kept is about 7.4% (51 / 693), consistent with 8% to 10% less the Halozyme and Medarex shares. The split between Rybrevant and the two myeloma drugs is not identifiable from the reports; only the total is.",
+   "peakSalesUSDm": 3500,
+   "peakSalesBasis": "Amivantamab sales, my estimate: $3.5B in 2032. The Q3 run-rate of the combined line is $1,280M, of which I take 80% ($1,024M) as amivantamab; growth was 62% in Q3. GlobalData's consensus (secondary) has Rybrevant with Lazcluze at $6.3B in 2030, about $5.0B for amivantamab on my split; I take less because osimertinib remains the first-line standard, the head and neck approval is accelerated and for later lines, and colorectal results are not in. Medicare: a price could apply from 2034 at the earliest (13 years from the May 2021 approval), after the end I assume for the royalty.",
+   "currentAnnualSalesUSDm": 1024,
+   "launchYear": 2021.4,
+   "yearsToPeak": 10.6,
+   "loeYear": 2033.0,
+   "loeBasis": "The royalty ends at the later of 10 years from first sale (May 2031 in the US, 2032 or later elsewhere) and the last relevant patent, whose year was not found; management spoke on 2 Dec 2026 of the rest of the royalty portfolio running into the early to mid 2030s (secondary). I enter 2033.0, between the floor and that statement, as a hard stop: item 4 of otherAssetsNote takes off $282M. With Rybrevant and Tecvayli and Talvey ending at their ten-year floors (2031.4 and 2032.8) the model value would be $25.28 a share; with both at 2035.0, $26.35.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule.",
+   "keyTrial": "Not applicable (royalty on an approved medicine).",
+   "efficacy": "Approved on MARIPOSA (with lazertinib, first line) and PAPILLON (exon 20, with chemotherapy).",
+   "safety": "Skin and nail toxicity, infusion reactions with the intravenous form.",
+   "evidenceGaps": "Amivantamab sales alone; Genmab's royalty on it alone; the patent year that sets the end of the royalty.",
+   "nextCatalyst": "Johnson & Johnson's fourth-quarter sales (January 2027); colorectal Phase 3 results (OrigAMI-2 and OrigAMI-3; no dates found).",
+   "competition": "Tagrisso (osimertinib) in first-line EGFR-mutant lung cancer; in head and neck cancer, Genmab's own petosemtamab.",
+   "categoryName": "EGFR-mutant non-small cell lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Tagrisso (osimertinib), petosemtamab (head and neck).",
+   "risks": [
+    "The royalty ends in 2031 at the 10-year floor if no later patent applies",
+    "The rate is lower than 7.4% because the split of the combined royalty line differs from mine"
+   ],
+   "sources": [
+    {
+     "name": "Genmab interim report for the first nine months of 2026 (Form 6-K)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm"
+    },
+    {
+     "name": "Genmab 2025 Form 20-F, note on collaborations and royalty terms (R11)",
+     "date": "2026.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/R11.htm"
+    },
+    {
+     "name": "Johnson & Johnson Q3 2026 sales supplement (8-K exhibit 99.2)",
+     "date": "2026.10.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+    },
+    {
+     "name": "Pharmaceutical Technology: J&J oncology strategy and GlobalData consensus for Rybrevant (secondary)",
+     "date": "2026.01.13",
+     "url": "https://www.pharmaceutical-technology.com/?p=377257"
+    },
+    {
+     "name": "ASCO Post: accelerated approval of subcutaneous amivantamab in previously treated HNSCC",
+     "date": "2026.11.06",
+     "url": "https://ascopost.com/news/november-2026/fda-grants-accelerated-approval-to-amivantamab-and-hyaluronidase-for-previously-treated-hnscc/"
+    },
+    {
+     "name": "Investing.com summary of Genmab at the Citi healthcare conference (secondary)",
+     "date": "2026.12.02",
+     "url": "https://uk.investing.com/news/stock-market-news/genmab-at-citi-healthcare-conference-three-drug-wins-reshape-outlook-93CH-5014292"
+    }
+   ]
+  },
+  {
+   "id": "teclistamab-talquetamab-royalty",
+   "drug": "teclistamab and talquetamab",
+   "brand": "Tecvayli and Talvey (Johnson & Johnson)",
+   "codes": "JNJ-64007957 (teclistamab), JNJ-64407564 (talquetamab)",
+   "indication": "Relapsed or refractory multiple myeloma, alone and, since 2026, with daratumumab from second line",
+   "modality": "bispecific antibody (T-cell engager)",
+   "target": "BCMA x CD3 (teclistamab); GPRC5D x CD3 (talquetamab)",
+   "mechanism": "Two bispecific T-cell engagers built on Genmab's DuoBody technology, which bind a myeloma protein and the T cell at once. One line, because both pay the same mid-single-digit rate, have the same seller and similar terms.",
+   "stage": "Approved",
+   "stageDetail": "Tecvayli: $670M in 2025, $774M in nine months of 2026 (+57%; Q3 $312M, +77%); approved with Darzalex Faspro after one prior line on 5 Mar 2026 (MajesTEC-3) and as monotherapy in an updated label on 10 Dec 2026. Talvey: $463M in 2025, $497M in nine months (+58%; Q3 $171M); approved with Darzalex Faspro on 10 Dec 2026 (MonumenTAL-3).",
+   "designations": "Not relevant to the royalty.",
+   "rights": "Mid-single-digit royalties on each (20-F), reduced where there is no relevant patent; the term runs to the later of 10 years from first sale (October 2032 for Tecvayli and August 2033 for Talvey in the US) and the last relevant patent (not found).",
+   "econType": "royalty",
+   "netMarginPct": 5.0,
+   "econNote": "An assumed 5% for both, the middle of mid-single digits; with the Rybrevant split it reproduces the $141M of other royalties in nine months of 2026 (see the Rybrevant line).",
+   "peakSalesUSDm": 5500,
+   "peakSalesBasis": "Johnson & Johnson's combined sales, my estimate: $5.5B in about 2031. The Q3 run-rate is $1,932M ((312 + 171) x 4). The move into second line with daratumumab (MajesTEC-3: PFS hazard ratio 0.17, survival 0.46 against a daratumumab-based regimen) and Talvey's combination approval of 10 Dec 2026 widen the use; CAR-T (Carvykti) and other bispecifics (Elrexfio, Lynozyfic) compete. No forecast for either was found. Medicare: a price could apply from 2035 at the earliest for Tecvayli, after the end assumed.",
+   "currentAnnualSalesUSDm": 1932,
+   "launchYear": 2022.8,
+   "yearsToPeak": 8.7,
+   "loeYear": 2033.5,
+   "loeBasis": "The 10-year floor ends in late 2032 and 2033 in the US; later patents may run beyond (not found). I enter 2033.5 for both as a hard stop: item 5 of otherAssetsNote takes off $287M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule.",
+   "keyTrial": "Not applicable (royalties on approved medicines); MajesTEC-3 and MonumenTAL-3 support the second-line combinations.",
+   "efficacy": "MajesTEC-3: PFS hazard ratio 0.17, survival 0.46.",
+   "safety": "Cytokine release syndrome, neurotoxicity, infections; talquetamab also skin, nail and taste effects.",
+   "evidenceGaps": "The exact rates; sales by region; the patent years.",
+   "nextCatalyst": "Johnson & Johnson's fourth-quarter sales (January 2027).",
+   "competition": "Elrexfio (Pfizer, $252M in nine months), Lynozyfic (Regeneron), Blenrep (GSK), Carvykti (CAR-T).",
+   "categoryName": "Multiple myeloma: bispecific antibodies",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Elrexfio, Lynozyfic, Blenrep, Carvykti.",
+   "risks": [
+    "The rates are below 5%",
+    "The royalties end at the 10-year floor"
+   ],
+   "sources": [
+    {
+     "name": "Genmab interim report for the first nine months of 2026 (Form 6-K)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm"
+    },
+    {
+     "name": "Genmab 2025 Form 20-F, note on collaborations and royalty terms (R11)",
+     "date": "2026.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/R11.htm"
+    },
+    {
+     "name": "Johnson & Johnson Q3 2026 sales supplement (8-K exhibit 99.2)",
+     "date": "2026.10.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+    },
+    {
+     "name": "FDA oncology and haematologic approval notifications (2025 to 2026)",
+     "date": "2026.12.11",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications"
+    }
+   ]
+  },
+  {
+   "id": "epcoritamab-approved-lymphoma",
+   "drug": "epcoritamab",
+   "brand": "Epkinly (US, Japan), Tepkinly (Europe)",
+   "codes": "GEN3013",
+   "indication": "Relapsed or refractory diffuse large B-cell lymphoma after two or more lines (US accelerated approval) and follicular lymphoma (after two lines alone; after one line with lenalidomide and rituximab)",
+   "modality": "bispecific antibody (T-cell engager)",
+   "target": "CD20 x CD3",
+   "mechanism": "Subcutaneous bispecific T-cell engager (DuoBody) that binds CD20 on B cells and CD3 on T cells.",
+   "stage": "Approved",
+   "stageDetail": "US accelerated approval May 2023 in third-line DLBCL, still accelerated on the June 2026 label; its confirmatory trial EPCORE DLBCL-1 missed its primary endpoint for the US in January 2026: survival (0.96, 0.77 to 1.20), which the registry lists as the primary endpoint in the US and China (survival and progression-free survival are dual primary endpoints elsewhere), was not improved, while progression-free survival was (hazard ratio 0.74). The company led with the progression-free survival result; no FDA action is known, and the third-line share of US sales (not disclosed) is at risk of being withdrawn or narrowed. Follicular lymphoma after two lines: full US approval November 2025. With lenalidomide and rituximab after one line: US 18 Nov 2025, Europe July 2026, Japan September 2026. Worldwide sales $468M in 2025 and $491M in nine months of 2026 (+47%; Q3 $179M), of which Genmab booked $381M in the US and Japan. EPCORE DLBCL-4 (with lenalidomide against R-GemOx in relapsed DLBCL) met its primary endpoint in June 2026 (no figures).",
+   "designations": "Orphan drug (follicular lymphoma, 2022); breakthrough designations November 2023 and September 2024.",
+   "rights": "Co-developed with AbbVie (2020 deal): costs and profits shared 50:50 in the US and Japan, where Genmab books the sales; AbbVie sells elsewhere and pays tiered royalties of 22% to 26%. Up to $1.06B of milestones remain from AbbVie on epcoritamab and one other antibody, not dated and not counted. A Medarex royalty on epcoritamab is not confirmed in the 20-F note read, which names one for Kesimpta and Rybrevant only. AbbVie may end the deal by region. Chugai is suing in Japan on four patents (damages and an injunction sought; no provision).",
+   "econType": "profit_share",
+   "netMarginPct": 25,
+   "econNote": "Region by region: the US and Japan were 78% of worldwide sales in nine months of 2026 (381 / 491). There Genmab keeps half the profit after cost of goods and selling cost; at a mature operating margin of 55% before the split (the tracker's owned oncology lines run from under 30% to 62%, with a median of about 46%: for example RLAY 42, CELC 46, ZLAB 50, IMCR 58 to 60, BCAX 60), Genmab's half is 27.5% of those sales, 21.5 points of the blend. Outside, AbbVie's royalty of 22% to 26% (I take 23%) on 22% of sales adds 5.1 points. Less about 1.5 points for a Medarex royalty, which is not confirmed in the 20-F note read; the 1.5 points are an assumption on the cautious side: about 25%. Reported cost of product sales was 57% of net product sales in nine months of 2026, which suggests AbbVie's share of the profit is booked there.",
+   "peakSalesUSDm": 1400,
+   "peakSalesBasis": "Worldwide end-market sales on today's labels plus the relapsed DLBCL use from DLBCL-4, my estimate: $1.4B in 2030. The Q3 run-rate is $716M, growing 47%; the second-line follicular lymphoma combination (EPCORE FL-1, progression-free survival hazard ratio 0.21) is newly approved in all three regions. DLBCL-4 could add a second-line DLBCL use in combination; Jefferies (secondary, unverified) puts a second-line combination at about $700M; I include about $190M for it ($250M at 75% odds of approval). Down: the third-line DLBCL approval remains accelerated after DLBCL-1 missed its primary endpoint for the US (survival), Roche's Columvi (CHF 327M in nine months, +67%) competes, and patients cured in first line would shrink the relapsed pool if first-line use succeeds (a small overlap with the separate first-line line, which I allow for by keeping this figure at $1.4B). First-line DLBCL is not in this line.",
+   "currentAnnualSalesUSDm": 716,
+   "launchYear": 2023.4,
+   "yearsToPeak": 7,
+   "loeYear": 2036.0,
+   "loeBasis": "Composition-of-matter patents from January 2035 in the US, Europe and Japan; a US term extension is requested; European supplementary protection to September 2038; US reference-product exclusivity to May 2035 (12 years from approval). I enter 2036.0. Medicare: a price could apply from 2036 at the earliest; orphan-only uses could exclude it.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100% by the tracker's rule. The relapsed DLBCL combination from DLBCL-4 is weighted inside the peak at 75%; the risk to the accelerated third-line DLBCL approval sits in the peak as well.",
+   "keyTrial": "EPCORE NHL-1 (accelerated approvals); EPCORE DLBCL-1 (confirmatory, 483 patients: survival 0.96, the primary endpoint for the US, missed; PFS hazard ratio 0.74); EPCORE FL-1 (with lenalidomide and rituximab, PFS hazard ratio 0.21); EPCORE DLBCL-4 (379 patients, primary endpoint met June 2026).",
+   "efficacy": "FL-1: progression-free survival hazard ratio 0.21 in second-line follicular lymphoma. DLBCL-1: survival 0.96, the primary endpoint for the US, not met; PFS 0.74 (0.60 to 0.92).",
+   "safety": "Boxed warning for cytokine release syndrome and neurotoxicity; CRS in 51% in large B-cell lymphoma (Grade 3 2.5%), 24% with lenalidomide and rituximab; serious infections. The FDA removed the 24-hour hospitalisation recommendation in March 2026.",
+   "evidenceGaps": "DLBCL-4 figures; what the FDA will do with the third-line DLBCL accelerated approval; AbbVie's remaining milestones by event; whether a Medarex royalty applies, and at what rate.",
+   "nextCatalyst": "DLBCL-4 data and filing (no dates); AbbVie's and Genmab's fourth-quarter sales.",
+   "competition": "Columvi (glofitamab, Roche), Lunsumio (mosunetuzumab), CAR-T therapies, Zynlonta.",
+   "categoryName": "B-cell lymphoma: CD20 x CD3 bispecifics",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Columvi (glofitamab), Lunsumio (mosunetuzumab), odronextamab, CAR-T (Yescarta, Breyanzi).",
+   "risks": [
+    "The FDA withdraws or narrows the third-line DLBCL accelerated approval after DLBCL-1",
+    "Chugai wins an injunction in Japan",
+    "AbbVie ends the deal in a region"
+   ],
+   "sources": [
+    {
+     "name": "Genmab interim report for the first nine months of 2026 (Form 6-K)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm"
+    },
+    {
+     "name": "Genmab 2025 annual report on Form 20-F",
+     "date": "2026.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/gmab-20251231_d2.htm"
+    },
+    {
+     "name": "Genmab company announcement no. 01: EPCORE DLBCL-1 topline (Form 6-K exhibit)",
+     "date": "2026.01.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000002/gmab_20260116xex99d1.htm"
+    },
+    {
+     "name": "buyandbill.com: Medicare payment limits for Epkinly and other medicines (secondary copy of the CMS ASP file)",
+     "date": "2026.12.11",
+     "url": "https://buyandbill.com/epkinly-j9321/"
+    },
+    {
+     "name": "Roche nine-month 2026 sales release (Ocrevus, fenebrutinib, Columvi)",
+     "date": "2026.10.22",
+     "url": "https://www.roche.com/media/releases/med-cor-2026-10-22"
+    }
+   ]
+  },
+  {
+   "id": "epcoritamab-1l-dlbcl",
+   "drug": "epcoritamab",
+   "brand": "Epkinly (if approved)",
+   "codes": "GEN3013",
+   "indication": "Newly diagnosed diffuse large B-cell lymphoma (IPI 2 to 5), with R-CHOP",
+   "modality": "bispecific antibody (T-cell engager)",
+   "target": "CD20 x CD3",
+   "mechanism": "The same bispecific, added to R-CHOP and given for two cycles after it.",
+   "stage": "Phase 3",
+   "stageDetail": "EPCORE DLBCL-2 (about 900 patients, 2:1) met its primary endpoint on 5 Oct 2026: progression-free survival hazard ratio 0.49 in both IPI 3 to 5 and IPI 2 to 5. On 4 Dec 2026, after FDA feedback at a pre-submission meeting, Genmab and AbbVie said they will commission an additional independent assessment of the existing data to confirm the topline result and expect the US submission to be delayed; no new date. Median follow-up was about 10 months (call, secondary). The registry (NCT05578976) already lists progression-free survival as assessed by an independent review committee as the primary endpoint, so the extra assessment is not simply a first independent reading; what the FDA questioned is not public. No application has been filed, so the stage is Phase 3.",
+   "designations": "None specific to this use found.",
+   "rights": "As for the approved line: 50:50 with AbbVie in the US and Japan, 22% to 26% royalties elsewhere.",
+   "econType": "profit_share",
+   "netMarginPct": 25,
+   "econNote": "The same 25% blend as the approved line (see there).",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate, bottom up: about 25,000 new DLBCL cases a year in the US (Genmab, October 2026); IPI 2 to 5 about 65% and fit for R-CHOP about 70% gives about 11,400 patients; a 30% share against Polivy with R-CHP and, from about 2028, Columvi with Pola-R-CHP (Roche result due about the end of 2027) gives about 3,400 patients; at about $200,000 a course (Epkinly is about $17,400 a 48 mg dose at the Medicare limit; my assumption of about 14 doses, less discounts) about $0.7B in the US; outside the US, at about 0.8 of US patients, half the US price and AbbVie selling, about $0.3B. Total $1.0B. Published: JPMorgan $2.5B in first-line lymphoma (secondary, 27 Oct 2026); the company's more than $3B for Epkinly in all uses. Mine is lower because of the filing delay, the short follow-up and a competitor result due about the time of a US launch. At $1.2B the model value would be $25.89 a share; at JPMorgan's $2.5B, $26.89.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 5,
+   "loeYear": 2036.0,
+   "loeBasis": "The same molecule and dates as the approved line: 2036.0.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60% (rnpv-daily-prompt.md). A positive pivotal result with no safety signal would justify 85% to 92% by the rule, but the FDA has questioned the data enough that the companies are commissioning an independent assessment before filing, and median follow-up is short; the rule for a regulator's concern is 10 to 30 points down. I put approval at 65% and the next decisive event, an independent assessment that confirms the result followed by a US submission, at 75%. Peers: lines in the tracker with a positive Phase 3 and no filing yet are VRDN's elegrobart (80%), CYTK's aficamten in non-obstructive disease (80%), KOD's Zenkuda (80%), PHVS's deucrictibant XR (82%), CGON's BCG-unresponsive line (82%; rolling application under way), IONS's ulefnersen (85%) and CGON's intermediate-risk line (85%); 85% is the written floor and the top of that group; they carry clean positive pivotal results with no regulator concern on record, so this sits well below them. At 55% and a launch in 2029.0 the model value would be $25.55 a share; at 85% and 2028.0, $26.04.",
+   "keyTrial": "EPCORE DLBCL-2 (NCT05578976): epcoritamab plus R-CHOP for six cycles then epcoritamab for two, against R-CHOP then rituximab; newly diagnosed LBCL, IPI 2 to 5; primary endpoint PFS in IPI 3 to 5; registry primary completion June 2027.",
+   "efficacy": "PFS hazard ratio 0.49 (95% CI 0.35 to 0.69) in IPI 3 to 5 and 0.49 (0.36 to 0.67) in IPI 2 to 5 (the release gives them in that order). No medians, survival or safety figures yet.",
+   "safety": "Not yet reported for the trial; the drug carries a boxed warning for CRS and neurotoxicity.",
+   "evidenceGaps": "Medians, survival and safety; what the FDA questioned; the date of the independent assessment and of any filing in the US, Europe or Japan.",
+   "nextCatalyst": "Independent assessment of the DLBCL-2 data and a US submission (no date; my estimate the second half of 2027); full data at a medical meeting (submitted, per the company on 2 Dec 2026).",
+   "competition": "Polivy (polatuzumab) with R-CHP, the first-line standard for higher-risk patients; Columvi (glofitamab) with Pola-R-CHP, read-out about the end of 2027 with longer follow-up (about 28 to 30 months, per the company's call).",
+   "categoryName": "B-cell lymphoma: CD20 x CD3 bispecifics",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Polivy with R-CHP, Columvi with Pola-R-CHP, R-CHOP.",
+   "risks": [
+    "The independent assessment does not confirm the result, or the FDA asks for more follow-up",
+    "Columvi with Pola-R-CHP reports better first",
+    "AbbVie, which shares this drug, is also suing Genmab over Rina-S"
+   ],
+   "sources": [
+    {
+     "name": "Genmab company announcement no. 40: EPCORE DLBCL-2 topline (Form 6-K exhibit)",
+     "date": "2026.10.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000132/gmab_20261015xex99d1.htm"
+    },
+    {
+     "name": "Genmab company announcement no. 55: epcoritamab regulatory timeline update (Form 6-K exhibit)",
+     "date": "2026.12.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204xex99d1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05578976 (EPCORE DLBCL-2)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT05578976"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (Nasdaq; secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.nasdaq.com/articles/genmab-gmab-q3-2026-earnings-call-transcript"
+    },
+    {
+     "name": "IBTimes: share move and broker notes after LiGeR-HN1, including JPMorgan peak sales (secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.ibtimes.com.au/genmab-shares-rise-cancer-trial-results-1877526"
+    }
+   ]
+  },
+  {
+   "id": "rina-s-platinum-resistant-ovarian",
+   "drug": "rinatabart sesutecan",
+   "brand": "none yet",
+   "codes": "GEN1184, PRO1184",
+   "indication": "Platinum-resistant ovarian cancer after one to four prior lines, at every level of folate receptor alpha",
+   "modality": "antibody-drug conjugate",
+   "target": "Folate receptor alpha (FRalpha)",
+   "mechanism": "Antibody-drug conjugate: an antibody against folate receptor alpha linked to a topoisomerase-1 inhibitor (exatecan) through a hydrophilic linker, given every three weeks. It kills cells that carry little of the receptor, so it is not limited to the 35% to 40% of tumours with high expression that Elahere needs.",
+   "stage": "Phase 3",
+   "stageDetail": "RAINFOL-02 (584 patients, open label, against the investigator's choice of single-agent chemotherapy) met its primary endpoint on 23 Oct 2026: investigator-assessed progression-free survival hazard ratio 0.29 and survival 0.43, both p<0.0001, in all 584 randomized patients, and 0.33 (0.26 to 0.42) and 0.44 (0.31 to 0.63) in the primary analysis set of 492, which is patients with FRalpha below 75% plus high-FRalpha patients already treated with mirvetuximab. So the benefit holds in the group Elahere's label does not serve; the split of the 492 is not given and no result by receptor level has been released (the release uses \"regardless of\" for who was enrolled). No medians, response rates or safety figures yet; full data at a future meeting. No application has been filed (stage Phase 3). The releases of 23 and 28 Oct 2026 give no filing date, launch date or review type and say only that the company will engage regulators; filing \"as soon as possible\" and a possible 2027 launch come from summaries of investor calls (secondary). Neither priority review nor a date has been granted. Owned outright since the ProfoundBio purchase (May 2024).",
+   "designations": "FDA Fast Track (January 2024, FRalpha-expressing platinum-resistant ovarian cancer); breakthrough therapy designation in endometrial cancer (August 2025).",
+   "rights": "Wholly owned worldwide. No contingent payment to ProfoundBio's sellers was found; obligations to technology licensors were not found (both said not found in the finance file). AbbVie's trade-secret suit in the Western District of Washington over the disaccharide drug-linker technology asks for damages and broad injunctive relief; no provision is booked; Genmab rejects the claims.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Wholly owned; Genmab sells in the US, Europe and Japan with its own staff. 50%: the tracker's owned oncology margins run from under 30% to 62%, with a median of about 46% (for example SMMT 43, ZLAB 50, IMCR 58 to 60, BCAX 60); I take 50% because an ADC costs more to make than an antibody, Genmab would sell it in all three regions, about a quarter of sales are outside the US at lower prices, and licensor royalties, if any, are unknown. At 58% the model value would be $26.61 a share; at 42%, $24.85.",
+   "peakSalesUSDm": 1950,
+   "peakSalesBasis": "My estimate, bottom up, $1.95B in about 2033 if approved. US: about 20,000 women a year with platinum-resistant disease are candidates to start a new treatment (Corcept, March 2026; all lines, not split by FRalpha). The label sought covers every FRalpha level. Share: 33% of those starts (about 6,600 courses) by about 2033: Rina-S would be the only ADC for most of them, with survival benefit, but Keytruda with paclitaxel (CPS 1 or more, February 2026) and relacorilant with nab-paclitaxel (March 2026) are new options, Elahere keeps part of the FRalpha-high group, and AstraZeneca's and Lilly's FRalpha ADCs and Daiichi Sankyo's CDH6 ADC are in Phase 3. Time on treatment: about 11 three-weekly cycles, from the Phase 2 median progression-free survival of 9.5 months. Price: about $20,000 net a cycle by reference to Elahere (launch WAC $6,220 a vial, three or four vials a cycle; today's price not found), so about $220,000 a course: 6,600 x $220,000 = $1.45B. Europe: at least 20,000 starts (Corcept), 20% share, about $90,000 a course = $0.36B. Japan and the rest: about $0.14B (Japan has about half the US incidence of ovarian cancer). Total $1.95B. Hard evidence: Elahere, for the FRalpha-high 35% to 40% only and with a survival hazard ratio of 0.67, sold $690M in 2025 and about $850M in 2026 (AbbVie guidance, secondary); a label about two and a half times as wide with a longer time on treatment supports more, and competition from 2028 to 2029 supports less. Published: the company more than $2B across all uses (call summaries, secondary); JPMorgan $4B (secondary). Management did not split its figure by use; mine is for this use alone. At half this figure ($975M) the model value would be $22.99 a share; at $2.0B, $25.87; at JPMorgan's $4B, $31.50; across the second check's range, $1.0B gives $23.06, its middle figure of $1.8B $25.31 and $3.0B $28.69.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.0,
+   "yearsToPeak": 5,
+   "loeYear": 2040.0,
+   "loeBasis": "No patent expiry for Rina-S was found in the 20-F, the interim reports or EDGAR full text. The floor is 12 years of US reference-product exclusivity from an approval assumed for about the end of 2027, so about the end of 2039: I enter 2040.0 and say it is a floor; composition patents from ProfoundBio's filings would probably run later, with any extension. Medicare: a price could apply 13 years after approval, after this date.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%; the tracker's rule after a positive pivotal readout with no safety signal that threatens approval is 85% to 92% (rnpv-daily-prompt.md). Up: a large randomized trial with survival as well as progression-free survival highly significant (0.43 and 0.29), consistent in the primary analysis set (0.33 and 0.44), which is the group Elahere's label does not serve, against a standard control (a similar single-agent chemotherapy control to that of MIRASOL, which supported Elahere's full approval; RAINFOL-02 also allows gemcitabine, which MIRASOL's control did not); Fast Track; Phase 2 response 45.9% with discontinuation for side effects of 5.5% and no lung, eye or nerve signal. Down, to the bottom of the range: open label with investigator-assessed progression-free survival (survival, the objective endpoint, also won); one trial; no medians, response or safety figures yet; the FDA has not been asked about the control now that two new options were approved in 2026; a first ADC for Genmab to make at commercial scale; and AbbVie's trade-secret suit, which could bring damages or an injunction on the linker. The suit is a commercial and legal risk more than an approval risk; I take about 2 points off for it and price nothing else for it. 85%. Peers at the same point: lines in the tracker with a positive Phase 3 and no filing yet are VRDN's elegrobart (80%), CYTK's aficamten in non-obstructive disease (80%), KOD's Zenkuda (80%), PHVS's deucrictibant XR (82%), CGON's BCG-unresponsive line (82%; rolling application under way), IONS's ulefnersen (85%) and CGON's intermediate-risk line (85%); 85% is the written floor and the top of that group. At 75% the model value would be $25.09 a share and at 95% $26.38; certain approval gives $26.70. Next decisive event: full data at a meeting and the BLA submission, 92%, consistent with 85% for approval.",
+   "keyTrial": "RAINFOL-02 (NCT06619236): Phase 3, open label, 1:1; Rina-S 120 mg/m2 every three weeks against paclitaxel, topotecan, pegylated liposomal doxorubicin or gemcitabine; high-grade serous or endometrioid platinum-resistant ovarian cancer, one to four prior lines, any FRalpha; prior mirvetuximab required where available for FRalpha-high patients; primary endpoint investigator-assessed PFS; 584 patients; primary completion August 2026; a China extension of 82 patients (primary completion September 2027).",
+   "efficacy": "RAINFOL-02: PFS hazard ratio 0.29 (0.23 to 0.37) in all patients and 0.33 (0.26 to 0.42) in the primary analysis set of 492; survival 0.43 (0.31 to 0.59) and 0.44 (0.31 to 0.63). Phase 2 RAINFOL-01 Part C (109 patients): confirmed response 45.9%, five complete responses, median duration 12.1 months, median PFS 9.5 months.",
+   "safety": "RAINFOL-02: consistent with the known profile, no new signals, no figures. Phase 2: low blood counts, fatigue and mild gut effects; serious events in about a third; 5.5% stopped for side effects; no lung inflammation, eye or nerve signal.",
+   "evidenceGaps": "Medians, response rate, FRalpha subgroups and safety figures from RAINFOL-02; the filing date and review type; patent expiry; licensor obligations; how the suit will be decided.",
+   "nextCatalyst": "Full RAINFOL-02 data at a medical meeting and the BLA submission (no date in the releases; \"as soon as possible\" is from call summaries, secondary; my estimate the first half of 2027); an FDA decision about late 2027 on a priority review or early 2028 on a standard one.",
+   "competition": "Elahere (mirvetuximab soravtansine, AbbVie) for FRalpha-high disease; Keytruda with paclitaxel (CPS 1 or more); Lifyorli (relacorilant) with nab-paclitaxel; in Phase 3: torvutatug samrotecan (AstraZeneca, FRalpha, head to head with Elahere), sofetabart mipitecan (Lilly, FRalpha, about 1,080 patients), raludotatug deruxtecan (Daiichi Sankyo and Merck, CDH6). Zymeworks' ZW191 (tracker record ZYME) is in Phase 1.",
+   "categoryName": "Platinum-resistant ovarian cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Elahere (mirvetuximab soravtansine), Lifyorli (relacorilant), Keytruda with paclitaxel, torvutatug samrotecan, sofetabart mipitecan, raludotatug deruxtecan, ZW191.",
+   "risks": [
+    "Full data show a safety problem or a smaller effect in FRalpha-low patients",
+    "AbbVie wins an injunction on the drug-linker",
+    "AstraZeneca's or Lilly's FRalpha ADC arrives with a better profile in 2028 or 2029",
+    "The FDA wants a trial against the newer standards"
+   ],
+   "sources": [
+    {
+     "name": "Genmab company announcement no. 43: RAINFOL-02 topline (Form 6-K exhibit)",
+     "date": "2026.10.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000138/gmab_20261023xex99d1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06619236 (RAINFOL-02)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06619236"
+    },
+    {
+     "name": "Genmab interim report for the first nine months of 2026 (Form 6-K)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm"
+    },
+    {
+     "name": "Genmab 2025 annual report on Form 20-F",
+     "date": "2026.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/gmab-20251231_d2.htm"
+    },
+    {
+     "name": "Clinical Trials Arena: Rina-S RAINFOL-01 Part C data (secondary)",
+     "date": "2026.10.05",
+     "url": "https://www.clinicaltrialsarena.com/news/genmab-rina-s-data-ovarian-cancer/"
+    },
+    {
+     "name": "Quartr summary of the 28 Oct 2026 investor event (secondary)",
+     "date": "2026.10.28",
+     "url": "https://quartr.com/events/genmab-gmab-study-result_3gYME0TJ"
+    },
+    {
+     "name": "Corcept release on the Lifyorli approval (8-K exhibit; platinum-resistant patients a year)",
+     "date": "2026.03.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526123543/d123475dex991.htm"
+    },
+    {
+     "name": "AbbVie full-year 2025 results (Elahere $690M)",
+     "date": "2026.02.04",
+     "url": "https://news.abbvie.com/2026-02-04-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2025-Financial-Results"
+    },
+    {
+     "name": "AbbVie Q3 2026 results (8-K exhibit; Elahere sales)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
+    },
+    {
+     "name": "Managed Healthcare Executive: Elahere accelerated approval and launch price (secondary)",
+     "date": "2022.11.15",
+     "url": "https://www.managedhealthcareexecutive.com/view/fda-grants-accelerated-approval-of-novel-ovarian-cancer-therapy"
+    },
+    {
+     "name": "Moore et al., MIRASOL, N Engl J Med",
+     "date": "2023.12.07",
+     "url": "https://doi.org/10.1056/NEJMoa2309169"
+    },
+    {
+     "name": "OncLive: torvutatug samrotecan across FRalpha levels (secondary)",
+     "date": "2026.10.26",
+     "url": "https://onclive.com/view/torvutatug-samrotecan-elicits-responses-across-fra-expression-levels-in-platinum-resistant"
+    },
+    {
+     "name": "IBTimes: share move and broker notes after LiGeR-HN1, including JPMorgan peak sales (secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.ibtimes.com.au/genmab-shares-rise-cancer-trial-results-1877526"
+    },
+    {
+     "name": "NCI SEER Cancer Stat Facts: ovarian cancer",
+     "date": "2026.12.11",
+     "url": "https://seer.cancer.gov/statfacts/html/ovary.html"
+    }
+   ]
+  },
+  {
+   "id": "rina-s-endometrial",
+   "drug": "rinatabart sesutecan",
+   "brand": "none yet",
+   "codes": "GEN1184",
+   "indication": "Recurrent or advanced endometrial cancer after platinum chemotherapy and a PD-(L)1 drug",
+   "modality": "antibody-drug conjugate",
+   "target": "Folate receptor alpha (FRalpha)",
+   "mechanism": "The same ADC.",
+   "stage": "Phase 3",
+   "stageDetail": "RAINFOL-03 (NCT07166094; about 660 patients; Rina-S against paclitaxel or doxorubicin; primary endpoints PFS and survival) started in November 2025; the registry gives primary completion in August 2029, but management said on the Q3 2026 call that the endpoint is event-driven and a second-line read-out is expected in 2027 (secondary transcript), and that the filing now rests on the Phase 3 rather than on Phase 2. A first-line trial in mismatch-repair-proficient disease (RAINFOL-08) was announced in May 2026 and is not modelled.",
+   "designations": "FDA breakthrough therapy designation (August 2025), recurrent or progressive endometrial cancer after platinum and PD-(L)1.",
+   "rights": "As for the ovarian line.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "The same 50% as the ovarian line.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "My estimate: $450M. US: about 14,450 deaths from uterine cancer a year (SEER 2026); I take about 9,000 women a year starting treatment after platinum and a PD-(L)1 drug. Sacituzumab tirumotecan (Merck and Kelun) is ahead with a survival hazard ratio of 0.68 and an FDA date of 15 Jun 2027; Rina-S would follow about two years later, so I take a 15% share, about 1,350 courses at about $180,000 (shorter time on treatment than in ovarian cancer) = $0.24B; outside the US about $0.15B; later use beyond second line about $0.06B. No published figure for this use; management declined to split its more than $2B.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 5,
+   "loeYear": 2040.0,
+   "loeBasis": "As for the ovarian line: 2040.0, a floor from US exclusivity.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%. Up: breakthrough designation on Phase 2 data, and the same drug has now won a Phase 3 trial with survival benefit in ovarian cancer. Down: the Phase 2 endometrial figures were not given in the files; the comparator is chemotherapy while the standard is moving to sacituzumab tirumotecan; the timing is uncertain (company 2027, registry 2029). Approval 50%; the read-out positive 55%.",
+   "keyTrial": "RAINFOL-03 (NCT07166094): Phase 3, Rina-S every three weeks against paclitaxel or doxorubicin, after platinum and PD-(L)1; about 660 patients; primary endpoints PFS (blinded central review) and survival.",
+   "efficacy": "No Phase 3 data. RAINFOL-01 endometrial cohort B2: initial data at ASCO 2025 (figures not in the files); 64 heavily pretreated patients treated.",
+   "safety": "As for the ovarian line.",
+   "evidenceGaps": "Phase 2 endometrial response figures; the read-out date; the FDA's view of the control.",
+   "nextCatalyst": "RAINFOL-03 read-out (2027 per management on the third-quarter call, secondary; registry primary completion August 2029).",
+   "competition": "Sacituzumab tirumotecan (TroFuse-005: survival 19.0 against 12.1 months, hazard ratio 0.68; FDA date 15 Jun 2027); chemotherapy; lenvatinib with pembrolizumab.",
+   "categoryName": "Endometrial cancer after platinum and PD-(L)1",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Sacituzumab tirumotecan, lenvatinib with pembrolizumab, chemotherapy.",
+   "risks": [
+    "Sacituzumab tirumotecan becomes the standard before Rina-S is approved",
+    "The read-out slips toward the registry date of 2029"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07166094 (RAINFOL-03)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07166094"
+    },
+    {
+     "name": "Genmab interim report for the first nine months of 2026 (Form 6-K)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm"
+    },
+    {
+     "name": "Q3 2026 call transcript (Benzinga via Webull; secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.webull.com/news/15872567609156608"
+    },
+    {
+     "name": "ASCO Post: TroFuse-005, sacituzumab tirumotecan in endometrial cancer",
+     "date": "2026.12.01",
+     "url": "https://ascopost.com/articles/2026/12-december/trofuse-005-sacituzumab-tirumotecan-improves-overall-survival-in-previously-treated-endometrial-cancer/"
+    },
+    {
+     "name": "NCI SEER Cancer Stat Facts: uterine cancer",
+     "date": "2026.12.11",
+     "url": "https://seer.cancer.gov/statfacts/html/corp.html"
+    }
+   ]
+  },
+  {
+   "id": "petosemtamab-1l-head-and-neck",
+   "drug": "petosemtamab",
+   "brand": "none yet",
+   "codes": "MCLA-158",
+   "indication": "First-line recurrent or metastatic head and neck squamous cell cancer with PD-L1 (CPS 1 or more), with pembrolizumab",
+   "modality": "bispecific antibody",
+   "target": "EGFR x LGR5",
+   "mechanism": "Bispecific antibody (Merus Biclonics) that binds EGFR and LGR5, a marker of cancer stem cells, blocks EGFR signalling, breaks down the receptor and has an enhanced ability to recruit immune killer cells. Given intravenously every two weeks; a subcutaneous form is being made with Halozyme.",
+   "stage": "Phase 3",
+   "stageDetail": "LiGeR-HN1 (about 699 patients, open label, petosemtamab with pembrolizumab against pembrolizumab) met both primary endpoints at its first interim analysis on 28 Oct 2026: survival hazard ratio 0.50 (0.37 to 0.67) and response odds ratio 3.17 (2.06 to 4.89), both p<0.0001, regardless of HPV status. No medians, patient numbers analysed, PD-L1 subgroups or safety figures yet. No application filed (stage Phase 3); the company will engage regulators and called priority review too early to discuss. Owned outright since the Merus purchase closed on 12 Dec 2025.",
+   "designations": "FDA breakthrough therapy designations in first line with pembrolizumab (February 2025) and after platinum and PD-1 (May 2024); Fast Track (August 2023).",
+   "rights": "Wholly owned worldwide. What Merus owed others on petosemtamab was not found in the filings read (said so in the finance file). Halozyme collaboration (November 2025) for a subcutaneous form, terms not given.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Wholly owned, Genmab sells. 52%: the tracker's owned oncology lines run from under 30% to 62%, with a median of about 46%; an antibody costs less to make than an ADC (Rina-S 50%), but it is given every two weeks at a high dose (1,500 mg), Genmab would sell in all three regions, and Merus's licensor obligations and the Halozyme terms are not known. At 60% the model value would be $26.33 a share; at 44%, $25.14.",
+   "peakSalesUSDm": 1350,
+   "peakSalesBasis": "My estimate, bottom up, $1.35B in about 2033 if approved. US: deaths in 2026 from oral cavity and pharynx cancer (13,150) and larynx cancer (3,960) are 17,110 (SEER), a proxy for the patients whose disease recurs or spreads; squamous and not nasopharyngeal about 90% (my assumption), about 15,400; treated first line about 70%, about 10,800; CPS 1 or more 85% (KEYNOTE-048), about 9,000 a year. That includes HPV-positive patients, whom the trial also helped. The tracker's BCAX record uses about 9,000 US first-line HPV-negative CPS 1 or more patients; on my build the HPV-negative group would be about 7,300 (about 80% are HPV-negative, Bicara's 10-K), so the BCAX count is about a quarter above mine; I do not change it, and my figure for petosemtamab covers both HPV groups. Share: 50% by about 2033: the first drug to add survival in first line to pembrolizumab, against ficerafusp alfa (HPV-negative only, interim mid-2027) and amivantamab with chemotherapy and pembrolizumab (OrigAMI-5, no result yet). Time on treatment: about 10 months, from the Phase 2 median progression-free survival of 9.0 months with a tail of long responders (median survival 28.2 months). Price: about $21,000 net a month by reference to amivantamab (about $27,000 a month at the Medicare limit for the intravenous dose) and pembrolizumab ($12,517 a three-weekly dose list): about $210,000 a course. US: 4,500 x $210,000 = $0.95B. Outside the US: no file gives patient numbers; head and neck cancer is more common in Europe than in the US, but prices are about half and access slower, so I add about 45% of the US figure, $0.4B. Total $1.35B. Published: management at least $1B of sales in 2029 (all uses) and several billion at peak; JPMorgan $5B (secondary). I am below both because no bispecific has yet launched in head and neck cancer, the trial result is a first interim, and two rivals could follow within about two years. At half this figure ($675M) the model value would be $23.80 a share; at JPMorgan's $5B, $36.18; across the second check's range, $0.6B gives $23.58, its middle figure of $1.45B $26.02 and $3.0B $30.46.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.2,
+   "yearsToPeak": 5,
+   "loeYear": 2040.0,
+   "loeBasis": "The composition-of-matter patent family runs to October 2036 at the earliest before extension (Merus 10-K); twelve years of US reference-product exclusivity from an approval in early 2028 run to early 2040, which is later, so I enter 2040.0. A term extension could take the patent to about 2041; later families (dosing, combinations, formulation) run to 2040 to 2043. Medicare: a price could apply 13 years after approval, about 2041, after this date.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%; the rule after a positive pivotal readout with no safety signal that threatens approval is 85% to 92%. Up: survival, the hardest endpoint, at a hazard ratio of 0.50 with a tight interval, and response as the co-primary endpoint; breakthrough designation; Phase 2 response 63% with median survival 28.2 months. Down, to the bottom of the range: a first interim analysis, where effects often shrink; open label; no PD-L1 subgroups (the company declined to give them), so the FDA could narrow the label; skin toxicity, infusion reactions (38% in Phase 2) and low magnesium to be weighed with full data; one trial; a large biologic made by contract manufacturers that Merus used. 85%. Peers: lines in the tracker with a positive Phase 3 and no filing yet are VRDN's elegrobart (80%), CYTK's aficamten in non-obstructive disease (80%), KOD's Zenkuda (80%), PHVS's deucrictibant XR (82%), CGON's BCG-unresponsive line (82%; rolling application under way), IONS's ulefnersen (85%) and CGON's intermediate-risk line (85%); 85% is the written floor and the top of that group. At 75% the model value would be $25.28 a share and at 95% $26.19; certain approval gives $26.41. Next decisive event: full data at a meeting and the BLA submission, 92%.",
+   "keyTrial": "LiGeR-HN1 (NCT06525220): Phase 3, open label, 1:1; petosemtamab 1,500 mg every two weeks with pembrolizumab against pembrolizumab; first-line recurrent or metastatic HNSCC, PD-L1 CPS 1 or more; co-primary endpoints survival and response by blinded central review; about 699 patients; final analysis registry date January 2028.",
+   "efficacy": "LiGeR-HN1 interim: survival hazard ratio 0.50 (0.37 to 0.67), response odds ratio 3.17 (2.06 to 4.89). Phase 2 first line with pembrolizumab (43 evaluable): response 63%, median PFS 9.0 months, median survival 28.2 months.",
+   "safety": "Phase 2 first line: Grade 3 or worse events 40%, infusion reactions 38%, acne-like rash 44%, rash 40%, low magnesium 22%. LiGeR-HN1: no new signals, no figures.",
+   "evidenceGaps": "Medians, response rates, PD-L1 subgroups and safety from LiGeR-HN1; filing dates and review type; Merus's licensor obligations; first-line patient numbers by region (none in the files).",
+   "nextCatalyst": "Full LiGeR-HN1 data at a medical meeting and a BLA submission (no dates given; my estimate mid-2027); an FDA decision about early 2028 on a priority review.",
+   "competition": "Pembrolizumab alone or with chemotherapy (today's standard); ficerafusp alfa (Bicara, HPV-negative, Phase 2/3, interim mid-2027); amivantamab subcutaneous (approved in later lines 5 Nov 2026, first line in Phase 3); cetuximab with chemotherapy.",
+   "categoryName": "Head and neck squamous cell cancer, first line",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Pembrolizumab, ficerafusp alfa (BCAX), amivantamab (Rybrevant Faspro), cetuximab.",
+   "risks": [
+    "The survival benefit shrinks at the final analysis or the FDA restricts the label by PD-L1 level",
+    "Ficerafusp alfa or amivantamab reach first line within two years",
+    "Skin toxicity limits use in frail patients"
+   ],
+   "sources": [
+    {
+     "name": "Genmab company announcement no. 44: LiGeR-HN1 topline (Form 6-K exhibit)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000140/gmab_20261028xex99d1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06525220 (LiGeR-HN1)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06525220"
+    },
+    {
+     "name": "Merus N.V. 2024 Form 10-K (petosemtamab patents and trial data)",
+     "date": "2025.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651311/000095017025029024/mrus-20241231.htm"
+    },
+    {
+     "name": "BioPharm International: LiGeR-HN1 and the updated Phase 2 data (secondary)",
+     "date": "2026.10.28",
+     "url": "https://www.biopharminternational.com/view/genmab-s-petosemtamab-plus-pembrolizumab-cuts-risk-of-death-by-50-in-phase-3-head-and-neck-cancer-trial"
+    },
+    {
+     "name": "Genmab announcement of the Merus acquisition (Form 6-K exhibit)",
+     "date": "2025.09.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426525000083/gmab_20250929xex99d1.htm"
+    },
+    {
+     "name": "NCI SEER Cancer Stat Facts: oral cavity and pharynx cancer",
+     "date": "2026.12.11",
+     "url": "https://seer.cancer.gov/statfacts/html/oralcav.html"
+    },
+    {
+     "name": "NCI SEER Cancer Stat Facts: laryngeal cancer",
+     "date": "2026.12.11",
+     "url": "https://seer.cancer.gov/statfacts/html/laryn.html"
+    },
+    {
+     "name": "Burtness et al., KEYNOTE-048, Lancet",
+     "date": "2019.11.23",
+     "url": "https://doi.org/10.1016/S0140-6736(19)32591-7"
+    },
+    {
+     "name": "Bicara Therapeutics 2025 Form 10-K (HPV and PD-L1 shares in recurrent or metastatic HNSCC)",
+     "date": "2026.03.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026022010/bcax-20251231.htm"
+    },
+    {
+     "name": "Keytruda list price (Merck financial support page; current as of September 2026)",
+     "date": "2026.12.11",
+     "url": "https://www.keytruda.com/financial-support"
+    },
+    {
+     "name": "IBTimes: share move and broker notes after LiGeR-HN1, including JPMorgan peak sales (secondary)",
+     "date": "2026.10.29",
+     "url": "https://www.ibtimes.com.au/genmab-shares-rise-cancer-trial-results-1877526"
+    }
+   ]
+  },
+  {
+   "id": "petosemtamab-2l-head-and-neck",
+   "drug": "petosemtamab",
+   "brand": "none yet",
+   "codes": "MCLA-158",
+   "indication": "Recurrent or metastatic head and neck squamous cell cancer after platinum and a PD-1 drug, as monotherapy",
+   "modality": "bispecific antibody",
+   "target": "EGFR x LGR5",
+   "mechanism": "The same antibody, alone.",
+   "stage": "Phase 3",
+   "stageDetail": "LiGeR-HN2 (NCT06496178; 621 patients; petosemtamab against the investigator's choice of single-agent therapy; primary endpoint survival) is fully enrolled; the company expects the result in the first quarter of 2027 (secondary transcript); the registry gives primary completion in February 2028, so a read-out in early 2027 would be an interim analysis.",
+   "designations": "FDA breakthrough therapy designation after platinum and anti-PD-1 (May 2024); Fast Track (August 2023).",
+   "rights": "As for the first-line line.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "The same 52% as the first-line line.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate: $200M. US patients reaching a second line are about 60% of first-line patients, about 6,000 a year; those not already given petosemtamab first line fall to about 55% at peak (the first-line line's 50% share less some who stop early), about 3,300; a 35% share against amivantamab (approved 5 Nov 2026, response 42% in HPV-unrelated disease) and chemotherapy or cetuximab, about 1,150 patients, at about five months on treatment (Phase 2 median PFS 4.9 months) and about $105,000 a course = $0.12B; outside the US about $0.06B; plus some HPV-associated and third-line use. No patient is counted in both lines: this line counts only patients not given the drug first line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 4,
+   "loeYear": 2040.0,
+   "loeBasis": "As for the first-line line: 2040.0.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%. Up: breakthrough designation in this use; Phase 2 monotherapy response 37% with median survival 11.4 to 11.5 months; the drug has won survival in first line. Down: survival against active single agents is a harder bar than response; the response rate in HPV-associated disease was 13%; amivantamab was approved here on 5 Nov 2026, which raises the bar for a later label. Read-out positive 60%; approval 55%.",
+   "keyTrial": "LiGeR-HN2 (NCT06496178): Phase 3, petosemtamab against investigator's choice monotherapy, second and third line, 621 patients, primary endpoint survival.",
+   "efficacy": "Phase 2 monotherapy after platinum and PD-1: response 37.2% (23.0% to 53.3%), median survival 11.5 months; Merus 10-K: response 13% in HPV-associated cancers, median PFS 4.9 months.",
+   "safety": "As for the first-line line.",
+   "evidenceGaps": "The comparator mix; whether the FDA would accept a monotherapy label after amivantamab's.",
+   "nextCatalyst": "LiGeR-HN2 topline (first quarter of 2027, guided on calls, secondary; an interim analysis if so, as the registry's primary completion is February 2028).",
+   "competition": "Amivantamab subcutaneous (Rybrevant Faspro, accelerated approval 5 Nov 2026; Genmab receives a royalty on it), cetuximab, methotrexate, docetaxel.",
+   "categoryName": "Head and neck squamous cell cancer, later lines",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Amivantamab (Rybrevant Faspro), cetuximab, docetaxel, methotrexate.",
+   "risks": [
+    "The trial misses survival against active comparators",
+    "Use in first line leaves few patients for this line"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06496178 (LiGeR-HN2)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06496178"
+    },
+    {
+     "name": "Merus N.V. 2024 Form 10-K (petosemtamab patents and trial data)",
+     "date": "2025.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651311/000095017025029024/mrus-20241231.htm"
+    },
+    {
+     "name": "ASCO Post: accelerated approval of subcutaneous amivantamab in previously treated HNSCC",
+     "date": "2026.11.06",
+     "url": "https://ascopost.com/news/november-2026/fda-grants-accelerated-approval-to-amivantamab-and-hyaluronidase-for-previously-treated-hnscc/"
+    },
+    {
+     "name": "Q3 2026 call transcript (Benzinga via Webull; secondary)",
+     "date": "2026.11.05",
+     "url": "https://www.webull.com/news/15872567609156608"
+    },
+    {
+     "name": "Quartr summary of the 28 Oct 2026 investor event (secondary)",
+     "date": "2026.10.28",
+     "url": "https://quartr.com/events/genmab-gmab-study-result_3gYME0TJ"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Genmab interim report for the first nine months of 2026 (Form 6-K)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000146/genmabinterimreportq32026.htm"
+  },
+  {
+   "name": "Genmab interim report for the first half of 2026 (Form 6-K)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000108/gmab-20260630.htm"
+  },
+  {
+   "name": "Genmab interim report for the first quarter of 2026 (Form 6-K)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000076/genmabinterimreportq12026.htm"
+  },
+  {
+   "name": "Genmab 2025 annual report on Form 20-F",
+   "date": "2026.02.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/gmab-20251231_d2.htm"
+  },
+  {
+   "name": "Genmab 2025 Form 20-F, note on collaborations and royalty terms (R11)",
+   "date": "2026.02.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/R11.htm"
+  },
+  {
+   "name": "Genmab release: 2025 annual report and 2026 guidance",
+   "date": "2026.02.17",
+   "url": "https://www.globenewswire.com/news-release/2026/02/17/3239535/0/en/Genmab-Publishes-2025-Annual-Report.html"
+  },
+  {
+   "name": "Genmab company announcement no. 43: RAINFOL-02 topline (Form 6-K exhibit)",
+   "date": "2026.10.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000138/gmab_20261023xex99d1.htm"
+  },
+  {
+   "name": "Genmab company announcement no. 44: LiGeR-HN1 topline (Form 6-K exhibit)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000140/gmab_20261028xex99d1.htm"
+  },
+  {
+   "name": "Genmab company announcement no. 40: EPCORE DLBCL-2 topline (Form 6-K exhibit)",
+   "date": "2026.10.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000132/gmab_20261015xex99d1.htm"
+  },
+  {
+   "name": "Genmab company announcement no. 01: EPCORE DLBCL-1 topline (Form 6-K exhibit)",
+   "date": "2026.01.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000002/gmab_20260116xex99d1.htm"
+  },
+  {
+   "name": "Genmab company announcement no. 55: epcoritamab regulatory timeline update (Form 6-K exhibit)",
+   "date": "2026.12.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204xex99d1.htm"
+  },
+  {
+   "name": "Genmab announcement of the Merus acquisition (Form 6-K exhibit)",
+   "date": "2025.09.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426525000083/gmab_20250929xex99d1.htm"
+  },
+  {
+   "name": "Genmab company announcement no. 54: Merus tender completed (Form 6-K exhibit)",
+   "date": "2025.12.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426525000110/gmab_20251212xex991.htm"
+  },
+  {
+   "name": "Merus N.V. 2024 Form 10-K (petosemtamab patents and trial data)",
+   "date": "2025.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651311/000095017025029024/mrus-20241231.htm"
+  },
+  {
+   "name": "Genmab warrant capital increase of 10 Nov 2026 (Form 6-K exhibit)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000148/gmab_20261110xex99d1.htm"
+  },
+  {
+   "name": "Genmab warrant capital increase of 1 Dec 2026 (Form 6-K exhibit)",
+   "date": "2026.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000167/gmab_20261201xex99d1x1.htm"
+  },
+  {
+   "name": "Genmab debt investor page (tranches, maturities, ratings; undated, read 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://genmab.gcs-web.com/da/node/49571"
+  },
+  {
+   "name": "European Central Bank euro foreign exchange reference rates (USD 1.0820, DKK 7.4751 per euro)",
+   "date": "2026.12.11",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  {
+   "name": "Johnson & Johnson 2025 Form 10-K (Darzalex sales, Genmab patents)",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm"
+  },
+  {
+   "name": "Johnson & Johnson Q3 2026 sales supplement (8-K exhibit 99.2)",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm"
+  },
+  {
+   "name": "Johnson & Johnson Q4 and full-year 2025 sales supplement (8-K exhibit 99.2)",
+   "date": "2026.01.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000002/a2025q4exhibit992.htm"
+  },
+  {
+   "name": "Johnson & Johnson release on its 2026 to 2032 outlook (8-K)",
+   "date": "2026.12.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm"
+  },
+  {
+   "name": "Novartis Q3 2026 results (Form 6-K exhibit)",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm"
+  },
+  {
+   "name": "Novartis 2025 Form 20-F (Kesimpta exclusivity)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm"
+  },
+  {
+   "name": "Kesimpta cost information (WAC per dose)",
+   "date": "2026.12.11",
+   "url": "https://www.kesimpta.com/savings-and-support/cost-information"
+  },
+  {
+   "name": "Amgen 2025 Form 10-K (Tepezza patents and exclusivity)",
+   "date": "2026.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+  },
+  {
+   "name": "Amgen Q3 2026 earnings release (8-K)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm"
+  },
+  {
+   "name": "Viridian Q3 2026 results (BioSpace copy of the release; secondary)",
+   "date": "2026.11.04",
+   "url": "https://biospace.com/press-releases/viridian-therapeutics-reports-third-quarter-2026-financial-results-and-highlights-recent-business-progress"
+  },
+  {
+   "name": "Roche nine-month 2026 sales release (Ocrevus, fenebrutinib, Columvi)",
+   "date": "2026.10.22",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-10-22"
+  },
+  {
+   "name": "TG Therapeutics Q3 2026 results (8-K exhibit)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001001316/000162828026071870/q3-26earningsprxexx991.htm"
+  },
+  {
+   "name": "CMS: drugs selected for the third cycle of Medicare price negotiation",
+   "date": "2026.01.27",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-selection-drugs-third-cycle-medicare-drug-price-negotiation-program-including-first"
+  },
+  {
+   "name": "Milliman: key takeaways from the third Medicare negotiation cycle (secondary)",
+   "date": "2026.02.20",
+   "url": "https://www.milliman.com/fr-FR/insight/key-takeaways-third-medicare-drug-price-negotiation"
+  },
+  {
+   "name": "Managed Healthcare Executive: orphan-drug exclusion and Darzalex (secondary)",
+   "date": "2025.11.25",
+   "url": "https://www.managedhealthcareexecutive.com/view/orphan-drug-loophole-shields-blockbuster-drugs-from-price-negotiations"
+  },
+  {
+   "name": "FDA oncology and haematologic approval notifications (2025 to 2026)",
+   "date": "2026.12.11",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06952478 (Celltrion CT-P44, subcutaneous daratumumab biosimilar)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06952478"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06895512 (Henlius HLX15 intravenous daratumumab biosimilar)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06895512"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06619236 (RAINFOL-02)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06619236"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07166094 (RAINFOL-03)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07166094"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06525220 (LiGeR-HN1)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06525220"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06496178 (LiGeR-HN2)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06496178"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05578976 (EPCORE DLBCL-2)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT05578976"
+  },
+  {
+   "name": "AbbVie Q3 2026 results (8-K exhibit; Elahere sales)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
+  },
+  {
+   "name": "AbbVie full-year 2025 results (Elahere $690M)",
+   "date": "2026.02.04",
+   "url": "https://news.abbvie.com/2026-02-04-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2025-Financial-Results"
+  },
+  {
+   "name": "Corcept release on the Lifyorli approval (8-K exhibit; platinum-resistant patients a year)",
+   "date": "2026.03.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526123543/d123475dex991.htm"
+  },
+  {
+   "name": "Managed Healthcare Executive: Elahere accelerated approval and launch price (secondary)",
+   "date": "2022.11.15",
+   "url": "https://www.managedhealthcareexecutive.com/view/fda-grants-accelerated-approval-of-novel-ovarian-cancer-therapy"
+  },
+  {
+   "name": "Moore et al., MIRASOL, N Engl J Med",
+   "date": "2023.12.07",
+   "url": "https://doi.org/10.1056/NEJMoa2309169"
+  },
+  {
+   "name": "NCI SEER Cancer Stat Facts: ovarian cancer",
+   "date": "2026.12.11",
+   "url": "https://seer.cancer.gov/statfacts/html/ovary.html"
+  },
+  {
+   "name": "NCI SEER Cancer Stat Facts: uterine cancer",
+   "date": "2026.12.11",
+   "url": "https://seer.cancer.gov/statfacts/html/corp.html"
+  },
+  {
+   "name": "NCI SEER Cancer Stat Facts: oral cavity and pharynx cancer",
+   "date": "2026.12.11",
+   "url": "https://seer.cancer.gov/statfacts/html/oralcav.html"
+  },
+  {
+   "name": "NCI SEER Cancer Stat Facts: laryngeal cancer",
+   "date": "2026.12.11",
+   "url": "https://seer.cancer.gov/statfacts/html/laryn.html"
+  },
+  {
+   "name": "Burtness et al., KEYNOTE-048, Lancet",
+   "date": "2019.11.23",
+   "url": "https://doi.org/10.1016/S0140-6736(19)32591-7"
+  },
+  {
+   "name": "Bicara Therapeutics 2025 Form 10-K (HPV and PD-L1 shares in recurrent or metastatic HNSCC)",
+   "date": "2026.03.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/2023658/000162828026022010/bcax-20251231.htm"
+  },
+  {
+   "name": "Keytruda list price (Merck financial support page; current as of September 2026)",
+   "date": "2026.12.11",
+   "url": "https://www.keytruda.com/financial-support"
+  },
+  {
+   "name": "ASCO Post: accelerated approval of subcutaneous amivantamab in previously treated HNSCC",
+   "date": "2026.11.06",
+   "url": "https://ascopost.com/news/november-2026/fda-grants-accelerated-approval-to-amivantamab-and-hyaluronidase-for-previously-treated-hnscc/"
+  },
+  {
+   "name": "ASCO Post: TroFuse-005, sacituzumab tirumotecan in endometrial cancer",
+   "date": "2026.12.01",
+   "url": "https://ascopost.com/articles/2026/12-december/trofuse-005-sacituzumab-tirumotecan-improves-overall-survival-in-previously-treated-endometrial-cancer/"
+  },
+  {
+   "name": "OncLive: torvutatug samrotecan across FRalpha levels (secondary)",
+   "date": "2026.10.26",
+   "url": "https://onclive.com/view/torvutatug-samrotecan-elicits-responses-across-fra-expression-levels-in-platinum-resistant"
+  },
+  {
+   "name": "IBTimes: share move and broker notes after LiGeR-HN1, including JPMorgan peak sales (secondary)",
+   "date": "2026.10.29",
+   "url": "https://www.ibtimes.com.au/genmab-shares-rise-cancer-trial-results-1877526"
+  },
+  {
+   "name": "stockanalysis.com: Genmab analyst forecasts and price targets (secondary)",
+   "date": "2026.12.07",
+   "url": "https://stockanalysis.com/stocks/gmab/forecast/"
+  },
+  {
+   "name": "Q3 2026 earnings call transcript (Nasdaq; secondary)",
+   "date": "2026.11.05",
+   "url": "https://www.nasdaq.com/articles/genmab-gmab-q3-2026-earnings-call-transcript"
+  },
+  {
+   "name": "Q3 2026 call transcript (Benzinga via Webull; secondary)",
+   "date": "2026.11.05",
+   "url": "https://www.webull.com/news/15872567609156608"
+  },
+  {
+   "name": "Investing.com summary of Genmab at the Citi healthcare conference (secondary)",
+   "date": "2026.12.02",
+   "url": "https://uk.investing.com/news/stock-market-news/genmab-at-citi-healthcare-conference-three-drug-wins-reshape-outlook-93CH-5014292"
+  },
+  {
+   "name": "Quartr summary of the 28 Oct 2026 investor event (secondary)",
+   "date": "2026.10.28",
+   "url": "https://quartr.com/events/genmab-gmab-study-result_3gYME0TJ"
+  },
+  {
+   "name": "BioPharm International: LiGeR-HN1 and the updated Phase 2 data (secondary)",
+   "date": "2026.10.28",
+   "url": "https://www.biopharminternational.com/view/genmab-s-petosemtamab-plus-pembrolizumab-cuts-risk-of-death-by-50-in-phase-3-head-and-neck-cancer-trial"
+  },
+  {
+   "name": "Clinical Trials Arena: Rina-S RAINFOL-01 Part C data (secondary)",
+   "date": "2026.10.05",
+   "url": "https://www.clinicaltrialsarena.com/news/genmab-rina-s-data-ovarian-cancer/"
+  },
+  {
+   "name": "buyandbill.com: Medicare payment limits for Epkinly and other medicines (secondary copy of the CMS ASP file)",
+   "date": "2026.12.11",
+   "url": "https://buyandbill.com/epkinly-j9321/"
+  },
+  {
+   "name": "Investing.com: Bernstein on the Darzalex royalty (secondary)",
+   "date": "2025.04.01",
+   "url": "https://ng.investing.com/news/stock-market-news/genmab-downgraded-by-bernstein-amid-darzalex-concerns-1842976"
+  },
+  {
+   "name": "Pharmaceutical Technology: J&J oncology strategy and GlobalData consensus for Rybrevant (secondary)",
+   "date": "2026.01.13",
+   "url": "https://www.pharmaceutical-technology.com/?p=377257"
+  },
+  {
+   "name": "Merus deal call transcript (SC TO-C exhibit)",
+   "date": "2025.09.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001651311/000094787125000868/ss5386579_exa5d.htm"
+  },
+  {
+   "name": "Google Patents, US 7,829,673 B2, Genmab (antibodies against CD38; expires 6 May 2029 on the page; a database, not a legal record)",
+   "date": "2026.12.11",
+   "url": "https://patents.google.com/patent/US7829673B2/en"
+  },
+  {
+   "name": "Google Patents, US 9,040,050 B2, Genmab (combination treatment of CD38-expressing tumours; adjusted expiration 25 Sep 2029 on the page)",
+   "date": "2026.12.11",
+   "url": "https://patents.google.com/patent/US9040050B2/en"
+  },
+  {
+   "name": "Federal Register, 20 Feb 2018: determination of the regulatory review period for Darzalex (US 7,829,673; read by the commercial checker)",
+   "date": "2018.02.20",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2018-02-20/html/2018-03342.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04628494 (EPCORE DLBCL-1): survival the primary endpoint in the US and China, dual with progression-free survival elsewhere",
+   "date": "2026.12.12",
+   "url": "https://clinicaltrials.gov/study/NCT04628494"
+  },
+  {
+   "name": "European Central Bank, euro reference rates for the last 90 days (1.1551 dollars on 14 Sep 2026, 1.0820 on 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
+  }
+ ],
+ "researchNotes": "Researched on request on 11 Dec 2026 from four fact files (finances and corporate position; drugs, trials, patents and the calendar; the market for the medicines on sale and their royalties; the market for the late-stage and earlier drugs) compiled that day from SEC filings (Genmab's 20-F and interim reports, and the filings of Johnson & Johnson, Novartis, Amgen, AbbVie, Merus and Bicara), company releases, ClinicalTrials.gov, FDA and CMS pages, SEER and journal papers. Call transcripts, conference summaries, trade press and broker figures are secondary and are marked so in the source list. Model check (engine run on these inputs, valuation date 2026.9, discount rate 9% for a profitable company, tax 21%; all per ADS on 643.74M diluted ADSs): Darzalex US $6,995M, Darzalex outside the US $5,089M, Kesimpta $2,667M, Tepezza $423M, Rybrevant $925M, Tecvayli and Talvey $1,087M, epcoritamab approved uses $1,573M, epcoritamab first-line DLBCL $460M, Rina-S ovarian $3,455M, Rina-S endometrial $287M, petosemtamab first line $2,394M, petosemtamab later lines $217M; lines $25,572M; less the royalty after the end of five terms $5,749M; less net debt $3,258M (cash $1,954M, debt $5,212M) = equity $16,564M; $25.73 per ADS (-54% against $55.74). After costs $12.86 (-77%); stress test $12.79 (-77%); stress test after costs -$0.08 (-100%). What the market pays: market value $34.4B plus net debt $3.26B = $37.7B for the business. Against that the model gives the medicines already on sale $13,010M (the seven approved lines, $18,759M, less the $5,749M adjustment), Rina-S and petosemtamab $6,353M (four lines), first-line epcoritamab $460M: $19,823M in all before overhead, and $11,537M after the $8,286M present value of the costs the lines leave out. The market is paying about $17.9B more than the lines are worth. Stress test: nothing is dropped, because no line is earlier than Phase 3 (development dropped $0). It cuts the odds of the five unapproved lines by a third and the commercial value of all twelve lines by a quarter; cash, debt and the adjustment for royalties after their terms are left as they are. What is left: lines worth $17,243M, equity $8,235M, $12.79 a share, and -$0.08 after costs. The read was already the cautious one, so the stress test does not change it; it shows that after the same costs nothing is left for shareholders on the tracker's rules. The stress test does not cut otherAssetsUSDm: it cuts the five royalty lines by a quarter but takes the adjustment for their tails off in full; with the adjustment cut by the same quarter ($1,437M, $2.23 a share) the stress test would be about $15.0, and about $2.2 after costs (arithmetic on the engine's output, not an engine figure). Darzalex royalty by year (my arithmetic; tiers on the worldwide sales still paying, scaled by 0.87; engine sales path; US paid to mid-2029, outside the US to the start of 2031): 2026: US sales $10,112M and outside $6,844M at the Q3 run-rate, tier rate x 0.87 = 16.62%, royalty US $1,680M and outside $1,137M (the lines as entered: $1,689M and $1,129M). 2027: $10,990M and $7,025M, 16.66%, $1,831M and $1,171M (lines: $1,835M and $1,159M). 2028: $12,622M and $7,422M, 16.74%, $2,113M and $1,242M (lines: $2,108M and $1,225M). 2029: US half a year, $6,750M, and outside $7,819M, 16.49%, $1,113M and $1,289M (lines: $1,127M and $1,290M). 2030: outside only, $8,000M, 15.74%, $1,259M (line: $1,320M). 2031 on: nothing. Present value after tax: tier by tier $3,663M US and $3,366M outside; the lines as entered $3,672M and $3,381M, so the single rates (16.7% and 16.5%) overstate the tier arithmetic by $24M in all. Genmab's own guidance for 2026 (about $2.83B on $16.5B to $16.9B) is a little above the 2026 row because the rate climbs through the year and Q4 sales are higher than the Q3 run-rate used here. Royalty after the term: five lines end on a date; the engine would let each fade for six years, so $5,749M is taken off in otherAssetsUSDm (item by item, with the years, in otherAssetsNote). Without it the value is $34.66. Johnson & Johnson goes on selling Darzalex Faspro in the US after mid-2029, but Genmab is not paid on it. Sensitivities (engine, one input changed at a time unless stated, all per ADS; base $25.73, after costs $12.86; the adjustment for royalties after their terms is recomputed wherever a Darzalex, Tepezza, Rybrevant or Tecvayli and Talvey input moves): discount rate 10.5%: $23.73 (after costs $11.20); 8%: $27.21; 7%: $28.83; 6%: $30.59 (the rate is fixed by the tracker; given for scale only). Darzalex sales 10% higher on both lines: $26.83; 10% lower: $24.64. Darzalex royalty ending a year earlier on both lines: $22.31; a year later: $28.94 (the adjustment moves with it); the US line alone a year earlier: $23.50; the US line to 6 May 2029 (2029.35): $25.40 ($12.53 after costs); to 25 Sep 2029 (2029.73): $26.24 ($13.37); the line outside the US to mid-2030: $25.14; to mid-2031: $26.28. Darzalex peaks: outside the US at the first draft's $8.6B $25.97 and at $7.4B $25.49; US at $12.8B $25.55 and at $14.5B $26.00. Darzalex rates of 16.4% and 16.2%: $25.53; of 17.0% and 16.8%: $25.93. Rybrevant and Tecvayli and Talvey ending at their ten-year floors (2031.4 and 2032.8): $25.28; both at 2035.0: $26.35. Kesimpta at 8% kept: $25.27; Kesimpta peak $6.5B: $25.31; $8.5B: $26.16. Rina-S ovarian certain to be approved: $26.70; Rina-S failing (both uses): $19.63. Petosemtamab first line certain: $26.41; petosemtamab failing (both lines): $21.49. Every unapproved line certain: $28.72 ($15.85 after costs). Rina-S peak at half my figure ($975M): $22.99; at management's more than $2B for all uses, $2.0B: $25.87; at JPMorgan's $4B: $31.50; across the second check's range, $1.0B $23.06, $1.45B $24.32, $1.8B $25.31, $2.15B $26.29, $3.0B $28.69. Petosemtamab first-line peak at half ($675M): $23.80; at JPMorgan's $5B: $36.18 (management gives at least $1B in 2029 and several billion at peak, without a single figure); $0.6B $23.58, $1.45B $26.02, $3.0B $30.46. First-line epcoritamab at $1.2B: $25.89; at JPMorgan's $2.5B: $26.89; at 55% odds and a launch in 2029.0: $25.55; at 85% and 2028.0: $26.04. The three pipeline peaks at the second check's middle figures ($1.8B, $1.45B and $1.2B, against $1.95B, $1.35B and $1.0B): $25.75. The three JPMorgan peaks together ($4B, $5B and $2.5B): $43.11 ($30.24 after costs); with every approval certain as well: $49.58 ($36.71). Approval 10 points higher or lower: Rina-S $26.38 or $25.09; petosemtamab $26.19 (95%) or $25.28; both large lines at 82%: $25.40; at 90%: $26.28. Launch a year later: Rina-S $25.03; petosemtamab $25.24; both half a year earlier: $26.49; half a year later: $25.23. Margin 8 points higher or lower: Rina-S $26.61 or $24.85; petosemtamab $26.33 or $25.14; the four owned lines at 60%: $27.60; at 45%: $24.55. Exclusivity two years shorter on Rina-S and petosemtamab (all four lines): $24.63. Tax at 22% instead of 21% (the adjustment scaled by 0.78/0.79): $25.33. Leases of $206M counted as debt: $25.41. Each line at zero (the adjustment for that line goes with it): Darzalex US $20.03, outside the US $20.48, Kesimpta $21.59, Tepezza $25.31, Rybrevant $24.73, Tecvayli and Talvey $24.49, epcoritamab approved $23.29, epcoritamab first line $25.02, Rina-S ovarian $20.36, Rina-S endometrial $25.29, petosemtamab first line $22.01, petosemtamab later lines $25.40. Every input at the high end of the second check's ranges at once (every peak, rate, margin, launch date, end date and probability): $50.42 ($37.55 after costs); with every approval certain as well: $55.38 ($42.50); with the four uses without a line (below) at their high end instead: $62.30 ($49.43); all three together: $79.71 ($66.84). So with every input at its high end and every approval certain the model value is still just under the price ($55.38 against $55.74); it passes the price before costs only when the uses with no line are added at their high end as well, and after costs only with all three at once. Break-even: the model value equals $55.74 at Rina-S ovarian peak sales of about $12.6B, 6.5 times my figure (after costs $17.2B, 8.8 times), or petosemtamab first-line peak sales of about $11.8B, 8.8 times (after costs $16.3B, 12.1 times); the largest line, Darzalex US, cannot close the gap on its own: its whole sales path would have to be 6.3 times my figure (8.5 times after costs), because the royalty stops in 2029. The mean analyst target of $66.05 needs about $16.3B of Rina-S ovarian peak sales or $15.4B of petosemtamab first-line peak sales, other inputs unchanged. Double counting, and how it is avoided: patients: the two petosemtamab lines are split by line of treatment and the later-line line counts only patients not given the drug first line; the two Rina-S lines are different cancers; first-line epcoritamab is its own line and the approved line's peak was held at $1.4B to allow for fewer relapsed patients if first-line use succeeds. Risk: each line's chance of failure is in its probability only; peaks are sales if approved. The AbbVie suit is about 2 points off Rina-S approval and nothing else. The relapsed DLBCL combination (DLBCL-4) is weighted inside the approved epcoritamab peak and has no line of its own. Revenue: Tivdak is neither a line nor an other asset; its revenue sits in the cost estimate, where it offsets cost. Royalty lines are net of what Genmab owes onward (Medarex on Kesimpta and Rybrevant; a Medarex royalty on epcoritamab is not confirmed in the 20-F note read, and the 1.5 points taken off the epcoritamab lines for it are an assumption on the cautious side), so the cost estimate gives Kesimpta a 10% cost of sales and the others none. Debt is taken off at principal once and its interest is not charged again. Rival records with other market figures: BCAX (ficerafusp alfa) uses about 9,000 US first-line HPV-negative PD-L1-positive head and neck patients a year; my build gives about 9,000 for both HPV groups and about 7,300 HPV-negative, so its count is about a quarter above mine; I leave it unchanged and note it. VRDN gives veligrotug $1.2B of peak sales, about 55% to 60% of a Tepezza market of about $2.1B; my Tepezza line falls to $1.9B by 2028, consistent with Lumvoa's first quarter. TGTX models Briumvi, a Kesimpta rival; my Kesimpta peak of $7.5B does not depend on its figure. ZYME notes the Rina-S Phase 3 result; it does not model the drug. Choices that follow the tracker's conventions: royalty lines at the rate kept; hard stops taken off in other assets as in the ALNY record; stock compensation counted as a cost; tax losses not valued; Tivdak, the early programmes and the partner Phase 3 drugs not given lines. Two further conventions (second check's arithmetic, not engine outputs; neither changes an input): the charge for costs is taken before tax although the lines' profit is taxed at 21% before those costs, so for a company that pays tax the relief would be up to 21% of $8,285M, about $2.70 a share, as for every profitable record; and the cost of the trials in uses that have no line is inside the charge, while those uses carry no value. Other drugs, without a line: petosemtamab in colorectal cancer (LiGeR-CRC1, first-line left-sided, and LiGeR-CRC2, second line, started August and September 2026, registry completion 2029; Phase 2 response 75% first line and 67% second line in 79 patients, short follow-up; an Incyte collaboration with a KRAS G12D inhibitor; no patient numbers found), not given a line because the read-outs fall after the window and the data are early. Their size, as an illustration and not an input: four made-up lines for petosemtamab in first- and second-line colorectal cancer and Rina-S in platinum-sensitive ovarian cancer and first-line maintenance, on the second check's own guesses (odds 25% to 50%, launches 2030 to 2032, peaks $0.25B to $3.0B), would add about $1.5 to $9 a share ($27.20, $29.53 and $34.74 against $25.73); no lines were added, because the market file found no patient numbers for these uses; acasunlimab, discontinued in Q4 2025; the Phase 1 programmes GEN1059 (with BioNTech), GEN3018, GEN1079, GEN1106 and GEN1119 (targets not disclosed for most); Rina-S trials in other cancers (RAINFOL-04, -05, -07, -08, -10). Partner drugs on Genmab technology in Phase 3 or review: denecimig (Novo Nordisk), amlenetug (Lundbeck), INCA33890 (Incyte); terms not found. Disagreements and gaps, cautious reading taken: the effective Darzalex reduction ratio is falling (90.0% to 88.3% of the tier figure in a year) and I use 87%; the rates of the Medarex royalties and the split of the $141M of other royalties are not disclosed (my split reproduces the total); neither filing gives the month the US Darzalex patents end; two Genmab families show 6 May 2029 and 25 Sep 2029 on Google Patents, a database rather than a legal record (mid-2029 used, between them); the Rina-S composition patent was not found (the 12-year US exclusivity is a floor); one call transcript renders the adjusted operating profit range differently from the filed report (the filed figure is used). Not found, and it matters: medians, subgroups and safety from RAINFOL-02 and LiGeR-HN1; filing dates and review types; what Merus owed others on petosemtamab; licensor obligations on Rina-S; the split of the $2.7B of contingent milestones; the denecimig royalty; Darzalex sales by country outside the US. Second check, 11 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a reviewer in Fable decided between their proposals. Changes: peak sales of Darzalex outside the US cut from $8.6B to $8.0B, because sales have been flat for three quarters, growth at constant currency slowed from 14.0% to 8.5% and the euro has fallen about 6% since mid-September; the adjustment for royalties after their terms follows it, from -$5,877M to -$5,749M (the line outside the US $1,836M to $1,708M; nothing else in it moves); the charge for costs runs to the start of 2031 (2031.0), when the Darzalex royalty has ended everywhere as modelled, in place of mid-2029, because the largest drug sits on two lines and the later date is the cautious reading, as at Harmony and Amarin; on the unchanged $3,200M cost base it is $2,399M a year in place of $2,277M. Corrected: no result by folate receptor level has been released (the release's wording described who was enrolled), and the primary analysis set of 492 is the group Elahere's label does not serve; RAINFOL-02's control is a similar single-agent chemotherapy control to MIRASOL's, not the same one; the Rina-S filing and launch dates and the read-out dates of RAINFOL-03 and LiGeR-HN2 come from call summaries, and an early LiGeR-HN2 read-out would be an interim analysis; EPCORE DLBCL-1 missed its primary endpoint for the US, survival; the registry already lists progression-free survival by an independent review committee as the primary endpoint of EPCORE DLBCL-2; a Medarex royalty on epcoritamab is not confirmed and the $1.06B of AbbVie milestones covers epcoritamab and one other antibody; the four late-stage lines in the key debate are five; exclusivity to about 2040 for Rina-S is an assumed floor; the two US Darzalex patent dates are now given; Johnson & Johnson's more than $15B does not bound the peak; the growth rates outside the US mixed reported and constant-currency figures; the tracker's owned oncology margins run from under 30% to 62%, not 42% to 55%; the peers for an 85% approval chance are now lines with a positive Phase 3 and no filing; the price moves in the status note and the rise since September were overstated; the trap-risk figure for the US royalty ending a year earlier was for both lines, and the fourth-quarter cost rate was set against a base on a different footing; the cash schedule understated the scheduled debt repayments. Both checkers and the reviewer kept the read (Not cheap on closer look) and both grades (Short-lived; Proven in a controlled trial). The review found that the gap to the price rests on what the rules do not count and not on an input error: with every approval certain the value is $28.72, and the value after costs equals the price only at about $17.2B of peak sales for Rina-S in ovarian cancer or about $16.3B for petosemtamab in first line (about $12.6B and $11.8B for the model value alone). The first draft's values were $25.97 a share, $17.73 after costs, $12.92 under the stress test and $4.69 under the stress test after costs; the final ones are $25.73, $12.86, $12.79 and -$0.08. The longer charge makes most of the difference after costs. Not taken: the odds checker's cost base of $3,700M, halfway to the fourth-quarter rate, because the rule and the other records use reported or guided figures, not a rate for a quarter not yet reported ($10.10 after costs); ending the charge at mid-2029, when the largest single line ends ($17.49 after costs), or after the full five years, to 2031.9 ($10.32); the commercial checker's US Darzalex peak of $12.8B, a judgment without a source when the reviewer's own path matches the line ($25.55); the US royalty ending on 6 May 2029, because a second Genmab patent runs to 25 Sep 2029 ($25.40); odds of 82% on both large pipeline lines, below the written floor of 85% after a positive pivotal read-out ($25.40). New since the draft: nothing was filed after the 6-K of 4 Dec 2026 (SEC filing list, read on 11 and 12 Dec 2026); on 2 Dec 2026 the company reported sales of 18,093 shares by three executives and two board members (company announcement 54, read by the odds checker). Checked again at the primary source on 12 Dec 2026, when the changes were applied: the RAINFOL-02 release of 23 Oct 2026 (hazard ratios 0.29 and 0.43 in 584 patients and 0.33 and 0.44 in the primary analysis set of 492, how that set is defined, a control that allows gemcitabine, no result by receptor level and no filing date); the registry's primary endpoints of LiGeR-HN1 (survival; response by blinded independent central review), EPCORE DLBCL-1 (survival in the US and China, dual with progression-free survival elsewhere) and EPCORE DLBCL-2 (progression-free survival by an independent review committee); the two US patent dates on Google Patents (6 May 2029 and 25 Sep 2029) and the 20-F's royalty term (13 years from first sale or the last relevant Genmab patent, whichever is later; Medarex royalties named for Kesimpta and Rybrevant only); Darzalex sales outside the US in Johnson & Johnson's third-quarter supplement ($1,711M, 8.0% reported and 8.5% at constant currency; $5,239M in nine months, the sum of the three quarters); the third-quarter interim report (adjusted operating expense guidance $2,810M to $2,950M, $1,896M in nine months, cash $1,860M, $318M of borrowings due within a year); and the announcement of 4 Dec 2026 on first-line epcoritamab (an extra independent assessment of existing data, a delay, no new date). All held. Not re-checked: what the FDA questioned in the first-line lymphoma data; whether US patent 9,040,050 counts under the Darzalex licence and whether the rate steps down after May 2029; the month Europe's protection of Darzalex ends (a register entry to 23 Mar 2031 was seen in a search summary only), sales by country and the subcutaneous share; a patent date for Rina-S; anything owed to licensors on Rina-S or petosemtamab; the split of the $2.7B of contingent payments Genmab owes; the Medarex rates; medians, subgroups and safety figures from RAINFOL-02 and LiGeR-HN1, and any filing date or review type; 2027 cost guidance (due in February 2027); patient numbers for the four uses without a line; the company announcement of 2 Dec 2026 on managers' share sales and the Federal Register notice (each read by one checker only); the four 6-Ks of 12 Nov 2026; the text of the Medicare rule on orphan drugs.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The ADS is up about 56% since the end of September 2026 ($35.67) and 134% from its low close of $23.85 on 2 Jun 2026, on three Phase 3 results in October, and was $55.74 at the 11 Dec 2026 close. The market pays about $37.7B for the business: market value $34.4B plus $3.26B of net debt. The model gives the medicines already on sale $13.0B after taking off $5.75B of royalty the engine would otherwise go on paying after the Darzalex, Tepezza, Rybrevant, Tecvayli and Talvey terms end, the two new drugs $6.35B (Rina-S $3,455M and $287M; petosemtamab $2,394M and $217M) and first-line epcoritamab $460M: $19.8B in all, $25.73 per ADS (-54% against the price). After the $8.3B present value of the research and overhead the lines do not carry, $12.86 (-77%). Most of the gap is the Darzalex cliff and the cost base: the US royalty ends in mid-2029 and the rest by about 2031, which alone takes $5.75B off what the engine would otherwise pay, and the research and overhead outside the lines cost $8.3B more to the start of 2031. The mean analyst target of $66.05 would need about $16.3B of Rina-S ovarian peak sales, against my $1.95B, Elahere's $690M in 2025 and JPMorgan's $4B for all uses.",
+  "marketFears": [
+   "The Darzalex royalty ends in the US in mid-2029 and outside it by about 2031, while Johnson & Johnson keeps selling",
+   "Top-line results only for Rina-S and petosemtamab: no medians, subgroups or safety figures, and a first interim analysis for petosemtamab",
+   "The FDA questioned the first-line epcoritamab data enough to delay the filing",
+   "AstraZeneca's and Lilly's FRalpha conjugates in Phase 3 and ficerafusp alfa and amivantamab in head and neck cancer",
+   "$5.2B of debt and AbbVie's trade-secret suit over the Rina-S linker"
+  ],
+  "closesGap": [
+   {
+    "event": "LiGeR-HN2 topline (Q1 2027, guided on calls, secondary; an interim analysis, as the registry's primary completion is February 2028)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Full-year results and 2027 guidance (mid-February 2027, estimated)",
+    "date": "2027-02-17"
+   },
+   {
+    "event": "Full RAINFOL-02 and LiGeR-HN1 data (ASCO 2027, my estimate)",
+    "date": "2027-05-28"
+   },
+   {
+    "event": "Rina-S BLA submission and review type (first half of 2027, my estimate)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Petosemtamab BLA submission (mid-2027, my estimate)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "RAINFOL-03 endometrial read-out (2027 per management on the third-quarter call (secondary); registry primary completion August 2029)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "FDA decision on Rina-S (late 2027 to early 2028, my estimate)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "Johnson & Johnson's sales outside the US keep slowing from 8% growth, or the Halozyme reduction grows faster: Darzalex sales 10% lower give $24.64.",
+   "The full Rina-S data show a weaker effect in low-receptor tumours or a safety signal, or AbbVie wins an injunction on the linker: at half my Rina-S peak the value is $22.99, and failure gives $19.63.",
+   "The petosemtamab survival benefit shrinks at the final analysis or the label is restricted by PD-L1 level: failure of both petosemtamab lines gives $21.49.",
+   "Costs keep rising with the new launches: nine-month adjusted operating expenses of $1,896M leave about $984M for the fourth quarter under the guidance midpoint, a rate of about $4.26B a year with cost of sales, against the $3.2B base used; on that base the value after costs would be $7.01 a share, and at $3.7B $10.10.",
+   "The US Darzalex royalty ends earlier in 2029 than mid-year: if it ends on 6 May 2029, the expiry of the first Genmab patent on Google Patents, the value is $25.40 ($12.53 after costs); the US line alone a year earlier gives $23.50, and both Darzalex lines a year earlier $22.31."
+  ],
+  "financing": "Profitable, with $1,953.6M of pro forma cash, $5,212M of debt at principal (scheduled repayments of about $0.2B to $0.35B a year from 2027 and the rest of Term Loan A, about $0.8B, in December 2030) and $1,186M of operating cash flow in 2025. No equity raise is assumed (see the debt schedule in the spending block), but the $3.2B of debt due in 2032 and 2033 rests on the new drugs, on cost cuts or on refinancing.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $25.73 per ADS, -54% against $55.74, and $12.86 after costs (-77%); the stress test gives $12.79 and -$0.08 after costs. The price needs Rina-S at about $12.6B of ovarian peak sales ($17.2B after costs) or petosemtamab at about $11.8B in first line ($16.3B after costs), against bottom-up figures of $1.95B and $1.35B that already sit above what Elahere sells. Every unapproved line certain gives only $28.72, and without the adjustment for royalties after their terms the value is still $34.66. The second check found that the gap does not come from harsh inputs: the reviewer's own peaks are within about 10% of the record's on every large line, and with the three pipeline peaks at the reviewer's figures ($1.8B, $1.45B and $1.2B, against $1.95B, $1.35B and $1.0B) the value is $25.75; the margins are at the tracker's usual level. The price needs peaks several times larger than any bottom-up figure, uses whose trials read out in 2028 to 2030, royalties past their terms, or a much lower cost base. The read is decided after costs, and on every sensitivity run the value stays below the price, so the cautious read applies."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "daratumumab (Darzalex) royalty from Johnson & Johnson, multiple myeloma",
+  "reason": "The largest asset today is a royalty on a medicine another company owns, and it ends in the US in mid-2029 and elsewhere by about 2031, as does most of the rest of the royalty income except Kesimpta. Against that Genmab now owns two drugs with controlled Phase 3 proof and exclusivity entered to about 2040 (Rina-S and petosemtamab; for Rina-S an assumed floor of twelve years of US biologic exclusivity from an approval assumed for the end of 2027, as no patent date was found) and shares epcoritamab with AbbVie; if both are approved and launched well the grade would move to Solid. Until then the main asset loses its value before 2032, which is the definition of Short-lived.",
+  "exclusivityThrough": "2029",
+  "threats": [
+   "Darzalex US royalty ends mid-2029; outside the US by about 2031",
+   "Kesimpta exclusivity in the US to 2031",
+   "FRalpha conjugates from AstraZeneca and Lilly and ficerafusp alfa and amivantamab against the two new drugs",
+   "AbbVie's trade-secret suit over the Rina-S drug-linker"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Short-lived by both checkers and the review: the Darzalex royalty, about three-quarters of royalty income, belongs to a partner and ends before 2032, which is the definition; the two US patent dates (May and September 2029) are now given beside the mid-2029 end. The 2040 date for Rina-S is an assumed floor from US biologic exclusivity, as no patent date was found. The grade would move to Solid only with Rina-S and petosemtamab approved and selling."
+ },
+ "spending": {
+  "date": "2026-12-11",
+  "checked": true,
+  "annualUSDm": 2399,
+  "annualBasis": "No share sale is assumed and none is needed: the company reports a profit. The charge is profit falling short of what the drug lines credit (research outside the modelled lines, the trials in uses without a line, the early programmes and overhead), not a cash shortfall. 2026 guidance midpoint as the cost base: adjusted operating expenses $2,880M (research and development plus selling and administrative cost; nine-month figures $1,329M and $567M; without acquisition and integration charges and amortisation of acquired rights, which stay out by the rule) plus cost of product sales of about $320M ($234M in nine months at the Q3 rate) = $3,200M, including about $165M a year of stock compensation ($124M in nine months). Revenue put on the same basis as the lines, $4,531M: each royalty at the rate the line keeps on its starting sales (Darzalex US 16.7% of $10,112M = $1,689M; outside 16.5% of $6,844M = $1,129M; Kesimpta 10% booked of $5,936M = $594M, with the 1% Medarex share as a cost; Tepezza 5.8% of $2,104M = $122M; Rybrevant 7.4% of $1,024M = $76M; Tecvayli and Talvey 5% of $1,932M = $97M), epcoritamab at 83% of $716M booked (US and Japan sales plus the royalty elsewhere) = $594M with a 53.5% cost of sales (cost of product sales was 57% of product sales in nine months, which appears to include AbbVie's profit share), Tivdak about $110M (collaboration revenue and sales in Japan and Europe) and milestones, reimbursement and licence revenue about $120M (2026 guidance), an operating result of $1,331M. At today's sales the model credits $3,826M of pre-tax profit and charges $490M of development in the next twelve months, so about $2,005M a year of cost is not charged: research outside the modelled lines, the colorectal and other new-use trials, the early programmes and overhead. Along the model's sales to the start of 2031, when the Darzalex royalty has ended everywhere as modelled, the gap rises from $1,755M to $2,524M a year with costs flat (present value $8,046M) and to $2,786M with costs growing 3% a year ($8,525M); the midpoint is $8,285M, a level $2,399M a year to 2031.0; the engine charges $8,286M for it, $12.87 a share. Without stock compensation: $2,229M a year, $7,699M, $11.96 a share ($13.77 after costs). Milestone and reimbursement revenue is assumed to stop recurring from 2029 and Tivdak from 2032. The estimate is more likely low than high: nine-month adjusted operating expenses were $1,896M, so the guidance midpoint leaves about $984M for the fourth quarter, a rate of about $4.26B a year with cost of sales. Other cost bases, each charged to 2031.0: the third quarter at an annual rate, the rule's own wording ($2,940M of costs, $4,748M of revenue), $1,914M a year and $15.46 a share after costs; $3,550M, the most that the company's aim of a higher operating profit in 2027 allows on the model's 2027 revenue of about $4.83B (second check's arithmetic; the aim is from a call transcript, secondary), $2,759M and $10.93; $3,700M, the odds checker's figure, $2,913M and $10.10; $4,260M, $3,490M and $7.01. The second check kept the 2026 guidance midpoint because the rule and the Alnylam and Acadia records use reported or guided figures; the base should be looked at again when the fourth quarter and 2027 guidance are published in February 2027.",
+  "untilYear": 2031.0,
+  "untilBasis": "The rule charges to the end of exclusivity of the largest marketed drug, for five years at most. The gap does not close. The largest drug is Darzalex, on two lines: its royalty ends in mid-2029 in the US and at the start of 2031 elsewhere as modelled, and after mid-2029 the royalty outside the US is still the largest source of profit in the model ($1,320M in 2030, against $675M from Kesimpta). So the charge runs to 2031.0 (4.1 years from the valuation date), the later date and the cautious reading, as at Harmony and Amarin. Beside it: to mid-2029, when the largest single line ends, $2,277M a year (present value $5,303M) and $17.49 a share after costs ($4.55 under the stress test); for the full five years, to 2031.9, $2,442M a year ($9,921M) and $10.32 (-$2.62). Which date applies when one drug sits on two lines is the owner's choice of convention; the README does not say. After 2031.0 the cost base would have to be cut or covered by the new drugs; the model does not charge it.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Debt schedule (the second check's estimate): principal $5,212M; scheduled repayments, as read from the current portion of borrowings at 30 Sep 2026 ($318M) and the 20-F's table of contractual cash flows (the split between 2029 and 2031 is approximate; $288M was repaid in nine months of 2026): about $80M in the last quarter of 2026, $330M in 2027, $345M in 2028, $193M in 2029, $943M in 2030 (the rest of Term Loan A, about $800M, and $143M of Term Loan B), $143M in 2031, $2,179M in 2032 (the rest of Term Loan B and the $1.5B secured notes) and $1,000M in 2033 (the unsecured notes). The first draft's $0.1B of amortisation a year and $0.05B for the last quarter of 2026 understated this. Cash at the end of each year from 2029 to 2033 on the final inputs, in $M: with costs of $3,200M growing 3% a year and the new drugs at their odds, 5,069, 4,645, 4,346, 2,068 and 520; with costs flat, 5,403, 5,234, 5,330, 3,520 and 2,630; with costs of $3,700M growing 3%, to 2032, 3,745, 2,834, 1,900 and -1,054; with no new drug approved and costs never cut, to 2032, 4,917, 3,986, 2,394 and -1,599. So cash covers every repayment to the end of 2031 in every case, which is why no raise is assumed inside the period charged; the $3.2B due in 2032 and 2033 is met from cash only if the new drugs arrive about as modelled and costs stay near $3.2B, and otherwise needs cost cuts of $0.7B to $1.5B a year from 2030 or refinancing. On the model's own figures the operating result turns negative from 2031 if costs grow 3% a year; the first draft's +$0.3B a year for 2031 to 2033 was too high. No going-concern statement has been made. Interest of about $330M a year is in the operating cash flow and is not charged by the model (debt is taken off at principal).",
+  "_method": "Worked out on 2026-12-11 by the rule in README, \"Stress test and value after costs\" (\"Cost estimates for companies with drugs on the market\"), with the tracker's calculator on the built record: the gap between operating costs at the 2026 guidance midpoint, stock compensation counted, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken, to the end of the Darzalex royalty outside the US (2031.0), set by hand in a copy of the calculator (CAP), not to the end of the largest single line (mid-2029). Revenue and cost of sales were put on the same basis as the lines (royalties at the rates kept; epcoritamab at its booked share; Tivdak, milestones and reimbursement as revenue outside the model).",
+  "_checkNote": "The charge now runs to the end of the Darzalex royalty outside the US, so $2,399M a year to 2031.0 in place of $2,277M to mid-2029; the largest drug sits on two lines and the later date is the cautious reading, with the two other end dates quoted beside it. The cost base stays at the 2026 guidance midpoint of $3,200M and is more likely low than high; the higher bases are given as sensitivities. No raise, with the debt schedule rebuilt: cash covers every repayment to 2031, and the $3.2B due in 2032 and 2033 rests on the new drugs, cost cuts or refinancing."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-11",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "rina-s-platinum-resistant-ovarian",
+  "drug": "rinatabart sesutecan (Rina-S)",
+  "indication": "Platinum-resistant ovarian cancer after one to four prior lines, any folate receptor alpha level",
+  "evidence": "RAINFOL-02, a randomized open-label Phase 3 in 584 patients against single-agent chemotherapy, met its primary endpoint: investigator-assessed progression-free survival hazard ratio 0.29 (0.23 to 0.37) and survival 0.43 (0.31 to 0.59), both p<0.0001, in all 584 patients, and 0.33 (0.26 to 0.42) and 0.44 (0.31 to 0.63) in the primary analysis set of 492, which is patients with FRalpha below 75% plus high-FRalpha patients already treated with mirvetuximab, so the group Elahere's label does not serve; the split of the 492 is not given and no result by receptor level has been released (company, 23 Oct 2026). Phase 2: confirmed response 45.9% and median progression-free survival 9.5 months in 109 patients.",
+  "vsStandard": "Against a similar single-agent chemotherapy control to that of MIRASOL, Elahere's trial in the high-receptor group only, which gave survival 0.67 (RAINFOL-02 also allows gemcitabine, which MIRASOL's control did not); no head-to-head trial and the populations differ. Keytruda with paclitaxel and relacorilant with nab-paclitaxel became new options in 2026.",
+  "mechanism": "A folate receptor alpha antibody carrying a topoisomerase-1 inhibitor; the payload's spread to nearby cells is meant to let it work in low-receptor tumours. The Phase 3 benefit held in the primary analysis set, which leaves out high-receptor patients not yet given mirvetuximab, but no result by receptor level has been released.",
+  "path": "BLA submission: the releases give no date and say only that the company will engage regulators (\"as soon as possible\" and a possible 2027 launch are from call summaries, secondary); my estimate the first half of 2027, FDA decision late 2027 or early 2028; neither priority review nor a date has been granted.",
+  "risk": "Full data not yet shown (medians, response, safety); open label with investigator-assessed progression-free survival; one trial; AbbVie's trade-secret suit over the drug-linker; first commercial-scale ADC manufacture for Genmab.",
+  "provesIt": {
+   "event": "Full RAINFOL-02 data at a medical meeting and the BLA submission (my estimate: the first half of 2027)",
+   "date": "2027-06-30"
+  },
+  "_checkNote": "Grade confirmed by both checkers and the review: a randomized, controlled Phase 3 met its primary endpoint with a large effect, and survival was also significant. The wording was corrected on three points: no result by folate receptor level has been released (the benefit holds in the primary analysis set, the group Elahere's label does not serve); the control is a similar, not the same, chemotherapy control to MIRASOL's; and the filing date comes from call summaries, not the releases."
+ }
+}
