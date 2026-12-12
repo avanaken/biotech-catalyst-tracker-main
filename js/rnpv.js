@@ -224,6 +224,44 @@
     return (p === undefined ? 12 : p) / 100;
   }
 
+  // Reuse the same issuance assumptions when only a single catalyst resolves.
+  function spendingForEquity(company, equity, opts) {
+    var o = opts || {}, m = company.market || {};
+    var r = o.discountRate != null ? o.discountRate : discountRateFor(company);
+    var shares = num(m.sharesDilutedM) || num(m.sharesBasicM);
+    var perShare = shares ? equity / shares : null, price = num(m.price);
+    // Spending the drug-by-drug sum leaves out (README, "Pipeline promise and spending"): corporate overhead and research that belongs to
+    // no modelled drug, charged at a flat yearly rate until the company funds itself, and the equity it must sell to get there. The three
+    // inputs are researched per company (company.spending); null when the record has none.
+    // The new shares are counted at the share price, or at the model value per share when that is lower (since 9 Dec 2026). A buyer who
+    // paid more than the model value would hand the difference to today's holders, and the value after costs could then come out above
+    // the value before them. With a model value of zero or less no price on the model sells the shares, so the spending comes off and
+    // nothing is raised (issueBasis 'unsold').
+    var sp = null, sIn = company.spending;
+    if (sIn && num(sIn.annualUSDm) >= 0 && num(sIn.untilYear) > 0 && shares) {
+      var tNow = o.valuationDate || DEFAULTS.valuationDate;
+      var T = clamp(num(sIn.untilYear) - tNow, 0, 12);
+      var pvSpend = r === 0 ? num(sIn.annualUSDm) * T :
+        T > 0 ? num(sIn.annualUSDm) * (1 - Math.pow(1 + r, -T)) / Math.log(1 + r) : 0; // a level yearly flow, discounted continuously
+      var raise = Math.max(0, num(sIn.raiseUSDm));
+      var atPrice = price > 0 && price <= perShare;                                // the market asks no more than the model value
+      var issuePrice = raise > 0 ? (atPrice ? price : Math.max(0, perShare)) : 0;  // 0: nothing to sell, or no price that sells it
+      var raised = issuePrice > 0 ? raise : 0;
+      var newShares = issuePrice > 0 ? raise / issuePrice : 0;
+      var equityAfter = equity - pvSpend + raised;
+      var perShareAfter = equityAfter / (shares + newShares);
+      sp = {
+        annual: num(sIn.annualUSDm), untilYear: num(sIn.untilYear), years: T, pv: pvSpend,
+        raise: raise,                 // the equity the record says must be sold
+        raised: raised,               // what the reading counts: the same, or nothing when the shares cannot be priced
+        issuePrice: issuePrice, issueBasis: raise > 0 ? (atPrice ? 'price' : issuePrice > 0 ? 'model' : 'unsold') : 'none',
+        newShares: newShares, dilution: newShares / shares,
+        equityAfter: equityAfter, perShareAfter: perShareAfter, upsideAfter: price ? perShareAfter / price - 1 : null
+      };
+    }
+    return sp;
+  }
+
   // opts.discountRate (decimal) overrides the company rate.
   // opts.overrides = { [assetId]: { peakSalesUSDm, approvalPct, nextCatalystPct } }
   // opts.stress = { oddsFactor, valueFactor, firstStage } replaces any of the stress-test settings.
@@ -264,34 +302,7 @@
     // Shares are taken over the positive-value assets so they add to 100%.
     var positive = assets.reduce(function (s, v) { return s + Math.max(0, v.rNPV); }, 0);
     assets.forEach(function (v) { v.shareOfPipeline = positive > 0 ? Math.max(0, v.rNPV) / positive : 0; });
-    // Spending the drug-by-drug sum leaves out (README, "Pipeline promise and spending"): corporate overhead and research that belongs to
-    // no modelled drug, charged at a flat yearly rate until the company funds itself, and the equity it must sell to get there. The three
-    // inputs are researched per company (company.spending); null when the record has none.
-    // The new shares are counted at the share price, or at the model value per share when that is lower (since 9 Dec 2026). A buyer who
-    // paid more than the model value would hand the difference to today's holders, and the value after costs could then come out above
-    // the value before them. With a model value of zero or less no price on the model sells the shares, so the spending comes off and
-    // nothing is raised (issueBasis 'unsold').
-    var sp = null, sIn = company.spending;
-    if (sIn && num(sIn.annualUSDm) >= 0 && num(sIn.untilYear) > 0 && shares) {
-      var tNow = o.valuationDate || DEFAULTS.valuationDate;
-      var T = clamp(num(sIn.untilYear) - tNow, 0, 12);
-      var pvSpend = T > 0 ? num(sIn.annualUSDm) * (1 - Math.pow(1 + r, -T)) / Math.log(1 + r) : 0; // a level yearly flow, discounted continuously
-      var raise = Math.max(0, num(sIn.raiseUSDm));
-      var atPrice = price > 0 && price <= perShare;                                // the market asks no more than the model value
-      var issuePrice = raise > 0 ? (atPrice ? price : Math.max(0, perShare)) : 0;  // 0: nothing to sell, or no price that sells it
-      var raised = issuePrice > 0 ? raise : 0;
-      var newShares = issuePrice > 0 ? raise / issuePrice : 0;
-      var equityAfter = equity - pvSpend + raised;
-      var perShareAfter = equityAfter / (shares + newShares);
-      sp = {
-        annual: num(sIn.annualUSDm), untilYear: num(sIn.untilYear), years: T, pv: pvSpend,
-        raise: raise,                 // the equity the record says must be sold
-        raised: raised,               // what the reading counts: the same, or nothing when the shares cannot be priced
-        issuePrice: issuePrice, issueBasis: raise > 0 ? (atPrice ? 'price' : issuePrice > 0 ? 'model' : 'unsold') : 'none',
-        newShares: newShares, dilution: newShares / shares,
-        equityAfter: equityAfter, perShareAfter: perShareAfter, upsideAfter: price ? perShareAfter / price - 1 : null
-      };
-    }
+    var sp = spendingForEquity(company, equity, o);
     // Value after costs: from the spending inputs when the record has them, so that it moves with the model; otherwise the figure a
     // gap-closing case worked out by hand (company.gapCase.valueAfterCosts, fixed at the date of the case). Null when the record has neither.
     var gc = company.gapCase, vac = gc && gc.valueAfterCosts != null && isFinite(Number(gc.valueAfterCosts)) ? Number(gc.valueAfterCosts) : null;
@@ -348,6 +359,7 @@
     erosionClass: erosionClass,
     valueAsset: valueAsset,
     valueCompany: valueCompany,
+    spendingForEquity: spendingForEquity,
     discountRateFor: discountRateFor
   };
 });

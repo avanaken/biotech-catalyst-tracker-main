@@ -15,6 +15,16 @@ A local dashboard that tracks the biotech stocks with the most significant catal
 
 Research is a snapshot dated in `data/src/config.json` (`asOf`). It is analysis for discussion, not investment advice.
 
+## Catalyst analysis
+
+The three views follow the same drug and indication. Open them from the navigation, a company pipeline row, a scientific opportunity or a linked calendar event. Each view uses the current quote and the browser's saved company assumptions. Use the before/after switch to include discounted corporate spending and modeled share issuance where available. A fixed historical after-cost estimate cannot be repriced.
+
+- [Market-implied odds](https://avanaken.github.io/biotech-catalyst-tracker-main/#/analysis/implied) solves for the approval probability that would match the quote with other assumptions fixed. The solver reprices each interval between changes in the development-cost formula. It reports multiple solutions, flat intervals and prices outside the attainable range. Only a unique solution receives a signed gap in percentage points. Other changes in company assumptions could also explain the price.
+- [Catalyst scenarios](https://avanaken.github.io/biotech-catalyst-tracker-main/#/analysis/scenarios) opens on the existing model’s miss, current value and hit. The current value is the expectation, so averaging all three would count it twice. If approval probability exceeds the next catalyst's success probability, the screen flags the inconsistency and uses approval endpoints instead. Negative per-share equity remains visible as a deficit. Comparisons to the quote floor equity at zero. Edit the case inputs temporarily to test alternatives.
+- [Scientific read-through](https://avanaken.github.io/biotech-catalyst-tracker-main/#/analysis/readthrough) compares program records and surfaces clinical and regulatory updates from the daily change log. The relationship rules require a relevant clinical setting and specific supporting evidence. A low-strength commercial comparison can matter for market share even when efficacy cannot transfer. Select a hypothetical source outcome and test approval or peak sales changes independently for each related indication. The same company may appear more than once. The screen does not add those independent changes together.
+
+The read-through rules have limited coverage and can miss evidence, including results that did not trigger a logged model change. Review the linked sources before changing assumptions. Scenario edits and peer changes clear on reload and never modify the saved company inputs. Run `npm test` to check the solver, financing, scenario reconciliation, peer mapping and evidence filters.
+
 ## Scientific opportunities
 
 Open a row for the primary sources, limits of the evidence, next milestone, funding risk and model assumptions. The scenario moves one indication's approval probability up ten percentage points, capped at 100%. It uses the existing engine, including expected development spending, user edits on full models and a separate per-share calculation after financing where available. A negative change is possible. An incomplete scenario receives no sensitivity grade. Scores help prioritize research and never change the company models.

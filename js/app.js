@@ -224,6 +224,9 @@
     if (!a || !v || a.stage === 'Approved' || keys[k.assetId] !== k || !isNum(v.hitPerShare)) return null;
     return { hit: v.hitPerShare, miss: v.missPerShare };
   }
+  function scenarioLink(c, a) {
+    return h('a', {href:'#/analysis/scenarios/' + encodeURIComponent(c.ticker) + '/' + encodeURIComponent(a.id), text:'Test scenarios →'});
+  }
 
   // ---------- shared pieces ----------
   function stageChip(stage) { return h('span', { class: 'chip', text: stage || '–' }); }
@@ -641,7 +644,8 @@
         var tr = h('tr', { class: it.passed ? 'passed' : '' },
           h('td', { class: 'when' }, whenCell(k, it.passed)),
           h('td', null, h('div', { class: 'l1' }, h('span', { class: 'tick', text: c.ticker })), h('div', { class: 'l2', text: clip(c.name, 28) })),
-          h('td', { class: 'text' }, h('div', { class: 'l1', text: k.event }), it.a ? h('div', { class: 'l2', text: clip(it.a.drug, 30) + ' · ' + shortIndication(it.a.indication) }) : null),
+          h('td', { class: 'text' }, h('div', { class: 'l1', text: k.event }), it.a ? h('div', { class: 'l2', text: clip(it.a.drug, 30) + ' · ' + shortIndication(it.a.indication) }) : null,
+            it.move && scenarioLink(c, it.a)),
           h('td', null, h('span', { class: 'chip', text: k.type || 'Event' })),
           h('td', null, meter(it.pos)),
           h('td', { class: 'r num nowrap', text: isNum(hit) && isNum(miss) ? fmtSignedPct(hit * 100) + ' / ' + fmtSignedPct(miss * 100) : '–' }),
@@ -990,7 +994,8 @@
       var a = assetOf(c, k.assetId), passed = isPassed(k), mv = modelMove(c, k, keys, val);
       ktb.appendChild(h('tr', { class: passed ? 'passed' : '' },
         h('td', { class: 'when' }, whenCell(k, passed)),
-        h('td', { class: 'text' }, h('div', { class: 'l1', text: k.event }), a ? h('div', { class: 'l2', text: clip(a.drug, 30) + ' · ' + shortIndication(a.indication) }) : null),
+        h('td', { class: 'text' }, h('div', { class: 'l1', text: k.event }), a ? h('div', { class: 'l2', text: clip(a.drug, 30) + ' · ' + shortIndication(a.indication) }) : null,
+          mv && scenarioLink(c, a)),
         h('td', null, h('span', { class: 'chip', text: k.type || 'Event' })),
         h('td', null, meter(catalystPos(c, k, keys))),
         h('td', { class: 'r num nowrap', text: mv ? fmtSignedPrice(mv.hit) : '–' }),
@@ -1035,7 +1040,12 @@
       ? 'In this model a positive result changes rNPV by ' + fmtSignedPrice(v.hitPerShare) + ' per share' + (base ? ' (' + fmtSignedPct(v.hitPerShare / base * 100) + ')' : '') + '; a failure by ' + fmtSignedPrice(v.missPerShare) + (base ? ' (' + fmtSignedPct(v.missPerShare / base * 100) + ')' : '') + '.'
       : null;
     var econ = a.econ || {};
+    var analysisPath = function (mode) { return '#/analysis/' + mode + '/' + encodeURIComponent(c.ticker) + '/' + encodeURIComponent(a.id); };
     var left = h('div', null,
+      h('div', {class:'ax-actions ax-links'},
+        a.stage !== 'Approved' && h('a',{href:analysisPath('implied'),text:'Market-implied odds →'}),
+        a.stage !== 'Approved' && h('a',{href:analysisPath('scenarios'),text:'Catalyst scenarios →'}),
+        h('a',{href:analysisPath('readthrough'),text:'Scientific read-through →'})),
       h('h3', { class: 'mini', text: 'Drug and economics' }),
       kv([
         ['Mechanism', [a.modality, a.target].filter(has).join(' · ') + (has(a.mechanism) ? '. ' + a.mechanism : '')],
@@ -1379,6 +1389,7 @@
       h('p', { text: 'Three groups. Holds after spending: priced below the quick value and still below the value after spending, and no going-concern statement was found. Does not hold: priced below the quick value, but the value after spending is at or below the price, the latest filing has a going-concern statement, or there is no burn figure to test with. Priced above the quick value: the price is at or above it.' }),
       h('p', { text: 'Limits: every figure rests on a single pass, and most records are at low confidence. Prices are each record\'s own close and the daily update does not refresh them. Newness measures precedent on the target, not the quality of the drug or its data. No source found in the dose check showed AI choosing a dose. Where the Value screen\'s first pass has its own quick record for the same company, the tab shows both; two quick records by different analysts can differ a lot. A company researched in full after the sweep stays on the tab with a link to its record: the table keeps its quick figures and its group, and the row gives what the full record found. Model output, not a forecast or a target.' }))));
     root.appendChild(section('Scientific opportunities', null, opportunityView.method()));
+    root.appendChild(section('Catalyst analysis', null, analysisView.method()));
     var mw = MECH.weights || {};
     root.appendChild(section('New mechanisms', null, h('div', { class: 'prose' },
       h('p', { text: 'A separate question from value: which drugs on the tracker work in a way no approved medicine does, and how interesting is the mechanism. A drug is listed when it is not yet approved and fits one of four kinds. A new kind of medicine: none of its type is approved. A new target: no approved medicine acts on it. A known target hit in a new way: for example destroying a protein that approved drugs only block, hitting one subtype or one mutant form, or switching on what others switch off. A proven mechanism in a new disease: the mechanism is approved elsewhere and nothing of its kind is approved in this disease. Approved means approved by the FDA or, where a search found it, by the regulator in China, Europe or Japan. A drug that is itself approved abroad but not in the US stays on the list if it is the first of its kind. Left out: follow-on drugs in an approved class, new formulations, new ways of delivering an approved mechanism in the same disease, and drugs whose target the company has not disclosed.' }),
@@ -3750,6 +3761,12 @@
     companies: COMPANIES, data: BT.opportunities
   });
 
+  var analysisView = window.createAnalysisView({
+    h, mount, go, fmtM, fmtPrice, fmtSignedPrice, fmtDate, fmtPct, clip, shortIndication,
+    withLive, valuationOpts, keyCatalysts, hasEdits, sourceList,
+    companies: COMPANIES, categories: CATEGORIES, changes: BT.changes || [], entries: BT.opportunities.entries
+  });
+
   // ---------- router ----------
   function route() {
     if (EMBEDDED && route.lastHash != null) seenScroll[routeKey(route.lastHash)] = window.scrollY;   // the view being left is still on screen here
@@ -3764,6 +3781,7 @@
     if (parts[0] !== 'company') {
       listFrom = parts[0] === 'value' ? { href: '#/value', text: '← Value screen', tab: 'value' }
         : parts[0] === 'opportunities' ? { href: location.hash, text: '← Scientific opportunities', tab: 'opportunities' }
+        : parts[0] === 'analysis' ? { href: location.hash, text: '← Catalyst analysis', tab: 'analysis' }
         : parts[0] === 'ai' ? { href: '#/ai', text: '← AI biotechs', tab: 'ai' }
         : parts[0] === 'price-check' ? { href: '#/price-check', text: '← Price check', tab: 'price-check' }
         : parts[0] === 'candidates' ? { href: '#/candidates', text: '← Candidates', tab: 'candidates' }
@@ -3782,6 +3800,7 @@
       case 'mechanisms': viewMechanisms(parts[1]); break;
       case 'ai': viewAI(); break;
       case 'opportunities': opportunityView.view(parts[1]); break;
+      case 'analysis': analysisView.view(parts[1], parts[2], parts[3]); break;
       case 'candidates': viewCandidates(); break;
       case 'changes': viewChanges(); break;
       case 'all-changes': case 'weekly': viewAllChanges(); break;   // 'weekly' is the tab's address before it became one running list
@@ -3793,7 +3812,7 @@
     var back = EMBEDDED && arrived && !ownMove ? seenScroll[routeKey(location.hash)] : null;
     ownMove = false;
     if (back != null) window.scrollTo(0, back);
-    else if (!keepScroll && !(parts[0] === 'company' && parts[2] && arrived)) window.scrollTo(0, 0);
+    else if ((!keepScroll || (parts[0] === 'analysis' && arrived)) && !(parts[0] === 'company' && parts[2] && arrived)) window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', route);
   // A plain link to a route (<a href="#/...">) would add a history entry in the frame: replace instead (see EMBEDDED). A click with a

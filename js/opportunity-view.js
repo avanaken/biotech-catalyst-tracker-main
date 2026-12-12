@@ -98,6 +98,9 @@ window.createOpportunityView = function (ui) {
       r.scope && p(r.scope),
       h('div',{class:'opp-links'},
         r.model === 'full' && h('a',{href:link(r.ticker,r.assetId),text:'Open company model →'}),
+        r.model === 'full' && r.asset.stage !== 'Approved' && h('a',{href:'#/analysis/implied/'+encodeURIComponent(r.ticker)+'/'+encodeURIComponent(r.assetId),text:'Check implied odds →'}),
+        r.model === 'full' && r.asset.stage !== 'Approved' && h('a',{href:'#/analysis/scenarios/'+encodeURIComponent(r.ticker)+'/'+encodeURIComponent(r.assetId),text:'Test scenarios →'}),
+        r.model !== 'none' && h('a',{href:'#/analysis/readthrough/'+encodeURIComponent(r.ticker)+'/'+encodeURIComponent(r.asset.id),text:'Scientific read-through →'}),
         r.model === 'quick' && h('a',{href:'#/candidates',text:'Quick model · Candidates →'}),
         r.quick?.flags?.length ? sub(r.quick.flags.join(' · ')) : null,
         r.edited && sub('Includes your model edits')));
