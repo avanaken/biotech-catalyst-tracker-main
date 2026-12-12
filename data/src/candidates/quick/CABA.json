@@ -1,0 +1,103 @@
+{
+ "ticker": "CABA",
+ "name": "Cabaletta Bio, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 299.4,
+ "debtUSDm": 0,
+ "sharesBasicM": 215.72,
+ "sharesDilutedM": null,
+ "quarterlyBurnUSDm": 42.3,
+ "revenueTTMUSDm": 0,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "Rese-cel (resecabtagene autoleucel) [myositis]",
+   "indication": "Refractory dermatomyositis and antisynthetase syndrome (incl. juvenile DM)",
+   "stage": "Phase 3",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned autologous CD19 CAR-T; IASO licence takes a low double-digit share of sublicence income only; product royalties not stated in what I read; margin set below owned-specialty level for autologous manufacturing cost",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate: about 70,000 US myositis patients, perhaps 10% refractory to standard care; treating about 1,100 patients a year in the US and EU at about $450k per one-time infusion = about 500",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.9,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "posApprovalPct": 55,
+   "posReason": "Registrational cohort in Phase 1/2 RESET-Myositis labelled Phase 3: base 65 (rare disease); -10 for single-arm 17-patient registrational design, slowed enrolment in 3Q26 after class safety events and an unproven autologous CAR-T market in autoimmunity",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "Rese-cel [systemic sclerosis]",
+   "indication": "Systemic sclerosis with interstitial lung disease",
+   "stage": "Phase 2",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned; as above",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate: about 100,000 US SSc patients, severe ILD a minority; about 1,100 treated a year US+EU at about $450k = about 500",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "posApprovalPct": 25,
+   "posReason": "Phase 2 base 25 (rare disease); 6 of 7 patients reached rCRISS-25 at a year, offset by a 25-patient single-arm FVC endpoint; net 0",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "Rese-cel [lupus and myasthenia gravis]",
+   "indication": "SLE / lupus nephritis and myasthenia gravis (preconditioning-free dosing)",
+   "stage": "Phase 2",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned; as above",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: refractory SLE/LN and MG together, about 1,300 treated a year at about $450k = about 600, crowded by FcRn, complement and other CAR-T programmes",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "posApprovalPct": 15,
+   "posReason": "Phase 2 base 20 (general); -5 because the go-forward preconditioning-free dose is not chosen until 1H27 and the field is crowded",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "No other programmes; possible priority review voucher from juvenile DM not valued.",
+ "thesis": "Cabaletta develops rese-cel, an autologous CD19 CAR-T meant to reset the immune system in autoimmune disease; a registrational myositis readout is due 2H27 with a BLA in 1Q28.",
+ "whyCheap": "The market value is below its $299M cash: investors doubt autologous CAR-T can be a business in autoimmunity, enrolment slowed in 3Q26, and the shares trade below $1.",
+ "keyRisk": "Commercial viability: a one-time autologous CAR-T with conditioning chemotherapy may see slow uptake against antibody drugs, and cash lasts only into 1Q28, before launch.",
+ "nextCatalyst": "Go-forward preconditioning-free dose and plans (1H27); myositis registrational topline (2H27)",
+ "nextCatalystDate": "2027-06-30",
+ "unverified": "Peak sales, odds and margin are my estimates. Royalties owed to licensors on product sales were not stated in what I read. Shares trade below $1 (Nasdaq bid rule); no reverse split announced in what I read. Burn is the nine-month operating cash use divided by three.",
+ "sources": [
+  {
+   "name": "Cabaletta Bio 10-Q for the quarter ended 30 Sep 2026 (cover shares, balance sheet, cash flow)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000047/caba-20260930.htm"
+  },
+  {
+   "name": "Cabaletta Bio Q3 2026 results release (timelines, runway)",
+   "url": "https://biospace.com/press-releases/cabaletta-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "StockAnalysis CABA price history (close 10 Dec 2026 $0.93)",
+   "url": "https://stockanalysis.com/stocks/caba/history/"
+  }
+ ],
+ "price": 0.93,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 200.6,
+ "country": "United States",
+ "_notes": "Price: close of 10 Dec 2026 $0.93 from stockanalysis.com history. Shares: 215,720,392 on the 10-Q cover (30 Oct 2026); Q3 warrant exercises ($115.0M) and 1.9M ATM shares came before that date; no offering found since. Market cap 0.93 x 215.72 = 200.6. Cash: $299.4M cash and equivalents, no short-term investments, no borrowings (only finance and operating leases). Burn: $126.8M operating cash use in nine months / 3 = 42.3 a quarter; runway guided into 1Q28."
+}

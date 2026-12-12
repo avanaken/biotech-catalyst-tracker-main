@@ -1,0 +1,103 @@
+{
+ "ticker": "AUTL",
+ "name": "Autolus Therapeutics plc",
+ "exclude": false,
+ "businessType": "commercial-stage biotech",
+ "confidence": "medium",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 248.4,
+ "debtUSDm": 360.1,
+ "sharesBasicM": 266.34,
+ "sharesDilutedM": null,
+ "quarterlyBurnUSDm": 36.3,
+ "revenueTTMUSDm": 137.4,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "AUCATZYL (obecabtagene autoleucel) [adult B-ALL]",
+   "indication": "Relapsed or refractory adult B-cell acute lymphoblastic leukaemia",
+   "stage": "Approved",
+   "modality": "cell or gene therapy",
+   "economics": "Autolus sells it in the US and Europe; royalties and milestones owed to Blackstone and BioNTech are carried as debt ($293.3M liability), so margin is pre-royalty; gross margin 57% in Q3 2026 and heavy selling costs, so net margin set at 35",
+   "netMarginPct": 35,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: Q3 2026 sales $41.2M annualised = 165; about 900 adult r/r B-ALL patients a year treated in the US and Europe at about $450k = about 400 at peak; Tecartus (similar niche) is a reference",
+   "currentAnnualSalesUSDm": 165,
+   "launchYear": 2024.9,
+   "yearsToPeak": 5,
+   "loeYear": 2036,
+   "posApprovalPct": 100,
+   "posReason": "Approved (FDA Nov 2024)",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "Obe-cel [lupus nephritis and SLE]",
+   "indication": "Refractory lupus nephritis (LUMINA pivotal Phase 2) and severe SLE",
+   "stage": "Phase 2",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned for autoimmune use; Blackstone and BioNTech terms on this use not checked",
+   "netMarginPct": 40,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate: refractory LN/SLE, about 1,100 treated a year US+EU at about $450k = about 500",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "posApprovalPct": 15,
+   "posReason": "Phase 2 base 20 (general); -5 because no remission rate is published yet, data are not due until 2028 and autologous CAR-T in lupus is crowded; RMAT noted",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "Obe-cel [progressive multiple sclerosis]",
+   "indication": "Progressive MS (BOBCAT)",
+   "stage": "Phase 1",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned; as above",
+   "netMarginPct": 40,
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate: a small share of progressive MS, about 1,800 treated a year at about $450k = about 800",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "posApprovalPct": 6,
+   "posReason": "CNS Phase 1 base 10; -4 because B-cell depletion has modest effect in progressive MS and first data slipped to Oct 2027",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "AUTO8 (AL amyloidosis) and pediatric ALL not valued.",
+ "thesis": "Autolus sells AUCATZYL, a CD19 CAR-T for adult leukaemia growing fast ($41.2M in Q3 2026), and is testing the same cells in lupus and progressive MS.",
+ "whyCheap": "Liabilities to Blackstone, BioNTech and Perceptive (about $360M) exceed the $248M of cash, the company still loses about $36M a quarter, and the autoimmune readouts are 2027-28.",
+ "keyRisk": "AUCATZYL growth stalls in a small leukaemia niche before the company reaches profit, forcing more debt or dilution.",
+ "nextCatalyst": "AUTO8 amyloidosis data at ASH (12 Dec 2026); BOBCAT MS data (Oct 2027)",
+ "nextCatalystDate": "2026-12-12",
+ "unverified": "Royalty rates to Blackstone and BioNTech were not stated in what I read; their liability is used in place of a margin cut. Perceptive notes taken at carrying value 66.8 (face not stated; $75.0M was drawn with warrants). Peak sales, odds and margins are my estimates.",
+ "sources": [
+  {
+   "name": "Autolus 10-Q for the quarter ended 30 Sep 2026 (cover shares, balance sheet, cash flow)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730463/000173046326000148/autl-20260930.htm"
+  },
+  {
+   "name": "Autolus Q3 2026 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730463/000173046326000141/autlex-991pr111026.htm"
+  },
+  {
+   "name": "StockAnalysis AUTL price history (close 10 Dec 2026 $0.86)",
+   "url": "https://stockanalysis.com/stocks/autl/history/"
+  }
+ ],
+ "price": 0.86,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 229.1,
+ "country": "United Kingdom",
+ "_notes": "Price: close of 10 Dec 2026 $0.86 per ADS (stockanalysis.com history); one ADS = one ordinary share. Shares: 266,340,330 ordinary shares on the 10-Q cover (9 Nov 2026). Market cap 0.86 x 266.34 = 229.1. Cash: 245.4 cash + 3.0 marketable securities = 248.4. Debt: Perceptive senior secured notes 66.8 (carrying) + liabilities related to future royalties and milestones 293.3 = 360.1. Burn: $108.9M nine-month operating cash use / 3 = 36.3. Revenue TTM 137.4 (stockanalysis). Runway guided into 2Q28."
+}

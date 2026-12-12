@@ -1,0 +1,107 @@
+{
+ "ticker": "CATX",
+ "name": "Perspective Therapeutics, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 201.7,
+ "debtUSDm": 1.6,
+ "sharesBasicM": 120.76,
+ "quarterlyBurnUSDm": 27,
+ "revenueTTMUSDm": 0.1,
+ "analystTargetUSD": 8.42,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "[212Pb]VMT-alpha-NET (bamzireotide navoxetan)",
+   "indication": "SSTR2-positive neuroendocrine tumours",
+   "stage": "Phase 2",
+   "modality": "small molecule",
+   "economics": "Wholly owned; own isotope manufacturing",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: about 15,000 US and EU5 SSTR2-positive GEP-NET patients a year eligible for radioligands x 20% share = 3,000 x 4 doses x $50,000 = $600M",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "posApprovalPct": 25,
+   "posReason": "Oncology Phase 2 base 15; +10 for 33% response at 5.0 mCi (15 of 46) and 50% at 6.0 mCi (10 of 20) on a target validated by Lutathera, no dose-limiting toxicities in 68, EU orphan designation",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "[212Pb]PSV359 (FAP)",
+   "indication": "FAP-positive solid tumours, solitary fibrous tumour",
+   "stage": "Phase 1",
+   "modality": "small molecule",
+   "economics": "Wholly owned; Merck supplies Keytruda for combination testing",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate: pan-tumour FAP radioligand; 8,000 patients x 4 doses x $25,000",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "posApprovalPct": 10,
+   "posReason": "Phase 1 base 10; Fast Track for FAP-positive solitary fibrous tumours offsets no efficacy data",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "[212Pb]VMT01 (MC1R)",
+   "indication": "MC1R-positive metastatic melanoma",
+   "stage": "Phase 1",
+   "modality": "small molecule",
+   "economics": "Wholly owned",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: melanoma after checkpoint inhibitors; 4,000 patients x 4 doses x $25,000",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "posApprovalPct": 8,
+   "posReason": "Phase 1 base 10; -2 for a monotherapy cohort that had to be reopened and only 12 patients treated",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "None.",
+ "thesis": "A lead-212 alpha-emitter radiopharmaceutical company whose lead, for neuroendocrine tumours, goes to an end-of-Phase 2 FDA meeting in Q1 2027; cash of about $202M is more than twice its market value.",
+ "whyCheap": "The share price fell from about $2 in October to $0.76 after updated VMT-alpha-NET data at ESMO 2026; investors may also fear dilution, manufacturing build-out costs or the Phase 3 path.",
+ "keyRisk": "FDA may not accept the Phase 3 plan, and lead-212 supply depends on finishing its own manufacturing sites.",
+ "nextCatalyst": "End-of-Phase 2 FDA meeting for VMT-alpha-NET",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "The link between the October 2026 data update and the price fall is inferred from timing. Burn from TTM operating cash flow of -$108.1M / 4. Peak sales are my estimates.",
+ "sources": [
+  {
+   "name": "Perspective Q3 2026 results release (9 Nov 2026)",
+   "url": "https://finviz.com/news/419578/perspective-therapeutics-provides-recent-business-highlights-and-reports-3q-2026-results"
+  },
+  {
+   "name": "stockanalysis.com CATX price history (close 10 Dec 2026)",
+   "url": "https://stockanalysis.com/stocks/catx/history/"
+  },
+  {
+   "name": "stockanalysis.com CATX statistics (shares, cash flow, target)",
+   "url": "https://stockanalysis.com/stocks/catx/statistics/"
+  },
+  {
+   "name": "VMT-alpha-NET Phase 1/2a data release (ESMO 2026)",
+   "url": "https://finviz.com/news/407320/perspectives-212pbbamzireotide-navoxetan-vmt-a-net-demonstrates-encouraging-safety-durable-disease-control-and-robust-tumor-response-across-multiple-dose-cohorts-in-phase-12a-trial-in-advanced-sstr2-expressing-nets"
+  }
+ ],
+ "price": 0.76,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 91.8,
+ "country": "United States",
+ "_notes": "Price $0.76 close 10 Dec 2026, NYSE American (stockanalysis.com history, two decimals). Cash $41.0M + $160.7M short-term investments = $201.7M. Q3 net loss $32.4M; runway into 2028. A price under $1 may draw an exchange notice; none mentioned in the Q3 release.",
+ "_check": "11 Dec 2026 second read: debt 0 -> 1.6, the notes payable on the 30 Sep 2026 balance sheet ($58K current + $1,525K non-current), which are borrowings, not leases. Shares 120.76M confirmed as the 10-Q cover count (120,758,815 at 4 Nov 2026); common was 114.16M at 30 Sep and the Q3 weighted average 120.75M, so the ~6.6M pre-funded warrants appear to have been exercised by 4 Nov and none are added. Cash 201.7 confirmed. Source: Form 10-Q for Q3 2026 (sec.gov/Archives/edgar/data/728387/000119312526453712/catx-20260930.htm) and SEC XBRL company facts."
+}

@@ -1,0 +1,89 @@
+{
+ "ticker": "NBP",
+ "name": "NovaBridge Biosciences (formerly I-Mab)",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-06-30",
+ "cashUSDm": 190.8,
+ "debtUSDm": 0,
+ "sharesBasicM": 116,
+ "quarterlyBurnUSDm": 16.5,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": 8.67,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "Givastomig (CLDN18.2 x 4-1BB)",
+   "indication": "First-line HER2-negative gastric cancer",
+   "stage": "Phase 2",
+   "modality": "biologic",
+   "economics": "Worldwide rights outside Greater China and South Korea shared equally with ABL Bio; 50:50 economics assumed",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "My estimate: 60,000 US, EU and Japan first-line HER2-negative gastric patients x 50% CLDN18.2-positive x 25% share = 7,500 x $160,000 = $1.2B",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "posApprovalPct": 20,
+   "posReason": "Oncology Phase 2 base 15; +5 for 79% response (23 of 29) and median PFS 16.9 months at 8 mg/kg in Phase 1b, uncontrolled and on top of nivolumab and chemotherapy",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "VIS-101 (via majority-owned Visara)",
+   "indication": "Wet age-related macular degeneration",
+   "stage": "Phase 2",
+   "modality": "biologic",
+   "economics": "Held through majority-owned Visara (stake not disclosed); margin cut for the minority share and a likely partner",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate: a late entrant in a crowded nAMD market led by Vabysmo and Eylea; 2% of a $40B market = $800M",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "posApprovalPct": 20,
+   "posReason": "Phase 2 base 20; validated VEGF-pathway target offsets a crowded field and no Phase 2b data",
+   "remainingDevCostUSDm": 125,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 25.1,
+ "otherValueNote": "Level 3 equity securities at fair value ($25.1M, non-current, 30 Jun 2026) moved here from cash; not valued: minority holders of Visara beyond the margin cut.",
+ "thesis": "A US-listed (ADS) developer, formerly I-Mab, whose lead givastomig is in a randomised Phase 2 in first-line gastric cancer with a Phase 3 planned; cash and investments of about $216M at June 2026, $25M of it unlisted equity securities, are twice its market value.",
+ "whyCheap": "Phase 1b results are uncontrolled and randomised data are not due before 2028; it reports only twice a year.",
+ "keyRisk": "Givastomig adds to nivolumab and chemotherapy and its own contribution is unproven.",
+ "nextCatalyst": "Givastomig Phase 3 registrational study start (as early as end-2026)",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "Balance sheet is at 30 Jun 2026 (the company reports twice a year); at $16.5M a quarter cash is probably about $160M now, which the record does not apply. Visara stake and ABL Bio cost split not disclosed.",
+ "sources": [
+  {
+   "name": "NovaBridge first-half 2026 results release (20 Aug 2026)",
+   "url": "https://finviz.com/news/384008/novabridge-reports-first-half-2026-financial-results-and-highlights-pipeline-momentum-and-strategic-execution"
+  },
+  {
+   "name": "NovaBridge givastomig Phase 1b data at ESMO 2026",
+   "url": "https://biospace.com/press-releases/novabridge-biosciences-reports-mature-phase-1b-data-at-esmo-2026-positioning-givastomig-for-registrational-development"
+  },
+  {
+   "name": "stockanalysis.com NBP price history (close 10 Dec 2026)",
+   "url": "https://stockanalysis.com/stocks/nbp/history/"
+  },
+  {
+   "name": "stockanalysis.com NBP statistics (116.0M shares, target)",
+   "url": "https://stockanalysis.com/stocks/nbp/statistics/"
+  }
+ ],
+ "price": 0.93,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 107.9,
+ "country": "United States",
+ "_notes": "Price $0.93 close 10 Dec 2026 (stockanalysis.com history). Shares: 266,798,199 ordinary shares outstanding at 30 Jun 2026; 10 ADSs = 23 ordinary shares, so 116.0M ADS equivalents (matches the quote page). Cash $190.6M + $0.2M short-term + $25.1M equity investments. H1 operating cash use $32.9M = $16.5M a quarter.",
+ "_check": "11 Dec 2026 second read: cash 215.9 -> 190.8 (cash 190.637 + short-term investments 0.210) and otherValue 0 -> 25.1, because the $25.057M is non-current Level 3 \"investments at fair value, equity securities\", not marketable securities. Value per share unchanged. Share count (266,798,199 ordinary / 2.3 = 116.0M ADS), ADS ratio (10 ADS = 23 ordinary), price per ADS, no borrowings, H1 operating cash use $32.9M all confirmed. Source: Form 6-K of 20 Aug 2026, exhibits 99.2 and 99.3 (sec.gov/Archives/edgar/data/1778016/000119312526357819/)."
+}

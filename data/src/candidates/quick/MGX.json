@@ -1,0 +1,67 @@
+{
+ "ticker": "MGX",
+ "name": "Metagenomi Therapeutics, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 101.7,
+ "debtUSDm": 0,
+ "sharesBasicM": 37.8,
+ "sharesDilutedM": null,
+ "quarterlyBurnUSDm": 19.7,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "MGX-001 (MG29-1 nuclease LNP plus AAV factor VIII, albumin-locus insertion)",
+   "indication": "Moderately severe to severe haemophilia A",
+   "stage": "Phase 1",
+   "modality": "cell or gene therapy",
+   "economics": "Treated as wholly owned; with about $100M of cash a pivotal trial and launch would likely need a partner, so margin is set at a profit-share level",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: about 300 patients a year in the US and Europe at about $2M one-time = 600; held down because haemophilia A gene therapy has sold poorly against emicizumab and factor prophylaxis",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "posApprovalPct": 8,
+   "posReason": "Phase 1 base 10; -2 because no patient has been dosed (INTEGR8 starts 1H 2027) and the dual LNP-plus-AAV approach adds safety unknowns; the IND clearance in Nov 2026 is the only regulatory step so far",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Not valued: partnered cardiometabolic programmes (partner and terms not disclosed in what I read) and preclinical albumin-locus programmes.",
+ "thesis": "A gene-editing company with its own metagenomics-derived nucleases; its lead MGX-001 inserts a factor VIII gene into the albumin locus for lasting expression in haemophilia A, with the IND cleared in Nov 2026 and first data in 2H 2027. The market values it at about a fifth of its $102M cash.",
+ "whyCheap": "The shares trade under $1 with a Nasdaq bid-price notice (24 Nov 2026), cash fell by $59M in nine months, collaboration revenue has shrunk, and the lead has not entered people.",
+ "keyRisk": "Cash burn of about $20M a quarter leaves roughly five quarters of money, so a highly dilutive raise or a strategic change may come before MGX-001 shows human data.",
+ "nextCatalyst": "MGX-001 preclinical oral presentation at ASH (14 Dec 2026); INTEGR8 first patient 1H 2027",
+ "nextCatalystDate": "2026-12-14",
+ "unverified": "Share count is the Q3 weighted average (37,775,051) from the results release; the 10-Q cover was not read (two quote sites list about 37.6M). Debt assumed nil: the release shows total liabilities of $64.2M without a breakdown (leases and deferred revenue likely). Burn is the nine-month fall in cash divided by three. The Nasdaq notice of 24 Nov 2026 is from a search result, not the 8-K. Peak sales, cost and patent expiry are my estimates. stockanalysis.com shows enterprise value of -$45.8M, which implies about $36M of debt-like items (probably lease liabilities) that this record leaves out under the no-leases rule.",
+ "sources": [
+  {
+   "name": "Metagenomi Q3 2026 results and MGX-001 IND clearance, 10 Nov 2026 (finviz)",
+   "url": "https://finviz.com/news/420506/metagenomi-therapeutics-announces-fda-clearance-of-investigational-new-drug-application-for-mgx-001-and-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "stockanalysis.com MGX price history (close 10 Dec 2026 $0.51)",
+   "url": "https://stockanalysis.com/stocks/mgx/history/"
+  },
+  {
+   "name": "stockanalysis.com MGX market cap page ($19.6M on 11 Dec 2026, implying about 37.8M shares; EV shown as -$45.8M)",
+   "url": "https://stockanalysis.com/stocks/mgx/market-cap/"
+  }
+ ],
+ "price": 0.51,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 19.3,
+ "country": "United States",
+ "_notes": "Shares 37.78M (Q3 weighted average basic and diluted). Market cap = 37.78M x $0.51 = $19.3M. Cash, equivalents and marketable securities $101.7M at 30 Sep 2026, down from $160.8M at 31 Dec 2025: $19.7M a quarter, about 5.2 quarters of runway at that rate (company: into 2028, implying lower spend ahead). Q3: revenue $2.2M, R&D $17.5M, G&A $6.9M (incl. $1.2M litigation settlement), net loss $21.1M. Price: stockanalysis.com history, close $0.51 on 10 Dec 2026."
+}

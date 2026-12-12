@@ -1,0 +1,67 @@
+{
+ "ticker": "EDIT",
+ "name": "Editas Medicine, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 190.2,
+ "debtUSDm": 0,
+ "sharesBasicM": 154.3,
+ "sharesDilutedM": null,
+ "quarterlyBurnUSDm": 24.6,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "EDIT-401 (in vivo CRISPR LDLR upregulation, LNP)",
+   "indication": "Heterozygous familial hypercholesterolaemia and other patients needing more LDL-C lowering",
+   "stage": "Phase 1",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned in vivo programme; a cardiovascular launch and outcomes work would likely need a partner, so margin is set at a profit-share level; Broad/Harvard licence obligations not quantified",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: about 15,000 patients a year in the US and Europe (a small slice of the familial hypercholesterolaemia and high-risk patients not at goal on statins and PCSK9 drugs) at about $100,000 one-time = 1,500; one-time editing competes with cheap generics, injectable PCSK9 drugs and Lilly's editing programme",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "posApprovalPct": 8,
+   "posReason": "Phase 1 base 10; -2 for no human data yet and the high safety bar for permanent editing in a condition with safe chronic drugs (an earlier LNP base-editing PCSK9 programme in the field was paused for safety); NHP LDL-C cut of at least 90% for 10 months is the only efficacy evidence",
+   "remainingDevCostUSDm": 500,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 1.8,
+ "otherValueNote": "ATM sales of 677,178 shares for $1.9M gross after 30 Sep (to 6 Nov 2026), about $1.8M net. Not valued: retained parts of the Vertex Casgevy licence (the annual fees were sold to DRI) and BMS CD70 CAR-T milestones; the $56.8M DRI liability is left out of debt because it is repaid from those same sold Vertex fees.",
+ "thesis": "A CRISPR company that has narrowed to in vivo editing; its only clinical drug, EDIT-401, aims to raise the LDL receptor with one treatment and starts dosing in Australia, with first safety data in Q1 2027. Value is mostly its $190M of cash.",
+ "whyCheap": "No human data on EDIT-401, a crowded one-time cholesterol field led by Lilly, a history of discontinued programmes, and outstanding warrants on 55.6M shares from the May 2026 offering.",
+ "keyRisk": "EDIT-401 may show safety signals or too little LDL-C lowering in Part 1 of Strive, leaving the company with only cash and a licence book.",
+ "nextCatalyst": "EDIT-401 initial safety and tolerability data from the Strive Phase 1/2",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "Whether pre-funded warrants from the May 2026 offering remain outstanding (count not found); 55,555,556 ordinary warrants are not counted (exercise price not read). The DRI liability is excluded from debt by judgement; counting it would cut about $0.37 a share. Peak sales, cost and patent expiry are my estimates.",
+ "sources": [
+  {
+   "name": "Editas Medicine 10-Q for the quarter ended 30 Sep 2026 (cover shares, DRI liability, operating cash use, ATM, Vertex and BMS terms)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000103/edit-20260930.htm"
+  },
+  {
+   "name": "Editas Medicine Q3 2026 results and business update (BioSpace)",
+   "url": "https://biospace.com/press-releases/editas-medicine-announces-third-quarter-2026-results-and-business-updates"
+  },
+  {
+   "name": "stockanalysis.com EDIT price history (close 10 Dec 2026 $1.71)",
+   "url": "https://stockanalysis.com/stocks/edit/history/"
+  }
+ ],
+ "price": 1.71,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 263.9,
+ "country": "United States",
+ "_notes": "Shares 154,339,748 on the 10-Q cover (6 Nov 2026), which already includes the 677,178 ATM shares sold after quarter end. Market cap = 154.34M x $1.71 = $263.9M. Cash $93.2M + $97.0M marketable securities = $190.2M. Burn: nine-month operating cash use $73.8M = $24.6M a quarter; runway about 7.8 quarters (company: into 2H 2028). Q3 revenue $10.4M (BMS milestones). Price: stockanalysis.com history, close $1.71 on 10 Dec 2026."
+}

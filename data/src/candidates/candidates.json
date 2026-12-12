@@ -1,0 +1,2244 @@
+{
+ "asOf": "2026-12-11",
+ "priceDate": "2026-12-10",
+ "sweep": {
+  "source": "ClinicalTrials.gov",
+  "startedSince": "2023-01-01",
+  "trials": 686,
+  "found": 32,
+  "screened": 23,
+  "areas": [
+   {
+    "key": "car_t_autoimmune",
+    "label": "Cell therapy for autoimmune disease",
+    "short": "Cell therapy",
+    "trials": 130,
+    "sponsors": 57
+   },
+   {
+    "key": "in_vivo_car",
+    "label": "In vivo CAR-T",
+    "short": "In vivo CAR-T",
+    "trials": 16,
+    "sponsors": 12
+   },
+   {
+    "key": "t_cell_engagers",
+    "label": "T-cell engagers and other bispecific antibodies",
+    "short": "Bispecifics",
+    "trials": 329,
+    "sponsors": 136
+   },
+   {
+    "key": "bispecific_adc",
+    "label": "Bispecific antibody-drug conjugates",
+    "short": "Bispecific ADCs",
+    "trials": 32,
+    "sponsors": 16
+   },
+   {
+    "key": "radioligands",
+    "label": "Radioligands",
+    "short": "Radioligands",
+    "trials": 102,
+    "sponsors": 56
+   },
+   {
+    "key": "gene_editing",
+    "label": "Gene and RNA editing",
+    "short": "Editing",
+    "trials": 77,
+    "sponsors": 35
+   }
+  ]
+ },
+ "spendingTest": {
+  "years": 2
+ },
+ "notes": [
+  "Each quick value is one analyst pass made on 11 Dec 2026. Peak sales, odds and costs are that analyst's estimates and were not second-read.",
+  "A second reader checked the share count, price basis, cash and debt of six records against filings (Adicet, Cartesian, Compass, Janux, NovaBridge, Perspective) and made two small corrections.",
+  "Going-concern statements were looked for on 11 Dec 2026: read in the filing for twelve companies, in search excerpts of the filing for three, and in results releases for eight. Each row says which.",
+  "Newness was scored on 11 Dec 2026 with the Target evidence method. The weekly scan does not rescore these lines.",
+  "The dose check looked for trials that compare doses, doses changed after a safety problem, and sponsors that say a model chose the dose. No source said AI chose a dose for any of these drugs.",
+  "Where the Value screen's first pass already holds a quick record for a company, both values are shown. They come from different analysts on different dates and can differ twofold."
+ ],
+ "companies": [
+  {
+   "ticker": "ACET",
+   "area": "car_t_autoimmune",
+   "exchange": "Nasdaq",
+   "drug": "prula-cel (prulacabtagene leucel, formerly ADI-001)",
+   "mechanism": "Allogeneic CAR-engineered gamma delta T cells that deplete B cells",
+   "whatIsNew": "An off-the-shelf donor gamma delta T-cell product with a CAR, aimed at resetting B cells in lupus without the patient's own cells being collected and manufactured.",
+   "stage": "Phase 1 (SLE/LN, SSc); single-arm pivotal LN study in start-up",
+   "humanData": "Of 22 evaluable SLE/LN patients, 50% of evaluable LN patients had a complete renal response and 54% reached DORIS remission at 12 months, all off immunosuppressants, with no CRS or ICANS above Grade 2 (cutoff 28 Aug 2026).",
+   "nextEvent": "FDA meeting on non-renal lupus 4Q26; regulatory update and 12-month data on about 22 patients 1Q27; SSc Phase 1 data 2Q27.",
+   "doseNote": "",
+   "mainRisk": "Cash lasts only into 2H27, so a pivotal LN study needs new funding or a partner.",
+   "otherProgrammes": "ADI-212 for prostate cancer (IND cleared Aug 2026); in vivo CAR-T candidates, first to clinic 2H27",
+   "trials": [
+    {
+     "nct": "NCT06375993",
+     "phase": "Phase 1",
+     "status": "Enrolling by invitation",
+     "note": "Autoimmune basket: SLE with or without LN, SSc and others"
+    },
+    {
+     "nct": "NCT07100873",
+     "phase": "Phase 1",
+     "status": "Recruiting",
+     "note": "Rheumatoid arthritis, China sites"
+    },
+    {
+     "phase": "Pivotal",
+     "status": "Start-up",
+     "note": "Single-arm LN study, 12-month complete renal response endpoint"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "prula-cel (ADI-001)",
+     "disease": "lupus nephritis (CD20 CAR gamma delta T cells)",
+     "type": "cell therapy",
+     "score": 32,
+     "label": "Proven target, new disease",
+     "reason": "10 approved medicines already act on MS4A1 (Obinutuzumab, Ocrelizumab and others), but not in this disease as far as the record shows. 35 other drugs in trials do the same. None of the approved ones is a cell therapy.",
+     "caveat": "Obinutuzumab (a CD20 antibody) was approved in the US for lupus nephritis in Oct 2025, which Open Targets' record does not yet show; with it the step would be Follow-on and the score 12.",
+     "sources": [
+      {
+       "name": "Open Targets: MS4A1",
+       "url": "https://platform.opentargets.org/target/ENSG00000156738"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT06375993",
+       "url": "https://clinicaltrials.gov/study/NCT06375993"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07100873",
+       "url": "https://clinicaltrials.gov/study/NCT07100873"
+      },
+      {
+       "name": "Adicet Bio Reports Third Quarter 2026 Financial Results",
+       "url": "https://www.biospace.com/press-releases/adicet-bio-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": true,
+    "basis": "The 10-Q for the quarter ended 30 Sep 2026 (Note 1, liquidity and going concern) states substantial doubt about the company's ability to continue as a going concern.",
+    "sources": [
+     {
+      "name": "Adicet 10-Q Q3 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": {
+    "date": "2026-12-11",
+    "verdict": "confirmed",
+    "note": "Share count, price basis, cash and debt agree with the 10-Q for the quarter ended 30 Sep 2026: 9.36M common shares plus about 1.38M pre-funded warrants, no borrowings. Operating cash use was $59.2M in nine months, about $19.7M a quarter. The 10-Q states substantial doubt about the company's ability to continue as a going concern."
+   },
+   "sources": [
+    {
+     "name": "Adicet Bio Reports Third Quarter 2026 Financial Results",
+     "url": "https://www.biospace.com/press-releases/adicet-bio-reports-third-quarter-2026-financial-results-and-provides-business-updates",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/acet/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "CABA",
+   "area": "car_t_autoimmune",
+   "exchange": "Nasdaq",
+   "drug": "rese-cel (resecabtagene autoleucel, CABA-201)",
+   "mechanism": "Autologous CD19 CAR-T with a fully human CD19 binder",
+   "whatIsNew": "A single infusion of the patient's own CD19 CAR-T cells aims to reset the B-cell compartment and allow patients to stop all immunomodulators, which no approved myositis, scleroderma or myasthenia drug does.",
+   "stage": "Registrational (myositis; systemic sclerosis) plus Phase 1/2 in lupus, myasthenia gravis, pemphigus",
+   "humanData": "In myasthenia gravis 10 of 14 patients reached a meaningful MG-ADL gain off immunomodulators (mean -7.9 at 24 weeks in 10), and 6 of 7 SSc patients with a year of follow-up reached rCRISS-25, with no CRS in 12 MG patients.",
+   "nextEvent": "Go-forward preconditioning-free dose and plans 1H27; myositis registrational topline 2H27; myositis BLA 1Q28.",
+   "doseNote": "Single weight-based infusion; preconditioning-free dose exploration at higher doses in SLE, MG and PV will set the go-forward PC-free dose in 1H27.",
+   "mainRisk": "Shares trade below $1 (Nasdaq minimum-bid risk) and myositis enrollment slowed in 3Q26 after safety events elsewhere in the field.",
+   "otherProgrammes": "Rese-cel only (multiple indications)",
+   "trials": [
+    {
+     "nct": "NCT06154252",
+     "phase": "Phase 2/3",
+     "status": "Recruiting",
+     "note": "RESET-Myositis, registrational 17-patient DM/ASyS cohort"
+    },
+    {
+     "nct": "NCT06328777",
+     "phase": "Phase 2/3",
+     "status": "Recruiting",
+     "note": "RESET-SSc, registrational cohort of about 25 with ILD, FVC endpoint"
+    },
+    {
+     "nct": "NCT06121297",
+     "phase": "Phase 1/2",
+     "status": "Recruiting",
+     "note": "RESET-SLE/LN, incl. higher-dose preconditioning-free"
+    },
+    {
+     "nct": "NCT06359041",
+     "phase": "Phase 1/2",
+     "status": "Recruiting",
+     "note": "RESET-MG, preconditioning-free dose exploration"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "rese-cel (CABA-201)",
+     "disease": "idiopathic inflammatory myopathy (myositis (dermatomyositis, antisynthetase syndrome) lead registrational cohort; also systemic sclerosis, lupus, myasthenia gravis)",
+     "type": "cell therapy",
+     "score": 20,
+     "label": "Proven target, new disease",
+     "reason": "Nine approved medicines already act on CD19 (Axicabtagene Ciloleucel, Brexucabtagene Autoleucel and others), but not in this disease as far as the record shows. 104 other drugs in trials do the same.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: CD19",
+       "url": "https://platform.opentargets.org/target/ENSG00000177455"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT06154252",
+       "url": "https://clinicaltrials.gov/study/NCT06154252"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT06328777",
+       "url": "https://clinicaltrials.gov/study/NCT06328777"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT06121297",
+       "url": "https://clinicaltrials.gov/study/NCT06121297"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "The 10-Q for the quarter ended 30 Sep 2026 says cash of $299.4M funds operations for at least twelve months after the filing date. The June 2026 10-Q had stated substantial doubt; warrant exercises and share sales in the third quarter removed it.",
+    "sources": [
+     {
+      "name": "Cabaletta Bio 10-Q for the quarter ended 30 Sep 2026, basis of presentation",
+      "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000047/R10.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Cabaletta Bio Reports Third Quarter 2026 Financial Results",
+     "url": "https://biospace.com/press-releases/cabaletta-bio-reports-third-quarter-2026-financial-results-and-provides-business-update",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/caba/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "NKTX",
+   "area": "car_t_autoimmune",
+   "exchange": "Nasdaq",
+   "drug": "NKX019",
+   "mechanism": "Allogeneic, off-the-shelf CD19 CAR-NK cells with membrane-bound IL-15",
+   "whatIsNew": "Donor-derived natural killer cells carrying a CD19 CAR deplete B cells without the cytokine release and long persistence of CAR-T, and can be given outpatient in repeat cycles.",
+   "stage": "Phase 1/2 dose escalation (myositis and systemic sclerosis lead; also AAV, RA, LN, membranous nephropathy)",
+   "humanData": "At 4 billion cells per dose, 5 of 6 myositis patients had a moderate or major TIS response and 6 of 7 SSc patients reached rCRISS-25 by Day 90, with no CRS, ICANS or GvHD in 40 treated patients (data cutoff 18 Sep 2026).",
+   "nextEvent": "More clinical data and a registrational dose-selection plan in 1H27; FDA talks on registration paths in myositis and SSc.",
+   "doseNote": "Three doses after flu/cy (or cy alone) lymphodepletion; schedule shortened to Days 0, 2, 4 and a higher 6 billion-cell dose added versus 4 billion; registrational dose-selection plan due 1H27.",
+   "mainRisk": "Responses are in 6-7 patients per disease with 3 months of follow-up, and short-lived NK cells may need repeat cycles and still require lymphodepleting chemotherapy.",
+   "otherProgrammes": "NKX019 is the sole focus (multiple indications)",
+   "trials": [
+    {
+     "nct": "NCT06557265",
+     "phase": "Phase 1/2",
+     "status": "Recruiting",
+     "note": "Ntrust-1 autoimmune basket"
+    },
+    {
+     "nct": "NCT06733935",
+     "phase": "Phase 1/2",
+     "status": "Recruiting",
+     "note": "Ntrust-2 immune-mediated diseases incl. myositis, SSc"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "NKX019",
+     "disease": "idiopathic inflammatory myopathy (myositis and systemic sclerosis lead; CAR-NK)",
+     "type": "cell therapy",
+     "score": 20,
+     "label": "Proven target, new disease",
+     "reason": "Nine approved medicines already act on CD19 (Axicabtagene Ciloleucel, Brexucabtagene Autoleucel and others), but not in this disease as far as the record shows. 104 other drugs in trials do the same.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: CD19",
+       "url": "https://platform.opentargets.org/target/ENSG00000177455"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT06557265",
+       "url": "https://clinicaltrials.gov/study/NCT06557265"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT06733935",
+       "url": "https://clinicaltrials.gov/study/NCT06733935"
+      },
+      {
+       "name": "Nkarta Reports Third Quarter 2026 Financial Results",
+       "url": "https://biospace.com/press-releases/nkarta-reports-third-quarter-2026-financial-results-and-provides-business-update"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "The third-quarter results release says cash funds the operating plan into 2029 and does not mention going concern. The 10-Q itself was not read.",
+    "sources": [
+     {
+      "name": "Nkarta Q3 2026 results release",
+      "url": "https://biospace.com/press-releases/nkarta-reports-third-quarter-2026-financial-results-and-provides-business-update"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Nkarta Reports Third Quarter 2026 Financial Results",
+     "url": "https://biospace.com/press-releases/nkarta-reports-third-quarter-2026-financial-results-and-provides-business-update",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Nkarta Reports Initial NKX019 Clinical Responses in Myositis and Systemic Sclerosis Trials",
+     "url": "https://finviz.com/news/419077/nkarta-reports-initial-nkx019-clinical-responses-in-myositis-and-systemic-sclerosis-trials",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/nktx/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "RNAC",
+   "area": "car_t_autoimmune",
+   "exchange": "Nasdaq",
+   "drug": "Descartes-08",
+   "mechanism": "Autologous mRNA-engineered BCMA CAR-T (transient expression)",
+   "whatIsNew": "The CAR is delivered as mRNA so expression fades within days, allowing repeat outpatient dosing without preconditioning chemotherapy, unlike approved DNA-integrated CAR-T products.",
+   "stage": "Phase 3 (myasthenia gravis); Phase 2 myositis; Phase 1/2 pediatric",
+   "humanData": "Five MG patients retreated after relapse had a mean MG-ADL reduction of 6.6 points at Month 12, with no new safety signals.",
+   "nextEvent": "AURORA Phase 3 topline 1Q27; BLA mid-2027; TRITON and HELIOS data 1H27.",
+   "doseNote": "Fixed schedule of six once-weekly outpatient infusions, no preconditioning; how the dose was chosen is not stated.",
+   "mainRisk": "A single Phase 3 readout in a crowded MG market (FcRn, complement) decides most of the value, and transient CAR expression may give less durable effect than integrating CAR-T.",
+   "otherProgrammes": "In vivo CAR-T with WestGene LNPs (preclinical); next-gen BCMA constructs",
+   "trials": [
+    {
+     "nct": "NCT06799247",
+     "phase": "Phase 3",
+     "status": "Active",
+     "note": "AURORA, randomized placebo-controlled, about 100 AChR+ MG patients, six weekly infusions, MG-ADL at Month 4"
+    },
+    {
+     "nct": "NCT07391605",
+     "phase": "Phase 2",
+     "status": "Ongoing",
+     "note": "TRITON, randomized placebo-controlled myositis (DM, ASyS)"
+    },
+    {
+     "phase": "Phase 1/2",
+     "status": "Enrolling",
+     "note": "HELIOS pediatric incl. juvenile DM"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "Descartes-08",
+     "disease": "myasthenia gravis (mRNA BCMA CAR-T)",
+     "type": "cell therapy",
+     "score": 32,
+     "label": "Proven target, new disease",
+     "reason": "Five approved medicines already act on TNFRSF17 (Ciltacabtagene Autoleucel, Idecabtagene Vicleucel and others), but not in this disease as far as the record shows. 48 other drugs in trials do the same. None of the approved ones is a cell therapy.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: TNFRSF17",
+       "url": "https://platform.opentargets.org/target/ENSG00000048462"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT06799247",
+       "url": "https://clinicaltrials.gov/study/NCT06799247"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07391605",
+       "url": "https://clinicaltrials.gov/study/NCT07391605"
+      },
+      {
+       "name": "Cartesian Q3 2026 earnings release (8-K exhibit 99.1)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001453687/000145368726000110/exhibit991_earningsrelease.htm"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "A second reader found no going-concern statement in the latest periodic filing.",
+    "sources": [
+     {
+      "name": "Cartesian 10-Q Q3 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1453687/000145368726000111/rnac-20260930.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": {
+    "date": "2026-12-11",
+    "verdict": "confirmed",
+    "note": "Agrees with the 10-Q for the quarter ended 30 Sep 2026: 34.2M shares with the Series A preferred counted as converted (about 33.33 common shares each) and the Series B at one for one; a $50.0M term loan. The $346.0M contingent value right is paid only from proceeds of the Sobi licence and other legacy assets, and the company has no duty to fund it, so leaving it out, with those assets unvalued, is right. Operating cash use was $70.9M in nine months, about $23.6M a quarter against 22 in the record."
+   },
+   "sources": [
+    {
+     "name": "Cartesian Q3 2026 earnings release (8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001453687/000145368726000110/exhibit991_earningsrelease.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/rnac/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "AUTL",
+   "area": "car_t_autoimmune",
+   "exchange": "Nasdaq",
+   "drug": "obe-cel (obecabtagene autoleucel; marketed as AUCATZYL for adult B-ALL)",
+   "mechanism": "Autologous CD19 CAR-T with a fast off-rate CD19 binder",
+   "whatIsNew": "An already approved leukaemia CAR-T with a low-affinity CD19 binder, being tested to reset B cells in lupus and progressive MS, where no approved therapy removes autoreactive B cells this deeply.",
+   "stage": "Pivotal Phase 2 (lupus nephritis); Phase 1 SLE and progressive MS",
+   "humanData": "In CARLYSLE 15 SLE patients were dosed at 50M or 100M cells with no ICANS, IEC-HS or Grade 3+ CRS, up to 25 months follow-up; no 2026 remission rate is published in the pages read.",
+   "nextEvent": "AUTO8 amyloidosis data at ASH 12 Dec 2026; BOBCAT MS data at ECTRIMS Oct 2027 (delayed); LUMINA LN data 2028.",
+   "doseNote": "CARLYSLE used 50M (8 adults, 3 adolescents) or 100M (4 adults) cells; BOBCAT is evaluating flu/cy versus bendamustine lymphodepletion.",
+   "mainRisk": "Autoimmune readouts are slow (MS delayed to Oct 2027, LN in 2028) and value rests mostly on AUCATZYL sales, which dipped sequentially in Q3 2026. ADS price is below $1.",
+   "otherProgrammes": "AUCATZYL commercial sales (about $41.2M in Q3 2026); AUTO8 in AL amyloidosis",
+   "trials": [
+    {
+     "phase": "Phase 1",
+     "status": "Ongoing",
+     "note": "CARLYSLE, severe refractory SLE, adults and adolescents"
+    },
+    {
+     "phase": "Phase 2 (pivotal)",
+     "status": "Enrolling in five countries",
+     "note": "LUMINA, refractory lupus nephritis"
+    },
+    {
+     "phase": "Phase 1",
+     "status": "Ongoing",
+     "note": "BOBCAT, progressive multiple sclerosis"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "obe-cel (lupus nephritis)",
+     "disease": "lupus nephritis (approved as Aucatzyl in adult B-ALL)",
+     "type": "cell therapy",
+     "score": 20,
+     "label": "Proven target, new disease",
+     "reason": "Nine approved medicines already act on CD19 (Axicabtagene Ciloleucel, Brexucabtagene Autoleucel and others), but not in this disease as far as the record shows. 104 other drugs in trials do the same.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: CD19",
+       "url": "https://platform.opentargets.org/target/ENSG00000177455"
+      },
+      {
+       "name": "Autolus Q3 2026 results (8-K exhibit 99.1)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001730463/000173046326000141/autlex-991pr111026.htm"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "The 10-Q for the quarter ended 30 Sep 2026 says existing resources fund operations for at least one year after the statements were issued, and management found no substantial doubt.",
+    "sources": [
+     {
+      "name": "Autolus 10-Q for the quarter ended 30 Sep 2026, going concern",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/R9.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Autolus Q3 2026 results (8-K exhibit 99.1)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001730463/000173046326000141/autlex-991pr111026.htm",
+     "date": "2026-11-10"
+    },
+    {
+     "name": "Autolus presents longer-term follow-up data from CARLYSLE at ACR Convergence 2026",
+     "url": "https://finviz.com/news/420513/autolus-therapeutics-presents-longer-term-follow-up-data-from-carlysle-trial-at-the-american-college-of-rheumatology-convergence-2026",
+     "date": "2026-11-10"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/autl/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "FATE",
+   "area": "car_t_autoimmune",
+   "exchange": "Nasdaq",
+   "drug": "FT819",
+   "mechanism": "Off-the-shelf iPSC-derived CD19 CAR-T (TRAC-targeted CAR)",
+   "whatIsNew": "An off-the-shelf CAR-T cell made from a clonal iPSC line, given with no fludarabine (or no conditioning at all), in place of personalised cell products.",
+   "stage": "Phase 2 potentially registrational (lupus nephritis); Phase 1 SLE/SSc basket",
+   "humanData": "Across 29 autoimmune patients no ICANS, GvHD or DLT and Grade 1-2 CRS in 5 (17%); both LN patients with 6-month follow-up reached a renal response and all 4 SSc patients reached rCRISS-25 at 3 months.",
+   "nextEvent": "FT839 first dosing by year-end 2026; RECLAIM-LN enrolling (no 2027 date given).",
+   "doseNote": "Single fixed dose of 900 million cells with bendamustine conditioning in RECLAIM-LN; conditioning-free arm being studied; how the dose was chosen is not stated.",
+   "mainRisk": "Persistence of allogeneic iPSC cells without fludarabine is short, so depth and durability of B-cell reset may fall short of autologous CAR-T.",
+   "otherProgrammes": "FT839 CD19/CD38 CAR-T (Phase 1/2, no conditioning); FT836 MICA/B CAR-T in solid tumours",
+   "trials": [
+    {
+     "nct": "NCT06308978",
+     "phase": "Phase 1",
+     "status": "Recruiting",
+     "note": "FT819-102 autoimmune basket (SLE, LN, SSc)"
+    },
+    {
+     "nct": "NCT07570862",
+     "phase": "Phase 2",
+     "status": "Recruiting",
+     "note": "RECLAIM-LN, single-arm, about 53 patients, CRR at Week 26, first patient treated Aug 2026"
+    },
+    {
+     "nct": "NCT07800871",
+     "phase": "Phase 1/2",
+     "status": "Recruiting",
+     "note": "FT839 (CD19/CD38) COMPLETE basket, no conditioning chemotherapy"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "FT819",
+     "disease": "lupus nephritis (iPSC-derived CD19 CAR-T)",
+     "type": "cell therapy",
+     "score": 20,
+     "label": "Proven target, new disease",
+     "reason": "Nine approved medicines already act on CD19 (Axicabtagene Ciloleucel, Brexucabtagene Autoleucel and others), but not in this disease as far as the record shows. 104 other drugs in trials do the same.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: CD19",
+       "url": "https://platform.opentargets.org/target/ENSG00000177455"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT06308978",
+       "url": "https://clinicaltrials.gov/study/NCT06308978"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07570862",
+       "url": "https://clinicaltrials.gov/study/NCT07570862"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07800871",
+       "url": "https://clinicaltrials.gov/study/NCT07800871"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "The third-quarter results release guides cash to mid-2028, counting a grant not yet received, and a third-party summary of the 10-Q says cash covers at least twelve months. The 10-Q itself was not read.",
+    "sources": [
+     {
+      "name": "Fate Q3 2026 results release",
+      "url": "https://biospace.com/press-releases/fate-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates"
+     },
+     {
+      "name": "Quartr Q3 2026 summary",
+      "url": "https://quartr.com/events/fate-therapeutics-inc-fate-q3-2026_3g3lB5nf"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Fate Therapeutics Reports Third Quarter 2026 Financial Results",
+     "url": "https://biospace.com/press-releases/fate-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/fate/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "SANA",
+   "area": "in_vivo_car",
+   "exchange": "Nasdaq",
+   "drug": "SG293 (next-generation version of SG299)",
+   "mechanism": "CD8-targeted fusosome (enveloped vector) that delivers a CD19 CAR gene to CD8+ T cells in the body",
+   "whatIsNew": "The CAR-T cells are made inside the patient by an infused CD8-targeted vector, with no cell collection, manufacturing or (in primate studies) lymphodepleting chemotherapy.",
+   "stage": "Preclinical; first-in-human study planned 1Q27 (non-Hodgkin lymphoma first, autoimmune later)",
+   "humanData": "none yet",
+   "nextEvent": "Clinical start 1Q27; first-in-human data in NHL as early as 1H27; SC451 type 1 diabetes IND and Phase 1/2 start as early as 2026.",
+   "doseNote": "",
+   "mainRisk": "Cash runs only into mid-2027, before much human data can mature, so dilution is likely, and in vivo vectors carry delivery and off-target safety risk.",
+   "otherProgrammes": "SC451 hypoimmune iPSC islet cells for type 1 diabetes (IND planned); SG227 BCMA fusosome (preclinical)",
+   "trials": [],
+   "newness": [
+    {
+     "drug": "SG293",
+     "disease": "non-Hodgkin lymphoma (in vivo CD19 CAR delivered to CD8 T cells; first-in-human planned 1Q27; modality written as the tracker writes in vivo CAR-T (LEGN lb2501: cell therapy))",
+     "type": "cell therapy",
+     "score": 0,
+     "label": "Follow-on",
+     "reason": "Nine approved medicines already act on CD19 in the same or a related disease (Axicabtagene Ciloleucel, Brexucabtagene Autoleucel and others). 104 other drugs in trials do the same.",
+     "caveat": "Not yet in human trials (first-in-human planned 1Q 2027); scored on its planned first use, non-Hodgkin lymphoma, where CD19 CAR-Ts are approved.",
+     "sources": [
+      {
+       "name": "Open Targets: CD19",
+       "url": "https://platform.opentargets.org/target/ENSG00000177455"
+      },
+      {
+       "name": "Open Targets: CD8A",
+       "url": "https://platform.opentargets.org/target/ENSG00000153563"
+      },
+      {
+       "name": "Sana Biotechnology Reports Third Quarter 2026 Financial Results and Business Updates",
+       "url": "https://biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": true,
+    "basis": "The 10-Q for the quarter ended 30 Sep 2026 (Note 1) says capital resources may not last a year from the report date and states substantial doubt about the company's ability to continue as a going concern.",
+    "sources": [
+     {
+      "name": "Sana 10-Q for the quarter ended 30 Sep 2026, Note 1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526449836/R11.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Sana Biotechnology Reports Third Quarter 2026 Financial Results and Business Updates",
+     "url": "https://biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/sana/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "JANX",
+   "area": "t_cell_engagers",
+   "exchange": "Nasdaq",
+   "drug": "JANX007 (PSMA-TRACTr); JANX011 (CD19-ARM)",
+   "mechanism": "Tumour-activated (protease-unmasked) PSMA x CD3 T-cell engager; JANX011 is a CD19 T-cell engager that binds only TRBV6-expressing T cells, for autoimmune disease",
+   "whatIsNew": "JANX007 is masked so it engages T cells mainly inside the tumour, aiming to cut the cytokine release that has limited PSMA engagers in prostate cancer; JANX011 recruits only a T-cell subset to deplete B cells with less cytokine release.",
+   "stage": "JANX007 Phase 1b (taxane-naive and darolutamide combination); JANX011 Phase 1 (healthy volunteers); JANX014 and JANX013+JANX007 Phase 1",
+   "humanData": "JANX007 (Oct 2025 cutoff): PSA50 73% in 85 evaluable patients at 2 mg or more, median rPFS 7.3 months in 108 patients; JANX011: single subcutaneous 3 mg dose gave >90% B-cell depletion in 3 of 5 healthy volunteers, CRS grade 1 in 4 of 5 at 3 mg, no serious events in 25 (Nov 2026).",
+   "nextEvent": "Further JANX007 Phase 1b data at a medical congress in 1H 2027 (Q3 2026 release); JANX011 patient studies planned after dose selection.",
+   "doseNote": "JANX007 tested once-weekly vs every-two-week expansions, with dose optimisation ongoing in Phase 1b; JANX011 given subcutaneously without step-up dosing in single ascending doses 30 ug-3 mg, with data meant to guide dose selection.",
+   "mainRisk": "JANX007's radiographic PFS so far is not clearly better than existing late-line prostate cancer options, and JANX008 (EGFR) was discontinued in April 2026, so the platform's reach beyond PSA is unproven.",
+   "otherProgrammes": "JANX014 (double-masked PSMA TRACTr), JANX013 (CD28 co-stimulator), JANX011 (CD19-ARM, autoimmune)",
+   "trials": [
+    {
+     "nct": "NCT07813637",
+     "phase": "Phase 1",
+     "status": "Recruiting",
+     "note": "JANX013 (CD28 TRACIr) with JANX007 in mCRPC, started Sept 2026"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "JANX011",
+     "disease": "systemic lupus erythematosus (healthy-volunteer Phase 1; autoimmune use not yet named, lupus assumed)",
+     "type": "bispecific antibody",
+     "score": 20,
+     "label": "Proven target, new disease",
+     "reason": "Nine approved medicines already act on CD19 (Axicabtagene Ciloleucel, Brexucabtagene Autoleucel and others), but not in this disease as far as the record shows. 104 other drugs in trials do the same.",
+     "caveat": "The autoimmune disease is not yet named (healthy-volunteer Phase 1); lupus was assumed. Inebilizumab (a CD19 antibody approved in neuromyelitis optica, IgG4-related disease and myasthenia gravis) is not in Open Targets' CD19 record, which matters only if the lead use becomes one of those.",
+     "sources": [
+      {
+       "name": "Open Targets: CD19",
+       "url": "https://platform.opentargets.org/target/ENSG00000177455"
+      },
+      {
+       "name": "Open Targets: CD3E",
+       "url": "https://platform.opentargets.org/target/ENSG00000198851"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07813637",
+       "url": "https://clinicaltrials.gov/study/NCT07813637"
+      },
+      {
+       "name": "Janux Therapeutics Reports Third Quarter 2026 Financial Results and Business Highlights",
+       "url": "https://finviz.com/news/417618/janux-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights"
+      }
+     ]
+    },
+    {
+     "drug": "JANX007",
+     "disease": "prostate cancer (metastatic castration-resistant prostate cancer)",
+     "type": "bispecific antibody",
+     "score": 12,
+     "label": "Follow-on",
+     "reason": "One approved medicine already acts on FOLH1; their diseases are not on file, so it counts as a follow-on. 16 other drugs in trials do the same. None of the approved ones is a bispecific antibody.",
+     "caveat": "Lutetium vipivotide tetraxetan (Pluvicto) has no disease on file, so the method calls it a Follow-on by default; it is in fact approved in prostate cancer, so the result is right.",
+     "sources": [
+      {
+       "name": "Open Targets: FOLH1",
+       "url": "https://platform.opentargets.org/target/ENSG00000086205"
+      },
+      {
+       "name": "Open Targets: CD3E",
+       "url": "https://platform.opentargets.org/target/ENSG00000198851"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07813637",
+       "url": "https://clinicaltrials.gov/study/NCT07813637"
+      },
+      {
+       "name": "Janux Therapeutics Reports Third Quarter 2026 Financial Results and Business Highlights",
+       "url": "https://finviz.com/news/417618/janux-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "A second reader found no going-concern statement in the latest periodic filing.",
+    "sources": [
+     {
+      "name": "Janux 10-Q Q3 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526449918/janx-20260930.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": {
+    "date": "2026-12-11",
+    "verdict": "confirmed",
+    "note": "Cash, debt and the share count agree with the filings; the number of pre-funded warrants is implied by the weighted average and is not stated. Operating cash use was $25.2M in the third quarter against 22 in the record, so the runway is roughly 38 to 43 quarters. No borrowings."
+   },
+   "sources": [
+    {
+     "name": "Janux Therapeutics Reports Third Quarter 2026 Financial Results and Business Highlights",
+     "url": "https://finviz.com/news/417618/janux-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Janux's JANX011 T-cell engager shows deep B-cell depletion in Phase 1 healthy volunteer study",
+     "url": "https://www.biopharminternational.com/view/janux-s-janx011-t-cell-engager-shows-deep-b-cell-depletion-in-phase-1-healthy-volunteer-study",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "JANX007 shows promising efficacy, safety in phase 1 trial update",
+     "url": "https://www.targetedonc.com/view/janx007-shows-promising-efficacy-safety-in-phase-1-trial-update",
+     "date": "2025-12"
+    },
+    {
+     "name": "JANX quote",
+     "url": "https://stockanalysis.com/stocks/janx/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "XNCR",
+   "area": "t_cell_engagers",
+   "exchange": "Nasdaq",
+   "drug": "XmAb819 (lead); plamotamab and XmAb657 in autoimmune disease",
+   "mechanism": "ENPP3 x CD3 2+1 bispecific T-cell engager for kidney cancer; CD20 x CD3 and CD19 x CD3 engagers for rheumatoid arthritis and other immune diseases",
+   "whatIsNew": "Directs T cells to ENPP3 on clear cell kidney cancer cells, a target no approved kidney cancer medicine uses; the autoimmune engagers aim to reset B cells without cell therapy.",
+   "stage": "XmAb819 Phase 1 expansion, recommended Phase 3 dose chosen; plamotamab Phase 1b in RA; XmAb657 Phase 1",
+   "humanData": "XmAb819 at 400 ug/kg IV in late-line clear cell kidney cancer: 5 of 11 evaluable patients had confirmed partial responses (45.5%); 5.9% of 68 stopped for related side effects (ESMO, Oct 2026).",
+   "nextEvent": "More XmAb819 400 ug/kg and subcutaneous data 1H 2027; FDA talks on accelerated approval 1H 2027; Phase 3 vs tivozanib by end-2027; XmAb942 Phase 2b UC primary readout 2H 2027 (Q3 2026 release).",
+   "doseNote": "400 ug/kg IV selected as proposed recommended Phase 3 dose; subcutaneous dose escalation under way; CRS rates and step-up scheme not stated in the release.",
+   "mainRisk": "The kidney cancer response rate rests on 11 patients, and the company spreads money across many programmes including a non-engager TL1A antibody.",
+   "otherProgrammes": "XmAb942 (anti-TL1A, Phase 2b UC); royalties/milestones on xaluritamig (Amgen) and ASP2138 (Astellas)",
+   "trials": [
+    {
+     "nct": "NCT06276491",
+     "phase": "Phase 1",
+     "status": "Recruiting",
+     "note": "XmAb541 (CLDN6 x CD3), solid tumours"
+    },
+    {
+     "nct": "NCT07593092",
+     "phase": "Phase 1",
+     "status": "Recruiting",
+     "note": "XmAb541 + XmAb808 (B7-H3 x CD28) combination"
+    },
+    {
+     "nct": "NCT07713485",
+     "phase": "Phase 1",
+     "status": "Recruiting",
+     "note": "XmAb412 (TL1A x IL-23p19 bispecific), healthy participants"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "XmAb819",
+     "disease": "clear cell renal carcinoma",
+     "type": "bispecific antibody",
+     "score": 100,
+     "label": "First on its target",
+     "reason": "No approved medicine acts on ENPP3, and no other drug doing so has reached Phase 3. No other drug in trials does the same.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: ENPP3",
+       "url": "https://platform.opentargets.org/target/ENSG00000154269"
+      },
+      {
+       "name": "Open Targets: CD3E",
+       "url": "https://platform.opentargets.org/target/ENSG00000198851"
+      },
+      {
+       "name": "Xencor Reports Third Quarter 2026 Financial Results",
+       "url": "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results"
+      }
+     ]
+    },
+    {
+     "drug": "plamotamab (RA)",
+     "disease": "rheumatoid arthritis",
+     "type": "bispecific antibody",
+     "score": 0,
+     "label": "Follow-on",
+     "reason": "10 approved medicines already act on MS4A1 in the same or a related disease (Ocrelizumab, Ofatumumab and others). 35 other drugs in trials do the same.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: MS4A1",
+       "url": "https://platform.opentargets.org/target/ENSG00000156738"
+      },
+      {
+       "name": "Open Targets: CD3E",
+       "url": "https://platform.opentargets.org/target/ENSG00000198851"
+      },
+      {
+       "name": "Xencor Reports Third Quarter 2026 Financial Results",
+       "url": "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "The third-quarter results release says cash funds operations into 2029 and does not mention going concern. The 10-Q itself was not read.",
+    "sources": [
+     {
+      "name": "Xencor Q3 2026 results release",
+      "url": "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Xencor Reports Third Quarter 2026 Financial Results",
+     "url": "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "XNCR quote",
+     "url": "https://stockanalysis.com/stocks/xncr/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "ACRS",
+   "area": "t_cell_engagers",
+   "exchange": "Nasdaq",
+   "drug": "ATI-052",
+   "mechanism": "TSLP x IL-4R alpha bispecific antibody",
+   "whatIsNew": "Blocks the upstream alarm signal TSLP and the IL-4/IL-13 receptor in one antibody, whereas approved medicines (tezepelumab, dupilumab) each block only one of these.",
+   "stage": "Phase 1b proof-of-concept done (atopic dermatitis, asthma); Phase 2b in eosinophilic oesophagitis planned early 2027",
+   "humanData": "Phase 1b: in atopic dermatitis at week 8, placebo-adjusted EASI change 45%, EASI-50 78%, itch 43%; in asthma a single dose cut FeNO 59% at day 15 with a 200 ml placebo-adjusted FEV1 gain; no conjunctivitis (Q3 2026 release; n not stated).",
+   "nextEvent": "Phase 2b in eosinophilic oesophagitis to start early 2027; choice of a second Phase 2b indication (atopic dermatitis or asthma) expected shortly (5 Nov 2026).",
+   "doseNote": "",
+   "mainRisk": "Phase 1b results come from small groups with sample sizes not stated, and the company's single-target anti-TSLP antibody bosakitug missed the primary endpoint of its Phase 2 atopic dermatitis trial (release of 16 Nov 2026).",
+   "otherProgrammes": "bosakitug (anti-TSLP; missed its Phase 2 atopic dermatitis endpoint, Nov 2026); modzatinib (Phase 2b lichen planus); ATI-9494 (ITK/TXK inhibitor, IND)",
+   "trials": [],
+   "newness": [
+    {
+     "drug": "ATI-052",
+     "disease": "atopic eczema (Phase 1b in atopic dermatitis and asthma; Phase 2b planned in eosinophilic oesophagitis)",
+     "type": "bispecific antibody",
+     "score": 8,
+     "label": "Follow-on",
+     "reason": "Scored on IL4R, the newest of its 2 targets. One approved medicine already blocks IL4R in the same or a related disease (Dupilumab). Three other drugs in trials do the same. Human genetics: strong.",
+     "caveat": "Follow-on rests on the drug note naming asthma, where tezepelumab (TSLP) is approved, and on dupilumab (IL4R) in atopic dermatitis; with atopic dermatitis alone the method scores it on TSLP as a Proven target, new disease, 20 (20+0+0). The planned Phase 2b is in eosinophilic oesophagitis, where dupilumab is approved.",
+     "sources": [
+      {
+       "name": "Open Targets: TSLP",
+       "url": "https://platform.opentargets.org/target/ENSG00000145777"
+      },
+      {
+       "name": "Open Targets: IL4R",
+       "url": "https://platform.opentargets.org/target/ENSG00000077238"
+      },
+      {
+       "name": "Open Targets evidence: IL4R and atopic eczema",
+       "url": "https://platform.opentargets.org/evidence/ENSG00000077238/MONDO_0004980"
+      },
+      {
+       "name": "Aclaris Therapeutics Reports Third Quarter 2026 Financial Results and Provides Corporate and Clinical Update",
+       "url": "https://finviz.com/news/416692/aclaris-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-and-clinical-update"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "Search excerpts of the 10-Q for the quarter ended 30 Sep 2026 say management does not believe substantial doubt exists; the results release guides cash through the first half of 2029. The filing itself was not read.",
+    "sources": [
+     {
+      "name": "Aclaris 10-Q, quarter ended 30 Sep 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001557746/000110465926123374/acrs-20260930x10q.htm"
+     },
+     {
+      "name": "Aclaris Q3 2026 results release",
+      "url": "https://finviz.com/news/416692/aclaris-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-and-clinical-update"
+     }
+    ]
+   },
+   "cashSinceUSDm": 46.5,
+   "cashSinceNote": "the net proceeds of the October 2026 share offering ($50.0M gross, net assumed at 93%)",
+   "check": null,
+   "sources": [
+    {
+     "name": "Aclaris Therapeutics Reports Third Quarter 2026 Financial Results and Provides Corporate and Clinical Update",
+     "url": "https://finviz.com/news/416692/aclaris-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-and-clinical-update",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "ACRS quote",
+     "url": "https://stockanalysis.com/stocks/acrs/",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "Aclaris: top-line Phase 2 results for bosakitug (ATI-045) in atopic dermatitis",
+     "url": "https://finviz.com/news/422894/aclaris-therapeutics-announces-top-line-phase-2-results-for-its-anti-tslp-monoclonal-antibody-bosakitug-ati-045-in-atopic-dermatitis-ad",
+     "date": "2026-11-16"
+    }
+   ]
+  },
+  {
+   "ticker": "CMPX",
+   "area": "t_cell_engagers",
+   "exchange": "Nasdaq",
+   "drug": "tovecimig (CTX-009); CTX-8371; CTX-10726",
+   "mechanism": "Tovecimig: DLL4 x VEGF-A bispecific antibody; CTX-8371: PD-1 x PD-L1 bispecific; CTX-10726: PD-1 x VEGF-A bispecific",
+   "whatIsNew": "Tovecimig blocks both DLL4/Notch and VEGF-A blood-vessel signalling in one molecule, a combination no approved biliary tract cancer medicine covers.",
+   "stage": "Tovecimig: randomised Phase 2/3 completed, BLA being prepared; CTX-8371 Phase 1 expansion; CTX-10726 Phase 1 dose escalation",
+   "humanData": "COMPANION-002 in second-line biliary tract cancer: response 18.0% vs 5.3% with paclitaxel alone (p=0.023), median PFS 4.7 vs 2.6 months (HR 0.44), overall survival not significant (crossover-adjusted HR 0.85, p=0.53).",
+   "nextEvent": "Further FDA engagement on a BLA for tovecimig (no date given); CTX-8371 and CTX-10726 updates expected later in 2026; CTX-8371 first-stage expansion data 2H 2027 (Q3 2026 release).",
+   "doseNote": "CTX-8371 expansion cohorts each split half at 3.0 mg/kg and half at 10.0 mg/kg (two-dose comparison); CTX-10726 uses 3+3 escalation at 0.3-10 mg/kg.",
+   "mainRisk": "In September 2026 the FDA asked for an additional study showing a survival benefit before a tovecimig BLA, and the company disagrees.",
+   "otherProgrammes": "CTX-471 (anti-CD137, Phase 2 in CD56-positive tumours)",
+   "trials": [],
+   "newness": [
+    {
+     "drug": "tovecimig (CTX-009)",
+     "disease": "biliary tract cancer (second-line biliary tract cancer; randomised Phase 2/3 done)",
+     "type": "bispecific antibody",
+     "score": 100,
+     "label": "First on its target",
+     "reason": "Scored on DLL4, the newest of its 2 targets. No approved medicine blocks DLL4, and no other drug doing so has reached Phase 3. No other drug in trials does the same. Human genetics: weak.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: DLL4",
+       "url": "https://platform.opentargets.org/target/ENSG00000128917"
+      },
+      {
+       "name": "Open Targets: VEGFA",
+       "url": "https://platform.opentargets.org/target/ENSG00000112715"
+      },
+      {
+       "name": "Open Targets evidence: VEGFA and biliary tract cancer",
+       "url": "https://platform.opentargets.org/evidence/ENSG00000112715/MONDO_0003060"
+      },
+      {
+       "name": "Compass Therapeutics Reports 2026 Third Quarter Financial Results and Provides Corporate Update",
+       "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+      }
+     ]
+    },
+    {
+     "drug": "CTX-8371",
+     "disease": "non-small cell lung carcinoma (Phase 1 expansion in solid tumours after PD-1 treatment; disease not named in the candidate record, lung cancer assumed)",
+     "type": "bispecific antibody",
+     "score": 0,
+     "label": "Follow-on",
+     "reason": "Scored on PDCD1, the newest of its 2 targets. 11 approved medicines already block PDCD1 in the same or a related disease (Cemiplimab, Nivolumab and others). 66 other drugs in trials do the same. Human genetics: none found.",
+     "caveat": "The disease was not named in the candidate record; non-small cell lung cancer was assumed. Any common solid tumour gives the same Follow-on result on PD-1.",
+     "sources": [
+      {
+       "name": "Open Targets: PDCD1",
+       "url": "https://platform.opentargets.org/target/ENSG00000188389"
+      },
+      {
+       "name": "Open Targets: CD274",
+       "url": "https://platform.opentargets.org/target/ENSG00000120217"
+      },
+      {
+       "name": "Open Targets evidence: PDCD1 and non-small cell lung carcinoma",
+       "url": "https://platform.opentargets.org/evidence/ENSG00000188389/MONDO_0005233"
+      },
+      {
+       "name": "Compass Therapeutics Reports 2026 Third Quarter Financial Results and Provides Corporate Update",
+       "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+      }
+     ]
+    }
+   ],
+   "dose": {
+    "drug": "CTX-8371",
+    "question": "Which of two doses goes forward?",
+    "due": "First-stage expansion data 2H 2027",
+    "dueDate": "2027-09-30",
+    "why": "Dose optimisation",
+    "material": false,
+    "signals": [
+     {
+      "type": "A",
+      "nct": "n/a",
+      "arms": "Expansion cohorts split half 3.0 mg/kg and half 10.0 mg/kg (doseNote; randomisation not confirmed, no NCT on file)",
+      "status": "n/a",
+      "primaryCompletion": "n/a"
+     }
+    ],
+    "sources": []
+   },
+   "goingConcern": {
+    "stated": false,
+    "basis": "A second reader found no going-concern statement in the latest periodic filing.",
+    "sources": [
+     {
+      "name": "Compass 10-Q Q3 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007258/cmpx20260930_10q.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": {
+    "date": "2026-12-11",
+    "verdict": "confirmed",
+    "note": "Agrees with the 10-Q for the quarter ended 30 Sep 2026: 180.09M common shares plus 6.71M pre-funded warrants, no borrowings, and operating cash use of $48.3M in nine months (about $16.1M a quarter). On 22 Sep 2026 the company said the FDA had asked for a trial showing a survival benefit before a tovecimig filing. An 8-K of 20 Nov 2026 reports a notice about an exchange listing standard; its text was not read."
+   },
+   "sources": [
+    {
+     "name": "Compass Therapeutics Reports 2026 Third Quarter Financial Results and Provides Corporate Update",
+     "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "CMPX quote",
+     "url": "https://stockanalysis.com/stocks/cmpx/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "CNTX",
+   "area": "t_cell_engagers",
+   "exchange": "Nasdaq",
+   "drug": "CTIM-76",
+   "mechanism": "Claudin 6 x CD3 bispecific T-cell engager",
+   "whatIsNew": "Directs T cells against Claudin 6, a protein found on some ovarian, testicular and endometrial tumours but not on normal adult tissue, a target with no approved medicine.",
+   "stage": "Phase 1a dose escalation; Phase 1b expansion planned Q1 2027",
+   "humanData": "In 9 evaluable platinum-resistant ovarian cancer patients (median 6 prior lines) on weekly 140-280 ug, confirmed response 22% (2 partial), disease control 56%, median PFS 5.6 months; CRS 18.5% (all grade 1-2) of 27, grade 3+ liver enzyme rises in about a fifth at active doses (data cut 30 Oct 2026).",
+   "nextEvent": "Phase 1b expansion start Q1 2027; first efficacy data on every-3-week dosing Q2 2027; CT-202 initial data 2H 2027 (company guidance, 10 Nov 2026).",
+   "doseNote": "Moved from weekly to every-3-week dosing; 280 ug Q3W DLT period complete, escalating to 420 ug Q3W; company cites a dose-cytokine-tumour shrinkage relationship; dose-related, early liver enzyme rises reported.",
+   "mainRisk": "Cash lasts only into late 2027 and the share price is far below $1, so financing and Nasdaq listing are both at risk before the next data.",
+   "otherProgrammes": "CT-202 (Nectin-4 x CD3 TCE, Phase 1); CT-95 (mesothelin x CD3) trial terminated per registry",
+   "trials": [
+    {
+     "nct": "NCT06515613",
+     "phase": "Phase 1",
+     "status": "Recruiting",
+     "note": "CLDN6-positive ovarian and other cancers; primary completion est. May 2028"
+    },
+    {
+     "nct": "NCT07545122",
+     "phase": "Phase 1",
+     "status": "Recruiting",
+     "note": "CT-202 (Nectin-4 x CD3), first patient dosed Sept 2026, Australia"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "CTIM-76",
+     "disease": "ovarian cancer (CLDN6-positive ovarian and other cancers)",
+     "type": "bispecific antibody",
+     "score": 73,
+     "label": "First, with a rival close",
+     "reason": "No approved medicine acts on CLDN6 yet, but QLS5132 has reached Phase 3. Three other drugs in trials do the same.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: CLDN6",
+       "url": "https://platform.opentargets.org/target/ENSG00000184697"
+      },
+      {
+       "name": "Open Targets: CD3E",
+       "url": "https://platform.opentargets.org/target/ENSG00000198851"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT06515613",
+       "url": "https://clinicaltrials.gov/study/NCT06515613"
+      },
+      {
+       "name": "Context Therapeutics Reports Third Quarter 2026 Financial Results and Pipeline Progress",
+       "url": "https://biospace.com/press-releases/context-therapeutics-reports-third-quarter-2026-financial-results-and-pipeline-progress"
+      }
+     ]
+    }
+   ],
+   "dose": {
+    "drug": "CTIM-76",
+    "question": "Does every-3-week dosing at 280-420 ug give responses with tolerable liver effects?",
+    "due": "First efficacy data on Q3W Q2 2027",
+    "dueDate": "2027-06-30",
+    "why": "Safety and convenience",
+    "material": true,
+    "signals": [
+     {
+      "type": "B",
+      "evidence": "Moved from weekly to every-3-week dosing; dose-related early liver enzyme rises (doseNote; reason for the move not stated)",
+      "source": "https://biospace.com/press-releases/context-therapeutics-reports-third-quarter-2026-financial-results-and-pipeline-progress"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Context Q3 2026 release",
+      "url": "https://biospace.com/press-releases/context-therapeutics-reports-third-quarter-2026-financial-results-and-pipeline-progress"
+     }
+    ]
+   },
+   "goingConcern": {
+    "stated": true,
+    "basis": "The 10-Q for the quarter ended 30 Sep 2026 (Note 2) says cash of $34.4M does not cover twelve months from the date of issue and states substantial doubt about the company's ability to continue as a going concern.",
+    "sources": [
+     {
+      "name": "Context Therapeutics 10-Q for the quarter ended 30 Sep 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001842952/000162828026072730/cntx-20260930.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Context Therapeutics Reports Third Quarter 2026 Financial Results and Pipeline Progress",
+     "url": "https://biospace.com/press-releases/context-therapeutics-reports-third-quarter-2026-financial-results-and-pipeline-progress",
+     "date": "2026-11-10"
+    },
+    {
+     "name": "CNTX quote",
+     "url": "https://stockanalysis.com/stocks/cntx/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "NBP",
+   "area": "t_cell_engagers",
+   "exchange": "Nasdaq",
+   "drug": "givastomig",
+   "mechanism": "Claudin 18.2 x 4-1BB bispecific antibody (conditional 4-1BB T-cell co-stimulation where Claudin 18.2 is present)",
+   "whatIsNew": "Switches on 4-1BB co-stimulation of T cells only next to Claudin 18.2-positive tumour cells, whereas the approved Claudin 18.2 antibody (zolbetuximab) works by antibody effector functions.",
+   "stage": "Randomised Phase 2 (GIVA-2) in first-line gastric cancer",
+   "humanData": "Phase 1b with nivolumab and chemotherapy in first-line HER2-negative gastric cancer: at 8 mg/kg, response 79% (23/29), disease control 97%, median PFS 16.9 months, median duration of response 15.2 months; no grade 4-5 related events attributed to givastomig (ESMO, Oct 2026).",
+   "nextEvent": "Phase 3 registrational study start as early as end-2026 and Phase 3 interim readout in 2028 (Aug 2026 guidance); FDA alignment on the registrational protocol ongoing (Oct 2026).",
+   "doseNote": "GIVA-2 randomises two dose levels (8 vs 12 mg/kg Q2W, or 12 vs 18 mg/kg Q3W) against control, a randomised dose comparison.",
+   "mainRisk": "Phase 1b responses are uncontrolled and come on top of nivolumab plus chemotherapy, so the drug's own contribution is unproven until randomised data arrive, guided for 2028.",
+   "otherProgrammes": "VIS-101 (wet AMD, Phase 2b started Nov 2026, via majority-owned Visara)",
+   "trials": [
+    {
+     "nct": "NCT07432295",
+     "phase": "Phase 2",
+     "status": "Recruiting",
+     "note": "GIVA-2: two givastomig dose arms plus nivolumab and chemotherapy vs nivolumab and chemotherapy, n=180, started Feb 2026, primary completion est. Mar 2030; sponsor I-Mab Biopharma US"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "givastomig",
+     "disease": "gastric cancer (first-line Claudin 18.2-positive gastric cancer)",
+     "type": "bispecific antibody",
+     "score": 0,
+     "label": "Follow-on",
+     "reason": "One approved medicine already acts on CLDN18 in the same or a related disease (Zolbetuximab). 13 other drugs in trials do the same.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: CLDN18",
+       "url": "https://platform.opentargets.org/target/ENSG00000066405"
+      },
+      {
+       "name": "Open Targets: TNFRSF9",
+       "url": "https://platform.opentargets.org/target/ENSG00000049249"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07432295",
+       "url": "https://clinicaltrials.gov/study/NCT07432295"
+      },
+      {
+       "name": "NovaBridge Biosciences Reports Mature Phase 1b Data at ESMO 2026",
+       "url": "https://biospace.com/press-releases/novabridge-biosciences-reports-mature-phase-1b-data-at-esmo-2026-positioning-givastomig-for-registrational-development"
+      }
+     ]
+    }
+   ],
+   "dose": {
+    "drug": "givastomig",
+    "question": "Which of two givastomig dose levels goes into Phase 3?",
+    "due": "Phase 3 start as early as end 2026 (guided); FDA alignment ongoing",
+    "dueDate": "2026-12-31",
+    "why": "Efficacy at a tolerable dose; FDA dose-optimisation expectation for the registrational trial",
+    "material": true,
+    "signals": [
+     {
+      "type": "A",
+      "nct": "NCT07432295",
+      "arms": "Arm 1: 8 mg/kg Q2W (or 12 mg/kg Q3W) vs Arm 2: 12 mg/kg Q2W (or 18 mg/kg Q3W), with nivolumab and chemotherapy, vs control",
+      "status": "RECRUITING",
+      "primaryCompletion": "2030-03"
+     }
+    ],
+    "sources": [
+     {
+      "name": "ClinicalTrials.gov NCT07432295",
+      "url": "https://clinicaltrials.gov/study/NCT07432295"
+     },
+     {
+      "name": "NovaBridge ESMO 2026 release",
+      "url": "https://biospace.com/press-releases/novabridge-biosciences-reports-mature-phase-1b-data-at-esmo-2026-positioning-givastomig-for-registrational-development"
+     }
+    ]
+   },
+   "goingConcern": {
+    "stated": false,
+    "basis": "A second reader found no going-concern statement in the latest periodic filing.",
+    "sources": [
+     {
+      "name": "NovaBridge 6-K 20 Aug 2026, ex 99.2 (financial statements)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778016/000119312526357819/nbp-ex99_2.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": {
+    "date": "2026-12-11",
+    "verdict": "corrected",
+    "note": "$25.1M of unlisted equity securities moved from cash to other value, which leaves the value per share unchanged. The $0.93 price is per ADS, and one ADS is 2.3 ordinary shares, so 266.8M ordinary shares make 116.0M ADS. The balance sheet is dated 30 Jun 2026; at $16.5M a quarter cash is probably about $160M now, which the record does not apply. No borrowings and no later offering found."
+   },
+   "sources": [
+    {
+     "name": "NovaBridge Biosciences Reports Mature Phase 1b Data at ESMO 2026",
+     "url": "https://biospace.com/press-releases/novabridge-biosciences-reports-mature-phase-1b-data-at-esmo-2026-positioning-givastomig-for-registrational-development",
+     "date": "2026-10-25"
+    },
+    {
+     "name": "NovaBridge Reports First Half 2026 Financial Results",
+     "url": "https://finviz.com/news/384008/novabridge-reports-first-half-2026-financial-results-and-highlights-pipeline-momentum-and-strategic-execution",
+     "date": "2026-08-20"
+    },
+    {
+     "name": "NCT07432295 registry record",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07432295",
+     "date": "2026-12-11"
+    },
+    {
+     "name": "NBP quote",
+     "url": "https://stockanalysis.com/stocks/nbp/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "AKTS",
+   "area": "radioligands",
+   "exchange": "Nasdaq",
+   "drug": "AKY-1189 ([225Ac]-Nectin-4 miniprotein)",
+   "mechanism": "Nectin-4-binding miniprotein carrying actinium-225 (alpha emitter)",
+   "whatIsNew": "It delivers an alpha emitter to Nectin-4, whereas the approved Nectin-4 medicine (enfortumab vedotin) carries a chemotherapy payload.",
+   "stage": "Phase 1b dose escalation with backfill (NECTINIUM-2)",
+   "humanData": "None yet for efficacy; AKY-2519 first-in-human imaging and dosimetry data were reported in May 2026.",
+   "nextEvent": "Preliminary AKY-1189 NECTINIUM-2 data in Q1 2027; preliminary AKY-2519 BActinium-1 data in 2027.",
+   "doseNote": "Up to 5 dose levels in escalation, with backfill cohorts of up to 30 patients at up to two selected dose levels (first at 6 MBq) to compare doses before choosing one.",
+   "mainRisk": "No human efficacy data yet, and Nectin-4 is a crowded target where the alpha emitter must beat an approved antibody-drug conjugate.",
+   "otherProgrammes": "AKY-2519 (225Ac-B7-H3, prostate and lung, Phase 1b); discovery collaboration with Eli Lilly",
+   "trials": [
+    {
+     "nct": "NCT07020117",
+     "phase": "Phase 1b",
+     "status": "Recruiting; backfill of up to 30 patients at 6 MBq",
+     "note": "Urothelial, breast and other Nectin-4 tumours"
+    },
+    {
+     "nct": "NCT07581184",
+     "phase": "Phase 1b",
+     "status": "Recruiting; backfill at 9 MBq",
+     "note": "AKY-2519 (225Ac-B7-H3) in prostate cancer, BActinium-1"
+    },
+    {
+     "nct": "NCT07887971",
+     "phase": "Phase 1b",
+     "status": "Started Q3 2026",
+     "note": "AKY-2519 in lung and other B7-H3 tumours, BActinium-2"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "AKY-1189 ([225Ac]-Nectin-4 miniprotein)",
+     "disease": "urothelial carcinoma (urothelial, breast and other Nectin-4 tumours)",
+     "type": "radiopharmaceutical",
+     "score": 12,
+     "label": "Follow-on",
+     "reason": "One approved medicine already acts on NECTIN4 in the same or a related disease (Enfortumab Vedotin). 10 other drugs in trials do the same. None of the approved ones is a radiopharmaceutical.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: NECTIN4",
+       "url": "https://platform.opentargets.org/target/ENSG00000143217"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07020117",
+       "url": "https://clinicaltrials.gov/study/NCT07020117"
+      },
+      {
+       "name": "Aktis Oncology Reports Third Quarter Financial Results and Highlights Clinical Trial Progress",
+       "url": "https://finviz.com/news/421632/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "The third-quarter results release says cash funds the operating plan into 2029 and does not mention going concern. The 10-Q itself was not read.",
+    "sources": [
+     {
+      "name": "Aktis Q3 2026 results release",
+      "url": "https://finviz.com/news/421632/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Aktis Oncology Reports Third Quarter Financial Results and Highlights Clinical Trial Progress",
+     "url": "https://finviz.com/news/421632/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress",
+     "date": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "ticker": "CATX",
+   "area": "radioligands",
+   "exchange": "NYSE American",
+   "drug": "[212Pb]bamzireotide navoxetan (VMT-α-NET)",
+   "mechanism": "Somatostatin receptor 2 (SSTR2) peptide carrying lead-212, an alpha emitter",
+   "whatIsNew": "It delivers an alpha-emitting isotope (lead-212) to SSTR2-positive tumours, whereas the approved SSTR2 radioligand (Lutathera) carries the beta emitter lutetium-177.",
+   "stage": "Phase 1/2a; end-of-Phase 2 FDA meeting targeted Q1 2027, Phase 3 start planned 2027",
+   "humanData": "Objective response in 15 of 46 patients (33%) at 5.0 mCi and 10 of 20 (50%, 6 confirmed) at 6.0 mCi, disease control 89-95%, no dose-limiting toxicities, grade 3 adverse events in 20 of 68 (29%).",
+   "nextEvent": "End-of-Phase 2 meeting with FDA in Q1 2027; Phase 3 start in 2027; VMT01 melanoma follow-up mid-2027; PSV359 (FAP) update in 2027.",
+   "doseNote": "Dose escalation through cohorts of 2.5, 5.0 and 6.0 mCi with a fourth NET cohort enrolled (20 patients); no Phase 3 dose has been named.",
+   "mainRisk": "The FDA may not accept the proposed Phase 3 plan, and the share price is below $1 while lead-212 supply depends on the company finishing its own manufacturing sites.",
+   "otherProgrammes": "[212Pb]VMT01 (MC1R, melanoma, Phase 1/2a); [212Pb]PSV359 (FAP, solid tumours, dose finding)",
+   "trials": [
+    {
+     "nct": "NCT05636618",
+     "phase": "Phase 1/2a",
+     "status": "Recruiting (meningioma cohort open; NET cohort 4 closed to recruitment with 20 patients)",
+     "note": "SSTR2-positive neuroendocrine tumours and meningioma"
+    },
+    {
+     "nct": "NCT05655312",
+     "phase": "Phase 1/2a",
+     "status": "Recruiting",
+     "note": "[212Pb]VMT01 in MC1R-positive melanoma"
+    },
+    {
+     "nct": "NCT06710756",
+     "phase": "Phase 1/2a",
+     "status": "Recruiting",
+     "note": "[212Pb]PSV359 in FAP-positive solid tumours"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "[212Pb]bamzireotide navoxetan (VMT-α-NET)",
+     "disease": "neuroendocrine neoplasm (SSTR2-positive neuroendocrine tumours)",
+     "type": "radiopharmaceutical",
+     "score": 28,
+     "label": "Proven target, new disease",
+     "reason": "Six approved medicines already act on SSTR2 (Paltusotine, Lanreotide and others), but not in this disease as far as the record shows. Two other drugs in trials do the same.",
+     "caveat": "Lutetium oxodotreotide (Lutathera) and lanreotide are approved in gastroenteropancreatic neuroendocrine tumours, but their diseases are not on file in Open Targets, so the method calls this a new disease; as a Follow-on the score would be 8.",
+     "sources": [
+      {
+       "name": "Open Targets: SSTR2",
+       "url": "https://platform.opentargets.org/target/ENSG00000180616"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT05636618",
+       "url": "https://clinicaltrials.gov/study/NCT05636618"
+      },
+      {
+       "name": "Perspective Therapeutics Provides Recent Business Highlights and Reports 3Q 2026 Results",
+       "url": "https://finviz.com/news/419578/perspective-therapeutics-provides-recent-business-highlights-and-reports-3q-2026-results"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "A second reader found no going-concern statement in the latest periodic filing.",
+    "sources": [
+     {
+      "name": "Perspective 10-Q Q3 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/728387/000119312526453712/catx-20260930.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": {
+    "date": "2026-12-11",
+    "verdict": "corrected",
+    "note": "$1.6M of notes payable added as debt, which takes the value per share from $2.86 to $2.84. The 120.76M shares are the count on the 10-Q cover (4 Nov 2026). Operating cash use was $83.5M in nine months, about $27.8M a quarter against 27 in the record. The share price fell 29% on 23 Oct and 25% on 26 Oct 2026, after updated VMT-alpha-NET data at ESMO 2026; the link is inferred from the timing, and no news report was found."
+   },
+   "sources": [
+    {
+     "name": "Perspective Therapeutics Provides Recent Business Highlights and Reports 3Q 2026 Results",
+     "url": "https://finviz.com/news/419578/perspective-therapeutics-provides-recent-business-highlights-and-reports-3q-2026-results",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Perspective's [212Pb]bamzireotide navoxetan Phase 1/2a data release (ESMO 2026)",
+     "url": "https://finviz.com/news/407320/perspectives-212pbbamzireotide-navoxetan-vmt-a-net-demonstrates-encouraging-safety-durable-disease-control-and-robust-tumor-response-across-multiple-dose-cohorts-in-phase-12a-trial-in-advanced-sstr2-expressing-nets",
+     "date": "2026-10"
+    }
+   ]
+  },
+  {
+   "ticker": "CLRB",
+   "area": "radioligands",
+   "exchange": "Nasdaq",
+   "drug": "Iopofosine I 131",
+   "mechanism": "Phospholipid ether drug conjugate that is taken up by cancer cell membranes, carrying iodine-131",
+   "whatIsNew": "It uses a phospholipid ether carrier taken up broadly by tumour cells, rather than a receptor-specific ligand, to deliver radiation in Waldenström macroglobulinaemia, where no radiotherapeutic is approved.",
+   "stage": "Phase 2 (CLOVER-WaM) complete for accelerated-approval filing; confirmatory Phase 3 to start Q1 2027",
+   "humanData": "In 24 post-BTK inhibitor Waldenström patients in CLOVER-WaM: overall response 87.5%, major response 79.2%, median duration of response 16.0 months; grade 3+ events were cytopenias only.",
+   "nextEvent": "First patient in Phase 3 in Q1 2027; NDA for accelerated approval in first half of 2027; CLR 125 (iodine-125) dosimetry and safety data guided for Q4 2026.",
+   "doseNote": "FDA asked for a Phase 1b dosimetry trial across lines of therapy; the release does not give the Phase 3 dose.",
+   "mainRisk": "Cash covers operations only into Q2 2027 and the market value is far below cash needs, so the Phase 3 and NDA depend on new money; the efficacy figures are from a 24-patient subset.",
+   "otherProgrammes": "CLR 125 (iodine-125 Auger emitter, triple-negative breast cancer, Phase 1b); CLR 225 (actinium-225, preclinical/Phase 1-ready)",
+   "trials": [
+    {
+     "nct": "NCT07766421",
+     "phase": "Phase 3",
+     "status": "Not yet recruiting (registry start Dec 2026; company guides first patient Q1 2027)",
+     "note": "Randomised, comparator-controlled, about 100 patients per arm, PFS endpoint, post-BTK inhibitor Waldenström"
+    },
+    {
+     "phase": "Phase 1b",
+     "status": "Planned/ongoing at FDA request",
+     "note": "Dosimetry trial, 20-30 patients across Waldenström lines"
+    },
+    {
+     "nct": "NCT07311993",
+     "phase": "Phase 1",
+     "status": "Recruiting",
+     "note": "CLR 125 in triple-negative breast cancer"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "iopofosine I 131",
+     "disease": "Waldenstrom macroglobulinemia (phospholipid ether taken up through lipid rafts: no single human gene target)",
+     "type": "radiopharmaceutical",
+     "score": null,
+     "label": "Not ranked",
+     "reason": "Not ranked: no human gene target on file.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "ClinicalTrials.gov NCT07766421",
+       "url": "https://clinicaltrials.gov/study/NCT07766421"
+      },
+      {
+       "name": "Cellectar Biosciences Reports Third Quarter 2026 Financial Results and Provides Corporate Updates",
+       "url": "https://biospace.com/press-releases/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
+      }
+     ]
+    }
+   ],
+   "dose": {
+    "drug": "CLR 125 (iodine-125 analogue; lead iopofosine I 131 has no randomised dose arms)",
+    "question": "Which activity and fractionation is tolerable?",
+    "due": "Dosimetry and safety data guided Q4 2026",
+    "dueDate": "2026-12-31",
+    "why": "Safety",
+    "material": false,
+    "signals": [
+     {
+      "type": "A",
+      "nct": "NCT07311993",
+      "arms": "Arms: 65 vs 80 vs 125 vs 190 mCi/m2 fractionated",
+      "status": "RECRUITING",
+      "primaryCompletion": "2028-02"
+     }
+    ],
+    "sources": [
+     {
+      "name": "ClinicalTrials.gov NCT07311993",
+      "url": "https://clinicaltrials.gov/study/NCT07311993"
+     }
+    ]
+   },
+   "goingConcern": {
+    "stated": true,
+    "basis": "The 10-Q for the quarter ended 30 Sep 2026 (Note 1) says the company may be unable to fund operations beyond the second quarter of 2027 and states substantial doubt about its ability to continue as a going concern.",
+    "sources": [
+     {
+      "name": "Cellectar 10-Q for the quarter ended 30 Sep 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930x10q.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Cellectar Biosciences Reports Third Quarter 2026 Financial Results and Provides Corporate Updates",
+     "url": "https://biospace.com/press-releases/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates",
+     "date": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "ticker": "MOLN",
+   "area": "radioligands",
+   "exchange": "Nasdaq (ADS); also SIX Swiss Exchange",
+   "drug": "MP0712 ([212Pb]-DLL3 Radio-DARPin)",
+   "mechanism": "DLL3-binding DARPin protein carrying lead-212 (alpha emitter), co-developed with Orano Med",
+   "whatIsNew": "It delivers an alpha emitter to DLL3 on small cell lung cancer, whereas the approved DLL3 medicine (tarlatamab) is a T-cell engager without radiation.",
+   "stage": "Phase 1/2a dose escalation (dose level 3 opened Dec 2026)",
+   "humanData": "Seven patients treated (3 at 75 MBq, 4 at 105 MBq) with no dose-limiting toxicities and only grade 1-2 related events; no efficacy data yet.",
+   "nextEvent": "Efficacy and further safety data through 2027; first-in-human start for MP0730 (CD70) mid-2027.",
+   "doseNote": "Step-up dose escalation by a review committee: 75 MBq, 105 MBq, then 150 MBq opened after a 1 Dec 2026 safety review.",
+   "mainRisk": "No efficacy data yet, and the runway ends in late 2027 while the company cuts about 44% of staff.",
+   "otherProgrammes": "MP0714 (DLL3, 177Lu/225Ac, early access); MP0730 (CD70 radio-DARPin, FIH mid-2027); MP0533 (AML T-cell engager, moved to Pentrix Bio)",
+   "trials": [
+    {
+     "nct": "NCT07278479",
+     "phase": "Phase 1/2a",
+     "status": "Recruiting at 9 US sites",
+     "note": "DLL3-positive small cell lung cancer and other neuroendocrine tumours"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "MP0712 ([212Pb]-DLL3 Radio-DARPin)",
+     "disease": "small cell lung carcinoma",
+     "type": "radiopharmaceutical",
+     "score": 12,
+     "label": "Follow-on",
+     "reason": "One approved medicine already acts on DLL3 in the same or a related disease (Tarlatamab). Nine other drugs in trials do the same. None of the approved ones is a radiopharmaceutical.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: DLL3",
+       "url": "https://platform.opentargets.org/target/ENSG00000090932"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07278479",
+       "url": "https://clinicaltrials.gov/study/NCT07278479"
+      },
+      {
+       "name": "Molecular Partners Reports Q3 2026 Financial Results, Deepens Focus on Targeted Radiotherapy",
+       "url": "https://finviz.com/news/411092/molecular-partners-reports-q3-2026-financial-results-deepens-focus-on-targeted-radiotherapy"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": true,
+    "basis": "The interim financial statements for the period ended 30 Sep 2026 (Form 6-K, Note 2) cite material uncertainties that may cast significant doubt on the company's ability to continue as a going concern; cash is expected to last into the fourth quarter of 2027.",
+    "sources": [
+     {
+      "name": "Molecular Partners interim financial statements, 30 Sep 2026 (Form 6-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745114/000174511426000033/q32026financialstatements.htm"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Molecular Partners Reports Q3 2026 Financial Results, Deepens Focus on Targeted Radiotherapy",
+     "url": "https://finviz.com/news/411092/molecular-partners-reports-q3-2026-financial-results-deepens-focus-on-targeted-radiotherapy",
+     "date": "2026-10-29"
+    },
+    {
+     "name": "Molecular Partners presents initial data from Phase 1/2a trial of MP0712 at NACLC 2026",
+     "url": "https://finviz.com/news/430098/molecular-partners-presents-encouraging-initial-data-from-ongoing-phase-12a-trial-of-dll3-radio-darpin-mp0712-at-naclc-2026-supporting-continued-dose-escalation",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "ticker": "DTIL",
+   "area": "gene_editing",
+   "exchange": "Nasdaq",
+   "drug": "PBGENE-HBV",
+   "mechanism": "In vivo ARCUS (meganuclease, not CRISPR) editing delivered by LNP that eliminates hepatitis B cccDNA and inactivates integrated viral DNA",
+   "whatIsNew": "It aims to cut and remove the viral DNA reservoir in liver cells, whereas approved hepatitis B drugs only suppress viral replication.",
+   "stage": "Phase 1 (ELIMINATE-B); Phase 2 at 0.4 mg/kg to begin Q1 2027",
+   "humanData": "25 patients received 59 doses across four dose levels; at 0.4 mg/kg pgRNA became undetectable in all evaluable patients, liver cccDNA fell 1-1.5 log and HBsAg fell by up to about 94%, with no dose-limiting toxicities or serious adverse events at that dose.",
+   "nextEvent": "Phase 2 dosing (monotherapy and combination) from Q1 2027; PBGENE-DMD efficacy data at points in the first and second halves of 2027.",
+   "doseNote": "Ascending dose levels with repeat LNP dosing; the 0.4 and 0.65 mg/kg cohorts were expanded to pick the schedule, and 0.4 mg/kg was chosen as the go-forward dose.",
+   "mainRisk": "HBsAg loss, the outcome that defines a functional cure, has not yet been shown, and repeat dosing of an editing drug carries safety unknowns.",
+   "otherProgrammes": "PBGENE-DMD (Duchenne, Phase 1/2); PBGENE-3243 paused",
+   "trials": [
+    {
+     "nct": "NCT06680232",
+     "phase": "Phase 1",
+     "status": "Recruiting",
+     "note": "Chronic hepatitis B; US, France, Hong Kong, Moldova, New Zealand, Romania"
+    },
+    {
+     "nct": "NCT07429240",
+     "phase": "Phase 1/2",
+     "status": "Recruiting",
+     "note": "PBGENE-DMD (exon 45-55 excision by AAV) in Duchenne; first patient dosed Aug 2026"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "PBGENE-HBV",
+     "disease": "chronic hepatitis B virus infection (ARCUS nuclease cuts hepatitis B cccDNA and integrated viral DNA)",
+     "type": "gene-editing medicine",
+     "score": null,
+     "label": "Not ranked",
+     "reason": "Not ranked: no human gene target on file.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "ClinicalTrials.gov NCT06680232",
+       "url": "https://clinicaltrials.gov/study/NCT06680232"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07429240",
+       "url": "https://clinicaltrials.gov/study/NCT07429240"
+      },
+      {
+       "name": "Precision BioSciences Q3 2026 earnings release (Form 8-K)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026069115/q32026earningsrelease_final.htm"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "The third-quarter results release guides cash through 2028 and does not mention going concern. The 10-Q itself was not read.",
+    "sources": [
+     {
+      "name": "Precision BioSciences Q3 2026 results release",
+      "url": "https://biospace.com/press-releases/precision-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-update"
+     }
+    ]
+   },
+   "cashSinceUSDm": 116.5,
+   "cashSinceNote": "the estimated net proceeds of the 5 Nov 2026 share offering (about $125M gross less about 7% in fees)",
+   "check": null,
+   "sources": [
+    {
+     "name": "Precision BioSciences Q3 2026 earnings release (Form 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026069115/q32026earningsrelease_final.htm",
+     "date": "2026-11-03"
+    },
+    {
+     "name": "Precision BioSciences free writing prospectus with ELIMINATE-B data",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026070552/precisionbio-fwp11052026.htm",
+     "date": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "ticker": "EDIT",
+   "area": "gene_editing",
+   "exchange": "Nasdaq",
+   "drug": "EDIT-401",
+   "mechanism": "In vivo CRISPR editing in the liver that raises LDL receptor (LDLR) protein to lower LDL cholesterol",
+   "whatIsNew": "It is meant as a one-time edit that increases the LDL receptor itself, whereas approved LDL-lowering medicines are taken repeatedly and act on PCSK9, HMG-CoA reductase or cholesterol absorption.",
+   "stage": "Phase 1/2 (Strive) in Australia; patient dosing guided to begin in 2026",
+   "humanData": "none yet (non-human primates: at least 90% LDL-C reduction maintained over 10 months)",
+   "nextEvent": "Initial safety and tolerability data in Q1 2027; topline Part 1 safety and efficacy in second half of 2027.",
+   "doseNote": "The first-in-human trial has a dose-finding Part 1; no dose levels are stated.",
+   "mainRisk": "No human data yet, and it competes with Verve (now Lilly) and others on one-time cholesterol editing.",
+   "otherProgrammes": "Targeted LNP delivery platform (preclinical); Cas12a editing used in BMS allogeneic CD70 CAR-T",
+   "trials": [
+    {
+     "nct": "NCT07894887",
+     "phase": "Phase 1/2",
+     "status": "Not yet recruiting (registry, start Nov 2026)",
+     "note": "Adults needing more LDL-C lowering, including heterozygous familial hypercholesterolaemia; Australia"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "EDIT-401",
+     "disease": "Hypercholesterolemia (adults needing more LDL-C lowering, including heterozygous familial hypercholesterolemia)",
+     "type": "gene-editing medicine",
+     "score": 100,
+     "label": "First on its target",
+     "reason": "No approved medicine activates LDLR, and no other drug doing so has reached Phase 3. No other drug in trials does the same. Human genetics: strong.",
+     "caveat": "No approved medicine raises LDLR directly, but statins and PCSK9 medicines lower LDL cholesterol by raising LDLR further down the same pathway, so a new target here is not new biology (the README's zilebesiran limit).",
+     "sources": [
+      {
+       "name": "Open Targets: LDLR",
+       "url": "https://platform.opentargets.org/target/ENSG00000130164"
+      },
+      {
+       "name": "Open Targets evidence: LDLR and Hypercholesterolemia",
+       "url": "https://platform.opentargets.org/evidence/ENSG00000130164/HP_0003124"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07894887",
+       "url": "https://clinicaltrials.gov/study/NCT07894887"
+      },
+      {
+       "name": "Editas Medicine Announces Third Quarter 2026 Results and Business Updates",
+       "url": "https://biospace.com/press-releases/editas-medicine-announces-third-quarter-2026-results-and-business-updates"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "Search excerpts of the 10-Q for the quarter ended 30 Sep 2026 say cash covers at least twelve months from 9 Nov 2026; the results release guides cash into the second half of 2028. The filing itself was not read.",
+    "sources": [
+     {
+      "name": "Editas 10-Q, quarter ended 30 Sep 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001650664/000165066426000103/edit-20260930.htm"
+     },
+     {
+      "name": "Editas Q3 2026 results release",
+      "url": "https://biospace.com/press-releases/editas-medicine-announces-third-quarter-2026-results-and-business-updates"
+     }
+    ]
+   },
+   "cashSinceUSDm": 1.8,
+   "cashSinceNote": "the net proceeds of at-the-market share sales between 30 Sep and 6 Nov 2026",
+   "check": null,
+   "sources": [
+    {
+     "name": "Editas Medicine Announces Third Quarter 2026 Results and Business Updates",
+     "url": "https://biospace.com/press-releases/editas-medicine-announces-third-quarter-2026-results-and-business-updates",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07894887",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07894887",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "PRQR",
+   "area": "gene_editing",
+   "exchange": "Nasdaq",
+   "drug": "AX-0810 / AX-0811 (Axiomer NTCP RNA editing)",
+   "mechanism": "Editing oligonucleotides that recruit the cell's ADAR enzyme to change NTCP (the liver bile-acid uptake transporter) RNA and reduce bile-acid uptake",
+   "whatIsNew": "It changes the bile-acid transporter at the RNA level for cholestatic disease such as biliary atresia, which has no approved medicine.",
+   "stage": "AX-0810 Phase 1 complete in healthy volunteers; AX-0811 Phase 1 enrolling; Phase 2 in biliary atresia planned mid-2027",
+   "humanData": "In 33 healthy volunteers AX-0810 engaged its target on all three bile-acid measures, with total bile acids up to 8-fold at 6 mg/kg in the interim, effects lasting to week 8, and no serious adverse events.",
+   "nextEvent": "AX-0811 initial target-engagement data early January 2027; biliary atresia investigator study data first half of 2027; Phase 2 start mid-2027; AX-0422 (MPS I) data first half of 2027.",
+   "doseNote": "Three ascending dose cohorts (3, 6, 9 mg/kg); the strongest response was at 6 mg/kg, not the top dose, and one 9 mg/kg participant stopped for an injection-site reaction; the company expects AX-0811 to allow lower and less frequent doses.",
+   "mainRisk": "Healthy-volunteer biomarker effects may not translate into benefit in sick children with biliary atresia.",
+   "otherProgrammes": "AX-0422 (IDUA, MPS I Hurler); AX-2911 (PNPLA3, MASH)",
+   "trials": [
+    {
+     "phase": "Phase 1",
+     "status": "Completed dosing, 33 healthy volunteers",
+     "note": "AX-0810 at 3, 6 and 9 mg/kg (not found on ClinicalTrials.gov)"
+    },
+    {
+     "phase": "Phase 1",
+     "status": "Cohorts 1-2 enrolled",
+     "note": "AX-0811 healthy volunteers"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "AX-0810",
+     "disease": "biliary atresia (NTCP RNA editing to reduce bile-acid uptake; Phase 2 in biliary atresia planned mid-2027)",
+     "type": "oligonucleotide",
+     "score": 40,
+     "label": "Proven target, new disease",
+     "reason": "One approved medicine already blocks SLC10A1 (Bulevirtide), but not in this disease as far as the record shows. Two other drugs in trials do the same. None of the approved ones is an oligonucleotide. Human genetics: none found.",
+     "caveat": "Bulevirtide, the approved NTCP blocker, is approved in the EU (hepatitis D), not in the US; it still counts under the method.",
+     "sources": [
+      {
+       "name": "Open Targets: SLC10A1",
+       "url": "https://platform.opentargets.org/target/ENSG00000100652"
+      },
+      {
+       "name": "Open Targets evidence: SLC10A1 and biliary atresia",
+       "url": "https://platform.opentargets.org/evidence/ENSG00000100652/MONDO_0008867"
+      },
+      {
+       "name": "ProQR Q3 2026 results (Form 6-K exhibit)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001612940/000110465926125795/prqr-ex99d2.htm"
+      }
+     ]
+    },
+    {
+     "drug": "AX-0811",
+     "disease": "biliary atresia (second NTCP editing oligonucleotide)",
+     "type": "oligonucleotide",
+     "score": 40,
+     "label": "Proven target, new disease",
+     "reason": "One approved medicine already blocks SLC10A1 (Bulevirtide), but not in this disease as far as the record shows. Two other drugs in trials do the same. None of the approved ones is an oligonucleotide. Human genetics: none found.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: SLC10A1",
+       "url": "https://platform.opentargets.org/target/ENSG00000100652"
+      },
+      {
+       "name": "Open Targets evidence: SLC10A1 and biliary atresia",
+       "url": "https://platform.opentargets.org/evidence/ENSG00000100652/MONDO_0008867"
+      },
+      {
+       "name": "ProQR Q3 2026 results (Form 6-K exhibit)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001612940/000110465926125795/prqr-ex99d2.htm"
+      }
+     ]
+    }
+   ],
+   "dose": {
+    "drug": "AX-0810 / AX-0811",
+    "question": "Does AX-0811 engage the target at lower, less frequent doses?",
+    "due": "AX-0811 target engagement data early Jan 2027",
+    "dueDate": "2027-01-15",
+    "why": "Tolerability and convenience",
+    "material": true,
+    "signals": [
+     {
+      "type": "B",
+      "evidence": "Strongest response at 6 mg/kg, not 9; one 9 mg/kg participant stopped for an injection-site reaction; AX-0811 meant to allow lower, less frequent doses",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001612940/000110465926125795/prqr-ex99d2.htm"
+     }
+    ],
+    "sources": []
+   },
+   "goingConcern": {
+    "stated": false,
+    "basis": "The third-quarter results release reports cash lasting into mid-2028 and does not mention going concern. The interim financial statements were not read.",
+    "sources": [
+     {
+      "name": "ProQR Q3 2026 results release",
+      "url": "https://biospace.com/press-releases/proqr-announces-third-quarter-2026-operating-and-financial-results"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "ProQR Q3 2026 results (Form 6-K exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001612940/000110465926125795/prqr-ex99d2.htm",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "ProQR Announces Positive Full Phase 1 Results for AX-0810",
+     "url": "https://finviz.com/news/431998/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "ticker": "SCTX",
+   "area": "gene_editing",
+   "exchange": "Nasdaq",
+   "drug": "STX-1150",
+   "mechanism": "ELXR epigenetic silencer that switches off PCSK9 in the liver without changing the DNA sequence",
+   "whatIsNew": "It aims to silence PCSK9 for good with one treatment and without cutting DNA, whereas approved PCSK9 medicines are injected every two weeks to six months.",
+   "stage": "Phase 1 single ascending dose, started mid-2026 (Australia)",
+   "humanData": "none yet",
+   "nextEvent": "Initial safety and LDL-C data from the single ascending dose part in first half of 2027.",
+   "doseNote": "Single ascending dose design; no dose levels stated.",
+   "mainRisk": "Epigenetic silencing has not yet been shown to last in people, and it competes with established and one-time PCSK9 approaches.",
+   "otherProgrammes": "STX-1200 (LPA gene editing, preclinical); Sanofi and Lilly collaborations",
+   "trials": [
+    {
+     "nct": "NCT07428473",
+     "phase": "Phase 1",
+     "status": "Recruiting",
+     "note": "Adults with elevated LDL-C; registry lead sponsor shown as Monash University"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "STX-1150",
+     "disease": "Hypercholesterolemia (epigenetic silencer (CRISPR-derived ELXR))",
+     "type": "gene-editing medicine",
+     "score": 12,
+     "label": "Follow-on",
+     "reason": "Five approved medicines already lower PCSK9 in the same or a related disease (Alirocumab, Evolocumab and others). Nine other drugs in trials do the same. None of the approved ones is a gene-editing medicine. Human genetics: strong.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "Open Targets: PCSK9",
+       "url": "https://platform.opentargets.org/target/ENSG00000169174"
+      },
+      {
+       "name": "Open Targets evidence: PCSK9 and Hypercholesterolemia",
+       "url": "https://platform.opentargets.org/evidence/ENSG00000169174/HP_0003124"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07428473",
+       "url": "https://clinicaltrials.gov/study/NCT07428473"
+      },
+      {
+       "name": "Scribe Therapeutics Reports Third Quarter 2026 Financial Results and Recent Corporate Highlights",
+       "url": "https://biospace.com/press-releases/scribe-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "The company guides cash into the first half of 2029 after its July 2026 listing, and its third-quarter release does not mention going concern. The 10-Q itself was not read.",
+    "sources": [
+     {
+      "name": "Scribe Q3 2026 results release",
+      "url": "https://biospace.com/press-releases/scribe-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Scribe Therapeutics Reports Third Quarter 2026 Financial Results and Recent Corporate Highlights",
+     "url": "https://biospace.com/press-releases/scribe-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07428473",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07428473",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "KRRO",
+   "area": "gene_editing",
+   "exchange": "Nasdaq",
+   "drug": "KRRO-121",
+   "mechanism": "GalNAc-conjugated RNA-editing oligonucleotide that recruits the cell's ADAR enzyme to create a stabilised glutamine synthetase protein that clears ammonia",
+   "whatIsNew": "It edits RNA in the liver to create a more stable ammonia-clearing enzyme, whereas approved urea cycle treatments are nitrogen scavengers, diet and transplant.",
+   "stage": "Phase 1/2 (ANCHOR); healthy-volunteer dosing started Sep 2026",
+   "humanData": "none yet for KRRO-121; the earlier KRRO-110 trial was terminated.",
+   "nextEvent": "Dosing of urea cycle disorder patients in first half of 2027; interim data in second half of 2027; KRRO-111 (AATD) regulatory filing first half of 2027.",
+   "doseNote": "Placebo-controlled single ascending dose (up to five cohorts, starting at 2 mg/kg) then multiple ascending doses at selected levels before patients.",
+   "mainRisk": "Its first RNA-editing drug was stopped, so the platform still has to show it can make enough edited protein in people.",
+   "otherProgrammes": "KRRO-111 (AATD RNA editing, filing 1H 2027)",
+   "trials": [
+    {
+     "nct": "NCT07773246",
+     "phase": "Phase 1/2",
+     "status": "Recruiting",
+     "note": "Healthy volunteers then up to 15 urea cycle disorder patients; Australia"
+    },
+    {
+     "nct": "NCT06677307",
+     "phase": "Phase 1/2",
+     "status": "Terminated",
+     "note": "Earlier lead KRRO-110 in alpha-1 antitrypsin deficiency"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "KRRO-121",
+     "disease": "urea cycle disorder (healthy volunteers then urea cycle disorder patients)",
+     "type": "oligonucleotide",
+     "score": 100,
+     "label": "First on its target",
+     "reason": "No approved medicine activates GLUL, and no other drug doing so has reached Phase 3. No other drug in trials does the same. Human genetics: none found.",
+     "caveat": "The genetics check finds nothing for GLUL in urea cycle disorders, as expected: the drug adds a stabilised enzyme to bypass the defect rather than correcting a gene tied to the disease.",
+     "sources": [
+      {
+       "name": "Open Targets: GLUL",
+       "url": "https://platform.opentargets.org/target/ENSG00000135821"
+      },
+      {
+       "name": "Open Targets evidence: GLUL and urea cycle disorder",
+       "url": "https://platform.opentargets.org/evidence/ENSG00000135821/MONDO_0004739"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT07773246",
+       "url": "https://clinicaltrials.gov/study/NCT07773246"
+      },
+      {
+       "name": "Korro Reports Third Quarter 2026 Financial Results and Provides Corporate Update",
+       "url": "https://biospace.com/press-releases/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "Search excerpts of the 10-Q for the quarter ended 30 Sep 2026 say cash funds operations into the second half of 2028. The filing itself was not read.",
+    "sources": [
+     {
+      "name": "Korro Bio 10-Q, quarter ended 30 Sep 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001703647/000119312526448550/krro-20260930.htm"
+     },
+     {
+      "name": "Korro Q3 2026 results release",
+      "url": "https://biospace.com/press-releases/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Korro Reports Third Quarter 2026 Financial Results and Provides Corporate Update",
+     "url": "https://biospace.com/press-releases/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07773246",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07773246",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "ticker": "MGX",
+   "area": "gene_editing",
+   "exchange": "Nasdaq",
+   "drug": "MGX-001",
+   "mechanism": "Type V CRISPR nuclease (MG29-1) mRNA in LNP plus an AAV-delivered factor VIII gene, inserted into the albumin gene so the liver makes factor VIII",
+   "whatIsNew": "It inserts the factor VIII gene into a fixed site under the albumin promoter, aiming for lasting expression, whereas approved haemophilia A gene therapy (Roctavian) leaves the gene outside the chromosome and its effect fades.",
+   "stage": "IND cleared (Nov 2026); Phase 1/2 INTEGR8 to start first half of 2027",
+   "humanData": "none yet",
+   "nextEvent": "INTEGR8 start first half of 2027; initial safety and factor VIII activity data second half of 2027.",
+   "doseNote": "Dose escalation then expansion; no dose levels stated.",
+   "mainRisk": "The share price is below Nasdaq's $1 minimum, and the first human trial has not started.",
+   "otherProgrammes": "Other albumin-locus protein replacement programmes (preclinical); partnered cardiometabolic programmes",
+   "trials": [
+    {
+     "phase": "Phase 1/2",
+     "status": "Planned, first half 2027",
+     "note": "INTEGR8, adults with moderately severe to severe haemophilia A, US first"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "MGX-001",
+     "disease": "hemophilia A (factor VIII gene inserted into the albumin locus; IND cleared, Phase 1/2 to start 1H 2027)",
+     "type": "gene-editing medicine",
+     "score": 26,
+     "label": "Follow-on",
+     "reason": "13 approved medicines already replace F8 in the same or a related disease (Antihemophilic Factor, Pegylated (Mw 20000) Human Sequence Recombinant, Damoctocog Alfa Pegol and others). One other drug in trials does the same. None of the approved ones is a gene-editing medicine. Human genetics: strong.",
+     "caveat": "Not yet in human trials (IND cleared Nov 2026). Valoctocogene roxaparvovec (Roctavian), an approved F8 gene therapy, is missing from Open Targets F8 record; counted, it would make the type part 0 (the score files gene editing with gene therapy) and the score 14.",
+     "sources": [
+      {
+       "name": "Open Targets: F8",
+       "url": "https://platform.opentargets.org/target/ENSG00000185010"
+      },
+      {
+       "name": "Open Targets evidence: F8 and hemophilia A",
+       "url": "https://platform.opentargets.org/evidence/ENSG00000185010/MONDO_0010602"
+      },
+      {
+       "name": "Metagenomi Therapeutics Announces FDA Clearance of IND for MGX-001 and Reports Third Quarter 2026 Financial Results",
+       "url": "https://finviz.com/news/420506/metagenomi-therapeutics-announces-fda-clearance-of-investigational-new-drug-application-for-mgx-001-and-reports-third-quarter-2026-financial-results"
+      }
+     ]
+    }
+   ],
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "The third-quarter results release says cash supports operations into 2028 and does not mention going concern. The 10-Q itself was not read.",
+    "sources": [
+     {
+      "name": "Metagenomi Q3 2026 results release",
+      "url": "https://finviz.com/news/420506/metagenomi-therapeutics-announces-fda-clearance-of-investigational-new-drug-application-for-mgx-001-and-reports-third-quarter-2026-financial-results"
+     }
+    ]
+   },
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "check": null,
+   "sources": [
+    {
+     "name": "Metagenomi Therapeutics Announces FDA Clearance of IND for MGX-001 and Reports Third Quarter 2026 Financial Results",
+     "url": "https://finviz.com/news/420506/metagenomi-therapeutics-announces-fda-clearance-of-investigational-new-drug-application-for-mgx-001-and-reports-third-quarter-2026-financial-results",
+     "date": "2026-11-10"
+    },
+    {
+     "name": "Metagenomi stock quote",
+     "url": "https://stockanalysis.com/stocks/mgx/",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ ],
+ "notScreened": [
+  {
+   "ticker": "IPSC",
+   "name": "Century Therapeutics, Inc.",
+   "exchange": "Nasdaq",
+   "area": "car_t_autoimmune",
+   "drug": "CNTY-308",
+   "why": "No human data yet for the autoimmune product and no dated readout."
+  },
+  {
+   "ticker": "APVO",
+   "name": "Aptevo Therapeutics Inc.",
+   "exchange": "Nasdaq",
+   "area": "t_cell_engagers",
+   "drug": "mipletamig (APVO436)",
+   "why": "Remissions in a small frontline AML study, but about $8M of cash at 30 Sep 2026."
+  },
+  {
+   "ticker": "CBIO",
+   "name": "Crescent Biopharma, Inc.",
+   "exchange": "Nasdaq",
+   "area": "t_cell_engagers",
+   "drug": "CR-001",
+   "why": "First data are due in Q1 2027, but the drug follows ivonescimab in a crowded PD-1 x VEGF class."
+  },
+  {
+   "ticker": "MGNX",
+   "name": "MacroGenics, Inc.",
+   "exchange": "Nasdaq",
+   "area": "t_cell_engagers",
+   "drug": "lorigerlimab",
+   "why": "Data are due in the first half of 2027, but the bispecific is not the company's main programme."
+  },
+  {
+   "ticker": "ZURA",
+   "name": "Zura Bio Limited",
+   "exchange": "Nasdaq",
+   "area": "t_cell_engagers",
+   "drug": "tibulizumab (ZB-106)",
+   "why": "A systemic sclerosis readout is due in the first half of 2027; the same drug missed in its hidradenitis suppurativa trial."
+  },
+  {
+   "ticker": "AVBP",
+   "name": "ArriVent BioPharma, Inc.",
+   "exchange": "Nasdaq",
+   "area": "bispecific_adc",
+   "drug": "ARR-002",
+   "why": "One of few US-listed companies with a dual-target ADC in humans, but no data are guided and it is not the company's main programme."
+  },
+  {
+   "ticker": "ATNM",
+   "name": "Actinium Pharmaceuticals, Inc.",
+   "exchange": "NYSE American",
+   "area": "radioligands",
+   "drug": "ATNM-400 ([225Ac]-barecetamab, HER3)",
+   "why": "A new alpha-emitter target, but only three patients dosed and no firm date for the next data."
+  },
+  {
+   "ticker": "MNPR",
+   "name": "Monopar Therapeutics Inc.",
+   "exchange": "Nasdaq",
+   "area": "radioligands",
+   "drug": "MNPR-101-Lu (177Lu-anti-uPAR antibody); MNPR-101-Ac (actinium-225, preclinical)",
+   "why": "A new radioligand target in humans, but no data or dates are given and it comes second to the company's Wilson disease drug."
+  },
+  {
+   "ticker": "RADX",
+   "name": "Radiopharm Theranostics Ltd",
+   "exchange": "Nasdaq (ADS); also ASX",
+   "area": "radioligands",
+   "drug": "RAD202 (177Lu-HER2 nanobody); also RAD101 imaging agent",
+   "why": "Many early radioligand programmes, but no efficacy data yet and about $7.5M of cash at 30 Sep 2026."
+  }
+ ]
+}

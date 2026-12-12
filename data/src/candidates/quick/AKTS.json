@@ -1,0 +1,84 @@
+{
+ "ticker": "AKTS",
+ "name": "Aktis Oncology, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "medium",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 492.9,
+ "debtUSDm": 0,
+ "sharesBasicM": 55.8,
+ "quarterlyBurnUSDm": 28,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": 35.6,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "AKY-1189 ([225Ac]-Nectin-4 miniprotein)",
+   "indication": "Urothelial, breast and other Nectin-4 tumours",
+   "stage": "Phase 1",
+   "modality": "biologic",
+   "economics": "Wholly owned (no outside rights named in the Q3 release)",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "My estimate: Nectin-4 urothelial cancer after Padcev plus breast; 10,000 US and EU patients a year x 4 doses x $30,000 = $1.2B",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "posApprovalPct": 10,
+   "posReason": "Phase 1 base 10; validated target (enfortumab vedotin) offsets no efficacy data yet",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "AKY-2519 ([225Ac]-B7-H3)",
+   "indication": "Prostate cancer (before and after Pluvicto) and lung cancer",
+   "stage": "Phase 1",
+   "modality": "biologic",
+   "economics": "Wholly owned (no outside rights named in the Q3 release)",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: mCRPC and lung tumours with B7-H3; 12,000 patients a year x 4 doses x $30,000 = about $1.5B",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "posApprovalPct": 10,
+   "posReason": "Phase 1 base 10; imaging and dosimetry data only, no efficacy",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Not valued: Eli Lilly discovery collaboration (terms not disclosed; $3.9M Q3 revenue).",
+ "thesis": "A radiopharmaceutical developer with actinium-225 miniprotein conjugates against Nectin-4 and B7-H3, both in Phase 1b, and $492.9M of cash after its January 2026 IPO.",
+ "whyCheap": "No efficacy data yet; the market prices the pipeline at about $400M over cash ahead of Q1 2027 data.",
+ "keyRisk": "Phase 1b data may show too little activity or kidney and marrow toxicity, and actinium-225 supply is tight.",
+ "nextCatalyst": "Preliminary AKY-1189 NECTINIUM-2 data",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "Shares 55.80M from the quote page (cover page not read). Burn estimated from the Q3 net loss of $29.9M less interest income. The quote page shows $10.8M total debt, taken as leases. Modality set to biologic for miniproteins (generic erosion uncertain).",
+ "sources": [
+  {
+   "name": "Aktis Q3 2026 results release (12 Nov 2026)",
+   "url": "https://finviz.com/news/421632/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress"
+  },
+  {
+   "name": "stockanalysis.com AKTS price history (close 10 Dec 2026)",
+   "url": "https://stockanalysis.com/stocks/akts/history/"
+  },
+  {
+   "name": "stockanalysis.com AKTS statistics (shares, target)",
+   "url": "https://stockanalysis.com/stocks/akts/statistics/"
+  }
+ ],
+ "price": 16.11,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 898.9,
+ "country": "United States",
+ "_notes": "Price $16.11 close 10 Dec 2026 (stockanalysis.com history). Q3: R&D $32.1M, G&A $6.5M, net loss $29.9M; runway into 2029."
+}

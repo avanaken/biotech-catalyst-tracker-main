@@ -1,0 +1,728 @@
+{
+ "ticker": "JANX",
+ "name": "Janux Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Diego, California",
+ "website": "https://www.januxrx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, strategic review or activist found. Janux's EDGAR file to 11 Dec 2026 holds no Schedule 13D since RA Capital's amendment of 10 Mar 2025 (19.9%, including pre-funded warrants under an ownership cap; its present holding is not known), no tender-offer or merger document and no 8-K after the results of 5 Nov 2026. The other holders above 5% on their latest filings are BlackRock, Federated Hermes and Prosight. The chief medical officer left on 23 Jun 2026 and no successor had been named; the principal accounting officer returned from leave on 4 Nov 2026. No other company holds rights in JANX007, JANX011, JANX013 or JANX014.",
+ "profile": "clinical_stage",
+ "oneLiner": "Janux makes masked T-cell engagers that switch on inside tumours: its lead, JANX007 (PSMA x CD3), is in Phase 1b in metastatic prostate cancer, behind two rival engagers already in Phase 3, and its CD19 engager JANX011 for autoimmune disease has been given only to healthy volunteers. It holds $945.7M of cash and no debt.",
+ "whyOnList": "Found by the Candidates tab for JANX007 (PSMA-TRACTr) and JANX011 (CD19-ARM) and researched in full on 11 Dec 2026. At $10.18 the market value is $642M (63.08M shares and pre-funded warrants) against $945.7M of cash and no debt, so the market pays -$304M for the drugs: it expects about a third of the cash to be spent without a return. The model agrees the drugs add nothing today: JANX007 is worth -$56M at 12% odds, and the shares are worth $13.48 each (+32% against the price), a little less than their cash. After $135M a year of overhead and research the model does not charge, to 2034.25, they are worth $3.28 (-68%). The next 18 months turn on the first-half 2027 JANX007 data, whether a Phase 3 follows, and JANX011's first patients.",
+ "therapeuticAreas": [
+  "Oncology",
+  "Immunology"
+ ],
+ "market": {
+  "price": 10.18,
+  "priceDate": "2026-12-10",
+  "marketCapUSDm": 642.2,
+  "sharesBasicM": 63.08,
+  "sharesDilutedM": 66.0,
+  "sharesNote": "Basic: 61,183,417 shares of common stock at 3 Nov 2026 (cover of the Q3 10-Q) plus 1,901,075 pre-funded warrants at 30 Sep 2026 (exercise price $0.001, no expiry, all held by RA Capital under an ownership cap of 19.9% to 19.99%) = 63,084,492, 63.08M; $10.18 x 63.08M = $642.2M. No shares issued since the cover date were found (no offering, no 8-K; EDGAR checked to 11 Dec 2026). Diluted adds the 1,176,494 restricted stock units in full and about 1.74M net shares for options in the money: 63,084,492 + 1,176,494 + about 1.74M = about 66.0M. Options: 9,894,232 outstanding at 30 Sep 2026 at a weighted average exercise price of $16.78; the 10-Q gives no table by exercise price, so the part in the money is sized from the intrinsic values it reports (second check). Under the treasury method the net shares are the intrinsic value divided by the share price, and that number cannot rise as the price falls: all options carried $28.5M of intrinsic value at 31 Mar 2026, when the shares closed at $13.90, so at $10.18 they add at most 2.05M. The exercisable options carried $38.3M at 30 Sep 2026 ($17.28). The two figures fit about 2.9M older options at an average exercise price of about $4, with the 2026 grants (2,120,470 at $13.83) out of the money at $10.18; at $10.18 the older options add 2.9M x (1 - 4.07/10.18) = about 1.74M. Range about 1.3M to 2.05M (64.26M with none, 66.31M at most); the note does not say which share price the intrinsic values use, and quarter-end closes are assumed. No performance units, convertibles or other warrants. At the mean analyst target of $33.14 the options add about 4.88M (9.89M x (1 - 16.78/33.14)) and the diluted count is about 69.15M. Not counted: the 2,523,465-share employee purchase pool and 8,091,527 shares available for future grant (the 10-Q text gives 16,115,741 for the 2021 Plan, which disagrees with its own table). Not ADSs.",
+  "cashUSDm": 945.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, convertible debt, royalty financing or contingent consideration (10-Q, 30 Sep 2026); total liabilities $72.0M. Left out by the tracker's definition: operating leases of $20.4M (San Diego office and laboratory to January 2033) and deferred revenue of $27.3M, which is BMS money already received for research services still to be done, not money owed. Owed but not on the balance sheet: a low single-digit royalty to WuXi Biologics if a third party makes commercial supply, or a buyout of up to $15.0M per product (in the JANX007 margin).",
+  "quarterlyOpexUSDm": 40.5,
+  "runwayGuidance": "No dollar guidance for cash use or operating expenses in 2026 or 2027 (10-K, three 10-Qs, four results releases). The only runway statement is the minimum form: cash, equivalents and short-term investments will fund operations 'through at least the next 12 months' (10-Q, 5 Nov 2026). Releases describe a strong cash position without a date. Cash, equivalents and short-term investments were $945.7M at 30 Sep 2026 against $966.6M at 31 Dec 2025: operating cash use was only $25.0M in nine months because the $35M BMS milestone was collected in Q2. Operating costs were $120.5M in the nine months (R&D $88.4M, G&A $32.1M), including $26.9M of stock compensation; interest income was $29.3M.",
+  "ltmRevenueUSDm": 23.3,
+  "consensusPriceTargetUSD": 33.14,
+  "analystRatingSummary": "18 analysts (S&P Global data on stockanalysis.com, targets updated 12 Nov 2026): consensus rating Buy; mean target $33.14, median $28.50, range $15 to $60. Latest named actions: H.C. Wainwright kept $45 and Wolfe Research moved to Hold (12 Nov 2026); Stifel $34, Piper Sandler $26 and UBS $15 with a Hold (10 Nov 2026). Consensus revenue for 2026 is $27.5M; no published peak-sales figure for a Janux drug dated after 2025 was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Partner payments are counted only where a filing gives the amount and the trigger can be dated and weighted, and here none can. Merck (2020 licence for two targets; the first programme has been in Phase 1 since August 2025, target undisclosed): up to $142.5M of development and regulatory milestones per target, $17.5M paid on the first, so up to $125.0M left on it and $142.5M on the second; up to $350.0M of sales milestones per product; tiered royalties from low single digits to the low teens. Bristol Myers Squibb (January 2026 licence; $15.0M up front and $35.0M on the March 2026 candidate milestone, both received): up to $750.0M more in development, regulatory and sales milestones and royalties from high single digits to low double digits, with no milestone sized or dated. As a guide, each $25M milestone at 50% odds about 2028 would add about $0.16 a share. The $27.3M of BMS deferred revenue is cash already received (its research cost is in the spending), and about $6M of further BMS reimbursements is in the cash schedule, not here. Tax: federal operating losses of $138.9M ($138.4M without expiry), state losses of $182.9M, federal research credits of $14.6M and state credits of $7.4M at 31 Dec 2025 (10-K), with a full valuation allowance and no Section 382 study; the tracker taxes all profit at 21% and does not value tax losses. Not valued as lines: JANX011, JANX013, JANX014, the BMS and Merck programmes and the preclinical TRACTr, TRACIr and ARM programmes (see the research notes); their cost is in the spending. Restricted cash of $0.8M securing a lease letter of credit and $6.2M of interest receivable are left out of cash.",
+ "thesis": {
+  "bull": [
+   "Cash of $945.7M and no debt against a market value of $642M: $14.33 of cash per diluted share against a $10.18 price.",
+   "JANX007 has one of the largest Phase 1 data sets among PSMA engagers: PSA falls of half or more in 73% of 85 evaluable men at 2 mg or more and of 90% or more in 26% (trade report), and median rPFS of 7.9 to 8.9 months in the expansion schedules, in men with a median of four earlier treatments. Pasritamig went into two Phase 3 trials on a similar 7.9 months.",
+   "The target is proven: Pluvicto, which also targets PSMA, sold $1,994M in 2025 and $1,967M in the first nine months of 2026, and engagers are reaching late-stage trials in the same patients.",
+   "Large partners pay for the platform: Bristol Myers Squibb paid $50M in 2026 with up to $750M more in milestones, Merck paid $10M when its first programme entered the clinic, and Astellas agreed $335M up front and near term, including equity bought at a premium and a near-term milestone, for VIR-5500, a masked engager of the same kind.",
+   "JANX011 depleted B cells by more than 90% in three of five healthy volunteers after one subcutaneous 3 mg dose, with only Grade 1 cytokine release, and moves into patients with ITP and RA in 2027; all the drugs are wholly owned."
+  ],
+  "bear": [
+   "JANX007 is behind: pasritamig and xaluritamig are each in two Phase 3 trials (begun September and December 2025, and December 2024 and November 2025) and VIR-5500 plans one in 2027, while JANX007 has no Phase 3 trial, no agreed design and a data update that slipped from 2026 to the first half of 2027.",
+   "Cytokine release was seen in 96% of patients, Grade 2 or worse in about 63% and Grade 3 or worse in about 8% of all patients (trade report; the second check's reading of its figures), and the 12 mg dose was dropped; pasritamig alone had Grade 1 cytokine release in 8.9% and none higher, and VIR-5500 in about half, all mild.",
+   "Its median rPFS of 7.3 months across all patients at 2 mg or more is not ahead of the rivals' roughly 8 months, responses were reported with confirmed and unconfirmed together, and there are no randomised data.",
+   "PSMA engagers have often failed (acapatamab, HPN424, pasotuxizumab, LAVA-1207, CCW702), and Janux stopped its own EGFR engager JANX008 in April 2026 for lack of activity.",
+   "Costs run at about $160M a year; if JANX007 goes to Phase 3 on Janux's money, the cash is close to gone by the time it could launch, about early 2032.",
+   "The shares fell about half after the JANX007 update of December 2025 and 28% on the day of the JANX011 volunteer data; the chief medical officer left in June 2026 and no successor has been named."
+  ],
+  "keyDebate": "Is the $304M discount to cash too deep? On the model the drugs are worth a little less than nothing (JANX007 -$56M at 12% odds), so the shares are worth a little less than their cash, $13.48; but the costs the model leaves out are worth $673M in present value to 2034.25, which leaves $3.28. The price equals the value after costs only at about $4.9B of JANX007 peak sales, or at about $0.8B with approval certain."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated from the 26 Feb 2026 date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results: cash at the end of 2026, the JANX007 data timing and any plan for a Phase 3",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Cash of about $900M at the end of 2026, the first-half 2027 data guidance kept, and the size and timing of the JANX011 patient studies set out.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526076627/janx-ex99_1.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided)",
+   "certainty": "guided",
+   "event": "First patient dosed in the JANX011 study in immune thrombocytopenia (ITP), with step-up and repeat dosing",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "The ITP study starts on time with a stated dose and schedule; repeat-dose B-cell depletion data follow later in 2027.",
+   "sourceUrl": "https://finviz.com/news/419118/janux-therapeutics-announces-positive-initial-phase-1-data-for-janx011-in-healthy-volunteers-supporting-planned-development-in-patients-with-autoimmune-disease"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided; the congress is not named, so the date is my estimate)",
+   "certainty": "guided",
+   "event": "More JANX007 Phase 1b data at a medical congress: taxane-naive monotherapy at 6 and 9 mg, the darolutamide combination and the effect of the cytokine-release mitigation",
+   "assetId": "janx007-mcrpc",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Median rPFS in taxane-naive patients clearly above the roughly 8 months reported for single-agent pasritamig (7.9 months, Johnson & Johnson's figure) and xaluritamig (7.8 months, in trade press only; the paper gives none) (10 months or more on adequate follow-up), confirmed response rates given, Grade 2 or worse cytokine release well below the 2025 rate, and a Phase 3 design announced.",
+   "sourceUrl": "https://investors.januxrx.com/investor-media/news/news-details/2026/Janux-Therapeutics-Reports-Third-Quarter-2026-Financial-Results-and-Business-Highlights/default.aspx"
+  },
+  {
+   "date": "2027-07-31",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "July 2027 (registry; not guidance)",
+   "certainty": "estimated",
+   "event": "Primary completion of the JANX007 Phase 1 trial on the registry (NCT05519449; study completion December 2028)",
+   "assetId": "janx007-mcrpc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Enrolment in the expansion cohorts closed on schedule; a later registry date would point to a slower path.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05519449"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided)",
+   "certainty": "guided",
+   "event": "First patient dosed in the JANX011 study in rheumatoid arthritis",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "The RA study starts in 2027 and the ITP study has shown deep B-cell depletion with repeat doses and only low-grade cytokine release.",
+   "sourceUrl": "https://finviz.com/news/419118/janux-therapeutics-announces-positive-initial-phase-1-data-for-janx011-in-healthy-volunteers-supporting-planned-development-in-patients-with-autoimmune-disease"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "2H 2027 to early 2028 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "IND for the Bristol Myers Squibb-licensed TRACTr (development candidate named in March 2026; Janux does the work to the IND and supports the first Phase 1); a development milestone may follow, of a size the filings do not give",
+   "assetId": "",
+   "type": "Partner milestone",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "IND cleared and the first Phase 1 started by BMS, with a milestone payment disclosed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526449918/janx-20260930.htm"
+  },
+  {
+   "date": "2027-11-19",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Late 2027 to mid-2028 (rival trial; registry primary completion 19 Nov 2027)",
+   "certainty": "estimated",
+   "event": "Rival readout: pasritamig with docetaxel against docetaxel alone in the Phase 3 KLK2-PASenger trial (Johnson & Johnson; 800 patients). The odds shown are for a positive result, as the tracker's Zymeworks record has them",
+   "assetId": "janx007-mcrpc",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For JANX007 the result cuts both ways: a positive trial shows that an engager can win a randomised trial in prostate cancer, and also sets the bar and a head start of about three years.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07225946"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Late 2027 to mid-2028 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "Decision on a JANX007 Phase 3: design agreed with the FDA, alone or with a partner (a machine-written summary of the 2 Dec 2026 investor conference has management saying that capital allocation would follow the data over the next 18 months)",
+   "assetId": "janx007-mcrpc",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "A registrational trial of about 700 patients in PSMA-positive mCRPC after an AR drug, with rPFS and survival endpoints agreed with the FDA, started by mid-2028, or a partner paying part of the cost.",
+   "sourceUrl": "https://quartr.com/events/janux-therapeutics-inc-janx-9th-annual-evercore-isi-healthconx-conference_Fe1Prr12"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (rival; trade report)",
+   "certainty": "estimated",
+   "event": "Rival step: start of a Phase 3 programme for VIR-5500, the masked PSMA x CD3 engager licensed to Astellas",
+   "assetId": "janx007-mcrpc",
+   "type": "Competitor event",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "For JANX007, the less the masked rival shows in safety over JANX007, the better; a start in 2027 would put it about a year ahead.",
+   "sourceUrl": "https://biopharmadive.com/news/vir-astellas-masked-t-cell-engager-prostate-cancer-results/812950"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "1H 2028 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "First data from JANX013 (PSMA x CD28) given with JANX007 and from the double-masked JANX014 (registry primary completion May 2028 for JANX014; management spoke of data across the prostate programmes from 2027 into 2028)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "rPFS with the combination clearly longer than JANX007 alone, without immune-related toxicity of the kind seen with another PSMA x CD28 agent, or JANX014 showing less cytokine release at active doses.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07545811"
+  }
+ ],
+ "assets": [
+  {
+   "id": "janx007-mcrpc",
+   "drug": "JANX007",
+   "brand": "none yet",
+   "codes": "JANX007 (PSMA-TRACTr)",
+   "indication": "PSMA-positive metastatic castration-resistant prostate cancer after an androgen-receptor pathway inhibitor",
+   "modality": "bispecific T-cell engager (masked, half-life extended)",
+   "target": "PSMA x CD3",
+   "mechanism": "A bispecific T-cell engager that binds PSMA on prostate cancer cells and CD3 on T cells, so that the T cells kill the tumour. Its CD3 arm is masked by a peptide that proteases in the tumour cut away, so it should engage T cells mainly inside tumours, and an albumin-binding domain lengthens its half-life (Janux calls the format TRACTr). Given intravenously once a week or every two weeks after step-up doses.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 trial ENGAGER-PSMA-01 (NCT05519449; 272 planned, recruiting, 38 sites in the US, Australia and Spain). Dose escalation is complete; Phase 1b expansion cohorts are enrolling: monotherapy dose optimisation in taxane-naive mCRPC, a combination with darolutamide, and a cohort after a PARP inhibitor that the company called a possible path to expedited approval (Dec 2025) but has not mentioned in its 2026 releases. 109 patients had been treated at the 15 Oct 2025 cutoff. More Phase 1b data are guided for a medical congress in the first half of 2027, slipped from 'in 2026' in February 2026. Registry primary completion July 2027. No Phase 3 trial is registered or announced, nothing has been agreed with the FDA on a registrational design, and no filing date is guided.",
+   "designations": "None found: the 10-K and the 2025 to 2026 releases name no fast track, breakthrough or orphan designation for JANX007. A web search on 11 Dec 2026 found no fast track, breakthrough or orphan designation.",
+   "rights": "Wholly owned worldwide; no partner, option or out-licence. Janux says it owns the TRACTr patents and no in-licence of the molecule was found. Owed: to WuXi Biologics, a low single-digit royalty on sales of product made from its licensed cell line if a third party, not WuXi, makes the commercial supply, which Janux can buy out per product for a one-time payment of up to $15.0M (10-Q). Manufacturing is fully contracted.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Sold by Janux in the US and, on my assumption, through a partner or at lower prices elsewhere (the company has stated no plan). US about 75% of sales at a 55% operating margin, the level the tracker uses for an owned oncology launch (NRIX 55 for its owned line, OLMA 50 to 55; CELC 46, IAM 44 and RLAY 42 are lower for crowded settings), plus outside the US about 25% at about 25% = 41.25 + 6.25 = 47.5, less about 1 point for the WuXi royalty or its buyout = about 46.5. I use 45: it would be the company's first launch, against Johnson & Johnson, Amgen and Astellas, and an engager given with step-up doses and monitoring for cytokine release needs more medical and site support than a pill. The model applies the full margin from the fourth year on the market.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate, built from the bottom up; no current published figure. Patients: the fact files hold no count of mCRPC patients by line. About 36,000 US men die of prostate cancer a year (36,320 projected for 2026 in the 10-K), almost all after passing through mCRPC, which caps the yearly flow; this tracker's ORIC record assumes about 20,000 US men a year reach second-line therapy after an AR inhibitor. I take about 22,000 US men a year reaching a post-AR-inhibitor mCRPC line in which an engager could be used. About 85% are PSMA-positive on PET (my assumption; not in the fact files; PSMA PET is already required for Pluvicto, so testing is routine) = about 18,700. Share treated with any T-cell engager at some line by the mid-2030s: about 40% (my assumption; Pluvicto, taxanes and PARP inhibitors compete for the same lines) = about 7,500. JANX007's share of those: about 25%, as the fourth engager to market, behind pasritamig (two Phase 3 trials, first readout due late 2027), xaluritamig (two Phase 3 trials) and probably VIR-5500 (Phase 3 planned for 2027), and with more cytokine release than pasritamig or VIR-5500 have reported = about 1,870 patients. Time on drug about 8 months (median rPFS 7.3 months across all patients at 2 mg or more, 7.9 and 8.9 months in the weekly and two-weekly expansions) at about $30,000 a month (my assumption, nearer a list price than a net one; Pluvicto lists at $51,168 a dose, about $256,000 for five doses over 30 weeks) = about $240,000 a patient: US about 1,870 x $0.24M = about $450M. Outside the US I add a third, about $150M: Europe and Japan have more men with prostate cancer than the US but pay about half the US price (Pluvicto lists at GBP 20,000 a dose in the UK, a figure seen in a search summary, against $51,168 in the US) and pay later. Total about $600M. A quarter of engager-treated patients is the top of what a fourth entrant usually takes; at 15% the total is about $360M, and the second check's own figures were $650M (one reviewer, before reading this record) and about $500M (the review). Against the hard evidence: Pluvicto, the one PSMA drug sold for mCRPC, sold $1,994M in 2025 and $674M in Q3 2026 across three labels; Imdelltra, the first engager sold in a solid tumour, sold $406M in Q3 2026 in its third year. Against published figures: Stifel's $3B US unadjusted (Dec 2024) and Cantor's $1.3B US by 2031 (Mar 2024) predate the December 2025 data, after which the shares fell about half and BofA cut its peak share to 15% from 20% and moved the launch to 2028 (base not stated); a third figure of about $1.5B in 2037 has no confirmed firm or date. Mine is lower because JANX007 now arrives about three years after the first engager, not ahead of it. This tracker values pasritamig at $1.0B (ZYME record) and VIR-5500 at $1.5B (VIR record, an analogy figure); JANX007 is later than both. Range: about $300M (a fifth entrant or a narrow later-line label) to about $1.2B (rPFS clearly ahead of the class, use with darolutamide earlier in the disease); earlier-line use would need its own Phase 3 and is not in this line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.25,
+   "yearsToPeak": 6,
+   "loeYear": 2044.25,
+   "loeBasis": "Twelve years of US reference-biologic exclusivity from an approval assumed at about 2032.25, ending about 2044.25. Patents: JANX007 has 1 issued US patent, 8 US applications, 1 foreign patent and 26 foreign applications; applications pending across the portfolio would expire between 2038 and 2046 before any extension, and the filings give no expiry year for the issued JANX007 patent (10-K), so exclusivity, not a known patent date, sets the year. Medicare can negotiate a biologic's price from 11 years after licensure, with the price applying about two years later (KFF), so from about 2045.25, the thirteenth year after approval: after the exclusivity ends, so it does not bite first. With exclusivity two years shorter (2042.25) the value is $13.39 a share against $13.48. Proposals to cut the 12-year period are a risk the 10-K names.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 5,
+   "posRationale": "Base rate 5%: the tracker starts a cancer drug in Phase 1 at 5%, as the VIR record does for its PSMA engager (the written rule's 10%, in scripts/rnpv-daily-prompt.md, is for all areas), and the rule adds 5 to 10 points for an early result that is partly positive, which gives 10% to 15%; this record uses 12%, near the middle. For: a large Phase 1 for the stage (109 patients; PSA falls of half or more in 73% of 85 evaluable at 2 mg or more and of 90% or more in 26%; partial responses in 8 of 27 with measurable disease, confirmed and unconfirmed together, so no confirmed rate can be given; median rPFS 7.3 months overall and 7.9 and 8.9 months in the weekly and two-weekly expansions, in men with a median of four earlier lines); PSMA is a validated target (Pluvicto); and two engagers in the same patients have gone into Phase 3 on single-arm data of about the same rPFS (pasritamig 7.9 months, n=33). Against: no randomised data and nothing agreed with the FDA; cytokine release in 96%, Grade 2 or worse in about 63% and Grade 3 or worse in about 8% of all patients (trade report; the second check's reading of its figures), and the 12 mg dose dropped for toxicity in later cycles; PSMA engagers have a record of failure (acapatamab, with median rPFS of 3.7 months and anti-drug antibodies in 55%, HPN424, pasotuxizumab, LAVA-1207 and CCW702 were stopped) and Janux stopped its own EGFR engager JANX008 in April 2026 for insufficient activity; the data update slipped a half-year, the chief medical officer left in June 2026 with no successor named, and a machine-written summary of the 2 Dec 2026 investor conference has management saying capital will follow the data, so a Phase 3 is not assured even on good data. Result 12%. Against peers: below the VIR record's VIR-5500 (16%: 17 evaluable patients but Fast Track, a partner and pivotal trials planned for 2027), level with IAM1363 in the IAM record (12%, Phase 2), a little above AVZO-1418 in the AVZO record and KURA's kidney-cancer line (10% each), and above Phase 1 cancer lines without comparable efficacy data (RXRX REC-1245 5%, NRIX NX-1607 4%). Next catalyst 40%: that the guided first-half 2027 update supports a Phase 3 (taxane-naive rPFS clearly above the class's 8 months, with Grade 2 or worse cytokine release much less frequent under the current mitigation); 40% times about 30% from a Phase 3 start to approval for a later entrant gives the 12%. The second check proposed 10% and called 10% to 12% defensible; the value hardly moves, and on these inputs the lower odds give the slightly higher value ($13.51 a share and $3.31 after costs, against $13.48 and $3.28), because the model's development charge rises with the odds faster than the weighted profit.",
+   "keyTrial": "ENGAGER-PSMA-01 (NCT05519449): open-label Phase 1 with dose escalation, backfill and expansion; no comparator. Expansion parts: A, up to two earlier AR-pathway drugs and at most one taxane; B, taxane-naive; D, after a PARP inhibitor; and a darolutamide combination (hormone-sensitive and castration-resistant). Earlier PSMA radioligand therapy excludes. Primary endpoints dose-limiting toxicity and adverse events; secondary PSA response confirmed 21 days later, rPFS, response rate, duration and survival. Start September 2022, primary completion July 2027, completion December 2028.",
+   "efficacy": "15 Oct 2025 cutoff (company release of 1 Dec 2025; fuller figures from the investor presentation as reported by Targeted Oncology, a trade report): at 2 mg or more, PSA50 73% and PSA90 26% (n=85); partial responses 30% (8/27), confirmed and unconfirmed not separated; median rPFS 7.3 months (n=108), 7.9 months weekly (n=29), 8.9 months every two weeks (n=19), 7.9 months in a May 2025 cohort (n=9); radioligand-naive patients 10.5 months with low disease burden (n=24) and 7.3 months with high (n=39). First evaluable taxane-naive Phase 1b patients at 6 mg weekly: PSA50 100%, PSA90 63% (number not given). Phase 1a (cutoff 15 Nov 2024, 16 patients, median four earlier lines): PSA50 in all 16, PSA90 63%, partial responses 4 of 8 (confirmed and unconfirmed). No overall survival data.",
+   "safety": "Cytokine release syndrome in 96% (105/109), mostly in the first cycle; Grade 1 33%, Grade 2 55%, Grade 3 or worse 8% (trade report). The report words these as shares of the cases, but they add up to 96%, the rate for all patients, so they read as shares of all 109 men: Grade 2 or worse in about 63% and Grade 3 or worse in about 8% of all patients (the second check's inference from the trade report). Diarrhoea 61%, nausea 55%, vomiting 53%. 12 mg was dropped for more Grade 3 or worse side effects from cycle 3; 6 mg and 9 mg are the recommended target doses. In April 2026 the company said no Grade 3 cytokine release had been seen at clinically relevant doses with its current mitigation, a narrower group than the 109. Serious adverse events, discontinuations, dose reductions and deaths have not been reported. No clinical hold found.",
+   "evidenceGaps": "No randomised or controlled data. Confirmed response rate not given. Taxane-naive rPFS and patient numbers not reported; serious adverse events, discontinuations and deaths not reported; the status of the PARP-inhibitor cohort unknown. No Phase 3 design, comparator, size or FDA agreement disclosed, and no designation. The December 2025 figures by schedule and dose come from a trade report of the investor presentation, not from the company release. The issued patent's expiry year is not given.",
+   "nextCatalyst": "More Phase 1b data at a medical congress in the first half of 2027 (guided); a Phase 3 decision is not guided (my estimate: late 2027 to mid-2028).",
+   "competition": "Pluvicto (Novartis), the PSMA radioligand, is approved after an AR-pathway drug before and after chemotherapy (PSMAfore: median rPFS 9.3 against 5.6 months on an AR-drug switch) and with an AR drug in hormone-sensitive disease since 2026; it sold $1,994M in 2025. Engagers ahead of JANX007: pasritamig (Johnson & Johnson, KLK2 x CD3; alone, PSA50 42.4% and median rPFS 7.9 months with Grade 1 cytokine release in 8.9% and none higher; Phase 3 trials KLK2-PASenger with docetaxel, primary completion November 2027, and KLK2-comPAS with or without a PSMA x CD28 agent, primary completion August 2028); xaluritamig (Amgen, STEAP1 x CD3; PSA50 59% and responses 41% at 0.75 mg or more, cytokine release 72%; Phase 3 trials with primary completion January 2029 and January 2030); VIR-5500 (Vir and Astellas, a masked PSMA x CD3 like JANX007; PSA50 in 14 of 17 and PSA90 in 9 of 17 at the top doses, cytokine release in about half and mild; licensed to Astellas in February 2026 for $335M up front and near term, including equity bought at a premium and a near-term milestone, and up to $1.37B in milestones; Phase 3 planned for 2027). Regeneron's REGN4336 with or without a PSMA x CD28 agent and AbbVie's ABBV-969 are earlier. Stopped: acapatamab, HPN424, pasotuxizumab, LAVA-1207, CCW702.",
+   "categoryName": "Metastatic castration-resistant prostate cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Pluvicto (lutetium-177 vipivotide tetraxetan), pasritamig (Johnson & Johnson, KLK2 x CD3, Phase 3), xaluritamig (Amgen, STEAP1 x CD3, Phase 3), VIR-5500 (Vir and Astellas, masked PSMA x CD3, Phase 1, Phase 3 planned), REGN4336 (Regeneron, PSMA x CD3), docetaxel, cabazitaxel, PARP inhibitors.",
+   "risks": [
+    "The first-half 2027 update does not separate JANX007 from pasritamig and xaluritamig on rPFS or cytokine release, and no Phase 3 follows",
+    "Pasritamig's Phase 3 reads out in late 2027 and sets a bar and a head start of about three years",
+    "VIR-5500, a masked PSMA engager with milder cytokine release, reaches Phase 3 first with Astellas behind it",
+    "The FDA asks for a large trial against an active control with overall survival, raising cost and time beyond the $400M assumed",
+    "Janux pays for a Phase 3 alone from the cash, or partners it on weak terms"
+   ],
+   "sources": [
+    {
+     "name": "Janux release: JANX007 Phase 1 efficacy and safety update in mCRPC",
+     "date": "2025.12.01",
+     "url": "https://investors.januxrx.com/investor-media/news/news-details/2025/Janux-Announces-Encouraging-Efficacy-and-Safety-Profile-from-Ongoing-Phase-1-Clinical-Trial-for-JANX007-in-mCRPC/default.aspx"
+    },
+    {
+     "name": "Targeted Oncology: JANX007 Phase 1 update, figures from the investor presentation (trade report; secondary source)",
+     "date": "2025.12.04",
+     "url": "https://www.targetedonc.com/view/janx007-shows-promising-efficacy-safety-in-phase-1-trial-update"
+    },
+    {
+     "name": "CancerNetwork: JANX007 update (responses confirmed or unconfirmed; secondary source)",
+     "date": "2025.12.02",
+     "url": "https://www.cancernetwork.com/view/janx007-displays-encouraging-safety-efficacy-in-metastatic-crpc"
+    },
+    {
+     "name": "Janux release: doses selected for Phase 1b after Phase 1a of JANX007",
+     "date": "2024.12.02",
+     "url": "https://investors.januxrx.com/investor-media/news/news-details/2024/Janux-Announces-Doses-Selected-for-Phase-1b-Expansion-Trials-Supported-by-Encouraging-Efficacy-and-Safety-Profile-Observed-in-Phase-1a-Dose-Escalation-for-JANX007-in-mCRPC/default.aspx"
+    },
+    {
+     "name": "Janux Q4 and full-year 2025 results release (8-K exhibit)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526076627/janx-ex99_1.htm"
+    },
+    {
+     "name": "Janux Q3 2026 results release and business highlights (company site)",
+     "date": "2026.11.05",
+     "url": "https://investors.januxrx.com/investor-media/news/news-details/2026/Janux-Therapeutics-Reports-Third-Quarter-2026-Financial-Results-and-Business-Highlights/default.aspx"
+    },
+    {
+     "name": "Janux 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526076918/janx-20251231.htm"
+    },
+    {
+     "name": "Janux 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526449918/janx-20260930.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05519449 (ENGAGER-PSMA-01, JANX007)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT05519449"
+    },
+    {
+     "name": "Janux at the Evercore ISI HealthCONx conference (Quartr AI-generated summary; secondary source)",
+     "date": "2026.12.02",
+     "url": "https://quartr.com/events/janux-therapeutics-inc-janx-9th-annual-evercore-isi-healthconx-conference_Fe1Prr12"
+    },
+    {
+     "name": "Targeted Oncology: first patient dosed with JANX014 (secondary source)",
+     "date": "2026.04.20",
+     "url": "https://www.targetedonc.com/view/first-patient-dosed-in-janx014-trial-in-metastatic-crpc"
+    },
+    {
+     "name": "Johnson & Johnson release: first-in-human results for pasritamig (ASCO 2025)",
+     "date": "2025.06.01",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-unveils-first-in-human-results-for-pasritamig-showing-early-anti-tumor-activity-in-prostate-cancer"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07164443 (pasritamig Phase 3 KLK2-comPAS)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07164443"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07225946 (pasritamig with docetaxel, Phase 3 KLK2-PASenger)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT07225946"
+    },
+    {
+     "name": "Xaluritamig Phase 1 dose exploration, Cancer Discovery 2024;14(1):76-89",
+     "date": "2023.10.20",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10784743"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06691984 (xaluritamig Phase 3 XALute)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT06691984"
+    },
+    {
+     "name": "BioPharma Dive: Vir licenses VIR-5500 to Astellas; updated Phase 1 data",
+     "date": "2026.02.24",
+     "url": "https://biopharmadive.com/news/vir-astellas-masked-t-cell-engager-prostate-cancer-results/812950"
+    },
+    {
+     "name": "Dorff et al., acapatamab Phase 1, Clin Cancer Res 2024;30(8):1488-1500",
+     "date": "2024.04.15",
+     "url": "https://doi.org/10.1158/1078-0432.CCR-23-2978"
+    },
+    {
+     "name": "FDA: Pluvicto approved before chemotherapy (PSMAfore results)",
+     "date": "2025.03.28",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication"
+    },
+    {
+     "name": "Pluvicto US cost information (list price per dose; read 11 Dec 2026)",
+     "date": "2026.12.11",
+     "url": "https://us.pluvicto.com/pluvicto-cost-information"
+    },
+    {
+     "name": "Novartis full-year 2025 results release (Pluvicto sales)",
+     "date": "2026.02.04",
+     "url": "https://www.novartis.com/news/media-releases/novartis-delivered-high-single-digit-sales-growth-achieved-40-core-margin-and-further-advanced-pipeline-2025.md"
+    },
+    {
+     "name": "Novartis Q3 2026 results release (Pluvicto sales; mHSPC approval)",
+     "date": "2026.10.27",
+     "url": "https://www.novartis.com/news/media-releases/novartis-delivered-sales-growth-and-core-margin-expansion-q3-raised-fy-core-operating-income-guidance.md"
+    },
+    {
+     "name": "Amgen Q3 2026 results release (Imdelltra and Blincyto sales)",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Stocktwits: analyst target cuts after the December 2025 JANX007 update (secondary source)",
+     "date": "2026.03.05",
+     "url": "https://stocktwits.com/news-articles/markets/equity/janux-therapeutics-stock-sinks-50-after-prostate-cancer-trial-triggers-target-cuts-across-wall-street/cLIaocXREKa"
+    },
+    {
+     "name": "Investing.com: Stifel US peak-sales estimate for JANX007 (seen in a search summary; secondary source)",
+     "date": "2024.12.02",
+     "url": "https://investing.com/news/analyst-ratings/janux-updates-clinical-results-for-janx007-stock-rated-outperform-as-sales-estimate-rises-to-3b-93CH-3752043"
+    },
+    {
+     "name": "Benzinga: Cantor peak US sales estimate for JANX007 (seen in a search summary; secondary source)",
+     "date": "2024.03.01",
+     "url": "https://benzinga.com/trading-ideas/24/03/37854275/cancer-focused-janux-therapeutics-platform-has-tremendous-opportunity-analyst"
+    },
+    {
+     "name": "KFF: FAQs on Medicare drug price negotiation",
+     "date": "2026.03.11",
+     "url": "https://www.kff.org/medicare/faqs-about-the-inflation-reduction-acts-medicare-drug-price-negotiation-program/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Janux 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526449918/janx-20260930.htm"
+  },
+  {
+   "name": "Janux 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526338078/janx-20260630.htm"
+  },
+  {
+   "name": "Janux 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526076918/janx-20251231.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Janux (tagged figures of the filings; read 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001817713.json"
+  },
+  {
+   "name": "SEC EDGAR filing index for Janux (checked 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://data.sec.gov/submissions/CIK0001817713.json"
+  },
+  {
+   "name": "Janux Q4 and full-year 2025 results release (8-K exhibit)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526076627/janx-ex99_1.htm"
+  },
+  {
+   "name": "Janux Q1 2026 results release (8-K exhibit)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526211964/janx-ex99_1.htm"
+  },
+  {
+   "name": "Janux Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526337977/janx-ex99_1.htm"
+  },
+  {
+   "name": "Janux Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526449790/janx-ex99_1.htm"
+  },
+  {
+   "name": "Janux Q3 2026 results release and business highlights (company site)",
+   "date": "2026.11.05",
+   "url": "https://investors.januxrx.com/investor-media/news/news-details/2026/Janux-Therapeutics-Reports-Third-Quarter-2026-Financial-Results-and-Business-Highlights/default.aspx"
+  },
+  {
+   "name": "Janux 8-K: exclusive licence with Bristol Myers Squibb",
+   "date": "2026.01.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526019520/janx-20260121.htm"
+  },
+  {
+   "name": "Janux release: licence and collaboration with Bristol Myers Squibb (8-K exhibit)",
+   "date": "2026.01.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526019520/janx-ex99_1.htm"
+  },
+  {
+   "name": "Janux 8-K: departure of the chief medical officer",
+   "date": "2026.06.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526279428/janx-20260623.htm"
+  },
+  {
+   "name": "Schedule 13D/A Amendment No. 4 by RA Capital (holding and pre-funded warrants)",
+   "date": "2025.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000141588925007529/primary_doc.xml"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; targets updated 12 Nov 2026)",
+   "date": "2026.11.12",
+   "url": "https://stockanalysis.com/stocks/janx/forecast/"
+  },
+  {
+   "name": "Janux development pipeline page (read 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://www.januxrx.com/development-pipeline/"
+  },
+  {
+   "name": "Janux release: JANX007 Phase 1 efficacy and safety update in mCRPC",
+   "date": "2025.12.01",
+   "url": "https://investors.januxrx.com/investor-media/news/news-details/2025/Janux-Announces-Encouraging-Efficacy-and-Safety-Profile-from-Ongoing-Phase-1-Clinical-Trial-for-JANX007-in-mCRPC/default.aspx"
+  },
+  {
+   "name": "Targeted Oncology: JANX007 Phase 1 update, figures from the investor presentation (trade report; secondary source)",
+   "date": "2025.12.04",
+   "url": "https://www.targetedonc.com/view/janx007-shows-promising-efficacy-safety-in-phase-1-trial-update"
+  },
+  {
+   "name": "CancerNetwork: JANX007 update (responses confirmed or unconfirmed; secondary source)",
+   "date": "2025.12.02",
+   "url": "https://www.cancernetwork.com/view/janx007-displays-encouraging-safety-efficacy-in-metastatic-crpc"
+  },
+  {
+   "name": "Janux release: doses selected for Phase 1b after Phase 1a of JANX007",
+   "date": "2024.12.02",
+   "url": "https://investors.januxrx.com/investor-media/news/news-details/2024/Janux-Announces-Doses-Selected-for-Phase-1b-Expansion-Trials-Supported-by-Encouraging-Efficacy-and-Safety-Profile-Observed-in-Phase-1a-Dose-Escalation-for-JANX007-in-mCRPC/default.aspx"
+  },
+  {
+   "name": "Janux release: discontinuation of JANX008 clinical development",
+   "date": "2026.04.27",
+   "url": "https://investors.januxrx.com/investor-media/news/news-details/2026/Janux-Therapeutics-Announces-Discontinuation-of-JANX008-Clinical-Development/default.aspx"
+  },
+  {
+   "name": "Janux release: initial Phase 1 JANX011 data in healthy volunteers (Finviz copy of the company release)",
+   "date": "2026.11.09",
+   "url": "https://finviz.com/news/419118/janux-therapeutics-announces-positive-initial-phase-1-data-for-janx011-in-healthy-volunteers-supporting-planned-development-in-patients-with-autoimmune-disease"
+  },
+  {
+   "name": "BioPharm International: JANX011 healthy-volunteer data (trade press; secondary source)",
+   "date": "2026.11.09",
+   "url": "https://www.biopharminternational.com/view/janux-s-janx011-t-cell-engager-shows-deep-b-cell-depletion-in-phase-1-healthy-volunteer-study"
+  },
+  {
+   "name": "Targeted Oncology: first patient dosed with JANX014 (secondary source)",
+   "date": "2026.04.20",
+   "url": "https://www.targetedonc.com/view/first-patient-dosed-in-janx014-trial-in-metastatic-crpc"
+  },
+  {
+   "name": "Janux at the Evercore ISI HealthCONx conference (Quartr AI-generated summary; secondary source)",
+   "date": "2026.12.02",
+   "url": "https://quartr.com/events/janux-therapeutics-inc-janx-9th-annual-evercore-isi-healthconx-conference_Fe1Prr12"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05519449 (ENGAGER-PSMA-01, JANX007)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT05519449"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07545811 (JANX014 Phase 1)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07545811"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07813637 (JANX013 with JANX007, Phase 1)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07813637"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07291323 (JANX011 in healthy volunteers)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07291323"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05783622 (JANX008 Phase 1)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT05783622"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07164443 (pasritamig Phase 3 KLK2-comPAS)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07164443"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07225946 (pasritamig with docetaxel, Phase 3 KLK2-PASenger)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07225946"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06691984 (xaluritamig Phase 3 XALute)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT06691984"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07213674 (xaluritamig with abiraterone, Phase 3)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT07213674"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05997615 (VIR-5500 Phase 1)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT05997615"
+  },
+  {
+   "name": "Johnson & Johnson release: first-in-human results for pasritamig (ASCO 2025)",
+   "date": "2025.06.01",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-unveils-first-in-human-results-for-pasritamig-showing-early-anti-tumor-activity-in-prostate-cancer"
+  },
+  {
+   "name": "Johnson & Johnson release: pasritamig with docetaxel (ASCO GU 2026)",
+   "date": "2026.02.26",
+   "url": "https://www.jnj.com/media-center/press-releases/early-study-results-from-johnson-johnson-show-promising-antitumor-activity-with-combination-of-pasritamig-and-docetaxel-in-advanced-prostate-cancer"
+  },
+  {
+   "name": "Johnson & Johnson release: pasritamig with JNJ-87189401 (PSMA x CD28), SITC 2026",
+   "date": "2026.11.09",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-73-psa-response-rate-with-investigational-pasritamig-based-immunotherapy-combination-in-advanced-prostate-cancer"
+  },
+  {
+   "name": "Xaluritamig Phase 1 dose exploration, Cancer Discovery 2024;14(1):76-89",
+   "date": "2023.10.20",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10784743"
+  },
+  {
+   "name": "BioPharma Dive: Vir licenses VIR-5500 to Astellas; updated Phase 1 data",
+   "date": "2026.02.24",
+   "url": "https://biopharmadive.com/news/vir-astellas-masked-t-cell-engager-prostate-cancer-results/812950"
+  },
+  {
+   "name": "Dorff et al., acapatamab Phase 1, Clin Cancer Res 2024;30(8):1488-1500",
+   "date": "2024.04.15",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-23-2978"
+  },
+  {
+   "name": "Bucci et al., blinatumomab in refractory rheumatoid arthritis, Nat Med 2024;30(6):1593-1601",
+   "date": "2024.04.26",
+   "url": "https://doi.org/10.1038/s41591-024-02964-1"
+  },
+  {
+   "name": "FDA: Pluvicto approved before chemotherapy (PSMAfore results)",
+   "date": "2025.03.28",
+   "url": "https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication"
+  },
+  {
+   "name": "Pluvicto US cost information (list price per dose; read 11 Dec 2026)",
+   "date": "2026.12.11",
+   "url": "https://us.pluvicto.com/pluvicto-cost-information"
+  },
+  {
+   "name": "Novartis full-year 2025 results release (Pluvicto sales)",
+   "date": "2026.02.04",
+   "url": "https://www.novartis.com/news/media-releases/novartis-delivered-high-single-digit-sales-growth-achieved-40-core-margin-and-further-advanced-pipeline-2025.md"
+  },
+  {
+   "name": "Novartis Q3 2026 results release (Pluvicto sales; mHSPC approval)",
+   "date": "2026.10.27",
+   "url": "https://www.novartis.com/news/media-releases/novartis-delivered-sales-growth-and-core-margin-expansion-q3-raised-fy-core-operating-income-guidance.md"
+  },
+  {
+   "name": "Amgen Q3 2026 results release (Imdelltra and Blincyto sales)",
+   "date": "2026.11.03",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Stocktwits: analyst target cuts after the December 2025 JANX007 update (secondary source)",
+   "date": "2026.03.05",
+   "url": "https://stocktwits.com/news-articles/markets/equity/janux-therapeutics-stock-sinks-50-after-prostate-cancer-trial-triggers-target-cuts-across-wall-street/cLIaocXREKa"
+  },
+  {
+   "name": "Investing.com: Stifel US peak-sales estimate for JANX007 (seen in a search summary; secondary source)",
+   "date": "2024.12.02",
+   "url": "https://investing.com/news/analyst-ratings/janux-updates-clinical-results-for-janx007-stock-rated-outperform-as-sales-estimate-rises-to-3b-93CH-3752043"
+  },
+  {
+   "name": "Benzinga: Cantor peak US sales estimate for JANX007 (seen in a search summary; secondary source)",
+   "date": "2024.03.01",
+   "url": "https://benzinga.com/trading-ideas/24/03/37854275/cancer-focused-janux-therapeutics-platform-has-tremendous-opportunity-analyst"
+  },
+  {
+   "name": "KFF: FAQs on Medicare drug price negotiation",
+   "date": "2026.03.11",
+   "url": "https://www.kff.org/medicare/faqs-about-the-inflation-reduction-acts-medicare-drug-price-negotiation-program/"
+  },
+  {
+   "name": "Trefis: Janux market value and share-price moves (secondary source)",
+   "date": "2026.12.10",
+   "url": "https://www.trefis.com/data/companies/janx"
+  },
+  {
+   "name": "Janux 10-Q for the quarter ended 30 Sep 2026: equity note (options, intrinsic values, stock units, grants)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526449918/R12.htm"
+  },
+  {
+   "name": "Janux 10-Q for the quarter ended 30 Sep 2026: collaboration note (Merck, Bristol Myers Squibb)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817713/000119312526449918/R13.htm"
+  }
+ ],
+ "researchNotes": "Researched on 11 Dec 2026 from three fact files (finances and corporate position; drugs, trials, regulation and patents; market and competition) compiled that day from SEC filings and the SEC's tagged data, company releases, ClinicalTrials.gov, FDA, Novartis, Amgen and Johnson & Johnson releases, PubMed and trade press. Trade reports, a Finviz copy of the JANX011 release and an AI-generated summary of the 2 Dec 2026 Evercore conference are secondary sources and are marked so in the source list; the December 2025 JANX007 figures by schedule and dose come from a trade report of the investor presentation, not from the company release. No source was opened beyond the fact files. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): JANX007 -$56.0M (-$0.85 a share; the only line, so all of the drug value; present value of profits $531M times 12%, less $295M of development at the engine's Phase 1 weight of 0.405); drugs -$56M; plus cash $945.7M = equity $890M; $13.48 per diluted share (+32.4% against $10.18). After costs (present value of the spending $673M over 7.35 years, no raise, no new shares) $3.28 (-67.8%); stress test $14.33 (+40.8%); stress test after costs $2.31 (-77.3%, with $120M of dropped development). At the 11 Dec 2026 close of $10.21: +32.0% and -67.9%. What the market pays for the drugs: $642.2M market value less $945.7M of cash = -$304M (basic count). Sensitivities, each one input changed: no level of JANX007 peak sales brings the model value down to the price (at zero peak it is $12.52, because the development cost stays); the value after costs equals the price at about $4.9B of peak sales, or about $0.8B with approval certain; the mean analyst target of $33.14 needs about $13.8B at the 69.15M shares diluted at that price ($12.8B at 66.0M), or about $1.9B with approval certain. Approval certain: $17.89 a share and $7.69 after costs (the line is worth $235M, so it is positive once the odds are removed); JANX007 failing at the next step (line and its development removed): $14.33 and $4.13 after costs. Approval odds of 2% and 22%: $13.63 and $13.33 (stress test after costs $3.27 and $1.36); 10%, the second check's proposal: $13.51, $3.31 after costs and $2.50 on the stress test after costs. Launch half a year later (2032.75, with the spending half a year longer): $13.49 and $2.85 after costs; a year later (2033.25): $13.48, and $2.43 after costs with the spending charged a year longer ($3.28 if not). Margin of 37% and 53%: $13.31 and $13.65. Peak sales of $300M (half): $13.00 ($2.80 after costs); $1.0B (the ZYME record's pasritamig figure): $14.12; $1.5B (the VIR record's VIR-5500 figure and an unconfirmed analyst figure): $14.93 and $4.73 after costs; $3.0B (Stifel, US, unadjusted, December 2024): $17.34 and $7.14 after costs. Exclusivity two years shorter (2042.25): $13.39. Spending without stock compensation ($106M a year): $5.47 after costs; at $120M, $4.41; at $150M, $2.15; at $165M, $1.01. The value after costs equals the price at a yearly cost of about $44M, or if the spending stopped after about 1.8 years; with two years of spending it is $9.82 and with three $8.28. Development cost of $300M (the first draft's figure) and $350M instead of $400M: $13.93 ($3.73 after costs) and $13.71 ($3.51). Five years to peak instead of six: $13.55. Diluted shares of 64.26M (no options) and 66.31M (the most the options can add): $13.85 and $13.42 ($3.37 and $3.26 after costs). No line has a royalty rate to vary and there is no smaller line to set at zero. A raise would lift the value after costs: $3.84 with $60M (5.9M new shares at $10.18) and $4.98 with $220M (21.6M). Choices that follow the tracker's conventions: no value for the platform; partner payments only where a filing gives the amount and the trigger can be dated and weighted (none can here); tax losses not valued; WuXi royalty taken off the margin; stock compensation counted as a cost as expensed; selling cost after launch left to the margin; interest income not counted; cash at the balance-sheet date with nothing deducted for spending since (about $25M of cash costs by the price date at the Q3 rate, partly offset by interest); restricted cash left out. Lines and why. JANX007 is the only line: it is in Phase 1b with 109 patients treated and efficacy data, so the facts give a basis for peak sales, timing and a probability. JANX011 (CD19 x TRBV6 engager for B-cell autoimmune disease) gets no line. It has been given to 25 healthy volunteers (deep B-cell depletion at 3 mg in three of five, Grade 1 cytokine release in four of five at that dose, one Grade 3 liver enzyme rise; no patient data and no patient dose), and its patient studies start in 2027 (ITP in the first half, RA in the second). I followed the rule applied in the RXRX record, which left out two drugs in Phase 1 without patient data because they gave no basis for peak sales or a probability beyond the base rate, and the IAM record, which removed lines for drugs not given to a person; the GENB record likewise left its Phase 1 cancer drug out. The fact files hold no figures on JANX011's diseases (ITP, RA or lupus patients, treatments, prices), no comparable launch sales and no peak-sales estimate, so there is no basis for a peak. Its dated events are kept in the catalysts with no drug attached and its cost (about $6.7M a year of direct cost today, plus about $10M a year for the patient studies from 2027) is in the spending. For scale only: a line on the CGEM record's inputs for CLN-978, a CD19 engager with patient data ($1.0B peak, 48% margin, $350M of development), at 6% odds and a 2033 launch, would be worth about -$17M and give $13.22 a share, before its cost left the spending. JANX014 (double-masked PSMA engager, first patient dosed April 2026, registry primary completion May 2028) and JANX013 (PSMA x CD28, first patient dosed September 2026 with JANX007) have no data: no line, cost in the spending, first data kept as a catalyst. JANX014 is aimed at the same patients as JANX007, so a JANX014 line would count the same men twice; JANX013 is meant to be added to JANX007 and would change JANX007's peak, not add patients. JANX008 (EGFR engager) was stopped on 27 Apr 2026 after Phase 1a ('magnitude and consistency of activity were not sufficient'; no numbers ever published): no line. TROP2-TRACTr was named in January 2026 as a future clinical programme and is absent from the December pipeline page; no status found. The Merck programme (Phase 1 since August 2025, target undisclosed) and the BMS programme (development candidate named March 2026, IND-enabling) have no disclosed target, timing or milestone size: no line and nothing in other assets. Risk is counted once: the JANX007 peak assumes approval and takes the fourth-entrant position into the share; the chance of failure, or of no Phase 3, is in the 12% alone. Where the fact files disagree or leave gaps: the BMS milestone was achieved in March 2026 (10-Q) and announced on 1 Apr 2026 (release seen in a search summary); I use the filing's date. The 10-Q gives 8,091,527 shares available for grant in its table and 16,115,741 in its text; neither is counted. The lease commenced in April 2022 (note) or July 2022 (MD&A); it ends January 2033 either way and is not debt. Grade 3 or worse cytokine release in about 8% of all 109 patients (trade report; the second check's reading of its figures) and the company's April 2026 statement of no Grade 3 at clinically relevant doses with current mitigation cover different groups; both are kept. The market file cites a company pipeline page that returned 404, while the drug file read the development-pipeline page; I rely on the second. The 7.8-month rPFS for xaluritamig is from trade press, not an Amgen source; the Cancer Discovery paper gives none. Xaluritamig targets STEAP1 and pasritamig KLK2, not PSMA. The 22 Jan 2026 rise of 14% fell on the day of the BMS licence (an aggregator tied a pre-market move to JANX007 data, which I could not confirm); the 9 Nov 2026 fall of 28% fell on the day of the JANX011 data, and its cause is not stated in the sources. Not found, and it matters: a count of mCRPC patients by line and region (the peak sales rest on the deaths figure in the 10-K, the ORIC record's assumption and my own shares); the share of patients who are PSMA-positive (85% is my assumption); net prices of Pluvicto or any engager; a JANX007 Phase 3 design, comparator, size, cost, or FDA view; the confirmed response rate, taxane-naive rPFS and serious adverse events; any FDA designation (a web search on 11 Dec 2026 found none); the issued JANX007 patent's expiry year; option counts by exercise price, so the options in the money are an estimate; numeric cost guidance; the size and timing of the next Merck and BMS milestones; any peak-sales estimate dated after 2025. Market figures in other tracker records: the VIR record values VIR-5500 in the same patients at $1.5B of peak sales with a 2031.3 launch and 16% odds, and the ZYME record pasritamig at $1.0B with a 2029.5 launch; this record's $600M is lower because JANX007 is later than both and has more cytokine release, and does not contradict their patient figures (neither gives one). The ORIC record assumes about 20,000 US men a year reach second-line therapy after an AR inhibitor; I take about 22,000 for all post-AR-inhibitor lines. The TLX record counts about 85,000 PSMA-positive mCRPC patients a year across the US, Europe and other markets; my 18,700 US figure is for post-AR-inhibitor lines in the US only, which fits within it. Second check, 11 Dec 2026 (two first checks, then a review in Fable): two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs, shares and facts, and a review in Fable weighed their proposals. Changes: launch moved from 2031.75 to 2032.25, because no Phase 3 is registered, announced or agreed with the FDA, and a first patient in mid-2028, two years of enrolment, a readout about the start of 2031, a filing by mid-2031 and a review of 8 to 12 months put approval between 2032.0 and 2032.5, as the tracker's pasritamig and VIR-5500 timelines also do; loss of exclusivity from 2043.75 to 2044.25 and the spending from 2033.75 to 2034.25, which follow the launch; remaining development cost from $300M to $400M, because the spending leaves out JANX007's direct cost and its share of indirect research cost, which together with a Phase 3 of about 700 men, manufacture and the filing come to $335M to $470M, and peers for owned Phase 1 cancer lines sit at $400M to $415M; base rate shown from 10% to 5%, the tracker's practice for a cancer drug in Phase 1 (the engine does not read it); diluted shares from 64.26M to 66.0M, because the options in the money, sized from the intrinsic values in the 10-Q, add about 1.74M net shares. Corrected: the PSA figures, the overall rPFS and the cytokine-release rates are from a trade report of the investor presentation, not the company release, and are now marked so; the cytokine-release grades add up to the 96% rate for all patients, so they read as shares of all 109 men (Grade 2 or worse about 63%, Grade 3 or worse about 8%), not of the cases; the 7.8 months for xaluritamig is from trade press only; the remark that capital would follow the data rests on a machine-written summary of the conference; a JANX007 Phase 3 adds about $30M to $40M a year, not $60M to $70M, which was the drug's whole yearly cost; Astellas's $335M includes equity bought at a premium and a near-term milestone; the margin note named partnered settings for three owned lines; $30,000 a month is nearer a list price than a net one; and a web search found no FDA designation. Both checks and the review kept the grades (Unproven; Early signal, not Contested, because no pivotal trial has failed and no regulator has refused anything) and the read, Not cheap on closer look: the value after costs is below the price on every variant run, and the tracker makes the read after costs, as for BCYC, EIKN and AMRN. The first draft printed $14.34 a share, $4.33 after costs, $14.72 on the stress test and $3.27 on the stress test after costs; the final figures are $13.48, $3.28, $14.33 and $2.31. Not taken: approval odds of 10% (one checker, low confidence; 10% to 12% is one band on the evidence, and the change would raise the value, to $13.51 and $3.31 after costs, without the confidence and the source such a change needs); a raise of $60M, or about $210M on that checker's own inputs (the tracker counts a Phase 3 that does not yet exist as the engine charges it, as in the BCYC and EIKN records, and on that schedule the cash ends about level; a raise would also lift the value after costs, to $3.84 with $60M and $4.98 with $220M, so zero is the cautious figure); a peak of $500M or $650M, or a partnered form (no source separates them from $600M, each $100M is about $0.16 a share, and owned is the cautious form; a partner before Phase 3 at a 30% margin and half the development would give about $14.07 on the review's sketch); the odds at the next step (40%), the $135M a year and the cash, debt and basic shares were kept. New since the draft: nothing (the filing list read on 11 Dec 2026 shows only two Schedule 13G filings since the 10-Q; the 11 Dec close was $10.21). Checked again when the changes were applied: cash of $41.8M and short-term investments of $903.9M at 30 Sep 2026, and 61,183,417 shares at 3 Nov 2026 (the SEC's tagged data); the equity note's 1,901,075 pre-funded warrants, 1,176,494 stock units, 9,894,232 options at $16.78 with $45.0M of intrinsic value, 6,919,505 exercisable with $38.3M and 2,120,470 granted at $13.83, and $28.5M of intrinsic value at 31 Mar 2026 (tagged data); no filing since 5 Nov 2026 but two Schedule 13G forms; no Phase 3 for JANX007 on the registry (ENGAGER-PSMA-01: 272 planned, primary completion July 2027; the only other JANX007 study is the Phase 1 with JANX013), and the rival trials' sizes and dates (800 patients to 19 Nov 2027; 707 patients to 2 Jan 2029); what the company release of 1 Dec 2025 gives (109 patients, 8 of 27 partial responses, 7.9 to 8.9 months) and does not give (no PSA, overall rPFS or cytokine-release rates), and the trade report's grades of 33%, 55% and 8%; and the BMS note ($15.0M and $35.0M received, up to $750.0M more with nothing sized or dated, about 1.1 years of research left). All held. Not re-checked: the 10-Q's table of research cost by programme and its wording on liquidity, so the split behind the $135M and JANX007's 39% share is from the finance fact file; the share price behind the options' intrinsic values (quarter-end closes assumed); the share of patients who are PSMA-positive, patients by line and the net price of any engager; the confirmed response rate, serious adverse events and the true denominators of the cytokine-release grades; the Astellas terms and the Imdelltra list price; the 2 Dec 2026 remarks beyond a machine-written summary; any FDA view of a Phase 3 and its design, size and cost; Pluvicto's and Imdelltra's sales, which come from the fact files.",
+ "valueCase": {
+  "whyCheap": "It is priced below its cash. At $10.18 the market value is $642M (63.08M shares and pre-funded warrants) against $945.7M of cash and no debt, so the market pays -$304M for the drugs: it expects about a third of the cash to be spent without a return. The shares fell about half after the JANX007 update of 1 Dec 2025, which showed rPFS no better than the rival engagers' and cytokine release in nearly every patient, and 28% on 9 Nov 2026, the day of the JANX011 healthy-volunteer data; the sources opened do not say why the second fall was so large (one aggregator called the reaction disappointing; that only three of five volunteers at the top dose passed 90% depletion and four of five had Grade 1 cytokine release is my reading). They are near the 52-week low of $10.05, against a high of $20.31. The model agrees that the drugs add nothing today: JANX007 is worth -$56M at 12% odds, because the risk-weighted cost of its development exceeds 12% of its profits, so equity is $890M and the value $13.48 per diluted share, +32% against the price, a little less than the cash. But the model does not charge the overhead and the research on drugs it does not value: $135M a year to 2034.25, $673M in present value, which leaves $3.28 a share (-68%). At the 18 analysts' mean target of $33.14 the options add about 4.88M and the diluted count is about 69.15M; on that count the target would need about $13.8B of JANX007 peak sales on this model, or about $1.9B with approval certain.",
+  "marketFears": [
+   "JANX007 is the fourth T-cell engager in prostate cancer, about three years behind pasritamig and xaluritamig, with more cytokine release than pasritamig or the masked VIR-5500",
+   "No Phase 3 plan for JANX007, and the data update slipped from 2026 to the first half of 2027",
+   "The cash is spent on Phase 1 programmes (JANX011, JANX013, JANX014 and preclinical work) at about $160M of costs a year before any drug earns money",
+   "JANX011's volunteer data were met with a 28% fall, and several CD19 engagers are already in patients",
+   "The chief medical officer left in June 2026 and no successor has been named; Janux stopped JANX008 for lack of activity"
+  ],
+  "closesGap": [
+   {
+    "event": "Fourth-quarter and 2026 results with cash and plans (estimated date)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "JANX011 study in ITP starts (guided for the first half of 2027)",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "More JANX007 Phase 1b data at a medical congress (guided for the first half of 2027)",
+    "date": "2027-05-31"
+   },
+   {
+    "event": "Rival readout: pasritamig's Phase 3 KLK2-PASenger (registry primary completion 19 Nov 2027)",
+    "date": "2027-11-19"
+   },
+   {
+    "event": "Decision on a JANX007 Phase 3, alone or with a partner (my estimate; not guided)",
+    "date": "2027-12-15"
+   }
+  ],
+  "trapRisks": [
+   "Costs rise rather than fall: JANX011 moves into two patient studies in 2027, JANX013 and JANX014 continue, and a JANX007 Phase 3 adds about $30M to $40M a year (JANX007 costs about $45M a year today and would average about $75M a year to the launch, about $85M in the busiest years); on the success path with all of JANX007's development paid, the cash before interest runs out in 2032 and is about $215M short at 2034.25.",
+   "The cash is not returned: nothing in the filings points to a buyback, a special payment or a sale, and the gap to cash closes only through one of those or through drug value.",
+   "JANX007 runs a Phase 3 as a late entrant: on the model the line is worth -$56M at 12% odds and $235M with approval certain, so the money spent on it returns less than cash in the bank unless the odds rise well above today's.",
+   "No raise is assumed: with JANX007's development counted as the model charges it the cash ends about level at 2034.25 before interest, but on the success path with all of it paid it is about $215M short, and a larger programme (for example a second Phase 3, or JANX011 in more diseases) would need a raise at prices near today's.",
+   "On the stress test the drugs count for nothing ($14.33 a share) and after costs it gives $2.31 a share."
+  ],
+  "financing": "Cash, equivalents and short-term investments of $945.7M at 30 Sep 2026 and no debt; $0.8M of restricted cash is left out. Operating cash use was only $25.0M in nine months of 2026 because the $35M BMS milestone came in during Q2; costs were $120.5M (R&D $88.4M, G&A $32.1M), including $26.9M of stock compensation, and interest income was $29.3M. No equity has been sold since the December 2024 offering ($402.5M gross at $63.00); the $150M at-the-market programme has not been used and an automatic shelf from May 2024 is in place. The company gives no runway beyond the 12-month minimum. On the schedule in the spending basis the cash before interest ends about level at 2034.25 with JANX007's development counted as the model charges it (between about $6M to spare and $9M short), and about $215M short on the success path with all $400M of it paid. No raise is assumed.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The price is below the cash, but the tracker makes the read after costs, and here the figures point opposite ways. The market pays -$304M for the drugs; the model puts them at -$56M, so equity is $890M, $13.48 per diluted share (66.0M shares, with about 1.74M for options in the money) against $10.18, +32%; the stress test, which drops the Phase 1 drug, gives $14.33 (+41%). After $135M a year of overhead and research on unmodelled drugs to 2034.25 ($673M in present value) and no raise it is $3.28 (-68%), and the stress test after costs $2.31 (-77%). At the 11 Dec 2026 close of $10.21 the gaps are +32% and -68%. The value after costs reaches the price only at about $4.9B of JANX007 peak sales against the $600M modelled; with approval made certain it is $7.69 at the modelled $600M and reaches the price at about $0.8B. It would equal the price only if the yearly cost were about $44M, a third of today's, or if the spending stopped after about 1.8 years; on two years of spending, which is what the Candidates tab's test charges, it is $9.82, about the price. Without stock compensation it is $5.47, still 46% below the price. The cautious read is that the discount to cash is the market's estimate of what will be spent, and that it is too small a discount on these costs. It would become cheap on the evidence only if the costs were cut, cash returned or the company sold, or if the first-half 2027 data raised JANX007's odds a long way."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "JANX007 (PSMA-TRACTr), masked PSMA x CD3 T-cell engager, metastatic castration-resistant prostate cancer",
+  "reason": "Nothing Janux owns has controlled proof. JANX007 has a large single-arm Phase 1 with PSA responses in most men (trade report) and median rPFS of about 7 to 9 months, about what the two rival engagers showed before their Phase 3 trials, but it is about three years behind them, has more cytokine release than pasritamig or the masked VIR-5500 have reported, and has no Phase 3 or agreed design. JANX011 has been given only to healthy volunteers, and JANX013 and JANX014 have no data. The platform has drawn partner money (Merck, Bristol Myers Squibb), but the tracker gives no value to a platform as such, and the company stopped its EGFR engager in April 2026. Exclusivity would run to about 2044 if JANX007 were approved about early 2032. Graded Unproven: the value rests on assets without controlled proof; the cash, not the drugs, is what a holder owns today.",
+  "exclusivityThrough": "2044",
+  "threats": [
+   "Pasritamig and xaluritamig, each in two Phase 3 trials, and VIR-5500, a masked PSMA engager with milder cytokine release, reach the market first and set the standard of care for engagers in prostate cancer",
+   "The cash is spent on Phase 1 programmes and a Phase 3 of a later entrant before any product earns money",
+   "CD19 engagers from several companies are already in patients with lupus, rheumatoid arthritis and ITP while JANX011 has been given only to healthy volunteers"
+  ],
+  "checked": true,
+  "_checkNote": "Unproven confirmed by both checks and the review: nothing Janux owns has controlled data, and the value is the cash. Exclusivity moves to about 2044 with the launch, now modelled at 2032.25. The PSA figures are now marked as a trade report's."
+ },
+ "spending": {
+  "date": "2026-12-11",
+  "checked": true,
+  "annualUSDm": 135,
+  "annualBasis": "Built from costs, not from net cash use, which the $35M BMS milestone collected in Q2 2026 cut to $25.0M in nine months. Nine months to 30 Sep 2026 (10-Q), annualised: R&D $88.4M ($117.8M a year) and G&A $32.1M ($42.8M a year), together $160.6M, including stock compensation of $26.9M ($35.8M a year: R&D $16.7M, G&A $19.2M). G&A: about $42.8M a year ($40M at the Q3 rate). Research outside the one modelled drug: R&D of $117.8M less JANX007's direct cost ($18.3M in nine months, $24.4M a year) and its share of indirect cost (39%, its share of direct cost without JANX008, of $51.9M = $20.3M), less JANX008, stopped in April 2026 ($3.4M a year and falling) = $69.7M a year ($73.6M at the Q3 rate). It holds JANX011, JANX013 and JANX014 ($6.7M, $5.3M and $5.7M a year of direct cost), preclinical and unallocated direct cost ($20.5M a year, $5.7M in Q3 alone), the BMS research work and the rest of indirect cost. Plus about $10M a year for JANX011's patient studies in ITP and RA from 2027 (my estimate) = about $80M. Selling cost before the modelled 2032.25 launch: about $80M over the two years before it (my estimate; the company gives no budget), spread over the 7.35 years from the valuation date = about $11M a year. Total about $42.8M + $80M + $11M = about $134M, entered as $135M. Stock compensation is counted as expensed (about $29M of it: G&A's $19.2M and about $10M of R&D's for the drugs not modelled); without it the figure is $106M and the value after costs $5.47 a share instead of $3.28. The README's test of that assumption holds: awards granted in the first nine months of 2026 were worth about $36.5M at grant (2,120,470 options at a fair value of $11.26 and 904,960 stock units at $13.91; the 10-Q's equity note) against $35.8M a year expensed. $135M is a level figure: the 10-Q expects research cost to rise, while the research still owed to BMS is expected to take about 1.1 years (the 10-Q's collaboration note), after which part of the preclinical cost may fall; nothing is added or taken off for either. Interest income ($29.3M in nine months, about $39M a year) is not netted off, as in the tracker's other records. Not in this figure: JANX007's $400M of development, which the model charges, and selling cost after launch, which the margin covers. The $400M carries JANX007's direct cost and its 39% share of indirect research cost to the launch: the indirect share about $109M ($20.3M a year for 5.35 years); the rest of the Phase 1b about $40M; a Phase 3 of about 700 men $150M to $250M (the four rival Phase 3 trials have 707 to 1,203); commercial-scale manufacture $30M to $60M; the filing $5M to $10M: $335M to $470M (second check). Check against what is spent today: $135M plus JANX007's $400M spread over the 5.35 years to launch (about $75M) is about $210M a year, against about $161M of costs today; the difference is JANX007 moving from about $45M a year ($24.4M direct plus its $20.3M share of indirect cost) to about $75M ($30M), JANX011's patient studies ($10M) and pre-launch selling cost ($11M), less JANX008 ($3M).",
+  "untilYear": 2034.25,
+  "untilBasis": "JANX007, the only modelled drug, is modelled to launch at 2032.25; the tracker's rule charges the costs to the launch plus two years, 2034.25. Nothing pays the costs sooner: the model's JANX007 sales are $67M in 2033 and $190M in 2034, no partner pays for JANX007, and the partner milestones cannot be dated. The company's only runway statement is the 12-month minimum.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to 2034.25 (7.5 years), in cash: stock compensation (about $29M of the $135M a year) is left out because it uses no cash, and interest income is not counted, by the tracker's convention. Start $945.7M. Out: the spending in cash at about $106M a year, $795M; capital spending of about $1M a year, $7.5M; JANX007's development as the engine charges it, 40.5% of $400M = $162M (the engine's weight for a Phase 1 drug at 12% odds; it fits here because most of the cost is a Phase 3 that follows only good data and a decision not yet taken, the reasoning of the BCYC record), or about $147M when the stock compensation inside JANX007's own cost (about $36M) is also left out. In: about $6M of BMS reimbursements still to come (2027) and JANX007's profit before 2034.25 at the 12% odds, about $4M (about $36M unweighted: sales of $3M in 2032, $67M in 2033 and a quarter of 2034's $190M at the model's stepped margin). Need about $940M to $955M against $945.7M: between about $6M to spare and $9M short, which is nil at this precision. The raise is zero. Beside it, the schedule on the success path in full, as the IDYA and TNGX records count trials that are running: all $400M of development (my phasing: $11M in Q4 2026, $45M in 2027, $65M in 2028, $85M in 2029, $85M in 2030, $75M in 2031 and $34M in early 2032) and all the launch profit. The cash then falls, at each year end before interest, to about $908M (2026), $762M (2027), $590M (2028), $398M (2029), $206M (2030) and $24M (2031), runs out in 2032 and is about $215M short at 2034.25 (about $180M with JANX007's stock compensation left out; about $90M with interest at 3.5% on the balance; the portfolio earned about 4% in 2026). With no Phase 3 at all about $150M is left. JANX007's Phase 3 does not exist yet, so the first schedule is the one the raise rests on, as in the BCYC and EIKN records. A raise would lift the value after costs, not lower it: the tracker counts new shares at the lower of the share price and the model value per share, here the price of $10.18 (below the model value of $13.48), which is above the value after costs of $3.28; $60M raised would give $3.84 (5.9M new shares) and $220M $4.98 (21.6M). Zero is the cautious figure, with no new shares.",
+  "_checkNote": "Both checks rebuilt the $135M a year and kept it ($133.4M on the final inputs); the stock-compensation test holds. The charge runs half a year longer, to 2034.25, with the later launch. The raise stays zero on the schedule built as the BCYC record builds it, with the full-cost schedule (about $215M short at 2034.25 before interest) beside it. Cost totals, cash and the absence of debt were confirmed in the SEC's tagged data."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-11",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "janx007-mcrpc",
+  "drug": "JANX007",
+  "indication": "PSMA-positive metastatic castration-resistant prostate cancer after an androgen-receptor pathway inhibitor",
+  "evidence": "Single-arm Phase 1 in 109 men (cutoff 15 Oct 2025): at 2 mg or more, PSA falls of half or more in 73% of 85 evaluable and of 90% or more in 26% (trade report), partial responses in 8 of 27 with measurable disease (confirmed and unconfirmed together) and median rPFS of 7.3 months overall (trade report) and 7.9 and 8.9 months in the weekly and two-weekly expansions, in men with a median of four earlier treatments. No randomised data.",
+  "vsStandard": "No comparison in a trial. Across trials its rPFS is about level with single-agent pasritamig (7.9 months) and the 7.8 months trade press reports for xaluritamig, both now in Phase 3, and below Pluvicto's 9.3 months in its randomised pre-chemotherapy trial, which enrolled earlier-line patients than JANX007's escalation did. Cytokine release (96%; Grade 2 or worse in about 63% and Grade 3 or worse in about 8% of all patients, the second check's reading of a trade report) is more frequent than pasritamig's (8.9%, Grade 1) or VIR-5500's (about half, mild).",
+  "mechanism": "PSMA is a validated target (Pluvicto), and engagers are in Phase 3 in the same disease on other targets (KLK2, STEAP1), but no T-cell engager is approved in prostate cancer and several PSMA engagers were stopped. The masking that should confine activity to tumours has not shown a clear safety advantage in the data so far.",
+  "path": "Not set: more Phase 1b data in the first half of 2027, then a Phase 3 decision the company has not guided; nothing agreed with the FDA, no designation. The PARP-inhibitor cohort was called a possible faster route in December 2025 without any FDA agreement and has not been mentioned since. I assume a Phase 3 start about mid-2028 and a launch about early 2032.",
+  "risk": "The first-half 2027 data do not separate JANX007 from the rivals on rPFS or cytokine release, and the company does not fund a Phase 3, or funds one that starts about three years behind pasritamig. A machine-written summary of the 2 Dec 2026 investor conference has management comparing about eight months of rPFS for single agents with a hoped-for 11 to 12 months for combinations, a reason the Phase 3 could start later than mid-2028.",
+  "provesIt": {
+   "event": "More JANX007 Phase 1b data at a medical congress in the first half of 2027 (guided), then a Phase 3 decision (not guided)",
+   "date": "2027-05-31"
+  },
+  "_checkNote": "Early signal confirmed by both checks and the review: single-arm data only, no Phase 3 on the registry, nothing agreed with the FDA, and no designation found on 11 Dec 2026; not Contested, because no pivotal trial has failed. The PSA figures are now marked as a trade report's, and the cytokine-release grades are read as shares of all patients."
+ }
+}

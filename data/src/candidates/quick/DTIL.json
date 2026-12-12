@@ -1,0 +1,89 @@
+{
+ "ticker": "DTIL",
+ "name": "Precision BioSciences, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 81.8,
+ "debtUSDm": 22.5,
+ "sharesBasicM": 44.1,
+ "sharesDilutedM": null,
+ "quarterlyBurnUSDm": 13.5,
+ "revenueTTMUSDm": 10.8,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "PBGENE-HBV (ARCUS gene editing)",
+   "indication": "Chronic hepatitis B (aim: functional cure by eliminating cccDNA)",
+   "stage": "Phase 1",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned (10-Q 'Wholly-Owned Portfolio'); a global Phase 3 and launch would likely need a partner, so margin is set at a profit-share level",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: about 20,000 treated patients a year across the US, Europe and Japan (a small share of the roughly one million diagnosed and treated there) at about $75,000 for a short LNP course = 1,500; held down because HBsAg loss, the functional-cure test, is not shown yet",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "posApprovalPct": 10,
+   "posReason": "Phase 1 base 10; +5 for a chosen 0.4 mg/kg dose with biopsy cccDNA down 1-1.5 log and pgRNA undetectable in all evaluable patients; -5 for no HBsAg loss reported and the unknowns of repeated in vivo editing in a disease where every functional-cure effort so far has failed",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "PBGENE-DMD (ARCUS exon 45-55 excision, AAV)",
+   "indication": "Duchenne muscular dystrophy amenable to exon 45-55 excision",
+   "stage": "Phase 1",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned; rare-disease launch the company could run itself",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: about 400 boys treated a year in the US and Europe (the exon 45-55 region covers a large minority of Duchenne mutations) at about $2.5M one-time = 1,000",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 5,
+   "loeYear": 2044,
+   "posApprovalPct": 8,
+   "posReason": "Phase 1 base 10; -2 for systemic AAV dosing in Duchenne, a class with serious safety events, and only one patient past eight weeks so far",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 116.5,
+ "otherValueNote": "Estimated net proceeds of the 5 Nov 2026 offering (gross about $125M: 10,235,077 shares at $7.75 plus 5,893,964 pre-funded warrants), after about 7% fees, received after the balance-sheet date. Not valued: azer-cel milestones from TG Therapeutics (up to $288.6M, terms otherwise undisclosed), Imugene and iECURE interests, $26.3M restricted cash.",
+ "thesis": "A gene-editing company using its own ARCUS meganuclease; the lead, PBGENE-HBV, has shown cccDNA and HBsAg reductions in hepatitis B and moves into Phase 2 in Q1 2027, with a Duchenne excision programme behind it. Value rests on those two Phase 1 assets plus about $198M of pro-forma cash.",
+ "whyCheap": "No patient has yet lost HBsAg, which is what regulators and doctors treat as a functional cure, and the November offering priced at $7.75 after a $9.87 close.",
+ "keyRisk": "PBGENE-HBV may lower viral markers without producing durable HBsAg loss, leaving no path to a functional-cure claim.",
+ "nextCatalyst": "PBGENE-HBV Phase 2 dosing (monotherapy and combination) from Q1 2027; PBGENE-DMD efficacy data in 2027",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "Net offering proceeds are estimated (gross $125M less about 7%); the company did not state net proceeds in what I read. Restricted cash of $26.3M (likely tied to the Banc of California loan or leases) is excluded. Royalty terms on azer-cel (Imugene, TG) were not found. Peak sales are my estimates. Patent expiry not checked (2044 placeholder).",
+ "sources": [
+  {
+   "name": "Precision BioSciences 10-Q for the quarter ended 30 Sep 2026 (cash, restricted cash, $22.5M loan, cover shares, operating cash use)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm"
+  },
+  {
+   "name": "Precision BioSciences offering pricing release, 5 Nov 2026 (finviz)",
+   "url": "https://finviz.com/news/416800/precision-biosciences-announces-pricing-of-125-million-underwritten-offering-of-common-stock-and-pre-funded-warrants"
+  },
+  {
+   "name": "Precision BioSciences free writing prospectus with ELIMINATE-B data, 5 Nov 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026070552/precisionbio-fwp11052026.htm"
+  },
+  {
+   "name": "stockanalysis.com DTIL price history (close 10 Dec 2026 $8.00)",
+   "url": "https://stockanalysis.com/stocks/dtil/history/"
+  }
+ ],
+ "price": 8.0,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 352.5,
+ "country": "United States",
+ "_notes": "Shares: 27,935,719 on the 10-Q cover (29 Oct 2026) + 10,235,077 offering shares + 5,893,964 pre-funded warrants (exercise $0.000005, counted as shares) = 44.06M. Market cap = 44.06M x $8.00 = $352.5M. Cash: $81.7M cash and equivalents + $0.1M Imugene shares = $81.8M at 30 Sep; restricted cash $26.3M excluded. Debt: $22.5M Banc of California term loan, 5.5%, maturity extended to 31 Dec 2029. Burn: nine-month operating cash use $40.5M = $13.5M a quarter. Pro-forma cash about $198M = about 14.7 quarters. Revenue nine months $10.8M (TG milestone $6.8M, agriculture partner $4.0M). Price from stockanalysis.com history: close $8.00 on 10 Dec 2026."
+}

@@ -1,0 +1,103 @@
+{
+ "ticker": "ACET",
+ "name": "Adicet Bio, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 100.9,
+ "debtUSDm": 0,
+ "sharesBasicM": 10.76,
+ "sharesDilutedM": null,
+ "quarterlyBurnUSDm": 20.0,
+ "revenueTTMUSDm": 0,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "Prula-cel (prulacabtagene leucel) [lupus nephritis]",
+   "indication": "Refractory lupus nephritis",
+   "stage": "Phase 2",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned allogeneic CAR gamma delta T cell; no partner; royalties to licensors not checked; margin set at 55 for an off-the-shelf product",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: about 100,000 US LN patients, perhaps 15-20% refractory; about 2,000 treated a year US+EU at about $300k = about 600",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "posApprovalPct": 15,
+   "posReason": "Pivotal single-arm LN study in start-up labelled Phase 2: base 20 (general); +5 for 50% complete renal response at 12 months off immunosuppressants; -10 because the pivotal study is unfunded (cash into 2H27) and the dataset is about 16 LN patients",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "Prula-cel [SLE without nephritis and systemic sclerosis]",
+   "indication": "Extrarenal SLE and systemic sclerosis",
+   "stage": "Phase 1",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned; as above",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate: refractory extrarenal SLE and severe SSc, about 1,700 treated a year at about $300k = about 500",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "posApprovalPct": 10,
+   "posReason": "Phase 1 base 10; 54% DORIS remission at 12 months offset by unfunded development; net 0",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "ADI-212 [prostate cancer]",
+   "indication": "Metastatic castration-resistant prostate cancer",
+   "stage": "Phase 1",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate: late-line mCRPC cell therapy, about 1,500 treated a year at about $350k = about 500",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "posApprovalPct": 6,
+   "posReason": "Oncology Phase 1 base 10; -4 because enrolment has not started (1Q27) and solid-tumour cell therapy has a poor record; Fast Track noted",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "In vivo CAR-T programmes (first to clinic 2H27) not valued.",
+ "thesis": "Adicet develops prula-cel, an off-the-shelf CAR gamma delta T cell that reset lupus in early patients (50% complete renal response in LN at 12 months); a single-arm pivotal LN study is in start-up.",
+ "whyCheap": "The market value is about a fifth of its $100.9M of cash: cash runs only into 2H27, so a pivotal study needs a partner or heavy dilution, and earlier oncology work disappointed.",
+ "keyRisk": "Funding: without a partner or raise the pivotal LN study cannot finish, and a raise at this price would dilute holders heavily.",
+ "nextCatalyst": "Regulatory update and 12-month data on about 22 lupus patients (1Q27)",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "Share count 10.76M is from stockanalysis.com and matches the Q3 weighted average (10,745,696); the 10-Q cover was not read (the Q2 cover showed 9,361,490 common on 3 Aug 2026, so the gap is likely pre-funded warrants). Burn is TTM operating cash use / 4. Peak sales, odds and margins are my estimates.",
+ "sources": [
+  {
+   "name": "Adicet Bio Q3 2026 results release (cash, losses, weighted shares, timelines)",
+   "url": "https://www.biospace.com/press-releases/adicet-bio-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "StockAnalysis ACET statistics (10.76M shares, 1:16 reverse split 30 Dec 2025, TTM operating cash flow)",
+   "url": "https://stockanalysis.com/stocks/acet/statistics/"
+  },
+  {
+   "name": "StockAnalysis ACET price history (close 10 Dec 2026 $2.11)",
+   "url": "https://stockanalysis.com/stocks/acet/history/"
+  }
+ ],
+ "price": 2.11,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 22.7,
+ "country": "United States",
+ "_notes": "Price: close of 10 Dec 2026 $2.11 (stockanalysis.com history). Shares: 10.76M (stockanalysis; equals Q3 weighted average 10.75M; 1:16 reverse split on 30 Dec 2025). Market cap 2.11 x 10.76 = 22.7. Cash: $100.9M cash, equivalents and short-term investments at 30 Sep 2026; no borrowings in the release ($12.1M 'debt' on stockanalysis taken to be leases). Burn: TTM operating cash flow -$80.1M / 4 = 20.0; Q3 opex $19.8M. Runway guided into 2H27."
+}

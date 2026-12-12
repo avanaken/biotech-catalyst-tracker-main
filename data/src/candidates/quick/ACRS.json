@@ -1,0 +1,80 @@
+{
+ "ticker": "ACRS",
+ "name": "Aclaris Therapeutics, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "medium",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 204.6,
+ "debtUSDm": 0,
+ "sharesBasicM": 165.1,
+ "quarterlyBurnUSDm": 18,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "ATI-052 (TSLP x IL-4R alpha bispecific)",
+   "indication": "Eosinophilic oesophagitis, then atopic dermatitis or asthma",
+   "stage": "Phase 1",
+   "modality": "biologic",
+   "economics": "Owned by Aclaris (in-licensed; any licensor royalty not read today); likely to need a partner, so profit-share level margin and half the remaining cost",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: a late entrant against Dupixent in EoE plus one of AD or asthma; 20,000 patients x $50,000 a year = $1B",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "posApprovalPct": 10,
+   "posReason": "Phase 1 base 10; +5 for placebo-adjusted Phase 1b signals in AD and asthma; -5 because the sister anti-TSLP antibody bosakitug failed its Phase 2 in AD in Nov 2026",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "Modzatinib (ATI-2138, ITK/JAK3 inhibitor)",
+   "indication": "Lichen planus",
+   "stage": "Phase 2",
+   "modality": "small molecule",
+   "economics": "Wholly owned oral drug",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: no approved drug for moderate-to-severe lichen planus; 15,000 treated US and EU patients x $30,000 a year = $450M, rounded down",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "posApprovalPct": 15,
+   "posReason": "Phase 2 base 20; -5 for JAK-class safety labelling and no controlled efficacy data in lichen planus",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 46.5,
+ "otherValueNote": "Net proceeds of the October 2026 offering (7.8M shares and pre-funded warrants for 6.5M shares, $50.0M gross), net assumed at 93%. Not valued: licensing royalties (Q3 licensing revenue $1.2M, partly non-cash royalty income), bosakitug (failed Phase 2), ATI-9494 (preclinical).",
+ "thesis": "An immunology developer whose value now rests on the bispecific ATI-052 and the oral modzatinib after its anti-TSLP antibody failed in atopic dermatitis.",
+ "whyCheap": "The bosakitug Phase 2 failure in Nov 2026 removed the most advanced antibody, and ATI-052 must beat Dupixent in crowded type-2 diseases.",
+ "keyRisk": "ATI-052 Phase 1b signals came from small groups; Phase 2b data are years away.",
+ "nextCatalyst": "ATI-052 Phase 2b in eosinophilic oesophagitis to start early 2027",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "ATI-052 licensor economics (Biosion) not checked. Offering net proceeds assumed at 93% of gross. Burn estimated from Q3 operating loss less non-cash items.",
+ "sources": [
+  {
+   "name": "Aclaris Q3 2026 results release (5 Nov 2026)",
+   "url": "https://finviz.com/news/416692/aclaris-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-and-clinical-update"
+  },
+  {
+   "name": "stockanalysis.com ACRS price history (close 10 Dec 2026)",
+   "url": "https://stockanalysis.com/stocks/acrs/history/"
+  }
+ ],
+ "price": 3.59,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 592.7,
+ "country": "United States",
+ "_notes": "Price $3.59 close 10 Dec 2026 (stockanalysis.com history). Shares: 150,825,196 at 30 Sep 2026 (release) + 7.8M offering shares + 6.5M pre-funded warrants (October 2026) = 165.1M. Runway through 1H 2029 per company."
+}

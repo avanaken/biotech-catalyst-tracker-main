@@ -1,0 +1,103 @@
+{
+ "ticker": "NKTX",
+ "name": "Nkarta, Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 213.3,
+ "debtUSDm": 0,
+ "sharesBasicM": 71.7,
+ "sharesDilutedM": 74.7,
+ "quarterlyBurnUSDm": 26.1,
+ "revenueTTMUSDm": 0,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "NKX019 [myositis]",
+   "indication": "Idiopathic inflammatory myopathy",
+   "stage": "Phase 1",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned allogeneic CD19 CAR-NK; licences from National University of Singapore and St. Jude carry royalties not stated in what I read; margin a little below owned-specialty level for that and cell manufacturing",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: refractory myositis, about 1,300 treated a year US+EU at about $300k for an off-the-shelf outpatient product = about 400",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "posApprovalPct": 12,
+   "posReason": "Phase 1 base 10 (Phase 1/2 dose escalation); +2 for 5 of 6 responses at 4 billion cells and clean safety in 40 patients; small, 3-month data",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "NKX019 [systemic sclerosis]",
+   "indication": "Systemic sclerosis",
+   "stage": "Phase 1",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned; as above",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: severe SSc, about 1,300 treated a year at about $300k = about 400",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "posApprovalPct": 12,
+   "posReason": "Phase 1 base 10; +2 for 6 of 7 rCRISS-25 responses by Day 90; small, short follow-up",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "NKX019 [other B-cell autoimmune diseases]",
+   "indication": "Lupus nephritis, ANCA vasculitis, membranous nephropathy, RA",
+   "stage": "Phase 1",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned; as above",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: a share of refractory renal and vasculitis patients, about 2,000 treated a year at about $300k = about 600",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "posApprovalPct": 8,
+   "posReason": "Phase 1 base 10; -2 because these cohorts are early and crowded by CAR-T and T-cell engagers",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "No other programmes valued (the company is focused on NKX019).",
+ "thesis": "Nkarta develops NKX019, an off-the-shelf CD19 CAR-NK cell given in three doses, with early myositis and systemic sclerosis responses and no CRS or ICANS in 40 patients.",
+ "whyCheap": "The market value is well below the $213M of cash and investments: data are in 6-7 patients per disease at 3 months, and investors doubt short-lived NK cells give a durable reset.",
+ "keyRisk": "Durability: NK cells persist briefly, so responses may fade or need repeat cycles with lymphodepleting chemotherapy, weakening the off-the-shelf case.",
+ "nextCatalyst": "Registrational dose-selection plan and further data (1H27)",
+ "nextCatalystDate": "2027-06-30",
+ "unverified": "Peak sales, odds and margins are my estimates; licence royalty rates not found; three lines all depend on the same product. Pre-funded warrants counted at the Q3 weighted figure (3.0M); period-end count not stated in what I read.",
+ "sources": [
+  {
+   "name": "Nkarta 10-Q for the quarter ended 30 Sep 2026 (cover shares, balance sheet, cash flow)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001787400/000178740026000021/nktx-20260930.htm"
+  },
+  {
+   "name": "Nkarta Q3 2026 results release",
+   "url": "https://biospace.com/press-releases/nkarta-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "StockAnalysis NKTX price history (close 10 Dec 2026 $1.27)",
+   "url": "https://stockanalysis.com/stocks/nktx/history/"
+  }
+ ],
+ "price": 1.27,
+ "priceDate": "2026-12-10",
+ "addedOn": "2026-12-11",
+ "marketCapUSDm": 94.9,
+ "country": "United States",
+ "_notes": "Price: close of 10 Dec 2026 $1.27 (stockanalysis.com history; the stock fell about 12% intraday on 11 Dec). Shares: 71,704,404 on the 10-Q cover (2 Nov 2026) plus about 3.0M pre-funded warrants (weighted figure in the 10-Q) = 74.7M; market cap 1.27 x 74.7 = 94.9 (common only 91.1). Cash: 48.4 cash + 108.3 short-term + 56.7 long-term investments = 213.3, excluding $2.7M restricted. No debt (liabilities are payables and $72.0M of leases). Burn: $78.3M nine-month operating cash use / 3 = 26.1. Runway guided into 2029."
+}
