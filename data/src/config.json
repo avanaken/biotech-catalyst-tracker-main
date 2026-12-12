@@ -1201,6 +1201,14 @@
    "week52Low": 0.8263,
    "name": "Autolus Therapeutics plc",
    "exchange": "NasdaqGS"
+  },
+  "GMAB": {
+   "price": 55.74,
+   "date": "2026-12-11",
+   "week52High": 61.13,
+   "week52Low": 23.62,
+   "name": "Genmab A/S",
+   "exchange": "NasdaqGS"
   }
  },
  "categoryMap": {
@@ -1370,6 +1378,7 @@
   "FDMT",
   "GENB",
   "GLUE",
+  "GMAB",
   "GPCR",
   "HCM",
   "HELP",
