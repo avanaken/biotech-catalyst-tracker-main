@@ -1058,7 +1058,7 @@ window.BT.changes = [
  },
  {
   "date": "2026-12-11",
-  "builtAt": "2026-12-11T17:34:56.045Z",
+  "builtAt": "2026-12-12T02:52:59.303Z",
   "checked": [
    "VNDA",
    "CLDX",
@@ -1071,16 +1071,77 @@ window.BT.changes = [
    "OLMA",
    "PRLD",
    "RIGL",
-   "IONS"
+   "IONS",
+   "ANNX",
+   "ARWR",
+   "CELC",
+   "IMVT",
+   "KOD",
+   "KNSA",
+   "ARQT"
   ],
-  "summary": "Only Celldex moved: its $250.6M share offering priced on 9 Dec 2026 added $235.3M of expected net cash and 8.95M shares (+1.7% a share). The European Commission authorised Ascendis's Yuviwel (already modelled as approved, no value change), and Vanda's board rejected Bausch Health's $7.00 proposal and adopted a rights plan, which the tracker does not model.",
+  "summary": "At midday only Celldex moved: its $250.6M share offering priced on 9 Dec 2026 added $235.3M of expected net cash and 8.95M shares (+1.7% a share). The European Commission authorised Ascendis's Yuviwel (already modelled as approved, no value change), and Vanda's board rejected Bausch Health's $7.00 proposal and adopted a rights plan, which the tracker does not model. Later the same day: Vanda received a complete response letter for Quimilza (imsidolimab) on manufacturing issues only, which cuts its approval odds from 80% to 55% and moves the launch out a year (a second reader, working blind from the release, gave the same figures); Annexon's tanruprubart application to the FDA moved to Q1 2027 with no value change.",
   "totals": {
-   "companies": 1,
-   "assets": 0,
+   "companies": 2,
+   "assets": 1,
    "up": 1,
-   "down": 0
+   "down": 1
   },
   "companies": [
+   {
+    "ticker": "VNDA",
+    "name": "Vanda Pharmaceuticals Inc.",
+    "perShareOld": 4,
+    "perShareNew": 3.08,
+    "deltaPerShare": -0.92,
+    "deltaPct": -23,
+    "pipelineOldM": 118.9,
+    "pipelineNewM": 59.3,
+    "balanceSheetDeltaM": 0,
+    "sharesChanged": false,
+    "assets": [
+     {
+      "id": "imsidolimab-gpp",
+      "drug": "imsidolimab",
+      "indication": "Generalized pustular psoriasis (GPP)",
+      "rNPVOldM": 128.6,
+      "rNPVNewM": 69,
+      "deltaM": -59.6,
+      "added": false,
+      "inputs": [
+       {
+        "field": "probability of approval (%)",
+        "old": 80,
+        "new": 55
+       },
+       {
+        "field": "probability of the next catalyst (%)",
+        "old": 80,
+        "new": 55
+       },
+       {
+        "field": "launch year",
+        "old": 2027.1,
+        "new": 2028.1
+       }
+      ],
+      "why": "Complete response letter on 11 Dec 2026 for third-party facility inspection findings and vial capping and crimping validation only; approval odds 80 to 55, launch year 2027.1 to 2028.1, PDUFA catalyst replaced by a resubmission catalyst (H1 2027, estimated).",
+      "sources": [
+       {
+        "title": "Vanda: FDA complete response letter for Quimilza (PR Newswire, 11 Dec 2026)",
+        "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-9p4qdy1zdiyt.html"
+       }
+      ]
+     }
+    ],
+    "why": "On 11 Dec 2026 (after the close) Vanda said the FDA issued a complete response letter for Quimilza (imsidolimab) in generalized pustular psoriasis, citing deficiencies from an inspection of a third-party manufacturing facility and the need for more validation of vial capping and crimping; no clinical efficacy or safety deficiency was cited and the label was agreed. By the rule for a manufacturing-only letter, approval odds go from 80% to 55% and the launch from early 2027 to early 2028 (no resubmission class or date given; a facility reinspection may be needed). The Bausch Health $7.00 proposal, rejected by Vanda on 10 Dec, is not modelled.",
+    "sources": [
+     {
+      "title": "Vanda: FDA complete response letter for Quimilza citing third-party manufacturing issues (PR Newswire, 11 Dec 2026)",
+      "url": "https://www.stocktitan.net/news/VNDA/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-9p4qdy1zdiyt.html"
+     }
+    ]
+   },
    {
     "ticker": "CLDX",
     "name": "Celldex Therapeutics, Inc.",

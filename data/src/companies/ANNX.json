@@ -8,7 +8,7 @@
  "statusNote": "No acquisition, merger or tender offer found. The SEC submissions feed (data.sec.gov, fetched 2026-11-26) lists no 8-K after 2026-11-09; the 2026 8-Ks cover earnings, the Oxford loan (2026-07-30), the FORWARD update (2026-08-06), a director appointment and an annual meeting. The 2026-11-09 10-Q cover shows Nasdaq: ANNX. Not an exhaustive deal search.",
  "profile": "clinical_stage",
  "oneLiner": "Annexon develops antibodies and small molecules that block C1q, the first step of the classical complement cascade, for Guillain-Barre syndrome (GBS), geographic atrophy (GA) and autoimmune disease.",
- "whyOnList": "The stock is $3.48, 52% below its 52-week high of $7.18, ahead of the ARCHER II Month 15 readout for vonaprument in GA (Q4 2026) and a planned US BLA (Biologics License Application) for tanruprubart in GBS by year end. A positive GA result would open a market where Biogen agreed in March 2026 to pay $5.6B for Apellis, maker of Syfovre; a miss leaves about $2.2 a share (tanruprubart plus net cash, before overhead). It screens cheap against a $17 analyst mean target, but my model gives about $4.2 a share before overhead and about $3.4 after it.",
+ "whyOnList": "The stock is $3.48, 52% below its 52-week high of $7.18, ahead of the ARCHER II Month 15 readout for vonaprument in GA (Q4 2026) and a planned US BLA (Biologics License Application) for tanruprubart in GBS in Q1 2027 (moved from year end on 2026-12-10). A positive GA result would open a market where Biogen agreed in March 2026 to pay $5.6B for Apellis, maker of Syfovre; a miss leaves about $2.2 a share (tanruprubart plus net cash, before overhead). It screens cheap against a $17 analyst mean target, but my model gives about $4.2 a share before overhead and about $3.4 after it.",
  "therapeuticAreas": [
   "Ophthalmology",
   "Neurology",
@@ -63,17 +63,17 @@
    "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-reports-third-quarter-2026-financial-results-business-haw6j6nreaka.html"
   },
   {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "Q4 2026",
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
    "certainty": "guided",
-   "event": "Tanruprubart US BLA submission for GBS (Q3 release: BLA with US and European FORWARD data in Q4 2026; StockTitan's 10-Q summary says FDA engagement toward alignment is still planned)",
+   "event": "Tanruprubart US BLA submission for GBS (moved from Q4 2026: after an FDA meeting the company guides a BLA package in Q1 2027 that adds data from the observational IGOS study; release 2026-12-10)",
    "assetId": "tanruprubart-guillain-barre-syndrome",
    "type": "Regulatory submission",
    "importance": "medium",
    "posPct": 65,
-   "winLooksLike": "BLA submitted by 31 Dec 2026 with FORWARD US/EU data and no new FDA data request; a slip to 2027 would hurt.",
-   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-reports-third-quarter-2026-financial-results-business-haw6j6nreaka.html"
+   "winLooksLike": "BLA submitted by 31 Mar 2027 with FORWARD and IGOS data and no new FDA request for controlled data; a further slip would hurt.",
+   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
   },
   {
    "date": "2027-02-15",
@@ -89,9 +89,9 @@
    "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-expands-vonaprument-phase-3-program-in-geographic-atrophy-d538h7vnqwhk.html"
   },
   {
-   "date": "2027-02-28",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027 (estimated)",
+   "date": "2027-04-30",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "Q2 2027 (estimated)",
    "certainty": "estimated",
    "event": "FDA filing acceptance of tanruprubart BLA (about 60 days after submission) and review designation",
    "assetId": "tanruprubart-guillain-barre-syndrome",
@@ -102,17 +102,17 @@
    "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-reports-third-quarter-2026-financial-results-business-haw6j6nreaka.html"
   },
   {
-   "date": "2027-04-15",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027 (estimated)",
-   "certainty": "estimated",
-   "event": "EMA CHMP (Committee for Medicinal Products for Human Use) opinion on tanruprubart MAA in GBS (MAA filed January 2026, under review)",
+   "date": "2027-01-22",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "January 2027",
+   "certainty": "guided",
+   "event": "EMA CHMP (Committee for Medicinal Products for Human Use) opinion on tanruprubart MAA in GBS (MAA filed January 2026; oral explanation completed December 2026; company guides the final opinion for January 2027)",
    "assetId": "tanruprubart-guillain-barre-syndrome",
    "type": "Other",
    "importance": "medium",
    "posPct": 55,
-   "winLooksLike": "Positive CHMP opinion for adult and pediatric GBS without a request for a new controlled trial. Timing is my inference: Healio (2026-07-27) reports possible EMA approval in H1 2027, so the opinion would come first; the company gives no date.",
-   "sourceUrl": "https://www.healio.com/news/neurology/20260727/guillainbarr-syndrome-patients-see-faster-recovery-better-outcomes-with-tanruprubart"
+   "winLooksLike": "Positive CHMP opinion for adult and pediatric GBS without a request for a new controlled trial. The company says the opinion is on track for January 2027 (release 2026-12-10).",
+   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
   },
   {
    "date": "2027-05-31",
@@ -154,11 +154,11 @@
    "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-expands-vonaprument-phase-3-program-in-geographic-atrophy-d538h7vnqwhk.html"
   },
   {
-   "date": "2027-10-15",
-   "windowEnd": "2027-12-31",
-   "dateLabel": "H2 2027 (estimated)",
+   "date": "2027-12-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q4 2027 to Q1 2028 (estimated)",
    "certainty": "estimated",
-   "event": "FDA decision on tanruprubart BLA for GBS (about Aug 2027 if priority review from a Dec 2026 filing, about Dec 2027 if standard)",
+   "event": "FDA decision on tanruprubart BLA for GBS (about Oct 2027 if priority review from a Q1 2027 filing, about Q1 2028 if standard)",
    "assetId": "tanruprubart-guillain-barre-syndrome",
    "type": "FDA decision",
    "importance": "high",
@@ -300,7 +300,7 @@
    "target": "C1q",
    "mechanism": "Intravenous anti-C1q antibody that blocks classical complement activation to stop complement-driven nerve damage early in GBS.",
    "stage": "Phase 3",
-   "stageDetail": "Placebo-controlled Phase 3 (n=242) topline reported 2024-06-04; EMA MAA (Marketing Authorisation Application) filed January 2026 and under review; US BLA not yet submitted, guided for Q4 2026 with open-label FORWARD data, 18 patients treated as of 2026-11-09.",
+   "stageDetail": "Placebo-controlled Phase 3 (n=242) topline reported 2024-06-04; EMA MAA (Marketing Authorisation Application) filed January 2026, oral explanation to the CHMP completed December 2026, final opinion guided for January 2027; US BLA not yet submitted, guided for Q1 2027 (moved from Q4 2026 after an FDA meeting) with FORWARD and observational IGOS data, 18 FORWARD patients treated as of 2026-11-09.",
    "designations": "FDA Fast Track; FDA Orphan Drug; EMA orphan drug",
    "rights": "Wholly owned by Annexon, worldwide; the pipeline page names no partner and no royalty was found in the sources opened.",
    "econType": "owned",
@@ -323,14 +323,14 @@
    "efficacy": "30 mg/kg met the primary endpoint at week 8: adjusted odds ratio 2.4 (95% CI 1.29 to 4.5; company release reported p=0.0058, seen only in a search summary). Week 1 GBS-DS adjusted odds ratio 7.2 (95% CI 3.07 to 16.96; BioSpace cites about 14x, a conflict); median independent walking 56 vs 87 days (p=0.0211), ventilation 20 vs 48 days (p=0.0356); twice as many fully recovered at week 26. The 75 mg/kg dose was not significant on the primary endpoint. FORWARD: all first 10 patients improved in strength within 4 days.",
    "safety": "Phase 3: most adverse events grade 1-2; infusion-related reactions in 30.4% (mostly mild transient rash); no autoimmune events, drug-related deaths or serious infections reported at topline (RARE Daily, 2024-06-04). Serious-event and discontinuation counts by arm not retrieved. FORWARD: generally well tolerated in 18 patients. No clinical hold found.",
    "evidenceGaps": "Phase 3 population (South and Southeast Asia, no IVIg access) differs from US and EU practice; no head-to-head vs IVIg or plasma exchange; the higher 75 mg/kg dose did not beat placebo on the primary endpoint; FDA feedback on generalizability not disclosed; p-value for the 30 mg/kg primary unverified; serious-event counts not retrieved.",
-   "nextCatalyst": "US BLA submission, Q4 2026 (by 2026-12-31)",
+   "nextCatalyst": "CHMP opinion, January 2027; US BLA submission, Q1 2027",
    "competition": "No approved GBS-specific drug; standard care is IVIg or plasma exchange. Tanruprubart would add to, not replace, IVIg for most patients, as a faster early-acting option. I found no other late-stage GBS drug in the sources opened.",
    "categoryName": "Guillain-Barre syndrome",
    "categoryArea": "Neurology",
    "categoryComparators": "IVIg (Takeda, CSL Behring, Grifols), plasma exchange",
    "risks": [
     "FDA requires US controlled data or more bridging for the Asia-only Phase 3",
-    "BLA submission slips again into 2027",
+    "BLA submission slips again beyond Q1 2027 (it already moved from Q4 2026)",
     "Slow uptake against low-cost IVIg and plasma exchange"
    ],
    "sources": [
@@ -373,6 +373,11 @@
      "name": "Annexon Q2 2026 results",
      "date": "2026.08.12",
      "url": "https://www.stocktitan.net/news/ANNX/annexon-reports-second-quarter-2026-financial-results-business-rpkcir3lp171.html"
+    },
+    {
+     "name": "Annexon release: CHMP oral explanation and FDA meeting (GlobeNewswire via StockTitan)",
+     "date": "2026.12.10",
+     "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
     }
    ]
   }
@@ -432,9 +437,14 @@
    "name": "Annexon pipeline page (no partners named)",
    "date": "2026.11.26",
    "url": "https://www.annexonbio.com/pipeline/"
+  },
+  {
+   "name": "Annexon release: positive regulatory developments with CHMP and FDA for tanruprubart (2026-12-10)",
+   "date": "2026.12.10",
+   "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
   }
  ],
- "researchNotes": "Draft numbers were too generous in places and partly wrong. Corrections: tanruprubart peak cut from $450M to $300M (55% US share against IVIg was too high for an Asia-only trial); runway at the current burn is about 4.5 quarters, to about late 2027, not early 2028 (management says into 2028); the Oxford facility is $200M, of which only $100M is milestone-linked and $50M needs lender approval; the Phase 3 GBS record now shows 30 mg/kg and 75 mg/kg arms, and 75 mg/kg missed the primary endpoint; ARCHER II is double-masked per the company, not quadruple-masked; the EMA timing now follows Healio's H1 2027 approval reference. The draft's eculizumab 'failed Phase 3' line was removed because no opened source supports it. Model check: my scaling of the model output gives vonaprument rNPV about $420M and tanruprubart about $300M (the draft's $459M scaled by peak sales; not re-run), so pipeline $720M + cash $216M - debt $50M = about $886M, or about $4.2 per diluted share, 21% above $3.48. That excludes corporate overhead (G&A $31.8M in nine months) and ANX1502 spend; capitalising about $42M a year of G&A over eight years at 12% after tax takes about $0.8 off, to about $3.4. Gap to the $17 analyst mean is not closed: analysts likely assume a higher GA probability and peak sales and an earlier tanruprubart launch (consensus 2027 revenue $23M). Conflicts: BioSpace says week 1 about 14x more likely to improve while Healio (EAN 2026) gives a week 1 adjusted odds ratio of 7.2; I used the Healio figure. Phase 3 enrollment is 241 (2024 release) or 242 (ClinicalTrials.gov, Healio); I used 242. Finviz shows 190.09M shares (9/30) and 12 analysts; stockanalysis shows 190.76M and 10; I used the 10-Q cover and stockanalysis. Unverified: option and RSU counts, Oxford final fee, patent expiry dates, any royalty owed to a licensor, the 0.0058 p-value for the tanruprubart primary (seen in a search summary; the MarketScreener page loaded empty), FDA written acceptance of the 15-letter endpoint, FDA feedback on the tanruprubart BLA (the 'alignment' wording comes from StockTitan's AI summary of the 10-Q, not filing text), Phase 2 ARCHER CNV and vasculitis rates, Izervay sales, Syfovre Q3 2026 sales, whether the Biogen-Apellis deal has closed (expected Q2 2026; no closing release found), Syfovre 60% share (from the draft's Apellis JPM source, not re-opened), US and EU GBS net prices (my assumptions). The company IR site returned 403; the 10-Q on EDGAR loaded only through the financial statements, so notes on options, royalties and licenses were not read. Programs left out of valuation: ANX1502, ANX005 in Huntington's disease and ALS, ANX009 in lupus nephritis. One web search used (1 of 1), on the GBS Phase 3 endpoint.",
+ "researchNotes": "Draft numbers were too generous in places and partly wrong. Corrections: tanruprubart peak cut from $450M to $300M (55% US share against IVIg was too high for an Asia-only trial); runway at the current burn is about 4.5 quarters, to about late 2027, not early 2028 (management says into 2028); the Oxford facility is $200M, of which only $100M is milestone-linked and $50M needs lender approval; the Phase 3 GBS record now shows 30 mg/kg and 75 mg/kg arms, and 75 mg/kg missed the primary endpoint; ARCHER II is double-masked per the company, not quadruple-masked; the EMA timing now follows Healio's H1 2027 approval reference. The draft's eculizumab 'failed Phase 3' line was removed because no opened source supports it. Model check: my scaling of the model output gives vonaprument rNPV about $420M and tanruprubart about $300M (the draft's $459M scaled by peak sales; not re-run), so pipeline $720M + cash $216M - debt $50M = about $886M, or about $4.2 per diluted share, 21% above $3.48. That excludes corporate overhead (G&A $31.8M in nine months) and ANX1502 spend; capitalising about $42M a year of G&A over eight years at 12% after tax takes about $0.8 off, to about $3.4. Gap to the $17 analyst mean is not closed: analysts likely assume a higher GA probability and peak sales and an earlier tanruprubart launch (consensus 2027 revenue $23M). Conflicts: BioSpace says week 1 about 14x more likely to improve while Healio (EAN 2026) gives a week 1 adjusted odds ratio of 7.2; I used the Healio figure. Phase 3 enrollment is 241 (2024 release) or 242 (ClinicalTrials.gov, Healio); I used 242. Finviz shows 190.09M shares (9/30) and 12 analysts; stockanalysis shows 190.76M and 10; I used the 10-Q cover and stockanalysis. Unverified: option and RSU counts, Oxford final fee, patent expiry dates, any royalty owed to a licensor, the 0.0058 p-value for the tanruprubart primary (seen in a search summary; the MarketScreener page loaded empty), FDA written acceptance of the 15-letter endpoint, FDA feedback on the tanruprubart BLA (the 'alignment' wording comes from StockTitan's AI summary of the 10-Q, not filing text), Phase 2 ARCHER CNV and vasculitis rates, Izervay sales, Syfovre Q3 2026 sales, whether the Biogen-Apellis deal has closed (expected Q2 2026; no closing release found), Syfovre 60% share (from the draft's Apellis JPM source, not re-opened), US and EU GBS net prices (my assumptions). The company IR site returned 403; the 10-Q on EDGAR loaded only through the financial statements, so notes on options, royalties and licenses were not read. Programs left out of valuation: ANX1502, ANX005 in Huntington's disease and ALS, ANX009 in lupus nephritis. One web search used (1 of 1), on the GBS Phase 3 endpoint. 2026-12-11 (daily update): Annexon's release of 10 Dec 2026 (GlobeNewswire, read on StockTitan) says it completed an oral explanation to the CHMP, which will proceed to a final opinion on tanruprubart expected in January 2027, and that after an FDA meeting it will submit the GBS BLA in Q1 2027 with data from the observational IGOS study; the release does not say the FDA agreed the package is enough. BLA, filing-acceptance, CHMP and FDA-decision catalysts moved accordingly; probabilities, peak sales and the 2028 launch year are unchanged (a delay of about one quarter). The shares rose 16.9% on 11 Dec.",
  "valueCase": {
   "whyCheap": "The market prices a binary GA Phase 3 and a funding need. ARCHER II rests on a Phase 2 secondary endpoint after the lesion-growth primary missed, the August 2026 Month 24 add-on reads as a hedge, and the tanruprubart BLA is still unfiled (Jefferies projected approval for mid-2026 in April 2025). Shares outstanding grew 28.6% in a year through ATM sales and warrant exercises, short interest is 15.5% of shares, and cash lasts to about late 2027.",
   "marketFears": [
