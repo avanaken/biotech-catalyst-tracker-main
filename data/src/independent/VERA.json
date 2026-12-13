@@ -1,0 +1,91 @@
+{
+  "asOf": "2026-12-13",
+  "name": "Vera Therapeutics",
+  "drug": "Trutakna",
+  "lane": "Commercial",
+  "cash": 384,
+  "debt": 150,
+  "adjustment": -27.5,
+  "shares": 77,
+  "liquidity": 330,
+  "current": 41.2,
+  "launch": 2027,
+  "years": 6,
+  "erosion": [
+    2036,
+    2039,
+    2042
+  ],
+  "tail": "biologic",
+  "peak": [
+    875,
+    1750,
+    2750
+  ],
+  "odds": [
+    100,
+    100,
+    100
+  ],
+  "margin": [
+    60,
+    68,
+    72
+  ],
+  "spend": [
+    400,
+    415,
+    445
+  ],
+  "fixed": [
+    285,
+    435,
+    560
+  ],
+  "rate": [
+    14,
+    11,
+    9.5
+  ],
+  "fallback": [
+    0,
+    0,
+    0
+  ],
+  "other": [
+    0,
+    0,
+    0
+  ],
+  "unit": 250000,
+  "pool": 40000,
+  "basis": "US patient-years",
+  "bridge": "September cash and investments were $384M. Add the October $75M borrowing and deduct $95M assumed Q4 burn plus a $7.5M loan exit fee reserve. I reserve a further $26.5M liquidity buffer, leaving $330M available. Debt is $150M at face. About 77M diluted shares include 72.3M common, 2.25M restricted units and estimated option dilution. No undrawn debt assumed.",
+  "economics": "Of Vera’s estimated 160,000 diagnosed US patients with IgA nephropathy, I assume a quarter are high-risk, accessible candidates for this therapy. The resulting 40,000 is a scenario assumption. At $250,000 net per year, about 59% of the $425,000 list price, the base needs 7,000 full-year equivalents. The bull needs 11,000 despite competition from Voyxact.",
+  "method": "I annualize the partial US launch quarter to $41.2M, which may understate demand. I assume continued availability, with slower adoption in the bear case. The base reserves 32% of revenue for Ares royalties, manufacturing, variable commercial costs and potential sales milestones. Fixed spend starts near Q3 R&D and SG&A annualized at $411M. Erosion from 2039 assumes about 12 years of protection. No credit for Europe or other kidney indications.",
+  "thesis": "The kidney results are compelling. Early sales give little evidence of how long patients will stay on paid treatment. An expensive rollout could require new shares before sales cover spending.",
+  "evidence": "ORIGIN 3 showed an annual eGFR decline of 0.6 on Trutakna versus 5.6 mL/min/1.73 m² on placebo over two years. November’s update reported about 700 start forms and $10.3M of Q3 net sales. Forms include patients who may never convert to paid treatment.",
+  "watch": "Vera expects a potential full approval decision in mid-2027 following the November 3 filing. Track paid refills and progress toward roughly $190M in 2027 sales. Weak uptake raises financing risk.",
+  "sources": [
+    [
+      "Q3 update and November filing",
+      "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449780/vera-ex99_1.htm"
+    ],
+    [
+      "Q3 10-Q, debt and Ares royalties",
+      "https://www.sec.gov/Archives/edgar/data/1831828/000119312526449826/vera-20260930.htm"
+    ],
+    [
+      "Two-year ORIGIN 3 analysis",
+      "https://ir.veratx.com/news-releases/news-release-details/vera-therapeutics-announces-trutaknatm-atacicept-vymj-stabilized"
+    ],
+    [
+      "December 1 launch discussion",
+      "https://stockanalysis.com/stocks/vera/transcripts/809810-9th-annual-evercore-isi-healthconx-conference/"
+    ],
+    [
+      "List price and competition",
+      "https://www.biopharmadive.com/news/vera-fda-approve-trutakna-IgAN-kidney-disease-atacicept/824620/"
+    ]
+  ]
+}

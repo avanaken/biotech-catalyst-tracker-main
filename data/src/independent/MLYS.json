@@ -1,0 +1,94 @@
+{
+  "asOf": "2026-12-13",
+  "name": "Mineralys Therapeutics",
+  "drug": "Lorundrostat",
+  "lane": "Filed",
+  "cash": 624.7,
+  "debt": 100,
+  "adjustment": -65,
+  "shares": 91.7,
+  "current": 0,
+  "launch": 2027,
+  "years": 7,
+  "erosion": [
+    2035,
+    2039,
+    2042
+  ],
+  "tail": "small",
+  "peak": [
+    400,
+    1000,
+    1800
+  ],
+  "odds": [
+    0,
+    88,
+    96
+  ],
+  "margin": [
+    62,
+    70,
+    76
+  ],
+  "spend": [
+    255,
+    300,
+    330
+  ],
+  "fixed": [
+    185,
+    225,
+    285
+  ],
+  "rate": [
+    14,
+    12,
+    10
+  ],
+  "fallback": [
+    180,
+    150,
+    130
+  ],
+  "other": [
+    0,
+    0,
+    0
+  ],
+  "unit": 4000,
+  "pool": 10042828,
+  "basis": "US patient-years",
+  "bridge": "September 30 cash and investments include the June equity raise and $100M term loan. I deduct principal and $65M estimated Q4 cash use. My 91.7M diluted shares include warrants and estimated awards. Approval triggers a $150M loan draw by April 2027. I assign zero net equity value to that draw and omit incremental debt fees. It may defer dilution.",
+  "economics": "ICER estimates 10.04M US adults remain uncontrolled on at least three drugs. I model 250,000 sustained users at $4,000 net annually, about 2.5% of that population. This assumed price is below competing baxdrostat’s $10,950 list price but well above ICER’s $980–1,400 value benchmark. At $1,400, a $1B peak would require roughly 714,000 paid patient-years.",
+  "method": "I exclude overseas sales and use 88% launch odds given the pivotal benefit and unresolved label. Annualized Q3 operating costs of $240M rise to $300M for launch and ease to $225M. A 70% contribution leaves 30% for manufacturing, selling and contingent Tanabe payments. Those commercial milestones can reach $255M in hypertension despite the royalty buyout. I assume competitive erosion from 2039, with uncertain patent extensions. Bear assumes no launch and $180M of remaining costs.",
+  "thesis": "The bigger question is how much insurers pay per sustained user. The tracker assumes a richer net price and overseas partnership revenue. I need strong prescription renewals before counting on either.",
+  "evidence": "At six weeks in Launch-HTN, lorundrostat reduced systolic pressure by 9.1 mmHg more than placebo. Electrolyte abnormalities and reductions in kidney function occurred more often on treatment. Monitoring and cheaper alternatives could limit uptake.",
+  "watch": "FDA action is targeted for December 22, 2026. Check the label, coverage requirements and first paid prescriptions against roughly $72M in modeled 2027 US sales.",
+  "sources": [
+    [
+      "Mineralys Q3 results and FDA date",
+      "https://ir.mineralystx.com/news-events/press-releases/detail/127/mineralys-therapeutics-reports-third-quarter-2026-financial"
+    ],
+    [
+      "September 10-Q and financing",
+      "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001933414-26-000144/mlys-20260930.htm"
+    ],
+    [
+      "Launch-HTN randomized results",
+      "https://pubmed.ncbi.nlm.nih.gov/40587141/"
+    ],
+    [
+      "ICER price benchmark",
+      "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-final-evidence-report-on-treatments-for-hypertension/"
+    ],
+    [
+      "ICER eligible US population",
+      "https://icer.org/wp-content/uploads/2026/11/ICER_Hypertension_Final-Report_For-Publication_113026.pdf#page=58"
+    ],
+    [
+      "October Tanabe obligations",
+      "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001933414-26-000136/mlys-20261027.htm"
+    ]
+  ]
+}

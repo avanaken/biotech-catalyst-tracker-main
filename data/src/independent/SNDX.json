@@ -1,0 +1,76 @@
+{
+  "asOf": "2026-12-12",
+  "name": "Syndax Pharmaceuticals",
+  "drug": "Revuforj · existing uses",
+  "lane": "Commercial",
+  "path": "syndax",
+  "cash": 551.1,
+  "debt": 250,
+  "adjustment": -35,
+  "shares": 93.8,
+  "cap": 775,
+  "noRaise": true,
+  "peak": [
+    350,
+    450,
+    550
+  ],
+  "margin": 90,
+  "nikt": [
+    400,
+    525,
+    650
+  ],
+  "revNew": [
+    0,
+    100,
+    300
+  ],
+  "nikNew": [
+    0,
+    60,
+    160
+  ],
+  "fixed": [
+    275,
+    320,
+    360
+  ],
+  "share": [
+    29,
+    31,
+    33
+  ],
+  "rate": 12,
+  "unit": 200000,
+  "pool": 4000,
+  "basis": "US treatment courses",
+  "thesis": "A single failed expansion leaves both existing franchises intact in the tracker. A company-wide downside includes slower adoption, competition and the cost of continuing to run the business.",
+  "evidence": "Q3 Revuforj sales reached $60.7M, but Syndax posted a $41.9M operating loss. Niktimvo generated $67.4M of US end-market sales and $22.6M of collaboration revenue. The latter already includes deductions for license royalties.",
+  "economics": "For a volume check, assume roughly 4,000 relapsed eligible US patients per year and $200,000 realized per course. Both are illustrative. Patient mix, treatment duration and transplant restarts can materially change the translation. Reverse sales vary only existing Revuforj uses.",
+  "watch": "Watch new starts against Komzifti and 2027 quarterly averages near $78M for Revuforj and $90M for US Niktimvo. Frontline response data need randomized confirmation.",
+  "bridge": "September cash and investments less $35M assumed Q4 burn and $250M convertible principal. Use the original 93.8M diluted estimate. Deduct the 13.8% Royalty Pharma claim from US Niktimvo sales once, capped at an estimated $775M remaining. A rate step-up or future financing would reduce value.",
+  "method": "Existing uses reach peak in 2031 for Revuforj and 2030 for Niktimvo. Additional sales are already probability weighted, net of overlap. They ramp over five years from 2031 and 2030 respectively. Fixed spending starts at $440M including stock compensation and declines to the 2032 level. Erosion starts in 2039 and 2037 respectively. No net milestones, international expansion or new equity sale assumed.",
+  "sources": [
+    [
+      "Q3 results",
+      "https://ir.syndax.com/node/14816"
+    ],
+    [
+      "Q3 filing",
+      "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/sndx-20260930.htm"
+    ],
+    [
+      "Royalty financing",
+      "https://www.sec.gov/Archives/edgar/data/1395937/000095017025030394/sndx-ex10_43.htm"
+    ],
+    [
+      "Kura results",
+      "https://ir.kuraoncology.com/node/13926"
+    ],
+    [
+      "BEAT AML",
+      "https://onlineprogram.hematology.org/paper-details.aspx?pid=682720"
+    ]
+  ]
+}

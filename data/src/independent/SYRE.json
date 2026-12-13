@@ -1,0 +1,82 @@
+{
+  "asOf": "2026-12-13",
+  "name": "Spyre Therapeutics",
+  "drug": "Long-acting IBD antibodies",
+  "lane": "Clinical",
+  "cash": 1467.9,
+  "debt": 6.8,
+  "adjustment": -90,
+  "shares": 118.9,
+  "bridge": "September cash of $1,071.9M plus $396M of October equity proceeds. Deduct the $6.8M legacy contingent payment and an estimated $90M Q4 burn. Estimated diluted shares include 95M common, 13.84M preferred equivalents and about 10M net awards. Management expects funding into H2 2029.",
+  "current": 0,
+  "launch": 2032,
+  "years": 6,
+  "erosion": [
+    2044,
+    2045,
+    2046
+  ],
+  "tail": "biologic",
+  "peak": [
+    2100,
+    4500,
+    13500
+  ],
+  "odds": [
+    20,
+    40,
+    70
+  ],
+  "margin": [
+    50,
+    61,
+    67
+  ],
+  "spend": [
+    450,
+    480,
+    520
+  ],
+  "fixed": [
+    350,
+    480,
+    770
+  ],
+  "rate": [
+    14,
+    12,
+    10
+  ],
+  "fallback": [
+    1150,
+    1050,
+    920
+  ],
+  "other": [
+    0,
+    0,
+    0
+  ],
+  "unit": 37500,
+  "pool": 1000000,
+  "basis": "Global IBD patient-years",
+  "economics": "US prevalence implies roughly 1.25M people with ulcerative colitis and 1M with Crohn’s. I assume a quarter receive advanced treatment at peak plus about 440,000 outside the US. At an estimated $37,500 blended annual net price after rebates, $4.5B needs 120,000 patients. I allow a quarter of base sales from a speculative Crohn’s expansion. Each person counts once across single drugs and combinations.",
+  "method": "I assign 40% odds to a viable launch given validated targets but uncontrolled evidence. The bull case requires 36% of this pool. Spending rises from roughly $423M annualized in Q3 to fund pivotal trials. I reserve 39% of base sales for manufacturing, royalties and variable selling. Erosion assumes roughly 12–14 protected years. Failure consumes about two to three years of discounted spending. No separate value for dermatology or a takeover.",
+  "thesis": "Even allowing a larger bowel disease franchise than the tracker, the valuation relies on unusually broad adoption. A combination must earn its place against increasingly affordable single drugs.",
+  "evidence": "SKYLINE Part A reported week 12 clinical remission of 40%, 33% and 20% with SPY001, SPY002 and SPY003 respectively. The open-label design leaves the effect versus placebo unresolved.",
+  "watch": "In Q3 2027, compare SKYLINE Part B combination remission and endoscopic improvement against both placebo and each component. Weak incremental benefit would undermine premium pricing.",
+  "sources": [
+    [
+      "Spyre Q3 results and SKYLINE program",
+      "https://ir.spyre.com/news-releases/news-release-details/spyre-therapeutics-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1636282/000163628226000131/syre-20260930.htm"
+    ],
+    [
+      "US prevalence study in Gastroenterology",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10592313/"
+    ]
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "asOf": "2026-12-13",
+  "name": "Ionis Pharmaceuticals",
+  "drug": "Tryngolza · US",
+  "lane": "Commercial",
+  "path": "ionis",
+  "cash": 1883.907,
+  "debt": 1345,
+  "adjustment": -184,
+  "shares": 171.5,
+  "liquidity": 1125,
+  "converts": [
+    [
+      575,
+      10.7
+    ],
+    [
+      770,
+      7.8
+    ]
+  ],
+  "cap": 358,
+  "peak": [
+    650,
+    1400,
+    2550
+  ],
+  "margin": [
+    78,
+    85,
+    88
+  ],
+  "rate": [
+    12,
+    10.5,
+    9
+  ],
+  "spend": [
+    1275,
+    1375,
+    1450
+  ],
+  "fixed": [
+    780,
+    960,
+    1200
+  ],
+  "dawn": [
+    350,
+    575,
+    850
+  ],
+  "pipeline": [
+    120,
+    500,
+    1000
+  ],
+  "partners": [
+    275,
+    500,
+    750
+  ],
+  "unit": 20000,
+  "pool": 3000000,
+  "basis": "US patient-years",
+  "thesis": "The first launch in a much larger population could transform revenue. The hurdle is paid adoption fast enough to support the cost of several launches and the ongoing RNA pipeline.",
+  "evidence": "Q3 Tryngolza sales were $9.3M, and management lowered annual guidance to about $50M. Dawnzera reached $36.8M in Q3. Total revenue of $243M included $107M in research payments, less predictable than recurring sales. The $373M expense base limits operating leverage. EU approval broadens access, but partner economics differ from direct US sales.",
+  "economics": "The manufacturer quotes $40,000 annual list pricing and more than 3M US adults with severe hypertriglyceridemia. Assume $20,000 net after discounts. A $1.4B US peak requires 70,000 paid patient-years, a small share of the broad population but a large increase from launch. The base assumes a specialty contribution before corporate selling and research.",
+  "watch": "Check 2027 paid repeat prescriptions against about $105M in modeled US sales. Monitor Dawnzera, new partner payments and trial conversion. The December ulefnersen results provide evidence for the platform but FUS-ALS represents roughly 0.6% of ALS.",
+  "bridge": "September cash and short-term investments less $184M assumed Q4 burn and $1.345B of convertible principal. Allow $1.125B for operating losses after reserving 2028 notes. Use estimated dilution and convert notes above their strikes. Royalty Pharma is charged through cash flows only, with $358M left after estimated Q4 payments. No voucher or acquisition value.",
+  "method": "Tryngolza peaks in 2033, Dawnzera in 2031. Other mature sales include Zanvastro and risked owned launches through 2035 at 86% contribution. Partner revenue excluding Spinraza starts near $425M annualized and blends research receipts with new royalties. Spinraza royalties decline 5% annually before 2031 erosion. Apply a 25% then 45% financing share capped against $225M of eligible annual royalties. Fixed expenses fall through 2033 as trials complete. The portfolio winds down from 2039. Platform replacement beyond these assumptions is unpriced.",
+  "sources": [
+    [
+      "Q3 financial results",
+      "https://ir.ionis.com/node/35201"
+    ],
+    [
+      "10-Q and royalty terms",
+      "https://www.sec.gov/Archives/edgar/data/874015/000087401526000271/form10q.htm"
+    ],
+    [
+      "Price and population",
+      "https://ir.ionis.com/static-files/ebde7dc2-f02f-4285-813c-fb744951c848"
+    ],
+    [
+      "EU approval",
+      "https://ir.ionis.com/node/35256"
+    ],
+    [
+      "FUS-ALS results",
+      "https://ir.ionis.com/news-releases/news-release-details/ionis-presents-positive-phase-3-data-ulefnersen-fus-als"
+    ]
+  ]
+}

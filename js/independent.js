@@ -1,0 +1,151 @@
+/* Independent enterprise cash flows. USD millions and millions of shares.
+ * Deliberately separate from the asset rNPV engine and its saved overrides. */
+(function(root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.Independent = factory();
+})(typeof self !== 'undefined' ? self : this, function() {
+  'use strict';
+  const start = 2027, end = 2050;
+  const labels = {
+    peak:'Peak sales · $M', margin:'Contribution margin · %', odds:'Launch probability · %',
+    erosion:'First erosion year', spend:'2027 fixed spending · $M', fixed:'Mature fixed spending · $M',
+    rate:'Discount rate · %', fallback:'Failure costs, present value · $M', other:'Other risked value · $M',
+    unit:'Net price per unit · $', pool:'Annual addressable population',
+    nikt:'Niktimvo peak · $M', revNew:'New Revuforj uses · $M', nikNew:'New Niktimvo uses · $M',
+    share:'Niktimvo profit share as % of sales', chance:'Celiprolol approval · %',
+    arm:'Armata value · $M', rest:'Other holdings · $M', bDrop:'Breo annual decline · %',
+    aDrop:'Anoro annual decline · %', bEnd:'Breo final year', aEnd:'Anoro final year',
+    dawn:'Dawnzera peak · $M', partners:'Mature partner revenue · $M',
+    pipeline:'Other mature drug sales · $M'
+  };
+  const tails={small:[.45,.22,.12,.06,.03],biologic:[.75,.55,.40,.28,.18,.10,.05]};
+  function retain(y, first, factors) {return y < first ? 1 : (factors[y-first] ?? 0);}
+  function mix(from,to,frac) {return from+(to-from)*Math.min(1,Math.max(0,frac));}
+  function inputs(d,index=1) {
+    const p={};
+    for(const key of Object.keys(labels)) if(d[key]!=null) p[key]=Array.isArray(d[key])?d[key][index]:d[key];
+    return p;
+  }
+  function valid(d,p) {
+    for(const key of Object.keys(inputs(d))) {
+      const n=p[key];
+      if(!Number.isFinite(n))return labels[key]+' is required.';
+      if(['erosion','aEnd','bEnd'].includes(key)){
+        const min=key==='erosion' ? (d.launch+d.years) : start;
+        if(!Number.isInteger(n)||n<min||n>end)return 'Choose a whole year from '+min+' to '+end+'.';
+      }else if(['margin','odds','chance','share','bDrop','aDrop','rate'].includes(key)){
+        if(n<0||n>100)return 'Use a percentage from 0 to 100.';
+      }else if(n>1e9||n< (key==='other'?-1e7:0)||(['unit','pool'].includes(key)&&n===0))return 'Check the amount for '+labels[key]+'.';
+    }
+    return '';
+  }
+
+  // Each path returns lead sales, other revenue, gross contribution, fixed cost,
+  // reinvestment and any royalty financing already charged in cash flows.
+  function franchise(d,p,y,k) {
+    const peakYear=d.launch+d.years-1, keep=retain(y,p.erosion,tails[d.tail]);
+    const ramp=Math.min(1,Math.max(0,(y-d.launch+1)/d.years));
+    const main=y<d.launch ? 0 : mix(d.current,p.peak,ramp**1.35)*keep;
+    const cost=(d.pre?.[k] ?? mix(p.spend,p.fixed,k/Math.max(1,peakYear-start)))*keep;
+    return [main,0,main*p.margin/100,cost,.02*main];
+  }
+  function zevra(d,p,y,k) {
+    const main=mix(136,p.peak,[.35,.63,.86][k]??1)*retain(y,p.erosion,[.55,.33,.2,.12,.07,.04]);
+    const early=([6,3][k]??0)+(y<=2031?1:0);
+    const cel=180*p.chance/100*mix(0,1,(y-2031)/4)*retain(y,2039,[.45,.22,.10,.05]);
+    const cost=mix(98,p.fixed,k/3)*retain(y,p.erosion,[.64,.40,.26,.16,.10,.06]);
+    return [main,early+cel,main*p.margin/100+early*.93+cel*.52,cost,.02*(main+early+cel)];
+  }
+  function innoviva(d,p,y,k) {
+    const frac=[.23,.45,.68,.86][k]??1;
+    const main=mix(92.4,p.peak*.36,frac)*retain(y,2032,[.60,.32,.18,.10,.05])+
+      mix(80.8,p.peak*.64,frac)*retain(y,2036,[.55,.30,.18,.11,.07,.04]);
+    const royalties=(y<=p.bEnd ? 183.192*(1-p.bDrop/100)**(k+1):0)+(y<=p.aEnd ? 49.26*(1-p.aDrop/100)**(k+1):0);
+    const cost=mix(169,p.fixed,k/4)*retain(y,2032,[.86,.77,.72,.66,.44,.25,.16,.10,.06,.03]);
+    return [main,royalties,main*p.margin/100+royalties+(y<=2035?5:0),cost,.02*main];
+  }
+  function apnimed(d,p,y,k) {
+    const main=p.peak*([.05,.16,.32,.51,.70,.85,.95][k]??1)*retain(y,2041,[.43,.2,.1,.05,.025]);
+    const royalty=k<10 ? Math.min(200,main)*.02+Math.min(300,Math.max(0,main-200))*.0075:0;
+    const cost=([185,205,195][k]??p.fixed)*retain(y,2041,[.55,.3,.15,.08,.04]);
+    return [main,0,main*p.margin/100-royalty,cost,.03*main];
+  }
+  function syndax(d,p,y,k,state) {
+    const main=mix(242.8,p.peak,[.34,.58,.77,.91][k]??1);
+    const rev=(main+p.revNew*mix(0,1,(y-2030)/5))*retain(y,2039,[.45,.22,.12,.07,.04]);
+    const nik=(mix(269.6,p.nikt,[.35,.65,.85][k]??1)+p.nikNew*mix(0,1,(y-2029)/5))*
+      retain(y,2037,[.78,.58,.42,.31,.22,.15,.10]);
+    const share=nik*p.share/100;
+    const royalty=Math.min(state.cap,.138*nik);
+    state.cap-=royalty;
+    const cost=mix(440,p.fixed,k/5)*retain(y,2039,[.60,.38,.25,.15,.10]);
+    return [rev,share,rev*p.margin/100+share,cost,.02*(rev+share),royalty];
+  }
+  function ionis(d,p,y,k,state) {
+    const main=mix(37.316,p.peak,([.05,.17,.34,.55,.75,.90][k]??1))*retain(y,2039,tails.small);
+    const dawn=mix(147.092,p.dawn,(k+1)/5)*retain(y,2040,tails.small);
+    const newSales=mix(8.776,p.pipeline,(y-2028)/7)*retain(y,2043,tails.small);
+    const spin=277.572*.95**(k+1)*retain(y,2031,tails.biologic);
+    const partner=mix(425,p.partners,(k+1)/6)*retain(y,2041,tails.small);
+    const rp=Math.min(state.cap,Math.min(225,spin)*(y===2027?.25:.45));
+    state.cap-=rp;
+    const cost=mix(p.spend,p.fixed,k/6)*retain(y,2039,[.92,.78,.61,.45,.33,.22,.14,.08,.04]);
+    const other=dawn+newSales+spin+partner;
+    return [main,other,main*p.margin/100+(dawn+newSales)*.86+spin+partner,cost,.02*(main+other),rp];
+  }
+  const paths={zevra,innoviva,apnimed,syndax,ionis};
+  function calc(d,p,quote,detail=true) {
+    const cash=d.cash-d.debt+d.adjustment;
+    const other=(p.other??0)+(p.arm??0)+(p.rest??0);
+    const prob=(p.odds??100)/100, rows=[],path=paths[d.path]||franchise;
+    let losses=0,pv=0,balance=0,trough=0;
+    const state={cap:d.cap||0};
+    for(let y=start;y<=end;y++) {
+      const k=y-start;
+      const [main,extra,gross,cost,reserve,royalty=0]=path(d,p,y,k,state);
+      const profit=gross-cost;
+      const use=d.path==='apnimed'?Math.min(losses,.8*Math.max(0,profit)):0;
+      losses+=Math.max(0,-profit)-use;
+      const tax=Math.max(0,profit-use)*.21;
+      const flow=profit-tax-reserve-royalty;
+      const discounted=flow/(1+p.rate/100)**(k+.5);
+      balance+=flow;trough=Math.min(trough,balance);pv+=discounted;
+      if(detail&&(main||extra||gross||cost))rows.push({y,main,extra,gross,cost,tax,reserve,royalty,flow,discounted});
+    }
+    const pre=cash+other+pv;
+    let added=0,conversion=0,issue=0;
+    // Equity issuance is conditional on a viable launch and tied to the same quote
+    // in both forward and reverse analyses. Historical reviews retain their conventions.
+    const need=d.noRaise?0:Math.max(0,(d.buffer||0)-(d.liquidity??cash)-trough);
+    const raise=need>0 && pre>0 ? need : 0;
+    if(raise){
+      issue=.8*Math.min(quote>0?quote:Infinity,pre/d.shares);
+      added=raise/issue;
+    }
+    for(const [face,count] of d.converts||[]) {
+      if((pre+raise+conversion)/(d.shares+added)>face/count){conversion+=face;added+=count;}
+    }
+    const success=Math.max(0,(pre+raise+conversion)/(d.shares+added));
+    const failure=Math.max(0,(cash+other-(p.fallback??0))/d.shares);
+    const value=success*prob+failure*(1-prob);
+    return {value,success,failure,prob,cash,other,pv,pre,raise,need,issue,conversion,added,rows,
+      gap:quote>0?value/quote-1:null};
+  }
+
+  // Minimum single-driver value needed. Null means even the upper limit is insufficient.
+  function solve(d,p,quote,key,max) {
+    if(!(quote>0))return null;
+    const test=n=>calc(d,{...p,[key]:n},quote,false).value>=quote;
+    if(test(0))return 0;
+    if(!test(max))return null;
+    let lo=0,hi=max;
+    for(let i=0;i<44;i++){const mid=(lo+hi)/2;if(test(mid))hi=mid;else lo=mid;}
+    return hi;
+  }
+  function required(d,p,quote) {
+    const peak=solve(d,p,quote,'peak',1000000), margin=solve(d,p,quote,'margin',100);
+    const patients=peak!=null&&p.unit ? peak*1e6/p.unit:null;
+    return {peak,margin,patients,penetration:patients!=null&&p.pool?100*patients/p.pool:null};
+  }
+  return {labels,inputs,valid,calc,required};
+});

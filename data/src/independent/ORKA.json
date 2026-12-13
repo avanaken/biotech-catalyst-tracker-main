@@ -1,0 +1,86 @@
+{
+  "asOf": "2026-12-13",
+  "name": "Oruka Therapeutics",
+  "drug": "ORKA-001 and ORKA-002 in psoriasis",
+  "lane": "Clinical",
+  "cash": 1206.6,
+  "debt": 0,
+  "adjustment": -55,
+  "shares": 88.2,
+  "bridge": "September cash and securities already include prior offerings. I deduct $55M for Q4 operations versus $44.3M used in Q3. No funded debt. About 67.82M October common shares plus 5.71M pre-funded warrants, 7.87M preferred equivalents and roughly 6.8M net awards. September instrument counts could overlap October conversions.",
+  "current": 0,
+  "launch": 2031,
+  "years": 6,
+  "erosion": [
+    2043,
+    2044,
+    2046
+  ],
+  "tail": "biologic",
+  "peak": [
+    1300,
+    4200,
+    10500
+  ],
+  "odds": [
+    30,
+    55,
+    78
+  ],
+  "margin": [
+    49,
+    56,
+    63
+  ],
+  "spend": [
+    290,
+    320,
+    360
+  ],
+  "fixed": [
+    265,
+    395,
+    620
+  ],
+  "rate": [
+    14,
+    12,
+    10
+  ],
+  "fallback": [
+    790,
+    710,
+    610
+  ],
+  "other": [
+    0,
+    0,
+    0
+  ],
+  "unit": 28000,
+  "pool": 1350000,
+  "basis": "Global psoriasis patient-years",
+  "economics": "Of 7.55M US adults estimated to have psoriasis, I assume a quarter have moderate or severe disease and 40% of those use targeted therapy by peak. Add 600,000 outside the US. At $28,000 annual net after rebates and international discounts, the base needs 150,000 full patient-years and the bull 375,000. ORKA-002 can win additional patients but switches within the franchise add no volume.",
+  "method": "I give launch a 55% chance based on replicated early clearance and unresolved durability. Q3 annualized expenses of $248M rise for Phase 3. Base sales lose 44% to production, licensing, distribution and variable marketing. I assume 12–15 years before erosion and roughly two to three years of discounted costs on failure. No separate value for hidradenitis or bowel disease.",
+  "thesis": "I allow a higher psoriasis peak than the tracker. Justifying the premium likely requires long-lasting clearance that wins both patients and payer access against established biologics.",
+  "evidence": "High-dose EVERLAST-B reported 61% complete skin clearance at week 16 versus zero on placebo. In a separate study, EVERLAST-A, 71% achieved clearance at week 28. Those percentages do not measure persistence in the same cohort.",
+  "watch": "At the December 14, 2026 EVERLAST-A update, compare week 52 clearance, retreatments and missing patients with week 28. ORKA-002 psoriasis data are expected in Q1 2027.",
+  "sources": [
+    [
+      "Oruka Q3 results and clinical data",
+      "https://ir.orukatx.com/news-releases/news-release-details/oruka-therapeutics-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "December 14 event announcement",
+      "https://ir.orukatx.com/node/17641/pdf#page=1"
+    ],
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/907654/000121390026117518/ea0304345-10q_oruka.htm"
+    ],
+    [
+      "US adult psoriasis prevalence study",
+      "https://pubmed.ncbi.nlm.nih.gov/34190957/"
+    ]
+  ]
+}

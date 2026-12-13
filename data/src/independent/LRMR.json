@@ -1,0 +1,90 @@
+{
+  "asOf": "2026-12-13",
+  "name": "Larimar Therapeutics",
+  "drug": "Nomlabofusp",
+  "lane": "Filed",
+  "cash": 128.7,
+  "debt": 0,
+  "adjustment": -36,
+  "shares": 111.4,
+  "current": 0,
+  "launch": 2028,
+  "years": 6,
+  "erosion": [
+    2036,
+    2040,
+    2042
+  ],
+  "tail": "biologic",
+  "peak": [
+    180,
+    432,
+    756
+  ],
+  "odds": [
+    0,
+    40,
+    70
+  ],
+  "margin": [
+    63,
+    73,
+    78
+  ],
+  "spend": [
+    125,
+    155,
+    170
+  ],
+  "fixed": [
+    82,
+    100,
+    125
+  ],
+  "rate": [
+    15,
+    13,
+    11
+  ],
+  "fallback": [
+    110,
+    100,
+    85
+  ],
+  "other": [
+    0,
+    0,
+    0
+  ],
+  "unit": 360000,
+  "pool": 4000,
+  "basis": "US patient-years",
+  "bridge": "September 30 cash and securities were $128.7M. I deduct $36M estimated Q4 use and exclude leases from debt. Estimated diluted shares include 104.6M common, 5M on preferred conversion and 1.8M for awards. Cash guidance reaches late Q2 2027, before a targeted Q3 launch. The filing flags substantial going-concern doubt.",
+  "economics": "FARA estimates 5,000 people in the US with Friedreich’s ataxia. I subtract roughly 1,000 taking omaveloxolone, using ICER’s estimate. ICER starts with higher prevalence and models 6,432 eligible patients. My 4,000-person pool assumes no switches or combination use. Peak sales of $432M require 1,200 persistent users at $360,000 net annually. That price assumption is below ICER’s $625,000 placeholder. Neither is an announced price.",
+  "method": "I allow 40% launch odds given the novel surrogate and safety risk. Starting in 2028 captures the first full sales year. I omit a potential voucher sale, overseas launches and 2027 starter sales. A $155M budget versus $130M annualized Q3 expenses funds confirmatory work and launch preparations. It falls to $100M, with 27% of sales allocated to supply, royalties and variable selling. I use 2040 erosion assuming roughly 12 years of protection. A failed filing with $110M remaining costs exhausts modeled equity.",
+  "thesis": "The tracker’s discount depends on funding the launch, sustaining use and realizing value overseas. A voucher or partnership could reduce dilution, but neither is secured.",
+  "evidence": "FDA indicated willingness to consider skin frataxin as a surrogate. ICER’s December review rated clinical evidence insufficient. Of 43 treated participants, 21 stopped therapy, including ten with anaphylaxis. Nine of those ten had restarted after a prolonged interruption.",
+  "watch": "Check filing acceptance in early 2027 and the planned Q1 safety update. Persistent discontinuations among first-time users or another trial requirement would materially weaken the case.",
+  "sources": [
+    [
+      "Larimar Q3 release and regulatory timeline",
+      "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462054/lrmr-ex99_1.htm"
+    ],
+    [
+      "September 10-Q and going-concern disclosure",
+      "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462242/lrmr-20260930.htm"
+    ],
+    [
+      "ICER December 10 evidence review",
+      "https://icer.org/wp-content/uploads/2026/12/ICER_Friedreichs-Ataxia_Evidence-Report_For-Publication_121026-1.pdf#page=13"
+    ],
+    [
+      "ICER population and pricing assumptions",
+      "https://icer.org/wp-content/uploads/2026/12/ICER_Friedreichs-Ataxia_Evidence-Report_For-Publication_121026-1.pdf#page=60"
+    ],
+    [
+      "FARA US prevalence estimate",
+      "https://www.curefa.org/understanding-fa/"
+    ]
+  ]
+}

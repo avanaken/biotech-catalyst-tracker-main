@@ -386,3 +386,12 @@ A second section of the tab, under the ranking, added on 9 Dec 2026: drugs that 
 ## Model in brief
 
 For each drug and indication: sales ramp along an S-curve from launch to peak, hold to loss of exclusivity, then erode by modality. Profit is sales times the company's margin (ramping over the first three launch years), taxed at 21% and discounted at mid-year. rNPV is the probability of FDA approval times the present value of profits and partner milestones, less risk-weighted remaining development cost. Company value is the sum of drug rNPVs plus cash, less debt, per diluted share. Discount rates: 9% for profitable commercial companies, 10.5% for commercial-stage, 12% for clinical-stage. The full description is on the Method tab.
+
+## Independent valuation
+
+Open `#/independent` for the reviewed subset of the Companies list, `#/independent/expectations` for reverse sales and margin calculations, or `#/independent/ZVRA` for a company. The original rNPV column follows the quote and any asset overrides. The company cash flows use separate, dated assumptions. Experiments on a detail page stay in memory through navigation until reload. Sorting and CSV export use the published assumptions.
+
+- Author one `data/src/independent/<TICKER>.json` per reviewed company. Use the same ticker as the Companies list. Numeric triplets are bear, base and bull. Dollars and shares are in millions except for the net unit price in dollars. The patient pool is a count. Rates are in percentage points.
+- New single-franchise reviews can follow MLYS or URGN. Model sales before partner splits and use the contribution margin for variable costs. Exclude expenses already reflected in contribution from fixed spending. Explain probability, pricing, competition, timing and capital needs in the dossier and provide direct source URLs. Optional liquidity is cash available before new issuance, after any minimum buffer, independent of face debt deducted from equity. Convertible pairs give face principal and incremental shares in ascending strike order.
+- Company-specific schedules in `js/independent.js` cover multiple franchises, royalty streams and financing terms. The forecasts start in 2027. Revisit the calendar, financial statements and remaining forecast periods before rolling the valuation date forward.
+- Run `node scripts/build-independent.mjs` to refresh just this bundle or `npm run build:data` to include it in a full rebuild. Then run `npm test` and `npm run build`. Commit source and generated data together. Price refreshes do not advance review dates.

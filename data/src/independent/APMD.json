@@ -1,0 +1,73 @@
+{
+  "asOf": "2026-12-12",
+  "name": "Apnimed",
+  "drug": "AD109",
+  "lane": "Filed",
+  "path": "apnimed",
+  "cash": 351.8,
+  "debt": 52,
+  "adjustment": -40,
+  "shares": 48,
+  "buffer": 20,
+  "peak": [
+    320,
+    650,
+    1200
+  ],
+  "margin": 69,
+  "unit": [
+    4000,
+    5000,
+    6000
+  ],
+  "pool": 10500000,
+  "basis": "US patient-years",
+  "odds": [
+    0,
+    65,
+    85
+  ],
+  "fixed": [
+    160,
+    160,
+    175
+  ],
+  "fallback": [
+    155,
+    120,
+    90
+  ],
+  "rate": [
+    14,
+    12,
+    10
+  ],
+  "thesis": "Approval is only one hurdle. Insurer access and repeat use have to support substantial paid volume before the commercial infrastructure pays for itself.",
+  "evidence": "SynAIRgy reported four fewer apnea or hypopnea events per hour versus placebo at 26 weeks. Fatigue improvement was not statistically significant versus placebo. Adverse events led 21.2% to discontinue versus 3.1% on placebo. FDA questions about clinical meaningfulness were disclosed before filing.",
+  "economics": "The December pricing discussion suggested a list price below about $1,000 monthly and possibly 50% or more in early discounts. $5,000 net annually is an estimate. The denominator of 10.5M diagnosed but untreated US adults is a broad reference population from the prospectus. Only some will have access.",
+  "watch": "The FDA goal date is February 28, 2027. If launched, watch covered prescriptions, paid refills, net price and financing needs. Management guides cash into Q2 2028.",
+  "bridge": "Deduct $40M estimated Q4 burn and $52M of principal and premium from September cash. Use 48M diluted shares including estimated option dilution. No undrawn loans or future partner receipts. Keep a $20M funding buffer.",
+  "method": "The bear assumes abandonment. Other cases weight timely launch against wind-down. Net revenue ramps over eight years from 5% to peak, then erodes from 2041 after a key patent expires. The 69% contribution includes a 20-point variable selling cost. Fixed costs are $185M, $205M and $195M before the mature level. Financing royalties use 2% on the first $200M and 0.75% on the next $300M through 2036. Reinvestment is 3%. Modeled losses can offset 80% of future profits.",
+  "sources": [
+    [
+      "Financials and obligations",
+      "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/apmd-20260930.htm"
+    ],
+    [
+      "Prospectus and population",
+      "https://www.sec.gov/Archives/edgar/data/1745648/000119312526328422/apmd_424b4.htm"
+    ],
+    [
+      "FDA date",
+      "https://www.globenewswire.com/news-release/2026/11/16/3403484/0/en/apnimed-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html"
+    ],
+    [
+      "SynAIRgy publication",
+      "https://pubmed.ncbi.nlm.nih.gov/42148495/"
+    ],
+    [
+      "Pricing discussion",
+      "https://www.investing.com/news/transcripts/apnimed-at-evercore-isi-healthconx-eyeing-a-broad-sleep-apnea-launch-93CH-5059890"
+    ]
+  ]
+}

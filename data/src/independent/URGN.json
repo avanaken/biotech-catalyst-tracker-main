@@ -1,0 +1,87 @@
+{
+  "asOf": "2026-12-13",
+  "name": "UroGen Pharma",
+  "drug": "Zusduri and UGN-103",
+  "lane": "Commercial",
+  "cash": 90.5,
+  "debt": 333.1,
+  "adjustment": -10,
+  "shares": 53.8,
+  "liquidity": 60.5,
+  "current": 272,
+  "launch": 2027,
+  "years": 4,
+  "erosion": [
+    2032,
+    2039,
+    2045
+  ],
+  "tail": "small",
+  "peak": [
+    430,
+    700,
+    1050
+  ],
+  "odds": [
+    100,
+    100,
+    100
+  ],
+  "margin": [
+    78,
+    83,
+    86
+  ],
+  "spend": [
+    240,
+    245,
+    255
+  ],
+  "fixed": [
+    210,
+    255,
+    315
+  ],
+  "rate": [
+    13,
+    10.5,
+    9
+  ],
+  "fallback": [
+    0,
+    0,
+    0
+  ],
+  "other": [
+    95,
+    175,
+    225
+  ],
+  "unit": 100000,
+  "pool": 59000,
+  "basis": "US courses",
+  "bridge": "September cash and securities of $90.5M less $10M assumed Q4 use and a $20M buffer leave $60.5M available. Deduct the $200M Pharmakon loan and roughly $133M of RTW obligations once in equity. Payments could exceed carrying value. About 53.8M diluted shares include 49.05M ordinary shares, 1.62M pre-funded warrants and an estimated 3.1M net awards. No optional debt draw assumed.",
+  "economics": "UroGen estimates 59,000 US patients with recurrent low-grade intermediate-risk bladder cancer annually. I exclude 23,000 newly diagnosed patients. Six kits at $21,500 list imply $129,000 per course. I allow $100,000 net for discounts and incomplete courses. The $700M base requires 7,000 course equivalents, about 12% penetration. The range tests 4,300 to 10,500.",
+  "method": "The approved franchise starts at four times Q3 sales. UGN-103 could replace Zusduri, so both share a single revenue line. Base contribution allows 17% for direct costs and variable sales support. Fixed costs of $245M plus variable selling and Jelmyto overhead roughly match the $260M–270M expense guide. Jelmyto adds $175M of base present value at $40M annual after-tax contribution for six years after its direct costs. Competition could arrive before the 2044 method patent expires.",
+  "thesis": "The launch is credible. Debt and the cost of building a national sales force could absorb the entire modeled discount. The next version of the same drug may win patients without creating a second market.",
+  "evidence": "Zusduri rose 35% sequentially to $68M in Q3. Half of 662 prescribers had prescribed again. December’s single-arm UTOPIA update estimated 85.6% response durability at 12 months among early complete responders. That result alone cannot establish superiority.",
+  "watch": "Look for annual Zusduri sales above $335M in 2027 with rising repeat use and cash collections. The FDA goal date for UGN-103 is June 14, 2027.",
+  "sources": [
+    [
+      "Q3 commercial update and guidance",
+      "https://investors.urogen.com/news-releases/news-release-details/urogen-reports-680-million-zusduri-revenue-and-provides-third/"
+    ],
+    [
+      "Q3 10-Q, cash, obligations and patient count",
+      "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
+    ],
+    [
+      "December 1 UTOPIA data",
+      "https://investors.urogen.com/news-releases/news-release-details/urogen-reports-856-twelve-month-duration-response-phase-3-utopia"
+    ],
+    [
+      "Manufacturer kit pricing",
+      "https://www.urogen.com/download/pdf/zusduri-colorado-and-connecticut-disclosure-july-2025.pdf#page=1"
+    ]
+  ]
+}

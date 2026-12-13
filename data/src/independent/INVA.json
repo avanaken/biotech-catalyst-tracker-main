@@ -1,0 +1,92 @@
+{
+  "asOf": "2026-12-12",
+  "name": "Innoviva",
+  "drug": "US product portfolio",
+  "lane": "Commercial",
+  "path": "innoviva",
+  "cash": 581.4,
+  "debt": 322.2,
+  "adjustment": 25,
+  "shares": 71.84,
+  "noRaise": true,
+  "converts": [
+    [
+      261,
+      9.955
+    ]
+  ],
+  "peak": [
+    240,
+    350,
+    470
+  ],
+  "margin": 75,
+  "arm": [
+    40,
+    149,
+    260
+  ],
+  "rest": [
+    105,
+    149,
+    199
+  ],
+  "bDrop": [
+    18,
+    11,
+    5
+  ],
+  "aDrop": [
+    12,
+    6,
+    2
+  ],
+  "bEnd": [
+    2029,
+    2031,
+    2032
+  ],
+  "aEnd": [
+    2031,
+    2033,
+    2034
+  ],
+  "fixed": [
+    155,
+    180,
+    208
+  ],
+  "rate": [
+    11,
+    9.5,
+    8.5
+  ],
+  "thesis": "The GSK royalties are valuable but finite. Innoviva needs material growth in hospital products and recoveries on the private investments to protect the current quote.",
+  "evidence": "Q3 gross royalties were $45.8M from Breo and $12.3M from Anoro. After assigning all corporate spending to products, product and license revenue less direct expenses and overhead shows a roughly $5.8M quarterly deficit before amortization.",
+  "economics": "The lead sales measure combines several hospital products with different prices, indications and durations. A single patient count or penetration rate would be misleading. Compare the implied US sales to the $173.2M annualized Q3 pace instead.",
+  "watch": "Track progress toward $53M in quarterly US sales during 2027, Breo royalty declines and the refinancing of Armata loans. Armata has disclosed substantial doubt about remaining a going concern.",
+  "bridge": "September cash plus $25M estimated Q4 net generation less $261M of convertibles and $61.2M for the Giapreza royalty liability. Conversion restores principal and adds 9.955M shares above about $26.22. The base includes $58M of Armata stock and 65% recovery on $140.2M of debt. Other holdings include 65% of $179.9M and a $31.9M fund.",
+  "method": "US sales reach peak in 2031. Giapreza is 36% of peak and erodes from 2032, with the rest eroding from 2036. Q3 supports about $169M annual expenses. A 75% US contribution assumption strips out lower-margin supply. Other business adds $5M annually through 2035. Royalties decline from annualized Q3 levels. The end years approximate US patent dates and actual terms vary by country. No separate capital raise is assumed.",
+  "sources": [
+    [
+      "Q3 results",
+      "https://investor.inva.com/news-releases/news-release-details/innoviva-reports-third-quarter-2026-financial-results-highlights"
+    ],
+    [
+      "Q3 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1080014/000119312526447384/inva-20260930.htm"
+    ],
+    [
+      "Royalty duration",
+      "https://investor.inva.com/static-files/4df18c3e-1f56-4e67-94f6-99f246b5cf9e#page=8"
+    ],
+    [
+      "Armata filing",
+      "https://www.sec.gov/Archives/edgar/data/921114/000110465926126277/armp-20260930x10q.htm"
+    ],
+    [
+      "Armata price",
+      "https://stockanalysis.com/stocks/armp/history/"
+    ]
+  ]
+}

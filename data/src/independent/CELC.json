@@ -1,0 +1,101 @@
+{
+  "asOf": "2026-12-13",
+  "name": "Celcuity",
+  "drug": "Revtorpyk",
+  "lane": "Commercial",
+  "cash": 642.7,
+  "debt": 776.25,
+  "adjustment": -75,
+  "shares": 59.75,
+  "liquidity": 537.7,
+  "current": 0,
+  "launch": 2027,
+  "years": 5,
+  "erosion": [
+    2035,
+    2040,
+    2043
+  ],
+  "tail": "small",
+  "peak": [
+    800,
+    1500,
+    2400
+  ],
+  "odds": [
+    100,
+    100,
+    100
+  ],
+  "margin": [
+    65,
+    72,
+    76
+  ],
+  "spend": [
+    310,
+    315,
+    330
+  ],
+  "fixed": [
+    260,
+    335,
+    410
+  ],
+  "rate": [
+    14,
+    11,
+    9.5
+  ],
+  "fallback": [
+    0,
+    0,
+    0
+  ],
+  "other": [
+    0,
+    200,
+    450
+  ],
+  "unit": 192000,
+  "pool": 37000,
+  "basis": "US second-line courses",
+  "converts": [
+    [
+      201.25,
+      3.923
+    ],
+    [
+      575,
+      4.617
+    ]
+  ],
+  "bridge": "September liquidity was $642.7M after the June financing and the $50M Pfizer payment. I allow $75M Q4 use and a $30M buffer. The 59.75M share estimate includes 49.13M common, 6.15M pre-funded warrants and about 4.47M net awards and other warrants. Model the $201.25M and $575M notes as debt until conversion at roughly $51.30 and $124.53 respectively.",
+  "economics": "Celcuity estimates 37,000 US second-line patients annually across both mutation groups. I assume 60% wild-type and eight paid cycles at 80% of $30,000 list versus ten cycles estimated by management. The $1.5B base takes roughly 26% of wild-type patients plus 17% of the mutant segment weighted at 80% approval odds. The $800M bear relies on wild-type alone.",
+  "method": "Sales start from zero reported in Q3. Approval is already in place for wild-type disease. The base contribution allows 28% for Pfizer royalties, manufacturing, sales support and a provision for milestones. Spending starts near annualized Q3 expenses of $309M. Formulation and use patents to 2041–42 may face challenges. I add $200M base present value for other markets and earlier lines, roughly $52M annual incremental after-tax cash in 2031–39 after risk, costs and overlap.",
+  "thesis": "Even a substantial share of the approved market leaves a large burden on expansion. Paid cycles per patient matter as much as the number of new starts.",
+  "evidence": "US availability began September 30 for PIK3CA wild-type HR-positive, HER2-negative advanced breast cancer. Triplet therapy caused stomatitis in 72% of patients, including 22% with grade 3 events. The favorable December 10 comparison against giredestrant plus everolimus was indirect and pooled both mutation groups.",
+  "watch": "The PIK3CA-mutant indication has a June 25, 2027 FDA goal date. Watch whether initial orders translate into sustained infusions and roughly $170M in 2027 sales.",
+  "sources": [
+    [
+      "Q3 10-Q, patient economics, debt and licensing",
+      "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/celc-20260930.htm"
+    ],
+    [
+      "Launch and Q3 results",
+      "https://www.sec.gov/Archives/edgar/data/1603454/000119312526449757/celc-ex99_1.htm"
+    ],
+    [
+      "FDA filing acceptance and safety",
+      "https://ir.celcuity.com/news-releases/news-release-details/celcuity-announces-fda-acceptance-snda-revtorpyktm-gedatolisib"
+    ],
+    [
+      "December 10 indirect comparison",
+      "https://ir.celcuity.com/news-releases/news-release-details/celcuity-announces-presentation-results-matching-adjusted"
+    ],
+    [
+      "2025 annual report, patent landscape",
+      "https://www.sec.gov/Archives/edgar/data/1603454/000149315226014942/formars.pdf#page=19"
+    ]
+  ]
+}

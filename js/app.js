@@ -859,6 +859,7 @@
       h('h1', null, c.name, ' ', h('span', { class: 'tick muted', text: c.ticker })),
       h('span', { class: 'sub', text: [(c.rank != null ? 'Rank ' + c.rank : 'Value screen'), c.exchange, c.hq].filter(has).join(' · ') })));
     if (has(c.oneLiner)) root.appendChild(h('p', { class: 'prose', text: c.oneLiner }));
+    if (BT.independent[ticker]) root.appendChild(h('a', { class:'iv-company-link', href:'#/independent/'+encodeURIComponent(ticker), text:'Independent valuation and market expectations →' }));
     if (c.status && c.status !== 'independent') root.appendChild(h('p', { class: 'note', text: 'Status: ' + c.status.replace(/_/g, ' ') + (has(c.statusNote) ? '. ' + c.statusNote : '') }));
     if (c.factChecked === false) root.appendChild(h('p', { class: 'note', text: 'Single-pass research: this record has not yet had its independent second check.' }));
 
@@ -3767,6 +3768,11 @@
     companies: COMPANIES, categories: CATEGORIES, changes: BT.changes || [], entries: BT.opportunities.entries
   });
 
+  var independentView = window.createIndependentView({
+    h, mount, clickable, fmtM, fmtPrice, fmtDate, withLive, valuationOf, hasEdits,
+    companies: COMPANIES, data: BT.independent
+  });
+
   // ---------- router ----------
   function route() {
     if (EMBEDDED && route.lastHash != null) seenScroll[routeKey(route.lastHash)] = window.scrollY;   // the view being left is still on screen here
@@ -3782,6 +3788,7 @@
       listFrom = parts[0] === 'value' ? { href: '#/value', text: '← Value screen', tab: 'value' }
         : parts[0] === 'opportunities' ? { href: location.hash, text: '← Scientific opportunities', tab: 'opportunities' }
         : parts[0] === 'analysis' ? { href: location.hash, text: '← Catalyst analysis', tab: 'analysis' }
+        : parts[0] === 'independent' ? { href: location.hash, text: '← Independent valuation', tab: 'independent' }
         : parts[0] === 'ai' ? { href: '#/ai', text: '← AI biotechs', tab: 'ai' }
         : parts[0] === 'price-check' ? { href: '#/price-check', text: '← Price check', tab: 'price-check' }
         : parts[0] === 'candidates' ? { href: '#/candidates', text: '← Candidates', tab: 'candidates' }
@@ -3801,6 +3808,7 @@
       case 'ai': viewAI(); break;
       case 'opportunities': opportunityView.view(parts[1]); break;
       case 'analysis': analysisView.view(parts[1], parts[2], parts[3]); break;
+      case 'independent': independentView.view(parts[1], parts[2]); break;
       case 'candidates': viewCandidates(); break;
       case 'changes': viewChanges(); break;
       case 'all-changes': case 'weekly': viewAllChanges(); break;   // 'weekly' is the tab's address before it became one running list

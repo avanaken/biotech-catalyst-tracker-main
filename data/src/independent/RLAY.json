@@ -1,0 +1,94 @@
+{
+  "asOf": "2026-12-13",
+  "name": "Relay Therapeutics",
+  "drug": "Zovegalisib in advanced breast cancer",
+  "lane": "Clinical",
+  "cash": 848.6,
+  "debt": 4.8,
+  "adjustment": -75,
+  "shares": 234.9,
+  "bridge": "September cash and investments include prior financings. I deduct an estimated $75M Q4 operating burn plus $4.8M due to D. E. Shaw Research after lirafugratinib approval. The diluted estimate adds 2.77M restricted units and roughly 11.2M net options to 220.96M October common shares. Management expects funding into 2029.",
+  "current": 0,
+  "launch": 2030,
+  "years": 6,
+  "erosion": [
+    2041,
+    2043,
+    2045
+  ],
+  "tail": "small",
+  "peak": [
+    1150,
+    1800,
+    4200
+  ],
+  "odds": [
+    30,
+    53,
+    80
+  ],
+  "margin": [
+    56,
+    64,
+    70
+  ],
+  "spend": [
+    360,
+    375,
+    410
+  ],
+  "fixed": [
+    240,
+    305,
+    450
+  ],
+  "rate": [
+    14,
+    12,
+    10
+  ],
+  "fallback": [
+    720,
+    620,
+    530
+  ],
+  "other": [
+    40,
+    40,
+    40
+  ],
+  "unit": 175000,
+  "pool": 28000,
+  "basis": "G7 breast cancer courses",
+  "economics": "Relay estimates roughly 35,000 first-line patients across G7 countries with PIK3CA-mutated HR-positive, HER2-negative disease. Deducting 20% for incomplete testing and eligibility leaves 28,000 assumed annual courses. I count a patient once across both lines. At $175,000 blended net per course, assuming longer first-line exposure offsets international discounts, $1.8B requires about 10,300 starts. The bull needs 24,000.",
+  "method": "A 53% launch probability reflects Phase 3 progress against an active comparator. Allow modest growth from $361M annualized Q3 spending, then falling fixed costs. Production, royalties and variable sales costs absorb 36% at base. I assume 11–15 protected years and about two years of discounted failure costs. Approved Lyrfigtu adds $40M in every case, approximating $7M net royalties annually for ten years discounted at 12%. No platform or vascular sales credit.",
+  "thesis": "Even with broader breast cancer use than the tracker assumes, the premium depends on long treatment duration or value beyond oncology.",
+  "evidence": "Median progression-free survival was 11.1 months among 57 evaluable patients at the pivotal dose. ReDiscover-2 must test this against capivasertib. The ASH abstract reports vascular responses in 12 of 20 patients with follow-up MRI, from 32 enrolled.",
+  "watch": "Look for response durability and a registration path at the December 14, 2026 vascular update. A first-line Phase 3 start is expected in early 2027 and second-line enrollment completion in mid-2027.",
+  "sources": [
+    [
+      "Relay Q3 financial and clinical update",
+      "https://ir.relaytx.com/news-releases/news-release-details/relay-therapeutics-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1812364/000119312526447294/rlay-20260930.htm"
+    ],
+    [
+      "December investor presentation, patient estimates",
+      "https://ir.relaytx.com/static-files/f35094d9-2476-4606-a711-46a46becb87d#page=24"
+    ],
+    [
+      "ReDiscover dose cohort and comparator",
+      "https://www.sec.gov/Archives/edgar/data/1812364/000119312526107312/rlay-ex99_1.htm"
+    ],
+    [
+      "December 7 first-line update",
+      "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm"
+    ],
+    [
+      "ASH abstract 878, vascular malformations",
+      "https://onlineprogram.hematology.org/paper-details.aspx?pid=685018"
+    ]
+  ]
+}

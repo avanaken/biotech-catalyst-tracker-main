@@ -1,0 +1,108 @@
+/* Independent valuation uses the tracker's theme and navigation. */
+.iv { --iv-pad: 14px; }
+.iv h2 { font-size: 16px; font-weight: 600; margin: 20px 0 4px; }
+.iv h3 { font-size: 13px; font-weight: 600; margin: 0 0 5px; }
+.iv p { color: var(--ink-2); max-width: 1020px; line-height: 1.65; }
+.iv-company-link { display:inline-block; font-weight:500; margin: 6px 0 10px; }
+.iv-small { color:var(--ink-3); font: 12px/1.45 var(--sans); }
+.iv-up { color:var(--pos); }
+.iv-down { color:var(--neg); }
+.iv-tools, .iv-footer, .iv-mobile-sort { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.iv-tools { margin: 12px 0; }
+.iv-tools input, .iv-fields input, .iv-tools select {
+  border:1px solid var(--rule-2); border-radius:var(--r-2); padding:6px 9px;
+  max-width:100%; color:var(--ink); background:var(--bg); min-width:0;
+}
+.iv-tools input { width:270px; }
+.iv-tools .btn { min-height:33px; }
+.iv-tools button[aria-pressed=true] { background:var(--accent-wash); border-color:var(--accent); font-weight:600; }
+.iv-tools > .iv-small { margin-left:auto; }
+.iv-footer { gap: 6px 20px; margin:10px 0; }
+.iv-footer > span { font-weight:500; }
+.iv-mobile-sort { display:none; }
+.iv-scroll { overflow-x:auto; border:1px solid var(--rule); border-radius:var(--r-2); margin:10px 0; }
+table.iv-list td { vertical-align:middle; white-space:nowrap; padding:10px 12px; }
+table.iv-list th { padding:0; }
+table.iv-list th button { width:100%; padding:10px 12px; border:none; background:none; cursor:pointer; text-align:inherit; }
+table.iv-list th button:focus-visible { outline-offset:-3px; }
+table.iv-list th button:hover, table.iv-list th[aria-sort=ascending], table.iv-list th[aria-sort=descending] {
+  color:var(--ink); background:var(--accent-wash);
+}
+.iv-arrow { font-family:var(--mono); }
+.iv-name a { font:500 14px var(--mono); }
+.iv-name .iv-small, .iv-drug .iv-small { max-width:205px; white-space:normal; }
+.iv-name { min-width:155px; }
+.iv-highlight { background:var(--accent-wash); font-weight:500; }
+.iv-list .iv-small { font-size:11.5px; margin-top:2px; }
+.iv-list .num .iv-small:not(:empty) span {font-family:var(--mono);}
+.iv-details { margin-top:18px; padding:12px 0; border-top:1px solid var(--rule); }
+.iv-details summary { font-weight:500; cursor:pointer; color:var(--link); }
+.iv-details p, .iv-details .iv-small { margin-top:8px; }
+.iv-cards { display:grid; grid-template-columns:repeat(6,1fr); margin:14px 0; border:1px solid var(--rule); border-radius:var(--r-2); }
+.iv-metric { padding:var(--iv-pad); min-width:0; }
+.iv-cards .iv-metric + .iv-metric { border-left:1px solid var(--rule); }
+.iv-value { font-size:19px; font-weight:500; margin:3px 0; }
+.iv-facts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; margin:16px 0; }
+.iv-two { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.iv-facts > div { border-top:1px solid var(--rule); padding-top:10px; }
+.iv-editor { display:grid; grid-template-columns:1.15fr 1fr; align-items:start; gap:26px; margin:12px 0; }
+.iv-editor .iv-tools { margin-top:0; }
+.iv-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:end; gap:11px 16px; margin-bottom:12px; }
+.iv-fields label { display:block; color:var(--ink-2); font-size:12px; }
+.iv-fields input { display:block; width:100%; font:13px var(--mono); margin-top:4px; }
+.iv-panel { border:1px solid var(--rule); border-radius:var(--r-2); min-width:0; }
+.iv-live { background:var(--bg-2); padding:var(--iv-pad); }
+.iv-live .iv-metric { display:flex; align-items:center; flex-wrap:wrap; gap:4px 14px; padding:0; }
+.iv-live .iv-value { margin-left:auto; }
+.iv-live .iv-metric .iv-small:last-child { color:inherit; }
+.iv-block { padding:var(--iv-pad); border-top:1px solid var(--rule); }
+.iv-pair { display:flex; gap:12px; justify-content:space-between; padding:5px 0; }
+.iv-pair .num { white-space:nowrap; }
+.iv-block .iv-small { margin-top:6px; }
+.iv-block p { margin-top:6px; color:var(--neg); }
+.iv-years { white-space:nowrap; }
+@media(max-width:960px) {
+  .iv-cards {grid-template-columns:repeat(3,1fr)}
+  .iv-cards .iv-metric:nth-child(4) {border-left:none}
+  .iv-cards .iv-metric:nth-child(n+4) {border-top:1px solid var(--rule)}
+  .iv-facts {grid-template-columns:1fr; gap:14px}
+  .iv-editor {grid-template-columns:1fr}
+  .iv-mobile-sort {display:flex}
+}
+@media(max-width:760px){
+  body:has(.iv) .top {position:static}
+  body:has(.iv) .tabs {flex-wrap:nowrap;overflow-x:auto;max-width:100%}
+  body:has(.iv) .tab {font-size:12px;padding-inline:6px}
+  .iv {--iv-pad:10px}
+  .iv-tools input {width:100%}
+  .iv-tools select,.iv-tools .btn,.iv-fields input,.iv-tools input {min-height:40px}
+  .iv-tools input,.iv-fields input {font-size:16px}
+  .iv-footer {gap:5px 10px}
+  .iv-name, .iv-list th:first-child {position:sticky; left:0; z-index:1; min-width:100px; width:100px; background:var(--bg); box-shadow:1px 0 var(--rule)}
+  table.iv-list td, table.iv-list th button {padding:8px}
+  .iv-name .iv-small {max-width:98px; font-size:11px}
+  .iv-cards .iv-value {font-size:16px}
+  .iv-cards .iv-small {font-size:11px}
+  .iv-fields {gap:10px}
+  .iv-pair {font-size:12px; flex-wrap:wrap;gap:4px}
+}
+
+
+/* Keep all three valuations visible together on a narrow screen. */
+@media(max-width:660px){
+  table.iv-list,table.iv-list tbody {display:block}
+  table.iv-list thead {position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; visibility:hidden}
+  table.iv-list tbody tr.click {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); padding:6px; border-bottom:1px solid var(--rule-2)}
+  table.iv-list tbody tr.click:last-child {border-bottom:0}
+  table.iv-list tr.click td {border:0; position:static; min-width:0; width:auto; text-align:left; box-shadow:none; white-space:normal; padding:6px; overflow-wrap:anywhere}
+  table.iv-list td[data-label]::before {display:block; content:attr(data-label); font:11px var(--sans); color:var(--ink-3); padding-bottom:3px}
+  table.iv-list td.iv-name {grid-column:span 2; align-self:center}
+  table.iv-list td.iv-name .iv-small {max-width:none}
+  table.iv-list td.iv-name[data-label]::before,table.iv-list td[data-label="Assessment"]::before {display:none}
+  table.iv-list td[data-label="Assessment"] {grid-row:1;grid-column:3}
+  table.iv-market td[data-label="Quote"] {grid-row:1; grid-column:3}
+  table.iv-list td[data-label="Base peak"] .iv-small {font-family:var(--sans)}
+  table.iv-list tbody tr.click:focus-visible {outline-offset:-2px}
+  .iv-tools .iv-mobile-sort {width:100%}
+  .iv-tools .iv-mobile-sort select {flex:1}
+}
