@@ -1044,6 +1044,7 @@
     var analysisPath = function (mode) { return '#/analysis/' + mode + '/' + encodeURIComponent(c.ticker) + '/' + encodeURIComponent(a.id); };
     var left = h('div', null,
       h('div', {class:'ax-actions ax-links'},
+        h('a',{href:'#/mispricing/'+encodeURIComponent(c.ticker)+'/'+encodeURIComponent(a.id),text:'Mispricing analysis →'}),
         a.stage !== 'Approved' && h('a',{href:analysisPath('implied'),text:'Market-implied odds →'}),
         a.stage !== 'Approved' && h('a',{href:analysisPath('scenarios'),text:'Catalyst scenarios →'}),
         h('a',{href:analysisPath('readthrough'),text:'Scientific read-through →'})),
@@ -3773,6 +3774,11 @@
     companies: COMPANIES, data: BT.independent
   });
 
+  var mispricingView = window.createMispricingView({
+    h, mount, go, clickable, fmtM, fmtPrice, fmtDate, withLive, valuationOpts, hasEdits,
+    companies: COMPANIES, data: BT.independent
+  });
+
   // ---------- router ----------
   function route() {
     if (EMBEDDED && route.lastHash != null) seenScroll[routeKey(route.lastHash)] = window.scrollY;   // the view being left is still on screen here
@@ -3789,6 +3795,7 @@
         : parts[0] === 'opportunities' ? { href: location.hash, text: '← Scientific opportunities', tab: 'opportunities' }
         : parts[0] === 'analysis' ? { href: location.hash, text: '← Catalyst analysis', tab: 'analysis' }
         : parts[0] === 'independent' ? { href: location.hash, text: '← Independent valuation', tab: 'independent' }
+        : parts[0] === 'mispricing' ? { href: location.hash, text: '← Mispricing analysis', tab: 'mispricing' }
         : parts[0] === 'ai' ? { href: '#/ai', text: '← AI biotechs', tab: 'ai' }
         : parts[0] === 'price-check' ? { href: '#/price-check', text: '← Price check', tab: 'price-check' }
         : parts[0] === 'candidates' ? { href: '#/candidates', text: '← Candidates', tab: 'candidates' }
@@ -3809,6 +3816,7 @@
       case 'opportunities': opportunityView.view(parts[1]); break;
       case 'analysis': analysisView.view(parts[1], parts[2], parts[3]); break;
       case 'independent': independentView.view(parts[1], parts[2]); break;
+      case 'mispricing': mispricingView.view(parts[1], parts[2]); break;
       case 'candidates': viewCandidates(); break;
       case 'changes': viewChanges(); break;
       case 'all-changes': case 'weekly': viewAllChanges(); break;   // 'weekly' is the tab's address before it became one running list
@@ -3820,7 +3828,7 @@
     var back = EMBEDDED && arrived && !ownMove ? seenScroll[routeKey(location.hash)] : null;
     ownMove = false;
     if (back != null) window.scrollTo(0, back);
-    else if ((!keepScroll || (parts[0] === 'analysis' && arrived)) && !(parts[0] === 'company' && parts[2] && arrived)) window.scrollTo(0, 0);
+    else if ((!keepScroll || (['analysis','mispricing'].includes(parts[0]) && arrived)) && !(parts[0] === 'company' && parts[2] && arrived)) window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', route);
   // A plain link to a route (<a href="#/...">) would add a history entry in the frame: replace instead (see EMBEDDED). A click with a

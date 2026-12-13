@@ -1,0 +1,39 @@
+.mp label {display:block; font-size:12px; color:var(--ink-2); min-width:0}
+.mp > label {margin-top:12px}
+.mp label select,.mp label input {display:block;width:100%; min-width:0; text-overflow:ellipsis; background:var(--bg); color:var(--ink); padding:7px; border:1px solid var(--rule-2); border-radius:var(--r-2); margin-top:3px; font-size:13px}
+.mp select option {max-width:80vw}
+.mp button:disabled {opacity:.5;cursor:default}
+.mp-stats {display:grid; grid-template-columns:repeat(4,minmax(0,1fr));background:var(--bg-2);border-bottom:1px solid var(--rule);margin:10px 0}
+.mp-stats .iv-metric+.iv-metric {border-left:1px solid var(--rule)}
+.mp-explain p {margin-top:3px}
+.mp-controls {display:grid;grid-template-columns:minmax(0,1fr) 100px 100px 150px;align-items:end;gap:12px;margin:10px 0}
+.mp-key {display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:12px}
+.mp-key div {padding:3px 8px;border-radius:3px}
+.mp-low {background:color-mix(in srgb,var(--pos) 17%,var(--bg));color:var(--ink)}
+.mp-high {background:color-mix(in srgb,var(--neg) 15%,var(--bg));color:var(--ink)}
+.mp-mid {background:color-mix(in srgb,var(--gold) 28%,var(--bg));color:var(--ink)}
+.mp-map {width:100%;table-layout:fixed;border-spacing:3px}
+.mp-map th {font-size:12px;padding:4px;font-weight:500;color:var(--ink-2);background:var(--bg-2)}
+.mp-map th:first-child {width:100px}
+.mp-map td {padding:0}
+.mp-map button {display:block;width:100%;padding:7px 2px;border:0;cursor:pointer;border-radius:2px;min-height:32px}
+.mp-map button[aria-pressed=true] {box-shadow:inset 0 0 0 2px var(--ink);font-weight:500}
+.mp-map button:hover,.mp-map button:focus-visible {outline:2px solid var(--link);outline-offset:-2px}
+.mp-readout {font-weight:600;margin:6px 0}
+.mp .mp-results td:first-child {min-width:185px;max-width:340px;overflow-wrap:anywhere}
+.mp .mp-results td:not(:first-child) {white-space:nowrap}
+.mp .mp-results td:first-child a {font-weight:600}
+.mp-finance {margin:16px 0}
+@media(max-width:780px){
+  .mp-stats {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mp-stats .iv-value {font-size:16px}
+  .mp-controls {grid-template-columns:1fr 1fr 1.3fr;gap:6px}
+  .mp-controls label:first-child {grid-column:1/-1}
+  .mp-map {min-width:347px;border-spacing:2px}
+  .mp-map th:first-child {width:55px}
+  .mp-map button {font-size:11px;min-height:39px}
+  .mp-map th {font-size:10px;padding:4px 1px}
+  .mp-key {font-size:11px}
+  .mp-key div {padding:3px 4px}
+  .mp .iv-tools>.iv-small {margin:0}
+}

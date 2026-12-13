@@ -174,7 +174,7 @@ window.createAnalysisView = function (ui) {
           bar('Implied after costs',after.implied,'jade',fit(after))),
         div('ax-explain',text(fitNote(x)),num(x.min) && sub('Company value over 0–100% approval odds · '+money(x.min)+' to '+money(x.max)),
           x.decreasing && sub('On part of this curve, expected development costs rise faster than expected proceeds.'))),
-      div('ax-actions',jump(path('scenarios',r),'Test catalyst scenarios →'),jump(path('readthrough',r),'Review related drugs →'),
+      div('ax-actions',jump('#/mispricing/'+encodeURIComponent(r.c.ticker)+'/'+encodeURIComponent(r.a.id),'Test mispricing →'),jump(path('scenarios',r),'Test catalyst scenarios →'),jump(path('readthrough',r),'Review related drugs →'),
         more('See assumptions',text('The model holds all other indications fixed at '+fmtM(r.base.pipelineRNPV-r.v.rNPV)+' of rNPV, net cash at '+fmtM(r.base.netCash)+' and other assets at '+fmtM(r.base.otherAssets)+'.'),
           text('Peak sales '+fmtM(r.opts.overrides?.[r.a.id]?.peakSalesUSDm??r.a.peakSalesUSDm)+' · discount rate '+pct(r.base.discountRate*100)+' · '+(r.c.market.sharesDilutedM||r.c.market.sharesBasicM)+'M '+(r.c.market.sharesDilutedM?'diluted':'basic')+' shares.'),
           num(x.atZero)&&text('Company value at zero approval odds is '+money(x.atZero)+' per share. At 100% it is '+money(x.atHundred)+'.'),

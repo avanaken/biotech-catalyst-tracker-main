@@ -18,7 +18,8 @@ const files = ['index.html', ...['css', 'js', 'data'].flatMap((sub) => fs.readdi
 // what index.html loads: a missing file would publish a page that cannot start
 const need = ['index.html', 'css/styles.css', 'js/rnpv.js', 'js/pricecheck.js', 'js/charts.js', 'js/app.js', 'data/meta.js', 'data/companies.js', 'data/categories.js', 'data/value.js', 'data/changes.js', 'data/judgment.js', 'data/mechanisms.js', 'data/registry.js', 'data/targets.js', 'data/events.js', 'data/ai.js', 'data/candidates.js', 'data/opportunities.js', 'js/opportunities.js', 'js/opportunity-view.js',
   'js/implied.js', 'js/scenarios.js', 'js/readthrough.js', 'js/readthrough-news.js', 'js/analysis-view.js',
-  'css/independent.css', 'data/independent.js', 'js/independent.js', 'js/independent-view.js'];
+  'css/independent.css', 'data/independent.js', 'js/independent.js', 'js/independent-view.js',
+  'css/mispricing.css','js/mispricing.js','js/mispricing-view.js'];
 const missing = need.filter((f) => !files.includes(f));
 if (missing.length) {
   console.error(`build-site: missing ${missing.join(', ')} (run node scripts/build-data.mjs first)`);
