@@ -1166,6 +1166,344 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "builtAt": "2026-12-14T19:06:34.319Z",
+   "checked": [
+    "CABA",
+    "ORKA",
+    "ARWR",
+    "BEAM",
+    "CRMD",
+    "LEGN",
+    "CGEM",
+    "PRLD",
+    "RIGL",
+    "SNDX",
+    "IMMX",
+    "IMNM",
+    "NRIX",
+    "MESO",
+    "RXRX",
+    "DBVT",
+    "CYTK",
+    "COGT",
+    "AUTL",
+    "CRSP",
+    "DMRA",
+    "AGIO",
+    "ALLO",
+    "ALNY",
+    "AVZO",
+    "BBIO",
+    "BLSM",
+    "ZYME"
+   ],
+   "summary": "ASH weekend. The biggest change is a cut: Cabaletta paused its whole rese-cel programme after a patient died of ICANS in the registrational myositis trial, taking its value from $1.36 to $1.17 a share. Smaller rises came from data that met or partly met the bar on file: Oruka (ORKA-001 Week 52), Immix (NXC-201), Rigel (R289), Syndax (frontline revumenib) and CRISPR (zugo-cel).",
+   "totals": {
+    "companies": 6,
+    "assets": 7,
+    "up": 5,
+    "down": 1
+   },
+   "companies": [
+    {
+     "ticker": "CABA",
+     "name": "Cabaletta Bio, Inc.",
+     "perShareOld": 1.36,
+     "perShareNew": 1.17,
+     "deltaPerShare": -0.19,
+     "deltaPct": -14.1,
+     "pipelineOldM": 1.9,
+     "pipelineNewM": -40.6,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "rese-cel-myositis",
+       "drug": "rese-cel (resecabtagene autoleucel)",
+       "indication": "Dermatomyositis and antisynthetase syndrome in adults (juvenile dermatomyositis data to be filed with the adult BLA), refractory to standard care",
+       "rNPVOldM": 12.4,
+       "rNPVNewM": -15,
+       "deltaM": -27.4,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 55,
+         "new": 45
+        }
+       ],
+       "why": "Dosing paused across the RESET programme and all guidance withdrawn after a patient died of ICANS in RESET-Myositis; approval odds cut by the safety-signal rule: myositis 55% to 45%, systemic sclerosis-ILD 25% to 15%.",
+       "sources": [
+        {
+         "title": "Cabaletta Bio release: voluntary pause across the RESET clinical trial programme (2026-12-14)",
+         "url": "https://www.cabalettabio.com/news-media/press-releases/detail/157/cabaletta-bio-announces-voluntary-pause-across-the-reset"
+        }
+       ]
+      },
+      {
+       "id": "rese-cel-ssc-ild",
+       "drug": "rese-cel (resecabtagene autoleucel)",
+       "indication": "Systemic sclerosis with interstitial lung disease in adults",
+       "rNPVOldM": -10.5,
+       "rNPVNewM": -25.6,
+       "deltaM": -15.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 25,
+         "new": 15
+        }
+       ],
+       "why": "Dosing paused across the RESET programme and all guidance withdrawn after a patient died of ICANS in RESET-Myositis; approval odds cut by the safety-signal rule: myositis 55% to 45%, systemic sclerosis-ILD 25% to 15%.",
+       "sources": [
+        {
+         "title": "Cabaletta Bio release: voluntary pause across the RESET clinical trial programme (2026-12-14)",
+         "url": "https://www.cabalettabio.com/news-media/press-releases/detail/157/cabaletta-bio-announces-voluntary-pause-across-the-reset"
+        }
+       ]
+      }
+     ],
+     "why": "Dosing paused across the RESET programme and all guidance withdrawn after a patient died of ICANS in RESET-Myositis; approval odds cut by the safety-signal rule: myositis 55% to 45%, systemic sclerosis-ILD 25% to 15%.",
+     "sources": [
+      {
+       "title": "Cabaletta Bio release: voluntary pause across the RESET clinical trial programme (2026-12-14)",
+       "url": "https://www.cabalettabio.com/news-media/press-releases/detail/157/cabaletta-bio-announces-voluntary-pause-across-the-reset"
+      }
+     ]
+    },
+    {
+     "ticker": "ORKA",
+     "name": "Oruka Therapeutics, Inc.",
+     "perShareOld": 19.75,
+     "perShareNew": 20.9,
+     "deltaPerShare": 1.15,
+     "deltaPct": 5.8,
+     "pipelineOldM": 538.2,
+     "pipelineNewM": 639.4,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "orka-001-plaque-psoriasis",
+       "drug": "ORKA-001",
+       "indication": "Moderate-to-severe plaque psoriasis in adults",
+       "rNPVOldM": 503.2,
+       "rNPVNewM": 604.4,
+       "deltaM": 101.2,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 45,
+         "new": 52
+        }
+       ],
+       "why": "EVERLAST-A Week 52 cleared the bar on file (89% of undosed re-randomised responders kept PASI 100, all kept PASI 90); ORKA-001 approval odds 45% to 52% by the positive Phase 2 rule; Phase 3 start moved forward to Q1 2027.",
+       "sources": [
+        {
+         "title": "Oruka release: positive Week 52 results from EVERLAST-A, Phase 3 acceleration (GlobeNewswire via StockTitan, 2026-12-14)",
+         "url": "https://www.stocktitan.net/news/ORKA/oruka-therapeutics-announces-positive-week-52-results-from-everlast-56y6zod3n940.html"
+        }
+       ]
+      }
+     ],
+     "why": "EVERLAST-A Week 52 cleared the bar on file (89% of undosed re-randomised responders kept PASI 100, all kept PASI 90); ORKA-001 approval odds 45% to 52% by the positive Phase 2 rule; Phase 3 start moved forward to Q1 2027.",
+     "sources": [
+      {
+       "title": "Oruka release: positive Week 52 results from EVERLAST-A, Phase 3 acceleration (GlobeNewswire via StockTitan, 2026-12-14)",
+       "url": "https://www.stocktitan.net/news/ORKA/oruka-therapeutics-announces-positive-week-52-results-from-everlast-56y6zod3n940.html"
+      }
+     ]
+    },
+    {
+     "ticker": "IMMX",
+     "name": "Immix Biopharma Inc.",
+     "perShareOld": 6.66,
+     "perShareNew": 6.99,
+     "deltaPerShare": 0.34,
+     "deltaPct": 5.1,
+     "pipelineOldM": 265.7,
+     "pipelineNewM": 296.4,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "nxc-201-relapsed-refractory-al-amyloidosis",
+       "drug": "NXC-201",
+       "indication": "Relapsed/refractory AL amyloidosis (after prior anti-CD38 antibody and proteasome inhibitor)",
+       "rNPVOldM": 326.1,
+       "rNPVNewM": 356.8,
+       "deltaM": 30.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 68,
+         "new": 73
+        }
+       ],
+       "why": "NEXICART-2 interim at ASH: 89% complete responses, no grade 3 CRS or neurotoxicity; organ response not reported, so partly positive: approval odds 68% to 73%.",
+       "sources": [
+        {
+         "title": "Immix release: positive interim Phase 2 NXC-201 results at ASH 2026 (GlobeNewswire via StockTitan, 2026-12-14)",
+         "url": "https://www.stocktitan.net/news/IMMX/at-ash-2026-oral-presentation-immix-biopharma-reports-positive-spx0y3s9wqco.html"
+        }
+       ]
+      }
+     ],
+     "why": "NEXICART-2 interim at ASH: 89% complete responses, no grade 3 CRS or neurotoxicity; organ response not reported, so partly positive: approval odds 68% to 73%.",
+     "sources": [
+      {
+       "title": "Immix release: positive interim Phase 2 NXC-201 results at ASH 2026 (GlobeNewswire via StockTitan, 2026-12-14)",
+       "url": "https://www.stocktitan.net/news/IMMX/at-ash-2026-oral-presentation-immix-biopharma-reports-positive-spx0y3s9wqco.html"
+      }
+     ]
+    },
+    {
+     "ticker": "RIGL",
+     "name": "Rigel Pharmaceuticals, Inc.",
+     "perShareOld": 40.92,
+     "perShareNew": 42.25,
+     "deltaPerShare": 1.34,
+     "deltaPct": 3.3,
+     "pipelineOldM": 779.8,
+     "pipelineNewM": 808.3,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "r289-lower-risk-mds",
+       "drug": "R289 (R906289 monosodium)",
+       "indication": "Relapsed, refractory or resistant lower-risk myelodysplastic syndromes with transfusion dependence",
+       "rNPVOldM": 10,
+       "rNPVNewM": 38.5,
+       "deltaM": 28.5,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 10,
+         "new": 20
+        }
+       ],
+       "why": "R289 Phase 1b at ASH: 32% transfusion independence at the chosen 500 mg twice-daily dose, narrowly meeting the bar, clean safety not shown; approval odds 10% to 20%.",
+       "sources": [
+        {
+         "title": "Rigel release: updated R289 Phase 1b data in lower-risk MDS at ASH 2026 (2026-12-12)",
+         "url": "https://www.rigel.com/news-media/press-releases/detail/456/rigel-presents-updated-data-from-the-ongoing-phase-1b-study"
+        },
+        {
+         "title": "Rigel release: clinical development plans for R289 (2026-12-14)",
+         "url": "https://www.rigel.com/news-media/press-releases/detail/457/rigel-announces-clinical-development-plans-for-r289-in"
+        }
+       ]
+      }
+     ],
+     "why": "R289 Phase 1b at ASH: 32% transfusion independence at the chosen 500 mg twice-daily dose, narrowly meeting the bar, clean safety not shown; approval odds 10% to 20%.",
+     "sources": [
+      {
+       "title": "Rigel release: updated R289 Phase 1b data in lower-risk MDS at ASH 2026 (2026-12-12)",
+       "url": "https://www.rigel.com/news-media/press-releases/detail/456/rigel-presents-updated-data-from-the-ongoing-phase-1b-study"
+      },
+      {
+       "title": "Rigel release: clinical development plans for R289 (2026-12-14)",
+       "url": "https://www.rigel.com/news-media/press-releases/detail/457/rigel-announces-clinical-development-plans-for-r289-in"
+      }
+     ]
+    },
+    {
+     "ticker": "SNDX",
+     "name": "Syndax Pharmaceuticals Inc.",
+     "perShareOld": 22.47,
+     "perShareNew": 22.7,
+     "deltaPerShare": 0.23,
+     "deltaPct": 1,
+     "pipelineOldM": 2146.2,
+     "pipelineNewM": 2167.7,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "revumenib-frontline-aml",
+       "drug": "revumenib",
+       "indication": "Newly diagnosed NPM1-mutated or KMT2A-rearranged AML: with venetoclax/azacitidine (unfit patients, EVOLVE-2) and with intensive chemotherapy (NPM1m, REVEAL-ND)",
+       "rNPVOldM": -52.3,
+       "rNPVNewM": -30.8,
+       "deltaM": 21.5,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 45,
+         "new": 50
+        }
+       ],
+       "why": "ASH revumenib combination data in frontline AML were strong (CR 67% with venetoclax and azacitidine) but gave no Phase 3 timing, so partly positive: frontline approval odds 45% to 50%.",
+       "sources": [
+        {
+         "title": "Syndax release: Revuforj clinical and real-world data across the acute leukemia treatment continuum at ASH 2026 (GlobeNewswire via BioSpace, 2026-12-14)",
+         "url": "https://www.biospace.com/press-releases/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026"
+        }
+       ]
+      }
+     ],
+     "why": "ASH revumenib combination data in frontline AML were strong (CR 67% with venetoclax and azacitidine) but gave no Phase 3 timing, so partly positive: frontline approval odds 45% to 50%.",
+     "sources": [
+      {
+       "title": "Syndax release: Revuforj clinical and real-world data across the acute leukemia treatment continuum at ASH 2026 (GlobeNewswire via BioSpace, 2026-12-14)",
+       "url": "https://www.biospace.com/press-releases/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026"
+      }
+     ]
+    },
+    {
+     "ticker": "CRSP",
+     "name": "CRISPR Therapeutics AG",
+     "perShareOld": 36.81,
+     "perShareNew": 36.82,
+     "deltaPerShare": 0.01,
+     "deltaPct": 0,
+     "pipelineOldM": 1985.9,
+     "pipelineNewM": 1986.9,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "zugo-cel-large-b-cell-lymphoma",
+       "drug": "zugocabtagene geleucel (zugo-cel)",
+       "indication": "Relapsed or refractory large B-cell lymphoma and other B-cell malignancies",
+       "rNPVOldM": -27.6,
+       "rNPVNewM": -26.5,
+       "deltaM": 1.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 6,
+         "new": 11
+        }
+       ],
+       "why": "Zugo-cel ASH data in LBCL: CR 67% at the recommended dose cleared the efficacy bar, but grade 3 ICANS and CRS in 18% each missed the safety bar; approval odds 6% to 11%.",
+       "sources": [
+        {
+         "title": "CRISPR Therapeutics release: zugo-cel clinical data in relapsed or refractory LBCL at ASH 2026 (GlobeNewswire via StockTitan, 2026-12-13)",
+         "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-presents-clinical-data-for-zugocabtagene-jbkz4p2ks0h1.html"
+        }
+       ]
+      }
+     ],
+     "why": "Zugo-cel ASH data in LBCL: CR 67% at the recommended dose cleared the efficacy bar, but grade 3 ICANS and CRS in 18% each missed the safety bar; approval odds 6% to 11%.",
+     "sources": [
+      {
+       "title": "CRISPR Therapeutics release: zugo-cel clinical data in relapsed or refractory LBCL at ASH 2026 (GlobeNewswire via StockTitan, 2026-12-13)",
+       "url": "https://www.stocktitan.net/news/CRSP/crispr-therapeutics-presents-clinical-data-for-zugocabtagene-jbkz4p2ks0h1.html"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
