@@ -1,0 +1,756 @@
+{
+ "ticker": "MNPR",
+ "name": "Monopar Therapeutics Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Wilmette, Illinois",
+ "website": "https://www.monopartx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. Monopar's EDGAR file since 1 Jan 2025 (read 14 Dec 2026) holds no merger proxy, tender-offer schedule or Form 425; the only Schedule 13D activity is the exit filing of Tactic Pharma, the founders' vehicle, which distributed its shares to its members on 28 Jan 2026 after selling 550,229 shares back to the company in September 2025. Alexion (AstraZeneca Rare Disease) licensed ALXN1840 to Monopar in October 2024, holds 522,667 shares, about 7.8% of the common stock (about 6.1% of the 8.62M basic count used here, which includes pre-funded warrants) and has a right of first negotiation on any sublicence of the drug. No report of a takeover approach was found.",
+ "profile": "clinical_stage",
+ "oneLiner": "Monopar has filed in the US for ALXN1840 (tiomolibdate choline), a once-daily oral copper-binding drug for Wilson disease that AstraZeneca's Alexion stopped in 2023 and licensed to Monopar in 2024: the rolling NDA was completed on 10 Dec 2026 and awaits the FDA's filing decision.",
+ "whyOnList": "Researched on request on 14 Dec 2026, picked from the companies with only a quick model whose case might hold after costs (low spending against cash, a value resting on one drug that can be checked). At $78.84 the market cap is $679.6M on 8.62M shares including pre-funded warrants, about $550M above cash of $129.4M, for one filed drug in a rare disease treated today with cheap generic chelators and zinc. The model values ALXN1840 at $18M and the shares at $16.21 (-79% against the price), or $6.92 after overhead, pre-launch cost, the weighted launch loss and a $35M raise, so the price already assumes about $1.5B of peak sales against the $120M modelled, or about $830M if approval were certain. The next 12 months turn on the FDA's filing decision (about 8 Feb 2027 on the usual 60-day clock), the review type and whether the agency accepts a copper-mobilisation endpoint from one Phase 3 trial.",
+ "therapeuticAreas": [
+  "Rare disease",
+  "Hepatology",
+  "Neurology"
+ ],
+ "market": {
+  "price": 78.84,
+  "priceDate": "2026-12-11",
+  "marketCapUSDm": 679.6,
+  "sharesBasicM": 8.62,
+  "sharesDilutedM": 9.11,
+  "sharesNote": "Basic: 6,776,773 common shares at 31 Oct 2026 (10-Q cover; a Form 4 filed 3 Dec 2026 shows a director exercising 8,400 options on 1 Dec 2026, already in the diluted count; no offering or at-the-market sale in the SEC's filing list to 14 Dec 2026) plus 1,843,303 pre-funded warrants at $0.001 that never expire (882,761 from the December 2024 private placement, 960,542 from the September 2025 offering), which the company already counts in its weighted basic shares = 8,620,076; $78.84 x 8.62M = $679.6M. Diluted adds 128,652 unvested restricted stock units and options by the treasury method: 720,954 options at a weighted average exercise price of $43.94 at 30 Sep 2026 (10-Q). Using that one average would understate dilution, because 143,993 options priced above $75 pull it up. The 10-Q gives the options by price range but not the average price within each range; at the midpoints of the two ranges above $75 ($87.50 for 57,293 and $112.50 for 86,700, about $14.8M of exercise money) the 576,961 options below $75 carry about $16.9M, a weighted price of about $29.31 (consistent with the $28.55 average of the 441,295 exercisable options). At $78.84 they add 576,961 - $16.9M / $78.84 = about 362,000 net shares (my arithmetic). Diluted = 8,620,076 + 128,652 + 362,454 = about 9.11M. The bounds from the range edges are 8.99M to 9.17M. At the mean analyst target of $127.85 every option is in the money: 720,954 - $31.68M / $127.85 = about 473,000 net, about 9.22M diluted. The option counts are at 30 Sep 2026 and the common count at 31 Oct 2026, so up to 14,153 shares issued in October on exercises may be counted twice. No other warrants, performance units, convertibles or share purchase plan (10-Q notes; EDGAR full-text search). Not counted: about 865,000 shares available under the 2026 Stock Incentive Plan.",
+  "cashUSDm": 129.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported at 30 Sep 2026 (10-Q): cash and cash equivalents $52.6M (of which commercial paper $49.0M and money market funds $3.5M) plus held-to-maturity investments of $76.8M at amortised cost (Treasuries $21.4M, commercial paper $55.4M; fair value $76.75M) = $129.4M, the company's own figure. No restricted cash. No financing, large receipt or large payment after the balance-sheet date (the 10-Q's subsequent-events note is empty; no offering or at-the-market sale in the EDGAR list to 14 Dec 2026), so no pro forma adjustment. About $5M will have been spent from 30 Sep to the 11 Dec 2026 price date at the third-quarter rate of operating cash use, which the model does not deduct (the treatment used in the other records).",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, royalty financing, convertible or contingent consideration on the 30 Sep 2026 balance sheet; total liabilities were $3.18M (payables, accruals and $0.36M of operating leases, which the tracker leaves out of debt). Owed but not on the balance sheet and not yet due: to Alexion up to $94.0M of regulatory and sales milestones (amounts per event not disclosed), tiered royalties of 10% to 20% of net sales and 35% to 45% of any sublicence income; to an earlier owner a single-digit-million milestone on European approval and a single-digit royalty on European sales; to XOMA up to $14.925M of milestones on MNPR-101, the first on dosing in a Phase 2 trial. The Alexion approval and first sales milestones are counted, weighted by hand at about 60%, in ALXN1840's remaining cost; the royalties are taken off its margin.",
+  "quarterlyOpexUSDm": 7.5,
+  "runwayGuidance": "Q3 2026 release and 10-Q (12 Nov 2026): cash, equivalents and investments of $129.4M are expected to fund operations through at least 31 Mar 2028, extended from at least 31 Dec 2027 in the three earlier 2026 releases; the funds are to cover ALXN1840's regulatory and potential commercial activities, MNPR-101 and internal research. The 10 Dec 2026 8-K adds that changes in plans or milestone timing could shorten the runway. Operating cash use was $12.9M in the nine months to 30 Sep 2026 ($6.2M in Q3) and $12.2M in 2025. No dollar guidance for spending; the 10-K says research and administrative costs will rise and that the company is hiring in regulatory, clinical, commercial and other functions.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 127.85,
+  "analystRatingSummary": "13 analysts (S&P Global data on stockanalysis.com, updated 13 Dec 2026): 9 Strong Buy and 4 Buy; mean target $127.85, median $130, range $100 to $145. Latest named targets: Leerink Partners $145 (13 Dec 2026), BTIG $133 (11 Dec), JonesTrading $130 (10 Dec), Morgan Stanley $133 (16 Nov), Barclays $145, H.C. Wainwright $125 and Chardan $100 (13 Nov), Cantor Fitzgerald $119 (12 Nov). Other aggregators show lower means (Benzinga $121.17 from six ratings in August 2026; TipRanks $109.91, undated); both were seen only in a search summary."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Priority review voucher: ALXN1840 received Rare Pediatric Disease designation on 30 Jun 2026, and the company says the designation may bring a voucher at approval (10-Q and the 30 Jun 2026 release); the Consolidated Appropriations Act signed 3 Feb 2026 revived the voucher programme, and the authority to award vouchers ends on 30 Sep 2029 (21 USC 360ff(b)(5)); vouchers sold for $150M to $200M in 2024 to 2026 (law-firm summaries). The company has not said that this application qualifies or that it asked for priority review. The law (21 USC 360ff(a)(4)) requires that the FDA deem the application eligible for priority review and that it rely on clinical data from studies of a paediatric population; neither is known here: FoCus enrolled patients from age 12, the number under 18 is not public, and the paediatric Phase 3 was terminated before its endpoint was collected. The statute also says the application must not seek approval for an adult indication, but that is not read here as ruling a voucher out: the FDA has awarded a voucher for a drug indicated for adults and children with the same disease (Kebilidi, Federal Register notice of 2 Dec 2024, seen in a search summary only). The licence does not say whether Alexion shares in a voucher sale (35% to 45% of sublicence income is the only sharing term disclosed). What if: sold for $150M with nothing to Alexion, about $57M after tax at the 55% approval odds, discounted from early 2028, it would add about $6.26 a share (model value $22.47); it is a possibility with two open conditions, not a weighted asset. Tax: federal losses of about $22.6M and state losses of about $22.6M, federal research credits of $2.9M and state credits of $0.2M at 31 Dec 2025, fully reserved, with no study of ownership-change limits (10-K); the tracker taxes all profit at 21% and does not value tax losses, so this is unvalued upside. Not valued for lack of data: MNPR-101 (an anti-uPAR antibody labelled with zirconium-89 for imaging and lutetium-177 or actinium-225 for therapy; two 12-patient Phase 1 trials in Australia with no results and an actinium version not yet in people), whose cost is carried in the spending. Interest income (about $5M a year today) is not counted. No royalty interests, listed stakes or partner payments: the company has no out-licence or collaboration.",
+ "thesis": {
+  "bull": [
+   "A randomized, rater-blinded Phase 3 (FoCus, 214 patients, 48 weeks) against standard care met its primary endpoint in both cohorts with p<0.0001: copper mobilisation was about three times that on standard care (pooled least-squares difference 2.18 umol/L).",
+   "The NDA is complete (10 Dec 2026) with Fast Track and orphan designation, a safety database of 297 patients and 793 patient-years (median 2.6 years, up to 8.4), and no competing new-mechanism drug in Phase 3 or filed: Ultragenyx ended its gene therapy UX701 in November 2026 and Vivet's VTX-801 has not reported since 2024.",
+   "Once-daily dosing against two to four daily doses of trientine or penicillamine; in patients with neurologic symptoms, clinically meaningful worsening was 9% against 25% on standard care (p=0.038) and global impression improved more often (47% against 19%, p=0.003), and a related salt (ammonium tetrathiomolybdate) caused less neurologic deterioration than trientine in a 48-patient randomized trial.",
+   "Unmet need on today's drugs: among FoCus patients treated for more than a year, 31% still had urinary copper above the guideline range, and about a third of patients are reported to have side effects on penicillamine.",
+   "Funded to at least 31 Mar 2028 with $129.4M and no debt; the drug is an orphan-only oral product, which as the 2025 law reads is excluded from Medicare negotiation and, by one law-firm summary, may be exempt from the 2026 pharmaceutical tariffs (that depends on where it is made, which is not disclosed), with method and formulation patents to 2038 and orphan exclusivity to about 2034."
+  ],
+  "bear": [
+   "Alexion, which paid about $855M for Wilson Therapeutics in 2018, stopped the drug in 2023 after Phase 2 mechanistic trials failed to show a net negative copper balance and after discussions with regulators, then licensed it for $4M of cash and $4.6M of stock. Monopar's reanalysis of the 9-patient balance study claims the opposite, and an Alexion-funded PET study found no increase in biliary copper excretion.",
+   "The approval rests on one trial and a novel endpoint: directly measured non-ceruloplasmin-bound copper rises as the drug binds copper into a complex with albumin, so a larger number is the effect claimed, not a sign of better control. No FDA agreement on the endpoint, on one trial being enough or on the review type has been disclosed, and the 10-K says the FDA could require further studies.",
+   "Liver enzyme rises were the most common side effect (ALT increased in 19 of 104 against 1 of 56 on standard care in cohort 1), serious adverse events were more frequent on drug in 48 weeks (18 of 137 against 6 of 70) and two patients on the drug died in that period against none on standard care, causes not given in the registry. The neurologic analyses are company subgroups whose stated sizes do not agree (112 patients at AAN, 207 at EAN).",
+   "The market is small and cheap: about 5,000 US patients are treated, mostly on generics, and the last branded entrant, Cuvrior, reached only 13 Medicare Part D beneficiaries ($1.6M of gross spend) in its second year. The whole US Wilson market shown in Medicare and Medicaid data was about $28M of gross spend in 2024.",
+   "No composition-of-matter patent: the US patents cover methods of treatment, dosing, manufacturing and formulations, earliest expiry 2038, and the paediatric Phase 3, the FoCus extension and the early access programme were all ended by the former sponsor. The NDA slipped from early 2026 to December 2026.",
+   "The company has never sold a drug and owes Alexion up to 20% of sales plus up to $94.0M of milestones; short interest was about 26% of the float on 14 Dec 2026."
+  ],
+  "keyDebate": "Is ALXN1840 a niche orphan drug for the third or so of treated patients whom generics fail or harm (about $120M of peak sales at a net price near $150,000 a year), or a new standard of care that most of the 5,000 treated US patients move to at a branded orphan price ($425M to more than $900M in the published estimates)? The model takes the first answer; at the 55% approval odds used here the share price needs about $1.5B of peak sales against the $120M modelled, or about $830M if approval were certain."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Dec 2026 to Q1 2027 (registry estimate; not guided)",
+   "certainty": "estimated",
+   "event": "MNPR-101-Zr imaging and dosimetry trial (NCT06337084, about 12 patients, Australia) reaches its estimated completion; the company has given no date for data",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Tumour uptake and organ dosimetry figures published for named cancer types, with uptake high enough to support the lutetium and actinium versions.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06337084"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Jan 2027 primary completion; data H1 2027 at the earliest (registry estimate; not guided)",
+   "certainty": "estimated",
+   "event": "MNPR-101-Lu Phase 1a dose escalation (NCT06617169, about 12 patients) reaches its estimated primary completion; the registry has listed it as active, not recruiting since September 2026",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Dose escalation completed through 1,920 MBq or more without dose-limiting blood or liver toxicity, with any confirmed responses by RECIST.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06617169"
+  },
+  {
+   "date": "2027-02-08",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "About 8 Feb 2027 (estimated: 60 days after the 10 Dec 2026 submission)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the ALXN1840 NDA: acceptance or refusal to file, standard or priority review, goal date and whether an advisory committee is planned",
+   "assetId": "alxn1840-wilson-disease",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Accepted for review with a goal date disclosed; priority review (a goal date about August 2027) would bring the launch about half a year forward; no advisory committee planned.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926039299/ex_1056184.htm"
+  },
+  {
+   "date": "2027-03-26",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Mar 2027 (estimated from the 27 Mar 2026 filing)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the 10-K: review status, launch plans and cash runway",
+   "assetId": "alxn1840-wilson-disease",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Goal date and review type confirmed, a launch budget or field-force size given, and cash guidance extended beyond March 2028 or a partner named for markets outside the US.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926010030/ex_937864.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; the company gives no date)",
+   "certainty": "estimated",
+   "event": "MNPR-101-Ac, the actinium-225 version, enters the clinic (the company plans to take it into the clinic; no date or trial registered)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A registered first-in-human trial with the first patient dosed, without a rise in the yearly cost beyond the spending assumed here.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926036385/ex_1043550.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Late 2027 to mid-2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise, borrowing or a partnership outside the US around the FDA decision (cash is guided through at least 31 Mar 2028; the model's cash schedule is about $32M short by early 2030 if the drug is approved)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Money raised after approval rather than before it, or an ex-US partner paying up front (Alexion takes 35% to 45% of sublicence income).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926036384/mnpr20260930_10q.htm"
+  },
+  {
+   "date": "2027-12-08",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "About Aug 2027 on a priority review or about Dec 2027 on a standard one (estimated; no goal date disclosed)",
+   "certainty": "estimated",
+   "event": "FDA decision on ALXN1840 in Wilson disease (the odds shown are for approval on this first review; approval at any time is modelled at 55%); a priority review voucher could be awarded with an approval if the application qualifies",
+   "assetId": "alxn1840-wilson-disease",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Approval for Wilson disease in patients aged 12 and over, both new and already treated, with liver-enzyme monitoring in the label but no boxed warning, and no requirement for a further trial before approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926039299/ex_1056184.htm"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Q1 2028 (estimated, after a December 2027 approval)",
+   "certainty": "estimated",
+   "event": "US launch and first sales of ALXN1840; Alexion's approval milestone falls due (amount not disclosed; $20M assumed)",
+   "assetId": "alxn1840-wilson-disease",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A list price near or above Cuvrior's, coverage by the large US pharmacy benefit managers with at most a step through one generic, and a few hundred patients started in the first year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926036384/mnpr20260930_10q.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "alxn1840-wilson-disease",
+   "drug": "ALXN1840 (tiomolibdate choline)",
+   "brand": "none yet",
+   "codes": "ALXN1840, WTX101, bis-choline tetrathiomolybdate (TMC)",
+   "indication": "Wilson disease in patients aged 12 and over, newly diagnosed or already treated (the FoCus population)",
+   "modality": "small molecule",
+   "target": "Copper (tetrathiomolybdate copper binder)",
+   "mechanism": "An oral tablet taken once a day. Tetrathiomolybdate binds free copper tightly and forms a stable complex with copper and albumin in the blood, so the copper is no longer toxic and is cleared in the faeces; the company calls it an albumin tripartite complex activator. Today's drugs either chelate copper for excretion in urine (penicillamine, trientine) or block its uptake from the gut (zinc).",
+   "stage": "Filed",
+   "stageDetail": "The rolling NDA started on 22 Jul 2026 with the FDA's authorisation and was completed on 10 Dec 2026 (8-K); it is subject to the FDA's acceptance for filing, which on the usual 60-day clock falls about 8 Feb 2027 (my arithmetic). The company has disclosed no acceptance, review type, goal date, pre-NDA meeting outcome or agreement on the endpoint. It rests on one completed Phase 3 (FoCus, run by Wilson Therapeutics and Alexion, 2018 to 2023), three Phase 2 trials and nine Phase 1 studies, with a safety database of 297 patients and 793 patient-years. The guided filing date slipped from early 2026 (August and November 2025 releases) to mid-2026 (March 2026) to December 2026. No filing outside the US is planned or disclosed.",
+   "designations": "US orphan drug (date not found; before the January 2013 EU designation, by the EMA page) and Fast Track (reported December 2017, confirmed in the 10-K); Rare Pediatric Disease designation granted 30 Jun 2026; EU orphan designation EU/3/12/1089 (2013, transferred to Monopar in October 2025). No breakthrough designation.",
+   "rights": "Exclusive worldwide licence from Alexion, AstraZeneca Rare Disease, signed 23 Oct 2024: paid with $4.0M of cash and 387,329 shares (plus 157,188 anti-dilution shares, now settled). Owed: up to $94.0M of regulatory approval and sales milestones (amounts per event not disclosed), tiered royalties of 10% to 20% of net sales, and 35% to 45% of any sublicence income; Alexion has a right of first negotiation on sublicences. An earlier owner is owed a single-digit-million milestone on European approval and a single-digit royalty on European sales. Monopar may end the licence on 90 days' notice. Manufacturing is by contract manufacturers.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "Sold by Monopar in the US (about 83% of the peak sales modelled, $100M of $120M): a small molecule costs little to make (about 7% of sales, my estimate); the royalty to Alexion takes about 12 points (the 10% to 20% tiers are not disclosed by sales band; at $100M of US sales I assume mostly the lower tiers); a specialist launch to hepatologists and neurologists with a patient hub, market access and medical affairs costs about $32M a year at this size (my estimate; the company has hired a chief commercial officer, heads of sales, marketing and market access and a head of medical affairs); and corporate overhead costs about $15M a year, which the first draft left out and which nothing else in the model charges after 2030.1, when the spending block ends. 100 - 7 - 12 - 32 - 15 = 34% in the US. Outside the US (about 17%, $20M) no plan or partner exists; I assume a partner paying about 15% of sales, of which Alexion takes about 40% as sublicence income, and the earlier owner's single-digit European royalty, leaving Monopar about 8% of end-market sales. (34 + 1.6) / 120 = 30%; range 22% to 38%. This is below the 60% to 70% the tracker uses for an owned rare-disease drug (BBIO's ribitol 62%, PRAX's relutrigine 65%) and below Denali's 46.75% for Avlayah in the US, because the royalty to Alexion is large and the fixed cost of a sales team and a company weighs on a drug of this size; the tracker's small owned lines sit at 30% to 40% (Prime Medicine's two lines). At the top royalty tier throughout the margin would be about 23% (model value $14.95). The launch loss the engine's stepped margin cannot show (it never goes below zero) is charged in the spending block; Alexion's approval and sales milestones are in the remaining cost, not the margin.",
+   "peakSalesUSDm": 120,
+   "peakSalesBasis": "My estimate, built from patients, not from consensus. US: the company estimates about 10,000 people with Wilson disease and about 5,000 diagnosed and treated (10-K); Eton, which sells zinc acetate, estimated fewer than 5,000 treated when it bought Galzin, and this tracker's Prime Medicine record cites a US claims study of about 7,100 diagnosed. A claims study with Alexion staff among its authors found that 360 of 2,115 prevalent US patients had ever filled a reimbursed Wilson prescription (Hedera and others, Advances in Therapy 2026; a claims database can miss pharmacy coverage), which points below 5,000 treated, so 5,000 is the top of the evidence: I hold it flat and assume no growth. About 40% of them need something better: 31% of FoCus patients treated for more than a year had urinary copper above the guideline range (AASLD 2026), and a treating physician told the Senate in 2016 that about a third of patients have side effects on penicillamine; 40% gives about 2,000 patients. I assume ALXN1840 takes 35% of those (about 700) and 4% of the 3,000 who are stable (about 120), about 820 patients at peak, on drug for about 85% of the year after dose interruptions for liver enzymes and stopping (5 of 137 stopped for side effects in the first 48 weeks of FoCus, 11 of 178 in the extension): about 700 patient-years. Price: about $145,000 to $150,000 a year net, my assumption. Medicare Part D paid about $120,000 per Cuvrior beneficiary in 2024 on about 6.6 claims each, which at monthly fills is about $218,000 a year (my inference; a claim may be longer than a month); Syprine and Cuprimine cost Medicare about $210,000 to $222,000 per beneficiary (in 2022 and 2020, about 12 beneficiaries each); generic trientine and penicillamine about $36,000 and $41,000; the Prime Medicine record cites US pharmacy costs of about $189,000 a year for trientine and $253,000 for penicillamine in adherent patients. A new-mechanism orphan drug could list near the branded chelators, but payers will step through generics and a young population puts much of the volume in Medicaid, so I take about a third off a list near $220,000. About 700 x $145,000 to $150,000 = about $100M. Outside the US: about 8,000 diagnosed in Europe (the Prime Medicine record's figure, from a French national study; country prevalence of 3.5 to 22 per million in a 2025 review) and about 3,000 in Japan (a ministry figure seen only in a search excerpt); with no filing planned and no partner, I assume a partner reaches about 3% of Europe and 3% of Japan, about 330 patients, at about $60,000 = $20M. Total $120M. What comparable drugs sell is the check: Cuvrior, a branded trientine launched in April 2023, had $1.6M of Medicare Part D and $1.7M of Medicaid gross spend in 2024 (13 Part D beneficiaries); Galzin had about 300 active patients a year after its 2025 relaunch; and the whole of Wilson disease drug spend in Medicare Part D and Medicaid was about $28M in 2024 (some penicillamine is for other uses; commercial insurance is not in these figures). At $120M ALXN1840 alone would be several times the Medicare and Medicaid spend on Wilson drugs, which already assumes a real difference from Cuvrior: a new mechanism, once-daily dosing and a positive randomized trial against standard care. Range: about $60M (Cuvrior-like uptake, about 400 patients at $150,000) to about $300M (a quarter of treated US patients at $200,000 net). Published figures are higher: H.C. Wainwright $425M of peak sales in 2033 (January 2025); Lake Street more than $900M of US sales in 2033 on 5,000 US patients (September 2025), which needs almost every treated patient on drug at about $180,000; JonesTrading a US and EU5 market of more than $2.5B with about $500M of adjusted peak sales at 25% penetration and 70% odds (October 2025). They differ from mine mainly in assuming that most stable patients on cheap generics switch and that the drug sells at a full orphan price; the Cuvrior and Galzin records argue against both.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.1,
+   "yearsToPeak": 6,
+   "loeYear": 2038,
+   "loeBasis": "Timeline: NDA completed 10 Dec 2026; filing decision about 8 Feb 2027 (60 days, the FDA's usual practice); for a new molecular entity the goal is 10 months after the 60-day filing date on a standard review, about 8 Dec 2027, or 6 months on a priority review, about 8 Aug 2027 (my arithmetic; the company has not said whether it asked for priority review, and the FDA has agreed no date). I take a standard review and a launch early in 2028 (2028.1); a priority review would bring it to about 2027.7 (model value $16.66). Exclusivity: the US patents (6 granted, 7 published applications, 1 pending) cover methods of treatment and dosing, manufacturing of tetrathiomolybdate and drug product formulations, with the earliest expiry expected in 2038 (10-K); one family member, US 12,233,088, has an estimated adjusted expiry of April 2039 (Google Patents, not a legal conclusion). There is no composition-of-matter patent on the molecule, which dates from the Wilson Therapeutics era. Regulatory exclusivity, by general law and not a company statement: five years as a new chemical entity (to about December 2032; a generic may challenge the patents from the fourth year) and seven years of orphan exclusivity for Wilson disease (to about December 2034), which blocks a generic for this use whatever happens to the patents. Without a composition patent a generic maker can design around formulation and manufacturing patents, but not around a method-of-treatment patent for the drug's only use, so the patents are weaker than a compound patent and stronger than formulation patents alone. I take 2038, the earliest patent expiry; the floor is the end of orphan exclusivity in about December 2034 (loss of exclusivity in 2035 gives $14.60 a share), and two years shorter (2036) gives $15.20. Tetrathiomolybdate was studied in Wilson disease for decades, so the method patents can be challenged from the fourth year after approval, though a drug of this size draws few challengers; the second check's own figure is 2037 (range 2035 to 2040). Medicare negotiation: a pill can be selected seven years after approval (about 2034) with the negotiated price from about the ninth year (about 2036 to 2037), before 2038; but under the 2025 law a drug approved only for orphan uses is excluded, so I assume no negotiated price while Wilson disease is its only use. EU orphan market exclusivity would run ten years from an EU approval that is not yet planned.",
+   "remainingDevCostUSDm": 33,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for a filed application is about 90% (the tracker's rules: Filed is set when the filing is submitted, as here). Adjustments, my judgment: down 15 points because approval rests on one Phase 3 with a novel copper endpoint (directly measured non-ceruloplasmin-bound copper, which rises as the drug binds copper into its albumin complex), clinical scales were secondary with no p-values posted, and no FDA agreement on the endpoint, on one trial being sufficient or on the review type has been disclosed; the 10-K says the FDA could require further studies. Down 10 because the former owner stopped the programme in 2023 after Phase 2 mechanistic trials failed to show a net negative copper balance and after discussions with regulators; Monopar's 2026 paper on the same 9-patient balance study reports a significant fall in copper balance, and an Alexion-funded PET study found the drug cut gut copper uptake but did not raise biliary excretion, so the FDA must decide between two readings of the same data. Down 5 for safety: ALT rises in 19 of 104 against 1 of 56 in cohort 1, serious adverse events in 18 of 137 against 6 of 70 over 48 weeks, two deaths on drug against none on standard care (causes not posted), and in Phase 2 reversible liver-enzyme rises in 39% of patients on 30 mg or more and one case of agranulocytosis. Down 5 because this is the company's first NDA, acceptance is still pending, the filing slipped twice (early 2026 to mid-2026 to December 2026), manufacturing moved from Alexion to contract manufacturers, and the paediatric Phase 3, the FoCus extension and the early access programme were ended by the former sponsor, which leaves gaps in long-term controlled data. Down 3 because the package leans on sites outside the US: of FoCus's 56 sites, 6 were in the US, 8 in Japan, 5 in Russia and 4 in Turkey (registry). Up 5: a randomized trial against active standard care with p<0.0001 in both cohorts; Fast Track and orphan status and an FDA-authorised rolling submission; a large safety database (297 patients, 793 patient-years) with drug-related serious adverse events of 4.9% in the pooled analysis and no treatment-related deaths by the company's count; Wilson disease drugs have been approved on copper measures before (Cuvrior on a 53-patient non-inferiority trial of non-ceruloplasmin-bound copper); and the related ammonium salt caused less neurologic deterioration than trientine in a 48-patient randomized trial. Net: 90 - 15 - 10 - 5 - 5 - 3 + 5 = 57%, set at 55% as the cautious side. Against peers with contested filings in the tracker: uniQure's AMT-130 at 58% (external control, missed 48-month endpoint, FDA argued for a randomized trial), Larimar's nomlabofusp at 50% (novel surrogate, open label, anaphylaxis), MoonLake's sonelokimab in hidradenitis suppurativa at 65% and Agios's mitapivat in sickle cell at 75% (a missed co-primary but a confirmatory trial agreed with the FDA and priority review). ALXN1840 sits above Larimar because FoCus was randomized against active treatment, just below uniQure, and below MoonLake and Agios because nothing about the FDA's view has been disclosed and the former owner walked away after talking to regulators. Next catalyst: acceptance for filing at 85% (refusal to file is uncommon but this is a first filing by a small company of a package another sponsor abandoned), which with 55% overall implies about 65% approval once accepted; approval on the first review is put at 50% in the catalyst list. Any further trial the FDA might require (for example a controlled study with a clinical endpoint) is counted in these odds, not in the cost.",
+   "keyTrial": "FoCus (WTX101-301, NCT03403205): randomized 2:1, rater-blinded Phase 3 of ALXN1840 (15 mg every other day titrated to as much as 60 mg a day) against standard care (penicillamine, trientine, zinc or a combination) for 48 weeks in 214 patients aged 12 and over at 56 sites; cohort 1 had been on standard care for more than 28 days (161 patients), cohort 2 was untreated or newly treated (53); optional extension up to 60 months, stopped by the sponsor. Primary endpoint: daily mean area under the effect curve of directly measured non-ceruloplasmin-bound copper over weeks 0 to 48. Supporting: Phase 2 WTX101-201 (28 patients dosed, newly diagnosed adults, 24 weeks; Lancet Gastroenterol Hepatol 2017), Phase 2 liver-biopsy study (NCT04422431, 31 patients) and Phase 2 copper-balance study (NCT04573309, 9 patients; Hepatology Communications 2026); the paediatric Phase 3 (NCT05047523, 40 patients, ages 3 to 17) was terminated before its endpoint was collected.",
+   "efficacy": "Primary endpoint (registry, least-squares means): cohort 1 2.50 on drug (n=104) against 0.87 on standard care (n=56), difference 1.64 (95% CI 1.14 to 2.13), p<0.0001; cohort 2 4.76 (n=33) against 0.96 (n=14), difference 3.79 (2.65 to 4.94), p<0.0001; the company's pooled difference is 2.18 umol/L. Secondary endpoints at week 48 (registry, no p-values): UWDRS Part III (neurologic) change -2.24 against -1.59 in cohort 1 and -2.06 against +1.55 in cohort 2; CGI-I 3.4 against 3.8 and 3.1 against 3.2. Company analyses: in patients with neurologic symptoms at baseline (77 on drug, 35 on standard care) clinically meaningful worsening 9% against 25% (p=0.038), CGI-S improvement 61% against 17% (p=0.008), CGI-I improvement 47% against 19% (p=0.003) (AAN 2026); in patients with an incomplete response or intolerance, neurologic improvement 45% against 20% and worsening 5% against 17% (10-K); EAN 2026 reported UWDRS III improvement significant on drug (p=0.006) and not on standard care in a subgroup stated as 207 patients. Liver biopsy study (29 treated patients, 24 paired biopsies): histology measures (necrosis, steatosis, ballooning, lobular and portal inflammation) stable or improved in 71% to 96% at week 48, fibrosis stage in 67%, no statistically significant change in hepatic copper. Copper balance study: mean daily balance fell 0.37 mg on 15 mg (p=0.005), cumulative -6.08 mg over 21 days. Phase 2 in newly diagnosed adults: 71% treatment success at week 24.",
+   "safety": "FoCus, first 48 weeks: adverse events in 89 of 104 (cohort 1, drug) against 41 of 56 (standard care) and 30 of 33 against 12 of 14 (cohort 2); serious adverse events 14 of 104 and 4 of 33 on drug against 6 of 56 and 0 of 14; one death in each drug arm, none on standard care (causality not posted); ALT increased 19 of 104 against 1 of 56 in cohort 1; 5 stopped for adverse events on drug, none on standard care. Extension (all on drug): serious adverse events in 39 of 178 across the four groups and one further death. Pooled long-term data (266 patients, median 2.58 years): drug-related serious adverse events 4.9%, neurologic serious adverse events below 1%, no treatment-related deaths (company, April 2026). Phase 2 in newly diagnosed adults: reversible ALT, AST and GGT rises without bilirubin rise in 11 of 28 on 30 mg or more, and 4 possibly related serious adverse events including one agranulocytosis. No molybdenum toxicity over six years (AASLD 2026). The company calls ALT rises the most common side effect and generally reversible with dose changes; one secondary summary puts the rate at 14.6%, not confirmed in a primary source. With the ammonium salt, 3 of 25 patients had anaemia or leukopenia (Arch Neurol 2006).",
+   "evidenceGaps": "No disclosed FDA position on the dNCC endpoint, on one trial being sufficient, on the review type or on an advisory committee. Causes of the three deaths and discontinuation rates by arm in FoCus are not public. The neurologic analyses are company subgroups, not prespecified as far as the releases say, and their stated sizes disagree (112 at AAN against 207 at EAN; the pipeline page says FoCus had 207 patients, the registry 214). Why the FoCus and paediatric trials were terminated is blank on the registry. STAT reported in October 2025 that a co-inventor believes the former owner made a formula error in analysing the balance data; the article is paywalled beyond its opening. The December 2026 investor presentation was not read. No independent count of US patients treated, no net price for any Wilson drug and no total sales for Cuvrior were found. FoCus ran at 56 sites, of which 6 were in the US, 8 in Japan, 5 in Russia and 4 in Turkey (registry), and the number of patients under 18 is not public.",
+   "nextCatalyst": "FDA filing decision about 8 Feb 2027 (estimated), with the review type and goal date; an FDA decision about December 2027 on a standard review (about August 2027 on a priority review).",
+   "competition": "Standard care is lifelong and generic: penicillamine (Cuprimine, Depen and seven generic makers), trientine (Syprine and six generic makers; Orphalan's room-temperature trientine tetrahydrochloride Cuvrior, approved April 2022 for stable adults tolerant of penicillamine, launched April 2023) and zinc acetate (Galzin in the US, relaunched by Eton in March 2025; Wilzin in Europe). Medicare Part D paid about $36,000 to $41,000 per beneficiary for generic trientine and penicillamine in 2024 and about $120,000 for Cuvrior. In development: Ultragenyx ended its AAV gene therapy UX701 in November 2026 after its fourth dose cohort failed to let most patients stop standard treatment; Vivet's AAV gene therapy VTX-801 enrolled four patients and has not reported since its December 2024 primary completion; an early Chinese gene therapy (LY-M003) and Prime Medicine's prime editor PM577a (one patient dosed, no data; this tracker's record) are years behind. No other new-mechanism drug is in Phase 3 or filed.",
+   "categoryName": "Wilson disease",
+   "categoryArea": "Rare disease (hepatology and neurology)",
+   "categoryComparators": "Penicillamine (Cuprimine, Depen, generics), trientine (Syprine, generics), Cuvrior (trientine tetrahydrochloride, Orphalan), zinc acetate (Galzin, Wilzin; Eton), ammonium tetrathiomolybdate (studied, not approved), UX701 (Ultragenyx, ended), VTX-801 (Vivet, Phase 1/2), PM577a (Prime Medicine, prime editing).",
+   "risks": [
+    "The FDA refuses to file, or reviews and asks for a further controlled trial with a clinical endpoint, given the former owner's mechanistic results",
+    "The label carries liver-enzyme monitoring or a narrow population (for example patients who fail or cannot take standard care)",
+    "Payers require failure of one or two cheap generics first, and most stable patients never switch, as Cuvrior's small uptake suggests",
+    "A first launch by a company with no sales experience, owing Alexion up to 20% of sales and $94.0M of milestones",
+    "Without a compound patent, generic makers challenge the method and formulation patents and enter when orphan exclusivity ends in about 2034"
+   ],
+   "sources": [
+    {
+     "name": "Monopar 8-K exhibit: rolling NDA submission for ALXN1840 completed",
+     "date": "2026.12.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926039299/ex_1056184.htm"
+    },
+    {
+     "name": "Finviz copy of the 10 Dec 2026 release on the completed NDA (secondary source)",
+     "date": "2026.12.10",
+     "url": "https://finviz.com/news/432210/monopar-therapeutics-completes-nda-submission-for-alxn1840-for-the-treatment-of-wilson-disease"
+    },
+    {
+     "name": "Monopar 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926036384/mnpr20260930_10q.htm"
+    },
+    {
+     "name": "Monopar Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926036385/ex_1043550.htm"
+    },
+    {
+     "name": "Monopar 10-K for 2025",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926010025/mnpr20251231_10k.htm"
+    },
+    {
+     "name": "Monopar release: licence of ALXN1840 from Alexion, AstraZeneca Rare Disease",
+     "date": "2024.10.24",
+     "url": "https://ir.monopartx.com/news-events/press-releases/detail/105/monopar-announces-agreement-with-alexion-astrazeneca-rare-disease-for-late-stage-wilson-disease-drug-candidate"
+    },
+    {
+     "name": "Monopar release: rolling NDA submission for ALXN1840 started (BioSpace copy)",
+     "date": "2026.07.22",
+     "url": "https://www.biospace.com/press-releases/monopar-initiates-rolling-nda-submission-for-alxn1840-in-wilson-disease"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03403205 (FoCus, WTX101-301, Phase 3; results posted)",
+     "date": "2026.12.11",
+     "url": "https://clinicaltrials.gov/study/NCT03403205"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05047523 (paediatric Phase 3, terminated)",
+     "date": "2026.12.10",
+     "url": "https://clinicaltrials.gov/study/NCT05047523"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04573309 (Phase 2 copper and molybdenum balance study)",
+     "date": "2026.12.14",
+     "url": "https://clinicaltrials.gov/study/NCT04573309"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04422431 (Phase 2 liver biopsy study)",
+     "date": "2026.12.14",
+     "url": "https://clinicaltrials.gov/study/NCT04422431"
+    },
+    {
+     "name": "Phase 2 copper balance study of ALXN1840 in Wilson disease, Hepatology Communications (PubMed 42155004)",
+     "date": "2026.05.19",
+     "url": "https://doi.org/10.1097/HC9.0000000000000971"
+    },
+    {
+     "name": "WTX101 Phase 2 in newly diagnosed Wilson disease, Lancet Gastroenterol Hepatol (PubMed 28988934)",
+     "date": "2017.10.01",
+     "url": "https://doi.org/10.1016/S2468-1253(17)30293-5"
+    },
+    {
+     "name": "Copper-64 PET study of tetrathiomolybdate in healthy volunteers, J Hepatol (PubMed 38081365)",
+     "date": "2024.04.01",
+     "url": "https://doi.org/10.1016/j.jhep.2023.11.023"
+    },
+    {
+     "name": "Brewer et al., tetrathiomolybdate versus trientine in neurologic Wilson disease, Arch Neurol (PubMed 16606763)",
+     "date": "2006.04.01",
+     "url": "https://doi.org/10.1001/archneur.63.4.521"
+    },
+    {
+     "name": "CHELATE trial of trientine tetrahydrochloride versus penicillamine, Lancet Gastroenterol Hepatol (PubMed 36183738)",
+     "date": "2022.12.01",
+     "url": "https://doi.org/10.1016/S2468-1253(22)00270-9"
+    },
+    {
+     "name": "AstraZeneca release: ALXN1840 Phase 3 met its primary endpoint",
+     "date": "2021.08.26",
+     "url": "https://www.astrazeneca.com/media-centre/press-releases/2021/alxn1840-wilson-phase-iii-met-primary-endpoint.html"
+    },
+    {
+     "name": "Monopar release: FoCus neurologic analyses at AAN 2026 (8-K exhibit)",
+     "date": "2026.04.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001645469/000143774926012751/ex_947617.htm"
+    },
+    {
+     "name": "Monopar release: further FoCus analyses at EAN 2026",
+     "date": "2026.06.26",
+     "url": "https://ir.monopartx.com/news-events/press-releases/detail/133/monopar-presents-new-analyses-of-phase-3-focus-data-at-ean-2026-showing-greater-neurologic-and-global-clinical-benefit-with-alxn1840-versus-standard-of-care-in-wilson-disease"
+    },
+    {
+     "name": "Monopar release: pooled long-term ALXN1840 data at EASL 2025",
+     "date": "2025.05.07",
+     "url": "https://ir.monopartx.com/news-events/press-releases/detail/115/monopar-presents-alxn1840-late-breaker-data-at-easl-2025"
+    },
+    {
+     "name": "CMS Medicare Part D Spending by Drug, data year 2024",
+     "date": "2026.05.01",
+     "url": "https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data"
+    },
+    {
+     "name": "CMS Medicaid Spending by Drug, data year 2024",
+     "date": "2026.05.01",
+     "url": "https://data.cms.gov/data-api/v1/dataset/be64fce3-e835-4589-b46b-024198e524a6/data"
+    },
+    {
+     "name": "Eton Pharmaceuticals 8-K: purchase of Galzin and Wilzin from Teva",
+     "date": "2025.01.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774925000109/eton20241219_8k.htm"
+    },
+    {
+     "name": "Eton Q4 2025 earnings call summary (MarketBeat via Yahoo Finance; secondary source)",
+     "date": "2026.03.19",
+     "url": "https://finance.yahoo.com/sectors/healthcare/articles/eton-pharmaceuticals-q4-earnings-call-223713898.html"
+    },
+    {
+     "name": "US Senate Special Committee on Aging hearing on drug price increases (Syprine, Cuprimine)",
+     "date": "2016.04.27",
+     "url": "https://www.govinfo.gov/content/pkg/CHRG-114shrg48176/html/CHRG-114shrg48176.htm"
+    },
+    {
+     "name": "RARE Daily: Ultragenyx ends UX701 and cuts its workforce",
+     "date": "2026.11.04",
+     "url": "https://globalgenes.org/raredaily/ultragenyx-to-cut-20-percent-of-workforce/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04537377 (VTX-801 GATEWAY Phase 1/2)",
+     "date": "2025.12.01",
+     "url": "https://clinicaltrials.gov/study/NCT04537377"
+    },
+    {
+     "name": "TipRanks/TheFly: H.C. Wainwright raises ALXN1840 peak-sales estimate (secondary source)",
+     "date": "2025.01.22",
+     "url": "https://www.tipranks.com/news/the-fly/monopar-therapeutics-price-target-raised-to-40-from-22-at-h-c-wainwright"
+    },
+    {
+     "name": "TipRanks/TheFly: Lake Street initiation, US sales estimate for 2033 (secondary source)",
+     "date": "2025.09.23",
+     "url": "https://www.tipranks.com/news/the-fly/monopar-therapeutics-initiated-with-a-buy-at-lake-street-thefly"
+    },
+    {
+     "name": "Investing.com: JonesTrading initiation, market size and adjusted peak sales (secondary source)",
+     "date": "2025.10.10",
+     "url": "https://ng.investing.com/news/analyst-ratings/monopar-stock-coverage-initiated-at-buy-by-jones-trading-on-wilsons-disease-drug-93CH-2139817"
+    },
+    {
+     "name": "KFF: orphan drugs and Medicare negotiation after the 2025 tax and budget law",
+     "date": "2025.10.20",
+     "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+    },
+    {
+     "name": "Google Patents: US 12,233,088 B2, bis-choline tetrathiomolybdate for treating Wilson disease",
+     "date": "2026.12.14",
+     "url": "https://patents.google.com/patent/US12233088"
+    },
+    {
+     "name": "EMA orphan designation EU/3/12/1089 (tetrathiomolybdate for Wilson disease)",
+     "date": "2025.10.01",
+     "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-12-1089"
+    },
+    {
+     "name": "STAT: how AstraZeneca's abandoned Wilson disease drug reached Monopar (paywalled beyond the opening)",
+     "date": "2025.10.09",
+     "url": "https://www.statnews.com/2025/10/09/monopar-therapeutics-wilson-disease-astrazeneca/"
+    },
+    {
+     "name": "Lumanity, epidemiology of Wilson disease in Europe, ISPOR Europe 2025 poster",
+     "date": "2025.11.10",
+     "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2025/poster-session-2-2/epidemiology-of-wilsons-disease-in-europe-a-literature-review"
+    },
+    {
+     "name": "Hedera and others, Wilson disease patient burden in US claims data (Komodo), Advances in Therapy (PubMed 41718944)",
+     "date": "2026.02.20",
+     "url": "https://doi.org/10.1007/s12325-026-03501-x"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Monopar 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926036384/mnpr20260930_10q.htm"
+  },
+  {
+   "name": "Monopar Q3 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926036385/ex_1043550.htm"
+  },
+  {
+   "name": "Monopar 10-K for 2025",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926010025/mnpr20251231_10k.htm"
+  },
+  {
+   "name": "Monopar 8-K exhibit: rolling NDA submission for ALXN1840 completed",
+   "date": "2026.12.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926039299/ex_1056184.htm"
+  },
+  {
+   "name": "Finviz copy of the 10 Dec 2026 release on the completed NDA (secondary source)",
+   "date": "2026.12.10",
+   "url": "https://finviz.com/news/432210/monopar-therapeutics-completes-nda-submission-for-alxn1840-for-the-treatment-of-wilson-disease"
+  },
+  {
+   "name": "Monopar Q2 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.08.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926027165/ex_1003235.htm"
+  },
+  {
+   "name": "Monopar Q1 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.05.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926016981/ex_962976.htm"
+  },
+  {
+   "name": "Monopar Q4 and full-year 2025 results press release (8-K exhibit 99.1)",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926010030/ex_937864.htm"
+  },
+  {
+   "name": "Monopar proxy statement (DEF 14A) for the 2026 annual meeting",
+   "date": "2026.04.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926014183/mnpr20260330_def14a.htm"
+  },
+  {
+   "name": "Monopar release: licence of ALXN1840 from Alexion, AstraZeneca Rare Disease",
+   "date": "2024.10.24",
+   "url": "https://ir.monopartx.com/news-events/press-releases/detail/105/monopar-announces-agreement-with-alexion-astrazeneca-rare-disease-for-late-stage-wilson-disease-drug-candidate"
+  },
+  {
+   "name": "Monopar release: rolling NDA submission for ALXN1840 started (BioSpace copy)",
+   "date": "2026.07.22",
+   "url": "https://www.biospace.com/press-releases/monopar-initiates-rolling-nda-submission-for-alxn1840-in-wilson-disease"
+  },
+  {
+   "name": "Monopar release: FoCus neurologic analyses at AAN 2026 (8-K exhibit)",
+   "date": "2026.04.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001645469/000143774926012751/ex_947617.htm"
+  },
+  {
+   "name": "Monopar release: further FoCus analyses at EAN 2026",
+   "date": "2026.06.26",
+   "url": "https://ir.monopartx.com/news-events/press-releases/detail/133/monopar-presents-new-analyses-of-phase-3-focus-data-at-ean-2026-showing-greater-neurologic-and-global-clinical-benefit-with-alxn1840-versus-standard-of-care-in-wilson-disease"
+  },
+  {
+   "name": "Monopar release: pooled long-term ALXN1840 data at EASL 2025",
+   "date": "2025.05.07",
+   "url": "https://ir.monopartx.com/news-events/press-releases/detail/115/monopar-presents-alxn1840-late-breaker-data-at-easl-2025"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03403205 (FoCus, WTX101-301, Phase 3; results posted)",
+   "date": "2026.12.11",
+   "url": "https://clinicaltrials.gov/study/NCT03403205"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05047523 (paediatric Phase 3, terminated)",
+   "date": "2026.12.10",
+   "url": "https://clinicaltrials.gov/study/NCT05047523"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04573309 (Phase 2 copper and molybdenum balance study)",
+   "date": "2026.12.14",
+   "url": "https://clinicaltrials.gov/study/NCT04573309"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04422431 (Phase 2 liver biopsy study)",
+   "date": "2026.12.14",
+   "url": "https://clinicaltrials.gov/study/NCT04422431"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06337084 (MNPR-101-Zr imaging and dosimetry, Phase 1)",
+   "date": "2026.09.30",
+   "url": "https://clinicaltrials.gov/study/NCT06337084"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06617169 (MNPR-101-Lu dose escalation, Phase 1a)",
+   "date": "2026.09.30",
+   "url": "https://clinicaltrials.gov/study/NCT06617169"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05043649 (camsirubicin Phase 1b, terminated)",
+   "date": "2024.05.31",
+   "url": "https://clinicaltrials.gov/study/NCT05043649"
+  },
+  {
+   "name": "Phase 2 copper balance study of ALXN1840 in Wilson disease, Hepatology Communications (PubMed 42155004)",
+   "date": "2026.05.19",
+   "url": "https://doi.org/10.1097/HC9.0000000000000971"
+  },
+  {
+   "name": "WTX101 Phase 2 in newly diagnosed Wilson disease, Lancet Gastroenterol Hepatol (PubMed 28988934)",
+   "date": "2017.10.01",
+   "url": "https://doi.org/10.1016/S2468-1253(17)30293-5"
+  },
+  {
+   "name": "Copper-64 PET study of tetrathiomolybdate in healthy volunteers, J Hepatol (PubMed 38081365)",
+   "date": "2024.04.01",
+   "url": "https://doi.org/10.1016/j.jhep.2023.11.023"
+  },
+  {
+   "name": "Brewer et al., tetrathiomolybdate versus trientine in neurologic Wilson disease, Arch Neurol (PubMed 16606763)",
+   "date": "2006.04.01",
+   "url": "https://doi.org/10.1001/archneur.63.4.521"
+  },
+  {
+   "name": "CHELATE trial of trientine tetrahydrochloride versus penicillamine, Lancet Gastroenterol Hepatol (PubMed 36183738)",
+   "date": "2022.12.01",
+   "url": "https://doi.org/10.1016/S2468-1253(22)00270-9"
+  },
+  {
+   "name": "AstraZeneca release: ALXN1840 Phase 3 met its primary endpoint",
+   "date": "2021.08.26",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2021/alxn1840-wilson-phase-iii-met-primary-endpoint.html"
+  },
+  {
+   "name": "CMS Medicare Part D Spending by Drug, data year 2024",
+   "date": "2026.05.01",
+   "url": "https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data"
+  },
+  {
+   "name": "CMS Medicaid Spending by Drug, data year 2024",
+   "date": "2026.05.01",
+   "url": "https://data.cms.gov/data-api/v1/dataset/be64fce3-e835-4589-b46b-024198e524a6/data"
+  },
+  {
+   "name": "Eton Pharmaceuticals 8-K: purchase of Galzin and Wilzin from Teva",
+   "date": "2025.01.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774925000109/eton20241219_8k.htm"
+  },
+  {
+   "name": "Eton Q4 2025 earnings call summary (MarketBeat via Yahoo Finance; secondary source)",
+   "date": "2026.03.19",
+   "url": "https://finance.yahoo.com/sectors/healthcare/articles/eton-pharmaceuticals-q4-earnings-call-223713898.html"
+  },
+  {
+   "name": "US Senate Special Committee on Aging hearing on drug price increases (Syprine, Cuprimine)",
+   "date": "2016.04.27",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-114shrg48176/html/CHRG-114shrg48176.htm"
+  },
+  {
+   "name": "RARE Daily: Ultragenyx ends UX701 and cuts its workforce",
+   "date": "2026.11.04",
+   "url": "https://globalgenes.org/raredaily/ultragenyx-to-cut-20-percent-of-workforce/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04537377 (VTX-801 GATEWAY Phase 1/2)",
+   "date": "2025.12.01",
+   "url": "https://clinicaltrials.gov/study/NCT04537377"
+  },
+  {
+   "name": "TipRanks/TheFly: H.C. Wainwright raises ALXN1840 peak-sales estimate (secondary source)",
+   "date": "2025.01.22",
+   "url": "https://www.tipranks.com/news/the-fly/monopar-therapeutics-price-target-raised-to-40-from-22-at-h-c-wainwright"
+  },
+  {
+   "name": "TipRanks/TheFly: Lake Street initiation, US sales estimate for 2033 (secondary source)",
+   "date": "2025.09.23",
+   "url": "https://www.tipranks.com/news/the-fly/monopar-therapeutics-initiated-with-a-buy-at-lake-street-thefly"
+  },
+  {
+   "name": "Investing.com: JonesTrading initiation, market size and adjusted peak sales (secondary source)",
+   "date": "2025.10.10",
+   "url": "https://ng.investing.com/news/analyst-ratings/monopar-stock-coverage-initiated-at-buy-by-jones-trading-on-wilsons-disease-drug-93CH-2139817"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.12.13",
+   "url": "https://stockanalysis.com/stocks/mnpr/forecast/"
+  },
+  {
+   "name": "Analyst rating history (stockanalysis.com)",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/mnpr/ratings/"
+  },
+  {
+   "name": "Monopar statistics: market value and short interest (stockanalysis.com; secondary source)",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/mnpr/statistics/"
+  },
+  {
+   "name": "KFF: orphan drugs and Medicare negotiation after the 2025 tax and budget law",
+   "date": "2025.10.20",
+   "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+  },
+  {
+   "name": "Lowenstein Sandler: Congress reauthorizes the paediatric priority review voucher programme (voucher sale prices)",
+   "date": "2026.02.11",
+   "url": "https://www.lowenstein.com/news-insights/publications/client-alerts/congress-reauthorizes-pediatric-priority-review-voucher-program-in-fy2026-budget-renewed-incentives-for-rare-pediatric-drug-development-fdalife-sciences"
+  },
+  {
+   "name": "Morgan Lewis: FDA grants first voucher under the restored paediatric programme",
+   "date": "2026.03.19",
+   "url": "https://www.morganlewis.com/zh-cn/blogs/asprescribed/2026/03/fda-grants-first-voucher-under-restored-pediatric-disease-program"
+  },
+  {
+   "name": "Sidley: most-favoured-nation pricing and tariff actions (orphan-only exemption)",
+   "date": "2026.04.22",
+   "url": "https://www.sidley.com/en/insights/newsupdates/2026/04/most-favored-nation-drug-pricing-policy-executive-actions-manufacturer-agreements"
+  },
+  {
+   "name": "STAT: how AstraZeneca's abandoned Wilson disease drug reached Monopar (paywalled beyond the opening)",
+   "date": "2025.10.09",
+   "url": "https://www.statnews.com/2025/10/09/monopar-therapeutics-wilson-disease-astrazeneca/"
+  },
+  {
+   "name": "STAT: Alexion buys Wilson Therapeutics for about $855M",
+   "date": "2018.04.11",
+   "url": "https://www.statnews.com/2018/04/11/alexion-buying-swedish-biotech-855-million-broaden-rare-disease-pipeline/"
+  },
+  {
+   "name": "Google Patents: US 12,233,088 B2, bis-choline tetrathiomolybdate for treating Wilson disease",
+   "date": "2026.12.14",
+   "url": "https://patents.google.com/patent/US12233088"
+  },
+  {
+   "name": "EMA orphan designation EU/3/12/1089 (tetrathiomolybdate for Wilson disease)",
+   "date": "2025.10.01",
+   "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-12-1089"
+  },
+  {
+   "name": "Lumanity, epidemiology of Wilson disease in Europe, ISPOR Europe 2025 poster",
+   "date": "2025.11.10",
+   "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2025/poster-session-2-2/epidemiology-of-wilsons-disease-in-europe-a-literature-review"
+  },
+  {
+   "name": "Monopar pipeline page (read 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://www.monopartx.com/science/"
+  },
+  {
+   "name": "Monopar Q2 2024 results release (camsirubicin and MNPR-202 wound down)",
+   "date": "2024.08.09",
+   "url": "https://ir.monopartx.com/news-events/press-releases/detail/96/monopar-therapeutics-reports-second-quarter-2024financial-results-and-recent-developments"
+  },
+  {
+   "name": "Monopar Q3 2024 results release (8-K exhibit 99.1)",
+   "date": "2024.11.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774924034049/ex_744326.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Monopar (read 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://data.sec.gov/submissions/CIK0001645469.json"
+  },
+  {
+   "name": "Hedera and others, Wilson disease patient burden in US claims data (Komodo), Advances in Therapy (PubMed 41718944)",
+   "date": "2026.02.20",
+   "url": "https://doi.org/10.1007/s12325-026-03501-x"
+  },
+  {
+   "name": "21 USC 360ff, rare pediatric disease priority review vouchers (Cornell LII)",
+   "date": "2026.12.14",
+   "url": "https://www.law.cornell.edu/uscode/text/21/360ff"
+  },
+  {
+   "name": "Monopar Form 4 filed 3 Dec 2026 (director option exercise, filing index)",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926038796/"
+  }
+ ],
+ "researchNotes": "Researched on request on 14 Dec 2026 from three fact files (finances; drugs, trials, regulation and patents; market and competitors) compiled that day from SEC filings, company releases, ClinicalTrials.gov, PubMed, CMS spending data and secondary pages for analyst figures. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): ALXN1840 $18M (100% of the drug value; $2.00 a share; present value of sales $89M at 55% odds, less its remaining cost of $31M in present value); plus cash $129.4M = equity $148M; $16.21 per diluted share (-79% against $78.84). After costs $6.92 (-91%), with the spending's present value at $105M over 3.20 years and the $35M raise counted as 2.2M new shares at the model value; stress test $13.51 (-83%), with the drug at -$6M; stress test after costs $4.74 (-94%). At the 14 Dec 2026 close of $79.46 the gaps are -79.6%, -91.3%, -83.0% and -94.0%. What the market pays for: $679.6M less $129.4M of cash = about $550M for ALXN1840, against $18M on the model and $58M with approval certain. The $78.84 price equals the model value at about $1.52B of peak sales and the value after costs at about $1.77B; with approval certain the model needs about $833M (about $974M after costs); the mean analyst target of $127.85 needs about $2.64B (on 9.22M shares). Sensitivities (model value, with the value after costs in brackets where given): approval certain $20.62 ($10.93); approval failing $10.82 ($2.34); approval 65% $17.19 ($7.80), 45% $15.23 ($6.05), 70% $17.68, 40% $14.74, the first draft's 60% $16.70 ($7.36); launch on a priority review (2027.7, costs to 2029.7) $16.66 ($8.31), three months late (2028.35) $16.03 ($6.17), a year late (2029.1, costs to 2031.1) $15.39 ($3.94); margin 38% $17.65, 22% $14.77, the first draft's 39% $17.83 ($8.37); Alexion royalty at 20% throughout (margin about 23%) $14.95; exclusivity to 2036 $15.20 ($6.03), to the end of orphan exclusivity (2035) $14.60 ($5.50), to 2040 $17.01; peak at half ($60M) $13.51 ($4.57); the first draft's $140M $17.11 ($7.72); $300M $24.29 ($14.37); H.C. Wainwright's $425M $29.91 ($19.72); JonesTrading's $500M $33.27 ($22.97); Lake Street's $900M $51.24 ($40.55); approval certain and $300M together $35.31 ($24.95); seven years to peak in place of six $15.76 ($6.52), eight $15.33 ($6.14); a priority review voucher sold for $150M $22.47 ($12.65); the cost block without stock compensation ($33M) $8.35 after costs; charged to 2031.1 instead of 2030.1 $4.64; no raise $4.72, a $50M raise $7.63; remaining cost weighted at 55% in place of about 60% $16.31 ($7.01); basic shares in place of diluted $17.13. No smaller line is modelled, so there is no smaller-line sensitivity. Lines not given: camsirubicin, which the quick model listed as a Phase 2 sarcoma drug, was wound down in August 2024 for lack of money (its Phase 1b was terminated for slow enrolment after 14 patients) and appears in no 2025 or 2026 filing; MNPR-202 was wound down at the same time; Validive's Phase 2b/3 stopped for futility in 2023. MNPR-101 (anti-uPAR antibody; zirconium-89 imaging and lutetium-177 therapy in two 12-patient Phase 1 trials in Australia, both listed as active, not recruiting since September 2026 while the undated pipeline page says recruiting; an actinium-225 version in late preclinical work) has no efficacy, dose-limiting toxicity or enrolment figures in any source, no addressable-patient figure and a composition patent the 10-K says is expiring soon, so it has no basis for peak sales or timing; its cost is in the spending, its registry dates are catalysts with no drug attached, and XOMA's milestones (up to $14.925M, the first on Phase 2 dosing) are not charged because no Phase 2 is planned. Its rival is Curasight's peptide-based uPAR pair (imaging in Phase 2, therapy in Phase 1). Where the fact files disagree: the 10-K's discussion gives 500,229 repurchased shares and its notes 550,229 (550,229 x $63.6098 = $35.0M, so 550,229); FoCus enrolment is 214 on the registry and in the licence release and 207 on the pipeline page; the neurologic subgroup is 112 patients at AAN and 207 at EAN; the shared brief listed camsirubicin as a live Phase 2 asset, which the filings contradict. Cautious readings taken: a standard review, not priority; no voucher; no ex-US filing before a partner exists. Assumed, not disclosed: the split of Alexion's $94.0M between approval and sales milestones ($20M on US approval and $10M at $100M of annual sales are my assumptions), the royalty tier at each sales level, the net price and the split of research spending between ALXN1840 and MNPR-101. Other tracker records: Prime Medicine's PM577a record covers the same disease and uses about 7,100 diagnosed US patients (claims study), about 8,000 diagnosed in Europe and US pharmacy costs of about $189,000 to $253,000 a year for adherent patients on trientine or penicillamine; this record uses the company's 5,000 treated US patients, which sits below the claims count of diagnosed patients, takes the 8,000 for Europe from that record, and sets a lower net price because CMS data show about $36,000 to $41,000 per Medicare beneficiary for the generics. Not found, and it matters: the FDA's view of the endpoint and of one trial, the review type and goal date, the causes of the FoCus deaths, discontinuations by arm, a net or list price for any Wilson disease drug, Cuvrior's total sales, an independent count of treated US patients, consensus revenue beyond 2027 (paywalled; the quick model's 2032 figure of about $478M could not be checked), and whether the application qualifies for a voucher. Share-price moves: a rise of 18% on 20 May 2026 followed the copper-balance paper; the September 2026 fall from $111.93 to $79.67 and the other large moves have no cause in the sources found. Second check, 14 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the inputs, one on the commercial case and one on odds, timing, costs and facts, and a reviewer decided between them. Changes: spending raised from $27M to $39M a year and the raise from $0 to $35M, because the first draft charged no launch loss although the engine's launch margin never goes below zero, and its own cash schedule left $89M at the end of 2027 against the company's guidance of cash to at least 31 Mar 2028 (the launch loss of 2028 and 2029 is weighted at the approval odds, as Alexion's approval payments are; the raise is the shortfall of a cash schedule in the case where the drug is approved); margin cut from 39% to 30%, because the US margin held no corporate overhead and nothing charges it after 2030.1; peak sales cut from $140M to $120M, because 5,000 treated US patients is the top of the evidence (a claims study found 360 of 2,115 prevalent patients ever treated with a reimbursed prescription) and the growth to 5,500 had no source; approval odds cut from 60% to 55%, for a package that leans on sites outside the US and as the cautious side of a recount of 57%; and the odds of approval on the first review from 55% to 50%, which can no longer equal the odds of approval at any time. Corrected: the filing slipped twice, not three times; the $28M of spend is Medicare and Medicaid only, not today's US Wilson market; the Syprine and Cuprimine figures are for 2022 and 2020 and about 12 beneficiaries each; hepatic copper showed no statistically significant change rather than none; Alexion's 7.8% is of the common stock, about 6.1% of the basic count used here; a director's exercise of 8,400 options on 1 Dec 2026 was missed; the share-price rise is tied to the copper-balance paper only on 20 May 2026; the tariff exemption rests on one law-firm summary; the company does say the designation may bring a voucher, and the voucher's end date now rests on the statute; the remaining cost is weighted by hand at about 60%, not at the odds field. First draft against final (model value, after costs, stress test, stress test after costs): $19.74 (-75.0%), $11.78 (-85.1%), $15.28 (-80.6%), $7.32 (-90.7%), against $16.21 (-79.4%), $6.92 (-91.2%), $13.51 (-82.9%), $4.74 (-94.0%). The first draft's drug inputs with the final spending give $19.74 and $10.12; one change at a time from the first draft, peak 120 alone gives $18.46, margin 30 alone $17.68 and approval 55 alone $18.99. The read and the grades are kept: Not cheap on closer look (the price is about 4.9 times the model value and about 11 times the value after costs, and almost four times the model value with approval certain); long-term assets Unproven; pipeline promise Contested, now because the evidence is mixed on the documents, with a dispute with the FDA inferred, not documented. Not taken: seven years to peak (low confidence; $15.76, $6.52 after costs); spending of $48M a year with the launch loss charged in full ($4.78 after costs, $5.08 with that checker's $40M raise); raises of $40M and $50M ($7.17 and $7.63 after costs: the lower raise is the more cautious figure here); and the reading that a label including adults bars a voucher, because the FDA has awarded one for a drug indicated for adults and children with the same disease. The checkers' whole sets give $16.75 and $5.54 (commercial: 120, 33%, seven years, 60%, $48M, raise $40M) and $18.99 and $10.31 (odds: 140, 39%, 55%, $38M, raise $50M); low on every input (60, 24%, 45%, $46M) $12.58 and $2.20, high (300, 38%, 65%) $30.99 and $20.76. Two points about the engine, stated and not worked around: the new shares of a raise are counted at the model value when that is below the price, and the model value is above the value after costs here, so a raise lifts the value after costs ($4.72 with no raise); and the stepped launch margin never shows a launch loss, which for a small drug with a fixed selling cost only the spending block can carry. Two figures: with every approval certain the model gives $20.62 a share and $10.93 after costs, so the regulator is not what separates the model from the price; the peak at which the value after costs equals the price is about $1.77B, about fifteen times the one modelled. New since the draft: nothing; no filing after the 8-K of 10 Dec 2026 and one search found no later news. Checked again when the changes were applied: cash of $52,634,362 and investments of $76,813,334, 6,776,773 shares at 31 Oct 2026, 1,843,303 pre-funded warrants, 720,954 options at $43.94, 128,652 restricted units, 91,500 options granted in Q3, $23.6M of award cost not yet expensed, cash at least through 31 Mar 2028, the licence terms (up to $94.0M of milestones, royalties of 10% to 20%, 35% to 45% of sublicence income, Alexion's right of first negotiation) and the sentence on the voucher (10-Q); the completed submission, subject to acceptance, with 297 patients and 793 patient-years and no statement on priority review, a goal date or a voucher (8-K of 10 Dec 2026); deaths, serious adverse events and the 56 sites by country in FoCus (registry); the claims study's 2,115 and 360 and its Alexion author (PubMed); the voucher conditions and the 30 Sep 2029 end date (21 USC 360ff); and the SEC's filing list, with nothing after 10 Dec 2026. Not re-checked: the 10-K (patent expiries, the 5,000 treated patients, the licence text), though the 10-Q repeats the licence terms; the split of the $94.0M and the royalty bands (not disclosed); any launch budget or headcount after March 2026 (not disclosed), so the selling costs behind the $39M and the 30% margin are estimates; the FDA's view of the endpoint and of one trial, the review type and whether priority review was asked for; the number of FoCus patients under 18; the causes of the three deaths; any net price for a Wilson drug; the December 2026 investor presentation; the FDA's own guidance on vouchers (the Kebilidi example is from a search summary); Alexion's 522,667 shares and the Form 4 of 3 Dec 2026 (the odds checker's readings); the CMS figures; the analyst figures (secondary pages). For the owner: the value does not hold after dilution or under the stress test; the spending is the largest single correction; the open choice is whether a launch loss paid only on approval should be weighted by the odds (as here, $39M a year) or charged in full ($46M, $5.25 after costs).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The market pays about $550M above cash ($679.6M of market value less $129.4M) for one filed drug; the model puts ALXN1840 at $18M, which with cash gives $16.21 per diluted share, -79% against $78.84, and $6.92 (-91%) after overhead, MNPR-101 research, pre-launch cost, the weighted launch loss and a $35M raise. The shares rose from about $52 in April 2026 to a closing high of $123.84 on 19 Aug 2026 over a period that included the copper-balance paper, the Rare Pediatric Disease designation and the start of the rolling NDA (only the 18% rise of 20 May 2026 is tied to the paper; the rises of 23 Jun and 15 Jul have no cause in the sources), then fell to $79.67 by the end of September with no cause found. The 13 analysts who cover it have a mean target of $127.85, which on this model needs peak sales of about $2.64B, 22 times the $120M modelled and about three times the most bullish published figure.",
+  "marketFears": [
+   "Alexion stopped the drug after its own mechanistic trials and discussions with regulators, so the FDA may refuse to file or ask for another trial",
+   "Approval rests on one Phase 3 and a copper-mobilisation endpoint the FDA has not been said to accept",
+   "Liver-enzyme rises and more serious adverse events and deaths on drug than on standard care in the first 48 weeks",
+   "A small market served by cheap generics, where the last branded entrant sold little",
+   "A first launch by a company that owes Alexion up to 20% of sales and $94.0M of milestones",
+   "No composition-of-matter patent"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA filing decision: acceptance, review type, goal date, advisory committee or not (estimated)",
+    "date": "2027-02-08"
+   },
+   {
+    "event": "Year-end results and 10-K: launch plans and cash (estimated date)",
+    "date": "2027-03-26"
+   },
+   {
+    "event": "FDA decision (estimated: about Aug 2027 on a priority review, Dec 2027 on a standard one)",
+    "date": "2027-12-08"
+   },
+   {
+    "event": "US launch, price and first coverage decisions (estimated)",
+    "date": "2028-02-15"
+   }
+  ],
+  "trapRisks": [
+   "The FDA refuses to file or asks for a controlled trial with a clinical endpoint: with approval failing the model value is $10.82 a share and $2.34 after costs.",
+   "Uptake like Cuvrior's: at $60M of peak sales the model value is $13.51 a share and $4.57 after costs.",
+   "Launch costs beyond what the model charges: the launch loss is now charged ($39M a year to early 2030, with the loss of 2028 and 2029 weighted at the approval odds); charged in full the value after costs is $5.25, and a launch a year late gives $3.94. Cash is guided only to at least 31 Mar 2028.",
+   "Royalties at the top of Alexion's 10% to 20% range if sales are larger than modelled, and a 35% to 45% share of any ex-US partner's payments to Alexion.",
+   "A voucher, if earned, is the one item that could add value quickly (about $6.26 a share at $150M); if the application does not qualify, nothing is lost on this model, but part of the price may rest on it."
+  ],
+  "financing": "Cash, equivalents and investments were $129.4M at 30 Sep 2026 with no debt. Operating cash use was $12.9M in nine months ($6.2M in Q3) and Q3 operating expense was $7.5M (research $4.4M, administration $3.0M), including $2.0M of stock compensation. The company guides cash to at least 31 Mar 2028, about three months after the FDA decision I assume, and has a $300M shelf (about $165M of it probably unused; my arithmetic) and no at-the-market programme in use. With the launch loss charged, the model's cash schedule is about $32M short by early 2030 if the drug is approved, and a $35M raise is counted (about 2.2M new shares at the model value of $16.21; $4.72 after costs with no raise). In practice the launch will likely be funded by an equity raise or a partner outside the US around the decision, because the field force must be paid before sales arrive; a sale near today's price would dilute less than the model counts.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $148M, or $16.21 per diluted share (9.11M shares), against the $78.84 price, a gap of -79%; after $39M a year of overhead, MNPR-101 research, pre-launch cost and the weighted launch loss to early 2030, and a $35M raise, it is $6.92 (-91%), and the stress test gives $13.51 (-83%), $4.74 after costs, with the drug worth less than its remaining cost under stress. The price equals the model value at about $1.52B of peak sales and the value after costs at about $1.77B, against the $120M modelled from patients, prices and the launch record of the last branded Wilson drug; with approval certain the model gives $20.62 and the price needs about $833M. Lake Street's more than $900M of US sales in 2033, the highest published estimate, gives $51.24 a share and $40.55 after costs. The case that put this company on the list (low spending against cash, one checkable drug) does not hold in a full record: the value does not hold after dilution or under the stress test, about $14.20 of the $16.21 model value is cash and about $2.00 the drug, and the low spending was that of a 22-person company that has not yet built its launch."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ALXN1840 (tiomolibdate choline), oral copper binder, Wilson disease",
+  "reason": "One randomized Phase 3 met its primary endpoint, but on a copper-mobilisation measure whose clinical meaning the former owner's own mechanistic trials put in doubt, with the clinical benefit resting on company subgroups; nothing is approved and the FDA has not been said to accept the endpoint. If approved, the drug serves a small market of about 5,000 treated US patients, most of them stable on cheap generics, with method and formulation patents to 2038 but no compound patent, a royalty of up to 20% to Alexion and no second product with human efficacy data. Graded Unproven: the value rests on an asset without accepted controlled proof of clinical benefit, and even approved it would be a niche orphan product rather than a franchise.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "A refusal to file or a request for a further trial, given that Alexion stopped the drug after its own mechanistic trials",
+   "Payers keep it for patients whom generics fail, so it sells like a niche drug, as Cuvrior did",
+   "Without a compound patent, generic challenges to the method and formulation patents once orphan exclusivity ends in about 2034"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by the second check (the odds checker; the commercial checker did not grade): the controlled trial proved a copper measure, not a clinical benefit, and there is no second product with human efficacy data. The reason and exclusivity through 2038 are unchanged; the reviewer's own loss-of-exclusivity figure is 2037, under a tenth of the value away."
+ },
+ "spending": {
+  "date": "2026-12-14",
+  "checked": true,
+  "annualUSDm": 39,
+  "annualBasis": "General and administrative: Q3 2026 was $3.03M, about $12.1M a year (up 61% on Q2 as commercial officers joined), including about $4.4M a year of stock compensation (10-Q); the 10-K says it will rise with hiring, and I take $16M. Research on drugs not modelled: total research was $4.44M in Q3, about $17.7M a year including $3.7M of stock compensation; the company gives no split by programme, and I attribute about $8M a year to MNPR-101 (two small Phase 1 trials in Australia, the actinium version toward the clinic, a radiopharmaceutical laboratory being set up) and other research, leaving about $10M a year for ALXN1840 today (my estimate). Selling, market access and medical affairs before launch (access, hub, medical liaisons and launch stock in 2027 and January 2028), paid whatever the FDA decides: about $22M (my estimate; the company has hired a chief commercial officer, heads of sales, marketing, market access and medical affairs and gives no budget), about $7M a year over the 3.2 years to 2030.1. The launch loss of 2028 and 2029: about $60M of selling cost less about $11M that the stepped margin leaves room for, about $49M, paid only if the drug is approved and so weighted at the 55% approval odds, as the record weights Alexion's approval payments: about $27M, about $8M a year. It is charged here because the engine's launch margin (40%, 60% and 80% of the full margin in the first three years) credits a profit from the first sale and never goes below zero, while a field force, access team, hub and medical staff cost about $30M a year from launch against modelled sales of about $2M in 2028 and $17M in 2029; the tracker's two-year rule stops the charge at 2030.1 although the loss runs on (about $28M in 2030; charged to 2031.1 the value after costs is $4.64). Total $16M + $8M + $7M + $8M = $39M a year, of which about $6M is stock compensation (administration $4.4M and about half of research's $3.7M); without it the figure is $33M and the value after costs $8.35 a share. Other figures, value after costs: the launch loss charged unweighted, $46M a year, $5.25; the commercial checker's $48M, $4.78; the first draft's $27M, which charged no launch loss, $9.78 with the same raise. ALXN1840's own remaining cost ($33M, with the Alexion milestones) is charged by the model and is not in this figure. Cross-check: $39M plus ALXN1840's cost spread to launch (about $12.5M a year of its own $15M) is about $51.5M a year, against operating expense of $29.9M a year at the Q3 rate; on this schedule about $92M of cash is spent by 31 Mar 2028 if the approval payment falls due by then, leaving about $37M plus interest, which fits the company's guidance of cash at least through that date. 91,500 options were granted in Q3 2026 and $23.6M of award cost is not yet expensed (10-Q), so stock compensation is rising.",
+  "untilYear": 2030.1,
+  "untilBasis": "ALXN1840 is modelled to launch early in 2028 (2028.1) and the tracker charges corporate cost for two years after a first launch, so the cost runs to 2030.1. Modelled sales are about $2M in 2028, $17M in 2029, $42M in 2030 and $72M in 2031; the 30% margin carries corporate overhead after the block ends, but the launch loss runs on into 2030 (about $28M), so the rule leaves part of it uncharged: charging to 2031.1 would give $4.64 a share after costs instead of $6.92.",
+  "raiseUSDm": 35,
+  "raiseBasis": "Cash schedule in the case where the drug is approved, cash items only, from 30 Sep 2026 to 2030.1 (3.35 years), before interest income: cash $129.4M; administration and other research without stock compensation, $17.7M a year, about $59M; ALXN1840's own remaining cost, about $15M to launch; Alexion's approval payment, assumed $20M, early in 2028; selling before launch about $22M; launch selling of about $63.5M less about $18M of gross profit after royalty on about $22M of sales, about $45M. Total about $161M, a shortfall of about $32M, entered as $35M. If the drug is not approved no raise is needed. Interest income (about $5M a year today, falling) and working capital are left out and roughly cancel. The tracker counts the new shares at the share price or, when lower, at the model value per share; here the model value of $16.21 is far below the price, so the $35M is counted as about 2.2M new shares at $16.21. That is above the value after costs, so the raise lifts the printed figure: $4.72 with no raise, $6.92 with $35M and $7.63 with $50M. A larger raise is therefore not the cautious entry; the raise is set from the cash schedule and the no-raise figure is given beside it. The company can sell shares near $79 and has a $300M shelf, so a real raise would dilute less than the tool counts.",
+  "_checkNote": "The second check found that the first draft charged no launch loss: the engine's stepped launch margin never goes below zero, and the draft's own cash schedule left $89M at the end of 2027 against cash guided to at least 31 Mar 2028. The yearly charge was rebuilt from $27M to $39M (administration $16M, other research $8M, selling before launch $7M, the launch loss of 2028 and 2029 weighted at the 55% approval odds $8M), and the raise from $0 to $35M, the shortfall of a cash schedule in the case where the drug is approved. The new shares are counted at the model value, so the raise lifts the value after costs ($4.72 with no raise); charging the launch loss in full ($46M a year) gives $5.25."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-14",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "alxn1840-wilson-disease",
+  "drug": "ALXN1840 (tiomolibdate choline)",
+  "indication": "Wilson disease in patients aged 12 and over",
+  "evidence": "FoCus, a randomized 2:1, rater-blinded Phase 3 against standard care in 214 patients, met its primary endpoint in both cohorts with p<0.0001 (copper mobilisation about three times that on standard care). The endpoint measures copper held in the drug's albumin complex, not a clinical outcome; the clinical scales were secondary, and the neurologic benefit rests on company subgroup analyses (worsening 9% against 25%, p=0.038, in 112 patients with neurologic symptoms).",
+  "vsStandard": "No head-to-head trial against a single drug: FoCus compared it with the mix of penicillamine, trientine and zinc patients were taking. Its endpoint runs in the opposite direction to the non-ceruloplasmin-bound copper measure on which Cuvrior showed non-inferiority to penicillamine, so the results cannot be set side by side. In neurologic patients the related ammonium salt caused less deterioration than trientine in a 48-patient randomized trial (1 of 25 against 6 of 23). It is dosed once a day against two to four times for the chelators, with more liver-enzyme rises.",
+  "mechanism": "Tetrathiomolybdate binds copper tightly; the ammonium salt was studied in Wilson disease for years without approval. The former owner stopped the programme after Phase 2 mechanistic trials failed to show a net negative copper balance; Monopar's published reanalysis of the same 9-patient study shows a significant negative balance, and a PET study found less gut uptake but no rise in biliary excretion. How the drug removes copper from the body is therefore disputed.",
+  "path": "NDA completed 10 Dec 2026 under Fast Track and orphan designation; filing decision about 8 Feb 2027 and a decision about December 2027 on a standard review (estimated). No disclosed FDA agreement on the endpoint, on one trial being enough or on the review type; the former owner stopped after discussions with regulators.",
+  "risk": "Graded Contested because the evidence is mixed, not because the trial missed: FoCus met its primary endpoint on a copper measure, the sponsor's own Phase 2 balance study was read as a miss by Alexion and as a success by Monopar, and the clinical scales show no tested difference. The former owner's release says it stopped after a review of those trials and discussions with regulatory authorities; what the regulators said is not public, so a dispute with the FDA is inferred, not documented. If the FDA accepts the filing and the endpoint, the grade would move to Proven in a controlled trial. Liver-enzyme rises and the deaths on drug in the controlled period, causes not public, could also narrow the label.",
+  "provesIt": {
+   "event": "FDA filing decision with the review type and goal date (about 8 Feb 2027), then the FDA's decision (about December 2027)",
+   "date": "2027-02-08"
+  },
+  "_checkNote": "Kept at Contested by the second check, with a firmer reason: the result is mixed on the documents (primary endpoint met on a copper measure, the Phase 2 balance study read as a miss by Alexion and as a success by Monopar, no tested difference on the clinical scales). The first draft rested the grade on a dispute with regulators; what the regulators told the former owner is not public, so that is now stated as an inference. Acceptance of the filing and of the endpoint would move the grade up."
+ }
+}

@@ -1,0 +1,855 @@
+{
+ "ticker": "GERN",
+ "name": "Geron Corporation",
+ "exchange": "Nasdaq",
+ "hq": "Foster City, California (moving to Parsippany, New Jersey in 2027)",
+ "website": "https://www.geron.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. Geron's EDGAR file holds no Schedule 13D since 2025 and no merger or tender-offer document, and a web search found no 2026 report of takeover interest (checked 14 Dec 2026). The largest holders file passive 13Gs: RA Capital 9.9% (30 Jun 2026), Soleus 6.5% and Deep Track 4.95% (31 Mar 2026), State Street 5% (30 Sep 2026). A change of control would require the Pharmakon loan to be repaid in full and lets Royalty Pharma be bought out at 1.65 times its $125M (2.0 times after 2027) less what it has received. The company has said it wants to in-license another haematology or oncology drug; no deal has been announced. A securities class action is in discovery after a motion to dismiss was denied on 13 Aug 2026, and three derivative suits are stayed. The shares have closed below $1.00 at times since 28 Oct 2026. Nasdaq sends a deficiency notice after 30 business days in a row of closing bids below $1.00 and then allows 180 days to regain the minimum. No filing of any kind followed the Form 4s of 16 Nov 2026 (SEC filing list, read 14 Dec 2026), so no deficiency notice, no reverse split proposal and no share sale; closes were back above $1 on 24 Nov ($1.01) and at the end of November ($1.02), then $0.97 on 11 Dec and $0.93 on 14 Dec, so no run of 30 business days below $1 had been completed.",
+ "profile": "commercial_stage",
+ "oneLiner": "Geron sells one drug, Rytelo (imetelstat), a telomerase inhibitor given by infusion every four weeks for anaemia in lower-risk myelodysplastic syndromes: approved in the US (June 2024) and the EU (March 2025), $60.1M of sales in Q3 2026, and nothing else after its myelofibrosis Phase 3 was stopped on 28 Oct 2026.",
+ "whyOnList": "Picked by the owner on 14 Dec 2026 from a list of companies with only a quick model whose case might hold after costs (low spending against cash and a value resting on one drug that can be checked). At $0.97 the market value is $653M on 673.3M shares (common plus pre-funded warrants), about $590M above cash net of debt ($337.5M of cash against $274.5M of debt, the Royalty Pharma liability included), for one approved drug selling about $240M a year. The model values Rytelo at $1,147M and the shares at $1.79 (+85% against the price), $1.23 after the costs the drug model leaves out (+27%), $1.36 under the stress test and $0.80 under the stress test after costs (-18%). The price equals the model value at about $176M of peak sales, below today's rate, and the value after costs at about $330M, against the $380M modelled (cut from $420M by the second check). The next 18 months turn on whether Rytelo keeps growing toward $300M or more in 2027 and on what Geron does with its cash.",
+ "therapeuticAreas": [
+  "Hematology",
+  "Oncology"
+ ],
+ "market": {
+  "price": 0.97,
+  "priceDate": "2026-12-11",
+  "marketCapUSDm": 653.1,
+  "sharesBasicM": 673.29,
+  "sharesDilutedM": 675.45,
+  "sharesNote": "Basic: 644,238,859 common shares at 30 Oct 2026 (cover of the Q3 10-Q, filed 4 Nov 2026) plus 29,053,145 pre-funded warrants at $0.001 with no expiry (10-K, 31 Dec 2025; no exercise appears in the three 2026 equity statements, so I assume the count is unchanged, my inference) = 673.29M; the 10-K says the pre-funded warrants are already in basic loss per share, and Q3 weighted basic shares were 672.3M. No shares found issued after 30 Oct 2026: the 10-Q says no sales have been made under the $150M at-the-market agreement. $0.97 x 673.29M = $653.1M. Diluted adds 2,157,934 full-value awards (restricted stock units; latest count, 26 Mar 2026, proxy) = 675.45M. Options: 92,829,777 at a weighted average exercise price of $1.99 (26 Mar 2026, proxy; no breakdown by exercise price is published). At $0.97 I count none: 2025 grants averaged $1.74, the 26 Mar 2026 close was $1.54, and Q3 2026's dilutive effect at higher prices was only 1.6M; options granted after the October fall (an inducement-grant notice of 18 Nov 2026 was found) could add a little. No other warrants (the last 240,146 expired on 31 Dec 2025), no convertibles, no performance stock units described. At the mean analyst target of $3.40 the options would add about 38.5M by the treasury method on the one average price (92.83M x (1 - 1.99/3.40)), about 713.9M in all. Every option exercised regardless of price: 768.3M.",
+  "cashUSDm": 337.5,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported, 30 Sep 2026 balance sheet (Q3 10-Q): cash and equivalents $69.2M + current marketable securities $217.3M + noncurrent marketable securities $51.0M = $337.5M. Left out: $1.9M of restricted cash held for company credit cards (the company's own total of $339.4M includes it). Nothing pro forma: no financing, large receipt or large payment after 30 Sep 2026 was found in filings to 14 Dec 2026; the share count already matches. Cash spent or earned since the balance-sheet date is not adjusted, as in the other records (Q3 operating cash flow was +$10.3M).",
+  "debtUSDm": 274.5,
+  "debtNote": "Two items. (1) Pharmakon senior secured term loan, $125.0M principal drawn 1 Nov 2024, due 1 Nov 2029, three-month SOFR plus 5.75% with a 3.00% SOFR floor (10.86% at 30 Sep 2026), interest only; carried at $120.4M after discount. Counted at the $125.0M face. Prepayment costs a make-whole of interest to 1 May 2027 plus 3% (to 1 Nov 2027), and a change of control requires repayment. Tranches B ($75M) and C ($50M) lapsed undrawn. (2) The Royalty Pharma revenue participation: $125.0M received on 1 Nov 2024 for 7.75% of annual US net sales of Rytelo up to $500M, 3.0% from $500M to $1.0B and 1.0% above, until payments reach 1.65 times the $125M ($206.25M) if that happens on sales through 30 Jun 2031, otherwise 2.0 times ($250M). It is carried as a financing liability of $129.0M (12% effective rate, my arithmetic from the quarterly interest). One treatment, as in the IONS and ASND records: the liability is in debt and the 7.75% is not also taken off Rytelo's margin. I count it at $149.5M, not the carrying value: the present value at the record's 10.5% of what Royalty Pharma would receive on the model's own US sales, worked out at the first draft's $420M peak (my arithmetic). On the final sales ($380M peak) the same arithmetic gives about $147M; the higher figure is kept as the cautious one. Paid so far $28.5M (2024 $2.2M, 2025 $14.2M, nine months 2026 $12.2M). On the model's US sales (total less about $5M, $15M, $30M and then $45M a year outside the US from 2027) payments reach about $143M by 30 Jun 2031 on the final sales (about $150M on the first draft's), short of the 1.65 times cap, so the 2.0 times cap applies and the last payment falls in late 2035 (about the end of 2034 on the first draft's sales): $221.5M still to pay. At half the final peak ($190M) the present value would be about $92M; with Royalty Pharma at its carrying value (debt $254.0M) the model value is $1.82 a share and $1.26 after costs, against $1.79 and $1.23. Total $125.0M + $149.5M = $274.5M. Left out: leases ($0.8M; a new New Jersey lease of about $0.4M a year starts in 2027), purchase commitments of about $31.6M plus $9.9M (inventory, not debt), and no deferred revenue exists.",
+  "quarterlyOpexUSDm": 48.3,
+  "runwayGuidance": "No dated runway. The 10-K, each 2026 10-Q and each results release say that cash and investments, together with anticipated net revenue from US Rytelo sales, will fund projected operating requirements for the foreseeable future. 2026 guidance (Q3 release, 4 Nov 2026): Rytelo net revenue at the mid-to-high end of $220M to $240M, and total operating expenses of $220M to $230M, cut from $230M to $240M; Q3 was the first profitable quarter (net income $1.4M) and operating cash flow was +$10.3M. Nine-month operating cash flow was -$68.5M, most of it in Q1 (-$62.9M, including $13.5M of restructuring payments). The chief financial officer said on the Q3 call that operating expenses will rise somewhat in 2027 with the European launch, post-marketing commitments and trials (transcript, secondary). No 2027 guidance yet.",
+  "ltmRevenueUSDm": 217.5,
+  "consensusPriceTargetUSD": 3.4,
+  "analystRatingSummary": "5 analysts (S&P Global data on stockanalysis.com, updated 14 Dec 2026): consensus Strong Buy; mean target $3.40, median $3.00, range $2.50 to $5.00. Latest named targets: H.C. Wainwright $3 (14 Dec 2026), Wedbush $5 (5 Nov 2026), Stifel $3.50 (cut from $4, 5 Nov 2026), Needham $2.50 and TD Cowen $3 (4 Nov 2026). Revenue estimates: $235.1M for 2026 and $336.7M for 2027; later years are behind a paywall. Other aggregators (TipRanks $3.30; Investing.com $4.00 to $4.25) were seen only in search summaries."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax: federal operating losses of about $1.0B at 31 Dec 2025 ($561.7M of them expiring from 2026 to 2037, the rest indefinite), state losses of about $871.8M, federal credits of about $81.9M and state credits of about $22.6M, all behind a full valuation allowance; a Section 382 limit may apply and no study is disclosed (10-K). They would shelter Rytelo's profits for years, but the tracker taxes all profit at 21% and does not value tax losses, as in the RIGL and ZVRA records, so this is unvalued upside. Not valued: royalties from Lineage Cell Therapeutics on stem-cell assets sold in 2013 ($0.3M in 2025, $0.1M in nine months of 2026); imetelstat in myelofibrosis (the Phase 3 was stopped and the 10-Q says no approval can be sought in that use); the early combination and investigator-led trials (see researchNotes); the next-generation oral telomerase inhibitor, in discovery with no timing. Inventory of $126.6M at 30 Sep 2026 (about five and a half years of cost of goods at the nine-month rate: 126.6 / (17.0 x 4/3) = 5.6) is in neither cash nor value, and is kept at nothing: the margin's 6% cost of goods assumes it is used up at cost; the company put $77.9M of cash into inventory in 2025 and $21.2M in nine months of 2026 against cost of goods of $4.7M and $17.0M, wrote off $11.2M in those nine months and has about $31.6M of binding purchase commitments, so it holds years more than it sells. Counted at $45M (the odds checker's figure: the stock less expected write-offs, after tax and discounted), the value would be $1.86 a share, $1.30 after costs and $0.86 under the stress test after costs, still below the price. No listed stakes, priority review vouchers or partner receivables exist.",
+ "thesis": {
+  "bull": [
+   "An approved, wholly owned drug with a randomised Phase 3 behind it: in IMerge, 39.8% of patients were free of transfusions for 8 weeks or more against 15.0% on placebo, and 28.0% for 24 weeks or more against 3.3%, with a median of about a year of independence among responders, in patients who had failed or could not take an ESA, regardless of ring sideroblast status.",
+   "Sales have started to grow again after a flat 2025: $48.0M in Q4 2025, then $51.8M, $57.5M and $60.1M in 2026, with demand up 10% in Q3, about 1,700 ordering accounts and guidance at the mid-to-high end of $220M to $240M; Q3 2026 was the first profitable quarter.",
+   "NCCN made it the preferred first-line option for ESA-ineligible patients without ring sideroblasts in October 2025, and Category 1 in second line for ESA-eligible patients with or without ring sideroblasts (second-line ESA-ineligible patients with ring sideroblasts are Category 2A); the next new rival in the same second-line patients, elritercept, reaches primary completion of its RENEW Phase 3 on 15 Sep 2028 (ClinicalTrials.gov NCT06499285, read 14 Dec 2026), so a launch about 2030.",
+   "Protection runs well past the composition patent: US orphan exclusivity to June 2031, use patents to 2033 (to about August 2037 if the pending extension falls on one of them) and an MDS patent to 2039 whose claims cover most labelled use but whose validity is untested; Europe has orphan exclusivity to 2035. As an orphan-only drug it is likely outside Medicare price negotiation and the GLOBE model.",
+   "$337.5M of cash, no need to raise on the model's sales, and about $1.0B of federal tax losses the model does not value."
+  ],
+  "bear": [
+   "One drug in one use: the myelofibrosis Phase 3 was stopped on 28 Oct 2026 as unlikely to meet its survival endpoint, the company says it will depend wholly on Rytelo in lower-risk MDS for the foreseeable future, and the only other trials in people are small and early.",
+   "Severe cytopenias are part of how it works: Grade 3 or 4 falls in platelets in 65% and in neutrophils in 72% of patients, dose holds in 80% and reductions in 49%, a two-hour infusion with premedication every four weeks. That limits use outside specialist centres and keeps time on drug short (median 8 months).",
+   "Reblozyl, from Bristol Myers Squibb, holds first line in ESA-naive patients after COMMANDS and second line in patients with ring sideroblasts, and sold $2.3B in 2025 (all uses); Takeda's elritercept (two Phase 3 trials) is aimed at the same patients from about 2030, and ofirnoflast from 2031 or later (its Phase 2b reaches primary completion in October 2028 and a Phase 3 would follow); Bristol agreed on 10 Dec 2026 to buy its developer, Halia, for $1.8B upfront (secondary source).",
+   "Growth slowed to 5% quarter on quarter in Q3 2026 and 2025 sales were flat at $47M to $49M a quarter; ICER found the price of about $365,000 a year far above a cost-effective range and its panel voted 15-0 that the evidence did not show Rytelo better than standard care including luspatercept.",
+   "The company's costs absorb most of the drug's profit: Q3 2026 operating income was $5.8M on $60.1M of sales, and about $275M of claims as counted here (the Pharmakon loan due 2029 and Royalty Pharma's capped share of US sales) rank ahead of shareholders. Management plans to buy in another drug, and the shares have traded below $1.00, which risks a Nasdaq listing notice."
+  ],
+  "keyDebate": "Can Rytelo grow from about $240M a year to about $335M or more in the US second-line market before elritercept arrives about 2030 and ofirnoflast in 2031 or later, and will the company turn that into profit instead of spending it on a cost base built for two indications and on in-licensing? The model takes $380M of peak sales worldwide; the price needs only about $176M on the model value and about $330M once the costs the model leaves out are charged."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Rytelo commercially available in Germany, the first market of a gated European launch run with a commercialisation partner and contracted sales force",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Launch",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Available on time with first German patients treated; the company gives no European sales figure, so the win is the launch itself and, later, a price that holds near half the US net.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/886744/000119312526446203/d188608dex991.htm"
+  },
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (my estimate; a secondary page gives about 24 Feb, the company has not announced a date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and full-year 2026 results with 2027 guidance for Rytelo revenue and operating expenses",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Q4 2026 sales of $63M or more (the mid-to-high end of the 2026 range), 2027 revenue guidance whose midpoint is at or above the model's $268M, and operating expenses guided no higher than about $240M.",
+   "sourceUrl": "https://stockanalysis.com/stocks/gern/forecast/"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "From March 2027 (registry estimate)",
+   "certainty": "estimated",
+   "event": "First patient in OptIMize, the FDA-required Phase 4 comparison of the approved 7.1 mg/kg dose against 3.55 mg/kg in 100 patients (registry start March 2027 and completion January 2031, later than the December 2030 the FDA's timetable gives for the study; whether the FDA agreed to the later date was not found)",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Started by mid-2027 with the timetable for the final report (June 2031) kept; a lower dose with fewer cytopenias and similar transfusion independence would widen use.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07939451"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-04-30",
+   "dateLabel": "April 2027 (FDA post-marketing timetable)",
+   "certainty": "fixed",
+   "event": "Final report to the FDA on IMerge long-term safety, survival and efficacy (PMR 4631-4) and on predictors of response (PMC 4631-7)",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Regulatory",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "No new safety finding and no label change that narrows use; survival in line with the post hoc hazard ratio of 0.82 at 45 months.",
+   "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217779Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2027-05-01",
+   "windowEnd": "2027-05-01",
+   "dateLabel": "1 May 2027 (loan terms)",
+   "certainty": "fixed",
+   "event": "The make-whole on the Pharmakon loan ends; from then the $125M loan can be repaid or refinanced at a 3% premium (2% from 1 Nov 2027)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "Repaid from cash or refinanced at a lower rate than 10.86%, cutting about $13.6M a year of interest.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000041/gern-20260930.htm"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "Early May 2027 (estimated from the 6 May 2026 release)",
+   "certainty": "estimated",
+   "event": "First-quarter 2027 results: Rytelo sales and the first European sales",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Sales of $66M or more (growth of at least 5% a quarter) with ordering accounts still rising.",
+   "sourceUrl": "https://finviz.com/news/351157/geron-corporation-reports-first-quarter-2026-financial-results-and-recent-business-highlights"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (no date given; a medical meeting, my estimate)",
+   "certainty": "estimated",
+   "event": "Full IMpactMF analysis (overall survival, hazard ratio, events) at a medical meeting, as promised after the stop",
+   "assetId": "",
+   "type": "Medical meeting",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Survival close to best available therapy with no harm signal, so that nothing reflects on the MDS label; a clear deficit would not change the model, which gives myelofibrosis no value.",
+   "sourceUrl": "https://finviz.com/news/409910/geron-corporation-provides-update-on-phase-3-impactmf-clinical-trial-of-imetelstat-in-relapsedrefractory-myelofibrosis"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; month not given)",
+   "certainty": "guided",
+   "event": "Rytelo launched in France, the second European market",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Launch",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Launched in 2027 with early-access or negotiated pricing in place.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/886744/000119312526446203/d188608dex991.htm"
+  },
+  {
+   "date": "2027-08-05",
+   "windowEnd": "2027-08-12",
+   "dateLabel": "Early Aug 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Second-quarter 2027 results",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Sales of $68M or more in the quarter, on course for the model's $268M in 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/886744/000119312526336508/d158179dex991.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "September 2027 (FDA post-marketing timetable)",
+   "certainty": "fixed",
+   "event": "Final report of the mouse carcinogenicity study required by the FDA (PMR 4631-2; study completion January 2027)",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Regulatory",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "No carcinogenicity signal requiring a label change.",
+   "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217779Orig1s000ltr.pdf"
+  },
+  {
+   "date": "2027-11-04",
+   "windowEnd": "2027-11-12",
+   "dateLabel": "Early Nov 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Third-quarter 2027 results",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Sales of $70M or more in the quarter and operating income of $15M or more.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/886744/000119312526446203/d188608dex991.htm"
+  },
+  {
+   "date": "2027-12-27",
+   "windowEnd": "2027-12-27",
+   "dateLabel": "27 Dec 2027 (Orange Book date; extension decision not dated)",
+   "certainty": "fixed",
+   "event": "Listed expiry of the composition patent (US 7,494,982) under an interim extension; the US patent office's final decision on which patent carries the term extension is pending",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "The extension granted on the use patent US 9,375,485, taking US protection to about August 2037 as the company plans; generic entry is in any case blocked by orphan exclusivity to June 2031 and by the use patents.",
+   "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=217779&Appl_type=N"
+  },
+  {
+   "date": "2028-02-24",
+   "windowEnd": "2028-03-05",
+   "dateLabel": "Late Feb 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and full-year 2027 results with 2028 guidance",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "2027 sales at or above the model's $268M and 2028 guidance at or above $325M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/886744/000119312526068523/d67820dex991.htm"
+  },
+  {
+   "date": "2028-03-24",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Registry primary completion 24 Mar 2028; results later (estimated)",
+   "certainty": "estimated",
+   "event": "Primary completion of Bristol's ELEMENT-MDS trial of Reblozyl against epoetin alfa in ESA-naive, not yet transfusion-dependent lower-risk MDS",
+   "assetId": "rytelo-lower-risk-mds",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "For Geron, a modest result: Reblozyl moving earlier still would send more patients to second line, where Rytelo competes, but a strong result widens Bristol's hold on the disease.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05949684"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "31 Mar 2028 (registry estimate)",
+   "certainty": "estimated",
+   "event": "Completion of the Children's Oncology Group Phase 1 of imetelstat with chemotherapy in children with relapsed AML, MDS or JMML, which serves the FDA's paediatric requirement (PMR 4631-1)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Completed on time with no new safety finding; it does not add a modelled use.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06247787"
+  }
+ ],
+ "assets": [
+  {
+   "id": "rytelo-lower-risk-mds",
+   "drug": "imetelstat",
+   "brand": "Rytelo",
+   "codes": "NDA 217779",
+   "indication": "Adults with low- to intermediate-1-risk myelodysplastic syndromes and transfusion-dependent anaemia (4 or more red-cell units over 8 weeks) who have not responded to, have lost response to or cannot take an erythropoiesis-stimulating agent (EU: very low to intermediate risk, without isolated del(5q))",
+   "modality": "oligonucleotide",
+   "target": "Telomerase (the RNA template of the enzyme)",
+   "mechanism": "A first-in-class telomerase inhibitor: an oligonucleotide that binds the RNA template of telomerase and inhibits the enzyme. It is given by intravenous infusion over two hours every four weeks, after premedication, at 7.1 mg/kg. The company presents the falls in platelets and neutrophils it causes as an on-target effect, and early falls went with better response in a post hoc analysis (ASH 2025); a 2023 review links the platelet falls to delayed maturation of megakaryocytes.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA on 6 Jun 2024 (full approval; the letter has no accelerated-approval terms) and by the European Commission on 7 Mar 2025. US sales $60.1M in Q3 2026; Germany expected by the end of 2026 and France in 2027. FDA-required work still to do: the OptIMize dose comparison (registry start March 2027, completion January 2031, later than the FDA's December 2030 date for the study; whether the FDA agreed to the later date was not found), the IMerge final report (April 2027), mouse and rat carcinogenicity studies (reports September 2027 and August 2031), the paediatric trial (report December 2032) and manufacturing commitments to 2029. The label was updated on 14 Apr 2026 to say no clinically significant QT prolongation was seen. The myelofibrosis Phase 3 (IMpactMF) was stopped on 28 Oct 2026; that use gets no line.",
+   "designations": "US orphan designation for MDS (Dec 2015) and orphan drug exclusivity to 6 Jun 2031 (Orange Book, ODE-482); Fast Track in lower-risk MDS (Oct 2017); EU orphan designation for MDS (Jul 2020), kept at authorisation. NCE exclusivity was requested but the Orange Book lists none as of 14 Dec 2026. No breakthrough designation found.",
+   "rights": "Wholly owned worldwide: discovered and developed at Geron, with an exclusive licence to the former Janssen collaboration's IP and no economic obligation to Janssen; the company says it has no material licence agreements and the 10-Q says no royalties other than Royalty Pharma's are payable. Royalty Pharma takes a capped share of US net sales (see debtNote). In Europe Geron books the sales and pays a commercialisation partner and contracted sales force (Germany and France agreements to 31 Dec 2028; names and fees not disclosed); Tanner Pharma runs named-patient supply elsewhere. Unspecified contingent in-licence milestones are mentioned in the filings without amounts. Drug substance is made in South Korea and the vials in Italy by contract manufacturers.",
+   "econType": "owned",
+   "netMarginPct": 61,
+   "econNote": "My estimate at maturity. US sales (about $335M of the $380M peak, 88%): cost of goods about 6% of sales (Q3 2026's 10% held a $4.8M inventory write-off, and earlier-expensed inventory keeps it below that for at least a year per the 10-Q; the drug is a synthetic oligonucleotide, cheaper to make than a protein), selling, market access, medical affairs, patient services and distribution about 29% (commercial $15.6M and medical affairs $3.7M in Q3 2026, about $77M a year or 32% of today's sales; about $97M at peak (29% of $335M), my estimate, with the field force already in place) = 65%. Sales outside the US (about $45M, 12%): about 35%, after the partner's fees and contracted sales force and at about half the US price. (335 x 65 + 45 x 35) / 380 = 61.4, so 61%; the second check moved it one point from the first draft's 62% with the lower peak (the same sum at $420M gave 61.8). The Royalty Pharma share of US sales (7.75% at these sales, capped) is counted in debt, not here. Tariffs: the drug is imported from South Korea and Italy, both in the 15% band of the April 2026 tariff proclamation, which exempts orphan drugs from trade-deal countries; I take Rytelo as exempt (my inference) and deduct nothing. Comparisons in the tracker: Agios's mitapivat 56% (US 65%, outside the US 35%), Denali's Avlayah 56% before its royalty (a protein with 16% cost of goods), Zevra's Miplyffa 55% (selling cost high against sales). General and administrative cost and research are not in the margin; they are in the spending estimate.",
+   "peakSalesUSDm": 380,
+   "peakSalesBasis": "My estimate, not consensus; worldwide end-market sales at peak, about 2030, as the engine holds them flat to loss of exclusivity. US: the chief executive puts second-line lower-risk MDS at about 8,000 US patients (Q2 2026 release); ICER counted about 13,200 US patients with lower-risk MDS needing treatment for anaemia (2024). Today: $60.1M in Q3 2026, $240.5M a year. At a list price of about $365,000 a year (ICER, 2024), less the 19% to 25% of gross the company deducts (10-Q), and with half of patients on a reduced dose and four in five having doses held (label), I take about $250,000 of net revenue per patient-year on drug, so about 960 patient-years today; at a median 8 months on treatment (label; responders stay longer, a median of about a year transfusion-free) and a mean of about 0.85 years, that is about 1,100 to 1,200 starts a year. In Q3 2026, 38% of starts were in first or second line (call summary, secondary). Peak: about 1,575 US starts a year x 0.85 years = about 1,340 patient-years x $250,000 = about $335M. The 1,340 patient-years are about 17% of the 8,000 second-line patients; yearly starts are not set against that figure, which counts patients in second line, not yearly entries into it (those were not found). What holds it there: Reblozyl takes most ESA-naive patients after COMMANDS (58.5% against 31.2% for epoetin alfa) and is approved after ESA failure in patients with ring sideroblasts, so Rytelo's ground is mainly patients without ring sideroblasts and those Reblozyl has failed; its cytopenias need frequent blood counts and dose holds, which limit use in community practice; elritercept (Takeda; RENEW primary completion September 2028, about the same 8-week independence in Phase 2, 38.5% single-arm) would reach the same second-line patients about 2030, and ofirnoflast (Bristol, an oral drug; Phase 2b primary completion October 2028) about 2031 or later. US sales may touch about $350M to $400M about 2030 and then ease toward $340M by 2034 as those two arrive; the engine holds the peak flat to 2036 and cannot show a decline inside the plateau, so the peak is set below the level sales may touch about 2030 to allow for that easing. Outside the US: Germany by the end of 2026 and France in 2027, a gated launch through service providers; no European patient count was found. I assume about 375 patient-years at about $120,000, about half the US net (my assumption for German and French prices) = $45M. Total $380M. Against comparables: Reblozyl sold $274M in 2020, its first full year in MDS, $1,008M in 2023 and $2,327M in 2025 (all uses, including beta-thalassaemia), with first-line MDS from August 2023 (Bristol releases); Rytelo was flat at $47M to $49M a quarter through 2025 and then grew 25% in three quarters. The model's path is $268M in 2027, $325M in 2028, $372M in 2029 and $380M from 2030. Published figures: consensus revenue $235.1M for 2026 and $336.7M for 2027 (five analysts, stockanalysis.com); the 2027 figure is about $69M above the model's $268M, further above it than it was the first draft's $276M; the lead of $830M of revenue in 2032 could not be verified; no peak estimate dated after the IMpactMF stop was found, and older figures seen only in search summaries (Visible Alpha $2.1B to $2.7B by 2035; Evaluate past $1B in 2030) included myelofibrosis. Mine is lower than those because myelofibrosis is gone, growth slowed to 5% a quarter in Q3, ICER's panel found no evidence Rytelo beats standard care including luspatercept, and two rivals owned by Takeda and Bristol arrive in the plateau years. Range: $240M (sales stall at today's rate) to $520M (Rytelo becomes the usual second-line choice without ring sideroblasts and the rivals slip). The $380M is an estimate of share, not a sourced forecast. The second check lowered it from the first draft's $420M: the same facts with a smaller share, because the draft's own path has US sales easing after 2030 while the engine held $420M flat to 2036, growth slowed to 5% in Q3 2026 and gross-to-net is guided up in Q4 (to the low-to-mid twenties from 19.3% in Q3).",
+   "currentAnnualSalesUSDm": 240.5,
+   "launchYear": 2024.5,
+   "yearsToPeak": 5,
+   "loeYear": 2036.0,
+   "loeBasis": "Rytelo is an NDA drug, so copies come through abbreviated (ANDA) applications; the FDA published guidance for generic imetelstat in May 2026, a sign of interest. What blocks a copy: orphan exclusivity for the only approved use to 6 Jun 2031 (Orange Book); the composition patent US 7,494,982, listed to 27 Dec 2027 under an interim extension (its maximum with the extension is December 2030); use patents US 9,375,485 and 12,442,000 to 15 Mar 2033; and US 12,171,778 to 16 Jun 2039, which covers treating MDS patients not previously given a hypomethylating agent or lenalidomide. The company applied to extend five patents and only one can be extended; it plans to keep the choice open and gives US exclusivity 'into 2037', which is the 2033 use patent extended to about August 2037. No NCE exclusivity is listed and no Paragraph IV challenge was found. I take the start of 2036: the company's date less about a year and a half for the risk that the extension falls elsewhere or that the use patents, which cover the only use, are challenged before 2037. Without NCE exclusivity (none listed, Orange Book, read 14 Dec 2026) nothing stops a generic application being filed now; approval is blocked by the orphan exclusivity to 6 Jun 2031 and then by use patents that cover the only approved use, so a copy cannot leave that use off its label. Only one patent can carry the term extension: if it is 9,375,485, patent 12,442,000 still ends in March 2033. Patent 12,171,778 (to 16 Jun 2039) has independent claims on patients not previously given a hypomethylating agent or lenalidomide and on patients without del(5q), which between them cover most labelled use, so it is more than marginal, but its validity is untested (the commercial checker read the claims). The date is a judgment, about 60% on August 2037 and 40% on 2033, and the tracker has no single rule on term extensions. Europe: orphan market exclusivity and data protection to March 2035 (my arithmetic from the 7 Mar 2025 authorisation), use patents to November 2033 with supplementary protection possible to 2038, about a tenth of sales. Medicare: an infused drug paid under Part B; as a non-biologic it could be selected for price-setting seven years after approval, for a price in effect about the ninth year (2033), before my exclusivity date. But the 2025 budget act excludes drugs whose approved uses are all for rare diseases, and Rytelo's only use is an orphan one, so it is very probably excluded as long as no non-orphan use is approved (my inference). It is also outside the GLOBE Part B pricing model as an orphan-only drug (my inference from the final rule). Erosion: the engine classes an oligonucleotide with the biologics, so sales fall to 80% in the first year after 2036 and to 24% in the sixth; generic oligonucleotides are hard to make and few have been approved. Imetelstat is an NDA drug whose copies would be substitutable generics, so the engine's biologic curve for oligonucleotides may be slow for it; the input follows the approved-oligonucleotide lines in the IONS, ALNY and ARWR records. With the small-molecule curve the value would be $1.62 a share ($1.06 after costs) instead of $1.79. With exclusivity at 2033.2 (no extension holds) it is $1.52 ($0.96); at 2034.0, $1.60 ($1.05); at 2037.0, $1.87 ($1.31); on the company's date (August 2037, 2037.6), $1.92 ($1.36).",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the US (6 Jun 2024, a full approval on a randomised Phase 3) and the EU (7 Mar 2025), so the odds are 100% by the tracker's rules, and the stress test keeps them there. No regulatory decision is pending for this use; the post-marketing studies (dose comparison, carcinogenicity, long-term safety) could change the label but not the approval. The risk is commercial and sits in the peak-sales estimate: how far sales grow from today's $240M against Reblozyl, elritercept due about 2030 and ofirnoflast later. The ±10-point sensitivity on approval odds does not apply to an approved drug; the commercial sensitivities are in researchNotes.",
+   "keyTrial": "IMerge (NCT02598661): Phase 2/3; the Phase 3 part randomised 178 patients 2:1 to imetelstat 7.1 mg/kg every four weeks or placebo, double-blind, at 118 sites in 17 countries; transfusion-dependent lower-risk MDS (4 or more units over 8 weeks) after ESA failure or ineligibility; 62% had ring sideroblasts and about 90% had had an ESA. Primary endpoint: red-cell transfusion independence for 8 weeks or more. Study completion October 2026; final report to the FDA April 2027. Next: OptIMize (NCT07939451), a Phase 4 comparison of 7.1 and 3.55 mg/kg in 100 patients, open to patients after luspatercept, starting about March 2027.",
+   "efficacy": "IMerge Phase 3 (label): 8-week transfusion independence 39.8% (47 of 118) against 15.0% (9 of 60), p<0.001; 24-week independence 28.0% against 3.3%, p<0.001; median duration of independence about 52 weeks against 13.3 weeks (hazard ratio 0.2); median haemoglobin rise 3.6 g/dL among responders (company deck). Post hoc at 45 months: hazard ratio for death 0.82, progression to AML similar to placebo; the trial was not powered for survival. A real-world study at EHA 2026 (Moffitt) was described by the company as generally consistent, without figures.",
+   "safety": "Label, IMerge (118 on drug, 59 on placebo): Grade 3 or 4 falls in platelets 65% against 8% and in neutrophils 72% against 7%, 80% of Grade 3 or 4 cytopenias recovering to Grade 2 or better within two to four weeks (company); serious adverse reactions 32%; one fatal sepsis (0.8%); 15% stopped for adverse reactions, 49% had dose reductions and 80% dose interruptions; infusion reactions need premedication with an antihistamine and hydrocortisone. Warnings for thrombocytopenia, neutropenia, infusion reactions and embryo-fetal toxicity; no boxed warning. QT: no clinically significant prolongation at the maximum dose (label update of April 2026). The FDA required mouse and rat carcinogenicity studies. History: a clinical hold in 2014 over persistent low-grade liver test abnormalities, lifted the same year. The myelofibrosis monitoring committee saw no new safety signal in October 2026.",
+   "evidenceGaps": "No head-to-head trial against Reblozyl, and no controlled result found in patients whom luspatercept has failed (OptIMize will admit them). No published European patient count, testing rate or net price; no net price for Rytelo or Reblozyl. The split of Rytelo sales by line and by ring sideroblast status is not disclosed beyond a call summary. No 2027 guidance. The patent term extension decision, and which patent carries it, are not known. The full IMpactMF data have not been released.",
+   "nextCatalyst": "Q4 2026 results and 2027 guidance, late February 2027 (date not announced); Germany launch by the end of 2026; the IMerge final report to the FDA in April 2027.",
+   "competition": "Reblozyl (luspatercept, Bristol Myers Squibb; injected every three weeks) is approved for ESA-naive lower-risk MDS whether or not patients need regular transfusions (COMMANDS: 58.5% against 31.2% for epoetin alfa on 12-week independence with a haemoglobin rise) and after ESA failure in patients with ring sideroblasts (MEDALIST: 8-week independence 37.9% against 13.2%); Bristol says it is gaining first-line share, and its US exclusivity is estimated to 2031, with a use patent to 2033. ESAs, hypomethylating agents, lenalidomide (del(5q)) and transfusions are the other options. Coming: elritercept (Takeda, licensed from Keros), in Phase 3 after ESA failure (RENEW, 225 patients, primary completion September 2028) and against epoetin alfa in ESA-naive patients (ELRISE-MDS, 300, April 2029); Phase 2 8-week independence 38.5% (52% with SF3B1 mutation), median duration 110.9 weeks. Ofirnoflast (an oral NLRP3 inhibitor from Halia, which Bristol agreed on 10 Dec 2026 to buy for $1.8B upfront, secondary source; 2031 or later, since a Phase 3 would follow the Phase 2b): 8-week independence in 10 of 18 transfusion-dependent patients in an all-Asian Phase 2a, Phase 2b started November 2026. Earlier: R289 (Rigel), roxadustat (new Phase 3 from 2027), oral azacitidine (Phase 2/3), luspatercept in non-transfusion-dependent patients (ELEMENT-MDS). No other telomerase inhibitor is approved or in late trials.",
+   "categoryName": "Lower-risk MDS: anaemia",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Reblozyl (luspatercept, Bristol Myers Squibb), elritercept (Takeda/Keros, Phase 3), ofirnoflast (Bristol via Halia, Phase 2b), R289 (Rigel, Phase 1b), ESAs (epoetin alfa, darbepoetin alfa), hypomethylating agents, lenalidomide.",
+   "risks": [
+    "Growth stalls near today's $240M a year, as sales did through 2025, because community haematologists avoid a drug that needs close blood-count monitoring",
+    "Reblozyl's first-line use leaves fewer patients for second line, and elritercept (from about 2030) or ofirnoflast (2031 or later) takes the second-line patients",
+    "The patent term extension falls on the composition patent and the use patents are challenged, bringing generic copies before 2036",
+    "A non-orphan use approved later would start the Medicare price-setting clock; European prices or the gated launch disappoint",
+    "The OptIMize or carcinogenicity studies lead to a narrower or more restrictive label"
+   ],
+   "sources": [
+    {
+     "name": "Rytelo (imetelstat) US prescribing information, revised April 2026 (DailyMed)",
+     "date": "2026.04.22",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0fab7ca-e578-43c5-9df6-bdaff4182257"
+    },
+    {
+     "name": "FDA approval letter, NDA 217779 (post-marketing requirements and commitments)",
+     "date": "2024.06.06",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217779Orig1s000ltr.pdf"
+    },
+    {
+     "name": "FDA approval letter, NDA 217779/S-006 (QT labelling)",
+     "date": "2026.04.14",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217779Orig1s006ltr.pdf"
+    },
+    {
+     "name": "Geron 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000041/gern-20260930.htm"
+    },
+    {
+     "name": "Geron Q3 2026 results press release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526446203/d188608dex991.htm"
+    },
+    {
+     "name": "Geron Q2 2026 results press release (8-K Exhibit 99.1; second-line patient estimate)",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526336508/d158179dex991.htm"
+    },
+    {
+     "name": "Geron 10-K for 2025",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000008/gern-20251231.htm"
+    },
+    {
+     "name": "Geron corporate presentation, January 2026 (8-K Exhibit 99.2)",
+     "date": "2026.01.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000003/geroncorporatedeck-janua.htm"
+    },
+    {
+     "name": "FDA Orange Book: patents and exclusivity for NDA 217779 (read 14 Dec 2026)",
+     "date": "2026.12.14",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=217779&Appl_type=N"
+    },
+    {
+     "name": "Federal Register: regulatory review period for the Rytelo patent term extension (FR Doc. 2026-02903)",
+     "date": "2026.02.13",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-13/pdf/2026-02903.pdf"
+    },
+    {
+     "name": "FDA draft product-specific guidance for generic imetelstat sodium",
+     "date": "2026.05.01",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/psg/PSG_217779.pdf"
+    },
+    {
+     "name": "Google Patents: US 12,171,778 (methods of treating MDS)",
+     "date": "2024.12.24",
+     "url": "https://patents.google.com/patent/US12171778B2/en"
+    },
+    {
+     "name": "EMA: Rytelo EPAR page (last updated 19 Nov 2026)",
+     "date": "2026.11.19",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rytelo"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT02598661 (IMerge)",
+     "date": "2025.09.01",
+     "url": "https://clinicaltrials.gov/study/NCT02598661"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07939451 (OptIMize, Phase 4 dose comparison)",
+     "date": "2026.11.01",
+     "url": "https://clinicaltrials.gov/study/NCT07939451"
+    },
+    {
+     "name": "Reblozyl (luspatercept-aamt) US prescribing information, revised October 2026 (DailyMed)",
+     "date": "2026.10.20",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8"
+    },
+    {
+     "name": "Bristol Myers Squibb 10-K for 2025 (Reblozyl exclusivity and share)",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm"
+    },
+    {
+     "name": "Bristol Myers Squibb Q4 2021 results release (Reblozyl sales 2020 and 2021)",
+     "date": "2022.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427222000047/q42021ex991.htm"
+    },
+    {
+     "name": "Bristol Myers Squibb Q4 2023 results release (Reblozyl sales 2022 and 2023)",
+     "date": "2024.02.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427224000020/q42023ex991-filing.htm"
+    },
+    {
+     "name": "Bristol Myers Squibb Q4 2025 results release (Reblozyl sales 2024 and 2025)",
+     "date": "2026.02.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm"
+    },
+    {
+     "name": "Bristol Myers Squibb 10-Q for the quarter ended 30 Sep 2026 (Reblozyl sales)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
+    },
+    {
+     "name": "CheckRare: elritercept Phase 2 results in lower-risk MDS (secondary source)",
+     "date": "2026.02.11",
+     "url": "https://checkrare.com/elritercepts-effect-on-transfusion-independence-in-patients-with-myelodysplastic-syndromes/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06499285 (elritercept RENEW Phase 3)",
+     "date": "2026.12.14",
+     "url": "https://clinicaltrials.gov/study/NCT06499285"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07422480 (elritercept ELRISE-MDS Phase 3)",
+     "date": "2026.12.14",
+     "url": "https://clinicaltrials.gov/study/NCT07422480"
+    },
+    {
+     "name": "OncLive: ofirnoflast Phase 2a results in lower-risk MDS (secondary source)",
+     "date": "2026.09.10",
+     "url": "https://www.onclive.com/view/ofirnoflast-elicits-durable-transfusion-independence-hematologic-improvement-in-lower-risk-mds"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07738510 (ofirnoflast Phase 2b)",
+     "date": "2026.12.14",
+     "url": "https://clinicaltrials.gov/study/NCT07738510"
+    },
+    {
+     "name": "BioPharma Dive: Bristol Myers Squibb to acquire Halia Therapeutics (ofirnoflast)",
+     "date": "2026.12.10",
+     "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/"
+    },
+    {
+     "name": "pharmaphorum: ICER on Rytelo's price and evidence (secondary source)",
+     "date": "2024.08.23",
+     "url": "https://pharmaphorum.com/news/icer-says-gerons-just-approved-rytelo-too-pricey"
+    },
+    {
+     "name": "Sidley: IRA orphan-drug exclusion widened by the 2025 budget act",
+     "date": "2025.07.15",
+     "url": "https://www.sidley.com/en/insights/newsupdates/2025/07/key-inflation-reduction-act-amendment-broadens-us-protection-for-orphan-drugs"
+    },
+    {
+     "name": "Covington: CMS finalises the GLOBE Part B most-favoured-nation model",
+     "date": "2026.10.02",
+     "url": "https://www.cov.com/news-and-insights/insights/2026/10/cms-finalizes-mfn-pricing-in-medicare-part-b-through-globe-model"
+    },
+    {
+     "name": "White House fact sheet: Section 232 tariffs on patented pharmaceuticals",
+     "date": "2026.04.02",
+     "url": "https://whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-bolsters-national-security-and-strengthens-u-s-supply-chains-by-imposing-tariffs-on-patented-pharmaceutical-products"
+    },
+    {
+     "name": "Analyst ratings, targets and revenue estimates (stockanalysis.com, S&P Global data; secondary source)",
+     "date": "2026.12.14",
+     "url": "https://stockanalysis.com/stocks/gern/forecast/"
+    },
+    {
+     "name": "Earnings Whispers summary of the Q3 2026 call (Finviz; secondary source, AI-assisted)",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415556/geron-turns-profitable-as-rytelo-demand-accelerates-but-the-myelofibrosis-failure-leaves-a-one-product-story"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Geron 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000041/gern-20260930.htm"
+  },
+  {
+   "name": "Geron Q3 2026 results press release (8-K Exhibit 99.1)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526446203/d188608dex991.htm"
+  },
+  {
+   "name": "Geron 10-K for 2025",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000008/gern-20251231.htm"
+  },
+  {
+   "name": "Geron 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000037/gern-20260630.htm"
+  },
+  {
+   "name": "Geron 10-Q for the quarter ended 31 Mar 2026",
+   "date": "2026.05.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000032/gern-20260331.htm"
+  },
+  {
+   "name": "Geron Q2 2026 results press release (8-K Exhibit 99.1; second-line patient estimate)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526336508/d158179dex991.htm"
+  },
+  {
+   "name": "Geron Q1 2026 results press release (Finviz copy of GlobeNewswire; secondary source)",
+   "date": "2026.05.06",
+   "url": "https://finviz.com/news/351157/geron-corporation-reports-first-quarter-2026-financial-results-and-recent-business-highlights"
+  },
+  {
+   "name": "Geron Q4 and full-year 2025 results press release (8-K Exhibit 99.1)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526068523/d67820dex991.htm"
+  },
+  {
+   "name": "Geron 2026 guidance press release (8-K Exhibit 99.1, filed 12 Jan 2026)",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000003/jpm2026pressrelease_finalx.htm"
+  },
+  {
+   "name": "Geron corporate presentation, January 2026 (8-K Exhibit 99.2)",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000003/geroncorporatedeck-janua.htm"
+  },
+  {
+   "name": "Geron 8-K: IMpactMF Phase 3 discontinued (Exhibit 99.1)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526436272/d43013dex991.htm"
+  },
+  {
+   "name": "Geron release: update on the IMpactMF Phase 3 trial (Finviz copy; secondary source)",
+   "date": "2026.10.28",
+   "url": "https://finviz.com/news/409910/geron-corporation-provides-update-on-phase-3-impactmf-clinical-trial-of-imetelstat-in-relapsedrefractory-myelofibrosis"
+  },
+  {
+   "name": "Geron release: Rytelo data at ASH 2026 (Finviz copy; secondary source)",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/415481/geron-corporation-to-present-data-highlighting-clinical-and-biological-activity-of-rytelo-imetelstat-at-ash-2026"
+  },
+  {
+   "name": "Rytelo (imetelstat) US prescribing information, revised April 2026 (DailyMed)",
+   "date": "2026.04.22",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0fab7ca-e578-43c5-9df6-bdaff4182257"
+  },
+  {
+   "name": "FDA approval letter, NDA 217779 (post-marketing requirements and commitments)",
+   "date": "2024.06.06",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/217779Orig1s000ltr.pdf"
+  },
+  {
+   "name": "FDA approval letter, NDA 217779/S-006 (QT labelling)",
+   "date": "2026.04.14",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217779Orig1s006ltr.pdf"
+  },
+  {
+   "name": "FDA Orange Book: patents and exclusivity for NDA 217779 (read 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=217779&Appl_type=N"
+  },
+  {
+   "name": "Federal Register: regulatory review period for the Rytelo patent term extension (FR Doc. 2026-02903)",
+   "date": "2026.02.13",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-13/pdf/2026-02903.pdf"
+  },
+  {
+   "name": "FDA draft product-specific guidance for generic imetelstat sodium",
+   "date": "2026.05.01",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/psg/PSG_217779.pdf"
+  },
+  {
+   "name": "Google Patents: US 12,171,778 (methods of treating MDS)",
+   "date": "2024.12.24",
+   "url": "https://patents.google.com/patent/US12171778B2/en"
+  },
+  {
+   "name": "EMA: Rytelo EPAR page (last updated 19 Nov 2026)",
+   "date": "2026.11.19",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rytelo"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT02598661 (IMerge)",
+   "date": "2025.09.01",
+   "url": "https://clinicaltrials.gov/study/NCT02598661"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07939451 (OptIMize, Phase 4 dose comparison)",
+   "date": "2026.11.01",
+   "url": "https://clinicaltrials.gov/study/NCT07939451"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04576156 (IMpactMF)",
+   "date": "2026.06.01",
+   "url": "https://clinicaltrials.gov/study/NCT04576156"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05371964 (IMproveMF)",
+   "date": "2026.08.01",
+   "url": "https://clinicaltrials.gov/study/NCT05371964"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05583552 (IMpress, posted results)",
+   "date": "2026.09.01",
+   "url": "https://clinicaltrials.gov/study/NCT05583552"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07320235 (IMAGINE)",
+   "date": "2026.04.01",
+   "url": "https://clinicaltrials.gov/study/NCT07320235"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06247787 (Children's Oncology Group paediatric trial)",
+   "date": "2026.12.14",
+   "url": "https://clinicaltrials.gov/study/NCT06247787"
+  },
+  {
+   "name": "OncLive: imetelstat plus ruxolitinib at ASH 2024 (secondary source)",
+   "date": "2025.01.06",
+   "url": "https://onclive.com/view/imetelstat-plus-ruxolitinib-demonstrates-tolerable-safety-profile-in-myelofibrosis"
+  },
+  {
+   "name": "Targeted Oncology: IMbark survival comparison at ASCO 2026 (secondary source)",
+   "date": "2026.05.22",
+   "url": "https://www.targetedonc.com/view/imetelstat-sustains-significant-survival-benefit-in-r-r-myelofibrosis"
+  },
+  {
+   "name": "Waksal et al., review of imetelstat safety, Blood Advances",
+   "date": "2023.05.01",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10424149"
+  },
+  {
+   "name": "Reblozyl (luspatercept-aamt) US prescribing information, revised October 2026 (DailyMed)",
+   "date": "2026.10.20",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8"
+  },
+  {
+   "name": "Bristol Myers Squibb 10-K for 2025 (Reblozyl exclusivity and share)",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb Q4 2021 results release (Reblozyl sales 2020 and 2021)",
+   "date": "2022.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427222000047/q42021ex991.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb Q4 2023 results release (Reblozyl sales 2022 and 2023)",
+   "date": "2024.02.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427224000020/q42023ex991-filing.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb Q4 2025 results release (Reblozyl sales 2024 and 2025)",
+   "date": "2026.02.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000002/a2025q4ex991.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb 10-Q for the quarter ended 30 Sep 2026 (Reblozyl sales)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
+  },
+  {
+   "name": "CheckRare: elritercept Phase 2 results in lower-risk MDS (secondary source)",
+   "date": "2026.02.11",
+   "url": "https://checkrare.com/elritercepts-effect-on-transfusion-independence-in-patients-with-myelodysplastic-syndromes/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06499285 (elritercept RENEW Phase 3)",
+   "date": "2026.12.14",
+   "url": "https://clinicaltrials.gov/study/NCT06499285"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07422480 (elritercept ELRISE-MDS Phase 3)",
+   "date": "2026.12.14",
+   "url": "https://clinicaltrials.gov/study/NCT07422480"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05949684 (luspatercept ELEMENT-MDS)",
+   "date": "2026.12.14",
+   "url": "https://clinicaltrials.gov/study/NCT05949684"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07738510 (ofirnoflast Phase 2b)",
+   "date": "2026.12.14",
+   "url": "https://clinicaltrials.gov/study/NCT07738510"
+  },
+  {
+   "name": "OncLive: ofirnoflast Phase 2a results in lower-risk MDS (secondary source)",
+   "date": "2026.09.10",
+   "url": "https://www.onclive.com/view/ofirnoflast-elicits-durable-transfusion-independence-hematologic-improvement-in-lower-risk-mds"
+  },
+  {
+   "name": "BioPharma Dive: Bristol Myers Squibb to acquire Halia Therapeutics (ofirnoflast)",
+   "date": "2026.12.10",
+   "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/"
+  },
+  {
+   "name": "pharmaphorum: ICER on Rytelo's price and evidence (secondary source)",
+   "date": "2024.08.23",
+   "url": "https://pharmaphorum.com/news/icer-says-gerons-just-approved-rytelo-too-pricey"
+  },
+  {
+   "name": "Sidley: IRA orphan-drug exclusion widened by the 2025 budget act",
+   "date": "2025.07.15",
+   "url": "https://www.sidley.com/en/insights/newsupdates/2025/07/key-inflation-reduction-act-amendment-broadens-us-protection-for-orphan-drugs"
+  },
+  {
+   "name": "Covington: CMS finalises the GLOBE Part B most-favoured-nation model",
+   "date": "2026.10.02",
+   "url": "https://www.cov.com/news-and-insights/insights/2026/10/cms-finalizes-mfn-pricing-in-medicare-part-b-through-globe-model"
+  },
+  {
+   "name": "White House fact sheet: Section 232 tariffs on patented pharmaceuticals",
+   "date": "2026.04.02",
+   "url": "https://whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-bolsters-national-security-and-strengthens-u-s-supply-chains-by-imposing-tariffs-on-patented-pharmaceutical-products"
+  },
+  {
+   "name": "Analyst ratings, targets and revenue estimates (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/gern/forecast/"
+  },
+  {
+   "name": "Earnings Whispers summary of the Q3 2026 call (Finviz; secondary source, AI-assisted)",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/415556/geron-turns-profitable-as-rytelo-demand-accelerates-but-the-myelofibrosis-failure-leaves-a-one-product-story"
+  },
+  {
+   "name": "Q3 2026 earnings call transcript (Webull; secondary source)",
+   "date": "2026.11.04",
+   "url": "https://www.webull.com/news/15865823980788736"
+  },
+  {
+   "name": "Investing.com: Leerink cuts its target after the Q3 2025 sales miss (secondary source)",
+   "date": "2025.11.05",
+   "url": "https://ng.investing.com/news/analyst-ratings/geron-stock-price-target-lowered-to-2-by-leerink-on-rytelo-sales-93CH-2188185"
+  },
+  {
+   "name": "Geron proxy statement (DEF 14A; option and award overhang at 26 Mar 2026)",
+   "date": "2026.04.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000088674426000024/gern-20260407.htm"
+  },
+  {
+   "name": "Geron 8-K: December 2025 restructuring plan",
+   "date": "2025.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000088674425000074/gern-20251210.htm"
+  },
+  {
+   "name": "Geron 8-K: first amendment to the Pharmakon loan agreement",
+   "date": "2026.01.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526003388/d88250d8k.htm"
+  },
+  {
+   "name": "Geron Form S-3ASR with the $150M at-the-market prospectus",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526084228/d118024ds3asr.htm"
+  },
+  {
+   "name": "Geron 8-K: 2026 annual meeting results",
+   "date": "2026.05.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/886744/000119312526241842/d76653d8k.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list and XBRL facts for Geron (read 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://data.sec.gov/submissions/CIK0000886744.json"
+  },
+  {
+   "name": "SEC XBRL company facts for Geron (Q3 2026 10-Q balance sheet, inventory and cash-flow figures; read 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886744.json"
+  }
+ ],
+ "researchNotes": "Researched on request on 14 Dec 2026 from three fact files (finances; drugs, trials, regulatory and patents; market and competitors) compiled that day from SEC filings, Geron's releases, the FDA approval letter, label and Orange Book, the Federal Register, ClinicalTrials.gov, Bristol Myers Squibb's filings and trade press. EDGAR's main site refused scripted requests, so filings were read in a browser tab and the filing list and XBRL facts came from data.sec.gov. Call transcripts and call summaries, Finviz copies of releases, analyst figures and trade press are secondary and marked so in the source list. Model check (engine run on the final inputs, valuation date 2026.9, commercial-stage discount rate 10.5%, tax 21%): Rytelo $1,147M (all of the drug value; present value of sales $1,176M less development $29M); plus cash $337.5M less debt $274.5M = equity $1,210M; $1.79 per diluted share (675.45M), +85% against $0.97. After costs $1.23 (+27%): $96M a year to 2031.9, present value $378M, no raise. Stress test $1.36 (+40%; Rytelo $853M); stress test after costs $0.80 (-18%). At the 14 Dec 2026 close of $0.93 the gaps are +93%, +33%, +46% and -14%. Model sales: $268M in 2027, $325M in 2028, $372M in 2029, $380M from 2030 to 2035 and $304M in 2036. Sensitivities (each from a copy of the record with one input changed; where the peak or the margin changes, the spending is worked out again by the same rule, because lower sales leave a larger gap; figures are the model value, the value after costs and, where given, the stress test after costs): the price equals the model value at about $176M of peak sales and the value after costs at about $330M (spending $106M a year there; $166M and $322M at $0.93); with the spending held at $96M the second figure would be about $315M. The stress test after costs reaches the price at a peak of about $421M ($0.97 at $420M, $0.99 at $425M). The mean analyst target of $3.40 needs about $780M on the model value. Peak at half ($190M; spending $135M): $1.03, $0.24. Peak held at today's $240.5M ($125M): $1.23, $0.50, $0.21. Peak $280M ($117M): $1.39, $0.71, $0.37. Peak $300M ($112M): $1.47, $0.81, $0.46. The first draft's $420M ($88M at margin 61%): $1.95, $1.44, $0.97. Peak $520M ($67M): $2.36, $1.96, $1.39. Peak at the unverified $830M lead: $3.61. Margin 53% instead of 61%: $1.56 ($1.16 after costs, the spending falling to $69M a year); 69%: $2.02 ($1.30, spending $123M a year), so the value after costs moves far less than the model value, because the cost rule charges back what a higher margin credits; margin 55% ($76M): $1.62, $1.18, $0.79; 62% ($99M): $1.82, $1.24, $0.80; 65% ($110M): $1.91, $1.27, $0.80. Peak one year later (six years to peak, spending held): $1.75 ($1.19 after costs, $0.77 under the stress test after costs; the first draft's $1.37 after costs was a slip for $1.39 on its own inputs); seven years: $1.71 ($1.15). Exclusivity at 2033.2, if no extension holds: $1.52 ($0.96, $0.59); 2034.0: $1.60 ($1.05, $0.66); 2035.0: $1.70 ($1.14); 2037.0: $1.87 ($1.31, $0.86); on the company's August 2037 (2037.6): $1.92 ($1.36, $0.89). Erosion on the small-molecule curve after 2036: $1.62 ($1.06, $0.67). Royalty Pharma at its carrying value of $129.0M instead of $149.5M (debt $254.0M): $1.82 ($1.26, $0.83); at its present value on the final sales (debt $272.4M): $1.79 ($1.24). Inventory counted at $45M: $1.86 ($1.30, $0.86). Development cost $40M instead of $30M: $1.78 ($1.22). Discount rate 12%: $1.68 ($1.13). Spending without stock compensation ($77M a year): $1.34 after costs and $0.91 under the stress test after costs; on the cost base held flat only ($88M): $1.28 and $0.85; on it growing 3% only ($105M): $1.18 and $0.75; at the first draft's $92M: $1.26 and $0.82; no spending: $1.79 and $1.36. With the spending charged at $96M a year to the end of exclusivity (2036.0) instead of the five-year limit: $0.94 after costs (-3%) and $0.51 under the stress test after costs (-48%). With Q4 2026 as guidance implies it as the operating base ($52M a year): $1.49 after costs and $1.05 under the stress test after costs. The approval-odds and launch-timing sensitivities do not apply to an approved drug; no smaller line and no assumed royalty rate exist. Remaining development cost of the line, $30M, my estimate, charged by the engine within six months: OptIMize (100 patients over about four years, about $150,000 to $200,000 a patient including monitoring, $15M to $20M), the IMerge close-out and final report (about $3M), the mouse and rat carcinogenicity studies (about $6M), support for the Children's Oncology Group paediatric trial (about $3M) and the manufacturing commitments (about $2M). It overlaps with the research the spending estimate holds flat (the rule's harder standard). Not modelled, no line: (1) IMpactMF, imetelstat against best available therapy in 327 patients with myelofibrosis after a JAK inhibitor, stopped on 28 Oct 2026 when the monitoring committee said it was unlikely to meet its survival endpoint; no survival figures released; the 10-Q says no approval can be sought in that use. Its Phase 2 (IMbark) had a median survival of 28.1 months at 9.4 mg/kg and 30.7 months against 15.4 months in a post hoc matched comparison (ASCO 2026, secondary), which the Phase 3 did not bear out. Wind-down cost is not disclosed; the chief financial officer said spending on it would not fall much in 2026, and the flat cost base in the spending estimate carries it. (2) IMproveMF (NCT05371964), imetelstat added to ruxolitinib in myelofibrosis, Phase 1, 30 patients, no dose-limiting toxicity, 9.4 mg/kg chosen; at ASH 2024 the median spleen volume change at week 24 was 2.8% and the median symptom change -5 (17 patients, secondary), figures that are now stale: updated posters were shown at ASH 2025 and at ASH 2026 on 12 Dec 2026, and their content was not read; Cohort A will no longer recruit; primary completion February 2027. No basis for peak sales or a timeline after the Phase 3 failure in the same disease. (3) IMpress (NCT05583552, investigator-led, higher-risk MDS or AML after hypomethylating agents): completed, 1 responder in 46. (4) IMAGINE (relapsed AML with azacitidine and venetoclax, Mount Sinai, recruiting; first data at ASH 2026, not found), the Children's Oncology Group paediatric trial, a Wisconsin maintenance trial after transplant and an MD Anderson Phase 2 in MDS/MPN overlap (both not yet recruiting): investigator trials with no results. (5) A next-generation oral telomerase inhibitor in discovery and preclinical lymphoid work: no person dosed, no timing. Their costs are in the spending estimate through the flat cost base. Choices that follow the tracker's conventions: commercial-stage profile (10.5%); one line, as the rules allow; Royalty Pharma counted once, in debt at the present value of its payments on the model's sales (worked out at the first draft's $420M peak and kept as the cautious figure; about $147M on the final sales); the Pharmakon loan in debt at face; tax losses not valued; stock compensation counted as a cost; cash at 30 Sep 2026 with no adjustment for cash earned since. The spending follows the README's rule for companies with drugs on the market, worked out with the scripts kept in the research folder. Where other tracker records use different market figures: Keros's record counts about 45,000 treated transfusion-dependent lower-risk MDS patients in the US, five large EU countries and Japan and an elritercept net price of about $75,000 a year; Rigel's record counts about 25,000 US transfusion-dependent lower-risk MDS patients and about $100,000 for R289, an oral drug. This record starts from the company's 8,000 US second-line patients and ICER's 13,200 US patients needing anaemia treatment, and uses about $250,000 per patient-year for Rytelo, because that is what today's $240M of sales over about 960 patient-years implies at the list price of about $365,000 less the reported deductions. The prices differ because the drugs differ. The US patient counts differ too: Rigel's record assumes 25,000 transfusion-dependent patients, where ICER counted 13,200 needing treatment; neither record is changed here. Keros's record times elritercept's launch at 2030.4, the same as assumed here. Disagreements and gaps in the fact files: the Q4 2025 results release gave 2025 R&D of $73.7M and a net loss of $85.8M; the 10-K gives $71.4M and $83.5M, used here. The January 2026 guidance release is dated 2025 in its own text, a typo. The pre-funded warrant count at 30 Sep 2026 is inferred from the 31 Dec 2025 count. The date of the Q4 2026 results is not announced (a secondary page says about 24 Feb 2027; the first-pass lead said 26 Feb). Not found, and it matters: a net price for Rytelo or Reblozyl; European patient numbers and prices; any published peak-sales estimate dated after the IMpactMF stop, and consensus revenue after 2027 (the first pass's quick row carried figures of $452M for 2028, $676M for 2030 and $831M for 2032 from a data service the fact files could not verify; they are not used); 2027 guidance; the patent term extension decision; option counts by exercise price; headcount after the December 2025 cut; the IMpactMF wind-down cost; the ASH 2026 abstracts. The quick first-pass row (priced at the 25 Nov 2026 close) had $800M of peak sales, a 60% margin, $125M of debt and 690M diluted shares; none of its inputs was used. Second check, 14 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the record, one on the commercial case and one on odds, timing, costs, shares, grades and facts, and a review in Fable decided which of their changes to take. Changes: peak sales of Rytelo cut from $420M to $380M (US about $335M, about 1,340 patient-years at about $250,000, plus $45M outside the US: the same facts with a smaller share, because the first draft's own path has US sales easing after 2030 while the engine held $420M flat to 2036, growth slowed to 5% in Q3 2026 and gross-to-net is guided up in Q4); the margin from 62% to 61%, the first draft's own sum at the lower peak ((335 x 65 + 45 x 35) / 380 = 61.4); the spending from $92M to $96M a year to 2031.9, the README rule rerun on the final sales and margin (gaps of $83M to $99M a year with the cost base flat and $91M to $114M with it growing 3%, midpoint present value $378M); and the odds that the Pharmakon loan is repaid or refinanced once the make-whole ends on 1 May 2027 from 60% to 30%, since nothing from the company points to it and a 3% premium still applies (no value effect). Corrected: the peak basis set yearly starts against the 8,000 second-line patients, a count of patients, not of yearly entries, and called its peak the level that averages the expected path, when a peak held flat to 2036 overstates a path that eases after 2030; NCCN's Category 1 in second line is for ESA-eligible patients with or without ring sideroblasts, not for both groups (ESA-ineligible patients with ring sideroblasts are Category 2A); elritercept was called about three years behind, and its dates are now given (RENEW primary completion 15 Sep 2028); ofirnoflast was put at about 2030 in several places, when its Phase 2b reaches primary completion in October 2028 and a Phase 3 would follow, so 2031 or later; Bristol agreed to buy its developer, Halia, for $1.8B upfront, not the drug; the 52-week high of $2.01 is intraday (the highest close was $1.95 on 24 Feb 2026); patent 12,171,778 was called upside only, when its independent claims cover most labelled use, though its validity is untested; the IMproveMF figures in the pipeline evidence are from ASH 2024 and stale; the value after costs with six years to peak was $1.39 on the first draft's inputs, not $1.37; the Royalty Pharma payments on the final sales reach about $143M by mid-2031 and end in late 2035; and the Nasdaq position, the OptIMize dates against the FDA's timetable and the reasons for keeping inventory at nothing are now stated. Both checkers and the review kept the read, Cheap for a reason, and both grades, long-term assets Solid and pipeline promise Contested: the price is below the model value and below the value after costs, but the stress test after costs is 18% below the price, so the record does not pass both tests. The first draft's values were $1.98 a share, $1.45 after costs, $1.50 under the stress test and $0.96 under the stress test after costs; the final ones are $1.79 (+85%), $1.23 (+27%), $1.36 (+40%) and $0.80 (-18%). Put plainly: the value holds after costs and under the stress test taken one at a time, not under both together; there is no dilution in it (no raise and no new shares are assumed; there is no dated runway and no going-concern statement, the 92.8M options at an average $1.99 add nothing at $0.97, and nothing has been issued since the 30 Oct 2026 cover count); and it rests on sales rising from $240M to about $330M or more and staying there to 2036, and on the rule's five-year limit for costs (charged at $96M a year to 2036.0 the value after costs is $0.94, about the share price). With every approval certain the value is unchanged at $1.79, since the only line is approved. An in-licensing deal paid in cash or shares, which management has said it wants, is not in the model. Not taken: exclusivity to 2037.0 (commercial checker, medium-low confidence: it raises the value below the medium confidence a rise needs, patent 12,171,778 is untested and the term-extension decision is not known; $1.87, $1.31 after costs); debt of about $269.5M with Royalty Pharma valued at the lower peak (commercial checker; it raises the value by under a cent, the review's own figure is $272.4M, and the larger debt is the cautious figure; $1.80, $1.24); inventory counted at about $45M (odds checker, low confidence: it raises the value on low confidence and the cash-flow statement argues against it; $1.86, $1.30, and $0.86 under the stress test after costs). The commercial checker's whole set (peak 380, margin 62, exclusivity 2037.0, spending 100, debt 269.5) would give $1.91, $1.33 after costs and $0.86 under the stress test after costs. New since the draft: nothing; no filing of any kind followed the Form 4s of 16 Nov 2026 (filing list read 14 Dec 2026), and a web search on 14 Dec 2026 found no company news after the fact files. Checked again when the changes were applied: in the SEC's XBRL data for the Q3 10-Q, 644,238,859 shares at 30 Oct 2026, cash $69.179M, loan carrying value $120.439M, Royalty Pharma liability $129.042M, inventory $126.603M, cash put into inventory $21.164M in nine months of 2026 and $77.922M in 2025, write-offs $11.197M, Q3 revenue $60.190M and operating income $5.799M; the SEC filing list (nothing after the Form 4s of 16 Nov 2026); the Orange Book (7,494,982 to 27 Dec 2027; 9,375,485 and 12,442,000 to 15 Mar 2033; 12,171,778 to 16 Jun 2039; orphan exclusivity ODE-482 to 6 Jun 2031; no NCE exclusivity); the Q3 2026 release (BioSpace copy: sales $60.1M, up 5% on Q2; demand up 10%; about 1,700 ordering accounts; 2026 revenue at the mid-to-high end of $220M to $240M; operating expenses $220M to $230M; Germany by the end of 2026, France in 2027); RENEW on ClinicalTrials.gov (225 patients, primary completion 15 Sep 2028); and the Q3 10-Q itself (the Royalty Pharma tiers and caps, gross-to-net of 19.3% in Q3 and the low-to-mid twenties guided for Q4, $31.6M of binding purchase commitments, the make-whole to 1 May 2027 and the 3% prepayment premium to 1 Nov 2027). All held. Not re-checked: the pre-funded warrant count (inferred from the 31 Dec 2025 count; Q3 weighted basic shares agree with it); the patent term extension decision and which patent carries it; whether any Paragraph IV certification has been filed; the claims and prosecution history of patent 12,171,778 beyond the commercial checker's reading; a net price for Rytelo or Reblozyl; European patient numbers and prices; yearly US entries into second line; consensus after 2027; the ASH 2026 posters of 12 and 13 Dec 2026 (IMproveMF, IMAGINE); whether the FDA agreed to OptIMize's later date; option counts by exercise price; daily closes between 30 Nov and 10 Dec 2026 and the text of Nasdaq's rule; the call transcript behind the finance chief's remark that 2027 costs will rise.",
+ "valueCase": {
+  "whyCheap": "At $0.97 the market value is $653M on 673.3M shares (common plus pre-funded warrants). Cash is $337.5M and debt $274.5M (the $125M Pharmakon loan and $149.5M for Royalty Pharma's capped share of US sales), so the market pays about $590M for Rytelo, about 2.5 times its $240M of yearly sales. The model values Rytelo at $1,147M, which with net cash of $63M gives $1.79 per diluted share, +85% against the price, and $1.23 after the overhead and research the model does not charge (+27%). The shares fell 16% to $0.97 on 28 Oct 2026, when the myelofibrosis Phase 3 was stopped, and are 52% below the 52-week intraday high of $2.01 (50% below the highest close, $1.95 on 24 Feb 2026); what is left is one drug in one use whose sales were flat through 2025 and grew 5% in Q3 2026, against Bristol's Reblozyl, elritercept due about 2030 and ofirnoflast later, inside a company whose costs absorb most of that drug's profit (operating income $5.8M in Q3 2026). The five analysts' mean target of $3.40 needs about $780M of peak sales on this model.",
+  "marketFears": [
+   "Nothing beyond Rytelo after the myelofibrosis Phase 3 was stopped, and management's plan to buy in another drug",
+   "Growth slowing again after a flat 2025, with severe cytopenias limiting use outside specialist centres",
+   "Reblozyl's first-line hold, and elritercept (Takeda, about 2030) and ofirnoflast (Bristol, through its $1.8B purchase of Halia; 2031 or later) aimed at the same second-line patients",
+   "A cost base built for two indications that leaves little profit, with about $275M of loan and royalty claims ahead of shareholders",
+   "A share price below $1.00 and the risk of a Nasdaq listing notice",
+   "A generic guidance published in May 2026 and an exclusivity date that rests on a pending patent extension"
+  ],
+  "closesGap": [
+   {
+    "event": "Germany launch (guided by end of 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Q4 2026 results and 2027 guidance (estimated late February 2027)",
+    "date": "2027-02-24"
+   },
+   {
+    "event": "Q1 2027 results: sales growth and first European sales (estimated)",
+    "date": "2027-05-06"
+   },
+   {
+    "event": "Q2 2027 results (estimated)",
+    "date": "2027-08-05"
+   },
+   {
+    "event": "Q3 2027 results: a year of 2027 sales against the model's $268M (estimated)",
+    "date": "2027-11-04"
+   },
+   {
+    "event": "Patent term extension decision on the Rytelo patents (date not known; composition patent listed to 27 Dec 2027)",
+    "date": "2027-12-27"
+   }
+  ],
+  "trapRisks": [
+   "Sales stall near today's $240M a year: with that as the peak the model value is $1.23 and the value after costs $0.50 (the spending worked out again, $125M a year), below the price.",
+   "The company keeps its cost base and spends its cash on in-licensing: the cost rule charges costs for five years only; charged at $96M a year to the end of exclusivity in 2036 the value after costs is $0.94, about the share price, and $0.51 under the stress test after costs.",
+   "Elritercept (from about 2030) or ofirnoflast (2031 or later) takes second-line patients faster than assumed, or Reblozyl's first-line use shrinks the pool.",
+   "The patent extension falls on the composition patent and the use patents are challenged: exclusivity at 2034.0 gives $1.60 ($1.05 after costs), at 2033.2, if no extension holds, $1.52 ($0.96), and the small-molecule erosion curve $1.62 ($1.06).",
+   "A Nasdaq deficiency notice and a reverse split, or a raise under the $150M at-the-market programme at about $1, which the model does not assume.",
+   "Royalty Pharma's 2.0 times cap and the Pharmakon loan due November 2029 claim about $350M of future cash in all, before the loan's interest."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $337.5M at 30 Sep 2026; Q3 operating cash flow was +$10.3M and Q3 net income $1.4M, the first profitable quarter. Debt is the $125.0M Pharmakon loan (10.86%, interest only, due 1 Nov 2029) and the Royalty Pharma revenue participation, carried at $129.0M and counted here at $149.5M (worked out at the first draft's $420M peak and kept as the cautious figure; about $147M on the final sales). 2026 operating expenses are guided at $220M to $230M, and the chief financial officer expects them to rise somewhat in 2027. No equity has been sold since March 2024; a $150M at-the-market programme (TD Cowen) is unused, and an automatic shelf was filed on 2 Mar 2026. On the model's sales the company funds itself and can repay the loan from cash in 2029, so the record assumes no raise; with sales flat at today's rate it still ends 2029 with about $280M after repaying it (my arithmetic, in raiseBasis). No raise and no new shares are assumed: there is no dated runway and no going-concern statement, the 92.8M options at an average $1.99 add nothing at $0.97, and nothing has been issued since the 30 Oct 2026 cover count (filing list read 14 Dec 2026). An in-licensing deal paid in cash or shares, which management has said it wants, is not in the model.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "The model's equity value is $1.21B, or $1.79 per diluted share (675.45M), against the $0.97 price, +85%; after $96M a year of costs the drug model leaves out, charged for five years (present value $378M), with no raise, it is $1.23 (+27%); the stress test gives $1.36 (+40%) and the stress test after costs $0.80 (-18%), so it passes each test alone and not both, and the miss is no longer a rounding matter. The price equals the model value at about $176M of peak sales, below today's $240M rate, and the value after costs at about $330M (the spending worked out again at each peak; about $315M with it held at $96M), against $380M modelled. I read the discount as having a reason, not as a mispricing, for four reasons. First, the value after costs leans on the rule's five-year limit: the gap between what the model credits and what the company earns is still $83M to $114M a year in 2031, and charged at $96M a year to the end of exclusivity in 2036.0 it leaves $0.94, about the share price, and $0.51 under the stress test after costs. Second, the peak is my estimate, 58% above today's sales, for a drug whose 2025 sales were flat and whose growth slowed to 5% a quarter in Q3 2026. Third, it is one drug in one use, with elritercept (Takeda) due about 2030 and ofirnoflast (Bristol) in 2031 or later, in the plateau years. Fourth, management intends to buy in another drug, so the cash the model counts may not stay with shareholders. At the 14 Dec 2026 close of $0.93 the figures are +93%, +33% and, under the stress test after costs, -14%. What would make it a mispricing: 2027 sales at or above the model's $268M with costs held, which the next four quarterly reports will show."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Rytelo (imetelstat), telomerase inhibitor, transfusion-dependent lower-risk MDS",
+  "reason": "Rytelo is approved in the US and the EU on a randomised Phase 3 (8-week transfusion independence 39.8% against 15.0%, 24-week 28.0% against 3.3%), wholly owned, first in its class and the only telomerase inhibitor on the market, with US orphan exclusivity to June 2031, use patents to 2033 (about 2037 if extended) and a patent to 2039, and very probably outside Medicare price-setting as an orphan-only drug (my inference). Its weaknesses are separate: it is one product in one use, and the myelofibrosis failure removed the second leg; Reblozyl is ahead in first line, with elritercept due about 2030 and ofirnoflast later aimed at the same patients; sales were flat through 2025; and the cytopenias limit its use. It is graded Solid because the drug is approved on a randomised Phase 3, wholly owned and protected to about 2036. Neither Unproven nor Short-lived fits by the definitions: there is controlled proof, exclusivity runs past 2032, sales are growing, and it is neither a me-too nor a partner's drug. Sales below $300M a year in 2028 would argue for Short-lived.",
+  "exclusivityThrough": "2036",
+  "threats": [
+   "Reblozyl's first-line use, and in second line elritercept (Takeda) from about 2030 and ofirnoflast (Bristol) from 2031 or later",
+   "Generic copies if the patent extension falls on the composition patent and the use patents are challenged (FDA generic guidance published May 2026)",
+   "A cost base and in-licensing plans that keep the drug's profit from reaching shareholders"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Solid by the second check: the drug is approved on a randomised Phase 3, wholly owned and protected to about 2036, and neither Unproven nor Short-lived fits by the definitions, as in the AGIO, URGN and ARQT records. The reason now names the weaknesses separately, and the 2039 patent is described as covering most labelled use but untested. Sales below $300M a year in 2028 would argue for Short-lived."
+ },
+ "spending": {
+  "date": "2026-12-14",
+  "checked": true,
+  "annualUSDm": 96,
+  "annualBasis": "Worked out by the README's rule for companies with drugs on the market. Q3 2026 at an annual rate: product revenue $240.5M, total costs $217.6M (cost of goods $24.2M, R&D $50.8M, selling, general and administrative $142.8M, a restructuring credit of $0.3M), operating income $23.2M. The restructuring credit is too small to matter; the $4.8M inventory write-off in cost of goods stays in, because write-offs recurred every quarter ($11.2M in nine months). Stock compensation ($4.8M in Q3, $19.3M a year) counts as a cost. The model credits Rytelo with $164M of pre-tax profit in 2027 (61% of $268M, the margin fully stepped up from the third year after the 2024 launch) and charges the line's $30M of post-marketing development within six months, so it has the company earning $134M against $48M on the cost base held flat (today's $23.2M plus 89.9% gross margin on the $27.7M of added sales): a gap of $86M. Along the model's own sales the gap is $86M in 2027, $99M in 2028 (no development charged from then, the cost base held), $85M in 2029 and $83M in 2030 and 2031 with the cost base flat (present value $345M at 10.5%), or $91M, $111M, $103M, $107M and $114M if costs other than cost of goods ($193.4M a year) grow 3% a year ($411M). It does not close within five years, so it is charged to the limit: the midpoint present value is $378M, and $96M a year charged to 2031.9 comes to $378M, about $0.56 a share. The second check reran the rule on the final peak ($380M) and margin (61%): $96M in place of the first draft's $92M. Without stock compensation it is $77M a year. Where the money goes: general and administrative cost (about $66M a year in Q3, stock compensation included), research outside the line's post-marketing work (the myelofibrosis wind-down, investigator trials, IMproveMF, discovery; about $40M to $50M a year), and the part of today's selling cost and cost of goods above the margin's 39% of sales (about $8M). Cross-check against what the company spends: at today's sales the model covers about $94M of cost of goods and selling inside the margin, $96M here and $30M once for development, about $220M in the first year, against $217.6M at the Q3 rate and 2026 guidance of $220M to $230M. Q4 2026 as the guidance implies it (operating expenses about $49M against sales of about $63M to $66M) would give a gap of about $52M a year, $1.49 a share after costs and $1.05 under the stress test after costs; the rule uses the latest reported quarter. There is no dated runway and no going-concern statement. No raise and no new shares are assumed: the 92.8M options, at an average exercise price of $1.99, add nothing at $0.97, and nothing has been issued since the 30 Oct 2026 cover count (filing list read 14 Dec 2026). The value after costs leans on the rule's five-year limit: charged at $96M a year to the end of exclusivity (2036.0) it would be $0.94, about the share price, and $0.51 under the stress test after costs. Not counted: an in-licensing deal paid in cash or shares, which management has said it wants.",
+  "untilYear": 2031.9,
+  "untilBasis": "The gap is still open after five years in both cases ($83M a year in 2031 with the cost base flat, $114M with it growing 3% a year), and Rytelo's exclusivity is modelled to 2036, so the rule's five-year limit from the 2026.9 valuation date sets 2031.9.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. Cash was $337.5M at 30 Sep 2026 and Q3 operating cash flow +$10.3M. The cash schedule on the model's final sales with the cost base flat (my arithmetic; the Royalty Pharma payments are in operating cash flow, as the company reports them): 2027 operating income about $48M, plus stock compensation $19M, less Pharmakon interest $13.6M, less Royalty Pharma payments about $20M, plus interest income about $11M, less capital spending about $1M = about +$43M; 2028 about +$91M; 2029 about +$131M before repaying the $125M loan in November 2029. Cash would be about $390M at the end of 2027, $480M at the end of 2028 and $485M at the end of 2029 after repayment; with costs growing 3% a year about $35M less by 2029. The schedule leaves out cash put into inventory: $21.2M in nine months of 2026 and $77.9M in 2025 (cash-flow statement, SEC XBRL data); at $20M to $30M a year it would take about $60M to $90M by the end of 2029 and still leave no shortfall. With sales flat at today's $240.5M, cash still grows about $20M a year and ends 2029 near $280M after repaying the loan. No shortfall to 2031.9, so no raise and no new shares; the $150M at-the-market programme is unused. An in-licensing deal paid in cash or shares is not assumed.",
+  "_checkNote": "The second check reproduced the rule's arithmetic and reran it on the final peak ($380M) and margin (61%): the gap still never closes within five years, so the block runs to the 2031.9 limit at $96M a year (present value $378M) in place of $92M, with no raise and no new shares. It added to the cash schedule the cash the company puts into inventory, which still leaves no shortfall, and set out that the value after costs leans on the five-year limit: charged at $96M a year to 2036.0 it is $0.94, about the share price."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-14",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "",
+  "drug": "imetelstat with ruxolitinib",
+  "indication": "Myelofibrosis, first line with ruxolitinib (IMproveMF, Phase 1)",
+  "stage": "Phase 1",
+  "evidence": "The only unapproved use still in a company trial is imetelstat added to ruxolitinib in myelofibrosis: a 30-patient open-label Phase 1 with no dose-limiting toxicity and 9.4 mg/kg chosen for expansion; at ASH 2024 the median spleen volume change at week 24 was 2.8% and the median symptom score change -5 (17 patients, secondary). These figures are stale: updated IMproveMF posters were shown at ASH 2025 and on 12 Dec 2026 at ASH 2026, and their content was not read. The Phase 3 of imetelstat alone in myelofibrosis after a JAK inhibitor was stopped on 28 Oct 2026 as unlikely to meet its survival endpoint. It has no line and no value in the model: the record's value rests on the approved drug.",
+  "vsStandard": "No comparison possible: no efficacy endpoint has been reported against ruxolitinib alone, and the median spleen volume change of 2.8% at week 24 is far from the 35% reduction that myelofibrosis trials use as their endpoint.",
+  "mechanism": "Telomerase inhibition is validated in lower-risk MDS by Rytelo's approval, but not in myelofibrosis, where the only pivotal trial failed.",
+  "path": "No registrational design agreed in myelofibrosis; the company says approvals in other uses are not expected for a number of years, if ever.",
+  "risk": "The failed Phase 3 in the same disease, and Cohort A of IMproveMF closed to recruitment without a stated reason.",
+  "provesIt": {
+   "event": "IMproveMF primary completion (registry, February 2027) and the full IMpactMF analysis at a medical meeting (not dated)",
+   "date": "2027-02-28"
+  },
+  "_checkNote": "Kept at Contested by the second check: the only unapproved use left in a company trial is an open-label Phase 1 of imetelstat with ruxolitinib, and the pivotal trial of the same drug in myelofibrosis was stopped as unlikely to meet its endpoint. The evidence quoted is from ASH 2024 (17 patients, secondary) and is now called stale; the ASH 2025 and ASH 2026 posters were not read."
+ }
+}

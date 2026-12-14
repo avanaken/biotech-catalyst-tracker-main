@@ -1,0 +1,641 @@
+{
+ "ticker": "ETRA",
+ "name": "Electra Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "South San Francisco, California",
+ "website": "https://www.electra-therapeutics.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. Electra listed by an initial public offering priced on 17 Sep 2026 (23,333,334 shares at $15.00, gross $350.0M; first trade 18 Sep 2026 on the Nasdaq Global Select Market; closed 21 Sep 2026; the underwriters' option on 3,500,000 more shares lapsed unused). Its EDGAR file to 14 Dec 2026 holds only the IPO documents, the Q3 10-Q and results 8-K of 12 Nov 2026, Forms 3 and 4 and holders' Schedules 13D and 13G. OrbiMed (about 11% at the IPO, buying in the open market from 3 to 10 Nov 2026) filed a Schedule 13D stating an investment purpose and no plans or proposals. Holders of substantially all pre-IPO shares (39.4M converted preferred shares plus option shares) are locked up through 16 Mar 2027. No other company holds rights in any Electra drug. Electra was formed in 2018 inside Star Therapeutics and spun out in June 2023; the services agreement with Star ended on 31 Oct 2025.",
+ "profile": "clinical_stage",
+ "oneLiner": "Electra develops ipsoprubart, an antibody that removes the overactive macrophages and T cells that drive secondary HLH, a hyperinflammatory syndrome that kills about half of adults with the cancer-linked form within two months: a single-arm registrational trial against an external control should finish enrolling in the second half of 2027.",
+ "whyOnList": "Picked by the owner on 14 Dec 2026 from a list of companies with only a quick model whose case might hold after costs (low spending against cash, and a value resting on one drug that can be checked). At $8.40 (11 Dec 2026 close) the market cap is $528M, about $126M above cash of $402.6M, which is what the market pays for ipsoprubart and the earlier work. The model puts ipsoprubart at -$29M (positive before its development cost, negative after it at 40% odds of approval) and the shares at $5.74 (-32% against the price), or $1.60 after overhead, early research and a raise; with approval treated as certain the drug is worth about $116M, a little less than the $126M the market pays. The price equals the model value at about $557M of peak sales in secondary HLH against the $200M modelled, and the value after costs at about $1.28B. The next 18 months turn on enrolment completion (second half of 2027), the drug-product plant's inspection status and SURPASS topline, which on the registry date of March 2028 could come in mid-2028.",
+ "therapeuticAreas": [
+  "Hematology",
+  "Immunology"
+ ],
+ "market": {
+  "price": 8.4,
+  "priceDate": "2026-12-11",
+  "marketCapUSDm": 528.3,
+  "sharesBasicM": 62.89,
+  "sharesDilutedM": 65.04,
+  "sharesNote": "Basic: 62,866,792 shares at 6 Nov 2026 (10-Q cover, one class of common stock, no American depositary shares) plus 20,199 from the chief financial officer's option exercise at $4.96 on 8 Dec 2026 (Form 4 of 10 Dec 2026) = 62,886,991, about 62.89M; $8.40 x 62.89M = $528.3M. The count is built from 23,333,334 IPO shares, 39,404,292 shares from the preferred stock converted at the IPO, 99,837 from option exercises in the quarter and 29,329 earlier common shares. The 80,272 restricted shares the company treats as not yet issued for accounting are assumed to be inside the legal count (the 10-Q does not say; outside it they would add 0.08M). Other employee exercises since 6 Nov 2026 would not show on EDGAR; none is known. No warrants, pre-funded warrants, restricted stock units, performance units or convertible instruments are outstanding (10-Q notes 9, 10 and 12); the 364,802 performance options granted in February 2026 were cancelled in September 2026. Diluted adds options by the treasury method at $8.40: 8,215,688 options at 30 Sep 2026 at a weighted average exercise price of $8.49, of which 2,863,183 are the IPO grants at $15.00 (out of the money, assuming none forfeited) and the other 5,352,505 have an exercise cost of about $26.8M, about $5.01 each (8,215,688 x $8.49 less 2,863,183 x $15.00; the prospectus blocks of $4.92 and $7.03 agree). Less the 20,199 exercised on 8 Dec: 5,332,306 options costing $26.70M, which buy back 3.18M shares at $8.40, so 2.15M net new shares. Diluted = 62.89M + 2.15M = 65.04M. At the mean analyst target of $33.20 every option is in the money: 8,195,489 options costing about $69.65M buy back 2.10M shares, so 6.10M net new shares and a diluted count of about 68.98M. Not counted: 5,198,672 shares still available under the 2026 plan and its yearly increase of 5% of shares outstanding from 1 Jan 2027, and the employee purchase plan.",
+  "cashUSDm": 402.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No debt: the 10-Q states that no debt obligation was outstanding at 30 Sep 2026, and no royalty financing, equipment loan or contingent consideration is disclosed. The 2025 convertible notes ($40.0M from existing holders) converted into Series C preferred in October 2025, and all preferred stock converted at the IPO. Total liabilities were $17.9M at 30 Sep 2026: payables $8.1M, accruals $8.1M and operating lease liabilities $1.7M (left out of debt by the tracker's definition; the first pass's debt of about $2M was this lease). No payment had fallen due. Owed but not on the balance sheet: to the unnamed licensor of the transgenic-mouse platform that generated ipsoprubart, milestones of up to the low double-digit millions of dollars per antibody (assumed $10M, counted in ipsoprubart's remaining cost) and a low single-digit royalty on net sales for ten years from first sale in each country (assumed 2%, taken off the margin); payments under a separate non-exclusive licence and a manufacturing agreement are described as milestones and low single-digit royalties without amounts or counterparties.",
+  "quarterlyOpexUSDm": 25.1,
+  "runwayGuidance": "10-Q and Q3 release (12 Nov 2026): cash, cash equivalents and marketable securities of $402.5M at 30 Sep 2026, including about $320.0M of net IPO proceeds, are expected to fund planned operating expenses and capital spending into 2029. The prospectus says the IPO proceeds will not be enough to take the drugs through approval and sale, and the audited 2025 statements, before the IPO, carried a going-concern paragraph. No dollar guidance for 2026 or 2027 spending; the 10-Q says expenses will increase substantially. Operating cash use was $57.8M in the nine months to 30 Sep 2026 ($18.9M in Q3) and $60.5M in 2025. The IPO proceeds were earmarked about $220.0M for ipsoprubart in secondary HLH through topline results, a BLA and commercial readiness, about $25.0M for the T/NK-cell cancer trial and about $50.0M for ELA822.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 33.2,
+  "analystRatingSummary": "6 analysts (S&P Global data on stockanalysis.com, read 14 Dec 2026; secondary source): 5 Strong Buy, 1 Buy; mean target $33.20, median $32, range $30 to $36. Named targets: H.C. Wainwright $30 (reiterated 14 Dec 2026), J.P. Morgan $36 (20 Nov 2026), Evercore ISI $36 (13 Nov 2026), Jefferies $32 (initiated 13 Oct 2026); Cantor initiated on 13 Oct 2026 without a target shown. Other aggregators show means of $33.50 and $34.17 (headline and search excerpts only, not used). No analyst's peak-sales or revenue forecast was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Electra has no partner, collaboration or out-licence, so no contracted partner payment exists. Tax: federal net operating losses of $102.6M (no expiry), state losses of $14.6M (expiring from 2038) and research credits of about $0.5M federal and under $0.1M in California at 31 Dec 2025, with no ownership change found under Section 382 to that date; the tracker taxes every drug's profit at 21% and does not value tax losses, so these are unvalued upside (the IPO in September 2026 may have caused an ownership change; not studied). Not valued for lack of a basis for peak sales or timing: ELA822, a SIRP-gamma antibody that removes activated T cells, in a healthy-volunteer Phase 1 in Europe since September 2026 (data guided for the first half of 2027, a first trial in patients for mid-2027, no disease named); ipsoprubart in relapsed or refractory T-cell and NK-cell cancers, in a Phase 1 since May 2026 with no results (initial data guided for the second half of 2027); and SIRP antibodies in discovery. Their costs are in the yearly spending. The tracker gives no value to the antibody library as such.",
+ "thesis": {
+  "bull": [
+   "No drug is approved for secondary HLH in adults and there is no standard of care: today's treatment is dexamethasone with off-label etoposide, anakinra, ruxolitinib or other drugs, and about half of adults with the cancer-linked form die within two months in the series the company cites (Vanderbilt, 59 patients, with MD Anderson, Memorial Sloan Kettering and Mayo); a separate, independent 2026 Hamburg series of 49 adults found a median survival of 56 days.",
+   "In the 12 frontline adults with cancer-linked HLH in the Phase 1b, all were alive eight weeks after diagnosis, all responded by week 4 (10 partial, 2 modified complete responses), 11 of 11 evaluable patients left hospital, and ferritin, sCD25 and CRP fell by a median of 61%, 69% and 83%.",
+   "Breakthrough therapy (FDA) and PRIME (EMA) designations for secondary HLH, plus orphan drug and fast track designations; the company says it is the first investigational therapy to hold both Breakthrough and PRIME in this disease, and the analysis plan of the registrational trial was developed in consultation with the FDA.",
+   "Wholly owned worldwide with no partner, two issued US patents covering the antibody, to 2041 before any extension, and twelve years of US biologic exclusivity from approval, for which the company believes it qualifies, and $402.6M of cash with no debt that the company says lasts into 2029, past the expected topline.",
+   "Diagnosed cases are rising: the company's claims analysis counts 12,621 secondary HLH episodes in the US in 2025 against 5,609 in 2016, and about 200 hospitals treat about half of the diagnosed patients, which suits a small hospital sales force."
+  ],
+  "bear": [
+   "The registrational trial is single-arm: about 47 evaluable patients with lymphoma-linked HLH against at least 94 patients from a retrospective records study, weighted by propensity score. The prospectus's risk factors say the company believes it aligned with the FDA on the single-arm approach at the design stage and that this does not guarantee acceptance; no meeting type, success threshold or statement that one trial suffices is disclosed, and the FDA or EMA may ask for a randomized trial.",
+   "The efficacy case rests on 12 patients. The eight-week survival figure moved from 88% (7 of 8, July 2024 data cut) to 92% (December 2024) to 100% from diagnosis (prospectus, September 2026) without explanation; responses were mostly partial, chemotherapy was given alongside, and trial patients are fitter than those in the historical series.",
+   "The contract plant that makes ipsoprubart's drug product was classified Official Action Indicated after an FDA inspection that ended in March 2026 and must shut temporarily for remediation, with no timeline and no second source for drug substance; the FDA may delay approval of a BLA that includes the plant.",
+   "Sobi, which sells Gamifant (emapalumab), starts a Phase 3 of it in lymphoma- and EBV-linked secondary HLH on 30 Dec 2026 (about 80 patients in the main cohort), with registry primary completion in July 2028, about four months after Electra's, and its drug is already on the market for two other forms of HLH.",
+   "Cheap, familiar off-label regimens are written into hospital protocols, and the first doses of an expensive drug fall inside the hospital's fixed payment per stay (mean stay 17 days in the inpatient sample), although most of the 12-week course, which can be given under the skin, falls after discharge and outside it; comparable acute hospital drugs plateau at about $200M a year (Defitelio) or launched slowly (Giapreza).",
+   "The company's patient count of about 12,600 a year is its own claims analysis and is several times what independent inpatient studies imply; no peer-reviewed clinical paper on ipsoprubart exists."
+  ],
+  "keyDebate": "Will the FDA approve a drug for an acute, lethal disease on a 47-patient single-arm trial weighted against retrospective controls, and if it does, how many of the few thousand adults with cancer-linked HLH a year in the US will get an expensive new antibody rather than cheap off-label drugs or Sobi's emapalumab? The model takes a 40% chance of approval and $200M of peak sales; the price needs about $557M of peak sales at those odds."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-30",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "30 Dec 2026 (registry start date of Sobi's trial)",
+   "certainty": "estimated",
+   "event": "Sobi's Phase 3 of emapalumab (Gamifant) in lymphoma- and EBV-linked secondary HLH (NCT07961343, about 160 patients, primary endpoint survival at day 60) is due to start; it competes with SURPASS for the same patients and sites",
+   "assetId": "ipsoprubart-secondary-hlh",
+   "type": "Competitor",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "For Electra: a slow start at the shared centres (SURPASS's NIH, Columbia, Cornell, Memorial Sloan Kettering, Atlanta and University College London Hospitals sites are in cities where Sobi lists sites), leaving SURPASS's enrolment and its four-month lead to primary completion intact.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07961343"
+  },
+  {
+   "date": "2027-03-16",
+   "windowEnd": "2027-03-16",
+   "dateLabel": "16 Mar 2027 (end of the IPO lock-up)",
+   "certainty": "fixed",
+   "event": "IPO lock-up ends: holders of substantially all pre-IPO shares (39.4M converted preferred shares plus option shares, against 62.9M outstanding) may sell from 17 Mar 2027",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Venture holders keep their shares or sell in orderly blocks; OrbiMed, which bought in November 2026, keeps adding.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458476/etra-20260930.htm"
+  },
+  {
+   "date": "2027-03-25",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Mar 2027 (estimated; first annual report)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the first 10-K: cash at year end, 2027 plans and any update on the drug-product plant's inspection status",
+   "assetId": "ipsoprubart-secondary-hlh",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Cash near $375M, runway still into 2029, and a stated date or progress on remediation at the drug-product plant.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458464/etra-ex99_1.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (guided)",
+   "certainty": "guided",
+   "event": "Healthy-volunteer data for ELA822, the SIRP-gamma antibody (randomized, placebo-controlled single ascending doses in Europe; ELA822 has no line in the model)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Dose-dependent, reversible depletion of activated T cells with a half-life that allows infrequent dosing, no serious infections or infusion reactions, and a named first disease.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458464/etra-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided, subject to regulatory approval)",
+   "certainty": "guided",
+   "event": "First trial of ELA822 in patients with a T cell-mediated immune or inflammatory disease (Phase 1/2; disease not yet named; giant cell arteritis and graft-versus-host disease were studied in animal models)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "A named disease with a clear T-cell rationale, an FDA IND as well as the European clearance, and no change to the cash runway.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458476/etra-20260930.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Not guided (my estimate: before a BLA in late 2028)",
+   "certainty": "estimated",
+   "event": "The contract plant that makes ipsoprubart's drug product completes remediation and the FDA lifts its Official Action Indicated status (inspection ended March 2026; a temporary shutdown is planned; the company calls the timeline uncertain)",
+   "assetId": "ipsoprubart-secondary-hlh",
+   "type": "Regulatory",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Reinspection with OAI status lifted before the BLA is filed, or a second drug-product site qualified, with no interruption of trial supply.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526395670/d61940d424b4.htm"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (guided)",
+   "certainty": "guided",
+   "event": "Initial data from the Phase 1 of ipsoprubart in relapsed or refractory T-cell and NK-cell cancers (NCT07465835; dose finding in about 6 to 18 patients, up to 84 in all; this use has no line in the model)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Responses on monotherapy in relapsed peripheral T-cell lymphoma well above the 25% to 29% that belinostat and pralatrexate gave, including complete responses, with a regimen chosen for expansion.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07465835"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (guided)",
+   "certainty": "guided",
+   "event": "Enrolment of the SURPASS registrational programme completed (Cohort A, up to 70 adults with newly diagnosed cancer-linked HLH, about 47 of them evaluable with lymphoma as the trigger; and the COMPASS external control of at least 94 patients)",
+   "assetId": "ipsoprubart-secondary-hlh",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Enrolment complete in 2027 as guided, with the COMPASS control of 94 or more patients locked, and a quarter given for topline.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458464/etra-ex99_1.htm"
+  },
+  {
+   "date": "2028-05-15",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Q2 to Q3 2028 (my estimate from the registry's primary completion of March 2028; not guided)",
+   "certainty": "estimated",
+   "event": "SURPASS topline: eight-week survival from diagnosis in about 47 adults with lymphoma-linked HLH against the propensity-weighted COMPASS control (NCT05416307)",
+   "assetId": "ipsoprubart-secondary-hlh",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Eight-week survival of about 85% or more against about 50% to 75% in the weighted control, with the difference holding across the sensitivity analyses of the weighting, response by day 29 in most patients and no new safety signal.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05416307"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "After topline, mid to late 2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise to fund the launch: the cash lasts to about the end of 2029 on the model's costs (the company says into 2029), before sales cover costs; I assume about $110M of new equity",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Money raised after a clear topline at a price above today's, or a partner outside the US paying up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458476/etra-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ipsoprubart-secondary-hlh",
+   "drug": "ipsoprubart",
+   "brand": "none yet",
+   "codes": "ELA026",
+   "indication": "Newly diagnosed secondary hemophagocytic lymphohistiocytosis (sHLH) in adults, first in the malignancy-associated form with lymphoma as the trigger",
+   "modality": "antibody",
+   "target": "SIRP-alpha, SIRP-beta1 and SIRP-gamma",
+   "mechanism": "Fully human IgG1 antibody with an enhanced-effector Fc that binds SIRP-alpha and SIRP-beta1 on macrophages and monocytes and SIRP-gamma on activated T cells, and removes those cells by antibody-dependent killing and engulfment. It does not block CD47 signalling through SIRP-alpha, unlike the SIRP-alpha blockers tested in cancer. In monkeys the depletion reversed once blood levels fell below about 0.1 ug/mL. Given as a priming dose, three daily loading doses and then 0.5 mg/kg twice a week for about 12 weeks, intravenously or under the skin, with background dexamethasone.",
+   "stage": "Phase 3",
+   "stageDetail": "SURPASS is Part 2 of NCT05416307, a Phase 2/3 open-label single-arm trial with a historical control. Cohort A (primary): up to 70 adults with newly diagnosed, treatment-naive malignancy-associated HLH, about 47 of them evaluable with lymphoma as the trigger; Cohort B (exploratory): up to 50 adults with non-malignant sHLH or HLH diagnosed by the OHI index, and children aged 6 to 17. The comparator is COMPASS, a retrospective study of medical records designed to provide at least 94 patients with lymphoma-linked HLH, weighted by propensity score. Enrolment began in the second half of 2025 (first patients announced 22 Oct 2025) at about 30 sites in the US and Europe; completion of enrolment is guided for the second half of 2027; registry primary completion March 2028 and study completion March 2030. No results, success threshold or interim analysis disclosed, and no date for topline or a BLA. The Phase 1b (Part 1, 22 patients) is complete. The stage is Phase 3 for the registrational cohort, but the trial is single-arm against an external control and the prospectus's risk factors say the company believes it aligned with the FDA on the single-arm approach at the design stage and that this does not guarantee acceptance; no meeting type, success threshold or statement that one trial suffices is disclosed.",
+   "designations": "FDA orphan drug designation for HLH (October 2024); FDA fast track for sHLH (October 2024); FDA breakthrough therapy designation and EMA PRIME for sHLH (both announced 22 Oct 2025). EU orphan designation is held for one or more unnamed candidates. No rare paediatric disease designation found.",
+   "rights": "Wholly owned worldwide; no partner, option or out-licence. Electra discovered ipsoprubart with a licensed transgenic-mouse platform and owns all rights in the antibody; it owes the unnamed licensor yearly fees in the low five digits until first sale, milestones of up to the low double-digit millions of dollars, and a low single-digit royalty on net sales for ten years from first sale in each country. A separate non-exclusive licence and a manufacturing agreement carry milestones and low single-digit royalties of undisclosed size. Drug substance is made in the UK and drug product in the US by unnamed contract manufacturers, with no second source for drug substance. The company plans to sell the drug itself in the US.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Sold by Electra in the US, about 77% of modelled peak sales, at about 54%: the tracker's owned rare-disease drugs earn 56% before royalty (Denali's Hunter syndrome drug in the US) to 60% to 65% (Ascendis), and hospital drugs less (Innoviva's Giapreza 45%). An antibody given at 0.5 mg/kg should cost little to make (I take cost of goods at about 8%), and about 200 hospitals treat half of US patients, but an acute course sold into hospital pharmacies needs medical science liaisons, field reimbursement and around-the-clock supply for about $150M of US sales, which I put at about 38% of sales. Outside the US, about 23%, through a partner or distributors at about 25% (no plan stated; my assumption, since the company has no presence there). Blend: 0.77 x 54 + 0.23 x 25 = 47.3%, less the licensor's low single-digit royalty (assumed 2%; not disclosed) = about 45%. The licensor milestones are in the remaining cost, not the margin. The US margin is driven by a mostly fixed selling cost, so it moves with the peak (about 60% in the US and 50% in all at $270M, the commercial checker's figures); at $200M, 45% stands.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate, built from patients; no published peak-sales figure or revenue consensus was found. (1) Diagnosed US adults with sHLH a year, about 2034: 7,500. The company's own claims analysis counts about 12,600 in 2025 (12,621 claims-defined episodes in its ASH 2026 poster, up from 5,609 in 2016; episodes, not patients, and its own coding). Independent counts are lower: Germany's coded inpatient HLH cases were 0.97 per 100,000 in 2020, rising about 10% a year, which scaled to about 340M Americans gives about 3,300 in 2020 and about 5,300 by 2025 (my arithmetic); the US National Inpatient Sample counted 16,136 adult admissions over 2006 to 2019 (annual counts not read); England's linked-records study found about two per million. I take a figure between the independent and the company's counts, allowing for rising diagnosis. (2) Malignancy-associated share: 40% (company 42% to 45%, National Inpatient Sample 30.7%, Lyon 46%) = 3,000. The first label would follow Cohort A, newly diagnosed adults with cancer-linked HLH; lymphoma is the trigger in about 70% of them (69% in Hamburg), and the primary analysis, and so perhaps the label, is in that group only; I count the cancer-linked group as a whole, which is generous, and the low price below offsets it. (3) Newly diagnosed and fit to treat, not relapsed or refractory HLH, where the Phase 1b showed no benefit (median survival 24 days): 85% = 2,550. No marker test is needed beyond the HLH diagnostic criteria. (4) Share won at peak: 40% = about 1,020 patients a year. Against it: dexamethasone with etoposide, anakinra or ruxolitinib is cheap and written into protocols (ruxolitinib with dexamethasone gave 86% two-month survival in a Chinese Phase 2 of 28 patients); Sobi's emapalumab, already sold for two other forms of HLH, could be approved in lymphoma- and EBV-linked sHLH a few months after ipsoprubart, since its Phase 3 ends about four months later on the registry; and the first doses fall inside the hospital's fixed payment per stay (mean stay 17 days in the inpatient sample), although the course runs 12 weeks, 11 of 11 evaluable Phase 1b patients left hospital and dosing can be under the skin, so most doses fall after discharge and outside that payment. For it: no approved drug, a lethal disease and a short, defined course. (5) Time on treatment: one course of about 12 weeks; patients who die after week 8 or stop early receive less, so I take about 85% of a course on average. (6) Net price: about $180,000 a course, so about $150,000 per patient treated. The tracker's nearest comparator is Yartemlea (Omeros), an antibody for an acute hospital disease after transplant, which the Omeros record runs at about $380,000 net a course (that record's estimate) and $144M a year in its first year; its reported list price is about $36,000 a vial (secondary pages; not checked at Omeros). Yartemlea has no cheap protocol rival, so ipsoprubart should sit below it; $180,000 a course is the low end. No list price for Gamifant was found; a VA pricing database reportedly lists its 10 mg vial at about $5,187 (unverified), which on the 1 mg/kg starting dose twice a week would make an adult course of emapalumab several hundred thousand dollars (my arithmetic); a malignancy-linked HLH admission cost a mean of $69,900 in the inpatient sample. US: 1,020 x $150,000 = about $153M. Outside the US: about 30% of the US figure, $46M: no company or EU-wide patient counts exist (Germany's inpatient rate implies about 4,400 cases a year across 450M Europeans, my arithmetic; a 2001 to 2005 Japanese survey found one in 800,000), PRIME and an EU orphan path help, and prices are about half the US level. Total about $200M. Against the hard comparators: Gamifant sold SEK 2,710M in 2025 (roughly $270M to $290M at that year's exchange rates, my conversion) with two HLH labels at a far higher price per patient; Defitelio, an acute hospital orphan drug after transplant, plateaued near $200M a year worldwide from 2020 to 2025; Giapreza, an acute hospital drug, sold $10M, $23M, $29M and $33M in its first four years and runs at about $92M a year now (Innoviva's record in this tracker). With the company's 12,600 patients the same funnel gives about $335M ($6.75 a share, $2.46 after costs); with the independent count of about 5,300 about $140M ($5.30, $1.23). The reviewer's own rebuild, $250M (about 1,050 US patients at about $190,000 net, plus a quarter outside the US), gives $6.12 and $1.92 after costs; the commercial checker's $270M gives $6.27 and $2.04; a label limited to lymphoma-linked HLH at a lower share and price, about $90M to $100M, gives $5.00 and $0.99 at $100M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 5,
+   "loeYear": 2042.0,
+   "loeBasis": "Twelve years of US reference-product exclusivity from an approval assumed for about the end of 2029 (the company believes its biologics qualify; 2042.0 in the model). The two issued US patents on antibodies binding SIRP-alpha, beta1 and gamma, including ipsoprubart, expire in 2041 before any extension; a term extension of up to five years is capped at 14 years from approval (about 2043), and pending applications would run to 2046 if granted. I count no extension, as in the NRIX, BCYC and TNGX records; an extension to about 2043 would give $5.80 a share. US orphan exclusivity would end about 2036 and is lost if the label is broader than HLH. Medicare can set a price for a biologic from the thirteenth year after approval, about 2043, after the modelled loss of exclusivity; since the 2025 law, a drug approved only for orphan uses is excluded until it gains a non-orphan use. In Europe orphan exclusivity runs ten years (perhaps nine under the pharmaceutical package). With exclusivity two years shorter (2040.0) the value is $5.61 a share, against $5.74.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 48,
+   "posRationale": "Base 48%: the patients are adults with lymphoma and the trial is judged on survival, so I start from the figure the tracker's peer records use for a cancer drug in Phase 3 (CELC 48, BCAX 48, ORIC 47, IMRX 45), below the rules file's generic 60% for Phase 3, the cautious reading; peer records in acute blood and immune diseases use 55 (MESO, SNDX), so 48 is the cautious end. Up 7 points: no approved drug and about 50% two-month survival with today's treatment in the cancer-linked form; all 12 frontline adults with cancer-linked HLH alive at eight weeks, all responding by week 4 and 11 of 11 evaluable discharged, with large falls in ferritin, sCD25 and CRP; breakthrough therapy and PRIME designations; and an analysis plan developed in consultation with the FDA. Down 8 points for the design: one single-arm trial of about 47 evaluable patients against a retrospective, propensity-weighted control; the prospectus's risk factors say the company believes it aligned with the FDA on the single-arm approach at the design stage and that this does not guarantee acceptance; no meeting type, success threshold or statement that one trial suffices is disclosed, nor any route to accelerated approval; the company's risk factors say the FDA or EMA may reject the weighting, the control or the endpoint and ask for a randomized trial. Down 3 points for the evidence: 12 patients, responses mostly partial (no complete responses), chemotherapy given alongside, trial patients fitter than those in the historical series, and an eight-week survival figure that moved from 88% (7 of 8, July 2024 cut, 4 not yet evaluable) to 92% to 100% from diagnosis without explanation; relapsed or refractory patients showed no benefit. Down 4 points for manufacturing at filing: the drug-product plant is classified Official Action Indicated and must shut for remediation, with no second source for drug substance, and the FDA may delay approval of a BLA that names the plant; I carry this risk here only and not in the launch year. Net 40%. Next decisive event, SURPASS topline meeting its primary endpoint: 60%; approval after a positive topline about two thirds (FDA acceptance of the external-control package and of the plant), 0.60 x 0.67 = 40%. Peers: Nurix's bexobrutideg (60%, a single-arm pivotal trial on response in a class validated by an approved drug) sits above, because no approved drug validates ipsoprubart's mechanism and its control is external; ORIC's rinzimetostat (38%, a Phase 3 resting on two single-arm cohorts of 18 and 19 patients) is level; Bicara's ficerafusp alfa (45%, a randomized blinded Phase 3 after a single-arm Phase 1b) sits a little above. A positive SURPASS topline is part of the picture under the daily rules, not the whole of it, because the FDA's acceptance of the external control is not confirmed: on a positive topline the approval odds go to at most 75%, not to 85%, until the company reports that the FDA accepts the package. The odds checker proposed 45% (75% after a positive topline, as in the NRIX and BCAX records); it is kept at 40% because those records have neither an external control as their only comparison nor a plant under regulatory action. At 45% the value is $5.93 a share and $1.76 after costs.",
+   "keyTrial": "SURPASS (Part 2 of NCT05416307): open-label, single-arm Phase 2/3; Cohort A up to 70 adults with newly diagnosed, treatment-naive malignancy-associated HLH, about 47 evaluable with lymphoma as the trigger (primary efficacy population); Cohort B up to 50 exploratory patients; primary endpoint survival at eight weeks (day 56) from diagnosis against at least 94 propensity-weighted patients from COMPASS, a retrospective records study; secondary endpoints survival at 30, 45, 56 and 90 days, survival to discharge, best HLH response by day 29 and adverse events. About 30 sites in the US and Europe (42 listed on the registry, several withdrawn). Phase 1b (Part 1, May 2022 to March 2025): 22 patients in three dosing cohorts; the frontline set of 12 adults with cancer-linked HLH is the basis of the registrational design. Healthy volunteers (NCT05556863): 94 dosed in Europe (91 on the registry).",
+   "efficacy": "Phase 1b frontline adults with malignancy-associated HLH (n=12; 10 with lymphoma, 7 of them T-cell lymphoma; 5 with relapsed or refractory cancer): eight-week survival 100% from diagnosis; response at week 4 in 12 of 12 by modified HLH-2004 criteria (10 partial, 2 modified complete, no complete responses); 11 of 11 evaluable discharged from hospital; median falls in ferritin 61%, sCD25 69% and CRP 83%. Earlier reports of the same patients gave two-month survival of 88% (7 of 8, data cut 15 Jul 2024; ASH 2024 abstract) and 92% (MD Anderson release, 9 Dec 2024). Dosing cohorts 1 and 2 (n=12, mixed): response 75% at week 4; median survival 152 days in previously untreated against 24 days in relapsed or refractory patients, after which the monitoring committee refocused the trial on frontline treatment. Deaths after week 8 were mostly attributed to the underlying cancer. Lymphoma responses in 8 evaluable patients (7 on lymphoma therapy, 1 on ipsoprubart alone): 7 complete by week 14, investigator-assessed with no prespecified analysis. For comparison (none randomized): about 50% two-month survival is the company's benchmark, from the series it cites (Vanderbilt, 59 patients, with MD Anderson, Memorial Sloan Kettering and Mayo; papers not opened). Separate, independent series: Hamburg, 49 adults with cancer-linked HLH, median survival 56 days, with mortality of 23.5% when HLH came with a new cancer diagnosis against 78.1% with a known cancer; 30 Chinese patients with aggressive large B-cell lymphoma and HLH at diagnosis, eight-week mortality 26.7% (Ann Hematol 2025); 30-day mortality 31% in all sHLH (Lyon, 167 adults); 86% two-month survival on ruxolitinib with dexamethasone in 28 Chinese adults with newly diagnosed HLH of unknown trigger at entry.",
+   "safety": "Phase 1b (n=22): most common adverse events fever, high potassium and low blood pressure; most common treatment-related events infusion reactions (about 20%, mainly with early doses), neutropenia and thrombocytopenia (cytopenias about 30%, managed with dose changes and growth factors); one related serious event, a grade 4 infusion reaction in a relapsed patient with liver failure; deaths occurred mainly in relapsed or refractory patients and none was judged related. Infections are prevented with antimicrobial prophylaxis. In healthy volunteers monocytes and lymphocytes fell transiently from 0.1 mg/kg. The adverse event table in the prospectus is an image and gives no frequencies here; total deaths, serious events and discontinuations were not found.",
+   "evidenceGaps": "No SURPASS data, success threshold or interim analysis. The survival of the weighted control is the main unknown of the trial: the company's benchmark is about 50% at two months, but the groups closest to SURPASS's patients survive better (HLH at a new cancer diagnosis in Hamburg, aggressive B-cell lymphoma with HLH at diagnosis in China), and SURPASS excludes severe organ dysfunction and end-stage cancer, so the weighted control may survive at 60% to 75%. No published FDA agreement that one single-arm trial suffices, on accelerated approval, or on the size of the control; no meeting type or date. No explanation of the change in the eight-week survival figure. No peer-reviewed clinical paper. Adverse event frequencies, deaths and discontinuations not in text. No dated plan for remediation at the drug-product plant, which is not named. No European agreement on the design, no filing dates, no price or launch plan, and no patient counts outside the US.",
+   "nextCatalyst": "Completion of SURPASS enrolment in the second half of 2027 (guided); topline about mid-2028 on the registry's March 2028 primary completion (not guided); a BLA about the end of 2028 and, on a priority review, a decision about the end of 2029 and a launch at the start of 2030 (my estimates, with a quarter of slack on an on-time plan).",
+   "competition": "No drug is approved for sHLH in adults. Today: dexamethasone with off-label etoposide, anakinra, ruxolitinib, tocilizumab or alemtuzumab, and Gamifant (emapalumab, Sobi), approved for primary HLH and for HLH in Still's disease. Sobi's Phase 3 of emapalumab (NCT07961343, about 160 patients, open-label, no comparator; main cohort about 80 with lymphoma- or EBV-linked sHLH, primary endpoint survival at day 60) is due to start on 30 Dec 2026 (not yet recruiting on the registry) with primary completion 9 Jul 2028, about four months after SURPASS, and its main cohort is broader than SURPASS's primary group (under 80, lymphoma- or EBV-linked, prior steroids allowed); an earlier Sobi trial in adult sHLH was stopped in 2021 after 7 patients. Investigator trials of ruxolitinib, golidocitinib, an IL-1 beta antibody and others are small; TJ Biopharma's plonmarlimab is in Phase 3 in China in the autoimmune form. No other SIRP-depleting antibody is in the clinic; the SIRP-alpha drugs in development block rather than deplete and are in cancer.",
+   "categoryName": "Secondary hemophagocytic lymphohistiocytosis",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Gamifant (emapalumab, Sobi; approved in primary HLH and HLH in Still's disease, Phase 3 in lymphoma- and EBV-linked sHLH), off-label etoposide, anakinra, ruxolitinib with dexamethasone, tocilizumab, alemtuzumab; plonmarlimab (TJ Biopharma, Phase 3 in China), golidocitinib (investigator Phase 2/3).",
+   "risks": [
+    "The FDA does not accept the single-arm trial against a retrospective control and asks for a randomized trial",
+    "SURPASS shows a smaller survival gain than the 12-patient Phase 1b once a broader group is treated",
+    "The drug-product plant's Official Action Indicated status is not lifted before the BLA, delaying approval",
+    "Emapalumab, already on the market, is approved in the same patients a few months later and keeps hospital formularies",
+    "Hospitals keep cheap off-label regimens because the first doses of an expensive acute drug fall inside the fixed payment per stay (most of the 12-week course falls after discharge)",
+    "The diagnosed population is far smaller than the company's claims count"
+   ],
+   "sources": [
+    {
+     "name": "Electra IPO prospectus (Form 424B4): Business, risk factors, MD&A",
+     "date": "2026.09.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526395670/d61940d424b4.htm"
+    },
+    {
+     "name": "Electra 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458476/etra-20260930.htm"
+    },
+    {
+     "name": "Electra Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458464/etra-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05416307 (Phase 1b and SURPASS)",
+     "date": "2026.10.01",
+     "url": "https://clinicaltrials.gov/study/NCT05416307"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05556863 (ipsoprubart healthy-volunteer Phase 1)",
+     "date": "2023.10.01",
+     "url": "https://clinicaltrials.gov/study/NCT05556863"
+    },
+    {
+     "name": "ASH 2024 abstract 805: ELA026 in frontline malignancy-associated sHLH",
+     "date": "2024.12.09",
+     "url": "https://ash.confex.com/ash/2024/webprogram/Paper204230.html"
+    },
+    {
+     "name": "MD Anderson release on the ASH 2024 presentation",
+     "date": "2024.12.09",
+     "url": "https://www.mdanderson.org/newsroom/ash--monoclonal-antibody-therapy-improves-survival-in-cancer-associated-hyper-inflammatory-disorder.h00-159703068.html"
+    },
+    {
+     "name": "Electra release: breakthrough therapy and PRIME designations; first SURPASS patients dosed (copy; secondary source)",
+     "date": "2025.10.22",
+     "url": "https://www.biospace.com/press-releases/electra-therapeutics-announces-first-patients-dosed-in-the-surpass-phase-2-3-pivotal-study-of-ela026-in-secondary-hemophagocytic-lymphohistiocytosis-shlh"
+    },
+    {
+     "name": "Electra release: US burden of sHLH and new biology at ASH 2026 (copy; secondary source)",
+     "date": "2026.12.13",
+     "url": "https://www.biospace.com/press-releases/electra-therapeutics-to-highlight-growing-u-s-burden-of-shlh-and-new-data-supporting-the-biological-rationale-for-ipsoprubart-at-the-68th-ash-annual-meeting"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07961343 (Sobi emapalumab Phase 3 in sHLH)",
+     "date": "2026.11.01",
+     "url": "https://clinicaltrials.gov/study/NCT07961343"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03985423 (Sobi emapalumab adult sHLH trial, terminated)",
+     "date": "2023.09.01",
+     "url": "https://clinicaltrials.gov/study/NCT03985423"
+    },
+    {
+     "name": "Adult HLH in the US National Inpatient Sample 2006-2019, eClinicalMedicine",
+     "date": "2023.08.08",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10432999"
+    },
+    {
+     "name": "HLH incidence in Germany 2014-2020, Br J Haematol",
+     "date": "2022.12.19",
+     "url": "https://doi.org/10.1111/bjh.18617"
+    },
+    {
+     "name": "HLH incidence in England 2000-2016, J Intern Med",
+     "date": "2021.12.22",
+     "url": "https://doi.org/10.1111/joim.13432"
+    },
+    {
+     "name": "Nationwide survey of HLH in Japan 2001-2005, Int J Hematol",
+     "date": "2007.07.01",
+     "url": "https://doi.org/10.1532/IJH97.07012"
+    },
+    {
+     "name": "Malignancy-associated HLH in adults, Hamburg 2013-2026, Clin Lymphoma Myeloma Leuk",
+     "date": "2026.06.26",
+     "url": "https://doi.org/10.1016/j.clml.2026.06.013"
+    },
+    {
+     "name": "Adult sHLH in Lyon 2014-2019, EJHaem",
+     "date": "2026.11.25",
+     "url": "https://doi.org/10.1002/jha2.70455"
+    },
+    {
+     "name": "Ruxolitinib with dexamethasone in newly diagnosed adult HLH, Phase 2, Blood",
+     "date": "2025.07.17",
+     "url": "https://doi.org/10.1182/blood.2024026139"
+    },
+    {
+     "name": "Sobi Q3 2026 report (Gamifant sales; copy; secondary source)",
+     "date": "2026.10.27",
+     "url": "https://www.inderes.dk/releases/sobi-q3-2026-report-underpinning-a-strong-growth-momentum"
+    },
+    {
+     "name": "Sobi Q4 and full-year 2025 report (Gamifant sales; copy; secondary source)",
+     "date": "2026.02.05",
+     "url": "https://www.inderes.dk/releases/swedish-orphan-biovitrum-ab-sobi-q4-and-fy-2025-report-closing-the-year-with-significant-growth-and-strategic-progress"
+    },
+    {
+     "name": "Jazz Pharmaceuticals 10-K for 2025 (Defitelio sales)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+    },
+    {
+     "name": "La Jolla Pharmaceutical 10-K for 2021 (Giapreza sales)",
+     "date": "2022.03.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/920465/000156459022009182/ljpc-10k_20211231.htm"
+    },
+    {
+     "name": "KFF: orphan drug exclusion from Medicare negotiation after the 2025 law",
+     "date": "2025.07.15",
+     "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+    },
+    {
+     "name": "Aggressive large B-cell lymphoma with HLH at diagnosis, 30 patients, Ann Hematol",
+     "date": "2025.08.30",
+     "url": "https://doi.org/10.1007/s00277-025-06574-w"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Electra 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458476/etra-20260930.htm"
+  },
+  {
+   "name": "Electra Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526458464/etra-ex99_1.htm"
+  },
+  {
+   "name": "Electra IPO prospectus (Form 424B4)",
+   "date": "2026.09.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526395670/d61940d424b4.htm"
+  },
+  {
+   "name": "Electra 8-K: restated charter and closing of the IPO",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088082/000119312526396646/0001193125-26-396646-index.htm"
+  },
+  {
+   "name": "Form 4: chief financial officer option exercise of 8 Dec 2026",
+   "date": "2026.12.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088082/000215376826000005/xslF345X06/form4-12102026_111207.xml"
+  },
+  {
+   "name": "OrbiMed Schedule 13D",
+   "date": "2026.09.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055951/000094787126000898/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Form 4: OrbiMed open-market purchases, 3 to 5 Nov 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1282930/000094787126000986/xslF345X06/ownership.xml"
+  },
+  {
+   "name": "SEC EDGAR filing list for Electra (checked 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=electra+therapeutics&action=getcompany"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05416307 (Phase 1b and SURPASS)",
+   "date": "2026.10.01",
+   "url": "https://clinicaltrials.gov/study/NCT05416307"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07465835 (ipsoprubart in T-cell and NK-cell cancers, Phase 1)",
+   "date": "2026.07.01",
+   "url": "https://clinicaltrials.gov/study/NCT07465835"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05556863 (ipsoprubart healthy-volunteer Phase 1)",
+   "date": "2023.10.01",
+   "url": "https://clinicaltrials.gov/study/NCT05556863"
+  },
+  {
+   "name": "Electra release: ELA822 Phase 1 started",
+   "date": "2026.09.10",
+   "url": "https://ir.electra-therapeutics.com/news-releases/news-release-details/electra-therapeutics-announces-initiation-phase-1-trial-ela822"
+  },
+  {
+   "name": "Electra release: US burden of sHLH and new biology at ASH 2026",
+   "date": "2026.12.13",
+   "url": "https://ir.electra-therapeutics.com/news-releases/news-release-details/electra-therapeutics-highlight-growing-us-burden-shlh-and-new"
+  },
+  {
+   "name": "Electra release: breakthrough therapy and PRIME designations; first SURPASS patients dosed (copy; secondary source)",
+   "date": "2025.10.22",
+   "url": "https://www.biospace.com/press-releases/electra-therapeutics-announces-first-patients-dosed-in-the-surpass-phase-2-3-pivotal-study-of-ela026-in-secondary-hemophagocytic-lymphohistiocytosis-shlh"
+  },
+  {
+   "name": "ASH 2024 abstract 805: ELA026 in frontline malignancy-associated sHLH",
+   "date": "2024.12.09",
+   "url": "https://ash.confex.com/ash/2024/webprogram/Paper204230.html"
+  },
+  {
+   "name": "MD Anderson release on the ASH 2024 presentation",
+   "date": "2024.12.09",
+   "url": "https://www.mdanderson.org/newsroom/ash--monoclonal-antibody-therapy-improves-survival-in-cancer-associated-hyper-inflammatory-disorder.h00-159703068.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07961343 (Sobi emapalumab Phase 3 in sHLH)",
+   "date": "2026.11.01",
+   "url": "https://clinicaltrials.gov/study/NCT07961343"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03985423 (Sobi emapalumab adult sHLH trial, terminated)",
+   "date": "2023.09.01",
+   "url": "https://clinicaltrials.gov/study/NCT03985423"
+  },
+  {
+   "name": "Adult HLH in the US National Inpatient Sample 2006-2019, eClinicalMedicine",
+   "date": "2023.08.08",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10432999"
+  },
+  {
+   "name": "HLH incidence in Germany 2014-2020, Br J Haematol",
+   "date": "2022.12.19",
+   "url": "https://doi.org/10.1111/bjh.18617"
+  },
+  {
+   "name": "HLH incidence in England 2000-2016, J Intern Med",
+   "date": "2021.12.22",
+   "url": "https://doi.org/10.1111/joim.13432"
+  },
+  {
+   "name": "Nationwide survey of HLH in Japan 2001-2005, Int J Hematol",
+   "date": "2007.07.01",
+   "url": "https://doi.org/10.1532/IJH97.07012"
+  },
+  {
+   "name": "Malignancy-associated HLH in adults, Hamburg 2013-2026, Clin Lymphoma Myeloma Leuk",
+   "date": "2026.06.26",
+   "url": "https://doi.org/10.1016/j.clml.2026.06.013"
+  },
+  {
+   "name": "Adult sHLH in Lyon 2014-2019, EJHaem",
+   "date": "2026.11.25",
+   "url": "https://doi.org/10.1002/jha2.70455"
+  },
+  {
+   "name": "Adult HLH in Alberta 1999-2019 (sCD25 testing), Ann Hematol",
+   "date": "2022.10.01",
+   "url": "https://doi.org/10.1007/s00277-022-04960-2"
+  },
+  {
+   "name": "Ruxolitinib with dexamethasone in newly diagnosed adult HLH, Phase 2, Blood",
+   "date": "2025.07.17",
+   "url": "https://doi.org/10.1182/blood.2024026139"
+  },
+  {
+   "name": "Emapalumab in malignancy-associated HLH, REAL-HLH, Blood Adv",
+   "date": "2026.03.10",
+   "url": "https://doi.org/10.1182/bloodadvances.2024013690"
+  },
+  {
+   "name": "Pralatrexate in relapsed peripheral T-cell lymphoma (PROPEL), J Clin Oncol",
+   "date": "2011.03.20",
+   "url": "https://doi.org/10.1200/JCO.2010.29.9024"
+  },
+  {
+   "name": "Belinostat in relapsed peripheral T-cell lymphoma (BELIEF), J Clin Oncol",
+   "date": "2015.08.10",
+   "url": "https://doi.org/10.1200/JCO.2014.59.2782"
+  },
+  {
+   "name": "Sobi Q3 2026 report (Gamifant sales; copy; secondary source)",
+   "date": "2026.10.27",
+   "url": "https://www.inderes.dk/releases/sobi-q3-2026-report-underpinning-a-strong-growth-momentum"
+  },
+  {
+   "name": "Sobi Q2 2026 report (Gamifant sales)",
+   "date": "2026.07.16",
+   "url": "https://news.cision.com/swedish-orphan-biovitrum-ab/r/sobi-q2-2026-report--significant-growth-with-important-pipeline-progress,c4375126"
+  },
+  {
+   "name": "Sobi Q4 and full-year 2025 report (Gamifant sales; copy; secondary source)",
+   "date": "2026.02.05",
+   "url": "https://www.inderes.dk/releases/swedish-orphan-biovitrum-ab-sobi-q4-and-fy-2025-report-closing-the-year-with-significant-growth-and-strategic-progress"
+  },
+  {
+   "name": "Jazz Pharmaceuticals 10-K for 2025 (Defitelio sales)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm"
+  },
+  {
+   "name": "Jazz Pharmaceuticals 10-K for 2018 (Defitelio sales)",
+   "date": "2019.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1232524/000123252419000013/jazz1231201810k.htm"
+  },
+  {
+   "name": "La Jolla Pharmaceutical 10-K for 2021 (Giapreza sales)",
+   "date": "2022.03.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/920465/000156459022009182/ljpc-10k_20211231.htm"
+  },
+  {
+   "name": "KFF: orphan drug exclusion from Medicare negotiation after the 2025 law",
+   "date": "2025.07.15",
+   "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/etra/forecast/"
+  },
+  {
+   "name": "BioPharma Dive: Electra prices upsized IPO",
+   "date": "2026.09.17",
+   "url": "https://www.biopharmadive.com/news/electra-biotech-ipo-price-secondary-hlh/830698/"
+  },
+  {
+   "name": "MedCity News: Electra IPO and first-day trading",
+   "date": "2026.09.20",
+   "url": "https://medcitynews.com/2026/09/electra-ipo-sirp-shlh-immunology-inflammation-precision-medicine-etra/"
+  },
+  {
+   "name": "Aggressive large B-cell lymphoma with HLH at diagnosis, 30 patients, Ann Hematol",
+   "date": "2025.08.30",
+   "url": "https://doi.org/10.1007/s00277-025-06574-w"
+  }
+ ],
+ "researchNotes": "Researched on 14 Dec 2026 from three fact files (finances; drugs, trials, regulatory and patents; market and competition) compiled that day from the IPO prospectus, the Q3 2026 10-Q and release, Forms 4 and Schedules 13D and 13G, ClinicalTrials.gov, the ASH 2024 abstract, PubMed and the reports of Sobi, Jazz and La Jolla. Copies of releases on BioSpace and Inderes and the stockanalysis.com analyst page are secondary sources and are marked so. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): ipsoprubart in secondary HLH -$29M (40% x $242M, the present value of after-tax profits if approved, less $126M of development cost); plus cash $402.6M = equity $374M; $5.74 per diluted share (-32% against $8.40). After costs $1.60 (-81%; present value of the spending $349M over 5.10 years, a $110M raise at the model value giving 19.1M new shares; before any share sale the equity less the spending is about $25M, $0.38 a share); stress test $5.00 (-40%; drug line -$77M); stress test after costs $1.03 (-88%; no development dropped). At the 14 Dec close of $9.33: -38% and -83%. Sensitivities (value per share, then after costs): approval 50% $6.12 and $1.92; 45% $5.93 and $1.76; 30% $5.37 and $1.30; approval certain $7.98 and $3.56 (the drug then worth $116M); trial certain to succeed (approval then 67%) $6.75 and $2.46; trial failing (approval 0, development cost still charged) $4.26 and $0.42; peak sales $100M $5.00 and $0.99, $140M (independent patient count) $5.30 and $1.23, $250M (the reviewer's rebuild) $6.12 and $1.92, $270M (the commercial checker's) $6.27 and $2.04, $335M (company patient count) $6.75 and $2.46; margin 53% $6.01 and $1.83, 50% $5.91 and $1.74, 37% $5.48 and $1.38; licensor royalty at 1% (margin 46%) $5.78 and $1.63, at 4% (margin 43%) $5.68 and $1.55; launch on the first draft's date (2029.75, exclusivity 2041.75, spending to 2031.75, raise $90M) $5.79 and $1.62; a further year later (2031.0, exclusivity 2043.0, spending to 2033.0, raise $110M) $5.69 and $0.99; exclusivity to 2040.0 $5.61 and $1.49, to 2043.0 (a patent extension) $5.80 and $1.65; remaining development cost $180M $5.36 and $1.28, $120M $6.13 and $1.93; spending without stock compensation ($72M) after costs $2.43; $105M a year with a $160M raise $1.37; $120M with a $210M raise $1.17; all the checkers' proposals together (peak $270M, margin 50%, approval 45%, exclusivity 2042.75, raise $100M; launch 2030.0) $6.84 and $2.46, stress test $5.55 and $1.41 after costs. Each $100M of peak sales is worth about $0.74 a share. The $8.40 price equals the model value at about $557M of peak sales and the value after costs at about $1.28B; at $9.33 the figures are about $682M and $1.40B. With approval certain the value after costs equals the price at about $511M. The mean analyst target of $33.20 equals the model value at about $3.89B. No published peak-sales estimate was found. Lines: one. ipsoprubart in T-cell and NK-cell cancers has no line: the Phase 1 started in May 2026, has no results and no doses disclosed, and the only data are 8 lymphoma patients with HLH, 7 of them on lymphoma therapy, judged by investigators without a prespecified analysis; its cost ($25.0M of IPO money) is in the spending. Leaving this use out departs from records that give a line to a Phase 1 use in patients (OLMA, NRIX); it is left out because no dose or result exists, and at Phase 1 odds its value would be small. ELA822 has no line: it has not been given to a patient, only to healthy volunteers since September 2026, and no disease is named; its cost is in the spending and its dated events are kept as catalysts with no drug attached. The first pass listed ipsoprubart in T cell-mediated immune disorders; in the current filings that use belongs to ELA822, no ipsoprubart trial in immune disorders exists on the registry, and whether such a plan was dropped was not found. No patient is counted twice, since only one use is modelled. Choices: the base rate is the 48% the peer records use for a cancer drug in Phase 3, not the rules file's 60%, because the patients have lymphoma and the endpoint is survival; the plant's Official Action Indicated status is carried once, as 4 points off the approval odds, and not in the launch year; Sobi's emapalumab Phase 3 is carried in the share of patients, not in the odds; the trial's failure risk is in the odds and not in the peak. Remaining development cost $150M, my estimate sized from the trial: about 80 of up to 120 SURPASS patients still to treat (an assumption: enrolment to date is not reported anywhere) at about $350,000 each ($28M), the COMPASS study ($5M), follow-up to 2030, data and the BLA ($15M), process validation, commercial-scale drug product and a second drug-product site ($50M), the review year ($15M), the licensor's development and approval milestones (low double-digit millions; assumed $10M) and Cohort B, the paediatric work and a post-approval commitment started before approval ($25M) = $148M. At $180M of remaining cost the value is $5.36 a share and $1.28 after costs; at $120M, $6.13 and $1.93. Cross-check: the direct cost of ipsoprubart was $35.0M in nine months of 2026, about $40M a year for secondary HLH after about $7M for the cancer trial, and the IPO earmarked $220.0M for secondary HLH including commercial readiness. Where the files disagree: healthy volunteers 94 (prospectus) or 91 (registry); eight-week survival 88%, 92% or 100% across reports; the company's 12,600 US patients against independent counts several times lower; the share of secondary HLH linked to cancer, 42% to 45% (company) or 30.7% (National Inpatient Sample). Tracker records on comparable drugs: Innoviva's record runs Giapreza at about $92M a year now with a $130M peak and a 45% margin; the market file's Giapreza figures stop at $33.4M in 2021, and I use both without conflict. No tracker record holds emapalumab, Defitelio or another HLH drug; the closest market comparator in the tracker is Yartemlea in the Omeros record, and Giapreza in the Innoviva record is a weaker one (a cheap critical-care drug). Not found, and it matters: any FDA agreement that one single-arm trial suffices, a success threshold or a topline date; the reason the survival figure changed; the name of the drug-product plant and a remediation date; adverse event frequencies; prices of Gamifant and of the off-label drugs; patient counts outside the US; the licensor and the royalty rate; whether the 80,272 restricted shares are in the legal count. Lock-up ends 16 Mar 2027. No move in the share price since the listing was tied to company news except, by my inference, the 14 Dec 2026 rise of 11% after the 13 Dec ASH release and an analyst's reiterated rating. Second check, 14 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a reviewer then decided on their proposals. Changes: launch moved from 2029.75 to 2030.0, the odds checker's figure (low confidence), taken because it is the more cautious and the draft's date needed every step on time (enrolment complete in the second half of 2027, registry primary completion March 2028, no topline or filing date guided, a first application from a small company, a drug-product plant under Official Action Indicated status); loss of exclusivity from 2041.75 to 2042.0, twelve years from the later approval, still with no patent extension counted; spending charged to 2032.0 in place of 2031.75, the README's rule of the modelled launch plus two years; and the raise from $90M to $110M, the draft's own cash schedule redone for the later launch (shortfall about $113M). Corrected: the Hamburg series is not one the company cites (its 50% benchmark comes from Vanderbilt, MD Anderson, Memorial Sloan Kettering and Mayo), and groups closer to SURPASS's patients survive better, so the weighted control may survive at 60% to 75%, not 50% to 60%; the FDA's position is the company's belief that it aligned on the single-arm approach at the design stage, with no meeting type, threshold or statement that one trial suffices; the ruxolitinib trial's adults had newly diagnosed HLH of unknown trigger at entry, not mixed cause; the patents are two issued US patents to 2041 before any extension, and the company believes it qualifies for the biologic exclusivity; with approval certain the drug is worth a little less than the market pays, not about the same; the funnel counts all cancer-linked HLH although the primary analysis is lymphoma-linked only; the net price was set without the tracker's nearest comparator, Yartemlea; payment by the stay covers only the first doses of a 12-week course; Sobi's trial is not yet recruiting and shares centres with SURPASS, and its main cohort is broader; the company's runway statement implies more spending than the $90M counted, which is kept by the tracker's run-rate convention; and SURPASS enrolment to date is an assumption. Grades and read: both checkers kept Not cheap on closer look, which holds in all four readings because the model value itself is below the price; the odds checker agreed with Unproven for the long-term assets and Early signal for the pipeline. The first draft gave $5.79 a share (-31%), $1.62 after costs, $5.01 in the stress test and $0.99 after costs; the final inputs give $5.74 (-32%), $1.60 (-81%), $5.00 (-40%) and $1.03 (-88%). Not taken: the commercial checker's peak of $270M (medium confidence; it raises the value and no opened source gives a price for ipsoprubart, the comparator's price comes from secondary pages and his own cut to the patient funnel offsets part of it; $6.27 and $2.04) and his 50% margin, tied to that peak ($5.91 and $1.74); his exclusivity to 2042.75 by a patent extension (low to medium confidence, and the company has not said it will seek one; $5.79 and $1.64); his keeping of the 2029.75 launch ($5.79 and $1.62 with the draft's spending dates and raise); his $80M raise, which followed from the higher peak and margin; the odds checker's 45% approval (75% after a positive topline, as NRIX and BCAX; those records have neither an external control as their only comparison nor a plant under regulatory action, and the survival evidence opened on the control group cuts the other way; $5.93 and $1.76). All the checkers' proposals together give $6.84 and $2.46. New since the draft: nothing filed since the Form 4 of 10 Dec 2026; the two survival series on the control group (Hamburg's subgroups and the Chinese lymphoma series) were opened in the check. Checked again when the changes were applied: cash and equivalents of $256.4M and marketable securities of $146.1M at 30 Sep 2026, 62,866,792 shares at 6 Nov 2026 and no borrowings on the balance sheet (10-Q); the runway into 2029, enrolment completion in the second half of 2027 and no topline, filing date or enrolment count (Q3 release); the prospectus's wording on the FDA (believes it aligned at the design stage, no guarantee, a randomized trial may be required) and on the plant (inspection ended March 2026, Form 483, Official Action Indicated, a shutdown for remediation with no firm timeline, approval of an application naming the plant may be delayed); SURPASS on the registry (recruiting, primary completion March 2028, 56-day survival in lymphoma-linked HLH, exclusion of severe organ dysfunction and end-stage cancer, sites including the NIH, Columbia, Cornell, Memorial Sloan Kettering, Atlanta and University College London Hospitals); Sobi's trial on the registry (not yet recruiting, start 30 Dec 2026, primary completion 9 Jul 2028, Cohort 1 under 80, lymphoma- or EBV-linked, prior steroids allowed; sites listed by city only); the two survival papers on PubMed (23.5% against 78.1% mortality in Hamburg; eight-week mortality 26.7% in the Chinese series); and the SEC's filing list for Electra. Not re-checked: any price for ipsoprubart, and the prices of Gamifant and Yartemlea at a primary source (the Veterans Affairs price page returned an error; the Yartemlea list price is from secondary pages); patient counts outside the US; SURPASS enrolment to date; any FDA meeting record, success threshold or agreement that one trial suffices; the papers behind the company's 50% benchmark; the name of the plant and its remediation date; the 10-Q's notes beyond its tagged figures (the no-debt sentence and whether the 80,272 restricted shares are inside the legal share count); the last fifth of the prospectus page (patent descriptions, licence terms, use of proceeds, option blocks), which rest on the fact files; whether a patent term extension will be sought; the licensor and its royalty rate. The company's news page was not opened; a web search on 14 Dec 2026 found nothing after the 13 Dec release. www.sec.gov refused the scripted client, so SEC pages were read with the page reader and the SEC's data service.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares listed at $15.00 on 18 Sep 2026, closed the first day at $13.25 and have traded between $15.50 and $6.87 since (intraday; the price data start at the listing, so this is not a full year), closing at $8.40 on 11 Dec 2026 and $9.33 on 14 Dec. At $8.40 the market cap is $528M against cash of $402.6M and no debt, so the market pays about $126M for ipsoprubart, ELA822 and the rest of the pipeline. The model puts ipsoprubart, the only modelled drug, at -$29M: 40% odds of approval times $242M, the present value of its after-tax profits if approved, less $126M of development cost. With cash that gives $374M, or $5.74 per diluted share, -32% against the price. With approval treated as certain the drug is worth about $116M ($7.98 a share, $3.56 after costs), a little less than the $126M the market pays, so the price gives the trial and the filing a little more than full credit on $200M of peak sales, or pays for more sales: at 40% odds the price needs about $557M of peak sales. The six analysts who cover it have a mean target of $33.20, which on this model needs about $3.89B of peak sales, far above any comparable hospital drug.",
+  "marketFears": [
+   "The FDA will not approve on a single-arm trial against a retrospective control",
+   "The 12-patient Phase 1b overstates the benefit, and its eight-week survival figure has moved between reports",
+   "The drug-product plant's Official Action Indicated status delays approval",
+   "Sobi's emapalumab, already sold for two other forms of HLH, reaches the same patients months later",
+   "Hospitals keep cheap off-label regimens and the patient count is far below the company's claims figure",
+   "Selling by venture holders when the lock-up ends on 16 Mar 2027"
+  ],
+  "closesGap": [
+   {
+    "event": "Year-end results and first 10-K: cash and the drug-product plant's status (estimated date)",
+    "date": "2027-03-25"
+   },
+   {
+    "event": "Drug-product plant's Official Action Indicated status lifted (not guided; estimated)",
+    "date": "2027-07-01"
+   },
+   {
+    "event": "SURPASS enrolment complete (guided for the second half of 2027)",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "SURPASS topline (estimated from the registry's March 2028 primary completion)",
+    "date": "2028-05-15"
+   }
+  ],
+  "trapRisks": [
+   "The FDA asks for a randomized trial after SURPASS reads out: with approval at zero the model value is $4.26 a share and $0.42 after costs.",
+   "SURPASS succeeds but sales stall like Giapreza's or plateau like Defitelio's: at half the modelled peak ($100M) the value is $5.00 a share and $0.99 after costs.",
+   "The drug-product plant stays under Official Action Indicated status, delaying approval; a launch a further year later (2031.0, with exclusivity to 2043.0, spending to 2033.0 and the raise unchanged) takes the value to $5.69 a share and $0.99 after costs.",
+   "Spending rises faster than modelled as ELA822 enters patients and the launch is built, and the raise comes after a failed or delayed readout at a lower price.",
+   "Venture holders sell when the lock-up ends on 16 Mar 2027 (39.4M converted preferred shares against 62.9M outstanding)."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $402.5M at 30 Sep 2026 (plus about $0.1M from the option exercise of 8 Dec 2026), with no debt; the IPO of September 2026 raised about $320.0M net, after a Series C of $134.2M including converted notes in 2025 and 2026. Operating cash use was $18.9M in Q3 2026 and $57.8M in nine months; Q3 operating expenses were $25.1M (R&D $17.3M, G&A $7.8M), including $4.6M of stock compensation. The company guides cash into 2029 and says the IPO money will not take the drugs through approval and sale. On the costs assumed here (about $72M a year of cash spending outside the modelled drug, plus $150M of development for ipsoprubart to a decision about the end of 2029 and a launch at the start of 2030, my estimates, with a quarter of slack on an on-time plan) the cash lasts to about the end of 2029 on the model's costs (the company says into 2029), and the shortfall to the end of the period charged, the start of 2032, is about $110M, which I assume is raised as equity after the topline. The tracker counts the new shares at the model value of $5.74, below the $8.40 price: about 19.1M shares, 29% more than today's diluted count. No shelf registration, at-the-market programme or debt facility exists yet.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $374M, or $5.74 per diluted share (65.04M shares), against the $8.40 price, a gap of -32%; after $90M a year of overhead, early research and pre-launch cost to the start of 2032 and a $110M raise it is $1.60 (-81%), the stress test gives $5.00 (-40%) and both together $1.03 (-88%). At the 14 Dec 2026 close of $9.33 the gaps are -38% and -83%. The value is the cash ($402.6M, $6.19 a share) less a drug line that is worth less than nothing at 40% odds and less the overhead to the launch; it does not rest on one doubtful input, since no single input inside its range closes the gap: peak sales of $250M to $270M, approval of 45% to 50% or a 50% margin each leave the value between $5.91 and $6.27, and all the checkers' proposals together give $6.84 and $2.46 after costs. The market pays about $126M above cash for the drugs, a little more than the model gives ipsoprubart even if approval is certain ($116M, $7.98 a share); at 40% odds the price needs about $557M of peak sales in secondary HLH against the $200M modelled, and the value after costs needs about $1.28B. Peak sales built on the company's own patient count (about $335M) give $6.75 a share and $2.46 after costs. Since most of the value after costs is consumed by overhead and the early programmes, the shares are cheap on this model only if ipsoprubart sells several times what comparable acute hospital drugs sell, or ELA822 proves itself in patients."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ipsoprubart (ELA026), pan-SIRP depleting antibody, secondary HLH",
+  "reason": "Ipsoprubart is wholly owned, has US exclusivity to about the end of 2041 and treats a lethal disease with no approved drug, but it has no controlled proof: the case rests on 12 frontline patients in an open-label Phase 1b, the registrational trial is single-arm against a retrospective control, and the drug-product plant has an inspection problem. Even if approved, it serves a few thousand US patients a year with a single course, in a hospital market where comparable drugs plateau near $200M a year and Sobi's emapalumab may arrive months later. ELA822 and the T-cell cancer use have no patient data. Graded Unproven: the value rests on an asset without controlled proof, as the definition says.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "The FDA asks for a randomized trial, which would add years in a disease with a few thousand US patients a year",
+   "Emapalumab, an approved drug from a large rare-disease company, reaches the same patients months later",
+   "A small acute hospital market where comparable drugs plateau near $200M a year, against a company that must fund its own launch"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by the second check, as the odds checker agreed: one drug, 12 open-label patients and a single-arm registrational trial against a records-based control, so the value rests on an asset without controlled proof. Exclusivity now runs to about the end of 2041 (2042.0 in the model), twelve years from an approval about the end of 2029; a patent extension is not counted."
+ },
+ "spending": {
+  "date": "2026-12-14",
+  "checked": true,
+  "annualUSDm": 90,
+  "annualBasis": "The company gives no cost guidance, so this is built from the Q3 2026 rate (x4) in the 10-Q's own split of costs. General and administrative: $7.8M in Q3, about $31M a year, including about $12M a year of stock compensation; I take $33M for a full year as a listed company. Research that belongs to no modelled drug: unallocated R&D staff and facilities, $5.3M in Q3, about $21M a year, including about $6M of stock compensation (the company does not allocate staff to programmes, so I charge all of it here and none in ipsoprubart's development cost); and the programmes without a line, about $24M a year: ELA822 and discovery (the other-programmes line, $3.1M in Q3 and $10.6M in nine months, rising as ELA822 moves into patients in mid-2027, against the $50.0M of IPO money earmarked for it), about $17M, and the T-cell and NK-cell cancer Phase 1 of ipsoprubart ($25.0M earmarked, over about 3.5 years), about $7M. Selling, market access and medical affairs before launch: about $15M in 2028 and $40M in 2029 (my estimate; the company gives no budget, and part of the $220.0M earmarked for secondary HLH is for commercial readiness), about $55M in all, or about $11M a year over the 5.1 years to the start of 2032. Total $33M + $21M + $24M + $11M = about $90M a year, of which about $18M is stock compensation, counted as a cost as expensed; without it the figure is $72M and the value after costs $2.43 a share. Check against the company's runway: this $90M plus ipsoprubart's development (about $46M a year to the launch) is about $136M a year including stock compensation, about $118M in cash. On that the cash would end 2029 with about $19M left before interest income, and with interest (roughly $25M to $30M over the period; an estimate) would last into 2030. The company says into 2029, so its own plan spends more than is counted here: about $30M a year more if the cash ends in the middle of 2029, and between nothing and about $60M over the range of readings. The tracker's convention is today's run-rate, so $90M is kept. At $105M a year with a $160M raise the value after costs is $1.37; at $120M with $210M, $1.17. After launch the tracker leaves selling cost to the model's stepped margin, which never goes below zero, so the selling losses of the launch years are covered only by the two extra years of this figure.",
+  "untilYear": 2032.0,
+  "untilBasis": "The lead drug is modelled to launch at the start of 2030 (2030.0), and the tracker charges corporate cost for two years after a first launch, until sales cover it (modelled sales are about $6M in 2030, $43M in 2031 and $100M in 2032), so the cost is charged to 2032.0.",
+  "raiseUSDm": 110,
+  "raiseBasis": "From 30 Sep 2026 to 2032.0 is 5.25 years. Cash schedule (spending without stock compensation, $72M a year; ipsoprubart's development, $150M over the 3.25 years to the launch, $46.2M a year; the launch profit as the model credits it, before tax and not weighted by the odds; interest income not counted): cash $402.6M; Q4 2026 -$29.5M = $373.1M; 2027 -$118.2M = $254.9M; 2028 -$118.2M = $136.8M; 2029 -$118.2M = $18.6M; 2030 -$72M + $1.0M = -$52.4M; 2031 -$72M + $11.7M = -$112.7M. The shortfall is about $113M, rounded to $110M of equity, probably raised after the topline in 2028. No committed funding, partner or debt facility exists. The tracker counts the new shares at the model value of $5.74 a share, because that is below the $8.40 price: about 19.1M new shares, 29% more than today's diluted count. Before any share sale the equity less the spending is about $25M, $0.38 a share. A larger raise prints a higher value after costs ($1.42 with $90M, $1.60 with $110M), because the new shares are counted at the model value, well above the value after the spending; the README names this as a limit of the engine. A raise after a failed or delayed topline would be at a lower price, and a randomized trial, if the FDA asked for one, would need far more.",
+  "_checkNote": "The second check kept the $90M a year and its parts (both checkers, high confidence) and moved the end of the period to 2032.0, two years after the launch now modelled at the start of 2030. The raise went from $90M to $110M on the draft's cash schedule redone for the later launch (shortfall about $113M). The company's runway statement implies more spending than is counted; the tracker's run-rate convention is kept and higher readings are given as sensitivities."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-14",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "ipsoprubart-secondary-hlh",
+  "drug": "ipsoprubart",
+  "indication": "Newly diagnosed secondary HLH in adults, first in the malignancy-associated form with lymphoma as the trigger",
+  "evidence": "An open-label, single-arm Phase 1b: 12 frontline adults with cancer-linked HLH (10 with lymphoma) were all alive eight weeks after diagnosis and all responded by week 4 (10 partial, 2 modified complete), with 11 of 11 evaluable discharged; the eight-week survival figure was 88% and then 92% in earlier reports of the same patients. In 12 mixed patients of the earlier cohorts, untreated patients lived a median of 152 days and relapsed or refractory ones 24 days.",
+  "vsStandard": "No controlled comparison. Two-month survival with today's off-label treatment is about 50% in the cancer-linked form in the series the company cites (Vanderbilt, 59 patients, with MD Anderson, Memorial Sloan Kettering and Mayo); a separate, independent Hamburg series of 49 adults had a median survival of 56 days. Groups closer to SURPASS's patients survive better: in Hamburg, mortality was 23.5% when HLH came with a new cancer diagnosis against 78.1% with a known cancer, and in 30 Chinese patients with aggressive large B-cell lymphoma and HLH at diagnosis eight-week mortality was 26.7%, so the weighted control may survive at 60% to 75%. Trial patients are fitter than those in historical series, and ruxolitinib with dexamethasone gave 86% two-month survival in 28 Chinese adults with newly diagnosed HLH of unknown trigger at entry. SURPASS will compare against a propensity-weighted retrospective control, not a randomized arm.",
+  "mechanism": "Not validated in any disease: no SIRP-depleting antibody is approved. Removing activated macrophages and T cells fits the biology of HLH, and the approved drug emapalumab, which blocks interferon-gamma made by those T cells, validates the pathway in primary HLH. The company's ASH 2026 poster showed SIRP-gamma-high activated T cells in 63 adults with sHLH.",
+  "path": "SURPASS enrolment is guided to complete in the second half of 2027 and the registry gives primary completion in March 2028. The analysis plan was developed in consultation with the FDA; the prospectus's risk factors say the company believes it aligned with the FDA on the single-arm approach at the design stage and that this does not guarantee acceptance; no meeting type, success threshold or statement that one trial suffices is disclosed. Breakthrough designation makes a priority review likely: on my estimates a BLA about the end of 2028, a decision about the end of 2029 and a launch at the start of 2030 (my estimates, with a quarter of slack on an on-time plan).",
+  "risk": "The FDA or EMA may reject the external control or the weighting and ask for a randomized trial; the drug-product plant must clear an Official Action Indicated classification before approval; Sobi's emapalumab Phase 3 in the same patients ends about four months later.",
+  "provesIt": {
+   "event": "SURPASS topline: eight-week survival against the weighted COMPASS control (estimated mid-2028), after enrolment completes in the second half of 2027",
+   "date": "2028-05-15"
+  },
+  "_checkNote": "Kept at Early signal by the second check, as the odds checker agreed: 12 open-label patients, and a Strong signal would need controlled data or a single-arm design the regulator has plainly accepted, while the company says only that it believes it aligned with the FDA. The comparison now says that the 50% benchmark is the company's and that groups closer to SURPASS's patients survive better."
+ }
+}
