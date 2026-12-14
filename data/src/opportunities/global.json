@@ -1,6 +1,6 @@
 [
   {
-    "reviewed": "2026-12-11",
+    "reviewed": "2026-12-14",
     "id": "legn-lb2501",
     "ticker": "LEGN",
     "drug": "LB2501",
@@ -11,20 +11,24 @@
     "assetId": "lb2501-b-cell-nhl",
     "quickDrug": null,
     "idea": "Making CAR-T cells inside the patient could remove the wait for individual cell manufacturing and the need for preparatory chemotherapy.",
-    "evidence": "At the June cutoff, 11 of 19 patients had complete responses, with median follow-up of 4.8 months. Fifteen developed low-grade cytokine release syndrome, typically starting around day 10.",
-    "risk": "Early relapses or a need for prolonged hospital monitoring would weaken the case for wider access.",
-    "next": "At ASH on December 13, look for six-month responses by lymphoma subtype, outcomes in new patients and delayed toxicities.",
-    "window": "Dec 13, 2026",
-    "until": "2026-12-13",
-    "impact": "Test whether more centers can treat patients and whether lower manufacturing costs outweigh monitoring costs.",
-    "dose": "Complete responses were 0/6, 8/8 and 3/5 across successive cohorts. Patient mix and short follow-up could explain the difference.",
+    "evidence": "At ASH on Dec 13, Legend reported 13 complete responses among 23 patients in an uncontrolled Chinese study. Median follow-up was 5.7 months. All nine in the middle cohort achieved a complete response. Only six had six-month data and five of those remained in complete response.",
+    "risk": "Cytokine release syndrome affected 18 of 23 patients, including one grade 4 case. Relapses or a need for intensive monitoring could undermine the access advantage.",
+    "next": "Legend expects its separate US trial to begin active enrollment by the end of Q1 2027. Watch for actual recruitment, durability by lymphoma subtype and delayed toxicity.",
+    "window": "Q1 2027 enrollment",
+    "until": "2027-03-31",
+    "impact": "Legend developed the delivery platform and sponsors the US study. Manufacturing savings must cover monitoring and complications. The valuation focuses on lymphoma.",
+    "dose": "The most encouraging cohort had nine patients and included the grade 4 event. Differences in the mix of lymphoma subtypes and follow-up limit comparisons across the three cohorts.",
     "ai": 0,
     "scores": {"human": 3, "advantage": 4, "novelty": 5, "market": 4, "runway": 5},
-    "funding": "Legend held $853M at September 30 and used $142M in operating cash over nine months. That covers over eight quarters at the same pace.",
+    "funding": "At September 30, Legend held $853M in cash and time deposits and had used $141.9M in operations over nine months. That covers over eight quarters at the same pace.",
     "sources": [
-      {"label": "ASH 2026 · abstract 4169", "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691701"},
-      {"label": "LB2501 in B-cell lymphoma · NCT07952672", "url": "https://clinicaltrials.gov/study/NCT07952672"},
-      {"label": "Legend · Q3 2026 results", "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000026/a991earningsreleaseq32026.htm"}
+      {"label": "Legend · updated ASH cohort · Dec 13, 2026", "url": "https://rss.globenewswire.com/news-release/2026/12/13/3420358/0/en/legend-biotech-presents-expanded-lb2501-data-at-ash-2026-showing-early-clinical-activity-of-cd19-cd20-dual-targeting-in-vivo-car-t-in-relapsed-or-refractory-b-cell-non-hodgkin-lymp.html"},
+      {"label": "ASH · earlier abstract 4169 · Dec 13, 2026", "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691701"},
+      {"label": "China · initial cohort · NCT07002112 · Dec 2, 2026", "url": "https://clinicaltrials.gov/study/NCT07002112"},
+      {"label": "US · separate trial · NCT07952672 · Nov 23, 2026", "url": "https://clinicaltrials.gov/study/NCT07952672"},
+      {"label": "Legend · proprietary platform · Oct 15, 2026", "url": "https://investors.legendbiotech.com/news-releases/news-release-details/legend-biotech-announces-us-fda-clearance-ind-application-lb2501"},
+      {"label": "Legend · financial results · Nov 10, 2026", "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000026/a991earningsreleaseq32026.htm"},
+      {"label": "Legend · cash flow · Nov 10, 2026", "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000026/legn-20260930.htm"}
     ]
   },
   {

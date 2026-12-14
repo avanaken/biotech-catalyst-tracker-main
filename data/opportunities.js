@@ -3,7 +3,7 @@ window.BT = window.BT || {};
 window.BT.opportunities = {
  "entries": [
   {
-   "reviewed": "2026-12-11",
+   "reviewed": "2026-12-14",
    "id": "legn-lb2501",
    "ticker": "LEGN",
    "drug": "LB2501",
@@ -14,13 +14,13 @@ window.BT.opportunities = {
    "assetId": "lb2501-b-cell-nhl",
    "quickDrug": null,
    "idea": "Making CAR-T cells inside the patient could remove the wait for individual cell manufacturing and the need for preparatory chemotherapy.",
-   "evidence": "At the June cutoff, 11 of 19 patients had complete responses, with median follow-up of 4.8 months. Fifteen developed low-grade cytokine release syndrome, typically starting around day 10.",
-   "risk": "Early relapses or a need for prolonged hospital monitoring would weaken the case for wider access.",
-   "next": "At ASH on December 13, look for six-month responses by lymphoma subtype, outcomes in new patients and delayed toxicities.",
-   "window": "Dec 13, 2026",
-   "until": "2026-12-13",
-   "impact": "Test whether more centers can treat patients and whether lower manufacturing costs outweigh monitoring costs.",
-   "dose": "Complete responses were 0/6, 8/8 and 3/5 across successive cohorts. Patient mix and short follow-up could explain the difference.",
+   "evidence": "At ASH on Dec 13, Legend reported 13 complete responses among 23 patients in an uncontrolled Chinese study. Median follow-up was 5.7 months. All nine in the middle cohort achieved a complete response. Only six had six-month data and five of those remained in complete response.",
+   "risk": "Cytokine release syndrome affected 18 of 23 patients, including one grade 4 case. Relapses or a need for intensive monitoring could undermine the access advantage.",
+   "next": "Legend expects its separate US trial to begin active enrollment by the end of Q1 2027. Watch for actual recruitment, durability by lymphoma subtype and delayed toxicity.",
+   "window": "Q1 2027 enrollment",
+   "until": "2027-03-31",
+   "impact": "Legend developed the delivery platform and sponsors the US study. Manufacturing savings must cover monitoring and complications. The valuation focuses on lymphoma.",
+   "dose": "The most encouraging cohort had nine patients and included the grade 4 event. Differences in the mix of lymphoma subtypes and follow-up limit comparisons across the three cohorts.",
    "ai": 0,
    "scores": {
     "human": 3,
@@ -29,22 +29,39 @@ window.BT.opportunities = {
     "market": 4,
     "runway": 5
    },
-   "funding": "Legend held $853M at September 30 and used $142M in operating cash over nine months. That covers over eight quarters at the same pace.",
+   "funding": "At September 30, Legend held $853M in cash and time deposits and had used $141.9M in operations over nine months. That covers over eight quarters at the same pace.",
    "sources": [
     {
-     "label": "ASH 2026 · abstract 4169",
+     "label": "Legend · updated ASH cohort · Dec 13, 2026",
+     "url": "https://rss.globenewswire.com/news-release/2026/12/13/3420358/0/en/legend-biotech-presents-expanded-lb2501-data-at-ash-2026-showing-early-clinical-activity-of-cd19-cd20-dual-targeting-in-vivo-car-t-in-relapsed-or-refractory-b-cell-non-hodgkin-lymp.html"
+    },
+    {
+     "label": "ASH · earlier abstract 4169 · Dec 13, 2026",
      "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=691701"
     },
     {
-     "label": "LB2501 in B-cell lymphoma · NCT07952672",
+     "label": "China · initial cohort · NCT07002112 · Dec 2, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT07002112"
+    },
+    {
+     "label": "US · separate trial · NCT07952672 · Nov 23, 2026",
      "url": "https://clinicaltrials.gov/study/NCT07952672"
     },
     {
-     "label": "Legend · Q3 2026 results",
+     "label": "Legend · proprietary platform · Oct 15, 2026",
+     "url": "https://investors.legendbiotech.com/news-releases/news-release-details/legend-biotech-announces-us-fda-clearance-ind-application-lb2501"
+    },
+    {
+     "label": "Legend · financial results · Nov 10, 2026",
      "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000026/a991earningsreleaseq32026.htm"
+    },
+    {
+     "label": "Legend · cash flow · Nov 10, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119826000026/legn-20260930.htm"
     }
    ],
    "registry": [
+    "NCT07002112",
     "NCT07952672"
    ],
    "company": "Legend Biotech Corporation",
@@ -1033,6 +1050,589 @@ window.BT.opportunities = {
    "company": "Janux Therapeutics, Inc.",
    "exchange": "Nasdaq",
    "quick": null
+  },
+  {
+   "reviewed": "2026-12-14",
+   "id": "beam-risto-cel-scd",
+   "ticker": "BEAM",
+   "drug": "Risto-cel",
+   "aliases": [
+    "BEAM-101",
+    "ristoglogene autogetemcel"
+   ],
+   "disease": "Sickle cell disease with severe vaso-occlusive crises",
+   "area": "editing",
+   "modality": "Base-edited blood stem cells",
+   "stage": "Pivotal Phase 1/2",
+   "assetId": "risto-cel-sickle-cell-disease",
+   "quickDrug": null,
+   "idea": "Editing a patient’s stem cells to restore fetal hemoglobin could prevent severe pain crises. Requiring fewer stem cell collections could reduce the burden of transplantation.",
+   "evidence": "In the single-arm BEACON study, investigators reported no severe crises after engraftment among 49 treated patients at the August cutoff. Median follow-up was 13.6 months, ranging from 0.3 to 25.5. In October, 31 had sufficient follow-up for the adjudicated 12-month endpoint. Beam said the endpoint was met. It did not disclose how many of those 31 met it.",
+   "risk": "One patient died of respiratory failure that the investigator attributed to likely conditioning toxicity. Late crises or heavy transplant burdens would erode the case for switching from established options.",
+   "next": "Beam says it could file its US application as early as year-end 2026. Check for filing and FDA acceptance separately. Detailed pivotal results are planned for a 2027 meeting.",
+   "window": "As early as year-end 2026",
+   "until": "2026-12-31",
+   "impact": "Beam leads commercialization and owes technology royalties. The number of patients centers can treat and the cost per transplant matter as much as the timing of approval.",
+   "dose": "Patients needed a median of one collection cycle, with a range of one to four. No direct comparison establishes an advantage over another gene therapy.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 4,
+    "novelty": 5,
+    "market": 4,
+    "runway": 5
+   },
+   "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 plus $200M of conditional borrowing. Timely FDA filing acceptance and approval each unlock a potential $100M draw.",
+   "sources": [
+    {
+     "label": "Beam · ASH update · Dec 12, 2026",
+     "url": "https://rss.globenewswire.com/news-release/2026/12/12/3420309/0/en/beam-therapeutics-reports-updated-data-from-beacon-phase-1-2-trial-of-risto-cel-in-sickle-cell-disease-in-an-oral-presentation-and-press-program-at-american-society-of-hematology-a.html"
+    },
+    {
+     "label": "Beam · Adjudicated interim analysis · Nov 10, 2026",
+     "url": "https://rss.globenewswire.com/news-release/2026/11/10/3399328/0/en/beam-therapeutics-announces-positive-topline-pivotal-data-from-beacon-phase-1-2-trial-of-risto-cel-in-patients-with-sickle-cell-disease.html"
+    },
+    {
+     "label": "BEACON · NCT05456880 · Dec 16, 2025",
+     "url": "https://clinicaltrials.gov/study/NCT05456880"
+    },
+    {
+     "label": "NEJM · Earlier cohort · Apr 1, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41931046/"
+    },
+    {
+     "label": "Beam · Q3 financial results · Nov 3, 2026",
+     "url": "https://rss.globenewswire.com/news-release/2026/11/03/3394035/0/en/index.html"
+    },
+    {
+     "label": "Beam · Safety and loan terms · Q3 2026 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm"
+    },
+    {
+     "label": "Beam · Platform licenses · Feb 24, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526065194/beam-20251231.htm"
+    }
+   ],
+   "scope": "The tracker uses its Phase 3 valuation assumptions for this pivotal program. BEACON is registered as Phase 1/2. The company’s updated cohort is larger than the older registry estimate.",
+   "registry": [
+    "NCT05456880"
+   ],
+   "company": "Beam Therapeutics Inc.",
+   "exchange": "Nasdaq",
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-14",
+   "id": "nrix-bexobrutideg-rr-cll",
+   "ticker": "NRIX",
+   "drug": "Bexobrutideg",
+   "aliases": [
+    "NX-5948"
+   ],
+   "disease": "Relapsed or refractory CLL or small lymphocytic lymphoma after a BTK inhibitor",
+   "area": "degradation",
+   "modality": "Oral BTK protein degrader",
+   "stage": "Phase 3",
+   "assetId": "bexobrutideg-rr-cll",
+   "quickDrug": null,
+   "idea": "Removing the BTK protein could suppress signaling in leukemia that has become resistant to drugs that block the protein.",
+   "evidence": "In the uncontrolled Phase 1 update, 55 of 66 evaluable patients responded after a prior covalent BTK inhibitor. Median follow-up for response was 16.3 months. Estimated 18-month progression-free survival was 54% among 68 assessed. Only 7 of 12 patients exposed to all three prior drug classes responded.",
+   "risk": "Among 82 patients assessed for safety, 56% had grade 3 or worse events and 12% stopped for adverse events. Limited durability or a failure to outperform pirtobrutinib would weaken adoption.",
+   "next": "Nurix scheduled an ASH webcast for Dec 14 at 9:15 p.m. ET. Registry estimates for primary completion are January 2028 for CLL-201 and October 2029 for the randomized comparison with pirtobrutinib in CLL-306. Reporting dates remain open.",
+   "window": "Jan 2028 · CLL-201 estimate",
+   "until": "2028-01-31",
+   "impact": "Nurix bears 40% of most global development costs and splits US profits and losses equally with Roche. Outside the US, Nurix earns low-to-high teens royalties. The commercial case depends on use earlier in relapse.",
+   "dose": "Four of the 55 responses included partial responses with lymphocytosis. The pivotal single-arm CLL-201 study excludes these from its primary response measure and enrolls patients exposed to all three classes. The early response rate at the selected regimen may overstate what the pivotal study will show.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 4,
+    "novelty": 4,
+    "market": 4,
+    "runway": 5
+   },
+   "funding": "Nurix held $1.1B at August 31 including the Roche upfront payment. Management expects funding into H2 2029. The Phase 3 study could extend beyond that window.",
+   "sources": [
+    {
+     "label": "Nurix · ASH update · Dec 13, 2026",
+     "url": "https://rss.globenewswire.com/news-release/2026/12/13/3420364/0/en/nurix-therapeutics-presents-updated-phase-1-data-at-ash-2026-demonstrating-durable-responses-to-bexobrutideg-in-relapsed-or-refractory-cll-sll-and-encouraging-activity-in-treatment.html"
+    },
+    {
+     "label": "ASH · abstract 3875 · Dec 13, 2026",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=683321"
+    },
+    {
+     "label": "Early cohort · NCT05131022 · Jul 2, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT05131022"
+    },
+    {
+     "label": "DAYBreak CLL-201 · NCT07221500 · Dec 4, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT07221500"
+    },
+    {
+     "label": "DAYBreak CLL-306 · NCT07516093 · Dec 11, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT07516093"
+    },
+    {
+     "label": "FDA · pirtobrutinib approval · Dec 3, 2025",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pirtobrutinib-chronic-lymphocytic-leukemia-and-small-lymphocytic"
+    },
+    {
+     "label": "Nurix · Q3 results · Oct 12, 2026",
+     "url": "https://ir.nurixtx.com/news-releases/news-release-details/nurix-therapeutics-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "label": "Nurix · Roche terms · Aug 2026 Form 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000049/nrix-20260831.htm"
+    }
+   ],
+   "registry": [
+    "NCT05131022",
+    "NCT07221500",
+    "NCT07516093"
+   ],
+   "company": "Nurix Therapeutics Inc.",
+   "exchange": "Nasdaq",
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-14",
+   "id": "lkft-gamgertamig-itp",
+   "ticker": "LKFT",
+   "company": "Lakefront Biotherapeutics",
+   "exchange": "Nasdaq",
+   "drug": "Gamgertamig",
+   "aliases": [
+    "OM336",
+    "CM336"
+   ],
+   "sponsorAliases": [
+    "Lakefront Biotherapeutics West LLC",
+    "Ouro Medicines",
+    "Keymed Biosciences Co.Ltd"
+   ],
+   "disease": "Relapsed or refractory immune thrombocytopenia",
+   "area": "multispecific",
+   "modality": "BCMA × CD3 bispecific",
+   "stage": "Phase 1b and Phase 1/2",
+   "assetId": null,
+   "quickDrug": null,
+   "idea": "A short treatment course targeting antibody-producing cells could keep platelets high enough to reduce the need for chronic therapy.",
+   "evidence": "In the October cutoff presented at ASH, 29 patients with immune thrombocytopenia received treatment across two uncontrolled trials. Of 26 evaluable, 25 met the platelet response threshold and 21 still responded at last follow-up. Median follow-up was 170 days. Across both blood disorders, 5 of 44 patients had grade 3 or worse infections.",
+   "risk": "Responses could fade as B cells return. Fewer bleeds and less rescue therapy remain unproven. Infection risk could outweigh convenience.",
+   "next": "The US and Australian trial lists December 2026 for estimated primary completion. That date does not guarantee a data release. Lakefront expects registration studies in 2027. Check for sustained platelet responses without rescue therapy and fewer bleeds.",
+   "window": "Dec 2026",
+   "until": "2026-12-31",
+   "impact": "Gilead holds commercial rights outside Greater China and would pay Lakefront 20–23% royalties there. Lakefront bears half of Keymed’s 7–14% royalties and half the registration trial costs. A valuation needs estimates of durable benefit and eligible patients by territory.",
+   "dose": "The cohorts differed in follow-up. Only three patients had 52-week data in the highest cohort, too few to establish a lasting schedule advantage.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 4,
+    "novelty": 4,
+    "market": 3,
+    "runway": 5
+   },
+   "funding": "At September 30, Lakefront had €2.18B in cash and investments. Nine-month operating cash burn of €97.2M included €88.2M of inflows. Even excluding those inflows, cash covers over eight quarters at that pace. Lakefront funds pre-registration development.",
+   "sources": [
+    {
+     "label": "Lakefront · ASH update · Dec 13, 2026",
+     "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+    },
+    {
+     "label": "ASH · earlier abstract 3008 · Dec 13, 2026",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=689563"
+    },
+    {
+     "label": "OM336 · NCT07083960 · Sep 3, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT07083960"
+    },
+    {
+     "label": "Keymed · NCT07175493 · Dec 17, 2025",
+     "url": "https://clinicaltrials.gov/study/NCT07175493"
+    },
+    {
+     "label": "Lakefront · nine-month results · Nov 11, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1421876/000117184326007363/exh_991.htm"
+    },
+    {
+     "label": "Lakefront · Keymed and Gilead terms · H1 2026",
+     "url": "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
+    },
+    {
+     "label": "Gilead · definitive agreement · Q3 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R14.htm"
+    }
+   ],
+   "registry": [
+    "NCT07083960",
+    "NCT07175493"
+   ],
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-14",
+   "id": "stok-zorevunersen-dravet",
+   "ticker": "STOK",
+   "drug": "Zorevunersen",
+   "aliases": [
+    "STK-001"
+   ],
+   "disease": "Dravet syndrome with eligible SCN1A variants, ages 2 to under 18",
+   "area": "delivery",
+   "modality": "Intrathecal antisense oligonucleotide",
+   "stage": "Phase 3",
+   "assetId": "zorevunersen-dravet-syndrome",
+   "quickDrug": null,
+   "scope": "The model covers the pivotal pediatric population. The newly posted infant and toddler trial is a separate safety study. No additional sales or clinical benefit are assumed for younger children.",
+   "idea": "Increasing production of a deficient sodium channel could improve development as well as seizure control. Repeated spinal procedures add a burden for families.",
+   "evidence": "In two uncontrolled studies, 81 children and adolescents enrolled and 75 continued into extensions. Seizures declined in a selected higher-exposure subgroup followed for up to 20 months. Background medications, selection and the absence of a sham group limit attribution.",
+   "risk": "Post-lumbar puncture syndrome affected 25% in the initial studies. Three deaths were reported across the program, two from sudden unexpected death in epilepsy and one from malnutrition. The open-label data cannot establish causality. Little separation from sham would undermine the case.",
+   "next": "Stoke expects Phase 3 EMPEROR results in Q3 2027. Check the week 28 seizure endpoint in the 162-patient primary analysis population and assess developmental outcomes separately. The Dec 11 infant study posting contains no efficacy results.",
+   "window": "Q3 2027",
+   "until": "2027-09-30",
+   "impact": "Stoke retains the US, Canada and Mexico and funds 70% of shared external clinical costs. Biogen holds the remaining territories and pays low double-digit to high teens royalties. Real-world persistence with repeated procedures will affect sales.",
+   "dose": "In the extension studies, 45% had elevated cerebrospinal fluid protein. A tolerable long-term schedule and benefit across the randomized population matter more than the strongest early subgroup.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 4,
+    "novelty": 4,
+    "market": 4,
+    "runway": 3
+   },
+   "funding": "Stoke reported $358.8M at September 30 and expects funding into early 2028. A delay in Phase 3 or the planned H2 2027 US filing would leave less room to fund launch.",
+   "sources": [
+    {
+     "label": "NEJM · MONARCH, ADMIRAL and extensions · Mar 5, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41780062/"
+    },
+    {
+     "label": "MONARCH · NCT04442295 · Dec 2, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT04442295"
+    },
+    {
+     "label": "EMPEROR · NCT06872125 · Oct 20, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT06872125"
+    },
+    {
+     "label": "Separate infant and toddler study · NCT07989137 · Dec 11, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT07989137"
+    },
+    {
+     "label": "Stoke and Biogen · AES update · Nov 23, 2026",
+     "url": "https://investor.stoketherapeutics.com/news-releases/news-release-details/stoke-therapeutics-and-biogen-announce-presentations-long-term"
+    },
+    {
+     "label": "Stoke · Q3 results · Oct 29, 2026",
+     "url": "https://investor.stoketherapeutics.com/news-releases/news-release-details/stoke-therapeutics-announces-third-quarter-2026-financial"
+    },
+    {
+     "label": "Biogen · collaboration terms · Feb 18, 2025",
+     "url": "https://investors.biogen.com/node/28901/pdf#page=1"
+    }
+   ],
+   "registry": [
+    "NCT04442295",
+    "NCT06872125",
+    "NCT07989137"
+   ],
+   "company": "Stoke Therapeutics, Inc.",
+   "exchange": "NASDAQ",
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-14",
+   "id": "dbvt-viaskin-peanut-4-7",
+   "ticker": "DBVT",
+   "drug": "Viaskin Peanut",
+   "aliases": [
+    "DBV712",
+    "VP250"
+   ],
+   "disease": "Peanut allergy in children aged 4 through 7",
+   "area": "delivery",
+   "modality": "Epicutaneous immunotherapy patch",
+   "stage": "Filed",
+   "assetId": "viaskin-peanut-ages-4-7",
+   "quickDrug": null,
+   "idea": "Delivering peanut protein through the skin could raise the amount needed to trigger a reaction without requiring families to give oral immunotherapy.",
+   "evidence": "In the blinded VITESSE trial, 46.6% of 438 children assigned to the patch met the food-challenge response threshold at 12 months versus 14.8% of 216 on placebo. The 31.8 percentage point difference measures desensitization. Protection against serious reactions in daily life remains uncertain.",
+   "risk": "Application-site itching affected 251 of 438 children on active treatment versus 46 of 216 on placebo. Poor adherence, restrictive labeling or weak insurance coverage could limit uptake.",
+   "next": "DBV reports an FDA target action date of September 29, 2027 for ages 4–7. Review the label, manufacturing requirements and financing ahead of that date. The toddler application is separate.",
+   "window": "Sep 29, 2027",
+   "until": "2027-09-29",
+   "impact": "DBV is preparing its own US launch. Covered patents carry low single-digit royalties to French institutions. A valuation depends on reimbursement, continued patch use and the cost of funding a sales force.",
+   "dose": "VITESSE tested a fixed patch against placebo. It did not compare the patch directly with approved oral immunotherapy or test personalized dosing.",
+   "ai": 0,
+   "scores": {
+    "human": 4,
+    "advantage": 3,
+    "novelty": 4,
+    "market": 4,
+    "runway": 1
+   },
+   "funding": "DBV reported $165.7M at September 30 and expects funding into Q3 2027, the quarter of the FDA decision. Its Q3 filing raises substantial doubt about continuing as a going concern. Launch could require dilutive financing.",
+   "sources": [
+    {
+     "label": "VITESSE · randomized results · NCT05741476 · Dec 9, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT05741476"
+    },
+    {
+     "label": "DBV · FDA filing acceptance · Nov 30, 2026",
+     "url": "https://dbv-technologies.com/press_releases/dbv-technologies-announces-fda-acceptance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-children-aged-4-through-7-years/"
+    },
+    {
+     "label": "DBV · Q3 results · Oct 28, 2026",
+     "url": "https://dbv-technologies.com/press_releases/dbv-technologies-reports-third-quarter-2026-financial-results-and-business-update/"
+    },
+    {
+     "label": "DBV · liquidity warning · Oct 28, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026067930/dbvt-20260930.htm"
+    },
+    {
+     "label": "DBV · patent royalties · Mar 26, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1613780/000162828026021504/dbvt-20251231.htm"
+    },
+    {
+     "label": "FDA · Palforzia oral comparator · Jul 2024",
+     "url": "https://www.fda.gov/vaccines-blood-biologics/allergenics/palforzia"
+    }
+   ],
+   "registry": [
+    "NCT05741476"
+   ],
+   "company": "DBV Technologies S.A.",
+   "exchange": "Nasdaq (ADS); Euronext Paris (ordinary shares, ticker DBV)",
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-14",
+   "id": "crsp-zugo-cel-lbcl",
+   "ticker": "CRSP",
+   "drug": "Zugo-cel",
+   "aliases": [
+    "CTX112",
+    "zugocabtagene geleucel"
+   ],
+   "disease": "Relapsed or refractory large B-cell lymphoma",
+   "area": "editing",
+   "modality": "Gene-edited donor CD19 CAR-T",
+   "stage": "Phase 1/2",
+   "assetId": "zugo-cel-large-b-cell-lymphoma",
+   "quickDrug": null,
+   "scope": "The model uses Phase 1 assumptions and includes other B-cell malignancies. These Phase 1/2 results cover large B-cell lymphoma alone.",
+   "idea": "Donor CAR-T cells available off the shelf could reach patients whose lymphoma progresses too quickly to wait for personalized manufacturing.",
+   "evidence": "Of 26 treated patients in this uncontrolled cohort, 17 received the regimen selected for Phase 2. Among 15 evaluable at that level, 10 achieved complete responses. For those responders, the estimated chance of remaining in complete response beyond a year was 70% with a wide 95% confidence interval of 33% to 89%. Two responses lasted at least 18 months.",
+   "risk": "Grade 3 cytokine release syndrome and grade 3 neurologic toxicity each affected 18% of the 17. Frequent admissions or relapse after early responses would limit the advantage of immediate availability.",
+   "next": "CRISPR plans discussions with regulators. Watch for an agreed trial design and 12-month results for everyone treated. The registry estimates primary completion in January 2030, with no nearer readout date announced.",
+   "window": "Regulatory discussion undated",
+   "until": null,
+   "impact": "CRISPR wholly owns zugo-cel. Lilly participates in a separate combination trial. Wider outpatient use could improve adoption, but only two outpatient cases were reported.",
+   "dose": "Response and cell expansion rose across dose cohorts. Without randomization, patient selection could contribute to the apparent difference.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 4,
+    "novelty": 4,
+    "market": 3,
+    "runway": 5
+   },
+   "funding": "At September 2026, CRISPR held $2.28B in cash and marketable securities and used $282M in operations over nine months. That covers over eight quarters at that pace, before debt repayment.",
+   "sources": [
+    {
+     "label": "CRISPR Therapeutics · ASH results and ownership · Dec 13, 2026",
+     "url": "https://rss.globenewswire.com/news-release/2026/12/13/3420387/0/en/crispr-therapeutics-presents-clinical-data-for-zugocabtagene-geleucel-zugo-cel-in-relapsed-or-refractory-large-b-cell-lymphoma-at-the-68th-american-society-of-hematology-ash-annual.html"
+    },
+    {
+     "label": "CTX112 · NCT05643742 · Nov 14, 2025",
+     "url": "https://clinicaltrials.gov/study/NCT05643742"
+    },
+    {
+     "label": "CRISPR Therapeutics · Q3 2026 10-Q · Nov 2, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526443665/crsp-20260930.htm"
+    }
+   ],
+   "registry": [
+    "NCT05643742"
+   ],
+   "company": "CRISPR Therapeutics AG",
+   "exchange": "NASDAQ",
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-14",
+   "id": "abbv-2001-myeloma",
+   "ticker": "ABBV",
+   "company": "AbbVie",
+   "exchange": "NYSE",
+   "drug": "ISB 2001",
+   "aliases": [
+    "ABBV-2001",
+    "ISB-2001",
+    "TRIgnite-1"
+   ],
+   "sponsorAliases": [
+    "Ichnos Sciences SA",
+    "Ichnos Glenmark Innovation"
+   ],
+   "disease": "Relapsed or refractory multiple myeloma",
+   "area": "multispecific",
+   "modality": "CD38 × BCMA × CD3 trispecific",
+   "stage": "Phase 1",
+   "assetId": null,
+   "quickDrug": null,
+   "idea": "Recognizing two myeloma targets could help T cells reach cancers that evade a single target. Less frequent visits could ease the treatment burden.",
+   "evidence": "The ASH update included 105 patients without a control arm. In a selected expansion subgroup with no prior BCMA or T-cell-directed therapy, 26 of 27 responded. Median follow-up for that subgroup was undisclosed. Cytokine release syndrome affected 69.5% overall, including one grade 3 case.",
+   "risk": "Short-lived responses, poor activity after prior BCMA therapy or infections could eliminate the advantage over existing T-cell engagers.",
+   "next": "Ichnos Glenmark plans a Phase 3 study from second line onward without specifying a start date. The Phase 1 registry estimates primary completion in July 2027. Look for response duration by prior treatment and a controlled comparison.",
+   "window": "Jul 2027 estimate",
+   "until": "2027-07-31",
+   "impact": "A separate valuation needs adoption estimates by treatment line in AbbVie’s licensed markets of North America, Europe, Japan and Greater China. Ichnos Glenmark is eligible for tiered double-digit royalties and up to $1.225B in milestones.",
+   "dose": "Grade 3 or 4 infections occurred in 22.9% of the monthly cohort versus 32.1% in the other expansion cohorts. Differing exposure time and patient mix could explain the difference.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 4,
+    "novelty": 4,
+    "market": 4,
+    "runway": 5
+   },
+   "funding": "AbbVie held $10.8B cash at Sept 30 and generated $14.9B operating cash over nine months. Positive cash generation supports more than eight quarters at that pace. Competing pipeline investments could affect priority.",
+   "sources": [
+    {
+     "label": "Ichnos Glenmark · expanded ASH data · Dec 12, 2026",
+     "url": "https://iginnovate.com/2026/12/13/ichnos-glenmark-innovation-igi-announces-updated-clinical-data-of-isb-2001-abbv-2001-in-patients-with-relapsed-refractory-multiple-myeloma-at-the-68th-ash-annual-meeting/"
+    },
+    {
+     "label": "ASH · earlier abstract 421 · Dec 12, 2026",
+     "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=684117"
+    },
+    {
+     "label": "TRIgnite-1 · NCT05862012 · Apr 1, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT05862012"
+    },
+    {
+     "label": "AbbVie · license terms · Jul 10, 2025",
+     "url": "https://news.abbvie.com/2025-07-10-AbbVie-and-Ichnos-Glenmark-Innovation-IGI-Announce-Exclusive-Global-Licensing-Agreement-for-ISB-2001%2C-a-First-in-Class-CD38xBCMAxCD3-Trispecific-Antibody"
+    },
+    {
+     "label": "AbbVie · Q3 2026 Form 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/abbv-20260930.htm"
+    }
+   ],
+   "registry": [
+    "NCT05862012"
+   ],
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-14",
+   "id": "beam-304-pku",
+   "ticker": "BEAM",
+   "drug": "BEAM-304",
+   "aliases": [
+    "BEAM-304A"
+   ],
+   "disease": "Phenylketonuria with specific PAH variants",
+   "area": "editing",
+   "modality": "Mutation-specific base editing",
+   "stage": "Phase 1/2 registered",
+   "assetId": null,
+   "quickDrug": null,
+   "company": "Beam Therapeutics",
+   "exchange": "Nasdaq",
+   "idea": "Different inherited variants can cause the same disease. Testing several variant-specific editors under one protocol could shorten the path to treating small genetic subgroups.",
+   "evidence": "Beam reported that blood phenylalanine normalized in mice. The Dec 14 registry posting describes an open-label study with 86 planned participants, initially evaluating BEAM-304A. Recruitment has yet to start. Human safety, dietary flexibility and durability remain unknown.",
+   "risk": "Liver toxicity, transient effects or insufficient improvement to relax diet restrictions could outweigh the appeal of a one-time treatment. Results in one genetic subgroup may not transfer to another.",
+   "next": "The registry estimates a January 7, 2027 start. Beam expects treatment to begin in early 2027. Watch for actual enrollment, safety and sustained phenylalanine control. No date for first results is confirmed.",
+   "window": "Jan 7, 2027 estimate",
+   "until": "2027-01-07",
+   "impact": "Beam sponsors the trial on its own platform. A PKU valuation needs variant-specific patient numbers, clinical durability and net economics after license fees. The existing Beam liver disease models cover other conditions.",
+   "dose": "The study plans to select a regimen separately for each product. The protocol describes exploration of safety and biological activity without evidence of AI-guided dose selection.",
+   "ai": 0,
+   "scores": {
+    "human": 1,
+    "advantage": 4,
+    "novelty": 5,
+    "market": 3,
+    "runway": 5
+   },
+   "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 plus $200M of conditional borrowing. Timely FDA filing acceptance and approval each unlock a potential $100M draw.",
+   "sources": [
+    {
+     "label": "BEAM-304 · first posting · NCT07993401 · Dec 14, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT07993401"
+    },
+    {
+     "label": "Beam · preclinical results and FDA trial clearance · Jun 18, 2026",
+     "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-announces-clearance-investigational-new-drug-0"
+    },
+    {
+     "label": "Beam · Q3 financial results · Nov 3, 2026",
+     "url": "https://rss.globenewswire.com/news-release/2026/11/03/3394035/0/en/index.html"
+    },
+    {
+     "label": "Beam · Safety and loan terms · Q3 2026 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm"
+    },
+    {
+     "label": "Beam · Platform licenses · Feb 24, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526065194/beam-20251231.htm"
+    },
+    {
+     "label": "FDA · approved PKU therapy Sephience · Jul 28, 2025",
+     "url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-sephience"
+    }
+   ],
+   "registry": [
+    "NCT07993401"
+   ],
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-14",
+   "id": "ethz-oral-iron",
+   "ticker": "Unlisted",
+   "company": "ETH Zurich",
+   "exchange": "Academic research",
+   "drug": "Oral iron",
+   "disease": "Iron deficiency in premenopausal women",
+   "area": "dosing",
+   "modality": "Machine learning for oral supplementation",
+   "stage": "Prospective human studies",
+   "assetId": null,
+   "quickDrug": null,
+   "idea": "Predicting how much iron a person absorbs could help people with different absorption rates replenish their iron stores with fewer side effects.",
+   "evidence": "Researchers tested model-guided supplementation in 54 Swiss women. Predicted high and low absorbers had similar measured absorption at day 14 in one study (18 women) and similar ferritin changes at day 74 in another (36 women). Neither comparison establishes equivalence or a benefit over standard care.",
+   "risk": "The study assessed biomarkers. A randomized comparison could show no improvement in symptoms, gastrointestinal side effects or adherence. The model could also perform worse outside Switzerland.",
+   "next": "Look for a prespecified comparison with standard care that measures symptoms, side effects and treatment completion. No date for such a test was verified.",
+   "window": "Unscheduled",
+   "until": null,
+   "impact": "This academic study has no identified listed licensee. A valuation would require documented commercial rights to the tool, evidence of clinical benefit and a credible way to charge for it.",
+   "dose": "Researchers developed and tested the model using 5,595 measurements from 1,729 women, then used it to guide prospective decisions. It explained 76% of the variation in held-out absorption data. This statistic measures predictive accuracy. Neither study tested whether AI improved care relative to routine dosing.",
+   "ai": 3,
+   "scores": {
+    "human": 2,
+    "advantage": 2,
+    "novelty": 3,
+    "market": 1,
+    "runway": null
+   },
+   "funding": "ETH Zurich’s Clinical Biopharmacy Laboratory funded the work. No corporate runway applies. Funding for a larger comparison is unverified.",
+   "sources": [
+    {
+     "label": "The Lancet Haematology · Dec 9, 2026",
+     "url": "https://doi.org/10.1016/S2352-3026(26)00258-9"
+    },
+    {
+     "label": "PubMed · study methods and funding, Dec 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43160234/"
+    }
+   ],
+   "scope": "Academic study only. The publication describes two embedded studies. Their exact registry links could not be confirmed, so no related trial is counted as a match.",
+   "registry": [],
+   "quick": null
   }
  ],
  "reviews": [
@@ -1049,6 +1649,20 @@ window.BT.opportunities = {
     "prqr-ax-0811",
     "dnl126-sanfilippo",
     "ficerafusp-hnscc"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "picks": [
+    "beam-risto-cel-scd",
+    "nrix-bexobrutideg-rr-cll",
+    "lkft-gamgertamig-itp",
+    "stok-zorevunersen-dravet",
+    "dbvt-viaskin-peanut-4-7",
+    "crsp-zugo-cel-lbcl",
+    "abbv-2001-myeloma",
+    "beam-304-pku",
+    "ethz-oral-iron"
    ]
   }
  ]
