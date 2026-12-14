@@ -8471,6 +8471,113 @@ window.BT.value = {
    "addedOn": null
   },
   {
+   "ticker": "LKFT",
+   "name": "Lakefront Biotherapeutics",
+   "businessType": "clinical-stage developer",
+   "profile": "clinical_stage",
+   "price": 31.98,
+   "marketCapUSDm": 2044,
+   "cashUSDm": 2452,
+   "debtUSDm": 3.3,
+   "evUSDm": -405,
+   "netCashPct": 1.1981113611899403,
+   "quarterlyBurnUSDm": 47,
+   "balanceSheetDate": "2026-09-30",
+   "perShare": 40.6435788473892,
+   "gap": 0.27090615532799256,
+   "pipelineUSDm": -111,
+   "otherUSDm": 260,
+   "drugs": [
+    {
+     "drug": "Gamgertamig (other autoimmune diseases)",
+     "indication": "Sjogren's disease, inflammatory muscle disease and pemphigus",
+     "stage": "Phase 1",
+     "peakSalesUSDm": 300,
+     "approvalPct": 7,
+     "rNPVUSDm": -1,
+     "share": 0,
+     "peakSalesBasis": "A placeholder with no sourced patient count. These diseases are larger than ITP but crowded with B-cell and FcRn drugs, and a drug with this infection rate would be kept for patients who have failed others."
+    },
+    {
+     "drug": "Gamgertamig (wAIHA)",
+     "indication": "Warm autoimmune hemolytic anemia, relapsed or refractory",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 260,
+     "approvalPct": 15,
+     "rNPVUSDm": -8,
+     "share": 0,
+     "peakSalesBasis": "United States: 40,000 to 50,000 people with autoimmune hemolytic anemia, about 80% of them the warm kind (company figures), half relapsed after steroids is 18,000; 5% treated a year is 900 courses at $200,000, or $180M. Europe and Japan: a pool 1.3 times the US one, 4% a year at $90,000, or about $84M. Total about $260M."
+    },
+    {
+     "drug": "Gamgertamig (ITP)",
+     "indication": "Immune thrombocytopenia, relapsed or refractory",
+     "stage": "Phase 2",
+     "peakSalesUSDm": 700,
+     "approvalPct": 25,
+     "rNPVUSDm": -101,
+     "share": 0,
+     "peakSalesBasis": "Gilead's sales outside Greater China. United States: 120,000 people with the disease (company figure), 40% of them chronic and past first treatment is 48,000; 5% treated each year is 2,400 courses at $200,000 a course, or $480M. Europe and Japan: a pool 1.3 times the US one, 4% treated a year at $90,000, or about $225M. Total about $700M. The share, the price and the pool outside the US are estimates; no company or analyst figure was found. For scale, from press summaries: romiplostim, an older ITP drug, sold roughly $1.5B in 2025, while rilzabrutinib, the newest, lists at $17,500 a month and sold only about EUR 19M in the third quarter of 2026, a year after its US launch."
+    }
+   ],
+   "analystTargetUSD": 30.65,
+   "thesis": "The former Galapagos holds about $2.45B of cash and has one drug in trials, gamgertamig, on which Gilead will pay it a royalty that nets to about 16% of sales. On sober inputs the drug costs Lakefront more than it returns: the early trials, half the registration trials and its share of milestones outweigh the royalty unless sales in ITP alone approach $1.9B a year. The value here is the cash and what is done with it.",
+   "whyCheap": "The shares trade below cash. A likely reason is that the cash is being spent: running costs were about $47M in the third quarter before investment income, which is about $190M a year or close to $3 a share each year, and none of that is deducted in the quick value. Lakefront also says at least EUR 1.6B will be left for acquisitions and licenses after it has paid for its drugs up to the first approval of gamgertamig.",
+   "keyRisk": "Responses to gamgertamig fade, or infections weigh too heavily, once it is tested against a comparison group. Gilead can probably end the collaboration with notice. The remaining cash goes into acquisitions that earn less than they cost. Employees hold 14.2M subscription rights, about 22% of the share count, at exercise prices that were not found.",
+   "nextCatalyst": "Full-year 2026 results; registration trials of gamgertamig are expected to start in 2027",
+   "nextCatalystDate": "2027-02-24",
+   "confidence": "medium",
+   "unverified": "The royalty tier thresholds; what triggers the milestones Lakefront pays, and when; whether Gilead's right to end the collaboration is in the final agreement; what the equity investments are; the exercise prices of the subscription rights; shares bought back since 18 Nov 2026. Trial costs, peak sales and prices are estimates. The analyst target and consensus revenue are from the 26 Nov screen and were not rechecked. The quick read of 28 Nov shown with this row was made on the earlier record, which treated gamgertamig as wholly owned at a 60% margin.",
+   "flags": [
+    "basic shares used (no diluted count found)"
+   ],
+   "sources": [
+    {
+     "name": "Lakefront results to 30 Sep 2026",
+     "date": "2026.11.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1421876/000117184326007363/exh_991.htm"
+    },
+    {
+     "name": "Lakefront half-year report: the Ouro and Gilead agreements",
+     "date": "2026.08",
+     "url": "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
+    },
+    {
+     "name": "Gilead quarterly report: note on Ouro and Lakefront",
+     "date": "2026.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R14.htm"
+    },
+    {
+     "name": "Lakefront release on the ASH 2026 data",
+     "date": "2026.12.13",
+     "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+    }
+   ],
+   "deep": false,
+   "triage": {
+    "rank": 29,
+    "picked": false,
+    "assets": {
+     "score": 2,
+     "reason": "Gamgertamig T-cell engager Phase 1 in autoimmune cytopenias; value is $2.55B cash, not assets."
+    },
+    "discount": {
+     "score": 3,
+     "reason": "Price about 92% of $2.55B cash with buybacks; the EUR 740M Ouro purchase may not be netted."
+    },
+    "staying": {
+     "score": 5,
+     "reason": "$2.55B cash vs $7M debt with buybacks; unlimited runway for one early bispecific."
+    },
+    "problems": [
+     "rNPV is essentially the cash balance with 0% credited to drugs; apparent discount ignores burn, and company name/identity unverified.",
+     "Pipeline carries 0% of value, so rNPV is just cash; shows a gap with the tiny premium rather than an asset-based value.",
+     "EUR 740M Ouro acquisition may not be deducted from the $2.55B cash; $70M quarterly burn."
+    ]
+   },
+   "priceDate": "2026-12-14",
+   "addedOn": null
+  },
+  {
    "ticker": "BHVN",
    "name": "Biohaven Ltd.",
    "businessType": "clinical-stage developer",
@@ -10265,113 +10372,6 @@ window.BT.value = {
     "problems": []
    },
    "priceDate": null,
-   "addedOn": null
-  },
-  {
-   "ticker": "LKFT",
-   "name": "Lakefront Biotherapeutics",
-   "businessType": "clinical-stage developer",
-   "profile": "clinical_stage",
-   "price": 35.26,
-   "marketCapUSDm": 2254,
-   "cashUSDm": 2452,
-   "debtUSDm": 3.3,
-   "evUSDm": -195,
-   "netCashPct": 1.086620812070113,
-   "quarterlyBurnUSDm": 47,
-   "balanceSheetDate": "2026-09-30",
-   "perShare": 40.6435788473892,
-   "gap": 0.15268232692538852,
-   "pipelineUSDm": -111,
-   "otherUSDm": 260,
-   "drugs": [
-    {
-     "drug": "Gamgertamig (other autoimmune diseases)",
-     "indication": "Sjogren's disease, inflammatory muscle disease and pemphigus",
-     "stage": "Phase 1",
-     "peakSalesUSDm": 300,
-     "approvalPct": 7,
-     "rNPVUSDm": -1,
-     "share": 0,
-     "peakSalesBasis": "A placeholder with no sourced patient count. These diseases are larger than ITP but crowded with B-cell and FcRn drugs, and a drug with this infection rate would be kept for patients who have failed others."
-    },
-    {
-     "drug": "Gamgertamig (wAIHA)",
-     "indication": "Warm autoimmune hemolytic anemia, relapsed or refractory",
-     "stage": "Phase 2",
-     "peakSalesUSDm": 260,
-     "approvalPct": 15,
-     "rNPVUSDm": -8,
-     "share": 0,
-     "peakSalesBasis": "United States: 40,000 to 50,000 people with autoimmune hemolytic anemia, about 80% of them the warm kind (company figures), half relapsed after steroids is 18,000; 5% treated a year is 900 courses at $200,000, or $180M. Europe and Japan: a pool 1.3 times the US one, 4% a year at $90,000, or about $84M. Total about $260M."
-    },
-    {
-     "drug": "Gamgertamig (ITP)",
-     "indication": "Immune thrombocytopenia, relapsed or refractory",
-     "stage": "Phase 2",
-     "peakSalesUSDm": 700,
-     "approvalPct": 25,
-     "rNPVUSDm": -101,
-     "share": 0,
-     "peakSalesBasis": "Gilead's sales outside Greater China. United States: 120,000 people with the disease (company figure), 40% of them chronic and past first treatment is 48,000; 5% treated each year is 2,400 courses at $200,000 a course, or $480M. Europe and Japan: a pool 1.3 times the US one, 4% treated a year at $90,000, or about $225M. Total about $700M. The share, the price and the pool outside the US are estimates; no company or analyst figure was found. For scale, from press summaries: romiplostim, an older ITP drug, sold roughly $1.5B in 2025, while rilzabrutinib, the newest, lists at $17,500 a month and sold only about EUR 19M in the third quarter of 2026, a year after its US launch."
-    }
-   ],
-   "analystTargetUSD": 30.65,
-   "thesis": "The former Galapagos holds about $2.45B of cash and has one drug in trials, gamgertamig, on which Gilead will pay it a royalty that nets to about 16% of sales. On sober inputs the drug costs Lakefront more than it returns: the early trials, half the registration trials and its share of milestones outweigh the royalty unless sales in ITP alone approach $1.9B a year. The value here is the cash and what is done with it.",
-   "whyCheap": "The shares trade below cash. A likely reason is that the cash is being spent: running costs were about $47M in the third quarter before investment income, which is about $190M a year or close to $3 a share each year, and none of that is deducted in the quick value. Lakefront also says at least EUR 1.6B will be left for acquisitions and licenses after it has paid for its drugs up to the first approval of gamgertamig.",
-   "keyRisk": "Responses to gamgertamig fade, or infections weigh too heavily, once it is tested against a comparison group. Gilead can probably end the collaboration with notice. The remaining cash goes into acquisitions that earn less than they cost. Employees hold 14.2M subscription rights, about 22% of the share count, at exercise prices that were not found.",
-   "nextCatalyst": "Full-year 2026 results; registration trials of gamgertamig are expected to start in 2027",
-   "nextCatalystDate": "2027-02-24",
-   "confidence": "medium",
-   "unverified": "The royalty tier thresholds; what triggers the milestones Lakefront pays, and when; whether Gilead's right to end the collaboration is in the final agreement; what the equity investments are; the exercise prices of the subscription rights; shares bought back since 18 Nov 2026. Trial costs, peak sales and prices are estimates. The analyst target and consensus revenue are from the 26 Nov screen and were not rechecked. The quick read of 28 Nov shown with this row was made on the earlier record, which treated gamgertamig as wholly owned at a 60% margin.",
-   "flags": [
-    "basic shares used (no diluted count found)"
-   ],
-   "sources": [
-    {
-     "name": "Lakefront results to 30 Sep 2026",
-     "date": "2026.11.11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1421876/000117184326007363/exh_991.htm"
-    },
-    {
-     "name": "Lakefront half-year report: the Ouro and Gilead agreements",
-     "date": "2026.08",
-     "url": "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
-    },
-    {
-     "name": "Gilead quarterly report: note on Ouro and Lakefront",
-     "date": "2026.11",
-     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R14.htm"
-    },
-    {
-     "name": "Lakefront release on the ASH 2026 data",
-     "date": "2026.12.13",
-     "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
-    }
-   ],
-   "deep": false,
-   "triage": {
-    "rank": 29,
-    "picked": false,
-    "assets": {
-     "score": 2,
-     "reason": "Gamgertamig T-cell engager Phase 1 in autoimmune cytopenias; value is $2.55B cash, not assets."
-    },
-    "discount": {
-     "score": 3,
-     "reason": "Price about 92% of $2.55B cash with buybacks; the EUR 740M Ouro purchase may not be netted."
-    },
-    "staying": {
-     "score": 5,
-     "reason": "$2.55B cash vs $7M debt with buybacks; unlimited runway for one early bispecific."
-    },
-    "problems": [
-     "rNPV is essentially the cash balance with 0% credited to drugs; apparent discount ignores burn, and company name/identity unverified.",
-     "Pipeline carries 0% of value, so rNPV is just cash; shows a gap with the tiny premium rather than an asset-based value.",
-     "EUR 740M Ouro acquisition may not be deducted from the $2.55B cash; $70M quarterly burn."
-    ]
-   },
-   "priceDate": "2026-12-11",
    "addedOn": null
   },
   {

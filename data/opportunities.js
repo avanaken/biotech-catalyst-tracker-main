@@ -1385,13 +1385,13 @@ window.BT.opportunities = {
      "ticker": "LKFT",
      "profile": "clinical_stage",
      "market": {
-      "price": 35.26,
-      "marketCapUSDm": 2253.5,
+      "price": 31.98,
+      "marketCapUSDm": 2043.8,
       "sharesBasicM": 63.91,
       "sharesDilutedM": 63.91,
       "cashUSDm": 2452,
       "debtUSDm": 3.3,
-      "priceDate": "2026-12-11"
+      "priceDate": "2026-12-14"
      },
      "valuation": {
       "otherAssetsUSDm": 260
@@ -1482,7 +1482,7 @@ window.BT.opportunities = {
      "range": "Peak sales in ITP $300M (infections or fading responses keep it for late-line patients) to $1,800M (remissions hold at a year, a price near $250,000 a course and earlier use). Odds 18% to 40%. At $1,800M and 40% the line is worth about $40M; at $300M and 18% about minus $120M. Counting the milestones Lakefront pays at Gilead's own estimate of their value, about $180M with Keymed's, instead of at this model's odds would put the line at about minus $170M.",
      "how": "Researched by one model from primary sources, checked input by input by a second, and settled by a third on 14 Dec 2026. The second check moved the ITP odds from 28% to 25% and the warm AIHA odds from 22% to 15%, put both launches later, and found that most of the milestones Lakefront pays had been left out.",
      "notConfirmed": "The royalty tier thresholds; what triggers the milestones Lakefront pays, and when; whether Gilead's right to end the collaboration is in the final agreement; what the equity investments are; the exercise prices of the subscription rights; shares bought back since 18 Nov 2026. Trial costs, peak sales and prices are estimates. The analyst target and consensus revenue are from the 26 Nov screen and were not rechecked. The quick read of 28 Nov shown with this row was made on the earlier record, which treated gamgertamig as wholly owned at a 60% margin.",
-     "price": "Lakefront closed at $35.26 on 11 Dec 2026 on Nasdaq. On 63.91M shares outside the company's own holding that is a market value of about $2,253M. Cash and investments were EUR 2,183.1M at 30 Sep 2026, of which $2,150.2M was held in dollars; the rest is converted at $1.0754 to the euro (14 Dec 2026), less about $10M spent on buybacks in October, which gives $2,452M.",
+     "price": "Lakefront closed at $31.98 on 14 Dec 2026 on Nasdaq. On 63.91M shares outside the company's own holding that is a market value of about $2,044M. Cash and investments were EUR 2,183.1M at 30 Sep 2026, of which $2,150.2M was held in dollars; the rest is converted at $1.0754 to the euro (14 Dec 2026), less about $10M spent on buybacks in October, which gives $2,452M. That close was 9% below the one before ($35.26 on 11 Dec 2026). It was the first trading day after the company's release of 13 Dec 2026 on its ASH data; the reason for the fall was not established.",
      "basis": {
       "peak": "Gilead's sales outside Greater China. United States: 120,000 people with the disease (company figure), 40% of them chronic and past first treatment is 48,000; 5% treated each year is 2,400 courses at $200,000 a course, or $480M. Europe and Japan: a pool 1.3 times the US one, 4% treated a year at $90,000, or about $225M. Total about $700M. The share, the price and the pool outside the US are estimates; no company or analyst figure was found. For scale, from press summaries: romiplostim, an older ITP drug, sold roughly $1.5B in 2025, while rilzabrutinib, the newest, lists at $17,500 a month and sold only about EUR 19M in the third quarter of 2026, a year after its US launch.",
       "odds": "Base rate: 23.9% of blood-disease drugs that enter Phase 1 reach approval (BIO, 2011 to 2020), a figure flattered by low-risk products. The registry lists the two trials as Phase 1b and Phase 1/2; Gilead calls the drug Phase 2, the label used here. Up: 25 of 26 patients responded, 24 of them completely, and 21 of 25 were still responding at a median of 170 days (ASH, December 2026); antibodies of this kind are approved in myeloma, so they are known to clear the cells that make antibodies; the FDA has given fast track and orphan status; Gilead runs the registration trials. Down: the trials have no comparison group; only three patients have a year of follow-up; 5 of 44 patients had a severe infection (grade 3 or worse) after a short course for a disease that is rarely fatal; Gilead has not named the disease it will take to registration and can probably end the collaboration with notice. 25% is where the top quarter of the tracker's Phase 2 lines begins.",
@@ -1808,13 +1808,13 @@ window.BT.opportunities = {
      "ticker": "ABBV",
      "profile": "profitable_commercial",
      "market": {
-      "price": 290.78,
-      "marketCapUSDm": 513985,
+      "price": 286.58,
+      "marketCapUSDm": 506559,
       "sharesBasicM": 1772,
       "sharesDilutedM": 1772,
       "cashUSDm": 10774,
       "debtUSDm": 80903,
-      "priceDate": "2026-12-11"
+      "priceDate": "2026-12-14"
      },
      "valuation": {
       "otherAssetsUSDm": 0
@@ -1855,7 +1855,7 @@ window.BT.opportunities = {
      "range": "Peak sales $250M (a late entrant used mainly in combinations, with a 2% to 3% share) to $2,000M (two targets prove more durable, monthly dosing with fewer infections wins 12% to 15% of second-line patients, and use moves to newly diagnosed patients). Odds 15% to 40%. At $2,000M and 40% the drug is worth about $230M to AbbVie.",
      "how": "Researched by one model from primary sources, checked input by input by a second, and settled by a third on 14 Dec 2026. The second check moved the odds from 30% to 25% and the launch from early to mid 2031.",
      "notConfirmed": "The royalty tiers and the split of the $1.225B of milestones are not public, so the 30% margin and the $575M cost are assumptions. Whether AbbVie pays for the licensor's Phase 1 trial. The data cutoff, the follow-up and the results in the 56% of patients who had earlier BCMA or T-cell therapy were not released. Patient numbers for Japan, Canada and Greater China and net prices are estimates. The FDA orphan (2023) and fast track (2025) designations come from trade press. Whether the 2023 patent family covers this molecule.",
-     "price": "AbbVie closed at $290.78 on 11 Dec 2026 on the New York Stock Exchange. Only this drug is valued, so the page gives no rNPV per share for AbbVie. Its cash of $10.8B and debt of $80.9B at 30 Sep 2026 are recorded for completeness.",
+     "price": "AbbVie closed at $286.58 on 14 Dec 2026 on the New York Stock Exchange. Only this drug is valued, so the page gives no rNPV per share for AbbVie. Its cash of $10.8B and debt of $80.9B at 30 Sep 2026 are recorded for completeness.",
      "basis": {
       "peak": "AbbVie's territories only. United States: 36,000 new myeloma cases a year (SEER, 2026), about 70% reach a second line (assumption), a 6% share is about 1,500 patients starting a year, 1.17 years on the drug at $300,000 a year net (today's BCMA antibodies list at about $39,000 to $48,000 a month, less about a third) is about $530M. Europe: about 40,000 cases in markets with access, 60% reach a second line, a 4% share at $150,000 a year is about $170M. Japan about $45M, Canada about $25M and Greater China about $10M on unsourced patient counts. Total about $775M. The share is hopeful for a fifth to seventh entrant and the time on the drug is short for a monthly medicine; the two roughly offset. Tecvayli, the first medicine of this kind, sold $670M in 2025.",
       "odds": "Base rate: about 5% of cancer drugs in Phase 1 reach approval, and about 24% of blood-disease drugs (BIO, 2011 to 2020, from secondary summaries). Up: all three targets are proven in approved medicines; 105 patients have been treated; 26 of 27 patients new to BCMA and T-cell therapy responded (ASH, December 2026); a Phase 3 dose is chosen; AbbVie paid $700M at signing. Down: approval now rests on one randomized trial against strong medicines, because the single-arm route used by earlier drugs of this kind is closed to a late entrant; that trial is not registered; results in patients with earlier BCMA or T-cell therapy and the length of responses were not released; AbbVie filed its own BCMA antibody in October 2026; a rival three-target antibody is two to three years ahead in Phase 3. 25% is the top of the tracker's range for a Phase 1 drug (3% to 25%, median 8%).",

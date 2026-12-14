@@ -11038,10 +11038,10 @@
      "date": "2026.12.14"
     }
    ],
-   "price": 35.26,
-   "priceDate": "2026-12-11",
-   "priceNote": "Lakefront closed at $35.26 on 11 Dec 2026 on Nasdaq. On 63.91M shares outside the company's own holding that is a market value of about $2,253M. Cash and investments were EUR 2,183.1M at 30 Sep 2026, of which $2,150.2M was held in dollars; the rest is converted at $1.0754 to the euro (14 Dec 2026), less about $10M spent on buybacks in October, which gives $2,452M.",
-   "marketCapUSDm": 2253.5,
+   "price": 31.98,
+   "priceDate": "2026-12-14",
+   "priceNote": "Lakefront closed at $31.98 on 14 Dec 2026 on Nasdaq. On 63.91M shares outside the company's own holding that is a market value of about $2,044M. Cash and investments were EUR 2,183.1M at 30 Sep 2026, of which $2,150.2M was held in dollars; the rest is converted at $1.0754 to the euro (14 Dec 2026), less about $10M spent on buybacks in October, which gives $2,452M. That close was 9% below the one before ($35.26 on 11 Dec 2026). It was the first trading day after the company's release of 13 Dec 2026 on its ASH data; the reason for the fall was not established.",
+   "marketCapUSDm": 2043.8,
    "country": "Belgium",
    "reviewed": "2026-12-14",
    "review": {
