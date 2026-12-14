@@ -1,6 +1,92 @@
-// Generated from data/src/independent by scripts/build-independent.mjs.
+// Generated from data/src/independent and conviction.json by scripts/build-independent.mjs.
 window.BT = window.BT || {};
 window.BT.independent = {
+ "ACAD": {
+  "asOf": "2026-12-14",
+  "name": "Acadia Pharmaceuticals",
+  "drug": "DAYBUE",
+  "lane": "Commercial",
+  "path": "acadia",
+  "cash": 976.4,
+  "debt": 0,
+  "adjustment": 35,
+  "shares": 175.466,
+  "launch": 2027,
+  "years": 5,
+  "peak": [
+   660,
+   925,
+   1250
+  ],
+  "nupPeak": [
+   745,
+   840,
+   925
+  ],
+  "patent": [
+   0,
+   45,
+   100
+  ],
+  "cut": [
+   30,
+   18,
+   10
+  ],
+  "erosion": [
+   2036,
+   2041,
+   2041
+  ],
+  "margin": [
+   70,
+   75,
+   79
+  ],
+  "spend": [
+   1030,
+   1010,
+   1000
+  ],
+  "fixed": [
+   900,
+   920,
+   975
+  ],
+  "rate": [
+   12,
+   10,
+   8.5
+  ],
+  "bridge": "September cash and investments totaled $976.4M. I add an estimated $40M of Q4 operating cash, add the $30M Kyorin upfront and deduct the $35M German launch milestone owed to Neuren. I use Q3’s 175.47M diluted shares. Operating leases run through expenses. No financial debt or equity raise is assumed.",
+  "thesis": "Both products must support the same corporate spending. DAYBUE needs durable international growth to offset potential NUPLAZID price cuts and generic entry. The franchise carries much of the expense of developing the next products.",
+  "evidence": "Q3 net sales reached $140M for DAYBUE and $202M for NUPLAZID. More than half of US DAYBUE users had switched to STIX. Acadia raised 2026 DAYBUE guidance to $505–520M. Germany launched in October. The NUPLAZID formulation patent remains under appeal.",
+  "economics": "I use both products’ 2026 guidance midpoints. DAYBUE reaches $925M in 2031, about 12.5% annual growth. Patient persistence and funded European access matter more than switches between formulations. Acadia licenses trofinetide globally from Neuren. The 75% contribution allows for production, sales milestones and tiered royalties, including 17–23% in Europe. Kyorin will share any Japanese sales. I exclude future Japan payments. The sales and margin tests vary DAYBUE alone.",
+  "method": "Acadia’s own NUPLAZID reaches $840M in US sales in 2028 at an assumed 93% contribution. I cut sales 18% from 2029 for Medicare pricing risk and give 45% weight to generic erosion from 2038 versus 55% from 2031. DAYBUE erodes from 2041 in the base, with earlier competition in the bear case. Annual R&D and SG&A start near guidance at $1.01B and ease to $920M by 2031 before erosion. Costs scale down with DAYBUE (56%) and NUPLAZID (44%). I assign no incremental pipeline revenue.",
+  "watch": "Management expects a NUPLAZID appeal ruling in H1 2027. Look for DAYBUE sales near $628M in 2027, prescription renewals and European reimbursement. ACP-211 data in H2 and remlifanserin data in Q4 2027 could justify adding pipeline value.",
+  "sources": [
+   [
+    "Acadia · November 4 sales and 2026 guidance",
+    "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+   ],
+   [
+    "Q3 Form 10-Q · licenses, expenses and diluted shares",
+    "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447794/acad-20260930.htm"
+   ],
+   [
+    "Acadia · November 9 patent appeal and Medicare timing",
+    "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Comments-on-Federal-Circuit-Oral-Argument-in-NUPLAZID-Formulation-Patent-Appeal/default.aspx"
+   ],
+   [
+    "Neuren · regional royalties and launch milestone",
+    "https://neurenpharma.com/announcements/Nwb8gZ-q3-2026-daybue-net-sales-up-39-full-year-guidance-upgraded"
+   ],
+   [
+    "Acadia · Kyorin distribution terms",
+    "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Enters-Exclusive-Distribution-Agreement-with-KYORIN-Pharmaceutical-for-DAYBUE-STIX-trofinetide-in-Japan/default.aspx"
+   ]
+  ]
+ },
  "APMD": {
   "asOf": "2026-12-12",
   "name": "Apnimed",
@@ -358,6 +444,112 @@ window.BT.independent = {
    [
     "FUS-ALS results",
     "https://ir.ionis.com/news-releases/news-release-details/ionis-presents-positive-phase-3-data-ulefnersen-fus-als"
+   ]
+  ]
+ },
+ "KYTX": {
+  "asOf": "2026-12-14",
+  "name": "Kyverna Therapeutics",
+  "drug": "Miv-cel · stiff person syndrome",
+  "lane": "Filed",
+  "path": "kyverna",
+  "cash": 170.6,
+  "debt": 25,
+  "adjustment": -40,
+  "shares": 66,
+  "launch": 2027,
+  "years": 4,
+  "peak": [
+   150,
+   300,
+   510
+  ],
+  "odds": [
+   0,
+   75,
+   90
+  ],
+  "mgPeak": [
+   0,
+   625,
+   1150
+  ],
+  "mgOdds": [
+   0,
+   50,
+   70
+  ],
+  "erosion": [
+   2037,
+   2040,
+   2042
+  ],
+  "margin": [
+   49,
+   60,
+   67
+  ],
+  "spend": [
+   180,
+   185,
+   205
+  ],
+  "fixed": [
+   135,
+   150,
+   205
+  ],
+  "rate": [
+   16,
+   13,
+   11
+  ],
+  "fallback": [
+   110,
+   95,
+   90
+  ],
+  "unit": 600000,
+  "pool": 2250,
+  "basis": "US peak-year SPS courses",
+  "bridge": "At September 30, Kyverna held $170.6M. I subtract $25M of Oxford debt and assume $40M of fourth-quarter cash use. My 66M diluted shares include 63.22M outstanding on November 6 plus an estimated 2.78M for awards and options. Management’s runway into 2028 includes credit. Drawing the remaining $15M of Term A by December 31 affects further borrowing. I reserve for repayment upfront and model later shortfalls as equity. Financing may be unavailable at the assumed price.",
+  "thesis": "The first indication could establish miv-cel clinically while leaving a substantial cash shortfall. The larger opportunity depends on success in generalized myasthenia gravis (gMG) and on the terms of new financing.",
+  "evidence": "In KYSA-8, 20 of 26 treated patients with stiff person syndrome (SPS) improved their timed walk by at least 20% at one year. The study lacked a control arm. Five had severe treatment-related neutropenia. All five gMG patients followed for at least a year maintained gains, from seven treated in Phase 2.",
+  "economics": "Kyverna estimates 2,000–2,500 US patients are immediately addressable. This is a backlog for a one-time therapy. At an assumed $600,000 net per course, the base treats 500 in 2030, then falls to 190 annually from 2034. gMG could add $625M before risk adjustment, equivalent to about 1,040 courses. Kyverna controls the US franchise under an NIH license. I assume 60% remains after ElevateBio manufacturing, distribution and low single-digit NIH royalties.",
+  "method": "I assume 75% SPS launch odds given the completed filing and small uncontrolled trial. On that path I weight gMG sales from 2029 at 50%, reaching peak in 2034. Both franchises erode from 2040. Spending rises from $172M annualized in Q3 to $185M for launch, easing to $150M. Failure assumes $95M to wind down and no gMG rescue. This conservative case excludes stand-alone gMG success, multiple sclerosis and overseas sales.",
+  "watch": "Kyverna requested priority review. Check FDA acceptance, any restrictions on eligible patients and the pace of center activation against 20 paid US treatments in 2027. The sponsor expects Phase 3 gMG enrollment to finish in mid-2027. Compare function and strength with standard care at 24 weeks.",
+  "sources": [
+   [
+    "Kyverna · November 12 filing and funding update",
+    "https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-announces-completion-bla-submission-miv-cel"
+   ],
+   [
+    "Q3 Form 10-Q · NIH royalties, debt and cash",
+    "https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm"
+   ],
+   [
+    "KYSA-8 · JAMA Neurology, primary analysis",
+    "https://pubmed.ncbi.nlm.nih.gov/43002394/"
+   ],
+   [
+    "KYSA-8 · one-year outcomes",
+    "https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-presents-full-one-year-registrational-data"
+   ],
+   [
+    "Kyverna · US market estimates",
+    "https://ir.kyvernatx.com/static-files/d6259502-db8d-419a-8376-0e9d8d6fce49"
+   ],
+   [
+    "KYSA-6 · open-label follow-up and trial design",
+    "https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-reports-positive-one-year-data"
+   ],
+   [
+    "KYSA-6 · trial registry",
+    "https://clinicaltrials.gov/study/NCT06193889"
+   ],
+   [
+    "Kyverna · ElevateBio supply agreement",
+    "https://www.sec.gov/Archives/edgar/data/1994702/000119312526316916/kytx-20260723.htm"
    ]
   ]
  },
@@ -811,6 +1003,117 @@ window.BT.independent = {
    ]
   ]
  },
+ "RZLT": {
+  "asOf": "2026-12-14",
+  "name": "Rezolute",
+  "drug": "Ersodetug · tumor and congenital HI",
+  "lane": "Clinical",
+  "path": "rezolute",
+  "cash": 90,
+  "debt": 0,
+  "adjustment": 74.5,
+  "shares": 134.96,
+  "buffer": 25,
+  "bridge": "September liquidity of $90M plus estimated $93.5M net November proceeds less $19M assumed Q4 burn gives $164.5M. September operating cash use was $18.8M for the quarter. Count 118.76M common, 11.97M pre-funded warrants, 2.03M restricted units and an estimated 2.2M option equivalents. Each launch path targets a $25M liquidity buffer. Further issuance can dilute existing holders despite the offering.",
+  "current": 0,
+  "launch": 2028,
+  "years": 6,
+  "erosion": [
+   2038,
+   2041,
+   2043
+  ],
+  "tail": "biologic",
+  "peak": [
+   100,
+   210,
+   400
+  ],
+  "chiPeak": [
+   90,
+   200,
+   400
+  ],
+  "odds": [
+   40,
+   68,
+   86
+  ],
+  "chiWith": [
+   15,
+   35,
+   60
+  ],
+  "chiAlone": [
+   5,
+   12,
+   25
+  ],
+  "margin": [
+   58,
+   68,
+   75
+  ],
+  "spend": [
+   95,
+   82,
+   75
+  ],
+  "fixed": [
+   78,
+   65,
+   60
+  ],
+  "rate": [
+   16,
+   13,
+   11
+  ],
+  "fallback": [
+   150,
+   120,
+   100
+  ],
+  "unit": 400000,
+  "paidYears": 0.7,
+  "pool": 3000,
+  "basis": "US tumor patient-years",
+  "economics": "The annual filing estimates 3,000 immediately addressable US tumor patients per year. Assume 25% start treatment, average paid exposure of 0.7 years and $400k net per year. That yields 525 patient-years and $210M US peak plus 20% abroad. The separate $200M congenital peak assumes 500 US patient-years at $320k plus 25% abroad. All prices and uptake rates are estimates. Surgery, survival and reimbursement constrain exposure.",
+  "method": "Tumor launch in 2028 gets 68% given the large observed response but limited controlled evidence. Congenital launch in 2029 gets 35% conditional on tumor launch and 12% otherwise, allowing for shared drug risk. Both ramp for six years. Base contribution allows 32% for manufacturing, selling, royalties and sales milestones. Ligand’s $25M first approval payment is charged once. Annual fixed costs start near annualized quarterly spending and reach $65M plus $12M for a dual launch. Base erosion assumes about 12 years of protection. With neither launch, subtract $120M present value of trials and wind-down from cash.",
+  "thesis": "Treatment duration is the key valuation risk. A response that lets someone leave hospital can be clinically important even if treatment lasts only a few months. The two indications share one drug, one balance sheet and different regulatory evidence.",
+  "evidence": "On November 13, Rezolute reported 13 of 16 patients met the preliminary glucose-infusion response criterion, above the nine needed. Twelve stopped IV glucose. This open-label trial has no comparator. One patient entered hospice and died of cancer progression. The separate placebo-controlled congenital sunRIZE study missed its primary endpoint. A recommendation to file after an FDA meeting leaves approval uncertain.",
+  "watch": "Dec 16 at 5:30 p.m. ET, compare the final denominator and duration off IV glucose with November. Check relapse, rescue therapy, the four non-islet cases, serious adverse events and whether FDA feedback requires another study. Look for a separate congenital filing plan.",
+  "sources": [
+   [
+    "Dec 16 webcast · Dec 9",
+    "https://ir.rezolutebio.com/news/detail/391/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism"
+   ],
+   [
+    "Preliminary upLIFT results · Nov 13",
+    "https://ir.rezolutebio.com/_assets/_a25690a864cef7d77d353dd20cc6ddfe/rezolutebio/news/2026-11-13_Rezolute_Announces_Positive_Results_from_the_389.pdf#page=1"
+   ],
+   [
+    "upLIFT protocol · NCT06881992",
+    "https://clinicaltrials.gov/study/NCT06881992"
+   ],
+   [
+    "Congenital HI and liquidity · Nov 5",
+    "https://ir.rezolutebio.com/news/detail/388/rezolute-reports-first-quarter-fiscal-2027-financial-results-and-provides-business-update"
+   ],
+   [
+    "FY26 annual filing · patient pool and rights",
+    "https://www.sec.gov/Archives/edgar/data/1509261/000110465926110420/rzlt-20260630x10k.htm"
+   ],
+   [
+    "September 10-Q · costs and milestones",
+    "https://www.sec.gov/Archives/edgar/data/1509261/000110465926123364/rzlt-20260930x10q.htm"
+   ],
+   [
+    "Offering terms · Nov 2026",
+    "https://www.sec.gov/Archives/edgar/data/1509261/000110465926127458/tm2627558-7_424b5.htm"
+   ]
+  ]
+ },
  "SNDX": {
   "asOf": "2026-12-12",
   "name": "Syndax Pharmaceuticals",
@@ -1221,5 +1524,256 @@ window.BT.independent = {
     "https://investors.zevra.com/news-releases/news-release-details/zevra-therapeutics-announces-final-chmp-opinion-arimoclomol"
    ]
   ]
+ }
+};
+window.BT.diligence = {
+ "MLYS": {
+  "driver": "The tracker includes $250M in overseas peak sales. The independent case assumes $1B in the US alone. At that peak, even 100% launch odds yield $12.39 per share against the Dec 11 quote of $13.25.",
+  "test": "Check the Dec 22, 2026 FDA decision and any monitoring requirements. If approved, test whether paid refills and reimbursement support the assumed $4,000 net annual price.",
+  "clinical": 4,
+  "commercial": 3,
+  "competition": 2,
+  "confidence": 3,
+  "finance": 4,
+  "rationale": "Blood pressure improved by 9.1 mmHg versus placebo at six weeks. Generic alternatives and ICER’s $980–1,400 annual value benchmark put pressure on pricing. Mineralys expects funding into 2028, with a $150M borrowing obligation tied to approval.",
+  "sources": [
+   [
+    "Mineralys · Q3 funding and FDA date",
+    "https://ir.mineralystx.com/news-events/press-releases/detail/127/mineralys-therapeutics-reports-third-quarter-2026-financial"
+   ],
+   [
+    "Mineralys · Q3 loan obligations",
+    "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001933414-26-000144/mlys-20260930.htm"
+   ],
+   [
+    "Launch-HTN randomized trial · JAMA",
+    "https://jamanetwork.com/journals/jama/fullarticle/2835763"
+   ],
+   [
+    "ICER · Nov 30 pricing assessment",
+    "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-final-evidence-report-on-treatments-for-hypertension/"
+   ]
+  ],
+  "date": "2026-12-14"
+ },
+ "CELC": {
+  "driver": "The independent case assumes eight paid cycles per patient. Increasing that to management’s ten at unchanged uptake raises combined second-line peak sales from $1.50B to $1.875B and value to $58.28, still below the Dec 11 quote of $64.30.",
+  "test": "Look for repeat infusions and net sales per patient in the first full commercial quarter. Revisit the mutant population separately at the June 25, 2027 FDA target date.",
+  "clinical": 4,
+  "commercial": 3,
+  "competition": 3,
+  "confidence": 2,
+  "finance": 4,
+  "rationale": "Orders from 78% of the top 36 accounts show initial demand. Grade 3 stomatitis in 22% on triplet therapy could limit persistence. The December comparison with a competing regimen was indirect. Celcuity expects funding through 2029.",
+  "sources": [
+   [
+    "Celcuity · Q3 patient and cycle assumptions",
+    "https://www.sec.gov/Archives/edgar/data/1603454/000119312526450161/celc-20260930.htm"
+   ],
+   [
+    "Celcuity · launch orders and funding",
+    "https://www.sec.gov/Archives/edgar/data/1603454/000119312526449757/celc-ex99_1.htm"
+   ],
+   [
+    "Celcuity · mutant filing and safety",
+    "https://ir.celcuity.com/news-releases/news-release-details/celcuity-announces-fda-acceptance-snda-revtorpyktm-gedatolisib"
+   ],
+   [
+    "SABCS · Dec 10 indirect comparison",
+    "https://ir.celcuity.com/news-releases/news-release-details/celcuity-announces-presentation-results-matching-adjusted"
+   ]
+  ],
+  "date": "2026-12-14"
+ },
+ "APMD": {
+  "driver": "The tracker assumes $1.2B peak sales against $650M independently. At $650M, even 100% launch odds yield $14.41 per share versus $16.59 on Dec 11. Approval alone cannot close the gap under those assumptions.",
+  "test": "Check the Feb 28, 2027 FDA decision. If launched, compare paid refills with initial prescriptions and test whether the company can sustain about 171,000 annual users at $5,000 net to support the quote at base launch odds.",
+  "clinical": 3,
+  "commercial": 2,
+  "competition": 3,
+  "confidence": 2,
+  "finance": 3,
+  "rationale": "The randomized study reduced breathing events by four per hour versus placebo, without a significant fatigue benefit. Adverse events led 21.2% to stop versus 3.1% on placebo. Management expects funding into Q2 2028, but slower refills could increase dilution.",
+  "sources": [
+   [
+    "Apnimed · FDA feedback in Q3 filing",
+    "https://www.sec.gov/Archives/edgar/data/1745648/000119312526462185/apmd-20260930.htm"
+   ],
+   [
+    "SynAIRgy · randomized results",
+    "https://pubmed.ncbi.nlm.nih.gov/42148495/"
+   ],
+   [
+    "Apnimed · Q3 runway and FDA date",
+    "https://ir.apnimed.com/news-releases/news-release-details/apnimed-reports-third-quarter-2026-financial-results-and"
+   ]
+  ],
+  "date": "2026-12-14"
+ },
+ "LRMR": {
+  "driver": "The tracker counts $230M of overseas peak sales. The independent US case also needs about $255M in new capital. Even 100% launch odds give $2.39 per share at its $432M peak versus $2.81 on Dec 11.",
+  "test": "Watch for filing acceptance and the Q1 2027 safety update. Compare discontinuations in new and returning patients and check for committed funding before the targeted Q3 launch.",
+  "clinical": 2,
+  "commercial": 2,
+  "competition": 3,
+  "confidence": 2,
+  "finance": 1,
+  "rationale": "ICER counted 21 discontinuations among 43 treated patients, including ten with anaphylaxis. Nine of those ten followed prolonged interruptions. Cash guidance reaches late Q2 2027 and the quarterly filing warns of substantial doubt about continued operations.",
+  "sources": [
+   [
+    "Larimar · Q3 timeline and runway",
+    "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462054/lrmr-ex99_1.htm"
+   ],
+   [
+    "Larimar · going-concern disclosure",
+    "https://www.sec.gov/Archives/edgar/data/1374690/000119312526462242/lrmr-20260930.htm"
+   ],
+   [
+    "ICER · Dec 10 safety review",
+    "https://icer.org/wp-content/uploads/2026/12/ICER_Friedreichs-Ataxia_Evidence-Report_For-Publication_121026-1.pdf#page=13"
+   ]
+  ],
+  "date": "2026-12-14"
+ },
+ "INVA": {
+  "driver": "The independent case assigns $298M to investments versus $425M in the tracker’s other assets. Removing the $149M assumed Armata recovery alone lowers independent value to $17.20 per share versus $18.68 on Dec 11.",
+  "test": "Track US product sales against the independent 2027 assumption of about $53M per quarter. Check Armata loan repayments or refinancing and whether Breo royalties decline faster than 11% annually.",
+  "clinical": null,
+  "commercial": 4,
+  "competition": 3,
+  "confidence": 3,
+  "finance": 5,
+  "rationale": "Q3 US product sales grew 45% to $43.3M while Breo royalties fell 11% to $45.8M. Innoviva held $581.4M cash. Its investee Armata disclosed going-concern risk, making the recoverable value of that position uncertain.",
+  "sources": [
+   [
+    "Innoviva · Q3 sales and liquidity",
+    "https://investor.inva.com/news-releases/news-release-details/innoviva-reports-third-quarter-2026-financial-results-highlights"
+   ],
+   [
+    "Innoviva · royalty and investment disclosures",
+    "https://www.sec.gov/Archives/edgar/data/1080014/000119312526447384/inva-20260930.htm"
+   ],
+   [
+    "Armata · Q3 financing risk",
+    "https://www.sec.gov/Archives/edgar/data/921114/000110465926126277/armp-20260930x10q.htm"
+   ]
+  ],
+  "date": "2026-12-14"
+ },
+ "ZVRA": {
+  "driver": "The independent case assumes 250 paid patient equivalents at $800,000 annually, or $200M peak against the tracker’s $250M. Starting erosion in 2032 instead of 2035 cuts value to $9.20 per share, about the Dec 11 quote of $9.21.",
+  "test": "Check the planned Q1 2027 infant filing. Test whether paid Miplyffa sales approach $40M per quarter during 2027 and whether patients stay on treatment.",
+  "clinical": null,
+  "commercial": 4,
+  "competition": 3,
+  "confidence": 3,
+  "finance": 5,
+  "rationale": "Q3 Miplyffa revenue was $34M. The 197 enrollment forms since launch may overstate paid users. US orphan protection runs through 2031. The negative European opinion limits expansion. Zevra reported $270.9M in cash and investments.",
+  "sources": [
+   [
+    "Zevra · enrollment forms and Q3 sales",
+    "https://investors.zevra.com/news-releases/news-release-details/zevra-reports-third-quarter-2026-financial-results-and-corporate"
+   ],
+   [
+    "Zevra · Q3 financial statements",
+    "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm"
+   ],
+   [
+    "Zevra · US orphan protection",
+    "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000011/zvra-20251231.htm"
+   ],
+   [
+    "Zevra · European committee decision",
+    "https://investors.zevra.com/news-releases/news-release-details/zevra-therapeutics-announces-final-chmp-opinion-arimoclomol"
+   ]
+  ],
+  "date": "2026-12-14"
+ },
+ "RZLT": {
+  "driver": "At a $400k annual net price and 25% uptake, the independent model assumes 0.7 paid years per start. With 68% tumor launch odds, the Dec 11 quote needs about $402M in US tumor sales versus $210M modeled. Even at 100% tumor launch probability, the remaining base assumptions yield $2.45 per share.",
+  "test": "Dec 16 at 5:30 p.m. ET, look for sustained freedom from IV glucose, relapses, serious events and FDA feedback. Distinguish the 13 preliminary responses already reported from new information. The separate congenital trial missed its primary endpoint.",
+  "clinical": 3,
+  "commercial": 2,
+  "competition": 4,
+  "confidence": 2,
+  "finance": 3,
+  "rationale": "There is an unmet need for severe tumor hypoglycemia, but the trial has 16 patients and no comparator. Survival and surgery may shorten paid treatment. The post-offering runway still leaves a modeled financing gap before self-funding.",
+  "sources": [
+   [
+    "Dec 16 webcast · Dec 9",
+    "https://ir.rezolutebio.com/news/detail/391/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism"
+   ],
+   [
+    "Preliminary upLIFT results · Nov 13",
+    "https://ir.rezolutebio.com/_assets/_a25690a864cef7d77d353dd20cc6ddfe/rezolutebio/news/2026-11-13_Rezolute_Announces_Positive_Results_from_the_389.pdf#page=1"
+   ],
+   [
+    "Congenital HI and liquidity · Nov 5",
+    "https://ir.rezolutebio.com/news/detail/388/rezolute-reports-first-quarter-fiscal-2027-financial-results-and-provides-business-update"
+   ],
+   [
+    "Offering terms · Nov 2026",
+    "https://www.sec.gov/Archives/edgar/data/1509261/000110465926127458/tm2627558-7_424b5.htm"
+   ]
+  ],
+  "date": "2026-12-14"
+ },
+ "KYTX": {
+  "driver": "The Dec 11 quote requires about $541M of US stiff person syndrome peak sales against $300M modeled. The base launch path requires about $229M in equity. Generalized myasthenia gravis carries a 50% conditional launch probability and gets no standalone recovery if the first filing fails.",
+  "test": "Check filing acceptance and priority review separately. Watch the first treatment centers and whether generalized myasthenia gravis enrollment finishes by mid-2027.",
+  "clinical": 3,
+  "commercial": 2,
+  "competition": 3,
+  "confidence": 2,
+  "finance": 2,
+  "rationale": "The uncontrolled stiff person syndrome study supports activity. Long-term demand could fall once the backlog of eligible patients has been treated. A broader indication is needed to absorb manufacturing and launch costs.",
+  "sources": [
+   [
+    "Kyverna · November 12 filing and funding update",
+    "https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-announces-completion-bla-submission-miv-cel"
+   ],
+   [
+    "Q3 Form 10-Q · NIH royalties, debt and cash",
+    "https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm"
+   ],
+   [
+    "KYSA-8 · one-year outcomes",
+    "https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-presents-full-one-year-registrational-data"
+   ],
+   [
+    "KYSA-6 · open-label follow-up and trial design",
+    "https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-reports-positive-one-year-data"
+   ]
+  ],
+  "date": "2026-12-14"
+ },
+ "ACAD": {
+  "driver": "The Dec 11 quote needs about $1.08B in DAYBUE peak sales versus $925M modeled. Moving the NUPLAZID patent assumption between early and late erosion shifts the independent base from $13.29 to $16.47. No additional pipeline revenue is included.",
+  "test": "Check the patent appeal ruling expected in H1 2027, Medicare pricing exposure and whether DAYBUE can achieve roughly $628M in 2027 sales.",
+  "clinical": null,
+  "commercial": 4,
+  "competition": 3,
+  "confidence": 3,
+  "finance": 5,
+  "rationale": "Two approved products generated $342M in Q3 net sales. Renewals, European uptake, royalty obligations and the timing of generic entrants matter. Existing cash and positive operating cash flow reduce the risk of a near-term raise.",
+  "sources": [
+   [
+    "Acadia · November 4 sales and 2026 guidance",
+    "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+   ],
+   [
+    "Q3 Form 10-Q · licenses, expenses and diluted shares",
+    "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447794/acad-20260930.htm"
+   ],
+   [
+    "Acadia · November 9 patent appeal and Medicare timing",
+    "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Comments-on-Federal-Circuit-Oral-Argument-in-NUPLAZID-Formulation-Patent-Appeal/default.aspx"
+   ],
+   [
+    "Neuren · regional royalties and launch milestone",
+    "https://neurenpharma.com/announcements/Nwb8gZ-q3-2026-daybue-net-sales-up-39-full-year-guidance-upgraded"
+   ]
+  ],
+  "date": "2026-12-14"
  }
 };

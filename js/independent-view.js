@@ -95,7 +95,7 @@ window.createIndependentView = function(ui) {
         mcell(expectedPeak(n.peak,r.p),'At quote','iv-highlight'),
         cell(ratio(r.multiple),'num r'),
         mcell(count(n.patients),r.d.basis||'Mixed products','iv-drug'),
-        mcell(pct(n.penetration),r.inputs.pool?'of '+count(r.inputs.pool):'Mixed products',n.penetration>100?'iv-down':''),
+        mcell(pct(n.penetration),r.d.paidYears?r.d.paidYears+' years per start':r.inputs.pool?'of '+count(r.inputs.pool):'Mixed products',n.penetration>100?'iv-down':''),
         mcell(expectedMargin(n.margin,r.p),'Base '+pct(r.inputs.margin),n.margin==null&&r.p>0?'iv-down':'')
       ]:['model','cost',...keys].map(k=>{
         const v=valuation(r,k),gap=quoteGap(v,r.p);
@@ -153,7 +153,7 @@ window.createIndependentView = function(ui) {
     const {t,d,p,m,inputs}=r;
     const root=div('iv',h('a',{href:home(mode),class:'crumb',text:'← '+(mode==='expectations'?'Market expectations':'Valuation comparison')}),
       header(t+' · '+d.name,d.lane+' · Reviewed '+fmtDate(d.asOf)),
-      div('iv-footer',mark(d.drug),a('#/company/'+t,'Original company model →')));
+      div('iv-footer',mark(d.drug),a('#/company/'+t,'Original company model →'),a('#/conviction/'+t,'Conviction review →'),a('#/predictions/'+t,'Prediction history →')));
     const cards=div('iv-cards',
       metric('Share price',money(p),fmtDate(m.priceDate)||'Live quote'),
       metric('Tracker rNPV',money(r.model),hasEdits(t)?'Includes your edits':'Asset model'),
@@ -164,11 +164,19 @@ window.createIndependentView = function(ui) {
       div('',h('h3',{text:'Market size and pricing'}),line(d.economics)),
       div('',h('h3',{text:'What to watch'}),line(d.watch))));
     const current=edits.get(t)||{preset:1,x:inputs};
+    const exposure=h('input',{type:'number',min:0.01,max:30,step:'any',value:current.duration??d.paidYears});
+    const starts=h('input',{type:'number',min:0,max:100,step:'any',value:25});
+    const estimate=small();
     const fields={},results=div('iv-results'),series=h('details',{class:'iv-details'}),flow=div('iv-scroll');
+    const joint=d.path==='rezolute';
     const summary=h('summary',{text:'Annual cash flows · USD millions'});
+    const branchSelect=h('select',{'aria-label':'Cash flow scenario',onchange:()=>refresh(edits.get(t)?.preset??1)},
+      options([[0,'Both indications'],[1,'Tumor HI only'],[2,'Congenital HI only']],0));
     series.append(summary,small('Operating path conditional on launch. Net flow deducts taxes, reinvestment and financing royalties. PV discounts each flow to year-end 2026.'),flow);
+    if(joint)series.insertBefore(div('iv-tools',branchSelect,small('Lead sales are US tumor HI. Other revenue includes overseas tumor HI and congenital HI.')),flow);
     const presets=names.map((name,i)=>h('button',{type:'button',class:'btn',text:name,onclick:()=>{
       edits.delete(t);
+      if(joint)exposure.value=d.paidYears;
       const x=IV.inputs(d,i);
       for(const k in fields)fields[k].value=x[k];
       refresh(i);
@@ -178,7 +186,8 @@ window.createIndependentView = function(ui) {
     for(const [k,value] of Object.entries(current.x)){
       const field=h('input',{type:'number',value,step:'any',inputmode:'decimal',oninput:()=>refresh(-1)});
       fields[k]=field;
-      form.append(h('label',null,mark(IV.labels[k]),field));
+      const customLabels={rezolute:{peak:'US tumor HI peak · $M',odds:'Tumor HI launch · %'},acadia:{peak:'DAYBUE peak · $M',margin:'DAYBUE contribution · %'},kyverna:{peak:'Stiff person syndrome peak · $M',odds:'Stiff person syndrome launch · %'}};
+      form.append(h('label',null,mark(customLabels[d.path]?.[k]||IV.labels[k]),field));
     }
     const row=(term,result)=>div('iv-pair',mark(term),mark(result,'num'));
     const status=div('iv-live');status.setAttribute('aria-live','polite');
@@ -190,22 +199,37 @@ window.createIndependentView = function(ui) {
       if(invalid){
         results.replaceChildren();flow.replaceChildren();status.replaceChildren(mark(invalid,'iv-down'));return;
       }
-      edits.set(t,{preset:index,x});
       const v=IV.calc(d,x,p),n=IV.required(d,x,p);
-      const enabled=v.prob>0;
+      edits.set(t,{preset:index,x,duration:exposure.valueAsNumber});
+      if(joint){
+        const duration=exposure.valueAsNumber;
+        n.penetration=duration>0&&n.patients!=null?100*n.patients/(duration*x.pool):null;
+        const share=x.peak*1e8/(x.unit*x.pool*duration);
+        if(document.activeElement!==starts)starts.value=duration>0?Number(share.toFixed(2)):'';
+        estimate.textContent=duration>0?'Peak implies '+pct(share)+' of annual US patients starting therapy. '+(share>100?'That exceeds the selected patient pool.':'Changing either field updates US peak sales.'):'Enter a positive duration.';
+      }
+      const chosen=joint?v.branches[+branchSelect.value]:v;
+      const enabled=joint||v.prob>0;
       status.replaceChildren(metric('Selected value per share',money(v.value),signed(v.gap)+' vs quote',tone(v.gap)));
       const volume=num(n.patients)&&d.basis?
-        row('Required '+d.basis,count(n.patients)+' · '+pct(n.penetration)):null;
+        row('Required '+d.basis,count(n.patients)+(joint?'':' · '+pct(n.penetration))):null;
       const funding=!enabled||d.noRaise?'Excluded':v.pre<=0&&v.need?'Unfunded':fmtM(v.raise);
       results.replaceChildren(
         div('iv-block',h('h3',{text:'Market expectations'}),
           row('Required peak sales',expectedPeak(n.peak,p)),
           row('Required peak / selected peak',n.peak!=null&&x.peak?ratio(n.peak/x.peak):'–'),
           volume||small(d.basis?'No volume solution at this quote.':'Mixed products have no common patient denominator.'),
+          joint&&volume&&row('Required share of annual starts',pct(n.penetration)),
+          joint&&volume&&starts.valueAsNumber>0&&row('Required paid years at selected uptake',decimals(n.patients/(x.pool*starts.valueAsNumber/100))),
           row('Required contribution margin',expectedMargin(n.margin,p)),
           small('Sales and margin are separate tests. Each holds all other inputs fixed.'),
           n.penetration>100&&line('The required sales exceed the modeled pool at this price per unit.'),
           n.margin==null&&p>0&&line('Even a 100% margin falls short at the selected peak.')),
+        joint?div('iv-block',h('h3',{text:'Four launch outcomes'}),
+          small('Each row shows probability, value per share and equity raised.'),
+          v.branches.map(b=>row(b.name,pct(b.weight*100)+' · '+money(b.value)+' · '+(b.need>0&&b.pre<=0?'Unfunded':fmtM(b.raise)))),
+          row('Net cash at year end',fmtM(v.cash)),row('Starting shares',decimals(d.shares)+'M'),
+          small('Each path funds its own cash shortfall. The $25M milestone is paid once on first approval. Review individual operating paths below.')):
         div('iv-block',h('h3',{text:'Equity calculation'}),
           row('Adjusted net cash',fmtM(v.cash)),row('Other asset value',fmtM(v.other)),
           row('Starting diluted shares',decimals(d.shares)+'M'),
@@ -216,14 +240,25 @@ window.createIndependentView = function(ui) {
           enabled&&v.added>0&&row('Diluted shares on success',decimals(d.shares+v.added)+'M'),
           'odds' in x&&x.odds<100&&div('',enabled&&row('Value if launched',money(v.success)),row('Value on failure',money(v.failure))),
           enabled&&v.pre<=0&&small('The operating path exhausts equity before any rescue funding.')));
-      const lines=v.rows.map(z=>h('tr',null,cell(z.y,'num'),['main','extra','gross','cost','tax','reserve','royalty','flow','discounted'].map(k=>cell(decimals(z[k]),'r num'))));
-      flow.replaceChildren(enabled?h('table',{class:'grid iv-years'},h('thead',null,h('tr',null,
+      const lines=chosen.rows.map(z=>h('tr',null,cell(z.y,'num'),['main','extra','gross','cost','tax','reserve','royalty','flow','discounted'].map(k=>cell(decimals(z[k]),'r num'))));
+      flow.replaceChildren(...(joint?[line('Operating PV ',fmtM(chosen.pv),' · Financing need ',fmtM(chosen.need),' · Issue price ',chosen.issue?money(chosen.issue):'–',' · Shares after issue ',decimals(d.shares+chosen.added),'M')]:[]),enabled?h('table',{class:'grid iv-years'},h('thead',null,h('tr',null,
         ['Year','Lead sales','Other revenue','Contribution','Fixed costs','Tax','Reinvestment','Royalty financing','Net flow','PV'].map((label,i)=>h('th',{class:i?'r':'',scope:'col',text:label})))),
         h('tbody',null,lines)):line('The failure case uses remaining net assets less wind-down costs. There is no launch schedule.'));
     }
+    const updateExposure=()=>{
+      if(!exposure.checkValidity()||!starts.checkValidity()||!exposure.value||!starts.value){
+        estimate.textContent='Enter a positive treatment duration and a share between 0 and 100%. The valuation still uses the previous sales.';return;
+      }
+      fields.peak.value=Number((fields.unit.valueAsNumber*fields.pool.valueAsNumber*starts.valueAsNumber*exposure.valueAsNumber/1e8).toFixed(4));
+      refresh(-1);
+    };
+    starts.oninput=exposure.oninput=updateExposure;
     root.append(h('h2',{text:'Test the valuation'}),small('The estimates above stay fixed. Changes below last until reload and do not change the tracker. Choose a preset to restore its assumptions.'),
       div('iv-editor',div('',div('iv-tools',presets,custom),form,
-        d.basis&&small('Volume basis · '+d.basis+'. Net price and population translate sales to penetration only.')),
+        joint?div('iv-block',h('h3',{text:'US tumor HI treatment duration'}),
+          div('iv-fields',h('label',null,'Patients starting · %',starts),h('label',null,'Paid years per start',exposure)),estimate,
+          small('US peak equals annual starters × paid years × net price. Editing the price or pool alone recalculates the implied share of starters.')):
+          d.basis&&small('Volume basis · '+d.basis+'. Net price and population translate sales to penetration only.')),
         div('iv-panel',status,results)),series,
       div('iv-facts iv-two',div('',h('h3',{text:'Cash, debt and dilution'}),line(d.bridge),
         small('September cash '+fmtM(d.cash)+' · Debt and claims '+fmtM(d.debt)+' · Adjustments '+fmtM(d.adjustment))),

@@ -1,0 +1,111 @@
+{
+  "asOf": "2026-12-14",
+  "name": "Rezolute",
+  "drug": "Ersodetug · tumor and congenital HI",
+  "lane": "Clinical",
+  "path": "rezolute",
+  "cash": 90,
+  "debt": 0,
+  "adjustment": 74.5,
+  "shares": 134.96,
+  "buffer": 25,
+  "bridge": "September liquidity of $90M plus estimated $93.5M net November proceeds less $19M assumed Q4 burn gives $164.5M. September operating cash use was $18.8M for the quarter. Count 118.76M common, 11.97M pre-funded warrants, 2.03M restricted units and an estimated 2.2M option equivalents. Each launch path targets a $25M liquidity buffer. Further issuance can dilute existing holders despite the offering.",
+  "current": 0,
+  "launch": 2028,
+  "years": 6,
+  "erosion": [
+    2038,
+    2041,
+    2043
+  ],
+  "tail": "biologic",
+  "peak": [
+    100,
+    210,
+    400
+  ],
+  "chiPeak": [
+    90,
+    200,
+    400
+  ],
+  "odds": [
+    40,
+    68,
+    86
+  ],
+  "chiWith": [
+    15,
+    35,
+    60
+  ],
+  "chiAlone": [
+    5,
+    12,
+    25
+  ],
+  "margin": [
+    58,
+    68,
+    75
+  ],
+  "spend": [
+    95,
+    82,
+    75
+  ],
+  "fixed": [
+    78,
+    65,
+    60
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "fallback": [
+    150,
+    120,
+    100
+  ],
+  "unit": 400000,
+  "paidYears": 0.7,
+  "pool": 3000,
+  "basis": "US tumor patient-years",
+  "economics": "The annual filing estimates 3,000 immediately addressable US tumor patients per year. Assume 25% start treatment, average paid exposure of 0.7 years and $400k net per year. That yields 525 patient-years and $210M US peak plus 20% abroad. The separate $200M congenital peak assumes 500 US patient-years at $320k plus 25% abroad. All prices and uptake rates are estimates. Surgery, survival and reimbursement constrain exposure.",
+  "method": "Tumor launch in 2028 gets 68% given the large observed response but limited controlled evidence. Congenital launch in 2029 gets 35% conditional on tumor launch and 12% otherwise, allowing for shared drug risk. Both ramp for six years. Base contribution allows 32% for manufacturing, selling, royalties and sales milestones. Ligand’s $25M first approval payment is charged once. Annual fixed costs start near annualized quarterly spending and reach $65M plus $12M for a dual launch. Base erosion assumes about 12 years of protection. With neither launch, subtract $120M present value of trials and wind-down from cash.",
+  "thesis": "Treatment duration is the key valuation risk. A response that lets someone leave hospital can be clinically important even if treatment lasts only a few months. The two indications share one drug, one balance sheet and different regulatory evidence.",
+  "evidence": "On November 13, Rezolute reported 13 of 16 patients met the preliminary glucose-infusion response criterion, above the nine needed. Twelve stopped IV glucose. This open-label trial has no comparator. One patient entered hospice and died of cancer progression. The separate placebo-controlled congenital sunRIZE study missed its primary endpoint. A recommendation to file after an FDA meeting leaves approval uncertain.",
+  "watch": "Dec 16 at 5:30 p.m. ET, compare the final denominator and duration off IV glucose with November. Check relapse, rescue therapy, the four non-islet cases, serious adverse events and whether FDA feedback requires another study. Look for a separate congenital filing plan.",
+  "sources": [
+    [
+      "Dec 16 webcast · Dec 9",
+      "https://ir.rezolutebio.com/news/detail/391/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism"
+    ],
+    [
+      "Preliminary upLIFT results · Nov 13",
+      "https://ir.rezolutebio.com/_assets/_a25690a864cef7d77d353dd20cc6ddfe/rezolutebio/news/2026-11-13_Rezolute_Announces_Positive_Results_from_the_389.pdf#page=1"
+    ],
+    [
+      "upLIFT protocol · NCT06881992",
+      "https://clinicaltrials.gov/study/NCT06881992"
+    ],
+    [
+      "Congenital HI and liquidity · Nov 5",
+      "https://ir.rezolutebio.com/news/detail/388/rezolute-reports-first-quarter-fiscal-2027-financial-results-and-provides-business-update"
+    ],
+    [
+      "FY26 annual filing · patient pool and rights",
+      "https://www.sec.gov/Archives/edgar/data/1509261/000110465926110420/rzlt-20260630x10k.htm"
+    ],
+    [
+      "September 10-Q · costs and milestones",
+      "https://www.sec.gov/Archives/edgar/data/1509261/000110465926123364/rzlt-20260930x10q.htm"
+    ],
+    [
+      "Offering terms · Nov 2026",
+      "https://www.sec.gov/Archives/edgar/data/1509261/000110465926127458/tm2627558-7_424b5.htm"
+    ]
+  ]
+}

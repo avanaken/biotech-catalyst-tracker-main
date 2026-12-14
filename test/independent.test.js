@@ -34,12 +34,19 @@ test('all paths balance, including financing, taxes and failure residuals',()=>{
     for(let i=0;i<3;i++){
       const p=iv.inputs(d,i),v=run(t,i);
       assert.equal(iv.valid(d,p),'');
-      const pv=v.rows.reduce((sum,r)=>{
-        near(r.flow,r.gross-r.cost-r.tax-r.royalty-r.reserve);
-        return sum+r.flow/(1+p.rate/100)**(r.y-2026.5);
-      },0);
-      near(v.pv,pv);
-      near(v.success,Math.max(0,(pv+d.cash-d.debt+d.adjustment+v.other+v.raise+v.conversion)/(d.shares+v.added)));
+      for(const state of v.branches?.slice(0,3)??[v]){
+        const pv=state.rows.reduce((sum,r)=>{
+          near(r.flow,r.gross-r.cost-r.tax-r.royalty-r.reserve);
+          return sum+r.flow/(1+p.rate/100)**(r.y-2026.5);
+        },0);
+        near(state.pv,pv);
+        near(state.success,Math.max(0,(pv+d.cash-d.debt+d.adjustment+state.other+state.raise+state.conversion)/(d.shares+state.added)));
+      }
+      if(v.branches){
+        near(v.branches.reduce((n,b)=>n+b.weight,0),1);
+        near(v.value,v.branches.reduce((n,b)=>n+b.value*b.weight,0));
+        near(v.branches[3].value,Math.max(0,(v.cash-p.fallback)/d.shares));
+      }
       near(v.value,v.success*v.prob+v.failure*(1-v.prob));
       assert.ok(Number.isFinite(v.value)&&v.value>=0,t);
     }
@@ -52,7 +59,7 @@ test('reverse sales and margin independently reproduce the quote or flag an infe
     if(n.peak>0)near(iv.calc(d,{...p,peak:n.peak},q).value,q);
     if(n.margin==null)assert.ok(iv.calc(d,{...p,margin:100},q).value<q);
     else if(n.margin>0)near(iv.calc(d,{...p,margin:n.margin},q).value,q);
-    if(d.pool)near(n.penetration,100*n.peak*1e6/(p.pool*p.unit));
+    if(d.pool)near(n.penetration,100*n.peak*1e6/(p.pool*p.unit*(d.paidYears||1)));
     else assert.equal(n.penetration,null);
   }
 });

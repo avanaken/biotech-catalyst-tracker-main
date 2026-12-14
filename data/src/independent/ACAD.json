@@ -1,0 +1,86 @@
+{
+  "asOf": "2026-12-14",
+  "name": "Acadia Pharmaceuticals",
+  "drug": "DAYBUE",
+  "lane": "Commercial",
+  "path": "acadia",
+  "cash": 976.4,
+  "debt": 0,
+  "adjustment": 35,
+  "shares": 175.466,
+  "launch": 2027,
+  "years": 5,
+  "peak": [
+    660,
+    925,
+    1250
+  ],
+  "nupPeak": [
+    745,
+    840,
+    925
+  ],
+  "patent": [
+    0,
+    45,
+    100
+  ],
+  "cut": [
+    30,
+    18,
+    10
+  ],
+  "erosion": [
+    2036,
+    2041,
+    2041
+  ],
+  "margin": [
+    70,
+    75,
+    79
+  ],
+  "spend": [
+    1030,
+    1010,
+    1000
+  ],
+  "fixed": [
+    900,
+    920,
+    975
+  ],
+  "rate": [
+    12,
+    10,
+    8.5
+  ],
+  "bridge": "September cash and investments totaled $976.4M. I add an estimated $40M of Q4 operating cash, add the $30M Kyorin upfront and deduct the $35M German launch milestone owed to Neuren. I use Q3’s 175.47M diluted shares. Operating leases run through expenses. No financial debt or equity raise is assumed.",
+  "thesis": "Both products must support the same corporate spending. DAYBUE needs durable international growth to offset potential NUPLAZID price cuts and generic entry. The franchise carries much of the expense of developing the next products.",
+  "evidence": "Q3 net sales reached $140M for DAYBUE and $202M for NUPLAZID. More than half of US DAYBUE users had switched to STIX. Acadia raised 2026 DAYBUE guidance to $505–520M. Germany launched in October. The NUPLAZID formulation patent remains under appeal.",
+  "economics": "I use both products’ 2026 guidance midpoints. DAYBUE reaches $925M in 2031, about 12.5% annual growth. Patient persistence and funded European access matter more than switches between formulations. Acadia licenses trofinetide globally from Neuren. The 75% contribution allows for production, sales milestones and tiered royalties, including 17–23% in Europe. Kyorin will share any Japanese sales. I exclude future Japan payments. The sales and margin tests vary DAYBUE alone.",
+  "method": "Acadia’s own NUPLAZID reaches $840M in US sales in 2028 at an assumed 93% contribution. I cut sales 18% from 2029 for Medicare pricing risk and give 45% weight to generic erosion from 2038 versus 55% from 2031. DAYBUE erodes from 2041 in the base, with earlier competition in the bear case. Annual R&D and SG&A start near guidance at $1.01B and ease to $920M by 2031 before erosion. Costs scale down with DAYBUE (56%) and NUPLAZID (44%). I assign no incremental pipeline revenue.",
+  "watch": "Management expects a NUPLAZID appeal ruling in H1 2027. Look for DAYBUE sales near $628M in 2027, prescription renewals and European reimbursement. ACP-211 data in H2 and remlifanserin data in Q4 2027 could justify adding pipeline value.",
+  "sources": [
+    [
+      "Acadia · November 4 sales and 2026 guidance",
+      "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+    ],
+    [
+      "Q3 Form 10-Q · licenses, expenses and diluted shares",
+      "https://www.sec.gov/Archives/edgar/data/1070494/000119312526447794/acad-20260930.htm"
+    ],
+    [
+      "Acadia · November 9 patent appeal and Medicare timing",
+      "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Comments-on-Federal-Circuit-Oral-Argument-in-NUPLAZID-Formulation-Patent-Appeal/default.aspx"
+    ],
+    [
+      "Neuren · regional royalties and launch milestone",
+      "https://neurenpharma.com/announcements/Nwb8gZ-q3-2026-daybue-net-sales-up-39-full-year-guidance-upgraded"
+    ],
+    [
+      "Acadia · Kyorin distribution terms",
+      "https://ir.acadia.com/news/news-details/2026/Acadia-Pharmaceuticals-Enters-Exclusive-Distribution-Agreement-with-KYORIN-Pharmaceutical-for-DAYBUE-STIX-trofinetide-in-Japan/default.aspx"
+    ]
+  ]
+}

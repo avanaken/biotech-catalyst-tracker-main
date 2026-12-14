@@ -16,7 +16,11 @@
     arm:'Armata value · $M', rest:'Other holdings · $M', bDrop:'Breo annual decline · %',
     aDrop:'Anoro annual decline · %', bEnd:'Breo final year', aEnd:'Anoro final year',
     dawn:'Dawnzera peak · $M', partners:'Mature partner revenue · $M',
-    pipeline:'Other mature drug sales · $M'
+    pipeline:'Other mature drug sales · $M',
+    mgPeak:'gMG peak if launched · $M',mgOdds:'gMG launch given SPS · %',
+    nupPeak:'2028 NUPLAZID sales · $M',patent:'2038 NUPLAZID protection · %',cut:'NUPLAZID price cut from 2029 · %',
+    chiPeak:'Congenital HI peak · $M',chiWith:'Congenital launch if tumor launches · %',
+    chiAlone:'Congenital launch if tumor fails · %'
   };
   const tails={small:[.45,.22,.12,.06,.03],biologic:[.75,.55,.40,.28,.18,.10,.05]};
   function retain(y, first, factors) {return y < first ? 1 : (factors[y-first] ?? 0);}
@@ -33,7 +37,7 @@
       if(['erosion','aEnd','bEnd'].includes(key)){
         const min=key==='erosion' ? (d.launch+d.years) : start;
         if(!Number.isInteger(n)||n<min||n>end)return 'Choose a whole year from '+min+' to '+end+'.';
-      }else if(['margin','odds','chance','share','bDrop','aDrop','rate'].includes(key)){
+      }else if(['margin','odds','chance','share','bDrop','aDrop','rate','mgOdds','cut','patent','chiWith','chiAlone'].includes(key)){
         if(n<0||n>100)return 'Use a percentage from 0 to 100.';
       }else if(n>1e9||n< (key==='other'?-1e7:0)||(['unit','pool'].includes(key)&&n===0))return 'Check the amount for '+labels[key]+'.';
     }
@@ -93,8 +97,36 @@
     const other=dawn+newSales+spin+partner;
     return [main,other,main*p.margin/100+(dawn+newSales)*.86+spin+partner,cost,.02*(main+other),rp];
   }
-  const paths={zevra,innoviva,apnimed,syndax,ionis};
-  function calc(d,p,quote,detail=true) {
+  function rezolute(d,p,y,k) {
+    const fade=retain(y,p.erosion,tails.biologic);
+    const tumor=d.tumor?p.peak*mix(0,1,(y-d.launch+1)/d.years)**1.35:0;
+    const congenital=d.chi?p.chiPeak*mix(0,1,(y-d.launch)/d.years)**1.35:0;
+    const main=tumor*fade, extra=(.2*tumor+congenital)*fade;
+    const first=d.launch+(d.tumor?0:1);
+    const overhead=mix(p.spend,p.fixed+(d.tumor&&d.chi?12:0),k/6)*fade;
+    const milestone=y===first?25:0;
+    return [main,extra,(main+extra)*p.margin/100,overhead+milestone,.02*(main+extra)];
+  }
+  function kyverna(d,p,y,k) {
+    // One-time treatments draw down the pre-existing pool of eligible patients.
+    const keep=retain(y,p.erosion,tails.biologic);
+    const sps=p.peak*([.04,.32,.72,1,.85,.66,.5][k]??.38)*keep;
+    const mg=p.mgPeak*p.mgOdds/100*([0,0,.08,.28,.53,.76,.91][k]??1)*keep;
+    const gross=(sps+mg)*p.margin/100;
+    const cost=mix(p.spend,p.fixed,k/6)*keep;
+    return [sps,mg,gross,cost,.02*(sps+mg)];
+  }
+  function acadia(d,p,y,k) {
+    const dayKeep=retain(y,p.erosion,tails.small);
+    const day=mix(512.5,p.peak,[.28,.52,.72,.88][k]??1)*dayKeep;
+    // If the capsule patent falls, assume the first full year of erosion is 2031.
+    const nupKeep=mix(retain(y,2031,tails.small),retain(y,2038,tails.small),p.patent/100);
+    const nup=mix(767.5,p.nupPeak,(k+1)/2)*(y<2029?1:1-p.cut/100)*nupKeep;
+    const cost=mix(p.spend,p.fixed,k/4)*(.56*dayKeep+.44*nupKeep);
+    return [day,nup,day*p.margin/100+nup*.93,cost,.02*(day+nup)];
+  }
+  const paths={kyverna,acadia,zevra,innoviva,apnimed,syndax,ionis,rezolute};
+  function calcPath(d,p,quote,detail) {
     const cash=d.cash-d.debt+d.adjustment;
     const other=(p.other??0)+(p.arm??0)+(p.rest??0);
     const prob=(p.odds??100)/100, rows=[],path=paths[d.path]||franchise;
@@ -132,6 +164,26 @@
       gap:quote>0?value/quote-1:null};
   }
 
+  // Value each launch combination before weighting. Shared costs and the
+  // first approval milestone occur once. Each path raises its own funding.
+  function calc(d,p,quote,detail=true) {
+    if(d.path!=='rezolute')return calcPath(d,p,quote,detail);
+    const prob=p.odds/100, withTumor=p.chiWith/100, without=p.chiAlone/100;
+    const launch=(name,tumor,chi,weight)=>{
+      const v=calcPath({...d,tumor,chi},{...p,odds:100},quote,detail);
+      return {...v,name,weight};
+    };
+    const both=launch('Both indications',true,true,prob*withTumor);
+    const tumor=launch('Tumor HI only',true,false,prob*(1-withTumor));
+    const chi=launch('Congenital HI only',false,true,(1-prob)*without);
+    const neither={name:'Neither launches',weight:(1-prob)*(1-without),value:both.failure,raise:0,rows:[]};
+    const branches=[both,tumor,chi,neither];
+    const success=mix(tumor.value,both.value,withTumor),failure=mix(neither.value,chi.value,without);
+    const value=mix(failure,success,prob);
+    return {value,gap:quote>0?value/quote-1:null,prob,success,failure,branches,
+      cash:both.cash,other:0,rows:both.rows,raise:branches.reduce((s,b)=>s+b.weight*b.raise,0)};
+  }
+
   // Minimum single-driver value needed. Null means even the upper limit is insufficient.
   function solve(d,p,quote,key,max) {
     if(!(quote>0))return null;
@@ -145,7 +197,7 @@
   function required(d,p,quote) {
     const peak=solve(d,p,quote,'peak',1000000), margin=solve(d,p,quote,'margin',100);
     const patients=peak!=null&&p.unit ? peak*1e6/p.unit:null;
-    return {peak,margin,patients,penetration:patients!=null&&p.pool?100*patients/p.pool:null};
+    return {peak,margin,patients,penetration:patients!=null&&p.pool?100*patients/(p.pool*(d.paidYears||1)):null};
   }
   return {labels,inputs,valid,calc,required};
 });

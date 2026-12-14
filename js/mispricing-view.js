@@ -37,7 +37,7 @@ window.createMispricingView=function(ui){
     const root=div('iv mp',div('page-head',h('h1',{text:'Mispricing analysis'}),small(companies.length+' companies · '+rows.length+' indications')),
       para('A quote can reflect many combinations of sales, approval odds and costs. These are model conditions that match the price, not measured investor beliefs.'),
       label('Program',selectRow),div('iv-footer',h('strong',{text:c.name}),h('span',{text:x.stage}),h('span',{text:money(p)+' · '+(fmtDate(c.market.priceDate)||'Live')}),
-      hasEdits(t)&&'Includes saved edits',a('#/company/'+t+'/'+x.id,'Company inputs →'),review&&a('#/independent/'+t,'Independent review →')));
+      hasEdits(t)&&'Includes saved edits',a('#/company/'+t+'/'+x.id,'Company inputs →'),review&&a('#/independent/'+t,'Independent review →'),a('#/conviction/'+t,'Conviction →')));
     const basis=div('iv-tools'),analysis=div('mp-analysis');
     const before=button('Before costs',()=>{requested=false;render();});
     const after=button('After costs',()=>{requested=true;render();});

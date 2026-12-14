@@ -52,17 +52,17 @@
  },
  "catalysts": [
   {
-   "date": "2026-12-14",
-   "windowEnd": "2026-12-18",
-   "dateLabel": "By mid-Dec 2026",
-   "certainty": "guided",
-   "event": "upLIFT completed-study topline with statistical analysis of the primary endpoint (13 of 16 responders reported on the 5 Nov data cut)",
+   "date": "2026-12-16",
+   "windowEnd": "2026-12-16",
+   "dateLabel": "Dec 16, 2026 · 5:30 p.m. ET",
+   "certainty": "fixed",
+   "event": "upLIFT final tumor HI analysis and regulatory update. Rezolute disclosed 13 of 16 preliminary responses on Nov 13. Check sustained independence from IV glucose and safety.",
    "assetId": "ersodetug-tumor-hyperinsulinism",
    "type": "Phase 3 readout",
    "importance": "medium",
    "posPct": 96,
    "winLooksLike": "At least 9 of 16 responders, with the lower 95% confidence bound above 30%, and no drug-related serious safety findings.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926126502/tm2627558d10_ex99-1.htm"
+   "sourceUrl": "https://ir.rezolutebio.com/news/detail/391/rezolute-to-host-conference-call-to-review-topline-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism"
   },
   {
    "date": "2027-02-15",

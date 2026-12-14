@@ -22,7 +22,17 @@ export function buildIndependent(src) {
     }
     all[t]=d;
   }
-  return '// Generated from data/src/independent by scripts/build-independent.mjs.\nwindow.BT = window.BT || {};\nwindow.BT.independent = '+JSON.stringify(all,null,1)+';\n';
+  const reviewFile=path.join(src,'conviction.json');
+  const reviews=fs.existsSync(reviewFile)?JSON.parse(fs.readFileSync(reviewFile,'utf8')):{};
+  for(const [t,r] of Object.entries(reviews)){
+    if(!all[t]||!/^\d{4}-\d\d-\d\d$/.test(r.date)||!r.driver||!r.test||!r.rationale||
+      !r.sources?.length||r.sources.some(([label,url])=>!label||!url.startsWith('https://')))throw Error('Invalid review for '+t);
+    for(const k of ['clinical','commercial','competition','confidence','finance']){
+      if(k==='clinical'&&r[k]===null)continue;
+      if(!Number.isInteger(r[k])||r[k]<1||r[k]>5)throw Error('Bad '+k+' grade for '+t);
+    }
+  }
+  return '// Generated from data/src/independent and conviction.json by scripts/build-independent.mjs.\nwindow.BT = window.BT || {};\nwindow.BT.independent = '+JSON.stringify(all,null,1)+';\nwindow.BT.diligence = '+JSON.stringify(reviews,null,1)+';\n';
 }
 if(path.resolve(process.argv[1]||'')===fileURLToPath(import.meta.url)){
   const data=fileURLToPath(new URL('../data/',import.meta.url));

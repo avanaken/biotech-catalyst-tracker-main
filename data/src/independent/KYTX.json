@@ -1,0 +1,106 @@
+{
+  "asOf": "2026-12-14",
+  "name": "Kyverna Therapeutics",
+  "drug": "Miv-cel · stiff person syndrome",
+  "lane": "Filed",
+  "path": "kyverna",
+  "cash": 170.6,
+  "debt": 25,
+  "adjustment": -40,
+  "shares": 66,
+  "launch": 2027,
+  "years": 4,
+  "peak": [
+    150,
+    300,
+    510
+  ],
+  "odds": [
+    0,
+    75,
+    90
+  ],
+  "mgPeak": [
+    0,
+    625,
+    1150
+  ],
+  "mgOdds": [
+    0,
+    50,
+    70
+  ],
+  "erosion": [
+    2037,
+    2040,
+    2042
+  ],
+  "margin": [
+    49,
+    60,
+    67
+  ],
+  "spend": [
+    180,
+    185,
+    205
+  ],
+  "fixed": [
+    135,
+    150,
+    205
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "fallback": [
+    110,
+    95,
+    90
+  ],
+  "unit": 600000,
+  "pool": 2250,
+  "basis": "US peak-year SPS courses",
+  "bridge": "At September 30, Kyverna held $170.6M. I subtract $25M of Oxford debt and assume $40M of fourth-quarter cash use. My 66M diluted shares include 63.22M outstanding on November 6 plus an estimated 2.78M for awards and options. Management’s runway into 2028 includes credit. Drawing the remaining $15M of Term A by December 31 affects further borrowing. I reserve for repayment upfront and model later shortfalls as equity. Financing may be unavailable at the assumed price.",
+  "thesis": "The first indication could establish miv-cel clinically while leaving a substantial cash shortfall. The larger opportunity depends on success in generalized myasthenia gravis (gMG) and on the terms of new financing.",
+  "evidence": "In KYSA-8, 20 of 26 treated patients with stiff person syndrome (SPS) improved their timed walk by at least 20% at one year. The study lacked a control arm. Five had severe treatment-related neutropenia. All five gMG patients followed for at least a year maintained gains, from seven treated in Phase 2.",
+  "economics": "Kyverna estimates 2,000–2,500 US patients are immediately addressable. This is a backlog for a one-time therapy. At an assumed $600,000 net per course, the base treats 500 in 2030, then falls to 190 annually from 2034. gMG could add $625M before risk adjustment, equivalent to about 1,040 courses. Kyverna controls the US franchise under an NIH license. I assume 60% remains after ElevateBio manufacturing, distribution and low single-digit NIH royalties.",
+  "method": "I assume 75% SPS launch odds given the completed filing and small uncontrolled trial. On that path I weight gMG sales from 2029 at 50%, reaching peak in 2034. Both franchises erode from 2040. Spending rises from $172M annualized in Q3 to $185M for launch, easing to $150M. Failure assumes $95M to wind down and no gMG rescue. This conservative case excludes stand-alone gMG success, multiple sclerosis and overseas sales.",
+  "watch": "Kyverna requested priority review. Check FDA acceptance, any restrictions on eligible patients and the pace of center activation against 20 paid US treatments in 2027. The sponsor expects Phase 3 gMG enrollment to finish in mid-2027. Compare function and strength with standard care at 24 weeks.",
+  "sources": [
+    [
+      "Kyverna · November 12 filing and funding update",
+      "https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-announces-completion-bla-submission-miv-cel"
+    ],
+    [
+      "Q3 Form 10-Q · NIH royalties, debt and cash",
+      "https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm"
+    ],
+    [
+      "KYSA-8 · JAMA Neurology, primary analysis",
+      "https://pubmed.ncbi.nlm.nih.gov/43002394/"
+    ],
+    [
+      "KYSA-8 · one-year outcomes",
+      "https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-presents-full-one-year-registrational-data"
+    ],
+    [
+      "Kyverna · US market estimates",
+      "https://ir.kyvernatx.com/static-files/d6259502-db8d-419a-8376-0e9d8d6fce49"
+    ],
+    [
+      "KYSA-6 · open-label follow-up and trial design",
+      "https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-reports-positive-one-year-data"
+    ],
+    [
+      "KYSA-6 · trial registry",
+      "https://clinicaltrials.gov/study/NCT06193889"
+    ],
+    [
+      "Kyverna · ElevateBio supply agreement",
+      "https://www.sec.gov/Archives/edgar/data/1994702/000119312526316916/kytx-20260723.htm"
+    ]
+  ]
+}

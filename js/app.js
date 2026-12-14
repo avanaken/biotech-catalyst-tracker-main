@@ -3779,6 +3779,9 @@
     companies: COMPANIES, data: BT.independent
   });
 
+  var reviewView = window.createReviewView({
+    h, mount, go, fmtM, fmtPrice, fmtDate, withLive, valuationOf, hasEdits, companies: COMPANIES, data: BT
+  });
   // ---------- router ----------
   function route() {
     if (EMBEDDED && route.lastHash != null) seenScroll[routeKey(route.lastHash)] = window.scrollY;   // the view being left is still on screen here
@@ -3796,6 +3799,8 @@
         : parts[0] === 'analysis' ? { href: location.hash, text: '← Catalyst analysis', tab: 'analysis' }
         : parts[0] === 'independent' ? { href: location.hash, text: '← Independent valuation', tab: 'independent' }
         : parts[0] === 'mispricing' ? { href: location.hash, text: '← Mispricing analysis', tab: 'mispricing' }
+        : parts[0] === 'conviction' ? { href: location.hash, text: '← Conviction', tab: 'conviction' }
+        : parts[0] === 'predictions' ? { href: location.hash, text: '← Prediction history', tab: 'predictions' }
         : parts[0] === 'ai' ? { href: '#/ai', text: '← AI biotechs', tab: 'ai' }
         : parts[0] === 'price-check' ? { href: '#/price-check', text: '← Price check', tab: 'price-check' }
         : parts[0] === 'candidates' ? { href: '#/candidates', text: '← Candidates', tab: 'candidates' }
@@ -3817,6 +3822,8 @@
       case 'analysis': analysisView.view(parts[1], parts[2], parts[3]); break;
       case 'independent': independentView.view(parts[1], parts[2]); break;
       case 'mispricing': mispricingView.view(parts[1], parts[2]); break;
+      case 'conviction': reviewView.dashboard(parts[1]); break;
+      case 'predictions': reviewView.history(parts[1],parts[2]); break;
       case 'candidates': viewCandidates(); break;
       case 'changes': viewChanges(); break;
       case 'all-changes': case 'weekly': viewAllChanges(); break;   // 'weekly' is the tab's address before it became one running list
