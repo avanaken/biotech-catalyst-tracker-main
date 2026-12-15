@@ -1504,6 +1504,214 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "builtAt": "2026-12-15T21:51:47.015Z",
+   "checked": [
+    "INVA",
+    "ZVRA"
+   ],
+   "summary": "Second reviews in Fable of Innoviva and Zevra, the two records that had stayed below the price with the costs and the stress test applied together; after the reviews neither does.",
+   "totals": {
+    "companies": 2,
+    "assets": 5,
+    "up": 0,
+    "down": 2
+   },
+   "companies": [
+    {
+     "ticker": "INVA",
+     "name": "Innoviva, Inc.",
+     "perShareOld": 26.67,
+     "perShareNew": 23.48,
+     "deltaPerShare": -3.19,
+     "deltaPct": -12,
+     "pipelineOldM": 1231.7,
+     "pipelineNewM": 1072.4,
+     "balanceSheetDeltaM": -70,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "gsk-royalties-breo-anoro",
+       "drug": "Royalties on Relvar/Breo Ellipta (fluticasone furoate/vilanterol) and Anoro Ellipta (umeclidinium/vilanterol)",
+       "indication": "COPD and asthma (royalty income)",
+       "rNPVOldM": 518.5,
+       "rNPVNewM": 399.4,
+       "deltaM": -119.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "loss of exclusivity",
+         "old": 2031,
+         "new": 2029.7
+        }
+       ],
+       "why": "The end of the royalties moved from 2031 to 2029.7, which stands for royalties that stop about mid-2030. The contract pays until the later of the last patent and 15 years from first sale; the company's accounts write off the GSK fees by about January 2030 and its 2022 presentation names 2030 (Relvar/Breo) and 2033 (Anoro) in the United States. Line value $518M to $399M.",
+       "sources": [
+        {
+         "title": "Collaboration agreement between Theravance and Glaxo Group Limited of 14 Nov 2002",
+         "url": "https://www.sec.gov/Archives/edgar/data/1080014/000110465913080069/a13-18820_1ex10d8.htm"
+        },
+        {
+         "title": "Innoviva Form 8-K with the corporate presentation of September 2022",
+         "url": "https://www.sec.gov/Archives/edgar/data/1080014/000089914022000705/i8kb.htm"
+        },
+        {
+         "title": "Innoviva Q3 2026 financial results press release",
+         "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html"
+        }
+       ]
+      },
+      {
+       "id": "nuzolvence-gonorrhea",
+       "drug": "zoliflodacin",
+       "indication": "Uncomplicated urogenital gonorrhea",
+       "rNPVOldM": 91.9,
+       "rNPVNewM": 51.7,
+       "deltaM": -40.2,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 80,
+         "new": 45
+        }
+       ],
+       "why": "Peak sales cut from $80M to $45M. No sales are disclosed yet, the share and price behind $80M were assumptions, and the cheaper injected standard still works, so the more cautious figure is used. Line value $92M to $52M.",
+       "sources": [
+        {
+         "title": "Innoviva Q3 2026 financial results press release",
+         "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html"
+        }
+       ]
+      }
+     ],
+     "why": "Fable second review, 15 Dec 2026: other assets were cut from $425M to $355M because Armata's shares fell from $3.06 on 27 Nov to $1.94 on 14 Dec 2026. The yearly cost charge rose from $41M to $47M, still to 2031, after the two line changes.",
+     "sources": [
+      {
+       "title": "Innoviva Form 10-Q for the quarter ended 2026-09-30, note 6",
+       "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526447384/R14.htm"
+      },
+      {
+       "title": "Armata Pharmaceuticals (ARMP) daily share prices",
+       "url": "https://stockanalysis.com/stocks/armp/history/"
+      }
+     ]
+    },
+    {
+     "ticker": "ZVRA",
+     "name": "Zevra Therapeutics, Inc.",
+     "perShareOld": 13,
+     "perShareNew": 11.98,
+     "deltaPerShare": -1.02,
+     "deltaPct": -7.9,
+     "pipelineOldM": 529.8,
+     "pipelineNewM": 466.8,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "miplyffa-niemann-pick-c",
+       "drug": "arimoclomol",
+       "indication": "Niemann-Pick disease type C (neurological manifestations), US",
+       "rNPVOldM": 486.4,
+       "rNPVNewM": 445.3,
+       "deltaM": -41.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 250,
+         "new": 225
+        }
+       ],
+       "why": "Peak sales cut from $250M to $225M (rNPV 486.35 to 445.26). The company has had 197 enrollment forms against 300 to 350 diagnosed US patients, and the earlier peak needed the 2026 pace of new forms to hold for two more years.",
+       "sources": [
+        {
+         "title": "Zevra 10-K for 2025",
+         "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000011/zvra-20251231.htm"
+        },
+        {
+         "title": "Zevra Q3 2026 results press release (8-K ex. 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+        }
+       ]
+      },
+      {
+       "id": "celiprolol-vascular-eds",
+       "drug": "celiprolol",
+       "indication": "Vascular Ehlers-Danlos syndrome (COL3A1-confirmed), prevention of vascular events",
+       "rNPVOldM": 35.9,
+       "rNPVNewM": 19.1,
+       "deltaM": -16.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "launch year",
+         "old": 2032.5,
+         "new": 2034
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2039,
+         "new": 2041
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 70,
+         "new": 89
+        }
+       ],
+       "why": "Launch moved from mid-2032 to 2034, exclusivity from 2039 to 2041 and remaining development from $70M to $89M (rNPV 35.85 to 19.14). The trial has had 4 of the 46 events its final analysis needs with 72 of 150 patients enrolled; at the pace so far that analysis falls in 2034 or later.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT05432466 (DiSCOVER)",
+         "url": "https://clinicaltrials.gov/study/NCT05432466"
+        },
+        {
+         "title": "Zevra Q3 2026 results press release (8-K ex. 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+        }
+       ]
+      },
+      {
+       "id": "olpruva-urea-cycle",
+       "drug": "sodium phenylbutyrate (oral suspension)",
+       "indication": "Urea cycle disorders",
+       "rNPVOldM": 7.6,
+       "rNPVNewM": 2.4,
+       "deltaM": -5.3,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 5,
+         "new": 1.5
+        }
+       ],
+       "why": "Peak sales cut from $5M to $1.5M (rNPV 7.63 to 2.36). Sales were $0.8M in 2025 and $0.7M in the first nine months of 2026.",
+       "sources": [
+        {
+         "title": "Zevra Form 10-Q, quarter ended 2026-09-30",
+         "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm"
+        }
+       ]
+      }
+     ],
+     "why": "Fable second review, 15 Dec 2026: value per share $13.00 to $11.98 (equity 801 to 738), after costs $12.08 to $10.72. An independent second review cut Miplyffa's peak sales, moved celiprolol's launch later with more development cost, cut Olpruva's peak, and reran the cost estimate on those lines, which raised the yearly charge from $14M to $19M.",
+     "sources": [
+      {
+       "title": "Zevra Q3 2026 results press release (8-K ex. 99.1)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+      },
+      {
+       "title": "Zevra Form 10-Q, quarter ended 2026-09-30",
+       "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
