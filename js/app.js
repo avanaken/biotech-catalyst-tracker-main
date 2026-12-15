@@ -3782,6 +3782,12 @@
   var reviewView = window.createReviewView({
     h, mount, go, fmtM, fmtPrice, fmtDate, withLive, valuationOf, hasEdits, companies: COMPANIES, data: BT
   });
+
+  // Three checks beside the valuations: reported sales against what the price needs, changes to trial records, and what owners did.
+  var QUICK = (BT.value || {}).firstPass || [], CANDIDATE_ROWS = (BT.candidates || {}).companies || [];
+  var paceView = window.createPaceView({ h, mount, clickable, fmtM, fmtPrice, fmtDate, withLive, valuationOpts, hasEdits, companies: COMPANIES, data: BT.pace });
+  var trialChangesView = window.createTrialChangesView({ h, mount, fmtDate, companies: COMPANIES, quick: QUICK, data: BT.trialChanges });
+  var ownersView = window.createOwnersView({ h, mount, fmtM, fmtPrice, fmtDate, withLive, valuationOf, companies: COMPANIES, quick: QUICK, candidates: CANDIDATE_ROWS, data: BT.owners });
   // ---------- router ----------
   function route() {
     if (EMBEDDED && route.lastHash != null) seenScroll[routeKey(route.lastHash)] = window.scrollY;   // the view being left is still on screen here
@@ -3803,6 +3809,9 @@
         : parts[0] === 'predictions' ? { href: location.hash, text: '← Prediction history', tab: 'predictions' }
         : parts[0] === 'ai' ? { href: '#/ai', text: '← AI biotechs', tab: 'ai' }
         : parts[0] === 'price-check' ? { href: '#/price-check', text: '← Price check', tab: 'price-check' }
+        : parts[0] === 'pace' ? { href: '#/pace', text: '← Sales pace', tab: 'pace' }
+        : parts[0] === 'trial-changes' ? { href: '#/trial-changes', text: '← Trial record changes', tab: 'trial-changes' }
+        : parts[0] === 'owners' ? { href: '#/owners', text: '← Owners', tab: 'owners' }
         : parts[0] === 'candidates' ? { href: '#/candidates', text: '← Candidates', tab: 'candidates' }
         : parts[0] === 'catalyst' && parts[1] === 'events' ? { href: '#/catalyst/events' + (parts[2] ? '/' + encodeURIComponent(parts[2]) : ''), text: '← Event brief', tab: 'catalyst' }
         : parts[0] === 'catalyst' || oldCalendar ? { href: '#/catalyst' + (parts[1] === 'calendar' ? '/calendar' : ''), text: parts[1] === 'calendar' ? '← Catalyst calendar' : '← Catalyst list', tab: 'catalyst' }
@@ -3815,6 +3824,9 @@
       case 'category': viewCategory(parts[1]); break;
       case 'value': viewValue(); break;
       case 'price-check': viewPriceCheck(); break;
+      case 'pace': paceView.view(); break;
+      case 'trial-changes': trialChangesView.view(); break;
+      case 'owners': ownersView.view(); break;
       case 'watch': viewWatch(); break;
       case 'mechanisms': viewMechanisms(parts[1]); break;
       case 'ai': viewAI(); break;
