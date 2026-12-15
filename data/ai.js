@@ -1023,7 +1023,7 @@ window.BT.ai = {
      "url": "https://stockanalysis.com/stocks/cgen/"
     }
    ],
-   "model": "firstpass",
+   "model": "full",
    "quick": null,
    "quickNote": "",
    "rank": 11

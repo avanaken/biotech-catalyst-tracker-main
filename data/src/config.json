@@ -1210,6 +1210,46 @@
    "name": "Genmab A/S",
    "exchange": "NasdaqGS"
   },
+  "MNPR": {
+   "price": 79.64,
+   "date": "2026-12-14",
+   "week52High": 124.82,
+   "week52Low": 50.07,
+   "name": "Monopar Therapeutics Inc.",
+   "exchange": "NasdaqCM"
+  },
+  "QUIT": {
+   "price": 5.2,
+   "date": "2026-12-14",
+   "week52High": 8.64,
+   "week52Low": 2.62,
+   "name": "Achieve Life Sciences, Inc.",
+   "exchange": "NasdaqCM"
+  },
+  "CGEN": {
+   "price": 2.085,
+   "date": "2026-12-14",
+   "week52High": 3.24,
+   "week52Low": 1.43,
+   "name": "Compugen Ltd.",
+   "exchange": "NasdaqCM"
+  },
+  "ETRA": {
+   "price": 9.42,
+   "date": "2026-12-14",
+   "week52High": 15.5,
+   "week52Low": 6.87,
+   "name": "Electra Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "GERN": {
+   "price": 0.9017,
+   "date": "2026-12-14",
+   "week52High": 2.01,
+   "week52Low": 0.84,
+   "name": "Geron Corporation",
+   "exchange": "NasdaqGS"
+  },
   "BNTX": {
    "price": 87.38,
    "date": "2026-12-14",
@@ -1377,6 +1417,7 @@
   "CADL",
   "CATX",
   "CGEM",
+  "CGEN",
   "CLDX",
   "CRMD",
   "CRSP",
@@ -1384,8 +1425,10 @@
   "DMRA",
   "DNLI",
   "EIKN",
+  "ETRA",
   "FDMT",
   "GENB",
+  "GERN",
   "GLUE",
   "GMAB",
   "GPCR",
@@ -1415,6 +1458,7 @@
   "MESO",
   "MLTX",
   "MNKD",
+  "MNPR",
   "MPLT",
   "NBP",
   "NGNE",
@@ -1432,6 +1476,7 @@
   "PRLD",
   "PRME",
   "PTCT",
+  "QUIT",
   "QURE",
   "RAPP",
   "RCKT",

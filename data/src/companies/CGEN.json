@@ -1,0 +1,927 @@
+{
+ "ticker": "CGEN",
+ "name": "Compugen Ltd.",
+ "exchange": "Nasdaq",
+ "hq": "Holon, Israel",
+ "website": "https://www.cgen.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found: the 20-F for 2025, the 6-Ks furnished in 2025 and 2026 (EDGAR filing list read 14 Dec 2026; no 6-K since the Q3 release of 9 Nov 2026) and a web search of 14 Dec 2026 show none, and the company knew of no holder of more than 5% at 20 Feb 2026. Compugen is an Israeli foreign private issuer: it files a 20-F and furnishes 6-Ks, not 10-Qs or 8-Ks, and gives full interim financial statements only for the half year. AstraZeneca holds the worldwide rights to rilvegostomig and Gilead to GS-0321; COM701 and COM902 are wholly owned. On 16 Sep 2025 the chief executive became executive chair and the chief scientific officer became chief executive.",
+ "profile": "clinical_stage",
+ "oneLiner": "Compugen is an Israeli antibody discovery company whose value rests mostly on a low single-digit royalty and up to $195M of milestones on AstraZeneca's rilvegostomig, a PD-1 x TIGIT bispecific whose TIGIT arm comes from Compugen's COM902 and which is in 12 Phase 3 trials (the first reads out in biliary tract cancer in H2 2027), with a wholly owned anti-PVRIG antibody, COM701, reading out a 62-patient placebo-controlled ovarian cancer trial by the end of Q1 2027.",
+ "whyOnList": "Picked by the owner on 14 Dec 2026 from a list of companies with only a quick model whose case might hold after costs: spending is low against cash and the value rests on one drug that can be checked. At $2.25 (11 Dec 2026 close) the market value is $213M on 94.77M basic shares, so the market pays about $96M above cash of $117.5M for a royalty and milestones on rilvegostomig, a Phase 2 ovarian readout for COM701 and Gilead's Phase 1 GS-0321. The model values the three rilvegostomig lines at $45.9M, which with cash gives $163M or $1.69 per diluted share (-25% against the price; the price is 33% above the model value), $0.66 after the research and overhead the model does not charge and a $60M raise, and $1.45 under the stress test. All three lines are in Phase 3, so the stress test drops none of them and takes off no development; it cuts the odds by a third and the royalties and milestones by a quarter, which takes the drugs from $45.9M to $22.9M, and leaves cash untouched, so $1.21 of the $1.45 is cash; after costs as well it gives $0.49. The price is above all four readings. The price equals the model value only if rilvegostomig's peak sales across all uses reach about $11.4B, against $3.7B modelled if every use were approved. The next 12 months turn on the COM701 readout (by 31 Mar 2027) and the first rilvegostomig Phase 3 result (ARTEMIDE-Biliary01, H2 2027).",
+ "therapeuticAreas": [
+  "Oncology",
+  "Immuno-oncology"
+ ],
+ "market": {
+  "price": 2.25,
+  "priceDate": "2026-12-11",
+  "marketCapUSDm": 213.2,
+  "sharesBasicM": 94.77,
+  "sharesDilutedM": 96.77,
+  "sharesNote": "Ordinary shares traded directly on Nasdaq, not American depositary shares, so no ratio applies. There is no 10-Q cover: the latest company-stated count is 94,727,926 shares at 30 Jul 2026 (proxy statement of 3 Aug 2026); 94,724,146 at 30 Jun 2026 (interim balance sheet). The Q3 2026 release gives only the quarter's weighted average, 94,768,232, which is above the 30 Jul count, so some shares (option exercises, vested units or at-the-market sales, not disclosed) were issued in August or September and the 30 Sep count is at least about 94.77M. I use 94.77M as the basic count (cautious reading: the higher figure); $2.25 x 94.77M = $213.2M. No warrants, pre-funded warrants, convertible instruments or performance awards are disclosed. Diluted adds 897,470 restricted share units in full (30 Jul 2026, proxy) and options by the treasury method: the interim statements give an intrinsic value of $2,324 thousand for the 7,682,209 options outstanding at 30 Jun 2026 (weighted exercise price $4.02), which at $2.25 is at least 1.03M net shares and about 1.18M if about 3M options are in the money (my illustration; the filings give no table by exercise price); the 29 Jul 2026 grants at $2.26 add nothing at $2.25. I take 1.10M. Diluted = 94.77 + 0.90 + 1.10 = about 96.77M. Some units counted here may have vested into the basic count since 30 Jul, which would overstate the diluted count by up to about 0.1M. At the mean analyst target of $4.80 more options are in the money (8,354,584 outstanding at 30 Jul 2026, most of the older ones priced above $4); my rough estimate is about 3.0M net option shares, a diluted count of about 98.7M. The count at 30 Sep 2026 and any at-the-market sales in the third quarter are not disclosed; cash fell $7.8M in that quarter, a little less than the costs imply, so sales of up to about 0.7M shares late in the quarter cannot be ruled out (under 1% of the count; the cash would be in the balance). Nothing has been filed since 9 Nov 2026.",
+  "cashUSDm": 117.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, convertible debt or royalty-financing liability on the 30 Sep 2026 balance sheet (Q3 release; the Q4 2025 release says the company has no debt). The December 2025 sale of part of the rilvegostomig royalty to AstraZeneca was booked as $65M of 2025 revenue, not as a liability. Left out by the tracker's definition: lease liabilities of $2.8M (Holon offices, lease to March 2031); deferred revenue of $28.0M from Gilead, which is cash already received for GS-0321 Phase 1 work Compugen must still do (the cost of that work is in the spending); accrued severance of $4.2M, largely matched by a $4.0M severance fund. Contingent and not on the balance sheet: about $8.4M (30 Jun 2026) owed to the Israel Innovation Authority, payable only as royalties of 3% to 5% on revenue from funded know-how, taken off the rilvegostomig milestones; the other third-party obligations are described in the adjuvant biliary line; the 1% cell-line royalty in the 20-F is charged on products made with Compugen's own licensed cell line and almost certainly does not apply to rilvegostomig, which AstraZeneca built and makes.",
+  "quarterlyOpexUSDm": 10.7,
+  "runwayGuidance": "Q3 2026 release (9 Nov 2026): cash, cash equivalents, short-term bank deposits and marketable securities of $117.5M are expected to fund operating plans into 2029, excluding any further cash inflows; the same words have been used in every release since the royalty sale of 17 Dec 2025. Q3 2026 costs were $10.7M: research $5.8M, general and administrative $2.3M, business development $0.15M, and $2.4M of cost of revenues, which is the cash cost of the GS-0321 Phase 1 work paid for by Gilead in advance. Cash and investments fell $10.7M, $9.6M and $7.8M in the three quarters of 2026, after interest income of about $1M to $2M a quarter. No dollar guidance for costs in 2026 or 2027 has been given. Revenue over the last four quarters, $75.9M, includes the one-time $65M for the royalty sale in Q4 2025; 2026 revenue ($8.6M in nine months) is the recognition of Gilead's prepaid Phase 1 payments and brings in no new cash.",
+  "ltmRevenueUSDm": 75.9,
+  "consensusPriceTargetUSD": 4.8,
+  "analystRatingSummary": "5 analysts (S&P Global data on stockanalysis.com, consensus dated 12 Nov 2026, read 14 Dec 2026): all Strong Buy or Buy; mean target $4.80, median $4.00, range $4 to $6. Latest named targets: H.C. Wainwright $4 (12 Nov 2026), Oppenheimer $4 and Stifel $4 (10 Nov 2026), Lake Street $6 (6 Oct 2026), Leerink Partners $5 (cut from $13, 21 May 2026). Those five average $4.60, not the $4.80 the forecast page shows; the two pages could not be reconciled. A TipRanks Neutral rating with a $2.50 target dated 3 Jun 2026 appeared only in a search summary (unverified). No analyst peak-sales figure for rilvegostomig or COM701 was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. The tracker gives no value to a technology platform as such (Unigen, the UnigenX extension to tumour antigens announced 5 Oct 2026, and the undisclosed early targets, among them ILDR2). Partner payments: AstraZeneca's remaining milestones (up to $195M) are counted in the three rilvegostomig lines, weighted by their odds; Gilead's up to about $758M of development, regulatory and commercial milestones and its single-digit to low double-digit royalties on GS-0321 are not counted, because the filings give no amount or trigger for any single milestone, GS-0321 is in Phase 1 with no data disclosed, and nothing can be dated or weighted. Payments already received ($90M gross from Gilead, $105.5M from AstraZeneca) are in the cash. COM902 (anti-TIGIT, Phase 1 complete, held for partnering) and COM701 have no line; see researchNotes. Tax: Israeli tax losses of about $381.4M at 31 Dec 2025 that do not expire, US federal losses of about $1.5M, and a research deferred tax item of $8.2M, all under a full valuation allowance (20-F tax note); the engine taxes every drug's profit at 21% and does not value tax losses, so they are unvalued upside. The company qualifies as a Preferred Technological Enterprise (12% on qualifying income), also not reflected. Restricted long-term deposit of $0.46M (backing bank guarantees) left out of cash. No listed stakes or priority review vouchers found.",
+ "thesis": {
+  "bull": [
+   "AstraZeneca is running 12 Phase 3 trials of rilvegostomig across lung, biliary, gastric, liver, endometrial and bladder cancer, about 12,000 patients in all on the registry, and trade press calls AstraZeneca the last large company still pursuing TIGIT; Compugen pays nothing toward the trials.",
+   "The first Phase 3, ARTEMIDE-Biliary01 (760 patients, fully enrolled), tests rilvegostomig plus chemotherapy against placebo plus chemotherapy after surgery, where no immunotherapy is approved, so it can win on its PD-1 arm alone: PD-(L)1 antibodies added survival in advanced biliary cancer (durvalumab hazard ratio 0.76 to 0.80, pembrolizumab 0.83). High-level results are due in H2 2027.",
+   "A first BLA acceptance pays Compugen $25M on top of the original milestone, and up to $195M of regulatory and commercial milestones remain, against a market value of about $96M above cash.",
+   "In single-arm data rilvegostomig at 750 mg had a 61.8% response rate (17 of 34 confirmed) in untreated PD-L1-high lung cancer, and median survival of 16.8 months with chemotherapy in first-line biliary cancer against under 13 months in historical trials.",
+   "Cash of $117.5M and no debt fund the plan into 2029 on the company's guidance, past both near-term readouts; COM701's randomized, placebo-controlled maintenance trial reads out by 31 Mar 2027, and Gilead pays for GS-0321 after Phase 1."
+  ],
+  "bear": [
+   "Every other TIGIT antibody that reached Phase 3 or late Phase 2 has failed or been stopped (Roche's tiragolumab, Merck's vibostolimab, GSK and iTeos's belrestotug, BeiGene's ociperlimab, Arcus and Gilead's domvanalimab), several of them head to head against pembrolizumab in lung cancer, the comparator in all four of rilvegostomig's lung Phase 3s. Two PD-L1 x TIGIT bispecifics (SH006, HB0036) are still in earlier trials.",
+   "There are no randomized rilvegostomig data in any cancer. In patients already treated with a checkpoint drug the response rate was 5.6%, and the overall survival figures shown in September 2026 have not been published.",
+   "Compugen's share is small: after selling part of the royalty for $65M it keeps tiered royalties of up to mid-single digits (rates undisclosed), less what it owes the Israel Innovation Authority, and the change of wording in the 20-F suggests the lower tiers were cut, so the rate on the first sales may be well below the average; I model 2.0% of sales, and the royalty term is not disclosed.",
+   "In lung cancer ivonescimab beat pembrolizumab on overall survival in China (hazard ratio 0.73) and met its PFS endpoint in the global HARMONi-3 squamous cohort in November 2026, two more PD-1 x VEGF bispecifics are in Phase 3 and pembrolizumab biosimilars are expected from about 2028 (both per this tracker's Summit record, unverified), so even a win would share the market.",
+   "COM701's earlier responses were small (confirmed response rate 17.4% in platinum-resistant ovarian cancer in a triplet, 1 of 6 alone); MAIA-ovarian is 62 patients with no agreed registration path, and four large antibody-drug conjugate maintenance trials are ahead of it in the same setting.",
+   "The company spends about $40M a year on research and overhead that the drug model does not value, so a raise of about $60M is likely before royalties could cover it; after those costs and the raise the model gives $0.66 a share, and $0.28 before any share sale."
+  ],
+  "keyDebate": "Will rilvegostomig succeed where every other TIGIT drug failed, or will the PD-1 arm carry it only where the comparator lacks a PD-1 drug (adjuvant biliary cancer)? The model gives 35% to the biliary trial and 15% to lung, where it must beat pembrolizumab, which values Compugen's royalty and milestones at $45.9M; the share price needs about three times the modelled sales, or higher odds."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-05",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Early March 2027 (estimated from the 2 Mar 2026 precedent)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the 20-F: cash at year end, runway, any at-the-market sales, and plans for COM701 after MAIA",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Cash of about $108M or more at 31 Dec 2026, runway still into 2029, no at-the-market sales at today's price.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326000661/exhibit_99-1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By end of Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "MAIA-ovarian results: COM701 against placebo as maintenance in relapsed platinum-sensitive ovarian cancer (62 patients randomized 2:1; primary endpoint progression-free survival; the 20-F calls it an interim analysis)",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 30,
+   "winLooksLike": "A clear and durable separation: median progression-free survival at least about 3 months longer than the roughly 4 months the company assumes for placebo, a hazard ratio near 0.5, a visibly higher share progression-free at 6 months, clean tolerability, and then a partner or an FDA-agreed registration path. A small or late separation would leave COM701 without a path.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326005086/exhibit_99-1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "31 Mar 2027 (registry completion date)",
+   "certainty": "estimated",
+   "event": "TROPION-Lung12 (adjuvant stage I lung adenocarcinoma, Dato-DXd with rilvegostomig) reaches its registry completion date after enrolling only 25 of a Phase 3 design; no reason for the stop has been posted and AstraZeneca's appendix no longer lists it",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "AstraZeneca or the registry gives a business or design reason for the stop, not an efficacy or safety one.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06564844"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (AstraZeneca guidance)",
+   "certainty": "guided",
+   "event": "BLUESTAR data: AstraZeneca's antibody-drug conjugate puxitatug samrotecan with and without rilvegostomig",
+   "assetId": "rilvegostomig-other-gi-and-combinations",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Higher response rates with rilvegostomig added than without, at tolerable toxicity, supporting its use as AstraZeneca's partner antibody for its ADCs.",
+   "sourceUrl": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Mid to late 2027 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "Compugen's decision on COM701 after MAIA-ovarian: a partner, a registrational trial it would fund, further sub-studies, or a stop",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 25,
+   "winLooksLike": "A partner that pays cash up front and funds a registrational maintenance trial, so the cost stays off Compugen's books.",
+   "sourceUrl": "https://www.webull.com/news/15894929813128192"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (Compugen and AstraZeneca guidance; month is my estimate)",
+   "certainty": "guided",
+   "event": "ARTEMIDE-Biliary01 high-level results: rilvegostomig plus chemotherapy against placebo plus chemotherapy after surgery for biliary tract cancer (760 patients; primary endpoint recurrence-free survival). The first rilvegostomig Phase 3 readout",
+   "assetId": "rilvegostomig-adjuvant-btc",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "A statistically significant gain in recurrence-free survival with a hazard ratio of about 0.75 or better, no adverse trend in overall survival, and AstraZeneca stating that it will file. The H2 2027 analysis may be the event-driven primary analysis or an interim, and neither Compugen nor the registry says which (recurrences come quickly in this disease, so enough events by late 2027 is plausible; my reading). If it is an interim and the trial continues to the registry's January 2029 date, the readout is delayed, not lost.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326005086/exhibit_99-1.htm"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (AstraZeneca guidance)",
+   "certainty": "guided",
+   "event": "GEMINI-Hepatobiliary Phase 2b data (294 patients, first-line biliary tract cancer with chemotherapy), with ARTEMIDE-subQ (subcutaneous form) and TROPION-PanTumor03 combination data",
+   "assetId": "rilvegostomig-other-gi-and-combinations",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Median overall survival still above 15 months with longer follow-up, against the TOPAZ-1 durvalumab benchmark of 12.9 months, supporting ARTEMIDE-Biliary02. GEMINI-Hepatobiliary has no control arm (the registry lists it as non-randomized).",
+   "sourceUrl": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
+  },
+  {
+   "date": "2027-11-22",
+   "windowEnd": "2027-11-22",
+   "dateLabel": "22 Nov 2027 (registry primary completion)",
+   "certainty": "estimated",
+   "event": "GS-0321 Phase 1 primary completion; data disclosure needs Gilead's approval, and Gilead takes over development after Phase 1",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A dose for further study with no inflammatory toxicity, responses in combination with zimberelimab, and Gilead taking the drug into Phase 2, which would open the way to the first of the up to $758M of milestones.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06759649"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "H1 2028 (my estimate; only if ARTEMIDE-Biliary01 is positive)",
+   "certainty": "estimated",
+   "event": "First rilvegostomig BLA accepted by the FDA, which pays Compugen $25M on top of the original BLA milestone (amount not disclosed)",
+   "assetId": "rilvegostomig-adjuvant-btc",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 37,
+   "winLooksLike": "Submission within about four months of a positive readout and acceptance with a priority review; the odds shown are from today (40% for the readout times about 92% for a prompt filing).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1119774/000117891325004077/exhibit_99-1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "rilvegostomig-adjuvant-btc",
+   "drug": "rilvegostomig",
+   "brand": "none yet",
+   "codes": "AZD2936",
+   "indication": "Adjuvant treatment of biliary tract cancer after curative resection, with chemotherapy (AstraZeneca; Compugen royalty and milestones)",
+   "modality": "bispecific antibody",
+   "target": "PD-1 and TIGIT",
+   "mechanism": "An Fc-reduced bispecific antibody that blocks PD-1 and TIGIT on the same T cell, releasing two brakes on the immune attack on tumours. Its TIGIT-binding arm is derived from Compugen's anti-TIGIT antibody COM902; AstraZeneca built the bispecific. Given intravenously at 750 mg every three weeks.",
+   "stage": "Phase 3",
+   "stageDetail": "ARTEMIDE-Biliary01 (NCT06109779, 760 patients, last patient dosed Q1 2026) is fully enrolled; Compugen and AstraZeneca guide high-level results for H2 2027, while the registry gives primary completion of 2 Jan 2029. H2 2027 may be the event-driven primary analysis or an interim, and neither source says which; recurrences come quickly in this disease, so enough events by late 2027 is plausible (my reading). No filing date, designation or FDA agreement on the design has been disclosed.",
+   "designations": "None found (no orphan, fast track or breakthrough designation for rilvegostomig in the filings or searches; only EMA paediatric waivers).",
+   "rights": "AstraZeneca (MedImmune) holds an exclusive worldwide licence of 30 Mar 2018, as amended (Amendment No. 4, 16 Dec 2025), to Compugen's TIGIT antibodies for bispecific and multispecific products, and is solely responsible for all research, development and sales; it may end the licence on notice. Compugen has received $105.5M ($10M up front, $30.5M of milestones and $65M for part of its royalty in December 2025). It is owed up to $195M of regulatory and commercial milestones, including $25M added to the first BLA acceptance, and tiered royalties of up to mid-single digits on worldwide sales, of which it keeps the majority. Compugen owes the Israel Innovation Authority royalties of 3% to 5% of its revenue from funded know-how, capped at the grants plus interest (about $8.4M left at 30 Jun 2026; it paid about 3% on 2025 AstraZeneca revenue). It owes a European cell-line licensor 1% of net sales of products made with Compugen's licensed cell line, creditable against an annual fee and open to a one-sum buy-out; Compugen's contract manufacturers make COM701, COM902 and GS-0321, and AstraZeneca built and makes rilvegostomig, so it almost certainly does not apply here (not stated in so many words).",
+   "econType": "royalty",
+   "netMarginPct": 2.0,
+   "econNote": "Royalty line. The rates and tiers after the December 2025 sale are redacted. Before the sale the 20-F described mid-single-digit tiered royalties; after it, tiered royalties of up to mid-single digits, of which Compugen keeps the majority. The change of wording suggests the lower tiers were cut and the top tier kept (my reading), so the rate on the first sales, where a biliary-only success of about $400M a year would sit, may be well below the average. AstraZeneca paid $65M plus $25M on a filing, which at about $50M to $70M a royalty point (the roughly $70M per point of fixed payments, $250M for 3% to 4%, that Royalty Pharma agreed in July 2026 for AstraZeneca's Phase 3 cliramitug) is 1 to 2 points of a royalty that blended to about 4% to 5%. I keep a range of about 2.0% to 3.5% at high sales, less at low sales, and use 2.0% as the cautious end; no source supports a higher figure. Nothing is deducted for the 1% cell-line royalty: the 20-F charges it on products made with Compugen's own licensed cell line, creditable against the annual fee and open to a one-sum buy-out, and AstraZeneca built and makes rilvegostomig, so it almost certainly does not apply (not stated in so many words). Not deducted either: royalties under a 2012 antibody technology agreement, which Compugen can eliminate by one-time fees (amounts undisclosed), and single-digit royalties under a 2020 antibody discovery collaboration, which postdates COM902's entry into the clinic in March 2020. The Israel Innovation Authority royalty is capped (about $8.4M), so it is taken off the milestones rather than the rate. Royalties carry no selling cost, so the engine applies no launch ramp. Model value at a royalty kept of 1.0%: $1.55 a share; 2.5%: $1.76; 2.75% (the commercial checker's figure): $1.79; 3.0%: $1.82; 4.0%: $1.96; against $1.69 at 2.0%. The model value equals the price only at about 6.2%, above the royalty as it stood before the sale. The other two rilvegostomig lines use the same rate.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate of AstraZeneca's worldwide sales in this use if approved, from the bottom up. US: about 12,640 gallbladder and extrahepatic bile duct cancers a year (American Cancer Society, 2026) plus about 5,000 intrahepatic cholangiocarcinomas (my estimate from an incidence of about 1.5 per 100,000; the ACS counts them with liver cancer) = about 17,600; about 25% are resected with curative intent (the reviews read give under 20% to about 35%) = 4,400; about 70% of those receive adjuvant treatment (my estimate) = about 3,100; rilvegostomig, the only checkpoint drug in an adjuvant biliary Phase 3, takes about 60% of them = about 1,850 patients, at about $100,000 a course (about nine months of treatment at about $130,000 a year net, my assumption; the trial's treatment duration was not found: the registry gives only an infusion every three weeks) = $0.19B. Japan: 23,100 biliary cancers a year (2025 projection) x 25% resected x 70% treated x 50% share = about 2,000 patients at about $45,000 = $0.09B. Europe: no case count found; I assume about as many adjuvant patients as the US (3,100) x 50% x $45,000 = $0.07B. China and the rest: about $0.05B (my allowance). Total about $0.40B. The US price is below the $160,000 per course this tracker's Summit record uses for a first-line lung bispecific; AstraZeneca's commitment to most-favoured-nation prices for its new medicines in the US (White House fact sheet, 10 Oct 2025) is a reason for caution, not evidence of a lower US price (checkpoint antibodies net about $150,000 to $160,000 a year today, the reviewer's estimate). At that price and a higher Japanese resection rate the figure would be about $480M to $500M (model value $1.71 at $500M); range $300M to $800M ($1.67 to $1.76). Patients who recur after adjuvant rilvegostomig are taken out of the first-line advanced biliary count in the other line, so no patient is counted twice. There is no published estimate for this use; AstraZeneca's figure of more than $5B for the whole drug is relayed only by Compugen and is not used as a base.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.2,
+   "yearsToPeak": 5,
+   "loeYear": 2037.6,
+   "loeBasis": "The royalty term is not disclosed. The Compugen patent known to cover the TIGIT arm, US 10,751,415 on COM902, is expected to expire no earlier than August 2037 (company release, 2020), and the company's portfolio expires in 2036 to 2038; AstraZeneca's own rilvegostomig patents were not found. I take the royalty to end with that patent, 2037.6, the cautious reading; many licences run the later of patent expiry and about ten years from first sale, which would be about 2039. AstraZeneca's sales would be protected longer: 12 years of US biologic exclusivity from an approval about 2029, to about 2041. The engine still credits a declining tail after 2037.6 (about $6.5M across the three lines, $0.07 a share), which stands in for a royalty that may run on at a reduced rate; with no tail at all the value would be about $0.07 lower. With the royalty running to 2041.0 the model value is $1.76 a share; to 2039.2, $1.73; with exclusivity two years shorter (2035.6) it is $1.63. Medicare could set a price for a biologic about 13 years after licensure, about 2042, after the royalty ends, so it does not bind. Launch: high-level results in H2 2027 (I take October; it may be the primary analysis or an interim, and neither source says which), a BLA about four months later (early 2028), acceptance about two months after that, and a standard review of about twelve months from submission: approval and launch about the start of 2029 (2029.2). No filing date or review type has been stated. If the 2027 analysis is not decisive and the launch moves to 2030.2, the model value is $1.66.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 72,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 48,
+   "posRationale": "Base rate for a cancer drug in Phase 3 about 48%, where the peer records start (CELC, BCAX, RLAY; the daily rules give about 60% for Phase 3 in general). Up: the control is placebo plus chemotherapy, so the PD-1 arm alone can carry the trial, and PD-(L)1 antibodies added survival in advanced biliary cancer (TOPAZ-1 hazard ratio 0.76 to 0.80; KEYNOTE-966 0.83); the trial is double-blind and fully enrolled at 760 patients; single-arm first-line biliary data with chemotherapy gave median overall survival of 16.8 months against under 13 months historically. Down: no checkpoint drug has yet succeeded as adjuvant treatment of biliary cancer, and the PD-(L)1 effect in advanced disease is modest; adjuvant chemotherapy itself has shown only borderline gains (BILCAP and ACTICCA-1 missed their primary log-rank tests); there are no randomized rilvegostomig data in any cancer; the TIGIT arm is unproven and five other TIGIT antibodies failed; the H2 2027 analysis may be the event-driven primary analysis or an interim (the registry's primary completion is in 2029, and neither source says which); recurrence-free survival will be judged against immature overall survival. I put a positive readout at 40% and approval at 35% (about 88% after a positive result). That is level with IDYA's adjuvant darovasertib (35%, next 40%), which has a randomized result for its own drug in advanced disease, and below CELC's gedatolisib (40%), which is already approved in a later line, and ORIC's rinzimetostat (38%); above IMCR's brenetafusp (32%) and AGEN's botensilimab (30%), where the drug itself must beat a standard. Next decisive event: the ARTEMIDE-Biliary01 high-level results in H2 2027, 40%. Milestones: $80M counted for this line, the first BLA acceptance ($25M plus the original milestone, which is not disclosed and which I take as $10M) and first approvals in the US, Europe and Japan ($45M, my split of the undisclosed $170M), less $8M for the capped Israel Innovation Authority royalty paid out of the first receipts = $72M, weighted at this line's 35%. A first filing in another use would also pay the regulatory milestones, so the weight is cautious: at my estimate of about 50% for any rilvegostomig approval they would be worth about $5M more ($0.05 a share), not counted.",
+   "keyTrial": "ARTEMIDE-Biliary01 (NCT06109779): Phase 3, randomized, quadruple-masked, rilvegostomig 750 mg IV every three weeks plus investigator's choice of chemotherapy (capecitabine, gemcitabine with cisplatin, or S-1) against placebo plus the same, in 760 patients with resected (R0 or R1) biliary tract adenocarcinoma; primary endpoint recurrence-free survival (about five years of follow-up), overall survival secondary; started 4 Dec 2023, last patient dosed Q1 2026, registry primary completion 2 Jan 2029.",
+   "efficacy": "No adjuvant data. Related: GEMINI-Hepatobiliary (Phase 2, first-line advanced biliary cancer with gemcitabine and cisplatin, ASCO 2026): median overall survival 16.8 months against under 13 months in historical first-line trials (patient numbers not given; single arm). ARTEMIDE-01 in untreated PD-L1-positive lung cancer at 750 mg: response rate 61.8% (17 of 34 confirmed responders, 50%) at PD-L1 50% or more, 29% (9 of 31) at 1% to 49%; median progression-free survival 10.2 to 12.3 months and 6.0 to 6.1 months by data cut.",
+   "safety": "ARTEMIDE-01: no dose-limiting toxicities and no maximum tolerated dose; in previously treated patients treatment-related adverse events 54.2%, Grade 3 8.4%, immune-mediated events 18.1%, discontinuation 2.4%; in untreated patients Grade 3 or worse treatment-related events 12.3%, no Grade 4 or 5, discontinuation 3.1% to 4.2%. With trastuzumab deruxtecan in I-SPY2.2, interstitial lung disease in 12.4% (an effect mainly of the ADC). A published case report of myasthenia gravis linked to rilvegostomig or volrustomig was retracted in September 2026 (reason not read). No clinical hold or safety-driven stop found.",
+   "evidenceGaps": "No randomized data; no data in resected biliary cancer; whether the H2 2027 readout is the primary analysis or an interim and what boundary applies; treatment duration in the trial; any FDA agreement on recurrence-free survival as the basis for approval; royalty rates, tiers and term; how the undisclosed $170M of milestones splits by event; Europe's biliary case count.",
+   "nextCatalyst": "ARTEMIDE-Biliary01 high-level results, H2 2027; if positive, a BLA and its acceptance (which pays Compugen $25M plus the original milestone) about H1 2028.",
+   "competition": "No immunotherapy is approved after surgery for biliary cancer; capecitabine is the standard (gemcitabine with cisplatin in ACTICCA-1 improved restricted mean survival without recurrence but missed its log-rank test; S-1 in Japan). Rilvegostomig is the only checkpoint drug found in an adjuvant biliary Phase 3. Targeted adjuvant regimens (futibatinib, ivosidenib with capecitabine, zanidatamab with capecitabine) enter a 990-patient UNICANCER Phase 3 from January 2027, reading out after 2033. In advanced disease durvalumab (AstraZeneca's own) and pembrolizumab with chemotherapy are standard.",
+   "categoryName": "Biliary tract cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Capecitabine (adjuvant standard), gemcitabine with cisplatin (ACTICCA-1), S-1 (Japan), durvalumab and pembrolizumab with chemotherapy (advanced disease), futibatinib, ivosidenib and zanidatamab (UNICANCER adjuvant Phase 3 from 2027).",
+   "risks": [
+    "ARTEMIDE-Biliary01 misses recurrence-free survival, or the H2 2027 analysis (the primary analysis or an interim; neither source says which) is not decisive and the result moves to 2029",
+    "A positive recurrence-free survival result with an adverse or flat survival trend leads the FDA to delay or restrict approval",
+    "The royalty rate Compugen kept on the first tiers of sales, or the royalty term, is less favourable than assumed (neither is disclosed)",
+    "AstraZeneca ends the licence or deprioritizes rilvegostomig if lung results disappoint"
+   ],
+   "sources": [
+    {
+     "name": "Compugen Q3 2026 results (6-K Exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326005086/exhibit_99-1.htm"
+    },
+    {
+     "name": "Compugen release: royalty monetization with AstraZeneca for up to $90M (6-K Exhibit 99.1)",
+     "date": "2025.12.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891325004077/exhibit_99-1.htm"
+    },
+    {
+     "name": "Compugen Form 20-F for 2025",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326000663/zk2634416.htm"
+    },
+    {
+     "name": "AstraZeneca clinical trials appendix, Q3 2026 results (as of 30 Oct 2026)",
+     "date": "2026.10.30",
+     "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06109779 (ARTEMIDE-Biliary01)",
+     "date": "2026.10.01",
+     "url": "https://clinicaltrials.gov/study/NCT06109779"
+    },
+    {
+     "name": "Compugen Q2 2026 results (6-K Exhibit 99.1; GEMINI-Hepatobiliary survival)",
+     "date": "2026.08.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326003754/exhibit_99-1.htm"
+    },
+    {
+     "name": "Oh et al., durvalumab plus gemcitabine and cisplatin in advanced biliary tract cancer (TOPAZ-1), NEJM Evidence",
+     "date": "2022.06.01",
+     "url": "https://doi.org/10.1056/EVIDoa2200015"
+    },
+    {
+     "name": "Oh et al., TOPAZ-1 updated overall survival, Lancet Gastroenterol Hepatol",
+     "date": "2024.05.29",
+     "url": "https://doi.org/10.1016/S2468-1253(24)00095-5"
+    },
+    {
+     "name": "Kelley et al., pembrolizumab plus gemcitabine and cisplatin in biliary tract cancer (KEYNOTE-966), Lancet",
+     "date": "2023.04.01",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37075781/"
+    },
+    {
+     "name": "American Cancer Society: key statistics for gallbladder cancer (2026 estimates)",
+     "date": "2025.05.16",
+     "url": "https://www.cancer.org/cancer/types/gallbladder-cancer/about/key-statistics"
+    },
+    {
+     "name": "Mapping the landscape of biliary tract cancer in Europe, Lancet Regional Health - Europe",
+     "date": "2025.02.19",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11910794/"
+    },
+    {
+     "name": "National Cancer Center Japan: short-term cancer projections (ganjoho)",
+     "date": "2025.12.24",
+     "url": "https://ganjoho.jp/reg_stat/statistics/stat/short_pred_en.html"
+    },
+    {
+     "name": "ASCO Post: long-term BILCAP results (adjuvant capecitabine; secondary)",
+     "date": "2022.03.01",
+     "url": "https://ascopost.com/articles/2022/03-march/long-term-survival-outcomes-with-adjuvant-capecitabine-in-biliary-tract-cancer/"
+    },
+    {
+     "name": "OncoDaily: ACTICCA-1 at ESMO 2026 (secondary)",
+     "date": "2026.10.01",
+     "url": "https://oncodaily.com/gastrointestinal-oncology/acticca-1"
+    },
+    {
+     "name": "Compugen expands patent portfolio for COM902 (US 10,751,415)",
+     "date": "2020.08.28",
+     "url": "https://www.prnewswire.com/il/news-releases/compugen-expands-patent-portfolio-for-tigit-inhibitor-com902-with-new-us-composition-of-matter-patent-301120274.html"
+    },
+    {
+     "name": "Royalty Pharma 10-Q for Q2 2026 (cliramitug royalty purchase)",
+     "date": "2026.08.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000015/rprx-20260630.htm"
+    },
+    {
+     "name": "White House fact sheet: most-favoured-nation pricing agreement with AstraZeneca",
+     "date": "2025.10.10",
+     "url": "https://www.whitehouse.gov/fact-sheets/2025/10/fact-sheet-president-donald-j-trump-announces-second-deal-to-bring-most-favored-nation-pricing-to-american-patients"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (Motley Fool via Webull; secondary source)",
+     "date": "2026.11.09",
+     "url": "https://www.webull.com/news/15894929813128192"
+    }
+   ]
+  },
+  {
+   "id": "rilvegostomig-1l-nsclc",
+   "drug": "rilvegostomig",
+   "brand": "none yet",
+   "codes": "AZD2936",
+   "indication": "First-line metastatic non-small cell lung cancer with PD-L1 expression, alone or with chemotherapy or datopotamab deruxtecan, against pembrolizumab (AstraZeneca; Compugen royalty and milestones)",
+   "modality": "bispecific antibody",
+   "target": "PD-1 and TIGIT",
+   "mechanism": "The same PD-1 x TIGIT bispecific. In lung cancer it is tested head to head against pembrolizumab, so the TIGIT arm must add benefit on top of PD-1 blockade, the step at which every other TIGIT antibody has failed.",
+   "stage": "Phase 3",
+   "stageDetail": "Four Phase 3 trials, all recruiting: ARTEMIDE-Lung02 (squamous, PD-L1 positive, with chemotherapy, 1,160 patients, registry primary completion July 2030), ARTEMIDE-Lung03 (non-squamous, with chemotherapy, 1,160, November 2030), ARTEMIDE-Lung04 (PD-L1 50% or more, alone, 830, January 2030) and TROPION-Lung10 (PD-L1 50% or more, with Dato-DXd or alone, 675, December 2029), each against pembrolizumab. AstraZeneca guides data only as after 2027. A fifth, TROPION-Lung12 (adjuvant), stopped at 25 patients with no reason posted and is not counted.",
+   "designations": "None found.",
+   "rights": "As for the adjuvant biliary line: AstraZeneca's worldwide licence; Compugen receives royalties and commercial milestones and pays nothing toward development.",
+   "econType": "royalty",
+   "netMarginPct": 2.0,
+   "econNote": "The same 2.0% as the adjuvant biliary line, where the reason is given (the cautious end of about 2.0% to 3.5% at high sales; no deduction for the cell-line royalty, which almost certainly does not apply). Sales in this line would also move the royalty into higher tiers, which I have not counted, because the tiers are not disclosed.",
+   "peakSalesUSDm": 1800,
+   "peakSalesBasis": "My estimate if approved. US: about 229,000 lung cancers a year (American Cancer Society, 2026, as read by the commercial checker), most of them non-small cell; after stage, the share treated, driver mutations (which do not get a PD-1 drug first) and PD-L1 of 1% or more, about 45,000 patients a year (an estimate; no published count was opened), and about 75,000 in Europe, Japan and other markets outside China. The Summit record's 125,000 treated US patients is flagged there as possibly high and is not used. Approval here needs a win over pembrolizumab, so the share is a winner's, shared with pembrolizumab and its biosimilars (expected from about 2028, per this tracker's Summit record, unverified), ivonescimab (overall survival hazard ratio 0.73 against pembrolizumab in China; squamous PFS met in the global HARMONi-3 on 30 Nov 2026, per the Summit record), two more PD-(L)1 x VEGF bispecifics in Phase 3 (per the Summit record, unverified) and TROP2 conjugates: 22% of US patients at $130,000 a course (about a year of treatment; below the Summit record's $160,000, a cautious assumption given AstraZeneca's most-favoured-nation commitment) = $1.29B; 12% elsewhere at $55,000 = $0.50B. Total about $1.8B; range $0.9B to $3.5B (model value $1.65 to $1.76). The competition is carried here, in the share; the TIGIT failures are carried in the odds. Against hard evidence: Imfinzi, AstraZeneca's current checkpoint drug, sold $4.7B in 2024 and about $6.1B in 2025 across all its uses. The PD-L1 50%-or-more trials and the PD-L1-positive trials with chemotherapy overlap: the count above takes the PD-L1-positive population once.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2037.6,
+   "loeBasis": "The same royalty end as the adjuvant biliary line (2037.6, the COM902 patent; royalty term not disclosed), so this line reaches its royalty end before its peak year. Launch: AstraZeneca guides only after 2027; the earliest registry primary completions are 28 Dec 2029 (TROPION-Lung10) and 17 Jan 2030 (ARTEMIDE-Lung04), and the last November 2030. A readout in the first half of 2030, a supplemental filing in the second half and about ten months of review give mid-2031 (2031.5); the FDA is likely to want overall survival in a head-to-head trial. Nothing has been agreed with the FDA.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 60,
+   "posNextCatalystPct": 18,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 48,
+   "posRationale": "Base rate for a cancer drug in Phase 3 about 48%. Down, by most of the distance: in these settings the TIGIT arm must add to PD-1 blockade, and every TIGIT antibody that tried failed: tiragolumab missed overall survival in SKYSCRAPER-01 and did worse than pembrolizumab on PFS in SKYSCRAPER-06; vibostolimab's KeyVibe-003 and -007 met futility criteria; ociperlimab's AdvanTIG-302 against pembrolizumab was stopped for futility; belrestotug failed its PFS criteria against dostarlimab; domvanalimab's STAR-121 was stopped for futility. AstraZeneca's own PD-1 x CTLA-4 bispecific, volrustomig, had its lung Phase 3 discontinued in 2026 for lack of efficacy (AstraZeneca's appendix says 'discontinued due to efficacy'). There are no randomized rilvegostomig data; in checkpoint-treated patients the response rate was 5.6%. Up, a little: a bispecific design and Fc reduction differ from the failed antibodies (although domvanalimab was also Fc-silent); a single-arm response rate of 61.8% (50% confirmed) at PD-L1 50% or more, with no randomized comparison against pembrolizumab; survival described as favourable against historical controls (figures unpublished); four trials give several chances. I put the first lung readout at 18% and approval in at least one lung setting at 15% (about 83% after a positive readout, under the usual band because the first readout would be progression-free survival with survival still to come). That is with RCUS's first-line casdatifan line (15%) and above OLMA's wild-type line (10%) and SMMT's EGFR line (8%), where the drug's own data in the setting were weak or had failed; below AGEN's botensilimab (30%) and IMCR's brenetafusp (32%), because the class has now failed in exactly this comparison five times. Next decisive event: the first lung Phase 3 analysis against pembrolizumab, about the first half of 2030 on registry dates, 18%. Milestones: $60M of the undisclosed sales-threshold milestones (my split of about $115M between this line and the other-uses line), weighted at 15%.",
+   "keyTrial": "ARTEMIDE-Lung04 (NCT06868277): Phase 3, double-blind, rilvegostomig against pembrolizumab alone in untreated PD-L1-high metastatic NSCLC, 830 patients, primary endpoints PFS and overall survival. ARTEMIDE-Lung02 (NCT06692738) and Lung03 (NCT06627647): rilvegostomig against pembrolizumab, each with platinum chemotherapy, in squamous and non-squamous PD-L1-positive disease, 1,160 patients each, PFS and overall survival. TROPION-Lung10 (NCT06357533): Dato-DXd plus rilvegostomig, rilvegostomig alone, or pembrolizumab (2:1:2), PD-L1 50% or more, 675 patients, dual primary PFS and overall survival in TROP2-positive tumours.",
+   "efficacy": "ARTEMIDE-01 (Phase 1/2, single arm), untreated PD-L1-positive NSCLC at 750 mg: PD-L1 50% or more (34 patients) response rate 61.8% (17 confirmed responders), median duration 10.3 months, median PFS 10.2 months (WCLC 2024) and 12.3 months (April 2025 cut); PD-L1 1% to 49% (31 patients) 29.0% (9 confirmed), median PFS 6.0 to 6.1 months; 1,500 mg was less active (36.7%). Checkpoint-treated patients: response 5.6% at 750 mg, 6-month disease control 31.5%, median PFS 3.8 months (Clin Cancer Res, October 2026). First overall survival data were shown at WCLC on 14 Sep 2026 and described as favourable against historical controls; the figures were not found.",
+   "safety": "As in the adjuvant biliary line: Grade 3 or worse treatment-related events 8.4% to 12.3%, discontinuation 2.4% to 4.2%, no dose-limiting toxicity. Merck reported more immune-related events with vibostolimab added to pembrolizumab; no class safety signal stopped any TIGIT programme.",
+   "evidenceGaps": "No randomized data in lung cancer; survival figures from WCLC 2026 unpublished; why TROPION-Lung12 stopped at 25 patients; interim analysis plans and timing of the four trials; how much the TIGIT arm adds over PD-1 alone (no monotherapy comparison).",
+   "nextCatalyst": "The first lung Phase 3 analysis against pembrolizumab, not dated by AstraZeneca beyond after 2027 (registry primary completions December 2029 to November 2030): about the first half of 2030 on registry dates.",
+   "competition": "Pembrolizumab (Keytruda) alone or with chemotherapy is the comparator in all four trials and the standard of care, with biosimilars expected from about 2028 (per this tracker's Summit record, unverified). Ivonescimab (Akeso and Summit, PD-1 x VEGF) improved overall survival against pembrolizumab in China (HARMONi-2, hazard ratio 0.73) and met PFS in HARMONi-3's squamous cohort (30 Nov 2026, per this tracker's Summit record, where the FDA's November 2026 rejection of its EGFR-mutant filing is also recorded); pumitamig (BioNTech and Bristol Myers Squibb) and Pfizer's PD-1 x VEGF bispecific are in Phase 3 (per this tracker's Summit record, unverified). No other TIGIT drug is in a lung Phase 3; Sanhome's SH006 and Huaota's HB0036 (PD-L1 x TIGIT) are earlier.",
+   "categoryName": "First-line non-small cell lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Pembrolizumab (Keytruda) with or without chemotherapy, ivonescimab (Akeso and Summit), pumitamig (BioNTech and Bristol Myers Squibb), Pfizer's PD-1 x VEGF bispecific, sacituzumab tirumotecan and other TROP2 conjugates; failed TIGIT drugs: tiragolumab, vibostolimab, ociperlimab, belrestotug, domvanalimab.",
+   "risks": [
+    "The TIGIT arm adds nothing over PD-1 and the lung trials fail against pembrolizumab, as five other TIGIT drugs did",
+    "Ivonescimab and other PD-1 x VEGF bispecifics become the new standard before rilvegostomig reads out",
+    "Pembrolizumab biosimilars cut the price a new PD-1 drug can charge",
+    "The royalty term ends about 2037, early in this line's sales"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06868277 (ARTEMIDE-Lung04)",
+     "date": "2026.12.01",
+     "url": "https://clinicaltrials.gov/study/NCT06868277"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06692738 (ARTEMIDE-Lung02)",
+     "date": "2026.12.01",
+     "url": "https://clinicaltrials.gov/study/NCT06692738"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06627647 (ARTEMIDE-Lung03)",
+     "date": "2026.10.01",
+     "url": "https://clinicaltrials.gov/study/NCT06627647"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06357533 (TROPION-Lung10)",
+     "date": "2026.12.01",
+     "url": "https://clinicaltrials.gov/study/NCT06357533"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06564844 (TROPION-Lung12)",
+     "date": "2026.09.01",
+     "url": "https://clinicaltrials.gov/study/NCT06564844"
+    },
+    {
+     "name": "OncLive: rilvegostomig in checkpoint-naive NSCLC (WCLC 2024; secondary)",
+     "date": "2024.09.10",
+     "url": "https://onclive.com/view/rilvegostomig-elicits-responses-in-cpi-naive-nsclc-irrespective-of-pd-l1-tps-status"
+    },
+    {
+     "name": "OncoDaily: ARTEMIDE-01 at ESMO 2025 (secondary)",
+     "date": "2025.10.19",
+     "url": "https://oncodaily.com/oncolibrary/artemide-01-trial"
+    },
+    {
+     "name": "Rohrberg et al., rilvegostomig in checkpoint-experienced NSCLC (ARTEMIDE-01 Parts A and B), Clin Cancer Res",
+     "date": "2026.10.15",
+     "url": "https://doi.org/10.1158/1078-0432.CCR-26-0333"
+    },
+    {
+     "name": "BioSpectator: ARTEMIDE-01 overall survival at WCLC 2026 (secondary, paywalled)",
+     "date": "2026.09.17",
+     "url": "https://www.biospectator.com/news/view/29819"
+    },
+    {
+     "name": "ASCO Post: ivonescimab improves overall survival against pembrolizumab (HARMONi-2)",
+     "date": "2026.09.15",
+     "url": "https://ascopost.com/news/september-2026/ivonescimab-significantly-improves-overall-survival-vs-pembrolizumab-in-pd-l1-positive-advanced-nsclc/"
+    },
+    {
+     "name": "Roche release: SKYSCRAPER-01 final overall survival analysis",
+     "date": "2024.11.26",
+     "url": "https://www.roche.com/media/releases/med-cor-2024-11-26"
+    },
+    {
+     "name": "Merck release: update on KeyVibe and KeyForm programmes (vibostolimab discontinued)",
+     "date": "2024.12.16",
+     "url": "https://www.merck.com/news/merck-provides-update-on-keyvibe-and-keyform-clinical-development-programs-evaluating-investigational-vibostolimab-and-favezelimab-fixed-dose-combinations-with-pembrolizumab/"
+    },
+    {
+     "name": "BeiGene release: ociperlimab programme ended after AdvanTIG-302 futility analysis",
+     "date": "2025.04.03",
+     "url": "https://www.businesswire.com/news/home/20250403796676/en"
+    },
+    {
+     "name": "Targeted Oncology: belrestotug programme terminated",
+     "date": "2025.05.15",
+     "url": "https://www.targetedonc.com/view/belrestotug-program-terminated-after-mixed-phase-2-results-in-nsclc"
+    },
+    {
+     "name": "BioSpace: Gilead and Arcus stop STAR-121 and EDGE-Lung",
+     "date": "2026.04.21",
+     "url": "https://www.biospace.com/drug-development/gilead-arcus-tumble-again-in-tigit-triggering-2-trial-culls"
+    },
+    {
+     "name": "AstraZeneca clinical trials appendix, Q3 2026 results (as of 30 Oct 2026)",
+     "date": "2026.10.30",
+     "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
+    },
+    {
+     "name": "AstraZeneca FY 2024 results (6-K; Imfinzi and Lynparza revenue)",
+     "date": "2025.02.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495425001189/a1107w.htm"
+    }
+   ]
+  },
+  {
+   "id": "rilvegostomig-other-gi-and-combinations",
+   "drug": "rilvegostomig",
+   "brand": "none yet",
+   "codes": "AZD2936",
+   "indication": "Other Phase 3 uses: first-line advanced biliary tract cancer (against durvalumab; with trastuzumab deruxtecan in HER2-expressing disease), first-line liver cancer, first-line HER2-positive and claudin 18.2-positive gastric cancer, HER2-expressing endometrial cancer and adjuvant bladder cancer, mostly with AstraZeneca's antibody-drug conjugates (AstraZeneca; Compugen royalty and milestones)",
+   "modality": "bispecific antibody",
+   "target": "PD-1 and TIGIT",
+   "mechanism": "The same PD-1 x TIGIT bispecific, used as AstraZeneca's checkpoint partner for its own drugs: with chemotherapy against durvalumab in biliary cancer, with bevacizumab in liver cancer, and with trastuzumab deruxtecan, sonesitatug vedotin and datopotamab deruxtecan in gastric, endometrial and bladder cancer.",
+   "stage": "Phase 3",
+   "stageDetail": "Seven Phase 3 trials, all recruiting, with registry primary completions from June 2028 to September 2030: DESTINY-BTC01 (NCT06467357, 620, June 2028), DESTINY-Endometrial01 (NCT06989112, 600, January 2029), ARTEMIDE-Gastric01 (NCT06764875, 840, April 2029), ARTEMIDE-Biliary02 (NCT07221253, 1,100, July 2029), CLARITY-Gastric02 (NCT07431281, 2,130, August 2029), ARTEMIDE-HCC01 (NCT06921785, 1,220, March 2030) and TROPION-Urothelial04 (NCT07720284, 915, September 2030). AstraZeneca guides after 2027 for those it dates (no timing found for CLARITY-Gastric02).",
+   "designations": "None found.",
+   "rights": "As for the adjuvant biliary line.",
+   "econType": "royalty",
+   "netMarginPct": 2.0,
+   "econNote": "The same 2.0% as the adjuvant biliary line, where the reason is given; no cell-line deduction. In the ADC combinations AstraZeneca sells both drugs; Compugen's royalty is on rilvegostomig's net sales only, which I take as the antibody's own list price share of the regimen.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate if each use were approved, added up by use; the fact files give patient counts only for biliary cancer, so the rest are my estimates and allowances. First-line advanced biliary cancer: US about 17,600 cases, about 60% treated first line (most are found late and 50% to 70% of resected patients recur) = about 10,600, less about 10% already given rilvegostomig after surgery (counted in the adjuvant line) = about 9,500 x 40% share (it would replace AstraZeneca's own durvalumab if it beats it; pembrolizumab keeps part) x $75,000 a course (about seven months, my estimate) = $0.29B; Japan 23,100 x 50% treated x 40% x $30,000 = $0.14B; Europe and China about $0.15B (no counts found) = about $0.6B. First-line liver cancer (with bevacizumab, against atezolizumab with bevacizumab): US liver and intrahepatic bile duct cancers 42,340 a year, about 12,000 first-line hepatocellular patients (my estimate) x 15% x $100,000 = $0.18B, plus Asia and Europe about $0.22B = about $0.4B. Gastric (HER2-positive with trastuzumab deruxtecan, claudin 18.2-positive with sonesitatug vedotin): about $0.3B, half of it in Japan, Korea and China (my allowance; no counts found). HER2-expressing endometrial and adjuvant bladder cancer with AstraZeneca ADCs: about $0.2B (my allowance). Total about $1.5B. Together with the other two lines the drug would sell about $3.7B if every use were approved (0.4 + 1.8 + 1.5), below the more than $5B AstraZeneca was quoted (by Compugen, not in an AstraZeneca document) as estimating before the 2025 class failures, ivonescimab's survival data and its own pricing commitment; GlobalData's figure of $80M of US sales by 2040 (2024) is far below every other reference and is not used.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.7,
+   "yearsToPeak": 6,
+   "loeYear": 2037.6,
+   "loeBasis": "The same royalty end as the adjuvant biliary line (2037.6; royalty term not disclosed). Launch: value-weighted across the seven trials; the first registry completions are June 2028 (DESTINY-BTC01) and January to August 2029 (endometrial, gastric, first-line biliary), the last September 2030; with about a year from readout to approval, weighted by sales, I take 2030.7.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 55,
+   "posNextCatalystPct": 26,
+   "posApprovalPct": 22,
+   "posBaseRatePct": 48,
+   "posRationale": "Base rate for a cancer drug in Phase 3 about 48%, set by use and weighted by the sales above. First-line biliary against durvalumab (22%): the TIGIT arm must beat a PD-L1 drug, as in lung; single-arm survival of 16.8 months against under 13 historically, from one cohort, is the only support. Liver against atezolizumab with bevacizumab (15%, level with lung): the comparator already holds a PD-L1 drug, there are no rilvegostomig liver data, and tiragolumab failed in first-line liver cancer (IMbrave152). Gastric (30%): in Gastric01 the regimen with trastuzumab deruxtecan is tested against trastuzumab, chemotherapy and pembrolizumab, so the conjugate carries much of the effect, but the FDA must also see what rilvegostomig contributes (an arm with trastuzumab, chemotherapy and rilvegostomig helps), and CLARITY-Gastric02 tests the conjugate with and without rilvegostomig, where domvanalimab failed in STAR-221. Endometrial and bladder (25%): rilvegostomig is set against pembrolizumab with the same conjugate, or its contribution is tested directly. Weighted: (0.6 x 22 + 0.4 x 15 + 0.3 x 30 + 0.2 x 25) / 1.5 = 22%. Next decisive event: the first of these Phase 3 readouts (DESTINY-BTC01 or DESTINY-Endometrial01, about 2028 to 2029), 26%; approval about 85% after a positive one. Peers as for the lung line: below AGEN (30%) and IMCR (32%) for the same reason. Milestones: $55M of the undisclosed sales-threshold milestones, weighted at 22%.",
+   "keyTrial": "ARTEMIDE-Biliary02 (NCT07221253): rilvegostomig against durvalumab, each with gemcitabine and cisplatin, first-line advanced biliary cancer, 1,100 patients, primary endpoint overall survival. ARTEMIDE-HCC01 (NCT06921785): rilvegostomig with bevacizumab, with or without tremelimumab, against atezolizumab with bevacizumab, 1,220, overall survival. ARTEMIDE-Gastric01 (NCT06764875), CLARITY-Gastric02 (NCT07431281), DESTINY-BTC01 (NCT06467357), DESTINY-Endometrial01 (NCT06989112) and TROPION-Urothelial04 (NCT07720284) test it with AstraZeneca's conjugates.",
+   "efficacy": "GEMINI-Hepatobiliary (Phase 2, first-line biliary with gemcitabine and cisplatin): median overall survival 16.8 months against under 13 months in historical trials (ASCO 2026; patient count not given; the release itself says randomized data are needed). No data in liver, gastric, endometrial or bladder cancer were found. In I-SPY2.2 (early breast cancer, with trastuzumab deruxtecan) modelled complete pathological response was 54% in immune-positive tumours.",
+   "safety": "As in the adjuvant biliary line. With trastuzumab deruxtecan, interstitial lung disease in 13 of 105 patients (12.4%; one Grade 3) in I-SPY2.2, where enrolment was paused twice for Grade 2 or worse lung disease.",
+   "evidenceGaps": "No randomized data in any of these uses; GEMINI-Hepatobiliary patient numbers and control; how the FDA will judge rilvegostomig's contribution within conjugate regimens; patient counts outside biliary cancer.",
+   "nextCatalyst": "The first Phase 3 readouts, DESTINY-BTC01 and DESTINY-Endometrial01, about 2028 to 2029 on registry dates; before them, GEMINI-Hepatobiliary Phase 2b data in H2 2027 (AstraZeneca guidance; single arm, no control).",
+   "competition": "Durvalumab (Imfinzi, AstraZeneca's own) and pembrolizumab with chemotherapy in biliary cancer; atezolizumab with bevacizumab and durvalumab with tremelimumab in liver cancer; trastuzumab, chemotherapy and pembrolizumab, nivolumab with chemotherapy and zolbetuximab in gastric cancer; pembrolizumab-based regimens in endometrial and bladder cancer. The other TIGIT programmes in these cancers have all stopped (tiragolumab in liver cancer; domvanalimab in gastric cancer).",
+   "categoryName": "Gastrointestinal and other solid tumours",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Durvalumab, pembrolizumab, atezolizumab with bevacizumab, nivolumab, zolbetuximab, trastuzumab deruxtecan, datopotamab deruxtecan; stopped TIGIT drugs tiragolumab and domvanalimab.",
+   "risks": [
+    "The TIGIT arm adds nothing against durvalumab, atezolizumab or pembrolizumab",
+    "In conjugate regimens the FDA credits the conjugate and asks what rilvegostomig contributes",
+    "AstraZeneca narrows the programme after early failures, and the milestones tied to sales thresholds are never reached"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07221253 (ARTEMIDE-Biliary02)",
+     "date": "2026.11.01",
+     "url": "https://clinicaltrials.gov/study/NCT07221253"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06467357 (DESTINY-BTC01)",
+     "date": "2026.11.01",
+     "url": "https://clinicaltrials.gov/study/NCT06467357"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06764875 (ARTEMIDE-Gastric01)",
+     "date": "2026.10.01",
+     "url": "https://clinicaltrials.gov/study/NCT06764875"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07431281 (CLARITY-Gastric02)",
+     "date": "2026.11.01",
+     "url": "https://clinicaltrials.gov/study/NCT07431281"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06921785 (ARTEMIDE-HCC01)",
+     "date": "2026.10.01",
+     "url": "https://clinicaltrials.gov/study/NCT06921785"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06989112 (DESTINY-Endometrial01)",
+     "date": "2026.11.01",
+     "url": "https://clinicaltrials.gov/study/NCT06989112"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07720284 (TROPION-Urothelial04)",
+     "date": "2026.07.01",
+     "url": "https://clinicaltrials.gov/study/NCT07720284"
+    },
+    {
+     "name": "Compugen Q2 2026 results (6-K Exhibit 99.1; GEMINI-Hepatobiliary survival)",
+     "date": "2026.08.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326003754/exhibit_99-1.htm"
+    },
+    {
+     "name": "I-SPY2.2: rilvegostomig with trastuzumab deruxtecan in early breast cancer, JAMA Oncol",
+     "date": "2026.10.22",
+     "url": "https://doi.org/10.1001/jamaoncol.2026.4258"
+    },
+    {
+     "name": "OncLive: STAR-221 discontinued for futility",
+     "date": "2025.12.12",
+     "url": "https://www.onclive.com/view/phase-3-star-221-study-of-first-line-domvanalimab-zimberelimab-plus-chemo-in-upper-gi-cancers-to-be-discontinued"
+    },
+    {
+     "name": "Pharmaceutical Technology: GlobalData net present value model for rilvegostomig (secondary)",
+     "date": "2024.12.15",
+     "url": "https://www.pharmaceutical-technology.com/data-insights/rilvegostomig-astrazeneca-net-present-value-3/"
+    },
+    {
+     "name": "Q4 2025 earnings call transcript (Motley Fool; secondary source; AstraZeneca peak estimate as relayed)",
+     "date": "2026.03.02",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/03/02/compugen-cgen-q4-2025-earnings-call-transcript"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Compugen Q3 2026 results (6-K Exhibit 99.1)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326005086/exhibit_99-1.htm"
+  },
+  {
+   "name": "Compugen Q2 2026 results (6-K Exhibit 99.1)",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326003754/exhibit_99-1.htm"
+  },
+  {
+   "name": "Compugen unaudited interim financial statements at 30 Jun 2026 (6-K Exhibit 99.2)",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326003754/exhibit_99-2.htm"
+  },
+  {
+   "name": "Compugen MD&A for the six months to 30 Jun 2026 (6-K Exhibit 99.3)",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326003754/exhibit_99-3.htm"
+  },
+  {
+   "name": "Compugen Q1 2026 results (6-K Exhibit 99.1)",
+   "date": "2026.05.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326002750/exhibit_99-1.htm"
+  },
+  {
+   "name": "Compugen Q4 and full-year 2025 results (6-K Exhibit 99.1)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326000661/exhibit_99-1.htm"
+  },
+  {
+   "name": "Compugen Form 20-F for 2025",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326000663/zk2634416.htm"
+  },
+  {
+   "name": "Compugen notice and proxy statement for the 10 Sep 2026 meeting (6-K Exhibit 99.1; share, option and unit counts at 30 Jul 2026)",
+   "date": "2026.08.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326003756/exhibit_99-1.htm"
+  },
+  {
+   "name": "Compugen Form F-3 shelf with $100M at-the-market prospectus",
+   "date": "2026.05.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326002774/zk2635350.htm"
+  },
+  {
+   "name": "Compugen release: royalty monetization with AstraZeneca for up to $90M (6-K Exhibit 99.1)",
+   "date": "2025.12.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891325004077/exhibit_99-1.htm"
+  },
+  {
+   "name": "Compugen release: leadership transition and runway at the time",
+   "date": "2025.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891325001731/exhibit_99-1.htm"
+  },
+  {
+   "name": "Compugen Q2 2025 results (6-K Exhibit 99.1; first MAIA patient, original readout guidance)",
+   "date": "2025.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891325002650/exhibit_99-1.htm"
+  },
+  {
+   "name": "Compugen Q3 2025 results (MAIA timing moved to Q1 2027; ESMO 2025 pooled COM701 analysis)",
+   "date": "2025.11.10",
+   "url": "https://ir.cgen.com/investors-and-media/press-releases/news-details/2025/Compugen-Reports-Third-Quarter-2025-Results/default.aspx"
+  },
+  {
+   "name": "SEC EDGAR filing list for Compugen (read 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://data.sec.gov/submissions/CIK0001119774.json"
+  },
+  {
+   "name": "Q4 2025 earnings call transcript (Motley Fool; secondary source)",
+   "date": "2026.03.02",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/03/02/compugen-cgen-q4-2025-earnings-call-transcript"
+  },
+  {
+   "name": "Q3 2026 earnings call transcript (Motley Fool via Webull; secondary source)",
+   "date": "2026.11.09",
+   "url": "https://www.webull.com/news/15894929813128192"
+  },
+  {
+   "name": "Compugen pipeline page (read 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://cgen.com/our-science/pipeline/default.aspx"
+  },
+  {
+   "name": "AstraZeneca clinical trials appendix, Q3 2026 results (as of 30 Oct 2026)",
+   "date": "2026.10.30",
+   "url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06888921 (MAIA-ovarian, COM701)",
+   "date": "2026.09.01",
+   "url": "https://clinicaltrials.gov/study/NCT06888921"
+  },
+  {
+   "name": "MAIA-ovarian trial-in-progress poster, ESMO Gynaecological Cancers 2026",
+   "date": "2026.06.10",
+   "url": "https://s21.q4cdn.com/174215863/files/doc_news/2026/Jun/MAIA-TiP_ESMO-Gyn_final-for-printing_10Jun2026.pdf"
+  },
+  {
+   "name": "Compugen release: COM701, COM902 and pembrolizumab in platinum-resistant ovarian cancer (SITC 2024)",
+   "date": "2024.11.05",
+   "url": "https://ir.cgen.com/investors-and-media/press-releases/news-details/2024/Compugen-to-Present-Anti-Tumor-Activity-and-Safety-Data-of-COM701-COM902-and-Pembrolizumab-Combination-in-Patients-with-Platinum-Resistant-Ovarian-Cancer-at-SITC-2024/default.aspx"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06759649 (GS-0321 Phase 1)",
+   "date": "2025.09.01",
+   "url": "https://clinicaltrials.gov/study/NCT06759649"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06109779 (ARTEMIDE-Biliary01)",
+   "date": "2026.10.01",
+   "url": "https://clinicaltrials.gov/study/NCT06109779"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06868277 (ARTEMIDE-Lung04)",
+   "date": "2026.12.01",
+   "url": "https://clinicaltrials.gov/study/NCT06868277"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06564844 (TROPION-Lung12)",
+   "date": "2026.09.01",
+   "url": "https://clinicaltrials.gov/study/NCT06564844"
+  },
+  {
+   "name": "OncLive: rilvegostomig in checkpoint-naive NSCLC (WCLC 2024; secondary)",
+   "date": "2024.09.10",
+   "url": "https://onclive.com/view/rilvegostomig-elicits-responses-in-cpi-naive-nsclc-irrespective-of-pd-l1-tps-status"
+  },
+  {
+   "name": "Rohrberg et al., rilvegostomig in checkpoint-experienced NSCLC (ARTEMIDE-01 Parts A and B), Clin Cancer Res",
+   "date": "2026.10.15",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-26-0333"
+  },
+  {
+   "name": "I-SPY2.2: rilvegostomig with trastuzumab deruxtecan in early breast cancer, JAMA Oncol",
+   "date": "2026.10.22",
+   "url": "https://doi.org/10.1001/jamaoncol.2026.4258"
+  },
+  {
+   "name": "ASCO Post: ivonescimab improves overall survival against pembrolizumab (HARMONi-2)",
+   "date": "2026.09.15",
+   "url": "https://ascopost.com/news/september-2026/ivonescimab-significantly-improves-overall-survival-vs-pembrolizumab-in-pd-l1-positive-advanced-nsclc/"
+  },
+  {
+   "name": "Roche release: SKYSCRAPER-01 final overall survival analysis",
+   "date": "2024.11.26",
+   "url": "https://www.roche.com/media/releases/med-cor-2024-11-26"
+  },
+  {
+   "name": "Merck release: update on KeyVibe and KeyForm programmes (vibostolimab discontinued)",
+   "date": "2024.12.16",
+   "url": "https://www.merck.com/news/merck-provides-update-on-keyvibe-and-keyform-clinical-development-programs-evaluating-investigational-vibostolimab-and-favezelimab-fixed-dose-combinations-with-pembrolizumab/"
+  },
+  {
+   "name": "OncLive: STAR-221 discontinued for futility",
+   "date": "2025.12.12",
+   "url": "https://www.onclive.com/view/phase-3-star-221-study-of-first-line-domvanalimab-zimberelimab-plus-chemo-in-upper-gi-cancers-to-be-discontinued"
+  },
+  {
+   "name": "BioSpace: Gilead and Arcus stop STAR-121 and EDGE-Lung",
+   "date": "2026.04.21",
+   "url": "https://www.biospace.com/drug-development/gilead-arcus-tumble-again-in-tigit-triggering-2-trial-culls"
+  },
+  {
+   "name": "Targeted Oncology: belrestotug programme terminated",
+   "date": "2025.05.15",
+   "url": "https://www.targetedonc.com/view/belrestotug-program-terminated-after-mixed-phase-2-results-in-nsclc"
+  },
+  {
+   "name": "BeiGene release: ociperlimab programme ended after AdvanTIG-302 futility analysis",
+   "date": "2025.04.03",
+   "url": "https://www.businesswire.com/news/home/20250403796676/en"
+  },
+  {
+   "name": "Oh et al., TOPAZ-1 updated overall survival, Lancet Gastroenterol Hepatol",
+   "date": "2024.05.29",
+   "url": "https://doi.org/10.1016/S2468-1253(24)00095-5"
+  },
+  {
+   "name": "American Cancer Society: key statistics for gallbladder cancer (2026 estimates)",
+   "date": "2025.05.16",
+   "url": "https://www.cancer.org/cancer/types/gallbladder-cancer/about/key-statistics"
+  },
+  {
+   "name": "American Cancer Society: key statistics for ovarian cancer (2026 estimates)",
+   "date": "2026.01.01",
+   "url": "https://www.cancer.org/cancer/types/ovarian-cancer/about/key-statistics"
+  },
+  {
+   "name": "National Cancer Center Japan: short-term cancer projections (ganjoho)",
+   "date": "2025.12.24",
+   "url": "https://ganjoho.jp/reg_stat/statistics/stat/short_pred_en.html"
+  },
+  {
+   "name": "Mirza et al., niraparib maintenance in recurrent ovarian cancer (NOVA), NEJM",
+   "date": "2016.10.07",
+   "url": "https://doi.org/10.1056/NEJMoa1611310"
+  },
+  {
+   "name": "Pujade-Lauraine et al., olaparib maintenance (SOLO2), Lancet Oncol",
+   "date": "2017.07.25",
+   "url": "https://doi.org/10.1016/S1470-2045(17)30469-2"
+  },
+  {
+   "name": "Coleman et al., rucaparib maintenance (ARIEL3), Lancet",
+   "date": "2017.09.12",
+   "url": "https://doi.org/10.1016/S0140-6736(17)32440-6"
+  },
+  {
+   "name": "Clovis Oncology 10-K for 2021 (Rubraca sales and going-concern note)",
+   "date": "2022.02.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466301/000155837022001810/clvs-20211231x10k.htm"
+  },
+  {
+   "name": "AstraZeneca FY 2024 results (6-K; Imfinzi and Lynparza revenue)",
+   "date": "2025.02.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495425001189/a1107w.htm"
+  },
+  {
+   "name": "Royalty Pharma 10-Q for Q2 2026 (cliramitug royalty purchase)",
+   "date": "2026.08.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000015/rprx-20260630.htm"
+  },
+  {
+   "name": "Globes: Compugen sells part of its rilvegostomig royalty",
+   "date": "2025.12.17",
+   "url": "https://en.globes.co.il/en/article-1001529468"
+  },
+  {
+   "name": "KFF: key facts about Medicare drug price negotiation",
+   "date": "2026.03.01",
+   "url": "https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/"
+  },
+  {
+   "name": "White House fact sheet: most-favoured-nation pricing agreement with AstraZeneca",
+   "date": "2025.10.10",
+   "url": "https://www.whitehouse.gov/fact-sheets/2025/10/fact-sheet-president-donald-j-trump-announces-second-deal-to-bring-most-favored-nation-pricing-to-american-patients"
+  },
+  {
+   "name": "Google Patents: US 10,227,408 (anti-PVRIG antibodies; adjusted expiry 9 Aug 2036)",
+   "date": "2019.03.12",
+   "url": "https://patents.google.com/patent/US10227408B2/en"
+  },
+  {
+   "name": "Compugen expands patent portfolio for COM902 (US 10,751,415)",
+   "date": "2020.08.28",
+   "url": "https://www.prnewswire.com/il/news-releases/compugen-expands-patent-portfolio-for-tigit-inhibitor-com902-with-new-us-composition-of-matter-patent-301120274.html"
+  },
+  {
+   "name": "Analyst forecast and ratings (stockanalysis.com, S&P Global data; read 14 Dec 2026)",
+   "date": "2026.11.12",
+   "url": "https://stockanalysis.com/stocks/cgen/forecast/"
+  },
+  {
+   "name": "Fierce Biotech: GSK drops its CD226-axis programmes, including the anti-PVRIG antibody GSK4381562 (Q3 2025; secondary)",
+   "date": "2025.10.01",
+   "url": "https://www.fiercebiotech.com/biotech/gsk-abandons-hopes-cd226-cancer-therapies-dropping-remaining-phase-2-assets"
+  },
+  {
+   "name": "Compugen Form 20-F for 2025, commitments note (R14): cell-line licence royalty of 1% on products made with the licensed cell line; Israel Innovation Authority",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326000663/R14.htm"
+  },
+  {
+   "name": "Compugen Form 20-F for 2025, licence note (R7): AstraZeneca milestones received and remaining, the December 2025 amendment",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326000663/R7.htm"
+  },
+  {
+   "name": "American Cancer Society: key statistics for lung cancer (2026 estimates; read by the commercial checker)",
+   "date": "2026.01.13",
+   "url": "https://www.cancer.org/cancer/types/lung-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05775159 (GEMINI-Hepatobiliary; non-randomized)",
+   "date": "2026.08",
+   "url": "https://clinicaltrials.gov/study/NCT05775159"
+  },
+  {
+   "name": "SEC EDGAR filing list for Compugen (browse view, read 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001119774&type=&dateb=&owner=include&count=20"
+  }
+ ],
+ "researchNotes": "Researched on 14 Dec 2026 at the owner's request from three fact files (finances; drugs, trials and patents; market and competitors) compiled that day from Compugen's 20-F and 6-Ks, AstraZeneca's Q3 2026 clinical trials appendix, ClinicalTrials.gov, PubMed and trade press. Call transcripts are secondary sources and are marked so in the source list. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): adjuvant biliary $19.1M (42%), first-line lung $10.9M (24%), other uses $16.0M (35%); drugs $45.9M, of which $19.9M is milestones and $26.0M royalties; plus cash $117.5M = equity $163.4M; $1.69 per diluted share (96.77M), -25% against $2.25. After costs $0.66 (-71%): present value of the spending about $136M over 4.30 years to 2031.2, and a $60M raise counted at the model value of $1.69 (35.5M new shares); before any share sale the equity less the spending is $27M, $0.28 a share. Stress test $1.45 (-35.5%; no line dropped, no development taken off, drugs $22.9M); stress test after costs $0.49 (-78%). At the 14 Dec 2026 close of $2.085 the four gaps are -19%, -68%, -30% and -77%. Sensitivities (the three rilvegostomig lines moved together unless stated): the model value equals $2.25 at total rilvegostomig peak sales of about $11.4B (3.1 times the $3.7B modelled) and the value after costs equals it at about $30.8B; at $2.085 the figures are about $9.2B and $27.9B. The mean analyst target of $4.80 would need about $46.5B (12.6 times) on these royalty and odds inputs, so the targets must rest on a higher royalty, higher odds or a lower discount rate, not on sales. Adjuvant biliary peak sales alone at which the model value equals the price: about $3.5B ($2.6B at $2.085); at which the value after costs does: about $11.2B ($10.0B). All peaks halved: $1.55; AstraZeneca's relayed more than $5B (1.35 times mine): $1.78 ($0.74 after costs); doubled: $1.96. Adjuvant biliary peak $300M: $1.67, $480M: $1.70, $500M: $1.71, $800M: $1.76; lung $0.9B: $1.65, $2.1B: $1.70, $3.5B: $1.76; other uses $0.8B: $1.63, $3.0B: $1.80. Approval 10 points higher on every line: $1.89 ($0.83 after costs); 10 points lower: $1.48 ($0.49); the first draft's odds (40, 20, 25) with the other final inputs: $1.78 ($0.73); every approval certain: $3.28 ($1.95 after costs; stress test $2.24 and $1.14). Launch a year later on every line: $1.61 ($0.60); adjuvant biliary launch 2030.2: $1.66. Royalty ending 2035.6 (two years shorter): $1.63; 2039.2: $1.73; 2041.0: $1.76. Royalty kept 1.0%: $1.55 ($0.55 after costs); 2.5%: $1.76 ($0.72); 2.75%: $1.79 ($0.74); 3.0%: $1.82 ($0.77); 4.0%: $1.96 ($0.89); the model value equals the price at about 6.2% (5.0% at $2.085). Milestones at zero: $1.48; royalties at zero (milestones only): $1.42. Each line at zero: adjuvant biliary $1.49, lung $1.58, other uses $1.52. ARTEMIDE-Biliary01 positive (that line's approval to 88%): $1.99 ($0.91 after costs); failed (that line at zero): $1.49 ($0.50), before any read-across to the other lines. Spending without stock compensation ($39M a year): $0.69 after costs; $45M a year: $0.53. No raise: $0.28 (stress test after costs $0.04); raise $100M: $0.82. Basic shares in place of diluted: $1.72. Cash less the about $8M spent since 30 Sep 2026: $1.61 ($0.59). Why three rilvegostomig lines: the uses differ in trial plan, timing and odds. Only in adjuvant biliary cancer is the comparator free of a PD-1 drug, so the PD-1 arm alone can win; in lung, first-line biliary, liver, endometrial and part of gastric cancer the TIGIT arm must add to a PD-1 or PD-L1 drug, where the class has failed. No patient is counted twice: patients who recur after adjuvant rilvegostomig are taken out of the first-line biliary count (about 10%), the PD-L1-high and PD-L1-positive lung trials are counted once over the PD-L1-positive population, and TROPION-Lung12 (adjuvant lung, 25 patients) is not counted. No risk is counted twice: the TIGIT failures are in the odds of the lung and other-uses lines; ivonescimab, the other PD-1 x VEGF bispecifics and pembrolizumab biosimilars are in the lung share and price, not the odds. None of the lines is negative, so the test of value with approval certain does not arise; with every approval certain the drugs are worth $200M. COM701 (anti-PVRIG, wholly owned) has no line: the facts give no basis for timing after MAIA-ovarian (no FDA interaction disclosed, a registration path the company says depends on the totality of the data, a 62-patient Phase 1/2 that is unlikely to be enough alone), and no count of the patients in the MAIA setting was found. Its cost is in the spending and its readout is a catalyst without a line. For reference, my rough build: US ovarian cancers 21,010 a year; about 5,500 women a year reach maintenance after a response to second- or third-line platinum, most after a PARP inhibitor or bevacizumab (my estimate, no published figure); 20% share, about 0.6 years on treatment and about $150,000 a year = about $0.10B, plus about $0.025B outside the US = about $125M; Rubraca, a PARP inhibitor sold by a small company in this and other ovarian uses, sold $95M to $165M a year in 2018 to 2021. Partnered at a 12% net royalty with 10% odds of approval and a 2032.5 launch, such a line adds about $3M ($0.03 a share); run by Compugen through a registrational trial of about $120M at a 45% margin, it subtracts about $30M (model value $1.37). I assume a positive result would be partnered. Rivals in the same setting: four antibody-drug conjugate maintenance Phase 3s (AbbVie's GLORIOSA, reading out about April 2027; Merck, Genmab and Daiichi Sankyo, 2028 to 2029); GSK dropped its anti-PVRIG antibody in 2025, leaving COM701 the only one found at a major sponsor. Genmab's Rina-S in this tracker is valued in platinum-resistant disease, a different group of patients; its maintenance trial is not modelled there. GS-0321 (anti-IL-18 binding protein, Gilead) has no line and nothing is counted: Phase 1 (NCT06759649, 200 planned, primary completion 22 Nov 2027), no data disclosed, disclosure needs Gilead's approval, and none of the up to about $758M of milestones has an amount or a date. Gilead paid $90M gross; Compugen runs and pays for the Phase 1 (the $28.0M of deferred revenue is the unspent part), then hands it to Gilead. The Israel Innovation Authority exempted IL-18 binding protein income from its royalty. Rival approaches to freeing IL-18 have stalled (Simcha's ST-067 trials suspended or of unknown status; Bright Peak's BPT567 Phase 1 terminated). COM902 (anti-TIGIT antibody, Phase 1 complete, best response stable disease) has no new trials planned and is held for partnering: no value. UnigenX (tumour antigens for T-cell engagers, 5 Oct 2026) and other discovery programmes: no value, cost in the spending. Conflicts and gaps: the share count at 30 Sep 2026 is not stated (I take at least 94.77M from the Q3 weighted average); the analyst mean is $4.80 on one page and $4.60 from the five named targets; ARTEMIDE-Biliary01's H2 2027 guidance against the registry's January 2029 primary completion is unexplained (H2 2027 may be the event-driven primary analysis or an interim; neither source says which); TROPION-Lung12 enrolled 25 patients with no reason given (the company's count of 12 Phase 3s matches the registry's 13 less this one, my inference); MAIA-ovarian enrolment is 60 on the registry and 62 per the company (I use 62) and its dose was not found; ARTEMIDE-01 survival figures were not found; the royalty rates, tiers, term and milestone split are redacted; AstraZeneca's more than $5B is known only as relayed by Compugen's chief executive; whether the 1% cell-line royalty applies to rilvegostomig is not stated in so many words, but it is charged on products made with Compugen's licensed cell line and AstraZeneca built and makes rilvegostomig, so nothing is deducted for it; the EPO appeal on the anti-PVRIG patent EP 3 258 951 was heard in May 2026 and a B2 publication of July 2026 suggests the patent was kept in amended form (decision not found). Rival records in the tracker: the lung patient counts are not taken from the Summit (SMMT) record, whose 125,000 treated US patients that record flags as possibly high; they are rebuilt from the American Cancer Society total (about 45,000 US and 75,000 elsewhere, an estimate), at a winner's share of 22% and 12%. I use a lower US price ($130,000 a course against its $160,000), a cautious assumption given AstraZeneca's most-favoured-nation commitment for new medicines. The two PD-1 x VEGF bispecifics in Phase 3 and pembrolizumab biosimilars from about 2028 also come from that record and were not checked for this one. Two facts in the lung text, HARMONi-3's squamous PFS result of 30 Nov 2026 and the FDA's rejection of the EGFR-mutant ivonescimab filing on 13 Nov 2026, come from that record, not from my fact files. The Arcus (RCUS) record's account of domvanalimab (every Phase 3 stopped) agrees with the fact files. Cash is the 30 Sep 2026 figure; about $8M will have been spent by the 11 Dec 2026 price date, which the model does not deduct (the same treatment as the other records). Interest income is not counted. The share price moves of 2026 were not explained by any source beyond results days (2 Mar +24%, 9 Nov +9%) and a 7 Jan rise of 11% on the day of an analyst initiation reported in a search summary (unverified). The tracker's first-pass row for Compugen is a quick single pass; its inputs were not used. Second check, 14 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a reviewer then decided on their proposals. Changes: adjuvant biliary approval odds cut from 40% to 35% and the readout from 45% to 40% (in its catalyst too), because rilvegostomig has no randomized data in any cancer, the PD-(L)1 effect in advanced biliary cancer is modest and the endpoint is recurrence-free survival with survival immature, and the nearest peer, IDYA's adjuvant darovasertib, is at 35% with a randomized result for its own drug; the BLA-acceptance catalyst from 41% to 37% to match; first-line lung approval odds cut from 20% to 15% and the first readout from 24% to 18%, because five TIGIT antibodies failed against a PD-1 drug in this comparison and AstraZeneca's other bispecific was dropped from its lung Phase 3, with peers that must beat a standard without controlled data at 8% to 15%; lung peak sales cut from $2.1B to $1.8B, because the draft took the Summit record's 125,000 treated US patients, which that record flags as possibly high, without removing driver mutations (about 45,000 US and 75,000 elsewhere, at a winner's share of 22% and 12%); lung launch moved from 2031.0 to 2031.5, because the draft's mid-2029 analysis had no source and was earlier than every registry primary completion; other-uses approval odds cut from 25% to 22% and the next event from 29% to 26%, with the liver part from 22% to 15% (level with lung) and first-line biliary from 25% to 22%; other-uses launch from 2030.5 to 2030.7, from sales-weighted registry completions plus about a year. The royalty kept stays at 2.0%, for a new reason: the cell-line deduction is dropped and the tier wording points to lower rates on the first sales. Corrected: the 1% cell-line royalty is charged on products made with Compugen's own licensed cell line and almost certainly does not apply to rilvegostomig, so every sentence that deducted it or said it may apply is gone; volrustomig's lung Phase 3 was discontinued for lack of efficacy, not stopped for efficacy; GEMINI-Hepatobiliary has no control arm, so its catalyst is now judged against the TOPAZ-1 benchmark of 12.9 months; every other TIGIT antibody that reached Phase 3 or late Phase 2 has failed, while two PD-L1 x TIGIT bispecifics are earlier; the two PD-1 x VEGF bispecifics in Phase 3 and pembrolizumab biosimilars from 2028 are attributed to this tracker's Summit record, unverified; ACTICCA-1's figures are disease-free survival from a secondary source; the H2 2027 biliary analysis may be the primary analysis or an interim, and neither source says which; the 24% rise of 2 Mar 2026 and the 11% rise of 7 Jan 2026 are coincidences of dates, not explained moves; AstraZeneca dates only some of the other-uses trials; the other-uses next catalyst now leads with the Phase 3 readouts; the US price for biliary cancer is an assumption, not an effect of the most-favoured-nation commitment; total peak sales if every use were approved are $3.7B, not $4.0B. Grades and read: both checkers and the reviewer kept Short-lived for the long-term assets (the anchor mostly belongs to a partner; Unproven would also fit the evidence, and the lower grade stands), Early signal for the pipeline (no randomized data, the TIGIT mechanism unvalidated, no FDA agreement on the design disclosed) and Not cheap on closer look, since the price is above the model value at every royalty rate up to about 6.2%, with every lung and other-use peak at the top of the reviewer's ranges, and after a positive biliary result. The first draft gave $1.82 a share (-19%), $0.77 after costs, $1.52 in the stress test and $0.54 after costs; the final inputs give $1.69 (-25%), $0.66, $1.45 and $0.49. Not taken: a royalty kept of 2.75% (commercial checker, medium confidence), because no opened source gives the rate and the 20-F's change of wording points to lower rates on the first tiers of sales, where the likeliest win would sit; a change that raises the value needs a source for the figure itself ($1.79); adjuvant biliary peak sales of $500M (low to medium confidence on a change that raises the value; the reviewer's own figure is about $480M) ($1.71); both together give $1.81 and $0.77 after costs. New since the draft: nothing; the SEC's filing list shows no filing after the 6-K of 9 Nov 2026, and the shares closed at $2.085 on 14 Dec 2026. Checked again when the changes were applied: cash of $117,528 thousand at 30 Sep 2026 (7,061 + 95,194 + 15,273), weighted shares of 94,768,232, the runway into 2029, results of ARTEMIDE-Biliary01 in H2 2027, 12 Phase 3 trials and up to $195M of milestones (Q3 2026 release); the cell-line clause, 1% on products made with the company's cell line, creditable against the annual fee, with a buy-out, and no product named (20-F commitments note); the royalty wording in the 20-F, mid-single-digit tiered before the sale and tiered up to mid-single digit after it with the majority kept, the contract manufacturers for COM701, COM902 and GS-0321 only, and the 20-F's description of the first-quarter 2027 MAIA-ovarian readout as an interim analysis (added to that catalyst); $30.5M received of up to $200M for the first product, $25M added on the first BLA acceptance and $65M for part of the royalty (20-F licence note), and that the $195M includes the $25M (release of 17 Dec 2025); ARTEMIDE-Biliary01 on the registry (760 actual, active and not recruiting, recurrence-free survival, primary completion 2 Jan 2029, no treatment length given) and the two earliest lung primary completions (28 Dec 2029 and 17 Jan 2030); and the SEC's filing list for Compugen. Not re-checked: the royalty rates, tiers and term and the split and triggers of the remaining $170M of milestones (redacted; the amendment was not among the files listed); whether AstraZeneca uses any cell line licensed to Compugen (not stated; the reading rests on the clause's wording and on who makes the drug); the share count at 30 Sep 2026 and any at-the-market sales in the third quarter; whether the H2 2027 biliary analysis is the primary analysis or an interim; treatment length in ARTEMIDE-Biliary01; the lung patient counts (arithmetic from the American Cancer Society total, which was not opened at this stage); net prices of checkpoint antibodies; European biliary counts and the Japanese resection rate; AstraZeneca's clinical trials appendix (a PDF, not opened; its dates are as Compugen's release and the fact files give them); the ACTICCA-1, ARTEMIDE-01 and IMbrave152 secondary sources; AstraZeneca's own patents on rilvegostomig; the two facts taken from the Summit record. The 20-F was read through a page reader in parts, not whole; a release issued without a 6-K since 9 Nov 2026 cannot be fully ruled out.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $2.25 the market value is $213M and cash is $117.5M, so the market pays about $96M for the drugs. The model puts Compugen's royalty and milestones on rilvegostomig at $45.9M (adjuvant biliary $19.1M, first-line lung $10.9M, other uses $16.0M) and gives nothing for COM701, GS-0321 or the platform: $163M of equity, $1.69 per diluted share, -25% against the price (the price is 33% above the model value), before about $40M a year of research and overhead that the model does not charge. The shares are 31% below the 52-week high of $3.24 and 57% above the low of $1.43; they rose 24% on 2 Mar 2026, the day of the 2025 results and of the call on which AstraZeneca's peak-sales estimate was relayed; no source says what moved them. The price appears to assume a higher royalty or higher odds than the filings and the class record support, or some value for COM701 and GS-0321.",
+  "marketFears": [
+   "TIGIT has failed at Roche, Merck, GSK and iTeos, BeiGene and Arcus and Gilead, and rilvegostomig may be next",
+   "The royalty is small after the December 2025 sale, and its rates, tiers and term are not disclosed",
+   "COM701 showed small responses in earlier trials and may not separate from placebo in MAIA-ovarian",
+   "GS-0321 has no disclosed data or milestone schedule, and Gilead controls both",
+   "About $40M a year of research and overhead with no income until a rilvegostomig approval, and a raise once cash runs out in 2029"
+  ],
+  "closesGap": [
+   {
+    "event": "FY2026 results and 20-F: cash, runway, plans for COM701 (estimated)",
+    "date": "2027-03-05"
+   },
+   {
+    "event": "MAIA-ovarian results for COM701 against placebo (guided by end of Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "COM701 partnering decision after MAIA (my estimate)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "ARTEMIDE-Biliary01 high-level results, the first rilvegostomig Phase 3 (guided H2 2027)",
+    "date": "2027-10-31"
+   },
+   {
+    "event": "GEMINI-Hepatobiliary Phase 2b data (AstraZeneca guidance, H2 2027)",
+    "date": "2027-10-31"
+   },
+   {
+    "event": "First rilvegostomig BLA accepted: $25M plus the original milestone (estimated; only if Biliary01 is positive)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "ARTEMIDE-Biliary01 fails: the model value falls to $1.49 before any read-across, and a failure would weigh on the lung and other trials as well.",
+   "Rilvegostomig fails against pembrolizumab in lung cancer as five other TIGIT drugs did: the lung line ($10.9M) goes and AstraZeneca could narrow or end the programme (it may end the licence on notice).",
+   "The royalty kept on the first tiers of sales is lower than estimated: at 1.0% the model value is $1.55.",
+   "COM701 shows a modest effect and Compugen funds a registrational trial itself: on my rough build that use would be worth about -$30M, a model value of $1.37.",
+   "Cash runs out about the third quarter of 2029: a $60M raise at $2.25 would add about 26.7M shares (28% of the basic count), and more at a lower price; the tracker counts them at the model value of $1.69, about 35.5M shares.",
+   "Discovery spending rises with UnigenX before any royalty arrives."
+  ],
+  "financing": "Cash, deposits and marketable securities were $117.5M at 30 Sep 2026, with no debt. Q3 2026 costs were $10.7M, including $2.4M of GS-0321 work Gilead paid for in advance; cash fell by $7.8M to $10.7M a quarter in 2026 after interest income. The company guides cash into 2029, excluding further inflows. A $100M at-the-market programme through Leerink Partners has been available since June 2026 under a $400M shelf; there were no sales in the first half of 2026 (the third quarter is not disclosed), and $10.5M net was raised in 2025 at about $2.24 a share. On the costs assumed here ($40M a year, $39M of it in cash) the company needs about $60M more than it has to reach 2031.2; I assume $60M of new equity, about 26.7M shares at $2.25 (28% of the basic count), counted by the tracker at the model value of $1.69: about 35.5M shares, 37% of today's diluted count. Before any share sale the equity less the spending is about $27M, $0.28 a share; the printed $0.66 assumes the buyers of the new shares pay the model value (a larger raise lifts it, $0.82 at $100M, which is the limit of the convention). A positive ARTEMIDE-Biliary01 and the BLA acceptance milestone ($25M plus the original milestone) would cover more than half of the need on my assumption for the original milestone; a COM701 partner would remove its cost.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The market pays about $96M above cash; the model values the drugs at $45.9M (adjuvant biliary $19.1M, first-line lung $10.9M, other uses $16.0M), so equity is $163M and the price is 33% above the model value of $1.69 a share (a gap of -25%). After $40M a year of research and overhead to 2031.2 and a $60M raise the value is $0.66 (-71%; $0.28 before any share sale). The stress test gives $1.45 (-35.5%): all three lines are in Phase 3, so none is dropped and no development is taken off; the odds fall by a third and the royalties and milestones by a quarter, which takes the drugs from $45.9M to $22.9M, and cash is untouched, so $1.21 of the $1.45 is cash. Both together give $0.49 (-78%). The price is above all four readings. The price equals the model value only at about $11.4B of rilvegostomig peak sales across all uses, 3.1 times the $3.7B I estimate if every use were approved and above AstraZeneca's relayed figure of more than $5B, and the value after costs only at about $30.8B; with every rilvegostomig approval treated as certain the model value is $3.28 but the value after costs $1.95, still below the price. It stays above the model value at every royalty rate up to about 6.2%. A positive ARTEMIDE-Biliary01 (that line's approval to 88%) would lift the model value to about $1.99, still below the price; a failure would take it to $1.49. The shares are cheap on this model only with a higher royalty than the filings suggest, a TIGIT win in lung cancer, or value for COM701 or GS-0321 that the evidence does not yet support."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Royalty (about 2% of sales net, my estimate) and up to $195M of milestones on AstraZeneca's rilvegostomig (PD-1 x TIGIT bispecific), Phase 3",
+  "reason": "Compugen's main asset belongs mostly to AstraZeneca: it keeps tiered royalties of up to mid-single digits (about 2% net on my estimate) and milestones, the royalty term is undisclosed and the patent known to cover the TIGIT arm ends in 2037, and the drug has no controlled proof in a class whose other members have all failed. COM701 is wholly owned but rests on small single-arm responses before a 62-patient randomized readout, and GS-0321 is Gilead's, in Phase 1 with no data. Graded Short-lived because the anchor is a partner's drug in which Compugen's share is small and time-limited; on the evidence alone it would be Unproven. A positive biliary Phase 3 would not lift the grade by itself, since the royalty would still be small and end about 2037.",
+  "exclusivityThrough": "2037",
+  "threats": [
+   "Rilvegostomig fails against pembrolizumab in lung cancer, as every other TIGIT drug did",
+   "The royalty term ends with the 2037 patent and the rate kept is lower than estimated",
+   "AstraZeneca narrows or ends the programme after early failures (it may end the licence on notice)"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Short-lived by the odds checker and the review: the anchor mostly belongs to a partner, Compugen keeps about 2% of AstraZeneca's sales and the royalty probably ends about 2037. Unproven would also fit the evidence; when in doubt the lower grade stands. The reason is the draft's."
+ },
+ "spending": {
+  "date": "2026-12-14",
+  "checked": true,
+  "annualUSDm": 40,
+  "annualBasis": "The company gives no cost guidance, so this is built from the Q3 2026 release and the half-year MD&A's split of research by kind. General and administrative $2.28M and business development $0.15M in Q3 = about $9.7M a year, including about $0.7M of stock compensation. Research that belongs to no modelled drug, which is all of Compugen's research because AstraZeneca pays for every modelled line: preclinical and discovery work (Unigen, UnigenX, early targets) $7.8M in H1 2026 ($3.0M external, $4.8M personnel) = about $15.6M a year; COM701, which has no line: MAIA-ovarian external cost $2.9M in H1 = about $5.8M a year, held at about $6M a year to 2031 for the planned combination sub-studies or follow-on work (it would fall if MAIA fails and rise if Compugen ran a registrational trial alone); clinical personnel and other $1.4M in H1 = $2.8M a year; the triplet trial with COM902 ($1.0M in H1) ended in April 2026 and is left out; GS-0321's Phase 1, which Compugen must run although Gilead paid in advance: cost of revenues was $2.4M in Q3 and falls after the registry's November 2027 completion; on my estimate about $22M of cash cost remains against the $28.0M of deferred revenue (cost has run at about 80% of the revenue recognized in 2026), about $5M a year over the 4.3 years; and about $1M a year for the UnigenX expansion (my estimate). Total 9.7 + 15.6 + 6 + 2.8 + 5 + 1 = about $40M a year. Stock compensation, about $1.1M a year (H1 2026 $0.57M), is counted as expensed; without it the figure is $39M and the value after costs $0.69 instead of $0.66. The modelled lines carry no development cost, so the model charges $40M a year in all, against about $42.7M a year at the Q3 2026 rate (operating costs $8.3M plus cost of revenues $2.4M, times four); the gap of about $2.7M is the triplet trial that has ended and the GS-0321 work tapering after 2027. No pre-launch selling cost: Compugen sells nothing; AstraZeneca and Gilead would sell. Interest income (about $5M a year at the 2026 rate) is not counted, as in the other records.",
+  "untilYear": 2031.2,
+  "untilBasis": "The lead line, adjuvant biliary rilvegostomig, is modelled to launch at 2029.2, and the tracker charges corporate cost to two years after a first launch: 2031.2. On these inputs Compugen would still not cover its costs then: the royalty the model credits, weighted by the odds, is about $2M a year before tax in 2031 and about $14M at its 2036 peak, against $40M of spending, so the company would need milestones, partner payments or cuts to its research. Cost after 2031.2 is not charged, which is generous; the discovery research is a choice the company could cut.",
+  "raiseUSDm": 60,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to 2031.2 (4.45 years), my estimates: start with $117.5M (reported). Out: the spending without stock compensation, $39M a year, and capital spending of about $0.3M a year: about $107.7M at the end of 2026, $68.4M at the end of 2027 and $29.1M at the end of 2028; cash runs out about the third quarter of 2029, consistent with the company's into-2029 guidance; about -$10.2M at the end of 2029, -$49.5M at the end of 2030 and -$57.4M at 2031.2. The modelled lines need no development money from Compugen. In: no contracted inflow can be dated: the first BLA acceptance milestone ($25M plus the original milestone) depends on ARTEMIDE-Biliary01, and Gilead's milestones have no amounts or dates; interest income (about $5M a year now, falling as cash is spent) is left out, as in the Relay and IAM records. Shortfall about $57M, entered as $60M (rounded to $10M). At the $2.25 price that is about 26.7M new shares (28% of the basic count); the tracker counts the new shares at the model value of $1.69 a share, because that is below the price: about 35.5M new shares, 37% of today's diluted count. Before any share sale the equity less the spending is about $27M, $0.28 a share; the printed value after costs of $0.66 is higher because the buyers of the new shares are taken to pay the model value (a $100M raise would print $0.82, a limit of the convention the README names; the raise is not changed for it). A positive ARTEMIDE-Biliary01 and its BLA milestone would cover more than half of the need; the $100M at-the-market programme could supply it.",
+  "_checkNote": "The second check rebuilt the three figures and kept them: cash fell $28.1M in nine months of 2026, about $39M to $40M a year before interest, the runway statement implies no more than about $40M, and the schedule gives a shortfall of $57.4M at 2031.2, entered as $60M. Nothing is counted twice, because the rilvegostomig lines carry no development cost. The new shares are now counted at the model value of $1.69 (35.5M shares), and the basis gives the $0.28 a share before any share sale beside the printed $0.66."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-14",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "rilvegostomig-adjuvant-btc",
+  "drug": "rilvegostomig",
+  "indication": "Adjuvant treatment of resected biliary tract cancer, with chemotherapy",
+  "evidence": "No randomized rilvegostomig data in any cancer and none after resection of biliary cancer. The case rests on single-arm data: median overall survival of 16.8 months with chemotherapy in first-line advanced biliary cancer against under 13 months in historical trials (GEMINI-Hepatobiliary; patient count not given, and the release itself says randomized data are needed), and a 61.8% response rate (17 of 34 confirmed, 50%) in untreated PD-L1-high lung cancer. The PD-1 part is validated in advanced biliary cancer, where durvalumab and pembrolizumab added survival (hazard ratios 0.76 to 0.83).",
+  "vsStandard": "The comparator is placebo with chemotherapy (capecitabine, gemcitabine with cisplatin, or S-1); no immunotherapy is approved after resection. Chemotherapy's own adjuvant results are borderline: BILCAP's survival hazard ratio was 0.84 by intention to treat (not significant), and ACTICCA-1's gemcitabine with cisplatin gave median disease-free survival of 25.7 against 17.9 months (secondary source) with capecitabine (log-rank p=0.097). There are no rilvegostomig data in this setting to compare.",
+  "mechanism": "PD-1 blockade is validated in advanced biliary cancer; TIGIT blockade is not validated anywhere: five other TIGIT antibodies failed in Phase 3 or late Phase 2, and none showed that adding TIGIT improves on PD-1 alone.",
+  "path": "AstraZeneca and Compugen guide high-level results for H2 2027 (registry primary completion January 2029; the 2027 analysis may be the primary analysis or an interim, and neither source says which); a BLA would follow, and its acceptance pays Compugen $25M plus the original milestone. No FDA agreement on recurrence-free survival as the basis for approval, no designation and no filing date have been disclosed.",
+  "risk": "A miss on recurrence-free survival, or a positive interim with immature survival on which the FDA will not approve; a failure here would also weigh on the lung and other trials, where the TIGIT arm must add to a PD-1 drug.",
+  "provesIt": {
+   "event": "ARTEMIDE-Biliary01 high-level results (guided for H2 2027)",
+   "date": "2027-10-31"
+  },
+  "_checkNote": "Kept at Early signal by both checkers and the review: no randomized rilvegostomig data, the TIGIT mechanism not validated and no FDA agreement on the design disclosed. The path and evidence now say that the H2 2027 analysis may be the primary analysis or an interim and that the GEMINI release itself asks for randomized data; ACTICCA-1's figures are disease-free survival from a secondary source."
+ }
+}

@@ -1666,7 +1666,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/gern/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 46,
     "picked": false,
@@ -4041,7 +4041,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/mnpr/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 72,
     "picked": false,
@@ -4785,7 +4785,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/etra/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 15,
     "picked": false,
@@ -6911,7 +6911,7 @@ window.BT.value = {
      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326003756/exhibit_99-1.htm"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -7076,7 +7076,7 @@ window.BT.value = {
      "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526120690/achv-20251231.htm"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"

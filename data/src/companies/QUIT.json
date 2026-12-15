@@ -1,0 +1,951 @@
+{
+ "ticker": "QUIT",
+ "name": "Achieve Life Sciences, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Bothell, Washington",
+ "website": "https://achieverx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. The EDGAR filing list read on 14 Dec 2026 holds no 8-K after the results 8-K of 10 Nov 2026, only four Schedule 13G/A filings of 16 Nov 2026; TPG and venBio filed Schedules 13D in April 2026 as investors in the private placement with board seats, not as activists, as far as the filings show. The company has traded as AchieveRx, 'The Quit Company', under the ticker QUIT (formerly ACHV) since 10 Nov 2026; the legal name is unchanged. No other company holds rights in cytisinicline outside the territories Sopharma AD kept, and Sopharma has brought an arbitration over the supply agreement (July 2026). Since October 2025 the chief medical officer and president, the chief executive, the board chair, the chief commercial officer and the chief financial officer have all left or been replaced.",
+ "profile": "clinical_stage",
+ "oneLiner": "Achieve develops cytisinicline, a plant-derived tablet that acts on the same nicotine receptor as varenicline, to help adults quit smoking: two Phase 3 trials were positive, the FDA returned the application in June 2026 for manufacturing and labelling reasons only, and a resubmission is guided for the fourth quarter of 2026; vaping cessation is a second use with its Phase 3 not yet started.",
+ "whyOnList": "Picked by the owner on 14 Dec 2026 from a list of companies with only a quick model whose case might hold after costs (spending low against cash, and a value resting on one drug that can be checked). At $5.41 the market value is $595M on 110.03M basic shares; on the diluted count (137.64M shares, every warrant by the treasury method) the market pays about $555M above net cash for one drug. The model values the drugs at $163M and the shares at $2.56 (-53% against the price), or $0.84 after overhead and pre-launch and launch cost, because generic varenicline sets the price a new smoking tablet can charge: I model $300M of peak sales, and the price needs about $0.93B (model) or $1.31B (after costs). The next six months turn on the resubmission, the inspection of the new drug-product maker (Adare) and an FDA decision guided for the end of the second quarter of 2027.",
+ "therapeuticAreas": [
+  "Addiction",
+  "Primary care"
+ ],
+ "market": {
+  "price": 5.41,
+  "priceDate": "2026-12-11",
+  "marketCapUSDm": 595.3,
+  "sharesBasicM": 110.03,
+  "sharesDilutedM": 137.64,
+  "sharesNote": "Basic: 110,034,457 shares on the cover of the Q3 2026 10-Q, dated 10 Nov 2026; no filing reports shares issued since (EDGAR list read 14 Dec 2026). $5.41 x 110.03M = $595.3M. One class of common stock; no ADSs. Diluted (my arithmetic at $5.41): basic 110,034,457; plus pre-funded warrants in full, 142,857 (2020) and 100,500 (April 2026) = 243,357; plus the April 2026 common warrants, 42,861,074 at $3.51, by the treasury method like the other warrants, 42,861,074 x (1 - 3.51/5.41) = 15,052,873, with no exercise cash added, the tracker's convention: they lapse on the 20th business day after FDA approval for smoking cessation is announced (or after holders are told of it, if later) and have no other end date, so holders must exercise on approval and the company then receives up to $150.4M and issues 42.86M shares, while without approval nothing comes; 6,657,495 of them were exercised early, in the third quarter of 2026, for $23.4M (10-Q), and holders can cap their ownership at 4.99%, 9.99% or 19.99%; plus the June 2025 warrants, 16,106,499 at $3.00 to June 2030, by the treasury method = 16,106,499 x (1 - 3.00/5.41) = 7,174,984; plus the November 2022 warrants left after 257,495 were exercised after 30 Sep 2026 (those shares are in the cover count), 3,835,646 at $4.50 to November 2029 = 645,183; plus options, 9,454,802 at a weighted average of $5.31: the average alone gives 174,765 and understates, because it nets options above the price against those below it, so I split it: the chief executive's 3,601,929 at $4.25 = 772,317; options below $5.41 at 31 Dec 2025 (1,861,250 at an average of $4.23 in the 10-K's range table, less 228,225 exercised at $4.25 in 2026) = 355,754; the other 2026 grants (4,178,900 at an implied average of $5.16) = 191,297; about 1.32M in all; plus time-based restricted stock units in full, 14,874,625 - 11,706,270 = 3,168,355. The chief executive's 11,706,270 market-condition units vest in eight steps at 2x to 9x a $3.39 reference price ($6.78 to $30.51) and are also subject to financial performance conditions (Q1 10-Q); none is reached at $5.41, so none is counted. Total about 137.64M; every warrant, option and unit in full would be about 197.4M. Other counts: weighted by the state of approval (researchNotes) the value is about $2.85 a share; the April warrants in full with their $150.4M, the first draft's count (165.45M shares, cash $353.1M), give $3.04 and $1.61 after costs. At the mean analyst target of $13.75 the count is about 171.4M (my arithmetic): the April warrants 31.9M net, the $3.00 and $4.50 warrants 12.6M and 2.6M, options about 6.5M, the time-based units 3.17M, and the first three of the eight share-price steps ($6.78, $10.17, $13.56) about 4.39M units if the steps are equal, which the filings do not say. Not counted: the convertible loan (the first $10.0M converts at $7.00, out of the money; the second $5.0M at no less than $4.854, which would be about 1.03M shares if all of it could convert, subject to a cap of 50% of the debt; counting them, with $5.0M off the debt and 1.03M shares added, takes the value per share from $2.56 to $2.58, slightly favourable on this count); 189,000 options and 199,000 restricted stock units granted to eight new employees (release of 8 Dec 2026; counting the units changes nothing at two decimals) and the inducement awards of the 6 Oct and 2 Nov 2026 releases (sizes not read); 3.5M shares still available for inducement grants. The 10-Q's anti-dilutive warrant count (63,060,714) is 243,357 short of its own warrant table (63,304,071), the size of the pre-funded warrants; the filing does not reconcile the two.",
+  "cashUSDm": 202.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported: cash and cash equivalents of $59.7M and marketable securities of $141.8M at 30 Sep 2026, $201.5M in all (10-Q and Q3 release; the $20K of restricted cash is left out). Added, reported in the 10-Q's subsequent-events note: about $1.2M from 257,495 warrants exercised at $4.50 between 30 Sep and 10 Nov 2026, whose shares are in the cover count; $202.7M. Not counted: up to $150.4M (42,861,074 x $3.51) from the April 2026 common warrants, which comes only if the drug is approved; the diluted count holds those warrants by the treasury method with no exercise cash (sharesNote), the tracker's convention for every warrant. Not deducted: cash used between 30 Sep 2026 and the price date (about $8M a quarter of operating cash use in the first nine months of 2026), as in the other records; interest income is not counted.",
+  "debtUSDm": 13.1,
+  "debtNote": "Convertible term loan from First-Citizens Bank & Trust (Silicon Valley Bank division as agent): $15.0M drawn ($10.0M in July 2024, $5.0M in October 2025), $1.875M repaid in Q3 2026, $13.1M of principal outstanding at 30 Sep 2026 (carrying value $13.0M: $7.5M current, $5.6M long-term). Interest at the greater of 7.0% and prime less 1.0%, amortizing since July 2026, maturing 1 Jun 2028, secured on everything but the intellectual property, with prepayment fees of up to 3% plus 4% of the original principal. Conversion terms in sharesNote. Leases ($1.0M) are left out, as the tracker's definition requires. Owed but not yet due, and charged instead to the smoking-cessation line's remaining cost: $2.0M to Sopharma on the first FDA or EMA approval (the 2015 Extab purchase; carried at a fair value of $1.4M) and up to about $4.7M of remaining University of Bristol milestones. No warrant liability since July 2026, no royalty financing and no deferred revenue.",
+  "quarterlyOpexUSDm": 20.5,
+  "runwayGuidance": "No cost guidance and no dated runway. The 10-K for 2025 (24 Mar 2026) carried substantial doubt about the company's ability to continue as a going concern; after the April 2026 placement each 10-Q (May, August and November 2026) says only that the company expects to meet its obligations as they fall due over the next 12 months. Operating cash use was $26.1M in the nine months to 30 Sep 2026 ($8.4M in Q3) and $49.5M in 2025. Q3 operating expenses were $20.5M: R&D $6.2M and G&A $14.3M, of which $7.7M was stock compensation. A $150.0M at-the-market programme with Jefferies (14 Aug 2026) was unused at 30 Sep 2026.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 13.75,
+  "analystRatingSummary": "12 analysts (S&P Global data on stockanalysis.com, targets last updated 12 Nov 2026, read 14 Dec 2026): 8 Strong Buy and 3 Buy in the rating table; mean target $13.75, median $12.50, range $10 to $21. Latest named targets: Maxim $10 and JonesTrading $10 (12 Nov 2026), Canaccord $13 and H.C. Wainwright $12 (11 Nov 2026), LifeSci Capital $17 (10 Nov 2026). The page shows revenue of $27.12M for the next year (year not labelled, probably 2027). A company-sponsored Zacks note (18 Nov 2026) models revenue of $20.7M in 2027 and $107.1M in 2028 and values the shares at $21.00."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. No partner, licence income or contracted payment to Achieve exists (10-K; 10-Q). Tax: at 31 Dec 2025 the company reported US federal net operating losses of about $175.3M (about $165.2M without expiry), federal research credits of about $6.0M, Canadian non-capital losses of $100.0M and research credits of $1.9M (expiring from 2026), a Canadian research pool of about $15.8M and UK losses of $4.2M, all under a full valuation allowance; their use may be limited by an ownership change (Section 382). The tracker taxes all profit at 21% and does not value tax losses, so these are unvalued. The Sopharma arbitration has no accrual and is not valued; damages or an order naming Sopharma as manufacturer would be a cost not in the model.",
+ "thesis": {
+  "bull": [
+   "Two placebo-controlled Phase 3 trials in 1,602 US smokers met their primary endpoints: with 12 weeks of treatment, continuous abstinence in weeks 9 to 12 was 32.6% against 7.0% (ORCA-2) and 30.3% against 9.4% (ORCA-3), and still 21.1% against 4.8% and 20.5% against 4.2% through week 24.",
+   "It is easy to take: 2.9% stopped for side effects in ORCA-2 and 3.6% against 1.9% on placebo in the pooled trials, nausea affected under 10% of each group against about 30% on varenicline in its label, and no serious adverse event was judged related to treatment.",
+   "The complete response letter of 20 Jun 2026 cited only the inspection status of the former drug-product plant and unfinished labelling, with no efficacy or safety deficiency; the FDA-agreed long-term safety database was completed, three commercial-scale stability batches have been made at the new US maker (Adare), and the company guides a resubmission in Q4 2026 and approval by the end of Q2 2027.",
+   "Funding is in place for the launch: $201.5M of cash at 30 Sep 2026, $150.4M due from warrants that holders must exercise within 20 business days of approval or lose, and an unused $150M at-the-market programme.",
+   "No drug is approved for quitting vaping; cytisinicline has Breakthrough Therapy designation and a Commissioner's National Priority Voucher for that use, the FDA agreed that one Phase 3 trial, with ORCA-V1 and the ORCA-OL data, would support a supplemental application, and the Phase 2 doubled the quit rate (31.8% against 15.1%)."
+  ],
+  "bear": [
+   "Generic varenicline acts on the same receptor and costs about $29 a month at the lowest discount-card price (SingleCare, 14 Dec 2026); ICER's panel voted 13 to 1 that the evidence does not show more net benefit than varenicline, and its value-based price is $1,900 to $2,700 a year.",
+   "There is no composition-of-matter patent: protection rests on five years of new-chemical-entity exclusivity, dosing patents to 2040 and a salt patent to 2039 on a molecule used in Eastern Europe for decades, and generic cytisine is already sold in Europe and, since January 2024, in the UK.",
+   "A first launch in primary care by a company that had 28 employees at the end of 2025 and has replaced its chief executive, chief financial officer and commercial head since April 2026; recent primary-care launches by small companies (Contrave, Tonmya) reached only about $60M to $80M a year (Contrave in its third year, Tonmya's rate in its fourth quarter).",
+   "The resubmission had not been announced by 14 Dec 2026, Adare still faces a pre-approval inspection, and Sopharma, the original supplier, seeks damages and an order that Achieve name it as manufacturer in any future application.",
+   "The vaping Phase 3 has not enrolled a patient; its start has slipped from May 2026 to the first half of 2027, and the voucher's two-year window may lapse before data.",
+   "Dilution is heavy: about 138M diluted shares by the treasury method against 110M basic, and about 197M if every warrant, option and unit is counted in full, with 42.9M warrants at $3.51, 16.1M at $3.00 and up to 11.7M share-price awards to the chief executive."
+  ],
+  "keyDebate": "Can a branded tablet that is about as effective as generic varenicline, with less nausea, win a real share of the roughly 1.5M US smokers a year who, on this record's estimate for the early 2030s, will try to quit with a prescription drug, at about $1,000 net per patient? The model assumes about 270,000 US patients a year at peak and $300M of worldwide sales; the share price needs about $0.93B on the model value and about $1.31B after costs, more than Chantix's best year when it had no generic rival."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By 31 Dec 2026 (guided Q4 2026)",
+   "certainty": "guided",
+   "event": "NDA resubmission for cytisinicline in smoking cessation naming Adare Pharma Solutions as drug-product maker (guided 'on track' for Q4 2026 on 10 Nov 2026; not announced as of 14 Dec 2026)",
+   "assetId": "cytisinicline-smoking-cessation",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Resubmission announced by 31 Dec 2026 with the Adare stability data, and no mention of a new manufacturing or labelling issue; a slip into the first quarter of 2027 would push the decision past the guided end of June.",
+   "sourceUrl": "https://ir.achieverx.com/news-events/press-releases/detail/277/achieverx-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Jan to Feb 2027 (my estimate: about two weeks after resubmission)",
+   "certainty": "estimated",
+   "event": "FDA acknowledges the resubmission: class (two-month class 1 or six-month class 2 review) and new goal date",
+   "assetId": "cytisinicline-smoking-cessation",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "A class 2 resubmission with a goal date by 30 Jun 2027, as the company's guidance implies; a class 1 review would bring the decision forward.",
+   "sourceUrl": "https://ir.achieverx.com/news-events/press-releases/detail/264/achieve-life-sciences-receives-complete-response-letter-from-fda-for-cytisinicline-nda"
+  },
+  {
+   "date": "2027-03-24",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Mar 2027 (estimated from the 24 Mar 2026 date of last year's results)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and 10-K: cash, launch spending plans, sales-force size, Sopharma arbitration status",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "No going-concern language, a stated sales-force size and launch budget, and the resubmission's class and goal date confirmed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/949858/000119312526120690/achv-20251231.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "FDA pre-approval inspection of Adare's drug-product plant in Vandalia, Ohio (named as a risk in the 10 Nov 2026 release)",
+   "assetId": "cytisinicline-smoking-cessation",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "No Form 483 observation that the company says could delay approval, or none disclosed before the decision.",
+   "sourceUrl": "https://ir.achieverx.com/news-events/press-releases/detail/277/achieverx-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided as a best estimate)",
+   "certainty": "guided",
+   "event": "First patient in ORCA-V2, the 800-patient Phase 3 trial of cytisinicline in adults who vape and do not smoke (NCT07392125; the registry still shows 'not yet recruiting' with an estimated start of 15 May 2026)",
+   "assetId": "cytisinicline-vaping-cessation",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Recruitment opened by 30 Jun 2027 with the registry updated, and a readout guided for 2028.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07392125"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By end of Q2 2027 (guided)",
+   "certainty": "guided",
+   "event": "FDA decision on cytisinicline for treatment of nicotine dependence for smoking cessation in adults (resubmitted NDA)",
+   "assetId": "cytisinicline-smoking-cessation",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Approval of 3 mg three times a day for 6 or 12 weeks with no boxed warning, no restrictions beyond those in varenicline's label, and nausea and discontinuation rates from ORCA-2 and ORCA-3 in the label.",
+   "sourceUrl": "https://ir.achieverx.com/news-events/press-releases/detail/277/achieverx-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "date": "2027-07-30",
+   "windowEnd": "2027-08-15",
+   "dateLabel": "About 20 business days after an approval announcement (contractual)",
+   "certainty": "estimated",
+   "event": "Exercise or lapse of the 42,861,074 April 2026 warrants at $3.51 (up to $150.4M; the warrants expire 20 business days after approval is announced)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 58,
+   "winLooksLike": "Approval announced and the warrants exercised for cash, about $150M, adding about 42.9M shares, of which the diluted count holds 15.05M net by the treasury method.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/949858/000119312526159189/achv-20260415.htm"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (my estimate; the company says launch will follow approval)",
+   "certainty": "estimated",
+   "event": "US launch of cytisinicline: list price, payer coverage and sales-force size",
+   "assetId": "cytisinicline-smoking-cessation",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Launch within about three months of approval, coverage without a step through generic varenicline at the large pharmacy benefit managers, and a net price near ICER's $1,900 to $2,700 a year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/949858/000119312526455463/achv-20260930.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "About Oct 2027 (my inference: two years after the October 2025 award)",
+   "certainty": "estimated",
+   "event": "End of the two-year window to begin using the Commissioner's National Priority Voucher for vaping cessation (10-K risk factor; what 'commence the voucher process' requires is not defined)",
+   "assetId": "cytisinicline-vaping-cessation",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 35,
+   "winLooksLike": "The company confirms the voucher stays valid until ORCA-V2 data are in; otherwise the vaping filing gets a standard or priority review instead of one to two months.",
+   "sourceUrl": "https://www.fda.gov/industry/commissioners-national-priority-voucher-cnpv-pilot-program"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "2027 to mid-2028 (my estimate; no schedule disclosed)",
+   "certainty": "estimated",
+   "event": "Ruling or settlement in Sopharma AD's arbitration under the supply agreement (filed 17 Jul 2026 with the American Arbitration Association in New York; seeks damages and an order naming Sopharma as manufacturer in any future NDA)",
+   "assetId": "cytisinicline-smoking-cessation",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Dismissed or settled without a supply obligation that displaces Adare and without damages above a few million dollars.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/949858/000119312526455463/achv-20260930.htm"
+  },
+  {
+   "date": "2028-03-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Mar 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "2027 results: first quarter of US sales, prescriptions and payer coverage",
+   "assetId": "cytisinicline-smoking-cessation",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Prescriptions rising every week of the launch quarter and a path to the model's $13M of sales in 2028 and $62M in 2029, or better.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/949858/000119312526455463/achv-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "cytisinicline-smoking-cessation",
+   "drug": "cytisinicline",
+   "brand": "none yet",
+   "codes": "none found; cytisine is the same molecule's older name, sold abroad as Tabex and Tactizen",
+   "indication": "Treatment of nicotine dependence for smoking cessation in adults",
+   "modality": "small molecule",
+   "target": "alpha4beta2 nicotinic acetylcholine receptor",
+   "mechanism": "A plant-derived alkaloid that partly activates the alpha4beta2 nicotinic receptor, the receptor varenicline acts on: it eases craving and withdrawal while blunting the reward from a cigarette. The company says it binds little to the 5-HT3 receptor, which it links to the low rate of nausea. A 3 mg tablet taken three times a day for 6 or 12 weeks.",
+   "stage": "Filed",
+   "stageDetail": "NDA submitted June 2025 and accepted September 2025 with a goal date of 20 Jun 2026. The company said on 15 Apr 2026 that it expected a complete response letter because its third-party drug-product maker had been classed Official Action Indicated after a cGMP inspection, for findings not specific to cytisinicline. The letter came on 20 Jun 2026 and cited those unresolved findings and final labelling not completed by the action date; the FDA identified no deficiency in efficacy or safety (release of 22 Jun 2026). The resubmission will name US-based Adare Pharma Solutions as the main drug-product maker: method transfer, an engineering batch and three commercial-scale stability batches are done (releases of 11 Aug and 10 Nov 2026). Resubmission guided for Q4 2026 and approval by the end of Q2 2027 (10 Nov 2026); no resubmission had been announced by 14 Dec 2026, and no post-letter FDA meeting, review class or new goal date has been disclosed.",
+   "designations": "None found for smoking cessation (no fast track, breakthrough or priority review). The vaping use has Breakthrough Therapy designation and a Commissioner's National Priority Voucher, which do not cover this application.",
+   "rights": "Owned by Achieve everywhere except Sopharma AD's territories (certain countries in Central and Eastern Europe, Scandinavia, North Africa, the Middle East and Central Asia, and Vietnam). In-licensed from Sopharma (data, patents and the Tabex trademark; a mid-single-digit royalty on net sales of Tabex-branded products in Achieve's territories, licence term to 26 May 2029; whether it applies to cytisinicline sold under another brand is not stated) and from the University of Bristol (exclusive licence for all human medicinal uses; a low-single-digit royalty on net sales, up to mid-teens of sublicence income, and milestones of up to about $4.8M, of which $125,000 was paid by 31 Dec 2025). $2.0M is owed to Sopharma on the first FDA or EMA approval (2015 Extab purchase). Sopharma is the contracted supplier under a supply agreement to 2037; the NDA named third-party manufacturers instead, and Sopharma is arbitrating over that. Who makes the active ingredient named in the NDA is not disclosed. No commercial partner anywhere; the company plans to sell in the US with its own field force.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Sold by Achieve in the US (about 90% of modelled sales) and, I assume, through a partner elsewhere (about 10%; no plan is stated). US: 100 less cost of goods about 8 (plant-derived ingredient (supplier not disclosed), tablets made by Adare; my estimate), less the Bristol royalty about 2 (low single digit), less 1 for the Sopharma royalty in case it applies beyond Tabex-branded sales before the licence ends in May 2029, less selling, marketing, market access and medical affairs about 46 (a primary-care field force: about $125M a year at $270M of US sales; Tonix runs about 150 representatives for Tonmya) = about 43. Outside the US about 15, what a partner's royalty would leave. 0.90 x 43 + 0.10 x 15 = about 40. No field-force size or budget is disclosed, so the selling cost is an assumption; at 35% on both lines the model value is $2.37 a share and $0.65 after costs. This is below the 45% this tracker uses for Axsome's smoking-cessation use of AXS-05, because Axsome already sells Auvelity to the same prescribers while Achieve has never sold a drug, and far below the 60 to 70 of an owned specialty drug, because the drug must be promoted to primary care against cheap generics. The model applies the full margin from the fourth year on the market; selling cost in the first two years will exceed what the stepped margin allows, and part of that excess, weighted by the approval odds, is now charged in the spending (spending.annualBasis). The $2.0M Sopharma payment and the Bristol milestones are in the remaining cost, not the margin.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, built from US quit attempts. US adults who smoke: 25.2M in 2024 (9.9%, NHIS), down from 28.8M (11.6%) in 2022, a fall of about 6.5% a year. I take about 17M at the model's peak year, 2033 to 2034 (about 4.5% a year; the pace of 2022 to 2024 would give about 14M, and 3% a year about 19M). Of smokers, 53.3% made a quit attempt in the past year and 36.3% of those trying used a medicine (2022, MMWR): 17M x 53.3% x 36.3% = about 3.3M a year using a medicine. Prescription drugs were about 44% of that use (varenicline 9.6% and bupropion 6.4% of those trying, against nicotine replacement for the rest; approximate, because the survey's shares may overlap and its denominator counts people who quit in the past two years), so about 1.45M a year take a prescription drug. I assume cytisinicline wins about 15% of them by the peak year (about 218,000), plus about 45,000 who would otherwise use nicotine replacement or nothing, drawn by promotion and better tolerability: about 265,000 to 270,000 US patients a year. Net revenue per patient: about $1,800 for a full 12-week course (my assumption: just under ICER's value-based range of $1,900 to $2,700 a year, after rebates; Medicaid covers a large share of smokers, 21.5% of Medicaid adults smoke against 8.6% of the privately insured, and pays at statutory discounts) times about 55% of a course taken on average (patients leave cessation drugs early; 76% to 79% completed the ORCA trials, and trial completion overstates practice), about $1,000. No list price is announced, and the price per patient is the largest unknown. About 270,000 x $1,000 = about $270M in the US. Outside the US I add $30M: Achieve has no partner, no plan for a filing outside the US, no rights in Sopharma's territories, and generic cytisine sells in the UK at about GBP 115 for a 25-day course. Worldwide about $300M. Against the record: Chantix reached $883M worldwide in its first full year (2007) and $1,107M in 2019 at brand prices with no generic rival, and was halted in 2021; about 270,000 patients is about a fifth of today's roughly 1.3M US varenicline users (market-file arithmetic, illustrative). Small companies' primary-care launches have been slow: Contrave sold about $80M a year in 2017, its third year on the market ($61.0M in the first nine months), after Orexigen took the rights back in August 2016; Tonmya's $15.0M in its fourth full quarter (Q3 2026) is a rate of about $60M a year, not a year's sales. The model's path is $13M in 2028, $62M in 2029 and $131M in 2030. Range: $150M (payers require a step through generic varenicline; about 150,000 patients) to $650M (plans cover it as one of all FDA-approved cessation drugs without cost-sharing, as ACA guidance asks of plans, about 450,000 patients at about $1,400); the first draft's $700M is kept as a sensitivity (researchNotes). Published figures: none from the company; the sponsored Zacks note models $107.1M of revenue in 2028 and gives no peak; a Seeking Alpha article of February 2026 reportedly put smoking and vaping together at $2B to $3B (seen only in a search summary; unverified). This tracker's Axsome record values AXS-05 in smoking at $500M on 34M US smokers and $9,000 a patient; I use the 2024 NHIS count of 25.2M and a price set against generic varenicline, which that record's price does not reflect.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.75,
+   "yearsToPeak": 6,
+   "loeYear": 2037.5,
+   "loeBasis": "No composition-of-matter patent: the molecule occurs in nature and has been used abroad for decades (10-K). What protects it: five years of new-chemical-entity data exclusivity from approval (the 10-K says up to seven and a half years under Hatch-Waxman, which I read as five years plus a 30-month stay), so a generic could not be approved before about the end of 2034 on an approval in mid-2027; the 3 mg three-times-daily dosing patents US 11,083,715 and 11,083,716, which cover smoking and vaping and expire in the third quarter of 2040; the mesylate salt patent US 11,459,328 to about May 2039 (whether the tablet uses that salt is not stated); a patent range of 2037 to 2042 in the 10-K; and Bristol applications from 5 Feb 2036. Method-of-use and salt patents on an old molecule are more open to challenge than a composition patent, and cannot easily be carved out of a label whose only use is the patented dosing. I set loss of exclusivity at 2037.5, about midway between the end of data exclusivity with the stay (about the end of 2034) and the dosing patents (2040). Medicare could set a price from the ninth year after approval for a pill, about mid-2036, before 2037.5; that applies only if the drug ranks among Medicare's largest spends, which on $300M of sales, most of it outside Medicare, is unlikely, so it is not modelled. With exclusivity two years shorter (2035.5) on both lines the value is $2.25 a share, and $2.30 on this line alone.",
+   "remainingDevCostUSDm": 25,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 90,
+   "posRationale": "Rules (scripts/rnpv-daily-prompt.md): a filed drug starts from about 90%; after a complete response letter the stage stays Filed, and odds are 50% to 60% when the issues are manufacturing, inspection or labelling with a stated path to resubmission. This letter cited only the former drug-product plant's inspection status and labelling not finished by the action date, with no efficacy or safety deficiency. I set 60, the top of the band. Up: efficacy rests on two placebo-controlled Phase 3 trials (1,602 patients, p<0.0001 on every primary endpoint) and the long-term safety database the FDA asked for was delivered; the path is concrete: a US maker (Adare) with method transfer done and three commercial-scale stability batches made, and a resubmission guided for Q4 2026. Down, and why not higher than the band: the resubmission had not been announced by 14 Dec 2026, and nothing is disclosed about a post-letter meeting, the review class or a new goal date; Adare has yet to pass a pre-approval inspection, and the 10 Nov 2026 release names the stability data and that inspection as risks; Sopharma, the contracted supplier that the NDA did not name, is arbitrating to be named manufacturer in any future application; and five deaths occurred on drug across ORCA-2 and ORCA-3 against none on placebo (the papers report no treatment-related serious events; causes not published), which the label must address. The months of stability data on Adare's batches are not stated. The registry shows serious adverse events in 34 of 1,062 on drug (3.2%) against 11 of 532 on placebo (2.1%), 18 of 539 against 3 of 270 in ORCA-2 alone; five deaths in 1,062 against none in 532 would arise by chance about one time in eight with two drug arms to one placebo arm (my arithmetic). My inference: the company carries the $2.0M it owes Sopharma on approval at a fair value of $1.4M, which implies it puts approval at about 70%. Peers in this tracker: Vanda's imsidolimab (letter for manufacturing reasons only, no class or date given, one 45-patient pivotal trial) is at 55; Inhibrx's ozekibart (filed, inspection findings at its makers before any decision) is at 72; cytisinicline sits between, above Vanda for its two large trials and guided timetable, below Inhibrx because the letter has already come; DBV's Viaskin in children aged 4 to 7 (filed, its only patch maker under an FDA warning letter) is at 65, and Telix's Zircaix (after a letter, with manufacturing comparability still open, judged outside the band) at 70. The next decisive event is the FDA's decision on the resubmission, guided by the end of Q2 2027: 60%, the same as approval, because an approval later than this cycle would come too late to change the modelled launch much and a second letter would most likely mean a further manufacturing delay. A second reviewer proposed 55, for the unfiled resubmission, Adare's inspection, the arbitration and the deaths; it was not taken, because the top of the band is supported by two large controlled trials, the delivered safety database and three commercial-scale batches at the replacement maker, and those reasons are already weighed above. At 55 the model value is $2.45 a share and $0.73 after costs.",
+   "keyTrial": "ORCA-2 (NCT04576949, n=810) and ORCA-3 (NCT05206370, n=792): randomized 1:1:1, double-blind, placebo-controlled Phase 3 trials at 17 and 20 US sites, comparing cytisinicline 3 mg three times a day for 12 weeks, for 6 weeks then placebo, or placebo for 12 weeks, all with behavioural support; primary endpoints biochemically verified continuous abstinence in weeks 3 to 6 (6-week arm) and weeks 9 to 12 (12-week arm), with follow-up to week 24. ORCA-OL (NCT06435221, n=479): open-label, up to 52 weeks, to give the FDA the long-term exposure it asked for (at least 300 people for six months and 100 for a year).",
+   "efficacy": "Continuous abstinence, 12-week arm against placebo, weeks 9 to 12: 32.6% against 7.0% (OR 6.29, p<0.0001) in ORCA-2 and 30.3% against 9.4% (OR 4.40, p<0.0001) in ORCA-3; to week 24: 21.1% against 4.8% and 20.5% against 4.2%. 6-week arm, weeks 3 to 6: 25.3% against 4.4% and 14.8% against 6.0%. Pooled 12-week arms (company deck, data on file): 31.5% against 8.2% in weeks 9 to 12 and 20.8% against 4.5% in weeks 9 to 24. In a post hoc analysis of smokers who had used both varenicline and bupropion before, 32.4% against 6.0%. ORCA-OL (open label, no comparator): 4-week abstinence 25.5% in weeks 9 to 12 and 31.2% in weeks 49 to 52; 39.4% at a year for those new to the drug. No head-to-head trial against varenicline; varenicline's label trials showed 44% against 17% and 18% on placebo, with higher placebo rates than in ORCA, so the absolute rates cannot be compared. Older trials of the 25-day European cytisine regimen against varenicline: not non-inferior in Australia (11.7% against 13.3% at six months) and non-inferior in New Zealand (12.1% against 7.9%).",
+   "safety": "ORCA-2: 2.9% stopped cytisinicline for an adverse event; no drug-related serious adverse event; nausea, abnormal dreams and insomnia each under 10% in each group. Pooled ORCA-2 and ORCA-3 (company Integrated Summary of Safety): stopping for any adverse event 3.6% against 1.9% on placebo; treatment-related events 38.0% against 28.2%. Most common on drug: insomnia, abnormal dreams, headache, nausea, constipation and anxiety. The registry lists one death in the 6-week arm of ORCA-2 and four on drug in ORCA-3 (one 6-week, three 12-week), none on placebo; the papers report no treatment-related serious events and the causes are not published. Serious adverse events on the registry's posted results: 34 of 1,062 on drug (3.2%) against 11 of 532 on placebo (2.1%) across the two trials; 18 of 539 against 3 of 270 in ORCA-2 and 16 of 523 against 8 of 262 in ORCA-3. ORCA-OL over 52 weeks (475 dosed): serious events in 6.5% (relatedness not given), 94.8% of events mild or moderate, no new safety signal by the monitoring committee; stopping for treatment-related events was 5.7% in the May 2026 release and 3.6% in the October 2026 release, a conflict the company has not explained. Trials excluded recent heart attack or stroke, uncontrolled hypertension, psychosis, suicidal ideation and moderate to severe depression. Varenicline's label carries warnings on neuropsychiatric events, seizures and cardiovascular events (its boxed warning was removed in 2016); the cytisinicline label is not yet agreed.",
+   "evidenceGaps": "Not disclosed: the resubmission date, its class and goal date, any post-letter FDA meeting; the causes of the five deaths on drug in ORCA-2 and ORCA-3; ORCA-OL serious events by relatedness, and which of its two discontinuation figures is right; the thorough QT results; the COPD analysis figures. No head-to-head trial against varenicline. No list price, payer plan or sales-force size. No filing plan outside the US. Whether the Sopharma royalty applies to a non-Tabex brand, and whether the commercial tablet is the patented mesylate salt.",
+   "nextCatalyst": "NDA resubmission guided for Q4 2026 (not announced as of 14 Dec 2026), then the FDA's classification and goal date, an inspection of Adare and a decision guided by the end of Q2 2027.",
+   "competition": "Generic varenicline (Pfizer's Chantix has not been sold in the US since the 2021 nitrosamine recall; generics from Rhodes, Lupin, Par and others, about $29 a month at the lowest discount-card price (SingleCare, 14 Dec 2026) against an average cash price of about $532), generic bupropion and over-the-counter nicotine replacement are the treatments today; in 2022, of US smokers trying to quit, 19.6% used the patch, 18.4% gum or lozenges, 9.6% varenicline and 6.4% bupropion. In the EAGLES trial varenicline beat bupropion and the patch (odds ratios 1.75 and 1.68). In development: Axsome's AXS-05 (dextromethorphan-bupropion, already sold as Auvelity) in the 705-patient SUMMIT Phase 3 against bupropion and placebo, started August 2026 with primary completion estimated December 2027, so not before about 2029; McNeil's nicotine orodispersible tablet in Phase 2; NFL Biosciences' NFL-101 with no trial since 2023. Generic cytisine is sold in parts of Europe and in the UK (Tactizen, since January 2024); ICER has asked the FDA for a generic pathway for drugs with long use abroad.",
+   "categoryName": "Smoking cessation",
+   "categoryArea": "Addiction",
+   "categoryComparators": "Varenicline (generic; Chantix withdrawn in the US), bupropion SR (generic), nicotine replacement (over the counter), AXS-05 (Axsome, Phase 3), generic cytisine (Europe and UK).",
+   "risks": [
+    "The resubmission slips past 2026, or Adare fails its pre-approval inspection, delaying approval by six months or more",
+    "Payers require a step through generic varenicline, or the net price falls well below ICER's range",
+    "The Sopharma arbitration ends in damages or an order that disrupts supply or the choice of maker",
+    "A label with neuropsychiatric or cardiovascular warnings like varenicline's, or questions about the deaths on drug",
+    "A patent challenge to the dosing patents brings generic entry close to the end of data exclusivity, about 2035",
+    "A first launch in primary care costs more and sells less than modelled; Contrave reached about $80M a year only in its third year, and Tonmya a rate of about $60M a year in its fourth quarter"
+   ],
+   "sources": [
+    {
+     "name": "Achieve release: complete response letter for the cytisinicline NDA",
+     "date": "2026.06.22",
+     "url": "https://ir.achieverx.com/news-events/press-releases/detail/264/achieve-life-sciences-receives-complete-response-letter-from-fda-for-cytisinicline-nda"
+    },
+    {
+     "name": "Achieve release: operational progress, technology transfer to Adare and expected complete response letter",
+     "date": "2026.04.15",
+     "url": "https://ir.achieverx.com/news-events/press-releases/detail/256/achieve-life-sciences-announces-operational-progress-including-completion-of-technology-transfer-to-adare-pharma-solutions"
+    },
+    {
+     "name": "AchieveRx Q3 2026 results release (resubmission guidance)",
+     "date": "2026.11.10",
+     "url": "https://ir.achieverx.com/news-events/press-releases/detail/277/achieverx-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+    },
+    {
+     "name": "Achieve 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526455463/achv-20260930.htm"
+    },
+    {
+     "name": "Achieve 10-K for 2025",
+     "date": "2026.03.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526120690/achv-20251231.htm"
+    },
+    {
+     "name": "Achieve release: NDA accepted, PDUFA date 20 Jun 2026, safety exposure met",
+     "date": "2025.11.03",
+     "url": "https://ir.achieverx.com/news-events/press-releases/detail/246/achieve-life-sciences-meets-key-milestones-advancing-cytisinicline-nda-for-smoking-cessation"
+    },
+    {
+     "name": "AchieveRx corporate presentation (undated, November or December 2026)",
+     "date": "2026.12.01",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_8e4aad1a757eba64c708ce833e57482d/achievelifesciences/db/1085/11788/pdf/QUIT_Corporate_Deck_Final.pdf"
+    },
+    {
+     "name": "Rigotti et al., ORCA-2, JAMA",
+     "date": "2023.07.11",
+     "url": "https://doi.org/10.1001/jama.2023.10042"
+    },
+    {
+     "name": "Rigotti et al., ORCA-3, JAMA Internal Medicine",
+     "date": "2025.06.01",
+     "url": "https://doi.org/10.1001/jamainternmed.2025.0628"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04576949 (ORCA-2; posted results)",
+     "date": "2026.01.15",
+     "url": "https://clinicaltrials.gov/study/NCT04576949"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05206370 (ORCA-3; posted results)",
+     "date": "2026.01.14",
+     "url": "https://clinicaltrials.gov/study/NCT05206370"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06435221 (ORCA-OL)",
+     "date": "2026.12.14",
+     "url": "https://clinicaltrials.gov/study/NCT06435221"
+    },
+    {
+     "name": "Achieve release: 52-week ORCA-OL safety data (ATS 2026)",
+     "date": "2026.05.19",
+     "url": "https://ir.achieverx.com/news-events/press-releases/detail/262/achieve-life-sciences-presents-safety-data-from-52-weeks-of-continuous-cytisinicline-treatment"
+    },
+    {
+     "name": "Achieve release: 52-week ORCA-OL results (CHEST 2026)",
+     "date": "2026.10.21",
+     "url": "https://ir.achieverx.com/news-events/press-releases/detail/274/achieve-life-sciences-presents-52-week-cytisinicline-results-for-smoking-and-vaping-cessation-at-chest-2026"
+    },
+    {
+     "name": "Achieve release: two US dosing patents granted (expiry 2040)",
+     "date": "2021.08.11",
+     "url": "https://ir.achieverx.com/news-events/press-releases/detail/23/achieve-announces-two-patents-granted-by-uspto-for-novel-cytisinicline-dosing-and-administration-regimen"
+    },
+    {
+     "name": "Google Patents: US 11,083,715 B2 (dosing)",
+     "date": "2026.12.14",
+     "url": "https://patents.google.com/patent/US11083715B2/en"
+    },
+    {
+     "name": "Google Patents: US 11,459,328 B2 (cytisine salts)",
+     "date": "2026.12.14",
+     "url": "https://patents.google.com/patent/US11459328B2/en"
+    },
+    {
+     "name": "CDC MMWR 73(29): quit attempts and cessation medicine use among US adults, 2022",
+     "date": "2024.07.25",
+     "url": "https://www.cdc.gov/mmwr/volumes/73/wr/mm7329a1.htm"
+    },
+    {
+     "name": "CIDRAP Public Health Alert: tobacco use among US adults, 2023 to 2024 (NHIS)",
+     "date": "2026.03.10",
+     "url": "https://www.cidrap.umn.edu/public-health-alerts/public-health-alerts-tobacco-use-among-us-adults-2023-2024"
+    },
+    {
+     "name": "NCHS Health E-Stat 115: cigarette and e-cigarette use among adults, 2024",
+     "date": "2026.03.01",
+     "url": "https://www.cdc.gov/nchs/data/hestat/hestat115.htm"
+    },
+    {
+     "name": "CDC MMWR 72(18): smoking by health insurance type, 2021",
+     "date": "2023.05.05",
+     "url": "https://www.cdc.gov/mmwr/volumes/72/wr/mm7218a1.htm"
+    },
+    {
+     "name": "ICER final evidence report release: medication for smoking cessation (value-based price $1,900 to $2,700 a year)",
+     "date": "2026.02.12",
+     "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-final-evidence-report-on-medication-for-smoking-cessation/"
+    },
+    {
+     "name": "ICER evidence report release (ratings and panel votes)",
+     "date": "2025.12.11",
+     "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-evidence-report-on-medication-for-smoking-cessation/"
+    },
+    {
+     "name": "Varenicline tartrate tablets US label (Rhodes Pharmaceuticals, DailyMed)",
+     "date": "2025.09.01",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b671433-470f-4a13-9a70-c1d9224ce744"
+    },
+    {
+     "name": "SingleCare: generic varenicline prices",
+     "date": "2026.12.14",
+     "url": "https://www.singlecare.com/prescription/varenicline-tartrate"
+    },
+    {
+     "name": "Anthenelli et al., EAGLES trial, Lancet",
+     "date": "2016.06.18",
+     "url": "https://doi.org/10.1016/S0140-6736(16)30272-0"
+    },
+    {
+     "name": "Pfizer 2007 Financial Report (Chantix/Champix sales 2006 and 2007)",
+     "date": "2008.02.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000078003/000093041308001360/c52104_ex13.htm"
+    },
+    {
+     "name": "Pfizer 2019 10-K, revenue by product (Chantix/Champix 2017 to 2019)",
+     "date": "2020.02.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800320000014/R27.htm"
+    },
+    {
+     "name": "Orexigen 10-Q for Q3 2017 (Contrave net sales)",
+     "date": "2017.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1382911/000156459017023621/orex-10q_20170930.htm"
+    },
+    {
+     "name": "Tonix Q3 2026 results release (Tonmya sales and sales force)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001430306/000149315226050621/ex99-01.htm"
+    },
+    {
+     "name": "Zacks SCR sponsored research on QUIT (revenue model and valuation; company-sponsored)",
+     "date": "2026.11.18",
+     "url": "https://s27.q4cdn.com/906368049/files/News/2026/Zacks_SCR_Research_11182026_QUIT_Vandermosten.pdf"
+    },
+    {
+     "name": "Pharmaceutical Journal: cytisine to be available in the UK from January 2024",
+     "date": "2023.12.14",
+     "url": "https://pharmaceutical-journal.com/article/news/smoking-cessation-medicine-cytisine-to-be-available-in-january-2024-distributor-confirms"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07766655 (Axsome SUMMIT, AXS-05 in smoking cessation)",
+     "date": "2026.12.14",
+     "url": "https://clinicaltrials.gov/study/NCT07766655"
+    },
+    {
+     "name": "Epstein Becker Green: Medicare drug price negotiation timing for small molecules and biologics",
+     "date": "2025.05.02",
+     "url": "https://www.ebglaw.com/health-law-advisor/medicare-drug-price-negotiation-program-the-inflation-reduction-act-pill-penalty-and-other-ira-reforms-on-the-horizon-for-2026"
+    }
+   ]
+  },
+  {
+   "id": "cytisinicline-vaping-cessation",
+   "drug": "cytisinicline",
+   "brand": "none yet",
+   "codes": "none found",
+   "indication": "Treatment of nicotine dependence for e-cigarette (vaping) cessation in adults who vape and do not smoke",
+   "modality": "small molecule",
+   "target": "alpha4beta2 nicotinic acetylcholine receptor",
+   "mechanism": "The same tablet and dose: partial activation of the alpha4beta2 nicotinic receptor eases craving and withdrawal from nicotine delivered by e-cigarettes.",
+   "stage": "Phase 2",
+   "stageDetail": "The Phase 2 ORCA-V1 (160 adults, 2:1, double-blind, placebo-controlled) met its primary endpoint in 2023. At the end-of-Phase 2 meeting (announced December 2024) the FDA agreed that one well-controlled Phase 3 trial, with ORCA-V1 and the ORCA-OL safety data, could support a supplemental application, and agreed a biochemically verified definition of vaping abstinence. The Phase 3 ORCA-V2 (NCT07392125, about 800 exclusive vapers, 1:1) was registered in February 2026 and is not yet recruiting; the registry's estimated start of 15 May 2026 has passed. The chief executive said on 12 May 2026 that the company hoped to start it in 2026; the latest deck gives the first half of 2027 as a best estimate, with completion in 2028 on my reading of the deck's timeline; the registry, last verified in January 2026, still lists a start of 15 May 2026 and a primary completion of 15 Nov 2026. The rules take the stage as it stands: Phase 2.",
+   "designations": "Breakthrough Therapy (July 2024); Commissioner's National Priority Voucher for vaping cessation (October 2025), which targets an FDA decision one to two months after a complete application. The 10-K says the voucher process must begin within two years set by the FDA, about October 2027 on my reading, which may lapse before ORCA-V2 reads out.",
+   "rights": "As for smoking cessation: owned outside Sopharma's territories, the same Bristol and Sopharma terms; the dosing patents cover vaping as well. Would be added by a supplemental application after the smoking approval.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "The same 40% as the smoking line, where the build-up is given: the same tablet, field force and royalties. The extra sales use the field force already paid for, so they could carry a higher margin; I have not counted that. The model sets no sales outside the US for this use.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "My estimate; no published figure for vaping alone. 17.8M US adults used e-cigarettes in 2024 (7.0%, NHIS). The fact files give no split between those who also smoke and those who only vape; I assume about half (about 9M) only vape. Dual users are counted in the smoking line, and ORCA-V2 enrols only people who vape and do not smoke, so no patient is counted twice. No data were found on how many vapers try to quit or use a medicine; I assume 30% try in a year (2.7M; 53% of smokers do) and that 5% of those take a prescription drug (smokers: about 16%; no drug is approved for vaping today), about 135,000, and that cytisinicline, as the only approved drug against off-label generic varenicline, takes about 70% of them, about 95,000 patients, at the same $1,000 net per patient: about $95M, rounded to $100M, US only. Generic varenicline has more published vaping data (51% against 14% in a youth trial, JAMA 2025). Range $50M to $300M; demand for a prescription and payer coverage for vaping cessation are untested. Off-label use by vapers, once the smoking label exists, would eat into this increment, so the peak is if anything high.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 5,
+   "loeYear": 2037.5,
+   "loeBasis": "The same molecule and patents as the smoking line (the dosing patents name vaping and run to the third quarter of 2040; data exclusivity runs from the first approval), so the same 2037.5. A vaping approval could earn three years of new-clinical-investigation exclusivity to about 2032.75 (my inference), which ends before the date used. Timeline: ORCA-V2 starting about mid-2027 (guided 1H 2027), enrolment and the 12-week primary endpoint about 12 months later per the company's own plan (10-K), so data about mid to late 2028; a supplemental filing about the end of 2028; a priority review on the Breakthrough designation (six months), or one to two months if the voucher still holds; approval and launch to the existing field force about the end of 2029 (2030.0 in the model), with no slack. None of this has been agreed with the FDA beyond the trial design.",
+   "remainingDevCostUSDm": 35,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 25,
+   "posRationale": "Rules (scripts/rnpv-daily-prompt.md): base rate from Phase 2 about 25%; a positive Phase 2 lifts it about halfway toward the Phase 3 rate of about 60%, to about 42. Up: ORCA-V1 was randomized, double-blind and placebo-controlled and met its primary endpoint on cotinine-verified abstinence (31.8% against 15.1%, OR 2.64, p=0.04); the same drug has two positive Phase 3 trials on a similar endpoint in smoking; the FDA agreed that one Phase 3 trial, with ORCA-V1 and the ORCA-OL data, would support a supplemental application, and agreed the endpoint; Breakthrough designation; varenicline, on the same receptor, has worked against placebo in vaping trials (Cochrane risk ratio 2.71, low certainty). Down: ORCA-V1 was small, its confidence interval reached 1.06, and abstinence through week 16 was not significant (23.4% against 13.2%, p=0.15); the Phase 3 has not started and has slipped from 2026 to the first half of 2027 (the registry's 15 May 2026 start, the chief executive's hope on 12 May 2026 to start in 2026, then the deck's first half of 2027); approval needs the smoking approval first (60%); and the voucher may lapse. I set 35, the result of the product below, level with 35 for AbCellera's ABCL635 in menopause symptoms (a positive placebo-controlled Phase 2 on the pivotal endpoint, no approved drug on the same target) and below 42 for CG Oncology's cretostimogene in a second bladder-cancer setting (the same drug positive in an adjacent setting); cytisinicline has proof in the adjacent use like the second but its approval is tied to a first approval still pending. Next step 55%: that ORCA-V2 starts (about 85%) and meets its primary endpoint (about 65%); 35% is about 65% for a positive trial x 90% for the supplemental approval x 60% that the smoking approval is in place.",
+   "keyTrial": "ORCA-V2 (NCT07392125): Phase 3, randomized 1:1, quadruple-masked, placebo-controlled, about 800 adults who vape nicotine daily and do not smoke; cytisinicline 3 mg three times a day for 12 weeks with 16 behavioural support sessions; primary endpoint cotinine-verified (below 10 ng/mL) vaping abstinence in weeks 9 to 12, follow-up to week 24. ORCA-V1 (NCT05431387): Phase 2, 160 adults, 2:1, 12 weeks, 5 US sites.",
+   "efficacy": "ORCA-V1: continuous vaping abstinence in weeks 9 to 12, 31.8% against 15.1% (OR 2.64, 95% CI 1.06 to 7.10, p=0.04); weeks 9 to 16, 23.4% against 13.2% (p=0.15, not significant). The authors said a larger trial with longer follow-up is needed. In ORCA-OL, 24.6% of the 73 exclusive vapers were abstinent in weeks 49 to 52 (open label, no comparator).",
+   "safety": "ORCA-V1: no serious adverse events in either arm; 3.8% stopped cytisinicline for an adverse event; abnormal dreams 12% against 2%, insomnia 10% against 2%, anxiety 9% against 8%. Long-term safety as for the smoking line (ORCA-OL included vapers).",
+   "evidenceGaps": "No Phase 3 data and no start; no reason given for the delay; no planned filing date; what keeps the priority voucher valid is not defined; the share of adult vapers who want to quit or would take a prescription drug is not known; no ICER rating beyond 'promising but inconclusive' against varenicline.",
+   "nextCatalyst": "First patient in ORCA-V2, guided for the first half of 2027; data about mid to late 2028 (my estimate from the company's 12-month plan). The registry, last verified in January 2026, still lists a start of 15 May 2026 and a primary completion of 15 Nov 2026.",
+   "competition": "No drug is approved for vaping cessation. Generic varenicline is used off label and has positive academic trials: 51% against 14% abstinence in weeks 9 to 12 among 16 to 25 year olds (JAMA 2025) and 40% against 20% in Italian adults; further academic trials are registered (Yale, MUSC, Wisconsin). No other company drug for vaping cessation was found.",
+   "categoryName": "Vaping cessation",
+   "categoryArea": "Addiction",
+   "categoryComparators": "Varenicline (generic, off label), nicotine replacement (off label), behavioural support.",
+   "risks": [
+    "ORCA-V2 slips again or is not funded before the smoking launch shows how the drug sells",
+    "The larger trial fails to repeat ORCA-V1's effect, whose lower confidence bound was near no effect",
+    "The smoking approval is delayed or refused, which stops this use too",
+    "Few vapers seek a prescription drug, and payers treat it as a lifestyle use"
+   ],
+   "sources": [
+    {
+     "name": "Rigotti et al., ORCA-V1, JAMA Internal Medicine",
+     "date": "2024.08.01",
+     "url": "https://doi.org/10.1001/jamainternmed.2024.1313"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05431387 (ORCA-V1)",
+     "date": "2026.01.14",
+     "url": "https://clinicaltrials.gov/study/NCT05431387"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07392125 (ORCA-V2)",
+     "date": "2026.02.06",
+     "url": "https://clinicaltrials.gov/study/NCT07392125"
+    },
+    {
+     "name": "Achieve release: Commissioner's National Priority Voucher for vaping cessation",
+     "date": "2025.10.17",
+     "url": "https://ir.achieverx.com/news-events/press-releases/detail/243/achieve-life-sciences-receives-fda-commissioners-national-priority-voucher-for-cytisinicline-for-treatment-of-nicotine-dependence-for-e-cigarette-or-vaping-cessation"
+    },
+    {
+     "name": "FDA: Commissioner's National Priority Voucher pilot programme",
+     "date": "2026.10.19",
+     "url": "https://www.fda.gov/industry/commissioners-national-priority-voucher-cnpv-pilot-program"
+    },
+    {
+     "name": "Achieve 10-K for 2025 (end-of-Phase 2 agreement, voucher time limit)",
+     "date": "2026.03.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526120690/achv-20251231.htm"
+    },
+    {
+     "name": "AchieveRx corporate presentation (undated, November or December 2026)",
+     "date": "2026.12.01",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_8e4aad1a757eba64c708ce833e57482d/achievelifesciences/db/1085/11788/pdf/QUIT_Corporate_Deck_Final.pdf"
+    },
+    {
+     "name": "Q1 2026 earnings call transcript (Motley Fool; secondary source)",
+     "date": "2026.05.12",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/12/achieve-achv-q1-2026-earnings-transcript/"
+    },
+    {
+     "name": "Evins et al., varenicline for vaping cessation in young people, JAMA",
+     "date": "2025.06.03",
+     "url": "https://doi.org/10.1001/jama.2025.3810"
+    },
+    {
+     "name": "Butler et al., Cochrane living review: interventions for quitting vaping",
+     "date": "2025.11.25",
+     "url": "https://doi.org/10.1002/14651858.CD016058.pub3"
+    },
+    {
+     "name": "CIDRAP Public Health Alert: tobacco use among US adults, 2023 to 2024 (NHIS)",
+     "date": "2026.03.10",
+     "url": "https://www.cidrap.umn.edu/public-health-alerts/public-health-alerts-tobacco-use-among-us-adults-2023-2024"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Achieve 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526455463/achv-20260930.htm"
+  },
+  {
+   "name": "Achieve 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526344624/achv-20260630.htm"
+  },
+  {
+   "name": "Achieve 10-Q for the quarter ended 31 Mar 2026",
+   "date": "2026.05.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526218177/achv-20260331.htm"
+  },
+  {
+   "name": "Achieve 10-K for 2025",
+   "date": "2026.03.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526120690/achv-20251231.htm"
+  },
+  {
+   "name": "Achieve Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526455404/achv-ex99_1.htm"
+  },
+  {
+   "name": "AchieveRx Q3 2026 results release (company site)",
+   "date": "2026.11.10",
+   "url": "https://ir.achieverx.com/news-events/press-releases/detail/277/achieverx-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "Achieve Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526344571/achv-ex99_1.htm"
+  },
+  {
+   "name": "Achieve Q1 2026 results release",
+   "date": "2026.05.12",
+   "url": "https://ir.achieverx.com/news-events/press-releases/detail/260/achieve-life-sciences-reports-first-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "Achieve 8-K: April 2026 private placement, warrants and chief executive change",
+   "date": "2026.04.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526159189/achv-20260415.htm"
+  },
+  {
+   "name": "Achieve 8-K: $150.0M at-the-market agreement with Jefferies",
+   "date": "2026.08.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526352229/achv-20260814.htm"
+  },
+  {
+   "name": "Achieve 8-K: chief financial officer change",
+   "date": "2026.10.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526410781/achv-20261001.htm"
+  },
+  {
+   "name": "Achieve 8-K: annual meeting, authorized shares raised to 300,000,000",
+   "date": "2026.07.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526296174/achv-20260702.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Achieve (read 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://data.sec.gov/submissions/CIK0000949858.json"
+  },
+  {
+   "name": "SEC XBRL company facts for Achieve (read 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000949858.json"
+  },
+  {
+   "name": "AchieveRx release: new name and ticker QUIT",
+   "date": "2026.11.09",
+   "url": "https://ir.achieverx.com/news-events/press-releases/detail/276/achieve-life-sciences-becomes-achieverx-the-quit-company-and-will-trade-under-the-ticker-quit"
+  },
+  {
+   "name": "AchieveRx press release list (checked 14 Dec 2026)",
+   "date": "2026.12.14",
+   "url": "https://ir.achieverx.com/news-events/press-releases"
+  },
+  {
+   "name": "Achieve release: complete response letter for the cytisinicline NDA",
+   "date": "2026.06.22",
+   "url": "https://ir.achieverx.com/news-events/press-releases/detail/264/achieve-life-sciences-receives-complete-response-letter-from-fda-for-cytisinicline-nda"
+  },
+  {
+   "name": "Achieve release: operational progress, technology transfer to Adare and expected complete response letter",
+   "date": "2026.04.15",
+   "url": "https://ir.achieverx.com/news-events/press-releases/detail/256/achieve-life-sciences-announces-operational-progress-including-completion-of-technology-transfer-to-adare-pharma-solutions"
+  },
+  {
+   "name": "Achieve release: NDA accepted, PDUFA date 20 Jun 2026, safety exposure met",
+   "date": "2025.11.03",
+   "url": "https://ir.achieverx.com/news-events/press-releases/detail/246/achieve-life-sciences-meets-key-milestones-advancing-cytisinicline-nda-for-smoking-cessation"
+  },
+  {
+   "name": "Achieve release: Commissioner's National Priority Voucher for vaping cessation",
+   "date": "2025.10.17",
+   "url": "https://ir.achieverx.com/news-events/press-releases/detail/243/achieve-life-sciences-receives-fda-commissioners-national-priority-voucher-for-cytisinicline-for-treatment-of-nicotine-dependence-for-e-cigarette-or-vaping-cessation"
+  },
+  {
+   "name": "Achieve release: 52-week ORCA-OL safety data (ATS 2026)",
+   "date": "2026.05.19",
+   "url": "https://ir.achieverx.com/news-events/press-releases/detail/262/achieve-life-sciences-presents-safety-data-from-52-weeks-of-continuous-cytisinicline-treatment"
+  },
+  {
+   "name": "Achieve release: 52-week ORCA-OL results (CHEST 2026)",
+   "date": "2026.10.21",
+   "url": "https://ir.achieverx.com/news-events/press-releases/detail/274/achieve-life-sciences-presents-52-week-cytisinicline-results-for-smoking-and-vaping-cessation-at-chest-2026"
+  },
+  {
+   "name": "AchieveRx corporate presentation (undated, November or December 2026)",
+   "date": "2026.12.01",
+   "url": "https://d1io3yog0oux5.cloudfront.net/_8e4aad1a757eba64c708ce833e57482d/achievelifesciences/db/1085/11788/pdf/QUIT_Corporate_Deck_Final.pdf"
+  },
+  {
+   "name": "Q1 2026 earnings call transcript (Motley Fool; secondary source)",
+   "date": "2026.05.12",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/05/12/achieve-achv-q1-2026-earnings-transcript/"
+  },
+  {
+   "name": "AJMC: FDA complete response letter for cytisinicline cites manufacturing deficiencies",
+   "date": "2026.06.22",
+   "url": "https://www.ajmc.com/view/fda-issues-complete-response-letter-for-cytisinicline-nda-citing-manufacturing-deficiencies"
+  },
+  {
+   "name": "Rigotti et al., ORCA-2, JAMA",
+   "date": "2023.07.11",
+   "url": "https://doi.org/10.1001/jama.2023.10042"
+  },
+  {
+   "name": "Rigotti et al., ORCA-3, JAMA Internal Medicine",
+   "date": "2025.06.01",
+   "url": "https://doi.org/10.1001/jamainternmed.2025.0628"
+  },
+  {
+   "name": "Rigotti et al., ORCA-V1, JAMA Internal Medicine",
+   "date": "2024.08.01",
+   "url": "https://doi.org/10.1001/jamainternmed.2024.1313"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04576949 (ORCA-2; posted results)",
+   "date": "2026.01.15",
+   "url": "https://clinicaltrials.gov/study/NCT04576949"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05206370 (ORCA-3; posted results)",
+   "date": "2026.01.14",
+   "url": "https://clinicaltrials.gov/study/NCT05206370"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05431387 (ORCA-V1)",
+   "date": "2026.01.14",
+   "url": "https://clinicaltrials.gov/study/NCT05431387"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06435221 (ORCA-OL)",
+   "date": "2026.12.14",
+   "url": "https://clinicaltrials.gov/study/NCT06435221"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07392125 (ORCA-V2)",
+   "date": "2026.02.06",
+   "url": "https://clinicaltrials.gov/study/NCT07392125"
+  },
+  {
+   "name": "FDA: Commissioner's National Priority Voucher pilot programme",
+   "date": "2026.10.19",
+   "url": "https://www.fda.gov/industry/commissioners-national-priority-voucher-cnpv-pilot-program"
+  },
+  {
+   "name": "Achieve release: two US dosing patents granted (expiry 2040)",
+   "date": "2021.08.11",
+   "url": "https://ir.achieverx.com/news-events/press-releases/detail/23/achieve-announces-two-patents-granted-by-uspto-for-novel-cytisinicline-dosing-and-administration-regimen"
+  },
+  {
+   "name": "Google Patents: US 11,083,715 B2 (dosing)",
+   "date": "2026.12.14",
+   "url": "https://patents.google.com/patent/US11083715B2/en"
+  },
+  {
+   "name": "Google Patents: US 11,459,328 B2 (cytisine salts)",
+   "date": "2026.12.14",
+   "url": "https://patents.google.com/patent/US11459328B2/en"
+  },
+  {
+   "name": "CDC MMWR 73(29): quit attempts and cessation medicine use among US adults, 2022",
+   "date": "2024.07.25",
+   "url": "https://www.cdc.gov/mmwr/volumes/73/wr/mm7329a1.htm"
+  },
+  {
+   "name": "CDC MMWR 72(18): smoking by health insurance type, 2021",
+   "date": "2023.05.05",
+   "url": "https://www.cdc.gov/mmwr/volumes/72/wr/mm7218a1.htm"
+  },
+  {
+   "name": "CIDRAP Public Health Alert: tobacco use among US adults, 2023 to 2024 (NHIS)",
+   "date": "2026.03.10",
+   "url": "https://www.cidrap.umn.edu/public-health-alerts/public-health-alerts-tobacco-use-among-us-adults-2023-2024"
+  },
+  {
+   "name": "NCHS Health E-Stat 115: cigarette and e-cigarette use among adults, 2024",
+   "date": "2026.03.01",
+   "url": "https://www.cdc.gov/nchs/data/hestat/hestat115.htm"
+  },
+  {
+   "name": "CDC: coverage for tobacco cessation treatments (ACA and Medicaid; archived page)",
+   "date": "2021.06.02",
+   "url": "https://archive.cdc.gov/www_cdc_gov/tobacco/quit_smoking/cessation/coverage/index.htm"
+  },
+  {
+   "name": "ICER final evidence report release: medication for smoking cessation",
+   "date": "2026.02.12",
+   "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-final-evidence-report-on-medication-for-smoking-cessation/"
+  },
+  {
+   "name": "ICER evidence report release (ratings and panel votes)",
+   "date": "2025.12.11",
+   "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-evidence-report-on-medication-for-smoking-cessation/"
+  },
+  {
+   "name": "Varenicline tartrate tablets US label (Rhodes Pharmaceuticals, DailyMed)",
+   "date": "2025.09.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b671433-470f-4a13-9a70-c1d9224ce744"
+  },
+  {
+   "name": "SingleCare: generic varenicline prices",
+   "date": "2026.12.14",
+   "url": "https://www.singlecare.com/prescription/varenicline-tartrate"
+  },
+  {
+   "name": "Anthenelli et al., EAGLES trial, Lancet",
+   "date": "2016.06.18",
+   "url": "https://doi.org/10.1016/S0140-6736(16)30272-0"
+  },
+  {
+   "name": "Courtney et al., cytisine against varenicline, JAMA",
+   "date": "2021.07.06",
+   "url": "https://doi.org/10.1001/jama.2021.7621"
+  },
+  {
+   "name": "Walker et al., cytisine against varenicline in Maori smokers, Addiction",
+   "date": "2021.10.01",
+   "url": "https://doi.org/10.1111/add.15489"
+  },
+  {
+   "name": "Pfizer 2007 Financial Report (Chantix/Champix sales 2006 and 2007)",
+   "date": "2008.02.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000078003/000093041308001360/c52104_ex13.htm"
+  },
+  {
+   "name": "Pfizer 2009 Financial Report (Chantix/Champix sales 2008 and 2009)",
+   "date": "2010.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000119312510042425/dex13.htm"
+  },
+  {
+   "name": "Pfizer 2019 10-K, revenue by product (Chantix/Champix 2017 to 2019)",
+   "date": "2020.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800320000014/R27.htm"
+  },
+  {
+   "name": "Pfizer Q4 2021 results release (Chantix after the recall)",
+   "date": "2022.02.08",
+   "url": "https://sec.gov/Archives/edgar/data/0000078003/000007800322000003/pfe-12312021xex99.htm"
+  },
+  {
+   "name": "Orexigen 10-Q for Q3 2017 (Contrave net sales)",
+   "date": "2017.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1382911/000156459017023621/orex-10q_20170930.htm"
+  },
+  {
+   "name": "Tonix Q3 2026 results release (Tonmya sales and sales force)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001430306/000149315226050621/ex99-01.htm"
+  },
+  {
+   "name": "Pharmaceutical Journal: cytisine to be available in the UK from January 2024",
+   "date": "2023.12.14",
+   "url": "https://pharmaceutical-journal.com/article/news/smoking-cessation-medicine-cytisine-to-be-available-in-january-2024-distributor-confirms"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07766655 (Axsome SUMMIT, AXS-05 in smoking cessation)",
+   "date": "2026.12.14",
+   "url": "https://clinicaltrials.gov/study/NCT07766655"
+  },
+  {
+   "name": "Psychiatric Times: first patient dosed in Axsome's SUMMIT Phase 3",
+   "date": "2026.08.31",
+   "url": "https://www.psychiatrictimes.com/view/first-patient-dosed-in-phase-3-summit-trial-of-axs-05-for-smoking-cessation"
+  },
+  {
+   "name": "Evins et al., varenicline for vaping cessation in young people, JAMA",
+   "date": "2025.06.03",
+   "url": "https://doi.org/10.1001/jama.2025.3810"
+  },
+  {
+   "name": "Butler et al., Cochrane living review: interventions for quitting vaping",
+   "date": "2025.11.25",
+   "url": "https://doi.org/10.1002/14651858.CD016058.pub3"
+  },
+  {
+   "name": "Epstein Becker Green: Medicare drug price negotiation timing for small molecules and biologics",
+   "date": "2025.05.02",
+   "url": "https://www.ebglaw.com/health-law-advisor/medicare-drug-price-negotiation-program-the-inflation-reduction-act-pill-penalty-and-other-ira-reforms-on-the-horizon-for-2026"
+  },
+  {
+   "name": "Zacks SCR sponsored research on QUIT (revenue model and valuation; company-sponsored)",
+   "date": "2026.11.18",
+   "url": "https://s27.q4cdn.com/906368049/files/News/2026/Zacks_SCR_Research_11182026_QUIT_Vandermosten.pdf"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.11.12",
+   "url": "https://stockanalysis.com/stocks/quit/forecast/"
+  },
+  {
+   "name": "Finviz copy of the release on the new name and ticker (secondary source)",
+   "date": "2026.11.09",
+   "url": "https://finviz.com/news/419026/achieve-life-sciences-becomes-achieverx-the-quit-company-and-will-trade-under-the-ticker-quit"
+  },
+  {
+   "name": "Achieve Q3 2026 10-Q, warrants note (R15): April 2026 common warrants, expiry on approval, early exercises",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526455463/R15.htm"
+  },
+  {
+   "name": "Achieve Q3 2026 10-Q, Sopharma agreements note (R12): NDA manufacturers, arbitration, Extab contingent payment",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526455463/R12.htm"
+  },
+  {
+   "name": "AchieveRx release: new hire inducement awards (189,000 options and 199,000 restricted stock units)",
+   "date": "2026.12.08",
+   "url": "https://ir.achieverx.com/news-events/press-releases/detail/279/achieverx-announces-new-hire-inducement-awards"
+  }
+ ],
+ "researchNotes": "Researched on request on 14 Dec 2026 from three fact files (finances; drugs, trials, regulatory and patents; market and competitors) compiled that day from SEC filings and XBRL data, company releases and its corporate deck, ClinicalTrials.gov, PubMed, CDC and NHIS reports, ICER, FDA pages and rivals' filings. The Motley Fool transcript, the Finviz copy, stockanalysis.com and the sponsored Zacks note are secondary sources and are marked so. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): smoking cessation $163M (about all of the drug value), vaping cessation about nothing ($0.1M: its risk-weighted value and development cost nearly cancel); drugs $163M; plus net cash $190M (cash $202.7M less debt $13.1M) = equity $352M; $2.56 per diluted share (137.64M, every warrant by the treasury method), -53% against $5.41. After costs (present value of the spending $236M over 2.85 years, no raise and no new shares) $0.84 (-84%); stress test $1.88 (-65%); stress test after costs -$0.01 (-100%, after $24M of vaping development the stress test drops). At the 14 Dec 2026 close of $5.20 the gaps are -51% and -84%. What the market pays for: at $5.41 the diluted market value is $745M, less $190M of net cash = $555M; on the basic count, $595M less $190M = $406M, which is the page's own figure and is consistent (basic market value against reported net cash). Dilution: basic shares 110.03M; diluted 137.64M with every warrant by the treasury method; about 197.4M with every warrant, option and unit in full. The April warrants bring $150.4M and 42.86M shares only on approval. The costs the model leaves out are $236M in present value against equity of $352M, so $0.84 a share is left; no new shares are assumed. No going-concern doubt is stated now: the 10-K for 2025 carried one, and each 10-Q since the April 2026 placement says only that the company expects to meet its obligations for the next twelve months. The shares are well above $1, so no listing rule on price is in play. Weighted by state: the engine holds one share count and one cash figure, so it cannot hold warrants exercised only on approval. If approved (60%), the warrants are exercised, 165.45M shares and cash of $353.1M, the smoking line certain and the vaping line at 35/60 = 58%, the launch excess charged in full ($111M a year): $3.85 a share and $2.22 after costs. If refused (40%), no exercise, 122.59M shares, cash of $202.7M, both uses nothing and only $5M of the vaping trial's cost spent (the reviewer's assumption; with the full cost charged the engine gives $1.27): $1.34 a share, and after costs -$0.17 with the overhead of $76M a year charged in full, or $0.80 if the company cuts to about $40M a year to 2028.75 (the reviewer's assumption). Weighted: about $2.85 a share; after costs about $1.26 to $1.65. The printed $2.56 and $0.84 are the tracker's convention and the cautious side; the first draft's count prints $3.04 and $1.61. All are far below $5.41. Stress test: it drops the vaping line, which is before Phase 3, with its $24M of risk-weighted development; it cuts the smoking line's odds from 60% to 40% and its sales value by a quarter (the line falls from $163M to $69M); cash and debt are unchanged. That leaves $259M, $1.88 a share (-65%). After costs, with the $236M of spending and the $24M of dropped development taken off, about nothing is left (-$0.01). Neither the model value nor the value after costs survives it. On the first draft's count the two figures would be $2.47 and $0.90. Sensitivities (each run on the engine; value per share, then after costs): every approval certain $3.74 and $2.02 (stress test $2.33 and $0.40); smoking approval certain $3.46 and $1.75; approval odds of the smoking line 70% instead of 60%, $2.78 and $1.07, 55% $2.45 and $0.73, 50% $2.33 and $0.62; the smoking application failing for good (both uses at zero) $1.13 on 137.64M shares and $1.27 on 122.59M, the April warrants never exercised; both launches a year later with costs charged a year longer, $2.29 and $0.09; margin on both lines 48% $2.86 and $1.15, 35% $2.37 and $0.65, 32% $2.25 and $0.54; smoking peak $265M with a 35% margin $2.25 and $0.54; smoking peak $150M $1.88 and $0.17, $165M $1.95 and $0.23, $265M $2.40 and $0.68, $330M (the first draft's) $2.69 and $0.98, $500M $3.46 and $1.75, $650M $4.14 and $2.42, $700M (the first draft's top of range) $4.36 and $2.65, $2.5B (the unverified Seeking Alpha figure for both uses, applied to smoking alone) $12.49; years to peak 5 $2.68 and $0.97, 7 $2.44 and $0.73; exclusivity two years shorter (2035.5) on both lines $2.25 and $0.54, on the smoking line alone $2.30 and $0.59, to 2040 on both $2.86 and $1.14; vaping at zero odds $2.48 and $0.77 (its risk-weighted development is still charged), the vaping line deleted $2.56 and $0.84 (stress test after costs $0.16), the first draft's vaping inputs (40%, 65%, 2029.75) $2.59 and $0.87, vaping peak $300M $2.90 and $1.19, $50M $2.47 and $0.76; spending at the first draft's $76M a year, after costs $1.21 (stress test after costs $0.36), without stock compensation ($67M) $1.37, $109M $0.63, $111M (the launch excess unweighted) $0.60; a raise of $40M, after costs $1.02, of $100M $1.22; the convertible loan's second $5.0M converted (debt $8.1M, 138.67M shares) $2.58 and $0.87; the 199,000 units of 8 Dec 2026 counted, no change at two decimals; the April warrants in full with their $150.4M (165.45M shares, cash $353.1M) $3.04 and $1.61, stress test $2.47 and $0.90, and with the first draft's $330M peak as well $3.15 and $1.72; none of the April warrants counted (122.59M) $2.87 and $0.95; the first draft's other inputs with the treasury count alone $2.72 and $1.38, stress test $1.95 and $0.42; the commercial checker's set on this count (peak $330M, five years to peak, the first draft's vaping inputs, spending $97M) $2.86 and $1.14. The $5.41 price equals the model value at about $932M of smoking peak sales and the value after costs at about $1,312M; at $5.20 the figures are about $885M and $1,266M. The mean analyst target of $13.75 needs about $3.5B of smoking peak sales on the roughly 171.4M shares diluted at that price (about $2.8B on 137.64M). Choices that follow the tracker's conventions: every warrant by the treasury method at the share price, with no exercise cash added (the April 2026 warrants included); complete-response band of 50% to 60% from the daily rules (set at 60); tax losses not valued; royalties taken off the margin; the $2.0M Sopharma approval payment and up to $4.7M of Bristol milestones charged in full in the smoking line's remaining cost (the engine charges a filed drug's cost at full weight; weighting the Sopharma payment by the 60% odds would add under $0.01 a share); stock compensation counted as a cost; cash at 30 Sep 2026 without the cash used since. Smoking line remaining cost $25M: work to launch on the resubmission, Adare validation and stability, inspection readiness and labelling at about $18M (Q3 R&D was $6.2M, about $25M a year, most of it manufacturing and supply chain, for the 0.85 year to launch less what ORCA-V2 start-up takes), including about $4M left on the $5.6M of Adare development contracts; plus $2.0M to Sopharma and up to about $4.7M to Bristol; post-marketing requirements are unknown and not included. Vaping line remaining cost $35M: ORCA-V2's 800 patients at about $30,000 each (ORCA-OL, 479 patients over about 17 months, appears to have cost about $15M, from the $8.3M fall in clinical costs in the nine months after it ended) = about $24M, plus about $11M for the supplemental filing, drug supply and the voucher process. Where the fact files disagree: the University of Bristol milestones are up to $4.8M in the pipeline file and $3.2M plus $1.7M in the finance file; I use about $4.7M left after $125,000 paid. ORCA-OL discontinuation for treatment-related events is 5.7% (19 May 2026) or 3.6% (21 Oct 2026); unresolved. The 10-Q's anti-dilutive warrant count is 243,357 below its warrant table, the size of the pre-funded warrants; I use the table. The 28-share gap between the cover count and the 30 Sep count plus the 257,495 warrant shares is not explained. The deck dates the ORCA-V2 start to 1H 2027 while the registry still shows 15 May 2026; I use the deck. Not found, and it matters: any announcement of the resubmission (releases to 8 Dec 2026, EDGAR to 16 Nov 2026), its class and goal date, any post-letter FDA meeting; the Sopharma arbitration schedule; the causes of the deaths in ORCA-2 and ORCA-3; a list price, payer plans or launch budget; a company peak-sales figure or a verified published one; the share of adult vapers who only vape or want to quit; options by exercise price at 30 Sep 2026 (the split in sharesNote uses the 31 Dec 2025 range table); how the chief executive's 11.7M share-price units divide among the eight steps; consensus revenue beyond the next year (paywalled); headcount after 2025; Medicaid's likely share of use; the months of stability data in the resubmission; who makes the active ingredient named in the NDA (the 10-Q says the NDA named third-party manufacturers, not Sopharma), which also bears on the April 2026 tariff proclamation. Earlier drugs: none; the company describes cytisinicline in smoking and vaping as its only programmes, and the predecessor OncoGenex and Sonus cancer programmes on the registry ended by 2017. The quick first-pass row for this company (25 Nov 2026) used $800M and $400M of peak sales, 80% and 35% odds and 141.6M diluted shares; this record replaces it and does not rest on it. Second check, 14 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs, shares and facts, and a reviewer then decided on their proposals and added changes of his own. Changes: the April 2026 warrants counted by the treasury method like every other warrant, with no exercise cash, so diluted shares from 165.45M to 137.64M and cash from $353.2M to $202.7M, because their $150.4M comes only on approval and the first draft's count credited it to the 40% state in which the drug is refused (it made the warrants raise the value per share); the yearly cost from $76M to $97M, because the draft's own basis found launch selling cost about $150M above what the stepped margin credits and left it out: $35M a year of it, weighted by the 60% odds, $21M a year, is now charged; smoking peak sales from $330M to $300M, because the count of US smokers fell about 6.5% a year from 2022 to 2024, not 3%, so about 17M smokers at the peak year in place of 20M; the vaping line's approval odds from 40% to 35% and its next-step odds from 65% to 55%, because the draft's own product used 70% for the smoking approval against its own 60% and its own catalyst gave only 65% that the trial even starts by mid-2027, and its launch from 2029.75 to 2030.0, because the timeline leaves no slack. Corrected: the NDA named third-party manufacturers and not Sopharma, which is arbitrating over that, and who makes the active ingredient named in the NDA is not disclosed (the draft said Sopharma supplies it); the smoker count's decline and the 44% prescription share are now stated, the second as approximate; the 1.7M smokers a year on a prescription drug is now this record's estimate for the early 2030s, about 1.5M; the Contrave and Tonmya figures were not first-year sales (Contrave's about $80M a year was its third year, Tonmya's $15.0M a quarter a rate of about $60M a year); generic varenicline's $45 a month could not be traced, so only the lowest discount-card price of about $29 is given; the vaping trial has slipped once, from 2026 to the first half of 2027, not twice; the FDA agreed that one Phase 3 trial with the earlier data would support a supplemental application, not that it will suffice; the vaping completion in 2028 is a reading of the deck; vaping approval and launch are about the end of 2029; and the serious-event counts by arm are added. Grades and read: both checkers and the review kept Short-lived for the long-term assets (a second partial agonist at varenicline's receptor with comparable efficacy against a cheap generic, and no composition patent), Proven in a controlled trial for the pipeline (two randomized Phase 3 trials; the letter was about manufacturing and labelling), and Not cheap on closer look, since the price is above the model value on every count. The first draft gave $3.17 a share (-41%), $2.05 after costs, $2.53 in the stress test and $1.26 after costs; the final inputs give $2.56 (-53%), $0.84, $1.88 and -$0.01. Not taken: the odds checker's smoking odds of 55%, because the top of the 50% to 60% band is supported by two large controlled trials, a delivered safety database and three commercial-scale batches at the replacement maker, and his reasons are already in the rationale ($2.45 and $0.73); the commercial checker's five years to peak, because it raises the value and the launches he cites bear on first-year sales, not on the time to peak ($2.68 and $0.97). Weighted by the state of approval (above): about $2.85 a share and $1.26 to $1.65 after costs. New since the draft: nothing; no resubmission announced, no 8-K since 10 Nov 2026, and inducement awards to eight new employees on 8 Dec 2026. Checked again when the changes were applied: the SEC's 8-K list (newest 10 Nov 2026) and the company's release list (newest 8 Dec 2026, inducement awards; no resubmission or share sale); the warrant table and the April warrants' terms in the 10-Q note (42,861,074 at $3.51, lapsing on the later of the 20th business day after approval is announced and the 20th after holders are told, 6,657,495 exercised in the third quarter for $23,367,807); the Sopharma note (the June 2025 NDA named third-party manufacturers because the company doubted Sopharma could pass a pre-approval inspection; the July 2026 arbitration demand seeks damages and an order naming Sopharma in any future NDA; the $2.0M approval payment at a fair value of $1.4M); the 10-Q cover's 110,034,457 shares at 10 Nov 2026 and cash of $59.736M and securities of $141.782M at 30 Sep 2026; deaths and serious events by arm in the registry's posted results for ORCA-3 (0 of 262, 1 of 263 and 3 of 260 deaths; serious events 8, 8 and 8) and ORCA-2 (0 of 270, 1 of 269 and 0 of 270; 3, 10 and 8); and 9.9% of adults smoking in 2024 (NCHS) and 11.6% in 2022 with 53.3% trying to quit and 36.3% of those using a medicine (MMWR). Not re-checked: the complete response letter itself (not public; its content is the company's account); how many months of stability data the resubmission will carry, its review class and any FDA meeting since the letter; who makes the active ingredient named in the NDA; a list price, payer plans, the field-force size and the launch budget, so the $1,000 per patient, the 15% share, the 40% margin and the launch cost are assumptions; the causes of the five deaths; which ORCA-OL discontinuation figure is right; the 10-Q's liquidity paragraph (the reviewer's fetch cut the filing short; the fact file's reading stands); the sizes of the 6 Oct and 2 Nov 2026 inducement awards and the option prices at 30 Sep 2026; the arbitration's schedule and forum; whether the tablet uses the patented salt; the share of vapers who want a prescription; the peers' odds for DBV and Telix beyond their records in this tracker. www.sec.gov refused a plain scripted request, so its pages were read through a fetch tool, and the registry's pages through its API. For the owner, one choice is open. Counting the April warrants in full with their $150.4M, as first drafted, would print $3.04, $1.61, $2.47 and $0.90; the read is the same. A second point for the owner, not about this record: the Axsome record values AXS-05 in smoking cessation on 34M US smokers and about $9,000 a patient, which the evidence gathered here (25.2M smokers in 2024; generic varenicline; ICER's $1,900 to $2,700) does not support.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares fell 28% to $2.90 on 24 Mar 2026, the day the 10-K and results disclosed two FDA inspection findings at the drug-product plant, a launch moved to 2027 and a going-concern doubt (the link is an inference; no other news that day); rose 35% to $4.81 on 16 Apr 2026, when a $180M placement and a new chief executive were announced, a day after the company said a complete response letter was expected; and closed at a high of $8.53 on 19 Aug 2026 before falling back to $5.41 on 11 Dec 2026 ($5.20 on 14 Dec). The market pays about $555M above net cash for one drug on the diluted count (137.64M x $5.41 = $745M, less $190M; the same $555M as on the first draft's count, because the treasury method is neutral at the share price), or $406M on the basic count. The model puts the drug at $163M (smoking $163M, vaping about nothing), which with $190M of net cash gives $2.56 per diluted share, -53% against the price, before overhead and launch cost the model does not charge. The difference is the commercial case: the model takes about 270,000 US patients a year at about $1,000 each against generic varenicline; the price needs peak sales of about $0.93B on the model value and about $1.31B after costs, and the mean analyst target of $13.75 about $3.5B on the roughly 171M shares diluted at that price ($2.8B on 137.64M).",
+  "marketFears": [
+   "The resubmission slips, or Adare's inspection brings a second complete response letter",
+   "Generic varenicline at about $29 a month (lowest discount-card price, SingleCare, 14 Dec 2026) and ICER's finding of no shown benefit over it hold down price and coverage",
+   "A first primary-care launch by a small company with new management",
+   "Sopharma's arbitration over supply and the right to name the manufacturer",
+   "Heavy dilution from warrants and the chief executive's share-price awards",
+   "The vaping Phase 3 has not started and has slipped from 2026 to the first half of 2027"
+  ],
+  "closesGap": [
+   {
+    "event": "NDA resubmission (guided Q4 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "FDA classification of the resubmission and goal date (estimated)",
+    "date": "2027-01-31"
+   },
+   {
+    "event": "ORCA-V2 first patient (guided 1H 2027)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "FDA decision (guided by end of Q2 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "US launch: price, coverage and sales force (estimated)",
+    "date": "2027-10-01"
+   },
+   {
+    "event": "First quarter of sales reported with 2027 results (estimated)",
+    "date": "2028-03-15"
+   }
+  ],
+  "trapRisks": [
+   "Payers require a step through generic varenicline: at $150M of smoking peak sales the model value is $1.88 a share and $0.17 after costs.",
+   "A second complete response letter after Adare's inspection: a year's delay takes the model value to $2.29 and the value after costs to $0.09; a final refusal, with the April warrants never exercised, leaves about $1.27 a share before costs (122.59M shares and $202.7M of cash).",
+   "Launch selling cost above even what is now charged: the spending holds $21M a year of the launch excess, weighted by the approval odds; charged in full the value after costs is $0.60.",
+   "The Sopharma arbitration ends in damages or a supply order that the model does not charge.",
+   "A challenge to the 2040 dosing patents brings generics close to the end of data exclusivity, about 2035: exclusivity two years shorter gives $2.25 a share.",
+   "The chief executive's share-price awards (up to 11.7M units at $6.78 to $30.51) and the $3.00 warrants dilute any rise in the price."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $201.5M at 30 Sep 2026, plus about $1.2M from warrants exercised since; debt is a $13.1M convertible loan amortizing to June 2028. Operating cash use was $26.1M in nine months ($8.4M in Q3); Q3 operating expenses were $20.5M including $7.7M of stock compensation. The April 2026 placement raised $180M gross ($168.2M net) at $3.635 a share with a warrant, and its 42.86M warrants at $3.51 must be exercised within 20 business days of approval, bringing about $150.4M. 6,657,495 of those warrants were exercised early, in the third quarter of 2026, for $23.4M. A $150M at-the-market programme (August 2026) was unused at 30 Sep 2026. Shares: 110.03M basic; 137.64M diluted with every warrant by the treasury method; about 197.4M with every warrant, option and unit in full; the April warrants bring $150.4M and 42.86M shares only on approval. No going-concern doubt is stated now: the 10-K for 2025 carried one, and each 10-Q since the April 2026 placement says only that the company expects to meet its obligations for the next twelve months; the shares are well above $1, so no listing rule on price is in play. If the drug is approved, from 30 Sep 2026 to 2029.75 the cash in ($202.7M, the warrants' $150.4M and about $23M of profit) against the cash out (about $138M of overhead without stock compensation, $60M of development, the $13.1M loan and $116M to $156M of launch selling beyond the margin) leaves a surplus of about $10M to $50M, thin and resting on the warrant cash; the at-the-market programme is the likely source of any shortfall. If it is refused, no warrant cash comes and there is no launch to fund, and $202.7M covers the reduced company for several years. No raise is assumed.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $352M, or $2.56 per diluted share (137.64M shares, every warrant by the treasury method), against the $5.41 price, a gap of -53%; after $97M a year of overhead, pre-launch and launch cost to 2029.75 (present value $236M) and no raise, so no new shares, it is $0.84 (-84%), and the stress test gives $1.88 (-65%) and about nothing after costs (-$0.01). Basic shares are 110.03M, and every warrant, option and unit in full would be about 197.4M; no going-concern doubt is stated now. Weighted by the state of approval, because the April warrants bring $150.4M and 42.86M shares only on approval, the value is about $2.85 a share and $1.26 to $1.65 after costs; the first draft's count, with those warrants in full and their cash, gives $3.04 and $1.61. The price equals the model value at about $932M of smoking peak sales and the value after costs at about $1,312M, against the $300M modelled and Chantix's best year of $1,107M worldwide with no generic rival; every approval certain gives $3.74 a share and $2.02 after costs, so no decision by the FDA closes the gap, and $650M of peak sales, the top of the range I think plausible, gives $4.14 and $2.42. The shares are cheap on this model only if the drug sells several times what generic competition and the recent primary-care launches suggest, or the company is bought."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "cytisinicline 3 mg tablet, smoking cessation",
+  "reason": "Cytisinicline has controlled proof (two positive Phase 3 trials and a 52-week safety study) and Achieve owns it outside Sopharma's territories, but as a ten-year holding it is close to a me-too: it acts on the same receptor as varenicline, which is now a cheap generic, and ICER's panel found no shown net benefit over it; its advantage is tolerability. It has no composition patent, so protection rests on data exclusivity to about the end of 2034 and dosing and salt patents to 2039 to 2040 on a molecule used abroad for decades, and generic cytisine is already sold in Europe and the UK. It is one drug, not yet approved, with a second use not yet in Phase 3. Solid was considered, for the controlled proof and patents that may hold to 2040; I take the lower grade because the asset is a near copy of a generic mechanism with patents open to challenge.",
+  "exclusivityThrough": "2037.5 (my midpoint; data exclusivity with the stay to about the end of 2034, dosing patents to 2040)",
+  "threats": [
+   "Generic varenicline sets the price and payers require a step through it",
+   "A patent challenge brings generic cytisinicline soon after data exclusivity ends, about 2035",
+   "A late safety finding or a label with varenicline-like warnings"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Short-lived by both checkers and the review: by the definition the asset is a me-too, a second partial agonist at varenicline's receptor with comparable efficacy on ICER's reading, against a cheap generic, and with no composition patent. The exclusivity date now gives the 2037.5 midpoint used in the model. The supply facts behind it were corrected: the NDA named third-party manufacturers, not Sopharma."
+ },
+ "spending": {
+  "date": "2026-12-14",
+  "checked": true,
+  "annualUSDm": 97,
+  "annualBasis": "General and administrative cost: Q3 2026 G&A was $14.3M, about $57M a year, including $7.5M a quarter (about $30M a year) of stock compensation, most of it on the chief executive's April 2026 awards, and the commercial leadership already hired (10-Q). Research outside the modelled lines: all R&D is cytisinicline, which the two lines carry to launch; I add about $5M a year for the R&D staff, supply-chain and medical work that continues after the filings and belongs to neither line's cost to approval (my estimate). Selling cost before launch beyond today's G&A: about $40M up to the modelled launch in the fourth quarter of 2027 (hiring a primary-care field force, launch marketing and market access; the company is still sizing the field force and gives no budget; the sponsored Zacks note models $31.5M of selling and marketing in 2027), spread over the 2.85 years to 2029.75, about $14M a year. Together $57M + $5M + $14M = $76M a year. Fourth, launch selling beyond the stepped margin: a primary-care field force and promotion of $80M to $100M a year from the fourth quarter of 2027 to 2029.75 is $160M to $200M; gross profit on the model's $75M of sales in 2028 and 2029 is about $67M, and the model credits about $23M of profit on those sales before the odds, so the launch costs $116M to $156M more than the model allows. It is spent only if the drug is approved, so it is weighted by the 60% odds: $70M to $94M, or $24M to $33M a year over the 2.85 years. I charge $21M a year, the first checker's figure ($35M a year before the odds), for $97M in all; at $109M the value after costs is $0.63, and with the launch excess unweighted ($111M) $0.60. Cross-check against today's spending: the model now charges in the next year about $97M here plus about $37M of development on the two lines ($25M to the smoking launch in 0.85 year and about $12M a year of the vaping line's $35M), about $134M, against Q3 operating expenses of $20.5M, about $82M a year; the gap is selling cost before and after launch, the start of ORCA-V2 and the $6.7M of approval payments, none of which is in the Q3 figures. Without stock compensation the yearly figure is about $67M and the value after costs $1.37 instead of $0.84; most of the $30M is the chief executive's April 2026 awards ($56.2M of share-price units plus options and units), so today's expense may be a high stand-in for later grants. The shortfall does not end in 2029.75: at the model's $131M of sales in 2030 and $205M in 2031 a selling cost of about $120M leaves less than the 40% margin credits, and nothing charges that.",
+  "untilYear": 2029.75,
+  "untilBasis": "The smoking line is modelled to launch in the fourth quarter of 2027 (2027.75), and the tracker charges corporate cost for two years after a first launch, so to 2029.75. The model's sales are $62M in 2029 and $131M in 2030, so on the model's 40% margin profits begin to cover the $97M about 2030; the company gives no runway beyond 12 months.",
+  "raiseUSDm": 0,
+  "raiseBasis": "From 30 Sep 2026 to 2029.75 is 3.0 years, and the schedule has two branches. If the drug is approved: cash in, $202.7M today (including the $1.2M of warrant exercises after 30 Sep), $150.4M from the April warrants in mid-2027 and about $23M of profit the model credits in 2028 and 2029; cash out, the yearly cost without stock compensation or the launch excess, about $46M x 3.0 = $138M, development the model charges, $25M (smoking) + $35M (vaping) = $60M, loan principal $13.1M by June 2028, and launch selling beyond the stepped margin of $116M to $156M (annualBasis); a surplus of about $10M to $50M. If it is refused: no warrant cash, no launch, and $202.7M covers the reduced company for several years. No raise is assumed and no new shares are counted. The surplus on approval is thin and rests on the warrant cash; the share count already holds that cash's dilution by the treasury method (15.05M net shares), so a raise on top would count it twice. The $150M at-the-market programme (unused at 30 Sep 2026) is the likely source of any shortfall; interest income, not counted, adds a few million a year. On these inputs a raise would lift the printed value after costs, because new shares are counted at the model value of $2.56 a share, above what is left after costs: $40M would print $1.02, so nil is the cautious figure.",
+  "_checkNote": "The second check raised the yearly cost from $76M to $97M by charging $21M a year of launch selling beyond the stepped margin ($35M a year weighted by the 60% approval odds), which the first draft had worked out and then left out. The end at 2029.75 and the raise of nil are kept; the cash schedule now has two branches, and on approval the surplus is thin, about $10M to $50M, and rests on the April warrants' cash. On these inputs a raise would lift the printed value after costs, so nil is also the cautious figure."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-14",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "cytisinicline-smoking-cessation",
+  "drug": "cytisinicline",
+  "indication": "Treatment of nicotine dependence for smoking cessation in adults",
+  "evidence": "ORCA-2 (n=810) and ORCA-3 (n=792) were randomized, double-blind, placebo-controlled Phase 3 trials that met their primary endpoints with p<0.0001: with 12 weeks of treatment, continuous abstinence in weeks 9 to 12 was 32.6% against 7.0% and 30.3% against 9.4%, and through week 24 21.1% against 4.8% and 20.5% against 4.2%. The NDA rests on them, and the FDA's letter raised no efficacy or safety deficiency.",
+  "vsStandard": "No head-to-head trial. Varenicline's label trials showed 44% against 17% and 18% on placebo in weeks 9 to 12, with placebo rates about twice ORCA's, so the absolute rates are not comparable; the odds ratios are of a similar size. ICER rated cytisinicline comparable or incremental against varenicline (C+) and its panel voted 13 to 1 that the evidence does not show more net benefit. Its edge is tolerability: about 3% to 4% stopped for side effects and nausea under 10%, against 12% stopping and about 30% nausea on varenicline in its label.",
+  "mechanism": "Validated by an approved drug: varenicline is a partial agonist at the same alpha4beta2 nicotinic receptor, and cytisine itself has been used for decades in Eastern Europe.",
+  "path": "Resubmission guided for Q4 2026, naming Adare as drug-product maker; approval guided by the end of Q2 2027, which implies a six-month (class 2) review the company has not confirmed. No post-letter FDA meeting has been disclosed; Adare must pass a pre-approval inspection.",
+  "risk": "A second letter if Adare's inspection or the stability data fall short, or if Sopharma's arbitration disrupts supply; and a launch whose sales are held down by generic varenicline.",
+  "provesIt": {
+   "event": "FDA decision on the resubmitted NDA, guided by the end of Q2 2027",
+   "date": "2027-06-30"
+  },
+  "_checkNote": "Kept at Proven in a controlled trial by both checkers and the review: two randomized, placebo-controlled Phase 3 trials met their primary endpoints with large effects and the filing rests on them. The complete response letter concerned manufacturing and labelling, so Contested does not apply. The registry's deaths and serious events by arm were confirmed and added to the safety text."
+ }
+}
