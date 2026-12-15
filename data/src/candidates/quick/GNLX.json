@@ -1,0 +1,89 @@
+{
+ "ticker": "GNLX",
+ "name": "Genelux Corporation",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 8.4,
+ "debtUSDm": 0,
+ "sharesBasicM": 48.06,
+ "sharesDilutedM": 51.96,
+ "quarterlyBurnUSDm": 6.1,
+ "revenueTTMUSDm": 0,
+ "analystTargetUSD": 18.83,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "Olvi-Vec (ovarian cancer)",
+   "indication": "Platinum-resistant or platinum-refractory ovarian cancer after at least three prior lines",
+   "stage": "Phase 3",
+   "modality": "biologic",
+   "economics": "Wholly owned outside Greater China (Newsoara holds China, Taiwan, Hong Kong and Macau and pays royalties); with $15.5M pro forma cash Genelux will likely need a partner or heavy financing to launch, so profit-share level margin",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: about 16,000 US and EU patients a year with platinum-resistant ovarian cancer at third line or later x 25% share = 4,000 x $150,000 = $600M (below the tracker's $1,200M for Corcept's relacorilant, which has a broader label)",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.75,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "posApprovalPct": 40,
+   "posReason": "Phase 3 base 45 (oncology); -10 for a single-arm 27-patient Phase 2 as the only efficacy evidence and an open-label trial; +5 for FDA's March 2025 statement that a meaningful PFS gain without an overall survival decrement could support traditional approval",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0
+  },
+  {
+   "name": "Olvi-Vec (lung cancer, systemic)",
+   "indication": "Small cell and non-small cell lung cancer after platinum",
+   "stage": "Phase 2",
+   "modality": "biologic",
+   "economics": "Wholly owned outside Greater China; Newsoara runs the small cell trial in China and pays for VIRO-25; would need a partner, so profit-share level margin",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate: about 10,000 US and EU platinum-relapsed small cell lung cancer patients x 25% share = 2,500 x $150,000 = $375M, plus a small non-small cell share = $500M",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "posApprovalPct": 10,
+   "posReason": "Oncology Phase 2 base 15; -5 for 9 and 5 evaluable patients only, dose not yet set and no adverse-event figures published",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 5.1,
+ "otherValueNote": "Net $5.1M from at-the-market share sales in Oct-Nov 2026 (after the balance-sheet date; the 2.55M shares are in the share count). Not valued: Newsoara China royalties (mid-single-digit to mid-teens %) and up to $160.5M of China milestones; unbooked VIRO-25 cost reimbursements from Newsoara.",
+ "thesis": "A Californian company whose oncolytic virus Olvi-Vec, given into the abdomen before platinum chemotherapy, is in a 186-patient randomised Phase 3 in heavily pretreated platinum-resistant ovarian cancer with topline progression-free survival guided for the second half of 2026.",
+ "whyCheap": "Cash of $15.5M pro forma lasts only into the first quarter of 2027 and the company states substantial doubt about continuing as a going concern; the only efficacy evidence is a 27-patient single-arm trial, and the shares fell 37% on 8 Dec 2026 with no announcement found.",
+ "keyRisk": "A binary Phase 3 readout: if progression-free survival is not clearly better, or overall survival trends worse, there is little else to fund the company, and it must raise money either way.",
+ "nextCatalyst": "Topline results of the Phase 3 OnPrime/GOG-3076 trial (guided for the second half of 2026; not out as of 15 Dec 2026)",
+ "nextCatalystDate": "2026-12-31",
+ "unverified": "No cause found for the 8 Dec 2026 fall. Phase 3 enrolment status and the 24 Nov 2026 presentation (images only) not read. Peak sales, margin, development cost and launch year are my estimates. Analyst target from a secondary site. Shares sold under the at-the-market agreement after 11 Nov 2026, if any, not found.",
+ "sources": [
+  {
+   "name": "Genelux 10-Q for the quarter ended 30 Sep 2026 (filed 16 Nov 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076)",
+   "url": "https://clinicaltrials.gov/study/NCT05281471"
+  },
+  {
+   "name": "Genelux 10-K for 2025 (filed 19 Mar 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
+  },
+  {
+   "name": "VIRO-15 Phase 2, JAMA Oncology 2023",
+   "url": "https://doi.org/10.1001/jamaoncol.2023.1007"
+  }
+ ],
+ "price": 1.99,
+ "priceDate": "2026-12-14",
+ "addedOn": "2026-12-15",
+ "marketCapUSDm": 95.6,
+ "country": "United States",
+ "_notes": "Shares: 48,064,184 common at 11 Nov 2026 (10-Q cover, includes 2.55M Oct-Nov ATM shares); no pre-funded warrants; no reverse split. Market cap = $1.99 x 48.064M = $95.6M. Diluted 51.96M = 48.06M + 3.89M RSUs/PSUs; 7.75M warrants ($3.00-9.00, weighted $5.22) and 6.90M options (weighted $4.42) are out of the money and left out. Cash: unrestricted cash and equivalents $7.445M (= $9.445M less $2.0M restricted lease deposit) + $1.0M marketable securities = $8.4M at 30 Sep 2026; company total with restricted cash $10.4M; pro forma $15.5M with $5.1M Oct-Nov ATM proceeds (in otherValue). Debt: none; lease liabilities $2.34M left out. Burn: nine-month 2026 operating cash use $18.43M / 3 = $6.1M a quarter. Runway into Q1 2027; going-concern doubt stated in 10-Q Note 1."
+}
