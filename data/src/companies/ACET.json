@@ -1,0 +1,457 @@
+{
+ "ticker": "ACET",
+ "name": "Adicet Bio, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Redwood City, California, US",
+ "website": "https://www.adicetbio.com/",
+ "status": "independent",
+ "statusNote": "Clinical-stage company as of December 15, 2026.",
+ "profile": "clinical_stage",
+ "therapeuticAreas": [
+  "Autoimmunity",
+  "Rheumatology",
+  "Nephrology",
+  "Oncology"
+ ],
+ "market": {
+  "priceDate": "2026-12-14",
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No financial borrowings in the September balance sheet. Operating leases remain in expenses.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": null,
+  "analystRatingSummary": "No consensus input used.",
+  "price": 2.11,
+  "sharesBasicM": 9.361596,
+  "marketCapUSDm": 19.75,
+  "sharesDilutedM": 10.764429,
+  "sharesNote": "November 3 common count plus 1.402833M nominal-strike pre-funded warrants outstanding September 30. Excludes contingent equity awards. Basic capitalization understates economic ownership.",
+  "cashUSDm": 100.9,
+  "quarterlyOpexUSDm": 19.796,
+  "runwayGuidance": "Management guides into H2 2027. The 10-Q flags substantial doubt about continuing as a going concern. Operations used $59.2M in nine months."
+ },
+ "otherAssetsUSDm": 0,
+ "catalysts": [
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "One-year lupus data in about 22 patients and an update on the pivotal renal study",
+   "assetId": "prula-cel-lupus-nephritis",
+   "type": "Clinical data",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Complete renal response remains near 50% in a larger evaluable kidney subgroup without renewed immunosuppression or worsening infection burden.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Regulatory feedback on expanding pivotal enrollment to nonrenal lupus",
+   "assetId": "prula-cel-extrarenal-sle",
+   "type": "Regulatory update",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "A defined route to enroll nonrenal lupus patients with interpretable remission endpoints.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Expected first enrollment in the ADI-212 study",
+   "assetId": "adi-212-mcrpc",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Patient enrollment begins on schedule.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 estimate",
+   "certainty": "estimated",
+   "event": "Year-end cash and financing update",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "A funded plan through pivotal enrollment with manageable dilution.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027",
+   "certainty": "guided",
+   "event": "Initial prula-cel systemic sclerosis cohort results",
+   "assetId": "prula-cel-systemic-sclerosis",
+   "type": "Clinical data",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "Several participants have sustained skin and functional improvement with acceptable tolerability.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "brand": "",
+   "codes": "ADI-001, prulacabtagene leucel",
+   "stage": "Phase 1",
+   "designations": "No designation premium modeled.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Assumed pretax contribution after cell production, distribution, royalties and commercial support. The actual cost per course is uncertain.",
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Model assumes economic erosion twelve years after the first modeled launch of the product. Patent dates and competing technology could change this.",
+   "milestonesUSDm": 0,
+   "posBaseRatePct": 10,
+   "categoryArea": "Autoimmunity",
+   "categoryComparators": "Kidney-directed immunosuppression, B-cell biologics and patient-derived CD19 CAR-T.",
+   "sources": [
+    {
+     "name": "Prula-cel lupus results",
+     "url": "https://investor.adicetbio.com/news-releases/news-release-details/adicet-bio-announces-positive-safety-and-efficacy-data-prula-cel/",
+     "date": "2026-09-28"
+    },
+    {
+     "name": "Third quarter business and financial update",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "September 2026 Form 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Trial registration NCT06375993",
+     "url": "https://clinicaltrials.gov/study/NCT06375993",
+     "date": "2026-12-15"
+    }
+   ],
+   "drug": "Prula-cel",
+   "modality": "Allogeneic gamma delta CAR-T cell therapy",
+   "target": "CD20",
+   "mechanism": "Engineered donor gamma delta T cells recognize CD20 on B cells. The aim is durable remission after B cells return.",
+   "stageDetail": "Phase 1 evidence. Pivotal single-arm study in start-up, with complete renal response at 12 months as the proposed primary endpoint.",
+   "rights": "Adicet-led. Model assumes retained product sales and an allowance for licenses in the margin. Product-specific obligations remain uncertain.",
+   "keyTrial": "NCT06375993, open-label Phase 1 autoimmune study.",
+   "safety": "In the 24-person lupus safety group, 25% had grade 1–2 cytokine release syndrome. Grade 3 or worse infections occurred in 8.3%. No immune effector cell neurotoxicity or graft-versus-host disease was reported.",
+   "id": "prula-cel-lupus-nephritis",
+   "indication": "Refractory lupus nephritis",
+   "categoryName": "Lupus nephritis",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "2,000 refractory kidney patients annually across major markets at an assumed $300,000 net per course. Excludes lupus without renal involvement.",
+   "launchYear": 2030,
+   "remainingDevCostUSDm": 170,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 15,
+   "posRationale": "10% early clinical starting point plus five points for one-year kidney responses and a defined pivotal pathway. Limited follow-up and single-arm evidence constrain confidence.",
+   "efficacy": "Of 22 evaluable lupus patients, 16 had nephritis. Only 13 across both groups reached one year. At that point half the evaluable renal subgroup had complete renal response. The denominator is smaller than the initial cohort.",
+   "evidenceGaps": "An uncontrolled series cannot separate treatment effect from patient selection and background care. The next cohort needs durable renal responses off immunosuppressants.",
+   "competition": "Kidney-directed immunosuppression, B-cell biologics and patient-derived CD19 CAR-T.",
+   "risks": [
+    "Kidney relapse after B-cell recovery",
+    "Serious infection during immune depletion",
+    "A pivotal trial may require a large equity raise"
+   ],
+   "nextCatalyst": "Q1 2027 · One-year lupus data in about 22 patients and an update on the pivotal renal study"
+  },
+  {
+   "brand": "",
+   "codes": "ADI-001, prulacabtagene leucel",
+   "stage": "Phase 1",
+   "designations": "No designation premium modeled.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Assumed pretax contribution after cell production, distribution, royalties and commercial support. The actual cost per course is uncertain.",
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Model assumes economic erosion twelve years after the first modeled launch of the product. Patent dates and competing technology could change this.",
+   "milestonesUSDm": 0,
+   "posBaseRatePct": 10,
+   "categoryArea": "Autoimmunity",
+   "categoryComparators": "B-cell biologics, interferon blockade and other B-cell directed cell therapies.",
+   "sources": [
+    {
+     "name": "Prula-cel lupus results",
+     "url": "https://investor.adicetbio.com/news-releases/news-release-details/adicet-bio-announces-positive-safety-and-efficacy-data-prula-cel/",
+     "date": "2026-09-28"
+    },
+    {
+     "name": "Third quarter business and financial update",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "September 2026 Form 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Trial registration NCT06375993",
+     "url": "https://clinicaltrials.gov/study/NCT06375993",
+     "date": "2026-12-15"
+    }
+   ],
+   "drug": "Prula-cel",
+   "modality": "Allogeneic gamma delta CAR-T cell therapy",
+   "target": "CD20",
+   "mechanism": "Engineered donor gamma delta T cells recognize CD20 on B cells. The aim is durable remission after B cells return.",
+   "stageDetail": "Phase 1 autoimmune basket, with distinct cohorts and no randomized control.",
+   "rights": "Adicet-led. Model assumes retained product sales and an allowance for licenses in the margin. Product-specific obligations remain uncertain.",
+   "keyTrial": "NCT06375993, open-label Phase 1 autoimmune study.",
+   "safety": "In the 24-person lupus safety group, 25% had grade 1–2 cytokine release syndrome. Grade 3 or worse infections occurred in 8.3%. No immune effector cell neurotoxicity or graft-versus-host disease was reported.",
+   "id": "prula-cel-extrarenal-sle",
+   "indication": "Refractory systemic lupus without nephritis",
+   "categoryName": "Systemic lupus erythematosus",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "1,000 nonrenal patients annually at $300,000 net per course, incremental to nephritis.",
+   "launchYear": 2031,
+   "remainingDevCostUSDm": 70,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 9,
+   "posRationale": "Slightly below 10% because a wider registration pathway remains uncertain despite the overall remission signal.",
+   "efficacy": "54% of evaluable lupus patients reached DORIS remission at 12 months. Only six of the original 22 lacked nephritis. The pooled rate cannot establish the response in these six.",
+   "evidenceGaps": "Need separate sustained remission data and regulatory agreement for nonrenal disease.",
+   "competition": "B-cell biologics, interferon blockade and other B-cell directed cell therapies.",
+   "risks": [
+    "The pivotal cohort could remain kidney-only",
+    "Symptoms may recur after B-cell recovery"
+   ],
+   "nextCatalyst": "Q1 2027 · Regulatory feedback on expanding pivotal enrollment to nonrenal lupus"
+  },
+  {
+   "brand": "",
+   "codes": "ADI-001, prulacabtagene leucel",
+   "stage": "Phase 1",
+   "designations": "No designation premium modeled.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Assumed pretax contribution after cell production, distribution, royalties and commercial support. The actual cost per course is uncertain.",
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Model assumes economic erosion twelve years after the first modeled launch of the product. Patent dates and competing technology could change this.",
+   "milestonesUSDm": 0,
+   "posBaseRatePct": 10,
+   "categoryArea": "Autoimmunity",
+   "categoryComparators": "Immunosuppression and experimental CD19 CAR-T and CAR-NK therapies.",
+   "sources": [
+    {
+     "name": "Prula-cel lupus results",
+     "url": "https://investor.adicetbio.com/news-releases/news-release-details/adicet-bio-announces-positive-safety-and-efficacy-data-prula-cel/",
+     "date": "2026-09-28"
+    },
+    {
+     "name": "Third quarter business and financial update",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "September 2026 Form 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Trial registration NCT06375993",
+     "url": "https://clinicaltrials.gov/study/NCT06375993",
+     "date": "2026-12-15"
+    }
+   ],
+   "drug": "Prula-cel",
+   "modality": "Allogeneic gamma delta CAR-T cell therapy",
+   "target": "CD20",
+   "mechanism": "Engineered donor gamma delta T cells recognize CD20 on B cells. The aim is durable remission after B cells return.",
+   "stageDetail": "Phase 1 autoimmune basket, with distinct cohorts and no randomized control.",
+   "rights": "Adicet-led. Model assumes retained product sales and an allowance for licenses in the margin. Product-specific obligations remain uncertain.",
+   "keyTrial": "NCT06375993, open-label Phase 1 autoimmune study.",
+   "safety": "Lupus safety data are indirect. Lung and vascular involvement may complicate tolerability in systemic sclerosis.",
+   "id": "prula-cel-systemic-sclerosis",
+   "indication": "Severe systemic sclerosis",
+   "categoryName": "Systemic sclerosis",
+   "peakSalesUSDm": 210,
+   "peakSalesBasis": "700 unique annual courses at $300,000 net across major markets, excluding lupus patients.",
+   "launchYear": 2032,
+   "remainingDevCostUSDm": 105,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 7,
+   "posRationale": "Below 10% while disease-specific evidence is pending. Established fibrosis can limit reversibility.",
+   "efficacy": "No clinical benefit assumed from the lupus readout. The company plans to report cohort data in Q2 2027.",
+   "evidenceGaps": "Look for skin score changes alongside lung function and freedom from rescue treatment.",
+   "competition": "Immunosuppression and experimental CD19 CAR-T and CAR-NK therapies.",
+   "risks": [
+    "Fibrosis may progress despite B-cell depletion",
+    "Pulmonary complications"
+   ],
+   "nextCatalyst": "Q2 2027 · Initial prula-cel systemic sclerosis cohort results"
+  },
+  {
+   "brand": "",
+   "codes": "",
+   "stage": "Preclinical",
+   "designations": "FDA Fast Track, September 2026.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Assumed pretax contribution after cell production, distribution, royalties and commercial support. The actual cost per course is uncertain.",
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Model assumes economic erosion twelve years after the first modeled launch of the product. Patent dates and competing technology could change this.",
+   "milestonesUSDm": 0,
+   "posBaseRatePct": 5,
+   "categoryArea": "Oncology",
+   "categoryComparators": "PSMA radioligands, taxanes and experimental T-cell engagers.",
+   "sources": [
+    {
+     "name": "Third quarter business and financial update",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "September 2026 Form 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm",
+     "date": "2026-11-05"
+    }
+   ],
+   "id": "adi-212-mcrpc",
+   "drug": "ADI-212",
+   "indication": "Metastatic castration-resistant prostate cancer",
+   "categoryName": "Prostate cancer",
+   "modality": "Allogeneic gene-edited CAR-T cell therapy",
+   "target": "PSMA",
+   "mechanism": "Modified donor cells recognize PSMA on prostate cancer cells. Additional engineering is intended to sustain activity in solid tumors.",
+   "stageDetail": "IND cleared August 2026. Phase 1 start-up under way. No patient exposure assumed before enrollment is confirmed.",
+   "rights": "Assume retained commercialization with underlying licensing costs in margin. Exact terms unconfirmed.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "1,500 annual treatment courses at $300,000 net for a subset of late-line patients across major markets.",
+   "launchYear": 2033,
+   "remainingDevCostUSDm": 165,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 5,
+   "posRationale": "Baseline 5% for a pre-enrollment oncology program. Fast Track and IND clearance do not establish efficacy.",
+   "keyTrial": "Planned first-in-human Phase 1 in metastatic castration-resistant prostate cancer.",
+   "efficacy": "No human efficacy credit.",
+   "safety": "Human tolerability remains unknown.",
+   "evidenceGaps": "Need human activity, feasibility and safety after enrollment.",
+   "competition": "PSMA radioligands, taxanes and experimental T-cell engagers.",
+   "risks": [
+    "Limited activity in solid tumors",
+    "Toxicity related to healthy tissue expressing PSMA"
+   ],
+   "nextCatalyst": "Q1 2027 · Expected first enrollment in the ADI-212 study"
+  }
+ ],
+ "sources": [
+  {
+   "name": "September 2026 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "Third quarter business and financial update",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "Prula-cel lupus results",
+   "url": "https://investor.adicetbio.com/news-releases/news-release-details/adicet-bio-announces-positive-safety-and-efficacy-data-prula-cel/",
+   "date": "2026-09-28"
+  },
+  {
+   "name": "Stock Analysis daily closing prices",
+   "url": "https://stockanalysis.com/stocks/acet/history/",
+   "date": "2026-12-14"
+  },
+  {
+   "name": "Trial registration NCT06375993",
+   "url": "https://clinicaltrials.gov/study/NCT06375993",
+   "date": "2026-12-15"
+  }
+ ],
+ "researchNotes": "Reviewed December 15, 2026. Patient volumes, net prices, economics, probabilities, funding, development costs and launch timing are estimates. Related programs can fail together. Catalyst dates within company windows are calendar placeholders. The dilution calculation assumes equity remains available.",
+ "_verified": false,
+ "oneLiner": "Adicet uses donor gamma delta T cells to target disease-driving B cells in lupus and other autoimmune diseases.",
+ "whyOnList": "One-year kidney responses could support a single-arm trial. Funding terms may matter as much as clinical performance.",
+ "otherAssetsNote": "No incremental credit for the proposed in vivo platform, additional exploratory diseases or collaborations. A first in vivo program is targeted for H2 2027.",
+ "thesis": {
+  "bull": [
+   "Early renal responses continued after immunosuppressants were withdrawn.",
+   "A banked product could reduce manufacturing delays."
+  ],
+  "bear": [
+   "Only 13 lupus patients had reached one year at the August cutoff.",
+   "Capital needs are large relative to market capitalization."
+  ],
+  "keyDebate": "Can kidney remissions persist long enough to justify one-time treatment, and can Adicet fund confirmation?"
+ },
+ "valueCase": {
+  "whyCheap": "The apparent cash discount partly reflects annualized cash use near $79M and a going-concern warning.",
+  "marketFears": [
+   "Only 13 lupus patients had reached one year at the August cutoff.",
+   "Capital needs are large relative to market capitalization."
+  ],
+  "closesGap": [
+   {
+    "event": "One-year lupus data in about 22 patients and an update on the pivotal renal study",
+    "date": "2027-02-15"
+   }
+  ],
+  "trapRisks": [
+   "Kidney relapse after B-cell recovery",
+   "Serious infection during immune depletion",
+   "A pivotal trial may require a large equity raise"
+  ],
+  "financing": "Management guides into H2 2027. The 10-Q flags substantial doubt about continuing as a going concern. Operations used $59.2M in nine months. Illustrative net funding need through 2031. Five years of roughly $80M annual cash use including development, less $40M of initial commercial contribution and $101M cash, leaves about $260M. Equity availability is uncertain.",
+  "verdict": "Value trap risk",
+  "verdictReason": "Even a successful trial may leave little equity for existing holders if financing comes at distressed prices."
+ },
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Prula-cel in Refractory lupus nephritis",
+  "reason": "Can kidney remissions persist long enough to justify one-time treatment, and can Adicet fund confirmation?",
+  "exclusivityThrough": "Economic decline modeled from 2042 if approved. No verified patent cutoff.",
+  "threats": [
+   "Kidney relapse after B-cell recovery",
+   "Serious infection during immune depletion",
+   "A pivotal trial may require a large equity raise"
+  ],
+  "checked": false
+ },
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 28,
+  "annualBasis": "Q3 general and administrative cost of $4.17M annualizes to $16.7M. Add $11.3M for platform work outside modeled indications and launch preparation. Drug development is charged separately.",
+  "untilYear": 2032,
+  "untilBasis": "Two years beyond assumed first commercial sales.",
+  "raiseUSDm": 260,
+  "raiseBasis": "Illustrative net funding need through 2031. Five years of roughly $80M annual cash use including development, less $40M of initial commercial contribution and $101M cash, leaves about $260M. Equity availability is uncertain."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-15",
+  "checked": false,
+  "grade": "Early signal",
+  "assetId": "prula-cel-lupus-nephritis",
+  "drug": "Prula-cel",
+  "indication": "Refractory lupus nephritis",
+  "evidence": "Of 22 evaluable lupus patients, 16 had nephritis. Only 13 across both groups reached one year. At that point half the evaluable renal subgroup had complete renal response. The denominator is smaller than the initial cohort.",
+  "vsStandard": "No direct comparison with chronic immunosuppression or autologous cell therapy.",
+  "mechanism": "Engineered donor gamma delta T cells recognize CD20 on B cells. The aim is durable remission after B cells return.",
+  "path": "Phase 1 evidence. Pivotal single-arm study in start-up, with complete renal response at 12 months as the proposed primary endpoint.",
+  "risk": "An uncontrolled series cannot separate treatment effect from patient selection and background care. The next cohort needs durable renal responses off immunosuppressants.",
+  "provesIt": {
+   "event": "Larger one-year cohort confirms complete kidney responses with manageable serious infections.",
+   "date": "2027-02-15"
+  }
+ }
+}

@@ -41,7 +41,7 @@ test('immune comparisons distinguish cell therapies, indications and platform li
   assert.equal(peers[0].strength,'Medium');
   assert.match(peers[0].to,/myasthenia/);
   assert.match(between('CABA:rese-cel-myositis','NKTX:nkx019-myositis')[0].reason,/myopathies/);
-  assert.match(between('CGEM:cln-978','ACET:prula-cel-prulacabtagene')[0].caution,/kidney/);
+  assert.match(between('CGEM:cln-978','ACET:prula-cel-lupus-nephritis')[0].caution,/kidney/);
   assert.equal(between('CGEM:velinotamig','ACET:').length,0);
   assert.equal(between('CABA:','AUTL:obe-cel-adult').length,0);
 });

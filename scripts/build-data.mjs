@@ -1261,6 +1261,8 @@ companies.forEach((c) => delete c._summary);
 
 console.table(summary);
 if (warnings.length) console.log(`\n${warnings.length} warning(s):\n  - ${warnings.join('\n  - ')}`);
+const coverage = { ...readJSON(path.join(src,'coverage.json')), launches:readJSON(path.join(src,'launches.json')), financials:readJSON(path.join(src,'financials.json')) };
+require('../js/coverage.js').validate(coverage,companies,opportunities.entries);
 if (errors.length) console.log(`\n${errors.length} ERROR(S):\n  - ${errors.join('\n  - ')}`);
 if (strict && errors.length) stop('errors found and --strict is set; data files were not written');
 
@@ -1298,6 +1300,7 @@ fs.writeFileSync(path.join(out, 'changes.js'), `${banner}window.BT = window.BT |
 fs.writeFileSync(path.join(out, 'mechanisms.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.mechanisms = ${JSON.stringify(mechanisms, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'events.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.events = ${JSON.stringify(events, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'ai.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.ai = ${JSON.stringify(ai, null, 1)};\n`);
+fs.writeFileSync(path.join(out,'coverage.js'), banner+'window.BT = window.BT || {};\nwindow.BT.coverage = '+JSON.stringify(coverage,null,1)+';\n');
 fs.writeFileSync(path.join(out, 'opportunities.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.opportunities = ${JSON.stringify(opportunities, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'candidates.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.candidates = ${JSON.stringify(candidates, null, 1)};\n`);
 // one drug to a line, so a new scan changes only the lines of the drugs that changed

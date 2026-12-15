@@ -20,7 +20,7 @@ const need = ['index.html', 'css/styles.css', 'js/rnpv.js', 'js/pricecheck.js', 
   'js/implied.js', 'js/scenarios.js', 'js/readthrough.js', 'js/readthrough-news.js', 'js/analysis-view.js',
   'css/independent.css', 'data/independent.js', 'js/independent.js', 'js/independent-view.js',
   'css/mispricing.css','js/mispricing.js','js/mispricing-view.js',
-  'css/review.css','js/conviction.js','js/review-view.js','js/forecast.js','data/forecasts.js'];
+  'css/coverage.css','data/coverage.js','js/coverage.js','js/coverage-view.js','css/review.css','js/conviction.js','js/review-view.js','js/forecast.js','data/forecasts.js'];
 const missing = need.filter((f) => !files.includes(f));
 if (missing.length) {
   console.error(`build-site: missing ${missing.join(', ')} (run node scripts/build-data.mjs first)`);

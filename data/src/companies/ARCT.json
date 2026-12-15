@@ -1,0 +1,232 @@
+{
+ "ticker": "ARCT",
+ "name": "Arcturus Therapeutics Holdings Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "Israel",
+ "status": "independent",
+ "profile": "commercial_stage",
+ "oneLiner": "Trades at about a third of cash-adjusted value if the warehouse EV of 60M is right, with two rare-disease mRNA programmes and a fading vaccine franchise. Worth little unless the CF or OTC data work.",
+ "whyOnList": "Check lung function and repeat-dose tolerability in patients poorly served by CFTR modulators.",
+ "therapeuticAreas": [
+  "Cystic fibrosis (inhaled mRNA, CFTR)"
+ ],
+ "market": {
+  "price": 8.99,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 281.39,
+  "sharesBasicM": 31.3,
+  "sharesDilutedM": 31.3,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 184.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 21.9,
+  "debtNote": "",
+  "ltmRevenueUSDm": 30.5,
+  "runwayGuidance": "Estimated net use of $20M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "Analyst consensus implies about 700M of total revenue by 2032; non-modulator-eligible patients times a rare-disease price"
+  ],
+  "bear": [
+   "Check lung function and repeat-dose tolerability in patients poorly served by CFTR modulators.",
+   "The CF programme (ARCT-032) data in Q2 2027 disappoint and cash runway through 2028 starts to shrink."
+  ],
+  "keyDebate": "Check lung function and repeat-dose tolerability in patients poorly served by CFTR modulators."
+ },
+ "assets": [
+  {
+   "id": "arct-032-cystic-fibrosis-inha-1",
+   "drug": "ARCT-032",
+   "indication": "Cystic fibrosis (inhaled mRNA, CFTR)",
+   "modality": "biologic",
+   "target": "CFTR mRNA",
+   "mechanism": "CFTR mRNA",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Analyst consensus implies about 700M of total revenue by 2032; non-modulator-eligible patients times a rare-disease price",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 45,
+   "posRationale": "CFTR is a validated target, but 5 points below the rare-disease Phase 2 rate because mRNA delivery to the lung is unproven and full cohort 4 data are not due until Q2 2027",
+   "keyTrial": "",
+   "efficacy": "CFTR is a validated target, but 5 points below the rare-disease Phase 2 rate because mRNA delivery to the lung is unproven and full cohort 4 data are not due until Q2 2027",
+   "safety": "",
+   "evidenceGaps": "Check lung function and repeat-dose tolerability in patients poorly served by CFTR modulators.",
+   "nextCatalyst": "ARCT-032 CF Phase 2 cohort 4 full data",
+   "competition": "Check lung function and repeat-dose tolerability in patients poorly served by CFTR modulators.",
+   "risks": [
+    "Check lung function and repeat-dose tolerability in patients poorly served by CFTR modulators."
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results · arcturustherapeuticsinc.gcs-web.com",
+     "url": "https://arcturustherapeuticsinc.gcs-web.com/news-releases/news-release-details/arcturus-therapeutics-announces-third-quarter-2026-financial"
+    },
+    {
+     "name": "StockAnalysis ARCT news",
+     "url": "https://stockanalysis.com/stocks/arct/"
+    },
+    {
+     "name": "StockAnalysis ARCT statistics",
+     "url": "https://stockanalysis.com/stocks/arct/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "arct-810-ornithine-transcarba-2",
+   "drug": "ARCT-810",
+   "indication": "Ornithine transcarbamylase (OTC) deficiency",
+   "modality": "biologic",
+   "target": "OTC mRNA",
+   "mechanism": "OTC mRNA",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned (ARCT-2601 next-generation version, topline H2 2027)",
+   "econType": "owned",
+   "econNote": "Wholly owned (ARCT-2601 next-generation version, topline H2 2027)",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Rare urea-cycle disorder; patients times price, my estimate",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 25,
+   "posRationale": "Rare disease with a validated enzyme target; interim Phase 2 data reported September 2026 No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Rare disease with a validated enzyme target; interim Phase 2 data reported September 2026",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Rare disease with a validated enzyme target; interim Phase 2 data reported September 2026"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results · arcturustherapeuticsinc.gcs-web.com",
+     "url": "https://arcturustherapeuticsinc.gcs-web.com/news-releases/news-release-details/arcturus-therapeutics-announces-third-quarter-2026-financial"
+    },
+    {
+     "name": "StockAnalysis ARCT news",
+     "url": "https://stockanalysis.com/stocks/arct/"
+    },
+    {
+     "name": "StockAnalysis ARCT statistics",
+     "url": "https://stockanalysis.com/stocks/arct/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "kostaive-covid-19-vaccine-jap-3",
+   "drug": "Kostaive (self-amplifying mRNA COVID vaccine)",
+   "indication": "COVID-19 vaccine (Japan, EU)",
+   "modality": "biologic",
+   "target": "Self-amplifying mRNA",
+   "mechanism": "Self-amplifying mRNA",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Marketed in Japan by Meiji Seika; the CSL Seqirus collaboration appears to have ended in 2026 with a one-time payment",
+   "econType": "mixed",
+   "econNote": "Marketed in Japan by Meiji Seika; the CSL Seqirus collaboration appears to have ended in 2026 with a one-time payment",
+   "netMarginPct": 10,
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Small, declining COVID vaccine market; royalty-like economics; my conservative estimate",
+   "currentAnnualSalesUSDm": 10,
+   "launchYear": 2024,
+   "yearsToPeak": 3,
+   "loeYear": 2035,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Approved in Japan and the EU",
+   "keyTrial": "",
+   "efficacy": "",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Approved in Japan and the EU"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results · arcturustherapeuticsinc.gcs-web.com",
+     "url": "https://arcturustherapeuticsinc.gcs-web.com/news-releases/news-release-details/arcturus-therapeutics-announces-third-quarter-2026-financial"
+    },
+    {
+     "name": "StockAnalysis ARCT news",
+     "url": "https://stockanalysis.com/stocks/arct/"
+    },
+    {
+     "name": "StockAnalysis ARCT statistics",
+     "url": "https://stockanalysis.com/stocks/arct/statistics/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-15",
+   "dateLabel": "2027-06 estimate",
+   "certainty": "estimated",
+   "event": "ARCT-032 CF Phase 2 cohort 4 full data",
+   "assetId": "arct-032-cystic-fibrosis-inha-1",
+   "importance": "medium",
+   "type": "Clinical update",
+   "posPct": 45,
+   "winLooksLike": "Check lung function and repeat-dose tolerability in patients poorly served by CFTR modulators.",
+   "sourceUrl": "https://arcturustherapeuticsinc.gcs-web.com/news-releases/news-release-details/arcturus-therapeutics-announces-third-quarter-2026-financial"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 22,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $20M per quarter.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 55,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "Q3 2026 results · arcturustherapeuticsinc.gcs-web.com",
+   "url": "https://arcturustherapeuticsinc.gcs-web.com/news-releases/news-release-details/arcturus-therapeutics-announces-third-quarter-2026-financial"
+  },
+  {
+   "name": "StockAnalysis ARCT news",
+   "url": "https://stockanalysis.com/stocks/arct/"
+  },
+  {
+   "name": "StockAnalysis ARCT statistics",
+   "url": "https://stockanalysis.com/stocks/arct/statistics/"
+  }
+ ],
+ "_verified": false
+}

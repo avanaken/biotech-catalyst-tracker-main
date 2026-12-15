@@ -1,0 +1,301 @@
+{
+ "ticker": "XERS",
+ "name": "Xeris Biopharma Holdings Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "profitable_commercial",
+ "oneLiner": "Q3 Recorlev sales reached $71.54M with the pivotal thyroid program still an investment.",
+ "whyOnList": "Check pivotal enrollment and thyroid control versus daily oral therapy. Recorlev prescription growth funds the development effort.",
+ "therapeuticAreas": [
+  "Hypothyroidism"
+ ],
+ "market": {
+  "price": 19.18,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 3504.19,
+  "sharesBasicM": 182.7,
+  "sharesDilutedM": 182.7,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 131,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 226,
+  "debtNote": "",
+  "ltmRevenueUSDm": 368,
+  "runwayGuidance": ""
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "Company 2030 outlook above 1bn total revenue implies a meaningful contribution; I assume 500m"
+  ],
+  "bear": [
+   "Check pivotal enrollment and thyroid control versus daily oral therapy. Recorlev prescription growth funds the development effort."
+  ],
+  "keyDebate": "Check pivotal enrollment and thyroid control versus daily oral therapy. Recorlev prescription growth funds the development effort."
+ },
+ "assets": [
+  {
+   "id": "recorlev-endogenous-cushing-s-1",
+   "drug": "Recorlev (levoketoconazole)",
+   "indication": "Endogenous Cushing's syndrome",
+   "modality": "small molecule",
+   "target": "Cortisol synthesis",
+   "mechanism": "Cortisol synthesis",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Wholly owned, specialty sales force",
+   "econType": "owned",
+   "econNote": "Wholly owned, specialty sales force",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Analyst-style estimate: fastest-growing product, about 140m annualised (my split of 2026 guidance, not reported)",
+   "currentAnnualSalesUSDm": 140,
+   "launchYear": 2022,
+   "yearsToPeak": 5,
+   "loeYear": 2034,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics.",
+   "keyTrial": "",
+   "efficacy": "Analyst-style estimate: fastest-growing product, about 140m annualised (my split of 2026 guidance, not reported)",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · xerispharma.com",
+     "url": "https://xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "Q3 2026 results · www.xerispharma.com",
+     "url": "https://www.xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "stockanalysis XERS overview",
+     "url": "https://stockanalysis.com/stocks/xers/"
+    },
+    {
+     "name": "stockanalysis XERS statistics",
+     "url": "https://stockanalysis.com/stocks/xers/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "gvoke-severe-hypoglycemia-2",
+   "drug": "Gvoke (glucagon)",
+   "indication": "Severe hypoglycemia",
+   "modality": "small molecule",
+   "target": "Glucagon",
+   "mechanism": "Glucagon",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Estimated from current run-rate of about 150m and modest growth; split not confirmed",
+   "currentAnnualSalesUSDm": 150,
+   "launchYear": 2019,
+   "yearsToPeak": 4,
+   "loeYear": 2033,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics.",
+   "keyTrial": "",
+   "efficacy": "Estimated from current run-rate of about 150m and modest growth; split not confirmed",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · xerispharma.com",
+     "url": "https://xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "Q3 2026 results · www.xerispharma.com",
+     "url": "https://www.xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "stockanalysis XERS overview",
+     "url": "https://stockanalysis.com/stocks/xers/"
+    },
+    {
+     "name": "stockanalysis XERS statistics",
+     "url": "https://stockanalysis.com/stocks/xers/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "keveyis-primary-periodic-par-3",
+   "drug": "Keveyis (dichlorphenamide)",
+   "indication": "Primary periodic paralysis",
+   "modality": "small molecule",
+   "target": "Dichlorphenamide",
+   "mechanism": "Dichlorphenamide",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Wholly owned; generics already compete",
+   "econType": "owned",
+   "econNote": "Wholly owned; generics already compete",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "Run-rate of about 130m; flat to eroding due to generic dichlorphenamide",
+   "currentAnnualSalesUSDm": 130,
+   "launchYear": 2019,
+   "yearsToPeak": 1,
+   "loeYear": 2030,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics.",
+   "keyTrial": "",
+   "efficacy": "Run-rate of about 130m; flat to eroding due to generic dichlorphenamide",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · xerispharma.com",
+     "url": "https://xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "Q3 2026 results · www.xerispharma.com",
+     "url": "https://www.xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "stockanalysis XERS overview",
+     "url": "https://stockanalysis.com/stocks/xers/"
+    },
+    {
+     "name": "stockanalysis XERS statistics",
+     "url": "https://stockanalysis.com/stocks/xers/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "xp-8121-hypothyroidism-4",
+   "drug": "XP-8121 (weekly subcutaneous levothyroxine)",
+   "indication": "Hypothyroidism",
+   "modality": "small molecule",
+   "target": "Thyroid hormone replacement",
+   "mechanism": "Thyroid hormone replacement",
+   "stage": "Phase 2",
+   "stageDetail": "Q3 Recorlev sales reached $71.54M with the pivotal thyroid program still an investment.",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 45,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Company 2030 outlook above 1bn total revenue implies a meaningful contribution; I assume 500m",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 65,
+   "posRationale": "Phase 2 base 20 plus 10 for a known molecule with PK-based endpoints; Phase 3 starting by year-end 2026",
+   "keyTrial": "",
+   "efficacy": "Q3 Recorlev sales reached $71.54M with the pivotal thyroid program still an investment.",
+   "safety": "",
+   "evidenceGaps": "Check pivotal enrollment and thyroid control versus daily oral therapy. Recorlev prescription growth funds the development effort.",
+   "nextCatalyst": "XP-8121 Phase 3 start",
+   "competition": "Check pivotal enrollment and thyroid control versus daily oral therapy. Recorlev prescription growth funds the development effort.",
+   "risks": [
+    "Check pivotal enrollment and thyroid control versus daily oral therapy. Recorlev prescription growth funds the development effort."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · xerispharma.com",
+     "url": "https://xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "Q3 2026 results · www.xerispharma.com",
+     "url": "https://www.xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "stockanalysis XERS overview",
+     "url": "https://stockanalysis.com/stocks/xers/"
+    },
+    {
+     "name": "stockanalysis XERS statistics",
+     "url": "https://stockanalysis.com/stocks/xers/statistics/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year end 2026",
+   "certainty": "estimated",
+   "event": "XP-8121 Phase 3 start",
+   "assetId": "xp-8121-hypothyroidism-4",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 65,
+   "winLooksLike": "Check pivotal enrollment and thyroid control versus daily oral therapy. Recorlev prescription growth funds the development effort.",
+   "sourceUrl": "https://xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 0,
+  "annualBasis": "Assume commercial margins absorb operating overhead. Additional costs would reduce equity value.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · xerispharma.com",
+   "url": "https://xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+  },
+  {
+   "name": "Q3 2026 results · www.xerispharma.com",
+   "url": "https://www.xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+  },
+  {
+   "name": "stockanalysis XERS overview",
+   "url": "https://stockanalysis.com/stocks/xers/"
+  },
+  {
+   "name": "stockanalysis XERS statistics",
+   "url": "https://stockanalysis.com/stocks/xers/statistics/"
+  }
+ ],
+ "_verified": false
+}

@@ -1,0 +1,194 @@
+{
+ "ticker": "SLDB",
+ "name": "Solid Biosciences Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "A single-asset-led DMD gene-therapy story with cash of $349m covering roughly seven quarters of burn; value rests on whether FDA agrees to accelerated approval on INSPIRE data. The market cap sits near risk-adjusted value of a favourable outcome.",
+ "whyOnList": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
+ "therapeuticAreas": [
+  "Duchenne muscular dystrophy"
+ ],
+ "market": {
+  "price": 6.62,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 738.79,
+  "sharesBasicM": 111.6,
+  "sharesDilutedM": 111.6,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 349,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 20,
+  "debtNote": "",
+  "ltmRevenueUSDm": 0,
+  "runwayGuidance": "Estimated net use of $48M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "Analog to Elevidys peak sales, haircut for safety class concerns; consensus 2032 revenue $1.1bn"
+  ],
+  "bear": [
+   "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
+   "FDA requires Phase 3 data (or safety issues emerge in DMD gene therapies), delaying approval and forcing more equity raises."
+  ],
+  "keyDebate": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy."
+ },
+ "assets": [
+  {
+   "id": "sgt-003-duchenne-muscular-dy-1",
+   "drug": "SGT-003",
+   "indication": "Duchenne muscular dystrophy",
+   "modality": "cell or gene therapy",
+   "target": "Microdystrophin",
+   "mechanism": "Microdystrophin",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned AAV gene therapy; Solid would sell",
+   "econType": "owned",
+   "econNote": "Wholly owned AAV gene therapy; Solid would sell",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Analog to Elevidys peak sales, haircut for safety class concerns; consensus 2032 revenue $1.1bn",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 45,
+   "posRationale": "Phase 1/2 INSPIRE with Phase 3 IMPACT dosing since Q2 2026; rare-disease Phase 2 base 25, +5 for strong biomarker data, accelerated-approval path not yet agreed with FDA",
+   "keyTrial": "",
+   "efficacy": "Phase 1/2 INSPIRE with Phase 3 IMPACT dosing since Q2 2026; rare-disease Phase 2 base 25, +5 for strong biomarker data, accelerated-approval path not yet agreed with FDA",
+   "safety": "",
+   "evidenceGaps": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
+   "nextCatalyst": "FDA meeting on accelerated-approval pathway for SGT-003",
+   "competition": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
+   "risks": [
+    "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · solidbio.gcs-web.com",
+     "url": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Q3 2026 results · investors.solidbio.com",
+     "url": "https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Solid Biosciences Q3 2026 results (Finviz)",
+     "url": "https://finviz.com/news/415893/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+    },
+    {
+     "name": "StockAnalysis SLDB statistics",
+     "url": "https://stockanalysis.com/stocks/sldb/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "sgt-212-friedreich-ataxia-2",
+   "drug": "SGT-212",
+   "indication": "Friedreich ataxia",
+   "modality": "cell or gene therapy",
+   "target": "Frataxin gene therapy",
+   "mechanism": "Frataxin gene therapy",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Rare-disease patients times gene-therapy price, no guidance",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 10,
+   "posRationale": "Phase 1 base rate No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1 base rate",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1 base rate"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · solidbio.gcs-web.com",
+     "url": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Q3 2026 results · investors.solidbio.com",
+     "url": "https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Solid Biosciences Q3 2026 results (Finviz)",
+     "url": "https://finviz.com/news/415893/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+    },
+    {
+     "name": "StockAnalysis SLDB statistics",
+     "url": "https://stockanalysis.com/stocks/sldb/statistics/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year end 2026",
+   "certainty": "estimated",
+   "event": "FDA meeting on accelerated-approval pathway for SGT-003",
+   "assetId": "sgt-003-duchenne-muscular-dy-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 45,
+   "winLooksLike": "Look for a written path to filing, functional follow-up and liver safety relative to approved dystrophin gene therapy.",
+   "sourceUrl": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 41,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $48M per quarter.",
+  "untilYear": 2030,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 246,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · solidbio.gcs-web.com",
+   "url": "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Q3 2026 results · investors.solidbio.com",
+   "url": "https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Solid Biosciences Q3 2026 results (Finviz)",
+   "url": "https://finviz.com/news/415893/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "StockAnalysis SLDB statistics",
+   "url": "https://stockanalysis.com/stocks/sldb/statistics/"
+  }
+ ],
+ "_verified": false
+}

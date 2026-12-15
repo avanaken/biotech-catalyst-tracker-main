@@ -1,0 +1,247 @@
+{
+ "ticker": "IBRX",
+ "name": "ImmunityBio Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "commercial_stage",
+ "oneLiner": "A supplemental application was submitted November 30 after randomized evidence of higher complete response rates with Anktiva plus BCG. FDA review is pending.",
+ "whyOnList": "Check FDA acceptance and the durability of complete responses against BCG alone. A wider label may shift treatment out of the salvage setting.",
+ "therapeuticAreas": [
+  "BCG-naive NMIBC (QUILT-2.005)"
+ ],
+ "market": {
+  "price": 4.41,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 4692.24,
+  "sharesBasicM": 1064,
+  "sharesDilutedM": 1064,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 334,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 1300,
+  "debtNote": "",
+  "ltmRevenueUSDm": 183,
+  "runwayGuidance": "Estimated net use of $70M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "Incremental sales: BCG-naive is a larger pool than BCG-unresponsive; analog to early-line bladder cancer drugs, haircut vs consensus"
+  ],
+  "bear": [
+   "Check FDA acceptance and the durability of complete responses against BCG alone. A wider label may shift treatment out of the salvage setting."
+  ],
+  "keyDebate": "Check FDA acceptance and the durability of complete responses against BCG alone. A wider label may shift treatment out of the salvage setting."
+ },
+ "assets": [
+  {
+   "id": "anktiva-bcg-unresponsive-nmi-1",
+   "drug": "Anktiva (N-803) + BCG, BCG-unresponsive NMIBC CIS and papillary",
+   "indication": "BCG-unresponsive NMIBC (CIS and papillary-only)",
+   "modality": "biologic",
+   "target": "IL-15",
+   "mechanism": "IL-15",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Wholly owned; ImmunityBio sells in US, conditional EU/UK approvals",
+   "econType": "owned",
+   "econNote": "Wholly owned; ImmunityBio sells in US, conditional EU/UK approvals",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "Q3 2026 sales of $48.7m annualised (~$195m), plus papillary label expansion; well below consensus 2032 revenue of $3.6bn",
+   "currentAnnualSalesUSDm": 195,
+   "launchYear": 2024,
+   "yearsToPeak": 6,
+   "loeYear": 2036,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Approved",
+   "keyTrial": "",
+   "efficacy": "Approved",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Approved"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.immunitybio.com",
+     "url": "https://ir.immunitybio.com/news-releases/news-release-details/immunitybio-announces-submission-supplemental-bla-fda-anktiva"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm"
+    },
+    {
+     "name": "StockAnalysis IBRX statistics",
+     "url": "https://stockanalysis.com/stocks/ibrx/statistics/"
+    },
+    {
+     "name": "StockAnalysis IBRX news summary",
+     "url": "https://stockanalysis.com/stocks/ibrx/"
+    }
+   ]
+  },
+  {
+   "id": "anktiva-bcg-bcg-naive-nmibc-bcg-naive-nmibc-quil-2",
+   "drug": "Anktiva + BCG, BCG-naive NMIBC",
+   "indication": "BCG-naive NMIBC (QUILT-2.005)",
+   "modality": "biologic",
+   "target": "IL-15",
+   "mechanism": "IL-15",
+   "stage": "Filed",
+   "stageDetail": "A supplemental application was submitted November 30 after randomized evidence of higher complete response rates with Anktiva plus BCG. FDA review is pending.",
+   "rights": "Wholly owned, label extension of Anktiva",
+   "econType": "owned",
+   "econNote": "Wholly owned, label extension of Anktiva",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Incremental sales: BCG-naive is a larger pool than BCG-unresponsive; analog to early-line bladder cancer drugs, haircut vs consensus",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2036,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 75,
+   "posBaseRatePct": 85,
+   "posNextCatalystPct": 80,
+   "posRationale": "A supplemental application was submitted November 30 after randomized evidence of higher complete response rates with Anktiva plus BCG. FDA review is pending. Approval depends on durability and safety review.",
+   "keyTrial": "FDA filing review of the BCG-naive bladder cancer expansion",
+   "efficacy": "A supplemental application was submitted November 30 after randomized evidence of higher complete response rates with Anktiva plus BCG. FDA review is pending.",
+   "safety": "",
+   "evidenceGaps": "Check FDA acceptance and the durability of complete responses against BCG alone. A wider label may shift treatment out of the salvage setting.",
+   "nextCatalyst": "FDA filing review of the BCG-naive bladder cancer expansion",
+   "competition": "Check FDA acceptance and the durability of complete responses against BCG alone. A wider label may shift treatment out of the salvage setting.",
+   "risks": [
+    "Check FDA acceptance and the durability of complete responses against BCG alone. A wider label may shift treatment out of the salvage setting."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.immunitybio.com",
+     "url": "https://ir.immunitybio.com/news-releases/news-release-details/immunitybio-announces-submission-supplemental-bla-fda-anktiva"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm"
+    },
+    {
+     "name": "StockAnalysis IBRX statistics",
+     "url": "https://stockanalysis.com/stocks/ibrx/statistics/"
+    },
+    {
+     "name": "StockAnalysis IBRX news summary",
+     "url": "https://stockanalysis.com/stocks/ibrx/"
+    }
+   ]
+  },
+  {
+   "id": "anktiva-based-regimens-in-nsclc-non-small-cell-lung-3",
+   "drug": "Anktiva-based regimens in NSCLC",
+   "indication": "Non-small cell lung cancer",
+   "modality": "biologic",
+   "target": "IL-15",
+   "mechanism": "IL-15",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Rough analog to checkpoint-combination add-on drugs; no company guidance found",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2038,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 12,
+   "posRationale": "Oncology Phase 2 base 15, minus 3 for sparse randomized data and large-trial execution risk No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Oncology Phase 2 base 15, minus 3 for sparse randomized data and large-trial execution risk",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Oncology Phase 2 base 15, minus 3 for sparse randomized data and large-trial execution risk"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.immunitybio.com",
+     "url": "https://ir.immunitybio.com/news-releases/news-release-details/immunitybio-announces-submission-supplemental-bla-fda-anktiva"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm"
+    },
+    {
+     "name": "StockAnalysis IBRX statistics",
+     "url": "https://stockanalysis.com/stocks/ibrx/statistics/"
+    },
+    {
+     "name": "StockAnalysis IBRX news summary",
+     "url": "https://stockanalysis.com/stocks/ibrx/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "Q1 2027 review",
+   "certainty": "estimated",
+   "event": "FDA filing review of the BCG-naive bladder cancer expansion",
+   "assetId": "anktiva-bcg-bcg-naive-nmibc-bcg-naive-nmibc-quil-2",
+   "importance": "high",
+   "type": "Regulatory",
+   "posPct": 80,
+   "winLooksLike": "Check FDA acceptance and the durability of complete responses against BCG alone. A wider label may shift treatment out of the salvage setting.",
+   "sourceUrl": "https://ir.immunitybio.com/news-releases/news-release-details/immunitybio-announces-submission-supplemental-bla-fda-anktiva"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 78,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $70M per quarter.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 506,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · ir.immunitybio.com",
+   "url": "https://ir.immunitybio.com/news-releases/news-release-details/immunitybio-announces-submission-supplemental-bla-fda-anktiva"
+  },
+  {
+   "name": "Q3 2026 results · www.sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm"
+  },
+  {
+   "name": "StockAnalysis IBRX statistics",
+   "url": "https://stockanalysis.com/stocks/ibrx/statistics/"
+  },
+  {
+   "name": "StockAnalysis IBRX news summary",
+   "url": "https://stockanalysis.com/stocks/ibrx/"
+  }
+ ],
+ "_verified": false
+}

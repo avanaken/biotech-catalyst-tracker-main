@@ -1,0 +1,307 @@
+{
+ "ticker": "XNCR",
+ "name": "Xencor, Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "An antibody-engineering company with partner royalties and a broad pipeline; value sits in its TL1A antibody, the kidney cancer engager XmAb819 and royalties on two partnered Phase 3 engagers.",
+ "whyOnList": "Directs T cells to ENPP3 on clear cell kidney cancer cells, a target no approved kidney cancer medicine uses; the autoimmune engagers aim to reset B cells without cell therapy.",
+ "therapeuticAreas": [
+  "Ulcerative colitis"
+ ],
+ "market": {
+  "price": 37.5,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 2814,
+  "sharesBasicM": 75.04,
+  "sharesDilutedM": 76.2,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 555.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 95.1,
+  "debtNote": "",
+  "ltmRevenueUSDm": 200.5,
+  "runwayGuidance": "Estimated net use of $43M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 200,
+ "otherAssetsNote": "My rough estimate of royalties on marketed partner drugs (Alexion and Incyte royalties named in the Q3 release, amounts not given; part is sold, shown as a $95.1M royalty-financing liability). Not valued: plamotamab and XmAb657 (autoimmune engagers), XmAb541, XmAb412.",
+ "thesis": {
+  "bull": [
+   "Directs T cells to ENPP3 on clear cell kidney cancer cells, a target no approved kidney cancer medicine uses; the autoimmune engagers aim to reset B cells without cell therapy."
+  ],
+  "bear": [
+   "The kidney cancer response rate rests on 11 patients, and the company spreads money across many programmes including a non-engager TL1A antibody.",
+   "XmAb942 interim or 2H 2027 Phase 2b data may disappoint, and XmAb819 rests on 11 patients."
+  ],
+  "keyDebate": "A blinded review can support continued enrollment. Only randomized endoscopy data can distinguish this antibody from competing TL1A programs."
+ },
+ "assets": [
+  {
+   "id": "xmab942-ulcerative-colitis-1",
+   "drug": "XmAb942 (anti-TL1A)",
+   "indication": "Ulcerative colitis",
+   "modality": "biologic",
+   "target": "TL1A",
+   "mechanism": "ENPP3 x CD3 2+1 bispecific T-cell engager for kidney cancer; CD20 x CD3 and CD19 x CD3 engagers for rheumatoid arthritis and other immune diseases",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: TL1A class may reach several $B in IBD; Xencor would be a later entrant behind Merck and Roche, 10% of a $15B class = $1.5B",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 500,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 55,
+   "posRationale": "Phase 2 base 20; +5 for a mechanism with positive Phase 2 data from other companies (validated class); no Xencor efficacy data yet",
+   "keyTrial": "",
+   "efficacy": "XmAb819 at 400 ug/kg IV in late-line clear cell kidney cancer: 5 of 11 evaluable patients had confirmed partial responses (45.5%); 5.9% of 68 stopped for related side effects (ESMO, Oct 2026).",
+   "safety": "",
+   "evidenceGaps": "A blinded review can support continued enrollment. Only randomized endoscopy data can distinguish this antibody from competing TL1A programs.",
+   "nextCatalyst": "XmAb942 blinded interim analysis around year-end 2026; XmAb819 FDA talks 1H 2027",
+   "competition": "A blinded review can support continued enrollment. Only randomized endoscopy data can distinguish this antibody from competing TL1A programs.",
+   "risks": [
+    "A blinded review can support continued enrollment. Only randomized endoscopy data can distinguish this antibody from competing TL1A programs."
+   ],
+   "sources": [
+    {
+     "name": "Xencor Q3 2026 results release (5 Nov 2026)",
+     "url": "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "stockanalysis.com XNCR price history (close 10 Dec 2026)",
+     "url": "https://stockanalysis.com/stocks/xncr/history/"
+    },
+    {
+     "name": "stockanalysis.com XNCR statistics (shares, TTM cash flow, target)",
+     "url": "https://stockanalysis.com/stocks/xncr/statistics/"
+    },
+    {
+     "name": "XNCR quote",
+     "url": "https://stockanalysis.com/stocks/xncr/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "xmab819-clear-cell-renal-cel-2",
+   "drug": "XmAb819 (ENPP3 x CD3)",
+   "indication": "Clear cell renal cell carcinoma, after prior lines",
+   "modality": "biologic",
+   "target": "ENPP3 × CD3",
+   "mechanism": "ENPP3 × CD3",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "My estimate: about 20,000 US and EU late-line ccRCC patients a year x 25% share x about $250,000 = about $1.2B",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 15,
+   "posRationale": "Phase 1 base 10; +5 for 5 of 11 confirmed responses at the chosen 400 ug/kg dose and a proposed Phase 3 dose; tiny sample No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1 base 10; +5 for 5 of 11 confirmed responses at the chosen 400 ug/kg dose and a proposed Phase 3 dose; tiny sample",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1 base 10; +5 for 5 of 11 confirmed responses at the chosen 400 ug/kg dose and a proposed Phase 3 dose; tiny sample"
+   ],
+   "sources": [
+    {
+     "name": "Xencor Q3 2026 results release (5 Nov 2026)",
+     "url": "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "stockanalysis.com XNCR price history (close 10 Dec 2026)",
+     "url": "https://stockanalysis.com/stocks/xncr/history/"
+    },
+    {
+     "name": "stockanalysis.com XNCR statistics (shares, TTM cash flow, target)",
+     "url": "https://stockanalysis.com/stocks/xncr/statistics/"
+    },
+    {
+     "name": "XNCR quote",
+     "url": "https://stockanalysis.com/stocks/xncr/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "xaluritamig-metastatic-castratio-3",
+   "drug": "Xaluritamig (STEAP1 x CD3, Amgen)",
+   "indication": "Metastatic castration-resistant prostate cancer",
+   "modality": "biologic",
+   "target": "STEAP1 × CD3",
+   "mechanism": "STEAP1 × CD3",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Amgen develops and sells; Xencor gets tiered mid-to-high single-digit royalties and up to $225M milestones",
+   "econType": "royalty",
+   "econNote": "Amgen develops and sells; Xencor gets tiered mid-to-high single-digit royalties and up to $225M milestones",
+   "netMarginPct": 7,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: two Amgen Phase 3 trials (post-taxane and chemo-naive mCRPC); 30,000 treated patients x $50,000 net = $1.5B",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 120,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 50,
+   "posRationale": "Oncology Phase 3 base 45; +5 for Amgen running two Phase 3 trials with enrolment of XALute complete No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Oncology Phase 3 base 45; +5 for Amgen running two Phase 3 trials with enrolment of XALute complete",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Oncology Phase 3 base 45; +5 for Amgen running two Phase 3 trials with enrolment of XALute complete"
+   ],
+   "sources": [
+    {
+     "name": "Xencor Q3 2026 results release (5 Nov 2026)",
+     "url": "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "stockanalysis.com XNCR price history (close 10 Dec 2026)",
+     "url": "https://stockanalysis.com/stocks/xncr/history/"
+    },
+    {
+     "name": "stockanalysis.com XNCR statistics (shares, TTM cash flow, target)",
+     "url": "https://stockanalysis.com/stocks/xncr/statistics/"
+    },
+    {
+     "name": "XNCR quote",
+     "url": "https://stockanalysis.com/stocks/xncr/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "asp2138-first-line-gastric-a-4",
+   "drug": "ASP2138 (CLDN18.2 x CD3, Astellas)",
+   "indication": "First-line gastric and GEJ cancer",
+   "modality": "biologic",
+   "target": "CLDN18.2 × CD3",
+   "mechanism": "CLDN18.2 × CD3",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Astellas develops and sells; Xencor gets high-single to low-double-digit royalties and up to $207.5M more milestones",
+   "econType": "royalty",
+   "econNote": "Astellas develops and sells; Xencor gets high-single to low-double-digit royalties and up to $207.5M more milestones",
+   "netMarginPct": 10,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: CLDN18.2-positive first-line gastric cancer, crowded with zolbetuximab and other CLDN18.2 drugs; 8,000 patients x $125,000",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 100,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 40,
+   "posRationale": "Oncology Phase 3 base 45; -5 for a crowded CLDN18.2 field No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Oncology Phase 3 base 45; -5 for a crowded CLDN18.2 field",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Oncology Phase 3 base 45; -5 for a crowded CLDN18.2 field"
+   ],
+   "sources": [
+    {
+     "name": "Xencor Q3 2026 results release (5 Nov 2026)",
+     "url": "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "stockanalysis.com XNCR price history (close 10 Dec 2026)",
+     "url": "https://stockanalysis.com/stocks/xncr/history/"
+    },
+    {
+     "name": "stockanalysis.com XNCR statistics (shares, TTM cash flow, target)",
+     "url": "https://stockanalysis.com/stocks/xncr/statistics/"
+    },
+    {
+     "name": "XNCR quote",
+     "url": "https://stockanalysis.com/stocks/xncr/",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year end 2026",
+   "certainty": "estimated",
+   "event": "XmAb942 blinded interim analysis around year-end 2026; XmAb819 FDA talks 1H 2027",
+   "assetId": "xmab942-ulcerative-colitis-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 55,
+   "winLooksLike": "A blinded review can support continued enrollment. Only randomized endoscopy data can distinguish this antibody from competing TL1A programs.",
+   "sourceUrl": "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 39,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $43M per quarter.",
+  "untilYear": 2030.5,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 63,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Debt counts only the $95.1M royalty-financing liability (the quote page shows $160.2M total debt, assumed to include leases). Royalty book value is my estimate. Q3 revenue of $116.5M included $27.5M of milestones; TTM revenue from the quote page. Shares: 75.04M quote-page count; 76.2M Q3 weighted basic used.",
+ "sources": [
+  {
+   "name": "Xencor Q3 2026 results release (5 Nov 2026)",
+   "url": "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "stockanalysis.com XNCR price history (close 10 Dec 2026)",
+   "url": "https://stockanalysis.com/stocks/xncr/history/"
+  },
+  {
+   "name": "stockanalysis.com XNCR statistics (shares, TTM cash flow, target)",
+   "url": "https://stockanalysis.com/stocks/xncr/statistics/"
+  },
+  {
+   "name": "XNCR quote",
+   "url": "https://stockanalysis.com/stocks/xncr/",
+   "date": "2026-12-11"
+  }
+ ],
+ "_verified": false
+}

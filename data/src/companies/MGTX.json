@@ -1,0 +1,248 @@
+{
+ "ticker": "MGTX",
+ "name": "MeiraGTx Holdings plc",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "Roughly $0.9B market cap supports about $0.1B of net debt plus a gene-therapy pipeline whose nearest value is bota-vec filings and the xerostomia asset.",
+ "whyOnList": "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies.",
+ "therapeuticAreas": [
+  "X-linked retinitis pigmentosa"
+ ],
+ "market": {
+  "price": 8.72,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 851.94,
+  "sharesBasicM": 97.7,
+  "sharesDilutedM": 97.7,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 221,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 134,
+  "debtNote": "",
+  "ltmRevenueUSDm": 25,
+  "runwayGuidance": "Estimated net use of $40M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "AAV-AIPL1 (LCA4) rights reportedly licensed to Lilly; status not confirmed so not valued.",
+ "thesis": {
+  "bull": [
+   "Small ultra-rare population times gene therapy price; conservative"
+  ],
+  "bear": [
+   "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies.",
+   "Regulatory acceptance of bota-vec and financing needs with $134M of debt."
+  ],
+  "keyDebate": "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies."
+ },
+ "assets": [
+  {
+   "id": "bota-vec-x-linked-retinitis-p-1",
+   "drug": "Bota-vec",
+   "indication": "X-linked retinitis pigmentosa",
+   "modality": "cell or gene therapy",
+   "target": "RPGR gene replacement",
+   "mechanism": "RPGR gene replacement",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned since May 2026 reacquisition from J&J; MAA planned Dec 2026, BLA Q1 2027",
+   "econType": "owned",
+   "econNote": "Wholly owned since May 2026 reacquisition from J&J; MAA planned Dec 2026, BLA Q1 2027",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Small ultra-rare population times gene therapy price; conservative",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 65,
+   "posRationale": "Pivotal trial reportedly missed primary endpoint under J&J (from memory), filing relies on secondary evidence; cut well below the 65 base",
+   "keyTrial": "Bota-vec US application submission",
+   "efficacy": "Pivotal trial reportedly missed primary endpoint under J&J (from memory), filing relies on secondary evidence; cut well below the 65 base",
+   "safety": "",
+   "evidenceGaps": "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies.",
+   "nextCatalyst": "Bota-vec US application submission",
+   "competition": "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies.",
+   "risks": [
+    "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · investors.meiragtx.com",
+     "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
+    },
+    {
+     "name": "StockAnalysis MGTX",
+     "url": "https://stockanalysis.com/stocks/mgtx/"
+    },
+    {
+     "name": "MeiraGTx Q3 2026 results (Finviz)",
+     "url": "https://finviz.com/news/421643/meiragtx-reports-third-quarter-2026-financial-and-operational-results"
+    }
+   ]
+  },
+  {
+   "id": "aav-haqp1-radiation-induced-xe-2",
+   "drug": "AAV-hAQP1",
+   "indication": "Radiation-induced xerostomia",
+   "modality": "cell or gene therapy",
+   "target": "Aquaporin-1",
+   "mechanism": "Aquaporin-1",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned; FDA Breakthrough designation",
+   "econType": "owned",
+   "econNote": "Wholly owned; FDA Breakthrough designation",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Head and neck cancer survivors with xerostomia times price; estimate",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 25,
+   "posRationale": "Phase 2 with 12-month data mid-2027; Breakthrough designation No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 2 with 12-month data mid-2027; Breakthrough designation",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 2 with 12-month data mid-2027; Breakthrough designation"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · investors.meiragtx.com",
+     "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
+    },
+    {
+     "name": "StockAnalysis MGTX",
+     "url": "https://stockanalysis.com/stocks/mgtx/"
+    },
+    {
+     "name": "MeiraGTx Q3 2026 results (Finviz)",
+     "url": "https://finviz.com/news/421643/meiragtx-reports-third-quarter-2026-financial-and-operational-results"
+    }
+   ]
+  },
+  {
+   "id": "aav-gad-parkinson-s-disease-3",
+   "drug": "AAV-GAD (Reogen JV with Hologen)",
+   "indication": "Parkinson's disease",
+   "modality": "cell or gene therapy",
+   "target": "GAD gene transfer",
+   "mechanism": "GAD gene transfer",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Held via JV; MGTX share of profits uncertain, assumed about 30% of a 65% margin",
+   "econType": "mixed",
+   "econNote": "Held via JV; MGTX share of profits uncertain, assumed about 30% of a 65% margin",
+   "netMarginPct": 20,
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "Parkinson's gene therapy analog, estimate",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 25,
+   "posRationale": "Phase 3 planned Q1 2027, treated as Phase 2 for base rate (CNS) No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 3 planned Q1 2027, treated as Phase 2 for base rate (CNS)",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 3 planned Q1 2027, treated as Phase 2 for base rate (CNS)"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · investors.meiragtx.com",
+     "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
+    },
+    {
+     "name": "StockAnalysis MGTX",
+     "url": "https://stockanalysis.com/stocks/mgtx/"
+    },
+    {
+     "name": "MeiraGTx Q3 2026 results (Finviz)",
+     "url": "https://finviz.com/news/421643/meiragtx-reports-third-quarter-2026-financial-and-operational-results"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Bota-vec US application submission",
+   "assetId": "bota-vec-x-linked-retinitis-p-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 65,
+   "winLooksLike": "Check a complete regulatory filing and whether functional vision benefits compare favorably with competing retinal gene therapies.",
+   "sourceUrl": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 38,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $40M per quarter.",
+  "untilYear": 2030,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 275,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · investors.meiragtx.com",
+   "url": "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
+  },
+  {
+   "name": "Q3 2026 results · www.sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
+  },
+  {
+   "name": "StockAnalysis MGTX",
+   "url": "https://stockanalysis.com/stocks/mgtx/"
+  },
+  {
+   "name": "MeiraGTx Q3 2026 results (Finviz)",
+   "url": "https://finviz.com/news/421643/meiragtx-reports-third-quarter-2026-financial-and-operational-results"
+  }
+ ],
+ "_verified": false
+}

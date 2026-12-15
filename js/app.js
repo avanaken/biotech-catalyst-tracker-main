@@ -391,6 +391,10 @@
     root.appendChild(h('div', { class: 'page-head' },
       h('h1', { text: 'All ' + rows.length + ' researched companies, by upside to rNPV' }),
       h('span', { class: 'sub', text: nAssets + ' drug programs valued · ' + nBelow + ' companies priced below rNPV' })));
+    root.appendChild(h('div',{class:'cv-shortcuts'},
+      h('a',{href:'#/coverage/companies',text:'Coverage additions →'}),
+      h('a',{href:'#/coverage/technology',text:'Next-generation medicines →'}),
+      h('a',{href:'#/coverage/commercial',text:'Commercial stage →'})));
     if (!rows.length) { root.appendChild(h('p', { class: 'empty', text: 'No company data loaded yet.' })); return mount(root, 'companies'); }
     add(root, eventLine());
     root.appendChild(h('p', { class: 'prose', text: 'Every company with a full research record, each of its drugs valued, sorted by rNPV per share against the share price. After costs and Stress test are two harsher readings of the same gap; click a column heading to sort by it.' + (nOwn ? ' A positive gap is common here and is not a signal by itself: ' + nOwn + ' of these companies were added because they looked cheap.' : '') }));
@@ -3767,6 +3771,7 @@
     mount(root, 'candidates');
   }
 
+  var coverageView = window.createCoverageView({h, mount, fmtM, fmtPrice, fmtDate, withLive, valuationOf, hasEdits, companies: COMPANIES, data: BT});
   var opportunityView = window.createOpportunityView({
     h, mount, fmtM, fmtPrice, fmtSignedPrice, fmtDate, fmtPct, parseISO, today, withLive, valuationOpts, hasEdits,
     companies: COMPANIES, data: BT.opportunities
@@ -3804,6 +3809,7 @@
     var oldCalendar = parts[0] === 'companies' && parts[1] === 'calendar';   // the calendar's address before the catalyst list had its own tab
     if (parts[0] !== 'company') {
       listFrom = parts[0] === 'value' ? { href: '#/value', text: '← Value screen', tab: 'value' }
+        : parts[0] === 'coverage' ? { href: location.hash, text: '← Coverage', tab: 'coverage' }
         : parts[0] === 'opportunities' ? { href: location.hash, text: '← Scientific opportunities', tab: 'opportunities' }
         : parts[0] === 'analysis' ? { href: location.hash, text: '← Catalyst analysis', tab: 'analysis' }
         : parts[0] === 'independent' ? { href: location.hash, text: '← Independent valuation', tab: 'independent' }
@@ -3827,6 +3833,7 @@
       case 'watch': viewWatch(); break;
       case 'mechanisms': viewMechanisms(parts[1]); break;
       case 'ai': viewAI(); break;
+      case 'coverage': coverageView.view(parts[1],parts[2]); break;
       case 'opportunities': opportunityView.view(parts[1]); break;
       case 'analysis': analysisView.view(parts[1], parts[2], parts[3]); break;
       case 'independent': independentView.view(parts[1], parts[2]); break;

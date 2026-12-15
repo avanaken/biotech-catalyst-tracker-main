@@ -1,0 +1,263 @@
+{
+ "ticker": "ARVN",
+ "name": "Arvinas Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "commercial_stage",
+ "oneLiner": "Zaloblideg showed 53% response and 33% complete response in an early T-cell lymphoma subgroup. Later cohorts must establish durability.",
+ "whyOnList": "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup.",
+ "therapeuticAreas": [
+  "Relapsed B-cell and T-cell lymphoma"
+ ],
+ "market": {
+  "price": 7.04,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 461.12,
+  "sharesBasicM": 65.5,
+  "sharesDilutedM": 65.5,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 559,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": 2,
+  "runwayGuidance": "Estimated net use of $55M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "Estimate; early 44% ORR in 9 evaluable T-cell lymphoma patients"
+  ],
+  "bear": [
+   "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup."
+  ],
+  "keyDebate": "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup."
+ },
+ "assets": [
+  {
+   "id": "vepdegestrant-esr1-mutant-er-her2-1",
+   "drug": "Vepdegestrant (ER PROTAC)",
+   "indication": "ESR1-mutant ER+/HER2- breast cancer",
+   "modality": "small molecule",
+   "target": "Estrogen receptor degradation",
+   "mechanism": "Estrogen receptor degradation",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Licensed to Rigel in Q2 2026; Arvinas receives royalties (rate not confirmed, assumed low-teens)",
+   "econType": "royalty",
+   "econNote": "Licensed to Rigel in Q2 2026; Arvinas receives royalties (rate not confirmed, assumed low-teens)",
+   "netMarginPct": 12,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Estimate: ESR1m 2L market analog to elacestrant; consensus Arvinas revenue of $149m in 2030 and $280m in 2032 is consistent with royalties plus pipeline",
+   "currentAnnualSalesUSDm": 20,
+   "launchYear": 2026,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics.",
+   "keyTrial": "",
+   "efficacy": "Estimate: ESR1m 2L market analog to elacestrant; consensus Arvinas revenue of $149m in 2030 and $280m in 2032 is consistent with royalties plus pipeline",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · www.globenewswire.com",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
+    },
+    {
+     "name": "Q3 2026 results · ir.arvinas.com",
+     "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2026-financial-results-and/"
+    },
+    {
+     "name": "StockAnalysis ARVN overview and news",
+     "url": "https://stockanalysis.com/stocks/arvn/"
+    },
+    {
+     "name": "Arvinas Q3 2026 earnings release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+    },
+    {
+     "name": "StockAnalysis ARVN statistics",
+     "url": "https://stockanalysis.com/stocks/arvn/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "arv-393-relapsed-b-cell-and-2",
+   "drug": "ARV-393 (BCL6 PROTAC)",
+   "indication": "Relapsed B-cell and T-cell lymphoma",
+   "modality": "small molecule",
+   "target": "BCL6 degradation",
+   "mechanism": "BCL6 degradation",
+   "stage": "Phase 1",
+   "stageDetail": "Zaloblideg showed 53% response and 33% complete response in an early T-cell lymphoma subgroup. Later cohorts must establish durability.",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Estimate; early 44% ORR in 9 evaluable T-cell lymphoma patients",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 40,
+   "posRationale": "Zaloblideg showed 53% response and 33% complete response in an early T-cell lymphoma subgroup. Later cohorts must establish durability.",
+   "keyTrial": "Zaloblideg monotherapy and combination update",
+   "efficacy": "Zaloblideg showed 53% response and 33% complete response in an early T-cell lymphoma subgroup. Later cohorts must establish durability.",
+   "safety": "",
+   "evidenceGaps": "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup.",
+   "nextCatalyst": "Zaloblideg monotherapy and combination update",
+   "competition": "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup.",
+   "risks": [
+    "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · www.globenewswire.com",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
+    },
+    {
+     "name": "Q3 2026 results · ir.arvinas.com",
+     "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2026-financial-results-and/"
+    },
+    {
+     "name": "StockAnalysis ARVN overview and news",
+     "url": "https://stockanalysis.com/stocks/arvn/"
+    },
+    {
+     "name": "Arvinas Q3 2026 earnings release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+    },
+    {
+     "name": "StockAnalysis ARVN statistics",
+     "url": "https://stockanalysis.com/stocks/arvn/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "arv-102-parkinson-s-disease-3",
+   "drug": "ARV-102 (LRRK2 PROTAC)",
+   "indication": "Parkinson's disease / PSP",
+   "modality": "small molecule",
+   "target": "LRRK2 degradation",
+   "mechanism": "LRRK2 degradation",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned; likely needs a partner (assumed 50% share of value)",
+   "econType": "owned",
+   "econNote": "Wholly owned; likely needs a partner (assumed 50% share of value)",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Estimate: Parkinson's disease-modifying analog; no efficacy shown",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 600,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 7,
+   "posRationale": "Phase 1 CNS rate cut because of the US clinical hold and delays; EU/UK Phase 1b planned No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1 CNS rate cut because of the US clinical hold and delays; EU/UK Phase 1b planned",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1 CNS rate cut because of the US clinical hold and delays; EU/UK Phase 1b planned"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · www.globenewswire.com",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
+    },
+    {
+     "name": "Q3 2026 results · ir.arvinas.com",
+     "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2026-financial-results-and/"
+    },
+    {
+     "name": "StockAnalysis ARVN overview and news",
+     "url": "https://stockanalysis.com/stocks/arvn/"
+    },
+    {
+     "name": "Arvinas Q3 2026 earnings release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+    },
+    {
+     "name": "StockAnalysis ARVN statistics",
+     "url": "https://stockanalysis.com/stocks/arvn/statistics/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Mid-2027",
+   "certainty": "guided",
+   "event": "Zaloblideg monotherapy and combination update",
+   "assetId": "arv-393-relapsed-b-cell-and-2",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 40,
+   "winLooksLike": "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup.",
+   "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 42,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $55M per quarter.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 101,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · www.globenewswire.com",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
+  },
+  {
+   "name": "Q3 2026 results · ir.arvinas.com",
+   "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2026-financial-results-and/"
+  },
+  {
+   "name": "StockAnalysis ARVN overview and news",
+   "url": "https://stockanalysis.com/stocks/arvn/"
+  },
+  {
+   "name": "Arvinas Q3 2026 earnings release (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+  },
+  {
+   "name": "StockAnalysis ARVN statistics",
+   "url": "https://stockanalysis.com/stocks/arvn/statistics/"
+  }
+ ],
+ "_verified": false
+}

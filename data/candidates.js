@@ -218,7 +218,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-14",
    "perShare": 9.847288291026352,
    "gap": 2.9867563931280774,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -340,7 +340,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/tara/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-14",
     "addedOn": "2026-12-15"
@@ -457,7 +457,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-14",
    "perShare": 6.639950866483401,
    "gap": 2.336658726876081,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -549,7 +549,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/engn/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-14",
     "addedOn": "2026-12-15"
@@ -2200,7 +2200,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 8.821107481024185,
    "gap": 11.424095043696036,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -2289,7 +2289,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/clrb/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -2428,7 +2428,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 17.422933746289374,
    "gap": 7.257314571701125,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -2537,7 +2537,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/acet/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -2682,7 +2682,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-14",
    "perShare": 2.8956781966325904,
    "gap": 0.45511467167466857,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": 5.1,
    "cashSinceNote": "the net proceeds of at-the-market share sales in October and November 2026 (2,552,458 shares; 10-Q Note 13)",
@@ -2784,7 +2784,7 @@ window.BT.candidates = {
       "url": "https://doi.org/10.1001/jamaoncol.2023.1007"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-14",
     "addedOn": "2026-12-15"
@@ -2952,7 +2952,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 1.1793424730237163,
    "gap": 0.7602126463040542,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -3059,7 +3059,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -3193,7 +3193,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 3.4528317199400886,
    "gap": 1.7187651338110932,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -3300,7 +3300,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/nktx/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -3470,7 +3470,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-14",
    "perShare": 1.321033613017535,
    "gap": 0.01617970232118071,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": 2,
    "cashSinceNote": "a $2.0M preclinical milestone from Exelixis, announced on 9 Sep 2026 (a second closing of $8.0M with Sanofi, expected around 20 Nov 2026, is not counted because no filing confirms it)",
@@ -3562,7 +3562,7 @@ window.BT.candidates = {
       "url": "https://www.nasdaq.com/market-activity/stocks/adag/historical"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-14",
     "addedOn": "2026-12-15"
@@ -3722,7 +3722,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 1.031889298153931,
    "gap": 0.3061889850049757,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -3816,7 +3816,7 @@ window.BT.candidates = {
       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -3956,7 +3956,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 1.5146802028217765,
    "gap": 0.5299800028502792,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -4058,7 +4058,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/fate/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -4208,7 +4208,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 0.32486590023218287,
    "gap": 0.9109758837187225,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -4305,7 +4305,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/cntx/statistics/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -4418,7 +4418,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 2.2212711121982136,
    "gap": 3.3554335533298305,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -4507,7 +4507,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/mgx/market-cap/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -4627,7 +4627,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 12.087822739962368,
    "gap": -0.2496696002506289,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -4730,7 +4730,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/akts/statistics/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -4873,7 +4873,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-14",
    "perShare": 4.77542856020791,
    "gap": -0.42877648801340784,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -4965,7 +4965,7 @@ window.BT.candidates = {
       "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526108361/atra-20251231.htm"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-14",
     "addedOn": "2026-12-15"
@@ -5116,7 +5116,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 17.928676234755944,
    "gap": -0.5511097587692553,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -5237,7 +5237,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/xncr/statistics/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -5356,7 +5356,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 4.329241575090962,
    "gap": -0.45884480311362974,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": 116.5,
    "cashSinceNote": "the estimated net proceeds of the 5 Nov 2026 share offering (about $125M gross less about 7% in fees)",
@@ -5464,7 +5464,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/dtil/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -5590,7 +5590,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 1.6513715472219672,
    "gap": -0.5400079255649116,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": 46.5,
    "cashSinceNote": "the net proceeds of the October 2026 share offering ($50.0M gross, net assumed at 93%)",
@@ -5688,7 +5688,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/acrs/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -5811,7 +5811,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 6.792195228204518,
    "gap": -0.41345464350565475,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -5904,7 +5904,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/sctx/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -6038,7 +6038,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 8.357563918892144,
    "gap": -0.28871796434960484,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -6122,7 +6122,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/krro/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -6235,7 +6235,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 2.1730105077376702,
    "gap": -0.1951812934304925,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -6324,7 +6324,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/moln/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -6430,7 +6430,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 0.7338564933705147,
    "gap": -0.7004667373997899,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -6531,7 +6531,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/sana/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -6659,7 +6659,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 0.9473265704022384,
    "gap": -0.4460078535659424,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": 1.8,
    "cashSinceNote": "the net proceeds of at-the-market share sales between 30 Sep and 6 Nov 2026",
@@ -6752,7 +6752,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/edit/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"

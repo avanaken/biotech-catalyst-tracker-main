@@ -1,0 +1,236 @@
+{
+ "ticker": "FATE",
+ "name": "Fate Therapeutics, Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "Fate makes off-the-shelf CAR-T cells from a clonal iPSC line; FT819 is in a potentially registrational lupus nephritis study with fludarabine-free conditioning.",
+ "whyOnList": "An off-the-shelf CAR-T cell made from a clonal iPSC line, given with no fludarabine (or no conditioning at all), in place of personalised cell products.",
+ "therapeuticAreas": [
+  "Lupus nephritis (RECLAIM-LN)"
+ ],
+ "market": {
+  "price": 0.95,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 115.42,
+  "sharesBasicM": 121.5,
+  "sharesDilutedM": 139.4,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 139.1,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": 3.4,
+  "runwayGuidance": "Estimated net use of $26M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "FT836 (solid tumours) and the Ono collaboration not valued; $15M CIRM grant excluded from cash as the company does.",
+ "thesis": {
+  "bull": [
+   "An off-the-shelf CAR-T cell made from a clonal iPSC line, given with no fludarabine (or no conditioning at all), in place of personalised cell products."
+  ],
+  "bear": [
+   "Persistence of allogeneic iPSC cells without fludarabine is short, so depth and durability of B-cell reset may fall short of autologous CAR-T.",
+   "Efficacy depth: short persistence without fludarabine may give weaker or shorter remissions than autologous CAR-T, sinking the single-arm LN study."
+  ],
+  "keyDebate": "Look for complete renal responses lasting a year without renewed immunosuppression. Compare outpatient feasibility with Adicet and Cabaletta."
+ },
+ "assets": [
+  {
+   "id": "ft819-lupus-nephritis-recl-1",
+   "drug": "FT819 [lupus nephritis]",
+   "indication": "Lupus nephritis (RECLAIM-LN)",
+   "modality": "cell or gene therapy",
+   "target": "CD19 CAR-T",
+   "mechanism": "Off-the-shelf iPSC-derived CD19 CAR-T (TRAC-targeted CAR)",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned off-the-shelf iPSC-derived CD19 CAR-T; licensor royalties (e.g. MSKCC) not checked; margin 55 for low-cost off-the-shelf manufacture",
+   "econType": "owned",
+   "econNote": "Wholly owned off-the-shelf iPSC-derived CD19 CAR-T; licensor royalties (e.g. MSKCC) not checked; margin 55 for low-cost off-the-shelf manufacture",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate: refractory LN, about 1,700 treated a year US+EU at about $300k = about 500",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 45,
+   "posRationale": "Phase 2 base 20 (general); -5 because only 2 LN patients have 6-month data and persistence without fludarabine is short; potentially registrational 53-patient design noted",
+   "keyTrial": "",
+   "efficacy": "Across 29 autoimmune patients no ICANS, GvHD or DLT and Grade 1-2 CRS in 5 (17%); both LN patients with 6-month follow-up reached a renal response and all 4 SSc patients reached rCRISS-25 at 3 months.",
+   "safety": "",
+   "evidenceGaps": "Look for complete renal responses lasting a year without renewed immunosuppression. Compare outpatient feasibility with Adicet and Cabaletta.",
+   "nextCatalyst": "RECLAIM-LN enrolment and 2027 updates; FT839 first dosing",
+   "competition": "Look for complete renal responses lasting a year without renewed immunosuppression. Compare outpatient feasibility with Adicet and Cabaletta.",
+   "risks": [
+    "Look for complete renal responses lasting a year without renewed immunosuppression. Compare outpatient feasibility with Adicet and Cabaletta."
+   ],
+   "sources": [
+    {
+     "name": "Fate Therapeutics Q3 2026 results release (cash, shares, preferred, programmes)",
+     "url": "https://biospace.com/press-releases/fate-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates"
+    },
+    {
+     "name": "StockAnalysis FATE price history (close 10 Dec 2026 $0.99)",
+     "url": "https://stockanalysis.com/stocks/fate/history/"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/fate/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "ft819-extrarenal-sle-and-s-2",
+   "drug": "FT819 [SLE and systemic sclerosis]",
+   "indication": "Extrarenal SLE and systemic sclerosis",
+   "modality": "cell or gene therapy",
+   "target": "CD19 CAR-T",
+   "mechanism": "CD19 CAR-T",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned; as above",
+   "econType": "owned",
+   "econNote": "Wholly owned; as above",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: about 1,300 treated a year at about $300k = about 400",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 10,
+   "posRationale": "Phase 1 base 10; all 4 SSc patients at rCRISS-25 at 3 months, but tiny; net 0 No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1 base 10; all 4 SSc patients at rCRISS-25 at 3 months, but tiny; net 0",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1 base 10; all 4 SSc patients at rCRISS-25 at 3 months, but tiny; net 0"
+   ],
+   "sources": [
+    {
+     "name": "Fate Therapeutics Q3 2026 results release (cash, shares, preferred, programmes)",
+     "url": "https://biospace.com/press-releases/fate-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates"
+    },
+    {
+     "name": "StockAnalysis FATE price history (close 10 Dec 2026 $0.99)",
+     "url": "https://stockanalysis.com/stocks/fate/history/"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/fate/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "ft839-rheumatoid-arthritis-3",
+   "drug": "FT839 [B-cell autoimmune disease, no conditioning]",
+   "indication": "Rheumatoid arthritis and other autoimmune diseases",
+   "modality": "cell or gene therapy",
+   "target": "CD19",
+   "mechanism": "CD19",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: conditioning-free dosing could reach refractory RA; about 2,000 treated a year at about $300k = about 600",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 6,
+   "posRationale": "Phase 1 base 10; -4 because dosing had not started at the last update and conditioning-free CAR-T efficacy is unproven No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1 base 10; -4 because dosing had not started at the last update and conditioning-free CAR-T efficacy is unproven",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1 base 10; -4 because dosing had not started at the last update and conditioning-free CAR-T efficacy is unproven"
+   ],
+   "sources": [
+    {
+     "name": "Fate Therapeutics Q3 2026 results release (cash, shares, preferred, programmes)",
+     "url": "https://biospace.com/press-releases/fate-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates"
+    },
+    {
+     "name": "StockAnalysis FATE price history (close 10 Dec 2026 $0.99)",
+     "url": "https://stockanalysis.com/stocks/fate/history/"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/fate/",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "2027-06 estimate",
+   "certainty": "estimated",
+   "event": "RECLAIM-LN enrolment and 2027 updates; FT839 first dosing",
+   "assetId": "ft819-lupus-nephritis-recl-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 45,
+   "winLooksLike": "Look for complete renal responses lasting a year without renewed immunosuppression. Compare outpatient feasibility with Adicet and Cabaletta.",
+   "sourceUrl": "https://biospace.com/press-releases/fate-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 25,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $26M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 381,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Burn is my estimate (Q3 opex $32.2M less non-cash items); the Q3 cash fall of $14.7M is lower but may include grant receipts. Preferred conversion (2.8M shares x 5) and pre-funded warrants (3.9M) are from the Q3 release. Peak sales, odds and margins are my estimates.",
+ "sources": [
+  {
+   "name": "Fate Therapeutics Q3 2026 results release (cash, shares, preferred, programmes)",
+   "url": "https://biospace.com/press-releases/fate-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates"
+  },
+  {
+   "name": "StockAnalysis FATE price history (close 10 Dec 2026 $0.99)",
+   "url": "https://stockanalysis.com/stocks/fate/history/"
+  },
+  {
+   "name": "StockAnalysis quote page",
+   "url": "https://stockanalysis.com/stocks/fate/",
+   "date": "2026-12-11"
+  }
+ ],
+ "_verified": false
+}

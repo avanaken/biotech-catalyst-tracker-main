@@ -264,11 +264,16 @@ window.BT.events = [
    {
     "company": "ADC Therapeutics",
     "ticker": "ADCT",
-    "tracked": "firstpass",
+    "tracked": "researched",
     "tier": "High",
     "drug": "Zynlonta (loncastuximab tesirine)",
     "setting": "Relapsed or refractory large B-cell lymphoma: with rituximab (LOTIS-5) and with glofitamab (LOTIS-7)",
-    "assetIds": [],
+    "assetIds": [
+     "zynlonta-relapsed-or-refracto-1",
+     "zynlonta-glofitamab-relapsed-or-refracto-2",
+     "zynlonta-in-indolent-lymphomas-relapsed-marginal-zo-3",
+     "zynlonta-rituximab-relapsed-or-refracto-4"
+    ],
     "place": "Only marketed product",
     "newData": "Pivotal results",
     "headline": "First full account of a confirmatory trial with no survival gain and more deaths on the drug",
@@ -322,11 +327,13 @@ window.BT.events = [
    {
     "company": "Lyell Immunopharma",
     "ticker": "LYEL",
-    "tracked": "firstpass",
+    "tracked": "researched",
     "tier": "High",
     "drug": "Ronde-cel",
     "setting": "Large B-cell lymphoma, second line and later (CD19/CD20 CAR-T)",
-    "assetIds": [],
+    "assetIds": [
+     "ronde-cel-2l-large-b-cell-lymp-2"
+    ],
     "place": "Lead drug",
     "newData": "New cut or new patients",
     "headline": "More patients and longer follow-up from the pivotal trial, after a 43% rise on the abstract",
@@ -886,11 +893,14 @@ window.BT.events = [
    {
     "company": "Lakefront Biotherapeutics",
     "ticker": "LKFT",
-    "tracked": "firstpass",
+    "tracked": "researched",
     "tier": "Medium",
     "drug": "Gamgertamig",
     "setting": "Immune thrombocytopenia and autoimmune hemolytic anemia (T-cell engager)",
-    "assetIds": [],
+    "assetIds": [
+     "gamgertamig-itp",
+     "gamgertamig-aiha"
+    ],
     "place": "Only clinical drug; the company is valued at about its cash",
     "newData": "First clinical results",
     "headline": "First global data for its one drug, with an investor call the next morning",
@@ -1021,11 +1031,13 @@ window.BT.events = [
    {
     "company": "Arvinas",
     "ticker": "ARVN",
-    "tracked": "firstpass",
+    "tracked": "researched",
     "tier": "Lower",
     "drug": "ARV-393",
     "setting": "Non-Hodgkin lymphoma (oral BCL6 degrader)",
-    "assetIds": [],
+    "assetIds": [
+     "arv-393-relapsed-b-cell-and-2"
+    ],
     "place": "One of two degrader projects; valued below its cash",
     "newData": "First clinical results",
     "headline": "First clinical data: a signal in one T-cell lymphoma, drug levels still short in B-cell lymphoma",
@@ -1524,13 +1536,13 @@ window.BT.events = [
     "affects": [
      {
       "ticker": "ADCT",
-      "tracked": "firstpass",
+      "tracked": "researched",
       "name": "ADC Therapeutics SA",
       "note": "Same comparison arm and same session as LOTIS-5, with a much larger effect"
      },
      {
       "ticker": "LYEL",
-      "tracked": "firstpass",
+      "tracked": "researched",
       "name": "Lyell Immunopharma Inc.",
       "note": "An off-the-shelf alternative for patients CAR-T developers are aiming at"
      },
@@ -1611,7 +1623,7 @@ window.BT.events = [
     "drug": "Loncastuximab tesirine with rituximab (LOTIS-5)",
     "owner": "ADC Therapeutics",
     "ticker": "ADCT",
-    "tracked": "firstpass",
+    "tracked": "researched",
     "setting": "Relapsed or refractory large B-cell lymphoma",
     "presentations": [
      {
@@ -1629,7 +1641,7 @@ window.BT.events = [
     "affects": [
      {
       "ticker": "ADCT",
-      "tracked": "firstpass",
+      "tracked": "researched",
       "name": "ADC Therapeutics SA",
       "note": "Its only marketed product"
      }

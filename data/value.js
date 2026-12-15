@@ -301,7 +301,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ocgn/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 57,
     "picked": false,
@@ -3157,7 +3157,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/trda/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 67,
     "picked": false,
@@ -5696,7 +5696,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/lyel/financials/balance-sheet/?p=quarterly"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 80,
     "picked": false,
@@ -5953,7 +5953,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/arct/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 82,
     "picked": false,
@@ -6634,7 +6634,7 @@ window.BT.value = {
      "url": "https://app.artemisanalytics.com"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 86,
     "picked": false,
@@ -7604,7 +7604,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/arvn/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 31,
     "picked": false,
@@ -8639,7 +8639,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/sldb/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 98,
     "picked": false,
@@ -10062,7 +10062,7 @@ window.BT.value = {
      "url": "https://finviz.com/news/421643/meiragtx-reports-third-quarter-2026-financial-and-operational-results"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 111,
     "picked": false,
@@ -10877,7 +10877,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/enta/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 116,
     "picked": false,
@@ -11263,7 +11263,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/lkft/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 29,
     "picked": false,
@@ -12070,7 +12070,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/dtil/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 121,
     "picked": false,
@@ -12602,7 +12602,7 @@ window.BT.value = {
      "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026012019/dcth-20251231.htm"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -13525,7 +13525,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/adma/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -13607,7 +13607,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/iova/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -13714,7 +13714,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/sctx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -13911,7 +13911,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/vcel/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14020,7 +14020,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/pyxs/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14388,7 +14388,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ctmx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14552,7 +14552,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/mbx/financials/balance-sheet/?p=quarterly"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14947,7 +14947,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/edit/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -15266,7 +15266,7 @@ window.BT.value = {
      "url": "https://www.sec.gov/Archives/edgar/data/0001771910/000162828026056711/adc-20260630.htm"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -15855,7 +15855,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/srrk/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16101,7 +16101,7 @@ window.BT.value = {
      "url": "https://finviz.com/news/414670/mirum-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16168,7 +16168,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/akts/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16546,7 +16546,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ibrx/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17155,7 +17155,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/acrs/financials/balance-sheet/?p=quarterly"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17456,7 +17456,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/krys/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17665,7 +17665,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/halo/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17981,7 +17981,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/xers/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -19439,7 +19439,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/xncr/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -20993,7 +20993,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/abus/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -21204,7 +21204,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/sana/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null

@@ -1,0 +1,197 @@
+{
+ "ticker": "SANA",
+ "name": "Sana Biotechnology, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "Sana is betting on hypoimmune cells that avoid rejection: SC451 islet cells for type 1 diabetes without immunosuppression and SG293, a vector that makes CAR-T cells inside the body; both are about to enter the clinic.",
+ "whyOnList": "The CAR-T cells are made inside the patient by an infused CD8-targeted vector, with no cell collection, manufacturing or (in primate studies) lymphodepleting chemotherapy.",
+ "therapeuticAreas": [
+  "Non-Hodgkin lymphoma first, then B-cell autoimmune disease (in vivo CD19 CAR-T)"
+ ],
+ "market": {
+  "price": 2.23,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 668.17,
+  "sharesBasicM": 299.63,
+  "sharesDilutedM": 307,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 121.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": 0,
+  "runwayGuidance": "Estimated net use of $36.3M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Contingent consideration and success payments ($111.9M at 30 Sep 2026; Cobalt milestones deferred until a change of control) not deducted; SG227 (BCMA) not valued.",
+ "thesis": {
+  "bull": [
+   "The CAR-T cells are made inside the patient by an infused CD8-targeted vector, with no cell collection, manufacturing or (in primate studies) lymphodepleting chemotherapy."
+  ],
+  "bear": [
+   "Cash runs only into mid-2027, before much human data can mature, so dilution is likely, and in vivo vectors carry delivery and off-target safety risk.",
+   "Cash lasts only into mid-2027, so dilution is near certain before human data on SC451 or SG293 mature."
+  ],
+  "keyDebate": "Distinguish an actual lymphoma treatment start from clearance to enroll. Compare with other in vivo CAR-T delivery methods. Islet replacement faces a separate durability test."
+ },
+ "assets": [
+  {
+   "id": "sc451-type-1-diabetes-hypo-1",
+   "drug": "SC451 [type 1 diabetes]",
+   "indication": "Type 1 diabetes (hypoimmune iPSC-derived islet cells, no immunosuppression)",
+   "modality": "cell or gene therapy",
+   "target": "Immune-evasive islet cells",
+   "mechanism": "CD8-targeted fusosome (enveloped vector) that delivers a CD19 CAR gene to CD8+ T cells in the body",
+   "stage": "Preclinical",
+   "stageDetail": "",
+   "rights": "Wholly owned; Harvard and Cobalt success payments and Cobalt milestones not modelled in margin; margin 55 for an owned cell product needing scale-up",
+   "econType": "owned",
+   "econNote": "Wholly owned; Harvard and Cobalt success payments and Cobalt milestones not modelled in margin; margin 55 for an owned cell product needing scale-up",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "My estimate: about 2M US T1D patients; if 0.5% a year were treated across US+EU at about $400k one-time = about 2,000; Vertex's zimislecel (immunosuppressed) is the nearest reference",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 5,
+   "posNextCatalystPct": 7,
+   "posRationale": "Preclinical base 5; +2 because UP421 primary HIP islets survived 14 months in a patient without immunosuppression (NEJM letter) No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "none yet",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Preclinical base 5; +2 because UP421 primary HIP islets survived 14 months in a patient without immunosuppression (NEJM letter)"
+   ],
+   "sources": [
+    {
+     "name": "Sana Q3 2026 results release (cash, cash use, contingent liabilities, timelines)",
+     "url": "https://biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates"
+    },
+    {
+     "name": "StockAnalysis SANA statistics (299.63M shares)",
+     "url": "https://stockanalysis.com/stocks/sana/statistics/"
+    },
+    {
+     "name": "StockAnalysis SANA price history (close 10 Dec 2026 $2.45)",
+     "url": "https://stockanalysis.com/stocks/sana/history/"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/sana/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "sg293-non-hodgkin-lymphoma-2",
+   "drug": "SG293 [B-cell lymphoma and autoimmune disease]",
+   "indication": "Non-Hodgkin lymphoma first, then B-cell autoimmune disease (in vivo CD19 CAR-T)",
+   "modality": "cell or gene therapy",
+   "target": "CD19 in vivo CAR-T",
+   "mechanism": "CD19 in vivo CAR-T",
+   "stage": "Preclinical",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: in vivo CAR-T removing manufacturing could reach about 4,000 patients a year across NHL and autoimmunity at about $350k = about 1,500",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 5,
+   "posNextCatalystPct": 55,
+   "posRationale": "Preclinical base 5; first-in-human due 1Q27; no human data yet",
+   "keyTrial": "",
+   "efficacy": "Preclinical base 5; first-in-human due 1Q27; no human data yet",
+   "safety": "",
+   "evidenceGaps": "Distinguish an actual lymphoma treatment start from clearance to enroll. Compare with other in vivo CAR-T delivery methods. Islet replacement faces a separate durability test.",
+   "nextCatalyst": "SG293 first-in-human start (1Q27) and SC451 IND / Phase 1/2 start",
+   "competition": "Distinguish an actual lymphoma treatment start from clearance to enroll. Compare with other in vivo CAR-T delivery methods. Islet replacement faces a separate durability test.",
+   "risks": [
+    "Distinguish an actual lymphoma treatment start from clearance to enroll. Compare with other in vivo CAR-T delivery methods. Islet replacement faces a separate durability test."
+   ],
+   "sources": [
+    {
+     "name": "Sana Q3 2026 results release (cash, cash use, contingent liabilities, timelines)",
+     "url": "https://biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates"
+    },
+    {
+     "name": "StockAnalysis SANA statistics (299.63M shares)",
+     "url": "https://stockanalysis.com/stocks/sana/statistics/"
+    },
+    {
+     "name": "StockAnalysis SANA price history (close 10 Dec 2026 $2.45)",
+     "url": "https://stockanalysis.com/stocks/sana/history/"
+    },
+    {
+     "name": "StockAnalysis quote page",
+     "url": "https://stockanalysis.com/stocks/sana/",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "2027-03 estimate",
+   "certainty": "estimated",
+   "event": "SG293 first-in-human start (1Q27) and SC451 IND / Phase 1/2 start",
+   "assetId": "sg293-non-hodgkin-lymphoma-2",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 55,
+   "winLooksLike": "Distinguish an actual lymphoma treatment start from clearance to enroll. Compare with other in vivo CAR-T delivery methods. Islet replacement faces a separate durability test.",
+   "sourceUrl": "https://biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 38,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $36.3M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 604,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Pre-funded warrants taken from the Q3 weighted basic count (307.0M) less 299.6M common; period-end count and any ATM sales after 30 Sep were not read. Peak sales and odds are my estimates and very uncertain. Contingent liabilities not deducted.",
+ "sources": [
+  {
+   "name": "Sana Q3 2026 results release (cash, cash use, contingent liabilities, timelines)",
+   "url": "https://biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates"
+  },
+  {
+   "name": "StockAnalysis SANA statistics (299.63M shares)",
+   "url": "https://stockanalysis.com/stocks/sana/statistics/"
+  },
+  {
+   "name": "StockAnalysis SANA price history (close 10 Dec 2026 $2.45)",
+   "url": "https://stockanalysis.com/stocks/sana/history/"
+  },
+  {
+   "name": "StockAnalysis quote page",
+   "url": "https://stockanalysis.com/stocks/sana/",
+   "date": "2026-12-11"
+  }
+ ],
+ "_verified": false
+}

@@ -1,0 +1,281 @@
+{
+ "ticker": "MIRM",
+ "name": "Mirum Pharmaceuticals Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "commercial_stage",
+ "oneLiner": "Two separate 2027 tests are the PBC readout and the planned first-half PSC filing.",
+ "whyOnList": "Require controlled improvement in itch and tolerability versus placebo. Success in one cholestatic disorder does not validate all uses.",
+ "therapeuticAreas": [
+  "Primary biliary cholangitis (pruritus)"
+ ],
+ "market": {
+  "price": 107.4,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 7013.22,
+  "sharesBasicM": 65.3,
+  "sharesDilutedM": 72,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 500.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 744,
+  "debtNote": "",
+  "ltmRevenueUSDm": 671,
+  "runwayGuidance": "Estimated net use of $40M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "Estimate; PBC pruritus population, competition from linerixibat"
+  ],
+  "bear": [
+   "Require controlled improvement in itch and tolerability versus placebo. Success in one cholestatic disorder does not validate all uses."
+  ],
+  "keyDebate": "Require controlled improvement in itch and tolerability versus placebo. Success in one cholestatic disorder does not validate all uses."
+ },
+ "assets": [
+  {
+   "id": "livmarli-alagille-syndrome-pf-1",
+   "drug": "Livmarli (maralixibat)",
+   "indication": "Alagille syndrome, PFIC and cholestatic pruritus",
+   "modality": "small molecule",
+   "target": "IBAT",
+   "mechanism": "IBAT",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Wholly owned, Mirum sells globally",
+   "econType": "owned",
+   "econNote": "Wholly owned, Mirum sells globally",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 1100,
+   "peakSalesBasis": "Q3 2026 total product sales of 186M (about 743M annualized, Livmarli roughly 70 percent) plus label expansion; consensus total revenue 2.9B in 2032 includes pipeline",
+   "currentAnnualSalesUSDm": 520,
+   "launchYear": 2021,
+   "yearsToPeak": 5,
+   "loeYear": 2038,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics.",
+   "keyTrial": "",
+   "efficacy": "Q3 2026 total product sales of 186M (about 743M annualized, Livmarli roughly 70 percent) plus label expansion; consensus total revenue 2.9B in 2032 includes pipeline",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.mirumpharma.com",
+     "url": "https://ir.mirumpharma.com/news/news-details/2026/Mirum-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Update/"
+    },
+    {
+     "name": "StockAnalysis MIRM statistics",
+     "url": "https://stockanalysis.com/stocks/mirm/statistics/"
+    },
+    {
+     "name": "Mirum Q3 2026 results (Finviz)",
+     "url": "https://finviz.com/news/414670/mirum-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    }
+   ]
+  },
+  {
+   "id": "bile-acid-franchise-bile-acid-synthesis-2",
+   "drug": "Bile acid franchise (Cholbam, Chenodal, Ctexli)",
+   "indication": "Bile acid synthesis disorders and CTX",
+   "modality": "small molecule",
+   "target": "Bile acid replacement",
+   "mechanism": "Bile acid replacement",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Estimate: remaining roughly 220M annualized sales with Ctexli ramp in CTX",
+   "currentAnnualSalesUSDm": 220,
+   "launchYear": 2019,
+   "yearsToPeak": 4,
+   "loeYear": 2033,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics.",
+   "keyTrial": "",
+   "efficacy": "Estimate: remaining roughly 220M annualized sales with Ctexli ramp in CTX",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.mirumpharma.com",
+     "url": "https://ir.mirumpharma.com/news/news-details/2026/Mirum-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Update/"
+    },
+    {
+     "name": "StockAnalysis MIRM statistics",
+     "url": "https://stockanalysis.com/stocks/mirm/statistics/"
+    },
+    {
+     "name": "Mirum Q3 2026 results (Finviz)",
+     "url": "https://finviz.com/news/414670/mirum-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    }
+   ]
+  },
+  {
+   "id": "volixibat-primary-sclerosing-c-3",
+   "drug": "Volixibat",
+   "indication": "Primary sclerosing cholangitis (pruritus)",
+   "modality": "small molecule",
+   "target": "IBAT",
+   "mechanism": "IBAT",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Patients (US/EU PSC with pruritus) times roughly 100k per year net; analog Livmarli",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 45,
+   "posRationale": "Positive VISTAS data and a planned 2027 filing support an above-stage assumption. Submission, review and labeling risk remain. No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Positive VISTAS data and a planned 2027 filing support an above-stage assumption. Submission, review and labeling risk remain.",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Positive VISTAS data and a planned 2027 filing support an above-stage assumption. Submission, review and labeling risk remain."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.mirumpharma.com",
+     "url": "https://ir.mirumpharma.com/news/news-details/2026/Mirum-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Update/"
+    },
+    {
+     "name": "StockAnalysis MIRM statistics",
+     "url": "https://stockanalysis.com/stocks/mirm/statistics/"
+    },
+    {
+     "name": "Mirum Q3 2026 results (Finviz)",
+     "url": "https://finviz.com/news/414670/mirum-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    }
+   ]
+  },
+  {
+   "id": "volixibat-primary-biliary-chol-4",
+   "drug": "Volixibat",
+   "indication": "Primary biliary cholangitis (pruritus)",
+   "modality": "small molecule",
+   "target": "IBAT",
+   "mechanism": "IBAT",
+   "stage": "Phase 2",
+   "stageDetail": "Two separate 2027 tests are the PBC readout and the planned first-half PSC filing.",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Estimate; PBC pruritus population, competition from linerixibat",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 45,
+   "posRationale": "Phase 2b VANTAGE pending, base rate",
+   "keyTrial": "VANTAGE Phase 2b primary biliary cholangitis results",
+   "efficacy": "Two separate 2027 tests are the PBC readout and the planned first-half PSC filing.",
+   "safety": "",
+   "evidenceGaps": "Require controlled improvement in itch and tolerability versus placebo. Success in one cholestatic disorder does not validate all uses.",
+   "nextCatalyst": "VANTAGE Phase 2b primary biliary cholangitis results",
+   "competition": "Require controlled improvement in itch and tolerability versus placebo. Success in one cholestatic disorder does not validate all uses.",
+   "risks": [
+    "Require controlled improvement in itch and tolerability versus placebo. Success in one cholestatic disorder does not validate all uses."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.mirumpharma.com",
+     "url": "https://ir.mirumpharma.com/news/news-details/2026/Mirum-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Update/"
+    },
+    {
+     "name": "StockAnalysis MIRM statistics",
+     "url": "https://stockanalysis.com/stocks/mirm/statistics/"
+    },
+    {
+     "name": "Mirum Q3 2026 results (Finviz)",
+     "url": "https://finviz.com/news/414670/mirum-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "VANTAGE Phase 2b primary biliary cholangitis results",
+   "assetId": "volixibat-primary-biliary-chol-4",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 45,
+   "winLooksLike": "Require controlled improvement in itch and tolerability versus placebo. Success in one cholestatic disorder does not validate all uses.",
+   "sourceUrl": "https://ir.mirumpharma.com/news/news-details/2026/Mirum-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Update/"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 38,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $40M per quarter.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · ir.mirumpharma.com",
+   "url": "https://ir.mirumpharma.com/news/news-details/2026/Mirum-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Update/"
+  },
+  {
+   "name": "StockAnalysis MIRM statistics",
+   "url": "https://stockanalysis.com/stocks/mirm/statistics/"
+  },
+  {
+   "name": "Mirum Q3 2026 results (Finviz)",
+   "url": "https://finviz.com/news/414670/mirum-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  }
+ ],
+ "_verified": false
+}

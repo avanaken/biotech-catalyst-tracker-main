@@ -1,0 +1,247 @@
+{
+ "ticker": "TRDA",
+ "name": "Entrada Therapeutics Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "The company expects exon 44 cohort 2 in Q1 and exon 45 cohort 2 in H1 2027.",
+ "whyOnList": "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved.",
+ "therapeuticAreas": [
+  "Duchenne muscular dystrophy (exon 44)"
+ ],
+ "market": {
+  "price": 5.11,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 199.8,
+  "sharesBasicM": 39.1,
+  "sharesDilutedM": 39.1,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 193,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": 4,
+  "runwayGuidance": "Estimated net use of $30M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "Exon 44 is about 6% of DMD; patients times price for exon-skipper class"
+  ],
+  "bear": [
+   "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved."
+  ],
+  "keyDebate": "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved."
+ },
+ "assets": [
+  {
+   "id": "entr-601-44-duchenne-muscular-dy-1",
+   "drug": "ENTR-601-44 (endosomal escape vehicle exon 44 skipper)",
+   "indication": "Duchenne muscular dystrophy (exon 44)",
+   "modality": "biologic",
+   "target": "Dystrophin exon 44",
+   "mechanism": "Dystrophin exon 44",
+   "stage": "Phase 2",
+   "stageDetail": "The company expects exon 44 cohort 2 in Q1 and exon 45 cohort 2 in H1 2027.",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Exon 44 is about 6% of DMD; patients times price for exon-skipper class",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 5,
+   "loeYear": 2041,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 50,
+   "posRationale": "Phase 1/2 with multiple dose-escalation cohorts; validated exon-skipping mechanism but need higher dystrophin delivery; accelerated approval path possible",
+   "keyTrial": "ELEVATE-44-201 cohort 2 data",
+   "efficacy": "The company expects exon 44 cohort 2 in Q1 and exon 45 cohort 2 in H1 2027.",
+   "safety": "",
+   "evidenceGaps": "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved.",
+   "nextCatalyst": "ELEVATE-44-201 cohort 2 data",
+   "competition": "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved.",
+   "risks": [
+    "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.entradatx.com",
+     "url": "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
+    },
+    {
+     "name": "StockAnalysis TRDA news",
+     "url": "https://stockanalysis.com/stocks/trda/"
+    },
+    {
+     "name": "StockAnalysis TRDA statistics",
+     "url": "https://stockanalysis.com/stocks/trda/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "entr-601-45-duchenne-muscular-dy-2",
+   "drug": "ENTR-601-45 (exon 45 skipper)",
+   "indication": "Duchenne muscular dystrophy (exon 45)",
+   "modality": "biologic",
+   "target": "Dystrophin exon 45",
+   "mechanism": "Dystrophin exon 45",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Exon 45 is about 8% of DMD; patients times price for exon-skipper class",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 18,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 18,
+   "posRationale": "Phase 1/2 Cohort 1 met safety; Cohort 3 at 15 mg/kg starting; efficacy not yet shown No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1/2 Cohort 1 met safety; Cohort 3 at 15 mg/kg starting; efficacy not yet shown",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1/2 Cohort 1 met safety; Cohort 3 at 15 mg/kg starting; efficacy not yet shown"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.entradatx.com",
+     "url": "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
+    },
+    {
+     "name": "StockAnalysis TRDA news",
+     "url": "https://stockanalysis.com/stocks/trda/"
+    },
+    {
+     "name": "StockAnalysis TRDA statistics",
+     "url": "https://stockanalysis.com/stocks/trda/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "vx-670-myotonic-dystrophy-t-3",
+   "drug": "VX-670 (EEV oligonucleotide)",
+   "indication": "Myotonic dystrophy type 1 (DM1)",
+   "modality": "biologic",
+   "target": "DMPK",
+   "mechanism": "DMPK",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Vertex runs development and sales; Entrada receives milestones and tiered royalties (assumed about 12 percent)",
+   "econType": "royalty",
+   "econNote": "Vertex runs development and sales; Entrada receives milestones and tiered royalties (assumed about 12 percent)",
+   "netMarginPct": 12,
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "DM1 patients times high price; Vertex-led, assumed analog; interim data due 1H 2027",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 100,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 10,
+   "posRationale": "Phase 1/2 first-in-disease; Vertex partnership is a positive signal No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1/2 first-in-disease; Vertex partnership is a positive signal",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1/2 first-in-disease; Vertex partnership is a positive signal"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.entradatx.com",
+     "url": "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
+    },
+    {
+     "name": "StockAnalysis TRDA news",
+     "url": "https://stockanalysis.com/stocks/trda/"
+    },
+    {
+     "name": "StockAnalysis TRDA statistics",
+     "url": "https://stockanalysis.com/stocks/trda/statistics/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "ELEVATE-44-201 cohort 2 data",
+   "assetId": "entr-601-44-duchenne-muscular-dy-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 50,
+   "winLooksLike": "Compare dystrophin restoration and functional follow-up with other exon-skipping programs. Protein expression alone leaves durability unresolved.",
+   "sourceUrl": "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 31,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $30M per quarter.",
+  "untilYear": 2031,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 299,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · ir.entradatx.com",
+   "url": "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
+  },
+  {
+   "name": "Q3 2026 results · www.sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
+  },
+  {
+   "name": "StockAnalysis TRDA news",
+   "url": "https://stockanalysis.com/stocks/trda/"
+  },
+  {
+   "name": "StockAnalysis TRDA statistics",
+   "url": "https://stockanalysis.com/stocks/trda/statistics/"
+  }
+ ],
+ "_verified": false
+}

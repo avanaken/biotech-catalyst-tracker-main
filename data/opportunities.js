@@ -284,8 +284,8 @@ window.BT.opportunities = {
    "area": "editing",
    "modality": "Reversible RNA editing",
    "stage": "Phase 1",
-   "assetId": null,
-   "quickDrug": "AX-0811 / AX-0810 (Axiomer NTCP RNA editing)",
+   "assetId": "ax-0811-biliary-atresia",
+   "quickDrug": null,
    "idea": "A reversible RNA edit could reduce bile acid exposure in the liver without permanently changing DNA.",
    "evidence": "The predecessor AX-0810 changed bile acid biomarkers in a study of 33 healthy adults. AX-0811’s improved potency has only been reported in preclinical studies, and benefit in infants remains unknown.",
    "risk": "A short-lived biomarker effect, poor tolerability or no improvement in liver outcomes would weaken the case.",
@@ -302,7 +302,7 @@ window.BT.opportunities = {
     "market": 3,
     "runway": 4
    },
-   "scope": "The quick model combines both NTCP programs and uses small-molecule erosion assumptions. The evidence grade covers AX-0811 alone.",
+   "scope": "The valuation isolates AX-0811 in biliary atresia. AX-0810 provides supporting evidence only.",
    "funding": "ProQR reported €103M of cash at September 30 and expects funding into mid-2028.",
    "sources": [
     {
@@ -317,54 +317,7 @@ window.BT.opportunities = {
    "registry": [],
    "company": "ProQR Therapeutics N.V.",
    "exchange": "Nasdaq",
-   "quick": {
-    "company": {
-     "ticker": "PRQR",
-     "profile": "clinical_stage",
-     "market": {
-      "price": 0.79,
-      "marketCapUSDm": 113.3,
-      "sharesBasicM": 143.5,
-      "sharesDilutedM": 143.5,
-      "cashUSDm": 111.8,
-      "debtUSDm": 5.5,
-      "priceDate": "2026-12-10"
-     },
-     "valuation": {
-      "otherAssetsUSDm": 0
-     },
-     "assets": [
-      {
-       "cut": 1,
-       "id": "ax-0811-ax-0810-axiomer-ntcp-rna-editing-1",
-       "drug": "AX-0811 / AX-0810 (Axiomer NTCP RNA editing)",
-       "indication": "Biliary atresia and other cholestatic liver disease (reducing bile-acid uptake into liver cells)",
-       "stage": "Phase 1",
-       "modality": "small molecule",
-       "peakSalesBasis": "My estimate: about 3,000 treated patients in the US, Europe and Japan (biliary atresia affects roughly 1 in 10,000-15,000 births; many children live with their native liver after Kasai surgery) at about $250,000 a year = 750; other cholestatic uses not counted",
-       "peakSalesUSDm": 750,
-       "currentAnnualSalesUSDm": 0,
-       "launchYear": 2031,
-       "yearsToPeak": 6,
-       "loeYear": 2043,
-       "remainingDevCostUSDm": 150,
-       "milestonesUSDm": 0,
-       "econ": {
-        "type": "own",
-        "netMarginPct": 55
-       },
-       "pos": {
-        "approvalPct": 10,
-        "nextCatalystPct": null
-       }
-      }
-     ]
-    },
-    "id": "ax-0811-ax-0810-axiomer-ntcp-rna-editing-1",
-    "flags": [
-     "basic shares used (no diluted count found)"
-    ]
-   }
+   "quick": null
   },
   {
    "reviewed": "2026-12-11",
@@ -418,8 +371,8 @@ window.BT.opportunities = {
    "area": "immune",
    "modality": "Donor CD20 CAR-T",
    "stage": "Phase 1",
-   "assetId": null,
-   "quickDrug": "Prula-cel (prulacabtagene leucel) [lupus nephritis]",
+   "assetId": "prula-cel-lupus-nephritis",
+   "quickDrug": null,
    "scope": "The quick model covers lupus nephritis here. Overall remission also includes patients without kidney involvement.",
    "idea": "Donor cells could offer patients with severe lupus a chance of lasting kidney recovery without waiting for personalized manufacturing.",
    "evidence": "Only 13 of 22 evaluable lupus patients had reached one year. At that point 54% met lupus remission criteria, and 50% of the evaluable kidney subgroup had a complete renal response. Grade 3 or worse infections affected 2 of 24 patients assessed for safety.",
@@ -455,102 +408,7 @@ window.BT.opportunities = {
    "registry": [],
    "company": "Adicet Bio, Inc.",
    "exchange": "Nasdaq",
-   "quick": {
-    "company": {
-     "ticker": "ACET",
-     "profile": "clinical_stage",
-     "market": {
-      "price": 2.11,
-      "marketCapUSDm": 22.7,
-      "sharesBasicM": 10.76,
-      "sharesDilutedM": 10.76,
-      "cashUSDm": 100.9,
-      "debtUSDm": 0,
-      "priceDate": "2026-12-10"
-     },
-     "valuation": {
-      "otherAssetsUSDm": 0
-     },
-     "assets": [
-      {
-       "cut": 1,
-       "id": "prula-cel-prulacabtagene-leucel-lupus-nephritis-1",
-       "drug": "Prula-cel (prulacabtagene leucel) [lupus nephritis]",
-       "indication": "Refractory lupus nephritis",
-       "stage": "Phase 2",
-       "modality": "cell or gene therapy",
-       "peakSalesBasis": "My estimate: about 100,000 US LN patients, perhaps 15-20% refractory; about 2,000 treated a year US+EU at about $300k = about 600",
-       "peakSalesUSDm": 600,
-       "currentAnnualSalesUSDm": 0,
-       "launchYear": 2030,
-       "yearsToPeak": 6,
-       "loeYear": 2042,
-       "remainingDevCostUSDm": 150,
-       "milestonesUSDm": 0,
-       "econ": {
-        "type": "own",
-        "netMarginPct": 55
-       },
-       "pos": {
-        "approvalPct": 15,
-        "nextCatalystPct": null
-       }
-      },
-      {
-       "cut": 1,
-       "id": "prula-cel-sle-without-nephritis-and-systemic-sclerosis-2",
-       "drug": "Prula-cel [SLE without nephritis and systemic sclerosis]",
-       "indication": "Extrarenal SLE and systemic sclerosis",
-       "stage": "Phase 1",
-       "modality": "cell or gene therapy",
-       "peakSalesBasis": "My estimate: refractory extrarenal SLE and severe SSc, about 1,700 treated a year at about $300k = about 500",
-       "peakSalesUSDm": 500,
-       "currentAnnualSalesUSDm": 0,
-       "launchYear": 2031,
-       "yearsToPeak": 6,
-       "loeYear": 2043,
-       "remainingDevCostUSDm": 150,
-       "milestonesUSDm": 0,
-       "econ": {
-        "type": "own",
-        "netMarginPct": 55
-       },
-       "pos": {
-        "approvalPct": 10,
-        "nextCatalystPct": null
-       }
-      },
-      {
-       "cut": 1,
-       "id": "adi-212-prostate-cancer-3",
-       "drug": "ADI-212 [prostate cancer]",
-       "indication": "Metastatic castration-resistant prostate cancer",
-       "stage": "Phase 1",
-       "modality": "cell or gene therapy",
-       "peakSalesBasis": "My estimate: late-line mCRPC cell therapy, about 1,500 treated a year at about $350k = about 500",
-       "peakSalesUSDm": 500,
-       "currentAnnualSalesUSDm": 0,
-       "launchYear": 2032,
-       "yearsToPeak": 6,
-       "loeYear": 2044,
-       "remainingDevCostUSDm": 150,
-       "milestonesUSDm": 0,
-       "econ": {
-        "type": "own",
-        "netMarginPct": 55
-       },
-       "pos": {
-        "approvalPct": 6,
-        "nextCatalystPct": null
-       }
-      }
-     ]
-    },
-    "id": "prula-cel-prulacabtagene-leucel-lupus-nephritis-1",
-    "flags": [
-     "basic shares used (no diluted count found)"
-    ]
-   }
+   "quick": null
   },
   {
    "reviewed": "2026-12-11",
@@ -561,8 +419,8 @@ window.BT.opportunities = {
    "area": "immune",
    "modality": "Donor CD19 CAR-NK",
    "stage": "Phase 1/2",
-   "assetId": null,
-   "quickDrug": "NKX019 [myositis]",
+   "assetId": "nkx019-myositis",
+   "quickDrug": null,
    "idea": "Engineered donor natural killer cells could bring cell therapy into community rheumatology clinics.",
    "evidence": "In one cohort, 5 of 6 myositis patients followed for at least three months showed moderate or major improvement. Across 40 patients in five diseases, investigators reported no cytokine release syndrome or immune cell neurotoxicity.",
    "risk": "Frequent repeat courses or relapses as B cells return would erode the benefit of an off-the-shelf product.",
@@ -599,100 +457,7 @@ window.BT.opportunities = {
    ],
    "company": "Nkarta, Inc.",
    "exchange": "Nasdaq",
-   "quick": {
-    "company": {
-     "ticker": "NKTX",
-     "profile": "clinical_stage",
-     "market": {
-      "price": 1.27,
-      "marketCapUSDm": 94.9,
-      "sharesBasicM": 74.7,
-      "sharesDilutedM": 74.7,
-      "cashUSDm": 213.3,
-      "debtUSDm": 0,
-      "priceDate": "2026-12-10"
-     },
-     "valuation": {
-      "otherAssetsUSDm": 0
-     },
-     "assets": [
-      {
-       "cut": 1,
-       "id": "nkx019-myositis-1",
-       "drug": "NKX019 [myositis]",
-       "indication": "Idiopathic inflammatory myopathy",
-       "stage": "Phase 1",
-       "modality": "cell or gene therapy",
-       "peakSalesBasis": "My estimate: refractory myositis, about 1,300 treated a year US+EU at about $300k for an off-the-shelf outpatient product = about 400",
-       "peakSalesUSDm": 400,
-       "currentAnnualSalesUSDm": 0,
-       "launchYear": 2031,
-       "yearsToPeak": 6,
-       "loeYear": 2043,
-       "remainingDevCostUSDm": 150,
-       "milestonesUSDm": 0,
-       "econ": {
-        "type": "own",
-        "netMarginPct": 55
-       },
-       "pos": {
-        "approvalPct": 12,
-        "nextCatalystPct": null
-       }
-      },
-      {
-       "cut": 1,
-       "id": "nkx019-systemic-sclerosis-2",
-       "drug": "NKX019 [systemic sclerosis]",
-       "indication": "Systemic sclerosis",
-       "stage": "Phase 1",
-       "modality": "cell or gene therapy",
-       "peakSalesBasis": "My estimate: severe SSc, about 1,300 treated a year at about $300k = about 400",
-       "peakSalesUSDm": 400,
-       "currentAnnualSalesUSDm": 0,
-       "launchYear": 2031.5,
-       "yearsToPeak": 6,
-       "loeYear": 2043,
-       "remainingDevCostUSDm": 150,
-       "milestonesUSDm": 0,
-       "econ": {
-        "type": "own",
-        "netMarginPct": 55
-       },
-       "pos": {
-        "approvalPct": 12,
-        "nextCatalystPct": null
-       }
-      },
-      {
-       "cut": 1,
-       "id": "nkx019-other-b-cell-autoimmune-diseases-3",
-       "drug": "NKX019 [other B-cell autoimmune diseases]",
-       "indication": "Lupus nephritis, ANCA vasculitis, membranous nephropathy, RA",
-       "stage": "Phase 1",
-       "modality": "cell or gene therapy",
-       "peakSalesBasis": "My estimate: a share of refractory renal and vasculitis patients, about 2,000 treated a year at about $300k = about 600",
-       "peakSalesUSDm": 600,
-       "currentAnnualSalesUSDm": 0,
-       "launchYear": 2032,
-       "yearsToPeak": 6,
-       "loeYear": 2044,
-       "remainingDevCostUSDm": 150,
-       "milestonesUSDm": 0,
-       "econ": {
-        "type": "own",
-        "netMarginPct": 55
-       },
-       "pos": {
-        "approvalPct": 8,
-        "nextCatalystPct": null
-       }
-      }
-     ]
-    },
-    "id": "nkx019-myositis-1",
-    "flags": []
-   }
+   "quick": null
   },
   {
    "reviewed": "2026-12-11",
@@ -1215,7 +980,7 @@ window.BT.opportunities = {
    "area": "multispecific",
    "modality": "BCMA × CD3 bispecific",
    "stage": "Phase 1b and Phase 1/2",
-   "assetId": null,
+   "assetId": "gamgertamig-itp",
    "quickDrug": null,
    "idea": "A short treatment course targeting antibody-producing cells could keep platelets high enough to reduce the need for chronic therapy.",
    "evidence": "In the October cutoff presented at ASH, 29 patients with immune thrombocytopenia received treatment across two uncontrolled trials. Of 26 evaluable, 25 met the platelet response threshold and 21 still responded at last follow-up. Median follow-up was 170 days. Across both blood disorders, 5 of 44 patients had grade 3 or worse infections.",
@@ -1223,7 +988,7 @@ window.BT.opportunities = {
    "next": "The US and Australian trial lists December 2026 for estimated primary completion. That date does not guarantee a data release. Lakefront expects registration studies in 2027. Check for sustained platelet responses without rescue therapy and fewer bleeds.",
    "window": "Dec 2026",
    "until": "2026-12-31",
-   "impact": "Gilead holds commercial rights outside Greater China and would pay Lakefront 20–23% royalties there. Lakefront bears half of Keymed’s 7–14% royalties and half the registration trial costs. A valuation needs estimates of durable benefit and eligible patients by territory.",
+   "impact": "Gilead holds commercial rights outside Greater China and would pay Lakefront 20–23% royalties there. Lakefront bears half of Keymed’s 7–14% royalties and half the registration trial costs. The ITP model values retained royalties separately from the other indications.",
    "dose": "The cohorts differed in follow-up. Only three patients had 52-week data in the highest cohort, too few to establish a lasting schedule advantage.",
    "ai": 0,
    "scores": {

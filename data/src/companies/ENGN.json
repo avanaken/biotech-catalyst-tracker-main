@@ -1,0 +1,170 @@
+{
+ "ticker": "ENGN",
+ "name": "enGene Therapeutics Inc.",
+ "exchange": "NasdaqCM",
+ "hq": "Canada",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "A Montreal developer with one drug, detalimogene, an instilled non-viral gene therapy for BCG-unresponsive bladder cancer that reached 56% complete response in 120 patients; it plans to start an application to the FDA by the end of 2026. The market value of about $139M is well below the roughly $220M of cash net of debt.",
+ "whyOnList": "It would be the first non-viral gene therapy for bladder cancer that no longer responds to BCG (Bacillus Calmette-Guerin), given into the bladder without a virus, BCG or a device; the only approved gene therapy in this setting, Adstiladrin, uses a virus.",
+ "therapeuticAreas": [
+  "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG"
+ ],
+ "market": {
+  "price": 1.99,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 133.37,
+  "sharesBasicM": 67.02,
+  "sharesDilutedM": 69.75,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 245.8,
+  "cashDate": "2026-10-31",
+  "debtUSDm": 25.4,
+  "debtNote": "",
+  "ltmRevenueUSDm": 0,
+  "runwayGuidance": "Estimated net use of $20.5M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Not valued: LEGEND cohorts in BCG-naive, BCG-exposed and papillary-only disease and the bladder pre-rinse cohort (no data disclosed); $100M of undrawn Hercules tranches; public warrants (8.45M at $11.50) and options (12.55M at a weighted $6.47) are out of the money.",
+ "thesis": {
+  "bull": [
+   "It would be the first non-viral gene therapy for bladder cancer that no longer responds to BCG (Bacillus Calmette-Guerin), given into the bladder without a virus, BCG or a device; the only approved gene therapy in this setting, Adstiladrin, uses a virus."
+  ],
+  "bear": [
+   "Its 24% complete response at 12 months trails Inlexzo, Anktiva and cretostimogene in the same setting, so even with approval it may take only a small share of the market.",
+   "Durability: 24% complete response at 12 months and a median response of 10.1 months trail Inlexzo, Anktiva and cretostimogene, so even if approved the drug may win little of the market."
+  ],
+  "keyDebate": "Check application completeness, durability of bladder preservation and safety against approved alternatives such as Adstiladrin."
+ },
+ "assets": [
+  {
+   "id": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+   "drug": "detalimogene voraplasmid",
+   "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
+   "modality": "cell or gene therapy",
+   "target": "Local interferon gene therapy",
+   "mechanism": "Non-viral gene therapy put into the bladder that makes two things in the bladder lining, the immune signalling protein interleukin-12 and a component that activates RIG-I (a sensor of the innate immune system), to rouse an immune attack on the tumour",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned worldwide; owes a low single-digit royalty on net sales and a $0.45M approval milestone to Nature Technology Corporation (non-exclusive licence); a small company launching alone, so 55",
+   "econType": "owned",
+   "econNote": "Wholly owned worldwide; owes a low single-digit royalty on net sales and a $0.45M approval milestone to Nature Technology Corporation (non-exclusive licence); a small company launching alone, so 55",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, on the tracker's CG Oncology figures: about 15,000 US patients treated a year x 7% share (trails four approved rivals on response and durability) = about 1,050 patients x $260,000 = $273M, plus about 10% outside the US = about $300M; two brokers cut peak sales to $350M after the May 2026 data",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 65,
+   "posRationale": "Pivotal single-arm Phase 2 cohort labelled Phase 3; oncology Phase 3 base 45; +10 for pre-BLA alignment with the FDA on the efficacy-evaluable population, RMAT and Fast Track, and an approved precedent at a similar response rate (Adstiladrin 51%); -5 for 12-month complete response of only 24% against four approved rivals",
+   "keyTrial": "",
+   "efficacy": "In the pivotal Cohort 1 of LEGEND (125 patients treated, 120 assessable for efficacy, BCG-unresponsive carcinoma in situ, single arm with no comparison group; data cut 29 Oct 2026), 56% had a complete response at any time and 24% were in complete response at 12 months (of 110 assessed); median duration of response was 10.1 months. Treatment-related side effects occurred in 59% of 125, grade 3 in 4%, none of grade 4 or 5; serious treatment-related events 2% and 1% stopped treatment for side effects. Three per cent of assessable patients progressed to muscle-invasive disease and 86% have kept their bladder. The interim cut of 21 Apr 2026 had shown 54% at any time and 13.3% at 12 months (of 98).",
+   "safety": "",
+   "evidenceGaps": "Check application completeness, durability of bladder preservation and safety against approved alternatives such as Adstiladrin.",
+   "nextCatalyst": "Start of the application to the FDA (by end-2026); completion in the first half of 2027",
+   "competition": "Check application completeness, durability of bladder preservation and safety against approved alternatives such as Adstiladrin.",
+   "risks": [
+    "Check application completeness, durability of bladder preservation and safety against approved alternatives such as Adstiladrin."
+   ],
+   "sources": [
+    {
+     "name": "enGene 8-K of 12 Nov 2026 (preliminary cash at 31 Oct 2026) with LEGEND release (Exhibit 99.3)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
+    },
+    {
+     "name": "enGene 10-Q for the quarter ended 31 Jul 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
+    },
+    {
+     "name": "enGene 8-K of 7 May 2026 (interim LEGEND data)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486d8k.htm"
+    },
+    {
+     "name": "stockanalysis.com ENGN price history",
+     "url": "https://stockanalysis.com/stocks/engn/history/"
+    },
+    {
+     "name": "enGene 8-K and LEGEND Cohort 1 release (11 Nov 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm",
+     "date": "2026-11-11"
+    },
+    {
+     "name": "enGene interim LEGEND results release (7 May 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486dex991.htm",
+     "date": "2026-05-07"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04752722",
+     "url": "https://clinicaltrials.gov/study/NCT04752722",
+     "date": "2026-08"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year end 2026",
+   "certainty": "estimated",
+   "event": "Start of the application to the FDA (by end-2026); completion in the first half of 2027",
+   "assetId": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 65,
+   "winLooksLike": "Check application completeness, durability of bladder preservation and safety against approved alternatives such as Adstiladrin.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 25,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $20.5M per quarter.",
+  "untilYear": 2030,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 8,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Cash of $245.8M at 31 Oct 2026 is a preliminary, unaudited company estimate; the annual report for the year to 31 Oct 2026 was not yet filed. Restricted stock units outstanding not read. Peak sales, launch year and margin are my estimates. Price $1.99 is to two decimals.",
+ "sources": [
+  {
+   "name": "enGene 8-K of 12 Nov 2026 (preliminary cash at 31 Oct 2026) with LEGEND release (Exhibit 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
+  },
+  {
+   "name": "enGene 10-Q for the quarter ended 31 Jul 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
+  },
+  {
+   "name": "enGene 8-K of 7 May 2026 (interim LEGEND data)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486d8k.htm"
+  },
+  {
+   "name": "stockanalysis.com ENGN price history",
+   "url": "https://stockanalysis.com/stocks/engn/history/"
+  },
+  {
+   "name": "enGene 8-K and LEGEND Cohort 1 release (11 Nov 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm",
+   "date": "2026-11-11"
+  },
+  {
+   "name": "enGene interim LEGEND results release (7 May 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486dex991.htm",
+   "date": "2026-05-07"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04752722",
+   "url": "https://clinicaltrials.gov/study/NCT04752722",
+   "date": "2026-08"
+  }
+ ],
+ "_verified": false
+}

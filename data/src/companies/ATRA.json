@@ -1,0 +1,170 @@
+{
+ "ticker": "ATRA",
+ "name": "Atara Biotherapeutics, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "A shell of about ten staff whose value is the royalty and $31M approval payment on tabelecleucel in the United States, which Pierre Fabre has resubmitted with an FDA decision due 31 Mar 2027.",
+ "whyOnList": "A ready-to-use immune-cell treatment for lymphoma-like disease driven by Epstein-Barr virus after a transplant, for which there is no approved medicine in the United States once rituximab has failed; it has been approved in Europe since 2022.",
+ "therapeuticAreas": [
+  "Epstein-Barr virus-positive post-transplant lymphoproliferative disease after at least one prior therapy, adults and children aged 2 and over"
+ ],
+ "market": {
+  "price": 8.36,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 85.61,
+  "sharesBasicM": 10.24,
+  "sharesDilutedM": 15.47,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 9.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 9,
+  "debtNote": "",
+  "ltmRevenueUSDm": null,
+  "runwayGuidance": "Estimated net use of $2.4M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Not valued: European royalties and milestones (largely owed to HealthCare Royalty until its cap of 185-250% of $31M is met), a $15M commercial milestone with an undisclosed trigger, further sales milestones (up to $556M headline outside Europe), and paused CAR-T patents. Debt is the $9.0M one-time payment owed to HealthCare Royalty on 1 Jan 2028; the rest of the $40.7M royalty-sale liability is repaid from European royalties not modelled here.",
+ "thesis": {
+  "bull": [
+   "A ready-to-use immune-cell treatment for lymphoma-like disease driven by Epstein-Barr virus after a transplant, for which there is no approved medicine in the United States once rituximab has failed; it has been approved in Europe since 2022."
+  ],
+  "bear": [
+   "The FDA rejected the application twice, the second time (9 January 2026) because it no longer judged the single-arm trial adequate; a third rejection would leave Atara, with $9.9M of cash, little to live on.",
+   "A third rejection would leave Atara with little income and cash only into mid-2027; it has no influence over the review, which Pierre Fabre runs."
+  ],
+  "keyDebate": "Review the FDA action and any manufacturing or evidence requirements. Only retained partner economics accrue to Atara."
+ },
+ "assets": [
+  {
+   "id": "tabelecleucel-epstein-barr-virus-p-1",
+   "drug": "Tabelecleucel (Ebvallo), US and other non-European royalties",
+   "indication": "Epstein-Barr virus-positive post-transplant lymphoproliferative disease after at least one prior therapy, adults and children aged 2 and over",
+   "modality": "cell or gene therapy",
+   "target": "EBV-directed T cells",
+   "mechanism": "Ready-made (allogeneic) T cells from donors that recognise Epstein-Barr virus, matched in part to the patient's tissue type",
+   "stage": "Filed",
+   "stageDetail": "",
+   "rights": "Pierre Fabre holds the US application and sells worldwide; Atara receives 'significant double-digit tiered royalties' (rates not disclosed) and owes its licensor (Memorial Sloan Kettering) royalties at undisclosed rates; my estimate 15% net. $31M due on FDA approval. European royalties and milestones go mainly to HealthCare Royalty until its cap and are not modelled.",
+   "econType": "royalty",
+   "econNote": "Pierre Fabre holds the US application and sells worldwide; Atara receives 'significant double-digit tiered royalties' (rates not disclosed) and owes its licensor (Memorial Sloan Kettering) royalties at undisclosed rates; my estimate 15% net. $31M due on FDA approval. European royalties and milestones go mainly to HealthCare Royalty until its cap and are not modelled.",
+   "netMarginPct": 15,
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate: about 300 US patients a year after rituximab failure (10-K: 'several hundred') x $500,000 per patient = $150M; other non-European countries not added",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.4,
+   "yearsToPeak": 5,
+   "loeYear": 2039,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 31,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 85,
+   "posNextCatalystPct": 70,
+   "posRationale": "Filed base 88; -18 for two complete response letters, the latest (9 Jan 2026) judging the single-arm ALLELE trial inadequate; resubmission follows a Type A meeting where the FDA accepted a single-arm study with a historical control",
+   "keyTrial": "",
+   "efficacy": "In the Phase 3 single-arm ALLELE trial, 22 of 43 patients (51%) responded: 7 of 14 after a stem-cell transplant and 15 of 29 after an organ transplant (patients enrolled June 2018 to 5 November 2021, Lancet Oncology 2024). The most common side effects of grade 3 or worse were disease progression (29% and 28%) and low neutrophil counts (29% and 14%); serious adverse events occurred in 23 of 43 (53%) and five deaths (12%) were judged unrelated to treatment, with no graft-versus-host disease or organ rejection linked to the drug. A later analysis of 75 patients reported a 50.7% response rate (28.0% complete) and median survival of 18.4 months (data cut not stated in the secondary report read).",
+   "safety": "",
+   "evidenceGaps": "Review the FDA action and any manufacturing or evidence requirements. Only retained partner economics accrue to Atara.",
+   "nextCatalyst": "FDA decision on the resubmitted tabelecleucel application (Class 2 resubmission)",
+   "competition": "Review the FDA action and any manufacturing or evidence requirements. Only retained partner economics accrue to Atara.",
+   "risks": [
+    "Review the FDA action and any manufacturing or evidence requirements. Only retained partner economics accrue to Atara."
+   ],
+   "sources": [
+    {
+     "name": "Atara 10-Q for the quarter ended 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125192/tmb-20260930x10q.htm"
+    },
+    {
+     "name": "Atara Q3 2026 results release (10 Nov 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125171/tmb-ex99d1.htm"
+    },
+    {
+     "name": "Atara prospectus supplement for at-the-market offering (10 Dec 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926136275/tm2629234-3_424b3.htm"
+    },
+    {
+     "name": "Atara 10-K for 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526108361/atra-20251231.htm"
+    },
+    {
+     "name": "Complete response letter release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526010342/d34257dex991.htm",
+     "date": "2026-01-12"
+    },
+    {
+     "name": "Type A meeting outcome release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526210413/atra-ex99_1.htm",
+     "date": "2026-05-07"
+    },
+    {
+     "name": "ALLELE results, Lancet Oncology (PubMed 38309282)",
+     "url": "https://doi.org/10.1016/S1470-2045(23)00649-6",
+     "date": "2024-01-31"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "2027-03 estimate",
+   "certainty": "estimated",
+   "event": "FDA decision on the resubmitted tabelecleucel application (Class 2 resubmission)",
+   "assetId": "tabelecleucel-epstein-barr-virus-p-1",
+   "importance": "high",
+   "type": "Regulatory",
+   "posPct": 70,
+   "winLooksLike": "Review the FDA action and any manufacturing or evidence requirements. Only retained partner economics accrue to Atara.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125192/tmb-20260930x10q.htm"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 5,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $2.4M per quarter.",
+  "untilYear": 2029.4,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 14,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Royalty rates and the licensor's royalty are not disclosed: 15% net is my estimate. US price and patient numbers are my estimate. Whether the 400,000-share warrant to HealthCare Royalty is inside the 5,233,873 pre-funded warrants is not confirmed. Price from the brief (close 14 Dec 2026), not checked against a quote page.",
+ "sources": [
+  {
+   "name": "Atara 10-Q for the quarter ended 30 Sep 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125192/tmb-20260930x10q.htm"
+  },
+  {
+   "name": "Atara Q3 2026 results release (10 Nov 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125171/tmb-ex99d1.htm"
+  },
+  {
+   "name": "Atara prospectus supplement for at-the-market offering (10 Dec 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926136275/tm2629234-3_424b3.htm"
+  },
+  {
+   "name": "Atara 10-K for 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526108361/atra-20251231.htm"
+  },
+  {
+   "name": "Complete response letter release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526010342/d34257dex991.htm",
+   "date": "2026-01-12"
+  },
+  {
+   "name": "Type A meeting outcome release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526210413/atra-ex99_1.htm",
+   "date": "2026-05-07"
+  },
+  {
+   "name": "ALLELE results, Lancet Oncology (PubMed 38309282)",
+   "url": "https://doi.org/10.1016/S1470-2045(23)00649-6",
+   "date": "2024-01-31"
+  }
+ ],
+ "_verified": false
+}

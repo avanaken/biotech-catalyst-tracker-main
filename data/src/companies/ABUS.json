@@ -1,0 +1,194 @@
+{
+ "ticker": "ABUS",
+ "name": "Arbutus Biopharma Corporation",
+ "exchange": "NasdaqGS",
+ "hq": "Canada",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "After receiving $178M from the Moderna LNP settlement and returning $230M by tender, Arbutus is a small cash pile plus an HBV pipeline at Phase 2 plus legal upside against Pfizer/BioNTech. Pipeline value is modest and uncertain.",
+ "whyOnList": "Look for sustained antigen loss and virologic control beyond treatment compared with long-term oral antivirals.",
+ "therapeuticAreas": [
+  "Chronic hepatitis B (functional cure, with immunotherapy)"
+ ],
+ "market": {
+  "price": 4.04,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 619.33,
+  "sharesBasicM": 153.3,
+  "sharesDilutedM": 153.3,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. Charge $230M for the October settlement of the repurchase of 46M shares against September cash. Shares reflect the repurchase. The patent option is a separate estimate.",
+  "cashUSDm": 337.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "Charge $230M for the October settlement of the repurchase of 46M shares against September cash. Shares reflect the repurchase. The patent option is a separate estimate.",
+  "ltmRevenueUSDm": 181,
+  "runwayGuidance": "Estimated net use of $20M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": -130,
+ "otherAssetsNote": "Probability-weighted value of LNP patent enforcement (Pfizer/BioNTech actions launched July 2026; further Moderna payments); wide range, 100 is a conservative placeholder. Charge $230M for the October settlement of the repurchase of 46M shares against September cash. Shares reflect the repurchase. The patent option is a separate estimate.",
+ "thesis": {
+  "bull": [
+   "Finite-duration HBV cure regimen; my estimate (consensus 2032 revenue $410M from a single analyst)"
+  ],
+  "bear": [
+   "Look for sustained antigen loss and virologic control beyond treatment compared with long-term oral antivirals.",
+   "LNP patent suits against Pfizer/BioNTech fail or settle small, leaving only an early HBV pipeline."
+  ],
+  "keyDebate": "Look for sustained antigen loss and virologic control beyond treatment compared with long-term oral antivirals."
+ },
+ "assets": [
+  {
+   "id": "imdusiran-chronic-hepatitis-b-1",
+   "drug": "Imdusiran (AB-729)",
+   "indication": "Chronic hepatitis B (functional cure, with immunotherapy)",
+   "modality": "biologic",
+   "target": "HBV RNA silencing",
+   "mechanism": "HBV RNA silencing",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned (GalNAc siRNA); Fast Track April 2026; FDA aligned on Phase 2b design May 2026",
+   "econType": "owned",
+   "econNote": "Wholly owned (GalNAc siRNA); Fast Track April 2026; FDA aligned on Phase 2b design May 2026",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Finite-duration HBV cure regimen; my estimate (consensus 2032 revenue $410M from a single analyst)",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 450,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 50,
+   "posRationale": "Phase 2 base 20, cut for uncertain functional-cure endpoint and long path",
+   "keyTrial": "",
+   "efficacy": "Phase 2 base 20, cut for uncertain functional-cure endpoint and long path",
+   "safety": "",
+   "evidenceGaps": "Look for sustained antigen loss and virologic control beyond treatment compared with long-term oral antivirals.",
+   "nextCatalyst": "Imdusiran Phase 2b start / next LNP litigation update (date not confirmed)",
+   "competition": "Look for sustained antigen loss and virologic control beyond treatment compared with long-term oral antivirals.",
+   "risks": [
+    "Look for sustained antigen loss and virologic control beyond treatment compared with long-term oral antivirals."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · investor.arbutusbio.com",
+     "url": "https://investor.arbutusbio.com/news-releases/news-release-details/arbutus-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "StockTitan ABUS news",
+     "url": "https://www.stocktitan.net/news/ABUS/"
+    },
+    {
+     "name": "StockAnalysis ABUS statistics",
+     "url": "https://stockanalysis.com/stocks/abus/statistics/"
+    },
+    {
+     "name": "StockAnalysis ABUS news",
+     "url": "https://stockanalysis.com/stocks/abus/"
+    }
+   ]
+  },
+  {
+   "id": "ab-101-chronic-hepatitis-b-2",
+   "drug": "AB-101",
+   "indication": "Chronic hepatitis B (oral PD-L1 inhibitor)",
+   "modality": "small molecule",
+   "target": "PD-L1",
+   "mechanism": "PD-L1",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned; FDA clinical hold lifted Oct 22, 2026",
+   "econType": "owned",
+   "econNote": "Wholly owned; FDA clinical hold lifted Oct 22, 2026",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Combination add-on for HBV; my estimate",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 6,
+   "posRationale": "Phase 1 base 10, cut after clinical hold and thin efficacy signal (HBsAg decline in 2 patients) No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1 base 10, cut after clinical hold and thin efficacy signal (HBsAg decline in 2 patients)",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1 base 10, cut after clinical hold and thin efficacy signal (HBsAg decline in 2 patients)"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · investor.arbutusbio.com",
+     "url": "https://investor.arbutusbio.com/news-releases/news-release-details/arbutus-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "StockTitan ABUS news",
+     "url": "https://www.stocktitan.net/news/ABUS/"
+    },
+    {
+     "name": "StockAnalysis ABUS statistics",
+     "url": "https://stockanalysis.com/stocks/abus/statistics/"
+    },
+    {
+     "name": "StockAnalysis ABUS news",
+     "url": "https://stockanalysis.com/stocks/abus/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "2027-03 estimate",
+   "certainty": "estimated",
+   "event": "Imdusiran Phase 2b start / next LNP litigation update (date not confirmed)",
+   "assetId": "imdusiran-chronic-hepatitis-b-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 50,
+   "winLooksLike": "Look for sustained antigen loss and virologic control beyond treatment compared with long-term oral antivirals.",
+   "sourceUrl": "https://investor.arbutusbio.com/news-releases/news-release-details/arbutus-reports-third-quarter-2026-financial-results-and"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 18,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $20M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 293,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · investor.arbutusbio.com",
+   "url": "https://investor.arbutusbio.com/news-releases/news-release-details/arbutus-reports-third-quarter-2026-financial-results-and"
+  },
+  {
+   "name": "StockTitan ABUS news",
+   "url": "https://www.stocktitan.net/news/ABUS/"
+  },
+  {
+   "name": "StockAnalysis ABUS statistics",
+   "url": "https://stockanalysis.com/stocks/abus/statistics/"
+  },
+  {
+   "name": "StockAnalysis ABUS news",
+   "url": "https://stockanalysis.com/stocks/abus/"
+  }
+ ],
+ "_verified": false
+}

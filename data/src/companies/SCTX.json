@@ -1,0 +1,142 @@
+{
+ "ticker": "SCTX",
+ "name": "Scribe Therapeutics Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "A CRISPR-CasX and epigenetic-silencing company that listed in July 2026; its lead STX-1150 aims to switch off PCSK9 with one dose and is in a Phase 1 in Australia with first LDL-C data in 1H 2027. Value is mostly its $174M of cash.",
+ "whyOnList": "It aims to silence PCSK9 for good with one treatment and without cutting DNA, whereas approved PCSK9 medicines are injected every two weeks to six months.",
+ "therapeuticAreas": [
+  "Elevated LDL cholesterol in adults at increased cardiovascular risk"
+ ],
+ "market": {
+  "price": 12.19,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 230.39,
+  "sharesBasicM": 18.9,
+  "sharesDilutedM": 18.9,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 174.2,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": null,
+  "runwayGuidance": "Estimated net use of $12M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Not valued: STX-1200 (LPA editing, preclinical; at standard preclinical cost and odds it would subtract value), Sanofi and Lilly collaboration milestones and royalties (terms not disclosed in what I read), $38.4M of deferred revenue (non-cash).",
+ "thesis": {
+  "bull": [
+   "It aims to silence PCSK9 for good with one treatment and without cutting DNA, whereas approved PCSK9 medicines are injected every two weeks to six months."
+  ],
+  "bear": [
+   "Epigenetic silencing has not yet been shown to last in people, and it competes with established and one-time PCSK9 approaches.",
+   "Epigenetic silencing may not last in people, or may not lower LDL-C enough to compete with twice-yearly inclisiran."
+  ],
+  "keyDebate": "Compare duration of LDL lowering and liver safety to repeat-dose PCSK9 therapies. Animal data cannot establish a clinical advantage."
+ },
+ "assets": [
+  {
+   "id": "stx-1150-elevated-ldl-cholest-1",
+   "drug": "STX-1150 (ELXR epigenetic PCSK9 silencer, LNP)",
+   "indication": "Elevated LDL cholesterol in adults at increased cardiovascular risk",
+   "modality": "cell or gene therapy",
+   "target": "Epigenetic regulation of LDL",
+   "mechanism": "ELXR epigenetic silencer that switches off PCSK9 in the liver without changing the DNA sequence",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Treated as owned (the 10-Q does not say; Sanofi and Lilly deals are research collaborations on other targets as far as read); a cardiovascular launch would likely need a partner, so margin is set at a profit-share level",
+   "econType": "profit_share",
+   "econNote": "Treated as owned (the 10-Q does not say; Sanofi and Lilly deals are research collaborations on other targets as far as read); a cardiovascular launch would likely need a partner, so margin is set at a profit-share level",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: about 15,000 patients a year in the US and Europe choosing a one-time PCSK9 treatment over injectable PCSK9 drugs and inclisiran, at about $100,000 = 1,500",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 500,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 45,
+   "posRationale": "Phase 1 base 10; -2 for no human data yet and unproven durability of epigenetic silencing in people; NHP LDL-C cut above 50% for two years after one dose is the only efficacy evidence",
+   "keyTrial": "",
+   "efficacy": "none yet",
+   "safety": "",
+   "evidenceGaps": "Compare duration of LDL lowering and liver safety to repeat-dose PCSK9 therapies. Animal data cannot establish a clinical advantage.",
+   "nextCatalyst": "STX-1150 initial single-ascending-dose safety and LDL-C data",
+   "competition": "Compare duration of LDL lowering and liver safety to repeat-dose PCSK9 therapies. Animal data cannot establish a clinical advantage.",
+   "risks": [
+    "Compare duration of LDL lowering and liver safety to repeat-dose PCSK9 therapies. Animal data cannot establish a clinical advantage."
+   ],
+   "sources": [
+    {
+     "name": "Scribe Therapeutics 10-Q for the quarter ended 30 Sep 2026 (cover shares, convertible note retired, IPO)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm"
+    },
+    {
+     "name": "Scribe Therapeutics Q3 2026 results and corporate highlights (BioSpace)",
+     "url": "https://biospace.com/press-releases/scribe-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
+    },
+    {
+     "name": "stockanalysis.com SCTX price history (close 10 Dec 2026 $11.58)",
+     "url": "https://stockanalysis.com/stocks/sctx/history/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07428473",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07428473",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "2027-06 estimate",
+   "certainty": "estimated",
+   "event": "STX-1150 initial single-ascending-dose safety and LDL-C data",
+   "assetId": "stx-1150-elevated-ldl-cholest-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 45,
+   "winLooksLike": "Compare duration of LDL lowering and liver safety to repeat-dose PCSK9 therapies. Animal data cannot establish a clinical advantage.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 16,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $12M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 66,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Quarterly burn is estimated from Q3 operating expenses ($12.5M) less revenue; the cash-flow statement was not read. Ownership and royalty obligations on STX-1150 (licences from the Regents, Prevail, Acuitas) not confirmed. Options and RSUs not counted. Peak sales, cost and patent expiry are my estimates.",
+ "sources": [
+  {
+   "name": "Scribe Therapeutics 10-Q for the quarter ended 30 Sep 2026 (cover shares, convertible note retired, IPO)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm"
+  },
+  {
+   "name": "Scribe Therapeutics Q3 2026 results and corporate highlights (BioSpace)",
+   "url": "https://biospace.com/press-releases/scribe-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
+  },
+  {
+   "name": "stockanalysis.com SCTX price history (close 10 Dec 2026 $11.58)",
+   "url": "https://stockanalysis.com/stocks/sctx/history/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07428473",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07428473",
+   "date": "2026-12-11"
+  }
+ ],
+ "_verified": false
+}
