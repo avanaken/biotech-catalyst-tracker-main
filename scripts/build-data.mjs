@@ -582,6 +582,7 @@ function quickRow(r, T, where) {
   const m = quickModel(r, T, where);
   return m ? m.row : null;
 }
+const firstPassSource = new Map(); // ticker -> the first-pass record as written, for the pages that value one of its drugs
 const fpPath = path.join(src, 'value', 'firstpass.json');
 if (fs.existsSync(fpPath)) {
   const fp = readJSON(fpPath) || {};
@@ -597,9 +598,19 @@ if (fs.existsSync(fpPath)) {
     seenFp.add(T);
     if (r.exclude) { value.excluded.push({ ticker: T, name: str(r.name), reason: str(r.excludeReason) }); continue; }
     const row = quickRow(r, T, where);
-    if (row) value.firstPass.push(row);
+    if (row) { value.firstPass.push(row); firstPassSource.set(T, r); }
   }
   value.firstPass.sort((a, b) => (b.gap ?? -9) - (a.gap ?? -9));
+}
+/** The quick record behind a program on the Scientific opportunities page whose company is not on the Candidates tab: a record kept
+ *  for that page (data/src/opportunities/quick/<TICKER>.json, for a company the tracker has no other model for), else the company's
+ *  first-pass row above. Both are in the first-pass format. A record that carries `reviewed` shows its reasons on the page. */
+function opportunityQuick(T) {
+  const file = path.join(src, 'opportunities', 'quick', `${T}.json`);
+  const own = fs.existsSync(file) ? readJSON(file) : null;
+  const record = own || firstPassSource.get(T);
+  if (!record) return null;
+  return { record, from: own ? 'review' : 'value', priceDate: isISO(record.priceDate) ? str(record.priceDate) : own ? null : value.priceDate };
 }
 
 
@@ -1227,7 +1238,7 @@ function buildCandidates() {
   };
 }
 const candidates = buildCandidates();
-const opportunities = buildOpportunities({src, listJSON, readJSON, isISO, companyOf, candidates, quickModel, warn, err});
+const opportunities = buildOpportunities({src, listJSON, readJSON, isISO, companyOf, candidates, quickModel, quickRecord: opportunityQuick, warn, err});
 
 const meta = {
   asOf: isISO(config.asOf) ? config.asOf : localToday,
