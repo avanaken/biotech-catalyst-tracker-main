@@ -44570,6 +44570,1525 @@ window.BT.companies = [
   "factChecked": true,
   "list": "value",
   "valueCase": {
+   "whyCheap": "Net cash of $16,996.7M ($17,177.6M less $180.9M of debt) is 78.5% of the $21,664M market value, so the market pays $4,667M for everything else: the shrinking COVID-19 vaccine income, the $1.5B still due from Bristol Myers Squibb, the cancer pipeline and the cost of running the company. The model gives those parts $3,392.5M before costs ($1,676.5M for the vaccine, $1,234.0M for the payments, $830.2M for the pipeline, less $348.2M of provisions and contingent payments), so the model value of $81.57 is 6.7% below the price before any overhead is counted. The cash is worth its face only if it is not spent on work that earns less than it costs: the company spends about $3.5B a year (2026 guidance midpoint) against about $1.1B of COVID-19 revenue at today's rate, and the spending the drug lines do not carry is $3,027M a year for five years, a present value of $11,915M. After it the value is $33.90, 61.2% below the price; even with every approval certain it is $44.93. The five-year end of the charge is set by the tracker's rule, not by anything about the company; each year more or less moves the value after costs by about $7 a share. The shares look cheap only beside the cash; they look cheap against the model only if the spending is cut far below the 2026 level or pumitamig is several times larger than the evidence supports.",
+   "marketFears": [
+    "COVID-19 income keeps falling: Pfizer's Comirnaty sales fell 38% in nine months of 2026 and narrower recommendations in the US, Germany and England, the end of EU contract deliveries and rival combination vaccines are not yet in a full year",
+    "Pumitamig arrives second or third behind ivonescimab and with Pfizer's drug, and the FDA now wants a survival gain that ROSETTA Lung-02 does not have as a primary endpoint",
+    "Research spending of EUR 2.0-2.3B a year continues with no guidance beyond 2026, while the earlier mRNA cancer vaccines have failed or stalled (colorectal autogene cevumeran stopped, BNT113 missed progression-free survival)",
+    "Leadership turnover: co-founders gone from the Management Board, a new chief executive from February 2027, the founders' company deal dropped and the founders' vehicle has filed to sell shares",
+    "Gotistobart's stage 1 signal is small and its safety worse than docetaxel"
+   ],
+   "trapRisks": [
+    "The cash is spent on a broad pipeline at about $3B a year beyond what the late-stage drugs need; the model assumes nothing after 2031.9, when the company would still be spending about that much a year",
+    "Bristol Myers Squibb ends the agreement, removing $1.23B of payments and putting pumitamig's full cost on BioNTech",
+    "A controlling shareholder (40.3%) and a founders' vehicle that has filed to sell shares leave outside holders little say over capital allocation",
+    "Patent suits on the vaccine (Moderna, Arbutus/Genevant, GSK) end in damages; no provision is booked"
+   ],
+   "financing": "None needed. Cash of $17,177.6M pro forma; at the spending and burn in the model the cash stays positive to the end of the five-year horizon (about $5.6B at the end of 2031 before $599M of intangible purchase obligations and $290M of provisions; see the spending block). The $536.7M of unused buyback authority runs to 6 May 2027.",
+   "closesGap": [
+    {
+     "event": "First guidance for 2027 with research and development cut toward the late-stage drugs and the site savings visible",
+     "date": "2027-03-02"
+    },
+    {
+     "event": "PRESERVE-003 second interim or final survival analysis positive for gotistobart",
+     "date": "2027-08-31"
+    },
+    {
+     "event": "Second $750M anniversary payment received from Bristol Myers Squibb, confirming the agreement runs",
+     "date": "2027-09-30"
+    },
+    {
+     "event": "ROSETTA Lung-02 progression-free readout with a supportive survival trend",
+     "date": "2029-01-31"
+    }
+   ],
+   "verdict": "Not cheap on closer look",
+   "verdictReason": "Before any overhead the model puts the shares at $81.57, 6.7% below $87.38: the market already pays about what the model gives the vaccine income, the Bristol Myers Squibb payments and a pipeline led by a follower in a class where the leader has a two-year start and the FDA wants survival. After the $11.9B present value of spending the lines do not carry, the value is $33.90 (-61.2%) and the stress test after costs $29.11. The stress test leaves cash and other assets alone, which are 88% of the model value, so it takes only $4.80 a share. The gap closes only if pumitamig's four uses reach about $67B of combined peak sales or the company cuts its research spending by far more than the EUR 500M a year of savings it has guided (with those savings: $40.00). The cash is real and protects against a share sale, which is why this is not a value trap in the usual sense, but the price does not sit below the evidence."
+  },
+  "longTermAssets": {
+   "checked": true,
+   "grade": "Short-lived",
+   "anchorAsset": "comirnaty-covid-19-vaccine",
+   "reason": "The largest modelled line (66.9% of the positive lines) is a COVID-19 vaccine whose sales are still falling and whose gross profit is shared equally with Pfizer, which books most of them; I count it at a settled level only to 2032. The long-lived candidates are not proven: pumitamig has no randomised result, half of it belongs to Bristol Myers Squibb and it is a later entrant behind ivonescimab; gotistobart rests on an 87-patient stage 1; trastuzumab pamirtecan's breast result was called limited. If pumitamig shows a survival gain in Lung-01 or Lung-02 (2029), the grade could move to Unproven or Solid; until then the assets that exist today are short-lived and the rest is cash.",
+   "exclusivityThrough": "2032 (COVID-19 vaccine settled level, my estimate); pumitamig to 2042.5 if approved",
+   "threats": [
+    "Rival combination flu-COVID vaccines while the Pfizer-BioNTech combination is stalled",
+    "Ivonescimab and Pfizer's PD-(L)1 x VEGF drug ahead of or level with pumitamig",
+    "Bristol Myers Squibb's right to end the pumitamig agreement for convenience",
+    "Patent litigation over the mRNA vaccine"
+   ]
+  },
+  "gapCase": null,
+  "spending": {
+   "date": "2026-12-15",
+   "checked": true,
+   "annualUSDm": 3027,
+   "annualBasis": "The gap between what the company spends and what the drug lines charge, by the README rule for companies with drugs on the market, from the tracker's calculator on the built record. Cost base: the 2026 guidance midpoint (3 Nov 2026) of adjusted research and development EUR 2,150M and adjusted selling, general and administrative EUR 750M, plus cost of sales of about EUR 380M (my estimate for 2026 without impairments: EUR 260.3M in nine months plus about EUR 120M in the fourth quarter) = EUR 3,280M x 1.0754 = $3,527.3M, share-based pay counted (about EUR 85M a year, $91.3M, from EUR 63.7M in nine months); adjusted figures leave out impairments, restructuring and legal items, and amortisation of acquired rights is small. Revenue on the lines' basis: the COVID-19 vaccine at 41% of the line's $2,800M of end-market sales = $1,148.0M (cost of sales 35% of that revenue), plus other revenue, mainly the German pandemic-preparedness contract and services, at the 2026 rate of about EUR 52M a quarter = EUR 209M = $224.8M, which the model does not cover and which I stop after 2027 (BioNTech's release of 8 Apr 2022 gives an initial term of five years and no fee; the German health ministry's release of 16 Mar 2022 says the contracts with five makers run to 2029 and pay a yearly standby fee once readiness is reached. BioNTech's fee is not disclosed, this revenue also holds services and product sales, including JPT, which was sold in October 2026, and three German manufacturing sites are to be exited by the end of 2027, so whether the income continues unchanged is not known. I stop it after 2027, the cautious reading; if all of it ran to the end of 2029 the charge would be $2,935M a year and the value after costs $35.35) = $1,372.8M. The Bristol Myers Squibb out-licensing revenue and the EUR 70.0M milestone are left out: their cash is in the cash or in other assets. Operating result -$2,154.5M; the model credits $644.0M of COVID-19 profit before tax in the first twelve months and charges $273.7M of development, so the gap today is $2,524.8M. Followed along the model's own sales with the cost base flat: $2,475M (2026), $2,556M (2027), $2,842M (2028), $2,908M (2029), $2,940M (2030), $2,981M (2031), present value $11,074M; with costs growing 3% a year, $11,874M; midpoint $11,474M; plus $442.0M, the present value of the EUR 557.4M of obligations to buy intangible assets (EUR 156.3M within a year, 244.8M in years one to five and 156.3M after five, dated 2027.4, 2029.9 and 2033.5; the filings read do not say what they are for), = $11,916M, a level $3,027M a year to 2031.9. As sensitivities: with the guided savings of about EUR 500M a year by 2029 phased in (EUR 150M from 2027, 300M from 2028, 500M from 2029; measured by the company against the 2025 cost base, so part may already be in the 2026 guidance) $2,640M a year and $40.00 a share after costs; without share-based pay $2,933M and $35.38; 20% higher or lower $24.37 or $43.44; at the third quarter's rate of research and selling costs (EUR 3,028M a year against the EUR 2,900M guided) $3,170M and $31.65; on 2026's own vaccine revenue (about EUR 908M at the guidance midpoint, because Germany used stock) $3,199M and $31.19. The cost base is the full-year guidance, as in the Alnylam and Genmab records; it is more likely low than high for 2026 itself and takes no credit for the guided savings.",
+   "untilYear": 2031.9,
+   "untilBasis": "The tracker's rule caps the charge at five years from the valuation date (2026.9 + 5 = 2031.9) or the loss of exclusivity of the lead marketed line, whichever is earlier; the COVID-19 line holds its settled level to 2032.0, so the cap is 2031.9. Said plainly: the model assumes nothing after 2031.9, although at the 2031 rate the company would still be spending about $3.0B a year more than its modelled lines carry (about $3.4B with 3% growth), unless pumitamig, gotistobart and trastuzumab pamirtecan are then selling or the research is cut. The value after costs is therefore generous to the company if spending continues at today's level. The year is set by the rule's five-year limit, not by anything about the company. In the calculator's last year the gap is still $2,981M with costs flat and $3,391M with 3% growth. One more year of the charge would take the value after costs from $33.90 to $26.91, a charge of ten years to $4.97, and a charge ending at the start of 2030 would give $49.28: about $7 a share for each year. The charge pays for work that has no line and so no value in the model (the prostate cancer conjugate in Phase 3, the other conjugates, BNT113, the cancer vaccines, the combination trials), so the figure is harsh in what it counts and generous in when it stops.",
+   "raiseUSDm": 0,
+   "raiseBasis": "No share sale is needed within the horizon. Cash schedule (my arithmetic; cash and securities, dollars): $17,177.6M pro forma at 30 Sep 2026; fourth quarter 2026 about -$540M = about $16,640M at the end of 2026. Each year: less the operating burn (costs less revenue on the calculator's basis: 41% of the vaccine line's sales plus other revenue to 2027, against the cost base less the cost of sales that goes with lost vaccine revenue), less about $205M of capital spending (EUR 190M a year at the 2026 rate), plus interest at about 2.6% (finance income was EUR 323.2M in nine months on about EUR 16.4B), plus the Bristol Myers Squibb payments assumed in 2027 and 2028. 2027: burn $2,308M, interest $410M, payment $750M = $15,286M. 2028: burn $2,686M, interest $370M, payment $750M = $13,515M. 2029: burn $2,686M, interest $314M = $10,938M. 2030: burn $2,686M, interest $247M = $8,294M. 2031: burn $2,686M, interest $178M = $5,581M; less the $599M of intangible purchase obligations and $290M of provisions still to be paid = about $4.7B at the end of 2031. With costs growing 3% a year about $3.5B; without the two Bristol Myers Squibb payments about $3.0B; with the rest of the buyback used about $4.1B; all three together about $1.2B. No case runs out before 2031.9. The schedule leaves out the optional $536.7M of buyback, any sales of the cancer drugs before 2032 and any milestone income. At the same burn with no launches the cash would last to about 2033."
+  },
+  "pipelinePromise": {
+   "date": "2026-12-15",
+   "checked": true,
+   "grade": "Early signal",
+   "assetId": "pumitamig-1l-nsclc",
+   "drug": "pumitamig",
+   "indication": "First-line metastatic non-small cell lung cancer (with chemotherapy, ROSETTA Lung-02; alone in PD-L1-high disease, ROSETTA Lung-202)",
+   "stage": "Phase 3",
+   "evidence": "Single-arm and dose-randomised Phase 2 only: confirmed response 57.1% non-squamous and 68.4% squamous with chemotherapy in 40 evaluable patients at 9 months' follow-up, no progression-free or survival data; 76.3% response and 6.8 months' median progression-free survival in first-line small cell lung cancer (38 patients); 61.5% response in triple-negative breast cancer (39 patients). No randomised comparison against a standard drug.",
+   "vsStandard": "No head-to-head data. The class has beaten pembrolizumab with chemotherapy on progression-free survival in squamous disease (ivonescimab, HARMONi-3, hazard ratio 0.70) and shown survival gains in China, but ivonescimab's survival gain in EGFR-mutant disease was not significant and the FDA refused it in November 2026.",
+   "mechanism": "PD-L1 blockade with VEGF-A binding in one antibody; the class rationale is validated by a rival's Phase 3, not by pumitamig's own.",
+   "path": "ROSETTA Lung-02 (1,580 patients, open-label, progression-free survival by central review, primary completion January 2029; survival secondary) and Lung-202 (750 patients, progression-free and survival co-primary, October 2031); Lung-01 in small cell lung cancer reads out on survival in April 2029.",
+   "risk": "The FDA asks for survival, which Lung-02 has only as a secondary endpoint; the drug is a second or third entrant; class toxicity; Bristol Myers Squibb holds half and may end the agreement.",
+   "provesIt": {
+    "event": "ROSETTA Lung-02 Phase 3 progression-free readout against pembrolizumab with chemotherapy (and the first survival data)",
+    "date": "2029-01-31"
+   }
+  },
+  "ticker": "BNTX",
+  "name": "BioNTech SE",
+  "exchange": "Nasdaq",
+  "hq": "Mainz, Germany",
+  "website": "https://www.biontech.com",
+  "status": "independent",
+  "statusNote": "No acquisition, merger, tender offer or strategic review found. AT Impf GmbH owns 40.3% and its sole member has de facto control (2025 Form 20-F); the founders' vehicle (16.0%) filed a Form 144 on 7 Dec 2026, a notice that it may sell up to 4.0M ADSs (about $392M) under a trading plan adopted on 10 Aug 2026; it sold 781,709 ADSs in September and October 2026. The planned transaction with the co-founders' new company was dropped on 11 Dec 2026 (6-K). BioNTech is a German Societas Europaea that files as a foreign private issuer (Form 20-F and 6-Ks).",
+  "profile": "commercial_stage",
+  "oneLiner": "BioNTech shares the COVID-19 vaccine Comirnaty with Pfizer and is spending its $17B of cash on cancer drugs led by pumitamig, a PD-L1 x VEGF antibody partnered with Bristol Myers Squibb in seven pivotal trials.",
+  "whyOnList": "Researched on the owner's request on 15 Dec 2026; the tracker's first pass stopped at companies worth $15 billion, and BioNTech, like Alnylam, Ascendis and Genmab, is researched by request. At $87.38 the market value is $21.66B against $17.18B of cash and securities after the voucher payment: the market pays about $4.7B for a shrinking vaccine income, $1.5B of payments still due from Bristol Myers Squibb and the pipeline. The model gives $81.57 a share before costs and $33.90 after the spending the drug lines leave out.",
+  "therapeuticAreas": [
+   "Oncology",
+   "Infectious disease"
+  ],
+  "market": {
+   "price": 87.38,
+   "priceDate": "2026-12-14",
+   "marketCapUSDm": 21664,
+   "sharesBasicM": 247.93,
+   "sharesDilutedM": 249.97,
+   "sharesNote": "One American depositary share (ADS) represents one ordinary share. Basic: 247,928,180 ordinary shares outstanding at 30 Sep 2026, after 11,099,307 held in treasury (259,027,487 issued; Q3 2026 quarterly report). No buyback after 30 Sep 2026 was found in the 6-Ks to 14 Dec 2026 ($463.3M of the $1.0B authorisation of 7 May 2026 had been used on 5,037,452 ADSs; $536.7M unused, valid to 6 May 2027), so no adjustment (repurchases after 30 Sep 2026 could not be checked: the quarterly report is silent and the company's site refuses automated reading; if the remaining $536.7M had been spent at about $95, the value would be $81.26 and the value after costs $32.49). $87.38 x 247.93M = $21,664M. Diluted, by the treasury-stock method at $87.38 on the award counts of 31 Dec 2025 (the latest the filings give; 2025 Form 20-F note 16): options in the money are 130,404 employee options at EUR 12.84, 38,968 board options at EUR 28.32 and 142,340 at EUR 75.91 (in the money at the ECB rate of 14 Dec 2026, 1.0754: EUR 75.91 = $81.63); proceeds EUR 13.58M = $14.6M buy back 167,168 shares, so 144,544 net new shares; plus 1,902,023 full-value units (1,768,764 restricted and performance units outside North America, 78,692 InstaDeep units, 54,567 board performance units) = 249,974,747. Out of the money at $87.38: board options at EUR 93.35 and EUR 96.97 and 406,353 InstaDeep options at $94.47 to $111.31. Cash-settled phantom options and the North American units (cash-settled since 2025) do not dilute; the 421,818 Biotheus founder units are already delivered into escrow and counted in the basic figure. At the mean analyst target of $111.63 the diluted count is about 250.08M (the EUR 93.35 and 96.97 grants, now $100.39 and $104.28, and the InstaDeep options at $94.47 and $100.34 come into the money). The count overstates dilution a little: performance hurdles are ignored and some 2025 units have since vested or lapsed.",
+   "cashUSDm": 17177.6,
+   "cashDate": "2026-09-30",
+   "debtUSDm": 180.9,
+   "debtNote": "Loans and borrowings of EUR 168.2M at 30 Sep 2026 (57.4 current, 110.8 non-current; EUR 129.1M drawn in 2026; lender, rate and maturity not disclosed) x 1.0754 = $180.9M. Left out: lease liabilities of EUR 191.6M ($206.0M), contract liabilities of EUR 624.3M (deferred revenue, mostly not cash owed), and the contingent consideration of EUR 95.1M, which is counted once, as a negative item in other assets.",
+   "quarterlyOpexUSDm": 814.1,
+   "runwayGuidance": "No runway statement; the company has no guidance beyond 2026. 2026 guidance (3 Nov 2026): revenue EUR 1,700-1,900M, adjusted research and development EUR 2,000-2,300M, adjusted selling, general and administrative EUR 700-800M. Quarterly opex is the third quarter's adjusted research and development of EUR 578.5M plus adjusted selling, general and administrative of EUR 178.5M = EUR 757.0M = $814.1M. Operating cash flow was -EUR 540.3M in the first nine months of 2026, after EUR 63.7M of share-based pay and with finance income of EUR 323.2M.",
+   "ltmRevenueUSDm": 2602.8,
+   "consensusPriceTargetUSD": 111.63,
+   "analystRatingSummary": "21 analysts; mean target $111.63, median $105.77, low $75.32, high $154.85 (stockanalysis.com, S&P Global data, updated 15 Dec 2026; secondary). Investing.com (15 Dec 2026) counts 14 Buy, 6 Hold and 1 Sell with a mean of $111.42. Recent: Morgan Stanley $105 (15 Dec 2026), Jefferies $156 (2 Dec), Wells Fargo $140 (1 Dec), Canaccord $132 (4 Dec), J.P. Morgan $93 (3 Dec), BMO $105 after a downgrade on COVID-19 demand (8 Sep). Consensus 2026 revenue about EUR 1.85-1.9B; 2026 loss per share about EUR 5.09; later years behind a paywall. No broker sum-of-the-parts setting the cash against the pipeline was found. LTM revenue is the fourth quarter of 2025 (EUR 907.4M) plus the first nine months of 2026 (EUR 1,512.9M) = EUR 2,420.3M = $2,602.8M; it includes EUR 683.0M of one-off out-licensing revenue (EUR 613.0M from Bristol Myers Squibb and a EUR 70.0M milestone).",
+   "week52High": 124,
+   "week52Low": 79.52
+  },
+  "valuation": {
+   "discountRatePct": 10.5,
+   "otherAssetsUSDm": 885.8,
+   "otherAssetsNote": "$885.8M, made of four parts. (1) Anniversary payments still due from Bristol Myers Squibb, +$1,234.0M: of the $2.0B of non-contingent anniversary payments due 'through 2028', $500M was paid in the third quarter of 2026 (Bristol-Myers Squibb 10-Q), leaving $1.5B, payable only if Bristol Myers Squibb has not ended the agreement first (it may end it for convenience; BioNTech's 2025 Form 20-F ties the payments to three cancellation options, the first of which lapsed in 2026). The split by year is not disclosed: I assume two equal payments of $750M in the third quarters of 2027 and 2028 (an assumption). My probability that the agreement is still running is 95% at 2027.6 and 90% at 2028.6: seven pivotal trials are running, four of them sponsored by Bristol Myers Squibb (Lung-201, Lung-202, CRC-203 and Gastric-204), Bristol Myers Squibb's finance chief is reported to have said that its higher 2026 cost guidance supports the growing pumitamig programme (call transcript, secondary), and no Phase 3 result is due before 2029, so an early exit would have to come from a rival's result or a change of strategy. Discounted at the company's 10.5% from the valuation date (2026.9): $750M x 95% x 0.9325 = $664.4M and $750M x 90% x 0.8439 = $569.6M. Counted before tax: BioNTech's tax losses (below) would shelter them; taxed at 21% they would be worth $259.1M less ($1.04 a share). The milestones of up to $7.6B have no disclosed schedule and none is counted here; a modest $500M sits in the pumitamig lines' milestones. Payments already received ($1.5B upfront in 2025, $500M in 2026) are in the cash, and the out-licensing revenue booked from them is left out of the cost estimate. (2) Contingent consideration, -$102.3M: EUR 95.1M carried at 30 Sep 2026 (upper limit about EUR 130M), mainly the performance-based payments for the Biotheus acquisition; the files do not tie it to one drug, so it is counted once, here, at the carried amount x 1.0754. (3) Provisions, -$289.5M: restructuring EUR 142.5M (the site exits), contractual disputes and settlements EUR 58.6M and onerous contracts EUR 68.1M (redundant contract manufacturing capacity), together EUR 269.2M x 1.0754. These are cash still to be paid that the cost estimate, which works from costs without restructuring and legal items, does not carry. The other provisions (EUR 39.6M) are left out as routine. No provision is booked for the Moderna, Arbutus/Genevant, GSK, Promosome, Bayer and Translate Bio/Sanofi suits; they are contingent liabilities and are not counted. (4) Listed stakes, +$43.6M: 33.3M Autolus ADSs at the tracker's 14 Dec 2026 price of $0.7847 = $26.1M (carried at EUR 56.9M on 30 Sep 2026), plus Ryvu (EUR 6.9M) and DualityBio (EUR 9.3M) at their 30 Sep carrying values = EUR 16.2M = $17.4M. Autolus also carries a $45.1M liability for BioNTech's share of its future sales (Autolus record); that is not counted here. Not counted: the $205M priority review voucher (in the cash as a payment; no value given); the $536.7M of unused buyback authority (a use of cash, not an asset); the EUR 557.4M of obligations to buy intangible assets (future spending, carried in the cost estimate as $442.0M of present value); manufacturing capacity, the AI unit and any platform value, which the tracker never values. Tax: German combined rate 31.41% in 2025; effective rate (8.1)% in 2025 (an expense on a loss) and about 3.0% in the first nine months of 2026; Pillar Two rate expected above 15%. Tax losses at 31 Dec 2025: corporate EUR 2,604.0M and trade tax EUR 2,077.1M, with no deferred tax asset recognised on EUR 4,220.6M of losses and differences (unrecognised asset EUR 609.0M). The tracker does not value tax losses and taxes every line at 21%; one point of tax (22%) is worth -$0.17 a share and the German rate of 31.41% -$1.72 a share. COVID-19 line and fade: the line counts sales at full level to 2032.0 and then lets the engine's biologic erosion run for six years (80%, 62%, 48%, 38%, 30% and 24% of the settled level); that fade is the path I mean (rival combination and protein vaccines taking the market), not patent expiry, so no excess is taken off here."
+  },
+  "thesis": {
+   "bull": [
+    "Net cash of $17.0B is 78.5% of the $21.7B market value; the market pays $4.7B for everything else, against $1.68B of model value in the shrinking COVID-19 vaccine alone, $1.23B of contracted payments from Bristol Myers Squibb and $0.83B for the cancer pipeline.",
+    "Pumitamig has seven pivotal trials funded half by Bristol Myers Squibb, which paid $1.5B upfront, $500M in 2026 and owes $1.5B more by 2028 unless it walks away; Summit's HARMONi-3 squamous result (PFS hazard ratio 0.70 against pembrolizumab with chemotherapy, 30 Nov 2026) shows the PD-(L)1 x VEGF class can beat the standard in first-line lung cancer.",
+    "Pumitamig is ahead in the global registry trials found in first-line small cell lung cancer (ROSETTA Lung-01, survival primary, April 2029; no global ivonescimab trial found) and in first-line PD-L1-negative triple-negative breast cancer and gastric cancer; trials in China were not all checked.",
+    "Gotistobart doubled median survival against docetaxel in stage 1 of PRESERVE-003 (18.5 against 10.0 months, hazard ratio 0.56, 87 patients), and the pivotal stage reads out on survival from 2027.",
+    "The company guides about EUR 500M a year of savings by 2029 from closing four manufacturing sites; with those savings the value after costs rises from $33.90 to $40.00."
+   ],
+   "bear": [
+    "The spending the drug model leaves out has a present value of $11.9B over five years ($3.0B a year), and the company has given no guidance beyond 2026: at that rate the cash funds the research to about 2033, and the value after costs is $33.90, 61.2% below the price.",
+    "COVID-19 income has not stopped falling: Pfizer's Comirnaty sales fell 38% in the first nine months of 2026, and the narrower US label, Germany's move to 75 and over, England's to 80 and over in 2027, the end of the EU contract deliveries in 2026 and rivals' combination vaccines are not yet in a full year.",
+    "Pumitamig is a second or third entrant: ivonescimab is about two years ahead in first-line lung cancer and 3.5 years ahead in PD-L1-high disease, Pfizer's drug of the same kind reads out a month after ROSETTA Lung-02, and the FDA turned down ivonescimab in November 2026 because progression-free survival without a significant survival gain was not enough, while Lung-02's only Phase 3 primary endpoint is progression-free survival.",
+    "Half of every pumitamig profit belongs to Bristol Myers Squibb, which books the sales and may end the agreement for convenience.",
+    "The leadership is in transition (co-founders off the Management Board on 30 Nov 2026, new chief executive by 1 Feb 2027, new research head on 1 Mar 2027), the planned deal with the co-founders' company was dropped on 11 Dec 2026, and the founders' vehicle (16.0%) filed a Form 144 on 7 Dec 2026, a notice that it may sell up to 4.0M ADSs (about $392M) under a trading plan adopted on 10 Aug 2026; it sold 781,709 ADSs in September and October 2026."
+   ],
+   "keyDebate": "Whether the cancer pipeline is worth what it will cost. The cash is real, but the company spends about $3.5B a year against COVID-19 revenue of about $1.1B, and the drug model credits the pipeline with $0.83B of risk-adjusted value. For the value after costs to reach the price, the pumitamig lines would need combined peak sales of about $67B, almost thirteen times my $5.25B; even every pumitamig line approved at my peaks gives $43.08 after costs. The question is whether management cuts the research to what the late-stage drugs need, or keeps funding 13 Phase 3 trials and the early pipeline from the cash."
+  },
+  "catalysts": [
+   {
+    "date": "2026-12-31",
+    "windowEnd": "2027-06-30",
+    "dateLabel": "Guided for 2026; still open on 15 Dec 2026",
+    "certainty": "guided",
+    "event": "US biologics licence application for trastuzumab pamirtecan in previously treated HER2-expressing endometrial cancer (planned for 2026 'subject to regulatory feedback'; on 3 Nov 2026 the companies were still discussing filing plans; no filing found)",
+    "assetId": "trastuzumab-pamirtecan-2l-endometrial",
+    "type": "Regulatory filing",
+    "importance": "low",
+    "posPct": 35,
+    "winLooksLike": "A filing accepted for review on the single-arm data with Fern-EC-01 running as the confirmatory trial; the model now assumes the wait (launch 2029.5); an accepted filing would bring the launch forward by about a year, worth about $0.08 a share.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000080/a99120261103_bntxq32026pre.htm"
+   },
+   {
+    "date": "2026-12-31",
+    "windowEnd": "2027-07-31",
+    "dateLabel": "Guided for 2026; still open on 15 Dec 2026 (my window to the registry's primary completion)",
+    "certainty": "guided",
+    "event": "Interim analysis of the China-only Phase 3 of pumitamig with nab-paclitaxel in first-line triple-negative breast cancer (NCT06419621, 392 patients, sponsor Biotheus; primary completion July 2027)",
+    "assetId": null,
+    "type": "Phase 3 readout",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "A progression-free and survival gain against placebo with chemotherapy; it would support the global ROSETTA Breast-01 trial but is not a US or EU filing trial, and no China value is counted.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000016/ex992bntx4qfy2025present.htm"
+   },
+   {
+    "date": "2027-01-01",
+    "windowEnd": "2027-01-01",
+    "dateLabel": "1 Jan 2027",
+    "certainty": "fixed",
+    "event": "Autogene cevumeran moves to royalty terms: Genentech bears future research costs and BioNTech receives a royalty (rate not disclosed)",
+    "assetId": null,
+    "type": "Partnership",
+    "importance": "low",
+    "posPct": null,
+    "winLooksLike": "Lower research spending for BioNTech from 2027; the only trial left is IMcode003 in pancreatic cancer (primary completion August 2030).",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000081/bntxq32026ex991quarterlyre.htm"
+   },
+   {
+    "date": "2027-02-01",
+    "windowEnd": "2027-02-01",
+    "dateLabel": "By 1 Feb 2027",
+    "certainty": "guided",
+    "event": "New chief executive (an external pharmaceutical chief executive appointed 3 Aug 2026) takes office; the chief operating officer is interim chief executive until then",
+    "assetId": null,
+    "type": "Corporate",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "A capital-allocation plan that ties research spending to the late-stage drugs and the site savings; a plan that keeps funding the whole pipeline from the cash would confirm the cost estimate.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000055/bntxq22026ex991quarterlyre.htm"
+   },
+   {
+    "date": "2027-02-24",
+    "windowEnd": "2027-02-26",
+    "dateLabel": "24-26 Feb 2027 (scheduled meeting)",
+    "certainty": "fixed",
+    "event": "First US vaccine advisory committee (ACIP) meeting since the court stay of March 2026; no COVID-19 recommendation exists for 2026-27",
+    "assetId": "comirnaty-covid-19-vaccine",
+    "type": "Regulatory",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "A recommendation for people aged 65 and over and high-risk groups that keeps insurance coverage after the insurers' voluntary pledge ends in 2027; a narrower or no recommendation would cut the settled level below my $1.65B.",
+    "sourceUrl": "https://www.managedhealthcareexecutive.com/view/faq-vaccine-coverage-is-in-flux-this-flu-season-here-s-what-plans-should-know"
+   },
+   {
+    "date": "2027-03-01",
+    "windowEnd": "2027-03-01",
+    "dateLabel": "1 Mar 2027",
+    "certainty": "fixed",
+    "event": "New President, Chief Research and Development Officer and Chief Medical Officer (from GSK's oncology research) joins BioNTech US",
+    "assetId": null,
+    "type": "Corporate",
+    "importance": "low",
+    "posPct": null,
+    "winLooksLike": "Continuity in the pumitamig and gotistobart programmes; a pruning of early trials would lower the spending.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000085/a991bntx_crdoxcmoxenxfinal.htm"
+   },
+   {
+    "date": "2027-03-02",
+    "windowEnd": "2027-03-02",
+    "dateLabel": "2 Mar 2027",
+    "certainty": "fixed",
+    "event": "Full-year 2026 results and the first guidance for 2027 (revenue, research and development, selling and administrative costs)",
+    "assetId": null,
+    "type": "Earnings",
+    "importance": "high",
+    "posPct": null,
+    "winLooksLike": "Research and development guided below the 2026 EUR 2,000-2,300M with the site savings visible; the spending estimate here assumes the 2026 midpoint for five years.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000080/a99120261103_bntxq32026pre.htm"
+   },
+   {
+    "date": "2027-05-31",
+    "windowEnd": "2027-05-31",
+    "dateLabel": "May 2027 (registry primary completion)",
+    "certainty": "estimated",
+    "event": "China-only Phase 3 of pumitamig with paclitaxel in second-line small cell lung cancer (NCT06616532, 404 patients) completes",
+    "assetId": null,
+    "type": "Phase 3 readout",
+    "importance": "low",
+    "posPct": null,
+    "winLooksLike": "A survival gain over chemotherapy in China; supportive for ROSETTA Lung-01 but not a global filing trial.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06616532"
+   },
+   {
+    "date": "2027-06-02",
+    "windowEnd": "2027-09-30",
+    "dateLabel": "Around the second anniversary of 2 Jun 2025 (paid in the third quarter in 2026)",
+    "certainty": "estimated",
+    "event": "Second anniversary payment from Bristol Myers Squibb (amount not disclosed; $750M assumed); due only if Bristol Myers Squibb has not ended the agreement",
+    "assetId": null,
+    "type": "Partnership",
+    "importance": "high",
+    "posPct": 95,
+    "winLooksLike": "Payment received, confirming the agreement runs; an exit by Bristol Myers Squibb would remove $1.23B of other assets and return pumitamig's full costs to BioNTech.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
+   },
+   {
+    "date": "2027-06-30",
+    "windowEnd": "2027-08-31",
+    "dateLabel": "May-Aug 2027 (yearly strain cycle; my inference)",
+    "certainty": "estimated",
+    "event": "2027-28 COVID-19 strain selection and variant approvals in the US and EU",
+    "assetId": "comirnaty-covid-19-vaccine",
+    "type": "Regulatory",
+    "importance": "low",
+    "posPct": 90,
+    "winLooksLike": "Timely approval of the updated vaccine with no further narrowing of the US label.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000059/a991bntx_covid-19xfgvarian.htm"
+   },
+   {
+    "date": "2027-06-30",
+    "windowEnd": "2027-12-31",
+    "dateLabel": "2027 (second interim analysis; date from secondary reports)",
+    "certainty": "estimated",
+    "event": "PRESERVE-003 stage 2: second prespecified interim analysis of survival for gotistobart against docetaxel in previously treated squamous non-small cell lung cancer (the first was reviewed on 3 Dec 2026 and the trial continued, per secondary reports; no 6-K was filed for it and OncoC4's news page does not show it (unverified))",
+    "assetId": "gotistobart-2l-squamous-nsclc",
+    "type": "Phase 3 readout",
+    "importance": "high",
+    "posPct": 47,
+    "winLooksLike": "A statistically significant survival gain with a hazard ratio near the stage 1 figure (0.56) and no excess of early deaths; that would put approval odds near 85-90% and a filing in 2028.",
+    "sourceUrl": "https://www.finanztrends.de/news/biontech-aktie-gremium-hat-geprueft-studie-laeuft-weiter/"
+   },
+   {
+    "date": "2027-08-31",
+    "windowEnd": "2027-12-31",
+    "dateLabel": "31 Aug 2027 (registry primary completion)",
+    "certainty": "estimated",
+    "event": "PRESERVE-003 primary completion; final survival analysis if the interims do not stop the trial",
+    "assetId": "gotistobart-2l-squamous-nsclc",
+    "type": "Phase 3 readout",
+    "importance": "high",
+    "posPct": 47,
+    "winLooksLike": "Same as the interim: a significant survival gain at the final analysis in about 630 patients.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05671510"
+   },
+   {
+    "date": "2027-09-01",
+    "windowEnd": "2027-11-30",
+    "dateLabel": "Autumn 2027",
+    "certainty": "fixed",
+    "event": "England's autumn COVID-19 programme moves to people aged 80 and over (JCVI advice of 16 Jul 2026)",
+    "assetId": "comirnaty-covid-19-vaccine",
+    "type": "Policy",
+    "importance": "low",
+    "posPct": null,
+    "winLooksLike": "Already in the settled level; the UK is supplied mainly by Moderna under a long-term partnership.",
+    "sourceUrl": "https://www.gov.uk/government/publications/covid-19-vaccination-in-autumn-2027-jcvi-advice/jcvi-statement-on-covid-19-vaccination-in-autumn-2027"
+   },
+   {
+    "date": "2027-12-31",
+    "windowEnd": "2027-12-31",
+    "dateLabel": "End of 2027",
+    "certainty": "fixed",
+    "event": "US insurers' voluntary pledge of no-cost coverage for vaccines recommended as of 1 Sep 2025 ends (AHIP and Blue Cross Blue Shield companies)",
+    "assetId": "comirnaty-covid-19-vaccine",
+    "type": "Policy",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "An extension or a restored committee recommendation; loss of no-cost coverage would push US uptake below the 15% of adults assumed.",
+    "sourceUrl": "https://www.managedhealthcareexecutive.com/view/faq-vaccine-coverage-is-in-flux-this-flu-season-here-s-what-plans-should-know"
+   },
+   {
+    "date": "2028-03-31",
+    "windowEnd": "2028-06-30",
+    "dateLabel": "March 2028 (registry primary completion)",
+    "certainty": "estimated",
+    "event": "Fern-EC-01 Phase 3 of trastuzumab pamirtecan against chemotherapy in HER2-expressing endometrial cancer (480 patients; progression-free survival and response) completes",
+    "assetId": "trastuzumab-pamirtecan-2l-endometrial",
+    "type": "Phase 3 readout",
+    "importance": "medium",
+    "posPct": 55,
+    "winLooksLike": "A clear progression-free survival gain in the IHC 1+/2+ cohort, enough to confirm an accelerated approval or support a full one.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06340568"
+   },
+   {
+    "date": "2028-04-30",
+    "windowEnd": "2028-12-31",
+    "dateLabel": "April 2028 (rival; registry primary completion)",
+    "certainty": "estimated",
+    "event": "Rival: HARMONi-7, ivonescimab alone against pembrolizumab in PD-L1-high first-line non-small cell lung cancer (780 patients); also pending, the HARMONi-3 non-squamous cohort",
+    "assetId": "pumitamig-1l-nsclc",
+    "type": "Competitor readout",
+    "importance": "medium",
+    "posPct": null,
+    "winLooksLike": "For BioNTech, a class result that also shows a survival gain, which the FDA now asks for; a failure would lower the odds of ROSETTA Lung-202 and Lung-02.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06767514"
+   }
+  ],
+  "assets": [
+   {
+    "id": "comirnaty-covid-19-vaccine",
+    "drug": "Comirnaty (BNT162b2 and variant-adapted versions)",
+    "brand": "Comirnaty",
+    "codes": "BNT162b2",
+    "indication": "Active immunisation against COVID-19 (US 2026-27: adults 65 and over and people aged 5 to 64 with a high-risk condition; EU: 6 months and over)",
+    "modality": "mRNA vaccine",
+    "target": "SARS-CoV-2 spike protein",
+    "mechanism": "Lipid-nanoparticle mRNA encoding the prefusion-stabilised spike protein of the season's strain (XFG for 2026-27), updated yearly.",
+    "stage": "Approved",
+    "stageDetail": "Marketed since December 2020. 2026-27 XFG vaccine approved by the European Commission on 29 Jul 2026 (6 months and over) and by the FDA on 27 Aug 2026 (65 and over, and 5-64 with at least one high-risk condition); the Pfizer-BioNTech vaccine is no longer authorised for children aged 6 months to 4 years in the US. The FDA-required placebo trial in healthy adults aged 50-64 was stopped for slow enrolment (enrolment closed 6 Mar 2026), so no wider US label is in prospect.",
+    "designations": "",
+    "rights": "Pfizer sells worldwide except Germany and Turkiye (BioNTech sells directly) and mainland China, Hong Kong, Macau and Taiwan (Fosun). Pfizer and BioNTech share gross profit equally; royalties on each partner's sales are deducted inside the shared gross profit; BioNTech is the marketing authorisation holder in the US, EU, UK and Canada. Pfizer may end the agreement on one year's notice (2025 Form 20-F).",
+    "econ": {
+     "type": "profit_share",
+     "netMarginPct": 23,
+     "note": "What BioNTech keeps of end-market sales before tax, from reported figures; all euro flows at 1.0754. Calendar 2025: BioNTech COVID-19 revenue EUR 1,995.3M = $2,145.8M; less cost of sales without the EUR 30.5M plant impairment (EUR 611.3M = $657.4M; it includes BioNTech's payments of Pfizer's share on German sales, scrapped stock and write-downs of EUR 162.8M, and a little cost of the service businesses); less selling cost EUR 110.0M = $118.3M; less royalties outside the shared gross profit, about 1.5% of end-market sales (half of GSK's 1%, Pfizer paying the other half, and Penn's low single digit; my estimate) = about $73M; over end-market sales of about $4,850M (Pfizer's $4,367M plus BioNTech's own German and Turkish sales of about $480M, my estimate: the German ministry paid EUR 627.5M in 2025 for vaccines and the preparedness contract together) = $1,297M = 26.7%. On the same periods (the 2025 Form 20-F books BioNTech's share of gross profit in the period in which the partner makes the sale; only the cash is settled later): BioNTech COVID-19 revenue in the four quarters to 30 Sep 2026, EUR 855.7M + 673.2M = EUR 1,528.9M = $1,644.2M, less cost of sales EUR 593.6M ($638.4M), selling cost EUR 160.6M ($172.7M) and royalties about $63M, over Pfizer's sales in the same four quarters ($2,271M + $232M + $261M + $808M = $3,572M) plus about $300M of BioNTech's own sales = $3,872M: $770M = about 20%. Euro amounts of 2025 and 2026 are converted here at today's rate of 1.0754, below the rates of those periods (about 1.13 in 2025), so both margins are a little understated against dollar sales; at each period's own rate the 2025 margin is about 28%. I take 23%, between the two: the latest four quarters carry unused-capacity and write-down costs at a low volume that the site exits (by end-2027) should cut, but those charges recur while the plants close and the onerous-contract provision (EUR 68.1M) shows capacity still being paid for. For comparison the same arithmetic gives BioNTech about 41% of end-market sales as revenue and cost of sales of about 35% of that revenue, the inputs used in the cost estimate. Each 4 points of margin is worth about $1.20 a share (19%: $80.37; 27%: $82.77)."
+    },
+    "peakSalesUSDm": 1650,
+    "peakSalesBasis": "My estimate of the level end-market sales settle at, below today's. Today: Pfizer's Comirnaty sales were $1,301M in the first nine months of 2026 (down 38%); Pfizer cut its 2026 COVID-19 products expectation (Comirnaty with Paxlovid) to about $4B in August against $1,957M in nine months, which puts about $2.0B of both in the fourth quarter, of which I take about $1.5B for Comirnaty, so about $2.8B for the year; BioNTech's own German sales are near nil in 2026 (Germany used stock). Hence current sales $2,800M. Settled level by 2028, built from people, uptake, share and price: United States: about 40M doses a season (adults 262M x about 15% season-end uptake, against 17.5% in 2025-26, 22.9-23.1% in the two seasons before, and 13.9% at the end of October 2026 against 10.0% a year earlier; plus about 1M children) x Pfizer-BioNTech share 47% (BioNTech claims over 50%; Moderna had 42% of US retail in October 2025) x about $53 net a dose (Pfizer's US sales from the 2025-26 season, about $1,388M over about 24M of its doses, are about $58; private list $170, CDC price $66-92) = about $1.0B. International: about $575M (Europe outside Germany about $280M once the EU contract deliveries end in 2026 and countries buy for older age bands only; Japan about $200M from a national supply that fell to about 9M doses in 2025-26; other markets about $95M; all my estimates). Germany and Turkiye: about $75M (the booster age for healthy people is now 75). Total about $1,650M. Low case about $1.07B (US 30M doses x 42% x $50 = $630M, international $400M, Germany $40M); high case about $2.5B (US 48M x 52% x $62 = $1.55B, international $850M, Germany $100M). Why 2028 and not 2026 as the floor: the EU contract deliveries end in 2026, Germany's age move (3 Sep 2026) and England's move to 80 and over (autumn 2027) are not yet in a full year, the US insurers' coverage pledge runs only to the end of 2027, Pfizer named further COVID-19 headwinds in its 2027 guidance (15 Dec 2026), and Pfizer's own international sales fell 31% in nine months while Moderna's grew on long-term government contracts. The seasonal evidence: US season-end uptake has held at 17-23% of adults for three seasons, so a flu-like base exists, and Sanofi's flu vaccines have drifted down only 1-6% a year (EUR 2,669M in 2023, 2,555M in 2024, 2,314M in 2025). The model's path (val.js --schedule): $2,800M in 2026, $2,225M in 2027, $1,650M a year in 2028-2031, then the fade from 2032: $1,320M, $1,023M, $792M, $627M, $495M and $396M in 2037, nothing from 2038. Settled sales 30% higher give $83.29 a share; 30% lower $79.84; the low case $79.55; the high case $84.52.",
+    "currentAnnualSalesUSDm": 2800,
+    "launchYear": 2020.95,
+    "yearsToPeak": 7.05,
+    "loeYear": 2032,
+    "loeBasis": "Not a patent date. The vaccine rests on licensed technology (Penn modified nucleosides, NIH spike design, Acuitas lipid nanoparticles, all non-exclusive) and BioNTech's own filings, which run 'into the early 2040s' if issued; BioNTech did not extend any patent at the US approval and the 20-F gives no expiry by country. The limit is competition, not copies: Moderna's combined flu and COVID-19 vaccine is approved in the EU (mCOMBRIAX) and Canada and under review in Japan, the UK and Australia, Sanofi started a Phase 3 of a flu-COVID combination with Novavax in Europe in 2026 with a US Phase 3 planned for 2027, while Pfizer and BioNTech's own combination missed on influenza B in Phase 3 and no restart was found. I count the full settled level to 2032.0 and let the engine's six-year biologic fade (to 24% in 2037) stand for share lost to combination and protein vaccines; ending three years earlier (2029.0) gives $79.62 a share. Medicare price setting from 13 years after the August 2021 approval (2034) falls inside the fade and is ignored.",
+    "remainingDevCostUSDm": 50,
+    "milestonesUSDm": 0,
+    "pos": {
+     "nextCatalystPct": 100,
+     "approvalPct": 100,
+     "baseRatePct": 100,
+     "rationale": "Approved product: 100% by the tracker's rules. The development cost of $50M is my estimate of BioNTech's half of the trials it must pay for to keep the vaccine on the market over the next year or two (the yearly variant studies, such as the 713-patient Phase 3 NCT07798648 to April 2027, and the post-marketing commitments)."
+    },
+    "clinical": {
+     "keyTrial": "Original Phase 3 (C4591001, about 44,000 adults, 2020) for the licence; yearly strain updates on immunogenicity data. The FDA-requested placebo trial in healthy adults aged 50-64 (NCT07300839) closed enrolment on 6 Mar 2026 with 5,240 people against a target of about 25,000-30,000 and was stopped for slow enrolment, not safety (Reuters, 1 Apr 2026).",
+     "efficacy": "Real-world protection against severe disease from yearly updated vaccines; the FDA's 2025 review limited the licence to high-risk people because the data for healthy younger adults leaned on observational studies (secondary summary).",
+     "safety": "EU label warns of myocarditis and pericarditis, mainly in males aged 12-24.",
+     "evidenceGaps": "BioNTech does not split its COVID-19 revenue into the gross-profit share, its own German and Turkish sales and sales to partners; the reporting lag is not stated in the 2025-26 filings; Pfizer's sales are not split between government and private buyers; net prices and US doses by maker are not published; no COVID-specific guidance or consensus exists for 2027 or later."
+    },
+    "nextCatalyst": "First US vaccine advisory committee meeting since the court stay (24-26 Feb 2027); 2027-28 strain selection (May-Aug 2027); end of the insurers' coverage pledge (end-2027).",
+    "competition": "Moderna (Spikevax and mNEXSPIKE; US retail share 42% in October 2025; long-term supply deals in the UK, Canada and Australia; international COVID sales up in 2026), Moderna's flu-COVID combination (EU and Canada), Novavax/Sanofi (Nuvaxovid, a combination in Phase 3), HIPRA in an EU framework; Japan's national programme uses five vaccines.",
+    "categoryId": null,
+    "categoryName": "COVID-19 vaccines",
+    "risks": [
+     "US uptake falls further without a committee recommendation once the insurers' voluntary pledge ends in 2027",
+     "Combination flu-COVID vaccines from Moderna and Sanofi win tenders while the Pfizer-BioNTech combination is stalled",
+     "European governments buy fewer doses for older age bands only after the EU contract deliveries end in 2026",
+     "Patent suits (Moderna, Arbutus/Genevant, GSK and others) lead to royalties or damages; no provision is booked",
+     "Pfizer, which books most sales and may end the agreement on a year's notice, shifts effort elsewhere"
+    ],
+    "sources": [
+     {
+      "name": "Pfizer Q3 2026 earnings release (8-K exhibit 99)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm"
+     },
+     {
+      "name": "Pfizer Q2 2026 earnings release (8-K exhibit 99)",
+      "date": "2026.08.04",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000094/pfe-6282026xex99.htm"
+     },
+     {
+      "name": "Pfizer Q1 2026 earnings release (8-K exhibit 99)",
+      "date": "2026.05.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000053/pfe-3292026xex99.htm"
+     },
+     {
+      "name": "Pfizer Q4 and full-year 2025 earnings release (8-K exhibit 99)",
+      "date": "2026.02.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000005/pfe-12312025xex99.htm"
+     },
+     {
+      "name": "Pfizer 2027 guidance release (8-K exhibit 99)",
+      "date": "2026.12.15",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm"
+     },
+     {
+      "name": "BioNTech quarterly report for the three and nine months to 30 Sep 2026 (6-K exhibit 99.1)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000081/bntxq32026ex991quarterlyre.htm"
+     },
+     {
+      "name": "BioNTech annual report on Form 20-F for 2025",
+      "date": "2026.03.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000017/bntx-20251231.htm"
+     },
+     {
+      "name": "CDC National Immunization Survey, adult COVID-19 vaccination coverage by season (dataset ksfb-ug5d, data to 31 Oct 2026)",
+      "date": "2026.11.20",
+      "url": "https://data.cdc.gov/resource/ksfb-ug5d.json"
+     },
+     {
+      "name": "BioNTech 6-K on FDA approval of the 2026-2027 XFG-adapted vaccine",
+      "date": "2026.08.27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000059/a991bntx_covid-19xfgvarian.htm"
+     },
+     {
+      "name": "BioNTech 6-K on European Commission approval of the XFG-adapted vaccine",
+      "date": "2026.07.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000047/a991covid-19xfgvariantecap.htm"
+     },
+     {
+      "name": "KBV practice news: G-BA raises the age for COVID-19 boosters in healthy people to 75",
+      "date": "2026.09.03",
+      "url": "https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/09-03/g-ba-aendert-schutzimpfungsrichtlinie-covid-19-impfung-fuer-gesunde-kuenftig-erst-ab-75-jahren"
+     },
+     {
+      "name": "UK government: JCVI statement on COVID-19 vaccination in autumn 2027",
+      "date": "2026.07.16",
+      "url": "https://www.gov.uk/government/publications/covid-19-vaccination-in-autumn-2027-jcvi-advice/jcvi-statement-on-covid-19-vaccination-in-autumn-2027"
+     },
+     {
+      "name": "Managed Healthcare Executive: vaccine coverage FAQ (secondary)",
+      "date": "2026.12.09",
+      "url": "https://www.managedhealthcareexecutive.com/view/faq-vaccine-coverage-is-in-flux-this-flu-season-here-s-what-plans-should-know"
+     },
+     {
+      "name": "Reuters via CTV/CP24: Pfizer and BioNTech halt US COVID vaccine study (secondary)",
+      "date": "2026.04.01",
+      "url": "https://www.cp24.com/news/world/2026/04/01/pfizer-biontech-halt-us-covid-vaccine-study-after-recruitment-struggles-reuters/"
+     },
+     {
+      "name": "Moderna Q3 2026 results release, BioSpace copy (secondary)",
+      "date": "2026.11.06",
+      "url": "https://biospace.com/press-releases/moderna-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+     },
+     {
+      "name": "BioNTech 6-K on the CureVac and GSK settlement agreements",
+      "date": "2025.08.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000119312525177415/d74857d6k.htm"
+     },
+     {
+      "name": "BioNTech 6-K on the University of Pennsylvania agreements",
+      "date": "2025.04.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698525000017/form6-kpennagreements2apr2.htm"
+     },
+     {
+      "name": "BioNTech 6-K on the amended European Commission supply agreement",
+      "date": "2023.05.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698523000036/ex99_1covideuropeancommiss.htm"
+     },
+     {
+      "name": "CDC vaccine price list of 1 Jul 2025 (archived)",
+      "date": "2025.07.01",
+      "url": "https://archive.cdc.gov/www_cdc_gov/vaccines/programs/vfc/awardees/vaccine-management/price-list/2025/2025-07-01_1753383582.html"
+     }
+    ]
+   },
+   {
+    "id": "pumitamig-1l-nsclc",
+    "drug": "pumitamig",
+    "brand": "",
+    "codes": "BNT327, PM8002, BMS986545",
+    "indication": "First-line metastatic non-small cell lung cancer without actionable alterations: with chemotherapy at any PD-L1 level (ROSETTA Lung-02) and alone in PD-L1 50% or more (ROSETTA Lung-202)",
+    "modality": "bispecific antibody",
+    "target": "PD-L1 and VEGF-A",
+    "mechanism": "Bispecific antibody that blocks PD-L1 and binds VEGF-A, combining checkpoint blockade with anti-angiogenesis in one molecule.",
+    "stage": "Phase 3",
+    "stageDetail": "Phase 3. ROSETTA Lung-02 (NCT06712316, sponsor BioNTech): Phase 2/3 master protocol, open-label (the registry lists no masking; the endpoint is read by blinded central review); Phase 3 part compares pumitamig 1,500 mg every three weeks with chemotherapy against pembrolizumab with chemotherapy in 1,580 patients; the only Phase 3 primary endpoint is progression-free survival by blinded central review, survival is secondary (a secondary report says the endpoint was narrowed after talks with the FDA; the registry confirms progression-free survival alone); started 7 Jan 2025; primary completion January 2029. ROSETTA Lung-202 (NCT07361510, sponsor Bristol Myers Squibb): pumitamig alone against pembrolizumab in PD-L1 50% or more, 750 patients, progression-free survival and survival both primary, primary completion 14 Oct 2031. The releases describe all seven pivotal trials as pumitamig with chemotherapy; the registry lists Lung-202 and Lung-201 as pumitamig alone, and I follow the registry.",
+    "designations": "FDA Orphan Drug designation in small cell lung cancer (2025); no Breakthrough or Fast Track designation found.",
+    "rights": "Owned by BioNTech (acquired with Biotheus, completed in early 2025); co-developed and co-commercialised with Bristol Myers Squibb under the agreement of 2 Jun 2025: global profits and losses and most development costs shared equally, commercial roles set market by market by a joint committee, Bristol Myers Squibb responsible for commercial supply after technology transfer and free to end the agreement for convenience. $1.5B upfront and $500M of anniversary payments received; $1.5B more due through 2028; up to $7.6B of milestones. Greater China rights came with Biotheus; the files do not say how China profits are split and no China value is counted.",
+    "econ": {
+     "type": "profit_share",
+     "netMarginPct": 27,
+     "note": "BioNTech's half of an owned margin, less what it owes others. My estimate of the owned pre-tax margin at maturity for a PD-(L)1 x VEGF antibody sold by a large partner across the US, Europe and Japan: about 55% (cost of goods under 10% for an antibody, selling and market access about 25%, rebates and the lower ex-US prices inside the net price). Bristol Myers Squibb books the sales and the two share profit equally in every region, so BioNTech's share is 27.5%; no royalty to a licensor was found (Biotheus was bought outright; its contingent consideration is counted in other assets), and I round down to 27% for the supply BioNTech may still provide at cost. The tracker's ivonescimab line in the Summit record uses 43% for a company that owns its rights outside China and pays Akeso; Genmab's epcoritamab profit share uses 25%. 8 points more or less on all pumitamig lines moves the value by about $1.34 a share ($82.91 or $80.23)."
+    },
+    "peakSalesUSDm": 1900,
+    "peakSalesBasis": "My estimate, from the bottom up; end-market sales if approved, before probability. United States: about 55,000 people a year (range 50,000 to 60,000) start a first-line drug treatment for advanced non-small cell lung cancer with no driver mutation that puts a targeted drug first (second check's estimate; no named count was found: about 176,600 non-small cell cases, from the American Cancer Society's 229,410 lung cancers in 2026; about 110,000 reach advanced disease at diagnosis or on relapse; 60% to 65% get a first-line drug treatment; about three-quarters have no such mutation. Keytruda's 2025 sales of $31.7B point to a similar or lower number if three-fifths were sold in the US and a quarter of that in advanced lung cancer, both assumed). The tracker's Summit record uses 125,000 and says itself that the count may be high; it is not used here. I assume PD-(L)1 x VEGF drugs reach about half of first-line use by the mid-2030s if the class shows a survival gain, and pumitamig, the second or third entrant (ivonescimab about two years ahead with a Phase 3 win against the same comparator; Pfizer's drug a month behind Lung-02), wins about a quarter of the class = 12% of patients = about 6,600 patients x about $150,000 net a year of treatment (Keytruda Qlex lists at $12,517 every three weeks, about $217,000 a year; median time on first-line treatment is under a year; the Summit record uses $160,000) = $0.99B. Europe, Japan and other markets outside China: about 130,000 treated (second check's estimate; the Summit record uses 170,000) x 10% x $70,000 = $0.91B. Total about $1.90B, so $1,900M (range $0.7B to $3.8B). The PD-L1-high patients of Lung-202 are inside the same count and are not counted again. Against the evidence: the tracker's ivonescimab line is $8,000M as first entrant in first-line lung cancer (US 125,000 x 27% x $160,000 plus ex-US 170,000 x 21% x $72,000); mine is under a quarter of that, partly because later entrants in the PD-(L)1 class sold a fraction of the leader (Opdivo, first PD-1 to launch but second in first-line lung cancer, $10.05B in 2025 against Keytruda's $31.7B; Imfinzi $6.06B; Libtayo, a late entrant, $1.5B across all uses) and partly because the patient count here is lower than in the Summit record, which this check did not change. The only published figure, a Visible Alpha consensus of late 2025 (secondary), put pumitamig's peak at $4.5B (BioNTech's analysts) to $5.2B (Bristol Myers Squibb's) for all uses, scope unclear and before the 2026 data; my four pumitamig lines total $5.25B, about the top of that published range. Half this peak gives $79.30 a share across all four lines halved.",
+    "currentAnnualSalesUSDm": null,
+    "launchYear": 2031.5,
+    "yearsToPeak": 6,
+    "loeYear": 2042.5,
+    "loeBasis": "Pumitamig filings on the antibody's structure would run 'into the early 2040s' if issued; no issued patent or expiry by country is given (2025 Form 20-F). US biologic exclusivity runs 12 years from approval: from my first approval in mid-2030 (small cell lung cancer) that is mid-2042, so 2042.5 for every pumitamig line, as all share one product. Medicare price setting starts 13 years after approval (2043.5), after the end of the line. Two years shorter on all pumitamig lines gives $81.03 a share.",
+    "remainingDevCostUSDm": 250,
+    "milestonesUSDm": 300,
+    "pos": {
+     "nextCatalystPct": 50,
+     "approvalPct": 38,
+     "baseRatePct": 48,
+     "rationale": "Base rate from Phase 3 is about 60% in the tracker's rules; the tracker's cancer records late in development (Summit, BCAX, CELC) set the base at about 48%, which I use. Up: the class has a global Phase 3 win against the same comparator (HARMONi-3 squamous, progression-free hazard ratio 0.70, 30 Nov 2026) and survival gains in China (HARMONi-6 hazard ratio 0.66 against tislelizumab with chemotherapy; HARMONi-2 0.73 against pembrolizumab); pumitamig's Phase 2 response rates are 57% to 68% with chemotherapy (40 patients); 1,580 patients and a partner that runs Lung-202. Down: no randomised pumitamig result; Lung-02 is open-label; the FDA's November 2026 letter on ivonescimab said a progression-free gain without a significant survival gain does not support approval, and Lung-02's only Phase 3 primary endpoint is progression-free survival (survival is secondary, with power from the trial's size), while Lung-202's survival endpoint is co-primary but late (October 2031); the class carries more serious side effects (HARMONi-3: serious treatment-related events 30.6% against 23.1%, treatment-related deaths 5.1% against 4.1%). Result 38%, ten points under the cancer base and 22 under the Summit record's 60% for ivonescimab, which already has a Phase 3 win. Next catalyst: the Lung-02 progression-free readout (about early 2029), 50%; a win with no adverse survival trend would lift approval toward 80%. Launch: primary completion January 2029 on progression-free survival; after the FDA's letter I time the US launch on mature survival, about 18 months later (mid-2030), then filing in late 2030 and a standard review, so mid-2031; nothing has been agreed with the regulator that I found. Ten points more or less on every pumitamig line: $82.97 or $80.16; every pumitamig launch a year later: $80.98. Development cost: (1,580 + 750 patients) x $110,000 (BioNTech's half of the cost of a patient) = about $256M, rounded to $250M; it includes the filings. Milestones: a modest $300M of the up to $7.6B (my estimate; deals of this size put most milestones on sales thresholds), half at launch and half at peak in the engine. Each $1B earned adds about $0.58 a share ($82.15 with $1B more on this line); none at all gives $81.25."
+    },
+    "clinical": {
+     "keyTrial": "ROSETTA Lung-02 (NCT06712316) and ROSETTA Lung-202 (NCT07361510).",
+     "efficacy": "ROSETTA Lung-02 Phase 2 (ASCO 2026, data cut 13 Apr 2026, 40 response-evaluable patients, 9.0 months' median follow-up): confirmed response 57.1% non-squamous and 68.4% squamous (63.6% and 72.7% at 1,400 mg); by PD-L1: 47.6% below 1%, 77.8% at 1-49%, 100% at 50% or more (small numbers); disease control 100%. No progression-free or survival data. Second-line with docetaxel (ROSETTA Lung-107, ESMO 2026): response 36.7% (30 patients), median progression-free survival 6.9 months (50 patients) against about 3.6-3.9 months usually seen with docetaxel alone.",
+     "safety": "Across Phase 2: grade 3 or worse treatment-related events 48.8% with chemotherapy in first-line lung cancer (pumitamig-related 23.3%), 18.0% with docetaxel in second-line lung cancer, 17 of 40 in triple-negative breast cancer; bleeding 20.9% in Lung-02 Phase 2 (one grade 3), 16.0% in Lung-107 (all grade 1-2); no pumitamig-related deaths reported in Lung-107 or the breast trial. More than 4,000 patients treated by 25 Oct 2026.",
+     "evidenceGaps": "No randomised pumitamig result of any size; first-line lung cancer data are from 40 evaluable patients at 9 months' follow-up with no progression-free or survival figures; whether the FDA has told the companies that progression-free survival can support approval is not known (no statement found after the ivonescimab letter); the split of China economics with Bristol Myers Squibb and the trial cost by programme (the company does not track research cost by drug) are not disclosed; no BioNTech or Bristol Myers Squibb peak-sales figure exists. For this line: whether the FDA will accept Lung-02's progression-free endpoint after the ivonescimab letter."
+    },
+    "nextCatalyst": "ROSETTA Lung-02 progression-free readout (primary completion January 2029); before that, rival readouts: HARMONi-7 (April 2028) and the HARMONi-3 non-squamous cohort.",
+    "competition": "Ivonescimab (Akeso; Summit outside China): HARMONi-3 squamous cohort beat pembrolizumab with chemotherapy on progression-free survival (hazard ratio 0.70, 603 patients, 30 Nov 2026; survival a favourable trend at interim), HARMONi-7 (PD-L1-high, alone against pembrolizumab) completes April 2028; the FDA refused approval in EGFR-mutant disease on 13-15 Nov 2026 because survival was not significantly better (hazard ratio 0.79, p=0.057). Pfizer's PF-08634404 (from 3SBio) is in Phase 3 against pembrolizumab with chemotherapy in first-line lung cancer (1,410 patients, primary completion February 2029) and in small cell, colorectal, gastric, endometrial and bladder cancer. Merck (MK-2010, from LaNova) and AbbVie (RC148, from RemeGen) are earlier. The class sits against pembrolizumab ($31.7B in 2025), nivolumab ($10.05B), durvalumab ($6.06B) and atezolizumab (CHF 3.56B).",
+    "categoryId": null,
+    "categoryName": "PD-(L)1 x VEGF bispecific antibodies",
+    "risks": [
+     "The FDA asks for a survival gain that Lung-02 was not designed to show as a primary endpoint",
+     "Ivonescimab reaches first-line lung cancer about two years earlier and Pfizer's drug at the same time, leaving a small share for a later entrant",
+     "Class toxicity (bleeding, more serious side effects and treatment-related deaths in HARMONi-3) limits use in older patients",
+     "Bristol Myers Squibb ends the agreement or shifts priority to its own PD-(L)1 x VEGF combinations",
+     "Keytruda's patents expire from 2028 and cheaper copies reset the price of the comparator"
+    ],
+    "sources": [
+     {
+      "name": "BioNTech release: ROSETTA Lung-02 Phase 2 data at ASCO 2026 (6-K)",
+      "date": "2026.05.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000039/a99120260530_bntxascoxpumi.htm"
+     },
+     {
+      "name": "BioNTech release: ROSETTA Lung-107 data at ESMO 2026 (6-K)",
+      "date": "2026.10.25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000076/a991esmo_rosettalung107data.htm"
+     },
+     {
+      "name": "BioNTech and Bristol Myers Squibb release: global Phase 2 TNBC data at SABCS 2025",
+      "date": "2025.12.09",
+      "url": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2025/12/biontech-and-bristol-myers-squibb-present-first-global-phase-2.html"
+     },
+     {
+      "name": "BioNTech release on global Phase 2 SCLC data at WCLC 2025 (StockTitan copy; secondary host)",
+      "date": "2025.09.08",
+      "url": "https://www.stocktitan.net/news/BNTX/first-disclosure-of-global-interim-phase-2-data-for-bio-n-tech-and-j55gyp8sqblg.html"
+     },
+     {
+      "name": "BioNTech release: ROSETTA Breast-01 collaboration with Gilead (6-K)",
+      "date": "2026.10.22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000072/a991261022_bntxrosettabrea.htm"
+     },
+     {
+      "name": "BioNTech and Bristol Myers Squibb collaboration release (6-K)",
+      "date": "2025.06.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698525000039/a991250602_bntxxbmsxprxcol.htm"
+     },
+     {
+      "name": "Bristol-Myers Squibb Form 10-Q for the quarter to 30 Sep 2026",
+      "date": "2026.10.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
+     },
+     {
+      "name": "BioNTech annual report on Form 20-F for 2025",
+      "date": "2026.03.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000017/bntx-20251231.htm"
+     },
+     {
+      "name": "BioNTech Q3 2026 results press release (6-K exhibit 99.1)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000080/a99120261103_bntxq32026pre.htm"
+     },
+     {
+      "name": "BioNTech Q4 and full-year 2025 results presentation (6-K exhibit 99.2)",
+      "date": "2026.03.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000016/ex992bntx4qfy2025present.htm"
+     },
+     {
+      "name": "OncLive: FDA complete response letter for ivonescimab (secondary)",
+      "date": "2026.11.16",
+      "url": "https://www.onclive.com/view/fda-issues-crl-to-ivonescimab-plus-chemo-for-locally-advanced-or-metastatic-nsclc"
+     },
+     {
+      "name": "OncLive: ivonescimab plus chemotherapy meets PFS in first-line squamous NSCLC, HARMONi-3 (secondary)",
+      "date": "2026.11.30",
+      "url": "https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07222566 (Pfizer PF-08634404, first-line NSCLC), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT07222566"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06767514 (HARMONi-7, ivonescimab), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT06767514"
+     },
+     {
+      "name": "American Cancer Society: key statistics for lung cancer",
+      "date": "2026.01.13",
+      "url": "https://www.cancer.org/cancer/types/lung-cancer/about/key-statistics.html"
+     },
+     {
+      "name": "Merck: Keytruda Qlex cost page (list price, current as of September 2026)",
+      "date": "2026.09.30",
+      "url": "https://www.keytruda.com/qlex/cost/"
+     },
+     {
+      "name": "S&P Global Market Intelligence: BNT327 consensus (Visible Alpha; secondary, figures from a search summary)",
+      "date": "2025.09.30",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/09/bnt327-poised-for-blockbuster-sales-on-strong-sclc-trial-results"
+     },
+     {
+      "name": "BioCentury: AbbVie licenses a PD-1 x VEGF bispecific from RemeGen",
+      "date": "2026.01.13",
+      "url": "https://www.biocentury.com/article/658044/abbvie-looks-to-adc-combinations-for-newly-licensed-pd-1-x-vegf-from-remegen"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06712316 (ROSETTA Lung-02), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT06712316"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07361510 (ROSETTA Lung-202), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT07361510"
+     }
+    ]
+   },
+   {
+    "id": "pumitamig-1l-es-sclc",
+    "drug": "pumitamig",
+    "brand": "",
+    "codes": "BNT327, PM8002, BMS986545",
+    "indication": "First-line extensive-stage small cell lung cancer, with carboplatin and etoposide",
+    "modality": "bispecific antibody",
+    "target": "PD-L1 and VEGF-A",
+    "mechanism": "Bispecific antibody that blocks PD-L1 and binds VEGF-A, combining checkpoint blockade with anti-angiogenesis in one molecule.",
+    "stage": "Phase 3",
+    "stageDetail": "Phase 3. ROSETTA Lung-01 (NCT06712355, sponsor BioNTech): double-blind, pumitamig with carboplatin and etoposide against atezolizumab with chemotherapy, 621 patients, survival primary (follow-up up to about 46 months); started 3 Feb 2025; primary completion April 2029 (the company's March 2026 deck said 2028). China-only Phase 3 in second-line small cell lung cancer (NCT06616532, 404 patients) completes May 2027; no China value is counted.",
+    "designations": "FDA Orphan Drug designation in small cell lung cancer (2025); no Breakthrough or Fast Track designation found.",
+    "rights": "Owned by BioNTech (acquired with Biotheus, completed in early 2025); co-developed and co-commercialised with Bristol Myers Squibb under the agreement of 2 Jun 2025: global profits and losses and most development costs shared equally, commercial roles set market by market by a joint committee, Bristol Myers Squibb responsible for commercial supply after technology transfer and free to end the agreement for convenience. $1.5B upfront and $500M of anniversary payments received; $1.5B more due through 2028; up to $7.6B of milestones. Greater China rights came with Biotheus; the files do not say how China profits are split and no China value is counted.",
+    "econ": {
+     "type": "profit_share",
+     "netMarginPct": 27,
+     "note": "BioNTech's half of an owned margin, less what it owes others. My estimate of the owned pre-tax margin at maturity for a PD-(L)1 x VEGF antibody sold by a large partner across the US, Europe and Japan: about 55% (cost of goods under 10% for an antibody, selling and market access about 25%, rebates and the lower ex-US prices inside the net price). Bristol Myers Squibb books the sales and the two share profit equally in every region, so BioNTech's share is 27.5%; no royalty to a licensor was found (Biotheus was bought outright; its contingent consideration is counted in other assets), and I round down to 27% for the supply BioNTech may still provide at cost. The tracker's ivonescimab line in the Summit record uses 43% for a company that owns its rights outside China and pays Akeso; Genmab's epcoritamab profit share uses 25%. 8 points more or less on all pumitamig lines moves the value by about $1.34 a share ($82.91 or $80.23)."
+    },
+    "peakSalesUSDm": 1000,
+    "peakSalesBasis": "My estimate, from the bottom up. United States: 229,410 lung cancers in 2026 x about 13% small cell = about 29,800; about 70% extensive stage and about 80% of those treated first-line (my estimates) = about 16,700 a year. Pumitamig is the first of its class in this setting (Pfizer's Phase 2/3 completes June 2030; no global ivonescimab trial found) but the standard is moving: tarlatamab added to durvalumab maintenance cut the risk of death by 58% (DeLLphi-305). I take 30% of patients = 5,000 x about $120,000 (median progression-free survival 6.8 months in Phase 2, treatment continued as maintenance) = $600M. Europe and Japan: about 319,000 (EU) plus 137,000 (Japan) lung cancers x 13% x 70% x 80% = about 33,200 x 25% x $55,000 = $457M. Total about $1.06B, rounded to $1,000M. Against the evidence: Imdelltra, a later-line small cell drug launched in May 2024, sold $406M in the third quarter of 2026, about $1.6B a year; the Visible Alpha consensus of late 2025 (secondary) had BioNTech's risk-adjusted small cell sales at $1.1B by 2038 at a 60% probability, so about $1.8B before risk if that is BioNTech's end-market figure, which is not clear. Mine is lower because the first-line standard is changing and the class must show survival.",
+    "currentAnnualSalesUSDm": null,
+    "launchYear": 2030.5,
+    "yearsToPeak": 5,
+    "loeYear": 2042.5,
+    "loeBasis": "Pumitamig filings on the antibody's structure would run 'into the early 2040s' if issued; no issued patent or expiry by country is given (2025 Form 20-F). US biologic exclusivity runs 12 years from approval: from my first approval in mid-2030 (small cell lung cancer) that is mid-2042, so 2042.5 for every pumitamig line, as all share one product. Medicare price setting starts 13 years after approval (2043.5), after the end of the line. Two years shorter on all pumitamig lines gives $81.03 a share.",
+    "remainingDevCostUSDm": 70,
+    "milestonesUSDm": 200,
+    "pos": {
+     "nextCatalystPct": 44,
+     "approvalPct": 40,
+     "baseRatePct": 48,
+     "rationale": "Base rate about 48% for a cancer drug in Phase 3, as in the tracker's Summit, BCAX and CELC records (the rules' general Phase 3 figure is about 60%). Up: the trial is built for the regulator, with survival as the primary endpoint in a double-blind design; randomised Phase 2 response 76.3% with median progression-free survival 6.8 months (38 evaluable patients), and a China study with median survival of 16.8 months; orphan designation. Down: blocking VEGF has no approved role in small cell lung cancer (my understanding; not in the fact files); progression-free survival of under seven months in Phase 2 is modest; the control arm may look dated if tarlatamab maintenance moves into first-line practice before 2029. Result 40%. Next catalyst: the Lung-01 survival readout (about mid-2029), 44%; a positive survival result in this design would lift approval to about 90%. Launch: readout mid-2029, filing late 2029, review shortened by priority review (the company bought a voucher on 8 Dec 2026 for an unnamed late-stage cancer filing), approval and launch mid-2030; nothing agreed with the regulator found. Visible Alpha's analysts used 60% (secondary, before the FDA's ivonescimab letter). Development cost: 621 patients x $110,000 (BioNTech's half of the cost of a patient) = about $68M, rounded to $70M. Milestones: $200M of the up to $7.6B (my estimate) on the first approval."
+    },
+    "clinical": {
+     "keyTrial": "ROSETTA Lung-01 (NCT06712355).",
+     "efficacy": "Global randomised Phase 2 (NCT06449209, WCLC 2025): confirmed response 76.3% (85.0% at 20 mg/kg, 66.7% at 30 mg/kg; 38 evaluable), disease control 100%, median progression-free survival 6.8 months, survival immature; China first-line study: response 85.4%, median survival 16.8 months (secondary). With BNT324 at WCLC 2026: response 92.3% first-line (secondary, line assignment being checked).",
+     "safety": "Across Phase 2: grade 3 or worse treatment-related events 48.8% with chemotherapy in first-line lung cancer (pumitamig-related 23.3%), 18.0% with docetaxel in second-line lung cancer, 17 of 40 in triple-negative breast cancer; bleeding 20.9% in Lung-02 Phase 2 (one grade 3), 16.0% in Lung-107 (all grade 1-2); no pumitamig-related deaths reported in Lung-107 or the breast trial. More than 4,000 patients treated by 25 Oct 2026.",
+     "evidenceGaps": "No randomised pumitamig result of any size; first-line lung cancer data are from 40 evaluable patients at 9 months' follow-up with no progression-free or survival figures; whether the FDA has told the companies that progression-free survival can support approval is not known (no statement found after the ivonescimab letter); the split of China economics with Bristol Myers Squibb and the trial cost by programme (the company does not track research cost by drug) are not disclosed; no BioNTech or Bristol Myers Squibb peak-sales figure exists. For this line: survival from the global Phase 2 is not reported."
+    },
+    "nextCatalyst": "ROSETTA Lung-01 survival readout (primary completion April 2029).",
+    "competition": "Ivonescimab (Akeso; Summit outside China): HARMONi-3 squamous cohort beat pembrolizumab with chemotherapy on progression-free survival (hazard ratio 0.70, 603 patients, 30 Nov 2026; survival a favourable trend at interim), HARMONi-7 (PD-L1-high, alone against pembrolizumab) completes April 2028; the FDA refused approval in EGFR-mutant disease on 13-15 Nov 2026 because survival was not significantly better (hazard ratio 0.79, p=0.057). Pfizer's PF-08634404 (from 3SBio) is in Phase 3 against pembrolizumab with chemotherapy in first-line lung cancer (1,410 patients, primary completion February 2029) and in small cell, colorectal, gastric, endometrial and bladder cancer. Merck (MK-2010, from LaNova) and AbbVie (RC148, from RemeGen) are earlier. The class sits against pembrolizumab ($31.7B in 2025), nivolumab ($10.05B), durvalumab ($6.06B) and atezolizumab (CHF 3.56B).",
+    "categoryId": null,
+    "categoryName": "PD-(L)1 x VEGF bispecific antibodies",
+    "risks": [
+     "Survival gain over atezolizumab with chemotherapy too small",
+     "Tarlatamab with durvalumab maintenance becomes the first-line standard and changes the comparator",
+     "Pfizer's PF-08634404 small cell trial (with tarlatamab and atezolizumab arms) completes in 2030 and competes for the same patients",
+     "Bristol Myers Squibb ends the agreement"
+    ],
+    "sources": [
+     {
+      "name": "BioNTech release: ROSETTA Lung-02 Phase 2 data at ASCO 2026 (6-K)",
+      "date": "2026.05.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000039/a99120260530_bntxascoxpumi.htm"
+     },
+     {
+      "name": "BioNTech release: ROSETTA Lung-107 data at ESMO 2026 (6-K)",
+      "date": "2026.10.25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000076/a991esmo_rosettalung107data.htm"
+     },
+     {
+      "name": "BioNTech and Bristol Myers Squibb release: global Phase 2 TNBC data at SABCS 2025",
+      "date": "2025.12.09",
+      "url": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2025/12/biontech-and-bristol-myers-squibb-present-first-global-phase-2.html"
+     },
+     {
+      "name": "BioNTech release on global Phase 2 SCLC data at WCLC 2025 (StockTitan copy; secondary host)",
+      "date": "2025.09.08",
+      "url": "https://www.stocktitan.net/news/BNTX/first-disclosure-of-global-interim-phase-2-data-for-bio-n-tech-and-j55gyp8sqblg.html"
+     },
+     {
+      "name": "BioNTech release: ROSETTA Breast-01 collaboration with Gilead (6-K)",
+      "date": "2026.10.22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000072/a991261022_bntxrosettabrea.htm"
+     },
+     {
+      "name": "BioNTech and Bristol Myers Squibb collaboration release (6-K)",
+      "date": "2025.06.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698525000039/a991250602_bntxxbmsxprxcol.htm"
+     },
+     {
+      "name": "Bristol-Myers Squibb Form 10-Q for the quarter to 30 Sep 2026",
+      "date": "2026.10.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
+     },
+     {
+      "name": "BioNTech annual report on Form 20-F for 2025",
+      "date": "2026.03.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000017/bntx-20251231.htm"
+     },
+     {
+      "name": "BioNTech Q3 2026 results press release (6-K exhibit 99.1)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000080/a99120261103_bntxq32026pre.htm"
+     },
+     {
+      "name": "BioNTech Q4 and full-year 2025 results presentation (6-K exhibit 99.2)",
+      "date": "2026.03.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000016/ex992bntx4qfy2025present.htm"
+     },
+     {
+      "name": "OncLive: FDA complete response letter for ivonescimab (secondary)",
+      "date": "2026.11.16",
+      "url": "https://www.onclive.com/view/fda-issues-crl-to-ivonescimab-plus-chemo-for-locally-advanced-or-metastatic-nsclc"
+     },
+     {
+      "name": "OncLive: ivonescimab plus chemotherapy meets PFS in first-line squamous NSCLC, HARMONi-3 (secondary)",
+      "date": "2026.11.30",
+      "url": "https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07222566 (Pfizer PF-08634404, first-line NSCLC), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT07222566"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06767514 (HARMONi-7, ivonescimab), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT06767514"
+     },
+     {
+      "name": "American Cancer Society: key statistics for lung cancer",
+      "date": "2026.01.13",
+      "url": "https://www.cancer.org/cancer/types/lung-cancer/about/key-statistics.html"
+     },
+     {
+      "name": "Merck: Keytruda Qlex cost page (list price, current as of September 2026)",
+      "date": "2026.09.30",
+      "url": "https://www.keytruda.com/qlex/cost/"
+     },
+     {
+      "name": "S&P Global Market Intelligence: BNT327 consensus (Visible Alpha; secondary, figures from a search summary)",
+      "date": "2025.09.30",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/09/bnt327-poised-for-blockbuster-sales-on-strong-sclc-trial-results"
+     },
+     {
+      "name": "BioCentury: AbbVie licenses a PD-1 x VEGF bispecific from RemeGen",
+      "date": "2026.01.13",
+      "url": "https://www.biocentury.com/article/658044/abbvie-looks-to-adc-combinations-for-newly-licensed-pd-1-x-vegf-from-remegen"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06712355 (ROSETTA Lung-01), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT06712355"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06616532 (China Phase 3, second-line SCLC), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT06616532"
+     },
+     {
+      "name": "Amgen Q3 2026 results release",
+      "date": "2026.11.03",
+      "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+     }
+    ]
+   },
+   {
+    "id": "pumitamig-1l-tnbc",
+    "drug": "pumitamig",
+    "brand": "",
+    "codes": "BNT327, PM8002, BMS986545",
+    "indication": "First-line PD-L1-negative (CPS below 10) metastatic triple-negative breast cancer, with chemotherapy",
+    "modality": "bispecific antibody",
+    "target": "PD-L1 and VEGF-A",
+    "mechanism": "Bispecific antibody that blocks PD-L1 and binds VEGF-A, combining checkpoint blockade with anti-angiogenesis in one molecule.",
+    "stage": "Phase 3",
+    "stageDetail": "Phase 3. ROSETTA Breast-01 (NCT07173751, sponsor BioNTech): double-blind, pumitamig with chemotherapy against placebo with chemotherapy, 558 patients, progression-free survival and survival both primary, started 30 Oct 2025, primary completion December 2029. The Q3 2026 release describes an amendment to pair pumitamig with Gilead's sacituzumab govitecan, pending regulatory approval; the registry still lists chemotherapy. China-only Phase 3 (NCT06419621, 392 patients, with nab-paclitaxel, primary completion July 2027; interim guided for 2026, not reported).",
+    "designations": "FDA Orphan Drug designation in small cell lung cancer (2025); no Breakthrough or Fast Track designation found.",
+    "rights": "Owned by BioNTech (acquired with Biotheus, completed in early 2025); co-developed and co-commercialised with Bristol Myers Squibb under the agreement of 2 Jun 2025: global profits and losses and most development costs shared equally, commercial roles set market by market by a joint committee, Bristol Myers Squibb responsible for commercial supply after technology transfer and free to end the agreement for convenience. $1.5B upfront and $500M of anniversary payments received; $1.5B more due through 2028; up to $7.6B of milestones. Greater China rights came with Biotheus; the files do not say how China profits are split and no China value is counted.",
+    "econ": {
+     "type": "profit_share",
+     "netMarginPct": 27,
+     "note": "BioNTech's half of an owned margin, less what it owes others. My estimate of the owned pre-tax margin at maturity for a PD-(L)1 x VEGF antibody sold by a large partner across the US, Europe and Japan: about 55% (cost of goods under 10% for an antibody, selling and market access about 25%, rebates and the lower ex-US prices inside the net price). Bristol Myers Squibb books the sales and the two share profit equally in every region, so BioNTech's share is 27.5%; no royalty to a licensor was found (Biotheus was bought outright; its contingent consideration is counted in other assets), and I round down to 27% for the supply BioNTech may still provide at cost. The tracker's ivonescimab line in the Summit record uses 43% for a company that owns its rights outside China and pays Akeso; Genmab's epcoritamab profit share uses 25%. 8 points more or less on all pumitamig lines moves the value by about $1.34 a share ($82.91 or $80.23)."
+    },
+    "peakSalesUSDm": 350,
+    "peakSalesBasis": "My estimate, from the bottom up. United States: about 11,000 people a year receive first-line treatment for metastatic triple-negative breast cancer (AstraZeneca, May 2026); about 60% are PD-L1-negative (my estimate) = 6,600; with Datroway now approved in this setting with a survival gain (TROPION-Breast02: hazard ratio 0.79) and Trodelvy in later lines, I give pumitamig 25% = 1,650 patients x about $130,000 = $215M. Europe and Japan: about 8,000 patients x 25% x $60,000 = $120M. Total about $335M, rounded to $350M. No published estimate found.",
+    "currentAnnualSalesUSDm": null,
+    "launchYear": 2031.5,
+    "yearsToPeak": 5,
+    "loeYear": 2042.5,
+    "loeBasis": "Pumitamig filings on the antibody's structure would run 'into the early 2040s' if issued; no issued patent or expiry by country is given (2025 Form 20-F). US biologic exclusivity runs 12 years from approval: from my first approval in mid-2030 (small cell lung cancer) that is mid-2042, so 2042.5 for every pumitamig line, as all share one product. Medicare price setting starts 13 years after approval (2043.5), after the end of the line. Two years shorter on all pumitamig lines gives $81.03 a share.",
+    "remainingDevCostUSDm": 65,
+    "milestonesUSDm": 0,
+    "pos": {
+     "nextCatalystPct": 40,
+     "approvalPct": 35,
+     "baseRatePct": 48,
+     "rationale": "Base rate about 48% for a cancer drug in Phase 3 (tracker practice; the rules' general figure is 60%). Up: Phase 2 cohort 1 confirmed response 61.5% (39 evaluable) with a nine-month progression-free rate of 59.3%; both endpoints primary, so survival is built in. Down: the chemotherapy control looks outdated now that Datroway is approved with a survival gain (May 2026); the design is being changed mid-trial (pending approval); single-arm evidence only; the China Phase 3 interim guided for 2026 has not been reported. Result 35%. Next catalyst: the Breast-01 progression-free readout (about early 2030), 40%. Launch: primary completion December 2029, survival a co-primary so a filing about late 2030 and launch mid-2031. Development cost: 558 patients x $110,000 (BioNTech's half of the cost of a patient) = about $61M, plus the cost of the planned change of design, about $65M. Milestones: none assumed on this line."
+    },
+    "clinical": {
+     "keyTrial": "ROSETTA Breast-01 (NCT07173751).",
+     "efficacy": "Global Phase 2 (NCT06449222, SABCS 2025): cohort 1 confirmed response 61.5% (39 evaluable), unconfirmed 71.8%, disease control 92.3%, nine-month progression-free rate 59.3%; grade 3 or worse treatment-related events 17 of 40 and 13 of 34; no pumitamig-related deaths.",
+     "safety": "Across Phase 2: grade 3 or worse treatment-related events 48.8% with chemotherapy in first-line lung cancer (pumitamig-related 23.3%), 18.0% with docetaxel in second-line lung cancer, 17 of 40 in triple-negative breast cancer; bleeding 20.9% in Lung-02 Phase 2 (one grade 3), 16.0% in Lung-107 (all grade 1-2); no pumitamig-related deaths reported in Lung-107 or the breast trial. More than 4,000 patients treated by 25 Oct 2026.",
+     "evidenceGaps": "No randomised pumitamig result of any size; first-line lung cancer data are from 40 evaluable patients at 9 months' follow-up with no progression-free or survival figures; whether the FDA has told the companies that progression-free survival can support approval is not known (no statement found after the ivonescimab letter); the split of China economics with Bristol Myers Squibb and the trial cost by programme (the company does not track research cost by drug) are not disclosed; no BioNTech or Bristol Myers Squibb peak-sales figure exists. For this line: the design change and its effect on timing are not described."
+    },
+    "nextCatalyst": "ROSETTA Breast-01 progression-free readout (primary completion December 2029); China Phase 3 interim first.",
+    "competition": "Ivonescimab (Akeso; Summit outside China): HARMONi-3 squamous cohort beat pembrolizumab with chemotherapy on progression-free survival (hazard ratio 0.70, 603 patients, 30 Nov 2026; survival a favourable trend at interim), HARMONi-7 (PD-L1-high, alone against pembrolizumab) completes April 2028; the FDA refused approval in EGFR-mutant disease on 13-15 Nov 2026 because survival was not significantly better (hazard ratio 0.79, p=0.057). Pfizer's PF-08634404 (from 3SBio) is in Phase 3 against pembrolizumab with chemotherapy in first-line lung cancer (1,410 patients, primary completion February 2029) and in small cell, colorectal, gastric, endometrial and bladder cancer. Merck (MK-2010, from LaNova) and AbbVie (RC148, from RemeGen) are earlier. The class sits against pembrolizumab ($31.7B in 2025), nivolumab ($10.05B), durvalumab ($6.06B) and atezolizumab (CHF 3.56B).",
+    "categoryId": null,
+    "categoryName": "PD-(L)1 x VEGF bispecific antibodies",
+    "risks": [
+     "Datroway's survival gain makes chemotherapy plus placebo an unacceptable control or a weak commercial comparison",
+     "The change to sacituzumab govitecan delays the trial",
+     "Small market for a PD-L1-negative population with several new drugs"
+    ],
+    "sources": [
+     {
+      "name": "BioNTech release: ROSETTA Lung-02 Phase 2 data at ASCO 2026 (6-K)",
+      "date": "2026.05.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000039/a99120260530_bntxascoxpumi.htm"
+     },
+     {
+      "name": "BioNTech release: ROSETTA Lung-107 data at ESMO 2026 (6-K)",
+      "date": "2026.10.25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000076/a991esmo_rosettalung107data.htm"
+     },
+     {
+      "name": "BioNTech and Bristol Myers Squibb release: global Phase 2 TNBC data at SABCS 2025",
+      "date": "2025.12.09",
+      "url": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2025/12/biontech-and-bristol-myers-squibb-present-first-global-phase-2.html"
+     },
+     {
+      "name": "BioNTech release on global Phase 2 SCLC data at WCLC 2025 (StockTitan copy; secondary host)",
+      "date": "2025.09.08",
+      "url": "https://www.stocktitan.net/news/BNTX/first-disclosure-of-global-interim-phase-2-data-for-bio-n-tech-and-j55gyp8sqblg.html"
+     },
+     {
+      "name": "BioNTech release: ROSETTA Breast-01 collaboration with Gilead (6-K)",
+      "date": "2026.10.22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000072/a991261022_bntxrosettabrea.htm"
+     },
+     {
+      "name": "BioNTech and Bristol Myers Squibb collaboration release (6-K)",
+      "date": "2025.06.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698525000039/a991250602_bntxxbmsxprxcol.htm"
+     },
+     {
+      "name": "Bristol-Myers Squibb Form 10-Q for the quarter to 30 Sep 2026",
+      "date": "2026.10.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
+     },
+     {
+      "name": "BioNTech annual report on Form 20-F for 2025",
+      "date": "2026.03.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000017/bntx-20251231.htm"
+     },
+     {
+      "name": "BioNTech Q3 2026 results press release (6-K exhibit 99.1)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000080/a99120261103_bntxq32026pre.htm"
+     },
+     {
+      "name": "BioNTech Q4 and full-year 2025 results presentation (6-K exhibit 99.2)",
+      "date": "2026.03.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000016/ex992bntx4qfy2025present.htm"
+     },
+     {
+      "name": "OncLive: FDA complete response letter for ivonescimab (secondary)",
+      "date": "2026.11.16",
+      "url": "https://www.onclive.com/view/fda-issues-crl-to-ivonescimab-plus-chemo-for-locally-advanced-or-metastatic-nsclc"
+     },
+     {
+      "name": "OncLive: ivonescimab plus chemotherapy meets PFS in first-line squamous NSCLC, HARMONi-3 (secondary)",
+      "date": "2026.11.30",
+      "url": "https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07222566 (Pfizer PF-08634404, first-line NSCLC), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT07222566"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06767514 (HARMONi-7, ivonescimab), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT06767514"
+     },
+     {
+      "name": "American Cancer Society: key statistics for lung cancer",
+      "date": "2026.01.13",
+      "url": "https://www.cancer.org/cancer/types/lung-cancer/about/key-statistics.html"
+     },
+     {
+      "name": "Merck: Keytruda Qlex cost page (list price, current as of September 2026)",
+      "date": "2026.09.30",
+      "url": "https://www.keytruda.com/qlex/cost/"
+     },
+     {
+      "name": "S&P Global Market Intelligence: BNT327 consensus (Visible Alpha; secondary, figures from a search summary)",
+      "date": "2025.09.30",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/09/bnt327-poised-for-blockbuster-sales-on-strong-sclc-trial-results"
+     },
+     {
+      "name": "BioCentury: AbbVie licenses a PD-1 x VEGF bispecific from RemeGen",
+      "date": "2026.01.13",
+      "url": "https://www.biocentury.com/article/658044/abbvie-looks-to-adc-combinations-for-newly-licensed-pd-1-x-vegf-from-remegen"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07173751 (ROSETTA Breast-01), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT07173751"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06419621 (China Phase 3, first-line TNBC), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT06419621"
+     },
+     {
+      "name": "AstraZeneca: Datroway approved in the US for first-line triple-negative breast cancer",
+      "date": "2026.05.22",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/datroway-approved-in-us-for-1l-triple-negative-bc.html"
+     }
+    ]
+   },
+   {
+    "id": "pumitamig-later-trials",
+    "drug": "pumitamig",
+    "brand": "",
+    "codes": "BNT327, PM8002, BMS986545",
+    "indication": "Later pivotal uses taken together: unresectable stage III non-small cell lung cancer after chemoradiation (ROSETTA Lung-201), first-line microsatellite-stable colorectal cancer (CRC-203) and first-line gastric, junction and oesophageal adenocarcinoma (Gastric-204)",
+    "modality": "bispecific antibody",
+    "target": "PD-L1 and VEGF-A",
+    "mechanism": "Bispecific antibody that blocks PD-L1 and binds VEGF-A, combining checkpoint blockade with anti-angiogenesis in one molecule.",
+    "stage": "Phase 3",
+    "stageDetail": "Phase 3 (two of the three are seamless Phase 2/3 trials). ROSETTA Lung-201 (NCT07361497, sponsor Bristol Myers Squibb): pumitamig alone against durvalumab, 850 patients, progression-free survival primary, survival secondary, primary completion 18 Sep 2030. ROSETTA CRC-203 (NCT07221357, Bristol Myers Squibb): against bevacizumab with chemotherapy, 990 patients, primary completion 2 Feb 2030. ROSETTA Gastric-204 (NCT07221149, Bristol Myers Squibb): against nivolumab with chemotherapy, 690 patients, primary completion 8 Nov 2030. CRC-203 and Gastric-204 are double-blind, and in their Phase 3 parts progression-free survival by blinded central review and survival are both primary endpoints. Gastric-204's Phase 3 part enrols PD-L1-positive patients only (score of 1 or more); CRC-203 leaves out tumours with mismatch-repair deficiency or a BRAF V600E mutation and started on 31 Dec 2025; Gastric-204 started on 13 Mar 2026. Lung-201 is open-label. One line because each is small after its odds.",
+    "designations": "FDA Orphan Drug designation in small cell lung cancer (2025); no Breakthrough or Fast Track designation found.",
+    "rights": "Owned by BioNTech (acquired with Biotheus, completed in early 2025); co-developed and co-commercialised with Bristol Myers Squibb under the agreement of 2 Jun 2025: global profits and losses and most development costs shared equally, commercial roles set market by market by a joint committee, Bristol Myers Squibb responsible for commercial supply after technology transfer and free to end the agreement for convenience. $1.5B upfront and $500M of anniversary payments received; $1.5B more due through 2028; up to $7.6B of milestones. Greater China rights came with Biotheus; the files do not say how China profits are split and no China value is counted.",
+    "econ": {
+     "type": "profit_share",
+     "netMarginPct": 27,
+     "note": "BioNTech's half of an owned margin, less what it owes others. My estimate of the owned pre-tax margin at maturity for a PD-(L)1 x VEGF antibody sold by a large partner across the US, Europe and Japan: about 55% (cost of goods under 10% for an antibody, selling and market access about 25%, rebates and the lower ex-US prices inside the net price). Bristol Myers Squibb books the sales and the two share profit equally in every region, so BioNTech's share is 27.5%; no royalty to a licensor was found (Biotheus was bought outright; its contingent consideration is counted in other assets), and I round down to 27% for the supply BioNTech may still provide at cost. The tracker's ivonescimab line in the Summit record uses 43% for a company that owns its rights outside China and pays Akeso; Genmab's epcoritamab profit share uses 25%. 8 points more or less on all pumitamig lines moves the value by about $1.34 a share ($82.91 or $80.23)."
+    },
+    "peakSalesUSDm": 2000,
+    "peakSalesBasis": "My estimate, from the bottom up; each use counted once and none overlaps the first-line metastatic lung line (stage III disease is not metastatic). Stage III lung: about 15,000 US patients a year complete chemoradiation (my estimate: about 20% of about 176,600 non-small cell cases are unresectable stage III, about half fit for consolidation) x 15% x $150,000 (a year of consolidation) = $340M, plus Europe and Japan about $200M = $540M. Colorectal: about 50,000 US patients start first-line treatment for metastatic disease (my estimate), nearly all microsatellite-stable, x 12% x $100,000 = $600M, plus about $300M outside the US = $900M; ivonescimab's colorectal trial completes May 2028, two years ahead. Gastric: about 15,000 US first-line patients x 15% x $100,000 = $225M plus about $300M in Europe and Japan (gastric cancer is common in Japan) = $525M. Total about $1.97B, rounded to $2,000M. The tracker's Summit record gives ivonescimab $2,500M in first-line colorectal cancer at 25% approval.",
+    "currentAnnualSalesUSDm": null,
+    "launchYear": 2033,
+    "yearsToPeak": 6,
+    "loeYear": 2042.5,
+    "loeBasis": "Pumitamig filings on the antibody's structure would run 'into the early 2040s' if issued; no issued patent or expiry by country is given (2025 Form 20-F). US biologic exclusivity runs 12 years from approval: from my first approval in mid-2030 (small cell lung cancer) that is mid-2042, so 2042.5 for every pumitamig line, as all share one product. Medicare price setting starts 13 years after approval (2043.5), after the end of the line. Two years shorter on all pumitamig lines gives $81.03 a share.",
+    "remainingDevCostUSDm": 285,
+    "milestonesUSDm": 0,
+    "pos": {
+     "nextCatalystPct": 35,
+     "approvalPct": 25,
+     "baseRatePct": 48,
+     "rationale": "Base rate about 48% for each Phase 3 cancer trial (tracker practice). Down: no data in any of these uses from a global trial (only China Phase 2 in colorectal cancer); checkpoint drugs have had little effect in microsatellite-stable colorectal cancer (my understanding; not in the fact files) and bevacizumab already blocks VEGF in the comparator; stage III is pumitamig alone against an established drug on progression-free survival; gastric has nivolumab with chemotherapy as the comparator; ivonescimab is ahead in colorectal cancer. A combined line at 25% stands for the chance that one or two of the three succeed, timed on the latest. Next catalyst: the first of the three readouts (colorectal, about early 2030), 35%. Launch: primary completions from February to November 2030, survival maturity and review: 2033.0. Development cost: (850 + 990 + 690 patients) x $110,000 (BioNTech's half of the cost of a patient) = about $278M, rounded to $285M with the filings. Milestones: none assumed on this line."
+    },
+    "clinical": {
+     "keyTrial": "ROSETTA Lung-201 (NCT07361497), ROSETTA CRC-203 (NCT07221357), ROSETTA Gastric-204 (NCT07221149).",
+     "efficacy": "No data from these trials. China Phase 2 work in first-line microsatellite-stable colorectal cancer (NCT07133750) has no results in the files.",
+     "safety": "Across Phase 2: grade 3 or worse treatment-related events 48.8% with chemotherapy in first-line lung cancer (pumitamig-related 23.3%), 18.0% with docetaxel in second-line lung cancer, 17 of 40 in triple-negative breast cancer; bleeding 20.9% in Lung-02 Phase 2 (one grade 3), 16.0% in Lung-107 (all grade 1-2); no pumitamig-related deaths reported in Lung-107 or the breast trial. More than 4,000 patients treated by 25 Oct 2026.",
+     "evidenceGaps": "No randomised pumitamig result of any size; first-line lung cancer data are from 40 evaluable patients at 9 months' follow-up with no progression-free or survival figures; whether the FDA has told the companies that progression-free survival can support approval is not known (no statement found after the ivonescimab letter); the split of China economics with Bristol Myers Squibb and the trial cost by programme (the company does not track research cost by drug) are not disclosed; no BioNTech or Bristol Myers Squibb peak-sales figure exists."
+    },
+    "nextCatalyst": "ROSETTA CRC-203 (primary completion February 2030).",
+    "competition": "Ivonescimab (Akeso; Summit outside China): HARMONi-3 squamous cohort beat pembrolizumab with chemotherapy on progression-free survival (hazard ratio 0.70, 603 patients, 30 Nov 2026; survival a favourable trend at interim), HARMONi-7 (PD-L1-high, alone against pembrolizumab) completes April 2028; the FDA refused approval in EGFR-mutant disease on 13-15 Nov 2026 because survival was not significantly better (hazard ratio 0.79, p=0.057). Pfizer's PF-08634404 (from 3SBio) is in Phase 3 against pembrolizumab with chemotherapy in first-line lung cancer (1,410 patients, primary completion February 2029) and in small cell, colorectal, gastric, endometrial and bladder cancer. Merck (MK-2010, from LaNova) and AbbVie (RC148, from RemeGen) are earlier. The class sits against pembrolizumab ($31.7B in 2025), nivolumab ($10.05B), durvalumab ($6.06B) and atezolizumab (CHF 3.56B).",
+    "categoryId": null,
+    "categoryName": "PD-(L)1 x VEGF bispecific antibodies",
+    "risks": [
+     "Checkpoint blockade adds little in microsatellite-stable colorectal cancer",
+     "Ivonescimab and Pfizer's drug reach colorectal and gastric cancer at the same time or earlier",
+     "Bristol Myers Squibb, which sponsors all three, deprioritises them"
+    ],
+    "sources": [
+     {
+      "name": "BioNTech release: ROSETTA Lung-02 Phase 2 data at ASCO 2026 (6-K)",
+      "date": "2026.05.30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000039/a99120260530_bntxascoxpumi.htm"
+     },
+     {
+      "name": "BioNTech release: ROSETTA Lung-107 data at ESMO 2026 (6-K)",
+      "date": "2026.10.25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000076/a991esmo_rosettalung107data.htm"
+     },
+     {
+      "name": "BioNTech and Bristol Myers Squibb release: global Phase 2 TNBC data at SABCS 2025",
+      "date": "2025.12.09",
+      "url": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2025/12/biontech-and-bristol-myers-squibb-present-first-global-phase-2.html"
+     },
+     {
+      "name": "BioNTech release on global Phase 2 SCLC data at WCLC 2025 (StockTitan copy; secondary host)",
+      "date": "2025.09.08",
+      "url": "https://www.stocktitan.net/news/BNTX/first-disclosure-of-global-interim-phase-2-data-for-bio-n-tech-and-j55gyp8sqblg.html"
+     },
+     {
+      "name": "BioNTech release: ROSETTA Breast-01 collaboration with Gilead (6-K)",
+      "date": "2026.10.22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000072/a991261022_bntxrosettabrea.htm"
+     },
+     {
+      "name": "BioNTech and Bristol Myers Squibb collaboration release (6-K)",
+      "date": "2025.06.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698525000039/a991250602_bntxxbmsxprxcol.htm"
+     },
+     {
+      "name": "Bristol-Myers Squibb Form 10-Q for the quarter to 30 Sep 2026",
+      "date": "2026.10.29",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
+     },
+     {
+      "name": "BioNTech annual report on Form 20-F for 2025",
+      "date": "2026.03.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000017/bntx-20251231.htm"
+     },
+     {
+      "name": "BioNTech Q3 2026 results press release (6-K exhibit 99.1)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000080/a99120261103_bntxq32026pre.htm"
+     },
+     {
+      "name": "BioNTech Q4 and full-year 2025 results presentation (6-K exhibit 99.2)",
+      "date": "2026.03.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000016/ex992bntx4qfy2025present.htm"
+     },
+     {
+      "name": "OncLive: FDA complete response letter for ivonescimab (secondary)",
+      "date": "2026.11.16",
+      "url": "https://www.onclive.com/view/fda-issues-crl-to-ivonescimab-plus-chemo-for-locally-advanced-or-metastatic-nsclc"
+     },
+     {
+      "name": "OncLive: ivonescimab plus chemotherapy meets PFS in first-line squamous NSCLC, HARMONi-3 (secondary)",
+      "date": "2026.11.30",
+      "url": "https://www.onclive.com/view/ivonescimab-plus-chemo-meets-pfs-end-point-in-first-line-squamous-nsclc"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07222566 (Pfizer PF-08634404, first-line NSCLC), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT07222566"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06767514 (HARMONi-7, ivonescimab), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT06767514"
+     },
+     {
+      "name": "American Cancer Society: key statistics for lung cancer",
+      "date": "2026.01.13",
+      "url": "https://www.cancer.org/cancer/types/lung-cancer/about/key-statistics.html"
+     },
+     {
+      "name": "Merck: Keytruda Qlex cost page (list price, current as of September 2026)",
+      "date": "2026.09.30",
+      "url": "https://www.keytruda.com/qlex/cost/"
+     },
+     {
+      "name": "S&P Global Market Intelligence: BNT327 consensus (Visible Alpha; secondary, figures from a search summary)",
+      "date": "2025.09.30",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/09/bnt327-poised-for-blockbuster-sales-on-strong-sclc-trial-results"
+     },
+     {
+      "name": "BioCentury: AbbVie licenses a PD-1 x VEGF bispecific from RemeGen",
+      "date": "2026.01.13",
+      "url": "https://www.biocentury.com/article/658044/abbvie-looks-to-adc-combinations-for-newly-licensed-pd-1-x-vegf-from-remegen"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07361497 (ROSETTA Lung-201), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT07361497"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07221357 (ROSETTA CRC-203), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT07221357"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07221149 (ROSETTA Gastric-204), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT07221149"
+     }
+    ]
+   },
+   {
+    "id": "gotistobart-2l-squamous-nsclc",
+    "drug": "gotistobart",
+    "brand": "",
+    "codes": "BNT316, ONC-392",
+    "indication": "Metastatic squamous non-small cell lung cancer after platinum chemotherapy and a PD-(L)1 drug",
+    "modality": "antibody",
+    "target": "CTLA-4",
+    "mechanism": "pH-sensitive anti-CTLA-4 antibody designed to spare CTLA-4 recycling and deplete regulatory T cells in tumours.",
+    "stage": "Phase 3",
+    "stageDetail": "PRESERVE-003 (NCT05671510; sponsor OncoC4, BioNTech collaborator): seamless two-stage, randomised, open-label Phase 3 against docetaxel. Stage 1 (dose confirmation, not pivotal) reported; stage 2 (pivotal) is squamous only, gotistobart 6 mg/kg after two 10 mg/kg loading doses against docetaxel 1:1, survival primary, about 630 patients in all, more than 160 sites, enrolment closed (active, not recruiting); primary completion 31 Aug 2027. The first interim analysis was guided for 2026; secondary reports (finanztrends.de, 5 Dec 2026; boerse-express.com, 11 Dec 2026) say the monitoring committee reviewed it on 3 Dec 2026 and the trial continues unchanged to a second interim in 2027, with the companies still blinded; no 6-K was filed for it and OncoC4's news page does not show it (unverified). No company release was found: I treat it as probably true and unverified. Partial clinical hold October-December 2024 after the monitoring committee saw different results in squamous and non-squamous patients; lifted with enrolment limited to squamous disease.",
+    "designations": "FDA Fast Track (2022, non-small cell lung cancer after a PD-(L)1 drug); FDA Orphan Drug (12 Jan 2026, squamous non-small cell lung cancer); China NMPA Breakthrough Therapy (2025).",
+    "rights": "Exclusive worldwide licence from OncoC4 (17 Mar 2023): $200M upfront (part funding OncoC4's share of joint costs); costs of the joint development shared equally; BioNTech commercialises worldwide at its own cost and pays OncoC4 development, regulatory and sales milestones (amounts not disclosed) and double-digit tiered royalties; no profit share (2025 Form 20-F).",
+    "econ": {
+     "type": "owned",
+     "netMarginPct": 30,
+     "note": "My estimate. Owned pre-tax margin at maturity about 45% at a peak of $500M, where one sales force weighs more that BioNTech must sell itself (cost of goods under 10%, a new lung-cancer sales force in the US and Europe), less the double-digit tiered royalty to OncoC4, which I take at about 13% of sales on average, less about 2 points for sales milestones = 30%; the royalty rate and the milestones owed to OncoC4 are not disclosed. Below the tracker's Summit line (43%) because BioNTech pays royalties and builds its own sales force for one use."
+    },
+    "peakSalesUSDm": 500,
+    "peakSalesBasis": "My estimate, from the bottom up; end-market sales if approved. United States: about 176,600 non-small cell lung cancers in 2026, about a quarter squamous = 44,000 at every stage; about 25,000 to 27,000 of them are advanced at diagnosis or on relapse, about 18,000 to 19,000 are treated first line and about half reach a second line after chemotherapy and a PD-(L)1 drug = about 9,500 (second check's estimate; no named count was found). Outside the US about 25,000 in Europe and Japan (second check's estimate); the company is reported to estimate about 55,000 across the G7 by 2030 (secondary, unverified, not used). Share if approved: about 25% in the US (a survival gain against docetaxel, the standard, with rivals in development: pumitamig with docetaxel, ivonescimab with docetaxel in China, antibody-drug conjugates) = 2,375 x about $110,000 (treatment of about five to six months at about $20,000 a month; up to 17 cycles allowed) = $261M; outside the US 20% x 25,000 x $45,000 = $225M. Total about $486M, rounded to $500M (range $0.3B to $1.0B). No published estimate found. Imjudo (tremelimumab) and other CTLA-4 drug sales were not gathered.",
+    "currentAnnualSalesUSDm": null,
+    "launchYear": 2029,
+    "yearsToPeak": 5,
+    "loeYear": 2041,
+    "loeBasis": "No patent statement for gotistobart in the 2025 Form 20-F (licensed OncoC4 rights; royalty term from launch, length not given). I use US biologic exclusivity of 12 years from a launch at the start of 2029 = 2041.0. Medicare price setting from 13 years after approval (2042) falls after the end of the line.",
+    "remainingDevCostUSDm": 90,
+    "milestonesUSDm": 0,
+    "pos": {
+     "nextCatalystPct": 47,
+     "approvalPct": 42,
+     "baseRatePct": 48,
+     "rationale": "Base rate about 48% for a cancer drug in Phase 3 (tracker practice in the Summit, BCAX and CELC records; the rules' general figure is about 60%). Up: a randomised survival signal on the pivotal endpoint in the pivotal population, stage 1 squamous median survival 18.5 against 10.0 months (hazard ratio 0.56, nominal p=0.0295, 25.4 months' follow-up); the comparator is weak (docetaxel). Down: only 87 patients in stage 1, with the hazard ratio drifting from 0.46 (Nature Medicine, 14.5 months' follow-up) to 0.56; reports of more early deaths and survival curves that cross (Leerink, April 2026, secondary); more serious treatment-related events (44.4% against 29.3%) and discontinuations (15.6% against 4.9%) (both secondary); the 2024 partial hold and the switch to squamous only; open-label design; and the first interim did not stop the trial early for benefit (if the secondary reports are right), which is a little information against a large effect, though it was not stopped for futility either. Result 42%. Next catalyst: the second interim or the final survival analysis in 2027, 47%; a significant result would put approval at about 90%. Launch: primary completion 31 Aug 2027, a readout late 2027, filing early 2028 and approval about the end of 2028 (the purchased priority review voucher could serve this filing; the company has not said which drug it is for), launch 2029.0. Development cost: BioNTech's half of finishing stage 2 (about 540 patients, enrolment closed, survival follow-up to 2027) and the filing, about $90M (my estimate). Milestones owed to OncoC4 are not disclosed; they are in the margin. Certain approval gives $82.76 a share; failure $80.70."
+    },
+    "clinical": {
+     "keyTrial": "PRESERVE-003 (NCT05671510), stage 2: gotistobart against docetaxel in previously treated squamous non-small cell lung cancer, survival primary, about 630 patients.",
+     "efficacy": "Stage 1, squamous patients (45 gotistobart, 42 docetaxel): Nature Medicine (27 Mar 2026, 14.5 months' follow-up) median survival not reached against 10.0 months, hazard ratio 0.46 (95% CI 0.25-0.84), nominal p=0.0102; WCLC 2026 update (cut-off 17 Jul 2026, 25.4 months) median 18.5 against 10.0 months, hazard ratio 0.56, nominal p=0.0295 (confidence intervals not given). Twelve-month survival 63.1% against 30.3% (secondary).",
+     "safety": "Grade 3 or worse treatment-related events 20 of 45 (44.4%) against 20 of 42 (47.6%; one release prints 48.8%, the count gives 47.6%). Serious treatment-related events 44.4% against 29.3% and discontinuation for treatment-related events 15.6% against 4.9% (secondary, not confirmed in a primary source; one outlet gives 44.4% as the grade 3 figure and another as the serious figure, unreconciled). Deaths and immune-related events for stage 1 not reported.",
+     "evidenceGaps": "The 3 Dec 2026 interim review is reported only by secondary sources; no 6-K was filed for it and OncoC4's news page does not show it (unverified); the number and timing of later interims are not disclosed; stage 1 discontinuations and deaths are not published; OncoC4's royalty rates and milestone amounts are not disclosed; no filing plan has been stated."
+    },
+    "nextCatalyst": "Second interim survival analysis of PRESERVE-003 stage 2 (2027, per secondary reports); primary completion 31 Aug 2027.",
+    "competition": "Docetaxel (with or without ramucirumab) is the standard after chemotherapy and a PD-(L)1 drug; in development, pumitamig with docetaxel (ROSETTA Lung-107, response 36.7%), ivonescimab with docetaxel in China (Phase 3, primary completion May 2027) and antibody-drug conjugates; other CTLA-4 antibodies (ipilimumab, tremelimumab, botensilimab) are used in other settings.",
+    "categoryId": null,
+    "categoryName": "Previously treated squamous non-small cell lung cancer",
+    "risks": [
+     "Stage 2 fails to confirm the stage 1 survival gain in about 540 more patients (stage 1 had 87)",
+     "More early deaths and serious side effects than docetaxel limit the label or uptake",
+     "The 2024 partial hold returns if the monitoring committee sees a new imbalance",
+     "OncoC4's double-digit royalties and BioNTech's own launch cost leave a thin margin for one indication",
+     "New second-line treatments (pumitamig or ivonescimab with docetaxel, conjugates) raise the comparator before launch"
+    ],
+    "sources": [
+     {
+      "name": "BioNTech release: gotistobart PRESERVE-003 stage 1 update at WCLC 2026 (6-K)",
+      "date": "2026.09.14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000063/a991260911_bntxwclcxgotist.htm"
+     },
+     {
+      "name": "Nature Medicine: PRESERVE-003 stage 1 (gotistobart vs docetaxel)",
+      "date": "2026.03.27",
+      "url": "https://doi.org/10.1038/s41591-026-04323-8"
+     },
+     {
+      "name": "Targeted Oncology: gotistobart PRESERVE-003 at WCLC 2026 (secondary)",
+      "date": "2026.09.15",
+      "url": "https://www.targetedonc.com/view/gotistobart-preserve-003-doubles-os-squamous-nsclc"
+     },
+     {
+      "name": "finanztrends.de: monitoring committee reviewed the gotistobart interim (secondary)",
+      "date": "2026.12.05",
+      "url": "https://www.finanztrends.de/news/biontech-aktie-gremium-hat-geprueft-studie-laeuft-weiter/"
+     },
+     {
+      "name": "CancerNetwork: FDA partial clinical hold on the Phase 3 gotistobart trial (secondary)",
+      "date": "2024.10.21",
+      "url": "https://www.cancernetwork.com/view/fda-places-partial-clinical-hold-on-phase-3-gotistobart-nsclc-trial"
+     },
+     {
+      "name": "TipRanks/The Fly: partial clinical hold on BNT316 study lifted (secondary)",
+      "date": "2024.12.13",
+      "url": "https://tipranks.com/news/the-fly/biontech-says-partial-clinical-hold-on-bnt316-study-lifted"
+     },
+     {
+      "name": "boerse-express.com: Leerink cuts its target after the ELCC gotistobart data (secondary)",
+      "date": "2026.04.09",
+      "url": "https://www.boerse-express.com/news/articles/biontech-aktie-zielkurs-gesenkt-889877"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT05671510 (PRESERVE-003), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT05671510"
+     },
+     {
+      "name": "BioNTech annual report on Form 20-F for 2025",
+      "date": "2026.03.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000017/bntx-20251231.htm"
+     },
+     {
+      "name": "BioNTech Q3 2026 results press release (6-K exhibit 99.1)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000080/a99120261103_bntxq32026pre.htm"
+     },
+     {
+      "name": "American Cancer Society: key statistics for lung cancer",
+      "date": "2026.01.13",
+      "url": "https://www.cancer.org/cancer/types/lung-cancer/about/key-statistics.html"
+     },
+     {
+      "name": "BioNTech statement on the agreement to buy a priority review voucher (6-K)",
+      "date": "2026.11.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000083/a991261109_prvxbntstatement.htm"
+     },
+     {
+      "name": "BioNTech 6-K on completing the purchase of the priority review voucher",
+      "date": "2026.12.14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000089/form6-kprvclosing14dec2026.htm"
+     }
+    ]
+   },
+   {
+    "id": "trastuzumab-pamirtecan-2l-endometrial",
+    "drug": "trastuzumab pamirtecan",
+    "brand": "",
+    "codes": "BNT323, DB-1303",
+    "indication": "HER2-expressing (IHC 1+ or more) endometrial cancer after at least one prior line, including a checkpoint drug",
+    "modality": "antibody-drug conjugate",
+    "target": "HER2",
+    "mechanism": "HER2 antibody linked to a topoisomerase-1 inhibitor payload.",
+    "stage": "Phase 3",
+    "stageDetail": "Phase 3 (Fern-EC-01, NCT06340568): randomised, open-label, 480 patients, against doxorubicin or paclitaxel (docetaxel where paclitaxel cannot be given); primary endpoints progression-free survival by blinded central review in the randomised IHC 1+/2+ cohort and response by blinded central review in the single-arm IHC 3+ cohort; survival secondary; started 10 Jun 2025; recruiting; primary completion March 2028 (registry, verified November 2026). The evidence so far is Phase 2: Phase 1/2a NCT05150691, cohort 2b (145 treated). A US filing on those data was planned 'in 2026, subject to regulatory feedback'; on 3 Nov 2026 the companies were still discussing filing plans and no filing was found by 15 Dec 2026, so the line is timed on the Phase 3. The breast-cancer Phase 3 (DYNASTY-Breast02) met its endpoint but the gain was called modest with more lung inflammation, and the companies said the benefit 'would be limited': no breast line is given (see research notes).",
+    "designations": "FDA Breakthrough Therapy (December 2023) and Fast Track in endometrial cancer.",
+    "rights": "Licensed from DualityBio (16 Mar 2023): worldwide except mainland China, Hong Kong and Macau; part of $220M of upfront payments and up to $2.6B of milestones across three DualityBio licences; single- to double-digit tiered royalties; BioNTech reimburses some DualityBio development costs.",
+    "econ": {
+     "type": "owned",
+     "netMarginPct": 33,
+     "note": "My estimate. Owned pre-tax margin about 45% for an antibody-drug conjugate (cost of goods higher than a plain antibody, about 12%; selling to gynaecological oncologists alongside other cancer launches) less DualityBio's royalty, which I take at about 12% of sales in a single- to double-digit tiered scale = 33%. DualityBio's milestones are not counted in this line; whether they are among the EUR 557.4M of obligations to buy intangible assets that the cost estimate carries is not disclosed."
+    },
+    "peakSalesUSDm": 250,
+    "peakSalesBasis": "My estimate, from the bottom up; end-market sales if approved, outside China. United States: about 68,270 endometrial cancers in 2026; about 12,000 a year need treatment after first-line therapy for advanced or recurrent disease (my estimate), about half HER2-expressing = 6,000. Enhertu already holds a tumour-agnostic US label for HER2 IHC 3+ tumours and sacituzumab tirumotecan has a US filing under priority review in previously treated endometrial cancer (decision 15 Jun 2027) with a survival gain, so I give trastuzumab pamirtecan 20% = 1,200 patients x about $150,000 (median progression-free survival 8.0 months at about $19,000 a month) = $180M. Europe and Japan: about 7,000 patients x 12% x $65,000 = $55M. Total about $235M, rounded to $250M. No published estimate found.",
+    "currentAnnualSalesUSDm": null,
+    "launchYear": 2029.5,
+    "yearsToPeak": 5,
+    "loeYear": 2041.5,
+    "loeBasis": "No expiry given in the 2025 Form 20-F (licensed DualityBio rights; royalties fall when biosimilars enter). US biologic exclusivity of 12 years from a mid-2029 launch = 2041.5. Medicare price setting from 13 years after approval (2042.5) falls after the end of the line.",
+    "remainingDevCostUSDm": 120,
+    "milestonesUSDm": 0,
+    "pos": {
+     "nextCatalystPct": 55,
+     "approvalPct": 40,
+     "baseRatePct": 48,
+     "rationale": "Base rate for a Phase 3 cancer line 48%, as in this record's other lines; adjustments for a filing planned on single-arm data with Breakthrough designation and a confirmatory trial already running. Up: confirmed response 49.3% in the primary population (73 patients, central HER2, after a checkpoint drug), 44.1% in 143 patients, median survival 15.0 months; Breakthrough Therapy designation; the FDA's accelerated-approval rules favour a confirmatory trial underway (Fern-EC-01 started June 2025). Down: the filing guided for 2026 has not happened, 'subject to regulatory feedback'; three treatment-related deaths in 145 patients (2.1%: two pneumonitis, one respiratory failure) and lung inflammation in 21.4%; response falls to 33.9% in IHC 1+ patients, where the room beside Enhertu lies; sacituzumab tirumotecan has a survival gain in a randomised trial. Result 40%, eight points under the base for the treatment-related deaths and the lung inflammation and because a rival has a survival gain. Next catalyst: the Fern-EC-01 readout, 55%. Launch: readout about mid-2028, filing late in 2028, approval about mid-2029. If a filing on the single-arm data is accepted in 2027 the launch comes about a year sooner; with a launch in mid-2028 (2028.5) the value is $81.65, $0.08 more. Development cost: BioNTech's cost of finishing Fern-EC-01 (480 patients) and the filing, plus the DualityBio development costs it reimburses, about $120M (my estimate). Certain approval gives $82.22 a share. At 30% approval the value is $81.46."
+    },
+    "clinical": {
+     "keyTrial": "NCT05150691 cohort 2b (single-arm Phase 1/2a) for the filing; Fern-EC-01 (NCT06340568) to confirm.",
+     "efficacy": "SGO 2026: primary population (73) confirmed response 49.3% (95% CI 37.4-61.3); central HER2 (96) 47.9%, median progression-free survival 8.1 months; local HER2 (143) 44.1% (IHC 1+ 33.9%, 2+ 40.4%, 3+ 73.1%), median response duration 10.3 months, median progression-free survival 8.0 months (145). ESMO Gynaecological 2026: median survival 15.0 months (95% CI 12.0-17.8). Enhertu's endometrial cohort of DESTINY-PanTumor02 (40 patients): response 58%, median progression-free survival 11.1 months (secondary; cross-trial).",
+     "safety": "Grade 3 or worse treatment-related events 46.9%; serious treatment-related events 18.6%; discontinuation 29.0%; pneumonitis or interstitial lung disease 21.4% (grade 3 or worse 4.8%); three treatment-related deaths (2.1%).",
+     "evidenceGaps": "No randomised result in endometrial cancer; the FDA's feedback on a filing is not public; royalty rates are not disclosed; DYNASTY-Breast02 hazard ratio not published."
+    },
+    "nextCatalyst": "Fern-EC-01 readout (registry primary completion March 2028); a US filing on the single-arm data, guided for 2026, has not been made.",
+    "competition": "Enhertu (tumour-agnostic HER2 IHC 3+ label), sacituzumab tirumotecan (Merck/Kelun; US filing in endometrial cancer, decision 15 Jun 2027), chemotherapy and pembrolizumab with lenvatinib after first-line treatment.",
+    "categoryId": null,
+    "categoryName": "Previously treated HER2-expressing endometrial cancer",
+    "risks": [
+     "Treatment-related deaths from lung inflammation (2.1%) lead the FDA to ask for Fern-EC-01 before approval",
+     "Sacituzumab tirumotecan's survival gain makes it the standard first",
+     "Enhertu covers the HER2-high patients, leaving the lower-response IHC 1+ group",
+     "DualityBio royalties and a small market leave little profit"
+    ],
+    "sources": [
+     {
+      "name": "BioNTech release: trastuzumab pamirtecan endometrial data at SGO 2026 (6-K)",
+      "date": "2026.04.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000027/a991260410_tpamecdataxsgo2.htm"
+     },
+     {
+      "name": "OncLive: trastuzumab pamirtecan in pretreated HER2-expressing endometrial cancer, ESMO Gynaecological 2026 (secondary)",
+      "date": "2026.06.17",
+      "url": "https://www.onclive.com/view/trastuzumab-pamirtecan-provides-meaningful-survival-benefit-in-pretreated-her2-expressing-endometrial-cancer"
+     },
+     {
+      "name": "BioNTech and DualityBio release: DYNASTY-Breast02 topline (6-K)",
+      "date": "2026.10.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000074/a991261025_bntxdbxtpamxtop.htm"
+     },
+     {
+      "name": "BioNTech Q3 2026 results press release (6-K exhibit 99.1)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000080/a99120261103_bntxq32026pre.htm"
+     },
+     {
+      "name": "BioNTech annual report on Form 20-F for 2025",
+      "date": "2026.03.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000017/bntx-20251231.htm"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06340568 (Fern-EC-01), read 15 Dec 2026",
+      "date": "2026.12.15",
+      "url": "https://clinicaltrials.gov/study/NCT06340568"
+     },
+     {
+      "name": "American Cancer Society: key statistics for endometrial cancer (2026)",
+      "date": "2026.01.13",
+      "url": "https://www.cancer.org/cancer/types/endometrial-cancer/about/key-statistics.html"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "BioNTech quarterly report for the three and nine months to 30 Sep 2026 (6-K exhibit 99.1)",
+    "date": "2026.11.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000081/bntxq32026ex991quarterlyre.htm"
+   },
+   {
+    "name": "BioNTech Q3 2026 results press release (6-K exhibit 99.1)",
+    "date": "2026.11.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000080/a99120261103_bntxq32026pre.htm"
+   },
+   {
+    "name": "BioNTech quarterly report for the six months to 30 Jun 2026 (6-K exhibit 99.1)",
+    "date": "2026.08.04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000055/bntxq22026ex991quarterlyre.htm"
+   },
+   {
+    "name": "BioNTech Q2 2026 results press release (6-K)",
+    "date": "2026.08.04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000054/a991bntx_q22026pressreleas.htm"
+   },
+   {
+    "name": "BioNTech Q1 2026 results press release (6-K)",
+    "date": "2026.05.05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000030/a991_bntxq12026pressreleas.htm"
+   },
+   {
+    "name": "BioNTech Q4 and full-year 2025 results press release (6-K)",
+    "date": "2026.03.10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000016/a991bntxq4_pr.htm"
+   },
+   {
+    "name": "BioNTech Q4 and full-year 2025 results presentation (6-K exhibit 99.2)",
+    "date": "2026.03.10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000016/ex992bntx4qfy2025present.htm"
+   },
+   {
+    "name": "BioNTech annual report on Form 20-F for 2025",
+    "date": "2026.03.10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000017/bntx-20251231.htm"
+   },
+   {
+    "name": "BioNTech annual general meeting presentation (6-K exhibit 99.2)",
+    "date": "2026.05.15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000035/a992agm2026_engpresentat.htm"
+   },
+   {
+    "name": "BioNTech statement on the agreement to buy a priority review voucher (6-K)",
+    "date": "2026.11.10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000083/a991261109_prvxbntstatement.htm"
+   },
+   {
+    "name": "BioNTech 6-K on completing the purchase of the priority review voucher",
+    "date": "2026.12.14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000089/form6-kprvclosing14dec2026.htm"
+   },
+   {
+    "name": "BioNTech release on Management Board changes (6-K)",
+    "date": "2026.11.30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000085/a991bntx_crdoxcmoxenxfinal.htm"
+   },
+   {
+    "name": "BioNTech update on discussions with Arife SE (6-K)",
+    "date": "2026.12.11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000087/a991updateondiscussionswit.htm"
+   },
+   {
+    "name": "BioNTech and Bristol Myers Squibb collaboration release (6-K)",
+    "date": "2025.06.02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698525000039/a991250602_bntxxbmsxprxcol.htm"
+   },
+   {
+    "name": "Bristol-Myers Squibb Form 10-Q for the quarter to 30 Sep 2026",
+    "date": "2026.10.29",
+    "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
+   },
+   {
+    "name": "Bristol-Myers Squibb Form 10-K for 2025",
+    "date": "2026.02.11",
+    "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm"
+   },
+   {
+    "name": "BioNTech communication on the CureVac and GSK settlement (Rule 425 filing)",
+    "date": "2025.08.08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000119312525176985/d864452d425.htm"
+   },
+   {
+    "name": "BioNTech 6-K on the CureVac and GSK settlement agreements",
+    "date": "2025.08.11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000119312525177415/d74857d6k.htm"
+   },
+   {
+    "name": "BioNTech 6-K on the University of Pennsylvania agreements",
+    "date": "2025.04.02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698525000017/form6-kpennagreements2apr2.htm"
+   },
+   {
+    "name": "BioNTech 6-K on the German pandemic-preparedness contract",
+    "date": "2022.04.08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698522000021/ex991germanpandemicprepare.htm"
+   },
+   {
+    "name": "European Central Bank euro reference rates, US dollar series EXR.D.USD.EUR.SP00.A (read 15 Dec 2026)",
+    "date": "2026.12.15",
+    "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-09-28&endPeriod=2026-12-15&format=csvdata"
+   },
+   {
+    "name": "stockanalysis.com BioNTech analyst forecast page (S&P Global data; secondary, updated 15 Dec 2026)",
+    "date": "2026.12.15",
+    "url": "https://stockanalysis.com/stocks/bntx/forecast/"
+   },
+   {
+    "name": "Investing.com BioNTech consensus estimates (secondary, read 15 Dec 2026)",
+    "date": "2026.12.15",
+    "url": "https://www.investing.com/equities/biontech-se-consensus-estimates"
+   },
+   {
+    "name": "Pfizer Q3 2026 earnings release (8-K exhibit 99)",
+    "date": "2026.11.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm"
+   },
+   {
+    "name": "Pfizer Q4 and full-year 2025 earnings release (8-K exhibit 99)",
+    "date": "2026.02.03",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000005/pfe-12312025xex99.htm"
+   },
+   {
+    "name": "Pfizer 2027 guidance release (8-K exhibit 99)",
+    "date": "2026.12.15",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm"
+   },
+   {
+    "name": "CDC National Immunization Survey, adult COVID-19 vaccination coverage by season (dataset ksfb-ug5d, data to 31 Oct 2026)",
+    "date": "2026.11.20",
+    "url": "https://data.cdc.gov/resource/ksfb-ug5d.json"
+   },
+   {
+    "name": "BioNTech release: AHEAD-MERIT (BNT113) topline (6-K)",
+    "date": "2026.10.13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000067/a991261013_bntxbnt113xprim.htm"
+   },
+   {
+    "name": "BioNTech release: autogene cevumeran colorectal trial ended (6-K)",
+    "date": "2026.08.28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000061/a991260828_bntxxcrcxenxfin.htm"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT04534205 (AHEAD-MERIT), read 15 Dec 2026",
+    "date": "2026.12.15",
+    "url": "https://clinicaltrials.gov/study/NCT04534205"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07365995 (BNT324-03, mCRPC), read 15 Dec 2026",
+    "date": "2026.12.15",
+    "url": "https://clinicaltrials.gov/study/NCT07365995"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT05968326 (IMcode003), read 15 Dec 2026",
+    "date": "2026.12.15",
+    "url": "https://clinicaltrials.gov/study/NCT05968326"
+   },
+   {
+    "name": "boerse-express.com: Arife deal dropped and the founders' vehicle files to sell ADSs (secondary)",
+    "date": "2026.12.11",
+    "url": "https://www.boerse-express.com/news/articles/biontech-aktie-mit-arife-wirds-nichts-mehr-971016"
+   },
+   {
+    "name": "finviz: BioNTech shares fall after BMO downgrade (secondary)",
+    "date": "2026.09.08",
+    "url": "https://finviz.com/news/389333/biontech-shares-fall-after-bmo-downgrade-and-price-target-cut"
+   },
+   {
+    "name": "boerse-express.com: Leerink cuts its target after the ELCC gotistobart data (secondary)",
+    "date": "2026.04.09",
+    "url": "https://www.boerse-express.com/news/articles/biontech-aktie-zielkurs-gesenkt-889877"
+   },
+   {
+    "name": "Form 144 notice of proposed sale of 4,000,000 BioNTech ADSs by the founders' vehicle (filed 7 Dec 2026)",
+    "date": "2026.12.07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000208592926000017/xsl144X01/primary_doc.xml"
+   },
+   {
+    "name": "German Federal Ministry of Health: contracts for pandemic vaccine supply (press release)",
+    "date": "2022.03.16",
+    "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/vertraege-fuer-impfstoffversorgung"
+   },
+   {
+    "name": "ECB euro foreign exchange reference rates, last 90 days (XML)",
+    "date": "2026.12.15",
+    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
+   }
+  ],
+  "researchNotes": "Researched on the owner's request on 15 Dec 2026 from four fact files compiled that day (finances; drugs, trials and patents; the COVID-19 vaccine business; the market for the cancer drugs, deals and analysts) from SEC filings of BioNTech, Pfizer and Bristol-Myers Squibb, company releases, ClinicalTrials.gov, the CDC, European and UK health bodies and trade press; trade press, aggregators and search summaries are secondary and are marked so. BioNTech reports in euros under IFRS; every euro figure is converted at the ECB reference rate of 14 Dec 2026, USD 1.0754 per euro, balance-sheet items and yearly flows alike (ECB data series EXR.D.USD.EUR.SP00.A; the ECB data service returned an error on 15 Dec 2026, and the ECB's 90-day reference-rate file gives the same series: 1.0754 on 14 Dec 2026, 1.1355 on 30 Sep 2026); amounts fixed in dollars (the Bristol Myers Squibb payments, the voucher, the buyback) stay in dollars. Profile commercial_stage (10.5% discount rate): BioNTech sells a product and reports a loss (net loss EUR 1,168.2M in the first nine months of 2026). Model check (engine run on these inputs, valuation date 2026.9, discount rate 10.5%, tax 21%): COVID-19 vaccine $1,676.5M (66.9% of the positive lines; $6.71 a share), pumitamig in first-line non-small cell lung cancer $315.8M (12.6%; $1.26), pumitamig in small cell lung cancer $299.6M (12.0%; $1.20), gotistobart $134.7M (5.4%; $0.54), pumitamig's later trials $42.9M (1.7%; $0.17), pumitamig in triple-negative breast cancer $33.7M (1.3%; $0.13), trastuzumab pamirtecan $3.5M (0.1%; $0.01); drugs $2,506.7M (pumitamig together $691.9M); plus cash $17,177.6M less debt $180.9M plus other assets $885.8M = equity $20,389.2M; $81.57 per diluted share (-6.7% against $87.38). Every approval certain: $92.59. After costs $33.90 (-61.2%): the spending has a present value of $11,915M ($3,027M a year for 5.0 years), and no share sale is needed. Stress test $76.77 (-12.1%); stress test after costs $29.11 (-66.7%). No line is negative, and every line is positive with approval certain. What the market pays for: market value $21,664M plus debt $180.9M less cash $17,177.6M = $4,667M for everything that is not net cash. The model gives the COVID-19 vaccine $1,676.5M, the Bristol Myers Squibb payments $1,234.0M, the other items -$348.2M and the cancer pipeline $830.2M: $3,392.5M in all, so the model value sits $1,275M below the market value (6.7% a share) before costs. Against that stands $11,915M of spending the lines do not carry. Sensitivities (each run on a copy of the record): the combined peak sales of the four pumitamig lines (my $5.25B) at which the model value equals the price are about $12.0B (all four scaled by 2.28), and at which the value after costs equals the price about $67.3B (x12.82); the mean analyst target of $111.63 needs about $40.1B (x7.64). Ten points more or less on every pumitamig approval: $82.97 / $80.16; every pumitamig launch a year later: $80.98; eight points more or less of pumitamig margin: $82.91 / $80.23; pumitamig exclusivity two years shorter: $81.03. Every pumitamig line certain: $90.74 (after costs $43.08); every pumitamig line failing: $76.72 (after costs $29.06). Pumitamig peaks halved: $79.30; scaled to the highest published figure, $5.2B for all uses (Visible Alpha, Bristol Myers Squibb's analysts; secondary): $81.52 ($4.5B: $80.92). COVID-19 settled sales 30% higher / lower: $83.29 / $79.84; ending three years earlier: $79.62; low case $1.07B: $79.55; high case $2.5B: $84.52; margin 19% / 27%: $80.37 / $82.77. Gotistobart certain / failing: $82.76 / $80.70. Each line removed (its sales, cost and milestones taken out): trastuzumab pamirtecan $81.55, triple-negative breast $81.43, later pumitamig trials $81.39, gotistobart $81.03, small cell lung $80.37, first-line lung $80.30, the COVID-19 vaccine $74.86. Discount rate 9%: $82.83 (after costs $33.64); 12%: $80.50 (after costs $34.27). Euro 5% higher / lower (cash, debt, euro items in other assets and the spending scaled together): $84.89 / $78.24. At the 30 Sep 2026 rate of 1.1355 used by the quick model the value is $85.28, $3.71 a share more. Yearly spending 20% higher / lower: after costs $24.37 / $43.44; with the guided site savings phased in: $40.00; without share-based pay: $35.38. Each $1B of pumitamig milestones earned: about +$0.58 a share. One point of tax: -$0.17 a share; the Bristol Myers Squibb payments taxed at 21%: $80.53. Lines and what is left out. Twelve lines are allowed; seven are used. No line, because the value after its cost is small (each tested as a temporary line): elfetabart drozuntecan (BNT324, B7-H3 conjugate from DualityBio; Phase 3 against docetaxel and prednisone in prostate cancer since April 2026, 736 patients, primary completion February 2031; Phase 1/2 single-arm data only): at my peak of $700M, 30% margin, 30% approval, $120M of cost and launch 2032.5 it would add $63M ($0.25 a share). BNT113 (HPV16 mRNA vaccine with pembrolizumab in head and neck cancer) missed progression-free survival on 13 Oct 2026 and continues to its survival endpoint (primary completion April 2029): at 8% approval and a $400M peak it adds $5M ($0.02). Autogene cevumeran moves to royalties from 1 Jan 2027 at a rate not disclosed; the colorectal trial was stopped on 28 Aug 2026 after an imbalance in survival and the urothelial trial was dropped; only IMcode003 in adjuvant pancreatic cancer remains (260 patients, enrolment complete, primary completion August 2030). At an assumed 8% royalty on $1.0B of peak sales, 15% approval and launch 2032.5 it would add $28M ($0.11). Trastuzumab pamirtecan in breast cancer (DYNASTY-Breast02: a modest progression-free gain, more lung inflammation, benefit called limited by the companies; China rights belong to DualityBio): no value. Programmes stopped in 2025-2026 (BNT111, BNT167, IMcode004, the colorectal autogene trial, written-down early candidates) get no value. Earlier drugs (BNT325, BNT326, BNT329, BNT3212, BNT314, BNT317, BNT211, BNT116, infectious-disease vaccines) are Phase 1/2 without randomised data: no lines; their cost sits in the spending. Dated events of drugs without a line are in the catalysts with no asset attached. How double counting is avoided. Patients: Lung-202's PD-L1-high patients are inside the first-line lung line's patient count; the stage III, colorectal and gastric uses are separate pools; gotistobart treats second-line squamous patients, who are not in any pumitamig line (ROSETTA Lung-107, the second-line pumitamig trial, has no line). Payments: the $1.5B upfront and the $500M anniversary payment are in the cash; the $1.5B still due is in other assets; the out-licensing revenue recognised from those payments (EUR 613.0M in 2025 and in 2026) and the EUR 70.0M milestone are left out of the revenue in the cost estimate; only $500M of the $7.6B of milestones is counted, inside two pumitamig lines. Costs: each line carries only BioNTech's share of its own pivotal trials; licensor milestones are in the margins where a line takes them (gotistobart); the obligations to buy intangible assets are carried once, in the cost estimate, and the filings do not say which partners they concern; the restructuring, disputes and onerous-contract provisions are counted once in other assets because the cost base excludes restructuring and legal items; the contingent consideration is counted once in other assets. Risk: the probability of failure is in each line's odds only; the peaks are what the drug sells if approved. The four pumitamig lines rest on one molecule and one class, so their odds are not independent: a safety or survival problem in one trial would lower all four. Every pumitamig line failing gives $76.72 ($29.06 after costs); every one succeeding $90.74 ($43.08). Where the files disagree or leave a gap: the shared brief said guidance was cut from EUR 2.0-2.3B to 1.7-1.9B; the filings show a cut to 1.6-1.9B in August and a narrowing up to 1.7-1.9B in November. The docetaxel arm's grade 3 figure printed as 48.8% in one release is 20 of 42 = 47.6%. The releases call all seven pumitamig trials combinations with chemotherapy; the registry lists Lung-201 and Lung-202 as pumitamig alone (followed here). Breast-01 is described as a combination with sacituzumab govitecan in the release and with chemotherapy in the registry (pending amendment). The company deck put the small cell readout in 2028; the registry says April 2029 (followed). The 3 Dec 2026 gotistobart interim review is reported only by secondary sources (one fact file found it, the other did not); no 6-K was filed for it and OncoC4's news page does not show it (unverified). CureVac's share count differs between the 20-F (12,075,629) and the AGM deck (12,027,587); the difference matches tax withholding. BNT113's Fast Track is dated December 2025 by two documents and January 2026 by one. Not found: the split of the remaining $1.5B by year; China economics of pumitamig; DualityBio and OncoC4 royalty rates; the fee and end date of the German pandemic-preparedness contract (an initial term of five years in BioNTech's release; contracts to 2029 in the ministry's release; I take the cautious reading that the income ends after 2027); the autogene cevumeran royalty; any guidance beyond 2026; US doses by maker; patient counts by line from a named epidemiology source (the line counts are my estimates from incidence). Against the quick model of 9 Dec 2026 (four lines, no costs; model value $25,433M): that model converted the cash at 1.1355 ($18,354M against $17,177.6M here after the rate and the $205M voucher; $3.71 a share of the difference is the rate); it gave pumitamig one line of $8,000M at 22% margin and 45% approval with $1,200M of cost and a 2029 launch (here four lines totalling $5.25B, 27% margin, odds of 25-40%, launches 2030.5-2033.0 timed on survival after the ivonescimab letter, $670M of BioNTech's cost); the COVID-19 line ran from $2,800M to a settled $2,200M at 28% margin to 2033 (here $1,650M at 23% to 2032, because the 2026 cuts in Germany, England and the EU and Pfizer's 2027 warning are not yet in a full year and the margin of the latest four quarters is about 20%); gotistobart $1,500M at 55% from 2028.5 (here $500M at 42% from 2029.0, at a 30% margin, after the drifting hazard ratio and the safety reports); trastuzumab pamirtecan $1,200M at 50% from 2028 (here $250M in endometrial cancer only at 40% from 2029.5, on the Phase 3, because the breast result was called limited); and $1,333M for the Bristol Myers Squibb payments in three equal amounts (here $1,234M in two payments with the probability that the agreement runs). The main difference is the cost estimate, which the quick model did not have. Control and people: AT Impf GmbH owns 40.3% (its sole member has de facto control); the founders' vehicle (16.0%) filed a Form 144 on 7 Dec 2026, a notice that it may sell up to 4.0M ADSs (about $392M) under a trading plan adopted on 10 Aug 2026; it sold 781,709 ADSs in September and October 2026. The co-founder chief executive and chief medical officer left the Management Board on 30 Nov 2026; the chief operating officer is interim chief executive until the new chief executive starts by 1 Feb 2027; a new President, Chief Research and Development Officer and Chief Medical Officer joins on 1 Mar 2027. The planned transaction with the co-founders' new company (Arife SE) was dropped by mutual agreement on 11 Dec 2026. No takeover approach was found. Second check, 15 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a reviewer in Fable decided between their proposals. Changes: the first-line lung peak for pumitamig cut from $3,500M to $1,900M, because the 125,000 US patients taken from the Summit record were rebuilt from incidence at about 55,000 (range 50,000 to 60,000) and the patients outside the US and China at about 130,000 in place of 170,000, and its approval odds from 45% to 38% (next catalyst 55% to 50%), because Lung-02 is open-label (confirmed at the registry), progression-free survival is its only Phase 3 primary endpoint and the FDA's letter on ivonescimab asked for a significant survival gain; gotistobart's peak cut from $800M to $500M, because the draft applied its second-line share to squamous cases at every stage, and its margin from 35% to 30%, because one sales force weighs more at that size; trastuzumab pamirtecan timed on its Phase 3, Fern-EC-01 (launch 2029.5 in place of 2028.5, exclusivity to 2041.5, base rate 48%, next catalyst the readout at 55%), because the filing guided for 2026 has not been made, with the filing catalyst's odds set at 35%; the yearly charge re-run on these inputs at $3,027M in place of $3,029M. The model value moves from $84.65 to $81.57 (-6.7%), after costs from $36.96 to $33.90 (-61.2%), in the stress test from $78.47 to $76.77 (-12.1%) and in the stress test after costs from $30.39 to $29.11 (-66.7%). Corrected: the founders' vehicle's notice of sale is now cited from the Form 144 itself (a notice, not a sale); four, not three, pivotal trials are sponsored by Bristol Myers Squibb, and its higher 2026 cost guidance is attributed to a call transcript; the endpoints of CRC-203 and Gastric-204 were read; pumitamig's lead is limited to the global registry trials found; the vaccine margin's second anchor now uses the same periods, because the 2025 Form 20-F books the profit share when the partner sells and only the cash comes later (about 20%, not 18.3%); the German preparedness contract is described from both releases; the filings do not say what the obligations to buy intangible assets are for; the cash schedule was rebuilt with the development charge falling after 2028 (about $4.7B at the end of 2031, not $4.2B); the source of the chief executive catalyst. The year the charge ends is set by the rule's five-year limit, not by anything about the company; the gap is still $2,981M a year in 2031 (about $7 a share of value after costs for each year more or less). The stress test leaves cash and other assets alone, and they are 88% of the model value, so it takes only $4.80 a share: $76.77, and $29.11 after costs. The lines fall from $2,507M to about $1,308M; three small lines cost more than they bring in that case (the later pumitamig trials by $0.33 a share, trastuzumab pamirtecan by $0.20, triple-negative breast cancer by $0.04); nothing is dropped now that trastuzumab pamirtecan is a Phase 3 line. Harsher cases that fit this company: Bristol Myers Squibb ends the agreement, $76.63; every unapproved line fails, $75.42 ($27.76 after costs). This record now counts about 55,000 US first-line patients where the tracker's Summit record counts 125,000; the Summit record was not part of this check. The review found that the gap to the price rests on the spending and not on an input error: with every approval certain the value is $92.59 ($44.93 after costs), and for the value after costs to equal the price the four pumitamig peaks would need about $67B a year together against $5.25B in the model (about $12.0B for the model value alone to equal the price). Not taken, with the values: German contract income to the end of 2029 ($2,935M a year, $35.35 after costs), because neither release gives BioNTech's fee or how much of the income is the contract, and a change that raises the value needs a source for the figure itself; the later pumitamig trials a year sooner ($81.70), low confidence and no source for the date; gotistobart's development at $60M ($81.67), no company figure; the small cell launch a quarter later ($81.53), inside the error of a date that depends on survival events; trastuzumab pamirtecan at 30% approval ($81.46), because its odds are now those of a Phase 3 and 40% is already under the 48% base; the lung peak at 2,200 ($81.86), because the rebuilt count supports 1,900; half the guided savings as the cost base ($2,888M a year, $36.09 after costs), because the rule holds the cost base flat or growing. New since the draft: nothing filed after 14 Dec 2026 was found; Pfizer's 2027 guidance of 15 Dec 2026 names further COVID-19 headwinds and gives no product figure (already in the record). Re-opened at the primary sources on 15 Dec 2026 and confirmed: the ECB rates (1.0754 on 14 Dec 2026, 1.1355 on 30 Sep 2026); the cash, securities, loans, share counts and buyback use in the third-quarter report; Bristol Myers Squibb's $2.0B of anniversary payments through 2028 and the first $500M paid in the third quarter of 2026; the registry entries of ROSETTA Lung-02, Fern-EC-01, CRC-203 and Gastric-204; the Form 144; the German health ministry's release. Not re-checked: buybacks after 30 Sep 2026 (the company's site refuses automated reading; not worked around); the currency in which the cash is held (the quarterly report does not say); the split by year of the $1.5B still due from Bristol Myers Squibb (two payments of $750M assumed); BioNTech's fee under the German preparedness contract and whether it continues after the site exits; what the EUR 557.4M of obligations to buy intangible assets are for, and the royalty rates and milestones owed to OncoC4 and DualityBio; a named count of first-line lung cancer patients or second-line squamous patients (both counts are estimates built from shares); the registry entries of the four other pumitamig pivotal trials (read by one checker only) and the 6-K on the voucher (read by both checkers, not by the reviewer); the 3 Dec 2026 interim review of gotistobart (secondary reports only; no 6-K); the 6-K said to record the 2024 partial hold on gotistobart (not opened; the citation is unchanged); the FDA's letter on ivonescimab (read in trade press only, not in the company's own release); Pfizer's fourth quarter of 2026 and any vaccine figure for 2027 (none published)."
+ },
+ {
+  "rank": null,
+  "factChecked": true,
+  "list": "value",
+  "valueCase": {
    "whyCheap": "The shares have fallen from a 52-week high of $4.23 to $0.933, below the $2.90 of the May 2026 offering and the $2.50 at which warrants were exercised in the third quarter. In that time Novartis paused eight autoimmune CAR-T trials after three deaths, reported as IEC-HS (from 24 Aug 2026), Bristol Myers Squibb paused its autoimmune CAR-T trials (reported by 3 Sep 2026) and on 23 Oct 2026 announced the death of a patient in a multiple sclerosis trial, Cabaletta's own registrational enrolment slowed, and its filing moved to the first quarter of 2028 (5 Nov 2026); falls of 11% on 9 Sep and 23 Sep and 13% on 16 Nov 2026 have no company news found to explain them. At $0.933 the market value is $206.9M, $92.5M below the cash of $299.4M at 30 Sep 2026 (about $50M to $57M below the cash left at the price date, on an estimate of the spending since): the market pays less than nothing for rese-cel. The model values the drug lines at $1.9M (myositis $12.4M, systemic sclerosis -$10.5M), so its $1.36 a share (+46%) is 99% cash ($1.35 a share). The cash does not stay with shareholders: on the model's own costs the company uses about $865M between 30 Sep 2026 and mid-2031 and must raise about $570M, about 611M new shares at the price, and the value after costs is $0.36 (-62%). The mean analyst target of $11.75 would need about $4.9B of myositis peak sales on this model.",
    "marketFears": [
     "Dilution: cash lasts into the first quarter of 2028 and the shares are below $1, so the money for the filing and launch would come at a large count of new shares",
