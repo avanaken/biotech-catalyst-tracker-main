@@ -1535,31 +1535,47 @@ window.BT.independent = {
   ]
  },
  "ENGN": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "name": "enGene Therapeutics Inc.",
-  "drug": "Detalimogene in BCG-unresponsive bladder cancer",
+  "drug": "Detalimogene · BCG-unresponsive bladder cancer with CIS",
   "lane": "Clinical",
-  "path": "franchise",
+  "path": "engene",
   "cash": 245.8,
-  "debt": 27.7,
+  "debt": 27.725,
   "adjustment": -14,
-  "shares": 69.75,
+  "shares": 70.118011,
+  "buffer": 25,
   "current": 0,
   "launch": 2028,
+  "lateLaunch": 2030,
   "years": 5,
   "tail": "biologic",
   "peak": [
-   68,
-   255,
-   595
+   93.6,
+   252,
+   504
   ],
+  "unit": [
+   117000,
+   168000,
+   210000
+  ],
+  "pool": 6860,
+  "basis": "US starts per year",
   "margin": [
-   51,
-   65,
-   72
+   55,
+   67,
+   73
   ],
   "spend": 93,
-  "fixed": 78,
+  "launchPremium": 12,
+  "milestone": 0.45,
+  "hold": 70,
+  "fixed": [
+   88,
+   82,
+   96
+  ],
   "erosion": [
    2038,
    2040,
@@ -1571,47 +1587,143 @@ window.BT.independent = {
    11
   ],
   "odds": [
-   32,
+   30,
    55,
-   76
+   75
   ],
-  "fallback": 139,
-  "unit": 85000,
-  "basis": "New bladder treatment courses",
-  "bridge": "Starting liquidity $245.8M (2026-10), less $27.7M in debt and claims. I use preliminary October cash and the loan including the end charge. I assume $14M of cash use through year-end 2026. 69.75M shares on the tracker’s share basis.",
-  "evidence": "LEGEND reported a 56% complete response at any time among 120 evaluable patients. At 12 months the rate was 24% among 110 assessed. There was no randomized comparator.",
-  "thesis": "Office administration could help initial use, but limited durable responses may restrict repeat prescribing even with approval.",
-  "watch": "Check completion of the rolling filing and the complete response rate using all treated patients. Track retreatment and discontinuation relative to competing bladder-preserving options.",
-  "economics": "The $255M base peak represents about 3,000 annual units at an assumed $85,000 net each. My base assumes 300 urology practices start ten patients a year each. I leave out earlier disease and value courses at an average collected amount, allowing for incomplete treatment.",
-  "method": "I use 55% odds of a commercial launch. Failure consumes $139M in present value, including work through a decision and wind-down. I model 5 years to peak, with 35% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $93M in 2027 toward $78M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "delay": [
+   50,
+   30,
+   15
+  ],
+  "fallback": [
+   205,
+   164,
+   145
+  ],
+  "thesis": "I would keep enGene on watch. A 2028 launch can justify the December 15 quote, but a delay consumes the cash cushion. Community urologists would need to choose a convenient product often enough to overcome modest durability.",
+  "evidence": "Detalimogene is a non-viral plasmid therapy delivered into the bladder. In the single-arm Phase 2 LEGEND cohort, 56% of 120 evaluable patients achieved complete response at some point. At month 12, 24% of 110 were in complete response. Median duration was 10.1 months. Only 1% stopped for a treatment-related event.",
+  "economics": "My base case assumes 150 US practices averaging ten new patients a year. I use a speculative $300,000 full-year list benchmark × 80% retained after discounts × 70% of a paid year per start, including early stops and later visits. That gives $168,000 net per start. Management has not set a price. No overseas, rinse-cohort or earlier-disease revenue.",
+  "watch": "Look for the start of the US biologics application by year-end 2026, completion in H1 2027 and FDA acceptance for review. These are separate events. Check final durability and mid-2027 rinse data separately. Revisit cash use, salesforce commitments and insurance coverage before underwriting a launch.",
+  "bridge": "October 31 preliminary cash and investments were $245.8M. I deduct $14M estimated use for November and December, plus $27.725M of principal and end charges once. I count 67.016M shares, 2.735M pre-funded equivalents and 0.366M restricted units. Further options and warrants could dilute the upside. Unused facilities add no cash here. I reserve another $25M for financing calculations only, including a $10M covenant minimum, about $6M for interest and $9M for working capital and timing risk. The July-to-October balance decline was $20.5M. At that pace, the excess of projected net cash over equity value at $1.88 lasts about 10½ months. The business can keep operating after this premium disappears.",
+  "method": "My 55% chance of eventual launch is a judgment based on precedent and the pre-filing discussion, tempered by the uncontrolled trial and uncertain durability. Of successful launches, 30% slip to 2030. Additional waiting costs $70M per year with a common erosion date. The first year of sales includes $12M of launch spending above the 2027 run rate and a $0.45M license payment. Fixed costs then taper to $82M. A 67% contribution allows for product costs, variable selling and a low single-digit NTC royalty. The $164M base failure allowance approximates two years of discounted spending and wind-down. Its residual assumes cash can be preserved for shareholders. Continued development after failure could consume it. I assume first erosion in 2040 given the patent portfolio and competitive uncertainty. The model treats average lifetime receipts as revenue per start at steady state. Slower collections would increase early financing needs.",
+  "deepDive": {
+   "revision": "The December 15 screen estimated $2.30 per share against a close of $1.88. Updating share count, debt, failure costs and sales economics would give $2.23. A higher launch budget and continued fixed costs bring that to $1.70. A $25M financing reserve brings it to $1.61. Allowing for delay reduces it to $1.33. This comparison uses a fixed historical quote.",
+   "market": "An earlier company projection for 2025 used 9,800 new US BCG-unresponsive cases a year, with carcinoma in situ (CIS) in up to 70%. I use 6,860 as a reference for new cases. The later 20,000 opportunity estimate includes a broader market and treatment sequencing. Patients switching drugs could add starts. The first screen’s 3,000 starts would equal 44% of the smaller reference pool.",
+   "clinical": "The goal is local immune activation through IL-12 and RIG-I signaling, using a non-viral delivery system. At the October 29 cutoff, 125 patients entered the safety group. Four did not meet key disease or treatment criteria and one had no assessment after baseline. Of 125, 4% had a grade 3 treatment-related event, 2% had a serious related event and none had a grade 4 or 5 related event. The attraction is tolerability and ease of handling in community offices. No randomized comparison established superiority.",
+   "duration": "The 24% landmark rate counts patients in response at month 12 from starting treatment. The 43% Kaplan–Meier estimate starts the clock at first response and considers responders only. enGene warns that censoring patients who start another therapy can inflate that estimate. With nine assessments pending, its maximum potential observed proportion was 40% at the cutoff. Use caution when comparing this estimate with observed responder proportions.",
+   "peers": [
+    [
+     "Detalimogene · LEGEND",
+     "56% of 120",
+     "24% of 110",
+     "43% estimated",
+     "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
+    ],
+    [
+     "Adstiladrin · FDA",
+     "51% of 98",
+     "—",
+     "46%",
+     "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-disco-burst-edition-fda-approval-adstiladrin-nadofaragene-firadenovec-vncg-patients-high-risk"
+    ],
+    [
+     "Adstiladrin · publication",
+     "53.4% by month 3",
+     "24.3% (25/103)",
+     "—",
+     "https://pubmed.ncbi.nlm.nih.gov/33253641/"
+    ],
+    [
+     "Anktiva + BCG · FDA",
+     "62% of 77",
+     "—",
+     "58%",
+     "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-anktiva"
+    ],
+    [
+     "Inlexzo · FDA",
+     "82% of 83",
+     "—",
+     "51%",
+     "https://www.fda.gov/drugs/cancer-approvals/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer"
+    ],
+    [
+     "Cretostimogene · BOND-003",
+     "75.5% of 110",
+     "46.4% (51/110)",
+     "—",
+     "https://cgoncology.com/wp-content/uploads/2026/10/NEAUA_2026_BOND-003_CohortC_Durable_24Mo_Outcomes_Podium.pdf#page=6"
+    ]
+   ],
+   "interpretation": "The 12-month result is numerically close to published Adstiladrin data and below investigational cretostimogene. The FDA and publication used different Adstiladrin populations. Follow-up, definitions, prior treatment and biopsy practices differ across studies. Dashes mean the cited analysis does not supply the comparable measure.",
+   "thresholds": "FDA agreement on the analysis population reduces one filing risk. Commercial success still depends on the final label, payer coverage and uptake by community practices. At $168,000 net, 200 practices averaging ten annual starts would exceed the base case. Fewer than 120 such practices would put it under pressure.",
+   "assetComparison": "The original asset case assumes a 55% net margin on $300M of peak sales and $50M remaining development spend. Its separate cost adjustment allows $25M of annual overhead through 2030. The independent case pays for sales infrastructure and ongoing research through the entire commercial life. In 2032, $252M of sales yields about $64M of post-tax cash flow after reinvestment."
+  },
   "sources": [
    [
-    "November LEGEND efficacy and durability update",
+    "LEGEND results and filing guidance · Nov 11",
     "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-to-Initiate-a-BLA-Submission-for-Detalimogene-by-Year-End-and-Reports-New-Data-from-LEGEND-Trial-Pivotal-Cohort-1-in-BCG-Unresponsive-NMIBC/default.aspx"
    ],
    [
-    "enGene 8-K of 12 Nov 2026 (preliminary cash at 31 Oct 2026) with LEGEND release (Exhibit 99.3)",
+    "LEGEND slides 11–14 · exclusions and censoring",
+    "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
+   ],
+   [
+    "US market scenarios · August 2026",
+    "https://www.sec.gov/Archives/edgar/data/1980845/000119312526344559/engn-ex99_1.htm"
+   ],
+   [
+    "Earlier US incidence projection · 2023 10-K",
+    "https://www.sec.gov/Archives/edgar/data/1980845/000095017024008125/engn-20231031.htm"
+   ],
+   [
+    "Management on pricing · Dec 1 conference",
+    "https://stockanalysis.com/stocks/engn/transcripts/812438-piper-sandler-38th-annual-healthcare-conference/"
+   ],
+   [
+    "Preliminary October balance · 8-K",
     "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
    ],
    [
-    "enGene 10-Q for the quarter ended 31 Jul 2026",
+    "Shares, cash use and license terms · July 10-Q",
     "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
    ],
    [
-    "enGene 8-K of 7 May 2026 (interim LEGEND data)",
-    "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486d8k.htm"
+    "Hercules loan and repayment schedule",
+    "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/R16.htm"
    ],
    [
-    "enGene 8-K and LEGEND Cohort 1 release (11 Nov 2026)",
-    "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+    "Hiring and new option awards",
+    "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-Appoints-Key-Executives-in-Anticipation-of-Upcoming-Regulatory-and-Commercial-Milestones/default.aspx"
    ],
    [
-    "enGene interim LEGEND results release (7 May 2026)",
-    "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486dex991.htm"
+    "Mechanism and patent portfolio · 2025 10-K",
+    "https://www.sec.gov/Archives/edgar/data/1980845/000119312525328743/engn-20251031.htm"
    ],
    [
-    "ClinicalTrials.gov NCT04752722",
-    "https://clinicaltrials.gov/study/NCT04752722"
+    "Published Adstiladrin trial",
+    "https://pubmed.ncbi.nlm.nih.gov/33253641/"
+   ],
+   [
+    "FDA · Adstiladrin",
+    "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-disco-burst-edition-fda-approval-adstiladrin-nadofaragene-firadenovec-vncg-patients-high-risk"
+   ],
+   [
+    "FDA · Anktiva",
+    "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-anktiva"
+   ],
+   [
+    "FDA · Inlexzo",
+    "https://www.fda.gov/drugs/cancer-approvals/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer"
+   ],
+   [
+    "BOND-003 · month 12 results",
+    "https://cgoncology.com/wp-content/uploads/2026/10/NEAUA_2026_BOND-003_CohortC_Durable_24Mo_Outcomes_Podium.pdf#page=6"
+   ],
+   [
+    "CG Oncology · filing timeline",
+    "https://ir.cgoncology.com/news-releases/news-release-details/cg-oncology-reports-third-quarter-2026-financial-results-and"
    ]
   ]
  },
@@ -6021,31 +6133,35 @@ window.BT.diligence = {
   ]
  },
  "ENGN": {
-  "driver": "With an assumed 55% launch probability and 3,000 annual courses, this case clears the quote. Lower persistence or a delayed filing could erase the difference.",
-  "test": "Check completion of the rolling filing and the complete response rate using all treated patients. Track retreatment and discontinuation relative to competing bladder-preserving options.",
+  "date": "2026-12-16",
+  "driver": "At the December 15 close of $1.88, my revised case requires about $293M peak US sales. A favorable FDA discussion helps filing readiness, while the cost of entering a competitive market and the risk of delay reduce the value to current holders.",
+  "test": "Look for the start of the US biologics application by year-end 2026, completion in H1 2027 and FDA acceptance for review. These are separate events. Check final durability and mid-2027 rinse data separately. Revisit cash use, salesforce commitments and insurance coverage before underwriting a launch.",
   "clinical": 3,
-  "commercial": 3,
+  "commercial": 2,
   "competition": 3,
   "confidence": 3,
   "finance": 3,
-  "rationale": "LEGEND reported a 56% complete response at any time among 120 evaluable patients. At 12 months the rate was 24% among 110 assessed. There was no randomized comparator.",
-  "date": "2026-12-15",
+  "rationale": "The 12-month response landmark looks similar to one approved precedent. Adoption is uncertain because other therapies have higher response rates in separate studies. Preliminary October liquidity should help pay for filing, but even on-time commercialization can require new capital.",
   "sources": [
    [
-    "November LEGEND efficacy and durability update",
+    "LEGEND results and filing guidance · Nov 11",
     "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-to-Initiate-a-BLA-Submission-for-Detalimogene-by-Year-End-and-Reports-New-Data-from-LEGEND-Trial-Pivotal-Cohort-1-in-BCG-Unresponsive-NMIBC/default.aspx"
    ],
    [
-    "enGene 8-K of 12 Nov 2026 (preliminary cash at 31 Oct 2026) with LEGEND release (Exhibit 99.3)",
+    "LEGEND slides 11–14 · exclusions and censoring",
+    "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
+   ],
+   [
+    "US market scenarios · August 2026",
+    "https://www.sec.gov/Archives/edgar/data/1980845/000119312526344559/engn-ex99_1.htm"
+   ],
+   [
+    "Preliminary October balance · 8-K",
     "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
    ],
    [
-    "enGene 10-Q for the quarter ended 31 Jul 2026",
+    "Shares, cash use and license terms · July 10-Q",
     "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
-   ],
-   [
-    "enGene 8-K of 7 May 2026 (interim LEGEND data)",
-    "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486d8k.htm"
    ]
   ]
  },

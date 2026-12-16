@@ -5,8 +5,8 @@
  "hq": "Canada",
  "status": "independent",
  "profile": "clinical_stage",
- "oneLiner": "A Montreal developer with one drug, detalimogene, an instilled non-viral gene therapy for BCG-unresponsive bladder cancer that reached 56% complete response in 120 patients; it plans to start an application to the FDA by the end of 2026. The market value of about $139M is well below the roughly $220M of cash net of debt.",
- "whyOnList": "It would be the first non-viral gene therapy for bladder cancer that no longer responds to BCG (Bacillus Calmette-Guerin), given into the bladder without a virus, BCG or a device; the only approved gene therapy in this setting, Adstiladrin, uses a virus.",
+ "oneLiner": "enGene plans a US filing for detalimogene in high-risk bladder cancer. Early responses support the case, while durability, financing and competition limit the commercial outlook.",
+ "whyOnList": "Community practices could favor a bladder-directed treatment that requires neither a viral vector nor an indwelling device. Uptake depends on durability, reimbursement and staffing demands.",
  "therapeuticAreas": [
   "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG"
  ],
@@ -16,7 +16,7 @@
   "marketCapUSDm": 133.37,
   "sharesBasicM": 67.02,
   "sharesDilutedM": 69.75,
-  "sharesNote": "Diluted estimate from the underlying research. ",
+  "sharesNote": "September 2 common shares plus July pre-funded warrants. The independent analysis also includes restricted units.",
   "cashUSDm": 245.8,
   "cashDate": "2026-10-31",
   "debtUSDm": 25.4,
@@ -28,13 +28,13 @@
  "otherAssetsNote": "Not valued: LEGEND cohorts in BCG-naive, BCG-exposed and papillary-only disease and the bladder pre-rinse cohort (no data disclosed); $100M of undrawn Hercules tranches; public warrants (8.45M at $11.50) and options (12.55M at a weighted $6.47) are out of the money.",
  "thesis": {
   "bull": [
-   "It would be the first non-viral gene therapy for bladder cancer that no longer responds to BCG (Bacillus Calmette-Guerin), given into the bladder without a virus, BCG or a device; the only approved gene therapy in this setting, Adstiladrin, uses a virus."
+   "Community practices could favor a bladder-directed treatment that requires neither a viral vector nor an indwelling device. Uptake depends on durability, reimbursement and staffing demands."
   ],
   "bear": [
-   "Its 24% complete response at 12 months trails Inlexzo, Anktiva and cretostimogene in the same setting, so even with approval it may take only a small share of the market.",
-   "Durability: 24% complete response at 12 months and a median response of 10.1 months trail Inlexzo, Anktiva and cretostimogene, so even if approved the drug may win little of the market."
+   "The 12-month complete response landmark resembles the published Adstiladrin figure and trails investigational cretostimogene across separate trials. No head-to-head results are available.",
+   "Two years of delay could require substantial new equity before the franchise can fund itself."
   ],
-  "keyDebate": "Check application completeness, durability of bladder preservation and safety against approved alternatives such as Adstiladrin."
+  "keyDebate": "Can simpler use in community practices support enough paid starts to fund a US launch despite mixed durability evidence?"
  },
  "assets": [
   {
@@ -42,16 +42,16 @@
    "drug": "detalimogene voraplasmid",
    "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
    "modality": "cell or gene therapy",
-   "target": "Local interferon gene therapy",
-   "mechanism": "Non-viral gene therapy put into the bladder that makes two things in the bladder lining, the immune signalling protein interleukin-12 and a component that activates RIG-I (a sensor of the innate immune system), to rouse an immune attack on the tumour",
-   "stage": "Phase 3",
-   "stageDetail": "",
-   "rights": "Wholly owned worldwide; owes a low single-digit royalty on net sales and a $0.45M approval milestone to Nature Technology Corporation (non-exclusive licence); a small company launching alone, so 55",
+   "target": "Local IL-12 and RIG-I signaling",
+   "mechanism": "The non-viral plasmid therapy aims to stimulate immune activity locally in the bladder through IL-12 and RIG-I signaling. The pivotal cohort tests whether that approach can clear high-risk disease while avoiding bladder removal.",
+   "stage": "Phase 2",
+   "stageDetail": "Pivotal Phase 2 · LEGEND Cohort 1, single arm",
+   "rights": "enGene holds worldwide rights. The non-exclusive NTC license includes a $0.45M FDA approval milestone and a low single-digit royalty on qualifying sales. The original model assumes a 55% net margin.",
    "econType": "owned",
-   "econNote": "Wholly owned worldwide; owes a low single-digit royalty on net sales and a $0.45M approval milestone to Nature Technology Corporation (non-exclusive licence); a small company launching alone, so 55",
+   "econNote": "enGene holds worldwide rights. The non-exclusive NTC license includes a $0.45M FDA approval milestone and a low single-digit royalty on qualifying sales. The original model assumes a 55% net margin.",
    "netMarginPct": 55,
    "peakSalesUSDm": 300,
-   "peakSalesBasis": "My estimate, on the tracker's CG Oncology figures: about 15,000 US patients treated a year x 7% share (trails four approved rivals on response and durability) = about 1,050 patients x $260,000 = $273M, plus about 10% outside the US = about $300M; two brokers cut peak sales to $350M after the May 2026 data",
+   "peakSalesBasis": "Original asset scenario. Assume 1,050 US starts at $260,000 per course and roughly 10% more sales abroad. The original 15,000 opportunity estimate includes later lines. The independent review separately tests US starts and net receipts.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2028,
    "yearsToPeak": 5,
@@ -62,15 +62,16 @@
    "posApprovalPct": 50,
    "posBaseRatePct": 55,
    "posNextCatalystPct": 65,
-   "posRationale": "Pivotal single-arm Phase 2 cohort labelled Phase 3; oncology Phase 3 base 45; +10 for pre-BLA alignment with the FDA on the efficacy-evaluable population, RMAT and Fast Track, and an approved precedent at a similar response rate (Adstiladrin 51%); -5 for 12-month complete response of only 24% against four approved rivals",
-   "keyTrial": "",
+   "posRationale": "The original asset model uses a 50% judgment for a pivotal Phase 2 cohort. The pre-BLA meeting supports a filing and Adstiladrin provides a precedent. The trial lacks a randomized comparison and durability remains uncertain.",
+   "keyTrial": "LEGEND (NCT04752722), pivotal Cohort 1",
    "efficacy": "In the pivotal Cohort 1 of LEGEND (125 patients treated, 120 assessable for efficacy, BCG-unresponsive carcinoma in situ, single arm with no comparison group; data cut 29 Oct 2026), 56% had a complete response at any time and 24% were in complete response at 12 months (of 110 assessed); median duration of response was 10.1 months. Treatment-related side effects occurred in 59% of 125, grade 3 in 4%, none of grade 4 or 5; serious treatment-related events 2% and 1% stopped treatment for side effects. Three per cent of assessable patients progressed to muscle-invasive disease and 86% have kept their bladder. The interim cut of 21 Apr 2026 had shown 54% at any time and 13.3% at 12 months (of 98).",
-   "safety": "",
-   "evidenceGaps": "Check application completeness, durability of bladder preservation and safety against approved alternatives such as Adstiladrin.",
+   "safety": "Among 125 patients, treatment-related grade 3 events occurred in 4%, serious related events in 2% and discontinuation due to related events in 1%. No grade 4 or 5 related events were reported.",
+   "evidenceGaps": "The 24% landmark rate counts patients in response at month 12 from starting treatment. The 43% Kaplan–Meier estimate starts the clock at first response and considers responders only. enGene warns that censoring patients who start another therapy can inflate that estimate. With nine assessments pending, its maximum potential observed proportion was 40% at the cutoff. Use caution when comparing this estimate with observed responder proportions.",
    "nextCatalyst": "Start of the application to the FDA (by end-2026); completion in the first half of 2027",
-   "competition": "Check application completeness, durability of bladder preservation and safety against approved alternatives such as Adstiladrin.",
+   "competition": "The 12-month result is numerically close to published Adstiladrin data and below investigational cretostimogene. The FDA and publication used different Adstiladrin populations. Follow-up, definitions, prior treatment and biopsy practices differ across studies. Dashes mean the cited analysis does not supply the comparable measure.",
    "risks": [
-    "Check application completeness, durability of bladder preservation and safety against approved alternatives such as Adstiladrin."
+    "The 12-month complete response landmark resembles the published Adstiladrin figure and trails investigational cretostimogene across separate trials. No head-to-head results are available.",
+    "Two years of delay could require substantial new equity before the franchise can fund itself."
    ],
    "sources": [
     {
@@ -103,6 +104,26 @@
      "name": "ClinicalTrials.gov NCT04752722",
      "url": "https://clinicaltrials.gov/study/NCT04752722",
      "date": "2026-08"
+    },
+    {
+     "name": "LEGEND results and filing guidance · Nov 11",
+     "url": "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-to-Initiate-a-BLA-Submission-for-Detalimogene-by-Year-End-and-Reports-New-Data-from-LEGEND-Trial-Pivotal-Cohort-1-in-BCG-Unresponsive-NMIBC/default.aspx"
+    },
+    {
+     "name": "LEGEND slides 11–14 · exclusions and censoring",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
+    },
+    {
+     "name": "Published Adstiladrin trial",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33253641/"
+    },
+    {
+     "name": "BOND-003 · month 12 results",
+     "url": "https://cgoncology.com/wp-content/uploads/2026/10/NEAUA_2026_BOND-003_CohortC_Durable_24Mo_Outcomes_Podium.pdf#page=6"
+    },
+    {
+     "name": "Mechanism and patent portfolio · 2025 10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312525328743/engn-20251031.htm"
     }
    ]
   }
@@ -118,8 +139,8 @@
    "importance": "high",
    "type": "Clinical update",
    "posPct": 65,
-   "winLooksLike": "Check application completeness, durability of bladder preservation and safety against approved alternatives such as Adstiladrin.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
+   "winLooksLike": "Company confirmation of the first submission. Look separately for completion and FDA acceptance in 2027.",
+   "sourceUrl": "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-to-Initiate-a-BLA-Submission-for-Detalimogene-by-Year-End-and-Reports-New-Data-from-LEGEND-Trial-Pivotal-Cohort-1-in-BCG-Unresponsive-NMIBC/default.aspx"
   }
  ],
  "spending": {
@@ -132,7 +153,7 @@
   "raiseUSDm": 8,
   "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
  },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Cash of $245.8M at 31 Oct 2026 is a preliminary, unaudited company estimate; the annual report for the year to 31 Oct 2026 was not yet filed. Restricted stock units outstanding not read. Peak sales, launch year and margin are my estimates. Price $1.99 is to two decimals.",
+ "researchNotes": "Reviewed December 16, 2026. LEGEND is a single-arm pivotal Phase 2 trial. The October cash amount is preliminary. The original asset case keeps its sales, share and probability assumptions. See the independent valuation for separate delay, dilution and pricing scenarios.",
  "sources": [
   {
    "name": "enGene 8-K of 12 Nov 2026 (preliminary cash at 31 Oct 2026) with LEGEND release (Exhibit 99.3)",
@@ -164,6 +185,26 @@
    "name": "ClinicalTrials.gov NCT04752722",
    "url": "https://clinicaltrials.gov/study/NCT04752722",
    "date": "2026-08"
+  },
+  {
+   "name": "LEGEND results and filing guidance · Nov 11",
+   "url": "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-to-Initiate-a-BLA-Submission-for-Detalimogene-by-Year-End-and-Reports-New-Data-from-LEGEND-Trial-Pivotal-Cohort-1-in-BCG-Unresponsive-NMIBC/default.aspx"
+  },
+  {
+   "name": "LEGEND slides 11–14 · exclusions and censoring",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
+  },
+  {
+   "name": "Published Adstiladrin trial",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33253641/"
+  },
+  {
+   "name": "BOND-003 · month 12 results",
+   "url": "https://cgoncology.com/wp-content/uploads/2026/10/NEAUA_2026_BOND-003_CohortC_Durable_24Mo_Outcomes_Podium.pdf#page=6"
+  },
+  {
+   "name": "Mechanism and patent portfolio · 2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312525328743/engn-20251031.htm"
   }
  ],
  "_verified": false

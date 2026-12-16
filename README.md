@@ -392,6 +392,8 @@ For each drug and indication: sales ramp along an S-curve from launch to peak, h
 
 ## Independent valuation
 
+The [December 16 enGene review](https://avanaken.github.io/biotech-catalyst-tracker-main/#/independent/ENGN) separates a 2028 launch, a 2030 launch and failure. The delay setting is conditional on launching. Each commercial path models its own financing before weighting. The US starts table recalculates peak receipts and value per share at a fixed quote. Its denominator is an older company estimate of new cases, so it excludes later-line switching. The original asset model keeps its own financial inputs.
+
 The December 15, 2026 review covers [the first five](https://avanaken.github.io/biotech-catalyst-tracker-main/#/independent/first) and [all 47 additions](https://avanaken.github.io/biotech-catalyst-tracker-main/#/independent/added). Four companies overlap. Geron was already tracked. This adds 48 separate cash-flow valuations and research grades. These scenarios reuse selected financial inputs and source material. They do not certify the original asset estimates. A lead-only valuation can exclude options that investors value.
 
 Equity need shows the peak shortfall on the modeled launch path. An unfunded case exhausts its estimated equity. On funded paths the detail view tests the stock price falling by half or doubling before issuance. This changes only the price available for raising equity, with the same 20% discount and cap at pre-financing value. The CSV includes both sensitivities. The Geron schedule deducts tiered royalties up to the remaining cap. Atara's launch branch includes the contractual approval payment.

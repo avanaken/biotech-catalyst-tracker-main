@@ -36,7 +36,12 @@ test('financing sensitivity changes issuance without repricing the operating pla
     if(d.noRaise){assert.equal(stress,null);continue;}
     assert.ok(stress.lower<=b.value+1e-8&&b.value<=stress.higher+1e-8,t);
     const h=run(t,1,2*q);
-    near(h.pv,b.pv);near(h.need,b.need);near(h.value,stress.higher);
+    if(b.branches){
+      for(const [i,path] of b.branches.slice(0,-1).entries()){
+        near(h.branches[i].pv,path.pv);near(h.branches[i].need,path.need);
+      }
+    }else near(h.pv,b.pv);
+    near(h.need,b.need);near(h.value,stress.higher);
     if(!b.raise){near(stress.lower,b.value);near(stress.higher,b.value);}
   }
   const d=records.ACET,p=iv.inputs(d),z=iv.financing(d,p,2);
@@ -56,6 +61,40 @@ test('Atara approval milestone appears once and only benefits the launch branch'
   assert.deepEqual(v.rows.filter(r=>r.extra>0).map(r=>[r.y,r.extra]),[[2027,31]]);
   near(iv.calc(d,{...p,odds:0},10).value,v.failure);
   near(iv.calc({...d,milestone:0},p,10).failure,v.failure);
+});
+test('enGene weights launch timing after funding each separate path',()=>{
+  const d=records.ENGN,p=iv.inputs(d),q=1.88,v=iv.calc(d,p,q);
+  const [onTime,delayed,noLaunch]=v.branches;
+  near(onTime.weight,.385);near(delayed.weight,.165);near(noLaunch.weight,.45);
+  near(v.cash,204.075);near(v.value,1.33272,.00001);
+  near(onTime.need,63.74,.01);near(delayed.need-onTime.need,140);
+  near(onTime.issue,1.504);near(delayed.issue,.8*delayed.pre/d.shares);
+  near(v.need,onTime.need*.385+delayed.need*.165);
+  near(v.raise,v.need);
+  for(const branch of [onTime,delayed]){
+    const first=branch.rows.find(r=>r.main>0);
+    near(first.cost,p.spend+d.launchPremium+.45);
+    near(branch.rows.find(r=>r.y===first.y+4).cost,p.fixed);
+    near(branch.rows.find(r=>r.y===p.erosion).main,p.peak*.75);
+    near(branch.value,(branch.pre+branch.raise)/(d.shares+branch.added));
+  }
+  near(iv.calc(d,{...p,delay:0,odds:100},q).value,onTime.value);
+  near(iv.calc(d,{...p,delay:100,odds:100},q).value,delayed.value);
+  near(iv.calc(d,{...p,odds:0},q).value,noLaunch.value);
+  near(iv.calc(d,{...p,odds:0},q).need,0);
+  assert.ok(iv.valid(d,{...p,delay:101}));
+  assert.ok(iv.valid(d,{...p,erosion:2034}));
+  assert.ok(iv.valid(d,{...p,hold:-1}));
+});
+test('enGene receipts per start reconcile to peak sales and the quoted price',()=>{
+  const d=records.ENGN,p=iv.inputs(d),q=1.88,r=iv.required(d,p,q);
+  const base=iv.atVolume(d,p,q,1500,168000);
+  near(base.peak,252);near(base.value,iv.calc(d,p,q).value);
+  near(r.peak,292.703,.001);near(r.patients,1742.28,.01);
+  near(iv.atVolume(d,p,q,r.patients,p.unit).value,q);
+  near(iv.atVolume(d,p,q,1500,r.peak*1e6/1500).value,q);
+  assert.ok(iv.atVolume(d,p,q,1200,p.unit).value<q);
+  assert.ok(iv.atVolume(d,p,q,2000,p.unit).value>q);
 });
 test('compiled independent records match their separate research sources',async()=>{
   const {buildIndependent}=await import('../scripts/build-independent.mjs');
@@ -78,7 +117,7 @@ test('all paths balance, including financing, taxes and failure residuals',()=>{
     for(let i=0;i<3;i++){
       const p=iv.inputs(d,i),v=run(t,i);
       assert.equal(iv.valid(d,p),'');
-      for(const state of v.branches?.slice(0,3)??[v]){
+      for(const state of v.branches?.slice(0,-1)??[v]){
         const pv=state.rows.reduce((sum,r)=>{
           near(r.flow,r.gross-r.cost-r.tax-r.royalty-r.reserve);
           return sum+r.flow/(1+p.rate/100)**(r.y-2026.5);
@@ -89,7 +128,7 @@ test('all paths balance, including financing, taxes and failure residuals',()=>{
       if(v.branches){
         near(v.branches.reduce((n,b)=>n+b.weight,0),1);
         near(v.value,v.branches.reduce((n,b)=>n+b.value*b.weight,0));
-        near(v.branches[3].value,Math.max(0,(v.cash-p.fallback)/d.shares));
+        near(v.branches.at(-1).value,Math.max(0,(v.cash-p.fallback)/d.shares));
       }
       near(v.value,v.success*v.prob+v.failure*(1-v.prob));
       assert.ok(Number.isFinite(v.value)&&v.value>=0,t);

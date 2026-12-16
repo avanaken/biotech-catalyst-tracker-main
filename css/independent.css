@@ -106,3 +106,23 @@ table.iv-list th button:hover, table.iv-list th[aria-sort=ascending], table.iv-l
   .iv-tools .iv-mobile-sort {width:100%}
   .iv-tools .iv-mobile-sort select {flex:1}
 }
+
+/* Study outcomes and commercial assumptions in the enGene review. */
+.iv-research { margin:20px 0; }
+.iv-research p { margin:8px 0; }
+.iv-research .iv-scroll { max-width:100%; }
+.iv-research .grid { width:100%; }
+.iv-research tbody th { color:var(--ink); font-weight:500; text-align:left; text-transform:none; }
+.iv-research th,.iv-research td { padding:9px 13px; font-size:13px; letter-spacing:0; white-space:nowrap; }
+.iv-volume td { padding:2px; }
+.iv-volume button { width:100%; text-align:right; cursor:pointer; border:1px solid transparent; border-radius:4px; padding:8px 10px; background:transparent; color:var(--ink); }
+.iv-volume button.iv-up { color:var(--pos); }
+.iv-volume button.iv-down { color:var(--neg); }
+.iv-volume button:hover,.iv-volume button[aria-pressed="true"] { background:var(--accent-wash); border-color:var(--link); font-weight:600; }
+@media(max-width:660px) {
+  .iv-research th,.iv-research td { padding:7px; font-size:12px; }
+  .iv-research tr > :first-child { position:sticky; left:0; background:var(--bg); box-shadow:1px 0 var(--rule); z-index:1; }
+  .iv-research .iv-peers tr > :first-child { max-width:130px; white-space:normal; }
+  .iv-volume td { padding:1px; }
+  .iv-volume button { min-height:42px; padding:6px; }
+}

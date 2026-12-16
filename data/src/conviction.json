@@ -879,31 +879,35 @@
     ]
   },
   "ENGN": {
-    "driver": "With an assumed 55% launch probability and 3,000 annual courses, this case clears the quote. Lower persistence or a delayed filing could erase the difference.",
-    "test": "Check completion of the rolling filing and the complete response rate using all treated patients. Track retreatment and discontinuation relative to competing bladder-preserving options.",
+    "date": "2026-12-16",
+    "driver": "At the December 15 close of $1.88, my revised case requires about $293M peak US sales. A favorable FDA discussion helps filing readiness, while the cost of entering a competitive market and the risk of delay reduce the value to current holders.",
+    "test": "Look for the start of the US biologics application by year-end 2026, completion in H1 2027 and FDA acceptance for review. These are separate events. Check final durability and mid-2027 rinse data separately. Revisit cash use, salesforce commitments and insurance coverage before underwriting a launch.",
     "clinical": 3,
-    "commercial": 3,
+    "commercial": 2,
     "competition": 3,
     "confidence": 3,
     "finance": 3,
-    "rationale": "LEGEND reported a 56% complete response at any time among 120 evaluable patients. At 12 months the rate was 24% among 110 assessed. There was no randomized comparator.",
-    "date": "2026-12-15",
+    "rationale": "The 12-month response landmark looks similar to one approved precedent. Adoption is uncertain because other therapies have higher response rates in separate studies. Preliminary October liquidity should help pay for filing, but even on-time commercialization can require new capital.",
     "sources": [
       [
-        "November LEGEND efficacy and durability update",
+        "LEGEND results and filing guidance · Nov 11",
         "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-to-Initiate-a-BLA-Submission-for-Detalimogene-by-Year-End-and-Reports-New-Data-from-LEGEND-Trial-Pivotal-Cohort-1-in-BCG-Unresponsive-NMIBC/default.aspx"
       ],
       [
-        "enGene 8-K of 12 Nov 2026 (preliminary cash at 31 Oct 2026) with LEGEND release (Exhibit 99.3)",
+        "LEGEND slides 11–14 · exclusions and censoring",
+        "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
+      ],
+      [
+        "US market scenarios · August 2026",
+        "https://www.sec.gov/Archives/edgar/data/1980845/000119312526344559/engn-ex99_1.htm"
+      ],
+      [
+        "Preliminary October balance · 8-K",
         "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
       ],
       [
-        "enGene 10-Q for the quarter ended 31 Jul 2026",
+        "Shares, cash use and license terms · July 10-Q",
         "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
-      ],
-      [
-        "enGene 8-K of 7 May 2026 (interim LEGEND data)",
-        "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486d8k.htm"
       ]
     ]
   },
