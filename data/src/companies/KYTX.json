@@ -76,19 +76,6 @@
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526298979/kytx-20260708.htm"
   },
   {
-   "date": "2027-01-18",
-   "windowEnd": "2027-01-31",
-   "dateLabel": "Jan 2027",
-   "certainty": "estimated",
-   "event": "FDA BLA filing decision and priority review decision for miv-cel in stiff person syndrome (day 60 after submission; company announces acceptance, usually within about 74 days)",
-   "assetId": "miv-cel-stiff-person-syndrome",
-   "type": "Regulatory submission",
-   "importance": "medium",
-   "posPct": 80,
-   "winLooksLike": "BLA accepted with priority review, putting the decision date at about July 2027 (8 months from submission; the exact completion date is not disclosed, only that it was done by 12 Nov 2026). Standard review would push it to about Nov 2027.",
-   "sourceUrl": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
-  },
-  {
    "date": "2027-02-15",
    "windowEnd": "2027-03-31",
    "dateLabel": "Early 2027",
@@ -115,6 +102,19 @@
    "sourceUrl": "https://www.stocktitan.net/news/RNAC/"
   },
   {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-15",
+   "dateLabel": "15 Jun 2027 (PDUFA target action date, Priority Review)",
+   "certainty": "fixed",
+   "event": "FDA approval decision (PDUFA 15 Jun 2027) for miv-cel in stiff person syndrome; BLA accepted with Priority Review on 14 Dec 2026",
+   "assetId": "miv-cel-stiff-person-syndrome",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 82,
+   "winLooksLike": "Approval of miv-cel as the first stiff person syndrome therapy with a label covering adults with an inadequate response to immunotherapy, and no restrictions on treatment centers beyond the usual CAR-T set.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/kytx-ex99_1.htm"
+  },
+  {
    "date": "2027-06-30",
    "windowEnd": "2027-08-31",
    "dateLabel": "Mid-2027",
@@ -125,19 +125,6 @@
    "importance": "medium",
    "posPct": 85,
    "winLooksLike": "Enrollment of about 60 to 66 patients completed on or before mid-2027, which holds the 24-week readout to early 2028.",
-   "sourceUrl": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
-  },
-  {
-   "date": "2027-07-12",
-   "windowEnd": "2027-11-12",
-   "dateLabel": "Jul to Nov 2027",
-   "certainty": "estimated",
-   "event": "FDA approval decision (PDUFA date) for miv-cel in stiff person syndrome; about July 2027 if priority review (8 months from submission), about Nov 2027 if standard (12 months). Both assume submission completed on 12 Nov 2026; an earlier completion pulls the dates forward",
-   "assetId": "miv-cel-stiff-person-syndrome",
-   "type": "FDA decision",
-   "importance": "high",
-   "posPct": 82,
-   "winLooksLike": "Approval of miv-cel as the first stiff person syndrome therapy with a label covering adults with an inadequate response to immunotherapy, and no restrictions on treatment centers beyond the usual CAR-T set.",
    "sourceUrl": "https://www.stocktitan.net/news/KYTX/kyverna-therapeutics-announces-completion-of-bla-submission-for-miv-vdwkofr1wb98.html"
   },
   {
@@ -217,7 +204,7 @@
    "target": "CD19",
    "mechanism": "Autologous, fully human CD19-directed CAR T-cell therapy with CD28 co-stimulation that deeply and transiently depletes B cells, given as a single infusion after fludarabine and cyclophosphamide lymphodepletion.",
    "stage": "Filed",
-   "stageDetail": "Rolling BLA reported complete in the 12 Nov 2026 release (exact completion date not disclosed) with priority review requested under RMAT but not yet granted; FDA filing decision due within 60 days of submission (about Jan 2027); company cites a potential approval and launch in 2027.",
+   "stageDetail": "BLA reported complete in the 12 Nov 2026 release and accepted by the FDA on 14 Dec 2026 with Priority Review; PDUFA target action date 15 Jun 2027 (Kyverna release, 15 Dec 2026). The company targets a US launch shortly after approval.",
    "designations": "RMAT (stiff person syndrome, Jul 2024; generalized myasthenia gravis, Aug 2024; non-active secondary progressive MS, 2026); Orphan Drug (stiff person syndrome, Aug 2024, per the FY2025 10-K)",
    "rights": "Wholly owned by Kyverna worldwide. U.S. commercial supply from ElevateBio under a Clinical and Commercial Supply Agreement signed 27 Jul 2026 (five-year initial term per the 8-K summary; financial terms undisclosed). The CD19 CAR is licensed from the U.S. National Institutes of Health (NIH) with a low single-digit percent royalty on net sales; Kite/Gilead agreement terms not verified.",
    "econType": "owned",
@@ -240,7 +227,7 @@
    "efficacy": "Primary endpoint, timed 25-foot walk at week 16: median improvement 46% (p=0.0003); 81% (21/26) had a clinically meaningful gain of 20% or more. At one year, median improvement 49% (p<0.0001), 77% (20/26) still responders, 92% (24/26) free of chronic immunotherapy; secondary scales improved (p between 0.0003 and <0.0001). Published in JAMA Neurology on 9 Nov 2026.",
    "safety": "No high-grade cytokine release syndrome, immune effector cell-associated neurotoxicity or IEC-HS through one year. Grade 3/4 neutropenia in 4 patients at the primary analysis and 5 at one year; serious treatment-related adverse events in 3 patients, all resolved. Discontinuations not reported. Class risks (prolonged cytopenias, infections, secondary malignancy warning for CAR-T) apply.",
    "evidenceGaps": "Single-arm and open-label with a performance-based walking endpoint; n=26; median follow-up of the primary analysis was 6.5 months (range 4.4 to 12.2); no randomized control; durability and retreatment beyond one year unknown; commercial price and center network undisclosed.",
-   "nextCatalyst": "FDA filing decision and priority review decision about Jan 2027; approval decision about Jul 2027 (priority) or Nov 2027 (standard).",
+   "nextCatalyst": "FDA approval decision by the PDUFA target date of 15 Jun 2027 (Priority Review).",
    "competition": "No FDA-approved stiff person syndrome therapy exists (company statement); care is off-label IVIG, baclofen and benzodiazepines. Efgartigimod (argenx) is in investigator Phase 2 and Phase 2/3 trials, a Kedrion IVIG Phase 3 is not yet recruiting, and Adicet (Phase 1), CRISPR Therapeutics (Phase 1/2, not yet recruiting) and a Huashan Hospital CD20/BCMA CAR-T (Phase 1, not yet recruiting) are early. No cell-therapy rival is past Phase 1 or 1/2 in this indication.",
    "categoryName": "Stiff person syndrome",
    "categoryArea": "Neurology",
@@ -499,9 +486,14 @@
    "name": "ClinicalTrials.gov KYSA-6 NCT06193889",
    "date": "2026.07.29",
    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06193889"
+  },
+  {
+   "name": "Kyverna release: BLA accepted, Priority Review, PDUFA 15 Jun 2027 (8-K exhibit)",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/kytx-ex99_1.htm"
   }
  ],
- "researchNotes": "Model check: the draft read-out was rNPV $356M (stiff person syndrome $218M, myasthenia gravis $138M), equity $502M, $7.40 per diluted share. My corrected inputs lift stiff person syndrome peak sales to $325M (CEO price comment) and cut diluted shares to 65.6M. Scaling the draft read-out (I did not rerun the model): stiff person syndrome value if approved about $370M, rNPV about $288M; myasthenia gravis unchanged at $138M; equity about $572M, about $8.70 per diluted share, about 85% above $4.71. That is outside the 50% band, so I looked for the cause. (1) The model carries no corporate overhead: Q3 general and administrative expense was $15.9M (about $64M a year, up from $8.3M a year earlier) and R&D on programs I do not value (multiple sclerosis, lifecycle work) runs on top. Charging about $150M of present-value overhead through 2029 lowers equity to about $420M, or about $6.4 a share (+36%). (2) The model counts no future dilution; a raise of $150M at $4.71 adds about 32M shares. (3) The market may assign lower approval odds or a lower price than the $550K I assume. I keep my probabilities (82% and 60%) and do not force the model toward the share price. The analyst mean target of $30.40 is more than 3x my value; I could not close that gap (stockanalysis revenue forecasts are paywalled; 2027 revenue consensus shown as $18.0M). First-pass corrections: peak sales cut from $500M to $325M (stiff person syndrome) and from $1.2B to $500M (myasthenia gravis); the $1.6B 2032 consensus could not be found; net margin cut to 40%. Remaining development cost kept at $90M (stiff person syndrome) and $250M (myasthenia gravis); these include launch preparation and an allocated share of manufacturing and regulatory spend and are my estimates, not company figures. Draft errors fixed: ASH 2026 runs 12-15 Dec 2026, not 7 Dec; the January 2027 event is the FDA filing decision, not a priority-review decision date; the draft's $2.18 net cash per share was wrong ($2.30 per basic share); the draft claimed the 10-Q body was unreadable, but the cover page and financial statements are readable (63,221,970 shares at 6 Nov 2026 confirmed); the draft's 3.3M in-the-money option shares rested on an invented strike mix; the draft's claim that Finviz dated the one-year data 2 Sep was wrong (Finviz shows 24 Sep); gMG designations omitted Orphan (Apr 2024); a $450K price below oncology CAR-T conflicted with the CEO's stated intent. Unverified or unreadable: 10-Q notes and MD&A (Oxford rate and fees, ATM sales after 30 Sep, RSU count, going-concern wording, subsequent events), Kite/Gilead license royalties and the $3.75M related-party accrual, exact BLA completion date (so the priority-review date is a calculation from 12 Nov and could be earlier), and the cause of the price fall. Price path: $7.04 on 17 Sep to $4.71 on 25 Nov with no single trigger (largest one-day fall 10.7% on 5 Nov, cause not found); finviz lists a 2 Sep BioPharma Dive headline on autoimmune CAR-T scrutiny after Novartis and Bristol Myers Squibb study halts, which I did not open. Candidate causes, all inference: 24.5% short float, the $100M at-the-market overhang, about 4.4 quarters of cash, small stiff person syndrome market, no priority review yet, sector worry on autoimmune CAR-T, and the stock fading after the 24 Sep one-year data. ClinicalTrials.gov lists KYSA-8 at 27 enrolled versus 26 treated in company releases (company figure used); KYSA-6 is 66 on the registry versus about 60 in the 10-K. Stockanalysis lists 6 analysts and finviz 8. Programs left out of asset lines: non-active secondary progressive MS (RMAT; Stanford Phase 1 n=6 open-label, 4 of 5 sustained benefit at one year; strategy update guided by early 2027), valued at zero because a pivotal trial would cost more than $300M against a probability near 10%; KYV-102 (deprioritized per the 12 Nov 2026 release); lupus nephritis and systemic sclerosis studies (terminated per the colleague's registry check; reasons not verified); dermatomyositis, rheumatoid arthritis and ANCA vasculitis (investigator or Phase 1). Law-firm notices of 12 and 24 Nov 2026 are solicitations with no filed claim seen.",
+ "researchNotes": "Model check: the draft read-out was rNPV $356M (stiff person syndrome $218M, myasthenia gravis $138M), equity $502M, $7.40 per diluted share. My corrected inputs lift stiff person syndrome peak sales to $325M (CEO price comment) and cut diluted shares to 65.6M. Scaling the draft read-out (I did not rerun the model): stiff person syndrome value if approved about $370M, rNPV about $288M; myasthenia gravis unchanged at $138M; equity about $572M, about $8.70 per diluted share, about 85% above $4.71. That is outside the 50% band, so I looked for the cause. (1) The model carries no corporate overhead: Q3 general and administrative expense was $15.9M (about $64M a year, up from $8.3M a year earlier) and R&D on programs I do not value (multiple sclerosis, lifecycle work) runs on top. Charging about $150M of present-value overhead through 2029 lowers equity to about $420M, or about $6.4 a share (+36%). (2) The model counts no future dilution; a raise of $150M at $4.71 adds about 32M shares. (3) The market may assign lower approval odds or a lower price than the $550K I assume. I keep my probabilities (82% and 60%) and do not force the model toward the share price. The analyst mean target of $30.40 is more than 3x my value; I could not close that gap (stockanalysis revenue forecasts are paywalled; 2027 revenue consensus shown as $18.0M). First-pass corrections: peak sales cut from $500M to $325M (stiff person syndrome) and from $1.2B to $500M (myasthenia gravis); the $1.6B 2032 consensus could not be found; net margin cut to 40%. Remaining development cost kept at $90M (stiff person syndrome) and $250M (myasthenia gravis); these include launch preparation and an allocated share of manufacturing and regulatory spend and are my estimates, not company figures. Draft errors fixed: ASH 2026 runs 12-15 Dec 2026, not 7 Dec; the January 2027 event is the FDA filing decision, not a priority-review decision date; the draft's $2.18 net cash per share was wrong ($2.30 per basic share); the draft claimed the 10-Q body was unreadable, but the cover page and financial statements are readable (63,221,970 shares at 6 Nov 2026 confirmed); the draft's 3.3M in-the-money option shares rested on an invented strike mix; the draft's claim that Finviz dated the one-year data 2 Sep was wrong (Finviz shows 24 Sep); gMG designations omitted Orphan (Apr 2024); a $450K price below oncology CAR-T conflicted with the CEO's stated intent. Unverified or unreadable: 10-Q notes and MD&A (Oxford rate and fees, ATM sales after 30 Sep, RSU count, going-concern wording, subsequent events), Kite/Gilead license royalties and the $3.75M related-party accrual, exact BLA completion date (so the priority-review date is a calculation from 12 Nov and could be earlier), and the cause of the price fall. Price path: $7.04 on 17 Sep to $4.71 on 25 Nov with no single trigger (largest one-day fall 10.7% on 5 Nov, cause not found); finviz lists a 2 Sep BioPharma Dive headline on autoimmune CAR-T scrutiny after Novartis and Bristol Myers Squibb study halts, which I did not open. Candidate causes, all inference: 24.5% short float, the $100M at-the-market overhang, about 4.4 quarters of cash, small stiff person syndrome market, no priority review yet, sector worry on autoimmune CAR-T, and the stock fading after the 24 Sep one-year data. ClinicalTrials.gov lists KYSA-8 at 27 enrolled versus 26 treated in company releases (company figure used); KYSA-6 is 66 on the registry versus about 60 in the 10-K. Stockanalysis lists 6 analysts and finviz 8. Programs left out of asset lines: non-active secondary progressive MS (RMAT; Stanford Phase 1 n=6 open-label, 4 of 5 sustained benefit at one year; strategy update guided by early 2027), valued at zero because a pivotal trial would cost more than $300M against a probability near 10%; KYV-102 (deprioritized per the 12 Nov 2026 release); lupus nephritis and systemic sclerosis studies (terminated per the colleague's registry check; reasons not verified); dermatomyositis, rheumatoid arthritis and ANCA vasculitis (investigator or Phase 1). Law-firm notices of 12 and 24 Nov 2026 are solicitations with no filed claim seen. Daily update 15 Dec 2026: FDA accepted the miv-cel BLA in stiff person syndrome on 14 Dec 2026 with Priority Review and a PDUFA date of 15 Jun 2027; the company targets a US launch shortly after approval. No input changed: the approval odds rules do not move on acceptance, and launch year 2027.9 would move earlier by under half a year (Kyverna release, 15 Dec 2026).",
  "valueCase": {
   "whyCheap": "The market values Kyverna at an enterprise value of about $152M, essentially net cash of $145.6M plus a small premium for a filed stiff person syndrome BLA and an open-label myasthenia gravis Phase 3. The stock has fallen about 66% from its $13.67 high and from $7.04 on 17 Sep without a failed trial or FDA setback; no primary source explains the drop, but the pattern fits a funding overhang (cash lasts about 4.4 quarters, a $100M at-the-market program is live, 24.5% of the float is short) and doubts that a roughly 6,000-patient disease can carry a first-time commercial launch.",
   "marketFears": [

@@ -1508,17 +1508,38 @@ window.BT.changes = [
  },
  {
   "date": "2026-12-15",
-  "builtAt": "2026-12-15T21:51:47.015Z",
+  "builtAt": "2026-12-16T01:59:39.516Z",
   "checked": [
    "INVA",
-   "ZVRA"
+   "ZVRA",
+   "ABSI",
+   "RLAY",
+   "CGEM",
+   "MLTX",
+   "NRIX",
+   "PRLD",
+   "ARWR",
+   "KYTX",
+   "LTGO",
+   "ANIP",
+   "MESO",
+   "ABVX",
+   "DMRA",
+   "SLS",
+   "IAM",
+   "RGNX",
+   "GPCR",
+   "ANNX",
+   "PRAX",
+   "XENE",
+   "TNGX"
   ],
-  "summary": "Second reviews in Fable of Innoviva and Zevra, the only two of the 153 records before the 15 Dec coverage expansion that had stayed below the price with the costs and the stress test applied together; after the reviews neither does.",
+  "summary": "Second reviews in Fable of Innoviva and Zevra, the only two of the 153 records before the 15 Dec coverage expansion that had stayed below the price with the costs and the stress test applied together; after the reviews neither does. Later the same day: Relay's zovegalisib cleared its bar in vascular anomalies at ASH, with the FDA open to accelerated approval from a single-arm study, and its approval odds rose from 35% to 47%; Abivax's Q3 balance sheet lowered its cash. Kyverna (PDUFA 15 Jun 2027, Priority Review) and MoonLake (PDUFA 30 Sep 2027, standard) got decision dates without any value change.",
   "totals": {
-   "companies": 2,
-   "assets": 5,
-   "up": 0,
-   "down": 2
+   "companies": 4,
+   "assets": 6,
+   "up": 1,
+   "down": 3
   },
   "companies": [
    {
@@ -1709,6 +1730,75 @@ window.BT.changes = [
      {
       "title": "Zevra Form 10-Q, quarter ended 2026-09-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm"
+     }
+    ]
+   },
+   {
+    "ticker": "ABVX",
+    "name": "Abivax SA (ADR)",
+    "perShareOld": 50.99,
+    "perShareNew": 49.4,
+    "deltaPerShare": -1.58,
+    "deltaPct": -3.1,
+    "pipelineOldM": 3533.1,
+    "pipelineNewM": 3533.1,
+    "balanceSheetDeltaM": -151.1,
+    "sharesChanged": false,
+    "assets": [],
+    "why": "Q3 2026 results (14 Dec 2026): cash, equivalents and short-term investments EUR 1,037.7M at 30 Sep 2026 (about $1,182M at the 1.1395 dollars per euro implied by the release's own offering figures), against the $1,334M on file (June cash plus the July offering); borrowings EUR 0.8M. Share count unchanged (the release gives no total).",
+    "sources": [
+     {
+      "title": "Abivax Q3 2026 results release (6-K exhibit 99.1)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/a6-kpressreleaseq32026fina.htm"
+     }
+    ]
+   },
+   {
+    "ticker": "RLAY",
+    "name": "Relay Therapeutics, Inc.",
+    "perShareOld": 3.98,
+    "perShareNew": 4.1,
+    "deltaPerShare": 0.12,
+    "deltaPct": 2.9,
+    "pipelineOldM": 88.9,
+    "pipelineNewM": 116,
+    "balanceSheetDeltaM": 0,
+    "sharesChanged": false,
+    "assets": [
+     {
+      "id": "zovegalisib-vascular-anomalies",
+      "drug": "zovegalisib",
+      "indication": "PIK3CA-driven vascular anomalies (PIK3CA-related overgrowth spectrum, lymphatic and venous malformations) in adults and children",
+      "rNPVOldM": 45.6,
+      "rNPVNewM": 72.7,
+      "deltaM": 27.1,
+      "added": false,
+      "inputs": [
+       {
+        "field": "probability of approval (%)",
+        "old": 35,
+        "new": 47
+       },
+       {
+        "field": "probability of the next catalyst (%)",
+        "old": 57,
+        "new": 65
+       }
+      ],
+      "why": "Positive Phase 2 update that met the bar on file; approval odds 35% to 47% (about halfway toward the Phase 3 rate); next-catalyst odds set to the 65% on file for the 1H 2027 ReInspire readout.",
+      "sources": [
+       {
+        "title": "Relay release, 14 Dec 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm"
+       }
+      ]
+     }
+    ],
+    "why": "Updated ReInspire data at ASH (14 Dec 2026) cleared the bar on file: 75% volumetric response (24/32) at median 10 months, 61% at 12 weeks at the chosen 400 mg once-daily dose, clean safety, and the FDA confirmed possible accelerated approval from a single-arm pooled PROS and lymphatic malformation study, with topline by end of 2027. Approval odds for vascular anomalies raised from 35% to 47% under the positive Phase 2 rule.",
+    "sources": [
+     {
+      "title": "Relay release: updated ReInspire data at ASH 2026 (8-K exhibit 99.1)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm"
      }
     ]
    }
