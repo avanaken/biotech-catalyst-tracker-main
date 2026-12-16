@@ -1,0 +1,72 @@
+{
+  "asOf": "2026-12-15",
+  "lane": "Commercial",
+  "path": "franchise",
+  "debt": 0,
+  "adjustment": 0,
+  "launch": 2027,
+  "odds": [
+    100,
+    100,
+    100
+  ],
+  "tail": "biologic",
+  "noRaise": true,
+  "buffer": 0,
+  "name": "Delcath Systems",
+  "drug": "HEPZATO KIT and CHEMOSAT",
+  "cash": 104.3,
+  "shares": 41.02,
+  "current": 116,
+  "years": 5,
+  "peak": [
+    175,
+    300,
+    500
+  ],
+  "margin": [
+    80,
+    86,
+    89
+  ],
+  "spend": [
+    106,
+    108,
+    114
+  ],
+  "fixed": [
+    111,
+    130,
+    163
+  ],
+  "erosion": [
+    2032,
+    2035,
+    2038
+  ],
+  "rate": [
+    14,
+    12,
+    10
+  ],
+  "bridge": "September cash and investments totaled $104.3M with no debt. Q3’s 41.02M diluted shares include substantial dilution above the 36.07M basic average. I hold cash flat through Q4 and assume no additional financing.",
+  "thesis": "Delcath’s valuation depends on how often treatment centers use HEPZATO and how many years of high utilization precede competition. The concentrated indication limits the runway for extrapolating early growth.",
+  "evidence": "Q3 revenue reached $35.1M versus $20.6M last year. HEPZATO generated $32.7M. Operating income was $7.1M and cash from operations was $8.2M. Management guided to $115M–$117M in annual sales.",
+  "economics": "From $116M, reaching $300M in 2031 requires 21% annual growth. At an 86% contribution margin and $130M in mature spending, that leaves $128M before taxes and reinvestment. Q3 operating expenses annualize to about $96M.",
+  "method": "I pool US and European commercial sales and assign no separate value to additional tumor types. A gradual decline starting in 2035 assumes the center network slows competitive displacement. Earlier substitution and lower volumes drive the downside.",
+  "watch": "Check kits per active center and cash conversion. Separate the value of any new indication from utilization of today’s product before raising the peak.",
+  "sources": [
+    [
+      "Q3 2026 results and financial statements",
+      "https://investors.delcath.com/node/19206"
+    ],
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/872912/000162828026071915/0001628280-26-071915-index.htm"
+    ],
+    [
+      "FDA · Hepzato indication",
+      "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=271708"
+    ]
+  ]
+}

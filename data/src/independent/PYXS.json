@@ -1,0 +1,78 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Pyxis Oncology Inc.",
+  "drug": "Micvotabart pelidotin in head and neck cancer",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 55.57,
+  "debt": 0,
+  "adjustment": 81,
+  "shares": 121.44,
+  "current": 0,
+  "launch": 2031,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    190,
+    950,
+    2090
+  ],
+  "margin": [
+    49,
+    62,
+    70
+  ],
+  "spend": 92,
+  "fixed": 136,
+  "erosion": [
+    2041,
+    2043,
+    2045
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    6,
+    22,
+    43
+  ],
+  "fallback": 138,
+  "other": [
+    10,
+    30,
+    50
+  ],
+  "unit": 95000,
+  "basis": "Annual MICVO courses",
+  "bridge": "Starting liquidity $55.57M (2026-09), less $0M in debt and claims. Add $102M estimated net from the October $110M gross offering. Use 83.51M September shares plus 37.93M shares and pre-funded equivalents. Exclude unexercised regular warrants and proceeds. Leases stay in costs. I assume $21M of cash use through year-end 2026. 121.44M shares before modeled financing.",
+  "evidence": "On December 15 Pyxis reported confirmed responses in 7 of 10 HPV-positive and 6 of 12 HPV-unrelated evaluable patients with pembrolizumab. There was no concurrent pembrolizumab control.",
+  "thesis": "The early combination activity is interesting. Attribution and dose persistence are more important than the pooled response percentage.",
+  "watch": "Check response duration, discontinuations and results in the entire enrolled population. Inspect the warrant overhang alongside any new capital requirement.",
+  "economics": "The $950M base peak represents about 10,000 annual units at an assumed $95,000 net each. The base case assumes 10,000 annual ADC courses without including pembrolizumab sales. I assign $30M in base to other royalty rights. Warrant exercise could fund development but dilute the upside.",
+  "method": "I use 22% odds of a commercial launch. Failure consumes $138M in present value, including work through a decision and wind-down. I model 5 years to peak, with 38% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $92M in 2027 toward $136M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "October offering and Q3 filing",
+      "https://pyxisoncology.gcs-web.com/static-files/7ff9996d-9563-4bde-ac0e-dd9b6919a1bb#page=31"
+    ],
+    [
+      "Company update · www.sec.gov",
+      "https://www.sec.gov/Archives/edgar/data/1782223/000119312526496732/pyxs-20261215.htm"
+    ],
+    [
+      "Q3 2026 results · www.sec.gov",
+      "https://www.sec.gov/Archives/edgar/data/1782223/000119312526448604/pyxs-ex99_1.htm"
+    ],
+    [
+      "September SEC filing",
+      "https://www.sec.gov/Archives/edgar/data/1782223/000119312526448612/0001193125-26-448612-index.htm"
+    ],
+    [
+      "StockAnalysis PYXS statistics",
+      "https://stockanalysis.com/stocks/pyxs/statistics/"
+    ]
+  ]
+}

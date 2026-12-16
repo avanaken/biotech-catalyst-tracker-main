@@ -1,0 +1,82 @@
+{
+  "asOf": "2026-12-15",
+  "name": "MBX Biosciences Inc.",
+  "drug": "Canvuparatide in hypoparathyroidism",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 481.59,
+  "debt": 0,
+  "adjustment": 331.6,
+  "shares": 54.87,
+  "current": 0,
+  "launch": 2029,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    345,
+    1265,
+    2645
+  ],
+  "margin": [
+    61,
+    73,
+    79
+  ],
+  "spend": 194,
+  "fixed": 199,
+  "erosion": [
+    2040,
+    2042,
+    2044
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    34,
+    60,
+    79
+  ],
+  "fallback": 325,
+  "other": [
+    0,
+    400,
+    1800
+  ],
+  "unit": 115000,
+  "basis": "PTH replacement patient-years",
+  "bridge": "Starting liquidity $481.59M (2026-09), less $0M in debt and claims. Include an estimated $375.6M net from the December base offering with 5.265M new shares already included. No overallotment assumed. I assume $44M of cash use through year-end 2026. 54.87M shares on the tracker’s share basis.",
+  "evidence": "The Phase 3 oPTimize trial is enrolling. Separately, MBX 4291 showed up to 10.6% mean weight loss at week 12 versus 0.3% on pooled placebo. This is early evidence on a different asset.",
+  "thesis": "Weekly PTH replacement has a validated market. A large share of equity value may still require a competitive obesity product on top of the endocrine franchise.",
+  "watch": "Look for stable calcium without conventional supplements in oPTimize. Test longer-term weight loss, discontinuation and tolerability before raising the obesity contribution.",
+  "economics": "The $1,265M base peak represents about 11,000 annual units at an assumed $115,000 net each. I use 11,000 treated patient-years for weekly PTH. Other present value for obesity is $0, $400M or $1.8B. The base roughly discounts $3B potential net sales at a 30% cash margin, five times that annual cash flow and 9% risk weight. Other programs receive no credit.",
+  "method": "I use 60% odds of a commercial launch. Failure consumes $325M in present value, including work through a decision and wind-down. I model 5 years to peak, with 27% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $194M in 2027 toward $199M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "December financing and proceeds",
+      "https://www.sec.gov/Archives/edgar/data/1776111/000119312526494446/mbx-20261210.htm"
+    ],
+    [
+      "Form 10-Q for MBX Biosciences INC filed 11/09/2026",
+      "https://investors.mbxbio.com/static-files/3cb2cce9-a953-4fb9-a64a-ab46881bf7ea#page=10"
+    ],
+    [
+      "Company update · rss.globenewswire.com",
+      "https://rss.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html"
+    ],
+    [
+      "Q3 2026 results · mbxbio.gcs-web.com",
+      "https://mbxbio.gcs-web.com/news-releases/news-release-details/mbx-biosciences-reports-third-quarter-2026-financial-results-and"
+    ],
+    [
+      "September SEC filing",
+      "https://www.sec.gov/Archives/edgar/data/1776111/000119312526453583/0001193125-26-453583-index.htm"
+    ],
+    [
+      "StockAnalysis MBX",
+      "https://stockanalysis.com/stocks/mbx/"
+    ]
+  ]
+}

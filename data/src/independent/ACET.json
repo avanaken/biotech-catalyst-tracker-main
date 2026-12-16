@@ -1,0 +1,83 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Adicet Bio",
+  "drug": "Prula-cel in lupus nephritis",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 100.9,
+  "debt": 0,
+  "adjustment": -19,
+  "shares": 10.764429,
+  "current": 0,
+  "launch": 2031,
+  "years": 4,
+  "tail": "biologic",
+  "buffer": 20,
+  "peak": [
+    300,
+    500,
+    850
+  ],
+  "odds": [
+    5,
+    18,
+    38
+  ],
+  "erosion": [
+    2038,
+    2041,
+    2044
+  ],
+  "margin": [
+    47,
+    58,
+    66
+  ],
+  "spend": [
+    80,
+    83,
+    90
+  ],
+  "fixed": [
+    85,
+    105,
+    130
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "fallback": [
+    95,
+    90,
+    85
+  ],
+  "other": [
+    0,
+    10,
+    25
+  ],
+  "unit": 250000,
+  "basis": "Annual lupus nephritis treatment courses across major markets",
+  "bridge": "September cash and investments of $100.9M less $19M estimated Q4 use, against $59.2M operating outflow through September. November 3 common shares of 9.362M plus 1.403M September pre-funded warrants exclude awards. Management projects runway into H2 2027 and flags substantial doubt about continuing as a going concern.",
+  "thesis": "An off-the-shelf CAR-T could help patients with persistent kidney disease. The key question for current holders is whether Adicet can secure a partner or raise money on better terms before a pivotal trial absorbs the cash.",
+  "evidence": "At the August 28 cutoff, 22 lupus patients had at least six months of follow-up and 13 had reached a year. At one year 50% of evaluable nephritis patients achieved complete renal response. The uncontrolled design and short follow-up limit confidence. Grade 3 or worse infections occurred in 8.3% of safety patients.",
+  "economics": "Assume $250,000 net per completed course. Annual volume of 1,200, 2,000 or 3,400 newly treated refractory patients implies $300M, $500M or $850M peak sales. Base requires roughly 200 centers each starting ten patients a year across major markets. Capacity and price are hypotheses. No paid retreatment or separate backlog. Competition and easier outpatient alternatives could limit referrals.",
+  "method": "I assign 18% base launch odds to an early renal signal awaiting confirmation. Annual fixed costs rise from $83M in 2027 to $105M at peak. Production, distribution, licensing and variable sales costs take 42% of base sales. Assume $20M minimum liquidity and equity issued at a discount to the quote. Failure costs of $85M–$95M cover development and wind-down. For nonrenal lupus licensing I assume 0%, 10% or 25% odds of $100M net present proceeds, retained even after a kidney-specific miss. A platform safety issue could erase this value.",
+  "watch": "In Q1 2027 look for one-year outcomes across roughly 22 patients, a clear renal trial design and feedback on broader lupus development. Compare financing terms with the assumed discounted equity raise.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm"
+    ],
+    [
+      "November financial and regulatory update",
+      "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+    ],
+    [
+      "September prula-cel clinical results",
+      "https://investor.adicetbio.com/news-releases/news-release-details/adicet-bio-announces-positive-safety-and-efficacy-data-prula-cel/"
+    ]
+  ]
+}

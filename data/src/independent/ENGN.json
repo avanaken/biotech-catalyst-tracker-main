@@ -1,0 +1,81 @@
+{
+  "asOf": "2026-12-15",
+  "name": "enGene Therapeutics Inc.",
+  "drug": "Detalimogene in BCG-unresponsive bladder cancer",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 245.8,
+  "debt": 27.7,
+  "adjustment": -14,
+  "shares": 69.75,
+  "current": 0,
+  "launch": 2028,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    68,
+    255,
+    595
+  ],
+  "margin": [
+    51,
+    65,
+    72
+  ],
+  "spend": 93,
+  "fixed": 78,
+  "erosion": [
+    2038,
+    2040,
+    2042
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    32,
+    55,
+    76
+  ],
+  "fallback": 139,
+  "unit": 85000,
+  "basis": "New bladder treatment courses",
+  "bridge": "Starting liquidity $245.8M (2026-10), less $27.7M in debt and claims. I use preliminary October cash and the loan including the end charge. I assume $14M of cash use through year-end 2026. 69.75M shares on the tracker’s share basis.",
+  "evidence": "LEGEND reported a 56% complete response at any time among 120 evaluable patients. At 12 months the rate was 24% among 110 assessed. There was no randomized comparator.",
+  "thesis": "Office administration could help initial use, but limited durable responses may restrict repeat prescribing even with approval.",
+  "watch": "Check completion of the rolling filing and the complete response rate using all treated patients. Track retreatment and discontinuation relative to competing bladder-preserving options.",
+  "economics": "The $255M base peak represents about 3,000 annual units at an assumed $85,000 net each. My base assumes 300 urology practices start ten patients a year each. I leave out earlier disease and value courses at an average collected amount, allowing for incomplete treatment.",
+  "method": "I use 55% odds of a commercial launch. Failure consumes $139M in present value, including work through a decision and wind-down. I model 5 years to peak, with 35% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $93M in 2027 toward $78M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "November LEGEND efficacy and durability update",
+      "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-to-Initiate-a-BLA-Submission-for-Detalimogene-by-Year-End-and-Reports-New-Data-from-LEGEND-Trial-Pivotal-Cohort-1-in-BCG-Unresponsive-NMIBC/default.aspx"
+    ],
+    [
+      "enGene 8-K of 12 Nov 2026 (preliminary cash at 31 Oct 2026) with LEGEND release (Exhibit 99.3)",
+      "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
+    ],
+    [
+      "enGene 10-Q for the quarter ended 31 Jul 2026",
+      "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
+    ],
+    [
+      "enGene 8-K of 7 May 2026 (interim LEGEND data)",
+      "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486d8k.htm"
+    ],
+    [
+      "enGene 8-K and LEGEND Cohort 1 release (11 Nov 2026)",
+      "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+    ],
+    [
+      "enGene interim LEGEND results release (7 May 2026)",
+      "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486dex991.htm"
+    ],
+    [
+      "ClinicalTrials.gov NCT04752722",
+      "https://clinicaltrials.gov/study/NCT04752722"
+    ]
+  ]
+}

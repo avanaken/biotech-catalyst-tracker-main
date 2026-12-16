@@ -1,0 +1,69 @@
+{
+  "asOf": "2026-12-15",
+  "name": "CytomX Therapeutics Inc.",
+  "drug": "Varsetatug masetecan in colorectal cancer",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 348,
+  "debt": 4.4,
+  "adjustment": -23,
+  "shares": 218,
+  "current": 0,
+  "launch": 2031,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    255,
+    1275,
+    2975
+  ],
+  "margin": [
+    52,
+    65,
+    71
+  ],
+  "spend": 106,
+  "fixed": 147,
+  "erosion": [
+    2041,
+    2043,
+    2045
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    6,
+    23,
+    43
+  ],
+  "fallback": 205,
+  "unit": 85000,
+  "basis": "Metastatic colorectal cancer courses",
+  "bridge": "Starting liquidity $348M (2026-09), less $4.4M in debt and claims. I assume $23M of cash use through year-end 2026. 218M shares on the tracker’s share basis.",
+  "evidence": "The EpCAM-targeted program is in early monotherapy development, with interim data expected at the January gastrointestinal cancers symposium. Its design alone does not establish selectivity in patients.",
+  "thesis": "An active ADC in refractory colorectal cancer could justify investment. The margin for error narrows if adverse effects limit how long patients stay on treatment.",
+  "watch": "At the next update check confirmed response across all evaluable patients, progression-free follow-up, dose interruptions and serious gastrointestinal events.",
+  "economics": "The $1,275M base peak represents about 15,000 annual units at an assumed $85,000 net each. I assume 15,000 annual global treatment courses. The high case needs earlier use. CX-801 and any new partner signing payment are excluded from the base case.",
+  "method": "I use 23% odds of a commercial launch. Failure consumes $205M in present value, including work through a decision and wind-down. I model 5 years to peak, with 35% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $106M in 2027 toward $147M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "CytomX Therapeutics Announces Q3 2026 Financial Results and Provides Business Update",
+      "https://ir.cytomx.com/node/13696/pdf#page=1"
+    ],
+    [
+      "Company update · ir.cytomx.com",
+      "https://ir.cytomx.com/news-releases/news-release-details/cytomx-therapeutics-present-interim-phase-1-data-varsetatug/"
+    ],
+    [
+      "Q3 2026 results · cytomx.gcs-web.com",
+      "https://cytomx.gcs-web.com/news-releases/news-release-details/cytomx-therapeutics-report-third-quarter-2026-financial-results"
+    ],
+    [
+      "stockanalysis CTMX statistics",
+      "https://stockanalysis.com/stocks/ctmx/statistics/"
+    ]
+  ]
+}

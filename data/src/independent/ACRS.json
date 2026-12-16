@@ -1,0 +1,73 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Aclaris Therapeutics, Inc.",
+  "drug": "ATI-052 in type 2 inflammation",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 204.6,
+  "debt": 0,
+  "adjustment": 26.5,
+  "shares": 165.1,
+  "current": 0,
+  "launch": 2032,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    345,
+    1380,
+    3450
+  ],
+  "margin": [
+    48,
+    59,
+    68
+  ],
+  "spend": 82,
+  "fixed": 155,
+  "erosion": [
+    2042,
+    2044,
+    2046
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    7,
+    21,
+    42
+  ],
+  "fallback": 170,
+  "unit": 23000,
+  "basis": "Annual biologic treatment equivalents",
+  "bridge": "Starting liquidity $204.6M (2026-09), less $0M in debt and claims. Add an estimated $46.5M net from October equity, with shares and pre-funded equivalents included. I assume $20M of cash use through year-end 2026. 165.1M shares on the tracker’s share basis.",
+  "evidence": "Early dermatitis and asthma studies showed activity. The separate anti-TSLP antibody bosakitug missed its Phase 2 dermatitis endpoint. Neither result establishes efficacy in eosinophilic esophagitis.",
+  "thesis": "Dual blockade must add symptomatic benefit beyond established biologics. A separate failure makes the contribution from TSLP less certain.",
+  "watch": "Check randomized swallowing symptoms alongside tissue response. Require a clear advantage before including substantial asthma sales.",
+  "economics": "The $1,380M base peak represents about 60,000 annual units at an assumed $23,000 net each. The base case assumes 60,000 patient-years across indications. The bear case limits use to a niche. No stand-alone credit for bosakitug or modzatinib.",
+  "method": "I use 21% odds of a commercial launch. Failure consumes $170M in present value, including work through a decision and wind-down. I model 5 years to peak, with 41% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $82M in 2027 toward $155M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Aclaris Therapeutics Reports Third Quarter 2026 Financial Results and Provides Corporate and",
+      "https://www.globenewswire.com/de/news-release/2026/11/05/3396210/37216/en/aclaris-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-and-clinical-update.html"
+    ],
+    [
+      "Aclaris Q3 2026 results release (5 Nov 2026)",
+      "https://finviz.com/news/416692/aclaris-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-and-clinical-update"
+    ],
+    [
+      "stockanalysis.com ACRS price history (close 10 Dec 2026)",
+      "https://stockanalysis.com/stocks/acrs/history/"
+    ],
+    [
+      "ACRS quote",
+      "https://stockanalysis.com/stocks/acrs/"
+    ],
+    [
+      "Aclaris: top-line Phase 2 results for bosakitug (ATI-045) in atopic dermatitis",
+      "https://finviz.com/news/422894/aclaris-therapeutics-announces-top-line-phase-2-results-for-its-anti-tslp-monoclonal-antibody-bosakitug-ati-045-in-atopic-dermatitis-ad"
+    ]
+  ]
+}

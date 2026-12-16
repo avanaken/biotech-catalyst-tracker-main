@@ -1,0 +1,76 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Ocugen Inc.",
+  "drug": "OCU400 in retinitis pigmentosa",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 84.6,
+  "debt": 130,
+  "adjustment": -17,
+  "shares": 339.3,
+  "current": 0,
+  "launch": 2029,
+  "years": 4,
+  "tail": "biologic",
+  "peak": [
+    170,
+    680,
+    1530
+  ],
+  "margin": [
+    39,
+    54,
+    65
+  ],
+  "spend": 86,
+  "fixed": 106,
+  "erosion": [
+    2035,
+    2037,
+    2039
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    13,
+    39,
+    62
+  ],
+  "fallback": 100,
+  "unit": 425000,
+  "basis": "New retinal treatment courses",
+  "liquidity": 67.6,
+  "converts": [
+    [
+      130,
+      48.46226
+    ]
+  ],
+  "bridge": "Starting liquidity $84.6M (2026-09), less $130M in debt and claims. Use $130M note principal with potential conversion near $2.68. The reported liquidity figure includes restricted cash, so usable funds may be slightly lower. I assume $17M of cash use through year-end 2026. 339.3M shares on the tracker’s share basis.",
+  "evidence": "The pivotal program is testing a modifier therapy across retinitis pigmentosa populations. Regional licensing and provisional authorization in the Bahamas leave the US efficacy test unresolved.",
+  "thesis": "A mutation-independent treatment would expand eligibility. A favorable result needs to apply across the genotypes expected to make up sales.",
+  "watch": "Check the Phase 3 functional endpoint, missing visits and consistency by genotype. Review cash before a launch, including the potential note conversion.",
+  "economics": "The $680M base peak represents about 1,600 annual units at an assumed $425,000 net each. My base peak needs 80 centers treating 20 new patients a year. I assume falling volume as prevalent patients are treated, blended regional receipts and no separate OCU410 sales.",
+  "method": "I use 39% odds of a commercial launch. Failure consumes $100M in present value, including work through a decision and wind-down. I model 4 years to peak, with 46% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $86M in 2027 toward $106M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930.htm"
+    ],
+    [
+      "Q3 2026 results · ir.ocugen.com",
+      "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
+    ],
+    [
+      "StockAnalysis OCGN statistics",
+      "https://stockanalysis.com/stocks/ocgn/statistics/"
+    ],
+    [
+      "StockAnalysis OCGN news",
+      "https://stockanalysis.com/stocks/ocgn/"
+    ]
+  ]
+}

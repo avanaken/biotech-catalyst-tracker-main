@@ -13,6 +13,7 @@ export function buildIndependent(src) {
     const fail=message=>{throw new Error(name+' — '+message);};
     if(!/^[A-Z0-9.-]+$/.test(t)||!fs.existsSync(path.join(src,'companies',name)))fail('missing company');
     for(const key of ['asOf','name','drug','lane','thesis','watch','method','bridge','economics','evidence'])if(!d[key])fail(key);
+    if(!['Clinical','Filed','Commercial'].includes(d.lane))fail('unrecognized development stage');
     if(!d.sources?.length||d.sources.some(([label,url])=>!label||!url.startsWith('https://')))fail('missing sources');
     for(let i=0;i<3;i++){
       const p=IV.inputs(d,i), err=IV.valid(d,p);

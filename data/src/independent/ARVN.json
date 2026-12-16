@@ -1,0 +1,82 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Arvinas Inc.",
+  "drug": "Zaloblideg in lymphoma and Veppanu royalties",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 558.4,
+  "debt": 0,
+  "adjustment": -47,
+  "shares": 65.5,
+  "current": 0,
+  "launch": 2031,
+  "years": 5,
+  "tail": "small",
+  "peak": [
+    250,
+    1125,
+    2625
+  ],
+  "margin": [
+    58,
+    72,
+    78
+  ],
+  "spend": 214,
+  "fixed": 172,
+  "erosion": [
+    2039,
+    2041,
+    2043
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    7,
+    24,
+    45
+  ],
+  "fallback": 354,
+  "other": [
+    40,
+    160,
+    330
+  ],
+  "unit": 125000,
+  "basis": "Annual zaloblideg courses",
+  "bridge": "Starting liquidity $558.4M (2026-09), less $0M in debt and claims. I assume $47M of cash use through year-end 2026. 65.5M shares on the tracker’s share basis.",
+  "evidence": "The ASH report included 53% overall response and 33% complete response in an early T-cell lymphoma subgroup. Rigel commercialization proceeds on Veppanu are shared equally with Pfizer.",
+  "thesis": "The liquid balance and licensed breast cancer therapy buy time. A meaningful rerating requires a second drug with durable activity in lymphoma.",
+  "watch": "Look for sustained complete responses in larger cohorts and reconcile reported Veppanu royalties with end-market sales. Reassess spending if several combinations advance together.",
+  "economics": "The $1,125M base peak represents about 9,000 annual units at an assumed $125,000 net each. My lead case requires 9,000 annual lymphoma courses. Rigel pays mid-teens to mid-twenties royalties before the split. I use a 10% net proxy on $400M peak Veppanu sales at about four times royalty receipts for $160M present value. I exclude ARV-102.",
+  "method": "I use 24% odds of a commercial launch. Failure consumes $354M in present value, including work through a decision and wind-down. I model 5 years to peak, with 28% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $214M in 2027 toward $172M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069464/arvn-20260930.htm"
+    ],
+    [
+      "Company update · www.globenewswire.com",
+      "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
+    ],
+    [
+      "Q3 2026 results · ir.arvinas.com",
+      "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2026-financial-results-and/"
+    ],
+    [
+      "Arvinas Q3 2026 earnings release (SEC)",
+      "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+    ],
+    [
+      "September SEC filing",
+      "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069464/0001628280-26-069464-index.htm"
+    ],
+    [
+      "StockAnalysis ARVN overview and news",
+      "https://stockanalysis.com/stocks/arvn/"
+    ]
+  ]
+}

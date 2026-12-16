@@ -1,0 +1,91 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Lakefront Biotherapeutics",
+  "drug": "Gamgertamig · autoimmune cytopenias",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 2177.69,
+  "debt": 0,
+  "adjustment": 0,
+  "shares": 65,
+  "current": 0,
+  "launch": 2030,
+  "years": 7,
+  "erosion": [
+    2038,
+    2041,
+    2044
+  ],
+  "tail": "biologic",
+  "peak": [
+    360,
+    1320,
+    3000
+  ],
+  "odds": [
+    12,
+    30,
+    50
+  ],
+  "rate": [
+    15,
+    12,
+    10
+  ],
+  "margin": [
+    13,
+    16,
+    19.5
+  ],
+  "spend": [
+    190,
+    165,
+    150
+  ],
+  "fixed": [
+    50,
+    35,
+    30
+  ],
+  "other": [
+    0,
+    0,
+    0
+  ],
+  "buffer": 100,
+  "fallback": [
+    730,
+    430,
+    245
+  ],
+  "unit": 120000,
+  "basis": "annual treatment courses",
+  "bridge": "I translate the midpoint of €2.00–2.05B year-end guidance at $1.0754 per euro. This already reflects the acquisition upfront payment and planned buyback activity. I assume zero financial debt and expense leases. After the 1.99M share repurchase against 65.90M issued, I allow 65M diluted shares with no further buyback credit. Cash is sensitive to exchange rates and capital allocation.",
+  "thesis": "The equity trades close to projected cash. A failed trial could still consume hundreds of millions. To add value, Lakefront needs enough royalty income to cover the development costs it shares with Gilead.",
+  "evidence": "At ASH, 25 of 26 evaluable immune thrombocytopenia patients responded. Of those, 21 remained in response. Follow-up among all 29 was a median 170 days. All 11 evaluable autoimmune hemolytic anemia patients responded, six still responding. Small uncontrolled cohorts leave durability and retreatment uncertain.",
+  "economics": "I use one launch event for the two related diseases. Outside Greater China I assume $120,000 net per course and 3,000, 11,000 or 25,000 annual courses without automatic yearly repeats. Gilead commercializes and pays 20–23%. Lakefront owes half of Keymed’s 7–14%, leaving 13–19.5% before costs. At 16% my base produces $211M of peak royalties.",
+  "method": "My 30% launch chance discounts early response for limited follow-up. Lakefront funds pre-registration studies and half of registration-enabling development. Base costs taper from $165M to $35M. The 2% sales reserve approximates contingent obligations of up to $250M for the acquisition plus $152.5M for Keymed. It defers early payments and can exceed the combined cap in bull. I omit potential Gilead milestones and interest. Failure costs span early termination to late failure, with $430M base near management’s projected cash use through approval. I exclude unrelated deals.",
+  "watch": "Look for 2027 registrational trial starts, sustained responses after B cell recovery, infections and retreatment. Reconcile actual cash use against management’s projection of at least €1.6B remaining after funding to first approval.",
+  "sources": [
+    [
+      "ASH 2026 follow-up and denominators",
+      "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+    ],
+    [
+      "Gilead and Keymed rights and costs",
+      "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
+    ],
+    [
+      "Q3 cash outlook and repurchases",
+      "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-reports-nine-months-2026-financial-results-and-provides-business-update/"
+    ],
+    [
+      "August share denominator",
+      "https://lakefrontbio.com/press-releases/lakefront-receives-transparency-notification-from-bank-of-america-2/"
+    ],
+    [
+      "December 14 ECB exchange rate",
+      "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261214.pdf#page=1"
+    ]
+  ]
+}

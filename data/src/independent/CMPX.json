@@ -1,0 +1,73 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Compass Therapeutics, Inc.",
+  "drug": "Tovecimig in biliary tract cancer",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 163.1,
+  "debt": 0,
+  "adjustment": -16,
+  "shares": 186.8,
+  "current": 0,
+  "launch": 2030,
+  "years": 4,
+  "tail": "biologic",
+  "peak": [
+    100,
+    320,
+    640
+  ],
+  "margin": [
+    52,
+    63,
+    70
+  ],
+  "spend": 62,
+  "fixed": 76,
+  "erosion": [
+    2040,
+    2042,
+    2044
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    9,
+    27,
+    51
+  ],
+  "fallback": 115,
+  "unit": 80000,
+  "basis": "Second-line treatment courses",
+  "bridge": "Starting liquidity $163.1M (2026-09), less $0M in debt and claims. I assume $16M of cash use through year-end 2026. 186.8M shares on the tracker’s share basis.",
+  "evidence": "COMPANION-002 reported 18.0% versus 5.3% response and longer progression-free survival. Overall survival was not statistically significant.",
+  "thesis": "The response advantage has to support a credible filing. Another survival study would extend spending before a short-course launch.",
+  "watch": "Look for written regulatory agreement on the evidence required. Revisit both launch timing and capital needs if a new randomized study is needed.",
+  "economics": "The $320M base peak represents about 4,000 annual units at an assumed $80,000 net each. I assume 4,000 courses globally at a blended price that reflects limited time on treatment. The bear case captures narrower eligibility. I exclude earlier antibodies.",
+  "method": "I use 27% odds of a commercial launch. Failure consumes $115M in present value, including work through a decision and wind-down. I model 4 years to peak, with 37% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $62M in 2027 toward $76M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007258/cmpx20260930_10q.htm"
+    ],
+    [
+      "Compass Q3 2026 results release (Nov 2026)",
+      "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+    ],
+    [
+      "stockanalysis.com CMPX price history (close 10 Dec 2026)",
+      "https://stockanalysis.com/stocks/cmpx/history/"
+    ],
+    [
+      "stockanalysis.com CMPX statistics (shares, cash flow, target)",
+      "https://stockanalysis.com/stocks/cmpx/statistics/"
+    ],
+    [
+      "CMPX quote",
+      "https://stockanalysis.com/stocks/cmpx/"
+    ]
+  ]
+}

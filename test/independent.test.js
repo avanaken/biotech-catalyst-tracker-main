@@ -9,10 +9,54 @@ const sandbox=vm.createContext({window:{}});
 for(const file of ['companies','independent']){
   vm.runInContext(fs.readFileSync(path.join(root,'data',file+'.js'),'utf8'),sandbox);
 }
-const {companies,independent:records}=sandbox.window.BT;
+const {companies,independent:records,diligence}=sandbox.window.BT;
 const near=(a,b,tol=1e-6)=>assert.ok(Math.abs(a-b)<tol,String(a)+' vs '+b);
 const price=t=>companies.find(c=>c.ticker===t).market.price;
 const run=(t,i=1,q=price(t))=>iv.calc(records[t],iv.inputs(records[t],i),q);
+const coverage=require('../data/src/coverage.json');
+const expansion=new Set([...coverage.first,...coverage.added]);
+test('the 47 additions and original five have sourced independent valuations and reviews',()=>{
+  assert.equal(coverage.added.length,47);
+  assert.equal(expansion.size,48);
+  assert.deepEqual(coverage.first.filter(t=>!coverage.added.includes(t)),['GERN']);
+  for(const t of expansion){
+    const d=records[t],r=diligence[t];
+    assert.ok(d&&r,t);
+    assert.ok(['Commercial','Filed','Clinical'].includes(d.lane),t);
+    assert.ok(new Set(d.sources.map(pair=>pair[1])).size>=3,t);
+    assert.ok(r.sources.length>=2&&r.test&&r.driver,t);
+    const [lo,mid,hi]=[0,1,2].map(i=>run(t,i).value);
+    assert.ok(lo<=mid&&mid<=hi,t);
+  }
+});
+test('financing sensitivity changes issuance without repricing the operating plan',()=>{
+  for(const t of expansion){
+    const d=records[t],p=iv.inputs(d),q=price(t),b=run(t);
+    const stress=iv.financing(d,p,q);
+    if(d.noRaise){assert.equal(stress,null);continue;}
+    assert.ok(stress.lower<=b.value+1e-8&&b.value<=stress.higher+1e-8,t);
+    const h=run(t,1,2*q);
+    near(h.pv,b.pv);near(h.need,b.need);near(h.value,stress.higher);
+    if(!b.raise){near(stress.lower,b.value);near(stress.higher,b.value);}
+  }
+  const d=records.ACET,p=iv.inputs(d),z=iv.financing(d,p,2);
+  assert.ok(z.higher>z.lower);
+  assert.equal(iv.financing(d,p,null),null);
+});
+test('Geron charges US royalties once and stops at the applicable repayment cap',()=>{
+  const d=records.GERN,p=iv.inputs(d);
+  const total=peak=>iv.calc(d,{...p,peak,erosion:2045},.8916).rows.reduce((s,r)=>s+r.royalty,0);
+  near(run('GERN').rows[0].royalty,run('GERN').rows[0].main*.93*.0775);
+  near(total(500),218);
+  near(total(5000),174.25);
+  near(run('GERN').cash,337.5-125-6);
+});
+test('Atara approval milestone appears once and only benefits the launch branch',()=>{
+  const d=records.ATRA,p=iv.inputs(d),v=run('ATRA');
+  assert.deepEqual(v.rows.filter(r=>r.extra>0).map(r=>[r.y,r.extra]),[[2027,31]]);
+  near(iv.calc(d,{...p,odds:0},10).value,v.failure);
+  near(iv.calc({...d,milestone:0},p,10).failure,v.failure);
+});
 test('compiled independent records match their separate research sources',async()=>{
   const {buildIndependent}=await import('../scripts/build-independent.mjs');
   assert.equal(buildIndependent(path.join(root,'data/src')),fs.readFileSync(path.join(root,'data/independent.js'),'utf8'));

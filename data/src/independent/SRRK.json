@@ -1,0 +1,71 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Scholar Rock Holding Corporation",
+  "drug": "Isembyld in spinal muscular atrophy",
+  "lane": "Commercial",
+  "path": "franchise",
+  "cash": 413.6,
+  "debt": 200,
+  "adjustment": 127,
+  "shares": 135,
+  "current": 2.28,
+  "launch": 2027,
+  "years": 6,
+  "tail": "biologic",
+  "peak": [
+    462.5,
+    1480,
+    2960
+  ],
+  "margin": [
+    65,
+    77,
+    83
+  ],
+  "spend": 342,
+  "fixed": 335,
+  "erosion": [
+    2038,
+    2040,
+    2042
+  ],
+  "rate": [
+    13,
+    11,
+    9
+  ],
+  "unit": 185000,
+  "basis": "Annual paid SMA patient equivalents",
+  "bridge": "Starting liquidity $413.6M (2026-09), less $200M in debt and claims. Add the completed $205M voucher sale once. Use $200M estimated loan principal and approximately 135M share equivalents. Undrawn debt capacity stays outside cash. I assume $78M of cash use through year-end 2026. 135M shares on the tracker’s share basis.",
+  "evidence": "Q3 product revenue of about $0.6M reflects inventory shipments around launch. It gives little information on recurring paid patients. The $205M voucher transaction closed on December 8.",
+  "thesis": "Approval resolves much of the clinical uncertainty. The real commercial test is whether payers and families choose to add another treatment to existing SMA care.",
+  "watch": "Count reimbursed patients, persistence and denials, separating channel fill from new prescriptions. Look for pricing and label differences outside the US.",
+  "economics": "The $1,480M base peak represents about 8,000 annual units at an assumed $185,000 net each. The three cases require 2,500, 8,000 and 16,000 full patient-years respectively. I assume a blended net price across markets and exclude obesity pipeline sales. Early access can slow the shift from prescriptions to paid demand.",
+  "method": "I model 6 years to peak, with 23% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $342M in 2027 toward $335M at peak. The erosion dates stress competition and exclusivity. No takeover premium.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1727196/000119312526454434/srrk-20260930.htm"
+    ],
+    [
+      "Voucher sale closing",
+      "https://scholarrock.gcs-web.com/static-files/8aceee26-8260-4408-b1dd-44528e9e282e#page=3"
+    ],
+    [
+      "Company update · www.sec.gov",
+      "https://www.sec.gov/Archives/edgar/data/1727196/000119312526496036/srrk-20261214.htm"
+    ],
+    [
+      "Company update · investors.scholarrock.com",
+      "https://investors.scholarrock.com/news-releases/news-release-details/scholar-rock-announces-fda-approval-isembyldtm-apitegromab-mstn"
+    ],
+    [
+      "September SEC filing",
+      "https://www.sec.gov/Archives/edgar/data/1727196/000119312526454434/0001193125-26-454434-index.htm"
+    ],
+    [
+      "StockAnalysis SRRK statistics",
+      "https://stockanalysis.com/stocks/srrk/statistics/"
+    ]
+  ]
+}

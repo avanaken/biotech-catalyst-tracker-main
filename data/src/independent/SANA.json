@@ -1,0 +1,73 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Sana Biotechnology, Inc.",
+  "drug": "SC451 in type 1 diabetes",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 121.7,
+  "debt": 0,
+  "adjustment": -36,
+  "shares": 307,
+  "current": 0,
+  "launch": 2034,
+  "years": 6,
+  "tail": "biologic",
+  "peak": [
+    500,
+    2250,
+    6000
+  ],
+  "margin": [
+    44,
+    56,
+    67
+  ],
+  "spend": 145,
+  "fixed": 220,
+  "erosion": [
+    2044,
+    2046,
+    2048
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    2,
+    10,
+    25
+  ],
+  "fallback": 190,
+  "unit": 250000,
+  "basis": "New islet recipients",
+  "bridge": "Starting liquidity $121.7M (2026-09), less $0M in debt and claims. I assume $36M of cash use through year-end 2026. 307M shares on the tracker’s share basis.",
+  "evidence": "The early transplant experience uses donor islets. It does not establish the efficacy of manufactured SC451 cells. The separate lymphoma program has a different clinical test.",
+  "thesis": "Insulin independence could justify a premium only if donor cells survive without a burdensome immune regimen.",
+  "watch": "Require human C-peptide, lower external insulin requirements and durable graft function with the intended product. Track funding before those data.",
+  "economics": "The $2,250M base peak represents about 9,000 annual units at an assumed $250,000 net each. I assume 150 centers handling 60 starts annually at peak. The bull case requires broader referral beyond the highest-risk patients. SG293 and contingent deal payments are excluded. Manufacturing and success costs weigh on contribution.",
+  "method": "I use 10% odds of a commercial launch. Failure consumes $190M in present value, including work through a decision and wind-down. I model 6 years to peak, with 44% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $145M in 2027 toward $220M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Sana Biotechnology Reports Third Quarter 2026 Financial Results and Business Updates",
+      "https://sana.gcs-web.com/news-releases/news-release-details/sana-biotechnology-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "Sana Q3 2026 results release (cash, cash use, contingent liabilities, timelines)",
+      "https://biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates"
+    ],
+    [
+      "StockAnalysis SANA statistics (299.63M shares)",
+      "https://stockanalysis.com/stocks/sana/statistics/"
+    ],
+    [
+      "StockAnalysis SANA price history (close 10 Dec 2026 $2.45)",
+      "https://stockanalysis.com/stocks/sana/history/"
+    ],
+    [
+      "StockAnalysis quote page",
+      "https://stockanalysis.com/stocks/sana/"
+    ]
+  ]
+}

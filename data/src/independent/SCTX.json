@@ -1,0 +1,77 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Scribe Therapeutics Inc.",
+  "drug": "STX-1150 for elevated LDL",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 174.2,
+  "debt": 0,
+  "adjustment": -13,
+  "shares": 18.9,
+  "current": 0,
+  "launch": 2033,
+  "years": 6,
+  "tail": "biologic",
+  "peak": [
+    200,
+    1200,
+    3600
+  ],
+  "margin": [
+    46,
+    60,
+    69
+  ],
+  "spend": 66,
+  "fixed": 142,
+  "erosion": [
+    2043,
+    2045,
+    2047
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    3,
+    14,
+    34
+  ],
+  "fallback": 145,
+  "unit": 40000,
+  "basis": "New patients treated annually",
+  "bridge": "Starting liquidity $174.2M (2026-09), less $0M in debt and claims. I assume $13M of cash use through year-end 2026. 18.9M shares on the tracker’s share basis.",
+  "evidence": "The first human study is under way. A change in gene expression alone cannot establish a sustained reduction in cardiovascular risk.",
+  "thesis": "The case for silencing PCSK9 depends on duration, safety and the price difference versus repeating established treatment.",
+  "watch": "In the first human update, look for LDL lowering at multiple visits and safety by cohort. Watch for a development partner before a large outcomes study.",
+  "economics": "The $1,200M base peak represents about 30,000 annual units at an assumed $40,000 net each. My base assumes 30,000 starts per year. Its lower net price relative to a permanent edit allows for uncertainty about redosing. I omit unearned partner milestones.",
+  "method": "I use 14% odds of a commercial launch. Failure consumes $145M in present value, including work through a decision and wind-down. I model 6 years to peak, with 40% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $66M in 2027 toward $142M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Scribe → Scribe Therapeutics Reports Third Quarter 2026 Financial Results and Recent Corpora",
+      "https://www.scribetx.com/newsroom/scribe-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
+    ],
+    [
+      "Scribe Therapeutics 10-Q for the quarter ended 30 Sep 2026 (cover shares, convertible note retired, IPO)",
+      "https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm"
+    ],
+    [
+      "Scribe Therapeutics Q3 2026 results and corporate highlights (BioSpace)",
+      "https://biospace.com/press-releases/scribe-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
+    ],
+    [
+      "ClinicalTrials.gov NCT07428473",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07428473"
+    ],
+    [
+      "September SEC filing",
+      "https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/0001193125-26-458503-index.htm"
+    ],
+    [
+      "stockanalysis.com SCTX price history (close 10 Dec 2026 $11.58)",
+      "https://stockanalysis.com/stocks/sctx/history/"
+    ]
+  ]
+}

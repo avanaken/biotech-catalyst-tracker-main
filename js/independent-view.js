@@ -26,13 +26,15 @@ window.createIndependentView = function(ui) {
   const expectedMargin=(x,price)=>num(x)?pct(x):price>0?'Over 100%¹':'–';
   const expectedPeak=(x,price)=>num(x)?fmtM(x):price>0?'No solution¹':'–';
   const options=(items,current)=>items.map(([value,label])=>h('option',{value,text:label,selected:value===current}));
-  const home=mode=>route+(mode==='expectations'?'/expectations':'');
-  const link=(t,mode)=>route+'/'+t+(mode==='expectations'?'/expectations':'');
+  const groups={first:ui.coverage.first,added:ui.coverage.added};
+  let group='';
+  const home=(mode,g=group)=>route+(g?'/'+g:'')+(mode==='expectations'?'/expectations':'');
+  const link=(t,mode)=>route+'/'+t+(group?'/'+mode+'/'+group:mode==='expectations'?'/expectations':'');
   function getRow(c) {
     const t=c.ticker,d=data[t],m=withLive(c).market,p=m.price,v=valuationOf(c);
     const cases=keys.map((_,i)=>IV.calc(d,IV.inputs(d,i),p,false));
     const base=cases[1],inputs=IV.inputs(d),need=IV.required(d,inputs,p);
-    return {t,d,p,c,m,model:v.perShare,cost:v.afterCosts?.perShare,cases,base,inputs,need,
+    return {t,d,p,c,m,model:v.perShare,cost:v.afterCosts?.perShare,cases,base,inputs,need,funding:IV.financing(d,inputs,p),
       multiple:num(need.peak)&&inputs.peak>0?need.peak/inputs.peak:null};
   }
   function method(){
@@ -51,8 +53,10 @@ window.createIndependentView = function(ui) {
     setTimeout(()=>URL.revokeObjectURL(url),1000);
   }
   function list(mode,notice=''){
-    const exp=mode==='expectations',rows=companies.filter(c=>data[c.ticker]).map(getRow);
-    const root=div('iv',header('Independent valuation',rows.length+' of '+companies.length+' companies reviewed'));
+    const exp=mode==='expectations',rows=companies.filter(c=>data[c.ticker]&&(!group||groups[group].includes(c.ticker))).map(getRow);
+    const root=div('iv',header('Independent valuation',rows.length+' of '+(group?groups[group].length:companies.length)+' companies reviewed'));
+    const cohort=h('select',{'aria-label':'Review group',onchange:e=>{state.query='';state.lane='';location.hash=home(mode,e.target.value);}},
+      options([['','All reviews'],['first','First five'],['added','New companies ('+groups.added.length+')']],group));
     const nav=h('nav',{class:'opp-tabs','aria-label':'Independent analysis'},modes.map((m,i)=>
       h('a',{href:home(m),'aria-current':m===mode?'page':null,text:['Valuation comparison','Market expectations'][i]})));
     const intro=exp?'What would justify the quote? Solve for peak sales or margin separately, then translate sales into a share of the modeled market.':
@@ -65,7 +69,7 @@ window.createIndependentView = function(ui) {
     const body=h('tbody'),thead=h('tr');
     const valuation=(r,key)=>key==='model'?r.model:key==='cost'?r.cost:r.cases[keys.indexOf(key)].value;
     const cols=exp?[['t','Company'],['p','Quote'],['peak','Base peak'],['need','Required peak'],['multiple','Vs base'],['patients','Patients / courses'],['share','Penetration'],['margin','Required margin']]:
-      [['t','Company'],['p','Quote'],['model','Tracker rNPV'],['cost','After costs'],['bear','Bear'],['base','Base'],['bull','Bull'],['verdict','Assessment']];
+      [['t','Company'],['p','Quote'],['model','Tracker rNPV'],['cost','After costs'],['bear','Bear'],['base','Base'],['bull','Bull'],['funding','Equity need'],['verdict','Assessment']];
     const sortControl=h('select',{'aria-label':'Sort companies'},options(cols,state.sort[mode][0]));
     const dirControl=h('button',{type:'button',class:'btn'});
     const downloadButton=h('button',{class:'btn',type:'button',text:'Export CSV'});
@@ -82,6 +86,7 @@ window.createIndependentView = function(ui) {
     const sortKey=(r,k)=>{
       if(k==='t'||k==='p'||k==='multiple')return r[k];
       if(k==='verdict')return r.base.gap;
+      if(k==='funding')return r.d.noRaise?null:r.base.need??r.base.raise;
       if(exp)return {peak:r.inputs.peak,need:r.need.peak,patients:r.need.patients,share:r.need.penetration,margin:r.need.margin??(r.p>0?101:null)}[k];
       const v=valuation(r,k);return state.unit==='value'?v:quoteGap(v,r.p);
     };
@@ -95,13 +100,15 @@ window.createIndependentView = function(ui) {
         mcell(expectedPeak(n.peak,r.p),'At quote','iv-highlight'),
         cell(ratio(r.multiple),'num r'),
         mcell(count(n.patients),r.d.basis||'Mixed products','iv-drug'),
-        mcell(pct(n.penetration),r.d.paidYears?r.d.paidYears+' years per start':r.inputs.pool?'of '+count(r.inputs.pool):'Mixed products',n.penetration>100?'iv-down':''),
+        mcell(pct(n.penetration),r.d.paidYears?r.d.paidYears+' years per start':r.inputs.pool?'of '+count(r.inputs.pool):r.inputs.unit?'No pool estimate':'Mixed products',n.penetration>100?'iv-down':''),
         mcell(expectedMargin(n.margin,r.p),'Base '+pct(r.inputs.margin),n.margin==null&&r.p>0?'iv-down':'')
       ]:['model','cost',...keys].map(k=>{
         const v=valuation(r,k),gap=quoteGap(v,r.p);
         return mcell(money(v),mark(signed(gap),tone(gap)),k==='base'?'iv-highlight':'');
       });
-      const tr=h('tr',null,company,price,values,!exp&&cell([mark(verdict(r.base.gap),Math.abs(r.base.gap)>=.15?tone(r.base.gap):''),small(r.d.lane)],'r'));
+      const need=sortKey(r,'funding');
+      const funding=mcell(need==null?'–':fmtM(need),r.d.noRaise?'Excluded':r.base.branches?'Weighted':need>0&&r.base.pre<=0?'Unfunded':'Base case');
+      const tr=h('tr',null,company,price,values,!exp&&funding,!exp&&cell([mark(verdict(r.base.gap),Math.abs(r.base.gap)>=.15?tone(r.base.gap):''),small(r.d.lane)],'r'));
       cols.forEach((col,i)=>tr.cells[i].dataset.label=col[1]);
       return clickable(tr,dest);
     }
@@ -134,14 +141,15 @@ window.createIndependentView = function(ui) {
     sortControl.onchange=()=>selectSort(sortControl.value,true);
     dirControl.onclick=()=>selectSort(state.sort[mode][0]);
     downloadButton.onclick=()=>download([
-      ['Ticker','Quote date','Review date','Quote USD','Tracker rNPV USD','After costs USD','Bear USD','Base USD','Bull USD','Base gap %','Lead sales','Peak USDm','Required USDm','Net USD per unit','Addressable units','Basis','Required units','Penetration %','Base margin %','Required margin %','Margin above 100%','Success funding USDm','Review'],
+      ['Ticker','Quote date','Review date','Quote USD','Tracker rNPV USD','After costs USD','Bear USD','Base USD','Bull USD','Base gap %','Lead sales','Peak USDm','Required USDm','Net USD per unit','Addressable units','Basis','Required units','Penetration %','Base margin %','Required margin %','Margin above 100%','Success funding USDm','Equity need USDm','Base USD if quote halves before issuance','Base USD if quote doubles before issuance','Key test','Review'],
       ...visible.map(r=>[r.t,r.m.priceDate,r.d.asOf,r.p,r.model,r.cost,...r.cases.map(v=>v.value),num(r.base.gap)?100*r.base.gap:null,
         r.d.drug,r.inputs.peak,r.need.peak,r.inputs.unit,r.inputs.pool,r.d.basis,r.need.patients,r.need.penetration,r.inputs.margin,r.need.margin,
-        r.p>0&&r.need.margin==null?'Yes':'',r.base.raise,location.href.split('#')[0]+link(r.t,mode)])
+        r.p>0&&r.need.margin==null?'Yes':'',r.base.raise,sortKey(r,'funding'),r.funding?.lower,r.funding?.higher,r.d.watch,location.href.split('#')[0]+link(r.t,mode)])
     ]);
     area.append(h('table',{class:'grid iv-list'+(exp?' iv-market':''),'aria-label':exp?'Market expectations':'Valuation comparison'},h('thead',null,thead),body));
     if(notice)root.append(small(notice));
-    root.append(nav,line(intro),div('iv-tools',find,lane,!exp&&unit,div('iv-mobile-sort',sortControl,dirControl),total,downloadButton),flags,area,
+    root.append(nav,line(intro),div('iv-tools',find,cohort,lane,!exp&&unit,div('iv-mobile-sort',sortControl,dirControl),total,downloadButton),flags,area,
+      !exp&&small('Equity need estimates the peak funding shortfall on the base launch path in USD. It assumes discounted share issuance. A weighted figure averages multiple launch outcomes. Actual financing terms could change these values materially.'),
       small(exp?'¹ Over 100% means no feasible margin at the base peak. A dash indicates unavailable or non-comparable data.':
         'Tracker rNPV and After costs use the original model. Bear, Base and Bull use independent assumptions. Percentages compare each value with the quote. Zero means no residual equity under those assumptions.'),
       method());
@@ -212,7 +220,7 @@ window.createIndependentView = function(ui) {
       const enabled=joint||v.prob>0;
       status.replaceChildren(metric('Selected value per share',money(v.value),signed(v.gap)+' vs quote',tone(v.gap)));
       const volume=num(n.patients)&&d.basis?
-        row('Required '+d.basis,count(n.patients)+(joint?'':' · '+pct(n.penetration))):null;
+        row('Required '+d.basis,count(n.patients)+(joint||!num(n.penetration)?'':' · '+pct(n.penetration))):null;
       const funding=!enabled||d.noRaise?'Excluded':v.pre<=0&&v.need?'Unfunded':fmtM(v.raise);
       results.replaceChildren(
         div('iv-block',h('h3',{text:'Market expectations'}),
@@ -240,6 +248,12 @@ window.createIndependentView = function(ui) {
           enabled&&v.added>0&&row('Diluted shares on success',decimals(d.shares+v.added)+'M'),
           'odds' in x&&x.odds<100&&div('',enabled&&row('Value if launched',money(v.success)),row('Value on failure',money(v.failure))),
           enabled&&v.pre<=0&&small('The operating path exhausts equity before any rescue funding.')));
+      const stress=enabled&&v.raise>0&&IV.financing(d,x,p);
+      if(stress)results.append(div('iv-block',h('h3',{text:'Financing sensitivity'}),
+        row('Stock halves before issuance',money(stress.lower)),
+        row('At the current quote',money(v.value)),
+        row('Stock doubles before issuance',money(stress.higher)),
+        small('Each figure is the estimated value per share today. Only the financing price changes. Shares are issued at a 20% discount to the lower of the assumed stock price and pre-financing value per share.')));
       const lines=chosen.rows.map(z=>h('tr',null,cell(z.y,'num'),['main','extra','gross','cost','tax','reserve','royalty','flow','discounted'].map(k=>cell(decimals(z[k]),'r num'))));
       flow.replaceChildren(...(joint?[line('Operating PV ',fmtM(chosen.pv),' · Financing need ',fmtM(chosen.need),' · Issue price ',chosen.issue?money(chosen.issue):'–',' · Shares after issue ',decimals(d.shares+chosen.added),'M')]:[]),enabled?h('table',{class:'grid iv-years'},h('thead',null,h('tr',null,
         ['Year','Lead sales','Other revenue','Contribution','Fixed costs','Tax','Reinvestment','Royalty financing','Net flow','PV'].map((label,i)=>h('th',{class:i?'r':'',scope:'col',text:label})))),
@@ -261,13 +275,16 @@ window.createIndependentView = function(ui) {
           d.basis&&small('Volume basis · '+d.basis+'. Net price and population translate sales to penetration only.')),
         div('iv-panel',status,results)),series,
       div('iv-facts iv-two',div('',h('h3',{text:'Cash, debt and dilution'}),line(d.bridge),
-        small('September cash '+fmtM(d.cash)+' · Debt and claims '+fmtM(d.debt)+' · Adjustments '+fmtM(d.adjustment))),
+        small('Starting cash '+fmtM(d.cash)+' · Debt and claims '+fmtM(d.debt)+' · Adjustments '+fmtM(d.adjustment))),
         div('',h('h3',{text:'Model assumptions'}),line(d.method))),
       div('iv-footer',mark('Sources'),d.sources.map(([title,url])=>h('a',{href:url,target:'_blank',rel:'noopener noreferrer',text:title}))),
       method());
     refresh(current.preset);mount(root,'independent');
   }
-  function view(part,source){
+  function view(part,source,origin){
+    const isGroup=k=>k==='first'||k==='added';
+    group=isGroup(part)?part:isGroup(origin)?origin:'';
+    if(isGroup(part))return list(source==='expectations'?source:'comparison');
     if(!part||part==='expectations')return list(part||'comparison');
     const c=companies.find(c=>c.ticker===part.toUpperCase());
     if(c&&data[c.ticker])return detail(getRow(c),source==='expectations'?source:'comparison');

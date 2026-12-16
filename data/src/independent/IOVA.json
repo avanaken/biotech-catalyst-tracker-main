@@ -1,0 +1,72 @@
+{
+  "asOf": "2026-12-15",
+  "lane": "Commercial",
+  "path": "franchise",
+  "debt": 0,
+  "adjustment": -35,
+  "launch": 2027,
+  "odds": [
+    100,
+    100,
+    100
+  ],
+  "tail": "biologic",
+  "noRaise": false,
+  "buffer": 100,
+  "name": "Iovance Biotherapeutics",
+  "drug": "AMTAGVI and Proleukin",
+  "cash": 376.32,
+  "shares": 474.944,
+  "current": 485.876,
+  "years": 5,
+  "peak": [
+    655,
+    1125,
+    1880
+  ],
+  "margin": [
+    48,
+    58,
+    65
+  ],
+  "spend": [
+    395,
+    380,
+    390
+  ],
+  "fixed": [
+    345,
+    400,
+    485
+  ],
+  "erosion": [
+    2034,
+    2037,
+    2040
+  ],
+  "rate": [
+    15,
+    12,
+    10
+  ],
+  "bridge": "September cash and short-term investments of $376.3M less an estimated $35M Q4 burn leave $341.3M. No funded debt assumed. I add 2.03M preferred equivalents and 10.26M RSUs to 462.66M October shares, excluding options. The financing reserve is $100M.",
+  "thesis": "AMTAGVI growth must absorb high manufacturing and clinical costs. The number of patients who actually reach infusion matters more to near-term value than the number of authorized centers.",
+  "evidence": "Q3 product revenue was $121.5M against $67.5M a year ago. Cost of sales was $48.0M before separately reported depreciation. R&D and selling and administrative costs totaled $87.9M. Operations consumed $137.4M in nine months.",
+  "economics": "At $486M annualized, the base case requires 18% annual growth to $1.125B in 2031. A 58% contribution margin and $400M of fixed expenses put operating break-even near $690M before reinvestment. Downside sales never cover mature costs.",
+  "method": "I combine AMTAGVI and Proleukin and exclude new indications. The base assumes competition from 2037. In the bear case the cash deficit exceeds available resources and modeled equity falls to zero. A restructuring or asset sale could change that outcome.",
+  "watch": "Check actual infusions, time to treatment, cost of sales and quarterly operating cash use. Slower conversion from referral to infusion would increase funding needs even if center enrollment grows.",
+  "sources": [
+    [
+      "Q3 2026 Form 10-Q, statements and share equivalents",
+      "https://ir.iovance.com/static-files/20eb789d-73c2-4406-aa44-f511f6c36926"
+    ],
+    [
+      "FDA · Amtagvi",
+      "https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/amtagvi"
+    ],
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1425205/000119312526448809/iova-20260930.htm"
+    ]
+  ]
+}

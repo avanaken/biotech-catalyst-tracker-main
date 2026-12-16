@@ -1,0 +1,69 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Korro Bio, Inc.",
+  "drug": "KRRO-121 in urea cycle disorders",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 124.8,
+  "debt": 0,
+  "adjustment": -16,
+  "shares": 17.9,
+  "current": 0,
+  "launch": 2032,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    114,
+    570,
+    1140
+  ],
+  "margin": [
+    48,
+    63,
+    70
+  ],
+  "spend": 68,
+  "fixed": 77,
+  "erosion": [
+    2042,
+    2044,
+    2046
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    3,
+    15,
+    34
+  ],
+  "fallback": 105,
+  "unit": 285000,
+  "basis": "Patient-years on therapy",
+  "bridge": "Starting liquidity $124.8M (2026-09), less $0M in debt and claims. I assume $16M of cash use through year-end 2026. 17.9M shares on the tracker’s share basis.",
+  "evidence": "Development of KRRO-110 ended. KRRO-121 uses a different application of RNA editing and still needs evidence in affected patients.",
+  "thesis": "A repeatable treatment could reach patients who still have metabolic crises on standard care. The prior candidate raises the burden of proof.",
+  "watch": "Check whether lower ammonia translates into fewer crises and less rescue care. Durability beyond an initial biochemical change is key.",
+  "economics": "The $570M base peak represents about 2,000 annual units at an assumed $285,000 net each. The base case is 2,000 chronic treatment equivalents across high-price markets. The bear case limits treatment to severe disease. No separate AATD or collaboration value.",
+  "method": "I use 15% odds of a commercial launch. Failure consumes $105M in present value, including work through a decision and wind-down. I model 5 years to peak, with 37% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $68M in 2027 toward $77M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1703647/000119312526448550/krro-20260930.htm"
+    ],
+    [
+      "Korro Bio Q3 2026 results and corporate update (BioSpace)",
+      "https://biospace.com/press-releases/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+    ],
+    [
+      "ClinicalTrials.gov NCT07773246",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07773246"
+    ],
+    [
+      "stockanalysis.com KRRO price history (close 10 Dec 2026 $11.75)",
+      "https://stockanalysis.com/stocks/krro/history/"
+    ]
+  ]
+}

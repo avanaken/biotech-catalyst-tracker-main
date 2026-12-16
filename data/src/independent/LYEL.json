@@ -1,0 +1,78 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Lyell Immunopharma Inc.",
+  "drug": "Ronde-cel in large B-cell lymphoma",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 213,
+  "debt": 20,
+  "adjustment": 59,
+  "shares": 39.43,
+  "current": 0,
+  "launch": 2029,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    170,
+    748,
+    1530
+  ],
+  "margin": [
+    38,
+    52,
+    61
+  ],
+  "spend": 158,
+  "fixed": 172,
+  "erosion": [
+    2039,
+    2041,
+    2043
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    19,
+    42,
+    65
+  ],
+  "fallback": 196,
+  "unit": 340000,
+  "basis": "Ronde-cel infusions",
+  "liquidity": 272,
+  "bridge": "Starting liquidity $213M (2026-09), less $20M in debt and claims. Estimate $75M net on 7.43M shares at $10.77 already in the share count. Include an expected $20M Oxford draw as both cash and debt. Exclude the remaining conditional borrowing capacity. I assume $36M of cash use through year-end 2026. 39.43M shares on the tracker’s share basis.",
+  "evidence": "The ASH update included 73% complete responses in second-line disease. The cohorts are single arm. Manufacturing delays, non-infusion and severe events can reduce benefit in the full enrolled population.",
+  "thesis": "The second-line market is attractive but already has active CAR-T options. A response rate alone is unlikely to move established referral patterns.",
+  "watch": "Compare pivotal complete response durability, severe neurotoxicity and the fraction infused starting with all enrolled patients. Follow actual Oxford loan draws.",
+  "economics": "The $748M base peak represents about 2,200 annual units at an assumed $340,000 net each. I assume 110 centers averaging 20 annual courses each. The upside needs broad second-line adoption. I charge substantial production costs and count each patient only once across lines.",
+  "method": "I use 42% odds of a commercial launch. Failure consumes $196M in present value, including work through a decision and wind-down. I model 5 years to peak, with 48% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $158M in 2027 toward $172M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "November share placement",
+      "https://www.sec.gov/Archives/edgar/data/1806952/000119312526446317/d158628d8k.htm"
+    ],
+    [
+      "Oxford financing terms",
+      "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-secures-175-million-non-dilutive-financing"
+    ],
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm"
+    ],
+    [
+      "Company update · ir.lyell.com",
+      "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
+    ],
+    [
+      "Q3 2026 results · ir.lyell.com",
+      "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-reports-business-highlights-and-financial-13"
+    ],
+    [
+      "Lyell pipeline",
+      "https://www.lyell.com/pipeline/"
+    ]
+  ]
+}

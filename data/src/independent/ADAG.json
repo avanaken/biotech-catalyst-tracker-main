@@ -1,0 +1,77 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Adagene Inc.",
+  "drug": "Muzastotug in MSS colorectal cancer",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 127.9,
+  "debt": 5.7,
+  "adjustment": -13,
+  "shares": 75.64,
+  "current": 0,
+  "launch": 2031,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    140,
+    770,
+    1820
+  ],
+  "margin": [
+    40,
+    54,
+    63
+  ],
+  "spend": 44,
+  "fixed": 106,
+  "erosion": [
+    2041,
+    2043,
+    2045
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    6,
+    23,
+    44
+  ],
+  "fallback": 102,
+  "unit": 70000,
+  "basis": "Add-on courses in selected patients",
+  "bridge": "Starting liquidity $127.9M (2026-06), less $5.7M in debt and claims. Add the $2M Exelixis milestone since June. Exclude the contingent Sanofi tranche and matching securities. Shares use ADS equivalents. I assume $15M of cash use through year-end 2026. 75.64M shares on the tracker’s share basis.",
+  "evidence": "Eight of 26 patients responded at the selected higher dose in a reported nonrandomized subgroup. A randomized dose comparison is enrolled. It does not itself resolve the benefit versus standard care.",
+  "thesis": "Selection for absence of liver metastases can enrich a response cohort while shrinking the addressable market.",
+  "watch": "Check response duration, immune toxicity and patient selection in the randomized data before expanding beyond the reported subgroup.",
+  "economics": "The $770M base peak represents about 11,000 annual units at an assumed $70,000 net each. I allow 11,000 annual add-on courses across markets. The companion checkpoint drug generates no sales for this model. Economics allow for regional partners and commercialization.",
+  "method": "I use 23% odds of a commercial launch. Failure consumes $102M in present value, including work through a decision and wind-down. I model 5 years to peak, with 46% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $44M in 2027 toward $106M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Adagene Announces Completion of Enrollment in Randomized Dose Optimization Phase 2 Trial of ",
+      "https://adagene.gcs-web.com/news-releases/news-release-details/adagene-announces-completion-enrollment-randomized-dose"
+    ],
+    [
+      "Adagene 6-K, six months 2026 results and interim financial statements (12 Aug 2026)",
+      "https://www.sec.gov/Archives/edgar/data/1818838/000110465926094468/adag-20260812xex99d2.htm"
+    ],
+    [
+      "Adagene 6-K, updated Phase 1b/2 muzastotug data, data cut 24 Jan 2026 (2 Apr 2026)",
+      "https://www.sec.gov/Archives/edgar/data/1818838/000110465926038858/tm2610619d1_ex99-2.htm"
+    ],
+    [
+      "Adagene 6-K, Phase 2 enrolment complete and Sanofi second closing (9 Nov 2026)",
+      "https://www.sec.gov/Archives/edgar/data/0001818838/000110465926124143/tm2629316d1_6k.htm"
+    ],
+    [
+      "Nasdaq ADAG historical prices (close 14 Dec 2026)",
+      "https://www.nasdaq.com/market-activity/stocks/adag/historical"
+    ],
+    [
+      "Adagene Reports Six Months 2026 Financial Results (6-K)",
+      "https://www.sec.gov/Archives/edgar/data/1818838/000110465926094468/adag-20260812xex99d1.htm"
+    ]
+  ]
+}

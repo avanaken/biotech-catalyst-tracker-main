@@ -51,7 +51,9 @@
     const ramp=Math.min(1,Math.max(0,(y-d.launch+1)/d.years));
     const main=y<d.launch ? 0 : mix(d.current,p.peak,ramp**1.35)*keep;
     const cost=(d.pre?.[k] ?? mix(p.spend,p.fixed,k/Math.max(1,peakYear-start)))*keep;
-    return [main,0,main*p.margin/100,cost,.02*main];
+    // Only the launch branch receives a contractual approval payment.
+    const milestone=y===d.milestoneYear?d.milestone:0;
+    return [main,milestone,main*p.margin/100+milestone,cost,.02*main];
   }
   function zevra(d,p,y,k) {
     const main=mix(136,p.peak,[.35,.63,.86][k]??1)*retain(y,p.erosion,[.55,.33,.2,.12,.07,.04]);
@@ -125,7 +127,18 @@
     const cost=mix(p.spend,p.fixed,k/4)*(.56*dayKeep+.44*nupKeep);
     return [day,nup,day*p.margin/100+nup*.93,cost,.02*(day+nup)];
   }
-  const paths={kyverna,acadia,zevra,innoviva,apnimed,syndax,ionis,rezolute};
+  function geron(d,p,y,k,state) {
+    const keep=retain(y,p.erosion,tails.small);
+    const main=mix(d.current,p.peak,[.33,.62,.85][k]??1)*keep;
+    const us=main*d.usFraction;
+    const payment=Math.min(500,us)*.0775+Math.min(500,Math.max(0,us-500))*.03+Math.max(0,us-1000)*.01;
+    // Half-year approximation to the June 2031 early repayment test.
+    if(y<=2031 && state.cap-43.75<=payment*(y===2031?.5:1))state.cap=Math.max(0,state.cap-43.75);
+    const royalty=Math.min(state.cap,payment);
+    state.cap-=royalty;
+    return [main,0,main*p.margin/100,mix(p.spend,p.fixed,k/3)*keep,.02*main,royalty];
+  }
+  const paths={kyverna,acadia,zevra,innoviva,apnimed,syndax,ionis,rezolute,geron};
   function calcPath(d,p,quote,detail) {
     const cash=d.cash-d.debt+d.adjustment;
     const other=(p.other??0)+(p.arm??0)+(p.rest??0);
@@ -199,5 +212,12 @@
     const patients=peak!=null&&p.unit ? peak*1e6/p.unit:null;
     return {peak,margin,patients,penetration:patients!=null&&p.pool?100*patients/(p.pool*(d.paidYears||1)):null};
   }
-  return {labels,inputs,valid,calc,required};
+  // The quote enters the valuation only as a limit on the equity issue price.
+  // Compare all three results to the original quote, including for joint paths.
+  function financing(d,p,quote) {
+    if(!(quote>0)||d.noRaise)return null;
+    const value=factor=>calc(d,p,quote*factor,false).value;
+    return {lower:value(.5),higher:value(2)};
+  }
+  return {labels,inputs,valid,calc,required,financing};
 });

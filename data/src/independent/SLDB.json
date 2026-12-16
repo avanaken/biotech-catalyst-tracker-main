@@ -1,0 +1,73 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Solid Biosciences Inc.",
+  "drug": "SGT-003 in Duchenne muscular dystrophy",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 348.93,
+  "debt": 0,
+  "adjustment": -47,
+  "shares": 111.6,
+  "current": 0,
+  "launch": 2030,
+  "years": 4,
+  "tail": "biologic",
+  "peak": [
+    310,
+    1085,
+    2325
+  ],
+  "margin": [
+    37,
+    53,
+    64
+  ],
+  "spend": 190,
+  "fixed": 152,
+  "erosion": [
+    2036,
+    2038,
+    2040
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    7,
+    26,
+    47
+  ],
+  "fallback": 295,
+  "unit": 1550000,
+  "basis": "New Duchenne treatments",
+  "bridge": "Starting liquidity $348.93M (2026-09), less $0M in debt and claims. Add cash and available-for-sale securities. Leases are captured in operating spending. I exclude unused borrowing capacity. I assume $47M of cash use through year-end 2026. 111.6M shares on the tracker’s share basis.",
+  "evidence": "The company scheduled an FDA discussion on preliminary INSPIRE data. IMPACT provides a separate test of function. An expression measurement cannot determine long-term patient benefit.",
+  "thesis": "A rapid pathway could reduce funding needs substantially. The outcome depends on whether regulators accept the biomarker evidence and the safety profile.",
+  "watch": "Check the agency’s view on accelerated approval, liver events, functional outcomes and manufacturing consistency. A full outcomes requirement could push the launch back.",
+  "economics": "The $1,085M base peak represents about 700 annual units at an assumed $1,550,000 net each. I use 700 newly treated children annually at an assumed blended net price. A limited backlog and competition shorten the sales window. I exclude an additional value for SGT-212.",
+  "method": "I use 26% odds of a commercial launch. Failure consumes $295M in present value, including work through a decision and wind-down. I model 4 years to peak, with 47% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $190M in 2027 toward $152M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm"
+    ],
+    [
+      "Solid Biosciences Reports Third Quarter 2026 Financial Results and Provides Business Updates",
+      "https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "Company update · solidbio.gcs-web.com",
+      "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "Solid Biosciences Q3 2026 results (Finviz)",
+      "https://finviz.com/news/415893/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+    ],
+    [
+      "StockAnalysis SLDB statistics",
+      "https://stockanalysis.com/stocks/sldb/statistics/"
+    ]
+  ]
+}

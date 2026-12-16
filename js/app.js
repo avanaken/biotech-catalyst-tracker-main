@@ -865,7 +865,7 @@
     if (has(c.oneLiner)) root.appendChild(h('p', { class: 'prose', text: c.oneLiner }));
     if (BT.independent[ticker]) root.appendChild(h('a', { class:'iv-company-link', href:'#/independent/'+encodeURIComponent(ticker), text:'Independent valuation and market expectations →' }));
     if (c.status && c.status !== 'independent') root.appendChild(h('p', { class: 'note', text: 'Status: ' + c.status.replace(/_/g, ' ') + (has(c.statusNote) ? '. ' + c.statusNote : '') }));
-    if (c.factChecked === false) root.appendChild(h('p', { class: 'note', text: 'Single-pass research: this record has not yet had its independent second check.' }));
+    if (c.factChecked === false) root.appendChild(h('p', { class: 'note', text: BT.independent[ticker] ? 'A separate company valuation is available. The original asset inputs still await a second fact check.' : 'This record still awaits a second fact check.' }));
 
     var ev = isNum(m.marketCapUSDm) ? m.marketCapUSDm - (m.cashUSDm || 0) + (m.debtUSDm || 0) : null;
     function stat(k, v, d) { return h('div', { class: 'stat' }, h('div', { class: 'k', text: k }), h('div', { class: 'v' + (typeof v === 'string' && v.length > 12 ? ' long' : '') }, v), has(d) ? h('div', { class: 'd', text: d }) : null); }
@@ -3785,7 +3785,7 @@
 
   var independentView = window.createIndependentView({
     h, mount, clickable, fmtM, fmtPrice, fmtDate, withLive, valuationOf, hasEdits,
-    companies: COMPANIES, data: BT.independent
+    companies: COMPANIES, data: BT.independent, coverage: BT.coverage
   });
 
   var mispricingView = window.createMispricingView({
@@ -3836,7 +3836,7 @@
       case 'coverage': coverageView.view(parts[1],parts[2]); break;
       case 'opportunities': opportunityView.view(parts[1]); break;
       case 'analysis': analysisView.view(parts[1], parts[2], parts[3]); break;
-      case 'independent': independentView.view(parts[1], parts[2]); break;
+      case 'independent': independentView.view(parts[1], parts[2], parts[3]); break;
       case 'mispricing': mispricingView.view(parts[1], parts[2]); break;
       case 'conviction': reviewView.dashboard(parts[1]); break;
       case 'predictions': reviewView.history(parts[1],parts[2]); break;

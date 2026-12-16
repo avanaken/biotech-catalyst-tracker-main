@@ -24,6 +24,7 @@ window.createCoverageView=function(ui){
       commercial?'Compare product sales separately from consolidated financials. Companies with approved products or partner interests appear once. Open a row for demand, reimbursement and cash flow.':
       'Start with the five priority names or compare the entire expansion. Each company links to its assumptions, spending and pipeline.';
     root.append(h('p',{class:'cv-intro',text:intro}));
+    if(!tech&&!commercial)root.append(div('cv-nav',a('#/independent/first','Independent reviews of the first five'),a('#/independent/added','Compare all '+db.added.length+' additions')));
     if(group?.benchmark){
       const ref=all.find(r=>r.a&&r.t+':'+r.a.id===group.benchmark);
       if(ref)root.append(div('cv-reference',h('strong',{text:'Evidence benchmark · '}),program(ref),' · '+ref.subject+' · '+ref.stage,div('',group.note)));
@@ -53,7 +54,7 @@ window.createCoverageView=function(ui){
         r.launch?item('Product comparison',r.launch.period+' · '+r.launch.scope+' · '+fmtM(r.revenue)+(r.launch.prior>0?' vs '+fmtM(r.launch.prior)+' a year earlier':' · company-reported growth')):null,
         commercial?item('Consolidated results',(r.f?.period||r.launch?.period||'No matching quarter')+' · Sales '+fmtM(r.sales)+' · Operating income '+fmtM(r.operating)+' · YTD operating cash flow '+fmtM(r.flow)):null,
         item('Gross margin basis',r.grossBasis),commercial?item('Competition and erosion',r.a.loeBasis||'Modeled first sales erosion in '+r.erosion):null,
-        item('Research status',r.c?.factChecked===false?'Single pass. Independent review pending.':r.watch?'Evidence only. No linked valuation.':null),
+        item('Research status',r.c?.factChecked===false?(data.independent[r.t]?'Independent valuation available. Asset inputs await a second fact check.':'Asset inputs await a second fact check.'):r.watch?'Evidence only. No linked valuation.':null),
         div('cv-links',more,...[...sources].filter(([u])=>/^https?:/.test(u)).map(([u,l])=>a(u,l,true))));
     }
     function draw(){

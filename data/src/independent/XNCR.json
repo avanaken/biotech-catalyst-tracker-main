@@ -1,0 +1,78 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Xencor, Inc.",
+  "drug": "XmAb942 in inflammatory bowel disease",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 555.7,
+  "debt": 95.1,
+  "adjustment": -42,
+  "shares": 76.2,
+  "current": 0,
+  "launch": 2032,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    600,
+    2100,
+    4800
+  ],
+  "margin": [
+    54,
+    66,
+    72
+  ],
+  "spend": 195,
+  "fixed": 240,
+  "erosion": [
+    2042,
+    2044,
+    2046
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    12,
+    30,
+    52
+  ],
+  "fallback": 440,
+  "other": [
+    100,
+    250,
+    600
+  ],
+  "unit": 30000,
+  "basis": "IBD maintenance patient-years",
+  "bridge": "Starting liquidity $555.7M (2026-09), less $95.1M in debt and claims. I assume $42M of cash use through year-end 2026. 76.2M shares on the tracker’s share basis.",
+  "evidence": "The clinical program tests TL1A blockade. Kidney cancer responses with XmAb819 are separate evidence. Five confirmed responses among 11 evaluable patients at one dose do not validate the bowel disease asset.",
+  "thesis": "Less frequent treatment has to preserve endoscopic benefit against several competing antibodies. A long dosing interval alone is a weak reason to switch.",
+  "watch": "Compare randomized remission and endoscopic outcomes with placebo, then check durability near the end of the dosing interval.",
+  "economics": "The $2,100M base peak represents about 70,000 annual units at an assumed $30,000 net each. I assume 70,000 maintenance patient-years across markets. Other value includes $150M for partner royalties and $100M for oncology in the base case. The royalty liability stays in debt. I exclude speculative milestones.",
+  "method": "I use 30% odds of a commercial launch. Failure consumes $440M in present value, including work through a decision and wind-down. I model 5 years to peak, with 34% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $195M in 2027 toward $240M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1326732/000132673226000063/xncr-20260930.htm"
+    ],
+    [
+      "Xencor Q3 2026 results release (5 Nov 2026)",
+      "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "stockanalysis.com XNCR price history (close 10 Dec 2026)",
+      "https://stockanalysis.com/stocks/xncr/history/"
+    ],
+    [
+      "stockanalysis.com XNCR statistics (shares, TTM cash flow, target)",
+      "https://stockanalysis.com/stocks/xncr/statistics/"
+    ],
+    [
+      "XNCR quote",
+      "https://stockanalysis.com/stocks/xncr/"
+    ]
+  ]
+}
