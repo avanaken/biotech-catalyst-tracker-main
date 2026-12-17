@@ -50,19 +50,6 @@
  },
  "catalysts": [
   {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "Q4 2026",
-   "certainty": "guided",
-   "event": "ARCHER II Month 15 primary endpoint assessment by the independent Data Monitoring Committee (DMC) and topline",
-   "assetId": "vonaprument-geographic-atrophy",
-   "type": "Phase 3 readout",
-   "importance": "high",
-   "posPct": 33,
-   "winLooksLike": "DMC finds the Month 15 endpoint met: statistically significant reduction in confirmed 15-letter BCVA loss vs sham (Phase 2 monthly arm: 72%); my bar is at least a 40% relative reduction. Alternatively the DMC may recommend continuing to Month 24, which is not a failure.",
-   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-reports-third-quarter-2026-financial-results-business-haw6j6nreaka.html"
-  },
-  {
    "date": "2027-02-15",
    "windowEnd": "2027-03-31",
    "dateLabel": "Q1 2027",
@@ -74,19 +61,6 @@
    "posPct": 65,
    "winLooksLike": "BLA submitted by 31 Mar 2027 with FORWARD and IGOS data and no new FDA request for controlled data; a further slip would hurt.",
    "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
-  },
-  {
-   "date": "2027-02-15",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
-   "certainty": "guided",
-   "event": "ARCHER II sub-study results, evaluated only if the DMC finds the Month 15 endpoint met",
-   "assetId": "vonaprument-geographic-atrophy",
-   "type": "Phase 3 readout",
-   "importance": "high",
-   "posPct": 28,
-   "winLooksLike": "Both pre-specified sub-studies (US filing structure) positive on 15-letter loss. Probability shown is unconditional (33% x about 85%).",
-   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-expands-vonaprument-phase-3-program-in-geographic-atrophy-d538h7vnqwhk.html"
   },
   {
    "date": "2027-04-30",
@@ -132,13 +106,13 @@
    "windowEnd": "2027-09-30",
    "dateLabel": "Q3 2027",
    "certainty": "guided",
-   "event": "ARCHER II completion including Month 24 dual primary endpoint analysis",
+   "event": "ARCHER II Month 24 dual primary endpoint topline, overall study and both FDA-agreed sub-studies (Month 15 threshold not reached on 15 Dec 2026; company guides Q3 2027)",
    "assetId": "vonaprument-geographic-atrophy",
    "type": "Phase 3 readout",
    "importance": "high",
    "posPct": 40,
    "winLooksLike": "Significant 15-letter loss reduction at Month 24 (the only route to success if Month 15 fails; ClinicalTrials.gov primary completion 2027-07-31). Probability covers Month 15 or Month 24 success.",
-   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-reports-third-quarter-2026-financial-results-business-haw6j6nreaka.html"
+   "sourceUrl": "https://www.stocktitan.net/news/ANNX/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-irznuyte6xmx.html"
   },
   {
    "date": "2027-10-31",
@@ -204,7 +178,7 @@
    "target": "C1q",
    "mechanism": "Intravitreal anti-C1q antibody fragment (Fab) that blocks the start of the classical complement cascade in the retina.",
    "stage": "Phase 3",
-   "stageDetail": "ARCHER II (659 patients) fully enrolled since July 2025; the DMC assesses the Month 15 primary endpoint in Q4 2026, sub-study results follow in Q1 2027 if it is met, and completion including Month 24 is guided for Q3 2027 (company release 2026-11-09). A 605-patient open-label extension (NCT07807969) is planned from 2026-09-30.",
+   "stageDetail": "ARCHER II (659 patients, about 90% retained through Month 15) did not reach the Month 15 threshold at the DMC assessment announced 15 Dec 2026; it cleared the prespecified efficacy futility analysis and the safety review, and the DMC recommended continuing, fully masked, to the Month 24 primary endpoint. Month 24 topline for the overall study and both FDA-agreed sub-studies is guided for Q3 2027. A 605-patient open-label extension (NCT07807969) is planned.",
    "designations": "FDA Fast Track; EMA PRIME; EMA Product Development Coordinator pilot",
    "rights": "Wholly owned by Annexon, worldwide; the pipeline page names no partner and no royalty was found in the sources opened.",
    "econType": "owned",
@@ -442,9 +416,14 @@
    "name": "Annexon release: positive regulatory developments with CHMP and FDA for tanruprubart (2026-12-10)",
    "date": "2026.12.10",
    "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
+  },
+  {
+   "name": "Annexon release: ARCHER II continues to Month 24 primary endpoint (GlobeNewswire via StockTitan, 2026-12-15)",
+   "date": "2026.12.16",
+   "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-irznuyte6xmx.html"
   }
  ],
- "researchNotes": "Draft numbers were too generous in places and partly wrong. Corrections: tanruprubart peak cut from $450M to $300M (55% US share against IVIg was too high for an Asia-only trial); runway at the current burn is about 4.5 quarters, to about late 2027, not early 2028 (management says into 2028); the Oxford facility is $200M, of which only $100M is milestone-linked and $50M needs lender approval; the Phase 3 GBS record now shows 30 mg/kg and 75 mg/kg arms, and 75 mg/kg missed the primary endpoint; ARCHER II is double-masked per the company, not quadruple-masked; the EMA timing now follows Healio's H1 2027 approval reference. The draft's eculizumab 'failed Phase 3' line was removed because no opened source supports it. Model check: my scaling of the model output gives vonaprument rNPV about $420M and tanruprubart about $300M (the draft's $459M scaled by peak sales; not re-run), so pipeline $720M + cash $216M - debt $50M = about $886M, or about $4.2 per diluted share, 21% above $3.48. That excludes corporate overhead (G&A $31.8M in nine months) and ANX1502 spend; capitalising about $42M a year of G&A over eight years at 12% after tax takes about $0.8 off, to about $3.4. Gap to the $17 analyst mean is not closed: analysts likely assume a higher GA probability and peak sales and an earlier tanruprubart launch (consensus 2027 revenue $23M). Conflicts: BioSpace says week 1 about 14x more likely to improve while Healio (EAN 2026) gives a week 1 adjusted odds ratio of 7.2; I used the Healio figure. Phase 3 enrollment is 241 (2024 release) or 242 (ClinicalTrials.gov, Healio); I used 242. Finviz shows 190.09M shares (9/30) and 12 analysts; stockanalysis shows 190.76M and 10; I used the 10-Q cover and stockanalysis. Unverified: option and RSU counts, Oxford final fee, patent expiry dates, any royalty owed to a licensor, the 0.0058 p-value for the tanruprubart primary (seen in a search summary; the MarketScreener page loaded empty), FDA written acceptance of the 15-letter endpoint, FDA feedback on the tanruprubart BLA (the 'alignment' wording comes from StockTitan's AI summary of the 10-Q, not filing text), Phase 2 ARCHER CNV and vasculitis rates, Izervay sales, Syfovre Q3 2026 sales, whether the Biogen-Apellis deal has closed (expected Q2 2026; no closing release found), Syfovre 60% share (from the draft's Apellis JPM source, not re-opened), US and EU GBS net prices (my assumptions). The company IR site returned 403; the 10-Q on EDGAR loaded only through the financial statements, so notes on options, royalties and licenses were not read. Programs left out of valuation: ANX1502, ANX005 in Huntington's disease and ALS, ANX009 in lupus nephritis. One web search used (1 of 1), on the GBS Phase 3 endpoint. 2026-12-11 (daily update): Annexon's release of 10 Dec 2026 (GlobeNewswire, read on StockTitan) says it completed an oral explanation to the CHMP, which will proceed to a final opinion on tanruprubart expected in January 2027, and that after an FDA meeting it will submit the GBS BLA in Q1 2027 with data from the observational IGOS study; the release does not say the FDA agreed the package is enough. BLA, filing-acceptance, CHMP and FDA-decision catalysts moved accordingly; probabilities, peak sales and the 2028 launch year are unchanged (a delay of about one quarter). The shares rose 16.9% on 11 Dec.",
+ "researchNotes": "Draft numbers were too generous in places and partly wrong. Corrections: tanruprubart peak cut from $450M to $300M (55% US share against IVIg was too high for an Asia-only trial); runway at the current burn is about 4.5 quarters, to about late 2027, not early 2028 (management says into 2028); the Oxford facility is $200M, of which only $100M is milestone-linked and $50M needs lender approval; the Phase 3 GBS record now shows 30 mg/kg and 75 mg/kg arms, and 75 mg/kg missed the primary endpoint; ARCHER II is double-masked per the company, not quadruple-masked; the EMA timing now follows Healio's H1 2027 approval reference. The draft's eculizumab 'failed Phase 3' line was removed because no opened source supports it. Model check: my scaling of the model output gives vonaprument rNPV about $420M and tanruprubart about $300M (the draft's $459M scaled by peak sales; not re-run), so pipeline $720M + cash $216M - debt $50M = about $886M, or about $4.2 per diluted share, 21% above $3.48. That excludes corporate overhead (G&A $31.8M in nine months) and ANX1502 spend; capitalising about $42M a year of G&A over eight years at 12% after tax takes about $0.8 off, to about $3.4. Gap to the $17 analyst mean is not closed: analysts likely assume a higher GA probability and peak sales and an earlier tanruprubart launch (consensus 2027 revenue $23M). Conflicts: BioSpace says week 1 about 14x more likely to improve while Healio (EAN 2026) gives a week 1 adjusted odds ratio of 7.2; I used the Healio figure. Phase 3 enrollment is 241 (2024 release) or 242 (ClinicalTrials.gov, Healio); I used 242. Finviz shows 190.09M shares (9/30) and 12 analysts; stockanalysis shows 190.76M and 10; I used the 10-Q cover and stockanalysis. Unverified: option and RSU counts, Oxford final fee, patent expiry dates, any royalty owed to a licensor, the 0.0058 p-value for the tanruprubart primary (seen in a search summary; the MarketScreener page loaded empty), FDA written acceptance of the 15-letter endpoint, FDA feedback on the tanruprubart BLA (the 'alignment' wording comes from StockTitan's AI summary of the 10-Q, not filing text), Phase 2 ARCHER CNV and vasculitis rates, Izervay sales, Syfovre Q3 2026 sales, whether the Biogen-Apellis deal has closed (expected Q2 2026; no closing release found), Syfovre 60% share (from the draft's Apellis JPM source, not re-opened), US and EU GBS net prices (my assumptions). The company IR site returned 403; the 10-Q on EDGAR loaded only through the financial statements, so notes on options, royalties and licenses were not read. Programs left out of valuation: ANX1502, ANX005 in Huntington's disease and ALS, ANX009 in lupus nephritis. One web search used (1 of 1), on the GBS Phase 3 endpoint. 2026-12-11 (daily update): Annexon's release of 10 Dec 2026 (GlobeNewswire, read on StockTitan) says it completed an oral explanation to the CHMP, which will proceed to a final opinion on tanruprubart expected in January 2027, and that after an FDA meeting it will submit the GBS BLA in Q1 2027 with data from the observational IGOS study; the release does not say the FDA agreed the package is enough. BLA, filing-acceptance, CHMP and FDA-decision catalysts moved accordingly; probabilities, peak sales and the 2028 launch year are unchanged (a delay of about one quarter). The shares rose 16.9% on 11 Dec. 2026-12-16 (daily update): Annexon said the DMC found ARCHER II did not reach the Month 15 threshold for confirmed 15-letter BCVA loss but cleared the efficacy futility analysis and the safety review, and recommended continuing to the Month 24 primary endpoint (Q3 2027); no effect size was given (company release, 15 Dec 2026). Against the bar on file (at least a 40% relative reduction at Month 15, with continuation to Month 24 named as not a failure) the Month 15 look missed, and Month 24 remains. The rules do not cover an interim primary look that misses while the trial continues, so the approval odds (30%) were not changed and the question went to the owner. The December catalyst and the sub-study catalyst (evaluated only if Month 15 was met) were removed; the Month 24 catalyst now carries the Q3 2027 guidance.",
  "valueCase": {
   "whyCheap": "The market prices a binary GA Phase 3 and a funding need. ARCHER II rests on a Phase 2 secondary endpoint after the lesion-growth primary missed, the August 2026 Month 24 add-on reads as a hedge, and the tanruprubart BLA is still unfiled (Jefferies projected approval for mid-2026 in April 2025). Shares outstanding grew 28.6% in a year through ATM sales and warrant exercises, short interest is 15.5% of shares, and cash lasts to about late 2027.",
   "marketFears": [

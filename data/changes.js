@@ -1803,5 +1803,285 @@ window.BT.changes = [
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "builtAt": "2026-12-17T00:47:11.361Z",
+  "checked": [
+   "ANNX",
+   "XENE",
+   "PRAX",
+   "RZLT",
+   "ACET",
+   "KOD",
+   "ORKA",
+   "GMAB",
+   "DMRA",
+   "TARA",
+   "HRMY",
+   "KRYS",
+   "LYEL",
+   "OCGN",
+   "PYXS",
+   "LKFT",
+   "ZYME",
+   "BEAM",
+   "PRQR",
+   "TLX",
+   "CLDX",
+   "ETRA",
+   "FATE",
+   "CABA",
+   "AGEN"
+  ],
+  "summary": "The biggest change is Praxis: the FDA's complete response letter on relutrigine in SCN2A/SCN8A epilepsies cut that drug from $1.37B to $0.33B. Late-stage readouts at Kodiak (KSI-101), Rezolute (ersodetug) and Xenon (azetukalner in depression) raised odds, and Oruka's $800M offering lifted its cash; Annexon's Month 15 miss was left for the owner.",
+  "totals": {
+   "companies": 6,
+   "assets": 4,
+   "up": 4,
+   "down": 1
+  },
+  "companies": [
+   {
+    "ticker": "ORKA",
+    "name": "Oruka Therapeutics, Inc.",
+    "perShareOld": 20.9,
+    "perShareNew": 26.99,
+    "deltaPerShare": 6.09,
+    "deltaPct": 29.1,
+    "pipelineOldM": 639.4,
+    "pipelineNewM": 639.4,
+    "balanceSheetDeltaM": 754,
+    "sharesChanged": true,
+    "assets": [],
+    "why": "Oruka priced an upsized offering of 8,000,000 shares at $100 ($754.0M expected net). Cash went from $1,206.6M to $1,960.6M and both share counts rose by 8.0M; the underwriters' option is not counted.",
+    "sources": [
+     {
+      "title": "Oruka release: pricing of upsized $800 million public offering (15 Dec 2026)",
+      "url": "https://www.stocktitan.net/news/ORKA/oruka-therapeutics-announces-pricing-of-upsized-800-million-suy7yd6r2sjm.html"
+     }
+    ]
+   },
+   {
+    "ticker": "KOD",
+    "name": "Kodiak Sciences Inc.",
+    "perShareOld": 46.07,
+    "perShareNew": 51.87,
+    "deltaPerShare": 5.8,
+    "deltaPct": 12.6,
+    "pipelineOldM": 3637.1,
+    "pipelineNewM": 4102.2,
+    "balanceSheetDeltaM": 0,
+    "sharesChanged": false,
+    "assets": [
+     {
+      "id": "ksi-101-mesi",
+      "drug": "tabirafusp alfa",
+      "indication": "Macular edema secondary to inflammation (MESI), including uveitic macular edema",
+      "rNPVOldM": 848.1,
+      "rNPVNewM": 1313.2,
+      "deltaM": 465.1,
+      "added": false,
+      "inputs": [
+       {
+        "field": "probability of approval (%)",
+        "old": 50,
+        "new": 75
+       },
+       {
+        "field": "probability of the next catalyst (%)",
+        "old": 65,
+        "new": 85
+       }
+      ],
+      "why": "",
+      "sources": []
+     }
+    ],
+    "why": "KSI-101 (Keyzelody) PEAK Pivotal Analysis 1 met its primary and key secondary endpoints and cleared the bar on file. Because Pivotal Analysis 2 feeds the same filing, it was applied as a partial pivotal result: approval odds 50% to 75%.",
+    "sources": [
+     {
+      "title": "Kodiak release: Keyzelody meets primary and key secondary endpoints in PEAK (15 Dec 2026)",
+      "url": "https://www.stocktitan.net/news/KOD/keyzelody-tm-ksi-101-meets-primary-and-key-secondary-endpoints-in-lhelwqe9yiod.html"
+     }
+    ]
+   },
+   {
+    "ticker": "PRAX",
+    "name": "Praxis Precision Medicines, Inc.",
+    "perShareOld": 296.09,
+    "perShareNew": 262.63,
+    "deltaPerShare": -33.47,
+    "deltaPct": -11.3,
+    "pipelineOldM": 7802.5,
+    "pipelineNewM": 6761.7,
+    "balanceSheetDeltaM": 0,
+    "sharesChanged": false,
+    "assets": [
+     {
+      "id": "relutrigine-scn2a-scn8a-dee",
+      "drug": "relutrigine",
+      "indication": "SCN2A and SCN8A developmental and epileptic encephalopathies (DEEs)",
+      "rNPVOldM": 1370.1,
+      "rNPVNewM": 329.2,
+      "deltaM": -1040.9,
+      "added": false,
+      "inputs": [
+       {
+        "field": "probability of approval (%)",
+        "old": 88,
+        "new": 25
+       },
+       {
+        "field": "probability of the next catalyst (%)",
+        "old": 88,
+        "new": 52
+       },
+       {
+        "field": "launch year",
+        "old": 2027.2,
+        "new": 2028.2
+       }
+      ],
+      "why": "",
+      "sources": []
+     }
+    ],
+    "why": "The FDA issued a complete response letter for relutrigine in SCN2A and SCN8A DEEs, saying EMBOLD was not an adequate and well-controlled study and EMERALD might serve on resubmission. Under the rule for a letter asking for new clinical data, approval odds went from 88% to 25% and launch moved a year to 2028.2.",
+    "sources": [
+     {
+      "title": "Praxis release: regulatory and clinical update (15 Dec 2026)",
+      "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-regulatory-and-clinical-gp8acjm5rl1p.html"
+     }
+    ]
+   },
+   {
+    "ticker": "RZLT",
+    "name": "Rezolute, Inc.",
+    "perShareOld": 5.41,
+    "perShareNew": 5.95,
+    "deltaPerShare": 0.54,
+    "deltaPct": 10,
+    "pipelineOldM": 547,
+    "pipelineNewM": 620.1,
+    "balanceSheetDeltaM": 0,
+    "sharesChanged": false,
+    "assets": [
+     {
+      "id": "ersodetug-tumor-hyperinsulinism",
+      "drug": "ersodetug",
+      "indication": "Tumor hyperinsulinism (insulinoma and non-islet cell tumor hypoglycemia)",
+      "rNPVOldM": 467.1,
+      "rNPVNewM": 540.2,
+      "deltaM": 73.1,
+      "added": false,
+      "inputs": [
+       {
+        "field": "probability of approval (%)",
+        "old": 75,
+        "new": 85
+       },
+       {
+        "field": "probability of the next catalyst (%)",
+        "old": 96,
+        "new": 85
+       }
+      ],
+      "why": "",
+      "sources": []
+     }
+    ],
+    "why": "upLIFT's full analysis showed 14 of 16 responders (88%, 95% CI 62-98%), clearing the bar on file. Under the positive pivotal rule, ersodetug approval odds went from 75% to 85%. The BLA moved to 2H 2027, which is under half a year, so the launch year is unchanged.",
+    "sources": [
+     {
+      "title": "Rezolute release: positive results for the fully analyzed upLIFT primary endpoint (16 Dec 2026)",
+      "url": "https://www.stocktitan.net/news/RZLT/rezolute-announces-positive-results-for-the-fully-analyzed-primary-9pqa5f9ygcss.html"
+     }
+    ]
+   },
+   {
+    "ticker": "XENE",
+    "name": "Xenon Pharmaceuticals Inc.",
+    "perShareOld": 34.54,
+    "perShareNew": 36.59,
+    "deltaPerShare": 2.05,
+    "deltaPct": 5.9,
+    "pipelineOldM": 2376.8,
+    "pipelineNewM": 2586.2,
+    "balanceSheetDeltaM": 0,
+    "sharesChanged": false,
+    "assets": [
+     {
+      "id": "azetukalner-mdd",
+      "drug": "azetukalner",
+      "indication": "Major depressive disorder",
+      "rNPVOldM": -18.4,
+      "rNPVNewM": 190.9,
+      "deltaM": 209.3,
+      "added": false,
+      "inputs": [
+       {
+        "field": "probability of approval (%)",
+        "old": 12,
+        "new": 37
+       },
+       {
+        "field": "probability of the next catalyst (%)",
+        "old": 35,
+        "new": 30
+       }
+      ],
+      "why": "",
+      "sources": []
+     }
+    ],
+    "why": "X-NOVA2 met its primary endpoint (HAM-D17 -3.94 vs placebo), clearing the bar on file. It is one trial, with X-NOVA3 paused and adverse-event discontinuations of 19.8% vs 1.7%, so it was applied as a partial pivotal result: depression approval odds 12% to 37% (the 25-point cap).",
+    "sources": [
+     {
+      "title": "Xenon release: positive topline data from Phase 3 X-NOVA2 (16 Dec 2026)",
+      "url": "https://www.stocktitan.net/news/XENE/xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-rsrur3k4vxbf.html"
+     }
+    ]
+   },
+   {
+    "ticker": "ENGN",
+    "name": "enGene Therapeutics Inc.",
+    "perShareOld": 6.64,
+    "perShareNew": 6.64,
+    "deltaPerShare": 0,
+    "deltaPct": 0,
+    "pipelineOldM": 242.7,
+    "pipelineNewM": 242.7,
+    "balanceSheetDeltaM": 0,
+    "sharesChanged": false,
+    "assets": [
+     {
+      "id": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+      "drug": "detalimogene voraplasmid",
+      "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
+      "rNPVOldM": 242.7,
+      "rNPVNewM": 242.7,
+      "deltaM": 0,
+      "added": false,
+      "inputs": [
+       {
+        "field": "stage",
+        "old": "Phase 3",
+        "new": "Phase 2"
+       }
+      ],
+      "why": "",
+      "sources": []
+     }
+    ],
+    "why": "Changed outside the daily update: the owner's commit 0456223 'Review enGene clinical durability, uptake and launch financing' relabelled detalimogene from Phase 3 to Phase 2, with no change in value.",
+    "sources": [
+     {
+      "title": "Commit 0456223",
+      "url": "https://github.com/avanaken/biotech-catalyst-tracker-main/commit/04562236c82d50f5421a4d3626a23998e2cd08cc"
+     }
+    ]
+   }
+  ]
  }
 ];
