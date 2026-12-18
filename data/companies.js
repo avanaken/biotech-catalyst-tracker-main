@@ -261,9 +261,9 @@ window.BT.companies = [
    "Cardiorenal"
   ],
   "market": {
-   "price": 12.9,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1142,
+   "price": 12.64,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1119,
    "sharesBasicM": 88.557,
    "sharesDilutedM": 91.7,
    "sharesNote": "Basic: 88,557,097 common shares outstanding at 29 Oct 2026 (10-Q cover; one share class). Diluted adds 549,755 pre-funded warrants, 1,353,753 unvested restricted stock units and about 1.2M net shares from in-the-money options by the treasury method. The option figure is an estimate: 7,494,869 options were outstanding at 30 Sep 2026 and the 10-Q gives no strike; the 10-K shows 6,577,499 options at a $14.40 weighted average strike at 31 Dec 2025, and I assume about 4.6M are struck near $11.30. No convertible debt. Cash is the 30 Sep 2026 balance; EDGAR shows no financing since. The June 2026 offering (5,660,378 shares at $26.50, $143.6M net) and 568,320 at-the-market shares sold in 2026 ($20.2M net) are already in cash and shares. The $150M Tranche B loan available after approval is not in cash or debt.",
@@ -277,7 +277,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 43.56,
    "analystRatingSummary": "11 analysts: 9 Buy or Strong Buy, 2 Hold; mean target $43.56, median $52, low $19, high $56 per stockanalysis.com, 25 Nov 2026. H.C. Wainwright ($56), Wells Fargo ($55) and Stifel ($52) reiterated Buy ratings on 5 to 9 Nov 2026 after the share price fall; UBS cut its target to $19 from $29 (Neutral) on 6 Nov 2026.",
    "week52High": 38.4,
-   "week52Low": 12.875
+   "week52Low": 12.62
   },
   "valuation": {
    "discountRatePct": 12,
@@ -754,9 +754,9 @@ window.BT.companies = [
    "Precision kinase inhibitors"
   ],
   "market": {
-   "price": 26.07,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 4911,
+   "price": 26.37,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 4967,
    "sharesBasicM": 188.36,
    "sharesDilutedM": 211,
    "sharesNote": "Basic = 173,994,452 common shares (10-Q cover, 3 Nov 2026) + 9,853,500 common from 39,414 Series A non-voting convertible preferred (250:1) + 4,516,000 from 4,516 Series B preferred (1,000:1) = 188.36M as-converted. Data vendors showed a $6.28B market cap on common only (174.0M) at the 25 Nov 2026 price. Diluted adds about 17.5M net shares from 26.70M options by the treasury method (weighted exercise price estimated at $12.50; neither the 10-Q data pages nor the 10-K text I could open gives it, so this is unverified), 1.50M restricted stock units and 3.65M performance stock units. No pre-funded warrants remain (last 606,060 exercised in Q1 2026). The 5.12M shares under the convertible notes are excluded because the $44.95 conversion price is above the share price ($26.20 at the 8 Dec 2026 close). The option dilution above was worked out at $36.08 and has not been redone at $26.20, where the same arithmetic gives about 3.5M fewer net shares (about 207.5M diluted, worth about $0.39 more per share). Cash is the 30 Sep 2026 balance; no financing has been announced or filed since (cover share count is 10,733 above quarter end). $414.6M of at-the-market capacity remained at 30 Sep 2026; any use after 3 Nov 2026 would not show until the next filing.",
@@ -1691,9 +1691,9 @@ window.BT.companies = [
    "Rare disease"
   ],
   "market": {
-   "price": 31.95,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2262,
+   "price": 31.3,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2216,
    "sharesBasicM": 70.79,
    "sharesDilutedM": 74.6,
    "sharesNote": "Basic: 70,794,808 ordinary shares at 30 Sep 2026, derived from share capital of EUR 8,495,377 at EUR 0.12 par in the Q3 2026 interim statements; matches 70.79M on stockanalysis.com and finviz. Ordinary shares trade directly on Nasdaq (no ADS). Roll-forward: 65,210,590 at 31 Dec 2025 (20-F cover) + 4,455,863 sold on 11 May 2026 at $29.68 (gross $132.3M, already in the 30 Sep cash balance) + about 1.13M from option exercises and RSU vesting. No financing since 30 Sep 2026 appears on EDGAR. Diluted (estimate): basic + about 3.8M for options (3,951,032 at a $15.29 weighted exercise price and 1,417,632 RSUs at 31 Dec 2025 per the May 2026 prospectus, less 2026 exercises, plus 2026 grants, treasury method at $34.06). 500,000 pre-funded warrants were sold in July 2025; the May 2026 prospectus does not list any as outstanding, so none are added (unverified). Cash: EUR 282.7M converted at the ECB reference rate of 1.1355 USD/EUR on 30 Sep 2026 = $321M; at the 25 Nov 2026 rate of 1.0935 the same euro balance is about $309M (currency mix of holdings not read).",
@@ -2293,9 +2293,9 @@ window.BT.companies = [
    "Pain"
   ],
   "market": {
-   "price": 52.86,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 5195,
+   "price": 52.14,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 5125,
    "sharesBasicM": 98.285,
    "sharesDilutedM": 102.2,
    "sharesNote": "Basic = 98,284,734 common shares at 5 Nov 2026 (10-Q cover). Diluted adds 1,507,885 pre-funded warrants (exercise price $0.0001), about 1.5M shares from options by the treasury method (11,670,084 options at a $36.00 average strike; 6,347,318 exercisable at $32.02 treated as in the money, 2026 grants at $43.28 as out of the money; estimate) and 896,597 restricted and performance share units (725,347 + 171,250). No financing since 30 Sep 2026. The March 2026 offering (12,236,843 shares and 877,194 pre-funded warrants at $57.00; $747.5M gross, $707.6M net) and $130.0M of at-the-market sales (3,134,119 shares, of a $400M program) are already in the September cash and share counts.",
@@ -3062,9 +3062,9 @@ window.BT.companies = [
    "Epilepsy and rare developmental epilepsies"
   ],
   "market": {
-   "price": 355.35,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 9933,
+   "price": 314.19,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 8782,
    "sharesBasicM": 27.9516,
    "sharesDilutedM": 31.1,
    "sharesNote": "Basic: 27,951,553 common shares outstanding at 4 Nov 2026 (10-Q cover). Diluted adds 1,243,933 pre-funded warrants, 1,873,889 options at a $103.06 average strike (about 1.32M net shares by the treasury method at $347.09), 532,521 unvested restricted stock units and about 0.09M performance units (131,802 at maximum payout), for about 31.1M. No convertible debt. No financing since 30 Sep 2026: the EDGAR list shows no prospectus supplement after January 2026, and the $250M at-the-market facility with TD Cowen was unused in the first nine months of 2026. The January 2026 follow-on (2,543,800 shares at $260, $621.2M net) is already in the count and cash.",
@@ -3864,9 +3864,9 @@ window.BT.companies = [
    "Neuromuscular and CNS"
   ],
   "market": {
-   "price": 46.33,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 6550,
+   "price": 44.77,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 6329,
    "sharesBasicM": 141.368,
    "sharesDilutedM": 149.87,
    "sharesNote": "Basic: 141,368,004 common shares outstanding on 5 Nov 2026 (10-K cover). Diluted adds 2.468M pre-funded warrants (917,441 from 2024 and 1,550,387 from Jan 2026, none exercised at 30 Sep 2026), about 5.83M restricted stock units at full value (5.710M at 30 Sep 2026, less about 0.08M that became shares by 5 Nov, plus 196,885 inducement units approved 22 Oct 2026), and about 0.2M net shares for 0.755M options (exercise prices not opened; estimate). The $700M 0.00% convertible notes due 2032 convert at $87.07 (8.039M shares), out of the money at $49.59, so they stay in debt and out of the share count. Cash is $1,193.0M at 30 Sep 2026 less about $12.4M for the 2 Nov 2026 refinancing ($404.4M payoff of the old Sixth Street loan, $400.0M new loan, 2% lender fee). No equity raised since 30 Sep 2026; no at-the-market sales in the September quarter.",
@@ -4887,9 +4887,9 @@ window.BT.companies = [
    "Endocrine"
   ],
   "market": {
-   "price": 91.24,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 17774,
+   "price": 92.05,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 17931,
    "sharesBasicM": 194.8,
    "sharesDilutedM": 227.4,
    "sharesNote": "Basic: 194,800,782 common shares outstanding at 22 Oct 2026 (10-Q cover). Diluted estimate 227.4M = basic 194.80M + 3.97M net shares for the 2027 convertible notes + 11.54M for the 2031 notes ($49.81 conversion) + 8.00M unvested restricted stock units + 0.29M performance units + 1.74M estimated milestone-award shares + 0.04M ESPP + about 7.06M from 9.78M options by the treasury method (exercise price assumed $25; the weighted average was not readable this session). 2027 notes: the 10-Q sets default settlement at $1,000 cash per $1,000 principal with shares only for the excess, so of 12.88M underlying shares ($42.71 conversion) 6.13M are covered by the $550M cash principal, leaving 6.75M, less about 2.78M offset by the capped call (cap $62.12). The 2029 notes ($97.04), 2033 notes ($110.58) and Series A preferred ($137.79, 6.78M shares) are out of the money and excluded. Cash is cash and equivalents of $1,533.4M plus marketable securities of $5.5M at 30 Sep 2026. No financing has closed since; the August 2026 offering was a secondary sale by KKR with no proceeds to the company. Not adjusted: the $16.3M preferred dividend paid 15 Oct 2026, any Q4 buybacks under the $500M programme ($175M used by 30 Sep), and the Bayer milestone still in receivables ($94.2M Bayer receivable at 30 Sep).",
@@ -5969,9 +5969,9 @@ window.BT.companies = [
    "In vivo gene editing"
   ],
   "market": {
-   "price": 9.18,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1289,
+   "price": 9.7,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1361,
    "sharesBasicM": 140.36,
    "sharesDilutedM": 146.7,
    "sharesNote": "Basic: 140,358,512 common shares outstanding at 30 Oct 2026 (Q3 2026 10-Q cover; the S-3ASR filed 20 Nov 2026 repeats the figure). Diluted adds 6.30M unvested restricted stock units counted in full (5.22M service-based, 0.71M market-based, 0.35M performance units vesting 1 Jan 2027 at 0% to 200%). The 5.70M options carry a $36.57 weighted average exercise price (2026 grants at $13.68) and are out of the money at $10.31, so they add about zero by the treasury method. No pre-funded warrants or convertible notes. No equity raised since quarter end: the S-3ASR states 28,925,501 shares issued under the Jefferies at-the-market program through 18 Nov 2026, the same cumulative count as at 30 Sep 2026, with $368.5M of capacity left. Cash at 30 Sep 2026 already includes the $75M OrbiMed term loan drawn 4 Sep 2026 and the April 2026 follow-on (19.26M shares at $10.75, $194.6M net).",
@@ -5985,7 +5985,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 22.78,
    "analystRatingSummary": "20 analysts: 9 Strong Buy, 1 Buy, 6 Hold, 2 Sell, 2 Strong Sell; mean target $22.78, median $15.50, range $8 to $61, per stockanalysis.com, Nov 2026. Finviz shows 13 analysts (4 Buy, 5 Hold, 4 Sell) with a $22.53 mean. Recent calls: J.P. Morgan reiterated Sell and moved its target from $8 to $9 (9 Nov 2026); Barclays initiated at Underweight, $8 (6 Oct 2026); Wolfe cut to Underperform, $9 (16 Jul 2026).",
    "week52High": 18.48,
-   "week52Low": 8.74
+   "week52Low": 8.785
   },
   "valuation": {
    "discountRatePct": 12,
@@ -6572,9 +6572,9 @@ window.BT.companies = [
    "Organ manufacturing"
   ],
   "market": {
-   "price": 555.11,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 23641,
+   "price": 561.23,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 23902,
    "sharesBasicM": 42.5887,
    "sharesDilutedM": 45.79,
    "sharesNote": "Basic: 42,588,726 common shares outstanding at 28 Oct 2026 (10-Q cover); single share class; 42,382,126 were outstanding at 30 Sep 2026. Diluted adds 1.78M shares for 2,887,103 options at a $225.66 weighted average exercise price (treasury method at $590.67) and 1,419,103 unvested RSUs, both as of 30 Sep 2026; this may overstate dilution by about 0.1M shares because some October share issuance probably came from those options. No convertible notes or warrants. The September 2026 accelerated share repurchase ($477.6M; 719,376 shares delivered at inception, 75% of contract value) settles in Q4 2026 and may retire more shares; purchases under the new $2.0B authorization are not disclosed. Cash is pro forma: $3,535.7M at 30 Sep 2026 (cash $1,188.9M, current marketable investments $879.0M including $97.9M of listed equity securities, non-current $1,467.8M), less the $525.0M ralinepag royalty buyout paid to Arena (Pfizer) on 3 Nov 2026, plus $185.0M received from Liquidia on 19 Oct 2026, less $10.0M paid to Liquidia on 16 Oct 2026. All three cash movements are stated in the 10-Q notes. Q4 operating cash flow and Q4 buybacks are not included.",
@@ -7631,8 +7631,8 @@ window.BT.companies = [
    "B-cell autoimmune disease"
   ],
   "market": {
-   "price": 22.11,
-   "priceDate": "2026-12-16",
+   "price": 22.1,
+   "priceDate": "2026-12-18",
    "marketCapUSDm": 1358,
    "sharesBasicM": 61.434,
    "sharesDilutedM": 100.3,
@@ -8200,9 +8200,9 @@ window.BT.companies = [
    "MASH"
   ],
   "market": {
-   "price": 39.15,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 4992,
+   "price": 38.78,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 4945,
    "sharesBasicM": 127.52,
    "sharesDilutedM": 131.6,
    "sharesNote": "Basic: 127,522,189 common shares at 15 Oct 2026 (10-Q cover). This includes 9,035,714 shares sold at $35.00 in the offering that closed 25 Sep 2026 and 1,476,600 shares sold under the at-the-market (ATM) program between 29 Jul and 30 Sep 2026; $449.8M of ATM capacity remains and sales after 15 Oct are unverified. Diluted adds 1,416,477 unvested restricted stock units (10-Q table) and about 2.7M net shares from 6,105,240 options (weighted average exercise price $18.24, $96M intrinsic value at 30 Sep 2026; treasury method at $31.38, estimated because the 1.4M options granted in 2026 at $33.52 are out of the money). The 5,098,514 shares under the 2.00% convertible notes are excluded because the $50.75 conversion price is above the share price; the notes sit in debt. No warrants or pre-funded warrants. Cash of $959.8M at 30 Sep 2026 already includes $547.5M of net proceeds from the September stock ($296.9M) and note ($250.6M) offerings; the 10-Q reports no subsequent events.",
@@ -8863,9 +8863,9 @@ window.BT.companies = [
    "Ophthalmology"
   ],
   "market": {
-   "price": 35.04,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2292,
+   "price": 33.31,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2179,
    "sharesBasicM": 65.41,
    "sharesDilutedM": 77,
    "sharesNote": "Basic = 65,406,268 common shares outstanding on 30 Oct 2026 (10-Q cover); 64,813,537 at 30 Sep 2026. Diluted adds 3,703,730 pre-funded warrants (exercise price $0.0001 per the 3 Aug 2026 prospectus supplement), 2,002,214 restricted stock units, and about 5.9M net shares from 11,561,874 options by the treasury method at $35.41. Option weighted-average exercise price was $16.72 at 30 Jun 2026 (prospectus supplement); rolling Q3 grants (531,869 near $30) and exercises (264,109 at $13.35) forward gives about $17.34 at 30 Sep 2026: 11.56M x (1 - 17.34/35.41) = 5.90M. Total 77.0M. Cash is the 30 Sep 2026 balance with no adjustment: 2026 at-the-market (ATM) sales (2,567,014 shares for $80.7M in Q1 and 2,050,000 shares for $65.7M in Q3, $146.4M net) are already in it. Shares rose by 592,731 between 30 Sep and 30 Oct 2026; the cause is not disclosed and no financing filing followed, so no proceeds were added. $200M remained unused under the August 2026 ATM prospectus at 30 Sep 2026.",
@@ -9552,9 +9552,9 @@ window.BT.companies = [
    "Prostate cancer"
   ],
   "market": {
-   "price": 62.59,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 3075,
+   "price": 59.78,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2937,
    "sharesBasicM": 49.126,
    "sharesDilutedM": 63.85,
    "sharesNote": "Basic = 49,126,314 common shares outstanding at 29 Oct 2026 (10-Q cover). Diluted adds 6,147,787 pre-funded warrants ($0.001 exercise), 3,923,002 shares from the in-the-money 2.75% 2031 convertible notes ($201.25M at $51.30), about 3.74M net shares from 5,274,943 options (weighted average exercise price $20.93, treasury method at $71.74), 738,736 restricted stock awards and units (this count includes 140,000 performance units granted August 2026) and about 0.18M net shares from 225,705 other warrants (about $13.53 average strike, derived from the 10-Q warrant table). Excluded: the out-of-the-money 2032 notes (4,617,361 shares at $124.53). No equity or debt financing since 30 Sep 2026: EDGAR shows no 424B, S-3 or financing 8-K after the 10-Q.",
@@ -10529,9 +10529,9 @@ window.BT.companies = [
    "Post-traumatic stress disorder"
   ],
   "market": {
-   "price": 9.61,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1362,
+   "price": 11.2,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1587,
    "sharesBasicM": 141.71,
    "sharesDilutedM": 169.5,
    "sharesNote": "Basic: 141,710,353 ordinary shares at 28 Oct 2026 (10-Q cover); 1 ADS = 1 ordinary share. Diluted estimate = 141.71 + 23.85 pre-funded warrants ($0.0001 strike) + 1.93 unvested RSUs + about 2.0 net shares from 10.41M options (weighted-average strike not found; assumed half in the money at about $5.50) = about 169.5M. Excluded as out of the money: about 8.03M PIPE warrants at $9.93 (three-year exercise period that began Feb 2024, so expiry about Feb 2027) and a 94,222-share Hercules warrant. Cash is the 30 Sep 2026 balance, which already includes $24.2M net from 1.80M ADSs sold at the market in Q3 at $13.80. No financing after quarter end appears on EDGAR (no prospectus supplement since Feb 2026), and the share count rose by only 26,000 between 30 Sep and 28 Oct, so no material at-the-market sales occurred in October; $123.8M of capacity remains.",
@@ -11139,9 +11139,9 @@ window.BT.companies = [
    "Alzheimer's disease"
   ],
   "market": {
-   "price": 23.62,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2833,
+   "price": 23.82,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2857,
    "sharesBasicM": 119.93,
    "sharesDilutedM": 133.5,
    "sharesNote": "Basic = 119,929,998 ordinary shares outstanding at 2 Nov 2026 (10-Q cover); one share class, no ADR. Diluted adds: about 4.59M pre-funded warrants (derived, not stated in the pages I could open: about 9.62M issued in the February and December 2024 offerings per my recollection, unverified this session, less 2,105,248 exercised in 2024, 1,293,938 in 2025 and 1,632,646 in Q3 2026; cross-check: Q3 2026 weighted-average basic shares of 124.1M exceed average issued shares by about 6.2M before the Q3 exercise); 1.27M net shares from 2,420,632 public and private warrants struck at $11.50 (treasury method at $24.18); about 6.75M net shares from 18.92M options (weighted average exercise price $16.94, aggregate intrinsic value $168.1M at 30 Sep 2026; the 2.45M options granted in 2026 at $34.61 are out of the money); 0.95M RSUs. No equity financing since quarter end: no 424B or financing 8-K on EDGAR after 4 Nov 2026 and nothing sold under the $250M at-the-market programme in the nine months to 30 Sep 2026, so cash is the 30 Sep 2026 balance.",
@@ -11744,9 +11744,9 @@ window.BT.companies = [
    "Radioligand therapy"
   ],
   "market": {
-   "price": 13.62,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1608,
+   "price": 14.05,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1659,
    "sharesBasicM": 118.073,
    "sharesDilutedM": 126.1,
    "sharesNote": "Basic: 118,072,943 common shares outstanding at 4 Nov 2026 (Q3 2026 10-Q cover), which is the 113,647,456 shares at 30 Sep 2026 plus 4,425,487 shares issued to Bristol Myers Squibb on 2 Oct 2026 (registered for resale on 9 Nov 2026). Diluted adds about 7.0M shares for options by the treasury method (19,360,956 options at a $12.88 average strike; the 4.3M granted in 2026 at $22.11 are out of the money and the other 15.0M average about $10.23) and 1,074,200 unvested restricted stock units. No pre-funded warrants, warrants or convertibles. Cash is the $461.6M reported at 30 Sep 2026 less the $20.0M paid to Bristol Myers Squibb on 2 Oct 2026. No financing has closed since quarter end; no shares were sold in 2026 under the at-the-market facility, which has $134.1M of capacity left (new prospectus filed 9 Nov 2026). Finviz shows 113.65M shares, which predates the October issuance.",
@@ -12598,9 +12598,9 @@ window.BT.companies = [
    "Rare genetic disease"
   ],
   "market": {
-   "price": 18.23,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 3416,
+   "price": 18.81,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 3525,
    "sharesBasicM": 187.39,
    "sharesDilutedM": 193.9,
    "sharesNote": "Basic = 187,386,963 common shares outstanding at 30 Oct 2026 (10-Q cover), which includes the 21,045,000 shares sold in July 2026 at $20.50 (net proceeds $404.9M, already in 30 Sep cash). Diluted adds 4.17M unvested restricted stock units and about 2.3M net shares from 13.78M options (weighted average exercise price $18.04; treasury method estimate: intrinsic value was $29.0M at the 30 Sep close of $16.11, which I scale to about $41M at $17.74). The 10-Q anti-dilutive table lists only options and restricted stock units: no pre-funded warrants or convertible notes. No shares were sold under the $300M at-the-market program in the first nine months of 2026 and no financing has been announced since quarter end. Small inducement grants made after 30 Sep are not included.",
@@ -13337,9 +13337,9 @@ window.BT.companies = [
    "Gene therapy"
   ],
   "market": {
-   "price": 3.86,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1259,
+   "price": 4.01,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1307,
    "sharesBasicM": 326.05,
    "sharesDilutedM": 435.3,
    "sharesNote": "Basic = 326,045,530 common shares on the 10-Q cover as of 12 Nov 2026. Diluted adds: 80.30M pre-funded warrants ($0.001 exercise price; 79,466,785 outstanding at 31 Mar 2026 per the June 2026 prospectus plus 833,333 issued in June 2026, consistent with Q3 weighted-average shares of 406.1M); 11.82M unvested restricted stock units and 6.29M unvested performance-based restricted stock units, both counted in full; and about 10.8M net shares from options by the treasury method. The option figure is my estimate: 25.89M time-based options at a $3.17 average strike carried $62.0M of intrinsic value at the 30 Sep close of $4.87, which falls to about $43.5M at $4.03; a further 1.31M performance options are not included because strikes were not disclosed in the pages opened. No convertible debt. No financing since 30 Sep 2026: the June 2026 offering (37.5M shares including the full option plus 0.83M pre-funded warrants at $6.00, net $215.6M) is already in cash and the share count, and the at-the-market facility (up to $212.0M, about $50M gross used in Q4 2025) shows no 2026 sales. Including pre-funded warrants the economic market value is about $1.64B.",
@@ -13754,9 +13754,9 @@ window.BT.companies = [
    "Heart failure"
   ],
   "market": {
-   "price": 48.41,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 6744,
+   "price": 50.38,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 7018,
    "sharesBasicM": 139.303,
    "sharesDilutedM": 148.7,
    "sharesNote": "Basic: 139,303,351 common shares outstanding at 2 Nov 2026 (10-Q cover). This includes 11,338,028 shares sold at $71.00 on 8 May 2026 (net proceeds $760.1M) and 2,002,817 shares issued in Q2 2026 on conversion of the last $21.1M of 2026 Notes. No shares have been sold under the at-the-market program and no financing has closed since 30 Sep 2026. Diluted adds: 2.751M shares for the 3.50% 2027 Notes ($140.5M principal, conversion price about $51.08, in the money); 2.832M restricted and performance stock units; 0.051M employee purchase plan shares; and about 3.8M net shares from 10.518M options by the treasury method. The option figure is an estimate: the 30 Sep 2026 weighted-average strike is not in the 10-Q notes; I assume about 7.7M options in the money at an average strike near $31 and treat the 1.52M options granted in Q1 2026 at about $60 as at the money. The 1.75% 2031 Notes (10.962M shares, conversion price about $68.42) are out of the money and excluded. Cash is the balance-sheet figure: $203.4M cash, $926.6M short-term and $453.6M long-term investments.",
@@ -13770,7 +13770,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 109.42,
    "analystRatingSummary": "13 Strong Buy, 7 Buy, 2 Hold, 0 Sell (22 analysts); mean target $109.42, median $107, range $78 to $146, per stockanalysis.com, 25 Nov 2026. J.P. Morgan cut its target to $100 on 20 Nov 2026. Finviz shows $109.26 from 14 analysts.",
    "week52High": 88.31,
-   "week52Low": 48.01
+   "week52Low": 45.27
   },
   "valuation": {
    "discountRatePct": 10.5,
@@ -14589,9 +14589,9 @@ window.BT.companies = [
    "Rare genetic disease"
   ],
   "market": {
-   "price": 29.41,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1759,
+   "price": 30.04,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1797,
    "sharesBasicM": 59.81,
    "sharesDilutedM": 62.4,
    "sharesNote": "59,809,651 common shares outstanding on 30 Oct 2026 (10-Q cover); one share class. Diluted adds 2,230,678 unvested restricted stock units in full, the 166,412 performance units judged probable (of 249,912 outstanding), and about 0.17M net shares from options by the treasury method. The 131,500 market-based units are left out because their price hurdles are unlikely to be met at $31.50. Options: 6,410,883 at a weighted-average exercise price of $38.34 (4,682,168 exercisable at $40.88, which implies about 1.7M unvested at roughly $31.45); I assume about 1.5M are in the money at about $28 (estimate, strike distribution not disclosed). No warrants or convertibles. No financing since 30 Sep 2026; an S-3ASR shelf was filed 12 Feb 2026.",
@@ -15450,9 +15450,9 @@ window.BT.companies = [
    "RAS-mutant solid tumors"
   ],
   "market": {
-   "price": 175.5,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 37959,
+   "price": 175.43,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 37944,
    "sharesBasicM": 216.292,
    "sharesDilutedM": 235.4,
    "sharesNote": "Basic: 216,292,323 common shares outstanding at 30 Oct 2026 (10-Q cover; single class; no pre-funded warrants). Diluted adds, by the treasury method at $175.67: 17.70M options at a $43.13 weighted average exercise price (13.35M net shares), 4.83M unvested RSUs, and 2.17M shares under EQRx warrants at $103.42 per share ($11.50 per 0.1112 share; 0.89M net shares; the 10-Q says the warrants expire in December 2026). The $500M 0.50% convertible notes due 2033 convert at $198.80, above the share price, so their 2.52M shares are excluded and the notes stay in debt. Cash is $3,651.4M at 30 Sep 2026 plus $245M net ($250M less a 2% fee) from the Royalty Pharma term loan tranche funded 8 Oct 2026; that draw added debt, not shares. No equity offering since April 2026 (12.15M shares at $142.00, already in the cover count).",
@@ -15466,7 +15466,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 274.68,
    "analystRatingSummary": "19 Strong Buy, 5 Buy, 1 Hold, 0 Sell (25 analysts); mean target $274.68, median $271.50, range $179 to $350, per stockanalysis.com, Nov 2026. Finviz shows the same mean target with 16 analysts (15 Buy, 1 Hold).",
    "week52High": 224.31,
-   "week52Low": 74.2
+   "week52Low": 76.28
   },
   "valuation": {
    "discountRatePct": 10.5,
@@ -16492,9 +16492,9 @@ window.BT.companies = [
    "Cardiometabolic"
   ],
   "market": {
-   "price": 464.84,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 11900,
+   "price": 454.33,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 11631,
    "sharesBasicM": 25.6,
    "sharesDilutedM": 30.93,
    "sharesNote": "Basic = 23.230M common shares (10-Q cover, 29 Oct 2026) + 2.370M Series A and B preferred shares convertible 1:1 into common. Data vendors quote a $9.98B market cap on common shares only. Diluted adds 3.606M pre-funded warrants ($0.0001 exercise price; 2.048M from 2023 and 1.558M from 2024, consistent with the 29.25M basic weighted-average count in Q3), 0.500M net shares from 0.936M options (weighted-average exercise price $200.40, treasury method at $429.75), 0.921M restricted stock units, 0.136M performance units at target (up to 0.273M), 0.150M earned performance units held by the chief executive awaiting settlement, and 0.015M lender warrants. No convertible notes. No financing since quarter end (the $300M at-the-market facility was unused in the first nine months of 2026), so cash is the 30 Sep 2026 balance of cash, equivalents and marketable securities ($961.0M, excluding $0.8M restricted cash).",
@@ -17330,9 +17330,9 @@ window.BT.companies = [
    "Neurology"
   ],
   "market": {
-   "price": 34.96,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 7235,
+   "price": 35.6,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 7367,
    "sharesBasicM": 206.948,
    "sharesDilutedM": 215.8,
    "sharesNote": "Basic: 206,947,758 common shares outstanding on 3 Nov 2026 (10-Q cover); 35.81 x 206.948M = $7,410.8M. Diluted 215.8M adds 4.30M shares from 7.94M options at a $16.41 weighted-average exercise price (treasury method at $35.81), 4.61M restricted stock units (3.71M unvested plus 0.90M vested but not settled at 30 Sep 2026, per the 10-Q reserve table) and 10,000 shares from Roivant's Series A preferred. Up to 0.16M shares issued between 30 Sep and 3 Nov may overlap with those awards, so the sum of 215.86M is rounded down. Excluded: 0.23M performance stock units (vesting not deemed probable) and 0.07M capped value appreciation rights. No financing since 30 Sep 2026: the $150M at-the-market program with Leerink is unused and EDGAR shows no prospectus supplement after the automatic shelf filed 9 Nov 2026.",
@@ -17911,13 +17911,13 @@ window.BT.companies = [
    "Ocular inflammation"
   ],
   "market": {
-   "price": 132.735,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 8680,
-   "sharesBasicM": 65.396,
-   "sharesDilutedM": 80.2,
-   "sharesNote": "Basic = 65,395,553 common shares at 9 Nov 2026 (10-Q cover). That is 64,306,981 at 30 Sep 2026 plus 700,000 shares sold after quarter end under the $350M at-the-market (ATM) program (net proceeds $68.9M, about $100 per share gross; $280.4M of capacity left) plus about 0.39M from option exercises. Diluted adds about 14.6M net shares by the treasury method at $110.38 on roughly 21.9M options (22,266,668 at 30 Sep 2026 at a $36.09 weighted-average exercise price, less about 0.39M exercised since) and 0.14M unvested restricted shares. The pool includes 2021 long-term performance incentive plan options whose vesting terms I could not open, so 80.2M is an upper-end estimate. No pre-funded warrants or convertibles. Cash = $88.7M at 30 Sep 2026 plus $68.9M ATM net proceeds.",
-   "cashUSDm": 157.6,
+   "price": 121.08,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 8402,
+   "sharesBasicM": 69.396,
+   "sharesDilutedM": 84.2,
+   "sharesNote": "Basic = 65,395,553 common shares at 9 Nov 2026 (10-Q cover). That is 64,306,981 at 30 Sep 2026 plus 700,000 shares sold after quarter end under the $350M at-the-market (ATM) program (net proceeds $68.9M, about $100 per share gross; $280.4M of capacity left) plus about 0.39M from option exercises. Diluted adds about 14.6M net shares by the treasury method at $110.38 on roughly 21.9M options (22,266,668 at 30 Sep 2026 at a $36.09 weighted-average exercise price, less about 0.39M exercised since) and 0.14M unvested restricted shares. The pool includes 2021 long-term performance incentive plan options whose vesting terms I could not open, so 80.2M is an upper-end estimate. No pre-funded warrants or convertibles. Cash = $88.7M at 30 Sep 2026 plus $68.9M ATM net proceeds. Update 18 Dec 2026 (daily update): plus 4,000,000 common shares at $126.00 (3,478,261 in the offering priced 16 Dec 2026 and the underwriters' 521,739-share option, exercised in full; closed 18 Dec), added to both counts. Cash = $157.6M plus $475.9M estimated net proceeds, option included = $633.5M (balance-sheet date kept at 30 Sep 2026).",
+   "cashUSDm": 633.5,
    "cashDate": "2026-09-30",
    "debtUSDm": 100,
    "debtNote": "$100M liability from the December 2019 sale of future royalties to Baker Bros. Advisors (funded 4 Feb 2020): a capped 4.5% royalty on tarcocimab net sales that ends once Baker has received 4.5 times the $100M funded ($450M implied). There is no repayment obligation other than royalties, and Kodiak may repurchase the royalty for 4.5 times funding less amounts paid. Carried at $100M with no imputed interest. No term loans or convertibles. Operating lease liabilities of $46.6M are excluded.",
@@ -17926,7 +17926,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 130.17,
    "analystRatingSummary": "5 Strong Buy, 1 Buy, 1 Hold (7 analysts); mean target $130.17, median $129.50, range $103 to $150, per stockanalysis.com, Nov 2026",
-   "week52High": 138.55,
+   "week52High": 146.38,
    "week52Low": 20.88
   },
   "valuation": {
@@ -17953,19 +17953,6 @@ window.BT.companies = [
   },
   "catalysts": [
    {
-    "date": "2026-12-15",
-    "windowEnd": "2026-12-31",
-    "dateLabel": "Q4 2026",
-    "certainty": "guided",
-    "event": "Enrollment completion of the second KSI-101 pivotal cohort (600 patients across PEAK and PINNACLE)",
-    "assetId": "ksi-101-mesi",
-    "type": "Other",
-    "importance": "low",
-    "posPct": 90,
-    "winLooksLike": "Company confirms full enrollment by 31 Dec 2026, which keeps the Q2 2027 topline on schedule.",
-    "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
-   },
-   {
     "date": "2026-12-20",
     "windowEnd": "2026-12-31",
     "dateLabel": "Q4 2026 (by year end)",
@@ -17977,19 +17964,6 @@ window.BT.companies = [
     "posPct": 85,
     "winLooksLike": "Company confirms a complete BLA was submitted by 31 Dec 2026 covering all three indications.",
     "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
-   },
-   {
-    "date": "2027-01-15",
-    "windowEnd": "2027-03-31",
-    "dateLabel": "After PEAK readout (est. Dec 2026 to Q1 2027)",
-    "certainty": "estimated",
-    "event": "Follow-on equity financing to fund about 18 months of operations and launch preparation",
-    "assetId": null,
-    "type": "Other",
-    "importance": "medium",
-    "posPct": 85,
-    "winLooksLike": "A raise of $400M or more priced near the market that removes the going-concern language and funds the Zenkuda launch.",
-    "sourceUrl": "https://stockanalysis.com/stocks/kod/transcripts/801026-ubs-global-biopharma-conference-2026/"
    },
    {
     "date": "2027-02-28",
@@ -18612,9 +18586,19 @@ window.BT.companies = [
     "name": "Kodiak release: proposed public offering of common stock (via StockTitan, 2026-12-15)",
     "date": "2026.12.16",
     "url": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-proposed-public-offering-of-common-j9pvisugqm8t.html"
+   },
+   {
+    "name": "Kodiak final prospectus supplement: shares at $126.00, about $475.9M net with the option",
+    "date": "2026.12.16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526501548/d184221d424b5.htm"
+   },
+   {
+    "name": "Kodiak 8-K: offering of 4,000,000 shares completed, option exercised in full",
+    "date": "2026.12.18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/d134209d8k.htm"
    }
   ],
-  "researchNotes": "Model check: with the corrected inputs I estimate about $3.6B of risk-adjusted asset value (Zenkuda wet AMD about $1.85B, diabetic retinopathy $0.56B, RVO $0.2B, KSI-101 $0.85B, KSI-501 $0.15B) plus $158M cash less the $100M royalty liability, about $3.7B or roughly $46 per diluted share, about 58% below the $110.38 price. I checked share count, cash, debt, worldwide versus company sales, margins and launch timing. The one input error was the margin basis: the draft assumed a hypothetical ex-US partner paying a 20% royalty, which no source supports; I moved all lines to wholly owned economics (51 to 58%). The gap survives. To close it the market must assume Zenkuda peak sales near $4B to $5B across indications (a Vabysmo-scale launch), KSI-101 near $2B, a lower discount rate, or a takeout premium. The stock closed at $32.35 on 25 Sep 2026, the last session before DAYBREAK. Sell-side targets run $103 to $150 (stockanalysis.com); I found no published peak-sales consensus. A positive PEAK would lift my KSI-101 approval odds to about 75% and add roughly $5 per share, which still leaves a wide gap. The model also ignores dilution from the coming raise.\nUnverified: (1) BLA status: no submission announced by 25 Nov 2026; guidance is year-end 2026. No FDA goal date exists; the December 2027 decision date is my inference from a standard 12-month review. (2) The CEO's statement that Roche filed vamikibart 0.25 mg with a July 2027 FDA goal date; Roche and Genentech pipeline pages did not load the detail. SANDCAT and MEERKAT are listed as completed on ClinicalTrials.gov with no posted results; the one-positive, one-negative description comes from the UBS analyst. (3) FDA written agreement on formulation bridging and a single three-indication filing rests on CEO remarks at Jefferies on 16 Nov 2026, not an FDA document. (4) Patent expiries; loss-of-exclusivity years use 12-year biologic exclusivity. (5) Vesting terms of the 2021 long-term performance incentive plan options; the diluted count treats all options as exercisable. (6) Peak sales and remaining development costs are my builds. (7) The 1M US patient figure in the diabetic retinopathy build and the $4.5B DME market size. (8) Vabysmo sales and label details come from management and analyst comments at UBS, not Roche filings. (9) BEACON ocular inflammation and cataract rates and the GLOW1 safety table.\nConflicts: DAYBREAK size is 667 on ClinicalTrials.gov, 444 and 447 per pairwise comparison on the company site, and 225 per arm on the call; these agree at about 222 to 225 per arm. The KSI-501 DAYBREAK endpoint is week 48 on ClinicalTrials.gov and the average of weeks 40, 44 and 48 in the press release; the ALTO endpoint is week 52 on ClinicalTrials.gov and the average of weeks 48 and 52 in the press release. The press releases are more specific and I use them. BioPharma Dive (28 Sep 2026) says Kodiak expects to file KSI-501 in late 2027, while the CEO said on 16 Nov 2026 that the third BLA is \"maybe 2028\" and the Q3 release gives no date; I use the CEO. GLEAM and GLIMMER sizes are 460 and 457 in the 2023 8-K and 460 and 459 on ClinicalTrials.gov. Share counts differ by source (finviz 64.31M, stockanalysis 65.26M, 10-Q cover 65.40M); the 10-Q cover is used. Finviz shows a different analyst count from stockanalysis; stockanalysis is used. stockanalysis lists $46.6M of total debt, which is operating leases, not borrowings.\nRoyalty treatment: the Baker Bros. obligation is $100M in debt plus about a 1.3 point margin haircut on Zenkuda lines for the rest of the $450M cap, to avoid double counting.\nKSI-101 filing path: the Q3 release ties a Q2 2027 BLA to the first Phase 3 results. The CEO said on 16 Nov 2026 that Kodiak could file in April 2027 on a single study, or wait and file mid-2027 with 48-week safety from the first cohort plus the second analysis. No FDA position is disclosed.\nLeft out: KSI-501 in wet AMD (non-inferior, numerically behind aflibercept, post-hoc subgroup work planned, no stated registrational path), triplet conjugate programs and other preclinical work. Tarcocimab has no DME path after GLEAM and GLIMMER failed in 2023. The vamikibart FDA decision is not listed as a catalyst because the date is unverified.\nOther context: finviz lists Baker Bros. Advisors (a director-affiliated holder and the royalty counterparty) buying about 247,000 shares at $98.51 on 4 to 5 Nov 2026, and the CFO selling 30,000 shares at $90.01 on 21 Oct 2026.\nAccess notes: ir.kodiak.com returned 403, so no corporate deck was opened; the EDGAR full-text 10-Q was truncated by the fetcher, so equity figures come from the filing's XBRL detail pages. 2026-12-16 (daily update): Keyzelody (KSI-101) PEAK Pivotal Analysis 1 met its primary and key secondary endpoints: week 24 BCVA +15.2 and +12.3 letters vs +2.2 on sham, 15-letter gainers 57.1% and 51.1% vs 3.9%, central subfield thickness -243 and -236 microns vs -35, no intraocular inflammation (company release, 15 Dec 2026). This cleared the bar on file (both doses about 8 letters or more over sham, at least 50% gaining 15 letters with sham in single digits, no inflammation signal). Because Pivotal Analysis 2 feeds the same filing and no FDA agreement to file on one analysis is disclosed, it was applied as a pivotal readout that is only part of the picture: approval odds from 50% to 75%, next-catalyst odds to the 85% on file for Analysis 2; peak sales unchanged. A proposed offering of 3,000,000 shares was announced the same day (preliminary prospectus, not priced as of 16 Dec); cash and shares are unchanged until it prices. The readout catalyst was removed."
+  "researchNotes": "Model check: with the corrected inputs I estimate about $3.6B of risk-adjusted asset value (Zenkuda wet AMD about $1.85B, diabetic retinopathy $0.56B, RVO $0.2B, KSI-101 $0.85B, KSI-501 $0.15B) plus $158M cash less the $100M royalty liability, about $3.7B or roughly $46 per diluted share, about 58% below the $110.38 price. I checked share count, cash, debt, worldwide versus company sales, margins and launch timing. The one input error was the margin basis: the draft assumed a hypothetical ex-US partner paying a 20% royalty, which no source supports; I moved all lines to wholly owned economics (51 to 58%). The gap survives. To close it the market must assume Zenkuda peak sales near $4B to $5B across indications (a Vabysmo-scale launch), KSI-101 near $2B, a lower discount rate, or a takeout premium. The stock closed at $32.35 on 25 Sep 2026, the last session before DAYBREAK. Sell-side targets run $103 to $150 (stockanalysis.com); I found no published peak-sales consensus. A positive PEAK would lift my KSI-101 approval odds to about 75% and add roughly $5 per share, which still leaves a wide gap. The model also ignores dilution from the coming raise.\nUnverified: (1) BLA status: no submission announced by 25 Nov 2026; guidance is year-end 2026. No FDA goal date exists; the December 2027 decision date is my inference from a standard 12-month review. (2) The CEO's statement that Roche filed vamikibart 0.25 mg with a July 2027 FDA goal date; Roche and Genentech pipeline pages did not load the detail. SANDCAT and MEERKAT are listed as completed on ClinicalTrials.gov with no posted results; the one-positive, one-negative description comes from the UBS analyst. (3) FDA written agreement on formulation bridging and a single three-indication filing rests on CEO remarks at Jefferies on 16 Nov 2026, not an FDA document. (4) Patent expiries; loss-of-exclusivity years use 12-year biologic exclusivity. (5) Vesting terms of the 2021 long-term performance incentive plan options; the diluted count treats all options as exercisable. (6) Peak sales and remaining development costs are my builds. (7) The 1M US patient figure in the diabetic retinopathy build and the $4.5B DME market size. (8) Vabysmo sales and label details come from management and analyst comments at UBS, not Roche filings. (9) BEACON ocular inflammation and cataract rates and the GLOW1 safety table.\nConflicts: DAYBREAK size is 667 on ClinicalTrials.gov, 444 and 447 per pairwise comparison on the company site, and 225 per arm on the call; these agree at about 222 to 225 per arm. The KSI-501 DAYBREAK endpoint is week 48 on ClinicalTrials.gov and the average of weeks 40, 44 and 48 in the press release; the ALTO endpoint is week 52 on ClinicalTrials.gov and the average of weeks 48 and 52 in the press release. The press releases are more specific and I use them. BioPharma Dive (28 Sep 2026) says Kodiak expects to file KSI-501 in late 2027, while the CEO said on 16 Nov 2026 that the third BLA is \"maybe 2028\" and the Q3 release gives no date; I use the CEO. GLEAM and GLIMMER sizes are 460 and 457 in the 2023 8-K and 460 and 459 on ClinicalTrials.gov. Share counts differ by source (finviz 64.31M, stockanalysis 65.26M, 10-Q cover 65.40M); the 10-Q cover is used. Finviz shows a different analyst count from stockanalysis; stockanalysis is used. stockanalysis lists $46.6M of total debt, which is operating leases, not borrowings.\nRoyalty treatment: the Baker Bros. obligation is $100M in debt plus about a 1.3 point margin haircut on Zenkuda lines for the rest of the $450M cap, to avoid double counting.\nKSI-101 filing path: the Q3 release ties a Q2 2027 BLA to the first Phase 3 results. The CEO said on 16 Nov 2026 that Kodiak could file in April 2027 on a single study, or wait and file mid-2027 with 48-week safety from the first cohort plus the second analysis. No FDA position is disclosed.\nLeft out: KSI-501 in wet AMD (non-inferior, numerically behind aflibercept, post-hoc subgroup work planned, no stated registrational path), triplet conjugate programs and other preclinical work. Tarcocimab has no DME path after GLEAM and GLIMMER failed in 2023. The vamikibart FDA decision is not listed as a catalyst because the date is unverified.\nOther context: finviz lists Baker Bros. Advisors (a director-affiliated holder and the royalty counterparty) buying about 247,000 shares at $98.51 on 4 to 5 Nov 2026, and the CFO selling 30,000 shares at $90.01 on 21 Oct 2026.\nAccess notes: ir.kodiak.com returned 403, so no corporate deck was opened; the EDGAR full-text 10-Q was truncated by the fetcher, so equity figures come from the filing's XBRL detail pages. 2026-12-16 (daily update): Keyzelody (KSI-101) PEAK Pivotal Analysis 1 met its primary and key secondary endpoints: week 24 BCVA +15.2 and +12.3 letters vs +2.2 on sham, 15-letter gainers 57.1% and 51.1% vs 3.9%, central subfield thickness -243 and -236 microns vs -35, no intraocular inflammation (company release, 15 Dec 2026). This cleared the bar on file (both doses about 8 letters or more over sham, at least 50% gaining 15 letters with sham in single digits, no inflammation signal). Because Pivotal Analysis 2 feeds the same filing and no FDA agreement to file on one analysis is disclosed, it was applied as a pivotal readout that is only part of the picture: approval odds from 50% to 75%, next-catalyst odds to the 85% on file for Analysis 2; peak sales unchanged. A proposed offering of 3,000,000 shares was announced the same day (preliminary prospectus, not priced as of 16 Dec); cash and shares are unchanged until it prices. The readout catalyst was removed. 2026-12-18 (daily update): Kodiak closed an upsized offering of 4,000,000 shares at $126.00, the 521,739-share option included (8-K, 18 Dec 2026); about $475.9M net by the final prospectus supplement of 16 Dec. Cash $157.6M to $633.5M, both share counts up 4.0M. The follow-on financing catalyst was removed: it met the bar on file ($400M or more near the market price). The company still plans the three-indication BLA by the end of 2026. Enrolment of the second KSI-101 pivotal cohort (600 patients across PEAK and PINNACLE) is complete (company release, 15 Dec 2026), so that catalyst was removed; the second analysis is still due in Q2 2027."
  },
  {
   "rank": 25,
@@ -18652,9 +18636,9 @@ window.BT.companies = [
    "Infectious disease"
   ],
   "market": {
-   "price": 46.52,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 7364,
+   "price": 47.7,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 7551,
    "sharesBasicM": 158.3,
    "sharesDilutedM": 166.4,
    "sharesNote": "Basic: 158,299,981 common shares outstanding at 2 Nov 2026 (10-Q cover). That is 149,299,027 at 30 Sep 2026 plus the 8,584,375 shares sold at $64.00 on 9 Oct 2026 plus 416,579 other shares issued in October (source not broken out). Diluted adds 1.92M pre-funded warrants (1,517,699 at 30 Sep 2026 plus 400,000 sold in October; assumes none exercised since), 3.07M net shares from 11.70M options at a $46.90 average strike by the treasury method, and 3.11M unvested restricted and performance stock units. Excluded: 0.61M performance options struck at $102.70 and 6.42M shares under the $575M convertible notes (conversion price about $89.60, out of the money). Cash is $2,264.4M at 30 Sep 2026 plus $1,103.0M of October net proceeds ($544.3M equity and $558.7M notes per the 9 Oct 2026 8-K).",
@@ -18668,7 +18652,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 116.4,
    "analystRatingSummary": "11 analysts: 9 Strong Buy, 1 Buy, 1 Hold, 0 Sell; mean target $116.40, median $121, range $75 to $163, per stockanalysis.com (updated 5 Nov 2026). Finviz shows 9 analysts and the same $116.40 mean.",
    "week52High": 90.75,
-   "week52Low": 42.4
+   "week52Low": 43.81
   },
   "valuation": {
    "discountRatePct": 12,
@@ -19192,9 +19176,9 @@ window.BT.companies = [
    "Bladder cancer"
   ],
   "market": {
-   "price": 79.35,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 7087,
+   "price": 77.29,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 6903,
    "sharesBasicM": 89.319,
    "sharesDilutedM": 94.46,
    "sharesNote": "Basic: 89,318,916 common shares outstanding at 4 Nov 2026 (Q3 2026 10-Q cover). Diluted adds 7,135,032 options at a $26.09 weighted average exercise price by the treasury method at $84.71 (4.94M net shares) and 201,837 performance stock units. The 10-Q shows no pre-funded warrants, warrants or convertible notes (the SafeGuard convertible note converted in July 2025). The last equity raise was 6,941,407 at-the-market shares at $57.56 in Q1 2026 ($391.4M net), already in cash and the share count. About $500M of at-the-market capacity remains under the Jefferies agreement (prospectus supplement 6 Aug 2026); no filing shows sales after 4 Nov 2026, but this is unverified.",
@@ -19208,7 +19192,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 109.69,
    "analystRatingSummary": "14 analysts: 10 Strong Buy, 3 Buy, 1 Hold; mean target $109.69, median $112, range $87 to $150 per stockanalysis.com (updated 19 Nov 2026). After PIVOT-006: Guggenheim $120, Morgan Stanley $117, Truist $100, RBC $97 (downgrade to Sector Perform, 17 Nov 2026), Wedbush $91.",
    "week52High": 94.98,
-   "week52Low": 37.01
+   "week52Low": 37.73
   },
   "valuation": {
    "discountRatePct": 12,
@@ -19825,9 +19809,9 @@ window.BT.companies = [
    "Immunology and inflammation"
   ],
   "market": {
-   "price": 76.01,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 6626,
+   "price": 77.05,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 6717,
    "sharesBasicM": 87.177,
    "sharesDilutedM": 95.43,
    "sharesNote": "One American Depositary Share (ADS) = one ordinary share. Basic = 79,817,069 ordinary shares at 30 Jun 2026 (H1 2026 6-K share capital note; includes 403,347 shares issued 7 May 2026 for the royalty-certificate repurchase and 877,310 from free-share vesting and warrant exercises in H1) + 7,360,000 ADSs issued 6 Jul 2026 (full option) = 87,177,069. Abivax is a foreign private issuer and files no 10-Q. Diluted adds 7,806,132 unvested free shares (AGA, zero strike) at 30 Jun 2026 plus 71,171 granted in July and September 2026, about 0.20M net shares from 260,804 BSA warrants (EUR 16.26 weighted strike as of 31 Mar 2026) and about 0.18M net from 205,139 BCE founder warrants (EUR 10.20) by the treasury method at $84.05 = about 95.43M. No pre-funded warrants or convertible notes outstanding. Cash = EUR 402.4M of cash, equivalents and short-term investments at 30 Jun 2026 (about $459.7M) plus $874.1M net proceeds of the offering closed 6 Jul 2026; burn since 30 Jun is not deducted (H1 2026 operating cash outflow was EUR 102.5M) because Q3 results are not yet published. Finviz shows a $7.36B market cap, which implies about 87.6M shares, about 0.4M above my count (possibly later free-share vesting, unverified); Finviz and stockanalysis.com still display the pre-offering 79.82M count.",
@@ -20345,9 +20329,9 @@ window.BT.companies = [
    "Neurodevelopmental disorders"
   ],
   "market": {
-   "price": 35.34,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 4838,
+   "price": 34.5,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 4723,
    "sharesBasicM": 136.9,
    "sharesDilutedM": 149.4,
    "sharesNote": "Basic: 136,899,935 common shares on the Q3 2026 10-Q cover as of 2 Nov 2026 (31.09 x 136.90M = $4,256M). Diluted adds 0.4M pre-funded warrants (deck, as of 2 Nov 2026), 7.17M options at a $14.41 average strike (3.85M net by treasury method), 7.54M restricted and performance share units (full count), 0.63M 2022 warrants at $4.25 (0.54M net) and 0.17M shares from the $1.5M K2 loan tranche convertible at $9.00. No financing since 30 Sep 2026; the June 2026 offering (23.68M shares at $34.00, $805M gross, $757.9M net, closed 25 Jun 2026) is already in cash and the share count. No sales under the $150M at-the-market program. Inducement grants made after 30 Sep 2026 are not counted (small).",
@@ -20361,7 +20345,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 72.83,
    "analystRatingSummary": "19 analysts: 14 Strong Buy, 5 Buy, 0 Hold, 0 Sell; mean target $72.83, median $71, range $55 to $91 (stockanalysis.com, updated 24 Nov 2026)",
    "week52High": 49.7,
-   "week52Low": 12.08
+   "week52Low": 12.43
   },
   "valuation": {
    "discountRatePct": 12,
@@ -20979,9 +20963,9 @@ window.BT.companies = [
    "Solid tumors"
   ],
   "market": {
-   "price": 22.61,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 20546,
+   "price": 23.44,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 21300,
    "sharesBasicM": 908.72,
    "sharesDilutedM": 979.8,
    "sharesNote": "Basic = 799.76M common shares outstanding at 30 Oct 2026 (10-Q cover; same figure in the 4 Nov 2026 resale prospectus) plus 108.96M common shares underlying AstraZeneca's Class A Convertible Preferred (108,955.3686 preferred x 1,000; issued 5 Oct 2026; non-voting, participates with common as converted, no cash redemption now that the charter amendment took effect 4 Nov 2026). The preferred is counted as a share class because its $2.0B is in cash. Diluted adds about 70.4M shares for 116.8M options at a $4.21 average strike by the treasury method at $10.59 (estimate from the average strike; grants struck above $10.59 cannot be separated) and 0.73M restricted stock units. Cash = $629.8M at 30 Sep 2026 plus $2.0B AstraZeneca gross proceeds; issuance costs were not disclosed and Q4 spending is not deducted. No at-the-market sales after quarter end were disclosed ($354M remains on the program). Data sites show 799.8M shares and an $8.47B market cap because they exclude the preferred.",
@@ -21663,9 +21647,9 @@ window.BT.companies = [
    "Antibody discovery"
   ],
   "market": {
-   "price": 10.945,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 3609,
+   "price": 11.705,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 3860,
    "sharesBasicM": 329.74,
    "sharesDilutedM": 377.9,
    "sharesNote": "Basic: 326,617,896 common shares at 4 Nov 2026 (10-Q cover; 326,332,641 at 30 Sep 2026), plus 50,000 from the chief financial officer's option exercise on 13 Nov 2026 (Form 4), plus 3,076,926 pre-funded warrants sold in the August 2026 offering (exercise price $0.00001, none exercised, counted as shares) = 329,744,822, about 329.74M; $10.59 x 329.74M = $3,492M. There are no other warrants. Diluted adds options and restricted stock units by the treasury method at $10.59. The company gives two plan averages and no table by exercise price: 20,086,208 Pre-IPO Plan options at $1.19 and 44,099,319 2020 Plan options at $6.58 at 30 Sep 2026. One average for the 2020 Plan understates dilution, because grants of 2020 to 2022 at $11.91 to $20.00 sit above the share price and would cancel part of the cheaper ones, so the plan is rebuilt by grant year from the 10-K and 10-Q grant tables: about 34.35M options granted from 2023 to 2026 at an average of about $4.21 add about 20.69M net shares, and about 9.75M older options at about $14.92 add none. The Pre-IPO options add about 17.78M net shares after the 50,000 exercised, and 9,718,679 restricted stock units count in full. Diluted = 329.74 + 17.78 + 20.69 + 9.72 = about 377.9M (my arithmetic). The two plan averages alone give 373.9M; every option and unit with no offset gives 403.6M and would bring in about $314M. Not counted: 34.0M shares available for future grants; awards ran at 6.6% of the share count in 2025 and 4.7% in the first nine months of 2026.",
@@ -23030,9 +23014,9 @@ window.BT.companies = [
    "Women's health"
   ],
   "market": {
-   "price": 7.87,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1360,
+   "price": 8.94,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1544,
    "sharesBasicM": 172.746,
    "sharesDilutedM": 189.3,
    "sharesNote": "Basic: 172,745,810 shares at 30 Oct 2026 (10-Q cover; 172,381,702 at 30 Sep 2026); $9.00 x 172.746M = $1,554.7M. No warrants or pre-funded warrants exist (10-Q). Diluted, by the treasury method at $9.00, anchored on 30 Sep 2026, where the share count and the award tables match: 22,357,227 options at a weighted average exercise price of $3.44 add 22,357,227 x (9.00 - 3.44) / 9.00 = 13,811,798 net shares; time-based stock units add about 2,789,782 (4,139,782 unvested units less the 1,350,000 performance units then outstanding, which I take to be inside that figure, as the proxy's plan table implies); and the $12 performance tranche that vested on 29 Oct 2026 added 120,140 shares net of 79,860 withheld for tax (Form 4). 172,381,702 + 13,811,798 + 2,789,782 + 120,140 = 189,103,422, plus about 0.2M because the single average nets a few options priced above $9.00 against the rest = about 189.3M. Starting from the 30 Oct 2026 cover count instead gives 189.35M, which may double-count up to 243,968 shares issued in October from awards already counted; if the performance units are not inside the stock-unit figure the count is about 190.6M. Not counted: the 1,150,000 performance units of the chief executive's 2024 market award that vest only on closing prices well above $9.00 and lapse on 19 Mar 2027: 225,000 at $14, 250,000 at $16, 300,000 at $18 and 375,000 at $20 (all four together would add 0.7% to the basic count, less shares withheld for tax). The $10 and $12 tranches (150,000 and 200,000 units) have vested and are in the basic count. Also not counted: 395,400 options at $10.77 granted on 2 Dec 2026 (out of the money at $9.00), about 9.6M shares reserved for future grants, and the plan's yearly 5% increase (about 8.6M shares on 1 Jan 2027, an inference from last year's step). The 108,700 performance-based units granted to the finance chief in March 2025 are not there to count: the proxy of 22 Apr 2026 says their conditions were not met within the performance period and the award was forfeited. Exercise of every in-the-money option would bring in about $76.9M; the treasury method assumes that money buys back shares, so it is not added to cash. At the 8 Dec 2026 close of $10.16 the diluted count is about 190.1M to 190.2M. The exact count cannot be computed because the company gives no table of options by exercise price.",
@@ -24360,7 +24344,7 @@ window.BT.companies = [
   ],
   "market": {
    "price": 4.13,
-   "priceDate": "2026-12-16",
+   "priceDate": "2026-12-18",
    "marketCapUSDm": 633,
    "sharesBasicM": 153.3,
    "sharesDilutedM": 153.3,
@@ -24660,9 +24644,9 @@ window.BT.companies = [
    "Psychiatry"
   ],
   "market": {
-   "price": 18.65,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 3223,
+   "price": 18.47,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 3192,
    "sharesBasicM": 172.83,
    "sharesDilutedM": 174.8,
    "sharesNote": "Basic: 172,828,972 common shares on the Q3 2026 10-Q cover as of 2026-10-28 (single share class, no ADRs); 18.31 x 172.829 = $3,164.5M. Diluted is an estimate: basic plus about 2.0M net shares from RSUs, performance units and in-the-money options by the treasury method at $18.31. Support: GAAP Q3 2026 dilutive equity awards were 2.86M at a higher average price and 7.6M awards were anti-dilutive; the 10-K showed 14.7M options at a $23.91 weighted exercise price (mostly out of the money now). No warrants, pre-funded warrants, convertibles, shelf takedowns or at-the-market program appear in the 10-Q. Cash is the 2026-09-30 balance with no equity financing since. Two non-financing items since quarter end roughly offset: the $30M Kyorin upfront (announced 2026-11-16, receipt date not stated) and the $35.0M Neuren milestone, which is already accrued as a liability and is payable within 60 days of the first EU sale of Daybu in October 2026.",
@@ -25450,9 +25434,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 1.475,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 14,
+   "price": 1.56,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 15,
    "sharesBasicM": 9.361596,
    "sharesDilutedM": 10.764429,
    "sharesNote": "November 3 common count plus 1.402833M nominal-strike pre-funded warrants outstanding September 30. Excludes contingent equity awards. Basic capitalization understates economic ownership.",
@@ -25890,9 +25874,9 @@ window.BT.companies = [
    "Eosinophilic oesophagitis, then atopic dermatitis or asthma"
   ],
   "market": {
-   "price": 3.98,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 657,
+   "price": 4.09,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 675,
    "sharesBasicM": 165.1,
    "sharesDilutedM": 165.1,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -26134,9 +26118,9 @@ window.BT.companies = [
    "Late-line microsatellite-stable metastatic colorectal cancer without liver metastases"
   ],
   "market": {
-   "price": 1.31,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 88,
+   "price": 1.29,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 87,
    "sharesBasicM": 67.14,
    "sharesDilutedM": 75.64,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -26329,9 +26313,9 @@ window.BT.companies = [
    "Relapsed or refractory large B-cell lymphoma, second line and later, combined with Roche's bispecific glofitamab"
   ],
   "market": {
-   "price": 1.42,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 307,
+   "price": 1.39,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 301,
    "sharesBasicM": 216.4,
    "sharesDilutedM": 236.4,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -26760,9 +26744,9 @@ window.BT.companies = [
    "Primary humoral immunodeficiency"
   ],
   "market": {
-   "price": 12.51,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2776,
+   "price": 12.78,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2836,
    "sharesBasicM": 221.9,
    "sharesDilutedM": 221.9,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -27080,9 +27064,9 @@ window.BT.companies = [
    "Cardiovascular (Factor XI)"
   ],
   "market": {
-   "price": 15.26,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1697,
+   "price": 15.96,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1775,
    "sharesBasicM": 111.19,
    "sharesDilutedM": 119.4,
    "sharesNote": "Basic: 111,193,446 common shares at 6 Nov 2026 per the 10-Q cover; this includes the 3,937,500 underwriter-option shares sold 1 Oct 2026 and the 5,255,542 AbbVie placement shares (the 30 Sep balance sheet showed 107,255,963). Diluted adds about 8.2M from about 13.3M options (weighted average strike $5.82) by the treasury method at $13.77, estimated by tranche from prospectus disclosure: about 10.4M at roughly $3.2 and 0.9M at $8.69 are in the money; about 2.15M IPO-date grants at $17 are out of the money and add nothing. The draft's 7.7M applied the blended $5.82 strike to all options and understated dilution. No warrants, convertible notes or RSUs found in the text I read; all preferred converted at the IPO (the 10-Q was only partly readable). No ADS structure.",
@@ -27816,9 +27800,9 @@ window.BT.companies = [
    "Immuno-oncology"
   ],
   "market": {
-   "price": 6.71,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 304,
+   "price": 6.91,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 313,
    "sharesBasicM": 45.247,
    "sharesDilutedM": 80.1,
    "sharesNote": "Basic = 45,246,510 common shares (10-Q cover, 2026-11-03; 45,208,556 at 2026-09-30). Price x basic = 5.97 x 45.247 = $270.1M. Not in the cover count: 21,409,212 pre-funded warrants from the July 2026 placement (exercise price $0.01, no expiry, none exercised at 2026-09-30; Note N), which are counted as shares in the diluted figure (basic plus pre-funded = 66.656M, market cap $397.9M on that basis). Diluted 80.1M by the treasury method at $5.97: 45.247 basic + 21.409 pre-funded + 6.907 Series A warrants (21,144,277 at $4.02: 21.144 x (1 - 4.02/5.97)) + 5.321 Series B warrants (33,797,214 at $5.03: 33.797 x (1 - 5.03/5.97)) + 0.101 note-holder warrants (221,525 at $3.25: 97,500 + 67,500 + 56,525 per Note G; 0.2215 x (1 - 3.25/5.97)) + about 1.1M net from options (estimate: 12,382,097 options outstanding at a weighted average $6.03; the 2,054,413 repriced options at $4.47 (1,498,024) and $2.98 (556,389) give 0.376 + 0.279 = 0.655M; about 6.7M of the 8.63M granted in 2026 at a weighted $5.79 add roughly 0.4M; the CEO's 1,971,500 market-condition options need a price of 3x to 8x $7.78 and are excluded; legacy options of about 1.7M at high strikes are out of the money; the strike table is not in the filing, so this is a judgment) + 0.035 non-vested shares = 80.1M. Not counted: Ligand warrant (867,052 at $7.50 after the January 2026 repricing, out of the money), Series A-1 preferred (convertible into about 17,000 shares at $1,897.20). Full exercise of the Series A and B warrants would add 54.9M shares and $255M of cash (the treasury method here credits only the part funded by the strike). Series A expires 30 days after disclosure of 60 patients dosed in ROBBIN; Series B expires 30 days after disclosure of pathologic response data for 50 patients, and also the day after Series A expires unless the holder has exercised that Series A in full (10-Q Note N). At-the-market: B. Riley program covers up to 20.6M shares on a $300M shelf; 3.9M shares sold for $15.1M in the nine months, none in Q3. Medpace returned 1,318,084 shares in January 2026; Zydus affiliate Zynext bought 2,133,333 shares in January 2026.",
@@ -28287,9 +28271,9 @@ window.BT.companies = [
    "Urothelial, breast and other Nectin-4 tumours"
   ],
   "market": {
-   "price": 17.69,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 987,
+   "price": 17.24,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 962,
    "sharesBasicM": 55.8,
    "sharesDilutedM": 55.8,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -28597,9 +28581,9 @@ window.BT.companies = [
    "Addiction"
   ],
   "market": {
-   "price": 67.91,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 11412,
+   "price": 69.58,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 11692,
    "sharesBasicM": 168.04,
    "sharesDilutedM": 182.76,
    "sharesNote": "Basic: 168,043,540 ordinary shares at 30 Oct 2026 on the cover of the Q3 2026 10-Q (168,029,896 at 30 Sep 2026); no offering, at-the-market sale or buyback since (the only 2026 buyback was 995,494 shares in Q1 at $27.82); $67.91 x 168.04M = $11,412M. Diluted adds awards by the treasury-stock method at $67.91, using the latest counts found, which are those of 31 Dec 2025 in the 2025 10-K (the 2026 10-Qs give expense only, no roll-forward), so they are a year old: 16,235,370 options at a weighted average exercise price of $30.98 bring in $502.97M, which buys back 7,406,446 shares at $67.91, a net 8,828,924; 4,632,866 time-based and 1,253,431 performance restricted units are counted in full (5,886,297). Diluted = 168,043,540 + 8,828,924 + 5,886,297 = 182,758,761 (182.76M); market value on that count $12,411M. Two errors in that count partly offset: options exercised and units vested in 2026 are already in the basic count (equity plans issued 2,581,702 shares in Q1 and 1,107,850 in Q2), which overstates it, and awards granted in 2026 are missing, which understates it; the company's own weighted diluted count for Q3 2026 was 176.37M at a lower average price. At the mean analyst target of $64.74 the options net 8,466,266 and the diluted count is 182.40M. No warrants, pre-funded warrants or convertible notes; unvested Avadel awards were cashed out at closing and the contingent value right is payable in cash.",
@@ -28612,7 +28596,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 1753.6,
    "consensusPriceTargetUSD": 64.74,
    "analystRatingSummary": "20 analysts (S&P Global data on stockanalysis.com, read 18 Dec 2026): 12 Strong Buy, 3 Buy, 4 Hold, 1 Sell; mean target $64.74, median $64, range $43 to $95. Revenue consensus about $1.83B for 2026 and $1.92B for 2027; adjusted EPS $1.60 and $1.21. After the 16 Dec 2026 hypersomnia result: Jefferies $95 (from $90), Truist $75 (from $55), Baird $70 (from $61) (Stocktwits, 16 Dec 2026, secondary; address not recorded). The price is above the mean target.",
-   "week52High": 69.02,
+   "week52High": 69.795,
    "week52Low": 27
   },
   "valuation": {
@@ -30209,9 +30193,9 @@ window.BT.companies = [
    "Autoimmune disease"
   ],
   "market": {
-   "price": 0.8133,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 282,
+   "price": 0.7878,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 273,
    "sharesBasicM": 346.467,
    "sharesDilutedM": 363.2,
    "sharesNote": "Basic = 346,467,307 common shares (10-Q cover, as of 2026-11-03); price x basic = 0.66 x 346.467 = $228.7M. No pre-funded warrants and no other warrants of Allogene exist (10-Q searched; the only warrants are Allogene's holdings in Antion); no convertible notes. Options: 37,872,299 outstanding at a weighted average $5.43 (10-Q, 2026-09-30); aggregate intrinsic value was $0.38M at the 2026-09-30 close of about $1.60 and is zero at $0.66, so the treasury method adds 0 shares. RSUs: 16,707,459 outstanding (aggregate intrinsic value $26.7M at $1.60), of which 4,689,631 are performance RSUs the company does not yet consider probable; all counted in full = 16.7M (12.0M without the performance RSUs). 1.46M expected ESPP shares excluded. Diluted = 346.467 + 0 + 16.707 = 363.2M (358.5M without the performance RSUs). With RSUs counted the market cap would be 363.2 x 0.66 = $239.7M. 2026 equity financings (10-Q, 8-Ks of 2026-04-14 and 2026-06-22): public offering priced 2026-04-14 at $2.00 (87.5M shares plus the underwriters' partial option for 12.7M = 100,200,000 shares; gross $200.4M, net $187.9M; no warrants); at-the-market sales of 12,476,533 shares in the nine months for net $20.7M (about $1.66 a share), none under the June 2026 $135M prospectus supplement through 2026-09-30; ESPP and option exercises about 1.1M shares. The count went from 229,413,523 (2025-12-31) to 346,279,825 (2026-09-30), up 116.9M or 51%, and then to 346,467,307 on 2026-11-03, so no ATM sales are visible after quarter end. Authorized shares were raised from 400M to 800M on 2026-06-18 (annual meeting proposal 4). A $500M mixed shelf (S-3) was filed 2026-08-12 and went effective 2026-08-20; $135M of the ATM remains available. Nasdaq: the shares trade on the Nasdaq Global Select Market; the close first fell below $1.00 on 2026-11-10 ($0.93) and has stayed below since (19 trading days to 2026-12-07); the 30th consecutive business day is 2026-12-22. Neither the 10-Q nor EDGAR to 2026-12-07 shows a deficiency notice, and the 2026 annual meeting (five proposals: directors, pay, pay frequency, authorized shares, auditor) had no reverse-split proposal.",
@@ -30849,9 +30833,9 @@ window.BT.companies = [
    "Lupus"
   ],
   "market": {
-   "price": 3.73,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 484,
+   "price": 3.9,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 506,
    "sharesBasicM": 129.821,
    "sharesDilutedM": 133.7,
    "sharesNote": "Basic = 129,820,970 voting common shares and zero non-voting shares at 2026-11-05 (10-Q cover; 129,680,481 at 2026-09-30). Market cap = $4.54 x 129.821M = $589.4M. No pre-funded warrants and no other warrants were found: the 10-Q anti-dilution table lists only options, RSUs, ESPP and early-exercised shares, and the text has no hits for 'pre-funded' or 'warrants', so market cap with pre-funded warrants counted is the same $589.4M. Diluted adds (10-Q Note 14, 2026-09-30): RSUs 2,605,582 (no strike, counted in full) + ESPP 105,557 + net options by the treasury method. Options outstanding 21,203,723; the strike distribution is not in the 10-Q, and the weighted average exercise price of $8.69 at 2025-12-31 (10-K equity plan table, all plans) says most are above $4.54. ESTIMATE: about 2.5M options with strike near $2 (legacy Alumis and some ACELYRIN-converted grants) give about 1.4M net, rounded to 1.2M after allowing for strikes between $2 and $4.54. Diluted = 129.82 + 2.61 + 0.11 + 1.2 = 133.7M. Market cap on the diluted count = $607M. Excluded: out-of-the-money options and 1,880,680 performance options at $10.19 (2024 plan). The $300M Cantor at-the-market program (signed 2026-03-18) had no sales as of the 10-Q date, and the 2026-01-07 offering (20,297,500 shares at $17.00 including the full over-allotment, net $324.4M) is already in the basic count. SECOND CHECK: cover count of 129,820,970 at 2026-11-05 re-opened and confirmed; the 10-Q has no hits for 'pre-funded'; the strike distribution of the 21.2M options is not in the 10-Q, so the 1.2M net option shares remain an estimate.",
@@ -31508,9 +31492,9 @@ window.BT.companies = [
    "Neurology"
   ],
   "market": {
-   "price": 170.12,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 22786,
+   "price": 172.37,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 23087,
    "sharesBasicM": 133.94,
    "sharesDilutedM": 136.9,
    "sharesNote": "Basic: 133,937,576 shares at 23 Oct 2026 (10-Q cover); $164.73 x 133.94M = $22,064M. Diluted 136.9M at $164.73 by the treasury method (arithmetic from the financial file): 133,937.6K + 408.8K net shares from 3,367K time-based options at an average exercise price of $144.73 + 47.6K from 120K performance options at $99.44 + 2,515.1K restricted and performance stock units counted in full = 136,909K. The award counts are from 31 Dec 2025; the 10-Qs give none. Not counted: shares under the convertible notes, whose conversion prices (about $286.20 and $670.11) are above the price (the company's own Q3 diluted count of 138,040K includes 2,255K of them), and the chief executive's special award of March 2026 (55,373 units at target, with share-price hurdles from $500 to $800). Upper bound if every option is counted in full: about 139.9M, which would make the model value $228.84 a share. The $1.0B buyback authorised on 2 Nov 2026 is not reflected, because nothing has been reported about its execution. If the roughly $500M the company expected to spend by the end of 2026 were spent at $164.73 it would retire about 3.04M shares (2.3%) and take cash to about $3,087M; on the model that lifts the value per share from $233.85 to $235.43 (the whole $1.0B: about 6.07M shares and $237.06).",
@@ -33565,9 +33549,9 @@ window.BT.companies = [
    "Metabolic"
   ],
   "market": {
-   "price": 10.8,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 228,
+   "price": 10.7,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 225,
    "sharesBasicM": 21.07,
    "sharesDilutedM": 21.58,
    "sharesNote": "Every share count here is in American depositary shares (ADSs), the unit the $11.15 price refers to: since 11 Apr 2025 each ADS stands for 20 ordinary shares (8-K of 9 Apr 2025; 10-Q cover). Basic: 421,464,785 ordinary shares at 23 Oct 2026 (10-Q cover) / 20 = 21,073,239 ADSs; no shares issued since were found (no filing after 28 Oct 2026 other than the 18 Nov 2026 director 8-K). $11.15 x 21.07M = $235M. Diluted: restricted stock units of 7,335,360 ordinary shares at 30 Sep 2026 added in full (366,768 ADSs). Options cover 28,991,100 ordinary shares (1,449,555 ADSs); the only weighted average exercise price filed is $2.00 per ordinary share at 31 Dec 2025 ($40.00 per ADS), far above the price, and the Q3 2026 earnings note counted 2,887,000 ordinary shares (about 144,000 ADSs) of option dilution. Earnings-per-share dilution is measured at the average price for the period, not the quarter-end price: the third quarter's average was about $15.9 a share (the price of shares withheld for tax in the quarter). The 2025 grants have a strike near $13 a share, above $11.15, and the strike of the January 2026 grants is not disclosed, so option dilution at today's price is probably close to nil and the count below may be about 0.14M (0.6%) too high. I keep the company's figure as the cautious side. Diluted = 21.07 + 0.37 + 0.14 = 21.58M ADSs; at 21.44M, with no option dilution, the model value would be $19.12 a share ($9.18 after costs). At the one analyst's $13 target the count is about 21.6M. No warrants, pre-funded warrants, convertibles or performance units outstanding beyond those in the restricted unit and option totals; the chief executive's 5,000,000 market-condition options (250,000 ADSs) are inside the option total.",
@@ -33581,7 +33565,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 13,
    "analystRatingSummary": "One analyst on the two consensus pages opened on 9 Dec 2026 (MarketScreener and Investing.com): JPMorgan, Underweight (sell), $13 target, coverage started 21 Aug 2026. Seen only in search summaries and not verified: Goldman Sachs Sell $12 (25 Feb 2026), Leerink Hold $12 (30 Oct 2025) and a four-analyst Hold averaging $15 on Benzinga. MarketScreener's consensus revenue is $183.4M for 2026, $189M for 2027 and $185.1M for 2028, with EBIT of -$34.8M, -$25.4M and -$28.2M; the number of estimates behind those figures is not shown.",
    "week52High": 17.31,
-   "week52Low": 10.51
+   "week52Low": 10.5
   },
   "valuation": {
    "discountRatePct": 10.5,
@@ -34450,9 +34434,9 @@ window.BT.companies = [
    "Generics"
   ],
   "market": {
-   "price": 71.79,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1632,
+   "price": 75.08,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1707,
    "sharesBasicM": 22.73,
    "sharesDilutedM": 23,
    "sharesNote": "Basic = 22,718,931 common plus 10,864 Class C shares on the 10-Q cover (29 Oct 2026). The cover count includes unvested restricted stock awards: the balance sheet shows 22,890,380 shares outstanding at 30 Sep 2026, while Q3 weighted-average basic shares were 21.21M (stockanalysis shows 21.18M; Finviz shows 22.89M, the 30 Sep balance-sheet count). Diluted adds about 0.3M for PSUs, RSUs and in-the-money options; this is an estimate because the 10-Q option and award tables could not be retrieved (Q3 weighted diluted less basic was 0.46M). The 2.25% convertible notes (conversion price $74.11, 13.4929 shares per $1,000; principal settled in cash, excess in cash or shares; capped calls to $114.02) are out of the money at $69.67 and add no shares. Cash is the 30 Sep balance and is not reduced for the $12.5M of buybacks from 1 Oct to 2 Nov 2026, although those shares are already out of the cover count; pro forma cash would be about $408M. No equity financing since quarter end.",
@@ -35117,9 +35101,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 10.215,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 658,
+   "price": 10.99,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 708,
    "sharesBasicM": 64.398,
    "sharesDilutedM": 66.5,
    "sharesNote": "All counts and per-share figures are in American depositary share (ADS) equivalents: one ADS is three Class A ordinary shares, and the $9.47 price is per ADS. Basic: 193,193,810 ordinary shares (Class A and Class B) issued and outstanding at 11 Sep 2026 (selling-shareholder table of the post-effective amendment to the F-3, 11 Sep 2026; the H1 2026 report gives 193,193,813 at 30 Jun 2026 and the EGM report 193,193,810 at the 28 Aug 2026 record date) = 64,397,937 ADS-equivalents; no share issue is filed after that. $9.47 x 64.398M = $609.9M. The open point is settled: the 218,578,430 shares in the 20 Jul 2026 resale supplement count 25,384,617 shares that the same September table lists as 'to be issued' to an entity to be formed and controlled by the chairman and chief executive once the closing conditions of the February 2026 purchase agreement are met (8,461,539 ADS-equivalents at $6.50, about $55.0M). They were not outstanding on 11 Sep 2026 and no later filing says they were issued or paid for, so they are left out of the base count and their cash is not counted. Both ways: with the tranche issued and its $55.0M received the model value is $3.18 a share; with the shares counted and no cash, $2.44; on the base count, $2.76. Diluted, by the treasury-stock method at $3.1567 per ordinary share: 4,591,293 options at 31 Dec 2025 at a weighted average exercise price of $1.79 (the 30 Jun 2026 balance is not disclosed; $2.3M was exercised in the first half, so this overstates slightly) add 4,591,293 - ($8.22M / 3.1567) = 1,987,783 ordinary = 662,594 ADS-equivalents; restricted share units with service conditions (1,908,500) and the executive's 2,400,000 market-condition units, counted when in doubt, add 4,308,500 ordinary = 1,436,167 ADS-equivalents; the 2,850,000 units not yet legally granted are left out. No warrants, pre-funded warrants or convertibles are outstanding. Diluted = 64.398 + 0.663 + 1.436 = 66.50M. Awards are settled from 17.78M shares held by two employee trusts that are already in the issued count, so the diluted count may count them twice; on the basic count alone the model value is $2.85. At the mean analyst target of $29.50 the options add 1.252M ADS-equivalents and the count is about 67.09M.",
@@ -35886,7 +35870,7 @@ window.BT.companies = [
   ],
   "market": {
    "price": 1.54,
-   "priceDate": "2026-12-16",
+   "priceDate": "2026-12-18",
    "marketCapUSDm": 294,
    "sharesBasicM": 190.764,
    "sharesDilutedM": 210,
@@ -36523,9 +36507,9 @@ window.BT.companies = [
    "Sleep medicine"
   ],
   "market": {
-   "price": 17.48,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 728,
+   "price": 19.58,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 815,
    "sharesBasicM": 41.631,
    "sharesDilutedM": 47.9,
    "sharesNote": "Basic: 41,630,779 common shares at 2026-11-10 (10-Q cover; one class after the IPO conversion). Diluted adds 0.10M lender warrants (100,163 shares, nominal strike) and about 6.2M net shares from options by the treasury method at $15.57. Options at 9/30/2026: 10,914,655 outstanding at a $7.24 weighted-average strike, of which 6,233,447 are exercisable at $3.85 (10-Q equity note). Treasury method on the exercisable block gives about 4.7M net shares; the 4.68M unvested options (implied average strike about $11.75) add about 1.5M after excluding an estimated 1.6M recent grants near $19 that are out of the money. The split is my estimate; treating all options at the average strike gives 5.8M. 331,000 inducement options granted 2026-11-02 at $15.40 add almost nothing. No RSUs disclosed, no pre-funded warrants, no convertibles (notes converted at the IPO). Additional lender warrants are due if HCR Tranches B or C fund (not counted). No financing since 9/30, so cash needs no adjustment.",
@@ -36956,9 +36940,9 @@ window.BT.companies = [
    "Cystic fibrosis (inhaled mRNA, CFTR)"
   ],
   "market": {
-   "price": 7.84,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 245,
+   "price": 8.06,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 252,
    "sharesBasicM": 31.3,
    "sharesDilutedM": 31.3,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -37433,9 +37417,9 @@ window.BT.companies = [
    "Nephrology"
   ],
   "market": {
-   "price": 3.11,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 782,
+   "price": 3.19,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 802,
    "sharesBasicM": 251.37,
    "sharesDilutedM": 265.7,
    "sharesNote": "Basic 251,372,553 shares at 2026-10-27 (10-Q cover); 3.08 x 251.37 = $774.2M, which matches stockanalysis.com. Diluted adds 13.29M unvested RSUs (10-Q Note 11) and about 1.0M net shares from in-the-money options (estimate: 26.88M options carry a $5.68 average strike, above the price, so only low-strike legacy grants such as the $0.99 grants count; the in-the-money count is not disclosed). No pre-funded warrants or convertible notes found in the 10-Q text read. The $100M ATM program with Jefferies had sold no shares at 2026-09-30, and no later financing appears in the 8-K list or headline lists, so no new shares are included.",
@@ -38118,9 +38102,9 @@ window.BT.companies = [
    "Neurology"
   ],
   "market": {
-   "price": 1132.99,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 70857,
+   "price": 1124.52,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 70327,
    "sharesBasicM": 62.54,
    "sharesDilutedM": 65.78,
    "sharesNote": "One American depositary share represents one ordinary share (20-F cover), so every per-share figure here is per ADS and per share alike. Basic: 62,537,923 ordinary shares at 30 Jun 2026 (Half-Year 2026 Financial Report, note 7), the latest period-end count disclosed: the Q3 release gives no count and there is no later 20-F cover. $1,132.99 x 62.54M = $70,855M. Diluted, treasury-stock method at $1,132.99 on the award counts of 31 Dec 2025 (20-F and its XBRL facts): 3,883,114 options at a weighted average exercise price of $366.90 raise $1,424.7M, which buys back 1,257,482 shares, a net 2,625,632; 584,653 restricted stock units and 30,360 performance stock units (at target) counted in full, 615,013; diluted = 62,537,923 + 2,625,632 + 615,013 = 65,778,568, about 65.78M ($74,528M at the price). No warrants, pre-funded warrants or convertible notes. The counts are six to twelve months old and mixed: the 564,463 options exercised and 90,154 units vested in the first half of 2026 sit in both the basic count and the award counts, while the 416,532 options granted in the first half (at $704.83 and $894.88, weighted about $886) and the units granted then (not disclosed beyond 22,833 performance units and 3,325 director units) are left out. Rebuilt on my estimate of the 30 Jun 2026 awards (3,318,651 older options at $366.90, net 2,243,951; the new options, net 90,730; 494,499 restricted and 53,193 performance units), the count is about 65.42M, which would lift the model value by about $3.77 a share; I keep the higher 65.78M as the cautious figure. The company's own diluted weighted count for Q3 2026 was 64,886,406 (Q3 release). At the mean analyst target of $1,260 the same method gives 65.91M (options net 2,752,388). Buybacks: none since 2025; offerings: none since July 2023.",
@@ -39484,9 +39468,9 @@ window.BT.companies = [
    "Atopic dermatitis"
   ],
   "market": {
-   "price": 32.46,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 4105,
+   "price": 33.09,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 4184,
    "sharesBasicM": 126.455,
    "sharesDilutedM": 141.6,
    "sharesNote": "Basic: 126,455,033 common shares at 2026-10-30 per the Q3 2026 10-Q cover (single class); 126.455 x 29.59 = 3,741.8. Diluted adds 5.215M pre-funded warrants ($0.0001 strike, outstanding at 2026-09-30), 3.82M from 6.957M options (weighted-average strike $13.35, treasury method at $29.59) and 6.09M unvested RSUs (counted in full, conservative), giving 141.6M. Performance-based RSUs are not quantified and are excluded. No convertible notes. The up-to-$200M at-the-market (ATM) program with TD Cowen, amended in November 2026, had sold no shares by the 10-Q filing, so no new shares are included.",
@@ -40054,9 +40038,9 @@ window.BT.companies = [
    "Relapsed B-cell and T-cell lymphoma"
   ],
   "market": {
-   "price": 6.66,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 436,
+   "price": 6.85,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 449,
    "sharesBasicM": 65.5,
    "sharesDilutedM": 65.5,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -40477,9 +40461,9 @@ window.BT.companies = [
    "Rare disease"
   ],
   "market": {
-   "price": 266.07,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 17132,
+   "price": 270.75,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 17434,
    "sharesBasicM": 64.39,
    "sharesDilutedM": 68.22,
    "sharesNote": "Basic: 66,400,738 shares issued at 30 Sep 2026, less 805,528 treasury shares at that date and 1,204,695 more bought from 1 Oct to 11 Nov 2026 (Q3 2026 interim report, Note 12; Q3 release) = 64,390,515, about 64.39M, assuming no treasury shares passed to staff in between; $276.80 x 64.39M = $17,823M. Diluted adds 4,571,267 warrants at a weighted average exercise price of EUR 109.21 (range EUR 19.42 to EUR 232.85), which is $119.42 at the 25 Nov 2026 rate of 1.0935 dollars per euro: exercise proceeds of $545.9M buy back 1,972,203 shares at $276.80, a net 2,599,064 shares. Using the one average price is exact here, because every warrant is in the money (the highest exercise price is about $254.62). Stock units are counted in full: 1,235,033 (1,073,244 restricted and 161,789 performance units). Diluted = 64,390,515 + 2,599,064 + 1,235,033 = 68,224,612, about 68.22M. Not counted: 63,920 warrants granted on 13 Oct and 10 Nov 2026, and 1,431,143 warrants still available to grant. The pair is matched: these shares go with the 30 Sep 2026 cash less the $273.4M spent on shares since then. Left under the $400M programme of 14 Sep 2026 at 11 Nov 2026: about $60.8M (my arithmetic: $400M less $65.8M to 30 Sep and $273.4M after). Spending it at $276.80 would retire about 0.22M shares and leave 64.17M basic shares, 68.00M diluted shares and $760.8M of cash; the model value would be $0.19 a share lower. Purchases after 11 Nov 2026: not found (no filing by 9 Dec 2026). The $575M of convertible notes were converted in full in May 2026 into 3,635,813 shares, which are in the count. The price is for the ordinary share.",
@@ -42388,9 +42372,9 @@ window.BT.companies = [
    "Epstein-Barr virus-positive post-transplant lymphoproliferative disease after at least one prior therapy, adults and children aged 2 and over"
   ],
   "market": {
-   "price": 8.65,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 89,
+   "price": 9.27,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 95,
    "sharesBasicM": 10.24,
    "sharesDilutedM": 15.47,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -42635,9 +42619,9 @@ window.BT.companies = [
    "Nephrology"
   ],
   "market": {
-   "price": 14.95,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2003,
+   "price": 14.76,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1978,
    "sharesBasicM": 133.99866,
    "sharesDilutedM": 137.4,
    "sharesNote": "Basic: 133,998,660 common shares at 29 Oct 2026 per the 10-Q cover (one share class, no ADRs). Diluted 137.4M: basic plus about 0.8M from 5.02M options (average strike $12.78, treasury method at $14.82, widened for strike dispersion) plus about 2.6M from 4.28M unvested RSUs and PSUs (my assumption: about 40% withheld for tax). This is conservative: the company's Q3 GAAP diluted weighted count was 135.2M against 133.4M basic, a 1.7M gap. No convertibles, warrants or pre-funded warrants; no financing and no buybacks since 30 Jun 2026. Cash excludes $0.4M restricted cash.",
@@ -43252,9 +43236,9 @@ window.BT.companies = [
    "Ophthalmology"
   ],
   "market": {
-   "price": 6.74,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 701,
+   "price": 7.07,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 736,
    "sharesBasicM": 104.074,
    "sharesDilutedM": 116.4,
    "sharesNote": "Basic = 104,074,302 common shares on the 10-Q cover at 2026-11-04 (single class). This is after the May 2026 offering and after the concurrent repurchase of 6,922,870 shares from Matrix Capital Management at $5.64 ($39.1M, shown as treasury stock at 2026-09-30). Diluted adds about 7.37M pre-funded warrants ($0.00001 strike: 3,571,435 at 2025-12-31 plus 3.8M issued in May 2026, per the 424B5; Q3 weighted-average shares of 111.07M against 103.95M outstanding are consistent with about 7M), about 1.41M from 3.83M common warrants at $4.90 (treasury method at $7.75; 2025-12-31 balance, expiry unverified), about 0.8M from in-the-money options (estimate: 6.47M options at $7.93 average at 2025-12-31 plus 1.67M granted at $6.14; most strikes near or above the price) and about 2.7M unvested restricted stock units (estimate: 2.69M at 2025-12-31 plus 1.15M granted, less vesting and layoff forfeitures). No financing has closed since the 2026-09-30 balance sheet, so cash and share counts are on the same date. The 10-Q equity notes were truncated in my fetch, so the warrant, option and RSU counts are not confirmed at 2026-09-30.",
@@ -43711,9 +43695,9 @@ window.BT.companies = [
    "Immunology"
   ],
   "market": {
-   "price": 0.8504,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 226,
+   "price": 0.8805,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 235,
    "sharesBasicM": 266.34,
    "sharesDilutedM": 270.35,
    "sharesNote": "One American depositary share represents one ordinary share, so no conversion is needed and every per-share figure is per ADS. Basic: 266,340,330 ordinary shares at 9 Nov 2026 (cover of the Q3 2026 10-Q); no shares issued since that date were found, and none were sold for cash in 2025 or 2026 (the last offerings were in February 2024 at $6.00). $0.86 x 266.34M = $229.1M. Diluted adds 4,007,421 unvested restricted stock units in full = 270.35M. Not counted at $0.86: 35,951,526 options at a weighted average exercise price of $3.61 (the lowest grants seen are at $1.41 and $1.54; no table by exercise price was found, so a few options below $0.86 cannot be ruled out), and the Perceptive warrant for 3,500,000 ADSs at $1.9314 (to 30 Jul 2036). Blackstone's warrant for 3,265,306 ADSs at $7.35 expired unexercised on 6 Nov 2026 (10-Q and 13D/A). At the mean analyst target of $8.36 the treasury method adds about 20.4M option shares (on the average strike) and about 2.7M warrant shares: about 293.5M. Further Perceptive warrants (up to 2.5M ADSs each) come only with Tranches 3 and 4. The S-8 of 13 Nov 2026 registers 10,653,613 more plan shares; non-voting deferred shares carry no economic claim.",
@@ -43727,7 +43711,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 8.36,
    "analystRatingSummary": "9 analysts (S&P Global data on stockanalysis.com, updated 12 Nov 2026): 8 Strong Buy, 1 Buy; mean target $8.36, median $9.50, range $5.00 to $11. Recent: H.C. Wainwright $10 (12 Nov 2026), Wells Fargo $5 (11 Nov 2026), Needham $10 (11 Nov 2026), Goldman Sachs $5.80 (12 Aug 2026). Revenue consensus $152.3M for 2026 and $196.9M for 2027; later years not seen. Other aggregators (undated) show means of $7.97 to $9.27.",
    "week52High": 2.58,
-   "week52Low": 0.777
+   "week52Low": 0.75
   },
   "valuation": {
    "discountRatePct": 10.5,
@@ -44750,9 +44734,9 @@ window.BT.companies = [
    "Antivirals"
   ],
   "market": {
-   "price": 3.95,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 317,
+   "price": 3.98,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 320,
    "sharesBasicM": 80.304,
    "sharesDilutedM": 85.4,
    "sharesNote": "Basic = 80,304,145 shares (10-Q cover, as of 2026-11-06). Market cap = $3.88 x 80.304M = $311.6M. No pre-funded warrants, and no warrants of any kind, appear in the 10-Q (the word 'warrant' occurs only in legal boilerplate) or in the Hercules loan agreement (no lender warrant; exhibit read in full, economic terms partly redacted). Options at 2026-09-30: 21,787,692, weighted-average strike $6.37, aggregate intrinsic value $24.2M at the 30 Sep close of $5.21; 17,036,921 exercisable at $7.08. The strike table is not given. Treasury method at $3.88: only options struck below $3.88 count. If the in-the-money options sit near $1.3 (insiders exercised at $1.24 in Nov), $24.2M of intrinsic value at $5.21 means about 6.2M options and a net 4.1M shares at $3.88 (6.2M x (1 - 1.3/3.88)); if they sit near $2.50, about 8.9M options and a net 3.2M. I use 3.5M net. Unvested RSUs 1,552,537 (counted in full). Performance RSUs (2024 grant of 1,057,900, partly earned; outcome undisclosed) are not counted. Diluted = 80.304M + 3.5M + 1.55M = 85.4M (estimate). No shares sold under the $200M Jefferies at-the-market program through 2026-09-30; sales after that date not checked. Buyback: 7,673,792 shares for $25.5M, completed in 2025; none in 2026.",
@@ -45158,9 +45142,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 6.51,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 679,
+   "price": 6.59,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 687,
    "sharesBasicM": 104.24,
    "sharesDilutedM": 108.2,
    "sharesNote": "Basic: 104,236,380 shares outstanding at 20 Nov 2026, the count the issuer reported in its closing 8-K and that every Schedule 13D and 13G since cites; no 10-Q of the combined company exists yet. It builds up as 101,438,857 shares issued at closing to Avenzo holders and the financing investors (388,501,148 Avenzo shares x 0.2611) plus about 2,797,524 legacy Rallybio shares after the 1-for-2 split. $5.19 x 104.24M = $541.0M. Diluted adds, in full, 208,336 legacy pre-funded warrants (416,673 before the split, exercise price nominal; whether any were exercised after 30 Sep 2026 was not found), and by the treasury method at $5.19: 9,097,754 assumed Avenzo options at a weighted average of about $4.02 ($1.05 before the 0.2611 exchange; no price-range table is given, but the 2024 and 2025 grants averaged $0.96 and $1.06 before exchange, so the spread is narrow) = 2,048,485 net shares; 7,855,296 options granted to four executives on 23 Nov 2026 at $4.19 = 1,513,545; 276,914 options to two directors at $4.19 = 53,355; initial director grants of 116,744 options each at $4.19, counted for six directors because the number of recipients is not stated = 700,464 options, 134,964 net. Sum: 104,236,380 + 208,336 + 2,048,485 + 1,513,545 + 53,355 + 134,964 = 108,195,065, about 108.2M. Not counted: about 298,811 legacy Rallybio options at about $86.20 (far out of the money); no restricted or performance stock units are outstanding (Rallybio's vested at closing; Avenzo reports none). At the mean analyst target of $16 the same awards give 13,330,765 net shares and about 117.8M diluted. Units: one class of common stock, no depositary shares. Lock-up: officers, directors and Avenzo holders of about 90.1% of Avenzo's stock at 31 May 2026 agreed to 180 days from 20 Nov 2026, to about 19 May 2027 (my arithmetic); that is about 52.6M shares (90.1% of about 58.35M former Avenzo shares), about half of the count. The 43,088,187 financing shares (41% of the count), bought at about $4.99 a share ($215.0M gross; about $1.30 per Avenzo share before the 0.2611 exchange), are not locked up and carry resale registration rights; no resale registration statement had been filed by 7 Dec 2026.",
@@ -45992,9 +45976,9 @@ window.BT.companies = [
    "Sleep medicine"
   ],
   "market": {
-   "price": 135.61,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 7133,
+   "price": 141.19,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 7427,
    "sharesBasicM": 52.6,
    "sharesDilutedM": 58.3,
    "sharesNote": "Basic: 52,599,985 common shares at 26 Oct 2026 (10-Q cover); 148.31 x 52.6 = 7,801.1. Diluted 58.3M = 52.6 + 3.57 (5,605,144 options, average strike $53.75, treasury method at $148.31) + 1.96 (RSUs; 1,961,038 in the 10-Q dilutive-securities table, 2.0M on the company deck) + 0.12 (119,667 performance units at target) + 0.01 (28,424 warrants at $74.75). RSUs and performance units are counted in full with no treasury offset for unrecognized cost. No convertible notes or pre-funded warrants. Cash is the 30 Sep 2026 balance of $313.9M less the $70M revolver repaid in Oct 2026 (10-Q loan note) = $243.9M pro forma. No equity financing since quarter end (EDGAR 8-K list shows none); the at-the-market program raised $19.8M gross in the first nine months and was unused in Q3.",
@@ -47088,9 +47072,9 @@ window.BT.companies = [
    "Head and neck cancer"
   ],
   "market": {
-   "price": 9.37,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 622,
+   "price": 9.51,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 631,
    "sharesBasicM": 66.387,
    "sharesDilutedM": 69.6,
    "sharesNote": "Basic: 66,387,197 common shares on the 10-Q cover as of 3 Nov 2026 (price x shares = $659.9M). Diluted adds 2,200,000 pre-funded warrants ($0.0001 strike, unexercised) and about 1.0M net shares from in-the-money options by the treasury method at $9.94. Options total 12.41M at a $12.96 average strike, of which 4.18M are exercisable at $8.49 (pooled treasury value about 0.6M); the strike distribution is not disclosed, so the in-the-money count is my estimate (unverified). No RSU balance is disclosed. Cash of $442.3M is the 30 Sep 2026 balance; no financing has closed since (no ATM sales in 2026; $120M of the $150M ATM and the $400M shelf remain unused).",
@@ -47534,9 +47518,9 @@ window.BT.companies = [
    "Immunology"
   ],
   "market": {
-   "price": 7.16,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1842,
+   "price": 7.18,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1847,
    "sharesBasicM": 257.3,
    "sharesDilutedM": 268.3,
    "sharesNote": "Basic: 257,299,269 shares on the 10-Q cover at 30 Oct 2026 (256.118M at 30 Sep 2026). Diluted adds about 11.0M for unvested RSUs (12.17M outstanding) and in-the-money options (36.43M outstanding at $7.89 Incentive Plan and $8.59 Inducement Plan weighted average strikes) by the treasury method at $7.61. This is my estimate, calibrated to the 10-Q EPS test, which added 11.99M dilutive shares at the Q3 average price. The draft counted RSUs in full plus 4.6M options (16.8M), which overstated dilution. No pre-funded warrants or convertible notes. Cash excludes any financing since 30 Sep: none found in the 8-K list or headlines. Prior-quarter weighted diluted shares were 267.6M.",
@@ -48132,9 +48116,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 2.88,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 202,
+   "price": 2.98,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 209,
    "sharesBasicM": 70.09,
    "sharesDilutedM": 72.7,
    "sharesNote": "One American depositary share is one ordinary share (10-Q cover), so every count is in the unit the share price refers to. Basic: 50,655,817 ordinary plus 19,437,944 non-voting ordinary shares at 26 Oct 2026 (10-Q cover for the quarter to 30 Sep 2026) = 70,093,761; no shares have been issued since (no 8-K, registration or prospectus after 29 Oct 2026) and none sold since the May 2024 private placement. The non-voting shares, all held by Baker Bros. funds, rank equally in the loss-per-share count and are counted in full. $3.14 x 70.09M = $220.1M at the 9 Dec 2026 close, the price this record now carries (the earlier text stood at the 25 Nov 2026 close of $3.23, $226.4M). Diluted, 72.70M (72.45M before the Fable review of 9 Dec 2026): the 69,993,013 shares in issue at 30 Sep 2026 (10-Q note 6), plus the 2,360,009 restricted stock units at that date in full (2,207,800 unvested and 152,209 vested with deferred settlement) = 72,353,022, plus about 0.34M for options below the price. The earlier count added the same units to the cover count of 26 Oct, which is 100,748 shares above the 30 Sep count; a Form 4 filed on 6 Oct 2026 shows sales to cover tax on units that vested and settled in early October, so most or all of those shares were units already among the 2,360,009 and were counted twice (my inference; the filings do not say that all 100,748 were units). Options: 11,772,490 at a weighted average exercise price of $16.90 (7,613,820 exercisable at $20.99), so nearly all are far above the price. The filings give no table by exercise price, but they can be sized: the 10-Q gives the options' aggregate intrinsic value, $1,282k at the 30 Sep close of $3.68, all of it in exercisable options, which fits about 0.4M old options with a strike near $0.50 (16,032 were exercised at $0.46 in 2026). By the treasury method those add about 0.34M shares at $3.14 (my estimate). 72,353,022 plus about 340,000 = about 72.70M, or $228.3M at $3.14. No warrants, pre-funded warrants, performance units or convertible instruments are disclosed. At the mean analyst target of $9.17 the count is about 73.8M: the 2,805,346 options granted in the first nine months of 2026 at an average of $5.55 (10-Q note 7) would add about 1.11M shares (2,805,346 x (1 - 5.55 / 9.17)) and the old low-strike options about 0.38M. Other options with a strike between the price and $9.17 cannot be sized (those exercised in 2025 averaged $3.39; the 2025 grants were at $12.38). Not counted: 2,437,671 shares in the employee share purchase plan, which has never run an offering.",
@@ -48147,7 +48131,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 83.5,
    "consensusPriceTargetUSD": 9.17,
    "analystRatingSummary": "9 analysts (S&P Global data on stockanalysis.com, targets updated 30 Oct 2026; secondary source): consensus Buy; mean target $9.17, median $9.00, range $5 to $14. Latest actions: RBC Hold $5 (30 Oct 2026), Morgan Stanley Hold (17 Aug 2026), Oppenheimer Buy with the target cut from $36 to $11, Truist Hold $7 and TD Cowen Buy (all 31 Jul 2026). Trailing revenue of $83.5M is almost all deferred revenue released when partners ended their collaborations ($34.1M from Bayer in Q3 2026); consensus revenue is $37.6M for 2026 and $5.49M for 2027.",
-   "week52High": 7.5,
+   "week52High": 7.34,
    "week52Low": 2.85
   },
   "valuation": {
@@ -48806,9 +48790,9 @@ window.BT.companies = [
    "Rare liver and lung genetic disease"
   ],
   "market": {
-   "price": 26.93,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2787,
+   "price": 27.365,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2832,
    "sharesBasicM": 103.4956,
    "sharesDilutedM": 106.3,
    "sharesNote": "Basic: 103,495,644 common shares on the 10-Q cover as of 2026-10-27 (price x shares = $2,466.3M). stockanalysis.com shows 99.67M, which does not match the cover or the 103,443,235 shares on the 2026-09-30 balance sheet; the 10-Q is used. Diluted adds: 1.405M pre-funded warrants (issued March 2025 at a $0.01 exercise price; Q3 weighted-average shares exceed outstanding shares by about 1.3M, so nearly all appear unexercised); about 1.0M net shares from in-the-money options (12.73M options outstanding at a $34.92 average strike, 8.21M exercisable at $39.19, so most are out of the money; the in-the-money split is my estimate); and about 0.4M net shares from 3,825,844 unvested restricted stock units (10-Q), by the treasury method with $81.6M of unrecognized compensation as assumed proceeds (3.83M gross; counting all of them would give 109.7M diluted). The draft's 3.5M RSU figure was unverified and ignored the treasury method. No financing has closed since 2026-09-30: shares rose only 52k between 2026-09-30 and 2026-10-27, so cash is the quarter-end figure.",
@@ -49414,9 +49398,9 @@ window.BT.companies = [
    "Haematology"
   ],
   "market": {
-   "price": 9.99,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 317,
+   "price": 11.69,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 372,
    "sharesBasicM": 31.78,
    "sharesDilutedM": 32.41,
    "sharesNote": "Basic: 31,784,909 shares of common stock at 10 Nov 2026 (cover of the Q3 10-Q), one class, no ADSs; no shares issued since (no S-3, 424B or share-issuing 8-K on EDGAR to 9 Dec 2026). The count includes 200,156 early-exercised shares still subject to repurchase. $14.58 x 31.78M = $463M. No warrants, pre-funded warrants, convertibles, restricted or performance stock units (Q3 10-Q). Diluted adds the 2,832,242 options outstanding at 30 Sep 2026 by the treasury-stock method; the 10-Q gives no average exercise price, so the split is an estimate from the prospectus (my arithmetic): 901,079 older options at about $5.26 (the 31 Dec 2025 average, less exercises and forfeitures) add 576,000 net shares; 386,564 granted before the listing in 2026, taken at $12.78 (the average of the 339,502 granted after 31 Mar 2026; about 47,000 granted in the first quarter are at an unknown price), add 48,000; the 1,544,599 granted at the listing at $16.00 are out of the money. Diluted = 31.78 + 0.62 = 32.41M; with every option counted in full it would be 34.62M. At the mean analyst target of $35.40 the same method gives 1.86M net shares and about 33.65M diluted. The lock-up on holders from before the listing runs through 2 Feb 2027: about 21.27M shares (21,249,872 held before the offering on a converted basis plus 18,805 options exercised in Q3), about 67% of the basic count, may then be sold, less any shares directed-programme buyers already hold freely (my arithmetic; holders that also bought in the offering are not separated).",
@@ -49455,19 +49439,6 @@ window.BT.companies = [
    "keyDebate": "Is C797S a niche of a few hundred tested US patients a year, in which a 40% confirmed response rate sits level with approved options (my reading, about $130M of worldwide peak sales), or a group of about 3,200 US patients a year with a brain-active, well tolerated pill that later moves into earlier lines (the company's framing)? The model takes the first; the price needs about $3.1B of peak sales on these odds, or about $550M with approval certain."
   },
   "catalysts": [
-   {
-    "date": "2026-12-14",
-    "windowEnd": "2026-12-14",
-    "dateLabel": "14 Dec 2026 (ASH annual meeting)",
-    "certainty": "fixed",
-    "event": "BH-30236 poster at the ASH annual meeting (publication 5000): target engagement and splicing pharmacodynamics from preclinical and clinical samples; not a new efficacy readout",
-    "assetId": "bh-30236-rr-aml-hr-mds",
-    "type": "Medical meeting",
-    "importance": "low",
-    "posPct": 80,
-    "winLooksLike": "Dose-related changes in SRSF splicing in patient samples that line up with the marrow blast reductions, supporting a dose for the expansion.",
-    "sourceUrl": "https://ir.bhtherapeutics.com/news-releases/news-release-details/blossomhill-therapeutics-announces-upcoming-presentation-bh"
-   },
    {
     "date": "2027-01-06",
     "windowEnd": "2027-01-06",
@@ -50067,9 +50038,14 @@ window.BT.companies = [
     "name": "Summit press release: complete response letter for ivonescimab with chemotherapy after an EGFR inhibitor (secondary copy, as cited in the SMMT record)",
     "date": "2026.11.15",
     "url": "https://www.stocktitan.net/news/SMMT/summit-therapeutics-provides-update-regarding-ivonescimab-biologics-js92aruwk5qr.html"
+   },
+   {
+    "name": "BlossomHill release: BH-30236 pharmacodynamic data at ASH",
+    "date": "2026.12.15",
+    "url": "https://www.stocktitan.net/news/BLSM/blossom-hill-therapeutics-presents-clinical-pharmacodynamic-data-for-3yr3dt5qhj14.html"
    }
   ],
-  "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances; drugs, trials and patents; market and competitors) compiled that day from the prospectus of 7 Aug 2026, the two 10-Qs, 8-K exhibits, company releases, ClinicalTrials.gov, FDA and company reports of rivals, and PubMed; there is no 10-K yet because the company listed in August 2026. Three web searches in this pass added the testing rate at progression (one German academic series) and the launch prices of Lumakras and Krazati. Secondary sources are marked in the source list. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): BH-30643 in C797S lung cancer -$43M, BH-30236 -$18M; drugs -$61M; plus cash $225M = equity $164M; $5.07 per diluted share (-65% against $14.58). After costs $2.37 (-84%): the present value of the spending is $353M and the $500M raise is counted at the model value of $5.07 a share, about 98.7M new shares. Stress test $6.94 (-52%), which is above the model value because the stress test drops both lines, each worth less than nothing at these odds; stress test after costs $2.25 (-85%). At the 8 Dec 2026 close of $10.80 the model value is -53% and the value after costs $2.37 (-78%; the raise is counted at the model value, so the lower price does not change it). Sensitivities: BH-30643 approval certain $5.49, failing $5.83 (the engine still charges 15% of its development); approval 30% $4.31, 20% $4.81, 10% $5.32 (the engine charges more development as the odds rise toward 40%, and this line is worth less than nothing even with approval certain, so higher odds lower the value); launch a year later $5.09; margin 40% $5.17, 24% $4.96; peak at half ($65M) $4.85; peak on the company's patient count (about $450M) $6.11; BH-30236 at zero $5.62, certain $5.37; exclusivity two years shorter on both drugs $4.99; every option counted in full (34.62M shares) $4.74. The price equals the model value at about $3.1B of BH-30643 peak sales and the value after costs at about $6.4B; with approval certain, at about $550M and $1.05B. At $10.80 the figures are about $1.9B and $5.2B. The mean analyst target of $35.40 needs about $9.5B. No royalty line, so no royalty-rate sensitivity. Choices that follow the tracker's conventions: tax losses not valued; no patent term extension; stock compensation counted as a cost; cash at the 30 Sep 2026 balance sheet without deducting the roughly $14M used before the price date. Patients are counted once: the C797S line counts patients at progression on a third-generation pill, whether BH-30643 is used before or after chemotherapy; first-line and other mutations are not modelled, so they take no patients from it; BH-30236 serves different patients. Risk is counted once: the chance of failure, of a refused single-arm filing and of withdrawal after a failed confirmatory trial is in the 15% approval figure, and the peak assumes approval. Where my figures differ from the tracker's other records: I take the SMMT record's 13,000 US patients after osimertinib, not ORIC's 25,000, which counts all EGFR-mutant advanced cases (the AVZO record makes the same point and gets about 11,850); I take the ORIC record's view of an owned oral EGFR drug but a lower margin (32% against 51%) because the C797S group is too small to carry a field force; the company's 3,200 US C797S patients a year implies about 25,000 progressing patients, consistent with ORIC's figure but about twice SMMT's and AVZO's. The AVZO record also counts datopotamab deruxtecan's 45% response, and the SMMT record the same post-osimertinib comparators, consistent with this record. The RVMD record holds the approved pan-RAS drug daraxonrasib (approved in pancreatic cancer in 2026), which BH-501284 would follow by several years. Remaining development cost, my estimates sized from the trial plans and the second check: BH-30643 in C797S, $150M = SOLARA-2, about 150 patients x about $0.25M each with central review at global sites = about $38M; a randomized confirmatory trial, about 300 patients x $0.25M = $75M, charged in full (the FDA expects it under way at an accelerated approval, and what is spent on it after launch is still the company's); companion diagnostic with Foundation Medicine, commercial-scale manufacture and the NDA about $25M; internal staff on the programme about $12M. BH-30236, $120M = completing escalation about $7M; Phase 1b expansion up to 72 patients x $0.25M = $18M; a registrational cohort of about 120 patients x $0.25M = $30M; manufacture, filing and the start of a confirmatory trial about $25M; internal staff about $10M; and about $30M more because a combination with venetoclax needs a randomised trial to show what each drug adds. The other SOLARA cohorts (untreated patients, chemotherapy combination, other mutations) belong to uses the model does not count and are in the spending estimate. Earlier drugs without a line: BH-501284, an oral non-covalent pan-KRAS inhibitor that spares HRAS and NRAS, in IND-enabling studies with an IND planned for Q1 2027 (external cost $4.4M in nine months of 2026; about $15M of the listing proceeds set aside for it); BH-501242, a backup pan-KRAS compound; and unnamed discovery programmes. Their costs are in the spending estimate. The tracker's first-pass row for BLSM is replaced by this record; its inputs were not used. Not found, and it matters: duration of response and progression-free survival for BH-30643; any FDA agreement beyond the dose; an NDA date; any issued US patent; the share of patients tested at progression on osimertinib; an independent count of C797S patients in the US, Europe and Japan; net prices of any comparable drug; option exercise prices at 30 Sep 2026 (the diluted count is an estimate); dollar guidance for spending; confirmed response rates and durations for BH-30236; the corporate presentation of 12 Nov 2026 (HTTP 403). Unresolved: the company says C797S occurs in about 13% at resistance; FLAURA's plasma analysis gave about 6% and FLAURA2's final analysis 11% and 5% by arm (blood tests, so floors; the FLAURA figure comes from a search summary of the paper, the FLAURA2 figures from OncLive's report of the September 2026 WCLC poster). The chemotherapy split of the 40 patients differs between the prospectus cut (53% and 42% of 34) and the December encore (53% and 38% of 40); I use the later. No source gives the cause of the 7 Dec 2026 fall: the 8-K on the chief medical officer and updated trial data came out the same day. Nor does any source give the cause of the 13% rise on 11 Nov 2026, two days after the 9 Nov release on the FDA meeting and a day before the third-quarter results. Prices: The shares first traded on 7 Aug 2026 in the price data, so the high and low are since listing, not of a full year: intraday high $27.99 and low $11.02 to 25 Nov 2026 (highest close $26.82 on 17 Sep, lowest $12.35 on 5 Nov). Later closes: $15.72 on 27 Nov, $17.08 on 30 Nov, $15.32 on 1 Dec, $15.75 on 2 Dec, $16.05 on 3 Dec, $14.38 on 4 Dec, $11.49 on 7 Dec (-20%, on the day of both the 8-K on the chief medical officer and updated trial data) and $10.80 on 8 Dec. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: development cost of BH-30643 raised from $100M to $150M, because the first draft charged only a third of the $75M confirmatory trial and what is spent on it after launch is still the company's; its approval odds cut from 20% to 15% (0.60 that the 2027 update is good x 0.55 that SOLARA-2 meets its bar x 0.45 that an accelerated approval is granted and kept), because 16 confirmed responses in 40 sit level with an approved conjugate, no duration has been reported, only the dose is agreed and the FDA refused another drug in these patients in November 2026; its launch moved from 2030.2 to 2030.8, because only 44 C797S patients were enrolled from January 2025 to May 2026 and 150 will take about two years; the end of the cost block moved with it from 2032.2 to 2032.8; development cost of BH-30236 raised from $90M to $120M, because a combination with venetoclax needs a randomised trial to show what each drug adds; and the raise rebuilt from $410M to $500M on a cash basis (the added costs and the longer period, with about $30M of stock compensation left out). Corrected: the FLAURA2 shares of patients with C797S are the final analysis (11% after osimertinib alone, 5% with chemotherapy), not the preliminary 12% and 4%; the patient who stopped treatment for Grade 4 bilirubin had a Grade 3 transaminase rise and was not one of the four Grade 4 cases, and the treatment-related bilirubin figure is 42.5% in the 40 C797S patients, not about 45%; the 7 Dec fall came on the day of both the 8-K and updated trial data, and no source gives its cause; the 11 Nov rise had been put down to the FDA meeting by inference only (the third-quarter results came out the next day); the shares first traded on 7 Aug 2026 and the offering closed on 10 Aug; '45% responded' now reads 18 of 40, 16 of them confirmed (40%); the sentence saying the confirmatory trial after launch was charged by no input is gone; and every figure after costs follows the engine's rule of 9 Dec 2026, which counts new shares at the model value when that is below the price. Both reviewers kept the grades (Unproven; Early signal) and the read, Not cheap on closer look: the price is above the value even with approval certain. The commercial reviewer found the 13,000 patients supported (his own build 12,000 to 16,000) and the 60% share generous (he would use 50%), offset by his higher count, so the $130M peak stands. The first draft's values on the engine as it stands are $5.69 a share (-61%), $2.56 after costs, $6.94 under the stress test and $2.34 after costs (the draft printed $4.42 and $4.04 under the earlier rule); the final values are $5.07 (-65%), $2.37 (-84%), $6.94 (-52%) and $2.25 (-85%). The development cost of BH-30643 is the largest change ($5.65 with $100M); the lower odds raise the model value by about $0.26 ($4.81 at 20%), which is how the engine weights the development cost of a line worth less than nothing, not a better outlook. Not taken: a faster ramp of four years (low to medium confidence; $5.10), 5% approval for BH-30236 (low confidence; $5.03), a Phase 1 base of 10% for BH-30643 in place of the tracker's 5% for a solid-tumour line (no change to the value), and a first-line line (the commercial reviewer's test line, peak $1.5B at 6% approval with $300M of development and a 2034 launch, is worth about -$28M and would give $4.21). New since the draft: nothing on EDGAR after the 8-K of 7 Dec 2026, which gave no new timing for SOLARA-2 or for data. Checked again when the changes were applied: the cover and balance sheet of the Q3 10-Q (31,784,909 shares at 10 Nov 2026; cash $224.9M, $220.6M of it in money market funds; no debt or marketable securities; $1.2M of stock compensation in Q3); the release filed with the 8-K of 7 Dec 2026; the registry entry of SOLARA (675 patients, primary completion 31 Jan 2029, primary Phase 2 endpoint response rate by blinded central review, SOLARA-2 not yet described); the final FLAURA2 resistance figures, which hold but come from OncLive's report of a poster at the September 2026 World Conference on Lung Cancer (secondary; the reviewer had cited an ESMO 2025 presentation); and Summit's release on the complete response letter (through the secondary copy the SMMT record cites). Not re-checked: the 44 C797S patients enrolled to May 2026 (the reviewers' reading of the filings); the end-of-Phase 1 release (HTTP 403 to the reviewer); patent office records; the option exercise prices behind the diluted count; the runway into the second quarter of 2028, which is in the results release (the 10-Q says at least twelve months)."
+  "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances; drugs, trials and patents; market and competitors) compiled that day from the prospectus of 7 Aug 2026, the two 10-Qs, 8-K exhibits, company releases, ClinicalTrials.gov, FDA and company reports of rivals, and PubMed; there is no 10-K yet because the company listed in August 2026. Three web searches in this pass added the testing rate at progression (one German academic series) and the launch prices of Lumakras and Krazati. Secondary sources are marked in the source list. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): BH-30643 in C797S lung cancer -$43M, BH-30236 -$18M; drugs -$61M; plus cash $225M = equity $164M; $5.07 per diluted share (-65% against $14.58). After costs $2.37 (-84%): the present value of the spending is $353M and the $500M raise is counted at the model value of $5.07 a share, about 98.7M new shares. Stress test $6.94 (-52%), which is above the model value because the stress test drops both lines, each worth less than nothing at these odds; stress test after costs $2.25 (-85%). At the 8 Dec 2026 close of $10.80 the model value is -53% and the value after costs $2.37 (-78%; the raise is counted at the model value, so the lower price does not change it). Sensitivities: BH-30643 approval certain $5.49, failing $5.83 (the engine still charges 15% of its development); approval 30% $4.31, 20% $4.81, 10% $5.32 (the engine charges more development as the odds rise toward 40%, and this line is worth less than nothing even with approval certain, so higher odds lower the value); launch a year later $5.09; margin 40% $5.17, 24% $4.96; peak at half ($65M) $4.85; peak on the company's patient count (about $450M) $6.11; BH-30236 at zero $5.62, certain $5.37; exclusivity two years shorter on both drugs $4.99; every option counted in full (34.62M shares) $4.74. The price equals the model value at about $3.1B of BH-30643 peak sales and the value after costs at about $6.4B; with approval certain, at about $550M and $1.05B. At $10.80 the figures are about $1.9B and $5.2B. The mean analyst target of $35.40 needs about $9.5B. No royalty line, so no royalty-rate sensitivity. Choices that follow the tracker's conventions: tax losses not valued; no patent term extension; stock compensation counted as a cost; cash at the 30 Sep 2026 balance sheet without deducting the roughly $14M used before the price date. Patients are counted once: the C797S line counts patients at progression on a third-generation pill, whether BH-30643 is used before or after chemotherapy; first-line and other mutations are not modelled, so they take no patients from it; BH-30236 serves different patients. Risk is counted once: the chance of failure, of a refused single-arm filing and of withdrawal after a failed confirmatory trial is in the 15% approval figure, and the peak assumes approval. Where my figures differ from the tracker's other records: I take the SMMT record's 13,000 US patients after osimertinib, not ORIC's 25,000, which counts all EGFR-mutant advanced cases (the AVZO record makes the same point and gets about 11,850); I take the ORIC record's view of an owned oral EGFR drug but a lower margin (32% against 51%) because the C797S group is too small to carry a field force; the company's 3,200 US C797S patients a year implies about 25,000 progressing patients, consistent with ORIC's figure but about twice SMMT's and AVZO's. The AVZO record also counts datopotamab deruxtecan's 45% response, and the SMMT record the same post-osimertinib comparators, consistent with this record. The RVMD record holds the approved pan-RAS drug daraxonrasib (approved in pancreatic cancer in 2026), which BH-501284 would follow by several years. Remaining development cost, my estimates sized from the trial plans and the second check: BH-30643 in C797S, $150M = SOLARA-2, about 150 patients x about $0.25M each with central review at global sites = about $38M; a randomized confirmatory trial, about 300 patients x $0.25M = $75M, charged in full (the FDA expects it under way at an accelerated approval, and what is spent on it after launch is still the company's); companion diagnostic with Foundation Medicine, commercial-scale manufacture and the NDA about $25M; internal staff on the programme about $12M. BH-30236, $120M = completing escalation about $7M; Phase 1b expansion up to 72 patients x $0.25M = $18M; a registrational cohort of about 120 patients x $0.25M = $30M; manufacture, filing and the start of a confirmatory trial about $25M; internal staff about $10M; and about $30M more because a combination with venetoclax needs a randomised trial to show what each drug adds. The other SOLARA cohorts (untreated patients, chemotherapy combination, other mutations) belong to uses the model does not count and are in the spending estimate. Earlier drugs without a line: BH-501284, an oral non-covalent pan-KRAS inhibitor that spares HRAS and NRAS, in IND-enabling studies with an IND planned for Q1 2027 (external cost $4.4M in nine months of 2026; about $15M of the listing proceeds set aside for it); BH-501242, a backup pan-KRAS compound; and unnamed discovery programmes. Their costs are in the spending estimate. The tracker's first-pass row for BLSM is replaced by this record; its inputs were not used. Not found, and it matters: duration of response and progression-free survival for BH-30643; any FDA agreement beyond the dose; an NDA date; any issued US patent; the share of patients tested at progression on osimertinib; an independent count of C797S patients in the US, Europe and Japan; net prices of any comparable drug; option exercise prices at 30 Sep 2026 (the diluted count is an estimate); dollar guidance for spending; confirmed response rates and durations for BH-30236; the corporate presentation of 12 Nov 2026 (HTTP 403). Unresolved: the company says C797S occurs in about 13% at resistance; FLAURA's plasma analysis gave about 6% and FLAURA2's final analysis 11% and 5% by arm (blood tests, so floors; the FLAURA figure comes from a search summary of the paper, the FLAURA2 figures from OncLive's report of the September 2026 WCLC poster). The chemotherapy split of the 40 patients differs between the prospectus cut (53% and 42% of 34) and the December encore (53% and 38% of 40); I use the later. No source gives the cause of the 7 Dec 2026 fall: the 8-K on the chief medical officer and updated trial data came out the same day. Nor does any source give the cause of the 13% rise on 11 Nov 2026, two days after the 9 Nov release on the FDA meeting and a day before the third-quarter results. Prices: The shares first traded on 7 Aug 2026 in the price data, so the high and low are since listing, not of a full year: intraday high $27.99 and low $11.02 to 25 Nov 2026 (highest close $26.82 on 17 Sep, lowest $12.35 on 5 Nov). Later closes: $15.72 on 27 Nov, $17.08 on 30 Nov, $15.32 on 1 Dec, $15.75 on 2 Dec, $16.05 on 3 Dec, $14.38 on 4 Dec, $11.49 on 7 Dec (-20%, on the day of both the 8-K on the chief medical officer and updated trial data) and $10.80 on 8 Dec. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: development cost of BH-30643 raised from $100M to $150M, because the first draft charged only a third of the $75M confirmatory trial and what is spent on it after launch is still the company's; its approval odds cut from 20% to 15% (0.60 that the 2027 update is good x 0.55 that SOLARA-2 meets its bar x 0.45 that an accelerated approval is granted and kept), because 16 confirmed responses in 40 sit level with an approved conjugate, no duration has been reported, only the dose is agreed and the FDA refused another drug in these patients in November 2026; its launch moved from 2030.2 to 2030.8, because only 44 C797S patients were enrolled from January 2025 to May 2026 and 150 will take about two years; the end of the cost block moved with it from 2032.2 to 2032.8; development cost of BH-30236 raised from $90M to $120M, because a combination with venetoclax needs a randomised trial to show what each drug adds; and the raise rebuilt from $410M to $500M on a cash basis (the added costs and the longer period, with about $30M of stock compensation left out). Corrected: the FLAURA2 shares of patients with C797S are the final analysis (11% after osimertinib alone, 5% with chemotherapy), not the preliminary 12% and 4%; the patient who stopped treatment for Grade 4 bilirubin had a Grade 3 transaminase rise and was not one of the four Grade 4 cases, and the treatment-related bilirubin figure is 42.5% in the 40 C797S patients, not about 45%; the 7 Dec fall came on the day of both the 8-K and updated trial data, and no source gives its cause; the 11 Nov rise had been put down to the FDA meeting by inference only (the third-quarter results came out the next day); the shares first traded on 7 Aug 2026 and the offering closed on 10 Aug; '45% responded' now reads 18 of 40, 16 of them confirmed (40%); the sentence saying the confirmatory trial after launch was charged by no input is gone; and every figure after costs follows the engine's rule of 9 Dec 2026, which counts new shares at the model value when that is below the price. Both reviewers kept the grades (Unproven; Early signal) and the read, Not cheap on closer look: the price is above the value even with approval certain. The commercial reviewer found the 13,000 patients supported (his own build 12,000 to 16,000) and the 60% share generous (he would use 50%), offset by his higher count, so the $130M peak stands. The first draft's values on the engine as it stands are $5.69 a share (-61%), $2.56 after costs, $6.94 under the stress test and $2.34 after costs (the draft printed $4.42 and $4.04 under the earlier rule); the final values are $5.07 (-65%), $2.37 (-84%), $6.94 (-52%) and $2.25 (-85%). The development cost of BH-30643 is the largest change ($5.65 with $100M); the lower odds raise the model value by about $0.26 ($4.81 at 20%), which is how the engine weights the development cost of a line worth less than nothing, not a better outlook. Not taken: a faster ramp of four years (low to medium confidence; $5.10), 5% approval for BH-30236 (low confidence; $5.03), a Phase 1 base of 10% for BH-30643 in place of the tracker's 5% for a solid-tumour line (no change to the value), and a first-line line (the commercial reviewer's test line, peak $1.5B at 6% approval with $300M of development and a 2034 launch, is worth about -$28M and would give $4.21). New since the draft: nothing on EDGAR after the 8-K of 7 Dec 2026, which gave no new timing for SOLARA-2 or for data. Checked again when the changes were applied: the cover and balance sheet of the Q3 10-Q (31,784,909 shares at 10 Nov 2026; cash $224.9M, $220.6M of it in money market funds; no debt or marketable securities; $1.2M of stock compensation in Q3); the release filed with the 8-K of 7 Dec 2026; the registry entry of SOLARA (675 patients, primary completion 31 Jan 2029, primary Phase 2 endpoint response rate by blinded central review, SOLARA-2 not yet described); the final FLAURA2 resistance figures, which hold but come from OncLive's report of a poster at the September 2026 World Conference on Lung Cancer (secondary; the reviewer had cited an ESMO 2025 presentation); and Summit's release on the complete response letter (through the secondary copy the SMMT record cites). Not re-checked: the 44 C797S patients enrolled to May 2026 (the reviewers' reading of the filings); the end-of-Phase 1 release (HTTP 403 to the reviewer); patent office records; the option exercise prices behind the diluted count; the runway into the second quarter of 2028, which is in the results release (the 10-Q says at least twelve months). 2026-12-18 (daily update): BlossomHill presented the BH-30236 pharmacodynamic poster at ASH: exon skipping rose with drug exposure, and one patient with secondary AML reached remission with no measurable disease on BH-30236 plus venetoclax (company release, 15 Dec 2026). It is not a new efficacy readout, so no input changed; the catalyst was removed."
  },
  {
   "rank": null,
@@ -50183,9 +50159,9 @@ window.BT.companies = [
    "Metabolic disease"
   ],
   "market": {
-   "price": 65.2,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 12629,
+   "price": 65.35,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 12658,
    "sharesBasicM": 193.69,
    "sharesDilutedM": 202.5,
    "sharesNote": "Basic: 193,694,734 shares on the cover of the Q3 2026 10-Q (as of 26 Oct 2026); 193,676,831 at 30 Sep 2026. No shares were sold in 2026 (no offering, no at-the-market sales) and no buyback has been made since 1 Jan 2025 (10-K Item 5, 10-Q Part II Item 2, cash-flow statements). $65.20 x 193.69M = $12,628.6M. Diluted by the treasury-stock method at $65.20 (my arithmetic): restricted units in full, options only where in the money, the notes only above their conversion price. The latest award table is for 31 Dec 2025: 6,208,516 restricted units (5,226,406 service-based, 468,232 performance-based and 513,878 market-based) and 5,643,450 options with a weighted exercise price of $81.77, 11.85M awards in all. That table is too old to add to the October 2026 share count: units that vested in 2026 are already in the basic count, and the 2026 grants are missing. The Q3 2026 10-Q lists 14,407k shares issuable under the equity plans (left out of its loss-quarter earnings per share), about 2.6M more than at the end of 2025. Taking the options as unchanged at 5.64M leaves about 8.76M restricted units: diluted = 193.69 + 8.76 = 202.45M, used as 202.5M. If 2026 option grants matched 2025's (0.79M) the units would be about 8.0M and the count 201.7M ($53.19 a share in place of $52.98); adding the end-2025 units to the October 2026 shares, 199.9M, would give $53.67. The options add nothing at $65.20 (the spread of strikes is not given, so a few may be in the money) and the $600M of 1.25% convertible notes convert at $137.47 and add nothing. The about 200M diluted shares in the company's guidance is a weighted average for its adjusted earnings, a different measure. At the mean analyst target of $90.52 the options would add about 0.55M net (5.64M x (1 - 81.77/90.52)) and the notes still nothing: about 203.0M. Upper bound: counting all 14,407k plan shares would give 208.1M, which is not a treasury-method figure. No warrants or pre-funded warrants. Award counts at 30 Sep 2026 were not found (the 10-Q has no award table), so the split between units and options is an estimate.",
@@ -51734,9 +51710,9 @@ window.BT.companies = [
    "Gene therapy"
   ],
   "market": {
-   "price": 7.42,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 268,
+   "price": 7.55,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 273,
    "sharesBasicM": 36.119,
    "sharesDilutedM": 52.7,
    "sharesNote": "Basic = 36,119,043 common shares (10-Q cover, as of 2026-11-09); price x basic shares = 8.81 x 36.119 = $318.2M (the tracker's convention). Pre-funded warrants (exercise price $0.0001, no expiry, subject to beneficial-ownership caps; Montanova may go up to 49.9%): 14,604,643 outstanding at 2026-09-30 and 2026-10-13 (10-Q, proxy; 588,236 from Sep 2022, 11,713,847 Aug 2023, 2,002,560 Apr 2024, 300,000 Mar 2025). Shares rose from 34,889,313 (Sep 30 and Oct 13) to 36,119,043 on Nov 9, +1,229,730, which I attribute to pre-funded warrant exercises (not stated in the filings opened), so about 13.375M remain; shares plus pre-funded warrants = 49.494M, equal to the 10-Q weighted-average count of 49,487,369. Counting them the market cap is 49.494M x 8.81 = $436.0M, the figure the earlier warehouse figure of $436M used. Other warrants: 4,909,221 Common Warrants (weighted exercise about $3.86, backed out from the 10-Q average of $0.9731 over 19,551,609 warrants; expiry not found) and 37,745 Series 2 Warrants (about $1.93); treasury method at $8.81: 4.909 x (1 - 3.86/8.81) = 2.76M and 0.037 x (1 - 1.93/8.81) = 0.03M. Options 7,028,910 at a weighted $11.81 (2,868,729 exercisable at $11.08); aggregate intrinsic value $5.75M at 2026-09-30; in-the-money count and strikes not given, so I estimate about 0.4M net shares at $8.81. No RSUs or convertibles. Diluted = 36.119 + 13.375 + 2.76 + 0.03 + 0.4 = 52.7M. No shares sold under the $75M at-the-market (Leerink, Oct 2024) as of Sep 30, 2026; 8.0M shares reserved for it. Exercise cash from the Common Warrants (about $19M if all exercised) is not added to cash. The 10-Q intrinsic value of $5.75M was struck at the 2026-09-30 close of $10.00, so at $8.81 the in-the-money options net to about 0.4M shares by the treasury method (estimate, strikes not disclosed). Diluted total: 36.119 + 13.375 + 2.758 + 0.029 + 0.4 = 52.68, shown as 52.7M. If the 1.23M share rise since 13 Oct was not pre-funded warrant exercises, diluted shares would be up to about 1.2M higher (2%).",
@@ -52100,9 +52076,9 @@ window.BT.companies = [
    "Infectious disease"
   ],
   "market": {
-   "price": 83.18,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 20623,
+   "price": 85,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 21074,
    "sharesBasicM": 247.93,
    "sharesDilutedM": 249.97,
    "sharesNote": "One American depositary share (ADS) represents one ordinary share. Basic: 247,928,180 ordinary shares outstanding at 30 Sep 2026, after 11,099,307 held in treasury (259,027,487 issued; Q3 2026 quarterly report). No buyback after 30 Sep 2026 was found in the 6-Ks to 14 Dec 2026 ($463.3M of the $1.0B authorisation of 7 May 2026 had been used on 5,037,452 ADSs; $536.7M unused, valid to 6 May 2027), so no adjustment (repurchases after 30 Sep 2026 could not be checked: the quarterly report is silent and the company's site refuses automated reading; if the remaining $536.7M had been spent at about $95, the value would be $81.26 and the value after costs $32.49). $87.38 x 247.93M = $21,664M. Diluted, by the treasury-stock method at $87.38 on the award counts of 31 Dec 2025 (the latest the filings give; 2025 Form 20-F note 16): options in the money are 130,404 employee options at EUR 12.84, 38,968 board options at EUR 28.32 and 142,340 at EUR 75.91 (in the money at the ECB rate of 14 Dec 2026, 1.0754: EUR 75.91 = $81.63); proceeds EUR 13.58M = $14.6M buy back 167,168 shares, so 144,544 net new shares; plus 1,902,023 full-value units (1,768,764 restricted and performance units outside North America, 78,692 InstaDeep units, 54,567 board performance units) = 249,974,747. Out of the money at $87.38: board options at EUR 93.35 and EUR 96.97 and 406,353 InstaDeep options at $94.47 to $111.31. Cash-settled phantom options and the North American units (cash-settled since 2025) do not dilute; the 421,818 Biotheus founder units are already delivered into escrow and counted in the basic figure. At the mean analyst target of $111.63 the diluted count is about 250.08M (the EUR 93.35 and 96.97 grants, now $100.39 and $104.28, and the InstaDeep options at $94.47 and $100.34 come into the money). The count overstates dilution a little: performance hurdles are ignored and some 2025 units have since vested or lapsed.",
@@ -52181,17 +52157,17 @@ window.BT.companies = [
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000081/bntxq32026ex991quarterlyre.htm"
    },
    {
-    "date": "2027-02-01",
-    "windowEnd": "2027-02-01",
-    "dateLabel": "By 1 Feb 2027",
-    "certainty": "guided",
-    "event": "New chief executive (an external pharmaceutical chief executive appointed 3 Aug 2026) takes office; the chief operating officer is interim chief executive until then",
+    "date": "2027-01-11",
+    "windowEnd": "2027-01-11",
+    "dateLabel": "11 Jan 2027",
+    "certainty": "fixed",
+    "event": "New chief executive Guido Oelkers takes office and joins the Management Board; the chief operating officer is interim chief executive until then",
     "assetId": null,
     "type": "Corporate",
     "importance": "medium",
     "posPct": null,
     "winLooksLike": "A capital-allocation plan that ties research spending to the late-stage drugs and the site savings; a plan that keeps funding the whole pipeline from the cash would confirm the cost estimate.",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000055/bntxq22026ex991quarterlyre.htm"
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000091/form6-kgostrtdate17dec2026.htm"
    },
    {
     "date": "2027-02-24",
@@ -53517,9 +53493,14 @@ window.BT.companies = [
     "name": "ECB euro foreign exchange reference rates, last 90 days (XML)",
     "date": "2026.12.15",
     "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
+   },
+   {
+    "name": "BioNTech 6-K: new chief executive starts 11 Jan 2027",
+    "date": "2026.12.17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000091/form6-kgostrtdate17dec2026.htm"
    }
   ],
-  "researchNotes": "Researched on the owner's request on 15 Dec 2026 from four fact files compiled that day (finances; drugs, trials and patents; the COVID-19 vaccine business; the market for the cancer drugs, deals and analysts) from SEC filings of BioNTech, Pfizer and Bristol-Myers Squibb, company releases, ClinicalTrials.gov, the CDC, European and UK health bodies and trade press; trade press, aggregators and search summaries are secondary and are marked so. BioNTech reports in euros under IFRS; every euro figure is converted at the ECB reference rate of 14 Dec 2026, USD 1.0754 per euro, balance-sheet items and yearly flows alike (ECB data series EXR.D.USD.EUR.SP00.A; the ECB data service returned an error on 15 Dec 2026, and the ECB's 90-day reference-rate file gives the same series: 1.0754 on 14 Dec 2026, 1.1355 on 30 Sep 2026); amounts fixed in dollars (the Bristol Myers Squibb payments, the voucher, the buyback) stay in dollars. Profile commercial_stage (10.5% discount rate): BioNTech sells a product and reports a loss (net loss EUR 1,168.2M in the first nine months of 2026). Model check (engine run on these inputs, valuation date 2026.9, discount rate 10.5%, tax 21%): COVID-19 vaccine $1,676.5M (66.9% of the positive lines; $6.71 a share), pumitamig in first-line non-small cell lung cancer $315.8M (12.6%; $1.26), pumitamig in small cell lung cancer $299.6M (12.0%; $1.20), gotistobart $134.7M (5.4%; $0.54), pumitamig's later trials $42.9M (1.7%; $0.17), pumitamig in triple-negative breast cancer $33.7M (1.3%; $0.13), trastuzumab pamirtecan $3.5M (0.1%; $0.01); drugs $2,506.7M (pumitamig together $691.9M); plus cash $17,177.6M less debt $180.9M plus other assets $885.8M = equity $20,389.2M; $81.57 per diluted share (-6.7% against $87.38). Every approval certain: $92.59. After costs $33.90 (-61.2%): the spending has a present value of $11,915M ($3,027M a year for 5.0 years), and no share sale is needed. Stress test $76.77 (-12.1%); stress test after costs $29.11 (-66.7%). No line is negative, and every line is positive with approval certain. What the market pays for: market value $21,664M plus debt $180.9M less cash $17,177.6M = $4,667M for everything that is not net cash. The model gives the COVID-19 vaccine $1,676.5M, the Bristol Myers Squibb payments $1,234.0M, the other items -$348.2M and the cancer pipeline $830.2M: $3,392.5M in all, so the model value sits $1,275M below the market value (6.7% a share) before costs. Against that stands $11,915M of spending the lines do not carry. Sensitivities (each run on a copy of the record): the combined peak sales of the four pumitamig lines (my $5.25B) at which the model value equals the price are about $12.0B (all four scaled by 2.28), and at which the value after costs equals the price about $67.3B (x12.82); the mean analyst target of $111.63 needs about $40.1B (x7.64). Ten points more or less on every pumitamig approval: $82.97 / $80.16; every pumitamig launch a year later: $80.98; eight points more or less of pumitamig margin: $82.91 / $80.23; pumitamig exclusivity two years shorter: $81.03. Every pumitamig line certain: $90.74 (after costs $43.08); every pumitamig line failing: $76.72 (after costs $29.06). Pumitamig peaks halved: $79.30; scaled to the highest published figure, $5.2B for all uses (Visible Alpha, Bristol Myers Squibb's analysts; secondary): $81.52 ($4.5B: $80.92). COVID-19 settled sales 30% higher / lower: $83.29 / $79.84; ending three years earlier: $79.62; low case $1.07B: $79.55; high case $2.5B: $84.52; margin 19% / 27%: $80.37 / $82.77. Gotistobart certain / failing: $82.76 / $80.70. Each line removed (its sales, cost and milestones taken out): trastuzumab pamirtecan $81.55, triple-negative breast $81.43, later pumitamig trials $81.39, gotistobart $81.03, small cell lung $80.37, first-line lung $80.30, the COVID-19 vaccine $74.86. Discount rate 9%: $82.83 (after costs $33.64); 12%: $80.50 (after costs $34.27). Euro 5% higher / lower (cash, debt, euro items in other assets and the spending scaled together): $84.89 / $78.24. At the 30 Sep 2026 rate of 1.1355 used by the quick model the value is $85.28, $3.71 a share more. Yearly spending 20% higher / lower: after costs $24.37 / $43.44; with the guided site savings phased in: $40.00; without share-based pay: $35.38. Each $1B of pumitamig milestones earned: about +$0.58 a share. One point of tax: -$0.17 a share; the Bristol Myers Squibb payments taxed at 21%: $80.53. Lines and what is left out. Twelve lines are allowed; seven are used. No line, because the value after its cost is small (each tested as a temporary line): elfetabart drozuntecan (BNT324, B7-H3 conjugate from DualityBio; Phase 3 against docetaxel and prednisone in prostate cancer since April 2026, 736 patients, primary completion February 2031; Phase 1/2 single-arm data only): at my peak of $700M, 30% margin, 30% approval, $120M of cost and launch 2032.5 it would add $63M ($0.25 a share). BNT113 (HPV16 mRNA vaccine with pembrolizumab in head and neck cancer) missed progression-free survival on 13 Oct 2026 and continues to its survival endpoint (primary completion April 2029): at 8% approval and a $400M peak it adds $5M ($0.02). Autogene cevumeran moves to royalties from 1 Jan 2027 at a rate not disclosed; the colorectal trial was stopped on 28 Aug 2026 after an imbalance in survival and the urothelial trial was dropped; only IMcode003 in adjuvant pancreatic cancer remains (260 patients, enrolment complete, primary completion August 2030). At an assumed 8% royalty on $1.0B of peak sales, 15% approval and launch 2032.5 it would add $28M ($0.11). Trastuzumab pamirtecan in breast cancer (DYNASTY-Breast02: a modest progression-free gain, more lung inflammation, benefit called limited by the companies; China rights belong to DualityBio): no value. Programmes stopped in 2025-2026 (BNT111, BNT167, IMcode004, the colorectal autogene trial, written-down early candidates) get no value. Earlier drugs (BNT325, BNT326, BNT329, BNT3212, BNT314, BNT317, BNT211, BNT116, infectious-disease vaccines) are Phase 1/2 without randomised data: no lines; their cost sits in the spending. Dated events of drugs without a line are in the catalysts with no asset attached. How double counting is avoided. Patients: Lung-202's PD-L1-high patients are inside the first-line lung line's patient count; the stage III, colorectal and gastric uses are separate pools; gotistobart treats second-line squamous patients, who are not in any pumitamig line (ROSETTA Lung-107, the second-line pumitamig trial, has no line). Payments: the $1.5B upfront and the $500M anniversary payment are in the cash; the $1.5B still due is in other assets; the out-licensing revenue recognised from those payments (EUR 613.0M in 2025 and in 2026) and the EUR 70.0M milestone are left out of the revenue in the cost estimate; only $500M of the $7.6B of milestones is counted, inside two pumitamig lines. Costs: each line carries only BioNTech's share of its own pivotal trials; licensor milestones are in the margins where a line takes them (gotistobart); the obligations to buy intangible assets are carried once, in the cost estimate, and the filings do not say which partners they concern; the restructuring, disputes and onerous-contract provisions are counted once in other assets because the cost base excludes restructuring and legal items; the contingent consideration is counted once in other assets. Risk: the probability of failure is in each line's odds only; the peaks are what the drug sells if approved. The four pumitamig lines rest on one molecule and one class, so their odds are not independent: a safety or survival problem in one trial would lower all four. Every pumitamig line failing gives $76.72 ($29.06 after costs); every one succeeding $90.74 ($43.08). Where the files disagree or leave a gap: the shared brief said guidance was cut from EUR 2.0-2.3B to 1.7-1.9B; the filings show a cut to 1.6-1.9B in August and a narrowing up to 1.7-1.9B in November. The docetaxel arm's grade 3 figure printed as 48.8% in one release is 20 of 42 = 47.6%. The releases call all seven pumitamig trials combinations with chemotherapy; the registry lists Lung-201 and Lung-202 as pumitamig alone (followed here). Breast-01 is described as a combination with sacituzumab govitecan in the release and with chemotherapy in the registry (pending amendment). The company deck put the small cell readout in 2028; the registry says April 2029 (followed). The 3 Dec 2026 gotistobart interim review is reported only by secondary sources (one fact file found it, the other did not); no 6-K was filed for it and OncoC4's news page does not show it (unverified). CureVac's share count differs between the 20-F (12,075,629) and the AGM deck (12,027,587); the difference matches tax withholding. BNT113's Fast Track is dated December 2025 by two documents and January 2026 by one. Not found: the split of the remaining $1.5B by year; China economics of pumitamig; DualityBio and OncoC4 royalty rates; the fee and end date of the German pandemic-preparedness contract (an initial term of five years in BioNTech's release; contracts to 2029 in the ministry's release; I take the cautious reading that the income ends after 2027); the autogene cevumeran royalty; any guidance beyond 2026; US doses by maker; patient counts by line from a named epidemiology source (the line counts are my estimates from incidence). Against the quick model of 9 Dec 2026 (four lines, no costs; model value $25,433M): that model converted the cash at 1.1355 ($18,354M against $17,177.6M here after the rate and the $205M voucher; $3.71 a share of the difference is the rate); it gave pumitamig one line of $8,000M at 22% margin and 45% approval with $1,200M of cost and a 2029 launch (here four lines totalling $5.25B, 27% margin, odds of 25-40%, launches 2030.5-2033.0 timed on survival after the ivonescimab letter, $670M of BioNTech's cost); the COVID-19 line ran from $2,800M to a settled $2,200M at 28% margin to 2033 (here $1,650M at 23% to 2032, because the 2026 cuts in Germany, England and the EU and Pfizer's 2027 warning are not yet in a full year and the margin of the latest four quarters is about 20%); gotistobart $1,500M at 55% from 2028.5 (here $500M at 42% from 2029.0, at a 30% margin, after the drifting hazard ratio and the safety reports); trastuzumab pamirtecan $1,200M at 50% from 2028 (here $250M in endometrial cancer only at 40% from 2029.5, on the Phase 3, because the breast result was called limited); and $1,333M for the Bristol Myers Squibb payments in three equal amounts (here $1,234M in two payments with the probability that the agreement runs). The main difference is the cost estimate, which the quick model did not have. Control and people: AT Impf GmbH owns 40.3% (its sole member has de facto control); the founders' vehicle (16.0%) filed a Form 144 on 7 Dec 2026, a notice that it may sell up to 4.0M ADSs (about $392M) under a trading plan adopted on 10 Aug 2026; it sold 781,709 ADSs in September and October 2026. The co-founder chief executive and chief medical officer left the Management Board on 30 Nov 2026; the chief operating officer is interim chief executive until the new chief executive starts by 1 Feb 2027; a new President, Chief Research and Development Officer and Chief Medical Officer joins on 1 Mar 2027. The planned transaction with the co-founders' new company (Arife SE) was dropped by mutual agreement on 11 Dec 2026. No takeover approach was found. Second check, 15 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a reviewer in Fable decided between their proposals. Changes: the first-line lung peak for pumitamig cut from $3,500M to $1,900M, because the 125,000 US patients taken from the Summit record were rebuilt from incidence at about 55,000 (range 50,000 to 60,000) and the patients outside the US and China at about 130,000 in place of 170,000, and its approval odds from 45% to 38% (next catalyst 55% to 50%), because Lung-02 is open-label (confirmed at the registry), progression-free survival is its only Phase 3 primary endpoint and the FDA's letter on ivonescimab asked for a significant survival gain; gotistobart's peak cut from $800M to $500M, because the draft applied its second-line share to squamous cases at every stage, and its margin from 35% to 30%, because one sales force weighs more at that size; trastuzumab pamirtecan timed on its Phase 3, Fern-EC-01 (launch 2029.5 in place of 2028.5, exclusivity to 2041.5, base rate 48%, next catalyst the readout at 55%), because the filing guided for 2026 has not been made, with the filing catalyst's odds set at 35%; the yearly charge re-run on these inputs at $3,027M in place of $3,029M. The model value moves from $84.65 to $81.57 (-6.7%), after costs from $36.96 to $33.90 (-61.2%), in the stress test from $78.47 to $76.77 (-12.1%) and in the stress test after costs from $30.39 to $29.11 (-66.7%). Corrected: the founders' vehicle's notice of sale is now cited from the Form 144 itself (a notice, not a sale); four, not three, pivotal trials are sponsored by Bristol Myers Squibb, and its higher 2026 cost guidance is attributed to a call transcript; the endpoints of CRC-203 and Gastric-204 were read; pumitamig's lead is limited to the global registry trials found; the vaccine margin's second anchor now uses the same periods, because the 2025 Form 20-F books the profit share when the partner sells and only the cash comes later (about 20%, not 18.3%); the German preparedness contract is described from both releases; the filings do not say what the obligations to buy intangible assets are for; the cash schedule was rebuilt with the development charge falling after 2028 (about $4.7B at the end of 2031, not $4.2B); the source of the chief executive catalyst. The year the charge ends is set by the rule's five-year limit, not by anything about the company; the gap is still $2,981M a year in 2031 (about $7 a share of value after costs for each year more or less). The stress test leaves cash and other assets alone, and they are 88% of the model value, so it takes only $4.80 a share: $76.77, and $29.11 after costs. The lines fall from $2,507M to about $1,308M; three small lines cost more than they bring in that case (the later pumitamig trials by $0.33 a share, trastuzumab pamirtecan by $0.20, triple-negative breast cancer by $0.04); nothing is dropped now that trastuzumab pamirtecan is a Phase 3 line. Harsher cases that fit this company: Bristol Myers Squibb ends the agreement, $76.63; every unapproved line fails, $75.42 ($27.76 after costs). This record now counts about 55,000 US first-line patients where the tracker's Summit record counts 125,000; the Summit record was not part of this check. The review found that the gap to the price rests on the spending and not on an input error: with every approval certain the value is $92.59 ($44.93 after costs), and for the value after costs to equal the price the four pumitamig peaks would need about $67B a year together against $5.25B in the model (about $12.0B for the model value alone to equal the price). Not taken, with the values: German contract income to the end of 2029 ($2,935M a year, $35.35 after costs), because neither release gives BioNTech's fee or how much of the income is the contract, and a change that raises the value needs a source for the figure itself; the later pumitamig trials a year sooner ($81.70), low confidence and no source for the date; gotistobart's development at $60M ($81.67), no company figure; the small cell launch a quarter later ($81.53), inside the error of a date that depends on survival events; trastuzumab pamirtecan at 30% approval ($81.46), because its odds are now those of a Phase 3 and 40% is already under the 48% base; the lung peak at 2,200 ($81.86), because the rebuilt count supports 1,900; half the guided savings as the cost base ($2,888M a year, $36.09 after costs), because the rule holds the cost base flat or growing. New since the draft: nothing filed after 14 Dec 2026 was found; Pfizer's 2027 guidance of 15 Dec 2026 names further COVID-19 headwinds and gives no product figure (already in the record). Re-opened at the primary sources on 15 Dec 2026 and confirmed: the ECB rates (1.0754 on 14 Dec 2026, 1.1355 on 30 Sep 2026); the cash, securities, loans, share counts and buyback use in the third-quarter report; Bristol Myers Squibb's $2.0B of anniversary payments through 2028 and the first $500M paid in the third quarter of 2026; the registry entries of ROSETTA Lung-02, Fern-EC-01, CRC-203 and Gastric-204; the Form 144; the German health ministry's release. Not re-checked: buybacks after 30 Sep 2026 (the company's site refuses automated reading; not worked around); the currency in which the cash is held (the quarterly report does not say); the split by year of the $1.5B still due from Bristol Myers Squibb (two payments of $750M assumed); BioNTech's fee under the German preparedness contract and whether it continues after the site exits; what the EUR 557.4M of obligations to buy intangible assets are for, and the royalty rates and milestones owed to OncoC4 and DualityBio; a named count of first-line lung cancer patients or second-line squamous patients (both counts are estimates built from shares); the registry entries of the four other pumitamig pivotal trials (read by one checker only) and the 6-K on the voucher (read by both checkers, not by the reviewer); the 3 Dec 2026 interim review of gotistobart (secondary reports only; no 6-K); the 6-K said to record the 2024 partial hold on gotistobart (not opened; the citation is unchanged); the FDA's letter on ivonescimab (read in trade press only, not in the company's own release); Pfizer's fourth quarter of 2026 and any vaccine figure for 2027 (none published)."
+  "researchNotes": "Researched on the owner's request on 15 Dec 2026 from four fact files compiled that day (finances; drugs, trials and patents; the COVID-19 vaccine business; the market for the cancer drugs, deals and analysts) from SEC filings of BioNTech, Pfizer and Bristol-Myers Squibb, company releases, ClinicalTrials.gov, the CDC, European and UK health bodies and trade press; trade press, aggregators and search summaries are secondary and are marked so. BioNTech reports in euros under IFRS; every euro figure is converted at the ECB reference rate of 14 Dec 2026, USD 1.0754 per euro, balance-sheet items and yearly flows alike (ECB data series EXR.D.USD.EUR.SP00.A; the ECB data service returned an error on 15 Dec 2026, and the ECB's 90-day reference-rate file gives the same series: 1.0754 on 14 Dec 2026, 1.1355 on 30 Sep 2026); amounts fixed in dollars (the Bristol Myers Squibb payments, the voucher, the buyback) stay in dollars. Profile commercial_stage (10.5% discount rate): BioNTech sells a product and reports a loss (net loss EUR 1,168.2M in the first nine months of 2026). Model check (engine run on these inputs, valuation date 2026.9, discount rate 10.5%, tax 21%): COVID-19 vaccine $1,676.5M (66.9% of the positive lines; $6.71 a share), pumitamig in first-line non-small cell lung cancer $315.8M (12.6%; $1.26), pumitamig in small cell lung cancer $299.6M (12.0%; $1.20), gotistobart $134.7M (5.4%; $0.54), pumitamig's later trials $42.9M (1.7%; $0.17), pumitamig in triple-negative breast cancer $33.7M (1.3%; $0.13), trastuzumab pamirtecan $3.5M (0.1%; $0.01); drugs $2,506.7M (pumitamig together $691.9M); plus cash $17,177.6M less debt $180.9M plus other assets $885.8M = equity $20,389.2M; $81.57 per diluted share (-6.7% against $87.38). Every approval certain: $92.59. After costs $33.90 (-61.2%): the spending has a present value of $11,915M ($3,027M a year for 5.0 years), and no share sale is needed. Stress test $76.77 (-12.1%); stress test after costs $29.11 (-66.7%). No line is negative, and every line is positive with approval certain. What the market pays for: market value $21,664M plus debt $180.9M less cash $17,177.6M = $4,667M for everything that is not net cash. The model gives the COVID-19 vaccine $1,676.5M, the Bristol Myers Squibb payments $1,234.0M, the other items -$348.2M and the cancer pipeline $830.2M: $3,392.5M in all, so the model value sits $1,275M below the market value (6.7% a share) before costs. Against that stands $11,915M of spending the lines do not carry. Sensitivities (each run on a copy of the record): the combined peak sales of the four pumitamig lines (my $5.25B) at which the model value equals the price are about $12.0B (all four scaled by 2.28), and at which the value after costs equals the price about $67.3B (x12.82); the mean analyst target of $111.63 needs about $40.1B (x7.64). Ten points more or less on every pumitamig approval: $82.97 / $80.16; every pumitamig launch a year later: $80.98; eight points more or less of pumitamig margin: $82.91 / $80.23; pumitamig exclusivity two years shorter: $81.03. Every pumitamig line certain: $90.74 (after costs $43.08); every pumitamig line failing: $76.72 (after costs $29.06). Pumitamig peaks halved: $79.30; scaled to the highest published figure, $5.2B for all uses (Visible Alpha, Bristol Myers Squibb's analysts; secondary): $81.52 ($4.5B: $80.92). COVID-19 settled sales 30% higher / lower: $83.29 / $79.84; ending three years earlier: $79.62; low case $1.07B: $79.55; high case $2.5B: $84.52; margin 19% / 27%: $80.37 / $82.77. Gotistobart certain / failing: $82.76 / $80.70. Each line removed (its sales, cost and milestones taken out): trastuzumab pamirtecan $81.55, triple-negative breast $81.43, later pumitamig trials $81.39, gotistobart $81.03, small cell lung $80.37, first-line lung $80.30, the COVID-19 vaccine $74.86. Discount rate 9%: $82.83 (after costs $33.64); 12%: $80.50 (after costs $34.27). Euro 5% higher / lower (cash, debt, euro items in other assets and the spending scaled together): $84.89 / $78.24. At the 30 Sep 2026 rate of 1.1355 used by the quick model the value is $85.28, $3.71 a share more. Yearly spending 20% higher / lower: after costs $24.37 / $43.44; with the guided site savings phased in: $40.00; without share-based pay: $35.38. Each $1B of pumitamig milestones earned: about +$0.58 a share. One point of tax: -$0.17 a share; the Bristol Myers Squibb payments taxed at 21%: $80.53. Lines and what is left out. Twelve lines are allowed; seven are used. No line, because the value after its cost is small (each tested as a temporary line): elfetabart drozuntecan (BNT324, B7-H3 conjugate from DualityBio; Phase 3 against docetaxel and prednisone in prostate cancer since April 2026, 736 patients, primary completion February 2031; Phase 1/2 single-arm data only): at my peak of $700M, 30% margin, 30% approval, $120M of cost and launch 2032.5 it would add $63M ($0.25 a share). BNT113 (HPV16 mRNA vaccine with pembrolizumab in head and neck cancer) missed progression-free survival on 13 Oct 2026 and continues to its survival endpoint (primary completion April 2029): at 8% approval and a $400M peak it adds $5M ($0.02). Autogene cevumeran moves to royalties from 1 Jan 2027 at a rate not disclosed; the colorectal trial was stopped on 28 Aug 2026 after an imbalance in survival and the urothelial trial was dropped; only IMcode003 in adjuvant pancreatic cancer remains (260 patients, enrolment complete, primary completion August 2030). At an assumed 8% royalty on $1.0B of peak sales, 15% approval and launch 2032.5 it would add $28M ($0.11). Trastuzumab pamirtecan in breast cancer (DYNASTY-Breast02: a modest progression-free gain, more lung inflammation, benefit called limited by the companies; China rights belong to DualityBio): no value. Programmes stopped in 2025-2026 (BNT111, BNT167, IMcode004, the colorectal autogene trial, written-down early candidates) get no value. Earlier drugs (BNT325, BNT326, BNT329, BNT3212, BNT314, BNT317, BNT211, BNT116, infectious-disease vaccines) are Phase 1/2 without randomised data: no lines; their cost sits in the spending. Dated events of drugs without a line are in the catalysts with no asset attached. How double counting is avoided. Patients: Lung-202's PD-L1-high patients are inside the first-line lung line's patient count; the stage III, colorectal and gastric uses are separate pools; gotistobart treats second-line squamous patients, who are not in any pumitamig line (ROSETTA Lung-107, the second-line pumitamig trial, has no line). Payments: the $1.5B upfront and the $500M anniversary payment are in the cash; the $1.5B still due is in other assets; the out-licensing revenue recognised from those payments (EUR 613.0M in 2025 and in 2026) and the EUR 70.0M milestone are left out of the revenue in the cost estimate; only $500M of the $7.6B of milestones is counted, inside two pumitamig lines. Costs: each line carries only BioNTech's share of its own pivotal trials; licensor milestones are in the margins where a line takes them (gotistobart); the obligations to buy intangible assets are carried once, in the cost estimate, and the filings do not say which partners they concern; the restructuring, disputes and onerous-contract provisions are counted once in other assets because the cost base excludes restructuring and legal items; the contingent consideration is counted once in other assets. Risk: the probability of failure is in each line's odds only; the peaks are what the drug sells if approved. The four pumitamig lines rest on one molecule and one class, so their odds are not independent: a safety or survival problem in one trial would lower all four. Every pumitamig line failing gives $76.72 ($29.06 after costs); every one succeeding $90.74 ($43.08). Where the files disagree or leave a gap: the shared brief said guidance was cut from EUR 2.0-2.3B to 1.7-1.9B; the filings show a cut to 1.6-1.9B in August and a narrowing up to 1.7-1.9B in November. The docetaxel arm's grade 3 figure printed as 48.8% in one release is 20 of 42 = 47.6%. The releases call all seven pumitamig trials combinations with chemotherapy; the registry lists Lung-201 and Lung-202 as pumitamig alone (followed here). Breast-01 is described as a combination with sacituzumab govitecan in the release and with chemotherapy in the registry (pending amendment). The company deck put the small cell readout in 2028; the registry says April 2029 (followed). The 3 Dec 2026 gotistobart interim review is reported only by secondary sources (one fact file found it, the other did not); no 6-K was filed for it and OncoC4's news page does not show it (unverified). CureVac's share count differs between the 20-F (12,075,629) and the AGM deck (12,027,587); the difference matches tax withholding. BNT113's Fast Track is dated December 2025 by two documents and January 2026 by one. Not found: the split of the remaining $1.5B by year; China economics of pumitamig; DualityBio and OncoC4 royalty rates; the fee and end date of the German pandemic-preparedness contract (an initial term of five years in BioNTech's release; contracts to 2029 in the ministry's release; I take the cautious reading that the income ends after 2027); the autogene cevumeran royalty; any guidance beyond 2026; US doses by maker; patient counts by line from a named epidemiology source (the line counts are my estimates from incidence). Against the quick model of 9 Dec 2026 (four lines, no costs; model value $25,433M): that model converted the cash at 1.1355 ($18,354M against $17,177.6M here after the rate and the $205M voucher; $3.71 a share of the difference is the rate); it gave pumitamig one line of $8,000M at 22% margin and 45% approval with $1,200M of cost and a 2029 launch (here four lines totalling $5.25B, 27% margin, odds of 25-40%, launches 2030.5-2033.0 timed on survival after the ivonescimab letter, $670M of BioNTech's cost); the COVID-19 line ran from $2,800M to a settled $2,200M at 28% margin to 2033 (here $1,650M at 23% to 2032, because the 2026 cuts in Germany, England and the EU and Pfizer's 2027 warning are not yet in a full year and the margin of the latest four quarters is about 20%); gotistobart $1,500M at 55% from 2028.5 (here $500M at 42% from 2029.0, at a 30% margin, after the drifting hazard ratio and the safety reports); trastuzumab pamirtecan $1,200M at 50% from 2028 (here $250M in endometrial cancer only at 40% from 2029.5, on the Phase 3, because the breast result was called limited); and $1,333M for the Bristol Myers Squibb payments in three equal amounts (here $1,234M in two payments with the probability that the agreement runs). The main difference is the cost estimate, which the quick model did not have. Control and people: AT Impf GmbH owns 40.3% (its sole member has de facto control); the founders' vehicle (16.0%) filed a Form 144 on 7 Dec 2026, a notice that it may sell up to 4.0M ADSs (about $392M) under a trading plan adopted on 10 Aug 2026; it sold 781,709 ADSs in September and October 2026. The co-founder chief executive and chief medical officer left the Management Board on 30 Nov 2026; the chief operating officer is interim chief executive until the new chief executive starts by 1 Feb 2027; a new President, Chief Research and Development Officer and Chief Medical Officer joins on 1 Mar 2027. The planned transaction with the co-founders' new company (Arife SE) was dropped by mutual agreement on 11 Dec 2026. No takeover approach was found. Second check, 15 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a reviewer in Fable decided between their proposals. Changes: the first-line lung peak for pumitamig cut from $3,500M to $1,900M, because the 125,000 US patients taken from the Summit record were rebuilt from incidence at about 55,000 (range 50,000 to 60,000) and the patients outside the US and China at about 130,000 in place of 170,000, and its approval odds from 45% to 38% (next catalyst 55% to 50%), because Lung-02 is open-label (confirmed at the registry), progression-free survival is its only Phase 3 primary endpoint and the FDA's letter on ivonescimab asked for a significant survival gain; gotistobart's peak cut from $800M to $500M, because the draft applied its second-line share to squamous cases at every stage, and its margin from 35% to 30%, because one sales force weighs more at that size; trastuzumab pamirtecan timed on its Phase 3, Fern-EC-01 (launch 2029.5 in place of 2028.5, exclusivity to 2041.5, base rate 48%, next catalyst the readout at 55%), because the filing guided for 2026 has not been made, with the filing catalyst's odds set at 35%; the yearly charge re-run on these inputs at $3,027M in place of $3,029M. The model value moves from $84.65 to $81.57 (-6.7%), after costs from $36.96 to $33.90 (-61.2%), in the stress test from $78.47 to $76.77 (-12.1%) and in the stress test after costs from $30.39 to $29.11 (-66.7%). Corrected: the founders' vehicle's notice of sale is now cited from the Form 144 itself (a notice, not a sale); four, not three, pivotal trials are sponsored by Bristol Myers Squibb, and its higher 2026 cost guidance is attributed to a call transcript; the endpoints of CRC-203 and Gastric-204 were read; pumitamig's lead is limited to the global registry trials found; the vaccine margin's second anchor now uses the same periods, because the 2025 Form 20-F books the profit share when the partner sells and only the cash comes later (about 20%, not 18.3%); the German preparedness contract is described from both releases; the filings do not say what the obligations to buy intangible assets are for; the cash schedule was rebuilt with the development charge falling after 2028 (about $4.7B at the end of 2031, not $4.2B); the source of the chief executive catalyst. The year the charge ends is set by the rule's five-year limit, not by anything about the company; the gap is still $2,981M a year in 2031 (about $7 a share of value after costs for each year more or less). The stress test leaves cash and other assets alone, and they are 88% of the model value, so it takes only $4.80 a share: $76.77, and $29.11 after costs. The lines fall from $2,507M to about $1,308M; three small lines cost more than they bring in that case (the later pumitamig trials by $0.33 a share, trastuzumab pamirtecan by $0.20, triple-negative breast cancer by $0.04); nothing is dropped now that trastuzumab pamirtecan is a Phase 3 line. Harsher cases that fit this company: Bristol Myers Squibb ends the agreement, $76.63; every unapproved line fails, $75.42 ($27.76 after costs). This record now counts about 55,000 US first-line patients where the tracker's Summit record counts 125,000; the Summit record was not part of this check. The review found that the gap to the price rests on the spending and not on an input error: with every approval certain the value is $92.59 ($44.93 after costs), and for the value after costs to equal the price the four pumitamig peaks would need about $67B a year together against $5.25B in the model (about $12.0B for the model value alone to equal the price). Not taken, with the values: German contract income to the end of 2029 ($2,935M a year, $35.35 after costs), because neither release gives BioNTech's fee or how much of the income is the contract, and a change that raises the value needs a source for the figure itself; the later pumitamig trials a year sooner ($81.70), low confidence and no source for the date; gotistobart's development at $60M ($81.67), no company figure; the small cell launch a quarter later ($81.53), inside the error of a date that depends on survival events; trastuzumab pamirtecan at 30% approval ($81.46), because its odds are now those of a Phase 3 and 40% is already under the 48% base; the lung peak at 2,200 ($81.86), because the rebuilt count supports 1,900; half the guided savings as the cost base ($2,888M a year, $36.09 after costs), because the rule holds the cost base flat or growing. New since the draft: nothing filed after 14 Dec 2026 was found; Pfizer's 2027 guidance of 15 Dec 2026 names further COVID-19 headwinds and gives no product figure (already in the record). Re-opened at the primary sources on 15 Dec 2026 and confirmed: the ECB rates (1.0754 on 14 Dec 2026, 1.1355 on 30 Sep 2026); the cash, securities, loans, share counts and buyback use in the third-quarter report; Bristol Myers Squibb's $2.0B of anniversary payments through 2028 and the first $500M paid in the third quarter of 2026; the registry entries of ROSETTA Lung-02, Fern-EC-01, CRC-203 and Gastric-204; the Form 144; the German health ministry's release. Not re-checked: buybacks after 30 Sep 2026 (the company's site refuses automated reading; not worked around); the currency in which the cash is held (the quarterly report does not say); the split by year of the $1.5B still due from Bristol Myers Squibb (two payments of $750M assumed); BioNTech's fee under the German preparedness contract and whether it continues after the site exits; what the EUR 557.4M of obligations to buy intangible assets are for, and the royalty rates and milestones owed to OncoC4 and DualityBio; a named count of first-line lung cancer patients or second-line squamous patients (both counts are estimates built from shares); the registry entries of the four other pumitamig pivotal trials (read by one checker only) and the 6-K on the voucher (read by both checkers, not by the reviewer); the 3 Dec 2026 interim review of gotistobart (secondary reports only; no 6-K); the 6-K said to record the 2024 partial hold on gotistobart (not opened; the citation is unchanged); the FDA's letter on ivonescimab (read in trade press only, not in the company's own release); Pfizer's fourth quarter of 2026 and any vaccine figure for 2027 (none published). 2026-12-18 (daily update): the new chief executive, Guido Oelkers, starts on 11 Jan 2027, earlier than the 1 Feb deadline given before (6-K, 17 Dec 2026); the catalyst was moved. No input changed."
  },
  {
   "rank": null,
@@ -53638,9 +53619,9 @@ window.BT.companies = [
    "Neurology"
   ],
   "market": {
-   "price": 0.35,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 78,
+   "price": 0.379,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 84,
    "sharesBasicM": 221.72,
    "sharesDilutedM": 221.72,
    "sharesNote": "Basic: 215,720,392 common shares at 30 Oct 2026 (Q3 10-Q cover) plus 6,000,000 pre-funded warrants (exercise price $0.00001, from the June 2025 offering) = 221,720,392. The pre-funded warrants are counted in basic, as the 10-Q's weighted share count does. The 10-Q text says 6,000,000 remain outstanding at 30 Sep 2026; the SEC's tagged data shows 3,090,190 warrants at $0.00001, which equals the count of over-allotment common warrants and looks mis-tagged, so the text is used. A cross-check by the second check supports 6.0M: the second quarter's weighted share count (151.16M), less the opening count (111.32M) and the May offering weighted for 57 of 91 days (32.4M), leaves 7.4M for the pre-funded warrants and the weighted part of 4.58M other new shares, which fits 6.0M and not 3.09M; 6.0M is also the more cautious count (at 3.09M the value would be $1.38 a share). The cover count ties to the quarter's movements (167,726,537 at 30 Jun 2026 plus 46,011,900 warrant shares, 1,924,835 at-the-market shares and 57,120 option shares), so nothing was issued between 30 Sep and 30 Oct 2026. Shares sold on the at-the-market programme after 30 Oct 2026: none found; they would first appear in the 2026 10-K. All 53,090,190 common warrants at $2.50 were exercised (51,287,000) or expired on 12 Sep 2026. No restricted or performance stock units are disclosed. Options for new employees were announced on 4 Nov 2026 (company release; the count was not read); they are not in the 30 Sep count and are out of the money at $0.933. Diluted = basic: 18,527,258 options at a weighted average exercise price of $2.20 (exercisable 9,978,389 at $1.83, many repriced to $1.92 in May 2025) are all out of the money at $0.933 as far as the 10-Q shows (it gives no price-range table, so a small number of old options below $0.933 cannot be ruled out). At the mean analyst target of $11.75 the treasury method adds 18.527 x (1 - 2.20/11.75) = 15.06M, a diluted count of 236.78M. Market value $0.933 x 221.72M = $206.9M ($201.3M on the 215.72M common shares alone).",
@@ -54624,9 +54605,9 @@ window.BT.companies = [
    "Viral gene therapy"
   ],
   "market": {
-   "price": 2.34,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 184,
+   "price": 2.66,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 209,
    "sharesBasicM": 78.446,
    "sharesDilutedM": 80.8,
    "sharesNote": "Basic = 78,445,937 common shares (10-Q cover, as of 2026-11-05; identical to shares outstanding at 2026-09-30, so no ATM sales after quarter end through that date). No pre-funded warrants appear in the 10-Q warrant table. Diluted adds about 2.2M net shares by the treasury method at $5.72: exercisable options 4.88M at $3.63 give about 1.8M; unvested options 4.18M at weighted average $7.00 give about 0.4M (estimate; strike distribution not disclosed); NC Ohio Trust warrants 162,740 at $1.46 give about 0.12M. Excluded: Series B warrants 3.67M at $6.81 (out of the money, expire Sept 2027); conditional Series B warrants 3.67M at $6.81 in four tranches tied to 10-day average prices of $12.47 to $14.68; lender warrants 254,642 at $5.89; 272,247 unvested performance stock units. Cash excludes any proceeds from the new $50M Jefferies ATM (filed 2026-11-12); stockanalysis.com still shows 78.45M shares on 2026-11-27, so no sales are visible, but sales after 2026-11-05 are unverified.",
@@ -55195,8 +55176,8 @@ window.BT.companies = [
    "Radiopharmaceuticals"
   ],
   "market": {
-   "price": 0.7364,
-   "priceDate": "2026-12-16",
+   "price": 0.74,
+   "priceDate": "2026-12-18",
    "marketCapUSDm": 89,
    "sharesBasicM": 120.76,
    "sharesDilutedM": 120.76,
@@ -55975,9 +55956,9 @@ window.BT.companies = [
    "Autoimmune disease"
   ],
   "market": {
-   "price": 8.95,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 581,
+   "price": 8.88,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 576,
    "sharesBasicM": 64.921,
    "sharesDilutedM": 69.4,
    "sharesNote": "Basic = 64,920,924 common shares (10-Q cover, as of 4 Nov 2026); price x basic shares = 10.07 x 64.921 = $653.8M. Convertible preferred: 161,094 shares at 30 Sep 2026 (10-Q balance sheet; 555,935 at 31 Dec 2025, converted to common during 2026), each convertible into 10 common shares (holder cap 9.99% to 19.99%) = 1.611M common-equivalent shares, counted as shares. Pre-funded warrants: none outstanding (315,748 exercised in 2025; none in the 10-Q equity statements or share count). Options: 13.81M at $15.13 at 31 Dec 2025 with aggregate intrinsic value $10.27M (10-K note), about 17.3M at $14.51 at 18 Feb 2026 (10-K risk factor; the 2026 grants of about 3.5M are priced near $12 and are out of the money). The 10-Q has no table by strike, so the in-the-money count is an estimate: about 3.0M options at an average strike near $6 (consistent with the $10.27M intrinsic value at a year-end price of about $9.4) give 3.0 x (1 - 6/10.07) = 1.2M net shares at $10.07. RSUs: 1.645M unvested at 31 Dec 2025, about 2.0M at Feb 2026; 1.7M added in full. Diluted = 64.921 + 1.611 + 1.2 + 1.7 = 69.4M. No financing since quarter end; the $200M TD Cowen ATM (April 2026) had no sales through 30 Sep 2026. Cash: cash $88.26M + short-term investments $201.31M + long-term investments $21.90M = $311.5M (10-Q balance sheet); the company's $313.8M also includes $2.3M of interest receivable.",
@@ -56708,9 +56689,9 @@ window.BT.companies = [
    "Immuno-oncology"
   ],
   "market": {
-   "price": 2.05,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 194,
+   "price": 1.97,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 187,
    "sharesBasicM": 94.77,
    "sharesDilutedM": 96.77,
    "sharesNote": "Ordinary shares traded directly on Nasdaq, not American depositary shares, so no ratio applies. There is no 10-Q cover: the latest company-stated count is 94,727,926 shares at 30 Jul 2026 (proxy statement of 3 Aug 2026); 94,724,146 at 30 Jun 2026 (interim balance sheet). The Q3 2026 release gives only the quarter's weighted average, 94,768,232, which is above the 30 Jul count, so some shares (option exercises, vested units or at-the-market sales, not disclosed) were issued in August or September and the 30 Sep count is at least about 94.77M. I use 94.77M as the basic count (cautious reading: the higher figure); $2.25 x 94.77M = $213.2M. No warrants, pre-funded warrants, convertible instruments or performance awards are disclosed. Diluted adds 897,470 restricted share units in full (30 Jul 2026, proxy) and options by the treasury method: the interim statements give an intrinsic value of $2,324 thousand for the 7,682,209 options outstanding at 30 Jun 2026 (weighted exercise price $4.02), which at $2.25 is at least 1.03M net shares and about 1.18M if about 3M options are in the money (my illustration; the filings give no table by exercise price); the 29 Jul 2026 grants at $2.26 add nothing at $2.25. I take 1.10M. Diluted = 94.77 + 0.90 + 1.10 = about 96.77M. Some units counted here may have vested into the basic count since 30 Jul, which would overstate the diluted count by up to about 0.1M. At the mean analyst target of $4.80 more options are in the money (8,354,584 outstanding at 30 Jul 2026, most of the older ones priced above $4); my rough estimate is about 3.0M net option shares, a diluted count of about 98.7M. The count at 30 Sep 2026 and any at-the-market sales in the third quarter are not disclosed; cash fell $7.8M in that quarter, a little less than the costs imply, so sales of up to about 0.7M shares late in the quarter cannot be ruled out (under 1% of the count; the cash would be in the balance). Nothing has been filed since 9 Nov 2026.",
@@ -57665,9 +57646,9 @@ window.BT.companies = [
    "Dermatology"
   ],
   "market": {
-   "price": 28.1,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2461,
+   "price": 28.29,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2477,
    "sharesBasicM": 87.57,
    "sharesDilutedM": 89.55,
    "sharesNote": "Basic: 78,545,051 shares at 28 Oct 2026 (10-Q cover) and about 78,561,886 at 31 Oct 2026 (Form S-3ASR), plus 58,815 from the chief financial officer's option exercise on 24 Nov 2026 (Form 4) = about 78.62M; $31.41 x 78.62M = $2,469M. No warrants, pre-funded warrants, restricted or performance stock units are outstanding (10-Q notes). Diluted adds options by the treasury method: 11,575,649 options at a weighted average exercise price of $27.98 at 30 Sep 2026. Using that one average understates dilution, because it nets options above the share price against those below it (it gives 1.26M net shares). The 10-Q's intrinsic value of $69.7M at the $32.41 quarter-end price implies 1.86M to 2.22M net shares at $31.41; I take about 2.0M after removing the options exercised since. Diluted = 78.62 + 2.0 = about 80.6M. Not counted: about 1.67M shares if the $52.5M Kolltan approval payment is made in stock at $31.41 (it is charged as a cost of the urticaria drug instead), and 3.5M shares still available for grant. The exact count cannot be computed because the company does not give options by exercise price. Daily update 11 Dec 2026: plus 8,950,000 shares sold at $28.00 in the underwritten offering priced 9 Dec 2026 (8-K and release of 10 Dec 2026; closing expected on or about 11 Dec 2026, not yet confirmed; no underwriters' option or pre-funded warrants are mentioned in either document), added to both counts: basic 78.62 + 8.95 = 87.57M, diluted 80.6 + 8.95 = 89.55M (the 2.0M option gap kept). Cash = $650.3M at 30 Sep 2026 plus $235.3M expected net proceeds (8-K) = $885.6M.",
@@ -58674,9 +58655,9 @@ window.BT.companies = [
    "Relapsed or refractory Waldenstrom macroglobulinaemia after a BTK inhibitor"
   ],
   "market": {
-   "price": 0.6335,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 11,
+   "price": 0.4976,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 9,
    "sharesBasicM": 17.5,
    "sharesDilutedM": 17.5,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -58690,7 +58671,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 4.7,
-   "week52Low": 0.61
+   "week52Low": 0.4976
   },
   "valuation": {
    "discountRatePct": 12,
@@ -58839,9 +58820,9 @@ window.BT.companies = [
    "Second-line biliary tract cancer"
   ],
   "market": {
-   "price": 0.7529,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 136,
+   "price": 0.78,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 140,
    "sharesBasicM": 180.09,
    "sharesDilutedM": 186.8,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -59152,9 +59133,9 @@ window.BT.companies = [
    "Platinum-resistant ovarian cancer and other CLDN6-positive tumours"
   ],
   "market": {
-   "price": 0.1464,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 13,
+   "price": 0.1485,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 14,
    "sharesBasicM": 91.88,
    "sharesDilutedM": 95.18,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -59168,7 +59149,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 3.62,
-   "week52Low": 0.1268
+   "week52Low": 0.127
   },
   "valuation": {
    "discountRatePct": 12,
@@ -59472,9 +59453,9 @@ window.BT.companies = [
    "Nephrology"
   ],
   "market": {
-   "price": 5.53,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 440,
+   "price": 5.56,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 442,
    "sharesBasicM": 79.538,
    "sharesDilutedM": 84.96,
    "sharesNote": "Basic: 79,537,626 common shares at 9 Nov 2026 (cover of the Q3 10-Q); no shares issued since were found. $5.69 x 79.538M = $452.6M. Diluted adds 503,980 common for the convertible preferred (Series E 89,623 x 5.5787 = 499,980, and Series C-3 2,000 x 2 = 4,000), 4,110,810 restricted and performance units in full (30 Sep 2026), and options by the treasury method: 4,521,821 at the end of 2025 at a weighted $4.46, less 781,000 exercised in 2026 = 3,740,821, of which 2,932,173 are bought back with the $16.7M of proceeds at $5.69, a net 808,648. Diluted = 79,537,626 + 503,980 + 808,648 + 4,110,810 = 84,961,064 (84.96M). The Q3 10-Q's own table lists only 2,035,000 options, which would give 84.59M; I take the higher count. The $150M of 4% notes due 2030 convert at about $13.47 (74.2515 shares per $1,000, 11.14M shares) and are counted as debt at principal; the company may settle conversions in cash. At the mean analyst target of $13.8 the options net 2,531,541 shares, so the diluted count is 86.68M, and 97.82M if the notes were also converted in shares (they would then leave the debt). Not counted: up to 3,000,000 shares registered for resale in case the REZZAYO approval payment to Melinta's former owners is made in stock (that payment is inside the debt figure), and the 14,583,333 shares for Heron, which are counted only in the version with the deal closed. No warrants or employee purchase plan were found.",
@@ -60330,9 +60311,9 @@ window.BT.companies = [
    "Autoimmune and B-cell cancers (allogeneic CAR-T)"
   ],
   "market": {
-   "price": 39.05,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 3788,
+   "price": 41.2,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 3996,
    "sharesBasicM": 97.0008,
    "sharesDilutedM": 99.5,
    "sharesNote": "Basic = 97,000,813 common shares on the 10-Q cover at 2026-10-30 (single class, no ADRs; 42.56 x 97.0008 = $4,128.4M). Finviz shows 96.86M, which is the 30 Sep accounting count (96,855,526). Diluted adds 1.98M unvested restricted common shares (10-Q: 1,976,199; weighted-average shares of 96.74M show they are excluded from the accounting count, and registered shares of 98.6M at 30 Sep exceed issued shares of 96.9M) and about 0.5M net shares from in-the-money options by the treasury method (6.65M options, weighted strike $56.07, so only the low-strike tranche counts; estimate, strike distribution not disclosed). No pre-funded warrants disclosed. The $600M convertible notes convert at $76.56 (7.84M shares), out of the money, so they are excluded from diluted shares and kept in debt. Cash is the 2026-09-30 figure ($192.0M cash + $2,080.5M current + $4.0M non-current marketable securities). No financing has closed since: no 8-K after 2 Nov 2026 and no 2026 ATM sales (10-Q). A $12.5M milestone cash payment to Sirius is due in Q4 2026 and is not deducted.",
@@ -61046,9 +61027,9 @@ window.BT.companies = [
    "Masked EpCAM ADC, metastatic colorectal cancer"
   ],
   "market": {
-   "price": 2.11,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 460,
+   "price": 2.2,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 480,
    "sharesBasicM": 218,
    "sharesDilutedM": 218,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -61344,9 +61325,9 @@ window.BT.companies = [
    "Pediatrics"
   ],
   "market": {
-   "price": 8.74,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 550,
+   "price": 8.58,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 539,
    "sharesBasicM": 62.878,
    "sharesDilutedM": 93.93,
    "sharesNote": "BASIS: everything is per American depositary share (ADS); 1 ADS = 5 ordinary shares (10-Q cover and Note 8). Price $10.09 is the Nasdaq ADS close on 2026-11-25 (Yahoo daily data). BASIC: 314,388,807 ordinary shares outstanding including treasury shares (10-Q cover, 2026-10-26; equals the 2026-09-30 share capital in Note 8) / 5 = 62.878M ADS. Price x basic = 10.09 x 62.878 = $634.4M. PRE-FUNDED WARRANTS (10-Q Note 16, 2026-09-30): 100,962,751 warrants exercisable into 142,647,271 ordinary shares = 28.529M ADS: PFW 2022 13,116,331 shares (remaining exercise price EUR 0.10 per share, 10-K), PFW1 32,267,060 shares and PFW2 55,579,360 warrants x 1.75 = 97,263,880 shares from the March/April 2025 PIPE (units at EUR 1.1136 of which EUR 1.1036 was pre-funded, so about EUR 0.01 remains; the 2025 exercise price is not stated in the 10-Q and is inferred). Cash on exercise would be about $3M at EUR 0.01 on the 2025 warrants (about $16M if the remaining price were the EUR 0.10 par value), so they are counted as shares; DBV counts them in its own weighted share count (433.5M for nine months) for the same reason. Market cap with them counted: 457.036M ordinary = 91.407M ADS x 10.09 = $922.3M. NO PRICED WARRANTS REMAIN: the ABSA and BS warrants of the March 2025 PIPE (34.09M new shares at par EUR 0.10 and 1.75-share BS warrants) were all exercised, the last proceeds ($94.7M) received on 2026-01-16 (10-Q Note 2); the 10-Q instrument table shows both at zero at 2026-09-30 against 15.6M and 35.3M warrants at 2025-12-31. OTHER INSTRUMENTS (10-Q Note 16): 15,029,103 stock options (weighted average strike EUR 4.64 at 2025-12-31; 2024 grants at about EUR 0.86 are in the money at EUR 1.77 per ordinary share = $10.09 / 5 / 1.14, later grants and older options are not; the in-the-money count of about 3.5M is an estimate), 9,952,395 RSUs (includes 5.8M special CEO performance RSUs tied to FDA milestones), 87,008 non-employee warrants (strikes EUR 37 to 70, out of the money) and 860,000 performance share units granted 2026-11-20 (8-K). DILUTED (ordinary shares): 314.389M basic + 142.647M pre-funded warrants + about 1.8M net from in-the-money options (3.5M x (1 - 0.86/1.77)) + 9.952M RSUs + 0.86M PSUs = about 469.65M = 93.93M ADS (all RSUs and PSUs counted although they vest on FDA milestones, so this is a ceiling). NOT COUNTED: about $100M of the $150M ATM prospectus supplement of 2026-07-27 is unsold; at $10.09 that is about 9.9M ADS, 16% of basic ADS.",
@@ -61359,7 +61340,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 36.78,
    "analystRatingSummary": "7 analysts (S&P Global via stockanalysis.com, page dated 2026-12-05, reopened): 5 Strong Buy, 1 Buy, 0 Hold, 1 Strong Sell; mean target $36.78, median $44.52, high $47.74, low $5.16. Recent targets: Cantor $48 (2026-11-30), H.C. Wainwright $46 (2026-12-02), Citizens JMP $47 (2026-10-29), Guggenheim $46 (2026-10-30), LifeSci $40 (2026-12-05); individual targets not reopened.",
-   "week52High": 26.185,
+   "week52High": 25.4,
    "week52Low": 7.46
   },
   "valuation": {
@@ -61814,9 +61795,9 @@ window.BT.companies = [
    "Uveal melanoma with unresectable liver metastases (liver-directed treatment)"
   ],
   "market": {
-   "price": 20.98,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 758,
+   "price": 20.88,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 754,
    "sharesBasicM": 36.13,
    "sharesDilutedM": 42.98,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -62085,18 +62066,18 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 31.95,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2556,
-   "sharesBasicM": 79.993,
-   "sharesDilutedM": 81.95,
-   "sharesNote": "Basic: 61,904,742 ordinary shares at 2 Nov 2026 (10-Q cover) plus the non-voting convertible preferred counted as shares, as the 10-Q allocates losses to them: 16,366 Series B into 16,366,000 and 1,722 Series C into 1,722,000 ordinary shares = 79,992,742, about 79.99M; $25.04 x 79.99M = $2,003.0M. There are no depositary shares: one traded share is one ordinary share. Shares issued after 2 Nov 2026 are not known: no filing since reports them, and sales under the at-the-market programme ($114.7M of capacity left at 30 Sep 2026) in the fourth quarter are not disclosed. The 250,725 unvested restricted shares of the Damora 2025 Plan are probably in the cover count (my inference). Diluted, an estimate, because the 10-Q gives no options by exercise price: 5,563,401 options at a weighted average of $24.23 would add 179,966 net shares by the treasury method at $25.04 if taken at that one average, but the 1,940,208 exercisable options average $21.00 and add 313,037, while the other 3,623,193 (implied average $25.96, my arithmetic) are out of the money; I take the larger, 313,037, because a single average nets options above the price against those below it. Restricted stock units 955,869 in full. The Paramora warrant of 31 Dec 2025 over 628,302 shares at $23.01 adds 50,937. The second Paramora warrant, for 1% of the fully diluted ordinary shares, falls due on the last business day of 2026 at the board's fair market value; it is a contractual obligation already carried as an $11.9M liability, so I count it: about 871,000 shares (1% of about 87.1M fully diluted), whose strike is not yet set, so instead of the treasury method I count its estimated fair value of about $15.9M (10-Q) at $25.04 = 634,984 share equivalents. The option agreement provides grants on 31 Dec 2025 and 31 Dec 2026 only (pro-rated if the research term ends earlier), so it does not repeat; if it did, each grant would cost holders about 1% of the company, about $16M or $0.19 a share a year. Total 79,992,742 + 313,037 + 955,869 + 50,937 + 634,984 = 81,947,569, about 81.95M (81.81M with the single option average; the model value would be $5.34 instead of $5.33). No performance units or pre-funded warrants are disclosed. At the mean analyst target of $46.78 all options are in the money: options add 2,681,770, warrants 319,240, the 2026 Paramora warrant about 405,000 (at an assumed strike of $25.04), units 955,869: about 84.36M. At the 8 Dec 2026 close of $26.28 options add about 0.39M and the warrant 0.08M: about 82.0M; I use 81.95M for the figures at that price, a difference under one cent a share.",
-   "cashUSDm": 528.4,
+   "price": 33.27,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2980,
+   "sharesBasicM": 89.576,
+   "sharesDilutedM": 91.533,
+   "sharesNote": "Basic: 61,904,742 ordinary shares at 2 Nov 2026 (10-Q cover) plus the non-voting convertible preferred counted as shares, as the 10-Q allocates losses to them: 16,366 Series B into 16,366,000 and 1,722 Series C into 1,722,000 ordinary shares = 79,992,742, about 79.99M; $25.04 x 79.99M = $2,003.0M. There are no depositary shares: one traded share is one ordinary share. Shares issued after 2 Nov 2026 are not known: no filing since reports them, and sales under the at-the-market programme ($114.7M of capacity left at 30 Sep 2026) in the fourth quarter are not disclosed. The 250,725 unvested restricted shares of the Damora 2025 Plan are probably in the cover count (my inference). Diluted, an estimate, because the 10-Q gives no options by exercise price: 5,563,401 options at a weighted average of $24.23 would add 179,966 net shares by the treasury method at $25.04 if taken at that one average, but the 1,940,208 exercisable options average $21.00 and add 313,037, while the other 3,623,193 (implied average $25.96, my arithmetic) are out of the money; I take the larger, 313,037, because a single average nets options above the price against those below it. Restricted stock units 955,869 in full. The Paramora warrant of 31 Dec 2025 over 628,302 shares at $23.01 adds 50,937. The second Paramora warrant, for 1% of the fully diluted ordinary shares, falls due on the last business day of 2026 at the board's fair market value; it is a contractual obligation already carried as an $11.9M liability, so I count it: about 871,000 shares (1% of about 87.1M fully diluted), whose strike is not yet set, so instead of the treasury method I count its estimated fair value of about $15.9M (10-Q) at $25.04 = 634,984 share equivalents. The option agreement provides grants on 31 Dec 2025 and 31 Dec 2026 only (pro-rated if the research term ends earlier), so it does not repeat; if it did, each grant would cost holders about 1% of the company, about $16M or $0.19 a share a year. Total 79,992,742 + 313,037 + 955,869 + 50,937 + 634,984 = 81,947,569, about 81.95M (81.81M with the single option average; the model value would be $5.34 instead of $5.33). No performance units or pre-funded warrants are disclosed. At the mean analyst target of $46.78 all options are in the money: options add 2,681,770, warrants 319,240, the 2026 Paramora warrant about 405,000 (at an assumed strike of $25.04), units 955,869: about 84.36M. At the 8 Dec 2026 close of $26.28 options add about 0.39M and the warrant 0.08M: about 82.0M; I use 81.95M for the figures at that price, a difference under one cent a share. Update 18 Dec 2026 (daily update): plus 9,583,334 ordinary shares at $30.00 (8,333,334 in the offering priced 16 Dec 2026 and the 1,250,000-share option exercised in full on 17 Dec; closing expected 18 Dec), added to both counts; no pre-funded warrants. Not counted: 577,825 shares the prospectus says were sold at the market after 30 Sep 2026, for which no proceeds are stated.",
+   "cashUSDm": 798.3,
    "cashDate": "2026-09-30",
    "debtUSDm": 2.5,
    "debtNote": "No borrowings, notes, convertible debt or royalty financing at 30 Sep 2026 (10-Q). Counted as debt: the $2.5M Paragon milestone owed on the first dosing of a human in a Phase 1 trial of a licensed product (licence of 3 Nov 2026; dosing began in CLARITY-101 in the third quarter); the 10-Q (Note 3) states the obligation but not whether it has been paid, so it is kept here either way. Not counted: the Paramora warrant obligation of $11.9M, which is settled in warrants and is in the diluted share count instead; operating lease liabilities of $1.1M (excluded by the tracker's definition); accounts payable and accruals. Owed in future and charged elsewhere: up to $18.0M of further Paragon milestones on DMR-001 (in its remaining development cost) and up to $20.5M on DMR-002 (in the yearly spending), and a royalty of low to mid single digits on sales (off the margin).",
    "quarterlyOpexUSDm": 36.9,
-   "runwayGuidance": "Q3 2026 10-Q and release (4 Nov 2026): cash, equivalents and marketable securities of $528.5M will fund operations into the second half of 2029. Earlier: into 2029 (November 2025, January and May 2026), into the second half of 2029 (August 2026); the 10-K said into Phase 3 development of DMR-001. No dollar guidance for costs; the 10-Qs say research and G&A will increase substantially. Operating cash use was $59.7M in the nine months to 30 Sep 2026 ($20.6M, $21.9M and $17.2M by quarter), after interest income of $11.3M; Q3 operating expenses were $36.9M (R&D $25.5M, of which $2.3M was the non-cash Paramora warrant charge, and G&A $11.4M), including $9.9M of stock compensation and warrant cost.",
+   "runwayGuidance": "8-K of 18 Dec 2026: with the offering, existing resources are expected to fund operations into 2030. Q3 2026 10-Q and release (4 Nov 2026): cash, equivalents and marketable securities of $528.5M will fund operations into the second half of 2029. Earlier: into 2029 (November 2025, January and May 2026), into the second half of 2029 (August 2026); the 10-K said into Phase 3 development of DMR-001. No dollar guidance for costs; the 10-Qs say research and G&A will increase substantially. Operating cash use was $59.7M in the nine months to 30 Sep 2026 ($20.6M, $21.9M and $17.2M by quarter), after interest income of $11.3M; Q3 operating expenses were $36.9M (R&D $25.5M, of which $2.3M was the non-cash Paramora warrant charge, and G&A $11.4M), including $9.9M of stock compensation and warrant cost.",
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 46.78,
    "analystRatingSummary": "10 analysts (S&P Global data on stockanalysis.com, updated 18 Nov 2026; secondary): 9 Strong Buy, 1 Buy; mean target $46.78, median $45, range $40 to $59. Latest named: Wedbush $40 (18 Nov 2026), H.C. Wainwright $45 and LifeSci Capital $45 (16 Nov), Guggenheim $59 from $60 (6 Nov), Leerink $51 (5 Nov). No published peak-sales estimate for DMR-001 was found; consensus revenue for 2027 and later is behind a paywall.",
@@ -62790,9 +62771,14 @@ window.BT.companies = [
     "name": "Damora 10-Q for Q3 2026, Note 3 Related party (Paramora warrant, Paragon milestones)",
     "date": "2026.11.04",
     "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/R12.htm"
+   },
+   {
+    "name": "Damora 8-K: offering of 9,583,334 shares, option exercised in full, about $269.9M net",
+    "date": "2026.12.18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526502133/d39569d8k.htm"
    }
   ],
-  "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances and corporate position; drugs, trials, regulatory path and patents; market, rivals and deals) compiled that day from SEC filings (the 10-K for 2025, the three 2026 10-Qs, 8-Ks and XBRL data), company releases, ClinicalTrials.gov, Incyte's, GSK's and Sobi's reports, FDA pages, PubMed and trade press, plus two searches of my own on the share of ET patients treated and on a comparable price (two ISPOR posters and a secondary price page, cited). Analyst figures, the Jefferies conference summary, Incyte's Q3 release copy and several rival data come from secondary pages and are marked so in the sources. The 4 Nov 2026 corporate presentation and the EHA 2026 poster could not be read (HTTP 403). This record replaces the quick first-pass row, which assumed $2.5B of peak sales, a 2032 launch, 10% odds, a 65% margin and $700M of remaining cost; none of those inputs is used.\n\nModel check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): DMR-001 -$89M (profits if approved worth $292M today x 12% = $35M, less 41% of a discounted development cost of $307M = $124M); plus cash $528.4M less debt $2.5M = equity $437M; $5.33 per diluted share (81.95M shares; -78.7% against $25.04). The only line is below zero, so it has no positive share of the total: the model value is cash, less the expected development cost of a drug whose odds and sales do not pay for its trials. After costs (present value of spending $567M over 8.35 years; $580M raise, counted as 108.9M new shares at the model value of $5.33 because it is below the share price) $2.36 (-90.6%); stress test $6.42 (-74.4%), the cash alone, because DMR-001 has not reached Phase 3 and is dropped with its negative value; stress test after costs $2.17 (-91.3%), which takes off the $124M of development the model sets against it. At the 8 Dec 2026 close of $26.28: model $5.33 (-79.7%), after costs $2.36 (-91.0%), stress test after costs $2.17.\n\nSensitivities, one input changed at a time (model value per share, then value after costs). Peak sales of DMR-001 at which the model value equals $25.04: about $18.9B; at which the value after costs equals it: about $25.3B; at $26.28, about $20.0B and $26.5B. The mean analyst target of $46.78 needs about $40.5B (on 84.36M shares, the count at that price). With approval certain the price needs about $2.5B ($3.3B after costs). The line is zero at about $1.42B. Peak $200M (half mine): $5.11 and $2.21; $500M: $5.43 and $2.43; $1.0B: $5.97 and $2.80; $1.2B: $6.18 and $2.96; $2.0B: $7.04 and $3.59. No published peak-sales estimate was found; the first pass's $2.5B (not evidence) would give $7.57 and $3.99. Approval certain: $6.23 and $2.99; trial fails (0%): $5.86 and $2.72, above the base because a failure ends the development spending. Approval 22% (10 points more): $4.89 and $2.06; 15%: $5.19 and $2.27; 2% (10 points less): $5.77 and $2.66. Higher odds lower the value, because the engine charges more of the development cost as they rise (41% at 12%, 62% at 22%) while the line's profits remain small; no probability of approval brings the model value near the price. Launch a year later (2034.25): $5.35 and $2.37; with exclusivity, the cost block and the raise moved by a year as well (raise $670M by the same rule), $5.36 and $2.44 (higher after costs, because the larger raise is counted at the model value, above the value after costs). Margin 53%: $5.40 and $2.41; 37%: $5.25 and $2.30. Royalty to Paragon at 2% instead of 4%: $5.35 and $2.37; at 8%: $5.29 and $2.33. Exclusivity two years shorter (2043): $5.28 and $2.33. Remaining development cost at the first draft's $380M: $5.53 and $2.50. Without stock compensation in the spending ($81M a year): after costs $3.04. With no raise: after costs -$1.59. With the single option average in the share count (81.81M): $5.34.\n\nChoices and why. One line for DMR-001, led by ET, with myelofibrosis in its peak ($57M of the $300M US figure) and in its cost (one Phase 3 of about 350 patients): the company has given no separate trial plan, timing or odds for myelofibrosis, and the one trial enrols both diseases. Each patient is counted once: ET and myelofibrosis are separate groups by diagnosis (the 17% of mutCALR ET patients who progress to myelofibrosis over years are counted only in ET at the peak). The risk that the drug fails, or that its Phase 3 loses to best available therapy, is in the 12%, not in the peak; the peak's 25% share is the expected share if it is approved, weighted by whether it shows an advantage over Incyte's antibody, which approval does not require. The Paragon milestones on DMR-001 are in its remaining cost ($18.0M) and the one owed on first dosing ($2.5M) in debt; the royalty is in the margin; the DMR-002 milestones are in the spending: each once. The 2026 Paramora warrant is in the share count at its estimated fair value and its expense is taken out of the research cost behind the spending. Stock compensation is counted as expensed, as the README asks. Cash excludes the $0.1M restricted for the lease.\n\nWhere the files disagree. The February 2026 offering: the 10-K says 14,473,685 shares including the 2,171,052 option shares and net $297.3M; the Q3 10-Q says 16,644,737 including them and net $295.5M after $20.8M of costs. 14,473,685 + 2,171,052 = 16,644,737, so the 10-K figure is the base deal; I use the later 10-Q. US patients: 42,000 on the company's site and 4 Nov release, about 45,000 in management's remarks at the Jefferies conference (secondary); I build from claims prevalence. Incyte's grade 3 or worse events in ET: Damora's 10-Q lists fatigue, headache, lipase and constipation, Incyte's own release neutropenia and lipase; I use Incyte's. The registry calls CLARITY-101 Phase 1, the company Phase 1/1b; the tracker stage is Phase 1. Other tracker records: Keros's record counts about 12,000 anaemic myelofibrosis patients on a JAK inhibitor in the US, the five large EU countries and Japan, at about $95,000 net for elritercept, an add-on; that is a different group (all mutations, anaemic, on a JAK inhibitor) and a different kind of drug, and does not conflict with my 6,000 US patients with mutCALR myelofibrosis at $130,000. Syndax's record mentions revumenib and SNDX-62122 in myelofibrosis without patient numbers; Agios's and Ionis's records give no ET or myelofibrosis figures.\n\nWhat is left of Galecto. GB3226 (oral ENL-YEATS and FLT3 inhibitor for AML, bought from Bridge Medicines in 2024) was deprioritised in March 2026, its trial withdrawn with no patients, and it was sold with \"certain of its other legacy assets\" to an unnamed buyer in the third quarter for $750,000 upfront (in cash) plus undisclosed milestones and royalties, which cannot be valued. GB2064 (lenumlostat, an oral selective LOXL2 inhibitor, on the tracker's New mechanisms list as a Phase 2 drug in myelofibrosis, NCT04679870, sponsor Galecto Biotech AB) gets no line: Galecto decided in October 2024 not to advance it; its Phase 2a MYLOX-1 in 18 myelofibrosis patients showed a one-grade fall in marrow fibrosis in 6 of 10 evaluable after six months but a 35% spleen reduction in only one patient, and 10 of 18 stopped for side effects or progression; the registry record has not been updated since April 2024 and shows a completion date of 30 Jun 2026; the company offered it for partnering in the 10-K and has not mentioned it since; whether it went in the legacy sale is not disclosed. Its patents run to 2036 and 2037. An anti-LOXL2 antibody, simtuzumab, failed in myelofibrosis. It has no value here and no catalyst. GB1211 (galectin-3 inhibitor) is in an investigator-led Phase 2 with pembrolizumab (NCT05913388, 12 patients, primary completion July 2027); whether Damora still owns it is not disclosed; no value. GB0139 (inhaled galectin-3, IPF) finished Phase 2b in 2023 and is not in current filings.\n\nDrugs not yet in people, with no line and their cost in the spending: DMR-002, an afucosylated (Fc-enhanced, so it also kills mutant cells through immune cells) long-acting antibody against mutant calreticulin under the same licence, with a first regulatory submission guided for Q4 2026; and DMR-003, a mutCALR x CD3 T-cell engager, still an unexercised Paragon option, with a submission guided for 2027. Rivals: Incyte's INCA041798 and Lilly's Calytrix antibody for DMR-002; Janssen's JNJ-88549968 (Phase 1 since December 2023) and probably Incyte's INCA035784 for DMR-003. The company's homepage shows a fourth programme in an image that could not be read.\n\nNot found, and it matters: any human data for DMR-001; patients dosed; the Phase 3 design and any FDA agreement; designations; the royalty tiers (the licence will be filed with the 2026 10-K); whether the $2.5M milestone is paid; shares issued after 2 Nov 2026 and fourth-quarter at-the-market sales; options by exercise price; any published peak-sales estimate or consensus revenue after 2026 (the first pass's $384M for 2032 could not be verified); the prices of Besremi and the JAK inhibitors from a primary source (the figures used are secondary); European and Japanese patient counts; a population CALR testing rate; the upfront part of Lilly's Calytrix deal; the buyer of the legacy assets and the owner of GB2064 and GB1211; 2026 headcount (seven employees at the end of 2025). Share-price moves: the 38% rise on 12 Feb 2026 came the day the February offering closed, with no other event found; the 27% rise on 23 Mar 2026, the moves in late December 2025 and the 13% fall on 23 Jan 2026 have no cause found.\n\nSecond check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, costs, finances and facts. Changes: remaining development cost of DMR-001 raised from $380M to $440M, because at the third-quarter rate the drug already costs about $59M a year against the $8M and $35M phased for the fourth quarter of 2026 and 2027, and $380M was lean for Phase 3 trials in two diseases; the base rate from 5% to 10%, the general Phase 1 rate in the tracker's rules, because the first draft doubled a cancer base under a rule the tracker does not have, with approval left at 12% (10 plus 4 for a rival's validation, less 2 for no data of its own) and the next event at 55%; and the raise from $730M to $580M, because the schedule now counts cash only (about $24M a year of stock compensation in the $105M block left out, as it uses no cash) and adds the $60M of development in 2027 and 2028. Corrected: Incyte's ET results now come from ASH 2026 abstract 1034 (a response lasting 12 weeks or more in 63% of 113, remission in 31%, mutant cells lower by 44% in Type 1 and 16% in other types), and the 87% with 70% complete is marked as a best-response figure from a secondary report; the first draft's \"intravenous every two weeks\" now notes that 18 patients moved to every four weeks and that Damora's own trial allows every 8 or 12 weeks; its myelofibrosis figure of 57.1% in 7 patients is replaced by abstract 409 (48% of 21); Johnson & Johnson's T-cell engager data (abstract 1033) are added to the competition; Damora's posters are publications 1969 and 3777, not 13746 and 13906, and Incyte's data are released; the meeting is in New Orleans, not San Diego; the $2.5M milestone is owed on first dosing and not shown as paid, not \"fallen due\"; the positive FDA meetings concern Incyte's myelofibrosis Phase 3, not the ET trial; the price range and daily moves were checked against the tracker's price file; and every figure after costs follows the script as changed on 9 Dec 2026, which counts new shares at the model value when it is below the share price, so the first draft's explanation that a larger raise lifts the value because shares are sold at $25.04 is removed. Both reviewers kept the grades (Unproven; Early signal) and the read (Not cheap on closer look), and found no risk counted twice: the 25% share is an expected share kept out of the odds. The first draft's values on the current script were $5.53 a share, $2.88 after costs, $6.42 under the stress test and $2.72 under both (its text gave $5.55 and $5.24 after costs, from the script before the change); the final values are $5.33, $2.36, $6.42 and $2.17. Not taken: approval odds of 15%, which the odds reviewer proposed at low to medium confidence ($5.19 a share, $2.27 after costs); and peak sales of $500M on a net price of about $165,000 from a secondary price database, which the commercial reviewer proposed ($5.43 and $2.43), given as the upside case in the peak basis with his high case of $1.2B ($6.18 and $2.96). New since the draft: Incyte's and Johnson & Johnson's ASH 2026 abstracts read in the meeting's online programme, and the change to the script. Checked again when the changes were applied: abstracts 1034, 409 and 1033 and Damora's 1969 and 3777 in the ASH online programme (which also gives New Orleans); Note 3 of the Q3 10-Q (warrant grants for 2025 and 2026 only; $2.5M on first dosing, not stated as paid; up to $22.0M per product); the registry entry for CLARITY-101 (Phase 1, 250 patients, start September 2026, primary completion June 2030, 25 US sites not yet recruiting, three of 11 Australian sites recruiting); and the price range and moves in the tracker's price file. Not re-checked: Incyte's EHA 2026 figures (the release could not be fetched); the prices of Besremi and Jakafi (secondary); the per-patient trial costs behind the $440M; the average 95-fold potency figure for DMR-001 (the ASH abstract gives 4- to more than 200-fold in binding); the upfront part of Lilly's Calytrix deal."
+  "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances and corporate position; drugs, trials, regulatory path and patents; market, rivals and deals) compiled that day from SEC filings (the 10-K for 2025, the three 2026 10-Qs, 8-Ks and XBRL data), company releases, ClinicalTrials.gov, Incyte's, GSK's and Sobi's reports, FDA pages, PubMed and trade press, plus two searches of my own on the share of ET patients treated and on a comparable price (two ISPOR posters and a secondary price page, cited). Analyst figures, the Jefferies conference summary, Incyte's Q3 release copy and several rival data come from secondary pages and are marked so in the sources. The 4 Nov 2026 corporate presentation and the EHA 2026 poster could not be read (HTTP 403). This record replaces the quick first-pass row, which assumed $2.5B of peak sales, a 2032 launch, 10% odds, a 65% margin and $700M of remaining cost; none of those inputs is used.\n\nModel check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): DMR-001 -$89M (profits if approved worth $292M today x 12% = $35M, less 41% of a discounted development cost of $307M = $124M); plus cash $528.4M less debt $2.5M = equity $437M; $5.33 per diluted share (81.95M shares; -78.7% against $25.04). The only line is below zero, so it has no positive share of the total: the model value is cash, less the expected development cost of a drug whose odds and sales do not pay for its trials. After costs (present value of spending $567M over 8.35 years; $580M raise, counted as 108.9M new shares at the model value of $5.33 because it is below the share price) $2.36 (-90.6%); stress test $6.42 (-74.4%), the cash alone, because DMR-001 has not reached Phase 3 and is dropped with its negative value; stress test after costs $2.17 (-91.3%), which takes off the $124M of development the model sets against it. At the 8 Dec 2026 close of $26.28: model $5.33 (-79.7%), after costs $2.36 (-91.0%), stress test after costs $2.17.\n\nSensitivities, one input changed at a time (model value per share, then value after costs). Peak sales of DMR-001 at which the model value equals $25.04: about $18.9B; at which the value after costs equals it: about $25.3B; at $26.28, about $20.0B and $26.5B. The mean analyst target of $46.78 needs about $40.5B (on 84.36M shares, the count at that price). With approval certain the price needs about $2.5B ($3.3B after costs). The line is zero at about $1.42B. Peak $200M (half mine): $5.11 and $2.21; $500M: $5.43 and $2.43; $1.0B: $5.97 and $2.80; $1.2B: $6.18 and $2.96; $2.0B: $7.04 and $3.59. No published peak-sales estimate was found; the first pass's $2.5B (not evidence) would give $7.57 and $3.99. Approval certain: $6.23 and $2.99; trial fails (0%): $5.86 and $2.72, above the base because a failure ends the development spending. Approval 22% (10 points more): $4.89 and $2.06; 15%: $5.19 and $2.27; 2% (10 points less): $5.77 and $2.66. Higher odds lower the value, because the engine charges more of the development cost as they rise (41% at 12%, 62% at 22%) while the line's profits remain small; no probability of approval brings the model value near the price. Launch a year later (2034.25): $5.35 and $2.37; with exclusivity, the cost block and the raise moved by a year as well (raise $670M by the same rule), $5.36 and $2.44 (higher after costs, because the larger raise is counted at the model value, above the value after costs). Margin 53%: $5.40 and $2.41; 37%: $5.25 and $2.30. Royalty to Paragon at 2% instead of 4%: $5.35 and $2.37; at 8%: $5.29 and $2.33. Exclusivity two years shorter (2043): $5.28 and $2.33. Remaining development cost at the first draft's $380M: $5.53 and $2.50. Without stock compensation in the spending ($81M a year): after costs $3.04. With no raise: after costs -$1.59. With the single option average in the share count (81.81M): $5.34.\n\nChoices and why. One line for DMR-001, led by ET, with myelofibrosis in its peak ($57M of the $300M US figure) and in its cost (one Phase 3 of about 350 patients): the company has given no separate trial plan, timing or odds for myelofibrosis, and the one trial enrols both diseases. Each patient is counted once: ET and myelofibrosis are separate groups by diagnosis (the 17% of mutCALR ET patients who progress to myelofibrosis over years are counted only in ET at the peak). The risk that the drug fails, or that its Phase 3 loses to best available therapy, is in the 12%, not in the peak; the peak's 25% share is the expected share if it is approved, weighted by whether it shows an advantage over Incyte's antibody, which approval does not require. The Paragon milestones on DMR-001 are in its remaining cost ($18.0M) and the one owed on first dosing ($2.5M) in debt; the royalty is in the margin; the DMR-002 milestones are in the spending: each once. The 2026 Paramora warrant is in the share count at its estimated fair value and its expense is taken out of the research cost behind the spending. Stock compensation is counted as expensed, as the README asks. Cash excludes the $0.1M restricted for the lease.\n\nWhere the files disagree. The February 2026 offering: the 10-K says 14,473,685 shares including the 2,171,052 option shares and net $297.3M; the Q3 10-Q says 16,644,737 including them and net $295.5M after $20.8M of costs. 14,473,685 + 2,171,052 = 16,644,737, so the 10-K figure is the base deal; I use the later 10-Q. US patients: 42,000 on the company's site and 4 Nov release, about 45,000 in management's remarks at the Jefferies conference (secondary); I build from claims prevalence. Incyte's grade 3 or worse events in ET: Damora's 10-Q lists fatigue, headache, lipase and constipation, Incyte's own release neutropenia and lipase; I use Incyte's. The registry calls CLARITY-101 Phase 1, the company Phase 1/1b; the tracker stage is Phase 1. Other tracker records: Keros's record counts about 12,000 anaemic myelofibrosis patients on a JAK inhibitor in the US, the five large EU countries and Japan, at about $95,000 net for elritercept, an add-on; that is a different group (all mutations, anaemic, on a JAK inhibitor) and a different kind of drug, and does not conflict with my 6,000 US patients with mutCALR myelofibrosis at $130,000. Syndax's record mentions revumenib and SNDX-62122 in myelofibrosis without patient numbers; Agios's and Ionis's records give no ET or myelofibrosis figures.\n\nWhat is left of Galecto. GB3226 (oral ENL-YEATS and FLT3 inhibitor for AML, bought from Bridge Medicines in 2024) was deprioritised in March 2026, its trial withdrawn with no patients, and it was sold with \"certain of its other legacy assets\" to an unnamed buyer in the third quarter for $750,000 upfront (in cash) plus undisclosed milestones and royalties, which cannot be valued. GB2064 (lenumlostat, an oral selective LOXL2 inhibitor, on the tracker's New mechanisms list as a Phase 2 drug in myelofibrosis, NCT04679870, sponsor Galecto Biotech AB) gets no line: Galecto decided in October 2024 not to advance it; its Phase 2a MYLOX-1 in 18 myelofibrosis patients showed a one-grade fall in marrow fibrosis in 6 of 10 evaluable after six months but a 35% spleen reduction in only one patient, and 10 of 18 stopped for side effects or progression; the registry record has not been updated since April 2024 and shows a completion date of 30 Jun 2026; the company offered it for partnering in the 10-K and has not mentioned it since; whether it went in the legacy sale is not disclosed. Its patents run to 2036 and 2037. An anti-LOXL2 antibody, simtuzumab, failed in myelofibrosis. It has no value here and no catalyst. GB1211 (galectin-3 inhibitor) is in an investigator-led Phase 2 with pembrolizumab (NCT05913388, 12 patients, primary completion July 2027); whether Damora still owns it is not disclosed; no value. GB0139 (inhaled galectin-3, IPF) finished Phase 2b in 2023 and is not in current filings.\n\nDrugs not yet in people, with no line and their cost in the spending: DMR-002, an afucosylated (Fc-enhanced, so it also kills mutant cells through immune cells) long-acting antibody against mutant calreticulin under the same licence, with a first regulatory submission guided for Q4 2026; and DMR-003, a mutCALR x CD3 T-cell engager, still an unexercised Paragon option, with a submission guided for 2027. Rivals: Incyte's INCA041798 and Lilly's Calytrix antibody for DMR-002; Janssen's JNJ-88549968 (Phase 1 since December 2023) and probably Incyte's INCA035784 for DMR-003. The company's homepage shows a fourth programme in an image that could not be read.\n\nNot found, and it matters: any human data for DMR-001; patients dosed; the Phase 3 design and any FDA agreement; designations; the royalty tiers (the licence will be filed with the 2026 10-K); whether the $2.5M milestone is paid; shares issued after 2 Nov 2026 and fourth-quarter at-the-market sales; options by exercise price; any published peak-sales estimate or consensus revenue after 2026 (the first pass's $384M for 2032 could not be verified); the prices of Besremi and the JAK inhibitors from a primary source (the figures used are secondary); European and Japanese patient counts; a population CALR testing rate; the upfront part of Lilly's Calytrix deal; the buyer of the legacy assets and the owner of GB2064 and GB1211; 2026 headcount (seven employees at the end of 2025). Share-price moves: the 38% rise on 12 Feb 2026 came the day the February offering closed, with no other event found; the 27% rise on 23 Mar 2026, the moves in late December 2025 and the 13% fall on 23 Jan 2026 have no cause found.\n\nSecond check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, costs, finances and facts. Changes: remaining development cost of DMR-001 raised from $380M to $440M, because at the third-quarter rate the drug already costs about $59M a year against the $8M and $35M phased for the fourth quarter of 2026 and 2027, and $380M was lean for Phase 3 trials in two diseases; the base rate from 5% to 10%, the general Phase 1 rate in the tracker's rules, because the first draft doubled a cancer base under a rule the tracker does not have, with approval left at 12% (10 plus 4 for a rival's validation, less 2 for no data of its own) and the next event at 55%; and the raise from $730M to $580M, because the schedule now counts cash only (about $24M a year of stock compensation in the $105M block left out, as it uses no cash) and adds the $60M of development in 2027 and 2028. Corrected: Incyte's ET results now come from ASH 2026 abstract 1034 (a response lasting 12 weeks or more in 63% of 113, remission in 31%, mutant cells lower by 44% in Type 1 and 16% in other types), and the 87% with 70% complete is marked as a best-response figure from a secondary report; the first draft's \"intravenous every two weeks\" now notes that 18 patients moved to every four weeks and that Damora's own trial allows every 8 or 12 weeks; its myelofibrosis figure of 57.1% in 7 patients is replaced by abstract 409 (48% of 21); Johnson & Johnson's T-cell engager data (abstract 1033) are added to the competition; Damora's posters are publications 1969 and 3777, not 13746 and 13906, and Incyte's data are released; the meeting is in New Orleans, not San Diego; the $2.5M milestone is owed on first dosing and not shown as paid, not \"fallen due\"; the positive FDA meetings concern Incyte's myelofibrosis Phase 3, not the ET trial; the price range and daily moves were checked against the tracker's price file; and every figure after costs follows the script as changed on 9 Dec 2026, which counts new shares at the model value when it is below the share price, so the first draft's explanation that a larger raise lifts the value because shares are sold at $25.04 is removed. Both reviewers kept the grades (Unproven; Early signal) and the read (Not cheap on closer look), and found no risk counted twice: the 25% share is an expected share kept out of the odds. The first draft's values on the current script were $5.53 a share, $2.88 after costs, $6.42 under the stress test and $2.72 under both (its text gave $5.55 and $5.24 after costs, from the script before the change); the final values are $5.33, $2.36, $6.42 and $2.17. Not taken: approval odds of 15%, which the odds reviewer proposed at low to medium confidence ($5.19 a share, $2.27 after costs); and peak sales of $500M on a net price of about $165,000 from a secondary price database, which the commercial reviewer proposed ($5.43 and $2.43), given as the upside case in the peak basis with his high case of $1.2B ($6.18 and $2.96). New since the draft: Incyte's and Johnson & Johnson's ASH 2026 abstracts read in the meeting's online programme, and the change to the script. Checked again when the changes were applied: abstracts 1034, 409 and 1033 and Damora's 1969 and 3777 in the ASH online programme (which also gives New Orleans); Note 3 of the Q3 10-Q (warrant grants for 2025 and 2026 only; $2.5M on first dosing, not stated as paid; up to $22.0M per product); the registry entry for CLARITY-101 (Phase 1, 250 patients, start September 2026, primary completion June 2030, 25 US sites not yet recruiting, three of 11 Australian sites recruiting); and the price range and moves in the tracker's price file. Not re-checked: Incyte's EHA 2026 figures (the release could not be fetched); the prices of Besremi and Jakafi (secondary); the per-patient trial costs behind the $440M; the average 95-fold potency figure for DMR-001 (the ASH abstract gives 4- to more than 200-fold in binding); the upfront part of Lilly's Calytrix deal. 2026-12-18 (daily update): Damora priced an offering of 8,333,334 ordinary shares at $30.00 and the underwriters took their 1,250,000-share option in full; about $269.9M net, closing expected 18 Dec (company 8-K, 18 Dec 2026). Cash $528.4M to $798.3M and both share counts up 9.583M."
  },
  {
   "rank": null,
@@ -62908,9 +62894,9 @@ window.BT.companies = [
    "Neurology"
   ],
   "market": {
-   "price": 23.43,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 4419,
+   "price": 22.39,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 4223,
    "sharesBasicM": 188.62,
    "sharesDilutedM": 196.3,
    "sharesNote": "160,290,546 common shares at 28 Oct 2026 (10-Q cover) plus 28,331,779 pre-funded warrants exercisable at $0.01 with no expiry (26,046,065 from the February 2024 placement and 2,285,714 from the December 2025 offering, all held by the Baker Bros. funds, whose voting stake is capped at 4.99%, a limit they can raise to 19.99% on 61 days' notice) = 188.62M. The warrants are in both the basic and the diluted count, as the company counts them in its own per-share figures. Diluted adds the 6,535,718 unvested restricted stock units in full (195.16M) and options by the treasury method at $21.01. 21,244,006 options are outstanding at an average $25.44: the 14,444,354 exercisable ones average $28.34 and add nothing; the 6,799,652 not yet exercisable average an implied $19.28 and add about 0.56M; the 767,048 options of the 2015 plan at $6.41 (count at 31 Dec 2025) add about 0.53M. Total 196.3M (195.7M without the last tranche). The filings give only average exercise prices, so the option figure is a floor; every option exercised would give 216.4M. At the $36.31 mean analyst target the same method gives about 201.5M. The company's own weighted diluted count for Q3 2026 was 192.1M. There are no performance units. A $400.0M at-the-market facility set up in February 2025 is unused.",
@@ -64167,9 +64153,9 @@ window.BT.companies = [
    "Chronic hepatitis B (aim: functional cure by eliminating cccDNA)"
   ],
   "market": {
-   "price": 7.33,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 323,
+   "price": 8.47,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 374,
    "sharesBasicM": 44.1,
    "sharesDilutedM": 44.1,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -64426,9 +64412,9 @@ window.BT.companies = [
    "Heterozygous familial hypercholesterolaemia and other patients needing more LDL-C lowering"
   ],
   "market": {
-   "price": 1.67,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 258,
+   "price": 1.77,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 273,
    "sharesBasicM": 154.3,
    "sharesDilutedM": 154.3,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -64671,9 +64657,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 4.33,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 235,
+   "price": 4.84,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 262,
    "sharesBasicM": 54.186,
    "sharesDilutedM": 54.186,
    "sharesNote": "Basic: 54,186,095 shares at 2 Nov 2026 (cover of the 10-Q filed 12 Nov 2026); one class of common stock, not depositary shares; no shares issued since were found (EDGAR list to 9 Dec 2026). $5.05 x 54.186M = $273.6M (the 9 Dec 2026 close; the record's earlier price was $5.41, the close of 25 Nov 2026). Diluted, by the treasury-stock method at $5.05: 739,559 warrants at $43.59 add nothing; 7,955,797 options at 30 Sep 2026 add nothing on the last disclosed average exercise price, $9.70 at 31 Dec 2025 (5,513,142 options then; the 2025 repricing set older options at $9.85, the offering was at $18.00, and the one 2026 grant disclosed in an 8-K was at $8.96). No filing gives the options by price range or a 2026 average (the 2026 10-Qs have no roll-forward), so the count rests on the year-end average: any tranche struck below $5.05 would add a few shares. No stock units, performance units, pre-funded warrants or convertibles exist (10-Q). Diluted = 54.186M. At the mean analyst target of $24: options add about 4.74M (7.956M x (1 - 9.70 / 24)) and warrants nothing, about 58.92M. Not counted: 1.79M shares available for grant and 539,582 for the purchase plan. A 1-for-7.4578 reverse split took effect on 27 Jan 2026; the high and low in the price data, $17.40 and $4.72, are since the first trade on 5 Feb 2026, not a full year.",
@@ -64687,7 +64673,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 24,
    "analystRatingSummary": "7 analysts (S&P Global data on stockanalysis.com, updated 19 Nov 2026): 4 Strong Buy, 2 Buy, 1 Strong Sell; mean target $24, median $27.50, range $4 to $32. Named targets: Wedbush Sell $4 (13 Nov 2026), H.C. Wainwright Buy $23 (12 Nov), BofA Buy $32 (16 Nov), Morgan Stanley $30 (cut from $32, 19 Nov); J.P. Morgan, Mizuho and Cantor initiated positive in March 2026. On this model the lowest target is below the cash per share ($8.52) and sits between the value after costs here ($1.74) and the model value with the rent after 2034 counted as debt ($3.67). The highest need far more than this record assumes: with both EIK1001 uses certain and protection to 2041 the model gives $12.41, and tests with larger sales show that $24 to $32 needs a lung cancer peak of several billion dollars, odds of 35% to 40% on both uses, protection to 2041 and no new shares (peaks of $1.0B in melanoma and $3.0B in lung cancer at 40% each give $18.37; $1.0B and $4.0B at 40%, $22.36; $1.2B and $5.0B at 35%, $24.60). A consensus sales figure seen in a search summary could not be verified and is not used.",
    "week52High": 17.4,
-   "week52Low": 4.26
+   "week52Low": 4.21
   },
   "valuation": {
    "discountRatePct": 12,
@@ -65640,9 +65626,9 @@ window.BT.companies = [
    "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG"
   ],
   "market": {
-   "price": 1.9,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 127,
+   "price": 2,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 134,
    "sharesBasicM": 67.02,
    "sharesDilutedM": 69.75,
    "sharesNote": "September 2 common shares plus July pre-funded warrants. The independent analysis also includes restricted units.",
@@ -65896,9 +65882,9 @@ window.BT.companies = [
    "RSV in high-risk adults and children"
   ],
   "market": {
-   "price": 9.32,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 272,
+   "price": 9.19,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 268,
    "sharesBasicM": 29.2,
    "sharesDilutedM": 29.2,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -66192,9 +66178,9 @@ window.BT.companies = [
    "Immunology"
   ],
   "market": {
-   "price": 10.92,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 687,
+   "price": 10.94,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 688,
    "sharesBasicM": 62.89,
    "sharesDilutedM": 65.04,
    "sharesNote": "Basic: 62,866,792 shares at 6 Nov 2026 (10-Q cover, one class of common stock, no American depositary shares) plus 20,199 from the chief financial officer's option exercise at $4.96 on 8 Dec 2026 (Form 4 of 10 Dec 2026) = 62,886,991, about 62.89M; $8.40 x 62.89M = $528.3M. The count is built from 23,333,334 IPO shares, 39,404,292 shares from the preferred stock converted at the IPO, 99,837 from option exercises in the quarter and 29,329 earlier common shares. The 80,272 restricted shares the company treats as not yet issued for accounting are assumed to be inside the legal count (the 10-Q does not say; outside it they would add 0.08M). Other employee exercises since 6 Nov 2026 would not show on EDGAR; none is known. No warrants, pre-funded warrants, restricted stock units, performance units or convertible instruments are outstanding (10-Q notes 9, 10 and 12); the 364,802 performance options granted in February 2026 were cancelled in September 2026. Diluted adds options by the treasury method at $8.40: 8,215,688 options at 30 Sep 2026 at a weighted average exercise price of $8.49, of which 2,863,183 are the IPO grants at $15.00 (out of the money, assuming none forfeited) and the other 5,352,505 have an exercise cost of about $26.8M, about $5.01 each (8,215,688 x $8.49 less 2,863,183 x $15.00; the prospectus blocks of $4.92 and $7.03 agree). Less the 20,199 exercised on 8 Dec: 5,332,306 options costing $26.70M, which buy back 3.18M shares at $8.40, so 2.15M net new shares. Diluted = 62.89M + 2.15M = 65.04M. At the mean analyst target of $33.20 every option is in the money: 8,195,489 options costing about $69.65M buy back 2.10M shares, so 6.10M net new shares and a diluted count of about 68.98M. Not counted: 5,198,672 shares still available under the 2026 plan and its yearly increase of 5% of shares outstanding from 1 Jan 2027, and the employee purchase plan.",
@@ -66777,9 +66763,9 @@ window.BT.companies = [
    "Lupus nephritis (RECLAIM-LN)"
   ],
   "market": {
-   "price": 1.14,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 139,
+   "price": 1.02,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 124,
    "sharesBasicM": 121.5,
    "sharesDilutedM": 139.4,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -67143,9 +67129,9 @@ window.BT.companies = [
    "Respiratory (cystic fibrosis)"
   ],
   "market": {
-   "price": 10,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 564,
+   "price": 9.96,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 562,
    "sharesBasicM": 56.379,
    "sharesDilutedM": 75.4,
    "sharesNote": "Basic 56,379,402 common shares per the 10-Q cover (as of 2026-11-09). Pre-funded warrants: 16,004,945 (exercise price $0.0001, same cover); they explain why Q3 weighted-average shares were 72.25M. Options: 11,589,618 outstanding at 2026-09-30 (XBRL); weighted-average exercise price was $14.53 at 2025-12-31 and the current figure was not found (the 10-Q text fetch was truncated before the equity note). Intrinsic value of options was only $4.56M at 2025-12-31. I estimate about 1.9M net shares from in-the-money options by the treasury method at $11.80 and about 1.1M from restricted stock units (RSU count not found), so diluted = 56.38 + 16.00 + 3.0 = 75.4M (estimate). No convertible notes. No equity financing since 2026-09-30 (no 424B, S-3 or equity 8-K in the SEC feed through 2026-11-16), so cash has no post-quarter adjustment. At-the-market sales in 2026: 1,012,145 shares for $9.7M net in Q1 and 2,506,327 shares for $21.9M net in Q2, none in Q3.",
@@ -67686,9 +67672,9 @@ window.BT.companies = [
    "AI-designed biologics"
   ],
   "market": {
-   "price": 11.53,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1488,
+   "price": 12.41,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1602,
    "sharesBasicM": 129.097,
    "sharesDilutedM": 137.8,
    "sharesNote": "Basic = 129,096,666 common shares (10-Q cover, as of 2026-10-29; 129,021,869 at 2026-09-30). This is after the IPO (closed 2026-03-02: 25,000,000 shares at $16.00, net proceeds about $369.3M; all preferred converted into 69,333,244 common shares) so no further IPO proceeds are pending. No pre-funded warrants (the only warrant was exercised cashless in March 2026) and no restricted stock units are shown in the 10-Q. Options outstanding 23,573,887 at 2026-09-30. Treasury method at $11.31: the 5,688,254 options granted in 2026 carry a weighted-average exercise price of $15.52 and are treated as out of the money; the remaining 17,885,633 older options have a weighted-average price of about $5.78 (derived: 20,422,301 x $5.91 + 5,688,254 x $15.52 - 1,485,245 x $5.71 - 1,051,423 x $8.34 = $191.7M; less $88.3M for 2026 grants = $103.4M over 17.886M) giving 17.886M x (1 - 5.78/11.31) = 8.75M net new shares. Diluted = 129.097 + 8.75 = 137.8M. Approximation: individual strike prices are not tabulated, so a few older options above $11.31 are counted as in the money; the effect is small. 7.28M shares remain available for grant under the 2026 plan and are not counted. Cash: $404.2M at 2026-09-30 ($140.4M cash and equivalents plus $263.9M marketable securities) plus the $30.0M Zealand upfront received in October 2026 = $434.2M; the company's runway guidance counts the upfront the same way. No financing has closed since 2026-09-30, so no new shares are missing from the counts. SECOND CHECK of the option arithmetic: the 10-Q table shows 23,573,887 options outstanding at a $8.13 weighted-average price (13,647,155 exercisable at $5.41), with 5,688,254 granted in 2026 at $15.52 and 1,485,245 exercised at $5.71; no pre-funded warrants and no outstanding RSUs found. Cash note: the Zealand $30.0M upfront was received in October 2026 after the 30 Sep balance sheet and is added to cash because the 10-Q liquidity section and the company's runway guidance count it; the filing text opened does not say whether any of it is refundable, and the collaboration research obligations mean it will be recognised as revenue over time, so it is cash in hand but not future profit. Deferred revenue on the 30 Sep balance sheet is $7.9M (all current).",
@@ -68179,9 +68165,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 0.9118,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 614,
+   "price": 0.9836,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 662,
    "sharesBasicM": 673.29,
    "sharesDilutedM": 675.45,
    "sharesNote": "Basic: 644,238,859 common shares at 30 Oct 2026 (cover of the Q3 10-Q, filed 4 Nov 2026) plus 29,053,145 pre-funded warrants at $0.001 with no expiry (10-K, 31 Dec 2025; no exercise appears in the three 2026 equity statements, so I assume the count is unchanged, my inference) = 673.29M; the 10-K says the pre-funded warrants are already in basic loss per share, and Q3 weighted basic shares were 672.3M. No shares found issued after 30 Oct 2026: the 10-Q says no sales have been made under the $150M at-the-market agreement. $0.97 x 673.29M = $653.1M. Diluted adds 2,157,934 full-value awards (restricted stock units; latest count, 26 Mar 2026, proxy) = 675.45M. Options: 92,829,777 at a weighted average exercise price of $1.99 (26 Mar 2026, proxy; no breakdown by exercise price is published). At $0.97 I count none: 2025 grants averaged $1.74, the 26 Mar 2026 close was $1.54, and Q3 2026's dilutive effect at higher prices was only 1.6M; options granted after the October fall (an inducement-grant notice of 18 Nov 2026 was found) could add a little. No other warrants (the last 240,146 expired on 31 Dec 2025), no convertibles, no performance stock units described. At the mean analyst target of $3.40 the options would add about 38.5M by the treasury method on the one average price (92.83M x (1 - 1.99/3.40)), about 713.9M in all. Every option exercised regardless of price: 768.3M.",
@@ -69029,9 +69015,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 10.02,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 856,
+   "price": 10.1,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 863,
    "sharesBasicM": 85.45,
    "sharesDilutedM": 106,
    "sharesNote": "Basic = 85,450,119 common shares (10-Q cover, as of 2026-10-30; 85,431,211 at 2026-09-30); price x basic = 9.34 x 85.450 = $798.1M. Pre-funded warrants: 16,372,266 outstanding at 2026-09-30 (10-Q Note 9; exercise price $0.0001, immediately exercisable, 5,641,658 exercised in 9M 2026), counted as shares; with them the count is 101.82M and the market cap at $9.34 would be $951.0M. Options: 15,867,747 outstanding at 2026-09-30 with a weighted-average strike of $9.22 and intrinsic value of $62.7M at the $11.93 close (10-Q option table; the prospectus supplement's $9.22 agrees). The $8.12 in the 10-Q is the average for the 9,780,979 exercisable options only ($45.9M intrinsic), not for all options. The 2,939,045 options granted in 2026 at $15.73 are out of the money; the other 12.93M options average about $7.74 (15.868 x 9.22 = 146.3 less 2.939 x 15.73 = 46.2, leaves 100.1 over 12.93M). Treasury method at $9.34: 12.93M x (1 - 7.74/9.34) = 2.2M net shares if all were in the money at one strike; the $62.7M intrinsic value at $11.93 implies an average strike nearer $7.1 for those options, which gives 3.1M; I use 3.0M (the strike spread is not disclosed). RSUs 1,171,416 (424B5), counted in full = 1.17M. Reserved but ungranted plan shares and ESPP shares excluded. No convertible notes or other warrants. Diluted = 85.450 + 16.372 + 3.0 + 1.17 = 106.0M. Financing since the quarter end: none completed. On 2026-11-25 the company ended its Jefferies at-the-market program and signed a new one with TD Cowen for up to $100M (8-K and 424B5; 3.0% commission; 10,548,523 shares at an assumed $9.48); no sales under it are disclosed, so no shares or cash are counted. A full $100M sold at $9.34 would add about 10.7M shares, about 10% of 106.0M. The January 2026 offering sold 13,000,000 shares at $24.00 plus pre-funded warrants for 1,375,000 shares, $345.0M gross.",
@@ -69766,9 +69752,9 @@ window.BT.companies = [
    "Ophthalmology"
   ],
   "market": {
-   "price": 52.2,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 32251,
+   "price": 51.6,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 31880,
    "sharesBasicM": 617.83,
    "sharesDilutedM": 643.74,
    "sharesNote": "All counts in ADSs (ten ADSs are one ordinary share). Basic: 62,694,657 shares issued at 1 Dec 2026, after warrant exercises of 164,828 shares on 10 Nov and 123,974 on 1 Dec 2026, less 911,318 treasury shares at 30 Sep 2026 = 61,783,339 shares = 617.83M ADSs (RSU settlements from treasury after 30 Sep are not known). Diluted, treasury-stock method at the Copenhagen close of DKK 3,960: warrants estimated at 30 Sep 2026 at 1,986,799 (31 Dec 2025 1,531,625 plus 522,621 granted less 67,447 exercised; forfeitures in 2026 not disclosed) at a weighted exercise price of DKK 1,962.17, less the 288,802 exercised since, leaves 1,697,997, adding 856,644 shares; RSUs estimated at 1,733,761 (1,308,786 plus 655,202 granted less 230,227 vested), all added. Diluted 64,373,744 shares = 643.74M ADSs. At the company's planning rate of 6.2 kroner a dollar the count would be 642.5M; the two listings imply a different rate, so the Copenhagen price is used. The Copenhagen close of DKK 3,960 is from 10 Dec 2026, a day before the ADS price, so part of the gap between the two listings is a matter of dates. The warrants exercised in November and December had an average strike above the pool's, so the strike of those left is nearer DKK 1,915 and the count about 0.2M ADSs higher (second check's arithmetic; immaterial, and the count is kept). At the mean analyst target of $66.05 (scaled to DKK 4,692.5 by the ratio of the target to the ADS price) the warrant shares rise to 987,974 and the count to 645.05M ADSs.",
@@ -71469,9 +71455,9 @@ window.BT.companies = [
    "Platinum-resistant or platinum-refractory ovarian cancer after at least three prior lines"
   ],
   "market": {
-   "price": 1.98,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 95,
+   "price": 1.925,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 93,
    "sharesBasicM": 48.06,
    "sharesDilutedM": 51.96,
    "sharesNote": "Diluted estimate from the underlying research.  September cash and equivalents use the consolidated SEC amount.",
@@ -71820,9 +71806,9 @@ window.BT.companies = [
    "Type 2 diabetes"
   ],
   "market": {
-   "price": 20.84,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1492,
+   "price": 21.17,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1516,
    "sharesBasicM": 71.59,
    "sharesDilutedM": 75.5,
    "sharesNote": "Basic: 214,771,065 ordinary shares at 31 Oct 2026 (10-Q cover) divided by 3 ordinary shares per ADS = 71.59M ADS equivalents; 18 x 71.59 = $1,288.6M. Diluted adds 1.54M ADSs of pre-funded warrants (Dec 2025 offering; the 10-Q's Q3 net loss per share implies about 219M weighted ordinary shares, equal to the cover count plus these warrants, so they appear still outstanding) plus an estimated 2.4M ADS equivalents for in-the-money options and RSUs. Option data: 15.355M options at 31 Dec 2025 with a $6.65 average exercise price per ordinary share in SEC XBRL data (about $19.95 per ADS, so only older, cheaper grants are in the money); RSU counts and the 30 Sep option table were not readable, so the 2.4M is an unverified estimate. No ATM sales in the nine months to 30 Sep 2026 and no later financing found, so no new financing shares.",
@@ -72337,9 +72323,9 @@ window.BT.companies = [
    "Subcutaneous co-formulations across oncology and immunology"
   ],
   "market": {
-   "price": 100.42,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 11448,
+   "price": 101.92,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 11619,
    "sharesBasicM": 114,
    "sharesDilutedM": 120,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -72624,9 +72610,9 @@ window.BT.companies = [
    "Hematology"
   ],
   "market": {
-   "price": 13.75,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2399,
+   "price": 14,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2443,
    "sharesBasicM": 174.47,
    "sharesDilutedM": 175.9,
    "sharesNote": "ADS equivalents (1 ADS = 5 ordinary shares). 872,335,120 ordinary shares issued at 2026-06-30 (H1 2026 6-K balance sheet) / 5 = 174.47M ADS; finviz shows 174.47M. The count includes roughly 6.5M ordinary shares (about 1.3M ADS) held in trust (weighted basic was 865.8M ordinary shares). HUTCHMED is a foreign private issuer and files 6-K and 20-F, not 10-Q. Diluted adds 1.42M ADS (7.1M ordinary), the gap between H1 2026 weighted diluted (872.9M) and basic (865.8M) ordinary shares; this may overlap slightly with trust shares. No convertibles or pre-funded warrants. Cash is the 2026-06-30 balance of $1,374.8M (cash $106.6M plus short-term investments $1,268.3M) plus the $110M GSK upfront (license closed per 6-K of 2026-10-21; the release says payment is expected shortly, receipt not confirmed). H2 2026 operating cash flow, Chinese withholding tax and any cash held in the 51%-owned distribution joint venture are not adjusted.",
@@ -73563,9 +73549,9 @@ window.BT.companies = [
    "Generalized anxiety disorder"
   ],
   "market": {
-   "price": 8.14,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 796,
+   "price": 8.13,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 795,
    "sharesBasicM": 97.841,
    "sharesDilutedM": 103.3,
    "sharesNote": "Counted as it stands on 8 Dec 2026, after the offering that closed on 3 Dec 2026, not at the 30 Sep 2026 balance sheet. Basic: 79,550,749 shares at 30 Sep 2026 (interim statements), plus 41,668 (restricted stock units settled 5 Oct), 215,250 (warrants exercised at US$8.14 on 6 to 7 Oct) and 64,582 (units settled 20 Nov) = 79,872,249 at 1 Dec 2026 (prospectus supplement), plus 17,968,750 sold at US$8.00 on 3 Dec 2026 with the underwriters' option exercised in full (closing release) = 97,840,999; $8.13 x 97.841M = $795.4M. No filing covers 1 to 8 Dec, so exercises or grants in those days are not known. Cash is pro forma on the same basis and is not a reported balance: $171.1M at 30 Sep 2026 (interim statements) plus $133.8M of net proceeds from the offering that closed on 3 Dec 2026 ($143.75M gross less the 6.0% underwriting fee of $8.6M and estimated expenses of $1.3M) = $304.9M, with nothing deducted for spending since 30 Sep because no later balance is published (the estimated balance on 8 Dec 2026 is about $275M; see the runway note). The date shown beside the cash figure is the balance-sheet date, as in the tracker's Abivax record. Diluted, by the treasury method at $8.13, is 103,298,533, entered as 103.3M and built as follows. (a) The 9,004,888 warrants struck at US$8.14 from the October 2025 financing expire on 16 Dec 2026, 30 days after the Phase 3 topline release. At $8.13 they are one cent out of the money and add nothing. If all were exercised before they lapse, the basic count would rise to 106.85M and cash by $73.3M (9,004,888 x 8.14), and the diluted count to about 112.3M, or to about 113.7M if the exercise also counts as a financing under the co-founders' arrangement (my inference; earlier warrant exercises did produce such awards). On the model that is $4.41 a share, or $4.36 with those awards, against $4.09 here. If they lapse, 2,796,197 warrants remain. The closes of 7 Dec ($8.43) and 8 Dec ($8.10) sit either side of the strike. (b) The two co-founders are entitled to awards equal to 16% of the shares issued in financings completed on or before 31 Dec 2026: each is entitled to 40% of the room a financing opens under the 20% rolling incentive plan, once financings since 26 Sep 2025 total C$75M (circular). The 16% is my arithmetic; it fits all eight awards traced, 9,386,478 units in all, though the filings do not name the recipients award by award. Their consulting agreements ended on 26 Oct 2026 but the entitlement survives to 31 Dec 2026. The December offering created 2,875,000 such units, which vest at once and had not been granted at 1 Dec 2026; they are counted in full, as are 34,440 units owed to certain directors and former officers, a number equal to 16% of the October warrant exercise. The prospectus supplement describes the co-founders' entitlement as performance-based awards from the equity pool or cash in lieu, subject to the board's approval; the eight earlier awards were made in units, so these are counted as shares. Settled in cash, the December award would cost about $23M in place of 2,875,000 shares, and the model value would be $3.98 a share instead of $4.09. Any further share sale completed by 31 Dec 2026 would add 16% more shares on top of those sold; one completed after that date would not. (c) Every other class: 2,129,553 restricted stock units outstanding at 1 Dec 2026, counted in full; 283,334 performance units that vest on share-price targets over three years (the first target was met on 15 Sep 2026), counted in full although conditional (without them the count is 103.0M); 766,462 options at 1 Dec 2026, of which 413,496 are in the money (144,240 at C$8.39, 48,800 at C$10.00, 35,000 at C$10.45, 95,000 at C$11.00 and 90,456 at US$6.61, from the 30 Sep 2026 table) and add 70,437 net shares, the other 352,966 being out of the money (the supplement does not say which 59,473 options lapsed or were cancelled after 30 Sep, and I assume none of them was in the money); 367,106 warrants at C$9.50 expiring in 2030, which add 64,770 net shares; 635,887 warrants at US$15.20 (August 2028), 1,754,386 at US$19.38 (May 2029) and 38,818 at C$24.32 (2030), all out of the money; no pre-funded warrants and no preferred shares. Canadian-dollar strikes are converted at US$0.7048, the 30 Sep 2026 rate in the statements. Sum: 97,840,999 + 2,129,553 + 34,440 + 2,875,000 + 283,334 + 70,437 + 64,770 = 103,298,533. Every instrument counted in full whatever its strike would be 115.7M. Not counted: the shares from the $500M raise assumed in the cost block (about 122.3M at the model value of $4.09), which the value after costs adds, and awards still to be made under the plan, which allows awards up to 20% of issued shares (19.6M today, far more than are outstanding). In the six months to 30 Sep 2026, 11.2M shares, 14% of the count at that date, came from settling restricted stock units, so older share counts and data-vendor counts are a poor guide.",
@@ -74965,9 +74951,9 @@ window.BT.companies = [
    "Rare epilepsy"
   ],
   "market": {
-   "price": 35.39,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2078,
+   "price": 39.84,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2339,
    "sharesBasicM": 58.72,
    "sharesDilutedM": 60.5,
    "sharesNote": "Basic: 58,723,199 shares on the cover of the Q3 10-Q (2 Nov 2026); none issued since was found. $35.26 x 58.72M = $2,070.6M. One class, no American depositary shares, no warrants, no convertible debt. Diluted adds, at 30 Sep 2026: 862,275 restricted stock units in full (the 10-Q does not separate performance units, so all are counted); 29,820 stock appreciation rights at $8.78 (about 22,000 net by the treasury method); and 8,058,445 options at a weighted average of $34.11. On that average the treasury method gives only 262,825 net shares at $35.26 (the finance file's 59.87M total), but one average nets options above the price against those below it. The 10-Q gives an aggregate intrinsic value of $58.5M at the 30 Sep 2026 price of $39.26 (my arithmetic: the single average would give only $41.5M), which fits about 6.0M options at an average of about $29.50 in the money and about 2.1M above $47 (my inference; the 10-Q has no table by exercise price). On that split the options add about 0.98M net shares at $35.26. Diluted = 58.72 + 0.98 + 0.02 + 0.86 = about 60.5M. The count moves with the price: options at $34.00 (1.69M were granted at that price in 2026) sit just in the money. At the mean analyst target of $48.08 almost all options are in the money and the treasury method gives about 2.34M net shares, about 61.95M diluted. At 59.87M the model value would be $36.08 a share. The second check read 60.2M to 60.5M; the higher is kept (at 60.2M, $35.88). Not counted: 7.35M shares available under the 2020 plan, which grows by up to 4% of the outstanding shares each January.",
@@ -76101,9 +76087,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 18.83,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 921,
+   "price": 24.58,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1203,
    "sharesBasicM": 48.934,
    "sharesDilutedM": 51.95,
    "sharesNote": "Basic: 48,933,878 shares at 16 Nov 2026 (10-Q cover), which already holds the October 2026 offering and the conversions. Build-up: 4,639,882 common shares at 30 Sep 2026 + 28,524,929 from the preferred stock converted on 16 Oct 2026 + 4,949,237 from the 8% convertible notes converted at $13.60 (85% of the offering price) + 10,781,250 sold in the offering (9,375,000 on 16 Oct and 1,406,250 option shares on 20 Oct) = 48,895,298; the cover figure is 38,580 higher. Most of that is explained: the 10-Q lists 36,580 unvested early-exercised shares, which are not treated as issued for accounting purposes and so are left out of the 4,639,882 but are very likely in the cover count; the remaining about 2,000 are probably option exercises after 30 Sep (an inference of the second check; the filing does not say). $15.51 x 48.934M = $759.0M. Diluted, by the treasury-stock method at $15.51: 3,405,695 options at 30 Sep 2026 at a weighted average exercise price of $7.42 add 3,405,695 - ($25.27M / 15.51) = 1,776,407 net shares (every grant the 10-Q shows was priced at $12.47 or less, so the single average does not net options above the price against those below it); the warrant over 14,147 shares at $3.00 adds 11,411; the 596,801 stock units granted at the offering are added in full; the 2,918,492 options granted at the offering at $16.00 are out of the money at $15.51 and add nothing. 48,933,878 + 1,776,407 + 11,411 + 596,801 = 51,318,497; plus the 634,788 performance stock units granted to executives in March 2026 = 51,953,285, about 51.95M (second check; the first draft left the units out and had 51.32M). The units vest on a liquidity event, which the offering met, and on a business milestone the prospectus does not describe, not met at 30 Sep 2026; when in doubt they are counted, and without them the model value would be $7.19 a share instead of $7.10. Not counted: the 36,580 unvested early-exercised shares, already in the cover count; the 490,000-share purchase plan, with no purchases reported. At the mean analyst target of $27.25 the count is about 53.86M with the performance units (53.23M without; the older options then add 2,478,346 and the offering options 1,204,882); at the 8 Dec 2026 close of $17.27 it is about 52.33M with them (51.70M without), the count the figures at that price use.",
@@ -76116,7 +76102,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 24.9,
    "consensusPriceTargetUSD": 27.25,
    "analystRatingSummary": "Four analysts, all book-runners of the offering, initiated after the quiet period (stockanalysis.com, S&P Global data updated 30 Nov 2026): consensus Strong Buy (3 Strong Buy, 1 Buy); J.P. Morgan $22 and Citi $22 (both initiated 9 Nov by secondary reports; reiterated 30 Nov and 18 Nov), BofA $30 (initiated 9 Nov; the $30 comes from a news aggregator and a search snippet, not the forecast page) and Jefferies $35 (initiated 10 Nov); mean $27.25, median $26. Jefferies' initiation is reported to carry risk-adjusted peak sales of about $870M for IAM1363, $260M for IAM-C1 and $180M for IAM217 (secondary report of the note, not the note). Consensus revenue $57.3M for 2026 and $89.0M for 2027, most of it recognition of partner cash already received.",
-   "week52High": 25,
+   "week52High": 25.91,
    "week52Low": 9.6
   },
   "valuation": {
@@ -76155,19 +76141,6 @@ window.BT.companies = [
     "posPct": 85,
     "winLooksLike": "Dosing announced by January 2027, with more US sites opened than the two listed.",
     "sourceUrl": "https://clinicaltrials.gov/study/NCT07972458"
-   },
-   {
-    "date": "2026-12-31",
-    "windowEnd": "2026-12-31",
-    "dateLabel": "Q4 2026 (guided; not announced by 9 Dec 2026)",
-    "certainty": "guided",
-    "event": "IND submission for IAM-C1, the dual CDK2 and CDK4 inhibitor (GLP toxicology complete)",
-    "assetId": null,
-    "type": "Regulatory submission",
-    "importance": "low",
-    "posPct": 80,
-    "winLooksLike": "Submitted by year end and cleared within 30 days, keeping the early-2027 trial start.",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526462184/iam-ex99_1.htm"
    },
    {
     "date": "2027-01-11",
@@ -76691,9 +76664,19 @@ window.BT.companies = [
     "name": "FDA: accelerated approval of zongertinib in untreated HER2-mutant lung cancer (26 Feb 2026; seen as a search excerpt)",
     "date": "2026.02.26",
     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-zongertinib-unresectable-or-metastatic-non-squamous-non-small-cell"
+   },
+   {
+    "name": "Iambic release: IND submitted for IAM-C1",
+    "date": "2026.12.17",
+    "url": "https://www.stocktitan.net/news/IAM/iambic-submits-ind-for-iam-c1-a-selective-dual-cdk2-4-inhibitor-the-lhypn0a7sj17.html"
+   },
+   {
+    "name": "Iambic release: second preclinical milestone in the Takeda collaboration ($4M)",
+    "date": "2026.12.17",
+    "url": "https://www.stocktitan.net/news/IAM/iambic-achieves-second-preclinical-milestone-in-ai-driven-a62sqisxz3f7.html"
    }
   ],
-  "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances and corporate position; drugs, trials, regulatory path and patents; market, rivals and deals) compiled that day from SEC filings (the prospectus of 14 Oct 2026, the first 10-Q, the 8-Ks), company releases, ClinicalTrials.gov, FDA labels on DailyMed, Pfizer's and Puma's reports, SEER and other registries, PubMed and trade press. There is no Form 10-K yet: the audited figures are those in the prospectus. Analyst figures and several competitor facts come from secondary pages and are marked so in the source lists; the November 2026 corporate presentation and the ESMO 2026 poster were not read. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): IAM1363 -$88.1M (value of profits if approved $213.0M x 12% = $25.6M, less 51% of a discounted development cost of $224.7M = $113.7M); plus pro forma cash $455.0M and the Takeda research milestones $2M = equity $368.9M; $7.10 per diluted share (51.95M shares; -54% against $15.51). The line is below zero, so it has no positive share of the total: the model value is cash and the nearer partner payments, less the expected development cost of a drug whose odds and sales do not pay for its trials. After costs (present value of spending $732M over 7.1 years; $670M raise, 94.4M new shares counted at the model value of $7.10) $2.10 (-86%); stress test $8.80 (-43%), higher than the model value because it drops IAM1363, which has not reached Phase 3, and with it its negative value; stress test after costs $1.93 (-88%), which takes off the $114M of development the model sets against it. At the 8 Dec 2026 close of $17.27, on 52.33M diluted shares (the count at that price with the performance units), the model value is $7.05 and the gaps are -59% and -88% (after costs $2.08). Sensitivities, one input changed at a time (model value per share, then value after costs). IAM1363 peak sales at which the model value equals $15.51: about $4.5B; at which the value after costs equals it: about $11.7B; at $17.27, about $5.5B and $12.6B. The mean analyst target of $27.25 needs about $11.0B (on 53.86M shares, the count at that price). The IAM1363 line is zero at about $1.1B. Peak $150M: $6.90 and $1.99; $500M (twice mine): $7.59 and $2.37; $1.0B: $8.58 and $2.95. Approval odds 16% instead of 12%: $7.04 and $2.07; 26%: $6.89 and $1.98; 6%: $7.19 and $2.15; certain approval: $8.57 and $2.95. Better odds lower the value slightly, because the engine charges more of the development cost as they rise (51% at 12%, 69% at 26%), and they lower the stress test after costs too ($1.84 at 16% and $1.61 at 26%, against $1.93). Launch a year later (2033): $7.15 and $2.12; with the cost block also to the start of 2035 and the raise moved by the same rule to $800M, $7.15 and $2.30 (higher, because the larger raise is counted at the model value of $7.15, far above the value after costs before any raise). Margin 52%: $7.19 and $2.15; 36%: $7.01 and $2.05. Loss of exclusivity at the patent date, 2043: $7.05 and $2.07. Route: I model the randomised trial against the tucatinib regimen (launch 2032.0); the faster route, an accelerated approval in brain metastases after T-DXd and tucatinib with a launch about mid-2030 and the same peak, gives $7.04 and $2.07. Licensed out for a 12% royalty with the partner paying development after the Phase 1/2 ($40M left to Iambic) and $300M of milestones: $8.87 and $3.13; with a $50M upfront as well, $9.84 and $3.74. Partner payments sized as the first draft assumed ($13M): $7.31 and $2.22. Without the performance units in the share count: $7.19 and $2.13. $50M a year of new partner payments from 2027 to 2030 (present value $159M before tax, which the operating losses would shelter): $10.16; after costs $3.95 with the raise unchanged and $2.71 with the raise cut by $200M to match. Spending a quarter lower ($112.5M a year): after costs $1.97 with the raise cut to $390M by the same rule, $3.35 with it held at $670M. Without stock compensation ($135.5M a year): after costs $2.58. IAM1363 remaining cost, $300M (my estimate on the randomised route, raised from $260M by the second check; low confidence, taken as the more cautious figure): a registrational trial of about 600 patients at about $175,000 each, $105M; tucatinib for the control arm, about 300 patients for about 6 months at about $17,000 a month, about $30M; the rest of the Phase 1/2 (463 planned, 122 dosed by 31 Aug 2026) at the 10-Q's pace for the drug of about $40M a year ($27.3M in nine months of 2026, $9.9M in Q3) to its primary completion in October 2028, about $80M (the first draft had about 340 more patients at about $120,000, $40M); a single-arm Phase 2 in brain metastases for accelerated approval, about 100 patients, $20M; manufacturing scale-up and validation, a second supplier, clinical pharmacology and the filing, about $30M; lung and gastroesophageal studies that the lung and other parts of the peak need, about $35M. 105 + 30 + 80 + 20 + 30 + 35 = $300M. Cross-check: the drug's line already runs at about $40M a year before any Phase 3, and five more years at that pace with a 600-patient trial on top points above the first draft's $260M. The offering's $75M pays for about the first two years of this, to the start of a Phase 3. The engine charges 51% of the cost at 12% odds; at $260M the model value would be $7.39 ($2.26 after costs). Why one line for IAM1363: the lung cancer route has no dated trial, no response rate and no stated probability distinct from the breast cancer route, so it is built into the peak instead (about $26M of the US $187M). Choices that follow the tracker's conventions: clinical-stage discount rate of 12%; a 15% oncology base rate for Phase 2; the platform given no value; tax losses not valued; stock compensation counted as a cost; cash at the company's pro forma figure, with the cash spent since 30 Sep not deducted; partner upfronts in cash, not in other assets. Left out as lines: the unnamed wholly owned discovery programmes (no target, stage or timeline disclosed), the partnered programmes (no candidate named; counted only through the $2M of Takeda research milestones), and, since the second check, IAM217 and IAM-C1. Neither has been given to a person, and most tracker records leave such molecules out: the GENB record leaves out even its Phase 1 cancer programmes, and the MNKD and IMRX records carry Preclinical lines only for new uses of drugs already in trials (DYN, which carries a 15% line for four new candidates, is the exception). IAM217, an oral KIF18A inhibitor designed to reach the brain, has FDA clearance and a registered Phase 1/2 (NCT07972458, 206 planned, not yet recruiting on 9 Dec 2026); it would be the sixth KIF18A drug into the clinic (seventh counting GenSci122, terminated in October 2026), after the five the prospectus names as in trials: Volastra's VLS-1488 and sovilnesib, Accent's ATX-295, Menarini's MEN2501 and Genhouse Bio's GH2616. No KIF18A drug has finished a controlled trial. IAM-C1, a dual CDK2 and CDK4 inhibitor for HR-positive breast cancer after a CDK4/6 inhibitor and for CCNE1-amplified tumours, has finished GLP toxicology, and its IND was guided for the fourth quarter of 2026 (not announced by 9 Dec 2026); Pfizer's atirmociclib and tegtociclib, BeOne's CDK4 inhibitor and Incyte's CDK2 inhibitor are ahead of it. The first draft valued them at 3% odds of approval, peaks of $175M and $200M and development costs of $150M and $160M, -$18M and -$19M; with those lines restored, and the spending back at $140M a year with the raise by the same rule, the model value would be $6.38 and $1.99 after costs. Their early trials are paid for in the spending block, and their dated events stay in the catalysts. Where the sources disagree: HER2 over EGFR selectivity (more than 5,000-fold in the October 2025 release; about 500-fold in enzyme tests and more than 1,000-fold in animals in the prospectus, which I use); the new headquarters (about 96,000 sq ft and $40.9M of commitments in the 10-Q, about 121,000 sq ft in the Q3 release; I use the 10-Q); the trial's name (Phase 1/1b in the prospectus and the ESMO releases, Phase 1/2 in the 10-Q and the registry); preferred shares reserved for conversion at 30 Sep (29,530,003 in a 10-Q table against 28,524,929 actually converted; I use the latter); a secondary page's $82M of debt, which matches no figure in the filings and is most likely the converted notes. The BofA $30 target is from a news aggregator and a search snippet, not the forecast page. The intracranial response rate in DESTINY-Breast12 was seen only in search excerpts and is not used. Zongertinib's price is for a 60-tablet bottle; that it is a month's supply is my reading. Not found, and it matters: the upfront payments from Bayer and Revolution Medicines and the size of any option fee; any cost guidance for 2026 or 2027; anything agreed with the FDA about the registrational trial (design, endpoint, size, comparator, whether one trial is enough) and any planned filing date; how long the IAM1363 responses last (no median duration or PFS) and response rates by tumour type; counts of serious adverse events, dose-limiting toxicities and discontinuations; US patient counts by line of treatment for HER2-positive breast cancer and HER2-mutant lung cancer (built here from incidence with my own assumptions); net prices of tucatinib and the lung cancer pills; whether the IAM-C1 IND has been filed; the performance condition of the executives' stock units; whether ARK and Duquesne bought the $60M of shares they indicated interest in. Share-price moves since listing, none tied to a trial result: up 26% on 16 Oct (first full session; no news found), down 31% on 19 Oct (no news found), down 13% on each of 5 and 6 Nov (no news found), up 32% on 9 Nov (BofA, and by secondary reports Citi and J.P. Morgan, initiated after the quiet period; Jefferies followed on 10 Nov), up 20% on 17 Nov (the day after the Q3 release; the link is an inference), up 14% on 23 Nov (no event identified), up 13% on 30 Nov (J.P. Morgan reiterated). The ESMO 2026 poster was shown on 23 Oct and released on 26 Oct. The high and low the page shows as the 52-week range ($25.00 and $9.60, intraday) are those of the six weeks from listing to 25 Nov 2026. Later closes: $15.37 (27 Nov), $17.39 (30 Nov), $20.22 (3 Dec), $18.68 (4 Dec), $19.16 (7 Dec), $17.27 (8 Dec). Replaces the first-pass row for IAM in the value screen, whose inputs were not used. The engine's sensitivity of the value to IAM1363's peak is about $0.20 a share ($0.11 after costs) for each $100M at 12% odds. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: the IAM217 and IAM-C1 lines removed, because neither drug has been given to a person; spending raised from $140M to $150M a year, because the roughly $10M a year the first draft took out for those two drugs goes back in with their lines gone, and the raise recomputed by the same rule from $650M to $670M; peak sales of IAM1363 cut from $300M to $250M (20% to 25% of the later-line pill slot in place of 30%, as the third entrant behind tucatinib and Roche's perzebertinib with tucatinib's basic US patent expiring in 2031, and smaller lung and other-tumour parts); approval odds cut from 16% to 12% (15% base, about 5 up and about 8 down, against tracker comparables that all have stronger data or FDA alignment) and the next-catalyst odds from 50% to 40%, the event stated as the joint one; remaining development cost raised from $260M to $300M, because the drug's line already runs at about $40M a year before any Phase 3; diluted shares raised from 51.32M to 51.95M to count the 634,788 performance units, which vest on the offering and an undisclosed milestone; and other assets cut from $13M to $2M, the Takeda research milestones, because every other amount was the writer's assumption. Corrected: the lung pills' 71% and 75% are in previously treated patients who had had no HER2 drug, not in untreated ones (75% to 76%), and a first-line approval of sevabertinib is unconfirmed; the first draft put the tracker's preclinical programmes at 5% to 8% when its Preclinical lines run from 8% to 15% (the statement went with the removed lines); most of the 38,580 extra shares on the cover are the 36,580 early-exercised shares the accounting count leaves out, so the double-count caveat is dropped; the stock compensation charge is justified as the likely pace of future grants, not as the cost of awards already in the share count; the raise is compared with the value after costs before any raise (-$6.98), not with the model value; the Recursion ratio is stated as uncertain; the Takeda milestones are about $1.7B; IAM217 would be the sixth KIF18A drug into the clinic, not at least the fifth; the 612 patients of HER2CLIMB, which no fact file gives, are removed; perzebertinib's 73% and 64.9% are labelled as a secondary report on 40 evaluable patients; the January conference is participation, not an announced presentation; the date given for the trial's Phase 1/2 name is dropped; 2025 was tucatinib's sixth calendar year on the market, not five years after launch; the analyst initiations follow the market file; higher odds are said to lower the stress test after costs; and the figures at $17.27 use 52.33M diluted shares. Both reviewers kept the read (Not cheap on closer look) and both grades (Unproven and Early signal), and confirmed the cover share count (48,933,878 at 16 Nov 2026), the conversion of the notes into 4,949,237 shares at $13.60 and of the preferred into 28,524,929, 10,781,250 shares sold for $172.5M gross and about $156.0M net, AbbVie's $47.0M received in October, pro forma cash of about $455M and no borrowings; confirmed responses in 12 of 53 patients and in the brain in 4 of 22 (19 of 53 and 9 of 22 at best response); the cash schedule and the raise rule; the 44% margin against CELC 46%, OLMA 50% to 55% and NRIX 55%; and tucatinib's boxed warning of October 2026. The first draft's model value was $7.07 a share (-54%) and $2.30 after costs (-85%), with a stress test of $9.12 (-41%) and $1.97 (-87%) after costs; the final figures are $7.10 (-54%), $2.10 (-86%), $8.80 (-43%) and $1.93 (-88%). Removing the two lines alone would have given $7.80 and $2.73; the commercial changes alone (peak and other assets) $6.72 and $2.11; the odds, cost and share-count changes alone $6.69 and $2.11. Not taken: a lower margin for an owned launch (the commercial reviewer's 35% to 40%) or a licence as the base case, because the company calls the drug wholly owned and plans the registrational work itself (44% kept; 40% gives $7.06, the licence $8.87); loss of exclusivity at the patent date, 2043, because the year off for Medicare price-setting is kept ($7.05); and a launch a year later, given as a sensitivity ($7.15, or $2.30 after costs with the cost block and the raise moved). New since the draft: none found; the registry entries for BREnnA and IAM217 were unchanged when read on 9 Dec 2026, and the second check added Pfizer's Form 10-K for 2025 as the source of tucatinib's patent dates. Checked again when the changes were applied: tucatinib's patent dates in the patent table of Pfizer's Form 10-K for 2025 (US basic product patent 2031, with 2034 shown for a pending extension; read through a page-text tool, so the columns of the row are not fully certain); the 10-Q cover count (48,933,878 at 16 Nov 2026), its note that early-exercised shares are not treated as issued until they vest (36,580 at 30 Sep 2026) and its IAM1363 cost line ($9.9M in Q3, $27.3M in nine months); the prospectus pages with the confirmed responses (12 of 53; 4 of 22 in the brain) and its wording on the performance units (vesting on a liquidity event, met by the offering, and on a business milestone not yet met); NCT07413939 (650 planned, start 21 May 2026, primary completion 24 May 2029, recruiting); and NCT07972458 (206 planned, not yet recruiting). Not re-checked: the comparable odds in the tracker's ORIC, CGEM, VSTM and CELC records were read from those records, not re-derived; the roughly 2,000 shares left of the cover-count gap are an inference; zongertinib's first-line figure, sevabertinib's first-line approval and the Jefferies figures come from search excerpts or secondary pages; the Medicare timing for small molecules comes from a law firm's note. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $3.23 to $2.10 and the stress test after costs from $2.96 to $1.93. No input changed."
+  "researchNotes": "Researched on 9 Dec 2026 from three fact files (finances and corporate position; drugs, trials, regulatory path and patents; market, rivals and deals) compiled that day from SEC filings (the prospectus of 14 Oct 2026, the first 10-Q, the 8-Ks), company releases, ClinicalTrials.gov, FDA labels on DailyMed, Pfizer's and Puma's reports, SEER and other registries, PubMed and trade press. There is no Form 10-K yet: the audited figures are those in the prospectus. Analyst figures and several competitor facts come from secondary pages and are marked so in the source lists; the November 2026 corporate presentation and the ESMO 2026 poster were not read. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): IAM1363 -$88.1M (value of profits if approved $213.0M x 12% = $25.6M, less 51% of a discounted development cost of $224.7M = $113.7M); plus pro forma cash $455.0M and the Takeda research milestones $2M = equity $368.9M; $7.10 per diluted share (51.95M shares; -54% against $15.51). The line is below zero, so it has no positive share of the total: the model value is cash and the nearer partner payments, less the expected development cost of a drug whose odds and sales do not pay for its trials. After costs (present value of spending $732M over 7.1 years; $670M raise, 94.4M new shares counted at the model value of $7.10) $2.10 (-86%); stress test $8.80 (-43%), higher than the model value because it drops IAM1363, which has not reached Phase 3, and with it its negative value; stress test after costs $1.93 (-88%), which takes off the $114M of development the model sets against it. At the 8 Dec 2026 close of $17.27, on 52.33M diluted shares (the count at that price with the performance units), the model value is $7.05 and the gaps are -59% and -88% (after costs $2.08). Sensitivities, one input changed at a time (model value per share, then value after costs). IAM1363 peak sales at which the model value equals $15.51: about $4.5B; at which the value after costs equals it: about $11.7B; at $17.27, about $5.5B and $12.6B. The mean analyst target of $27.25 needs about $11.0B (on 53.86M shares, the count at that price). The IAM1363 line is zero at about $1.1B. Peak $150M: $6.90 and $1.99; $500M (twice mine): $7.59 and $2.37; $1.0B: $8.58 and $2.95. Approval odds 16% instead of 12%: $7.04 and $2.07; 26%: $6.89 and $1.98; 6%: $7.19 and $2.15; certain approval: $8.57 and $2.95. Better odds lower the value slightly, because the engine charges more of the development cost as they rise (51% at 12%, 69% at 26%), and they lower the stress test after costs too ($1.84 at 16% and $1.61 at 26%, against $1.93). Launch a year later (2033): $7.15 and $2.12; with the cost block also to the start of 2035 and the raise moved by the same rule to $800M, $7.15 and $2.30 (higher, because the larger raise is counted at the model value of $7.15, far above the value after costs before any raise). Margin 52%: $7.19 and $2.15; 36%: $7.01 and $2.05. Loss of exclusivity at the patent date, 2043: $7.05 and $2.07. Route: I model the randomised trial against the tucatinib regimen (launch 2032.0); the faster route, an accelerated approval in brain metastases after T-DXd and tucatinib with a launch about mid-2030 and the same peak, gives $7.04 and $2.07. Licensed out for a 12% royalty with the partner paying development after the Phase 1/2 ($40M left to Iambic) and $300M of milestones: $8.87 and $3.13; with a $50M upfront as well, $9.84 and $3.74. Partner payments sized as the first draft assumed ($13M): $7.31 and $2.22. Without the performance units in the share count: $7.19 and $2.13. $50M a year of new partner payments from 2027 to 2030 (present value $159M before tax, which the operating losses would shelter): $10.16; after costs $3.95 with the raise unchanged and $2.71 with the raise cut by $200M to match. Spending a quarter lower ($112.5M a year): after costs $1.97 with the raise cut to $390M by the same rule, $3.35 with it held at $670M. Without stock compensation ($135.5M a year): after costs $2.58. IAM1363 remaining cost, $300M (my estimate on the randomised route, raised from $260M by the second check; low confidence, taken as the more cautious figure): a registrational trial of about 600 patients at about $175,000 each, $105M; tucatinib for the control arm, about 300 patients for about 6 months at about $17,000 a month, about $30M; the rest of the Phase 1/2 (463 planned, 122 dosed by 31 Aug 2026) at the 10-Q's pace for the drug of about $40M a year ($27.3M in nine months of 2026, $9.9M in Q3) to its primary completion in October 2028, about $80M (the first draft had about 340 more patients at about $120,000, $40M); a single-arm Phase 2 in brain metastases for accelerated approval, about 100 patients, $20M; manufacturing scale-up and validation, a second supplier, clinical pharmacology and the filing, about $30M; lung and gastroesophageal studies that the lung and other parts of the peak need, about $35M. 105 + 30 + 80 + 20 + 30 + 35 = $300M. Cross-check: the drug's line already runs at about $40M a year before any Phase 3, and five more years at that pace with a 600-patient trial on top points above the first draft's $260M. The offering's $75M pays for about the first two years of this, to the start of a Phase 3. The engine charges 51% of the cost at 12% odds; at $260M the model value would be $7.39 ($2.26 after costs). Why one line for IAM1363: the lung cancer route has no dated trial, no response rate and no stated probability distinct from the breast cancer route, so it is built into the peak instead (about $26M of the US $187M). Choices that follow the tracker's conventions: clinical-stage discount rate of 12%; a 15% oncology base rate for Phase 2; the platform given no value; tax losses not valued; stock compensation counted as a cost; cash at the company's pro forma figure, with the cash spent since 30 Sep not deducted; partner upfronts in cash, not in other assets. Left out as lines: the unnamed wholly owned discovery programmes (no target, stage or timeline disclosed), the partnered programmes (no candidate named; counted only through the $2M of Takeda research milestones), and, since the second check, IAM217 and IAM-C1. Neither has been given to a person, and most tracker records leave such molecules out: the GENB record leaves out even its Phase 1 cancer programmes, and the MNKD and IMRX records carry Preclinical lines only for new uses of drugs already in trials (DYN, which carries a 15% line for four new candidates, is the exception). IAM217, an oral KIF18A inhibitor designed to reach the brain, has FDA clearance and a registered Phase 1/2 (NCT07972458, 206 planned, not yet recruiting on 9 Dec 2026); it would be the sixth KIF18A drug into the clinic (seventh counting GenSci122, terminated in October 2026), after the five the prospectus names as in trials: Volastra's VLS-1488 and sovilnesib, Accent's ATX-295, Menarini's MEN2501 and Genhouse Bio's GH2616. No KIF18A drug has finished a controlled trial. IAM-C1, a dual CDK2 and CDK4 inhibitor for HR-positive breast cancer after a CDK4/6 inhibitor and for CCNE1-amplified tumours, has finished GLP toxicology, and its IND was guided for the fourth quarter of 2026 (not announced by 9 Dec 2026); Pfizer's atirmociclib and tegtociclib, BeOne's CDK4 inhibitor and Incyte's CDK2 inhibitor are ahead of it. The first draft valued them at 3% odds of approval, peaks of $175M and $200M and development costs of $150M and $160M, -$18M and -$19M; with those lines restored, and the spending back at $140M a year with the raise by the same rule, the model value would be $6.38 and $1.99 after costs. Their early trials are paid for in the spending block, and their dated events stay in the catalysts. Where the sources disagree: HER2 over EGFR selectivity (more than 5,000-fold in the October 2025 release; about 500-fold in enzyme tests and more than 1,000-fold in animals in the prospectus, which I use); the new headquarters (about 96,000 sq ft and $40.9M of commitments in the 10-Q, about 121,000 sq ft in the Q3 release; I use the 10-Q); the trial's name (Phase 1/1b in the prospectus and the ESMO releases, Phase 1/2 in the 10-Q and the registry); preferred shares reserved for conversion at 30 Sep (29,530,003 in a 10-Q table against 28,524,929 actually converted; I use the latter); a secondary page's $82M of debt, which matches no figure in the filings and is most likely the converted notes. The BofA $30 target is from a news aggregator and a search snippet, not the forecast page. The intracranial response rate in DESTINY-Breast12 was seen only in search excerpts and is not used. Zongertinib's price is for a 60-tablet bottle; that it is a month's supply is my reading. Not found, and it matters: the upfront payments from Bayer and Revolution Medicines and the size of any option fee; any cost guidance for 2026 or 2027; anything agreed with the FDA about the registrational trial (design, endpoint, size, comparator, whether one trial is enough) and any planned filing date; how long the IAM1363 responses last (no median duration or PFS) and response rates by tumour type; counts of serious adverse events, dose-limiting toxicities and discontinuations; US patient counts by line of treatment for HER2-positive breast cancer and HER2-mutant lung cancer (built here from incidence with my own assumptions); net prices of tucatinib and the lung cancer pills; whether the IAM-C1 IND has been filed; the performance condition of the executives' stock units; whether ARK and Duquesne bought the $60M of shares they indicated interest in. Share-price moves since listing, none tied to a trial result: up 26% on 16 Oct (first full session; no news found), down 31% on 19 Oct (no news found), down 13% on each of 5 and 6 Nov (no news found), up 32% on 9 Nov (BofA, and by secondary reports Citi and J.P. Morgan, initiated after the quiet period; Jefferies followed on 10 Nov), up 20% on 17 Nov (the day after the Q3 release; the link is an inference), up 14% on 23 Nov (no event identified), up 13% on 30 Nov (J.P. Morgan reiterated). The ESMO 2026 poster was shown on 23 Oct and released on 26 Oct. The high and low the page shows as the 52-week range ($25.00 and $9.60, intraday) are those of the six weeks from listing to 25 Nov 2026. Later closes: $15.37 (27 Nov), $17.39 (30 Nov), $20.22 (3 Dec), $18.68 (4 Dec), $19.16 (7 Dec), $17.27 (8 Dec). Replaces the first-pass row for IAM in the value screen, whose inputs were not used. The engine's sensitivity of the value to IAM1363's peak is about $0.20 a share ($0.11 after costs) for each $100M at 12% odds. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: the IAM217 and IAM-C1 lines removed, because neither drug has been given to a person; spending raised from $140M to $150M a year, because the roughly $10M a year the first draft took out for those two drugs goes back in with their lines gone, and the raise recomputed by the same rule from $650M to $670M; peak sales of IAM1363 cut from $300M to $250M (20% to 25% of the later-line pill slot in place of 30%, as the third entrant behind tucatinib and Roche's perzebertinib with tucatinib's basic US patent expiring in 2031, and smaller lung and other-tumour parts); approval odds cut from 16% to 12% (15% base, about 5 up and about 8 down, against tracker comparables that all have stronger data or FDA alignment) and the next-catalyst odds from 50% to 40%, the event stated as the joint one; remaining development cost raised from $260M to $300M, because the drug's line already runs at about $40M a year before any Phase 3; diluted shares raised from 51.32M to 51.95M to count the 634,788 performance units, which vest on the offering and an undisclosed milestone; and other assets cut from $13M to $2M, the Takeda research milestones, because every other amount was the writer's assumption. Corrected: the lung pills' 71% and 75% are in previously treated patients who had had no HER2 drug, not in untreated ones (75% to 76%), and a first-line approval of sevabertinib is unconfirmed; the first draft put the tracker's preclinical programmes at 5% to 8% when its Preclinical lines run from 8% to 15% (the statement went with the removed lines); most of the 38,580 extra shares on the cover are the 36,580 early-exercised shares the accounting count leaves out, so the double-count caveat is dropped; the stock compensation charge is justified as the likely pace of future grants, not as the cost of awards already in the share count; the raise is compared with the value after costs before any raise (-$6.98), not with the model value; the Recursion ratio is stated as uncertain; the Takeda milestones are about $1.7B; IAM217 would be the sixth KIF18A drug into the clinic, not at least the fifth; the 612 patients of HER2CLIMB, which no fact file gives, are removed; perzebertinib's 73% and 64.9% are labelled as a secondary report on 40 evaluable patients; the January conference is participation, not an announced presentation; the date given for the trial's Phase 1/2 name is dropped; 2025 was tucatinib's sixth calendar year on the market, not five years after launch; the analyst initiations follow the market file; higher odds are said to lower the stress test after costs; and the figures at $17.27 use 52.33M diluted shares. Both reviewers kept the read (Not cheap on closer look) and both grades (Unproven and Early signal), and confirmed the cover share count (48,933,878 at 16 Nov 2026), the conversion of the notes into 4,949,237 shares at $13.60 and of the preferred into 28,524,929, 10,781,250 shares sold for $172.5M gross and about $156.0M net, AbbVie's $47.0M received in October, pro forma cash of about $455M and no borrowings; confirmed responses in 12 of 53 patients and in the brain in 4 of 22 (19 of 53 and 9 of 22 at best response); the cash schedule and the raise rule; the 44% margin against CELC 46%, OLMA 50% to 55% and NRIX 55%; and tucatinib's boxed warning of October 2026. The first draft's model value was $7.07 a share (-54%) and $2.30 after costs (-85%), with a stress test of $9.12 (-41%) and $1.97 (-87%) after costs; the final figures are $7.10 (-54%), $2.10 (-86%), $8.80 (-43%) and $1.93 (-88%). Removing the two lines alone would have given $7.80 and $2.73; the commercial changes alone (peak and other assets) $6.72 and $2.11; the odds, cost and share-count changes alone $6.69 and $2.11. Not taken: a lower margin for an owned launch (the commercial reviewer's 35% to 40%) or a licence as the base case, because the company calls the drug wholly owned and plans the registrational work itself (44% kept; 40% gives $7.06, the licence $8.87); loss of exclusivity at the patent date, 2043, because the year off for Medicare price-setting is kept ($7.05); and a launch a year later, given as a sensitivity ($7.15, or $2.30 after costs with the cost block and the raise moved). New since the draft: none found; the registry entries for BREnnA and IAM217 were unchanged when read on 9 Dec 2026, and the second check added Pfizer's Form 10-K for 2025 as the source of tucatinib's patent dates. Checked again when the changes were applied: tucatinib's patent dates in the patent table of Pfizer's Form 10-K for 2025 (US basic product patent 2031, with 2034 shown for a pending extension; read through a page-text tool, so the columns of the row are not fully certain); the 10-Q cover count (48,933,878 at 16 Nov 2026), its note that early-exercised shares are not treated as issued until they vest (36,580 at 30 Sep 2026) and its IAM1363 cost line ($9.9M in Q3, $27.3M in nine months); the prospectus pages with the confirmed responses (12 of 53; 4 of 22 in the brain) and its wording on the performance units (vesting on a liquidity event, met by the offering, and on a business milestone not yet met); NCT07413939 (650 planned, start 21 May 2026, primary completion 24 May 2029, recruiting); and NCT07972458 (206 planned, not yet recruiting). Not re-checked: the comparable odds in the tracker's ORIC, CGEM, VSTM and CELC records were read from those records, not re-derived; the roughly 2,000 shares left of the cover-count gap are an inference; zongertinib's first-line figure, sevabertinib's first-line approval and the Jefferies figures come from search excerpts or secondary pages; the Medicare timing for small molecules comes from a law firm's note. Restated on 9 Dec 2026: the tracker now counts new shares at the model value per share when that is below the share price (before, always at the share price). The value after costs moved from $3.23 to $2.10 and the stress test after costs from $2.96 to $1.93. No input changed. 2026-12-18 (daily update): Iambic submitted the IND for IAM-C1 (dual CDK2/4 inhibitor), on time, and reached a second preclinical milestone with Takeda worth $4M (company releases, 17 Dec 2026). IAM-C1 has no line in the model, so no input changed; the IND catalyst was removed."
  },
  {
   "rank": null,
@@ -76727,9 +76710,9 @@ window.BT.companies = [
    "BCG-naive NMIBC (QUILT-2.005)"
   ],
   "market": {
-   "price": 3.785,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 4027,
+   "price": 3.77,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 4011,
    "sharesBasicM": 1064,
    "sharesDilutedM": 1064,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -77118,9 +77101,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 26.13,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2695,
+   "price": 27.54,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2840,
    "sharesBasicM": 103.125,
    "sharesDilutedM": 106.1,
    "sharesNote": "Basic: 96,694,575 common shares at 30 Oct 2026 (Q3 10-Q cover; 96,649,978 at 30 Sep 2026) plus 6,430,711 pre-funded warrants outstanding at 30 Sep 2026 (exercise price $0.0001, no expiry, subject to an ownership cap; 5,555,576 of them sold in the June 2026 offering; assumed none exercised since) = 103,125,286, about 103.125M. The warrants are counted as shares, as the company does in its own per-share figures (Q3 2026 weighted basic shares were 102,944,175) and as the DNLI and ABCL records do; on the cover count alone the market value would be $2,848M. $29.45 x 103.125M = $3,037M. No other warrants, no restricted or performance stock units and no convertible debt are outstanding (10-Q stock and stock-compensation notes; the antidilutive table lists options only). No filing reports shares issued after 30 Oct 2026, and at-the-market sales after 30 Sep 2026 are not known. Diluted adds options by the treasury method. There were 15,444,372 options at a weighted average exercise price of $27.06 at 30 Sep 2026; on that one average they add only 1.25M net shares at $29.45 (proceeds of $417.9M buy back 14.19M shares), and the exercisable block alone (7,123,845 at $23.50) adds 1.44M. One average understates dilution because it nets options above the price against those below it, and the filings give no table by exercise price. The 10-Q's aggregate intrinsic value of $191.55M at the 30 Sep 2026 close of $38.42 is $16.1M more than the average implies, which fits about 2.45M options struck near $45 (my assumption) and, after the 5,057,941 granted in 2026 at $32.38, about 7.94M older options averaging about $18.1 (my arithmetic). At $29.45 those older options add about 3.05M net shares and the 2026 grants and the high block none, so I take 3.0M: diluted = 103.125 + 3.0 = about 106.1M. That 3.0M rests on one assumed split of exercise prices; on the single average (1.25M) the diluted count would be about 104.4M and the model value $11.64 a share instead of $11.45, and on the exercisable block alone (1.44M) about 104.6M and $11.62. At the mean analyst target of $50 the same blocks add about 7.1M (older 5.06M, 2026 grants 1.78M, high block 0.25M), a diluted count of about 110.2M. Not counted: 2,074,507 shares available under the employee purchase plan and 6.15M shares available for grant.",
@@ -78308,9 +78291,9 @@ window.BT.companies = [
    "T-cell engagers"
   ],
   "market": {
-   "price": 28.07,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1451,
+   "price": 28.63,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1480,
    "sharesBasicM": 51.681,
    "sharesDilutedM": 53.5,
    "sharesNote": "Basic: 51,681,376 ordinary shares outstanding at 31 Oct 2026 per the Q3 10-Q cover; 1 ADS = 1 ordinary share, so ADS equivalents equal shares. The 5,793,501 deferred shares (10-Q; rights not described there, assumed to carry no economic rights) are excluded. No pre-funded warrants are disclosed. Diluted adds about 0.96M for in-the-money options and 0.91M for unvested restricted stock units (RSUs). At 30 Sep 2026 there were 10.71M options at a $30.99 weighted average strike (7.86M exercisable at $29.40; 2026 grants priced at $28.52-34.71; 2026 exercises averaged $25.21) and 0.91M RSUs. The strike distribution is not disclosed, so the colleague's assumption of about 3.0M options in the money at an average strike near $20 (treasury method) is kept and flagged as an estimate. The 2.50% convertible notes convert at about $94.70 per ADS (10.5601 ADS per $1,000, 8-K), far above $29.415, so no conversion shares are included; the 10-Q and 8-K mention no capped call. No financing since the balance-sheet date; the $250M Jefferies at-the-market program has had no sales. Nine-month financing inflow of $20.9M was option exercises.",
@@ -79042,9 +79025,9 @@ window.BT.companies = [
    "Cell therapy"
   ],
   "market": {
-   "price": 6.3,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 528,
+   "price": 6.13,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 514,
    "sharesBasicM": 83.812,
    "sharesDilutedM": 91.15,
    "sharesNote": "Basic: 83,812,456 common shares on the Q3 2026 10-Q cover as of 2026-10-30, after the 2026-09-30 close of the $125M offering (7.73 x 83.812 = $647.9M). The equity statement showed about 83.88M at 9/30; not reconciled, immaterial. Diluted adds: 2.404M pre-funded warrants (1.914M at $0.0001 and 0.490M at $0.01; not in the cover count); 1.924M warrants at $2.00 by treasury method (1.426M); 0.038M warrants at $6.25 (0.007M); 6.839M options at $3.82 weighted-average strike by treasury method (3.459M; an estimate because strikes vary and 1.67M options were granted in 2026 at about $8.85); 0.044M unvested RSUs. No convertible notes. The Citizens ATM is not counted. Cash: $340.9M at 9/30 = $320.3M cash + $16.0M short-term + $4.6M long-term investments; no financing has closed since quarter end (no 8-K or release after 2026-11-12 other than Form 4s).",
@@ -79520,9 +79503,9 @@ window.BT.companies = [
    "MAPK pathway"
   ],
   "market": {
-   "price": 3.23,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 209,
+   "price": 3.2,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 207,
    "sharesBasicM": 64.763,
    "sharesDilutedM": 66.8,
    "sharesNote": "Basic = 64,763,155 Class A shares at 2026-10-23 (10-Q cover); no Class B. Diluted adds about 2.0M net shares from in-the-money options by the treasury method at $4.06 (estimate, unverified: 11,693,330 options outstanding at a weighted-average strike of $4.16, 6,982,192 vested at $4.23; the strike distribution is not disclosed, so only older low-strike grants are assumed in the money). 2,848,096 warrants at $5.50 (expire 2030-09-08) are out of the money and excluded; no pre-funded warrants remain (all 1,077,764 exercised by Oct 2025); no RSU disclosure found. Cash is the 2026-09-30 balance; no financing since (no ATM sales in 2026; no S-3 or 424B filings after 2026-10-29).",
@@ -79969,9 +79952,9 @@ window.BT.companies = [
    "Solid tumors"
   ],
   "market": {
-   "price": 6.27,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 955,
+   "price": 6.34,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 965,
    "sharesBasicM": 152.27,
    "sharesDilutedM": 159.1,
    "sharesNote": "Basic 152.27M ordinary shares (stockanalysis.com and Finviz, Nov 2026). Cross-checks: 136,689,977 shares at 2026-06-30 plus 15,535,100 issued on 2026-08-26 (12,945,916 base plus 2,589,184 underwriter option, exercised in full) gives 152.23M; Q3 share capital of EUR 1,523k at EUR 0.01 par implies 152.3M. Ordinary shares, not ADSs; Immatics files 6-Ks and a 20-F, not a 10-Q. Diluted adds 4.315M pre-funded warrants ($0.001 strike, issued 2026-08-26), about 1.1M net shares from in-the-money options (estimate: 15.2M service options at a weighted average strike of $9.39; strike mix not disclosed, so I assumed about 4M options near $5) and 1.37M restricted share units. Performance share units (3.58M, $10.04 weighted average strike) are excluded as out of the money.",
@@ -80576,9 +80559,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 70.96,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1048,
+   "price": 73.62,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1087,
    "sharesBasicM": 14.77,
    "sharesDilutedM": 18.5,
    "sharesNote": "Basic: 14,769,076 common shares at 6 Nov 2026 (cover of the Q3 10-Q); no sales under the at-the-market programme signed 13 Nov 2026 have been reported, so no shares are added; $79.84 x 14.77M = $1,179M. The 991,849 pre-funded warrants (exercise price $0.0001, from the August 2023 placement) are not in the basic count but count in full in the diluted count; with them the market value is $1,258M. Diluted, by the treasury-stock method at $79.84 (my arithmetic on the finance file's figures): options 3,380,838 at a weighted average of $19.00 at 30 Sep 2026 (S-3ASR). Using that one average would net the 105,000 options granted in 2026 at $110.07 against the rest, so I take them out as out of the money; the remaining 3,275,838 have an implied average of $16.08 ($64,235,922 - $11,557,350 = $52,678,572), which buys back 659,802 shares at $79.84, net 2,616,036. The 60,000 options granted after 30 Sep at $90.53 are out of the money. Lender warrants: 140,741 at $14.21 (net 115,692), 21,518 at $69.71 (net 2,730), 21,457 at $93.21 (none). Diluted = 14,769,076 + 991,849 + 2,616,036 + 115,692 + 2,730 = 18,495,383, about 18.50M. With the single $19.00 average it would be 18.46M. No restricted or performance stock units, employee purchase plan or convertible debt is disclosed. At the mean analyst target of $258.33 every option and warrant is in the money: options 3,440,838 with $69.7M of proceeds net 3,171,154 shares, warrants net 162,424, diluted about 19.09M. The company's September 2026 deck shows 19.7M fully diluted. Not counted: warrants on any Term D draw (2.0% of the amount drawn divided by the exercise price) and the 335,940 shares still available for grant.",
@@ -81523,9 +81506,9 @@ window.BT.companies = [
    "Respiratory royalties"
   ],
   "market": {
-   "price": 18.08,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1285,
+   "price": 18.09,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1286,
    "sharesBasicM": 71.081,
    "sharesDilutedM": 71.84,
    "sharesNote": "Basic 71,081,477 shares on the 10-Q cover as of 2026-10-31 (71.536M at 2026-09-30, so net October share count fell about 0.45M, consistent with buybacks). Diluted adds 0.76M for options and RSUs (nine-month 2026 diluted minus basic weighted shares; option strikes not retrieved, so this is an estimate). The 2028 convertible notes (9.955M shares at $26.22) are out of the money at $18.85, excluded from diluted shares and kept in debt. Cash is the 2026-09-30 balance of $581.4M and does not deduct about $9M of estimated October buybacks (inferred from the share count), which about one month of operating cash flow offsets. No financing since quarter end.",
@@ -82481,9 +82464,9 @@ window.BT.companies = [
    "Rare disease"
   ],
   "market": {
-   "price": 27.3,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 4547,
+   "price": 27.42,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 4567,
    "sharesBasicM": 166.545,
    "sharesDilutedM": 171.5,
    "sharesNote": "Basic: 166,545,100 shares on the 10-Q cover as of 2026-11-03 (29.96 x 166.545 = $4,989.7M). Diluted is an estimate: the 10-Q gives no option or RSU counts (only unrecognized cost of $47.6M for options, $138.7M for RSUs and $20.6M for performance units); I add about 4.5M for unvested RSUs and performance units and about 0.5M net for in-the-money options at $29.96. The 2028 notes (conversion $53.73, about 10.7M shares) and 2030 notes (conversion $98.10, about 7.8M shares) are out of the money, so no shares are added and both stay in debt. No pre-funded warrants disclosed. The 2026 notes warrants expired in September 2026. Cash has no post-quarter financing adjustment (no financing found after 2026-09-30).",
@@ -83462,9 +83445,9 @@ window.BT.companies = [
    "Advanced melanoma after PD-1"
   ],
   "market": {
-   "price": 6.1,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2822,
+   "price": 6.13,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2836,
    "sharesBasicM": 462.7,
    "sharesDilutedM": 462.7,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -83844,9 +83827,9 @@ window.BT.companies = [
    "Immunology"
   ],
   "market": {
-   "price": 10.045,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 634,
+   "price": 10.16,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 641,
    "sharesBasicM": 63.08,
    "sharesDilutedM": 66,
    "sharesNote": "Basic: 61,183,417 shares of common stock at 3 Nov 2026 (cover of the Q3 10-Q) plus 1,901,075 pre-funded warrants at 30 Sep 2026 (exercise price $0.001, no expiry, all held by RA Capital under an ownership cap of 19.9% to 19.99%) = 63,084,492, 63.08M; $10.18 x 63.08M = $642.2M. No shares issued since the cover date were found (no offering, no 8-K; EDGAR checked to 11 Dec 2026). Diluted adds the 1,176,494 restricted stock units in full and about 1.74M net shares for options in the money: 63,084,492 + 1,176,494 + about 1.74M = about 66.0M. Options: 9,894,232 outstanding at 30 Sep 2026 at a weighted average exercise price of $16.78; the 10-Q gives no table by exercise price, so the part in the money is sized from the intrinsic values it reports (second check). Under the treasury method the net shares are the intrinsic value divided by the share price, and that number cannot rise as the price falls: all options carried $28.5M of intrinsic value at 31 Mar 2026, when the shares closed at $13.90, so at $10.18 they add at most 2.05M. The exercisable options carried $38.3M at 30 Sep 2026 ($17.28). The two figures fit about 2.9M older options at an average exercise price of about $4, with the 2026 grants (2,120,470 at $13.83) out of the money at $10.18; at $10.18 the older options add 2.9M x (1 - 4.07/10.18) = about 1.74M. Range about 1.3M to 2.05M (64.26M with none, 66.31M at most); the note does not say which share price the intrinsic values use, and quarter-end closes are assumed. No performance units, convertibles or other warrants. At the mean analyst target of $33.14 the options add about 4.88M (9.89M x (1 - 16.78/33.14)) and the diluted count is about 69.15M. Not counted: the 2,523,465-share employee purchase pool and 8,091,527 shares available for future grant (the 10-Q text gives 16,115,741 for the 2021 Plan, which disagrees with its own table). Not ADSs.",
@@ -84581,9 +84564,9 @@ window.BT.companies = [
    "Metabolic and endocrine"
   ],
   "market": {
-   "price": 13.745,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1785,
+   "price": 13.85,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1798,
    "sharesBasicM": 129.85,
    "sharesDilutedM": 136.1,
    "sharesNote": "Basic: 129,850,481 common shares on the 10-Q cover as of 2026-10-29 (single class); 12.34 x 129.85 = $1,602.4M. Diluted adds about 6.3M from the treasury method on 19.15M options at a $9.32 weighted-average strike (10-Q Note 10, 2026-09-30): 3.90M exercisable options at $5.37 give about 2.2M; the other roughly 8.5M pre-2026 options (implied average strike about $6.4, my arithmetic from the table) give about 4.1M; the 6.74M options granted in 2026 at a $15.34 average strike add nothing (the 10-Q intrinsic value of $67.1M is consistent with only the pre-2026 options being in the money). No warrants, convertible notes or preferred stock remain (all preferred converted into 84,596,391 shares at the 2026-04-20 IPO). RSU count not disclosed; the 1.30M-share ESPP is ignored. Cash is the 2026-09-30 balance; no financing has closed since (IPO of 44,921,875 shares at $16.00, gross $718.8M, net $662.0M, is already in cash and shares). No S-3 or 424B filing appears in the EDGAR list.",
@@ -85173,9 +85156,9 @@ window.BT.companies = [
    "Rare disease"
   ],
   "market": {
-   "price": 104.13,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 8182,
+   "price": 105.45,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 8285,
    "sharesBasicM": 78.571705,
    "sharesDilutedM": 87.67,
    "sharesNote": "Basic: 78,571,705 ordinary shares (Class A 48,836,965; B 895,158; A1 12,781,964; B1 16,057,618) per the Q3 2026 10-Q cover, as of 23 Oct 2026; no ADRs. Diluted: basic plus 9.10M from awards outstanding at 30 Sep 2026 (10-Q): 8,737,521 options at a $24.99 average strike (6.58M net by treasury method at $100.985), 289,186 performance options at $31.05 (0.20M net), 1,746,845 RSUs and 580,415 PSUs counted in full (2.33M). No unrecognized-compensation offset is taken, so this is a conservative count; the GAAP Q3 weighted diluted count was 84.92M against 78.19M basic. No warrants, convertible notes, ATM or shelf found in the 10-Q text. Cash is the 30 Sep 2026 balance; no financing since.",
@@ -85714,9 +85697,9 @@ window.BT.companies = [
    "Neuromuscular"
   ],
   "market": {
-   "price": 10.99,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 216,
+   "price": 11.7,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 230,
    "sharesBasicM": 19.624,
    "sharesDilutedM": 20.3,
    "sharesNote": "Basic: 19,624,374 shares on the 10-Q cover as of 2026-10-30 (one class, no ADRs); finviz shows 19.83M, which does not match the cover and is not used. Diluted: basic plus 0.572M restricted stock units (572,263 outstanding at 9/30, counted in full) plus about 0.1M estimated in-the-money options (4.38M options carry a $33.90 weighted-average strike, so nearly all are out of the money at $13.28); no warrants, pre-funded warrants or convertibles. Q3 diluted EPS of $0.70 on $14.2M net income implies about 20.2M weighted diluted shares, which supports about 20.3M. Cash: $259.5M at 2026-09-30 plus the $20.0M Takeda milestone received in Nov 2026 (a $20.0M receivable at 9/30) = $279.5M; this is an operating receipt, not a financing, and it is before Q4 burn of about $25M and before open-market buybacks (about $3.4M of the Sept program planned before 2027-02-28 plus the new $5M), whose shares are not removed from the count. No ATM sales in 2026; 4.29M shares were sold under the ATM in earlier years for about $228.6M net.",
@@ -86148,9 +86131,9 @@ window.BT.companies = [
    "Hyperammonaemia in urea cycle disorders (hepatic encephalopathy later)"
   ],
   "market": {
-   "price": 11.29,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 202,
+   "price": 10.35,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 185,
    "sharesBasicM": 17.9,
    "sharesDilutedM": 17.9,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -86164,7 +86147,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 17.353,
-   "week52Low": 7.63
+   "week52Low": 7.73
   },
   "valuation": {
    "discountRatePct": 12,
@@ -86313,9 +86296,9 @@ window.BT.companies = [
    "Ophthalmic complications of DEB (eye drop)"
   ],
   "market": {
-   "price": 339.3,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 10043,
+   "price": 346.5,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 10256,
    "sharesBasicM": 29.6,
    "sharesDilutedM": 29.6,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -86329,7 +86312,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 382.535,
-   "week52Low": 231.685
+   "week52Low": 231.905
   },
   "valuation": {
    "discountRatePct": 9,
@@ -86763,9 +86746,9 @@ window.BT.companies = [
    "Hematology"
   ],
   "market": {
-   "price": 6.62,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 613,
+   "price": 6.905,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 639,
    "sharesBasicM": 92.566,
    "sharesDilutedM": 95.1,
    "sharesNote": "Basic = 91,878,694 shares on the 10-Q cover (6 Nov 2026) plus 687,758 shares sold to Oberland affiliate TPC Investments III at $7.27 on 9 Nov 2026 (10-Q Note 13); TPC may buy up to $25.0M in total, and the remaining ~$20M is not counted. Diluted adds about 0.5M in-the-money options and about 2.0M RSUs, both estimated: the FY2025 10-K shows 15,789,007 options and 1,461,879 unvested RSUs at 31 Dec 2025, most options are out of the money (the draft's $14.35 average strike was not re-verified), and the 10-Q gives no 2026 counts. The 10-Q lists 23.66M anti-dilutive equivalents in all, which include out-of-the-money options. Excluded: PSUs (2,286,667 shares not probable to vest), 26,078 Hercules warrants at $14.38 and out-of-the-money options. No pre-funded warrants or convertible notes. Cash = $492.1M at 30 Sep 2026 (cash $57.9M plus short-term investments $434.2M) plus about $43.4M net of the 9 Nov financing: $50.0M Oberland loan plus $5.0M equity, less about $11.6M to settle Hercules (principal, end-of-term charge, interest, legal fees). Loan fees and any original issue discount are not disclosed and are not deducted; the draw is described as $50M before fees. Cash burned since 30 Sep (about $68M a quarter) is not deducted.",
@@ -86779,7 +86762,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 31.62,
    "analystRatingSummary": "16 analysts: 12 Strong Buy, 3 Buy, 1 Hold; mean target $31.62, median $28, range $15 to $76 (stockanalysis.com, Nov 2026). Finviz shows 10 Buy, 5 Hold of 15 with the same mean target.",
    "week52High": 13.9,
-   "week52Low": 6.13
+   "week52Low": 6.08
   },
   "valuation": {
    "discountRatePct": 10.5,
@@ -87513,9 +87496,9 @@ window.BT.companies = [
    "Respiratory"
   ],
   "market": {
-   "price": 155.21,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 17782,
+   "price": 159.3,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 18251,
    "sharesBasicM": 114.57,
    "sharesDilutedM": 122.3,
    "sharesNote": "Basic: 85,371,397 common shares at 23 Oct 2026 (10-Q cover) plus 13,383,700 sold in the November 2026 offering (11,638,000 base shares and the 1,745,700-share option, exercised in full on 24 Nov 2026; closed 25 Nov 2026; 8-K of 24 Nov 2026 and Schedule 13D/A) = 98,755,097 common shares; the prospectus supplement gives 98,709,203 on its 30 Sep 2026 base. Plus 15,815,253 pre-funded warrants (exercise price $0.0001, no expiry, none exercised in 2026; the company counts them in its per-share figures) = 114,570,350, or 114.57M. Market value $155.21 x 114.57M = $17,782M. No company-stated count after 25 Nov 2026 was found. Diluted, by the treasury-stock method at $155.21: 8,629,352 options at a weighted average exercise price of $44.30 (30 Sep 2026; all grant prices given are below the share price) bring $382.3M, which buys back 2.463M shares, so 6.166M net; 1,501,129 unvested restricted stock units counted in full; performance stock options 88,000 at $30.17 and 95,000 granted in 2026 (strike not disclosed; I take the $92.75 average 2026 option grant price), 0.109M net; the 359,395 performance units granted in 2025 and 2026 are inside the unit table and are not added again (the 10-Q note gives the 761,739 units granted in the nine months as 688,067 with service conditions plus 73,672 with performance conditions; the first draft counted them twice); less about 0.046M for options exercised between 30 Sep and 23 Oct 2026, which are already in the 23 Oct share count. Diluted = 114.570 + 6.166 + 1.501 + 0.109 - 0.046 = 122.30M. The option table's heading covers options with service and with performance conditions and its total equals the two plan totals in the prospectus supplement, so the 183,000 performance options may be inside it as well; if so the count is 122.19M and the value $33.23. At the mean analyst target of $189.18 the options net to 6.609M and the performance options to 0.12M, so diluted would be about 122.75M. Not counted: 6,342,748 shares available for future grant under the 2020 plan and 2,716,358 under the purchase plan, and about $280M of unused at-the-market capacity (my arithmetic: $500.0M less $219.9M sold).",
@@ -87529,7 +87512,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 189.18,
    "analystRatingSummary": "23 analysts (stockanalysis.com, updated 14 Dec 2026; secondary): 15 Strong Buy, 5 Buy, 3 Hold; mean target $189.18, median $194, range $134 to $251. Consensus revenue $99.9M for 2026 and $40.6M for 2027 (collaboration revenue). A Benzinga page, seen only in a search summary, gives a mean of $138.44 as of 11 Dec 2026, probably including targets set before the 23 Nov 2026 results; the stockanalysis figure is used. Visible Alpha consensus after the readout (S&P Global, 2 Dec 2026, seen only in a search summary): KT-621 risk-adjusted sales in atopic dermatitis of $50M in 2029, $1.7B in 2032 and $6.4B in 2040, at a 71.54% probability of success; asthma at 52.58%, risk-adjusted $1.2B by 2035.",
    "week52High": 182.26,
-   "week52Low": 66.21
+   "week52Low": 66.205
   },
   "valuation": {
    "discountRatePct": 12,
@@ -88540,9 +88523,9 @@ window.BT.companies = [
    "Cell therapy"
   ],
   "market": {
-   "price": 4.96,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 314,
+   "price": 5.86,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 370,
    "sharesBasicM": 63.22,
    "sharesDilutedM": 65.6,
    "sharesNote": "Basic 63,221,970 shares at 6 Nov 2026 per the Q3 10-Q cover (62,537,376 at 30 Sep 2026); 4.71 x 63.22 = $297.8M. The 0.68M-share rise after quarter end is unexplained in the pages I could read (at-the-market sales, option exercises or RSU vesting). Diluted adds an estimated 0.9M in-the-money option shares by the treasury method and about 1.5M RSUs. Basis: XBRL shows 9.94M options outstanding at a $6.08 average strike and 3.69M exercisable at $5.01 on 30 Sep 2026; because even the exercisable average is above $4.71, I assume only about 2.5M options are in the money at an average strike near $3.0 (2026 exercises raised about $3.5 a share). RSUs were 1.28M at 31 Dec 2025 and are not disclosed at 30 Sep 2026, so 1.5M is an estimate. No pre-funded warrants or convertible notes found (424B5 of 2 Apr 2026 lists none). The draft's 3.3M option shares rested on an unsupported strike mix and are cut. Cash excludes any at-the-market proceeds after 30 Sep 2026 (not disclosed in the pages I could read; at most about $3M).",
@@ -89228,9 +89211,9 @@ window.BT.companies = [
    "B-cell lymphoma"
   ],
   "market": {
-   "price": 16.7,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 3239,
+   "price": 19.475,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 3778,
    "sharesBasicM": 193.97,
    "sharesDilutedM": 199.5,
    "sharesNote": "387,938,033 ordinary shares at 2026-09-30 (Q3 6-K note 11) = 193.97M ADS equivalents at 2 ordinary shares per ADS; stockanalysis and finviz show the same 193.97M. Diluted adds about 5.5M ADS equivalents (estimate): Q3 2026 diluted minus basic weighted shares was 12.7M ordinary shares (400.3M vs 387.6M) at a Q3 average price well above $17.64, scaled down for the current price. Option and RSU counts are not disclosed in the 6-K. No convertibles or pre-funded warrants. Cash is the 2026-09-30 balance; the 6-K lists no subsequent events and no financing since. The June 2026 offering (7.7M ADS at $29.35, about $212M net per the Q2 release) is already in the cash and share counts.",
@@ -89826,9 +89809,9 @@ window.BT.companies = [
    "Dermatology"
   ],
   "market": {
-   "price": 31.93,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2041,
+   "price": 33.05,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2112,
    "sharesBasicM": 63.907,
    "sharesDilutedM": 65.897,
    "sharesNote": "One ADS per ordinary share. Estimate 63.907M after subtracting 1.99M treasury purchases from 65.897M issued. Retain 65.897M diluted as a conservative proxy for awards. No additional buyback credit.",
@@ -90254,9 +90237,9 @@ window.BT.companies = [
    "Inhaled therapeutics"
   ],
   "market": {
-   "price": 66.19,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 5964,
+   "price": 64.38,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 5801,
    "sharesBasicM": 90.106,
    "sharesDilutedM": 100.2,
    "sharesNote": "Basic: 90,106,442 shares on the 10-Q cover as of 28 Oct 2026 (single class; stockanalysis shows 89.73M from the 30 Sep balance sheet). Diluted adds about 5.8M net option shares (7.71M options were excluded from Q3 EPS as anti-dilutive; weighted-average strike not found, assumed about $14, unverified) plus 4.28M RSUs. No warrants, convertibles or pre-funded warrants found. Cash is the 30 Sep 2026 balance; no equity financing found since. The $380.7M net settlement outflow is carried in otherAssetsUSDm, not in cash.",
@@ -90925,9 +90908,9 @@ window.BT.companies = [
    "Protein replacement"
   ],
   "market": {
-   "price": 2.75,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 288,
+   "price": 2.88,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 301,
    "sharesBasicM": 104.635,
    "sharesDilutedM": 111.4,
    "sharesNote": "Basic = 104,634,619 common shares on the 10-Q cover (as of 2026-11-10), equal to the 30 Sep balance sheet count, so no ATM sales between 1 Oct and 10 Nov. Diluted adds 5.0M common from 500,000 Series A convertible preferred (10 common per preferred, 9.99% holder ownership cap, no voting rights; holder identity not verified), 1.246M RSUs (including 0.2M performance units not yet probable), and about 0.5M net shares from in-the-money options by the treasury method (estimate: 11,650,891 options at a $5.66 weighted-average strike, of which 6.23M exercisable at $7.37, so only a minority are below $3.16; strike distribution not seen). No pre-funded warrants found in the excerpts read. Stockanalysis shows 105.13M shares (104.63M plus 0.5M preferred shares counted one-for-one, which understates conversion); Finviz shows 103.88M, which does not match the 10-Q.",
@@ -91338,9 +91321,9 @@ window.BT.companies = [
    "Neurology"
   ],
   "market": {
-   "price": 12.09,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 802,
+   "price": 11.83,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 784,
    "sharesBasicM": 66.3,
    "sharesDilutedM": 73.6,
    "sharesNote": "Basic: 66,299,347 common shares at 2 Nov 2026 per the Q3 10-Q cover (includes the full 22.08M-share IPO with greenshoe and 41.16M shares from preferred conversion). Diluted adds about 7.3M by the treasury method at $13.73: about 9.62M options at a $3.51 average strike (9,852,834 at 31 Mar 2026 per the 424B4, less 227,989 exercised in 2026) give about 7.16M, and 240,107 options at $8.16 give about 0.10M. The 533,013 IPO-date options at $18.00 are out of the money and excluded. Post-IPO grants, RSUs and the exact 30 Sep 2026 option balance were not retrievable (the 10-Q text fetched was truncated before the equity note), so the diluted count is an estimate. No pre-funded warrants were found, and the 2026 convertible notes already converted into 1,957,755 shares at the IPO. No financing since quarter end; cash is the 30 Sep 2026 balance sheet figure.",
@@ -91831,9 +91814,9 @@ window.BT.companies = [
    "Friedreich ataxia"
   ],
   "market": {
-   "price": 3.15,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 261,
+   "price": 3.26,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 270,
    "sharesBasicM": 82.79,
    "sharesDilutedM": 95.5,
    "sharesNote": "Basic 82,788,599 shares on the 10-Q cover (as of 2026-11-12); market cap = 3.90 x 82.79 = 322.9. The count was 82,786,036 on 2026-09-30, so no ATM sales were made from 1 Oct to 12 Nov; later sales are unknown. Diluted adds 7.35M pre-funded warrants (7,346,269), 3.60M net shares from 13,009,536 common warrants struck at $2.82 (treasury method at $3.90), about 0.3M net shares from 6,988,375 options (average strike $7.68; aggregate intrinsic value only $0.4M at the $2.74 Sept 30 price, so the in-the-money count is an estimate) and 1.48M unvested RSUs and PRSUs (904,048 + 576,930). Warrant exercise proceeds (about $37M if all exercised) are not added to cash. No financing closed after 2026-09-30, so cash is the quarter-end figure.",
@@ -92271,9 +92254,9 @@ window.BT.companies = [
    "3L+ large B-cell lymphoma (PiNACLE pivotal)"
   ],
   "market": {
-   "price": 13.71,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 439,
+   "price": 14.32,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 459,
    "sharesBasicM": 32.03,
    "sharesDilutedM": 39.43,
    "sharesNote": "Diluted estimate from the underlying research. November private placement of 7.428M shares. Assume $75M net on $80M gross.",
@@ -92603,9 +92586,9 @@ window.BT.companies = [
    "Obesity (monthly GLP-1/GIP prodrug)"
   ],
   "market": {
-   "price": 83.49,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 4581,
+   "price": 78.92,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 4330,
    "sharesBasicM": 54.87,
    "sharesDilutedM": 54.87,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. Assume base December offering closes at the announced terms, with $375.6M net proceeds and 5.265M shares. No overallotment.",
@@ -93016,9 +92999,9 @@ window.BT.companies = [
    "Cardiovascular"
   ],
   "market": {
-   "price": 10.97,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1427,
+   "price": 11.14,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1449,
    "sharesBasicM": 130.11,
    "sharesDilutedM": 133.1,
    "sharesNote": "ADS ratio: 1 ADS = 10 ordinary shares (20-F cover). Basic = about 1,301.1M ordinary shares = 130.11M ADS equivalents (finviz and stockanalysis, 2026-11-27; 20-F cover 1,296.86M at 2026-06-30 and 1,300.85M at 2026-08-27). 11.61 x 130.11 = 1,510.5. The count after 2026-08-27 is not confirmed from a filing (Appendix 2A of 2026-10-14 is image-only). Diluted adds about 2.9M ADS equivalents: the annual report lists 87.27M ordinary options (2026-10-13); at US$11.61 per ADS, i.e. about A$1.74 per ordinary share at AUD/USD 0.6661 (RBA, 2026-11-27), about 56M are in the money (strikes below A$1.74) and the treasury method gives about 29.5M net ordinary shares. Out of the money and excluded: Oaktree warrants 884,838 ADS at US$14.36; credit-line warrants over 3,225,756 ordinary shares at A$3.20 (shareholders approved the grant to Dr George on 2026-11-10); September 2025 note-facility warrants over 1.6M ordinary at A$2.52 plus 400,000 ADS warrants at US$16.25. Not counted for lack of strike or size (unverified): the rest of Dr Gregory George's 10.43M warrants and RSUs under the plan approved on 2026-11-10. No convertible notes outstanding. Cash is the 2026-09-30 balance; no financing since, so no extra shares.",
@@ -93669,9 +93652,9 @@ window.BT.companies = [
    "X-linked retinitis pigmentosa"
   ],
   "market": {
-   "price": 8.3,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 811,
+   "price": 8.08,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 789,
    "sharesBasicM": 97.7,
    "sharesDilutedM": 97.7,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -93982,9 +93965,9 @@ window.BT.companies = [
    "Moderately severe to severe haemophilia A"
   ],
   "market": {
-   "price": 0.457,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 17,
+   "price": 0.616,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 23,
    "sharesBasicM": 37.8,
    "sharesDilutedM": 37.8,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -93998,7 +93981,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 1.87,
-   "week52Low": 0.4282
+   "week52Low": 0.413
   },
   "valuation": {
    "discountRatePct": 12,
@@ -94166,9 +94149,9 @@ window.BT.companies = [
    "Primary biliary cholangitis (pruritus)"
   ],
   "market": {
-   "price": 112.25,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 7330,
+   "price": 108.04,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 7055,
    "sharesBasicM": 65.3,
    "sharesDilutedM": 72,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -94182,7 +94165,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 130,
-   "week52Low": 66.63
+   "week52Low": 70.76
   },
   "valuation": {
    "discountRatePct": 10.5,
@@ -94599,9 +94582,9 @@ window.BT.companies = [
    "Rheumatology"
   ],
   "market": {
-   "price": 13.965,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1189,
+   "price": 14.525,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1236,
    "sharesBasicM": 85.107,
    "sharesDilutedM": 86.3,
    "sharesNote": "Basic = 85,106,685 Class A shares on the 10-Q cover (1 Nov 2026); no Class B, Class C or preference shares are outstanding; 13.22 x 85.107 = $1,125.1M (Finviz and stockanalysis show 85.11M). Diluted adds 1.0M pre-funded warrants from the June 2026 offering ($0.0001 exercise price, no expiry; the 30 Sep share count equals the 30 Jun count plus the 1.5M over-allotment shares, so none were exercised) and about 0.2M net shares from in-the-money options by the treasury method (2.61M options at a weighted-average strike of $14.75, 0.48M exercisable at $14.89; the in-the-money slice is my estimate because the strike distribution was not read). 0.50M unvested restricted stock awards are assumed to be inside the basic count. No convertibles. Cash is the 30 Sep 2026 balance: the cover count on 1 Nov equals the 30 Sep count and no ATM shares were sold in Q3, so no post-quarter proceeds are added.",
@@ -95201,9 +95184,9 @@ window.BT.companies = [
    "Diabetes"
   ],
   "market": {
-   "price": 4.19,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1348,
+   "price": 4.37,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1406,
    "sharesBasicM": 321.64,
    "sharesDilutedM": 345.72,
    "sharesNote": "Basic: 321,640,118 common shares at 23 Oct 2026 (10-Q cover, R1); 4.06 x 321.64 = $1,305.9M. Diluted adds 2.41M pre-funded warrants ($0.01 strike, 2,412,632 outstanding at 30 Sep 2026), 5.73M net shares from 11.88M options at a $2.10 weighted-average strike (treasury method at $4.06; 4.77M are exercisable), and 15.94M unvested RSUs, Market RSUs and performance units (all counted, no strike, which is conservative). No convertible notes remain: the $36.3M notes matured 1 Mar 2026 and were settled on 4 Mar 2026 for $35.5M cash plus 569,023 shares. No financing completed after 30 Sep 2026 (no later 8-K through 10 Nov 2026). The $200M Cantor at-the-market program (dated 26 Feb 2026) has sold no shares and is not counted.",
@@ -96088,9 +96071,9 @@ window.BT.companies = [
    "Neurology"
   ],
   "market": {
-   "price": 76.12,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 656,
+   "price": 78.27,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 675,
    "sharesBasicM": 8.62,
    "sharesDilutedM": 9.11,
    "sharesNote": "Basic: 6,776,773 common shares at 31 Oct 2026 (10-Q cover; a Form 4 filed 3 Dec 2026 shows a director exercising 8,400 options on 1 Dec 2026, already in the diluted count; no offering or at-the-market sale in the SEC's filing list to 14 Dec 2026) plus 1,843,303 pre-funded warrants at $0.001 that never expire (882,761 from the December 2024 private placement, 960,542 from the September 2025 offering), which the company already counts in its weighted basic shares = 8,620,076; $78.84 x 8.62M = $679.6M. Diluted adds 128,652 unvested restricted stock units and options by the treasury method: 720,954 options at a weighted average exercise price of $43.94 at 30 Sep 2026 (10-Q). Using that one average would understate dilution, because 143,993 options priced above $75 pull it up. The 10-Q gives the options by price range but not the average price within each range; at the midpoints of the two ranges above $75 ($87.50 for 57,293 and $112.50 for 86,700, about $14.8M of exercise money) the 576,961 options below $75 carry about $16.9M, a weighted price of about $29.31 (consistent with the $28.55 average of the 441,295 exercisable options). At $78.84 they add 576,961 - $16.9M / $78.84 = about 362,000 net shares (my arithmetic). Diluted = 8,620,076 + 128,652 + 362,454 = about 9.11M. The bounds from the range edges are 8.99M to 9.17M. At the mean analyst target of $127.85 every option is in the money: 720,954 - $31.68M / $127.85 = about 473,000 net, about 9.22M diluted. The option counts are at 30 Sep 2026 and the common count at 31 Oct 2026, so up to 14,153 shares issued in October on exercises may be counted twice. No other warrants, performance units, convertibles or share purchase plan (10-Q notes; EDGAR full-text search). Not counted: about 865,000 shares available under the 2026 Stock Incentive Plan.",
@@ -96786,9 +96769,9 @@ window.BT.companies = [
    "DLL3-positive small cell lung cancer (and other neuroendocrine tumours)"
   ],
   "market": {
-   "price": 2.615,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 100,
+   "price": 2.35,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 90,
    "sharesBasicM": 38.3,
    "sharesDilutedM": 38.3,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -96802,7 +96785,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 5.36,
-   "week52Low": 2.39
+   "week52Low": 2.22
   },
   "valuation": {
    "discountRatePct": 12,
@@ -97037,9 +97020,9 @@ window.BT.companies = [
    "Neurology"
   ],
   "market": {
-   "price": 6.17,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 371,
+   "price": 7.06,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 425,
    "sharesBasicM": 60.19,
    "sharesDilutedM": 64.35,
    "sharesNote": "Basic-equivalent: 56,207,896 shares at 11 Nov 2026 on the cover of the Q3 10-Q (53,480,385 voting and 2,727,511 non-voting; the non-voting shares convert 1:1 at the holder's option, subject to a 4.99% to 19.99% ownership cap) plus 3,983,168 pre-funded warrants from the August 2026 placement (exercise price $0.0001, no expiry; the 10-Q counts them in basic weighted shares) = 60,191,064, or 60.19M; $7.18 x 60.19M = $432.2M. No shares issued after 11 Nov 2026 have been reported: the $100M at-the-market programme opened on 16 Nov 2026 with no sales reported. If any of the 537,999 shares added between 30 Sep and 11 Nov 2026 came from warrant exercises, this count double-counts them (the cause of the rise is not disclosed). Diluted adds 3,936,911 restricted stock units in full (30 Sep 2026; no performance units disclosed) and options by the treasury-stock method. Options: 4,807,393 at a weighted average of $14.95, of which 877,850 are exercisable at $5.38. The 10-Q gives no table by price, but its aggregate intrinsic value of $4,223K at the 30 Sep 2026 close of $10.19 equals the exercisable tranche alone (877,850 x ($10.19 - $5.38) = $4.22M), so the other 3,929,543 options (average about $17.09, my arithmetic: ($71.87M - $4.72M) / 3.93M) were all above $10.19 and are out of the money at $7.18. Exercisable: 877,850 x (1 - 5.38/7.18) = 220,074. Diluted = 60,191,064 + 3,936,911 + 220,074 = 64,348,049, or 64.35M. At the mean analyst target of $26.15: the exercisable tranche adds 697,270 and the rest about 1,361,500 (pooled at $17.09), so the count is about 66.19M. Not counted: up to 35,476 further shares owed to NeuroSolis, the seller of ML-007, on development and regulatory milestones (0.06% of the count); 2,229,491 shares available for grant and the 5% yearly evergreen; the $400M shelf and the $100M at-the-market programme filed in November 2026.",
@@ -97839,9 +97822,9 @@ window.BT.companies = [
    "Ophthalmology"
   ],
   "market": {
-   "price": 0.8501,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 99,
+   "price": 0.8257,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 96,
    "sharesBasicM": 116,
    "sharesDilutedM": 118.74,
    "sharesNote": "All counts are in ADSs (10 ADSs = 23 ordinary shares; the $0.93 price is per ADS, $0.4043 an ordinary share). Basic: 266,798,199 ordinary shares outstanding at 30 Jun 2026 (270,740,388 issued less 3,942,189 in treasury; H1 2026 balance sheet; there is no quarterly cover page because the company files a 20-F) / 2.3 = 115,999,217 ADSs, about 116.0M; no share issue is reported since June; the annual meeting counted 270,740,383 shares at 27 Jul 2026, the June issued count; sales under the at-the-market programme after June would only show in the next report. The 20-F cover gave 265,377,891 at 31 Dec 2025 and the 20-F/A 265,991,561 at 24 Mar 2026; Hillhouse's 13D/A uses 270,740,383 at 27 Jul 2026, which matches the issued count including treasury shares. $0.93 x 116.0M = $107.9M. No warrants, pre-funded warrants or convertibles. Diluted: plus 6,299,535 unvested restricted units in full (2,738,928 ADSs) = 118.74M. Options add nothing at $0.93: 34,384,145 options at a weighted average exercise price of $1.35 an ordinary share ($3.105 an ADS; the exercisable 4,838,206 at $1.43), and 24,984,053 of them vest only on share-price hurdles that are not quantified; no table by exercise price is given, and even the options exercised in 2026 were at $0.58, above $0.4043. At the mean analyst target of $8.67 ($3.77 an ordinary share) the options add 34,384,145 x (1 - 1.35/3.77) = about 22.07M ordinary shares, about 9.6M ADSs, so the count is about 128.3M. Not counted: about 10.5M ordinary shares still available under the 2025 plan and 11.96M under the 2026 plan (with a 3% yearly increase from 2027), and Visara's own 2.7M-share staff pool, which dilutes at the subsidiary.",
@@ -98713,9 +98696,9 @@ window.BT.companies = [
    "Rare neurology"
   ],
   "market": {
-   "price": 20.48,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 424,
+   "price": 20.03,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 415,
    "sharesBasicM": 20.700905,
    "sharesDilutedM": 29.2,
    "sharesNote": "Basic: 20,700,905 common shares on the 10-Q cover (as of 2026-11-05); 25.15 x 20.700905 = $520.6M. Diluted adds 7,459,225 pre-funded warrants (exercise price $0.000001 to $0.001, outstanding at 2026-09-30; any exercised before 2026-11-05 would already be in the basic count, effect not disclosed), about 0.5M net shares from 3,014,748 options (weighted average strike $22.94, 1,239,247 exercisable at $24.29; the treasury method at the average strike gives 0.27M, raised for strike dispersion), and 534,154 unvested RSUs (282,030) and probable-vesting PSUs (252,124). Cash includes the July 2026 offering (4,124,999 shares at $30.00 plus 666,666 pre-funded warrants, net $134.8M to $134.9M) and ATM sales of $61.9M net to date ($31.8M net in 9M 2026); all those shares are in the 10-Q counts. No financing since 2026-09-30 found in the filing list.",
@@ -99106,9 +99089,9 @@ window.BT.companies = [
    "Dermatology"
   ],
   "market": {
-   "price": 26.94,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 922,
+   "price": 28.645,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 980,
    "sharesBasicM": 34.215,
    "sharesDilutedM": 34.7,
    "sharesNote": "Basic 34,214,683 shares at 2026-11-06 per the 10-Q cover (x $32.62 = $1,116M). No pre-funded warrants remain: all warrants from the Feb 2026 offering were exercised by 30 Jun 2026 (10-Q Notes 1 and 6), and there are no convertible notes. Diluted adds an estimated 0.5M for in-the-money options and RSUs by the treasury method (unverified estimate): the 10-Q reports 2.51M potentially dilutive options, RSUs and PSUs in Q3 2026 but the strike table was not in the pages opened, and the colleague's 10-K reading (not re-verified) put 2.46M options at a $59.34 average strike at 31 Dec 2025, so most are out of the money. No financing is known after 30 Sep 2026; the $150M May 2026 at-the-market program had 0 shares sold at 30 Sep, and the earlier programs are exhausted.",
@@ -99122,7 +99105,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 131.92,
    "analystRatingSummary": "15 analysts: 10 Strong Buy, 1 Buy, 4 Hold, 0 Sell; mean target $131.92 (median $149.50, range $40 to $192) per stockanalysis.com, updated 2026-11-16. Finviz shows 16 analysts and a $130.18 mean target on 2026-11-25. Wedbush cut its target from $50 to $40 on 2026-11-13.",
    "week52High": 109,
-   "week52Low": 26.55
+   "week52Low": 26.54
   },
   "valuation": {
    "discountRatePct": 12,
@@ -99617,9 +99600,9 @@ window.BT.companies = [
    "Nephrology"
   ],
   "market": {
-   "price": 0.94,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 67,
+   "price": 1.04,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 75,
    "sharesBasicM": 71.704404,
    "sharesDilutedM": 74.704435,
    "sharesNote": "November 2 common shares plus 3.000031M pre-funded warrants using the Q3 weighted count. Other equity awards are excluded.",
@@ -99633,7 +99616,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "No consensus input used.",
    "week52High": 3.72,
-   "week52Low": 0.9316
+   "week52Low": 0.92
   },
   "valuation": {
    "discountRatePct": 12,
@@ -100036,9 +100019,9 @@ window.BT.companies = [
    "Targeted protein degradation"
   ],
   "market": {
-   "price": 15.86,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1733,
+   "price": 16.08,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1757,
    "sharesBasicM": 109.25,
    "sharesDilutedM": 116.9,
    "sharesNote": "Basic: 109,249,814 common shares at 30 Sep 2026 (10-Q cover); 14.76 x 109.25 = 1,612.5. Diluted adds 2.87M remaining 2022 pre-funded warrants (2,869,440 at 31 Aug 2026; the 2024 series is fully exercised), 2.77M RSUs (2,765,459), and an estimated 2.0M net shares from in-the-money options (12,919,811 outstanding at a 16.12 weighted-average strike; I assumed about 45 percent are in the money at about a 10 dollar average strike, treasury method at 14.76). No convertibles. The option split is my estimate; Q3 weighted diluted was 116.15M at a higher average share price. ESPP shares not counted. No shares were issued after 30 Sep that I could find; 300M of at-the-market capacity is unused.",
@@ -100726,9 +100709,9 @@ window.BT.companies = [
    "Neuro-oncology"
   ],
   "market": {
-   "price": 5.38,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1899,
+   "price": 5.37,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1896,
    "sharesBasicM": 353.02,
    "sharesDilutedM": 361,
    "sharesNote": "Basic: 353,017,638 shares on the 10-Q cover as of 2026-10-30 (351,923,570 Class A plus 1,000,000 Class B at 2026-09-30); 4.31 x 353.02 = 1,521.5. Diluted adds an estimated 8M net shares from options and RSUs by the treasury method; award counts are unverified (the 10-Q text I could open was truncated before the equity note; 2026 option exercises averaged about $2.05 a share, so many options are in the money). No pre-funded warrants (warrant liability is nil at 2026-09-30). The 0.75% convertible notes due 2032-07-01 convert at about $7.84 a share (127.4941 shares per $1,000; about 36.7M shares on $287.5M) with a $10.458 capped call, out of the money at $4.31, so the shares are excluded. Cash of $663.4M is the 2026-09-30 balance and already includes about $36.5M net proceeds from the July 2026 greenshoe; no financing since.",
@@ -101219,9 +101202,9 @@ window.BT.companies = [
    "Retinitis pigmentosa (liveSIGHT Phase 3)"
   ],
   "market": {
-   "price": 0.77,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 261,
+   "price": 0.8469,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 287,
    "sharesBasicM": 339.3,
    "sharesDilutedM": 339.3,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -101699,9 +101682,9 @@ window.BT.companies = [
    "Retina"
   ],
   "market": {
-   "price": 5.475,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1205,
+   "price": 5.96,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1311,
    "sharesBasicM": 220.02,
    "sharesDilutedM": 233.2,
    "sharesNote": "Basic is 220,022,840 common shares at 6 Nov 2026 (10-Q cover); 6.1 x 220.02 = 1,342.1. Diluted adds 5.82M pre-funded warrants (5,818,592 at 30 Sep 2026, exercise $0.001, verified in the 10-Q), an estimated 4.77M restricted stock units (RSUs) and an estimated 2.6M net shares from in-the-money options. The option and RSU totals and the average strike are not in the 10-Q text I could read, so they are unverified estimates carried from the draft (treasury method; 2026 grants were struck at $9.50-$11.12 and are out of the money at $6.10). The 1.5M performance stock units and 2.75M performance options with $15-$30 price hurdles are excluded. No convertible notes. No financing is listed in company releases from 30 Sep to 24 Nov 2026, so cash is the quarter-end balance.",
@@ -101714,7 +101697,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 50.4,
    "consensusPriceTargetUSD": 25.73,
    "analystRatingSummary": "12 analysts: 8 Strong Buy, 4 Buy, 0 Hold; mean target $25.73, median $28, range $14-$34 per stockanalysis.com, Nov 2026 (finviz shows 13 Buy, 1 Hold, mean $26.38).",
-   "week52High": 14.64,
+   "week52High": 13.21,
    "week52Low": 5.22
   },
   "valuation": {
@@ -102374,9 +102357,9 @@ window.BT.companies = [
    "Endocrine therapy"
   ],
   "market": {
-   "price": 7.44,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 652,
+   "price": 7.37,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 646,
    "sharesBasicM": 87.606,
    "sharesDilutedM": 104.9,
    "sharesNote": "Basic = 87,606,263 common shares (10-Q cover, as of 2026-11-05); price x basic shares = 8.20 x 87.606 = $718.4M. The cover adds 13,594,149 pre-funded warrant shares (exercise price $0.0001, no expiry, immediately exercisable subject to 9.99% to 19.99% beneficial-ownership caps: 4,104,149 from the 2024 private placement, 3,420,000 and 6,070,000 from the Nov 2024 and Jan 2025 exchanges), counted as shares. Options: 18,298,841 outstanding at a weighted average $12.50 (roll-forward in the 10-Q: 14,429,539 at $8.89 at 2025-12-31, plus 5,538,239 granted in 2026 at $20.47, less 890,265 exercised at $5.35 and 778,672 forfeited at $10.50). Neither the 10-Q nor the 10-K gives a table by strike range, so the in-the-money count cannot be read directly. The 10-Q gives aggregate intrinsic value of $30.99M at the 2026-09-30 close of $8.64 (vested $20.95M). Treasury-method net shares at price P equal aggregate intrinsic value at P divided by P, and intrinsic value at $8.20 is $30.99M less $0.44 per in-the-money option, so for 4M to 12.8M in-the-money options the net count is 3.1M to 3.5M; I use 3.3M (the 2026 grants at about $20 and the 668,750 market-based options with price hurdles are out of the money). RSUs 367,515 added in full = 0.37M. 33,081 contingent ESPP shares excluded. No other warrants or convertible notes in the 10-Q. Diluted = 87.606 + 13.594 + 3.3 + 0.37 = 104.9M. With pre-funded warrants counted the market cap is 101.2M x $8.20 = $829.8M. No shares were sold after quarter end that the filings show: the count rose only from 87,537,824 (2026-09-30) to 87,606,263 (2026-11-05), in line with option exercises; the $200M ATM (TD Cowen) is still in place, with 1,712,739 shares sold in 9M 2026 at $24.92 for $41.9M net.",
@@ -102389,7 +102372,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 35.5,
    "analystRatingSummary": "12 analysts (S&P Global via stockanalysis.com, page checked 2026-12-01): 9 Strong Buy, 2 Buy, 1 Hold, 0 Sell; mean and median target $35.50, range $13 to $59. Recent actions: Goldman Sachs Buy cut from $18 to $13 (2026-11-11); Citi Buy $59 (2026-11-11); Guggenheim initiated Buy at $35 (2026-11-05); H.C. Wainwright Buy $36 (2026-09-21); LifeSci Capital Buy $16 (2026-09-19). The mean is stale against an $8.20 stock.",
-   "week52High": 35.13,
+   "week52High": 32,
    "week52Low": 6.235
   },
   "valuation": {
@@ -103060,9 +103043,9 @@ window.BT.companies = [
    "Complement disease"
   ],
   "market": {
-   "price": 14.78,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1101,
+   "price": 14.96,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1114,
    "sharesBasicM": 74.46,
    "sharesDilutedM": 88.77,
    "sharesNote": "Basic: 74,463,571 common shares at 2026-11-11 per the Q3 2026 10-Q cover (74,225,198 at 2026-09-30 on the balance sheet). Diluted adds 6.53M shares from the 2029 convertible notes ($40.322M principal x 161.81 shares per $1,000; conversion price about $6.18, deep in the money) and 7.78M net option shares by the plain treasury method at $14.66 (16,846,215 options outstanding at 2026-09-30, weighted average strike $7.89, so 16.846M x (1 - 7.89/14.66)). The GAAP method that also counts $30.7M of unrecognized compensation as proceeds would give about 5.7M; the draft's 6.7M matched neither and was replaced. No pre-funded warrants appear in the 10-Q; RSU count not found (unverified). The 500,000 CEO performance options (strike $17.88, hurdles $25-$40) are out of the money and excluded. No financing since quarter end; the $150M at-the-market program is unused (zero shares issued in 2026).",
@@ -103628,9 +103611,9 @@ window.BT.companies = [
    "Lung cancer"
   ],
   "market": {
-   "price": 8.3,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 863,
+   "price": 8.73,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 907,
    "sharesBasicM": 103.931597,
    "sharesDilutedM": 112.5,
    "sharesNote": "Basic = 103,931,597 common shares (10-Q cover, as of 2026-11-09; 103,865,706 at 2026-09-30); price x basic = 8.25 x 103.932 = $857.4M. Pre-funded warrants: 4,463,636 outstanding and unexercised at 2026-09-30 (exercise price $0.0001; from the May 2025 private placement of 14,130,313 shares and 5,100,532 pre-funded warrants at $6.50), counted as shares; the 65,891-share rise in the basic count from 2026-09-30 to 2026-11-09 is small, so any double count is under 0.1M. Options: 17,138,356 outstanding at a weighted average $6.99 (10-Q); intrinsic value $112.5M at the 2026-09-30 close of $13.47 equals 17.14M x (13.47 - 6.99) = $111M, so every option was in the money then. At $8.25 the strike table is not published, so the in-the-money count is estimated: exercisable 10,494,572 at $5.94; unvested 6,643,784 at about $8.65 (derived), of which the 2026 grants (3,896,158 at $8.60, less forfeits) and most 2025 grants (3,534,498 at $8.48) are out of the money at $8.25. Taking about 9.3M in-the-money options at an average strike of about $5.6, treasury method = 9.3M x (8.25 - 5.6) / 8.25 = about 3.0M net shares (range 2.6M to 3.4M; the estimate is not checkable without a strike table). RSUs 1,112,252 added in full. No other warrants, no convertible notes. Diluted = 103.932 + 4.464 + 3.0 + 1.112 = 112.5M. The Jefferies ATM (up to $200M, filed 2026-02-23) sold 4,698,400 shares at $12.96 for $59.9M net in 2026 and nothing in Q3; about $139M of capacity remains and is not counted. With pre-funded warrants the market cap is 108.396M x $8.25 = $894.3M.",
@@ -104284,13 +104267,13 @@ window.BT.companies = [
    "Dermatology"
   ],
   "market": {
-   "price": 121.75,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 10884,
-   "sharesBasicM": 89.4,
-   "sharesDilutedM": 96.34,
-   "sharesNote": "Basic-equivalent: 67,822,359 common shares at 31 Oct 2026 (10-Q cover; no later count found in the SEC filing list to 9 Dec 2026) + 5,706,188 pre-funded warrants at 30 Sep 2026 (exercise $0.001 to $0.01) + 94,497 Series B non-voting convertible preferred at about 83.3332:1 = 7,874,739 common = 81,403,286; $106.01 x 81.40M = $8,630M. The common count is a month later than the preferred and warrant counts, so up to 594,787 shares (the rise in common from 30 Sep to 31 Oct, source not stated, and the 10-Q has no subsequent-events note to explain it) may be counted twice if they came from conversions or warrant exercises. If any did, the count is too high by up to 0.6M shares (0.7%); it is kept, which is the cautious side. Diluted by the treasury-stock method at $106.01: 5,204,408 options at a weighted $23.12 (proceeds $120.3M buy back 1,135,043, net 4,069,365) + 2,467,590 employee warrants at $7.80 (net 2,286,030) + 577,850 restricted stock units in full = 88,336,531 (about 88.34M; $9,365M at the price). The 458,486 restricted stock awards are taken to be within issued common (not confirmed). No performance units or convertible debt. The option average nets options above and below the price; no breakdown by exercise price was found. At the mean analyst target of $156.17 the diluted count is 88,759,409. Not ADSs. Not counted: $500M of at-the-market capacity unused at 30 Sep 2026; any sales after that date were not found. Update 16 Dec 2026 (daily update): plus 8,000,000 common shares sold at $100.00 in the upsized public offering priced 15 Dec 2026 (no pre-funded warrants; closing expected about 17 Dec), added to both counts (81.4 to 89.4M basic, 88.34 to 96.34M diluted); the underwriters' 1,200,000-share option is not counted. Cash = $1206.6M plus $754.0M expected net proceeds = $1960.6M (balance-sheet date kept at 30 Sep 2026).",
-   "cashUSDm": 1960.6,
+   "price": 119.61,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 10837,
+   "sharesBasicM": 90.6,
+   "sharesDilutedM": 97.54,
+   "sharesNote": "Basic-equivalent: 67,822,359 common shares at 31 Oct 2026 (10-Q cover; no later count found in the SEC filing list to 9 Dec 2026) + 5,706,188 pre-funded warrants at 30 Sep 2026 (exercise $0.001 to $0.01) + 94,497 Series B non-voting convertible preferred at about 83.3332:1 = 7,874,739 common = 81,403,286; $106.01 x 81.40M = $8,630M. The common count is a month later than the preferred and warrant counts, so up to 594,787 shares (the rise in common from 30 Sep to 31 Oct, source not stated, and the 10-Q has no subsequent-events note to explain it) may be counted twice if they came from conversions or warrant exercises. If any did, the count is too high by up to 0.6M shares (0.7%); it is kept, which is the cautious side. Diluted by the treasury-stock method at $106.01: 5,204,408 options at a weighted $23.12 (proceeds $120.3M buy back 1,135,043, net 4,069,365) + 2,467,590 employee warrants at $7.80 (net 2,286,030) + 577,850 restricted stock units in full = 88,336,531 (about 88.34M; $9,365M at the price). The 458,486 restricted stock awards are taken to be within issued common (not confirmed). No performance units or convertible debt. The option average nets options above and below the price; no breakdown by exercise price was found. At the mean analyst target of $156.17 the diluted count is 88,759,409. Not ADSs. Not counted: $500M of at-the-market capacity unused at 30 Sep 2026; any sales after that date were not found. Update 16 Dec 2026 (daily update): plus 8,000,000 common shares sold at $100.00 in the upsized public offering priced 15 Dec 2026 (no pre-funded warrants; closing expected about 17 Dec), added to both counts (81.4 to 89.4M basic, 88.34 to 96.34M diluted); the underwriters' 1,200,000-share option is not counted. Cash = $1206.6M plus $754.0M expected net proceeds = $1960.6M (balance-sheet date kept at 30 Sep 2026). Update 18 Dec 2026 (daily update): the offering closed on 17 Dec with the underwriters' 1,200,000-share option exercised in full (9,200,000 shares in all), so 1.2M more shares were added to both counts and cash rose by $113.1M ($867.1M expected net with the option less the $754.0M already counted). The 2,053,472 shares sold at the market after 30 Sep 2026 for $207.6M gross are still not counted: no net figure is stated and up to 0.59M of them may already be in the 31 Oct count.",
+   "cashUSDm": 2073.7,
    "cashDate": "2026-09-30",
    "debtUSDm": 0,
    "debtNote": "No borrowings at 30 Sep 2026 (reported); a 2024 related-party note was converted into equity in 2024. Total liabilities $33.9M: payables $14.4M, accruals $16.5M, operating leases $2.9M (left out by the tracker's definition). No royalty financing, deferred revenue or contingent consideration. Owed but not on the balance sheet: Paragon milestones of up to $15.0M on ORKA-001, $15.0M on ORKA-002 and $22.0M on ORKA-003; Halozyme milestones of up to $21.5M (development and regulatory) and $150.0M (sales); royalties to Paragon, Halozyme and possibly WuXi. Each is charged once: Paragon's and Halozyme's development and regulatory milestones on modelled drugs are in the lines' remaining cost, and Halozyme's sales milestones in ORKA-001's margin.",
@@ -104299,7 +104282,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 156.17,
    "analystRatingSummary": "13 analysts (S&P Global data on stockanalysis.com, updated 2 Dec 2026): 11 Strong Buy, 2 Buy; mean target $156.17, median $155.50, range $117 to $200. Latest: H.C. Wainwright $120 (2 Dec 2026), LifeSci Capital $189 (25 Nov), UBS $130, Piper Sandler $180 and Guggenheim $200 (10 Nov). Other aggregators show $146.89 to $156.17 (unverified).",
-   "week52High": 123.795,
+   "week52High": 124.44,
    "week52Low": 25.23
   },
   "valuation": {
@@ -105227,9 +105210,19 @@ window.BT.companies = [
     "name": "Oruka release: pricing of upsized $800 million public offering (via StockTitan, 2026-12-15)",
     "date": "2026.12.16",
     "url": "https://www.stocktitan.net/news/ORKA/oruka-therapeutics-announces-pricing-of-upsized-800-million-suy7yd6r2sjm.html"
+   },
+   {
+    "name": "Oruka 8-K: offering closed, underwriters' option exercised in full",
+    "date": "2026.12.17",
+    "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026130514/ea0315846-8k_oruka.htm"
+   },
+   {
+    "name": "Oruka prospectus supplement: expected net proceeds with and without the option",
+    "date": "2026.12.15",
+    "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026130195/ea0315712-424b5_oruka.htm"
    }
   ],
-  "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; drugs, trials and regulatory; market and competitors) compiled that day from SEC filings, company releases, ClinicalTrials.gov, DailyMed, AbbVie, J&J, BMS and Lilly reports and PubMed. Three company releases were read in copies on Finviz and BioSpace (marked secondary host); trade-press items are marked secondary. Checked again on 9 Dec 2026: the EVERLAST-A 52-week data were not out (one web search). Skyrizi's PASI 100 in UltIMMa-1 and UltIMMa-2 could not be read in the papers (the PubMed abstract gives only PASI 90, 75.3% and 74.8%); the record uses the per-trial Week 16 figures in Skyrizi's US label (revised October 2026), read on DailyMed by the second check. That Apogee's antibodies came from Paragon was confirmed in Apogee's filed licence agreement with Paragon of 4 Nov 2022. Model check (engine run on the final inputs, valuation date 2026.9, discount rate 12%, tax 21%): ORKA-001 in psoriasis $503M (93% of the drug value), ORKA-002 in psoriasis $33M (6%), ORKA-002 in hidradenitis $3M (under 1%); drugs $538M; plus cash $1,207M = equity $1,745M; $19.75 per diluted share (-81% against $106.01). After costs $13.46 (-87%; present value of the spending $617M; the $190M raise counted at the model value of $19.75, the lower of that and the price, 9.6M new shares), or $12.77 (-88%) with no raise; stress test $13.66 (-87%; every line is in Phase 2, so the stress test counts cash only); stress test after costs $3.75 (-96%; it also takes off $412M of development the model sets against the Phase 2 lines), $2.01 with no raise. At the 9 Dec 2026 price of $97.225 the gaps are -80% and -86%. The build flags a model value more than 75% below the price for checking; the inputs were checked and left as the evidence sets them. What the price assumes: the market pays $7.42B above cash on basic-equivalent shares ($8.16B on the diluted count) for the drugs. The model value equals $106.01 at ORKA-001 peak sales of about $21.8B (value after costs: about $23.4B); at $97.225, about $19.8B and $21.4B. With approval certain the price needs about $9.8B, and at 82% (a positive Phase 3) about $12.0B. The mean analyst target of $156.17 needs about $33.3B at 45%. Each $500M of ORKA-001 peak sales is worth $2.18 a share. Sensitivities (each one input changed, value per share; after costs in brackets): approval 55% for ORKA-001 $21.48 ($15.13), 35% $18.23 ($11.99); launch a year later (exclusivity moving with it) $18.98; margin 46% $21.59, 42% (no Hypercon royalty) $20.67, 30% $17.92; Phase 3 certain to succeed (approval 82%) $26.67 ($20.21), Phase 3 failing $12.92 ($6.94); approval certain $30.19; peak at half ($1.0B) $15.39; the first draft's $2.5B $21.93 ($15.57); peak at Guggenheim's $7B $41.54, and $78.62 with approval certain as well; ORKA-001 development cost $500M in place of $360M $18.58 ($12.32); ORKA-002 psoriasis at zero $19.38, hidradenitis at zero $19.72; Paragon royalty at half the assumed 2.5% $20.10, at twice $19.06; exclusivity two years shorter on every line $18.72; spending without stock compensation, after costs $14.54. Choices that follow the tracker's conventions: 12% discount rate; tax losses not valued; ungranted patents not counted, so exclusivity is 12 years from licence; royalties owed off the margin and Paragon and Halozyme development milestones in the remaining cost; stock compensation counted as a cost; cash is the 30 Sep 2026 figure (about $30M more had been spent by the price date, not deducted, as in the other records). How the same patients and risks are not counted twice: ORKA-001 and ORKA-002 in psoriasis share one US pool of about 800,000 treated patient-years, with about 6% to ORKA-001 and a further 2% to ORKA-002 for patients who need an IL-17 drug; psoriatic arthritis and bowel disease are not counted at all. Order of entry and the rivals are counted in the share, not in the odds; the risk that the Phase 3 fails is in the odds, not in the peak. The hidradenitis line carries no Paragon milestone, which falls due once on the psoriasis line. Where this record differs from other tracker records: the Alumis record's roughly $12B worldwide market for advanced systemic psoriasis drugs is unsourced and sits well below the company's $28B for 2024 (10-K) and Skyrizi and Tremfya's $22.7B of 2025 sales across uses; this record uses the 10-K figure as the check. The MoonLake record says VELA-2 missed its composite primary endpoint (p=0.053), while the market file's secondary source says both VELA trials met it; MoonLake's own release of 28 Sep 2025 settles it for the MoonLake record (a 9-point gain, p=0.053; p=0.033 only on the treatment-policy analysis). The MoonLake record puts Bimzelx's hidradenitis sales at 33% of H1 2026 sales and this record at 28% of 2025 sales: different periods, both consistent. The MoonLake record's $1.2B for sonelokimab in hidradenitis and the Monte Rosa record's $300M for an oral Phase 1 drug bracket this record's $400M for a later IL-17A/F antibody. Lines not modelled, with their cost in the spending: ORKA-004 (long-acting TL1A antibody; first trial guided for 4Q 2026, none registered by 9 Dec 2026; combination Phase 2 studies in 2027; no patient data, so no basis for peak sales); ORKA-003 (target undisclosed, preclinical); ORKA-021 (sequential ORKA-002 then ORKA-001, in the 10-K only); ORKA-001 in bowel disease (no trial, barred until June 2028 in combination and June 2030 alone; a change of control would bring the monotherapy date to June 2028). Not found, and it matters: the EVERLAST-A 52-week data; any FDA agreement on Phase 3, and its design, size and comparator; the BLA year; whether any patent has issued; whether Phase 3 and the launch use the Hypercon formulation (which sets the Halozyme royalty); the exact Paragon royalty rate; any list or net price from a primary source for Skyrizi, Icotyde or Bimzelx and any psoriasis gross-to-net figure; a recent count of US patients on biologics; any patent settlement for Skyrizi or Tremfya (their exclusivity and patent dates are now in the peak-sales basis); Bimzelx's PASI 100 in its pivotal paper; the target of ABBV-547; spending guidance in dollars; shares issued after 31 Oct 2026 and any at-the-market sales after 30 Sep 2026. Unresolved: patient counts differ between the company and the registry for every trial (EVERLAST-A 84 against 80, EVERLAST-B 187 against 160, ORCA-SURGE 171 against 160, ORCA-SPLASH about 160 against 200); EVERLAST-A's Week 28 re-randomization was 2:1 in the 10-K and is not described in the Week 28 release; the broker peak-sales figures other than Guggenheim's were seen only in search summaries. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: ORKA-001 peak sales cut from $2.5B to $2.0B (a share of about 6% of US treated patient-years in place of 7.5%, because copies of Skyrizi and Tremfya probably arrive between about 2032 and 2035, inside its ramp, and the commercial reviewer's own estimate before reading the record was about $1.9B); ORKA-002's hidradenitis odds cut from 55 / 20 to 45 / 17 (the record's bar of a 15-point HiSCR75 gain was met by only one of the rival's two Phase 3 trials); spending raised from $120M to $140M a year (a pre-launch selling build of about $200M, not $120M, and faster-rising G&A); and the raise rebuilt in cash from none to $190M (the first draft counted about $99M of uncontracted launch profit as an inflow; removed, and $150M of stock compensation left out of the cash schedule). Corrected: the comparison with Skyrizi's complete clearance used about 40% from a network meta-analysis, and a broker's 15 to 20 points from a secondary summary; the label gives 36%, 51% and 47% in its three trials, so ORKA-001's 61% to 64% is 10 to 28 points higher across trials (fixed in the bull case, competition and the pipeline block, the broker figure dropped); no serious related adverse event was claimed in 271 patients, but 271 is everyone randomized, placebo included, and 203 were given the drug in the placebo-controlled periods; the record said the files give no date for copies of the leaders, and the dates are now given; the account of the rival's hidradenitis trials now rests on MoonLake's release of 28 Sep 2025, not the market file's secondary source; the share-count note now says how much the count could be overstated; and the milestones are stated to be charged once. Long-term assets regraded from Solid to Unproven (two clear weaknesses where Solid allows one, and every other record with a lead drug in Phase 2 or earlier is Unproven); both reviewers kept Early signal and the read, Not cheap on closer look. The first draft's values were $21.99 a share, $16.01 after costs, stress test $13.66 and $2.97 after costs; the final ones are $19.75 (-81%), $13.46 after costs with the raise ($12.77 with none), $13.66 and $3.75 ($2.01 with no raise). The peak-sales cut is the largest change (from $21.99 to $19.81 alone); the commercial reviewer rated it medium-low confidence, with a range of $0.9B to $3.5B ($14.96 to $26.29), and the first draft's $2.5B gives $21.93. Not taken: the odds reviewer's 70 / 55 for ORKA-001 ($21.48 a share, $15.13 after costs), because it raises the value on low-to-medium confidence and a precedent count from memory that was not checked in full, and two exceptions were found (mirikizumab, briakinumab); the commercial reviewer's raise of $500M or more ($14.33 after costs), because his cash sketch holds a launch build the model leaves to the margin, and a larger raise lifts the value after costs here, so it is not the cautious entry; the odds reviewer's spending of $120M to $135M ($13.68 after costs at $135M), the less cautious figure. Kept by both reviewers: margins, launch years, exclusivity, development costs (plausible and on the low side; $500M for ORKA-001 gives $18.58), ORKA-002's peaks and psoriasis odds, the share count and cash. New since the draft: nothing filed after the 10-Q of 9 Nov 2026 except insider and holder forms (the SEC filing list, read by the odds reviewer on 9 Dec 2026), and no release of the 52-week EVERLAST-A results was found in three searches (the company's news page could not be opened), so none found. Checked again when the changes were applied: that the 52-week results were not out (one search); that the 10-Q has no subsequent-events note (its filing summary lists every note) and its cover count of 67,822,359 shares at 31 Oct 2026; the Paragon royalty, milestone and term wording in the 10-Q's licence note; AbbVie's 10-K for 2020, which expects the risankizumab US composition patent to expire in 2033; the Week 16 PASI 100 and PASI 90 figures by trial in Skyrizi's label on DailyMed; and MoonLake's release of 28 Sep 2025 (a BioSpace copy). The two exceptions to the reviewer's precedent count were looked up: the EMA record of the briakinumab withdrawal (January 2011; its reason and any US filing were not confirmed) and a trade-press report of Lilly's 2021 decision on mirikizumab (secondary). Not re-checked: the licence agreements as filed (only the 10-Q's note was read; SEC EDGAR refused automated access, so filings were read through a fetch tool); Skyrizi's approval date behind the April 2031 exclusivity date; Tremfya's patent dates, which come from a secondary patent database; the commercial reviewer's conversion of Bimzelx's sales into a share of US patients, which is not sourced; list and net prices, which come from secondary sources. 2026-12-14 (daily update): EVERLAST-A Week 52 results (company release, 14 Dec 2026): of Week 28 PASI 100 responders re-randomised 2:1, 89% of the 28 given no further dose kept PASI 100 and 100% kept PASI 90 (79% of 14 re-dosed every six months kept PASI 100); no serious or severe adverse events from Week 28 to 52. This cleared the bar on file (about 70% at PASI 100 and 85% at PASI 90, including undosed patients), so the December catalyst was removed. Under the daily rules (positive Phase 2: halfway toward the Phase 3 base rate of 60%) ORKA-001 approval odds went from 45% to 52%; peak sales unchanged. The Phase 3 start moved forward to Q1 2027. 2026-12-16 (daily update): Oruka priced an upsized public offering of 8,000,000 common shares at $100.00: $800M gross, $754.0M expected net, 30-day option on 1,200,000 more, closing about 17 Dec (company release, 15 Dec 2026, and final prospectus supplement, 16 Dec). Under the daily rules cash went from $1206.6M to $1960.6M and both share counts rose by 8.0M; the option is not counted until exercised."
+  "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; drugs, trials and regulatory; market and competitors) compiled that day from SEC filings, company releases, ClinicalTrials.gov, DailyMed, AbbVie, J&J, BMS and Lilly reports and PubMed. Three company releases were read in copies on Finviz and BioSpace (marked secondary host); trade-press items are marked secondary. Checked again on 9 Dec 2026: the EVERLAST-A 52-week data were not out (one web search). Skyrizi's PASI 100 in UltIMMa-1 and UltIMMa-2 could not be read in the papers (the PubMed abstract gives only PASI 90, 75.3% and 74.8%); the record uses the per-trial Week 16 figures in Skyrizi's US label (revised October 2026), read on DailyMed by the second check. That Apogee's antibodies came from Paragon was confirmed in Apogee's filed licence agreement with Paragon of 4 Nov 2022. Model check (engine run on the final inputs, valuation date 2026.9, discount rate 12%, tax 21%): ORKA-001 in psoriasis $503M (93% of the drug value), ORKA-002 in psoriasis $33M (6%), ORKA-002 in hidradenitis $3M (under 1%); drugs $538M; plus cash $1,207M = equity $1,745M; $19.75 per diluted share (-81% against $106.01). After costs $13.46 (-87%; present value of the spending $617M; the $190M raise counted at the model value of $19.75, the lower of that and the price, 9.6M new shares), or $12.77 (-88%) with no raise; stress test $13.66 (-87%; every line is in Phase 2, so the stress test counts cash only); stress test after costs $3.75 (-96%; it also takes off $412M of development the model sets against the Phase 2 lines), $2.01 with no raise. At the 9 Dec 2026 price of $97.225 the gaps are -80% and -86%. The build flags a model value more than 75% below the price for checking; the inputs were checked and left as the evidence sets them. What the price assumes: the market pays $7.42B above cash on basic-equivalent shares ($8.16B on the diluted count) for the drugs. The model value equals $106.01 at ORKA-001 peak sales of about $21.8B (value after costs: about $23.4B); at $97.225, about $19.8B and $21.4B. With approval certain the price needs about $9.8B, and at 82% (a positive Phase 3) about $12.0B. The mean analyst target of $156.17 needs about $33.3B at 45%. Each $500M of ORKA-001 peak sales is worth $2.18 a share. Sensitivities (each one input changed, value per share; after costs in brackets): approval 55% for ORKA-001 $21.48 ($15.13), 35% $18.23 ($11.99); launch a year later (exclusivity moving with it) $18.98; margin 46% $21.59, 42% (no Hypercon royalty) $20.67, 30% $17.92; Phase 3 certain to succeed (approval 82%) $26.67 ($20.21), Phase 3 failing $12.92 ($6.94); approval certain $30.19; peak at half ($1.0B) $15.39; the first draft's $2.5B $21.93 ($15.57); peak at Guggenheim's $7B $41.54, and $78.62 with approval certain as well; ORKA-001 development cost $500M in place of $360M $18.58 ($12.32); ORKA-002 psoriasis at zero $19.38, hidradenitis at zero $19.72; Paragon royalty at half the assumed 2.5% $20.10, at twice $19.06; exclusivity two years shorter on every line $18.72; spending without stock compensation, after costs $14.54. Choices that follow the tracker's conventions: 12% discount rate; tax losses not valued; ungranted patents not counted, so exclusivity is 12 years from licence; royalties owed off the margin and Paragon and Halozyme development milestones in the remaining cost; stock compensation counted as a cost; cash is the 30 Sep 2026 figure (about $30M more had been spent by the price date, not deducted, as in the other records). How the same patients and risks are not counted twice: ORKA-001 and ORKA-002 in psoriasis share one US pool of about 800,000 treated patient-years, with about 6% to ORKA-001 and a further 2% to ORKA-002 for patients who need an IL-17 drug; psoriatic arthritis and bowel disease are not counted at all. Order of entry and the rivals are counted in the share, not in the odds; the risk that the Phase 3 fails is in the odds, not in the peak. The hidradenitis line carries no Paragon milestone, which falls due once on the psoriasis line. Where this record differs from other tracker records: the Alumis record's roughly $12B worldwide market for advanced systemic psoriasis drugs is unsourced and sits well below the company's $28B for 2024 (10-K) and Skyrizi and Tremfya's $22.7B of 2025 sales across uses; this record uses the 10-K figure as the check. The MoonLake record says VELA-2 missed its composite primary endpoint (p=0.053), while the market file's secondary source says both VELA trials met it; MoonLake's own release of 28 Sep 2025 settles it for the MoonLake record (a 9-point gain, p=0.053; p=0.033 only on the treatment-policy analysis). The MoonLake record puts Bimzelx's hidradenitis sales at 33% of H1 2026 sales and this record at 28% of 2025 sales: different periods, both consistent. The MoonLake record's $1.2B for sonelokimab in hidradenitis and the Monte Rosa record's $300M for an oral Phase 1 drug bracket this record's $400M for a later IL-17A/F antibody. Lines not modelled, with their cost in the spending: ORKA-004 (long-acting TL1A antibody; first trial guided for 4Q 2026, none registered by 9 Dec 2026; combination Phase 2 studies in 2027; no patient data, so no basis for peak sales); ORKA-003 (target undisclosed, preclinical); ORKA-021 (sequential ORKA-002 then ORKA-001, in the 10-K only); ORKA-001 in bowel disease (no trial, barred until June 2028 in combination and June 2030 alone; a change of control would bring the monotherapy date to June 2028). Not found, and it matters: the EVERLAST-A 52-week data; any FDA agreement on Phase 3, and its design, size and comparator; the BLA year; whether any patent has issued; whether Phase 3 and the launch use the Hypercon formulation (which sets the Halozyme royalty); the exact Paragon royalty rate; any list or net price from a primary source for Skyrizi, Icotyde or Bimzelx and any psoriasis gross-to-net figure; a recent count of US patients on biologics; any patent settlement for Skyrizi or Tremfya (their exclusivity and patent dates are now in the peak-sales basis); Bimzelx's PASI 100 in its pivotal paper; the target of ABBV-547; spending guidance in dollars; shares issued after 31 Oct 2026 and any at-the-market sales after 30 Sep 2026. Unresolved: patient counts differ between the company and the registry for every trial (EVERLAST-A 84 against 80, EVERLAST-B 187 against 160, ORCA-SURGE 171 against 160, ORCA-SPLASH about 160 against 200); EVERLAST-A's Week 28 re-randomization was 2:1 in the 10-K and is not described in the Week 28 release; the broker peak-sales figures other than Guggenheim's were seen only in search summaries. Second check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, timing, costs and facts. Changes: ORKA-001 peak sales cut from $2.5B to $2.0B (a share of about 6% of US treated patient-years in place of 7.5%, because copies of Skyrizi and Tremfya probably arrive between about 2032 and 2035, inside its ramp, and the commercial reviewer's own estimate before reading the record was about $1.9B); ORKA-002's hidradenitis odds cut from 55 / 20 to 45 / 17 (the record's bar of a 15-point HiSCR75 gain was met by only one of the rival's two Phase 3 trials); spending raised from $120M to $140M a year (a pre-launch selling build of about $200M, not $120M, and faster-rising G&A); and the raise rebuilt in cash from none to $190M (the first draft counted about $99M of uncontracted launch profit as an inflow; removed, and $150M of stock compensation left out of the cash schedule). Corrected: the comparison with Skyrizi's complete clearance used about 40% from a network meta-analysis, and a broker's 15 to 20 points from a secondary summary; the label gives 36%, 51% and 47% in its three trials, so ORKA-001's 61% to 64% is 10 to 28 points higher across trials (fixed in the bull case, competition and the pipeline block, the broker figure dropped); no serious related adverse event was claimed in 271 patients, but 271 is everyone randomized, placebo included, and 203 were given the drug in the placebo-controlled periods; the record said the files give no date for copies of the leaders, and the dates are now given; the account of the rival's hidradenitis trials now rests on MoonLake's release of 28 Sep 2025, not the market file's secondary source; the share-count note now says how much the count could be overstated; and the milestones are stated to be charged once. Long-term assets regraded from Solid to Unproven (two clear weaknesses where Solid allows one, and every other record with a lead drug in Phase 2 or earlier is Unproven); both reviewers kept Early signal and the read, Not cheap on closer look. The first draft's values were $21.99 a share, $16.01 after costs, stress test $13.66 and $2.97 after costs; the final ones are $19.75 (-81%), $13.46 after costs with the raise ($12.77 with none), $13.66 and $3.75 ($2.01 with no raise). The peak-sales cut is the largest change (from $21.99 to $19.81 alone); the commercial reviewer rated it medium-low confidence, with a range of $0.9B to $3.5B ($14.96 to $26.29), and the first draft's $2.5B gives $21.93. Not taken: the odds reviewer's 70 / 55 for ORKA-001 ($21.48 a share, $15.13 after costs), because it raises the value on low-to-medium confidence and a precedent count from memory that was not checked in full, and two exceptions were found (mirikizumab, briakinumab); the commercial reviewer's raise of $500M or more ($14.33 after costs), because his cash sketch holds a launch build the model leaves to the margin, and a larger raise lifts the value after costs here, so it is not the cautious entry; the odds reviewer's spending of $120M to $135M ($13.68 after costs at $135M), the less cautious figure. Kept by both reviewers: margins, launch years, exclusivity, development costs (plausible and on the low side; $500M for ORKA-001 gives $18.58), ORKA-002's peaks and psoriasis odds, the share count and cash. New since the draft: nothing filed after the 10-Q of 9 Nov 2026 except insider and holder forms (the SEC filing list, read by the odds reviewer on 9 Dec 2026), and no release of the 52-week EVERLAST-A results was found in three searches (the company's news page could not be opened), so none found. Checked again when the changes were applied: that the 52-week results were not out (one search); that the 10-Q has no subsequent-events note (its filing summary lists every note) and its cover count of 67,822,359 shares at 31 Oct 2026; the Paragon royalty, milestone and term wording in the 10-Q's licence note; AbbVie's 10-K for 2020, which expects the risankizumab US composition patent to expire in 2033; the Week 16 PASI 100 and PASI 90 figures by trial in Skyrizi's label on DailyMed; and MoonLake's release of 28 Sep 2025 (a BioSpace copy). The two exceptions to the reviewer's precedent count were looked up: the EMA record of the briakinumab withdrawal (January 2011; its reason and any US filing were not confirmed) and a trade-press report of Lilly's 2021 decision on mirikizumab (secondary). Not re-checked: the licence agreements as filed (only the 10-Q's note was read; SEC EDGAR refused automated access, so filings were read through a fetch tool); Skyrizi's approval date behind the April 2031 exclusivity date; Tremfya's patent dates, which come from a secondary patent database; the commercial reviewer's conversion of Bimzelx's sales into a share of US patients, which is not sourced; list and net prices, which come from secondary sources. 2026-12-14 (daily update): EVERLAST-A Week 52 results (company release, 14 Dec 2026): of Week 28 PASI 100 responders re-randomised 2:1, 89% of the 28 given no further dose kept PASI 100 and 100% kept PASI 90 (79% of 14 re-dosed every six months kept PASI 100); no serious or severe adverse events from Week 28 to 52. This cleared the bar on file (about 70% at PASI 100 and 85% at PASI 90, including undosed patients), so the December catalyst was removed. Under the daily rules (positive Phase 2: halfway toward the Phase 3 base rate of 60%) ORKA-001 approval odds went from 45% to 52%; peak sales unchanged. The Phase 3 start moved forward to Q1 2027. 2026-12-16 (daily update): Oruka priced an upsized public offering of 8,000,000 common shares at $100.00: $800M gross, $754.0M expected net, 30-day option on 1,200,000 more, closing about 17 Dec (company release, 15 Dec 2026, and final prospectus supplement, 16 Dec). Under the daily rules cash went from $1206.6M to $1960.6M and both share counts rose by 8.0M; the option is not counted until exercised. 2026-12-18 (daily update): Oruka's offering closed on 17 Dec with the 1,200,000-share option exercised in full, 9,200,000 shares at $100.00 in all (company 8-K, 17 Dec 2026). Cash $1960.6M to $2073.7M and both share counts up 1.2M."
  },
  {
   "rank": null,
@@ -105320,9 +105313,9 @@ window.BT.companies = [
    "Gene therapy platform"
   ],
   "market": {
-   "price": 4.52,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1621,
+   "price": 4.19,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1502,
    "sharesBasicM": 358.55,
    "sharesDilutedM": 416.8,
    "sharesNote": "Basic: 358,549,980 common shares at 2026-10-30 per the Q3 2026 10-Q cover; price x basic = $1,681.6M. Diluted adds about 44.2M from 52.67M warrants struck at $0.75 (treasury method at $4.69; the 10-Q gives only the Q3 weighted-average dilutive count of 46.6M, which fits all 52.67M still being outstanding), about 11.5M net from 31.6M options (weighted-average strike $4.23; 22.2M exercisable at $4.81, so this ITM estimate is uncertain and could be 9M to 12M) and 2.5M from the 3.2M RSUs and PSUs. No pre-funded warrants or convertible notes. Cash is the 2026-09-30 balance; no financing closed after that date.",
@@ -105953,9 +105946,9 @@ window.BT.companies = [
    "Mitochondrial disease"
   ],
   "market": {
-   "price": 10.74,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 760,
+   "price": 11.17,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 791,
    "sharesBasicM": 70.78,
    "sharesDilutedM": 75.06,
    "sharesNote": "ADS-equivalent units, 10 ordinary shares per ADS. Basic = 707,781,240 ordinary shares at 2026-06-30 (H1 2026 release) divided by 10; Pharming files 6-K and 20-F rather than 10-Q and the Q3 release gives no count, but Q3 share capital rose only $5k ($8,081k to $8,086k), so the 30 Sep count is about 708 million. Diluted adds 42.8M ordinary shares (4.28M ADS) for 5.66M options, 20.17M LTIP shares and 16.94M RSUs outstanding at 30 Jun, counted in full because option strikes are not disclosed (small overstatement). The EUR 100M 4.5% convertible due 2029 (81.5M underlying shares, conversion price EUR 1.2271) is out of the money: $10.05 per ADS is about EUR 0.92 per ordinary share at 1.0935, so it stays in debt. stockanalysis.com shows 684.0M ordinary shares, which conflicts with the company figure and is not used. No financing since 30 Sep was found.",
@@ -106722,9 +106715,9 @@ window.BT.companies = [
    "GERD and acid-related disease"
   ],
   "market": {
-   "price": 5.39,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 438,
+   "price": 5.87,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 477,
    "sharesBasicM": 81.29,
    "sharesDilutedM": 89.1,
    "sharesNote": "Basic 81,291,520 common shares per the 10-Q cover as of 2026.10.27 (one class). Diluted adds 3.86M pre-funded warrants (10-Q: 3,859,000 sold since inception, Jan 2026 tranche of 1,250,078 unexercised; total warrants reserved 3,950,228 includes the Hercules warrant for 74,782 shares at $33.43, out of the money), about 0.7M net shares from in-the-money options (7,178,108 outstanding at a $8.58 average strike, 3,840,956 exercisable at $9.73; in-the-money share is an estimate: 20% at a $3 average strike), and 3.21M unvested RSUs (2,819,774) and PSUs (393,636) counted in full. The Takeda warrant (7,588,000 shares at $0.00004613, expires 2029.05.07 per the 10-Q) is not in the 10-Q reserved-share table and the Q3 weighted-average share count (84.89M) matches basic plus pre-funded warrants only, so it appears to have been exercised earlier; I could not confirm this and excluded it. No convertible notes. The $150M Jefferies at-the-market program is unused. No financing has closed since 9/30, so cash is the 9/30 balance.",
@@ -107360,13 +107353,13 @@ window.BT.companies = [
    "Hematology"
   ],
   "market": {
-   "price": 4.11,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 424,
-   "sharesBasicM": 103.262,
-   "sharesDilutedM": 108.64,
-   "sharesNote": "Basic, counting the pre-funded warrants as shares: 80,070,666 shares of voting and non-voting common stock at 11 Nov 2026 (10-Q cover) + 23,191,440 pre-funded warrants at 30 Sep 2026, exercisable at $0.0001 = 103,262,106; $4.52 x 103.262M = $466.7M. The two classes trade as one economic unit: non-voting shares (14,728,135 at 30 Sep 2026) convert 1:1 into voting shares at the holder's notice, subject to a 9.99% ownership cap; the shares trade directly on Nasdaq, not as depositary shares. The Q3 basic weighted count (103,091,149) already includes the warrants. No shares issued after the cover date were found (EDGAR list read 9 Dec 2026). The April 2026 offering (20,270,266 securities at $4.44 a share and $4.4399 a warrant, about $90.0M gross) is split in the 8-K and the 13D/As as 18,018,014 shares and 2,252,252 warrants, and in the 10-Q as 16,611,014 shares and 3,659,252 warrants; I use the 10-Q, which reports what was issued and agrees with the warrant total (19,532,188 at 31 Dec 2025 + 3,659,252 = 23,191,440). Diluted, by the treasury-stock method at $4.52 from the 10-Q's option table by exercise price: $0.31 to $2.09, 4,548,294 options at $1.39 average = 3,149,618 net shares; $2.10 to $4.56, 4,322,850 at $2.63 = 1,807,555 net (this range straddles $4.52 and the filing does not split it, so counting all of it at its average slightly overstates); the two higher ranges ($5.49 and $18.26 averages) are out of the money. Plus 396,517 time-vested stock units in full and 23,627 purchase-plan shares. No performance units are described. 103,262,106 + 4,957,173 + 396,517 + 23,627 = 108,639,423, about 108.64M. At the mean analyst target of $8.80 the count is about 112.34M (the third range adds 1,800,370 net shares; options in the top range priced between $7.51 and $8.80, if any, are not counted because the filing gives only the range); at the 8 Dec 2026 close of $3.76 it is about 107.85M.",
-   "cashUSDm": 140,
+   "price": 4.8,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 538,
+   "sharesBasicM": 112.012,
+   "sharesDilutedM": 117.39,
+   "sharesNote": "Basic, counting the pre-funded warrants as shares: 80,070,666 shares of voting and non-voting common stock at 11 Nov 2026 (10-Q cover) + 23,191,440 pre-funded warrants at 30 Sep 2026, exercisable at $0.0001 = 103,262,106; $4.52 x 103.262M = $466.7M. The two classes trade as one economic unit: non-voting shares (14,728,135 at 30 Sep 2026) convert 1:1 into voting shares at the holder's notice, subject to a 9.99% ownership cap; the shares trade directly on Nasdaq, not as depositary shares. The Q3 basic weighted count (103,091,149) already includes the warrants. No shares issued after the cover date were found (EDGAR list read 9 Dec 2026). The April 2026 offering (20,270,266 securities at $4.44 a share and $4.4399 a warrant, about $90.0M gross) is split in the 8-K and the 13D/As as 18,018,014 shares and 2,252,252 warrants, and in the 10-Q as 16,611,014 shares and 3,659,252 warrants; I use the 10-Q, which reports what was issued and agrees with the warrant total (19,532,188 at 31 Dec 2025 + 3,659,252 = 23,191,440). Diluted, by the treasury-stock method at $4.52 from the 10-Q's option table by exercise price: $0.31 to $2.09, 4,548,294 options at $1.39 average = 3,149,618 net shares; $2.10 to $4.56, 4,322,850 at $2.63 = 1,807,555 net (this range straddles $4.52 and the filing does not split it, so counting all of it at its average slightly overstates); the two higher ranges ($5.49 and $18.26 averages) are out of the money. Plus 396,517 time-vested stock units in full and 23,627 purchase-plan shares. No performance units are described. 103,262,106 + 4,957,173 + 396,517 + 23,627 = 108,639,423, about 108.64M. At the mean analyst target of $8.80 the count is about 112.34M (the third range adds 1,800,370 net shares; options in the top range priced between $7.51 and $8.80, if any, are not counted because the filing gives only the range); at the 8 Dec 2026 close of $3.76 it is about 107.85M. Update 18 Dec 2026 (daily update): plus 6,250,000 common shares at $4.00 and pre-funded warrants for 2,500,000 shares ($0.0001 strike) in the offering priced 17 Dec 2026 (closing expected 21 Dec), 8.75M added to both counts; the underwriters' 1,312,500-share option is not counted.",
+   "cashUSDm": 173.7,
    "cashDate": "2026-09-30",
    "debtUSDm": 0,
    "debtNote": "No borrowings, notes, royalty financing or contingent consideration (10-Q); the finance lease was repaid in 2025. Left out by the tracker's definition: operating lease liabilities of $17.6M (about 81,000 sq ft in Wilmington to May 2037, $36.5M of undiscounted payments, part sublet to November 2027), which is the $18M of debt the quick first-pass model showed. Deferred revenue of $19.6M is not debt: it is money already received for work whose cost is in the spending.",
@@ -108006,9 +107999,24 @@ window.BT.companies = [
     "name": "ClinicalTrials.gov API record for NCT07905001 (start date 16 Nov 2026 marked estimated; read 9 Dec 2026)",
     "date": "2026.12.09",
     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07905001"
+   },
+   {
+    "name": "Prelude 8-K: offering of shares and pre-funded warrants at $4.00, closing expected 21 Dec 2026",
+    "date": "2026.12.18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526503436/d140953d8k.htm"
+   },
+   {
+    "name": "Prelude prospectus supplement: about $33.7M net",
+    "date": "2026.12.18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526503332/d210593d424b5.htm"
+   },
+   {
+    "name": "Prelude 8-K: PRT811 plan with daraxonrasib in pancreatic cancer",
+    "date": "2026.12.17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526501323/d209967d8k.htm"
    }
   ],
-  "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; drugs, trials and patents; market and competitors) compiled that day from SEC filings, company releases and presentations, ClinicalTrials.gov, DailyMed, PubMed and rivals' releases, plus four web searches of my own (US patient counts, Jakafi's price, the status of Incyte's INCB160058, which I then read on ClinicalTrials.gov, and European patient counts). Secondary copies of releases and aggregator pages are marked as such in the source list. Model check (engine run on the final inputs, valuation date 2026.9, discount rate 12%, tax 21%; new shares of the raise counted at the lower of the share price and the model value per share): PRT12396 $11M, PRT13722 -$29M; drugs -$19M; plus cash $140M and other assets $61M = equity $182M; $1.68 per diluted share (108.64M), -63% against $4.52. After costs $0.70 (-85%; spending with a present value of $391M over 8.85 years and a $490M raise, counted at the model value of $1.68 a share because it is below the price: 291.8M new shares); stress test $1.85 (-59%), which drops both lines because neither has reached Phase 3; stress test after costs $0.64 (-86%, taking off $43M of dropped development). At the 8 Dec 2026 close of $3.76 (107.85M diluted shares): $1.69 (-55%), after costs $0.71 (-81%), stress test $1.86 (-50%) and $0.65 (-83%). Sensitivities (model value, then after costs, with the raise held at $490M): Incyte certain to exercise (fee $96.7M, clinical milestones $38.6M, approval 12%) $2.52 and $1.23; Incyte declines (nothing for the programme) $1.01 and $0.35; PRT12396 approval 10 points higher (15%) $1.90 and $0.84, or 0% $1.57 and $0.64; PRT13722 approval 10 points higher (15%) $1.57 and $0.64, lower (0%) $1.73 and $0.73, because at these odds the engine charges more of the development cost as the odds rise than the extra profit is worth; both launches a year later $1.67 and $0.64 (spending to 2036.75); PRT13722 margin 37% $1.66 and $0.69, 53% $1.70 and $0.71; exclusivity two years shorter on both lines $1.66 and $0.69; PRT13722 peak half ($175M) $1.63 and $0.67, double ($700M) $1.78 and $0.76; PRT12396 peak half ($425M) $1.66 and $0.69; royalty 3% $1.66 and $0.69, 12% $1.72 and $0.73; PRT13722 line at zero $1.95 and $0.86; PRT12396 line at zero (other assets kept) $1.58 and $0.65; spending without stock compensation ($62.8M) after costs $0.80; no raise at all -$1.92 after costs. Break-even: the model value equals $4.52 only if PRT13722's peak is about $10.4B on its 5% odds (about $23.1B for the value after costs, and about $26.6B for the mean target of $8.80 on 112.34M shares); no PRT12396 peak does it on a royalty (even $40B gives $3.54). With Incyte certain to exercise and 40% approval odds on both drugs the model gives $2.78. Choices: one royalty line for PRT12396 on the option's terms, with the exercise fee and the assumed clinical milestones in other assets and the assumed regulatory milestones in the line, so nothing is counted twice; nothing for the branch in which Incyte declines; a PRT13722 line because the class has human results, the tracker has patient counts and the trial and guidance give a timeline, held below the Olema OP-3136 line on odds, timing and peak; no line for the mutant-calreticulin conjugate (development candidate to be named by year end; Incyte's antibody INCA033989 is already in Phase 3 for the same patients), the paused SMARCA2 degraders (PRT3789 gave 4 confirmed partial responses in 26 evaluable lung and oesophageal patients in 2024; all trials ended by January 2026; the company would develop them only with a partner) or the payload licences to AbCellera ($6.5M and $6.0M upfronts, already received; milestones and royalties not disclosed); their costs are in the spending. Stock compensation counted as a cost; tax losses not valued. Where the files disagree: the April 2026 offering split (10-Q used); US polycythemia vera counts (65,000 to 150,000; the 100,000 of the tracker's Agios record used); the 2025 release's runway sentence (body text used); the option end date (company February 2027 with a possible three-month extension; the 15-month arithmetic gives about 3 Feb 2027). Evidence gaps that matter: no human data for either drug; no granted patent and no statement of which application covers each drug; the Incyte royalty rate, milestone schedule and royalty term; Incyte's intentions and the reason it stopped recruiting INCB160058; breast cancer and European MPN patient counts by named source; Jakafi's net price and sales by disease; the cost-sharing with AbCellera on the conjugates; 2026 headcount. Share moves: up 150% to $3.98 on 3 Nov 2025, the day of the Incyte agreement, then down 56% to $1.76 the next day and to $1.19 by 7 Nov (secondary price source); up 29% on 24 Nov 2026 and down 10% and 9% on 7 and 8 Dec 2026 with no news found.\n\nSecond check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, finances and arithmetic. Changes: the yearly cost block raised from $60M to $70M, because the half of general research cost left to the two drugs is not carried by their lines (PRT13722's $230M is built per patient and weighted by the engine, PRT12396's line carries $15M), less about $2M a year for the next-generation JAK2 compounds that pass to Incyte on exercise; the raise rebuilt from the same cash schedule at the higher figure, $490M in place of $410M, with the $7.2M of stock compensation in the block left out because it uses no cash and the Incyte fee left out because it is Incyte's choice; PRT12396's base rate raised from 5% to 10%, the general Phase 1 rate, because a blood cancer with established registration endpoints should not start from the solid-tumour rate (its approval odds stay 5%: 45% that Incyte exercises times about 12%); PRT13722's approval odds cut from 6% to 5% and its next-event odds from 50% to 45%, the Phase 1 solid-tumour base with nothing added, because no person had received a selective KAT6A degrader and it is third in its class (the tracker gives Olema's drug for the same target 7% with human safety data). Corrected: the registry's 16 Nov 2026 start for PRT13722 is an estimate, and the company says only that enrolment began in the fourth quarter of 2026; the first draft put the share moves in the wrong order: the jump to $3.98 on 3 Nov 2025 reversed the next day ($1.76 on 4 Nov, $1.19 on 7 Nov; secondary price source); Incyte's $4.00 a share was 0.5% above that day's close, not a premium; Olema presents its combination data at the December breast cancer meeting (poster dated 9 Dec 2026) and no result is in the files; Incyte's INCB160058 trial is in patients already treated with a JAK inhibitor, and its absence from Incyte's ASH programme rests on a secondary copy; Lilly agreed to pay up to $2.3B for Ajax, including milestones; Incyte's stake equals 7.8% of the 80.07M shares outstanding at 11 Nov 2026 (6.1% with warrants), and that it still holds it is not shown; the runway sentence carries no condition about the Incyte fee; the US polycythemia vera count of 100,000 is the figure in the tracker's Agios record, not a company figure; the 6% royalty is the middle of \"single digit\", not a sourced common level. Added: the primary completion of Pfizer's KATSIS-1 (22 Jul 2027) as an event for PRT13722. Both reviewers kept the grades (Unproven; Early signal) and the read (Not cheap on closer look): even certain exercise leaves the value well below the price. The first draft's values were $1.67 a share (-63%), $1.28 after costs, $1.85 in the stress test and $1.15 after costs, with the new shares counted at the price; on the engine as it stands since 9 Dec 2026, which counts them at the model value when that is lower, its inputs give $0.72 and $0.65 after costs. The final values are $1.68 (-63%), $0.70 after costs (-85%), $1.85 (-59%) and $0.64 (-86%). Not taken, because each raises the value on low or medium-to-low confidence or without a source opened: PRT12396 peak sales of $1.0B on a US prevalence of 45 to 57 per 100,000 (150,000 to 190,000 patients; $1.69 and $0.71 after costs); a PRT13722 price of about $110,000 a course and a $420M peak ($1.70 and $0.71); PRT12396 approval odds of 6% ($1.70 and $0.72); the commercial reviewer's $65M a year and $455M raise, lower than the $70M taken (his changes together give $1.71 and $0.74). Kept by both reviewers: the 6% royalty, the $600M of milestones in the line and $61M in other assets (each payment counted once), the 45% chance of exercise, the launches, exclusivity dates, margins and development costs ($230M for PRT13722 is at the low end for a 400-patient global Phase 3; the Olema record carries $300M), the share count, cash and debt; about $7M of near-certain PRT12396 cost before Incyte decides is weighted by the engine, about $0.05 a share. New since the draft: nothing material; EDGAR shows no Prelude filing after 16 Nov 2026 (odds reviewer, 9 Dec 2026), and the PRT12396 registry entry was updated on 8 Dec 2026 with its dates unchanged. Checked again when the changes were applied: the Incyte 8-K of 4 Nov 2025 (option entered 3 Nov 2025; $35M cash; 6,250,000 shares at $4.00; $100M on exercise; up to $775M of clinical and regulatory milestones, not split; single-digit royalties; option to the later of 30 days after the IND-ready package or 15 months, tolling capped at three months); the Q3 2026 10-Q (80,070,666 shares at 11 Nov 2026; cash $23.4M and securities $116.6M; restricted cash $2.7M; deferred revenue $19.6M; liabilities $51.3M; no borrowings); the Q3 release (enrolment in PRT13722's Phase 1 began in Q4 2026; runway into the second quarter of 2028 with no condition; proof-of-concept data in the second half of 2027); and the two registry entries (NCT07469891: start 29 Apr 2026 actual, primary completion April 2028 estimated; NCT07905001: start 16 Nov 2026 estimated, primary completion 31 Oct 2028 estimated). Not re-checked: the price history (secondary source only); Incyte's ASH programme (secondary copy); the US prevalence figures; Olema's breast cancer meeting poster; the KATSIS-1 date, taken from the tracker's Olema record."
+  "researchNotes": "Researched on request on 9 Dec 2026 from three fact files (finances; drugs, trials and patents; market and competitors) compiled that day from SEC filings, company releases and presentations, ClinicalTrials.gov, DailyMed, PubMed and rivals' releases, plus four web searches of my own (US patient counts, Jakafi's price, the status of Incyte's INCB160058, which I then read on ClinicalTrials.gov, and European patient counts). Secondary copies of releases and aggregator pages are marked as such in the source list. Model check (engine run on the final inputs, valuation date 2026.9, discount rate 12%, tax 21%; new shares of the raise counted at the lower of the share price and the model value per share): PRT12396 $11M, PRT13722 -$29M; drugs -$19M; plus cash $140M and other assets $61M = equity $182M; $1.68 per diluted share (108.64M), -63% against $4.52. After costs $0.70 (-85%; spending with a present value of $391M over 8.85 years and a $490M raise, counted at the model value of $1.68 a share because it is below the price: 291.8M new shares); stress test $1.85 (-59%), which drops both lines because neither has reached Phase 3; stress test after costs $0.64 (-86%, taking off $43M of dropped development). At the 8 Dec 2026 close of $3.76 (107.85M diluted shares): $1.69 (-55%), after costs $0.71 (-81%), stress test $1.86 (-50%) and $0.65 (-83%). Sensitivities (model value, then after costs, with the raise held at $490M): Incyte certain to exercise (fee $96.7M, clinical milestones $38.6M, approval 12%) $2.52 and $1.23; Incyte declines (nothing for the programme) $1.01 and $0.35; PRT12396 approval 10 points higher (15%) $1.90 and $0.84, or 0% $1.57 and $0.64; PRT13722 approval 10 points higher (15%) $1.57 and $0.64, lower (0%) $1.73 and $0.73, because at these odds the engine charges more of the development cost as the odds rise than the extra profit is worth; both launches a year later $1.67 and $0.64 (spending to 2036.75); PRT13722 margin 37% $1.66 and $0.69, 53% $1.70 and $0.71; exclusivity two years shorter on both lines $1.66 and $0.69; PRT13722 peak half ($175M) $1.63 and $0.67, double ($700M) $1.78 and $0.76; PRT12396 peak half ($425M) $1.66 and $0.69; royalty 3% $1.66 and $0.69, 12% $1.72 and $0.73; PRT13722 line at zero $1.95 and $0.86; PRT12396 line at zero (other assets kept) $1.58 and $0.65; spending without stock compensation ($62.8M) after costs $0.80; no raise at all -$1.92 after costs. Break-even: the model value equals $4.52 only if PRT13722's peak is about $10.4B on its 5% odds (about $23.1B for the value after costs, and about $26.6B for the mean target of $8.80 on 112.34M shares); no PRT12396 peak does it on a royalty (even $40B gives $3.54). With Incyte certain to exercise and 40% approval odds on both drugs the model gives $2.78. Choices: one royalty line for PRT12396 on the option's terms, with the exercise fee and the assumed clinical milestones in other assets and the assumed regulatory milestones in the line, so nothing is counted twice; nothing for the branch in which Incyte declines; a PRT13722 line because the class has human results, the tracker has patient counts and the trial and guidance give a timeline, held below the Olema OP-3136 line on odds, timing and peak; no line for the mutant-calreticulin conjugate (development candidate to be named by year end; Incyte's antibody INCA033989 is already in Phase 3 for the same patients), the paused SMARCA2 degraders (PRT3789 gave 4 confirmed partial responses in 26 evaluable lung and oesophageal patients in 2024; all trials ended by January 2026; the company would develop them only with a partner) or the payload licences to AbCellera ($6.5M and $6.0M upfronts, already received; milestones and royalties not disclosed); their costs are in the spending. Stock compensation counted as a cost; tax losses not valued. Where the files disagree: the April 2026 offering split (10-Q used); US polycythemia vera counts (65,000 to 150,000; the 100,000 of the tracker's Agios record used); the 2025 release's runway sentence (body text used); the option end date (company February 2027 with a possible three-month extension; the 15-month arithmetic gives about 3 Feb 2027). Evidence gaps that matter: no human data for either drug; no granted patent and no statement of which application covers each drug; the Incyte royalty rate, milestone schedule and royalty term; Incyte's intentions and the reason it stopped recruiting INCB160058; breast cancer and European MPN patient counts by named source; Jakafi's net price and sales by disease; the cost-sharing with AbCellera on the conjugates; 2026 headcount. Share moves: up 150% to $3.98 on 3 Nov 2025, the day of the Incyte agreement, then down 56% to $1.76 the next day and to $1.19 by 7 Nov (secondary price source); up 29% on 24 Nov 2026 and down 10% and 9% on 7 and 8 Dec 2026 with no news found.\n\nSecond check, 9 Dec 2026: two independent reviewers went through the inputs, one on the commercial case and one on odds, finances and arithmetic. Changes: the yearly cost block raised from $60M to $70M, because the half of general research cost left to the two drugs is not carried by their lines (PRT13722's $230M is built per patient and weighted by the engine, PRT12396's line carries $15M), less about $2M a year for the next-generation JAK2 compounds that pass to Incyte on exercise; the raise rebuilt from the same cash schedule at the higher figure, $490M in place of $410M, with the $7.2M of stock compensation in the block left out because it uses no cash and the Incyte fee left out because it is Incyte's choice; PRT12396's base rate raised from 5% to 10%, the general Phase 1 rate, because a blood cancer with established registration endpoints should not start from the solid-tumour rate (its approval odds stay 5%: 45% that Incyte exercises times about 12%); PRT13722's approval odds cut from 6% to 5% and its next-event odds from 50% to 45%, the Phase 1 solid-tumour base with nothing added, because no person had received a selective KAT6A degrader and it is third in its class (the tracker gives Olema's drug for the same target 7% with human safety data). Corrected: the registry's 16 Nov 2026 start for PRT13722 is an estimate, and the company says only that enrolment began in the fourth quarter of 2026; the first draft put the share moves in the wrong order: the jump to $3.98 on 3 Nov 2025 reversed the next day ($1.76 on 4 Nov, $1.19 on 7 Nov; secondary price source); Incyte's $4.00 a share was 0.5% above that day's close, not a premium; Olema presents its combination data at the December breast cancer meeting (poster dated 9 Dec 2026) and no result is in the files; Incyte's INCB160058 trial is in patients already treated with a JAK inhibitor, and its absence from Incyte's ASH programme rests on a secondary copy; Lilly agreed to pay up to $2.3B for Ajax, including milestones; Incyte's stake equals 7.8% of the 80.07M shares outstanding at 11 Nov 2026 (6.1% with warrants), and that it still holds it is not shown; the runway sentence carries no condition about the Incyte fee; the US polycythemia vera count of 100,000 is the figure in the tracker's Agios record, not a company figure; the 6% royalty is the middle of \"single digit\", not a sourced common level. Added: the primary completion of Pfizer's KATSIS-1 (22 Jul 2027) as an event for PRT13722. Both reviewers kept the grades (Unproven; Early signal) and the read (Not cheap on closer look): even certain exercise leaves the value well below the price. The first draft's values were $1.67 a share (-63%), $1.28 after costs, $1.85 in the stress test and $1.15 after costs, with the new shares counted at the price; on the engine as it stands since 9 Dec 2026, which counts them at the model value when that is lower, its inputs give $0.72 and $0.65 after costs. The final values are $1.68 (-63%), $0.70 after costs (-85%), $1.85 (-59%) and $0.64 (-86%). Not taken, because each raises the value on low or medium-to-low confidence or without a source opened: PRT12396 peak sales of $1.0B on a US prevalence of 45 to 57 per 100,000 (150,000 to 190,000 patients; $1.69 and $0.71 after costs); a PRT13722 price of about $110,000 a course and a $420M peak ($1.70 and $0.71); PRT12396 approval odds of 6% ($1.70 and $0.72); the commercial reviewer's $65M a year and $455M raise, lower than the $70M taken (his changes together give $1.71 and $0.74). Kept by both reviewers: the 6% royalty, the $600M of milestones in the line and $61M in other assets (each payment counted once), the 45% chance of exercise, the launches, exclusivity dates, margins and development costs ($230M for PRT13722 is at the low end for a 400-patient global Phase 3; the Olema record carries $300M), the share count, cash and debt; about $7M of near-certain PRT12396 cost before Incyte decides is weighted by the engine, about $0.05 a share. New since the draft: nothing material; EDGAR shows no Prelude filing after 16 Nov 2026 (odds reviewer, 9 Dec 2026), and the PRT12396 registry entry was updated on 8 Dec 2026 with its dates unchanged. Checked again when the changes were applied: the Incyte 8-K of 4 Nov 2025 (option entered 3 Nov 2025; $35M cash; 6,250,000 shares at $4.00; $100M on exercise; up to $775M of clinical and regulatory milestones, not split; single-digit royalties; option to the later of 30 days after the IND-ready package or 15 months, tolling capped at three months); the Q3 2026 10-Q (80,070,666 shares at 11 Nov 2026; cash $23.4M and securities $116.6M; restricted cash $2.7M; deferred revenue $19.6M; liabilities $51.3M; no borrowings); the Q3 release (enrolment in PRT13722's Phase 1 began in Q4 2026; runway into the second quarter of 2028 with no condition; proof-of-concept data in the second half of 2027); and the two registry entries (NCT07469891: start 29 Apr 2026 actual, primary completion April 2028 estimated; NCT07905001: start 16 Nov 2026 estimated, primary completion 31 Oct 2028 estimated). Not re-checked: the price history (secondary source only); Incyte's ASH programme (secondary copy); the US prevalence figures; Olema's breast cancer meeting poster; the KATSIS-1 date, taken from the tracker's Olema record. 2026-12-18 (daily update): Prelude priced an offering of 6,250,000 shares at $4.00 and pre-funded warrants for 2,500,000, about $33.7M net, closing expected 21 Dec (8-K, 18 Dec 2026). Cash $140.0M to $173.7M and both share counts up 8.75M. The company also plans an IND in Q1 2027 for PRT811, a PRMT5 inhibitor, with daraxonrasib in pancreatic cancer (8-K, 17 Dec 2026); it has no line in the model and was left for the owner."
  },
  {
   "rank": null,
@@ -108114,9 +108122,9 @@ window.BT.companies = [
    "Immunology"
   ],
   "market": {
-   "price": 3.88,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 865,
+   "price": 4.16,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 928,
    "sharesBasicM": 222.99,
    "sharesDilutedM": 229.5,
    "sharesNote": "Basic: 181,921,405 shares at 31 Oct 2026 (cover of the Form 10-Q for the quarter to 30 Sep 2026) plus 41,071,428 shares sold in the November 2026 follow-on at $3.50 (35,714,286 base and 5,357,142 option shares, fully exercised; the underwriting 8-K of 10 Nov 2026 says the offering was expected to close on or about 12 Nov 2026, and the 10-Q filed 12 Nov 2026 reports the shares as issued and sold in November) = 222,992,833, about 222.99M; $4.04 x 222.99M = $900.9M. At-the-market sales after 31 Oct 2026 were not found. One class of common stock; not depositary shares. Diluted adds, by the treasury-stock method at $4.04: 21,387,395 time-based options at a weighted average exercise price of $3.55 = +2.59M net (the 10-Q gives no breakdown by exercise price, and options above $4.04 were repriced to $4.04 on 1 Aug 2025, so many sit exactly at the price and the aggregate method is an approximation); the 829,564 vested performance options at $5.24 are out of the money (0); the 1,100,000 unvested performance options at about $2.42 (my arithmetic from the 10-Q averages) = +0.44M, counted because their conditions are not disclosed; and 3,472,546 unvested performance-based restricted shares counted in full for the same reason. Diluted = 222.99 + 2.59 + 0.44 + 3.47 = 229.50M. No warrants, pre-funded warrants, convertibles or restricted stock units are outstanding (10-Q). At the mean analyst target of $7.39 the count would be about 238.56M (options +11.11M, vested performance options +0.24M, unvested performance options +0.74M, restricted shares +3.47M).",
@@ -108844,9 +108852,9 @@ window.BT.companies = [
    "Genetic disease"
   ],
   "market": {
-   "price": 0.7,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 100,
+   "price": 0.7937,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 114,
    "sharesBasicM": 143.466,
    "sharesDilutedM": 147,
    "sharesNote": "September 30 ordinary shares include June financing and the Lilly placement. Allow 3.5M incremental awards as an estimate. Later equity sales enter the funding test.",
@@ -108860,7 +108868,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 2.46,
-   "week52Low": 0.6622
+   "week52Low": 0.662
   },
   "valuation": {
    "discountRatePct": 12,
@@ -109409,9 +109417,9 @@ window.BT.companies = [
    "Neuromuscular"
   ],
   "market": {
-   "price": 61.36,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 5126,
+   "price": 61.26,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 5118,
    "sharesBasicM": 83.544,
    "sharesDilutedM": 88.7,
    "sharesNote": "Basic 83,544,284 common shares from the 10-Q cover (as of 2026-10-27); single class, no ADRs, no pre-funded warrants. Diluted = basic + about 1.7M net option shares + 3.47M unvested RSUs counted in full = 88.7M. Options (10-Q Note 9): 6,553,774 outstanding at a $47.61 average strike; 875,727 are anti-dilutive per Note 8 and treated as out of the money (assumed strike about $76, in line with the 827,789 options granted in 2026 at $75.87), leaving about 5.68M in the money at about $43 average strike, or 1.7M net shares by the treasury method at $62.05. 3,469,659 RSUs (including satisfied PSUs) counted in full; 115,625 market-condition PSUs excluded. The $550M 2031 convertible (9.3042 shares per $1,000, about $107.48, 5.12M shares) is out of the money and excluded. Cash is the 2026-09-30 balance: no financing since, the $500M buyback has no reported purchases, and the $125M at-the-market program (Cantor, RBC) has $93.0M left with no shares sold in 2025 or 2026. The $111M ST-920 payment (closed 2026-09-17) is already deducted. Any buyback after 2026-10-27 is not captured.",
@@ -110330,9 +110338,9 @@ window.BT.companies = [
    "Vascular anomalies"
   ],
   "market": {
-   "price": 181.2,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2870,
+   "price": 182.49,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2891,
    "sharesBasicM": 15.84,
    "sharesDilutedM": 18.55,
    "sharesNote": "Basic: 14,618,457 shares at 2 Nov 2026 (10-Q cover) plus 1,226,258 pre-funded warrants at 30 Sep 2026 (exercise price $0.001, classified as equity, so counted as shares) = 15,844,715; $181.20 x 15.84M = $2,871M. No preferred stock or convertible debt is outstanding. Diluted adds by the treasury-stock method the 3,344,918 options outstanding at 30 Sep 2026 at a weighted average exercise price of $35.80: proceeds $119,748,064, which buy back 660,861 shares at $181.20, so 2,684,057 net new shares; plus 19,418 restricted and 6,500 performance units counted in full (25,918). Diluted = 15,844,715 + 2,684,057 + 25,918 = 18,554,690, which checks the finance file; $181.20 x 18.55M = $3,362M. The 10-Q does not split the options by exercise price; using one average is close here, because the highest recent grant price ($139.99 for options forfeited in 2026) is below $181.20 and the 52-week high was $181.58, so every tranche is very likely in the money. At the mean analyst target of $233.88 the options add 2,832,912 net shares and the diluted count is 18,703,545 (18.70M). Not counted: options granted after 30 Sep 2026 (not found) and the 11,213 shares issued between 30 Sep and 2 Nov 2026, which are already in the cover count. The 424B5 of 26 Feb 2026 gave 2,466,456 pre-funded warrants at 30 Sep 2025; the 10-Q figure is used.",
@@ -110345,8 +110353,8 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 233.88,
    "analystRatingSummary": "17 analysts (S&P Global data on stockanalysis.com, updated 16 Dec 2026; secondary source), all Strong Buy; mean target $233.88, median $232, range $207 to $267. Latest named targets: BTIG $215 (16 Dec 2026), LifeSci Capital $255 (15 Dec), Craig-Hallum $230 and Canaccord Genuity $250 (raised from $243; both 11 Dec), William Blair Buy without a target shown (15 Dec). Consensus revenue for 2027 is $22.31M (the year is not labelled on the page; probably 2027); later years are behind a paywall.",
-   "week52High": 181.58,
-   "week52Low": 72.22
+   "week52High": 190,
+   "week52Low": 72.225
   },
   "valuation": {
    "discountRatePct": 12,
@@ -111294,9 +111302,9 @@ window.BT.companies = [
    "Head and neck squamous cell carcinoma"
   ],
   "market": {
-   "price": 2.03,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 243,
+   "price": 2.1,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 251,
    "sharesBasicM": 119.6,
    "sharesDilutedM": 119.6,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -111534,9 +111542,9 @@ window.BT.companies = [
    "Primary care"
   ],
   "market": {
-   "price": 4.98,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 548,
+   "price": 4.99,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 549,
    "sharesBasicM": 110.03,
    "sharesDilutedM": 137.64,
    "sharesNote": "Basic: 110,034,457 shares on the cover of the Q3 2026 10-Q, dated 10 Nov 2026; no filing reports shares issued since (EDGAR list read 14 Dec 2026). $5.41 x 110.03M = $595.3M. One class of common stock; no ADSs. Diluted (my arithmetic at $5.41): basic 110,034,457; plus pre-funded warrants in full, 142,857 (2020) and 100,500 (April 2026) = 243,357; plus the April 2026 common warrants, 42,861,074 at $3.51, by the treasury method like the other warrants, 42,861,074 x (1 - 3.51/5.41) = 15,052,873, with no exercise cash added, the tracker's convention: they lapse on the 20th business day after FDA approval for smoking cessation is announced (or after holders are told of it, if later) and have no other end date, so holders must exercise on approval and the company then receives up to $150.4M and issues 42.86M shares, while without approval nothing comes; 6,657,495 of them were exercised early, in the third quarter of 2026, for $23.4M (10-Q), and holders can cap their ownership at 4.99%, 9.99% or 19.99%; plus the June 2025 warrants, 16,106,499 at $3.00 to June 2030, by the treasury method = 16,106,499 x (1 - 3.00/5.41) = 7,174,984; plus the November 2022 warrants left after 257,495 were exercised after 30 Sep 2026 (those shares are in the cover count), 3,835,646 at $4.50 to November 2029 = 645,183; plus options, 9,454,802 at a weighted average of $5.31: the average alone gives 174,765 and understates, because it nets options above the price against those below it, so I split it: the chief executive's 3,601,929 at $4.25 = 772,317; options below $5.41 at 31 Dec 2025 (1,861,250 at an average of $4.23 in the 10-K's range table, less 228,225 exercised at $4.25 in 2026) = 355,754; the other 2026 grants (4,178,900 at an implied average of $5.16) = 191,297; about 1.32M in all; plus time-based restricted stock units in full, 14,874,625 - 11,706,270 = 3,168,355. The chief executive's 11,706,270 market-condition units vest in eight steps at 2x to 9x a $3.39 reference price ($6.78 to $30.51) and are also subject to financial performance conditions (Q1 10-Q); none is reached at $5.41, so none is counted. Total about 137.64M; every warrant, option and unit in full would be about 197.4M. Other counts: weighted by the state of approval (researchNotes) the value is about $2.85 a share; the April warrants in full with their $150.4M, the first draft's count (165.45M shares, cash $353.1M), give $3.04 and $1.61 after costs. At the mean analyst target of $13.75 the count is about 171.4M (my arithmetic): the April warrants 31.9M net, the $3.00 and $4.50 warrants 12.6M and 2.6M, options about 6.5M, the time-based units 3.17M, and the first three of the eight share-price steps ($6.78, $10.17, $13.56) about 4.39M units if the steps are equal, which the filings do not say. Not counted: the convertible loan (the first $10.0M converts at $7.00, out of the money; the second $5.0M at no less than $4.854, which would be about 1.03M shares if all of it could convert, subject to a cap of 50% of the debt; counting them, with $5.0M off the debt and 1.03M shares added, takes the value per share from $2.56 to $2.58, slightly favourable on this count); 189,000 options and 199,000 restricted stock units granted to eight new employees (release of 8 Dec 2026; counting the units changes nothing at two decimals) and the inducement awards of the 6 Oct and 2 Nov 2026 releases (sizes not read); 3.5M shares still available for inducement grants. The 10-Q's anti-dilutive warrant count (63,060,714) is 243,357 short of its own warrant table (63,304,071), the size of the pre-funded warrants; the filing does not reconcile the two.",
@@ -112494,9 +112502,9 @@ window.BT.companies = [
    "Rare genetic disease"
   ],
   "market": {
-   "price": 19.53,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1370,
+   "price": 20.19,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1416,
    "sharesBasicM": 70.139,
    "sharesDilutedM": 74.07,
    "sharesNote": "Basic = 70,138,860 ordinary shares at 2026-11-02 (10-Q cover); no ADS, no convertible notes, and all 526,314 pre-funded warrants were exercised in Aug 2026. The June 2026 offering (5,686,813 shares at $45.50, net $242.7M) is in the count and in cash. Diluted adds about 1.37M net shares from 4.90M options by the treasury method at $22.40 (2.87M vested at $19.36 give 0.39M; 2.02M unvested at $11.58 give 0.98M) and 2.56M unvested RSUs and PSUs (2,535,055 RSUs plus 28,750 PSUs); ESPP of 21,368 ignored. Draft showed about 1.6M from options (rough average-price method) and 74.3M diluted; I used the vested/unvested split.",
@@ -113020,9 +113028,9 @@ window.BT.companies = [
    "Psychiatry"
   ],
   "market": {
-   "price": 23.7,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1414,
+   "price": 23.15,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1382,
    "sharesBasicM": 59.68,
    "sharesDilutedM": 63.94,
    "sharesNote": "Basic: 48.09M shares at 2026-09-30 plus 9,761,905 public shares and 1,428,571 private-placement shares from the October offerings (closed 2026-11-02) equals the 59,279,630 on the 10-Q cover at 2026-11-02, so the cover includes the offerings. Add about 0.40M shares for roughly $10M of November at-the-market sales at $25.05, which the Q3 release reports after the cover count (worst-case double count 0.7%). Diluted adds 1.19M pre-funded warrants ($0.001 exercise), about 3.0M from options by the treasury method at $25.32 (7.95M options at $16.72 average strike: 2.23M granted in 2026 at $28.92 are mostly out of the money; the other 5.72M average about $12 strike), and 0.07M unvested RSUs. The 6.44M shares under the $172.5M convertible notes (conversion price $26.775, above $25.32) are excluded. Cash = $395.0M at 2026-09-30 plus about $420.7M of October offering and November at-the-market net proceeds, as stated in the company's unaudited estimate of $815.4M at 2026-11-03; that estimate does not deduct October to November burn (about $14M a month).",
@@ -113526,9 +113534,9 @@ window.BT.companies = [
    "Sanfilippo syndrome MPS IIIA"
   ],
   "market": {
-   "price": 18.56,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1886,
+   "price": 20,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2032,
    "sharesBasicM": 101.6,
    "sharesDilutedM": 102.1,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -113928,9 +113936,9 @@ window.BT.companies = [
    "Hematology"
   ],
   "market": {
-   "price": 2.25,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 251,
+   "price": 2.26,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 252,
    "sharesBasicM": 111.66,
    "sharesDilutedM": 118.4,
    "sharesNote": "Basic = 111,660,283 common shares on the 10-Q cover at 2026-11-06 (111,386,536 at 2026-09-30). Diluted adds 3,526,955 pre-funded warrants at $0.01 (3,126,955 sold 2023 plus 400,000 sold 2024, RTW-affiliated funds, 10-Q warrants note), about 3.2M for 6,330,744 unvested RSUs (my estimate: midpoint between zero, which a strict treasury calculation gives at $2.43 because $38.3M of unrecognized compensation exceeds the RSU value, and all 6.33M) and about 0.05M in-the-money options. Excluded as out of the money: Hercules warrants for up to 1,755,852 shares at $2.99 (409,699 exercisable now), 12,756,129 options (average strike $15.50) and 1,210,987 legacy warrants at $22.51-$57.11. No convertible notes. The $100M Cantor at-the-market program had issued 0 shares at 2026-09-30. Cash is the 2026-09-30 balance: cash $95.5M plus investments $174.0M current and $9.9M non-current; it excludes $1.3M restricted cash and already includes the $35M Hercules advance funded at closing (loan agreement dated 2026-09-30). No later financing found in the 8-K list through 2026.11.12 or headlines through 2026.11.25; shares rose 0.27M from Sep 30 to Nov 6, consistent with RSU vesting.",
@@ -114537,9 +114545,9 @@ window.BT.companies = [
    "Immunology"
   ],
   "market": {
-   "price": 16.3,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2347,
+   "price": 16.05,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2311,
    "sharesBasicM": 143.99,
    "sharesDilutedM": 149.6,
    "sharesNote": "Basic: 143,990,614 shares at 29 Oct 2026 (Q3 10-Q cover); $17.84 x 143.99M = $2,569M. The cover count includes the October 2026 offering: 127,333,376 shares at 30 Jul 2026 plus the 16,428,572 offering shares (closed 23 Oct 2026, 8-K) = 143,761,948, and the remaining 228,666 are equity-plan issuance (my arithmetic). No shares issued after 29 Oct 2026 were found; the at-the-market agreement barred sales until 30 days after 21 Oct 2026. One class of common stock, not ADSs; no warrants, pre-funded warrants, convertibles or performance units found. Diluted: RSUs 4,342,257 (4,297,977 at 30 Jun 2026 plus 44,280 granted after, October 2026 prospectus supplement) added in full; ESPP about 0.3M (30 Sep 2026) added in full; options 17,483,825 (17,395,615 at 30 Jun 2026 at a weighted $20.19 plus 88,210 granted later at $28.18, a weighted $20.24) add nothing as one block at $17.84. That understates dilution because the filings give no price ranges and some options are well below the price: the 3.4M granted in 2025 at a weighted $12.75 would add about 0.97M shares by the treasury method (3.4M x (1 - 12.75/17.84)) if all were still outstanding. Diluted = 143.99 + 4.34 + 0.30 + about 0.97 = about 149.6M, the more dilutive reading. At the mean analyst target of $39.25 the option block adds 8.47M net shares (17.48M x $20.24 = $353.9M of proceeds buys back 9.02M shares), for about 157.1M.",
@@ -115508,9 +115516,9 @@ window.BT.companies = [
    "Neuromuscular"
   ],
   "market": {
-   "price": 6.43,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 425,
+   "price": 7.03,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 465,
    "sharesBasicM": 66.1226,
    "sharesDilutedM": 71.4,
    "sharesNote": "Basic = 66,122,600 common shares on the 10-Q cover at 2026-10-30 (single class); it includes the July 2026 offering (11,671,139 shares at $9.00) and 2,318,735 ATM shares sold in Q2 2026. Diluted adds 1,980,714 pre-funded warrants ($0.0001 exercise), 2.884M unvested RSUs and 0.306M unvested PSUs (10-Q tables), plus about 0.1M net shares from in-the-money options (estimate: 10.558M options at a $21.62 average strike had only $233K of intrinsic value at 2026-09-30). The 268,096 HCR warrants at $14.92 are out of the money. No convertible notes. Cash of $289.0M = $251.0M at 2026-09-30 (cash $95.8M plus marketable securities $155.2M) plus $38.0M net Sarepta settlement cash ($39.0M gross received in October 2026, net of licensor amounts); this is a settlement, not a financing. No financing has closed since the July 2026 offering. The ATM program ($150M) has about $130M of capacity left (about $19.5M gross sold; shelf status unverified).",
@@ -116222,9 +116230,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 36.68,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 691,
+   "price": 38.11,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 718,
    "sharesBasicM": 18.83,
    "sharesDilutedM": 21.29,
    "sharesNote": "Basic 18,829,972 shares at 2026-11-02 (Q3 10-Q cover); price x basic = 44.63 x 18.83 = $840.4M. No pre-funded warrants or other warrants are mentioned in the Q3 10-Q equity note or the 10-K excerpts I read (not every note was opened; treated as none). Options outstanding 3,214,717 and RSUs 938,372 at 2026-09-30 (10-Q); performance awards of 83,125 options and 79,400 RSUs are shown separately (options excluded as not probable; the RSUs added at target). The 10-Q gives no option exercise price; the weighted average of $24.62 on 3,441,479 options at 2026-03-19 (proxy statement overhang table) is applied to the September count, which is an assumption. Treasury method at $44.63: 3.2147 x (1 - 24.62/44.63) = 1.441M net shares. RSUs 0.938M plus 0.079M performance RSUs = 1.018M. Diluted = 18.830 + 1.441 + 1.018 = 21.29M (Q3 weighted diluted 20.44M at a lower average price). No convertible notes. Market cap on the diluted count = $950M. ESPP: current 24-month period to 2028-06-30, not counted. Unused $100M Jefferies at-the-market programme (10-K: nothing sold at 2025-12-31; later use not checked) and share repurchases are only RSU tax withholding (149,203 shares, $5.3M, nine months). The Q3 10-Q again lists 3,214,717 options and 938,372 RSUs with no warrants and no option exercise price; the $24.62 average is kept as an assumption.",
@@ -116945,9 +116953,9 @@ window.BT.companies = [
    "Rare disease"
   ],
   "market": {
-   "price": 23.56,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 5206,
+   "price": 25.01,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 5526,
    "sharesBasicM": 220.96,
    "sharesDilutedM": 234.28,
    "sharesNote": "Basic: 220,959,470 shares at 30 Oct 2026 (Q3 10-Q cover); $18.24 x 220.96M = $4,030M. No warrants, pre-funded warrants or preferred stock (10-Q notes). Diluted adds 2,767,255 unvested RSUs in full (30 Sep 2026) and 23,874,580 options (30 Sep 2026) by the treasury-stock method. The 10-Q gives no average exercise price; the latest are $10.18 on 25,148,617 options at 31 Mar 2026 (May 2026 prospectus) and $11.72 at 31 Dec 2025 (proxy). At $10.18 the options add 10.55M net shares (23,874,580 x $10.18 = $243.0M of proceeds buys back 13.32M shares at $18.24) and the diluted count is 234.28M; at $11.72 they add 8.53M and the count is 232.26M. I take the more dilutive 234.28M. Pooling the options at one average price overstates dilution slightly, because some vested options (averaging $15.84 at 31 Dec 2025) are probably above $18.24; the company does not give options by price range. At the mean analyst target of $28.25 the options add 15.27M net shares and the count is 239.00M. The $13.63 average in the August 2026 ATM prospectus covers only 11.9M options and does not reconcile with the 10-Q totals, so it is not used. No at-the-market sales were made in Q3 2026; whether any were made after 30 Sep 2026 is not known (the cover count rose 1,457,672 from 30 Sep to 30 Oct with no cause stated; any Q4 sales would first appear in the 2026 10-K). Not counted: about $300M of capacity left on the at-the-market programme and the 5% yearly evergreen on the 2020 stock plan.",
@@ -116960,7 +116968,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 10.4,
    "consensusPriceTargetUSD": 28.25,
    "analystRatingSummary": "13 analysts (S&P Global data on stockanalysis.com, updated 8 Dec 2026): consensus Strong Buy; mean target $28.25, median $29, range $25 to $32. Latest named ratings: Canaccord Genuity Buy, $29 (8 Dec 2026); J.P. Morgan Buy (3 Dec 2026); JonesTrading Buy, $31 (2 Dec 2026); H.C. Wainwright Buy, $29 (9 Nov 2026); BofA Buy (5 Nov 2026). Published peak sales: J.P. Morgan about $4B in breast cancer and about $4.3B in vascular anomalies (initiation, 8 Jul 2026, secondary); BofA more than $1B for zovegalisib at a 65% chance of success (December 2024, secondary). Consensus revenue is $6.86M for 2026 and $10.59M for 2027; later years are behind a paywall.",
-   "week52High": 23.685,
+   "week52High": 25.175,
    "week52Low": 7.01
   },
   "valuation": {
@@ -118028,9 +118036,9 @@ window.BT.companies = [
    "Immunology"
   ],
   "market": {
-   "price": 5.46,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 187,
+   "price": 5.49,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 188,
    "sharesBasicM": 34.21,
    "sharesDilutedM": 35.1,
    "sharesNote": "Basic: 30,503,005 common shares at 31 Oct 2026 (cover of the Q3 10-Q, filed 5 Nov 2026) plus the common into which the non-voting convertible preferred converts at no cost, Series A 3,268,345 (98,050.372 preferred shares at about 33.33 each) and Series B 437,927 (one for one), at 30 Sep 2026 (10-Q note on reserved shares) = 34,209,277. The preferred is counted because it converts without payment, holders have converted it in tranches (758,001 common in April 2026; 1,122,074 on 2 Dec 2026 by the largest holder's trust, per its Schedule 13D/A of 3 Dec 2026) and its holders take part in the company's value as common holders would; the December conversion moves shares between the two classes and leaves the total unchanged. No at-the-market sales after 31 Oct 2026 were found. $5.64 x 34.21M = $192.9M. Diluted adds the 637,225 unvested restricted stock units in full = 34,846,502. Options: 3,547,608 at a weighted average exercise price of $10.72 (the 10-Q gives no table by exercise price; their intrinsic value was $2.1M at the higher September price, so at most about 0.37M net shares by the treasury method). The second check counts about 0.25M of them, because low-priced options exist and are being exercised ($1.2M of intrinsic value on vested options, 343,318 exercises at an average $2.30 in the nine months, and an officer's exercise of 19,369 options at $3.30 on 30 Nov 2026, per a Form 4), which gives a diluted count of about 35.10M, an estimate. The 19,369 new shares are not added to the basic count (0.06%). Left out at $5.64: 692,272 warrants at $46.76 (the 2022 warrants expire 11 Apr 2027); and the lenders' right to convert up to $15.0M of the term loan at $8.2526 (605,869 shares reserved; 1.82M shares at the full $15.0M). Not counted: replacement options over Series A preferred from the 2023 merger, whose remaining number is not disclosed. At the mean analyst target of $33.67 the diluted count would be about 39.1M: plus about 2.42M from the options by the treasury method on the single average price and about 1.82M from the lenders' conversion (which would retire $15.0M of debt). No pre-funded warrants, performance units or employee share purchase plan are disclosed. The shares trade directly on Nasdaq, not as depositary shares.",
@@ -118825,9 +118833,9 @@ window.BT.companies = [
    "Rare disease"
   ],
   "market": {
-   "price": 2.69,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1677,
+   "price": 3.25,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2026,
    "sharesBasicM": 623.368,
    "sharesDilutedM": 662.3,
    "sharesNote": "Basic: 622,759,259 Class A shares at 26 Oct 2026 (Q3 10-Q cover) plus 608,590 exchangeable shares at 30 Sep 2026 (from the Valence purchase; they convert 1:1 and the cover does not list them) = 623,367,849, or 623.368M; $2.635 x 623.368M = $1,642.6M. The cover count already holds the October offering: Class A was 560,458,465 at 30 Sep 2026, and 560,458,465 + 61,540,000 offering shares (closed 16 Oct 2026) = 621,998,465, which leaves 760,794 further shares issued between 30 Sep and 26 Oct (cause not stated; my inference is stock-unit vesting and exchanges). So at most 0.76M shares can have been sold on the at-the-market facility in that time; no sales after 30 Sep are reported, $213.3M of the facility remained at 30 Sep, and I assume none were sold. Shares issued after 26 Oct 2026, including any paid to Tempus for the fee due 3 Nov 2026: not found. The October prospectus supplement gave the underwriters no option to buy more shares, so none can be added from the offering. The Tempus fee due on 3 Nov 2026 could have been paid with up to $10M of shares (about 3.4M at the prices of that time), which would need no Form 8-K; they are not counted, and the spending already carries that fee (with 3.4M more diluted shares the value is $1.04 and $0.25 after costs). Diluted: restricted stock units count in full, 36,906,310 at 30 Sep 2026 (a few hundred thousand of these may have vested into the October count, a small double count). Options by the treasury method at $2.635: 17,315,721 options at 31 Dec 2025 at a weighted average exercise price of $6.53, mostly far out of the money, but some carry very low strikes (options exercised in 2025 averaged $1.03). No table by exercise price is given; the 10-K's intrinsic value of $13.7M at the $4.09 year-end price bounds the net shares at about 3.35M ($13.7M / $4.09), and at $2.635 there are fewer. If the in-the-money options have strikes near $1.00, about 4.4M of them add 4.4M x (2.635 - 1.00) / 2.635 = about 2.75M; I take 2.0M, between that and zero. Diluted = 623.368 + 36.906 + 2.0 = 662.3M. At the mean analyst target of $6.80 more options are in the money and the count is about 664.8M (my estimate). No warrants, pre-funded warrants or convertible notes. Not counted: Tempus fees that may be paid in shares (at most $10M a year in 2026 to 2028; charged as a cost in the spending), about 1.2M shares that may have to be repurchased under the Gates Foundation agreement on an uncured breach, and 26.7M shares available for grant.",
@@ -119755,9 +119763,9 @@ window.BT.companies = [
    "Rare disease"
   ],
   "market": {
-   "price": 4.04,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 480,
+   "price": 3.78,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 449,
    "sharesBasicM": 118.763,
    "sharesDilutedM": 135,
    "sharesNote": "Basic = 96,722,333 common shares at 30 Sep 2026 (10-Q cover: 96,728,913 at 2 Nov 2026) plus 22,040,976 shares sold in the 13 Nov 2026 offering at $3.87 = 118,763,309 per the prospectus supplement; 118.763M x 4.58 = $543.9M. Diluted adds 8,174,438 existing pre-funded warrants, 3,800,000 pre-funded warrants from the offering, 2,026,580 RSUs, and about 2.2M net option shares (treasury method; 12.46M options at a $4.74 average strike, 9.48M exercisable at $4.42; strike distribution not disclosed, so about 6M in-the-money options at about $2.90 are assumed; estimate). 849,782 legacy warrants at $19.86 are out of the money. Cash = $90.0M at 30 Sep 2026 ($8.15M cash plus $81.85M marketable securities) plus about $93.5M net offering proceeds ($100.0M gross: $85.3M common plus $14.7M pre-funded warrants, less $6.0M discount and expenses per prospectus). The 8-K and a 424B5 were filed 16 Nov (expected closing date); the 24 Nov deck states about $180M cash, which only works if the offering closed, so closing is treated as done. Pro forma cash is before the burn since 30 Sep (about $19M a quarter).",
@@ -120152,9 +120160,9 @@ window.BT.companies = [
    "Non-Hodgkin lymphoma first, then B-cell autoimmune disease (in vivo CD19 CAR-T)"
   ],
   "market": {
-   "price": 2.17,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 650,
+   "price": 2.26,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 677,
    "sharesBasicM": 299.63,
    "sharesDilutedM": 307,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -120396,9 +120404,9 @@ window.BT.companies = [
    "Elevated LDL cholesterol in adults at increased cardiovascular risk"
   ],
   "market": {
-   "price": 12.46,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 235,
+   "price": 13.005,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 246,
    "sharesBasicM": 18.9,
    "sharesDilutedM": 18.9,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -120571,9 +120579,9 @@ window.BT.companies = [
    "Duchenne muscular dystrophy"
   ],
   "market": {
-   "price": 6.54,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 730,
+   "price": 7.25,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 809,
    "sharesBasicM": 111.6,
    "sharesDilutedM": 111.6,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -120898,9 +120906,9 @@ window.BT.companies = [
    "Hematology"
   ],
   "market": {
-   "price": 10.72,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2328,
+   "price": 10.81,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2347,
    "sharesBasicM": 217.13,
    "sharesDilutedM": 229.15,
    "sharesNote": "Basic: 203,859,151 shares at 11 Nov 2026 (cover of the Q3 10-Q, filed 12 Nov 2026), which already holds the about 325,000 warrants exercised after 30 Sep 2026, plus the 11,538,462 shares sold at $13.00 in the offering priced on 18 Nov 2026 and the 1,730,769 shares of the underwriters' option, which the company's release of 20 Nov 2026 says was exercised in full at the closing that day (13,269,231 shares in all, before the 25 Nov price date) = 217,128,382, about 217.13M; $12.77 x 217.13M = $2,773M. One class of stock; no ADSs. Diluted at $12.77 by the treasury method: options 2,651,738 at a weighted $3.21 (proceeds $8.51M buy back 666,568 shares; net 1,985,170; the 10-Q gives no price ranges, so one average is used); warrants class by class, after removing the about 325,000 March 2024 warrants already exercised: 4,064,000 at $2.00, 2,774,000 at $1.41 and 959,000 at a weighted $1.72 (proceeds $13.69M buy back 1,071,952; net 6,725,049); 3,309,510 restricted stock units in full (the 10-Qs head the note 'time-vested RSUs and RSUs with performance conditions' but do not split them, so all are counted). Diluted = 217,128,382 + 1,985,170 + 6,725,049 + 3,309,510 = 229,148,111, about 229.15M. At the mean analyst target of $37.50 the same method gives 217,128,382 + 2,424,749 + 7,431,965 + 3,309,510 = 230,294,606, about 230.29M. At the 9 Dec 2026 close of $17.62 the same method gives 217,128,382 + 2,168,646 + 7,020,109 + 3,309,510 = 229,626,647, about 229.63M, which moves the value per share by less than a cent. Not resolved: the 424B5 gives the warrants a weighted price of $2.07, while the class table gives $1.74 (using $2.07 on all 8.12M would add about 0.08M shares); whether any October 2025 inducement shares are still held in abeyance (13,363,714 were issued at closing, 4,000,000 later, and the 10-Q gives no remainder); no pre-funded warrants or convertibles are outstanding. 18,957,472 shares remain available under the equity plan and a $150M at-the-market programme with TD Cowen is unused.",
@@ -120914,7 +120922,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 37.5,
    "analystRatingSummary": "Two analysts (S&P Global data on stockanalysis.com, updated 17 Nov 2026): both Buy; mean and median target $37.50, low $35, high $40. The two targets found are Maxim Group's $40 (raised from $30 after REGAL, reported 20 Nov 2026) and A.G.P./Alliance Global Partners' $35 (12 Aug 2026), both from secondary sources. Both firms were lead managers of the November 2026 offering, which J.P. Morgan and TD Cowen led as book-running managers with Mizuho; TD Cowen is also the company's at-the-market agent. The forecast page shows one revenue figure, $54.67M for an unlabelled next year, and EPS of -$0.20 for 2026.",
    "week52High": 24.89,
-   "week52Low": 2.11
+   "week52Low": 2.22
   },
   "valuation": {
    "discountRatePct": 12,
@@ -122012,9 +122020,9 @@ window.BT.companies = [
    "Transplant immunology"
   ],
   "market": {
-   "price": 7.9,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 711,
+   "price": 8.18,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 736,
    "sharesBasicM": 90.03,
    "sharesDilutedM": 93.8,
    "sharesNote": "Basic: 90,028,256 shares on the 10-Q cover at 29 Oct 2026. Diluted adds 3.12M unvested RSUs (3,123,422 per 10-Q Note 13) and about 0.6M net shares from in-the-money options (13.30M options outstanding; strike table not retrieved, so the 0.6M is an estimate and unverified). The $250M 2.25% convertible notes convert at $24.76 (10,097,350 shares), far out of the money, so they are excluded and kept in debt. The 10-Q dilutive-securities table lists no pre-funded warrants (285,711 shares were issued on a cashless exercise in Q3 2026). Cash: $551.1M (cash, short- and long-term investments, 10-Q Note 7) plus $10.2M of short-term deposits that the company headline leaves out = $561.2M at 30 Sep 2026; no financing since (no offering in the 8-K or press-release lists through 25 Nov). Stock Analysis shows $437M because it excludes $124.0M of long-term investments but includes the deposits.",
@@ -122802,9 +122810,9 @@ window.BT.companies = [
    "Chronic spontaneous urticaria"
   ],
   "market": {
-   "price": 3.405,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 342,
+   "price": 3.87,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 389,
    "sharesBasicM": 100.528,
    "sharesDilutedM": 102.3,
    "sharesNote": "Basic: 100,528,400 common shares on the 10-Q cover at 2026-11-03 (single class); 3.10 x 100.528 = $311.6M, matching stockanalysis.com. Diluted: basic + 0.045M warrants (10-Q Note 11) + about 1.7M net shares from in-the-money options by the treasury method (estimate). Options: 19.82M outstanding at 2026-09-30 with weighted average strike $8.17 (13.28M exercisable at $7.54), aggregate intrinsic value $10.6M at the $4.31 closing price on 9/30, which gives about 2.5M net shares at $4.31 and roughly 1.4M-2.1M at $3.10 because the strike distribution is not disclosed. No RSUs, pre-funded warrants or convertible notes. Cash is the 2026-09-30 balance; no financing since (no S-3 or 424B in the EDGAR feed). The $200M Cantor at-the-market program and the shelf had no sales through 2026-09-30.",
@@ -123338,9 +123346,9 @@ window.BT.companies = [
    "Spinal muscular atrophy (US approved; EU MAA resubmitted Oct 2026)"
   ],
   "market": {
-   "price": 45.77,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 5584,
+   "price": 44.66,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 5449,
    "sharesBasicM": 122,
    "sharesDilutedM": 135,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -123633,9 +123641,9 @@ window.BT.companies = [
    "Neurology (Parkinson's disease, epilepsy)"
   ],
   "market": {
-   "price": 30.09,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 6250,
+   "price": 31.91,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 6628,
    "sharesBasicM": 207.72,
    "sharesDilutedM": 216.5,
    "sharesNote": "Basic 207.72M = 118.04M legacy Indivior shares (10-Q cover, 9 Oct 2026) + about 89.69M issued to legacy Supernus holders (58,235,716 shares on the Supernus 10-Q cover, 27 Oct 2026, x 1.5401 exchange ratio); this matches stockanalysis.com (207.72M). finviz shows 124.77M, which is stale. Any Indivior buybacks or award vesting between 9 Oct and 2 Nov are not disclosed. Diluted adds about 5.0M Indivior award shares (the $1,000M special dividend at $8.13 per share covers about 123.0M shares; the 10-Q lists 5.4M service and performance awards) and about 3.8M Supernus roll-over awards by the treasury method at $30.59 (6.64M options at a $35.22 pre-exchange strike become 10.2M options at about $22.87 and give about 2.6M new shares; 0.81M RSUs and PSUs give 1.2M). Cross-check: the 56.5%/43.5% fully diluted split implies about 217.7M. The $500M converts are out of the money and excluded. Cash 341.5 = Indivior cash and long-term investments 332 + Supernus cash and marketable securities 359.5 at 30 Sep 2026, plus the $650M term loan, less the $1,000M special dividend. Not included: transaction fees, Q4 cash flow, buybacks since 30 Sep, and the $95M Subutex France/Germany sale (agreed 19 Oct, not closed).",
@@ -124644,9 +124652,9 @@ window.BT.companies = [
    "Dermatology"
   ],
   "market": {
-   "price": 105.94,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 11527,
+   "price": 106.34,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 11571,
    "sharesBasicM": 108.81,
    "sharesDilutedM": 118.9,
    "sharesNote": "Basic-equivalent: 94,969,184 common shares at 27 Oct 2026 (10-Q cover, filed 3 Nov 2026) plus 13,841,800 common shares from the 346,045 Series A non-voting convertible preferred shares as converted (40 each; they share in dividends as converted) = 108,810,984; at the 9 Dec 2026 close of $101.76 that is $11,073M (this record's price field holds the 25 Nov close: $102.36 x 108.81M = $11,138M). The cover count already holds the October 2026 offering (4,735,295 shares, closed 7 and 13 Oct). Whether it holds all 200,111 shares sold at the market between 30 Sep and 3 Nov is not stated; the cover count is 5,015,187 above the 89,953,997 at 30 Sep, which is 279,892 more than the offering, so it probably does (my arithmetic), and none are added. Fairmount's conversions are capped at 9.99% ownership, which limits voting but not the economic count. No warrants: the 1,532,591 Parapyre warrants (exercise price $22.49) were exercised on 22 Sep 2026 without cash for 1,160,620 net shares, which are in the count (prospectus supplement of 5 Oct 2026). No convertible debt and no performance units are disclosed. No pre-funded warrants: 7,475,000 shares at $62.00 is $463.45M, the gross proceeds the company gave for the April 2026 offering (about $463.5M), and the October 2026 prospectus supplement lists none outstanding. Diluted: options plus restricted units outstanding under the two plans were 12,557,756 at 30 Sep 2026 (10-Q); less about 150,000 restricted units (the Q3 weighted average, 149,950) leaves about 12.41M options. The option book is disclosed for 30 Jun 2026 in the prospectus supplement of 5 Oct 2026, which the first two passes missed: 12,660,773 options at a weighted average exercise price of $19.76 and 197,032 restricted units. For 30 Sep 2026 I take an average of about $20.4 (my estimate: a quarter of exercises of older, cheaper options and of grants near the share price lifts it a little). Treasury method at $101.76: 12.41M x (1 - 20.4/101.76) = 9.92M net shares; with every option in the money at this price, one average is close to exact. Diluted = 108.81 + 9.92 + 0.15 = about 118.9M (118.8M before the Fable review of 9 Dec 2026, on an estimated average of $21.4 and the $102.36 price); $101.76 x 118.9M = $12,099M. At the mean analyst target of $123.87 the count is about 119.3M (12.41M x (1 - 20.4/123.87) = 10.37M net). Not counted: 21.2M shares still available for grant, and the $451.6M left on the at-the-market programme.",
@@ -124659,7 +124667,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 123.87,
    "analystRatingSummary": "18 analysts (S&P Global data on stockanalysis.com, updated 13 Nov 2026): consensus Strong Buy (16 Strong Buy, 1 Buy, 1 Hold in November); mean target $123.87, median $123, range $114 to $141. Latest: J.P. Morgan $116 (13 Nov), Wells Fargo $115 (5 Nov), JonesTrading $130, Guggenheim $135 (from $130) and BTIG $121 (all 4 Nov). FY2026 EPS consensus -$3.04; revenue forecasts for 2027 onward are behind a paywall. Other aggregators seen only in search snippets give means of $110.70 (12 analysts) and $120.08; not used.",
-   "week52High": 110.64,
+   "week52High": 111.13,
    "week52Low": 28
   },
   "valuation": {
@@ -125687,13 +125695,13 @@ window.BT.companies = [
    "Choline deficiency in adolescents and adults with intestinal failure on long-term parenteral support"
   ],
   "market": {
-   "price": 2.6,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 160,
-   "sharesBasicM": 61.57,
-   "sharesDilutedM": 63.37,
-   "sharesNote": "Diluted estimate from the underlying research.",
-   "cashUSDm": 134.35,
+   "price": 2.16,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 212,
+   "sharesBasicM": 98.17,
+   "sharesDilutedM": 99.97,
+   "sharesNote": "Diluted estimate from the underlying research. Update 18 Dec 2026 (daily update): plus 27,002,473 common shares at $2.05 and pre-funded warrants for 9,597,527 shares ($0.001 strike) in the offering priced 16 Dec 2026 (closed 18 Dec), 36.6M added to both counts. Not counted: the 18,300,000 common warrants sold with them, struck at $2.05, which would bring about $37.5M if all were exercised. Cash = $134.35M plus $70.1M expected net proceeds = $204.45M (balance-sheet date kept at 30 Sep 2026).",
+   "cashUSDm": 204.45,
    "cashDate": "2026-09-30",
    "debtUSDm": 0,
    "debtNote": "",
@@ -125703,7 +125711,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 7.5,
-   "week52Low": 2.09
+   "week52Low": 2.05
   },
   "valuation": {
    "discountRatePct": 12,
@@ -126083,9 +126091,19 @@ window.BT.companies = [
     "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
     "date": "2026-12-15",
     "url": "https://clinicaltrials.gov/study/NCT05951179"
+   },
+   {
+    "name": "Protara prospectus supplement: $75M offering of shares, pre-funded warrants and warrants, about $70.1M net",
+    "date": "2026.12.16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm"
+   },
+   {
+    "name": "Protara 8-K: offering closed",
+    "date": "2026.12.18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130921/ea0315933-8k_protara.htm"
    }
   ],
-  "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. All four peak sales figures are my estimates; prices for IV choline and the lymphatic malformation use are my assumptions. The voucher value (100) is my estimate and the voucher programme ends for approvals after 30 Sep 2029. Chugai royalty, if any, not found. Whether the 3 Nov 2026 share count includes the 1,599,447 shares from pre-funded warrants exercised after 30 Sep is my reading (59,967,669 at 30 Sep + 1,599,447 = 61,567,116, close to 61,570,351). THRIVE-3 interim results not found as of 15 Dec 2026."
+  "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. All four peak sales figures are my estimates; prices for IV choline and the lymphatic malformation use are my assumptions. The voucher value (100) is my estimate and the voucher programme ends for approvals after 30 Sep 2029. Chugai royalty, if any, not found. Whether the 3 Nov 2026 share count includes the 1,599,447 shares from pre-funded warrants exercised after 30 Sep is my reading (59,967,669 at 30 Sep + 1,599,447 = 61,567,116, close to 61,570,351). THRIVE-3 interim results not found as of 15 Dec 2026. 2026-12-18 (daily update): Protara closed a $75.0M offering at $2.05: 27,002,473 shares, pre-funded warrants for 9,597,527 and 18,300,000 warrants struck at $2.05; about $70.1M net (prospectus supplement, 16 Dec 2026, and 8-K, 18 Dec 2026). Cash $134.35M to $204.45M and both share counts up 36.6M. THRIVE-3 interim results are still guided for the fourth quarter of 2026."
  },
  {
   "rank": null,
@@ -126175,9 +126193,9 @@ window.BT.companies = [
    "Infectious disease and vaccines"
   ],
   "market": {
-   "price": 76.97,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 3795,
+   "price": 77.39,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 3816,
    "sharesBasicM": 49.3056,
    "sharesDilutedM": 55.3,
    "sharesNote": "Basic: 49,305,552 common shares at 2026-10-29 (10-Q cover); 79.39 x 49.3056 = 3,914.4. This already includes the August 2026 PIPE (2,098,519 shares) and the 2,908,692 Alkeus and 607,093 iRenix acquisition shares. Diluted adds 0.446M pre-funded warrants (446,125 at 2026-09-30), 3.439M from 5.171M options (weighted-average strike $26.60, treasury method at $79.39), 1.469M unvested RSUs and 0.646M unvested performance stock units (assumed to vest at target; new versus the draft). No convertible notes. The $250M Alkeus approval milestone may be paid in Tarsus stock; not counted because it does not exist yet. Cash is the 2026-09-30 balance ($136.5M cash plus $173.1M marketable securities); no financing has closed since and no 8-K was filed after 2026-11-03. Excludes $6.7M of long-term investments and $16.5M of lease liabilities.",
@@ -126934,9 +126952,9 @@ window.BT.companies = [
    "Cell therapy"
   ],
   "market": {
-   "price": 62.91,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 9509,
+   "price": 65.02,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 9828,
    "sharesBasicM": 151.148,
    "sharesDilutedM": 154.5,
    "sharesNote": "Basic = 151,147,827 shares on the 10-Q cover as of 2026-11-04 (151,159,605 at 2026-09-30). It includes about 11.05M unvested restricted shares; the 140.1M on stockanalysis.com and the 140.8M Q3 weighted-average basic count exclude them. Diluted adds about 3.3M for 4,024,156 options by the treasury method at $68.37, assuming a $12 average strike (the weighted-average exercise price is not disclosed in the 10-Q pages opened; unverified). Not counted: 1,972,380 stock tracking units (liability-classified and remeasured at fair value, so cash-settled treatment is inferred) and warrants (Hercules exercised its remaining warrants in September 2026; none outstanding). No convertible notes; term loan only. Cash is the company-reported $556.7M at 2026-09-30 (cash, equivalents and investment securities excluding equity investments; balance-sheet cash $429.4M plus short-term $75.3M plus long-term $56.0M investments is $560.7M, the $4.0M gap being equity investments). No financing since quarter end; cover shares are 151.148M versus 151.160M at quarter end, so no meaningful October buyback. $200M of the $300M buyback authorization remains used up to $300M cumulative per the Q3 release, so the company has no remaining capacity stated in the pages opened.",
@@ -127645,9 +127663,9 @@ window.BT.companies = [
    "Diagnostic imaging"
   ],
   "market": {
-   "price": 8.51,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2896,
+   "price": 8.68,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2954,
    "sharesBasicM": 340.33,
    "sharesDilutedM": 353.3,
    "sharesNote": "Basic: 340,330,385 ordinary shares on issue at the 2026-10-29 Notice of General Meeting (339,784,294 at 2026-06-30, so only 0.55M of exercises since); 1 ADS = 1 ordinary share, so no ratio adjustment. Diluted adds an estimated 13M net shares from 36.4M options, performance share appreciation rights (PSARs) and share rights outstanding at 2026-06-30 (treasury method at 8.91; known strikes include A$10.86, A$13.43 and US$9.47 per ADS and nil-cost rights; the full mix is not disclosed, so this is an estimate). Cross-check: H1 2026 diluted EPS of 10.74 cents against basic 11.30 cents implies up to about 5% dilution (about 17M shares) at H1 prices. The US$600M convertible (conversion price US$13.85, about 43.3M underlying shares) is out of the money and adds no shares. The 105.8M ITM shares (the meeting asks approval for up to 114.2M) and up to 59.1M milestone shares are not issued and are excluded. No pre-funded warrants found. Cash is the 2026-06-30 balance: no equity was raised since and the at-the-market facility had no prospectus supplement on EDGAR through 2026-10-29.",
@@ -128669,9 +128687,9 @@ window.BT.companies = [
    "Oncology"
   ],
   "market": {
-   "price": 25.74,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 4362,
+   "price": 26.95,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 4567,
    "sharesBasicM": 169.46,
    "sharesDilutedM": 189.87,
    "sharesNote": "Basic: 169,455,160 shares of common stock at 2 Nov 2026 (cover of the Q3 2026 10-Q); no shares issued since were found in filings (the director granted an option over 30,844 shares and 7,584 RSUs on 2 Dec 2026 holds no shares yet), so 169.46M; $25.00 x 169.46M = $4,236M. Including the pre-funded warrants the market value is $4,363M. Diluted adds in full the 5,059,853 pre-funded warrants (exercise price $0.001; 3,226,458 from October 2025 and 1,833,395 from June 2026, all unexercised at 30 Sep 2026) and the 1,918,758 unvested RSUs, and adds the 22,121,252 options (weighted average exercise price $9.82) by the treasury-stock method at $25.00: proceeds $217.2M buy back 8.69M shares, so 13.43M net. Diluted = 169.46 + 5.06 + 1.92 + 13.43 = 189.87M. No performance units, convertible notes or preferred stock are disclosed. Pooling the options at one average price overstates dilution a little, because options granted in 2026 (average $14.84) include some above $25; the company does not give options by price range. At the mean analyst target of $48.20 the options add 17.61M net shares and the diluted count is 194.05M. Not counted: the $400.0M at-the-market programme (unused through 30 Sep 2026; sales after that date not known) and 8.48M shares available for grant. The June 2026 offering sold 21.17M shares and 1.83M pre-funded warrants at $30.00, above today's $25.00 price.",
@@ -129344,9 +129362,9 @@ window.BT.companies = [
    "Duchenne muscular dystrophy (exon 44)"
   ],
   "market": {
-   "price": 4.505,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 176,
+   "price": 4.39,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 172,
    "sharesBasicM": 39.1,
    "sharesDilutedM": 39.1,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -129708,9 +129726,9 @@ window.BT.companies = [
    "Metabolic"
   ],
   "market": {
-   "price": 60.29,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 5787,
+   "price": 59.23,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 5686,
    "sharesBasicM": 95.992,
    "sharesDilutedM": 108.243,
    "sharesNote": "Basic = 95,992,155 common shares at 28 Oct 2026 (10-Q cover); 53.48 x 95.992 = $5,133.7M. Diluted adds 3.80M net shares from 6,575,251 options (weighted exercise price $22.56, treasury method at $53.48), 5.47M unvested restricted stock units and performance units (5,252,641 + 219,834, counted in full as a conservative choice) and 2.98M shares from the in-the-money 2029 convertible notes ($94.875M x 31.374 per $1,000; conversion price $31.87). The 2032 notes (conversion rate 15.4078 per $1,000, price $64.90, 8.09M shares) are out of the money and excluded. No pre-funded warrants in the 10-Q. Options exercised after 30 Sep may be counted twice (about 0.3M shares). Cash is the 30 Sep 2026 balance; no financing has been completed since (8-K list to 24 Nov 2026; the $100M at-the-market program was unused at 30 Sep).",
@@ -130486,9 +130504,9 @@ window.BT.companies = [
    "Upper tract urothelial cancer"
   ],
   "market": {
-   "price": 29.6,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1452,
+   "price": 29.24,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1434,
    "sharesBasicM": 49.048,
    "sharesDilutedM": 53.8,
    "sharesNote": "Basic 49,047,823 ordinary shares per the 10-Q cover (28 Oct 2026); 1 ordinary share = 1 share (not an ADR). Diluted adds 1,615,522 pre-funded warrants ($0.001 strike; 472,665 from July 2023 plus 1,142,857 from June 2024; both verified in the 10-Q, and not in the cover count since Q3 weighted-average shares of 50.56M exceed shares outstanding by about the warrant amount) and an estimated 3.1M from options, RSUs and PSUs at the treasury method. The 10-Q gives only a combined 5,229,885 shares under outstanding awards, with no option count or strike, so the 3.1M is an estimate that assumes about 1.7M RSUs/PSUs (including 336,411 PSUs that vest on UGN-103 approval) and about 3.5M options at an assumed $17 average strike (unverified). No convertible notes. No financing has closed since quarter end (no 8-K or press release through 24 Nov 2026); the ATM had $42.4M of capacity left at 30 Sep 2026 and shows no 2026 sales.",
@@ -131175,9 +131193,9 @@ window.BT.companies = [
    "Cartilage defects of the knee"
   ],
   "market": {
-   "price": 62.13,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 3169,
+   "price": 63.04,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 3215,
    "sharesBasicM": 51,
    "sharesDilutedM": 53,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -131190,7 +131208,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 324.2,
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
-   "week52High": 63.83,
+   "week52High": 64.093,
    "week52Low": 28.95
   },
   "valuation": {
@@ -131645,9 +131663,9 @@ window.BT.companies = [
    "Rare kidney disease"
   ],
   "market": {
-   "price": 30.52,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2207,
+   "price": 30.11,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2177,
    "sharesBasicM": 72.299,
    "sharesDilutedM": 77,
    "sharesNote": "The 10-Q loss-per-share note lists only 9,726,290 options, 2,245,765 unvested RSUs and 19,714 ESPP shares as potentially dilutive; no warrants or pre-funded warrants",
@@ -132261,9 +132279,9 @@ window.BT.companies = [
    "Infectious disease"
   ],
   "market": {
-   "price": 9.58,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1784,
+   "price": 9.33,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1738,
    "sharesBasicM": 186.27,
    "sharesDilutedM": 193.3,
    "sharesNote": "Basic: 171,270,773 shares on the 10-Q cover (2026-10-28, includes 1,765,486 shares issued to Gilead in October) plus 15,000,000 shares sold at $10.00 in the offering priced 2026-11-12 = 186.27M. The 8-K and final prospectus supplement (both filed 2026-11-16) say closing was expected on 2026-11-16; no later filing confirms the closing or the underwriters' option, so closing is treated as done but unverified. The 30-day option for 2.25M more shares (expires about 2026-12-12) is excluded; the stock has traded at or below $10.09 since, so exercise is unlikely (if exercised: about $21M net cash). No pre-funded warrants. Diluted adds 6.55M RSUs (6.42M at 2026-09-30 plus 0.13M granted Oct 1 to Nov 11) and about 0.5M for in-the-money options (estimate; 9.49M options at 2026-09-30 carry a $17.30 weighted-average strike, so most are out of the money at $9.81). No convertible notes. Cash = $901.3M at 2026-09-30 (cash $218.9M, short-term investments $235.8M, long-term investments $442.9M) plus $90.0M received from Gilead on 2026-10-09 ($65.0M upfront, $25.0M equity) plus $140.4M estimated net offering proceeds per the 8-K. Restricted cash of $8.8M is excluded. Without the offering, cash would be $991.3M.",
@@ -132779,9 +132797,9 @@ window.BT.companies = [
    "Neurology"
   ],
   "market": {
-   "price": 5.13,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 310,
+   "price": 5.18,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 313,
    "sharesBasicM": 60.47,
    "sharesDilutedM": 64.84,
    "sharesNote": "Basic 60,469,687 shares at 2026-10-22 (10-Q cover); the CEO's Schedule 13D (24 Nov 2026) cites 60,471,687 at 2026-11-17 from the transfer agent; 60.47M used. Market cap 3.90 x 60.47 = $235.8M. Pre-funded warrants and other warrants: none (no warrant note in the 10-Q; equity is common stock only, preferred none issued). Options 3,730,494 at a $12.78 weighted average strike (CEO's 1,520,000 options at $7.05 to $20.62) are all out of the money at $3.90, so the treasury method adds 0. Unvested RSUs 4,001,978 count in full (no exercise price). PSUs 364,999 at target (0-150% on relative total shareholder return to 2028), counted at target. Total options, RSUs and PSUs 8,097,472 at 2026-09-30 (10-Q), 6,135,078 shares still available for grant. Diluted = 60.47 + 0 + 4.002 + 0.365 = 64.84M. No convertible notes. No at-the-market sales or financing since the quarter (EDGAR list through 2026-11-24); a fixed $200M universal shelf (Form S-3 filed 2026-02-12, no sales agent named) is unused.",
@@ -133851,9 +133869,9 @@ window.BT.companies = [
    "Autoimmune disease (FcRn)"
   ],
   "market": {
-   "price": 39.96,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 4538,
+   "price": 39.88,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 4529,
    "sharesBasicM": 113.558,
    "sharesDilutedM": 145.85,
    "sharesNote": "Basic = 113,558,449 common shares at 2 Nov 2026 (10-Q cover). Diluted adds 12.111M common shares from convertible Series A and B preferred (30 Sep 2026), 8.178M from 16.516M options at $19.14 average strike (treasury method at $37.91), 1.859M RSUs, and 10.142M from the $250M 1.75% convertible notes due 2032 (40.5680 shares per $1,000; conversion price about $24.65, in the money). The 10-Q text contains no 'pre-funded' wording and shows no warrants outstanding at 30 Sep 2026; no capped call is mentioned. Option strikes are averaged, so the treasury count is approximate. Cash is the 30 Sep 2026 balance; the 10-Q reports no subsequent events and no sales under the $300M at-the-market program in 2026. The stock closed at $38.82 on 27 Nov, after the fixed 25 Nov reference price.",
@@ -133866,7 +133884,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 26.3,
    "consensusPriceTargetUSD": 42.76,
    "analystRatingSummary": "15 Strong Buy, 3 Buy, 0 Hold per stockanalysis.com (18 analysts; mean target $42.76, median $42, range $33-$54, Nov 2026); finviz shows 15 Buy, 2 Hold across 17 analysts. Bank of America initiated at Buy with a $47 target on 2026-11-19; Jefferies target is $35.",
-   "week52High": 40.48,
+   "week52High": 41.42,
    "week52Low": 13.18
   },
   "valuation": {
@@ -134515,9 +134533,9 @@ window.BT.companies = [
    "Gynecologic oncology"
   ],
   "market": {
-   "price": 7.83,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 987,
+   "price": 8.08,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1018,
    "sharesBasicM": 126.015,
    "sharesDilutedM": 139.5,
    "sharesNote": "Basic = 126,014,804 common shares on the 10-Q cover at Nov 2 2026. That count already includes the 30,937,500 shares sold at $8.00 in the October offering and the 312,503 pre-funded warrants from that offering, which were all exercised on Oct 14 (10-Q subsequent events note). Diluted adds 9.727M older pre-funded warrants still outstanding at Sep 30 2026 (3.87M from the Nov 2025 offering plus 5.857M from the April 2025 placement, $0.0001 exercise price; 10-Q capital stock note), 3.554M RSUs, and about 0.2M net shares from in-the-money options (3.249M options at an $8.65 average strike, above the $7.73 price; the strike distribution is not disclosed, so 0.2M is my estimate). No convertible notes or other warrants exist. Cash = $172.8M at Sep 30 2026 plus $234.7M net proceeds of the October offering (disclosed in the 10-Q; gross $250.0M). Cash after Sep 30 operating burn is not captured. The draft omitted 9.4M pre-funded warrants and wrongly added 0.31M that were already in the basic count.",
@@ -135377,9 +135395,9 @@ window.BT.companies = [
    "Duchenne muscular dystrophy"
   ],
   "market": {
-   "price": 2.67,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 527,
+   "price": 2.755,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 543,
    "sharesBasicM": 197.229,
    "sharesDilutedM": 208.4,
    "sharesNote": "Basic: 197,228,968 common shares at 2026-10-21 (10-Q cover; single class, no ADRs). Diluted adds 7.09M vested pre-funded warrants ($0.0001 strike; 7,093,656 at 2026-09-30, 10-Q Note 8), 3.03M RSUs (3,030,432, 10-Q Note 6) and an estimated 1.0M net shares from in-the-money options (24,367,464 options outstanding; the option strike table was not available in the 10-Q text I could open, so the in-the-money count is an estimate; the colleague's $7.02 weighted-average strike at 2025-12-31 could not be confirmed). No financing since 2026-09-30: the share count rose 15,385 shares from 2026-09-30 to 2026-10-21 and the only 424B5 filings since 2024 are the December 2025 offering. The $12M GSK milestone due Q4 2026 is not in cash and is counted in otherAssetsUSDm.",
@@ -135914,9 +135932,9 @@ window.BT.companies = [
    "Hypothyroidism"
   ],
   "market": {
-   "price": 20.08,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 3669,
+   "price": 20.6,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 3764,
    "sharesBasicM": 182.7,
    "sharesDilutedM": 182.7,
    "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate.",
@@ -135929,7 +135947,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 368,
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
-   "week52High": 20.42,
+   "week52High": 20.84,
    "week52Low": 5.25
   },
   "valuation": {
@@ -136368,9 +136386,9 @@ window.BT.companies = [
    "Rare immune disease"
   ],
   "market": {
-   "price": 2.67,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 273,
+   "price": 2.75,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 281,
    "sharesBasicM": 102.11,
    "sharesDilutedM": 131.3,
    "sharesNote": "Basic: 102,113,554 common shares on the Q3 2026 10-Q cover (as of 2026-11-02); 3.14 x 102.11 = 320.6. Diluted adds 25.7M pre-funded warrants (outstanding 2026-09-30, exercise price $0.03 or less; basic count rose 1.2M from 100.9M at 2026-09-30 to 102.11M at 2026-11-02, so up to 1.2M may already be exercised and double counted), about 3.0M net shares from 15.92M options at a $2.50 weighted-average strike (treasury method at $3.14; estimate, strike distribution not seen), and 0.48M unvested RSUs. Excluded as out of the money: K2 conversion right (up to $15M of principal at $3.2341, about 4.6M shares) and other warrants (about 2.5M per the draft; unverified). The Q3 2026 weighted-average share count of 126.5M includes the pre-funded warrants, so the 102.1M cover figure understates the economic share count by about 25%. No sales under the $75M at-the-market program through 2026-11-04.",
@@ -136384,7 +136402,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 11.6,
    "analystRatingSummary": "5 Strong Buy, 0 Hold, 0 Sell; mean target $11.60, median $12, range $10 to $13 per stockanalysis.com (5 analysts, Nov 2026). Finviz shows 12 analysts (11 Buy, 1 Hold) with the same $11.60 mean.",
    "week52High": 4.83,
-   "week52Low": 2.401
+   "week52Low": 2.4
   },
   "valuation": {
    "discountRatePct": 10.5,
@@ -136838,9 +136856,9 @@ window.BT.companies = [
    "Ulcerative colitis"
   ],
   "market": {
-   "price": 38.54,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 2892,
+   "price": 38.7,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 2904,
    "sharesBasicM": 75.04,
    "sharesDilutedM": 76.2,
    "sharesNote": "Diluted estimate from the underlying research.",
@@ -137268,9 +137286,9 @@ window.BT.companies = [
    "Psychiatry"
   ],
   "market": {
-   "price": 25.04,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 3099,
+   "price": 25,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 3095,
    "sharesBasicM": 123.78,
    "sharesDilutedM": 127.5,
    "sharesNote": "ADS equivalents (1 ADS = 10 ordinary shares). The 10-Q cover and S-3 table give 1,124,448,350 ordinary shares at 2026-10-31 (112.44M ADS), nearly unchanged from 1,124,322,530 at 2026-09-30, so that count appears to exclude the 11.34M ADSs (113.4M ordinary shares) sold in the PIPE (private investment in public equity) that closed 2026-10-27. Basic = 112.44 + 11.34 = 123.78M (medium confidence; if the cover already included the PIPE, basic would be 112.44M). Stockanalysis and finviz show 124.84M, close to issued shares including treasury. Diluted adds 22.09M unvested restricted shares (2.21M ADS) and about 1.5M ADS of net in-the-money options (69.45M options = 6.95M ADS; exercise prices not found, estimate). No convertible notes or pre-funded warrants.",
@@ -138199,9 +138217,9 @@ window.BT.companies = [
    "Metabolic"
   ],
   "market": {
-   "price": 9.22,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 549,
+   "price": 9.8,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 583,
    "sharesBasicM": 59.505,
    "sharesDilutedM": 61.6,
    "sharesNote": "The Q3 2026 release itself reports 68,968,909 fully diluted shares (59,439,959 common plus awards and warrants). sharesDilutedM of 61.6M remains a treasury-method estimate because strikes are not disclosed in the text read.",
@@ -138854,9 +138872,9 @@ window.BT.companies = [
    "Respiratory"
   ],
   "market": {
-   "price": 25.36,
-   "priceDate": "2026-12-16",
-   "marketCapUSDm": 1756,
+   "price": 25.3,
+   "priceDate": "2026-12-18",
+   "marketCapUSDm": 1752,
    "sharesBasicM": 69.24,
    "sharesDilutedM": 75.51,
    "sharesNote": "Basic: about 68.7M common shares at 11 Nov 2026 (Form 8-K of 16 Nov 2026, filed when the $125M 2026 buyback programme was complete) plus 538,890 exchangeable shares of Zymeworks ExchangeCo (exchangeable one for one and counted as common in basic earnings per share) = about 69.24M; $28.49 x 69.24M = $1,973M. The cover of the Q3 10-Q gave 69,030,691 common shares at 6 Nov 2026 (69.57M with the exchangeable shares); the first draft used that count with cash from before the buybacks that produced it, which the second check corrected (see cashUSDm and valueCase.financing). No shares have been issued for cash since (no offering, the at-the-market programme unused). A new programme of up to $200M was authorised on 16 Nov 2026, to start before the end of 2026, with about $140M expected through 2028; no purchase under it is reported, and none is assumed. Diluted (my estimate, treasury-stock method at $28.49, with options at their weighted average exercise price because no table by price range is disclosed): 7,842,784 US-dollar options at $15.98 give 3,443,778 net shares; 402,241 Canadian-plan options at $19.71 (currency of that figure not confirmed; treated as US dollars) give 123,962; 2,388,490 restricted units and 317,000 performance units at target are added in full = 75,842,811 on the 6 Nov basic count, and about 75.51M on the 11 Nov count used here (about 75.83M with performance units at 200%). Options and units are at 30 Sep, the basic count at 11 Nov. The company's own diluted weighted count for Q3 was 76,252,275. At the mean analyst target of $43.29 the diluted count would be about 77.11M (options give 4.95M and 0.22M net shares). No warrants, pre-funded warrants or convertibles are outstanding. US common stock, not depositary shares.",
