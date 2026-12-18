@@ -1,0 +1,1504 @@
+{
+ "ticker": "BMRN",
+ "name": "BioMarin Pharmaceutical Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Rafael, California",
+ "website": "https://www.biomarin.com",
+ "status": "independent",
+ "statusNote": "No takeover proposal, merger agreement, tender offer or activist campaign found. BioMarin is the buyer in its 2025 and 2026 deals: Inozyme (closed 1 Jul 2025), Amicus Therapeutics (closed 27 Apr 2026 for $5,323.6M), Alesta Therapeutics (closed 31 Aug 2026) and the BMN 450 licence from GC Biopharma and Hanmi (October 2026; worldwide outside Korea by the release of 29 Oct 2026, where the 10-Q says worldwide). The EDGAR filing list read on 18 Dec 2026 shows no 8-K after the results 8-K of 2 Nov 2026 (the 10-Q followed on 3 Nov), only Forms 4 and 144 and two Schedule 13G filings. Five 8-Ks, on officers, the annual meeting, a Regulation FD item and an amended filing, were not read (17 Dec 2025, 29 Jan, 4 Jun, 13 Jul and 14 Sep 2026). Roctavian was withdrawn from the market after no buyer was found (announced 23 Feb 2026).",
+ "profile": "profitable_commercial",
+ "oneLiner": "BioMarin sells about a dozen medicines for rare genetic diseases: Voxzogo for achondroplasia (about a quarter of sales, now facing a weekly injection and, from 2027, a pill), four enzyme replacement therapies, Palynziq and Kuvan for phenylketonuria, and Galafold and Pombiliti with Opfolda, bought with Amicus in April 2026. Voxzogo's FDA decisions on full approval (28 Feb 2027) and in hypochondroplasia (30 May 2027) are the next events.",
+ "whyOnList": "Researched on request on 18 Dec 2026 to replace the rough first-pass row. At $65.20 and 202.5M diluted shares the market value is $13.2B, and with $4,235M of debt less $666M of cash the enterprise value is about $16.8B, against 2026 revenue guided at $3.8B to $3.9B. The model values the products and pipeline at $14.19B (Voxzogo in achondroplasia $2.89B, Vimizim $2.81B, Galafold $2.69B, then nine smaller lines) plus $110M for the royalty Ascendis pays until May 2030, which gives $52.98 per diluted share, 18.7% below the price. After the costs the lines leave out (about $1,047M a year of research and head-office cost for five years, present value $4,253M) it is $31.98, 51.0% below. The price needs Voxzogo to hold about $1.66B of yearly sales from 2030, where the model has it falling to $850M in 2030 and $700M in 2034 as a weekly injection and a pill take children, or the enzyme products and Galafold to keep their sales longer than the model allows.",
+ "therapeuticAreas": [
+  "Rare genetic disease",
+  "Skeletal dysplasia",
+  "Lysosomal storage disorders",
+  "Metabolic disease"
+ ],
+ "market": {
+  "price": 65.2,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 12628.6,
+  "sharesBasicM": 193.69,
+  "sharesDilutedM": 202.5,
+  "sharesNote": "Basic: 193,694,734 shares on the cover of the Q3 2026 10-Q (as of 26 Oct 2026); 193,676,831 at 30 Sep 2026. No shares were sold in 2026 (no offering, no at-the-market sales) and no buyback has been made since 1 Jan 2025 (10-K Item 5, 10-Q Part II Item 2, cash-flow statements). $65.20 x 193.69M = $12,628.6M. Diluted by the treasury-stock method at $65.20 (my arithmetic): restricted units in full, options only where in the money, the notes only above their conversion price. The latest award table is for 31 Dec 2025: 6,208,516 restricted units (5,226,406 service-based, 468,232 performance-based and 513,878 market-based) and 5,643,450 options with a weighted exercise price of $81.77, 11.85M awards in all. That table is too old to add to the October 2026 share count: units that vested in 2026 are already in the basic count, and the 2026 grants are missing. The Q3 2026 10-Q lists 14,407k shares issuable under the equity plans (left out of its loss-quarter earnings per share), about 2.6M more than at the end of 2025. Taking the options as unchanged at 5.64M leaves about 8.76M restricted units: diluted = 193.69 + 8.76 = 202.45M, used as 202.5M. If 2026 option grants matched 2025's (0.79M) the units would be about 8.0M and the count 201.7M ($53.19 a share in place of $52.98); adding the end-2025 units to the October 2026 shares, 199.9M, would give $53.67. The options add nothing at $65.20 (the spread of strikes is not given, so a few may be in the money) and the $600M of 1.25% convertible notes convert at $137.47 and add nothing. The about 200M diluted shares in the company's guidance is a weighted average for its adjusted earnings, a different measure. At the mean analyst target of $90.52 the options would add about 0.55M net (5.64M x (1 - 81.77/90.52)) and the notes still nothing: about 203.0M. Upper bound: counting all 14,407k plan shares would give 208.1M, which is not a treasury-method figure. No warrants or pre-funded warrants. Award counts at 30 Sep 2026 were not found (the 10-Q has no award table), so the split between units and options is an estimate.",
+  "cashUSDm": 666.0,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 4235.0,
+  "debtNote": "Principal at 30 Sep 2026 (10-Q note on debt): $600.0M of 1.25% senior subordinated convertible notes due 15 May 2027 (conversion price $137.47, far above the price, so counted as debt and not as shares), $850.0M of 5.5% senior notes due 15 Feb 2034, Term Loan A $790.0M (matures April 2031, 1.25% of the original $800M a quarter) and Term Loan B $1,995.0M (matures April 2033, 0.25% a quarter) = $4,235.0M; carrying value $4,173.7M, fair value $4,167.8M. The $600M revolver is undrawn. The term loans and 2034 notes paid for Amicus; Amicus's own $432.9M of debt was repaid at closing. Debt is taken off at principal, so interest is not charged again in the spending estimate: yearly cash interest is about $210M (Q3 2026 coupon expense $52.7M; about $200M of it on the Amicus financing, company 6 Aug 2026), and it comes out of the cash flow the product lines earn. Each 1 point on the $2.8B of floating-rate loans is about $27.9M a year (10-Q). Left out: operating leases ($45.1M at 31 Dec 2025 plus about $53.8M added with Amicus); no deferred revenue line and no sold-royalty liability exists. Licence amounts still owed are not debt: Dimerix (up to $510.0M of milestones in FSGS, of which up to $75M falls before approval, plus low-teens to low-twenties royalties on BMN 820) is in that line's cost and margin; Alesta (up to $215M of development milestones for BMN 440) and BMN 450 (up to $405.0M) are for drugs with no line and are charged nowhere in this model, because the spending estimate is built from the running cost rate, which holds no milestone payments (if about $150M of them fell due within five years, about $30M a year, the value after costs would be $31.38 in place of $31.98); other licences carry $485.5M of reasonably possible payments ($7.5M within 12 months).",
+  "quarterlyOpexUSDm": 719.5,
+  "runwayGuidance": "Profitable: net income $348.9M in 2025 and operating cash flow $828.0M (capital spending $103.0M). In the first nine months of 2026 operating cash flow was $577.0M and net income $27.5M after $287.7M of acquired research charges (Alesta), Amicus amortisation and integration costs. The 10-Q says cash from sales, cash on hand and outside financing will cover needs for at least 12 months, including the Amicus debt service. The company targets gross leverage below 2.5 times by mid-2027 and says its term loans and notes mature after 2030 (6 Aug 2026); the $600M convertible notes are due 15 May 2027 and the $600M revolver is undrawn. Quarterly operating costs above are Q3 2026 cost of sales, R&D and SG&A as reported ($205.4M + $180.5M + $333.6M), without acquired research ($287.7M) and amortisation of acquired rights ($99.5M); one-off items inside them are $17.5M of Amicus inventory step-up and $47M of acquisition and restructuring costs.",
+  "ltmRevenueUSDm": 3655.2,
+  "consensusPriceTargetUSD": 90.52,
+  "analystRatingSummary": "28 analysts (S&P Global data on stockanalysis.com, updated 14 Dec 2026): consensus Buy; mean target $90.52, median $89, range $60 to $120. Revenue consensus (Yahoo Finance, read 18 Dec 2026): $3.87B for 2026 (27 analysts, $3.81B to $3.90B) and $4.44B for 2027 (26 analysts, $4.20B to $4.70B); EPS $3.00 and $6.33. Simply Wall St (snippet, June 2026) had $4.83B for 2028. No consensus by product was found."
+ },
+ "otherAssetsUSDm": 109.5,
+ "otherAssetsNote": "$109.5M: the royalty Ascendis pays on Yuviwel under the settlement of 24 Sep 2026 (effective 28 Aug 2026): 20% of US net sales and 18% of net sales in the EU, Brazil and South Korea, from the first sale (retroactive) until May 2030 (8-K of 30 Sep 2026; release of 30 Aug 2026). It is counted once, here, and not in the Voxzogo lines. I take the tracker's own forecast of those sales so that the two records agree: the ASND record charges the same royalty as a dated cost of $138.6M before tax (19% blended on the present value at 9% of its modelled Yuviwel sales to 20 May 2030), $109.5M after 21% tax; BioMarin receives the same stream, at the same 9% rate. Amounts received in 2026 were not found (royalty and other revenue was $11.6M in all in Q3 2026). Not valued: federal tax losses of $339.2M and federal research and orphan drug credits of $441.3M at 31 Dec 2025, with state losses of $466.5M (10-K); the tracker taxes all profit at 21% and does not value tax losses. Also not valued: BMN 351 (Duchenne exon 51), BMN 440 (oral, hypophosphatasia), BMN 450 (Fabry enzyme, Phase 1/2 run by GC Biopharma) and BMN 430 (preclinical), which have no line (see researchNotes); BMN 820's $300M accounting value, which is replaced by its own line; no listed stakes, priority review vouchers or royalty interests other than the Ascendis one were found. Payments already received are in cash.",
+ "thesis": {
+  "bull": [
+   "A spread of rare-disease products with no single line above about a quarter of sales: revenue guided at $3.8B to $3.9B for 2026, up from $3.22B in 2025, with operating cash flow of $828M in 2025.",
+   "The four enzyme replacement therapies have outlived their patents (Naglazyme's ended in November 2023, Aldurazyme's in November 2020) with no copy approved in the US or Europe in what was read; one copy of Naglazyme was registered in Russia in December 2025. Vimizim, Naglazyme and Brineura still grew in 2026, and the 10-K names only clinical or preclinical rivals.",
+   "Voxzogo has the longest record in achondroplasia (more than 5,000 children treated, more than 10,000 patient-years, gains of 10.6 cm at six years and 13.6 cm at eight years against natural history), is the only drug labelled from birth in the US, and is sold in 58 countries where neither rival is filed in most.",
+   "Hypochondroplasia gives Voxzogo a second use with no approved drug: a placebo-controlled Phase 3 in 81 children gained 2.33 cm a year (p<0.0001), the FDA decision is due 30 May 2027 and the EMA has validated the filing; rivals are about three years behind.",
+   "Galafold grows about 13% a year in patients, with generic entry in the US settled for 30 Jan 2037 (outside the US, where most of it is sold, the EU orphan exclusivity ended in May 2026 and no patent date was found), and Pombiliti with Opfolda is growing fast (patients +69% year on year) while Sanofi's Pompe drugs are short of supply.",
+   "Ascendis now pays BioMarin 20% of US and 18% of European, Brazilian and South Korean Yuviwel sales until May 2030, so part of what Voxzogo loses to it comes back."
+  ],
+  "bear": [
+   "Voxzogo faces Yuviwel (weekly, US approval 27 Feb 2026) and infigratinib (a pill, FDA date 4 Feb 2027), whose growth gains in their own trials were close to or above Voxzogo's; 2026 guidance was cut to $975M to $1,025M on 2 Nov 2026 and more than 75% of its sales depend on government orders outside the US.",
+   "The Amicus purchase was paid for with $3,650M of new debt, which carries about $200M a year of interest; total debt principal is $4,235M ($600M of it, older convertible notes, due in May 2027) and net debt is about $3.6B.",
+   "In March 2026 Voxzogo trials in Turner syndrome, SHOX and aggrecan deficiency were stopped after cases of slipped hip growth plates in two investigator-sponsored trials (five in the published series, none of them in hypochondroplasia); none has been seen in achondroplasia, but the FDA decides on full approval on 28 Feb 2027.",
+   "Past deals have cost money without a product: Roctavian was withdrawn with about $240M of charges, BMN 401 from the $285M Inozyme deal failed its Phase 3, and Alesta ($275M upfront) and BMN 450 ($70M upfront) brought about $400M of charges in 2026 for two early-stage drugs (Phase 1/2).",
+   "Costs outside the product lines are large: about $760M a year of research and $740M of general and administrative cost, so on this model the value after costs is about two-fifths below the value before them.",
+   "BioMarin did not sign a most-favoured-nation pricing deal in 2026 and is reported to be in a group contesting it, while most of its products are sold at lower prices outside the US."
+  ],
+  "keyDebate": "Does Voxzogo hold its children against a weekly injection and a pill (the price needs about $1.66B of yearly sales from 2030 on this model, against $1.0B today) and do the enzyme products and Galafold keep their sales for years after their patents, or does Voxzogo shrink to about $850M by 2030, as the three tracker records together imply, and go on falling, leaving a levered company worth less than its price once research and head-office costs are counted?"
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026 (guided)",
+   "certainty": "guided",
+   "event": "BMN 351 (Duchenne, exon 51) programme update including the 12 mg/kg cohort; not published as of 18 Dec 2026",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Dystrophin clearly above the 4.5% to 5.0% seen at 9 mg/kg at week 25, with no kidney or infusion safety signal, and a stated plan for a pivotal trial.",
+   "sourceUrl": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Reports-Third-Quarter-2026-Financial-and-Operating-Results/default.aspx"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q4 2026, possibly slipping into Q1 2027 (company; the slip is a secondary report)",
+   "certainty": "guided",
+   "event": "Large international Voxzogo order moved from Q3 2026 into Q4 2026; the guidance cut cites uncertain timing of several orders from one international customer (about $70M could move into Q1 2027, secondary)",
+   "assetId": "voxzogo-achondroplasia",
+   "type": "Commercial",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Voxzogo 2026 sales at or above the $975M to $1,025M guided range, with the order booked in Q4.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm"
+  },
+  {
+   "date": "2027-02-04",
+   "windowEnd": "2027-02-04",
+   "dateLabel": "4 Feb 2027 (FDA goal date, BridgeBio)",
+   "certainty": "fixed",
+   "event": "FDA decision on BridgeBio's oral infigratinib in achondroplasia (priority review), the second rival to Voxzogo",
+   "assetId": "voxzogo-achondroplasia",
+   "type": "Competitor",
+   "importance": "high",
+   "posPct": 15,
+   "winLooksLike": "For BioMarin: a delay, a narrower label (for example from age 3 only) or monitoring for phosphate or the eyes. The odds shown are for such an outcome; the tracker's BBIO record puts approval at 90%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001743881/000114036126039334/ef20083591_ex99-1.htm"
+  },
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated from the 23 Feb 2026 release)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with 2027 guidance: Voxzogo and enzyme guidance, Amicus synergies, plans for the May 2027 notes",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "2027 revenue guidance near or above the $4.44B consensus with Voxzogo guided to grow, and a stated plan to repay or refinance the $600M notes.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000002/earningsrelease-23feb26ex9.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "28 Feb 2027 (FDA goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on full approval of Voxzogo in achondroplasia (conversion of the 2021 accelerated approval; filing rests on open-label extensions against natural history, including final adult height)",
+   "assetId": "voxzogo-achondroplasia",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "Full approval with no new warning on slipped hip growth plates and the long-term height data in the label. A refusal would put the US sales (about a quarter of the total) at risk: the model value would be $50.49 a share instead of $52.98.",
+   "sourceUrl": "https://investors.biomarin.com/news/news/news-details/2026/U-S--Food-and-Drug-Administration-Accepts-BioMarins-Supplemental-New-Drug-Application-for-Full-Approval-of-VOXZOGO-vosoritide-for-Children-With-Achondroplasia/default.aspx"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (registry primary completion dates)",
+   "certainty": "estimated",
+   "event": "Primary completion of the paediatric Pombiliti with Opfolda study in late-onset Pompe disease (ZIP, NCT03911505) and of the Galafold study in patients on haemodialysis (NCT04020055)",
+   "assetId": "pombiliti-opfolda-pompe",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Data that support label extensions to children and to patients with severe kidney disease.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT03911505"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-05-15",
+   "dateLabel": "15 May 2027 (maturity)",
+   "certainty": "fixed",
+   "event": "$600.0M of 1.25% convertible notes fall due (conversion price $137.47, so they will be repaid in cash or refinanced)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Repaid from cash and the undrawn $600M revolver, or refinanced at a cost near the 5.5% of the 2034 notes (about $25M a year more interest than today), with no equity issued.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000023/bmrn-20260930.htm"
+  },
+  {
+   "date": "2027-05-30",
+   "windowEnd": "2027-05-30",
+   "dateLabel": "30 May 2027 (FDA goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on Voxzogo in hypochondroplasia (supplemental NDA on CANOPY-HCH-3); the company names a possible 2027 launch",
+   "assetId": "voxzogo-hypochondroplasia",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "Approval for children aged 3 and over (the trial's range) or wider, with no warning on slipped hip growth plates, and a launch in mid-2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Mid-2027 (company target)",
+   "certainty": "guided",
+   "event": "Gross leverage target of below 2.5 times reached",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Gross debt below 2.5 times earnings before interest, tax, depreciation and amortisation, with the convertible notes repaid.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000015/earningsrelease-6aug26ex991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; quarter not given)",
+   "certainty": "guided",
+   "event": "BMN 333 dose-finding data from the Phase 2 part of ASPEN (weekly BMN 333 against daily Voxzogo, NCT07441876)",
+   "assetId": "bmn-333-achondroplasia",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "A predicted growth rate at the chosen dose at least equal to Voxzogo's in the same trial, no blood-pressure or hip signal, and the Phase 3 part started on that dose.",
+   "sourceUrl": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Reports-Third-Quarter-2026-Financial-and-Operating-Results/default.aspx"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; quarter not given)",
+   "certainty": "guided",
+   "event": "First data from BMN 440 (ALE1, oral, hypophosphatasia; Phase 1/2a NCT07179640, registry primary completion January 2027)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "A dose-dependent fall in plasma pyrophosphate in adults with hypophosphatasia with clean safety, and a Phase 2 plan.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07179640"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (my estimate; EMA timing not given)",
+   "certainty": "estimated",
+   "event": "European decision on Voxzogo in hypochondroplasia (filing validated by 2 Nov 2026)",
+   "assetId": "voxzogo-hypochondroplasia",
+   "type": "Regulatory decision",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "A positive opinion and approval for children with open growth plates, so that sales outside the US, where most Voxzogo revenue is earned, can start in 2028.",
+   "sourceUrl": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Reports-Third-Quarter-2026-Financial-and-Operating-Results/default.aspx"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (BridgeBio guidance, as recorded in the tracker's BBIO record)",
+   "certainty": "estimated",
+   "event": "European decision on infigratinib in achondroplasia (application filed Q4 2026)",
+   "assetId": "voxzogo-achondroplasia",
+   "type": "Competitor",
+   "importance": "medium",
+   "posPct": 20,
+   "winLooksLike": "For BioMarin: delay or a narrow label, which would keep Europe, the largest region for Voxzogo outside the US, to two drugs for longer.",
+   "sourceUrl": "https://investor.bridgebio.com/news/news-details/2026/BridgeBio-Reports-Positive-Phase-3-Topline-Results-for-Oral-Infigratinib-with-the-First-Statistically-Significant-Improvements-in-Body-Proportionality-in-Achondroplasia/"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "30 Nov 2027 (registry primary completion)",
+   "certainty": "estimated",
+   "event": "Primary completion of the placebo-controlled Phase 2 of Voxzogo in children with hypochondroplasia under 3 (NCT07126262, 62 children)",
+   "assetId": "voxzogo-hypochondroplasia",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Growth gains in infants similar to those in older children, supporting a label without a lower age limit, as in achondroplasia.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07126262"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (company guidance; the registry gives December 2029; mid-2028 is my estimate)",
+   "certainty": "guided",
+   "event": "Pivotal data from ACTION3, the Phase 3 trial of BMN 820 (DMX-200) in FSGS run by Dimerix (286 patients, proteinuria at week 35 and kidney function slope)",
+   "assetId": "bmn-820-fsgs",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A significant cut in proteinuria against placebo at week 35 on top of an angiotensin receptor blocker, with the slope of kidney function moving the right way, enough for a US filing in late 2028.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05183646"
+  }
+ ],
+ "assets": [
+  {
+   "id": "voxzogo-achondroplasia",
+   "drug": "vosoritide",
+   "brand": "Voxzogo",
+   "codes": "BMN 111",
+   "indication": "Achondroplasia in children with open growth plates (US: all ages; EU: from 4 months)",
+   "modality": "peptide",
+   "target": "NPR-B (natriuretic peptide receptor B)",
+   "mechanism": "An analogue of C-type natriuretic peptide (CNP) given by daily injection under the skin. By activating NPR-B in the growth plate it counters the overactive FGFR3 signalling that slows bone growth in achondroplasia.",
+   "stage": "Approved",
+   "stageDetail": "US accelerated approval in 2021, now for children of all ages with open growth plates (also Japan and Australia); EU marketing authorisation 26 Aug 2021, from 4 months. Approved in 55 markets in 2025 and children treated in 58 countries by Q3 2026. The supplemental application for full US approval, built on three open-label extension studies against natural history and including final adult height, was accepted with an FDA goal date of 28 Feb 2027 (release 13 Jul 2026). Sales: $926.9M in 2025, $717.4M in the first nine months of 2026 ($245.0M in Q3); 2026 guidance cut on 2 Nov 2026 to $975M to $1,025M from $1,000M to $1,050M because of the timing of orders from one international customer.",
+   "designations": "US orphan drug exclusivity to 2028 (children 5 and over) and 2030 (under 5); EU orphan exclusivity to 2031 (10-K).",
+   "rights": "Wholly owned and sold by BioMarin worldwide. Ascendis holds a non-exclusive licence to BioMarin's CNP patents for Yuviwel and pays royalties to May 2030 (counted in other assets, not here). Drug substance is made at BioMarin's Novato plant; most drug product is made by contractors. No royalty owed by BioMarin on Voxzogo was found.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "Sold by BioMarin in every region, so one owned margin. Built from company figures at product level: cost of sales about 15% of sales (the company's gross margin was 80% in Q3 2026 and 78.3% for nine months; a peptide is cheaper to make than the enzymes, but most Voxzogo sales go through government tenders and distributors, so I do not take it lower), selling and marketing about 19% (the Voxzogo selling line was $136.1M in nine months on $717.4M of sales), and about 4 points of medical affairs, market access and distribution = about 62%. Head-office cost and research, including the long open-label extensions, are left to the spending estimate. The tracker uses 60% to 65% for owned rare-disease drugs (Ascendis's Yuviwel 60%, BridgeBio's infigratinib 65% before royalties); Voxzogo's established sales force and tender business put it in the middle.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "My estimate, built from treated children by region and reconciled with the tracker's ASND and BBIO records. Today (end of 2026): about 4,800 children on Voxzogo (my estimate from the 16 Mar 2026 8-K, more than 5,000 children ever treated and more than 10,000 patient-years, and growth in children treated of 17% a year to Q3 2026); sales run at about $1,000M (guidance midpoint, used as current sales because single quarters swing with government orders). Less than 25% is US: about $245M to $250M, which is some 850 children at about $295,000 net or some 730 at about $335,000; the split between children and price is not known (secondary sources put the list price anywhere from about $320,000 to about $415,000 a year; no primary list price was found). More than 75% is outside the US: about $750M on some 3,950 children at about $190,000 on average (European list about EUR 260,000 before confidential discounts, lower tender prices in Latin America and the Middle East). 2030, US: the ASND record (citing Ascendis) puts about 2,600 US children with open growth plates and has the treated share rising from about 30% to about 63%, 1,650 children, by 2031, shared Yuviwel 36% (600), infigratinib 40% and Voxzogo with BMN 333 24%. I keep that split so that the three records do not treat more children than exist: Voxzogo about 400 US children (most of them under 2, for whom only Voxzogo is labelled) at about $280,000 net = $112M (about $128M at $320,000, if today's net price is the higher one). 2030, outside the US: I let the pool of treated children grow about 9% a year (new countries, new diagnoses; slower than the 17% now), from 3,950 to about 5,575; rivals take about 1,600 of them (Yuviwel about 900 on the ASND record's 650 in Europe and 250 elsewhere; infigratinib about 700, my estimate, with EU approval guided for the second half of 2027 and Japan through Kyowa Kirin), leaving Voxzogo about 3,975 children at about $185,000 = $735M. Total about $847M, so about $850M in 2030. After 2030 I let sales go on falling, to $700M in 2034 (US about 250 children at about $280,000 = $70M; outside the US about 3,500 children at about $180,000 = $630M): the children now on treatment grow out of it as their growth plates close, the weekly injection and the pill will by then be labelled for most ages in the main markets, and the price per child is already slipping (children treated grew 17% to Q3 2026 while sales grew about 10% in the first nine months). The model input is $700M reached at the start of 2034 by a straight-line fall from $1,000M ($963M in 2027, $925M in 2028, $888M in 2029, $850M in 2030, $813M in 2031, $775M in 2032, $738M in 2033) and held to mid-2035. If BMN 333 works it should hold more of these children, and what it wins back is counted in its own line. Held at $850M from 2030 the model value would be $53.98 a share, $1.00 more. Voxzogo's children treated still grew 17% in Q3 2026 and it kept about 85% of its US children through six months of Yuviwel (ASND record), so this path sits below the published views that follow. Range: keeping its 2026 share of a growing pool of treated children (about 82% in the US, nearly all outside it) gives about $1,400M in 2030 (US 1,350 children at $280,000 = $378M; outside the US 5,575 at $185,000 = $1,031M) ($61.57 a share); losing half its 2026 children to the two rivals gives about $480M (US 425 x $280,000 = $119M; outside the US 1,975 x $185,000 = $365M) ($48.87). Published views: Wall Street expects sales to stay about level into the next decade (BioSpace, February 2026, no figure); one analyst expects them to stall soon and another gives more credit to the rivals; GlobalData (as quoted in the ASND record) has $1.3B in 2031. Where the tracker's records differ: the BBIO record has infigratinib on about 1,900 US and 3,800 non-US children at peak; with the ASND record's 600 on Yuviwel in the US that is more than the 1,650 US children treated, and 3,800 outside the US would be about 70% of my non-US pool. I follow the ASND record's US split and my own non-US count, so for these records to add up the BBIO figure is too high.",
+   "currentAnnualSalesUSDm": 1000,
+   "launchYear": 2021.6,
+   "yearsToPeak": 12.4,
+   "loeYear": 2035.45,
+   "loeBasis": "US composition and method patent 8,198,242 runs to 11 Jun 2030 and, with its term extension, to 11 Jun 2035; European patent 2432489 runs to 20 May 2030 with supplementary protection certificates to 20 May 2035, and Australia and Japan have extensions to 20 May 2035 (10-K). I use 2035.45, the US date. Formulation and method patents run to 1 Aug 2036 (US 9,907,834 and 10,646,550; EP 3328416) but would not stop a different formulation; US orphan exclusivity ends in 2028 (age 5 and over) and 2030 (under 5) and EU orphan exclusivity in 2031, all before the patents. Ascendis has agreed not to challenge the patents. Vosoritide is a peptide approved under an NDA, so a copy could come as a generic; the engine erodes it on its slower curve for peptides and proteins, which may be too slow for a product sold largely through tenders: on the engine's small-molecule decline the model value would be $51.66 a share (both Voxzogo lines, $51.10). Medicare: Voxzogo is a drug for children, so Medicare price negotiation (possible from the ninth year after approval for a drug approved under an NDA, about 2030) would touch little of its sales, and the 2025 law widened the orphan exclusion (10-K); no BioMarin product is on the lists for 2026 to 2028. With exclusivity two years shorter the model value is $50.96 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so 100% in the model. The next event is the FDA decision on full approval on 28 Feb 2027, which I put at about 88%: the accelerated approval rested on growth velocity, the filing adds final adult height from three extension studies against natural history, more than 5,000 children have been treated without a case of slipped hip growth plates, and two rivals have since been approved or filed on the same kind of endpoint. Against: the comparisons are not randomized, and the hip cases in other growth disorders in March 2026 give the FDA reason to ask for a warning. A refusal would put the US sales at risk (about a quarter of the total): with US sales taken out the model value is $50.49 a share against $52.98, so the expected cost of the 12% risk is about $0.30 a share.",
+   "keyTrial": "Study 111-301 (NCT03197766): randomized, double-blind, placebo-controlled Phase 3, 121 children aged 5 to 14, 52 weeks; primary endpoint annualized growth velocity. Open-label extensions 111-205, 111-208 and 111-302 (NCT03424018 to 2031, NCT03989947 to 2038) with natural-history comparisons support the full-approval filing.",
+   "efficacy": "Growth velocity 1.57 cm a year above placebo (95% CI 1.22 to 1.93; p<0.0001); height SDS +0.28 (0.17 to 0.39); upper-to-lower body ratio not changed (label). Children who started after age 5 were 10.60 cm taller at six years and 13.59 cm at eight years than natural-history controls (p<0.0001; release of 4 May 2026).",
+   "safety": "Label warning for transient falls in blood pressure (patients drink fluid before each dose); no contraindications. In the pivotal trial injection-site swelling 62% against 36% on placebo and urticaria 25% against 10% (tracker category record). On 16 Mar 2026 BioMarin stopped its Phase 2 trials in Turner syndrome, SHOX deficiency and aggrecan deficiency after cases of slipped capital femoral epiphysis in two investigator-sponsored trials; the published case series counts five, all after more than twelve months of treatment (two of 5 girls with Turner syndrome, two of 12 children with aggrecan variants, one of 11 with a RASopathy) and none among 24 children with hypochondroplasia (Hormone Research in Paediatrics, September 2026, https://doi.org/10.1159/hrp/adaag011); none has been seen in achondroplasia (more than 5,000 children, more than 10,000 patient-years) or hypochondroplasia (8-K).",
+   "evidenceGaps": "No head-to-head trial against Yuviwel or infigratinib (BMN 333's ASPEN is against Voxzogo itself). The adult-height evidence is against natural history, not placebo. Patient counts by country, net prices, list prices from a primary source and the share of sales from each government customer are not disclosed. Why the hip cases arose in other growth disorders, and whether the FDA will ask for a label statement, is not known.",
+   "nextCatalyst": "FDA decision on full approval, 28 Feb 2027; infigratinib's FDA decision, 4 Feb 2027; the delayed international order in Q4 2026 or Q1 2027.",
+   "competition": "Yuviwel (navepegritide, Ascendis): weekly injection, US accelerated approval 27 Feb 2026 for ages 2 and over, 1.49 cm a year above placebo in ApproaCH; about 340 US enrolments and EUR 15.64M of sales in Q3 2026; EU decision expected Q4 2026 and a German launch in Q1 2027; reported US price about $498,000 a year (secondary, unverified), about 20% above Voxzogo; Ascendis pays BioMarin royalties to May 2030. Infigratinib (BridgeBio): oral FGFR1-3 inhibitor, 1.74 cm a year above placebo in PROPEL 3 (the only significant proportionality effect, in children under 8), FDA goal 4 Feb 2027 under priority review, EU application Q4 2026; BridgeBio signed a most-favoured-nation pricing deal in August 2026. Earlier: dabogratinib (Tyra, Phase 2), Abbisko and Ribomic (clinical stage). BioMarin's own BMN 333 (weekly) is in a Phase 2/3 trial against Voxzogo. All comparisons are across trials.",
+   "categoryName": "Achondroplasia",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Yuviwel (navepegritide, Ascendis), infigratinib (BridgeBio, filed), navepegritide with growth hormone (Ascendis, Phase 3), BMN 333 (BioMarin, Phase 2/3), dabogratinib (Tyra, Phase 2).",
+   "risks": [
+    "Infigratinib is approved in February 2027 with a clean label and, as a pill priced under a most-favoured-nation deal, takes most US and European new starts",
+    "Government customers outside the US move orders or switch tenders, as in Q3 2026",
+    "The FDA refuses full approval or adds a warning on slipped hip growth plates on 28 Feb 2027",
+    "Most-favoured-nation pricing ties the US price to lower prices abroad",
+    "A copy of vosoritide arrives on the 2035 patent date, before BMN 333 has moved children over"
+   ],
+   "sources": [
+    {
+     "name": "BioMarin Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm"
+    },
+    {
+     "name": "BioMarin 10-K for 2025 (patents, exclusivity, manufacturing)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000004/bmrn-20251231.htm"
+    },
+    {
+     "name": "BioMarin release: FDA accepts the supplemental application for full approval of Voxzogo",
+     "date": "2026.07.13",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/U-S--Food-and-Drug-Administration-Accepts-BioMarins-Supplemental-New-Drug-Application-for-Full-Approval-of-VOXZOGO-vosoritide-for-Children-With-Achondroplasia/default.aspx"
+    },
+    {
+     "name": "BioMarin 8-K: Voxzogo trials in other growth disorders stopped after slipped capital femoral epiphysis cases",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000119312526107314/d114815d8k.htm"
+    },
+    {
+     "name": "Voxzogo US prescribing information (DailyMed)",
+     "date": "2025.11.26",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=228e8560-04a4-4bb1-a81f-29531a9e4d27"
+    },
+    {
+     "name": "Phase 3 trial of vosoritide in achondroplasia, Lancet (2020)",
+     "date": "2020.09.05",
+     "url": "https://doi.org/10.1016/S0140-6736(20)31541-5"
+    },
+    {
+     "name": "BioMarin Q1 2026 results release (long-term height gains)",
+     "date": "2026.05.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000006/earningsrelease-4may26ex991.htm"
+    },
+    {
+     "name": "BioMarin release: global settlement with Ascendis",
+     "date": "2026.08.30",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Announces-Global-Settlement-with-Ascendis-Pharma-AS-Ascendis-Will-Pay-Royalties-to-BioMarin-on-Yuviwel-Sales-in-U-S--EU-Brazil-and-South-Korea/default.aspx"
+    },
+    {
+     "name": "Ascendis Q3 2026 results (copy on BioSpace)",
+     "date": "2026.11.12",
+     "url": "https://biospace.com/press-releases/ascendis-pharma-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "BridgeBio release: PROPEL 3 topline results",
+     "date": "2026.02.12",
+     "url": "https://investor.bridgebio.com/news/news-details/2026/BridgeBio-Reports-Positive-Phase-3-Topline-Results-for-Oral-Infigratinib-with-the-First-Statistically-Significant-Improvements-in-Body-Proportionality-in-Achondroplasia/"
+    },
+    {
+     "name": "BridgeBio release: NDA for infigratinib accepted (8-K exhibit)",
+     "date": "2026.10.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001743881/000114036126039334/ef20083591_ex99-1.htm"
+    },
+    {
+     "name": "BioSpace: BioMarin's bet on Amicus to ease Voxzogo's decline (secondary source)",
+     "date": "2026.02.12",
+     "url": "https://biospace.com/business/biomarin-bet-on-amicus-to-ease-voxzogos-decline-will-it-work"
+    },
+    {
+     "name": "Yahoo Finance: TD Cowen conference remarks (secondary source)",
+     "date": "2026.03.07",
+     "url": "https://finance.yahoo.com/news/biomarin-pharmaceutical-details-strategy-refresh-074828727.html"
+    },
+    {
+     "name": "Achondroplasia patient-information site: treatments and prices (secondary, unofficial)",
+     "date": "2026.12.03",
+     "url": "https://achondroplasia.github.io/treatments"
+    }
+   ]
+  },
+  {
+   "id": "voxzogo-hypochondroplasia",
+   "drug": "vosoritide",
+   "brand": "Voxzogo",
+   "codes": "BMN 111",
+   "indication": "Hypochondroplasia in children with open growth plates",
+   "modality": "peptide",
+   "target": "NPR-B (natriuretic peptide receptor B)",
+   "mechanism": "The same daily CNP analogue; hypochondroplasia is a milder skeletal dysplasia caused by other gain-of-function FGFR3 variants (mainly N540K), so the same pathway is the target.",
+   "stage": "Filed",
+   "stageDetail": "CANOPY-HCH-3 (Phase 3, placebo-controlled) read out positive on 20 May 2026 and was published in NEJM Evidence in September 2026. The US supplemental application was submitted by August 2026 and has an FDA goal date of 30 May 2027; the EMA validated the European filing by 2 Nov 2026 (decision date not given). The company names a possible 2027 launch. A placebo-controlled Phase 2 in children under 3 (NCT07126262, 62 children) completes in November 2027 and an open-label extension (NCT07073014, 140 children) runs to 2044. No advisory committee plan was found.",
+   "designations": "Not found for this use in the documents read (the orphan exclusivities in the 10-K are for achondroplasia).",
+   "rights": "Wholly owned worldwide. Ascendis's licence under the settlement covers hypochondroplasia too, so its weekly drug can follow without a patent fight; it pays royalties only to May 2030.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "The same 62% as the achondroplasia line, where the build-up is given: the same product, prescribers and tender customers. The company says it has already reached many US paediatric endocrinologists and geneticists for this use; the extra sales could carry a higher margin, which I have not counted.",
+   "peakSalesUSDm": 340,
+   "peakSalesBasis": "My estimate, if approved; no published figure by region was found. BioMarin counts about 14,000 children with hypochondroplasia in its global footprint who may be eligible (company claim, 9 Sep 2026); prevalence by region was not found. I split them as the ASND record does: US about 1,500 (the US share of the world count in achondroplasia), EU about 4,300, the rest of BioMarin's countries about 8,200. Treated share at peak, lower than in achondroplasia because the condition is milder and less often diagnosed (one analyst noted specialists see materially fewer patients): US 50% (the ASND record's figure, 750 children), outside the US 18%, the share Voxzogo has reached in achondroplasia, the more severe condition, five years after launch (about 3,950 children treated of about 21,700 with open growth plates outside the US, taking the US as the same share of the world count). Voxzogo's share of treated children at peak, about 2033, with Yuviwel (Phase 3 starting Q4 2026; the ASND record launches it in 2030) and infigratinib (Phase 2/3; the BBIO record launches it in 2031) about three years behind: US 45% (340 children; the ASND record gives Yuviwel 28%, leaving infigratinib 27%), EU 55% (about 425), elsewhere 80% (about 1,180), because the rivals are not filed in most of BioMarin's tender markets. Net prices as in the achondroplasia line: US $260,000 (below that line because payers may ask more of a milder condition), EU about $170,000, elsewhere about $150,000. US 340 x $260,000 = $88M; EU 425 x $170,000 = $72M; elsewhere 1,180 x $150,000 = $177M; total $337M; I use $340M. Published: Evercore ISI $600M at peak; Raymond James up to $178M of US revenue within five years (BioPharma Dive, 21 May 2026). At $600M the model value is $55.23 a share; at $400M $53.50; at $200M $51.77. Where the tracker's records differ: the BBIO record has infigratinib on about 1,600 children worldwide at $250,000 in this use; after Voxzogo and Yuviwel my split leaves about 600 children for it. No child is counted in both Voxzogo lines: hypochondroplasia and achondroplasia are different diagnoses.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.5,
+   "yearsToPeak": 6,
+   "loeYear": 2035.45,
+   "loeBasis": "The same patents as the achondroplasia line (US composition patent with extension to 11 Jun 2035; European certificates to 20 May 2035). Orphan exclusivity for this use, if granted, would run seven years from a 2027 US approval (about 2034) and ten years in the EU (about 2037/2038), the EU part after the patents. I use 2035.45. Timeline: FDA goal date 30 May 2027 and a launch soon after (company); the EU decision about the second half of 2027 (my estimate).",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 88,
+   "posApprovalPct": 88,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate once filed is about 90% (rnpv-daily-prompt.md); the tracker's rule after a positive pivotal readout with no safety signal that threatens approval is 85% to 92%. Up: a randomized, double-blind, placebo-controlled Phase 3 met its primary endpoint with a large effect (2.33 cm a year, 95% CI 1.85 to 2.82, p<0.0001) (NEJM Evidence, https://doi.org/10.1056/EVIDoa2600257; 41 children on vosoritide and 40 on placebo) and its secondary endpoints (height, height SDS, arm span), no treatment-related serious adverse events, published in a peer-reviewed journal, and the drug is already approved in a related disease with more than 10,000 patient-years of safety data. Down: one trial of 81 children; the hip cases seen in other growth disorders in March 2026 give the FDA reason to look hard at a milder condition, though none occurred among the 24 children with hypochondroplasia in the same investigator-run trial (five cases in other conditions; Hormone Research in Paediatrics, September 2026, https://doi.org/10.1159/hrp/adaag011); no advisory committee plan or FDA statement on the label was found. I put approval at 88%, level with the tracker's 90% for BridgeBio's filed infigratinib in achondroplasia and its 90% for encaleret, and a little below because of the open hip question. The next catalyst is the FDA decision itself, so both figures are 88%.",
+   "keyTrial": "CANOPY-HCH-3 (NCT06455059, Study 111-303): randomized 1:1, double-blind, placebo-controlled Phase 3, 81 children aged 3 to 17 (company: 80), 52 weeks; primary endpoint change in annualized growth velocity at week 52. Started 17 Jun 2024, primary completion 23 Apr 2026.",
+   "efficacy": "Growth velocity +2.33 cm a year against placebo (LS mean, p<0.0001); standing height +2.35 cm; height Z-score +0.39; arm span +1.03 cm (p=0.0082 in the publication; 0.004 in the first release). An investigator-sponsored Phase 2 extension in 13 children showed height SDS +0.72 over three years.",
+   "safety": "Safety consistent with achondroplasia, no new signals and no treatment-related serious adverse events (NEJM Evidence, September 2026). No slipped hip growth plates reported in hypochondroplasia (8-K of 16 Mar 2026).",
+   "evidenceGaps": "One Phase 3 trial with one year of controlled data; no adult-height data in this use; no data yet under age 3 (Phase 2 completes November 2027). Patient counts outside the company's own estimate, and prices, are not published. EU timing not given.",
+   "nextCatalyst": "FDA decision, 30 May 2027; EU decision about the second half of 2027 (my estimate).",
+   "competition": "No drug is approved for hypochondroplasia; growth hormone is used off label. Ascendis is starting a Phase 3 of navepegritide (Q4 2026) and is licensed under BioMarin's patents for this use; BridgeBio's infigratinib is in a Phase 2/3 dose-finding trial (ACCEL 2/3, NCT06873035). Voxzogo should be first by about three years.",
+   "categoryName": "Hypochondroplasia",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "navepegritide (Ascendis, Phase 3), infigratinib (BridgeBio, Phase 2/3), growth hormone (off label).",
+   "risks": [
+    "The FDA asks for more data or a label statement on slipped hip growth plates",
+    "Fewer children are diagnosed and treated than the company's 14,000 suggests",
+    "Payers restrict a daily injection in a milder condition",
+    "Yuviwel and infigratinib arrive sooner than three years"
+   ],
+   "sources": [
+    {
+     "name": "BioMarin release: positive Phase 3 results in hypochondroplasia",
+     "date": "2026.05.20",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Announces-Positive-Phase-3-Pivotal-Study-Results-for-VOXZOGO-vosoritide-in-Children-with-Hypochondroplasia/default.aspx"
+    },
+    {
+     "name": "BioMarin release: Phase 3 hypochondroplasia results published in NEJM Evidence",
+     "date": "2026.09.09",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Announces-Positive-Results-of-Phase-3-VOXZOGO-vosoritide-Study-in-Hypochondroplasia-Published-in-NEJM-Evidence/default.aspx"
+    },
+    {
+     "name": "BioMarin release: three-year hypochondroplasia data and BMN 333 first results (ENDO 2026)",
+     "date": "2026.06.16",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Announces-New-Three-Year-VOXZOGO-vosoritide-Data-in-Hypochondroplasia-and-BMN-333-Early-Results-at-ENDO-2026/default.aspx"
+    },
+    {
+     "name": "BioMarin Q3 2026 results release (FDA goal date, EMA validation)",
+     "date": "2026.11.02",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Reports-Third-Quarter-2026-Financial-and-Operating-Results/default.aspx"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06455059 (CANOPY-HCH-3)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06455059"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07126262 (Phase 2 in children under 3)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07126262"
+    },
+    {
+     "name": "BioPharma Dive: Voxzogo hypochondroplasia results and analyst estimates",
+     "date": "2026.05.21",
+     "url": "https://biopharmadive.com/news/biomarin-voxzogo-results-hypochondroplasia-trial-results-fda-application/820873"
+    }
+   ]
+  },
+  {
+   "id": "vimizim-mps-iva",
+   "drug": "elosulfase alfa",
+   "brand": "Vimizim",
+   "codes": "BMN 110",
+   "indication": "Mucopolysaccharidosis type IVA (Morquio A syndrome)",
+   "modality": "enzyme",
+   "target": "N-acetylgalactosamine-6-sulfatase (replaced)",
+   "mechanism": "Recombinant human enzyme given by weekly intravenous infusion to replace the missing GALNS enzyme, so that keratan sulfate and chondroitin sulfate stop building up in tissues.",
+   "stage": "Approved",
+   "stageDetail": "On the market since 2014 (US reference-product exclusivity, twelve years, ended in 2026). Sales $739.8M in 2024, $792.1M in 2025 and $620.4M in the first nine months of 2026 ($215.8M in Q3), with swings from large government orders in the Middle East and Latin America. No new uses in development found.",
+   "designations": "Orphan exclusivity has expired in the US and EU (10-K).",
+   "rights": "Wholly owned and sold by BioMarin worldwide; drug substance made at its Shanbally plant in Cork, Ireland. No royalty owed was found.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "Owned and sold everywhere. Cost of sales about 22% of sales (enzymes cost more to make than the company's average; its gross margin was 78% to 80% in 2026), selling and marketing about 11% (the metabolic franchise's selling line was $225.7M in nine months on about $2.0B of metabolic sales), and about 5 points of medical affairs, patient services and distribution = about 62%. The same figure is used for Naglazyme. Head-office cost and research are in the spending estimate.",
+   "peakSalesUSDm": 880,
+   "peakSalesBasis": "Current sales $827M, the nine-month 2026 figure at an annual rate ($620.4M x 4/3; Q3 alone gives $863M, inflated by order timing). Sales grew 7% in 2025 and 6% in the first nine months of 2026, and the company says patients on therapy grew for all its metabolic products. I let sales reach $880M in 2029 (about 2% a year: the patient pool of a disease diagnosed at birth grows slowly and tender prices drift down) and hold them to the end of exclusivity. No consensus by product was found. Patient counts for MPS IVA were not found.",
+   "currentAnnualSalesUSDm": 827,
+   "launchYear": 2014.2,
+   "yearsToPeak": 14.8,
+   "loeYear": 2034,
+   "loeBasis": "My assumption, not a patent date. US patent 8,128,925 runs to 16 Jan 2029 and 8,765,437 to 10 Jan 2032; European patent 2245145 to 30 Apr 2029 with certificates and 2595650 to 22 Jul 2031; Chile to 2030 (10-K). US reference-product exclusivity ended in 2026 and orphan exclusivity has expired. No copy of an enzyme for an ultra-rare disease is approved in the US or Europe in what was read (one copy of Naglazyme was registered in Russia in December 2025), and none is in development for Vimizim in what was read (the 10-K names only preclinical gene-therapy rivals for MPS IVA): a copy needs its own manufacturing process and trials in a few thousand patients worldwide. I set loss of exclusivity at 2034, two years after the last US patent, and let the engine erode sales from there on its slow curve for proteins. With erosion three years earlier (2031) the model value is $49.82 a share, $3.16 less; from the last US patent date (2032.03), $51.00; from 2038, $56.10.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved and on sale since 2014; no regulatory event pending.",
+   "keyTrial": "MOR-004: randomized, double-blind, placebo-controlled Phase 3 (176 patients) that supported the 2014 approval (not re-read for this record).",
+   "efficacy": "Not re-read for this record; the label supports use in MPS IVA.",
+   "safety": "Boxed warning for hypersensitivity including anaphylaxis and for acute respiratory complications; anaphylaxis in 18 of 235 patients (7.7%) before approval (label, 30 Oct 2025).",
+   "evidenceGaps": "Patient counts, prices and sales by region are not disclosed. A US Department of Justice subpoena on sponsored testing programmes for Vimizim and Naglazyme is open; documents have been produced and nothing is accrued (10-Q).",
+   "nextCatalyst": "Quarterly sales; no regulatory event.",
+   "competition": "No approved alternative. The 10-K names Esteve and RegenxBio (preclinical gene therapies) for MPS IVA; no rival in Phase 2b or later was found.",
+   "categoryName": "Mucopolysaccharidosis IVA",
+   "categoryArea": "Lysosomal storage disorders",
+   "categoryComparators": "No approved alternative; preclinical gene therapies (Esteve, RegenxBio).",
+   "risks": [
+    "A government customer moves or cuts its orders",
+    "A copy of the enzyme or a gene therapy arrives before 2034",
+    "The Department of Justice inquiry into sponsored testing programmes leads to a settlement"
+   ],
+   "sources": [
+    {
+     "name": "BioMarin 10-K for 2025 (patents, exclusivity, manufacturing, rivals)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000004/bmrn-20251231.htm"
+    },
+    {
+     "name": "BioMarin 10-Q for Q3 2026",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000023/bmrn-20260930.htm"
+    },
+    {
+     "name": "BioMarin Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm"
+    },
+    {
+     "name": "openFDA drug label API (Vimizim, Naglazyme, Aldurazyme, Brineura, Galafold, Pombiliti, Opfolda labels)",
+     "date": "2026.12.18",
+     "url": "https://api.fda.gov/drug/label.json"
+    }
+   ]
+  },
+  {
+   "id": "naglazyme-mps-vi",
+   "drug": "galsulfase",
+   "brand": "Naglazyme",
+   "codes": "",
+   "indication": "Mucopolysaccharidosis type VI (Maroteaux-Lamy syndrome)",
+   "modality": "enzyme",
+   "target": "N-acetylgalactosamine-4-sulfatase (replaced)",
+   "mechanism": "Recombinant human enzyme given by weekly intravenous infusion to replace the missing arylsulfatase B, so that dermatan sulfate stops building up.",
+   "stage": "Approved",
+   "stageDetail": "On the market for about two decades. Sales $479.6M in 2024, $485.4M in 2025 and $373.2M in the first nine months of 2026 ($107.8M in Q3, down 11% on order timing). A $31M charge was taken in Q1 2026 for a failed process-qualification campaign to expand Naglazyme manufacturing.",
+   "designations": "None current.",
+   "rights": "Wholly owned and sold by BioMarin worldwide; drug substance made at Novato. No royalty owed was found.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "The same build-up as Vimizim: cost of sales about 22%, selling about 11%, medical affairs, patient services and distribution about 5% = about 62%. The Q1 2026 manufacturing charge is a one-off and is left out.",
+   "peakSalesUSDm": 490,
+   "peakSalesBasis": "Current sales $490M, about the 2025 figure and the nine-month 2026 rate ($373.2M x 4/3 = $498M). Sales have been flat for three years ($479.6M, $485.4M, then about $498M), so I hold them at $490M until exclusivity ends.",
+   "currentAnnualSalesUSDm": 490,
+   "launchYear": 2005.5,
+   "yearsToPeak": 21.5,
+   "loeYear": 2031,
+   "loeBasis": "My assumption. The last Naglazyme patents expired in November 2023 and no regulatory exclusivity is listed (10-K). No copy is approved in the US or Europe in what was read, but one now exists: a Russian maker's galsulfase (Readeli, Generium) was registered in Russia, conditionally, in December 2025 (the maker's news page and a trade report; Russia's share of Naglazyme's sales was not found, and each 5% of sales lost is about $0.30 a share). The 10-K names Inventiva and Paradigm as clinical-stage rivals in MPS VI, without dates. I set erosion from 2031, about seven years after the patents ended and level with Aldurazyme, the other enzyme with no patent: a copy for the main markets would still need its own process and trials (the company itself failed a process qualification to make more of it in 2026), but much of the product is sold to government buyers, who favour a cheaper copy once one is registered. With erosion from 2030 the model value is $52.29 a share and three years earlier (2028) $50.70; from 2032, $53.62.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved; no regulatory event pending.",
+   "keyTrial": "The pivotal trials behind the original approval were not re-read for this record.",
+   "efficacy": "Not re-read for this record.",
+   "safety": "Boxed warning for anaphylaxis (label, 18 Sep 2024).",
+   "evidenceGaps": "Patient counts, prices and sales by region are not disclosed; the Department of Justice inquiry also covers Naglazyme.",
+   "nextCatalyst": "Quarterly sales; no regulatory event.",
+   "competition": "No approved alternative in the US or Europe; a copy (Readeli, Generium) was registered conditionally in Russia in December 2025; Inventiva and Paradigm are named in the 10-K as clinical-stage rivals; no rival in Phase 2b or later was found.",
+   "categoryName": "Mucopolysaccharidosis VI",
+   "categoryArea": "Lysosomal storage disorders",
+   "categoryComparators": "No approved alternative; clinical-stage programmes at Inventiva and Paradigm.",
+   "risks": [
+    "A copy or a new therapy takes patients before 2031",
+    "Large government orders move between quarters or are lost",
+    "Manufacturing limits: the 2026 attempt to add capacity failed"
+   ],
+   "sources": [
+    {
+     "name": "BioMarin 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000004/bmrn-20251231.htm"
+    },
+    {
+     "name": "BioMarin Q1 2026 results release (Naglazyme manufacturing charge)",
+     "date": "2026.05.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000006/earningsrelease-4may26ex991.htm"
+    },
+    {
+     "name": "BioMarin Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm"
+    }
+   ]
+  },
+  {
+   "id": "aldurazyme-mps-i",
+   "drug": "laronidase",
+   "brand": "Aldurazyme",
+   "codes": "",
+   "indication": "Mucopolysaccharidosis type I (Hurler and related forms)",
+   "modality": "enzyme",
+   "target": "Alpha-L-iduronidase (replaced)",
+   "mechanism": "Recombinant human enzyme given by weekly intravenous infusion to replace the missing alpha-L-iduronidase.",
+   "stage": "Approved",
+   "stageDetail": "Made by BioMarin at Novato and sold worldwide by Sanofi, which has exclusive marketing rights. BioMarin books what Sanofi pays it as product revenue: $183.9M in 2024, $208.5M in 2025 and $136.9M in the first nine months of 2026 (timing follows deliveries to Sanofi). Sanofi's own Aldurazyme sales were EUR 77M in Q3 2026 (down 3.8%) and EUR 224M in nine months.",
+   "designations": "None current.",
+   "rights": "BioMarin receives 39.5% to 50% of Sanofi's worldwide net Aldurazyme sales, depending on volume; the intellectual property sits in BioMarin/Genzyme LLC, owned 50/50. Either party may end the agreement on one year's notice (10-K).",
+   "econType": "mixed",
+   "netMarginPct": 35,
+   "econNote": "Sanofi sells; BioMarin makes the drug and receives about 45% of Sanofi's net sales (the middle of 39.5% to 50%), out of which it bears the cost of making it, about 20% of what it receives (my estimate), and almost no selling cost: 45% x (1 - 0.20) = 36%, less about 1 point for supply and administration = 35% of end-market sales. The line's sales are Sanofi's end-market sales, not BioMarin's revenue.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "End-market sales at Sanofi, my estimate of about $400M a year: Sanofi reports about EUR 300M a year (EUR 224M in nine months of 2026), and BioMarin's own revenue from it, $183.9M to $208.5M a year, implies $380M to $460M at its 39.5% to 50% share (BioMarin books on delivery, so the two do not match quarter by quarter; no exchange rate was taken from the fact files). Sanofi's sales fell 3.8% in Q3 2026; I hold them flat at $400M to the end of exclusivity, which is cautious in its date rather than its level. In dollars Sanofi's EUR 300M is about $325M to $350M over the euro's range in 2026, so $400M may overstate end-market sales by an eighth or more; BioMarin's share would then be higher than 45% and the profit credited, about $140M a year, about the same (at $350M and 42% the model value is $53.12 a share).",
+   "currentAnnualSalesUSDm": 400,
+   "launchYear": 2003.4,
+   "yearsToPeak": 24,
+   "loeYear": 2031,
+   "loeBasis": "My assumption. The last Aldurazyme patents expired in November 2020 and no copy of it was found (10-K). The line ends sooner than BioMarin's own enzymes for two reasons: Sanofi may end the agreement on a year's notice, and MPS I has the most advanced rivals of BioMarin's enzyme diseases (the 10-K names clinical-stage programmes at ArmaGen/JCR, Orchard and RegenxBio; their data and dates were not found). I set erosion from 2031. With erosion three years earlier (2028) the model value is $51.93 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved; no regulatory event pending.",
+   "keyTrial": "Not re-read for this record.",
+   "efficacy": "Not re-read for this record.",
+   "safety": "Boxed warning for hypersensitivity including anaphylaxis and for acute respiratory complications (label of 11 Sep 2026, labeller Genzyme).",
+   "evidenceGaps": "Sanofi's sales in dollars, the volume tiers of the 39.5% to 50% share and BioMarin's cost of making the drug are not disclosed.",
+   "nextCatalyst": "Quarterly deliveries to Sanofi.",
+   "competition": "Gene and cell therapies and brain-penetrant enzymes in clinical trials (ArmaGen/JCR, Orchard, RegenxBio, as named in the 10-K); haematopoietic stem cell transplant for severe forms.",
+   "categoryName": "Mucopolysaccharidosis I",
+   "categoryArea": "Lysosomal storage disorders",
+   "categoryComparators": "Clinical-stage programmes at JCR (ArmaGen), Orchard and RegenxBio.",
+   "risks": [
+    "Sanofi ends the agreement on a year's notice",
+    "A gene therapy for MPS I is approved before 2031",
+    "Sanofi's sales keep falling"
+   ],
+   "sources": [
+    {
+     "name": "BioMarin 10-K for 2025 (Sanofi agreement)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000004/bmrn-20251231.htm"
+    },
+    {
+     "name": "Sanofi Q3 2026 results (6-K)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm"
+    },
+    {
+     "name": "BioMarin 10-Q for Q3 2026",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000023/bmrn-20260930.htm"
+    }
+   ]
+  },
+  {
+   "id": "brineura-cln2",
+   "drug": "cerliponase alfa",
+   "brand": "Brineura",
+   "codes": "BMN 190",
+   "indication": "CLN2 disease (TPP1 deficiency), a form of Batten disease, in children",
+   "modality": "enzyme",
+   "target": "Tripeptidyl peptidase 1 (replaced)",
+   "mechanism": "Recombinant human TPP1 infused into the fluid of the brain every other week through an implanted device, to slow the loss of walking in children with CLN2 disease.",
+   "stage": "Approved",
+   "stageDetail": "On the market since 2017 (US reference-product exclusivity runs to 2029). Labelled in the US and EU for children of all ages. Sales $169.1M in 2024, $186.4M in 2025 and $151.2M in the first nine months of 2026 ($52.7M in Q3).",
+   "designations": "US orphan exclusivity to 2031 (for symptomatic patients 3 and over it ended in 2024); EU orphan exclusivity to 2029 (10-K).",
+   "rights": "Wholly owned and sold by BioMarin worldwide; drug substance made in Cork. No royalty owed was found.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "Cost of sales about 22%, selling about 12%, and about 8 points for the infusion device, neurosurgical centre support and patient services = about 58%, below the systemic enzymes because each infusion needs a specialist centre.",
+   "peakSalesUSDm": 240,
+   "peakSalesBasis": "Current sales $202M (nine months of 2026 at an annual rate, $151.2M x 4/3). Sales grew 10% in 2025 and 10% in the first nine months of 2026; the all-ages label helps earlier treatment. I let sales reach $240M in 2029 and hold them. Patient counts were not found.",
+   "currentAnnualSalesUSDm": 202,
+   "launchYear": 2017.3,
+   "yearsToPeak": 11.7,
+   "loeYear": 2036,
+   "loeBasis": "Formulation and kit patents run to 5 May 2036 in the US (10,279,015) and Europe (EP3294345); US reference-product exclusivity runs to 2029 and US orphan exclusivity to 2031 (10-K). Delivery into the brain makes a copy harder still. I use 2036.0. With erosion three years earlier (2033) the model value is $52.30 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved; no regulatory event pending.",
+   "keyTrial": "Not re-read for this record; the label covers slowing the loss of walking in children with CLN2 disease.",
+   "efficacy": "Not re-read for this record.",
+   "safety": "Boxed warning for anaphylaxis; warnings for device-related infections and complications and for cardiovascular reactions (label, 5 Aug 2024).",
+   "evidenceGaps": "Patient numbers and prices are not disclosed.",
+   "nextCatalyst": "Quarterly sales.",
+   "competition": "No approved alternative; the 10-K names only preclinical rivals (Lexeo, RegenxBio, Roche).",
+   "categoryName": "CLN2 disease",
+   "categoryArea": "Lysosomal storage disorders",
+   "categoryComparators": "No approved alternative; preclinical gene therapies (Lexeo, RegenxBio, Roche).",
+   "risks": [
+    "A one-time gene therapy reaches the clinic and the market before 2036",
+    "Device or infusion complications limit use"
+   ],
+   "sources": [
+    {
+     "name": "BioMarin 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000004/bmrn-20251231.htm"
+    },
+    {
+     "name": "BioMarin Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm"
+    }
+   ]
+  },
+  {
+   "id": "palynziq-pku",
+   "drug": "pegvaliase",
+   "brand": "Palynziq",
+   "codes": "BMN 165",
+   "indication": "Phenylketonuria in patients aged 12 and over with blood phenylalanine above 600 umol/L on existing management",
+   "modality": "enzyme",
+   "target": "Phenylalanine (broken down)",
+   "mechanism": "A pegylated bacterial enzyme, phenylalanine ammonia lyase, injected daily under the skin; it breaks down phenylalanine without needing the patient's own PAH enzyme, so it works whatever the genotype.",
+   "stage": "Approved",
+   "stageDetail": "US approval in 2018 for adults; adolescents aged 12 and over added in the US on 26/27 Feb 2026 and by the European Commission in Q2 2026. Sales $355.0M in 2024, $433.3M in 2025 and $335.8M in the first nine months of 2026 ($111.0M in Q3).",
+   "designations": "US orphan exclusivity has expired; US reference-product exclusivity to 2030; EU orphan exclusivity to 2029 (10-K).",
+   "rights": "Wholly owned and sold by BioMarin worldwide. Milestones to Merck Serono under the 2015 agreement were all paid by 2023; nothing further is owed. Drug substance is made at Novato and by a contract manufacturer.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "Cost of sales about 15% (part of it bought from a contractor), selling and marketing about 15%, and about 12 points for the risk-management programme the boxed warning requires (restricted distribution, epinephrine), slow dose titration and patient services = about 58%.",
+   "peakSalesUSDm": 448,
+   "peakSalesBasis": "Current sales $448M (nine months of 2026 at an annual rate; Q3 x 4 gives $444M). Growth slowed from 22% in 2025 to 9% in the first nine months of 2026 and to 2% in Q3 ($111.0M) as PTC's oral Sephience grew to $181.9M a quarter ($458M in nine months, more than 2,000 patients). The adolescent label was approved in the US in February 2026 and in Europe in Q2 2026 and has not lifted the trend, so I hold sales at $448M to the end of exclusivity; at $500M the model value would be $53.54 a share and at $350M $51.92. The tracker's PTCT record values Sephience at a $1,500M peak on about 4,100 patients worldwide, mostly patients who respond to BH4-type drugs; Palynziq serves those who do not, so I do not take patients from that figure. PTC itself claims more than $2B of potential. PKU affects about 0.64 per 10,000 births worldwide (a 2021 paper in the Orphanet Journal of Rare Diseases, in the sources); PTC counts about 58,000 addressable patients.",
+   "currentAnnualSalesUSDm": 448,
+   "launchYear": 2018.5,
+   "yearsToPeak": 10.5,
+   "loeYear": 2032.4,
+   "loeBasis": "US composition patent 7,534,595 runs to 24 May 2032 including its extension; European patent 2152868 to 23 May 2028 with a certificate to 23 May 2033; other US patents run to 2029 to 2031, and an adolescent-treatment patent (11,918,633) to 18 May 2042, which would not stop a copy for adults (10-K). US reference-product exclusivity ends in 2030. PKU is less rare than BioMarin's other enzyme diseases, so a copy is more likely; I use the composition patent date, 2032.4. Medicare: price negotiation could apply from the thirteenth year after approval for a biologic (about 2031), but the drug has a single orphan designation and few patients on Medicare, and it is on no list for 2026 to 2028. With erosion three years earlier (2029.4) the model value is $51.25 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, including the adolescent extension in the US and EU in 2026.",
+   "keyTrial": "Study 3 (randomized withdrawal, label) and PEGASUS (NCT05270837; open label, randomized against diet alone, 55 adolescents aged 12 to 17, 72 weeks).",
+   "efficacy": "Study 3: blood phenylalanine 973 umol/L (20 mg) and 588.5 umol/L (40 mg) lower than on placebo, both p<0.0001. PEGASUS: at week 72 phenylalanine fell 473 umol/L against 19 on diet alone, a difference of 409 (95% CI 240 to 579).",
+   "safety": "Boxed warning for anaphylaxis (10% of 285 patients in Studies 1 to 3), with a risk-management programme and required epinephrine; hypersensitivity 72%; injection-site reactions; low phenylalanine (label, February 2026).",
+   "evidenceGaps": "Current net price and patient numbers are not disclosed (secondary sources conflict on whether $192,000 a year was the list price or the expected net price at launch).",
+   "nextCatalyst": "Quarterly sales; adolescent uptake in the US and EU.",
+   "competition": "Sephience (sepiapterin, PTC; oral; approved 2025) is now the largest PKU brand; sapropterin (Kuvan and generics) for BH4-responsive patients; Otsuka's oral repinatrabit in Phase 3 (as recorded in the tracker's PTCT record); diet for all.",
+   "categoryName": "Phenylketonuria",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Sephience (sepiapterin, PTC), Kuvan and generic sapropterin, repinatrabit (Otsuka, Phase 3), AG-181 (Agios, Phase 1).",
+   "risks": [
+    "Oral drugs take the patients who could be treated either way",
+    "A copy of the enzyme after 2032",
+    "The anaphylaxis warning and daily injections limit uptake in adolescents"
+   ],
+   "sources": [
+    {
+     "name": "BioMarin release: FDA approves Palynziq for adolescents",
+     "date": "2026.02.27",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/U-S--Food-and-Drug-Administration-Approves-BioMarins-PALYNZIQ-pegvaliase-pqpz-for-Adolescents-12-Years-of-Age-and-Older-with-Phenylketonuria-PKU/default.aspx"
+    },
+    {
+     "name": "Palynziq US prescribing information (DailyMed)",
+     "date": "2026.02.27",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=PALYNZIQ"
+    },
+    {
+     "name": "PTC Therapeutics Q3 2026 results (8-K exhibit)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120200/tmb-ex99d1.htm"
+    },
+    {
+     "name": "Birth prevalence of phenylalanine hydroxylase deficiency, Orphanet J Rare Dis (2021)",
+     "date": "2021.06.01",
+     "url": "https://doi.org/10.1186/s13023-021-01874-6"
+    },
+    {
+     "name": "BioMarin 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000004/bmrn-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "kuvan-pku",
+   "drug": "sapropterin",
+   "brand": "Kuvan",
+   "codes": "",
+   "indication": "Phenylketonuria responsive to tetrahydrobiopterin (BH4)",
+   "modality": "small molecule",
+   "target": "Phenylalanine hydroxylase (cofactor)",
+   "mechanism": "A synthetic form of BH4, the cofactor of the enzyme phenylalanine hydroxylase, taken by mouth; it raises the activity of the patient's own enzyme where some remains.",
+   "stage": "Approved",
+   "stageDetail": "Approved in 2007; generics are on sale in the US and several EU countries. Sales $180.8M in 2023, $120.9M in 2024, $99.6M in 2025 and $71.2M in the first nine months of 2026 ($23.1M in Q3).",
+   "designations": "None current.",
+   "rights": "Wholly owned; active ingredient from third parties. Nothing further owed to Merck Serono.",
+   "econType": "owned",
+   "netMarginPct": 70,
+   "econNote": "Little selling cost is spent on a product in generic decline: cost of sales about 15%, distribution and patient services about 15% = about 70%.",
+   "peakSalesUSDm": 92,
+   "peakSalesBasis": "Current sales $92M (Q3 2026 at an annual rate; nine months give $95M). The model takes sales down 20% a year from here (to $74M in 2027, $47M in 2029 and $19M in 2033): they fell 33% in 2024, 18% in 2025 and about 5% in 2026 so far. Peak equals current sales because the line only declines.",
+   "currentAnnualSalesUSDm": 92,
+   "launchYear": 2008,
+   "yearsToPeak": 2,
+   "loeYear": 2020,
+   "loeBasis": "Generics are on the market (10-K); the first entry date was not in the files read. The year is set at 2020.0 so that the engine, which runs a product whose exclusivity has ended down from today's sales, applies a steady 20% fall a year, near the recent rate, for eight years.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved; a declining tail.",
+   "keyTrial": "Not re-read for this record (Study 2 in the label: responders randomized to Kuvan or placebo for six weeks).",
+   "efficacy": "Not re-read for this record.",
+   "safety": "Not re-read for this record; no boxed warning (tracker category record).",
+   "evidenceGaps": "The current US label was not in the openFDA results; generic entry dates not found.",
+   "nextCatalyst": "None.",
+   "competition": "Generic sapropterin; Sephience (PTC), a more potent oral drug for the same responsive patients.",
+   "categoryName": "Phenylketonuria",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Generic sapropterin, Sephience (sepiapterin, PTC).",
+   "risks": [
+    "Faster switching to Sephience"
+   ],
+   "sources": [
+    {
+     "name": "BioMarin 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000004/bmrn-20251231.htm"
+    },
+    {
+     "name": "BioMarin Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm"
+    }
+   ]
+  },
+  {
+   "id": "galafold-fabry",
+   "drug": "migalastat",
+   "brand": "Galafold",
+   "codes": "",
+   "indication": "Fabry disease in adults (and adolescents in many countries) with an amenable GLA variant",
+   "modality": "small molecule",
+   "target": "Alpha-galactosidase A (pharmacological chaperone)",
+   "mechanism": "An oral small molecule taken every other day that binds the patient's own misfolded alpha-galactosidase A and helps it reach the lysosome and work; it works only in patients whose variant is amenable (Amicus estimated 35% to 50% of patients).",
+   "stage": "Approved",
+   "stageDetail": "Owned since the Amicus acquisition closed on 27 Apr 2026. EU and UK approval May 2016; US accelerated approval August 2018 on reduction of GL-3 in kidney capillaries (continued approval may depend on a confirmatory trial); adolescents 12 and over (45 kg or more) in more than 40 countries; Japan approved. Sales at Amicus $458.1M in 2024 and $521.7M in 2025; at BioMarin $257.6M from 27 Apr to 30 Sep 2026 ($151.8M in Q3); sales for 1 Jan to 26 Apr 2026 were not found. Patients up about 13% year on year in Q3 2026. A Phase 3 in children aged 2 to 11 (NCT06904261) and one in patients on haemodialysis (NCT04020055) complete in 2027.",
+   "designations": "Orphan drug status in the US, EU, UK and Japan (end dates not given).",
+   "rights": "Wholly owned worldwide since April 2026. GlaxoSmithKline is owed tiered royalties in the mid-teens on Galafold's sales in eight major markets outside the US and up to $40M of milestones (Amicus 10-K for 2025); how long the royalty runs was not found. Made by contract manufacturers.",
+   "econType": "owned",
+   "netMarginPct": 65,
+   "econNote": "Cost of sales about 12%: a capsule is cheap to make, and the 12% leaves room for the royalty owed to GlaxoSmithKline, tiered in the mid-teens on sales in eight major markets outside the US (Amicus 10-K), about 7 to 8 points of all sales if those markets are about half of them; selling and marketing about 15% (a Fabry field force in many countries), medical affairs and distribution about 8% = about 65%. The company's ambition of a non-GAAP operating margin above 60% for the combined Amicus business by 2030 includes head-office cost, which this line leaves to the spending estimate.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Built from its own sales, not from the price paid or the company's ambition. Current sales $607M (Q3 2026 at an annual rate). Sales grew 14% in 2025 and patients 13% a year to Q3 2026. I let growth slow from about 9% a year to nothing, so that sales reach $845M in 2030 and $1,000M in 2033, held to the end of exclusivity as modelled (2035.2; see the exclusivity note). Fabry is the largest market BioMarin sells into (Sanofi's Fabrazyme sold EUR 783M in nine months of 2026), and a chaperone takes only amenable patients. The company expects about $1.4B by the mid-2030s (6 Aug 2026) and Amicus had projected up to $1B; at $1.4B the model value would be $56.67 a share. I take less because the rivals multiply in the 2030s: a gene therapy (isaralgagene civaparvovec, which PTC bought out of Sangamo's bankruptcy in September 2026; the tracker's PTCT record has the US filing completed in Q4 2026, a launch in late 2027, odds of 55% and a peak of $450M), Chiesi's Elfabrio, and BioMarin's own long-acting enzyme BMN 450 if it succeeds, which would compete for the same patients. Patient counts were not found. The purchase allocated $3,000.0M to Galafold (valued at 12%, written off over 11 years); the model gives it $2,688M at 9%.",
+   "currentAnnualSalesUSDm": 607,
+   "launchYear": 2016.4,
+   "yearsToPeak": 16.6,
+   "loeYear": 2035.2,
+   "loeBasis": "US: Teva, Aurobindo and Lupin are licensed to sell generic migalastat from 30 Jan 2037, or earlier in certain circumstances not described (Teva licence 2024; Aurobindo and Lupin settled 19 Dec 2025; Amicus 10-K). US Orange Book patents run 2027 to 2042, one to 2043. Outside the US, where about 60% of Galafold is sold (my estimate from BioMarin's sales by region before and after the purchase), no date could be confirmed: the EU orphan designation shows as expired on the EMA's page, ten years after the authorisation of 26 May 2016, so market exclusivity there ended in May 2026; no patent date outside the US was found (the Amicus 10-K gives none); a supplementary protection certificate could not run past 26 May 2031, fifteen years from the first EU authorisation; and no generic approved in Europe was found. After mid-2031 only later-filed patents, like those that held generics off in the US, would protect it. I take about 2034 for sales outside the US, midway between mid-2031 and the US date, and enter one sales-weighted date: 0.4 x 2037.08 + 0.6 x 2034 = 2035.2 (run as two lines, 40% to 2037.08 and 60% to 2034, the value is the same within $0.07 a share). A small molecule, so the engine erodes it quickly after that. Range: 2037.08 in every region gives $55.00 a share and nothing outside the US after mid-2031 gives $50.69, against $52.98. BioMarin writes the product off over 11 years, to about 2037, and its $1.4B ambition for the mid-2030s needs sales outside the US, which is the case for the later date. Medicare: a drug approved under an NDA could be negotiated from about 2027, but Galafold has a single orphan designation and is on no list for 2026 to 2028; the 2025 law widened that exclusion. With exclusivity two years shorter (2033.2) the model value falls by $2.54 a share, to $50.44 (all lines shortened together give $41.72).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved. The US approval is accelerated and a confirmatory trial may be required; nothing in the files suggests it is at risk after eight years on the market.",
+   "keyTrial": "Not re-read for this record; the US label rests on reduction of GL-3 inclusions in kidney interstitial capillaries.",
+   "efficacy": "Not re-read for this record.",
+   "safety": "Not re-read for this record (label of 28 Aug 2025).",
+   "evidenceGaps": "Sales from 1 Jan to 26 Apr 2026, patient counts, prices, sales by country, patent and certificate dates outside the US, how long the GlaxoSmithKline royalty runs, and the circumstances that could bring US generic entry before 2037 were not found.",
+   "nextCatalyst": "Quarterly sales; paediatric and dialysis data in 2027.",
+   "competition": "Enzyme replacement: Fabrazyme (Sanofi, EUR 260M in Q3 2026, up 6.2% at constant exchange rates) and Elfabrio (Chiesi/Protalix, sales not found). Gene therapy: isaralgagene civaparvovec (PTC since September 2026, bought from Sangamo), US filing due to be completed in Q4 2026 (tracker's PTCT record). BioMarin's own BMN 450, a long-acting enzyme injected under the skin, is in Phase 1/2.",
+   "categoryName": "Fabry disease",
+   "categoryArea": "Lysosomal storage disorders",
+   "categoryComparators": "Fabrazyme (agalsidase beta, Sanofi), Elfabrio (pegunigalsidase alfa, Chiesi), isaralgagene civaparvovec (PTC, formerly Sangamo; filing), BMN 450 (BioMarin, Phase 1/2).",
+   "risks": [
+    "Generic entry in the US before 2037 under the undisclosed circumstances in the settlements, or in Europe once any remaining patents or certificates end (dates not found)",
+    "A one-time gene therapy for Fabry is approved",
+    "Integration under BioMarin slows the growth Amicus had"
+   ],
+   "sources": [
+    {
+     "name": "Amicus 10-K for 2025 (Galafold patents, generic settlements, approvals)",
+     "date": "2026.02.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1178879/000117887926000005/fold-20251231.htm"
+    },
+    {
+     "name": "Amicus Q4 and full-year 2025 results",
+     "date": "2026.02.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1178879/000110465926018127/tm266897d1_ex99-1.htm"
+    },
+    {
+     "name": "BioMarin release: acquisition of Amicus completed",
+     "date": "2026.04.27",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Completes-Acquisition-of-Amicus-Therapeutics/default.aspx"
+    },
+    {
+     "name": "BioMarin Q2 2026 results release (peak-sales ambitions, synergies)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000015/earningsrelease-6aug26ex991.htm"
+    },
+    {
+     "name": "BioMarin 10-Q for Q3 2026 (purchase price allocation)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000023/bmrn-20260930.htm"
+    },
+    {
+     "name": "Sanofi Q3 2026 results (6-K)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm"
+    }
+   ]
+  },
+  {
+   "id": "pombiliti-opfolda-pompe",
+   "drug": "cipaglucosidase alfa with miglustat",
+   "brand": "Pombiliti + Opfolda",
+   "codes": "",
+   "indication": "Late-onset Pompe disease in adults and, in the US since 11 Dec 2026, adolescents 12 and over, not improving on their current enzyme",
+   "modality": "enzyme",
+   "target": "Acid alpha-glucosidase (replaced and stabilised)",
+   "mechanism": "Pombiliti is a recombinant acid alpha-glucosidase enriched in the sugar tags that let muscle cells take it up, infused every other week; Opfolda (oral miglustat) is taken with it to stabilise the enzyme in the blood.",
+   "stage": "Approved",
+   "stageDetail": "Owned since 27 Apr 2026. Approved in the US, EU and UK in 2023, Switzerland and Australia in 2024, Canada and Japan in 2025; US adolescent extension approved 11 Dec 2026. Sales at Amicus $70.2M in 2024 and $112.5M in 2025; at BioMarin $78.8M from 27 Apr to 30 Sep 2026 ($48.6M in Q3); patients up about 69% year on year, helped by supply constraints on Sanofi's Pompe drugs. Five-year PROPEL extension data (October 2026) showed durable motor function and no new safety signals. Paediatric trials in infantile-onset (NCT04808505) and late-onset Pompe (NCT03911505) complete in 2027.",
+   "designations": "Orphan status in the US, UK, Switzerland and Japan; EU data exclusivity (end dates not given).",
+   "rights": "Wholly owned worldwide since April 2026.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "A young product with a costly enzyme: cost of sales about 35% of sales (my estimate; manufacturing at scale is still building), selling and marketing about 15% and medical affairs and patient services about 5% = about 45%. The engine applies the full margin from 2026, the fourth year after launch.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "Built from its own sales, not the company's ambition. Current sales $194M (Q3 2026 at an annual rate). The Pompe market is about EUR 1.27B a year at Sanofi alone (Nexviazyme EUR 211M and Lumizyme EUR 105M in Q3 2026), so Pombiliti has about an eighth of it. I let it reach about 30% of a growing market, $550M, by 2032 ($286M in 2028, $458M in 2030), helped by the adolescent label and, while it lasts, Sanofi's supply problems; Sanofi is filing Nexviazyme in infantile-onset Pompe. Birth prevalence of Pompe is about 2.0 per 100,000 (late-onset 2.4; a 2024 paper in Neuroscience, in the sources). The company expects about $1.2B by the mid-to-late 2030s (6 Aug 2026), which would give $5.82 a share more in the model alongside Galafold at $1.4B; I take less because Sanofi's two products hold most patients and the supply constraint should end. The purchase allocated $1,450.0M to this product (12 years); the model gives it $1,154M.",
+   "currentAnnualSalesUSDm": 194,
+   "launchYear": 2023.5,
+   "yearsToPeak": 8.5,
+   "loeYear": 2036,
+   "loeBasis": "US patents run 2033 to 2038, with applications that could reach 2043, and a term extension has been applied for on a patent covering cipaglucosidase alfa (Amicus 10-K). US reference-product exclusivity runs twelve years from the 2023 approval, to about 2035. I use 2036.0. With erosion three years earlier (2033) the model value is $51.77 a share.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved; the adolescent extension was approved on 11 Dec 2026.",
+   "keyTrial": "PROPEL (Phase 3, adults with late-onset Pompe disease, against alglucosidase alfa) and its open-label extension; not re-read for this record. ZIP (NCT03911505, 21 children) supplied adolescent data.",
+   "efficacy": "Five-year PROPEL extension: durable motor function and relative stabilisation of lung function (release of 2 Nov 2026).",
+   "safety": "Boxed warning for severe hypersensitivity, infusion-associated reactions and acute cardiorespiratory failure; hypersensitivity 27%, anaphylaxis 3%; Opfolda is contraindicated in pregnancy (labels of 12 Aug 2026 and 27 Nov 2024).",
+   "evidenceGaps": "Sales for 1 Jan to 26 Apr 2026, patient counts, prices and cost of goods were not found. How long Sanofi's supply constraints last is not known.",
+   "nextCatalyst": "Paediatric Phase 3 completions in March and July 2027; quarterly sales.",
+   "competition": "Nexviazyme/Nexviadyme (avalglucosidase alfa, Sanofi; EUR 637M in nine months of 2026, up 4%) and Lumizyme/Myozyme (alglucosidase alfa, Sanofi; EUR 325M, falling). Sanofi cites supply constraints and expects a US filing of Nexviazyme in infantile-onset Pompe in Q4 2026. Gene therapies were preclinical at Amicus.",
+   "categoryName": "Pompe disease",
+   "categoryArea": "Lysosomal storage disorders",
+   "categoryComparators": "Nexviazyme (avalglucosidase alfa, Sanofi), Lumizyme (alglucosidase alfa, Sanofi).",
+   "risks": [
+    "Sanofi's supply recovers and switching slows",
+    "Cost of goods stays high",
+    "The requirement to fail on another enzyme first (US label) limits use"
+   ],
+   "sources": [
+    {
+     "name": "BioMarin release: Pombiliti + Opfolda approved for adolescents in the US",
+     "date": "2026.12.11",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarins-POMBILITI-cipaglucosidase-alfa-atga--OPFOLDA-miglustat-Receive-U-S--Food-and-Drug-Administration-Approval-to-Expand-Treatment-to-Adolescents-12-Years-of-Age-and-Older-With-Late-Onset-Pompe-Disease/default.aspx"
+    },
+    {
+     "name": "Amicus 10-K for 2025",
+     "date": "2026.02.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1178879/000117887926000005/fold-20251231.htm"
+    },
+    {
+     "name": "Sanofi Q3 2026 results (6-K)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm"
+    },
+    {
+     "name": "Birth prevalence of Pompe disease, Neuroscience (2024)",
+     "date": "2024.09.01",
+     "url": "https://doi.org/10.1016/j.neuroscience.2024.09.043"
+    },
+    {
+     "name": "BioMarin Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm"
+    }
+   ]
+  },
+  {
+   "id": "bmn-333-achondroplasia",
+   "drug": "BMN 333",
+   "brand": "none yet",
+   "codes": "BMN 333",
+   "indication": "Achondroplasia in children (hypochondroplasia also named as a target): only what a weekly successor adds to the two Voxzogo lines",
+   "modality": "peptide conjugate",
+   "target": "NPR-B (natriuretic peptide receptor B)",
+   "mechanism": "A long-acting form of CNP that releases vosoritide, injected once a week; the aim is higher and steadier free CNP exposure than a daily injection.",
+   "stage": "Phase 2",
+   "stageDetail": "First dosed in people in January 2025. Phase 1 in healthy adults supported weekly dosing: at the top dose free CNP exposure was more than 13 times that of another long-acting CNP drug, with no dose-limiting toxicity or related serious adverse events (release of 16 Jun 2026). ASPEN (NCT07441876), a seamless Phase 2/3 against daily Voxzogo in 160 children, began on 20 Apr 2026: the Phase 2 part tests three doses (dose-finding data guided for 2027), then the Phase 3 part compares the chosen dose with Voxzogo on growth at week 52; registry primary completion June 2029. Staged as Phase 2 because the Phase 3 part has not started.",
+   "designations": "None found.",
+   "rights": "Wholly owned. Patent dates were not found.",
+   "econType": "owned",
+   "netMarginPct": 62,
+   "econNote": "The same 62% as Voxzogo: the same prescribers, customers and sales force.",
+   "peakSalesUSDm": 370,
+   "peakSalesBasis": "My estimate of what BMN 333 adds, not its own sales. It would mostly treat children who would otherwise be on Voxzogo, and those children are already in the two Voxzogo lines, so this line counts only two things. (1) Children won back from the weekly rival before 2035: about 500 a year across regions at about $200,000 = about $100M (a weekly injection removes Yuviwel's main advantage). (2) Children kept after Voxzogo's patents end in mid-2035: if about a quarter of BioMarin's CNP children (about 1,425 of some 5,700 in the two lines in 2034: about 3,750 in achondroplasia and about 1,950 in hypochondroplasia) are on BMN 333 by then, the sales the engine erodes from the Voxzogo lines after 2035 are partly kept, about $270M a year (my estimate, about $187,500 a child; the Voxzogo lines lose about $400M a year in achondroplasia alone by 2038 on the engine's curve). Total about $370M, reached in 2038 on a slow seven-year ramp from a 2031 launch ($44M in 2032, $185M in 2034, $326M in 2036), so most of it falls after 2035, as it should. No published estimate was found. No child is counted twice: switching a Voxzogo child to BMN 333 before 2035 adds nothing here.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 7,
+   "loeYear": 2045,
+   "loeBasis": "My assumption: a new conjugate would carry its own composition patents (not found), filed about 2023 to 2025 and running to about 2043 to 2045 before extension; I use 2045. Timeline from the registry: primary completion June 2029, data late 2029, filing about early 2030 and approval about the end of 2030 on a standard review, so a launch at the start of 2031. Nothing here has been agreed with a regulator that I found.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% (rnpv-daily-prompt.md). Up: the mechanism is proven twice in controlled Phase 3 trials (Voxzogo in achondroplasia and hypochondroplasia), and BMN 333 releases the same molecule, so the question is mainly exposure, dose and safety, which Phase 1 supports; the trial is run by a company that has filed this class three times. Down: no data in children; the Phase 3 part must show at least comparable growth against Voxzogo itself (one secondary source says it is powered for 2.25 cm), a harder bar than placebo; a new conjugate brings its own safety questions, and the hip cases in other growth disorders make regulators look hard at higher CNP exposure. I put approval at 40%, above the tracker's 35% for Spyre's long-acting antibody in Phase 2 (a new antibody in a validated class) and below Ascendis's 60% for navepegritide with growth hormone, which is in Phase 3. Next catalyst 60%: that the 2027 dose-finding data pick a dose and the Phase 3 part starts.",
+   "keyTrial": "ASPEN (NCT07441876): randomized, single-masked, seamless Phase 2/3; treatment-naive children with achondroplasia aged 2 to under 11 (Phase 2) and 2 to under 18 (Phase 3); 160 children; weekly BMN 333 at three doses, then one, against daily vosoritide; primary endpoints predicted growth velocity at week 52 (Phase 2) and growth velocity at week 52 (Phase 3); 29 sites.",
+   "efficacy": "No data in children. Healthy adults: weekly dosing supported; free CNP exposure more than 13 times that of another long-acting CNP drug at the top dose (500 ug/kg).",
+   "safety": "Phase 1 in healthy adults: no dose-limiting toxicity and no treatment-related serious adverse events.",
+   "evidenceGaps": "No paediatric data; numbers behind the Phase 1 comparison not published; patents and designations not found; the Phase 3 margin and statistical design are known only from a secondary source.",
+   "nextCatalyst": "Dose-finding data from ASPEN, 2027.",
+   "competition": "Yuviwel (weekly, approved), infigratinib (oral, filed), navepegritide with growth hormone (Phase 3), and Voxzogo itself, against which ASPEN is run.",
+   "categoryName": "Achondroplasia",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Voxzogo (vosoritide), Yuviwel (navepegritide), infigratinib, navepegritide with growth hormone.",
+   "risks": [
+    "ASPEN does not show growth at least equal to Voxzogo's",
+    "Higher CNP exposure brings blood-pressure or hip problems",
+    "The launch comes too late to move children before Voxzogo's patents end in 2035"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07441876 (ASPEN)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07441876"
+    },
+    {
+     "name": "BioMarin release: three-year hypochondroplasia data and BMN 333 first results (ENDO 2026)",
+     "date": "2026.06.16",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Announces-New-Three-Year-VOXZOGO-vosoritide-Data-in-Hypochondroplasia-and-BMN-333-Early-Results-at-ENDO-2026/default.aspx"
+    },
+    {
+     "name": "BioMarin Q3 2026 results release (BMN 333 timing)",
+     "date": "2026.11.02",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Reports-Third-Quarter-2026-Financial-and-Operating-Results/default.aspx"
+    },
+    {
+     "name": "Yahoo Finance: TD Cowen conference remarks (secondary source)",
+     "date": "2026.03.07",
+     "url": "https://finance.yahoo.com/news/biomarin-pharmaceutical-details-strategy-refresh-074828727.html"
+    }
+   ]
+  },
+  {
+   "id": "bmn-820-fsgs",
+   "drug": "repagermanium",
+   "brand": "none yet",
+   "codes": "BMN 820, DMX-200",
+   "indication": "Focal segmental glomerulosclerosis (FSGS), added to an angiotensin receptor blocker; US only",
+   "modality": "small molecule",
+   "target": "CCR2",
+   "mechanism": "An oral inhibitor of the chemokine receptor CCR2, taken twice a day on top of an angiotensin receptor blocker, meant to reduce the inflammation that damages the kidney's filtering units.",
+   "stage": "Phase 3",
+   "stageDetail": "ACTION3 (NCT05183646) is run and paid for by Dimerix: randomized, quadruple-blind, placebo-controlled, 286 patients aged 12 to 80, started 30 May 2022, enrolment completed December 2025. The FDA agreed proteinuria as the primary endpoint at a Type C meeting in March 2025; kidney-function slope is measured at weeks 35 and 104. A planned interim analysis in 2024 let the trial go on unchanged; it was blinded and no efficacy figures were published (Amicus 10-K), and a further blinded interim is planned. The registry still listed the trial as recruiting when last verified in February 2026. BioMarin guides pivotal data in 2028; the registry gives primary completion in December 2029.",
+   "designations": "Not found.",
+   "rights": "Licensed by Dimerix to Amicus on 30 Apr 2025: exclusive US commercial rights and US development rights for future uses; Dimerix keeps rights elsewhere and runs the trial. BioMarin owes milestones of up to $510.0M in FSGS and tiered US royalties from the low teens to the low twenties (10-Q). The Amicus 10-K for 2025 gives the parts: up to $75M of success-based development and regulatory milestones in FSGS, up to $445M of commercial milestones, and up to $40M for other uses; the parts for FSGS add to $10M more than the 10-Q's total, which was not reconciled (a milestone may have been paid since). Carried at $300.0M in the accounts.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Sold by BioMarin in the US only. An owned rare kidney drug at about 60%, less a royalty to Dimerix of about 17% (the middle of low teens to low twenties) and about 3 points for sales milestones spread over sales = 40%. The success-based development and regulatory milestones before approval, up to $75M, are the remaining cost; the payment on first sale and the sales milestones are covered only by the 3 points taken off the margin.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate; no published figure was found. BioMarin counts about 30,000 US patients with FSGS (company claim, 6 Aug 2026). I assume about 40% have the persistent proteinuria an add-on drug would be used for, and that BMN 820 reaches about 20% of them, about 2,400 patients, at about $80,000 net a year (my assumption; no price for a comparable oral add-on was found in the files) = about $190M; I use $200M, reached six years after a launch at the end of 2029. The fact files cover no rival in FSGS, so the share is a judgment.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 6,
+   "loeYear": 2036,
+   "loeBasis": "Patents and designations were not found. A new chemical entity would have five years of US data exclusivity from an approval about late 2029, to about 2034.8, and seven years of orphan exclusivity, if designated, to about 2036.8; I use 2036.0 between the two. Timeline: data in 2028 (company), filing late 2028, a ten-month review and launch about the end of 2029; the registry's December 2029 completion would push that out about a year and a half (about $0.10 a share less). Medicare negotiation for a pill could start in the ninth year after approval, after 2036.",
+   "remainingDevCostUSDm": 75,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 58,
+   "posRationale": "Base rate from Phase 3 is about 58% outside cancer (the tracker's peers start from 55% to 60%). Up: the FDA agreed proteinuria as the primary endpoint, the trial is fully enrolled and the trial passed a planned blinded interim in 2024 (no figures published). Down: the evidence before Phase 3 was small and is not in the fact files, the interim was the sponsor's own and its numbers were not found, the company and registry disagree on timing by more than a year, and BioMarin does not control the trial. I put the Phase 3 readout at 50% and approval at 45% (0.50 x 0.90 filing odds). Against peers: below the tracker's 65% for Ascendis's navepegritide in hypochondroplasia (a validated drug in a related disease) and 80% for Ionis's sefaxersen in IgA nephropathy, and above its 30% for Acadia's remlifanserin after a missed Phase 2. The line is slightly negative on these odds (-$9M) because BioMarin owes up to $75M of success-based milestones before approval, which the engine charges in full; with approval certain it would be worth $61M, so it stands, small either way.",
+   "keyTrial": "ACTION3 (NCT05183646): Phase 3, randomized, quadruple-blind, placebo-controlled, 286 patients (estimated) aged 12 to 80, repagermanium 120 mg twice daily or placebo on top of an angiotensin receptor blocker; primary endpoints percentage change in urine protein-creatinine ratio to week 35 and eGFR slope (weeks 35 and 104); open-label extension to week 216.",
+   "efficacy": "No Phase 3 results; the 2024 interim was reported as positive by Dimerix (numbers not in the files).",
+   "safety": "Not found in the files read.",
+   "evidenceGaps": "Phase 2 data, the interim results, patents, designations, price and competition were not found. The 10-Q gives only the $510M total; the split is in the Amicus 10-K (up to $75M before approval), and the $10M difference between the two filings was not reconciled.",
+   "nextCatalyst": "ACTION3 pivotal data, 2028 (company).",
+   "competition": "Not covered by the fact files; the share assumed above is a judgment.",
+   "categoryName": "Focal segmental glomerulosclerosis",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "Not covered by the fact files.",
+   "risks": [
+    "ACTION3 misses on proteinuria or kidney function",
+    "Data slip to the registry's 2029 date",
+    "Royalties and milestones to Dimerix leave little margin on a modest US market"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT05183646 (ACTION3)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT05183646"
+    },
+    {
+     "name": "Amicus 10-K for 2025 (Dimerix licence, FDA agreement on endpoint)",
+     "date": "2026.02.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1178879/000117887926000005/fold-20251231.htm"
+    },
+    {
+     "name": "BioMarin 10-Q for Q3 2026 (milestones and royalties owed)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000023/bmrn-20260930.htm"
+    },
+    {
+     "name": "BioMarin Q2 2026 results release (US population, data timing)",
+     "date": "2026.08.06",
+     "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Reports-Second-Quarter-2026-Financial-and-Operating-Results/default.aspx"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "BioMarin 10-Q for Q3 2026",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000023/bmrn-20260930.htm"
+  },
+  {
+   "name": "BioMarin 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000004/bmrn-20251231.htm"
+  },
+  {
+   "name": "BioMarin Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm"
+  },
+  {
+   "name": "BioMarin Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000015/earningsrelease-6aug26ex991.htm"
+  },
+  {
+   "name": "BioMarin Q1 2026 results release (8-K exhibit)",
+   "date": "2026.05.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000006/earningsrelease-4may26ex991.htm"
+  },
+  {
+   "name": "BioMarin Q4 and full-year 2025 results release (8-K exhibit)",
+   "date": "2026.02.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000002/earningsrelease-23feb26ex9.htm"
+  },
+  {
+   "name": "SEC company facts (XBRL) for BioMarin",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048477.json"
+  },
+  {
+   "name": "SEC filing list for BioMarin (checked 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001048477.json"
+  },
+  {
+   "name": "BioMarin 8-K: Amicus merger agreement",
+   "date": "2025.12.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000119312525325856/d49247d8k.htm"
+  },
+  {
+   "name": "BioMarin 8-K: Amicus closing and credit agreement",
+   "date": "2026.04.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000119312526179243/d113922d8k.htm"
+  },
+  {
+   "name": "BioMarin 8-K: indenture for the 5.500% notes due 2034",
+   "date": "2026.02.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000119312526048736/d63881d8k.htm"
+  },
+  {
+   "name": "BioMarin 8-K: Alesta share purchase agreement",
+   "date": "2026.08.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000119312526354780/d172628d8k.htm"
+  },
+  {
+   "name": "BioMarin 8-K: preliminary Alesta charge",
+   "date": "2026.10.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000019/bmrn-20261006.htm"
+  },
+  {
+   "name": "BioMarin 8-K: settlement and licence agreement with Ascendis",
+   "date": "2026.09.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000162828026063981/bmrn-20260924.htm"
+  },
+  {
+   "name": "BioMarin 8-K: Voxzogo trials in other growth disorders stopped",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000119312526107314/d114815d8k.htm"
+  },
+  {
+   "name": "BioMarin 8-K: Voxzogo in Noonan syndrome discontinued",
+   "date": "2026.09.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000162828026061973/bmrn-20260915.htm"
+  },
+  {
+   "name": "BioMarin 8-K: BMN 349 discontinued",
+   "date": "2025.12.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000119312525327828/d45090d8k.htm"
+  },
+  {
+   "name": "BioMarin proxy statement (largest holders)",
+   "date": "2026.04.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000162828026026290/bmrn-20260421.htm"
+  },
+  {
+   "name": "BioMarin release: FDA accepts the supplemental application for full approval of Voxzogo",
+   "date": "2026.07.13",
+   "url": "https://investors.biomarin.com/news/news/news-details/2026/U-S--Food-and-Drug-Administration-Accepts-BioMarins-Supplemental-New-Drug-Application-for-Full-Approval-of-VOXZOGO-vosoritide-for-Children-With-Achondroplasia/default.aspx"
+  },
+  {
+   "name": "BioMarin release: positive Phase 3 results in hypochondroplasia",
+   "date": "2026.05.20",
+   "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Announces-Positive-Phase-3-Pivotal-Study-Results-for-VOXZOGO-vosoritide-in-Children-with-Hypochondroplasia/default.aspx"
+  },
+  {
+   "name": "BioMarin release: Phase 3 hypochondroplasia results published in NEJM Evidence",
+   "date": "2026.09.09",
+   "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Announces-Positive-Results-of-Phase-3-VOXZOGO-vosoritide-Study-in-Hypochondroplasia-Published-in-NEJM-Evidence/default.aspx"
+  },
+  {
+   "name": "BioMarin release: three-year hypochondroplasia data and BMN 333 first results (ENDO 2026)",
+   "date": "2026.06.16",
+   "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Announces-New-Three-Year-VOXZOGO-vosoritide-Data-in-Hypochondroplasia-and-BMN-333-Early-Results-at-ENDO-2026/default.aspx"
+  },
+  {
+   "name": "BioMarin release: BMN 401 Phase 3 update (ENERGY 3)",
+   "date": "2026.05.18",
+   "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Provides-Update-on-Phase-3-Trial-for-BMN-401-in-Children-Aged-1-12-With-ENPP1-Deficiency/default.aspx"
+  },
+  {
+   "name": "BioMarin release: Alesta acquisition (ALE1, BMN 440)",
+   "date": "2026.08.18",
+   "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-to-Acquire-Alesta-Therapeutics-to-Gain-ALE1-a-Potential-First-Oral-Therapy-for-Hypophosphatasia-Adding-an-Important-Clinical-Program-to-BioMarins-Pipeline/default.aspx"
+  },
+  {
+   "name": "BioMarin release: licence of BMN 450 from GC Biopharma and Hanmi",
+   "date": "2026.10.29",
+   "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Enters-Into-Exclusive-Worldwide-License-Agreement-With-GC-Biopharma-and-Hanmi-Pharm-for-Investigational-Next-Generation-Enzyme-Replacement-Therapy-Adding-a-Second-Potential-Treatment-for-Fabry-Disease/default.aspx"
+  },
+  {
+   "name": "BioMarin release: research collaboration with n-Lorem on ReNU syndrome (BMN 430)",
+   "date": "2026.07.27",
+   "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-and-n-Lorem-Foundation-Enter-Early-Research-Collaboration-to-Develop-Potential-First-in-Disease-Medicine-for-Newly-Identified-ReNU-Syndrome/default.aspx"
+  },
+  {
+   "name": "BioMarin release: global settlement with Ascendis",
+   "date": "2026.08.30",
+   "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Announces-Global-Settlement-with-Ascendis-Pharma-AS-Ascendis-Will-Pay-Royalties-to-BioMarin-on-Yuviwel-Sales-in-U-S--EU-Brazil-and-South-Korea/default.aspx"
+  },
+  {
+   "name": "BioMarin release: acquisition of Amicus completed",
+   "date": "2026.04.27",
+   "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarin-Completes-Acquisition-of-Amicus-Therapeutics/default.aspx"
+  },
+  {
+   "name": "BioMarin release: Pombiliti + Opfolda approved for adolescents in the US",
+   "date": "2026.12.11",
+   "url": "https://investors.biomarin.com/news/news/news-details/2026/BioMarins-POMBILITI-cipaglucosidase-alfa-atga--OPFOLDA-miglustat-Receive-U-S--Food-and-Drug-Administration-Approval-to-Expand-Treatment-to-Adolescents-12-Years-of-Age-and-Older-With-Late-Onset-Pompe-Disease/default.aspx"
+  },
+  {
+   "name": "BioMarin release: Roctavian to be withdrawn",
+   "date": "2026.02.23",
+   "url": "https://www.biomarin.com/?p=10145"
+  },
+  {
+   "name": "Amicus 10-K for 2025",
+   "date": "2026.02.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1178879/000117887926000005/fold-20251231.htm"
+  },
+  {
+   "name": "Amicus Q4 and full-year 2025 results",
+   "date": "2026.02.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1178879/000110465926018127/tm266897d1_ex99-1.htm"
+  },
+  {
+   "name": "Voxzogo US prescribing information (DailyMed)",
+   "date": "2025.11.26",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=228e8560-04a4-4bb1-a81f-29531a9e4d27"
+  },
+  {
+   "name": "openFDA drug label API (enzyme, Galafold, Pombiliti and Opfolda labels)",
+   "date": "2026.12.18",
+   "url": "https://api.fda.gov/drug/label.json"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07441876 (ASPEN, BMN 333 against Voxzogo)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07441876"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06455059 (CANOPY-HCH-3)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06455059"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05183646 (ACTION3, BMN 820)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT05183646"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06280209 (BMN 351 Phase 1/2)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06280209"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07179640 (ALE1, BMN 440)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07179640"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06858397 (BMN 450 Phase 1/2)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06858397"
+  },
+  {
+   "name": "Ascendis Q3 2026 results (copy on BioSpace)",
+   "date": "2026.11.12",
+   "url": "https://biospace.com/press-releases/ascendis-pharma-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "BridgeBio release: PROPEL 3 topline results",
+   "date": "2026.02.12",
+   "url": "https://investor.bridgebio.com/news/news-details/2026/BridgeBio-Reports-Positive-Phase-3-Topline-Results-for-Oral-Infigratinib-with-the-First-Statistically-Significant-Improvements-in-Body-Proportionality-in-Achondroplasia/"
+  },
+  {
+   "name": "BridgeBio release: NDA for infigratinib accepted (8-K exhibit)",
+   "date": "2026.10.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001743881/000114036126039334/ef20083591_ex99-1.htm"
+  },
+  {
+   "name": "PTC Therapeutics Q3 2026 results (8-K exhibit)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070081/000110465926120200/tmb-ex99d1.htm"
+  },
+  {
+   "name": "Sanofi Q3 2026 results (6-K)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm"
+  },
+  {
+   "name": "White House fact sheet: most-favoured-nation deals with nine more manufacturers",
+   "date": "2026.08.31",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/08/fact-sheet-president-donald-j-trump-announces-deal-with-nine-additional-pharmaceutical-manufacturers-to-lower-drug-prices-for-americans/"
+  },
+  {
+   "name": "White House: most-favoured-nation pricing extended to every Medicaid programme",
+   "date": "2026.09.18",
+   "url": "https://www.whitehouse.gov/releases/2026/09/president-trump-extends-most-favored-nation-pricing-to-every-medicaid-program-in-america/"
+  },
+  {
+   "name": "CMS: drugs selected for Medicare price negotiation",
+   "date": "2026.12.18",
+   "url": "https://www.cms.gov/priorities/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices"
+  },
+  {
+   "name": "Milliman: third Medicare drug price negotiation (secondary source)",
+   "date": "2026.02.20",
+   "url": "https://www.milliman.com/en/insight/key-takeaways-third-medicare-drug-price-negotiation"
+  },
+  {
+   "name": "Birth prevalence of achondroplasia, Am J Med Genet A (2020)",
+   "date": "2020.07.21",
+   "url": "https://doi.org/10.1002/ajmg.a.61787"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/bmrn/forecast/"
+  },
+  {
+   "name": "Yahoo Finance analysis page (revenue consensus; secondary source)",
+   "date": "2026.12.18",
+   "url": "https://finance.yahoo.com/quote/BMRN/analysis/"
+  },
+  {
+   "name": "BioSpace: BioMarin's bet on Amicus to ease Voxzogo's decline (secondary source)",
+   "date": "2026.02.12",
+   "url": "https://biospace.com/business/biomarin-bet-on-amicus-to-ease-voxzogos-decline-will-it-work"
+  },
+  {
+   "name": "BioSpace: Roctavian abandoned, 2027 target dropped (secondary source)",
+   "date": "2025.10.28",
+   "url": "https://www.biospace.com/business/biomarin-abandons-gene-therapy-roctavian-cuts-revenue-guidance-as-voxzogo-faces-competitors"
+  },
+  {
+   "name": "BioPharma Dive: Voxzogo hypochondroplasia results and analyst estimates",
+   "date": "2026.05.21",
+   "url": "https://biopharmadive.com/news/biomarin-voxzogo-results-hypochondroplasia-trial-results-fda-application/820873"
+  },
+  {
+   "name": "Yahoo Finance: TD Cowen conference remarks (secondary source)",
+   "date": "2026.03.07",
+   "url": "https://finance.yahoo.com/news/biomarin-pharmaceutical-details-strategy-refresh-074828727.html"
+  },
+  {
+   "name": "NeurologyLive: BMN 351 (nivudirsen) Phase 1/2 interim data (secondary source)",
+   "date": "2026.03.16",
+   "url": "https://www.neurologylive.com/view/nivudirsen-increases-dystrophin-expression-phase-1-2-interim-study-dmd-amenable-exon-51-skipping"
+  },
+  {
+   "name": "EMA, orphan designation EU/3/06/368 (migalastat): status expired; Galafold authorised in the EU since 26 May 2016",
+   "date": "2026.12.18",
+   "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-06-368"
+  },
+  {
+   "name": "Case series of slipped capital femoral epiphysis on vosoritide, Horm Res Paediatr (2026)",
+   "date": "2026.09.01",
+   "url": "https://doi.org/10.1159/hrp/adaag011"
+  },
+  {
+   "name": "Phase 3 trial of vosoritide in hypochondroplasia, NEJM Evidence (2026)",
+   "date": "2026.09.09",
+   "url": "https://doi.org/10.1056/EVIDoa2600257"
+  },
+  {
+   "name": "Pharmvestnik (trade report): Generium registers a copy of Naglazyme (Readeli, galsulfase) in Russia, conditionally",
+   "date": "2025.12.17",
+   "url": "https://pharmvestnik.ru/content/news/generium-zaregistriroval-pervyi-otechestvennyi-bioanalog-naglazima.html"
+  }
+ ],
+ "researchNotes": "Researched 18 Dec 2026 from SEC filings (10-K for 2025, 10-Q for Q3 2026, results releases and 8-Ks of 2026), company releases, the Amicus 10-K for 2025, the trial registry (registry records read by study number), FDA labels through openFDA and DailyMed, rival companies' filings and the tracker's own ASND, BBIO and PTCT records. Price $65.20 is the close of 16 Dec 2026 (52-week range $49.26 to $70.98); later closes $65.34 (17 Dec) and $64.87 (18 Dec, possibly not the final close). Values from engine 2026.9 at the profitable-company rate of 9% (operating profit before one-offs was about $370M in Q3 2026).\n\nModel results (all per diluted share, 202.5M shares): $52.98, 18.7% below the price; every approval certain $55.83; after costs $31.98 (-51.0%); stress test $33.85 (-48.1%); stress test after costs $12.31 (-81.1%). At the other rate (10.5%, commercial stage) the model value is $48.68 and $28.33 after costs; at 7.5% $57.79 and $36.09. Line values: Voxzogo in achondroplasia $2,885M, Vimizim $2,807M, Galafold $2,688M, Naglazyme $1,222M, Palynziq $1,196M, Pombiliti with Opfolda $1,154M, Brineura $793M, Voxzogo in hypochondroplasia $565M, Aldurazyme $563M, BMN 333 $185M, Kuvan $138M, BMN 820 -$9M; total $14,188M. Risk-weighted booked sales on the lines: $4,040M in 2026, $4,056M in 2027, $4,582M in 2030, a peak of $4,634M in 2031, $3,328M in 2035 and $1,769M in 2037.\n\nSensitivities (model value | after costs), each changed alone. Voxzogo in achondroplasia as a level reached in 2030 and held to mid-2035: the model value equals the price at about $1,664M; the value after costs equals the price at about $3,187M; the mean analyst target of $90.52 needs about $3,501M. Voxzogo keeping its 2026 share ($1,400M) $61.57 | $40.56; losing half its 2026 children by 2030 ($480M) $48.87 | $27.86; $1,000M (today's sales held) $56.05 | $35.05; $850M held from 2030 $53.98 | $32.98; the 2034 level at $600M $51.96, at $800M $54.00. Full US approval refused (US sales taken out: $750M now, $630M in 2034) $50.49 | $29.49. A one-fifth cut to US Voxzogo sales after a hip warning $52.48; a one-third cut to the US price under most-favoured-nation terms $52.15. Hypochondroplasia approval odds 78% $52.65, 98% $53.31; launch a year later $52.48; refused $50.04; peak $600M $55.23, $400M $53.50, $200M $51.77. All margins 8 points lower $43.24 | $22.23, higher $62.72 | $41.72; Voxzogo margins only (both lines), lower $50.76, higher $55.20. Galafold at zero $39.71 | $18.70; at the $3,000M the purchase allocated it, put in as one amount in place of the line ($2,688M), $54.52 | $33.52; at the company's $1.4B peak $56.67 | $35.66; at an $800M peak $51.14. Pombiliti at zero $47.28 | $26.28; at the $1,450M allocated, in place of the line ($1,154M), $54.44 | $33.44; BioMarin paid $5,323.6M for Amicus, against $3,834M for its three lines here (Galafold, Pombiliti and BMN 820); both Amicus products at zero $34.00 | $13.00 (stress after costs -$1.92); both at the company's peaks $62.49 | $41.49. Galafold's exclusivity: 2037.08 in every region $55.00 | $34.00; two years shorter than modelled (2033.2) $50.44; as two lines, 40% in the US to 2037.08 and 60% elsewhere to 2034, $52.91; elsewhere to mid-2031, $50.69; elsewhere to 2028, $47.56. Erosion three years earlier: Vimizim (2031) $49.82, Naglazyme (2028) $50.70, Aldurazyme (2028) $51.93, Brineura (2033) $52.30, Palynziq (2029.4) $51.25, Pombiliti (2033) $51.77, all six enzyme products $42.89 | $21.89. Naglazyme from 2030 $52.29, from 2032 $53.62. Vimizim from the last US patent date (2032.03) $51.00, from 2038 $56.10. Exclusivity two years shorter on every line $41.72 | $20.72; on Voxzogo only (both lines) $50.96. Voxzogo on the engine's small-molecule decline $51.66 (achondroplasia line), $51.10 (both lines). Tax at 22% (the company's 2026 non-GAAP rate) $52.08 and at 27.7% (the 2025 reported rate) $46.95 | $25.95: each point of tax is worth about $0.90 a share. Spending 20% lower $36.18 after costs, 20% higher $27.78 (each 20% is about $4.20); without stock compensation $36.42 ($826M a year); with the remaining Amicus synergies $34.26 ($933M); with $30M a year for licence milestones $31.38; the same yearly charge carried to 2032.9 $28.76, to 2035.45 $21.70, to 2036.9 $18.33. BMN 333 certain $55.08, failed $51.85, approval 35% $52.84, 45% $53.12; BMN 820 certain $53.33 (its line goes from -$9M to $61M), approval 40% and next step 45% $52.95, launched in 2031.3 on the registry's dates $52.88. Every approval certain $55.83 | $34.83. Palynziq at $500M $53.54, at $350M $51.92, at $550M $54.09. Aldurazyme at $350M and 42% $53.12. Pombiliti reaching its peak in 2030, two years sooner, $53.48; Galafold reaching its peak in 2032, a year sooner, $53.35. Diluted shares 199.9M $53.67 | $32.39; 201.7M $53.19 | $32.10. Together: Voxzogo $1,400M from 2030 with both Amicus products at the company's peaks $71.08 | $50.08; with Galafold protected to 2037.08 everywhere as well $73.91 | $52.91; with every approval certain on top $76.76 | $55.76. The low cases together (Voxzogo $480M in 2030, Galafold outside the US to mid-2031, six enzymes three years earlier) $36.91 | $15.90. Both Voxzogo lines scaled by one factor: the value after costs equals the price at 4.32 times ($3,023M in achondroplasia by 2034 and $1,468M in hypochondroplasia; $86.20 before costs), and the model value equals the price at 2.22 times ($1,552M and $754M).\n\nDouble counting. Children: no child is counted in two Voxzogo lines (achondroplasia and hypochondroplasia are separate diagnoses), and BMN 333 counts only children won back from the weekly rival and the sales kept after Voxzogo's 2035 patent date, not children switched from Voxzogo before then. Across records, the US split of treated achondroplasia children is the ASND record's (Yuviwel 36%, infigratinib 40%, BioMarin 24% of 1,650 in 2031); outside the US I leave about 1,600 children to the rivals in 2030 (900 Yuviwel per the ASND record, 700 infigratinib my estimate). Payments: the Ascendis royalty is counted once, in other assets, at the ASND record's own present value after tax ($109.5M), not in the Voxzogo lines; licence amounts owed (Dimerix) sit in BMN 820's margin and remaining cost; the BMN 450 upfront is taken off cash; its milestones (up to $405M) and the Alesta milestones (up to $215M) are for drugs with no line and are charged nowhere (about $30M a year, if about $150M fell due within five years, would give $31.38 after costs); debt is at principal with no interest in the spending estimate. Risks: the hip finding and the rivals are in the Voxzogo peak and odds, not again in margins; the stress test cuts each line once. What was paid for Amicus ($5,323.6M in cash, $3,650M of it borrowed) appears once, as debt; its three products are one line each ($3,834M together), and neither BMN 820's $300M accounting value nor the goodwill is added.\n\nWhere the tracker's rival records use different market figures. (1) BBIO's infigratinib line in achondroplasia ($1,400M peak) assumes about 1,900 US children; with the ASND record's 600 on Yuviwel and my 400 on Voxzogo that is more than the 1,650 US children the ASND record treats in 2031, and its 3,800 children outside the US are about 70% of my non-US pool of 5,575 in 2030. (2) BBIO's hypochondroplasia line has about 1,600 children on infigratinib at $250,000; my split leaves about 600. (3) ASND's US price for Voxzogo is about $385,000 net; mine is about $295,000 to $335,000 today (US sales over a count of children that is not known exactly), falling to about $280,000. (4) ASND counts about 7,400 children with open growth plates in Europe, three in four of them treated; my non-US pool is about 5,575 treated children in 2030, including Latin America, the Middle East and Asia, which means fewer treated in Europe than ASND assumes. ASND's 5,500 treated children in Europe alone is more than all the children Voxzogo treats outside the US today (about 3,950), so of the three records BBIO's is the one out of line in the US and ASND's European count is high. (5) PTCT's Sephience line ($1,500M) is mostly BH4-responsive patients; I take no patients from it for Palynziq. (6) The tracker's achondroplasia category puts the class at about $1.0B a year, about 90% Voxzogo, which matches this record's starting point.\n\nDifferences from the first-pass row (late November 2026). Voxzogo: $850M in 2030 and $700M in 2034 (first pass $1,300M at peak) because the three tracker records together leave it about 400 US children and the rivals take children abroad; current $1,000M (first pass $980M, the guidance midpoint is now used). Hypochondroplasia: peak $340M (first pass $400M), approval 88% as before, launch 2027.5, exclusivity 2035.45 (first pass 2034; the patents run to 2035), development cost $30M (first pass $40M). Enzymes: the first pass bundled them at a $2,000M peak with 2033 erosion; I split them into five lines with their own sales and exclusivity (Vimizim 2034, Naglazyme 2031, Aldurazyme 2031, Brineura 2036, Palynziq 2032.4, Kuvan in decline), with Aldurazyme at Sanofi's sales and BioMarin's share in the margin. Amicus products: the first pass had one line at $1,400M peak and $800M current with 2037 exclusivity; I split Galafold ($607M now, $1,000M peak, 2035.2: 2037.08 in the US and about 2034 elsewhere) and Pombiliti ($194M, $550M, 2036); the combined current sales are about the same. Cash $666M (first pass $736M; the BMN 450 upfront is taken off). Debt $4,235M at principal (first pass $4,200M carrying-value proxy). Price $65.20 (first pass $68.86); target $90.52 (first pass $90.3). The first pass had no BMN 333, BMN 820 or Ascendis royalty.\n\nNo line: Roctavian (withdrawn; charges taken); BMN 401 (failed Phase 3, discontinued August 2026); BMN 349 (discontinued December 2025); Voxzogo in Turner syndrome, SHOX and aggrecan deficiency (stopped March 2026) and Noonan syndrome (stopped September 2026); BMN 351 (exon 51 Duchenne, Phase 1/2: dystrophin of 4.5% to 5.0% at 9 mg/kg at week 25; update due by end of 2026); BMN 440 (ALE1, oral, hypophosphatasia, Phase 1/2a; $282.3M of acquired research charged in Q3 2026); BMN 450 (long-acting Fabry enzyme, Phase 1/2 run by GC Biopharma, NCT06858397); BMN 430 (preclinical, ReNU syndrome, with n-Lorem). Their costs are in the spending estimate and their events in the catalysts; their value is nil here. A Phase 1 asset valued on the tracker's terms would add little (the template gives early programmes no line).\n\nPoints about the engine (not worked around in the inputs): (1) Vosoritide is a peptide approved as a drug, so a copy would be a generic, yet the engine gives peptides the slow decline it uses for proteins; on the small-molecule decline the value is $51.66 (achondroplasia line) or $51.10 (both lines). (2) Milestones owed only on success (BMN 820's $75M) can only be entered as development cost, which the engine charges in full whatever the odds. (3) For a biologic the engine counts nothing from the seventh year after the date entered, while enzymes for very rare diseases have kept their sales for years after their patents; erosion from 2032 on the engine's curve is worth the same as sales falling about 8.5% a year from today for ever, so each date entered for an enzyme is a stand-in for a slow decline, not a forecast of a cliff.\n\nConflicts and unknowns. The BMN 820 data: the company says 2028; the registry says primary completion December 2029 (I use the company date with a note). Hypochondroplasia trial size: 81 (registry and publication) or 80 (company). US list prices for Voxzogo, patient counts by region, consensus sales by product, Galafold and Pombiliti sales from 1 Jan to 26 Apr 2026, share-award counts at 30 Sep 2026 and any 2027 revenue target (the company dropped its 2027 target in October 2025) were not found and are treated as unknown. Galafold's royalty to GlaxoSmithKline was found in the Amicus 10-K (mid-teens, tiered, in eight major markets outside the US); how long it runs, and any patent or certificate date for Galafold outside the US, were not. The Amicus figure of more than $1B for Galafold and BioMarin's $1.4B and $1.2B are company claims and are not used as peaks. Registry links are given by study number; the registry records were read through the fact files. Five 8-Ks were not read (see the status note). No investment advice is given; the figures are estimates from the stated inputs.\n\nSecond check, 18 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a reviewer in Fable decided between their proposals and rebuilt four points itself (Voxzogo's path, exclusivity, what was paid and borrowed, and the spending charge). Changes: Voxzogo in achondroplasia goes on falling after 2030, to $700M in 2034 in place of $850M held, because children grow out of treatment, the rivals' labels widen and the price per child is slipping; the hypochondroplasia peak is $340M in place of $400M, because 18% of children outside the US are taken as treated, what achondroplasia has reached in five years, in place of 25%; Palynziq is held at $448M in place of rising to $500M, because third-quarter growth was 2% with the adolescent label already approved; Naglazyme's erosion starts in 2031 in place of 2032, because a copy was registered in Russia in December 2025; Galafold's exclusivity is 2035.2 in place of 2037.08, because 2037 is the US date and outside the US, about 60% of sales, the EU orphan exclusivity ended in May 2026 and no patent date was found, so about 2034 is assumed there; BMN 333's peak is $370M in place of $400M, following the two Voxzogo changes; BMN 820's cost before approval is $75M in place of $100M, from the Amicus 10-K; diluted shares are 202.5M in place of 199.9M, with the 2026 awards counted; and the yearly charge is $1,047M in place of $1,024M, from the calculator on the new inputs. Wordings corrected: the Amicus purchase added $3,650M of debt, not $4,235M; the Alesta and BMN 450 milestones are charged nowhere, not in the spending estimate; the cash schedule (2025 carried almost no interest, and Term Loan A falls due inside the five-year window); the hip cases (five published, none in hypochondroplasia); the BMN 820 interim (blinded, no figures); the Galafold royalty to GlaxoSmithKline, now found; Galafold's gene-therapy rival, now PTC's; and papers are named by journal, not author. The result: $58.48 to $52.98; after costs $37.67 to $31.98; stress test $37.66 to $33.85; stress test after costs $16.30 to $12.31. What each change is worth on the final inputs: Galafold $2.03, Voxzogo $1.00, shares $0.69, Naglazyme $0.64, Palynziq $0.56, hypochondroplasia $0.52, BMN 333 $0.12, BMN 820 -$0.11. Not taken, with the values on the final inputs: Naglazyme from 2030 ($52.29), which would take several times what the sales at risk in one country could be worth; Pombiliti's peak two years sooner ($53.48) and Galafold's peak a year sooner ($53.35), which raise the value with no opened source for the figure; a higher US net price for Voxzogo (peaks of 870 and 415, $0.41 more on the draft), which rests on a secondary price source; Aldurazyme at $350M and 42% ($53.12), on Sanofi figures not opened and a cost of making the drug that is not disclosed; $30M a year for licence milestones ($31.38 after costs), because payments due only if a drug with no line succeeds are in no record's cost base (the case is given instead); BMN 820 at 40% ($52.95) and BMN 333 at 35% ($52.84), proposed with low confidence on reasons the odds already reflect. New since the draft: nothing. No 8-K and no company release after the results of 2 Nov 2026 other than the approval of Pombiliti with Opfolda in adolescents on 11 Dec 2026, which is in the record (SEC filing list, read 18 Dec 2026). What the review found about the gap: it is not about odds (every approval certain $55.83, and $34.83 after costs); it rests on Voxzogo's sales against two rivals, on how long the enzymes without patents and Galafold outside the US keep their sales, and on about $1.0B a year of cost outside the lines. The value after costs equals the price only with both Voxzogo lines at 4.3 times their modelled peaks (about $3.0B in achondroplasia and about $1.5B in hypochondroplasia); the model value alone equals it at 2.2 times (about $1.55B and $0.75B). The stress test takes a quarter off the value of the sold products and leaves the $3.6B of net debt whole, which is why it takes more than a third off the share. The three points about the engine are set out above. Re-opened at their sources on 18 Dec 2026, all of which held: the Q3 2026 results release (Palynziq $111M in the quarter, up 2%; Voxzogo guidance $975M to $1,025M, more than 75% outside the US; cash $736.0M); the EMA's page (the migalastat designation shows as expired; Galafold authorised in the EU since 26 May 2016); the Amicus 10-K (up to $75M owed to Dimerix before approval; mid-teens royalties to GlaxoSmithKline in eight major markets outside the US; US generic entry from 30 Jan 2037); a trade report of 17 Dec 2025 on the Russian copy of Naglazyme, registered conditionally (the maker's own page did not open); the 14,407k plan shares in the 10-Q and the end-2025 award table in the 10-K; the SEC filing list; the hip case series on the publisher's page; and the hypochondroplasia trial report through PubMed (number 42713641; its journal page refused the request). Not re-checked: patent and supplementary certificate dates for Galafold outside the US, sales of Galafold by country, and how long the GlaxoSmithKline royalty runs (the Amicus 10-K was read only in part); Russia's share of Naglazyme's sales; copies of the other enzymes in markets outside the US and Europe; share-award counts at 30 Sep 2026 (two parts of the April 2026 proxy were read without finding the table); Voxzogo's sales by country and any primary US list price (the higher price is from a pharmacy-price site read by the commercial checker); the 10-Q's notes on debt and commitments (read by the fact-finder and the odds checker, not by the reviewer); Sanofi's Aldurazyme sales and the exchange rate; the $10M difference between the two filings on the Dimerix milestones; any FDA statement on the hip finding (none found; the label read on DailyMed has no such warning); whether the European Commission has approved Yuviwel; results of Sanofi's oral Fabry drug; why the shares moved on 24 Nov and 9 Dec 2026; and the five 8-Ks listed in the status note. One scripted request to www.sec.gov was refused and was not worked around.",
+ "valueCase": {
+  "whyCheap": "What the market pays for: $65.20 x 202.5M diluted shares = $13,203M, plus $4,235M of debt less $666M of cash = about $16,772M for the products, the pipeline and the Ascendis royalty, net of the company's running costs. The model puts the products and pipeline at $14,188M and the royalty at $110M, $14,298M in all, before the research and head-office costs the lines leave out; those costs are worth about $4,253M on my estimate, leaving about $10,045M. So the price pays about $2.5B more than the model's value before costs and about $6.7B more after them. The stock is down from its 52-week high of $70.98 because Voxzogo's 2026 guidance was cut on 2 Nov 2026, a weekly rival launched in February and a pill has an FDA date of 4 Feb 2027, slipped hip growth plates were seen in other growth disorders, and the Amicus purchase was paid for with debt. Against revenue of $3.8B to $3.9B the price is not high in the usual sense, but on this model it already pays for Voxzogo holding about $1.66B a year from 2030, where the three tracker records together leave it about $850M in 2030 and the model takes it on down to $700M by 2034.",
+  "marketFears": [
+   "Voxzogo loses children to a weekly injection (Yuviwel) and, from 2027, a pill (infigratinib), and its government orders outside the US slip, as in Q3 2026",
+   "The FDA refuses full approval of Voxzogo or adds a warning on slipped hip growth plates on 28 Feb 2027",
+   "Debt of $4,235M, most of it taken on to buy Amicus, and about $210M a year of interest leave less room as the older products age",
+   "Deals keep costing money without new products: Roctavian, BMN 401, and about $400M of charges in 2026 for two early-stage drugs",
+   "Most-favoured-nation pricing ties US prices to the lower prices BioMarin gets abroad"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA decision on infigratinib in achondroplasia (rival)",
+    "date": "2027-02-04"
+   },
+   {
+    "event": "Q4 2026 results and 2027 guidance (estimated date)",
+    "date": "2027-02-24"
+   },
+   {
+    "event": "FDA decision on full approval of Voxzogo in achondroplasia",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "$600M convertible notes due",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "FDA decision on Voxzogo in hypochondroplasia",
+    "date": "2027-05-30"
+   },
+   {
+    "event": "BMN 333 dose-finding data (guided for 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "BMN 820 ACTION3 pivotal data (guided for 2028)",
+    "date": "2028-06-30"
+   }
+  ],
+  "trapRisks": [
+   "Voxzogo loses half its 2026 children to the two rivals by 2030: at about $480M of sales the model value is $48.87 a share and $27.86 after costs.",
+   "A copy of an enzyme reaches BioMarin's markets sooner than modelled (one of Naglazyme is already registered in Russia): with erosion three years earlier on all six enzyme products the model value is $42.89 and $21.89 after costs.",
+   "The Amicus products fall short: with Galafold at zero the model value is $39.71 and with both Amicus lines at zero $34.00; if generic migalastat reaches the markets outside the US soon after mid-2031, $50.69.",
+   "Spending stays at today's rate beyond the five years the model charges, or rises with more deals like Alesta and BMN 450: each 20% on the yearly cost estimate is about $4.20 a share after costs, and the same yearly charge carried to Voxzogo's patent date in mid-2035 would leave $21.70.",
+   "Most-favoured-nation pricing on the US share of Voxzogo (a cut of a third to the US price gives $52.15) and on the other products, whose US shares are not disclosed."
+  ],
+  "financing": "No equity raise is needed on the company's figures. Cash schedule (my arithmetic): $736.0M at 30 Sep 2026, less the $70.0M BMN 450 upfront payable after the quarter = $666M. From there I assume operating cash flow of about $800M a year (it was $828M in 2025, before the acquisition debt, and $577M in the first nine months of 2026 after $66.0M of interest paid and the Amicus and Alesta costs; interest now runs at about $210M a year), less capital spending of about $105M a year and term-loan repayments of about $60M a year (Term Loan A 1.25% of $800M a quarter, $10M a quarter or $40M a year; Term Loan B 0.25% of about $2.0B a quarter, $5M a quarter or $20M a year). Cash is then about $825M at the end of 2026, about $470M at its low point after the $600M convertible notes are repaid on 15 May 2027, about $860M at the end of 2027 and about $2.8B at the end of 2030, with the $600M revolver undrawn throughout. At half that cash flow the low point in May 2027 is about $220M. Term Loan A's balance, about $610M, falls due in April 2031, inside the five-year spending window, and is covered in both cases; Term Loan B (about $1,865M, April 2033) and the 2034 notes ($850M) fall after it and would need refinancing if cash flow ran at the lower rate. No buyback has been made or announced, and nothing further is owed for Amicus or Alesta beyond the milestones in the debt note. Each 1 point on the $2.8B of floating-rate loans is about $28M a year. The company targets gross leverage below 2.5 times by mid-2027. Risk: refinancing the $600M notes at about 5.5% instead of 1.25% costs about $25M a year, and more charges like Alesta and BMN 450 would slow the paydown.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $52.98 a share, 18.7% below $65.20, and $31.98 after costs, 51.0% below; the stress test gives $33.85 and $12.31 after costs. Certainty about every approval adds only $2.85 ($55.83), because 95% of the value is in products already sold: the gap is about how much they sell, for how long, and what the company spends. No single case I ran reaches the price even before costs: Voxzogo keeping its 2026 share of a growing pool of children ($1,400M from 2030) gives $61.57, the company's own peak-sales ambitions for Galafold ($1.4B) and Pombiliti ($1.2B) together $62.49, every margin 8 points higher $62.72, a 7.5% discount rate $57.79. After costs the same cases give $40.56, $41.49, $41.72 and $36.09, a cost estimate without stock compensation gives $36.42, and Voxzogo at $1,400M with both Amicus products at the company's peaks together give $71.08 before costs and $50.08 after. Before costs the price needs Voxzogo to hold about $1.66B a year from 2030, more than any published figure found ($1.3B in 2031); after costs about $3.2B, more than three times today's sales. The stress test takes a quarter off the value of the sold products and leaves the $3.6B of net debt whole, which is why it takes more than a third off the share. The products are real, most still grow, and they are spread across many diseases; the weak points are Voxzogo's two rivals, how long the old enzymes and Galafold outside the US keep their sales without patents that were found, and about $1.0B a year of research and head-office cost that the product lines do not carry. Not cheap on closer look."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Voxzogo (vosoritide), achondroplasia and hypochondroplasia",
+  "reason": "Voxzogo has the longest record and widest reach in achondroplasia (58 countries, more than 5,000 children, labelled from birth in the US) and adds hypochondroplasia from 2027 on a controlled Phase 3, with patents to 2035 and a weekly successor in a trial against it; the enzyme products, Galafold (US generics from 2037; protection elsewhere not confirmed) and Pombiliti give it legs that do not depend on Voxzogo. One clear weakness keeps it from Franchise: Voxzogo is no longer first or best by convenience, with a weekly injection approved and a pill near approval, so its sales in achondroplasia are modelled to fall about 30% by 2034 and the drug holds about $1.0B a year only with the second use; and the rest of the portfolio is old enzymes past their patents, protected only by how hard they are to copy. Solid, at the lower edge of the grade.",
+  "exclusivityThrough": "2035",
+  "threats": [
+   "Yuviwel (weekly) and infigratinib (oral, FDA decision 4 Feb 2027) take Voxzogo's children, and BMN 333 has to beat Voxzogo head to head before it can protect the franchise after 2035",
+   "The enzyme products rest on the difficulty of copying them, not on patents: a copy (one of Naglazyme was registered in Russia in December 2025) or a one-time gene therapy for MPS I, MPS IVA or MPS VI would end their long tails",
+   "Galafold faces US generics from 30 Jan 2037 (or earlier in undisclosed circumstances), has no confirmed protection outside the US, where about 60% of it is sold, now that the EU orphan exclusivity has ended (May 2026), and faces gene therapy in Fabry; the debt taken on to buy it leaves less room for error"
+  ],
+  "checked": true,
+  "_checkNote": "Second check, 18 Dec 2026: Solid kept by both checkers and the review, at its lower edge: achondroplasia sales are modelled to fall 30% by 2034 and vosoritide holds about $1.0B a year only with hypochondroplasia; Galafold's 2037 date holds for the US only."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 1047,
+  "annualBasis": "My estimate, $1,047M a year, from the cost-gap calculator on today's sales. Company basis (mostly Q3 2026 at an annual rate, the first full quarter with Amicus; no cost guidance for 2026 was given): revenue as the lines start, $4,064M (the products' run-rates, with Aldurazyme at BioMarin's 45% share and royalty revenue of about $24M a year other than the Ascendis royalty, which sits in other assets); costs $2,645M = cost of sales about $739M (18.3% of the products' $4,040M, close to the Q3 rate without the $17.5M Amicus inventory step-up) + R&D about $760M (the nine-month 2026 rate without acquired research, $566.3M x 4/3 = $755M, rounded up for the BMN 450 trial BioMarin now pays for; Q3 alone was $180.5M) + SG&A $1,146M (Q3 $333.6M less about $47M of acquisition and restructuring costs = $286.6M, x 4); amortisation of acquired rights ($99.5M a quarter) and acquired research ($287.7M, Alesta) left out. Operating profit before one-offs on this basis is $1,419M, a 35% margin, close to the company's non-GAAP margin of about 40% excluding Amicus (non-GAAP excludes stock compensation of about $214M a year, which I count). The model credits the lines with $2,500M of profit before tax at today's sales, less $88M of development spending inside the lines in the next twelve months; the gap is $993M. Followed along the model's own sales for five years it does not close: with costs flat it stays between $958M and $1,010M a year (present value $3,988M) and with costs rising 3% a year it reaches $1,230M ($4,520M); the midpoint, $4,254M, is level spending of $1,047M a year. Without stock compensation it would be $826M a year ($36.42 a share after costs); with the remaining Amicus cost savings counted (company: $220M of non-GAAP synergies by 2028, of which I assume about half is still to come, $110M off costs) it would be $933M ($34.26). Each 20% on the yearly figure moves the value after costs by about $4.20 a share. Not in the figure: milestones owed on drugs with no line (Alesta up to $215M, BMN 450 up to $405M); about $30M a year for them would give $31.38.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, the longest the README allows (the lead product's exclusivity, Voxzogo's mid-2035, is later): to 2031.9. The gap has not closed by then: in 2031 it is still about $970M a year with costs flat and about $1,230M with costs rising 3% a year, and the model charges none of it after 2031.9 while it goes on crediting the lines' profit to 2037 and beyond. That is the rule's limit, the same for every company, but it matters more here than for most, because almost all the value is in sold products with eight to ten years to run. The same yearly charge carried one more year would give $28.76 a share after costs, to Voxzogo's patent date (2035.45) $21.70, and for ten years (to 2036.9) $18.33.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. The company is profitable (operating cash flow $828M in 2025, before the acquisition debt, and $577M in the first nine months of 2026 after $66.0M of interest paid). Tested year by year at $800M a year of operating cash flow and at half that, after capital spending, the $600M notes due 15 May 2027 and $60M a year of term-loan repayments: cash stays above about $470M and about $220M (both in mid-May 2027) with the $600M revolver undrawn, and Term Loan A's balance of about $610M in April 2031 is covered. Cash schedule in the financing note of the value case.",
+  "_method": "Worked out on 2026-12-18 by the rule in README, \"Stress test and value after costs\" (cost estimates for companies with drugs on the market): the gap between operating costs, with stock compensation counted and without the one-off items the releases name and amortisation of acquired rights, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken, for five years at most. The company gives no cost guidance for 2026, so the cost base is mostly the Q3 2026 rate, the first full quarter with Amicus (research at the nine-month rate), and revenue is put on the same basis as the lines (each product at the run-rate its line starts from).",
+  "_checkNote": "Second check, 18 Dec 2026: $1,047M a year to 2031.9 on the final inputs (the calculator re-run; the cost base unchanged); the gap does not close within five years and nothing is charged after them, which the basis now says, with the value if the charge ran to mid-2035 ($21.70); milestones on drugs with no line are charged nowhere; no raise, with the cash tested year by year."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "voxzogo-hypochondroplasia",
+  "drug": "vosoritide",
+  "indication": "Hypochondroplasia in children with open growth plates",
+  "evidence": "CANOPY-HCH-3, a randomized, double-blind, placebo-controlled Phase 3 in 81 children aged 3 to 17, met its primary endpoint: growth velocity 2.33 cm a year above placebo at week 52 (p<0.0001), with standing height +2.35 cm, height Z-score +0.39 and arm span +1.03 cm, and no treatment-related serious adverse events (NEJM Evidence, September 2026). The FDA and EMA filings rest on it.",
+  "vsStandard": "No drug is approved for hypochondroplasia; growth hormone is used off label. The gain is larger than Voxzogo's own 1.57 cm a year over placebo in achondroplasia and than the rivals' gains there (Yuviwel 1.49, infigratinib 1.74), across trials. No rival has data in this use.",
+  "mechanism": "Validated: the same CNP analogue is approved in achondroplasia, another FGFR3 disorder, and has more than 10,000 patient-years of safety data there.",
+  "path": "US supplemental NDA with an FDA goal date of 30 May 2027 and a possible 2027 launch (company); EMA filing validated by 2 Nov 2026, decision about the second half of 2027 (my estimate). No advisory committee plan found.",
+  "risk": "The slipped hip growth plates seen in other growth disorders in March 2026 could bring a label statement or a request for more data; the trial is one study of 81 children with one year of controlled data.",
+  "provesIt": {
+   "event": "FDA decision on Voxzogo in hypochondroplasia",
+   "date": "2027-05-30"
+  },
+  "_checkNote": "Second check, 18 Dec 2026: grade confirmed by both checkers and the review; the confidence interval and the published hip case series (none in hypochondroplasia) now carry their sources."
+ }
+}

@@ -1,0 +1,1557 @@
+{
+ "ticker": "ALKS",
+ "name": "Alkermes plc",
+ "exchange": "Nasdaq",
+ "hq": "Dublin, Ireland",
+ "website": "https://www.alkermes.com",
+ "status": "independent",
+ "statusNote": "No takeover proposal, tender offer, merger proxy or activist filing found. Alkermes is itself the buyer in the one deal of the period: it bought Avadel Pharmaceuticals (Lumryz) for $21.00 a share in cash plus a contingent value right of up to $1.50, closing on 12 Feb 2026, after a rival bid from Lundbeck. The 2026 EDGAR filing list read on 18 Dec 2026 holds 8-Ks on the Avadel completion and credit agreement (12 Feb), the end of the Amneal authorised-generic agreement for Vivitrol (8 Jul), the loan repricing (12 Aug), a new director (16 Sep), the Lybalvi settlement with Teva (12 Nov) and trial results, and no equity offering. The former chief executive retired in February 2026.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Alkermes sells four branded drugs in the US (Vivitrol for alcohol and opioid dependence, the Aristada injections and Lybalvi for schizophrenia and bipolar I, and Lumryz, a once-nightly oxybate for narcolepsy bought with Avadel in February 2026), collects royalties on Johnson & Johnson's long-acting Invega products and Biogen's Vumerity, and is developing alixorexton, a once-daily orexin 2 receptor agonist in Phase 3 for narcolepsy type 1 and type 2 and heading into Phase 3 in idiopathic hypersomnia.",
+ "whyOnList": "Added to the value screen on request on 18 Dec 2026, in place of the first pass's quick model. At $67.91 (16 Dec 2026 close, the day the shares rose 27% on the hypersomnia Phase 2 result) the diluted market value is $12.41B and $13.14B with net debt, against 2026 revenue guided at $1.73B to $1.84B. The model values the four products and two royalty streams at $3.90B and the drugs in development at $1.23B (alixorexton $1.24B), which with cash and debt gives $24.06 a diluted share, -64.6% against the price; after the costs the drug-by-drug model leaves out ($699M a year to the end of 2031, present value $2.84B) it is $8.52. The price needs about $8.6B of combined peak sales for alixorexton on the model's odds (the record's estimate is $1.35B) and still about $5.5B with every approval certain; it assumes what the record does not count: a far larger share of the class, a buyer, uses with no line, or costs cut. The next 18 months turn on Vivitrol's first generic (from 15 Jan 2027), the narcolepsy Phase 3 results (registry primary completion May and June 2027), the Lumryz filing in idiopathic hypersomnia and the first sales of Takeda's oveporexton.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Psychiatry",
+  "Sleep medicine",
+  "Addiction"
+ ],
+ "market": {
+  "price": 67.91,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 11411.8,
+  "sharesBasicM": 168.04,
+  "sharesDilutedM": 182.76,
+  "sharesNote": "Basic: 168,043,540 ordinary shares at 30 Oct 2026 on the cover of the Q3 2026 10-Q (168,029,896 at 30 Sep 2026); no offering, at-the-market sale or buyback since (the only 2026 buyback was 995,494 shares in Q1 at $27.82); $67.91 x 168.04M = $11,412M. Diluted adds awards by the treasury-stock method at $67.91, using the latest counts found, which are those of 31 Dec 2025 in the 2025 10-K (the 2026 10-Qs give expense only, no roll-forward), so they are a year old: 16,235,370 options at a weighted average exercise price of $30.98 bring in $502.97M, which buys back 7,406,446 shares at $67.91, a net 8,828,924; 4,632,866 time-based and 1,253,431 performance restricted units are counted in full (5,886,297). Diluted = 168,043,540 + 8,828,924 + 5,886,297 = 182,758,761 (182.76M); market value on that count $12,411M. Two errors in that count partly offset: options exercised and units vested in 2026 are already in the basic count (equity plans issued 2,581,702 shares in Q1 and 1,107,850 in Q2), which overstates it, and awards granted in 2026 are missing, which understates it; the company's own weighted diluted count for Q3 2026 was 176.37M at a lower average price. At the mean analyst target of $64.74 the options net 8,466,266 and the diluted count is 182.40M. No warrants, pre-funded warrants or convertible notes; unvested Avadel awards were cashed out at closing and the contingent value right is payable in cash.",
+  "cashUSDm": 787.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 1511.75,
+  "debtNote": "Term-loan principal at 30 Sep 2026 (10-Q): $1,525M was drawn on 12 Feb 2026 in two loans, Term Loan A ($750M), due 12 Feb 2031, at Term SOFR plus 1.75% to 2.25% on a leverage grid, and Term Loan B ($775M), due 12 Aug 2031, at Term SOFR plus 2.25% after the 12 Aug 2026 repricing; after the first quarterly repayment they stood at $745.3M and $773.1M at that repricing, and after the repayment of 30 Sep 2026 at about $740.6M and $771.1M (my arithmetic from the repayment schedule: $750M less two repayments of $4.6875M, $775M less two of $1.9375M), together $1,511.75M of principal ($1,497.7M carried, net of $10.4M discount and $3.6M costs). Both were drawn on 12 Feb 2026 to pay for Avadel, so the 30 Sep 2026 balance sheet already shows the position after the acquisition. Scheduled repayments: $6.6M in the rest of 2026, $26.5M in 2027, $40.6M in 2028, $45.3M in 2029 and 2030, and $1,347.6M at maturity in 2031 (about $609M of Term Loan A on 12 Feb 2031 and about $738M of Term Loan B on 12 Aug 2031; my arithmetic). Secured on substantially all assets; covenants (maximum secured net leverage, minimum interest cover, Term Loan A only) were met at 30 Sep 2026, levels not stated. In October 2026 the company bought zero-cost interest-rate collars on $750M of the loans (caps 5.25%, floors 4.25% and 4.30%, to February 2029 and 2030). Debt is taken off at principal; the interest (about $98M a year at the Q3 2026 rate of $27.6M less about $3.1M of one-time repricing fees, against about $26M of interest income; 2026 guidance for net interest $75M to $85M) is paid out of the cash the lines earn and is not charged again in the spending estimate. Not counted as debt: the contingent value right owed to Avadel's former holders ($1.50 a share, at most $165.7M, only on FDA approval of Lumryz in idiopathic hypersomnia in adults by 31 Dec 2028; carried at $136.9M), which is charged once to the Lumryz hypersomnia line at that line's odds, and which the cost estimate does not take off the gap (see the spending block); operating leases of $73.4M; accrued sales reserves of $323.4M (working capital).",
+  "quarterlyOpexUSDm": 423.8,
+  "runwayGuidance": "Profitable before acquisition charges: 2026 adjusted EBITDA guided at $370M to $410M and GAAP net loss at $95M to $115M (guidance of 28 Jul 2026, reiterated 3 Nov 2026), the loss coming from Avadel purchase accounting (about $105M of inventory step-up, $75M to $85M of amortisation, a $25M rise in the contingent value right) and interest. Q3 2026 GAAP net income was $16.3M and adjusted EBITDA $120.1M; operating cash flow was $72.9M in the first nine months of 2026 after Avadel deal costs and acquired liabilities ($520.8M in 2025). No guidance for 2027 or later. Q3 2026 operating costs (cost of goods $94.2M, R&D $121.1M, SG&A $208.5M) were $423.8M, before $19.7M of amortisation.",
+  "ltmRevenueUSDm": 1753.6,
+  "consensusPriceTargetUSD": 64.74,
+  "analystRatingSummary": "20 analysts (S&P Global data on stockanalysis.com, read 18 Dec 2026): 12 Strong Buy, 3 Buy, 4 Hold, 1 Sell; mean target $64.74, median $64, range $43 to $95. Revenue consensus about $1.83B for 2026 and $1.92B for 2027; adjusted EPS $1.60 and $1.21. After the 16 Dec 2026 hypersomnia result: Jefferies $95 (from $90), Truist $75 (from $55), Baird $70 (from $61) (Stocktwits, 16 Dec 2026, secondary; address not recorded). The price is above the mean target."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax: Alkermes is an Irish plc (statutory rate 12.5%) whose effective rate was 17.1% in 2025 and 16.1% in 2024; the engine taxes every line at 21%, so the model is cautious on tax: each point of tax is worth about $0.39 a share, and at the 2025 rate of 17.1% the model value would be $25.57 instead of $24.06 (text only; the record keeps 21%). Tax losses at 31 Dec 2025 (Irish $210.2M, US federal $13.6M, state $43.2M, with $35.2M of state credits; a valuation allowance of $83.4M) are not valued, as in every record; nor is the tax of about $70M the 10-K says would fall due if the $965.7M of unremitted US earnings were repatriated. Not valued for lack of data: valiloxybate (a salt-free oxybate licensed by Avadel from XWPharma, in a Phase 1 pharmacokinetic study, carried at $26.3M; Alkermes owes up to $30M of development milestones, sales milestones and royalties on it), ALKS 4510 (orexin agonist for fatigue in MS and Parkinson's disease, Phase 1) and the adjunctive depression use of ALKS 7290 (Phase 2 started 9 Nov 2026); their costs are in the yearly spending. Manufacturing and royalty income outside the two modelled royalty lines (Risperdal Consta manufacturing and its 2.5% royalty, and older products; $6.9M in Q3 2026, $42.6M in nine months) is in the revenue the cost estimate starts from until 2029 and is not otherwise valued. The remaining $172.3M of buyback authority is not counted. No priority review voucher, listed stake or royalty financing found; Avadel's royalty financing with RTW does not appear on the 30 Sep 2026 balance sheet (my inference: repaid at closing; amount not found).",
+ "thesis": {
+  "bull": [
+   "Alixorexton's narcolepsy type 1 Phase 2 (Vibrance-1, 92 patients) lengthened the time patients could stay awake on the maintenance of wakefulness test by 22 to 26 minutes more than placebo at all three doses (multiplicity-adjusted p from 0.01 to below 0.0001), with no serious adverse event; Takeda's oveporexton reached 14 to 20 minutes in its Phase 3 trials and was approved on that endpoint in August 2026, so the class and the endpoint are validated in this disease. Breakthrough Therapy designation was granted in December 2025.",
+   "It is once daily (oveporexton is twice daily) and it worked in narcolepsy type 2 (both primary endpoints met at the top dose) and in idiopathic hypersomnia (the 24 mg split dose cut the sleepiness score by 5.3 points more than placebo, nominal p<0.0001), where oveporexton failed its type 2 Phase 2; three Phase 3 trials in narcolepsy finish in May to June 2027.",
+   "Lumryz, bought in February 2026, grew from about 3,500 patients at the end of 2025 to about 4,100 at the end of Q3 2026 ($89.9M in the quarter), has orphan exclusivity to May 2030 and patents to 2037 and later, and a positive Phase 3 in idiopathic hypersomnia; a launch in that use needs a supplemental filing (planned by the end of 2026, not confirmed by 18 Dec 2026) and FDA approval, and the Jazz settlement bars sales before 1 Mar 2028.",
+   "Lybalvi prescriptions grew 18% in Q3 2026 and its first generic challenger (Teva) settled for entry on 12 Nov 2039; Aristada has no generic challenge and patents running from 2030 to 2039.",
+   "The company is profitable before acquisition charges (2026 adjusted EBITDA guided at $370M to $410M), has $788M of cash, and its loans run to 2031."
+  ],
+  "bear": [
+   "On the tracker's model the products on the market and the royalties are worth about $3.9B and alixorexton about $1.2B; with $0.72B of net debt the shares are worth $24.06, and $8.52 after the $699M a year of costs the model leaves out (present value $2.84B). The price needs about $8.6B of combined alixorexton peak sales on the model's odds, against published estimates of $1.6B (Jefferies, July 2025) and $2.7B (RBC, a 2035 figure, date not found).",
+   "Alixorexton would be second in narcolepsy type 1, about two and a half years behind oveporexton (launched November 2026 at about $16,500 a month), and level with Lilly's once-daily cleminorexton, for which Lilly paid about $6.3B; Takeda's TAK-360 and Eisai's E2086 follow. Frequent urination (50% to 65%, generally persistent), insomnia (17% to 33%) and blurred vision (29% at the top dose) were common in Phase 2.",
+   "Vivitrol, the largest product ($460M to $480M guided for 2026), can meet Teva's generic from 15 Jan 2027 and Amneal's by 2028, with no authorised generic of Alkermes's own.",
+   "Lybalvi's net sales fell in Q3 2026 while prescriptions rose 18%, because discounts from list price went from about 29% in 2025 to about 42% and are guided to about 45% for 2027; Apotex and MSN are still litigating its patents, and Medicare price negotiation and the Part D redesign weigh on it from about 2030.",
+   "The type 2 Phase 2 effect was much smaller (6.7 to 9.3 minutes on the wakefulness test, and only the top dose significant on sleepiness, adjusted p=0.046), and the hypersomnia once-daily doses showed no dose order and only nominal p-values.",
+   "The Avadel purchase added $1.5B of secured debt, a contingent payment of up to $165.7M and a royalty of 3.85% (10% outside narcolepsy) to Jazz until February 2036; Lumryz faces a generic challenge filed in July 2026 and the prospect of orexin agonists slowing new oxybate starts."
+  ],
+  "keyDebate": "Is alixorexton a multi-billion-dollar drug across three sleep disorders, which the price assumes (about $8.6B of peak sales on the model's odds, about $5.5B with every approval certain), or the second or third orexin agonist in a class that the tracker's own figures put at about $3B to $4B of US sales across all brands, which supports about $1.35B for it? The marketed products and royalties, valued at about $3.9B, cover about 30% of the $13.1B the price puts on the business, before the costs the model leaves out; the rest rests on a far larger alixorexton, a buyer, uses with no line, or costs cut."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Supplemental NDA for Lumryz in idiopathic hypersomnia submitted to the FDA (planned by the end of 2026 in the 12 May 2026 release; no confirmation found by 18 Dec 2026)",
+   "assetId": "lumryz-idiopathic-hypersomnia",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Submission confirmed by the year-end or the February results, which puts an FDA decision in late 2027 or early 2028, ahead of the 1 Mar 2028 date from which Lumryz may be sold in this use and of the 31 Dec 2028 deadline of the contingent value right.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526218150/alks-ex99_1.htm"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "From 15 Jan 2027 (settlement date; launch not confirmed)",
+   "certainty": "fixed",
+   "event": "Teva may launch generic Vivitrol in the US from 15 Jan 2027 under the August 2023 settlement (or earlier in certain circumstances); management has said entry timing in 2027 is uncertain, only one generic application is approved and Alkermes will not sell an authorised generic in 2027",
+   "assetId": "vivitrol-alcohol-opioid-dependence",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "No generic launch in the first half of 2027, or a launch with limited supply, so that 2027 Vivitrol sales hold above the model's $364M (81% of the $450M base).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1520262/000095017023045176/alks-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated from the 25 Feb 2026 release)",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with the first 2027 guidance: Vivitrol under generic competition, Lybalvi's discount rate, Lumryz patients and the 2027 cost base",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "2027 revenue guidance at or above the $1.92B consensus with Vivitrol guidance that implies a slow generic uptake, and a date for the narcolepsy Phase 3 results.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068512/alks-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "About 60 days after submission (my estimate)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the Lumryz idiopathic hypersomnia supplement (acceptance and goal date)",
+   "assetId": "lumryz-idiopathic-hypersomnia",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Accepted for standard review with a goal date in late 2027 or early 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526218150/alks-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (my estimate; registry primary completion 30 Nov 2026)",
+   "certainty": "estimated",
+   "event": "Competitor read-through: Takeda's TAK-360 Phase 2 results in narcolepsy type 2 (NCT06952699) and idiopathic hypersomnia (NCT06812078), the two uses where oveporexton is not approved",
+   "assetId": "alixorexton-narcolepsy-type-2",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "TAK-360 shows a smaller effect than alixorexton's Phase 2 in type 2 and hypersomnia, or a worse side-effect profile, leaving alixorexton and cleminorexton as the leading candidates there.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06952699"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; no quarter given)",
+   "certainty": "guided",
+   "event": "Global Phase 3 of alixorexton in idiopathic hypersomnia starts; full Vibrance-3 data at a medical meeting (date not given)",
+   "assetId": "alixorexton-idiopathic-hypersomnia",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "A Phase 3 that tests the split-dose regimen with a randomised placebo arm, starts by mid-2027, and full Phase 2 data showing confidence intervals and side-effect rates by dose no worse than in narcolepsy type 1.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/alks-ex99_1.htm"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "Q3 2027 (my estimate from the registry: primary completion May and June 2027, the sponsor's estimates; the trials were still recruiting on 18 Dec 2026, and Brilliance 304 started on 13 Aug 2026; no company date)",
+   "certainty": "estimated",
+   "event": "Topline from the two Phase 3 trials of alixorexton in narcolepsy type 1 (Brilliance 302, NCT07455383, 150 patients, and Brilliance 304, NCT07540897, 150 patients; 12 weeks; primary endpoint the maintenance of wakefulness test)",
+   "assetId": "alixorexton-narcolepsy-type-1",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Both trials meet the primary endpoint at both doses with a placebo-adjusted gain of 15 minutes or more on the wakefulness test (oveporexton's Phase 3 range was 14 to 20 minutes), the sleepiness score and cataplexy improve, and blurred vision, insomnia and urinary frequency stay at or below the Phase 2 rates with few discontinuations.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07455383"
+  },
+  {
+   "date": "2027-08-15",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "Q3 2027 (my estimate from the registry: primary completion May 2027, the sponsor's estimate; the trial was still recruiting on 18 Dec 2026; no company date)",
+   "certainty": "estimated",
+   "event": "Topline from the Phase 3 trial of alixorexton in narcolepsy type 2 (Brilliance 303, NCT07502443, 176 patients, three doses against placebo, 12 weeks, primary endpoint the maintenance of wakefulness test)",
+   "assetId": "alixorexton-narcolepsy-type-2",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 58,
+   "winLooksLike": "At least two doses beat placebo on the wakefulness test after adjustment, with a gain of about 7 minutes or more (the Phase 2 gave 6.7 to 9.3), and the sleepiness score improves by about 3 points or more against placebo.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07502443"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; registry primary completion July 2027)",
+   "certainty": "guided",
+   "event": "Phase 2 results of ALKS 7290 in attention deficit hyperactivity disorder (NCT07755410, 312 patients, three regimens against placebo, 4 weeks, primary endpoint the AISRS score)",
+   "assetId": "alks-7290-adhd",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "At least one regimen beats placebo on the AISRS score by a margin comparable to approved non-stimulants, with insomnia and urinary frequency rates that would not stop adults taking it daily.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07755410"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q3 to Q4 2027 (registry primary completion 30 Sep 2027)",
+   "certainty": "estimated",
+   "event": "Competitor read-through: Lilly's cleminorexton Phase 2/3 in narcolepsy type 1 and type 2 (NCT07598708, 222 patients) completes; results would set up a filing about the same time as alixorexton's",
+   "assetId": "alixorexton-narcolepsy-type-1",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Cleminorexton's effect on the wakefulness test is smaller than alixorexton's Phase 3 effect or its side effects are worse, so alixorexton is not third in a once-daily comparison.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1847903/000119312526134656/d145970dex991.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "Late 2027 to early 2028 (my estimate: a submission at the end of 2026 and a 10-month standard review)",
+   "certainty": "estimated",
+   "event": "FDA decision on Lumryz in idiopathic hypersomnia in adults; approval by 31 Dec 2028 triggers the $1.50 a share contingent payment to Avadel's former holders (at most $165.7M)",
+   "assetId": "lumryz-idiopathic-hypersomnia",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Approval for adults with idiopathic hypersomnia with no new warning, ready for sale from 1 Mar 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526218150/alks-ex99_1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Registry primary completion December 2027",
+   "certainty": "estimated",
+   "event": "Lybalvi paediatric Phase 3 in schizophrenia and bipolar I (ENLIGHTEN-Youth, NCT05303064, 220 patients, primary endpoint the change in BMI z-score at week 12) completes; a paediatric filing could add six months of exclusivity (Teva's entry would move from 12 Nov 2039 to 12 May 2040)",
+   "assetId": "lybalvi-schizophrenia-bipolar",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Completion on time and a paediatric filing that earns paediatric exclusivity.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05303064"
+  },
+  {
+   "date": "2028-01-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Q1 2028 (my estimate; no company date)",
+   "certainty": "estimated",
+   "event": "NDA for alixorexton in narcolepsy (type 1, and type 2 if its trial is positive) submitted to the FDA; with Breakthrough Therapy designation a priority review is possible but not granted",
+   "assetId": "alixorexton-narcolepsy-type-1",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 88,
+   "winLooksLike": "Submission in Q1 2028 with both narcolepsy types and priority review, which would put a decision in late 2028 and, after DEA scheduling, a launch about the start of 2029. The model's launch date (2029.25) assumes a standard review is more likely.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526003453/alks-ex99_1.htm"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Registry primary completion January 2028",
+   "certainty": "estimated",
+   "event": "Phase 2 of ALKS 7290 as an add-on to antidepressants in major depressive disorder (NCT07901179, 180 patients; primary endpoint adverse events over 8 weeks) completes",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "Clean safety and a signal on depression scores that supports a powered efficacy trial.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07901179"
+  },
+  {
+   "date": "2028-01-01",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Sometime in 2028 (licence date, if not earlier)",
+   "certainty": "guided",
+   "event": "Amneal's licence to sell generic Vivitrol starts, at the latest (the earlier of 15 Jan 2027 or a date in 2028 under its 2019 settlement); a second generic would speed the erosion",
+   "assetId": "vivitrol-alcohol-opioid-dependence",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Amneal does not launch in 2028, or launches without taking much volume.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068925/alks-20251231.htm"
+  },
+  {
+   "date": "2028-02-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "About Feb to Mar 2028 (my inference: 30 months after the August and September 2025 suits)",
+   "certainty": "estimated",
+   "event": "The 30-month stays on the Apotex and MSN generic applications for Lybalvi end; a court ruling or settlements would set whether generic entry can come before Teva's settled date of 12 Nov 2039",
+   "assetId": "lybalvi-schizophrenia-bipolar",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Settlements with entry dates near Teva's, or a ruling upholding the patents that run to 2032 to 2041.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526456888/alks-20261106.htm"
+  },
+  {
+   "date": "2028-03-01",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "1 Mar 2028 (fixed by the Jazz settlement)",
+   "certainty": "fixed",
+   "event": "Earliest date Lumryz may be sold for idiopathic hypersomnia; Jazz's 10% royalty on sales outside narcolepsy starts",
+   "assetId": "lumryz-idiopathic-hypersomnia",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Launch on the date with the approval in hand and payer coverage similar to narcolepsy (over 90% of commercial patients).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068925/alks-20251231.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "vivitrol-alcohol-opioid-dependence",
+   "drug": "naltrexone extended-release injectable suspension",
+   "brand": "Vivitrol",
+   "codes": "Medisorb naltrexone",
+   "indication": "Alcohol dependence in patients able to abstain as outpatients, and prevention of relapse to opioid dependence after detoxification (US)",
+   "modality": "long-acting injectable (naltrexone in polymer microspheres)",
+   "target": "Opioid receptors (mu antagonist)",
+   "mechanism": "Naltrexone, an opioid receptor antagonist, released over a month from polymer microspheres injected into the muscle every four weeks; it blocks the effects of opioids and reduces drinking.",
+   "stage": "Approved",
+   "stageDetail": "Approved 13 Apr 2006 (alcohol dependence) and in 2010 for opioid dependence (Drugs@FDA). Sold and made by Alkermes in the US only, at its Wilmington, Ohio plant. Net sales $467.9M in 2025 and $364.4M in the first nine months of 2026 ($127.6M in Q3, including about $8M of one-time gross-to-net gains); 2026 guidance $460M to $480M. A label change of December 2025 updated dosing and the warning on overdose after treatment.",
+   "designations": "None current. No boxed warning; warnings on opioid overdose after stopping or missing a dose, severe injection-site reactions and precipitated withdrawal.",
+   "rights": "Owned and sold by Alkermes in the US; rights outside the US not found. The authorised-generic supply agreement with Amneal (September 2025) ended on 6 Jul 2026 without penalty.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "Sold by Alkermes's own field force in the US, no royalty owed. Cost of goods about 15% of net sales (my estimate: the company does not split cost of goods by product; 2026 cost-of-goods guidance of $320M to $340M less about $105M of Lumryz inventory step-up is about $225M, about 14% of product sales, and microsphere manufacturing is costly), selling, market access and patient support about 35% (my estimate: SG&A guidance of $890M to $930M less about $50M of one-time Avadel costs is about $860M, of which I take about $600M as selling across the four brands, about 38% of their sales, and Vivitrol, with an established addiction-treatment field force, a little below the average). 100 - 15 - 35 = 50. General and administrative cost, research and stock pay beyond that are in the spending block. As sales fall after generic entry the company would cut selling cost; the model keeps the margin, which is fair, and the spending estimate holds the cost base flat, which is cautious.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Not a growth line: the figure is the level from which generic erosion starts. 2026 guidance midpoint $470M less about $21M of one-time gross-to-net gains in the first nine months (about $9M in Q1, $4M in Q2 and $8M in Q3; management said about $27M of such gains in 2025 would not recur) = about $450M. currentAnnualSalesUSDm is the $470M guidance midpoint. Volume and price before generics: NADAC shows list-price rises of about 3% in January 2025 and 6% in January 2026; Sublocade, the monthly buprenorphine injection, grew US dispensed units 17% in Q3 2026 and takes the growth in long-acting opioid treatment. On the model's path (below) sales are $364M in 2027, $282M in 2028, $219M in 2029, $173M in 2030, $136M in 2031 and $109M in 2032, after which the engine ends the line.",
+   "currentAnnualSalesUSDm": 470,
+   "launchYear": 2006.5,
+   "yearsToPeak": 1,
+   "loeYear": 2027.04,
+   "loeBasis": "Teva may sell a generic from 15 Jan 2027 under the August 2023 settlement (2027.04), and Amneal from the earlier of that date or a date in 2028; the one Orange Book patent left expires in 2029 and a direct-purchaser antitrust suit alleges it was improperly listed (motion to dismiss granted in part and denied in part on 24 Sep 2026). Erosion: the modality is written as a long-acting injectable, so the engine applies its slower curve (81% of the $450M base in 2027, then 62%, 48%, 38%, 30% and 24%), not the small-molecule curve (42%, 20%, 10%). That rests on four facts: it is a physician-administered injection, so substitution at the pharmacy counter does not apply to much of the volume; microsphere manufacturing is hard (management called it difficult and said only one generic application is approved); the second generic comes only in 2028; and Alkermes will not sell an authorised generic in 2027. On the small-molecule curve the model value is $22.50 a share, $1.56 lower. Medicare: Vivitrol is old enough to be selected for Part B negotiation from 2028 but was not on any list found; generics make it ineligible.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed. The next event is commercial, not regulatory: whether Teva launches from 15 Jan 2027 and how fast a generic injectable takes volume; I give 35% that sales hold above the model's 2027 path.",
+   "keyTrial": "Approved on placebo-controlled trials in alcohol dependence (2006) and opioid dependence (2010); efficacy tables were not extracted for this record.",
+   "efficacy": "Not extracted for this record; the product has been sold for 20 years and its value turns on generic entry, not on new data.",
+   "safety": "Label (31 May 2026): no boxed warning; warnings on vulnerability to opioid overdose after treatment ends or a dose is missed (an opioid reversal agent is advised), severe injection-site reactions, some needing surgery, and precipitated opioid withdrawal.",
+   "evidenceGaps": "Medicaid and Medicare Part B shares of sales and discounts by channel (MD&A not read); the date and supply of Teva's launch; current list price from the company (NADAC gives $1,716 per 380 mg kit, November 2026).",
+   "nextCatalyst": "Teva's possible generic launch from 15 Jan 2027; 2027 guidance in late February 2027.",
+   "competition": "In opioid dependence: Sublocade (Indivior, now merged with Supernus; $252M of US sales in Q3 2026, up 24%), Brixadi (Braeburn), sublingual buprenorphine and its generics, methadone and oral naltrexone; in alcohol dependence, generic acamprosate, disulfiram and oral naltrexone. Generic Vivitrol from Teva (2027) and Amneal (by 2028). Only about a quarter of US adults with opioid use disorder received medication in 2022 (JAMA review).",
+   "categoryName": "Opioid and alcohol use disorder",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Sublocade (buprenorphine extended-release injection, Indivior/Supernus), Brixadi (Braeburn), sublingual buprenorphine and generics, methadone, oral naltrexone, acamprosate, disulfiram, generic Vivitrol (Teva, Amneal)",
+   "risks": [
+    "Teva launches in January 2027 with ample supply and payers move to the generic quickly",
+    "Amneal enters early in 2028 and the price falls faster than the model's curve",
+    "Medicaid funding cuts under the 2025 budget law reduce use in a Medicaid-heavy population",
+    "The antitrust suit over the 2029 patent's listing leads to damages"
+   ],
+   "sources": [
+    {
+     "name": "Alkermes 2025 Form 10-K (generic settlements, patents, risk factors)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068925/alks-20251231.htm"
+    },
+    {
+     "name": "Alkermes Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526444381/alks-ex99_1.htm"
+    },
+    {
+     "name": "Alkermes release on the Vivitrol settlement with Teva (8-K Exhibit 99.1)",
+     "date": "2023.08.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000095017023045176/alks-ex99_1.htm"
+    },
+    {
+     "name": "Alkermes 8-K Item 1.02: Amneal authorised-generic agreement terminated",
+     "date": "2026.07.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526298004/alks-20260706.htm"
+    },
+    {
+     "name": "CMS NADAC 2025 and 2026 datasets (pharmacy acquisition cost; queried 18 Dec 2026)",
+     "date": "2026.12.18",
+     "url": "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+    },
+    {
+     "name": "Indivior Q3 2026 results (Sublocade sales; 8-K Exhibit 99.1)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001625297/000119312526436953/d169609dex991.htm"
+    },
+    {
+     "name": "Alkermes Q4 2025 earnings call transcript (Motley Fool; secondary source)",
+     "date": "2026.02.25",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/02/25/alkermes-alks-q4-2025-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "aristada-schizophrenia",
+   "drug": "aripiprazole lauroxil",
+   "brand": "Aristada, Aristada Initio",
+   "codes": "ALKS 3831 (no); LinkeRx aripiprazole lauroxil",
+   "indication": "Schizophrenia in adults (long-acting injection)",
+   "modality": "long-acting injectable (aripiprazole lauroxil, a prodrug)",
+   "target": "Dopamine D2 and serotonin 5-HT1A receptors (partial agonist), 5-HT2A (antagonist)",
+   "mechanism": "A prodrug of aripiprazole formulated with Alkermes's LinkeRx technology and injected into the muscle every one, one and a half or two months; Aristada Initio (with NanoCrystal technology) and one 30 mg oral dose start treatment on day one.",
+   "stage": "Approved",
+   "stageDetail": "Aristada approved 5 Oct 2015; Aristada Initio 29 Jun 2018. Made at Wilmington, Ohio and sold by Alkermes in the US. Net sales $370.0M in 2025 and $294.4M in the first nine months of 2026 ($103.9M in Q3, including about $4M of inventory and $3M of gross-to-net gains); 2026 guidance $365M to $385M.",
+   "designations": "None. Boxed warning for increased mortality in elderly patients with dementia-related psychosis (class warning).",
+   "rights": "Owned and sold by Alkermes in the US; rights outside the US not found.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "Own field force in the US, no royalty. Cost of goods about 15% (my estimate, as for Vivitrol: a long-acting injection made at the company's Ohio plant), selling and market access about 37% (my estimate, from the same split of the SG&A guidance; a schizophrenia field force competing with Johnson & Johnson's and Otsuka's long-acting injections). 100 - 15 - 37 = 48.",
+   "peakSalesUSDm": 430,
+   "peakSalesBasis": "My estimate. Net sales grew from $346.2M (2024) to $370.0M (2025), 7%, and 2026 guidance of $375M at the midpoint is about 1% to 4% growth after one-time gains; the Q3 2026 run rate without one-time items is about $388M. The class is growing (Johnson & Johnson's Invega long-acting family about $998M in Q3 2026, up 7%; Teva's Uzedy guided to $290M to $310M for 2026, nearly double; Lundbeck's share of the Abilify long-acting franchise up 6%), but Aristada is the third aripiprazole option behind Abilify Maintena and Asimtufii. I take growth of about 3% a year from the $375M guidance to about $430M in 2030 (yearsToPeak 14.2 from the 2015.8 launch sets 2030 as the peak year), flat after that. No consensus by product was found. Patient numbers were not found (the 10-K gives schizophrenia at about 1.1% of the US population).",
+   "currentAnnualSalesUSDm": 375,
+   "launchYear": 2015.8,
+   "yearsToPeak": 14.2,
+   "loeYear": 2033.0,
+   "loeBasis": "Principal US patents expire in 2030 (seven), 2032 (two), 2033 (eight), 2035 (thirteen) and 2039 (two), and a process patent granted in September 2026 runs to 2035 (10-K and 10-Q). No generic challenge has been found, although a filer could have challenged since the new chemical entity exclusivity ended in 2020. A challenge filed in 2027 would carry a 30-month stay to about 2030, past the first group of patents; I use 2033.0, the middle of the estate, which allows for a challenge succeeding against the later formulation patents. Erosion follows the slower curve, as for Vivitrol (a complex long-acting injection given by a clinician; written as such in the modality); on the small-molecule curve the model value is $0.85 a share lower. With generics two years earlier (2031.0) the model value is $23.14, $0.92 lower. Medicare: approved in 2015, Aristada is old enough for Part B negotiation from 2028 but was not among the drugs selected on 27 Jan 2026; a negotiated price before 2033 is possible and is not modelled.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed; no regulatory event pending.",
+   "keyTrial": "Approved in 2015 on a 12-week placebo-controlled Phase 3 in acute schizophrenia; label efficacy figures were not extracted for this record.",
+   "efficacy": "Not extracted for this record (the product has been sold since 2015).",
+   "safety": "Label (28 Jan 2025): boxed warning for increased mortality in elderly patients with dementia-related psychosis; warnings on dosing errors between Aristada and Initio, neuroleptic malignant syndrome, tardive dyskinesia, metabolic changes, compulsive behaviours and orthostatic hypotension.",
+   "evidenceGaps": "No patient numbers, share of long-acting injection starts or Medicaid share found; no consensus by product.",
+   "nextCatalyst": "None dated; quarterly sales.",
+   "competition": "Invega Sustenna, Trinza and Hafyera (Johnson & Johnson; Alkermes earns royalties on some of these until May 2030), Abilify Maintena and Asimtufii (Otsuka and Lundbeck), Uzedy (Teva, risperidone under the skin, growing fastest), Rykindo and generic long-acting risperidone (Lupin, Amneal). Vraylar's Medicare negotiated price (2027) and Rexulti's (2028) bear on the oral aripiprazole-class market around it.",
+   "categoryName": "Schizophrenia: long-acting injectables",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Invega Sustenna, Trinza and Hafyera (J&J), Abilify Maintena and Asimtufii (Otsuka/Lundbeck), Uzedy (Teva), Rykindo, generic long-acting risperidone",
+   "risks": [
+    "A generic challenger appears and wins against the formulation patents before 2033",
+    "Uzedy and the two-monthly aripiprazole injection take new starts",
+    "A Medicare Part B negotiated price or the proposed most-favoured-nation model for Part B (GLOBE) cuts net price",
+    "Medicaid funding cuts"
+   ],
+   "sources": [
+    {
+     "name": "Alkermes 2025 Form 10-K (patents, competition)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068925/alks-20251231.htm"
+    },
+    {
+     "name": "Alkermes Form 10-Q for Q3 2026 (product sales, new process patent)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526444507/alks-20260930.htm"
+    },
+    {
+     "name": "Alkermes Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526444381/alks-ex99_1.htm"
+    },
+    {
+     "name": "CMS release: drugs selected for the third Medicare negotiation cycle",
+     "date": "2026.01.27",
+     "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-selection-drugs-third-cycle-medicare-drug-price-negotiation-program-including-first"
+    }
+   ]
+  },
+  {
+   "id": "lybalvi-schizophrenia-bipolar",
+   "drug": "olanzapine and samidorphan",
+   "brand": "Lybalvi",
+   "codes": "ALKS 3831",
+   "indication": "Schizophrenia and bipolar I disorder in adults (US)",
+   "modality": "small molecule (oral tablet, olanzapine with samidorphan)",
+   "target": "Dopamine and serotonin receptors (olanzapine); mu opioid receptor antagonist (samidorphan)",
+   "mechanism": "Olanzapine, an effective antipsychotic that causes weight gain, combined in one daily tablet with samidorphan, an opioid antagonist that reduces that weight gain.",
+   "stage": "Approved",
+   "stageDetail": "Approved 28 May 2021. Net sales $346.7M in 2025 and $282.2M in the first nine months of 2026; Q3 2026 $95.9M, below Q3 2025's $98.2M although total prescriptions rose 18%, because discounts from list price rose from about 29% in 2025 to about 42% in Q3 2026 (guided to about 45% for 2027). 2026 guidance $380M to $400M. A paediatric Phase 3 (ENLIGHTEN-Youth) completes about December 2027.",
+   "designations": "None. Boxed warning for increased mortality in elderly patients with dementia-related psychosis; warnings on precipitated opioid withdrawal and overdose if blockade is overcome.",
+   "rights": "Owned, made and sold by Alkermes in the US; rights outside the US not found.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "Own field force in the US, no royalty. Cost of goods about 10% (a tablet; my estimate), selling about 55% (my estimate: consumer advertising and a large psychiatry field force behind a drug whose net price is falling; on today's net sales the brand carries more promotion per dollar than the injections). 100 - 10 - 55 = 35. Checked against the company: on these margins the four products earn about $750M before general costs on about $1.6B of sales (47%), close to my top-down estimate of 48% from the guidance.",
+   "peakSalesUSDm": 470,
+   "peakSalesBasis": "Built on net price, not prescriptions. Q3 2026 net sales without the $2M inventory benefit were about $94M, about $376M a year, at a discount from list of about 42%. For 2027 the company guides about 45%: with a list-price rise of about 5% (the January 2025 and 2026 steps were 3% and 5%), net price per prescription is 1.05 x 0.55 / 0.58 = about 1.00 of the Q3 2026 level, so growth comes from volume alone. Prescriptions grew 25% a year in 2025, 21% in Q1 2026 and 18% in Q2 and Q3 2026; I assume volume growth of about 10% in 2027, 7% in 2028, 5% in 2029 and 3% in 2030, against net price falling about 1% to 2% a year from 2028 as the Part D redesign's manufacturer discount phases up (to 10% in 2029 and 20% in 2031 for Alkermes as a specified manufacturer) and discounts widen further. That gives about $400M in 2027, $430M in 2028, $455M in 2029 and $470M in 2030, flat after that (yearsToPeak 8.6 from the 2021.4 launch sets 2030; the engine path is $402M, $430M, $458M and $470M). The 2026 guidance midpoint of $390M is the current figure. List price $1,729.54 per 30 days (lybalvi.com, January 2026), about $20,750 a year; net about $12,000 at a 42% discount. No consensus by product found.",
+   "currentAnnualSalesUSDm": 390,
+   "launchYear": 2021.4,
+   "yearsToPeak": 8.6,
+   "loeYear": 2037.5,
+   "loeBasis": "Probability-weighted. Teva settled on 6 Nov 2026 for generic entry on 12 Nov 2039 (2039.87), or 12 May 2040 with paediatric exclusivity, or earlier in certain circumstances. Apotex and MSN are still litigating patents that expire from 2032 to 2041; the unchallenged patents (8,680,112 to 2030 and eleven to 2031) stop any launch before about 2031, and the 30-month stays end about February to March 2028 (my inference from the suit dates). I give 70% to an entry near Teva's date and 30% to the challengers winning against the later patents and entering about 2032.0: 0.7 x 2039.87 + 0.3 x 2032.0 = 2037.5. Teva's acceleration clause would let it follow any earlier entrant. At Teva's date the model value is $24.64 (+$0.58); at 2032.0 it is $22.18 (-$1.88); two years earlier than modelled (2035.5) it is $23.48. Medicare: samidorphan was a new chemical entity approved in May 2021, so Lybalvi could be selected for negotiation in 2028 and carry a negotiated price from about 2030, well before generic entry, given that many patients with schizophrenia are on Medicare; not modelled beyond the flat peak.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed. The paediatric study affects exclusivity (six months), not approval of the adult product.",
+   "keyTrial": "Label Study 1 (schizophrenia, 4 weeks, Lybalvi n=132 against placebo n=133) and Study 2 (weight, 24 weeks, n=266 against 272 on olanzapine alone).",
+   "efficacy": "Schizophrenia: PANSS change at week 4 against placebo -6.4 (95% CI -10.0 to -2.8). Weight: 4.2% against 6.6% body-weight gain on olanzapine alone at 24 weeks (difference -2.4 points, -3.9 to -0.9); 10% or more gain in 17.8% against 29.8%. Discontinuation 36% in both arms.",
+   "safety": "Boxed warning for increased mortality in elderly patients with dementia-related psychosis; precipitated opioid withdrawal (7 days without short-acting and 14 days without long-acting opioids before starting) and overdose risk if the blockade is overcome; the usual olanzapine class effects.",
+   "evidenceGaps": "Discounts by payer; the status of the Apotex and MSN cases after 3 Nov 2026; Medicare share of sales; whether Lybalvi will be selected for negotiation.",
+   "nextCatalyst": "2027 guidance in late February 2027; the end of the 30-month stays on the Apotex and MSN applications about February to March 2028.",
+   "competition": "Generic olanzapine and aripiprazole; Caplyta (Johnson & Johnson, $398M in Q3 2026, up 66%), Vraylar (AbbVie, $1.07B in Q3 2026; Medicare negotiated price from 2027 at about 44% below list), Rexulti (Medicare price from 2028), Cobenfy (Bristol Myers Squibb).",
+   "categoryName": "Schizophrenia and bipolar I: oral antipsychotics",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Generic olanzapine, Caplyta (J&J), Vraylar (AbbVie), Rexulti (Otsuka/Lundbeck), Cobenfy (BMS), generic aripiprazole",
+   "risks": [
+    "Discounts widen beyond 45% as access is bought with rebates and the Part D redesign phases in",
+    "Apotex or MSN wins and enters about 2032",
+    "Selection for Medicare negotiation with a price from about 2030",
+    "The proposed most-favoured-nation model for Part D (GUARD) cuts net price"
+   ],
+   "sources": [
+    {
+     "name": "Alkermes 8-K: settlement with Teva on Lybalvi (Item 1.01)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526456888/alks-20261106.htm"
+    },
+    {
+     "name": "Alkermes Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526444381/alks-ex99_1.htm"
+    },
+    {
+     "name": "Alkermes 2025 Form 10-K (patents, Part D redesign, Medicare negotiation)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068925/alks-20251231.htm"
+    },
+    {
+     "name": "Lybalvi savings and list price page (lybalvi.com; read 18 Dec 2026)",
+     "date": "2026.12.18",
+     "url": "https://lybalvi.com/copay"
+    },
+    {
+     "name": "Finsee: Alkermes Q3 2026 earnings summary (secondary source)",
+     "date": "2026.11.03",
+     "url": "https://finsee.ai/earnings/alks/2026/q3/en/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05303064 (ENLIGHTEN-Youth)",
+     "date": "2026.11.20",
+     "url": "https://clinicaltrials.gov/study/NCT05303064"
+    }
+   ]
+  },
+  {
+   "id": "lumryz-narcolepsy",
+   "drug": "sodium oxybate extended-release oral suspension",
+   "brand": "Lumryz",
+   "codes": "FT218",
+   "indication": "Cataplexy or excessive daytime sleepiness in narcolepsy, adults and children aged 7 and over (US)",
+   "modality": "small molecule (sodium oxybate, oral extended-release suspension)",
+   "target": "GABA-B receptor (oxybate)",
+   "mechanism": "Sodium oxybate, the sodium salt of gamma-hydroxybutyrate, in a once-at-bedtime extended-release form (MicroPump technology); the older oxybates (Xyrem, Xywav) are taken twice a night.",
+   "stage": "Approved",
+   "stageDetail": "Approved 1 May 2023 (adults) and 16 Oct 2024 (children 7 and over); acquired with Avadel on 12 Feb 2026. About 4,100 patients on therapy at the end of Q3 2026 (about 3,500 at the end of 2025); net sales booked by Alkermes $226.0M from 12 Feb to 30 Sep 2026 ($89.9M in Q3; the second quarter's $96.6M included about $7M of inventory benefit, Q2 release); Avadel booked about $33M from 1 Jan to 11 Feb 2026 and about $279M in 2025. 2026 guidance $315M to $335M for 12 Feb to 31 Dec. Distributed under a REMS; made by contract manufacturers.",
+   "designations": "Orphan drug exclusivity for adults to 1 May 2030 and for children to 16 Oct 2031. Boxed warning for central nervous system depression and abuse and misuse.",
+   "rights": "Owned by Alkermes through Avadel and sold in the US; non-exclusive worldwide licence under Jazz's patents from the October 2025 settlement, with royalties to Jazz of 3.85% of narcolepsy net sales and 10% of sales in other uses (from 1 Mar 2028) until 18 Feb 2036 (secondary press reports possible reductions to 3.75% and 9.5%, not seen in a filing). Rights outside the US not found.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "Sold by the former Avadel sleep field force within Alkermes. Cost of goods about 7% (my estimate for a contract-made oral suspension; not disclosed), the Jazz royalty 3.85%, and selling, REMS, specialty-pharmacy and patient-support cost about 34% (my estimate; Avadel spent most of its revenue on selling before the deal, but the brand now shares costs within a larger company). 100 - 7 - 4 - 34 = 55. The Jazz royalty ends in February 2036, after the modelled exclusivity date, so the margin does not step up.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Built from patients. Revenue per patient on therapy: $89.9M x 4 / about 4,000 average patients in Q3 2026 = about $90,000 a year, about half the 2023 launch list price of about $177,000 (secondary), against about $110,000 for Xywav ($482.8M x 4 / 17,550 patients) and $115,000 for Wakix. Patients grew by about 300 a quarter in 2025 and about 200 a quarter in 2026. I assume about 600 more in 2027 and 400 in 2028, then none: Jazz has said orexin agonists may delay new oxybate starts, Takeda's oveporexton launched in November 2026 in narcolepsy type 1, alixorexton is modelled from 2029, and multisource Xyrem generics compete on price. The patient trend alone points to about 4,700 patients at about $92,000 = $430M from 2028. The record uses $400M, held flat to generic entry, because the orexin class as a whole, not only alixorexton, draws on Lumryz's patients: the record's own lines put about 27,000 US narcolepsy patients on an orexin agonist by the late 2030s (18,700 with type 1 and 8,350 with type 2), a third of all treated patients, so on the same proportion about 1,500 of Lumryz's patients are in that pool, not the 400 that alixorexton's own share gives; oxybate users are the severe type 1 patients the class is aimed at. Against that, oveporexton's label reports insomnia in 55% to 60% of patients, so some may keep an oxybate at night. A path of about $415M in 2028 falling 5% to 8% a year is worth the same as $370M held flat, and $400M is halfway between that and the patient trend, so no patient is counted twice. Range $300M to $500M. The engine path is $375M in 2027, $397M in 2028 and $400M from 2029; the 2026 figure is Q3 x 4 = $360M (current). No consensus by product found.",
+   "currentAnnualSalesUSDm": 360,
+   "launchYear": 2023.4,
+   "yearsToPeak": 5,
+   "loeYear": 2034.0,
+   "loeBasis": "Probability-weighted. Orphan exclusivity bars a generic for adults until 1 May 2030; the principal patents run from mid-2037 to early 2042 (new formulation and titration patents to 2037). Granules filed a paragraph IV application, and Avadel sued on 30 Jul 2026, so a 30-month stay runs to about January 2029. I give 40% to Granules winning or settling for entry about 2030.5, soon after orphan exclusivity ends, and 60% to an entry about 2036.5, about a year before the 2037 patents (my assumption of a typical settlement): 0.4 x 2030.5 + 0.6 x 2036.5 = 2034.1, used as 2034.0. Small-molecule erosion. At 2037.5 (both lines) the model value is $25.94 (+$1.88); at 2030.5 it is $21.58 (-$2.48); two years earlier than modelled (2032.0, with the hypersomnia line) it is $22.70. Medicare: a negotiated price from about 2032 is possible in law, but Lumryz is approved only in an orphan use and the 2025 budget law widened the orphan exclusion; not modelled.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed in narcolepsy. The new use (idiopathic hypersomnia) is its own line.",
+   "keyTrial": "REST-ON (label): randomised, placebo-controlled Phase 3 in adults with narcolepsy at 6 g, 7.5 g and 9 g once nightly, 13 weeks.",
+   "efficacy": "Label: wakefulness test change against placebo 5.0 minutes (95% CI 2.9 to 7.1) at 6 g week 3, 6.2 (3.8 to 8.6) at 7.5 g week 8 and 6.1 (3.5 to 8.8) at 9 g week 13, all p<0.001; clinical global improvement 40% against 6%, 64% against 22% and 73% against 32%; weekly cataplexy attacks fewer by 4.8, 6.3 and 6.7.",
+   "safety": "Boxed warning for central nervous system depression and abuse and misuse; no hazardous activity for six hours after dosing; depression and suicidality, confusion, parasomnias and high sodium content in the warnings.",
+   "evidenceGaps": "Patients by narcolepsy type, current list price, discounts, persistence; the manufacturing arrangements; the amount paid to retire Avadel's royalty financing.",
+   "nextCatalyst": "Quarterly patient numbers; the Granules case (30-month stay to about January 2029).",
+   "competition": "Xywav (Jazz, low-sodium oxybate twice nightly; $482.8M in Q3 2026, about 11,375 narcolepsy patients), Xyrem and multisource high-sodium oxybate generics, Wakix (Harmony, about 9,350 patients), Sunosi (Axsome), modafinil, stimulants; Orzeyful (oveporexton, Takeda, narcolepsy type 1 since November 2026) and the orexin agonists behind it, including Alkermes's own alixorexton.",
+   "categoryName": "Narcolepsy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Xywav and Xyrem (Jazz), high-sodium oxybate generics, Wakix (Harmony), Sunosi (Axsome), Orzeyful (oveporexton, Takeda), alixorexton (Alkermes, Phase 3), cleminorexton (Lilly, Phase 2/3)",
+   "risks": [
+    "Orexin agonists take new patients from oxybates faster than assumed",
+    "Granules wins the patent case and launches soon after May 2030",
+    "Xyrem generics pull down the price of all oxybates",
+    "A sodium-related safety concern favours the low-sodium Xywav"
+   ],
+   "sources": [
+    {
+     "name": "Alkermes Form 10-Q for Q3 2026 (Avadel acquisition, Lumryz sales, Granules suit)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526444507/alks-20260930.htm"
+    },
+    {
+     "name": "Avadel Form 10-Q for Q3 2025 (Jazz settlement terms, orphan exclusivity, patents)",
+     "date": "2025.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1012477/000101247725000031/avdl-20250930.htm"
+    },
+    {
+     "name": "Avadel 8-K: global settlement with Jazz",
+     "date": "2025.10.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1012477/000110465925101382/tm2529228d1_8k.htm"
+    },
+    {
+     "name": "Avadel Q3 2025 results release (Lumryz patients and sales)",
+     "date": "2025.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1012477/000110465925106273/tm2530173d1_ex99-1.htm"
+    },
+    {
+     "name": "Jazz Q3 2026 results release (Xywav sales and patients)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001232524/000123252426000056/a3q26earningsrelease.htm"
+    },
+    {
+     "name": "Managed Healthcare Executive: Lumryz launch price",
+     "date": "2023.05.02",
+     "url": "https://www.managedhealthcareexecutive.com/avadel-says-new-narcolepsy-med-will-be-priced-competitively"
+    },
+    {
+     "name": "Lumryz label via openFDA (effective 8 Sep 2026)",
+     "date": "2026.12.18",
+     "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:\"LUMRYZ\""
+    }
+   ]
+  },
+  {
+   "id": "lumryz-idiopathic-hypersomnia",
+   "drug": "sodium oxybate extended-release oral suspension",
+   "brand": "Lumryz",
+   "codes": "FT218",
+   "indication": "Idiopathic hypersomnia in adults",
+   "modality": "small molecule (sodium oxybate, oral extended-release suspension)",
+   "target": "GABA-B receptor (oxybate)",
+   "mechanism": "The same once-nightly oxybate; Xywav, a twice-nightly oxybate, is the only drug approved in this disease.",
+   "stage": "Phase 3",
+   "stageDetail": "REVITALYZ (NCT06525077), a Phase 3 randomised-withdrawal trial run by Avadel, met its primary endpoint and both key secondary endpoints on 12 May 2026. A supplemental NDA was planned by the end of 2026; no confirmation of submission was found by 18 Dec 2026, so the stage stays at Phase 3. Under the Jazz settlement Lumryz may not be sold for this use before 1 Mar 2028.",
+   "designations": "None found for this use.",
+   "rights": "As for narcolepsy, with a 10% royalty to Jazz on sales outside narcolepsy from 1 Mar 2028 to 18 Feb 2036 (and 80% on any such sales before March 2028 above $2.25M a quarter). Alkermes owes Avadel's former holders $1.50 a share (at most $165.7M) if the FDA approves this use in adults by 31 Dec 2028.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "The narcolepsy margin of 55% with the Jazz royalty at 10% instead of 3.85%: 55 - 6 = about 49; the same field force sells both, so I round to 50. The contingent payment is in the remaining cost, not the margin.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate. US idiopathic hypersomnia: about 26,600 to 30,600 adults diagnosed in a year in claims data (Sleep Advances, January 2026, Jazz-funded) and about 40,000 treated by the company's count; Xywav, approved in this use since 2021, had about 6,175 patients at the end of Q3 2026. Lumryz would arrive in March 2028 with once-nightly dosing but a high sodium load (Xywav's selling point is low sodium), and orexin agonists (alixorexton, TAK-360, cleminorexton) are expected in this disease from about 2030. I assume about 1,600 patients by 2033 at about $92,000 (the narcolepsy rate) = about $150M; peak in 2033 (yearsToPeak 5). The overlap with the alixorexton hypersomnia line is small: that line counts 1,800 patients from an orexin class of about 6,000, most of whom would not otherwise take an oxybate. No published estimate found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.17,
+   "yearsToPeak": 5,
+   "loeYear": 2034.0,
+   "loeBasis": "The same product and the same date as the narcolepsy line (2034.0, probability-weighted between generic entry about 2030.5 and about 2036.5). Orphan exclusivity for this use was not found.",
+   "remainingDevCostUSDm": 146,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%; the tracker's rule after a positive pivotal readout with no safety signal is 85% to 92%. Up: the primary endpoint (sleepiness score) and both key secondaries were met at p<0.0001 in a randomised-withdrawal design, the same design on which Xywav was approved in this disease; the drug is already approved and its safety known; no new safety signal. Down, to the bottom of the range: the effect sizes, confidence intervals, numbers by arm and discontinuations have not been published; the submission has not been confirmed; and it is a supplement from a company that has just taken the product over. Approval 85%; the next step (submission and acceptance) 92%. Peers at the same point: Rezolute's ersodetug and Ionis's ulefnersen at 85% after positive pivotal data.",
+   "keyTrial": "REVITALYZ (NCT06525077): adults with idiopathic hypersomnia, 10-week open-label titration from 4.5 g up to 9 g once nightly, 2 weeks at a stable dose, then a 2-week double-blind randomised withdrawal to drug or placebo (104 randomised; 157 enrolled); primary endpoint the change in the Epworth sleepiness score; primary completion 25 Mar 2026.",
+   "efficacy": "Primary endpoint met (p<0.0001), as were patient-reported worsening on withdrawal (p<0.0001) and the idiopathic hypersomnia severity scale (p<0.0001) (release of 12 May 2026). Effect sizes were not disclosed.",
+   "safety": "Adverse events in 10% or more: nausea, headache, anxiety, dizziness and vomiting; no new safety signals (release). Serious events and discontinuations not given.",
+   "evidenceGaps": "Effect sizes, confidence intervals, numbers by arm and discontinuations; confirmation of the submission; whether the FDA treats the 2-week withdrawal as sufficient.",
+   "nextCatalyst": "Confirmation of the supplemental filing (planned by end of 2026); an FDA decision about late 2027 to early 2028 (my estimate); sale allowed from 1 Mar 2028.",
+   "competition": "Xywav (Jazz) is the only approved drug; Wakix's high-dose formulation is in Phase 3 in this disease (data 2027, decision 2028); orexin agonists (alixorexton, TAK-360, cleminorexton) are in development.",
+   "categoryName": "Idiopathic hypersomnia",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Xywav (Jazz), pitolisant HD (Harmony, Phase 3), alixorexton (Alkermes, Phase 2 done), TAK-360 (Takeda, Phase 2), cleminorexton (Lilly)",
+   "risks": [
+    "The supplement slips past the point where approval by 31 Dec 2028 is likely, or the FDA asks for more data",
+    "Xywav's low sodium keeps prescribers away from a high-sodium product",
+    "Orexin agonists arrive in this disease about 2030"
+   ],
+   "sources": [
+    {
+     "name": "REVITALYZ topline release (8-K Exhibit 99.1)",
+     "date": "2026.05.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526218150/alks-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06525077 (REVITALYZ)",
+     "date": "2026.05.11",
+     "url": "https://clinicaltrials.gov/study/NCT06525077"
+    },
+    {
+     "name": "Alkermes increased offer for Avadel, Business Wire copy (contingent value right terms; secondary source)",
+     "date": "2025.11.19",
+     "url": "https://finviz.com/news/233542/"
+    },
+    {
+     "name": "Alkermes 8-K: amended Avadel offer",
+     "date": "2025.11.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312525286909/d858713d8k.htm"
+    },
+    {
+     "name": "Sleep Advances: diagnosed idiopathic hypersomnia in US claims, 2019 to 2023 (doi 10.1093/sleepadvances/zpag011)",
+     "date": "2026.01.22",
+     "url": "https://doi.org/10.1093/sleepadvances/zpag011"
+    },
+    {
+     "name": "Jazz Q3 2026 results release (Xywav patients in idiopathic hypersomnia)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001232524/000123252426000056/a3q26earningsrelease.htm"
+    }
+   ]
+  },
+  {
+   "id": "invega-long-acting-royalties",
+   "drug": "paliperidone palmitate (Johnson & Johnson's long-acting Invega products)",
+   "brand": "Xeplion, Invega Trinza/Trevicta, Invega Hafyera/Byannli (royalty)",
+   "codes": "NanoCrystal licence",
+   "indication": "Schizophrenia (sold by Janssen worldwide; Alkermes earns a know-how royalty)",
+   "modality": "small molecule (paliperidone palmitate long-acting injections; royalty)",
+   "target": "Dopamine D2 and serotonin 5-HT2A receptors",
+   "mechanism": "Long-acting paliperidone injections made with Alkermes's NanoCrystal technology, given every one, three or six months; Janssen makes and sells them and pays Alkermes a royalty.",
+   "stage": "Approved",
+   "stageDetail": "Royalty revenue $71.9M in the first nine months of 2026 ($18.0M in Q1, when the yearly tiers reset, $27.5M in Q2 and $26.4M in Q3, against $30.2M in Q3 2025). The US Invega Sustenna royalty ended on 20 Aug 2024; Trinza's ends by May 2030 at the latest and Hafyera's in May 2030 under the 2023 arbitration award; outside the US the royalty runs 15 years from first sale in each country. Management said the 2026 guidance for manufacturing and royalty revenue ($210M to $240M) reflects royalty expirations in the second half of 2026.",
+   "designations": "Not applicable.",
+   "rights": "Janssen holds the licence and sells worldwide; no milestones remain. Patent royalties ended in August 2024; the know-how royalty is 3.5% of yearly worldwide net sales up to $250M, 5.5% from $250M to $500M and 7.5% above, resetting each calendar year.",
+   "econType": "royalty",
+   "netMarginPct": 6.5,
+   "econNote": "Royalty with no cost to Alkermes. The tiers give an effective rate of about 6.5% on a royalty-bearing base of about $1.5B (250 x 3.5% + 250 x 5.5% + 1,000 x 7.5% = $97.5M, 6.5%), which matches the 2026 royalty of about $98M (nine months $71.9M plus a Q4 like Q3). The end-market figures in this line are that notional base, not reported sales: Johnson & Johnson does not report the royalty-bearing products separately.",
+   "peakSalesUSDm": 1250,
+   "peakSalesBasis": "Not a growth line. Current: a royalty-bearing base of about $1.5B, giving about $97.5M of royalty in 2026. From 2027 the base falls to about $1.25B (royalty about $81M, -17%), my estimate of the effect of the expirations management named for the second half of 2026 and of the 12% fall from Q3 2025 to Q3 2026; the guidance of $210M to $240M for all manufacturing and royalty revenue, after $201.9M in nine months, would imply a much steeper fall in Q4 2026, which consensus revenue ($1.83B for 2026) does not, so I take the middle course. Held to the end of the royalty.",
+   "currentAnnualSalesUSDm": 1500,
+   "launchYear": 2009.6,
+   "yearsToPeak": 1,
+   "loeYear": 2029.6,
+   "loeBasis": "The royalties end by May 2030 (2030.4) under the arbitration award. The engine erodes sales after the end date along the small-molecule curve instead of stopping them, so I set the date at 2029.6, which spreads the same total: from 2029 the engine pays 1.40 years of royalty in all (0.76 in 2029, 0.32 in 2030 and a tail of 0.32), against 1.42 years under the contract (all of 2029 and five months of 2030). Janssen's own patents run longer (Trinza 2036, Hafyera 2041) but sit outside the licence.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed by Janssen; contractual royalty with a known end.",
+   "keyTrial": "Not applicable (royalty on marketed products).",
+   "efficacy": "Not applicable.",
+   "safety": "Not applicable.",
+   "evidenceGaps": "Royalty by country and the dates of the ex-US expirations; the reason the 2026 guidance implies a Q4 well below Q3.",
+   "nextCatalyst": "Quarterly royalty revenue; the end of the royalties by May 2030.",
+   "competition": "Sales depend on Janssen's long-acting paliperidone franchise (about $998M in Q3 2026 for Sustenna, Xeplion, Trinza and Trevicta together, up 7%), which competes with Aristada, the aripiprazole injections and Uzedy.",
+   "categoryName": "Royalties: long-acting paliperidone",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Not applicable (royalty stream)",
+   "risks": [
+    "Royalties fall faster than assumed in 2027 as more countries pass 15 years from first sale",
+    "Janssen moves patients to products outside the licence"
+   ],
+   "sources": [
+    {
+     "name": "Alkermes 2025 Form 10-K (Note 16, collaborations: royalty tiers and end dates)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068925/alks-20251231.htm"
+    },
+    {
+     "name": "Alkermes Form 10-Q for Q3 2026 (royalty revenue by product)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526444507/alks-20260930.htm"
+    },
+    {
+     "name": "Alkermes Q4 2025 earnings call transcript (Motley Fool; secondary source)",
+     "date": "2026.02.25",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/02/25/alkermes-alks-q4-2025-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "vumerity-royalty",
+   "drug": "diroximel fumarate",
+   "brand": "Vumerity (royalty)",
+   "codes": "ALKS 8700",
+   "indication": "Relapsing multiple sclerosis (sold by Biogen worldwide; Alkermes earns a royalty)",
+   "modality": "small molecule (oral; royalty)",
+   "target": "Nrf2 pathway (fumarate)",
+   "mechanism": "An oral fumarate, converted to monomethyl fumarate like dimethyl fumarate (Tecfidera), designed to cause fewer gastrointestinal side effects.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the US in October 2019 and in the EU and other markets. Royalty revenue $87.4M in the first nine months of 2026 ($29.5M in Q3); 2025 manufacturing and royalty revenue was $130.5M, including manufacturing income that ended in August 2025.",
+   "designations": "Not applicable.",
+   "rights": "Biogen holds the exclusive worldwide licence and pays Alkermes 15% of worldwide net sales (raised when Biogen took over manufacturing), to the later of the last patent or a set period after first sale. Possible milestones on two other products are not quantified. Biogen may end the licence on 180 days' notice.",
+   "econType": "royalty",
+   "netMarginPct": 15,
+   "econNote": "15% royalty with no cost to Alkermes.",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "Not a growth line. Biogen reported Vumerity sales of $192.0M in Q3 2026, 11% below Q3 2025 (US -12%), which it put down to US formulary changes, and $567.5M for nine months, about flat; Q3 at an annual rate is about $770M, and the quarter's royalty of $29.5M is 15.4% of those sales, so the 15% rate holds. With generic dimethyl fumarate and newer treatments in the class I assume a decline to about $650M by 2030 (royalty about $97.5M), flat to the 2033 patents. Engine path: $740M, $710M, $680M, $650M.",
+   "currentAnnualSalesUSDm": 770,
+   "launchYear": 2019.8,
+   "yearsToPeak": 10.2,
+   "loeYear": 2033.0,
+   "loeBasis": "Three US patents (8,669,281; 9,090,558; 10,080,733) expire in 2033 (month not given); I use 2033.0. The royalty runs to the later of the last patent or a set period after first sale, which is not disclosed, and ex-US terms were not found. Small-molecule erosion after that date. Two years earlier: $23.55 a share (-$0.51).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Marketed by Biogen; contractual royalty.",
+   "keyTrial": "Not applicable (royalty on a marketed product).",
+   "efficacy": "Not applicable.",
+   "safety": "Not applicable.",
+   "evidenceGaps": "The set period after first sale; ex-US patents.",
+   "nextCatalyst": "Quarterly royalty revenue.",
+   "competition": "Generic dimethyl fumarate (Tecfidera generics since 2020), other oral and injected MS treatments.",
+   "categoryName": "Royalties: multiple sclerosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Not applicable (royalty stream)",
+   "risks": [
+    "Biogen ends the licence on 180 days' notice or moves patients to other products",
+    "Generic challenge to the 2033 patents"
+   ],
+   "sources": [
+    {
+     "name": "Alkermes 2025 Form 10-K (Note 16, Biogen licence; patents)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068925/alks-20251231.htm"
+    },
+    {
+     "name": "Alkermes Form 10-Q for Q3 2026 (Vumerity royalty revenue)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526444507/alks-20260930.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    }
+   ]
+  },
+  {
+   "id": "alixorexton-narcolepsy-type-1",
+   "drug": "alixorexton",
+   "brand": "none yet",
+   "codes": "ALKS 2680",
+   "indication": "Excessive daytime sleepiness and cataplexy in narcolepsy type 1 (adults)",
+   "modality": "small molecule (oral)",
+   "target": "Orexin 2 receptor (OX2R)",
+   "mechanism": "An oral, once-daily, selective agonist of the orexin 2 receptor. Narcolepsy type 1 is caused by loss of the brain cells that make orexin, the signal that keeps people awake; the drug stands in for it. Takeda's oveporexton, a twice-daily agonist of the same receptor, was approved in this disease in August 2026.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials are running: Brilliance 302 (NCT07455383, 150 patients, started 6 Apr 2026, primary completion May 2027) and Brilliance 304 (NCT07540897, 150 patients, started 13 Aug 2026, primary completion June 2027), each two doses against placebo for 12 weeks (the completion dates are the sponsor's estimates; both trials were still recruiting on 18 Dec 2026); a Phase 2/3 extension (NCT06767683, 786 patients across the three disorders, up to 248 weeks) runs to 2030. The company has not given a date for results or for a filing; the doses chosen are not disclosed. An end-of-Phase 2 meeting with the FDA was planned before Phase 3 (January 2026 presentation).",
+   "designations": "FDA Breakthrough Therapy designation in narcolepsy type 1 (December 2025); EU orphan designation in narcolepsy (June 2026).",
+   "rights": "Wholly owned and developed in house; no partner or out-licence found. Phase 3 sites are in the US, Europe, Japan, Korea, Taiwan, Australia and Canada; no plan for selling outside the US has been stated.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "US sales (about 87% of the total) by the sleep field force that sells Lumryz: cost of goods about 4% for a small-molecule tablet, selling, patient services, scheduled-drug distribution and medical affairs about 29% (my estimates), no royalty found = about 67%. Outside the US (about 13%) about 15%, either a partner's royalty or low prices through a small own presence. 0.87 x 67 + 0.13 x 15 = 60. Comparisons in the tracker: Harmony's Wakix 60%, Harmony's BP-205 42% (with a mid-teens royalty), Lumryz 55% here (with a royalty and higher service costs).",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "My estimate, built from patients. US diagnosed narcolepsy type 1: claims give 15.5 per 100,000 insured people (Sleep Advances, April 2026, Takeda-funded), about 12.4 after the 20% correction for miscoding, about 42,000 people; Takeda's investor presentation (September 2025) gives 95,000 to 120,000 people with the disease in the US, about half diagnosed and three-quarters of those treated, so 48,000 to 60,000 diagnosed and 36,000 to 45,000 treated. The company's count of about 100,000 diagnosed covers both types and is not used to scale type 1. I take the claims count of about 42,000 diagnosed and, as the company counts 80% treated, about 34,000 treated. Share on an orexin agonist at maturity, late 2030s: 55% (oveporexton lengthened wakefulness by 14 to 20 minutes and cut cataplexy by about 80% in Phase 3; against that, insomnia and urinary frequency in a majority, a scheduled drug and patients settled on oxybates and stimulants) = about 18,700. Alixorexton's share of those: 27%, as the second to market about two and a half years after oveporexton, at about the same time as Lilly's once-daily cleminorexton, and ahead of Takeda's TAK-360 and Eisai's E2086; once-daily dosing and a larger Phase 2 effect argue for more, a late start and the same side effects for less. 27% and not 30%: Takeda's own build keeps the largest part of the class for the first drug (a 'preference share' of 30% to 50% or more), and 25% of a count about a tenth larger by the mid-2030s (Takeda sees room for the diagnosis rate to rise by 10% to 20% and the treatment rate by 5% to 10%) is the same number of patients as 27% of today's = about 5,050 patients. Net price: oveporexton lists at about $16,500 a month, about $198,000 a year; branded sleep drugs realise about half to three-quarters of list per patient (Lumryz about $90,000 against about $177,000 at launch, Xywav about $110,000 against about $142,000), so I take about $120,000 a patient-year for alixorexton = about $606M. Outside the US, where prices are much lower and no plan is stated, I add 15% = about $700M. Peak about 2036 (yearsToPeak 7). Range: about $350M (45% on the class, a 20% share, $100,000) to about $1,300M (Takeda's 45,000 treated, 60% on the class, a 35% share). Cross-check: Takeda puts oveporexton alone at $2B to $3B or more worldwide in this disease, not weighted by odds. Published: Jefferies $1.6B for all three uses with 90% odds in type 1 (July 2025, secondary); RBC $2.7B for 2035 (date not found, search summary only); analysts cite $2B to $5B for oveporexton (pharmaphorum, secondary). Mine is lower because Takeda is first in this disease, Lilly arrives with a once-daily drug at the same time, and the side effects are shared by the class. The tracker's Harmony record assumes the whole class reaches about 40,000 US patients at about $80,000 (about $3.2B); my three lines imply a US class of about 33,000 patients (18,700, 8,350 and 6,000) at about $120,000 (about $4.0B). The price difference comes from reading oveporexton's list: Harmony's record takes $16,500 a bottle of 60 tablets as about $100,000 a year, while at two tablets a day a bottle lasts a month.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.25,
+   "yearsToPeak": 7,
+   "loeYear": 2041.0,
+   "loeBasis": "The 10-K says US patent protection extends to 2041; whether that is composition of matter is not stated and no extension was found. New chemical entity exclusivity would run five years from approval (about 2033). Medicare: as a small molecule it could carry a negotiated price from about nine years after approval, about 2038, before 2041, unless the orphan exclusion applies (US orphan designation in hypersomnia; a US designation in narcolepsy was not found); the share of patients on Medicare is likely modest in a disease of younger adults (my inference). With exclusivity two years shorter on all three lines the model value is $22.73 (-$1.33). Timeline to launch: results about Q3 2027 (registry completion May and June 2027), submission about February 2028; with an eight-month priority review and about three months for DEA scheduling (oveporexton took about three months from approval to launch) a launch about January 2029; with a twelve-month standard review about May 2029. Priority review is not granted and, now that a drug of the class is approved in this disease, is the less likely case (my judgment, about one in three); the model uses 2029.25. None of these steps is guided or agreed with the FDA as far as the fact files show.",
+   "remainingDevCostUSDm": 130,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60% (rnpv-daily-prompt). Up: a 92-patient randomised Phase 2 met its primary endpoint at all three doses with large effects (wakefulness test +22 to +26 minutes against placebo, adjusted p from 0.01 to below 0.0001; sleepiness score -6.4 to -8.7 points), patients reached normal wakefulness, no serious adverse events and one discontinuation in 69 treated; the mechanism and the endpoint are validated in this disease by oveporexton's two positive Phase 3 trials and its approval; two Phase 3 trials of 150 patients each give ample power at even half the Phase 2 effect; Breakthrough designation. Down: the Phase 3 doses are not disclosed; blurred vision in 29% at 8 mg, insomnia in up to a third and persistent urinary frequency in half or more; the long-term safety database is still accumulating; a scheduled drug needs DEA action. I put the Phase 3 results at 90% and approval at 80%. That is above the rule's Phase 3 base of about 60% and above the tracker's lines still before a Phase 3 result on a validated mechanism (Viking's VK2735 injection, Immunovant's IMVT-1402 in myasthenia gravis and Harmony's pitolisant HD, each at 75%), because the same mechanism is approved in the same disease on the same endpoint and the Phase 2 gain was larger than the gain on oveporexton's label (13.8 to 20.1 minutes); it is below the 85% to 92% the rule keeps for a pivotal trial that has read out positive, which lines with positive Phase 3 results hold (Pharvaris's deucrictibant 82%, Viridian's elegrobart 80%, Cytokinetics's aficamten in the non-obstructive form 80%). The next catalyst is the topline of the two Phase 3 trials, about Q3 2027.",
+   "keyTrial": "Vibrance-1 (NCT06358950): randomised, double-blind, placebo-controlled Phase 2, 92 adults with narcolepsy type 1, 4 mg (n=23), 6 mg (n=22) or 8 mg (n=24) once daily or placebo (n=23) for 6 weeks; primary endpoint the maintenance of wakefulness test at week 6. Phase 3: Brilliance 302 and 304 (above), primary endpoint the wakefulness test at week 12, secondary the sleepiness score, weekly cataplexy and others.",
+   "efficacy": "Wakefulness test change against placebo +22.2 (95% CI 17.2 to 27.2), +24.1 (19.0 to 29.1) and +26.0 (21.0 to 31.0) minutes at 4, 6 and 8 mg (placebo -0.6; baselines about 3 minutes); sleepiness score -6.4, -8.7 and -8.3 against placebo (placebo -3.1; baselines about 18.5). Weekly cataplexy rate ratio against placebo 0.49 (p=0.169), 0.31 (p=0.01) and 0.64 (p=0.452). The sleepiness improvement held to week 13 in the extension (59 patients).",
+   "safety": "Adverse events (placebo, 4, 6, 8 mg): any 48%, 87%, 91%, 88%; frequent urination 4%, 65%, 50%, 50% (generally persistent); insomnia 0%, 17%, 32%, 33% (mostly resolved within a week); excess salivation 0%, 22%, 23%, 29%; blurred vision 4%, 9%, 5%, 29% (mostly mild, resolved within three days); urinary urgency 4%, 9%, 18%, 17%; severe 0%, 4%, 0%, 8%; serious none; one discontinuation for adverse events at 8 mg. The company reported no clinically meaningful change in heart rate, blood pressure, liver tests or eye examinations, without numbers.",
+   "evidenceGaps": "Phase 3 doses; dated results; heart-rate, blood-pressure and liver figures; the composition-of-matter patent; whether the FDA has agreed the package; any head-to-head comparison with oveporexton.",
+   "nextCatalyst": "Topline of Brilliance 302 and 304, about Q3 2027 (registry completion May and June 2027; not guided).",
+   "competition": "Orzeyful (oveporexton, Takeda): approved for narcolepsy type 1 on 5 Aug 2026, Schedule IV, launched about 12 Nov 2026 through one specialty pharmacy at $16,500 a month, twice daily; on its US label (DailyMed) the wakefulness test improved by 13.8, 17.2 and 20.1 minutes more than placebo in the Phase 3 trials and the sleepiness score by 8.0 to 9.8 points more; insomnia in 55% and 60% of patients against 1% on placebo, urinary frequency in 53% and 58% against 5%, and 2.6% stopping for side effects against 1.3%; no boxed warning and no restricted programme; also approved in China and Japan and filed in the EU. Cleminorexton (Lilly, bought with Centessa for about $6.3B plus up to $1.5B of contingent payments): once daily, Phase 2a type 1 wakefulness test gain of more than 20 minutes, Phase 2/3 completing 30 Sep 2027. TAK-360 (Takeda, Phase 2 in type 1 to November 2027), E2086 (Eisai, Phase 2 to February 2027), BP-205 (Harmony, Phase 1). Today's treatments: oxybates (Xywav, Xyrem, Lumryz), Wakix, Sunosi, modafinil and stimulants; AXS-12 (Axsome) is filed for cataplexy.",
+   "categoryName": "Narcolepsy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Orzeyful (oveporexton, Takeda), cleminorexton (Lilly), TAK-360 (Takeda), E2086 (Eisai), BP-205 (Harmony), Xywav and Xyrem (Jazz), Lumryz (Alkermes), Wakix (Harmony), Sunosi (Axsome), AXS-12 (Axsome, filed)",
+   "risks": [
+    "Visual disturbance, insomnia or urinary frequency at the Phase 3 doses limit use or the label",
+    "Oveporexton's two-and-a-half-year lead and Lilly's once-daily drug leave a smaller share",
+    "A class safety finding (heart rate, blood pressure or liver) emerges with longer use",
+    "Payers price the class off oveporexton's discounts and restrict use to patients who fail oxybates"
+   ],
+   "sources": [
+    {
+     "name": "Vibrance-1 World Sleep 2025 slides (8-K Exhibit 99.3)",
+     "date": "2025.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000095017025113379/alks-ex99_3.htm"
+    },
+    {
+     "name": "Breakthrough Therapy designation release (8-K Exhibit 99.1)",
+     "date": "2026.01.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526003453/alks-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07455383 (Brilliance 302)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07455383"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07540897 (Brilliance 304)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07540897"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06767683 (long-term extension)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06767683"
+    },
+    {
+     "name": "NEJM: oveporexton Phase 3 in narcolepsy type 1 (doi 10.1056/NEJMoa2601598)",
+     "date": "2026.09.09",
+     "url": "https://doi.org/10.1056/NEJMoa2601598"
+    },
+    {
+     "name": "pharmaphorum: oveporexton US launch and price",
+     "date": "2026.11.13",
+     "url": "https://pharmaphorum.com/news/rapid-dea-review-clears-way-takedas-narcolepsy-launch"
+    },
+    {
+     "name": "AJMC: FDA approves the first orexin agonist for narcolepsy type 1",
+     "date": "2026.08.21",
+     "url": "https://www.ajmc.com/view/fda-approves-first-orexin-agonist-narcolepsy-type-1"
+    },
+    {
+     "name": "Sleep Advances: narcolepsy prevalence in US claims (doi 10.1093/sleepadvances/zpag043)",
+     "date": "2026.04.17",
+     "url": "https://doi.org/10.1093/sleepadvances/zpag043"
+    },
+    {
+     "name": "Centessa 8-K Exhibit 99.1: acquisition by Lilly (cleminorexton; contingent value right)",
+     "date": "2026.03.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1847903/000119312526134656/d145970dex991.htm"
+    },
+    {
+     "name": "TipRanks/The Fly: Jefferies alixorexton peak-sales estimate (secondary source)",
+     "date": "2025.07.21",
+     "url": "https://www.tipranks.com/news/the-fly/alkermes-price-target-raised-to-54-from-50-at-jefferies-thefly"
+    },
+    {
+     "name": "Takeda investor presentation at World Sleep 2025 (6-K Exhibit 99.1)",
+     "date": "2025.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001395064/000139506425000130/ir_presentation.htm"
+    },
+    {
+     "name": "DailyMed, Orzeyful (oveporexton) prescribing information",
+     "date": "2026.12.18",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=136fdf62-c925-4b1f-b625-efb71b4bff16"
+    }
+   ]
+  },
+  {
+   "id": "alixorexton-narcolepsy-type-2",
+   "drug": "alixorexton",
+   "brand": "none yet",
+   "codes": "ALKS 2680",
+   "indication": "Excessive daytime sleepiness in narcolepsy type 2 (adults)",
+   "modality": "small molecule (oral)",
+   "target": "Orexin 2 receptor (OX2R)",
+   "mechanism": "The same once-daily orexin 2 agonist. In narcolepsy type 2 orexin is not missing, so the drug has to work above normal orexin levels, which is why the effect is smaller and why a less potent agonist (oveporexton) failed here.",
+   "stage": "Phase 3",
+   "stageDetail": "One Phase 3 trial: Brilliance 303 (NCT07502443, 176 patients, three doses against placebo for 12 weeks, started 22 Apr 2026, primary completion May 2027, the sponsor's estimate; still recruiting on 18 Dec 2026). No company date for results or filing. Type 2 would most likely be filed with type 1, or as a supplement soon after.",
+   "designations": "EU orphan designation in narcolepsy (June 2026). No US designation found for this use.",
+   "rights": "Wholly owned, as for type 1.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "The same 60% as the type 1 line, where the build-up is given; the same field force sells both uses.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate, built from patients and not carrying over the type 1 result. US diagnosed narcolepsy type 2: the company's 100,000 diagnosed less the 42,000 with type 1 = about 58,000; at 80% treated about 46,400 (the two types must add up to the company's total once type 1 is counted at 42,000) (claims would give more, about 139,000 diagnosed after the miscoding correction, but type 2 codes are less reliable; I use the lower count). Share on an orexin agonist at maturity: 18%, a third of the type 1 rate, because the Phase 2 effect was a third to a half of type 1's (wakefulness +6.7 to +9.3 minutes, sleepiness -2.1 to -3.6 points against placebo) and many of these patients are managed on stimulants or modafinil = about 8,350. Alixorexton's share: 35%: oveporexton failed here, so the rivals are cleminorexton (positive in type 2 in Phase 2a), TAK-360 (Phase 2 results due) and E2086 = about 2,920 patients. At $120,000 a patient-year (as for type 1) about $351M, plus 15% outside the US (where the EU orphan designation covers narcolepsy) = about $400M. Peak about 2036 (yearsToPeak 7). Range about $150M (10% on the class, a 25% share, $110,000) to about $800M (25%, 40%, $150,000).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 7,
+   "loeYear": 2041.0,
+   "loeBasis": "Same molecule and patent estate as type 1 (2041). Launch a quarter after type 1 (2029.5): the trial completes in May 2027 like the type 1 trials, and if positive it would probably be filed with them, but a single trial with a modest effect could need more review time or a later supplement.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 58,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60% (rnpv-daily-prompt). The type 1 result does not carry this use. Up: the 93-patient Phase 2 met its primary endpoint on the wakefulness test at 14 and 18 mg after adjustment (+6.7 minutes each, adjusted p=0.0485 and 0.0466; 10 mg +9.3 minutes, p=0.0023 but outside the testing order) and on the sleepiness score at 18 mg (-3.6, adjusted p=0.0464); fatigue scores improved (nominal); cleminorexton was also positive in type 2. Down: the effects are a third to a half of type 1's and the p-values barely clear 0.05 with 22 to 24 patients an arm; there was no dose response on the wakefulness test; oveporexton failed its type 2 Phase 2 (wakefulness -0.24 and +2.40 minutes), so the class has a negative result here; and there is one Phase 3 trial of 176 patients across three doses, about 44 an arm. My power estimate: the Phase 2 wakefulness effect of 6.7 minutes with a standard deviation of about 10 (from its confidence interval) is an effect size of about 0.68, which with 44 an arm gives about 89% power for one dose, falling to about 65% if the true effect is a quarter smaller, as Phase 2 effects often are. Results positive 58%, approval 50% (a single trial with a modest effect may need the type 1 trials as support, which the FDA may or may not accept). Peers at the same stage with a weaker Phase 2: Genmab's Rina-S in endometrial cancer at 50% and Axsome's solriamfetol in ADHD at 38%. The next catalyst is the Brilliance 303 topline, about Q3 2027.",
+   "keyTrial": "Vibrance-2 (NCT06555783): randomised, double-blind, placebo-controlled Phase 2, 93 adults with narcolepsy type 2, 10 mg (n=23), 14 mg (n=22) or 18 mg (n=24) once daily or placebo (n=24) for 8 weeks; two primary endpoints, the wakefulness test and the sleepiness score. Phase 3: Brilliance 303 (above).",
+   "efficacy": "Sleepiness score change against placebo -2.1 (95% CI -5.3 to 1.1, adjusted p=0.19), -3.2 (-6.3 to -0.1, adjusted p=0.077) and -3.6 (-6.7 to -0.5, adjusted p=0.046) at 10, 14 and 18 mg. Wakefulness test +9.3 (3.3 to 15.2), +6.7 (0.9 to 12.6, adjusted p=0.049) and +6.7 (0.9 to 12.4, adjusted p=0.047) minutes; week-8 means about 16, 14 and 14 minutes from baselines of about 5.5. 97% completed 8 weeks and about 90% of those entering the extension completed it.",
+   "safety": "No serious adverse events; mostly mild to moderate; most common frequent urination, insomnia, urinary urgency, dizziness and headache; no dose response in common events; no liver, kidney, vital-sign, heart-rhythm or eye signal. Rates by dose and discontinuations were not disclosed.",
+   "evidenceGaps": "Rates of side effects by dose; discontinuations; the Phase 3 doses; whether the FDA will accept one trial.",
+   "nextCatalyst": "Topline of Brilliance 303, about Q3 2027 (registry completion May 2027; not guided).",
+   "competition": "No orexin agonist is approved in type 2: oveporexton missed its Phase 2 here; cleminorexton (Lilly) was positive in Phase 2a (wakefulness more than 10 minutes, p=0.0193) and is in a Phase 2/3 to September 2027; TAK-360 (Takeda) has a Phase 2 in type 2 with results due. Today: Wakix, Sunosi, modafinil, stimulants and oxybates.",
+   "categoryName": "Narcolepsy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "cleminorexton (Lilly), TAK-360 (Takeda), oveporexton (Takeda, failed in type 2), Wakix (Harmony), Sunosi (Axsome), Xywav (Jazz), modafinil",
+   "risks": [
+    "The Phase 3 misses, as oveporexton's Phase 2 did",
+    "The FDA wants a second trial",
+    "A modest benefit with frequent urination and insomnia limits use",
+    "Cleminorexton or TAK-360 shows a larger effect"
+   ],
+   "sources": [
+    {
+     "name": "Vibrance-2 topline release (8-K Exhibit 99.1)",
+     "date": "2025.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312525276161/alks-ex99_1.htm"
+    },
+    {
+     "name": "Vibrance-2 topline slides (8-K Exhibit 99.2)",
+     "date": "2025.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312525276161/alks-ex99_2.htm"
+    },
+    {
+     "name": "City AM copy of the Vibrance-2 SLEEP 2026 release (secondary source)",
+     "date": "2026.06.17",
+     "url": "https://www.cityam.com/?p=2434699"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07502443 (Brilliance 303)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07502443"
+    },
+    {
+     "name": "J Clin Sleep Med: oveporexton Phase 2 in narcolepsy type 2 (doi 10.1007/s44470-026-00242-0)",
+     "date": "2026.12.03",
+     "url": "https://doi.org/10.1007/s44470-026-00242-0"
+    },
+    {
+     "name": "Sleep Review: Centessa ORX750 Phase 2a results (secondary source)",
+     "date": "2025.12.11",
+     "url": "https://sleepreviewmag.com/sleep-treatments/pharmaceuticals/emerging-compounds/centessas-orexin-agonist-orx750-shows-efficacy-narcolepsy-ih-trials/"
+    }
+   ]
+  },
+  {
+   "id": "alixorexton-idiopathic-hypersomnia",
+   "drug": "alixorexton",
+   "brand": "none yet",
+   "codes": "ALKS 2680",
+   "indication": "Excessive daytime sleepiness in idiopathic hypersomnia (adults)",
+   "modality": "small molecule (oral)",
+   "target": "Orexin 2 receptor (OX2R)",
+   "mechanism": "The same orexin 2 agonist, tested once daily and as a split dose (twice a day, 24 mg in all).",
+   "stage": "Phase 2",
+   "stageDetail": "Vibrance-3 (NCT06843590, 141 patients, 8 weeks) reported on 16 Dec 2026. A global Phase 3 is to start in 2027 (no design, dose or date given); until it starts the stage stays Phase 2, as the rules require. Full data at a future medical meeting.",
+   "designations": "FDA orphan drug designation in idiopathic hypersomnia (June 2026).",
+   "rights": "Wholly owned, as for narcolepsy.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "The same 60% as the narcolepsy lines; the same field force, which would also sell Lumryz in this disease.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate. US treated idiopathic hypersomnia: about 26,600 to 30,600 adults diagnosed in a year in claims (Sleep Advances, January 2026) and about 40,000 treated by the company's count; I take about 30,000. Share on an orexin agonist at maturity: 20% (a Phase 2 effect between the two narcolepsy types; Xywav holds about 6,175 patients and stimulants and modafinil the rest) = about 6,000. Alixorexton's share: 30%, against TAK-360 (Phase 2 results due) and cleminorexton (Lilly pays $5 a share to Centessa's former holders on approval in this disease, which shows it intends to pursue it) = about 1,800 patients at $120,000 = about $216M, plus 15% outside the US = about $250M. Peak about 2036.5 (yearsToPeak 6). If only a twice-daily regimen works, uptake could be lower. Overlap with Lumryz in this disease is discussed on the Lumryz line. On the company's count of 40,000 treated the peak would be about $330M ($24.30 a share); the record keeps 30,000 because the claims study counts 26,600 to 30,600 adults with a diagnosis in a year and the 40,000 is from a call transcript.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041.0,
+   "loeBasis": "Same patent estate (2041). Orphan designation in this disease could give seven years of US exclusivity for this use from about 2030, to about 2037, inside the patent. Timeline: Phase 3 start about mid-2027 (guided for 2027), about 150 to 200 patients enrolled over about 15 months (Vibrance-3 took about 16 months for 141), primary completion about the end of 2028, results early 2029, supplement about mid-2029 and a 10-month review to about the second quarter of 2030; launch 2030.5 (my estimates, none guided).",
+   "remainingDevCostUSDm": 110,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 42,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 about 25% (rnpv-daily-prompt). The type 1 result does not carry this use. The rules raise a positive Phase 2 about halfway toward the Phase 3 base (to about 42%) and a mixed or partly positive one by 5 to 10 points. This result is between the two: the 24 mg split dose was clearly positive on the primary sleepiness score (-5.3 against placebo, nominal p<0.0001), the severity scale (-8.5, p=0.0002) and the wakefulness test (+14.7 minutes, p<0.0001), with about two-thirds reaching normal ranges; but the once-daily doses showed no dose order (-2.5, -4.1 and -2.1 at 10, 14 and 18 mg, only 14 mg nominally significant), no p-value was adjusted for multiplicity, the split-dose arm (n=29) was compared with a pooled placebo from two parts randomised differently (1:1:1:1 and 1:4), and the Phase 3 design and regimen are not known. I raise the base by 10 points to 35% for approval and put the Phase 3 result at 42%. Peers at Phase 2 with a positive but not clean signal: AbCellera's ABCL635 and Achieve's cytisinicline in vaping at 35%, MapLight's ML-007C at 30%. The next decisive event is the Phase 3 topline, about early 2029; the Phase 3 start in 2027 comes first.",
+   "keyTrial": "Vibrance-3 (NCT06843590): randomised, double-blind, placebo-controlled dose-finding Phase 2, 141 adults with idiopathic hypersomnia, 8 weeks. Part A: placebo or 10, 14 or 18 mg once daily (1:1:1:1); Part B: placebo or 24 mg a day split into two doses (1:4). Pooled placebo n=36; 10 mg n=23; 14 mg n=26; 18 mg n=27; split dose n=29. Primary endpoint the sleepiness score at week 8; the severity scale secondary; the wakefulness test exploratory.",
+   "efficacy": "Against placebo (placebo -3.0 from a baseline of about 17): sleepiness score -2.5 (p=0.063), -4.1 (p=0.001), -2.1 (p=0.093) and -5.3 (p<0.0001) at 10, 14, 18 mg and the split dose; severity scale -2.9, -6.3, -3.4 and -8.5 (p=0.0002); wakefulness test +8.3, +8.1, +5.5 and +14.7 minutes (split dose 25.6 against 10.6 minutes at week 8). All p-values nominal; no confidence intervals given.",
+   "safety": "No serious adverse events; no liver, kidney or vital-sign signals; no treatment-related clinically meaningful eye changes. Most common (10% or more): frequent urination, insomnia, urinary urgency, dizziness, headache and nausea (rates not given). About 95% completed the double-blind period and more than 80% entered the extension.",
+   "evidenceGaps": "Confidence intervals, side-effect rates by dose and discontinuations by arm; the Phase 3 design, regimen and start date; how the split dose compares with placebo randomised in the same part.",
+   "nextCatalyst": "Phase 3 start and full Vibrance-3 data in 2027; Phase 3 topline about early 2029 (my estimate).",
+   "competition": "Xywav (Jazz) is the only approved drug (about 6,175 patients); Lumryz (Alkermes) from March 2028 if approved; pitolisant high-dose (Harmony) in Phase 3; TAK-360 (Takeda) Phase 2 results due; cleminorexton (Lilly) showed a significant wakefulness effect in Phase 2a. Comparisons across trials are not head-to-head.",
+   "categoryName": "Idiopathic hypersomnia",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Xywav (Jazz), Lumryz (Alkermes), pitolisant HD (Harmony), TAK-360 (Takeda), cleminorexton (Lilly)",
+   "risks": [
+    "Only the twice-daily split dose works, which weakens the once-daily advantage",
+    "The Phase 3 does not repeat the split-dose result against a concurrent placebo",
+    "Rivals reach this disease first"
+   ],
+   "sources": [
+    {
+     "name": "Vibrance-3 topline release (8-K Exhibit 99.1)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/alks-ex99_1.htm"
+    },
+    {
+     "name": "Vibrance-3 release, Business Wire copy on Finviz (secondary source)",
+     "date": "2026.12.16",
+     "url": "https://finviz.com/news/434087/"
+    },
+    {
+     "name": "Psychiatric Times: Vibrance-3 results (secondary source)",
+     "date": "2026.12.16",
+     "url": "https://www.psychiatrictimes.com/view/positive-topline-results-from-phase-2-study-of-alixorexton-in-patients-with-idiopathic-hypersomnia"
+    },
+    {
+     "name": "Orphan designations release (8-K Exhibit 99.1)",
+     "date": "2026.06.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526270280/alks-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06843590 (Vibrance-3)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06843590"
+    }
+   ]
+  },
+  {
+   "id": "alks-7290-adhd",
+   "drug": "ALKS 7290",
+   "brand": "none yet",
+   "codes": "ALKS 7290",
+   "indication": "Attention deficit hyperactivity disorder in adults",
+   "modality": "small molecule (oral; my inference)",
+   "target": "Orexin 2 receptor (OX2R)",
+   "mechanism": "A second oral orexin 2 agonist, tested for attention and arousal in ADHD and as an add-on in depression; no orexin agonist has been tested in ADHD before.",
+   "stage": "Phase 2",
+   "stageDetail": "A 50-patient Phase 1b in adults with ADHD reported on 21 Sep 2026 (not powered, no p-values). A 312-patient Phase 2 (NCT07755410; three regimens against placebo for 4 weeks) started 10 Aug 2026, primary completion July 2027; the company expects data in 2027. A 180-patient Phase 2 as an add-on to antidepressants in major depressive disorder started 9 Nov 2026 (safety primary endpoint; carried in the spending, not as a line).",
+   "designations": "None found.",
+   "rights": "Wholly owned (internal programme); patents not found.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Wholly owned; an adult ADHD launch needs a broad prescriber reach (psychiatry and primary care), which Alkermes's psychiatry field force covers only in part. The tracker uses 45% for Acadia's remlifanserin, 40% for its ACP-211 in depression and 50% for Supernus's Qelbree in ADHD; I use 45%.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate, low confidence. The company counts about 15.5 million US adults and 6.5 million children with a current ADHD diagnosis. Non-stimulants are the comparison: Supernus's Qelbree runs at about $363M a year and the tracker puts its peak at $600M. A novel non-stimulant for adults launched about 2032, with insomnia and urinary frequency seen in the Phase 1b, might reach about 150,000 patient-years at about $3,500 net = about $500M (US only; no plan outside the US). Not counted: children (not in the trial) and depression.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.0,
+   "yearsToPeak": 6,
+   "loeYear": 2043.0,
+   "loeBasis": "No patent date found; 2043 is my assumption for a new molecule first given to people about 2025 (about 20 years from a filing about 2023). Timeline: Phase 2 data late 2027, Phase 3 in 2028 to 2030, filing about 2030.5, approval and scheduling about 2031.5, launch 2032.0 (my estimates).",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 about 25% (rnpv-daily-prompt); the tracker's psychiatry records use 10% to 13% for Phase 2 drugs. Up: an open-label signal in the Phase 1b (median AISRS falls of 14 and 19 points at 20 and 50 mg from a baseline of about 39) with no serious adverse events, and an adequately sized Phase 2 already running. Down: the Phase 1b was not powered, had 10 placebo patients whose change was not given, and was inpatient for 14 days; no orexin agonist has shown benefit in ADHD; insomnia and urinary frequency in a disease where long daily use is needed; ADHD trials have large placebo responses. Phase 2 positive 30%, approval 12% (0.30 x 0.40, Phase 3 success and approval after a positive Phase 2 in psychiatry about 40%). Peers: Acadia's remlifanserin in Lewy body dementia psychosis at 12% and Harmony's BP-205 at 15% from Phase 1.",
+   "keyTrial": "Phase 1b in adult ADHD: 50 patients, 14 days as inpatients after a 2-week washout, split dose 20 mg a day (n=20), 50 mg a day (n=20) or placebo (n=10). Phase 2 (NCT07755410): 312 patients, three regimens (once daily and split) against placebo for 4 weeks, primary endpoint the AISRS score at week 4.",
+   "efficacy": "Phase 1b: median AISRS reduction 14.0 (20 mg) and 19.0 (50 mg) points at day 14; clinical severity median reduction 1.0 and 2.0. Placebo change not given; not powered and no p-values.",
+   "safety": "Phase 1 and 1b (88 healthy volunteers and 50 patients): no serious adverse events; events in 10% or more included insomnia, frequent urination, dizziness, a change in sustained attention, urinary urgency and constipation; no meaningful liver, kidney, vital-sign or heart-rhythm findings; no discontinuations on drug; maximum tolerated dose not reached.",
+   "evidenceGaps": "Placebo response in the Phase 1b; any controlled efficacy data; patents; dose for Phase 3; whether it would be a scheduled drug.",
+   "nextCatalyst": "Phase 2 results in 2027 (registry completion July 2027).",
+   "competition": "Stimulants (generic and branded), non-stimulants including Qelbree (Supernus) and atomoxetine; Axsome's solriamfetol is in Phase 3 in ADHD.",
+   "categoryName": "Attention deficit hyperactivity disorder",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Qelbree (viloxazine, Supernus), atomoxetine (generic), stimulants, solriamfetol (Axsome, Phase 3 in ADHD)",
+   "risks": [
+    "The Phase 2 does not separate from placebo",
+    "Insomnia and urinary frequency make daily use in ADHD hard",
+    "Phase 3 and a long safety study cost more than estimated"
+   ],
+   "sources": [
+    {
+     "name": "ALKS 7290 Phase 1b ADHD release (8-K Exhibit 99.1)",
+     "date": "2026.09.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526396065/alks-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07755410 (ALKS 7290 Phase 2 in ADHD)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07755410"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07901179 (ALKS 7290 Phase 2 in depression)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07901179"
+    },
+    {
+     "name": "Alkermes pipeline page (last updated October 2026)",
+     "date": "2026.10.31",
+     "url": "https://www.alkermes.com/pipeline"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Alkermes Form 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526444507/alks-20260930.htm"
+  },
+  {
+   "name": "Alkermes 2025 Form 10-K",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068925/alks-20251231.htm"
+  },
+  {
+   "name": "Alkermes Q3 2026 results release and reiterated 2026 guidance (8-K Exhibit 99.1)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526444381/alks-ex99_1.htm"
+  },
+  {
+   "name": "Alkermes Q2 2026 results release with 2026 guidance (8-K Exhibit 99.1)",
+   "date": "2026.07.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526318844/alks-ex99_1.htm"
+  },
+  {
+   "name": "Alkermes Q1 2026 results release with guidance reconciliation (8-K Exhibit 99.1)",
+   "date": "2026.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526205008/alks-ex99_1.htm"
+  },
+  {
+   "name": "Alkermes Q4 and full-year 2025 results with 2026 guidance (8-K Exhibit 99.1)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068512/alks-ex99_1.htm"
+  },
+  {
+   "name": "Alkermes Form 10-Q for Q1 2026",
+   "date": "2026.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526206534/alks-20260331.htm"
+  },
+  {
+   "name": "Alkermes Form 10-Q for Q2 2026",
+   "date": "2026.07.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526319022/alks-20260630.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for Alkermes (CIK 1520262)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001520262.json"
+  },
+  {
+   "name": "SEC EDGAR submissions index for Alkermes (filing list, read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001520262.json"
+  },
+  {
+   "name": "Alkermes 8-K: completion of the Avadel acquisition and credit agreement",
+   "date": "2026.02.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526047682/d43532d8k.htm"
+  },
+  {
+   "name": "Alkermes 8-K: amended Avadel offer and bridge facility",
+   "date": "2025.11.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312525286909/d858713d8k.htm"
+  },
+  {
+   "name": "Alkermes investor presentation on the Avadel agreement (8-K Exhibit 99.2)",
+   "date": "2025.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312525245852/d946576dex992.htm"
+  },
+  {
+   "name": "Alkermes increased offer for Avadel, Business Wire copy (contingent value right terms; secondary source)",
+   "date": "2025.11.19",
+   "url": "https://finviz.com/news/233542/"
+  },
+  {
+   "name": "Alkermes 8-K Item 1.02: Amneal authorised-generic agreement for Vivitrol terminated",
+   "date": "2026.07.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526298004/alks-20260706.htm"
+  },
+  {
+   "name": "Alkermes 8-K: Lybalvi settlement with Teva",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526456888/alks-20261106.htm"
+  },
+  {
+   "name": "Alkermes release on the Vivitrol settlement with Teva (8-K Exhibit 99.1)",
+   "date": "2023.08.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000095017023045176/alks-ex99_1.htm"
+  },
+  {
+   "name": "Avadel 8-K: global settlement with Jazz",
+   "date": "2025.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1012477/000110465925101382/tm2529228d1_8k.htm"
+  },
+  {
+   "name": "Avadel Form 10-Q for Q3 2025 (Jazz royalty, RTW financing, valiloxybate licence, Lumryz exclusivity)",
+   "date": "2025.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1012477/000101247725000031/avdl-20250930.htm"
+  },
+  {
+   "name": "Avadel Q3 2025 results release",
+   "date": "2025.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1012477/000110465925106273/tm2530173d1_ex99-1.htm"
+  },
+  {
+   "name": "Avadel release: valiloxybate licence from XWPharma",
+   "date": "2025.09.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1012477/000110465925087076/tm2525099d1_ex99-1.htm"
+  },
+  {
+   "name": "January 2026 investor presentation (8-K Exhibit 99.1)",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526009813/alks-ex99_1.htm"
+  },
+  {
+   "name": "Breakthrough Therapy designation release (8-K Exhibit 99.1)",
+   "date": "2026.01.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526003453/alks-ex99_1.htm"
+  },
+  {
+   "name": "REVITALYZ topline release (8-K Exhibit 99.1)",
+   "date": "2026.05.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526218150/alks-ex99_1.htm"
+  },
+  {
+   "name": "Orphan designations release (8-K Exhibit 99.1)",
+   "date": "2026.06.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526270280/alks-ex99_1.htm"
+  },
+  {
+   "name": "ALKS 7290 Phase 1b ADHD release (8-K Exhibit 99.1)",
+   "date": "2026.09.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526396065/alks-ex99_1.htm"
+  },
+  {
+   "name": "Vibrance-3 topline release (8-K Exhibit 99.1)",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/alks-ex99_1.htm"
+  },
+  {
+   "name": "Vibrance-1 World Sleep 2025 slides (8-K Exhibit 99.3)",
+   "date": "2025.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000095017025113379/alks-ex99_3.htm"
+  },
+  {
+   "name": "Vibrance-2 topline release (8-K Exhibit 99.1)",
+   "date": "2025.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312525276161/alks-ex99_1.htm"
+  },
+  {
+   "name": "Vibrance-2 topline slides (8-K Exhibit 99.2)",
+   "date": "2025.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312525276161/alks-ex99_2.htm"
+  },
+  {
+   "name": "City AM copy of the Vibrance-2 SLEEP 2026 release (secondary source)",
+   "date": "2026.06.17",
+   "url": "https://www.cityam.com/?p=2434699"
+  },
+  {
+   "name": "Vibrance-3 release, Business Wire copy on Finviz (secondary source)",
+   "date": "2026.12.16",
+   "url": "https://finviz.com/news/434087/"
+  },
+  {
+   "name": "Alkermes pipeline page (last updated October 2026)",
+   "date": "2026.10.31",
+   "url": "https://www.alkermes.com/pipeline"
+  },
+  {
+   "name": "FDA labels via openFDA (Vivitrol, Aristada, Lybalvi, Lumryz; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:\"LUMRYZ\""
+  },
+  {
+   "name": "Drugs@FDA via openFDA (approval and supplement dates; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:NDA214755"
+  },
+  {
+   "name": "CMS release: drugs selected for the third Medicare negotiation cycle",
+   "date": "2026.01.27",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-selection-drugs-third-cycle-medicare-drug-price-negotiation-program-including-first"
+  },
+  {
+   "name": "AJMC: CMS sets negotiated prices for 13 more Medicare drugs for 2028",
+   "date": "2026.11.24",
+   "url": "https://www.ajmc.com/view/cms-sets-negotiated-prices-for-13-more-medicare-drugs-for-2028"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07455383 (Brilliance 302)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07455383"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07502443 (Brilliance 303)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07502443"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07540897 (Brilliance 304)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07540897"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06767683 (alixorexton long-term extension)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06767683"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06843590 (Vibrance-3)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06843590"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06525077 (REVITALYZ)",
+   "date": "2026.05.11",
+   "url": "https://clinicaltrials.gov/study/NCT06525077"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07755410 (ALKS 7290 Phase 2 in ADHD)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07755410"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07901179 (ALKS 7290 Phase 2 in depression)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07901179"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05303064 (ENLIGHTEN-Youth)",
+   "date": "2026.11.20",
+   "url": "https://clinicaltrials.gov/study/NCT05303064"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06952699 (TAK-360 Phase 2 in narcolepsy type 2)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06952699"
+  },
+  {
+   "name": "NEJM: oveporexton Phase 3 in narcolepsy type 1 (doi 10.1056/NEJMoa2601598)",
+   "date": "2026.09.09",
+   "url": "https://doi.org/10.1056/NEJMoa2601598"
+  },
+  {
+   "name": "J Clin Sleep Med: oveporexton Phase 2 in narcolepsy type 2 (doi 10.1007/s44470-026-00242-0)",
+   "date": "2026.12.03",
+   "url": "https://doi.org/10.1007/s44470-026-00242-0"
+  },
+  {
+   "name": "J Clin Med: review of orexin agonists (doi 10.3390/jcm15218642)",
+   "date": "2026.11.06",
+   "url": "https://doi.org/10.3390/jcm15218642"
+  },
+  {
+   "name": "AJMC: FDA approves the first orexin agonist for narcolepsy type 1",
+   "date": "2026.08.21",
+   "url": "https://www.ajmc.com/view/fda-approves-first-orexin-agonist-narcolepsy-type-1"
+  },
+  {
+   "name": "pharmaphorum: oveporexton US launch, price and analyst sales range (secondary source)",
+   "date": "2026.11.13",
+   "url": "https://pharmaphorum.com/news/rapid-dea-review-clears-way-takedas-narcolepsy-launch"
+  },
+  {
+   "name": "Centessa 8-K Exhibit 99.1: acquisition by Lilly (cleminorexton; contingent value right)",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847903/000119312526134656/d145970dex991.htm"
+  },
+  {
+   "name": "Sleep Review: Centessa ORX750 Phase 2a results (secondary source)",
+   "date": "2025.12.11",
+   "url": "https://sleepreviewmag.com/sleep-treatments/pharmaceuticals/emerging-compounds/centessas-orexin-agonist-orx750-shows-efficacy-narcolepsy-ih-trials/"
+  },
+  {
+   "name": "Sleep Advances: narcolepsy prevalence in US claims (doi 10.1093/sleepadvances/zpag043)",
+   "date": "2026.04.17",
+   "url": "https://doi.org/10.1093/sleepadvances/zpag043"
+  },
+  {
+   "name": "Sleep Advances: diagnosed idiopathic hypersomnia in US claims (doi 10.1093/sleepadvances/zpag011)",
+   "date": "2026.01.22",
+   "url": "https://doi.org/10.1093/sleepadvances/zpag011"
+  },
+  {
+   "name": "Jazz Q3 2026 results release (Xywav, Xyrem; patients)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001232524/000123252426000056/a3q26earningsrelease.htm"
+  },
+  {
+   "name": "Harmony Biosciences Q3 2026 results release (Wakix, BP-205; 8-K Exhibit 99.1)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001802665/000110465926122377/hrmy-ex99d1.htm"
+  },
+  {
+   "name": "Indivior Q3 2026 results (Sublocade; 8-K Exhibit 99.1)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001625297/000119312526436953/d169609dex991.htm"
+  },
+  {
+   "name": "JAMA: review of opioid use disorder treatment (doi 10.1001/jama.2025.26348)",
+   "date": "2026.03.17",
+   "url": "https://doi.org/10.1001/jama.2025.26348"
+  },
+  {
+   "name": "CMS NADAC 2025 and 2026 datasets (queried 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+  },
+  {
+   "name": "Lybalvi savings and list price page (lybalvi.com; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://lybalvi.com/copay"
+  },
+  {
+   "name": "Managed Healthcare Executive: Lumryz launch price (secondary source)",
+   "date": "2023.05.02",
+   "url": "https://www.managedhealthcareexecutive.com/avadel-says-new-narcolepsy-med-will-be-priced-competitively"
+  },
+  {
+   "name": "Alkermes Q4 2025 earnings call transcript (Motley Fool; secondary source)",
+   "date": "2026.02.25",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/02/25/alkermes-alks-q4-2025-earnings-call-transcript/"
+  },
+  {
+   "name": "Finsee: Alkermes Q3 2026 earnings summary (secondary source)",
+   "date": "2026.11.03",
+   "url": "https://finsee.ai/earnings/alks/2026/q3/en/"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.12.18",
+   "url": "https://stockanalysis.com/stocks/alks/forecast/"
+  },
+  {
+   "name": "TipRanks/The Fly: Jefferies alixorexton peak-sales estimate (secondary source)",
+   "date": "2025.07.21",
+   "url": "https://www.tipranks.com/news/the-fly/alkermes-price-target-raised-to-54-from-50-at-jefferies-thefly"
+  },
+  {
+   "name": "Takeda investor presentation at World Sleep 2025 (6-K Exhibit 99.1)",
+   "date": "2025.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001395064/000139506425000130/ir_presentation.htm"
+  },
+  {
+   "name": "Biogen Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm"
+  },
+  {
+   "name": "DailyMed, Orzeyful (oveporexton) prescribing information",
+   "date": "2026.12.18",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=136fdf62-c925-4b1f-b625-efb71b4bff16"
+  }
+ ],
+ "researchNotes": "Researched on request on 18 Dec 2026 from three fact files (finances and corporate position; drugs, pipeline, regulatory and patents; markets, rivals, prices and analysts) compiled that day from SEC filings (CIK 1520262), company releases, ClinicalTrials.gov, openFDA, CMS data, rivals' filings and PubMed. Call transcripts, news copies of releases and analyst figures are secondary and marked so. People are named by role only.\n\nMODEL CHECK (engine run on these inputs; valuation date 2026.9; discount rate 9%, profile profitable_commercial; tax 21%; 182.76M diluted shares; price $67.91 of 16 Dec 2026). Lines: Vivitrol $435M (8.5% of the positive lines), Aristada $968M (18.8%), Lybalvi $907M (17.6%), Lumryz in narcolepsy $976M (19.0%), Lumryz in idiopathic hypersomnia -$18M, Invega royalties $191M (3.7%), Vumerity royalty $418M (8.1%), alixorexton in narcolepsy type 1 $886M (17.2%), type 2 $292M (5.7%) and idiopathic hypersomnia $62M (1.2%), ALKS 7290 in ADHD $3M (0.1%). Products and royalties on the market $3,895M; drugs in development $1,226M (alixorexton $1,241M); all lines $5,122M; plus cash $787.6M less debt $1,511.75M = equity $4,397M = $24.06 a share (-64.6% against $67.91; -65.1% against the 17 Dec 2026 close of $69.01; the 18 Dec 2026 figure of $69.17 may be an intraday price). With every approval certain: $31.00 ($15.46 after costs). After costs ($699M a year to 2031.9, present value $2,839M, $15.54 a share; no raise): $8.52 (-87.4%). Stress test: $14.35 (-78.9%): the two Phase 2 lines and their $137M of development dropped, the odds of the three Phase 3 lines cut by a third and the commercial value of every line by a quarter (lines $3,347M, equity $2,623M; the Lumryz hypersomnia line is -$78M because the contingent payment stays in full). Stress test after costs: -$1.93 (-102.8%), below zero because debt exceeds cash.\n\nSENSITIVITIES (model value per share; after costs in brackets where useful). Alixorexton: certain in type 1 $25.43, failing $18.57; certain in type 2 $25.95, failing $22.17; certain in hypersomnia $25.36, failing $23.54; certain in all three $28.63 ($13.09), failing in all three $16.16 ($0.62). Peaks at half (combined $675M) $19.99; at the highest published estimate (RBC's $2.7B for 2035, unverified date) $32.20 ($16.67); at Jefferies's $1.6B $25.57 ($10.03). Approval odds 10 points higher on all three lines $25.28, lower $22.85 (type 1 alone $24.75 and $23.37). Launch a year later on all three $22.86. Margin 8 points higher $25.15, lower $22.98. Exclusivity two years shorter on all three (Medicare negotiation from about 2038) $22.73 (-$1.33), two years longer $25.19. Combined peak at which the model value equals $67.91: about $8.62B (6.4 times the record's $1.35B: $4.47B, $2.56B and $1.60B); at which the value after costs equals it: about $11.20B (8.3 times: $5.81B, $3.32B and $2.07B); the mean analyst target of $64.74 needs about $8.10B; with every alixorexton approval certain the price needs about $5.49B ($7.13B after costs). Type 1 peak: at 545 $22.85; at 645 (a 25% share) $23.63; at 775 (a 30% share) $24.65; at 800 $24.85; at 925 (Takeda's 45,000 treated) $25.83; at the low of the range, 350, $21.32 and the high, 1,300, $28.77. Type 1 odds at 85 / 92 $24.40; at 75 / 88 $23.72, with type 2 at 45 / 55 as well $23.53; type 2 at 45 / 55 alone $23.87. Type 1 launch at 2029.0 $24.25, at 2029.75 $23.69; both narcolepsy launches a quarter earlier (2029.0 and 2029.25) $24.31; years to peak 5 on type 1 and type 2 $25.15. Type 2 peak: at 520 $24.63; at 430 $24.20; at 250 $23.35; at the low of the range, 150, $22.88 and the high, 800, $25.95. Hypersomnia peak: at 330 $24.30; at 150 $23.76; at 700 $25.42; its odds at 25 / 35 $23.91 and at 42 / 50 $24.17. All three peaks at the lows of their ranges (350, 150, 150) $19.83; at the highs (1,300, 800, 700) $32.02 ($16.49), and with all three approvals certain as well $42.19 ($26.65). Net price on all three lines: $100,000 $22.70; $135,000 $25.08; $150,000 $26.10. Nothing outside the US $23.83; 25% outside the US $24.77. The higher figures tested together (type 1 at 800 and 80 / 90, type 2 at 520, hypersomnia at 330, Lumryz at 430, launches at 2029.0 and 2029.25) $26.31 ($10.77). A case built only to test the top (type 1 at $2.6B, type 2 at $1.1B, hypersomnia at $0.8B: $4.5B together) $43.94 ($28.41), with all three approvals certain $58.64 ($43.10); the type 1 figure takes 60,000 diagnosed and all treated, four in five on the class, 35% of those on alixorexton, $135,000 a year and 15% more abroad. Generics two years earlier: Vivitrol (2025.04) $23.76, Aristada (2031.0) $23.14 (-$0.92), Lybalvi (2035.5) $23.48, Lumryz on both lines (2032.0) $22.70, Vumerity (2031.0) $23.55 (-$0.51), Invega royalties (2027.6) $23.49. Vivitrol on the small-molecule erosion curve $22.50 (-$1.56); Aristada on it $23.21 (-$0.85); both $21.65. Lybalvi at Teva's date (2039.87) $24.64 (+$0.58), at 2032.0 $22.18 (-$1.88), at 2038.5 $24.32. Lumryz on both lines at 2037.5 $25.94 (+$1.88), at 2030.5 $21.58 (-$2.48). Lumryz at the price paid ($2,306.9M for both lines in place of the model's $958M) $31.44 ($15.90); at zero $18.82 ($3.28). Lumryz in narcolepsy at 430 $24.41; at 370 $23.71; at 300 $22.89; at 500 $25.24. Lumryz in hypersomnia: peak 200 $24.28, 80 $23.75, 250 $24.50; certain $24.18; failing $23.40; a year late $23.90. Vivitrol: no generic launch in 2027 $24.80; none until 2029 $25.47; base 400 $23.81. Aristada: exclusivity to 2035.0 $24.84; peak 390 $23.67, 470 $24.45. Lybalvi: peak 400 $23.45, 550 $24.76. Vumerity at 780 / 700 $24.19; peak 550 $23.82. Invega royalty base at $1.0B from 2027 $23.86. ALKS 7290 certain $26.31; at 25 / 40 $24.33. Discount rate 7.5% $26.46 ($10.41); 10.5%, which is also the commercial_stage rate, $21.95 ($6.90). Spending 20% higher: after costs $5.42; 20% lower $11.63. The charge: by the calculator's own end year (2027.0) $569M a year, $23.63 after costs and $13.17 under the stress test; to 2029.0 $611M and $17.63; to 2030.0 $645M and $14.46; without the contingent-payment correction $662M and $9.35; $653M on the same lines $9.55; without stock pay $580M and $11.17. Tax at 20% $24.45 (each point about $0.39); at the 2025 effective rate of 17.1% $25.57; at the Irish statutory 12.5% $27.34. Diluted count at the mean target (182.40M) $24.11; at the company's own weighted diluted count for Q3 2026 (176.37M) $24.93. Conventions, as sensitivities only: the contingent payment in full as debt $23.89; every approval certain with the payment in full $30.87; leases of $73.4M counted as debt $23.66. Every line certain $31.00 ($15.46).\n\nWHAT THE MARKET PAYS FOR. Diluted market value at $67.91 is $12,411M; plus $1,511.75M of debt less $787.6M of cash = $13,135M for the business. The model gives $3,895M for the products and royalties on the market (royalties $609M), $1,226M for the drugs in development (alixorexton $1,241M) and charges $2,839M of present value for the costs it leaves out: $2,282M in all. The market pays about $10.85B more than that, and about $8.0B more than the drug lines before those costs; at the price $9,240M is left for alixorexton and the rest of the pipeline. Put in sales: the products on the market would have to be worth about three times the model's figure, or alixorexton would need about $8.6B of combined peak sales at the model's odds (about $11.2B for the value after costs). The 27% rise on 16 Dec 2026 (to $67.91 from about $53) added about $2.6B of market value on a Phase 2 result in the smallest of the three uses.\n\nPROFILE. profitable_commercial at 9%: the company earns an operating profit before acquisition charges on its 2026 figures (adjusted EBITDA guided at $370M to $410M; my operating result before amortisation and one-off items about $270M on the record's revenue basis; Q3 2026 GAAP operating income $36.0M after amortisation). The GAAP net loss guided for 2026 ($95M to $115M) comes from Avadel purchase accounting, the contingent value right and interest. At 10.5% the value is $21.95.\n\nCHOICES TO LOOK AT FIRST. (1) Alixorexton's peak sales ($700M, $400M, $250M; $1.35B together) rest on chosen class shares (55%, 18% and 20% of treated patients on an orexin agonist; 27%, 35% and 30% of those on alixorexton) and a net price of $120,000 a patient-year; the price needs about 6.4 times as much. (2) Vivitrol and Aristada carry the engine's slower erosion curve through a modality written as a long-acting injectable; on the small-molecule curve the value is $1.56 and $0.85 lower. (3) The cost estimate is charged to the five-year limit (2031.9), not to Vivitrol's 2027 generic date as the rule's 'largest marketed drug' clause would give ($569M a year to 2027.0, present value $79M; $23.63 after costs), because Alkermes has four products of similar size, Vivitrol's generic erodes slowly and the gap does not close in either case. (4) The probability-weighted exclusivity dates of Lybalvi (2037.5) and Lumryz (2034.0).\n\nDOUBLE COUNTING AVOIDED. Patients: Lumryz is held at $400M from 2029 rather than the $430M its patient trend gives, which allows for the patients the whole orexin class may draw from it (about 1,500 on the class's share of treated patients, not only the roughly 400 of alixorexton's about 8,000 narcolepsy patients); the Lumryz and alixorexton hypersomnia lines count different groups (oxybate users against a new class of about 6,000). Payments: the Avadel price is not in the model; Lumryz is valued from its own sales, exclusivity and royalty; the contingent value right ($165.7M x 85% = $141M) is charged once, in the hypersomnia line's remaining cost, is not in debt, and the cost estimate does not take it off the gap; the Jazz royalty is in the Lumryz margins; the term loans are taken off at principal and their interest is not charged again in the spending. Risk: each alixorexton use has its own odds and the type 1 result was not carried to the others; the stress test cuts odds and values once.\n\nWHERE THE FILES DISAGREE OR LEAVE GAPS (cautious reading taken). Manufacturing and royalty revenue: guidance of $210M to $240M for 2026 after $201.9M in nine months implies a Q4 of $8M to $38M against $62.9M in Q3; consensus revenue ($1.83B) does not imply such a fall. I cut the Invega royalty base by 17% from 2027 and keep Q3's rate for other income until 2029. Lybalvi discounts: the company's 29% for 2025 (call transcript) against Finsee's about 30%; Finsee and Earnings Whispers (secondary summaries; the latter's address was not recorded) agree on 36% (Q2 2026), 42% (Q3 2026) and about 45% (2027), which I use. Oveporexton's price: the market file gives $16,500 a month (pharmaphorum) and $16,500 a 60-tablet bottle (Medical Daily, seen only in a search listing); at two tablets a day these agree (about $198,000 a year). Narcolepsy patients: the company says about 200,000 prevalent, 100,000 diagnosed and 80,000 treated; claims give 67 per 100,000 insured diagnosed (about 228,000 before and 182,000 after the miscoding correction); type 1 is built on the claims count after its correction, which Takeda's own count supports, and type 2 on the company's total less type 1. Idiopathic hypersomnia: claims 26,600 to 30,600 diagnosed a year against the company's 40,000 treated; I use about 30,000. Opioid use disorder: the 10-K cites 4.6 million adults (2024 survey) and the JAMA review 9.4 million (2022, different method); not a model input. Vivitrol generics: the number of approved generic applications rests on management's statement via a secondary summary and an FDA page naming no sponsor.\n\nTRACKER RECORDS WITH DIFFERENT MARKET FIGURES. Harmony (HRMY): its BP-205 line assumes the orexin class reaches about 40,000 US patients at about $80,000 net (about $3.2B), reading oveporexton's $16,500 a bottle of 60 tablets as about $100,000 a year; my lines imply about 33,000 patients at about $120,000 (about $4.0B), because a bottle is a month's supply at the approved twice-daily dose; the dollar size of the class is about a quarter larger than Harmony's. The same record counts US narcolepsy at about 170,000 with 80,000 diagnosed (Harmony's figures) and idiopathic hypersomnia at about 40,000 diagnosed; I use Alkermes's 100,000 diagnosed and 80,000 treated, and about 30,000 for hypersomnia. Axsome (AXSM): uses about 185,000 US narcolepsy patients (its own deck) for AXS-12; not used here. Supernus (SUPN): its Sublocade line cites 4.8 million Americans with opioid use disorder and 17% on medication in 2024; the fact files give 4.6 million (2024 survey via the 10-K) and 25.1% on medication in 2022 (JAMA); not a model input here. Its Sublocade peak of $1.5B is consistent with the Q3 2026 sales used in the Vivitrol line.\n\nFIRST-PASS ROW (26 Nov 2026, price $51.07). It had cash $755M (stockanalysis.com, without long-term investments; here $787.6M from the 10-Q), debt $1,570M (here the $1,511.75M principal), 180M diluted shares (here 182.76M by the treasury method). Alixorexton was one line at $2.5B peak, 65% odds, a 55% margin and $600M of cost (here three lines, $1.35B together, at 80%, 50% and 35%, a 60% margin and $300M of cost), because the type 1 lead over oveporexton is about two and a half years, the class shares the side effects and Lilly arrives at the same time, and the three uses differ in evidence. Lybalvi had $600M peak and 2032 exclusivity (here $470M on net price and 2037.5 after the Teva settlement of 6 Nov 2026). Vivitrol and Aristada were one line of $850M to 2030 (here separate lines: Vivitrol with generics from January 2027, Aristada to 2033). Lumryz had $600M peak to 2036 (here $400M in narcolepsy to 2034.0 and $150M in hypersomnia). Royalties were left out (here $609M). The first pass charged no costs.\n\nENGINE POINTS. Vivitrol and Aristada carry the slower erosion curve because their modality text matches none of the engine's patterns and falls to its default, not because the engine has a class for long-acting injections; the facts support a slow curve, and with both lines on the small-molecule curve the value would be $21.65. The value with every approval certain ($31.00) still takes the contingent payment at 85% of its amount; with the full $165.7M it is $30.87.\n\nTAX. The engine taxes at 21%; Alkermes's effective rate was 17.1% in 2025 (Irish statutory 12.5%); each point is worth about $0.39 a share (text only).\n\nNOT FOUND, AND WHERE IT MATTERS. Share-award counts after 31 Dec 2025 (the diluted count uses year-old figures); any guidance beyond 2026 (the cost base is the 2026 guidance held flat or growing 3%); a company date for the Phase 3 results or the filing (my Q3 2027 and Q1 2028 are inferences from the registry); the Phase 3 doses; company list prices for Vivitrol, Aristada and Lumryz (NADAC and a 2023 launch price used instead); discounts by payer; rights outside the US (my 15% addition for alixorexton is an assumption); consensus by product; when the Risperdal Consta royalty ends; settlements with Apotex and MSN on Lybalvi; confirmation that the Lumryz hypersomnia supplement was filed; effect sizes for REVITALYZ; confidence intervals for Vibrance-3; side-effect rates by dose for Vibrance-2 and 3; the composition-of-matter status of the 2041 alixorexton patent; Lumryz manufacturing arrangements; the amount paid to retire Avadel's royalty financing; covenant levels; ALKS 7290 patents; cost of goods by product (my margins are estimates from the guidance totals).\n\nSecond check, 18 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a reviewer in Fable decided between their proposals. Changes: alixorexton's peak in narcolepsy type 1 from $545M to $700M, because the patient count mixed two sources (the claims study's type 1 share applied to the company's total for all narcolepsy); the claims count after its correction, about 42,000 diagnosed, is supported by Takeda's own count, and the share on alixorexton is 27%; its odds from 85% / 92% to 80% / 90%, because the higher band is for pivotal results already in; the launches from 2029.0 and 2029.25 to 2029.25 and 2029.5, because priority review is not granted and a standard review is the more likely case; the peak in narcolepsy type 2 from $520M to $400M, because the two types must add up to the company's total once type 1 is 42,000; Lumryz in narcolepsy from $430M to $400M, because the whole orexin class, not only alixorexton, draws on its patients; Vumerity from $780M today and $700M at peak to $770M and $650M, on Biogen's third-quarter sales; the yearly charge from $653M to $699M, because the draft's cost estimate took the Avadel contingent payment off the gap as development inside the company's costs, so the value after costs did not charge it. Model value $24.40 to $24.06; after costs $9.89 to $8.52; stress test $14.64 to $14.35; both together -$0.62 to -$1.93. Corrected in the text: the type 1 odds text (85% is the bottom of the post-readout band, not the top, the band is for results already in, the three peers named already have positive Phase 3 results, and the first is Pharvaris's); a Lumryz launch in hypersomnia needs a supplemental filing and approval; the term-loan amounts in the debt note did not add up; the Q3 2026 release names no inventory item for Lumryz; oveporexton's trial figures are now the label's differences from placebo, not changes from baseline; the 27% rise was on 16 Dec 2026 alone; the 18 Dec price may be intraday; Vumerity's sales are now Biogen's own; the draft's cash schedule (about $150M in 2029, $230M in 2030 and about $1,303M before the maturities) was above this one for 2030 and did not show the case with growing costs; the end of the charge, the stress test and what the price assumes are now set out in full; the anchor's two weaknesses are named. Not taken, with the values: type 1 peak at 800 ($24.85); the hypersomnia peak at 330 on the company's 40,000 treated ($24.30), because that count is from a call transcript; type 2 kept at 520 ($24.63); Lumryz in hypersomnia at 200 ($24.28) and Lybalvi's exclusivity at 2038.5 ($24.32), low confidence and raising the value; the launches at the draft's dates ($24.31); the charge without the correction (662 a year, $9.35 after costs); all the checkers' figures together ($26.31, and $10.77 after costs). Before reading the draft the reviewer's own alixorexton peaks came to $1.44B together and the commercial checker's to $1.65B, against the draft's $1.32B and $1.35B now. New since the draft: nothing was filed after the 8-K of 16 Dec 2026 (SEC filing list, read 18 Dec 2026); no confirmation that the Lumryz hypersomnia supplement was submitted; the three narcolepsy trials were still recruiting (registry, verified December 2026). Re-opened at the source on 18 Dec 2026 and confirmed: Takeda's US type 1 count, preference share and peak range (World Sleep 2025 presentation, slide 31); the claims study's rates and correction (PubMed); Biogen's Vumerity sales; Alkermes's Q3 2026 sales, one-off items, cash and debt and repeated guidance; oveporexton's label; the filing list and the three registry entries. The review found that the gap to the price rests on what the model does not count and not on an input error: with every approval certain the value is $31.00, and the combined alixorexton peak at which the value after costs equals the price is about $11.2B (about $8.6B for the model value alone), against the record's $1.35B. Not re-checked: whether the Lumryz hypersomnia supplement has been submitted; whether Teva will launch generic Vivitrol on 15 Jan 2027 and with how much supply; oveporexton's net price and first sales, and its US price from Takeda itself; whether the FDA agreed the Phase 3 design, the Phase 3 doses and a company date for results; whether the 2041 patent covers the compound; patient counts and prices outside the US; the split of the Invega royalty base by country; the 10-Q's own text on debt and buybacks and the award counts after 31 Dec 2025; what the Forms 4 and 144 of late November and December 2026 report (form types seen only); the Sandostatin LAR comparison for Vivitrol (from secondary sources); the Q2 2026 release; whether Lybalvi will be picked for Medicare negotiation. For the owner: which drug ends the charge (the largest today, Vivitrol, would give $569M a year to 2027.0 and $23.63 after costs; the five-year limit is used); whether 'an agreed design' may be inferred for the pipeline grade (read strictly it would be Early signal); and, on another record, Harmony's reads oveporexton's $16,500 a bottle as about $100,000 a year, but the label is two tablets a day and 60 to a bottle, so a bottle is a month and the list price is about $198,000 a year, as this record says.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares rose from a 52-week low of $27.00 (intraday; the lowest close was $27.20 on 18 Mar 2026) to $67.91 (16 Dec 2026), including a rise of 27% on 16 Dec 2026 on the alixorexton hypersomnia result, and stand above the analysts' mean target of $64.74. At that price the business is valued at $13.14B (diluted market value $12.41B plus $0.72B of net debt). The model values the four products and two royalty streams at $3.90B and the drugs in development at $1.23B, which gives $24.06 a diluted share, -64.6%; the market is paying about $8.0B more than the drug lines, which leaves $9.24B for alixorexton and the rest of the pipeline against the record's $1.23B, before any of the $699M a year of costs the model leaves out ($2.84B of present value). The price equals the model value only at about $8.6B of combined alixorexton peak sales, 6.4 times the record's $1.35B.",
+  "marketFears": [
+   "Alixorexton arrives second in narcolepsy type 1 behind Takeda's oveporexton and level with Lilly's once-daily cleminorexton",
+   "Vivitrol, the largest product, meets its first generic from 15 Jan 2027",
+   "Lybalvi's net price falls as discounts widen to about 45%",
+   "Debt of $1.5B from the Avadel purchase, and orexin agonists slowing Lumryz's growth",
+   "The narcolepsy type 2 Phase 3 repeats a small effect or misses"
+  ],
+  "closesGap": [
+   {
+    "event": "Lumryz idiopathic hypersomnia supplement submitted (guided by end of 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Teva's generic Vivitrol may launch (from 15 Jan 2027)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "2026 results and first 2027 guidance (estimated)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "Phase 3 toplines in narcolepsy type 1 and type 2 (estimated from registry completion in May and June 2027)",
+    "date": "2027-08-15"
+   },
+   {
+    "event": "ALKS 7290 Phase 2 in ADHD (guided for 2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "FDA decision on Lumryz in idiopathic hypersomnia (estimated)",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "Alixorexton NDA in narcolepsy (estimated)",
+    "date": "2028-01-15"
+   }
+  ],
+  "trapRisks": [
+   "The price already assumes alixorexton succeeds broadly: with approval certain in all three uses the model value is $28.63 a share, and the price needs about $5.5B of combined peak sales even then.",
+   "Vivitrol erodes on a pill-like curve rather than the slower one modelled: $22.50 a share.",
+   "Apotex or MSN wins on Lybalvi and enters about 2032: $22.18 a share.",
+   "Granules wins on Lumryz and enters soon after May 2030: $21.58 a share.",
+   "Costs do not fall as Vivitrol and the Invega royalties decline: the estimate already holds them flat; at 20% more the value after costs is $5.42, and nothing is charged after 2031.9 although the gap is still open ($744M to $923M a year then).",
+   "Cash is used for another acquisition rather than to repay the $1.35B due in 2031."
+  ],
+  "financing": "Cash and investments of $787.6M at 30 Sep 2026 against term loans of $1,511.75M due in 2031 (scheduled repayments of $26.5M in 2027, $40.6M in 2028 and $45.3M in each of 2029 and 2030). Operating cash flow was $520.8M in 2025 and $72.9M in the first nine months of 2026 after the Avadel costs. On the cash schedule in the spending block, cash covers every scheduled repayment and the contingent payment to the end of 2030; the $1,347.6M due in 2031 is met from cash only if costs stay flat and would otherwise be partly refinanced; no raise is assumed. $172.3M of buyback authority remains. No guidance for 2027.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $4.40B, or $24.06 per diluted share (182.76M shares), against the $67.91 price, a gap of -64.6%; after $699M a year of costs the model leaves out, charged for five years (present value $2,839M, $15.54 a share), it is $8.52 (-87.4%); the stress test gives $14.35 (-78.9%) and the two together -$1.93 (-102.8%). The stress test drops the two Phase 2 lines, alixorexton in idiopathic hypersomnia ($62M) and ALKS 7290 ($3M), with the $137M of development the model sets against them; cuts the odds of the three Phase 3 lines by a third (type 1 from 80% to 53%, type 2 from 50% to 33%, Lumryz in hypersomnia from 85% to 57%); and cuts the commercial value of every line by a quarter; cash and debt stay. What is left: lines worth $3,347M (Vivitrol $326M, Aristada $726M, Lybalvi $680M, Lumryz $732M, Lumryz in hypersomnia -$78M, Invega $144M, Vumerity $314M, alixorexton type 1 $384M and type 2 $119M), equity $2,623M, $14.35 a share; after the same costs and the dropped development, -$1.93. The Lumryz hypersomnia line is negative under the test because the contingent payment stays in full while the odds are cut. The read was already the cautious one, so the stress test does not change it. It shows that the products on the market alone, cut by a quarter, are worth about $2.9B, or $2.2B after net debt (about $12 a share), and that after the costs the lines leave out nothing is left for shareholders on the tracker's rules; a figure below zero is possible because debt exceeds cash, and it is not an error. What the price assumes that the record does not: at $67.91 the business is valued at $13,135M (diluted market value $12,411M plus debt less cash). The six lines on the market are worth $3,895M on the model, which leaves $9,240M for alixorexton and the rest of the pipeline, against the record's $1,226M, before any of the $2,839M of costs the lines leave out. In sales: the price equals the model value at about $8.6B of combined alixorexton peak sales at the record's odds (6.4 times the record's $1.35B) and equals the value after costs at about $11.2B (8.3 times); with the three approvals certain, at about $5.5B and $7.1B. For scale: the record's three patient pools hold about 110,000 treated US patients, and all of them on an orexin agonist at $120,000 a year would be $13.2B, or $15.2B with the record's 15% for other countries, so $8.6B is 57% of every treated patient for alixorexton alone and $11.2B is 74%; Takeda puts its own drug, the first of the class, at $2B to $3B or more worldwide. With all three peaks at the top of their ranges (1,300, 800 and 700) the model value is $32.02, and with all three approvals certain as well $42.19. So the price assumes one or more of four things the record does not count: alixorexton as a leading drug of its class in three disorders, with sales several times any patient-based build; a buyer (Lilly paid about $6.3B, with up to $1.5B more, for Centessa, whose lead orexin agonist was at a similar stage, and the price puts more than that on alixorexton); uses with no line (ALKS 4510, ALKS 7290 in depression, orexin agonists beyond the three sleep disorders); or that the $0.6B to $0.9B a year of costs the lines leave out will be cut or absorbed. The gap does not come from harsh inputs: other patient-based builds of the alixorexton peaks came to $1.44B and $1.65B together against the record's $1.35B, and with the higher of the figures tested on every line the model value is $26.31; with every approval certain it is $31.00. Other figures: with every alixorexton approval certain $28.63; at the highest published estimate ($2.7B combined) $32.20; with Lumryz at the full price Alkermes paid for Avadel $31.44."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "alixorexton (ALKS 2680), orexin 2 agonist, narcolepsy type 1",
+  "reason": "Alixorexton has strong controlled Phase 2 data in narcolepsy type 1 (22 to 26 minutes more wakefulness than placebo at every dose), a mechanism and endpoint already validated by an approved rival, Breakthrough designation, two Phase 3 trials reading out in 2027, signals in type 2 and idiopathic hypersomnia, full ownership and patents to 2041. Behind it the company sells four mid-sized products with a mix of exclusivity: Lybalvi to about 2037 to 2039, Lumryz to about 2034, Aristada to about 2033, and Vivitrol, the largest, with generics from 2027. The anchor has two weaknesses: a crowded class (second in type 1, about two and a half years behind Takeda, level with Lilly's once-daily drug, with side effects the class shares) and no Phase 3 result yet. About three-quarters of today's product sales (Vivitrol, Aristada and Lumryz, $1.2B of $1.6B) lose exclusivity by 2034 as modelled. Graded Solid on the rule's own example of strong Phase 2 data awaiting Phase 3; not Franchise, because it would be neither first nor clearly best, and the products on the market are not long-lived enough to carry the company. The tracker grades Latigo the same way on the same facts.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Oveporexton's lead, Lilly's once-daily cleminorexton and TAK-360 leave alixorexton a minority share of a class whose side effects (insomnia, frequent urination, blurred vision at high dose) limit use",
+   "Vivitrol's generics from 2027 and Lybalvi's falling net price shrink the base that funds the launch",
+   "Generic challenges to Lumryz (Granules) and Lybalvi (Apotex, MSN) succeed years before the settled or patent dates"
+  ],
+  "checked": true,
+  "_checkNote": "Solid confirmed by both checkers and the review, as at Latigo on the same facts. The reason now names both weaknesses (a crowded class and no Phase 3 result yet) and says that about three-quarters of today's product sales lose exclusivity by 2034."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 699,
+  "annualBasis": "By the README's rule for companies with drugs on the market ('Stress test and value after costs'), with the tracker's calculator (costgap.js) on the record's lines. Cost base: the midpoints of the 2026 guidance for cost of goods ($330M), R&D ($465M) and SG&A ($910M) = $1,705M, less about $155M of Avadel acquisition costs (the May 2026 reconciliation: about $105M of Lumryz inventory step-up in cost of goods, deal costs and accelerated Avadel awards), plus about $16M for Lumryz's costs from 1 Jan to 11 Feb 2026, when Avadel owned it (my estimate: about $33M of sales at about half in costs) = $1,566M, with stock pay ($115M a year, the guidance reconciliation) counted; amortisation of the Avadel intangibles and the change in the contingent value right are outside these lines. Revenue on the same basis as the lines: Vivitrol $470M, Aristada $375M, Lybalvi $390M (guidance midpoints), Lumryz $360M (Q3 x 4, a full year), Invega royalties $97.5M, Vumerity royalty $115.5M and other manufacturing and royalty income $28M (Q3 x 4, assumed to end in 2029) = $1,836.0M. Operating result $270.0M, close to the company's own figure for 2026 (adjusted EBITDA $390M less stock pay $115M and depreciation of about $27M = about $248M on revenue $52M lower, about $264M with Lumryz's first six weeks). At today's sales the model credits $962.5M of pre-tax profit (Vivitrol $235M, Aristada $180M, Lybalvi $136.5M, Lumryz $198M, royalties $213M) and charges $121.8M of development that is inside the company's costs in the next twelve months, so the gap today is 962.5 - 121.8 - 270.0 = $570.7M a year. The Lumryz hypersomnia line's remaining cost of $146M is $5M of filing cost and $140.8M of contingent payment to Avadel's former holders ($165.7M x 85%); the payment is not in the company's cost base, so it is left out of the development taken off the gap (the calculator's devAmount field, set to $5M for that line); taking it off would lower the gap by about $111M a year until March 2028 and leave the payment uncharged in the value after costs ($662M a year and $9.35 after costs). Of today's gap about $343M is research the lines do not charge (R&D of about $465M against $122M: ALKS 4510, the depression use of ALKS 7290, valiloxybate, other orexin work at $36.8M of external spend in nine months, the Lybalvi paediatric trial); the rest is general cost and stock pay. Along the model's sales the gap is $571M, $593M, $595M, $676M, $719M and $744M a year from 2026 to 2031 with the cost base flat (present value $2,658M) and rises to $858M in 2030 and $923M in 2031 with costs growing 3% a year (present value $3,021M), because Vivitrol's gross profit falls with generics while its selling cost is held, the model stops charging the narcolepsy development at launch while the cost base stays, and the other income ends. Midpoint present value $2,840M = $15.54 a share = $699M a year to 2031.9. Sensitivities: without stock pay $580M a year (present value $2,356M; value after costs $11.17); no cost reductions are guided for 2027 or later; at 20% more or less the value after costs is $5.42 or $11.63; charged to 2030.0, $645M a year and $14.46; to 2029.0, $611M and $17.63; the end date is discussed below. Two conventions (arithmetic, not engine output): the charge is taken before tax although the lines' profit is taxed at 21% before those costs, so for a company that pays tax the relief would be up to 21% of $2,840M, about $3.26 a share, as in every profitable record; and the launch cost of alixorexton beyond its line's margin is not charged separately: the case with costs flat assumes the selling cost saved on Vivitrol and the finished trials pay for it. Debt interest (about $72M a year net) is not in the cost base: the debt is taken off at principal.",
+  "untilYear": 2031.9,
+  "untilBasis": "The gap does not close within five years in either case (it widens from $571M to $744M a year with costs flat, or to $923M with costs growing 3% a year), so it is charged to the five-year limit, 2031.9. By the calculator's own choice of the largest drug today, Vivitrol, whose first generic is allowed from 15 Jan 2027, the charge would be $569M a year to 2027.0, a present value of $79M, and the value after costs would be $23.63 ($13.17 under the stress test); it is not used because from February 2027 the largest sources of profit are Lumryz, Aristada and Lybalvi, protected past the five-year limit (to 2034.0, 2033.0 and 2037.5 as modelled), and the cost base does not end with Vivitrol. Which drug the clause means, when the largest one loses exclusivity within weeks and three of similar size carry on, is the owner's choice of convention. When the charge stops at 2031.9 the gap is still about $744M a year with costs flat and $923M with costs growing; the model charges none of it, so the value after costs assumes that from 2032 the cost base falls to what the lines' margins cover or that new sales cover it; each further year at $744M would take about $2.3 to $2.5 a share off ($2.51 for 2032, $2.31 for 2033; arithmetic, not engine output).",
+  "raiseUSDm": 0,
+  "raiseBasis": "Profitable, so zero unless a cash schedule shows a shortfall; it does not. Schedule (an estimate: the operating result along the model's sales, new drugs at their odds, stock pay added back, interest at about 6.45% on the loans less 3.5% on cash, tax at 20% of profit after interest, capital spending $30M): cash $787.6M at 30 Sep 2026; repayments $6.6M in the last quarter of 2026, $26.5M in 2027, $40.6M in 2028, $45.3M in each of 2029 and 2030, and $1,347.6M in 2031 (about $609M on 12 Feb and $738M on 12 Aug); the contingent payment in 2028 at its odds ($140.8M). Cash at the end of 2027, 2028, 2029, 2030 and 2031 in $M: with costs flat 1,033, 1,059, 1,190, 1,342 and 280 after the loans are repaid; with costs growing 3% a year 1,014, 987, 1,022, 1,037 and -192; with alixorexton not approved 1,033, 1,059, 1,188, 1,298 and 100 (costs flat) or 1,014, 987, 1,020, 981 and -416 (costs growing, with an operating loss from 2030); with every drug approved and costs flat 355 at the end of 2031. So cash covers every scheduled repayment and the contingent payment to the end of 2030 in every case; the two maturities of 2031, which fall inside the period charged, are met from cash only if costs stay flat, and then with $0.1B to $0.35B left; with costs growing the shortfall is about $0.2B to $0.4B, to be refinanced or met by cost cuts. No sale of shares is assumed; no buyback or acquisition either (using the $172.3M of buyback authority in 2027 would lower each later figure by about $190M). Interest is not charged by the model (debt at principal).",
+  "_checkNote": "The yearly charge is $699M, not $653M: the earlier estimate took the Avadel contingent payment off the gap as if it were development inside the company's costs, so the value after costs did not charge it; corrected and recomputed on the final lines. The charge runs to the five-year limit; by the calculator's own end year (Vivitrol, 2027.0) it would be $569M for seven weeks and $23.63 after costs, the owner's choice of convention, and the gap is still $744M to $923M a year when the charge ends. No raise: cash covers every payment to the end of 2030, and the $1,347.6M due in 2031 is met from cash only if costs stay flat."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Strong signal",
+  "assetId": "alixorexton-narcolepsy-type-1",
+  "drug": "alixorexton",
+  "indication": "Excessive daytime sleepiness and cataplexy in narcolepsy type 1 (adults)",
+  "evidence": "Vibrance-1, a randomised, double-blind, placebo-controlled Phase 2 in 92 adults, met its primary endpoint at all three doses: the maintenance of wakefulness test improved by 22.2, 24.1 and 26.0 minutes more than placebo at 4, 6 and 8 mg (multiplicity-adjusted p from 0.01 to below 0.0001) and the sleepiness score by 6.4 to 8.7 points more, with no serious adverse events; two Phase 3 trials of 150 patients each are running.",
+  "vsStandard": "No head-to-head data. Oveporexton, approved in August 2026 on the same endpoint, gained 13.8, 17.2 and 20.1 minutes more than placebo on the wakefulness test in its 12-week Phase 3 trials (US label), so alixorexton's 6-week Phase 2 effect on wakefulness is at least as large, though the comparison is across trials of different length; on cataplexy only one alixorexton dose was significant in Phase 2 (rate ratios against placebo 0.49, 0.31 and 0.64); today's oxybates gain about 5 to 6 minutes (Lumryz label). Side effects resemble the class: frequent urination and insomnia, plus blurred vision in 29% at 8 mg.",
+  "mechanism": "Validated in this disease by an approved drug of the same class (oveporexton) on the same endpoint; the disease is caused by loss of orexin, the signal the drug replaces.",
+  "path": "Two 12-week Phase 3 trials (Brilliance 302 and 304) complete in May and June 2027 on the registry; Breakthrough Therapy designation; an end-of-Phase 2 meeting with the FDA was planned before Phase 3; no source read says whether the FDA agreed the Phase 3 design, which is inferred from the Breakthrough designation, the planned meeting and trials that use the endpoint and length of the approved drug's trials. All three narcolepsy trials were still recruiting on 18 Dec 2026 (registry). No company date for results or the NDA; I infer results about Q3 2027, a submission about Q1 2028 and a launch in the first half of 2029 (the model uses 2029.25, with a standard review taken as more likely than a priority one).",
+  "risk": "The Phase 3 doses are undisclosed; blurred vision at the top dose, insomnia and urinary frequency could shape the label; and the commercial case depends on taking share from an approved rival two and a half years ahead.",
+  "provesIt": {
+   "event": "Topline of Brilliance 302 and 304 in narcolepsy type 1 (estimated Q3 2027 from registry completion in May and June 2027)",
+   "date": "2027-08-15"
+  },
+  "_checkNote": "Strong signal confirmed by both checkers and the review, with medium confidence: the FDA's agreement to the Phase 3 design is inferred, not stated, and read strictly the grade would be Early signal. Oveporexton's figures are now the US label's differences from placebo, not changes from baseline."
+ }
+}
