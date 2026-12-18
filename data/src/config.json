@@ -1633,6 +1633,46 @@
    "week52Low": 5.25,
    "name": "Xeris Biopharma Holdings, Inc.",
    "exchange": "NasdaqGS"
+  },
+  "BMRN": {
+   "price": 65.2,
+   "date": "2026-12-16",
+   "week52High": 70.98,
+   "week52Low": 49.26,
+   "name": "BioMarin Pharmaceutical Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "ARGX": {
+   "price": 1132.99,
+   "date": "2026-12-16",
+   "week52High": 1215.28,
+   "week52Low": 661.85,
+   "name": "argenx SE",
+   "exchange": "NasdaqGS"
+  },
+  "PVLA": {
+   "price": 181.2,
+   "date": "2026-12-16",
+   "week52High": 181.58,
+   "week52Low": 72.22,
+   "name": "Palvella Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "ALKS": {
+   "price": 67.91,
+   "date": "2026-12-16",
+   "week52High": 69.02,
+   "week52Low": 27,
+   "name": "Alkermes plc",
+   "exchange": "NasdaqGS"
+  },
+  "KYMR": {
+   "price": 155.21,
+   "date": "2026-12-16",
+   "week52High": 182.26,
+   "week52Low": 66.21,
+   "name": "Kymera Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
   }
  },
  "categoryMap": {
@@ -1772,6 +1812,7 @@
   "ADRX",
   "AGEN",
   "AKTS",
+  "ALKS",
   "ALLO",
   "ALMS",
   "ALNY",
@@ -1782,6 +1823,7 @@
   "APMD",
   "ARCT",
   "ARDX",
+  "ARGX",
   "ARQT",
   "ARVN",
   "ASND",
@@ -1797,6 +1839,7 @@
   "BCYC",
   "BEAM",
   "BLSM",
+  "BMRN",
   "BNTC",
   "BNTX",
   "CABA",
@@ -1851,6 +1894,7 @@
   "KRRO",
   "KRYS",
   "KURA",
+  "KYMR",
   "KYTX",
   "LEGN",
   "LKFT",
@@ -1888,6 +1932,7 @@
   "PRME",
   "PRQR",
   "PTCT",
+  "PVLA",
   "PYXS",
   "QUIT",
   "QURE",

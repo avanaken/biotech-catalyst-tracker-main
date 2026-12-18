@@ -14087,7 +14087,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/pvla/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14177,7 +14177,7 @@ window.BT.value = {
      "url": "https://finviz.com/news/413982/biomarin-beats-q3-revenue-forecasts-but-cuts-2026-outlook-on-voxzogo-timing-and-deal-costs"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16258,7 +16258,7 @@ window.BT.value = {
      "url": "https://quartr.com/events/alkermes-plc-alks-q3-2026_onhKQfy3"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null

@@ -1,0 +1,1336 @@
+{
+ "ticker": "ARGX",
+ "name": "argenx SE",
+ "exchange": "Nasdaq",
+ "hq": "Amsterdam, the Netherlands (registered seat); main operations in Ghent, Belgium",
+ "website": "https://www.argenx.com",
+ "status": "independent",
+ "statusNote": "No offer for the company, strategic review or activist found. argenx was the buyer in both 2026 deals: Forte Biosciences (FB102), bought by tender offer for $77.00 a share in cash, about $2.2B, completed 27 Aug 2026; and Unnatural Products (macrocyclic peptides), $550M in cash up front plus up to $595M of development and regulatory milestones, completed 16 Dec 2026 (6-Ks). The EDGAR list for 2026 holds Forms 20-F and 6-K, the tender-offer schedules for Forte and Schedule 13G/A filings by holders; FMR LLC reported 9.9% at 30 Sep 2026. The former chief operating officer became chief executive in January 2026 and the former chief executive non-executive chair. argenx is a foreign private issuer that files Forms 20-F and 6-K and reports under IFRS in US dollars; it has not moved to Forms 10-K and 10-Q.",
+ "profile": "profitable_commercial",
+ "oneLiner": "argenx sells Vyvgart (efgartigimod), the leading FcRn blocker, for generalised myasthenia gravis and CIDP ($1,721M of sales in Q3 2026, up 54%), and has a second drug, empasiprubart, that met its primary endpoint against immunoglobulin, and was superior on the key secondary measures, in a Phase 3 trial in multifocal motor neuropathy on 2 Dec 2026.",
+ "whyOnList": "Added on request on 18 Dec 2026, with no first-pass row before it (its market value is above the first pass's $15B ceiling). At $1,132.99 a share (one American depositary share is one ordinary share) the market value is $74.5B on 65.78M diluted shares, $71.4B above cash of about $3.15B, for one product family selling at $6.9B a year and a pipeline led by empasiprubart. The model values the drugs at $42.0B, $37.3B of it in Vyvgart's approved uses, and the shares at $685.63 (-39.5%), or $589.84 after the research and overhead the drug lines do not charge. The price needs about $25.5B of peak sales across the efgartigimod lines if exclusivity ends in 2036 as modelled, 1.9 times the $13.3B modelled, or about $20.5B if it lasted to 2040, against a published consensus of about $15.5B in 2036, in the dollars of that year.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Neurology"
+ ],
+ "market": {
+  "price": 1132.99,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 70855.4,
+  "sharesBasicM": 62.54,
+  "sharesDilutedM": 65.78,
+  "sharesNote": "One American depositary share represents one ordinary share (20-F cover), so every per-share figure here is per ADS and per share alike. Basic: 62,537,923 ordinary shares at 30 Jun 2026 (Half-Year 2026 Financial Report, note 7), the latest period-end count disclosed: the Q3 release gives no count and there is no later 20-F cover. $1,132.99 x 62.54M = $70,855M. Diluted, treasury-stock method at $1,132.99 on the award counts of 31 Dec 2025 (20-F and its XBRL facts): 3,883,114 options at a weighted average exercise price of $366.90 raise $1,424.7M, which buys back 1,257,482 shares, a net 2,625,632; 584,653 restricted stock units and 30,360 performance stock units (at target) counted in full, 615,013; diluted = 62,537,923 + 2,625,632 + 615,013 = 65,778,568, about 65.78M ($74,528M at the price). No warrants, pre-funded warrants or convertible notes. The counts are six to twelve months old and mixed: the 564,463 options exercised and 90,154 units vested in the first half of 2026 sit in both the basic count and the award counts, while the 416,532 options granted in the first half (at $704.83 and $894.88, weighted about $886) and the units granted then (not disclosed beyond 22,833 performance units and 3,325 director units) are left out. Rebuilt on my estimate of the 30 Jun 2026 awards (3,318,651 older options at $366.90, net 2,243,951; the new options, net 90,730; 494,499 restricted and 53,193 performance units), the count is about 65.42M, which would lift the model value by about $3.77 a share; I keep the higher 65.78M as the cautious figure. The company's own diluted weighted count for Q3 2026 was 64,886,406 (Q3 release). At the mean analyst target of $1,260 the same method gives 65.91M (options net 2,752,388). Buybacks: none since 2025; offerings: none since July 2023.",
+  "cashUSDm": 3150,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, convertible debt or royalty-financing liabilities (20-F, Half-Year 2026 report, Q3 release). An undrawn facility of $29M appears only as an XBRL tag at 31 Dec 2025. Lease liabilities ($47M at 30 Jun 2026) are left out by the tracker's definition, as are the commercial supply commitments to Lonza and Fujifilm (about $1.2B at 30 Jun 2026), which are a cost of goods and sit in the margin. Owed but not on the balance sheet: up to $40M of regulatory and sales milestones to Halozyme for the FcRn target (in the approved Vyvgart line's remaining cost) and up to $78M for each other ENHANZE target, of which I charge $40M for C2 in the empasiprubart MMN line; up to $595M of development and regulatory milestones to the former Unnatural Products holders, which have no drug line and are charged as a risk-weighted negative item in other assets; royalties to Halozyme and the University of Texas on Vyvgart sales, inside the margin. Cash note: cash and equivalents of $2.6B plus current financial assets (term accounts) of $1.1B = $3.7B at 30 Sep 2026, as reported in the Q3 release after about $2.1B paid for Forte net of the cash acquired; less the $550M paid in cash on hand for Unnatural Products on 16 Dec 2026 (6-K) = $3,150M, pro forma. The release gives these figures rounded to $0.1B, and no balance sheet at 30 Sep 2026 was published. Cash earned from 1 Oct 2026 to the research date is not added: free cash flow was $643M in the first half of 2026 (my arithmetic: operating cash flow $651M less $8M of capital spending), which would suggest roughly $250M to $300M over those 11 weeks, but no Q3 or Q4 cash flow statement exists to confirm it; this is about $4 a share left out on the cautious side.",
+  "quarterlyOpexUSDm": 1266,
+  "runwayGuidance": "No runway guidance: the company is profitable. Operating profit was $1,372M in the nine months to 30 Sep 2026 on product net sales of $4,534M ($486M in Q3, after about $150M of Forte acquisition costs in selling and administration; the slides give an adjusted operating margin of 37% against 28% reported), and $1,053.8M in 2025, the first full year of operating profit. Operating cash flow was $651M in the first half of 2026 and $685.2M in 2025. Guidance (Q3 release, 22 Oct 2026): research and development plus selling, general and administrative costs of about $4B for 2026, including the Forte costs; the earlier 2026 figure was not found. No revenue, profit or cash guidance. Q3 2026 operating costs were $1,266M (cost of sales $165M, R&D $503M, SG&A $598M). Vision 2030: 50,000 patients treated with its medicines, ten labelled indications and five candidates in registrational development.",
+  "ltmRevenueUSDm": 5915,
+  "consensusPriceTargetUSD": 1260,
+  "analystRatingSummary": "25 analysts (S&P Global data on stockanalysis.com, updated 14 Dec 2026): consensus Buy; mean target $1,260, median $1,270, range $920 to $1,490. Consensus revenue $6.50B for 2026 and $8.27B for 2027; EPS $28.80 and $38.65. After EMPASSION (search-result snippets, 3 Dec 2026, not opened): RBC $1,300, Leerink $1,260, Wells Fargo $1,460. Visible Alpha consensus (an S&P Global note of 24 Sep 2026 seen as a search snippet): Vyvgart sales about $6.2B in 2026, $11.7B in 2030 and a peak of about $15.5B in 2036. All secondary. The trailing revenue figure is product net sales for Q4 2025 to Q3 2026 ($1,286M + $1,298M + $1,516M + $1,721M = $5,821M) plus other operating income of $94M over the same quarters, my arithmetic."
+ },
+ "otherAssetsUSDm": -13,
+ "otherAssetsNote": "Net -$13M from two items. Plus $47M for non-current investments at fair value at 31 Dec 2025 (cost $76.7M less a fair-value adjustment of $29.5M, my arithmetic from the 20-F): the AgomAb profit share and 568,182 Zai Lab shares; not marked to a later price. Minus $60M for the Unnatural Products milestones (up to $595M on development and regulatory events for a preclinical platform with no named candidate): my estimate of about 15% expected to be paid, $89M, discounted at 9% over about five years, which I charge once here because there is no drug line to carry it; the $550M paid up front is out of the cash and the platform gets no value, as the tracker gives none to a technology as such. Not valued: Zai Lab's royalties and one-time sales milestone on efgartigimod in Greater China (tiers not disclosed; collaboration revenue was $2.2M in 2025, and the tracker's Zai Lab record puts Greater China sales at a $400M peak, so at a royalty of 10%, my assumption, it would be worth roughly $150M to $200M, about $2 to $3 a share, and $1 to $6 at half and twice that rate); the supply sales to Zai Lab are in the approved Vyvgart line. AbbVie's ARGX-115 (up to $625M of milestones and royalties from mid-single digits to the low teens, no product in late development found), LEO's ARGX-112, AgomAb's ARGX-114 and the OncoVerity joint venture (cusatuzumab): not valued for lack of dated, weighted figures. The pipeline drugs without a line (ARGX-213, adimanebart, ARGX-121, ARGX-124, ARGX-109, ARGX-118, ARGX-125, TSP-101, FB102 outside coeliac disease, empasiprubart outside MMN and CIDP, the Unnatural Products peptides): no value; their research cost sits in the spending estimate. Tax: the net deferred tax asset was $1,429M at 30 Jun 2026 ($138.5M of it on tax loss carryforwards at 31 Dec 2025, plus credits including $159.4M for the innovation income deduction); the effective tax rate was about 10% in the first nine months of 2026 (tax $151M on pre-tax profit of $1,495M, of which $208M was a deferred benefit) against the engine's 21%. The tracker taxes all profit at 21% and does not value tax assets, so this is unvalued upside: each point of tax on the modelled lines is worth about $8.2 a share, and a 10% rate throughout would lift the model value from $685.63 to about $776.",
+ "thesis": {
+  "bull": [
+   "Vyvgart is the first and largest FcRn blocker: product net sales rose from $2,186M in 2024 to $4,151M in 2025 and to $1,721M in Q3 2026 alone (up 54% on the year), with about 19,000 patients on treatment at the start of 2026 and labels in generalised myasthenia gravis of every antibody type (US, May 2026), CIDP and, in Japan, immune thrombocytopenia.",
+   "The label keeps widening: a decision on children with myasthenia gravis is due in February 2027, ocular myasthenia gravis is filed, the myositis type IMNM will be filed by the end of 2026 with Breakthrough Therapy designation after ALKIVIA met its primary endpoint (p=0.0011), and an autoinjector is due in the second half of 2027.",
+   "Empasiprubart, a C2 complement antibody, met its primary endpoint against immunoglobulin in a 154-patient Phase 3 in multifocal motor neuropathy (a non-inferiority test; grip strength 18.82 kPa better, p<0.0001) and was superior on the key secondary endpoints, and two Phase 3 trials in CIDP read out in the second half of 2027.",
+   "Protection is long for a drug already selling $6.9B a year: US reference-product exclusivity to December 2033 and composition patents to 2036 in the US and 2037 in Europe, and Vyvgart is reported to be exempt from Medicare price-setting while all its uses are orphan diseases.",
+   "The company earns its keep: operating profit of $1,372M in nine months of 2026, a gross margin of about 90%, no debt, about $3.15B of cash after two acquisitions, and an effective tax rate near 10%."
+  ],
+  "bear": [
+   "Almost all of the value is one product family: Vyvgart's approved uses are 89% of the modelled drug value, and composition patents end in 2036, so a biosimilar can enter about nine years from now.",
+   "Rivals multiply in myasthenia gravis: nipocalimab, rozanolixizumab and zilucoplan are sold, two more drugs (gefurulimab, a weekly C5 inhibitor, and cemdisiran, an injection every three months) were approved in the US in November 2026, IMVT-1402 reports in 2027, Descartes-08 has a Phase 3 readout in early 2027, and CAR-T and T-cell-engager programmes follow.",
+   "Wider uses have failed as often as they have worked: Sjogren's disease (stopped for futility, October 2026), thyroid eye disease (December 2025), lupus nephritis and dermatomyositis on its own (p=0.1093) all missed, and the share price fell 11.8% on the Sjogren's news.",
+   "Growth is not smooth: sales rose only 1% from Q4 2025 to Q1 2026 before 17% and 14% in the next two quarters, and the releases give no reason for the pause.",
+   "Spending is large and rising: research plus selling and administration is guided at about $4B for 2026, and $2.6B was spent on two acquisitions in 2026 (Forte and Unnatural Products) whose drugs are early or preclinical.",
+   "US pricing policy is a risk to a drug listed at about $17,000 a dose: a non-orphan approval such as Graves' disease would start a Medicare clock, the proposed international-reference models could reach Part B drugs, and the subcutaneous and intravenous forms are treated as separate products for negotiation."
+  ],
+  "keyDebate": "How large and how long does Vyvgart get? The model has the approved uses rising from $6.9B a year today to $10.8B by about 2031 and holding to the end of composition patents in 2036, with all the efgartigimod lines together at $13.3B before odds; consensus has about $15.5B in 2036, in the dollars of that year. The share price needs about $25.5B across the efgartigimod lines on the same exclusivity (about $28.1B for the value after costs to equal it), or exclusivity well past 2036 on a successor the model does not count."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Supplemental BLA for Vyvgart Hytrulo in immune-mediated necrotising myopathy (IMNM) submitted to the FDA (Breakthrough Therapy designation)",
+   "assetId": "efgartigimod-imnm",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 92,
+   "winLooksLike": "Submitted by 31 Dec 2026, with the company confirming the filing and asking for priority review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "2026 (guided; registry start September 2026, not yet recruiting in October)",
+   "certainty": "guided",
+   "event": "Adimanebart (ARGX-119) Phase 3 in congenital myasthenic syndromes begins (NCT07746089, 105 patients, placebo-controlled; registry primary completion October 2030)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "First patient dosed by early 2027 and the Phase 1b numbers, released so far only as consistent improvements, shown in full.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07746089"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "February 2027 (FDA goal date, priority review)",
+   "certainty": "fixed",
+   "event": "FDA decision on Vyvgart and Vyvgart Hytrulo in children with generalised myasthenia gravis",
+   "assetId": "efgartigimod-approved-uses",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 92,
+   "winLooksLike": "Approval for children aged 12 and over, or younger, in both forms; the use is small (about 25 to 38 per million US children) and is folded into the approved line.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-02-25",
+   "dateLabel": "25 Feb 2027",
+   "certainty": "guided",
+   "event": "Fourth-quarter and 2026 results: Q4 Vyvgart sales against the $1.97B or so that consensus implies, patients on treatment, 2027 spending guidance, timing of the empasiprubart MMN filing",
+   "assetId": "efgartigimod-approved-uses",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "Q4 product sales of about $1.95B or more (consensus 2026 revenue of $6.50B less $4,534M through Q3, my arithmetic), a patient count above 30,000, research plus selling and administration guided below about $5B for 2027, and a filing date for empasiprubart.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "About 60 days after submission (estimated)",
+   "certainty": "estimated",
+   "event": "FDA accepts the IMNM filing; review type and goal date",
+   "assetId": "efgartigimod-imnm",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Accepted with priority review (Breakthrough Therapy helps) and a goal date about the end of June 2027 (a standard review would give about the end of October 2027); the model assumes a launch at about the start of the fourth quarter of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926124180/tm2629301d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (estimated from the guided 2027 timing)",
+   "certainty": "estimated",
+   "event": "Rival readout: Phase 3 AURORA of Descartes-08 (Cartesian; mRNA CAR-T, six outpatient infusions) in generalised myasthenia gravis; a BLA is planned for mid-2027",
+   "assetId": "efgartigimod-approved-uses",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "For argenx: a modest or failed result, or responses that fade within a year, so that a one-time cell therapy does not draw refractory patients off chronic FcRn treatment. The tracker's Cartesian record gives AURORA 48% odds of approval.",
+   "sourceUrl": "https://biospace.com/press-releases/cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided; slipped from Q4 2026; registry primary completion June 2028)",
+   "certainty": "guided",
+   "event": "ADVANCE-NEXT topline: intravenous efgartigimod in adults with primary immune thrombocytopenia (NCT06544499, 69 planned), the second trial the US and EU need",
+   "assetId": "efgartigimod-itp-us-eu",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "A sustained platelet response significantly above placebo, in line with ADVANCE-IV, which won approval in Japan, and not the miss of the subcutaneous ADVANCE-SC trial in 2023.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "date": "2027-04-29",
+   "windowEnd": "2027-04-29",
+   "dateLabel": "29 Apr 2027",
+   "certainty": "guided",
+   "event": "Q1 2027 results (the quarter that grew only 1% in 2026)",
+   "assetId": "efgartigimod-approved-uses",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Sales up on Q4 2026 rather than flat, with patient additions in myasthenia gravis and CIDP given.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (my estimate; no date given)",
+   "certainty": "estimated",
+   "event": "BLA submission for empasiprubart in multifocal motor neuropathy in the US, and a filing in the EU (orphan designation since June 2025)",
+   "assetId": "empasiprubart-mmn",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Submitted by the third quarter of 2027 on EMPASSION and the ARDA Phase 2, with full data shown at a medical meeting first; the model assumes an FDA decision about mid-2028 on a standard review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926133612/tm2631030d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (no FDA date disclosed; a standard review from a filing by Q3 2026 points to mid-2027, my inference)",
+   "certainty": "estimated",
+   "event": "FDA decision on Vyvgart in ocular myasthenia gravis (ADAPT OCULUS: p=0.012)",
+   "assetId": "efgartigimod-approved-uses",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Approval for ocular-only disease, the first targeted drug there; the use is folded into the approved line at about 1,500 US patients at peak.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926020017/tm267379d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (company guidance as reported by a secondary source)",
+   "certainty": "guided",
+   "event": "Rival readout: potentially registrational IMVT-1402 trials in myasthenia gravis and Graves' disease (Immunovant)",
+   "assetId": "efgartigimod-graves-disease",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For argenx: an effect in myasthenia gravis no larger than Vyvgart's, and in Graves' disease a positive result that validates FcRn blockade there (which helps argenx's own VitaliThy trials) without a large lead in time.",
+   "sourceUrl": "https://finviz.com/news/418908/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026"
+  },
+  {
+   "date": "2027-07-22",
+   "windowEnd": "2027-07-22",
+   "dateLabel": "22 Jul 2027",
+   "certainty": "guided",
+   "event": "First-half 2027 results",
+   "assetId": "efgartigimod-approved-uses",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Sales growing at 10% or more a quarter, with the effect of the November 2026 complement approvals on new myasthenia gravis patients stated.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "End of June to end of October 2027 (estimated: a filing at the end of 2026; six months if the supplement gets priority review, ten if not; the review type is not known)",
+   "certainty": "estimated",
+   "event": "FDA decision on Vyvgart Hytrulo in IMNM",
+   "assetId": "efgartigimod-imnm",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Approval for IMNM in adults on the ALKIVIA data, with no request for a further trial; the odds shown are the model's approval odds.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926097589/tm2623372d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided)",
+   "certainty": "guided",
+   "event": "Vyvgart Hytrulo autoinjector launches for all approved uses",
+   "assetId": "efgartigimod-approved-uses",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Launched on time across myasthenia gravis and CIDP, holding self-injecting patients against gefurulimab's weekly autoinjector.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided; registry primary completion September and 7 October 2027)",
+   "certainty": "guided",
+   "event": "Topline from EMVIGORATE (empasiprubart against immunoglobulin, 218 patients) and EMNERGIZE (against placebo, 160 patients) in CIDP",
+   "assetId": "empasiprubart-cidp",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Both trials positive: at least as many patients improving as on immunoglobulin in EMVIGORATE, or more (the registry does not say which test applies), and a clear effect against placebo in EMNERGIZE, after Sanofi's C1s antibody riliprubart stopped a CIDP trial in June 2026 as unlikely to work.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "date": "2027-09-28",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Registry primary completion 28 Sep 2027 (estimated); results later",
+   "certainty": "estimated",
+   "event": "EPIC (NCT07217587, Johnson & Johnson): nipocalimab against intravenous efgartigimod in 115 adults with generalised myasthenia gravis; primary endpoint the fall in total IgG, a biomarker",
+   "assetId": "efgartigimod-approved-uses",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "For argenx: no clinically meaningful difference on MG-ADL or QMG (secondary endpoints); the trial is not powered as an efficacy comparison.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07217587"
+  },
+  {
+   "date": "2027-10-21",
+   "windowEnd": "2027-10-21",
+   "dateLabel": "21 Oct 2027",
+   "certainty": "guided",
+   "event": "Q3 2027 results",
+   "assetId": "efgartigimod-approved-uses",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "The first quarter with IMNM and ocular myasthenia gravis on the label, and spending in line with guidance.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Not dated (my estimate)",
+   "certainty": "estimated",
+   "event": "FB102 Phase 3 in coeliac disease starts, and the registrational trial in dermatomyositis starts (both planned; no dates given)",
+   "assetId": "fb102-celiac-disease",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Two Phase 3 trials in coeliac disease agreed with the FDA on a histology and symptom endpoint, and a dermatomyositis trial powered for the effect ALKIVIA saw (14.5 points on the Total Improvement Score).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926114491/tm2627263d1_ex99-1.htm"
+  },
+  {
+   "date": "2028-02-25",
+   "windowEnd": "2028-03-05",
+   "dateLabel": "Late Feb 2028 (estimated from the last two years)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2027 results with 2028 guidance",
+   "assetId": "efgartigimod-approved-uses",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "2027 product sales at or above the $8.27B consensus revenue figure, and the US launch plans for empasiprubart.",
+   "sourceUrl": "https://stockanalysis.com/stocks/argx/forecast/"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-08-31",
+   "dateLabel": "About mid-2028 (estimated: a mid-2027 filing and a standard review)",
+   "certainty": "estimated",
+   "event": "FDA decision on empasiprubart in multifocal motor neuropathy",
+   "assetId": "empasiprubart-mmn",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 87,
+   "winLooksLike": "Approval for adults with MMN with the results against immunoglobulin in the label, IV every four weeks; the odds shown are the model's approval odds.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926133612/tm2631030d1_ex99-1.htm"
+  },
+  {
+   "date": "2028-05-31",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "About mid-2028 (estimated: a filing late in 2027 and a ten-month review)",
+   "certainty": "estimated",
+   "event": "FDA decision on intravenous efgartigimod in adults with primary immune thrombocytopenia, if ADVANCE-NEXT is positive",
+   "assetId": "efgartigimod-itp-us-eu",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Approval for adults with chronic ITP after earlier treatment; the odds shown are the model's approval odds, which include the readout.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "efgartigimod-approved-uses",
+   "drug": "efgartigimod alfa",
+   "brand": "Vyvgart (IV); Vyvgart Hytrulo (US), Vyvgart SC (EU), Vyvdura (Japan) under the skin",
+   "codes": "ARGX-113",
+   "indication": "Approved uses together: generalised myasthenia gravis in adults of every antibody type (US since May 2026; AChR-antibody-positive elsewhere), CIDP, and primary immune thrombocytopenia in Japan; children with generalised myasthenia gravis (FDA decision February 2027) and ocular myasthenia gravis (filed) folded in",
+   "modality": "antibody Fc fragment",
+   "target": "FcRn",
+   "mechanism": "A human IgG1 Fc fragment with ABDEG mutations that binds the neonatal Fc receptor more tightly than IgG does, so IgG, including the disease-causing autoantibodies, is degraded instead of recycled; antibody production itself is not touched. Given into a vein, or under the skin with Halozyme's hyaluronidase (ENHANZE) from a vial or a prefilled syringe, weekly in cycles or continuously.",
+   "stage": "Approved",
+   "stageDetail": "FDA approved IV Vyvgart for AChR-antibody-positive generalised myasthenia gravis on 17 Dec 2021 and Vyvgart Hytrulo in June 2023; Hytrulo for CIDP in June 2024; the prefilled syringe on 10 Apr 2025; and both forms for all adult generalised myasthenia gravis regardless of antibody status on 8 May 2026 (ADAPT SERON). EU: authorised 10 Aug 2022, subcutaneous form November 2023, CIDP 20 Jun 2025. Japan: IV, Vyvdura, CIDP (December 2024) and primary ITP (IV, 26 Mar 2024). More than 30 countries in all. Pending: children with generalised myasthenia gravis (sBLA under priority review, FDA goal date February 2027) and ocular myasthenia gravis (sBLA submitted by Q3 2026, no goal date disclosed). Autoinjector launch guided for the second half of 2027.",
+   "designations": "US orphan drug designation and Fast Track in generalised myasthenia gravis (FDA release seen in a search summary only); EU orphan designations in myasthenia gravis (2018) and CIDP (2022), with the current status of EU orphan market exclusivity not found. US orphan exclusivity periods by use were not found.",
+   "rights": "Worldwide rights except Greater China (Mainland China, Hong Kong, Macau and Taiwan), licensed to Zai Lab in January 2021: argenx sells it supply (booked as product sales: $67.9M in 2025, $11M in Q3 2026) and is owed a one-time sales milestone and tiered royalties (rates not disclosed). Owed by argenx: royalties to Halozyme on unit sales of the ENHANZE forms (rate not disclosed; booked in cost of sales) and up to $40M of remaining FcRn milestones; a royalty of no more than 1% of net sales to the University of Texas on the ABDEG technology. Own sales forces in the US, Japan, Europe and Canada; distributors elsewhere. Supply from Lonza and Fujifilm under commitments of about $1.2B.",
+   "econType": "owned",
+   "netMarginPct": 66,
+   "econNote": "Product-level margin at maturity, before research and before corporate cost, which the spending estimate carries. US (about 85% of sales; $1,471M of $1,721M in Q3 2026) at about 71%: cost of sales of about 11% of sales including the Halozyme royalty (9.6% in Q3 2026 and 10.9% in 2025; the royalty is inside cost of sales and the subcutaneous share is rising) and selling, marketing and distribution of about 18% (today's selling and administration is 26% of sales with general and administrative cost inside it, and the field force will not grow in line with sales). Outside the US (about 15%) at about 45%, my estimate: prices the company calls significantly lower, a 7.8% cost-effectiveness cut in Japan, the same cost per dose and distributors in smaller countries. 0.85 x 71 + 0.15 x 45 = about 67%, less about 1 point for the University of Texas royalty in case it is not already in cost of sales = 66%. Today's margin on the same definition is about 64% (Q3 2026: cost of sales 9.6% and selling and administration without the $150M of Forte costs 26.0%). The Halozyme rate is my estimate: Halozyme booked $157.2M of Vyvgart Hytrulo royalties in 2025 (its 10-K), 3.8% of argenx's $4,151M of total product sales; argenx does not split sales by form, so if the subcutaneous forms were 50% to 60% of 2025 sales the rate on them was about 6% to 7.5%. Against the tracker: Ascendis's Yorvipath 64%, Alnylam's vutrisiran 54% after a 25% to 30% royalty to Sanofi, Denali at the rare-disease benchmark; 66% sits at the tracker's usual 60 to 70 for an owned specialty drug.",
+   "peakSalesUSDm": 10800,
+   "peakSalesBasis": "My estimate, built from patients; worldwide end-market sales of the approved uses about 2031. Today: product net sales of $4,151M in 2025 and $1,721M in Q3 2026, a run-rate of $6,884M (US $5,884M, Japan $324M, rest of world $632M, supply to Zai Lab $44M), which is the starting point of this line. Revenue per patient: about 19,000 patients were on treatment at the start of 2026 (release of 12 Jan 2026 and the Q4 2025 slides; no date and no definition of the count are given), against Q4 2025 sales outside the Zai Lab supply of $1,260M, $5,040M a year: about $265,000 per patient-year across all regions (my arithmetic). For the US I take about $300,000 net: the prefilled syringe lists at $17,066.64 a dose (October 2026), and provisions for rebates and other deductions were $736M in the first half of 2026 against net sales of $2,813M, about 21% of gross (my arithmetic), so about $13,500 net a dose and about 22 doses, roughly five or six four-week cycles, a year. On those prices the Q3 2026 US run-rate is about 19,600 US patient-years. The company's own figures are claims: 60,000 US myasthenia gravis patients addressable by 2030 (17,000 at launch; about 11,000 newly eligible with the seronegative label), 42,000 diagnosed with CIDP in the US (about 24,000 treated, my inference from the slides), and an aim to treat 50,000 patients worldwide with its medicines by 2030. Peak, US: generalised myasthenia gravis, about 124,000 diagnosed people with myasthenia gravis (37 per 100,000, Muscle Nerve 2024, at about 335M people), about 85% generalised, about 105,000; I assume about 42,000 of them on a targeted drug at peak (70% of the company's addressable figure) and Vyvgart keeping about 48% of those, about 20,000 patient-years, plus about 1,500 in ocular myasthenia gravis (my assumption) and about 200 children (25 to 38 per million US children are diagnosed) = 21,700; CIDP, about 7,500 patient-years, 31% of the treated 24,000 (it is the only approved drug other than immunoglobulin, 85% to 90% of its CIDP patients came from immunoglobulin, and 66% responded in ADHERE's open-label stage). US: 29,200 x $300,000 = $8.76B. Outside the US: Japan and the rest of the world sell $956M a year today; I take about $2.0B at peak (CIDP approved in the EU in June 2025, more countries reimbursing, about 14,000 patient-years at about $140,000), plus about $50M of supply to Zai Lab. Total about $10.8B, about 43,500 patient-years outside China, against the company's aim of 50,000 patients by 2030 for all uses including China and uses not yet approved. Growth so far: 54% on the year in Q3 2026 (as the release states it; 53% on the reported figures), but only 1% from Q4 2025 to Q1 2026 before 17% and 14%; the releases give no reason for the flat quarter, and the second quarter included about $25M once in Japan. Patients counted once against the tracker's rival records in generalised myasthenia gravis: Immunovant's IMVT-1402 about 3,500 US patients, Cartesian's Descartes-08 about 2,800, Kyverna's miv-cel about 900 treatments a year; with this line's 20,000, about 27,000 of about 105,000 US generalised patients, leaving room inside the company's 60,000 for the complement drugs, rozanolixizumab, nipocalimab and inebilizumab, which the tracker does not model. In CIDP, this line's 7,500, empasiprubart's 3,000 and IMVT-1402's 2,300 make about 12,800 of about 24,000 treated. Published: consensus (Visible Alpha, September 2026) has Vyvgart at $11.7B in 2030 and about $15.5B at a peak in 2036 for all uses; UBS is reported at about $18B probability-adjusted and Morningstar at more than $14B with new uses (undated, secondary). All the efgartigimod lines here together come to $13.3B before odds, below consensus because the model ends growth in the approved uses about 2031 and has exclusivity end in 2036, and because consensus is in the dollars of each year while the model's peaks are in today's: at 2% a year $11.7B in 2030 is about $10.8B today and $15.5B in 2036 about $12.7B (my arithmetic). Range: about $8.5B if the new complement drugs, IMVT-1402 and a cell therapy take most new patients from 2028 (a third of new patients lost from 2028 alone gives about $9.9B) to about $13B if the US reaches 35,000 patient-years.",
+   "currentAnnualSalesUSDm": 6884,
+   "launchYear": 2021.96,
+   "yearsToPeak": 9.5,
+   "loeYear": 2036,
+   "loeBasis": "Composition-of-matter patents run to 2036 in the US and 2037 in Europe, with a base of 2034 in many other countries (20-F); US reference-product exclusivity runs 12 years from the first licence of 17 Dec 2021, to December 2033, and European regulatory protection to August 2032. A biosimilar could be approved from December 2033 but would face the patents to 2036; no patent challenge, Purple Book listing or biosimilar filing was found. I set 2036.0 for the whole line, because about 85% of sales are in the US; Europe (2037) runs a little later and some other countries (2034) earlier. The US composition patent 10,316,073 shows an adjusted expiration of 7 Mar 2036 on Google Patents (a database, not a legal record; read at the second check); 2036.0 is kept as the cautious figure, and 2036.18 would give $691.64. Not counted as an extension: the co-formulation patent applications with Halozyme, which would run into the 2040s if granted (Halozyme's own US rHuPH20 patent ends in 2027), and the monthly successor ARGX-213, which has not started Phase 3. With exclusivity ending at the US regulatory date (2033.96) the model value is $607.93 a share; two years shorter (2034) $609.65; three years shorter (2033) $566.69. Medicare: Vyvgart is reported (a Health Affairs exhibit seen as a search summary) to be exempt from price-setting as a drug with only orphan uses. Without that exemption the IV form, licensed in December 2021, could have a set price from 2035 at the earliest, a year before the patents end; the subcutaneous form is treated as a separate product (licensed June 2023, so 2037 at the earliest). Under the 2025 law the clock starts only with the first non-orphan approval: a Graves' disease approval, modelled for about 2030, would be that, and the earliest set price would then fall about 2043, after the patents.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved; the odds are 100%. The $40M is the remaining FcRn milestones owed to Halozyme, charged in full. The decisions on children (February 2027) and ocular myasthenia gravis (2027) are folded into the peak: together about 1,700 US patient-years, about $0.5B of the $10.8B. Ocular myasthenia gravis met its primary endpoint in ADAPT OCULUS (p=0.012) and children's use rests on two small open-label studies of drug levels.",
+   "keyTrial": "ADAPT (AChR-antibody-positive generalised myasthenia gravis, IV, placebo-controlled); ADAPT SERON (NCT06298552, 119 AChR-antibody-negative patients); ADAPT-SC (subcutaneous bridge on IgG reduction); ADHERE (NCT04281472, CIDP: 322 in open-label stage A, 221 responders randomised to drug or placebo); ADVANCE-IV (primary ITP, the basis of Japan's approval); ADAPT OCULUS (NCT06558279, 141 patients with ocular myasthenia gravis, prefilled syringe); ADAPT JR (children, NCT04833894 and NCT06392386).",
+   "efficacy": "US label: MG-ADL responders 67.7% against 29.7% (p<0.0001) and QMG responders 63.1% against 14.1% in ADAPT; ADAPT SERON week-4 MG-ADL difference -1.46 (p=0.0068), with about 5 points of improvement kept to week 52; ADHERE hazard ratio for relapse 0.394 (95% CI 0.253 to 0.614), with 66.5% (214 of 322) responding in stage A; ADAPT OCULUS MGII score -4.04 against -1.99 (p=0.012). In US practice (more than 1,100 patients) MG-ADL improved 4.7 points when started within a year of diagnosis and 3.5 points after more than three years; 87% of patients switched from immunoglobulin stayed on Hytrulo through 12 weeks.",
+   "safety": "No boxed warning. Warnings for infections, hypersensitivity (including anaphylaxis and hypotension after IV infusions in post-marketing use) and infusion or injection reactions. Respiratory infection 33% against 29%, headache 32% against 29%, urinary tract infection 10% against 5%; injection-site reactions 38% in subcutaneous myasthenia gravis use and 15% against 6% in CIDP. No new safety signal in any 2025 or 2026 trial release.",
+   "evidenceGaps": "No split of sales by use, form or region beyond the slides' US, Japan, rest of world and Zai Lab supply. No patient count since the start of 2026 and no gross-to-net figure. No reason given for the flat first quarter of 2026. US orphan exclusivity periods, the status of EU orphan exclusivity and the Halozyme royalty rate and its step-downs were not found. The goal date for ocular myasthenia gravis is not disclosed.",
+   "nextCatalyst": "FDA decision on children with generalised myasthenia gravis (February 2027); 2026 results on 25 Feb 2027; ocular myasthenia gravis decision in 2027; autoinjector in the second half of 2027.",
+   "competition": "Generalised myasthenia gravis: FcRn blockers Rystiggo (rozanolixizumab, UCB; EUR 192M in the first half of 2026) and Imaavy (nipocalimab, Johnson & Johnson; not broken out, IV every two weeks); complement inhibitors Ultomiris and Soliris (AstraZeneca; Soliris losing ground to biosimilars), Zilbrysq (zilucoplan, UCB; EUR 139M in the first half of 2026), and from November 2026 gefurulimab (AstraZeneca, a weekly self-injected C5 inhibitor; MG-ADL 1.6 points better than placebo at week 26) and cemdisiran (Regeneron, every three months; 2.3 points at week 24; boxed warning); the CD19 antibody Uplizna (Amgen, twice a year; $451M in Q3 2026 for all uses). Coming: IMVT-1402 (results 2027), claseprubart (Dianthus, Phase 3), Descartes-08 (Phase 3 result early 2027), KYV-101 and other CAR-T treatments, telitacicept (global Phase 3 2027, per the tracker's myasthenia gravis comparison, not re-checked) and T-cell engagers (UCB bought Candid for $2B in May 2026). Johnson & Johnson is running a head-to-head biomarker trial of nipocalimab against IV Vyvgart (EPIC). CIDP: immunoglobulin (IV and subcutaneous) is the standard; Sanofi stopped a Phase 3 of riliprubart in June 2026; IMVT-1402 reports in CIDP in 2028; argenx's own empasiprubart reads out in 2027.",
+   "categoryName": "Myasthenia gravis (generalized and ocular)",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Rystiggo (rozanolixizumab), Imaavy (nipocalimab), Ultomiris (ravulizumab), Soliris (eculizumab) and biosimilars, Zilbrysq (zilucoplan), gefurulimab, cemdisiran, Uplizna (inebilizumab), IMVT-1402, claseprubart, Descartes-08, KYV-101, telitacicept; in CIDP immunoglobulin.",
+   "risks": [
+    "Two new complement drugs (November 2026), IMVT-1402 and a cell therapy take new myasthenia gravis patients faster than assumed",
+    "A biosimilar from 2036, or earlier if the patents are challenged after December 2033",
+    "US pricing: a non-orphan approval that starts the Medicare clock, international-reference models for Part B drugs, or a most-favoured-nation agreement",
+    "Growth stalls again as in Q1 2026, with no reason given",
+    "The Halozyme royalty, undisclosed, rises with the subcutaneous share"
+   ],
+   "sources": [
+    {
+     "name": "argenx Q3 2026 results release (6-K exhibit)",
+     "date": "2026.10.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+    },
+    {
+     "name": "argenx Q3 2026 results presentation (6-K exhibit 99.2; sales by region)",
+     "date": "2026.10.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000034/argxq326.htm"
+    },
+    {
+     "name": "argenx Q4 and full-year 2025 results presentation (patients on treatment, addressable patients)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000010/argxq4slides_final.htm"
+    },
+    {
+     "name": "argenx Q2 2026 results presentation (seronegative eligibility, CIDP patients)",
+     "date": "2026.07.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000033/argxq226slides.htm"
+    },
+    {
+     "name": "argenx Half-Year 2026 Financial Report (6-K; shares, rebate provisions, sales by country)",
+     "date": "2026.07.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000033/argx-20260630_d2.htm"
+    },
+    {
+     "name": "argenx Form 20-F for 2025 (patents, exclusivity, licences)",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000032/argx-20251231.htm"
+    },
+    {
+     "name": "argenx release: FDA approval for all adult generalised myasthenia gravis (6-K)",
+     "date": "2026.05.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926058143/tm2614130d1_ex99-1.htm"
+    },
+    {
+     "name": "argenx release: ADAPT OCULUS topline (6-K)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926020017/tm267379d1_ex99-1.htm"
+    },
+    {
+     "name": "Vyvgart Hytrulo US label (DailyMed, revised 5/2026)",
+     "date": "2026.11.17",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7104d9e5-9910-47f5-9a93-741ac50f43b6"
+    },
+    {
+     "name": "argenx state price disclosures (wholesale acquisition cost)",
+     "date": "2026.12.18",
+     "url": "https://argenx.com/regulations"
+    },
+    {
+     "name": "Halozyme Form 10-K for 2025 (Vyvgart Hytrulo royalties, rHuPH20 patents)",
+     "date": "2026.02.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000024/halo-20251231.htm"
+    },
+    {
+     "name": "Muscle Nerve 2024: US diagnosed prevalence of myasthenia gravis",
+     "date": "2024.02.01",
+     "url": "https://doi.org/10.1002/mus.28006"
+    },
+    {
+     "name": "KFF: orphan drug changes to Medicare negotiation in the 2025 law",
+     "date": "2025.10.20",
+     "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+    },
+    {
+     "name": "Health Affairs Forefront exhibit: orphan-only drugs exempt from negotiation (seen as a search summary)",
+     "date": "2025.08.26",
+     "url": "https://www.healthaffairs.org/do/10.1377/forefront.20250826.624663/full/media/chen_exhibit2.pdf"
+    },
+    {
+     "name": "AJMC: FDA approves gefurulimab",
+     "date": "2026.11.16",
+     "url": "https://www.ajmc.com/view/fda-approves-weekly-gefurulimab-for-generalized-myasthenia-gravis"
+    },
+    {
+     "name": "AJMC: FDA approves cemdisiran",
+     "date": "2026.11.19",
+     "url": "https://www.ajmc.com/view/fda-approves-first-sirna-therapy-for-achr-positive-myasthenia-gravis"
+    },
+    {
+     "name": "S&P Global Market Intelligence: Vyvgart consensus sales (seen as a search snippet)",
+     "date": "2026.09.24",
+     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/09/vyvgart-s-expanding-pipeline-supports-argenx-s-long-term-sales-potential"
+    },
+    {
+     "name": "Google Patents: US 10,316,073 B2 (efgartigimod composition patent; adjusted expiration, a database and not a legal record)",
+     "date": "2026.12.18",
+     "url": "https://patents.google.com/patent/US10316073B2/en"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04281472 (ADHERE)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT04281472"
+    },
+    {
+     "name": "argenx release: 2026 strategic priorities (6-K; patients on treatment)",
+     "date": "2026.01.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926002867/tm262664d1_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "efgartigimod-imnm",
+   "drug": "efgartigimod alfa",
+   "brand": "Vyvgart Hytrulo",
+   "codes": "ARGX-113",
+   "indication": "Immune-mediated necrotising myopathy (IMNM) in adults",
+   "modality": "antibody Fc fragment",
+   "target": "FcRn",
+   "mechanism": "The same drug: lowering IgG removes the anti-SRP and anti-HMGCR autoantibodies that drive this muscle disease. Given under the skin.",
+   "stage": "Phase 3",
+   "stageDetail": "ALKIVIA (NCT05523167; 265 randomised in all, 175 in the Phase 3 portion) met its primary endpoint on 17 Aug 2026: the Total Improvement Score at week 52 was 15.4 points better than placebo in IMNM and dermatomyositis combined (p=0.0011); in IMNM alone 14.8 points (45.05 against 30.24, p=0.0048). The company plans to submit an sBLA for IMNM only by the end of 2026, with Breakthrough Therapy designation; not yet confirmed as submitted at 18 Dec 2026, so the stage stays Phase 3. Launch modelled about the start of the fourth quarter of 2027 (a submission at the end of 2026; a supplement is reviewed in six months with priority review, to about the end of June 2027, and in ten months without, to about the end of October 2027; the review type is not known, and the launch date lies between the two, my estimate).",
+   "designations": "Breakthrough Therapy designation in IMNM (Q3 2026 release).",
+   "rights": "As for the approved uses: worldwide except Greater China (Zai Lab enrolled Chinese patients into ALKIVIA); the Halozyme and University of Texas royalties apply.",
+   "econType": "owned",
+   "netMarginPct": 66,
+   "econNote": "The same product, prices and royalties as the approved uses, where the build-up is given; neuromuscular specialists already call on by the same field force. The extra sales could carry a higher margin; I have not counted that.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate. The company counts about 70,000 US patients with dermatomyositis, IMNM and polymyositis, split 40,000, 20,000 and 10,000 (the slide text that maps each figure to a disease was scrambled); no peer-reviewed count was found, and the tracker's Cabaletta record finds independent counts of dermatomyositis at about half the company's. I take about 15,000 US patients with IMNM, about 40% of them (6,000) with disease active enough after steroids and immunosuppressants, often with immunoglobulin, to need a targeted drug, and Vyvgart, the first such drug approved, treating about 40% of those at peak: about 2,400 patient-years at about $280,000 (a little below the approved line's $300,000 for patients who stop) = $0.67B, plus about $0.13B in Europe, Japan and elsewhere after later filings, about $0.8B. In ALKIVIA patients were dosed every week for 52 weeks (release of 7 Nov 2026), as in CIDP and unlike the cycles used in myasthenia gravis, so revenue per treated patient may be above the $280,000 assumed; not raised, because the label's dosing and the price are not known. No published estimate by use was found; the Visible Alpha note gives risk-adjusted sales of $51M in 2027, $301M in 2028 and $1.3B in 2030 for an unnamed new use due next year, which may be this one. None of these patients is in the approved line, and the tracker's Cabaletta record leaves IMNM out of its myositis line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.75,
+   "yearsToPeak": 6,
+   "loeYear": 2036,
+   "loeBasis": "The same molecule and the same patents and exclusivity as the approved uses: composition patents to 2036 in the US. A new use gets no new reference-product period.",
+   "remainingDevCostUSDm": 30,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%. The tracker's rule after a positive pivotal readout on the primary endpoint with no safety signal is 85% to 92%. Up: ALKIVIA is randomised, placebo-controlled and 52 weeks long, the effect in IMNM is large (14.8 points on the Total Improvement Score, p=0.0048), the filing is supported by a Breakthrough Therapy designation in IMNM (Q3 2026 release and the release of 7 Nov 2026; neither gives the date of the grant), and the drug's safety is known from five years on the market. Down, 5 points below the bottom of that range: the primary endpoint was met in IMNM and dermatomyositis combined and the filing rests on the IMNM analysis alone, which the release calls prespecified without saying whether it was controlled for multiple testing. The daily rules' cap of 75% for a result that is only part of the picture is written for a cohort whose other cohorts feed the same drug line, which is not the case here (dermatomyositis has its own line), so I sit between that cap and the 85% floor because the IMNM result is significant on its own. 80%, against the tracker's 77% for Celldex's barzolvolimab (two positive Phase 3 trials, safety questions open) and 85% for Alumis (clean positive Phase 3). Next step 90%: the filing is submitted and accepted for review.",
+   "keyTrial": "ALKIVIA (NCT05523167): Phase 2/3, randomised, double-blind, placebo-controlled, subcutaneous efgartigimod in adults with IMNM or dermatomyositis (an antisynthetase syndrome group was part of the design and is not reported); primary endpoint the Total Improvement Score at week 52.",
+   "efficacy": "Total Improvement Score at week 52: IMNM and dermatomyositis together 15.4 points better than placebo (p=0.0011); IMNM 45.05 against 30.24 (difference 14.8, p=0.0048); dermatomyositis 51.51 against 36.96 (difference 14.5, p=0.1093, not significant).",
+   "safety": "No new safety signal reported in the ALKIVIA releases; the safety table was not found in the sources read.",
+   "evidenceGaps": "The IMNM numbers by arm, the secondary endpoints and the safety table were not found; why the antisynthetase group is not reported is not stated. No independent count of US patients with IMNM. The filing had not been confirmed as submitted on 18 Dec 2026.",
+   "nextCatalyst": "sBLA submission by the end of 2026; FDA acceptance about February 2027; a decision between about the end of June 2027 (priority review) and about the end of October 2027 (standard review), my estimate.",
+   "competition": "No drug is approved for IMNM; immunoglobulin is used. Cell therapies in myositis (Cabaletta's rese-cel in dermatomyositis and antisynthetase syndrome; IMNM is no longer in its registrational plan) and other FcRn blockers could follow.",
+   "categoryName": "Idiopathic inflammatory myopathies",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Immunoglobulin (off label), rese-cel (Cabaletta, CD19 CAR-T, dermatomyositis and antisynthetase syndrome), other FcRn blockers.",
+   "risks": [
+    "The FDA asks for a confirmatory trial because the primary endpoint was the combined group",
+    "Fewer US patients with IMNM than the company counts",
+    "Payers require immunoglobulin first"
+   ],
+   "sources": [
+    {
+     "name": "argenx release: ALKIVIA Phase 3 topline (6-K)",
+     "date": "2026.08.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926097589/tm2623372d1_ex99-1.htm"
+    },
+    {
+     "name": "argenx release: ALKIVIA data at ACR 2026 (6-K)",
+     "date": "2026.11.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926124180/tm2629301d1_ex99-1.htm"
+    },
+    {
+     "name": "argenx Q3 2026 results release (6-K exhibit)",
+     "date": "2026.10.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+    },
+    {
+     "name": "argenx Q1 2026 results presentation (myositis patients)",
+     "date": "2026.05.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000162828026031739/argxq1slides.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05523167 (ALKIVIA)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT05523167"
+    }
+   ]
+  },
+  {
+   "id": "efgartigimod-dermatomyositis",
+   "drug": "efgartigimod alfa",
+   "brand": "Vyvgart Hytrulo",
+   "codes": "ARGX-113",
+   "indication": "Dermatomyositis in adults",
+   "modality": "antibody Fc fragment",
+   "target": "FcRn",
+   "mechanism": "The same drug: lowering IgG and the myositis-specific autoantibodies.",
+   "stage": "Phase 3",
+   "stageDetail": "In ALKIVIA the dermatomyositis group improved 14.5 points more than placebo on the Total Improvement Score at week 52, close to the IMNM effect, but the difference was not significant (p=0.1093). The company plans an additional registrational study in dermatomyositis; no design, size or start date has been given. A separate empasiprubart proof-of-concept study in dermatomyositis was stopped in 2025 for enrolment problems. Timeline, my estimate: the new trial starts in the second half of 2027 at the earliest, reads out in 2030 after 52 weeks of treatment, and a supplemental filing with a ten-month review leads to a launch about mid-2031.",
+   "designations": "None found for dermatomyositis.",
+   "rights": "As for the approved uses.",
+   "econType": "owned",
+   "netMarginPct": 66,
+   "econNote": "The same margin as the approved uses, where the build-up is given.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate. The tracker's Cabaletta record puts US dermatomyositis at about 40,000 patients (Olmsted County prevalence), 23,500 of them with muscle disease, against the company's larger figure. I take about 20% with active muscle disease after standard treatment (4,700, Cabaletta's assumption) and Vyvgart treating about a quarter at peak, about 1,200 patient-years at about $280,000 = $0.33B, plus about $0.07B outside the US = about $0.4B. It arrives about mid-2031, with four and a half years before the patents end, behind immunoglobulin (approved in dermatomyositis as Octagam) and possibly CAR-T treatments. No patient is counted in the IMNM line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 5,
+   "loeYear": 2036,
+   "loeBasis": "The same molecule and composition patents as the approved uses (US 2036).",
+   "remainingDevCostUSDm": 70,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%. The dermatomyositis group of ALKIVIA did not reach significance on its own (p=0.1093), so a new pivotal trial is needed; the daily rules put a missed primary endpoint at 0% to 5%, but this was a subgroup of a trial whose combined primary endpoint was met, and the size of the effect (14.5 points, against 14.8 in IMNM) points to a group too small to show it, not to no effect. Down: the new trial is not designed or started, placebo responses in dermatomyositis are high (36.96 points in ALKIVIA), and skin and muscle disease respond differently. I put a positive new trial at 50% and approval at 35% (0.50 x about 0.70: the trial is not designed or registered, and the company's own empasiprubart study in this disease stopped for slow enrolment), below the tracker's 45% for Cabaletta's rese-cel in myositis.",
+   "keyTrial": "ALKIVIA (NCT05523167), dermatomyositis group; an additional registrational study is planned (not registered when read).",
+   "efficacy": "Total Improvement Score at week 52: 51.51 against 36.96 on placebo (difference 14.5, p=0.1093); CDASI, a skin score, 5.6 points better.",
+   "safety": "As for ALKIVIA: no new safety signal reported.",
+   "evidenceGaps": "No design, size, endpoint or date for the new trial; no FDA view; the ALKIVIA dermatomyositis numbers beyond the primary endpoint and CDASI were not found.",
+   "nextCatalyst": "Start of the additional registrational trial (not dated).",
+   "competition": "Immunoglobulin (Octagam is approved in dermatomyositis, per the tracker's Cabaletta record); cell therapies (Cabaletta's rese-cel, Phase 3 per the tracker's record); JAK inhibitors and other drugs in development.",
+   "categoryName": "Idiopathic inflammatory myopathies",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Octagam (immunoglobulin), rese-cel (Cabaletta), other FcRn blockers.",
+   "risks": [
+    "The new trial is not run, or reads out too late to matter before 2036",
+    "A second miss"
+   ],
+   "sources": [
+    {
+     "name": "argenx release: ALKIVIA Phase 3 topline (6-K)",
+     "date": "2026.08.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926097589/tm2623372d1_ex99-1.htm"
+    },
+    {
+     "name": "argenx Q3 2026 results release (6-K exhibit)",
+     "date": "2026.10.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+    },
+    {
+     "name": "argenx Q3 2025 results release (empasiprubart dermatomyositis study stopped)",
+     "date": "2025.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786225000059/a02earningspressreleaseq3.htm"
+    }
+   ]
+  },
+  {
+   "id": "efgartigimod-itp-us-eu",
+   "drug": "efgartigimod alfa",
+   "brand": "Vyvgart",
+   "codes": "ARGX-113",
+   "indication": "Primary immune thrombocytopenia in adults, US and Europe (approved in Japan, which is in the approved line)",
+   "modality": "antibody Fc fragment",
+   "target": "FcRn",
+   "mechanism": "The same drug: lowering IgG reduces the antiplatelet antibodies that destroy platelets. Given into a vein.",
+   "stage": "Phase 3",
+   "stageDetail": "Japan approved IV efgartigimod for primary ITP on 26 Mar 2024 on ADVANCE-IV; the subcutaneous trial ADVANCE-SC failed in 2023. The US and Europe need a second trial, ADVANCE-NEXT (NCT06544499, IV, 69 patients planned): the company guides topline for the first half of 2027 (it slipped from Q4 2026), while the registry gives June 2028 as primary completion. Timeline, my estimate: topline mid-2027, filing late 2027, a decision about mid-2028 and launch about August 2028. A Phase 2/3 in children aged 12 to 17 (NCT07194850, 24 patients) completes in October 2028.",
+   "designations": "None found for ITP in the US or Europe.",
+   "rights": "As for the approved uses.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "The approved line's 66%, less about 6 points: ITP is treated by haematologists, a call point the company does not cover today, and IV use is clinic-based (my estimate).",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate; the researchers found no ITP patient count. The tracker's ITP comparison puts US adults with ITP at roughly 60,000 to 100,000 (unverified there). Second-line treatment is crowded: thrombopoietin receptor agonists (eltrombopag now generic in the US), fostamatinib and rilzabrutinib. I assume about 1,200 US patient-years at peak at about $250,000 (IV cycles) = $0.3B, plus about $0.1B in Europe and elsewhere outside Japan = $0.4B. Japan's ITP sales are already in the approved line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.6,
+   "yearsToPeak": 6,
+   "loeYear": 2036,
+   "loeBasis": "The same molecule and composition patents as the approved uses (US 2036).",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%. Up: ADVANCE-IV met its primary endpoint and won approval in Japan, and ADVANCE-NEXT repeats the IV route. Down: ADVANCE-SC, the subcutaneous trial, failed in 2023; the readout has slipped once, and the company's first-half 2027 guidance and the registry's June 2028 date disagree; 69 patients is small for a platelet endpoint. I put a positive ADVANCE-NEXT at 55% and approval at 50%, level with the tracker's 52% for IMVT-1402 in CIDP and above its 48% for Descartes-08.",
+   "keyTrial": "ADVANCE-NEXT (NCT06544499): Phase 3, IV efgartigimod against placebo in adults with primary ITP, 69 planned; ADVANCE-IV (basis of Japan's approval); ADVANCE-SC (failed, 2023).",
+   "efficacy": "ADVANCE-IV met its primary endpoint (numbers not in the fact files); ADVANCE-SC missed. No ADVANCE-NEXT data.",
+   "safety": "As for the approved IV product.",
+   "evidenceGaps": "ADVANCE-IV and ADVANCE-SC numbers; ITP patient counts; the reason for the date gap between the company and the registry.",
+   "nextCatalyst": "ADVANCE-NEXT topline, first half of 2027 (guided).",
+   "competition": "Thrombopoietin receptor agonists (Nplate, Promacta and generic eltrombopag, Doptelet), Tavalisse (fostamatinib), Wayrilz (rilzabrutinib), rituximab off label; CD38 and BTK drugs in development.",
+   "categoryName": "Immune thrombocytopenia",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Nplate (romiplostim), Promacta (eltrombopag) and generics, Doptelet (avatrombopag), Tavalisse (fostamatinib), Wayrilz (rilzabrutinib), cevidoplenib (Agios, Phase 2).",
+   "risks": [
+    "ADVANCE-NEXT misses, as ADVANCE-SC did",
+    "Payers place an IV biologic after cheap generic eltrombopag and oral drugs"
+   ],
+   "sources": [
+    {
+     "name": "argenx Q3 2026 results release (6-K exhibit)",
+     "date": "2026.10.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+    },
+    {
+     "name": "argenx Q1 2026 results release (6-K exhibit)",
+     "date": "2026.05.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000162828026031739/a02earningspressreleaseq1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06544499 (ADVANCE-NEXT)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06544499"
+    },
+    {
+     "name": "argenx release: Japan approval in primary ITP (6-K; search-result summary only)",
+     "date": "2024.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465924038617/tm249727d1_ex99-1.htm"
+    }
+   ]
+  },
+  {
+   "id": "efgartigimod-graves-disease",
+   "drug": "efgartigimod alfa",
+   "brand": "Vyvgart Hytrulo (prefilled syringe)",
+   "codes": "ARGX-113",
+   "indication": "Graves' disease in adults who remain hyperthyroid despite antithyroid drugs",
+   "modality": "antibody Fc fragment",
+   "target": "FcRn",
+   "mechanism": "The same drug: lowering IgG removes the TSH-receptor antibodies that overstimulate the thyroid, aiming at remission off antithyroid drugs.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials (VitaliThy, NCT07570316 and NCT07596849, 230 patients each, prefilled syringe) started on 10 Jun 2026, with primary completion in June 2028; the company has given no readout date. Timeline, my estimate: topline about the third quarter of 2028, a supplemental filing about the start of 2029, a standard ten-month review and launch about the start of 2030.",
+   "designations": "None found; Graves' disease is common and orphan designation is not expected (my inference; no source on its orphan status was found).",
+   "rights": "As for the approved uses.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "The approved line's 66% less about 11 points, my estimate: endocrinologists are a new call point needing a larger field force, and the revenue per patient assumed here ($120,000) is well below the neurology uses while the cost per dose is the same, so cost of goods takes a larger share.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "My estimate. The tracker's Immunovant record counts about 330,000 US patients with relapsed, uncontrolled or intolerant Graves' disease (company claims analysis) and gives IMVT-1402, which reports in 2027 and is modelled to launch about mid-2029, about 22,000 patient-years at about $120,000. I give Vyvgart about 6,000 US patient-years at the same $120,000, which it reaches second, without its own Phase 2 data, and with a dosing schedule not yet disclosed: $0.72B, plus about $0.18B outside the US = $0.9B. Price is the hard question: Vyvgart is one product with one price, and at $17,066.64 a dose a weekly 26-week course would list at about $444,000, so $120,000 a year assumes far fewer doses per patient or much larger discounts in this use, which could also weigh on the neurology price. Together with Immunovant's 22,000, about 28,000 of the 330,000.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2036,
+   "loeBasis": "The same molecule and composition patents as the approved uses (US 2036), so about six years of sales. Medicare: Graves' disease is not rare, so an approval would likely end Vyvgart's exemption as an orphan-only drug and start the 11-year clock from that approval (about 2030), putting the earliest set price about 2043, after the patents (KFF; my inference).",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%. Up: the mechanism fits (the disease is driven by an IgG antibody), Immunovant's batoclimab normalised thyroid hormones in 68.8% of patients at week 24 in an open-label study, though only 31.3% were off antithyroid drugs, which is the measure argenx's trials use (the tracker's Graves' comparison), and the two trials are adequately sized at 230 each. Down: argenx has no Phase 2 data of its own in Graves' disease and went straight to Phase 3; efgartigimod failed in thyroid eye disease, a related thyroid autoimmune disease (both Phase 3 trials stopped for futility in December 2025); the endpoint, normal hormones off antithyroid drugs at week 24, is a demanding one, and batoclimab lowers IgG more than efgartigimod does. I put both trials positive at 45% and approval at 40%, below the tracker's 58% for IMVT-1402 in Graves' disease (which has batoclimab's data) and below its 48% for Descartes-08.",
+   "keyTrial": "VitaliThy (NCT07570316 and NCT07596849): two Phase 3 trials of subcutaneous efgartigimod by prefilled syringe in Graves' disease, 230 patients each, started 10 Jun 2026; primary endpoint in the first trial's registry record: the share of patients with normal thyroid hormones and off antithyroid drugs at week 24 of the double-blind part, in adults not controlled on antithyroid drugs; the second trial's record was not opened.",
+   "efficacy": "No efgartigimod data in Graves' disease.",
+   "safety": "As for the subcutaneous product.",
+   "evidenceGaps": "The dose in the VitaliThy trials and the second trial's registry record; any Phase 2 or mechanistic data; the company's readout date; whether the disease would count as non-orphan for Medicare (my inference that it would).",
+   "nextCatalyst": "Primary completion of both trials in June 2028 (registry); IMVT-1402's Graves' data in 2027 is the first read of the mechanism.",
+   "competition": "Methimazole, radioactive iodine and surgery; IMVT-1402 (Immunovant, results 2027); other FcRn and TSH-receptor programmes.",
+   "categoryName": "Graves' disease",
+   "categoryArea": "Metabolic and endocrine",
+   "categoryComparators": "Methimazole, radioactive iodine, thyroidectomy, IMVT-1402 (Immunovant).",
+   "risks": [
+    "The trials miss, as efgartigimod did in thyroid eye disease",
+    "One price for one product: a low price in a large disease weighs on the neurology price",
+    "An approval starts the Medicare clock for the whole molecule"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07570316 (VitaliThy)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07570316"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07596849 (VitaliThy)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07596849"
+    },
+    {
+     "name": "argenx release: UplighTED thyroid eye disease trials stopped (6-K)",
+     "date": "2025.12.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465925120809/tm2533481d1_ex99-1.htm"
+    },
+    {
+     "name": "KFF: orphan drug changes to Medicare negotiation in the 2025 law",
+     "date": "2025.10.20",
+     "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+    }
+   ]
+  },
+  {
+   "id": "empasiprubart-mmn",
+   "drug": "empasiprubart",
+   "brand": "none yet",
+   "codes": "ARGX-117",
+   "indication": "Multifocal motor neuropathy (MMN) in adults",
+   "modality": "antibody",
+   "target": "Complement C2",
+   "mechanism": "A humanised antibody against complement component C2, with NHANCE mutations and pH- and calcium-dependent binding so that it clears C2 from the blood. It blocks the classical and lectin complement pathways and spares the alternative pathway. Given into a vein every four weeks after initial dosing.",
+   "stage": "Phase 3",
+   "stageDetail": "EMPASSION (NCT06742190; 154 adults randomised 2:1, double-blind, double-dummy, against intravenous immunoglobulin) met its primary endpoint on 2 Dec 2026 (a test of non-inferiority): grip strength of the most affected hand at week 24 was 18.82 kPa better than on immunoglobulin (95% CI 14.32 to 23.33, p<0.0001), and the key secondary endpoints, tested for superiority, were met. The company will engage with regulators; no filing date given. Timeline, my estimate: BLA about mid-2027, a standard 12-month review for a new biologic, launch about mid-2028.",
+   "designations": "EU orphan designation (EU/3/25/3070, 20 Jun 2025). US orphan, Fast Track or Breakthrough status not found.",
+   "rights": "Wholly owned worldwide, with an exclusive ENHANZE licence from Halozyme for C2 (up to $78M of milestones per target and royalties on a subcutaneous form) and the NHANCE licence from the University of Texas (royalty of no more than 1%).",
+   "econType": "owned",
+   "netMarginPct": 66,
+   "econNote": "Sold by the neuromuscular field force that sells Vyvgart, to many of the same specialists; IV, so no Halozyme royalty until a subcutaneous form, with up to 1% to the University of Texas. A full antibody may cost more to make than efgartigimod's Fc fragment; I keep 66%, the approved line's margin, and charge $40M of the Halozyme C2 milestones in the remaining cost.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "My estimate. The company counts about 12,000 MMN patients across key markets; no peer-reviewed count was found. I take about 5,000 in the US (about 40% of the key-market total, by population) and 7,000 elsewhere, about 85% treated, almost all with immunoglobulin. The release of 2 Dec 2026 gives a diagnosed prevalence of 1 to 2 per 100,000, about 3,400 to 6,800 people in the US, which brackets the 5,000 assumed. Empasiprubart, superior to immunoglobulin on the key secondary endpoints, given every four weeks and free of plasma supply, treats about 40% of US treated patients at peak, about 1,700 patient-years at about $280,000 (priced near Vyvgart, my assumption) = $0.48B, and about 30% elsewhere, about 1,800 at about $120,000 = $0.21B: about $0.7B. Published (GEN, 7 Dec 2026, secondary): Leerink about $1B at a 70% chance of success, William Blair $1.2B at peak (superiority could support a premium price), Jefferies about $2B. Mine is lower because no price has been set, the patient count is the company's, and Dianthus plans a Phase 3 of claseprubart against immunoglobulin in 2027 after a positive Phase 2 (9 Dec 2026).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.5,
+   "yearsToPeak": 6,
+   "loeYear": 2040.5,
+   "loeBasis": "A new biologic: 12 years of US reference-product exclusivity from an approval assumed about mid-2028, to about mid-2040 (my inference from the 20-F's statement that its BLA products should qualify). Patent families have base expiries in 2034, 2039 and 2040 (20-F). In Europe, orphan exclusivity would run ten years from approval. The NHANCE patents in the US expire in 2027 to 2028.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 90,
+   "posApprovalPct": 87,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%; the tracker's rule after a positive pivotal readout with no safety signal is 85% to 92%. Up: the primary endpoint, a non-inferiority test against the active standard of care, was met with the whole confidence interval in the drug's favour, and the key secondary endpoints, tested for superiority, were met, with only three discontinuations in 154 patients; the Phase 2 ARDA was consistent (hazard ratio for immunoglobulin rescue 0.09 in the first cohort); MMN is rare and the EU has granted orphan status. Down: a single pivotal trial; serious adverse events and deaths not reported in the release; the first filing for this molecule, so manufacturing and inspection are new; the 20-F described a different primary endpoint (MMN-RODS) from the registry and the release (grip strength). 87%, between the tracker's 85% for Alumis and its 92% cap. Next step 90%: the BLA is submitted and accepted.",
+   "keyTrial": "EMPASSION (NCT06742190): Phase 3, 154 adults with MMN, randomised 2:1 to empasiprubart or intravenous immunoglobulin, double-dummy; primary endpoint change in grip strength of the most affected hand (four-week average) at week 24, tested for non-inferiority; study completion December 2029. ARDA (Phase 2) and ARDA+ extension (NCT05405361, 51 patients).",
+   "efficacy": "EMPASSION: primary endpoint (non-inferiority test), grip strength +18.82 kPa against immunoglobulin (p<0.0001); three-day average +20.75 kPa (p<0.0001); MMN-RODS +10.56 points (p<0.0001); mMRC-14 and the 9-hole peg test better, no figures given. ARDA: hazard ratio for immunoglobulin rescue 0.09 (95% CI 0.02 to 0.44) in cohort 1 (n=16) and 0.16 (0.02 to 1.54) in cohort 2 (n=16).",
+   "safety": "EMPASSION: mostly mild to moderate adverse events; three discontinuations (two on empasiprubart, one on immunoglobulin); serious adverse events and deaths not given in the release. Complement blockade raises infection risk with encapsulated bacteria in other drugs of the class; whether the label will carry a vaccination requirement is not known.",
+   "evidenceGaps": "Full data, serious adverse events and infections; the filing date; the US designations; a peer-reviewed count of MMN patients; price.",
+   "nextCatalyst": "Full EMPASSION data at a medical meeting (not dated); BLA about mid-2027 (my estimate).",
+   "competition": "Intravenous and subcutaneous immunoglobulin, the only standard treatment. Claseprubart (Dianthus, anti-C1s): Phase 2 MoMeNtum positive on grip strength (n=46, reported 9 Dec 2026), Phase 3 against immunoglobulin planned for 2027.",
+   "categoryName": "Multifocal motor neuropathy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Intravenous immunoglobulin, subcutaneous immunoglobulin, claseprubart (Dianthus, Phase 2).",
+   "risks": [
+    "Infections or a vaccination requirement on the label",
+    "Fewer patients than the company's 12,000, or slow switching from immunoglobulin",
+    "Claseprubart, given under the skin, reaches the market a few years later"
+   ],
+   "sources": [
+    {
+     "name": "argenx release: EMPASSION Phase 3 topline (6-K)",
+     "date": "2026.12.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926133612/tm2631030d1_ex99-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06742190 (EMPASSION)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06742190"
+    },
+    {
+     "name": "argenx Q2 2026 results presentation (MMN patients)",
+     "date": "2026.07.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000033/argxq226slides.htm"
+    },
+    {
+     "name": "GEN Stockwatch: analysts' peak-sales estimates for empasiprubart (secondary)",
+     "date": "2026.12.07",
+     "url": "https://www.genengnews.com/topics/translational-medicine/stockwatch-after-strong-phase-iii-results-analysts-predict-billions-in-sales-for-argenxs-empasiprubart/"
+    },
+    {
+     "name": "NeurologyLive: claseprubart Phase 2 MoMeNtum in MMN (seen as a search snippet)",
+     "date": "2026.12.10",
+     "url": "https://www.neurologylive.com/view/claseprubart-improves-grip-strength-reduces-clinical-deterioration-phase-2-momentum-trial-multifocal-motor-neuropathy"
+    },
+    {
+     "name": "EMA orphan designation EU/3/25/3070 (read via search-result copies)",
+     "date": "2025.06.20",
+     "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-25-3070"
+    },
+    {
+     "name": "argenx Form 20-F for 2025 (patents, licences)",
+     "date": "2026.03.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000032/argx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "empasiprubart-cidp",
+   "drug": "empasiprubart",
+   "brand": "none yet",
+   "codes": "ARGX-117",
+   "indication": "Chronic inflammatory demyelinating polyneuropathy (CIDP) in adults",
+   "modality": "antibody",
+   "target": "Complement C2",
+   "mechanism": "The same C2 antibody, given into a vein; complement is thought to damage the myelin of peripheral nerves in CIDP.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials: EMVIGORATE (NCT06920004, 218 patients, against immunoglobulin, double-dummy; started 22 Aug 2025, registry primary completion September 2027) and EMNERGIZE (NCT07091630, 160 patients, against placebo; started 16 Sep 2025, primary completion 7 Oct 2027). Topline for both guided for the second half of 2027. Timeline, my estimate: a supplemental filing in the first half of 2028 after the MMN approval and a decision about the second quarter of 2029.",
+   "designations": "None found for CIDP.",
+   "rights": "As for the MMN line.",
+   "econType": "owned",
+   "netMarginPct": 66,
+   "econNote": "The same margin as the MMN line and the same field force that sells Vyvgart Hytrulo in CIDP.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate. Of about 24,000 treated US CIDP patients (the company's figures imply about 24,000 treated of 42,000 diagnosed), the approved Vyvgart line takes about 7,500 at peak and immunoglobulin most of the rest. Empasiprubart treats about 3,000 US patient-years at peak, about half from patients who did not respond to Vyvgart or stopped it (a third did not respond in ADHERE's open-label stage, so they are not in the approved line's 7,500) and half from immunoglobulin, at about $280,000 = $0.84B, plus about $0.16B outside the US = $1.0B. The tracker's Immunovant record gives IMVT-1402 about 2,300 US CIDP patients on its own count of 58,000 patients, larger than argenx's 42,000 diagnosed.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.4,
+   "yearsToPeak": 6,
+   "loeYear": 2040.5,
+   "loeBasis": "The same molecule as the MMN line: 12 years of US reference-product exclusivity run from the first approval (assumed mid-2028), so about mid-2040, whatever the date of this second use.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60%. Up: the same drug did better than immunoglobulin on grip strength in MMN, a related immune neuropathy that also responds to immunoglobulin; two trials of adequate size, one against placebo and one against immunoglobulin. Down: no CIDP efficacy data of empasiprubart's own are in the fact files; Sanofi stopped MOBILIZE, a Phase 3 of riliprubart (a C1s complement antibody) in CIDP patients who failed immunoglobulin, on 10 Jun 2026 as unlikely to work (a different group from these two trials, which enrol patients who responded to immunoglobulin or who are untreated or off treatment); the role of complement in CIDP is less settled than in MMN; and approval may need both trials to succeed. I put both trials positive at 55% and approval at 50%, near the tracker's 52% for IMVT-1402 in CIDP.",
+   "keyTrial": "EMVIGORATE (NCT06920004, 218 patients, against intravenous immunoglobulin, double-dummy) and EMNERGIZE (NCT07091630, 160 patients, against placebo); primary endpoint of both (registry): the share of patients improving by at least one point on the adjusted INCAT score at week 24. EMVIGORATE enrols patients who responded to immunoglobulin, are still on it and have residual disability; EMNERGIZE enrols patients who are untreated or have stopped treatment. The registry does not say whether EMVIGORATE tests superiority or non-inferiority.",
+   "efficacy": "No CIDP data yet.",
+   "safety": "As for the MMN trial; no CIDP safety data.",
+   "evidenceGaps": "Whether EMVIGORATE tests superiority or non-inferiority; any CIDP Phase 2 data; whether the FDA needs both trials.",
+   "nextCatalyst": "Topline from both trials in the second half of 2027 (guided).",
+   "competition": "Immunoglobulin (IV and subcutaneous), Vyvgart Hytrulo (argenx's own), IMVT-1402 (results 2028), claseprubart (Dianthus, Phase 3 CAPTIVATE), riliprubart (Sanofi; MOBILIZE stopped, the VITALIZE trial against immunoglobulin under review).",
+   "categoryName": "Chronic inflammatory demyelinating polyneuropathy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "IVIG, SCIG, Vyvgart Hytrulo, IMVT-1402, claseprubart, riliprubart.",
+   "risks": [
+    "Complement blockade fails in CIDP, as riliprubart did in patients who failed immunoglobulin",
+    "EMVIGORATE does not show enough patients improving against immunoglobulin (the registry does not say whether the test is for superiority or non-inferiority)",
+    "It mostly takes patients from Vyvgart rather than from immunoglobulin"
+   ],
+   "sources": [
+    {
+     "name": "argenx Q3 2026 results release (6-K exhibit)",
+     "date": "2026.10.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06920004 (EMVIGORATE)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06920004"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07091630 (EMNERGIZE)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07091630"
+    },
+    {
+     "name": "Sanofi release: MOBILIZE (riliprubart, CIDP) stopped (seen as a search snippet)",
+     "date": "2026.06.10",
+     "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-10-05-00-00-3309444"
+    }
+   ]
+  },
+  {
+   "id": "fb102-celiac-disease",
+   "drug": "FB102",
+   "brand": "none yet",
+   "codes": "FB102",
+   "indication": "Coeliac disease in adults on a gluten-free diet",
+   "modality": "antibody",
+   "target": "CD122 (IL-2 and IL-15 receptor beta)",
+   "mechanism": "An antibody against CD122 that blocks IL-15 and IL-2 signalling through the receptor's beta chain, aiming to calm the gut's cytotoxic lymphocytes while sparing regulatory T cells. Given into a vein in Phase 2; a subcutaneous form is in a Phase 1 in healthy volunteers.",
+   "stage": "Phase 2",
+   "stageDetail": "Acquired with Forte Biosciences (completed 27 Aug 2026). FB102-301 (NCT06982963; 126 patients on a gluten-free diet, randomised 2:2:1 to two IV doses or placebo, eight-week gluten challenge) met its primary endpoint on 8 Oct 2026: the change in villous height to crypt depth at day 78 against placebo (p=0.0176), with intraepithelial lymphocytes and symptoms consistent. Phase 3 is planned; no start date. Timeline, my estimate: Phase 3 from about 2027, readouts about 2029, launch about mid-2031.",
+   "designations": "FDA Fast Track in coeliac disease.",
+   "rights": "Wholly owned through Forte; upstream licences not found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "Gastroenterologists are a new call point for argenx, and the disease is common, so a larger field force at a lower price: 60%, my estimate, about the tracker's level for an owned biologic launched into a new specialty.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate, without support from the fact files, which hold no coeliac-disease epidemiology or prices: about 20,000 US patients with continuing symptoms or gut damage despite a gluten-free diet treated at peak, at about $40,000 net a year = $0.8B, plus about $0.2B elsewhere = $1.0B. No drug is approved for coeliac disease, so there is no comparable to set it against. Range: $0.3B (a histology benefit that payers do not pay for) to $2.5B (a clear symptom benefit and a subcutaneous form). The about $2.2B paid for Forte is not used as evidence of value.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 7,
+   "loeYear": 2043.5,
+   "loeBasis": "Twelve years of US reference-product exclusivity from an approval assumed about mid-2031; patent expiries were not found.",
+   "remainingDevCostUSDm": 350,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 25,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 about 25%. Up: a randomised, placebo-controlled Phase 2 of 126 patients met its histology endpoint, with lymphocyte and symptom measures consistent, and the FDA granted Fast Track. Down: the effect was shown under an eight-week gluten challenge, not in everyday life, with p=0.0176; no drug has yet been approved for coeliac disease, so the endpoints a regulator will accept are untested; the mechanism is new; the symptom numbers were not released. 20%, below the tracker's 25% for IMVT-1402 in difficult rheumatoid arthritis (Phase 2) and above its 8% for Alnylam's mivelsiran. Next decisive event, the Phase 3 readouts: 25%, with approval about 80% after them.",
+   "keyTrial": "FB102-301 (NCT06982963): Phase 2, randomised, double-blind, placebo-controlled, 126 adults with coeliac disease on a gluten-free diet, two IV dose levels, eight-week gluten challenge; primary endpoint change in villous height to crypt depth ratio at day 78. The registry (last verified November 2025) still shows 100 patients and primary completion in February 2027.",
+   "efficacy": "Primary endpoint met (p=0.0176); intraepithelial lymphocyte density, VCIEL and symptom measures consistent; effect sizes not given in the release.",
+   "safety": "No new safety signal reported; no table released.",
+   "evidenceGaps": "Effect sizes and symptom results; the Phase 3 design; patent expiry; coeliac-disease patient counts and prices (none in the fact files).",
+   "nextCatalyst": "Phase 3 start (not dated).",
+   "competition": "No approved drug; a gluten-free diet is the only treatment. Other programmes in development are not covered by the fact files.",
+   "categoryName": "Celiac disease",
+   "categoryArea": "Gastroenterology",
+   "categoryComparators": "Gluten-free diet only; no approved drug.",
+   "risks": [
+    "A histology benefit under gluten challenge does not translate into everyday symptoms",
+    "Regulators ask for long, large trials in a non-fatal common disease",
+    "Payers resist an injected biologic for a disease managed by diet"
+   ],
+   "sources": [
+    {
+     "name": "argenx release: FB102 Phase 2 coeliac disease topline (6-K)",
+     "date": "2026.10.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926114491/tm2627263d1_ex99-1.htm"
+    },
+    {
+     "name": "argenx release: Forte Biosciences acquisition completed (6-K)",
+     "date": "2026.08.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1697862/000114036126034700/ef20081196_ex99-1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06982963 (FB102-301)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06982963"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "argenx Form 20-F for 2025",
+   "date": "2026.03.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000032/argx-20251231.htm"
+  },
+  {
+   "name": "SEC company facts (XBRL) for argenx: award counts at 31 Dec 2025",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001697862.json"
+  },
+  {
+   "name": "SEC EDGAR filing list for argenx (CIK 1697862, checked 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001697862.json"
+  },
+  {
+   "name": "argenx Q4 and full-year 2025 results release (6-K)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000010/a09earningspressreleaseq4.htm"
+  },
+  {
+   "name": "argenx Q4 and full-year 2025 results presentation (6-K)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000010/argxq4slides_final.htm"
+  },
+  {
+   "name": "argenx unaudited full-year 2025 financial statements (6-K)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000010/a10unauditedfullyear2025fi.htm"
+  },
+  {
+   "name": "argenx Q1 2026 results release (6-K)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000162828026031739/a02earningspressreleaseq1.htm"
+  },
+  {
+   "name": "argenx Q1 2026 results presentation (6-K)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000162828026031739/argxq1slides.htm"
+  },
+  {
+   "name": "argenx first-half 2026 results release (6-K)",
+   "date": "2026.07.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000033/a04earningspressreleasehy.htm"
+  },
+  {
+   "name": "argenx Q2 2026 results presentation (6-K)",
+   "date": "2026.07.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000033/argxq226slides.htm"
+  },
+  {
+   "name": "argenx Half-Year 2026 Financial Report (6-K)",
+   "date": "2026.07.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000033/argx-20260630_d2.htm"
+  },
+  {
+   "name": "argenx Q3 2026 results release (6-K)",
+   "date": "2026.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+  },
+  {
+   "name": "argenx Q3 2026 results presentation (6-K exhibit 99.2)",
+   "date": "2026.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000034/argxq326.htm"
+  },
+  {
+   "name": "argenx release: 2026 strategic priorities (6-K)",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926002867/tm262664d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: leadership transition (6-K)",
+   "date": "2026.01.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926000406/tm261773d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: FDA approval for all adult generalised myasthenia gravis (6-K)",
+   "date": "2026.05.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926058143/tm2614130d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: ADAPT OCULUS topline (6-K)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926020017/tm267379d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: agreement to acquire Forte Biosciences (6-K)",
+   "date": "2026.07.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926086760/tm2621326d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx tender offer for Forte: Offer to Purchase (Schedule TO-T)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000114036126031504/ny20079488x1_a1i.htm"
+  },
+  {
+   "name": "argenx release: Forte acquisition completed (6-K)",
+   "date": "2026.08.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000114036126034700/ef20081196_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: ALKIVIA Phase 3 topline (6-K)",
+   "date": "2026.08.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926097589/tm2623372d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: AANEM and MGFA 2026 data (6-K)",
+   "date": "2026.09.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926111631/tm2626570d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: FB102 Phase 2 coeliac disease topline (6-K)",
+   "date": "2026.10.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926114491/tm2627263d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: UNITY (Sjogren's disease) stopped for futility (6-K)",
+   "date": "2026.10.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926114491/tm2627263d1_ex99-2.htm"
+  },
+  {
+   "name": "argenx release: ALKIVIA data at ACR 2026 (6-K)",
+   "date": "2026.11.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926124180/tm2629301d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: agreement to acquire Unnatural Products (6-K)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926124060/tm2629301d2_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: EMPASSION Phase 3 topline (6-K)",
+   "date": "2026.12.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926133612/tm2631030d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: Unnatural Products acquisition completed (6-K)",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926137865/tm2632000d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx release: UplighTED (thyroid eye disease) stopped (6-K)",
+   "date": "2025.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465925120809/tm2533481d1_ex99-1.htm"
+  },
+  {
+   "name": "argenx Q3 2025 results release (lupus nephritis and empasiprubart dermatomyositis stopped)",
+   "date": "2025.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786225000059/a02earningspressreleaseq3.htm"
+  },
+  {
+   "name": "Vyvgart Hytrulo US label (DailyMed, revised 5/2026)",
+   "date": "2026.11.17",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7104d9e5-9910-47f5-9a93-741ac50f43b6"
+  },
+  {
+   "name": "EMA EPAR for Vyvgart",
+   "date": "2026.12.15",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyvgart"
+  },
+  {
+   "name": "argenx state price disclosures (wholesale acquisition cost)",
+   "date": "2026.12.18",
+   "url": "https://argenx.com/regulations"
+  },
+  {
+   "name": "argenx Annual Report 2025: coverage, pricing and reimbursement",
+   "date": "2026.03.19",
+   "url": "https://reports.argenx.com/2025/argenx-group/regulation/coverage-pricing-and-reimbursement.html"
+  },
+  {
+   "name": "argenx Annual Report 2025: healthcare reform (MFN, GLOBE and GUARD models)",
+   "date": "2026.03.19",
+   "url": "https://reports.argenx.com/2025/argenx-group/regulation/healthcare-reform.html"
+  },
+  {
+   "name": "Halozyme Form 10-K for 2025 (Vyvgart Hytrulo royalties, rHuPH20 patents)",
+   "date": "2026.02.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000024/halo-20251231.htm"
+  },
+  {
+   "name": "Halozyme release: ENHANZE licence with argenx extended to two more targets",
+   "date": "2026.10.06",
+   "url": "https://www.prnewswire.com/news-releases/halozyme-announces-expansion-of-global-collaboration-and-license-agreement-with-argenx-to-support-the-development-of-subcutaneous-formulations-for-two-additional-exclusive-targets-using-its-enhanze-technology-302900270.html"
+  },
+  {
+   "name": "KFF: orphan drug changes to Medicare negotiation in the 2025 law",
+   "date": "2025.10.20",
+   "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+  },
+  {
+   "name": "Health Affairs Forefront exhibit: orphan-only drugs exempt from negotiation (seen as a search summary)",
+   "date": "2025.08.26",
+   "url": "https://www.healthaffairs.org/do/10.1377/forefront.20250826.624663/full/media/chen_exhibit2.pdf"
+  },
+  {
+   "name": "Muscle Nerve 2024: US diagnosed prevalence of myasthenia gravis",
+   "date": "2024.02.01",
+   "url": "https://doi.org/10.1002/mus.28006"
+  },
+  {
+   "name": "Neurol Ther 2025: US juvenile myasthenia gravis prevalence",
+   "date": "2025.05.01",
+   "url": "https://doi.org/10.1007/s40120-025-00750-w"
+  },
+  {
+   "name": "AstraZeneca Q3 2026 results (Ultomiris, Soliris, gefurulimab; 6-K)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm"
+  },
+  {
+   "name": "AJMC: FDA approves gefurulimab",
+   "date": "2026.11.16",
+   "url": "https://www.ajmc.com/view/fda-approves-weekly-gefurulimab-for-generalized-myasthenia-gravis"
+  },
+  {
+   "name": "AJMC: FDA approves cemdisiran",
+   "date": "2026.11.19",
+   "url": "https://www.ajmc.com/view/fda-approves-first-sirna-therapy-for-achr-positive-myasthenia-gravis"
+  },
+  {
+   "name": "UCB half-year 2026 results (Rystiggo, Zilbrysq)",
+   "date": "2026.07.30",
+   "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase"
+  },
+  {
+   "name": "MedCity News: Imaavy approval in warm autoimmune haemolytic anaemia and sales (secondary)",
+   "date": "2026.08.25",
+   "url": "https://medcitynews.com/2026/08/johnson-and-johnson-jnj-imaavy-immunology-anemia-waiha-rare-disease-nipocalimab/"
+  },
+  {
+   "name": "Immunovant results for the quarter ended 30 Sep 2026 (secondary copy, seen as a search snippet)",
+   "date": "2026.11.09",
+   "url": "https://finviz.com/news/418908/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026"
+  },
+  {
+   "name": "Cartesian Q3 2026 results (secondary copy, seen as a search snippet)",
+   "date": "2026.11.05",
+   "url": "https://biospace.com/press-releases/cartesian-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Sanofi release: MOBILIZE (riliprubart, CIDP) stopped (seen as a search snippet)",
+   "date": "2026.06.10",
+   "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-10-05-00-00-3309444"
+  },
+  {
+   "name": "GEN Stockwatch: analysts' peak-sales estimates for empasiprubart (secondary)",
+   "date": "2026.12.07",
+   "url": "https://www.genengnews.com/topics/translational-medicine/stockwatch-after-strong-phase-iii-results-analysts-predict-billions-in-sales-for-argenxs-empasiprubart/"
+  },
+  {
+   "name": "S&P Global Market Intelligence: Vyvgart consensus sales (seen as a search snippet)",
+   "date": "2026.09.24",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/09/vyvgart-s-expanding-pipeline-supports-argenx-s-long-term-sales-potential"
+  },
+  {
+   "name": "Analyst ratings, targets and consensus estimates (stockanalysis.com, S&P Global data)",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/argx/forecast/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06742190 (EMPASSION)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06742190"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06544499 (ADVANCE-NEXT)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06544499"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07217587 (EPIC, nipocalimab against efgartigimod)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07217587"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07746089 (adimanebart Phase 3 in congenital myasthenic syndromes)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07746089"
+  },
+  {
+   "name": "Google Patents: US 10,316,073 B2 (efgartigimod composition patent; adjusted expiration, a database and not a legal record)",
+   "date": "2026.12.18",
+   "url": "https://patents.google.com/patent/US10316073B2/en"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04281472 (ADHERE)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT04281472"
+  }
+ ],
+ "researchNotes": "Researched on request on 18 Dec 2026 from three fact files (finances and corporate position; drugs, pipeline, regulatory and patents; markets, rivals, prices and analysts) compiled that day from argenx's Form 20-F and 6-K filings, Halozyme's 10-K, rivals' filings and releases, ClinicalTrials.gov, the US label, PubMed and secondary sources, which are marked as such. argenx files as a foreign private issuer on Forms 20-F and 6-K under IFRS, in US dollars; a lead that it had moved to Forms 10-K and 10-Q was not borne out. Under IFRS 2, as under US GAAP, share-based pay is expensed at grant-date fair value over the vesting period, so the reported cost lines include it. Model check (engine run on these inputs; valuation date 2026.9, discount rate 9% for a profitable commercial company, tax 21%): approved Vyvgart uses $37,265M (88.8% of the positive drug value, $566.50 a share), empasiprubart in MMN $1,470M (3.5%, $22.35), IMNM $1,341M (3.2%, $20.39), empasiprubart in CIDP $1,040M (2.5%, $15.81), Graves' disease $298M (0.7%, $4.53), ITP in the US and Europe $295M (0.7%, $4.49), FB102 in coeliac disease $163M (0.4%, $2.48), dermatomyositis $90M (0.2%, $1.38); drugs $41,963M; plus cash $3,150M and other assets -$13M = equity $45,100M; $685.63 per diluted share (-39.5% against $1,132.99). With every approval certain: $748.87. After costs $589.84 (-47.9%); stress test $503.76 (-55.5%); stress test after costs $405.32 (-64.2%). The stress test drops FB102 (Phase 2) and, in the figure after costs, takes off the $175M of its development ($2.66 a share); it cuts the odds of the six unapproved Phase 3 lines by a third and the commercial value of the seven lines that remain by a quarter, and leaves cash and other assets as they are. What is left: lines worth $30,001M, of which the approved uses are $27,939M (93%), and equity of $33,138M. The read was already the cautious one, so the stress test does not change it; $472 of the $503.76 is three quarters of the approved line plus cash, which shows how little of the value rests on the pipeline. No line is negative. Profile: profitable_commercial, because operating profit before one-off items was positive in 2026 ($1,372M in nine months as reported, about $1,522M without the $150M of Forte costs); at the commercial-stage rate of 10.5% the value is $636.58 ($543.77 after costs), and at 7.5% it is $741.31 ($642.38). What the price needs, with every efgartigimod line scaled by one factor: the five lines together at about $25.5B of peak sales (1.91 times the $13.3B modelled; the approved uses at about $20.7B) with exclusivity ending in 2036 and margins as set; about $28.1B (2.11 times; the approved uses at about $22.8B) for the value after costs to equal the price; about $28.9B for the mean analyst target of $1,260 ($31.5B after costs). With exclusivity running to 2040, which the facts do not support, about $20.5B (after costs $22.6B); to 2038, about $22.5B (after costs $24.8B). With only the approved line moved and the other four as modelled, as the first draft counted: about $23.9B together (the approved uses at about $21.4B), about $26.2B after costs, and about $19.6B with exclusivity to 2040. Sensitivities on the final inputs: approval odds 10 points higher on every unapproved line $699.59, 10 points lower $671.66; launches of the unapproved lines a year later $673.54; margins 8 points higher on every line $764.38, 8 points lower $606.87; Vyvgart's approved uses with no growth from the Q3 2026 run-rate of $6,884M $520.65; the approved uses raised so that all efgartigimod lines total the published consensus peak of $15.5B $778.31, or UBS's reported $18B $883.63; a rival FcRn blocker taking a third of new patients from 2028 (approved peak about $9.9B: today's $6,884M plus the growth to 2028 on the model's curve, 30%, plus two-thirds of the rest) $647.36; exclusivity on all efgartigimod lines three years earlier $566.69, two years earlier $609.65, at the US regulatory date of December 2033 $607.93; each use in trials certain or failing: IMNM $690.83 or $664.79, dermatomyositis $689.80 or $683.38, ITP $690.68 or $680.57, Graves' disease $694.82 or $679.50, empasiprubart MMN $689.18 or $661.86, empasiprubart CIDP $702.80 or $668.45, FB102 $704.51 or $681.61; empasiprubart in both uses certain $706.35, failing in both $644.69; the yearly spending 20% higher $570.69 after costs, 20% lower $609.00; a 10% tax rate on all lines $775.78 (each point of tax about $8.20 a share; the company's rate was about 10% in nine months of 2026 and it holds a $1,429M deferred tax asset, neither valued). Market value: $70,855M on basic shares and $74,526M on diluted shares, less $3,150M of cash = $71,376M paid for the drugs and the spending, against $41,963M of drug value and $6,300M of spending in present value. Lines: the lead's notes asked for a line for each use not yet approved, so the record has eight lines, more than the usual five; each has its own trial plan, timing and odds, and no patient is counted in two lines (children and ocular myasthenia gravis are folded into the approved line as small; empasiprubart's CIDP patients are taken half from patients Vyvgart did not help and half from immunoglobulin). Not given lines: ARGX-213, a monthly FcRn blocker called Phase 3-ready with no indication or start date, which would mostly move Vyvgart patients, so its value is what it adds after 2036 through new exclusivity, and that is not modelled or counted as an extension; adimanebart (ARGX-119) in congenital myasthenic syndromes, whose Phase 3 is registered but not recruiting and whose Phase 1b numbers are not released, with no patient count in the fact files (stage taken as it stands, Phase 1, so no line); ARGX-121 (anti-IgA, Phase 2 in IgA nephropathy from November 2026), ARGX-124, ARGX-109, ARGX-118, ARGX-125 and TSP-101 (Phase 1 or about to start); empasiprubart in myasthenia gravis, Guillain-Barre syndrome and transplant; efgartigimod in systemic sclerosis, antibody-mediated rejection, autoimmune encephalitis and Sjogren's polyneuropathy (Phase 2); FB102 in vitiligo and alopecia areata (Phase 1b); and the Unnatural Products peptide platform (preclinical, no candidate named). Their research cost is inside the spending estimate. Stopped since 2025 and given no line: efgartigimod in Sjogren's disease (UNITY, futility, 8 Oct 2026), thyroid eye disease (December 2025), lupus nephritis and bullous pemphigoid; adimanebart in ALS; empasiprubart's first dermatomyositis study. No first-pass row existed for argenx (its market value is above the first pass's $15B ceiling), so nothing is replaced. Where the tracker's other records use different market figures: Cartesian's record cites argenx's market research of about 65,000 US patients with generalised myasthenia gravis (2023) and about $225,000 a year for Vyvgart, against the company's newer 60,000 addressable by 2030 and the $265,000 per patient-year I derive from sales (all regions; about $300,000 in the US); Immunovant's record puts US CIDP at 58,000 patients and its US myasthenia gravis addressable group at 20,000 to 35,000 at about $230,000 net, against argenx's 42,000 diagnosed and 60,000; Kyverna's counts about 80,000 US patients with generalised disease; Cabaletta's counts about 35,500 US patients with dermatomyositis and antisynthetase syndrome, against argenx's about 70,000 across dermatomyositis, IMNM and polymyositis; the tracker's CIDP comparison derives about 17,000 US patients from a Wikipedia figure, against argenx's 42,000 diagnosed; Zai Lab's record carries Greater China efgartigimod at a $400M peak, of which this record has only the supply sales. I use argenx's counts as its claims and build my own figures from them and from the peer-reviewed prevalence; the totals across the tracker's records stay inside the patient pools (see the approved line). The judgment calls that carry the value: the approved line's peak ($10.8B about 2031) and its end in 2036; the cost base, which the second check moved from the fourth-quarter rate that the 2026 guidance implies ($2,526M a year, $529.63 after costs) to the guided year ($1,551M a year, $589.84; at the third-quarter rate $1,503M and $592.81); the Halozyme royalty estimate; the 80% for IMNM, which rests on a subgroup of a positive trial. Not found, and it matters: sales by use and by form; patients on treatment during 2026; the reason for the flat first quarter of 2026; gross-to-net beyond the rebate provisions; the Halozyme rate and the Zai Lab tiers; the balance sheet and cash flow at 30 Sep 2026; share and option counts after 30 Jun 2026; the earlier 2026 cost guidance; the FDA date for ocular myasthenia gravis and the filing date for empasiprubart; patient counts in Europe and Japan and for MMN, myositis and ITP from independent sources; the designs of the dermatomyositis and coeliac Phase 3 trials; coeliac-disease epidemiology and prices (FB102's peak is my assumption without support in the fact files). Unresolved: the 20-F gave MMN-RODS as EMPASSION's primary endpoint where the registry and the release give grip strength (the later sources are used); ADVANCE-NEXT's topline is guided for the first half of 2027 while the registry gives June 2028; the analyst targets after EMPASSION were seen only in search snippets; the Health Affairs exhibit on the orphan exemption was seen only as a search summary. Two conventions sit behind the value after costs (the reviewer's arithmetic, not engine output): the charge is taken before tax although the lines' profit is taxed at 21% before those costs, so the relief on it would be up to 21% of $6,300M, about $20.11 a share, as for every profitable record; and the research inside the charge pays for drugs and uses that have no line and so carry no value. The engine's curve (the reviewer's arithmetic on the engine's own schedule, not an engine figure; no input was changed for it): for a drug already on sale the engine eases sales from the latest quarter's annual rate to the peak along a curve that starts flat, so the model has $7,230M in 2027, 5% above the Q3 2026 run-rate, while reported sales have been adding $2.3B to $2.4B a year to the run-rate and consensus revenue for 2027 is $8.27B (secondary). With sales easing toward the same peak in the same year instead ($8.2B in 2027, $9.2B in 2028) the approved line would be worth about $1.5B more, about $23 a share, 3% of the model value. The same holds for every fast-growing marketed drug in the tracker, so it is not corrected in this record's inputs. The Price check on the company page moves only the lead unapproved drug named in the pipeline grade, empasiprubart in MMN, and so shows a needed peak of about $13.9B, 19.8 times the model's $700M, with the reading 'Beyond the modelled drugs'; the figure that says more is the one for the efgartigimod lines above. Second check, 18 Dec 2026 (two first checks, then a review in Fable). Changed: the yearly charge for spending, from $2,526M to $1,551M, because the cost base moves from the fourth-quarter rate that the 2026 guidance implies, a quarter not yet reported, to the guided year, as the Alnylam, Genmab and BioNTech records do; the estimate is more likely low than high and should be read again on 25 Feb 2027. Graves' disease, approval odds from 45% to 40%: the trials' endpoint is normal hormones off antithyroid drugs at week 24, on which the open-label batoclimab study reached 31.3%, and argenx has no Phase 2 of its own. Dermatomyositis, approval odds from 40% to 35% and launch from the start of 2031 to mid-2031: the new trial is not designed or registered. Not taken: a first checker's higher peak for the approved uses, $11.5B ($715.11), and a faster rise to it, 8.5 years ($698.10; both with a $900M peak in MMN $736.61, and $640.83 after costs), because no opened source supports the higher figure and the faster rise was meant to offset the shape of the engine's curve; a $900M peak in MMN alone ($692.42); 75% for IMNM ($684.32), because the rule's cap is written for a cohort whose other cohorts feed the same line; the charge at the third-quarter rate ($592.81 after costs) and at the first draft's fourth-quarter rate ($529.63). Corrected in the text: EMPASSION's primary endpoint was a test of non-inferiority, and the tests of superiority were the key secondary endpoints; the review clock for the IMNM supplement (six months with priority review, ten without); ADHERE's registry number; the Medicare dates (2035 and 2037 at the earliest, were the exemption lost); the endpoints of the Graves' disease and CIDP trials, now read from the registry. What the review found: the gap to the price does not rest on an input error. The reviewer's own peak for the approved uses, built before reading the record's, was $10.5B to $11.0B; with every approval certain the value is $748.87 (-33.9%); and the value after costs equals the price only with the efgartigimod lines together at about $28.1B of peak sales, 2.1 times the $13.3B modelled (about $25.5B, 1.9 times, for the model value). New since the draft: nothing was filed with the SEC after the 6-K of 16 Dec 2026 (filing list read 18 Dec 2026), a news search found nothing dated 17 or 18 Dec 2026, and the IMNM filing had not been announced. Not re-checked: the patent section of the 20-F (the page tool reads only the first part of the filing; the US patent date is from Google Patents); the Medicare law, the exemption for drugs with only orphan uses and whether the two forms count as separate products (the writer saw a search summary); the Halozyme royalty rate; the Half-Year 2026 report (share and award counts, rebate provisions, the deferred tax asset); the 6-Ks of 9 Nov and 16 Dec 2026 on Unnatural Products and the ALKIVIA topline release of 17 Aug 2026 (each read at a first check, not by the reviewer); the Q3 2025 and full-year 2025 releases behind the 16% step in costs; the registry records NCT07596849 and NCT04280718 (the ADHERE extension); Sanofi's release on MOBILIZE; the FB102 release of 8 Oct 2026 and any count of coeliac patients; the Zai Lab royalty tiers; safety figures for EMPASSION and ALKIVIA and the control for multiple testing of the IMNM analysis (not released); every analyst and consensus figure (secondary); the fourth quarter of 2026 and the 2027 cost guidance (due 25 Feb 2027).",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares rose from a low close of $663.93 on 20 Mar 2026 to $1,132.99 on 16 Dec 2026, with one-day gains of 16.0% on ALKIVIA (17 Aug) and 16.1% on EMPASSION (2 Dec), and fell 11.8% when the Sjogren's trial stopped (8 Oct). At that price the market pays $71.4B above cash ($74.5B diluted market value less $3.15B) for the drugs and the cost of running the company. The model puts the drugs at $42.0B: Vyvgart's approved uses $37.3B on sales rising from $6.9B a year today to $10.8B about 2031 and protected to 2036; the seven lines in trials or filing $4.7B (empasiprubart in MMN $1.5B, IMNM $1.3B, empasiprubart in CIDP $1.0B, Graves' disease $0.3B, ITP $0.3B, FB102 $0.2B, dermatomyositis $0.1B). With cash that is $685.63 per diluted share, -39.5% against the price, and $589.84 (-47.9%) after five years of research and overhead outside the modelled drugs, about $6.3B in present value. The price needs the efgartigimod lines to reach about $25.5B of peak sales on the same exclusivity, 1.9 times the $13.3B modelled and above every published estimate (about $28.1B, 2.1 times, for the value after costs to equal the price) (consensus about $15.5B in 2036, in the dollars of that year; UBS about $18B), or sales well past 2036 through a successor or later patents that the model does not count.",
+  "marketFears": [
+   "New rivals in myasthenia gravis: two drugs approved in the US in November 2026, IMVT-1402 and Descartes-08 results in 2027, and cell therapies",
+   "Uses beyond myasthenia gravis and CIDP keep failing (Sjogren's disease, thyroid eye disease, dermatomyositis on its own)",
+   "Biosimilars from 2036, and US price rules that a non-orphan approval could bring in",
+   "Spending of about $4B a year and $2.6B of acquisitions of early drugs in 2026",
+   "Growth slowing again, as in the first quarter of 2026"
+  ],
+  "closesGap": [
+   {
+    "event": "IMNM filing submitted (guided by year end)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "FDA decision on children with generalised myasthenia gravis (goal date February 2027)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "2026 results: Q4 sales, patients on treatment, 2027 cost guidance (25 Feb 2027)",
+    "date": "2027-02-25"
+   },
+   {
+    "event": "ADVANCE-NEXT topline in ITP (guided for the first half of 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Empasiprubart MMN filing (my estimate)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Empasiprubart CIDP toplines, EMVIGORATE and EMNERGIZE (guided for the second half of 2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "FDA decision on empasiprubart in MMN (estimated)",
+    "date": "2028-05-31"
+   }
+  ],
+  "trapRisks": [
+   "Vyvgart stops growing at today's run-rate of about $6.9B a year: the model value falls to $520.65 a share and $424.87 after costs.",
+   "Exclusivity ends three years earlier than modelled, in 2033: $566.69 a share.",
+   "A rival FcRn blocker takes a third of new patients from 2028: $647.36 a share.",
+   "Empasiprubart fails in CIDP and disappoints in MMN: with both lines at nil, $644.69 a share.",
+   "Spending runs at the fourth-quarter rate the 2026 guidance implies and not at the guided year's: charged at $2,526M a year the value after costs is $529.63, and for ten years about $428.",
+   "The orphan exemption is lost through a non-orphan approval or a change in law, bringing a Medicare price before the patents end."
+  ],
+  "financing": "No financing need. Cash, equivalents and current financial assets were $3.7B at 30 Sep 2026 after about $2.1B paid for Forte; the $550M paid for Unnatural Products on 16 Dec 2026 leaves about $3.15B. There is no debt. Operating cash flow was $651M in the first half of 2026 and operating profit $1,372M in nine months. Owed later: up to $595M of Unnatural Products milestones and Halozyme milestones (up to $40M for FcRn, up to $78M for each other target). The last share offering was in July 2023 ($1.2B net); no buyback. The board's authority to issue shares (up to 10%) had 5.3M shares unused at the end of 2025; whether the 2026 meeting renewed it was not found.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $45.1B, or $685.63 per diluted share (65.78M shares), against the $1,132.99 price, a gap of -39.5%; after about $1.55B a year of research and overhead outside the modelled drugs for five years it is $589.84 (-47.9%), the stress test gives $503.76 (-55.5%) and both together $405.32 (-64.2%). The assets are strong (graded Franchise), but the price needs about $25.5B of peak sales across the efgartigimod lines if exclusivity ends in 2036 (about $28.1B for the value after costs to equal it), against $13.3B modelled and a published consensus of about $15.5B, or protection well beyond 2036 that the facts do not show. The gap does not come from harsh inputs: the second reviewer's own peak for the approved uses, built before reading this record's, was $10.5B to $11.0B against the $10.8B used; with every approval certain the value is $748.87; and on the most generous inputs tested it is still below the price (Vyvgart at UBS's reported $18B gives $883.63 before costs and $787.85 after; every input at the high end of the reviewer's ranges with every approval certain gives $966.72 and $870.94). The shares are priced for more years of growth and exclusivity than the evidence supports, not below the model."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Franchise",
+  "anchorAsset": "efgartigimod (Vyvgart, Vyvgart Hytrulo), FcRn blocker, generalised myasthenia gravis and CIDP",
+  "reason": "Vyvgart meets each part of the tracker's test for the top grade. It is approved, first in its class and the largest seller in it ($1,721M in Q3 2026, up 54%, against EUR 192M for Rystiggo in a half-year), in a market that is still growing (the company counts 60,000 addressable US patients with myasthenia gravis by 2030 and about 19,000 patients on treatment worldwide at the start of 2026). Its composition patents run to 2036 in the US and 2037 in Europe. argenx keeps the economics outside Greater China, paying a royalty to Halozyme on the subcutaneous forms (about 3.8% of total sales in 2025, my arithmetic from Halozyme's figure) and up to 1% to the University of Texas. And it has a second leg: empasiprubart met its primary endpoint against immunoglobulin in a Phase 3 in MMN and was superior on the key secondary measures, with CIDP results due in 2027. The weaknesses are concentration (the approved uses are 88.8% of the modelled drug value), a run of failures outside neuromuscular disease, more rivals arriving in myasthenia gravis, and US pricing policy. Graded Franchise; the grade judges the assets, not the price.",
+  "exclusivityThrough": "2036",
+  "threats": [
+   "New complement drugs (gefurulimab, cemdisiran), IMVT-1402, cell therapies and T-cell engagers take new myasthenia gravis patients",
+   "Biosimilars from 2036 in the US (regulatory exclusivity ends in December 2033), with the successor ARGX-213 not yet in Phase 3",
+   "A non-orphan approval or a change in law that brings a Medicare price, and international-reference pricing for Part B drugs"
+  ],
+  "checked": true,
+  "_checkNote": "Grade confirmed by both checkers and the review; it rests on the composition patent to 2036, the regulatory period ending in December 2033. The wording on the patient count and on EMPASSION was corrected."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 1551,
+  "annualBasis": "Worked out with the tracker's calculator on the built record, by the rule for companies with drugs on the market. Revenue base, $7,004M a year: the approved Vyvgart line's starting sales, the Q3 2026 run-rate of $6,884M ($1,721M x 4, booked in full as revenue, with supply to Zai Lab inside it), plus other operating income at the Q3 rate, $120M ($30M x 4; mostly research tax incentives and payroll tax rebates, which continue). Cost base, $4,510M a year: research and development plus selling, general and administrative cost as guided for 2026, about $4.0B including about $150M of Forte acquisition costs, so $3,850M without them (Q3 release), plus cost of sales at the Q3 rate, $660M ($165M x 4), which includes the Halozyme royalty. The third quarter at an annual rate gives almost the same: $951M of research plus selling and administration without the Forte costs, $3,804M a year, and $4,464M with cost of sales. The costs include share-based pay, about $240M a year ($117M in the first half of 2026; $248.1M in 2025), which counts as a cost here; IFRS expenses it much as US GAAP does. Operating result on this basis $2,494M. At today's sales the model credits $4,543M of pre-tax profit ($6,884M x 66%) and charges $296M of development in the next twelve months, so it has the company earning $4,247M: $1,753M a year is not charged, almost all of it research outside the eight modelled lines (research and development ran at about $1.9B a year in the first nine months of 2026 and $2.0B at the Q3 rate, against the $296M the model charges). Along the model's own sales the gap is $1,708M, $1,680M, $1,573M, $1,385M, $1,201M and $1,079M from 2026 to 2031 with the cost base flat (present value $5,779M) and $1,708M, $1,744M, $1,745M, $1,669M, $1,600M and $1,590M with costs growing 3% a year ($6,820M); the midpoint, $6,300M, is $1,551M a year to late 2031, $95.78 a share. Without share-based pay $1,302M a year ($5,290M, $80.42 a share; value after costs $605.22). The estimate is more likely low than high. Nine months of research plus selling and administration without the Forte costs were $2,652M, so the guidance leaves about $1,198M for the fourth quarter, $4,792M a year, 26% above the third quarter's rate ($5,452M with cost of sales); these costs also rose about 16% from the third to the fourth quarter of 2025 (the two releases, read at the first check) and did not fall back (about $850M a quarter in the first half of 2026 against $805M in the fourth quarter of 2025); and they have been growing far faster than the 0% to 3% a year that the rule's two cases assume. Cases, each to 2031.9: the third quarter at an annual rate, the rule's own wording, $1,503M a year and $592.81 after costs; the fourth-quarter rate that the guidance implies set against third-quarter sales, the first draft's base, $2,526M a year ($10.3B) and $529.63 after costs ($345.11 under the stress test); if the fourth quarter is reported as guided, with sales of about $1.97B as consensus implies (secondary), the same rule read on that quarter would give about $2,407M a year ($9.8B) and a value after costs of about $553, with the model value at $701.59 (the reviewer's what-if on figures not yet reported). With the yearly figure 20% higher the value after costs is $570.69, 20% lower $609.00. The second check moved the base from the fourth-quarter rate to the guided year because the rule and the Alnylam, Genmab and BioNTech records use reported or guided figures, not a quarter still to be reported; the base should be read again when the fourth quarter and the 2027 guidance are published on 25 Feb 2027. No cost reductions have been guided for 2027 or later. The development of the modelled lines ($850M in all) is charged by the model and is not in this figure, except where the calculator holds the cost base flat as a line's development ends.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years from the valuation date, the limit the rule sets: the gap does not close inside that time in either case, and Vyvgart, the largest product, keeps its exclusivity to 2036 in the model. After 2031.9 the model charges nothing, although on the rule's own two cases the company would still be spending $1,079M (costs flat) to $1,590M (costs growing 3% a year) a year more than the drug lines charge, and more if research keeps growing as it has. That spending pays for the drugs the model gives no value (ARGX-213, adimanebart, ARGX-121 and the earlier programmes), so the omission cuts both ways. Charged at the same yearly figure for ten years, to 2036.9, the value after costs would be $527.59; at $2,526M a year for ten years, about $428.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash schedule: about $3,150M at the research date (pro forma: $3.7B at 30 Sep 2026 less $550M for Unnatural Products), plus operating cash flow, which was $651M in the first half of 2026 and $685.2M in 2025 after $254.9M of tax paid, on operating profit of $1,372M in nine months of 2026; less dated payments: up to $595M of Unnatural Products milestones (development and regulatory, no dates given), up to $40M to Halozyme for FcRn and up to $78M for each other target, and lease payments of about $12M a year. There is no debt to repay. The supply commitments to Lonza and Fujifilm (about $1.2B) are paid out of cost of sales. Even if every Unnatural Products milestone fell due in 2027 with no cash coming in, cash would stay above $2.4B, so the schedule shows no shortfall. Year by year, the reviewer's estimate (not an engine figure): starting from $3,150M, with no new product, tax at 21%, about 60 days of added sales tied up in receivables and stock, $32M a year of capital spending and leases, and every amount owed paid early ($595M for Unnatural Products and $40M to Halozyme in 2027, $78M to Halozyme in 2028 and again in 2029), cash at the end of 2027, 2028, 2029, 2030 and 2031 is $4,538M, $6,897M, $9,863M, $13,501M and $17,515M on the model's sales for the approved uses with costs of $4,510M growing 3% a year; $3,772M, $5,341M, $7,494M, $10,295M and $13,445M with costs of $5,452M growing 3%; $3,580M, $4,434M, $5,150M, $5,804M and $6,312M with sales flat at the Q3 2026 rate and costs of $5,452M growing 3%; and $3,278M, $3,490M, $3,127M, $2,117M and $309M with sales flat and those costs growing 10% a year. No case runs out of cash; no debt falls due and there is no buyback.",
+  "_method": "Worked out on 2026-12-18 by the rule in README, \"Stress test and value after costs\" (cost estimates for companies with drugs on the market), with the tracker's calculator (costgap.js) run on a build of the final record: the gap between operating costs, with share-based pay counted, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken, for five years at most. The cost base is the 2026 guidance for research plus selling and administration (about $4.0B) without the Forte acquisition costs, plus cost of sales at the third-quarter rate; revenue is the approved line's starting sales plus other operating income. The second check moved the base from the fourth-quarter rate implied by that guidance to the guided year.",
+  "_checkNote": "Second check, 18 Dec 2026: the cost base moved from the fourth-quarter rate implied by the 2026 guidance to the guided year, as the Alnylam, Genmab and BioNTech records do, so $1,551M a year in place of $2,526M; the figure is more likely low than high and should be read again on 25 Feb 2027. The five-year end and no raise are confirmed, with a cash test year by year."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "empasiprubart-mmn",
+  "drug": "empasiprubart",
+  "indication": "Multifocal motor neuropathy in adults",
+  "evidence": "EMPASSION, a randomised, double-blind, double-dummy Phase 3 trial in 154 adults, met its primary endpoint, a test of non-inferiority to intravenous immunoglobulin, the standard of care: grip strength of the most affected hand at week 24 was 18.82 kPa better (95% CI 14.32 to 23.33, p<0.0001), and it was superior on the key secondary endpoints (three-day grip +20.75 kPa; MMN-RODS +10.56 points), with mMRC-14 and the 9-hole peg test also better, with three discontinuations.",
+  "vsStandard": "Head-to-head against immunoglobulin: non-inferior on the primary endpoint with the whole confidence interval in its favour, and superior on the key secondary endpoints. No other drug is approved for MMN; claseprubart (Dianthus) has only a 46-patient Phase 2 and plans a Phase 3 against immunoglobulin in 2027.",
+  "mechanism": "Blocking the classical and lectin complement pathways at C2 is validated in MMN by this trial and the Phase 2 ARDA; complement inhibition is validated in other antibody-driven diseases by approved C5 drugs. In CIDP a C1s antibody (riliprubart) failed a Phase 3 in June 2026, so the mechanism is not yet validated there.",
+  "path": "The company will engage with regulators; no filing date has been given. A BLA about mid-2027 and a decision about mid-2028 on a standard review are my estimates. EU orphan designation since June 2025.",
+  "risk": "A single pivotal trial with serious adverse events and infections not yet reported; the first filing and manufacturing inspection for this molecule; a market of about 12,000 patients in key markets on the company's own count.",
+  "provesIt": {
+   "event": "Full EMPASSION data at a medical meeting and the BLA submission (my estimate, mid-2027), then the FDA decision about mid-2028",
+   "date": "2027-06-30"
+  },
+  "_checkNote": "Grade confirmed: EMPASSION's primary endpoint was a non-inferiority test, met with the whole confidence interval in the drug's favour, and the wording that called the primary result superior is corrected."
+ }
+}
