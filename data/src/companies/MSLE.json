@@ -1,0 +1,699 @@
+{
+ "ticker": "MSLE",
+ "name": "Satellos Bioscience Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Toronto, Ontario",
+ "website": "https://www.satellos.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. Satellos files as a Canadian foreign private issuer (Forms 40-F and 6-K, CIK 1421642); its SEC filing list to the 6-K of 15 Dec 2026 (read 18 Dec 2026) holds no Schedule 13D, tender-offer schedule or merger document, and the largest holders (Qiming U.S. Healthcare Fund III, 8.3% at 31 Mar 2026, and Bloom Burton, 6.53% at 6 Feb 2026) file the passive Schedule 13G. The annual information form of 27 Mar 2026 says no legal proceedings are pending or contemplated. Forazapadin is licensed in from the Ottawa Hospital Research Institute and has not been licensed out; the Hercules loan of 15 Dec 2026 is secured on all assets, including the patents.",
+ "profile": "clinical_stage",
+ "oneLiner": "Satellos develops forazapadin (SAT-3247), a pill meant to restore muscle stem cells' ability to repair muscle in Duchenne muscular dystrophy whatever the mutation: a 12-week placebo-controlled Phase 2 in 53 boys reports in the first quarter of 2027, on an MRI fat-fraction endpoint adopted in November 2026 after FDA feedback.",
+ "whyOnList": "Added on request on 18 Dec 2026, one of nine small companies listed by the owner that day; the tracker had no model of Satellos and no first-pass row. At $6.13 the market value is $148.9M (24.29M shares, counting pre-funded warrants), about $96M above net cash of $53M ($63M of cash, the 30 Sep 2026 balance plus the $10M first advance of the Hercules loan of 15 Dec 2026, less that $10M of debt), for one oral drug in Phase 2 for Duchenne whose first placebo-controlled result is due in the first quarter of 2027. The model values forazapadin at $11.5M, the priority review voucher at $3.0M and the shares at $2.78 (-54.7% against the price), or $1.53 after overhead with a present value of $167M and the $305M a Phase 3 and launch would need; the price needs about 26.5% approval odds at $550M of peak sales, against the 10% modelled, or about $1.26B of peak sales at 10%. The analysts' mean target needs about $4.9B of peak sales at 10%, or certainty of approval.",
+ "therapeuticAreas": [
+  "Neuromuscular",
+  "Rare disease"
+ ],
+ "market": {
+  "price": 6.13,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 148.9,
+  "sharesBasicM": 24.289,
+  "sharesDilutedM": 24.289,
+  "sharesNote": "Basic-equivalent: 21,216,439 common shares at 12 Nov 2026 (Q3 MD&A; the same count as at 30 Sep 2026) + 3,072,564 pre-funded warrants (weighted exercise price $0.00008, no expiry) = 24,289,003; $6.13 x 24.289M = $148.9M ($130.1M on the common shares alone). No later count was found (6-Ks read to 15 Dec 2026), and no at-the-market sales had been made by 12 Nov 2026; later sales were not found. Diluted by the treasury-stock method at $6.13: options 2,852,088 at 12 Nov 2026 with a weighted average exercise price of CA$9.22 at 30 Sep 2026, which is US$6.74 at CA$1.367 per US dollar (the rate implied by the February 2026 offering, priced at US$10.10 and CA$13.81; my conversion), so out of the money in aggregate and adding none; the options are not given by exercise price, so a few in-the-money tranches (7,295 were exercised at CA$7.08 this year) cannot be ruled out. Hercules warrants: up to 284,358 shares at US$6.33, exercisable in proportion to the loan drawn (47,393 for the $10M drawn, my arithmetic), out of the money, adding none. No ordinary warrants, convertible notes, preferred shares or restricted, deferred or performance units are outstanding. Diluted = 24.289M. At the mean analyst target of $23.24 the count would be about 26.35M: options add 2,852,088 x (1 - 6.74/23.24) = about 2.02M and the warrants for the amount drawn about 0.03M (about 0.21M if the whole facility were drawn). Older figures need adjusting for the 12-for-1 consolidation of 27 Jan 2026.",
+  "cashUSDm": 63.0,
+  "cashDate": "2026-09-30",
+  "cashNote": "The balance sheet plus financing since. Reported: cash $6.2M and short-term investments $46.8M = $53.0M at 30 Sep 2026, no borrowings (Q3 statements). Added: the $10.0M first advance of the Hercules facility (6-K of 15 Dec 2026). The agreement has the first advance made on the closing date, 15 Dec 2026, and lets a facility charge of undisclosed size be deducted from it; the release says the company expects to receive $10M. It is taken gross because the charges are set in an exhibit that was not in the filed text; the same $10M is counted as debt, so the loan adds nothing to net cash. Not taken off: the about $8M of cash used since 30 Sep 2026 (operating cash use was $8.2M in Q3 2026), which the cash schedule under spending counts. Total $53.0M + $10.0M = $63.0M; net of the loan $53.0M. Not counted: the undrawn $50M of the facility ($5M more of tranche 1 is available at the company's option until 31 Mar 2027 and would add the same amount to debt; the later tranches depend on clinical, financing and regulatory milestones and the lenders' approval), receivables of $0.9M and prepaid expenses of $4.0M, and up to $4.0M still to come from the FSHD Canada Foundation on milestones (counted in the cash schedule under spending instead).",
+  "debtUSDm": 10.0,
+  "debtNote": "The $10.0M first advance of a term loan under a Hercules senior secured facility of up to $60M, made under the agreement on the closing date of 15 Dec 2026 (the release says the company expects to receive $10M, and a facility charge of undisclosed size may be deducted from it): four-year term, interest-only for 24 months (extendable on milestones; the release says through 31 Dec 2028 for tranche 1), WSJ prime plus 2.5% with a 9.5% floor, secured on all assets including the patents, with a minimum-cash covenant of $5M from 1 Apr 2028 at the earliest (waived while the market value is at least $350M). The end-of-term, facility and prepayment charges are in an exhibit not found, so the debt is taken at $10.0M. There were no borrowings at 30 Sep 2026; leases are nil. Not debt: the $0.6M deferred contribution from the FSHD Canada Foundation (repayable only out of FSHD revenue), and the 1% or 2% royalty and milestones owed to the Ottawa Hospital Research Institute (in the drug line's margin and remaining cost).",
+  "quarterlyOpexUSDm": 11.7,
+  "runwayGuidance": "Q3 2026 MD&A and release (12 Nov 2026): cash, equivalents and short-term investments are sufficient to fund operations through 2027; the same words were used on 27 Mar and 13 Aug 2026. This was said before the $10M loan of 15 Dec 2026 and has not been updated since. No guidance on spending, revenue or the cost of trials after Phase 2. Operating cash use was $25.8M in the nine months to 30 Sep 2026 (about $8.2M in Q3); Q3 operating expenses were $11.7M (R&D $9.0M, G&A $2.7M), including $0.9M of stock compensation.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 23.24,
+  "analystRatingSummary": "9 analysts (S&P Global data on stockanalysis.com, updated 16 Dec 2026; secondary): 8 Strong Buy, 1 Buy; mean target $23.24, median $22, range $16 to $40. Latest named: H.C. Wainwright $18 (16 Dec 2026), Craig-Hallum $24 (15 Dec 2026), LifeSci Capital $22 (13 Nov 2026), Leerink Partners $20 (1 Oct 2026; also the company's underwriter and at-the-market agent), Oppenheimer $40 (14 Aug 2026). Mean FY2026 loss per share -$2.22. No revenue forecasts were visible."
+ },
+ "otherAssetsUSDm": 3.0,
+ "otherAssetsNote": "One item, risk-weighted: a rare pediatric disease priority review voucher, $3.0M. Forazapadin holds the FDA Rare Pediatric Disease designation for Duchenne (announced August 2024; annual information form), and under the 2026 extension of the programme no voucher may be awarded after 30 Sep 2029 (as the tracker's Dyne, Prime Medicine and Taysha records state). On my modelled timeline (approval about mid-2031) the drug would be approved too late. It could be in time only if BASECAMP succeeds, the FDA accepts the fat-fraction result for accelerated approval, an NDA follows the 48-week data of February 2028 within about six months and an eight-month priority review ends by September 2029; the company has given no NDA date. Arithmetic: $150M sale value (the tracker's usual assumption, not verified this session; other tracker records give voucher sales of $175M to $215M in 2026, not checked) x 10% approval odds x 20% (my estimate of the share of approvals that would come by that date) = $3.0M. Not counted: the undrawn $50M of the Hercules facility (borrowing, not an asset); the $4.0M still due from the FSHD Canada Foundation on milestones (in the cash schedule); FSHD, the preclinical programmes in LAMA2- and collagen VI-related muscular dystrophies, the back-up AAK1 inhibitor SAT-3153 and the MyoReGenX discovery platform, which have no patient data (the tracker gives no value to a platform as such). Tax: Canadian non-capital losses of $77.1M expiring 2026 to 2045 and Australian losses of $0.8M, plus unrecognised temporary differences of $97.1M including $1.4M of non-refundable research tax credits (2025 statements); no deferred tax asset is recognised. The tracker taxes all profit at 21% and does not value tax losses, as in the Rigel and Zevra records, so this is unvalued upside.",
+ "thesis": {
+  "bull": [
+   "A pill meant to work whatever the dystrophin mutation, which could be added to steroids, givinostat, exon skippers or gene therapy: about 12,000 patients on the company's count (one summary of its presentation gives the figure for the US and Canada together), against about 27% who suit an exon skipper.",
+   "Adult data so far point the right way: grip strength roughly doubled in five adults after 28 days, and in four adults at six months the fat in the biceps fell in every one (mean 49.7% to 46.0%), creatine kinase fell 38% and upper-limb effort rose about a third, with no drug-related adverse event of moderate or greater severity in 72 healthy volunteers and no serious adverse event in the four adults at six months.",
+   "The MRI fat-fraction endpoint followed FDA feedback (the release does not say the FDA proposed or accepted the measure), the company says its recent FDA meetings clarified the evidence for accelerated approval, and the drug holds Fast Track, Orphan Drug and Rare Pediatric Disease designations.",
+   "BASECAMP enrolled 53 boys, beyond its target, in under nine months, and the placebo-controlled result is due in the first quarter of 2027, so the central question is settled soon.",
+   "Mutation-agnostic rivals have stumbled (deramiocel's second complete response letter in November 2026, sevasemten's failed Becker trial), and the only approved one, givinostat, has a modest effect and causes low platelets in a third of boys."
+  ],
+  "bear": [
+   "No controlled data yet: nine adults treated open-label, with no statistics, and the 10 Mar 2026 interim showed elbow and shoulder strength only stable (the shares fell 18.1% that day).",
+   "The main measure was changed five weeks after enrolment closed (30 Sep to 6 Nov 2026, my arithmetic), from muscle force to fat seen on an MRI scan, a measure the FDA has not accepted as a surrogate for this drug in public, over 12 weeks, which is short for a measure that changes slowly in boys aged 7 to 9; the registry still lists muscle force.",
+   "Only the 60 mg dose may be given in the US and Canada; the 120 mg arm runs elsewhere while the FDA waits for more paediatric data, and the Hercules agreement refers to a partial hold provided for in an FDA letter received on 4 Dec 2025, whose scope is not stated; that it concerns 120 mg is an inference.",
+   "The class record is poor: deramiocel, sevasemten, myostatin blockers and others failed to show benefit in Duchenne, and AAK1 has never been a validated target in any disease.",
+   "Cash of $63M (with the $10M loan) lasts into 2028 at the latest; a Phase 3 and a launch need about $305M more on my estimate, twice what the company is worth today, so most of the value would go to new shareholders unless the data are strong.",
+   "If it works it would sell against givinostat at about $700,000 a year and alongside exon skippers and gene therapy, in a disease where payers are increasingly sceptical of approvals on surrogate measures."
+  ],
+  "keyDebate": "Is a 12-week fall in muscle fat against placebo in about 53 boys enough to start a path to accelerated approval, as the company hopes, or only a signal that a full Phase 3 on function, two to three more years and about $140M, must confirm? The model takes the second, slower path, with launch in mid-2031, a 10% chance of approval and $550M of peak sales: $2.78 a share, $1.53 after costs. The share price needs about 26.5% at that peak, or about $1.26B of peak sales at 10%; the analysts' mean target needs about $4.9B at 10%, or certainty of approval."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "TRAILHEAD 12-month data in the four adults with Duchenne (guided \"by end of 2026\" in the Q3 release; not released as of 18 Dec 2026)",
+   "assetId": "forazapadin-duchenne",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 65,
+   "winLooksLike": "Biceps fat fraction still falling from the 46.0% seen at six months, creatine kinase still lower, strength and breathing stable or better in all four, and no serious adverse event; a fifth or later patient enrolled in the US.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326007371/exh_993.htm"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "First patients enrolled in TRAVERSE, the 51-patient placebo-controlled Phase 2 of forazapadin in facioscapulohumeral muscular dystrophy (guided for Q1 2027; the registry estimated a start on 15 Dec 2026)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Enrolment starts on time at US and Canadian sites, funded in part by the FSHD Canada Foundation, without a change to the cash guidance.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07872306"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "BASECAMP topline: 12-week placebo-controlled results in 53 ambulatory boys aged 7 to 9 on 60 mg or 120 mg; primary efficacy endpoint the change in MRI fat fraction of the vastus lateralis (moved from Q4 2026 on 30 Sep 2026)",
+   "assetId": "forazapadin-duchenne",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "A statistically significant smaller rise (or a fall) in thigh fat fraction on drug than on placebo at 12 weeks, at 60 mg as well as 120 mg because only 60 mg may be given in the US, supported in the same direction by muscle force, function or the Regenerative Index, with no safety signal. A result on 120 mg alone, or on fat fraction with nothing behind it, would leave the US path unclear.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326007206/exh_991.htm"
+  },
+  {
+   "date": "2027-03-26",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Mar 2027 (estimated from the 27 Mar 2026 filing)",
+   "certainty": "estimated",
+   "event": "2026 results and annual report (Form 40-F): first cash runway statement since the Hercules loan, and plans after BASECAMP",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Runway extended into 2028 with the loan, a stated plan and budget for the next trial, and whether the remaining $5M of tranche 1 was drawn.",
+   "sourceUrl": "https://data.sec.gov/submissions/CIK0001421642.json"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "Equity raise after the BASECAMP readout (cash is guided through 2027; the US$50M at-the-market programme and a US$300M shelf are in place; I assume about $305M of new equity in all before sales cover costs)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Money raised after a positive readout at a price above today's, or a partner outside North America paying cash up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1421642/000110465926097197/tm2623233-1_suppl.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "End-of-Phase 2 meeting with the FDA: whether fat fraction is accepted as reasonably likely to predict benefit, and what trial must confirm it (the company says the path is subject to the data and further FDA alignment)",
+   "assetId": "forazapadin-duchenne",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 25,
+   "winLooksLike": "The FDA agrees in writing that a positive BASECAMP fat-fraction result, with the 48-week data, can support an accelerated-approval NDA while a confirmatory trial on function is under way.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326007371/exh_993.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "30 Sep 2027 (registry primary completion)",
+   "certainty": "estimated",
+   "event": "TRAILHEAD (open-label, adults aged 16 and over, up to 30 patients) reaches its registry primary completion date; 12-month fat fraction is a primary measure",
+   "assetId": "forazapadin-duchenne",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "More adults enrolled beyond the first four, including at US sites, with fat fraction and creatine kinase falling and no safety signal.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06867107"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Late 2027 to mid-2028 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "Start of a registrational trial of forazapadin in Duchenne (no Phase 3 has been described in any 2026 release; my inference from the 48-week BASECAMP completion and the analyst timelines)",
+   "assetId": "forazapadin-duchenne",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 33,
+   "winLooksLike": "A placebo-controlled trial of about 150 to 200 boys on a functional primary endpoint, agreed with the FDA, funded through its readout, with the 120 mg question resolved.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326007371/exh_993.htm"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Spring 2028 (estimated from the registry completion of 28 Feb 2028)",
+   "certainty": "estimated",
+   "event": "BASECAMP 48-week data (36 weeks on drug after the 12-week placebo period; registry study completion 28 Feb 2028)",
+   "assetId": "forazapadin-duchenne",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Fat fraction held down or falling through 48 weeks, boys switched from placebo improving after the switch, and walking and rising measures better than natural-history decline would predict.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07287189"
+  }
+ ],
+ "assets": [
+  {
+   "id": "forazapadin-duchenne",
+   "drug": "forazapadin",
+   "brand": "none yet",
+   "codes": "SAT-3247",
+   "indication": "Duchenne muscular dystrophy, any mutation (first label most likely ambulatory boys, as studied in BASECAMP)",
+   "modality": "small molecule (oral)",
+   "target": "AAK1 (AP2-associated kinase 1)",
+   "mechanism": "Oral selective inhibitor of AAK1. The company says it restores the asymmetric division of muscle stem (satellite) cells that lack dystrophin, so that they again make muscle progenitor cells and repair muscle; it does not restore dystrophin and is meant to work whatever the mutation, alone or with other treatments. Taken as a tablet once a day on weekdays. The mechanism has not been validated in any approved drug.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 1a in 72 healthy volunteers and an open-label Phase 1b in five adults with Duchenne are complete (CL-101). TRAILHEAD, an open-label extension in adults aged 16 and over (up to 30; four treated so far), is recruiting, with 12-month data guided by the end of 2026. BASECAMP, the first placebo-controlled trial, enrolled 53 ambulatory boys aged 7 to 9 by 30 Sep 2026 (60 mg, 120 mg or placebo for 12 weeks, then 36 weeks on drug; 120 mg is not given in the US or Canada); its topline moved from Q4 2026 to Q1 2027, and on 6 Nov 2026 its primary efficacy endpoint changed from muscle force to MRI fat fraction of the thigh muscle after FDA feedback (protocol amendment submitted; the registry still shows muscle force). No Phase 3 has been described; the company names a future NDA but no date.",
+   "designations": "FDA Orphan Drug (2024), Rare Pediatric Disease (announced August 2024; a priority review voucher is possible on an approval by 30 Sep 2029) and Fast Track (29 Jun 2026) for Duchenne. No Breakthrough Therapy designation (the company says it intends to apply) and no European designation was found.",
+   "rights": "Exclusive, worldwide, sublicensable licence from the Ottawa Hospital Research Institute (effective 1 May 2018) covering five patent families; Satellos owns the later composition-of-matter patent. Owed to the Institute: royalties of 1% or 2% of net sales depending on the patents that cover the product (with stacking provisions), 2% of sublicensing income, and per-candidate milestones of CA$300k at Phase 3 entry and CA$1.0M at US approval (CA$50k at IND and CA$150k at Phase 2 have been paid). No partner in any territory. One contract manufacturer, not named, makes the drug.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "My estimate. US sales (about 86% of the total) sold by Satellos to neuromuscular centres at 62%, the low-middle of the tracker's 60% to 70% for an owned specialty drug: a tablet costs little to make, but this would be a first launch by a company with 18 full-time staff at 31 Dec 2025 needing patient services and access support. Sales outside the US (about 14%) at about 30%, through a partner or distributor; no plan or partner exists. Blend: 0.86 x 62 + 0.14 x 30 = 57.5, less 2 points for the Institute's royalty (the top of the 1% to 2% range, because which patents cover the product is not disclosed) = 55.5, rounded to 55. The Institute's milestones (about US$1M) are in the remaining cost. The tracker's other Duchenne lines use 60% (Dyne, Wave, Entrada, Solid) and 62% (Keros); mine is lower because of the partner share abroad and the royalty. FSHD Canada's revenue share applies only to FSHD and is not counted here.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "My estimate, built from the bottom up; worldwide sales in the peak year if approved. Patients: about 12,000 with Duchenne (the company's claim, given for the US and Canada together in one summary of its presentation; also the count in the tracker's Dyne record and the low end of the Duchenne comparison's 12,000 to 15,000); it is consistent with the pooled prevalence of 7.1 per 100,000 males (Crisafulli 2020) applied to about 168M US males (my figure). Eligible on the first label: BASECAMP tests ambulatory boys aged 7 to 9. About 370 US boys a year are born with Duchenne (19.8 per 100,000 male births, Crisafulli 2020, applied to US male births, my figure), diagnosis comes at 4.5 to 5 years on average (Pediatrics, 2026) and walking is usually lost in the early teens, so 8.5 to 9 years of cases, about 3,200 boys, are diagnosed and still walking (my arithmetic; the tracker's Regenxbio record counts about 4,000 treatable ambulatory boys for gene therapy, but from age 1), and about 8,800 are older, most no longer walking, for whom there are only the open-label data in four adults. Share treated at peak: 22% of the walking boys and 7% of the older patients, about 1,320 in all, my estimate for an oral add-on that any boy could take but whose approval would rest on a surrogate measure, against givinostat for the same boys and alongside steroids, exon skippers and gene therapy. Staying on treatment: 80% of a full year on average = about 1,056 patient-years. Net price: about $450,000 a year, my estimate, against givinostat, the closest comparator (an oral, mutation-agnostic add-on for boys aged 6 and older, about $700,000 a year on average in the US at launch): the same list price less about 28% for rebates, Medicaid and free drug (Emflaza's net was 31% below list in ICER's 2019 review and Sarepta expected Elevidys's gross-to-net in the mid-20s) gives about $500,000, less about a tenth because forazapadin would be a third add-on. Not against the one-time $3.2M gene therapy, whose price buys a single dose. US: 1,056 x $0.45M = about $475M. Outside the US: $75M, a small share labelled as my assumption (Europe and elsewhere through a partner at much lower prices; the company has worldwide rights but no plan or partner). Total about $550M. Hard evidence: Sarepta's three exon skippers sold $240.3M in Q3 2026 (about $960M a year) for the roughly a quarter of boys they fit, Elevidys $83.5M in Q3 2026 and Agamree $36.7M in Q1 2026; givinostat's sales are not published. Published figures: Canaccord $2.0B peak (September 2024, currency and assumptions not stated); Leede models royalties of $316M in fiscal 2035 on the assumption of a partner (the implied sales depend on a rate not given). Mine is lower than Canaccord's because I count only about a fifth of walking boys and few older patients on a surrogate-based approval, and price below givinostat's list. Range: $300M to $1.4B.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.7,
+   "loeBasis": "US composition-of-matter patent 12,747,245 covering forazapadin and related AAK1 inhibitors expires 6 Sep 2044 before any term extension (company release of 5 Oct 2026); matching applications are pending in about 18 other countries with expected expiry in 2044. With approval in mid-2031 a term extension could add up to about 0.8 year (to mid-2045, as it cannot run beyond 14 years from approval); none has been granted, so it is not counted; with it the value would be $2.87 a share. Applications on salts and solid forms (2045) and on methods of treating muscular dystrophy (2045 to 2046) would add a year or two if granted; not counted. Orphan exclusivity (seven years) and new-chemical-entity exclusivity (five years) end long before the patent. Medicare could set a price for a small-molecule drug from about the ninth year after approval (about 2040), before the patent; the 2025 law widened the exclusion for drugs whose only uses are orphan ones (seen in a search summary), which would cover Duchenne and FSHD, and most patients are children covered by Medicaid or commercial plans, so I do not model it.",
+   "remainingDevCostUSDm": 140,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for a drug in Phase 2 is about 25% (the tracker's rules, scripts/rnpv-daily-prompt.md). Against: no controlled data yet; the efficacy signal rests on nine adults treated open-label, with no statistics, and elbow and shoulder strength were only stable (about -5); the primary endpoint was changed five weeks after enrolment closed (30 Sep to 6 Nov 2026, my arithmetic) to MRI fat fraction, which the company calls a proposed surrogate, with no FDA agreement disclosed, measured over 12 weeks, short for a measure that moves slowly in boys of 7 to 9 (about -5); drugs that work whatever the mutation have a poor record in Duchenne, with deramiocel refused twice, sevasemten failing in Becker and myostatin blockers failing earlier, and AAK1 is not validated in any disease (about -5); the trial is small (53 boys in three arms whose sizes are not disclosed; 120 mg is not given at the 8 US and Canadian sites of the registry's 20) and the FDA has cleared only 60 mg for US children, and the loan agreement refers to the partial hold provided for in an FDA letter received on 4 Dec 2025, whose scope is not stated (that it concerns 120 mg is an inference) (about -2). For: the drug was well tolerated in 72 healthy volunteers (no dose-limiting toxicity) and in the adults (no serious adverse event in the four followed for six months); fat fraction fell in all four adults at six months, creatine kinase fell 38% and grip strength roughly doubled; the new endpoint followed FDA feedback (the release does not say the FDA proposed or accepted it) and the company says its FDA meetings clarified the evidence for accelerated approval; Fast Track, Orphan and Rare Pediatric Disease designations, and the FDA's record of approving Duchenne drugs on surrogate measures (about +2). Result: 25 - 17 + 2 = 10%. Peers at the same stage with no controlled efficacy data: the tracker's Wave exon 53 line (12%), Keros's rinvatercept in Duchenne (8%, open-label with a failed class behind it) and Entrada's exon 44 line (20%, a validated mechanism measured by dystrophin); I sit between Keros (8%) and Wave (12%): below Wave, whose mechanism and surrogate have approvals behind them, and below Entrada because the mechanism is unproven, but above Keros because the class has no direct failure. Next catalyst, 35%: that BASECAMP shows a significant difference in fat fraction against placebo at 12 weeks with no safety problem; that leaves about 25% approval odds after a win (0.35 x 25% + 0.65 x 2% = 10%), because the FDA must still accept the surrogate and a trial on function is likely to be required. A win would open talks on accelerated approval with a confirmatory trial; a miss on fat fraction at 12 weeks would leave only the open-label 48-week data and a new controlled trial on function, with approval odds of about 2%.",
+   "keyTrial": "BASECAMP (CL-201, NCT07287189): randomized, quadruple-blind, placebo-controlled Phase 2a; 53 ambulatory boys aged 7 to 9 on stable steroids (prednisolone, deflazacort or vamorolone) or none, stratified by steroid and prior Duchenne drugs (earlier Elevidys, exon skippers and stable givinostat allowed); 1:1:1 to 60 mg, 120 mg (outside the US and Canada) or placebo on weekdays for 12 weeks, then 36 weeks on drug; primary efficacy endpoint since 6 Nov 2026 the change in vastus lateralis MRI fat fraction (registry: muscle force by dynamometry), with dynamometry, physical activity, function and the company's Regenerative Index from biopsy as secondary measures; 18 sites in seven countries (the registry lists 20 in eight, and 120 mg is not given at its 8 US and Canadian sites); arm sizes are not disclosed; topline Q1 2027, registry primary completion 31 Mar 2027 and completion 28 Feb 2028. Powering and the effect size sought are not disclosed. Earlier: CL-101 (NCT06565208), Phase 1a/1b in Australia, 77 enrolled; TRAILHEAD (NCT06867107), open-label in adults, 60 mg on weekdays for up to 12 months.",
+   "efficacy": "No controlled efficacy data. Phase 1b (five adults aged 20 to 27, 60 mg on weekdays for 28 days, open-label): mean grip strength +118.6% in the dominant hand and +97.9% in the other, percent-predicted forced vital capacity +5.8%, other measures stable; no statistics (AAN 2026 abstract). TRAILHEAD, four of the same adults at six months: biceps fat fraction fell in all four, mean 49.7% to 46.0%; creatine kinase 2,130 to 1,315 U/L (-38%); upper-limb effort 16.1 to 21.6 J/kg; PUL 2.0 up one point in two and stable in two; grip gains held while elbow and shoulder strength were stable; at day 56 lung function was stable or better in three of four and fell in one for no stated reason. Blood proteins linked to muscle damage fell within two weeks (no numbers given).",
+   "safety": "Phase 1a, 72 healthy volunteers, single doses to 400 mg and 7-day doses to 240 mg a day: no dose-limiting toxicity and no drug-related adverse event of moderate or greater severity. Adults with Duchenne: the Phase 1b met its safety primary endpoint; at six months in TRAILHEAD no serious adverse event, none leading to withdrawal, and full compliance over a mean of 186 days. Total adverse-event counts, pharmacokinetic values and any events in BASECAMP are not disclosed. The FDA cleared 60 mg and asked for more paediatric pharmacokinetic data before 120 mg.",
+   "evidenceGaps": "No placebo-controlled result in anyone with Duchenne. Not disclosed: BASECAMP's powering, the effect size it is designed to detect and what the company would call success; how much fat fraction is expected to change in 12 weeks on placebo; whether the FDA regards fat fraction as reasonably likely to predict benefit; total adverse events and pharmacokinetics from CL-101; TRAILHEAD 12-month data (due by end of 2026, not out by 18 Dec 2026); enrolment in TRAILHEAD beyond the first four; the plan, size and cost of a Phase 3; the cost of any trial after Phase 2; European regulatory status. The adult data come from nine people without a control group.",
+   "nextCatalyst": "BASECAMP 12-week topline in Q1 2027 (guided); TRAILHEAD 12-month data by end of 2026 (guided); BASECAMP 48-week data about spring 2028 (estimated from the registry).",
+   "competition": "Approved: steroids (prednisone, deflazacort, and vamorolone, sold as Agamree: $36.7M in Q1 2026, up 66.6%); givinostat (Duvyzat, Italfarmaco), the one approved mutation-agnostic add-on, an oral HDAC inhibitor for age 6 and older, about $700,000 a year, which cut the 18-month worsening in 4-stair climb by 1.78 seconds against placebo (p=0.037) and lowered platelets in 33% (none on placebo); exon skippers for about 27% of boys (Sarepta's three sold $240.3M in Q3 2026); and Elevidys, one-time gene therapy for ambulatory boys aged 4 and older, now with a boxed warning for liver failure ($83.5M in Q3 2026). Coming: Dyne's z-rostudirsen for exon 51 (FDA decision 21 Jan 2027), Novartis's del-zota for exon 44, Regenxbio's RGX-202 gene therapy (filing planned Q1 2027) and Wave's WVE-N531 for exon 53. Mutation-agnostic rivals have failed recently: deramiocel (Capricor) received a second complete response letter on 20 Nov 2026, and sevasemten (Servier, from Edgewise) missed in Becker on 3 Nov 2026, with sources disagreeing on whether its Duchenne trial continues. Forazapadin would be the only drug aimed at muscle regeneration, and could be taken with any of the others.",
+   "categoryName": "Duchenne muscular dystrophy",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Duvyzat (givinostat), Agamree (vamorolone), Emflaza (deflazacort), Exondys 51, Vyondys 53 and Amondys 45 (Sarepta), Viltepso (NS Pharma), Elevidys (Sarepta), z-rostudirsen (Dyne, filed), del-zota (Novartis, filing planned), RGX-202 (Regenxbio, Phase 3), deramiocel (Capricor, second complete response letter), sevasemten (Servier, Duchenne status unclear), rinvatercept (Keros, Phase 2).",
+   "risks": [
+    "BASECAMP misses on fat fraction at 12 weeks, or wins only at 120 mg, the dose not cleared for US children",
+    "The FDA does not accept fat fraction as reasonably likely to predict benefit and asks for a full Phase 3 on function, adding two to three years",
+    "A first look at a new mechanism in children brings a safety signal that the 72 volunteers and nine adults did not show",
+    "A raise of about $305M before sales, twice today's market value, dilutes holders heavily if the data are equivocal",
+    "Payers limit use to boys already on givinostat or steroids, or price pressure on surrogate-based approvals holds the net price well below givinostat's"
+   ],
+   "sources": [
+    {
+     "name": "Satellos release: BASECAMP primary efficacy endpoint changed to MRI fat fraction after FDA feedback (6-K, Exhibit 99.1)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326007206/exh_991.htm"
+    },
+    {
+     "name": "Satellos Q3 2026 results release (6-K, Exhibit 99.3)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326007371/exh_993.htm"
+    },
+    {
+     "name": "Satellos Q3 2026 management's discussion and analysis (6-K, Exhibit 99.2)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326007371/exh_992.htm"
+    },
+    {
+     "name": "Satellos release: BASECAMP enrolment complete, topline moved to Q1 2027 (Finviz copy; secondary)",
+     "date": "2026.09.30",
+     "url": "https://finviz.com/news/396897/satellos-announces-completion-of-enrollment-in-basecamp-phase-2-clinical-trial-of-forazapadin-for-duchenne-muscular-dystrophy"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07287189 (BASECAMP; read 18 Dec 2026)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07287189"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06867107 (TRAILHEAD; read 18 Dec 2026)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06867107"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06565208 (CL-101, Phase 1a/1b; read 18 Dec 2026)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06565208"
+    },
+    {
+     "name": "AAN 2026 abstract: Phase 1a/b open-label study of SAT-3247 in healthy volunteers and adults with DMD",
+     "date": "2026.04",
+     "url": "https://index.mirasmart.com/AAN2026/PDFfiles/AAN2026-002324.html"
+    },
+    {
+     "name": "Parent Project MD: Phase 1b functional data in adults with Duchenne (secondary)",
+     "date": "2025.05.22",
+     "url": "https://www.parentprojectmd.org/satellos-announces-positive-functional-data-from-phase-1b-open-label-trial-of-sat-3247-in-adults-with-duchenne/"
+    },
+    {
+     "name": "Satellos release: six-month TRAILHEAD data in four adults (BNN Bloomberg copy; secondary)",
+     "date": "2026.07.08",
+     "url": "https://www.bnnbloomberg.ca/press-releases/2026/07/08/satellos-reports-six-month-interim-trailhead-data-showing-reduced-muscle-fat-fraction-increased-effort-stable-strength-lower-ck-and-favorable-safety-profile-in-dmd-adults-treated-with-sat-3247/"
+    },
+    {
+     "name": "Satellos release: interim SAT-3247 clinical and biomarker data at the 2026 MDA conference (6-K, Exhibit 99.1)",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326001445/exh_991.htm"
+    },
+    {
+     "name": "Satellos 2025 results release (6-K, Exhibit 99.1)",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326001965/exh_991.htm"
+    },
+    {
+     "name": "Satellos release: FDA Fast Track designation for SAT-3247 in DMD (Finviz copy; secondary)",
+     "date": "2026.06.29",
+     "url": "https://finviz.com/news/364513/satellos-receives-fda-fast-track-designation-for-sat-3247-for-the-treatment-of-duchenne-muscular-dystrophy"
+    },
+    {
+     "name": "Satellos Annual Information Form for 2025 (40-F, Exhibit 99.1)",
+     "date": "2026.03.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1421642/000110465926035729/msle-20251231xex99d1.htm"
+    },
+    {
+     "name": "Satellos release: US composition-of-matter patent 12,747,245 (StockTitan copy; secondary)",
+     "date": "2026.10.05",
+     "url": "https://www.stocktitan.net/news/MSLE/satellos-granted-composition-of-matter-patent-for-asoglt518ozc.html"
+    },
+    {
+     "name": "Quartr summary of the Satellos corporate presentation (patient numbers; secondary)",
+     "date": "2026.09.10",
+     "url": "https://quartr.com/events/satellos-bioscience-inc-mscl-corporate-presentation_F1GbtgcM"
+    },
+    {
+     "name": "Crisafulli et al., global epidemiology of Duchenne muscular dystrophy, Orphanet J Rare Dis 2020;15:141",
+     "date": "2020.06",
+     "url": "https://doi.org/10.1186/s13023-020-01430-8"
+    },
+    {
+     "name": "Kemper et al., Duchenne newborn screening and age at diagnosis, Pediatrics 158 Suppl 2",
+     "date": "2026.09",
+     "url": "https://doi.org/10.1542/peds.2026-077357F"
+    },
+    {
+     "name": "Duvyzat (givinostat) US prescribing information, DailyMed",
+     "date": "2026.11.19",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a28a3db-7880-4ac2-a2f2-2b4e362aafb6"
+    },
+    {
+     "name": "Managed Healthcare Executive: Duvyzat launches at about $700,000 a year",
+     "date": "2024.07.25",
+     "url": "https://managedhealthcareexecutive.com/view/nonsteroidal-drug-for-duchenne-launches-with-a-700-000-price-tag"
+    },
+    {
+     "name": "BioPharma Dive: ICER review of Duchenne drug prices (Exondys 51, Emflaza)",
+     "date": "2019.08",
+     "url": "https://www.biopharmadive.com/news/icer-dmd-cost-effectiveness-exondys-emflaza-sarepta-ptc/555442/"
+    },
+    {
+     "name": "BioPharma Dive: Elevidys priced at $3.2M, gross-to-net expectations",
+     "date": "2023.06",
+     "url": "https://biopharmadive.com/news/sarepta-duchenne-elevidys-price-million-gene-therapy/653720"
+    },
+    {
+     "name": "Sarepta Q3 2026 results (8-K, Exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm"
+    },
+    {
+     "name": "Catalyst Pharmaceuticals Q1 2026 results release (BioSpace copy; secondary)",
+     "date": "2026.05.11",
+     "url": "https://www.biospace.com/press-releases/catalyst-pharmaceuticals-reports-first-quarter-2026-financial-results"
+    },
+    {
+     "name": "Contemporary Pediatrics: second complete response letter for deramiocel",
+     "date": "2026.11.23",
+     "url": "https://www.contemporarypediatrics.com/view/fda-issues-second-crl-for-deramiocel-in-duchenne-muscular-dystrophy"
+    },
+    {
+     "name": "NeurologyLive: sevasemten misses the primary endpoint of the pivotal Becker trial",
+     "date": "2026.11.05",
+     "url": "https://www.neurologylive.com/view/sevasemten-misses-primary-endpoint-pivotal-trial-becker-muscular-dystrophy"
+    },
+    {
+     "name": "MedCity News: Servier on sevasemten after the GRAND CANYON miss",
+     "date": "2026.11.04",
+     "url": "https://medcitynews.com/2026/11/servier-becker-muscular-dystrophy-sevasemten-myosin-inhibitor-rare-disease/"
+    },
+    {
+     "name": "The Fly via TipRanks: Canaccord initiation with a $2.0B peak-sales figure (secondary)",
+     "date": "2024.09.23",
+     "url": "https://www.tipranks.com/news/the-fly/satellos-bioscience-initiated-with-a-speculative-buy-at-canaccord"
+    },
+    {
+     "name": "Streetwise Reports on the Leede Financial note after the MDA data (secondary)",
+     "date": "2026.03.11",
+     "url": "https://www.streetwisereports.com/research_reports/article/2026/03/11/analyst-maintains-spec-buy-on-biotech-after-interim-sat-3247-dmd-data.html"
+    },
+    {
+     "name": "KFF: orphan-drug exclusion from Medicare negotiation widened by the 2025 law (seen in a search summary; secondary)",
+     "date": "2025",
+     "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Satellos Q3 2026 interim financial statements (6-K, Exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326007371/exh_991.htm"
+  },
+  {
+   "name": "Satellos Q3 2026 management's discussion and analysis (6-K, Exhibit 99.2)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326007371/exh_992.htm"
+  },
+  {
+   "name": "Satellos Q3 2026 results release (6-K, Exhibit 99.3)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326007371/exh_993.htm"
+  },
+  {
+   "name": "Satellos Q2 2026 interim financial statements (6-K, Exhibit 99.1)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326005503/exh_991.htm"
+  },
+  {
+   "name": "Satellos Q2 2026 management's discussion and analysis (6-K, Exhibit 99.2)",
+   "date": "2026.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326005503/exh_992.htm"
+  },
+  {
+   "name": "Satellos Q1 2026 interim financial statements (6-K, Exhibit 99.1)",
+   "date": "2026.05.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326003453/exh_991.htm"
+  },
+  {
+   "name": "Satellos 2025 audited financial statements (40-F, Exhibit 99.2)",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000110465926035729/msle-20251231xex99d2.htm"
+  },
+  {
+   "name": "Satellos Annual Information Form for 2025 (40-F, Exhibit 99.1)",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000110465926035729/msle-20251231xex99d1.htm"
+  },
+  {
+   "name": "Satellos 2025 results release (6-K, Exhibit 99.1)",
+   "date": "2026.03.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326001965/exh_991.htm"
+  },
+  {
+   "name": "Satellos release: up to US$60M senior secured debt facility with Hercules (6-K, Exhibit 99.1)",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000110465926137316/tm2631712d1_ex99-1.htm"
+  },
+  {
+   "name": "Hercules loan and security agreement (6-K, Exhibit 99.2)",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000110465926137316/tm2631712d1_ex99-2.htm"
+  },
+  {
+   "name": "At-the-market prospectus supplement, US$50M with Leerink Partners",
+   "date": "2026.08.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000110465926097197/tm2623233-1_suppl.htm"
+  },
+  {
+   "name": "Satellos release: BASECAMP primary efficacy endpoint changed to MRI fat fraction after FDA feedback (6-K, Exhibit 99.1)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326007206/exh_991.htm"
+  },
+  {
+   "name": "Satellos release: interim SAT-3247 clinical and biomarker data at the 2026 MDA conference (6-K, Exhibit 99.1)",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421642/000117184326001445/exh_991.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for Satellos (CIK 1421642; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001421642.json"
+  },
+  {
+   "name": "Satellos release: BASECAMP enrolment complete, topline moved to Q1 2027 (Finviz copy; secondary)",
+   "date": "2026.09.30",
+   "url": "https://finviz.com/news/396897/satellos-announces-completion-of-enrollment-in-basecamp-phase-2-clinical-trial-of-forazapadin-for-duchenne-muscular-dystrophy"
+  },
+  {
+   "name": "Satellos release: FDA Fast Track designation for SAT-3247 in DMD (Finviz copy; secondary)",
+   "date": "2026.06.29",
+   "url": "https://finviz.com/news/364513/satellos-receives-fda-fast-track-designation-for-sat-3247-for-the-treatment-of-duchenne-muscular-dystrophy"
+  },
+  {
+   "name": "Satellos release: US composition-of-matter patent 12,747,245 (StockTitan copy; secondary)",
+   "date": "2026.10.05",
+   "url": "https://www.stocktitan.net/news/MSLE/satellos-granted-composition-of-matter-patent-for-asoglt518ozc.html"
+  },
+  {
+   "name": "Satellos release: FDA clearance of the FSHD IND and FSHD Canada Foundation funding (StockTitan copy; secondary)",
+   "date": "2026.09.24",
+   "url": "https://www.stocktitan.net/news/MSLE/satellos-announces-fda-clearance-of-ind-application-for-forazapadin-0u3p2hhnjodi.html"
+  },
+  {
+   "name": "Satellos release: six-month TRAILHEAD data in four adults (BNN Bloomberg copy; secondary)",
+   "date": "2026.07.08",
+   "url": "https://www.bnnbloomberg.ca/press-releases/2026/07/08/satellos-reports-six-month-interim-trailhead-data-showing-reduced-muscle-fat-fraction-increased-effort-stable-strength-lower-ck-and-favorable-safety-profile-in-dmd-adults-treated-with-sat-3247/"
+  },
+  {
+   "name": "Parent Project MD: Phase 1b functional data in adults with Duchenne (secondary)",
+   "date": "2025.05.22",
+   "url": "https://www.parentprojectmd.org/satellos-announces-positive-functional-data-from-phase-1b-open-label-trial-of-sat-3247-in-adults-with-duchenne/"
+  },
+  {
+   "name": "AAN 2026 abstract: Phase 1a/b open-label study of SAT-3247 in healthy volunteers and adults with DMD",
+   "date": "2026.04",
+   "url": "https://index.mirasmart.com/AAN2026/PDFfiles/AAN2026-002324.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07287189 (BASECAMP; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07287189"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06867107 (TRAILHEAD; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06867107"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07872306 (TRAVERSE, FSHD; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07872306"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06565208 (CL-101, Phase 1a/1b; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06565208"
+  },
+  {
+   "name": "Satellos Q3 2026 results release (BioSpace copy; secondary)",
+   "date": "2026.11.12",
+   "url": "https://biospace.com/press-releases/satellos-reports-third-quarter-2026-financial-results-and-highlights-company-progress"
+  },
+  {
+   "name": "Quartr summary of the Satellos corporate presentation (patient numbers; secondary)",
+   "date": "2026.09.10",
+   "url": "https://quartr.com/events/satellos-bioscience-inc-mscl-corporate-presentation_F1GbtgcM"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary)",
+   "date": "2026.12.16",
+   "url": "https://stockanalysis.com/stocks/msle/forecast/"
+  },
+  {
+   "name": "Streetwise Reports on the Leede Financial note after the MDA data (secondary)",
+   "date": "2026.03.11",
+   "url": "https://www.streetwisereports.com/research_reports/article/2026/03/11/analyst-maintains-spec-buy-on-biotech-after-interim-sat-3247-dmd-data.html"
+  },
+  {
+   "name": "Cantech Letter on the Leede Financial note (secondary)",
+   "date": "2026.03.11",
+   "url": "https://www.cantechletter.com/2026/03/the-canadian-biotech-stock-will-beat-the-market-analyst-says/"
+  },
+  {
+   "name": "The Fly via Yahoo Finance: Oppenheimer target raised to $40 (secondary)",
+   "date": "2026.02.11",
+   "url": "https://finance.yahoo.com/news/satellos-price-target-raised-40-131215235.html"
+  },
+  {
+   "name": "The Fly via TipRanks: Canaccord initiation with a $2.0B peak-sales figure (secondary)",
+   "date": "2024.09.23",
+   "url": "https://www.tipranks.com/news/the-fly/satellos-bioscience-initiated-with-a-speculative-buy-at-canaccord"
+  },
+  {
+   "name": "Sarepta Q3 2026 results (8-K, Exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm"
+  },
+  {
+   "name": "Catalyst Pharmaceuticals Q1 2026 results release (BioSpace copy; secondary)",
+   "date": "2026.05.11",
+   "url": "https://www.biospace.com/press-releases/catalyst-pharmaceuticals-reports-first-quarter-2026-financial-results"
+  },
+  {
+   "name": "Duvyzat (givinostat) US prescribing information, DailyMed",
+   "date": "2026.11.19",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a28a3db-7880-4ac2-a2f2-2b4e362aafb6"
+  },
+  {
+   "name": "Managed Healthcare Executive: Duvyzat launches at about $700,000 a year",
+   "date": "2024.07.25",
+   "url": "https://managedhealthcareexecutive.com/view/nonsteroidal-drug-for-duchenne-launches-with-a-700-000-price-tag"
+  },
+  {
+   "name": "BioPharma Dive: Elevidys priced at $3.2M, gross-to-net expectations",
+   "date": "2023.06",
+   "url": "https://biopharmadive.com/news/sarepta-duchenne-elevidys-price-million-gene-therapy/653720"
+  },
+  {
+   "name": "BioPharma Dive: ICER review of Duchenne drug prices (Exondys 51, Emflaza)",
+   "date": "2019.08",
+   "url": "https://www.biopharmadive.com/news/icer-dmd-cost-effectiveness-exondys-emflaza-sarepta-ptc/555442/"
+  },
+  {
+   "name": "NICE TA1157: givinostat, price information (BNF price of July 2025)",
+   "date": "2025",
+   "url": "https://www.nice.org.uk/guidance/TA1157/chapter/2-information-about-givinostat"
+  },
+  {
+   "name": "Contemporary Pediatrics: second complete response letter for deramiocel",
+   "date": "2026.11.23",
+   "url": "https://www.contemporarypediatrics.com/view/fda-issues-second-crl-for-deramiocel-in-duchenne-muscular-dystrophy"
+  },
+  {
+   "name": "NeurologyLive: sevasemten misses the primary endpoint of the pivotal Becker trial",
+   "date": "2026.11.05",
+   "url": "https://www.neurologylive.com/view/sevasemten-misses-primary-endpoint-pivotal-trial-becker-muscular-dystrophy"
+  },
+  {
+   "name": "MedCity News: Servier on sevasemten after the GRAND CANYON miss",
+   "date": "2026.11.04",
+   "url": "https://medcitynews.com/2026/11/servier-becker-muscular-dystrophy-sevasemten-myosin-inhibitor-rare-disease/"
+  },
+  {
+   "name": "Crisafulli et al., global epidemiology of Duchenne muscular dystrophy, Orphanet J Rare Dis 2020;15:141",
+   "date": "2020.06",
+   "url": "https://doi.org/10.1186/s13023-020-01430-8"
+  },
+  {
+   "name": "Kemper et al., Duchenne newborn screening and age at diagnosis, Pediatrics 158 Suppl 2",
+   "date": "2026.09",
+   "url": "https://doi.org/10.1542/peds.2026-077357F"
+  },
+  {
+   "name": "KFF: orphan-drug exclusion from Medicare negotiation widened by the 2025 law (seen in a search summary; secondary)",
+   "date": "2025",
+   "url": "https://www.kff.org/medicare/people-with-medicare-will-face-higher-costs-for-some-orphan-drugs-due-to-changes-in-the-new-tax-and-budget-law/"
+  }
+ ],
+ "researchNotes": "Researched on request on 18 Dec 2026 from three fact files (finances; drugs, trials, regulation and patents; markets, rivals, prices and analysts) compiled that day from the company's SEC filings (Forms 40-F and 6-K; Satellos reports in US dollars under IFRS from 1 Jan 2025, so no currency conversion was needed except for the options, priced in Canadian dollars), company releases (several read through Finviz, StockTitan, BioSpace or BNN Bloomberg copies, marked secondary), ClinicalTrials.gov, DailyMed, NICE, PubMed and trade press. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): forazapadin in Duchenne $11.5M (100% of the drug value; $525.0M if approval were certain); priority review voucher $3.0M; cash $63.0M less debt $10.0M; equity $67.5M = $2.78 per diluted share (24.289M), -54.7% against $6.13. After costs $1.53 (-75.0%): present value of the spending $167.3M, raise $305M at the model value of $2.78 = 109.7M new shares. Stress test $2.31 (-62.4%): a Phase 2 drug counts for nothing under it, so it is net cash plus the voucher ($2.18 without the voucher). Stress test after costs $1.06 (-82.7%), which also takes off $51.8M of risk-weighted development. Every approval certain: $23.92. Sensitivities (value per share; after costs in brackets): BASECAMP succeeds (odds of approval 28.6%) $6.55 ($4.01), fails $0.75; approval odds 12% $3.19 ($1.79); peak $700M $3.49 ($1.99); launch at 2031.0 with the charge to 2033.0 and a $290M raise $2.90 ($1.62); a $220M raise $1.16 after costs; a yearly charge of $38M $1.46 after costs. The model value equals the price at about 26.5% approval odds or about $1.26B of peak sales, and the value after costs at about $2.7B of peak sales. The mean target of $23.24 needs about $4.9B of peak sales at 10%, or certainty of approval. The main judgment calls. Shares: 21,216,439 common plus 3,072,564 pre-funded warrants at 12 Nov 2026 = 24,289,003, used as basic and diluted; options (CA$9.22 = US$6.74 at CA$1.367 per US dollar, the rate implied by the February 2026 offering's US$10.10 and CA$13.81) and the Hercules warrants ($6.33) are out of the money at $6.13. Cash: $53.0M at 30 Sep 2026 plus the $10.0M first advance of the loan = $63.0M, with the $10.0M as debt and nothing taken off for cash used since (the cash schedule counts it); the company's 'through 2027' was said before the loan, and the undrawn $50M is not counted. Lines: one, forazapadin in Duchenne. FSHD (TRAVERSE, 51 adults, enrolling from Q1 2027) has no patient data, so it is text only, with its cost in the spending; SAT-3153 (back-up), the LAMA2 and collagen VI programmes and MyoReGenX have no clinical data and no value. Odds: 25% base for Phase 2, -17 for the points against and +2 for those for = 10%, as set out in the line. Peak: bottom-up, about $475M in the US plus $75M outside it. Outside the US: a small labelled share only, because the company has no plan or partner there. Obligations: the Institute's 1% to 2% royalty is taken at 2% off the margin; its CA$300k and CA$1.0M milestones (about US$1M) are in the remaining cost; the FSHD Canada revenue share touches only FSHD. Voucher: valued at $3.0M because an approval before 30 Sep 2029 is possible only on the fastest route (see otherAssetsNote). Raise: the cash schedule in raiseBasis. Not found, and it matters: BASECAMP's powering and success definition; any FDA statement on fat fraction; the cost or design of a Phase 3; the Hercules fees; ATM sales after 12 Nov 2026; options by exercise price; patient numbers outside the US; givinostat's sales and net price; Satellos's own view of price or peak sales. Remaining cost of $140M, my estimate (no company figure exists): finishing BASECAMP's 36-week extension and TRAILHEAD about $15M; a registrational trial of about 180 boys over 18 months at about $350,000 per patient all-in (MRI, functional testing, many countries) about $63M; long-term safety follow-up about $15M; paediatric pharmacokinetics for 120 mg and other clinical pharmacology about $10M; manufacturing validation and commercial supply about $25M; filing about $5M (my understanding is that an application for an orphan-only use pays no FDA fee); the Institute's milestones about $1M; about $134M, rounded up to $140M. It covers external costs only; internal research staff are in the spending, once. Launch at mid-2031, my estimate: topline Q1 2027 and 48-week completion 28 Feb 2028 (registry); no Phase 3 has been announced; Leede (March 2026) expected a pivotal Phase 3 to conclude by the first half of 2029. The fastest route (an accelerated-approval NDA on fat fraction in the second half of 2028 with an eight-month priority review) gives mid-2029; a Phase 3 on function first gives late 2031 to 2032. I take mid-2031, close to the slower route, because no FDA acceptance of fat fraction is on record. Why the shares are where they are (closes from the price feed; ties to events from the fact files). They rose from $5.88 at the end of 2025 to $12.35 at the end of February 2026 around the 12-for-1 consolidation, the Nasdaq listing of 6 Feb 2026 and the $57.2M offering at $10.10 (highest close $13.01 on 2 Mar 2026). They fell 18.1% to $9.54 on 10 Mar 2026, the day interim TRAILHEAD data at the MDA conference showed grip gains but elbow and shoulder strength only stable (no cause was stated; one analyst called the reaction ambiguous to negative), and closed March at $5.63 (lowest close $5.59 on 7 Apr 2026). They recovered to $9.99 at the end of July around the Fast Track designation (29 Jun) and the six-month TRAILHEAD data (8 Jul), then fell to $6.01 by the end of November; that fall began after the 30 Sep 2026 release that moved the BASECAMP readout from Q4 2026 to Q1 2027 (my inference from the dates). They rose 13.2% on 6 Nov 2026 on the endpoint change. At $6.13 they are 39% below the February offering price. The market pays about $96M above net cash; the model gives the drug $11.5M and the voucher $3.0M, and charges $167M of present value of spending separately, so the price implies either better odds or more sales than modelled, or that the spending will be funded on better terms than the model assumes. Differences from tracker records on the same disease. Patients: 12,000 (the company's count, given for the US and Canada together in one summary) matches the Dyne record (from its 10-K) and the low end of the Duchenne comparison (12,000 to 15,000, unverified there). Keros's rinvatercept line counts 15,000 to 20,000 eligible ambulatory and early non-ambulatory boys across the US, the five largest European markets and Japan at about $160,000 net a year; my net price of $450,000 is nearly three times that because I set it against givinostat, and the Keros figure is not tied to a comparable drug. Regenxbio counts about 4,000 treatable ambulatory boys for gene therapy, from age 1; my 3,200 are diagnosed boys still walking. The comparison's 1 in 3,500 to 5,000 male births sits at or above the 19.8 per 100,000 (about 1 in 5,050) in Crisafulli 2020; I use the Crisafulli birth rate for the yearly count of cases. Exon skipper prices of about $1M a year (ICER 2019) and Elevidys at $3.2M are the same as the tracker's other records. No first-pass row for Satellos was found in data/src/value/firstpass.json, so there is no earlier quick figure to compare. Conflicts between the fact files: the registry lists 51 participants and muscle force as primary, the company 53 and fat fraction (company taken, registry noted); the orphan designation date is given as both early 2024 and 8 Aug 2024 in the annual information form; the company names 18 sites in seven countries and the registry 20 sites including the UK; the sevasemten Duchenne trial is reported as halted (NeurologyLive) and as ongoing (MedCity News). None changes an input. Second check, 18 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs, shares and facts, and a reviewer in Fable then rebuilt the main figures and decided on each proposal. Eight inputs changed. Cash is $63.0M, the 30 Sep 2026 balance sheet plus the $10M loan, with nothing taken off for cash used since, as in the tracker's other records (draft $55.0M). Approval odds are 10%, not 12%: between Keros's Duchenne line (8%) and Wave's (12%), whose mechanism and surrogate have approvals behind them. Peak sales are $550M, not $700M: about 3,200 US boys are diagnosed and still walking, not 4,500, and the net price is $450,000. Launch is mid-2031, not mid-2030: no FDA acceptance of fat fraction is on record, and a trial on function puts approval in late 2031 or 2032. The voucher is $3.0M, the cost charge runs to mid-2033, and the raise is $305M, not $220M, because the cash schedule counts only contracted inflows, as in the Spyre and Oruka records, so no profit from a drug not yet approved. The model value moved from $4.31 to $2.78 a share, the value after costs from $2.33 to $1.53, the stress test from $2.04 to $2.31 and the stress test after costs from $0.83 to $1.06. Odds, peak and launch were ties settled the cautious way; the other way (12%, $600M, 2031.0) gives $3.64 ($2.12 after costs). Not taken: exclusivity to 2045.5 for a patent term extension not yet granted ($2.87 with it), $38M a year ($1.46 after costs) and a smaller raise ($1.16 after costs at $220M: a larger raise lifts this figure, because new shares are counted at the model value). With approval certain the value is $23.92, about the analysts' mean target; the value after costs equals the price only at about $2.7B of peak sales. The stress test keeps the voucher although it gives the drug nothing ($2.18 without it), and the yearly charge is not risk-weighted, which is why the value after costs is below net cash per share. Found in the review: the partial hold is the one in an FDA letter received on 4 Dec 2025, and BASECAMP's arm sizes are not disclosed. Re-opened at the source on 18 Dec 2026, and all held: the Q3 2026 MD&A ($53.0M of cash and short-term investments at 30 Sep 2026; 21,216,439 common shares and 3,072,564 pre-funded warrants; 2,852,088 options; no at-the-market sales); the loan release and agreement (the first advance on the closing date, a facility charge that may be deducted from it, the release's 'expects to receive', the FDA letter of 4 Dec 2025); the 6 Nov 2026 release (the endpoint followed FDA feedback; no FDA agreement stated); the SEC filing list (nothing after the 6-K of 15 Dec 2026, so no TRAILHEAD 12-month data and no share sales filed); and the trial registry (last updated 2 Oct 2026, primary measure still muscle force, 20 sites). Not re-checked: the loan's fees, first-advance amount and repayment dates (in an exhibit not filed) and the agreement beyond its first 100,000 characters, including the covenant; a US count of walking boys from a primary source, and US male births; givinostat's sales and net price; option prices by tranche and the exchange rate; the voucher's value and end date; the share-price history in the text; the patent release; whether $4.0M or $4.9M is still due from the FSHD Canada Foundation; the pre-funded warrants' exact exercise price.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $6.13 the market value is $148.9M, about $96M above net cash of $53M, and the shares are 39% below the $10.10 at which the company sold stock in February 2026: they fell 18.1% on 10 Mar 2026 when interim adult data showed elbow and shoulder strength only stable, and drifted from $8.50 at the end of September to $6.01 at the end of November after the 30 Sep 2026 release that moved the BASECAMP readout to the first quarter of 2027 (the link is my inference from the dates). The model puts forazapadin at $11.5M (10% approval odds, $550M peak sales from mid-2031) and the voucher at $3.0M, which with net cash gives $2.78 a share, -54.7% against the price, before $167M of present value of overhead and pre-launch cost that the model does not charge to the drug; after those costs and a $305M raise it is $1.53 (-75.0%). The price needs about 26.5% approval odds or about $1.26B of peak sales. The nine analysts' mean target of $23.24 needs about $4.9B of peak sales at 10% approval odds on this model, or certainty of approval ($23.92).",
+  "marketFears": [
+   "The 12-week placebo-controlled BASECAMP result misses, or shows a change in fat fraction too small to matter",
+   "The endpoint change of 6 Nov 2026 is read as a retreat from muscle strength, which the adult data did not clearly improve beyond grip",
+   "Drugs that work whatever the mutation have failed in Duchenne one after another (deramiocel, sevasemten, myostatin blockers)",
+   "Cash lasts into 2028 at best, so a raise larger than today's market value is needed before any launch",
+   "Only the 60 mg dose may be given to US children, and the FDA has not agreed that fat fraction can support approval"
+  ],
+  "closesGap": [
+   {
+    "event": "TRAILHEAD 12-month data in four adults (guided by end of 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "BASECAMP 12-week placebo-controlled topline on MRI fat fraction (guided Q1 2027)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "2026 annual report: runway after the loan and plans after BASECAMP (estimated)",
+    "date": "2027-03-26"
+   },
+   {
+    "event": "Financing after the readout (estimated)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA view of fat fraction and of the trial that must confirm it (estimated)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Start of a registrational trial (estimated; not guided)",
+    "date": "2027-12-15"
+   },
+   {
+    "event": "BASECAMP 48-week data (estimated from the registry)",
+    "date": "2028-04-30"
+   }
+  ],
+  "trapRisks": [
+   "BASECAMP fails: the model value falls to about $0.75 a share, below today's net cash per share of $2.18, because the engine keeps part of the development cost committed.",
+   "BASECAMP succeeds only at 120 mg, which US children may not take, or on fat fraction without support from strength or function, leaving the path to approval no clearer.",
+   "The FDA asks for a full Phase 3 on function before any filing: this is now the model's base case, with launch in mid-2031, so the faster route on fat fraction adds nothing to the value.",
+   "A raise of about $305M before sales is twice what the company is worth today: at $6.13 it would be about 49.8M new shares, about twice today's count, and the tracker counts it at the $2.78 model value, about 109.7M, 4.5 times today's count.",
+   "If approved, payers hold the net price well below givinostat's."
+  ],
+  "financing": "Cash and short-term investments were $53.0M at 30 Sep 2026 with no debt; on 15 Dec 2026 the company closed a Hercules facility of up to $60M (prime plus 2.5%, 9.5% floor, four years, interest-only for at least 24 months, secured on all assets, with warrants for up to 284,358 shares at $6.33); the agreement has the $10M first advance made on the closing date and lets a facility charge of undisclosed size be deducted from it, and the release says the company expects to receive $10M. I take cash at $63.0M, the 30 Sep balance plus the loan, with the about $8M used since September counted in the cash schedule. Operating cash use was $25.8M in nine months (about $8.2M in Q3) and Q3 operating expenses were $11.7M. The company guides cash through 2027, said before the loan; with the loan, cash lasts into 2028 at best. It raised $51.9M net in February 2026 at $10.10, has a $50M at-the-market programme with Leerink (unused to 12 Nov 2026) and a $300M shelf, and up to $4.0M more is due from the FSHD Canada Foundation on milestones. Counting only money already contracted, the cash schedule (in the spending section) ends 2026 at $54M and runs out about November 2027, sooner than the guidance only because it spreads the cost of a registrational trial evenly from now; the shortfall reaches about $305M by mid-2033, twice today's $148.9M market value. The tracker counts the new shares at the $2.78 model value: about 109.7M, 4.5 times today's count (49.8M at $6.13).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $67.5M, or $2.78 per diluted share (24.29M shares), against $6.13, a gap of -54.7%; after $36M a year of overhead, FSHD and pre-launch cost to mid-2033 and a $305M raise it is $1.53 (-75.0%); the stress test, which gives a Phase 2 drug nothing, leaves net cash and the voucher at $2.31 (-62.4%), and $1.06 (-82.7%) with the costs. Net cash is $53M, $2.18 a share; the drug adds $11.5M on 10% approval odds and $550M of peak sales from mid-2031. The price equals the model value at about 26.5% approval odds or about $1.26B of peak sales, and the value after costs at about $2.7B. The company does not trade below its cash: the market pays about $96M above it for one Phase 2 drug with no controlled data, about what the model gives after a positive BASECAMP ($6.55 a share, $4.01 after costs); a miss gives about $0.75. Only a clean win at 60 mg with the FDA's agreement on fat fraction would make the shares cheap on this model."
+ },
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "forazapadin (SAT-3247), oral AAK1 inhibitor, Duchenne muscular dystrophy",
+  "reason": "One drug in Phase 2 with no controlled data: nine adults treated open-label, with grip strength and thigh-muscle fat moving the right way but no statistics, and a first placebo-controlled trial in boys reporting in Q1 2027 on an endpoint adopted five weeks after enrolment closed (30 Sep to 6 Nov 2026, my arithmetic). If it works it would be a mutation-agnostic pill with patent protection to September 2044, worldwide rights and a small royalty, which would grade well; until BASECAMP reports and the FDA states its view of fat fraction it is Unproven. The mechanism is new to medicine and the class of mutation-agnostic Duchenne drugs has repeatedly failed.",
+  "exclusivityThrough": "2044",
+  "threats": [
+   "BASECAMP fails, or the FDA rejects fat fraction and asks for a full Phase 3 on function",
+   "Givinostat, exon skippers, gene therapy and new dystrophin restorers leave less room and lower prices for another add-on",
+   "Funding: cash into 2028 at best, so most of the value of a success may go to the buyers of new shares"
+  ],
+  "checked": true,
+  "_checkNote": "Unproven kept by both checkers and the review: one drug with no controlled proof. 2044 is the granted US composition-of-matter patent (6 Sep 2044); a term extension of up to about 0.8 year is possible with approval in mid-2031 but is not counted because none has been granted."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 36,
+  "annualBasis": "Q3 2026 G&A was $2.7M, about $11M a year including about $1.3M of stock compensation (Q3 statements). Research the drug line does not carry: research salaries ($1.7M in Q3) and research stock compensation ($0.6M), about $9M a year, shared by Duchenne, FSHD and discovery and counted here because the line's $140M covers external costs only; discovery and preclinical work ($0.9M in Q3), about $3.5M a year; and TRAVERSE in FSHD, about $30M to 2029 (my estimate for 51 adults treated for 48 weeks with follow-up; the company set aside $18.7M of the February 2026 proceeds for its IND and start). Selling, market access and medical affairs before launch: about $40M in 2030 and 2031 (my estimate; the company gives no budget). Totals over the 6.6 years from late 2026 to mid-2033: G&A $10.7M a year, research staff $8.9M and discovery and preclinical work $3.5M = $152M, plus FSHD $30M and pre-launch $40M, plus about $15M for overhead growing through a Phase 3 and a filing = $238M, or $36M a year. Without stock compensation (about $3.5M a year) it is $32.5M a year in cash. Check against today: $36M plus the line's $140M spread over the 4.6 years to launch (about $30M a year) makes about $66M a year in 2027 to 2031, against about $47M a year of operating expenses now (Q3 2026 x 4); the difference is the registrational trial and launch preparation, which have not started. The loan's interest is in the cash schedule, not here, so nothing is charged twice.",
+  "untilYear": 2033.5,
+  "untilBasis": "The drug is modelled to launch at mid-2031, and the tracker charges corporate cost to the lead drug's launch plus two years, until sales cover it (modelled sales, if approved, are $41M in 2032 and $143M in 2033), so to mid-2033. The company's only guidance is cash through 2027.",
+  "raiseUSDm": 305,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 (my arithmetic). Counted, as in the tracker's Spyre and Oruka records, are only contracted inflows, so no profit from a drug not yet approved. In: cash $63.0M (the $53.0M balance plus the $10.0M loan) and $4.0M from the FSHD Canada Foundation on milestones. Out, to mid-2033: $219.4M of spending in cash (6.75 years at $32.5M a year, without stock compensation), the line's $140M of development, spread evenly to launch, and the $10M loan repaid with about $3.5M of interest and charges. Year-end cash: 2026 $54M; 2027 -$9M (out of cash about November 2027); 2028 -$72M; 2029 -$140M; 2030 -$209M; 2031 -$257M; 2032 -$290M; mid-2033 -$306M. The shortfall, about $305M, is twice today's $148.9M market value. The model value of $2.78 is below the $6.13 price, so the tracker counts the new shares at $2.78: 109.7M, 4.5 times today's 24.3M (49.8M at $6.13). A smaller raise gives a lower value after costs ($1.16 at $220M), because each new share is counted at the model value, above the $1.53 value after costs.",
+  "_checkNote": "The yearly charge stays at $36M (overhead, research staff, discovery, FSHD, pre-launch cost and about $15M of growth) but now runs to mid-2033, the modelled launch plus two years; nothing in it is also in the drug line's $140M, and loan interest is in the cash schedule only. The raise rose from $220M to $305M because the cash schedule now counts only contracted inflows, as in the tracker's other records, and no longer nets profit from a drug not yet approved."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "forazapadin-duchenne",
+  "drug": "forazapadin",
+  "indication": "Duchenne muscular dystrophy, any mutation",
+  "evidence": "Open-label data in nine adults only: in five adults after 28 days, grip strength rose by a mean of about 98% to 119% and percent-predicted lung capacity by 5.8%; in four at six months, biceps fat fraction fell in every one (49.7% to 46.0%), creatine kinase fell 38% and upper-limb effort rose about a third, while elbow and shoulder strength were stable. No statistics, no control group. Well tolerated in 72 healthy volunteers and the adults.",
+  "vsStandard": "No comparison is possible yet. Givinostat, the approved mutation-agnostic add-on, slowed the 18-month worsening in 4-stair climb by 1.78 seconds against placebo in 179 boys (p=0.037) and lowered platelets in a third; vamorolone improved time to stand against placebo over 24 weeks. Forazapadin's first placebo-controlled trial measures thigh fat on MRI over 12 weeks, not function.",
+  "mechanism": "New: AAK1 inhibition to restore the asymmetric division of muscle stem cells, shown in the company's preclinical work and not yet in any controlled human trial; no approved drug works this way.",
+  "path": "BASECAMP topline in Q1 2027 on MRI fat fraction, which the company calls a proposed surrogate for accelerated approval after FDA feedback; no FDA agreement has been disclosed, the registry still lists muscle force, and the annual information form says it is unknown whether accelerated approval will be available. An NDA is named without a date and no Phase 3 has been described; I model a launch at mid-2031.",
+  "risk": "A 12-week result in 53 boys across three arms of undisclosed size on a slow-moving scan measure may be too small to read; only 60 mg is cleared for US children; and a win on fat fraction alone may not persuade the FDA without strength or function moving too.",
+  "provesIt": {
+   "event": "BASECAMP 12-week placebo-controlled topline (guided Q1 2027)",
+   "date": "2027-03-15"
+  },
+  "_checkNote": "Early signal kept by both checkers and the review: open-label data in nine adults, a mechanism not validated and no pivotal design agreed; not Contested, as there has been no pivotal miss or refusal. The modelled launch moved to mid-2031 because no FDA acceptance of fat fraction is on record."
+ },
+ "_verified": true
+}
