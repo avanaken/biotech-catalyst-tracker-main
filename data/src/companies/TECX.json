@@ -1,0 +1,705 @@
+{
+ "ticker": "TECX",
+ "name": "Tectonic Therapeutic, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Watertown, Massachusetts",
+ "website": "https://www.tectonictx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer or strategic review found. The EDGAR filing list read on 18 Dec 2026 shows no company filing between the Q3 results of 5 Nov 2026 and 18 Dec 2026 other than ownership forms; the 8-K of 5 Nov 2026 is tagged as an acquisition or disposal (item 2.01) but its exhibit is the results release, and no transaction is described (most likely a tagging error). Tectonic became listed on 20 Jun 2024 through a reverse merger into AVROBIO (SEC number 1681087); the AVROBIO contingent value rights expired about 20 Dec 2025 with nothing paid or due. A co-founder and director and his affiliates held 32.1% of the shares at 28 Feb 2026 and officers and directors 39.8% (proxy). No other company holds rights in TX45 or TX2100.",
+ "profile": "clinical_stage",
+ "oneLiner": "Tectonic develops TX45, a long-acting relaxin (relaxin fused to an antibody Fc, injected under the skin) for pulmonary hypertension caused by heart failure with preserved ejection fraction, a use with no approved drug: its 191-patient placebo-controlled Phase 2 (APEX) reports by the end of January 2027.",
+ "whyOnList": "Researched on request on 18 Dec 2026, one of nine small companies the tracker's owner listed that day; the first-pass screen held only a rough row. At $22.05 the market value is $439.9M against $234.7M of cash at 30 Sep 2026 and no debt, so the market pays about $205M above the cash for TX45, TX2100 and the platform ($229M on diluted shares), weeks before the APEX result. The model values TX45 at -$29M (12% odds of approval, $700M of peak sales, a launch at the start of 2033 and $270M of development still to pay) and the shares at $9.78 (-56% against the price), $4.34 after the overhead and the raise the plan needs. The price needs about $3.4B of peak sales at these odds, or about 74% odds at $700M. Two drugs of the same type were dropped by AstraZeneca and Lilly in 2025 and 2026, and Merck's sotatercept has already cut the same measure by 1.02 units against placebo in the same patients.",
+ "therapeuticAreas": [
+  "Cardiovascular",
+  "Respiratory"
+ ],
+ "market": {
+  "price": 22.05,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 439.9,
+  "sharesBasicM": 19.948,
+  "sharesDilutedM": 21.04,
+  "sharesNote": "Basic: 19,948,037 shares at 30 Oct 2026 (10-Q cover); $22.05 x 19.948M = $439.9M. Shares sold under the at-the-market programme after 30 Sep 2026 are not disclosed (1,092,798 were sold in the first nine months of 2026 at an average of $33.05 for $35.4M net, leaving $63.9M of capacity), so none are added; the 12,662-share rise from 30 Sep to 30 Oct 2026 has no stated cause. No warrants, pre-funded warrants, preferred stock, convertibles or performance units (10-Q note 5). Diluted, by the treasury-stock method at $22.05: 474,299 restricted stock units in full, plus the options. There are 2,494,106 options at a weighted average exercise price of $21.98; on that single average they add only 7,918 net shares, which understates dilution, because the 1,179,501 exercisable options average $17.02 and the unvested ones about $26.43 (my arithmetic). The researchers' range of 20.43M to 20.69M rests on the average or on the exercisable options only. I use the 10-Q's intrinsic value instead, as the Celldex record does: $15.553M at the 30 Sep 2026 price of $23.29, which is about 0.668M net shares at that price; at $22.05 the intrinsic value falls by $1.24 on each option in the money (about 1.2M to 1.9M of them), to about $13.2M to $14.1M, which is 0.60M to 0.64M net shares. I take 0.62M: 19.948 + 0.474 + 0.62 = about 21.04M. This is above the researchers' range and is the cautious figure: at 20.43M the model value would be $10.08 a share. The exact count needs the options by exercise price, which the 10-Q does not give. At the mean analyst target of $70.78 every option is in the money: 2,494,106 - $54.82M / 70.78 = 1,719,586 net, and the count is about 22.14M (model value $9.30 on that count).",
+  "cashUSDm": 234.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported: cash and cash equivalents of $234.666M at 30 Sep 2026, all in money market funds; no marketable securities (10-Q). Left out: $0.485M of restricted cash (a letter of credit for the Watertown sublease). No financing or large payment after 30 Sep 2026 is disclosed, so the reported balance is used with nothing taken off: $234.7M. The cash used since then, about $15.9M from 1 Oct to 18 Dec 2026 at the average of the first nine months of 2026 (operating cash flow -$54.771M over 273 days = $0.20M a day, x 79 days), is counted in the raise schedule, which starts at 30 Sep 2026 (see the spending's raise basis). Q4 sales under the at-the-market programme, if any, are not known. Interest income ($6.3M in nine months) is inside the operating cash flow used.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, credit lines or royalty financing at 30 Sep 2026; interest expense ($18k in nine months) is on finance leases only. Total liabilities $14.5M: payables $1.6M, accruals $9.0M, leases $3.9M (operating $3.8M, finance $0.1M; left out by the tracker's definition). No deferred revenue and no contingent consideration. Owed but not on the balance sheet: to Harvard, annual maintenance fees (low five to low six digits), undisclosed milestones on clinical, regulatory and sales events (counted in TX45's remaining development cost), a low single-digit royalty on sales of licensed products until at least May 2041 (counted in the margin) and 10% to 20% of any sublicence income. Purchase commitments: none fixed; all contracts can be terminated.",
+  "quarterlyOpexUSDm": 23.5,
+  "runwayGuidance": "Q3 2026 release (5 Nov 2026): cash of $234.7M, including about $22.3M raised under the at-the-market programme in the quarter, funds operations into the first quarter of 2029, through the Phase 2 readouts of TX45 in PH-HFpEF and PH-ILD and significant milestones for TX2100. Guidance was into the fourth quarter of 2028 in February and May 2026 and was extended in August 2026 without a stated reason. No expense guidance in dollars; the 10-Q says expenses, including G&A, will rise. Operating cash use was $54.8M in the first nine months of 2026 (Q1 $18.4M, Q2 $21.5M, Q3 $14.9M) and $60.1M in 2025.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 70.78,
+  "analystRatingSummary": "10 analysts (S&P Global data on stockanalysis.com, updated 13 Dec 2026; secondary source): 8 Strong Buy, 1 Buy, 1 Hold; mean target $70.78, median $76, range $24 to $93. Latest named: Leerink Buy, $60 (13 Dec 2026); UBS Hold, cut from $26 to $24 (30 Nov 2026); Oppenheimer $80, Stifel Buy $75 and Piper Sandler Buy $76 (6 Nov 2026). Mizuho put TX45's chance of success at 55% in May 2025, before AstraZeneca dropped its relaxin. No analyst's peak-sales figure for TX45 was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax losses and credits at 31 Dec 2025 (10-K): US federal operating losses of $453.3M with no expiry, state losses of $123.7M (expiring 2038 to 2045), foreign losses of $8.0M (mostly Australia, whose subsidiary was dissolved in February 2026), and federal and state research credits of $11.9M and $4.9M, all under a full valuation allowance; the company has not studied whether past ownership changes limit them (Section 382). The tracker taxes every drug's profit at 21% and does not value tax losses, so they are unvalued upside, as in the Rigel and Zevra records. Not valued for lack of a basis: TX2100 in hereditary haemorrhagic telangiectasia (healthy-volunteer data only; its cost is in the spending), TX45 in pulmonary hypertension with lung scarring (first patient dosed in October 2026, no data) and in heart failure with reduced ejection fraction (one small single-dose study, no trial planned), the fibrosis bispecific (preclinical) and the GEODe discovery platform, which the tracker does not value as such. No partner income, royalty interest, listed stake or priority review voucher.",
+ "thesis": {
+  "bull": [
+   "No drug is approved for pulmonary hypertension from heart failure with preserved ejection fraction, and the company counts about 1.4M US patients with it; APEX enrolled 191 patients, 137 (about 72%) of them with the combined form the primary endpoint measures, at a preliminary mean baseline resistance of 5.2 Wood units (8-K, 10 Jun 2026), against a median of 5.2 in Merck's positive CADENCE trial.",
+   "In the open-label Phase 1b, one intravenous dose cut lung-vessel resistance by 32.0% (95% CI -35.9% to -28.1%) in the combined form and wedge pressure by 19.0%, raised cardiac output by 18.5%, and caused no serious or severe side effects.",
+   "An independent committee looked at unblinded efficacy and safety at about 80% of the planned exposure in July 2026 and let the trial continue without change.",
+   "TX45 lasts 14 to 20 days in the body, so it can be injected every two or four weeks, where serelaxin needed a 48-hour infusion; it is wholly owned, and US biologic exclusivity of 12 years from approval would run to about the end of 2044.",
+   "Cash of $234.7M at 30 Sep 2026 and no debt fund the company into the first quarter of 2029 on its own guidance, past the APEX and PH-ILD readouts; TX2100 adds a second drug with Fast Track designation in a bleeding disorder with no approved drug."
+  ],
+  "bear": [
+   "Two drugs of the same type have been dropped: AstraZeneca stopped AZD3427, also an Fc-relaxin, on 10 Feb 2026 for weak efficacy; its 260-patient Phase 2b (Re-PHIRE), with the same primary endpoint, posted results on ClinicalTrials.gov on 27 Oct 2026, and resistance did not fall significantly against placebo at any of three doses (ratios 0.948, 1.156 and 0.900; p=0.574, 0.113 and 0.264). Lilly stopped volenrelaxin in 2025 after NT-proBNP, a heart-strain marker, rose 24.5% and heart-failure hospitalisations rose (hazard ratio 2.64, not significant: 95% CI 0.93 to 7.56, p=0.070). Serelaxin failed in acute heart failure in 2019.",
+   "The bar is high: sotatercept cut resistance by 1.02 Wood units against placebo (p=0.004) in the same patients, with walk distance +20.3 m and fewer clinical worsening events (hazard ratio 0.18) as secondary measures that were not formally tested. Merck's Phase 3 in this group, CHORUS, measures time to clinical worsening over up to about 37 months as its primary endpoint, with walk distance secondary; it is listed to start at the end of 2026, with primary completion on 8 Jan 2030 and study completion on 14 Jun 2030, so sotatercept is likely to be approved first.",
+   "A positive APEX is a pressure measurement, not an approval: a Phase 3 on how patients walk or feel must follow, and the field's record in this group is poor (macitentan, tadalafil, riociguat and Tenax's oral levosimendan, which missed its Phase 3 walk test in August 2026, all failed).",
+   "The patient count is uncertain: the company says a third to a half of 1.4M patients have the combined form, but a peer-reviewed catheter study found it in 12%, and only patients diagnosed by a heart catheter can be treated.",
+   "The earlier evidence is one open-label intravenous dose; in heart failure with reduced ejection fraction the fall in resistance had a confidence interval that crossed zero. The readout slipped from 2026 to the end of January 2027.",
+   "A single contract maker in China, WuXi Biologics, makes all of TX45, and the BIOSECURE Act was signed in December 2025. A Phase 3 and a launch need several hundred million dollars more than the company has."
+  ],
+  "keyDebate": "Does a long-acting relaxin lower lung-vessel resistance in the combined form of this disease where AstraZeneca's similar drug did not, by enough to stand beside sotatercept's 1.02 units, and then improve how patients walk in a Phase 3? The model gives APEX 35% and approval 12%; the price needs about 74% odds at the $700M of peak sales modelled, or about $3.4B of peak sales at 12%."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "By end of January 2027 (guided; registry study completion 5 Jan 2027)",
+   "certainty": "guided",
+   "event": "APEX Phase 2 topline: change in lung-vessel resistance at 24 weeks in the 137 patients with combined pre- and post-capillary pulmonary hypertension, TX45 300 mg every 2 or every 4 weeks against placebo; wedge pressure in all 191 patients as the key secondary measure",
+   "assetId": "tx45-ph-hfpef",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "A statistically significant fall in resistance against placebo at one or both doses, near or above sotatercept's 1.02 Wood units in CADENCE (baseline 5.2 in both trials), with wedge pressure down in all patients, a supportive trend in walk distance, and no rise in NT-proBNP, fluid retention or heart-failure hospitalisation (the signals that ended volenrelaxin). A fall of 15% to 20% in resistance and wedge pressure was described by the company in December 2024 as meaningful (secondary summary); no success threshold is published.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526449965/tecx-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Late Feb 2027 (estimated from the 26 Feb 2026 date of last year's results)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results: cash at the end of 2026, runway, at-the-market sales in the fourth quarter, and the plan after APEX",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Runway still into 2029, a Phase 3 design and the timing of the end-of-Phase-2 meeting given, and a cost estimate for the Phase 3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526076843/tecx-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Early 2027 (guided)",
+   "certainty": "guided",
+   "event": "TIDAL, a placebo-controlled Phase 2 of TX2100 in moderate to severe hereditary haemorrhagic telangiectasia, starts (size and registry number not given)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed on time with nosebleeds, haemoglobin and transfusion need as endpoints, and the cost within the runway guidance.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526449965/tecx-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Mid to late 2027 (my estimate; no date given; the 30% odds include the 35% odds of a positive APEX)",
+   "certainty": "estimated",
+   "event": "Equity raise after the APEX result (the model assumes about $670M of new equity before sales cover costs, with cash running out about October 2028 on the modelled spending; the company has $63.9M left on its at-the-market programme and a $400M shelf)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "Money raised after a positive APEX at or above today's price, enough to fund the Phase 3, or a partner paying for part of it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526450019/tecx-20260930.htm"
+  },
+  {
+   "date": "2027-07-31",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "Mid to late 2027 (my estimate, about the third quarter of 2027; the company gives no date and only if APEX is positive; the 15% odds include the 35% odds of a positive APEX)",
+   "certainty": "estimated",
+   "event": "End-of-Phase-2 meeting with the FDA on a placebo-controlled Phase 3 of TX45 in PH-HFpEF and its endpoint (the company believes a walk-distance endpoint could support approval without an outcomes trial)",
+   "assetId": "tx45-ph-hfpef",
+   "type": "Regulatory meeting",
+   "importance": "high",
+   "posPct": 15,
+   "winLooksLike": "The FDA agrees that one Phase 3 with a functional primary endpoint such as six-minute walk distance can support a filing, without requiring a time-to-clinical-worsening endpoint like Merck's CHORUS.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526076793/tecx-20251231.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "ALPINE interim topline: TX45 300 mg every 4 weeks in pulmonary hypertension with interstitial lung disease (open label, up to 25 patients, change in resistance to 16 weeks)",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "A clear fall in resistance with no worsening of oxygen levels, which would support a controlled trial in a second use where inhaled treprostinil is the only approved treatment.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07473700"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "By end of 2027 (guided)",
+   "certainty": "guided",
+   "event": "TERRA interim topline: TX2100 in about 20 patients with hereditary haemorrhagic telangiectasia who need iron or transfusions (open label, weekly injections for 24 weeks; primary endpoint safety)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Lower need for iron and transfusions and higher haemoglobin, with no blood-pressure or wound-healing problems from blocking the apelin receptor.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07863609"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "First half of 2028 (my estimate; no date given; the 28% odds include the 35% odds of a positive APEX)",
+   "certainty": "estimated",
+   "event": "First patient in a placebo-controlled Phase 3 of TX45 in PH-HFpEF, with a long-term open-label extension (planned in the 10-K subject to APEX and the end-of-Phase-2 meeting)",
+   "assetId": "tx45-ph-hfpef",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 28,
+   "winLooksLike": "A funded pivotal trial of about 400 patients, plus about 300 more for safety, with its first patient in the first half of 2028, which keeps data in 2031, a filing late in 2031 and approval about the end of 2032 possible.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526076793/tecx-20251231.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "tx45-ph-hfpef",
+   "drug": "TX45",
+   "brand": "none yet",
+   "codes": "TX000045",
+   "indication": "Pulmonary hypertension due to heart failure with preserved ejection fraction (Group 2 PH-HFpEF), in the combined pre- and post-capillary form (CpcPH)",
+   "modality": "Fc fusion protein (biologic)",
+   "target": "RXFP1 (relaxin receptor)",
+   "mechanism": "Human relaxin-2 joined to the Fc part of a human IgG1 antibody, engineered for a long half-life. It activates RXFP1, the relaxin receptor, which widens blood vessels, lowers resistance in the lung and body circulations and raises cardiac output, with anti-scarring effects. Injected under the skin every 2 or 4 weeks.",
+   "stage": "Phase 2",
+   "stageDetail": "APEX (NCT06616974), a randomised, double-blind, placebo-controlled Phase 2 in 191 patients in 14 countries (the registry lists 17), completed enrolment in June 2026; primary completion was 24 Nov 2026 and topline is guided for the end of January 2027 (it was guided for 2026 until May 2026). If it is positive the company plans an end-of-Phase-2 meeting and then a placebo-controlled Phase 3 with a long-term extension; no dates are given. No Phase 3 has started and no regulator has stated a view on the endpoint in public.",
+   "designations": "None found: no Fast Track, breakthrough or orphan designation for TX45 in the 10-K or the 2026 releases. IND cleared July 2024.",
+   "rights": "Wholly owned worldwide; no partner or out-licence. One of the three TX45 patent families is exclusively licensed from Harvard, which takes a low single-digit royalty on sales until at least May 2041, undisclosed milestones on clinical, regulatory and sales events, and 10% to 20% of sublicence income. All drug substance and product are made by WuXi Biologics in China, a single source.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Owned and sold by Tectonic in the United States (about 87% of modelled sales) at about a 52% operating margin: a specialist launch to pulmonary hypertension and heart-failure centres needs a smaller field force than a primary-care drug, but this tracker uses 42% for Cytokinetics' ulacamten in HFpEF and 47% for Celldex's first launch. Outside the US (about 13%) there is no plan or partner, so I assume a partner paying about 20%. 0.87 x 52 + 0.13 x 20 = 47.8, less about 2 points for the Harvard royalty (low single digits; I assume 2% of all sales) = 45.8; I use 45 for a first launch by a company that has never sold a drug. The Harvard milestones are in the remaining cost. At half the assumed royalty the model value is $9.86 a share and at twice it $9.64.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "My estimate, built from the bottom up; no analyst or company dollar figure was found. US: more than 2.5M adults have HFpEF (review, 2016). The combined form is found in 12% of diastolic heart-failure patients in a Vienna catheter study (AJRCCM 2015, an older definition); the company's figures (1.4M with PH-HFpEF, a third to a half of them with the combined form) imply 470,000 to 700,000 and are its own claim. I take 14% (350,000), near the peer-reviewed floor, because the 2024 definition of a pre-capillary component (resistance above 2 Wood units) is looser. Only patients diagnosed by a right heart catheter can be treated: I take a quarter of them in specialist care at peak (87,500; GSK counts about 100,000 US patients addressable across pulmonary arterial hypertension and PH-HFpEF together, and the tracker's PAH record has about 30,000 to 40,000 diagnosed PAH patients, unverified). Of those, 70% would fit a label like APEX's entry criteria (resistance of 3 or more, NYHA class II to III, eGFR 30 or more): 61,250. Half start a drug for it (an elderly group, mean age 75 in CADENCE, on many heart drugs): 30,625. TX45's share 25%, as the second drug to arrive: sotatercept is likely to be approved earlier with outcome data from CHORUS, an events trial, GSK's HS235 follows, and TX45's case is a monthly injection with none of sotatercept's bleeding and haemoglobin effects: about 7,656 patients, of whom 85% stay on drug through the year: about 6,508 patient-years (61,250 x 50% x 25% x 85%). Net price about $90,000 a year (my estimate): Winrevair lists at about $240,000 a year in pulmonary arterial hypertension, a rare disease, while ICER's benchmark for it was $17,900 to $35,400; a far larger, mostly Medicare group will not bear the PAH price. US: 6,508 x $90,000 = about $586M. Outside the US: no plan or partner, so a small labelled share of 15% to 20% of the US figure. Total $674M to $703M; the model uses $700M. Range: $350M with half the treated patients and $1.4B with twice; $467M with the price a third lower. Against comparators: Winrevair sold $1,609M in the US in the first nine months of 2026 in a disease with about a tenth of the patients; the company calls the opportunity multi-billion on a market study it paid for (search snippet of its deck); a claim of $0.6B to $1.8B of US peak sales on an aggregator page that has been removed is not used; the tracker's first pass used $1.5B with no build-up. The risk that APEX or the Phase 3 fails is in the odds, not in this figure.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.0,
+   "yearsToPeak": 6,
+   "loeYear": 2045.0,
+   "loeBasis": "Twelve years of US reference-product exclusivity for a biologic from an approval assumed about the end of 2032, so about the end of 2044 (2045.0 in the model). The patents point to similar years: three TX45 families with expected expiries not earlier than May 2041 (Harvard), November 2042 and May 2044 (owned; one US patent granted in each of the last two), before any term extension; the 10-K does not say which covers the molecule itself. Medicare can set a price for a biologic from the thirteenth year after approval (about 2045), after exclusivity ends, so it does not bring the date forward. Proposals to shorten the 12-year period are a risk the 10-K names. With exclusivity two years shorter (2043.0) the model value is $9.48 a share. Launch timeline, my estimate, none of it agreed with a regulator: APEX topline by the end of January 2027; an end-of-Phase-2 meeting with the FDA about the third quarter of 2027, then a raise; first patient in a pivotal Phase 3 in the first half of 2028; about 400 patients in the pivotal trial, plus about 300 for safety (the 700 in the cost estimate), enrolled at about 12 to 15 a month (APEX enrolled 191 in about 21 months at 72 sites, and CHORUS now recruits the same patients); data in 2031, a filing late in 2031 and approval about the end of 2032, so a launch at 2033.0 in the model. A 24-week trial on function is no longer the base: Merck's CHORUS (352 patients) measures time to clinical worsening over up to about 37 months as its primary endpoint, with walk distance secondary, and lists primary completion on 8 Jan 2030 and study completion on 14 Jun 2030 (registry, read 18 Dec 2026); the FDA may ask the same of TX45. On an events trial, with launch in 2034 and exclusivity to 2046, the model value is $9.69 a share ($9.56 with the launch alone moved).",
+   "remainingDevCostUSDm": 270,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 25,
+   "posRationale": "The tracker's rule (rnpv-daily-prompt.md) puts approval from Phase 2 at about 25%. Against: AstraZeneca's AZD3427, an Fc-relaxin of the same kind, was dropped for weak efficacy after a 260-patient Phase 2b in Group 2 PH (Re-PHIRE) with the same primary endpoint: its results, posted on ClinicalTrials.gov on 27 Oct 2026, show no significant fall in resistance against placebo at any of 1.1, 5.4 or 30 mg every 2 weeks (ratios 0.948, p=0.574; 1.156, p=0.113; 0.900, 95% CI 0.748 to 1.083, p=0.264), with wedge pressure, mean pressure and cardiac output unchanged and walk distance 7 to 13 m worse, not significant; the patients were not chosen for the combined form, and kidney markers moved in the drug's favour, so the drug was active; and Lilly's long-acting volenrelaxin was stopped in HFpEF after NT-proBNP rose 24.5% and the hazard ratio for heart-failure hospitalisation was 2.64 (p=0.070), so the class has no controlled success in heart failure and a possible congestion signal (about -9); the only TX45 data in patients are open label, one intravenous dose, 19 and 14 patients, and in reduced ejection fraction the fall in resistance had a 95% interval of -45.2% to +5.8%, crossing zero (about -1); resistance is a surrogate, so a Phase 3 on walk distance or symptoms must follow, in a group where macitentan, tadalafil, riociguat and oral levosimendan (Phase 3 LEVEL, walk distance +3.5 m, p=0.63, August 2026) all failed (about -3); the FDA has not confirmed the approval path in public and no end-of-Phase-2 meeting has been held (about -1); and a single contract maker in China under the BIOSECURE Act (about -1). For: APEX is placebo-controlled, enriched to 72% with the combined form at a baseline resistance of 5.2 Wood units, the setting where sotatercept succeeded (about +1); the Phase 1b fell 32% in resistance in the combined form with tight intervals (about +1); and an independent committee saw unblinded efficacy and safety at about 80% of exposure and changed nothing (0: no futility rule is published, so this earns no credit). Net about -13, to 12%. As a chain: 35% that APEX shows a significant fall in resistance in the combined form, about 40% that a Phase 3 on function or events then succeeds, and about 85% approval after that: 0.35 x 0.40 x 0.85 = 11.9%. A win in APEX would lift approval to about 34% (0.40 x 0.85). Peer records: Cytokinetics' ulacamten in HFpEF (Phase 2, 10% from a base of 12%) and MannKind's inhaled nintedanib in lung scarring (Phase 2, 15% from 15%); the tracker's first pass gave TX45 20% before this research. Mine sits between ulacamten's 10 and MannKind's 15, and below the first pass because of AZD3427. Mizuho's 55% (May 2025) rested on AZD3427's interim showing no futility and predates its failure. Next step 35%: that APEX meets its primary endpoint with a statistically significant fall in resistance.",
+   "keyTrial": "APEX (NCT06616974): Phase 2, randomised, double-blind, placebo-controlled; 191 adults with PH-HFpEF confirmed by right heart catheter, NYHA class II to III and a six-minute walk of 100 to 450 m; 137 (about 72%) with the combined form (resistance above 3 Wood units), enriched to a target of about 70%; TX45 300 mg under the skin every 2 weeks, 300 mg every 4 weeks (alternating with placebo) or placebo for 24 weeks. Primary endpoint: change in resistance at week 24 in the combined-form patients; key secondary: wedge pressure in all patients; others: resistance in all, cardiac output, walk distance and NT-proBNP to week 30, KCCQ and echo measures. Preliminary mean baseline resistance 4.2 Wood units overall and 5.2 in the combined form (8-K, 10 Jun 2026; CADENCE's 5.2 is a median). No power calculation or success threshold is published. Phase 1b (TX000045-002): open label, one intravenous dose (0.3, 1 or 3 mg/kg), catheter measurements over 8 hours, in 19 PH-HFpEF patients (Part A) and 14 with reduced ejection fraction (Part B).",
+   "efficacy": "No controlled data. Phase 1b Part A (PH-HFpEF, n=19, doses pooled): wedge pressure -19.0% (95% CI -26.1% to -11.9%), cardiac output +18.5% (10.2% to 26.9%), resistance -32.0% (-35.9% to -28.1%) in the 9 combined-form patients (defined as resistance above 2), -35.5% in a higher-resistance subgroup (the release writes the cut-off as both 2 and 3), total pulmonary resistance -28.7%, mean pulmonary pressure -16.8%; right-heart echo measures improved on days 2, 15 and 29. Part B (reduced ejection fraction, n=14, mostly 3 mg/kg): wedge pressure -6.4 mmHg (-29.2%), cardiac output +17.3%, resistance in the 7 patients with resistance of 3 or more -1.10 Wood units (95% CI -2.79 to +0.59), -19.7% (CI -45.2% to +5.8%), which crosses zero; ejection fraction +6.2 points at day 29. All measured over the first 8 hours after one intravenous dose, not after weeks of injections under the skin. Phase 1a (healthy volunteers): renal plasma flow up to +33%, as with serelaxin; half-life 14 to 20 days.",
+   "safety": "Phase 1b Part A: no serious or severe adverse events, no discontinuations, no infusion reactions, no drug-related adverse events and no deaths; brief symptom-free falls in blood pressure in the first 24 hours. Part B: no serious or severe events; back pain from the procedure in 6 of 14; a 5 to 10 mmHg fall in systolic pressure on day 1. Phase 1a: well tolerated up to 3 mg/kg intravenously and 600 mg under the skin, no antibodies against the drug (adverse event counts not found). APEX: an independent committee reviewed unblinded data at 40% and about 80% of exposure and recommended continuing unchanged. The class concern is volenrelaxin's congestion signal in HFpEF (NT-proBNP +24.5%, cardiovascular and renal serious events odds ratio 2.52); no such signal is reported for TX45, which has not yet been given for weeks to patients in a reported trial.",
+   "evidenceGaps": "No controlled data and no data after repeated injections under the skin in patients. Not published: APEX's power calculation, success threshold and the count of isolated post-capillary patients (54 by subtraction); a results paper for AZD3427's Re-PHIRE and its result in the combined form (its registry results, posted 27 Oct 2026, show no significant fall in resistance in patients not chosen for the combined form); the Phase 1b and Phase 1a registry numbers and adverse event counts. No end-of-Phase-2 meeting, Phase 3 design, cost or date. Which patent family covers the molecule. Real-world counts of catheter-diagnosed patients with the combined form.",
+   "nextCatalyst": "APEX topline by the end of January 2027; if positive, an end-of-Phase-2 meeting (no date given) and a Phase 3 start, about 2028 on my estimate.",
+   "competition": "Nothing is approved for PH-HFpEF, and drugs for pulmonary arterial hypertension are not recommended in it (2024 World Symposium). Merck's sotatercept (Winrevair, approved in PAH; US sales $610M in Q3 2026) is ahead: in CADENCE (164 patients with the combined form, baseline resistance 5.2) 0.3 mg/kg every 3 weeks cut resistance by 1.02 Wood units against placebo (p=0.004), with walk distance +20.3 m and a clinical-worsening hazard ratio of 0.18 (0.05 to 0.62) as secondary measures not formally tested, and serious events of 20% against 22% and bleeding of 26% against 24%; its Phase 3 CHORUS (NCT07839585, 352 patients; primary endpoint time to clinical worsening over up to about 37 months, walk distance secondary) is listed to start on 31 Dec 2026, with primary completion on 8 Jan 2030 and study completion on 14 Jun 2030. GSK bought 35Pharma for $950M in February 2026 for HS235, an activin-pathway drug now in a 126-patient Phase 1b/2 in the combined form (to January 2029). AstraZeneca dropped AZD3427 (February 2026) and has an oral relaxin-receptor drug, AZD5462, in heart-failure trials that are not about pulmonary hypertension. Lilly stopped volenrelaxin. Tenax's oral levosimendan missed its Phase 3 and LEVEL-2 (540 patients) is paused for a protocol change, with an update due in Q1 2027.",
+   "categoryName": "Pulmonary hypertension due to left heart disease (PH-HFpEF)",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "sotatercept (Merck, Winrevair; CADENCE positive, Phase 3 CHORUS), HS235 (GSK, Phase 1b/2), AZD3427 (AstraZeneca, Fc-relaxin, dropped February 2026), volenrelaxin (Lilly, stopped), oral levosimendan TNX-103 (Tenax, Phase 3 LEVEL missed, LEVEL-2 paused), AZD5462 (AstraZeneca, oral RXFP1 agonist, heart failure).",
+   "risks": [
+    "APEX misses its primary endpoint, as AstraZeneca's AZD3427 did on the same measure (Re-PHIRE results posted 27 Oct 2026: no significant fall in resistance at any of three doses)",
+    "APEX is positive but the fall in resistance is well short of sotatercept's 1.02 Wood units, or brings the rise in NT-proBNP and congestion that stopped volenrelaxin",
+    "The FDA asks for a clinical-worsening endpoint like CHORUS, which makes the Phase 3 larger, longer and dearer",
+    "A Phase 3 on walk distance fails, as Tenax's LEVEL did in the same disease",
+    "Sotatercept is approved first with outcome data and takes the patients a specialist would treat",
+    "Supply from one contract maker in China is disrupted by the BIOSECURE Act or an inspection finding"
+   ],
+   "sources": [
+    {
+     "name": "Tectonic Q3 2026 results press release (8-K exhibit)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526449965/tecx-ex99_1.htm"
+    },
+    {
+     "name": "Tectonic 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526076793/tecx-20251231.htm"
+    },
+    {
+     "name": "Tectonic release: APEX enrolment complete, 191 patients (8-K exhibit)",
+     "date": "2026.06.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526266040/d124600dex991.htm"
+    },
+    {
+     "name": "Tectonic Q2 2026 results press release (8-K exhibit; July 2026 monitoring committee review)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526338000/d114671dex991.htm"
+    },
+    {
+     "name": "Tectonic release: complete Phase 1b Part A results, ESC Heart Failure 2025 (8-K exhibit)",
+     "date": "2025.05.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312525122511/d939029dex991.htm"
+    },
+    {
+     "name": "Tectonic release: Phase 1b Part B results in heart failure with reduced ejection fraction (8-K exhibit)",
+     "date": "2025.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312525256958/d30823dex991.htm"
+    },
+    {
+     "name": "Tectonic release: Phase 1b Part A interim results (8-K exhibit)",
+     "date": "2025.01.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312525016224/d817477dex992.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06616974 (APEX)",
+     "date": "2026.03.01",
+     "url": "https://clinicaltrials.gov/study/NCT06616974"
+    },
+    {
+     "name": "TX45 design, preclinical work and Phase 1a, Br J Pharmacol 2026;183(16):5062-5081",
+     "date": "2026.05.22",
+     "url": "https://doi.org/10.1111/bph.70498"
+    },
+    {
+     "name": "Merck release: Phase 2 CADENCE results for sotatercept in CpcPH-HFpEF",
+     "date": "2026.03.29",
+     "url": "https://www.merck.com/news/positive-data-from-phase-2-cadence-trial-provides-definitive-proof-of-concept-for-winrevair-sotatercept-csrk-in-adults-with-the-syndrome-of-combined-post-and-precapillary-pulmonary-hyperte/"
+    },
+    {
+     "name": "ACC news: CADENCE presented at ACC 2026",
+     "date": "2026.03.29",
+     "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/03/25/21/27/sun-1045am-cadence-acc-2026"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07839585 (CHORUS, sotatercept Phase 3 in CpcPH-HFpEF; read 18 Dec 2026)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07839585"
+    },
+    {
+     "name": "Reuters via iTiger: AstraZeneca drops AZD3427; Tectonic shares fall (secondary source)",
+     "date": "2026.02.10",
+     "url": "https://www-web.itiger.com/news/2610644428"
+    },
+    {
+     "name": "Fierce Biotech: AstraZeneca drops heart failure asset over Phase 2 efficacy data (seen only as a search summary)",
+     "date": "2026.02.10",
+     "url": "https://www.fiercebiotech.com/biotech/astrazeneca-drops-heart-failure-asset-over-phase-2-efficacy-data"
+    },
+    {
+     "name": "Volenrelaxin Phase 2 in HFpEF, Nat Med 2025;31:3853-61",
+     "date": "2025.08.31",
+     "url": "https://doi.org/10.1038/s41591-025-03939-6"
+    },
+    {
+     "name": "Tenax: topline results of Phase 3 LEVEL in PH-HFpEF (secondary copy)",
+     "date": "2026.08.10",
+     "url": "https://finviz.com/news/379690/tenax-therapeutics-announces-topline-results-from-phase-3-level-clinical-trial-of-tnx-103-in-patients-with-ph-hfpef"
+    },
+    {
+     "name": "7th World Symposium on Pulmonary Hypertension, left heart disease task force, Eur Respir J 2024;64:2401344",
+     "date": "2024.10.01",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11525340"
+    },
+    {
+     "name": "CpcPH in heart failure (Vienna catheter cohorts), AJRCCM 2015;192:1234-46",
+     "date": "2015.12.01",
+     "url": "https://doi.org/10.1164/rccm.201503-0529OC"
+    },
+    {
+     "name": "Pulmonary hypertension in HFpEF, Heart Fail Rev 2016;21:285-97",
+     "date": "2016.05.01",
+     "url": "https://doi.org/10.1007/s10741-015-9523-6"
+    },
+    {
+     "name": "Meta-analysis of PH prevalence in left heart disease, Cardiovasc Res 2025;121(17):2632",
+     "date": "2025.11.11",
+     "url": "https://esc365.escardio.org/journal/89379"
+    },
+    {
+     "name": "GSK 6-K: acquisition of 35Pharma (HS235; US addressable patients)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426001533/a2524u.htm"
+    },
+    {
+     "name": "Merck Q3 2026 8-K sales tables (Winrevair)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-2.htm"
+    },
+    {
+     "name": "BioPharma Dive: Winrevair approval and list price (seen via search; secondary source)",
+     "date": "2024.03.26",
+     "url": "https://www.biopharmadive.com/news/merck-winrevair-fda-approval-pah-pulmonary-arterial-hypertension/711149/"
+    },
+    {
+     "name": "Tectonic investor deck: multi-billion peak revenue claim (search snippet only; the file returned 403)",
+     "date": "2026.08.01",
+     "url": "https://investors.tectonictx.gcs-web.com/static-files/73e268ee-6fd8-4f59-a326-59d02843e4f7"
+    },
+    {
+     "name": "Quartr summary of Tectonic investor presentation (secondary source)",
+     "date": "2026.08.01",
+     "url": "https://quartr.com/events/tectonic-therapeutic-inc-tecx-investor-presentation_FP4RLhM2"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05737940 (Re-PHIRE, AZD3427 Phase 2b; results posted 27 Oct 2026; read 18 Dec 2026)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT05737940"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Tectonic 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526450019/tecx-20260930.htm"
+  },
+  {
+   "name": "Tectonic Q3 2026 results press release (8-K exhibit)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526449965/tecx-ex99_1.htm"
+  },
+  {
+   "name": "Tectonic 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526076793/tecx-20251231.htm"
+  },
+  {
+   "name": "Tectonic Q4 and 2025 results press release (8-K exhibit)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526076843/tecx-ex99_1.htm"
+  },
+  {
+   "name": "Tectonic Q1 2026 results press release (8-K exhibit)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526212069/tecx-ex99_1.htm"
+  },
+  {
+   "name": "Tectonic 10-Q for the quarter ended 31 Mar 2026 (read through XBRL)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526212016/tecx-20260331.htm"
+  },
+  {
+   "name": "Tectonic Q2 2026 results press release (8-K exhibit)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526338000/d114671dex991.htm"
+  },
+  {
+   "name": "Tectonic 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526338062/tecx-20260630.htm"
+  },
+  {
+   "name": "Tectonic release: APEX enrolment complete, and 2026 annual meeting results (8-K exhibit)",
+   "date": "2026.06.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526266040/d124600dex991.htm"
+  },
+  {
+   "name": "Tectonic release: TX2100 Phase 1a results, Fast Track designation and IND clearance (8-K exhibit)",
+   "date": "2026.09.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526407823/d20857dex991.htm"
+  },
+  {
+   "name": "Tectonic TX2100 presentation (8-K exhibit 99.2; secondary host)",
+   "date": "2026.02.24",
+   "url": "https://www.boardroomalpha.com/sec/tecx-8-k-2026-02-24-0001193125-26-066964/d50095dex992.htm"
+  },
+  {
+   "name": "Tectonic release: first patient dosed in TERRA Phase 1b of TX2100 (secondary copy; not filed on 8-K)",
+   "date": "2026.12.10",
+   "url": "https://finviz.com/news/432295/"
+  },
+  {
+   "name": "Tectonic release: complete Phase 1b Part A results, ESC Heart Failure 2025 (8-K exhibit)",
+   "date": "2025.05.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312525122511/d939029dex991.htm"
+  },
+  {
+   "name": "Tectonic release: Phase 1b Part B results in heart failure with reduced ejection fraction (8-K exhibit)",
+   "date": "2025.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312525256958/d30823dex991.htm"
+  },
+  {
+   "name": "Tectonic release: Phase 1b Part A interim results (8-K exhibit)",
+   "date": "2025.01.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312525016224/d817477dex992.htm"
+  },
+  {
+   "name": "Tectonic proxy statement 2026 (DEF 14A; largest holders)",
+   "date": "2026.04.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526177467/d54807ddef14a.htm"
+  },
+  {
+   "name": "Schedule 13G/A: abrdn holding cut to 2.48%",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000171677426000024/primary_doc.xml"
+  },
+  {
+   "name": "SEC EDGAR filing list for Tectonic (CIK 1681087; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001681087.json"
+  },
+  {
+   "name": "SEC XBRL company facts for Tectonic (read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001681087.json"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06616974 (APEX)",
+   "date": "2026.03.01",
+   "url": "https://clinicaltrials.gov/study/NCT06616974"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07473700 (ALPINE, TX45 in PH-ILD)",
+   "date": "2026.10.01",
+   "url": "https://clinicaltrials.gov/study/NCT07473700"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07863609 (TERRA, TX2100 in HHT)",
+   "date": "2026.10.01",
+   "url": "https://clinicaltrials.gov/study/NCT07863609"
+  },
+  {
+   "name": "TX45 design, preclinical work and Phase 1a, Br J Pharmacol 2026;183(16):5062-5081",
+   "date": "2026.05.22",
+   "url": "https://doi.org/10.1111/bph.70498"
+  },
+  {
+   "name": "RELAX-AHF-2 (serelaxin in acute heart failure), N Engl J Med 2019",
+   "date": "2019.08.22",
+   "url": "https://doi.org/10.1056/NEJMoa1801291"
+  },
+  {
+   "name": "Merck release: Phase 2 CADENCE results for sotatercept in CpcPH-HFpEF",
+   "date": "2026.03.29",
+   "url": "https://www.merck.com/news/positive-data-from-phase-2-cadence-trial-provides-definitive-proof-of-concept-for-winrevair-sotatercept-csrk-in-adults-with-the-syndrome-of-combined-post-and-precapillary-pulmonary-hyperte/"
+  },
+  {
+   "name": "ACC news: CADENCE presented at ACC 2026",
+   "date": "2026.03.29",
+   "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/03/25/21/27/sun-1045am-cadence-acc-2026"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07839585 (CHORUS, sotatercept Phase 3 in CpcPH-HFpEF; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07839585"
+  },
+  {
+   "name": "Merck Q3 2026 8-K sales tables (Winrevair)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-2.htm"
+  },
+  {
+   "name": "BioPharma Dive: Winrevair approval and list price (seen via search; secondary source)",
+   "date": "2024.03.26",
+   "url": "https://www.biopharmadive.com/news/merck-winrevair-fda-approval-pah-pulmonary-arterial-hypertension/711149/"
+  },
+  {
+   "name": "Reuters via iTiger: AstraZeneca drops AZD3427; Tectonic shares fall (secondary source)",
+   "date": "2026.02.10",
+   "url": "https://www-web.itiger.com/news/2610644428"
+  },
+  {
+   "name": "Fierce Biotech: AstraZeneca drops heart failure asset over Phase 2 efficacy data (seen only as a search summary)",
+   "date": "2026.02.10",
+   "url": "https://www.fiercebiotech.com/biotech/astrazeneca-drops-heart-failure-asset-over-phase-2-efficacy-data"
+  },
+  {
+   "name": "BioWorld: AstraZeneca drops AZD3427 in Group 2 PH (seen only as a search snippet)",
+   "date": "2026.02.10",
+   "url": "https://www.bioworld.com/articles/728715"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05737940 (Re-PHIRE, AZD3427 Phase 2b; results posted 27 Oct 2026; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT05737940"
+  },
+  {
+   "name": "Volenrelaxin Phase 2 in HFpEF, Nat Med 2025;31:3853-61",
+   "date": "2025.08.31",
+   "url": "https://doi.org/10.1038/s41591-025-03939-6"
+  },
+  {
+   "name": "ACC news: LUMINARA (AZD5462) at ESC 2026 (seen only as a search summary)",
+   "date": "2026.08.30",
+   "url": "https://www.acc.org/latest-in-cardiology/articles/2026/08/29/08/48/sun-309am-luminara-esc-2026"
+  },
+  {
+   "name": "Tenax: topline results of Phase 3 LEVEL in PH-HFpEF (secondary copy)",
+   "date": "2026.08.10",
+   "url": "https://finviz.com/news/379690/tenax-therapeutics-announces-topline-results-from-phase-3-level-clinical-trial-of-tnx-103-in-patients-with-ph-hfpef"
+  },
+  {
+   "name": "Tenax Q3 2026 results and LEVEL-2 update (secondary copy)",
+   "date": "2026.11.05",
+   "url": "https://biospace.com/press-releases/tenax-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "name": "GSK 6-K: acquisition of 35Pharma (HS235; US addressable patients)",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426001533/a2524u.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07123779 (HS235 Phase 1b/2 in CpcPH-HFpEF)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07123779"
+  },
+  {
+   "name": "United Therapeutics Q3 2026 results (8-K exhibit; Tyvaso sales)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000036/uthrq32026-ex991.htm"
+  },
+  {
+   "name": "United Therapeutics and Liquidia settlement (8-K exhibit)",
+   "date": "2026.10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1082554/000110465926115723/tm2627546d1_ex99-1.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07743671 (engasertib Phase 3 in HHT)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07743671"
+  },
+  {
+   "name": "Hereditary haemorrhagic telangiectasia review, Blood 2024;144:940-54",
+   "date": "2024.08.29",
+   "url": "https://doi.org/10.1182/blood.2023021765"
+  },
+  {
+   "name": "7th World Symposium on Pulmonary Hypertension, left heart disease task force, Eur Respir J 2024;64:2401344",
+   "date": "2024.10.01",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11525340"
+  },
+  {
+   "name": "CpcPH in heart failure (Vienna catheter cohorts), AJRCCM 2015;192:1234-46",
+   "date": "2015.12.01",
+   "url": "https://doi.org/10.1164/rccm.201503-0529OC"
+  },
+  {
+   "name": "Pulmonary hypertension in HFpEF, Heart Fail Rev 2016;21:285-97",
+   "date": "2016.05.01",
+   "url": "https://doi.org/10.1007/s10741-015-9523-6"
+  },
+  {
+   "name": "Meta-analysis of PH prevalence in left heart disease, Cardiovasc Res 2025;121(17):2632",
+   "date": "2025.11.11",
+   "url": "https://esc365.escardio.org/journal/89379"
+  },
+  {
+   "name": "Tectonic investor deck: multi-billion peak revenue claim (search snippet only; the file returned 403)",
+   "date": "2026.08.01",
+   "url": "https://investors.tectonictx.gcs-web.com/static-files/73e268ee-6fd8-4f59-a326-59d02843e4f7"
+  },
+  {
+   "name": "Quartr summary of Tectonic investor presentation (secondary source)",
+   "date": "2026.08.01",
+   "url": "https://quartr.com/events/tectonic-therapeutic-inc-tecx-investor-presentation_FP4RLhM2"
+  },
+  {
+   "name": "Quartr summary of Tectonic status update (meaningful target for APEX; secondary source)",
+   "date": "2024.12.12",
+   "url": "https://quartr.com/events/tectonic-therapeutic-inc-tecx-status-update_FP4RG8ZZ"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data)",
+   "date": "2026.12.13",
+   "url": "https://stockanalysis.com/stocks/tecx/forecast/"
+  },
+  {
+   "name": "TipRanks (The Fly): Mizuho raises target, TX45 chance of success 55%",
+   "date": "2025.05.15",
+   "url": "https://www.tipranks.com/news/the-fly/tectonic-therapeutic-price-target-raised-to-85-from-51-at-mizuho"
+  },
+  {
+   "name": "TipRanks (The Fly): Truist on the fall after Lilly's relaxin data",
+   "date": "2025.09.02",
+   "url": "https://www.tipranks.com/news/the-fly/tectonic-pullback-on-eli-lilly-relaxin-data-overdone-says-truist-thefly"
+  },
+  {
+   "name": "StockTitan news list for TECX (secondary source)",
+   "date": "2026.12.18",
+   "url": "https://www.stocktitan.net/news/TECX/"
+  }
+ ],
+ "researchNotes": "Researched on request on 18 Dec 2026 from three fact files (finances; drugs, trials and patents; markets and rivals) compiled that day from SEC filings (10-K for 2025, the three 2026 10-Qs, 8-K exhibits, XBRL), ClinicalTrials.gov, PubMed and rivals' filings (Merck, GSK, United Therapeutics). Trade press, aggregator pages and event summaries are secondary and marked so in the source list; several rival facts (AZD3427, LUMINARA, the Winrevair price) were seen only as search summaries. The company's investor site and decks returned 403, so no investor presentation was read. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): TX45 in PH-HFpEF -$28.85M ($374.27M if approved; 12% of $565M of profits, about $68M, against 0.506 of $191M of development, about $97M); drugs -$29M; plus cash $234.7M = equity $206M; $9.78 per diluted share (-55.6% against $22.05). After costs $4.34 (-80.3%; spending worth $487.6M today and 68.48M new shares at the model value); stress test $11.15 (-49.4%), which is the cash per diluted share: it is above the model value because the TX45 line is negative, and after costs it also takes off that $96.7M of development, $3.58 (-83.8%). At the 17 Dec 2026 close of $22.79 the gap is -57%. The line is negative because 12% odds do not cover the development cost at the engine's weight for a Phase 2 drug (0.506); with approval certain it is worth $374.27M. Sensitivities (value per share, then after costs): APEX positive, which lifts approval to 34% (0.40 x 0.85), $13.10 and $6.34; APEX failing, $7.98 and $3.33 on the engine's convention, or $11.15 with TX45 at zero; approval certain $28.94 and $15.39; peak at half ($350M, the same as half the treated patients) $8.17 and $3.44; twice the treated patients ($1.4B) $13.01 and $6.29; price a third lower ($467M) $8.71 and $3.73; $2.0B (a stand-in for the company's multi-billion claim; no published figure exists) $15.77 and $8.10; an events trial (launch 2034, exclusivity 2046) $9.69 and $4.28 (launch alone $9.56 and $4.21); development of $400M (an events trial) $7.57 and $3.12; exclusivity two years shorter (2043) $9.48 and $4.16; approval odds 10 points higher $11.29 and $5.22, 10 points lower $8.28 and $3.50; margin 8 points higher $10.36 and $4.67, 8 points lower $9.21 and $4.01; Harvard royalty at half (margin +1) $9.86, at twice (margin -2) $9.64; each $100M of peak sales is worth about $0.46 a share. The model value equals the price at about $3.36B of peak sales and the value after costs at about $8.39B; the analysts' mean target of $70.78 needs about $13.9B ($14.7B on the 22.14M shares at that price). At $700M of peak sales the price implies about 74% odds of approval; even with approval certain the value after costs is $15.39. TX2100 has no line, so at zero the model value is unchanged at $9.78; leaving its $20M a year out of the spending gives $5.52 after costs. Without stock compensation the value after costs is $5.22. The main judgment calls. Shares: 19,948,037 at 30 Oct 2026 plus 474,299 units and about 0.62M net option shares from the 10-Q's intrinsic value = 21.04M, above the researchers' 20.43M to 20.69M, because the single average strike nets options above the price against those below it (the cautious choice; at 20.43M the value would be $10.08). Cash: $234.7M at 30 Sep 2026, the reported balance, with nothing taken off; the about $15.9M used to 18 Dec 2026 is counted in the raise schedule (Q4 at-the-market sales unknown). Lines: one, TX45 in PH-HFpEF, the only use with controlled data coming; PH-ILD (no data until the second half of 2027), reduced ejection fraction (14 patients, no trial) and TX2100 (healthy volunteers only; about 75,000 US patients but no price basis in the fact files) are text, with their costs in the spending. Odds: base 25% per the rules, net -13 for the class failures, single-dose open-label data, the surrogate endpoint and an unconfirmed path, to 12%. Peak: bottom-up at $700M (a 25% share for the second drug to arrive); US only plus a 15% to 20% labelled allowance outside the US, as there is no plan or partner there. Obligations: the Harvard royalty off the margin (2% assumed), its milestones in the remaining cost, once; no priority review voucher. Remaining cost of TX45 in PH-HFpEF, my estimate (the company gives none): its direct research cost was $15.3M in 2024, $24.3M in 2025 and $24.3M in the first nine months of 2026, $63.9M, about $0.33M per APEX patient including the Phase 1b and manufacturing; a Phase 3 programme of about 700 patients (a pivotal trial of about 400, the size of CHORUS's 352, and about 300 more in a second trial or safety cohort, since a chronic drug for a large group needs a large safety database) x about $0.3M = $210M; extension and long-term safety $25M; commercial-scale manufacturing, validation and a second supplier $25M; filing, regulatory fees and Harvard's undisclosed approval milestone $10M; total $270M, spread by the engine to the launch at the start of 2033. Currency: US dollars throughout. Not found, and it matters: APEX's power calculation and success threshold, the isolated post-capillary count, a results paper for AZD3427 and its result in the combined form, the Phase 3 design, cost and date, the end-of-Phase-2 timing, which patent covers the molecule, the option strikes, Q4 at-the-market sales, any analyst peak-sales figure, TX2100's trial costs and the TIDAL size. The result is weeks away: APEX reports by the end of January 2027, after slipping from 2026; its primary measure, resistance at 24 weeks in the 137 combined-form patients, is a pressure measurement, so a win leads to an end-of-Phase-2 meeting and a Phase 3 (first patient in the first half of 2028, data in 2031 and approval about the end of 2032 on my estimate), and a miss would end the main use; the comparison will be sotatercept's -1.02 Wood units (p=0.004) in CADENCE's 164 patients, across trials. The class: AZD3427 was dropped on 10 Feb 2026, the day Tectonic fell 37.6% before the open (Reuters, which reported the fall alongside the news that day) and closed 15.2% down (price history); its Re-PHIRE results, posted on ClinicalTrials.gov on 27 Oct 2026, show 260 patients on 1.1, 5.4 or 30 mg every 2 weeks with resistance against placebo of 0.948 (p=0.574), 1.156 (p=0.113) and 0.900 (0.748 to 1.083, p=0.264), wedge pressure, mean pressure and cardiac output unchanged and walk distance 7 to 13 m worse, not significant, in patients not chosen for the combined form, while kidney markers moved in the drug's favour, so it was active; volenrelaxin was stopped after NT-proBNP rose; the fact files give no company statement on why TX45 should differ from AZD3427 (the 10-K says these failures hurt investor perception of relaxins; Truist called the combined-form approach the strongest rationale). Patients: company 1.4M PH-HFpEF and a third to a half combined form against 12% in a peer-reviewed catheter study; the line uses 14% of more than 2.5M HFpEF patients and a quarter diagnosed by catheter, for the reasons in the peak-sales basis. Earlier results: the reduced-ejection-fraction fall in resistance (-19.7%, CI -45.2% to +5.8%) crosses zero. Owed and supply: the Harvard royalty is in the margin; WuXi Biologics in China is the single source and is named as a risk. Where the files disagree: APEX countries (14 in the company release, 17 on the registry, which may list sites that enrolled nobody); the combined-form cut-off (above 3 in June, 3 or more in November); the Phase 1b higher-resistance cut-off (written both 2 and 3); TX2100 antibodies (pending on 29 Sep, none on 5 Nov 2026); the 8-K of 5 Nov 2026 tagged item 2.01 with only a results release. First-pass row (late November 2026) against this record: TX45 in PH-HFpEF peak $1.5B (here $700M, built bottom-up), launch 2031 (here the start of 2033, from a Phase 3 not yet designed), approval 20% (here 12%, after the class failures), margin 55% (here 45%, with the Harvard royalty and sales outside the US through a partner), development $450M (here $270M for this use only, about 700 Phase 3 patients at about $0.3M each, the APEX cost per patient, plus extension, manufacturing and filing), exclusivity 2043 (here 2045.0); its PH-ILD ($500M) and TX2100 ($600M) lines are dropped because neither has data in patients; it used 19.6M basic shares and $234.7M of cash with no costs, against 21.04M diluted shares, the same $234.7M and a spending charge here. Market figures against the tracker's own records: the pulmonary arterial hypertension record gives Winrevair $694M in Q3 2026, Tyvaso $503.8M and Yutrepia $222.7M, the same figures as the fact files; its PAH prevalence of about 30,000 to 40,000 diagnosed US patients is marked unverified there and is used here only to read GSK's 100,000. The United Therapeutics and Liquidia records, rivals only for the PH-ILD use that has no line here, carry the same Tyvaso, Yutrepia and settlement figures ($503.8M, $378.5M, $222.7M, $185M and $145.4M). No tracker record holds a figure for PH-HFpEF itself, sotatercept in it, or another relaxin; Merck, GSK, AstraZeneca, Lilly and Tenax have no records. Second check, 18 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the record, one on the commercial case and one on odds, timing, costs and facts, and a reviewer in Fable decided between their proposals. Inputs changed, old to new: cash $218.8M to $234.7M, the reported balance at 30 Sep 2026 with nothing taken off, because the tracker's rule adjusts a reported balance only for financing or large payments since, and the about $15.9M used since then now sits in the raise schedule; approval odds for TX45 15% to 12% and the odds of a positive APEX 40% to 35%, because AstraZeneca's Re-PHIRE trial of AZD3427 has posted results (class adjustment about -9 in place of -7, and no credit for the monitoring committee's review, since no futility rule is published; as a chain 0.35 x 0.40 x 0.85 = 11.9%); peak sales $800M to $700M, a 25% share in place of 30% for the second drug to arrive behind sotatercept; launch 2032.5 to 2033.0, the cautious figure where the checkers disagreed, since the only Phase 3 in these patients, CHORUS, waits for clinical worsening events over up to about 37 months; exclusivity 2044.5 to 2045.0, 12 years from an approval now placed about the end of 2032; the spending charge to 2035.0 in place of 2034.5, launch plus two years; and the raise $630M to $670M, the shortfall of a cash schedule from 30 Sep 2026 to 2035.0 ($77M a year of cash spending for 8.25 years and the $270M of development in full, $905.3M, against $234.7M). The odds of three later catalysts were made consistent with APEX, on which each depends, and now include its odds: the raise 60% to 30%, the FDA meeting 35% to 15% and the Phase 3 start 35% to 28%; none affects the value. Readings (model / after costs / stress test / stress test after costs): before, $10.24 / $4.56 / $10.40 / $3.30; after, $9.78 (-55.6%) / $4.34 (-80.3%) / $11.15 (-49.4%) / $3.58 (-83.8%). Re-PHIRE, read on the registry: results posted 27 Oct 2026; 260 patients on 1.1, 5.4 or 30 mg every 2 weeks or placebo; resistance against placebo 0.948 (p=0.574), 1.156 (p=0.113) and 0.900 (0.748 to 1.083, p=0.264); wedge pressure, mean pressure and cardiac output unchanged; walk distance 7 to 13 m worse, not significant; the patients were not chosen for the combined form; kidney markers moved in the drug's favour, so the drug was active. The record had called these results unpublished; that is corrected throughout, and the registry record is now also a source of the TX45 line. Also corrected: one walk-distance Phase 3 has run in this group (LEVEL, missed), while macitentan and riociguat failed in Phase 2 on other measures and tadalafil's events Phase 3 stopped early, so the claim that a walk-distance Phase 3 had failed for every drug tried was overstated; volenrelaxin's hazard ratio of 2.64 was not significant (95% CI 0.93 to 7.56, p=0.070); APEX's 5.2 is a preliminary mean and CADENCE's a median; CADENCE's walk distance and hazard ratio were secondary measures, not formally tested; CHORUS's 8 Jan 2030 is primary completion (study completion 14 Jun 2030), with walk distance a secondary measure; the fall of 10 Feb 2026 before the open is from Reuters and the close from the price history; the launch timeline now runs through an FDA meeting about the third quarter of 2027, a first patient in the first half of 2028, about 400 patients in the pivotal trial (plus about 300 for safety), data in 2031 and a filing late in 2031 to approval about the end of 2032, no longer a 24-week design as the base; every model figure in the text was restated from the engine run on the final inputs; and the authors' surnames were removed from five source names. Not taken: keeping the launch at 2032.5 (with exclusivity to 2044.5 and spending to 2034.5: $9.88, $4.60 after costs), because the cautious figure wins where the checkers disagree; keeping cash at $218.8M ($9.03, $3.91 after costs), because the tracker's records make no such deduction; and keeping the raise at $630M ($4.08 after costs) or sizing it without the development ($400M, $1.91 after costs), because the tracker's raise is the shortfall of a cash schedule and other records hold modelled development in full. On the raise: before any raise the spending is worth more than the equity (-$13.39 a share), so the value after costs rests on counting the new shares at the model value; with the development left out of the schedule (a $400M raise) it is $1.91. Two figures from the tool: with every approval certain the value is $28.94 ($15.39 after costs, still below the price), and the value after costs equals the price only at about $8.4B of TX45 peak sales. The engine charges a Phase 2 drug's development at 0.506 of its present value ($96.7M of $191M), although nearly all of it is a Phase 3 that is run only after a win in APEX; the line is -$29M, where a decision tree that pays for the Phase 3 only after a win gives about nil, so the model value is about the cash either way and sits below the stress test for this reason. Checked again at the primary source on 18 Dec 2026, when the changes were applied: the Re-PHIRE results on ClinicalTrials.gov (posted 27 Oct 2026, the three ratios above, 260 enrolled); cash of $234,666 thousand at 30 Sep 2026 and 19,948,037 shares at 30 Oct 2026 in the SEC's XBRL data for the 10-Q, and no company filing after 5 Nov 2026 on the SEC filing list; CHORUS's primary endpoint (time to clinical worsening, up to about 37 months) and primary completion (8 Jan 2030); APEX with no posted results and completion on 5 Jan 2027. All held. Not re-checked: the 10-Q's option table and at-the-market sales after 30 Sep 2026; any FDA statement on an endpoint for this use; APEX's power and success threshold; any comment by AstraZeneca or Tectonic on Re-PHIRE, and its combined-form subgroup (no results paper in PubMed); Winrevair's net price; the count of catheter-diagnosed patients; the price history, analyst figures, patents and rivals' filings (from the fact files); the company's own site. For the tracker's owner: whether the value after costs should count new shares at the model value when the drug line is negative, since here that convention alone keeps the value after costs above zero.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $22.05 the market value is $439.9M (19.948M basic shares) against $234.7M of cash at 30 Sep 2026 and no debt, so the market pays about $205M above the cash for TX45, TX2100 and the platform, and about $229M on the diluted count. The model gives TX45 -$29M: $374M if approval were certain, but 12% odds of approval and $270M of development still to pay leave less than nothing; TX2100 and the rest carry no value, and the overhead and research the model leaves out are worth -$488M at today's value. The shares are worth $9.78 on the model (-56%), below the cash per diluted share of $11.15, which is the stress test: it drops TX45 with its cost, and the line is negative (-$29M: 12% of $565M of profits against 0.506 of $191M of development). What the price implies: about 74% odds of approval at the $700M of peak sales modelled, or about $3.4B of peak sales at 12%. The price has fallen from a high close of $37.93 on 2 Jul 2026 but is about where it ended 2025 ($20.86). The large falls are tied to the class: Lilly's volenrelaxin data in September 2025 (a fall of more than 30% reported by Truist) and AstraZeneca dropping AZD3427 on 10 Feb 2026 (Reuters gave the fall before the open, 37.6% to $15.49; the close, $21.05 and 15.2% down, is from the price history). The 15.9% fall on 31 Aug 2026 came straight after AstraZeneca's oral relaxin-receptor data and Tenax's full LEVEL data at ESC, a link in timing only. The rises of March, July and August 2026 have no company event in the filings (2 Jul may be the monitoring committee's review, unconfirmed). The 10 analysts' mean target of $70.78 would need about $13.9B of peak sales on this model.",
+  "marketFears": [
+   "APEX misses, as AstraZeneca's Fc-relaxin AZD3427 missed on the same measure (dropped in February 2026; results posted 27 Oct 2026 show no significant fall in resistance at any dose)",
+   "A congestion signal like the one that ended Lilly's volenrelaxin",
+   "Sotatercept, with a 1.02-unit fall in resistance and outcome data, reaches the market first",
+   "A positive APEX still leaves a Phase 3, in a group where no drug has succeeded: the one walk-distance Phase 3 (Tenax's LEVEL) missed, macitentan and riociguat failed in Phase 2 on other measures, and tadalafil's events Phase 3 stopped early",
+   "Fewer treatable patients than the company's 1.4M suggests, because the combined form is rarer in peer-reviewed data and needs a heart catheter to diagnose",
+   "A large raise after the result, and supply from one contract maker in China"
+  ],
+  "closesGap": [
+   {
+    "event": "APEX topline (guided by the end of January 2027)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "Year-end results: cash, runway and the plan after APEX (estimated date)",
+    "date": "2027-02-26"
+   },
+   {
+    "event": "End-of-Phase-2 meeting on the Phase 3 endpoint (my estimate; only if APEX is positive)",
+    "date": "2027-07-31"
+   },
+   {
+    "event": "ALPINE interim topline in PH-ILD (guided for the second half of 2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "TERRA interim topline for TX2100 (guided by the end of 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "Phase 3 start in PH-HFpEF (my estimate)",
+    "date": "2028-03-31"
+   }
+  ],
+  "trapRisks": [
+   "APEX misses: the model value falls to $7.98 a share on the engine's convention, which keeps part of the development cost, or $11.15 with TX45 at zero and nothing more spent on it, and to $3.33 after costs.",
+   "APEX is positive but the fall in resistance is well below sotatercept's 1.02 units, or NT-proBNP rises: odds would not rise to the 34% the model gives a win ($13.10 a share, $6.34 after costs).",
+   "The FDA asks for an events endpoint like CHORUS: a larger, longer Phase 3 than the $270M and the launch at the start of 2033 assumed (launch in 2034 and exclusivity to 2046: $9.69 a share; development of $400M: $7.57).",
+   "Fewer treatable patients: at half the treated patients ($350M of peak sales) the value is $8.17 a share and $3.44 after costs.",
+   "A raise of about $670M before any sales, with cash running out about October 2028 on the modelled spending: 68.5M new shares at the model value, 325% of today's diluted count, or 30.4M at the share price. Before any raise the spending is worth more than the equity (-$13.39 a share), so the value after costs rests on counting the new shares at the model value; with the development left out of the schedule (a $400M raise) it is $1.91.",
+   "A supply disruption at the single contract maker in China under the BIOSECURE Act."
+  ],
+  "financing": "Cash of $234.7M at 30 Sep 2026 and no debt (about $15.9M used since then at the nine-month pace, counted in the raise schedule). Operating cash use was $54.8M in the first nine months of 2026 and $60.1M in 2025; nine-month operating expense was $75.0M (research $56.4M, of which TX45 $24.3M, TX2100 $7.7M and platform $24.3M; G&A $18.6M), including $11.5M of stock compensation. The company guides cash into the first quarter of 2029, through the APEX and ALPINE readouts. It sold 1,092,798 shares under its $100M at-the-market programme in 2026 at an average of $33.05 ($35.4M net; $63.9M left) and has a $400M shelf; in February 2025 it placed 3,689,465 shares at $50.00 ($173.1M net). A Phase 3 and a launch are not funded: on the costs assumed here the company needs about $670M more than it has by the start of 2035 (from 30 Sep 2026, $77M a year of cash spending for 8.25 years, $635.3M, and the $270M of development in full, $905.3M against $234.7M); on that schedule cash runs out about October 2028. The tracker counts the new shares at the model value of $9.78 a share, about 68.5M shares, 325% of today's diluted count; at the share price it would be about 30.4M. Before any raise the spending is worth more than the equity (-$13.39 a share), so the value after costs rests on counting the new shares at the model value; with the development left out of the schedule (a $400M raise) it is $1.91. A positive APEX would let it raise at a higher price or find a partner; a miss would leave cash of about $11.15 a diluted share, which the overhead, the platform and TX2100 would go on using.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $206M, or $9.78 per diluted share, against the $22.05 price, a gap of -56%. After $92M a year of overhead, research outside TX45 and pre-launch cost to the start of 2035 and a $670M raise it is $4.34 (-80%); the stress test, which drops a drug before Phase 3, leaves the cash, $11.15 (-49%), and both together give $3.58 (-84%). The value after costs is above zero only because the tracker counts the new shares at the model value: before any raise the spending is worth more than the equity. The price needs about 74% odds of approval at $700M of peak sales, or about $3.4B of peak sales at 12%, and the value after costs would equal the price only at about $8.4B. Even a positive APEX, taken as certain, gives $13.10 a share ($6.34 after costs), and approval taken as certain gives $28.94 ($15.39 after costs, still below the price). The shares trade at about twice the cash per share, so the market already pays for a good chance of success in a class two large companies have abandoned, one after a 260-patient trial in which resistance did not fall significantly at any dose; on the evidence the model is below the price, so the read is Not cheap on closer look. A positive APEX near sotatercept's 1.02 units with no congestion signal is what would change it."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "TX45 (Fc-relaxin), pulmonary hypertension due to HFpEF",
+  "reason": "The value rests on one drug with no controlled data: the evidence in patients is one open-label intravenous dose in 33 people, and two drugs of the same type were dropped by large companies in 2025 and 2026. If APEX and a Phase 3 succeed, TX45 would be wholly owned with US exclusivity to about the end of 2044 in a large group with no approved drug, but sotatercept is likely to arrive first with outcome data. TX2100 has data in healthy volunteers only. Graded Unproven: no controlled proof for any asset.",
+  "exclusivityThrough": "2044",
+  "threats": [
+   "APEX misses, or a positive APEX is followed by a failed Phase 3: no drug has succeeded in this group, where the one walk-distance Phase 3 (LEVEL) missed, macitentan and riociguat failed in Phase 2 on other measures and tadalafil's events Phase 3 stopped early",
+   "Sotatercept approved in the combined form first, with an outcomes trial, and GSK's HS235 behind it",
+   "A single contract maker in China and a raise of several hundred million dollars before any sales"
+  ],
+  "checked": true,
+  "_checkNote": "Kept by the odds checker and the reviewer."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 92,
+  "annualBasis": "The company gives no cost guidance in dollars, only that costs, including G&A, will rise (10-Q). Built from the 10-Q's split of costs at the 2026 rate. General and administrative: $18.6M in the first nine months of 2026, about $24.8M a year, rising with headcount: about $28M a year (my estimate). Research that belongs to no modelled drug: platform and unallocated research $24.3M in nine months, about $32.4M a year (it was $26.7M in 2025, mostly staff and facilities; it carries the GEODe platform and the fibrosis bispecific): about $33M. TX2100, which has no line because it has no data in patients: $7.7M in nine months, about $10.3M a year, rising as TERRA (about 20 patients, from December 2026) and the placebo-controlled TIDAL Phase 2 (from early 2027) run: about $20M a year on average (my estimate; neither trial's cost or size is given). TX45 work outside the modelled line: ALPINE in PH-ILD (25 patients, to December 2027) and any follow-up in reduced ejection fraction, about $3M a year averaged over the period. Selling, market access and medical affairs before launch: about $60M in 2031 and 2032 (my estimate; no budget given), about $8M a year spread over the 8.1 years to the start of 2035. Total 28 + 33 + 20 + 3 + 8 = $92M a year. Stock compensation ($11.5M in nine months, about $15.3M a year, split between research and G&A) is counted as expensed; without it the figure is about $77M and the value after costs $5.22 a share instead of $4.34. With TX2100's $20M left out (if it were stopped), the value after costs would be $5.52. Not in this figure: the $270M of TX45 development the model charges to the line, and selling cost after launch, which the tracker leaves to the margin. Cross-check: $92M a year plus the line's $270M spread over the 6.1 years to launch (about $44M a year) is about $136M a year, against operating expense of about $100M a year at the 2026 rate ($75.0M in nine months, of which TX45 $24.3M) and operating cash use of about $73M a year (after about $8M a year of interest income). The gap of about $36M a year is the Phase 3, which is larger than APEX, the TX2100 Phase 2 and the pre-launch cost; if APEX fails the company would spend far less, which the tracker's convention does not model.",
+  "untilYear": 2035.0,
+  "untilBasis": "TX45 is modelled to launch at the start of 2033 (2033.0); the tracker charges corporate cost for two years after a first launch, until sales cover it, so to the start of 2035 (2035.0). On the engine's ramp, modelled TX45 sales before risk weighting are about $14M in 2033, $109M in 2034 and $263M in 2035, reaching $700M from 2039, so two years is short of the point where sales would cover this cost; I keep the tracker's rule. The company's guidance, cash into the first quarter of 2029, covers the Phase 2 readouts but not a Phase 3 or a launch.",
+  "raiseUSDm": 670,
+  "raiseBasis": "From the 30 Sep 2026 balance-sheet date to the start of 2035 is 8.25 years. Cash then: $234.7M (cashNote); the about $15.9M used since is inside this schedule. Cash need on these inputs, without stock compensation, which uses no cash: the spending at about $77M a year ($92M less $15M), $635.3M over the period, and TX45 development of $270M in full (not risk-weighted, because the plan assumes the programme goes ahead), spread evenly to the launch at about $44.7M a year; capital spending is negligible ($0.1M in nine months). Year by year: cash is about $213.6M at the end of 2026 and $91.9M at the end of 2027, and runs out about October 2028 (the company guides into the first quarter of 2029 at today's pace, without a Phase 3); the shortfall is about $151.5M at the end of 2029, $394.9M at the end of 2031, $593.6M at the end of 2033 and $670.6M at the start of 2035. In all $635.3M of spending and $270M of development, $905.3M, against $234.7M: a shortfall of $670.6M, entered as $670M. Inflows: none contracted (no partner, no licence income; the $63.9M left on the at-the-market programme is a way to raise, not money in hand). Interest income is not counted, by convention. New shares: the tracker counts them at the model value of $9.78 a share, because that is below the $22.05 price: about 68.5M new shares, 325% of today's diluted count (at the share price it would be about 30.4M). Before any raise the spending is worth more than the equity: ($206M - $488M) / 21.04M = -$13.39 a share, so the value after costs of $4.34 rests on counting the new shares at the model value; with the development left out of the schedule (a $400M raise) it would be $1.91, and with a $630M raise $4.08. A partner paying for the Phase 3 or for sales outside the US would cut the raise; none is in view.",
+  "_checkNote": "Both checkers and the reviewer kept $92M a year; the end moved to 2035.0 with the launch and the raise to $670M."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "tx45-ph-hfpef",
+  "drug": "TX45",
+  "indication": "Pulmonary hypertension due to heart failure with preserved ejection fraction (combined pre- and post-capillary form)",
+  "evidence": "Open-label Phase 1b: one intravenous dose in 19 PH-HFpEF patients cut lung-vessel resistance by 32.0% (95% CI -35.9% to -28.1%) in the 9 with the combined form and wedge pressure by 19.0%, and raised cardiac output by 18.5%, over 8 hours, with no serious or severe side effects. In 14 patients with reduced ejection fraction the fall in resistance (-19.7%) had an interval crossing zero. The 191-patient placebo-controlled APEX has not reported.",
+  "vsStandard": "Nothing is approved for this use. The bar is sotatercept's CADENCE: -1.02 Wood units against placebo at 24 weeks (p=0.004) from a baseline of 5.2, walk distance +20.3 m and a clinical-worsening hazard ratio of 0.18 (secondary measures, not formally tested); TX45's Phase 1b is a single-dose percentage change without placebo and cannot be set against it. AstraZeneca's AZD3427, the same kind of drug, failed on the same resistance endpoint (Re-PHIRE results posted 27 Oct 2026: ratios against placebo of 0.948, 1.156 and 0.900, none significant).",
+  "mechanism": "Not validated in this disease. Relaxin widens vessels and raises cardiac output, but serelaxin failed in acute heart failure, volenrelaxin raised NT-proBNP and hospitalisations in HFpEF, and AZD3427 was dropped for weak efficacy in Group 2 PH: its Re-PHIRE results, posted 27 Oct 2026, show no significant fall in resistance at any dose in 260 patients not chosen for the combined form, although kidney markers moved in the drug's favour, so it was active. Tectonic argues for long exposure under the skin and patients chosen for the combined form; this research found no company statement on why AZD3427 failed.",
+  "path": "If APEX is positive: an end-of-Phase-2 meeting (no date), then a placebo-controlled Phase 3 with an extension; the company believes a functional endpoint such as walk distance could support approval without an outcomes trial, based on precedent and a pre-IND consultation. No designation and no agreed design. On my estimate: an FDA meeting about the third quarter of 2027, first patient in the first half of 2028, about 400 patients in the pivotal trial, data in 2031, a filing late in 2031 and approval about the end of 2032.",
+  "risk": "The class has failed twice in heart failure, and a positive APEX would still be a pressure result: no drug has succeeded in this group (the one walk-distance Phase 3, LEVEL, missed; macitentan and riociguat failed in Phase 2 on other measures; tadalafil's events Phase 3 stopped early), and sotatercept is ahead.",
+  "provesIt": {
+   "event": "APEX topline by the end of January 2027 (a significant fall in resistance near or above 1.02 Wood units with no congestion signal)",
+   "date": "2027-01-15"
+  },
+  "_checkNote": "Kept by the odds checker and the reviewer."
+ }
+}

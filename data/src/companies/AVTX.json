@@ -1,0 +1,713 @@
+{
+ "ticker": "AVTX",
+ "name": "Avalo Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Wayne, Pennsylvania",
+ "website": "https://www.avalotx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. The EDGAR filing list read on 18 Dec 2026 shows Schedule 13G holders only (the largest: Commodore Capital 9.9%, TCG Crossover 7.9%, Farallon 7.4%); Trails Edge Capital reported a 5.2% stake bought on 22 Oct 2026, the day of the 39% fall, and several specialist funds cut their holdings around then. Two officer changes were filed in 2026 (8-Ks of 27 Mar and 23 Jun, item 5.02), and a chief development officer was appointed on 7 Dec 2026 (company release). Avalo was named Cerecor until August 2021. Rights to abdakibart revert to Eli Lilly if Avalo ends the licence. The older programmes (quisovalimab, AVTX-006, AVTX-008, AVTX-913) are not being developed and the company is exploring strategic alternatives for them.",
+ "profile": "clinical_stage",
+ "oneLiner": "Avalo develops abdakibart (AVTX-009), an antibody against interleukin-1 beta, for hidradenitis suppurativa: its 253-patient placebo-controlled Phase 2 met its main goal at both doses in May 2026, and a Phase 3 programme is guided to start in the first half of 2027.",
+ "whyOnList": "Researched on request on 18 Dec 2026, from a list of nine small companies the tracker's owner gave that day; the first-pass screen held only a rough row. At $7.74 the shares are worth $491M with the preferred stock counted as converted ($448M on the 57.8M common shares alone, $15M below the cash), against $462.8M of cash at 30 Sep 2026 and no debt, so the market pays about $28M for abdakibart and for the spending ahead. The model values abdakibart at -$120M (its $375M of remaining development, weighted at the engine's 77%, outweighs a 32% chance of $375M of peak sales from the start of 2031) and the shares at $5.41 (-30% against the price), or $2.52 after overhead and the raise a launch needs. The price equals the model value at about $0.9B of peak sales and the value after costs at about $1.96B. The shares fell 39% on 22 Oct 2026, the day AbbVie's IL-1 alpha/beta antibody lutikizumab showed only an 8-point gain over placebo in its Phase 3 in the same disease.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Dermatology"
+ ],
+ "market": {
+  "price": 7.74,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 447.6,
+  "sharesBasicM": 57.823,
+  "sharesDilutedM": 63.457,
+  "sharesNote": "Basic: 57,823,083 common shares on the cover of the Q3 10-Q (2 Nov 2026) = 53,923,083 at 30 Sep 2026 + 2,500,000 from Series C-1 conversions + 1,400,000 from pre-funded warrant exercises after the quarter; no later count and no at-the-market sales after 5 Nov 2026 were found. $7.74 x 57.823M = $447.6M. Diluted, the count the model uses: 57,823,083 + Series C preferred 3,359,379 as converted + Series C-1 preferred about 1,794,675 as converted (4,294,675 issued less about 2,500,000 converted; my arithmetic) + 183,869 restricted stock units + 295,500 performance units (60% of target, certified on the LOTUS result; vest August 2028) = 63,456,506; $7.74 x 63.457M = $491.2M. The preferred stock has no exercise price and no liquidation preference, shares in value as converted, and is limited only by a 4.99% (C) or 9.99% (C-1) ownership cap, so it is counted in full. Options: 5,370,475 at a weighted average exercise price of $15.20 (30 Sep 2026) are left out by the treasury-stock method at $7.74; some are below $7.74 (exercises in 2026 averaged $9.32), but the 10-Q gives no split by price, so the count understates dilution slightly. With every option counted as a share the count would be 68,826,981. Warrants: 148 at $7,488.00 (out of the money); the 2024 warrants were all exercised in Q4 2024 and the pre-funded warrants after 30 Sep 2026. At the mean analyst target of $34.70 the options add about 3.02M net shares (81.6M of exercise proceeds buy back about 2.35M of the 5.37M): about 66.47M. Before the preferred is converted and the units vest the count is the basic 57.82M. Inducement grants announced on 20 Nov and 8 Dec 2026 (about 435,200 options at $6.70 to $8.11 and 10,624 units) would add about 26,000 shares by the treasury-stock method; they are not added (under a cent a share).",
+  "cashUSDm": 462.8,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported at 30 Sep 2026: cash and equivalents $65.0M + short-term investments $328.0M + long-term investments $69.8M (US Treasuries and money market funds) = $462.8M (Q3 10-Q), the figure the model uses. Restricted cash ($0.4M) left out. Nothing is taken off for the about $14M of cash used from 1 Oct to 18 Dec 2026 (at the nine-month average operating cash outflow of $16.4M a quarter), as in the tracker's other records. The pre-funded warrant exercises after 30 Sep brought in about $1,400. No financing has closed since the balance sheet. The $10.0M Lilly milestone accrued at 30 Sep and payable at the first Phase 3 dose is charged in abdakibart's remaining development cost, not here.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, convertible debt or credit line (Q3 10-Q). Left out of debt: the $10.0M Lilly Phase 3 dosing milestone (accrued but not yet due; charged in the drug's remaining cost); the $18.3M derivative liability for AVTX-007 and AVTX-501 rights sold to ES Therapeutics in 2022, which the filing says will not affect Avalo's future cash flows; the $2.0M royalty obligation, payable only from sales of AVTX-006, which is not in development; the headquarters lease ($0.15M, to February 2027); and a $0.5M deferred tax liability.",
+  "quarterlyOpexUSDm": 23.4,
+  "runwayGuidance": "Cash, equivalents and investments are expected to fund operations into 2029 and through the expected Phase 3 HS topline (8-K of 1 Dec 2026; into 2029 since the Q1 release of 13 May 2026, after the May offering; into 2028 in the FY2025 release of 23 Mar 2026). No spending guidance in dollars; the 10-Q says research and G&A costs will rise as abdakibart enters a registrational Phase 3. Operating cash use was $49.2M in the first nine months of 2026 (Q1 $17.7M, Q2 $20.0M, Q3 $11.5M, after $4.2M of interest income in Q3) and $51.5M in 2025. A Jefferies at-the-market programme of up to $200M has been open since 5 Nov 2026, with no sales reported.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 34.7,
+  "analystRatingSummary": "14 analysts (S&P Global data on stockanalysis.com, updated 15 Dec 2026; secondary source): 10 Strong Buy, 2 Buy, 2 Hold; mean target $34.70, median $34, range $12 to $60. The mean probably still holds targets set before 22 Oct 2026: recent named targets are Bank of America $21 (from $24, 15 Dec), Piper Sandler $60 (8 Dec), Wedbush $20 (3 Dec; $34 before the fall), Leerink $38 (2 Dec) and BTIG $12 (2 Dec; $58 before the fall, then $10). After 22 Oct Guggenheim moved to Neutral and withdrew its target, saying abdakibart looks more like a partner to other drugs, and H.C. Wainwright moved to Neutral (Tickeron and a trading-news site (timothysykes.com), both secondary; the firms' own notes were not seen)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax: gross net operating losses of about $255.0M that do not expire plus $3.4M that do, and $7.7M of research credits (2025 10-K), under a full valuation allowance and possibly limited by Section 382; the tracker taxes every drug's profit at 21% and does not value tax losses, so they are unvalued upside. Not valued, because none can be dated or weighted: milestones Avalo could receive on old out-licences (AVTX-301 to Alto Neuroscience, up to $18.6M; AVTX-406 to ES Therapeutics, up to $26.0M; the 800 series sold to AUG Therapeutics, 20% of any priority review voucher sale or $15.0M per compound up to $45.0M), and any sale of the shelved programmes (quisovalimab, AVTX-006, AVTX-008, AVTX-913), on which Avalo itself owes milestones and royalties to Kyowa Kirin, CHOP and Astellas if they ever move. Interest on the cash ($4.2M in Q3 2026) is not counted either. Goodwill of $10.5M, which the 10-Q says may be impaired in Q4 2026, has no cash value. No royalty interests, listed stakes or vouchers held.",
+ "thesis": {
+  "bull": [
+   "A randomized, placebo-controlled Phase 2 in 253 patients met its primary endpoint at both doses: HiSCR75 at week 16 of 42.2% and 42.9% against 25.6% (p=0.018 and p=0.015), with HiSCR50 of 59.0% and 64.3% against 40.7% and gains on IHS4, draining tunnels and flares.",
+   "The 17-point gain over placebo is level with the approved Bimzelx (15 and 20 points) and with sonelokimab's first Phase 3 (17), and it came against a placebo rate (25.6%) higher than in VELA-1 and the Bimzelx trials, though VELA-2 (24.9%, which missed) and lutikizumab's Phase 3 (23.4%) had placebo rates about as high; it is about twice what lutikizumab showed in Phase 3.",
+   "Safety was clean: no drug-related serious adverse event, no serious or opportunistic infection, no neutropenia, and none of the fungal infections of IL-17 drugs or the boxed warning of the JAK pills; dosing every four weeks is the stated edge, but it is an edge only over weekly Humira and the first 16 weeks of Bimzelx: both IL-17 drugs are given every four weeks in maintenance.",
+   "$462.8M of cash at 30 Sep 2026 and no debt, guided to last into 2029 and through the Phase 3 topline, so no raise should be needed before the decisive result.",
+   "The market pays only about $28M above the $462.8M of cash; a second use in CPPD, a crystal arthritis with no approved drug, starts Phase 2 in the first half of 2027, and a longer-acting follow-on, AVTX-010, is due to enter the clinic."
+  ],
+  "bear": [
+   "AbbVie's lutikizumab, against IL-1 alpha and beta and the only other IL-1 drug to reach Phase 3 in the disease, gave only 8 points over placebo in a 1,400-patient Phase 3 on 22 Oct 2026; Janssen's bermekimab, an antibody against IL-1 alpha alone, was stopped in its Phase 2 when the first interim analysis met the futility rule; and in the same disease sonelokimab's gain fell from 17 points in its first Phase 3 to 9 in its second, which missed. Phase 2 gains in HS have shrunk in larger trials.",
+   "In LOTUS the highest response level (HiSCR90), skin pain and the abscess count did not separate from placebo, and the results are not yet in a peer-reviewed paper.",
+   "It would arrive about the start of 2031 as about the seventh advanced therapy in HS, after adalimumab biosimilars, Cosentyx, Bimzelx, sonelokimab, an oral JAK1 inhibitor and lutikizumab, with efficacy level with the IL-17 drugs and no head-to-head data.",
+   "The US patent on the molecule expired in February 2026; protection rests on 12 years of biologic exclusivity from approval and on patent applications not yet granted.",
+   "Lilly is owed up to $70M of development milestones, up to $650M of sales milestones and royalties of 5% to 15%, and Leap up to $70M of sales milestones.",
+   "Most of the cash will be spent on the Phase 3: the model charges $375M of development and $70M a year of other costs, so trading near cash is not by itself a margin of safety."
+  ],
+  "keyDebate": "Does abdakibart's 17-point Phase 2 gain hold in two Phase 3 trials, when the only other IL-1 drug to reach Phase 3 in the disease, lutikizumab, gave 8 points there and bermekimab, against IL-1 alpha alone, was stopped for futility in Phase 2, and if it does, can a seventh entrant with IL-17-like efficacy and monthly dosing win more than a small share? The model takes a 32% chance of approval and $375M of peak sales; the share price needs about $0.9B on the model, or about $1.96B once the spending and the raise are counted."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "FDA feedback on the proposed Phase 3 development plan for abdakibart in HS (end-of-Phase 2 discussions; guided in the Q3 release of 5 Nov 2026; nothing published by 18 Dec 2026)",
+   "assetId": "abdakibart-hidradenitis-suppurativa",
+   "type": "Regulatory",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "The FDA accepts HiSCR75 at week 16 as the primary endpoint and two trials of a size the cash covers, without asking for a larger safety database or a third trial, and the company keeps the first-half 2027 start and its runway guidance.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000056/ex-9913q2026earningsrelease.htm"
+  },
+  {
+   "date": "2027-03-20",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late March 2027 (estimated from the 23 Mar 2026 date of last year's results)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the 10-K: Phase 3 design, size and timing, cash at year end, and any goodwill impairment",
+   "assetId": "abdakibart-hidradenitis-suppurativa",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "A Phase 3 design that fits the guided runway, a topline date given, and spending in line with about $150M a year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000010/ex-991fy2025earningsrelease.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (Incyte guidance)",
+   "certainty": "guided",
+   "event": "Rival: possible US approval and launch of Incyte's oral JAK1 inhibitor povorcitinib in HS (authorised in the EU as Povofortay on 12 Nov 2026, after a CHMP opinion of 17 Sep 2026, for adults after an inadequate response to, or unable to take, anti-TNF therapy)",
+   "assetId": "abdakibart-hidradenitis-suppurativa",
+   "type": "Competitor",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For Avalo, a label limited to patients whom anti-TNF drugs have failed, with JAK class warnings, leaving first-line biologic use to injected drugs.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (guided)",
+   "certainty": "guided",
+   "event": "First patient dosed in the registrational Phase 3 programme of abdakibart in HS; the $10.0M Lilly development milestone falls due",
+   "assetId": "abdakibart-hidradenitis-suppurativa",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Both Phase 3 trials registered and dosing by mid-2027, with enrolment targets and a topline date given.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000056/ex-9913q2026earningsrelease.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (guided)",
+   "certainty": "guided",
+   "event": "CAMELLIA, a 75-patient placebo-controlled Phase 2 of abdakibart in chronic CPPD disease (calcium pyrophosphate crystal arthritis), starts; primary endpoint safety, 24 weeks of treatment (not a modelled line)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Registered and enrolling in the first half of 2027 at a cost that leaves the runway guidance unchanged.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000059/ex-991cppdrelease.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (guided)",
+   "certainty": "guided",
+   "event": "IND for AVTX-010, a longer-acting, Fc-engineered anti-IL-1 beta antibody (preclinical; not a modelled line)",
+   "assetId": "",
+   "type": "Regulatory",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "IND cleared with a first-in-human study starting in 2027 and data on how long the antibody lasts.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000042/ex-991010.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (AbbVie, per trade press)",
+   "certainty": "estimated",
+   "event": "Rival: AbbVie's 36-week extension data from INTREPID for lutikizumab in HS",
+   "assetId": "abdakibart-hidradenitis-suppurativa",
+   "type": "Competitor",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For Avalo, response with IL-1 blockade deepening over time, which would support the mechanism without lutikizumab pulling clearly ahead.",
+   "sourceUrl": "https://www.healio.com/news/dermatology/20261026/lutikizumab-achieves-rigorous-bar-for-hidradenitis-suppurativa-response-topline-data"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "Mid-2027 (registry primary completion May and June 2027)",
+   "certainty": "estimated",
+   "event": "Rival: Phase 3 results of Novartis's oral BTK inhibitor remibrutinib in HS (RECHARGE-1 and RECHARGE-2)",
+   "assetId": "abdakibart-hidradenitis-suppurativa",
+   "type": "Competitor",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "For Avalo, a modest effect that keeps the oral option behind the injected drugs.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06799000"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "30 Sep 2027 (FDA goal date)",
+   "certainty": "fixed",
+   "event": "Rival: FDA decision on MoonLake's sonelokimab in HS",
+   "assetId": "abdakibart-hidradenitis-suppurativa",
+   "type": "Competitor",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For Avalo, nothing decisive either way: the model already assumes sonelokimab is on the market before abdakibart.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea0315472-8k_moonlake.htm"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (AbbVie plan, per trade press)",
+   "certainty": "estimated",
+   "event": "Rival: AbbVie files lutikizumab for HS",
+   "assetId": "abdakibart-hidradenitis-suppurativa",
+   "type": "Competitor",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "For Avalo, a filing aimed mainly at combinations, leaving room for a single IL-1 beta drug dosed monthly.",
+   "sourceUrl": "https://www.statnews.com/2026/10/22/abbvie-lutikizumab-hidradenitis-suppurativa-drug-phase-3-results/"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "2027 to mid-2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Share sales under the $200M at-the-market programme opened on 5 Nov 2026 (none reported so far)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "No sales before the Phase 3 is fully enrolled, or sales only at prices above today's.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1534120/000110465926123079/tm2628583d1_8k.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "abdakibart-hidradenitis-suppurativa",
+   "drug": "abdakibart",
+   "brand": "none yet",
+   "codes": "AVTX-009 (earlier FL-101 at Flame Biosciences)",
+   "indication": "Moderate to severe hidradenitis suppurativa in adults",
+   "modality": "antibody",
+   "target": "IL-1 beta",
+   "mechanism": "Humanized IgG4 monoclonal antibody that binds interleukin-1 beta selectively (binding constant below 3 pM) and blocks its signal, one of the inflammatory messengers that drive the painful nodules, abscesses and draining tunnels of the disease. It leaves interleukin-1 alpha alone, unlike AbbVie's lutikizumab, which blocks both. Injected under the skin; bioavailability 73% and half-life 19 days; the regimen proposed for Phase 3 is a loading dose and then one injection every four weeks.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 complete: LOTUS (NCT06603077, 253 patients, 89 sites in 13 countries) reported topline on 5 May 2026 and full results at the EADV congress on 30 Sep and 1 Oct 2026; the registry lists it as completed (primary completion 23 Feb 2026) with no results posted. The company plans a registrational Phase 3 programme in HS to start in the first half of 2027, after FDA feedback on its plan that it expected by the end of 2026; that feedback had not been published by 18 Dec 2026. No Phase 3 trial is on ClinicalTrials.gov yet. A secondary summary of a September 2026 investor conference says two Phase 3 trials are planned, with LOTUS possibly usable as a pivotal trial if needed (unconfirmed); the company has published no size, doses, endpoint or duration. The planned start has not happened, so the stage is taken as it stands today.",
+   "designations": "None found: the 10-K, the Q3 10-Q, the LOTUS releases and the November 2026 deck name no orphan, fast track or breakthrough designation. The US IND has been active since July 2024.",
+   "rights": "Worldwide exclusive licence from Eli Lilly, effective 27 Mar 2024 through the AlmataBio merger; Avalo develops and sells and may end the licence on 120 days' notice, after which the rights return to Lilly. Owed to Lilly: up to $70.0M of development and regulatory milestones, of which $10.0M falls due at the first Phase 3 dose (accrued at 30 Sep 2026, unpaid; the split of the other $60.0M is not disclosed), up to $650.0M of sales milestones, and tiered royalties whose low and high ends fall between 5% and 15% of net sales, until the latest of ten years from first sale, the expiry of the last licensed patent and the end of data exclusivity in each country. Owed to Leap Therapeutics: up to $70.0M of sales milestones. Nothing has been paid to Lilly or Leap so far. The $15.0M Phase 3 milestone owed to former AlmataBio holders was settled in Q2 2026 for $2.25M plus $5.125M (half in cash, half in 128,189 shares); nothing more is owed to them. No partner or out-licence in any territory. Supply comes from a single contract manufacturer the company does not name.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Avalo would sell the drug itself; it has no partner and no stated plan outside the US. US sales, about 85% of the total, at about 50%: a first launch by a small company into a crowded dermatology market with seven or more advanced therapies, on peak sales of about $375M, carries a heavier selling cost per dollar than the 55% the tracker uses for Celldex's larger immunology launch. Sales outside the US, about 15%, at about 30% through distributors or a partner. 0.85 x 50 + 0.15 x 30 = about 47. Less the Lilly royalty: the tiers lie between 5% and 15% and are not disclosed; at about $375M of sales I assume about 6% on average (my assumption) = 41. Less about 1 point for the Lilly and Leap sales milestones, whose thresholds are not disclosed and of which I expect only the lowest to be reached at this level of sales = 40. MoonLake's sonelokimab carries 42% in the tracker with a low-to-mid-teens royalty; this line has a smaller royalty but a much smaller drug to carry a sales force. The $70.0M of development and regulatory milestones are in the remaining cost, not the margin.",
+   "peakSalesUSDm": 375,
+   "peakSalesBasis": "My estimate, worldwide, in the peak year if approved; no published peak-sales estimate or sales consensus was found. US patients: peer-reviewed counts are 0.10% of more than 48 million US health records (JAMA Dermatol 2017) and 0.14% of commercial plus Medicare Supplemental and 0.31% of Medicaid claims in 2017 (Dermatol Ther 2023); Avalo's 10-K counts about 3.4 million US patients and about 1.0 million diagnosed and treated in 2024 (company claim, which probably includes undiagnosed disease). I take about 550,000 diagnosed US adults by the mid-2030s (about 0.16% of the population, between the two). Moderate to severe share, the expected label: not found in the sources read; I assume 40% = about 220,000. Treated with an advanced therapy: only 8.4% of commercial and 5.8% of Medicaid HS patients received any biologic in 2018 (Dermatol Ther 2023, a UCB-funded study), before secukinumab and bimekizumab were approved in HS and while one drug was; with five or more drugs by the mid-2030s I assume 45% of moderate-to-severe patients, counted in patient-years to allow for stops and gaps (86% of LOTUS patients completed 16 weeks of treatment) = about 100,000 US patient-years. Abdakibart's share: about 6.4% = about 6,400 patient-years. It would be about the seventh advanced therapy in HS (after adalimumab and its biosimilars, secukinumab, bimekizumab, sonelokimab with an FDA goal date of 30 Sep 2027, oral povorcitinib with a possible US approval in Q1 2027 and lutikizumab with filings due in 2H 2027, and before or beside remibrutinib and upadacitinib), its Phase 2 effect is level with the IL-17 drugs and not better, and its advantages are dosing every four weeks (an edge only over weekly Humira and the first 16 weeks of Bimzelx; both IL-17 drugs are given every four weeks in maintenance, per their labels) and a clean safety record so far. Net price: Medicare Part D gross spending per beneficiary in 2024 was $57,743 for the Bimzelx autoinjector, $57,596 for Cosentyx Sensoready and $67,882 for the Humira pen (CMS, before rebates), but these are averages over all uses and part years, not a yearly cost. At HS doses, on the CMS 2024 spending per unit, a year costs about $92,000 gross for Cosentyx 300 mg every four weeks, about $189,000 for Bimzelx 320 mg every four weeks and about $184,000 for Humira 40 mg weekly; no net price was found. I take about $50,000 net (my assumption, the figure the tracker's SPY072 line uses). US: 6,400 x $50,000 = $320M, in a US advanced-therapy market of about $5B (100,000 patient-years at $50,000). Outside the US: no partner or plan; I add about $55M (about 15% of the total) at lower prices as a small, labelled share. Total about $375M. Cross-checks: Bimzelx took about EUR 504M from HS in H1 2026 (33% of EUR 1,528M; UCB, 30 Jul 2026), about EUR 1.0B a year, as the third biologic approved in the disease (after Humira and Cosentyx); Avalo's claim of a global HS market above $10B by 2035 would give abdakibart under 4% at my figure. The tracker's other HS lines: sonelokimab $1.2B (MoonLake, filed, an IL-17A/F drug arriving about three years earlier), ORKA-002 $400M and SPY072 $450M (Oruka and Spyre, Phase 2 without HS data yet). The first-pass screen used $1.2B. Range: about $190M (about a 3% share, or a role mainly as a partner to other drugs, as one broker put it after 22 Oct 2026) to $750M (about a 13% share, if monthly dosing and clean safety win first-line use). A higher-price reading, about $75,000 net at a 6% share, gives about $550M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.0,
+   "yearsToPeak": 6,
+   "loeYear": 2043.0,
+   "loeBasis": "Launch: Phase 3 start guided for the first half of 2027 (company); enrolment of two trials of about 500 to 600 patients each (LOTUS took 17 months for 253 patients; AbbVie's INTREPID took 28 months from start to topline, per the registry) and a 16-week primary endpoint put topline about the first half of 2029, which fits the company's statement that its cash lasts into 2029 and through the Phase 3 topline (my inference; no date guided); a filing waits for the 52-week data, so a BLA about the turn of 2030 and a standard review of about 12 months give approval and launch about the start of 2031 (2031.0). None of this has been agreed with the FDA in public. Exclusivity: the US composition-of-matter patent expired in February 2026 (10-K). The pending applications on treating HS and on the formulation would expire in 2045 if granted; I do not rely on them. Twelve years of US reference-product exclusivity from an approval about the start of 2031 end about the start of 2043 (2043.0), and sales fall from then; because the molecule patent has already expired, a biosimilar can be developed now and filed after the fourth year. In the EU the 10-K gives 9 to 11 years in one passage and ten in another; sales outside the US are small in the model. Medicare can negotiate a biologic's price from about the thirteenth year after licensure, about 2044, after exclusivity has ended, so it does not shorten the period.",
+   "remainingDevCostUSDm": 375,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 37,
+   "posApprovalPct": 32,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate: the tracker's daily rules give about 25% from Phase 2 and about 60% from Phase 3, and after a positive Phase 2 raise the odds about halfway: 25 + (60 - 25) / 2 = 42.5. For: LOTUS was randomized, double-blind and placebo-controlled (253 patients) and met its primary endpoint at both doses (HiSCR75 at week 16 of 42.2% and 42.9% against 25.6%, p=0.018 and p=0.015, about 17 points), with consistent gains on HiSCR50, IHS4, draining tunnels and flares, and no drug-related serious adverse event, serious or opportunistic infection, neutropenia or malignancy; the company counts about 500 people dosed in Lilly's and Flame's earlier Phase 1 and Phase 2 trials. Against, each of which the rules count down: AbbVie's lutikizumab, against IL-1 alpha and beta and the only other IL-1 drug to reach Phase 3 in HS, gave only 8 points over placebo on the same measure in its Phase 3 INTREPID (31.4% against 23.4% in about 1,400 patients; the percentages come from trade press quoting AbbVie), after a Phase 2 HiSCR50 of 59.5% against 35.0% in patients whom anti-TNF drugs had failed, although INTREPID met its primary endpoint and most ranked secondary endpoints, pain and flares among them (AbbVie, 30 Oct 2026); in the same disease sonelokimab went from 17 points in VELA-1 to 9 points in VELA-2 and missed its primary endpoint; in LOTUS the highest response level (HiSCR90), skin pain and the abscess count did not separate from placebo; 253 patients is small for the size of effect claimed; the Phase 3 design and the FDA's feedback are not public; and Avalo has never run a Phase 3 or filed a BLA. I take about 10 points off: 32%. Janssen's bermekimab, an antibody against IL-1 alpha alone, was stopped in its Phase 2 LYRA (NCT04988308, 151 patients) when the first interim analysis met the futility rule (registry); it does not block IL-1 beta, so it is not counted down here. Next catalyst: the Phase 3 topline, with both trials positive, at 37%, and about 87% from there to approval (32 / 37). The FDA feedback due by the end of 2026 and the Phase 3 start are not decisive events and do not change the odds. Peers in the tracker: Kymera's KT-621 in atopic dermatitis carries 38% after a positive Phase 2 in a disease where its pathway has an approved drug; Oruka's ORKA-002 (17%) and Spyre's SPY072 (18%) in HS carry Phase 2 odds without HS data of their own. Abdakibart sits below KT-621 because no IL-1 drug is approved in HS and the one Phase 3 of the pathway shrank, and well above the two HS lines that have no data.",
+   "keyTrial": "LOTUS (NCT06603077): Phase 2, randomized 1:1:1, double-blind, placebo-controlled, 253 adults with moderate to severe HS (at least five abscesses and nodules, lesions in at least two areas, at least one Hurley stage II or III area; biologic-naive or experienced, about 31% to 42% per arm having had a biologic for HS). Arms: 300 mg loading then 150 mg every two weeks (83 patients), 600 mg loading then 300 mg every four weeks (84) and placebo every two weeks (86), for 16 weeks, last dose week 14, follow-up to week 20. Primary endpoint HiSCR75 at week 16; non-responder imputation for rescue, stopping for adverse events or lack of efficacy, and missing data; closed testing at two-sided alpha 0.05. Phase 3: not yet designed in public (two trials planned per a secondary summary).",
+   "efficacy": "Week 16 (placebo, 150 mg every 2 weeks, 300 mg every 4 weeks): HiSCR75 25.6%, 42.2% (p=0.018), 42.9% (p=0.015); pooled 42.5% (p=0.004). HiSCR50 40.7%, 59.0% (p=0.013), 64.3% (p=0.001). HiSCR90 14.0%, 22.9% (p=0.116), 23.8% (p=0.100), not significant. Skin-pain NRS30 23.9%, 27.0% (p=0.586), 37.3% (p=0.076), not significant. Flares 37.2%, 24.1% (p=0.058), 21.4% (p=0.021). IHS4 change -8.2, -14.5 (p=0.012), -15.9 (p=0.002). Draining tunnels -0.6, -1.8, -1.8 (p=0.006 and 0.008). Abscess count: no significant difference at any visit (-0.9 against -1.2 and -1.2). Secondary p-values are nominal. HiSCR75 by prior biologic (no p-values): naive 26.7%, 48.0%, 41.2%; experienced 23.1%, 33.3%, 45.5%. The pooled HiSCR50 is a post hoc analysis. The placebo HiSCR75 of 25.6% is higher than in VELA-1 (17.5%) or the Bimzelx trials (16% to 18%), so against those trials the 17-point gain is not inflated by a low placebo rate; VELA-2 (24.9%, which missed) and INTREPID (23.4%) had placebo rates about as high.",
+   "safety": "Safety population 86, 83 and 83 (placebo, 150 mg, 300 mg): any adverse event 53.5%, 51.8%, 55.4%; serious adverse events 2.3%, 2.4%, 1.2% (HS flares, one major depressive disorder, one non-cardiac chest pain), none judged related; no deaths. Headache 8.1%, 8.4%, 13.3%; nausea 2.3%, 2.4%, 7.2%; injection-site reactions 4.7%, 3.6%, 6.0%. None in any arm: serious or opportunistic infections, tuberculosis, neutropenia, leukopenia, hypersensitivity, major cardiovascular events or malignancy. Stopped for adverse events: 1 to 2 per arm (the poster text and the safety table differ by one). Anti-drug antibodies not reported.",
+   "evidenceGaps": "No Phase 3 design, size, endpoint, cost or timeline published; the FDA's end-of-Phase 2 feedback not disclosed. No peer-reviewed LOTUS paper (results exist as a release, an EADV poster and oral, and company slides). Not reported: confidence intervals of the differences from placebo, quality of life (DLQI), anti-drug antibodies, results beyond week 16. The Hurley III share per arm differs between the poster and the oral presentation. No head-to-head data against any approved drug. Whether AVTX-010 falls under the Lilly licence is not stated.",
+   "nextCatalyst": "FDA feedback on the Phase 3 plan (expected by the end of 2026; outcome not yet published), Phase 3 start in the first half of 2027 (which triggers the $10.0M Lilly milestone), Phase 3 topline about the first half of 2029 (my inference from the cash guidance; not guided).",
+   "competition": "Approved in HS: Humira (adalimumab, AbbVie; US biosimilars on the market; US Humira sales $372M in Q3 2026, down 39.9%), Cosentyx (secukinumab, Novartis; $1,857M in Q3 2026 across uses, growth driven by HS and spondyloarthritis) and Bimzelx (bimekizumab, UCB; EUR 1,528M in H1 2026, 33% of it in HS; HiSCR75 at week 16 33% and 36% against 18% and 16% in its label). Coming: sonelokimab (MoonLake, IL-17A/F nanobody; VELA-1 +17 points, VELA-2 +9 points and missed; FDA goal date 30 Sep 2027); povorcitinib (Incyte, oral JAK1; authorised in the EU as Povofortay on 12 Nov 2026 for adults after anti-TNF therapy, possible US approval Q1 2027); lutikizumab (AbbVie, IL-1 alpha/beta; INTREPID +8 points, filings 2H 2027, combination studies planned); remibrutinib (Novartis, oral BTK; two Phase 3 trials complete about mid-2027); upadacitinib (AbbVie, oral JAK1; Phase 3 in anti-TNF failures completes Aug 2028); ruxolitinib cream (Incyte) for milder disease; BFB759 (Bluefin, Phase 2/3). Abdakibart's Phase 2 gain of about 17 points on HiSCR75 is level with VELA-1 and the Bimzelx trials, below Bimzelx's second trial (20) and MoonLake's Phase 2 (28 at week 12), and about twice lutikizumab's Phase 3; none of these comparisons is head-to-head.",
+   "categoryName": "Hidradenitis suppurativa",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Humira (adalimumab) and biosimilars, Cosentyx (secukinumab), Bimzelx (bimekizumab), sonelokimab (MoonLake, filed), povorcitinib (Incyte, oral), lutikizumab (AbbVie, IL-1 alpha/beta, Phase 3 done), remibrutinib (Novartis, Phase 3), upadacitinib (AbbVie, Phase 3), ORKA-002 (Oruka), SPY072 (Spyre).",
+   "risks": [
+    "The Phase 3 effect shrinks toward lutikizumab's 8 points and one or both trials miss",
+    "It arrives about the start of 2031 as about the seventh advanced therapy, with efficacy level with the IL-17 drugs and no head-to-head advantage, and payers step patients through cheaper adalimumab biosimilars first",
+    "Twelve years of exclusivity is the only protection: the molecule patent expired in February 2026, so a rival antibody or a biosimilar faces no patent on the molecule",
+    "The Phase 3 costs more than assumed, or the FDA asks for a larger safety database, and the company must raise money before the readout",
+    "A first-time seller with no sales force pays more to launch than the 40% margin allows"
+   ],
+   "sources": [
+    {
+     "name": "Avalo LOTUS Phase 2 topline press release (8-K Exhibit 99.1)",
+     "date": "2026.05.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000028/ex-991lotuspr.htm"
+    },
+    {
+     "name": "EADV 2026 poster P2275: primary results of the placebo-controlled Phase 2 LOTUS trial",
+     "date": "2026.09.30",
+     "url": "https://www.avalotx.com/wp-content/uploads/2026/09/26AVTX002-EADV-2026-LOTUS-POS-D2-23Aug2026.pdf"
+    },
+    {
+     "name": "EADV 2026 late-breaking oral presentation D2T01.4 (abstract LB-269): LOTUS efficacy and safety",
+     "date": "2026.10.01",
+     "url": "https://www.avalotx.com/wp-content/uploads/2026/09/Porter-EADV-LB-ORP-28Sept2026-Clean.pdf"
+    },
+    {
+     "name": "Avalo corporate overview, November 2026 (secondary endpoints, cross-trial charts, Phase 3 regimen)",
+     "date": "2026.11.01",
+     "url": "https://www.avalotx.com/wp-content/uploads/2026/11/Avalo-Corporate-Presentation_November-2026.pdf"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06603077 (LOTUS; read 18 Dec 2026)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06603077"
+    },
+    {
+     "name": "Avalo 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000057/avtx-20260930.htm"
+    },
+    {
+     "name": "Avalo 10-K for 2025 (patents, exclusivity, Lilly and Leap terms, patients)",
+     "date": "2026.03.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000011/avtx-20251231.htm"
+    },
+    {
+     "name": "Avalo Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000056/ex-9913q2026earningsrelease.htm"
+    },
+    {
+     "name": "STAT: AbbVie's lutikizumab Phase 3 results in hidradenitis suppurativa (opening read; paywalled)",
+     "date": "2026.10.22",
+     "url": "https://www.statnews.com/2026/10/22/abbvie-lutikizumab-hidradenitis-suppurativa-drug-phase-3-results/"
+    },
+    {
+     "name": "Healio: lutikizumab INTREPID topline data",
+     "date": "2026.10.26",
+     "url": "https://www.healio.com/news/dermatology/20261026/lutikizumab-achieves-rigorous-bar-for-hidradenitis-suppurativa-response-topline-data"
+    },
+    {
+     "name": "Bimzelx (bimekizumab) US prescribing information, DailyMed (HS table 11)",
+     "date": "2024.11.01",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/26b88358-871f-4c80-9d80-b2fb16477f81.xml"
+    },
+    {
+     "name": "MoonLake 10-Q for the quarter ended 30 Sep 2026 (VELA-1 and VELA-2)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000015/mnlk-20260930.htm"
+    },
+    {
+     "name": "MoonLake 8-K: sonelokimab PDUFA date",
+     "date": "2026.12.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea0315472-8k_moonlake.htm"
+    },
+    {
+     "name": "Incyte Q3 2026 results release (povorcitinib, ruxolitinib cream in HS)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm"
+    },
+    {
+     "name": "UCB half-year 2026 release (Bimzelx sales, share from HS)",
+     "date": "2026.07.30",
+     "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase"
+    },
+    {
+     "name": "Novartis Q3 2026 financial report (Cosentyx sales)",
+     "date": "2026.10.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm"
+    },
+    {
+     "name": "AbbVie Q3 2026 results release (Humira sales; lutikizumab)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm"
+    },
+    {
+     "name": "CMS Medicare Part D spending by drug, 2024 data (Bimzelx, Cosentyx, Humira, Ilaris; read 18 Dec 2026)",
+     "date": "2026.12.18",
+     "url": "https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data?keyword=Bimzelx"
+    },
+    {
+     "name": "Garg et al., HS prevalence in US health records, JAMA Dermatol",
+     "date": "2017.01.01",
+     "url": "https://doi.org/10.1001/jamadermatol.2017.0201"
+    },
+    {
+     "name": "HS prevalence and biologic use in US claims (MarketScan), Dermatol Ther",
+     "date": "2023.01.01",
+     "url": "https://doi.org/10.1007/s13555-022-00872-1"
+    },
+    {
+     "name": "Pooled HS prevalence (16 studies), JAMA Dermatol",
+     "date": "2021.01.01",
+     "url": "https://doi.org/10.1001/jamadermatol.2021.1677"
+    },
+    {
+     "name": "Lutikizumab Phase 2 in HS, JAMA Dermatol",
+     "date": "2026.03.18",
+     "url": "https://doi.org/10.1001/jamadermatol.2026.0155"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05889182 (upadacitinib Step-Up HS), NCT06799000 and NCT06840392 (remibrutinib RECHARGE-1 and 2)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT05889182"
+    },
+    {
+     "name": "Quartr summary of the Stifel immunology forum (secondary source; AI-generated)",
+     "date": "2026.09.24",
+     "url": "https://quartr.com/events/avalo-therapeutics-inc-avtx-stifel-2026-virtual-immunology-and-inflammation-forum_FPFstmDS"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Avalo 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000057/avtx-20260930.htm"
+  },
+  {
+   "name": "Avalo Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000056/ex-9913q2026earningsrelease.htm"
+  },
+  {
+   "name": "Avalo 10-K for 2025",
+   "date": "2026.03.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000011/avtx-20251231.htm"
+  },
+  {
+   "name": "Avalo FY2025 results release (runway into 2028)",
+   "date": "2026.03.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000010/ex-991fy2025earningsrelease.htm"
+  },
+  {
+   "name": "Avalo Q1 2026 results release (runway into 2029)",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000032/ex-9911q2026earningsrelease.htm"
+  },
+  {
+   "name": "Avalo Q2 2026 results release",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000048/ex-9912q2026earningsrelease.htm"
+  },
+  {
+   "name": "Avalo LOTUS Phase 2 topline press release (8-K Exhibit 99.1)",
+   "date": "2026.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000028/ex-991lotuspr.htm"
+  },
+  {
+   "name": "Prospectus supplement (424B5) for the May 2026 offering",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000110465926056481/tm2613419-3_424b5.htm"
+  },
+  {
+   "name": "8-K: AlmataBio Phase 3 milestone buyout",
+   "date": "2026.04.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000026/avtx-20260426.htm"
+  },
+  {
+   "name": "8-K: Series C-1 preferred stock certificate of designation",
+   "date": "2026.06.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000040/avtx-20260611.htm"
+  },
+  {
+   "name": "Avalo AVTX-010 release (8-K Exhibit 99.1)",
+   "date": "2026.06.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000042/ex-991010.htm"
+  },
+  {
+   "name": "8-K: Jefferies at-the-market programme up to $200M; TD Cowen programme ended",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000110465926123079/tm2628583d1_8k.htm"
+  },
+  {
+   "name": "Avalo CPPD Phase 2 (CAMELLIA) release (8-K Exhibit 99.1)",
+   "date": "2026.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000059/ex-991cppdrelease.htm"
+  },
+  {
+   "name": "Avalo CPPD slide deck (8-K Exhibit 99.2)",
+   "date": "2026.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000059/a20261201cppdannouncemen.htm"
+  },
+  {
+   "name": "8-K: inducement plan increased by 2,000,000 shares",
+   "date": "2026.12.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534120/000153412026000061/avtx-20261210.htm"
+  },
+  {
+   "name": "EADV 2026 poster P2275: primary results of the placebo-controlled Phase 2 LOTUS trial",
+   "date": "2026.09.30",
+   "url": "https://www.avalotx.com/wp-content/uploads/2026/09/26AVTX002-EADV-2026-LOTUS-POS-D2-23Aug2026.pdf"
+  },
+  {
+   "name": "EADV 2026 late-breaking oral presentation D2T01.4 (abstract LB-269)",
+   "date": "2026.10.01",
+   "url": "https://www.avalotx.com/wp-content/uploads/2026/09/Porter-EADV-LB-ORP-28Sept2026-Clean.pdf"
+  },
+  {
+   "name": "Avalo corporate overview, November 2026",
+   "date": "2026.11.01",
+   "url": "https://www.avalotx.com/wp-content/uploads/2026/11/Avalo-Corporate-Presentation_November-2026.pdf"
+  },
+  {
+   "name": "Avalo press release list (read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://ir.avalotx.com/news-events-presentations/press-releases"
+  },
+  {
+   "name": "SEC EDGAR filing list and XBRL facts for Avalo, CIK 0001534120 (read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001534120.json"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06603077 (LOTUS; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06603077"
+  },
+  {
+   "name": "STAT: AbbVie's lutikizumab Phase 3 results in hidradenitis suppurativa (opening read; paywalled)",
+   "date": "2026.10.22",
+   "url": "https://www.statnews.com/2026/10/22/abbvie-lutikizumab-hidradenitis-suppurativa-drug-phase-3-results/"
+  },
+  {
+   "name": "Healio: lutikizumab INTREPID topline data",
+   "date": "2026.10.26",
+   "url": "https://www.healio.com/news/dermatology/20261026/lutikizumab-achieves-rigorous-bar-for-hidradenitis-suppurativa-response-topline-data"
+  },
+  {
+   "name": "Tickeron: AVTX after the 22 Oct 2026 fall, broker actions (secondary source)",
+   "date": "2026.12.05",
+   "url": "https://tickeron.com/blogs/avalo-therapeutics-avtx-a-14-rebound-after-a-violent-reset-55632/"
+  },
+  {
+   "name": "News post on AVTX broker actions on a trading-news site (timothysykes.com; secondary source)",
+   "date": "2026.10.24",
+   "url": "https://timothysykes.com/news/avalotherapeuticsinc-avtx-news-2026_10_24/"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.12.15",
+   "url": "https://stockanalysis.com/stocks/avtx/forecast/"
+  },
+  {
+   "name": "Quartr summary of the Q3 2026 call (secondary source; AI-generated)",
+   "date": "2026.11.05",
+   "url": "https://quartr.com/events/avalo-therapeutics-inc-avtx-q3-2026_FPFstHSr"
+  },
+  {
+   "name": "Quartr summary of the Stifel immunology forum (secondary source; AI-generated)",
+   "date": "2026.09.24",
+   "url": "https://quartr.com/events/avalo-therapeutics-inc-avtx-stifel-2026-virtual-immunology-and-inflammation-forum_FPFstmDS"
+  },
+  {
+   "name": "MoonLake 10-Q for the quarter ended 30 Sep 2026 (VELA-1 and VELA-2)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000015/mnlk-20260930.htm"
+  },
+  {
+   "name": "MoonLake 8-K: sonelokimab PDUFA date",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea0315472-8k_moonlake.htm"
+  },
+  {
+   "name": "MoonLake 10-K for 2025",
+   "date": "2026.02.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1821586/000182158626000002/mnlk-20251231.htm"
+  },
+  {
+   "name": "Incyte Q3 2026 results release (povorcitinib, ruxolitinib cream in HS)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-q32026xexx991.htm"
+  },
+  {
+   "name": "UCB half-year 2026 release (Bimzelx sales, share from HS)",
+   "date": "2026.07.30",
+   "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase"
+  },
+  {
+   "name": "Novartis Q3 2026 financial report (Cosentyx sales)",
+   "date": "2026.10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm"
+  },
+  {
+   "name": "AbbVie Q3 2026 results release (Humira sales)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm"
+  },
+  {
+   "name": "Bimzelx (bimekizumab) US prescribing information, DailyMed (HS table 11)",
+   "date": "2024.11.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/26b88358-871f-4c80-9d80-b2fb16477f81.xml"
+  },
+  {
+   "name": "Kimball et al., adalimumab PIONEER I and II, N Engl J Med",
+   "date": "2016.01.01",
+   "url": "https://doi.org/10.1056/NEJMoa1504370"
+  },
+  {
+   "name": "Kimball et al., secukinumab SUNSHINE and SUNRISE, Lancet",
+   "date": "2023.01.01",
+   "url": "https://doi.org/10.1016/S0140-6736(23)00022-3"
+  },
+  {
+   "name": "Kimball et al., bimekizumab BE HEARD I and II, Lancet",
+   "date": "2024.01.01",
+   "url": "https://doi.org/10.1016/S0140-6736(24)00101-6"
+  },
+  {
+   "name": "Povorcitinib STOP-HS1 and STOP-HS2, Nat Med",
+   "date": "2026.01.01",
+   "url": "https://doi.org/10.1038/s41591-026-04534-z"
+  },
+  {
+   "name": "Lutikizumab Phase 2 in HS, JAMA Dermatol",
+   "date": "2026.03.18",
+   "url": "https://doi.org/10.1001/jamadermatol.2026.0155"
+  },
+  {
+   "name": "Upadacitinib Phase 2 in HS, J Am Acad Dermatol",
+   "date": "2025.01.01",
+   "url": "https://doi.org/10.1016/j.jaad.2024.12.046"
+  },
+  {
+   "name": "CMS Medicare Part D spending by drug, 2024 data (read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data?keyword=Bimzelx"
+  },
+  {
+   "name": "Garg et al., HS prevalence in US health records, JAMA Dermatol",
+   "date": "2017.01.01",
+   "url": "https://doi.org/10.1001/jamadermatol.2017.0201"
+  },
+  {
+   "name": "HS prevalence and biologic use in US claims (MarketScan), Dermatol Ther",
+   "date": "2023.01.01",
+   "url": "https://doi.org/10.1007/s13555-022-00872-1"
+  },
+  {
+   "name": "Pooled HS prevalence (16 studies), JAMA Dermatol",
+   "date": "2021.01.01",
+   "url": "https://doi.org/10.1001/jamadermatol.2021.1677"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05889182 (upadacitinib Step-Up HS)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT05889182"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06799000 (remibrutinib RECHARGE-1)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06799000"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06840392 (remibrutinib RECHARGE-2)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06840392"
+  },
+  {
+   "name": "EMA: Povofortay (povorcitinib) EPAR page (EU authorisation 12 Nov 2026; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/povofortay"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04988308 (bermekimab LYRA, stopped for futility; read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT04988308"
+  }
+ ],
+ "researchNotes": "Researched on request on 18 Dec 2026 from three fact files (finances and capital structure; drugs, trials, patents and regulatory position; markets, rivals, prices and analysts) compiled that day from SEC filings, company releases and presentations, ClinicalTrials.gov, the Bimzelx label, CMS Part D data, rivals' filings and PubMed; trade press, call summaries and analyst pages are secondary and marked so. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): abdakibart in HS -$119.6M (approval certain: +$40.5M; present value of profits $337.7M, of development $297.3M, weighted at 77%); plus cash $462.8M = equity $343.2M; $5.41 per diluted share (63.46M shares), -30.1% against $7.74. After costs $2.52 (-67.4%; present value of the spending $308.3M, $235M raised as 43.46M new shares at the model value of $5.41, 68.5% more shares). Stress test $7.29 (-5.8%; the Phase 2 drug counts for nothing, so this is cash per share, and it is above the model value because it drops a line whose value is negative); stress test after costs $1.51 (-80.4%). Sensitivities (model value, then after costs): approval certain $7.93 and $4.58; approval odds of 28% $5.44 and $2.55, of 42% $5.33 and $2.46 (the engine raises the weight on development with the odds, so the value falls as the odds rise); the engine's next-catalyst split puts a positive Phase 3 at about $7.21 and a failed one at about $4.35. Peak at half ($187.5M) $4.56 and $1.88; at about $550M (about $75,000 net at a 6% share) with a 41% margin $6.27 and $3.21; at the first-pass screen's $1.2B $9.15 and $5.41. No published peak-sales estimate exists to test. The price equals the model value at about $889M of peak sales and the value after costs at about $1,958M; the mean analyst target of $34.70 would need about $6.8B. Development at $330M with a $190M raise $5.84 and $2.63; at $430M with a $290M raise $4.88 and $2.37; with the later $60M of Lilly milestones weighted at the odds of approval (development about $342M) $5.72 and $2.77. Launch a year later (2032.0, with exclusivity moving with approval to 2044.0, spending unchanged) $5.42 and $2.54; a year later with exclusivity unchanged $5.35 and $2.48; exclusivity two years shorter (2041.0) $5.25 and $2.40. Margin 8 points higher or lower: $5.75 or $5.07. Lilly royalty at half my assumed 6% (margin 43%) $5.54; at twice (12%, margin 34%) $5.15 and $2.33. Share count before the preferred is converted and the units vest (57.82M basic): $5.93 and $2.77; at the count implied by the mean target (66.47M) $5.16. Cash less the about $14M used since 30 Sep 2026 ($448.6M): $5.18 and $2.35. Costs: without stock compensation in the spending $3.04 after costs; at $85M a year $1.91; with a $150M raise $2.03; with no raise counted the value after costs is $0.55. The page computes the market value on the 57.82M basic shares ($447.6M), $15M below the $462.8M of cash, so it shows the market paying less than nothing for the drug; with the preferred stock and units counted as the model counts them, the market pays about $28M above cash ($491.2M less $462.8M), the figure the text uses.\nThe main judgment calls. Shares: the 2 Nov 2026 cover count plus the Series C and C-1 preferred as converted (no exercise price, no liquidation preference) and the stock units; the pre-funded warrants were exercised after 30 Sep and are in the cover count; options at a $15.20 average are out of the money by the treasury-stock method at $7.74, which understates dilution a little because some are below $7.74 and no split by price is disclosed. Cash: $462.8M at 30 Sep 2026, with nothing taken off for the about $14M used since (the tracker's rule); no financing since. Why the price is where it is: see valueCase; the 22 Oct 2026 fall followed lutikizumab's Phase 3 that day (Avalo filed nothing; its 10-Q later cited competitors' trial readouts), and the shares have traded between $6.63 and $8.56 at the close since (closes of $8.25 on 17 Dec and about $7.61 on 18 Dec). Lines: one line, abdakibart in HS, the only use with patient data. CPPD (CAMELLIA, 75 patients, starting H1 2027, primary endpoint safety) has no abdakibart patient data, no FDA pathway or validated endpoint (the company's own risk language) and only company-sourced patient figures (more than 250,000 diagnosed US patients and 125,000 to 150,000 with chronic inflammatory disease, from IQVIA claims and its own research), so it is text, and its trial cost is in the yearly spending; as a guide, the only priced comparator is Ilaris at $147,058 of Medicare gross spending per beneficiary in 2024. AVTX-010 (long-acting, Fc-engineered anti-IL-1 beta antibody, IND planned H1 2027, origin and patents not disclosed, and not stated whether the Lilly licence covers it) is text, with its manufacturing and IND cost in the spending. The older programmes are not valued. Odds: see the drug's rationale (base 25%, halfway after a positive Phase 2 to 42.5%, about 10 points off for the lutikizumab and sonelokimab experience, the missed secondaries, the trial's size, the undisclosed FDA view and a first Phase 3 by the company). Peak sales: built bottom-up in the drug's basis; the moderate-to-severe share (40%) and the treated share (45%) are my assumptions because neither was found; the company's patient counts are its own claims. Outside the US: no partner or plan, so a small labelled share (about 15%, $55M). Obligations: the Lilly royalty (about 6% assumed within the 5% to 15% range) and about 1 point for the Lilly and Leap sales milestones come off the margin; the $70.0M of Lilly development and regulatory milestones ($10.0M at the first Phase 3 dose in H1 2027; the other $60.0M not split, which I date to the filing and approval, about 2030 to 2031) are in the remaining development cost. That is cautious: the engine weights development at 77% while the later milestones are probably due only on filing or approval (about 32% to 40%), which costs about $0.31 a share. The AlmataBio milestone is settled. No priority review voucher or similar one-off asset. Raise: schedule in the spending basis. Currency: US dollars throughout.\nRemaining development of abdakibart in HS, $375M (my estimate; the company gives no Phase 3 cost): two Phase 3 trials of about 500 to 600 patients each (Bimzelx's were about 500 each, sonelokimab's about 400, lutikizumab's about 1,400 in one) with a year of treatment, about 1,100 patients at about $150,000 each including the contract research organisation = about $165M (LOTUS cost about $36M of clinical expense in 2025 and the first nine months of 2026, about $145,000 a patient for 16 weeks); a long-term extension for the safety database about $30M; commercial-scale manufacturing, validation batches and launch stock about $60M (manufacturing spending was $16.9M in the first nine months of 2026, part of it for AVTX-010); filing and regulatory about $10M; clinical and regulatory staff with their stock compensation about $40M over 4.1 years (research salaries and stock compensation were about $17M a year in 2026, not all on this drug); Lilly milestones $70M. Total $375M. Spread over the 4.1 years to launch it is about $91.5M a year; with the $70M a year of other costs that is about $161.5M a year, and the cash lasts to about the start of 2030 (see raiseBasis). A path fitted to the company's guidance that $462.8M lasts into 2029 and through the topline gives about $430M ($4.88 a share, $2.37 after costs). The later $60M of Lilly milestones are counted in full although they fall due only on filing or approval; weighted at the odds of approval they would add about $0.31 a share.\nAgainst the first-pass row (late November 2026, price $7.92, no costs): it had abdakibart at $1.2B of peak sales, a 55% margin, 22% odds, launch 2031, exclusivity to 2043 and $400M of development, and AVTX-010 as a preclinical line ($500M peak, 5%). Here: $375M of peak sales built from patients and price (the first pass gave no build-up), a 40% margin after the Lilly royalty and milestones, 32% odds from the tracker's rules after a positive controlled Phase 2, launch at the start of 2031 and exclusivity to the start of 2043 (12 years from approval, as the molecule patent has expired), $375M of development with the overhead charged separately in the spending, and no line for AVTX-010, which has not been given to a person.\nAgainst other tracker records on the same disease: MoonLake's record (MLTX) cites, from a third-party summary of MoonLake's investor day, an HS market of $10B to $15B by 2035 and a net price above $100,000 a year, and puts sonelokimab at $1.2B of peak sales; I use about $50,000 net (my assumption, the figure the tracker's SPY072 line uses), because MoonLake's price is a company claim for a drug not yet approved. Medicare gross spending of $57,596 to $67,882 per beneficiary on the approved HS biologics in 2024 is an average over all uses and part years, not a yearly cost; at HS doses, on the CMS 2024 spending per unit, a year costs about $92,000 (Cosentyx every four weeks), $189,000 (Bimzelx every four weeks) and $184,000 (Humira weekly) gross; no net price was found. My US advanced-therapy market of about 100,000 patient-years at $50,000 (about $5B) is consistent with a worldwide market in the high single billions, below MoonLake's range. MLTX's December 2026 date for lutikizumab's Phase 3 is the registry's completion date; the topline came on 22 Oct 2026. MLTX is right that povorcitinib was approved in the EU, though it gives 16 Nov 2026: the EMA page shows it authorised as Povofortay on 12 Nov 2026 (CHMP opinion 17 Sep 2026), for adults after an inadequate response to, or unable to take, anti-TNF therapy. Oruka's ORKA-002 ($400M, 17%) and Spyre's SPY072 ($450M, 18%) in HS use peaks of the same size as this one. No class comparison file exists for HS in data/src/categories.\nWhere the fact files disagree or leave gaps: the Hurley III share per LOTUS arm differs between the poster and the oral presentation; discontinuations for adverse events differ by one between the poster text and the safety table; the market file records the AlmataBio $15.0M Phase 3 milestone as pending (from the 10-K), but the 10-Q and an 8-K show it settled in Q2 2026 for $2.25M plus $5.125M, which I follow; a secondary summary says LOTUS had no serious adverse events, but the poster shows five, none related; the EU exclusivity period is given as 9 to 11 years and as ten years in different passages of the 10-K. Journal sources are dated by year only. Not found, and it matters: the outcome of the FDA's end-of-Phase 2 feedback; the Phase 3 design, size, cost and dates; the split of the $60.0M of later Lilly milestones and the thresholds of the $720M of sales milestones; the royalty tiers; a moderate-to-severe share and today's share of US HS patients on a biologic (latest 2018); net prices and payer rules for HS biologics; any published peak-sales estimate; the share count after 2 Nov 2026 and any at-the-market sales since 5 Nov 2026; the option split by exercise price; headcount after 2025; the causes of the share moves of 20 Feb, 1 Apr, 2 Jun, 22 Jun and 11 Nov 2026.\nSecond check, 18 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs, shares and facts, and a reviewer in Fable then rebuilt the main figures and decided on each proposal. Changes (six inputs): cash from $448.6M to $462.8M, the balance sheet of 30 Sep 2026 with nothing taken off for the about $14M used since, as the tracker's other records do (the reviewer's change; the odds checker had kept the deduction); the launch from 2030.5 to 2031.0 and exclusivity from 2042.5 to 2043.0, twelve years from licensure, because LOTUS took 17 months for 253 patients, AbbVie's Phase 3 took 28 months to topline and a filing waits for the 52-week data (both checkers); development from $330M to $375M, because the draft priced the two trials at about $100,000 a patient while LOTUS cost about $145,000 a patient for 16 weeks, and because the draft's cash use outlasted the guided \"into 2029\" (the reviewer); the end of the spending from 2032.5 to 2033.0, the launch plus two years (the odds checker); and the raise from $150M to $235M, on a cash schedule from 30 Sep 2026 (the reviewer; the odds checker had $180M on $330M of development). The model value moved from $5.64 to $5.41 a share, the value after costs from $2.42 to $2.52, the stress test from $7.07 to $7.29 and the stress test after costs from $1.14 to $1.51. The value after costs rose only because the raise is larger and the cash restored: new shares are counted at the model value, and with no raise counted the value after costs is $0.55, against $1.07 before. Corrected in the text: the price basis of the peak (the CMS figures are all-use, part-year averages; at HS doses the gross cost is about $92,000 to $189,000 a year; no net price found), with the build restated at about 6,400 patient-years at about $50,000 net in a US market of about $5B and the same $375M total; Bimzelx was the third biologic approved in HS, not the second; dosing every four weeks is an edge only over weekly Humira and the first 16 weeks of Bimzelx; the placebo comparison holds only against VELA-1 and the Bimzelx trials; bermekimab's Phase 2 stopped for futility, and the measures and secondary results of lutikizumab's Phase 2 and Phase 3, are added; povorcitinib's EU authorisation on 12 Nov 2026 is added; LOTUS's possible use as a pivotal trial is marked unconfirmed; the royalty term is corrected; the grants since 30 Sep and the new chief development officer are added; and a trading-news source is named by its site. Not taken, with the values they would give: peak sales of $550M at a 41% margin, from the commercial checker ($6.27 a share; $3.21 after costs), because no opened source gives a net price (the CMS figures are gross), the share leg is low confidence and the tracker's other Phase 2 HS lines use $45,000 and $50,000 net; odds of 28% and 33%, from the odds checker ($5.44; $2.55), because LOTUS met its primary endpoint at both doses, 32% already takes 10 points off the halfway mark, and bermekimab blocks IL-1 alpha only; development kept at $330M, from both checkers (with a $190M raise, $5.84; $2.63); and cash kept at $448.6M, from the odds checker ($5.18; $2.35), because the tracker's other records make no such deduction. Also kept after the checks: the 40% margin, the $70M a year of spending, the share count, and Lilly as the payee of the $10.0M milestone (Note 11 of the 10-Q names Lilly). With every approval certain the value is $7.93 a share; the peak at which the value after costs equals the price is about $1.96B ($889M for the model value alone), against $375M modelled. Left to the owner: for a Phase 2 line the engine raises the weight on development with the odds, so here the value falls as the odds rise; the later $60M of Lilly milestones are charged in full in development (about +$0.31 a share if weighted at the odds of approval); and a higher net price in HS would apply to all three HS lines in the tracker. Opened by the reviewer: the Q3 10-Q, the release of 1 Dec 2026, AbbVie's Q3 release, the EMA page and the registry. Re-opened at the source on 18 Dec 2026, all of which held: the 10-Q's cash ($65.0M + $328.0M + $69.8M), cover count (57,823,083 at 2 Nov 2026) and Lilly as payee of the $10.0M milestone; the SEC filing list and the company's releases (nothing after the 8-K of 11 Dec and the release of 8 Dec 2026; no FDA feedback, Phase 3 design or share sales); the EMA page (Povofortay authorised 12 Nov 2026, CHMP opinion 17 Sep 2026); and the registry (bermekimab's LYRA terminated after the first interim analysis met the futility criteria, 151 patients; no Phase 3 of abdakibart registered). Not confirmed: the FDA's end-of-Phase 2 feedback; the Phase 3 design and cost; lutikizumab's percentages at AbbVie itself (trade press quoting its release); and the clinical expense behind the $145,000 a patient (11,564 thousand for nine months of 2026 and 24,865 thousand for 2025 in the finance fact file; the 10-Q's table of research costs by kind could not be reached when the filing was re-opened). Not re-checked: the LOTUS poster, oral and deck; the CMS figures and labels; the 10-K's patent expiry; the grant releases; rivals' filings; analyst data.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares fell 39.2% on 22 Oct 2026 (to $7.45), the day AbbVie reported its Phase 3 INTREPID trial of lutikizumab, an antibody against IL-1 alpha and beta, in the same disease: HiSCR75 at week 16 of 31.4% against 23.4% on placebo, an 8-point gain in about 1,400 patients, against abdakibart's 17 points in its 253-patient Phase 2 (42.2% and 42.9% against 25.6%, reported 5 May 2026, when the shares rose 18% and then 34% the next day and the company sold $431M of shares at $17.75). Avalo filed nothing that day and later blamed the fall on rivals' trial results; brokers cut targets (BTIG from $58 to $10, Wedbush from $34 to $22) and two moved to Neutral. At $7.74 the shares are worth $491.2M with the preferred counted as converted. Less the $462.8M of cash reported at 30 Sep 2026 (nothing taken off for the about $14M used since, the tracker's rule), the market pays about $28M for abdakibart and for everything the company will spend; on the 57.82M basic shares the market value ($447.6M) is $15M below the cash. The model puts abdakibart at -$119.6M (a 32% chance of a $337.7M present value of profits, less 77% of a $297.3M present value of development) and the other costs at a present value of $308.3M ($70M a year to the start of 2033). With the cash that gives $5.41 per diluted share, -30% against the price, and $2.52 after the costs and a $235M raise. On the model the price implies about $0.9B of peak sales at 32% odds; with approval certain the modelled peak gives $7.93 a share, about the price; after costs it needs about $1.96B. The mean analyst target of $34.70 would need about $6.8B of peak sales on this model and probably still includes targets set before October.",
+  "marketFears": [
+   "The Phase 3 gain shrinks toward lutikizumab's 8 points, as gains shrank for sonelokimab between its two Phase 3 trials",
+   "Several LOTUS secondary measures missed (HiSCR90, pain, abscess count)",
+   "A late, crowded launch about the start of 2031: seventh or so in HS after adalimumab biosimilars, Cosentyx, Bimzelx, sonelokimab, povorcitinib and lutikizumab",
+   "The cash will be spent on the Phase 3 before the result, and then on a launch",
+   "No patent on the molecule; 12 years of biologic exclusivity is the only protection",
+   "IL-1 blockade may end up as a partner to other drugs rather than a drug on its own"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA feedback on the Phase 3 plan (guided by the end of 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Year-end results and 10-K: Phase 3 design, cost and timing (estimated date)",
+    "date": "2027-03-20"
+   },
+   {
+    "event": "First patient dosed in the Phase 3 programme (guided for the first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA decision on sonelokimab (goal date 30 Sep 2027) and AbbVie's lutikizumab filing (2H 2027): how crowded the field becomes",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Phase 3 topline in HS (my estimate from the cash guidance; not guided)",
+    "date": "2029-03-31"
+   }
+  ],
+  "trapRisks": [
+   "A Phase 3 miss leaves the company with cash only: the engine's split puts a failed Phase 3 at about $4.35 a share and a positive one at about $7.21, and the stress test, which already gives the Phase 2 drug nothing, is $7.29 before costs and $1.51 after them.",
+   "The Phase 3 costs more than the $375M assumed (a path fitted to the company's cash guidance gives about $430M: $4.88 a share, $2.37 after costs), or runs longer, and the company sells shares before the result through its $200M at-the-market programme. The later $60M of Lilly milestones are counted in full although they fall due only on filing or approval; weighted at the odds of approval they would add about $0.31 a share.",
+   "Overhead and new programmes (AVTX-010, CPPD) keep spending up even if abdakibart stalls: the model charges $70M a year to the start of 2033, a present value of $308.3M.",
+   "Approved but small: at half the modelled peak ($187.5M) the model value is $4.56 a share and $1.88 after costs.",
+   "Payers require patients to fail adalimumab biosimilars and an IL-17 drug first, leaving a late-line role."
+  ],
+  "financing": "Cash, equivalents and investments were $462.8M at 30 Sep 2026, the figure the model uses (nothing is taken off for the about $14M used since), with no debt, after a May 2026 offering of 22.9M shares at $17.75 and 1.4M pre-funded warrants ($431.3M gross, $404.9M net). Operating cash use was $49.2M in the first nine months of 2026; Q3 operating costs were $23.4M (research $15.0M, G&A $8.4M) including $5.2M of stock compensation, and interest income was $4.2M. The company guides cash into 2029 and through the Phase 3 topline, and a Jefferies at-the-market programme of up to $200M has been open since 5 Nov 2026 with no sales reported. On my estimates, from $462.8M at 30 Sep 2026, about $9.8M is used to the valuation date and then about $57.5M a year of other costs and $85.9M a year of development in cash: about $295M is left at the end of 2027, $152M at the end of 2028 and $8.5M at the end of 2029, so the cash runs out about the start of 2030; the company is about $135M short at a launch at the start of 2031 and about $235M short at the start of 2033, two years after launch, after about $15M of first profits (interest not counted). The tracker counts that raise at the model value of $5.41 a share, which is below the price: about 43.5M new shares, 68% more than today's diluted count (30.4M at the price). Because the new shares are counted at the model value, a larger raise prints a higher value after costs: $0.55 with no raise counted, $2.03 with $150M and $2.52 with $235M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $343M, or $5.41 per diluted share (63.46M shares, preferred counted as converted), against the $7.74 price, a gap of -30%; after $70M a year of overhead and research outside the model to the start of 2033 and a $235M raise it is $2.52 (-67%), and $0.55 with the raise left out. The stress test gives nothing for a drug before Phase 3, so it is the cash alone, $7.29 (-6%), and $1.51 (-80%) after the costs. The shares trade near cash, but most of the cash is committed to the Phase 3 and to overhead, which is what the value after costs measures. On these inputs abdakibart does not repay its development: the line is worth -$120M at 32% odds and only +$40M with approval certain ($7.93 a share). The price needs about $0.9B of peak sales on the model, against $375M, and about $1.96B once the spending and the raise are counted. So the price already allows for more than this model credits, and the stock is not cheap on closer look; it would be only if the Phase 3 holds the Phase 2 effect and the drug wins a share or a price well above those assumed."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "abdakibart (AVTX-009), anti-IL-1 beta antibody, hidradenitis suppurativa",
+  "reason": "The value rests on one drug in one disease with a positive placebo-controlled Phase 2 but no pivotal trial yet, and the one Phase 3 of the same pathway in this disease gave half the Phase 2 effect. Abdakibart would enter about the start of 2031 as about the seventh advanced therapy, with efficacy level with the IL-17 drugs, and has no patent on the molecule, only 12 years of biologic exclusivity from approval (about the start of 2043). Lilly takes royalties of 5% to 15% and up to $720M of sales milestones with Leap. Solid would need pivotal proof or a clear advantage over the approved drugs; neither exists yet, so it grades Unproven.",
+  "exclusivityThrough": "2042",
+  "threats": [
+   "The Phase 3 gain shrinks toward lutikizumab's 8 points",
+   "Seven or more advanced therapies, several of them pills or long established, by the time of launch",
+   "No molecule patent: a biosimilar or another IL-1 beta antibody faces only the exclusivity period"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both checkers and the reviewer: one drug in one disease, no pivotal trial, a small effect in the pathway's only Phase 3, a crowded class by launch and no molecule patent are more than the one weakness Solid allows. Exclusivity now runs to about the start of 2043, twelve years from a launch moved to the start of 2031; the year shown stays 2042, the last full year."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 70,
+  "annualBasis": "G&A: Q3 2026 G&A was $8.4M, about $33M a year, including about $12.5M a year of stock compensation (9M 2026: $9.4M) and the first commercial planning cost ($0.5M in nine months). Research on programmes not modelled: AVTX-010 (manufacturing under way, IND in H1 2027, then a Phase 1) about $15M a year, the CAMELLIA Phase 2 in CPPD (75 patients, 24 weeks, starting H1 2027) about $8M a year in 2027 and 2028, and other research about $3M, together about $26M a year averaged over the period (my estimates; the company gives no split by programme). Selling, market access and medical affairs before a launch at the start of 2031, beyond today's G&A: about $60M in 2029 and 2030 (my estimate), about $10M a year spread over the 6.1 years to the start of 2033. Total about $33M + $26M + $10M, about $70M a year. Without stock compensation it is about $57.5M a year, and the value after costs would be $3.04 a share in place of $2.52. Not in this figure: the development of abdakibart in HS ($375M, which the model charges to the drug, including research staff and their stock compensation) and selling cost after launch (in the 40% margin). Check against today: the model charges $70M a year here and $375M over 4.1 years, about $91.5M a year, on the drug, $161.5M a year together, against Q3 2026 operating costs of $23.4M, about $94M a year. The gap is the Phase 3 itself (about $195M with its extension study), commercial-scale manufacturing and the $70M of Lilly milestones, none of which has started. On these figures the cash lasts to about the start of 2030, a little longer than the company's guidance of into 2029; a path fitted to the guidance gives about $430M of development, so the risk is upward.",
+  "untilYear": 2033.0,
+  "untilBasis": "Abdakibart is modelled to launch at the start of 2031 (2031.0), and the tracker charges these costs for two years after a first launch, until sales cover them, to the start of 2033: modelled sales are about $7M in 2031 and $59M in 2032, so the company is not self-funding before then. The company guides only to cash into 2029 and through the Phase 3 topline.",
+  "raiseUSDm": 235,
+  "raiseBasis": "Cash schedule (my estimates; cash costs exclude stock compensation): $462.8M at 30 Sep 2026, with nothing taken off in the cash figure for the time since (the tracker's rule); about $9.8M used to the valuation date. Each year to the launch the company then spends about $57.5M of the costs above (the $70M less about $12.5M of stock compensation) and about $85.9M on abdakibart's development ($375M less about $23M of stock compensation, spread over the 4.1 years to the start of 2031), about $143.4M a year: about $295M left at the end of 2027, $152M at the end of 2028 and $8.5M at the end of 2029, so the cash runs out about the start of 2030 and the company is about $135M short at the launch. From the launch to the start of 2033 the costs above (about $115M) less about $15M of first profits add about $100M: the shortfall is about $235M. No contracted inflow can be dated (the old out-licence milestones are not counted); interest on the cash, about $4M a quarter today and falling as the cash is spent, is not counted and is a cushion. The tracker counts the new shares at the model value of $5.41 a share, because it is below the $7.74 price: about 43.5M new shares, 68% more than today's diluted count (30.4M at the price). Because the new shares are counted at the model value, which is above the value after costs, a larger raise prints a higher value after costs: $0.55 with no raise counted, $2.03 with $150M and $2.52 with $235M. If the Phase 3 fails the development spending stops early and no raise is needed, but the model then gives the drug nothing.",
+  "_checkNote": "Both checkers and the reviewer kept $70M a year (the reviewer's range $65M to $74M), now to the start of 2033, two years after a launch moved to the start of 2031. The raise rose from $150M to $235M on a cash schedule from the $462.8M of 30 Sep 2026 with development at $375M, under which the cash runs out about the start of 2030. New shares are counted at the model value, so the larger raise lifts the printed value after costs; with no raise counted it is $0.55."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "abdakibart-hidradenitis-suppurativa",
+  "drug": "abdakibart",
+  "indication": "Moderate to severe hidradenitis suppurativa in adults",
+  "evidence": "LOTUS, a randomized, double-blind, placebo-controlled Phase 2 in 253 patients, met its primary endpoint at both doses: HiSCR75 at week 16 of 42.2% and 42.9% against 25.6% (p=0.018 and p=0.015), with gains on HiSCR50, IHS4, draining tunnels and flares; HiSCR90, skin pain and the abscess count did not separate from placebo.",
+  "vsStandard": "No head-to-head trial. On placebo-adjusted HiSCR75 at week 16, abdakibart's 17 points equal sonelokimab's VELA-1 (17) and Bimzelx's first trial (15), sit below Bimzelx's second (20) and are about twice lutikizumab's Phase 3 (8). It is level with the IL-17 drugs, not better, on a Phase 2 of 253 patients against Phase 3 trials of 400 or more.",
+  "mechanism": "Not validated by an approved drug in HS. The closest evidence is lutikizumab, which blocks IL-1 alpha and beta and is the only other IL-1 drug to reach Phase 3 in HS: its Phase 3 INTREPID met its primary endpoint and most ranked secondary endpoints, pain and flares among them (AbbVie, 30 Oct 2026), but its gain over placebo on HiSCR75 was small (8 points; the percentages come from trade press quoting AbbVie), after a Phase 2 HiSCR50 of 59.5% against 35.0% in patients whom anti-TNF drugs had failed. Janssen's bermekimab, an antibody against IL-1 alpha alone, was stopped in its Phase 2 LYRA (NCT04988308, 151 patients) when the first interim analysis met the futility rule. IL-1 beta antibodies are approved in other inflammatory diseases (canakinumab).",
+  "path": "A registrational Phase 3 programme (a secondary summary says two trials) is guided to start in the first half of 2027, after FDA feedback expected by the end of 2026 that has not been published. No designation. Topline about the first half of 2029, a filing about the turn of 2030 and approval about the start of 2031 are my inferences, not guidance.",
+  "risk": "The Phase 2 gain shrinks in Phase 3, as it did for the other IL-1 drug and between sonelokimab's two Phase 3 trials, and the design has not been agreed with the FDA in public. Graded Early signal, not Strong signal, because no pivotal trial is running with an agreed design and the mechanism has no approved drug in the disease, although the Phase 2 itself was controlled and positive.",
+  "provesIt": {
+   "event": "Phase 3 topline in HS (my estimate; the company says only that its cash lasts through it, into 2029)",
+   "date": "2029-03-31"
+  },
+  "_checkNote": "Kept at Early signal by both checkers and the reviewer: the mechanism has no approved drug in HS and the pivotal design is not agreed, the two points the definition names, although LOTUS was controlled and positive. The mechanism text now adds bermekimab's Phase 2 stopped for futility and the measures behind lutikizumab's Phase 2 and Phase 3, and the timeline moved half a year later (approval about the start of 2031)."
+ }
+}

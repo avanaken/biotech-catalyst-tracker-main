@@ -1,0 +1,665 @@
+{
+ "ticker": "NGEN",
+ "name": "NervGen Pharma Corp.",
+ "exchange": "Nasdaq",
+ "hq": "Vancouver, British Columbia (registered office; the SEC business address is in Miami, Florida)",
+ "website": "https://nervgen.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found in the EDGAR filing list (read 18 Dec 2026), the 2026 6-Ks and the company's releases. The largest holder, PFP Biosciences Holdings, held 15,488,673 shares (14.58%) and 8,144,335 warrants after the May 2026 offering, its warrant exercise capped at 19.99% ownership; the chief executive is its managing member. No partner holds rights in NVG-291. Management changed through 2026: the chief executive was made permanent in February, a new chief financial officer joined in April, a new chief medical officer on 7 Dec 2026, and a new independent board chair on 4 Dec 2026; one director resigned on 7 Dec 2026. The auditor changed from KPMG Canada to KPMG US on 15 Sep 2026 with no reportable events. The shares left the TSX Venture Exchange on 16 Mar 2026; Nasdaq, from 8 Jan 2026, is the only listing. The company expects to file as a US domestic issuer from its 2026 annual report.",
+ "profile": "clinical_stage",
+ "oneLiner": "NervGen develops NVG-291, a peptide injected daily under the skin to help nerves regrow after spinal cord injury; its Phase 3 in chronic neck-level injury started in October 2026 and reports in the first half of 2028.",
+ "whyOnList": "Added on request on 18 Dec 2026 as one of nine small companies named that day. At $2.08 the market value is $223.8M on 107.62M shares, about $167.3M above the reported cash of US$56.5M at 30 Sep 2026, for one drug in Phase 3. The model values NVG-291 at $19.9M risk-weighted ($204.8M if approved) and the shares at $0.70 (-66%), or $0.38 after overhead and the raise a launch needs; with approval certain the value is $2.39 a share, but $1.72 after costs. At the record's odds the price needs peak sales of about $821M against the $300M modelled. The next 18 months turn on enrolment, the chronic toxicology results and the RESTORE topline in the first half of 2028.",
+ "therapeuticAreas": [
+  "Neurology"
+ ],
+ "market": {
+  "price": 2.08,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 223.8,
+  "sharesBasicM": 107.62,
+  "sharesDilutedM": 109.43,
+  "sharesNote": "Basic: 107,616,412 common shares at 13 Nov 2026 (Q3 2026 MD&A, dated 16 Nov 2026; the same count as at 30 Sep 2026); no shares were issued to 13 Nov 2026 and no sales were made under the at-the-market programme to 16 Nov 2026 (Q3 release); none found since. $2.08 x 107.62M = $223.8M. No pre-funded warrants (the final prospectus supplement and the Q3 notes show none issued), no warrants with a nominal exercise price and no preferred stock. Diluted at $2.08 by the treasury-stock method, converting Canadian-dollar exercise prices at 0.7048 US$ per C$ (the ratio implied by the company's own US$2.65 = C$3.76): 5,075,000 warrants at C$2.44 (about US$1.72; expire 13 Jul 2027) add 879,068 net shares; 3,533,094 at C$3.00 (about US$2.11; expire 28 Mar 2027), 2,374,332 at US$2.65 (expire 19 Nov 2028) and 24,000,000 at US$3.68 (expire 22 May 2031 in the Q3 statements, 26 May 2031 in the prospectus supplement) add none; 4,568,682 exercisable options at C$2.58 (about US$1.82) add 574,635; 3,890,845 unexercisable options at an implied C$5.19 add none; 308,568 performance units and the 50,000 share units granted to the chief medical officer in November 2026 are counted in full. Diluted = 107,616,412 + 879,068 + 574,635 + 358,568 = about 109.43M. Left out because their exercise prices are not given: 30,000 options added between 30 Sep and 13 Nov 2026 and options over 1,306,135 shares granted to the chief medical officer and the board chair after the quarter (near the money if priced at the market). At the mean analyst target of $8.00 the same method gives about 134.75M shares (21.13M from warrants, 5.64M from options). Every security converted regardless of price: about 151.40M.",
+  "cashUSDm": 56.5,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported: cash and cash equivalents C$80,119,909 at 30 Sep 2026, which the company gives as US$56.5M (Q3 release; 0.7052 US$ per C$, the rate I use for all Canadian-dollar figures in this record); US$51.1M of it was held in US dollars (Q3 MD&A); no investments, no restricted cash. The tracker counts cash at the balance-sheet date and does not deduct cash used since: about US$7.9M of operating cash use to 18 Dec 2026 at the Q3 2026 rate (C$13,086,462 a quarter, about US$9.2M; the nine-month average was lower, US$6.4M a quarter, but the Phase 3 began dosing in October), the US$0.25M Case Western Reserve milestone triggered by the first RESTORE dose and the chief medical officer's US$0.21M sign-on payment are not deducted here and count in the raise (raiseBasis). At $2.08 the market pays about $167.3M above this cash. No financing since the balance sheet. Not counted: up to about US$8.7M if the in-the-money C$2.44 warrants are exercised before 13 Jul 2027.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, convertibles, royalty financing or lease liability at 30 Sep 2026 (Q3 statements). The C$34.6M warrant liability on the balance sheet is a non-cash fair-value entry for US-dollar-priced warrants and will never be settled in cash; it is not debt. Accounts payable and accruals C$6.7M are working capital. Purchase obligations of C$3.49M due within a year (drug supply for Phase 3) are in the development cost. Owed under licences and counted elsewhere: the Case Western Reserve milestones (in the development cost) and royalties, and the capped Wings for Life share of sales (in the margin).",
+  "quarterlyOpexUSDm": 7.9,
+  "runwayGuidance": "Q3 2026 release (16 Nov 2026): cash is expected to fund operations through the anticipated RESTORE topline readout in the first half of 2028. The Q3 MD&A says cash is sufficient for at least the next 12 months and that the company will require additional capital; the May 2026 prospectus supplement said the company anticipates needing to raise more to complete the NDA process. Of the May 2026 proceeds, US$40M is allocated to RESTORE (US$39.8M unspent at 30 Sep 2026) and US$16M to general purposes. The 2025 audited statements carried a going-concern uncertainty that management says the May 2026 raise resolved. Operating cash use was C$27.0M in the nine months to 30 Sep 2026 (C$13.1M in Q3); no spending guidance in dollars.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 8.0,
+  "analystRatingSummary": "6 analysts (S&P Global data on stockanalysis.com, updated 8 Dec 2026; secondary source): 4 Strong Buy and 2 Buy; mean and median target $8.00, range $6.00 to $10.00. The company lists eight covering firms (Leerink Partners, TD Cowen, Stifel GMP, Raymond James, Paradigm Capital, Lucid Capital Markets, H.C. Wainwright and Research Capital). Revenue and peak-sales forecasts are behind a paywall and were not found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax losses: non-capital losses of C$77.8M at 31 Dec 2025 (Canada C$66.2M expiring 2036 to 2045; US C$10.7M and Australia C$0.9M with no expiry), an SR&ED pool of C$7.3M, Canadian investment tax credits of C$1.63M (federal C$1.09M and British Columbia C$0.54M) and a US research credit of C$0.57M, all unrecognised (restated 2025 notes); the tracker taxes all profit at 21% and does not value tax losses, so they are unvalued upside. No contracted partner payments. Not valued for lack of patient data: NVG-291 in subacute cervical injury (about 4 patients dosed before enrolment closed in April 2026, no results; a future registrational-quality study is intended but has no date and depends on funding); NVG-291 in other conditions where the company lists animal data (stroke, multiple sclerosis, traumatic brain injury with US Department of Defense funding, hearing loss, peripheral nerve injury, Alzheimer's disease, optic neuritis, FTD/ALS), none with a clinical start date; and NVG-300, a next-generation candidate owned by NervGen in animal studies of stroke and spinal cord injury, with composition patents expected to run beyond 2040 and no date for the clinic. Their cost is in the yearly spending. No priority review voucher applies (spinal cord injury is not a rare paediatric or tropical disease designation found in the sources).",
+ "thesis": {
+  "bull": [
+   "NVG-291 would be the first drug to restore function in chronic spinal cord injury, a condition with about 311,560 people living with it in the US and nothing approved but rehabilitation and one stimulation device.",
+   "The FDA granted Breakthrough Therapy designation on 12 Nov 2026 and, in the company's words of 7 Apr 2026, the end-of-Phase 2 meeting gave \"alignment\" on RESTORE's design and primary endpoint; the 150-patient trial is about seven times the size of the Phase 2 and powered at 90% for a 2.5-point difference.",
+   "In the Phase 2, hand-muscle nerve signals tripled against little change on placebo (p=0.0155), the raw hand-function gain was 3.3 points against a minimal important difference of 2.0, the gap held after dosing stopped (drug +3.7 to +4.4, placebo +0.4 to +1.2: 3.3 points at week 12 and 3.2 at week 16, four weeks after the last dose), and independent blinded gait analysis, bladder control and spasticity reports all leaned the same way.",
+   "Cash of US$56.5M at 30 Sep 2026 is guided to last through the topline in the first half of 2028, so the result arrives before the next large raise must be priced; there is no debt."
+  ],
+  "bear": [
+   "The Phase 3 must win on hand function, which was not statistically significant in Phase 2 (+3.1 against +1.0, p=0.1416) in 10 patients per arm at one centre; the endpoint the Phase 2 met is a nerve-signal surrogate, and much of the rest is post hoc.",
+   "A partial clinical hold from March 2020 for reproductive-organ findings in animals first limited the Phase 1 to postmenopausal women; since October 2022 men and premenopausal women may be dosed only at certain dose levels, dosing past 3 months needs more studies, six-month toxicology studies are required for approval, and the company warns that the allowed doses may prove too low to work (AIF); whether one trial suffices was not found.",
+   "The key patent is estimated to expire in May 2033. Its claims fit NVG-291, so a patent term extension is likely, but the university can apply for it only after approval; the model takes protection to the start of 2037, about seven years after a launch about the start of 2030, and without an extension five-year new-drug exclusivity keeps generics out only to about 2036.",
+   "No price, payer view or patient count exists; a 12-week course for a modest gain in a group of perhaps 35,000 US patients supports a few hundred million dollars of sales, not a large franchise.",
+   "Cash is guided only to the topline; filing and launch need more, and the May 2026 offering was priced on 21 May at $2.50 with a full warrant at $3.68; the shares fell 43.5% the next day. The company restated its 2025 and Q2 2026 accounts in October 2026 and reports a material weakness in its financial controls."
+  ],
+  "keyDebate": "Will a 150-patient trial show on hand function what a 20-patient trial showed only on nerve signals, and if it does, is a 12-week course in a few tens of thousands of US patients, protected to about 2037 with a patent term extension and to about 2036 without one, worth more than the roughly $167M the market pays above cash? The model gives NVG-291 $19.9M risk-weighted and about $204.8M with approval certain, and leaves out spending with a present value of $96.8M."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-25",
+   "windowEnd": "2026-12-25",
+   "dateLabel": "25 Dec 2026",
+   "certainty": "fixed",
+   "event": "The US$50.0M at-the-market programme with Leerink Partners ends with the base shelf (no sales made to 16 Nov 2026)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "It lapses unused, and a new shelf is filed as a US domestic filer without a sale at today's price.",
+   "sourceUrl": "https://nervgen.com/nervgen-reports-third-quarter-2026-financial-results-and-provides-business-updates/"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (my estimate; the company gives no date)",
+   "certainty": "estimated",
+   "event": "Multidisciplinary Type B meeting with the FDA, which the company says it will request under the Breakthrough designation",
+   "assetId": "nvg-291-chronic-cervical-sci",
+   "type": "Regulatory",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "The FDA says RESTORE alone, with supporting evidence, could support an NDA, agrees a rolling submission and sets out the safety exposure it needs, and the company says so in a release.",
+   "sourceUrl": "https://nervgen.com/nervgen-reports-third-quarter-2026-financial-results-and-provides-business-updates/"
+  },
+  {
+   "date": "2027-03-28",
+   "windowEnd": "2027-07-13",
+   "dateLabel": "28 Mar and 13 Jul 2027 (warrant expiries)",
+   "certainty": "fixed",
+   "event": "Expiry of 3,533,094 warrants at C$3.00 (28 Mar 2027) and 5,075,000 warrants at C$2.44 (13 Jul 2027); the second are in the money at $2.08 and would bring about US$8.7M if all were exercised",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Most of the C$2.44 warrants are exercised for cash, which the model does not count.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926128401/tm2629739d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By about 31 Mar 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "First annual report on Form 10-K under US GAAP for 2026, with the auditor's report after the October 2026 restatement and the material weakness in controls",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "The material weakness reported as remediated, no going-concern doubt, and cash guidance still through the RESTORE topline.",
+   "sourceUrl": "https://nervgen.com/nervgen-reports-third-quarter-2026-financial-results-and-provides-business-updates/"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; no date given)",
+   "certainty": "estimated",
+   "event": "Peer-reviewed publication of CONNECT SCI (manuscript in final preparation in November 2026)",
+   "assetId": "nvg-291-chronic-cervical-sci",
+   "type": "Publication",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Full adverse-event table, the dose, leg-muscle MEP data and the pre-specified analyses in a peer-reviewed journal, matching the releases.",
+   "sourceUrl": "https://nervgen.com/nervgen-reports-third-quarter-2026-financial-results-and-provides-business-updates/"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; no date given)",
+   "certainty": "estimated",
+   "event": "Results of the chronic toxicology study needed to dose beyond 12 weeks and for approval, and any change to the partial clinical hold of March 2020",
+   "assetId": "nvg-291-chronic-cervical-sci",
+   "type": "Regulatory",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "No reproductive-organ finding at relevant exposures in six-month studies and the partial hold lifted, allowing longer or repeat dosing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926037357/tmb-20251231xex99d1.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided)",
+   "certainty": "guided",
+   "event": "RESTORE enrolment complete, about 150 participants (the registry gives primary completion in July 2027; the new chief medical officer's share units vest if 150 are enrolled by 1 Aug 2027)",
+   "assetId": "nvg-291-chronic-cervical-sci",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Enrolment of about 150 announced by the third quarter of 2027, keeping topline in the first half of 2028.",
+   "sourceUrl": "https://nervgen.com/nervgen-reports-third-quarter-2026-financial-results-and-provides-business-updates/"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Late 2027 to mid-2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise to fund the NDA and the launch (cash is guided only through the RESTORE topline, and on the model's even spread lasts to about the end of 2027, so a raise before the result is possible; I assume about $135M is needed by the start of 2032)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Money raised after a positive topline at a price well above today's, or a partner outside the US paying up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926065817/tm2615031d3_suppl.htm"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "1H 2028 (guided)",
+   "certainty": "guided",
+   "event": "RESTORE Phase 3 topline: change in GRASSP prehension at week 12 against placebo",
+   "assetId": "nvg-291-chronic-cervical-sci",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "A difference of 2.5 points or more on GRASSP prehension at p<0.05, supported by the patient and clinician global impressions and SCIM-III, with no new safety finding.",
+   "sourceUrl": "https://nervgen.com/nervgen-reports-third-quarter-2026-financial-results-and-provides-business-updates/"
+  }
+ ],
+ "assets": [
+  {
+   "id": "nvg-291-chronic-cervical-sci",
+   "drug": "NVG-291",
+   "brand": "none yet",
+   "codes": "NVG-291",
+   "indication": "Chronic traumatic cervical motor-incomplete spinal cord injury (tetraplegia), 1 to 10 years after injury, to improve hand function",
+   "modality": "peptide",
+   "target": "PTPσ (protein tyrosine phosphatase sigma, a LAR-family receptor for chondroitin sulfate proteoglycans)",
+   "mechanism": "A synthetic 35-amino-acid peptide, a humanised analogue of the research peptide NVG-291-R, that blocks the signal by which chondroitin sulfate proteoglycans in the scar acting through PTPσ stop nerve fibres from regrowing and rewiring after injury. Injected under the skin once a day; in CONNECT SCI patients took cetirizine about 30 minutes before each dose. It is meant to restore connections, not to replace rehabilitation.",
+   "stage": "Phase 3",
+   "stageDetail": "RESTORE (NCT07799532), the Phase 3 the company calls registrational, dosed its first participant in October 2026: about 150 adults 1 to 10 years after a traumatic cervical injury (AIS C or D, motor level C7 or above), randomised 1:1 to NVG-291 or placebo once daily for 12 weeks, then 4 weeks off drug, at up to about 40 sites in the US and Canada (the April 2026 release said up to 60). The company guides enrolment complete in the second half of 2027 and topline in the first half of 2028; the registry, read on 18 Dec 2026, still gives primary completion in July 2027 and study completion on 14 Dec 2027 and lists 3 of 31 sites recruiting, 27 not yet recruiting and 1 withdrawn; my inference is that those dates were entered when enrolment had barely begun, so I follow the company. The end-of-Phase 2 meeting in the first quarter of 2026 gave alignment on the design (7 Apr 2026). No date for a filing, an FDA decision or a European filing has been given.",
+   "designations": "FDA Fast Track for spinal cord injury (October 2023); FDA Breakthrough Therapy for chronic traumatic cervical motor-incomplete spinal cord injury (12 Nov 2026), which allows a rolling NDA and makes priority review possible; EMA orphan designation for spinal cord injury (date not found). No US orphan designation was found: the AIF says only that the company may seek one. The Q3 2026 MD&A still says the company may seek Breakthrough designation; the release of 12 Nov 2026 announcing it is the later and more specific document.",
+   "rights": "Exclusively licensed worldwide, in all fields, from Case Western Reserve University (licence of 25 Jun 2018), which owns all the key patents. Owed to the university: up to US$1.75M of remaining milestones (US$0.25M of them fell due on the first RESTORE dose in October 2026), a minimum royalty of US$50,000 a year, patent costs and a royalty on sales at a rate not disclosed in any document read; the university has a right of first preference on clinical studies and can end the licence or make it non-exclusive if obligations are missed. Owed to Wings for Life, whose grant paid US$2.56M: a percentage of NVG-291 net sales, not disclosed, capped at the US$2.56M received. The US government holds a confirmatory licence recorded on the patent. Made by an unnamed contract manufacturer by standard peptide synthesis; a second source is being set up. No partner in any region.",
+   "econType": "owned",
+   "netMarginPct": 46,
+   "econNote": "Sold by NervGen itself in the US (about five-sixths of the modelled sales) at about 55% (a specialty drug prescribed by a few hundred spinal cord injury and rehabilitation centres, with a peptide made by contract synthesis; I take the low half of the tracker's 60% to 70% for an owned specialty drug because the sales base is small against the fixed cost of a field force, market access and patient support), and outside the US (about one-sixth) at about 30% through a partner or distributor, since the company has no plan there: 0.83 x 55 + 0.17 x 30 = about 51%. Less about 4 points for the Case Western Reserve royalty, whose rate was not found in the AIF, the 2025 notes, the Q3 notes or the MD&A (my assumption, in the range usual for a university licence of a composition patent), and less under 1 point for the Wings for Life share, which is capped at US$2.56M in all: about 46%. The engine ramps the margin over the first three years on the market, which covers part of the launch cost. Peers: Xenon 58% for a specialty neurology drug with no royalty, Denali 46.75% for an enzyme after a 9.25% royalty. At half the assumed royalty (margin 48%) the value is $0.73 a share and at twice (42%) $0.63.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, built from the bottom up; the company gives no price, market size or sales figure and no published peak-sales estimate was found (the analyst figures are behind a paywall). Patients: about 18,482 traumatic spinal cord injuries a year in the US and about 311,560 people living with one (NSCISC 2026). Incomplete tetraplegia is 47.7% of injuries since 2015, about 8,816 a year. Within cervical injuries AIS C is 14.0% and AIS D 38.4%, against 12.8% for AIS B (NSCISC 2025 report, Table 77), so about 80% of incomplete cervical injuries are motor-incomplete, about 7,090 a year; C8 injuries, which the trial excludes, are about 3% of the cervical C and D group (348 of 10,380), leaving about 6,850 a year. Ten yearly cohorts (1 to 10 years after injury) give about 68,500 before deaths; about 85% alive and about 85% aged 18 to 75 give about 49,000 (my estimates). The trial also requires impaired hand function (combined GRASSP prehension score of 34 or less of 40) and limited walking (WISCI II of 14 or less), which excludes many people with AIS D, who are about 73% of the group; taking half of them out leaves about 31,000. A label that follows the Breakthrough wording might not limit the years since injury, which could add people injured more than 10 years ago; I take about 35,000 eligible US patients (range 25,000 to 60,000; no source counts this group). Treatment: a 12-week course of daily injections, the only regimen tested; dosing beyond 3 months awaits chronic toxicology under the partial clinical hold, so I model courses, not years on drug. I assume about 5,000 US courses a year at peak, about 14% of the eligible group treated each year, including repeat courses, through specialist centres (my estimate: the people are motivated and no drug exists, but the effect seen so far is modest, a daily injection for 12 weeks is a burden and payers will ask for prior authorisation). About 3,000 to 3,500 people become eligible each year, fewer than the 5,000 courses a year at peak, so the plateau depends on the waiting pool of people injured earlier (about 40% of all eligible people treated by the end of 2036) or on repeat courses, which the partial hold does not yet allow. Price: no comparable drug exists and prices of comparable neurology drugs were not found by the researchers; I take about $50,000 net a course, close to one year of care costs for a person with AIS D injury ($57,353 a year after the first, NSCISC 2026) and well below a year of care for low tetraplegia AIS A to C ($154,128). US: 5,000 x $50,000 = $250M. Outside the US: about $50M (my estimate, clearly a placeholder: an EMA orphan designation exists but there is no plan or partner; Japan's survey puts incidence at 49 per million with 88% cervical, and a global meta-analysis at 26.5 per million). Total about $300M. Range $150M (half the patients or half the price) to $600M (twice either). The firstpass screen of late November 2026 used $900M with no build-up; I am lower because the eligible group is narrower than all chronic SCI and because the drug is a course, not a lifelong therapy. At half the peak the value is $0.30 a share; at twice, $1.49; with the price a third lower ($200M peak), $0.43.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 5,
+   "loeYear": 2037.0,
+   "loeBasis": "My estimate. The central patent, US 9,937,242 (owned by Case Western Reserve University, filed 9 Apr 2013), has an estimated adjusted expiry of 16 May 2033 (Google Patents, an estimate, not a legal finding); no other patent number or expiry for NVG-291 was found. Its claims, read on 18 Dec 2026, cover a pharmaceutical composition of a synthetic peptide containing the PTPσ wedge sequence (SEQ ID NO: 37) linked to a transport moiety (claim 6) and name a 35-amino-acid Tat-linked human PTPσ wedge peptide (SEQ ID NO: 66, claim 9). The AIF describes NVG-291 as a 35-amino-acid synthetic peptide of a TAT sequence fused to a sequence from the PTPσ wedge domain. Its exact sequence is in no source read, but the patent very probably covers it, so a patent term extension under 35 USC 156 is likely: half the testing time plus the review, five years at most. The university, as the patent's owner, applies for it, and only after approval. Its length depends on when testing is taken to start: counted from June 2023, about 3.6 years, to about the start of 2037; counted from the partial hold of March 2020, the five-year maximum, to May 2038; no source read settles the start. Without an extension, NVG-291, a new active ingredient filed as an NDA, should earn five years of new-chemical-entity exclusivity, which bars a generic application for five years after approval (21 CFR 314.108), so with the review that follows generics could not arrive before about 2036. I set protection to end at 2037.0, the patent's end with the shortest extension the sources support. Europe: orphan designation gives ten years of market protection from authorisation. No US orphan designation, so no seven-year US orphan exclusivity. The engine applies its slower decline for peptides and proteins after that date. Medicare could set a price nine years after approval for a drug filed as an NDA, about 2039, after this date. Value per share with no extension (protection to 2036.0): $0.62; to 2037.5: $0.73; with the five-year extension (2038.4): $0.80; with the decline the engine uses for small molecules, which a generic synthetic peptide might follow: $0.54.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 32,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate from Phase 3 about 60% (the tracker's rule, scripts/rnpv-daily-prompt.md). Down, about 25 points: the Phase 3 primary endpoint is the measure that missed in Phase 2 (GRASSP prehension, +3.1 against +1.0 in the mixed-model analysis and a difference of 2.19 points in a regression, two analyses both given with p=0.1416; the raw difference was 3.3 points), while the Phase 2 met only its nerve-signal endpoint, a surrogate (hand-muscle MEP, p=0.0155, with the leg-muscle MEP not met); the Phase 2 had 10 patients per arm at one centre, much of the support (gait, startle responses, exit interviews, global impression) is post hoc or on patient counts of 8 or 9, and no paper is published; the field has failed in chronic injury before (AXER-204 showed a difference of 0.54 points on the upper-limb motor score, p=0.59); and whether one trial is enough for approval was not found in any source. Up, about 5 points: Breakthrough Therapy designation (12 Nov 2026) means the FDA judged the preliminary clinical evidence to show substantial improvement; the FDA aligned on the design and endpoint at the end-of-Phase 2 meeting; and the trial is about seven times larger, with 90% power for a 2.5-point difference at a standard deviation of 4.5. Against the 2.19-point regression estimate from Phase 2 the power is about 80% by my arithmetic, and about 50% if the true effect is 1.5 points, as a first small trial usually overstates the effect. Also against: a partial clinical hold since March 2020 (reproductive-organ findings in 7- and 28-day animal studies) still described as current, under which men and premenopausal women may be dosed only at certain dose levels (since October 2022) and dosing past 3 months needs more studies, with six-month toxicology required for approval and a warning in the AIF that the allowed doses may prove too low to work, and a safety database of about 75 treated patients in RESTORE. Result: about 40% that RESTORE meets its primary endpoint, times about 80% for approval after a win (a single trial, a small database and a first approval in this disease) = 32%. Peers in this tracker with a Phase 3 resting on a Phase 2 that missed its functional measure: Acadia's remlifanserin 30% (base 50), Mesoblast's rexlemestrocel-L 33% (base 50), Praxis's vormatrigine 20% (base 50, after a blinded pivotal miss). I sit with the first two: a better design agreement and a Breakthrough designation, but a surrogate-only Phase 2 win. Next catalyst: the RESTORE topline in the first half of 2028, 40%. With 10 points more on approval (42%) the value is $0.95 a share; with 10 points less (22%), $0.45.",
+   "keyTrial": "RESTORE (NVG-291-301, NCT07799532): randomised, triple-blind, placebo-controlled Phase 3; about 150 adults aged 18 to 75, 1 to 10 years after a traumatic cervical injury, AIS C or D, motor level C7 or above on both sides, WISCI II 0 to 14, combined GRASSP prehension 34 or less; stratified by country and AIS grade; once-daily injection or placebo for 12 weeks, then 4 weeks off drug, with an optional 12-week open-label extension for placebo patients; primary endpoint change in combined GRASSP quantitative prehension (QtP) at week 12; key secondaries patient and clinician global impression of change, SCIM-III and the Modified Ashworth spasticity scale. Powered at 90% for a 2.5-point difference (May 2026 preliminary prospectus supplement); the standard deviation of 4.5 and 69 evaluable per arm are from the November 2026 corporate overview. CONNECT SCI (NCT05965700): randomised, triple-blind, placebo-controlled Phase 1b/2a at one centre; chronic cohort 10 against 10; 24 enrolled in all. Phase 1 (NCT05308953): 74 healthy volunteers.",
+   "efficacy": "CONNECT SCI chronic cohort (patients 1 to 10 years after injury, mean 3.5 years), week 12: hand-muscle (first dorsal interosseus) MEP amplitude rose from 6.207 to 18.773 on drug against 6.527 to 7.760 on placebo, p=0.0155 (co-primary, met at the trial's 0.025 threshold); leg-muscle MEP not significant, numbers not given. GRASSP prehension: +3.1 against +1.0 in the mixed model and a difference of 2.19 points in a regression, two analyses both given with p=0.1416, not significant; raw change +3.7 against +0.4 (the company cites a minimal important difference of 2.0 points), and +4.4 against +1.2 at week 16, four weeks after the last dose. A gain of 4 points or more: 50% against 10%. 9-hole peg test a trend, not significant; pinch force, 10-metre walk and upper and lower limb motor scores showed no clear effect. Global impression much or very much improved 6 of 8 against 3 of 9. Blinded exit interviews: better bladder control 6 of 9 against 2 of 9, less spasticity 5 of 9 against 2 of 9. Startle-evoked responses fell more on drug (leg p=0.0062, hand p=0.0280). Independent blinded gait analysis (post hoc): global effect +0.45 (95% CI +0.15 to +0.72), p=0.0197; responders 10 of 10 against 1 of 10. Subacute cohort: about 4 patients enrolled before enrolment closed on 7 Apr 2026 (my arithmetic from the registry's 24 against 20 in the chronic cohort); no results disclosed.",
+   "safety": "CONNECT SCI: generally well tolerated; the most common adverse events were mild or moderate injection-site reactions; no serious adverse events and no discontinuations in the NVG-291 group, and no treatment-related serious adverse events or discontinuations in the trial. A full adverse-event table, the dose and an explicit statement on deaths were not found. Partial clinical hold since March 2020 for reproductive-organ toxicity in 7- and 28-day animal studies, still described as current on 16 Nov 2026. It first limited the Phase 1 to postmenopausal women; since October 2022 men and premenopausal women may be dosed only at certain dose levels (AIF). More studies are needed before dosing beyond 3 months, six-month chronic toxicity studies are required for marketing approval, and the AIF warns that the allowed doses may prove too low to show efficacy; a chronic toxicology study is ongoing. Immunogenicity is measured in RESTORE.",
+   "evidenceGaps": "No peer-reviewed paper on CONNECT SCI (manuscript in final preparation). The dose, the leg-muscle MEP numbers, a full adverse-event table and any follow-up beyond week 16 were not found. Subacute results not disclosed. Whether one Phase 3 suffices for approval, what the planned Type B meeting will cover, and when the partial clinical hold could be lifted were not found. NVG-291's exact sequence (the key patent's claims fit its description), other patent numbers, the date from which testing counts for a patent term extension, and whether the company expects five-year new-drug exclusivity were not found. No count of US patients who fit the trial's entry criteria exists in the sources read.",
+   "nextCatalyst": "Request for a multidisciplinary Type B meeting with the FDA (no date); RESTORE enrolment complete in the second half of 2027; RESTORE topline in the first half of 2028.",
+   "competition": "No drug is approved to repair nerves in chronic spinal cord injury. ONWARD Medical's ARC-EX, a non-invasive spinal stimulation device used with task practice, received an FDA De Novo grant on 19 Dec 2024 for hand sensation and strength in chronic incomplete C2 to C8 injury, after a single-arm, open-label pivotal trial in which 72% of 60 participants improved past the minimal important difference in strength and function; it sold EUR 3.4M in the first half of 2026 (159 systems, more than 130 US clinics, first home-use sales). It is a device with rehabilitation and could be used alongside a drug. Drugs: ReNetX Bio's AXER-204 missed in chronic cervical injury (difference 0.54 points, p=0.59) with no later trial found; AbbVie's elezanumab and Tanabe's MT-3921 (anti-RGMa antibodies) were tested only in acute injury and their Phase 2 results were unreported as of July 2026; cell therapies (Lineage OPC1, Mayo Clinic's CELLTOP, XellSmart XS228) are early. Riluzole in acute injury was terminated after 193 patients.",
+   "categoryName": "Chronic spinal cord injury",
+   "categoryArea": "Neurology",
+   "categoryComparators": "ARC-EX (ONWARD Medical; device, De Novo 2024), AXER-204 (ReNetX Bio; missed in chronic SCI), elezanumab (AbbVie; acute SCI, Phase 2), MT-3921 (Tanabe; acute SCI, Phase 2a), OPC1 (Lineage; cell therapy, Phase 1), rehabilitation.",
+   "risks": [
+    "RESTORE misses on GRASSP prehension, the measure that was not significant in Phase 2",
+    "The FDA asks for a second trial or a larger safety database before approval",
+    "Six-month toxicology does not clear the reproductive-organ finding, keeping the partial hold and limiting the label to one 12-week course",
+    "Protection ends about 2036, not 2037, if no patent term extension is granted",
+    "Payers restrict a costly 12-week course for a modest functional gain, and few patients start daily injections",
+    "The company must raise money for the filing and launch, at whatever price the shares then fetch"
+   ],
+   "sources": [
+    {
+     "name": "NervGen Q3 2026 results release (runway, RESTORE timing, Breakthrough, Type B meeting plan)",
+     "date": "2026.11.16",
+     "url": "https://nervgen.com/nervgen-reports-third-quarter-2026-financial-results-and-provides-business-updates/"
+    },
+    {
+     "name": "NervGen Q3 2026 MD&A (6-K Exhibit 99.2; share counts at 13 Nov 2026, partial clinical hold, CWRU terms, use of proceeds)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926128401/tm2629739d1_ex99-2.htm"
+    },
+    {
+     "name": "NervGen Annual Information Form for 2025 (Form 40-F Exhibit 99.1)",
+     "date": "2026.03.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926037357/tmb-20251231xex99d1.htm"
+    },
+    {
+     "name": "NervGen release: FDA Breakthrough Therapy designation for NVG-291 in chronic spinal cord injury",
+     "date": "2026.11.12",
+     "url": "https://nervgen.com/nervgen-receives-fda-breakthrough-therapy-designation-for-nvg-291-in-chronic-spinal-cord-injury/"
+    },
+    {
+     "name": "NervGen release: first participant dosed in RESTORE (Finviz copy; secondary source)",
+     "date": "2026.10.12",
+     "url": "https://finviz.com/news/401143/nervgen-announces-first-participant-dosed-in-restore-a-phase-3-registrational-study-evaluating-nvg-291-in-chronic-spinal-cord-injury"
+    },
+    {
+     "name": "NervGen release: end-of-Phase 2 meeting and FDA alignment on RESTORE (BNN Bloomberg copy; secondary source)",
+     "date": "2026.04.07",
+     "url": "https://www.bnnbloomberg.ca/press-releases/2026/04/07/nervgen-pharma-announces-successful-end-of-phase-2-meeting-and-fda-alignment-on-restore-a-phase-3-registrational-study-of-nvg-291-for-chronic-tetraplegia/"
+    },
+    {
+     "name": "NervGen release: CONNECT SCI chronic cohort topline",
+     "date": "2025.06.02",
+     "url": "https://www.biospace.com/press-releases/nervgen-pharma-reports-positive-topline-data-from-the-chronic-cohort-of-its-phase-1b-2a-clinical-trial-evaluating-nvg-291-in-spinal-cord-injury"
+    },
+    {
+     "name": "NervGen release: expanded CONNECT SCI data (week 16, global impression, exit interviews, startle responses; FDA Type C meeting)",
+     "date": "2025.11.24",
+     "url": "https://www.biospace.com/press-releases/nervgen-pharma-announces-expanded-connect-sci-study-data-demonstrating-unprecedented-durable-improvement-in-function-independence-and-quality-of-life-in-chronic-spinal-cord-injury"
+    },
+    {
+     "name": "NervGen release: blinded gait analyses from CONNECT SCI (Finviz copy; secondary source)",
+     "date": "2026.05.26",
+     "url": "https://finviz.com/news/356845/nervgen-announces-positive-independent-blinded-biomechanical-gait-analyses-demonstrating-genuine-neural-recovery-with-nvg-291-in-phase-1b2a-connect-sci-study"
+    },
+    {
+     "name": "NervGen 2025 results release (end-of-Phase 2 meeting held; EMA orphan designation)",
+     "date": "2026.03.31",
+     "url": "https://www.biospace.com/press-releases/nervgen-pharma-reports-full-year-2025-financial-results-and-provides-business-updates"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07799532 (RESTORE Phase 3)",
+     "date": "2026.12.01",
+     "url": "https://clinicaltrials.gov/study/NCT07799532"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05965700 (CONNECT SCI Phase 1b/2a)",
+     "date": "2026.12.01",
+     "url": "https://clinicaltrials.gov/study/NCT05965700"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05308953 (Phase 1 in healthy volunteers)",
+     "date": "2024.01.01",
+     "url": "https://clinicaltrials.gov/study/NCT05308953"
+    },
+    {
+     "name": "Google Patents: US 9,937,242 B2 (Case Western Reserve University; estimated adjusted expiry 16 May 2033)",
+     "date": "2026.12.18",
+     "url": "https://patents.google.com/patent/US9937242B2/en"
+    },
+    {
+     "name": "NSCISC, Traumatic Spinal Cord Injury Facts and Figures at a Glance, 2026",
+     "date": "2026.03.25",
+     "url": "https://sites.uab.edu/nscisc/files/2026/03/Facts-and-Figures-English-03.25.2026-Accessible.pdf"
+    },
+    {
+     "name": "NSCISC 2025 Annual Statistical Report, public version (Tables 71 to 77)",
+     "date": "2026.07.23",
+     "url": "https://sites.uab.edu/nscisc/files/2026/07/AR2025v72326.pdf"
+    },
+    {
+     "name": "ONWARD Medical first-half 2026 results (trivano.com copy; secondary source)",
+     "date": "2026.09.09",
+     "url": "https://www.trivano.com/persbericht/onward-medical-reports-first-half-2026-results-with-strong-product-revenue-growth-and-continued-progress-across-arc-therapy-pipeline-758795.html"
+    },
+    {
+     "name": "FDA De Novo grant DEN240014, ARC-EX System",
+     "date": "2024.12.19",
+     "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/DEN240014.pdf"
+    },
+    {
+     "name": "ARC-EX pivotal trial, Nat Med 2024;30:1276-1283",
+     "date": "2024.05.20",
+     "url": "https://doi.org/10.1038/s41591-024-02940-9"
+    },
+    {
+     "name": "AXER-204 Phase 1/2 trial in chronic SCI, Lancet Neurol 2023;22:672-684",
+     "date": "2023.08.01",
+     "url": "https://doi.org/10.1016/S1474-4422(23)00215-6"
+    },
+    {
+     "name": "Review of elezanumab, Expert Opin Investig Drugs 2026;35:519-531",
+     "date": "2026.07.09",
+     "url": "https://doi.org/10.1080/13543784.2026.2698524"
+    },
+    {
+     "name": "NervGen corporate overview, November 2026",
+     "date": "2026.11.01",
+     "url": "https://nervgen.com/wp-content/uploads/2026/11/NervGen-Corporate-Overview-November-2026.pdf"
+    },
+    {
+     "name": "Preliminary prospectus supplement (last close of US$3.74 on 20 May 2026; RESTORE powered at 90% for a 2.5-point difference)",
+     "date": "2026.05.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926065185/tm2615031d1_suppl.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "NervGen Q3 2026 results release (runway, RESTORE timing, Breakthrough, Type B meeting plan)",
+   "date": "2026.11.16",
+   "url": "https://nervgen.com/nervgen-reports-third-quarter-2026-financial-results-and-provides-business-updates/"
+  },
+  {
+   "name": "NervGen Q3 2026 interim financial statements (6-K Exhibit 99.1)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926128401/tm2629739d1_ex99-1.htm"
+  },
+  {
+   "name": "NervGen Q3 2026 MD&A (6-K Exhibit 99.2; share counts at 13 Nov 2026, partial clinical hold, CWRU terms, use of proceeds)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926128401/tm2629739d1_ex99-2.htm"
+  },
+  {
+   "name": "NervGen Annual Information Form for 2025 (Form 40-F Exhibit 99.1)",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926037357/tmb-20251231xex99d1.htm"
+  },
+  {
+   "name": "NervGen restated 2025 audited financial statements (Form 40-F/A Exhibit 99.2; tax losses, Wings for Life grant)",
+   "date": "2026.10.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926116627/ngen-20251231xex99d2.htm"
+  },
+  {
+   "name": "NervGen restated Q2 2026 financial statements (6-K/A)",
+   "date": "2026.10.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926116634/tm2627645d1_ex99-1.htm"
+  },
+  {
+   "name": "NervGen Q1 2026 financial statements (6-K)",
+   "date": "2026.05.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926062618/tm2614733d1_ex99-1.htm"
+  },
+  {
+   "name": "NervGen release: restatement of previously filed financial statements (non-cash)",
+   "date": "2026.09.25",
+   "url": "https://nervgen.com/nervgen-to-restate-previously-filed-financial-statements-recognizing-non-cash-accounting-adjustments/"
+  },
+  {
+   "name": "Final prospectus supplement for the US$60.0M offering (units at US$2.50 with US$3.68 warrants; use of proceeds; runway)",
+   "date": "2026.05.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926065817/tm2615031d3_suppl.htm"
+  },
+  {
+   "name": "Preliminary prospectus supplement (last close of US$3.74 on 20 May 2026; RESTORE powered at 90% for a 2.5-point difference)",
+   "date": "2026.05.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926065185/tm2615031d1_suppl.htm"
+  },
+  {
+   "name": "NervGen release: proposed public offering (6-K Exhibit 99.1)",
+   "date": "2026.05.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926065821/tm2615291d1_ex99-1.htm"
+  },
+  {
+   "name": "NervGen release: pricing of US$60.0 million public offering",
+   "date": "2026.05.21",
+   "url": "https://nervgen.com/nervgen-announces-pricing-of-us60-0-million-public-offering-of-securities/"
+  },
+  {
+   "name": "NervGen material change report on the offering (largest holder's position)",
+   "date": "2026.06.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926069028/tm2616544d1_ex99-1.htm"
+  },
+  {
+   "name": "Change-of-auditor notice (KPMG Canada to KPMG US)",
+   "date": "2026.09.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926110225/tm2625558d1_ex99-1.htm"
+  },
+  {
+   "name": "6-K: chief medical officer appointed (option grant, enrolment-linked share units, sign-on payment)",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926129692/tm2630103d1_6k.htm"
+  },
+  {
+   "name": "6-K: new board chair and director resignation",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926135256/tm2631355d1_6k.htm"
+  },
+  {
+   "name": "SEC EDGAR filing list for NervGen, CIK 1751912 (read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001751912.json"
+  },
+  {
+   "name": "NervGen release: FDA Breakthrough Therapy designation for NVG-291 in chronic spinal cord injury",
+   "date": "2026.11.12",
+   "url": "https://nervgen.com/nervgen-receives-fda-breakthrough-therapy-designation-for-nvg-291-in-chronic-spinal-cord-injury/"
+  },
+  {
+   "name": "NervGen release: first participant dosed in RESTORE (Finviz copy; secondary source)",
+   "date": "2026.10.12",
+   "url": "https://finviz.com/news/401143/nervgen-announces-first-participant-dosed-in-restore-a-phase-3-registrational-study-evaluating-nvg-291-in-chronic-spinal-cord-injury"
+  },
+  {
+   "name": "NervGen release: end-of-Phase 2 meeting and FDA alignment on RESTORE (BNN Bloomberg copy; secondary source)",
+   "date": "2026.04.07",
+   "url": "https://www.bnnbloomberg.ca/press-releases/2026/04/07/nervgen-pharma-announces-successful-end-of-phase-2-meeting-and-fda-alignment-on-restore-a-phase-3-registrational-study-of-nvg-291-for-chronic-tetraplegia/"
+  },
+  {
+   "name": "NervGen release: blinded gait analyses from CONNECT SCI (Finviz copy; secondary source)",
+   "date": "2026.05.26",
+   "url": "https://finviz.com/news/356845/nervgen-announces-positive-independent-blinded-biomechanical-gait-analyses-demonstrating-genuine-neural-recovery-with-nvg-291-in-phase-1b2a-connect-sci-study"
+  },
+  {
+   "name": "NervGen Q1 2026 results release",
+   "date": "2026.05.18",
+   "url": "https://www.biospace.com/press-releases/nervgen-reports-first-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "NervGen Q2 2026 results release",
+   "date": "2026.08.13",
+   "url": "https://nervgen.com/nervgen-reports-second-quarter-2026-financial-results-and-provides-business-updates/"
+  },
+  {
+   "name": "NervGen 2025 results release (end-of-Phase 2 meeting held; EMA orphan designation)",
+   "date": "2026.03.31",
+   "url": "https://www.biospace.com/press-releases/nervgen-pharma-reports-full-year-2025-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "NervGen release: expanded CONNECT SCI data (week 16, global impression, exit interviews, startle responses; FDA Type C meeting)",
+   "date": "2025.11.24",
+   "url": "https://www.biospace.com/press-releases/nervgen-pharma-announces-expanded-connect-sci-study-data-demonstrating-unprecedented-durable-improvement-in-function-independence-and-quality-of-life-in-chronic-spinal-cord-injury"
+  },
+  {
+   "name": "NervGen release: CONNECT SCI chronic cohort topline",
+   "date": "2025.06.02",
+   "url": "https://www.biospace.com/press-releases/nervgen-pharma-reports-positive-topline-data-from-the-chronic-cohort-of-its-phase-1b-2a-clinical-trial-evaluating-nvg-291-in-spinal-cord-injury"
+  },
+  {
+   "name": "NervGen news releases (titles and dates, read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://nervgen.com/news/"
+  },
+  {
+   "name": "NervGen pipeline page (read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://nervgen.com/pipeline/"
+  },
+  {
+   "name": "NervGen corporate overview, November 2026",
+   "date": "2026.11.01",
+   "url": "https://nervgen.com/wp-content/uploads/2026/11/NervGen-Corporate-Overview-November-2026.pdf"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07799532 (RESTORE Phase 3)",
+   "date": "2026.12.01",
+   "url": "https://clinicaltrials.gov/study/NCT07799532"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05965700 (CONNECT SCI Phase 1b/2a)",
+   "date": "2026.12.01",
+   "url": "https://clinicaltrials.gov/study/NCT05965700"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05308953 (Phase 1 in healthy volunteers)",
+   "date": "2024.01.01",
+   "url": "https://clinicaltrials.gov/study/NCT05308953"
+  },
+  {
+   "name": "Google Patents: US 9,937,242 B2 (Case Western Reserve University; estimated adjusted expiry 16 May 2033)",
+   "date": "2026.12.18",
+   "url": "https://patents.google.com/patent/US9937242B2/en"
+  },
+  {
+   "name": "NSCISC, Traumatic Spinal Cord Injury Facts and Figures at a Glance, 2026",
+   "date": "2026.03.25",
+   "url": "https://sites.uab.edu/nscisc/files/2026/03/Facts-and-Figures-English-03.25.2026-Accessible.pdf"
+  },
+  {
+   "name": "NSCISC 2025 Annual Statistical Report, public version (Tables 71 to 77)",
+   "date": "2026.07.23",
+   "url": "https://sites.uab.edu/nscisc/files/2026/07/AR2025v72326.pdf"
+  },
+  {
+   "name": "ONWARD Medical first-half 2026 results (trivano.com copy; secondary source)",
+   "date": "2026.09.09",
+   "url": "https://www.trivano.com/persbericht/onward-medical-reports-first-half-2026-results-with-strong-product-revenue-growth-and-continued-progress-across-arc-therapy-pipeline-758795.html"
+  },
+  {
+   "name": "FDA De Novo grant DEN240014, ARC-EX System",
+   "date": "2024.12.19",
+   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/DEN240014.pdf"
+  },
+  {
+   "name": "ARC-EX pivotal trial, Nat Med 2024;30:1276-1283",
+   "date": "2024.05.20",
+   "url": "https://doi.org/10.1038/s41591-024-02940-9"
+  },
+  {
+   "name": "AXER-204 Phase 1/2 trial in chronic SCI, Lancet Neurol 2023;22:672-684",
+   "date": "2023.08.01",
+   "url": "https://doi.org/10.1016/S1474-4422(23)00215-6"
+  },
+  {
+   "name": "Review of elezanumab, Expert Opin Investig Drugs 2026;35:519-531",
+   "date": "2026.07.09",
+   "url": "https://doi.org/10.1080/13543784.2026.2698524"
+  },
+  {
+   "name": "Global traumatic SCI incidence meta-analysis, BMC Med 2024;22:285",
+   "date": "2024.07.08",
+   "url": "https://doi.org/10.1186/s12916-024-03514-9"
+  },
+  {
+   "name": "Japanese nationwide SCI survey, Spinal Cord 2021;59:626-634",
+   "date": "2020.08.11",
+   "url": "https://doi.org/10.1038/s41393-020-00533-0"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04295538 (elezanumab ELASCI Phase 2, acute SCI)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT04295538"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04683848 (MT-3921 Phase 2a, acute SCI)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT04683848"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.12.08",
+   "url": "https://stockanalysis.com/stocks/ngen/forecast/"
+  },
+  {
+   "name": "NGEN statistics (stockanalysis.com; secondary source)",
+   "date": "2026.12.18",
+   "url": "https://stockanalysis.com/stocks/ngen/statistics/"
+  },
+  {
+   "name": "NervGen analyst coverage page (read 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://nervgen.com/analyst/"
+  },
+  {
+   "name": "Form 13F information table, Empery Asset Management, 30 Sep 2026",
+   "date": "2026.11.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1469336/000091957426008014/infotable.xml"
+  }
+ ],
+ "researchNotes": "Researched on request on 18 Dec 2026 from three fact files (finances; drugs, trials, regulatory and patents; markets and rivals) compiled that day from SEC filings (Forms 40-F, 40-F/A, 6-K and 6-K/A and the May 2026 prospectus supplements), company releases, ClinicalTrials.gov, Google Patents, NSCISC reports, an FDA De Novo letter and PubMed. Several releases were read as copies on Finviz, BNN Bloomberg or BioSpace and are marked secondary in the source list, as are the stockanalysis.com analyst figures. NervGen reports in Canadian dollars under IFRS; every figure here is in US dollars at 0.7052 US$ per C$, the rate implied by the company's own conversion of C$80.1M to US$56.5M at 30 Sep 2026. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): NVG-291 $19.9M, all of the positive value, plus cash $56.5M = equity $76.4M; $0.70 per diluted share (-66% against $2.08). After costs $0.38 (-82%; spending $96.8M at present value, and the $135M raise counted as 193.3M new shares at the model value of $0.70); stress test $0.30 (-86%); stress test after costs $0.23 (-89%). With approval certain the line is worth $204.8M and the shares $2.39 ($1.72 after costs). Sensitivities (value per share, then after costs): RESTORE certain to succeed (approval 80%) $1.89 and $1.36; RESTORE fails -$0.10 and -$0.98 (nothing raised, as the model value is below zero); approval 42% $0.95 and $0.56, 22% $0.45 and $0.21; launch a year later (2031.0, spending to 2033.0, raise $155M) $0.57 and $0.28; margin 54% $0.84 and $0.48, 38% $0.56 and $0.28; treated patients or price at half (peak $150M) $0.30 and $0.13, at twice (peak $600M) $1.49 and $1.01; price a third lower (peak $200M) $0.43 and $0.20; royalty at half and twice the assumed 4% $0.73 and $0.63; protection to 2036.0 (no extension) $0.62 and $0.32, to 2037.5 $0.73 and $0.40, with the five-year extension (2038.4) $0.80 and $0.45; small-molecule decline after exclusivity $0.54 and $0.27; development cost $95M $0.58 and $0.30; the raise at twice my figure ($270M) $0.50 after costs; no raise -$0.19 after costs; stock compensation left out of the yearly spending $0.42 after costs. The price of $2.08 equals the model value at about $821M of peak sales and the value after costs at about $1,155M; with approval certain it needs about $263M; the mean analyst target of $8.00 needs about $3,050M on today's share count, or about $3,750M on the diluted count at $8.00 (134.75M shares by the treasury-stock method). The May 2026 warrants at $3.68 are far above the model value, so the sensitivity with them exercised is not given. The main judgment calls, in order. Shares: no pre-funded or nominal warrants and no preferred stock exist, so the basic count is the 13 Nov 2026 count; the diluted count is by the treasury-stock method at $2.08 with the arithmetic in sharesNote. Cash: the reported balance of US$56.5M at 30 Sep 2026; the tracker does not deduct cash used since, which counts in the raise (cashNote, raiseBasis). Why the price is where it is: the shares fell 43.5%, from $3.68 to $2.08, on 22 May 2026, the day after the company proposed and priced a US$60.0M offering of 24,000,000 units at $2.50, each with a five-year warrant at $3.68, against a last close of $3.74 on 20 May 2026 in the preliminary supplement; no adverse clinical or regulatory news appeared in that week (the FDA alignment had been announced on 7 Apr 2026 and positive gait analyses followed on 26 May). The shares then drifted to a low close of $1.32 on 3 Nov 2026 and rose 20.7% on 12 Nov 2026 with the Breakthrough designation and 15.3% the next day. The restatement of October 2026 (a spreadsheet error in the volatility used to value warrants and options, and the treatment of issue costs) changed the 2025 loss from C$44.1M to C$44.2M and Q2 2026 from a C$29.2M loss to a C$10.8M profit, all non-cash; the company reports a material weakness in its controls. At $2.08 the market pays about $167.3M above cash for NVG-291; the model gives the drug $19.9M risk-weighted and $204.8M if approval were certain, and the spending it leaves out has a present value of $96.8M, so the market pays about four-fifths of what the drug would be worth on my inputs if approval were certain, before overhead. Lines: one, NVG-291 in chronic cervical injury; the subacute use has about 4 patients and no disclosed results, so it is text only, as are NVG-300 and the preclinical uses. Odds: base 60% for Phase 3, less about 25 points for a Phase 3 that must win on the measure that missed in a 20-patient Phase 2 and on a regulatory path not confirmed for one trial, plus about 5 points for Breakthrough and an agreed design: 40% for the trial and 32% for approval (posRationale). Peak sales: bottom-up from NSCISC registry shares, about 35,000 eligible US patients, 5,000 courses a year at $50,000, plus about $50M outside the US as a labelled placeholder (peakSalesBasis). Obligations: the undisclosed university royalty (assumed 4%) and the capped Wings for Life share are in the margin once; the US$1.5M of university milestones still to come are in the development cost; no priority review voucher applies. The raise: the cash schedule is in raiseBasis. Currency: as above. Not found and material: the university royalty rate, the Wings for Life percentage, the total Phase 3 cost, whether one trial suffices, when the partial hold could be lifted, NVG-291's exact sequence and any other patent, the dose, a count of patients who fit the label, prices of comparable neurology drugs, and analyst revenue forecasts. Development cost of $80M (my estimate): RESTORE about $40M (the company's allocation of the May 2026 proceeds; it has not disclosed a total cost), chronic toxicology and other non-clinical work about $5M, manufacturing validation, the second supply source and launch stock about $15M, the open-label extension and any added safety exposure about $10M, the NDA and its fee about $8M, and the remaining university milestones about $1.5M; for about 150 patients over 16 weeks that is about $270,000 a patient for the trial itself, high for a short trial but in line with the allocation. Against the firstpass row of late November 2026 (Phase 2, 20%, $900M peak, launch 2031, exclusivity 2043, $150M development, $56.4M cash): the stage is Phase 3 since October 2026, so launch moves earlier and the odds higher, but the peak is a third of the firstpass figure because the eligible group is the trial's, not all chronic injury, and because NVG-291 is a 12-week course; protection ends in 2037, not 2043, because the only patent found expires in 2033 and only the shortest extension the sources support is counted; the firstpass row also counted no warrants or options. Peers in this tracker on the same kind of evidence: Acadia's remlifanserin (30%), Mesoblast's rexlemestrocel-L (33%) and Praxis's vormatrigine (20%). The tracker holds no record of a rival in spinal cord injury, so no market figure here conflicts with another record. People are referred to by role. Second check, 18 Dec 2026 (two first checks, then a review in Fable). Five inputs changed. Cash is the reported US$56.5M at 30 Sep 2026, not $48.1M: the tracker does not deduct cash used since the balance sheet, and that spending now counts in the raise, $135M in place of $130M. The launch moved from 2029.75 to 2030.0 and the yearly spending runs to 2032.0: priority review is possible but not granted, and on 18 Dec 2026 the registry showed 3 of 31 RESTORE sites recruiting. Sales now fall from 2037.0, not 2035.0. The claims of US 9,937,242, read for this check, cover a synthetic peptide containing the PTPσ wedge sequence linked to a transport moiety and name a 35-amino-acid Tat-linked human sequence; that fits the company's description of NVG-291, whose exact sequence is in no source read. So a patent term extension is likely. Without one, a generic application is barred for five years after approval, so generics could not arrive before about 2036; with the shortest extension the sources support the patent runs to about the start of 2037, and with the five-year maximum to May 2038. Model value $0.51 to $0.70 a share, after costs $0.25 to $0.38, stress test $0.16 to $0.30, stress test after costs $0.15 to $0.23, against $2.08. Not taken: exclusivity to 2037.5 ($0.73), cash of $56.0M, the launch kept at 2029.75 ($0.75), a development cost of $95M ($0.58). Both checkers and the reviewer kept the odds, the $300M peak, the 46% margin and the $25M a year. Under the stress test the drug line is worth less than its remaining development cost, so what is left is cash. With approval certain the value is $2.39 ($1.72 after costs); the value after costs equals the price at about $1,155M of peak sales. The read and both grades stay. For the owner: the tracker has no single rule on patent term extensions (2036.0, with none, gives $0.62), and the engine gives a peptide the slow decline of a biologic (the small-molecule decline gives $0.54). A second engine point: the model charges the Phase 3 development in full, though about $25M to $30M of it follows the readout and would not be spent after a miss (about $0.12 a share). Text corrected: the order of the May 2026 pricing and the fall, the dose-level limit of the partial hold, the date a director resigned, a US tax credit counted twice, the sources of the trial's power figures, the two Phase 2 analyses of hand function, and the week-16 gap to placebo, which held rather than grew. Re-checked at the source on 18 Dec 2026: cash of C$80,119,909 at 30 Sep 2026 (US$56.5M in the third-quarter release) and 107,616,412 shares at 13 Nov 2026, with no filing after the 6-K of 7 Dec 2026; claims 6 and 9 of US 9,937,242 and SEQ ID NO: 66; the registry (3 of 31 sites recruiting, 27 not yet, 1 withdrawn; primary completion July 2027); the annual information form's wording on the partial hold and on the 35-amino-acid peptide. All held. Not re-checked: the guidance in the third-quarter release; the November 2026 corporate overview (a PDF; the standard deviation of 4.5 and 69 evaluable per arm); NVG-291's exact sequence; when the US IND took effect; the royalty rate; RESTORE's total cost; whether one trial suffices; the price of any comparable medicine; the review time for a generic peptide; the second half of the annual information form.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares fell 43.5% to $2.08 on 22 May 2026, the day after a US$60.0M offering at $2.50 a unit with a full warrant at $3.68, sank to a low close of $1.32 on 3 Nov 2026 and recovered with the Breakthrough designation of 12 Nov 2026. At $2.08 the market value is $223.8M, so the market pays about $167.3M above the reported US$56.5M of cash for NVG-291 alone. The model puts the drug at $19.9M risk-weighted ($204.8M if approval were certain), which with cash gives $0.70 per diluted share (-66%), and the spending the model leaves out has a present value of $96.8M on top. The price needs about $821M of peak sales at 32% odds, or about $263M if approval were certain. The six analysts' mean target of $8.00 needs about $3,050M of peak sales on this model.",
+  "marketFears": [
+   "RESTORE misses on hand function, the measure that was not significant in Phase 2",
+   "The partial clinical hold and six-month toxicology limit or delay the label",
+   "More equity at low prices after the topline, on top of 24M warrants at $3.68",
+   "Short protection: the key patent is estimated to expire in May 2033",
+   "The restatement and the material weakness in controls",
+   "No price, payer view or patient count for a new kind of treatment"
+  ],
+  "closesGap": [
+   {
+    "event": "Type B meeting with the FDA under the Breakthrough designation (no date; my estimate)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "First 10-K under US GAAP, with the material weakness (my estimate)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Chronic toxicology results and the partial clinical hold (my estimate)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "RESTORE enrolment complete (guided 2H 2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "RESTORE topline (guided 1H 2028)",
+    "date": "2028-04-30"
+   }
+  ],
+  "trapRisks": [
+   "RESTORE fails: the value falls to -$0.10 a share on the model, below zero because the committed development outruns the cash, and to -$0.98 after costs.",
+   "Even if RESTORE succeeds the model gives $1.89 a share ($1.36 after costs), below the price, with protection to the start of 2037 on the shortest patent term extension the sources support; the five-year maximum (to 2038.4) lifts the base value only to $0.80, and with no extension (2036.0) it is $0.62.",
+   "The raise of about $135M may come before the topline, at or below today's price: at $2.08 it is about 64.9M new shares, 60% of the basic count, and the tracker counts them at the lower model value, about 193.3M shares.",
+   "Payers and patients take up a costly 12-week course of daily injections slowly: at half the treated patients the value is $0.30 a share.",
+   "The six-month toxicology keeps the partial hold, so the label allows only one course and the FDA asks for more safety data before approval."
+  ],
+  "financing": "Cash was US$56.5M at 30 Sep 2026 (C$80.1M; US$51.1M of it held in US dollars) with no debt; the cash used since, about US$9.2M a quarter at the Q3 rate, and two small payments are not deducted and count in the raise. The company guides cash through the RESTORE topline in the first half of 2028 and says it needs more for the NDA. It raised US$60.0M gross (about US$55.9M net) in May 2026 at $2.50 a unit with a warrant at $3.68 for each share; the at-the-market programme ends unused on 25 Dec 2026 with the shelf. 5,075,000 warrants at C$2.44, in the money at $2.08, could bring about US$8.7M by 13 Jul 2027. On my inputs the company needs about $192M from 30 Sep 2026 to the start of 2032 (development $80M and spending in cash about $112M) against $56.5M: a raise of about $135M, about 64.9M shares at $2.08 (60% of the basic count), though the tracker counts them at the model value of $0.70, which makes about 193.3M shares. On the model's even spread the cash lasts to about the end of 2027, and at the Q3 rate to about April 2028, so a raise before the RESTORE result is possible.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $76.4M, or $0.70 per diluted share (109.43M shares), against the $2.08 price, a gap of -66%; cash of $56.5M is about three-quarters of it and NVG-291 adds $19.9M. After $25M a year of overhead, unmodelled research and pre-launch cost to the start of 2032 and a $135M raise it is $0.38 (-82%); the stress test gives $0.30 (-86%), and $0.23 with the costs as well. With approval certain the shares are worth $2.39, 15% above the price, but $1.72 after costs; with RESTORE certain to succeed, $1.89. So the price is covered only if approval is treated as nearly certain and the costs outside the drug line are left out. At the record's odds of 32% the price needs about $821M of peak sales, or about $1,155M after costs, against $300M modelled; the longest patent term extension and twice the treated patients together give $1.69. The read is not cheap. The odds, the price per course, the treated share and the length of protection are the inputs most open to challenge."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "NVG-291, PTPσ-blocking peptide, chronic cervical motor-incomplete spinal cord injury",
+  "reason": "NVG-291 has no controlled proof on a functional endpoint: the 20-patient Phase 2 met only its nerve-signal endpoint and missed significance on the hand-function measure the Phase 3 now uses, and the rest of the support is post hoc. If it works it would be first in a condition with no drug, which would be valuable, but the only patent found is estimated to expire in May 2033; its claims fit NVG-291, so a patent term extension, for which the university can apply only after approval, is likely to carry protection to about 2037, and without one five-year new-drug exclusivity keeps generics out to about 2036. One drug, one trial, no partner and cash only to the readout. Graded Unproven; if RESTORE succeeds and an extension to about 2038 is granted it could move to Solid.",
+  "exclusivityThrough": "2036",
+  "threats": [
+   "RESTORE misses on GRASSP prehension",
+   "Protection ends about 2036 if no patent term extension is granted",
+   "The partial clinical hold, a small safety database and a single trial delay or narrow approval"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both checkers and the review, as there is no controlled proof on a functional measure and Short-lived would need exclusivity to end before 2032; protection now runs to 2037.0 on the shortest patent term extension the sources support, and exclusivityThrough is 2036, the earliest generic entry without one."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 25,
+  "annualBasis": "General and administrative cost: C$3.29M in Q3 2026, about US$9.3M a year including about US$3.2M of stock compensation (Q3 statements), rising with the new chief financial and chief medical officers, the move to US domestic filing and US GAAP, and the work to remedy the material weakness; I take about $12M a year. Research outside the modelled development cost: preclinical work on NVG-300 and other uses (C$0.89M in Q3, about US$2.5M a year), research salaries and their stock compensation (C$1.34M in Q3, about US$3.8M a year), licence and patent costs (about US$0.3M) and other research cost (about US$0.45M) = about $7M; the company reports no split by programme, so the salaries working on NVG-291 sit here rather than in the drug's development cost, and are not counted twice. Toxicology for NVG-291 sits both in the preclinical item and in the $80M of development, so about $2M to $4M is counted twice. Selling, market access and medical affairs before launch: about $30M over 2028 and 2029 (my estimate; no budget given), spread over the 5.1 years to the start of 2032 = about $6M a year. Total $12M + $7M + $6M = $25M a year. Without stock compensation (about $3.6M a year) it is about $21M, and the value after costs $0.42 a share. Cross-check: the modelled development ($80M to the launch about the start of 2030, about $26M a year spread evenly) plus $25M is about $51M a year, against about $37M a year of operating cash use at the Q3 2026 rate; the gap is the Phase 3, which dosed its first patient only in October 2026 and had used US$0.2M of its US$40M budget by 30 Sep 2026, and the filing and pre-launch work to come. After launch the tracker leaves selling cost to the margin. Development of NVG-291 is charged by the model and is not in this figure.",
+  "untilYear": 2032.0,
+  "untilBasis": "NVG-291 is modelled to launch about the start of 2030 (2030.0): topline in the first half of 2028 and a rolling NDA complete about early 2029 once six-month toxicology is in. Priority review, which Breakthrough designation makes possible, has not been granted, six-month toxicology and a second supplier are unfinished, and on 18 Dec 2026 the registry showed 3 of 31 RESTORE sites recruiting. The tracker charges corporate cost for two years after a first launch, so to 2032.0, 5.1 years from the valuation date. Modelled sales are about $8M in 2030 and $65M in 2031 before risk weighting.",
+  "raiseUSDm": 135,
+  "raiseBasis": "From 30 Sep 2026, the date of the cash balance, to 2032.0 is 5.25 years. Cash need on these inputs: the spending in cash, about $21.4M a year (the $25M less about $3.6M of stock compensation, which uses no cash) x 5.25 = about $112.3M; development of NVG-291, not risk-weighted, $80M; capital spending none (no line in any period). Need about $192.3M against US$56.5M of cash at 30 Sep 2026: a shortfall of about $135.8M, entered as $135M. Cash used since the balance sheet is not deducted from cash; it is part of this schedule. Contracted inflows: none. Not counted: about US$8.7M if the C$2.44 warrants are exercised, interest income (C$0.58M in Q3 2026), and any profit from the first two years of sales. The company guides cash through the topline in the first half of 2028 and says more is needed for the NDA. On the model's even spread (about $21.4M a year in cash plus about $26M a year of development to the launch) the cash lasts to about the end of 2027, before the topline; at the Q3 2026 rate of cash use (about US$9.2M a quarter) it lasts to about April 2028; so a raise before the result is possible. At $2.08, $135M is about 64.9M new shares, 60% of the basic count. The tracker counts the new shares at the model value of $0.70 a share, because that is below the $2.08 price: about 193.3M new shares, about 1.8 times today's diluted count. With no raise at all the value after costs is -$0.19; at twice the raise ($270M) it is $0.50; with stock compensation left out of the yearly spending, $0.42. A larger raise lifts the value after costs here because the shares are counted at the model value, so the cautious figure is the smaller raise.",
+  "_checkNote": "Kept by both checkers and the review at $25M a year, with the end moved from 2031.75 to 2032.0, two years after the launch now taken at the start of 2030, and the raise from $130M to $135M on a cash schedule that starts at the reported balance of 30 Sep 2026."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "nvg-291-chronic-cervical-sci",
+  "drug": "NVG-291",
+  "indication": "Chronic traumatic cervical motor-incomplete spinal cord injury",
+  "evidence": "CONNECT SCI, a randomised, triple-blind, placebo-controlled Phase 1b/2a with 10 patients per arm at one centre, met its co-primary hand-muscle MEP endpoint (p=0.0155) but not the leg-muscle MEP; hand function on GRASSP prehension improved +3.1 against +1.0 in the model-adjusted analysis (p=0.1416), with a raw difference of 3.3 points against a minimal important difference of 2.0, and the gap to placebo held after dosing stopped (3.3 points at week 12, 3.2 at week 16). Gait, startle responses, global impression and exit interviews favoured the drug, mostly post hoc.",
+  "vsStandard": "Nothing is approved for repair in chronic injury. ONWARD's ARC-EX stimulation device was cleared in December 2024 on a single-arm, open-label trial in which 72% of 60 participants passed the minimal important difference in strength and function; it is used with rehabilitation and could be combined with a drug. The only randomised drug trial in chronic cervical injury found, AXER-204, missed (0.54 points, p=0.59). No head-to-head data.",
+  "mechanism": "Blocking PTPσ, the receptor through which scar proteoglycans stop nerve regrowth, is new in people; the evidence is animal models (more than 15) and the CONNECT SCI nerve-signal result.",
+  "path": "RESTORE, about 150 patients, primary endpoint GRASSP prehension at week 12, design aligned with the FDA at the end-of-Phase 2 meeting; Breakthrough designation allows a rolling NDA and possibly priority review. Whether one trial suffices was not found; six-month toxicology is required for approval under the partial clinical hold.",
+  "risk": "The Phase 3 must win on the measure that missed in a 20-patient Phase 2, and the partial clinical hold for reproductive-organ findings in animals remains.",
+  "provesIt": {
+   "event": "RESTORE Phase 3 topline (guided 1H 2028)",
+   "date": "2028-04-30"
+  },
+  "_checkNote": "Kept at Early signal by both checkers and the review: a small, mixed Phase 2 whose only met primary endpoint is a biomarker, and not Contested, since no pivotal trial has missed and the hold rests on animal findings."
+ }
+}

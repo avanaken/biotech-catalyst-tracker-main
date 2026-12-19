@@ -1,0 +1,685 @@
+{
+ "ticker": "PMVP",
+ "name": "PMV Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Princeton, New Jersey",
+ "website": "https://www.pmvpharma.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist found. The holders above 5% filed passive Schedule 13Gs (Tang Capital 9.99%, BML Investment Partners 9.9%, Samsara BioCapital 5.0%); OrbiMed reported a full exit on 4 Mar 2026; a Samsara principal joined the board on 1 Oct 2026. No other company holds rights in rezatapopt. No Nasdaq minimum-bid notice has been filed: the lowest close in 2026 was $0.88 on 20 Nov 2026 and the notice needs 30 business days below $1.00.",
+ "profile": "clinical_stage",
+ "oneLiner": "PMV Pharma develops rezatapopt, an oral drug that restores the function of p53 carrying the Y220C mutation: 48% of 65 patients with platinum-resistant ovarian cancer responded in the pivotal single-arm trial, and an application for accelerated approval is planned for the first quarter of 2027.",
+ "whyOnList": "Added on request on 18 Dec 2026, one of nine small companies named that day; the tracker held no record of it and the first-pass screen had no row. At $1.05 the market value is $100.2M (95.43M shares including pre-funded warrants), $8.3M below the $108.5M of cash reported at 30 Sep 2026 (about $93M is left on 18 Dec 2026, after about $15.6M used at the third quarter's rate); adding the $75.8M present value of the spending the model leaves out, the market pays about $67.5M for rezatapopt. The model values rezatapopt in ovarian cancer at -$61.2M: about 92 patient-years a year in the US at about $350,000 give $32M of peak sales, too little to repay about $90M of remaining development and a launch. The model value is $0.50 a share (-53% against the price) and $0.18 after costs and a $70M raise; the price equals the model value at about $105M of peak sales, so the market is paying for more than one small ovarian label, most plausibly the other Y220C tumours.",
+ "therapeuticAreas": [
+  "Oncology"
+ ],
+ "market": {
+  "price": 1.05,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 100.2,
+  "sharesBasicM": 95.43,
+  "sharesDilutedM": 95.43,
+  "sharesNote": "Basic: 75,534,742 shares at 10 Nov 2026 (Q3 10-Q cover, unchanged from 30 Sep 2026) plus 19,900,000 pre-funded warrants at $0.00001, counted as shares (they are in basic EPS) = 95,434,742; no shares sold since under the at-the-market programme of 11 Dec 2026 (none reported by 18 Dec 2026). $1.05 x 95.43M = $100.2M; the 75.53M common shares alone are worth $79.3M. Diluted by the treasury-stock method at $1.05: the 41,955,000 common warrants (exercise $1.21, to 2 Sep 2031) and the options (16,384,563 at a weighted average of $2.17 at 30 Sep 2026, plus 460,200 granted later at $1.38) are out of the money and add nothing; no restricted or performance units, no convertibles; the 12,659 expected ESPP shares are ignored. Diluted = 95.43M. The option prices are given only as an average, so some options may be below $1.05 (not found). At the mean analyst target of $4.00 the diluted count would be about 132.5M: warrants 41.955M x (1 - 1.21/4) = 29.26M, options 16.845M x (1 - 2.148/4) = 7.80M. Warrant reset (8-K of 2 Sep 2026): from the company's first announcement of the FDA's decision on whether to accept the NDA, whichever way it goes, the warrant price resets to the greater of 33% of $1.21 ($0.3993) and the lower of the then price and the five-day average price after the announcement, with the share count rising so that the total exercise price stays $50,765,550; at the floor that is about 127.14M shares (41,955,000 x 1.21 / 0.3993). Only if the NDA is accepted, between day 30 and day 60 after the announcement, may the company require up to half to be exercised for cash (about $25.4M), and the 8-K says warrants not exercised under that call become void (the warrant form was not read). sharesDilutedM uses today's count, because the reset depends on a filing not yet made and an FDA decision not yet given; with the reset at the floor and every warrant exercised (95.43M + 127.14M = 222.57M shares and $50.8M more cash, which counts toward the $70M raise and leaves $19.2M to raise) the model value is $0.44 a share and the value after costs $0.16; with the reset at $1.05 and every warrant exercised they are $0.68 and $0.24. The $43.6M warrant liability is an accounting value of the warrants, settled in shares, and is not debt.",
+  "cashUSDm": 108.5,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes, royalty financing or contingent consideration (Q3 10-Q). Total liabilities of $54.3M at 30 Sep 2026 are the non-cash warrant liability of $43.6M (counted as possible dilution above, not debt), accrued expenses $8.9M, payables $1.6M and a lease of $0.1M (the Princeton sublease ends 28 Feb 2027). No royalty or milestone is owed on rezatapopt; no fixed purchase commitments were disclosed.",
+  "quarterlyOpexUSDm": 20.1,
+  "runwayGuidance": "Q3 2026 release and 10-Q (10 Nov 2026): $108.5M of cash, equivalents and marketable securities is expected to fund operations into the first quarter of 2028, extended from through the second quarter of 2027 by the September 2026 offering (about $50.8M gross, $46.9M net, at $1.21 a share with one warrant each). The 30 Jun 2026 10-Q carried a going-concern doubt; the 30 Sep 2026 10-Q removed it. Operating cash use was $52.4M in the first nine months of 2026 ($19.7M, $14.6M and $18.2M by quarter) and $73.6M in 2025. A new at-the-market programme of up to $75M (Jefferies, 3% commission) was filed on 11 Dec 2026, naming commercialization expenses among the uses; no sales under it found. No guidance on spending, launch cost or profitability.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 4.0,
+  "analystRatingSummary": "5 analysts (stockanalysis.com, targets updated 20 Nov 2026, secondary): all Strong Buy; targets $3.00 to $5.00, mean and median $4.00. Consensus 2027 revenue $4.77M (Yahoo, 4 analysts) or $4.89M (stockanalysis.com); 2027 EPS -$0.94 (3 analysts). Brokers named in search summaries only (not opened): Jefferies, H.C. Wainwright and TD Cowen at Buy with $5 targets for the first two, Ladenburg Thalmann at Buy with $3 (8 Jul 2026). On this model the $4.00 target needs about $491M of peak sales on today's share count, about $695M on the 132.5M shares that would exist at $4.00 (that count already uses the exercise money, so the money is not added again).",
+  "cashNote": "Reported: cash $20.0M, current marketable securities $82.6M and non-current $6.0M = $108.5M at 30 Sep 2026 ($19,994K + $82,566K + $5,955K; Q3 10-Q and SEC XBRL figures). Nothing received since the balance sheet: no sales under the new at-the-market programme were found, no other receipt was disclosed and nothing was filed after 11 Dec 2026. Cash used since 30 Sep 2026 (about $15.6M to 18 Dec 2026 at the third quarter's $18.2M of operating cash use, leaving about $93M) is not deducted here; it is counted in the raise. No restricted cash."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax: federal net operating losses of $290.0M at 31 Dec 2025 ($262.5M with no expiry), state losses (New Jersey $97.5M, California $4.9M, Massachusetts $6.3M, Arizona $0.5M) and about $16.1M of research credits, under a full valuation allowance and subject to Section 382 limits; the tracker taxes all profit at 21% and does not value tax losses, so this is unvalued upside. The company has received $18.4M to date from selling New Jersey losses (the last benefit, $2.2M, in 2025); further sales are possible but none is contracted, so none is counted. Not valued for lack of data: one undisclosed preclinical solid-tumour programme and other p53 targets (no dates), and the companion-test partnership with Foundation Medicine (terms not found). No royalty interests, listed stakes or priority review voucher.",
+ "thesis": {
+  "bull": [
+   "In the pivotal single-arm trial 48% of 65 women with platinum-resistant ovarian cancer responded, for a median 10.4 months (the whole ovarian cohort of 101 had a median of four prior lines), against about 12% for single-agent chemotherapy, and the rate has held across four data cuts.",
+   "First in its class: no other drug restoring mutant p53 is past Phase 1/2, and the company owns rezatapopt outright with no royalties, patents to 2037 to 2043 and orphan designation.",
+   "The company says FDA feedback supports an accelerated-approval NDA on the Phase 2 data, planned for the first quarter of 2027, and it has a companion test partner and a commercial head in place.",
+   "Responses in eight tumour types (21% in lung, 17% in breast, 45% of 11 in endometrial) point to uses beyond ovarian cancer that this model gives no value; Y220C is in about 0.4% of solid tumours (one study) to about 1% (company).",
+   "The market value ($100.2M) is $8.3M below the $108.5M of cash reported at 30 Sep 2026 (about $93M is left on 18 Dec 2026); adding the $75.8M present value of the spending the model leaves out, the market pays about $67.5M for rezatapopt."
+  ],
+  "bear": [
+   "Every published response is the investigators' reading; the registered primary endpoint, independent review, has not been reported, and no survival data or confidence interval have been given.",
+   "The group is small: about 3.5% of the roughly 12,450 women a year who die of ovarian cancer, and only those tested are found; on the model peak sales are about $32M in the US, too little to repay development and a launch.",
+   "No confirmatory trial is registered, while the standard in platinum-resistant disease is moving to drugs with randomized survival benefit (Lifyorli approved, Rina-S positive in Phase 3).",
+   "Cash lasts into the first quarter of 2028, before sales can cover costs; a $75M at-the-market programme is in place and the September warrants reset after the FDA's decision on accepting the application, whichever way it goes, to as low as $0.40, which could add about 127M shares.",
+   "The shares fell 33% on the day of the final Phase 2 data with no reason given."
+  ],
+  "keyDebate": "Is rezatapopt a small accelerated-approval drug for a few hundred US women a year with Y220C platinum-resistant ovarian cancer (about $32M of peak sales on this model, which does not repay its costs), or the first of a tumour-agnostic class in a mutation found in up to 1% of cancers? The price needs about $105M of peak sales on this model, the analysts' $4 target about $491M."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-05",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early March 2027 (estimated from the 6 Mar 2026 date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results: year-end cash, runway, use of the at-the-market programme and the NDA timing",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Runway still into 2028 or later, little sold under the at-the-market programme, NDA submission confirmed for the quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526454467/pmvp-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "NDA submission for accelerated approval of rezatapopt in TP53 Y220C platinum-resistant/refractory ovarian cancer",
+   "assetId": "rezatapopt-tp53-y220c-proc",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 92,
+   "winLooksLike": "Submitted in the quarter with the independent-review response rate, a companion test filing by Foundation Medicine and a confirmatory trial named.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526470247/d169492dex991.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mar 2027 (registry primary completion)",
+   "certainty": "estimated",
+   "event": "Drug-interaction study in Y220C patients completes (NCT07372625; label wording on interactions)",
+   "assetId": "rezatapopt-tp53-y220c-proc",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "No interaction large enough to need dose changes for common drugs.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07372625"
+  },
+  {
+   "date": "2027-05-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "Response by independent central review in the primary ovarian population, the registered primary endpoint, disclosed (at a meeting or with the filing)",
+   "assetId": "rezatapopt-tp53-y220c-proc",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Independent review at 40% or more of the 65 patients, with a lower confidence bound above 30% and a median response of 8 months or longer.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT04585750"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "About 60 days after submission (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the NDA: acceptance, priority or standard review, goal date; the company's first announcement of the decision, whichever way it goes, resets the September 2026 warrants to as low as $0.3993",
+   "assetId": "rezatapopt-tp53-y220c-proc",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 87,
+   "winLooksLike": "Accepted with priority review and no advisory committee; the five-day average price after the announcement well above $0.40, so the reset adds fewer shares.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526378838/d113784d8k.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Day 30 to 60 after acceptance (estimated)",
+   "certainty": "estimated",
+   "event": "Company may require up to half of the reset warrants to be exercised for cash (about $25.4M; up to about 63.6M shares at the floor)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "Exercise at a reset price well above the $0.3993 floor, bringing cash with fewer new shares.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526378838/d113784d8k.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "Confirmatory trial for accelerated approval described or registered",
+   "assetId": "rezatapopt-tp53-y220c-proc",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "A randomized trial against investigator's choice in Y220C ovarian cancer, enrolling before the FDA decision, at a cost the company can fund.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526095014/pmvp-20251231.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Mid 2027 to Q1 2028 (my estimate; runway guided into Q1 2028)",
+   "certainty": "estimated",
+   "event": "Equity raise for the launch: at-the-market sales, an offering or the warrant call (I assume $70M in all, any warrant money included: 141.4M new shares at the model value)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "Money raised after acceptance at a price above $1.05, or an ex-US licence that pays up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526494496/d186779d8k.htm"
+  },
+  {
+   "date": "2027-08-27",
+   "windowEnd": "2027-08-27",
+   "dateLabel": "27 Aug 2027 (registry primary completion)",
+   "certainty": "estimated",
+   "event": "Phase 1b of rezatapopt with azacitidine in TP53 Y220C AML/MDS completes (NCT06616636, MD Anderson; safety endpoint)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Safe combination with responses in a group with very poor outcomes.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06616636"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 (priority review) to Q1 2028 (standard review), my estimate",
+   "certainty": "estimated",
+   "event": "FDA decision on accelerated approval of rezatapopt in TP53 Y220C platinum-resistant ovarian cancer, with the companion test",
+   "assetId": "rezatapopt-tp53-y220c-proc",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 69,
+   "winLooksLike": "Approval for Y220C platinum-resistant ovarian cancer after one or more prior lines, with FoundationOne CDx approved as the companion test and no boxed warning.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526095014/pmvp-20251231.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "31 Dec 2027 (registry study completion)",
+   "certainty": "estimated",
+   "event": "PYNNACLE study completion: final data on all cohorts, including lung, breast and endometrial cancer",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Responses in other tumour types firm enough for the company to plan a second filing.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT04585750"
+  }
+ ],
+ "assets": [
+  {
+   "id": "rezatapopt-tp53-y220c-proc",
+   "drug": "rezatapopt",
+   "brand": "none yet",
+   "codes": "PC14586",
+   "indication": "Platinum-resistant or refractory ovarian, fallopian tube or primary peritoneal cancer with the TP53 Y220C mutation, after standard therapy",
+   "modality": "oral small molecule",
+   "target": "p53 (Y220C mutant)",
+   "mechanism": "A first-in-class oral small molecule that binds the pocket the Y220C mutation opens in the p53 protein, restores the normal shape and so restores p53's tumour-suppressor function; it spares normal p53. Taken as 2000 mg once a day with food. The mutation is found with a tumour DNA test; FoundationOne CDx (Foundation Medicine, partnership since May 2024) is being developed as the companion test.",
+   "stage": "Phase 3",
+   "stageDetail": "PYNNACLE (NCT04585750) is a Phase 1/2, open-label, single-arm trial; its Phase 2 part has five monotherapy cohorts (ovarian, lung, breast, endometrial, other solid tumours) at about 70 sites, an estimated 300 patients, and registered primary endpoints of response by blinded independent central review in the ovarian cohort and across all cohorts. The company calls the Phase 2 pivotal; it is staged Phase 3 here by the tracker's convention for a registrational single-arm study (as the DNLI, CLRB and ETRA records do). The primary ovarian analysis (data cut 4 Sep 2026) was presented on 20 Nov 2026, with responses judged by the trial's own investigators; the independent-review result has not been reported. Registry primary completion 15 Dec 2026 and study completion 31 Dec 2027. The company plans an NDA for accelerated approval in TP53 Y220C platinum-resistant/refractory ovarian cancer in the first quarter of 2027 and said on 31 Aug 2026 that FDA feedback at a recent meeting supports filing on the Phase 2 data (meeting type and date not given). No confirmatory trial is registered or described in any company document read.",
+   "designations": "Fast Track (October 2020, TP53 Y220C solid tumours); Orphan Drug (2 Mar 2026, TP53 Y220C ovarian, fallopian tube and primary peritoneal cancer). No Breakthrough Therapy designation found.",
+   "rights": "Wholly owned worldwide: the patents are the company's own and no in-licence, royalty or milestone obligation was found (10-K). Foundation Medicine develops the companion test under a May 2024 partnership whose financial terms were not found. Merck supplies pembrolizumab for a combination cohort. Contract manufacturers, not named, make the drug.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "Owned and sold by PMV in the United States only, the only market modelled (no partner or plan outside the US; see the peak-sales basis). My estimate at maturity: cost of goods about 5% (a high-dose tablet, 730 g a patient-year), distribution, specialty pharmacy and patient support about 5%, and selling, marketing, market access, medical affairs and safety about $16M a year, about 50% of $32M of sales, for a small team calling on gynaecologic oncologists (my estimate; the company gives no launch budget) = about 40%. No royalties are owed. The tracker's cancer drugs sold by their owners carry 42% to 55% (RLAY 42, IAM 44, CELC 46, OLMA 50 to 55) on sales of $200M to $2B; a launch this small carries a fixed field cost that is a larger share of sales, so I go below that range; Inhibrx's ozekibart, the tracker's nearest small first launch, carries 38%. At 45% the model value is $0.53 a share. The engine also ramps the margin up over the first three years on the market.",
+   "peakSalesUSDm": 32,
+   "peakSalesBasis": "My estimate, bottom up, US only: $32M in about 2032 if approved. Patients: about 12,450 US deaths from ovarian cancer a year (ACS 2026); almost every woman who dies of the disease passes through platinum-resistant disease (my assumption), so I use deaths as the yearly count reaching it (no published PROC count was found). The mutation is in about 3% of ovarian cancers (company) and 3.7% of high-grade serous cancers (JCO Precision Oncology, 856 US patients); I take 3.5%: about 436 women a year. 85% of them fit for further treatment = about 370. Found by testing: 35% of US patients with newly diagnosed advanced cancer had evidence of molecular testing in 2018 to 2022, rising from 32% to 39% (JAMA Network Open); that is an all-cancer figure and testing in ovarian cancer is likely higher, so 50% by the peak year with a companion test and a drug that needs it is a cautious figure = about 185 (at 65% the peak is about $42M and the model value $0.57 a share). Share who take rezatapopt at some point after platinum resistance: 75%, because it is an oral drug for a defined group and can be given before or after Elahere, Lifyorli or chemotherapy = about 139 starts a year. Time on drug: about 8 months, my estimate from the trial (48% respond for a median 10.4 months, about 35% more have stable disease, 17% progress early; no progression-free survival reported) = about 92 patient-years. Net price: about $350,000 a year, by reference to the tracker's Genmab record (about $20,000 net a three-week cycle for Rina-S, about $347,000 a year), Lifyorli's list price of $37,900 for four weeks ($492,700 a year if taken all year) and Elahere's Medicare payment limit of $71.58 a mg; these are infused drugs, while oral comparables list at about $24,000 to $30,000 a month, so the figure leans on infused prices; the company says only that it would price at a significant premium to generic drugs. 92 x $350,000 = about $32M. Which figures are the company's: the 3% frequency and about 1,900 second-line-or-later Y220C ovarian patients in the US and the four largest EU countries with the UK, which with about 40% in the US (my estimate) is about 760, of whom I would expect about half to be platinum-resistant, close to my 436. Outside the US: left out; the company has no partner or plan there, and Europe and Japan patient counts were not found; a partner would add a royalty I do not count. Hard evidence: Elahere, for FRalpha-positive PROC, sold $633M in nine months of 2026, and Lifyorli $91.4M in its second quarter; rezatapopt's group is about 3.5% of PROC. Published: GlobalData put US revenue at about $50M by 2036 (December 2024, dated); consensus 2027 revenue is $4.8M to $4.9M (four or five analysts, secondary); no peak figure was found. At half my figure ($16M) the model value is $0.37 a share; at GlobalData's $50M it is $0.63; with the patients found by testing at half and at twice my 50% (peak $16M and $64M) it is $0.37 and $0.74; with the price a third lower ($21M) it is $0.41. Not in this figure: the other Y220C tumours (no filing planned; text in researchNotes) and earlier lines of ovarian cancer.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.0,
+   "yearsToPeak": 4,
+   "loeYear": 2040,
+   "loeBasis": "2040, my estimate. The company's US patents expire between 2037 and 2043 before any extension (10-K Business section; a risk factor says through 2037); the family that appears to cover the compound includes US 11,339,141 B2, granted 24 May 2022, anticipated expiry 17 Feb 2037 (Google Patents; claim 1 not seen, so not confirmed). A patent term extension counts only time after the patent's grant, so it would add about three years, to about early 2040; later families run to 2043. Orphan exclusivity runs seven years, to about 2035. I take 2040, the base patent with about three years of extension. Without an extension (2037) the model value is $0.45 a share; at 2038 it is $0.47.",
+   "remainingDevCostUSDm": 90,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 48,
+   "posRationale": "Base 48%: the figure the tracker's peer records use for a cancer drug in Phase 3 (CELC 48, BCAX 48, ORIC 47, IMRX 45), below the rules file's generic 60%, the cautious reading. The daily rules lift a drug to at least 85% after a positive pivotal readout with no safety signal, but a result that is only part of the picture may raise the odds by at most 25 points and to no more than 75%; this is such a result, because the registered primary endpoint (response by independent review) has not been reported. Up 20 points: a confirmed response rate of 48% (31 of 65; 1 complete, 30 partial) in the primary ovarian population (the whole ovarian cohort of 101 had a median of four prior lines and was 97% platinum-resistant or refractory), against about 12% for single-agent chemotherapy (AURELIA, as cited); responses lasting a median 10.4 months and disease control in 83%; the rate has held across four data cuts (46%, 50%, 44% and 46% at earlier cuts); 6% stopped for side effects; the company says FDA feedback supports an accelerated-approval NDA on these data; Fast Track and Orphan designations. Down 13 points: 5 because every published response is the investigators' own reading and independent review often reads fewer responses; 4 because no confirmatory trial is registered or described, which accelerated approval requires; 2 because the primary set is 65 patients with no confidence interval, progression-free or overall survival published; 2 because the standard in platinum-resistant ovarian cancer is moving to drugs with randomized survival benefit (Elahere, Lifyorli approved in March 2026, and Rina-S's positive Phase 3 of October 2026), which raises the bar for an approval on response alone (my inference), and the companion test must be approved with the drug. Result 55%. Peers: Nurix's bexobrutideg (60%, a single-arm pivotal trial on response in a class validated by approved drugs) sits above; Electra's ipsoprubart (40%, single-arm against an external control, plant under regulatory action) and Cellectar's iopofosine (40%, where the FDA asked for a dosimetry trial) sit below; Denali's DNL126 (70%, a marker the FDA agreed may support accelerated approval) sits above. Next decisive event, 80%: the NDA is submitted in the first quarter of 2027 and accepted for review (about 92% that it is submitted on time and 87% that it is accepted); approval after acceptance is then about 69% (55 / 80). Ten points more or less on approval gives $0.54 or $0.45 a share; certain approval gives $0.70 and refusal $0.25.",
+   "keyTrial": "PYNNACLE (NCT04585750): Phase 1/2, open label, single arm, started 29 Oct 2020; Phase 2 monotherapy at 2000 mg once daily with food in TP53 Y220C solid tumours without a KRAS single-nucleotide variant (except ovarian), five cohorts, about 70 sites, estimated 300 patients; primary endpoints response by blinded independent central review in the ovarian cohort and across all cohorts. Primary ovarian analysis: 65 patients with platinum-resistant or refractory disease after standard care (cutoff 4 Sep 2026). Phase 1 results are published (N Engl J Med, 26 Feb 2026, 77 patients).",
+   "efficacy": "Primary analysis, cutoff 4 Sep 2026, investigator-assessed: primary ovarian population (n=65) confirmed response rate 48% (31/65: 1 complete, 30 partial), median duration 10.4 months, disease control 83%; whole ovarian cohort 45% (45/101, including 4 unconfirmed partial responses); all tumours 36% (61/168, including 4 unconfirmed), median time to response 1.3 months, median duration 8.1 months; confirmed rates by cohort: lung 21% (4/19), breast 17% (3/18), endometrial 45% (5/11), other 21% (4/19), with confirmed responses in eight tumour types, all KRAS wild-type. 90% of 50 patients had at least a 50% fall in the mutant DNA in blood within 3 to 6 weeks. Earlier cuts in ovarian cancer: 46% (22/48, Sep 2025), 50% (24/48, early 2026), 44.4% (95% CI 32.7% to 56.6%) of 72 with median duration 8.2 months (Mar 2026), 46% (35/76) with median duration 10.0 months (May 2026); at the March cut the rate was similar after a PARP inhibitor (52.6%), after bevacizumab (43.9%) and with or without FRalpha (50.0% and 41.9%). Phase 1: 20% overall and 30% in KRAS wild-type tumours at doses of at least 1150 mg.",
+   "safety": "Safety population 180: mostly grade 1 or 2; side effects in more than 15% were nausea, fatigue, raised creatinine, vomiting, raised liver enzymes and anaemia; each grade 3 side effect in 7.2% or fewer; 11 patients (6%) stopped for side effects, 7 of them in ovarian cancer. At an earlier cut (n=141): nausea 41.8%, fatigue 25.5%, raised creatinine 22.0%, anaemia 18.4% (5.7% grade 3), raised ALT 18.4% (5.7% grade 3, 1.4% grade 4), no deaths from treatment. In Phase 1, grade 3 or worse anaemia in 16%. Not reported: serious adverse events, deaths, dose reductions.",
+   "evidenceGaps": "Response by independent review, the registered primary endpoint, not reported; no confidence interval for the 48%, no progression-free or overall survival, no range of response duration; no confirmatory trial registered or described; the size of the data set the FDA asked for, the meeting type and date not disclosed; companion test filing status not found; results of the pembrolizumab combination not found; second TP53 mutations in cis with Y220C appear at progression (Cancer Discovery 2026). No randomized comparison with any approved drug.",
+   "nextCatalyst": "NDA submission for accelerated approval, first quarter of 2027 (guided); FDA filing decision about 60 days later (my estimate), which also triggers the warrant reset; an FDA decision about late 2027 on a priority review or early 2028 on a standard one (my estimate).",
+   "competition": "No approved drug targets the Y220C mutation. In platinum-resistant ovarian cancer: Elahere (mirvetuximab soravtansine, AbbVie; FRalpha-positive disease after 1 to 3 regimens; MIRASOL response 42% against 16%, overall survival 16.5 against 12.7 months; $633M of sales in nine months of 2026); Lifyorli (relacorilant with nab-paclitaxel, Corcept; approved 25 Mar 2026 after bevacizumab; overall survival 16 against 11.9 months; $91.4M in the third quarter of 2026); single-agent chemotherapy (response about 12%). Coming: Rina-S (rinatabart sesutecan, Genmab; RAINFOL-02 Phase 3 against chemotherapy regardless of FRalpha, progression-free hazard ratio 0.29 and overall survival 0.43, 23 Oct 2026; filing date not given) and raludotatug deruxtecan (Merck and Daiichi Sankyo, CDH6; response 50% at 5.6 mg/kg in Phase 2, Breakthrough designation, Phase 3 of about 710 patients). Other Y220C drugs are all in Phase 1 or 1/2 with no published efficacy: JAB-30355 (Jacobio), GenSci128 (Changchun GeneScience), NTS071 (Nutshell) and LG00313112 (LG Chem, not yet recruiting); Frontier Medicines is developing p53 activators. Rezatapopt's 48% is numerically above MIRASOL's 42%, across trials, in patients with more prior lines, but without a randomized control or survival data.",
+   "categoryName": "Platinum-resistant ovarian cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Elahere (mirvetuximab soravtansine), Lifyorli (relacorilant) with nab-paclitaxel, Rina-S (rinatabart sesutecan; Phase 3 positive), raludotatug deruxtecan (Phase 3), single-agent chemotherapy; Y220C reactivators JAB-30355, GenSci128, NTS071 and LG00313112 (Phase 1 or 1/2).",
+   "risks": [
+    "Independent review reads materially fewer responses than the investigators' 48%",
+    "The FDA asks for a confirmatory randomized trial to be under way before it grants accelerated approval, or for a randomized trial instead",
+    "Few patients are tested for the mutation, so the drug reaches a small share of an already small group",
+    "Rina-S and other drugs with randomized survival benefit reset the standard of care before launch",
+    "Resistance through second TP53 mutations shortens time on treatment",
+    "Cash lasts into the first quarter of 2028 only, and the warrant reset after the FDA's decision on accepting the application adds up to about 127M shares"
+   ],
+   "sources": [
+    {
+     "name": "PMV release: PYNNACLE Phase 2 primary analysis at ENA 2026 (8-K Exhibit 99.1)",
+     "date": "2026.11.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526470247/d169492dex991.htm"
+    },
+    {
+     "name": "PMV release: interim ovarian data and FDA feedback (8-K Exhibit 99.1)",
+     "date": "2026.08.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526376723/d441751dex991.htm"
+    },
+    {
+     "name": "PMV preliminary prospectus supplement (424B5): prevalence and FDA feedback",
+     "date": "2026.08.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526376860/d95425d424b5.htm"
+    },
+    {
+     "name": "PMV Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526454467/pmvp-ex99_1.htm"
+    },
+    {
+     "name": "PMV 10-K for 2025",
+     "date": "2026.03.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526095014/pmvp-20251231.htm"
+    },
+    {
+     "name": "PMV FY2025 results release (8-K Exhibit 99.1; orphan designation)",
+     "date": "2026.03.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526095094/pmvp-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04585750 (PYNNACLE)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT04585750"
+    },
+    {
+     "name": "Phase 1 study of rezatapopt, N Engl J Med 394(9):872-883",
+     "date": "2026.02.26",
+     "url": "https://doi.org/10.1056/NEJMoa2508820"
+    },
+    {
+     "name": "Resistance to rezatapopt, Cancer Discov 16(4):677-685",
+     "date": "2026.04.01",
+     "url": "https://doi.org/10.1158/2159-8290.CD-25-1761"
+    },
+    {
+     "name": "Targeted Oncology: rezatapopt 48% ORR in TP53 Y220C ovarian cancer (ENA 2026; secondary)",
+     "date": "2026.11.23",
+     "url": "https://www.targetedonc.com/view/rezatapopt-shows-48-orr-in-tp53-y220c-mutated-ovarian-cancer"
+    },
+    {
+     "name": "CancerNetwork: durable responses in TP53 Y220C PROC (ENA 2026; secondary)",
+     "date": "2026.11.20",
+     "url": "https://www.cancernetwork.com/view/rezatapopt-shows-durable-responses-in-tp53-y220c-mutated-proc"
+    },
+    {
+     "name": "Targeted Oncology: SGO 2026 ovarian interim and subgroups (secondary)",
+     "date": "2026.04.17",
+     "url": "https://www.targetedonc.com/view/rezatapopt-achieves-antitumor-activity-across-subgroups-in-tp53-y220c-positive-ovarian-cancer"
+    },
+    {
+     "name": "Google Patents: US 11,339,141 B2 (anticipated expiry 17 Feb 2037)",
+     "date": "2026.12.18",
+     "url": "https://patents.google.com/patent/US11339141B2/en"
+    },
+    {
+     "name": "American Cancer Society: ovarian cancer key statistics (2026)",
+     "date": "2026.01.13",
+     "url": "https://www.cancer.org/cancer/types/ovarian-cancer/about/key-statistics.html"
+    },
+    {
+     "name": "TP53 Y220C in high-grade serous ovarian cancer (clinicogenomic study), JCO Precis Oncol 9:e2400832",
+     "date": "2025.09.01",
+     "url": "https://doi.org/10.1200/PO-24-00832"
+    },
+    {
+     "name": "Biomarker testing in newly diagnosed advanced cancer, JAMA Netw Open 8(7):e2519963",
+     "date": "2025.07.01",
+     "url": "https://doi.org/10.1001/jamanetworkopen.2025.19963"
+    },
+    {
+     "name": "AbbVie Q3 2026 results (8-K Exhibit 99.1; Elahere net revenues)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
+    },
+    {
+     "name": "FDA approves relacorilant with nab-paclitaxel for platinum-resistant ovarian cancer",
+     "date": "2026.03.25",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-relacorilant-nab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or"
+    },
+    {
+     "name": "Corcept Q3 2026 results (8-K Exhibit 99.1; Lifyorli revenue)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001088856/000162828026069494/cort110326ex991pressrelease.htm"
+    },
+    {
+     "name": "pharmaphorum: Lifyorli approval, list price and analyst estimates (secondary)",
+     "date": "2026.03.26",
+     "url": "https://pharmaphorum.com/news/corcept-gets-fda-ok-first-class-ovarian-cancer-drug"
+    },
+    {
+     "name": "Genmab: RAINFOL-02 Phase 3 topline for Rina-S (Ritzau copy of company release)",
+     "date": "2026.10.23",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15244266/genmab-as?publisherId=90446"
+    },
+    {
+     "name": "Merck release: raludotatug deruxtecan REJOICE-Ovarian01 Phase 2 part",
+     "date": "2025.10.19",
+     "url": "https://www.merck.com/news/raludotatug-deruxtecan-demonstrated-clinically-meaningful-response-rates-in-patients-with-recurrent-platinum-resistant-ovarian-primary-peritoneal-or-fallopian-tube-cancer-in-phase-2-part-of-rejoice-o/"
+    },
+    {
+     "name": "GlobalData via Pharmaceutical Technology: rezatapopt net present value page (secondary, dated)",
+     "date": "2024.12.13",
+     "url": "https://www.pharmaceutical-technology.com/data-insights/rezatapopt-pmv-pharmaceuticals-net-present-value/"
+    },
+    {
+     "name": "Yahoo Finance analysis page: 2027 revenue and EPS consensus (secondary)",
+     "date": "2026.12.18",
+     "url": "https://finance.yahoo.com/quote/pmvp/analysis"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PMV 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526454471/pmvp-20260930.htm"
+  },
+  {
+   "name": "PMV Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526454467/pmvp-ex99_1.htm"
+  },
+  {
+   "name": "PMV 10-Q for the quarter ended 30 Jun 2026 (going-concern doubt)",
+   "date": "2026.08.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526350448/pmvp-20260630.htm"
+  },
+  {
+   "name": "PMV Q2 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.08.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526350445/pmvp-ex99_1.htm"
+  },
+  {
+   "name": "PMV 10-K for 2025",
+   "date": "2026.03.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526095014/pmvp-20251231.htm"
+  },
+  {
+   "name": "PMV FY2025 results release (8-K Exhibit 99.1; orphan designation)",
+   "date": "2026.03.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526095094/pmvp-ex99_1.htm"
+  },
+  {
+   "name": "PMV release: PYNNACLE Phase 2 primary analysis at ENA 2026 (8-K Exhibit 99.1)",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526470247/d169492dex991.htm"
+  },
+  {
+   "name": "PMV 8-K (Item 8.01, PYNNACLE update)",
+   "date": "2026.11.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526470247/d169492d8k.htm"
+  },
+  {
+   "name": "PMV release: interim ovarian data and FDA feedback (8-K Exhibit 99.1)",
+   "date": "2026.08.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526376723/d441751dex991.htm"
+  },
+  {
+   "name": "PMV 8-K: underwriting agreement, offering and warrant terms (reset and mandatory exercise)",
+   "date": "2026.09.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526378838/d113784d8k.htm"
+  },
+  {
+   "name": "PMV preliminary prospectus supplement (424B5): prevalence and FDA feedback",
+   "date": "2026.08.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526376860/d95425d424b5.htm"
+  },
+  {
+   "name": "PMV 8-K: at-the-market programme of up to $75M (Jefferies)",
+   "date": "2026.12.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526494496/d186779d8k.htm"
+  },
+  {
+   "name": "PMV prospectus supplement (424B5) for the at-the-market programme (options, net tangible book value)",
+   "date": "2026.12.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526494457/d155984d424b5.htm"
+  },
+  {
+   "name": "PMV 8-K: new director (option grant)",
+   "date": "2026.10.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699382/000119312526413254/d174662d8k.htm"
+  },
+  {
+   "name": "SEC XBRL company facts for PMV Pharmaceuticals (CIK 1699382)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001699382.json"
+  },
+  {
+   "name": "SEC EDGAR submissions list for PMV Pharmaceuticals (CIK 1699382)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001699382.json"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04585750 (PYNNACLE)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT04585750"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06616636 (rezatapopt with azacitidine in TP53 Y220C AML/MDS)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06616636"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07372625 (drug-interaction study)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07372625"
+  },
+  {
+   "name": "Phase 1 study of rezatapopt, N Engl J Med 394(9):872-883",
+   "date": "2026.02.26",
+   "url": "https://doi.org/10.1056/NEJMoa2508820"
+  },
+  {
+   "name": "Resistance to rezatapopt, Cancer Discov 16(4):677-685",
+   "date": "2026.04.01",
+   "url": "https://doi.org/10.1158/2159-8290.CD-25-1761"
+  },
+  {
+   "name": "Targeted Oncology: rezatapopt 48% ORR in TP53 Y220C ovarian cancer (ENA 2026; secondary)",
+   "date": "2026.11.23",
+   "url": "https://www.targetedonc.com/view/rezatapopt-shows-48-orr-in-tp53-y220c-mutated-ovarian-cancer"
+  },
+  {
+   "name": "CancerNetwork: durable responses in TP53 Y220C PROC (ENA 2026; secondary)",
+   "date": "2026.11.20",
+   "url": "https://www.cancernetwork.com/view/rezatapopt-shows-durable-responses-in-tp53-y220c-mutated-proc"
+  },
+  {
+   "name": "Targeted Oncology: SGO 2026 ovarian interim and subgroups (secondary)",
+   "date": "2026.04.17",
+   "url": "https://www.targetedonc.com/view/rezatapopt-achieves-antitumor-activity-across-subgroups-in-tp53-y220c-positive-ovarian-cancer"
+  },
+  {
+   "name": "ASCO Post: ASCO Breakthrough 2026 abstract on rezatapopt in ovarian cancer (secondary)",
+   "date": "2026.08.25",
+   "url": "https://ascopost.com/articles/2026/08-august/rezatapopt-shows-activity-in-tp53-y220c-mutated-advanced-ovarian-cancer/"
+  },
+  {
+   "name": "Google Patents: US 11,339,141 B2 (anticipated expiry 17 Feb 2037)",
+   "date": "2026.12.18",
+   "url": "https://patents.google.com/patent/US11339141B2/en"
+  },
+  {
+   "name": "PMV pipeline page (undated)",
+   "date": "2026.12.18",
+   "url": "https://www.pmvpharma.com/pipeline/"
+  },
+  {
+   "name": "American Cancer Society: ovarian cancer key statistics (2026)",
+   "date": "2026.01.13",
+   "url": "https://www.cancer.org/cancer/types/ovarian-cancer/about/key-statistics.html"
+  },
+  {
+   "name": "TP53 Y220C in high-grade serous ovarian cancer (clinicogenomic study), JCO Precis Oncol 9:e2400832",
+   "date": "2025.09.01",
+   "url": "https://doi.org/10.1200/PO-24-00832"
+  },
+  {
+   "name": "Biomarker testing in newly diagnosed advanced cancer, JAMA Netw Open 8(7):e2519963",
+   "date": "2025.07.01",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2025.19963"
+  },
+  {
+   "name": "TP53 Y220C in non-small cell lung cancer (ETOP study), J Thorac Oncol",
+   "date": "2026.10.20",
+   "url": "https://doi.org/10.1016/j.jtho.2026.106162"
+  },
+  {
+   "name": "AbbVie Q3 2026 results (8-K Exhibit 99.1; Elahere net revenues)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
+  },
+  {
+   "name": "ASCO Post: FDA full approval of mirvetuximab soravtansine (MIRASOL; secondary)",
+   "date": "2024.03.22",
+   "url": "https://ascopost.com/news/march-2024/fda-approves-mirvetuximab-soravtansine-gynx-for-epithelial-ovarian-fallopian-tube-or-primary-peritoneal-cancer"
+  },
+  {
+   "name": "PayerPrice: J9063 (Elahere) Medicare payment limit, October 2026 ASP (secondary)",
+   "date": "2026.10.01",
+   "url": "https://payerprice.com/rates/J9063-HCPCS-fee-schedule"
+  },
+  {
+   "name": "FDA approves relacorilant with nab-paclitaxel for platinum-resistant ovarian cancer",
+   "date": "2026.03.25",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-relacorilant-nab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or"
+  },
+  {
+   "name": "Corcept Q3 2026 results (8-K Exhibit 99.1; Lifyorli revenue)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001088856/000162828026069494/cort110326ex991pressrelease.htm"
+  },
+  {
+   "name": "pharmaphorum: Lifyorli approval, list price and analyst estimates (secondary)",
+   "date": "2026.03.26",
+   "url": "https://pharmaphorum.com/news/corcept-gets-fda-ok-first-class-ovarian-cancer-drug"
+  },
+  {
+   "name": "Genmab: RAINFOL-02 Phase 3 topline for Rina-S (Ritzau copy of company release)",
+   "date": "2026.10.23",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15244266/genmab-as?publisherId=90446"
+  },
+  {
+   "name": "Merck release: raludotatug deruxtecan REJOICE-Ovarian01 Phase 2 part",
+   "date": "2025.10.19",
+   "url": "https://www.merck.com/news/raludotatug-deruxtecan-demonstrated-clinically-meaningful-response-rates-in-patients-with-recurrent-platinum-resistant-ovarian-primary-peritoneal-or-fallopian-tube-cancer-in-phase-2-part-of-rejoice-o/"
+  },
+  {
+   "name": "AbbVie completes acquisition of ImmunoGen",
+   "date": "2024.02.12",
+   "url": "https://news.abbvie.com/2024-02-12-AbbVie-Completes-Acquisition-of-ImmunoGen"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com; secondary)",
+   "date": "2026.11.20",
+   "url": "https://stockanalysis.com/stocks/pmvp/forecast/"
+  },
+  {
+   "name": "Yahoo Finance analysis page: 2027 revenue and EPS consensus (secondary)",
+   "date": "2026.12.18",
+   "url": "https://finance.yahoo.com/quote/pmvp/analysis"
+  },
+  {
+   "name": "GlobalData via Pharmaceutical Technology: rezatapopt net present value page (secondary, dated)",
+   "date": "2024.12.13",
+   "url": "https://www.pharmaceutical-technology.com/data-insights/rezatapopt-pmv-pharmaceuticals-net-present-value/"
+  },
+  {
+   "name": "RTTNews: interim ovarian data and $50.8M offering, stock down (secondary)",
+   "date": "2026.09.01",
+   "url": "https://www.rttnews.com/3687287/pmv-pharma-posts-interim-phase-2-pynnacle-ovarian-cancer-data-prices-50-8-mln-offering-stock-down.aspx"
+  },
+  {
+   "name": "Gravity Analytica blog: deep dive on PMV Pharmaceuticals (secondary, opinion)",
+   "date": "2026.11.20",
+   "url": "https://blog.gravityanalytica.com/p/deep-dive-pmv-pharmaceuticals-inc"
+  }
+ ],
+ "researchNotes": "Researched on request on 18 Dec 2026 from three fact files (finances; drugs, trials, regulation and patents; markets, rivals and analysts) compiled that day from SEC filings and their XBRL data, company releases (read as SEC exhibits or secondary copies, because the company's investor site refused automated reading), ClinicalTrials.gov, PubMed, rivals' filings and releases, and secondary pages marked as such. People are named by role only. The tracker's first-pass screen held no row for PMV Pharma, so there is no earlier quick figure to compare with. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): rezatapopt in platinum-resistant ovarian cancer -$61.2M; plus cash $108.5M = equity $47.3M; $0.50 per diluted share (-52.8% against $1.05). After costs $0.18 (-83.3%; present value of the spending $75.8M, a $70M raise at the model value of $0.495, 141.4M new shares, 148% of today's count); stress test $0.37 (-64.5%); stress test after costs $0.13 (-88.0%). With every approval certain $0.70. The main judgment calls. Shares: 75,534,742 common at 10 Nov 2026 plus 19,900,000 pre-funded warrants = 95.43M; warrants at $1.21 and options at a $2.17 average are out of the money at $1.05; arithmetic in sharesNote. Cash: $108.5M as reported at 30 Sep 2026; no proceeds since; the about $15.6M used to 18 Dec 2026 (third-quarter rate) is counted in the raise, not deducted from cash. Why the price is where it is: the shares fell 33.1% to $0.88 on 20 Nov 2026, the day of the final Phase 2 data; the company gave no reason and no newswire or analyst account was found; the headline rate (48% of 65) was not lower than the interim cuts (46% of 76 in August), but the release had no independent-review result, confidence interval or survival data, and one blog (opinion, unverified) blamed the warrant reset. What is known is that the warrants reset on the company's first announcement of the FDA's filing decision, whichever way it goes, to as low as $0.3993 with up to about 127M shares (only the forced exercise of up to half needs an acceptance); what is not known is why the market moved that day. Earlier moves: +22.3% and +24.1% on 26 and 27 Feb 2026 coincide with the Phase 1 paper in the New England Journal of Medicine and the ESGO ovarian data (my matching of dates); the stock fell when the $50.8M offering was announced with the August interim data (RTTNews, secondary); +16.8% on 30 Sep 2026 and +11.4% on 17 Dec 2026 have no event found. At $1.05 the market value is $8.3M below the cash reported at 30 Sep 2026; adding the $75.8M present value of the spending, the market pays about $67.5M for the drug; at 55% approval odds and this model's other inputs that implies about $105M of peak sales. Lines: one, rezatapopt in Y220C platinum-resistant ovarian cancer, the only use with a filing plan. The other Y220C tumours have patient data (confirmed response 21% of 19 in lung, 17% of 18 in breast, 45% of 11 in endometrial, 21% of 19 in other tumours, all KRAS wild-type) but no guided filing, trial plan or timeline (response by independent review across all cohorts is a registered primary endpoint, and the company's pipeline page calls the trial tumour-agnostic, but still no filing is guided), so they have no line and the value with them at zero is the model value; the 10-K says the company expects to seek approval initially at least as a second-line therapy, which I read as ovarian cancer first. The pembrolizumab combination cohorts (enrolment complete, no results) and the investigator-led azacitidine trial in AML/MDS (24 patients, primary completion 27 Aug 2027) have no results and no line; their costs are small and sit in the development estimate (PYNNACLE) or with the sponsor (MD Anderson). The undisclosed preclinical programme has no line; its cost is in the yearly spending. Odds: base 48% as for the peer Phase 3 cancer records, up 20 and down 13 to 55%, each step in the drug's rationale; the investigator-assessed result counts against until independent review is reported. Peak sales: bottom up from US deaths (12,450), the mutation (3.5%), treatment (85%), testing (50%), uptake (75%), 8 months on drug and $350,000 a year net = $32M; the 3% frequency and the 1,900 patients in the US and Europe are the company's claims. Outside the US: left out (no partner, no plan, no patient counts found). Obligations: none found; no royalty, milestone or priority review voucher to place. Margin 40%, owned, US only. Launch: NDA in the first quarter of 2027 (guided), acceptance about 60 days later, an eight-month priority review would give about November 2027 and a twelve-month standard review about March 2028 (review type not known; Fast Track allows rolling submission but no priority review has been granted), so launch is set at the start of 2028; the FDA has agreed only that the Phase 2 data can support a filing, as the company describes it. Years to peak 4: a small, defined group found by one test. Remaining development $90M, my estimate (range $75M to $115M): to the FDA decision about $50M, namely the rest of PYNNACLE to study completion at the end of 2027 with independent review (about $15M), the drug-interaction study and companion test (about $5M), the NDA, manufacturing validation and launch stock (about $10M; an orphan-only NDA pays no application fee), R&D staff on rezatapopt (about $16M) and other outside cost (about $4M), about what the runway guidance implies; plus a confirmatory randomized trial of about 150 patients at about $0.25M each, the per-patient cost and full charge of the BlossomHill record (about $38M). PYNNACLE is still recruiting (registry, verified December 2026): the Phase 2 monotherapy part still enrols, Phase 1 and the pembrolizumab combination are complete, and only the ovarian primary-analysis set was complete (by 14 Aug 2026); the estimated 300 patients cover every part (Phase 1 had 77, Phase 2 had 180 treated by 4 Sep 2026), so few remain to enrol. The engine charges all of it by launch, which is early for the confirmatory trial. The line is negative and stays negative with approval certain (-$42.2M): I looked again at the peak (it agrees with GlobalData's $50M by 2036 for the US and with the company's own patient count), the timing (a launch a year later, with spending to 2031, gives $0.51 and $0.10 after costs) and the cost (at $50M of development the model value is $0.89 and the line still negative), and it stands: on these inputs the ovarian label alone does not repay its development and launch. Raise: $70M from the cash schedule in raiseBasis (about $80M if approved); new shares at the model value. Currency: US dollars throughout. Warrants: today's count in sharesDilutedM; the reset at the floor, every warrant exercised and the warrant money counted toward the raise, as a named sensitivity ($0.44 model value, $0.16 after costs; reset at $1.05, $0.68 and $0.24). Sensitivities (each from the engine on one changed input): approval certain $0.70 ($0.31 after costs), refused $0.25 ($0.05); 45% $0.45, 65% $0.54; patients found by testing at half and twice (peak $16M and $64M) $0.37 and $0.74; price a third lower (peak $21M) $0.41; GlobalData's $50M $0.63; testing at 65% (peak about $42M) $0.57; launch a year later (2029) with spending to 2031 $0.51 ($0.10 after costs); exclusivity without an extension (2037) $0.45, at 2038 $0.47; margin 37% $0.48, 45% $0.53 and 53% $0.57; each $10M of peak sales about $0.08 a share; development $50M $0.89, $70M $0.69 ($0.31 after costs), $100M $0.40 ($0.12), $120M $0.20 ($0.03); raise none -$0.30 after costs, $40M $0.06, $60M $0.15, $80M $0.20; spending without stock compensation ($25.7M) $0.21 after costs; spending charged to 2033 -$0.04 after costs. Peak sales at which the model value equals $1.05: about $105M; at which the value after costs equals $1.05: about $209M; which the mean target of $4.00 needs: about $491M on 95.43M shares, about $695M on the 132.5M diluted shares at $4.00 (that count already uses the warrant and option cash, so the cash is not added again). Double counting: patients are counted once, in ovarian cancer only; the trial's failure risk is in the odds, not in the peak; R&D staff on rezatapopt are in its development cost and not in the yearly spending, and selling cost after launch is in the margin, except the launch loss of 2028 and 2029 beyond what the stepped margin leaves room for, which is in the yearly spending. Comparison with other records: the tracker's Genmab record counts about 20,000 US platinum-resistant treatment starts a year across lines (citing Corcept); mine counts women, not starts, from the 12,450 deaths, which is consistent with about 1.6 starts each. Its net price for Rina-S, about $20,000 a three-week cycle, is about $347,000 a year, the reference for my $350,000. It puts Elahere's 2025 sales at $690M and 2026 at about $850M (AbbVie guidance, secondary); the fact file gives $633M in nine months of 2026, consistent. No other record values a p53 or Y220C drug. Not found, and it matters: the independent-review response rate; a confirmatory trial; the FDA meeting type, date and data-set size; the share of ovarian cancer that becomes platinum-resistant and US patients treated a year (deaths used instead); an ovarian-only testing rate; European and Japanese patient counts; a launch budget; option exercise prices by tranche; the Foundation Medicine terms; whether claim 1 of US 11,339,141 covers the compound; whether Medicare negotiation would exempt the drug as an orphan; a published peak-sales estimate after 2024. Not verified: the GENIE and Tempus pan-cancer frequencies (search summaries only; not used); Jacobio's claim of efficacy signals for JAB-30355; the broker targets named only in search summaries; the AbbVie suit against Genmab over the Rina-S linker (from the Genmab record only). Second check, 18 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a reviewer in Fable decided between their proposals. Five inputs changed. Cash from $92.9M to $108.5M, the figure reported at 30 Sep 2026 ($19,994K + $82,566K + $5,955K), by the tracker's rule, which adjusts a reported balance only for financing or large payments since: nothing has been received since, and cash used since is counted in the raise. Remaining development from $70M to $90M: about $50M to the FDA decision, about what the runway guidance implies, plus a randomized confirmatory trial of about 150 patients at $0.25M each, the per-patient cost and full charge of the BlossomHill record ($38M in place of $25M); the checker's ground for the change, 120 patients still to enrol, does not hold, because the registry's 300 covers every part of the trial. Margin from 45% to 40%: about $16M a year of selling, access, medical affairs and safety on $32M of sales, near the 38% of Inhibrx's ozekibart, the tracker's nearest small first launch. Yearly spending from $25M to $29M: the draft's parts hold, and the launch loss of 2028 and 2029 (about $22M of selling cost beyond what the stepped margin leaves room for, weighted by the 55% odds, about $4M a year) is added, as the Monopar, Achieve and Palvella records charge it. Raise from $40M to $70M, the shortfall of a cash schedule from the balance sheet ($178.7M needed against $108.5M); it is rounded down because a larger raise lifts the printed value after costs, and about $80M would be needed if approved. Corrected in the text: PYNNACLE is still recruiting, its Phase 2 monotherapy part still enrols and few of the estimated 300 patients remain, where the text said enrolment had finished; the warrant reset follows the company's first announcement of the FDA's filing decision whichever way it goes, and only the forced exercise of up to half needs an acceptance (8-K of 2 Sep 2026); with the reset at the floor the values are $0.44 and $0.16 after costs, not $0.47 and $0.26, which counted the warrant money and the full raise both, and the warrant money is part of the $70M raise; the median of four prior lines and the 97% describe the whole ovarian cohort of 101, not the primary set of 65; a patent extension counts only time after the grant of 24 May 2022, about three years, not up to five, and the Medicare negotiation argument was dropped because a drug approved only for orphan uses is excluded (a secondary source); the 35% testing rate is an all-cancer figure, and the $350,000 price leans on infused drugs; Y220C is in about 0.4% of solid tumours (one study) to about 1% (company), not of all cancers; the $507M of peak sales for the $4.00 target counted the exercise money twice ($491M on today's count, $695M on 132.5M shares); the market value is $8.3M below the reported cash; the registered all-cohort primary endpoint and the company's tumour-agnostic description of the trial were added. Kept: approval odds of 55% (80% to the next event), peak sales of $32M, four years to peak, exclusivity to 2040, launch at the start of 2028, the Phase 3 stage, 95.43M shares, no milestones, debt or other assets, and spending to 2030. Not taken: the commercial checker's peak sales of $34M ($0.51) and three years to peak ($0.51), because both raise the value and no opened source supports them; his second line for other Y220C tumours (peak $40M, launch 2030), because no filing is guided and confirmed response outside ovarian cancer is 16 of 67; the odds checker's spending of $25M ($0.22 after costs), because the launch loss was outside it; his raise of $60M ($0.15 after costs) was taken in part. Values: the model value moves from $0.56 to $0.50 a share, after costs from $0.17 to $0.18, the stress test from $0.42 to $0.37 and the stress test after costs from $0.09 to $0.13; with every approval certain it is $0.70; the price needs about $105M of peak sales on the model and about $209M after costs. Limits: the value after costs is positive only because new shares are counted at the model value (-$0.30 with no raise, $0.06 at $40M, $0.20 at $80M); the warrants' fair value ($43.6M in the accounts at 30 Sep 2026, when the share price was $1.67) is in no reading, because the tracker counts warrants by the treasury-stock method; R&D staff after approval (about $12M a year) are charged nowhere; exclusivity counts a patent extension (without it, 2037 and $0.45). Checked again at the primary source on 18 Dec 2026, when the changes were applied: the cash parts at 30 Sep 2026 and the 75,534,742 shares at 10 Nov 2026 (SEC XBRL figures); no filing after 11 Dec 2026 (SEC filing list); the registry record of PYNNACLE (recruiting, response by independent review in the ovarian cohort and across all cohorts as primary endpoints, no Phase 3 of rezatapopt registered); the 8-K of 2 Sep 2026 on the reset trigger and the forced exercise. All held. Not re-checked: the 10-Q beyond its first part (R&D split, runway sentence, warrant note); the warrant form (what lapses; conditions on the forced exercise); the FDA wording of 31 Aug 2026; the patent's claims and the extension arithmetic; the orphan rule on Medicare negotiation; ovarian testing rates and oral drug prices; the share prices ($1.05 on 16 Dec 2026; the prospectus supplement of 11 Dec 2026 gives $1.25 for 10 Dec and the fact file a rise of 11.4% on 17 Dec); analysts' figures; rivals' facts. Web search was not used, so news since 4 Dec 2026 was checked on EDGAR and the registry only.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $1.05 the market value is $100.2M, $8.3M below the $108.5M of cash reported at 30 Sep 2026 (about $93M is left on 18 Dec 2026, after about $15.6M used at the third quarter's rate); adding the $75.8M present value of the spending the model leaves out, the market pays about $67.5M for rezatapopt. The model puts rezatapopt in ovarian cancer at -$61.2M (-$42.2M even if approval were certain), because $32M of US peak sales do not repay about $90M of remaining development and a launch, so the model value is $0.50 a share (-53%). The shares fell 33.1% to $0.88 on 20 Nov 2026, the day the final Phase 2 data were presented; the company gave no reason, the response rate was not lower than at earlier cuts, and the release gave no independent-review result, confidence interval or survival data. A blog named the warrant reset (up to about 127M new shares) as the likely cause, which is an opinion. The price equals the model value at about $105M of peak sales, so the market pays for more than the ovarian label modelled, most plausibly other Y220C tumours.",
+  "marketFears": [
+   "Independent review reads fewer responses than the investigators' 48%",
+   "The warrant reset after the FDA's decision on accepting the application adds up to about 127M shares, more than today's 95.43M",
+   "Cash lasts into the first quarter of 2028, before a launch can pay for itself; the $75M at-the-market programme is the next source",
+   "The market is small: a few hundred US women a year, found only if tested",
+   "No confirmatory trial, while rivals with randomized survival benefit reset the standard of care",
+   "Nothing yet shows a path to filing in lung, breast or other tumours"
+  ],
+  "closesGap": [
+   {
+    "event": "NDA submission for accelerated approval (guided Q1 2027)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "Independent-review response rate disclosed (estimated 2027)",
+    "date": "2027-05-01"
+   },
+   {
+    "event": "FDA filing acceptance and the warrant reset (estimated)",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "Confirmatory trial described (estimated)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "FDA decision (estimated late 2027 to Q1 2028)",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "PYNNACLE final data on all tumour types (registry completion)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "On the model the ovarian use alone does not repay its development and launch: the line is worth -$42.2M even with approval certain, and at $16M of peak sales (half my figure, or half as many patients found by testing) the model value is $0.37 a share.",
+   "Dilution: the $70M raise in all, any warrant money included, counted at the model value of $0.495, adds about 141.4M new shares (148% of today's count); warrants reset to the floor and all exercised would supply about $50.8M of it with about 127M shares.",
+   "If the company keeps spending at $29M a year to 2033 instead of 2030, as its modelled sales would require, the value after costs is below zero (-$0.04).",
+   "Independent review or the FDA's view of a single-arm filing turns out weaker: refused approval gives $0.25 a share, about the cash left after the development already committed."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $108.5M at 30 Sep 2026 with no debt; about $93M is left on 18 Dec 2026 after about $15.6M used at the third quarter's rate (my estimate), which is counted in the raise. Operating cash use was $18.2M in the third quarter; operating expenses were $20.1M (R&D $16.1M, G&A $4.0M), including $1.6M of stock compensation. Runway is guided into the first quarter of 2028. The September 2026 offering raised $46.9M net at $1.21 with one warrant a share; a $75M at-the-market programme was filed on 11 Dec 2026. On these inputs the company needs about $178.7M from 30 Sep 2026 to the start of 2030 against $108.5M of cash, a shortfall of about $70M (about $80M if approved), and its modelled sales ($22M in 2030, $31M in 2031) would not cover its overhead after that. I assume $70M of new equity in all, which the tracker counts at the model value of $0.495 a share (about 141.4M shares, 148% of today's count); a forced exercise of half the warrants after acceptance (about $25.4M) could supply part of it, at up to about 63.6M shares.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $47M, or $0.50 per diluted share (95.43M shares), against a price of $1.05, a gap of -53%. After $29M a year of overhead, unmodelled research, selling before launch and the launch loss to the start of 2030, and a $70M raise, it is $0.18 (-83%); the stress test gives $0.37 (-64.5%) and both together $0.13. The market value ($100.2M) is a little below the $108.5M of cash reported at 30 Sep 2026, but on the model that cash is spent: rezatapopt in ovarian cancer is worth -$61.2M, because about $32M of US peak sales do not repay about $90M of remaining development, and with approval certain the value is still only $0.70 a share. The price equals the model value at about $105M of peak sales and the value after costs at about $209M; twice the modelled sales ($64M) gives $0.74. On this model the price needs more than the ovarian use: a second use (other Y220C tumours, which have shown responses but have no filing plan) or payment from a partner for rights outside the US."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "rezatapopt (PC14586), oral TP53 Y220C reactivator, platinum-resistant ovarian cancer",
+  "reason": "The value rests on one drug with no controlled proof: an open-label single-arm trial with investigator-assessed responses (48% of 65), no survival data and no confirmatory trial registered. It is first in its class and wholly owned with patents to 2037 to 2043, but the ovarian group is small (a few hundred US women a year), the standard of care is moving to drugs with randomized survival benefit, and uses in other tumours have shown lower response rates with no filing plan. Graded Unproven; it would move up if independent review confirms the response rate and a second use reaches a pivotal trial.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "Independent review or the FDA's view of a single-arm filing undercuts the accelerated-approval path",
+   "Rina-S, Lifyorli and later ADCs with survival benefit take the platinum-resistant lines before rezatapopt is used",
+   "Dilution from the warrant reset and the raises needed before sales cover costs"
+  ],
+  "checked": true,
+  "_checkNote": "Grade Unproven confirmed: the value rests on one asset without controlled proof. Exclusivity through 2040 is the 17 Feb 2037 patent plus about three years of extension, counted only from the patent's grant; without an extension it would be 2037 and the model value $0.45 a share."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 29,
+  "annualBasis": "G&A was $11.9M in the first nine months of 2026, about $15.9M a year, including about $3.3M of stock compensation (10-Q). Research outside the modelled drug: the 10-Q's research line was $1.9M in nine months (about $2.5M a year) for the undisclosed preclinical programme and other p53 targets, plus about $2.5M a year of research staff on that work (my share of the $14.8M a year of R&D personnel cost) = $5M. Selling and market access before launch beyond today's G&A: about $12M in 2027 (the commercial head, market access, a small field team hired before approval, companion-test education; my estimate, the company gives no budget), about $3.9M a year spread over the 3.1 years to the start of 2030. Launch loss: the model credits a profit from the first sale ($0.2M in 2028, $2.4M in 2029), which leaves room for about $7.7M of selling cost in those two years against about $30M for a field team; the gap of about $22M, paid only if approved and so weighted by the 55% odds, is about $12M, about $4M a year (as the Monopar, Achieve and Palvella records charge it). Total about $15.9M + $5M + $3.9M + $4M = $29M a year. Not in this figure: the development of rezatapopt ($90M, charged by the model), and selling cost after 2029 (the margin). Check against today: the company spends about $77M a year (R&D $61M, G&A $16M at the nine-month rate); on these inputs the rest of December and 2027 carry about $58M of rezatapopt development on top of this charge. PYNNACLE is still recruiting (registry, verified December 2026): the Phase 2 monotherapy part still enrols, Phase 1 and the pembrolizumab combination are complete, and only the ovarian primary-analysis set was complete (by 14 Aug 2026); the estimated 300 patients cover every part (Phase 1 had 77, Phase 2 had 180 treated by 4 Sep 2026), so few remain to enrol. Without stock compensation the figure is about $25.7M a year and the value after costs $0.21 a share.",
+  "untilYear": 2030,
+  "untilBasis": "The tracker's rule: the lead drug's modelled launch (start of 2028) plus two years. On the model's own sales ($22M in 2030, $31M in 2031, $32M at peak, at a 40% margin) the company would still not cover $29M of overhead after 2030, so the rule is generous here; charged to 2033 instead, the value after costs is -$0.04 a share. The company's guidance (cash into the first quarter of 2028) reaches only about the launch.",
+  "raiseUSDm": 70,
+  "raiseBasis": "Cash schedule from the balance sheet (my estimates): $108.5M at 30 Sep 2026. Out: about $15.6M used to 18 Dec 2026 at the third quarter's rate; from then to the start of 2030 (3.04 years), spending in cash of $25.7M a year ($29M less $3.3M of stock compensation) = $78.1M, and rezatapopt development of $87.6M in cash ($90M less about $2.4M of stock compensation; about $58M to the end of 2027 and $30M of confirmatory trial after), less the launch profit the model credits ($0.2M in 2028 and $2.4M in 2029). Need $178.7M against $108.5M: a shortfall of about $70M, so $70M, with nothing left at the start of 2030. Cash is about $9M at the end of 2027 (guidance: into the first quarter of 2028) and short by about $32M at the end of 2028. If approved, about $80M; if refused, about $30M on unchanged overhead. No inflow is counted: the forced exercise of half the warrants after acceptance (about $25.4M) is at the company's option, and interest income (about $3M a year today) is not counted, as in the other records. The model value per share ($0.495) is below the $1.05 price, so the tracker counts the new shares at $0.495: about 141.4M shares, 148% of today's diluted count.",
+  "_checkNote": "The yearly charge rises from $25M to $29M to add the launch loss of 2028 and 2029, weighted by the odds of approval; its other parts held against the accounts. The raise rises from $40M to $70M, from a cash schedule that starts at the $108.5M reported at 30 Sep 2026; the value after costs is positive only because new shares are counted at the model value."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "rezatapopt-tp53-y220c-proc",
+  "drug": "rezatapopt",
+  "indication": "Platinum-resistant or refractory ovarian, fallopian tube or primary peritoneal cancer with the TP53 Y220C mutation, after standard therapy",
+  "evidence": "PYNNACLE, an open-label single-arm Phase 2 the company calls pivotal: confirmed response 48% (31/65) in the primary ovarian population, median duration 10.4 months, disease control 83%, judged by investigators; the registered primary endpoint, independent review, is not yet reported.",
+  "vsStandard": "No head-to-head or randomized data. Single-agent chemotherapy responds in about 12%; Elahere 42% against 16% in MIRASOL (FRalpha-positive, 1 to 3 prior lines) with survival benefit; Lifyorli and Rina-S showed survival benefit in randomized Phase 3 trials. Rezatapopt's rate is numerically higher, in more heavily treated patients, without survival data.",
+  "mechanism": "First in class: no drug that restores mutant p53 is approved. TP53 is the most often mutated tumour-suppressor gene, and the ctDNA falls and responses across eight tumour types show the drug acts as intended; second TP53 mutations at progression show the tumours depend on it.",
+  "path": "NDA for accelerated approval planned for the first quarter of 2027; the company says FDA feedback supports filing on the Phase 2 data. Fast Track and Orphan designations. No confirmatory trial registered; no meeting minutes or agreed data-set size disclosed.",
+  "risk": "The grade rests on investigator reads in an open-label trial and a pivotal path the FDA has supported only as the company describes it; it would move to Strong signal if independent review confirms the rate and the FDA accepts the filing with a confirmatory trial agreed.",
+  "provesIt": {
+   "event": "NDA submission with the independent-review response rate (Q1 2027), then FDA acceptance",
+   "date": "2027-03-15"
+  },
+  "_checkNote": "Grade Early signal confirmed: open-label data read by the trial's own doctors, a mechanism no approved drug validates, and a pivotal design the FDA supports only on the company's account. The registry, opened again on 18 Dec 2026, still shows response by independent review as a primary endpoint and no confirmatory trial."
+ }
+}

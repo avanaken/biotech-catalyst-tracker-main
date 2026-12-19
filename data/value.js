@@ -8810,7 +8810,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/avtx/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 100,
     "picked": false,
@@ -12519,7 +12519,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/tecx/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 124,
     "picked": false,
@@ -13766,7 +13766,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ngen/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
