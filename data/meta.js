@@ -2,9 +2,9 @@
 window.BT = window.BT || {};
 window.BT.meta = {
  "asOf": "2026-11-25",
- "priceDate": "2026-12-16",
+ "priceDate": "2026-12-18",
  "windowEnd": "2028-05-31",
- "builtAt": "2026-12-18T22:36:03.651Z",
+ "builtAt": "2026-12-19T00:19:47.428Z",
  "notes": [
   "Company research and its second check were run at full depth; the class comparisons were drafted and checked with a lighter model to fit usage limits, so treat competitor figures as a first read and follow the source links before relying on one.",
   "Web search was rationed during research; most facts come from pages read directly (company filings and releases, ClinicalTrials.gov, FDA labels, PubMed).",

@@ -2083,5 +2083,161 @@ window.BT.changes = [
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "builtAt": "2026-12-18T23:44:12.014Z",
+  "checked": [
+   "PRLD",
+   "ORKA",
+   "DMRA",
+   "KOD",
+   "TARA",
+   "ALKS",
+   "BLSM",
+   "BNTX",
+   "HRMY",
+   "MGX",
+   "ABSI",
+   "ADRX",
+   "APMD",
+   "ARCT",
+   "CLRB",
+   "CMPS",
+   "EIKN",
+   "GENB",
+   "IAM",
+   "KYTX",
+   "LEGN",
+   "MNPR",
+   "MOLN",
+   "MPLT",
+   "RXRX"
+  ],
+  "summary": "Five share offerings moved values and no drug's odds or sales changed. Damora rose most ($5.33 to $7.72 a share) because it sold shares far above the model value; Protara fell from $9.85 to $6.94 because it sold them far below it. Kodiak, Oruka and Prelude rose by less.",
+  "totals": {
+   "companies": 5,
+   "assets": 0,
+   "up": 4,
+   "down": 1
+  },
+  "companies": [
+   {
+    "ticker": "DMRA",
+    "name": "Damora Therapeutics, Inc.",
+    "perShareOld": 5.33,
+    "perShareNew": 7.72,
+    "deltaPerShare": 2.39,
+    "deltaPct": 44.9,
+    "pipelineOldM": -89.4,
+    "pipelineNewM": -89.4,
+    "balanceSheetDeltaM": 269.9,
+    "sharesChanged": true,
+    "assets": [],
+    "why": "Damora sold 9,583,334 shares at $30.00, the underwriters' option included, for about $269.9M net (closing expected 18 Dec; no confirmation found). Cash went from $528.4M to $798.3M and both share counts rose by 9.58M. Value per share rises because the shares were sold well above the model value.",
+    "sources": [
+     {
+      "title": "Damora 8-K: offering and full exercise of the option (18 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526502133/d39569d8k.htm"
+     }
+    ]
+   },
+   {
+    "ticker": "TARA",
+    "name": "Protara Therapeutics, Inc.",
+    "perShareOld": 9.85,
+    "perShareNew": 6.94,
+    "deltaPerShare": -2.9,
+    "deltaPct": -29.5,
+    "pipelineOldM": 489.7,
+    "pipelineNewM": 489.7,
+    "balanceSheetDeltaM": 70.1,
+    "sharesChanged": true,
+    "assets": [],
+    "why": "Protara closed a $75.0M offering at $2.05: 27,002,473 shares and pre-funded warrants for 9,597,527 more, about $70.1M net. Cash went from $134.35M to $204.45M and both share counts rose by 36.6M. Value per share falls because the shares were sold well below the model value. The 18.3M warrants struck at $2.05 that came with them are not counted.",
+    "sources": [
+     {
+      "title": "Protara 8-K: offering closed (18 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130921/ea0315933-8k_protara.htm"
+     },
+     {
+      "title": "Protara prospectus supplement (16 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm"
+     }
+    ]
+   },
+   {
+    "ticker": "PRLD",
+    "name": "Prelude Therapeutics Incorporated",
+    "perShareOld": 1.68,
+    "perShareNew": 1.84,
+    "deltaPerShare": 0.16,
+    "deltaPct": 9.6,
+    "pipelineOldM": -18.6,
+    "pipelineNewM": -18.6,
+    "balanceSheetDeltaM": 33.7,
+    "sharesChanged": true,
+    "assets": [],
+    "why": "Prelude priced an offering at $4.00: 6,250,000 shares and pre-funded warrants for 2,500,000 more, about $33.7M net, closing expected 21 Dec. Cash went from $140.0M to $173.7M and both share counts rose by 8.75M; the underwriters' option is not counted.",
+    "sources": [
+     {
+      "title": "Prelude 8-K: offering priced (18 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526503436/d140953d8k.htm"
+     },
+     {
+      "title": "Prelude prospectus supplement (18 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526503332/d210593d424b5.htm"
+     }
+    ]
+   },
+   {
+    "ticker": "KOD",
+    "name": "Kodiak Sciences Inc.",
+    "perShareOld": 51.87,
+    "perShareNew": 55.06,
+    "deltaPerShare": 3.19,
+    "deltaPct": 6.1,
+    "pipelineOldM": 4102.2,
+    "pipelineNewM": 4102.2,
+    "balanceSheetDeltaM": 475.9,
+    "sharesChanged": true,
+    "assets": [],
+    "why": "Kodiak closed an offering of 4,000,000 shares at $126.00, the underwriters' option included, for about $475.9M net. Cash went from $157.6M to $633.5M and both share counts rose by 4.0M.",
+    "sources": [
+     {
+      "title": "Kodiak 8-K: offering completed (18 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/d134209d8k.htm"
+     },
+     {
+      "title": "Kodiak final prospectus supplement (16 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526501548/d184221d424b5.htm"
+     }
+    ]
+   },
+   {
+    "ticker": "ORKA",
+    "name": "Oruka Therapeutics, Inc.",
+    "perShareOld": 26.99,
+    "perShareNew": 27.82,
+    "deltaPerShare": 0.83,
+    "deltaPct": 3.1,
+    "pipelineOldM": 639.4,
+    "pipelineNewM": 639.4,
+    "balanceSheetDeltaM": 113.1,
+    "sharesChanged": true,
+    "assets": [],
+    "why": "Oruka's offering closed on 17 Dec with the underwriters' option for 1,200,000 more shares at $100.00 exercised in full. That adds $113.1M net to the $754.0M counted on 16 Dec: cash went from $1,960.6M to $2,073.7M and both share counts rose by 1.2M.",
+    "sources": [
+     {
+      "title": "Oruka 8-K: offering closed (17 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026130514/ea0315846-8k_oruka.htm"
+     },
+     {
+      "title": "Oruka prospectus supplement (15 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026130195/ea0315712-424b5_oruka.htm"
+     }
+    ]
+   }
+  ]
  }
 ];

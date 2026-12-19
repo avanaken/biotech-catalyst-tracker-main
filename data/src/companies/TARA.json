@@ -14,10 +14,10 @@
   "price": 2.47,
   "priceDate": "2026-12-14",
   "marketCapUSDm": 152.08,
-  "sharesBasicM": 61.57,
-  "sharesDilutedM": 63.37,
-  "sharesNote": "Diluted estimate from the underlying research. ",
-  "cashUSDm": 134.35,
+  "sharesBasicM": 98.17,
+  "sharesDilutedM": 99.97,
+  "sharesNote": "Diluted estimate from the underlying research. Update 18 Dec 2026 (daily update): plus 27,002,473 common shares at $2.05 and pre-funded warrants for 9,597,527 shares ($0.001 strike) in the offering priced 16 Dec 2026 (closed 18 Dec), 36.6M added to both counts. Not counted: the 18,300,000 common warrants sold with them, struck at $2.05, which would bring about $37.5M if all were exercised. Cash = $134.35M plus $70.1M expected net proceeds = $204.45M (balance-sheet date kept at 30 Sep 2026).",
+  "cashUSDm": 204.45,
   "cashDate": "2026-09-30",
   "debtUSDm": 0,
   "debtNote": "",
@@ -319,7 +319,7 @@
   "raiseUSDm": 153,
   "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
  },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. All four peak sales figures are my estimates; prices for IV choline and the lymphatic malformation use are my assumptions. The voucher value (100) is my estimate and the voucher programme ends for approvals after 30 Sep 2029. Chugai royalty, if any, not found. Whether the 3 Nov 2026 share count includes the 1,599,447 shares from pre-funded warrants exercised after 30 Sep is my reading (59,967,669 at 30 Sep + 1,599,447 = 61,567,116, close to 61,570,351). THRIVE-3 interim results not found as of 15 Dec 2026.",
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. All four peak sales figures are my estimates; prices for IV choline and the lymphatic malformation use are my assumptions. The voucher value (100) is my estimate and the voucher programme ends for approvals after 30 Sep 2029. Chugai royalty, if any, not found. Whether the 3 Nov 2026 share count includes the 1,599,447 shares from pre-funded warrants exercised after 30 Sep is my reading (59,967,669 at 30 Sep + 1,599,447 = 61,567,116, close to 61,570,351). THRIVE-3 interim results not found as of 15 Dec 2026. 2026-12-18 (daily update): Protara closed a $75.0M offering at $2.05: 27,002,473 shares, pre-funded warrants for 9,597,527 and 18,300,000 warrants struck at $2.05; about $70.1M net (prospectus supplement, 16 Dec 2026, and 8-K, 18 Dec 2026). Cash $134.35M to $204.45M and both share counts up 36.6M. THRIVE-3 interim results are still guided for the fourth quarter of 2026.",
  "sources": [
   {
    "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
@@ -346,6 +346,16 @@
    "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
    "url": "https://clinicaltrials.gov/study/NCT05951179",
    "date": "2026-12-15"
+  },
+  {
+   "name": "Protara prospectus supplement: $75M offering of shares, pre-funded warrants and warrants, about $70.1M net",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm"
+  },
+  {
+   "name": "Protara 8-K: offering closed",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130921/ea0315933-8k_protara.htm"
   }
  ],
  "_verified": false
