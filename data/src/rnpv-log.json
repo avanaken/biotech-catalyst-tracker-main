@@ -2238,6 +2238,25 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "builtAt": "2026-12-19T23:41:55.550Z",
+   "checked": [
+    "ARWR",
+    "IONS",
+    "ANIP",
+    "UPB",
+    "VNDA"
+   ],
+   "summary": "No model value moved. The FDA accepted Arrowhead's plozasiran application in severe hypertriglyceridemia with priority review and a 2 May 2027 goal date, which confirms what the record already assumed; no result of ANI's offer for Egetis was found after its acceptance period was due to end on 18 Dec.",
+   "totals": {
+    "companies": 0,
+    "assets": 0,
+    "up": 0,
+    "down": 0
+   },
+   "companies": []
   }
  ]
 }

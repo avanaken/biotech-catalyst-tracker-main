@@ -276,7 +276,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 43.56,
    "analystRatingSummary": "11 analysts: 9 Buy or Strong Buy, 2 Hold; mean target $43.56, median $52, low $19, high $56 per stockanalysis.com, 25 Nov 2026. H.C. Wainwright ($56), Wells Fargo ($55) and Stifel ($52) reiterated Buy ratings on 5 to 9 Nov 2026 after the share price fall; UBS cut its target to $19 from $29 (Neutral) on 6 Nov 2026.",
-   "week52High": 38.4,
+   "week52High": 38.225,
    "week52Low": 12.62
   },
   "valuation": {
@@ -3932,19 +3932,6 @@ window.BT.companies = [
     "sourceUrl": "https://finance.yahoo.com/healthcare/articles/not-gangbusters-launch-arrowhead-predicts-174152964.html"
    },
    {
-    "date": "2027-01-08",
-    "windowEnd": "2027-01-31",
-    "dateLabel": "Early to mid Jan 2027 (est., 60 to 74 days after the 2 Nov 2026 submission)",
-    "certainty": "estimated",
-    "event": "FDA filing acceptance of the plozasiran sHTG supplemental application and possible disclosure of the goal date",
-    "assetId": "plozasiran-shtg",
-    "type": "Regulatory submission",
-    "importance": "low",
-    "posPct": 95,
-    "winLooksLike": "Acceptance with six-month priority review, a goal date in or before early May 2027 and no advisory committee planned.",
-    "sourceUrl": "https://www.stocktitan.net/news/ARWR/arrowhead-pharmaceuticals-granted-entry-in-the-fda-star-pilot-lnkim1bgioad.html"
-   },
-   {
     "date": "2027-02-09",
     "windowEnd": "2027-02-28",
     "dateLabel": "Feb 2027 (est.)",
@@ -3959,16 +3946,16 @@ window.BT.companies = [
    },
    {
     "date": "2027-05-02",
-    "windowEnd": "2027-06-30",
-    "dateLabel": "Q2 2027 (goal date not disclosed; about 2 May 2027 if counted six months from 2 Nov 2026)",
-    "certainty": "guided",
+    "windowEnd": "2027-05-02",
+    "dateLabel": "2 May 2027 (PDUFA goal date)",
+    "certainty": "fixed",
     "event": "FDA decision on plozasiran (Redemplo) for severe hypertriglyceridemia. The STAR pilot targets action at least one month before the goal date, so April is possible.",
     "assetId": "plozasiran-shtg",
     "type": "FDA decision",
     "importance": "high",
     "posPct": 93,
     "winLooksLike": "Approval for adults with triglycerides of 500 mg/dL or more, including a claim to reduce acute pancreatitis risk, with no boxed warning and glycemic effects handled in the adverse reactions section.",
-    "sourceUrl": "https://finance.yahoo.com/healthcare/articles/chardan-revisits-top-pick-biotech-204606763.html"
+    "sourceUrl": "https://www.biospace.com/press-releases/arrowhead-pharmaceuticals-announces-u-s-fda-acceptance-of-plozasiran-supplemental-new-drug-application-with-priority-review-and-pdufa-goal-date-of-may-2-2027"
    },
    {
     "date": "2027-05-15",
@@ -4112,7 +4099,7 @@ window.BT.companies = [
     "target": "APOC3 (apolipoprotein C-III)",
     "mechanism": "Liver-targeted small interfering RNA that silences APOC3, lowering apolipoprotein C-III and speeding clearance of triglyceride-rich lipoproteins.",
     "stage": "Filed",
-    "stageDetail": "Supplemental new drug application submitted 2 Nov 2026 (date per Chardan and Earnings Whispers coverage; the company release and 10-K say only 'submitted') under the FDA STAR pilot, which gives a six-month priority review; no goal date disclosed and US launch is guided for Q2 2027.",
+    "stageDetail": "Supplemental new drug application accepted by the FDA with priority review (company release, 18 Dec 2026); goal date 2 May 2027. It is in the FDA STAR pilot, which targets action at least one month before the goal date. Submitted 2 Nov 2026 (date per Chardan and Earnings Whispers coverage); US launch is guided for Q2 2027.",
     "designations": "FDA Breakthrough Therapy designation for sHTG (per the 30 Aug 2026 company release). FDA Split Real Time Application Review (STAR) pilot entry granted 7 Oct 2026: six-month priority review without spending the priority review voucher.",
     "rights": "Arrowhead owns worldwide rights outside Greater China and sells directly in the US and through commercial partners elsewhere. Sanofi bought Greater China rights from Visirna (56% owned by Arrowhead) in Aug 2025 ($130M upfront, $10M paid on China FCS approval, up to $255M further milestones plus royalties).",
     "econ": {
@@ -4141,7 +4128,7 @@ window.BT.companies = [
      "safety": "Adverse events in 73% of both arms; serious events 8.3% versus 10% on placebo; discontinuation for adverse events 1.4% versus 0.8%. Worsening glycemic control in 14.3% versus 8.7%. Three deaths on plozasiran, all judged unrelated. No meaningful liver enzyme or platelet changes and no liver fat increase on MRI (p=0.70). The FCS label lists hyperglycemia (20% versus 8%), headache, nausea and injection-site reactions, with 6% discontinuing; no holds found.",
      "evidenceGaps": "No cardiovascular outcomes data. The pancreatitis result rests on 18 events, 15 of them in 95 patients with prior events (analyst count). Detailed HbA1c data were not opened. No head-to-head against olezarsen. The dedicated pancreatitis outcomes trial SHASTA-5 (NCT06880770, n=288) has primary completion in Mar 2029."
     },
-    "nextCatalyst": "FDA decision in Q2 2027, about 2 May 2027 if the goal date is six months from submission (not disclosed)",
+    "nextCatalyst": "FDA decision by 2 May 2027 (goal date; the STAR pilot makes an earlier action possible)",
     "competition": "Ionis's Tryngolza (olezarsen) won the US sHTG label in June 2026 with a pancreatitis risk-reduction claim, and an EU label for 880 mg/dL or more was announced 17 Nov 2026. It is dosed every four weeks, carries a liver enzyme and hepatic fat warning, and started slowly: Q3 2026 sales were $9M after a net price cut on 1 Apr 2026 and 2026 guidance fell to about $50M. Plozasiran is quarterly with no liver signal; Tryngolza is reported to be priced below Redemplo (figure not found). Generic fibrates and omega-3 products are the standard of care and payers will likely require them first.",
     "categoryId": "hypertriglyceridemia",
     "categoryName": "Severe hypertriglyceridemia: APOC3 silencers",
@@ -4847,9 +4834,14 @@ window.BT.companies = [
     "name": "Arrowhead 8-K: priority review voucher sale",
     "date": "2026.12.14",
     "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/arwr-20261214.htm"
+   },
+   {
+    "name": "Arrowhead: FDA accepts the plozasiran sHTG supplement, priority review, goal date 2 May 2027 (company release)",
+    "date": "2026.12.18",
+    "url": "https://www.biospace.com/press-releases/arrowhead-pharmaceuticals-announces-u-s-fda-acceptance-of-plozasiran-supplemental-new-drug-application-with-priority-review-and-pdufa-goal-date-of-may-2-2027"
    }
   ],
-  "researchNotes": "Access limits: ir.arrowheadpharma.com returned HTTP 403, so press releases were read on StockTitan and the latest corporate presentation was not opened. No fiscal Q4 call transcript was opened. The 10-K was read in part (cover, business, patents, start of MD&A) plus XBRL note pages for debt, equity, revenue, royalties, contingencies and cash flow.\n\nUnverified or derived items: (1) FDA goal date. The company has not disclosed one. Chardan and Earnings Whispers date the sNDA submission to 2 Nov 2026; a six-month clock gives about 2 May 2027, and the STAR pilot targets action at least a month earlier. (2) Cash runway: no management statement found. (3) Quarterly figures are derived: fiscal Q4 opex $474.4M (full year $1,158.0M less nine months $683.6M), $259.4M excluding the $215M voucher; fiscal Q4 Redemplo sales about $3M, annualised to $12M. (4) Zodasiran NDA timing is my estimate; the company says only that filings follow study completion in mid-2027. (5) Tryngolza's list price was not found; one article says it is below Redemplo's, and Ionis disclosed a net price cut effective 1 Apr 2026. (6) Fazirsiran and Sarepta program designations, Sarepta numeric knockdown data and option exercise prices were not opened. (7) Patent term extensions are not verified for any line. The Orange Book lists Redemplo patents to 10 Sep 2038 and orphan exclusivity to 18 Nov 2032, with no new chemical entity exclusivity shown; an extension could add up to about 1.2 years for plozasiran and is not assumed. For zodasiran and fazirsiran I assume two years on the 2038 patent estimates. (8) Peak sales for all lines are my estimates; no consensus peak figures were accessible. stockanalysis.com shows consensus fiscal 2027 revenue of $310.7M (range $122M to $820M). (9) The status of Novartis's acquisition of Avidity was not re-checked.\n\nConflicts: (a) Fazirsiran timing. The company pipeline page lists REDWOOD primary completion on 31 Mar 2027 and OCEAN(a)-Outcomes ending 16 Dec 2026; ClinicalTrials.gov, updated 13 May 2026 and 27 Oct 2026, shows 17 Jan 2029 (REDWOOD still recruiting) and 31 Mar 2028. I use the registry because the company page carries other stale dates. If the company page were right, a fazirsiran Phase 3 readout would fall inside the catalyst window. (b) Redemplo list price was reported as $60,000 in Jan 2026 and $45,000 in Aug and Nov 2026; I use the later figure. (c) The voucher is described as bought in August 2026 (company release of 7 Oct) and September 2026 (10-K); it is one voucher, expensed at $215M and still held. (d) Finviz shows 14 analysts and a $105.92 target versus stockanalysis.com's 15 analysts and $105.86; I use stockanalysis.com. (e) Zodasiran Phase 2: management cited about 41% LDL lowering; the published GATEWAY primary result at the 200 mg Phase 3 dose is 35.7%.\n\nTreatment choices: the $400.4M Royalty Pharma liability is excluded from debt because there is no obligation to repay and olpasiran royalties are not valued. Olpasiran milestone value in other assets was cut after pelacarsen, the rival Lp(a) drug, missed its outcomes trial on 4 Sep 2026. Sanofi's $255M of China milestones are entered at Arrowhead's 56% share of Visirna ($144M). Zodasiran launch assumes a standard review because the voucher is valued as sold in other assets. Early mass-market programs (ARO-INHBE, ARO-MAPT, ARO-DIMER-PA) are modeled as partnered after Phase 2 despite the CEO's Jan 2026 comment that obesity is not for partnering.\n\nPrograms left out of asset lines: olpasiran (Amgen; royalties sold to Royalty Pharma), GSK-4532990 (Phase 2b; Arrowhead keeps mid-teens to 20% royalties), daplusiran/tomligisiran (GSK, hepatitis B Phase 2), ARO-PNPLA3 (Madrigal; $25M upfront, up to $975M milestones, high-single-digit to mid-teen royalties), ARO-SNCA (Novartis, preclinical), ARO-RAGE (Phase 2), ARO-C3 and ARO-CFB (Phase 1/2a complete), Sarepta's SRP-1002, SRP-1004, SRP-1005 and preclinical programs, plozasiran in Greater China (Sanofi) and Visirna's China zodasiran study. Undated possible events not in the catalyst list: sale of the priority review voucher, GSK-4532990 Phase 3 start ($100M milestone), Sarepta Phase 3 starts, ex-US sHTG filings, and the Ionis patent trial on 11 Jul 2028 (outside the window).\n\nModel check: the draft read-out gave $41.24 per diluted share against $49.59 (17% below). My changes roughly offset: fazirsiran rises on the longer exclusivity, zodasiran and ARO-MAPT fall slightly, other assets fall $15M and diluted shares rise 0.1M, leaving about $41 to $42 per share. The remaining gap reflects a $2.5B sHTG peak against management's $3B to $4B and no value for the platform beyond named programs. The model ignores unallocated R&D and overhead, which cuts the other way. I did not adjust inputs to close the gap. Daily update 15 Dec 2026: Arrowhead agreed on 11 Dec 2026 to sell its rare pediatric disease priority review voucher for $210.0M cash, closing after the HSR waiting period; the FDA put the plozasiran sHTG supplement in the STAR pilot, which gives a six-month review without a voucher. Cash not changed until the sale closes (Arrowhead 8-K, 14 Dec 2026)."
+  "researchNotes": "Access limits: ir.arrowheadpharma.com returned HTTP 403, so press releases were read on StockTitan and the latest corporate presentation was not opened. No fiscal Q4 call transcript was opened. The 10-K was read in part (cover, business, patents, start of MD&A) plus XBRL note pages for debt, equity, revenue, royalties, contingencies and cash flow.\n\nUnverified or derived items: (1) FDA goal date. The company has not disclosed one. Chardan and Earnings Whispers date the sNDA submission to 2 Nov 2026; a six-month clock gives about 2 May 2027, and the STAR pilot targets action at least a month earlier. (2) Cash runway: no management statement found. (3) Quarterly figures are derived: fiscal Q4 opex $474.4M (full year $1,158.0M less nine months $683.6M), $259.4M excluding the $215M voucher; fiscal Q4 Redemplo sales about $3M, annualised to $12M. (4) Zodasiran NDA timing is my estimate; the company says only that filings follow study completion in mid-2027. (5) Tryngolza's list price was not found; one article says it is below Redemplo's, and Ionis disclosed a net price cut effective 1 Apr 2026. (6) Fazirsiran and Sarepta program designations, Sarepta numeric knockdown data and option exercise prices were not opened. (7) Patent term extensions are not verified for any line. The Orange Book lists Redemplo patents to 10 Sep 2038 and orphan exclusivity to 18 Nov 2032, with no new chemical entity exclusivity shown; an extension could add up to about 1.2 years for plozasiran and is not assumed. For zodasiran and fazirsiran I assume two years on the 2038 patent estimates. (8) Peak sales for all lines are my estimates; no consensus peak figures were accessible. stockanalysis.com shows consensus fiscal 2027 revenue of $310.7M (range $122M to $820M). (9) The status of Novartis's acquisition of Avidity was not re-checked.\n\nConflicts: (a) Fazirsiran timing. The company pipeline page lists REDWOOD primary completion on 31 Mar 2027 and OCEAN(a)-Outcomes ending 16 Dec 2026; ClinicalTrials.gov, updated 13 May 2026 and 27 Oct 2026, shows 17 Jan 2029 (REDWOOD still recruiting) and 31 Mar 2028. I use the registry because the company page carries other stale dates. If the company page were right, a fazirsiran Phase 3 readout would fall inside the catalyst window. (b) Redemplo list price was reported as $60,000 in Jan 2026 and $45,000 in Aug and Nov 2026; I use the later figure. (c) The voucher is described as bought in August 2026 (company release of 7 Oct) and September 2026 (10-K); it is one voucher, expensed at $215M and still held. (d) Finviz shows 14 analysts and a $105.92 target versus stockanalysis.com's 15 analysts and $105.86; I use stockanalysis.com. (e) Zodasiran Phase 2: management cited about 41% LDL lowering; the published GATEWAY primary result at the 200 mg Phase 3 dose is 35.7%.\n\nTreatment choices: the $400.4M Royalty Pharma liability is excluded from debt because there is no obligation to repay and olpasiran royalties are not valued. Olpasiran milestone value in other assets was cut after pelacarsen, the rival Lp(a) drug, missed its outcomes trial on 4 Sep 2026. Sanofi's $255M of China milestones are entered at Arrowhead's 56% share of Visirna ($144M). Zodasiran launch assumes a standard review because the voucher is valued as sold in other assets. Early mass-market programs (ARO-INHBE, ARO-MAPT, ARO-DIMER-PA) are modeled as partnered after Phase 2 despite the CEO's Jan 2026 comment that obesity is not for partnering.\n\nPrograms left out of asset lines: olpasiran (Amgen; royalties sold to Royalty Pharma), GSK-4532990 (Phase 2b; Arrowhead keeps mid-teens to 20% royalties), daplusiran/tomligisiran (GSK, hepatitis B Phase 2), ARO-PNPLA3 (Madrigal; $25M upfront, up to $975M milestones, high-single-digit to mid-teen royalties), ARO-SNCA (Novartis, preclinical), ARO-RAGE (Phase 2), ARO-C3 and ARO-CFB (Phase 1/2a complete), Sarepta's SRP-1002, SRP-1004, SRP-1005 and preclinical programs, plozasiran in Greater China (Sanofi) and Visirna's China zodasiran study. Undated possible events not in the catalyst list: sale of the priority review voucher, GSK-4532990 Phase 3 start ($100M milestone), Sarepta Phase 3 starts, ex-US sHTG filings, and the Ionis patent trial on 11 Jul 2028 (outside the window).\n\nModel check: the draft read-out gave $41.24 per diluted share against $49.59 (17% below). My changes roughly offset: fazirsiran rises on the longer exclusivity, zodasiran and ARO-MAPT fall slightly, other assets fall $15M and diluted shares rise 0.1M, leaving about $41 to $42 per share. The remaining gap reflects a $2.5B sHTG peak against management's $3B to $4B and no value for the platform beyond named programs. The model ignores unallocated R&D and overhead, which cuts the other way. I did not adjust inputs to close the gap. Daily update 15 Dec 2026: Arrowhead agreed on 11 Dec 2026 to sell its rare pediatric disease priority review voucher for $210.0M cash, closing after the HSR waiting period; the FDA put the plozasiran sHTG supplement in the STAR pilot, which gives a six-month review without a voucher. Cash not changed until the sale closes (Arrowhead 8-K, 14 Dec 2026). Daily update 19 Dec 2026: the FDA accepted the plozasiran sHTG supplement with priority review and a goal date of 2 May 2027, which settles the undisclosed goal date noted above; the release does not mention an advisory committee. Odds (93%) and launch date unchanged, because the drug was already valued as filed (Arrowhead release, 18 Dec 2026)."
  },
  {
   "rank": 7,
@@ -18652,7 +18644,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 116.4,
    "analystRatingSummary": "11 analysts: 9 Strong Buy, 1 Buy, 1 Hold, 0 Sell; mean target $116.40, median $121, range $75 to $163, per stockanalysis.com (updated 5 Nov 2026). Finviz shows 9 analysts and the same $116.40 mean.",
    "week52High": 90.75,
-   "week52Low": 43.81
+   "week52Low": 43.945
   },
   "valuation": {
    "discountRatePct": 12,
@@ -19192,7 +19184,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 109.69,
    "analystRatingSummary": "14 analysts: 10 Strong Buy, 3 Buy, 1 Hold; mean target $109.69, median $112, range $87 to $150 per stockanalysis.com (updated 19 Nov 2026). After PIVOT-006: Guggenheim $120, Morgan Stanley $117, Truist $100, RBC $97 (downgrade to Sector Perform, 17 Nov 2026), Wedbush $91.",
    "week52High": 94.98,
-   "week52Low": 37.73
+   "week52Low": 38.963
   },
   "valuation": {
    "discountRatePct": 12,
@@ -20345,7 +20337,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 72.83,
    "analystRatingSummary": "19 analysts: 14 Strong Buy, 5 Buy, 0 Hold, 0 Sell; mean target $72.83, median $71, range $55 to $91 (stockanalysis.com, updated 24 Nov 2026)",
    "week52High": 49.7,
-   "week52Low": 12.43
+   "week52Low": 12.64
   },
   "valuation": {
    "discountRatePct": 12,
@@ -28596,7 +28588,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 1753.6,
    "consensusPriceTargetUSD": 64.74,
    "analystRatingSummary": "20 analysts (S&P Global data on stockanalysis.com, read 18 Dec 2026): 12 Strong Buy, 3 Buy, 4 Hold, 1 Sell; mean target $64.74, median $64, range $43 to $95. Revenue consensus about $1.83B for 2026 and $1.92B for 2027; adjusted EPS $1.60 and $1.21. After the 16 Dec 2026 hypersomnia result: Jefferies $95 (from $90), Truist $75 (from $55), Baird $70 (from $61) (Stocktwits, 16 Dec 2026, secondary; address not recorded). The price is above the mean target.",
-   "week52High": 69.795,
+   "week52High": 69.8,
    "week52Low": 27
   },
   "valuation": {
@@ -34424,7 +34416,7 @@ window.BT.companies = [
   "hq": "Princeton, New Jersey",
   "website": "https://www.anipharmaceuticals.com",
   "status": "independent",
-  "statusNote": "ANI is the acquirer, not a target. On 5 Nov 2026 it announced a recommended cash offer for Egetis Therapeutics AB (SEK 11.25 per share; about SEK 5.6 billion or $560M including the convertible and warrants; about $434M enterprise value after a $190M priority review voucher sale). The acceptance period was guided to run from about 20 Nov to about 18 Dec 2026 and closing to late 2026 or early 2027; I could not confirm that the offer document has been published or that the period has started. The record values ANI before the deal.",
+  "statusNote": "ANI is the acquirer, not a target. On 5 Nov 2026 it announced a recommended cash offer for Egetis Therapeutics AB (SEK 11.25 per share; about SEK 5.6 billion or $560M including the convertible and warrants; about $434M enterprise value after a $190M priority review voucher sale). The acceptance period was set to run from 20 Nov to 18 Dec 2026 (17:00 CET), all regulatory conditions were met by 9 Dec 2026, and settlement is guided for about 29 Dec 2026; no result had been found by 19 Dec 2026. The record values ANI before the deal.",
   "profile": "profitable_commercial",
   "oneLiner": "Specialty and generic drug maker whose growth comes from Purified Cortrophin Gel (repository corticotropin, ACTH), the ILUVIEN eye implant and a portfolio of about 138 generic product families.",
   "whyOnList": "Screens cheap at about 7.3x 2026 guided adjusted EPS ($9.37-9.71) and about $205M of trailing free cash flow against a $1.58B market cap, with the price near the bottom of its $67.14-$87.76 52-week range. The next 18 months test whether the Cortrophin gout expansion restores growth after two guidance cuts: first 2027 guidance (likely mid-Jan 2027), FY2026 results (about 26 Feb 2027) and the Egetis close are the nearest moves.",
@@ -34489,17 +34481,30 @@ window.BT.companies = [
     "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-to-present-at-upcoming-december-investor-vyccaahjsx1v.html"
    },
    {
-    "date": "2026-12-18",
-    "windowEnd": "2026-12-18",
-    "dateLabel": "about 18 Dec 2026",
+    "date": "2026-12-21",
+    "windowEnd": "2026-12-29",
+    "dateLabel": "about 21 Dec 2026",
     "certainty": "guided",
-    "event": "Egetis offer acceptance period ends (guided to start about 20 Nov; start not confirmed); the result shows whether holders of 90% of shares accept",
+    "event": "Result of the Egetis offer: the acceptance period was set to expire on 18 Dec 2026 at 17:00 CET and ANI guided to declaring the offer unconditional by about 21 Dec; the result shows whether holders of 90% of shares accepted, or whether ANI extends the period or accepts less (not below 50.01%)",
     "assetId": null,
     "type": "Other",
     "importance": "medium",
     "posPct": 85,
     "winLooksLike": "Acceptance at or above 90%, or ANI declares the offer unconditional at a lower level; 42.2% of shares are already committed, the Egetis board backs the offer, and Egetis shares traded at SEK 11.06 against the SEK 11.25 offer.",
-    "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-announces-offer-to-acquire-egetis-therapeutics-h8h2p6no9y38.html"
+    "sourceUrl": "https://news.cision.com/ani-pharmaceuticals--inc-/r/ani-pharmaceuticals-announces-satisfaction-of-regulatory-conditions-to-the-recommended-public-cash-o,c4434982"
+   },
+   {
+    "date": "2026-12-29",
+    "windowEnd": "2027-03-31",
+    "dateLabel": "about 29 Dec 2026, or Q1 2027 if the period is extended",
+    "certainty": "guided",
+    "event": "Egetis offer settled and bridge facility funds. All regulatory conditions were met by 9 Dec 2026, so only the acceptance level and the usual remaining conditions are open. Irrevocables lapse if not unconditional by 31 Mar 2027.",
+    "assetId": null,
+    "type": "Other",
+    "importance": "medium",
+    "posPct": 85,
+    "winLooksLike": "Closing by Q1 2027 with all clearances, adding EMCITATE (US launch Oct 2026) and about $190M of voucher proceeds.",
+    "sourceUrl": "https://news.cision.com/ani-pharmaceuticals--inc-/r/offer-document-regarding-ani-pharmaceuticals--recommended-public-cash-offer-to-the-shareholders-and-,c4426948"
    },
    {
     "date": "2027-01-12",
@@ -34526,19 +34531,6 @@ window.BT.companies = [
     "posPct": 90,
     "winLooksLike": "Repeats the 24-month results (79.6% of eyes with no recurrence) with no new safety signal; no new financial data expected.",
     "sourceUrl": "https://www.stocktitan.net/news/ANIP/ani-pharmaceuticals-announces-new-fluocinolone-acetonide-gsqudxybhioq.html"
-   },
-   {
-    "date": "2027-01-31",
-    "windowEnd": "2027-03-31",
-    "dateLabel": "late 2026 to Q1 2027",
-    "certainty": "guided",
-    "event": "Egetis offer declared unconditional and settled after competition and foreign investment clearances; bridge facility funds. Irrevocables lapse if not unconditional by 31 Mar 2027.",
-    "assetId": null,
-    "type": "Other",
-    "importance": "medium",
-    "posPct": 85,
-    "winLooksLike": "Closing by Q1 2027 with all clearances, adding EMCITATE (US launch Oct 2026) and about $190M of voucher proceeds.",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1023024/000110465926123446/tm2628706d1_8k.htm"
    },
    {
     "date": "2027-02-26",
@@ -34996,9 +34988,19 @@ window.BT.companies = [
     "name": "Finviz ANIP quote and headlines",
     "date": "2026.11.27",
     "url": "https://finviz.com/quote.ashx?t=ANIP"
+   },
+   {
+    "name": "ANI: offer document for the Egetis offer published, with timetable (company release)",
+    "date": "2026.11.19",
+    "url": "https://news.cision.com/ani-pharmaceuticals--inc-/r/offer-document-regarding-ani-pharmaceuticals--recommended-public-cash-offer-to-the-shareholders-and-,c4426948"
+   },
+   {
+    "name": "ANI: regulatory conditions to the Egetis offer satisfied (company release)",
+    "date": "2026.12.09",
+    "url": "https://news.cision.com/ani-pharmaceuticals--inc-/r/ani-pharmaceuticals-announces-satisfaction-of-regulatory-conditions-to-the-recommended-public-cash-o,c4434982"
    }
   ],
-  "researchNotes": "MODEL CHECK: I re-ran the draft inputs through an approximate replica of the model (calibrated to the draft read-out of $1,936M, $297M, $58M and $154M by line) and got about $78 per diluted share (23.0M) on the corrected inputs, 13% above $69.67 and well below the draft's $98 and the $103 analyst mean. Corrections that cut value: Cortrophin margin 34% to 30%, peak $800M to $750M; generics margin 15% to 12%; ILUVIEN margin 28% to 25%; brands and royalties peak $85M to $80M, margin 50% to 45%, LOE 2032 to 2030. The model taxes at 21% while ANI guides a 27-29% GAAP rate (26% non-GAAP); at 27% the value would be about 9% lower, near $71, so the model value is close to the price. Back-solving, the $69.67 price implies a Cortrophin peak of about $650M on these margins (the draft said $450M, which did not follow from its own inputs); a $500M peak gives about $55 per share. I did not force the model toward the price or the target. DRAFT ERRORS FIXED: (1) the 'one customer was 26% of Q3 revenue' claim was wrong; 26% is the share of raw material purchases from one domestic supplier in the 10-Q, and the verified revenue concentration is three customers at 22%, 17% and 14% of 2025 revenue; (2) the draft's 'balance sheet 21.35M' share count is wrong, the 30 Sep balance sheet shows 22,890,380 outstanding; (3) the Q1 2027 test of 'at least $155M, growth of 35% or more on Q1 2026' was arithmetically inconsistent with the $75.1M Q1 2026 base, and the Q2 to FY2027 benchmarks were too high against about $610M implied 2027 Cortrophin revenue; (4) the first 2027 guidance should arrive in mid-Jan 2027 (ANI gave 2026 guidance on 12 Jan 2026 and final results on 27 Feb 2026), not late Feb; (5) YUTIQ is not a separate ANI product line (labelling was consolidated into ILUVIEN in 2025); (6) the 'about $280M of annual free cash flow' claim is unsupported (trailing FCF is $205M); (7) ILUVIEN NIU-PS label date is Mar 2025 per the 10-K; (8) Cortrophin modality is a peptide, not a protein; (9) the draft's Harmony run-rate included $2.0M of non-recurring milestones. UNVERIFIED: Cortrophin gross margin and selling cost split; option and RSU tables (10-Q text retrieved was truncated, so diluted shares are an estimate); subsequent events and liquidity discussion of the 10-Q; whether the Egetis offer document was published and the acceptance period started (the Egetis and offer pages gave no timetable); Harmony royalty term and pitolisant patent expiry; the Harmony patent litigation XBRL item; 2028 and later consensus (paywalled; the seed's $1,294M, $1,430M and $1,523M could not be checked); Ocumension sales milestones of up to $89.0M mentioned in the 10-K (direction and timing unclear, set to 0); post-quarter value of the CG Oncology stake; exact Cortrophin launch date; the preliminary-results and JPM 2027 dates. SOURCE CONFLICTS: share count 22.73M (10-Q cover, used) versus 21.18M (stockanalysis, weighted average) versus 22.89M (Finviz, 30 Sep balance sheet); the deck says up to $300M of bridge debt while the 8-K credit agreement says up to $676M (8-K used, more credible); the Q3 release prints the offer value as '$5601 million' and enterprise value as '$4341 million', typos for about $560M and $434M; the deck lists the sites as VAI on one slide and VAI or NAI on another. OTHER FINDINGS: ANI changed auditor from EisnerAmper to Ernst & Young on 1 Apr 2026 with no disagreements or reportable events and no reason stated; director Shanmugam resigned from the board on 23 Aug 2026 while remaining Head of R&D; Henry Gosebruch joined the board. No going-concern language in the 10-K; 10-Q liquidity text not retrieved. LEFT OUT: Egetis and EMCITATE (tiratricol, MCT8 deficiency; EU approval 12 Feb 2025, US approval 28 Sep 2026, US launch Oct 2026; peak above $300M per ANI, patent to mid-2045); the deal is not closed, so I value ANI without it and without the bridge debt. At about $434M net enterprise value it is roughly value neutral on my numbers but takes net leverage from 0.7x to about 2.7x and dilutes year-1 adjusted EPS. Also left out: the CG Oncology claim (ANI lost post-trial motions on 16 Jul 2026 and intends to appeal; it seeks a 5% royalty on cretostimogene) and minor generics pipeline. Opex of $238.4M is reported total operating expenses including $111.5M of cost of sales; excluding cost of sales it is $126.9M (R&D $13.0M, SG&A $94.9M, D&A $19.6M, less a $0.5M contingent consideration benefit)."
+  "researchNotes": "MODEL CHECK: I re-ran the draft inputs through an approximate replica of the model (calibrated to the draft read-out of $1,936M, $297M, $58M and $154M by line) and got about $78 per diluted share (23.0M) on the corrected inputs, 13% above $69.67 and well below the draft's $98 and the $103 analyst mean. Corrections that cut value: Cortrophin margin 34% to 30%, peak $800M to $750M; generics margin 15% to 12%; ILUVIEN margin 28% to 25%; brands and royalties peak $85M to $80M, margin 50% to 45%, LOE 2032 to 2030. The model taxes at 21% while ANI guides a 27-29% GAAP rate (26% non-GAAP); at 27% the value would be about 9% lower, near $71, so the model value is close to the price. Back-solving, the $69.67 price implies a Cortrophin peak of about $650M on these margins (the draft said $450M, which did not follow from its own inputs); a $500M peak gives about $55 per share. I did not force the model toward the price or the target. DRAFT ERRORS FIXED: (1) the 'one customer was 26% of Q3 revenue' claim was wrong; 26% is the share of raw material purchases from one domestic supplier in the 10-Q, and the verified revenue concentration is three customers at 22%, 17% and 14% of 2025 revenue; (2) the draft's 'balance sheet 21.35M' share count is wrong, the 30 Sep balance sheet shows 22,890,380 outstanding; (3) the Q1 2027 test of 'at least $155M, growth of 35% or more on Q1 2026' was arithmetically inconsistent with the $75.1M Q1 2026 base, and the Q2 to FY2027 benchmarks were too high against about $610M implied 2027 Cortrophin revenue; (4) the first 2027 guidance should arrive in mid-Jan 2027 (ANI gave 2026 guidance on 12 Jan 2026 and final results on 27 Feb 2026), not late Feb; (5) YUTIQ is not a separate ANI product line (labelling was consolidated into ILUVIEN in 2025); (6) the 'about $280M of annual free cash flow' claim is unsupported (trailing FCF is $205M); (7) ILUVIEN NIU-PS label date is Mar 2025 per the 10-K; (8) Cortrophin modality is a peptide, not a protein; (9) the draft's Harmony run-rate included $2.0M of non-recurring milestones. UNVERIFIED: Cortrophin gross margin and selling cost split; option and RSU tables (10-Q text retrieved was truncated, so diluted shares are an estimate); subsequent events and liquidity discussion of the 10-Q; whether the Egetis offer document was published and the acceptance period started (the Egetis and offer pages gave no timetable); Harmony royalty term and pitolisant patent expiry; the Harmony patent litigation XBRL item; 2028 and later consensus (paywalled; the seed's $1,294M, $1,430M and $1,523M could not be checked); Ocumension sales milestones of up to $89.0M mentioned in the 10-K (direction and timing unclear, set to 0); post-quarter value of the CG Oncology stake; exact Cortrophin launch date; the preliminary-results and JPM 2027 dates. SOURCE CONFLICTS: share count 22.73M (10-Q cover, used) versus 21.18M (stockanalysis, weighted average) versus 22.89M (Finviz, 30 Sep balance sheet); the deck says up to $300M of bridge debt while the 8-K credit agreement says up to $676M (8-K used, more credible); the Q3 release prints the offer value as '$5601 million' and enterprise value as '$4341 million', typos for about $560M and $434M; the deck lists the sites as VAI on one slide and VAI or NAI on another. OTHER FINDINGS: ANI changed auditor from EisnerAmper to Ernst & Young on 1 Apr 2026 with no disagreements or reportable events and no reason stated; director Shanmugam resigned from the board on 23 Aug 2026 while remaining Head of R&D; Henry Gosebruch joined the board. No going-concern language in the 10-K; 10-Q liquidity text not retrieved. LEFT OUT: Egetis and EMCITATE (tiratricol, MCT8 deficiency; EU approval 12 Feb 2025, US approval 28 Sep 2026, US launch Oct 2026; peak above $300M per ANI, patent to mid-2045); the deal is not closed, so I value ANI without it and without the bridge debt. At about $434M net enterprise value it is roughly value neutral on my numbers but takes net leverage from 0.7x to about 2.7x and dilutes year-1 adjusted EPS. Also left out: the CG Oncology claim (ANI lost post-trial motions on 16 Jul 2026 and intends to appeal; it seeks a 5% royalty on cretostimogene) and minor generics pipeline. Opex of $238.4M is reported total operating expenses including $111.5M of cost of sales; excluding cost of sales it is $126.9M (R&D $13.0M, SG&A $94.9M, D&A $19.6M, less a $0.5M contingent consideration benefit). Daily update 19 Dec 2026: the Egetis acceptance period was set to expire on 18 Dec 2026 and all regulatory conditions were met by 9 Dec, but no acceptance result was found; the record still values ANI before the deal (ANI releases, 19 Nov and 9 Dec 2026)."
  },
  {
   "rank": null,
@@ -44750,7 +44752,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 9,
    "analystRatingSummary": "3 analysts (S&P Global via stockanalysis.com, Nov 2026): 2 Strong Buy, 1 Hold; mean target $9.00, high $10 (Evercore ISI), low $8 (Morgan Stanley, Hold), last updated 2026-11-16. Finviz (Dec 2026) shows 5 analysts, 2 Buy, 2 Hold, 1 Sell, mean target $8.00.",
    "week52High": 6.45,
-   "week52Low": 3.105
+   "week52Low": 3.13
   },
   "valuation": {
    "discountRatePct": 12,
@@ -84036,17 +84038,17 @@ window.BT.companies = [
     "sourceUrl": "https://finviz.com/news/419338/ionis-crushes-estimates-on-partner-revenue-but-a-halved-tryngolza-outlook-and-delayed-breakeven-reset-the-story"
    },
    {
-    "date": "2027-05-15",
-    "windowEnd": "2027-06-30",
-    "dateLabel": "Q2 2027",
-    "certainty": "estimated",
-    "event": "FDA decision on Arrowhead's plozasiran (REDEMPLO) for sHTG (supplemental application submitted per Arrowhead 2026.11.12; FDA STAR pilot, 6-month priority review; Arrowhead plans a Q2 2027 launch; no PDUFA date published). A competitor event that can reset the TRYNGOLZA outlook",
+    "date": "2027-05-02",
+    "windowEnd": "2027-05-02",
+    "dateLabel": "2 May 2027 (PDUFA goal date)",
+    "certainty": "fixed",
+    "event": "FDA decision on Arrowhead's plozasiran (REDEMPLO) for sHTG (supplemental application accepted with priority review, goal date 2 May 2027, per Arrowhead 2026.12.18; FDA STAR pilot, so an earlier action is possible; Arrowhead plans a Q2 2027 launch). A competitor event that can reset the TRYNGOLZA outlook",
     "assetId": "olezarsen-shtg",
     "type": "Other",
     "importance": "medium",
     "posPct": 85,
     "winLooksLike": "For Ionis a good outcome is a plozasiran label narrower than TRYNGOLZA's (no pancreatitis claim) or a delay; an on-time broad approval (probability shown) is a negative for TRYNGOLZA share.",
-    "sourceUrl": "https://www.stocktitan.net/news/ARWR/"
+    "sourceUrl": "https://www.biospace.com/press-releases/arrowhead-pharmaceuticals-announces-u-s-fda-acceptance-of-plozasiran-supplemental-new-drug-application-with-priority-review-and-pdufa-goal-date-of-may-2-2027"
    },
    {
     "date": "2027-06-30",
@@ -84848,9 +84850,14 @@ window.BT.companies = [
     "name": "BioPharma Dive via Yahoo on ZANVASTRO approval and priority review voucher",
     "date": "2026.09.04",
     "url": "https://finance.yahoo.com/m/b8e3a2fd-6f88-32dd-88a2-d14e54284c02/ionis%E2%80%99-rare-neurology-drug.html"
+   },
+   {
+    "name": "Arrowhead: FDA accepts the plozasiran sHTG supplement, priority review, goal date 2 May 2027 (company release)",
+    "date": "2026.12.18",
+    "url": "https://www.biospace.com/press-releases/arrowhead-pharmaceuticals-announces-u-s-fda-acceptance-of-plozasiran-supplemental-new-drug-application-with-priority-review-and-pdufa-goal-date-of-may-2-2027"
    }
   ],
-  "researchNotes": "VALUATION READ-OUT: The draft inputs gave $46.16 per diluted share (+54% vs $29.96) and $7,916M equity value. I changed two inputs: TRYNGOLZA peak $1.8B to $1.5B with 8 years to peak, and WAINUA royalty rate 12% to 10%. Scaling the model's own line values, TRYNGOLZA falls from about $2.9B to about $2.3-2.4B and WAINUA from $312M to about $260M, which puts equity value near $7.3B, about $42 per diluted share (+40%). I could not rerun the model, so treat this as an estimate. The remaining gap is inside the error band of TRYNGOLZA (each $0.5B of peak sales is worth roughly $0.4B of value, about $2.5 a share) and the model charges no corporate cost: Ionis guides to a $425-475M non-GAAP operating loss in 2026 (9M GAAP R&D was $643M and SG&A $455M), and three years of a roughly $400M loss would take about $6 a share off. I did not force the model toward the price or the $67.83 mean target; the target looks to rest on TRYNGOLZA near the company's more-than-$3B ambition and on revenue far above the 2026 consensus of $925M.\n\nPRIOR-RECORD CORRECTIONS: (1) Donidalorsen code ION-682884 was wrong; ION-682884 is eplontersen (ClinicalTrials.gov NCT05667493) and donidalorsen is ISIS 721744 / IONIS-PKK-LRx. (2) CORE2 n was 446; the NEJM primary analysis has 444 (446 is the enrolled figure in the company release). (3) TRYNGOLZA safety lacked label numbers; added injection-site, liver enzyme and discontinuation rates. (4) HIBSAGO Canada approval and an August 2026 Japan launch date are not in any page I opened; the Q3 release table does show a Japan launch as achieved. HIBSAGO US launch is listed by Ionis as a 2027 event, so launchYear moved from 2026.7 to 2027.0. (5) China and EU approval decisions were typed as FDA decisions; retyped as Other. (6) Q1 2027 catalyst text called it the first full sHTG quarter; it is not (Q3 and Q4 2026 are full quarters). (7) Missing catalysts added: Q3 2027 results and Q1 2028 results. (8) The draft said TRYNGOLZA missed guidance twice; only one cut is documented (Q3 2026). The draft also omitted that TRYNGOLZA Q3 sales fell from $32M in Q3 2025 and from $27M in Q1 2026, after a net price cut on 2026.04.01 (Q2 release). (9) Draft financing text used $145M a quarter of burn; the observed Q3 decline in cash was $171M. (10) Seed notes' first-pass TRYNGOLZA peak was $1.5B; the draft raised it to $1.8B after the guide was halved, which I reversed.\n\nCONFLICTS AND GAPS: Q3 release text says the olezarsen EU decision is expected in Q4 2026, while its milestone table lists 2027; the EC approval announced 2026.11.17 resolves it (EU launch is 2027). Cash: press release and 10-Q give $1,883.9M (cash $296.3M plus short-term investments $1,587.6M); stockanalysis.com shows $1.94B (adds long-term investments and higher short-term investments); I use the 10-Q. Earnings Whispers says cash-flow breakeven moved from 2028 to 2029; the Q2 release said 2028 and the Q3 release is silent, so 2029 is secondhand. stockanalysis.com targets (mean $67.83, 25 analysts) differ from finviz ($67.24, 15 analysts); I use stockanalysis.com. Last close was $29.16 on 2026-11-27 (finviz); the tracker price of $29.96 (2026-11-25) is used unchanged. The Q3 release milestone table and text conflict on Q4 2026 versus 2027 for the EU decision, as above.\n\nUNVERIFIED: Sobi ex-US royalty rate and milestones for olezarsen; Otsuka royalty on donidalorsen and ulefnersen; Roche royalty on sefaxersen; post-opt-out eplontersen royalty rate; patent expiry dates and any Orange Book data for all LOE years (all estimates); option and RSU counts (diluted shares estimated); OASIS-HAE sample size; obudanersen HALOS data and designations; HIBSAGO Canada approval; whether Ionis kept or sold the priority review voucher; Ionis's 2027 guidance (not yet given); the 10-Q liquidity section (truncated in my fetch), so shelf, at-the-market and going-concern language are unchecked; whether the $566M royalty liability (carrying value) exceeds the cash still owed to Royalty Pharma given the $550M reversion estimate and $178M paid. Competitor statuses marked as background knowledge (Takhzyro, Orladeyo, Andembry, IgAN approvals, Amvuttra) were not re-verified.\n\nNO DECEMBER 2026 CATALYSTS: Ionis guides no dated data or regulatory events for December 2026; the Q3 press release list shows investor conference appearances on 2026-12-01 and 2026-12-02 only.\n\nPROGRAMS LEFT OUT OF ASSET LINES: ZANVASTRO (zilganersen, Alexander disease; approved about 2026.09.03; Q3 sales $2M; Recordati ex-US with $30M upfront paid, up to $10M on non-US approval and tiered royalties up to the mid-20% range), salanersen (SMA, Biogen Phase 3; $45M milestone Q2 2026, $55M next on major-market approval), sapablursen (polycythemia vera, Ono Phase 3; $280M upfront received 2025; $15M on NDA acceptance), diranersen (Alzheimer's, Biogen; Fast Track; Phase 3 start expected 2027; two-year data compare against open-label extension participants), pelacarsen (Novartis; HORIZON missed its primary endpoint 2026.09.04; royalty estimate set to zero; US submission not achieved), ION775, tominersen and other Roche-terminated programs. These are covered only in otherAssetsUSDm ($200M for the four risk-adjusted lines, excluding the $200M voucher)."
+  "researchNotes": "VALUATION READ-OUT: The draft inputs gave $46.16 per diluted share (+54% vs $29.96) and $7,916M equity value. I changed two inputs: TRYNGOLZA peak $1.8B to $1.5B with 8 years to peak, and WAINUA royalty rate 12% to 10%. Scaling the model's own line values, TRYNGOLZA falls from about $2.9B to about $2.3-2.4B and WAINUA from $312M to about $260M, which puts equity value near $7.3B, about $42 per diluted share (+40%). I could not rerun the model, so treat this as an estimate. The remaining gap is inside the error band of TRYNGOLZA (each $0.5B of peak sales is worth roughly $0.4B of value, about $2.5 a share) and the model charges no corporate cost: Ionis guides to a $425-475M non-GAAP operating loss in 2026 (9M GAAP R&D was $643M and SG&A $455M), and three years of a roughly $400M loss would take about $6 a share off. I did not force the model toward the price or the $67.83 mean target; the target looks to rest on TRYNGOLZA near the company's more-than-$3B ambition and on revenue far above the 2026 consensus of $925M.\n\nPRIOR-RECORD CORRECTIONS: (1) Donidalorsen code ION-682884 was wrong; ION-682884 is eplontersen (ClinicalTrials.gov NCT05667493) and donidalorsen is ISIS 721744 / IONIS-PKK-LRx. (2) CORE2 n was 446; the NEJM primary analysis has 444 (446 is the enrolled figure in the company release). (3) TRYNGOLZA safety lacked label numbers; added injection-site, liver enzyme and discontinuation rates. (4) HIBSAGO Canada approval and an August 2026 Japan launch date are not in any page I opened; the Q3 release table does show a Japan launch as achieved. HIBSAGO US launch is listed by Ionis as a 2027 event, so launchYear moved from 2026.7 to 2027.0. (5) China and EU approval decisions were typed as FDA decisions; retyped as Other. (6) Q1 2027 catalyst text called it the first full sHTG quarter; it is not (Q3 and Q4 2026 are full quarters). (7) Missing catalysts added: Q3 2027 results and Q1 2028 results. (8) The draft said TRYNGOLZA missed guidance twice; only one cut is documented (Q3 2026). The draft also omitted that TRYNGOLZA Q3 sales fell from $32M in Q3 2025 and from $27M in Q1 2026, after a net price cut on 2026.04.01 (Q2 release). (9) Draft financing text used $145M a quarter of burn; the observed Q3 decline in cash was $171M. (10) Seed notes' first-pass TRYNGOLZA peak was $1.5B; the draft raised it to $1.8B after the guide was halved, which I reversed.\n\nCONFLICTS AND GAPS: Q3 release text says the olezarsen EU decision is expected in Q4 2026, while its milestone table lists 2027; the EC approval announced 2026.11.17 resolves it (EU launch is 2027). Cash: press release and 10-Q give $1,883.9M (cash $296.3M plus short-term investments $1,587.6M); stockanalysis.com shows $1.94B (adds long-term investments and higher short-term investments); I use the 10-Q. Earnings Whispers says cash-flow breakeven moved from 2028 to 2029; the Q2 release said 2028 and the Q3 release is silent, so 2029 is secondhand. stockanalysis.com targets (mean $67.83, 25 analysts) differ from finviz ($67.24, 15 analysts); I use stockanalysis.com. Last close was $29.16 on 2026-11-27 (finviz); the tracker price of $29.96 (2026-11-25) is used unchanged. The Q3 release milestone table and text conflict on Q4 2026 versus 2027 for the EU decision, as above.\n\nUNVERIFIED: Sobi ex-US royalty rate and milestones for olezarsen; Otsuka royalty on donidalorsen and ulefnersen; Roche royalty on sefaxersen; post-opt-out eplontersen royalty rate; patent expiry dates and any Orange Book data for all LOE years (all estimates); option and RSU counts (diluted shares estimated); OASIS-HAE sample size; obudanersen HALOS data and designations; HIBSAGO Canada approval; whether Ionis kept or sold the priority review voucher; Ionis's 2027 guidance (not yet given); the 10-Q liquidity section (truncated in my fetch), so shelf, at-the-market and going-concern language are unchecked; whether the $566M royalty liability (carrying value) exceeds the cash still owed to Royalty Pharma given the $550M reversion estimate and $178M paid. Competitor statuses marked as background knowledge (Takhzyro, Orladeyo, Andembry, IgAN approvals, Amvuttra) were not re-verified.\n\nNO DECEMBER 2026 CATALYSTS: Ionis guides no dated data or regulatory events for December 2026; the Q3 press release list shows investor conference appearances on 2026-12-01 and 2026-12-02 only.\n\nPROGRAMS LEFT OUT OF ASSET LINES: ZANVASTRO (zilganersen, Alexander disease; approved about 2026.09.03; Q3 sales $2M; Recordati ex-US with $30M upfront paid, up to $10M on non-US approval and tiered royalties up to the mid-20% range), salanersen (SMA, Biogen Phase 3; $45M milestone Q2 2026, $55M next on major-market approval), sapablursen (polycythemia vera, Ono Phase 3; $280M upfront received 2025; $15M on NDA acceptance), diranersen (Alzheimer's, Biogen; Fast Track; Phase 3 start expected 2027; two-year data compare against open-label extension participants), pelacarsen (Novartis; HORIZON missed its primary endpoint 2026.09.04; royalty estimate set to zero; US submission not achieved), ION775, tominersen and other Roche-terminated programs. These are covered only in otherAssetsUSDm ($200M for the four risk-adjusted lines, excluding the $200M voucher). Daily update 19 Dec 2026: the FDA set a goal date of 2 May 2027 for Arrowhead's competing plozasiran in sHTG; the competitor catalyst was dated accordingly and no input changed (Arrowhead release, 18 Dec 2026)."
  },
  {
   "rank": null,
@@ -87751,7 +87758,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 382.535,
-   "week52Low": 231.905
+   "week52Low": 235.605
   },
   "valuation": {
    "discountRatePct": 9,
@@ -95604,7 +95611,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": null,
    "analystRatingSummary": "",
    "week52High": 130,
-   "week52Low": 70.76
+   "week52Low": 73.82
   },
   "valuation": {
    "discountRatePct": 10.5,
@@ -104520,7 +104527,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 50.4,
    "consensusPriceTargetUSD": 25.73,
    "analystRatingSummary": "12 analysts: 8 Strong Buy, 4 Buy, 0 Hold; mean target $25.73, median $28, range $14-$34 per stockanalysis.com, Nov 2026 (finviz shows 13 Buy, 1 Hold, mean $26.38).",
-   "week52High": 13.21,
+   "week52High": 13.06,
    "week52Low": 5.22
   },
   "valuation": {
@@ -105195,7 +105202,7 @@ window.BT.companies = [
    "ltmRevenueUSDm": 0,
    "consensusPriceTargetUSD": 35.5,
    "analystRatingSummary": "12 analysts (S&P Global via stockanalysis.com, page checked 2026-12-01): 9 Strong Buy, 2 Buy, 1 Hold, 0 Sell; mean and median target $35.50, range $13 to $59. Recent actions: Goldman Sachs Buy cut from $18 to $13 (2026-11-11); Citi Buy $59 (2026-11-11); Guggenheim initiated Buy at $35 (2026-11-05); H.C. Wainwright Buy $36 (2026-09-21); LifeSci Capital Buy $16 (2026-09-19). The mean is stale against an $8.20 stock.",
-   "week52High": 32,
+   "week52High": 29.5,
    "week52Low": 6.235
   },
   "valuation": {
@@ -124071,7 +124078,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 10.8,
    "analystRatingSummary": "11 analysts: 9 Strong Buy, 2 Buy, 0 Hold, 0 Sell; mean target $10.80, median $10, range $6 to $15 per stockanalysis.com, Nov 2026.",
    "week52High": 5.635,
-   "week52Low": 1.77
+   "week52Low": 1.8
   },
   "valuation": {
    "discountRatePct": 12,
@@ -125214,7 +125221,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 37.5,
    "analystRatingSummary": "Two analysts (S&P Global data on stockanalysis.com, updated 17 Nov 2026): both Buy; mean and median target $37.50, low $35, high $40. The two targets found are Maxim Group's $40 (raised from $30 after REGAL, reported 20 Nov 2026) and A.G.P./Alliance Global Partners' $35 (12 Aug 2026), both from secondary sources. Both firms were lead managers of the November 2026 offering, which J.P. Morgan and TD Cowen led as book-running managers with Mizuho; TD Cowen is also the company's at-the-market agent. The forecast page shows one revenue figure, $54.67M for an unlabelled next year, and EPS of -$0.20 for 2026.",
    "week52High": 24.89,
-   "week52Low": 2.22
+   "week52Low": 2.41
   },
   "valuation": {
    "discountRatePct": 12,
@@ -144843,7 +144850,7 @@ window.BT.companies = [
    "consensusPriceTargetUSD": 23,
    "analystRatingSummary": "9 analysts per S&P Global via stockanalysis.com (2026.11.19): 7 Strong Buy, 2 Buy, 0 Hold; mean $23, median $21, range $18 to $35. Guggenheim cut to $18 from $23 on 2026-11-13; BTIG cut to $21 from $24 on 2026-11-19. Finviz shows 7 analysts, all Buy.",
    "week52High": 15.035,
-   "week52Low": 8.01
+   "week52Low": 8.08
   },
   "valuation": {
    "discountRatePct": 9,
