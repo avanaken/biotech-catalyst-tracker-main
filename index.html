@@ -5,6 +5,16 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Biotech Catalyst Tracker</title>
+<!-- Added to a phone's home screen, the page opens full screen with its own icon (manifest.webmanifest, icons/, sw.js). -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111827" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Biotech">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
 <script>
 // Shown inside the terminal, the page is opened with ?theme=dark or ?theme=light so it matches the terminal's theme instead of the system setting.
 (function () {
@@ -17,17 +27,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=analysis3">
+<link rel="stylesheet" href="css/styles.css?v=ask1">
 <link rel="stylesheet" href="css/independent.css?v=1">
 <link rel="stylesheet" href="css/mispricing.css?v=1">
 <link rel="stylesheet" href="css/review.css?v=1">
 <link rel="stylesheet" href="css/coverage.css?v=1">
+<link rel="stylesheet" href="css/ask.css?v=1">
 </head>
 <body>
 <header class="top">
   <div class="top-inner">
     <a class="brand" href="#/companies">Biotech catalyst tracker</a>
-    <nav class="tabs" aria-label="Sections">
+    <!-- On a phone the section tabs fold away behind this button, which names the current section (css/styles.css, js/app.js). -->
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="tabs">Sections</button>
+    <nav class="tabs" id="tabs" aria-label="Sections">
       <a class="tab" data-tab="companies" href="#/companies">Companies</a>
       <a class="tab" data-tab="coverage" href="#/coverage/companies">Coverage</a>
       <a class="tab" data-tab="conviction" href="#/conviction">Conviction</a>
@@ -48,6 +61,7 @@
       <a class="tab" data-tab="all-changes" href="#/all-changes">All changes</a>
       <a class="tab" data-tab="judgment" href="#/judgment">Agent view</a>
       <a class="tab" data-tab="method" href="#/method">Method</a>
+      <a class="tab" data-tab="ask" href="#/ask">Ask Claude</a>
     </nav>
     <div class="top-meta" id="top-meta"></div>
   </div>
@@ -91,6 +105,19 @@
 <script src="data/coverage.js"></script>
 <script src="js/coverage.js?v=1"></script>
 <script src="js/coverage-view.js?v=1"></script>
-<script src="js/app.js?v=coverage1"></script>
+<script src="js/ask.js?v=1"></script>
+<script src="js/ask-view.js?v=1"></script>
+<script src="js/app.js?v=ask1"></script>
+<script>
+// Opened from a home screen the page keeps a copy of its files, so it still opens with no connection (sw.js). Not inside the terminal's frame.
+if ('serviceWorker' in navigator && window.top === window && !/\/research\/sectors\/biotech\//.test(location.pathname)) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').then(function () { return navigator.serviceWorker.ready; }).then(function (reg) {
+      var urls = [location.href.split('#')[0]].concat(performance.getEntriesByType('resource').map(function (e) { return e.name; }));
+      if (reg.active) reg.active.postMessage({ type: 'keep', urls: urls });
+    }).catch(function () { /* no service worker here: the page works without one */ });
+  });
+}
+</script>
 </body>
 </html>

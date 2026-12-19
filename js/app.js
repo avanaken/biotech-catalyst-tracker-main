@@ -334,6 +334,21 @@
     }
     if (target) { try { target.focus({ preventScroll: true }); } catch (e) { target.focus(); } }
   }
+  // ---------- section menu (phones) ----------
+  // On a narrow screen the section tabs would fill half of it, so they fold away behind one button that names the current
+  // section (css/styles.css). On a wide screen the button is not shown and the tabs are always there.
+  var topBar = document.querySelector('.top'), menuBtn = document.getElementById('menu-btn');
+  function closeMenu() { if (topBar) topBar.classList.remove('open'); if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false'); }
+  function showSection() {
+    var cur = document.querySelector('.tab[aria-current="page"]');
+    if (menuBtn) menuBtn.textContent = cur ? cur.textContent : 'Sections';
+    closeMenu();
+  }
+  if (menuBtn && topBar) {
+    menuBtn.addEventListener('click', function () { menuBtn.setAttribute('aria-expanded', topBar.classList.toggle('open') ? 'true' : 'false'); });
+    topBar.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('.tab, .brand')) closeMenu(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+  }
   function clickable(tr, hash) {
     tr.className += ' click';
     tr.tabIndex = 0;
@@ -350,6 +365,7 @@
     Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (t) {
       if (t.getAttribute('data-tab') === tab) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current');
     });
+    showSection();
     renderMeta();
   }
   function renderMeta() {
@@ -864,6 +880,7 @@
       h('span', { class: 'sub', text: [(c.rank != null ? 'Rank ' + c.rank : 'Value screen'), c.exchange, c.hq].filter(has).join(' · ') })));
     if (has(c.oneLiner)) root.appendChild(h('p', { class: 'prose', text: c.oneLiner }));
     if (BT.independent[ticker]) root.appendChild(h('a', { class:'iv-company-link', href:'#/independent/'+encodeURIComponent(ticker), text:'Independent valuation and market expectations →' }));
+    if (askView) root.appendChild(h('a', { class: 'ask-company-link', href: '#/ask/' + encodeURIComponent(ticker), text: 'Ask Claude about ' + c.name + ' →' }));
     if (c.status && c.status !== 'independent') root.appendChild(h('p', { class: 'note', text: 'Status: ' + c.status.replace(/_/g, ' ') + (has(c.statusNote) ? '. ' + c.statusNote : '') }));
     if (c.factChecked === false) root.appendChild(h('p', { class: 'note', text: BT.independent[ticker] ? 'A separate company valuation is available. The original asset inputs still await a second fact check.' : 'This record still awaits a second fact check.' }));
 
@@ -3797,6 +3814,16 @@
     h, mount, go, fmtM, fmtPrice, fmtDate, withLive, valuationOf, hasEdits, companies: COMPANIES, data: BT
   });
   // ---------- router ----------
+  // Ask Claude (js/ask.js, js/ask-view.js): questions about the tracker, answered through the Claude API with the reader's own key.
+  // Its figures are worked out at the snapshot's prices, so the dates it quotes hold when live quotes are on. A host that serves
+  // the page without those two files simply has no Ask tab.
+  var askView = window.createAskView && window.Ask ? window.createAskView({
+    h: h, mount: mount, companies: COMPANIES, byTicker: byTicker, meta: META, upcoming: upcoming, leadAsset: leadAsset, hasEdits: hasEdits,
+    valuationOf: function (c) { return RNPV.valueCompany(c, valuationOpts(c)); },
+    editsKey: function () { return JSON.stringify(store); }
+  }) : null;
+  if (!askView) Array.prototype.forEach.call(document.querySelectorAll('.tab[data-tab="ask"]'), function (t) { t.hidden = true; });
+
   function route() {
     if (EMBEDDED && route.lastHash != null) seenScroll[routeKey(route.lastHash)] = window.scrollY;   // the view being left is still on screen here
     var parts = location.hash.replace(/^#\/?/, '').split('/').map(function (p) { try { return decodeURIComponent(p); } catch (e) { return p; } });
@@ -3819,6 +3846,7 @@
         : parts[0] === 'ai' ? { href: '#/ai', text: '← AI biotechs', tab: 'ai' }
         : parts[0] === 'price-check' ? { href: '#/price-check', text: '← Price check', tab: 'price-check' }
         : parts[0] === 'candidates' ? { href: '#/candidates', text: '← Candidates', tab: 'candidates' }
+        : parts[0] === 'ask' ? { href: location.hash, text: '← Ask Claude', tab: 'ask' }
         : parts[0] === 'catalyst' && parts[1] === 'events' ? { href: '#/catalyst/events' + (parts[2] ? '/' + encodeURIComponent(parts[2]) : ''), text: '← Event brief', tab: 'catalyst' }
         : parts[0] === 'catalyst' || oldCalendar ? { href: '#/catalyst' + (parts[1] === 'calendar' ? '/calendar' : ''), text: parts[1] === 'calendar' ? '← Catalyst calendar' : '← Catalyst list', tab: 'catalyst' }
         : null;
@@ -3845,6 +3873,7 @@
       case 'all-changes': case 'weekly': viewAllChanges(); break;   // 'weekly' is the tab's address before it became one running list
       case 'judgment': viewJudgment(); break;
       case 'method': viewMethod(); break;
+      case 'ask': if (askView) askView.view(parts[1]); else viewCompanies(); break;
       default: if (oldCalendar) viewCatalyst('calendar'); else viewCompanies();
     }
     // Arrived by the terminal's Back or Forward, not by a click here: return to where this view was left.
@@ -3929,7 +3958,7 @@
           LIVE.redraw = true;
         }
         // Redraw the page, unless a field is being edited (a redraw would drop what is being typed): then the redraw stays owed.
-        var editing = document.activeElement && document.activeElement.tagName === 'INPUT';
+        var editing = document.activeElement && /^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName);
         if (LIVE.redraw && !editing) rerender(route); else renderMeta();
       })
       .catch(function () { clearTimeout(timer); });
