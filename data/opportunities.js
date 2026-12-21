@@ -136,14 +136,14 @@ window.BT.opportunities = {
    "modality": "CD47 fusion protein",
    "stage": "Phase 1b/2a",
    "assetId": null,
-   "quickDrug": null,
+   "quickDrug": "HCB101",
    "idea": "Virtual patient simulations could help choose between regimens before a large gastric cancer trial.",
    "evidence": "HanchorBio reported responses in 10 of 16 evaluable patients in two cohorts receiving combination therapy. The uncontrolled study cannot isolate HCB101’s contribution or validate an AI prediction.",
    "risk": "A failure to predict tolerability or response in new patients would undermine the model’s usefulness.",
    "next": "Look for prespecified predictions and a comparison with outcomes in the planned randomized Phase 2 study. No validation date was disclosed.",
    "window": "Unscheduled",
    "until": null,
-   "impact": "Credit savings in trial time or cost only after the sponsor demonstrates them and regulators accept the trial design.",
+   "impact": "Credit savings in trial time or cost only after the sponsor demonstrates them and regulators accept the trial design. The quick model assumes a partner that has not signed pays for the Phase 3 study and pays HanchorBio a 20% royalty. A signed global license or a randomized result would change the line most.",
    "dose": "The InSilicoTrials collaboration is evaluating feasibility. The announcement provides no evidence that AI selected a superior regimen.",
    "ai": 1,
    "scores": {
@@ -151,9 +151,10 @@ window.BT.opportunities = {
     "advantage": 2,
     "novelty": 3,
     "market": 4,
-    "runway": null
+    "runway": 2
    },
-   "funding": "HanchorBio owns the registry sponsor FBD Biologics. A current cash runway could not be verified.",
+   "scope": "The model line covers HCB101 in second-line gastric cancer outside the Henlius territories. HanchorBio’s other uses of HCB101, its Henlius royalties and its other programs are not valued.",
+   "funding": "HanchorBio owns the registry sponsor FBD Biologics. A broker’s data page shows about NT$1.44B (US$44M) of cash at September 30 against NT$373M of operating cash use in the third quarter, about four quarters at that pace. The company’s own quarterly report could not be opened. Press reports of NT$2.58B in bank credit lines and a planned US listing in 2027 are not confirmed.",
    "sources": [
     {
      "label": "HanchorBio · October 19 clinical update",
@@ -175,7 +176,117 @@ window.BT.opportunities = {
    "registry": [
     "NCT06771622"
    ],
-   "quick": null
+   "quick": {
+    "company": {
+     "ticker": "7827",
+     "profile": "clinical_stage",
+     "market": {
+      "price": 2.6,
+      "marketCapUSDm": 366.4,
+      "sharesBasicM": 140.98,
+      "sharesDilutedM": 140.98,
+      "cashUSDm": 43.5,
+      "debtUSDm": 6.5,
+      "priceDate": "2026-12-14"
+     },
+     "valuation": {
+      "otherAssetsUSDm": 0
+     },
+     "assets": [
+      {
+       "cut": 1,
+       "id": "hcb101-1",
+       "drug": "HCB101",
+       "indication": "Second-line gastric or gastroesophageal junction cancer, with ramucirumab and paclitaxel",
+       "stage": "Phase 2",
+       "modality": "biologic",
+       "peakSalesBasis": "Sales outside the Henlius territories. Patients are counted from deaths, since most patients with advanced disease die of it: about 45% reach a second line and about 80% of those suit ramucirumab and paclitaxel. United States: about 14,000 deaths including junction cancers gives about 5,000 patients; a 15% share at US$80,000 a course is about US$60M. Japan: 43,807 deaths gives about 15,800 patients; 12% at US$35,000 is about US$66M. Europe: about 58,000 deaths gives about 21,000; 12% at US$35,000 is about US$87M. Korea about US$8M. Total about US$220M, less about 10% for patients who take newer second-line drugs, is about US$200M. The European and Korean counts are rough. For scale, ramucirumab itself sells roughly US$1.05B a year across four cancers and all regions (one quarter's sales times four, from a press summary).",
+       "peakSalesUSDm": 200,
+       "currentAnnualSalesUSDm": 0,
+       "launchYear": 2034,
+       "yearsToPeak": 6,
+       "loeYear": 2045,
+       "remainingDevCostUSDm": 60,
+       "milestonesUSDm": 25,
+       "econ": {
+        "type": "royalty",
+        "netMarginPct": 20
+       },
+       "pos": {
+        "approvalPct": 5,
+        "nextCatalystPct": null
+       }
+      }
+     ]
+    },
+    "id": "hcb101-1",
+    "flags": [
+     "basic shares used (no diluted count found)"
+    ],
+    "from": "review",
+    "review": {
+     "date": "2026-12-14",
+     "summary": "HCB101 blocks CD47, a target on which larger companies' drugs have failed in late trials. HanchorBio has an uncontrolled response rate in 16 patients and plans a randomized trial for 2027. Valued as a royalty from a partner it has not yet found, this use is worth slightly less than nothing to HanchorBio today: 5% odds of a US$200M drug do not cover the US$60M trial it must first pay for. The line covers second-line gastric cancer outside the Henlius territories and nothing else the company owns.",
+     "range": "Peak sales US$80M to US$450M. Odds 3% to 8%: about 10% if the randomized trial shows patients living longer before their cancer grows, 2% to 3% if it repeats the result of the nearest rival. At US$450M and 10% the line is about level. The engine counts only part of an early drug's trial cost, in step with its odds, as it does for every early line in the tracker; with the whole US$60M counted the line is about minus US$37M.",
+     "how": "Researched by one model from primary sources, checked input by input by a second, and settled by a third on 14 Dec 2026. The second check changed the line from a drug HanchorBio sells itself to a royalty from a partner and cut peak sales from US$320M to US$200M.",
+     "notConfirmed": "Cash of NT$1,438M, borrowings of NT$216M and third-quarter operating cash use of NT$373M come from a broker's data page with units inferred, not from the company's quarterly filing, which could not be opened. Press reports of NT$2.58B of bank credit lines, a planned US listing in 2027 and a hoped-for signing payment of at least US$500M are unconfirmed. Henlius's royalty rates and the split of its milestones. That HanchorBio fully owns the registry sponsor FBD Biologics is from press reports. Korean and European patient counts. The patent claims were not read. The share count is basic.",
+     "price": "HanchorBio closed at NT$85.90 on 14 Dec 2026 in Taiwan, which is US$2.60 at NT$33.05 to the dollar that day. Its 140.98M shares give a market value of about US$366M. Only this use of this drug is valued, so the page gives no rNPV per share for the company.",
+     "basis": {
+      "peak": "Sales outside the Henlius territories. Patients are counted from deaths, since most patients with advanced disease die of it: about 45% reach a second line and about 80% of those suit ramucirumab and paclitaxel. United States: about 14,000 deaths including junction cancers gives about 5,000 patients; a 15% share at US$80,000 a course is about US$60M. Japan: 43,807 deaths gives about 15,800 patients; 12% at US$35,000 is about US$66M. Europe: about 58,000 deaths gives about 21,000; 12% at US$35,000 is about US$87M. Korea about US$8M. Total about US$220M, less about 10% for patients who take newer second-line drugs, is about US$200M. The European and Korean counts are rough. For scale, ramucirumab itself sells roughly US$1.05B a year across four cancers and all regions (one quarter's sales times four, from a press summary).",
+      "odds": "Base rate: about 11% for a cancer drug in Phase 2 (BIO, 2011 to 2020, from secondary summaries). Halved for the record of drugs that block CD47. In the nearest trial, a rival added to trastuzumab, ramucirumab and paclitaxel in 127 patients with HER2-positive gastric cancer raised the response rate from 26.6% to 40.3% but not the time before the cancer grew (7.5 against 7.4 months) or survival (hazard ratio 1.07); those patients and that combination are close to HCB101's but not the same. All three Phase 3 trials of magrolimab, the first drug of this kind, were stopped for futility in blood cancers, with more deaths on the drug. HCB101's own result, 10 of 16 patients responding, is uncontrolled, has no survival or safety figures, and was higher in earlier, smaller counts.",
+      "launch": "A randomized Phase 2b of about 150 patients is due to start in early 2027. A Phase 3 must then show longer survival, because the regimen it is added to was approved on survival and this class has failed on it; that reads out in 2032 or 2033 at the earliest. Protection to 2045: the main patent family was filed in December 2022, and US biologic exclusivity from a 2034 approval runs to 2046.",
+      "keeps": "HanchorBio holds the rights outside Greater China, parts of Southeast Asia and the Middle East and North Africa, which it licensed to Henlius in 2025. With about US$44M of cash it cannot pay for a survival trial and says it wants a global license. The line therefore assumes a partner sells the drug and pays HanchorBio a royalty of 20%, the middle of a usual 15% to 25%. No partner has signed.",
+      "cost": "HanchorBio's own cost to the end of the Phase 2b and manufacturing work to about 2029, about US$60M (estimate; the company gives no figure). A partner is assumed to pay for the Phase 3.",
+      "milestones": "Henlius may pay up to US$192M in development and regulatory milestones across all cancers in its territories. The split is not disclosed and no Henlius trial of HCB101 was found on ClinicalTrials.gov, so US$25M, about 13%, is counted for this use. Nothing is counted for a future partner's signing payment."
+     },
+     "sources": [
+      {
+       "label": "HanchorBio release on its registration plan and FDA meeting",
+       "url": "https://www.hanchorbio.com/en/news/hanchorbio-advances-hcb101-toward-global-registrational-development-following-sab-review-and-fda-alignment/"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT06771622, the Phase 1b/2a trial",
+       "url": "https://clinicaltrials.gov/study/NCT06771622"
+      },
+      {
+       "label": "HanchorBio and Henlius license (copy of the release)",
+       "url": "https://www.outsourcedpharma.com/doc/hanchorbio-and-henlius-sign-major-licensing-deal-expand-immuno-oncology-reach-0001"
+      },
+      {
+       "label": "The nearest rival's randomized trial in gastric cancer (trade press)",
+       "url": "https://www.cancernetwork.com/view/evorpacept-plus-trp-improves-orr-in-pretreated-her2-gastric-cancer"
+      },
+      {
+       "label": "Gilead statement on stopping the magrolimab Phase 3 trials",
+       "url": "https://www.gilead.com/company/company-statements/2024/gilead-statement-on-discontinuation-of-phase-3-enhance-3-study-in-aml"
+      },
+      {
+       "label": "Stomach cancer deaths by country (WCRF, from GLOBOCAN 2022)",
+       "url": "https://www.wcrf.org/cancer-trends/stomach-cancer-statistics/"
+      },
+      {
+       "label": "Taiwanese press on cash, credit lines and the planned trial",
+       "url": "https://finance.technews.tw/2026/12/07/hcb101/"
+      },
+      {
+       "label": "Broker data page: balance sheet",
+       "url": "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zcp/zcpa/zcpa_7827.djhtm"
+      },
+      {
+       "label": "Broker data page: cash flow",
+       "url": "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zc3/zc3_7827.djhtm"
+      },
+      {
+       "label": "Share price in Taiwan",
+       "url": "https://tw.stock.yahoo.com/quote/7827"
+      },
+      {
+       "label": "HanchorBio release on simulated patients for trial design",
+       "url": "https://www.hanchorbio.com/en/news/hanchorbio-partners-with-insilicotrials-to-advance-ai-driven-clinical-development-for-hcb101/"
+      }
+     ]
+    }
+   }
   },
   {
    "reviewed": "2026-12-21",
@@ -193,7 +304,7 @@ window.BT.opportunities = {
    "area": "dosing",
    "modality": "CD20 × CD3 bispecific",
    "stage": "Approved",
-   "assetId": null,
+   "assetId": "epcoritamab-approved-lymphoma",
    "quickDrug": null,
    "idea": "Modeling how exposure relates to toxicity could help make bispecific treatment easier to deliver outside major hospitals.",
    "evidence": "After at least two prior therapies, a weighted comparison of 126 EPCORE NHL-1 patients and 111 usual-care patients found complete response rates of 71.3% versus 47.7%. Overall response was similar at 89.6% versus 87.8%. Median follow-up was 15.8 versus 24 months.",
@@ -211,7 +322,7 @@ window.BT.opportunities = {
     "market": 4,
     "runway": 5
    },
-   "scope": "The evidence grade applies to the schedule comparison. Epcoritamab is an approved benchmark.",
+   "scope": "The model line covers every approved use of epcoritamab, in large B-cell and follicular lymphoma, at 100% approval, so the approval test does not apply. The evidence grade applies to the schedule comparison alone. Epcoritamab is an approved benchmark.",
    "funding": "Genmab generated $574M of operating cash in nine months and had $1.86B cash against roughly $5B in borrowings at September 30.",
    "sources": [
     {
@@ -1050,15 +1161,15 @@ window.BT.opportunities = {
    "area": "multispecific",
    "modality": "BCMA × CD3 bispecific",
    "stage": "Phase 1b and Phase 1/2",
-   "assetId": "gamgertamig-itp",
-   "quickDrug": null,
+   "assetId": null,
+   "quickDrug": "Gamgertamig (ITP)",
    "idea": "A short treatment course targeting antibody-producing cells could keep platelets high enough to reduce the need for chronic therapy.",
    "evidence": "In the October cutoff presented at ASH, 29 patients with immune thrombocytopenia received treatment across two uncontrolled trials. Of 26 evaluable, 25 met the platelet response threshold and 21 still responded at last follow-up. Median follow-up was 170 days. Across both blood disorders, 5 of 44 patients had grade 3 or worse infections.",
    "risk": "Responses could fade as B cells return. Fewer bleeds and less rescue therapy remain unproven. Infection risk could outweigh convenience.",
    "next": "The US and Australian trial lists December 2026 for estimated primary completion. That date does not guarantee a data release. Lakefront expects registration studies in 2027. Check for sustained platelet responses without rescue therapy and fewer bleeds.",
    "window": "Dec 2026",
    "until": "2026-12-31",
-   "impact": "Gilead holds commercial rights outside Greater China and would pay Lakefront 20–23% royalties there. Lakefront bears half of Keymed’s 7–14% royalties and half the registration trial costs. The ITP model values retained royalties separately from the other indications.",
+   "impact": "Gilead holds commercial rights outside Greater China and would pay Lakefront 20–23% royalties there. Lakefront bears half of Keymed’s 7–14% royalties, the early trials, half the registration trial costs, half of up to $500M in milestones to Ouro’s former owners and a quarter of up to $610M to Keymed. On the quick model’s inputs this use needs about $1.9B of peak sales to break even for Lakefront. Responses that last a year in a controlled trial would change that most.",
    "dose": "The cohorts differed in follow-up. Only three patients had 52-week data in the highest cohort, too few to establish a lasting schedule advantage.",
    "ai": 0,
    "scores": {
@@ -1068,7 +1179,8 @@ window.BT.opportunities = {
     "market": 3,
     "runway": 5
    },
-   "funding": "Lakefront held €2.18B at September 30. Nine-month operating cash burn was €97.2M including €88.2M of inflows. Management expects €2.0–2.05B at year-end after allowing for buybacks. Lakefront spent €3.96M repurchasing shares Dec 7–11 and funds pre-registration development.",
+   "scope": "The model line covers gamgertamig in immune thrombocytopenia outside Greater China, from Lakefront’s side of the Gilead agreement. Warm autoimmune hemolytic anemia and other autoimmune diseases are separate lines in the same record. Every milestone Lakefront pays is charged to this line.",
+   "funding": "At September 30, Lakefront had €2.18B in cash and investments. Nine-month operating cash burn of €97.2M included €88.2M of inflows. Even excluding those inflows, cash covers over eight quarters at that pace. Lakefront funds pre-registration development.",
    "sources": [
     {
      "label": "Lakefront · share repurchases · Dec 15, 2026",
@@ -1107,7 +1219,173 @@ window.BT.opportunities = {
     "NCT07083960",
     "NCT07175493"
    ],
-   "quick": null
+   "quick": {
+    "company": {
+     "ticker": "LKFT",
+     "profile": "clinical_stage",
+     "market": {
+      "price": 31.98,
+      "marketCapUSDm": 2043.8,
+      "sharesBasicM": 63.91,
+      "sharesDilutedM": 63.91,
+      "cashUSDm": 2452,
+      "debtUSDm": 3.3,
+      "priceDate": "2026-12-14"
+     },
+     "valuation": {
+      "otherAssetsUSDm": 260
+     },
+     "assets": [
+      {
+       "cut": 1,
+       "id": "gamgertamig-itp-1",
+       "drug": "Gamgertamig (ITP)",
+       "indication": "Immune thrombocytopenia, relapsed or refractory",
+       "stage": "Phase 2",
+       "modality": "biologic",
+       "peakSalesBasis": "Gilead's sales outside Greater China. United States: 120,000 people with the disease (company figure), 40% of them chronic and past first treatment is 48,000; 5% treated each year is 2,400 courses at $200,000 a course, or $480M. Europe and Japan: a pool 1.3 times the US one, 4% treated a year at $90,000, or about $225M. Total about $700M. The share, the price and the pool outside the US are estimates; no company or analyst figure was found. For scale, from press summaries: romiplostim, an older ITP drug, sold roughly $1.5B in 2025, while rilzabrutinib, the newest, lists at $17,500 a month and sold only about EUR 19M in the third quarter of 2026, a year after its US launch.",
+       "peakSalesUSDm": 700,
+       "currentAnnualSalesUSDm": 0,
+       "launchYear": 2031.5,
+       "yearsToPeak": 6,
+       "loeYear": 2043,
+       "remainingDevCostUSDm": 310,
+       "milestonesUSDm": 0,
+       "econ": {
+        "type": "royalty",
+        "netMarginPct": 16
+       },
+       "pos": {
+        "approvalPct": 25,
+        "nextCatalystPct": null
+       }
+      },
+      {
+       "cut": 1,
+       "id": "gamgertamig-waiha-2",
+       "drug": "Gamgertamig (wAIHA)",
+       "indication": "Warm autoimmune hemolytic anemia, relapsed or refractory",
+       "stage": "Phase 2",
+       "modality": "biologic",
+       "peakSalesBasis": "United States: 40,000 to 50,000 people with autoimmune hemolytic anemia, about 80% of them the warm kind (company figures), half relapsed after steroids is 18,000; 5% treated a year is 900 courses at $200,000, or $180M. Europe and Japan: a pool 1.3 times the US one, 4% a year at $90,000, or about $84M. Total about $260M.",
+       "peakSalesUSDm": 260,
+       "currentAnnualSalesUSDm": 0,
+       "launchYear": 2032.5,
+       "yearsToPeak": 6,
+       "loeYear": 2043,
+       "remainingDevCostUSDm": 50,
+       "milestonesUSDm": 0,
+       "econ": {
+        "type": "royalty",
+        "netMarginPct": 16
+       },
+       "pos": {
+        "approvalPct": 15,
+        "nextCatalystPct": null
+       }
+      },
+      {
+       "cut": 1,
+       "id": "gamgertamig-other-autoimmune-diseases-3",
+       "drug": "Gamgertamig (other autoimmune diseases)",
+       "indication": "Sjogren's disease, inflammatory muscle disease and pemphigus",
+       "stage": "Phase 1",
+       "modality": "biologic",
+       "peakSalesBasis": "A placeholder with no sourced patient count. These diseases are larger than ITP but crowded with B-cell and FcRn drugs, and a drug with this infection rate would be kept for patients who have failed others.",
+       "peakSalesUSDm": 300,
+       "currentAnnualSalesUSDm": 0,
+       "launchYear": 2034,
+       "yearsToPeak": 6,
+       "loeYear": 2043,
+       "remainingDevCostUSDm": 30,
+       "milestonesUSDm": 0,
+       "econ": {
+        "type": "royalty",
+        "netMarginPct": 16
+       },
+       "pos": {
+        "approvalPct": 7,
+        "nextCatalystPct": null
+       }
+      }
+     ]
+    },
+    "id": "gamgertamig-itp-1",
+    "flags": [
+     "basic shares used (no diluted count found)"
+    ],
+    "from": "value",
+    "review": {
+     "date": "2026-12-14",
+     "summary": "Gamgertamig is a short course of an antibody that clears the cells making harmful antibodies. Gilead sells it outside Greater China and Lakefront keeps about 16% of sales. On these inputs the ITP use is worth about minus $100M to Lakefront: the royalty is thin and starts in 2031 at the earliest, while Lakefront pays the early trials, half the registration trials and its share of milestones. The line breaks even at about $1.9B of peak sales at these odds. Gilead bought the drug's owner in June 2026 for $1.675B at signing plus up to $500M later, and Lakefront paid $860M as its half. At this model's 12% discount rate that payment is recovered only if peak sales reach roughly $12B a year at these odds, or about $6.5B at even odds, so the buyers expect a far bigger medicine, across many more diseases, than this estimate.",
+     "range": "Peak sales in ITP $300M (infections or fading responses keep it for late-line patients) to $1,800M (remissions hold at a year, a price near $250,000 a course and earlier use). Odds 18% to 40%. At $1,800M and 40% the line is worth about $40M; at $300M and 18% about minus $120M. Counting the milestones Lakefront pays at Gilead's own estimate of their value, about $180M with Keymed's, instead of at this model's odds would put the line at about minus $170M.",
+     "how": "Researched by one model from primary sources, checked input by input by a second, and settled by a third on 14 Dec 2026. The second check moved the ITP odds from 28% to 25% and the warm AIHA odds from 22% to 15%, put both launches later, and found that most of the milestones Lakefront pays had been left out.",
+     "notConfirmed": "The royalty tier thresholds; what triggers the milestones Lakefront pays, and when; whether Gilead's right to end the collaboration is in the final agreement; what the equity investments are; the exercise prices of the subscription rights; shares bought back since 18 Nov 2026. Trial costs, peak sales and prices are estimates. The analyst target and consensus revenue are from the 26 Nov screen and were not rechecked. The quick read of 28 Nov shown with this row was made on the earlier record, which treated gamgertamig as wholly owned at a 60% margin.",
+     "price": "Lakefront closed at $31.98 on 14 Dec 2026 on Nasdaq. On 63.91M shares outside the company's own holding that is a market value of about $2,044M. Cash and investments were EUR 2,183.1M at 30 Sep 2026, of which $2,150.2M was held in dollars; the rest is converted at $1.0754 to the euro (14 Dec 2026), less about $10M spent on buybacks in October, which gives $2,452M. That close was 9% below the one before ($35.26 on 11 Dec 2026). It was the first trading day after the company's release of 13 Dec 2026 on its ASH data; the reason for the fall was not established.",
+     "basis": {
+      "peak": "Gilead's sales outside Greater China. United States: 120,000 people with the disease (company figure), 40% of them chronic and past first treatment is 48,000; 5% treated each year is 2,400 courses at $200,000 a course, or $480M. Europe and Japan: a pool 1.3 times the US one, 4% treated a year at $90,000, or about $225M. Total about $700M. The share, the price and the pool outside the US are estimates; no company or analyst figure was found. For scale, from press summaries: romiplostim, an older ITP drug, sold roughly $1.5B in 2025, while rilzabrutinib, the newest, lists at $17,500 a month and sold only about EUR 19M in the third quarter of 2026, a year after its US launch.",
+      "odds": "Base rate: 23.9% of blood-disease drugs that enter Phase 1 reach approval (BIO, 2011 to 2020), a figure flattered by low-risk products. The registry lists the two trials as Phase 1b and Phase 1/2; Gilead calls the drug Phase 2, the label used here. Up: 25 of 26 patients responded, 24 of them completely, and 21 of 25 were still responding at a median of 170 days (ASH, December 2026); antibodies of this kind are approved in myeloma, so they are known to clear the cells that make antibodies; the FDA has given fast track and orphan status; Gilead runs the registration trials. Down: the trials have no comparison group; only three patients have a year of follow-up; 5 of 44 patients had a severe infection (grade 3 or worse) after a short course for a disease that is rarely fatal; Gilead has not named the disease it will take to registration and can probably end the collaboration with notice. 25% is where the top quarter of the tracker's Phase 2 lines begins.",
+      "launch": "Registration trials are expected to start in 2027. The registration trial of rilzabrutinib, the newest ITP drug, took just over four years from its start to its main result, and approval came seven months later. A mid-2027 start on that pace points to mid-2031 or later. Protection to 2043: twelve years of US biologic exclusivity from a first approval in 2031. No patent for the drug was found.",
+      "keeps": "Gilead sells the drug everywhere outside Greater China and pays every selling cost. Lakefront receives a royalty of 20% to 23% of Gilead's sales and funds half of the 7% to 14% royalty owed to Keymed, the original licensor, which leaves about 16% of sales. Keymed keeps Greater China, and nothing was found that pays Lakefront on sales there.",
+      "cost": "Trials about $100M: about $40M for the early trials Lakefront pays alone and about $60M for half of a registration trial and shared manufacturing and filing work (estimates; the company gives no split). Milestones Lakefront must pay: half of up to $500M to the former owners of Ouro and a quarter of up to $610M to Keymed, with triggers not disclosed. Gilead put the whole Ouro obligation at $277M in June 2026, $143M of it due within a year. On this model's odds Lakefront's share is worth about $110M: about $70M for the part Gilead expects to fall due within a year, about $26M for the rest and about $16M for Keymed's. It is entered as $210M, which the engine's cost weighting turns into about $110M. All of it sits on this line although it is not tied to one disease.",
+      "milestones": ""
+     },
+     "sources": [
+      {
+       "label": "Lakefront results to 30 Sep 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1421876/000117184326007363/exh_991.htm"
+      },
+      {
+       "label": "Lakefront half-year report: the Ouro and Gilead agreements",
+       "url": "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
+      },
+      {
+       "label": "Gilead quarterly report: note on Ouro and Lakefront",
+       "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R14.htm"
+      },
+      {
+       "label": "Lakefront release on the ASH 2026 data",
+       "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+      },
+      {
+       "label": "Lakefront release on share count and subscription rights",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001421876/000117184326007564/exh_991.htm"
+      },
+      {
+       "label": "Gilead release on closing the Ouro purchase",
+       "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-and-lakefront-complete-acquisition-of-ouro-medicines-to-further-expand-inflammation-pipeline"
+      },
+      {
+       "label": "Lakefront half-year report: financial highlights",
+       "url": "https://reports.lakefrontbio.com/2026/q2/en/management-report/financial-highlights.html"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT07083960, Lakefront's trial in immune blood disorders",
+       "url": "https://clinicaltrials.gov/study/NCT07083960"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT07175493, Keymed's trial in China",
+       "url": "https://clinicaltrials.gov/study/NCT07175493"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT07229144, Lakefront's trial in other autoimmune diseases",
+       "url": "https://clinicaltrials.gov/study/NCT07229144"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT04562766, the registration trial of rilzabrutinib in ITP",
+       "url": "https://clinicaltrials.gov/study/NCT04562766"
+      },
+      {
+       "label": "FDA: first drug approved for warm autoimmune hemolytic anemia",
+       "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-warm-autoimmune-hemolytic-anemia"
+      },
+      {
+       "label": "European Central Bank reference rate, dollars per euro",
+       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+      }
+     ]
+    }
+   }
   },
   {
    "reviewed": "2026-12-14",
@@ -1320,14 +1598,14 @@ window.BT.opportunities = {
    "modality": "CD38 × BCMA × CD3 trispecific",
    "stage": "Phase 1",
    "assetId": null,
-   "quickDrug": null,
+   "quickDrug": "ISB 2001",
    "idea": "Recognizing two myeloma targets could help T cells reach cancers that evade a single target. Less frequent visits could ease the treatment burden.",
    "evidence": "The ASH update included 105 patients without a control arm. In a selected expansion subgroup with no prior BCMA or T-cell-directed therapy, 26 of 27 responded. Median follow-up for that subgroup was undisclosed. Cytokine release syndrome affected 69.5% overall, including one grade 3 case.",
    "risk": "Short-lived responses, poor activity after prior BCMA therapy or infections could eliminate the advantage over existing T-cell engagers.",
    "next": "Ichnos Glenmark plans a Phase 3 study from second line onward without specifying a start date. The Phase 1 registry estimates primary completion in July 2027. Look for response duration by prior treatment and a controlled comparison.",
    "window": "Jul 2027 estimate",
    "until": "2027-07-31",
-   "impact": "A separate valuation needs adoption estimates by treatment line in AbbVie’s licensed markets of North America, Europe, Japan and Greater China. Ichnos Glenmark is eligible for tiered double-digit royalties and up to $1.225B in milestones.",
+   "impact": "AbbVie holds North America, Europe, Japan and Greater China and owes Ichnos Glenmark tiered double-digit royalties and up to $1.225B in milestones. On the quick model’s inputs the drug needs about $1.5B of peak sales to break even for AbbVie. Response duration by prior treatment and the design of the Phase 3 study would change that most.",
    "dose": "Grade 3 or 4 infections occurred in 22.9% of the monthly cohort versus 32.1% in the other expansion cohorts. Differing exposure time and patient mix could explain the difference.",
    "ai": 0,
    "scores": {
@@ -1337,6 +1615,7 @@ window.BT.opportunities = {
     "market": 4,
     "runway": 5
    },
+   "scope": "The model line covers ISB 2001 in AbbVie’s licensed markets, from AbbVie’s side of the license. Nothing else AbbVie owns is valued.",
    "funding": "AbbVie held $10.8B cash at Sept 30 and generated $14.9B operating cash over nine months. Positive cash generation supports more than eight quarters at that pace. Competing pipeline investments could affect priority.",
    "sources": [
     {
@@ -1363,7 +1642,115 @@ window.BT.opportunities = {
    "registry": [
     "NCT05862012"
    ],
-   "quick": null
+   "quick": {
+    "company": {
+     "ticker": "ABBV",
+     "profile": "profitable_commercial",
+     "market": {
+      "price": 286.58,
+      "marketCapUSDm": 506559,
+      "sharesBasicM": 1772,
+      "sharesDilutedM": 1772,
+      "cashUSDm": 10774,
+      "debtUSDm": 80903,
+      "priceDate": "2026-12-14"
+     },
+     "valuation": {
+      "otherAssetsUSDm": 0
+     },
+     "assets": [
+      {
+       "cut": 1,
+       "id": "isb-2001-1",
+       "drug": "ISB 2001",
+       "indication": "Relapsed or refractory multiple myeloma, second line onward",
+       "stage": "Phase 1",
+       "modality": "biologic",
+       "peakSalesBasis": "AbbVie's territories only. United States: 36,000 new myeloma cases a year (SEER, 2026), about 70% reach a second line (assumption), a 6% share is about 1,500 patients starting a year, 1.17 years on the drug at $300,000 a year net (today's BCMA antibodies list at about $39,000 to $48,000 a month, less about a third) is about $530M. Europe: about 40,000 cases in markets with access, 60% reach a second line, a 4% share at $150,000 a year is about $170M. Japan about $45M, Canada about $25M and Greater China about $10M on unsourced patient counts. Total about $775M. The share is hopeful for a fifth to seventh entrant and the time on the drug is short for a monthly medicine; the two roughly offset. Tecvayli, the first medicine of this kind, sold $670M in 2025.",
+       "peakSalesUSDm": 775,
+       "currentAnnualSalesUSDm": 0,
+       "launchYear": 2031.5,
+       "yearsToPeak": 6,
+       "loeYear": 2043,
+       "remainingDevCostUSDm": 575,
+       "milestonesUSDm": 0,
+       "econ": {
+        "type": "own",
+        "netMarginPct": 30
+       },
+       "pos": {
+        "approvalPct": 25,
+        "nextCatalystPct": null
+       }
+      }
+     ]
+    },
+    "id": "isb-2001-1",
+    "flags": [],
+    "from": "review",
+    "review": {
+     "date": "2026-12-14",
+     "summary": "ISB 2001 is a three-target antibody for multiple myeloma that AbbVie licensed in 2025. It is still in Phase 1 and its Phase 3 trial is planned but not registered. On these inputs the drug is worth less than nothing to AbbVie from here: the trial cost and the milestones still owed outweigh the risk-weighted profit, and it breaks even at about $1.5B of peak sales. The $700M AbbVie paid at signing is spent and is not counted. That payment suggests AbbVie expects more than this estimate.",
+     "range": "Peak sales $250M (a late entrant used mainly in combinations, with a 2% to 3% share) to $2,000M (two targets prove more durable, monthly dosing with fewer infections wins 12% to 15% of second-line patients, and use moves to newly diagnosed patients). Odds 15% to 40%. At $2,000M and 40% the drug is worth about $230M to AbbVie.",
+     "how": "Researched by one model from primary sources, checked input by input by a second, and settled by a third on 14 Dec 2026. The second check moved the odds from 30% to 25% and the launch from early to mid 2031.",
+     "notConfirmed": "The royalty tiers and the split of the $1.225B of milestones are not public, so the 30% margin and the $575M cost are assumptions. Whether AbbVie pays for the licensor's Phase 1 trial. The data cutoff, the follow-up and the results in the 56% of patients who had earlier BCMA or T-cell therapy were not released. Patient numbers for Japan, Canada and Greater China and net prices are estimates. The FDA orphan (2023) and fast track (2025) designations come from trade press. Whether the 2023 patent family covers this molecule.",
+     "price": "AbbVie closed at $286.58 on 14 Dec 2026 on the New York Stock Exchange. Only this drug is valued, so the page gives no rNPV per share for AbbVie. Its cash of $10.8B and debt of $80.9B at 30 Sep 2026 are recorded for completeness.",
+     "basis": {
+      "peak": "AbbVie's territories only. United States: 36,000 new myeloma cases a year (SEER, 2026), about 70% reach a second line (assumption), a 6% share is about 1,500 patients starting a year, 1.17 years on the drug at $300,000 a year net (today's BCMA antibodies list at about $39,000 to $48,000 a month, less about a third) is about $530M. Europe: about 40,000 cases in markets with access, 60% reach a second line, a 4% share at $150,000 a year is about $170M. Japan about $45M, Canada about $25M and Greater China about $10M on unsourced patient counts. Total about $775M. The share is hopeful for a fifth to seventh entrant and the time on the drug is short for a monthly medicine; the two roughly offset. Tecvayli, the first medicine of this kind, sold $670M in 2025.",
+      "odds": "Base rate: about 5% of cancer drugs in Phase 1 reach approval, and about 24% of blood-disease drugs (BIO, 2011 to 2020, from secondary summaries). Up: all three targets are proven in approved medicines; 105 patients have been treated; 26 of 27 patients new to BCMA and T-cell therapy responded (ASH, December 2026); a Phase 3 dose is chosen; AbbVie paid $700M at signing. Down: approval now rests on one randomized trial against strong medicines, because the single-arm route used by earlier drugs of this kind is closed to a late entrant; that trial is not registered; results in patients with earlier BCMA or T-cell therapy and the length of responses were not released; AbbVie filed its own BCMA antibody in October 2026; a rival three-target antibody is two to three years ahead in Phase 3. 25% is the top of the tracker's range for a Phase 1 drug (3% to 25%, median 8%).",
+      "launch": "No Phase 3 trial is registered and the licensor says only that one is near. A mid-2027 start and a trial of about three years, like the registered second-line trial of a rival three-target antibody (700 patients, three years to its main result), reads out in mid-2030, with filing and review into the second half of 2031. Peak six years later as use moves to earlier lines. Protection to 2043: twelve years of US biologic exclusivity from a 2031 approval, and a patent family filed in 2023 also runs to about 2043.",
+      "keeps": "AbbVie develops and sells it in North America, Europe, Japan and Greater China and owes the licensor royalties described only as tiered and double-digit. A 45% operating margin for a cancer biologic in a crowded class, less an assumed average royalty of 15%, leaves 30% of sales. Sales milestones are small at this peak and sit inside the margin. The licensor keeps the rest of the world.",
+      "cost": "Trials and filing about $400M: a randomized Phase 3 of about 650 patients against an active comparator at about $0.4M a patient is about $260M, plus finishing Phase 1, four combination studies, manufacturing and filing. Milestones to the licensor: $300M of the $1.225B is assumed to fall before or at first approval, $100M on development steps and $200M on approvals. The approval part is owed only if the drug is approved, so it is entered as $75M, which the engine's cost weighting turns into about its expected value of $50M.",
+      "milestones": ""
+     },
+     "sources": [
+      {
+       "label": "Licensor's release on the ASH 2026 data",
+       "url": "https://iginnovate.com/2026/12/13/ichnos-glenmark-innovation-igi-announces-updated-clinical-data-of-isb-2001-abbv-2001-in-patients-with-relapsed-refractory-multiple-myeloma-at-the-68th-ash-annual-meeting/"
+      },
+      {
+       "label": "AbbVie release on the license",
+       "url": "https://news.abbvie.com/2025-07-10-AbbVie-and-Ichnos-Glenmark-Innovation-IGI-Announce-Exclusive-Global-Licensing-Agreement-for-ISB-2001%2C-a-First-in-Class-CD38xBCMAxCD3-Trispecific-Antibody"
+      },
+      {
+       "label": "AbbVie quarterly report to 30 Sep 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/abbv-20260930.htm"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT05862012, the Phase 1 trial",
+       "url": "https://clinicaltrials.gov/study/NCT05862012"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT06892522, AbbVie's combination study",
+       "url": "https://clinicaltrials.gov/study/NCT06892522"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT07518186, the rival's second-line Phase 3",
+       "url": "https://clinicaltrials.gov/study/NCT07518186"
+      },
+      {
+       "label": "AbbVie release on the etentamig filing",
+       "url": "https://news.abbvie.com/2026-10-27-AbbVie-Submits-Biologics-License-Application-BLA-for-Etentamig-to-U-S-FDA-for-Adults-Living-With-Relapsed-Refractory-Multiple-Myeloma"
+      },
+      {
+       "label": "SEER cancer statistics, myeloma",
+       "url": "https://seer.cancer.gov/statfacts/html/mulmy.html"
+      },
+      {
+       "label": "Cost of BCMA antibodies in the United States (summary of a 2025 paper)",
+       "url": "https://www.analysisgroup.com/Insights/publishing/cost-per-responder-for-teclistamab-and-elranatamab-in-relapsed-or-refractory-multiple-myeloma-in-the-united-states/"
+      },
+      {
+       "label": "Fast track designation (trade press)",
+       "url": "https://www.targetedonc.com/view/fda-grants-isb-2001-fast-track-designation-in-rrmm"
+      },
+      {
+       "label": "Patent family WO2023213998",
+       "url": "https://patents.google.com/patent/WO2023213998A1/en"
+      }
+     ]
+    }
+   }
   },
   {
    "reviewed": "2026-12-21",

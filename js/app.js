@@ -1670,7 +1670,7 @@
     { key: 'assets', label: 'Assets', cls: 'r', tip: 'Long-term asset quality, 1 to 5: a quick read by a judge working from the first-pass notes, for the companies priced below or near the quick model. Not research. Click a row for all three scores.', get: function (r) { return r.triage && r.triage.assets ? r.triage.assets.score : null; } },
     { key: 'why', label: 'Why it may be cheap', get: function (r) { return r.whyCheap.toLowerCase(); } }
   ];
-  // First-pass prices are the close on one date (VALUE.priceDate). A record added to the list later carries the date of its own close.
+  // First-pass prices are the close on one date (VALUE.priceDate). A record added to the list later, or reviewed and repriced later, carries the date of its own close.
   function fpPriceDate(r) { return (r && has(r.priceDate) ? r.priceDate : null) || VALUE.priceDate || META.priceDate; }
   function fpLate(r) { return has(r.priceDate) && r.priceDate !== (VALUE.priceDate || META.priceDate); }
   function fpDetail(r) {
@@ -1892,7 +1892,7 @@
       var medOf = function (xs) { xs = xs.slice().sort(function (a, b) { return a - b; }); var n = xs.length; return n % 2 ? xs[(n - 1) / 2] : (xs[n / 2 - 1] + xs[n / 2]) / 2; };
       var cut = pairs.length >= 5 ? ' For the ' + pairs.length + ' companies then researched in depth, the median gap fell from ' + fmtSignedPct(medOf(pairs.map(function (x) { return x[0]; })) * 100) + ' on the first pass to ' + fmtSignedPct(medOf(pairs.map(function (x) { return x[1]; })) * 100) + ', so read a first-pass gap as a fraction of what it shows.' : '';
       var late = fp.filter(fpLate), lateDates = late.map(function (r) { return r.priceDate; }).filter(function (d, i, a) { return a.indexOf(d) === i; });
-      cut += ' Gaps in this table use the ' + fmtDate(fpPriceDate()) + ' closing prices, not live quotes' + (late.length ? '; the ' + late.length + (late.length === 1 ? ' company added later uses' : ' companies added later use') + ' the ' + (lateDates.length === 1 ? fmtDate(lateDates[0]) + ' close' : 'close on a later date') + ', marked under the name' : '') + '.';
+      cut += ' Gaps in this table use the ' + fmtDate(fpPriceDate()) + ' closing prices, not live quotes' + (late.length ? '; the ' + late.length + (late.length === 1 ? ' company added or repriced later uses' : ' companies added or repriced later use') + ' the ' + (lateDates.length === 1 ? fmtDate(lateDates[0]) + ' close' : 'close on a later date') + ', marked under the name' : '') + '.';
       var sec2 = section('First pass: the wider universe', fp.length + ' more companies with a quick model each (' + nBelow + ' priced below it). One analyst pass on a lighter model, no second check: use it to see where to look, not as a valuation.' + cut + ' Click a row for the inputs.');
       var thead = h('tr');
       FP_COLS.forEach(function (c) {
