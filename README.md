@@ -15,6 +15,7 @@ A local dashboard that tracks the biotech stocks with the most significant catal
 - **Owners**: open-market purchases by officers and directors (by role) and what twelve specialist funds held, beside the tracker's price and value.
 - **Trial record changes**: what changed in companies' trial records on ClinicalTrials.gov since the last copy, with a note on what each change at a covered company means.
 - **Method**: how the list was chosen and how each number is built.
+- **Ask Claude**: questions about the tracker in plain words, answered by Claude through the Claude API from the tracker's own records, with the reader's own API key (see "Ask Claude" below).
 
 Research is a snapshot dated in `data/src/config.json` (`asOf`). It is analysis for discussion, not investment advice.
 
@@ -75,6 +76,50 @@ node server.mjs
 Then open http://localhost:4173. The server has no dependencies (Node 18+). It serves the app and proxies delayed quotes from Yahoo Finance so prices and the rNPV-versus-price gap stay current; only ticker symbols leave the machine.
 
 You can also open `index.html` straight from disk. Everything works except live prices (the snapshot is used) and, without an internet connection, the charts (Highcharts and the fonts load from a CDN; the tables carry the same figures).
+
+## On a phone (home screen app)
+
+The published site installs as an app from the browser's share menu. Nothing comes from an app store.
+
+- **iPhone or iPad:** open the site in Safari, tap Share, then "Add to Home Screen". Other browsers on iOS 16.4 or later have the same item under Share.
+- **Android:** open the site in Chrome, open the menu (three dots), then "Add to Home screen" or "Install app".
+
+Opened from its icon the tracker runs full screen, without the browser's address bar. What makes that work:
+
+- `manifest.webmanifest` gives the app its name, icons and colours. `index.html` carries the tags iOS reads in its place (`apple-touch-icon` and the `apple-mobile-web-app-*` tags).
+- `sw.js` keeps a copy of the page's files on the device (about 20 MB, nearly all of it the data). The network always comes first, so the daily update shows as it did before; the copy is used only when a file cannot be fetched. The app therefore still opens with no connection, as it was at the last visit. Live prices and Ask Claude need a connection.
+- On a screen 760px wide or less the section tabs fold away behind one button that names the current section; tapping it lists them (`css/styles.css`, `js/app.js`).
+- The icons in `icons/` are drawn by `python3 scripts/make-icons.py`, which needs no image library. Run it again after changing the drawing.
+
+`sw.js` is registered only when the page is the top window and is not inside the terminal, and the page works the same where the worker, the manifest or the Ask scripts are not served. `scripts/build-site.mjs` publishes the manifest, the worker and the icons with the page. If a change to `sw.js` means old copies must go, raise the number in its `CACHE` name.
+
+## Ask Claude
+
+The Ask Claude tab answers questions about the tracker in plain words: "Which companies are priced below their value after costs?", "What is the bear case on SPRB?", "What events are due in the next 30 days?". A link on each company page opens it with that company's record attached.
+
+**It needs your own Claude API key.** The site is a set of static files with no server of its own, so a question goes straight from the browser to the Claude API (`api.anthropic.com`), and the API bills the account the key belongs to. Paste the key on the Ask page once. It is kept in that browser's storage on that device (`localStorage`, under `bt.ask.key`) and is sent nowhere but the API. It is never in this repository or in the published files, so nobody else who opens the site can use it: they see the same setup card. "Remove the key from this device" under Settings deletes it.
+
+- Create the key in the [Claude Console](https://platform.claude.com/keys/api-keys). API use is billed to a Console organization, apart from a claude.ai plan.
+- A key made only for this app, in a workspace with a monthly spend limit, is the safer choice. Anyone who can open the browser can use the key, and any other site published under the same address (the `github.io` address of the same account) can read that browser's storage.
+- On an iPhone the app opened from the home screen may keep its own storage, apart from Safari's. Paste the key inside the app.
+- A Console organization can be set not to take requests from a web page. Ask then says so, and that key cannot be used here.
+
+**What goes with a question.** The code decides; Claude has no tools here and looks nothing up.
+
+- Every time: the instructions, one line for each company (price, model value, the gap, value after costs, the stress test, the screen's read, the lead programme, the next event) and the high- and medium-importance events of the next 90 days. About 112,000 characters in all.
+- The full research record of each company the question names by ticker, company name or drug (three at most, each sent once in a conversation), and of the company whose page Ask was opened from. A record longer than 60,000 characters is shortened and says so. Its list of sources is left out.
+
+The figures are the snapshot's, at the prices of `priceDate`, with the reader's own changes to assumptions included, so an answer can be checked against the pages. The conversation is kept in the browser (`bt.ask.chat`) until "New conversation".
+
+**The request** (`buildRequest` in `js/ask.js`) is one streamed `POST /v1/messages` per question, with adaptive thinking at medium effort, up to 64,000 tokens of reply, and prompt caching: the text that repeats is stored by the API for five minutes and read back at a twentieth of the price. The page uses plain `fetch`, not the Anthropic SDK, because the site has no dependencies and no build step to bundle one. The default model is Claude Opus 5.5; Settings offers Fable 5.2, Sonnet 5.5 and Haiku 5.5, and changing the model starts a new conversation.
+
+If Claude's safeguards decline a question, the request lets the API pass it to another Claude model (`fallbacks: "default"`, a beta feature, not offered for Haiku 5.5). The line under each answer names the model that wrote it. A question that is still declined, an error, a dropped connection or Stop puts the question back in the box and leaves the conversation as it was.
+
+**Rough cost** on Opus 5.5 at the list prices of November 2026 ($4 for a million tokens read, $20 written): about 20 to 30 cents for the first question of a conversation, a few cents for each one after it within five minutes, and 5 to 9 cents more the first time a company's record is sent. After a pause of more than five minutes the stored text is paid for again. Fable 5.2 costs about twice as much, Sonnet 5.5 about half, and Haiku 5.5 under a cent a question. These are estimates from character counts, not measured: the line under each answer gives the tokens the API counted.
+
+Answers are written by a model from the tracker's records and can be wrong. They are research for discussion, not investment advice.
+
+`test/ask.test.js` covers the request, the reading of the stream, the rule for a reply that passed between models, the matching of names in a question and the text that is sent. The tests use a made-up stream. No test calls the API.
 
 ## Refresh prices in the snapshot
 
