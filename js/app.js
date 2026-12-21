@@ -391,6 +391,10 @@
     root.appendChild(h('div', { class: 'page-head' },
       h('h1', { text: 'All ' + rows.length + ' researched companies, by upside to rNPV' }),
       h('span', { class: 'sub', text: nAssets + ' drug programs valued · ' + nBelow + ' companies priced below rNPV' })));
+    root.appendChild(h('div',{class:'cv-shortcuts'},
+      h('a',{href:'#/coverage/companies',text:'Coverage additions →'}),
+      h('a',{href:'#/coverage/technology',text:'Next-generation medicines →'}),
+      h('a',{href:'#/coverage/commercial',text:'Commercial stage →'})));
     if (!rows.length) { root.appendChild(h('p', { class: 'empty', text: 'No company data loaded yet.' })); return mount(root, 'companies'); }
     add(root, eventLine());
     root.appendChild(h('p', { class: 'prose', text: 'Every company with a full research record, each of its drugs valued, sorted by rNPV per share against the share price. After costs and Stress test are two harsher readings of the same gap; click a column heading to sort by it.' + (nOwn ? ' A positive gap is common here and is not a signal by itself: ' + nOwn + ' of these companies were added because they looked cheap.' : '') }));
@@ -861,7 +865,7 @@
     if (has(c.oneLiner)) root.appendChild(h('p', { class: 'prose', text: c.oneLiner }));
     if (BT.independent[ticker]) root.appendChild(h('a', { class:'iv-company-link', href:'#/independent/'+encodeURIComponent(ticker), text:'Independent valuation and market expectations →' }));
     if (c.status && c.status !== 'independent') root.appendChild(h('p', { class: 'note', text: 'Status: ' + c.status.replace(/_/g, ' ') + (has(c.statusNote) ? '. ' + c.statusNote : '') }));
-    if (c.factChecked === false) root.appendChild(h('p', { class: 'note', text: 'Single-pass research: this record has not yet had its independent second check.' }));
+    if (c.factChecked === false) root.appendChild(h('p', { class: 'note', text: BT.independent[ticker] ? 'A separate company valuation is available. The original asset inputs still await a second fact check.' : 'This record still awaits a second fact check.' }));
 
     var ev = isNum(m.marketCapUSDm) ? m.marketCapUSDm - (m.cashUSDm || 0) + (m.debtUSDm || 0) : null;
     function stat(k, v, d) { return h('div', { class: 'stat' }, h('div', { class: 'k', text: k }), h('div', { class: 'v' + (typeof v === 'string' && v.length > 12 ? ' long' : '') }, v), has(d) ? h('div', { class: 'd', text: d }) : null); }
@@ -1384,7 +1388,7 @@
       h('p', { text: 'Limits: the first figure changes only the odds and the second only the lead drug\'s peak sales; neither adds a drug or a use the record does not model, and neither changes the discount rate, the timing or the costs. A peak several times the modelled one is a measure of the gap, not a judgment that such sales are possible or impossible. Both are model outputs, not forecasts or targets.' }))));
     var CS = (BT.candidates || {}), csw = CS.sweep || {}, cy = (CS.spendingTest || {}).years || 2, cyrs = cy === 2 ? 'two' : String(cy);
     if ((CS.companies || []).length) root.appendChild(section('Candidates', null, h('div', { class: 'prose' },
-      h('p', { text: 'The Candidates tab lists listed companies working on newer types of medicine that the tracker had no full research record for at the time. They come from one sweep of ' + (has(csw.source) ? csw.source : 'ClinicalTrials.gov') + (has(CS.asOf) ? ' on ' + fmtDate(CS.asOf) : '') + ': the trials started since ' + (has(csw.startedSince) ? fmtDate(csw.startedSince) : 'the start date') + ' in ' + (csw.areas || []).length + ' areas (' + (csw.areas || []).map(function (a) { return a.label; }).filter(has).join('; ') + '), ' + (isNum(csw.trials) ? csw.trials.toLocaleString('en-US') + ' trials in all' : '') + '. The sponsors were read for listed companies whose main programmes are of these types, those the tracker already covers in full were set aside, and ' + (isNum(csw.found) ? csw.found : 'some') + ' companies were picked out. It is a reading of the registry, not a complete list of every listed sponsor. ' + (isNum(csw.screened) ? csw.screened : 'Some') + ' of them were screened; the rest are named on the tab with the reason they were not.' }),
+      h('p', { text: 'The Candidates tab lists listed companies working on newer types of medicine that the tracker had no full research record for at the time. They come from one sweep of ' + (has(csw.source) ? csw.source : 'ClinicalTrials.gov') + (has(CS.asOf) ? ' on ' + fmtDate(CS.asOf) : '') + ': the trials started since ' + (has(csw.startedSince) ? fmtDate(csw.startedSince) : 'the start date') + ' in ' + (csw.areas || []).length + ' areas (' + (csw.areas || []).map(function (a) { return a.label; }).filter(has).join('; ') + '), ' + (isNum(csw.trials) ? csw.trials.toLocaleString('en-US') + ' trials in all' : '') + '. The sponsors were read for listed companies whose main programmes are of these types, those the tracker already covers in full were set aside, and ' + (isNum(csw.found) ? csw.found : 'some') + ' companies were picked out. It is a reading of the registry, not a complete list of every listed sponsor. ' + (isNum(csw.screened) ? csw.screened : 'Some') + ' of them were screened; the rest are named on the tab with the reason they were not.' + (candAddedSentence(CS) ? ' ' + candAddedSentence(CS) : '') }),
       h('p', { text: 'Each screened company has a quick record in the Value screen\'s first-pass format: the balance sheet and up to four drugs, from one analyst pass, priced at its own close and valued by the same code as the first pass. Quick value is that record\'s rNPV per share. Runway is cash, with any cash raised since the balance sheet, divided by the quarterly burn. Newness is a score of 0 to 100 for each drug, on the rules of the Target evidence view (precedent on the target, crowding and type), with its reason and any caveat. The dose check asks whether the company has an open question about the dose of its lead drug and when the answer is due. A second reader checked the balance-sheet facts of some records. A going-concern statement was looked for in each company\'s latest filing or, where the filing could not be read, in its results release; each row says which.' }),
       h('p', { text: 'The spending test uses the engine\'s own spending mechanism, the one behind the value after costs. The yearly spending is four times the latest quarterly burn, charged for ' + cyrs + (cy === 1 ? ' year' : ' years') + ' from the valuation date at the company\'s discount rate. The money to raise is that spending for ' + cyrs + (cy === 1 ? ' year' : ' years') + ' less the cash, and never less than nothing; cash raised after the balance-sheet date counts as cash where the record names it. The new shares are counted at the share price, or at the quick value per share when that is lower, as on the Value tab. After spending is the value per share that leaves, floored at zero, against the price. The price check is the Price check tab\'s calculation on the same quick record: the value with every approval certain and, for a company priced above the quick value, the peak sales its lead drug would need for the quick value to equal the price.' }),
       h('p', { text: 'The test leans both ways. It is harsh because the quick value already charges each drug\'s remaining trial cost, and the burn pays for those trials too, so some spending counts twice. It is kind because the spending is charged for ' + cyrs + (cy === 1 ? ' year' : ' years') + ' only, and most of these companies will spend for longer before a drug earns money.' }),
@@ -3532,7 +3536,7 @@
     var sp = function (r) { return r.spend && isNum(r.spend.gap) ? r.spend.gap : null; };
     return [
       { key: 'name', label: 'Company', tip: 'Under the name: the ticker and any flags. Going concern: the latest filing has a going-concern statement. Under $1: the share price is below one dollar. Checked: a second reader checked the balance-sheet facts.', get: function (r) { return String(r.name || r.ticker).toLowerCase(); } },
-      { key: 'area', label: 'Type', tip: 'The type of medicine the sweep found the company under, in short. The full name is in the filter above and under the pointer.', get: function (r) { return String(r.areaLabel || '').toLowerCase(); } },
+      { key: 'area', label: 'Type', tip: 'The type of medicine the sweep found the company under, or the group it was added under, in short. The full name is in the filter above and under the pointer.', get: function (r) { return String(r.areaLabel || '').toLowerCase(); } },
       { key: 'drug', label: 'Lead drug', tip: 'The drug the company was screened on, and where it stands.', get: function (r) { return String(r.drug || '').toLowerCase(); } },
       { key: 'price', label: 'Price', cls: 'r', tip: 'The close the quick record was priced at. The daily update does not refresh it.', get: function (r) { return r.price; } },
       { key: 'value', label: 'Quick value', cls: 'r', tip: 'The quick record\'s rNPV per share (one analyst pass on up to four drugs, plus net cash) against the price. Under it, the value per share. A model output, not a price target.', get: function (r) { return r.gap; } },
@@ -3544,6 +3548,15 @@
   }
   var CAND_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   function candMonth(s) { var d = parseISO(s); return d ? CAND_MONTHS[d.getMonth()] + ' ' + d.getFullYear() : (has(s) ? String(s) : '–'); }
+  // Companies put on the list after the sweep, on request: one sentence for each added group that has companies, or '' when there are none.
+  function candAddedGroups(C) { return ((C && C.added) || []).filter(function (a) { return a && (a.companies || []).length; }); }
+  function candAddedSentence(C) {
+    return candAddedGroups(C).map(function (a) {
+      var n = a.companies.length;
+      return n + (n === 1 ? ' more company was' : ' more companies were') + ' added on request' + (has(a.date) ? ' on ' + fmtDate(a.date) : '') + ' under "' + (a.label || a.key) + '"' + (has(a.note) ? ', ' + a.note : '')
+        + (has(a.priceDate) ? '; ' + (n === 1 ? 'it is' : 'they are') + ' priced at the ' + fmtDate(a.priceDate) + ' close' : '') + '.';
+    }).join(' ');
+  }
   function candGapCell(gap, per, none) {
     if (!isNum(gap)) return h('span', { class: 'muted', text: none || '–' });
     return [delta(gap), h('div', { class: 'l2 nowrap', text: fmtPrice(per) + ' a share' })];
@@ -3645,11 +3658,11 @@
     var areaName = {};
     (sw.areas || []).forEach(function (a) { areaName[a.key] = a.label || a.key; });
     root.appendChild(h('div', { class: 'page-head' }, h('h1', { text: 'Candidates' }),
-      h('span', { class: 'sub', text: 'companies on newer types of medicine that had no full record on the tracker' + (has(CAND.asOf) ? ' when found on ' + fmtDate(CAND.asOf) : ' when found') })));
+      h('span', { class: 'sub', text: 'companies on newer types of medicine that had no full record on the tracker' + (has(CAND.asOf) ? ' when found on ' + fmtDate(CAND.asOf) : ' when found') + (candAddedGroups(CAND).length ? ' or added later' : '') })));
     if (!all.length && !nsc.length) { root.appendChild(h('p', { class: 'empty', text: 'No candidates to show yet.' })); mount(root, 'candidates'); return; }
     var nAreas = (sw.areas || []).length, cnt = function (x) { return isNum(x) ? x.toLocaleString('en-US') : '–'; };
-    root.appendChild(h('p', { class: 'prose', text: 'Listed companies working on newer types of medicine that the tracker had no full research record for at the time. They were found' + (has(CAND.asOf) ? ' on ' + fmtDate(CAND.asOf) : '') + ' by reading ' + cnt(sw.trials) + ' trials started since ' + candMonth(sw.startedSince) + ' on ' + (has(sw.source) ? sw.source : 'ClinicalTrials.gov') + ', in ' + nAreas + (nAreas === 1 ? ' area' : ' areas') + (nAreas ? ' (' + (sw.areas || []).map(function (a) { return a.label; }).filter(has).join('; ') + ')' : '') + '. ' + cnt(sw.found) + ' companies were picked out, and ' + cnt(sw.screened) + ' of them were given a quick value, a newness score and a dose check. The sweep is a reading of the registry, not a complete list of every listed sponsor. Click a row for the reasons, the quick model and the sources.' }));
-    root.appendChild(h('p', { class: 'note', text: 'Quick values are one analyst pass each, most at low confidence. Prices are the ' + (has(CAND.priceDate) ? fmtDate(CAND.priceDate) + ' close' : 'close each record was priced at') + ', and the daily update does not refresh them. Model output, not a forecast or a target.' }));
+    root.appendChild(h('p', { class: 'prose', text: 'Listed companies working on newer types of medicine that the tracker had no full research record for at the time. They were found' + (has(CAND.asOf) ? ' on ' + fmtDate(CAND.asOf) : '') + ' by reading ' + cnt(sw.trials) + ' trials started since ' + candMonth(sw.startedSince) + ' on ' + (has(sw.source) ? sw.source : 'ClinicalTrials.gov') + ', in ' + nAreas + (nAreas === 1 ? ' area' : ' areas') + (nAreas ? ' (' + (sw.areas || []).map(function (a) { return a.label; }).filter(has).join('; ') + ')' : '') + '. ' + cnt(sw.found) + ' companies were picked out, and ' + cnt(sw.screened) + ' of them were given a quick value, a newness score and a dose check. The sweep is a reading of the registry, not a complete list of every listed sponsor.' + (candAddedSentence(CAND) ? ' ' + candAddedSentence(CAND) : '') + ' Click a row for the reasons, the quick model and the sources.' }));
+    root.appendChild(h('p', { class: 'note', text: 'Quick values are one analyst pass each, most at low confidence. Prices are the ' + (has(CAND.priceDate) ? fmtDate(CAND.priceDate) + ' close' : 'close each record was priced at') + (candAddedGroups(CAND).length ? ' for the companies of the sweep and the close named above for those added later' : '') + ', and the daily update does not refresh them. Model output, not a forecast or a target.' }));
     if ((CAND.notes || []).length) root.appendChild(list(CAND.notes));
     var deepRows = all.filter(function (r) { return r.deep && byTicker[r.ticker]; });
     if (deepRows.length) {   // researched in full since the sweep: say what the full records found, because the table keeps the quick pass
@@ -3758,6 +3771,7 @@
     mount(root, 'candidates');
   }
 
+  var coverageView = window.createCoverageView({h, mount, fmtM, fmtPrice, fmtDate, withLive, valuationOf, hasEdits, companies: COMPANIES, data: BT});
   var opportunityView = window.createOpportunityView({
     h, mount, fmtM, fmtPrice, fmtSignedPrice, fmtDate, fmtPct, parseISO, today, withLive, valuationOpts, hasEdits,
     companies: COMPANIES, data: BT.opportunities
@@ -3771,7 +3785,7 @@
 
   var independentView = window.createIndependentView({
     h, mount, clickable, fmtM, fmtPrice, fmtDate, withLive, valuationOf, hasEdits,
-    companies: COMPANIES, data: BT.independent
+    companies: COMPANIES, data: BT.independent, coverage: BT.coverage
   });
 
   var mispricingView = window.createMispricingView({
@@ -3782,6 +3796,12 @@
   var reviewView = window.createReviewView({
     h, mount, go, fmtM, fmtPrice, fmtDate, withLive, valuationOf, hasEdits, companies: COMPANIES, data: BT
   });
+
+  // Three checks beside the valuations: reported sales against what the price needs, changes to trial records, and what owners did.
+  var QUICK = (BT.value || {}).firstPass || [], CANDIDATE_ROWS = (BT.candidates || {}).companies || [];
+  var paceView = window.createPaceView({ h, mount, clickable, fmtM, fmtPrice, fmtDate, withLive, valuationOpts, hasEdits, companies: COMPANIES, data: BT.pace });
+  var trialChangesView = window.createTrialChangesView({ h, mount, fmtDate, companies: COMPANIES, quick: QUICK, data: BT.trialChanges });
+  var ownersView = window.createOwnersView({ h, mount, fmtM, fmtPrice, fmtDate, withLive, valuationOf, companies: COMPANIES, quick: QUICK, candidates: CANDIDATE_ROWS, data: BT.owners });
   // ---------- router ----------
   function route() {
     if (EMBEDDED && route.lastHash != null) seenScroll[routeKey(route.lastHash)] = window.scrollY;   // the view being left is still on screen here
@@ -3795,6 +3815,7 @@
     var oldCalendar = parts[0] === 'companies' && parts[1] === 'calendar';   // the calendar's address before the catalyst list had its own tab
     if (parts[0] !== 'company') {
       listFrom = parts[0] === 'value' ? { href: '#/value', text: '← Value screen', tab: 'value' }
+        : parts[0] === 'coverage' ? { href: location.hash, text: '← Coverage', tab: 'coverage' }
         : parts[0] === 'opportunities' ? { href: location.hash, text: '← Scientific opportunities', tab: 'opportunities' }
         : parts[0] === 'analysis' ? { href: location.hash, text: '← Catalyst analysis', tab: 'analysis' }
         : parts[0] === 'independent' ? { href: location.hash, text: '← Independent valuation', tab: 'independent' }
@@ -3803,6 +3824,9 @@
         : parts[0] === 'predictions' ? { href: location.hash, text: '← Prediction history', tab: 'predictions' }
         : parts[0] === 'ai' ? { href: '#/ai', text: '← AI biotechs', tab: 'ai' }
         : parts[0] === 'price-check' ? { href: '#/price-check', text: '← Price check', tab: 'price-check' }
+        : parts[0] === 'pace' ? { href: '#/pace', text: '← Sales pace', tab: 'pace' }
+        : parts[0] === 'trial-changes' ? { href: '#/trial-changes', text: '← Trial record changes', tab: 'trial-changes' }
+        : parts[0] === 'owners' ? { href: '#/owners', text: '← Owners', tab: 'owners' }
         : parts[0] === 'candidates' ? { href: '#/candidates', text: '← Candidates', tab: 'candidates' }
         : parts[0] === 'catalyst' && parts[1] === 'events' ? { href: '#/catalyst/events' + (parts[2] ? '/' + encodeURIComponent(parts[2]) : ''), text: '← Event brief', tab: 'catalyst' }
         : parts[0] === 'catalyst' || oldCalendar ? { href: '#/catalyst' + (parts[1] === 'calendar' ? '/calendar' : ''), text: parts[1] === 'calendar' ? '← Catalyst calendar' : '← Catalyst list', tab: 'catalyst' }
@@ -3815,12 +3839,16 @@
       case 'category': viewCategory(parts[1]); break;
       case 'value': viewValue(); break;
       case 'price-check': viewPriceCheck(); break;
+      case 'pace': paceView.view(); break;
+      case 'trial-changes': trialChangesView.view(); break;
+      case 'owners': ownersView.view(); break;
       case 'watch': viewWatch(); break;
       case 'mechanisms': viewMechanisms(parts[1]); break;
       case 'ai': viewAI(); break;
+      case 'coverage': coverageView.view(parts[1],parts[2]); break;
       case 'opportunities': opportunityView.view(parts[1]); break;
       case 'analysis': analysisView.view(parts[1], parts[2], parts[3]); break;
-      case 'independent': independentView.view(parts[1], parts[2]); break;
+      case 'independent': independentView.view(parts[1], parts[2], parts[3]); break;
       case 'mispricing': mispricingView.view(parts[1], parts[2]); break;
       case 'conviction': reviewView.dashboard(parts[1]); break;
       case 'predictions': reviewView.history(parts[1],parts[2]); break;

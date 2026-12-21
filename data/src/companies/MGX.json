@@ -1,0 +1,149 @@
+{
+ "ticker": "MGX",
+ "name": "Metagenomi Therapeutics, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "December 14 preclinical ASH update supports planned human testing. The first clinical results are expected in H2 2027.",
+ "whyOnList": "It inserts the factor VIII gene into a fixed site under the albumin promoter, aiming for lasting expression, whereas approved haemophilia A gene therapy (Roctavian) leaves the gene outside the chromosome and its effect fades.",
+ "therapeuticAreas": [
+  "Moderately severe to severe haemophilia A"
+ ],
+ "market": {
+  "price": 0.453,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 17.12,
+  "sharesBasicM": 37.8,
+  "sharesDilutedM": 37.8,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 101.7,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": null,
+  "runwayGuidance": "Estimated net use of $19.7M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Not valued: partnered cardiometabolic programmes (partner and terms not disclosed in what I read) and preclinical albumin-locus programmes.",
+ "thesis": {
+  "bull": [
+   "It inserts the factor VIII gene into a fixed site under the albumin promoter, aiming for lasting expression, whereas approved haemophilia A gene therapy (Roctavian) leaves the gene outside the chromosome and its effect fades."
+  ],
+  "bear": [
+   "The share price is below Nasdaq's $1 minimum, and the first human trial has not started."
+  ],
+  "keyDebate": "Look for first human exposure and ultimately sustained factor activity relative to prophylaxis. ASH findings were preclinical."
+ },
+ "assets": [
+  {
+   "id": "mgx-001-moderately-severe-to-1",
+   "drug": "MGX-001 (MG29-1 nuclease LNP plus AAV factor VIII, albumin-locus insertion)",
+   "indication": "Moderately severe to severe haemophilia A",
+   "modality": "cell or gene therapy",
+   "target": "Factor VIII gene insertion",
+   "mechanism": "Type V CRISPR nuclease (MG29-1) mRNA in LNP plus an AAV-delivered factor VIII gene, inserted into the albumin gene so the liver makes factor VIII",
+   "stage": "Preclinical",
+   "stageDetail": "December 14 preclinical ASH update supports planned human testing. The first clinical results are expected in H2 2027.",
+   "rights": "Treated as wholly owned; with about $100M of cash a pivotal trial and launch would likely need a partner, so margin is set at a profit-share level",
+   "econType": "profit_share",
+   "econNote": "Treated as wholly owned; with about $100M of cash a pivotal trial and launch would likely need a partner, so margin is set at a profit-share level",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: about 300 patients a year in the US and Europe at about $2M one-time = 600; held down because haemophilia A gene therapy has sold poorly against emicizumab and factor prophylaxis",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 5,
+   "posNextCatalystPct": 55,
+   "posRationale": "Still preclinical at ASH. Use the early-stage prior until first human evidence.",
+   "keyTrial": "INTEGR8",
+   "efficacy": "December 14 preclinical ASH update supports planned human testing. The first clinical results are expected in H2 2027.",
+   "safety": "",
+   "evidenceGaps": "Look for first human exposure and ultimately sustained factor activity relative to prophylaxis. ASH findings were preclinical.",
+   "nextCatalyst": "INTEGR8 Phase 1/2 trial initiation",
+   "competition": "Look for first human exposure and ultimately sustained factor activity relative to prophylaxis. ASH findings were preclinical.",
+   "risks": [
+    "Look for first human exposure and ultimately sustained factor activity relative to prophylaxis. ASH findings were preclinical."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · www.globenewswire.com",
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3421185/0/en/metagenomi-therapeutics-presents-latest-preclinical-data-at-the-68th-american-society-of-hematology-annual-meeting-supporting-clinical-development-of-mgx-001-as-a-potential-one-tim.html"
+    },
+    {
+     "name": "Metagenomi Q3 2026 results and MGX-001 IND clearance, 10 Nov 2026 (finviz)",
+     "url": "https://finviz.com/news/420506/metagenomi-therapeutics-announces-fda-clearance-of-investigational-new-drug-application-for-mgx-001-and-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "stockanalysis.com MGX price history (close 10 Dec 2026 $0.51)",
+     "url": "https://stockanalysis.com/stocks/mgx/history/"
+    },
+    {
+     "name": "stockanalysis.com MGX market cap page ($19.6M on 11 Dec 2026, implying about 37.8M shares; EV shown as -$45.8M)",
+     "url": "https://stockanalysis.com/stocks/mgx/market-cap/"
+    },
+    {
+     "name": "Metagenomi stock quote",
+     "url": "https://stockanalysis.com/stocks/mgx/",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "INTEGR8 Phase 1/2 trial initiation",
+   "assetId": "mgx-001-moderately-severe-to-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 55,
+   "winLooksLike": "Look for first human exposure and ultimately sustained factor activity relative to prophylaxis. ASH findings were preclinical.",
+   "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/14/3421185/0/en/metagenomi-therapeutics-presents-latest-preclinical-data-at-the-68th-american-society-of-hematology-annual-meeting-supporting-clinical-development-of-mgx-001-as-a-potential-one-tim.html"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 18,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $19.7M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 292,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Share count is the Q3 weighted average (37,775,051) from the results release; the 10-Q cover was not read (two quote sites list about 37.6M). Debt assumed nil: the release shows total liabilities of $64.2M without a breakdown (leases and deferred revenue likely). Burn is the nine-month fall in cash divided by three. The Nasdaq notice of 24 Nov 2026 is from a search result, not the 8-K. Peak sales, cost and patent expiry are my estimates. stockanalysis.com shows enterprise value of -$45.8M, which implies about $36M of debt-like items (probably lease liabilities) that this record leaves out under the no-leases rule.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · www.globenewswire.com",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421185/0/en/metagenomi-therapeutics-presents-latest-preclinical-data-at-the-68th-american-society-of-hematology-annual-meeting-supporting-clinical-development-of-mgx-001-as-a-potential-one-tim.html"
+  },
+  {
+   "name": "Metagenomi Q3 2026 results and MGX-001 IND clearance, 10 Nov 2026 (finviz)",
+   "url": "https://finviz.com/news/420506/metagenomi-therapeutics-announces-fda-clearance-of-investigational-new-drug-application-for-mgx-001-and-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "stockanalysis.com MGX price history (close 10 Dec 2026 $0.51)",
+   "url": "https://stockanalysis.com/stocks/mgx/history/"
+  },
+  {
+   "name": "stockanalysis.com MGX market cap page ($19.6M on 11 Dec 2026, implying about 37.8M shares; EV shown as -$45.8M)",
+   "url": "https://stockanalysis.com/stocks/mgx/market-cap/"
+  },
+  {
+   "name": "Metagenomi stock quote",
+   "url": "https://stockanalysis.com/stocks/mgx/",
+   "date": "2026-12-11"
+  }
+ ],
+ "_verified": false
+}

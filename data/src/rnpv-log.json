@@ -1504,6 +1504,782 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "builtAt": "2026-12-16T01:59:39.516Z",
+   "checked": [
+    "INVA",
+    "ZVRA",
+    "ABSI",
+    "RLAY",
+    "CGEM",
+    "MLTX",
+    "NRIX",
+    "PRLD",
+    "ARWR",
+    "KYTX",
+    "LTGO",
+    "ANIP",
+    "MESO",
+    "ABVX",
+    "DMRA",
+    "SLS",
+    "IAM",
+    "RGNX",
+    "GPCR",
+    "ANNX",
+    "PRAX",
+    "XENE",
+    "TNGX"
+   ],
+   "summary": "Second reviews in Fable of Innoviva and Zevra, the only two of the 153 records before the 15 Dec coverage expansion that had stayed below the price with the costs and the stress test applied together; after the reviews neither does. Later the same day: Relay's zovegalisib cleared its bar in vascular anomalies at ASH, with the FDA open to accelerated approval from a single-arm study, and its approval odds rose from 35% to 47%; Abivax's Q3 balance sheet lowered its cash. Kyverna (PDUFA 15 Jun 2027, Priority Review) and MoonLake (PDUFA 30 Sep 2027, standard) got decision dates without any value change.",
+   "totals": {
+    "companies": 4,
+    "assets": 6,
+    "up": 1,
+    "down": 3
+   },
+   "companies": [
+    {
+     "ticker": "INVA",
+     "name": "Innoviva, Inc.",
+     "perShareOld": 26.67,
+     "perShareNew": 23.48,
+     "deltaPerShare": -3.19,
+     "deltaPct": -12,
+     "pipelineOldM": 1231.7,
+     "pipelineNewM": 1072.4,
+     "balanceSheetDeltaM": -70,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "gsk-royalties-breo-anoro",
+       "drug": "Royalties on Relvar/Breo Ellipta (fluticasone furoate/vilanterol) and Anoro Ellipta (umeclidinium/vilanterol)",
+       "indication": "COPD and asthma (royalty income)",
+       "rNPVOldM": 518.5,
+       "rNPVNewM": 399.4,
+       "deltaM": -119.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "loss of exclusivity",
+         "old": 2031,
+         "new": 2029.7
+        }
+       ],
+       "why": "The end of the royalties moved from 2031 to 2029.7, which stands for royalties that stop about mid-2030. The contract pays until the later of the last patent and 15 years from first sale; the company's accounts write off the GSK fees by about January 2030 and its 2022 presentation names 2030 (Relvar/Breo) and 2033 (Anoro) in the United States. Line value $518M to $399M.",
+       "sources": [
+        {
+         "title": "Collaboration agreement between Theravance and Glaxo Group Limited of 14 Nov 2002",
+         "url": "https://www.sec.gov/Archives/edgar/data/1080014/000110465913080069/a13-18820_1ex10d8.htm"
+        },
+        {
+         "title": "Innoviva Form 8-K with the corporate presentation of September 2022",
+         "url": "https://www.sec.gov/Archives/edgar/data/1080014/000089914022000705/i8kb.htm"
+        },
+        {
+         "title": "Innoviva Q3 2026 financial results press release",
+         "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html"
+        }
+       ]
+      },
+      {
+       "id": "nuzolvence-gonorrhea",
+       "drug": "zoliflodacin",
+       "indication": "Uncomplicated urogenital gonorrhea",
+       "rNPVOldM": 91.9,
+       "rNPVNewM": 51.7,
+       "deltaM": -40.2,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 80,
+         "new": 45
+        }
+       ],
+       "why": "Peak sales cut from $80M to $45M. No sales are disclosed yet, the share and price behind $80M were assumptions, and the cheaper injected standard still works, so the more cautious figure is used. Line value $92M to $52M.",
+       "sources": [
+        {
+         "title": "Innoviva Q3 2026 financial results press release",
+         "url": "https://www.stocktitan.net/news/INVA/innoviva-reports-third-quarter-2026-financial-results-highlights-e9pydedoiq8e.html"
+        }
+       ]
+      }
+     ],
+     "why": "Fable second review, 15 Dec 2026: other assets were cut from $425M to $355M because Armata's shares fell from $3.06 on 27 Nov to $1.94 on 14 Dec 2026. The yearly cost charge rose from $41M to $47M, still to 2031, after the two line changes.",
+     "sources": [
+      {
+       "title": "Innoviva Form 10-Q for the quarter ended 2026-09-30, note 6",
+       "url": "https://www.sec.gov/Archives/edgar/data/1080014/000119312526447384/R14.htm"
+      },
+      {
+       "title": "Armata Pharmaceuticals (ARMP) daily share prices",
+       "url": "https://stockanalysis.com/stocks/armp/history/"
+      }
+     ]
+    },
+    {
+     "ticker": "ZVRA",
+     "name": "Zevra Therapeutics, Inc.",
+     "perShareOld": 13,
+     "perShareNew": 11.98,
+     "deltaPerShare": -1.02,
+     "deltaPct": -7.9,
+     "pipelineOldM": 529.8,
+     "pipelineNewM": 466.8,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "miplyffa-niemann-pick-c",
+       "drug": "arimoclomol",
+       "indication": "Niemann-Pick disease type C (neurological manifestations), US",
+       "rNPVOldM": 486.4,
+       "rNPVNewM": 445.3,
+       "deltaM": -41.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 250,
+         "new": 225
+        }
+       ],
+       "why": "Peak sales cut from $250M to $225M (rNPV 486.35 to 445.26). The company has had 197 enrollment forms against 300 to 350 diagnosed US patients, and the earlier peak needed the 2026 pace of new forms to hold for two more years.",
+       "sources": [
+        {
+         "title": "Zevra 10-K for 2025",
+         "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000011/zvra-20251231.htm"
+        },
+        {
+         "title": "Zevra Q3 2026 results press release (8-K ex. 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+        }
+       ]
+      },
+      {
+       "id": "celiprolol-vascular-eds",
+       "drug": "celiprolol",
+       "indication": "Vascular Ehlers-Danlos syndrome (COL3A1-confirmed), prevention of vascular events",
+       "rNPVOldM": 35.9,
+       "rNPVNewM": 19.1,
+       "deltaM": -16.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "launch year",
+         "old": 2032.5,
+         "new": 2034
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2039,
+         "new": 2041
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 70,
+         "new": 89
+        }
+       ],
+       "why": "Launch moved from mid-2032 to 2034, exclusivity from 2039 to 2041 and remaining development from $70M to $89M (rNPV 35.85 to 19.14). The trial has had 4 of the 46 events its final analysis needs with 72 of 150 patients enrolled; at the pace so far that analysis falls in 2034 or later.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT05432466 (DiSCOVER)",
+         "url": "https://clinicaltrials.gov/study/NCT05432466"
+        },
+        {
+         "title": "Zevra Q3 2026 results press release (8-K ex. 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+        }
+       ]
+      },
+      {
+       "id": "olpruva-urea-cycle",
+       "drug": "sodium phenylbutyrate (oral suspension)",
+       "indication": "Urea cycle disorders",
+       "rNPVOldM": 7.6,
+       "rNPVNewM": 2.4,
+       "deltaM": -5.3,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 5,
+         "new": 1.5
+        }
+       ],
+       "why": "Peak sales cut from $5M to $1.5M (rNPV 7.63 to 2.36). Sales were $0.8M in 2025 and $0.7M in the first nine months of 2026.",
+       "sources": [
+        {
+         "title": "Zevra Form 10-Q, quarter ended 2026-09-30",
+         "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm"
+        }
+       ]
+      }
+     ],
+     "why": "Fable second review, 15 Dec 2026: value per share $13.00 to $11.98 (equity 801 to 738), after costs $12.08 to $10.72. An independent second review cut Miplyffa's peak sales, moved celiprolol's launch later with more development cost, cut Olpruva's peak, and reran the cost estimate on those lines, which raised the yearly charge from $14M to $19M.",
+     "sources": [
+      {
+       "title": "Zevra Q3 2026 results press release (8-K ex. 99.1)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103xex991earnings.htm"
+      },
+      {
+       "title": "Zevra Form 10-Q, quarter ended 2026-09-30",
+       "url": "https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "ABVX",
+     "name": "Abivax SA (ADR)",
+     "perShareOld": 50.99,
+     "perShareNew": 49.4,
+     "deltaPerShare": -1.58,
+     "deltaPct": -3.1,
+     "pipelineOldM": 3533.1,
+     "pipelineNewM": 3533.1,
+     "balanceSheetDeltaM": -151.1,
+     "sharesChanged": false,
+     "assets": [],
+     "why": "Q3 2026 results (14 Dec 2026): cash, equivalents and short-term investments EUR 1,037.7M at 30 Sep 2026 (about $1,182M at the 1.1395 dollars per euro implied by the release's own offering figures), against the $1,334M on file (June cash plus the July offering); borrowings EUR 0.8M. Share count unchanged (the release gives no total).",
+     "sources": [
+      {
+       "title": "Abivax Q3 2026 results release (6-K exhibit 99.1)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/a6-kpressreleaseq32026fina.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "RLAY",
+     "name": "Relay Therapeutics, Inc.",
+     "perShareOld": 3.98,
+     "perShareNew": 4.1,
+     "deltaPerShare": 0.12,
+     "deltaPct": 2.9,
+     "pipelineOldM": 88.9,
+     "pipelineNewM": 116,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "zovegalisib-vascular-anomalies",
+       "drug": "zovegalisib",
+       "indication": "PIK3CA-driven vascular anomalies (PIK3CA-related overgrowth spectrum, lymphatic and venous malformations) in adults and children",
+       "rNPVOldM": 45.6,
+       "rNPVNewM": 72.7,
+       "deltaM": 27.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 35,
+         "new": 47
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 57,
+         "new": 65
+        }
+       ],
+       "why": "Positive Phase 2 update that met the bar on file; approval odds 35% to 47% (about halfway toward the Phase 3 rate); next-catalyst odds set to the 65% on file for the 1H 2027 ReInspire readout.",
+       "sources": [
+        {
+         "title": "Relay release, 14 Dec 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm"
+        }
+       ]
+      }
+     ],
+     "why": "Updated ReInspire data at ASH (14 Dec 2026) cleared the bar on file: 75% volumetric response (24/32) at median 10 months, 61% at 12 weeks at the chosen 400 mg once-daily dose, clean safety, and the FDA confirmed possible accelerated approval from a single-arm pooled PROS and lymphatic malformation study, with topline by end of 2027. Approval odds for vascular anomalies raised from 35% to 47% under the positive Phase 2 rule.",
+     "sources": [
+      {
+       "title": "Relay release: updated ReInspire data at ASH 2026 (8-K exhibit 99.1)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "builtAt": "2026-12-17T00:47:11.361Z",
+   "checked": [
+    "ANNX",
+    "XENE",
+    "PRAX",
+    "RZLT",
+    "ACET",
+    "KOD",
+    "ORKA",
+    "GMAB",
+    "DMRA",
+    "TARA",
+    "HRMY",
+    "KRYS",
+    "LYEL",
+    "OCGN",
+    "PYXS",
+    "LKFT",
+    "ZYME",
+    "BEAM",
+    "PRQR",
+    "TLX",
+    "CLDX",
+    "ETRA",
+    "FATE",
+    "CABA",
+    "AGEN"
+   ],
+   "summary": "The biggest change is Praxis: the FDA's complete response letter on relutrigine in SCN2A/SCN8A epilepsies cut that drug from $1.37B to $0.33B. Late-stage readouts at Kodiak (KSI-101), Rezolute (ersodetug) and Xenon (azetukalner in depression) raised odds, and Oruka's $800M offering lifted its cash; Annexon's Month 15 miss was left for the owner.",
+   "totals": {
+    "companies": 6,
+    "assets": 4,
+    "up": 4,
+    "down": 1
+   },
+   "companies": [
+    {
+     "ticker": "ORKA",
+     "name": "Oruka Therapeutics, Inc.",
+     "perShareOld": 20.9,
+     "perShareNew": 26.99,
+     "deltaPerShare": 6.09,
+     "deltaPct": 29.1,
+     "pipelineOldM": 639.4,
+     "pipelineNewM": 639.4,
+     "balanceSheetDeltaM": 754,
+     "sharesChanged": true,
+     "assets": [],
+     "why": "Oruka priced an upsized offering of 8,000,000 shares at $100 ($754.0M expected net). Cash went from $1,206.6M to $1,960.6M and both share counts rose by 8.0M; the underwriters' option is not counted.",
+     "sources": [
+      {
+       "title": "Oruka release: pricing of upsized $800 million public offering (15 Dec 2026)",
+       "url": "https://www.stocktitan.net/news/ORKA/oruka-therapeutics-announces-pricing-of-upsized-800-million-suy7yd6r2sjm.html"
+      }
+     ]
+    },
+    {
+     "ticker": "KOD",
+     "name": "Kodiak Sciences Inc.",
+     "perShareOld": 46.07,
+     "perShareNew": 51.87,
+     "deltaPerShare": 5.8,
+     "deltaPct": 12.6,
+     "pipelineOldM": 3637.1,
+     "pipelineNewM": 4102.2,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "ksi-101-mesi",
+       "drug": "tabirafusp alfa",
+       "indication": "Macular edema secondary to inflammation (MESI), including uveitic macular edema",
+       "rNPVOldM": 848.1,
+       "rNPVNewM": 1313.2,
+       "deltaM": 465.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 50,
+         "new": 75
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 65,
+         "new": 85
+        }
+       ],
+       "why": "",
+       "sources": []
+      }
+     ],
+     "why": "KSI-101 (Keyzelody) PEAK Pivotal Analysis 1 met its primary and key secondary endpoints and cleared the bar on file. Because Pivotal Analysis 2 feeds the same filing, it was applied as a partial pivotal result: approval odds 50% to 75%.",
+     "sources": [
+      {
+       "title": "Kodiak release: Keyzelody meets primary and key secondary endpoints in PEAK (15 Dec 2026)",
+       "url": "https://www.stocktitan.net/news/KOD/keyzelody-tm-ksi-101-meets-primary-and-key-secondary-endpoints-in-lhelwqe9yiod.html"
+      }
+     ]
+    },
+    {
+     "ticker": "PRAX",
+     "name": "Praxis Precision Medicines, Inc.",
+     "perShareOld": 296.09,
+     "perShareNew": 262.63,
+     "deltaPerShare": -33.47,
+     "deltaPct": -11.3,
+     "pipelineOldM": 7802.5,
+     "pipelineNewM": 6761.7,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "relutrigine-scn2a-scn8a-dee",
+       "drug": "relutrigine",
+       "indication": "SCN2A and SCN8A developmental and epileptic encephalopathies (DEEs)",
+       "rNPVOldM": 1370.1,
+       "rNPVNewM": 329.2,
+       "deltaM": -1040.9,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 88,
+         "new": 25
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 88,
+         "new": 52
+        },
+        {
+         "field": "launch year",
+         "old": 2027.2,
+         "new": 2028.2
+        }
+       ],
+       "why": "",
+       "sources": []
+      }
+     ],
+     "why": "The FDA issued a complete response letter for relutrigine in SCN2A and SCN8A DEEs, saying EMBOLD was not an adequate and well-controlled study and EMERALD might serve on resubmission. Under the rule for a letter asking for new clinical data, approval odds went from 88% to 25% and launch moved a year to 2028.2.",
+     "sources": [
+      {
+       "title": "Praxis release: regulatory and clinical update (15 Dec 2026)",
+       "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-regulatory-and-clinical-gp8acjm5rl1p.html"
+      }
+     ]
+    },
+    {
+     "ticker": "RZLT",
+     "name": "Rezolute, Inc.",
+     "perShareOld": 5.41,
+     "perShareNew": 5.95,
+     "deltaPerShare": 0.54,
+     "deltaPct": 10,
+     "pipelineOldM": 547,
+     "pipelineNewM": 620.1,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "ersodetug-tumor-hyperinsulinism",
+       "drug": "ersodetug",
+       "indication": "Tumor hyperinsulinism (insulinoma and non-islet cell tumor hypoglycemia)",
+       "rNPVOldM": 467.1,
+       "rNPVNewM": 540.2,
+       "deltaM": 73.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 75,
+         "new": 85
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 96,
+         "new": 85
+        }
+       ],
+       "why": "",
+       "sources": []
+      }
+     ],
+     "why": "upLIFT's full analysis showed 14 of 16 responders (88%, 95% CI 62-98%), clearing the bar on file. Under the positive pivotal rule, ersodetug approval odds went from 75% to 85%. The BLA moved to 2H 2027, which is under half a year, so the launch year is unchanged.",
+     "sources": [
+      {
+       "title": "Rezolute release: positive results for the fully analyzed upLIFT primary endpoint (16 Dec 2026)",
+       "url": "https://www.stocktitan.net/news/RZLT/rezolute-announces-positive-results-for-the-fully-analyzed-primary-9pqa5f9ygcss.html"
+      }
+     ]
+    },
+    {
+     "ticker": "XENE",
+     "name": "Xenon Pharmaceuticals Inc.",
+     "perShareOld": 34.54,
+     "perShareNew": 36.59,
+     "deltaPerShare": 2.05,
+     "deltaPct": 5.9,
+     "pipelineOldM": 2376.8,
+     "pipelineNewM": 2586.2,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "azetukalner-mdd",
+       "drug": "azetukalner",
+       "indication": "Major depressive disorder",
+       "rNPVOldM": -18.4,
+       "rNPVNewM": 190.9,
+       "deltaM": 209.3,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 12,
+         "new": 37
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 35,
+         "new": 30
+        }
+       ],
+       "why": "",
+       "sources": []
+      }
+     ],
+     "why": "X-NOVA2 met its primary endpoint (HAM-D17 -3.94 vs placebo), clearing the bar on file. It is one trial, with X-NOVA3 paused and adverse-event discontinuations of 19.8% vs 1.7%, so it was applied as a partial pivotal result: depression approval odds 12% to 37% (the 25-point cap).",
+     "sources": [
+      {
+       "title": "Xenon release: positive topline data from Phase 3 X-NOVA2 (16 Dec 2026)",
+       "url": "https://www.stocktitan.net/news/XENE/xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-rsrur3k4vxbf.html"
+      }
+     ]
+    },
+    {
+     "ticker": "ENGN",
+     "name": "enGene Therapeutics Inc.",
+     "perShareOld": 6.64,
+     "perShareNew": 6.64,
+     "deltaPerShare": 0,
+     "deltaPct": 0,
+     "pipelineOldM": 242.7,
+     "pipelineNewM": 242.7,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+       "drug": "detalimogene voraplasmid",
+       "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
+       "rNPVOldM": 242.7,
+       "rNPVNewM": 242.7,
+       "deltaM": 0,
+       "added": false,
+       "inputs": [
+        {
+         "field": "stage",
+         "old": "Phase 3",
+         "new": "Phase 2"
+        }
+       ],
+       "why": "",
+       "sources": []
+      }
+     ],
+     "why": "Changed outside the daily update: the owner's commit 0456223 'Review enGene clinical durability, uptake and launch financing' relabelled detalimogene from Phase 3 to Phase 2, with no change in value.",
+     "sources": [
+      {
+       "title": "Commit 0456223",
+       "url": "https://github.com/avanaken/biotech-catalyst-tracker-main/commit/04562236c82d50f5421a4d3626a23998e2cd08cc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "builtAt": "2026-12-18T23:44:12.014Z",
+   "checked": [
+    "PRLD",
+    "ORKA",
+    "DMRA",
+    "KOD",
+    "TARA",
+    "ALKS",
+    "BLSM",
+    "BNTX",
+    "HRMY",
+    "MGX",
+    "ABSI",
+    "ADRX",
+    "APMD",
+    "ARCT",
+    "CLRB",
+    "CMPS",
+    "EIKN",
+    "GENB",
+    "IAM",
+    "KYTX",
+    "LEGN",
+    "MNPR",
+    "MOLN",
+    "MPLT",
+    "RXRX"
+   ],
+   "summary": "Five share offerings moved values and no drug's odds or sales changed. Damora rose most ($5.33 to $7.72 a share) because it sold shares far above the model value; Protara fell from $9.85 to $6.94 because it sold them far below it. Kodiak, Oruka and Prelude rose by less.",
+   "totals": {
+    "companies": 5,
+    "assets": 0,
+    "up": 4,
+    "down": 1
+   },
+   "companies": [
+    {
+     "ticker": "DMRA",
+     "name": "Damora Therapeutics, Inc.",
+     "perShareOld": 5.33,
+     "perShareNew": 7.72,
+     "deltaPerShare": 2.39,
+     "deltaPct": 44.9,
+     "pipelineOldM": -89.4,
+     "pipelineNewM": -89.4,
+     "balanceSheetDeltaM": 269.9,
+     "sharesChanged": true,
+     "assets": [],
+     "why": "Damora sold 9,583,334 shares at $30.00, the underwriters' option included, for about $269.9M net (closing expected 18 Dec; no confirmation found). Cash went from $528.4M to $798.3M and both share counts rose by 9.58M. Value per share rises because the shares were sold well above the model value.",
+     "sources": [
+      {
+       "title": "Damora 8-K: offering and full exercise of the option (18 Dec 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526502133/d39569d8k.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "TARA",
+     "name": "Protara Therapeutics, Inc.",
+     "perShareOld": 9.85,
+     "perShareNew": 6.94,
+     "deltaPerShare": -2.9,
+     "deltaPct": -29.5,
+     "pipelineOldM": 489.7,
+     "pipelineNewM": 489.7,
+     "balanceSheetDeltaM": 70.1,
+     "sharesChanged": true,
+     "assets": [],
+     "why": "Protara closed a $75.0M offering at $2.05: 27,002,473 shares and pre-funded warrants for 9,597,527 more, about $70.1M net. Cash went from $134.35M to $204.45M and both share counts rose by 36.6M. Value per share falls because the shares were sold well below the model value. The 18.3M warrants struck at $2.05 that came with them are not counted.",
+     "sources": [
+      {
+       "title": "Protara 8-K: offering closed (18 Dec 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130921/ea0315933-8k_protara.htm"
+      },
+      {
+       "title": "Protara prospectus supplement (16 Dec 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "PRLD",
+     "name": "Prelude Therapeutics Incorporated",
+     "perShareOld": 1.68,
+     "perShareNew": 1.84,
+     "deltaPerShare": 0.16,
+     "deltaPct": 9.6,
+     "pipelineOldM": -18.6,
+     "pipelineNewM": -18.6,
+     "balanceSheetDeltaM": 33.7,
+     "sharesChanged": true,
+     "assets": [],
+     "why": "Prelude priced an offering at $4.00: 6,250,000 shares and pre-funded warrants for 2,500,000 more, about $33.7M net, closing expected 21 Dec. Cash went from $140.0M to $173.7M and both share counts rose by 8.75M; the underwriters' option is not counted.",
+     "sources": [
+      {
+       "title": "Prelude 8-K: offering priced (18 Dec 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526503436/d140953d8k.htm"
+      },
+      {
+       "title": "Prelude prospectus supplement (18 Dec 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526503332/d210593d424b5.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "KOD",
+     "name": "Kodiak Sciences Inc.",
+     "perShareOld": 51.87,
+     "perShareNew": 55.06,
+     "deltaPerShare": 3.19,
+     "deltaPct": 6.1,
+     "pipelineOldM": 4102.2,
+     "pipelineNewM": 4102.2,
+     "balanceSheetDeltaM": 475.9,
+     "sharesChanged": true,
+     "assets": [],
+     "why": "Kodiak closed an offering of 4,000,000 shares at $126.00, the underwriters' option included, for about $475.9M net. Cash went from $157.6M to $633.5M and both share counts rose by 4.0M.",
+     "sources": [
+      {
+       "title": "Kodiak 8-K: offering completed (18 Dec 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/d134209d8k.htm"
+      },
+      {
+       "title": "Kodiak final prospectus supplement (16 Dec 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526501548/d184221d424b5.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "ORKA",
+     "name": "Oruka Therapeutics, Inc.",
+     "perShareOld": 26.99,
+     "perShareNew": 27.82,
+     "deltaPerShare": 0.83,
+     "deltaPct": 3.1,
+     "pipelineOldM": 639.4,
+     "pipelineNewM": 639.4,
+     "balanceSheetDeltaM": 113.1,
+     "sharesChanged": true,
+     "assets": [],
+     "why": "Oruka's offering closed on 17 Dec with the underwriters' option for 1,200,000 more shares at $100.00 exercised in full. That adds $113.1M net to the $754.0M counted on 16 Dec: cash went from $1,960.6M to $2,073.7M and both share counts rose by 1.2M.",
+     "sources": [
+      {
+       "title": "Oruka 8-K: offering closed (17 Dec 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026130514/ea0315846-8k_oruka.htm"
+      },
+      {
+       "title": "Oruka prospectus supplement (15 Dec 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026130195/ea0315712-424b5_oruka.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "builtAt": "2026-12-19T23:41:55.550Z",
+   "checked": [
+    "ARWR",
+    "IONS",
+    "ANIP",
+    "UPB",
+    "VNDA"
+   ],
+   "summary": "No model value moved. The FDA accepted Arrowhead's plozasiran application in severe hypertriglyceridemia with priority review and a 2 May 2027 goal date, which confirms what the record already assumed; no result of ANI's offer for Egetis was found after its acceptance period was due to end on 18 Dec.",
+   "totals": {
+    "companies": 0,
+    "assets": 0,
+    "up": 0,
+    "down": 0
+   },
+   "companies": []
+  },
+  {
+   "date": "2026-12-20",
+   "builtAt": "2026-12-21T00:37:14.790Z",
+   "checked": [
+    "AVZO",
+    "CMPS",
+    "KOD",
+    "XFOR",
+    "ZYME",
+    "ARDX",
+    "HCM",
+    "RCUS",
+    "COGT"
+   ],
+   "summary": "No model value moved. A weekend with no filings, price moves or registry changes for tracked companies; five catalysts on file fell due today with no announcement found for any of them (Compass's NDA acceptance, Kodiak's Zenkuda BLA, X4's 4WARD enrollment, Zymeworks' HSR clearance, Avenzo's resale registration).",
+   "totals": {
+    "companies": 0,
+    "assets": 0,
+    "up": 0,
+    "down": 0
+   },
+   "companies": []
   }
  ]
 }

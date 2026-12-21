@@ -1,0 +1,181 @@
+{
+ "ticker": "CTMX",
+ "name": "CytomX Therapeutics Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "Interim colorectal cancer data are scheduled for the January 2027 gastrointestinal cancers symposium.",
+ "whyOnList": "Look for confirmed responses and tolerability beyond initial cohorts in colorectal cancer relative to later-line standard care.",
+ "therapeuticAreas": [
+  "Masked EpCAM ADC, metastatic colorectal cancer"
+ ],
+ "market": {
+  "price": 2.09,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 455.62,
+  "sharesBasicM": 218,
+  "sharesDilutedM": 218,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 348,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 4.4,
+  "debtNote": "",
+  "ltmRevenueUSDm": 14,
+  "runwayGuidance": "Estimated net use of $13M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "Consensus 2032 revenue of 650M rising; analog late-line CRC and EpCAM ADC; my estimate"
+  ],
+  "bear": [
+   "Look for confirmed responses and tolerability beyond initial cohorts in colorectal cancer relative to later-line standard care."
+  ],
+  "keyDebate": "Look for confirmed responses and tolerability beyond initial cohorts in colorectal cancer relative to later-line standard care."
+ },
+ "assets": [
+  {
+   "id": "cx-2051-masked-epcam-adc-met-1",
+   "drug": "CX-2051",
+   "indication": "Masked EpCAM ADC, metastatic colorectal cancer",
+   "modality": "biologic",
+   "target": "EpCAM ADC",
+   "mechanism": "EpCAM ADC",
+   "stage": "Phase 1",
+   "stageDetail": "Interim colorectal cancer data are scheduled for the January 2027 gastrointestinal cancers symposium.",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Consensus 2032 revenue of 650M rising; analog late-line CRC and EpCAM ADC; my estimate",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 600,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 45,
+   "posRationale": "Phase 1 oncology base 10, plus 2 for encouraging early ORR from memory; current stage not confirmed",
+   "keyTrial": "CX-2051 colorectal cancer update at ASCO GI",
+   "efficacy": "Interim colorectal cancer data are scheduled for the January 2027 gastrointestinal cancers symposium.",
+   "safety": "",
+   "evidenceGaps": "Look for confirmed responses and tolerability beyond initial cohorts in colorectal cancer relative to later-line standard care.",
+   "nextCatalyst": "CX-2051 colorectal cancer update at ASCO GI",
+   "competition": "Look for confirmed responses and tolerability beyond initial cohorts in colorectal cancer relative to later-line standard care.",
+   "risks": [
+    "Look for confirmed responses and tolerability beyond initial cohorts in colorectal cancer relative to later-line standard care."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.cytomx.com",
+     "url": "https://ir.cytomx.com/news-releases/news-release-details/cytomx-therapeutics-present-interim-phase-1-data-varsetatug/"
+    },
+    {
+     "name": "Q3 2026 results · cytomx.gcs-web.com",
+     "url": "https://cytomx.gcs-web.com/news-releases/news-release-details/cytomx-therapeutics-report-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "stockanalysis CTMX statistics",
+     "url": "https://stockanalysis.com/stocks/ctmx/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "cx-801-masked-interferon-al-2",
+   "drug": "CX-801",
+   "indication": "Masked interferon alpha-2b, melanoma and other solid tumours",
+   "modality": "biologic",
+   "target": "Masked interferon",
+   "mechanism": "Masked interferon",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 8,
+   "posRationale": "Phase 1 oncology No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1 oncology",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1 oncology"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.cytomx.com",
+     "url": "https://ir.cytomx.com/news-releases/news-release-details/cytomx-therapeutics-present-interim-phase-1-data-varsetatug/"
+    },
+    {
+     "name": "Q3 2026 results · cytomx.gcs-web.com",
+     "url": "https://cytomx.gcs-web.com/news-releases/news-release-details/cytomx-therapeutics-report-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "stockanalysis CTMX statistics",
+     "url": "https://stockanalysis.com/stocks/ctmx/statistics/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-01-21",
+   "windowEnd": "2027-01-23",
+   "dateLabel": "Jan 21–23, 2027",
+   "certainty": "guided",
+   "event": "CX-2051 colorectal cancer update at ASCO GI",
+   "assetId": "cx-2051-masked-epcam-adc-met-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 45,
+   "winLooksLike": "Look for confirmed responses and tolerability beyond initial cohorts in colorectal cancer relative to later-line standard care.",
+   "sourceUrl": "https://ir.cytomx.com/news-releases/news-release-details/cytomx-therapeutics-present-interim-phase-1-data-varsetatug/"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 18,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $13M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · ir.cytomx.com",
+   "url": "https://ir.cytomx.com/news-releases/news-release-details/cytomx-therapeutics-present-interim-phase-1-data-varsetatug/"
+  },
+  {
+   "name": "Q3 2026 results · cytomx.gcs-web.com",
+   "url": "https://cytomx.gcs-web.com/news-releases/news-release-details/cytomx-therapeutics-report-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "stockanalysis CTMX statistics",
+   "url": "https://stockanalysis.com/stocks/ctmx/statistics/"
+  }
+ ],
+ "_verified": false
+}

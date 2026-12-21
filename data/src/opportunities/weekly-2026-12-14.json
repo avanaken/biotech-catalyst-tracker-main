@@ -1,6 +1,6 @@
 [
   {
-    "reviewed": "2026-12-14",
+    "reviewed": "2026-12-21",
     "id": "beam-risto-cel-scd",
     "ticker": "BEAM",
     "drug": "Risto-cel",
@@ -14,15 +14,16 @@
     "idea": "Editing a patient’s stem cells to restore fetal hemoglobin could prevent severe pain crises. Requiring fewer stem cell collections could reduce the burden of transplantation.",
     "evidence": "In the single-arm BEACON study, investigators reported no severe crises after engraftment among 49 treated patients at the August cutoff. Median follow-up was 13.6 months, ranging from 0.3 to 25.5. In October, 31 had sufficient follow-up for the adjudicated 12-month endpoint. Beam said the endpoint was met. It did not disclose how many of those 31 met it.",
     "risk": "One patient died of respiratory failure that the investigator attributed to likely conditioning toxicity. Late crises or heavy transplant burdens would erode the case for switching from established options.",
-    "next": "Beam says it could file its US application as early as year-end 2026. Check for filing and FDA acceptance separately. Detailed pivotal results are planned for a 2027 meeting.",
+    "next": "Beam says it could submit its US application as early as year-end 2026. Submission and FDA acceptance remain unconfirmed. Detailed pivotal results are planned for a 2027 meeting.",
     "window": "As early as year-end 2026",
     "until": "2026-12-31",
     "impact": "Beam leads commercialization and owes technology royalties. The number of patients centers can treat and the cost per transplant matter as much as the timing of approval.",
     "dose": "Patients needed a median of one collection cycle, with a range of one to four. No direct comparison establishes an advantage over another gene therapy.",
     "ai": 0,
     "scores": {"human": 3, "advantage": 4, "novelty": 5, "market": 4, "runway": 5},
-    "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 plus $200M of conditional borrowing. Timely FDA filing acceptance and approval each unlock a potential $100M draw.",
+    "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 and two potential $100M draws tied to FDA filing acceptance and approval of risto-cel. On Dec 16 it elected to pay a $30M Editas license fee with 1,078,036 shares due by Dec 26, preserving cash but diluting shareholders.",
     "sources": [
+      {"label": "Beam · Editas share issuance · Dec 2026", "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm"},
       {"label": "Beam · ASH update · Dec 12, 2026", "url": "https://rss.globenewswire.com/news-release/2026/12/12/3420309/0/en/beam-therapeutics-reports-updated-data-from-beacon-phase-1-2-trial-of-risto-cel-in-sickle-cell-disease-in-an-oral-presentation-and-press-program-at-american-society-of-hematology-a.html"},
       {"label": "Beam · Adjudicated interim analysis · Nov 10, 2026", "url": "https://rss.globenewswire.com/news-release/2026/11/10/3399328/0/en/beam-therapeutics-announces-positive-topline-pivotal-data-from-beacon-phase-1-2-trial-of-risto-cel-in-patients-with-sickle-cell-disease.html"},
       {"label": "BEACON · NCT05456880 · Dec 16, 2025", "url": "https://clinicaltrials.gov/study/NCT05456880"},
@@ -34,7 +35,7 @@
     "scope": "The tracker uses its Phase 3 valuation assumptions for this pivotal program. BEACON is registered as Phase 1/2. The company’s updated cohort is larger than the older registry estimate."
   },
   {
-    "reviewed": "2026-12-14",
+    "reviewed": "2026-12-21",
     "id": "nrix-bexobrutideg-rr-cll",
     "ticker": "NRIX",
     "drug": "Bexobrutideg",
@@ -48,7 +49,7 @@
     "idea": "Removing the BTK protein could suppress signaling in leukemia that has become resistant to drugs that block the protein.",
     "evidence": "In the uncontrolled Phase 1 update, 55 of 66 evaluable patients responded after a prior covalent BTK inhibitor. Median follow-up for response was 16.3 months. Estimated 18-month progression-free survival was 54% among 68 assessed. Only 7 of 12 patients exposed to all three prior drug classes responded.",
     "risk": "Among 82 patients assessed for safety, 56% had grade 3 or worse events and 12% stopped for adverse events. Limited durability or a failure to outperform pirtobrutinib would weaken adoption.",
-    "next": "Nurix scheduled an ASH webcast for Dec 14 at 9:15 p.m. ET. Registry estimates for primary completion are January 2028 for CLL-201 and October 2029 for the randomized comparison with pirtobrutinib in CLL-306. Reporting dates remain open.",
+    "next": "On Dec 14 Nurix reported ongoing enrollment in CLL-201 and the first patient treated in CLL-306. Registry estimates for primary completion are January 2028 for CLL-201 and October 2029 for the randomized comparison with pirtobrutinib in CLL-306. Reporting dates remain open.",
     "window": "Jan 2028 · CLL-201 estimate",
     "until": "2028-01-31",
     "impact": "Nurix bears 40% of most global development costs and splits US profits and losses equally with Roche. Outside the US, Nurix earns low-to-high teens royalties. The commercial case depends on use earlier in relapse.",
@@ -57,6 +58,7 @@
     "scores": {"human": 3, "advantage": 4, "novelty": 4, "market": 4, "runway": 5},
     "funding": "Nurix held $1.1B at August 31 including the Roche upfront payment. Management expects funding into H2 2029. The Phase 3 study could extend beyond that window.",
     "sources": [
+      {"label": "Nurix · ASH investor presentation · Dec 14, 2026", "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000061/ashinvestordeckfinalrevi.htm"},
       {"label": "Nurix · ASH update · Dec 13, 2026", "url": "https://rss.globenewswire.com/news-release/2026/12/13/3420364/0/en/nurix-therapeutics-presents-updated-phase-1-data-at-ash-2026-demonstrating-durable-responses-to-bexobrutideg-in-relapsed-or-refractory-cll-sll-and-encouraging-activity-in-treatment.html"},
       {"label": "ASH · abstract 3875 · Dec 13, 2026", "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=683321"},
       {"label": "Early cohort · NCT05131022 · Jul 2, 2026", "url": "https://clinicaltrials.gov/study/NCT05131022"},
@@ -68,7 +70,7 @@
     ]
   },
   {
-    "reviewed": "2026-12-14",
+    "reviewed": "2026-12-21",
     "id": "lkft-gamgertamig-itp",
     "ticker": "LKFT",
     "company": "Lakefront Biotherapeutics",
@@ -95,6 +97,7 @@
     "scope": "The model line covers gamgertamig in immune thrombocytopenia outside Greater China, from Lakefront’s side of the Gilead agreement. Warm autoimmune hemolytic anemia and other autoimmune diseases are separate lines in the same record. Every milestone Lakefront pays is charged to this line.",
     "funding": "At September 30, Lakefront had €2.18B in cash and investments. Nine-month operating cash burn of €97.2M included €88.2M of inflows. Even excluding those inflows, cash covers over eight quarters at that pace. Lakefront funds pre-registration development.",
     "sources": [
+      {"label": "Lakefront · share repurchases · Dec 15, 2026", "url": "https://www.sec.gov/Archives/edgar/data/1421876/000117184326008072/exh_991.htm"},
       {"label": "Lakefront · ASH update · Dec 13, 2026", "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"},
       {"label": "ASH · earlier abstract 3008 · Dec 13, 2026", "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=689563"},
       {"label": "OM336 · NCT07083960 · Sep 3, 2026", "url": "https://clinicaltrials.gov/study/NCT07083960"},
@@ -236,7 +239,7 @@
     ]
   },
   {
-    "reviewed": "2026-12-14",
+    "reviewed": "2026-12-21",
     "id": "beam-304-pku",
     "ticker": "BEAM",
     "drug": "BEAM-304",
@@ -252,15 +255,16 @@
     "idea": "Different inherited variants can cause the same disease. Testing several variant-specific editors under one protocol could shorten the path to treating small genetic subgroups.",
     "evidence": "Beam reported that blood phenylalanine normalized in mice. The Dec 14 registry posting describes an open-label study with 86 planned participants, initially evaluating BEAM-304A. Recruitment has yet to start. Human safety, dietary flexibility and durability remain unknown.",
     "risk": "Liver toxicity, transient effects or insufficient improvement to relax diet restrictions could outweigh the appeal of a one-time treatment. Results in one genetic subgroup may not transfer to another.",
-    "next": "The registry estimates a January 7, 2027 start. Beam expects treatment to begin in early 2027. Watch for actual enrollment, safety and sustained phenylalanine control. No date for first results is confirmed.",
+    "next": "The registry still lists the trial as awaiting recruitment and estimates a Jan 7, 2027 start. Beam expects treatment to begin in early 2027. Watch for actual enrollment and sustained phenylalanine control. The first results are undated.",
     "window": "Jan 7, 2027 estimate",
     "until": "2027-01-07",
     "impact": "Beam sponsors the trial on its own platform. A PKU valuation needs variant-specific patient numbers, clinical durability and net economics after license fees. The existing Beam liver disease models cover other conditions.",
     "dose": "The study plans to select a regimen separately for each product. The protocol describes exploration of safety and biological activity without evidence of AI-guided dose selection.",
     "ai": 0,
     "scores": {"human": 1, "advantage": 4, "novelty": 5, "market": 3, "runway": 5},
-    "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 plus $200M of conditional borrowing. Timely FDA filing acceptance and approval each unlock a potential $100M draw.",
+    "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 and two potential $100M draws tied to FDA filing acceptance and approval of risto-cel. On Dec 16 it elected to pay a $30M Editas license fee with 1,078,036 shares due by Dec 26, preserving cash but diluting shareholders.",
     "sources": [
+      {"label": "Beam · Editas share issuance · Dec 2026", "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm"},
       {"label": "BEAM-304 · first posting · NCT07993401 · Dec 14, 2026", "url": "https://clinicaltrials.gov/study/NCT07993401"},
       {"label": "Beam · preclinical results and FDA trial clearance · Jun 18, 2026", "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-announces-clearance-investigational-new-drug-0"},
       {"label": "Beam · Q3 financial results · Nov 3, 2026", "url": "https://rss.globenewswire.com/news-release/2026/11/03/3394035/0/en/index.html"},

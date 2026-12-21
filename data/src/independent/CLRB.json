@@ -1,0 +1,73 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Cellectar Biosciences, Inc.",
+  "drug": "Iopofosine I 131 after BTK inhibition",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 24.6,
+  "debt": 0,
+  "adjustment": -7,
+  "shares": 17.5,
+  "current": 0,
+  "launch": 2029,
+  "years": 4,
+  "tail": "biologic",
+  "peak": [
+    48,
+    160,
+    352
+  ],
+  "margin": [
+    42,
+    54,
+    62
+  ],
+  "spend": 31,
+  "fixed": 39,
+  "erosion": [
+    2039,
+    2041,
+    2043
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    14,
+    38,
+    64
+  ],
+  "fallback": 35,
+  "unit": 160000,
+  "basis": "Waldenström treatment courses",
+  "bridge": "Starting liquidity $24.6M (2026-09), less $0M in debt and claims. I assume $7M of cash use through year-end 2026. 17.5M shares on the tracker’s share basis.",
+  "evidence": "In 24 post-BTK inhibitor patients the major response rate was 79.2%. Median response duration was 16 months. The small series leaves late cytopenias and comparative benefit open.",
+  "thesis": "A small hematology market can support a focused launch if a confirmatory study can be financed on reasonable terms.",
+  "watch": "Verify first dosing in the confirmatory study and regulatory acceptance of the filing strategy. Track transfusion requirements and duration of response.",
+  "economics": "The $160M base peak represents about 1,000 annual units at an assumed $160,000 net each. I assume 100 referral sites treat ten patients each year. The upside requires wider access to radiopharmacy services. Other isotopes receive no credit.",
+  "method": "I use 38% odds of a commercial launch. Failure consumes $35M in present value, including work through a decision and wind-down. I model 4 years to peak, with 46% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $31M in 2027 toward $39M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Cellectar Biosciences Reports Third Quarter 2026 Financial Results and Provides Corporate Up",
+      "https://www.cellectar.com/investors/news-events/press-releases/detail/402/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
+    ],
+    [
+      "Cellectar Biosciences 10-Q for the quarter ended 30 Sep 2026 (cover shares, pre-funded and tranche warrants, operating cash use, going concern)",
+      "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930x10q.htm"
+    ],
+    [
+      "Cellectar Biosciences Q3 2026 results and corporate updates (BioSpace)",
+      "https://biospace.com/press-releases/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
+    ],
+    [
+      "September SEC filing",
+      "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/0001104659-26-124765-index.htm"
+    ],
+    [
+      "stockanalysis.com CLRB price history (close 10 Dec 2026 $0.71)",
+      "https://stockanalysis.com/stocks/clrb/history/"
+    ]
+  ]
+}

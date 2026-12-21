@@ -1,0 +1,232 @@
+{
+ "ticker": "OCGN",
+ "name": "Ocugen Inc.",
+ "exchange": "NasdaqCM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "Three late-stage gene therapies with a binary Phase 3 for OCU400 in Q1 2027; cash of $85M plus $89M debt is thin against the cost of three BLAs.",
+ "whyOnList": "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population.",
+ "therapeuticAreas": [
+  "Retinitis pigmentosa (liveSIGHT Phase 3)"
+ ],
+ "market": {
+  "price": 0.812,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 275.51,
+  "sharesBasicM": 339.3,
+  "sharesDilutedM": 339.3,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 85,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 89,
+  "debtNote": "",
+  "ltmRevenueUSDm": 5,
+  "runwayGuidance": "Estimated net use of $16M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "Estimate: patients times gene-therapy price; consensus 2032 about $2.6B is far higher"
+  ],
+  "bear": [
+   "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population.",
+   "OCU400 Phase 3 fails or financing is needed first, since cash is about five quarters of burn despite stated runway into 2028."
+  ],
+  "keyDebate": "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population."
+ },
+ "assets": [
+  {
+   "id": "ocu400-retinitis-pigmentosa-1",
+   "drug": "OCU400",
+   "indication": "Retinitis pigmentosa (liveSIGHT Phase 3)",
+   "modality": "cell or gene therapy",
+   "target": "NR2E3 gene modifier",
+   "mechanism": "NR2E3 gene modifier",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned in US/EU; regional licenses (MENA, Australia, ASEAN) for small payments",
+   "econType": "owned",
+   "econNote": "Wholly owned in US/EU; regional licenses (MENA, Australia, ASEAN) for small payments",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Estimate: patients times gene-therapy price; consensus 2032 about $2.6B is far higher",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 55,
+   "posRationale": "Phase 3 rare disease base 65 less 10: gene-agnostic modifier mechanism not validated",
+   "keyTrial": "",
+   "efficacy": "Phase 3 rare disease base 65 less 10: gene-agnostic modifier mechanism not validated",
+   "safety": "",
+   "evidenceGaps": "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population.",
+   "nextCatalyst": "OCU400 Phase 3 topline",
+   "competition": "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population.",
+   "risks": [
+    "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population."
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results · ir.ocugen.com",
+     "url": "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
+    },
+    {
+     "name": "StockAnalysis OCGN statistics",
+     "url": "https://stockanalysis.com/stocks/ocgn/statistics/"
+    },
+    {
+     "name": "StockAnalysis OCGN news",
+     "url": "https://stockanalysis.com/stocks/ocgn/"
+    }
+   ]
+  },
+  {
+   "id": "ocu410-geographic-atrophy-a-2",
+   "drug": "OCU410",
+   "indication": "Geographic atrophy (ArMaDa3)",
+   "modality": "cell or gene therapy",
+   "target": "Gene modifier",
+   "mechanism": "Gene modifier",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Estimate: large market but Syfovre and Izervay set a price anchor",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 30,
+   "posRationale": "Phase 3 just started in a hard indication; below base rate No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 3 just started in a hard indication; below base rate",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 3 just started in a hard indication; below base rate"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results · ir.ocugen.com",
+     "url": "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
+    },
+    {
+     "name": "StockAnalysis OCGN statistics",
+     "url": "https://stockanalysis.com/stocks/ocgn/statistics/"
+    },
+    {
+     "name": "StockAnalysis OCGN news",
+     "url": "https://stockanalysis.com/stocks/ocgn/"
+    }
+   ]
+  },
+  {
+   "id": "ocu410st-stargardt-disease-3",
+   "drug": "OCU410ST",
+   "indication": "Stargardt disease",
+   "modality": "cell or gene therapy",
+   "target": "Gene modifier",
+   "mechanism": "Gene modifier",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Estimate: small rare-disease population",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 50,
+   "posRationale": "Phase 2/3 rare disease; unvalidated mechanism No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 2/3 rare disease; unvalidated mechanism",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 2/3 rare disease; unvalidated mechanism"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results · ir.ocugen.com",
+     "url": "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
+    },
+    {
+     "name": "StockAnalysis OCGN statistics",
+     "url": "https://stockanalysis.com/stocks/ocgn/statistics/"
+    },
+    {
+     "name": "StockAnalysis OCGN news",
+     "url": "https://stockanalysis.com/stocks/ocgn/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "2027-03 estimate",
+   "certainty": "estimated",
+   "event": "OCU400 Phase 3 topline",
+   "assetId": "ocu400-retinitis-pigmentosa-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 55,
+   "winLooksLike": "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population.",
+   "sourceUrl": "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 16,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $16M per quarter.",
+  "untilYear": 2030,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 113,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "Q3 2026 results · ir.ocugen.com",
+   "url": "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
+  },
+  {
+   "name": "StockAnalysis OCGN statistics",
+   "url": "https://stockanalysis.com/stocks/ocgn/statistics/"
+  },
+  {
+   "name": "StockAnalysis OCGN news",
+   "url": "https://stockanalysis.com/stocks/ocgn/"
+  }
+ ],
+ "_verified": false
+}

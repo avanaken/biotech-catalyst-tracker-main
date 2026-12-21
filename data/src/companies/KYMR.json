@@ -1,0 +1,992 @@
+{
+ "ticker": "KYMR",
+ "name": "Kymera Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Watertown, Massachusetts",
+ "website": "https://www.kymeratx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer or strategic review found. The EDGAR filings read since 1 Jan 2026 (checked 18 Dec 2026) hold a Schedule 13D/A from Baker Bros. Advisors LP (amendment no. 4, filed 30 Nov 2026), which reports 12,859,878 shares (13.0%) after buying 4,156,414 shares in the November 2026 offering, plus pre-funded warrants held under an ownership limit; no proposal to the company is reported in the research file. No legal proceedings (10-Q, 29 Oct 2026). Sanofi holds a worldwide licence to KT-485 (IRAK4) and Gilead an exclusive worldwide licence to KT-200 (CDK2); KT-621 and KT-579 are wholly owned. The chief operating officer retired in 2026 and the chief medical officer retired on 27 Jul 2026, replaced the same day.",
+ "profile": "clinical_stage",
+ "oneLiner": "Kymera makes oral protein degraders for immune diseases: its lead, KT-621, the first drug to remove STAT6 (the switch behind the IL-4 and IL-13 signals that dupilumab blocks), met its primary endpoint at all three doses in a 244-patient Phase 2b in atopic dermatitis on 23 Nov 2026; Phase 3 is guided to start by mid-2027 and an asthma Phase 2b reads out in late 2027.",
+ "whyOnList": "Researched on request on 18 Dec 2026; the tracker had no model of Kymera (no first-pass row). At $155.21 the market value is $17.78B on 114.57M basic shares (including pre-funded warrants), about $14.2B above pro forma cash of about $3.57B after the November 2026 offering. The model values the four modelled drug lines at $488M and the shares at $33.20 (-78.6% against the price), $16.86 after the spending the drug model leaves out. The gap rests on how much a first-in-class pill can sell and for how long: on this model the price needs combined KT-621 peak sales of about $73B at today's odds, or about $26.5B with both KT-621 approvals certain. The next 18 months turn on the Phase 3 start (by mid-2027), the 52-week safety data from the BROADEN2 extension and the BREADTH asthma readout (late 2027).",
+ "therapeuticAreas": [
+  "Immunology",
+  "Dermatology",
+  "Respiratory"
+ ],
+ "market": {
+  "price": 155.21,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 17782.4,
+  "sharesBasicM": 114.57,
+  "sharesDilutedM": 122.3,
+  "sharesNote": "Basic: 85,371,397 common shares at 23 Oct 2026 (10-Q cover) plus 13,383,700 sold in the November 2026 offering (11,638,000 base shares and the 1,745,700-share option, exercised in full on 24 Nov 2026; closed 25 Nov 2026; 8-K of 24 Nov 2026 and Schedule 13D/A) = 98,755,097 common shares; the prospectus supplement gives 98,709,203 on its 30 Sep 2026 base. Plus 15,815,253 pre-funded warrants (exercise price $0.0001, no expiry, none exercised in 2026; the company counts them in its per-share figures) = 114,570,350, or 114.57M. Market value $155.21 x 114.57M = $17,782M. No company-stated count after 25 Nov 2026 was found. Diluted, by the treasury-stock method at $155.21: 8,629,352 options at a weighted average exercise price of $44.30 (30 Sep 2026; all grant prices given are below the share price) bring $382.3M, which buys back 2.463M shares, so 6.166M net; 1,501,129 unvested restricted stock units counted in full; performance stock options 88,000 at $30.17 and 95,000 granted in 2026 (strike not disclosed; I take the $92.75 average 2026 option grant price), 0.109M net; the 359,395 performance units granted in 2025 and 2026 are inside the unit table and are not added again (the 10-Q note gives the 761,739 units granted in the nine months as 688,067 with service conditions plus 73,672 with performance conditions; the first draft counted them twice); less about 0.046M for options exercised between 30 Sep and 23 Oct 2026, which are already in the 23 Oct share count. Diluted = 114.570 + 6.166 + 1.501 + 0.109 - 0.046 = 122.30M. The option table's heading covers options with service and with performance conditions and its total equals the two plan totals in the prospectus supplement, so the 183,000 performance options may be inside it as well; if so the count is 122.19M and the value $33.23. At the mean analyst target of $189.18 the options net to 6.609M and the performance options to 0.12M, so diluted would be about 122.75M. Not counted: 6,342,748 shares available for future grant under the 2020 plan and 2,716,358 under the purchase plan, and about $280M of unused at-the-market capacity (my arithmetic: $500.0M less $219.9M sold).",
+  "cashUSDm": 3572.0,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported: cash and cash equivalents $373.4M, current marketable securities $597.8M and non-current marketable securities $674.7M at 30 Sep 2026, together $1,645.9M (10-Q). Restricted cash of $6.2M (letters of credit) is left out. Pro forma: plus the net proceeds of the November 2026 offering, $1,926.1M (prospectus supplement: 13,383,700 shares at $150.37 less the underwriting discount of $6.390725 a share = $1,927.0M, less about $0.9M of offering expenses; the 8-K of 24 Nov 2026 gives about $1.927 billion) = $3,572.0M. Cash used since 30 Sep 2026 is not deducted, as in the tracker's other records, which take the balance-sheet figure and add a later offering (Spyre, Prime Medicine). For scale: Q3 2026 operating cost was $147.2M including $18.8M of stock compensation, about $113M a quarter in cash after about $15.3M of interest income, and reported operating cash use in Q3 was $77.9M, so about $70M to $110M was used between 1 Oct and 18 Dec 2026; with $100M taken off, the value would be $32.38 a share ($16.04 after costs). The company has given no cash figure after the offering. cashDate is the last balance-sheet date.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings, notes or convertible debt (10-Q, 30 Sep 2026). Total liabilities were $152.7M: operating leases $74.6M (current $12.2M, non-current $62.4M), finance leases $2.0M, accrued expenses $63.3M and payables $11.9M. Leases are left out of debt by the tracker's definition, as in the other records; the main lease (100,624 sq ft in Watertown, to March 2035, about $0.8M a month rising 3% a year) is part of the G&A and research in the spending estimate. Deferred revenue from Gilead was $0 at 30 Sep 2026. No contingent consideration, licence payments owed, royalty financing or in-licence royalties found (10-K, 10-Q).",
+  "quarterlyOpexUSDm": 147.2,
+  "runwayGuidance": "8-K of 24 Nov 2026: existing cash plus the offering proceeds will fund operations through the anticipated date of the first commercial launch, subject to approval (before the offering the guidance was a runway into 2029, repeated in the Q3 release of 29 Oct 2026). No launch year, spending or revenue guidance is given. The company expects no further collaboration revenue in 2026 (Q3 release).",
+  "ltmRevenueUSDm": 102.2,
+  "consensusPriceTargetUSD": 189.18,
+  "analystRatingSummary": "23 analysts (stockanalysis.com, updated 14 Dec 2026; secondary): 15 Strong Buy, 5 Buy, 3 Hold; mean target $189.18, median $194, range $134 to $251. Consensus revenue $99.9M for 2026 and $40.6M for 2027 (collaboration revenue). A Benzinga page, seen only in a search summary, gives a mean of $138.44 as of 11 Dec 2026, probably including targets set before the 23 Nov 2026 results; the stockanalysis figure is used. Visible Alpha consensus after the readout (S&P Global, 2 Dec 2026, seen only in a search summary): KT-621 risk-adjusted sales in atopic dermatitis of $50M in 2029, $1.7B in 2032 and $6.4B in 2040, at a 71.54% probability of success; asthma at 52.58%, risk-adjusted $1.2B by 2035."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Partner payments not valued because no filing gives the amount of a single milestone or a date: up to $955M of further development and commercial milestones from Sanofi on the IRAK4 programme (KT-485), of which I put $400M of approval and sales payments into the KT-485 line, weighted by its approval odds (the split between development and commercial payments is not disclosed, so the development payments due before approval are left out); and up to $665M of milestones plus high single-digit to mid-teen royalties from Gilead on KT-200, the CDK2 molecular glue degrader, which has not yet been given to a person (Gilead plans an IND in 2027). Payments already received ($245M from Sanofi and $85M from Gilead to date) are in the cash. Tax: federal net operating losses of $571.6M, state losses of $607.5M and research credits of $40.0M federal and $18.6M state at 31 Dec 2025, under a full valuation allowance ($330.3M) and possibly limited by Section 382 (10-K); the tracker taxes every drug's profit at 21% and does not value tax losses, so this is unvalued. Not valued for lack of a basis: KT-621 in the other type 2 diseases the company names (eosinophilic esophagitis, chronic spontaneous urticaria, prurigo nodularis, bullous pemphigoid, chronic rhinosinusitis with nasal polyps, COPD), for which no trial is registered or dated (see pipelinePromise); KT-579 in diseases beyond lupus; at least one new development candidate a year from the platform (targets not disclosed); and the 2023-era cancer degraders KT-333 and KT-253, whose Phase 1 trials are complete and which the 2026 releases no longer name. The tracker gives no value to a technology platform as such.",
+ "thesis": {
+  "bull": [
+   "In a randomized, placebo-controlled Phase 2b of 244 patients, all three once-daily doses beat placebo on the primary endpoint at week 16 (EASI -64%, -72% and -61% against -27%, each p<0.0001); at the middle dose 62% reached EASI-75 against 22%, 43% EASI-90 against 10% and 38% clear or almost clear skin against 11%, with itch responses of 52% against 13%.",
+   "Across trials (not head to head) those figures are at or above dupilumab's week-16 monotherapy results in SOLO 1 and 2 (EASI-75 51% and 44%, IGA 0/1 38% and 36%) and lebrikizumab's, from a pill taken once a day, and the effect on skin and itch was significant from week 1.",
+   "Safety to week 16 was close to placebo apart from conjunctivitis: adverse events 51.9% against 50.8%, two discontinuations for adverse events among 185 treated, serious events in 2 of 185 treated (1.1%) against 2 of 59 on placebo (3.4%), all judged unrelated, and no conjunctivitis led to stopping. Six- to nine-month toxicology in rats and monkeys found no adverse effects.",
+   "STAT6 sits downstream of the receptor dupilumab blocks, a pathway proven in nine diseases on Dupixent's label; Dupixent sold $17.8B in 2025 and $6.5B in Q3 2026 alone, and the company speaks of ten or more potential Phase 3 trials across skin, gut and lung diseases. No other STAT6 drug has patient efficacy data, and Sanofi has just handed back the Nurix STAT6 degrader.",
+   "KT-621 is wholly owned, the company has no debt and about $3.57B of pro forma cash after the November offering, which it says funds operations to the first launch; the Sanofi and Gilead deals carry up to $1.62B of milestones, with royalties on top, at no development cost to Kymera unless it takes up its option to share US costs and profits on KT-485."
+  ],
+  "bear": [
+   "The doses did not line up: the middle dose did best (-72%) and the highest did worst (-61%), the doses in milligrams are not disclosed, and with 61 to 63 patients an arm the middle dose's lead over the others may be chance; the placebo EASI-75 rate (22%) was higher than in dupilumab's or upadacitinib's trials.",
+   "Conjunctivitis of any kind occurred in 11.1% to 19.7% of treated patients (none on placebo for the terms conjunctivitis and allergic conjunctivitis, and the placebo rate for all terms was not reported), more often than on dupilumab (10% against 2% in its label), and there are only 16 weeks of controlled data for a first-in-class drug that removes a transcription factor for life: no long-term safety yet.",
+   "On this model a pill launched about mid-2031 has about eight and a half years before the 2040 date used here (the one granted family patent found ends in April 2040; no composition patent for KT-621 itself was found), against dupilumab biosimilars from about 2031, half-yearly antibodies such as zumilokibart (AbbVie paid $10.9B for it), OX40 antibodies, generic-bound JAK inhibitors and at least eight other STAT6 drugs in development.",
+   "Nothing is yet agreed with the FDA: the Phase 3 design, size, dose and comparator have not been disclosed, and the start by mid-2027 is subject to alignment with regulators.",
+   "The share price rose from $77.81 at the end of 2025 to $155.21, and at that price the market pays about $14.2B above cash; on this model that needs about $73B of combined peak sales for KT-621 at today's odds, or about $26.5B with both its approvals certain."
+  ],
+  "keyDebate": "Is KT-621 a safe pill with injectable-like efficacy that will sell across most of the diseases dupilumab treats for twenty years, or a strong Phase 2 drug in a crowded atopic dermatitis market that faces cheaper dupilumab from about 2031 and an exclusivity date this record takes as 2040? The model takes $3.5B in atopic dermatitis and $1.0B in asthma at 38% and 28%, and values the shares at $33.20; the price needs about $73B of combined KT-621 peak sales at those odds."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "Mid-January 2027 (estimated: the 2026 objectives were issued on 13 Jan 2026)",
+   "certainty": "estimated",
+   "event": "2027 objectives and preliminary cash, probably at the J.P. Morgan healthcare conference: the first chance for the Phase 3 design, the number of trials and the other type 2 diseases to be started in 2027",
+   "assetId": "kt-621-atopic-dermatitis",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "A Phase 3 programme in atopic dermatitis sized and dated (two monotherapy trials plus a trial with topical steroids, first patient by mid-2027), the dose chosen, and Phase 2 or 3 starts in at least two further type 2 diseases, with the cash statement unchanged.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526011104/d78447dex991.htm"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (guided: by early 2027)",
+   "certainty": "guided",
+   "event": "KT-579 LUMORA Phase 1b in systemic lupus erythematosus starts (randomized, double-blind, placebo-controlled, about 30 adults, 16 weeks, biomarker study; no registry entry yet)",
+   "assetId": "kt-579-systemic-lupus",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "First patient dosed on time and the trial registered with its endpoints named (interferon and B-cell markers, disease activity).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436965/kymr-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "Late Feb 2027 (estimated: the 2025 results came on 26 Feb 2026)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results: year-end cash after the offering, 2027 spending and the Phase 3 plan",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Year-end cash of about $3.4B to $3.5B, no change to the statement that cash funds operations to the first launch, and a spending outlook that fits the planned Phase 3 trials.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526073386/kymr-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By mid-2027 (guided, subject to alignment with regulators)",
+   "certainty": "guided",
+   "event": "First Phase 3 trial of KT-621 in atopic dermatitis starts (design, size, dose and comparator not yet disclosed; no end-of-Phase 2 meeting announced)",
+   "assetId": "kt-621-atopic-dermatitis",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "First patient dosed by mid-2027 in a design agreed with the FDA, with a safety database planned that matches what dupilumab and the JAK inhibitors filed with, and the trials registered on ClinicalTrials.gov. The model's mid-2031 launch assumes this date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470926/d188151dex991.htm"
+  },
+  {
+   "date": "2027-03-26",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "2027 (my estimate; no meeting named by the company)",
+   "certainty": "estimated",
+   "event": "Full BROADEN2 week-16 data at a medical meeting: doses in milligrams, STAT6 and biomarker figures, confidence intervals, infections and conjunctivitis by severity",
+   "assetId": "kt-621-atopic-dermatitis",
+   "type": "Medical meeting",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "The doses disclosed and close enough to show a plateau of effect rather than a fall at the top dose; STAT6 degraded by 90% or more in blood and skin at every dose; no herpes or serious infection signal; conjunctivitis mostly mild and not rising with dose.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470995/d159818dex991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided by the company: IND filing in 2027)",
+   "certainty": "guided",
+   "event": "Gilead files an IND for KT-200, the CDK2 molecular glue degrader licensed from Kymera (breast cancer and other solid tumours); not modelled",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "IND filed and a first-in-human trial registered, which would make the first development milestones of the $665M possible.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436965/kymr-ex99_1.htm"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Late 2027 (guided; registry primary completion December 2027)",
+   "certainty": "guided",
+   "event": "BREADTH Phase 2b topline: KT-621 in uncontrolled moderate to severe eosinophilic asthma (about 264 adults, three doses and placebo, change in pre-bronchodilator FEV1 at week 12); it will inform or confirm the Phase 3 dose for asthma, nasal polyps and COPD",
+   "assetId": "kt-621-eosinophilic-asthma",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "A significant FEV1 gain over placebo of about 100 mL or more at week 12 at one or more doses, with falls in exhaled nitric oxide like those in the atopic dermatitis study, no new safety signal, and an asthma Phase 3 programme dated for 2028.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07323654"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "First half of 2028 (my estimate from the registry: BROADEN2 completion June 2028)",
+   "certainty": "estimated",
+   "event": "52-week data from the BROADEN2 open-label extension (230 patients entered): the first year-long safety and durability data for a STAT6 degrader",
+   "assetId": "kt-621-atopic-dermatitis",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Responses held or improved to week 52, no new safety signal (infections, liver, blood counts), conjunctivitis not rising with time, and few patients stopping for adverse events.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07217015"
+  },
+  {
+   "date": "2028-04-17",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "April 2028 (registry primary completion; no data timing guided)",
+   "certainty": "estimated",
+   "event": "Sanofi completes the Phase 1 of KT-485 (SAR447971), including dosing in patients with hidradenitis suppurativa; Sanofi decides on Phase 2",
+   "assetId": "kt-485-sanofi-irak4",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Sanofi starts a Phase 2 in hidradenitis suppurativa or another inflammatory disease, which may bring a development milestone to Kymera (no milestone schedule is disclosed).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07629336"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "Early 2028 (my estimate; not guided)",
+   "certainty": "estimated",
+   "event": "LUMORA Phase 1b data for KT-579 in lupus (16 weeks of treatment from a start in early 2027)",
+   "assetId": "kt-579-systemic-lupus",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Deep IRF5 degradation in patients with falls in interferon-driven gene expression and B-cell markers against placebo, clean safety, and a Phase 2b planned.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436965/kymr-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "kt-621-atopic-dermatitis",
+   "drug": "KT-621",
+   "brand": "none yet",
+   "codes": "KT-621",
+   "indication": "Moderate to severe atopic dermatitis in adults and adolescents (12 years and over)",
+   "modality": "small molecule (oral heterobifunctional degrader)",
+   "target": "STAT6",
+   "mechanism": "A pill taken once a day that tags STAT6, the transcription factor that carries the IL-4 and IL-13 (type 2) signals into the cell, for destruction by the cell's own protein disposal system. Removing STAT6 aims to block the same pathway as dupilumab, which blocks the IL-4 receptor alpha chain on the cell surface. In healthy volunteers more than 90% of STAT6 in blood was removed from the lowest dose and 95% or more in skin from 50 mg.",
+   "stage": "Phase 2",
+   "stageDetail": "BROADEN2 (NCT07217015), a randomized, placebo-controlled Phase 2b in 244 adults and adolescents, reported its 16-week results on 23 Nov 2026 (primary endpoint met at all three doses); its 52-week open-label extension is running (230 patients entered; registry completion June 2028). The company plans the first Phase 3 in atopic dermatitis by mid-2027, subject to alignment with regulators; design, size, dose and comparator are not disclosed and no end-of-Phase 2 meeting has been announced. Under the tracker's rules the stage stays Phase 2 until a Phase 3 trial doses its first patient. Also running: a formulation bioavailability study (NCT07823205, primary completion April 2027) and a mass-balance study (NCT07990203, January 2027).",
+   "designations": "FDA Fast Track for moderate to severe atopic dermatitis (announced 11 Dec 2025; 2026 objectives release). No breakthrough therapy, orphan or PRIME designation, advisory committee or clinical hold found.",
+   "rights": "Wholly owned worldwide; no licence in or out. The STAT degrader patent family is Kymera's own, except two method-of-treatment applications co-owned with academic collaborators (terms not disclosed). No in-licence royalties or milestones. Made by contract manufacturers on purchase orders, with no long-term supply agreement; the KT-621 manufacturer is not named (10-K).",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "My estimate. Kymera has no sales force and no partner for KT-621; I assume it sells in the United States itself and licenses the rest of the world. US sales (about 77% of the total, $2.7B of $3.5B) at a 55% operating margin, the tracker's figure for a large immunology launch with a full field force (Abivax 55% in the US for a pill sold to gastroenterologists): a pill costs little to make, but atopic dermatitis is treated by dermatologists, allergists and primary care and the launch faces Sanofi, Regeneron, Lilly, AbbVie and Pfizer. Rest of the world (about 23%) licensed at an assumed 20% royalty on end-market sales. 0.77 x 55 + 0.23 x 20 = 42.4 + 4.6 = 47. Nothing owed to others is disclosed (the co-owned method applications could carry a small payment; not counted). Comparable lines in the tracker: Abivax 47, MoonLake 42, Oruka 38, Nektar 35 (the last three are injected antibodies with royalties owed). The engine applies 40%, 60% and 80% of the margin in the first three years on the market.",
+   "peakSalesUSDm": 3500,
+   "peakSalesBasis": "My estimate, built from patients, not consensus. US patients: the AD in America survey (J Invest Dermatol 2019) gives 7.3% adult prevalence and about 6.6M US adults with moderate to severe disease (another peer-reviewed survey gives 4.9% prevalence, so the count is uncertain). Patients on an advanced systemic drug today: no count was found, so I work back from sales. Dupixent sold $13.19B in the US in 2025 and $13.18B in the first nine months of 2026 ($5.06B in the third quarter alone), a rate of $17.6B to $20.3B a year. At an assumed net price of about $38,000 a year (its list price is $54,509 a year at the maintenance dose; the gross-to-net discount is not disclosed and I assume 30%) the 2025 sales are about 350,000 US patient-years across all its uses and the 2026 rate about 460,000 to 530,000. I assume about 55% are atopic dermatitis (no source; the share is probably falling as the newer uses grow): about 190,000 on 2025 sales and 255,000 to 295,000 at the 2026 rate. Ebglyss ($202M worldwide in Q3 2026), Nemluvio ($735M in nine months 2026, also prurigo nodularis), Adbry, Rinvoq and Cibinqo add about 100,000 (my estimate). So about 300,000 patient-years on 2025 sales, the base the peak was first built on, and about 355,000 to 395,000 today. If, as the company says, only about 15% of biologic-eligible patients get a biologic, the eligible pool is about 2.0M on the 2025 base (about 30% of the 6.6M) and about 2.4M to 2.6M on today's. The peak rests on about 500,000 patient-years on an advanced drug in the peak year, about 2038: 25% of the pool on the 2025 base, and about 20% of it, or about a third more patients than today, on the 2026 base (the class is growing fast: Dupixent's sales rose 35% in Q3 2026, and pills, long-acting antibodies and cheaper dupilumab will widen use). KT-621's share: 18%, about 90,000 patient-years. Rebuilt on the 2026 base with the same steps (25% of the larger pool) the peak would be $4.1B to $4.6B, and both the commercial checker and the reviewer reach about $4.4B ($34.97 a share). $3.5B is kept as the cautious figure, because the atopic dermatitis share of Dupixent's sales, the net price, the growth of the treated pool and KT-621's share are all assumptions and no source supports a higher figure itself. A pill with week-16 results near dupilumab's and without the JAK inhibitors' boxed warning should win many new starts and some switches, but by 2038 it will compete with biosimilar dupilumab (the US composition patent ends 28 Mar 2031, formulation patents run to 2031 and 2032 and method patents to 2043, so biosimilars could arrive about 2032 or later: my inference), lebrikizumab, nemolizumab, AbbVie's zumilokibart (Phase 2 EASI-75 65.9% against 23.4%, dosed every 3 to 6 months, launch possibly 2029), amlitelimab and rocatinlimab (lower efficacy, dosed every 4 to 12 weeks), the oral JAK inhibitors (Rinvoq sold $2.7B in Q3 2026 in all uses, with higher EASI-75 than KT-621 at 30 mg) and at least eight other STAT6 drugs a few years behind (Sanofi's Recludix inhibitor, J&J's KP-723, Gilead and LEO, Nurix's NX-3911 and four Chinese programmes). Net price: about $30,000 a year, about 55% of Dupixent's 2026 list price and about 21% below my estimate of its net price today, because biosimilar dupilumab and payer step edits will push the class's net prices down by the 2030s; Rinvoq's list price is about $85,000 a year ($7,090.41 per 30 days in January 2026, secondary source), so a price at the JAK inhibitors' level is not assumed. US: 90,000 x $30,000 = $2.7B. Rest of the world: Dupixent's sales outside the US were 35% of its US sales in 2025 ($4.62B against $13.19B); I take 30% (later launches through a licensee, lower prices in Europe and Japan; no European or Japanese prices were found) = about $0.8B. Total about $3.5B. Cross-checks: about 10% of the $34.1B G7 atopic dermatitis market Nektar projects for 2032 (this tracker's Nektar record); about a fifth of Dupixent's 2025 sales in all its uses. Published figures: Visible Alpha consensus (S&P Global, 2 Dec 2026, seen only in a search summary) has risk-adjusted sales of $1.7B in 2032 and $6.4B in 2040 at 71.54%, which is about $8.9B before the probability weighting in 2040; Truist put risk-adjusted peak sales of all KT-621 uses at about $1.9B in September 2025 (search summary). I am well below the 2040 consensus because I assume a lower share against a crowded field that includes cheaper dupilumab, a net price near $30,000 and no sales after the cautious 2040 exclusivity date; the other type 2 diseases, which may explain much of the consensus, are not in this line. Range: $1.75B (half the share of patients on advanced treatment) to $7.0B (twice that share). A patient with both atopic dermatitis and asthma counts once, in this line.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 7,
+   "loeYear": 2040.0,
+   "loeBasis": "The 10-K says the STAT degrader family covering KT-621 is expected to expire from 2040 to 2044 before any term adjustment or extension; no composition patent for KT-621 itself, with its number and date, was found. On Google Patents (read 18 Dec 2026; a database, not a legal record) the only granted US patent of the company's that names STAT6 is US 11,746,120 (STAT degraders, priority April 2019, granted September 2023), shown as expiring on 7 Apr 2040; its claims were not read, so whether it covers KT-621 is not confirmed. The filings specific to STAT6 degraders are still applications: WO 2024/064080 (filed 18 Sep 2023, so to September 2043 if granted; its US counterpart is pending) and two later ones seen in the search list and not opened (filed August 2024 and April 2025). 2040.0 is used: the date of what is granted, with no ungranted patent and no term extension counted. That is a floor and not a forecast. The tracker's records do not follow one rule on extensions (some count one, among them Relay; Nurix, Bicycle, Tango, IDEAYA and MapLight count none), and here the patent an extension would attach to is not identified. If the later applications are granted, or an extension of up to five years (capped at 14 years after approval) is given, exclusivity could run to about 2043 to 2045: the value per share is $35.77 at 2043.0, the commercial checker's figure, $36.25 at 2043.7 and $37.00 at 2044.9. As a new chemical entity KT-621 would have five years of US data exclusivity from approval (to about mid-2036), which ends before the patent; if no granted patent covered it, that alone would give $28.99. Medicare can negotiate a pill's price once it has been approved for seven years, with the price in force about two years later: about January 2041 for an approval in mid-2031, after the 2040 date, so no charge is made (my reading of the law, not re-opened). With exclusivity two years shorter (2038 for both KT-621 lines) the value is $30.92 a share. Timeline to launch (my estimate; nothing is agreed with the FDA, and no Phase 3 trial of KT-621 was on ClinicalTrials.gov on 18 Dec 2026): first Phase 3 patient by mid-2027 (guided); two 16-week monotherapy trials and a 52-week trial with topical steroids, about 650 patients each, enrolled in 12 to 18 months (BROADEN2 enrolled 244 patients in about seven months), so week-16 results about the first half of 2029; 52-week maintenance and long-term safety data, which dupilumab's and the JAK inhibitors' filings carried (dupilumab's CHRONOS ran 52 weeks), about the end of 2029 to early 2030; NDA about mid-2030; standard 12-month review of a new molecular entity (Fast Track allows a rolling submission but not a shorter clock); approval about mid-2031; launch 2031.5. The first draft's 2031.0 needed every step on time; the second check added half a year.",
+   "remainingDevCostUSDm": 500,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 44,
+   "posApprovalPct": 38,
+   "posBaseRatePct": 25,
+   "posRationale": "The tracker's daily rules give about 25% from Phase 2, and after a positive Phase 2 raise the odds about halfway toward the Phase 3 rate of about 60%: 25 + (60 - 25) / 2 = 42.5, within the 25-point limit. That is the rule's halfway mark, a guide and not a ceiling; from the base of 15 that the tracker's other immunology Phase 2 lines carry (Oruka, Spyre), halfway to the Phase 3 rate of 58 is 36.5, so both bases land near 38. Up, counted in the halfway mark: a randomized, triple-masked, placebo-controlled Phase 2b of 244 patients met its primary endpoint at all three doses (p<0.0001) and its key secondary endpoints at the middle dose (EASI-75, EASI-90, vIGA 0/1, itch); the effect is the size of dupilumab's in SOLO 1 and 2 across trials; the pathway is validated by an approved drug; earlier open-label and healthy-volunteer studies agree; Fast Track. Down, about 4.5 points from 42.5: the dose response is not ordered (the middle dose -72%, the low -64%, the high -61%), which may be a plateau but could hide an effect that falls at higher exposure; conjunctivitis of any kind in 11.1% to 19.7% of treated patients (none on placebo for the terms conjunctivitis and allergic conjunctivitis, and the placebo rate for all terms was not reported); only 16 weeks of controlled data; no long-term safety for the first STAT6 degrader, a drug that removes a transcription factor for life; the doses in milligrams and the biomarker figures are not disclosed; and the Phase 3 design is not agreed. Result 38%. Peers at the same stage with a positive controlled Phase 2: Oruka's ORKA-001 in psoriasis at 52 (a validated antibody class, two controlled Phase 2 trials, from a lower base of 15), Spyre's ulcerative colitis line at 35 (uncontrolled data); KT-621 sits between them, held below Oruka because it has one controlled trial where Oruka has two and the mechanism is new. Nektar's rezpegaldesleukin, already in Phase 3 in atopic dermatitis, is at 55. Others assume more: the Visible Alpha consensus uses 71.54% (S&P Global, 2 Dec 2026, search summary); that is what others assume, not support for this figure. The next decisive event is the Phase 3 topline (both pivotal monotherapy trials meeting their endpoints with no new safety signal), about the first half of 2029, which I put at 44%; approval after it at about 86% (38 / 44), the low end of the tracker's 85% to 92% after a positive pivotal readout, because the long-term safety of a new mechanism will still be under review.",
+   "keyTrial": "BROADEN2 (NCT07217015): randomized 1:1:1:1, triple-masked, placebo-controlled Phase 2b in 244 adults and adolescents aged 12 to 75 with moderate to severe atopic dermatitis (placebo 59, low 61, middle 61, high 63; doses in milligrams not disclosed), once daily for 16 weeks, then a 52-week open-label extension; primary endpoint the percent change in EASI at week 16; baseline EASI about 28, 38% with the most severe vIGA score, 33% with an earlier biologic. Earlier: BroADen Phase 1b (NCT06945458), open-label, 22 patients, 100 or 200 mg for 28 days; healthy-volunteer Phase 1 (NCT06673667), 118 people, single doses of 6.25 to 800 mg and 14 days of 1.5 to 200 mg.",
+   "efficacy": "BROADEN2, week 16 (placebo, low, middle, high): EASI change -27%, -64%, -72%, -61% (all p<0.0001; placebo-adjusted 45 points at the middle dose); EASI-75 22%, 43% (p=0.0150), 62% (p<0.0001), 53% (p=0.0002); EASI-90 10%, 30%, 43%, 32%; vIGA 0/1 with a 2-point gain 11%, 31%, 38% (p=0.0008), 30%; itch score change -21%, -42%, -58%, -43%; itch response of 4 points or more 13%, 41%, 52%, 36%. Effects on EASI and itch were significant from week 1; EASI-75 and vIGA 0/1 by week 2. 96% of patients completed week 16. No confidence intervals or numbers at other time points were given. Phase 1b (open label, day 29): EASI -63%, STAT6 removed by a median 98% in blood and 94% in skin, TARC -48% to -55%, exhaled nitric oxide -25% to -33%.",
+   "safety": "BROADEN2 to week 16 (placebo, low, middle, high, all KT-621): any adverse event 50.8%, 50.8%, 60.7%, 44.4%, 51.9%; severe 6.8%, 1.6%, 0%, 1.6%, 1.1%; serious 3.4%, 1.6%, 0%, 1.6%, 1.1%; stopped for an adverse event 0, 0, 1, 1 (2 of 185 treated); conjunctivitis of any kind 19.7%, 13.1% and 11.1% on the three doses (none on placebo for the terms conjunctivitis and allergic conjunctivitis, and the placebo rate for all terms was not reported), all mild or moderate and none leading to stopping (dupilumab's label: 10% against 2%); nasopharyngitis 8.5%, 13.1%, 6.6%, 3.2%. Four serious events (two atopic dermatitis flares, a hand fracture, a schizoaffective disorder in a patient with a history), two of them on placebo, all judged unrelated; no deaths reported. Herpes and other infection totals were not reported. Six- to nine-month toxicology studies in rats and monkeys showed no adverse findings (Q1 2026 release).",
+   "evidenceGaps": "Not disclosed: the doses in milligrams; STAT6 degradation, TARC and IgE in BROADEN2; confidence intervals; results at time points other than week 16; infections and herpes; the Phase 3 design, size, dose and comparator; any end-of-Phase 2 meeting; KT-621's own composition patent. No data beyond 16 weeks under control and none beyond 28 days in more than 22 patients until the extension reports. No head-to-head trial against dupilumab or a JAK inhibitor. Registry dates for BROADEN2 were last verified in January 2026 and were not updated after the early readout.",
+   "nextCatalyst": "Phase 3 start by mid-2027 (guided, subject to regulators); full BROADEN2 data at a medical meeting and the 52-week extension data (not guided; estimated 2027 and first half of 2028).",
+   "competition": "Approved in the US: dupilumab (Dupixent; $17.8B in 2025 in all uses; SOLO 1 and 2 EASI-75 51% and 44% against 15% and 12%), lebrikizumab (Ebglyss; ADvocate EASI-75 58.8% and 52.1%), tralokinumab (Adbry), nemolizumab (Nemluvio; with topical steroids), upadacitinib (Rinvoq; Measure Up EASI-75 70% to 80% against 16%; a boxed warning as a JAK inhibitor, text not opened) and abrocitinib (Cibinqo). Late stage: amlitelimab (Sanofi; COAST-1 EASI-75 46% to 50% against 28% at week 24), rocatinlimab (Kyowa Kirin, after Amgen left in January 2026; a US filing planned for the first half of 2026, status not found) and zumilokibart (AbbVie, bought with Apogee for about $10.9B; Phase 3 from the second half of 2026). Sanofi and Regeneron added next-generation long-acting antibodies to their collaboration in October 2026. Other STAT6 drugs, none with patient efficacy data: Recludix's inhibitor REX-8756 with Sanofi (Phase 1 since January 2026), Kaken's KP-723 with J&J (early clinical), Gilead and LEO (preclinical), Nurix's NX-3911 (handed back by Sanofi in December 2026), and QuantX, Innatus, Haisco and Gan & Lee (Phase 1, registry).",
+   "categoryName": "Atopic dermatitis",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Dupixent (dupilumab), Ebglyss (lebrikizumab), Adbry (tralokinumab), Nemluvio (nemolizumab), Rinvoq (upadacitinib), Cibinqo (abrocitinib), amlitelimab (Sanofi), rocatinlimab (Kyowa Kirin), zumilokibart (AbbVie), REX-8756 (Recludix and Sanofi), KP-723 (Kaken and J&J), NX-3911 (Nurix).",
+   "risks": [
+    "Phase 3 or the long-term extension shows a safety problem from removing STAT6 for a long time (infections, eye disease, an off-target effect of the degrader)",
+    "The Phase 3 effect is smaller than in a 244-patient Phase 2b with a high placebo rate, or the dose chosen is not the best one",
+    "The FDA asks for a larger or longer safety database than assumed, delaying the launch beyond 2031",
+    "Biosimilar dupilumab, half-yearly antibodies and JAK inhibitors hold down the share and price a pill can win",
+    "Exclusivity ends about 2040 on the cautious reading of the patent family, and other STAT6 pills follow a few years behind"
+   ],
+   "sources": [
+    {
+     "name": "Kymera release: BROADEN2 Phase 2b results (8-K exhibit)",
+     "date": "2026.11.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470926/d188151dex991.htm"
+    },
+    {
+     "name": "Kymera BROADEN2 investor slides (8-K exhibit; doses, safety table, Phase 3 plan)",
+     "date": "2026.11.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470995/d159818dex991.htm"
+    },
+    {
+     "name": "Kymera release: BroADen Phase 1b results",
+     "date": "2025.12.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525310572/d69739dex991.htm"
+    },
+    {
+     "name": "Kymera release: KT-621 Phase 1 healthy-volunteer results",
+     "date": "2025.06.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525132760/d57872dex991.htm"
+    },
+    {
+     "name": "Kymera 10-K for 2025 (patents, rights, manufacturing)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526073395/kymr-20251231.htm"
+    },
+    {
+     "name": "Kymera release: 2026 objectives (Fast Track in atopic dermatitis)",
+     "date": "2026.01.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526011104/d78447dex991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07217015 (BROADEN2)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07217015"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06945458 (BroADen Phase 1b)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06945458"
+    },
+    {
+     "name": "Regeneron Q4 and full-year 2025 results (Finviz copy; Dupixent sales)",
+     "date": "2026.01.30",
+     "url": "https://finviz.com/news/293129/regeneron-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results"
+    },
+    {
+     "name": "Regeneron Q3 2026 results (BioSpace copy; Dupixent sales)",
+     "date": "2026.10.30",
+     "url": "https://biospace.com/press-releases/regeneron-reports-third-quarter-2026-financial-and-operating-results"
+    },
+    {
+     "name": "Regeneron 10-K for 2025 (Dupixent patents and competitors)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm"
+    },
+    {
+     "name": "Dupixent cost page (list price as of 2 Jan 2026)",
+     "date": "2026.11.01",
+     "url": "https://www.dupixent.com/FR-FAQitems/getting-dupixent-and-costs/What-is-the-cost-of-DUPIXENT"
+    },
+    {
+     "name": "Dupixent US label (DailyMed; conjunctivitis rates, indications)",
+     "date": "2026.04.01",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780"
+    },
+    {
+     "name": "SOLO 1 and SOLO 2, N Engl J Med",
+     "date": "2016.12.15",
+     "url": "https://doi.org/10.1056/NEJMoa1610020"
+    },
+    {
+     "name": "ADvocate1 and ADvocate2, N Engl J Med",
+     "date": "2023.03.23",
+     "url": "https://doi.org/10.1056/NEJMoa2206714"
+    },
+    {
+     "name": "Measure Up 1 and 2, Lancet",
+     "date": "2021.06.05",
+     "url": "https://doi.org/10.1016/S0140-6736(21)00588-2"
+    },
+    {
+     "name": "Atopic Dermatitis in America Study, J Invest Dermatol",
+     "date": "2019.03.01",
+     "url": "https://doi.org/10.1016/j.jid.2018.08.028"
+    },
+    {
+     "name": "Adult atopic dermatitis prevalence, Allergy",
+     "date": "2018.06.01",
+     "url": "https://doi.org/10.1111/all.13401"
+    },
+    {
+     "name": "Dermatology Times: 85% of biologic-eligible patients left behind (company claim of 15% on a biologic)",
+     "date": "2026.04.01",
+     "url": "https://www.dermatologytimes.com/view/85-of-biologic-eligible-ad-patients-left-behind-can-kt-621-reach-them-"
+    },
+    {
+     "name": "Dermatology Times: zumilokibart Phase 2 and the AbbVie acquisition of Apogee (undated 2026 article; date approximate)",
+     "date": "2026.07.01",
+     "url": "https://www.dermatologytimes.com/view/the-multibillion-dollar-molecule-how-zumilokibart-s-phase-2-success-sparked-abbvie-s-acquisition"
+    },
+    {
+     "name": "Dermatology Times: amlitelimab Phase 3 COAST data",
+     "date": "2026.12.03",
+     "url": "https://www.dermatologytimes.com/view/amlitelimab-improves-skin-clearance-new-phase-3-atopic-dermatitis-data"
+    },
+    {
+     "name": "Pharmaphorum: Kymera trial elevates STAT6 hopes (other STAT6 programmes)",
+     "date": "2026.11.23",
+     "url": "https://pharmaphorum.com/news/kymera-trial-elevates-stat6-hopes-atopic-dermatitis"
+    },
+    {
+     "name": "Nurix release: rights to the STAT6 programme regained from Sanofi (Finviz copy)",
+     "date": "2026.12.08",
+     "url": "https://finviz.com/news/431402/nurix-therapeutics-to-regain-global-rights-to-stat6-program-and-stat6-target-from-sanofi"
+    },
+    {
+     "name": "Medfinder: Rinvoq wholesale acquisition cost as of 6 Jan 2026 (secondary source)",
+     "date": "2026.01.07",
+     "url": "https://www.medfinder.com/blog/how-to-save-money-on-rinvoq-xr-2026-coupons-discounts-patient-assistance"
+    },
+    {
+     "name": "S&P Global Market Intelligence: analyst forecasts after the KT-621 results (seen only in a search summary; the site refused the fetch)",
+     "date": "2026.12.02",
+     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/kymera-s-positive-phase-2-results-for-kt-621-drive-bullish-analyst-forecasts"
+    }
+   ]
+  },
+  {
+   "id": "kt-621-eosinophilic-asthma",
+   "drug": "KT-621",
+   "brand": "none yet",
+   "codes": "KT-621",
+   "indication": "Uncontrolled moderate to severe eosinophilic asthma in adults on medium or high dose inhaled steroids and a long-acting bronchodilator",
+   "modality": "small molecule (oral heterobifunctional degrader)",
+   "target": "STAT6",
+   "mechanism": "The same pill: removing STAT6 blocks IL-4 and IL-13 signalling in the airway, the pathway through which dupilumab works in eosinophilic asthma, and should lower exhaled nitric oxide, mucus and airway inflammation.",
+   "stage": "Phase 2",
+   "stageDetail": "BREADTH (NCT07323654), a randomized, placebo-controlled Phase 2b of about 264 adults with three doses, started dosing on 28 Jan 2026 at 81 sites; topline is guided for late 2027 (registry primary completion December 2027). An open-label extension (NCT07677059, 264 patients) started on 25 Jun 2026. The readout will inform or confirm the Phase 3 dose for asthma, nasal polyps and COPD. No result in asthma yet beyond four patients in the open-label atopic dermatitis study.",
+   "designations": "FDA Fast Track for moderate to severe eosinophilic asthma (April 2026; Q1 2026 release, Healio).",
+   "rights": "Wholly owned worldwide, as for atopic dermatitis.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "Built as the atopic dermatitis line (US sold by Kymera at about 55%, the rest of the world licensed at about 20%, about 77% of sales in the US) = 47, less 2 points because asthma is treated by pulmonologists and allergists as well as primary care, so the field force for dermatology covers only part of it = 45. My estimate.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate; the market file holds few asthma figures (the rivals' trial results, prices and sales and the number of type 2 asthma patients on biologics were not found). US: 22.3M adults with current asthma (CDC, 2024 data). I assume about 5% have moderate to severe type 2 asthma uncontrolled on inhaled steroids and a long-acting bronchodilator, the population BREADTH enrols, about 1.1M; about 20% of them on an advanced drug by the peak year, about 2038 (this tracker's Generate Biomedicines record cites 15% to 25% of eligible severe asthma patients on a biologic today), about 220,000 patient-years; KT-621 15% of them, a pill competing with Dupixent, Tezspire, Fasenra, Nucala, Xolair and its biosimilar and the long-acting depemokimab, about 33,000 patient-years, at about $25,000 net (below the atopic dermatitis price, as asthma biologics face more payer competition) = about $0.83B; rest of the world at 30% of the US = about $0.25B; less about 10% for patients who also have atopic dermatitis and are counted in that line = about $1.0B. Cross-checks: about 8% of the $13B severe asthma biologics market projected for 2034 in Generate's prospectus (via this tracker's Generate record). The Visible Alpha consensus (S&P Global, search summary) has risk-adjusted asthma sales of $1.2B by 2035 at 52.58%, about $2.3B before weighting; I am lower because nothing in asthma has been shown yet and the class is crowded.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.75,
+   "yearsToPeak": 6,
+   "loeYear": 2040.0,
+   "loeBasis": "The same molecule and patent family as the atopic dermatitis line: 2040.0 on the same reasoning (the one granted family patent found ends in April 2040; no ungranted patent or extension is counted). Timeline (my estimate): BREADTH topline late 2027 (guided); two 52-week exacerbation Phase 3 trials, as dupilumab ran, start about mid-2028, enrol about 18 months and read out about early 2031; a supplemental filing in the second half of 2031, after the first approval in atopic dermatitis (about mid-2031), and a 10-month review give approval about mid-2032 and launch 2032.75, with a quarter of slack. Exclusivity two years shorter: see the atopic dermatitis line.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 28,
+   "posBaseRatePct": 25,
+   "posRationale": "A Phase 2 drug with no result of its own in this disease: base about 25% under the tracker's rules. Up 5 points: the same pathway is proven in eosinophilic asthma by dupilumab; KT-621 has shown that it removes STAT6 in people and lowers exhaled nitric oxide (by 25% to 33% in the atopic dermatitis study and by a median 56% in four patients with asthma), and a controlled Phase 2b in atopic dermatitis worked. Down 2 points: a 12-week FEV1 endpoint in about 66 patients an arm is noisy, and the line shares the drug's long-term safety risk with the atopic dermatitis line, so a safety failure there would end both. Result 28%. Peers: Celldex's CDX-622 in severe asthma is at 6% from Phase 1, Generate's GB-0895 at 50% in Phase 3. The next decisive event is the BREADTH topline (late 2027): I put a positive result at 65%, after which the rules would raise approval to about 42.5% (28 / 65 = 43). Others assume more: the Visible Alpha consensus uses 52.58% (search summary).",
+   "keyTrial": "BREADTH (NCT07323654): randomized, triple-masked, placebo-controlled Phase 2b, about 264 adults aged 18 to 75 with asthma uncontrolled on medium or high dose inhaled steroids and a long-acting bronchodilator, FEV1 40% to 80% of predicted, ACQ-5 of 1.5 or more, exhaled nitric oxide of 25 ppb or more, blood eosinophils of 300 per microlitre or more and an exacerbation in the past year; three doses and placebo for 12 weeks; primary endpoint the change in pre-bronchodilator FEV1 at week 12.",
+   "efficacy": "No controlled data in asthma. In the BroADen atopic dermatitis study, four patients with asthma had a median fall in exhaled nitric oxide of 56% at day 29 and a mean ACQ-5 change of -1.2 (open label).",
+   "safety": "As for the atopic dermatitis line (BROADEN2 safety to week 16); no asthma-specific safety data.",
+   "evidenceGaps": "No asthma results; the doses are not disclosed; no Phase 3 design for asthma. Rival trial figures, prices and sales in asthma were not researched.",
+   "nextCatalyst": "BREADTH topline in late 2027 (guided).",
+   "competition": "Approved biologics named by Regeneron: Dupixent (dupilumab), Tezspire (tezepelumab), Fasenra (benralizumab), Nucala (mepolizumab), Exdensur (depemokimab) and Xolair (omalizumab, selected for Medicare price-setting from 2028, with a biosimilar). Long-acting TSLP antibodies are in late development (this tracker's Generate Biomedicines record). No oral drug of this kind is approved in asthma.",
+   "categoryName": "Severe asthma",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Dupixent (dupilumab), Tezspire (tezepelumab), Fasenra (benralizumab), Nucala (mepolizumab), Exdensur (depemokimab), Xolair (omalizumab), GB-0895 (Generate Biomedicines).",
+   "risks": [
+    "BREADTH misses on FEV1, or shows an effect too small to compete with injected biologics",
+    "Asthma needs two 52-week exacerbation trials, so the launch comes late in the patent life",
+    "A safety problem in the atopic dermatitis programme ends this use too"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07323654 (BREADTH)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07323654"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07677059 (asthma open-label extension)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07677059"
+    },
+    {
+     "name": "Kymera Q1 2026 results release (BREADTH dosing, asthma Fast Track)",
+     "date": "2026.04.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526193957/kymr-ex99_1.htm"
+    },
+    {
+     "name": "Kymera release: BROADEN2 Phase 2b results (BREADTH timing, Phase 3 dose plan)",
+     "date": "2026.11.23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470926/d188151dex991.htm"
+    },
+    {
+     "name": "Kymera release: BroADen Phase 1b results (asthma subgroup)",
+     "date": "2025.12.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525310572/d69739dex991.htm"
+    },
+    {
+     "name": "CDC: most recent national asthma data (2024)",
+     "date": "2026.10.06",
+     "url": "https://www.cdc.gov/asthma/most_recent_national_asthma_data.htm"
+    },
+    {
+     "name": "Healio: FDA grants Fast Track to KT-621 in eosinophilic asthma (seen in a search summary)",
+     "date": "2026.04.24",
+     "url": "https://www.healio.com/news/allergy-asthma/20260424/fda-grants-fast-track-designation-to-kt621-for-moderate-to-severe-eosinophilic-asthma"
+    },
+    {
+     "name": "CMS: drugs selected for the third Medicare negotiation cycle",
+     "date": "2026.01.27",
+     "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-selection-drugs-third-cycle-medicare-drug-price-negotiation-program-including-first"
+    }
+   ]
+  },
+  {
+   "id": "kt-579-systemic-lupus",
+   "drug": "KT-579",
+   "brand": "none yet",
+   "codes": "KT-579",
+   "indication": "Systemic lupus erythematosus (Sjogren's disease, inflammatory bowel disease and rheumatoid arthritis named as later uses)",
+   "modality": "small molecule (oral degrader)",
+   "target": "IRF5",
+   "mechanism": "An oral degrader of IRF5, a transcription factor that drives inflammatory cytokines, type I interferon and B-cell activity downstream of Toll-like receptors; variants in IRF5 have been linked to lupus risk in published genetic studies (general knowledge; no source was opened for this record). In healthy volunteers it removed 90% or more of IRF5 in blood and cut TNF-alpha, IL-12/23, IL-1 beta and interferon-beta production by 87% to 98% after stimulation.",
+   "stage": "Phase 1",
+   "stageDetail": "The healthy-volunteer Phase 1 (NCT07412288; 96 people, randomized, placebo-controlled single and multiple doses) ran from 23 Feb to 22 Aug 2026 and reported on 29 Oct 2026. LUMORA, a randomized, double-blind, placebo-controlled Phase 1b in about 30 adults with lupus over 16 weeks, a biomarker study, is to start by early 2027; it is not yet on the registry.",
+   "designations": "None found.",
+   "rights": "Wholly owned worldwide; covered as an example in Kymera's own target-specific patent families (2040 to 2044 before extension). No licence or royalty owed.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "My estimate: US about 75% of sales sold by Kymera to rheumatologists at about 53%, the rest of the world (about 25%) licensed at about 20%: 0.75 x 53 + 0.25 x 20 = 44.8, about 45. No licence payments disclosed.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate; the market file did not research lupus. About 330,000 people in the US have lupus (Allogene's 10-K, as recorded in this tracker's Allogene record). I assume about 40% have active moderate to severe disease (about 130,000) and that about 30% of those are on an advanced drug by the peak year, about 2041 (about 40,000), with KT-579, a pill, at about 25% of them (about 10,000 patients) at about $40,000 net = $0.4B, plus about 30% more outside the US = about $0.5B. Only lupus is counted; the company names Sjogren's disease, inflammatory bowel disease and rheumatoid arthritis, for which nothing is dated. The company's claim of more than 10M people in the US, Europe and Japan with IRF5-implicated diseases is not used. No published estimate found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2035.0,
+   "yearsToPeak": 6,
+   "loeYear": 2044.0,
+   "loeBasis": "The 10-K places IRF5 compounds within target-specific families expiring 2040 to 2044 before extension, with no KT-579 patent named. A compound first dosed in 2026 is likely to sit at the late end (my inference), so 2044, with no extension counted. Timeline (my estimate): Phase 1b early 2027 to about early 2028; Phase 2b with a 52-week endpoint about 2028.5 to 2030.5; Phase 3 about 2031 to 2033.5; filing about 2034 and approval about the end of 2034. With exclusivity two years shorter (2042) the value per share is $33.16 against $33.20.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posRationale": "Base about 10% from Phase 1 under the tracker's rules (Celldex's CDX-622 and Arcutis's ARQ-234 start immunology Phase 1 lines at 11). Up: the target is reported to be supported by human genetics in lupus (no source opened), and the healthy-volunteer study showed deep and saturating IRF5 removal with broad cytokine suppression and no serious or severe adverse events. Down: no patient has been treated; lupus trials fail often, even for drugs with good biology, and no approved drug acts on IRF5 as far as the files show (not checked at a source); the doses were not disclosed. Result 8%. The next decisive event is the LUMORA Phase 1b (about early 2028), which I put at 60% for clear biomarker effects in patients. Peers: Alumis's envudeucitinib in interferon-high lupus is at 3% after a mixed Phase 2.",
+   "keyTrial": "Phase 1 (NCT07412288): randomized, placebo-controlled single and multiple ascending doses in 96 healthy volunteers. LUMORA Phase 1b (planned): randomized, double-blind, placebo-controlled, about 30 adults with lupus, 16 weeks.",
+   "efficacy": "No patient data. Healthy volunteers: median IRF5 removal of 90% or more in blood across several multiple-dose levels, saturating by the third dose level, similar in skin; at day 14 median inhibition of stimulated TNF-alpha 88%, IL-12/23p40 87%, IL-1 beta 94% and interferon-beta 98%.",
+   "safety": "Healthy volunteers: no serious or severe adverse events and no discontinuations for adverse events.",
+   "evidenceGaps": "Doses not disclosed; no registry entry for LUMORA; no patient data; lupus epidemiology and prices were not researched.",
+   "nextCatalyst": "LUMORA start by early 2027 (guided); data about early 2028 (my estimate).",
+   "competition": "Approved in lupus: Benlysta (belimumab) and Saphnelo (anifrolumab), injected antibodies (not researched here). In development: CD19 CAR-T cells and T-cell engagers for refractory disease (in this tracker's Allogene, CRISPR, Cullinan and Cabaletta records) and other oral drugs.",
+   "categoryName": "Systemic lupus erythematosus",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Benlysta (belimumab), Saphnelo (anifrolumab), envudeucitinib (Alumis), CD19 cell therapies and T-cell engagers.",
+   "risks": [
+    "IRF5 removal lowers biomarkers but does not control lupus activity in a controlled trial",
+    "Broad suppression of cytokines and interferon raises infection risk",
+    "Lupus trials are long and costly; development spending of about $300M competes with KT-621"
+   ],
+   "sources": [
+    {
+     "name": "Kymera Q3 2026 results release (KT-579 Phase 1 data, LUMORA plan)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436965/kymr-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07412288 (KT-579 Phase 1)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07412288"
+    },
+    {
+     "name": "Kymera 10-K for 2025 (patents, IRF5 disease claim)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526073395/kymr-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "kt-485-sanofi-irak4",
+   "drug": "KT-485",
+   "brand": "none yet",
+   "codes": "KT-485, SAR447971",
+   "indication": "Immune-inflammatory diseases, starting with hidradenitis suppurativa (Sanofi has not named a lead disease; the Phase 1 doses patients with hidradenitis suppurativa)",
+   "modality": "small molecule (oral degrader)",
+   "target": "IRAK4",
+   "mechanism": "An oral degrader of IRAK4, a kinase and scaffold protein that carries signals from IL-1 family receptors and Toll-like receptors; removing it, rather than inhibiting the kinase, aims to block both functions. Sanofi chose it over the earlier KT-474 for greater potency and selectivity.",
+   "stage": "Phase 1",
+   "stageDetail": "Sanofi's first-in-human Phase 1 (NCT07629336; 122 participants: single and multiple doses in healthy volunteers with a food-effect part, and multiple doses in patients with hidradenitis suppurativa) started on 26 May 2026; first dosing in June 2026 earned Kymera a $20M milestone. Registry primary completion 17 Apr 2028. No results. Sanofi stopped KT-474 in June 2025 and terminated its two Phase 2 trials (the registry gives a sponsor decision not related to safety for the hidradenitis trial, NCT06028230; the atopic dermatitis trial, NCT06058156, is recorded only as terminated); no KT-474 Phase 2 efficacy results were published.",
+   "designations": "None found.",
+   "rights": "Sanofi (Genzyme) holds a worldwide exclusive licence outside cancer and pays for development, manufacture and sales. Kymera is owed up to $955M of further development and commercial milestones on the IRAK4 programme and tiered royalties from high single digits to high teens on net sales, subject to low single-digit upward adjustments in some circumstances. Kymera has a US opt-in right, at its sole discretion, to fund 50% of US development and share US profits and losses equally, with a US co-promotion option; whether it has been exercised was not found, and it is treated as not exercised.",
+   "econType": "royalty",
+   "netMarginPct": 12,
+   "econNote": "A royalty line: Kymera receives a royalty on Sanofi's net sales and owes nothing to others on it (no in-licence found). The blended rate is not disclosed; with tiers from high single digits to high teens, I assume about 12% on $1.0B of peak sales (the lower tiers weigh most at that level). At half that rate (6%) the value per share is $33.16 and at twice (24%) $33.27, against $33.20. If Kymera opts in, the US part becomes a 50/50 profit share: about 65% of sales in the US at about half of a 55% margin plus 12% on the rest is about 22%, against about $150M of US development cost (my estimate of its half); at today's odds that is worth slightly less than the royalty ($33.02 a share) because the development cost is paid before the 7% chance of approval. Milestones: $400M of the $955M in milestonesUSDm, my estimate of the approval and sales payments reachable at $1.0B of peak sales (the split is not disclosed), weighted by the approval odds; development milestones before approval are not counted.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Placeholder, my estimate of Sanofi's worldwide sales: an oral anti-inflammatory with no patient data and no named lead disease. Hidradenitis suppurativa alone has about 500,000 diagnosed US patients with fewer than one in ten on a biologic (this tracker's Spyre record), and Bimzelx earned about EUR 1B a year in the disease (this tracker's MoonLake record); a late oral entrant taking a few per cent of the advanced market across two or three diseases supports about $1.0B. The same figure as Nurix's IRAK4 degrader placeholder in this tracker (GS-6791, $1.0B). No published estimate found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043.0,
+   "loeBasis": "The 10-K says the IRAK degrader families expire from 2038 to 2044 before extension and that KT-485 has pending applications in the US and all major jurisdictions; a compound chosen in 2025 is likely to sit near the late end (my inference), so 2043, with no extension. The royalty runs product by product until payment obligations end (end dates not disclosed). Timeline (my estimate): Phase 1 to about April 2028, Phase 2 about 2028.5 to 2030.5, Phase 3 about 2031 to 2033, filing about 2033.5, approval and launch about mid-2034.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 400,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 10,
+   "posRationale": "Base about 10% from Phase 1. Down: no human results for KT-485; no IRAK4 drug is approved as far as the files show (not checked at a source), and Sanofi stopped the earlier degrader KT-474 after Phase 2 trials with no efficacy results published (the registry gives a sponsor decision not related to safety for one of the two trials); Sanofi can end the licence, as it ended its STAT6 work with Nurix in December 2026. Up: Sanofi chose to advance it and pays for it. Result 7%, close to the 5% this tracker gives Nurix's IRAK4 degrader with Gilead. The next decisive event is Sanofi's move to Phase 2 after the Phase 1 completes (about April 2028), which I put at 60%.",
+   "keyTrial": "NCT07629336: Sanofi's first-in-human Phase 1 of SAR447971, single and multiple ascending doses in healthy volunteers with a food-effect part, and multiple doses in patients with hidradenitis suppurativa; 122 participants; primary completion April 2028.",
+   "efficacy": "No data.",
+   "safety": "No data reported.",
+   "evidenceGaps": "No results; Sanofi's lead disease, the royalty tiers' thresholds, the milestone split and whether Kymera will opt in are not disclosed.",
+   "nextCatalyst": "Phase 1 primary completion in April 2028 (registry); a Phase 2 start may bring a development milestone (no schedule is disclosed).",
+   "competition": "In hidradenitis suppurativa: adalimumab and its copies, Cosentyx (secukinumab), Bimzelx (bimekizumab), sonelokimab (MoonLake, filed) and the oral JAK inhibitor povorcitinib (approved in the EU in November 2026), as recorded in this tracker's MoonLake, Spyre and Oruka records. Other IRAK4 degraders: Nurix and Gilead's GS-6791 (Phase 1).",
+   "categoryName": "Hidradenitis suppurativa",
+   "categoryArea": "Immunology and inflammation",
+   "categoryComparators": "Humira (adalimumab), Cosentyx (secukinumab), Bimzelx (bimekizumab), sonelokimab (MoonLake), povorcitinib (Incyte), GS-6791 (Nurix and Gilead).",
+   "risks": [
+    "Sanofi ends the programme, as it ended KT-474 and the Nurix STAT6 work",
+    "IRAK4 removal does not translate into a clinical benefit large enough for a crowded field",
+    "Opting in on the US would add development cost before any proof of efficacy"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07629336 (SAR447971 Phase 1)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07629336"
+    },
+    {
+     "name": "Kymera Q2 2026 results release (KT-485 first dosing, $20M milestone)",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526333834/kymr-ex99_1.htm"
+    },
+    {
+     "name": "Kymera 10-Q for the quarter ended 30 Sep 2026 (Sanofi terms)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436975/kymr-20260930.htm"
+    },
+    {
+     "name": "Kymera release: Sanofi to advance KT-485 in place of KT-474",
+     "date": "2025.06.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525146135/d89458dex991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06028230 (KT-474 Phase 2 in hidradenitis suppurativa, terminated)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06028230"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Kymera 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526073395/kymr-20251231.htm"
+  },
+  {
+   "name": "Kymera 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436975/kymr-20260930.htm"
+  },
+  {
+   "name": "Kymera Q3 2026 results release (8-K exhibit)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436965/kymr-ex99_1.htm"
+  },
+  {
+   "name": "Kymera Q2 2026 results release (8-K exhibit)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526333834/kymr-ex99_1.htm"
+  },
+  {
+   "name": "Kymera Q1 2026 results release (8-K exhibit)",
+   "date": "2026.04.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526193957/kymr-ex99_1.htm"
+  },
+  {
+   "name": "Kymera Q4 and full-year 2025 results release (8-K exhibit)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526073386/kymr-ex99_1.htm"
+  },
+  {
+   "name": "Kymera release: 2026 objectives and preliminary cash",
+   "date": "2026.01.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526011104/d78447dex991.htm"
+  },
+  {
+   "name": "Kymera release: BROADEN2 enrolment complete, data moved to year-end 2026 (8-K exhibit)",
+   "date": "2026.06.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526281817/d62555dex991.htm"
+  },
+  {
+   "name": "Kymera release: BROADEN2 Phase 2b results (8-K exhibit)",
+   "date": "2026.11.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470926/d188151dex991.htm"
+  },
+  {
+   "name": "Kymera BROADEN2 investor slides (8-K exhibit)",
+   "date": "2026.11.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470995/d159818dex991.htm"
+  },
+  {
+   "name": "Prospectus supplement (424B5) for the November 2026 offering",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526475984/d159724d424b5.htm"
+  },
+  {
+   "name": "Kymera 8-K: underwriting agreement, net proceeds and runway statement",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526476205/d94169d8k.htm"
+  },
+  {
+   "name": "Schedule 13D/A no. 4 by Baker Bros. Advisors LP",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000110465926132873/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Kymera 8-K: TD Cowen at-the-market agreement",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526073561/d114045d8k.htm"
+  },
+  {
+   "name": "Kymera 8-K: chief medical officer retires, successor named",
+   "date": "2026.07.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526318078/d167778d8k.htm"
+  },
+  {
+   "name": "Kymera 8-K: chief operating officer to retire",
+   "date": "2026.06.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526261698/d13635d8k.htm"
+  },
+  {
+   "name": "Kymera release: BroADen Phase 1b results",
+   "date": "2025.12.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525310572/d69739dex991.htm"
+  },
+  {
+   "name": "Kymera release: KT-621 Phase 1 healthy-volunteer results",
+   "date": "2025.06.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525132760/d57872dex991.htm"
+  },
+  {
+   "name": "Kymera release: Sanofi to advance KT-485 in place of KT-474",
+   "date": "2025.06.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525146135/d89458dex991.htm"
+  },
+  {
+   "name": "Kymera and Gilead release: CDK2 molecular glue option and licence",
+   "date": "2025.06.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525146134/d923971dex991.htm"
+  },
+  {
+   "name": "Kymera Q1 2025 results release (KT-295 not advanced)",
+   "date": "2025.05.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312525116443/d27625dex991.htm"
+  },
+  {
+   "name": "SEC EDGAR company facts (XBRL) for Kymera",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001815442.json"
+  },
+  {
+   "name": "SEC EDGAR submissions index for Kymera (checked 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001815442.json"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07217015 (BROADEN2)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07217015"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07323654 (BREADTH)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07323654"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07677059 (asthma open-label extension)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07677059"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06945458 (BroADen Phase 1b)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06945458"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06673667 (KT-621 Phase 1)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06673667"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07823205 (KT-621 formulation study)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07823205"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07990203 (KT-621 mass-balance study)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07990203"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07412288 (KT-579 Phase 1)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07412288"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07629336 (SAR447971 Phase 1)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07629336"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06028230 (KT-474 Phase 2, terminated)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06028230"
+  },
+  {
+   "name": "Regeneron Q4 and full-year 2025 results (Finviz copy)",
+   "date": "2026.01.30",
+   "url": "https://finviz.com/news/293129/regeneron-reports-fourth-quarter-and-full-year-2025-financial-and-operating-results"
+  },
+  {
+   "name": "Regeneron Q2 2026 results (8-K exhibit)",
+   "date": "2026.07.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000023/exhibit991q22026.htm"
+  },
+  {
+   "name": "Regeneron Q3 2026 results (BioSpace copy)",
+   "date": "2026.10.30",
+   "url": "https://biospace.com/press-releases/regeneron-reports-third-quarter-2026-financial-and-operating-results"
+  },
+  {
+   "name": "Regeneron 10-K for 2025 (Dupixent patents and competitors)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm"
+  },
+  {
+   "name": "Dupixent US label (DailyMed)",
+   "date": "2026.04.01",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780"
+  },
+  {
+   "name": "Dupixent cost page (list price as of 2 Jan 2026)",
+   "date": "2026.11.01",
+   "url": "https://www.dupixent.com/FR-FAQitems/getting-dupixent-and-costs/What-is-the-cost-of-DUPIXENT"
+  },
+  {
+   "name": "CMS: drugs selected for the third Medicare negotiation cycle",
+   "date": "2026.01.27",
+   "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-selection-drugs-third-cycle-medicare-drug-price-negotiation-program-including-first"
+  },
+  {
+   "name": "CDC: most recent national asthma data (2024)",
+   "date": "2026.10.06",
+   "url": "https://www.cdc.gov/asthma/most_recent_national_asthma_data.htm"
+  },
+  {
+   "name": "SOLO 1 and SOLO 2, N Engl J Med",
+   "date": "2016.12.15",
+   "url": "https://doi.org/10.1056/NEJMoa1610020"
+  },
+  {
+   "name": "ADvocate1 and ADvocate2, N Engl J Med",
+   "date": "2023.03.23",
+   "url": "https://doi.org/10.1056/NEJMoa2206714"
+  },
+  {
+   "name": "ARCADIA 1 and 2 (nemolizumab), Lancet",
+   "date": "2024.08.03",
+   "url": "https://doi.org/10.1016/S0140-6736(24)01203-0"
+  },
+  {
+   "name": "Measure Up 1 and 2, Lancet",
+   "date": "2021.06.05",
+   "url": "https://doi.org/10.1016/S0140-6736(21)00588-2"
+  },
+  {
+   "name": "JADE MONO-1 (abrocitinib), Lancet",
+   "date": "2020.07.25",
+   "url": "https://doi.org/10.1016/S0140-6736(20)30732-7"
+  },
+  {
+   "name": "Atopic Dermatitis in America Study, J Invest Dermatol",
+   "date": "2019.03.01",
+   "url": "https://doi.org/10.1016/j.jid.2018.08.028"
+  },
+  {
+   "name": "Adult atopic dermatitis prevalence, Allergy",
+   "date": "2018.06.01",
+   "url": "https://doi.org/10.1111/all.13401"
+  },
+  {
+   "name": "Amgen and Kyowa Kirin: rocatinlimab ROCKET-IGNITE topline",
+   "date": "2025.03.08",
+   "url": "https://www.amgen.com/newsroom/press-releases/2025/03/amgen-and-kyowa-kirin-provide-top-line-results-from-rocatinlimab-phase-3-ignite-study-in-adults-with-moderate-to-severe-atopic-dermatitis"
+  },
+  {
+   "name": "Dermatology Times: amlitelimab Phase 3 COAST data",
+   "date": "2026.12.03",
+   "url": "https://www.dermatologytimes.com/view/amlitelimab-improves-skin-clearance-new-phase-3-atopic-dermatitis-data"
+  },
+  {
+   "name": "Dermatology Times: zumilokibart Phase 2 and the AbbVie acquisition of Apogee (undated 2026 article; date approximate)",
+   "date": "2026.07.01",
+   "url": "https://www.dermatologytimes.com/view/the-multibillion-dollar-molecule-how-zumilokibart-s-phase-2-success-sparked-abbvie-s-acquisition"
+  },
+  {
+   "name": "Dermatology Times: 85% of biologic-eligible patients left behind (company claim)",
+   "date": "2026.04.01",
+   "url": "https://www.dermatologytimes.com/view/85-of-biologic-eligible-ad-patients-left-behind-can-kt-621-reach-them-"
+  },
+  {
+   "name": "Pharmaphorum: Kymera trial elevates STAT6 hopes",
+   "date": "2026.11.23",
+   "url": "https://pharmaphorum.com/news/kymera-trial-elevates-stat6-hopes-atopic-dermatitis"
+  },
+  {
+   "name": "Nurix release: STAT6 rights regained from Sanofi (Finviz copy)",
+   "date": "2026.12.08",
+   "url": "https://finviz.com/news/431402/nurix-therapeutics-to-regain-global-rights-to-stat6-program-and-stat6-target-from-sanofi"
+  },
+  {
+   "name": "PharmExec: Nurix regains STAT6 programmes as Sanofi exits",
+   "date": "2026.12.09",
+   "url": "https://www.pharmexec.com/view/nurix-regains-rights-stat6-programs-sanofi-exits-collaboration"
+  },
+  {
+   "name": "Gilead release: oral STAT6 partnership with LEO Pharma (seen in a search summary)",
+   "date": "2025.01.11",
+   "url": "https://www.gilead.com/news/news-details/2025/gilead-and-leo-pharma-enter-into-strategic-partnership-to-accelerate-development-of-oral-stat6-program-with-potential-in-multiple-inflammatory-diseases"
+  },
+  {
+   "name": "Johnson & Johnson release: licence of Kaken's KP-723 (seen in a search summary)",
+   "date": "2024.12.26",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-license-novel-oral-assets-further-strengthening-commitment-to-atopic-dermatitis"
+  },
+  {
+   "name": "AbbVie Q3 2026 results (Rinvoq sales; seen in a search summary)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
+  },
+  {
+   "name": "Medfinder: Rinvoq wholesale acquisition cost as of 6 Jan 2026 (secondary source)",
+   "date": "2026.01.07",
+   "url": "https://www.medfinder.com/blog/how-to-save-money-on-rinvoq-xr-2026-coupons-discounts-patient-assistance"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com)",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/kymr/forecast/"
+  },
+  {
+   "name": "S&P Global Market Intelligence: analyst forecasts after the KT-621 results (seen only in a search summary)",
+   "date": "2026.12.02",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/kymera-s-positive-phase-2-results-for-kt-621-drive-bullish-analyst-forecasts"
+  },
+  {
+   "name": "Investing.com: Truist on KT-621 peak sales, September 2025 (seen in a search summary; day approximate)",
+   "date": "2025.09.01",
+   "url": "https://ng.investing.com/news/analyst-ratings/truist-securities-raises-kymera-therapeutics-stock-price-target-to-68-on-kt621-potential-93CH-2126378"
+  },
+  {
+   "name": "Google Patents: US 11,746,120 B2, STAT degraders (expiry shown as 7 Apr 2040; read 18 Dec 2026)",
+   "url": "https://patents.google.com/patent/US11746120B2/en",
+   "date": "2026.12.18"
+  },
+  {
+   "name": "Google Patents: WO 2024/064080 A1, STAT6 degraders (application filed 18 Sep 2023; read 18 Dec 2026)",
+   "url": "https://patents.google.com/patent/WO2024064080A1/en",
+   "date": "2026.12.18"
+  },
+  {
+   "name": "Kymera 10-Q for the quarter ended 30 Sep 2026: stock compensation note",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526436975/R20.htm",
+   "date": "2026.10.29"
+  }
+ ],
+ "researchNotes": "Researched on request on 18 Dec 2026 from three fact files (finances; drugs, pipeline and patents; markets, rivals and analysts) compiled that day from SEC filings and Kymera releases, ClinicalTrials.gov, Regeneron filings, the Dupixent label, PubMed papers and trade press. Sources seen only in search summaries are marked so. The tracker had no first-pass row for Kymera, so there is no earlier quick model to compare with. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): KT-621 atopic dermatitis $517M (if approved $1,831M), KT-621 asthma -$4M (if approved $299M; its risk-weighted cost now just exceeds its risk-weighted value), KT-579 -$42M (if approved $45M, so it stands: the negative value is the risk-weighted development cost of a Phase 1 drug), KT-485 royalty $16M; drugs $488M; plus cash $3,572M = equity $4,060M; $33.20 per diluted share (-78.6% against $155.21); every approval certain $48.88. After costs $16.86 (-89.1%; spending present value $1,998M, no raise); stress test $29.21 (-81.2%); stress test after costs $8.54 (-94.5%). All four lines are earlier than Phase 3, so the stress test counts nothing for any of them, neither value nor cost: what is left is the cash, $3,572M over 122.30M shares, and after costs it also takes off the spending ($1,998M) and the development the model sets against the dropped lines ($529M at the model's risk weights: about $325M, $144M and $61M). The rule treats a drug with a positive controlled Phase 2b like one with no data, so for this record the stress test is a reading of cash per share and says nothing about KT-621; the read was already the cautious one, so it does not change it. Cash is the balance sheet of 30 Sep 2026 plus the offering, while the engine starts charging spending and development at its valuation date, so about two months of spending is charged nowhere; this is the tracker's treatment of every record. The gap to the price does not come from the inputs (see the second check below). At the 17 Dec 2026 close of $159.00 the gap is -79.1%. Sensitivities (value per share; after costs): KT-621 in atopic dermatitis certain $43.94 ($27.60); failing $27.86 ($11.53); peak at half ($1.75B, equal to half the share of patients on advanced treatment) $29.75 ($13.41); at twice ($7.0B, twice that share) $40.08 ($23.74); at the consensus figure before weighting, about $8.9B, $43.82 ($27.48); price at the JAK inhibitors' level (about $59,600 net, Rinvoq's list less the 30% assumed for Dupixent; US sales scaled, peak $6.16B) $38.43 ($22.09); at dupilumab's level (about $38,200 net; peak $4.24B) $34.65 ($18.31); approval odds 48% $34.60 ($18.26) and 28% $31.79 ($15.45); launch one year later for both KT-621 lines $31.59 ($15.25 with the spending still to mid-2033; $13.67 with the spending also a year longer); margins 8 points higher (55 and 53) $34.57 ($18.23) and 8 points lower (39 and 37) $31.82 ($15.48); exclusivity two years shorter (2038) $30.92 ($14.58), to the end of 2044 with a term extension $37.00 ($20.66); five years to peak in place of seven $34.71 ($18.37); asthma at zero $33.22 ($16.88); KT-579 at zero $33.54 ($17.20); KT-485 at zero $33.06 ($16.72); KT-485 royalty at 6% $33.16 and at 24% $33.27; KT-485 with the US opt-in $33.02 ($16.68); spending without stock compensation after costs $19.71. Each $1B of peak sales in atopic dermatitis is worth about $1.96 a share. Peak sales the price needs, with both KT-621 lines scaled together at the odds used: about $73B combined for the model value and about $82B for the value after costs; the mean target of $189.18 needs about $92B; with both approvals certain about $26.5B, and about $18B with both certain and exclusivity to the end of 2044. Development cost arithmetic (my estimates). Atopic dermatitis: two 16-week monotherapy trials and a 52-week trial with topical steroids, about 650 patients each, plus an adolescent study of about 250, about 2,200 patients at about $100,000 each including their time in the long-term extension = $220M; extension patients beyond them $30M; clinical pharmacology (interactions, liver and kidney impairment, QT, formulation) $30M; manufacturing scale-up, validation and the filing $50M; staff on the programme about $30M a year for four years $120M; plus $50M added at the second check, because $100,000 a patient is lean for a first-in-class daily pill likely to be held to the JAK inhibitors' safety standard (Nektar's Phase 3 line in this disease carries $650M, Oruka's psoriasis line $360M); total $500M. That is a safety base of about 2,500 patients with the BROADEN2 extension, the order of dupilumab's and upadacitinib's programmes. Asthma: BREADTH and its extension to completion $40M; two 52-week exacerbation trials of about 1,000 patients each at about $80,000 = $160M; staff about $16M a year for five years $80M; total $280M. KT-579: Phase 1b $15M, Phase 2b of about 300 patients at about $150,000 = $45M, two Phase 3 trials of about 900 patients = $135M, staff about $105M over eight years; total $300M. KT-485 costs Kymera nothing while it does not opt in. The trials in other type 2 diseases are in the spending. The total from 30 Sep 2026 to mid-2033 (about $1,025M of modelled development plus about $2.40B of spending in cash, $3,422M against $3,572M of cash) fits the company's statement that its cash lasts to the first launch (see raiseBasis). How double counting was avoided: a patient with atopic dermatitis and asthma is counted in the atopic dermatitis line and the asthma peak is cut by about 10% for it; the Sanofi milestones are counted once, in the KT-485 line, and not in other assets; payments already received are in the cash only; Phase 3 trials in the modelled uses are in the lines' development costs and those in other uses in the spending; the risk of failure is in the odds, not in the peaks; the stress test gives nothing to the four lines below Phase 3 and charges their development in the reading after costs. Where this record differs from other tracker records and from the fact files: Arcutis's record assumes about 1.2M US biologic-eligible patients with moderate to severe atopic dermatitis; I use about 2.0M, implied by the company's claim that about 15% get a biologic and by my estimate of about 300,000 US patient-years on advanced drugs on 2025 sales (about 355,000 to 395,000 at the 2026 rate, which would imply about 2.4M to 2.6M) (Dupixent's US sales at an assumed net price); with 1.2M the peak would be about 40% lower. Nektar's record cites a G7 atopic dermatitis market of $34.1B in 2032 (Nektar's deck); my peak is about 10% of it. Generate's record gives the severe asthma biologics market as about $13B by 2034, which I use as a cross-check. Nurix's record says Sanofi ended the STAT6 degrader SAR448272 on 3 Nov 2026 and then (8-K of 8 Dec) gave notice on 2 Dec 2026 ending STAT6 as a collaboration target; the market file reports the December notice only; both agree that NX-3911 returns to Nurix. Nurix's record gives no market figures for atopic dermatitis. The market file has an S&P report saying the shares closed at a record $155.37 on 23 Nov 2026; the price file's close that day is $150.37, which equals the offering price, and is used. The finance file prefers stockanalysis's mean target ($189.18, 23 analysts, 14 Dec 2026) over a Benzinga figure of $138.44 seen in a search summary. The BROADEN2 slides show -61% and -64% without dose labels; the release assigns -64% to the low dose and -61% to the high dose, and the release is used. Not found, and it matters: the BROADEN2 doses in milligrams and the biomarker figures; the Phase 3 design, size and comparator, and any end-of-Phase 2 meeting; KT-621's own composition patent and date (the 2040 exclusivity date rests on the family range); whether Kymera has exercised or will exercise its US opt-in on KT-485; the split of the Sanofi and Gilead milestones; the gross-to-net discount on Dupixent and the net prices of the rivals (Rinvoq's list price comes from a secondary source); the number of US patients on each advanced drug in atopic dermatitis; asthma rivals' sales and the number of type 2 asthma patients on biologics; lupus epidemiology (taken from another tracker record); a cash figure after the offering. No 13G/A filings of 2026 were read. Not modelled and described elsewhere: KT-621 in the type 2 diseases with no registered or dated trial (pipelinePromise and otherAssetsNote); KT-200 with Gilead, preclinical, IND planned 2027 (a catalyst with no drug attached; milestones of up to $665M and royalties not valued); new development candidates from the platform; the cancer degraders KT-333 and KT-253, whose Phase 1 trials are complete and which the 2026 releases do not name; KT-295 (TYK2), which Kymera decided in May 2025 not to take into the clinic. Second check, 18 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs, shares and facts, and a reviewer in Fable then rebuilt the main figures and decided on each proposal. Changes (six inputs): cash from $3,472.9M to $3,572.0M, the balance sheet of 30 Sep 2026 plus the offering's net proceeds with nothing taken off for cash used since, as the tracker's other records do (the reviewer's change; the odds checker had kept the deduction); diluted shares from 122.66M to 122.30M, because the performance units sit inside the unit table and had been counted twice (the odds checker); the atopic dermatitis launch from 2031.0 to 2031.5, because the earlier date needed every step on time, the company has guided only the first Phase 3 start and no Phase 3 trial is registered (the odds checker; where the two checkers differed the cautious figure was taken); that line's development cost from $450M to $500M, because $100,000 a patient is lean for a first-in-class pill likely to be held to the JAK inhibitors' safety standard (the odds checker); the asthma launch from 2032.25 to 2032.75, because a supplemental filing cannot come before the first approval (the reviewer); and the end of the spending from 2033.0 to 2033.5, the lead launch plus two years (the reviewer). The model value moved from $33.32 to $33.20 a share and the value after costs from $17.88 to $16.86. Corrected: serious events were as frequent on placebo (2 of 59, against 2 of 185 treated); zero conjunctivitis on placebo holds only for two terms, and no placebo rate was reported for all terms together; the company speaks of ten or more potential Phase 3 trials, not plans; Oruka's comparable line is at 52, not 45, and 42.5 is a halfway mark, not a ceiling; the $1.62B of partner milestones excludes royalties, and the KT-485 option would carry cost if taken up; the ligase KT-621 uses is not disclosed; the claims on IRF5 and IRAK4 are marked as not checked at a source and the KT-485 development milestone as having no disclosed schedule; the asthma Phase 2b will inform or confirm the Phase 3 dose rather than set it; the registry gives a reason for stopping only one of the two KT-474 trials; the patient-years behind the atopic dermatitis peak are the 2025 figure, now given with the 2026 rate; the 2040 date is tied to the one granted family patent found, with the timeline moved half a year later; and the share count. Not taken, with the values they would give: peak sales of $4,400M in atopic dermatitis ($34.97 a share; $18.63 after costs) and exclusivity to 2043 on both KT-621 lines ($35.77; $19.43), both from the commercial checker, and the two together ($38.10; $21.76), because no opened source supports either figure itself and the cautious figure wins; the first draft's launch at the start of 2031 ($33.85; $18.37) or a quarter earlier ($34.39; $19.35), from the commercial checker on analogue timings that do not settle it; cash with $100M taken off for use since 30 Sep ($32.38; $16.04), the odds checker's figure, because the tracker's other records make no such deduction; and a line for KT-621 in the other type 2 diseases (about $1 a share) or their trials out of the spending ($19.90 after costs), because the tracker gives no value to a use with no registered trial and keeps such trials in the yearly charge. New since the first draft: nothing was filed after the 8-K of 24 Nov 2026 other than ownership forms (SEC filing list, read 18 Dec 2026); a search found no December 2026 news on KT-621; no Phase 3 trial of KT-621 is registered. With every approval certain the value is $48.88 a share; the combined KT-621 peak at which the value after costs equals the price is about $82B (about $73B for the model value alone), against $4.5B modelled and about $26B a year for Dupixent in all its uses at the third quarter's rate. The review found that the gap to the price rests on what the rules do not count (further diseases with no registered trial, sales after 2040, the platform) and not on an input error. Two points are left to the owner: the atopic dermatitis peak, where two independent rebuilds give about $4.4B, and the tracker's unsettled rule on patent term extensions. Re-opened at the source on 18 Dec 2026, all of which held: the offering (option exercised in full, 13,383,700 shares, net proceeds of about $1.926 billion to $1.927 billion, cash of $1,645.9M at 30 Sep 2026) and the SEC filing list (no 8-K after 24 Nov 2026); the 10-Q unit grants (761,739 = 688,067 + 73,672), options (8,629,352 at $44.30) and unvested units (1,501,129); US 11,746,120 (granted, expiry shown as 7 Apr 2040) and WO 2024/064080 (filed 18 Sep 2023; its US counterpart published as an application); ClinicalTrials.gov (seven KT-621 studies, none in Phase 3; BROADEN2 and BREADTH as described, though the registry still shows BROADEN2's enrolment as an estimate of 200); Dupixent's US sales ($13,183.6M in nine months 2026, $5,064.1M in Q3); and the BROADEN2 safety slide (serious events 2 of 59 on placebo and 2 of 185 treated; zero on placebo shown only for the two conjunctivitis terms). Not re-checked: the BROADEN2 release and slides other than the safety slide, and the 8-K of 24 Nov 2026 beyond the offering (re-opened by the odds checker only); the 10-K's wording on the patent families; the claims of any patent, and so whether a granted patent covers KT-621; which ligase KT-621 uses; the Medicare negotiation timing for pills and whether the bill to change it has passed (a search found it still a proposal; not checked at congress.gov); the approval dates of the analogue drugs behind the launch timing; the atopic dermatitis share of Dupixent's sales and its discount from list price; the consensus figures (search summaries only); the Forms 3, 4 and 144 filed after 25 Nov 2026; sales under the at-the-market programme after 23 Oct 2026; whether the performance options sit inside the option table; the prospectus supplement's capitalization table; the milestone schedule of the Sanofi agreement; the genetics of IRF5 in lupus and whether any IRF5 or IRAK4 drug is approved; the two later patent filings.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares rose from $77.81 at the end of 2025 to $155.21 on 16 Dec 2026 (52-week range $66.21 to $182.26), including +30.4% on 23 Nov 2026, the day of the BROADEN2 results, and +16.6% on 25 Jun 2026, when the readout was brought forward; the company sold 13.4M shares at $150.37 the same week. At $155.21 the market value is $17.78B on basic shares ($18.98B on 122.30M diluted shares), about $14.2B above pro forma cash of $3.57B ($15.4B on diluted shares). Against that the model puts the four drug lines at $488M (KT-621 in atopic dermatitis $517M, 97% of the positive lines; asthma -$4M; KT-485 royalty $16M; KT-579 -$42M), and the spending the drug model leaves out has a present value of $2.00B, so, on basic shares, the market pays about $15.7B more than the model gives the drugs net of that spending. The model's equity is $4,060M, $33.20 per diluted share, -78.6% against the price, and $16.86 after costs. With every approval certain the model gives $48.88. On this model the price needs combined KT-621 peak sales of about $73B at the odds used (38% and 28%), about $26.5B with both KT-621 approvals certain, and about $18B with both certain and exclusivity to the end of 2044; the market is paying for a pill that sells across most of dupilumab's diseases for far longer than the cautious patent date, which this record does not model. The mean analyst target of $189.18 would need about $92B at the odds used.",
+  "marketFears": [
+   "Long-term safety of removing STAT6, a first-in-class mechanism, with only 16 weeks of controlled data",
+   "Conjunctivitis in 11% to 20% of patients and an unordered dose response with undisclosed doses",
+   "A launch about 2031 as dupilumab loses US composition patent protection and long-acting antibodies arrive",
+   "The FDA asks for a larger or longer Phase 3 programme than planned",
+   "Other STAT6 pills from Sanofi's partner Recludix, J&J and Kaken, Gilead and LEO, and Chinese companies"
+  ],
+  "closesGap": [
+   {
+    "event": "2027 objectives: Phase 3 design and the other type 2 diseases to be started (estimated)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "First Phase 3 patient in atopic dermatitis (guided by mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Full BROADEN2 data at a medical meeting, with doses (estimated)",
+    "date": "2027-03-26"
+   },
+   {
+    "event": "BREADTH asthma Phase 2b topline (guided late 2027)",
+    "date": "2027-11-15"
+   },
+   {
+    "event": "52-week BROADEN2 extension data (estimated first half of 2028)",
+    "date": "2028-01-31"
+   }
+  ],
+  "trapRisks": [
+   "The BROADEN2 extension or Phase 3 shows a safety signal: with the atopic dermatitis line failing the model value is $27.86 a share and $11.53 after costs, close to cash per share before costs ($29.21).",
+   "Phase 3 confirms efficacy but the market is crowded: at half the share of patients on advanced treatment ($1.75B peak) the model value is $29.75, and $13.41 after costs.",
+   "A launch one year later takes the model value to $31.59 ($15.25 after costs, or $13.67 if the spending also runs a year longer); exclusivity two years shorter to $30.92 ($14.58).",
+   "Spending runs above $430M a year if the ten or more Phase 3 trials the company calls possible go ahead, and the cash schedule, which leaves about $150M in mid-2033, turns into a raise.",
+   "Sanofi drops KT-485, as it dropped KT-474 and the Nurix STAT6 programme (the line is worth $0.13 a share)."
+  ],
+  "financing": "Cash, equivalents and marketable securities were $1,645.9M at 30 Sep 2026 with no debt; the November 2026 offering of 13,383,700 shares at $150.37 brought about $1,926M net of the underwriting discount and expenses (prospectus supplement; the 8-K gives about $1.927 billion), so the pro forma cash is about $3.57B; cash used since 30 Sep 2026 is not deducted, as in the other records. Q3 2026 operating cost was $147.2M (research $128.5M, of which $52.0M external STAT6 spending; G&A $18.7M), including $18.8M of stock compensation; operating cash use was $220.8M in nine months. The company says the cash funds operations to the first commercial launch. About $280M of at-the-market capacity remains. On the costs assumed here (spending of $430M a year to mid-2033 plus about $194M a year of modelled development), the cash schedule leaves about $150M in mid-2033, so no raise is assumed, but the margin is thin (about 4%); Sanofi and Gilead milestones and interest income would add to it. The diluted share count is 122.30M: 114.57M basic shares including pre-funded warrants, plus options by the treasury method and unvested units. Any new shares would be counted at the model value, about 3.0M for each $100M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $4.06B, $33.20 per diluted share (122.30M shares), against $155.21, a gap of -78.6%; after $430M a year of spending to mid-2033 (present value $2.00B) and no raise it is $16.86 (-89.1%); the stress test, which gives nothing to drugs before Phase 3, leaves only cash, $29.21 (-81.2%), and $8.54 after costs (-94.5%). The price needs combined KT-621 peak sales of about $73B at the odds used, about $82B for the value after costs, and about $26.5B even with both KT-621 approvals certain, against $4.5B modelled. Inputs at the top of what the evidence supports do not close it: $8.9B of peak sales in atopic dermatitis (the consensus figure before weighting) gives $43.82, a price at the JAK inhibitors' level $38.43, odds of 48% $34.60, exclusivity to the end of 2044 $37.00, approval certain $43.94, and every approval certain $48.88. The second check found that the gap does not come from harsh inputs: the reviewer's own figures are close to the record's on every line (odds 38%, margin 45% against 47%, asthma peak $1.2B against $1.0B); the one input where two independent rebuilds are higher is the atopic dermatitis peak (about $4.4B against $3.5B), worth $1.77 a share, and exclusivity three years longer is worth $2.57. The gap rests on what the tracker does not count: KT-621 in further type 2 diseases with no registered trial, sales after the cautious 2040 patent date, and a value for the platform. KT-621 may well be a major drug; the price already assumes it is, in many diseases and for long."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "KT-621 (oral STAT6 degrader), moderate to severe atopic dermatitis",
+  "reason": "KT-621 has one controlled Phase 2b with results like dupilumab's, it is wholly owned, and the pathway is proven in the large type 2 market, so it could become a franchise. But no Phase 3 has started, there are 16 weeks of controlled data and no long-term safety for a first-in-class drug, the one granted family patent found ends in April 2040 and the STAT6 filings are still applications, and by its launch it will meet biosimilar dupilumab, half-yearly antibodies and other STAT6 pills. The rest of the value is in Phase 1 (KT-579, Sanofi's KT-485) or preclinical (KT-200). Solid was considered, since its definition allows strong Phase 2 data awaiting Phase 3 as the one weakness; I take Unproven because a second weakness, the untested long-term safety of the mechanism, is as large as the first, and the grade is meant to fall when in doubt.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "A safety problem from removing STAT6 for years, found in the extension or in Phase 3",
+   "Biosimilar dupilumab from about 2032, zumilokibart and other long-acting antibodies, JAK inhibitors and at least eight other STAT6 drugs hold down share and price",
+   "Exclusivity ends about 2040 on the cautious reading of the patent family, about eight and a half years after launch"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both checkers and the reviewer: one controlled Phase 2b, no Phase 3 started or agreed, no long-term safety for a new kind of drug and a crowded class by launch are more than the one weakness Solid allows, and Oruka, Spyre and Nektar are graded the same way. Exclusivity stays at 2040: the one granted family patent found ends in April 2040 (Google Patents; claims not read), the STAT6 filings are applications, and no term extension is counted, a point on which the tracker's records differ. The commercial checker would take 2043 ($35.77 a share)."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 430,
+  "annualBasis": "My estimate; the company gives no spending guidance. General and administrative cost: $18.7M in Q3 2026, about $75M a year including about $32M of stock compensation (10-Q); I take $90M a year on average to 2033 as corporate and commercial functions grow ahead of a first launch. Research that belongs to none of the modelled lines: Q3 2026 research personnel and overhead were $45.5M ($182M a year, including about $44M of stock compensation), of which I charge about $55M a year to the three owned lines' development costs, leaving about $127M for the platform and discovery; external research outside STAT6 was $31.0M in Q3 ($124M a year), which paid for the KT-579 Phase 1 (now in its line) and discovery, while KT-485 and KT-200 are now paid for by Sanofi and Gilead; I take about $60M a year for discovery and IND-enabling work on at least one new candidate a year. Together about $187M. KT-621 in the type 2 diseases not modelled (eosinophilic esophagitis, chronic spontaneous urticaria, prurigo nodularis, bullous pemphigoid, nasal polyps, COPD): the company speaks of ten or more possible Phase 3 trials and parallel registrational studies; five are in the modelled lines (three in atopic dermatitis, two in asthma), and I charge about $80M a year for the rest, about $530M to mid-2033, or about $105M a trial (my estimate), with no value in the model. Selling, market access and medical affairs before the mid-2031 launch: about $450M from mid-2029 to mid-2031 for a mass-market launch in dermatology (my estimate; the company has no sales force), spread over the 6.6 years from 2026.9 to mid-2033 = about $68M a year. Total $90M + $187M + $80M + $68M = about $425M a year, kept at $430M, the cautious rounding (at $425M the value after costs would be $17.05). Stock compensation, about $75M a year, counts as a cost; without it the figure is about $355M and the value after costs $19.71 a share. Cross-check: the modelled lines' development ($500M to 2031.5, $280M to 2032.75 and $300M to 2035.0) spread evenly is about $194M a year; with $430M that is about $624M a year, against $589M a year of operating cost at the Q3 2026 rate ($147.2M a quarter, including stock compensation), the difference being the Phase 3 programme the offering was raised for. After launch the margin covers selling cost and nothing more is charged here. The figure is more likely low than high. It is today's run-rate plus the launch build-up, as the tracker's convention has it, while the offering was raised for a larger programme: the reviewer's own forward estimate is about $510M a year (range $430M to $600M), mainly because $80M a year is lean for five further Phase 3 trials, and the odds checker reads the guidance given before the offering as about $530M a year. At $530M the value after costs is $13.06 and at $630M $9.26. The trials in type 2 diseases with no line are charged here with no value against them, as the tracker does for every use without a line; without their $80M a year the value after costs would be $19.90, and an illustrative line for those uses ($1,500M peak, 20% odds, launch 2033.5, exclusivity to 2040, no further cost) would add about $1 a share ($34.18).",
+  "untilYear": 2033.5,
+  "untilBasis": "The lead line, KT-621 in atopic dermatitis, is modelled to launch in mid-2031, and the tracker charges corporate cost to the lead launch plus two years, so to mid-2033 (modelled sales of that line are about $194M in 2032, $694M in 2033 and $1,378M in 2034). The line's profit passes the yearly charge only during 2034, so the rule ends the charge a little early: charged to 2034.5 the value after costs would be $15.28. The company says its cash lasts to the first commercial launch, which fits.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. Cash schedule (the second check's, cash in $M) from the balance sheet of 30 Sep 2026, as in the Oruka and Spyre records: start $3,572 (30 Sep 2026 plus the offering). Each year less the spending in cash, $355M (the $430M less about $75M of stock compensation, which uses no cash), and the development of the modelled lines at its full amount, spread evenly to each launch: atopic dermatitis $105M a year to mid-2031, asthma $47M a year to late 2032, KT-579 $36M a year. Cash left at the end of 2026: 3,436; 2027: 2,893; 2028: 2,350; 2029: 1,806; 2030: 1,263; mid-2031, the modelled first launch: 991; end of 2031: 772; 2032: 346; mid-2033: 150. The need to mid-2033 is $3,422M ($2,396M of spending in cash and $1,025M of development) against $3,572M, so on these costs the company needs no new equity, in line with its own statement. Capital spending is small ($1.2M in nine months 2026) and no commitments beyond leases are disclosed. Not counted: interest income (about $15M a quarter before the offering, more after it), Sanofi and Gilead milestones (no dates or amounts per milestone disclosed), and any profit from the first years of sales. The margin is thin, about 4% of the need: $22M a year more spending, or $150M more on the Phase 3 programme, uses it up. At $530M a year the schedule is about $525M short, at $630M about $1,200M short, and with both KT-621 launches a year later about $240M short. The tracker would count new shares at the model value of $33.20, because it is below the share price: about 3.0M shares for each $100M. At that price a raise lifts the printed value after costs ($15.36 with a $525M raise at $530M a year, against $13.06 without one), so nil is also the cautious entry.",
+  "_checkNote": "Both checkers and the reviewer kept $430M a year, counted with stock compensation as a cost, and found nothing charged twice. It is above the run-rate outside the modelled lines (about $395M) and more likely low than high against the programme the offering was raised for: the reviewer's own forward estimate is about $510M, and at $530M the value after costs is $13.06. The end moved from 2033.0 to 2033.5 with the lead launch. No raise: the reviewer's cash schedule from 30 Sep 2026 leaves about $150M in mid-2033, a margin of about 4%; a raise would be counted at the model value and would lift the printed figure, so nil is also the cautious entry. The trials in type 2 diseases with no line stay in the charge with no value against them, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "kt-621-atopic-dermatitis",
+  "drug": "KT-621",
+  "indication": "Moderate to severe atopic dermatitis in adults and adolescents",
+  "evidence": "BROADEN2, a randomized, triple-masked, placebo-controlled Phase 2b in 244 patients, met its primary endpoint at all three doses at week 16 (EASI -64%, -72% and -61% against -27%, each p<0.0001), with EASI-75 of 62% against 22% and vIGA 0/1 of 38% against 11% at the middle dose. That is controlled evidence of a clear effect; the grade is held at Early signal only because the tracker's Strong signal needs a pivotal trial running with an agreed design, and the first Phase 3 is not due to start until mid-2027, subject to alignment with regulators. It would move to Strong signal when that trial doses its first patient in an agreed design.",
+  "vsStandard": "No head-to-head trial. Across trials at week 16, monotherapy: dupilumab EASI-75 51% and 44% against 15% and 12%, IGA 0/1 38% and 36%; lebrikizumab EASI-75 58.8% and 52.1%; upadacitinib 70% to 80% (15 and 30 mg) against 16%; KT-621's middle dose 62% against a higher placebo rate of 22%. So it is level with the injected antibodies and below the JAK inhibitors on skin clearance, as a pill without a JAK inhibitor's safety profile, with conjunctivitis more frequent than on dupilumab (11% to 20% against 10%).",
+  "mechanism": "First in class. STAT6 is the transcription factor downstream of the IL-4 receptor that dupilumab blocks, so the pathway is validated by an approved drug in nine diseases; whether removing STAT6 itself with a degrader is safe for years has not been tested in anyone.",
+  "path": "Phase 3 in atopic dermatitis is guided to start by mid-2027, subject to alignment with regulators; design, size, dose and comparator are not disclosed and no end-of-Phase 2 meeting has been announced. Fast Track. On the record's timeline the NDA follows about mid-2030, with approval about mid-2031.",
+  "risk": "Long-term safety of a first-in-class degrader (the 52-week extension is the first test), an unordered dose response with undisclosed doses, and a Phase 3 effect that may shrink from a 244-patient Phase 2b with a high placebo rate.",
+  "provesIt": {
+   "event": "First Phase 3 patient dosed in an agreed design (guided by mid-2027), then the 52-week BROADEN2 extension data (about the first half of 2028)",
+   "date": "2027-06-30"
+  },
+  "_checkNote": "Kept at Early signal by both checkers and the reviewer: the Phase 2b is controlled and clearly positive, but Strong signal needs a pivotal trial running with an agreed design, and no Phase 3 trial of KT-621 was on ClinicalTrials.gov on 18 Dec 2026. The timeline in the path moved half a year later (NDA about mid-2030, approval about mid-2031)."
+ }
+}

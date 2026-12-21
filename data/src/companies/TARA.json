@@ -1,0 +1,362 @@
+{
+ "ticker": "TARA",
+ "name": "Protara Therapeutics, Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "A New York company whose main drug, TARA-002, is put into the bladder for bladder cancer that no longer responds to BCG; the registrational cohort finishes enrolling at the end of 2026 and a licence application is planned for mid-2028. It also has a near-registration child lymphatic malformation use and intravenous choline in a Phase 2b/3 trial, with about $134M of cash (after an $8.75M purchase of manufacturing assets in November 2026) and no debt.",
+ "whyOnList": "A bacterial immunotherapy from the same source cell bank as OK-432 (Picibanil, used in Japan), given in the bladder as an alternative to BCG; it is also being developed as an injection into cysts for children's lymphatic malformations.",
+ "therapeuticAreas": [
+  "Choline deficiency in adolescents and adults with intestinal failure on long-term parenteral support"
+ ],
+ "market": {
+  "price": 2.47,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 152.08,
+  "sharesBasicM": 98.17,
+  "sharesDilutedM": 99.97,
+  "sharesNote": "Diluted estimate from the underlying research. Update 18 Dec 2026 (daily update): plus 27,002,473 common shares at $2.05 and pre-funded warrants for 9,597,527 shares ($0.001 strike) in the offering priced 16 Dec 2026 (closed 18 Dec), 36.6M added to both counts. Not counted: the 18,300,000 common warrants sold with them, struck at $2.05, which would bring about $37.5M if all were exercised. Cash = $134.35M plus $70.1M expected net proceeds = $204.45M (balance-sheet date kept at 30 Sep 2026).",
+  "cashUSDm": 204.45,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": 0,
+  "runwayGuidance": "Estimated net use of $18.4M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Nothing outside the lines. The $8.75M paid on 4 Nov 2026 (after the balance-sheet date) for the TARA-002 manufacturing assets bought from Novex Innovations is taken off the cash figure. Subcutaneous TARA-002 (preclinical) not valued.",
+ "thesis": {
+  "bull": [
+   "A bacterial immunotherapy from the same source cell bank as OK-432 (Picibanil, used in Japan), given in the bladder as an alternative to BCG; it is also being developed as an injection into cysts for children's lymphatic malformations."
+  ],
+  "bear": [
+   "The 12-month complete response of 43% trails the approved Inlexzo and the coming cretostimogene, and the drug would reach a market with five or six options no earlier than 2029.",
+   "Durability: if the 12-month complete response in the full registrational cohort stays in the 40s, TARA-002 enters a crowded market late with little to set it apart beyond its clean safety record."
+  ],
+  "keyDebate": "Assess correction of choline deficiency and clarity on the pivotal endpoint. Model the bladder business separately against BCG and new competitors."
+ },
+ "assets": [
+  {
+   "id": "tara-002-high-risk-non-muscle-1",
+   "drug": "TARA-002 (BCG-unresponsive bladder cancer)",
+   "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
+   "modality": "biologic",
+   "target": "Local immunotherapy",
+   "mechanism": "Killed Streptococcus pyogenes bacterial cell preparation put into the bladder to provoke a local immune response against the tumour",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned worldwide except Japan and Taiwan (licensed from Chugai); Chugai is owed low single-digit millions at approval and per extra indication; no royalty to Chugai found",
+   "econType": "owned",
+   "econNote": "Wholly owned worldwide except Japan and Taiwan (licensed from Chugai); Chugai is owed low single-digit millions at approval and per extra indication; no royalty to Chugai found",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 430,
+   "peakSalesBasis": "My estimate on the CG Oncology record's figures: 15,000 US BCG-unresponsive patients treated a year x 10% share (a later, fifth or sixth entrant with 43% complete response at 12 months) = 1,500 patients x $260,000 = $390M US, plus 10% ex-US = about $430M",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041.5,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 50,
+   "posRationale": "Registrational single-arm Phase 2 cohort labelled Phase 3: oncology Phase 3 base 45; +10 for the single-arm complete-response design that supported four approvals in this setting and no grade 3 or worse related events; -5 for a 12-month complete response of 43% (15/35) with the cohort still enrolling No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "In patients with BCG-unresponsive carcinoma in situ (79 treated, 56 evaluable; data cut 4 Nov 2026), complete response was 63% at any time (35 of 56), 70% at 6 months (31 of 44) and 43% at 12 months (15 of 35); 68% of 6-month responders (15 of 22) still had a complete response at 12 months, and the Kaplan-Meier estimate of complete response at 12 months was 49%. There is no comparison group. No treatment-related side effects of grade 3 or worse, no serious treatment-related events and no stops for treatment-related events were reported; the common effects were painful urination, bladder spasm, tiredness and urgency.",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Registrational single-arm Phase 2 cohort labelled Phase 3: oncology Phase 3 base 45; +10 for the single-arm complete-response design that supported four approvals in this setting and no grade 3 or worse related events; -5 for a 12-month complete response of 43% (15/35) with the cohort still enrolling"
+   ],
+   "sources": [
+    {
+     "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+    },
+    {
+     "name": "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+    },
+    {
+     "name": "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+    },
+    {
+     "name": "stockanalysis.com TARA quote (shares, analyst target)",
+     "url": "https://stockanalysis.com/stocks/tara/"
+    },
+    {
+     "name": "Protara Third Quarter 2026 Financial Results and Business Update",
+     "url": "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update",
+     "date": "2026-11-06"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
+     "url": "https://clinicaltrials.gov/study/NCT05951179",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "tara-002-high-risk-non-muscle-2",
+   "drug": "TARA-002 (BCG-naive and papillary bladder cancer)",
+   "indication": "High-risk non-muscle invasive bladder cancer in patients who have not had BCG or had it long ago, and papillary-only disease",
+   "modality": "biologic",
+   "target": "Local immunotherapy",
+   "mechanism": "Local immunotherapy",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned as above",
+   "econType": "owned",
+   "econNote": "Wholly owned as above",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate: about half the 3,500 treated patients in the CG Oncology record's BCG-naive line (later entry, no randomised trial now planned) = 1,500 x $200,000 = $300M",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 12,
+   "posRationale": "Oncology Phase 2 base 15; -3 because the randomised Phase 3 (ADVANCED-3) was redesigned on 30 Nov 2026 as an exploratory open-label trial, so no registrational path is set No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Oncology Phase 2 base 15; -3 because the randomised Phase 3 (ADVANCED-3) was redesigned on 30 Nov 2026 as an exploratory open-label trial, so no registrational path is set",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Oncology Phase 2 base 15; -3 because the randomised Phase 3 (ADVANCED-3) was redesigned on 30 Nov 2026 as an exploratory open-label trial, so no registrational path is set"
+   ],
+   "sources": [
+    {
+     "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+    },
+    {
+     "name": "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+    },
+    {
+     "name": "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+    },
+    {
+     "name": "stockanalysis.com TARA quote (shares, analyst target)",
+     "url": "https://stockanalysis.com/stocks/tara/"
+    },
+    {
+     "name": "Protara Third Quarter 2026 Financial Results and Business Update",
+     "url": "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update",
+     "date": "2026-11-06"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
+     "url": "https://clinicaltrials.gov/study/NCT05951179",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "iv-choline-chloride-choline-deficiency-i-3",
+   "drug": "IV choline chloride",
+   "indication": "Choline deficiency in adolescents and adults with intestinal failure on long-term parenteral support",
+   "modality": "small molecule",
+   "target": "Choline replacement",
+   "mechanism": "Choline replacement",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned; royalties of 5.0% to 10.5% of net sales owed to licensors (2025 annual report), so owned margin less about 8",
+   "econType": "owned",
+   "econNote": "Wholly owned; royalties of 5.0% to 10.5% of net sales owed to licensors (2025 annual report), so owned margin less about 8",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate: about 30,000 US patients on long-term parenteral support x 78% choline deficient (THRIVE-1, per 2025 annual report) = 23,400 x 20% treated = about 4,700 x $40,000 a year (price my assumption) = about $190M, plus a little ex-US = $200M",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 65,
+   "posRationale": "Seamless Phase 2b/3 (THRIVE-3): Phase 3 base 55; +5 for orphan and Fast Track designations and a blood-level primary endpoint; -10 because the dose-confirmation interim results (due Q4 2026) were not found and pricing for a nutrient replacement is untested",
+   "keyTrial": "",
+   "efficacy": "Seamless Phase 2b/3 (THRIVE-3): Phase 3 base 55; +5 for orphan and Fast Track designations and a blood-level primary endpoint; -10 because the dose-confirmation interim results (due Q4 2026) were not found and pricing for a nutrient replacement is untested",
+   "safety": "",
+   "evidenceGaps": "Assess correction of choline deficiency and clarity on the pivotal endpoint. Model the bladder business separately against BCG and new competitors.",
+   "nextCatalyst": "Interim dose-confirmation results of the THRIVE-3 trial of IV choline chloride (guided Q4 2026); then STARBORN-1 enrolment complete early Q1 2027 and a rolling licence application for lymphatic malformations in H2 2027",
+   "competition": "Assess correction of choline deficiency and clarity on the pivotal endpoint. Model the bladder business separately against BCG and new competitors.",
+   "risks": [
+    "Assess correction of choline deficiency and clarity on the pivotal endpoint. Model the bladder business separately against BCG and new competitors."
+   ],
+   "sources": [
+    {
+     "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+    },
+    {
+     "name": "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+    },
+    {
+     "name": "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+    },
+    {
+     "name": "stockanalysis.com TARA quote (shares, analyst target)",
+     "url": "https://stockanalysis.com/stocks/tara/"
+    },
+    {
+     "name": "Protara Third Quarter 2026 Financial Results and Business Update",
+     "url": "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update",
+     "date": "2026-11-06"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
+     "url": "https://clinicaltrials.gov/study/NCT05951179",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "tara-002-macrocystic-and-mixe-4",
+   "drug": "TARA-002 (lymphatic malformations)",
+   "indication": "Macrocystic and mixed cystic lymphatic malformations in children",
+   "modality": "biologic",
+   "target": "Local immunotherapy",
+   "mechanism": "Local immunotherapy",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned as above; milestonesUSDm holds my estimate of a rare paediatric disease priority review voucher sale",
+   "econType": "owned",
+   "econNote": "Wholly owned as above; milestonesUSDm holds my estimate of a rare paediatric disease priority review voucher sale",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 60,
+   "peakSalesBasis": "My estimate: 1,400 to 1,800 US cases a year (company, 2025 annual report) x about 40% treated with TARA-002 = about 640 x $75,000 a course (price my assumption) = $48M, plus older patients and ex-US = $60M",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.8,
+   "yearsToPeak": 5,
+   "loeYear": 2040.8,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 100,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 60,
+   "posRationale": "Registrational single-arm Phase 2 (STARBORN-1) labelled Phase 3: rare disease Phase 3 base 65; +5 for Breakthrough Therapy designation and clinical success in 14 of 16; -10 for 20 treated patients only and a manufacturing transfer in-house (Novex purchase, Nov 2026) No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Registrational single-arm Phase 2 (STARBORN-1) labelled Phase 3: rare disease Phase 3 base 65; +5 for Breakthrough Therapy designation and clinical success in 14 of 16; -10 for 20 treated patients only and a manufacturing transfer in-house (Novex purchase, Nov 2026)",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Registrational single-arm Phase 2 (STARBORN-1) labelled Phase 3: rare disease Phase 3 base 65; +5 for Breakthrough Therapy designation and clinical success in 14 of 16; -10 for 20 treated patients only and a manufacturing transfer in-house (Novex purchase, Nov 2026)"
+   ],
+   "sources": [
+    {
+     "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+    },
+    {
+     "name": "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+    },
+    {
+     "name": "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+    },
+    {
+     "name": "stockanalysis.com TARA quote (shares, analyst target)",
+     "url": "https://stockanalysis.com/stocks/tara/"
+    },
+    {
+     "name": "Protara Third Quarter 2026 Financial Results and Business Update",
+     "url": "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update",
+     "date": "2026-11-06"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
+     "url": "https://clinicaltrials.gov/study/NCT05951179",
+     "date": "2026-12-15"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year end 2026",
+   "certainty": "estimated",
+   "event": "Interim dose-confirmation results of the THRIVE-3 trial of IV choline chloride (guided Q4 2026); then STARBORN-1 enrolment complete early Q1 2027 and a rolling licence application for lymphatic malformations in H2 2027",
+   "assetId": "iv-choline-chloride-choline-deficiency-i-3",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 65,
+   "winLooksLike": "Assess correction of choline deficiency and clarity on the pivotal endpoint. Model the bladder business separately against BCG and new competitors.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 19,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $18.4M per quarter.",
+  "untilYear": 2030.8,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 153,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. All four peak sales figures are my estimates; prices for IV choline and the lymphatic malformation use are my assumptions. The voucher value (100) is my estimate and the voucher programme ends for approvals after 30 Sep 2029. Chugai royalty, if any, not found. Whether the 3 Nov 2026 share count includes the 1,599,447 shares from pre-funded warrants exercised after 30 Sep is my reading (59,967,669 at 30 Sep + 1,599,447 = 61,567,116, close to 61,570,351). THRIVE-3 interim results not found as of 15 Dec 2026. 2026-12-18 (daily update): Protara closed a $75.0M offering at $2.05: 27,002,473 shares, pre-funded warrants for 9,597,527 and 18,300,000 warrants struck at $2.05; about $70.1M net (prospectus supplement, 16 Dec 2026, and 8-K, 18 Dec 2026). Cash $134.35M to $204.45M and both share counts up 36.6M. THRIVE-3 interim results are still guided for the fourth quarter of 2026.",
+ "sources": [
+  {
+   "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+  },
+  {
+   "name": "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+  },
+  {
+   "name": "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+  },
+  {
+   "name": "stockanalysis.com TARA quote (shares, analyst target)",
+   "url": "https://stockanalysis.com/stocks/tara/"
+  },
+  {
+   "name": "Protara Third Quarter 2026 Financial Results and Business Update",
+   "url": "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update",
+   "date": "2026-11-06"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
+   "url": "https://clinicaltrials.gov/study/NCT05951179",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "Protara prospectus supplement: $75M offering of shares, pre-funded warrants and warrants, about $70.1M net",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm"
+  },
+  {
+   "name": "Protara 8-K: offering closed",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130921/ea0315933-8k_protara.htm"
+  }
+ ],
+ "_verified": false
+}

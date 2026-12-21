@@ -1,0 +1,362 @@
+{
+ "ticker": "PRQR",
+ "name": "ProQR Therapeutics N.V.",
+ "exchange": "Nasdaq",
+ "hq": "Leiden, Netherlands",
+ "website": "https://www.proqr.com",
+ "status": "independent",
+ "statusNote": "Clinical-stage RNA editing company.",
+ "profile": "clinical_stage",
+ "therapeuticAreas": [
+  "Liver disease",
+  "Genetic disease"
+ ],
+ "market": {
+  "price": 0.77,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 110.5,
+  "sharesBasicM": 143.466,
+  "sharesDilutedM": 147,
+  "cashDate": "2026-09-30",
+  "ltmRevenueUSDm": null,
+  "consensusPriceTargetUSD": null,
+  "analystRatingSummary": "",
+  "sharesNote": "September 30 ordinary shares include June financing and the Lilly placement. Allow 3.5M incremental awards as an estimate. Later equity sales enter the funding test.",
+  "cashUSDm": 110.75,
+  "debtUSDm": 5.47,
+  "debtNote": "€102.986M cash and €5.09M current borrowings translated at $1.0754 per euro. Lease costs included in operating spend.",
+  "quarterlyOpexUSDm": 19.67,
+  "runwayGuidance": "Management expects cash into mid-2028. Q3 operating cash use was €13.6M."
+ },
+ "otherAssetsUSDm": 0,
+ "catalysts": [
+  {
+   "date": "2027-01-08",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Early January 2027",
+   "event": "AX-0811 first two cohort biomarker results",
+   "winLooksLike": "A coherent response across the three bile acid measures, with encouraging tolerability versus AX-0810.",
+   "posPct": 55,
+   "certainty": "guided",
+   "type": "Clinical data",
+   "importance": "high",
+   "assetId": "ax-0811-biliary-atresia",
+   "sourceUrl": "https://www.proqr.com/press-releases/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027",
+   "event": "AX-0422 first patient trial application",
+   "winLooksLike": "Submission supports the proposed start of clinical evaluation.",
+   "posPct": 55,
+   "certainty": "guided",
+   "type": "Regulatory",
+   "importance": "medium",
+   "assetId": "ax-0422-mps-i",
+   "sourceUrl": "https://www.proqr.com/press-releases/proqr-announces-third-quarter-2026-operating-and-financial-results"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "event": "First pediatric NTCP study results in China",
+   "winLooksLike": "Early patient data suggest a tolerable, sustained change in disease-relevant markers.",
+   "posPct": 40,
+   "certainty": "guided",
+   "type": "Clinical data",
+   "importance": "high",
+   "assetId": "ax-0811-biliary-atresia",
+   "sourceUrl": "https://www.proqr.com/press-releases/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease"
+  },
+  {
+   "date": "2027-06-10",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "event": "First AX-0422 patient data",
+   "winLooksLike": "Evidence of restored enzyme activity with manageable safety.",
+   "posPct": 35,
+   "certainty": "guided",
+   "type": "Clinical data",
+   "importance": "medium",
+   "assetId": "ax-0422-mps-i",
+   "sourceUrl": "https://www.proqr.com/press-releases/proqr-announces-third-quarter-2026-operating-and-financial-results"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "event": "Launch of AX-2911 investigator-led human study",
+   "winLooksLike": "First participants enrolled and a credible data timeline.",
+   "posPct": 50,
+   "certainty": "guided",
+   "type": "Trial start",
+   "importance": "medium",
+   "assetId": "ax-2911-mash",
+   "sourceUrl": "https://www.proqr.com/press-releases/proqr-announces-third-quarter-2026-operating-and-financial-results"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027",
+   "event": "Global Phase 2 start subject to regulatory feedback",
+   "winLooksLike": "Agreement on pediatric endpoints and study initiation.",
+   "posPct": 45,
+   "certainty": "guided",
+   "type": "Trial start",
+   "importance": "medium",
+   "assetId": "ax-0811-biliary-atresia",
+   "sourceUrl": "https://www.proqr.com/press-releases/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ax-0811-biliary-atresia",
+   "drug": "AX-0811",
+   "brand": null,
+   "indication": "Biliary atresia",
+   "target": "NTCP (SLC10A1)",
+   "stage": "Phase 1",
+   "peakSalesUSDm": 750,
+   "netMarginPct": 55,
+   "launchYear": 2032,
+   "remainingDevCostUSDm": 155,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Illustrative 12 commercial years before erosion. Patent life and entry dates remain uncertain.",
+   "milestonesUSDm": 0,
+   "codes": "AX-0811 / AX-0810, Axiomer",
+   "modality": "RNA editing oligonucleotide",
+   "rights": "Assumed retained by ProQR as a named internal program. Territory-specific terms need confirmation. No Lilly receipts assigned.",
+   "econType": "owned",
+   "econNote": "Estimated specialty margin after commercial and production costs. No separate platform income.",
+   "designations": "Unverified",
+   "sources": [
+    {
+     "name": "ProQR Q3 operating and financial results",
+     "date": "2026.11.12",
+     "url": "https://www.proqr.com/press-releases/proqr-announces-third-quarter-2026-operating-and-financial-results"
+    },
+    {
+     "name": "NTCP Phase 1 results and next study",
+     "date": "2026.12.09",
+     "url": "https://www.proqr.com/press-releases/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease"
+    }
+   ],
+   "mechanism": "Recruits endogenous ADAR to edit NTCP RNA and reduce bile acid uptake by liver cells.",
+   "stageDetail": "AX-0811 healthy volunteer cohorts 1 and 2 fully enrolled. One franchise including predecessor AX-0810.",
+   "peakSalesBasis": "Assume 3,000 treated patient-years across major markets at $250,000 net. Eligible population, duration after surgery and reimbursement are uncertain.",
+   "posRationale": "Retain the 10% early clinical prior. AX-0810 supports target engagement, but a biomarker change in adults has uncertain relevance to pediatric survival without transplant.",
+   "keyTrial": "AX-0811 first-in-human study in healthy volunteers. AX-0810 is the benchmark.",
+   "efficacy": "AX-0810 changed three bile acid biomarkers in 33 healthy participants, with the strongest activity in the middle cohort and attenuation by week 12. AX-0811 showed liver effects in animal models. Human results pending.",
+   "safety": "One AX-0810 discontinuation for an injection site reaction and no serious adverse events. AX-0811 safety requires separate assessment.",
+   "evidenceGaps": "Evidence of sustained native-liver benefit in infants is missing.",
+   "competition": "Kasai surgery and transplant remain the relevant treatment context. The drug would need to improve outcomes alongside specialist care.",
+   "categoryName": "Biliary atresia",
+   "risks": [
+    "Pediatric translation",
+    "Regulatory design",
+    "Additional financing"
+   ],
+   "nextCatalyst": "Early January 2027 · AX-0811 first two cohort biomarker results"
+  },
+  {
+   "id": "ax-0422-mps-i",
+   "drug": "AX-0422",
+   "brand": null,
+   "indication": "MPS I, Hurler syndrome with W402X",
+   "target": "IDUA",
+   "stage": "Preclinical",
+   "peakSalesUSDm": 350,
+   "netMarginPct": 55,
+   "launchYear": 2034,
+   "remainingDevCostUSDm": 105,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 5,
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2046,
+   "loeBasis": "Illustrative 12 commercial years before erosion. Patent life and entry dates remain uncertain.",
+   "milestonesUSDm": 0,
+   "codes": "AX-0422",
+   "modality": "RNA editing oligonucleotide",
+   "rights": "Assumed retained by ProQR as a named internal program. Territory-specific terms need confirmation. No Lilly receipts assigned.",
+   "econType": "owned",
+   "econNote": "Estimated specialty margin after commercial and production costs. No separate platform income.",
+   "designations": "Unverified",
+   "sources": [
+    {
+     "name": "ProQR Q3 operating and financial results",
+     "date": "2026.11.12",
+     "url": "https://www.proqr.com/press-releases/proqr-announces-third-quarter-2026-operating-and-financial-results"
+    },
+    {
+     "name": "Pipeline expansion and targets",
+     "date": "2026.04.08",
+     "url": "https://www.proqr.com/press-releases/proqr-highlights-pipeline-expansion-and-multiple-upcoming-clinical-catalysts-at-investor-and-analyst-event"
+    },
+    {
+     "name": "Corporate presentation",
+     "date": "2026.05",
+     "url": "https://www.proqr.com/files/2026-05/ProQR-Corporate-Presentation_0.pdf#page=4"
+    }
+   ],
+   "mechanism": "Aims to correct the W402X stop signal on IDUA RNA and restore enzyme production.",
+   "stageDetail": "Clinical trial application planned in early 2027.",
+   "peakSalesBasis": "Assume 1,000 annual treated patients with a suitable genotype at $350,000 net. This is a sizing scenario for a narrow subset.",
+   "posRationale": "Use a 5% discovery-to-launch assumption given genotype constraints and the gap between restoring enzyme activity and improving outcomes.",
+   "keyTrial": "Proposed first patient study in Hurler syndrome.",
+   "efficacy": "Preclinical editing results only. The relevant clinical test is durable improvement in enzyme activity and disease markers.",
+   "safety": "Human safety unknown.",
+   "evidenceGaps": "Clinical benefit and effects beyond the liver remain uncertain.",
+   "competition": "Enzyme replacement and hematopoietic stem cell transplantation.",
+   "categoryName": "Lysosomal storage disorders",
+   "risks": [
+    "Genotype-limited reach",
+    "Tissue exposure"
+   ],
+   "nextCatalyst": "Early 2027 · AX-0422 first patient trial application"
+  },
+  {
+   "id": "ax-2911-mash",
+   "drug": "AX-2911",
+   "brand": null,
+   "indication": "Metabolic dysfunction-associated steatohepatitis (MASH)",
+   "target": "PNPLA3",
+   "stage": "Preclinical",
+   "peakSalesUSDm": 1100,
+   "netMarginPct": 32,
+   "launchYear": 2035,
+   "remainingDevCostUSDm": 145,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 4,
+   "posBaseRatePct": 5,
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2047,
+   "loeBasis": "Illustrative 12 commercial years before erosion. Patent life and entry dates remain uncertain.",
+   "milestonesUSDm": 0,
+   "codes": "AX-2911",
+   "modality": "RNA editing oligonucleotide",
+   "rights": "Assumed retained by ProQR as a named internal program. Territory-specific terms need confirmation. No Lilly receipts assigned.",
+   "econType": "owned",
+   "econNote": "Assume a commercial partner takes a substantial share of future economics and later development costs. No deal assumed signed.",
+   "designations": "Unverified",
+   "sources": [
+    {
+     "name": "ProQR Q3 operating and financial results",
+     "date": "2026.11.12",
+     "url": "https://www.proqr.com/press-releases/proqr-announces-third-quarter-2026-operating-and-financial-results"
+    },
+    {
+     "name": "Pipeline expansion and targets",
+     "date": "2026.04.08",
+     "url": "https://www.proqr.com/press-releases/proqr-highlights-pipeline-expansion-and-multiple-upcoming-clinical-catalysts-at-investor-and-analyst-event"
+    },
+    {
+     "name": "Corporate presentation",
+     "date": "2026.05",
+     "url": "https://www.proqr.com/files/2026-05/ProQR-Corporate-Presentation_0.pdf#page=4"
+    }
+   ],
+   "mechanism": "Aims to modify PNPLA3 RNA in liver cells to address genetic susceptibility to liver injury.",
+   "stageDetail": "First human investigator trial planned in China.",
+   "peakSalesBasis": "100,000 treated patient-years at $11,000 net in an illustrative genetically selected segment. No broader metabolic market included.",
+   "posRationale": "Below the 5% assumption because early human biomarker results may have limited predictive value for fibrosis and established competitors raise the commercial hurdle.",
+   "keyTrial": "Proposed first-in-human study in China.",
+   "efficacy": "No clinical efficacy established.",
+   "safety": "No patient safety readout identified.",
+   "evidenceGaps": "Durability and translation to fibrosis endpoints are unknown.",
+   "competition": "Resmetirom and metabolic therapies.",
+   "categoryName": "MASH",
+   "risks": [
+    "Crowded indication",
+    "Partner required in model"
+   ],
+   "nextCatalyst": "H1 2027 · Launch of AX-2911 investigator-led human study"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ProQR Q3 operating and financial results",
+   "date": "2026.11.12",
+   "url": "https://www.proqr.com/press-releases/proqr-announces-third-quarter-2026-operating-and-financial-results"
+  },
+  {
+   "name": "NTCP Phase 1 results and next study",
+   "date": "2026.12.09",
+   "url": "https://www.proqr.com/press-releases/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease"
+  },
+  {
+   "name": "SEC interim financial statements, September 30",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926125795/prqr-20260930xex99d1.htm"
+  },
+  {
+   "name": "Pipeline expansion and targets",
+   "date": "2026.04.08",
+   "url": "https://www.proqr.com/press-releases/proqr-highlights-pipeline-expansion-and-multiple-upcoming-clinical-catalysts-at-investor-and-analyst-event"
+  },
+  {
+   "name": "Corporate presentation",
+   "date": "2026.05",
+   "url": "https://www.proqr.com/files/2026-05/ProQR-Corporate-Presentation_0.pdf#page=4"
+  },
+  {
+   "name": "ECB USD per euro",
+   "date": "2026.12.14",
+   "url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261214.pdf#page=1"
+  },
+  {
+   "name": "Nasdaq price history via Stock Analysis",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/prqr/history/"
+  }
+ ],
+ "_verified": false,
+ "oneLiner": "ProQR is testing whether editing RNA in liver cells can reduce damage from bile acids in infants with biliary atresia.",
+ "whyOnList": "Early January biomarkers should test whether AI-assisted discovery produced a better second molecule. The larger question is whether children retain liver function.",
+ "otherAssetsNote": "No separate AX-0810 value, Lilly contingent income, platform premium or follow-on liver indications. The cash balance includes prior equity proceeds.",
+ "thesis": {
+  "bull": [
+   "A stronger and longer biomarker response could support a pediatric trial.",
+   "A reproducible editing effect could help establish the platform across targets."
+  ],
+  "bear": [
+   "The first molecule showed waning activity. Liver protection in infants remains unproven.",
+   "A long development period makes funding needs material against the current market capitalization."
+  ],
+  "keyDebate": "Does the second NTCP molecule improve outcomes enough to justify financing a pediatric program?"
+ },
+ "researchNotes": "December 15 review. Sales, margins, development costs, dates and probabilities are analyst scenarios. AI helped identify AX-0811. No prospective AI dose selection was established. All modeled programs share platform risk.",
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 24,
+  "annualBasis": "Annualized Q3 G&A of about $17M plus $7M of unallocated discovery and platform costs. Program-specific clinical spending is separate.",
+  "untilYear": 2033,
+  "untilBasis": "First modeled launch in 2032, allowing a year for initial uptake.",
+  "raiseUSDm": 235,
+  "raiseBasis": "Funding stress assumes €13.6M quarterly operating cash use for 23 quarters through mid-2032, about $336M, less $105M net cash plus a small buffer. Earlier partnering or program cuts could materially reduce issuance."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-15",
+  "checked": false,
+  "assetId": "ax-0811-biliary-atresia",
+  "grade": "Early signal",
+  "evidence": "AX-0810 changed three bile acid biomarkers in 33 healthy participants, with the strongest activity in the middle cohort and attenuation by week 12. AX-0811 showed liver effects in animal models. Human results pending.",
+  "vsStandard": "Kasai surgery and transplant remain the relevant treatment context. The drug would need to improve outcomes alongside specialist care.",
+  "mechanism": "Recruits endogenous ADAR to edit NTCP RNA and reduce bile acid uptake by liver cells.",
+  "path": "First compare AX-0811 with its predecessor, then require evidence of benefit in children.",
+  "risk": "Evidence of sustained native-liver benefit in infants is missing.",
+  "provesIt": {
+   "event": "AX-0811 first two cohort biomarker results",
+   "date": "2027-01-08"
+  }
+ }
+}

@@ -28302,18 +28302,18 @@ window.BT.categories = [
     "ticker": "ENGN",
     "tracked": false,
     "trackedTicker": "",
-    "mechanism": "Non-viral plasmid gene therapy encoding interleukin-12 and an inhibitory RNA against the RIG-I pathway (EG-70)",
+    "mechanism": "Non-viral plasmid gene therapy in chitosan nanoparticles, encoding interleukin-12 and a component that activates RIG-I (EG-70)",
     "modality": "Non-viral gene therapy",
     "status": "Phase 2",
-    "statusDetail": "Pivotal LEGEND Cohort 1 reported 11 Nov 2026; BLA submission to start by end-2026, complete in 1H 2027, potential approval in 2027",
-    "dosing": "Intravesical instillation (induction then maintenance; schedule unverified)",
+    "statusDetail": "Pivotal LEGEND Cohort 1 reported 11 Nov 2026; pre-BLA meeting held, with the FDA aligned on the efficacy-evaluable population; RMAT and Fast Track designations; BLA submission to start by end-2026 and complete in 1H 2027, potential approval in 2027",
+    "dosing": "Intravesical instillation of 50 mL held for a targeted 60 minutes: four instillations in each 12-week cycle for up to four cycles, then two in each 12-week cycle as maintenance for patients in complete response (registry record)",
     "keyTrial": "LEGEND (NCT04752722), Phase 1/2, single-arm, Cohort 1 n=125 enrolled, 120 efficacy-evaluable BCG-unresponsive carcinoma in situ (29 Oct 2026 cut)",
-    "efficacy": "Complete response at any time 56% (120 evaluable); 12-month complete response 24% (up from 13% in April 2026); about 43% of responders kept response 12 months or more and median response duration 10.1 months (both preliminary).",
-    "safety": "Serious treatment-related adverse events 2% among 125 patients assessed.",
+    "efficacy": "Complete response at any time 56% (CI 47 to 65; 120 evaluable); 12-month landmark complete response 24% (CI 16 to 33; 110 assessed), up from 13.3% of 98 at the 21 Apr 2026 cut; Kaplan-Meier duration of response of 12 months or more 43% (preliminary) and median duration 10.1 months. The release does not state the level of its confidence intervals.",
+    "safety": "Among 125 patients: treatment-related adverse events 59%, mostly grade 1 to 2 (fatigue 21%, dysuria 16%, pollakiuria 16%); grade 3 4%, no grade 4 or 5; serious treatment-related events 2%; discontinuation 1%; dose interruption 4%.",
     "differentiation": "Clean safety, but response and 12-month durability trail the other new agents on a cross-trial basis.",
     "annualSalesUSDm": null,
     "salesYear": "",
-    "sourceUrl": "https://www.stocktitan.net/news/ENGN/en-gene-to-initiate-a-bla-submission-for-detalimogene-by-year-end-e8dafn60f9qh.html"
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
    },
    {
     "drug": "durvalumab plus BCG",
@@ -28385,15 +28385,15 @@ window.BT.categories = [
     "mechanism": "Lyophilized Streptococcus pyogenes (Group A, type 3, Su strain) cell preparation instilled in the bladder as an immunotherapy.",
     "modality": "Biologic (bacterial cell immunotherapy)",
     "status": "Phase 2",
-    "statusDetail": "ADVANCED-2 (NCT05951179, registry phase Phase 2, recruiting, registry updated 24 Aug 2026) BCG-unresponsive registrational cohort (Cohort B): the Q3 2026 release (6 Nov 2026) says enrollment is expected to complete in Q4 2026 and reports no new BCG-unresponsive data. Separately, the Phase 3 ADVANCED-3 (NCT07480356, TARA-002 versus investigator's choice of intravesical chemotherapy in BCG-naive high-grade NMIBC) is recruiting, started 29 May 2026. Not approved. Data below are from the 28 Jan 2026 cut (release of 10 Mar 2026).",
+    "statusDetail": "ADVANCED-2 (NCT05951179, registry phase Phase 2, recruiting) BCG-unresponsive registrational cohort (Cohort B): the company expects enrolment to complete by the end of 2026 and a Biologics License Application in mid-2028 (release of 30 Nov 2026). ADVANCED-3 (NCT07480356), registered as a randomised Phase 3 against intravesical chemotherapy in BCG-naive disease, is being redesigned as an exploratory open-label multi-cohort trial with enrolment from H1 2027. Not approved. Data below are from the 4 Nov 2026 cut (release of 30 Nov 2026).",
     "dosing": "Six weekly intravesical instillations (with optional six-dose re-induction), then three weekly instillations every 3 months (maintenance at months 6, 9, 12, 15, 18 and 24 per registry); numeric dose not stated.",
-    "keyTrial": "ADVANCED-2 (NCT05951179), Phase 2, open-label, single-arm; Cohort B BCG-unresponsive high-grade CIS (with or without Ta/T1), 35 evaluable for any-time CR at the 28 Jan 2026 cut; registry enrollment 131 (estimated) across Cohorts A and B.",
-    "efficacy": "Complete response at any time 65.7% (23/35); 68.2% (15/22) at 6 months and 33.3% (5/12) at 12 months; 8 of 13 re-induced patients (61.5%) reached CR at 6 months; Kaplan-Meier probability of holding CR for 6 months among responders 71.1% (95% CI 46.7 to 95.5).",
-    "safety": "Company reports no Grade 3 or higher treatment-related adverse events, no related serious adverse events per investigators and no discontinuations for treatment-related events, but these are not broken out by cohort; most treatment-related events were Grade 1; common events were dysuria, bladder spasm, fatigue and urgency.",
-    "differentiation": "Office-based instillation with a clean reported safety profile, but any-time CR trails TAR-200 and 12-month CR is 5 of 12 in a small subset.",
+    "keyTrial": "ADVANCED-2 (NCT05951179), Phase 2, open-label, single-arm; Cohort B BCG-unresponsive high-grade carcinoma in situ (with or without Ta/T1), 79 treated (42%, 33/79, had a prior non-BCG therapy) and 56 evaluable at the 4 Nov 2026 cut; central pathology with a mandatory month-3 biopsy; registrational cohort of 75 to 100 patients; registry enrollment 131 (estimated) across Cohorts A and B.",
+    "efficacy": "Complete response at any time 63% (35/56); landmark 70% (31/44) at 6 months and 43% (15/35) at 12 months; 68% (15/22) of 6-month responders still in complete response at 12 months; Kaplan-Meier estimate of complete response at 12 months 49% (95% CI 32.8 to 64.5); 65% (15/23) of re-induced patients reached complete response at 6 months.",
+    "safety": "Company reports no Grade 3 or higher treatment-related adverse events, no serious treatment-related adverse events and no discontinuations for treatment-related events; most treatment-related events were Grade 1 and transient; common events were dysuria, bladder spasm, fatigue, urgency, haematuria and frequency. Event rates are not given.",
+    "differentiation": "Office-based instillation with a clean reported safety profile, but any-time CR trails TAR-200 and cretostimogene on a cross-trial basis, and the 12-month landmark is 15 of 35 at an interim cut.",
     "annualSalesUSDm": null,
     "salesYear": "Not marketed",
-    "sourceUrl": "https://www.stocktitan.net/news/TARA/protara-therapeutics-announces-fourth-quarter-and-full-year-2025-ibquo5rod8l4.html",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm",
     "sweep": true
    },
    {
@@ -28457,8 +28457,8 @@ window.BT.categories = [
      },
      {
       "drug": "TARA-002 (BCG-unresponsive)",
-      "value": 65.7,
-      "note": "ADVANCED-2 Cohort B, Phase 2 interim, 23/35 evaluable, company release; response definition may differ from TAR-200's",
+      "value": 62.5,
+      "note": "ADVANCED-2 Cohort B, Phase 2 interim, 35/56 evaluable at the 4 Nov 2026 cut (the release rounds to 63%), company release of 30 Nov 2026; response definition may differ from TAR-200's",
       "tracked": false,
       "sweep": true
      },
@@ -28600,12 +28600,12 @@ window.BT.categories = [
     "whyItMatters": "First randomized data for a targeted intravesical device in NMIBC, including the intermediate-risk setting where cretostimogene has PIVOT-006."
    },
    {
-    "date": "2028-04-30",
-    "dateLabel": "Apr 2028 (estimated primary completion)",
+    "date": "2028-06-30",
+    "dateLabel": "Mid-2028 (company guidance)",
     "company": "Protara Therapeutics",
     "drug": "TARA-002",
-    "event": "Phase 3 versus intravesical chemotherapy in BCG-naive high-grade NMIBC (NCT07480356, n=284, started May 2026) primary completion; BCG-unresponsive registrational cohort enrollment due to finish by end-2026",
-    "whyItMatters": "Another BCG-naive challenger; Phase 2 showed 72% complete response at any time and 55% at 12 months in about 31 patients, below cretostimogene's 83.7% Cohort A rate on a cross-trial basis."
+    "event": "Biologics License Application for BCG-unresponsive carcinoma in situ (ADVANCED-2 Cohort B; enrolment due to complete by end-2026). The Phase 3 in BCG-naive high-grade NMIBC (NCT07480356, n=284 and primary completion April 2028 on the registry) is being redesigned as an exploratory open-label multi-cohort trial with enrolment from H1 2027",
+    "whyItMatters": "A later entrant in BCG-unresponsive disease: complete response at any time 63% (35/56) and 43% (15/35) at 12 months at the 4 Nov 2026 cut, below cretostimogene's 75.5% on a cross-trial basis. In BCG-naive disease the Phase 2 showed 72% complete response at any time and 55% at 12 months in about 31 patients, below cretostimogene's 83.7% Cohort A rate on a cross-trial basis, and the randomised Phase 3 there is being redesigned as an exploratory trial."
    }
   ],
   "sources": [
@@ -28710,6 +28710,26 @@ window.BT.categories = [
     "url": "https://www.stocktitan.net/news/ENGN/en-gene-to-initiate-a-bla-submission-for-detalimogene-by-year-end-e8dafn60f9qh.html"
    },
    {
+    "name": "enGene: LEGEND Cohort 1 update and BLA plan (release as filed with the SEC)",
+    "date": "2026.11.11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+   },
+   {
+    "name": "enGene 8-K of 7 May 2026 (12-month complete response 13.3% of 98 at the 21 Apr 2026 cut)",
+    "date": "2026.05.07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486d8k.htm"
+   },
+   {
+    "name": "NCI Drug Dictionary: detalimogene voraplasmid (EG-70), what the plasmid encodes",
+    "date": "2026.12.15",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-drug/def/detalimogene-voraplasmid"
+   },
+   {
+    "name": "ClinicalTrials.gov: LEGEND (NCT04752722), schedule",
+    "date": "2026.12.15",
+    "url": "https://clinicaltrials.gov/study/NCT04752722"
+   },
+   {
     "name": "Protara press release index (TARA-002 ADVANCED-2, Q3 2026)",
     "date": "2026.11.06",
     "url": "https://www.stocktitan.net/news/TARA/"
@@ -28765,6 +28785,21 @@ window.BT.categories = [
     "url": "https://www.stocktitan.net/news/TARA/protara-therapeutics-announces-third-quarter-2026-financial-results-na0bztt9uve8.html"
    },
    {
+    "name": "Protara 8-K: TARA-002 ADVANCED-2 BCG-unresponsive data at the 4 Nov 2026 cut, ADVANCED-3 redesign",
+    "date": "2026.11.30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+   },
+   {
+    "name": "Protara release of 30 Nov 2026 (Cohort B, registrational cohort of 75 to 100 patients)",
+    "date": "2026.11.30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea031384701ex99-2.htm"
+   },
+   {
+    "name": "Protara presentation of 30 Nov 2026 (ADVANCED-3 redesign as a multi-cohort trial)",
+    "date": "2026.11.30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea031384701ex99-4.htm"
+   },
+   {
     "name": "ClinicalTrials.gov ADVANCED-2 NCT05951179",
     "date": "2026.08.24",
     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05951179"
@@ -28805,7 +28840,7 @@ window.BT.categories = [
     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07468851"
    }
   ],
-  "researchNotes": "Verified against opened pages: Inlexzo, Anktiva, Adstiladrin, Zusduri and Keytruda label figures; POTOMAC and KEYNOTE-057 abstracts; BOND-003 Lancet Oncology abstract; Imfinzi BCG approval date (28 May 2026); PIVOT-006, LEGEND, UTOPIA and QUILT-2.005 releases; ClinicalTrials.gov entries. Unverified: Adstiladrin sales (Ferring pages returned 403), Keytruda 2025 sales, the BJU International re-analysis and Cohort CX/Cohort A numbers (company record only), the 10% Anktiva progression figure, TAR-210 Phase 1 response rates, BCG carcinoma in situ response (about 70%) and BCG supply, detalimogene dosing, the 75% non-muscle-invasive share and 500,000 worldwide cases. Inlexzo sales come from a secondary summary of the 13 Oct 2026 call. Metrics are cross-trial comparisons of single-arm studies; Keytruda and Zusduri were dropped from the charts for non-comparable timepoint and population. Left out: sasanlimab (Pfizer; CREST Phase 3 positive, EU application withdrawn Feb 2026 per one search result, no US approval seen on the FDA list and US filing status unconfirmed), valrubicin, UGN-103 as a row (kept as catalyst), Verity-BCG, Alpha1H, TARA-002 and NDV-01 as rows (in catalysts), Chinese-sponsor agents.",
+  "researchNotes": "Verified against opened pages: Inlexzo, Anktiva, Adstiladrin, Zusduri and Keytruda label figures; POTOMAC and KEYNOTE-057 abstracts; BOND-003 Lancet Oncology abstract; Imfinzi BCG approval date (28 May 2026); PIVOT-006, LEGEND, UTOPIA and QUILT-2.005 releases; ClinicalTrials.gov entries. Unverified: Adstiladrin sales (Ferring pages returned 403), Keytruda 2025 sales, the BJU International re-analysis and Cohort CX/Cohort A numbers (company record only), the 10% Anktiva progression figure, TAR-210 Phase 1 response rates, BCG carcinoma in situ response (about 70%) and BCG supply, the 75% non-muscle-invasive share and 500,000 worldwide cases. Inlexzo sales come from a secondary summary of the 13 Oct 2026 call. Metrics are cross-trial comparisons of single-arm studies; Keytruda and Zusduri were dropped from the charts for non-comparable timepoint and population. Left out: sasanlimab (Pfizer; CREST Phase 3 positive, EU application withdrawn Feb 2026 per one search result, no US approval seen on the FDA list and US filing status unconfirmed), valrubicin, UGN-103 as a row (kept as catalyst), Verity-BCG, Alpha1H, TARA-002 and NDV-01 as rows (in catalysts), Chinese-sponsor agents. Update of 15 Dec 2026: the TARA-002 row, its complete response value and the Protara event were updated from the company's 30 Nov 2026 release (4 Nov 2026 cut), and the detalimogene row was re-read against enGene's 11 Nov 2026 release and its 8-K of 7 May 2026; a second reader checked each updated figure against the filings at the SEC. The detalimogene mechanism line was corrected the same day (the RNA component activates RIG-I, per the National Cancer Institute's drug dictionary; the line had said it inhibits that pathway), and its schedule was read from the registry record (NCT04752722), which takes it off the unverified list. Both companies were added to the Candidates tab the same day.",
   "phase2Sweep": {
    "date": "2026-11-27",
    "checked": true,
@@ -28818,9 +28853,9 @@ window.BT.categories = [
     {
      "drug": "TARA-002 (BCG-unresponsive)",
      "metric": "Complete response at any time, BCG-unresponsive carcinoma in situ (single-arm trials)",
-     "value": 65.7,
-     "detail": "ADVANCED-2 Cohort B (NCT05951179), Phase 2, 23/35 evaluable BCG-unresponsive high-grade CIS patients (with or without Ta/T1), company release of 10 Mar 2026 (data cut 28 Jan 2026), interim and company-reported, enrollment ongoing. Registry primary outcome is high-grade CR at any time by central pathology, which may differ from the cystoscopy-plus-cytology CR definition used for TAR-200; the release does not give its own CR definition.",
-     "sourceUrl": "https://www.stocktitan.net/news/TARA/protara-therapeutics-announces-fourth-quarter-and-full-year-2025-ibquo5rod8l4.html"
+     "value": 62.5,
+     "detail": "ADVANCED-2 Cohort B (NCT05951179), Phase 2, 35/56 evaluable BCG-unresponsive high-grade CIS patients (with or without Ta/T1), company release of 30 Nov 2026 (data cut 4 Nov 2026; the release rounds to 63%), interim and company-reported, enrollment ongoing. The sweep of 27 Nov 2026 added 65.7% (23/35, release of 10 Mar 2026, data cut 28 Jan 2026); the figure was updated on 15 Dec 2026 and a second reader checked it against the release. Registry primary outcome is high-grade CR at any time by central pathology, which may differ from the cystoscopy-plus-cytology CR definition used for TAR-200; the 30 Nov 2026 release describes central pathology review with a mandatory biopsy at month 3.",
+     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
     },
     {
      "drug": "Ruvidar (TLD-1433) photodynamic therapy",
@@ -29029,8 +29064,8 @@ window.BT.categories = [
     {
      "trial": "TARA-002 Phase 3 (NCT07480356)",
      "comparison": "TARA-002 versus investigator's choice of intravesical chemotherapy, BCG-naive high-grade NMIBC, n=284",
-     "status": "Recruiting",
-     "readout": "Primary completion 2028-04",
+     "status": "Recruiting on the registry; on 30 Nov 2026 the company said it is redesigning the trial as an exploratory open-label multi-cohort trial, with enrolment under the new design from H1 2027",
+     "readout": "Primary completion 2028-04 on the registry, not yet updated for the redesign",
      "result": "Not yet reported.",
      "sourceUrl": "https://clinicaltrials.gov/study/NCT07480356"
     },

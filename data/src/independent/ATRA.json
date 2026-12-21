@@ -1,0 +1,79 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Atara Biotherapeutics, Inc.",
+  "drug": "Tab-cel royalties outside Europe",
+  "lane": "Filed",
+  "path": "franchise",
+  "cash": 9.9,
+  "debt": 9,
+  "adjustment": -2,
+  "shares": 15.47,
+  "current": 0,
+  "launch": 2027,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    48,
+    168,
+    360
+  ],
+  "margin": [
+    11,
+    16,
+    20
+  ],
+  "spend": 6,
+  "fixed": 5,
+  "erosion": [
+    2037,
+    2039,
+    2041
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    15,
+    44,
+    70
+  ],
+  "fallback": 6,
+  "unit": 240000,
+  "basis": "Non-European courses on partner sales",
+  "milestoneYear": 2027,
+  "milestone": 31,
+  "bridge": "Starting liquidity $9.9M (2026-09), less $9M in debt and claims. Reserve the contingent $9M payment to HealthCare Royalty conservatively. The share count includes 5.23M pre-funded equivalents. I assume $2M of cash use through year-end 2026. 15.47M shares on the tracker’s share basis.",
+  "evidence": "ALLELE reported 22 responses in 43 patients without a concurrent control. Two FDA setbacks make the resubmission riskier than a typical filed application.",
+  "thesis": "An approval milestone could finance the remaining company. Long-term value then depends on the royalty retained after other claims.",
+  "watch": "Check the March 31, 2027 FDA decision, label restrictions and actual timing of any $31M payment from Pierre Fabre.",
+  "economics": "The $168M base peak represents about 700 annual units at an assumed $240,000 net each. The base case assumes 700 non-European courses per year. I use a 16% net royalty proxy before the model’s 2% reserve and add the taxable $31M approval milestone only on success. I exclude European receipts pledged to HealthCare Royalty.",
+  "method": "I use 44% odds of a commercial launch. Failure consumes $6M in present value, including work through a decision and wind-down. I model 5 years to peak, with 84% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $6M in 2027 toward $5M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Atara Biotherapeutics Announces Third Quarter 2026 Financial Results and Operational Progres",
+      "https://investors.atarabio.com/news-events/press-releases/detail/391/atara-biotherapeutics-announces-third-quarter-2026"
+    ],
+    [
+      "Atara 10-Q for the quarter ended 30 Sep 2026",
+      "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125192/tmb-20260930x10q.htm"
+    ],
+    [
+      "Atara Q3 2026 results release (10 Nov 2026)",
+      "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125171/tmb-ex99d1.htm"
+    ],
+    [
+      "Atara prospectus supplement for at-the-market offering (10 Dec 2026)",
+      "https://www.sec.gov/Archives/edgar/data/1604464/000110465926136275/tm2629234-3_424b3.htm"
+    ],
+    [
+      "Atara 10-K for 2025",
+      "https://www.sec.gov/Archives/edgar/data/1604464/000119312526108361/atra-20251231.htm"
+    ],
+    [
+      "Complete response letter release",
+      "https://www.sec.gov/Archives/edgar/data/1604464/000119312526010342/d34257dex991.htm"
+    ]
+  ]
+}

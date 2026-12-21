@@ -17,10 +17,10 @@
   "price": 110.38,
   "priceDate": "2026-11-25",
   "marketCapUSDm": 7218,
-  "sharesBasicM": 65.396,
-  "sharesDilutedM": 80.2,
-  "sharesNote": "Basic = 65,395,553 common shares at 9 Nov 2026 (10-Q cover). That is 64,306,981 at 30 Sep 2026 plus 700,000 shares sold after quarter end under the $350M at-the-market (ATM) program (net proceeds $68.9M, about $100 per share gross; $280.4M of capacity left) plus about 0.39M from option exercises. Diluted adds about 14.6M net shares by the treasury method at $110.38 on roughly 21.9M options (22,266,668 at 30 Sep 2026 at a $36.09 weighted-average exercise price, less about 0.39M exercised since) and 0.14M unvested restricted shares. The pool includes 2021 long-term performance incentive plan options whose vesting terms I could not open, so 80.2M is an upper-end estimate. No pre-funded warrants or convertibles. Cash = $88.7M at 30 Sep 2026 plus $68.9M ATM net proceeds.",
-  "cashUSDm": 157.6,
+  "sharesBasicM": 69.396,
+  "sharesDilutedM": 84.2,
+  "sharesNote": "Basic = 65,395,553 common shares at 9 Nov 2026 (10-Q cover). That is 64,306,981 at 30 Sep 2026 plus 700,000 shares sold after quarter end under the $350M at-the-market (ATM) program (net proceeds $68.9M, about $100 per share gross; $280.4M of capacity left) plus about 0.39M from option exercises. Diluted adds about 14.6M net shares by the treasury method at $110.38 on roughly 21.9M options (22,266,668 at 30 Sep 2026 at a $36.09 weighted-average exercise price, less about 0.39M exercised since) and 0.14M unvested restricted shares. The pool includes 2021 long-term performance incentive plan options whose vesting terms I could not open, so 80.2M is an upper-end estimate. No pre-funded warrants or convertibles. Cash = $88.7M at 30 Sep 2026 plus $68.9M ATM net proceeds. Update 18 Dec 2026 (daily update): plus 4,000,000 common shares at $126.00 (3,478,261 in the offering priced 16 Dec 2026 and the underwriters' 521,739-share option, exercised in full; closed 18 Dec), added to both counts. Cash = $157.6M plus $475.9M estimated net proceeds, option included = $633.5M (balance-sheet date kept at 30 Sep 2026).",
+  "cashUSDm": 633.5,
   "cashDate": "2026-09-30",
   "debtUSDm": 100,
   "debtNote": "$100M liability from the December 2019 sale of future royalties to Baker Bros. Advisors (funded 4 Feb 2020): a capped 4.5% royalty on tarcocimab net sales that ends once Baker has received 4.5 times the $100M funded ($450M implied). There is no repayment obligation other than royalties, and Kodiak may repurchase the royalty for 4.5 times funding less amounts paid. Carried at $100M with no imputed interest. No term loans or convertibles. Operating lease liabilities of $46.6M are excluded.",
@@ -135,7 +135,7 @@
    "target": "IL-6 and VEGF",
    "mechanism": "High-strength (100 mg/mL) unconjugated bispecific protein that inhibits interleukin-6 and traps VEGF to restore the blood-retinal barrier.",
    "stage": "Phase 3",
-   "stageDetail": "PEAK (n=600) and PINNACLE (n=300) are recruiting; the first 300 PEAK patients (Pivotal Analysis 1) are fully enrolled with topline due December 2026, the second 600-patient cohort is guided to finish enrolling in Q4 2026, and its topline (Pivotal Analysis 2) is guided for Q2 2027.",
+   "stageDetail": "PEAK Pivotal Analysis 1 (first 300 patients) met its primary and key secondary endpoints on 15 Dec 2026: BCVA gain at week 24 of 15.2 letters (5 mg) and 12.3 letters (10 mg) vs 2.2 on sham; 57.1% and 51.1% gained 15 letters or more vs 3.9%; no intraocular inflammation events. Pivotal Analysis 2 (600 patients across PEAK and PINNACLE) is next; no FDA position on filing on one analysis is disclosed.",
    "designations": "None disclosed in sources reviewed",
    "rights": "Kodiak owns worldwide rights; no royalty burden identified (the Baker Bros. royalty covers tarcocimab only).",
    "econType": "owned",
@@ -150,8 +150,8 @@
    "loeBasis": "12 years of US biologic exclusivity from an assumed approval in the first half of 2028. Patent expiries unverified.",
    "remainingDevCostUSDm": 90,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 65,
-   "posApprovalPct": 50,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 75,
    "posBaseRatePct": 50,
    "posRationale": "Phase 3 follows an open-label Phase 1b (APEX, about 54 patients), which normally implies 35 to 50%. Adjusted up for a large effect size (more than half of patients gained 15 or more letters), monthly high-dose treatment, a sham comparator, a continuous BCVA endpoint, and partial class validation from Roche's anti-IL-6 vamikibart. Adjusted down for no controlled data, sham-arm improvement that hurt vamikibart, and vamikibart's split Phase 3 record. Approval also needs the second analysis, which adds milder PINNACLE patients, and a clean review: 65% x about 85% x about 90% = about 50%.",
    "keyTrial": "PEAK (NCT06990399, n=600; central subfield thickness 400 microns or more, BCVA 25 to 70 letters) and PINNACLE (NCT06996080, n=300; 320 to under 400 microns): randomized, double-masked, sham-controlled Phase 3 superiority studies of KSI-101 5 mg and 10 mg monthly for six doses then individualized. Primary endpoint is mean BCVA change from day 1 to the average of weeks 20 and 24. Pivotal Analysis 1 = PEAK patients 1 to 300; Pivotal Analysis 2 = PEAK 301 to 600 plus PINNACLE 1 to 300.",
@@ -425,32 +425,6 @@
  ],
  "catalysts": [
   {
-   "date": "2026-12-17",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "December 2026 (CEO: before Christmas)",
-   "certainty": "guided",
-   "event": "KSI-101 PEAK Pivotal Analysis 1 topline (first 300 patients, primary endpoint at the average of weeks 20 and 24) in macular edema secondary to inflammation",
-   "assetId": "ksi-101-mesi",
-   "type": "Phase 3 readout",
-   "importance": "high",
-   "posPct": 65,
-   "winLooksLike": "Both doses beat sham on mean BCVA change by roughly 8 letters or more, at least 50% of treated patients gain 15 letters with sham in single digits to low teens, and no inflammation or vasculitis signal.",
-   "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
-  },
-  {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "Q4 2026",
-   "certainty": "guided",
-   "event": "Enrollment completion of the second KSI-101 pivotal cohort (600 patients across PEAK and PINNACLE)",
-   "assetId": "ksi-101-mesi",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 90,
-   "winLooksLike": "Company confirms full enrollment by 31 Dec 2026, which keeps the Q2 2027 topline on schedule.",
-   "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
-  },
-  {
    "date": "2026-12-20",
    "windowEnd": "2026-12-31",
    "dateLabel": "Q4 2026 (by year end)",
@@ -462,19 +436,6 @@
    "posPct": 85,
    "winLooksLike": "Company confirms a complete BLA was submitted by 31 Dec 2026 covering all three indications.",
    "sourceUrl": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-recent-business-highlights-and-third-x3zuwhnem6ey.html"
-  },
-  {
-   "date": "2027-01-15",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "After PEAK readout (est. Dec 2026 to Q1 2027)",
-   "certainty": "estimated",
-   "event": "Follow-on equity financing to fund about 18 months of operations and launch preparation",
-   "assetId": "",
-   "type": "Other",
-   "importance": "medium",
-   "posPct": 85,
-   "winLooksLike": "A raise of $400M or more priced near the market that removes the going-concern language and funds the Zenkuda launch.",
-   "sourceUrl": "https://stockanalysis.com/stocks/kod/transcripts/801026-ubs-global-biopharma-conference-2026/"
   },
   {
    "date": "2027-02-28",
@@ -683,9 +644,29 @@
    "name": "Kodiak press-release index",
    "date": "2026.11.12",
    "url": "https://www.stocktitan.net/news/KOD/"
+  },
+  {
+   "name": "Kodiak release: Keyzelody (KSI-101) meets primary and key secondary endpoints in PEAK (via StockTitan, 2026-12-15)",
+   "date": "2026.12.16",
+   "url": "https://www.stocktitan.net/news/KOD/keyzelody-tm-ksi-101-meets-primary-and-key-secondary-endpoints-in-lhelwqe9yiod.html"
+  },
+  {
+   "name": "Kodiak release: proposed public offering of common stock (via StockTitan, 2026-12-15)",
+   "date": "2026.12.16",
+   "url": "https://www.stocktitan.net/news/KOD/kodiak-sciences-announces-proposed-public-offering-of-common-j9pvisugqm8t.html"
+  },
+  {
+   "name": "Kodiak final prospectus supplement: shares at $126.00, about $475.9M net with the option",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526501548/d184221d424b5.htm"
+  },
+  {
+   "name": "Kodiak 8-K: offering of 4,000,000 shares completed, option exercised in full",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/d134209d8k.htm"
   }
  ],
- "researchNotes": "Model check: with the corrected inputs I estimate about $3.6B of risk-adjusted asset value (Zenkuda wet AMD about $1.85B, diabetic retinopathy $0.56B, RVO $0.2B, KSI-101 $0.85B, KSI-501 $0.15B) plus $158M cash less the $100M royalty liability, about $3.7B or roughly $46 per diluted share, about 58% below the $110.38 price. I checked share count, cash, debt, worldwide versus company sales, margins and launch timing. The one input error was the margin basis: the draft assumed a hypothetical ex-US partner paying a 20% royalty, which no source supports; I moved all lines to wholly owned economics (51 to 58%). The gap survives. To close it the market must assume Zenkuda peak sales near $4B to $5B across indications (a Vabysmo-scale launch), KSI-101 near $2B, a lower discount rate, or a takeout premium. The stock closed at $32.35 on 25 Sep 2026, the last session before DAYBREAK. Sell-side targets run $103 to $150 (stockanalysis.com); I found no published peak-sales consensus. A positive PEAK would lift my KSI-101 approval odds to about 75% and add roughly $5 per share, which still leaves a wide gap. The model also ignores dilution from the coming raise.\nUnverified: (1) BLA status: no submission announced by 25 Nov 2026; guidance is year-end 2026. No FDA goal date exists; the December 2027 decision date is my inference from a standard 12-month review. (2) The CEO's statement that Roche filed vamikibart 0.25 mg with a July 2027 FDA goal date; Roche and Genentech pipeline pages did not load the detail. SANDCAT and MEERKAT are listed as completed on ClinicalTrials.gov with no posted results; the one-positive, one-negative description comes from the UBS analyst. (3) FDA written agreement on formulation bridging and a single three-indication filing rests on CEO remarks at Jefferies on 16 Nov 2026, not an FDA document. (4) Patent expiries; loss-of-exclusivity years use 12-year biologic exclusivity. (5) Vesting terms of the 2021 long-term performance incentive plan options; the diluted count treats all options as exercisable. (6) Peak sales and remaining development costs are my builds. (7) The 1M US patient figure in the diabetic retinopathy build and the $4.5B DME market size. (8) Vabysmo sales and label details come from management and analyst comments at UBS, not Roche filings. (9) BEACON ocular inflammation and cataract rates and the GLOW1 safety table.\nConflicts: DAYBREAK size is 667 on ClinicalTrials.gov, 444 and 447 per pairwise comparison on the company site, and 225 per arm on the call; these agree at about 222 to 225 per arm. The KSI-501 DAYBREAK endpoint is week 48 on ClinicalTrials.gov and the average of weeks 40, 44 and 48 in the press release; the ALTO endpoint is week 52 on ClinicalTrials.gov and the average of weeks 48 and 52 in the press release. The press releases are more specific and I use them. BioPharma Dive (28 Sep 2026) says Kodiak expects to file KSI-501 in late 2027, while the CEO said on 16 Nov 2026 that the third BLA is \"maybe 2028\" and the Q3 release gives no date; I use the CEO. GLEAM and GLIMMER sizes are 460 and 457 in the 2023 8-K and 460 and 459 on ClinicalTrials.gov. Share counts differ by source (finviz 64.31M, stockanalysis 65.26M, 10-Q cover 65.40M); the 10-Q cover is used. Finviz shows a different analyst count from stockanalysis; stockanalysis is used. stockanalysis lists $46.6M of total debt, which is operating leases, not borrowings.\nRoyalty treatment: the Baker Bros. obligation is $100M in debt plus about a 1.3 point margin haircut on Zenkuda lines for the rest of the $450M cap, to avoid double counting.\nKSI-101 filing path: the Q3 release ties a Q2 2027 BLA to the first Phase 3 results. The CEO said on 16 Nov 2026 that Kodiak could file in April 2027 on a single study, or wait and file mid-2027 with 48-week safety from the first cohort plus the second analysis. No FDA position is disclosed.\nLeft out: KSI-501 in wet AMD (non-inferior, numerically behind aflibercept, post-hoc subgroup work planned, no stated registrational path), triplet conjugate programs and other preclinical work. Tarcocimab has no DME path after GLEAM and GLIMMER failed in 2023. The vamikibart FDA decision is not listed as a catalyst because the date is unverified.\nOther context: finviz lists Baker Bros. Advisors (a director-affiliated holder and the royalty counterparty) buying about 247,000 shares at $98.51 on 4 to 5 Nov 2026, and the CFO selling 30,000 shares at $90.01 on 21 Oct 2026.\nAccess notes: ir.kodiak.com returned 403, so no corporate deck was opened; the EDGAR full-text 10-Q was truncated by the fetcher, so equity figures come from the filing's XBRL detail pages.",
+ "researchNotes": "Model check: with the corrected inputs I estimate about $3.6B of risk-adjusted asset value (Zenkuda wet AMD about $1.85B, diabetic retinopathy $0.56B, RVO $0.2B, KSI-101 $0.85B, KSI-501 $0.15B) plus $158M cash less the $100M royalty liability, about $3.7B or roughly $46 per diluted share, about 58% below the $110.38 price. I checked share count, cash, debt, worldwide versus company sales, margins and launch timing. The one input error was the margin basis: the draft assumed a hypothetical ex-US partner paying a 20% royalty, which no source supports; I moved all lines to wholly owned economics (51 to 58%). The gap survives. To close it the market must assume Zenkuda peak sales near $4B to $5B across indications (a Vabysmo-scale launch), KSI-101 near $2B, a lower discount rate, or a takeout premium. The stock closed at $32.35 on 25 Sep 2026, the last session before DAYBREAK. Sell-side targets run $103 to $150 (stockanalysis.com); I found no published peak-sales consensus. A positive PEAK would lift my KSI-101 approval odds to about 75% and add roughly $5 per share, which still leaves a wide gap. The model also ignores dilution from the coming raise.\nUnverified: (1) BLA status: no submission announced by 25 Nov 2026; guidance is year-end 2026. No FDA goal date exists; the December 2027 decision date is my inference from a standard 12-month review. (2) The CEO's statement that Roche filed vamikibart 0.25 mg with a July 2027 FDA goal date; Roche and Genentech pipeline pages did not load the detail. SANDCAT and MEERKAT are listed as completed on ClinicalTrials.gov with no posted results; the one-positive, one-negative description comes from the UBS analyst. (3) FDA written agreement on formulation bridging and a single three-indication filing rests on CEO remarks at Jefferies on 16 Nov 2026, not an FDA document. (4) Patent expiries; loss-of-exclusivity years use 12-year biologic exclusivity. (5) Vesting terms of the 2021 long-term performance incentive plan options; the diluted count treats all options as exercisable. (6) Peak sales and remaining development costs are my builds. (7) The 1M US patient figure in the diabetic retinopathy build and the $4.5B DME market size. (8) Vabysmo sales and label details come from management and analyst comments at UBS, not Roche filings. (9) BEACON ocular inflammation and cataract rates and the GLOW1 safety table.\nConflicts: DAYBREAK size is 667 on ClinicalTrials.gov, 444 and 447 per pairwise comparison on the company site, and 225 per arm on the call; these agree at about 222 to 225 per arm. The KSI-501 DAYBREAK endpoint is week 48 on ClinicalTrials.gov and the average of weeks 40, 44 and 48 in the press release; the ALTO endpoint is week 52 on ClinicalTrials.gov and the average of weeks 48 and 52 in the press release. The press releases are more specific and I use them. BioPharma Dive (28 Sep 2026) says Kodiak expects to file KSI-501 in late 2027, while the CEO said on 16 Nov 2026 that the third BLA is \"maybe 2028\" and the Q3 release gives no date; I use the CEO. GLEAM and GLIMMER sizes are 460 and 457 in the 2023 8-K and 460 and 459 on ClinicalTrials.gov. Share counts differ by source (finviz 64.31M, stockanalysis 65.26M, 10-Q cover 65.40M); the 10-Q cover is used. Finviz shows a different analyst count from stockanalysis; stockanalysis is used. stockanalysis lists $46.6M of total debt, which is operating leases, not borrowings.\nRoyalty treatment: the Baker Bros. obligation is $100M in debt plus about a 1.3 point margin haircut on Zenkuda lines for the rest of the $450M cap, to avoid double counting.\nKSI-101 filing path: the Q3 release ties a Q2 2027 BLA to the first Phase 3 results. The CEO said on 16 Nov 2026 that Kodiak could file in April 2027 on a single study, or wait and file mid-2027 with 48-week safety from the first cohort plus the second analysis. No FDA position is disclosed.\nLeft out: KSI-501 in wet AMD (non-inferior, numerically behind aflibercept, post-hoc subgroup work planned, no stated registrational path), triplet conjugate programs and other preclinical work. Tarcocimab has no DME path after GLEAM and GLIMMER failed in 2023. The vamikibart FDA decision is not listed as a catalyst because the date is unverified.\nOther context: finviz lists Baker Bros. Advisors (a director-affiliated holder and the royalty counterparty) buying about 247,000 shares at $98.51 on 4 to 5 Nov 2026, and the CFO selling 30,000 shares at $90.01 on 21 Oct 2026.\nAccess notes: ir.kodiak.com returned 403, so no corporate deck was opened; the EDGAR full-text 10-Q was truncated by the fetcher, so equity figures come from the filing's XBRL detail pages. 2026-12-16 (daily update): Keyzelody (KSI-101) PEAK Pivotal Analysis 1 met its primary and key secondary endpoints: week 24 BCVA +15.2 and +12.3 letters vs +2.2 on sham, 15-letter gainers 57.1% and 51.1% vs 3.9%, central subfield thickness -243 and -236 microns vs -35, no intraocular inflammation (company release, 15 Dec 2026). This cleared the bar on file (both doses about 8 letters or more over sham, at least 50% gaining 15 letters with sham in single digits, no inflammation signal). Because Pivotal Analysis 2 feeds the same filing and no FDA agreement to file on one analysis is disclosed, it was applied as a pivotal readout that is only part of the picture: approval odds from 50% to 75%, next-catalyst odds to the 85% on file for Analysis 2; peak sales unchanged. A proposed offering of 3,000,000 shares was announced the same day (preliminary prospectus, not priced as of 16 Dec); cash and shares are unchanged until it prices. The readout catalyst was removed. 2026-12-18 (daily update): Kodiak closed an upsized offering of 4,000,000 shares at $126.00, the 521,739-share option included (8-K, 18 Dec 2026); about $475.9M net by the final prospectus supplement of 16 Dec. Cash $157.6M to $633.5M, both share counts up 4.0M. The follow-on financing catalyst was removed: it met the bar on file ($400M or more near the market price). The company still plans the three-indication BLA by the end of 2026. Enrolment of the second KSI-101 pivotal cohort (600 patients across PEAK and PINNACLE) is complete (company release, 15 Dec 2026), so that catalyst was removed; the second analysis is still due in Q2 2027.",
  "_verified": true,
  "longTermAssets": {
   "grade": "Solid",

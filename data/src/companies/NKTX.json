@@ -1,0 +1,402 @@
+{
+ "ticker": "NKTX",
+ "name": "Nkarta, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "South San Francisco, California, US",
+ "website": "https://www.nkartatx.com/",
+ "status": "independent",
+ "statusNote": "Clinical-stage company as of December 15, 2026.",
+ "profile": "clinical_stage",
+ "therapeuticAreas": [
+  "Autoimmunity",
+  "Rheumatology",
+  "Nephrology"
+ ],
+ "market": {
+  "priceDate": "2026-12-14",
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "No financial borrowings in the September balance sheet. Operating leases remain in expenses.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": null,
+  "analystRatingSummary": "No consensus input used.",
+  "price": 0.96,
+  "sharesBasicM": 71.704404,
+  "marketCapUSDm": 68.84,
+  "sharesDilutedM": 74.704435,
+  "sharesNote": "November 2 common shares plus 3.000031M pre-funded warrants using the Q3 weighted count. Other equity awards are excluded.",
+  "cashUSDm": 213.283,
+  "quarterlyOpexUSDm": 35.8,
+  "runwayGuidance": "Management projects funding into 2029. Nine months of operating cash use totaled $78.3M. The model excludes $2.743M of restricted cash from the company’s rounded $216M figure."
+ },
+ "otherAssetsUSDm": 0,
+ "catalysts": [
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 estimate",
+   "certainty": "estimated",
+   "event": "Year-end spending and cash update",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Lower spending supports the projected 2029 runway.",
+   "sourceUrl": "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-reports-third-quarter-2026-financial-results-and-provides/"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Myositis follow-up, retreatment results and a plan for registrational dose selection",
+   "assetId": "nkx019-myositis",
+   "type": "Clinical data",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Muscle strength and daily function remain improved at six months or longer with limited additional therapy.",
+   "sourceUrl": "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-announces-initial-clinical-data-nkx019-myositis-and/"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "certainty": "guided",
+   "event": "Systemic sclerosis follow-up and a proposed regimen for further development",
+   "assetId": "nkx019-systemic-sclerosis",
+   "type": "Clinical data",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Composite and skin responses persist alongside stable lung function and manageable safety.",
+   "sourceUrl": "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-announces-initial-clinical-data-nkx019-myositis-and/"
+  },
+  {
+   "date": "2027-11-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027 research checkpoint",
+   "certainty": "estimated",
+   "event": "Review whether renal and vasculitis cohorts have disease-specific results or a development plan",
+   "assetId": "nkx019-renal-autoimmune",
+   "type": "Research review",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "Renal responses persist with lower immunosuppression. The company has given no firm reporting window.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1787400/000178740026000021/nktx-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "brand": "",
+   "codes": "",
+   "stage": "Phase 1",
+   "designations": "No designation premium modeled.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Assumed pretax contribution after cell production, distribution, royalties and commercial support. The actual cost per course is uncertain.",
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model assumes economic erosion twelve years after the first modeled launch of the product. Patent dates and competing technology could change this.",
+   "milestonesUSDm": 0,
+   "posBaseRatePct": 10,
+   "categoryArea": "Autoimmunity",
+   "categoryComparators": "Immunoglobulin, immunosuppression and investigational CD19 CAR-T.",
+   "sources": [
+    {
+     "name": "NKX019 at ACR Convergence",
+     "url": "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-announces-initial-clinical-data-nkx019-myositis-and/",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Third quarter business and financial update",
+     "url": "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-reports-third-quarter-2026-financial-results-and-provides/",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "September 2026 Form 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1787400/000178740026000021/nktx-20260930.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Trial registration NCT06733935",
+     "url": "https://clinicaltrials.gov/study/NCT06733935",
+     "date": "2026-12-15"
+    }
+   ],
+   "drug": "NKX019",
+   "modality": "Allogeneic CAR-NK cell therapy",
+   "target": "CD19",
+   "mechanism": "Donor natural killer cells recognize CD19 on B cells. A membrane-bound IL-15 signal is intended to support persistence.",
+   "stageDetail": "Ntrust-2, open-label Phase 1/2. Modeled as Phase 1 during dose selection.",
+   "rights": "Nkarta retains product economics subject to a worldwide platform license from the National University of Singapore and St. Jude. Single-digit royalty obligations are included within estimated margin.",
+   "keyTrial": "Ntrust-2 (NCT06733935), early-stage basket study.",
+   "safety": "Across 40 Ntrust participants in five indications there was no reported cytokine release syndrome, immune effector cell neurotoxicity or graft-versus-host disease. Five had infusion reactions. Blood count abnormalities were attributed mainly to preconditioning.",
+   "id": "nkx019-myositis",
+   "indication": "Refractory idiopathic inflammatory myopathy (myositis)",
+   "categoryName": "Myositis",
+   "peakSalesUSDm": 390,
+   "peakSalesBasis": "1,300 unique patients annually across major markets at an assumed $300,000 net per course. No extra sales for repeat treatment.",
+   "launchYear": 2031,
+   "remainingDevCostUSDm": 175,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 12,
+   "posRationale": "Two points above 10% for the muscle strength signal. Brief follow-up and selected evaluable patients limit confidence.",
+   "efficacy": "At the September 18 cutoff, five of six evaluable patients in one cohort had moderate or major Total Improvement Score responses after at least three months of observation. Five improved muscle strength. Eleven patients across all groups were in the baseline efficacy population.",
+   "evidenceGaps": "Two early responders in lower cohorts lost benefit. One responder in the highlighted cohort received additional therapy after the first improvement. The revised schedule still needs clinical validation.",
+   "competition": "Immunoglobulin, immunosuppression and investigational CD19 CAR-T.",
+   "risks": [
+    "Muscle strength gains may fade",
+    "Retreatment and chemotherapy may offset the convenience of a donor product",
+    "Further funding before launch"
+   ],
+   "nextCatalyst": "H1 2027 · Myositis follow-up, retreatment results and a plan for registrational dose selection"
+  },
+  {
+   "brand": "",
+   "codes": "",
+   "stage": "Phase 1",
+   "designations": "No designation premium modeled.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Assumed pretax contribution after cell production, distribution, royalties and commercial support. The actual cost per course is uncertain.",
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model assumes economic erosion twelve years after the first modeled launch of the product. Patent dates and competing technology could change this.",
+   "milestonesUSDm": 0,
+   "posBaseRatePct": 10,
+   "categoryArea": "Autoimmunity",
+   "categoryComparators": "Immunosuppression, antifibrotic therapy and investigational CD19 CAR-T.",
+   "sources": [
+    {
+     "name": "NKX019 at ACR Convergence",
+     "url": "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-announces-initial-clinical-data-nkx019-myositis-and/",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Third quarter business and financial update",
+     "url": "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-reports-third-quarter-2026-financial-results-and-provides/",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "September 2026 Form 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1787400/000178740026000021/nktx-20260930.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Trial registration NCT06733935",
+     "url": "https://clinicaltrials.gov/study/NCT06733935",
+     "date": "2026-12-15"
+    }
+   ],
+   "drug": "NKX019",
+   "modality": "Allogeneic CAR-NK cell therapy",
+   "target": "CD19",
+   "mechanism": "Donor natural killer cells recognize CD19 on B cells. A membrane-bound IL-15 signal is intended to support persistence.",
+   "stageDetail": "Ntrust-2, open-label Phase 1/2. Modeled as Phase 1 during dose selection.",
+   "rights": "Nkarta retains product economics subject to a worldwide platform license from the National University of Singapore and St. Jude. Single-digit royalty obligations are included within estimated margin.",
+   "keyTrial": "Ntrust-2 (NCT06733935), early-stage basket study.",
+   "safety": "Across 40 Ntrust participants in five indications there was no reported cytokine release syndrome, immune effector cell neurotoxicity or graft-versus-host disease. Five had infusion reactions. Blood count abnormalities were attributed mainly to preconditioning.",
+   "id": "nkx019-systemic-sclerosis",
+   "indication": "Refractory systemic sclerosis",
+   "categoryName": "Systemic sclerosis",
+   "peakSalesUSDm": 390,
+   "peakSalesBasis": "1,300 independent annual courses at $300,000 net across major markets, excluding patients counted in myositis.",
+   "launchYear": 2031.5,
+   "remainingDevCostUSDm": 135,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 12,
+   "posRationale": "Two points above the early clinical prior for changes in skin score and composite response. Long-term organ protection remains unknown.",
+   "efficacy": "Seven of nine in the highlighted cohort reached day 90. Six of those seven met the revised composite response threshold rCRISS-25 and five met rCRISS-50. Median skin score fell 15 points.",
+   "evidenceGaps": "No concurrent control. Durable improvement in lung function and daily activity would strengthen the case.",
+   "competition": "Immunosuppression, antifibrotic therapy and investigational CD19 CAR-T.",
+   "risks": [
+    "Skin improvement may not reflect lung benefit",
+    "Clinical deterioration after B-cell recovery"
+   ],
+   "nextCatalyst": "H1 2027 · Systemic sclerosis follow-up and a proposed regimen for further development"
+  },
+  {
+   "brand": "",
+   "codes": "",
+   "stage": "Phase 1",
+   "designations": "No designation premium modeled.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Assumed pretax contribution after cell production, distribution, royalties and commercial support. The actual cost per course is uncertain.",
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model assumes economic erosion twelve years after the first modeled launch of the product. Patent dates and competing technology could change this.",
+   "milestonesUSDm": 0,
+   "posBaseRatePct": 10,
+   "categoryArea": "Autoimmunity",
+   "categoryComparators": "Existing B-cell therapies, immunosuppressants and competing donor or patient-derived cell therapies.",
+   "sources": [
+    {
+     "name": "NKX019 at ACR Convergence",
+     "url": "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-announces-initial-clinical-data-nkx019-myositis-and/",
+     "date": "2026-11-09"
+    },
+    {
+     "name": "Third quarter business and financial update",
+     "url": "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-reports-third-quarter-2026-financial-results-and-provides/",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "September 2026 Form 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1787400/000178740026000021/nktx-20260930.htm",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "Trial registration NCT06557265",
+     "url": "https://clinicaltrials.gov/study/NCT06557265",
+     "date": "2026-12-15"
+    },
+    {
+     "name": "Trial registration NCT06733935",
+     "url": "https://clinicaltrials.gov/study/NCT06733935",
+     "date": "2026-12-15"
+    }
+   ],
+   "drug": "NKX019",
+   "modality": "Allogeneic CAR-NK cell therapy",
+   "target": "CD19",
+   "mechanism": "Donor natural killer cells recognize CD19 on B cells. A membrane-bound IL-15 signal is intended to support persistence.",
+   "stageDetail": "Phase 1/2 renal cohorts in Ntrust-1 and vasculitis cohort in Ntrust-2. These remain exploratory in the model.",
+   "rights": "Nkarta retains product economics subject to a worldwide platform license from the National University of Singapore and St. Jude. Single-digit royalty obligations are included within estimated margin.",
+   "keyTrial": "Ntrust-1 (NCT06557265) and Ntrust-2 (NCT06733935).",
+   "safety": "Across 40 Ntrust participants in five indications there was no reported cytokine release syndrome, immune effector cell neurotoxicity or graft-versus-host disease. Five had infusion reactions. Blood count abnormalities were attributed mainly to preconditioning.",
+   "id": "nkx019-renal-autoimmune",
+   "indication": "Lupus nephritis, primary membranous nephropathy and ANCA-associated vasculitis",
+   "categoryName": "Autoimmune renal disease",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "Combined expansion option across three conditions. Assume 1,500 patients across major markets at $300,000 net each, counted once even with overlapping diagnoses.",
+   "launchYear": 2033,
+   "remainingDevCostUSDm": 155,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 7,
+   "posRationale": "Three points below the 10% baseline. Kidney-specific benefit and a viable development path are uncertain. One probability applied to the basket, with no cross-disease success multiplier.",
+   "efficacy": "No inference of kidney response from the myositis and systemic sclerosis presentations.",
+   "evidenceGaps": "Need kidney-specific endpoints, immunosuppression use and adequate follow-up. The company prioritizes two other indications.",
+   "competition": "Existing B-cell therapies, immunosuppressants and competing donor or patient-derived cell therapies.",
+   "risks": [
+    "Clinical resources remain concentrated on other diseases",
+    "Preconditioning may complicate treatment in patients with renal impairment"
+   ],
+   "nextCatalyst": "H2 2027 research checkpoint · Review whether renal and vasculitis cohorts have disease-specific results or a development plan"
+  }
+ ],
+ "sources": [
+  {
+   "name": "September 2026 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787400/000178740026000021/nktx-20260930.htm",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "Third quarter business and financial update",
+   "url": "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-reports-third-quarter-2026-financial-results-and-provides/",
+   "date": "2026-11-05"
+  },
+  {
+   "name": "NKX019 at ACR Convergence",
+   "url": "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-announces-initial-clinical-data-nkx019-myositis-and/",
+   "date": "2026-11-09"
+  },
+  {
+   "name": "Stock Analysis daily closing prices",
+   "url": "https://stockanalysis.com/stocks/nktx/history/",
+   "date": "2026-12-14"
+  },
+  {
+   "name": "Trial registration NCT06733935",
+   "url": "https://clinicaltrials.gov/study/NCT06733935",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "Trial registration NCT06557265",
+   "url": "https://clinicaltrials.gov/study/NCT06557265",
+   "date": "2026-12-15"
+  }
+ ],
+ "researchNotes": "Reviewed December 15, 2026. Patient volumes, net prices, economics, probabilities, funding, development costs and launch timing are estimates. Related programs can fail together. Catalyst dates within company windows are calendar placeholders. The dilution calculation assumes equity remains available.",
+ "_verified": false,
+ "oneLiner": "Nkarta is testing banked natural killer cells that target B cells in treatment-resistant autoimmune diseases.",
+ "whyOnList": "The first responses suggest an alternative to individualized CAR-T. Longer follow-up will show whether the benefit lasts after the donor cells disappear.",
+ "otherAssetsNote": "No separate value for early discovery work, other collaborations or rheumatoid arthritis. Every modeled indication depends on NKX019.",
+ "thesis": {
+  "bull": [
+   "Early muscle and skin responses across two disease cohorts.",
+   "Safety findings in 40 participants support further testing."
+  ],
+  "bear": [
+   "Small, uncontrolled cohorts with short follow-up.",
+   "Operating cash use could exhaust accessible funds before a pivotal readout."
+  ],
+  "keyDebate": "Can a short course of donor natural killer cells produce sustained functional gains without frequent retreatment?"
+ },
+ "valueCase": {
+  "whyCheap": "The enterprise value is negative at the reference close. Operating cash use could consume available funds before approval.",
+  "marketFears": [
+   "Small, uncontrolled cohorts with short follow-up.",
+   "Operating cash use could exhaust accessible funds before a pivotal readout."
+  ],
+  "closesGap": [
+   {
+    "event": "Myositis follow-up, retreatment results and a plan for registrational dose selection",
+    "date": "2027-05-15"
+   },
+   {
+    "event": "Systemic sclerosis follow-up and a proposed regimen for further development",
+    "date": "2027-05-15"
+   }
+  ],
+  "trapRisks": [
+   "Muscle strength gains may fade",
+   "Retreatment and chemotherapy may offset the convenience of a donor product",
+   "Further funding before launch"
+  ],
+  "financing": "Management projects funding into 2029. Nine months of operating cash use totaled $78.3M. The model excludes $2.743M of restricted cash from the company’s rounded $216M figure. Through 2032 assume six years of $90M annual operating cash use including development, below the nine-month annualized $104M to reflect management’s longer runway. Less $213M accessible cash and about $52M of early commercial contribution leaves $275M to finance.",
+  "verdict": "Cheap for a reason",
+  "verdictReason": "Cash supports clinical follow-up while the long-term efficacy and financing path remain uncertain."
+ },
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "NKX019 in Refractory idiopathic inflammatory myopathy (myositis)",
+  "reason": "Can a short course of donor natural killer cells produce sustained functional gains without frequent retreatment?",
+  "exclusivityThrough": "Economic decline modeled from 2043 if approved. No verified patent cutoff.",
+  "threats": [
+   "Muscle strength gains may fade",
+   "Retreatment and chemotherapy may offset the convenience of a donor product",
+   "Further funding before launch"
+  ],
+  "checked": false
+ },
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 34,
+  "annualBasis": "Annualized Q3 general and administrative costs of $25.2M plus $8.8M for unallocated research and pre-launch activities. NKX019 development is charged to the product lines.",
+  "untilYear": 2033,
+  "untilBasis": "Two years after the first assumed launch.",
+  "raiseUSDm": 275,
+  "raiseBasis": "Through 2032 assume six years of $90M annual operating cash use including development, below the nine-month annualized $104M to reflect management’s longer runway. Less $213M accessible cash and about $52M of early commercial contribution leaves $275M to finance."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-15",
+  "checked": false,
+  "grade": "Early signal",
+  "assetId": "nkx019-myositis",
+  "drug": "NKX019",
+  "indication": "Refractory idiopathic inflammatory myopathy (myositis)",
+  "evidence": "At the September 18 cutoff, five of six evaluable patients in one cohort had moderate or major Total Improvement Score responses after at least three months of observation. Five improved muscle strength. Eleven patients across all groups were in the baseline efficacy population.",
+  "vsStandard": "No randomized comparison against immunosuppressants, immunoglobulin or patient-derived CAR-T.",
+  "mechanism": "Donor natural killer cells recognize CD19 on B cells. A membrane-bound IL-15 signal is intended to support persistence.",
+  "path": "Ntrust-2, open-label Phase 1/2. Modeled as Phase 1 during dose selection.",
+  "risk": "Two early responders in lower cohorts lost benefit. One responder in the highlighted cohort received additional therapy after the first improvement. The revised schedule still needs clinical validation.",
+  "provesIt": {
+   "event": "Confirm durable muscle strength gains and quantify repeat treatment needs.",
+   "date": "2027-05-15"
+  }
+ }
+}

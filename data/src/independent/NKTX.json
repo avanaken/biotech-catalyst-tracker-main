@@ -1,0 +1,83 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Nkarta",
+  "drug": "NKX019 in myositis",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 213.283,
+  "debt": 0,
+  "adjustment": -26,
+  "shares": 74.704435,
+  "current": 0,
+  "launch": 2032,
+  "years": 4,
+  "tail": "biologic",
+  "buffer": 30,
+  "peak": [
+    250,
+    500,
+    800
+  ],
+  "odds": [
+    4,
+    14,
+    30
+  ],
+  "erosion": [
+    2039,
+    2042,
+    2044
+  ],
+  "margin": [
+    47,
+    58,
+    66
+  ],
+  "spend": [
+    90,
+    97,
+    108
+  ],
+  "fixed": [
+    92,
+    110,
+    135
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "fallback": [
+    225,
+    190,
+    180
+  ],
+  "other": [
+    0,
+    15,
+    40
+  ],
+  "unit": 250000,
+  "basis": "Annual myositis treatment courses across major markets",
+  "bridge": "September cash of $48.35M and $164.93M of short- and long-term investments exclude restricted cash. Deduct $26M for Q4 based on $78.26M of nine-month operating use. November 2 common shares of 71.70M plus 3.00M pre-funded warrants exclude awards. Assume investments can be sold at carrying value and lease payments are operating costs.",
+  "thesis": "The share price looks low relative to cash. Funding years of studies and manufacturing could use all of it. Sustained responses and a partner willing to fund development would matter more to existing shareholders than the initial response rate alone.",
+  "evidence": "In Ntrust-2, five of six myositis patients with at least three months of follow-up in the higher cohort achieved moderate or major improvement on the Total Improvement Score. One responder subsequently received steroids and immunoglobulin outside the protocol. Six of seven systemic sclerosis patients in that cohort met rCRISS-25 by day 90. Both groups were uncontrolled. No cytokine release syndrome was observed, though preconditioning caused blood count abnormalities.",
+  "economics": "Assume 1,000, 2,000 or 3,200 newly treated myositis patients annually across major markets at $250,000 net per full course. Base requires 250 specialist centers each starting eight patients annually, an ambitious assumption for refractory disease. This tests capacity without assuming a known eligible population. No separate sales for individual infusions, repeat courses or a backlog of existing cases.",
+  "method": "Small samples, mixed subtypes and limited durability data support my 14% base launch assumption. Fixed costs start at $97M after modest savings versus recent cash use and rise to $110M. Base contribution is 58% after manufacturing, selling and licensing. I allow a $30M cash cushion and discounted equity financing. Failure consumes $180M–$225M in development and closure costs. Systemic sclerosis carries a separate 0%, 15% or 40% chance of $100M net present licensing proceeds even on a myositis miss. Shared platform failure would undermine that assumption.",
+  "watch": "In H1 2027 check longer follow-up, rescue therapy, retreatment and the proposed registration strategy. A partner or a higher financing price could substantially reduce dilution.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q including liquidity and share counts",
+      "https://www.sec.gov/Archives/edgar/data/1787400/000178740026000021/nktx-20260930.htm"
+    ],
+    [
+      "Nkarta Ntrust-2 myositis and systemic sclerosis results",
+      "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-announces-initial-clinical-data-nkx019-myositis-and/"
+    ],
+    [
+      "Nkarta November 8-K and clinical update",
+      "https://ir.nkartatx.com/static-files/c16ee7fb-190e-44d7-8a5a-687c0c5ebcda#page=35"
+    ]
+  ]
+}

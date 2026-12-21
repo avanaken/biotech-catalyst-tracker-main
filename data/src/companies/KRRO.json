@@ -1,0 +1,134 @@
+{
+ "ticker": "KRRO",
+ "name": "Korro Bio, Inc.",
+ "exchange": "NasdaqCM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "An RNA-editing company that dropped its first drug and now leads with KRRO-121, an editing oligonucleotide meant to give liver cells a more stable ammonia-clearing enzyme for urea cycle disorders; healthy-volunteer dosing began in Sep 2026. Value is mostly its $125M of cash.",
+ "whyOnList": "It edits RNA in the liver to create a more stable ammonia-clearing enzyme, whereas approved urea cycle treatments are nitrogen scavengers, diet and transplant.",
+ "therapeuticAreas": [
+  "Hyperammonaemia in urea cycle disorders (hepatic encephalopathy later)"
+ ],
+ "market": {
+  "price": 11.54,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 206.57,
+  "sharesBasicM": 17.9,
+  "sharesDilutedM": 17.9,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 124.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": null,
+  "runwayGuidance": "Estimated net use of $16M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Not valued: the Novo Nordisk collaboration (paused 12 months; terms not disclosed in what I read) and KRRO-111 (AATD, preclinical, filing 1H 2027), which at preclinical cost and odds would subtract value.",
+ "thesis": {
+  "bull": [
+   "It edits RNA in the liver to create a more stable ammonia-clearing enzyme, whereas approved urea cycle treatments are nitrogen scavengers, diet and transplant."
+  ],
+  "bear": [
+   "Its first RNA-editing drug was stopped, so the platform still has to show it can make enough edited protein in people.",
+   "RNA editing may again produce too little functional protein in people for a clinical effect."
+  ],
+  "keyDebate": "Check that the patient cohort opens and demonstrates meaningful ammonia control versus standard scavenger therapy."
+ },
+ "assets": [
+  {
+   "id": "krro-121-hyperammonaemia-in-u-1",
+   "drug": "KRRO-121 (GalNAc RNA-editing oligonucleotide, stabilised glutamine synthetase)",
+   "indication": "Hyperammonaemia in urea cycle disorders (hepatic encephalopathy later)",
+   "modality": "small molecule",
+   "target": "RNA editing in urea cycle disorders",
+   "mechanism": "GalNAc-conjugated RNA-editing oligonucleotide that recruits the cell's ADAR enzyme to create a stabilised glutamine synthetase protein that clears ammonia",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned (the Novo Nordisk collaboration covers other targets and is paused); a rare-disease launch the company could run itself",
+   "econType": "owned",
+   "econNote": "Wholly owned (the Novo Nordisk collaboration covers other targets and is paused); a rare-disease launch the company could run itself",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: about 2,400 urea cycle disorder patients treated in the US and Europe at about $250,000 a year, priced against nitrogen scavengers = 600; hepatic encephalopathy, a much larger use, not counted until there are data",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 60,
+   "posRationale": "Phase 1 base 10; +5 for rare disease with an ammonia biomarker and FDA rare pediatric disease designation; -5 because the company's first RNA-editing drug (KRRO-110) was stopped and no human data exist yet for KRRO-121",
+   "keyTrial": "",
+   "efficacy": "none yet for KRRO-121; the earlier KRRO-110 trial was terminated.",
+   "safety": "",
+   "evidenceGaps": "Check that the patient cohort opens and demonstrates meaningful ammonia control versus standard scavenger therapy.",
+   "nextCatalyst": "KRRO-121 dosing of urea cycle disorder patients (Part 2 of ANCHOR); interim data in 2H 2027",
+   "competition": "Check that the patient cohort opens and demonstrates meaningful ammonia control versus standard scavenger therapy.",
+   "risks": [
+    "Check that the patient cohort opens and demonstrates meaningful ammonia control versus standard scavenger therapy."
+   ],
+   "sources": [
+    {
+     "name": "Korro Bio Q3 2026 results and corporate update (BioSpace)",
+     "url": "https://biospace.com/press-releases/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "stockanalysis.com KRRO price history (close 10 Dec 2026 $11.75)",
+     "url": "https://stockanalysis.com/stocks/krro/history/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07773246",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07773246",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "2027-06 estimate",
+   "certainty": "estimated",
+   "event": "KRRO-121 dosing of urea cycle disorder patients (Part 2 of ANCHOR); interim data in 2H 2027",
+   "assetId": "krro-121-hyperammonaemia-in-u-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 60,
+   "winLooksLike": "Check that the patient cohort opens and demonstrates meaningful ammonia control versus standard scavenger therapy.",
+   "sourceUrl": "https://biospace.com/press-releases/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 15,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $16M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 195,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Share count is the Q3 weighted average of 17,867,091 from the results release, which matches 13.73M common plus 4.15M pre-funded warrants after the Aug 2026 VenRock exchange as summarised by a web search; the 10-Q cover was not read. Debt assumed nil (none named; total liabilities $59.7M include leases and deferred items). Burn estimated from Q3 operating expenses ($18.5M) less interest income. Peak sales, cost and patent expiry are my estimates.",
+ "sources": [
+  {
+   "name": "Korro Bio Q3 2026 results and corporate update (BioSpace)",
+   "url": "https://biospace.com/press-releases/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+  },
+  {
+   "name": "stockanalysis.com KRRO price history (close 10 Dec 2026 $11.75)",
+   "url": "https://stockanalysis.com/stocks/krro/history/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07773246",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07773246",
+   "date": "2026-12-11"
+  }
+ ],
+ "_verified": false
+}

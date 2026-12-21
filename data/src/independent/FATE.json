@@ -1,0 +1,69 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Fate Therapeutics, Inc.",
+  "drug": "FT819 in lupus nephritis",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 139.1,
+  "debt": 0,
+  "adjustment": -25,
+  "shares": 139.4,
+  "current": 0,
+  "launch": 2031,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    270,
+    630,
+    1350
+  ],
+  "margin": [
+    49,
+    59,
+    67
+  ],
+  "spend": 98,
+  "fixed": 112,
+  "erosion": [
+    2041,
+    2043,
+    2045
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    6,
+    17,
+    33
+  ],
+  "fallback": 125,
+  "unit": 225000,
+  "basis": "FT819 courses for nephritis",
+  "bridge": "Starting liquidity $139.1M (2026-09), less $0M in debt and claims. I assume $25M of cash use through year-end 2026. 139.4M shares on the tracker’s share basis.",
+  "evidence": "Both nephritis patients with six months of follow-up responded. The wider autoimmune safety series of 29 patients cannot establish renal durability.",
+  "thesis": "An off-the-shelf therapy can save hospital time. Its value depends on how long patients can avoid further treatment.",
+  "watch": "Check complete renal responses at one year in RECLAIM-LN, including dropouts and patients who resumed immunosuppression.",
+  "economics": "The $630M base peak represents about 2,800 annual units at an assumed $225,000 net each. The base case assumes 70 centers each treat 40 people annually. Repeat conditioning or specialist bottlenecks would cut that level. I give no separate credit to the solid tumor programs or grant.",
+  "method": "I use 17% odds of a commercial launch. Failure consumes $125M in present value, including work through a decision and wind-down. I model 5 years to peak, with 41% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $98M in 2027 toward $112M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Fate Therapeutics Reports Third Quarter 2026 Financial Results and Business Updates",
+      "https://ir.fatetherapeutics.com/news-releases/news-release-details/fate-therapeutics-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "Fate Therapeutics Q3 2026 results release (cash, shares, preferred, programmes)",
+      "https://biospace.com/press-releases/fate-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates"
+    ],
+    [
+      "StockAnalysis FATE price history (close 10 Dec 2026 $0.99)",
+      "https://stockanalysis.com/stocks/fate/history/"
+    ],
+    [
+      "StockAnalysis quote page",
+      "https://stockanalysis.com/stocks/fate/"
+    ]
+  ]
+}

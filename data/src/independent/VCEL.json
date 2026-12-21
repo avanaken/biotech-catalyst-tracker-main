@@ -1,0 +1,72 @@
+{
+  "asOf": "2026-12-15",
+  "lane": "Commercial",
+  "path": "franchise",
+  "debt": 0,
+  "adjustment": 0,
+  "launch": 2027,
+  "odds": [
+    100,
+    100,
+    100
+  ],
+  "tail": "biologic",
+  "noRaise": true,
+  "buffer": 0,
+  "name": "Vericel",
+  "drug": "MACI and burn care",
+  "cash": 235.6,
+  "shares": 52.962,
+  "current": 345,
+  "years": 6,
+  "peak": [
+    500,
+    775,
+    1150
+  ],
+  "margin": [
+    68,
+    74,
+    77
+  ],
+  "spend": [
+    235,
+    230,
+    235
+  ],
+  "fixed": [
+    255,
+    290,
+    365
+  ],
+  "erosion": [
+    2035,
+    2040,
+    2043
+  ],
+  "rate": [
+    12,
+    10,
+    8.5
+  ],
+  "bridge": "The September balance includes $65.3M of long-term investments in $235.6M of cash and investments. No debt. I use 52.96M Q3 diluted shares, keep leases in expenses and assume no Q4 cash build or buyback.",
+  "thesis": "MACI must generate enough additional procedures to spread manufacturing and selling costs over a larger revenue base. A strong burn-care quarter can obscure the underlying pace of cartilage repair.",
+  "evidence": "Q3 revenue grew 26% to $85.4M. MACI contributed $67.4M, up 21%, while Epicel contributed $12.7M. Management guided to $344M–$346M in 2026 sales and approximately 75% gross margin.",
+  "economics": "The $345M midpoint grows about 14% annually to $775M in 2032. At 74% contribution and $290M overhead, mature operating profit is roughly $284M. The bear case assumes substantially weaker cost absorption.",
+  "method": "I combine commercial MACI and burn care, using full-year guidance to smooth quarterly variability. There is no separate value for ankle expansion. The modeled 2040 decline tests eventual competition. Durable surgical adoption could last longer.",
+  "watch": "Compare biopsy growth with completed implants, gross margin and free cash flow. A wider physician network adds little if conversion to surgery weakens.",
+  "sources": [
+    [
+      "Q3 2026 results and financial statements",
+      "https://investors.vcel.com/news-releases/news-release-details/vericel-reports-third-quarter-2026-financial-results-and-raises"
+    ],
+    [
+      "FDA · MACI",
+      "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/maci-autologous-cultured-chondrocytes-porcine-collagen-membrane"
+    ],
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/887359/000162828026070657/0001628280-26-070657-index.htm"
+    ]
+  ]
+}

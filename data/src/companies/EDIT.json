@@ -1,0 +1,142 @@
+{
+ "ticker": "EDIT",
+ "name": "Editas Medicine, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "A CRISPR company that has narrowed to in vivo editing; its only clinical drug, EDIT-401, aims to raise the LDL receptor with one treatment and starts dosing in Australia, with first safety data in Q1 2027. Value is mostly its $190M of cash.",
+ "whyOnList": "It is meant as a one-time edit that increases the LDL receptor itself, whereas approved LDL-lowering medicines are taken repeatedly and act on PCSK9, HMG-CoA reductase or cholesterol absorption.",
+ "therapeuticAreas": [
+  "Heterozygous familial hypercholesterolaemia and other patients needing more LDL-C lowering"
+ ],
+ "market": {
+  "price": 1.68,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 259.22,
+  "sharesBasicM": 154.3,
+  "sharesDilutedM": 154.3,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 190.2,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": null,
+  "runwayGuidance": "Estimated net use of $24.6M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 1.8,
+ "otherAssetsNote": "ATM sales of 677,178 shares for $1.9M gross after 30 Sep (to 6 Nov 2026), about $1.8M net. Not valued: retained parts of the Vertex Casgevy licence (the annual fees were sold to DRI) and BMS CD70 CAR-T milestones; the $56.8M DRI liability is left out of debt because it is repaid from those same sold Vertex fees.",
+ "thesis": {
+  "bull": [
+   "It is meant as a one-time edit that increases the LDL receptor itself, whereas approved LDL-lowering medicines are taken repeatedly and act on PCSK9, HMG-CoA reductase or cholesterol absorption."
+  ],
+  "bear": [
+   "No human data yet, and it competes with Verve (now Lilly) and others on one-time cholesterol editing.",
+   "EDIT-401 may show safety signals or too little LDL-C lowering in Part 1 of Strive, leaving the company with only cash and a licence book."
+  ],
+  "keyDebate": "Require human safety and sustained LDL lowering. A permanent therapy faces established PCSK9 alternatives."
+ },
+ "assets": [
+  {
+   "id": "edit-401-heterozygous-familia-1",
+   "drug": "EDIT-401 (in vivo CRISPR LDLR upregulation, LNP)",
+   "indication": "Heterozygous familial hypercholesterolaemia and other patients needing more LDL-C lowering",
+   "modality": "cell or gene therapy",
+   "target": "LDLR gene editing",
+   "mechanism": "In vivo CRISPR editing in the liver that raises LDL receptor (LDLR) protein to lower LDL cholesterol",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned in vivo programme; a cardiovascular launch and outcomes work would likely need a partner, so margin is set at a profit-share level; Broad/Harvard licence obligations not quantified",
+   "econType": "profit_share",
+   "econNote": "Wholly owned in vivo programme; a cardiovascular launch and outcomes work would likely need a partner, so margin is set at a profit-share level; Broad/Harvard licence obligations not quantified",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: about 15,000 patients a year in the US and Europe (a small slice of the familial hypercholesterolaemia and high-risk patients not at goal on statins and PCSK9 drugs) at about $100,000 one-time = 1,500; one-time editing competes with cheap generics, injectable PCSK9 drugs and Lilly's editing programme",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 500,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 45,
+   "posRationale": "Phase 1 base 10; -2 for no human data yet and the high safety bar for permanent editing in a condition with safe chronic drugs (an earlier LNP base-editing PCSK9 programme in the field was paused for safety); NHP LDL-C cut of at least 90% for 10 months is the only efficacy evidence",
+   "keyTrial": "",
+   "efficacy": "none yet (non-human primates: at least 90% LDL-C reduction maintained over 10 months)",
+   "safety": "",
+   "evidenceGaps": "Require human safety and sustained LDL lowering. A permanent therapy faces established PCSK9 alternatives.",
+   "nextCatalyst": "EDIT-401 initial safety and tolerability data from the Strive Phase 1/2",
+   "competition": "Require human safety and sustained LDL lowering. A permanent therapy faces established PCSK9 alternatives.",
+   "risks": [
+    "Require human safety and sustained LDL lowering. A permanent therapy faces established PCSK9 alternatives."
+   ],
+   "sources": [
+    {
+     "name": "Editas Medicine 10-Q for the quarter ended 30 Sep 2026 (cover shares, DRI liability, operating cash use, ATM, Vertex and BMS terms)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000103/edit-20260930.htm"
+    },
+    {
+     "name": "Editas Medicine Q3 2026 results and business update (BioSpace)",
+     "url": "https://biospace.com/press-releases/editas-medicine-announces-third-quarter-2026-results-and-business-updates"
+    },
+    {
+     "name": "stockanalysis.com EDIT price history (close 10 Dec 2026 $1.71)",
+     "url": "https://stockanalysis.com/stocks/edit/history/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07894887",
+     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07894887",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "2027-03 estimate",
+   "certainty": "estimated",
+   "event": "EDIT-401 initial safety and tolerability data from the Strive Phase 1/2",
+   "assetId": "edit-401-heterozygous-familia-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 45,
+   "winLooksLike": "Require human safety and sustained LDL lowering. A permanent therapy faces established PCSK9 alternatives.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000103/edit-20260930.htm"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 25,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $24.6M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 300,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Whether pre-funded warrants from the May 2026 offering remain outstanding (count not found); 55,555,556 ordinary warrants are not counted (exercise price not read). The DRI liability is excluded from debt by judgement; counting it would cut about $0.37 a share. Peak sales, cost and patent expiry are my estimates.",
+ "sources": [
+  {
+   "name": "Editas Medicine 10-Q for the quarter ended 30 Sep 2026 (cover shares, DRI liability, operating cash use, ATM, Vertex and BMS terms)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000103/edit-20260930.htm"
+  },
+  {
+   "name": "Editas Medicine Q3 2026 results and business update (BioSpace)",
+   "url": "https://biospace.com/press-releases/editas-medicine-announces-third-quarter-2026-results-and-business-updates"
+  },
+  {
+   "name": "stockanalysis.com EDIT price history (close 10 Dec 2026 $1.71)",
+   "url": "https://stockanalysis.com/stocks/edit/history/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07894887",
+   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07894887",
+   "date": "2026-12-11"
+  }
+ ],
+ "_verified": false
+}

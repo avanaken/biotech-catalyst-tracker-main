@@ -1,0 +1,252 @@
+{
+ "ticker": "CMPX",
+ "name": "Compass Therapeutics, Inc.",
+ "exchange": "NasdaqCM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "A Boston antibody developer whose lead, tovecimig, met response and PFS goals in biliary tract cancer but not survival; the FDA wants a survival study before filing. Cash of $163M is above the market value.",
+ "whyOnList": "Tovecimig blocks both DLL4/Notch and VEGF-A blood-vessel signalling in one molecule, a combination no approved biliary tract cancer medicine covers.",
+ "therapeuticAreas": [
+  "Second-line biliary tract cancer"
+ ],
+ "market": {
+  "price": 0.738,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 132.91,
+  "sharesBasicM": 180.09,
+  "sharesDilutedM": 186.8,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 163.1,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": 0,
+  "runwayGuidance": "Estimated net use of $16M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Not valued: CTX-471 (CD137 agonist, Phase 2 starting in CD56-positive neuroendocrine cancers).",
+ "thesis": {
+  "bull": [
+   "Tovecimig blocks both DLL4/Notch and VEGF-A blood-vessel signalling in one molecule, a combination no approved biliary tract cancer medicine covers."
+  ],
+  "bear": [
+   "In September 2026 the FDA asked for an additional study showing a survival benefit before a tovecimig BLA, and the company disagrees.",
+   "A further survival study could cost more than the company has and take years."
+  ],
+  "keyDebate": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer."
+ },
+ "assets": [
+  {
+   "id": "tovecimig-second-line-biliary-1",
+   "drug": "Tovecimig (CTX-009, DLL4 x VEGF-A)",
+   "indication": "Second-line biliary tract cancer",
+   "modality": "biologic",
+   "target": "DLL4 × VEGF",
+   "mechanism": "Tovecimig: DLL4 x VEGF-A bispecific antibody; CTX-8371: PD-1 x PD-L1 bispecific; CTX-10726: PD-1 x VEGF-A bispecific",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Compass holds rights (licensed from ABL Bio; royalties owed not read today)",
+   "econType": "owned",
+   "econNote": "Compass holds rights (licensed from ABL Bio; royalties owed not read today)",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate: about 15,000 US, EU and Japan second-line BTC patients a year x 30% share x about 6 months x $25,000 a month = about $675M, cut to $500M for a modest benefit",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 40,
+   "posRationale": "Oncology Phase 3 base 45; -20 because overall survival was not significant (crossover-adjusted HR 0.85, p=0.53) and the FDA asked in Sept 2026 for a further survival study before a BLA; positive response rate and PFS (HR 0.44) kept it above Phase 2 levels",
+   "keyTrial": "",
+   "efficacy": "COMPANION-002 in second-line biliary tract cancer: response 18.0% vs 5.3% with paclitaxel alone (p=0.023), median PFS 4.7 vs 2.6 months (HR 0.44), overall survival not significant (crossover-adjusted HR 0.85, p=0.53).",
+   "safety": "",
+   "evidenceGaps": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer.",
+   "nextCatalyst": "Further FDA engagement on the tovecimig BLA path; CTX-8371 and CTX-10726 updates",
+   "competition": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer.",
+   "risks": [
+    "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer."
+   ],
+   "sources": [
+    {
+     "name": "Compass Q3 2026 results release (Nov 2026)",
+     "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
+     "url": "https://stockanalysis.com/stocks/cmpx/history/"
+    },
+    {
+     "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
+     "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+    },
+    {
+     "name": "CMPX quote",
+     "url": "https://stockanalysis.com/stocks/cmpx/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "ctx-8371-cancers-after-checkp-2",
+   "drug": "CTX-8371 (PD-1 x PD-L1)",
+   "indication": "Cancers after checkpoint inhibitors (TNBC, NSCLC, Hodgkin)",
+   "modality": "biologic",
+   "target": "PD-1 × PD-L1",
+   "mechanism": "PD-1 × PD-L1",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned; likely to need a partner",
+   "econType": "mixed",
+   "econNote": "Wholly owned; likely to need a partner",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: post-checkpoint NSCLC and TNBC; 10,000 patients x $100,000 a year",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 10,
+   "posRationale": "Phase 1 base 10; expansion cohorts enrolling, no efficacy data read No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1 base 10; expansion cohorts enrolling, no efficacy data read",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1 base 10; expansion cohorts enrolling, no efficacy data read"
+   ],
+   "sources": [
+    {
+     "name": "Compass Q3 2026 results release (Nov 2026)",
+     "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
+     "url": "https://stockanalysis.com/stocks/cmpx/history/"
+    },
+    {
+     "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
+     "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+    },
+    {
+     "name": "CMPX quote",
+     "url": "https://stockanalysis.com/stocks/cmpx/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "ctx-10726-rcc-gastroesophageal-3",
+   "drug": "CTX-10726 (PD-1 x VEGF-A)",
+   "indication": "RCC, gastroesophageal, HCC, endometrial",
+   "modality": "biologic",
+   "target": "PD-1 × VEGF",
+   "mechanism": "PD-1 × VEGF",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned; likely to need a partner",
+   "econType": "mixed",
+   "econNote": "Wholly owned; likely to need a partner",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate: a late entrant in a crowded PD-1 x VEGF class (ivonescimab and others); 8,000 patients x $100,000",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 8,
+   "posRationale": "Phase 1 base 10; -2 for a crowded class with larger companies ahead No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1 base 10; -2 for a crowded class with larger companies ahead",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1 base 10; -2 for a crowded class with larger companies ahead"
+   ],
+   "sources": [
+    {
+     "name": "Compass Q3 2026 results release (Nov 2026)",
+     "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+    },
+    {
+     "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
+     "url": "https://stockanalysis.com/stocks/cmpx/history/"
+    },
+    {
+     "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
+     "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+    },
+    {
+     "name": "CMPX quote",
+     "url": "https://stockanalysis.com/stocks/cmpx/",
+     "date": "2026-12-11"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "2027-03 estimate",
+   "certainty": "estimated",
+   "event": "Further FDA engagement on the tovecimig BLA path; CTX-8371 and CTX-10726 updates",
+   "assetId": "tovecimig-second-line-biliary-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 40,
+   "winLooksLike": "Seek an agreed regulatory path and a survival analysis that justifies adding treatment to chemotherapy in biliary cancer.",
+   "sourceUrl": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 17,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $16M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 157,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Shares: quote page 180.09M; Q3 weighted average 186.8M (taken to include pre-funded warrants) used. ABL Bio royalty and milestone terms not read. Peak sales and costs are my estimates.",
+ "sources": [
+  {
+   "name": "Compass Q3 2026 results release (Nov 2026)",
+   "url": "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+  },
+  {
+   "name": "stockanalysis.com CMPX price history (close 10 Dec 2026)",
+   "url": "https://stockanalysis.com/stocks/cmpx/history/"
+  },
+  {
+   "name": "stockanalysis.com CMPX statistics (shares, cash flow, target)",
+   "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
+  },
+  {
+   "name": "CMPX quote",
+   "url": "https://stockanalysis.com/stocks/cmpx/",
+   "date": "2026-12-11"
+  }
+ ],
+ "_verified": false
+}

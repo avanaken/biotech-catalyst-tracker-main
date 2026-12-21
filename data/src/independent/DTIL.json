@@ -1,0 +1,82 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Precision BioSciences, Inc.",
+  "drug": "PBGENE-HBV in chronic hepatitis B",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 81.8,
+  "debt": 22.5,
+  "adjustment": 101.5,
+  "shares": 44.1,
+  "current": 0,
+  "launch": 2032,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    225,
+    1350,
+    3600
+  ],
+  "margin": [
+    51,
+    62,
+    70
+  ],
+  "spend": 71,
+  "fixed": 148,
+  "erosion": [
+    2042,
+    2044,
+    2046
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    4,
+    17,
+    35
+  ],
+  "fallback": 175,
+  "other": [
+    0,
+    0,
+    100
+  ],
+  "unit": 45000,
+  "basis": "One-time HBV courses",
+  "bridge": "Starting liquidity $81.8M (2026-09), less $22.5M in debt and claims. Add $116.5M estimated net proceeds from November. The share count includes the placement and pre-funded warrants. I assume $15M of cash use through year-end 2026. 44.1M shares on the tracker’s share basis.",
+  "evidence": "The dose-escalation update reported viral biomarker declines in a study of 25 people. These changes do not establish a functional cure or broad eligibility for an irreversible edit.",
+  "thesis": "Durable control off standard antivirals would change the commercial opportunity far more than a short-term biomarker decline.",
+  "watch": "Track sustained surface antigen loss after treatment, liver safety and the share able to stop background therapy. Review DMD results independently.",
+  "economics": "The $1,350M base peak represents about 30,000 annual units at an assumed $45,000 net each. I assume 30,000 courses in higher-reimbursement markets, with a downside restricted to selected patients. DMD contributes zero to the base and a separate $100M option in the bull case.",
+  "method": "I use 17% odds of a commercial launch. Failure consumes $175M in present value, including work through a decision and wind-down. I model 5 years to peak, with 38% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $71M in 2027 toward $148M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Form 8-K for Precision Biosciences INC filed 11/05/2026",
+      "https://precisionbiosciences.gcs-web.com/static-files/d8b82b00-3f97-4a86-a6b5-8c1f942c40cc#page=2"
+    ],
+    [
+      "Precision BioSciences 10-Q for the quarter ended 30 Sep 2026 (cash, restricted cash, $22.5M loan, cover shares, operating cash use)",
+      "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm"
+    ],
+    [
+      "Precision BioSciences free writing prospectus with ELIMINATE-B data, 5 Nov 2026",
+      "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026070552/precisionbio-fwp11052026.htm"
+    ],
+    [
+      "Precision BioSciences Q3 2026 earnings release (Form 8-K)",
+      "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026069115/q32026earningsrelease_final.htm"
+    ],
+    [
+      "September SEC filing",
+      "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/0001628280-26-069092-index.htm"
+    ],
+    [
+      "Precision BioSciences offering pricing release, 5 Nov 2026 (finviz)",
+      "https://finviz.com/news/416800/precision-biosciences-announces-pricing-of-125-million-underwritten-offering-of-common-stock-and-pre-funded-warrants"
+    ]
+  ]
+}

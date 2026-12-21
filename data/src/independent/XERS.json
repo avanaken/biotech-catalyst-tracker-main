@@ -1,0 +1,72 @@
+{
+  "asOf": "2026-12-15",
+  "lane": "Commercial",
+  "path": "franchise",
+  "debt": 189.713,
+  "adjustment": 0,
+  "launch": 2027,
+  "odds": [
+    100,
+    100,
+    100
+  ],
+  "tail": "small",
+  "noRaise": true,
+  "buffer": 0,
+  "name": "Xeris Biopharma",
+  "drug": "Recorlev, Gvoke and Keveyis",
+  "cash": 131.082,
+  "shares": 189.924,
+  "current": 400,
+  "years": 4,
+  "peak": [
+    560,
+    850,
+    1190
+  ],
+  "margin": [
+    79,
+    84,
+    87
+  ],
+  "spend": [
+    325,
+    325,
+    340
+  ],
+  "fixed": [
+    340,
+    395,
+    440
+  ],
+  "erosion": [
+    2032,
+    2035,
+    2038
+  ],
+  "rate": [
+    13,
+    11,
+    9
+  ],
+  "bridge": "I subtract $189.7M of September debt at carrying value from $131.1M of cash. The 2028 notes were retired in July. I use 189.92M Q3 diluted shares, assume refinancing as needed and exclude Q4 cash changes and further issuance.",
+  "thesis": "Recorlev is already driving most of the growth. The valuation depends on sustained patient demand and how much additional selling expense each new patient requires.",
+  "evidence": "Q3 Recorlev revenue rose 93% to $71.5M of $107.2M total revenue. Operating income reached $16.9M. Management raised its 2026 sales range to $395M–$405M and its company-wide 2030 outlook above $1B.",
+  "economics": "The base case grows $400M to $850M in 2030, about 21% annually. An 84% contribution margin and $395M overhead leave $319M before taxes and reinvestment. The upside requires existing products alone to exceed $1B.",
+  "method": "The current portfolio carries development spending without a sales contribution from XP-8121. One steep decline from 2035 simplifies staggered product competition and could understate durability. Value any thyroid launch separately before interpreting a premium.",
+  "watch": "Monitor Recorlev refills, rebates and selling costs relative to sales. Revisit debt service if growth slows. Assess XP-8121 on its own clinical and commercial evidence.",
+  "sources": [
+    [
+      "Q3 2026 results and financial statements",
+      "https://xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+    ],
+    [
+      "FDA · Recorlev indication",
+      "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=364412"
+    ],
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1867096/000186709626000117/0001867096-26-000117-index.htm"
+    ]
+  ]
+}

@@ -1,0 +1,209 @@
+{
+ "ticker": "DTIL",
+ "name": "Precision BioSciences, Inc.",
+ "exchange": "NasdaqCM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "A gene-editing company using its own ARCUS meganuclease; the lead, PBGENE-HBV, has shown cccDNA and HBsAg reductions in hepatitis B and moves into Phase 2 in Q1 2027, with a Duchenne excision programme behind it. Value rests on those two Phase 1 assets plus about $198M of pro-forma cash.",
+ "whyOnList": "It aims to cut and remove the viral DNA reservoir in liver cells, whereas approved hepatitis B drugs only suppress viral replication.",
+ "therapeuticAreas": [
+  "Chronic hepatitis B (aim: functional cure by eliminating cccDNA)"
+ ],
+ "market": {
+  "price": 7.24,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 319.28,
+  "sharesBasicM": 44.1,
+  "sharesDilutedM": 44.1,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 81.8,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 22.5,
+  "debtNote": "",
+  "ltmRevenueUSDm": 10.8,
+  "runwayGuidance": "Estimated net use of $13.5M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 116.5,
+ "otherAssetsNote": "Estimated net proceeds of the 5 Nov 2026 offering (gross about $125M: 10,235,077 shares at $7.75 plus 5,893,964 pre-funded warrants), after about 7% fees, received after the balance-sheet date. Not valued: azer-cel milestones from TG Therapeutics (up to $288.6M, terms otherwise undisclosed), Imugene and iECURE interests, $26.3M restricted cash.",
+ "thesis": {
+  "bull": [
+   "It aims to cut and remove the viral DNA reservoir in liver cells, whereas approved hepatitis B drugs only suppress viral replication."
+  ],
+  "bear": [
+   "HBsAg loss, the outcome that defines a functional cure, has not yet been shown, and repeat dosing of an editing drug carries safety unknowns.",
+   "PBGENE-HBV may lower viral markers without producing durable HBsAg loss, leaving no path to a functional-cure claim."
+  ],
+  "keyDebate": "Check viral antigen suppression after follow-up off background therapy. Compare functional cure rates with RNA silencing strategies."
+ },
+ "assets": [
+  {
+   "id": "pbgene-hbv-chronic-hepatitis-b-1",
+   "drug": "PBGENE-HBV (ARCUS gene editing)",
+   "indication": "Chronic hepatitis B (aim: functional cure by eliminating cccDNA)",
+   "modality": "cell or gene therapy",
+   "target": "HBV DNA editing",
+   "mechanism": "In vivo ARCUS (meganuclease, not CRISPR) editing delivered by LNP that eliminates hepatitis B cccDNA and inactivates integrated viral DNA",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned (10-Q 'Wholly-Owned Portfolio'); a global Phase 3 and launch would likely need a partner, so margin is set at a profit-share level",
+   "econType": "profit_share",
+   "econNote": "Wholly owned (10-Q 'Wholly-Owned Portfolio'); a global Phase 3 and launch would likely need a partner, so margin is set at a profit-share level",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: about 20,000 treated patients a year across the US, Europe and Japan (a small share of the roughly one million diagnosed and treated there) at about $75,000 for a short LNP course = 1,500; held down because HBsAg loss, the functional-cure test, is not shown yet",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 60,
+   "posRationale": "Phase 1 base 10; +5 for a chosen 0.4 mg/kg dose with biopsy cccDNA down 1-1.5 log and pgRNA undetectable in all evaluable patients; -5 for no HBsAg loss reported and the unknowns of repeated in vivo editing in a disease where every functional-cure effort so far has failed",
+   "keyTrial": "",
+   "efficacy": "25 patients received 59 doses across four dose levels; at 0.4 mg/kg pgRNA became undetectable in all evaluable patients, liver cccDNA fell 1-1.5 log and HBsAg fell by up to about 94%, with no dose-limiting toxicities or serious adverse events at that dose.",
+   "safety": "",
+   "evidenceGaps": "Check viral antigen suppression after follow-up off background therapy. Compare functional cure rates with RNA silencing strategies.",
+   "nextCatalyst": "PBGENE-HBV Phase 2 dosing (monotherapy and combination) from Q1 2027; PBGENE-DMD efficacy data in 2027",
+   "competition": "Check viral antigen suppression after follow-up off background therapy. Compare functional cure rates with RNA silencing strategies.",
+   "risks": [
+    "Check viral antigen suppression after follow-up off background therapy. Compare functional cure rates with RNA silencing strategies."
+   ],
+   "sources": [
+    {
+     "name": "Precision BioSciences 10-Q for the quarter ended 30 Sep 2026 (cash, restricted cash, $22.5M loan, cover shares, operating cash use)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm"
+    },
+    {
+     "name": "Precision BioSciences offering pricing release, 5 Nov 2026 (finviz)",
+     "url": "https://finviz.com/news/416800/precision-biosciences-announces-pricing-of-125-million-underwritten-offering-of-common-stock-and-pre-funded-warrants"
+    },
+    {
+     "name": "Precision BioSciences free writing prospectus with ELIMINATE-B data, 5 Nov 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026070552/precisionbio-fwp11052026.htm"
+    },
+    {
+     "name": "stockanalysis.com DTIL price history (close 10 Dec 2026 $8.00)",
+     "url": "https://stockanalysis.com/stocks/dtil/history/"
+    },
+    {
+     "name": "Precision BioSciences Q3 2026 earnings release (Form 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026069115/q32026earningsrelease_final.htm",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "pbgene-dmd-duchenne-muscular-dy-2",
+   "drug": "PBGENE-DMD (ARCUS exon 45-55 excision, AAV)",
+   "indication": "Duchenne muscular dystrophy amenable to exon 45-55 excision",
+   "modality": "cell or gene therapy",
+   "target": "Dystrophin gene editing",
+   "mechanism": "Dystrophin gene editing",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned; rare-disease launch the company could run itself",
+   "econType": "owned",
+   "econNote": "Wholly owned; rare-disease launch the company could run itself",
+   "netMarginPct": 50,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: about 400 boys treated a year in the US and Europe (the exon 45-55 region covers a large minority of Duchenne mutations) at about $2.5M one-time = 1,000",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 5,
+   "loeYear": 2044,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 8,
+   "posRationale": "Phase 1 base 10; -2 for systemic AAV dosing in Duchenne, a class with serious safety events, and only one patient past eight weeks so far No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1 base 10; -2 for systemic AAV dosing in Duchenne, a class with serious safety events, and only one patient past eight weeks so far",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1 base 10; -2 for systemic AAV dosing in Duchenne, a class with serious safety events, and only one patient past eight weeks so far"
+   ],
+   "sources": [
+    {
+     "name": "Precision BioSciences 10-Q for the quarter ended 30 Sep 2026 (cash, restricted cash, $22.5M loan, cover shares, operating cash use)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm"
+    },
+    {
+     "name": "Precision BioSciences offering pricing release, 5 Nov 2026 (finviz)",
+     "url": "https://finviz.com/news/416800/precision-biosciences-announces-pricing-of-125-million-underwritten-offering-of-common-stock-and-pre-funded-warrants"
+    },
+    {
+     "name": "Precision BioSciences free writing prospectus with ELIMINATE-B data, 5 Nov 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026070552/precisionbio-fwp11052026.htm"
+    },
+    {
+     "name": "stockanalysis.com DTIL price history (close 10 Dec 2026 $8.00)",
+     "url": "https://stockanalysis.com/stocks/dtil/history/"
+    },
+    {
+     "name": "Precision BioSciences Q3 2026 earnings release (Form 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026069115/q32026earningsrelease_final.htm",
+     "date": "2026-11-03"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "2027-03 estimate",
+   "certainty": "estimated",
+   "event": "PBGENE-HBV Phase 2 dosing (monotherapy and combination) from Q1 2027; PBGENE-DMD efficacy data in 2027",
+   "assetId": "pbgene-hbv-chronic-hepatitis-b-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 60,
+   "winLooksLike": "Check viral antigen suppression after follow-up off background therapy. Compare functional cure rates with RNA silencing strategies.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 16,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $13.5M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 72,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Net offering proceeds are estimated (gross $125M less about 7%); the company did not state net proceeds in what I read. Restricted cash of $26.3M (likely tied to the Banc of California loan or leases) is excluded. Royalty terms on azer-cel (Imugene, TG) were not found. Peak sales are my estimates. Patent expiry not checked (2044 placeholder).",
+ "sources": [
+  {
+   "name": "Precision BioSciences 10-Q for the quarter ended 30 Sep 2026 (cash, restricted cash, $22.5M loan, cover shares, operating cash use)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm"
+  },
+  {
+   "name": "Precision BioSciences offering pricing release, 5 Nov 2026 (finviz)",
+   "url": "https://finviz.com/news/416800/precision-biosciences-announces-pricing-of-125-million-underwritten-offering-of-common-stock-and-pre-funded-warrants"
+  },
+  {
+   "name": "Precision BioSciences free writing prospectus with ELIMINATE-B data, 5 Nov 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026070552/precisionbio-fwp11052026.htm"
+  },
+  {
+   "name": "stockanalysis.com DTIL price history (close 10 Dec 2026 $8.00)",
+   "url": "https://stockanalysis.com/stocks/dtil/history/"
+  },
+  {
+   "name": "Precision BioSciences Q3 2026 earnings release (Form 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026069115/q32026earningsrelease_final.htm",
+   "date": "2026-11-03"
+  }
+ ],
+ "_verified": false
+}

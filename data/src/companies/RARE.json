@@ -1,0 +1,263 @@
+{
+ "ticker": "RARE",
+ "name": "Ultragenyx Pharmaceutical Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "commercial_stage",
+ "oneLiner": "After the 2026 US approvals of Fayuvi and Genglycos, the key risk shifts to adoption. The Aspire trial missed both main endpoints. GTX-102 receives zero value.",
+ "whyOnList": "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care.",
+ "therapeuticAreas": [
+  "Sanfilippo syndrome MPS IIIA"
+ ],
+ "market": {
+  "price": 18.41,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 1870.46,
+  "sharesBasicM": 101.6,
+  "sharesDilutedM": 102.1,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 401,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 1186,
+  "debtNote": "",
+  "ltmRevenueUSDm": 690,
+  "runwayGuidance": "Estimated net use of $45M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "No incremental value assigned to failed Aspire or any unmodeled program.",
+ "thesis": {
+  "bull": [
+   "Ultra-rare population times gene-therapy price; analog rare-disease gene therapies"
+  ],
+  "bear": [
+   "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care."
+  ],
+  "keyDebate": "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care."
+ },
+ "assets": [
+  {
+   "id": "crysvita-x-linked-hypophospha-1",
+   "drug": "Crysvita (burosumab)",
+   "indication": "X-linked hypophosphatemia and tumor-induced osteomalacia",
+   "modality": "biologic",
+   "target": "FGF23",
+   "mechanism": "FGF23",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Partnered with Kyowa Kirin: 50/50 profit share in the US, Ultragenyx sells in Europe/LatAm with royalty back; reported revenue about 100m+ per quarter",
+   "econType": "profit_share",
+   "econNote": "Partnered with Kyowa Kirin: 50/50 profit share in the US, Ultragenyx sells in Europe/LatAm with royalty back; reported revenue about 100m+ per quarter",
+   "netMarginPct": 40,
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Company-reported Crysvita revenue run-rate of about 450 to 500m growing slowly (my estimate, not re-verified)",
+   "currentAnnualSalesUSDm": 480,
+   "launchYear": 2018,
+   "yearsToPeak": 4,
+   "loeYear": 2033,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics.",
+   "keyTrial": "",
+   "efficacy": "Company-reported Crysvita revenue run-rate of about 450 to 500m growing slowly (my estimate, not re-verified)",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
+    },
+    {
+     "name": "2026 product or financial update · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-us-fda-approval-genglycostm-gene-therapy"
+    },
+    {
+     "name": "2026 product or financial update · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-phase-3-aspire-results-angelman-syndrome"
+    },
+    {
+     "name": "Q3 2026 results · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Artemis warehouse: fundamentals, estimates, market cap (25 Nov 2026)",
+     "url": "https://app.artemisanalytics.com"
+    }
+   ]
+  },
+  {
+   "id": "fayuvi-sanfilippo-syndrome-2",
+   "drug": "Fayuvi (UX111)",
+   "indication": "Sanfilippo syndrome MPS IIIA",
+   "modality": "cell or gene therapy",
+   "target": "SGSH gene replacement",
+   "mechanism": "SGSH gene replacement",
+   "stage": "Approved",
+   "stageDetail": "After the 2026 US approvals of Fayuvi and Genglycos, the key risk shifts to adoption. The Aspire trial missed both main endpoints. GTX-102 receives zero value.",
+   "rights": "Wholly owned; BLA resubmission after the 2025 CRL on CMC (status in 2026 not confirmed)",
+   "econType": "owned",
+   "econNote": "Wholly owned; BLA resubmission after the 2025 CRL on CMC (status in 2026 not confirmed)",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "Ultra-rare population times gene-therapy price; analog rare-disease gene therapies",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2026.75,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "US approved in September 2026. Pricing, commercial uptake and durability remain uncertain.",
+   "keyTrial": "Fayuvi and Genglycos commercial launch update",
+   "efficacy": "FDA approved. Track real-world launch and durability.",
+   "safety": "",
+   "evidenceGaps": "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care.",
+   "nextCatalyst": "Fayuvi and Genglycos commercial launch update",
+   "competition": "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care.",
+   "risks": [
+    "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
+    },
+    {
+     "name": "2026 product or financial update · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-us-fda-approval-genglycostm-gene-therapy"
+    },
+    {
+     "name": "2026 product or financial update · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-phase-3-aspire-results-angelman-syndrome"
+    },
+    {
+     "name": "Q3 2026 results · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Artemis warehouse: fundamentals, estimates, market cap (25 Nov 2026)",
+     "url": "https://app.artemisanalytics.com"
+    }
+   ]
+  },
+  {
+   "id": "genglycos-glycogen-storage-dis-3",
+   "drug": "Genglycos (DTX401)",
+   "indication": "Glycogen storage disease Ia",
+   "modality": "cell or gene therapy",
+   "target": "G6PC gene replacement",
+   "mechanism": "G6PC gene replacement",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "Rare-disease gene therapy analog; patients times price",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2026.75,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "US approved in September 2026. Pricing, commercial uptake and durability remain uncertain.",
+   "keyTrial": "",
+   "efficacy": "US approval in September 2026. Adoption and duration of benefit drive the remaining risk.",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "US approved in September 2026. Pricing, commercial uptake and durability remain uncertain."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
+    },
+    {
+     "name": "2026 product or financial update · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-us-fda-approval-genglycostm-gene-therapy"
+    },
+    {
+     "name": "2026 product or financial update · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-phase-3-aspire-results-angelman-syndrome"
+    },
+    {
+     "name": "Q3 2026 results · ir.ultragenyx.com",
+     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Artemis warehouse: fundamentals, estimates, market cap (25 Nov 2026)",
+     "url": "https://app.artemisanalytics.com"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 review",
+   "certainty": "estimated",
+   "event": "Fayuvi and Genglycos commercial launch update",
+   "assetId": "fayuvi-sanfilippo-syndrome-2",
+   "importance": "high",
+   "type": "Commercial update",
+   "posPct": 55,
+   "winLooksLike": "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care.",
+   "sourceUrl": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 46,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $45M per quarter.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 139,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · ir.ultragenyx.com",
+   "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
+  },
+  {
+   "name": "2026 product or financial update · ir.ultragenyx.com",
+   "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-us-fda-approval-genglycostm-gene-therapy"
+  },
+  {
+   "name": "2026 product or financial update · ir.ultragenyx.com",
+   "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-phase-3-aspire-results-angelman-syndrome"
+  },
+  {
+   "name": "Q3 2026 results · ir.ultragenyx.com",
+   "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Artemis warehouse: fundamentals, estimates, market cap (25 Nov 2026)",
+   "url": "https://app.artemisanalytics.com"
+  }
+ ],
+ "_verified": false
+}

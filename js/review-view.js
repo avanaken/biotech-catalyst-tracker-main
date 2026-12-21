@@ -59,8 +59,9 @@ window.createReviewView=function(ui){
       ...Object.entries(C.factors),['days','Next']];
     const panel=div('rv-panel'),counter=sub(),download=btn('Export CSV',exportRows);
     const table=sortable(columns,ds,draw);
-    const filters=[['review','Graded companies'],['split','Models disagree'],['both','Both above quote'],['independent','Independent coverage'],['all','All companies']];
-    if(focused&&(!focused.review||ds.q||!['review','all','independent'].includes(ds.scope))){
+    const filters=[['review','Graded companies'],['first','First five'],['added','New companies ('+data.coverage.added.length+')'],['split','Models disagree'],['both','Both above quote'],['independent','Independent coverage'],['all','All companies']];
+    const grouped=()=>ds.scope==='first'||ds.scope==='added';
+    if(focused&&(!focused.review||ds.q||(!['review','all','independent'].includes(ds.scope)&&!(grouped()&&data.coverage[ds.scope].includes(ticker))))){
       ds.scope=focused.review?'review':focused.d?'independent':'all';ds.q='';
     }
     const unit=select('Show valuations',[['pct','% vs quote'],['value','Value per share']],ds.unit,v=>{ds.unit=v;draw();});
@@ -72,7 +73,7 @@ window.createReviewView=function(ui){
       csv('conviction-'+day,[['Ticker','Price date','Price','Tracker before','After costs','Cost basis','Bear','Base','Bull','Bear %','Base %','Bull %','Score / 100',...Object.values(C.factors),'Timing','Source window','Next event','Review date','Key assumption','What to check'],
         ...shown.map(r=>[r.t,r.priceDate,r.p,r.before,r.cost,r.basis,r.low,r.mid,r.high,r.bear,r.base,r.bull,r.score,...Object.keys(C.factors).map(k=>r[k]),r.event?.certainty,r.event?.dateLabel,r.event?.event,r.date,r.driver,r.test])]);
     }
-    const group=r=>ds.scope==='all'||(ds.scope==='review'?r.review:ds.scope==='independent'?r.d:ds.scope==='split'?r.split:r.base>0&&r.tracker>0);
+    const group=r=>grouped()?data.coverage[ds.scope].includes(r.t):ds.scope==='all'||(ds.scope==='review'?r.review:ds.scope==='independent'?r.d:ds.scope==='split'?r.split:r.base>0&&r.tracker>0);
     function draw(){
       const by=ds.unit==='value'?({bear:'low',base:'mid',bull:'high',tracker:'cost'}[ds.sort]||ds.sort):ds.sort;
       const q=ds.q.toLowerCase().trim();

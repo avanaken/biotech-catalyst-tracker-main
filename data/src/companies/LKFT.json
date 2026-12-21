@@ -1,0 +1,366 @@
+{
+ "ticker": "LKFT",
+ "name": "Lakefront Biotherapeutics NV",
+ "exchange": "Nasdaq",
+ "hq": "Mechelen, Belgium",
+ "website": "https://lakefrontbio.com",
+ "status": "independent",
+ "statusNote": "Formerly Galapagos NV (GLPG). Each Nasdaq ADS represents one ordinary share.",
+ "profile": "clinical_stage",
+ "therapeuticAreas": [
+  "Autoimmunity",
+  "Hematology",
+  "Dermatology"
+ ],
+ "market": {
+  "price": 31.98,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 2043.7,
+  "sharesBasicM": 63.907,
+  "sharesDilutedM": 65.897,
+  "cashDate": "2026-09-30",
+  "ltmRevenueUSDm": null,
+  "consensusPriceTargetUSD": null,
+  "analystRatingSummary": "",
+  "sharesNote": "One ADS per ordinary share. Estimate 63.907M after subtracting 1.99M treasury purchases from 65.897M issued. Retain 65.897M diluted as a conservative proxy for awards. No additional buyback credit.",
+  "cashUSDm": 2461.5,
+  "debtUSDm": 0,
+  "debtNote": "September cash and investments of €2,183.1M include $2,150.2M already in dollars at 1.1355 USD/EUR. Retranslate only the residual at 1.0754. No funded borrowing identified in interim balance sheet. Lease expenses included in costs.",
+  "quarterlyOpexUSDm": 57.03,
+  "runwayGuidance": "Year-end cash and investments guided to €2.0–2.05B in November. Management expects at least €1.6B left after funding to first gamgertamig approval. Neither figure is distributable cash."
+ },
+ "otherAssetsUSDm": -150,
+ "catalysts": [
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-02-24",
+   "dateLabel": "February 24, 2027",
+   "event": "Full-year results and funding outlook",
+   "winLooksLike": "Year-end cash and financial investments meet guidance and the company explains expected clinical spending.",
+   "posPct": null,
+   "certainty": "fixed",
+   "type": "Financial results",
+   "importance": "medium",
+   "assetId": null,
+   "sourceUrl": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-reports-nine-months-2026-financial-results-and-provides-business-update/"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027",
+   "event": "Planned expansion into neurology and endocrine proof-of-concept trials",
+   "winLooksLike": "Study initiation and defined disease-specific endpoints.",
+   "posPct": null,
+   "certainty": "guided",
+   "type": "Trial start",
+   "importance": "low",
+   "assetId": null,
+   "sourceUrl": "https://stockanalysis.com/quote/ams/LKFT/transcripts/793969-investor-update/"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027, exact indication timing estimated",
+   "event": "Gamgertamig registration program start, with ITP as the modeled lead",
+   "winLooksLike": "An ITP study starts with durable platelet response and rescue treatment endpoints.",
+   "posPct": 65,
+   "certainty": "estimated",
+   "type": "Trial start",
+   "importance": "high",
+   "assetId": "gamgertamig-itp",
+   "sourceUrl": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027, estimated",
+   "event": "AIHA follow-up and development decision",
+   "winLooksLike": "Sustained hemoglobin responses by subtype, with less use of background therapy.",
+   "posPct": 50,
+   "certainty": "estimated",
+   "type": "Clinical data",
+   "importance": "medium",
+   "assetId": "gamgertamig-aiha",
+   "sourceUrl": "https://stockanalysis.com/quote/ams/LKFT/transcripts/793969-investor-update/"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027, estimated",
+   "event": "Pemphigus clinical update from the seropositive basket",
+   "winLooksLike": "Steroid-free disease control persists with acceptable infection rates.",
+   "posPct": 45,
+   "certainty": "estimated",
+   "type": "Clinical data",
+   "importance": "medium",
+   "assetId": "gamgertamig-pemphigus",
+   "sourceUrl": "https://stockanalysis.com/quote/ams/LKFT/transcripts/793969-investor-update/"
+  }
+ ],
+ "assets": [
+  {
+   "id": "gamgertamig-itp",
+   "drug": "Gamgertamig",
+   "brand": null,
+   "indication": "Immune thrombocytopenia (ITP)",
+   "target": "BCMA × CD3",
+   "stage": "Phase 1",
+   "peakSalesUSDm": 1000,
+   "netMarginPct": 14,
+   "launchYear": 2031,
+   "remainingDevCostUSDm": 140,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 21,
+   "posBaseRatePct": 10,
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Illustrative 12 commercial years before erosion. Patent life and entry dates remain uncertain.",
+   "milestonesUSDm": 0,
+   "codes": "CM336 / OM336",
+   "modality": "Bispecific T-cell engager",
+   "mechanism": "Redirects T cells to BCMA-positive antibody-producing cells to reduce pathogenic autoantibodies.",
+   "rights": "Gilead commercializes outside Greater China. Keymed holds Greater China. Lakefront pays for early studies and half the registrational costs.",
+   "econType": "royalty",
+   "econNote": "Estimated 21.5% gross royalty less half of a 10.5% blended Keymed royalty and a 2.25-point allowance for contingent deal costs. Acquisition and Keymed milestone triggers are uncertain. No inbound milestones counted.",
+   "safety": "Combined ASH population of 44 had 8 grade 1 cytokine release events and 5 severe or worse infections. No grade 2 or worse cytokine release syndrome or ICANS reported.",
+   "designations": "FDA Fast Track and Orphan Drug",
+   "sources": [
+    {
+     "name": "Nine-month results and 2027 calendar",
+     "date": "2026.11.11",
+     "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-reports-nine-months-2026-financial-results-and-provides-business-update/"
+    },
+    {
+     "name": "ASH autoimmune cytopenia cohorts",
+     "date": "2026.12.13",
+     "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+    },
+    {
+     "name": "Ouro and Keymed payment terms",
+     "date": "2026.06.30",
+     "url": "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
+    }
+   ],
+   "stageDetail": "Phase 1b and early Phase 1/2 evidence. Registration studies anticipated in 2027, subject to regulatory input.",
+   "peakSalesBasis": "Assume 10,000 annual courses outside Greater China at $100,000 net. The US prevalence estimate of 120,000 includes many ineligible patients. Long remissions would reduce repeat courses.",
+   "posRationale": "Raise the 10% early prior for sustained platelet responses and a planned registration program. Discount for small uncontrolled cohorts, limited 52-week evidence and infection risk.",
+   "keyTrial": "NCT07083960 and NCT07175493, October cutoff presented at ASH in December 2026.",
+   "efficacy": "29 treated. Of 26 evaluable, 25 reached the platelet threshold and 21 still responded at latest review. Median follow-up was 170 days. Only three high-cohort patients reached week 52.",
+   "evidenceGaps": "Controlled evidence on bleeding and rescue treatment is missing. Follow-up differs by cohort.",
+   "competition": "Thrombopoietin receptor agonists and immunomodulators. Compare sustained response without rescue, bleeding and infection burden.",
+   "categoryName": "Immune thrombocytopenia",
+   "risks": [
+    "Uncontrolled cohorts",
+    "Relapse",
+    "Severe infections"
+   ],
+   "nextCatalyst": "2027, exact indication timing estimated · Gamgertamig registration program start, with ITP as the modeled lead"
+  },
+  {
+   "id": "gamgertamig-aiha",
+   "drug": "Gamgertamig",
+   "brand": null,
+   "indication": "Autoimmune hemolytic anemia (AIHA)",
+   "target": "BCMA × CD3",
+   "stage": "Phase 1",
+   "peakSalesUSDm": 550,
+   "netMarginPct": 14,
+   "launchYear": 2032,
+   "remainingDevCostUSDm": 90,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 10,
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Illustrative 12 commercial years before erosion. Patent life and entry dates remain uncertain.",
+   "milestonesUSDm": 0,
+   "codes": "CM336 / OM336",
+   "modality": "Bispecific T-cell engager",
+   "mechanism": "Redirects T cells to BCMA-positive antibody-producing cells to reduce pathogenic autoantibodies.",
+   "rights": "Gilead commercializes outside Greater China. Keymed holds Greater China. Lakefront pays for early studies and half the registrational costs.",
+   "econType": "royalty",
+   "econNote": "Estimated 21.5% gross royalty less half of a 10.5% blended Keymed royalty and a 2.25-point allowance for contingent deal costs. Acquisition and Keymed milestone triggers are uncertain. No inbound milestones counted.",
+   "safety": "Combined ASH population of 44 had 8 grade 1 cytokine release events and 5 severe or worse infections. No grade 2 or worse cytokine release syndrome or ICANS reported.",
+   "designations": "FDA Fast Track and Orphan Drug",
+   "sources": [
+    {
+     "name": "Nine-month results and 2027 calendar",
+     "date": "2026.11.11",
+     "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-reports-nine-months-2026-financial-results-and-provides-business-update/"
+    },
+    {
+     "name": "ASH autoimmune cytopenia cohorts",
+     "date": "2026.12.13",
+     "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+    },
+    {
+     "name": "Ouro and Keymed payment terms",
+     "date": "2026.06.30",
+     "url": "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
+    }
+   ],
+   "stageDetail": "Early autoimmune cytopenia expansion across several anemia subtypes.",
+   "peakSalesBasis": "5,500 annual courses outside Greater China at $100,000 net. The scenario excludes the separate ITP population and only counts patients assigned to an anemia indication.",
+   "posRationale": "Initial hemoglobin responses support a five-point uplift from 10%, tempered by heterogeneous disease and loss of response.",
+   "keyTrial": "NCT07083960 and NCT07175493, pooled ASH report.",
+   "efficacy": "15 treated. All 11 evaluable had a hemoglobin response, six complete. Six were still responding at latest review. Median follow-up among evaluable patients was 197 days.",
+   "evidenceGaps": "No year-long follow-up at cutoff. Warm and cold subtypes need separate interpretation.",
+   "competition": "Steroids and rituximab in warm disease. Sustained transfusion independence would strengthen the case.",
+   "categoryName": "Autoimmune hemolytic anemia",
+   "risks": [
+    "Mixed subtypes",
+    "Retreatment burden",
+    "Immune suppression"
+   ],
+   "nextCatalyst": "2027, estimated · AIHA follow-up and development decision"
+  },
+  {
+   "id": "gamgertamig-pemphigus",
+   "drug": "Gamgertamig",
+   "brand": null,
+   "indication": "Pemphigus vulgaris and foliaceus",
+   "target": "BCMA × CD3",
+   "stage": "Phase 1",
+   "peakSalesUSDm": 450,
+   "netMarginPct": 14,
+   "launchYear": 2033,
+   "remainingDevCostUSDm": 75,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "currentAnnualSalesUSDm": 0,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Illustrative 12 commercial years before erosion. Patent life and entry dates remain uncertain.",
+   "milestonesUSDm": 0,
+   "codes": "CM336 / OM336",
+   "modality": "Bispecific T-cell engager",
+   "mechanism": "Redirects T cells to BCMA-positive antibody-producing cells to reduce pathogenic autoantibodies.",
+   "rights": "Gilead commercializes outside Greater China. Keymed holds Greater China. Lakefront pays for early studies and half the registrational costs.",
+   "econType": "royalty",
+   "econNote": "Estimated 21.5% gross royalty less half of a 10.5% blended Keymed royalty and a 2.25-point allowance for contingent deal costs. Acquisition and Keymed milestone triggers are uncertain. No inbound milestones counted.",
+   "safety": "Indication-specific safety remains uncertain. Severe infections in the ASH cytopenia population are a concern.",
+   "designations": "FDA Orphan Drug designation for pemphigus",
+   "sources": [
+    {
+     "name": "Nine-month results and 2027 calendar",
+     "date": "2026.11.11",
+     "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-reports-nine-months-2026-financial-results-and-provides-business-update/"
+    },
+    {
+     "name": "ASH autoimmune cytopenia cohorts",
+     "date": "2026.12.13",
+     "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+    },
+    {
+     "name": "Ouro and Keymed payment terms",
+     "date": "2026.06.30",
+     "url": "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
+    }
+   ],
+   "stageDetail": "Phase 1b seropositive autoimmune basket.",
+   "peakSalesBasis": "4,500 annual courses outside Greater China at $100,000 net. No sales for Sjögren’s disease, myositis or other basket indications.",
+   "posRationale": "Keep 10% Phase 1 prior until disease-specific remission data support a change.",
+   "keyTrial": "NCT07229144, seropositive autoimmune diseases.",
+   "efficacy": "Clinical evaluation underway. ASH cytopenia responses cannot establish pemphigus benefit.",
+   "evidenceGaps": "Need durable steroid-free remission and infection rates in a defined cohort.",
+   "competition": "Rituximab and corticosteroids. Compare durable remission and cumulative steroid exposure.",
+   "categoryName": "Pemphigus",
+   "risks": [
+    "Cross-indication extrapolation",
+    "Established treatment alternatives"
+   ],
+   "nextCatalyst": "2027, estimated · Pemphigus clinical update from the seropositive basket"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Nine-month results and 2027 calendar",
+   "date": "2026.11.11",
+   "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-reports-nine-months-2026-financial-results-and-provides-business-update/"
+  },
+  {
+   "name": "ASH autoimmune cytopenia cohorts",
+   "date": "2026.12.13",
+   "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+  },
+  {
+   "name": "Ouro and Keymed payment terms",
+   "date": "2026.06.30",
+   "url": "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
+  },
+  {
+   "name": "SEC depositary agreement and name change",
+   "date": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1421876/000119380526000582/e665454_424b3-galapagos.htm"
+  },
+  {
+   "name": "Company share denominator",
+   "date": "2026.08.24",
+   "url": "https://lakefrontbio.com/press-releases/lakefront-receives-transparency-notification-from-bank-of-america-2/"
+  },
+  {
+   "name": "Interim liabilities",
+   "date": "2026.06.30",
+   "url": "https://reports.lakefrontbio.com/2026/q2/en/_assets/downloads/entire-lakefront-ir226.pdf#page=23"
+  },
+  {
+   "name": "ECB USD per euro",
+   "date": "2026.12.14",
+   "url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261214.pdf#page=1"
+  },
+  {
+   "name": "Nasdaq price history via Stock Analysis",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/stocks/lkft/history/"
+  },
+  {
+   "name": "December investor update transcript",
+   "date": "2026.12.14",
+   "url": "https://stockanalysis.com/quote/ams/LKFT/transcripts/793969-investor-update/"
+  }
+ ],
+ "_verified": false,
+ "oneLiner": "The former Galapagos is using its treasury to develop a BCMA bispecific for autoimmune disorders alongside Gilead.",
+ "whyOnList": "The ASH update showed rapid responses in small uncontrolled cohorts. Durability and the royalty economics determine how much value reaches Lakefront shareholders.",
+ "otherAssetsNote": "Reserve $150M toward the €133–183M guided September-to-year-end balance decline, including repurchases and wind-down. FX can move the reported balance materially. No separate value for discontinued GLPG3667, conditional cell therapy proceeds, three preclinical options or supply revenue.",
+ "thesis": {
+  "bull": [
+   "Durable responses after B cells return could support a short-course alternative to chronic treatment.",
+   "A large treasury could limit financing risk through registration."
+  ],
+  "bear": [
+   "Only three ITP patients in the high cohort reached one year of follow-up. Severe infections matter in nonmalignant disease.",
+   "Lakefront funds early work but retains a minority of sales. Acquisition spending could erode treasury value."
+  ],
+  "keyDebate": "Can durable benefit compensate shareholders for shared economics, clinical costs and alternative uses of the cash?"
+ },
+ "researchNotes": "December 15 review. Cost proxy uses nine-month R&D and G&A plus selling expenses divided by three. Program estimates share biological risk and exclude other uses. The €740.3M Ouro cash outflow is reflected in the reported balance. The $500M independent capital allocation waiver limits flexibility. Lakefront owes half of up to $500M in contingent acquisition payments and a quarter of up to $610M of Keymed milestones. A margin allowance approximates these uncertain amounts, with downside if payments precede revenue. Up to $100M of inbound registration milestones excluded.",
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 65,
+  "annualBasis": "Assume $50M annual overhead after restructuring and $15M for discovery and early options. This assumes major savings from the nine-month €76.6M selling and administrative expense. Clinical lines separately estimate Lakefront’s share of development.",
+  "untilYear": 2032,
+  "untilBasis": "Assume royalty receipts can absorb overhead following a 2031 launch. If launch slips or uptake disappoints, additional cash is at risk.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Current treasury appears sufficient for modeled programs. A large transaction would require reassessment."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-15",
+  "checked": false,
+  "assetId": "gamgertamig-itp",
+  "grade": "Early signal",
+  "evidence": "29 treated. Of 26 evaluable, 25 reached the platelet threshold and 21 still responded at latest review. Median follow-up was 170 days. Only three high-cohort patients reached week 52.",
+  "vsStandard": "Thrombopoietin receptor agonists and immunomodulators. Compare sustained response without rescue, bleeding and infection burden.",
+  "mechanism": "Redirects T cells to BCMA-positive antibody-producing cells to reduce pathogenic autoantibodies.",
+  "path": "Check which diseases enter registration and whether clinical benefit persists without background treatment.",
+  "risk": "Controlled evidence on bleeding and rescue treatment is missing. Follow-up differs by cohort.",
+  "provesIt": {
+   "event": "Gamgertamig registration program start, with ITP as the modeled lead",
+   "date": "2027-07-01"
+  }
+ }
+}

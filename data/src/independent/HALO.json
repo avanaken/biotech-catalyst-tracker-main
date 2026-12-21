@@ -1,0 +1,62 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Halozyme Therapeutics Inc.",
+  "drug": "ENHANZE royalties and other revenue",
+  "lane": "Commercial",
+  "path": "franchise",
+  "cash": 1070,
+  "debt": 3307.84,
+  "adjustment": 175,
+  "shares": 120,
+  "current": 1892.5,
+  "launch": 2027,
+  "years": 4,
+  "tail": "biologic",
+  "peak": [
+    2050,
+    2800,
+    3650
+  ],
+  "margin": [
+    75,
+    82,
+    86
+  ],
+  "spend": 365,
+  "fixed": 445,
+  "erosion": [
+    2031,
+    2034,
+    2038
+  ],
+  "rate": [
+    12,
+    10,
+    9
+  ],
+  "liquidity": 1245,
+  "bridge": "Starting liquidity $1,070M (2026-09), less $3,307.84M in debt and claims. Use roughly $1.07B deployable cash, projected Q4 cash generation and gross principal. I assume maturing debt can be refinanced. The share estimate allows for awards. I assume $175M of operating cash generation through year-end 2026. 120M shares on the tracker’s share basis.",
+  "evidence": "Q3 revenue of $493M included $341M of royalties. The corresponding $1.36B annual royalty pace is ahead of the 2026 guidance midpoint. I avoid extrapolating a single quarter of growth.",
+  "thesis": "The duration of the largest royalty streams matters more than near-term partner launches. A high current margin cannot offset an early step down in rates.",
+  "watch": "Reconcile royalty growth with partner product sales and contractual step-downs. Check the debt schedule and new device contribution separately from litigation proceeds.",
+  "economics": "I start from the $1.89B guidance midpoint. A base peak of $2.8B combines $2.15B royalties with $650M of other receipts. I model erosion across staggered contracts, excluding a litigation windfall. Full principal remains in the bridge on a cash settlement assumption.",
+  "method": "I model 4 years to peak, with 18% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $365M in 2027 toward $445M at peak. The erosion dates stress competition and exclusivity. No takeover premium.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000145/halo-20260930.htm"
+    ],
+    [
+      "Q3 2026 results · ir.halozyme.com",
+      "https://ir.halozyme.com/financials/quarterly-results/default.aspx"
+    ],
+    [
+      "StockAnalysis HALO statistics",
+      "https://stockanalysis.com/stocks/halo/statistics/"
+    ],
+    [
+      "StockAnalysis HALO overview and news",
+      "https://stockanalysis.com/stocks/halo/"
+    ]
+  ]
+}

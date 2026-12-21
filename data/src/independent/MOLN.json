@@ -1,0 +1,73 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Molecular Partners AG",
+  "drug": "MP0712 in DLL3-expressing tumors",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 69,
+  "debt": 0,
+  "adjustment": -13,
+  "shares": 38.3,
+  "current": 0,
+  "launch": 2033,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    140,
+    700,
+    1820
+  ],
+  "margin": [
+    30,
+    43,
+    55
+  ],
+  "spend": 53,
+  "fixed": 70,
+  "erosion": [
+    2043,
+    2045,
+    2047
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    3,
+    12,
+    27
+  ],
+  "fallback": 88,
+  "unit": 140000,
+  "basis": "DLL3 radioligand courses",
+  "bridge": "Starting liquidity $69M (2026-09), less $0M in debt and claims. Cash is a rounded US dollar equivalent of the Swiss balance. Currency changes affect runway. I assume $13M of cash use through year-end 2026. 38.3M shares on the tracker’s share basis.",
+  "evidence": "The initial seven treated patients provided a small safety dataset. No dose-limiting toxicities in that group would still leave an important efficacy question.",
+  "thesis": "The lead needs a demonstrable response and a workable isotope supply chain to compete with existing DLL3 treatments.",
+  "watch": "Look for confirmed responses, follow-up beyond the first scan and discontinuations. Recheck savings from the restructuring against the actual cash balance.",
+  "economics": "The $700M base peak represents about 5,000 annual units at an assumed $140,000 net each. I use 5,000 annual courses and allow a large deduction for production and partner economics. I give the other radionuclide programs no stand-alone value.",
+  "method": "I use 12% odds of a commercial launch. Failure consumes $88M in present value, including work through a decision and wind-down. I model 5 years to peak, with 57% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $53M in 2027 toward $70M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Molecular Partners Reports Q3 2026 Financial Results, Deepens Focus on Targeted Radiotherapy",
+      "https://investors.molecularpartners.com/news-releases/news-release-details/molecular-partners-reports-q3-2026-financial-results-deepens"
+    ],
+    [
+      "Molecular Partners Q3 2026 results and radiotherapy focus, 29 Oct 2026 (finviz)",
+      "https://finviz.com/news/411092/molecular-partners-reports-q3-2026-financial-results-deepens-focus-on-targeted-radiotherapy"
+    ],
+    [
+      "stockanalysis.com MOLN statistics (shares 38.34M, operating cash flow TTM)",
+      "https://stockanalysis.com/stocks/moln/statistics/"
+    ],
+    [
+      "stockanalysis.com MOLN price history (close 10 Dec 2026 $2.70)",
+      "https://stockanalysis.com/stocks/moln/history/"
+    ],
+    [
+      "Molecular Partners presents initial data from Phase 1/2a trial of MP0712 at NACLC 2026",
+      "https://finviz.com/news/430098/molecular-partners-presents-encouraging-initial-data-from-ongoing-phase-12a-trial-of-dll3-radio-darpin-mp0712-at-naclc-2026-supporting-continued-dose-escalation"
+    ]
+  ]
+}

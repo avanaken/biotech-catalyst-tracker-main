@@ -1,0 +1,263 @@
+{
+ "ticker": "LYEL",
+ "name": "Lyell Immunopharma Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "At ASH the company reported a 73% complete response rate in second-line disease. In 43 treated patients 9% had grade 3 or higher neurotoxicity. Cross-trial comparisons remain uncertain.",
+ "whyOnList": "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T.",
+ "therapeuticAreas": [
+  "3L+ large B-cell lymphoma (PiNACLE pivotal)"
+ ],
+ "market": {
+  "price": 13.12,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 420.21,
+  "sharesBasicM": 32.03,
+  "sharesDilutedM": 39.43,
+  "sharesNote": "Diluted estimate from the underlying research. November private placement of 7.428M shares. Assume $75M net on $80M gross.",
+  "cashUSDm": 213,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "November private placement of 7.428M shares. Assume $75M net on $80M gross.",
+  "ltmRevenueUSDm": 0,
+  "runwayGuidance": "Estimated net use of $35M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 75,
+ "otherAssetsNote": "November private placement of 7.428M shares. Assume $75M net on $80M gross.",
+ "thesis": {
+  "bull": [
+   "Analog CAR-Ts in 3L+ LBCL (Yescarta, Breyanzi) with a share haircut"
+  ],
+  "bear": [
+   "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T."
+  ],
+  "keyDebate": "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T."
+ },
+ "assets": [
+  {
+   "id": "ronde-cel-3l-large-b-cell-lymp-1",
+   "drug": "Ronde-cel (LYL314, CD19/CD20 CAR-T)",
+   "indication": "3L+ large B-cell lymphoma (PiNACLE pivotal)",
+   "modality": "cell or gene therapy",
+   "target": "CD19 × CD20 CAR-T",
+   "mechanism": "CD19 × CD20 CAR-T",
+   "stage": "Phase 3",
+   "stageDetail": "At ASH the company reported a 73% complete response rate in second-line disease. In 43 treated patients 9% had grade 3 or higher neurotoxicity. Cross-trial comparisons remain uncertain.",
+   "rights": "Wholly owned; RMAT and Fast Track",
+   "econType": "owned",
+   "econNote": "Wholly owned; RMAT and Fast Track",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "Analog CAR-Ts in 3L+ LBCL (Yescarta, Breyanzi) with a share haircut",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 55,
+   "posRationale": "Single-arm pivotal trial in a validated CAR-T setting; BLA timing not confirmed",
+   "keyTrial": "",
+   "efficacy": "Single-arm pivotal trial in a validated CAR-T setting; BLA timing not confirmed",
+   "safety": "",
+   "evidenceGaps": "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T.",
+   "nextCatalyst": "PiNACLE pivotal data or BLA plans (approximate)",
+   "competition": "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T.",
+   "risks": [
+    "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.lyell.com",
+     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
+    },
+    {
+     "name": "2026 product or financial update · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm"
+    },
+    {
+     "name": "Q3 2026 results · ir.lyell.com",
+     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-reports-business-highlights-and-financial-13"
+    },
+    {
+     "name": "Lyell pipeline",
+     "url": "https://www.lyell.com/pipeline/"
+    },
+    {
+     "name": "Stockanalysis LYEL balance sheet",
+     "url": "https://stockanalysis.com/stocks/lyel/financials/balance-sheet/?p=quarterly"
+    }
+   ]
+  },
+  {
+   "id": "ronde-cel-2l-large-b-cell-lymp-2",
+   "drug": "Ronde-cel (LYL314)",
+   "indication": "2L large B-cell lymphoma (PiNACLE-H2H, randomized)",
+   "modality": "cell or gene therapy",
+   "target": "CD19 × CD20 CAR-T",
+   "mechanism": "CD19 × CD20 CAR-T",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Incremental 2L market vs liso-cel or axi-cel; consensus 2032 revenue $1.1bn",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2042,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 30,
+   "posRationale": "Head-to-head versus approved CAR-Ts raises the bar; earlier-stage enrolment No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "At ASH the company reported a 73% complete response rate in second-line disease. In 43 treated patients 9% had grade 3 or higher neurotoxicity. Cross-trial comparisons remain uncertain.",
+   "safety": "At ASH the company reported a 73% complete response rate in second-line disease. In 43 treated patients 9% had grade 3 or higher neurotoxicity. Cross-trial comparisons remain uncertain.",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Head-to-head versus approved CAR-Ts raises the bar; earlier-stage enrolment"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.lyell.com",
+     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
+    },
+    {
+     "name": "2026 product or financial update · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm"
+    },
+    {
+     "name": "Q3 2026 results · ir.lyell.com",
+     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-reports-business-highlights-and-financial-13"
+    },
+    {
+     "name": "Lyell pipeline",
+     "url": "https://www.lyell.com/pipeline/"
+    },
+    {
+     "name": "Stockanalysis LYEL balance sheet",
+     "url": "https://stockanalysis.com/stocks/lyel/financials/balance-sheet/?p=quarterly"
+    }
+   ]
+  },
+  {
+   "id": "lyl273-metastatic-colorecta-3",
+   "drug": "LYL273 (GCC CAR-T)",
+   "indication": "Metastatic colorectal cancer",
+   "modality": "cell or gene therapy",
+   "target": "GCC CAR-T",
+   "mechanism": "GCC CAR-T",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned; Fast Track",
+   "econType": "owned",
+   "econNote": "Wholly owned; Fast Track",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Placeholder; solid-tumour CAR-T unproven",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 8,
+   "posRationale": "Solid-tumour cell therapy Phase 1; below base rate No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Solid-tumour cell therapy Phase 1; below base rate",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Solid-tumour cell therapy Phase 1; below base rate"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.lyell.com",
+     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
+    },
+    {
+     "name": "2026 product or financial update · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm"
+    },
+    {
+     "name": "Q3 2026 results · ir.lyell.com",
+     "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-reports-business-highlights-and-financial-13"
+    },
+    {
+     "name": "Lyell pipeline",
+     "url": "https://www.lyell.com/pipeline/"
+    },
+    {
+     "name": "Stockanalysis LYEL balance sheet",
+     "url": "https://stockanalysis.com/stocks/lyel/financials/balance-sheet/?p=quarterly"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "2027-06 estimate",
+   "certainty": "estimated",
+   "event": "PiNACLE pivotal data or BLA plans (approximate)",
+   "assetId": "ronde-cel-3l-large-b-cell-lymp-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 55,
+   "winLooksLike": "Look for reproducible complete responses at a year and manageable neurologic events against established CD19 CAR-T.",
+   "sourceUrl": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 35,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $35M per quarter.",
+  "untilYear": 2030,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 146,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · ir.lyell.com",
+   "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
+  },
+  {
+   "name": "2026 product or financial update · www.sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm"
+  },
+  {
+   "name": "Q3 2026 results · ir.lyell.com",
+   "url": "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-reports-business-highlights-and-financial-13"
+  },
+  {
+   "name": "Lyell pipeline",
+   "url": "https://www.lyell.com/pipeline/"
+  },
+  {
+   "name": "Stockanalysis LYEL balance sheet",
+   "url": "https://stockanalysis.com/stocks/lyel/financials/balance-sheet/?p=quarterly"
+  }
+ ],
+ "_verified": false
+}

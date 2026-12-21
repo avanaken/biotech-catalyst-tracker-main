@@ -1,0 +1,72 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Geron",
+  "drug": "Rytelo in lower-risk MDS",
+  "lane": "Commercial",
+  "path": "geron",
+  "cash": 337.5,
+  "debt": 125,
+  "adjustment": -6,
+  "shares": 675.45,
+  "cap": 218,
+  "usFraction": 0.93,
+  "current": 240.4,
+  "launch": 2027,
+  "years": 4,
+  "erosion": [
+    2032,
+    2035,
+    2039
+  ],
+  "peak": [
+    255,
+    375,
+    515
+  ],
+  "margin": [
+    84,
+    88,
+    90
+  ],
+  "spend": [
+    215,
+    205,
+    212
+  ],
+  "fixed": [
+    195,
+    180,
+    197
+  ],
+  "rate": [
+    13,
+    11,
+    10
+  ],
+  "unit": 210000,
+  "basis": "Full net treatment-years at assumed blended receipts",
+  "bridge": "September liquidity of $339.4M less $1.9M restricted, $125M loan principal and $6M assumed Q4 use. About 644.24M common plus 29.05M pre-funded equivalents and 2.16M for awards. I charge the revenue interest in operating cash flows only.",
+  "evidence": "In IMerge, 39.8% on imetelstat versus 15% on placebo achieved at least eight weeks of transfusion independence. Cytopenias can interrupt treatment. Q3 sales of $60.1M grew about 5% sequentially against 10% volume growth. Geron stopped the myelofibrosis program in October.",
+  "thesis": "How long patients stay on Rytelo matters more than its approval odds. The existing business can support the shares if the sales ramp translates into cash after royalty payments and the restructuring.",
+  "economics": "Start at four times Q3 sales. At an assumed $210,000 net per full patient-year, $375M needs about 1,786 equivalent years versus 1,145 today. Flat use anchors the bear case. The bull case needs better persistence and international uptake. No myelofibrosis or separate pipeline premium.",
+  "method": "Close 33%, 62%, 85% and 100% of the sales gap through 2030. I assume the cost reset brings annual base spending to $180M. Model 93% US sales, paying 7.75% on the first $500M, 3% on the next $500M and 1% above. Estimate $32M paid through 2026 against a $250M cap, reduced to $206.25M if met by June 2031 using even sales within that year. No royalty tax shield. Erosion dates are sensitivities.",
+  "watch": "Compare new starts and repeat orders with quarterly net sales. Two quarters below $60M or annual spending still above $220M after restructuring would make the base case harder to justify.",
+  "sources": [
+    [
+      "FDA approval and IMerge endpoints",
+      "https://www.fda.gov/drugs/cancer-approvals/fda-approves-imetelstat-low-intermediate-1-risk-myelodysplastic-syndromes-transfusion-dependent"
+    ],
+    [
+      "Q3 operating results and restructuring",
+      "https://ir.geron.com/news-releases/news-release-details/geron-corporation-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "September 10-Q and financing agreements",
+      "https://www.sec.gov/Archives/edgar/data/886744/000088674426000041/gern-20260930.htm"
+    ],
+    [
+      "ASH 2026 update",
+      "https://ir.geron.com/news-releases/news-release-details/geron-corporation-announces-six-presentations-ash-2026-highlight"
+    ]
+  ]
+}

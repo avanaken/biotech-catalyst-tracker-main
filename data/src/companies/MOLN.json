@@ -1,0 +1,142 @@
+{
+ "ticker": "MOLN",
+ "name": "Molecular Partners AG",
+ "exchange": "NasdaqGS",
+ "hq": "Switzerland",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "A Swiss DARPin protein company now focused on targeted radiotherapy; its lead MP0712 carries the alpha emitter lead-212 to DLL3 in small cell lung cancer and is in dose escalation with Orano Med. Value is mostly its CHF 57.5M of cash.",
+ "whyOnList": "It delivers an alpha emitter to DLL3 on small cell lung cancer, whereas the approved DLL3 medicine (tarlatamab) is a T-cell engager without radiation.",
+ "therapeuticAreas": [
+  "DLL3-positive small cell lung cancer (and other neuroendocrine tumours)"
+ ],
+ "market": {
+  "price": 2.56,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 98.05,
+  "sharesBasicM": 38.3,
+  "sharesDilutedM": 38.3,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 69,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": null,
+  "runwayGuidance": "Estimated net use of $13.6M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Not valued: MP0714 (DLL3 with 177Lu/225Ac), MP0730 (CD70, first-in-human mid-2027), any interest in Pentrix Bio (MP0533), legacy partner rights; the restructuring charge for cutting up to 55 roles is not yet estimated. Lease liabilities (about $3.3M per stockanalysis) left out.",
+ "thesis": {
+  "bull": [
+   "It delivers an alpha emitter to DLL3 on small cell lung cancer, whereas the approved DLL3 medicine (tarlatamab) is a T-cell engager without radiation."
+  ],
+  "bear": [
+   "No efficacy data yet, and the runway ends in late 2027 while the company cuts about 44% of staff.",
+   "Runway ends in late 2027, before MP0712 is likely to have mature efficacy data, so more money or a partner is needed."
+  ],
+  "keyDebate": "Test whether responses persist and compare treatment burden with tarlatamab. Assess radiation toxicity separately."
+ },
+ "assets": [
+  {
+   "id": "mp0712-dll3-positive-small-1",
+   "drug": "MP0712 ([212Pb]-DLL3 Radio-DARPin)",
+   "indication": "DLL3-positive small cell lung cancer (and other neuroendocrine tumours)",
+   "modality": "biologic",
+   "target": "DLL3 radioligand",
+   "mechanism": "DLL3-binding DARPin protein carrying lead-212 (alpha emitter), co-developed with Orano Med",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Co-developed with Orano Med (isotope supplier); terms not disclosed in what I read, so a 50:50 profit-share margin is assumed",
+   "econType": "profit_share",
+   "econNote": "Co-developed with Orano Med (isotope supplier); terms not disclosed in what I read, so a 50:50 profit-share margin is assumed",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate: about 5,000 treated patients a year in the US and Europe with relapsed DLL3-positive small cell lung cancer at about $200,000 a course = 1,000; competes with tarlatamab and other DLL3 drugs",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2045,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 40,
+   "posRationale": "Phase 1 base 10; -2 for no efficacy data (seven patients at the two lowest doses, no dose-limiting toxicity) and a crowded DLL3 field with an approved T-cell engager",
+   "keyTrial": "",
+   "efficacy": "Seven patients treated (3 at 75 MBq, 4 at 105 MBq) with no dose-limiting toxicities and only grade 1-2 related events; no efficacy data yet.",
+   "safety": "",
+   "evidenceGaps": "Test whether responses persist and compare treatment burden with tarlatamab. Assess radiation toxicity separately.",
+   "nextCatalyst": "MP0712 efficacy and further safety data through 2027; full-year results 5 Mar 2027 with the restructuring charge",
+   "competition": "Test whether responses persist and compare treatment burden with tarlatamab. Assess radiation toxicity separately.",
+   "risks": [
+    "Test whether responses persist and compare treatment burden with tarlatamab. Assess radiation toxicity separately."
+   ],
+   "sources": [
+    {
+     "name": "Molecular Partners Q3 2026 results and radiotherapy focus, 29 Oct 2026 (finviz)",
+     "url": "https://finviz.com/news/411092/molecular-partners-reports-q3-2026-financial-results-deepens-focus-on-targeted-radiotherapy"
+    },
+    {
+     "name": "stockanalysis.com MOLN statistics (shares 38.34M, operating cash flow TTM)",
+     "url": "https://stockanalysis.com/stocks/moln/statistics/"
+    },
+    {
+     "name": "stockanalysis.com MOLN price history (close 10 Dec 2026 $2.70)",
+     "url": "https://stockanalysis.com/stocks/moln/history/"
+    },
+    {
+     "name": "Molecular Partners presents initial data from Phase 1/2a trial of MP0712 at NACLC 2026",
+     "url": "https://finviz.com/news/430098/molecular-partners-presents-encouraging-initial-data-from-ongoing-phase-12a-trial-of-dll3-radio-darpin-mp0712-at-naclc-2026-supporting-continued-dose-escalation",
+     "date": "2026-12-04"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-05",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "2027-03 estimate",
+   "certainty": "estimated",
+   "event": "MP0712 efficacy and further safety data through 2027; full-year results 5 Mar 2027 with the restructuring charge",
+   "assetId": "mp0712-dll3-positive-small-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 40,
+   "winLooksLike": "Test whether responses persist and compare treatment burden with tarlatamab. Assess radiation toxicity separately.",
+   "sourceUrl": "https://finviz.com/news/411092/molecular-partners-reports-q3-2026-financial-results-deepens-focus-on-targeted-radiotherapy"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 13,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $13.6M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 203,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Share count (38.34M) is from stockanalysis.com, not a company filing; ADS assumed 1:1 with ordinary shares. Cash in USD uses the company's own 'about USD 69 million'. Burn is the stockanalysis trailing operating cash flow (-$54.5M) divided by four; 2026 operating-expense guidance is CHF 50-55M and cuts take effect in 2H 2027. Orano Med economics not found. Peak sales, cost and patent expiry are my estimates.",
+ "sources": [
+  {
+   "name": "Molecular Partners Q3 2026 results and radiotherapy focus, 29 Oct 2026 (finviz)",
+   "url": "https://finviz.com/news/411092/molecular-partners-reports-q3-2026-financial-results-deepens-focus-on-targeted-radiotherapy"
+  },
+  {
+   "name": "stockanalysis.com MOLN statistics (shares 38.34M, operating cash flow TTM)",
+   "url": "https://stockanalysis.com/stocks/moln/statistics/"
+  },
+  {
+   "name": "stockanalysis.com MOLN price history (close 10 Dec 2026 $2.70)",
+   "url": "https://stockanalysis.com/stocks/moln/history/"
+  },
+  {
+   "name": "Molecular Partners presents initial data from Phase 1/2a trial of MP0712 at NACLC 2026",
+   "url": "https://finviz.com/news/430098/molecular-partners-presents-encouraging-initial-data-from-ongoing-phase-12a-trial-of-dll3-radio-darpin-mp0712-at-naclc-2026-supporting-continued-dose-escalation",
+   "date": "2026-12-04"
+  }
+ ],
+ "_verified": false
+}

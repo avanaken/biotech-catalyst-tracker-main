@@ -1,0 +1,301 @@
+{
+ "ticker": "KRYS",
+ "name": "Krystal Biotech Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "profitable_commercial",
+ "oneLiner": "Global Vyjuvek revenue reached $127.3M in Q3 2026. The company reported 94% gross margin.",
+ "whyOnList": "Look for fewer symptomatic corneal days versus placebo. Compare Vyjuvek treatment persistence with other options for dystrophic epidermolysis bullosa.",
+ "therapeuticAreas": [
+  "Ophthalmic complications of DEB (eye drop)"
+ ],
+ "market": {
+  "price": 353.76,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 10471.3,
+  "sharesBasicM": 29.6,
+  "sharesDilutedM": 29.6,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 1190,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": 470,
+  "runwayGuidance": ""
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "KB407 (cystic fibrosis), KB113 (Gorlin syndrome BCC) and KB105 are early and not valued; the $400M buyback authorised Nov 2026 is a use of cash, not extra value.",
+ "thesis": {
+  "bull": [
+   "Small DEB eye population sold through the existing Vyjuvek commercial base; my estimate"
+  ],
+  "bear": [
+   "Look for fewer symptomatic corneal days versus placebo. Compare Vyjuvek treatment persistence with other options for dystrophic epidermolysis bullosa."
+  ],
+  "keyDebate": "Look for fewer symptomatic corneal days versus placebo. Compare Vyjuvek treatment persistence with other options for dystrophic epidermolysis bullosa."
+ },
+ "assets": [
+  {
+   "id": "vyjuvek-dystrophic-epidermol-1",
+   "drug": "Vyjuvek (B-VEC)",
+   "indication": "Dystrophic epidermolysis bullosa (topical gene therapy)",
+   "modality": "cell or gene therapy",
+   "target": "COL7A1 gene replacement",
+   "mechanism": "COL7A1 gene replacement",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Wholly owned, sold by Krystal in US, EU (Germany, Italy launching), Japan; no royalty",
+   "econType": "owned",
+   "econNote": "Wholly owned, sold by Krystal in US, EU (Germany, Italy launching), Japan; no royalty",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "Q3 2026 sales $127M (about $510M annualised, +30% y/y); consensus total revenue about $1.9B in 2030 includes pipeline; I assume ex-US ramp and patient growth",
+   "currentAnnualSalesUSDm": 509,
+   "launchYear": 2023,
+   "yearsToPeak": 4,
+   "loeYear": 2036,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Approved in US, EU and Japan",
+   "keyTrial": "",
+   "efficacy": "Approved in US, EU and Japan",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Approved in US, EU and Japan"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.krystalbio.com",
+     "url": "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-third-quarter-2026-financial-and"
+    },
+    {
+     "name": "StockTitan KRYS Q3 2026 summary",
+     "url": "https://www.stocktitan.net/news/KRYS/"
+    },
+    {
+     "name": "StockAnalysis KRYS statistics",
+     "url": "https://stockanalysis.com/stocks/krys/statistics/"
+    },
+    {
+     "name": "StockAnalysis KRYS news",
+     "url": "https://stockanalysis.com/stocks/krys/"
+    }
+   ]
+  },
+  {
+   "id": "kb803-ophthalmic-complicat-2",
+   "drug": "KB803",
+   "indication": "Ophthalmic complications of DEB (eye drop)",
+   "modality": "cell or gene therapy",
+   "target": "COL7A1 gene replacement",
+   "mechanism": "COL7A1 gene replacement",
+   "stage": "Phase 3",
+   "stageDetail": "Global Vyjuvek revenue reached $127.3M in Q3 2026. The company reported 94% gross margin.",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "Small DEB eye population sold through the existing Vyjuvek commercial base; my estimate",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 4,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 65,
+   "posRationale": "Rare disease, same validated HSV-1 vector as an approved product; last patient visit Feb 2027",
+   "keyTrial": "",
+   "efficacy": "Global Vyjuvek revenue reached $127.3M in Q3 2026. The company reported 94% gross margin.",
+   "safety": "",
+   "evidenceGaps": "Look for fewer symptomatic corneal days versus placebo. Compare Vyjuvek treatment persistence with other options for dystrophic epidermolysis bullosa.",
+   "nextCatalyst": "KB803 DEB eye Phase 3 results (last patient visit Feb 2027)",
+   "competition": "Look for fewer symptomatic corneal days versus placebo. Compare Vyjuvek treatment persistence with other options for dystrophic epidermolysis bullosa.",
+   "risks": [
+    "Look for fewer symptomatic corneal days versus placebo. Compare Vyjuvek treatment persistence with other options for dystrophic epidermolysis bullosa."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.krystalbio.com",
+     "url": "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-third-quarter-2026-financial-and"
+    },
+    {
+     "name": "StockTitan KRYS Q3 2026 summary",
+     "url": "https://www.stocktitan.net/news/KRYS/"
+    },
+    {
+     "name": "StockAnalysis KRYS statistics",
+     "url": "https://stockanalysis.com/stocks/krys/statistics/"
+    },
+    {
+     "name": "StockAnalysis KRYS news",
+     "url": "https://stockanalysis.com/stocks/krys/"
+    }
+   ]
+  },
+  {
+   "id": "kb801-neurotrophic-keratit-3",
+   "drug": "KB801",
+   "indication": "Neurotrophic keratitis",
+   "modality": "cell or gene therapy",
+   "target": "Ocular gene therapy",
+   "mechanism": "Ocular gene therapy",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Analog to approved NK therapy Oxervate (patients times price); my estimate",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 50,
+   "posRationale": "Phase 3 below the 65 rare-disease base: enrolment slower than planned, results slipped to 2027 No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 3 below the 65 rare-disease base: enrolment slower than planned, results slipped to 2027",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 3 below the 65 rare-disease base: enrolment slower than planned, results slipped to 2027"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.krystalbio.com",
+     "url": "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-third-quarter-2026-financial-and"
+    },
+    {
+     "name": "StockTitan KRYS Q3 2026 summary",
+     "url": "https://www.stocktitan.net/news/KRYS/"
+    },
+    {
+     "name": "StockAnalysis KRYS statistics",
+     "url": "https://stockanalysis.com/stocks/krys/statistics/"
+    },
+    {
+     "name": "StockAnalysis KRYS news",
+     "url": "https://stockanalysis.com/stocks/krys/"
+    }
+   ]
+  },
+  {
+   "id": "kb707-non-small-cell-lung-4",
+   "drug": "KB707",
+   "indication": "Non-small cell lung cancer (inhaled/intratumoral IL-12/IL-2 gene therapy)",
+   "modality": "cell or gene therapy",
+   "target": "Intratumoral gene therapy",
+   "mechanism": "Intratumoral gene therapy",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Option value on a large oncology market; my estimate, not company guidance",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 500,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 8,
+   "posRationale": "Early oncology, below Phase 1 base of 10; little new data to lean on No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Early oncology, below Phase 1 base of 10; little new data to lean on",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Early oncology, below Phase 1 base of 10; little new data to lean on"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.krystalbio.com",
+     "url": "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-third-quarter-2026-financial-and"
+    },
+    {
+     "name": "StockTitan KRYS Q3 2026 summary",
+     "url": "https://www.stocktitan.net/news/KRYS/"
+    },
+    {
+     "name": "StockAnalysis KRYS statistics",
+     "url": "https://stockanalysis.com/stocks/krys/statistics/"
+    },
+    {
+     "name": "StockAnalysis KRYS news",
+     "url": "https://stockanalysis.com/stocks/krys/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "2027-02 estimate",
+   "certainty": "estimated",
+   "event": "KB803 DEB eye Phase 3 results (last patient visit Feb 2027)",
+   "assetId": "kb803-ophthalmic-complicat-2",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 55,
+   "winLooksLike": "Look for fewer symptomatic corneal days versus placebo. Compare Vyjuvek treatment persistence with other options for dystrophic epidermolysis bullosa.",
+   "sourceUrl": "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-third-quarter-2026-financial-and"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 0,
+  "annualBasis": "Assume commercial margins absorb operating overhead. Additional costs would reduce equity value.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · ir.krystalbio.com",
+   "url": "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-third-quarter-2026-financial-and"
+  },
+  {
+   "name": "StockTitan KRYS Q3 2026 summary",
+   "url": "https://www.stocktitan.net/news/KRYS/"
+  },
+  {
+   "name": "StockAnalysis KRYS statistics",
+   "url": "https://stockanalysis.com/stocks/krys/statistics/"
+  },
+  {
+   "name": "StockAnalysis KRYS news",
+   "url": "https://stockanalysis.com/stocks/krys/"
+  }
+ ],
+ "_verified": false
+}

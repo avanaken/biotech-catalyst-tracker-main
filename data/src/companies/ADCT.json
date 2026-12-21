@@ -1,0 +1,341 @@
+{
+ "ticker": "ADCT",
+ "name": "ADC Therapeutics SA",
+ "exchange": "NYSE",
+ "hq": "Switzerland",
+ "status": "independent",
+ "profile": "commercial_stage",
+ "oneLiner": "The updated single-arm LOTIS-7 combination cohort showed 89% overall and 75% complete responses. A controlled incremental benefit remains uncertain.",
+ "whyOnList": "Require randomized confirmation of the combination benefit over modern lymphoma regimens and clear infection and toxicity data.",
+ "therapeuticAreas": [
+  "Relapsed or refractory large B-cell lymphoma, second line and later, combined with Roche's bispecific glofitamab"
+ ],
+ "market": {
+  "price": 1.58,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 341.91,
+  "sharesBasicM": 216.4,
+  "sharesDilutedM": 236.4,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 189.2,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 50,
+  "debtNote": "",
+  "ltmRevenueUSDm": 84.9,
+  "runwayGuidance": "Estimated net use of $27.9M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 6.7,
+ "otherAssetsNote": "Net effect of two things that closed on 22 Oct 2026, after the balance sheet date: +$76.3M net proceeds of the private placement and -$69.6M paid to cut the term loan to $50.0M. The company puts pro forma cash at about $196M. Debt above is the $50.0M left.",
+ "thesis": {
+  "bull": [
+   "My estimate: about 1,800 US patients a year (roughly a tenth of second-line-and-later patients) at about $150K net of Zynlonta per course, plus a small royalty-bearing amount outside the US. The company's own figure of $600M to $1B US peak across all new uses is not used."
+  ],
+  "bear": [
+   "Require randomized confirmation of the combination benefit over modern lymphoma regimens and clear infection and toxicity data."
+  ],
+  "keyDebate": "Require randomized confirmation of the combination benefit over modern lymphoma regimens and clear infection and toxicity data."
+ },
+ "assets": [
+  {
+   "id": "zynlonta-relapsed-or-refracto-1",
+   "drug": "Zynlonta (loncastuximab tesirine, CD19 antibody-drug conjugate), monotherapy",
+   "indication": "Relapsed or refractory large B-cell lymphoma after two or more prior lines (US accelerated approval)",
+   "modality": "biologic",
+   "target": "CD19 ADC",
+   "mechanism": "CD19 ADC",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Owned and sold by the company in the US; partners sell it elsewhere and pay royalties (Tanabe has filed in Japan). HealthCare Royalty is owed a royalty on net sales and licence income until a cap (7%, rising to as much as 10%, per coverage of the 2021 deal); the margin is 45 for an owned oncology drug against large competitors, less 10 points for that royalty.",
+   "econType": "mixed",
+   "econNote": "Owned and sold by the company in the US; partners sell it elsewhere and pay royalties (Tanabe has filed in Japan). HealthCare Royalty is owed a royalty on net sales and licence income until a cap (7%, rising to as much as 10%, per coverage of the 2021 deal); the margin is 45 for an owned oncology drug against large competitors, less 10 points for that royalty.",
+   "netMarginPct": 35,
+   "peakSalesUSDm": 90,
+   "peakSalesBasis": "My estimate: Q3 2026 net sales of $21.0M (an $84M yearly rate) with little growth in the approved third-line use, where bispecific antibodies and CAR-T compete; growth from new uses is in the entries below.",
+   "currentAnnualSalesUSDm": 84,
+   "launchYear": 2021.4,
+   "yearsToPeak": 5,
+   "loeYear": 2033,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Base 100 (approved); the accelerated approval still depends on FDA accepting a confirmatory trial, which is described under key risk, not deducted here.",
+   "keyTrial": "",
+   "efficacy": "Base 100 (approved); the accelerated approval still depends on FDA accepting a confirmatory trial, which is described under key risk, not deducted here.",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Base 100 (approved); the accelerated approval still depends on FDA accepting a confirmatory trial, which is described under key risk, not deducted here."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.adctherapeutics.com",
+     "url": "https://ir.adctherapeutics.com/2026-12-14-ADC-Therapeutics-Highlights-Updated-LOTIS-7-Results-in-Relapsed-or-Refractory-Large-B-Cell-Lymphoma-and-ZYNLONTA-R-Monotherapy-Data-in-Marginal-Zone-Lymphoma-at-ASH"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026071899/adct-20260930pressrelease.htm"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet, pre-funded warrants, subsequent events)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm"
+    },
+    {
+     "name": "Third quarter 2026 results press release, 9 Nov 2026",
+     "url": "https://biospace.com/press-releases/adc-therapeutics-reports-third-quarter-2026-financial-results-and-provides-operational-updates"
+    },
+    {
+     "name": "Financial restructuring press release, 8 Oct 2026 (placement, term loan, HealthCare Royalty amendment)",
+     "url": "https://finviz.com/news/400428/adc-therapeutics-announces-comprehensive-strategic-financial-restructuring-marking-key-capital-structure-improvements"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Jun 2026 (LOTIS-5 results and FDA feedback)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001771910/000162828026056711/adc-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": "zynlonta-glofitamab-relapsed-or-refracto-2",
+   "drug": "Zynlonta + glofitamab (LOTIS-7)",
+   "indication": "Relapsed or refractory large B-cell lymphoma, second line and later, combined with Roche's bispecific glofitamab",
+   "modality": "biologic",
+   "target": "CD19 ADC",
+   "mechanism": "CD19 ADC",
+   "stage": "Phase 1",
+   "stageDetail": "The updated single-arm LOTIS-7 combination cohort showed 89% overall and 75% complete responses. A controlled incremental benefit remains uncertain.",
+   "rights": "Same ownership and HealthCare Royalty royalty as above (margin net of 10 points). Phase 1b enrolment is complete (100 patients at the chosen dose); a Phase 3 is planned and funded by the October 2026 placement but not yet registered. The company is also seeking guideline (compendia) listing, so first sales are assumed in 2028, ahead of any label change.",
+   "econType": "mixed",
+   "econNote": "Same ownership and HealthCare Royalty royalty as above (margin net of 10 points). Phase 1b enrolment is complete (100 patients at the chosen dose); a Phase 3 is planned and funded by the October 2026 placement but not yet registered. The company is also seeking guideline (compendia) listing, so first sales are assumed in 2028, ahead of any label change.",
+   "netMarginPct": 35,
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate: about 1,800 US patients a year (roughly a tenth of second-line-and-later patients) at about $150K net of Zynlonta per course, plus a small royalty-bearing amount outside the US. The company's own figure of $600M to $1B US peak across all new uses is not used.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2033,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 90,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 50,
+   "posRationale": "The updated single-arm LOTIS-7 combination cohort showed 89% overall and 75% complete responses. A controlled incremental benefit remains uncertain.",
+   "keyTrial": "LOTIS-7 development and randomized trial plans",
+   "efficacy": "The updated single-arm LOTIS-7 combination cohort showed 89% overall and 75% complete responses. A controlled incremental benefit remains uncertain.",
+   "safety": "",
+   "evidenceGaps": "Require randomized confirmation of the combination benefit over modern lymphoma regimens and clear infection and toxicity data.",
+   "nextCatalyst": "LOTIS-7 development and randomized trial plans",
+   "competition": "Require randomized confirmation of the combination benefit over modern lymphoma regimens and clear infection and toxicity data.",
+   "risks": [
+    "Require randomized confirmation of the combination benefit over modern lymphoma regimens and clear infection and toxicity data."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.adctherapeutics.com",
+     "url": "https://ir.adctherapeutics.com/2026-12-14-ADC-Therapeutics-Highlights-Updated-LOTIS-7-Results-in-Relapsed-or-Refractory-Large-B-Cell-Lymphoma-and-ZYNLONTA-R-Monotherapy-Data-in-Marginal-Zone-Lymphoma-at-ASH"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026071899/adct-20260930pressrelease.htm"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet, pre-funded warrants, subsequent events)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm"
+    },
+    {
+     "name": "Third quarter 2026 results press release, 9 Nov 2026",
+     "url": "https://biospace.com/press-releases/adc-therapeutics-reports-third-quarter-2026-financial-results-and-provides-operational-updates"
+    },
+    {
+     "name": "Financial restructuring press release, 8 Oct 2026 (placement, term loan, HealthCare Royalty amendment)",
+     "url": "https://finviz.com/news/400428/adc-therapeutics-announces-comprehensive-strategic-financial-restructuring-marking-key-capital-structure-improvements"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Jun 2026 (LOTIS-5 results and FDA feedback)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001771910/000162828026056711/adc-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": "zynlonta-in-indolent-lymphomas-relapsed-marginal-zo-3",
+   "drug": "Zynlonta in indolent lymphomas",
+   "indication": "Relapsed marginal zone and follicular lymphoma (investigator-led Phase 2 studies; company Phase 3 planned in marginal zone lymphoma)",
+   "modality": "biologic",
+   "target": "CD19 ADC",
+   "mechanism": "CD19 ADC",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Same ownership and HealthCare Royalty royalty as above (margin net of 10 points). Evidence so far is from investigator-led single-arm studies; the October 2026 placement is meant to fund a company Phase 3 in marginal zone lymphoma. First sales assumed in 2028 on guideline listing.",
+   "econType": "mixed",
+   "econNote": "Same ownership and HealthCare Royalty royalty as above (margin net of 10 points). Evidence so far is from investigator-led single-arm studies; the October 2026 placement is meant to fund a company Phase 3 in marginal zone lymphoma. First sales assumed in 2028 on guideline listing.",
+   "netMarginPct": 35,
+   "peakSalesUSDm": 120,
+   "peakSalesBasis": "My estimate: a few hundred US patients a year across relapsed marginal zone and follicular lymphoma at about $150K net per course.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2033,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 60,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 20,
+   "posRationale": "Base 20 for Phase 2; no adjustment: the studies are single-arm and investigator-run, and no company registrational trial has started. No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Base 20 for Phase 2; no adjustment: the studies are single-arm and investigator-run, and no company registrational trial has started.",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Base 20 for Phase 2; no adjustment: the studies are single-arm and investigator-run, and no company registrational trial has started."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.adctherapeutics.com",
+     "url": "https://ir.adctherapeutics.com/2026-12-14-ADC-Therapeutics-Highlights-Updated-LOTIS-7-Results-in-Relapsed-or-Refractory-Large-B-Cell-Lymphoma-and-ZYNLONTA-R-Monotherapy-Data-in-Marginal-Zone-Lymphoma-at-ASH"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026071899/adct-20260930pressrelease.htm"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet, pre-funded warrants, subsequent events)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm"
+    },
+    {
+     "name": "Third quarter 2026 results press release, 9 Nov 2026",
+     "url": "https://biospace.com/press-releases/adc-therapeutics-reports-third-quarter-2026-financial-results-and-provides-operational-updates"
+    },
+    {
+     "name": "Financial restructuring press release, 8 Oct 2026 (placement, term loan, HealthCare Royalty amendment)",
+     "url": "https://finviz.com/news/400428/adc-therapeutics-announces-comprehensive-strategic-financial-restructuring-marking-key-capital-structure-improvements"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Jun 2026 (LOTIS-5 results and FDA feedback)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001771910/000162828026056711/adc-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": "zynlonta-rituximab-relapsed-or-refracto-4",
+   "drug": "Zynlonta + rituximab (LOTIS-5)",
+   "indication": "Relapsed or refractory diffuse large B-cell lymphoma, second line and later (confirmatory Phase 3)",
+   "modality": "biologic",
+   "target": "CD19 ADC",
+   "mechanism": "CD19 ADC",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Same ownership and HealthCare Royalty royalty as above (margin net of 10 points). No supplemental application has been filed; the company says it is assessing the regulatory path.",
+   "econType": "mixed",
+   "econNote": "Same ownership and HealthCare Royalty royalty as above (margin net of 10 points). No supplemental application has been filed; the company says it is assessing the regulatory path.",
+   "netMarginPct": 35,
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "My estimate: a modest share of second-line patients not suited to transplant or CAR-T, given a 1.4-month gain in median progression-free survival (6.1 v 4.7 months).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2033,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 15,
+   "posRationale": "Base 55 for Phase 3; +10 for meeting the progression-free survival endpoint (hazard ratio 0.73, p=0.008); -50 because fatal adverse events were higher (13.2% v 4.6%) and FDA told the company it has substantial concerns about benefit-risk or verification of clinical benefit. No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Base 55 for Phase 3; +10 for meeting the progression-free survival endpoint (hazard ratio 0.73, p=0.008); -50 because fatal adverse events were higher (13.2% v 4.6%) and FDA told the company it has substantial concerns about benefit-risk or verification of clinical benefit.",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Base 55 for Phase 3; +10 for meeting the progression-free survival endpoint (hazard ratio 0.73, p=0.008); -50 because fatal adverse events were higher (13.2% v 4.6%) and FDA told the company it has substantial concerns about benefit-risk or verification of clinical benefit."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.adctherapeutics.com",
+     "url": "https://ir.adctherapeutics.com/2026-12-14-ADC-Therapeutics-Highlights-Updated-LOTIS-7-Results-in-Relapsed-or-Refractory-Large-B-Cell-Lymphoma-and-ZYNLONTA-R-Monotherapy-Data-in-Marginal-Zone-Lymphoma-at-ASH"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026071899/adct-20260930pressrelease.htm"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet, pre-funded warrants, subsequent events)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm"
+    },
+    {
+     "name": "Third quarter 2026 results press release, 9 Nov 2026",
+     "url": "https://biospace.com/press-releases/adc-therapeutics-reports-third-quarter-2026-financial-results-and-provides-operational-updates"
+    },
+    {
+     "name": "Financial restructuring press release, 8 Oct 2026 (placement, term loan, HealthCare Royalty amendment)",
+     "url": "https://finviz.com/news/400428/adc-therapeutics-announces-comprehensive-strategic-financial-restructuring-marking-key-capital-structure-improvements"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Jun 2026 (LOTIS-5 results and FDA feedback)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001771910/000162828026056711/adc-20260630.htm"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 review",
+   "certainty": "estimated",
+   "event": "LOTIS-7 development and randomized trial plans",
+   "assetId": "zynlonta-glofitamab-relapsed-or-refracto-2",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 50,
+   "winLooksLike": "Require randomized confirmation of the combination benefit over modern lymphoma regimens and clear infection and toxicity data.",
+   "sourceUrl": "https://ir.adctherapeutics.com/2026-12-14-ADC-Therapeutics-Highlights-Updated-LOTIS-7-Results-in-Relapsed-or-Refractory-Large-B-Cell-Lymphoma-and-ZYNLONTA-R-Monotherapy-Data-in-Marginal-Zone-Lymphoma-at-ASH"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 22,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $27.9M per quarter.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 139,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · ir.adctherapeutics.com",
+   "url": "https://ir.adctherapeutics.com/2026-12-14-ADC-Therapeutics-Highlights-Updated-LOTIS-7-Results-in-Relapsed-or-Refractory-Large-B-Cell-Lymphoma-and-ZYNLONTA-R-Monotherapy-Data-in-Marginal-Zone-Lymphoma-at-ASH"
+  },
+  {
+   "name": "Q3 2026 results · www.sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026071899/adct-20260930pressrelease.htm"
+  },
+  {
+   "name": "10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet, pre-funded warrants, subsequent events)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm"
+  },
+  {
+   "name": "Third quarter 2026 results press release, 9 Nov 2026",
+   "url": "https://biospace.com/press-releases/adc-therapeutics-reports-third-quarter-2026-financial-results-and-provides-operational-updates"
+  },
+  {
+   "name": "Financial restructuring press release, 8 Oct 2026 (placement, term loan, HealthCare Royalty amendment)",
+   "url": "https://finviz.com/news/400428/adc-therapeutics-announces-comprehensive-strategic-financial-restructuring-marking-key-capital-structure-improvements"
+  },
+  {
+   "name": "10-Q for the quarter ended 30 Jun 2026 (LOTIS-5 results and FDA feedback)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001771910/000162828026056711/adc-20260630.htm"
+  }
+ ],
+ "_verified": false
+}

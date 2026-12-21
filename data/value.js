@@ -301,7 +301,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ocgn/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 57,
     "picked": false,
@@ -1666,7 +1666,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/gern/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 46,
     "picked": false,
@@ -3157,7 +3157,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/trda/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 67,
     "picked": false,
@@ -4041,7 +4041,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/mnpr/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 72,
     "picked": false,
@@ -4785,7 +4785,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/etra/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 15,
     "picked": false,
@@ -5696,7 +5696,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/lyel/financials/balance-sheet/?p=quarterly"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 80,
     "picked": false,
@@ -5953,7 +5953,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/arct/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 82,
     "picked": false,
@@ -6634,7 +6634,7 @@ window.BT.value = {
      "url": "https://app.artemisanalytics.com"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 86,
     "picked": false,
@@ -6911,7 +6911,7 @@ window.BT.value = {
      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891326003756/exhibit_99-1.htm"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -7076,7 +7076,7 @@ window.BT.value = {
      "url": "https://www.sec.gov/Archives/edgar/data/949858/000119312526120690/achv-20251231.htm"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -7604,7 +7604,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/arvn/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 31,
     "picked": false,
@@ -8746,7 +8746,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/sldb/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 98,
     "picked": false,
@@ -8917,7 +8917,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/avtx/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 100,
     "picked": false,
@@ -10169,7 +10169,7 @@ window.BT.value = {
      "url": "https://finviz.com/news/421643/meiragtx-reports-third-quarter-2026-financial-and-operational-results"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 111,
     "picked": false,
@@ -10984,7 +10984,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/enta/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 116,
     "picked": false,
@@ -12085,7 +12085,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/dtil/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 121,
     "picked": false,
@@ -12534,7 +12534,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/tecx/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 124,
     "picked": false,
@@ -12617,7 +12617,7 @@ window.BT.value = {
      "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026012019/dcth-20251231.htm"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -13540,7 +13540,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/adma/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -13622,7 +13622,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/iova/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -13729,7 +13729,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/sctx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -13781,7 +13781,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ngen/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -13926,7 +13926,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/vcel/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14035,7 +14035,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/pyxs/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14102,7 +14102,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/pvla/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14192,7 +14192,7 @@ window.BT.value = {
      "url": "https://finviz.com/news/413982/biomarin-beats-q3-revenue-forecasts-but-cuts-2026-outlook-on-voxzogo-timing-and-deal-costs"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14403,7 +14403,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ctmx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14567,7 +14567,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/mbx/financials/balance-sheet/?p=quarterly"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -14962,7 +14962,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/edit/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -15281,7 +15281,7 @@ window.BT.value = {
      "url": "https://www.sec.gov/Archives/edgar/data/0001771910/000162828026056711/adc-20260630.htm"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": "2026-12-07",
    "addedOn": "2026-12-08"
@@ -15591,7 +15591,7 @@ window.BT.value = {
    "nextCatalyst": "FDA decision on obexelimab in IgG4-RD (PDUFA)",
    "nextCatalystDate": "2027-05-27",
    "confidence": "medium",
-   "unverified": "Xencor and InnoCare royalty rates; cause of the $301M debt (may include synthetic royalty financing); exact balance sheet date; SLE trial phase.",
+   "unverified": "Xencor and InnoCare royalty rates; cause of the $301M debt (may include synthetic royalty financing); exact balance sheet date; SLE trial phase. Out of date as of 13 Dec 2026: Zenas reported in November 2026 that SunStone, the Phase 2 lupus trial, missed its main goal (read in a copy of the company's release). The quick value still counts lupus at its earlier odds.",
    "flags": [
     "basic shares used (no diluted count found)"
    ],
@@ -15870,7 +15870,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/srrk/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16100,7 +16100,7 @@ window.BT.value = {
    "nextCatalyst": "Volixibat PBC VANTAGE Phase 2b topline",
    "nextCatalystDate": "2027-03-31",
    "confidence": "medium",
-   "unverified": "Segment split of sales (Livmarli versus bile acids) is estimated; cash and debt are from stockanalysis, not the 10-Q; diluted shares estimated.",
+   "unverified": "Segment split of sales (Livmarli versus bile acids) is estimated; cash and debt are from stockanalysis, not the 10-Q; diluted shares estimated. Out of date as of 13 Dec 2026: this quick record leaves out Atebrioz (zilurgisertib), approved for fibrodysplasia ossificans progressiva on 25 Sep 2026, and brelovitug, which had two positive Phase 3 trials in hepatitis delta (reported 28 Sep and 10 Nov 2026). The quick value counts neither.",
    "flags": [
     "share count 10% away from the market cap"
    ],
@@ -16116,7 +16116,7 @@ window.BT.value = {
      "url": "https://finviz.com/news/414670/mirum-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16183,7 +16183,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/akts/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16273,7 +16273,7 @@ window.BT.value = {
      "url": "https://quartr.com/events/alkermes-plc-alks-q3-2026_onhKQfy3"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16561,7 +16561,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ibrx/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17170,7 +17170,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/acrs/financials/balance-sheet/?p=quarterly"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17471,7 +17471,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/krys/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17680,7 +17680,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/halo/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17738,8 +17738,8 @@ window.BT.value = {
    "thesis": "IMCIVREE is a fast-growing wholly owned MC4R franchise (Q3 sales $92M, +29% q/q) after the March 2026 US approval in acquired hypothalamic obesity, with bivamelagon and RM-718 adding Prader-Willi and congenital HO optionality. Most of the base value is already in the stock, so the upside depends on the pipeline.",
    "whyCheap": "Not obviously cheap: the market is already paying for HO launch success; consensus 2032 revenue of about $2.4B is well ahead of my risk-adjusted view.",
    "keyRisk": "Hypothalamic obesity uptake may plateau after the initial patient backlog is cleared (a two-week prescription limit runs to Nov 2027), and bivamelagon pivotal trials may fail or be outcompeted in Prader-Willi.",
-   "nextCatalyst": "Start of pivotal Phase 3 of bivamelagon in acquired HO (guided by year-end 2026)",
-   "nextCatalystDate": "2026-12-31",
+   "nextCatalyst": "Start of pivotal Phase 3 of bivamelagon in acquired HO (guided by year-end 2026; the trial's registry record, NCT07989774, gives 25 Jan 2027)",
+   "nextCatalystDate": "2027-01-25",
    "confidence": "high",
    "unverified": "Cash and debt are pro forma for the 2 Nov 2026 events: $320.9M at 30 Sep plus $250M term loan draw less $70M paid to LG Chem; debt is $102.7M deferred royalty obligation plus $250M loan plus about $280M remaining fixed LG Chem payments (my treatment). Diluted shares, options and warrants not checked.",
    "flags": [
@@ -17996,7 +17996,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/xers/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -19454,7 +19454,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/xncr/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -21008,7 +21008,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/abus/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -21219,7 +21219,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/sana/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null

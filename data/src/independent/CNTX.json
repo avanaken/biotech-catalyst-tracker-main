@@ -1,0 +1,73 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Context Therapeutics Inc.",
+  "drug": "CTIM-76 in CLDN6-positive ovarian cancer",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 34.4,
+  "debt": 0,
+  "adjustment": -9,
+  "shares": 95.18,
+  "current": 0,
+  "launch": 2032,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    114,
+    475,
+    1140
+  ],
+  "margin": [
+    49,
+    62,
+    70
+  ],
+  "spend": 36,
+  "fixed": 63,
+  "erosion": [
+    2042,
+    2044,
+    2046
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    3,
+    12,
+    30
+  ],
+  "fallback": 48,
+  "unit": 95000,
+  "basis": "Antigen-positive courses",
+  "bridge": "Starting liquidity $34.4M (2026-09), less $0M in debt and claims. I assume $9M of cash use through year-end 2026. 95.18M shares on the tracker’s share basis.",
+  "evidence": "Two of nine evaluable heavily pretreated ovarian cancer patients had confirmed responses on the weekly schedule. Durability on less frequent treatment remains unknown.",
+  "thesis": "Even a useful response rate may leave little value for current shareholders if the expansion cohort requires repeated discounted raises.",
+  "watch": "Count confirmed responses and duration in the expansion cohort alongside withdrawals for toxicity. Check runway before the next readout.",
+  "economics": "The $475M base peak represents about 5,000 annual units at an assumed $95,000 net each. I assume 100 referral centers with 50 annual starts each. The high case requires broader antigen testing and earlier use. No additional CT-202 credit.",
+  "method": "I use 12% odds of a commercial launch. Failure consumes $48M in present value, including work through a decision and wind-down. I model 5 years to peak, with 38% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $36M in 2027 toward $63M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1842952/000162828026072730/cntx-20260930.htm"
+    ],
+    [
+      "Context Q3 2026 results release (10 Nov 2026)",
+      "https://biospace.com/press-releases/context-therapeutics-reports-third-quarter-2026-financial-results-and-pipeline-progress"
+    ],
+    [
+      "stockanalysis.com CNTX price history (close 10 Dec 2026)",
+      "https://stockanalysis.com/stocks/cntx/history/"
+    ],
+    [
+      "stockanalysis.com CNTX statistics (shares, cash flow, target)",
+      "https://stockanalysis.com/stocks/cntx/statistics/"
+    ],
+    [
+      "CNTX quote",
+      "https://stockanalysis.com/stocks/cntx/"
+    ]
+  ]
+}
