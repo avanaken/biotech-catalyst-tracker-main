@@ -16,7 +16,15 @@ window.createPaceView = function (ui) {
     : n.status === 'needs-growth' ? Math.round(n.share * 100) + '% of the modelled growth'
     : n.status === 'above-model' ? Math.round(n.share * 100) + '%: more than the model assumes'
     : n.status === 'beyond' ? 'More than ' + P.MAX_SHARE + ' times the modelled growth' : 'Not computed';
-  const basisText = (pc, n) => n.basis === 'fixed' ? 'Costs are held fixed as sales move. ' + pc.fixedCosts.basis + ' (Figures of ' + fmtDate(pc.fixedCosts.date) + '.)'
+  // Fixed cost figures and the record's own value after costs keep one date. When the model has moved since, the values
+  // here are on today's model and no longer match that figure, so the note says so.
+  const movedText = (pc, n, c) => {
+    if (n.basis !== 'fixed' || !n.moved) return '';
+    const own = c.gapCase && c.gapCase.valueAfterCosts;
+    return ' The model\'s value has moved since then, from ' + fmtPrice(pc.fixedCosts.modelPerShare) + ' to ' + fmtPrice(n.model) + ' a share. The values here use today\'s model, so the value at the model\'s sales differs from the '
+      + (num(own) ? fmtPrice(own) + ' ' : 'value ') + 'after costs on the company page, which keeps that date.';
+  };
+  const basisText = (pc, n, c) => n.basis === 'fixed' ? 'Costs are held fixed as sales move. ' + pc.fixedCosts.basis + ' (Figures of ' + fmtDate(pc.fixedCosts.date) + '.)' + movedText(pc, n, c)
     : n.basis === 'spending' ? 'Costs: the record\'s spending estimate, as on the company page.'
     : 'This record has no cost estimate, so these values are before costs.';
 
@@ -92,7 +100,7 @@ window.createPaceView = function (ui) {
       alt ? h('p', { class: 'ck-facts' }, h('strong', { text: pc.alt.label + ': ' }), 'value at today\'s sales ', h('span', { class: 'num', text: fmtPrice(alt.flat) }), ' · value at the model\'s sales ', h('span', { class: 'num', text: fmtPrice(alt.full) }),
         ' · the price needs: ', h('strong', { text: shareText(alt) }), alt.share != null ? ' (' + alt.lines.map((m) => { const l = pc.lines.find((x) => x.assetId === m.id); return (l ? l.name : m.id) + ' ' + fmtM(m.needed); }).join(', ') + ')' : '') : null,
       h('ul', { class: 'ck-list' }, pc.watch.concat(notes, off).map((x) => h('li', { text: x }))),
-      h('p', { class: 'note', text: basisText(pc, n) + (alt ? ' ' + pc.alt.label + '. ' + pc.alt.fixedCosts.basis : '') + ' Read of ' + fmtDate(pc.readDate) + '.' }),
+      h('p', { class: 'note', text: basisText(pc, n, c) + (alt ? ' ' + pc.alt.label + '. ' + pc.alt.fixedCosts.basis : '') + ' Read of ' + fmtDate(pc.readDate) + '.' }),
       h('details', { class: 'ck-details' }, h('summary', { text: 'Sources for the quarterly sales' }), h('ul', { class: 'ck-list' }, sources)));
   }
 

@@ -26,21 +26,25 @@ test('the programs reviewed on 14 Dec 2026 have a model line', () => {
   const full = byId('gmab-epcoritamab');
   assert.equal(full.assetId, 'epcoritamab-approved-lymphoma');
   assert.ok(valued(full).line.rNPV > 0);
-  for (const id of ['lkft-gamgertamig-itp', 'hanchorbio-hcb101', 'abbv-2001-myeloma']) {
+  // Lakefront has had a full record since 15 Dec 2026, so its program is linked to that record's line, as Genmab's is.
+  const lkft = byId('lkft-gamgertamig-itp');
+  assert.equal(lkft.assetId, 'gamgertamig-itp');
+  assert.ok(!lkft.quickDrug && !lkft.quick, 'Lakefront is not valued from a quick record');
+  assert.ok(Number.isFinite(valued(lkft).line.rNPV), 'Lakefront\'s line is valued');
+  for (const id of ['hanchorbio-hcb101', 'abbv-2001-myeloma']) {
     const r = byId(id);
     assert.ok(r.quickDrug && r.quick && r.quick.review, id + ' has a reviewed quick record');
     const { line, asset } = valued(r);
     assert.equal(asset.drug, r.quickDrug);
     assert.ok(Number.isFinite(line.rNPV), id + ' is valued');
   }
-  assert.equal(byId('lkft-gamgertamig-itp').quick.from, 'value');
   assert.equal(byId('hanchorbio-hcb101').quick.from, 'review');
   assert.equal(byId('abbv-2001-myeloma').quick.from, 'review');
 });
 
 test('a reviewed quick record gives a dated price, sources and a reason for every input', () => {
   const reviewed = entries.filter((r) => r.quick && r.quick.review);
-  assert.ok(reviewed.length >= 3);
+  assert.ok(reviewed.length >= 2);
   for (const r of reviewed) {
     const v = r.quick.review, { c, asset } = valued(r);
     assert.ok(iso(v.date) && iso(c.market.priceDate), r.id + ' dates');
@@ -77,16 +81,14 @@ test('every record kept for the page is used, and is the record the page valued'
   }
 });
 
-test('Lakefront is one record: the Value screen and this page value the same drug the same way', () => {
-  const r = byId('lkft-gamgertamig-itp'), { line, asset } = valued(r);
+test('Lakefront is one record: this page uses the full record and the first-pass row is not shown beside it', () => {
+  const r = byId('lkft-gamgertamig-itp'), { c, line, asset } = valued(r);
+  assert.equal(c.ticker, 'LKFT');
+  assert.ok(asset && Number.isFinite(line.rNPV), 'the full record has the line');
+  // The row reviewed on 14 Dec 2026 stays in the first pass. The build marks it as researched in full, and the Value screen
+  // leaves such rows out, so the site does not show a second value for the same drug.
   const row = value.firstPass.find((x) => x.ticker === 'LKFT');
-  assert.ok(row, 'LKFT is in the first pass');
-  const drug = row.drugs.find((d) => d.drug === r.quickDrug);
-  assert.ok(drug, 'the first-pass row lists ' + r.quickDrug);
-  assert.equal(drug.rNPVUSDm, Math.round(line.rNPV));
-  assert.equal(drug.peakSalesUSDm, asset.peakSalesUSDm);
-  assert.equal(row.price, r.quick.company.market.price);
-  assert.equal(row.priceDate, r.quick.company.market.priceDate);
+  assert.ok(row && row.deep, 'the first-pass row is marked as researched in full');
 });
 
 test('the build takes a quick record from outside the Candidates list and checks a reviewed one', async () => {

@@ -1161,15 +1161,15 @@ window.BT.opportunities = {
    "area": "multispecific",
    "modality": "BCMA × CD3 bispecific",
    "stage": "Phase 1b and Phase 1/2",
-   "assetId": null,
-   "quickDrug": "Gamgertamig (ITP)",
+   "assetId": "gamgertamig-itp",
+   "quickDrug": null,
    "idea": "A short treatment course targeting antibody-producing cells could keep platelets high enough to reduce the need for chronic therapy.",
    "evidence": "In the October cutoff presented at ASH, 29 patients with immune thrombocytopenia received treatment across two uncontrolled trials. Of 26 evaluable, 25 met the platelet response threshold and 21 still responded at last follow-up. Median follow-up was 170 days. Across both blood disorders, 5 of 44 patients had grade 3 or worse infections.",
    "risk": "Responses could fade as B cells return. Fewer bleeds and less rescue therapy remain unproven. Infection risk could outweigh convenience.",
    "next": "The US and Australian trial lists December 2026 for estimated primary completion. That date does not guarantee a data release. Lakefront expects registration studies in 2027. Check for sustained platelet responses without rescue therapy and fewer bleeds.",
    "window": "Dec 2026",
    "until": "2026-12-31",
-   "impact": "Gilead holds commercial rights outside Greater China and would pay Lakefront 20–23% royalties there. Lakefront bears half of Keymed’s 7–14% royalties, the early trials, half the registration trial costs, half of up to $500M in milestones to Ouro’s former owners and a quarter of up to $610M to Keymed. On the quick model’s inputs this use needs about $1.9B of peak sales to break even for Lakefront. Responses that last a year in a controlled trial would change that most.",
+   "impact": "Gilead holds commercial rights outside Greater China and would pay Lakefront 20–23% royalties there. Lakefront bears half of Keymed’s 7–14% royalties and half the registration trial costs. The ITP model values retained royalties separately from the other indications.",
    "dose": "The cohorts differed in follow-up. Only three patients had 52-week data in the highest cohort, too few to establish a lasting schedule advantage.",
    "ai": 0,
    "scores": {
@@ -1179,8 +1179,7 @@ window.BT.opportunities = {
     "market": 3,
     "runway": 5
    },
-   "scope": "The model line covers gamgertamig in immune thrombocytopenia outside Greater China, from Lakefront’s side of the Gilead agreement. Warm autoimmune hemolytic anemia and other autoimmune diseases are separate lines in the same record. Every milestone Lakefront pays is charged to this line.",
-   "funding": "At September 30, Lakefront had €2.18B in cash and investments. Nine-month operating cash burn of €97.2M included €88.2M of inflows. Even excluding those inflows, cash covers over eight quarters at that pace. Lakefront funds pre-registration development.",
+   "funding": "Lakefront held €2.18B at September 30. Nine-month operating cash burn was €97.2M including €88.2M of inflows. Management expects €2.0–2.05B at year-end after allowing for buybacks. Lakefront spent €3.96M repurchasing shares Dec 7–11 and funds pre-registration development.",
    "sources": [
     {
      "label": "Lakefront · share repurchases · Dec 15, 2026",
@@ -1219,173 +1218,7 @@ window.BT.opportunities = {
     "NCT07083960",
     "NCT07175493"
    ],
-   "quick": {
-    "company": {
-     "ticker": "LKFT",
-     "profile": "clinical_stage",
-     "market": {
-      "price": 31.98,
-      "marketCapUSDm": 2043.8,
-      "sharesBasicM": 63.91,
-      "sharesDilutedM": 63.91,
-      "cashUSDm": 2452,
-      "debtUSDm": 3.3,
-      "priceDate": "2026-12-14"
-     },
-     "valuation": {
-      "otherAssetsUSDm": 260
-     },
-     "assets": [
-      {
-       "cut": 1,
-       "id": "gamgertamig-itp-1",
-       "drug": "Gamgertamig (ITP)",
-       "indication": "Immune thrombocytopenia, relapsed or refractory",
-       "stage": "Phase 2",
-       "modality": "biologic",
-       "peakSalesBasis": "Gilead's sales outside Greater China. United States: 120,000 people with the disease (company figure), 40% of them chronic and past first treatment is 48,000; 5% treated each year is 2,400 courses at $200,000 a course, or $480M. Europe and Japan: a pool 1.3 times the US one, 4% treated a year at $90,000, or about $225M. Total about $700M. The share, the price and the pool outside the US are estimates; no company or analyst figure was found. For scale, from press summaries: romiplostim, an older ITP drug, sold roughly $1.5B in 2025, while rilzabrutinib, the newest, lists at $17,500 a month and sold only about EUR 19M in the third quarter of 2026, a year after its US launch.",
-       "peakSalesUSDm": 700,
-       "currentAnnualSalesUSDm": 0,
-       "launchYear": 2031.5,
-       "yearsToPeak": 6,
-       "loeYear": 2043,
-       "remainingDevCostUSDm": 310,
-       "milestonesUSDm": 0,
-       "econ": {
-        "type": "royalty",
-        "netMarginPct": 16
-       },
-       "pos": {
-        "approvalPct": 25,
-        "nextCatalystPct": null
-       }
-      },
-      {
-       "cut": 1,
-       "id": "gamgertamig-waiha-2",
-       "drug": "Gamgertamig (wAIHA)",
-       "indication": "Warm autoimmune hemolytic anemia, relapsed or refractory",
-       "stage": "Phase 2",
-       "modality": "biologic",
-       "peakSalesBasis": "United States: 40,000 to 50,000 people with autoimmune hemolytic anemia, about 80% of them the warm kind (company figures), half relapsed after steroids is 18,000; 5% treated a year is 900 courses at $200,000, or $180M. Europe and Japan: a pool 1.3 times the US one, 4% a year at $90,000, or about $84M. Total about $260M.",
-       "peakSalesUSDm": 260,
-       "currentAnnualSalesUSDm": 0,
-       "launchYear": 2032.5,
-       "yearsToPeak": 6,
-       "loeYear": 2043,
-       "remainingDevCostUSDm": 50,
-       "milestonesUSDm": 0,
-       "econ": {
-        "type": "royalty",
-        "netMarginPct": 16
-       },
-       "pos": {
-        "approvalPct": 15,
-        "nextCatalystPct": null
-       }
-      },
-      {
-       "cut": 1,
-       "id": "gamgertamig-other-autoimmune-diseases-3",
-       "drug": "Gamgertamig (other autoimmune diseases)",
-       "indication": "Sjogren's disease, inflammatory muscle disease and pemphigus",
-       "stage": "Phase 1",
-       "modality": "biologic",
-       "peakSalesBasis": "A placeholder with no sourced patient count. These diseases are larger than ITP but crowded with B-cell and FcRn drugs, and a drug with this infection rate would be kept for patients who have failed others.",
-       "peakSalesUSDm": 300,
-       "currentAnnualSalesUSDm": 0,
-       "launchYear": 2034,
-       "yearsToPeak": 6,
-       "loeYear": 2043,
-       "remainingDevCostUSDm": 30,
-       "milestonesUSDm": 0,
-       "econ": {
-        "type": "royalty",
-        "netMarginPct": 16
-       },
-       "pos": {
-        "approvalPct": 7,
-        "nextCatalystPct": null
-       }
-      }
-     ]
-    },
-    "id": "gamgertamig-itp-1",
-    "flags": [
-     "basic shares used (no diluted count found)"
-    ],
-    "from": "value",
-    "review": {
-     "date": "2026-12-14",
-     "summary": "Gamgertamig is a short course of an antibody that clears the cells making harmful antibodies. Gilead sells it outside Greater China and Lakefront keeps about 16% of sales. On these inputs the ITP use is worth about minus $100M to Lakefront: the royalty is thin and starts in 2031 at the earliest, while Lakefront pays the early trials, half the registration trials and its share of milestones. The line breaks even at about $1.9B of peak sales at these odds. Gilead bought the drug's owner in June 2026 for $1.675B at signing plus up to $500M later, and Lakefront paid $860M as its half. At this model's 12% discount rate that payment is recovered only if peak sales reach roughly $12B a year at these odds, or about $6.5B at even odds, so the buyers expect a far bigger medicine, across many more diseases, than this estimate.",
-     "range": "Peak sales in ITP $300M (infections or fading responses keep it for late-line patients) to $1,800M (remissions hold at a year, a price near $250,000 a course and earlier use). Odds 18% to 40%. At $1,800M and 40% the line is worth about $40M; at $300M and 18% about minus $120M. Counting the milestones Lakefront pays at Gilead's own estimate of their value, about $180M with Keymed's, instead of at this model's odds would put the line at about minus $170M.",
-     "how": "Researched by one model from primary sources, checked input by input by a second, and settled by a third on 14 Dec 2026. The second check moved the ITP odds from 28% to 25% and the warm AIHA odds from 22% to 15%, put both launches later, and found that most of the milestones Lakefront pays had been left out.",
-     "notConfirmed": "The royalty tier thresholds; what triggers the milestones Lakefront pays, and when; whether Gilead's right to end the collaboration is in the final agreement; what the equity investments are; the exercise prices of the subscription rights; shares bought back since 18 Nov 2026. Trial costs, peak sales and prices are estimates. The analyst target and consensus revenue are from the 26 Nov screen and were not rechecked. The quick read of 28 Nov shown with this row was made on the earlier record, which treated gamgertamig as wholly owned at a 60% margin.",
-     "price": "Lakefront closed at $31.98 on 14 Dec 2026 on Nasdaq. On 63.91M shares outside the company's own holding that is a market value of about $2,044M. Cash and investments were EUR 2,183.1M at 30 Sep 2026, of which $2,150.2M was held in dollars; the rest is converted at $1.0754 to the euro (14 Dec 2026), less about $10M spent on buybacks in October, which gives $2,452M. That close was 9% below the one before ($35.26 on 11 Dec 2026). It was the first trading day after the company's release of 13 Dec 2026 on its ASH data; the reason for the fall was not established.",
-     "basis": {
-      "peak": "Gilead's sales outside Greater China. United States: 120,000 people with the disease (company figure), 40% of them chronic and past first treatment is 48,000; 5% treated each year is 2,400 courses at $200,000 a course, or $480M. Europe and Japan: a pool 1.3 times the US one, 4% treated a year at $90,000, or about $225M. Total about $700M. The share, the price and the pool outside the US are estimates; no company or analyst figure was found. For scale, from press summaries: romiplostim, an older ITP drug, sold roughly $1.5B in 2025, while rilzabrutinib, the newest, lists at $17,500 a month and sold only about EUR 19M in the third quarter of 2026, a year after its US launch.",
-      "odds": "Base rate: 23.9% of blood-disease drugs that enter Phase 1 reach approval (BIO, 2011 to 2020), a figure flattered by low-risk products. The registry lists the two trials as Phase 1b and Phase 1/2; Gilead calls the drug Phase 2, the label used here. Up: 25 of 26 patients responded, 24 of them completely, and 21 of 25 were still responding at a median of 170 days (ASH, December 2026); antibodies of this kind are approved in myeloma, so they are known to clear the cells that make antibodies; the FDA has given fast track and orphan status; Gilead runs the registration trials. Down: the trials have no comparison group; only three patients have a year of follow-up; 5 of 44 patients had a severe infection (grade 3 or worse) after a short course for a disease that is rarely fatal; Gilead has not named the disease it will take to registration and can probably end the collaboration with notice. 25% is where the top quarter of the tracker's Phase 2 lines begins.",
-      "launch": "Registration trials are expected to start in 2027. The registration trial of rilzabrutinib, the newest ITP drug, took just over four years from its start to its main result, and approval came seven months later. A mid-2027 start on that pace points to mid-2031 or later. Protection to 2043: twelve years of US biologic exclusivity from a first approval in 2031. No patent for the drug was found.",
-      "keeps": "Gilead sells the drug everywhere outside Greater China and pays every selling cost. Lakefront receives a royalty of 20% to 23% of Gilead's sales and funds half of the 7% to 14% royalty owed to Keymed, the original licensor, which leaves about 16% of sales. Keymed keeps Greater China, and nothing was found that pays Lakefront on sales there.",
-      "cost": "Trials about $100M: about $40M for the early trials Lakefront pays alone and about $60M for half of a registration trial and shared manufacturing and filing work (estimates; the company gives no split). Milestones Lakefront must pay: half of up to $500M to the former owners of Ouro and a quarter of up to $610M to Keymed, with triggers not disclosed. Gilead put the whole Ouro obligation at $277M in June 2026, $143M of it due within a year. On this model's odds Lakefront's share is worth about $110M: about $70M for the part Gilead expects to fall due within a year, about $26M for the rest and about $16M for Keymed's. It is entered as $210M, which the engine's cost weighting turns into about $110M. All of it sits on this line although it is not tied to one disease.",
-      "milestones": ""
-     },
-     "sources": [
-      {
-       "label": "Lakefront results to 30 Sep 2026",
-       "url": "https://www.sec.gov/Archives/edgar/data/1421876/000117184326007363/exh_991.htm"
-      },
-      {
-       "label": "Lakefront half-year report: the Ouro and Gilead agreements",
-       "url": "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
-      },
-      {
-       "label": "Gilead quarterly report: note on Ouro and Lakefront",
-       "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R14.htm"
-      },
-      {
-       "label": "Lakefront release on the ASH 2026 data",
-       "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
-      },
-      {
-       "label": "Lakefront release on share count and subscription rights",
-       "url": "https://www.sec.gov/Archives/edgar/data/0001421876/000117184326007564/exh_991.htm"
-      },
-      {
-       "label": "Gilead release on closing the Ouro purchase",
-       "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-and-lakefront-complete-acquisition-of-ouro-medicines-to-further-expand-inflammation-pipeline"
-      },
-      {
-       "label": "Lakefront half-year report: financial highlights",
-       "url": "https://reports.lakefrontbio.com/2026/q2/en/management-report/financial-highlights.html"
-      },
-      {
-       "label": "ClinicalTrials.gov NCT07083960, Lakefront's trial in immune blood disorders",
-       "url": "https://clinicaltrials.gov/study/NCT07083960"
-      },
-      {
-       "label": "ClinicalTrials.gov NCT07175493, Keymed's trial in China",
-       "url": "https://clinicaltrials.gov/study/NCT07175493"
-      },
-      {
-       "label": "ClinicalTrials.gov NCT07229144, Lakefront's trial in other autoimmune diseases",
-       "url": "https://clinicaltrials.gov/study/NCT07229144"
-      },
-      {
-       "label": "ClinicalTrials.gov NCT04562766, the registration trial of rilzabrutinib in ITP",
-       "url": "https://clinicaltrials.gov/study/NCT04562766"
-      },
-      {
-       "label": "FDA: first drug approved for warm autoimmune hemolytic anemia",
-       "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-warm-autoimmune-hemolytic-anemia"
-      },
-      {
-       "label": "European Central Bank reference rate, dollars per euro",
-       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
-      }
-     ]
-    }
-   }
+   "quick": null
   },
   {
    "reviewed": "2026-12-14",
