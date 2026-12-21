@@ -1,0 +1,7342 @@
+{
+ "asOf": "2026-12-13",
+ "insiders": {
+  "from": "2026-06-13",
+  "to": "2026-12-13",
+  "companies": [
+   {
+    "ticker": "LRMR",
+    "name": "Larimar Therapeutics, Inc.",
+    "note": "Nine purchases on 11 to 16 November 2026 by at least eight officers and directors, after one director bought in July. The largest November purchase is held through a foundation.",
+    "purchases": [
+     {
+      "date": "2026-07-06",
+      "role": "director",
+      "shares": 50000,
+      "priceUSD": 3.34,
+      "valueUSD": 166890,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526298523/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-11-11",
+      "role": "chief executive (also director)",
+      "shares": 18050,
+      "priceUSD": 2.77,
+      "valueUSD": 49999,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526458853/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-11-11",
+      "role": "chief financial officer",
+      "shares": 18460,
+      "priceUSD": 2.71,
+      "valueUSD": 50027,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526458834/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-11-11",
+      "role": "president and chief operating officer",
+      "shares": 17800,
+      "priceUSD": 2.8,
+      "valueUSD": 49840,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526458845/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-11-11",
+      "role": "chief development officer",
+      "shares": 5000,
+      "priceUSD": 2.71,
+      "valueUSD": 13550,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526458830/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-11-11",
+      "role": "director",
+      "shares": 8000,
+      "priceUSD": 2.73,
+      "valueUSD": 21840,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526458848/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-11-11",
+      "role": "director",
+      "shares": 3500,
+      "priceUSD": 2.8,
+      "valueUSD": 9800,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526458847/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-11-12",
+      "role": "director",
+      "shares": 70000,
+      "priceUSD": 2.67,
+      "valueUSD": 186900,
+      "held": "indirect (a foundation)",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526459008/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-11-16",
+      "role": "director",
+      "shares": 3289,
+      "priceUSD": 3.06,
+      "valueUSD": 10066,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526463941/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-11-16",
+      "role": "chief medical officer",
+      "shares": 3322,
+      "priceUSD": 3.01,
+      "valueUSD": 9999,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526467167/xslF345X06/ownership.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "CADL",
+    "name": "Candel Therapeutics Inc.",
+    "note": "A director bought $300,000 through a trust on 1 December 2026, and the finance chief bought on 9 December.",
+    "purchases": [
+     {
+      "date": "2026-12-01",
+      "role": "director",
+      "shares": 125000,
+      "priceUSD": 2.4,
+      "valueUSD": 300000,
+      "held": "indirect (a trust)",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1841387/000149469526000022/xslF345X06/form4-12022026_021209.xml"
+     },
+     {
+      "date": "2026-12-09",
+      "role": "chief financial officer",
+      "shares": 6000,
+      "priceUSD": 2.46,
+      "valueUSD": 14760,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1841387/000200734926000002/xslF345X06/ownership.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "IONS",
+    "name": "Ionis Pharmaceuticals Inc.",
+    "note": "One director bought three times: twice near $52 in late July 2026 and again at $29.64 on 10 November, after the fall.",
+    "purchases": [
+     {
+      "date": "2026-07-30",
+      "role": "director",
+      "shares": 15000,
+      "priceUSD": 53.38,
+      "valueUSD": 800700,
+      "held": "indirect (family)",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000254/xslF345X06/edgardoc.xml"
+     },
+     {
+      "date": "2026-07-31",
+      "role": "director",
+      "shares": 5000,
+      "priceUSD": 51.6,
+      "valueUSD": 258000,
+      "held": "indirect",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000254/xslF345X06/edgardoc.xml"
+     },
+     {
+      "date": "2026-11-10",
+      "role": "director",
+      "shares": 5000,
+      "priceUSD": 29.64,
+      "valueUSD": 148200,
+      "held": "indirect (family)",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000273/xslF345X06/edgardoc.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "PGEN",
+    "name": "Precigen, Inc.",
+    "note": null,
+    "purchases": [
+     {
+      "date": "2026-08-21",
+      "role": "director",
+      "shares": 3411,
+      "priceUSD": 7.23,
+      "valueUSD": 24662,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1356090/000095010326012875/xslF345X06/ownership.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "PRTA",
+    "name": "Prothena Corp plc",
+    "note": "One purchase of 90,000 shares on 8 December 2026. The filing's text does not settle whether the buyer is a director or a holder of more than 10%.",
+    "purchases": [
+     {
+      "date": "2026-12-08",
+      "role": "director or 10% holder",
+      "shares": 90000,
+      "priceUSD": 8.13,
+      "valueUSD": 732033,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1045463/000104546326000028/xslF345X06/primary_doc.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "PBLS",
+    "name": "Parabilis Medicines Inc.",
+    "note": "RA Capital, a fund with a board seat and more than 10% of the shares, bought about $6.9M on 20 to 22 July 2026 at $26.49 to $29.77. A director also bought in June.",
+    "purchases": [
+     {
+      "date": "2026-06-15",
+      "role": "director",
+      "shares": 9065,
+      "priceUSD": 26.49,
+      "valueUSD": 240135,
+      "held": "indirect",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1092348/000119312526273013/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-07-20",
+      "role": "director and 10% holder (a fund, RA Capital)",
+      "shares": 131420,
+      "priceUSD": 27.28,
+      "valueUSD": 3584887,
+      "held": "indirect",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1315082/000123191926000779/xslF345X06/form4-07222026_080742.xml"
+     },
+     {
+      "date": "2026-07-21",
+      "role": "director and 10% holder (a fund, RA Capital)",
+      "shares": 65923,
+      "priceUSD": 29.25,
+      "valueUSD": 1928032,
+      "held": "indirect",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1315082/000123191926000779/xslF345X06/form4-07222026_080742.xml"
+     },
+     {
+      "date": "2026-07-22",
+      "role": "director and 10% holder (a fund, RA Capital)",
+      "shares": 47250,
+      "priceUSD": 29.77,
+      "valueUSD": 1406632,
+      "held": "indirect",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1315082/000123191926000779/xslF345X06/form4-07222026_080742.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "AGMB",
+    "name": "AgomAb Therapeutics NV",
+    "note": null,
+    "purchases": [
+     {
+      "date": "2026-12-09",
+      "role": "director",
+      "shares": 5000,
+      "priceUSD": 5.4,
+      "valueUSD": 27000,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1445826/000144582626000023/xslF345X06/primary_doc.xml"
+     },
+     {
+      "date": "2026-12-10",
+      "role": "director",
+      "shares": 5000,
+      "priceUSD": 5.13,
+      "valueUSD": 25643,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1445826/000144582626000023/xslF345X06/primary_doc.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "CRVS",
+    "name": "Corvus Pharmaceuticals Inc.",
+    "note": "Three small purchases by one officer, taken from an index of filings and not read in the filings themselves.",
+    "purchases": [
+     {
+      "date": "2026-11-11",
+      "role": "chief business officer",
+      "shares": 3000,
+      "priceUSD": 11.46,
+      "valueUSD": 34381,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/1626971/000161071726000454/xslF345X06/form4.xml"
+     },
+     {
+      "date": "2026-11-12",
+      "role": "chief business officer",
+      "shares": 497,
+      "priceUSD": 11.12,
+      "valueUSD": 5524,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/1626971/000161071726000454/xslF345X06/form4.xml"
+     },
+     {
+      "date": "2026-11-13",
+      "role": "chief business officer",
+      "shares": 1003,
+      "priceUSD": 10.54,
+      "valueUSD": 10570,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/1626971/000161071726000454/xslF345X06/form4.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "OSTX",
+    "name": "OS Therapies Inc",
+    "note": null,
+    "purchases": [
+     {
+      "date": "2026-12-09",
+      "role": "chief executive (also director)",
+      "shares": 50000,
+      "priceUSD": 0.89,
+      "valueUSD": 44500,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1795091/000121390026128640/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-12-09",
+      "role": "chief commercial officer",
+      "shares": 30000,
+      "priceUSD": 0.88,
+      "valueUSD": 26400,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1795091/000121390026128639/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-12-09",
+      "role": "chief financial officer",
+      "shares": 20000,
+      "priceUSD": 0.89,
+      "valueUSD": 17800,
+      "held": "indirect (a trust)",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1433316/000121390026128638/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-12-10",
+      "role": "chief financial officer",
+      "shares": 30000,
+      "priceUSD": 0.84,
+      "valueUSD": 25200,
+      "held": "indirect (a trust)",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1433316/000121390026128638/xslF345X06/ownership.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "CRVO",
+    "name": "CervoMed Inc.",
+    "note": null,
+    "purchases": [
+     {
+      "date": "2026-11-18",
+      "role": "chief executive (also director and 10% holder)",
+      "shares": 100000,
+      "priceUSD": 1.53,
+      "valueUSD": 152624,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1053691/000143774926037784/xslF345X06/rdgdoc.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "NTHI",
+    "name": "NeOnc Technologies Holdings, Inc.",
+    "note": null,
+    "purchases": [
+     {
+      "date": "2026-12-10",
+      "role": "chief executive (also director and 10% holder)",
+      "shares": 52000,
+      "priceUSD": 2.78,
+      "valueUSD": 144560,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1443035/000121390026128617/xslF345X06/marketforms-74541.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "ANIX",
+    "name": "Anixa Biosciences Inc",
+    "note": "Many small purchases by the chief executive and two directors. Only two of the nineteen were read in the filings themselves.",
+    "purchases": [
+     {
+      "date": "2026-06-16",
+      "role": "director",
+      "shares": 2836,
+      "priceUSD": 2.64,
+      "valueUSD": 7487,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226029030/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-07-10",
+      "role": "chief executive",
+      "shares": 5000,
+      "priceUSD": 3.04,
+      "valueUSD": 15200,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226032961/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-07-15",
+      "role": "director",
+      "shares": 2797,
+      "priceUSD": 3.28,
+      "valueUSD": 9174,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226033461/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-07-20",
+      "role": "director",
+      "shares": 12000,
+      "priceUSD": 3.47,
+      "valueUSD": 41640,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226033949/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-07-20",
+      "role": "chief executive",
+      "shares": 5000,
+      "priceUSD": 3.46,
+      "valueUSD": 17300,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226034027/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-07-24",
+      "role": "chief executive",
+      "shares": 3000,
+      "priceUSD": 3.73,
+      "valueUSD": 11190,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226034723/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-07-27",
+      "role": "chief executive",
+      "shares": 3188,
+      "priceUSD": 3.37,
+      "valueUSD": 10744,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226034772/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-07-27",
+      "role": "chief executive",
+      "shares": 5000,
+      "priceUSD": 3.44,
+      "valueUSD": 17200,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226034952/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-07-31",
+      "role": "chief executive",
+      "shares": 5000,
+      "priceUSD": 3.47,
+      "valueUSD": 17350,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226035751/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-09-10",
+      "role": "chief executive",
+      "shares": 5000,
+      "priceUSD": 2.76,
+      "valueUSD": 13800,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226042302/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-09-10",
+      "role": "director",
+      "shares": 10000,
+      "priceUSD": 2.73,
+      "valueUSD": 27300,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226042502/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-09-10",
+      "role": "chief executive",
+      "shares": 3000,
+      "priceUSD": 2.75,
+      "valueUSD": 8250,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226042512/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-09-23",
+      "role": "director",
+      "shares": 49036,
+      "priceUSD": 2.69,
+      "valueUSD": 131907,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226044250/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-09-24",
+      "role": "director",
+      "shares": 5000,
+      "priceUSD": 2.76,
+      "valueUSD": 13800,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226044457/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-09-24",
+      "role": "chief executive",
+      "shares": 7000,
+      "priceUSD": 2.78,
+      "valueUSD": 19460,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226044458/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-09-30",
+      "role": "president, chief operating officer and finance chief",
+      "shares": 5500,
+      "priceUSD": 2.84,
+      "valueUSD": 15620,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226045053/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-10-22",
+      "role": "chief executive (also director)",
+      "shares": 8000,
+      "priceUSD": 2.72,
+      "valueUSD": 21760,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226048144/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-10-23",
+      "role": "director",
+      "shares": 8000,
+      "priceUSD": 2.98,
+      "valueUSD": 23840,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226048520/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-10-30",
+      "role": "chief executive",
+      "shares": 5000,
+      "priceUSD": 3.17,
+      "valueUSD": 15850,
+      "held": null,
+      "read": false,
+      "source": "https://www.sec.gov/Archives/edgar/data/715446/000149315226049574/xslF345X06/ownership.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "XBIT",
+    "name": "XBiotech Inc.",
+    "note": null,
+    "purchases": [
+     {
+      "date": "2026-12-09",
+      "role": "director",
+      "shares": 12500,
+      "priceUSD": 2.29,
+      "valueUSD": 28625,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1626878/000119312526494073/xslF345X06/ownership.xml"
+     },
+     {
+      "date": "2026-12-10",
+      "role": "director",
+      "shares": 12500,
+      "priceUSD": 2.24,
+      "valueUSD": 28000,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1626878/000119312526494073/xslF345X06/ownership.xml"
+     }
+    ]
+   },
+   {
+    "ticker": "MIRA",
+    "name": "MIRA Pharmaceuticals, Inc.",
+    "note": null,
+    "purchases": [
+     {
+      "date": "2026-12-10",
+      "role": "director",
+      "shares": 64270,
+      "priceUSD": 0.16,
+      "valueUSD": 10283,
+      "held": "direct",
+      "read": true,
+      "source": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226056384/xslF345X06/ownership.xml"
+     }
+    ]
+   }
+  ],
+  "leftOut": [
+   {
+    "ticker": "APMD",
+    "why": "Apnimed: the purchases were at the $16 price of its listing on 3 August 2026, not in the open market."
+   },
+   {
+    "ticker": "LAB",
+    "why": "Treeline (the ticker printed on the filing is LAB): a fund with a board seat bought on 8 and 9 December 2026, the days of the merger with Standard BioTools. Left out as tied to the merger."
+   },
+   {
+    "ticker": "AZTR",
+    "why": "Azitra: purchases of about $200 in all."
+   },
+   {
+    "ticker": "SXTP",
+    "why": "60 Degrees Pharmaceuticals: the purchase date is not shown and may be before the window."
+   }
+  ],
+  "limits": [
+   "No index of insider filings could be filtered to drug companies for the whole six months. About two dozen companies were looked up one at a time, and companies outside the tracker surfaced only from the most recent days of filings. A company missing here was not necessarily checked.",
+   "Only open-market purchases are listed (code P on Form 4). Share awards, option exercises, purchases in an offering and all sales are left out.",
+   "Insiders are shown by role. Each row links to the filing at the SEC where it was read there."
+  ]
+ },
+ "funds": {
+  "asOf": "2026-09-30",
+  "comparedWith": "2026-06-30",
+  "funds": [
+   {
+    "key": "Baker Bros.",
+    "name": "Baker Bros. Advisors LP",
+    "filed": "2026-11-16",
+    "positions": 80,
+    "valueUSDm": 21044.4,
+    "source": "https://www.sec.gov/Archives/edgar/data/1263508/000110465926128308/xslForm13F_X02/infotable.xml"
+   },
+   {
+    "key": "RA Capital",
+    "name": "RA Capital Management, L.P.",
+    "filed": "2026-11-16",
+    "positions": 92,
+    "valueUSDm": 9969.4,
+    "source": "https://www.sec.gov/Archives/edgar/data/1346824/000110465926128411/xslForm13F_X02/infotable.xml"
+   },
+   {
+    "key": "Perceptive",
+    "name": "Perceptive Advisors LLC",
+    "filed": "2026-11-16",
+    "positions": 108,
+    "valueUSDm": 5340.3,
+    "source": "https://www.sec.gov/Archives/edgar/data/1224962/000101297526001063/xslForm13F_X02/infotable.xml"
+   },
+   {
+    "key": "OrbiMed",
+    "name": "OrbiMed Advisors LLC",
+    "filed": "2026-11-16",
+    "positions": 124,
+    "valueUSDm": 5452.8,
+    "source": "https://www.sec.gov/Archives/edgar/data/1055951/000117266126005349/xslForm13F_X02/infotable.xml"
+   },
+   {
+    "key": "Deerfield",
+    "name": "Deerfield Management Company, L.P.",
+    "filed": "2026-11-16",
+    "positions": 77,
+    "valueUSDm": 6465.8,
+    "source": "https://www.sec.gov/Archives/edgar/data/1009258/000121390026120609/xslForm13F_X02/infotable.xml"
+   },
+   {
+    "key": "BVF",
+    "name": "BVF Inc/IL (Biotechnology Value Fund)",
+    "filed": "2026-11-16",
+    "positions": 47,
+    "valueUSDm": 3040.1,
+    "source": "https://www.sec.gov/Archives/edgar/data/1056807/000092189526003162/xslForm13F_X02/infotable.xml"
+   },
+   {
+    "key": "EcoR1",
+    "name": "EcoR1 Capital, LLC",
+    "filed": "2026-11-16",
+    "positions": 36,
+    "valueUSDm": 2034.2,
+    "source": "https://www.sec.gov/Archives/edgar/data/1587114/000093583626000577/xslForm13F_X02/form13fInfoTable.xml"
+   },
+   {
+    "key": "Avoro",
+    "name": "Avoro Capital Advisors LLC",
+    "filed": "2026-11-16",
+    "positions": 30,
+    "valueUSDm": 9690.9,
+    "source": "https://www.sec.gov/Archives/edgar/data/1633313/000110465926127608/xslForm13F_X02/infotable.xml"
+   },
+   {
+    "key": "Deep Track",
+    "name": "Deep Track Capital, LP",
+    "filed": "2026-11-16",
+    "positions": 74,
+    "valueUSDm": 5942.5,
+    "source": "https://www.sec.gov/Archives/edgar/data/1856083/000185608326000006/xslForm13F_X02/DTBIOMAST.xml"
+   },
+   {
+    "key": "Commodore",
+    "name": "Commodore Capital LP",
+    "filed": "2026-11-16",
+    "positions": 37,
+    "valueUSDm": 1290.6,
+    "source": "https://www.sec.gov/Archives/edgar/data/1831942/000183194226000052/xslForm13F_X02/commodoreq32613f.xml"
+   },
+   {
+    "key": "Redmile",
+    "name": "Redmile Group, LLC",
+    "filed": "2026-11-16",
+    "positions": 44,
+    "valueUSDm": 1366.2,
+    "source": "https://www.sec.gov/Archives/edgar/data/1425738/000090514826004923/xslForm13F_X02/form13fInfoTable.xml"
+   },
+   {
+    "key": "RTW",
+    "name": "RTW Investments, LP",
+    "filed": "2026-11-16",
+    "positions": 83,
+    "valueUSDm": 9921.5,
+    "source": "https://www.sec.gov/Archives/edgar/data/1493215/000149321526000214/xslForm13F_X02/infotable.xml"
+   }
+  ],
+  "holdings": [
+   {
+    "ticker": "AARD",
+    "issuer": "AARDVARK THERAPEUTICS INC",
+    "rows": [
+     [
+      "EcoR1",
+      3.8,
+      720028,
+      "added",
+      81.7
+     ]
+    ]
+   },
+   {
+    "ticker": "ABBV",
+    "issuer": "ABBVIE INC",
+    "rows": [
+     [
+      "OrbiMed",
+      67.9,
+      259600,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ABCL",
+    "issuer": "AbCellera Biologics Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      481.6,
+      33012139,
+      "added",
+      0.0
+     ]
+    ]
+   },
+   {
+    "ticker": "ABOS",
+    "issuer": "ACUMEN PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "RA Capital",
+      46.6,
+      20992669,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ABSI",
+    "issuer": "ABSCI CORPORATION",
+    "rows": [
+     [
+      "BVF",
+      25.4,
+      2361674,
+      "unchanged",
+      null
+     ],
+     [
+      "Redmile",
+      71.8,
+      6671377,
+      "cut",
+      -1.0
+     ]
+    ]
+   },
+   {
+    "ticker": "ABT",
+    "issuer": "ABBOTT LABORATORIES",
+    "rows": [
+     [
+      "Perceptive",
+      34.1,
+      345225,
+      "new",
+      null
+     ],
+     [
+      "OrbiMed",
+      57.2,
+      579000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ABVX",
+    "issuer": "ABIVAX SA-ADR",
+    "rows": [
+     [
+      "RA Capital",
+      102.0,
+      1030058,
+      "cut",
+      -9.1
+     ],
+     [
+      "Avoro",
+      48.3,
+      488000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ACAD",
+    "issuer": "ACADIA Pharmaceuticals Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      864.7,
+      42912904,
+      "unchanged",
+      null
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RTW",
+      144.0,
+      7144524,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ACHC",
+    "issuer": "ACADIA HEALTHCARE COMPANY IN",
+    "rows": [
+     [
+      "Deerfield",
+      68.6,
+      2493589,
+      "cut",
+      -44.8
+     ]
+    ]
+   },
+   {
+    "ticker": "ACIU",
+    "issuer": "AC IMMUNE SA",
+    "rows": [
+     [
+      "BVF",
+      51.9,
+      19822436,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ACRS",
+    "issuer": "ACLARIS THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      66.9,
+      12723026,
+      "unchanged",
+      null
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deep Track",
+      49.2,
+      9345000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ADCT",
+    "issuer": "ADC THERAPEUTICS SA",
+    "rows": [
+     [
+      "Redmile",
+      14.1,
+      11584552,
+      "added",
+      0.5
+     ]
+    ]
+   },
+   {
+    "ticker": "ADRX",
+    "issuer": "ADARX PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "Perceptive",
+      6.0,
+      300000,
+      "new",
+      null
+     ],
+     [
+      "OrbiMed",
+      482.7,
+      24205789,
+      "new",
+      null
+     ],
+     [
+      "EcoR1",
+      22.9,
+      1150000,
+      "new",
+      null
+     ],
+     [
+      "Commodore",
+      25.1,
+      1260577,
+      "new",
+      null
+     ],
+     [
+      "Redmile",
+      15.3,
+      769345,
+      "new",
+      null
+     ],
+     [
+      "RTW",
+      6.0,
+      300000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "AGEN",
+    "issuer": "AGENUS INC",
+    "rows": [
+     [
+      "RA Capital",
+      40.9,
+      4122000,
+      "new",
+      null
+     ],
+     [
+      "Commodore",
+      19.7,
+      1985387,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "AGMB",
+    "issuer": "AGOMAB THERAPEUTICS NV",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Redmile",
+      19.3,
+      1740230,
+      "cut",
+      -36.3
+     ]
+    ]
+   },
+   {
+    "ticker": "AHCO",
+    "issuer": "ADAPTHEALTH CORP",
+    "rows": [
+     [
+      "Deerfield",
+      64.7,
+      11477730,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "AKTS",
+    "issuer": "AKTIS ONCOLOGY INC",
+    "rows": [
+     [
+      "RA Capital",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "EcoR1",
+      93.9,
+      4824469,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ALEC",
+    "issuer": "ALECTOR INC",
+    "rows": [
+     [
+      "BVF",
+      18.6,
+      10046206,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ALHC",
+    "issuer": "ALIGNMENT HEALTHCARE INC",
+    "rows": [
+     [
+      "Deerfield",
+      9.6,
+      1172418,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ALKS",
+    "issuer": "Alkermes plc",
+    "rows": [
+     [
+      "Baker Bros.",
+      405.7,
+      10012267,
+      "unchanged",
+      null
+     ],
+     [
+      "BVF",
+      115.4,
+      2847100,
+      "added",
+      32.1
+     ],
+     [
+      "Deep Track",
+      182.3,
+      4500000,
+      "added",
+      12.5
+     ],
+     [
+      "Commodore",
+      116.5,
+      2875360,
+      "cut",
+      -4.2
+     ],
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "ALMS",
+    "issuer": "Alumis Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deep Track",
+      55.2,
+      7469746,
+      "added",
+      17.7
+     ]
+    ]
+   },
+   {
+    "ticker": "ALNY",
+    "issuer": "ALNYLAM PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "ALT",
+    "issuer": "ALTIMMUNE INC",
+    "rows": [
+     [
+      "Deep Track",
+      55.1,
+      19250000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ALXO",
+    "issuer": "ALX ONCOLOGY HLDGS INC",
+    "rows": [
+     [
+      "Redmile",
+      10.0,
+      7185263,
+      "cut",
+      -2.8
+     ]
+    ]
+   },
+   {
+    "ticker": "AMLX",
+    "issuer": "AMYLYX PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "RA Capital",
+      124.5,
+      4279341,
+      "new",
+      null
+     ],
+     [
+      "Perceptive",
+      307.7,
+      10573735,
+      "added",
+      26.9
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Commodore",
+      58.2,
+      2000000,
+      "cut",
+      -64.6
+     ]
+    ]
+   },
+   {
+    "ticker": "ANAB",
+    "issuer": "ANAPTYSBIO INC",
+    "rows": [
+     [
+      "EcoR1",
+      396.1,
+      7880094,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ANIP",
+    "issuer": "ANI PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "Deep Track",
+      36.3,
+      500000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ANL",
+    "issuer": "ADLAI NORTYE GROUP LTD",
+    "rows": [
+     [
+      "Perceptive",
+      26.6,
+      1660502,
+      "cut",
+      -7.4
+     ]
+    ]
+   },
+   {
+    "ticker": "ANNX",
+    "issuer": "ANNEXON INC",
+    "rows": [
+     [
+      "BVF",
+      35.0,
+      8278164,
+      "cut",
+      -4.8
+     ],
+     [
+      "Redmile",
+      60.4,
+      14278075,
+      "added",
+      20.3
+     ]
+    ]
+   },
+   {
+    "ticker": "ANRO",
+    "issuer": "ALTO NEUROSCIENCE INC",
+    "rows": [
+     [
+      "Perceptive",
+      45.0,
+      1760950,
+      "added",
+      9.4
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "EcoR1",
+      57.0,
+      2232000,
+      "new",
+      null
+     ],
+     [
+      "Commodore",
+      69.5,
+      2723196,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ANTX",
+    "issuer": "AN2 THERAPEUTICS INC",
+    "rows": [
+     [
+      "Commodore",
+      15.6,
+      2933680,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "AORT",
+    "issuer": "ARTIVION INC",
+    "rows": [
+     [
+      "Perceptive",
+      48.2,
+      2112290,
+      "added",
+      21.6
+     ]
+    ]
+   },
+   {
+    "ticker": "APGE",
+    "issuer": "APOGEE THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "APMD",
+    "issuer": "APNIMED INC",
+    "rows": [
+     [
+      "OrbiMed",
+      20.3,
+      925000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ARGX",
+    "issuer": "ARGENX SE",
+    "rows": [
+     [
+      "OrbiMed",
+      72.1,
+      75180,
+      "cut",
+      -19.1
+     ],
+     [
+      "Avoro",
+      958.9,
+      1000000,
+      "unchanged",
+      null
+     ],
+     [
+      "RTW",
+      682.3,
+      711584,
+      "added",
+      0.3
+     ]
+    ]
+   },
+   {
+    "ticker": "ARQT",
+    "issuer": "ARCUTIS BIOTHERAPEUTICS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      82.5,
+      3122100,
+      "added",
+      52.9
+     ]
+    ]
+   },
+   {
+    "ticker": "ARTV",
+    "issuer": "ARTIVA BIOTHERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      131.6,
+      18489293,
+      "added",
+      3.0
+     ]
+    ]
+   },
+   {
+    "ticker": "ARWR",
+    "issuer": "Arrowhead Pharmaceuticals, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      111.9,
+      1709053,
+      "cut",
+      -14.2
+     ],
+     [
+      "OrbiMed",
+      12.7,
+      194300,
+      "new",
+      null
+     ],
+     [
+      "Avoro",
+      720.0,
+      11000000,
+      "cut",
+      -3.1
+     ]
+    ]
+   },
+   {
+    "ticker": "ASMB",
+    "issuer": "ASSEMBLY BIOSCIENCES INC",
+    "rows": [
+     [
+      "Commodore",
+      10.8,
+      461922,
+      "cut",
+      -67.4
+     ]
+    ]
+   },
+   {
+    "ticker": "ASND",
+    "issuer": "ASCENDIS PHARMA A/S",
+    "rows": [
+     [
+      "RA Capital",
+      2342.4,
+      10281496,
+      "unchanged",
+      null
+     ],
+     [
+      "Perceptive",
+      221.3,
+      971521,
+      "cut",
+      -16.5
+     ],
+     [
+      "OrbiMed",
+      78.6,
+      345200,
+      "added",
+      41.2
+     ],
+     [
+      "Avoro",
+      1150.5,
+      5050000,
+      "cut",
+      -1.2
+     ]
+    ]
+   },
+   {
+    "ticker": "ATAI",
+    "issuer": "ATAIBECKLEY INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "ATRA",
+    "issuer": "ATARA BIOTHERAPEUTICS INC",
+    "rows": [
+     [
+      "EcoR1",
+      13.2,
+      1552000,
+      "unchanged",
+      null
+     ],
+     [
+      "Redmile",
+      5.4,
+      636852,
+      "added",
+      44.2
+     ]
+    ]
+   },
+   {
+    "ticker": "ATTO",
+    "issuer": "ATTOVIA THERAPEUTICS INC",
+    "rows": [
+     [
+      "EcoR1",
+      34.7,
+      2024010,
+      "new",
+      null
+     ],
+     [
+      "Deep Track",
+      55.0,
+      3207138,
+      "new",
+      null
+     ],
+     [
+      "Commodore",
+      19.9,
+      1160000,
+      "new",
+      null
+     ],
+     [
+      "Redmile",
+      19.9,
+      1163587,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "AURA",
+    "issuer": "AURA BIOSCIENCES INC",
+    "rows": [
+     [
+      "EcoR1",
+      10.5,
+      1666667,
+      "unchanged",
+      null
+     ],
+     [
+      "Redmile",
+      9.7,
+      1552479,
+      "cut",
+      -6.9
+     ]
+    ]
+   },
+   {
+    "ticker": "AVBP",
+    "issuer": "ARRIVENT BIOPHARMA INC",
+    "rows": [
+     [
+      "OrbiMed",
+      91.7,
+      3027328,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "AVLN",
+    "issuer": "AVALYN PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "Perceptive",
+      76.2,
+      2675296,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "AVR",
+    "issuer": "ANTERIS TECHNOLOGIES GLOBAL",
+    "rows": [
+     [
+      "Perceptive",
+      26.6,
+      3425476,
+      "unchanged",
+      null
+     ],
+     [
+      "BVF",
+      23.3,
+      3000000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "AVTX",
+    "issuer": "AVALO THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "BVF",
+      13.9,
+      907406,
+      "cut",
+      -56.3
+     ],
+     [
+      "Avoro",
+      36.5,
+      2377777,
+      "added",
+      1.9
+     ],
+     [
+      "Deep Track",
+      55.3,
+      3610000,
+      "unchanged",
+      null
+     ],
+     [
+      "Commodore",
+      15.6,
+      1018319,
+      "unchanged",
+      null
+     ],
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "AXSM",
+    "issuer": "AXSOME THERAPEUTICS INC.",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deep Track",
+      147.5,
+      800000,
+      "added",
+      14.3
+     ]
+    ]
+   },
+   {
+    "ticker": "AZN",
+    "issuer": "ASTRAZENECA PLC",
+    "rows": [
+     [
+      "OrbiMed",
+      61.8,
+      379300,
+      "cut",
+      -58.6
+     ]
+    ]
+   },
+   {
+    "ticker": "BBIO",
+    "issuer": "BRIDGEBIO PHARMA INC",
+    "rows": [
+     [
+      "Deep Track",
+      58.3,
+      885882,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "BBOT",
+    "issuer": "BRIDGEBIO ONCOLOGY THERAPEUT",
+    "rows": [
+     [
+      "EcoR1",
+      3.6,
+      889607,
+      "cut",
+      -68.5
+     ]
+    ]
+   },
+   {
+    "ticker": "BCAX",
+    "issuer": "BICARA THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      135.0,
+      7255993,
+      "unchanged",
+      null
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deep Track",
+      76.3,
+      4100000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "BCRX",
+    "issuer": "BIOCRYST PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "RA Capital",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Perceptive",
+      85.8,
+      10301888,
+      "cut",
+      -0.1
+     ],
+     [
+      "Deerfield",
+      129.0,
+      15490928,
+      "added",
+      2.6
+     ]
+    ]
+   },
+   {
+    "ticker": "BCYC",
+    "issuer": "Bicycle Therapeutics plc",
+    "rows": [
+     [
+      "Baker Bros.",
+      40.1,
+      10885357,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "BDSX",
+    "issuer": "BIODESIX INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "BEAM",
+    "issuer": "BEAM THERAPEUTICS INC",
+    "rows": [
+     [
+      "Redmile",
+      26.0,
+      1061782,
+      "cut",
+      -8.8
+     ]
+    ]
+   },
+   {
+    "ticker": "BHVN",
+    "issuer": "BIOHAVEN LTD",
+    "rows": [
+     [
+      "Avoro",
+      36.7,
+      2750000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "BIO",
+    "issuer": "BIO RAD LABS INC",
+    "rows": [
+     [
+      "Deerfield",
+      85.4,
+      226070,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "BIOA",
+    "issuer": "BIOAGE LABS INC",
+    "rows": [
+     [
+      "RA Capital",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "BKD",
+    "issuer": "BROOKDALE SR LIVING INC",
+    "rows": [
+     [
+      "Deerfield",
+      126.0,
+      11637032,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "BLLN",
+    "issuer": "BILLIONTOONE INC",
+    "rows": [
+     [
+      "Deep Track",
+      53.2,
+      500000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "BLSM",
+    "issuer": "BLOSSOMHILL THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      33.8,
+      1812193,
+      "new",
+      null
+     ],
+     [
+      "OrbiMed",
+      50.6,
+      2714279,
+      "new",
+      null
+     ],
+     [
+      "Deerfield",
+      27.0,
+      1446000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "BLTE",
+    "issuer": "BELITE BIO INC",
+    "rows": [
+     [
+      "RTW",
+      121.5,
+      715332,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "BMRN",
+    "issuer": "BIOMARIN PHARMACEUTICAL INC",
+    "rows": [
+     [
+      "OrbiMed",
+      3.3,
+      54300,
+      "new",
+      null
+     ],
+     [
+      "Deerfield",
+      121.5,
+      2025146,
+      "added",
+      51.9
+     ],
+     [
+      "Deep Track",
+      382.5,
+      6374395,
+      "added",
+      92.7
+     ],
+     [
+      "Redmile",
+      11.4,
+      189538,
+      "cut",
+      -28.5
+     ]
+    ]
+   },
+   {
+    "ticker": "BMY",
+    "issuer": "BRISTOL-MYERS SQUIBB CO",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "BRKR",
+    "issuer": "BRUKER CORP",
+    "rows": [
+     [
+      "OrbiMed",
+      3.1,
+      48400,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "BRVE",
+    "issuer": "BRAVEHEART BIO INC",
+    "rows": [
+     [
+      "RA Capital",
+      11.4,
+      565000,
+      "new",
+      null
+     ],
+     [
+      "Perceptive",
+      2.3,
+      115000,
+      "new",
+      null
+     ],
+     [
+      "OrbiMed",
+      245.9,
+      12175159,
+      "new",
+      null
+     ],
+     [
+      "EcoR1",
+      8.4,
+      416700,
+      "new",
+      null
+     ],
+     [
+      "Avoro",
+      25.4,
+      1255000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "BSX",
+    "issuer": "BOSTON SCIENTIFIC CORP",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deerfield",
+      93.2,
+      2135440,
+      "added",
+      62.4
+     ]
+    ]
+   },
+   {
+    "ticker": "CAI",
+    "issuer": "CARIS LIFE SCIENCES INC",
+    "rows": [
+     [
+      "OrbiMed",
+      67.2,
+      2192911,
+      "cut",
+      -21.9
+     ]
+    ]
+   },
+   {
+    "ticker": "CAPR",
+    "issuer": "CAPRICOR THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      8.0,
+      850000,
+      "new",
+      null
+     ],
+     [
+      "EcoR1",
+      13.0,
+      1376580,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CATX",
+    "issuer": "PERSPECTIVE THERAPEUTICS INC",
+    "rows": [
+     [
+      "Commodore",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "CBIO",
+    "issuer": "CRESCENT BIOPHARMA INC.",
+    "rows": [
+     [
+      "BVF",
+      45.1,
+      3093590,
+      "added",
+      12.5
+     ]
+    ]
+   },
+   {
+    "ticker": "CBLL",
+    "issuer": "CERIBELL INC",
+    "rows": [
+     [
+      "Perceptive",
+      2.4,
+      98779,
+      "new",
+      null
+     ],
+     [
+      "Redmile",
+      9.4,
+      386786,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CDNA",
+    "issuer": "CAREDX INC",
+    "rows": [
+     [
+      "OrbiMed",
+      60.8,
+      934800,
+      "new",
+      null
+     ],
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "CELC",
+    "issuer": "Celcuity Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      383.0,
+      4815792,
+      "cut",
+      -39.2
+     ],
+     [
+      "Perceptive",
+      252.9,
+      3179794,
+      "cut",
+      -0.5
+     ],
+     [
+      "OrbiMed",
+      25.0,
+      314500,
+      "new",
+      null
+     ],
+     [
+      "Deerfield",
+      190.7,
+      2397664,
+      "added",
+      65.2
+     ],
+     [
+      "Avoro",
+      119.3,
+      1500000,
+      "cut",
+      -55.9
+     ],
+     [
+      "RTW",
+      262.8,
+      3304903,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CERT",
+    "issuer": "CERTARA INC",
+    "rows": [
+     [
+      "Deerfield",
+      69.1,
+      7512928,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CGEM",
+    "issuer": "CULLINAN THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "BVF",
+      88.3,
+      5750683,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CGON",
+    "issuer": "CG ONCOLOGY INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "EcoR1",
+      132.7,
+      1871892,
+      "added",
+      25.3
+     ],
+     [
+      "RTW",
+      603.6,
+      8514590,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CHE",
+    "issuer": "CHEMED CORP NEW",
+    "rows": [
+     [
+      "Deerfield",
+      91.9,
+      182000,
+      "added",
+      506.7
+     ]
+    ]
+   },
+   {
+    "ticker": "CLDX",
+    "issuer": "Celldex Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      83.1,
+      2564984,
+      "added",
+      116.9
+     ],
+     [
+      "OrbiMed",
+      16.4,
+      505000,
+      "new",
+      null
+     ],
+     [
+      "Deep Track",
+      68.9,
+      2125532,
+      "cut",
+      -27.7
+     ],
+     [
+      "Commodore",
+      32.4,
+      1000000,
+      "cut",
+      -25.9
+     ],
+     [
+      "Redmile",
+      10.4,
+      321770,
+      "cut",
+      -25.8
+     ]
+    ]
+   },
+   {
+    "ticker": "CLYM",
+    "issuer": "CLIMB BIO INC",
+    "rows": [
+     [
+      "RA Capital",
+      116.2,
+      10130130,
+      "cut",
+      -10.4
+     ],
+     [
+      "Redmile",
+      11.2,
+      974489,
+      "cut",
+      -20.5
+     ]
+    ]
+   },
+   {
+    "ticker": "CMPS",
+    "issuer": "COMPASS PATHWAYS PLC",
+    "rows": [
+     [
+      "Deep Track",
+      151.3,
+      12161496,
+      "unchanged",
+      null
+     ],
+     [
+      "RTW",
+      136.2,
+      10948591,
+      "added",
+      2.3
+     ]
+    ]
+   },
+   {
+    "ticker": "CNC",
+    "issuer": "CENTENE CORP DEL",
+    "rows": [
+     [
+      "Deerfield",
+      304.4,
+      4901000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "COAG",
+    "issuer": "HEMAB THERAPEUTICS HOLDINGS",
+    "rows": [
+     [
+      "RA Capital",
+      240.8,
+      7808627,
+      "unchanged",
+      null
+     ],
+     [
+      "Avoro",
+      58.4,
+      1892372,
+      "cut",
+      -1.7
+     ],
+     [
+      "Deep Track",
+      110.6,
+      3587796,
+      "cut",
+      -0.4
+     ]
+    ]
+   },
+   {
+    "ticker": "COGT",
+    "issuer": "COGENT BIOSCIENCES INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "OrbiMed",
+      64.2,
+      2003700,
+      "added",
+      19.2
+     ],
+     [
+      "Deerfield",
+      190.7,
+      5957000,
+      "added",
+      19.0
+     ],
+     [
+      "Deep Track",
+      80.0,
+      2500000,
+      "added",
+      25.0
+     ],
+     [
+      "Commodore",
+      40.5,
+      1265000,
+      "cut",
+      -58.5
+     ],
+     [
+      "Redmile",
+      9.5,
+      296606,
+      "cut",
+      -41.1
+     ],
+     [
+      "RTW",
+      73.9,
+      2309021,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "COO",
+    "issuer": "COOPER COS INC",
+    "rows": [
+     [
+      "Deerfield",
+      31.5,
+      557000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CORT",
+    "issuer": "CORCEPT THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "CPIX",
+    "issuer": "CUMBERLAND PHARMACEUTICALS I",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "CRBP",
+    "issuer": "CORBUS PHARMACEUTICALS HOLDI",
+    "rows": [
+     [
+      "RA Capital",
+      13.1,
+      1914788,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CRL",
+    "issuer": "CHARLES RIV LABS INTL INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "CRMD",
+    "issuer": "CORMEDIX INC",
+    "rows": [
+     [
+      "Deep Track",
+      48.3,
+      6274076,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CRNX",
+    "issuer": "Crinetics Pharmaceuticals, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "CRVS",
+    "issuer": "CORVUS PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "RA Capital",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Perceptive",
+      28.9,
+      2510441,
+      "cut",
+      -5.9
+     ],
+     [
+      "OrbiMed",
+      82.5,
+      7165006,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CSTL",
+    "issuer": "CASTLE BIOSCIENCES INC",
+    "rows": [
+     [
+      "RTW",
+      98.7,
+      2778335,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CTMX",
+    "issuer": "CYTOMX THERAPEUTICS INC.",
+    "rows": [
+     [
+      "Perceptive",
+      25.2,
+      9268061,
+      "cut",
+      -11.2
+     ]
+    ]
+   },
+   {
+    "ticker": "CTNM",
+    "issuer": "CONTINEUM THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "EcoR1",
+      0.9,
+      64303,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CVS",
+    "issuer": "CVS HEALTH CORP",
+    "rows": [
+     [
+      "OrbiMed",
+      15.6,
+      182600,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "CYTK",
+    "issuer": "CYTOKINETICS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Avoro",
+      323.0,
+      4900000,
+      "cut",
+      -2.0
+     ],
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RTW",
+      188.6,
+      2862003,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "DBVT",
+    "issuer": "DBV TECHNOLOGIES SA-SPON ADR",
+    "rows": [
+     [
+      "RA Capital",
+      43.0,
+      3657644,
+      "new",
+      null
+     ],
+     [
+      "Redmile",
+      4.4,
+      373417,
+      "cut",
+      -9.0
+     ]
+    ]
+   },
+   {
+    "ticker": "DFTX",
+    "issuer": "DEFINIUM THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Avoro",
+      268.3,
+      7050000,
+      "cut",
+      -1.9
+     ],
+     [
+      "Deep Track",
+      38.1,
+      1000000,
+      "cut",
+      -63.6
+     ],
+     [
+      "Commodore",
+      26.6,
+      700000,
+      "cut",
+      -65.0
+     ],
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "DHR",
+    "issuer": "DANAHER CORP DEL",
+    "rows": [
+     [
+      "OrbiMed",
+      4.1,
+      18600,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "DMRA",
+    "issuer": "DAMORA THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      51.1,
+      2399702,
+      "unchanged",
+      null
+     ],
+     [
+      "Avoro",
+      80.5,
+      3783000,
+      "unchanged",
+      null
+     ],
+     [
+      "Commodore",
+      41.3,
+      1939000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "DNLI",
+    "issuer": "Denali Therapeutics Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      77.2,
+      3734336,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "DNTH",
+    "issuer": "Dianthus Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      75.0,
+      852164,
+      "unchanged",
+      null
+     ],
+     [
+      "Deerfield",
+      80.5,
+      914000,
+      "cut",
+      -18.8
+     ]
+    ]
+   },
+   {
+    "ticker": "DSGN",
+    "issuer": "Design Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      37.6,
+      2988144,
+      "added",
+      11.6
+     ],
+     [
+      "Deep Track",
+      16.6,
+      1323986,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "DXCM",
+    "issuer": "DEXCOM INC",
+    "rows": [
+     [
+      "OrbiMed",
+      24.0,
+      278000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "DYN",
+    "issuer": "DYNE THERAPEUTICS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RTW",
+      4.8,
+      300000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "EDIT",
+    "issuer": "EDITAS MEDICINE INC",
+    "rows": [
+     [
+      "Commodore",
+      22.8,
+      8889000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "EIKN",
+    "issuer": "EIKON THERAPEUTICS INC",
+    "rows": [
+     [
+      "EcoR1",
+      6.9,
+      855634,
+      "added",
+      16.8
+     ]
+    ]
+   },
+   {
+    "ticker": "ELDN",
+    "issuer": "ELEDON PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "BVF",
+      15.9,
+      6293282,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ELOX",
+    "issuer": "ELOXX PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "EcoR1",
+      6.1,
+      400000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ELV",
+    "issuer": "ELEVANCE HEALTH INC FORMERLY",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "ELVN",
+    "issuer": "Enliven Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      41.5,
+      905191,
+      "unchanged",
+      null
+     ],
+     [
+      "Perceptive",
+      21.2,
+      462506,
+      "new",
+      null
+     ],
+     [
+      "OrbiMed",
+      310.6,
+      6776632,
+      "unchanged",
+      null
+     ],
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Commodore",
+      150.1,
+      3275000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ENTX",
+    "issuer": "ENTERA BIO LTD",
+    "rows": [
+     [
+      "RA Capital",
+      14.3,
+      4901960,
+      "new",
+      null
+     ],
+     [
+      "Perceptive",
+      10.0,
+      3431372,
+      "new",
+      null
+     ],
+     [
+      "BVF",
+      49.6,
+      17052893,
+      "added",
+      603.2
+     ],
+     [
+      "Deep Track",
+      7.1,
+      2450980,
+      "new",
+      null
+     ],
+     [
+      "Commodore",
+      21.4,
+      7352941,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "EPRX",
+    "issuer": "EUPRAXIA PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "Redmile",
+      4.7,
+      519881,
+      "cut",
+      -15.0
+     ]
+    ]
+   },
+   {
+    "ticker": "ERAS",
+    "issuer": "ERASCA INC",
+    "rows": [
+     [
+      "EcoR1",
+      43.2,
+      2950000,
+      "added",
+      793.9
+     ],
+     [
+      "RTW",
+      329.1,
+      22446754,
+      "added",
+      25.1
+     ]
+    ]
+   },
+   {
+    "ticker": "ESTA",
+    "issuer": "ESTABLISHMENT LABS HLDGS INC",
+    "rows": [
+     [
+      "Redmile",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RTW",
+      171.1,
+      2665695,
+      "added",
+      0.4
+     ]
+    ]
+   },
+   {
+    "ticker": "ETON",
+    "issuer": "ETON PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "EcoR1",
+      127.2,
+      2470920,
+      "added",
+      13.8
+     ]
+    ]
+   },
+   {
+    "ticker": "ETRA",
+    "issuer": "ELECTRA THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      19.0,
+      1692965,
+      "new",
+      null
+     ],
+     [
+      "OrbiMed",
+      77.5,
+      6885170,
+      "new",
+      null
+     ],
+     [
+      "Deerfield",
+      7.9,
+      700000,
+      "new",
+      null
+     ],
+     [
+      "EcoR1",
+      19.1,
+      1700000,
+      "new",
+      null
+     ],
+     [
+      "Redmile",
+      61.1,
+      5430918,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "EW",
+    "issuer": "EDWARDS LIFESCIENCES CORP",
+    "rows": [
+     [
+      "OrbiMed",
+      72.1,
+      834900,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "EWTX",
+    "issuer": "Edgewise Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      150.3,
+      3701719,
+      "unchanged",
+      null
+     ],
+     [
+      "RA Capital",
+      340.7,
+      8392730,
+      "unchanged",
+      null
+     ],
+     [
+      "Perceptive",
+      168.0,
+      4138282,
+      "cut",
+      -5.4
+     ],
+     [
+      "OrbiMed",
+      630.0,
+      15518492,
+      "unchanged",
+      null
+     ],
+     [
+      "Deep Track",
+      46.6,
+      1148817,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "EYPT",
+    "issuer": "EYEPOINT INC",
+    "rows": [
+     [
+      "Commodore",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "FATE",
+    "issuer": "FATE THERAPEUTICS INC",
+    "rows": [
+     [
+      "Redmile",
+      30.5,
+      12872946,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "FBRX",
+    "issuer": "FORTE BIOSCIENCES INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "FDMT",
+    "issuer": "4D MOLECULAR THERAPEUTICS IN",
+    "rows": [
+     [
+      "RA Capital",
+      72.3,
+      5049779,
+      "unchanged",
+      null
+     ],
+     [
+      "BVF",
+      41.2,
+      2879289,
+      "unchanged",
+      null
+     ],
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "FHTX",
+    "issuer": "FOGHORN THERAPEUTICS INC",
+    "rows": [
+     [
+      "BVF",
+      20.9,
+      5842000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "FRNM",
+    "issuer": "Freenome, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      12.5,
+      794908,
+      "new",
+      null
+     ],
+     [
+      "RA Capital",
+      242.0,
+      15367270,
+      "new",
+      null
+     ],
+     [
+      "Perceptive",
+      198.5,
+      12606053,
+      "new",
+      null
+     ],
+     [
+      "RTW",
+      11.7,
+      742500,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "FTH",
+    "issuer": "FAETH THERAPEUTICS INC",
+    "rows": [
+     [
+      "Avoro",
+      41.9,
+      1410000,
+      "cut",
+      -2.4
+     ]
+    ]
+   },
+   {
+    "ticker": "FULC",
+    "issuer": "FULCRUM THERAPEUTICS INC",
+    "rows": [
+     [
+      "EcoR1",
+      25.2,
+      6803785,
+      "added",
+      3.9
+     ]
+    ]
+   },
+   {
+    "ticker": "GERN",
+    "issuer": "GERON CORP",
+    "rows": [
+     [
+      "RA Capital",
+      52.6,
+      42754145,
+      "cut",
+      -0.1
+     ]
+    ]
+   },
+   {
+    "ticker": "GH",
+    "issuer": "GUARDANT HEALTH INC",
+    "rows": [
+     [
+      "OrbiMed",
+      104.2,
+      584100,
+      "added",
+      0.1
+     ],
+     [
+      "Deep Track",
+      500.4,
+      2805677,
+      "cut",
+      -17.3
+     ],
+     [
+      "RTW",
+      264.2,
+      1481033,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "GHRS",
+    "issuer": "GH RESEARCH PLC",
+    "rows": [
+     [
+      "RA Capital",
+      84.7,
+      3609007,
+      "cut",
+      -52.7
+     ],
+     [
+      "BVF",
+      203.1,
+      8650158,
+      "unchanged",
+      null
+     ],
+     [
+      "Avoro",
+      41.6,
+      1770000,
+      "cut",
+      -1.7
+     ],
+     [
+      "Deep Track",
+      78.3,
+      3333334,
+      "unchanged",
+      null
+     ],
+     [
+      "RTW",
+      139.3,
+      5933815,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "GLUE",
+    "issuer": "Monte Rosa Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      51.8,
+      4345736,
+      "unchanged",
+      null
+     ],
+     [
+      "BVF",
+      51.0,
+      4276578,
+      "cut",
+      -4.1
+     ]
+    ]
+   },
+   {
+    "ticker": "GMAB",
+    "issuer": "GENMAB A/S",
+    "rows": [
+     [
+      "Deerfield",
+      244.9,
+      6865000,
+      "unchanged",
+      null
+     ],
+     [
+      "Deep Track",
+      149.2,
+      4182689,
+      "cut",
+      -26.0
+     ]
+    ]
+   },
+   {
+    "ticker": "GPCR",
+    "issuer": "Structure Therapeutics Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      44.8,
+      1432529,
+      "unchanged",
+      null
+     ],
+     [
+      "OrbiMed",
+      41.6,
+      1331000,
+      "cut",
+      -39.8
+     ],
+     [
+      "BVF",
+      84.2,
+      2691426,
+      "cut",
+      -20.1
+     ],
+     [
+      "Avoro",
+      205.0,
+      6555555,
+      "unchanged",
+      null
+     ],
+     [
+      "Deep Track",
+      156.3,
+      5000000,
+      "added",
+      5.5
+     ],
+     [
+      "RTW",
+      71.4,
+      2282138,
+      "added",
+      42.0
+     ]
+    ]
+   },
+   {
+    "ticker": "GRAL",
+    "issuer": "GRAIL, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      564.5,
+      4028614,
+      "unchanged",
+      null
+     ],
+     [
+      "Perceptive",
+      13.6,
+      96911,
+      "new",
+      null
+     ],
+     [
+      "Deep Track",
+      154.7,
+      1104200,
+      "cut",
+      -39.8
+     ]
+    ]
+   },
+   {
+    "ticker": "HELP",
+    "issuer": "CYBIN INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "HLXC",
+    "issuer": "HELIX ACQUISITION CORP III USD",
+    "rows": [
+     [
+      "EcoR1",
+      2.1,
+      200000,
+      "unchanged",
+      null
+     ],
+     [
+      "Commodore",
+      5.3,
+      500000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "HOWL",
+    "issuer": "WEREWOLF THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "HUM",
+    "issuer": "HUMANA INC",
+    "rows": [
+     [
+      "OrbiMed",
+      48.8,
+      127800,
+      "cut",
+      -22.1
+     ]
+    ]
+   },
+   {
+    "ticker": "IBIT",
+    "issuer": "ISHARES BITCOIN TRUST ETF",
+    "rows": [
+     [
+      "Perceptive",
+      0.6,
+      12000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "IDYA",
+    "issuer": "IDEAYA Biosciences, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      192.5,
+      5010030,
+      "unchanged",
+      null
+     ],
+     [
+      "Deerfield",
+      77.0,
+      2003000,
+      "cut",
+      -26.2
+     ],
+     [
+      "Redmile",
+      14.7,
+      381319,
+      "cut",
+      -40.4
+     ],
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "IFRX",
+    "issuer": "INFLARX NV",
+    "rows": [
+     [
+      "Commodore",
+      16.7,
+      9268220,
+      "added",
+      27.0
+     ]
+    ]
+   },
+   {
+    "ticker": "IKT",
+    "issuer": "INHIBIKASE THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      14.3,
+      6970000,
+      "new",
+      null
+     ],
+     [
+      "Commodore",
+      11.1,
+      5397488,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "IMA",
+    "issuer": "IMAGENEBIO INC",
+    "rows": [
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "IMCR",
+    "issuer": "IMMUNOCORE HLDGS PLC",
+    "rows": [
+     [
+      "BVF",
+      37.3,
+      1230909,
+      "cut",
+      -4.9
+     ],
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RTW",
+      147.5,
+      4869798,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "IMMX",
+    "issuer": "IMMIX BIOPHARMA INC",
+    "rows": [
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "IMNM",
+    "issuer": "IMMUNOME INC",
+    "rows": [
+     [
+      "Redmile",
+      93.8,
+      4363064,
+      "cut",
+      -11.2
+     ]
+    ]
+   },
+   {
+    "ticker": "IMTX",
+    "issuer": "Immatics N.V.",
+    "rows": [
+     [
+      "Baker Bros.",
+      37.4,
+      4256682,
+      "cut",
+      -55.2
+     ],
+     [
+      "Perceptive",
+      98.7,
+      11246516,
+      "added",
+      8.3
+     ],
+     [
+      "OrbiMed",
+      19.6,
+      2230939,
+      "new",
+      null
+     ],
+     [
+      "RTW",
+      118.7,
+      13521551,
+      "added",
+      4.4
+     ]
+    ]
+   },
+   {
+    "ticker": "IMUX",
+    "issuer": "IMMUNIC INC",
+    "rows": [
+     [
+      "OrbiMed",
+      4.4,
+      475804,
+      "new",
+      null
+     ],
+     [
+      "BVF",
+      7.1,
+      765295,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "IMVT",
+    "issuer": "Immunovant, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      93.6,
+      2770377,
+      "cut",
+      -49.0
+     ],
+     [
+      "Deep Track",
+      309.5,
+      9160801,
+      "cut",
+      -1.9
+     ],
+     [
+      "RTW",
+      107.3,
+      3177849,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "INBX",
+    "issuer": "INHIBRX BIOSCIENCES INC",
+    "rows": [
+     [
+      "Perceptive",
+      129.3,
+      1292463,
+      "cut",
+      -0.4
+     ]
+    ]
+   },
+   {
+    "ticker": "INCY",
+    "issuer": "Incyte Corporation",
+    "rows": [
+     [
+      "Baker Bros.",
+      3733.0,
+      30762652,
+      "added",
+      0.0
+     ]
+    ]
+   },
+   {
+    "ticker": "INO",
+    "issuer": "INOVIO PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "RA Capital",
+      8.8,
+      7220384,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "INSM",
+    "issuer": "Insmed Incorporated",
+    "rows": [
+     [
+      "Baker Bros.",
+      1004.0,
+      8796111,
+      "unchanged",
+      null
+     ],
+     [
+      "Deep Track",
+      154.1,
+      1350000,
+      "new",
+      null
+     ],
+     [
+      "Redmile",
+      4.9,
+      42902,
+      "cut",
+      -16.3
+     ],
+     [
+      "RTW",
+      353.4,
+      3096545,
+      "cut",
+      -36.1
+     ]
+    ]
+   },
+   {
+    "ticker": "INSP",
+    "issuer": "INSPIRE MED SYS INC",
+    "rows": [
+     [
+      "Deerfield",
+      90.0,
+      1296862,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "IONS",
+    "issuer": "Ionis Pharmaceuticals, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      45.7,
+      1023864,
+      "cut",
+      -50.0
+     ],
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deerfield",
+      118.8,
+      2660669,
+      "added",
+      34.4
+     ],
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "IPSC",
+    "issuer": "CENTURY THERAPEUTICS INC",
+    "rows": [
+     [
+      "Commodore",
+      14.9,
+      8695652,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "IRD",
+    "issuer": "OPUS GENETICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      43.6,
+      9000000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "IRON",
+    "issuer": "DISC MEDICINE INC",
+    "rows": [
+     [
+      "RA Capital",
+      160.4,
+      2450221,
+      "unchanged",
+      null
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "BVF",
+      15.3,
+      233300,
+      "cut",
+      -79.8
+     ]
+    ]
+   },
+   {
+    "ticker": "IRTC",
+    "issuer": "IRHYTHM HOLDINGS INC",
+    "rows": [
+     [
+      "RTW",
+      354.5,
+      3118913,
+      "added",
+      42.9
+     ]
+    ]
+   },
+   {
+    "ticker": "ISRG",
+    "issuer": "INTUITIVE SURGICAL INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "OrbiMed",
+      39.4,
+      96800,
+      "cut",
+      -38.7
+     ]
+    ]
+   },
+   {
+    "ticker": "IVA",
+    "issuer": "INVENTIVA SA",
+    "rows": [
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "IVVD",
+    "issuer": "INVIVYD INC",
+    "rows": [
+     [
+      "BVF",
+      24.5,
+      28165000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "JANX",
+    "issuer": "JANUX THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      193.4,
+      11189693,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "JAZZ",
+    "issuer": "JAZZ PHARMACEUTICALS PLC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "OrbiMed",
+      30.4,
+      131100,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "JTTT",
+    "issuer": "JATT III ACQUISITION CORP",
+    "rows": [
+     [
+      "RA Capital",
+      5.0,
+      450000,
+      "new",
+      null
+     ],
+     [
+      "Deep Track",
+      5.0,
+      450000,
+      "new",
+      null
+     ],
+     [
+      "Commodore",
+      4.4,
+      400000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "KARD",
+    "issuer": "KARDIGAN INC",
+    "rows": [
+     [
+      "Perceptive",
+      121.0,
+      8200662,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "KLRA",
+    "issuer": "KAILERA THERAPEUTICS INC",
+    "rows": [
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RTW",
+      123.1,
+      10776820,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "KNSA",
+    "issuer": "Kiniksa Pharmaceuticals International, plc",
+    "rows": [
+     [
+      "Baker Bros.",
+      211.5,
+      2834643,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "KOD",
+    "issuer": "Kodiak Sciences Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      2072.4,
+      21860941,
+      "added",
+      9.7
+     ],
+     [
+      "RTW",
+      141.1,
+      1487934,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "KPTIQ",
+    "issuer": "KARYOPHARM THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "KRSA",
+    "issuer": "KORSANA BIOSCIENCES INC",
+    "rows": [
+     [
+      "RA Capital",
+      28.6,
+      892743,
+      "new",
+      null
+     ],
+     [
+      "Commodore",
+      28.1,
+      877022,
+      "new",
+      null
+     ],
+     [
+      "RTW",
+      28.1,
+      877020,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "KRYS",
+    "issuer": "KRYSTAL BIOTECH INC",
+    "rows": [
+     [
+      "Avoro",
+      960.7,
+      2888888,
+      "unchanged",
+      null
+     ],
+     [
+      "Redmile",
+      175.5,
+      527684,
+      "cut",
+      -16.5
+     ]
+    ]
+   },
+   {
+    "ticker": "KURA",
+    "issuer": "KURA ONCOLOGY INC",
+    "rows": [
+     [
+      "BVF",
+      71.7,
+      6690108,
+      "cut",
+      -20.8
+     ],
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "KYMR",
+    "issuer": "Kymera Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      967.8,
+      8657242,
+      "unchanged",
+      null
+     ],
+     [
+      "BVF",
+      432.9,
+      3872052,
+      "unchanged",
+      null
+     ],
+     [
+      "Avoro",
+      835.6,
+      7474747,
+      "unchanged",
+      null
+     ],
+     [
+      "Commodore",
+      19.6,
+      175000,
+      "cut",
+      -30.0
+     ]
+    ]
+   },
+   {
+    "ticker": "KYTX",
+    "issuer": "KYVERNA THERAPEUTICS INC",
+    "rows": [
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "LBRX",
+    "issuer": "LB PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "RA Capital",
+      84.8,
+      2208604,
+      "unchanged",
+      null
+     ],
+     [
+      "Deep Track",
+      128.7,
+      3352804,
+      "unchanged",
+      null
+     ],
+     [
+      "Commodore",
+      49.2,
+      1282273,
+      "cut",
+      -14.5
+     ]
+    ]
+   },
+   {
+    "ticker": "LEGN",
+    "issuer": "LEGEND BIOTECH CORP",
+    "rows": [
+     [
+      "Deerfield",
+      161.9,
+      8137638,
+      "unchanged",
+      null
+     ],
+     [
+      "EcoR1",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "LFST",
+    "issuer": "LIFESTANCE HEALTH GROUP INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "LIVN",
+    "issuer": "LIVANOVA PLC",
+    "rows": [
+     [
+      "Redmile",
+      6.4,
+      84132,
+      "cut",
+      -9.7
+     ]
+    ]
+   },
+   {
+    "ticker": "LKFT",
+    "issuer": "LAKEFRONT BIOTHERAPEUTICS NV",
+    "rows": [
+     [
+      "Perceptive",
+      36.8,
+      1242404,
+      "new",
+      null
+     ],
+     [
+      "EcoR1",
+      49.4,
+      1667119,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "LLY",
+    "issuer": "ELI LILLY & CO",
+    "rows": [
+     [
+      "OrbiMed",
+      298.4,
+      257900,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "LNTH",
+    "issuer": "LANTHEUS HLDGS INC",
+    "rows": [
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "LONA",
+    "issuer": "LEONABIO INC",
+    "rows": [
+     [
+      "Commodore",
+      1.7,
+      464398,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "LRMR",
+    "issuer": "LARIMAR THERAPEUTICS INC",
+    "rows": [
+     [
+      "Deerfield",
+      113.8,
+      35606974,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "LTGO",
+    "issuer": "LATIGO BIOTHERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      88.6,
+      5302933,
+      "new",
+      null
+     ],
+     [
+      "OrbiMed",
+      28.0,
+      1675316,
+      "new",
+      null
+     ],
+     [
+      "Deep Track",
+      73.6,
+      4408322,
+      "new",
+      null
+     ],
+     [
+      "RTW",
+      11.7,
+      700000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "LXEO",
+    "issuer": "LEXEO THERAPEUTICS INC",
+    "rows": [
+     [
+      "Avoro",
+      1.8,
+      525000,
+      "cut",
+      -64.7
+     ],
+     [
+      "RTW",
+      0.8,
+      239149,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "MANE",
+    "issuer": "VERADERMICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      11.8,
+      97000,
+      "new",
+      null
+     ],
+     [
+      "Deep Track",
+      230.3,
+      1900000,
+      "cut",
+      -5.0
+     ]
+    ]
+   },
+   {
+    "ticker": "MAZE",
+    "issuer": "MAZE THERAPEUTICS INC",
+    "rows": [
+     [
+      "Deep Track",
+      111.0,
+      4083969,
+      "added",
+      9.4
+     ],
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "MBX",
+    "issuer": "MBX BIOSCIENCES INC",
+    "rows": [
+     [
+      "OrbiMed",
+      180.2,
+      3074853,
+      "cut",
+      -10.3
+     ],
+     [
+      "EcoR1",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "MDGL",
+    "issuer": "Madrigal Pharmaceuticals, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      1080.1,
+      2143131,
+      "unchanged",
+      null
+     ],
+     [
+      "OrbiMed",
+      4.0,
+      8000,
+      "new",
+      null
+     ],
+     [
+      "Avoro",
+      923.9,
+      1833333,
+      "unchanged",
+      null
+     ],
+     [
+      "RTW",
+      157.6,
+      312817,
+      "cut",
+      -84.3
+     ]
+    ]
+   },
+   {
+    "ticker": "MGTX",
+    "issuer": "MEIRAGTX HLDGS PLC",
+    "rows": [
+     [
+      "Perceptive",
+      118.7,
+      10786658,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "MIRM",
+    "issuer": "Mirum Pharmaceuticals, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      38.1,
+      445975,
+      "unchanged",
+      null
+     ],
+     [
+      "BVF",
+      34.8,
+      407226,
+      "cut",
+      -61.4
+     ]
+    ]
+   },
+   {
+    "ticker": "MLTX",
+    "issuer": "MOONLAKE IMMUNOTHERAPEUTICS",
+    "rows": [
+     [
+      "BVF",
+      187.2,
+      16001284,
+      "unchanged",
+      null
+     ],
+     [
+      "Deep Track",
+      94.8,
+      8105290,
+      "added",
+      15.8
+     ]
+    ]
+   },
+   {
+    "ticker": "MLYS",
+    "issuer": "MINERALYS THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      193.3,
+      7692750,
+      "unchanged",
+      null
+     ],
+     [
+      "OrbiMed",
+      36.6,
+      1454572,
+      "cut",
+      -31.1
+     ],
+     [
+      "Deerfield",
+      99.5,
+      3958000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "MMED",
+    "issuer": "MINIMED GROUP INC",
+    "rows": [
+     [
+      "Perceptive",
+      25.7,
+      1320000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "MNPR",
+    "issuer": "MONOPAR THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      53.2,
+      667207,
+      "unchanged",
+      null
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "MOBI",
+    "issuer": "MOBIA MED INC",
+    "rows": [
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "MPLT",
+    "issuer": "MAPLIGHT THERAPEUTICS INC",
+    "rows": [
+     [
+      "Deep Track",
+      13.4,
+      1318101,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "MREO",
+    "issuer": "MEREO BIOPHARMA GROUP PLC",
+    "rows": [
+     [
+      "EcoR1",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "MRK",
+    "issuer": "MERCK & CO INC",
+    "rows": [
+     [
+      "OrbiMed",
+      137.5,
+      946100,
+      "added",
+      42.6
+     ]
+    ]
+   },
+   {
+    "ticker": "NAMS",
+    "issuer": "NEWAMSTERDAM PHARMA CO NV",
+    "rows": [
+     [
+      "RA Capital",
+      232.3,
+      9550191,
+      "unchanged",
+      null
+     ],
+     [
+      "Deerfield",
+      103.5,
+      4254314,
+      "cut",
+      -0.2
+     ]
+    ]
+   },
+   {
+    "ticker": "NBIX",
+    "issuer": "NEUROCRINE BIOSCIENCES INC",
+    "rows": [
+     [
+      "Deep Track",
+      28.4,
+      200000,
+      "new",
+      null
+     ],
+     [
+      "RTW",
+      133.7,
+      942684,
+      "cut",
+      -25.7
+     ]
+    ]
+   },
+   {
+    "ticker": "NGNE",
+    "issuer": "NEUROGENE INC",
+    "rows": [
+     [
+      "EcoR1",
+      35.4,
+      1271342,
+      "unchanged",
+      null
+     ],
+     [
+      "Redmile",
+      43.5,
+      1562199,
+      "added",
+      10.6
+     ]
+    ]
+   },
+   {
+    "ticker": "NKTR",
+    "issuer": "NEKTAR THERAPEUTICS",
+    "rows": [
+     [
+      "BVF",
+      129.2,
+      2134007,
+      "cut",
+      -10.8
+     ]
+    ]
+   },
+   {
+    "ticker": "NMRA",
+    "issuer": "NEUMORA THERAPEUTICS INC.",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "NRIX",
+    "issuer": "Nurix Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      110.5,
+      4658556,
+      "unchanged",
+      null
+     ],
+     [
+      "Perceptive",
+      127.4,
+      5371629,
+      "added",
+      24.3
+     ],
+     [
+      "EcoR1",
+      8.9,
+      375000,
+      "added",
+      38.9
+     ],
+     [
+      "Deep Track",
+      142.3,
+      6000000,
+      "cut",
+      -22.4
+     ],
+     [
+      "Redmile",
+      187.3,
+      7901085,
+      "added",
+      93.9
+     ]
+    ]
+   },
+   {
+    "ticker": "NTLA",
+    "issuer": "INTELLIA THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "NTRA",
+    "issuer": "NATERA INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "OrbiMed",
+      82.5,
+      199700,
+      "cut",
+      -23.8
+     ],
+     [
+      "RTW",
+      248.0,
+      600000,
+      "cut",
+      -40.0
+     ]
+    ]
+   },
+   {
+    "ticker": "NUVB",
+    "issuer": "NUVATION BIO INC",
+    "rows": [
+     [
+      "Redmile",
+      17.0,
+      3031009,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "NUVL",
+    "issuer": "NUVALENT INC-A",
+    "rows": [
+     [
+      "RA Capital",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Commodore",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "OBIO",
+    "issuer": "ORCHESTRA BIOMED HLDGS INC",
+    "rows": [
+     [
+      "Perceptive",
+      31.3,
+      5037606,
+      "cut",
+      -0.0
+     ]
+    ]
+   },
+   {
+    "ticker": "OBX",
+    "issuer": "OBSIDIAN THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      81.8,
+      5957103,
+      "new",
+      null
+     ],
+     [
+      "Deep Track",
+      29.1,
+      2120050,
+      "new",
+      null
+     ],
+     [
+      "Redmile",
+      11.4,
+      833157,
+      "new",
+      null
+     ],
+     [
+      "RTW",
+      0.9,
+      67706,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "OCUL",
+    "issuer": "OCULAR THERAPEUTIX INC",
+    "rows": [
+     [
+      "Avoro",
+      95.0,
+      12380300,
+      "cut",
+      -1.3
+     ],
+     [
+      "Deep Track",
+      168.3,
+      21939625,
+      "added",
+      11.4
+     ],
+     [
+      "Redmile",
+      1.9,
+      243954,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ODTX",
+    "issuer": "ODYSSEY THERAPEUTICS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      66.7,
+      3001198,
+      "unchanged",
+      null
+     ],
+     [
+      "EcoR1",
+      12.3,
+      555555,
+      "unchanged",
+      null
+     ],
+     [
+      "Redmile",
+      8.3,
+      374510,
+      "cut",
+      -11.9
+     ]
+    ]
+   },
+   {
+    "ticker": "OKUR",
+    "issuer": "ONKURE THERAPEUTICS INC",
+    "rows": [
+     [
+      "BVF",
+      11.0,
+      4045278,
+      "added",
+      25.0
+     ]
+    ]
+   },
+   {
+    "ticker": "OLMA",
+    "issuer": "OLEMA PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "Perceptive",
+      5.0,
+      575000,
+      "new",
+      null
+     ],
+     [
+      "BVF",
+      45.8,
+      5295893,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "OMDA",
+    "issuer": "OMADA HEALTH INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "ONC",
+    "issuer": "BeOne Medicines Ltd.",
+    "rows": [
+     [
+      "Baker Bros.",
+      3232.1,
+      8832335,
+      "added",
+      0.3
+     ]
+    ]
+   },
+   {
+    "ticker": "ORIC",
+    "issuer": "ORIC PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "EcoR1",
+      40.8,
+      3028116,
+      "cut",
+      -55.0
+     ],
+     [
+      "Redmile",
+      3.9,
+      292817,
+      "cut",
+      -19.1
+     ]
+    ]
+   },
+   {
+    "ticker": "ORKA",
+    "issuer": "ORUKA THERAPEUTICS INC",
+    "rows": [
+     [
+      "RA Capital",
+      129.5,
+      1554597,
+      "unchanged",
+      null
+     ],
+     [
+      "Perceptive",
+      89.3,
+      1072363,
+      "cut",
+      -20.3
+     ],
+     [
+      "Deep Track",
+      89.1,
+      1069774,
+      "cut",
+      -44.5
+     ],
+     [
+      "RTW",
+      261.4,
+      3139030,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "OSCR",
+    "issuer": "OSCAR HEALTH INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "OVID",
+    "issuer": "OVID THERAPEUTICS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "PALI",
+    "issuer": "PALISADE BIO INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "PBLS",
+    "issuer": "PARABILIS MEDICINES INC",
+    "rows": [
+     [
+      "RA Capital",
+      942.2,
+      29177964,
+      "added",
+      0.8
+     ],
+     [
+      "Deerfield",
+      60.7,
+      1880704,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "PCSC",
+    "issuer": "PERCEPTIVE CAPITAL SOLUTIONS",
+    "rows": [
+     [
+      "RA Capital",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "PCVX",
+    "issuer": "VAXCYTE INC",
+    "rows": [
+     [
+      "RA Capital",
+      652.9,
+      11474599,
+      "unchanged",
+      null
+     ],
+     [
+      "Deep Track",
+      199.9,
+      3513069,
+      "cut",
+      -18.3
+     ]
+    ]
+   },
+   {
+    "ticker": "PEPG",
+    "issuer": "PEPGEN INC",
+    "rows": [
+     [
+      "RA Capital",
+      48.6,
+      20064545,
+      "unchanged",
+      null
+     ],
+     [
+      "Commodore",
+      10.8,
+      4475000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "PFE",
+    "issuer": "PFIZER INC",
+    "rows": [
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "PHAT",
+    "issuer": "PHATHOM PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "EcoR1",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "PHVS",
+    "issuer": "PHARVARIS N V",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deerfield",
+      82.2,
+      2590000,
+      "cut",
+      -23.3
+     ],
+     [
+      "EcoR1",
+      7.5,
+      235000,
+      "unchanged",
+      null
+     ],
+     [
+      "Commodore",
+      29.3,
+      925000,
+      "cut",
+      -35.1
+     ]
+    ]
+   },
+   {
+    "ticker": "PRAX",
+    "issuer": "Praxis Precision Medicines, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      510.6,
+      1753198,
+      "unchanged",
+      null
+     ],
+     [
+      "Perceptive",
+      589.7,
+      2024781,
+      "cut",
+      -0.6
+     ],
+     [
+      "OrbiMed",
+      58.4,
+      200400,
+      "cut",
+      -12.9
+     ],
+     [
+      "Deerfield",
+      280.6,
+      963351,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "PRLD",
+    "issuer": "Prelude Therapeutics Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      39.6,
+      10123824,
+      "unchanged",
+      null
+     ],
+     [
+      "OrbiMed",
+      53.7,
+      13724571,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "PRME",
+    "issuer": "PRIME MEDICINE INC",
+    "rows": [
+     [
+      "Redmile",
+      3.5,
+      1146860,
+      "cut",
+      -17.5
+     ]
+    ]
+   },
+   {
+    "ticker": "PSNL",
+    "issuer": "PERSONALIS INC",
+    "rows": [
+     [
+      "Deep Track",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "PTCT",
+    "issuer": "PTC THERAPEUTICS INC",
+    "rows": [
+     [
+      "RTW",
+      104.7,
+      1615819,
+      "cut",
+      -79.1
+     ]
+    ]
+   },
+   {
+    "ticker": "PTGX",
+    "issuer": "PROTAGONIST THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      117.9,
+      836579,
+      "cut",
+      -14.8
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RTW",
+      713.1,
+      5061175,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "PVLA",
+    "issuer": "PALVELLA THERAPEUTICS INC NE",
+    "rows": [
+     [
+      "BVF",
+      83.7,
+      607149,
+      "cut",
+      -9.8
+     ]
+    ]
+   },
+   {
+    "ticker": "PYXS",
+    "issuer": "PYXIS ONCOLOGY INC",
+    "rows": [
+     [
+      "OrbiMed",
+      19.5,
+      8361917,
+      "new",
+      null
+     ],
+     [
+      "BVF",
+      27.6,
+      11826140,
+      "new",
+      null
+     ],
+     [
+      "RTW",
+      15.2,
+      6506229,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "QTTB",
+    "issuer": "Q32 Bio Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      4.5,
+      547945,
+      "new",
+      null
+     ],
+     [
+      "OrbiMed",
+      34.1,
+      4127987,
+      "unchanged",
+      null
+     ],
+     [
+      "BVF",
+      19.4,
+      2350000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "QUIT",
+    "issuer": "ACHIEVE LIFE SCIENCE INC",
+    "rows": [
+     [
+      "OrbiMed",
+      19.0,
+      2344200,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "QURE",
+    "issuer": "UNIQURE NV",
+    "rows": [
+     [
+      "Avoro",
+      162.5,
+      6727777,
+      "unchanged",
+      null
+     ],
+     [
+      "RTW",
+      95.2,
+      3941572,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "RACC",
+    "issuer": "RESEARCH ALLIANCE CORP III",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "BVF",
+      5.4,
+      500000,
+      "unchanged",
+      null
+     ],
+     [
+      "Commodore",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "RACD",
+    "issuer": "RESEARCH ALLIANCE CORP IV",
+    "rows": [
+     [
+      "Perceptive",
+      8.3,
+      700000,
+      "new",
+      null
+     ],
+     [
+      "BVF",
+      5.9,
+      500000,
+      "new",
+      null
+     ],
+     [
+      "Deep Track",
+      4.6,
+      400000,
+      "new",
+      null
+     ],
+     [
+      "Commodore",
+      5.8,
+      500000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "RAPP",
+    "issuer": "Rapport Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      52.0,
+      1547090,
+      "unchanged",
+      null
+     ],
+     [
+      "Perceptive",
+      24.3,
+      724342,
+      "cut",
+      -6.3
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "RARE",
+    "issuer": "ULTRAGENYX PHARMACEUTICAL IN",
+    "rows": [
+     [
+      "RTW",
+      128.2,
+      8529394,
+      "added",
+      9.4
+     ]
+    ]
+   },
+   {
+    "ticker": "RCKTW",
+    "issuer": "ROCKET PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "RDNT",
+    "issuer": "RADNET INC",
+    "rows": [
+     [
+      "RTW",
+      319.2,
+      4630697,
+      "cut",
+      -4.5
+     ]
+    ]
+   },
+   {
+    "ticker": "REPL",
+    "issuer": "Replimune Group, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      146.2,
+      11045336,
+      "unchanged",
+      null
+     ],
+     [
+      "RTW",
+      112.4,
+      8491525,
+      "added",
+      14.6
+     ]
+    ]
+   },
+   {
+    "ticker": "RGEN",
+    "issuer": "REPLIGEN CORP",
+    "rows": [
+     [
+      "Perceptive",
+      52.4,
+      272456,
+      "added",
+      9.8
+     ],
+     [
+      "RTW",
+      266.3,
+      1385398,
+      "added",
+      11.7
+     ]
+    ]
+   },
+   {
+    "ticker": "RGNX",
+    "issuer": "REGENXBIO INC",
+    "rows": [
+     [
+      "Redmile",
+      38.0,
+      5048502,
+      "added",
+      15.6
+     ],
+     [
+      "RTW",
+      4.2,
+      555555,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "RLAY",
+    "issuer": "Relay Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      51.0,
+      2826783,
+      "unchanged",
+      null
+     ],
+     [
+      "Perceptive",
+      229.8,
+      12730336,
+      "cut",
+      -9.8
+     ],
+     [
+      "EcoR1",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Commodore",
+      216.6,
+      12000000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "RLMD",
+    "issuer": "RELMADA THERAPEUTICS INC",
+    "rows": [
+     [
+      "Commodore",
+      8.9,
+      2350000,
+      "added",
+      64.9
+     ]
+    ]
+   },
+   {
+    "ticker": "ROIV",
+    "issuer": "Roivant Sciences Ltd.",
+    "rows": [
+     [
+      "Baker Bros.",
+      133.9,
+      3660352,
+      "cut",
+      -22.4
+     ],
+     [
+      "Perceptive",
+      238.1,
+      6510961,
+      "cut",
+      -19.5
+     ]
+    ]
+   },
+   {
+    "ticker": "RVMD",
+    "issuer": "Revolution Medicines, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      2183.4,
+      10637318,
+      "cut",
+      -7.0
+     ],
+     [
+      "Perceptive",
+      88.9,
+      433100,
+      "cut",
+      -17.9
+     ],
+     [
+      "Deerfield",
+      436.0,
+      2124000,
+      "cut",
+      -11.2
+     ],
+     [
+      "BVF",
+      505.1,
+      2460560,
+      "cut",
+      -17.0
+     ],
+     [
+      "Avoro",
+      440.3,
+      2145000,
+      "cut",
+      -6.6
+     ]
+    ]
+   },
+   {
+    "ticker": "RXST",
+    "issuer": "RXSIGHT INC",
+    "rows": [
+     [
+      "Deep Track",
+      6.0,
+      1230566,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "RYTM",
+    "issuer": "Rhythm Pharmaceuticals, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      533.6,
+      5604483,
+      "unchanged",
+      null
+     ],
+     [
+      "RA Capital",
+      634.8,
+      6666837,
+      "unchanged",
+      null
+     ],
+     [
+      "Perceptive",
+      241.1,
+      2532556,
+      "cut",
+      -2.1
+     ],
+     [
+      "OrbiMed",
+      38.8,
+      408000,
+      "added",
+      26.4
+     ]
+    ]
+   },
+   {
+    "ticker": "SABS",
+    "issuer": "SAB BIOTHERAPEUTICS INC",
+    "rows": [
+     [
+      "Commodore",
+      9.1,
+      2870000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "SANA",
+    "issuer": "SANA BIOTECHNOLOGY INC",
+    "rows": [
+     [
+      "RA Capital",
+      54.7,
+      18750000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "SCTX",
+    "issuer": "Scribe Therapeutics Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      12.7,
+      688691,
+      "new",
+      null
+     ],
+     [
+      "RA Capital",
+      33.2,
+      1802178,
+      "new",
+      null
+     ],
+     [
+      "Perceptive",
+      16.9,
+      920341,
+      "new",
+      null
+     ],
+     [
+      "OrbiMed",
+      24.8,
+      1348825,
+      "new",
+      null
+     ],
+     [
+      "Avoro",
+      47.8,
+      2598973,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "SEPN",
+    "issuer": "SEPTERNA INC",
+    "rows": [
+     [
+      "RA Capital",
+      215.3,
+      5502858,
+      "cut",
+      -21.3
+     ],
+     [
+      "Perceptive",
+      22.2,
+      567479,
+      "new",
+      null
+     ],
+     [
+      "Avoro",
+      50.9,
+      1300000,
+      "cut",
+      -2.8
+     ]
+    ]
+   },
+   {
+    "ticker": "SGMT",
+    "issuer": "Sagimet Biosciences Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RA Capital",
+      17.8,
+      1800000,
+      "new",
+      null
+     ],
+     [
+      "Perceptive",
+      0.7,
+      67674,
+      "new",
+      null
+     ],
+     [
+      "BVF",
+      34.6,
+      3500000,
+      "added",
+      40.0
+     ],
+     [
+      "Commodore",
+      27.2,
+      2757742,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "SGP",
+    "issuer": "SPYGLASS PHARMA INC",
+    "rows": [
+     [
+      "RA Capital",
+      208.5,
+      8021117,
+      "unchanged",
+      null
+     ],
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "SION",
+    "issuer": "Sionna Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "SLDB",
+    "issuer": "SOLID BIOSCIENCES INC",
+    "rows": [
+     [
+      "RA Capital",
+      87.0,
+      12036126,
+      "unchanged",
+      null
+     ],
+     [
+      "Perceptive",
+      86.1,
+      11906646,
+      "unchanged",
+      null
+     ],
+     [
+      "Redmile",
+      14.1,
+      1944342,
+      "cut",
+      -0.2
+     ]
+    ]
+   },
+   {
+    "ticker": "SLN",
+    "issuer": "SILENCE THERAPEUTICS PLC",
+    "rows": [
+     [
+      "Redmile",
+      26.9,
+      2460894,
+      "added",
+      13.7
+     ],
+     [
+      "RTW",
+      7.7,
+      700000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "SMMT",
+    "issuer": "Summit Therapeutics Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      554.4,
+      32786348,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "SNDX",
+    "issuer": "SYNDAX PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deerfield",
+      71.1,
+      3779900,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "SPRY",
+    "issuer": "ARS PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "RA Capital",
+      46.8,
+      10860977,
+      "unchanged",
+      null
+     ],
+     [
+      "OrbiMed",
+      35.7,
+      8288510,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "SRRK",
+    "issuer": "SCHOLAR ROCK HLDG CORP",
+    "rows": [
+     [
+      "Redmile",
+      146.6,
+      3033962,
+      "cut",
+      -29.6
+     ]
+    ]
+   },
+   {
+    "ticker": "SRZN",
+    "issuer": "SURROZEN INC",
+    "rows": [
+     [
+      "Commodore",
+      28.5,
+      885000,
+      "new",
+      null
+     ],
+     [
+      "RTW",
+      12.7,
+      393560,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "SRZNW",
+    "issuer": "SURROZEN INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "EcoR1",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "STOK",
+    "issuer": "Stoke Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      34.2,
+      1313999,
+      "cut",
+      -60.6
+     ],
+     [
+      "RA Capital",
+      1.9,
+      73607,
+      "new",
+      null
+     ],
+     [
+      "BVF",
+      93.8,
+      3608968,
+      "added",
+      41.7
+     ],
+     [
+      "EcoR1",
+      21.7,
+      835000,
+      "added",
+      13.6
+     ],
+     [
+      "Redmile",
+      100.6,
+      3869028,
+      "cut",
+      -1.9
+     ],
+     [
+      "RTW",
+      146.2,
+      5623525,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "STRO",
+    "issuer": "SUTRO BIOPHARMA INC",
+    "rows": [
+     [
+      "RA Capital",
+      3.4,
+      210934,
+      "new",
+      null
+     ],
+     [
+      "BVF",
+      20.2,
+      1251788,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "STTK",
+    "issuer": "SHATTUCK LABS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      43.0,
+      6306127,
+      "unchanged",
+      null
+     ],
+     [
+      "Redmile",
+      34.7,
+      5086990,
+      "cut",
+      -26.2
+     ]
+    ]
+   },
+   {
+    "ticker": "SUPN",
+    "issuer": "INDIVIOR PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "SVA",
+    "issuer": "SINOVAC BIOTECH LTD",
+    "rows": [
+     [
+      "OrbiMed",
+      195.5,
+      2718735,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "SVRA",
+    "issuer": "SAVARA INC",
+    "rows": [
+     [
+      "Deerfield",
+      70.0,
+      13569000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "SYK",
+    "issuer": "STRYKER CORPORATION",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "SYRE",
+    "issuer": "SPYRE THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      292.1,
+      3280943,
+      "cut",
+      -24.0
+     ],
+     [
+      "Commodore",
+      62.3,
+      700000,
+      "cut",
+      -17.3
+     ],
+     [
+      "RTW",
+      328.7,
+      3691791,
+      "cut",
+      -13.2
+     ]
+    ]
+   },
+   {
+    "ticker": "TARA",
+    "issuer": "PROTARA THERAPEUTICS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "TARS",
+    "issuer": "TARSUS PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "Deep Track",
+      299.2,
+      3806768,
+      "added",
+      3.8
+     ],
+     [
+      "RTW",
+      273.9,
+      3484066,
+      "added",
+      3.8
+     ]
+    ]
+   },
+   {
+    "ticker": "TCGX",
+    "issuer": "TCGX ACQUISITION CORP-A",
+    "rows": [
+     [
+      "RA Capital",
+      6.3,
+      500000,
+      "new",
+      null
+     ],
+     [
+      "BVF",
+      6.3,
+      500000,
+      "new",
+      null
+     ],
+     [
+      "EcoR1",
+      3.1,
+      250000,
+      "new",
+      null
+     ],
+     [
+      "Deep Track",
+      3.8,
+      300000,
+      "new",
+      null
+     ],
+     [
+      "Commodore",
+      3.8,
+      300000,
+      "new",
+      null
+     ],
+     [
+      "Redmile",
+      3.8,
+      299860,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "TENX",
+    "issuer": "TENAX THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "TMO",
+    "issuer": "THERMO FISHER SCIENTIFIC INC",
+    "rows": [
+     [
+      "OrbiMed",
+      81.3,
+      120400,
+      "added",
+      32.7
+     ]
+    ]
+   },
+   {
+    "ticker": "TNDM",
+    "issuer": "TANDEM DIABETES CARE INC",
+    "rows": [
+     [
+      "Deerfield",
+      22.7,
+      1390909,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "TNGX",
+    "issuer": "TANGO THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      67.2,
+      2693000,
+      "cut",
+      -20.3
+     ],
+     [
+      "OrbiMed",
+      69.3,
+      2777621,
+      "new",
+      null
+     ],
+     [
+      "Deerfield",
+      129.2,
+      5180000,
+      "added",
+      23.6
+     ],
+     [
+      "Deep Track",
+      112.3,
+      4500000,
+      "added",
+      7.1
+     ],
+     [
+      "Commodore",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RTW",
+      350.5,
+      14048477,
+      "added",
+      1.1
+     ]
+    ]
+   },
+   {
+    "ticker": "TRAX",
+    "issuer": "First Tracks Biotherapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      16.8,
+      472932,
+      "new",
+      null
+     ],
+     [
+      "EcoR1",
+      112.5,
+      3174519,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "TRDA",
+    "issuer": "Entrada Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      32.2,
+      5072730,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "TSHA",
+    "issuer": "TAYSHA GENE THERAPIES INC",
+    "rows": [
+     [
+      "RA Capital",
+      148.2,
+      30435190,
+      "added",
+      29.2
+     ],
+     [
+      "Avoro",
+      116.3,
+      23888888,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "TVTX",
+    "issuer": "TRAVERE THERAPEUTICS INC",
+    "rows": [
+     [
+      "Perceptive",
+      208.6,
+      3542913,
+      "cut",
+      -5.6
+     ],
+     [
+      "OrbiMed",
+      70.7,
+      1200425,
+      "added",
+      374.5
+     ]
+    ]
+   },
+   {
+    "ticker": "TWST",
+    "issuer": "TWIST BIOSCIENCE CORP",
+    "rows": [
+     [
+      "Perceptive",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "TYRA",
+    "issuer": "TYRA BIOSCIENCES INC",
+    "rows": [
+     [
+      "RA Capital",
+      266.8,
+      12198625,
+      "unchanged",
+      null
+     ],
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "BVF",
+      92.2,
+      4215886,
+      "added",
+      185.6
+     ],
+     [
+      "Commodore",
+      37.7,
+      1725000,
+      "cut",
+      -8.0
+     ]
+    ]
+   },
+   {
+    "ticker": "UNCY",
+    "issuer": "UNICYCIVE THERAPEUTICS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      1.8,
+      387000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "UNH",
+    "issuer": "UNITEDHEALTH GROUP INC",
+    "rows": [
+     [
+      "OrbiMed",
+      80.4,
+      219000,
+      "added",
+      35.9
+     ]
+    ]
+   },
+   {
+    "ticker": "URGN",
+    "issuer": "UROGEN PHARMA LTD",
+    "rows": [
+     [
+      "OrbiMed",
+      40.2,
+      988487,
+      "added",
+      46.2
+     ],
+     [
+      "RTW",
+      184.6,
+      4543895,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "UTHR",
+    "issuer": "UNITED THERAPEUTICS CORP DEL",
+    "rows": [
+     [
+      "Deerfield",
+      292.9,
+      540598,
+      "added",
+      18.3
+     ],
+     [
+      "Avoro",
+      1493.2,
+      2755555,
+      "cut",
+      -0.8
+     ],
+     [
+      "Deep Track",
+      162.6,
+      300040,
+      "added",
+      142.7
+     ]
+    ]
+   },
+   {
+    "ticker": "VCYT",
+    "issuer": "VERACYTE INC",
+    "rows": [
+     [
+      "Deerfield",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "VERA",
+    "issuer": "VERA THERAPEUTICS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deerfield",
+      140.1,
+      4338778,
+      "added",
+      10.8
+     ],
+     [
+      "Avoro",
+      182.0,
+      5635000,
+      "cut",
+      -1.6
+     ],
+     [
+      "Deep Track",
+      226.0,
+      7000000,
+      "added",
+      75.0
+     ]
+    ]
+   },
+   {
+    "ticker": "VOGX",
+    "issuer": "VOGENX INC",
+    "rows": [
+     [
+      "OrbiMed",
+      22.1,
+      968621,
+      "new",
+      null
+     ],
+     [
+      "Deerfield",
+      14.5,
+      635707,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "VOR",
+    "issuer": "VOR BIOPHARMA INC",
+    "rows": [
+     [
+      "RA Capital",
+      85.9,
+      4503882,
+      "added",
+      87.5
+     ]
+    ]
+   },
+   {
+    "ticker": "VRDN",
+    "issuer": "Viridian Therapeutics, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Avoro",
+      51.5,
+      2500000,
+      "unchanged",
+      null
+     ],
+     [
+      "RTW",
+      101.1,
+      4910126,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "VRTX",
+    "issuer": "VERTEX PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      13.7,
+      26200,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "VSTM",
+    "issuer": "Verastem, Inc.",
+    "rows": [
+     [
+      "Baker Bros.",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deep Track",
+      46.2,
+      5740850,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "VTGN",
+    "issuer": "VISTAGEN THERAPEUTICS INC",
+    "rows": [
+     [
+      "Commodore",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "VTRS",
+    "issuer": "VIATRIS INC",
+    "rows": [
+     [
+      "Deerfield",
+      193.8,
+      10938000,
+      "cut",
+      -45.9
+     ]
+    ]
+   },
+   {
+    "ticker": "WAT",
+    "issuer": "WATERS CORP",
+    "rows": [
+     [
+      "Perceptive",
+      59.3,
+      135000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "WAY",
+    "issuer": "WAYSTAR HOLDING CORP",
+    "rows": [
+     [
+      "RA Capital",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "WGS",
+    "issuer": "GENEDX HOLDINGS CORP",
+    "rows": [
+     [
+      "Deep Track",
+      86.8,
+      1200000,
+      "added",
+      71.4
+     ]
+    ]
+   },
+   {
+    "ticker": "WHWK",
+    "issuer": "WHITEHAWK THERAPEUTICS INC",
+    "rows": [
+     [
+      "Avoro",
+      10.7,
+      2849402,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "WVE",
+    "issuer": "Wave Life Sciences Ltd.",
+    "rows": [
+     [
+      "Baker Bros.",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "RA Capital",
+      99.8,
+      26975505,
+      "unchanged",
+      null
+     ],
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "XENE",
+    "issuer": "XENON PHARMACEUTICALS INC",
+    "rows": [
+     [
+      "OrbiMed",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ],
+     [
+      "Deerfield",
+      60.1,
+      1615696,
+      "unchanged",
+      null
+     ],
+     [
+      "Avoro",
+      204.5,
+      5500000,
+      "cut",
+      -4.8
+     ],
+     [
+      "Deep Track",
+      18.6,
+      500000,
+      "new",
+      null
+     ],
+     [
+      "Redmile",
+      7.1,
+      191036,
+      "cut",
+      -16.7
+     ]
+    ]
+   },
+   {
+    "ticker": "XGN",
+    "issuer": "EXAGEN INC",
+    "rows": [
+     [
+      "RTW",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "XNCR",
+    "issuer": "XENCOR INC",
+    "rows": [
+     [
+      "RA Capital",
+      131.6,
+      5274274,
+      "unchanged",
+      null
+     ],
+     [
+      "BVF",
+      155.4,
+      6227034,
+      "cut",
+      -12.7
+     ],
+     [
+      "EcoR1",
+      12.5,
+      500000,
+      "new",
+      null
+     ],
+     [
+      "RTW",
+      170.3,
+      6827461,
+      "added",
+      0.7
+     ]
+    ]
+   },
+   {
+    "ticker": "XOMA",
+    "issuer": "XOMA ROYALTY CORPORATION",
+    "rows": [
+     [
+      "BVF",
+      0.0,
+      0,
+      "sold out",
+      -100.0
+     ]
+    ]
+   },
+   {
+    "ticker": "YARW",
+    "issuer": "YARROW BIOSCIENCE INC",
+    "rows": [
+     [
+      "Perceptive",
+      18.3,
+      813098,
+      "new",
+      null
+     ],
+     [
+      "OrbiMed",
+      6.0,
+      266306,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ZBIO",
+    "issuer": "ZENAS BIOPHARMA INC",
+    "rows": [
+     [
+      "EcoR1",
+      21.3,
+      789500,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ZLAB",
+    "issuer": "ZAI LAB LTD-ADR",
+    "rows": [
+     [
+      "RA Capital",
+      74.2,
+      2815543,
+      "cut",
+      -51.0
+     ],
+     [
+      "RTW",
+      272.6,
+      10350973,
+      "added",
+      57.5
+     ]
+    ]
+   },
+   {
+    "ticker": "ZTS",
+    "issuer": "ZOETIS INC",
+    "rows": [
+     [
+      "Deerfield",
+      44.1,
+      632000,
+      "new",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ZURA",
+    "issuer": "ZURA BIO LTD",
+    "rows": [
+     [
+      "EcoR1",
+      2.8,
+      679715,
+      "cut",
+      -42.4
+     ],
+     [
+      "Commodore",
+      13.5,
+      3250000,
+      "unchanged",
+      null
+     ]
+    ]
+   },
+   {
+    "ticker": "ZYME",
+    "issuer": "ZYMEWORKS INC",
+    "rows": [
+     [
+      "Perceptive",
+      93.9,
+      3545501,
+      "cut",
+      -15.2
+     ],
+     [
+      "BVF",
+      91.8,
+      3464142,
+      "cut",
+      -5.1
+     ],
+     [
+      "EcoR1",
+      608.5,
+      22970388,
+      "unchanged",
+      null
+     ],
+     [
+      "Redmile",
+      13.0,
+      491654,
+      "unchanged",
+      null
+     ]
+    ]
+   }
+  ],
+  "notRead": [
+   "Boxer Capital: no filing found under its SEC number since July 2026.",
+   "Tang Capital, TCG Crossover and Fairmount Funds were not read."
+  ],
+  "limits": [
+   "For each fund: its 40 largest positions, plus every position that was new or sold out in the quarter. Smaller positions that were only added to or cut are missing.",
+   "A 13F filing lists US-listed shares held on 30 September 2026 and was filed on 16 November. It shows no short positions, and the funds may have traded since. Options, notes and warrants are left out.",
+   "Values and the 30 June share counts come from an index of the filings. The five largest share counts of each fund at 30 September were checked against the SEC's own tables, and all matched.",
+   "\"New\" includes companies that listed during the quarter, and \"sold out\" includes companies that were acquired."
+  ]
+ }
+}

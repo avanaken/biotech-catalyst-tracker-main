@@ -136,14 +136,14 @@ window.BT.opportunities = {
    "modality": "CD47 fusion protein",
    "stage": "Phase 1b/2a",
    "assetId": null,
-   "quickDrug": null,
+   "quickDrug": "HCB101",
    "idea": "Virtual patient simulations could help choose between regimens before a large gastric cancer trial.",
    "evidence": "HanchorBio reported responses in 10 of 16 evaluable patients in two cohorts receiving combination therapy. The uncontrolled study cannot isolate HCB101’s contribution or validate an AI prediction.",
    "risk": "A failure to predict tolerability or response in new patients would undermine the model’s usefulness.",
    "next": "Look for prespecified predictions and a comparison with outcomes in the planned randomized Phase 2 study. No validation date was disclosed.",
    "window": "Unscheduled",
    "until": null,
-   "impact": "Credit savings in trial time or cost only after the sponsor demonstrates them and regulators accept the trial design.",
+   "impact": "Credit savings in trial time or cost only after the sponsor demonstrates them and regulators accept the trial design. The quick model assumes a partner that has not signed pays for the Phase 3 study and pays HanchorBio a 20% royalty. A signed global license or a randomized result would change the line most.",
    "dose": "The InSilicoTrials collaboration is evaluating feasibility. The announcement provides no evidence that AI selected a superior regimen.",
    "ai": 1,
    "scores": {
@@ -151,9 +151,10 @@ window.BT.opportunities = {
     "advantage": 2,
     "novelty": 3,
     "market": 4,
-    "runway": null
+    "runway": 2
    },
-   "funding": "HanchorBio owns the registry sponsor FBD Biologics. A current cash runway could not be verified.",
+   "scope": "The model line covers HCB101 in second-line gastric cancer outside the Henlius territories. HanchorBio’s other uses of HCB101, its Henlius royalties and its other programs are not valued.",
+   "funding": "HanchorBio owns the registry sponsor FBD Biologics. A broker’s data page shows about NT$1.44B (US$44M) of cash at September 30 against NT$373M of operating cash use in the third quarter, about four quarters at that pace. The company’s own quarterly report could not be opened. Press reports of NT$2.58B in bank credit lines and a planned US listing in 2027 are not confirmed.",
    "sources": [
     {
      "label": "HanchorBio · October 19 clinical update",
@@ -175,10 +176,120 @@ window.BT.opportunities = {
    "registry": [
     "NCT06771622"
    ],
-   "quick": null
+   "quick": {
+    "company": {
+     "ticker": "7827",
+     "profile": "clinical_stage",
+     "market": {
+      "price": 2.6,
+      "marketCapUSDm": 366.4,
+      "sharesBasicM": 140.98,
+      "sharesDilutedM": 140.98,
+      "cashUSDm": 43.5,
+      "debtUSDm": 6.5,
+      "priceDate": "2026-12-14"
+     },
+     "valuation": {
+      "otherAssetsUSDm": 0
+     },
+     "assets": [
+      {
+       "cut": 1,
+       "id": "hcb101-1",
+       "drug": "HCB101",
+       "indication": "Second-line gastric or gastroesophageal junction cancer, with ramucirumab and paclitaxel",
+       "stage": "Phase 2",
+       "modality": "biologic",
+       "peakSalesBasis": "Sales outside the Henlius territories. Patients are counted from deaths, since most patients with advanced disease die of it: about 45% reach a second line and about 80% of those suit ramucirumab and paclitaxel. United States: about 14,000 deaths including junction cancers gives about 5,000 patients; a 15% share at US$80,000 a course is about US$60M. Japan: 43,807 deaths gives about 15,800 patients; 12% at US$35,000 is about US$66M. Europe: about 58,000 deaths gives about 21,000; 12% at US$35,000 is about US$87M. Korea about US$8M. Total about US$220M, less about 10% for patients who take newer second-line drugs, is about US$200M. The European and Korean counts are rough. For scale, ramucirumab itself sells roughly US$1.05B a year across four cancers and all regions (one quarter's sales times four, from a press summary).",
+       "peakSalesUSDm": 200,
+       "currentAnnualSalesUSDm": 0,
+       "launchYear": 2034,
+       "yearsToPeak": 6,
+       "loeYear": 2045,
+       "remainingDevCostUSDm": 60,
+       "milestonesUSDm": 25,
+       "econ": {
+        "type": "royalty",
+        "netMarginPct": 20
+       },
+       "pos": {
+        "approvalPct": 5,
+        "nextCatalystPct": null
+       }
+      }
+     ]
+    },
+    "id": "hcb101-1",
+    "flags": [
+     "basic shares used (no diluted count found)"
+    ],
+    "from": "review",
+    "review": {
+     "date": "2026-12-14",
+     "summary": "HCB101 blocks CD47, a target on which larger companies' drugs have failed in late trials. HanchorBio has an uncontrolled response rate in 16 patients and plans a randomized trial for 2027. Valued as a royalty from a partner it has not yet found, this use is worth slightly less than nothing to HanchorBio today: 5% odds of a US$200M drug do not cover the US$60M trial it must first pay for. The line covers second-line gastric cancer outside the Henlius territories and nothing else the company owns.",
+     "range": "Peak sales US$80M to US$450M. Odds 3% to 8%: about 10% if the randomized trial shows patients living longer before their cancer grows, 2% to 3% if it repeats the result of the nearest rival. At US$450M and 10% the line is about level. The engine counts only part of an early drug's trial cost, in step with its odds, as it does for every early line in the tracker; with the whole US$60M counted the line is about minus US$37M.",
+     "how": "Researched by one model from primary sources, checked input by input by a second, and settled by a third on 14 Dec 2026. The second check changed the line from a drug HanchorBio sells itself to a royalty from a partner and cut peak sales from US$320M to US$200M.",
+     "notConfirmed": "Cash of NT$1,438M, borrowings of NT$216M and third-quarter operating cash use of NT$373M come from a broker's data page with units inferred, not from the company's quarterly filing, which could not be opened. Press reports of NT$2.58B of bank credit lines, a planned US listing in 2027 and a hoped-for signing payment of at least US$500M are unconfirmed. Henlius's royalty rates and the split of its milestones. That HanchorBio fully owns the registry sponsor FBD Biologics is from press reports. Korean and European patient counts. The patent claims were not read. The share count is basic.",
+     "price": "HanchorBio closed at NT$85.90 on 14 Dec 2026 in Taiwan, which is US$2.60 at NT$33.05 to the dollar that day. Its 140.98M shares give a market value of about US$366M. Only this use of this drug is valued, so the page gives no rNPV per share for the company.",
+     "basis": {
+      "peak": "Sales outside the Henlius territories. Patients are counted from deaths, since most patients with advanced disease die of it: about 45% reach a second line and about 80% of those suit ramucirumab and paclitaxel. United States: about 14,000 deaths including junction cancers gives about 5,000 patients; a 15% share at US$80,000 a course is about US$60M. Japan: 43,807 deaths gives about 15,800 patients; 12% at US$35,000 is about US$66M. Europe: about 58,000 deaths gives about 21,000; 12% at US$35,000 is about US$87M. Korea about US$8M. Total about US$220M, less about 10% for patients who take newer second-line drugs, is about US$200M. The European and Korean counts are rough. For scale, ramucirumab itself sells roughly US$1.05B a year across four cancers and all regions (one quarter's sales times four, from a press summary).",
+      "odds": "Base rate: about 11% for a cancer drug in Phase 2 (BIO, 2011 to 2020, from secondary summaries). Halved for the record of drugs that block CD47. In the nearest trial, a rival added to trastuzumab, ramucirumab and paclitaxel in 127 patients with HER2-positive gastric cancer raised the response rate from 26.6% to 40.3% but not the time before the cancer grew (7.5 against 7.4 months) or survival (hazard ratio 1.07); those patients and that combination are close to HCB101's but not the same. All three Phase 3 trials of magrolimab, the first drug of this kind, were stopped for futility in blood cancers, with more deaths on the drug. HCB101's own result, 10 of 16 patients responding, is uncontrolled, has no survival or safety figures, and was higher in earlier, smaller counts.",
+      "launch": "A randomized Phase 2b of about 150 patients is due to start in early 2027. A Phase 3 must then show longer survival, because the regimen it is added to was approved on survival and this class has failed on it; that reads out in 2032 or 2033 at the earliest. Protection to 2045: the main patent family was filed in December 2022, and US biologic exclusivity from a 2034 approval runs to 2046.",
+      "keeps": "HanchorBio holds the rights outside Greater China, parts of Southeast Asia and the Middle East and North Africa, which it licensed to Henlius in 2025. With about US$44M of cash it cannot pay for a survival trial and says it wants a global license. The line therefore assumes a partner sells the drug and pays HanchorBio a royalty of 20%, the middle of a usual 15% to 25%. No partner has signed.",
+      "cost": "HanchorBio's own cost to the end of the Phase 2b and manufacturing work to about 2029, about US$60M (estimate; the company gives no figure). A partner is assumed to pay for the Phase 3.",
+      "milestones": "Henlius may pay up to US$192M in development and regulatory milestones across all cancers in its territories. The split is not disclosed and no Henlius trial of HCB101 was found on ClinicalTrials.gov, so US$25M, about 13%, is counted for this use. Nothing is counted for a future partner's signing payment."
+     },
+     "sources": [
+      {
+       "label": "HanchorBio release on its registration plan and FDA meeting",
+       "url": "https://www.hanchorbio.com/en/news/hanchorbio-advances-hcb101-toward-global-registrational-development-following-sab-review-and-fda-alignment/"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT06771622, the Phase 1b/2a trial",
+       "url": "https://clinicaltrials.gov/study/NCT06771622"
+      },
+      {
+       "label": "HanchorBio and Henlius license (copy of the release)",
+       "url": "https://www.outsourcedpharma.com/doc/hanchorbio-and-henlius-sign-major-licensing-deal-expand-immuno-oncology-reach-0001"
+      },
+      {
+       "label": "The nearest rival's randomized trial in gastric cancer (trade press)",
+       "url": "https://www.cancernetwork.com/view/evorpacept-plus-trp-improves-orr-in-pretreated-her2-gastric-cancer"
+      },
+      {
+       "label": "Gilead statement on stopping the magrolimab Phase 3 trials",
+       "url": "https://www.gilead.com/company/company-statements/2024/gilead-statement-on-discontinuation-of-phase-3-enhance-3-study-in-aml"
+      },
+      {
+       "label": "Stomach cancer deaths by country (WCRF, from GLOBOCAN 2022)",
+       "url": "https://www.wcrf.org/cancer-trends/stomach-cancer-statistics/"
+      },
+      {
+       "label": "Taiwanese press on cash, credit lines and the planned trial",
+       "url": "https://finance.technews.tw/2026/12/07/hcb101/"
+      },
+      {
+       "label": "Broker data page: balance sheet",
+       "url": "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zcp/zcpa/zcpa_7827.djhtm"
+      },
+      {
+       "label": "Broker data page: cash flow",
+       "url": "https://fubon-ebrokerdj.fbs.com.tw/z/zc/zc3/zc3_7827.djhtm"
+      },
+      {
+       "label": "Share price in Taiwan",
+       "url": "https://tw.stock.yahoo.com/quote/7827"
+      },
+      {
+       "label": "HanchorBio release on simulated patients for trial design",
+       "url": "https://www.hanchorbio.com/en/news/hanchorbio-partners-with-insilicotrials-to-advance-ai-driven-clinical-development-for-hcb101/"
+      }
+     ]
+    }
+   }
   },
   {
-   "reviewed": "2026-12-11",
+   "reviewed": "2026-12-21",
    "id": "gmab-epcoritamab",
    "ticker": "GMAB",
    "company": "Genmab",
@@ -193,16 +304,16 @@ window.BT.opportunities = {
    "area": "dosing",
    "modality": "CD20 × CD3 bispecific",
    "stage": "Approved",
-   "assetId": null,
+   "assetId": "epcoritamab-approved-lymphoma",
    "quickDrug": null,
    "idea": "Modeling how exposure relates to toxicity could help make bispecific treatment easier to deliver outside major hospitals.",
-   "evidence": "In the FDA label’s 86-patient optimization cohort, 49% experienced cytokine release syndrome. A published analysis found fewer grade 2 or worse events with the revised schedule, but supportive care changed too.",
-   "risk": "If unplanned admissions remain frequent, fewer severe reactions may do little to expand access.",
+   "evidence": "After at least two prior therapies, a weighted comparison of 126 EPCORE NHL-1 patients and 111 usual-care patients found complete response rates of 71.3% versus 47.7%. Overall response was similar at 89.6% versus 87.8%. Median follow-up was 15.8 versus 24 months.",
+   "risk": "Differences in patient selection could explain some of the response gap. The external comparison cannot establish whether the revised schedule reduces toxicity or hospital admissions.",
    "next": "Look for comparative data on hospital days, interruptions and lasting responses in routine care. No specific readout date was identified.",
    "window": "Unscheduled",
    "until": null,
    "impact": "For Genmab, estimate how many more patients could receive treatment locally and account for AbbVie’s share of the economics.",
-   "dose": "Researchers modeled exposure and clinical outcomes. The comparison was nonrandomized and gives no evidence of an AI-selected regimen.",
+   "dose": "In the FDA label’s 86-patient optimization cohort, 49% had cytokine release syndrome. An exposure analysis found fewer grade 2 or worse events with the revised schedule, but supportive care also changed. The study provides no evidence of AI-guided dosing.",
    "ai": 0,
    "scores": {
     "human": 3,
@@ -211,9 +322,17 @@ window.BT.opportunities = {
     "market": 4,
     "runway": 5
    },
-   "scope": "The evidence grade applies to the schedule comparison. Epcoritamab is an approved benchmark.",
+   "scope": "The model line covers every approved use of epcoritamab, in large B-cell and follicular lymphoma, at 100% approval, so the approval test does not apply. The evidence grade applies to the schedule comparison alone. Epcoritamab is an approved benchmark.",
    "funding": "Genmab generated $574M of operating cash in nine months and had $1.86B cash against roughly $5B in borrowings at September 30.",
    "sources": [
+    {
+     "label": "Phillips et al. · PMID 43199294 · Nov 24, 2026",
+     "url": "https://doi.org/10.1016/j.clml.2026.11.009"
+    },
+    {
+     "label": "EPCORE NHL-1 · NCT03625037 · Dec 14, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT03625037"
+    },
     {
      "label": "Clinical Pharmacokinetics · exposure and response",
      "url": "https://link.springer.com/article/10.1007/s40262-026-01661-1"
@@ -227,7 +346,9 @@ window.BT.opportunities = {
      "url": "https://ir.genmab.com/static-files/a64fac77-bbd8-4e5c-b9d7-c449841b5c3e"
     }
    ],
-   "registry": [],
+   "registry": [
+    "NCT03625037"
+   ],
    "quick": null
   },
   {
@@ -276,7 +397,7 @@ window.BT.opportunities = {
    "quick": null
   },
   {
-   "reviewed": "2026-12-11",
+   "reviewed": "2026-12-21",
    "id": "prqr-ax-0811",
    "ticker": "PRQR",
    "drug": "AX-0811",
@@ -289,7 +410,7 @@ window.BT.opportunities = {
    "idea": "A reversible RNA edit could reduce bile acid exposure in the liver without permanently changing DNA.",
    "evidence": "The predecessor AX-0810 changed bile acid biomarkers in a study of 33 healthy adults. AX-0811’s improved potency has only been reported in preclinical studies, and benefit in infants remains unknown.",
    "risk": "A short-lived biomarker effect, poor tolerability or no improvement in liver outcomes would weaken the case.",
-   "next": "ProQR expects the first AX-0811 biomarker results in early January 2027. Check magnitude and persistence before looking for benefit in patients.",
+   "next": "ProQR reported full enrollment of the first two healthy volunteer cohorts. It expects initial AX-0811 biomarker results in early January 2027. Check persistence and tolerability before extrapolating to infants.",
    "window": "Early Jan 2027",
    "until": "2027-01-15",
    "impact": "Evidence that a less frequent treatment works in patients would support greater uptake in a small pediatric population.",
@@ -306,6 +427,14 @@ window.BT.opportunities = {
    "funding": "ProQR reported €103M of cash at September 30 and expects funding into mid-2028.",
    "sources": [
     {
+     "label": "ProQR · clinical update · Dec 10, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926136111/tm2631525d2_ex99-1.htm"
+    },
+    {
+     "label": "EU trial registry · 2026-526764-21-00 · Aug 28, 2026",
+     "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2026-526764-21-00"
+    },
+    {
      "label": "ProQR · December 9 clinical update",
      "url": "https://www.sec.gov/Archives/edgar/data/1612940/000110465926135984/tm2631525d1_ex99-1.htm"
     },
@@ -320,34 +449,42 @@ window.BT.opportunities = {
    "quick": null
   },
   {
-   "reviewed": "2026-12-11",
+   "reviewed": "2026-12-21",
    "id": "caba-rese-cel-myositis",
    "ticker": "CABA",
    "drug": "rese-cel",
    "disease": "Myositis",
    "area": "immune",
    "modality": "Autologous CD19 CAR-T",
-   "stage": "Registrational",
+   "stage": "Registrational · infusions paused",
    "assetId": "rese-cel-myositis",
    "quickDrug": null,
    "idea": "A single course of a patient’s own engineered cells could control severe muscle inflammation after immunomodulators stop.",
-   "evidence": "All six patients with dermatomyositis in an uncontrolled study maintained moderate or major improvement off immunomodulators through a year. Most also stopped steroids. Across four diseases, 3 of 71 patients developed neurotoxicity.",
-   "risk": "The case weakens if the larger cohort misses the week 16 response goal or patients need immunomodulators again within a year.",
-   "next": "Cabaletta expects results in H2 2027 from 17 adults with dermatomyositis or antisynthetase syndrome. Check both groups separately.",
-   "window": "H2 2027",
-   "until": "2027-12-31",
-   "impact": "Outpatient treatment could widen access, though patient-specific manufacturing still limits how many people each center can treat.",
-   "dose": "The one-year results followed preconditioning and a single infusion. A separate program is testing whether preconditioning can be omitted.",
+   "evidence": "Six patients with dermatomyositis maintained moderate or major improvement off immunomodulators through one year in an uncontrolled study. In December, Cabaletta reported fatal neurotoxicity (ICANS) after rese-cel in a participant with antisynthetase syndrome. The cause remains under investigation.",
+   "risk": "The earlier responses in dermatomyositis cannot resolve the safety risk in another myositis subtype. Further severe events could prevent development from resuming.",
+   "next": "On Dec 14 Cabaletta voluntarily paused infusions across RESET and withdrew its rese-cel guidance. Watch for safety findings and a decision on restarting before relying on a pivotal timeline.",
+   "window": "Restart undated",
+   "until": null,
+   "impact": "A lengthy pause would increase financing risk. More intensive monitoring could limit outpatient use even if development resumes.",
+   "dose": "The one-year results followed conditioning and one infusion. The earlier safety analysis across four diseases predates the fatal event.",
    "ai": 0,
    "scores": {
     "human": 3,
-    "advantage": 4,
+    "advantage": 2,
     "novelty": 4,
-    "market": 3,
+    "market": 2,
     "runway": 3
    },
-   "funding": "Cabaletta expects $299.4M in September cash to last into Q1 2028, around its planned filing.",
+   "funding": "Before the pause, Cabaletta expected $299.4M in September cash to last into Q1 2028. Reassess once it updates its clinical plans.",
    "sources": [
+    {
+     "label": "Cabaletta · RESET pause and withdrawn guidance · Dec 14, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526495254/d179503d8k.htm"
+    },
+    {
+     "label": "RESET-Myositis · NCT06154252 · Nov 13, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT06154252"
+    },
     {
      "label": "ACR results · Nov 8, 2026",
      "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000050/caba-ex99_1.htm"
@@ -357,41 +494,55 @@ window.BT.opportunities = {
      "url": "https://www.sec.gov/Archives/edgar/data/1759138/000175913826000046/caba-ex99_1.htm"
     }
    ],
-   "registry": [],
+   "registry": [
+    "NCT06154252"
+   ],
    "company": "Cabaletta Bio, Inc.",
    "exchange": "Nasdaq",
    "quick": null
   },
   {
-   "reviewed": "2026-12-11",
+   "reviewed": "2026-12-21",
    "id": "acet-prula-cel-lupus",
    "ticker": "ACET",
    "drug": "prula-cel",
    "disease": "Lupus nephritis",
    "area": "immune",
    "modality": "Donor CD20 CAR-T",
-   "stage": "Phase 1",
+   "stage": "Phase 1 · partner sought",
    "assetId": "prula-cel-lupus-nephritis",
    "quickDrug": null,
-   "scope": "The quick model covers lupus nephritis here. Overall remission also includes patients without kidney involvement.",
+   "scope": "The model covers lupus nephritis. Overall remission also includes patients without kidney involvement. A partnership would require revisiting costs and retained rights.",
    "idea": "Donor cells could offer patients with severe lupus a chance of lasting kidney recovery without waiting for personalized manufacturing.",
    "evidence": "Only 13 of 22 evaluable lupus patients had reached one year. At that point 54% met lupus remission criteria, and 50% of the evaluable kidney subgroup had a complete renal response. Grade 3 or worse infections affected 2 of 24 patients assessed for safety.",
-   "risk": "Watch for kidney relapses, renewed immunosuppression or serious infections as more patients reach one year.",
-   "next": "In Q1 2027 Adicet expects a regulatory update and one-year data on about 22 patients. Check how many with nephritis sustain complete renal responses.",
-   "window": "Q1 2027",
-   "until": "2027-03-31",
-   "impact": "An off-the-shelf outpatient option could reach more patients, but financing a pivotal trial may substantially dilute shareholders.",
+   "risk": "A partner could decline the program or seek most commercial rights. Relapses and serious infections remain concerns in this small uncontrolled study.",
+   "next": "On Dec 16 Adicet announced plans to suspend internal development and seek a partner. Check for follow-up on kidney responses separately from any agreement to resume development.",
+   "window": "Partnership timing unknown",
+   "until": null,
+   "impact": "A partner could finance further trials. The value to Adicet would depend on the rights it keeps and its share of future costs.",
    "dose": "The early study tested a single course. Longer follow-up will show whether patients need retreatment.",
    "ai": 0,
    "scores": {
     "human": 3,
     "advantage": 4,
     "novelty": 4,
-    "market": 4,
+    "market": 2,
     "runway": 1
    },
-   "funding": "Adicet disclosed substantial doubt about continuing as a going concern in its September 2026 quarterly filing.",
+   "funding": "The September 10-Q flagged going-concern risk. Management now projects runway into H2 2028 after a planned 43% workforce cut and a shift to separate in vivo programs.",
    "sources": [
+    {
+     "label": "Adicet · decision to suspend internal development · Dec 16, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
+    },
+    {
+     "label": "Adicet · restructuring and cash guidance · Dec 16, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+    },
+    {
+     "label": "Lupus trial · NCT06375993 · Mar 19, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT06375993"
+    },
     {
      "label": "Lupus study · Sep 28, 2026",
      "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000060/acet-ex99_1.htm"
@@ -405,7 +556,9 @@ window.BT.opportunities = {
      "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm"
     }
    ],
-   "registry": [],
+   "registry": [
+    "NCT06375993"
+   ],
    "company": "Adicet Bio, Inc.",
    "exchange": "Nasdaq",
    "quick": null
@@ -554,7 +707,7 @@ window.BT.opportunities = {
    "quick": null
   },
   {
-   "reviewed": "2026-12-11",
+   "reviewed": "2026-12-21",
    "id": "cgem-cln-978-lupus",
    "ticker": "CGEM",
    "drug": "CLN-978",
@@ -566,9 +719,9 @@ window.BT.opportunities = {
    "quickDrug": null,
    "scope": "The full model combines lupus, rheumatoid arthritis and Sjögren’s disease. Only the lupus evidence is assessed here.",
    "idea": "An injectable antibody could recruit the patient’s own T cells against B cells without individualized cell manufacturing.",
-   "evidence": "Of 18 lupus patients assessed for safety, 14 had at least four weeks of follow-up and 5 of those met formal remission criteria. One grade 3 cytokine release event halted enrollment in the highest cohort.",
+   "evidence": "Among 18 lupus patients, 14 had at least four weeks of follow-up and five of those met formal remission criteria. The combined lupus and arthritis report described a grade 3 cytokine release event and closure of the highest cohort to enrollment.",
    "risk": "Remission that fades after dosing stops, or toxicity requiring prolonged monitoring, would weaken the case for community use.",
-   "next": "Cullinan plans a December 2026 update across three diseases. Check the full lupus denominator because longer follow-up focuses on responders.",
+   "next": "Cullinan targeted December for a multidose update across three autoimmune diseases. Its Dec 14 ASH filing covered a separate leukemia program, CLN-049. Check CLN-978 remission across all lupus patients as follow-up matures.",
    "window": "Dec 2026",
    "until": "2026-12-31",
    "impact": "Short treatment courses with limited monitoring could broaden access beyond specialist cell therapy centers.",
@@ -584,6 +737,14 @@ window.BT.opportunities = {
    "funding": "Cullinan expects its $313.8M in September cash and investments to support operations into 2029.",
    "sources": [
     {
+     "label": "OUTRACE SLE · NCT06613360 · Oct 26, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT06613360"
+    },
+    {
+     "label": "Cullinan · separate CLN-049 update · Dec 14, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526495209/cgem-20261213.htm"
+    },
+    {
      "label": "OUTRACE data · Jun 2026",
      "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526260640/cgem-ex99_1.htm"
     },
@@ -592,7 +753,9 @@ window.BT.opportunities = {
      "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526454408/cgem-ex99_1.htm"
     }
    ],
-   "registry": [],
+   "registry": [
+    "NCT06613360"
+   ],
    "company": "Cullinan Therapeutics, Inc.",
    "exchange": "Nasdaq",
    "quick": null
@@ -688,7 +851,7 @@ window.BT.opportunities = {
    "quick": null
   },
   {
-   "reviewed": "2026-12-11",
+   "reviewed": "2026-12-21",
    "id": "beam-302-aatd",
    "ticker": "BEAM",
    "drug": "BEAM-302",
@@ -714,8 +877,16 @@ window.BT.opportunities = {
     "market": 4,
     "runway": 5
    },
-   "funding": "Beam reported about $1B at September 2026 and expects funding into mid-2029.",
+   "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 and two potential $100M draws tied to FDA filing acceptance and approval of risto-cel. On Dec 16 it elected to pay a $30M Editas license fee with 1,078,036 shares due by Dec 26, preserving cash but diluting shareholders.",
    "sources": [
+    {
+     "label": "Beam · Editas share issuance · Dec 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm"
+    },
+    {
+     "label": "BEAM-302 · NCT06389877 · Oct 5, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT06389877"
+    },
     {
      "label": "Beam · Q3 2026 filing, pp. 23–24",
      "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm"
@@ -725,7 +896,9 @@ window.BT.opportunities = {
      "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444454/beam-ex99_1.htm"
     }
    ],
-   "registry": [],
+   "registry": [
+    "NCT06389877"
+   ],
    "company": "Beam Therapeutics Inc.",
    "exchange": "Nasdaq",
    "quick": null
@@ -817,7 +990,7 @@ window.BT.opportunities = {
    "quick": null
   },
   {
-   "reviewed": "2026-12-14",
+   "reviewed": "2026-12-21",
    "id": "beam-risto-cel-scd",
    "ticker": "BEAM",
    "drug": "Risto-cel",
@@ -834,7 +1007,7 @@ window.BT.opportunities = {
    "idea": "Editing a patient’s stem cells to restore fetal hemoglobin could prevent severe pain crises. Requiring fewer stem cell collections could reduce the burden of transplantation.",
    "evidence": "In the single-arm BEACON study, investigators reported no severe crises after engraftment among 49 treated patients at the August cutoff. Median follow-up was 13.6 months, ranging from 0.3 to 25.5. In October, 31 had sufficient follow-up for the adjudicated 12-month endpoint. Beam said the endpoint was met. It did not disclose how many of those 31 met it.",
    "risk": "One patient died of respiratory failure that the investigator attributed to likely conditioning toxicity. Late crises or heavy transplant burdens would erode the case for switching from established options.",
-   "next": "Beam says it could file its US application as early as year-end 2026. Check for filing and FDA acceptance separately. Detailed pivotal results are planned for a 2027 meeting.",
+   "next": "Beam says it could submit its US application as early as year-end 2026. Submission and FDA acceptance remain unconfirmed. Detailed pivotal results are planned for a 2027 meeting.",
    "window": "As early as year-end 2026",
    "until": "2026-12-31",
    "impact": "Beam leads commercialization and owes technology royalties. The number of patients centers can treat and the cost per transplant matter as much as the timing of approval.",
@@ -847,8 +1020,12 @@ window.BT.opportunities = {
     "market": 4,
     "runway": 5
    },
-   "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 plus $200M of conditional borrowing. Timely FDA filing acceptance and approval each unlock a potential $100M draw.",
+   "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 and two potential $100M draws tied to FDA filing acceptance and approval of risto-cel. On Dec 16 it elected to pay a $30M Editas license fee with 1,078,036 shares due by Dec 26, preserving cash but diluting shareholders.",
    "sources": [
+    {
+     "label": "Beam · Editas share issuance · Dec 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm"
+    },
     {
      "label": "Beam · ASH update · Dec 12, 2026",
      "url": "https://rss.globenewswire.com/news-release/2026/12/12/3420309/0/en/beam-therapeutics-reports-updated-data-from-beacon-phase-1-2-trial-of-risto-cel-in-sickle-cell-disease-in-an-oral-presentation-and-press-program-at-american-society-of-hematology-a.html"
@@ -887,7 +1064,7 @@ window.BT.opportunities = {
    "quick": null
   },
   {
-   "reviewed": "2026-12-14",
+   "reviewed": "2026-12-21",
    "id": "nrix-bexobrutideg-rr-cll",
    "ticker": "NRIX",
    "drug": "Bexobrutideg",
@@ -903,7 +1080,7 @@ window.BT.opportunities = {
    "idea": "Removing the BTK protein could suppress signaling in leukemia that has become resistant to drugs that block the protein.",
    "evidence": "In the uncontrolled Phase 1 update, 55 of 66 evaluable patients responded after a prior covalent BTK inhibitor. Median follow-up for response was 16.3 months. Estimated 18-month progression-free survival was 54% among 68 assessed. Only 7 of 12 patients exposed to all three prior drug classes responded.",
    "risk": "Among 82 patients assessed for safety, 56% had grade 3 or worse events and 12% stopped for adverse events. Limited durability or a failure to outperform pirtobrutinib would weaken adoption.",
-   "next": "Nurix scheduled an ASH webcast for Dec 14 at 9:15 p.m. ET. Registry estimates for primary completion are January 2028 for CLL-201 and October 2029 for the randomized comparison with pirtobrutinib in CLL-306. Reporting dates remain open.",
+   "next": "On Dec 14 Nurix reported ongoing enrollment in CLL-201 and the first patient treated in CLL-306. Registry estimates for primary completion are January 2028 for CLL-201 and October 2029 for the randomized comparison with pirtobrutinib in CLL-306. Reporting dates remain open.",
    "window": "Jan 2028 · CLL-201 estimate",
    "until": "2028-01-31",
    "impact": "Nurix bears 40% of most global development costs and splits US profits and losses equally with Roche. Outside the US, Nurix earns low-to-high teens royalties. The commercial case depends on use earlier in relapse.",
@@ -918,6 +1095,10 @@ window.BT.opportunities = {
    },
    "funding": "Nurix held $1.1B at August 31 including the Roche upfront payment. Management expects funding into H2 2029. The Phase 3 study could extend beyond that window.",
    "sources": [
+    {
+     "label": "Nurix · ASH investor presentation · Dec 14, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000061/ashinvestordeckfinalrevi.htm"
+    },
     {
      "label": "Nurix · ASH update · Dec 13, 2026",
      "url": "https://rss.globenewswire.com/news-release/2026/12/13/3420364/0/en/nurix-therapeutics-presents-updated-phase-1-data-at-ash-2026-demonstrating-durable-responses-to-bexobrutideg-in-relapsed-or-refractory-cll-sll-and-encouraging-activity-in-treatment.html"
@@ -961,7 +1142,7 @@ window.BT.opportunities = {
    "quick": null
   },
   {
-   "reviewed": "2026-12-14",
+   "reviewed": "2026-12-21",
    "id": "lkft-gamgertamig-itp",
    "ticker": "LKFT",
    "company": "Lakefront Biotherapeutics",
@@ -980,15 +1161,15 @@ window.BT.opportunities = {
    "area": "multispecific",
    "modality": "BCMA × CD3 bispecific",
    "stage": "Phase 1b and Phase 1/2",
-   "assetId": "gamgertamig-itp",
-   "quickDrug": null,
+   "assetId": null,
+   "quickDrug": "Gamgertamig (ITP)",
    "idea": "A short treatment course targeting antibody-producing cells could keep platelets high enough to reduce the need for chronic therapy.",
    "evidence": "In the October cutoff presented at ASH, 29 patients with immune thrombocytopenia received treatment across two uncontrolled trials. Of 26 evaluable, 25 met the platelet response threshold and 21 still responded at last follow-up. Median follow-up was 170 days. Across both blood disorders, 5 of 44 patients had grade 3 or worse infections.",
    "risk": "Responses could fade as B cells return. Fewer bleeds and less rescue therapy remain unproven. Infection risk could outweigh convenience.",
    "next": "The US and Australian trial lists December 2026 for estimated primary completion. That date does not guarantee a data release. Lakefront expects registration studies in 2027. Check for sustained platelet responses without rescue therapy and fewer bleeds.",
    "window": "Dec 2026",
    "until": "2026-12-31",
-   "impact": "Gilead holds commercial rights outside Greater China and would pay Lakefront 20–23% royalties there. Lakefront bears half of Keymed’s 7–14% royalties and half the registration trial costs. The ITP model values retained royalties separately from the other indications.",
+   "impact": "Gilead holds commercial rights outside Greater China and would pay Lakefront 20–23% royalties there. Lakefront bears half of Keymed’s 7–14% royalties, the early trials, half the registration trial costs, half of up to $500M in milestones to Ouro’s former owners and a quarter of up to $610M to Keymed. On the quick model’s inputs this use needs about $1.9B of peak sales to break even for Lakefront. Responses that last a year in a controlled trial would change that most.",
    "dose": "The cohorts differed in follow-up. Only three patients had 52-week data in the highest cohort, too few to establish a lasting schedule advantage.",
    "ai": 0,
    "scores": {
@@ -998,8 +1179,13 @@ window.BT.opportunities = {
     "market": 3,
     "runway": 5
    },
+   "scope": "The model line covers gamgertamig in immune thrombocytopenia outside Greater China, from Lakefront’s side of the Gilead agreement. Warm autoimmune hemolytic anemia and other autoimmune diseases are separate lines in the same record. Every milestone Lakefront pays is charged to this line.",
    "funding": "At September 30, Lakefront had €2.18B in cash and investments. Nine-month operating cash burn of €97.2M included €88.2M of inflows. Even excluding those inflows, cash covers over eight quarters at that pace. Lakefront funds pre-registration development.",
    "sources": [
+    {
+     "label": "Lakefront · share repurchases · Dec 15, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1421876/000117184326008072/exh_991.htm"
+    },
     {
      "label": "Lakefront · ASH update · Dec 13, 2026",
      "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
@@ -1033,7 +1219,173 @@ window.BT.opportunities = {
     "NCT07083960",
     "NCT07175493"
    ],
-   "quick": null
+   "quick": {
+    "company": {
+     "ticker": "LKFT",
+     "profile": "clinical_stage",
+     "market": {
+      "price": 31.98,
+      "marketCapUSDm": 2043.8,
+      "sharesBasicM": 63.91,
+      "sharesDilutedM": 63.91,
+      "cashUSDm": 2452,
+      "debtUSDm": 3.3,
+      "priceDate": "2026-12-14"
+     },
+     "valuation": {
+      "otherAssetsUSDm": 260
+     },
+     "assets": [
+      {
+       "cut": 1,
+       "id": "gamgertamig-itp-1",
+       "drug": "Gamgertamig (ITP)",
+       "indication": "Immune thrombocytopenia, relapsed or refractory",
+       "stage": "Phase 2",
+       "modality": "biologic",
+       "peakSalesBasis": "Gilead's sales outside Greater China. United States: 120,000 people with the disease (company figure), 40% of them chronic and past first treatment is 48,000; 5% treated each year is 2,400 courses at $200,000 a course, or $480M. Europe and Japan: a pool 1.3 times the US one, 4% treated a year at $90,000, or about $225M. Total about $700M. The share, the price and the pool outside the US are estimates; no company or analyst figure was found. For scale, from press summaries: romiplostim, an older ITP drug, sold roughly $1.5B in 2025, while rilzabrutinib, the newest, lists at $17,500 a month and sold only about EUR 19M in the third quarter of 2026, a year after its US launch.",
+       "peakSalesUSDm": 700,
+       "currentAnnualSalesUSDm": 0,
+       "launchYear": 2031.5,
+       "yearsToPeak": 6,
+       "loeYear": 2043,
+       "remainingDevCostUSDm": 310,
+       "milestonesUSDm": 0,
+       "econ": {
+        "type": "royalty",
+        "netMarginPct": 16
+       },
+       "pos": {
+        "approvalPct": 25,
+        "nextCatalystPct": null
+       }
+      },
+      {
+       "cut": 1,
+       "id": "gamgertamig-waiha-2",
+       "drug": "Gamgertamig (wAIHA)",
+       "indication": "Warm autoimmune hemolytic anemia, relapsed or refractory",
+       "stage": "Phase 2",
+       "modality": "biologic",
+       "peakSalesBasis": "United States: 40,000 to 50,000 people with autoimmune hemolytic anemia, about 80% of them the warm kind (company figures), half relapsed after steroids is 18,000; 5% treated a year is 900 courses at $200,000, or $180M. Europe and Japan: a pool 1.3 times the US one, 4% a year at $90,000, or about $84M. Total about $260M.",
+       "peakSalesUSDm": 260,
+       "currentAnnualSalesUSDm": 0,
+       "launchYear": 2032.5,
+       "yearsToPeak": 6,
+       "loeYear": 2043,
+       "remainingDevCostUSDm": 50,
+       "milestonesUSDm": 0,
+       "econ": {
+        "type": "royalty",
+        "netMarginPct": 16
+       },
+       "pos": {
+        "approvalPct": 15,
+        "nextCatalystPct": null
+       }
+      },
+      {
+       "cut": 1,
+       "id": "gamgertamig-other-autoimmune-diseases-3",
+       "drug": "Gamgertamig (other autoimmune diseases)",
+       "indication": "Sjogren's disease, inflammatory muscle disease and pemphigus",
+       "stage": "Phase 1",
+       "modality": "biologic",
+       "peakSalesBasis": "A placeholder with no sourced patient count. These diseases are larger than ITP but crowded with B-cell and FcRn drugs, and a drug with this infection rate would be kept for patients who have failed others.",
+       "peakSalesUSDm": 300,
+       "currentAnnualSalesUSDm": 0,
+       "launchYear": 2034,
+       "yearsToPeak": 6,
+       "loeYear": 2043,
+       "remainingDevCostUSDm": 30,
+       "milestonesUSDm": 0,
+       "econ": {
+        "type": "royalty",
+        "netMarginPct": 16
+       },
+       "pos": {
+        "approvalPct": 7,
+        "nextCatalystPct": null
+       }
+      }
+     ]
+    },
+    "id": "gamgertamig-itp-1",
+    "flags": [
+     "basic shares used (no diluted count found)"
+    ],
+    "from": "value",
+    "review": {
+     "date": "2026-12-14",
+     "summary": "Gamgertamig is a short course of an antibody that clears the cells making harmful antibodies. Gilead sells it outside Greater China and Lakefront keeps about 16% of sales. On these inputs the ITP use is worth about minus $100M to Lakefront: the royalty is thin and starts in 2031 at the earliest, while Lakefront pays the early trials, half the registration trials and its share of milestones. The line breaks even at about $1.9B of peak sales at these odds. Gilead bought the drug's owner in June 2026 for $1.675B at signing plus up to $500M later, and Lakefront paid $860M as its half. At this model's 12% discount rate that payment is recovered only if peak sales reach roughly $12B a year at these odds, or about $6.5B at even odds, so the buyers expect a far bigger medicine, across many more diseases, than this estimate.",
+     "range": "Peak sales in ITP $300M (infections or fading responses keep it for late-line patients) to $1,800M (remissions hold at a year, a price near $250,000 a course and earlier use). Odds 18% to 40%. At $1,800M and 40% the line is worth about $40M; at $300M and 18% about minus $120M. Counting the milestones Lakefront pays at Gilead's own estimate of their value, about $180M with Keymed's, instead of at this model's odds would put the line at about minus $170M.",
+     "how": "Researched by one model from primary sources, checked input by input by a second, and settled by a third on 14 Dec 2026. The second check moved the ITP odds from 28% to 25% and the warm AIHA odds from 22% to 15%, put both launches later, and found that most of the milestones Lakefront pays had been left out.",
+     "notConfirmed": "The royalty tier thresholds; what triggers the milestones Lakefront pays, and when; whether Gilead's right to end the collaboration is in the final agreement; what the equity investments are; the exercise prices of the subscription rights; shares bought back since 18 Nov 2026. Trial costs, peak sales and prices are estimates. The analyst target and consensus revenue are from the 26 Nov screen and were not rechecked. The quick read of 28 Nov shown with this row was made on the earlier record, which treated gamgertamig as wholly owned at a 60% margin.",
+     "price": "Lakefront closed at $31.98 on 14 Dec 2026 on Nasdaq. On 63.91M shares outside the company's own holding that is a market value of about $2,044M. Cash and investments were EUR 2,183.1M at 30 Sep 2026, of which $2,150.2M was held in dollars; the rest is converted at $1.0754 to the euro (14 Dec 2026), less about $10M spent on buybacks in October, which gives $2,452M. That close was 9% below the one before ($35.26 on 11 Dec 2026). It was the first trading day after the company's release of 13 Dec 2026 on its ASH data; the reason for the fall was not established.",
+     "basis": {
+      "peak": "Gilead's sales outside Greater China. United States: 120,000 people with the disease (company figure), 40% of them chronic and past first treatment is 48,000; 5% treated each year is 2,400 courses at $200,000 a course, or $480M. Europe and Japan: a pool 1.3 times the US one, 4% treated a year at $90,000, or about $225M. Total about $700M. The share, the price and the pool outside the US are estimates; no company or analyst figure was found. For scale, from press summaries: romiplostim, an older ITP drug, sold roughly $1.5B in 2025, while rilzabrutinib, the newest, lists at $17,500 a month and sold only about EUR 19M in the third quarter of 2026, a year after its US launch.",
+      "odds": "Base rate: 23.9% of blood-disease drugs that enter Phase 1 reach approval (BIO, 2011 to 2020), a figure flattered by low-risk products. The registry lists the two trials as Phase 1b and Phase 1/2; Gilead calls the drug Phase 2, the label used here. Up: 25 of 26 patients responded, 24 of them completely, and 21 of 25 were still responding at a median of 170 days (ASH, December 2026); antibodies of this kind are approved in myeloma, so they are known to clear the cells that make antibodies; the FDA has given fast track and orphan status; Gilead runs the registration trials. Down: the trials have no comparison group; only three patients have a year of follow-up; 5 of 44 patients had a severe infection (grade 3 or worse) after a short course for a disease that is rarely fatal; Gilead has not named the disease it will take to registration and can probably end the collaboration with notice. 25% is where the top quarter of the tracker's Phase 2 lines begins.",
+      "launch": "Registration trials are expected to start in 2027. The registration trial of rilzabrutinib, the newest ITP drug, took just over four years from its start to its main result, and approval came seven months later. A mid-2027 start on that pace points to mid-2031 or later. Protection to 2043: twelve years of US biologic exclusivity from a first approval in 2031. No patent for the drug was found.",
+      "keeps": "Gilead sells the drug everywhere outside Greater China and pays every selling cost. Lakefront receives a royalty of 20% to 23% of Gilead's sales and funds half of the 7% to 14% royalty owed to Keymed, the original licensor, which leaves about 16% of sales. Keymed keeps Greater China, and nothing was found that pays Lakefront on sales there.",
+      "cost": "Trials about $100M: about $40M for the early trials Lakefront pays alone and about $60M for half of a registration trial and shared manufacturing and filing work (estimates; the company gives no split). Milestones Lakefront must pay: half of up to $500M to the former owners of Ouro and a quarter of up to $610M to Keymed, with triggers not disclosed. Gilead put the whole Ouro obligation at $277M in June 2026, $143M of it due within a year. On this model's odds Lakefront's share is worth about $110M: about $70M for the part Gilead expects to fall due within a year, about $26M for the rest and about $16M for Keymed's. It is entered as $210M, which the engine's cost weighting turns into about $110M. All of it sits on this line although it is not tied to one disease.",
+      "milestones": ""
+     },
+     "sources": [
+      {
+       "label": "Lakefront results to 30 Sep 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1421876/000117184326007363/exh_991.htm"
+      },
+      {
+       "label": "Lakefront half-year report: the Ouro and Gilead agreements",
+       "url": "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
+      },
+      {
+       "label": "Gilead quarterly report: note on Ouro and Lakefront",
+       "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/R14.htm"
+      },
+      {
+       "label": "Lakefront release on the ASH 2026 data",
+       "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+      },
+      {
+       "label": "Lakefront release on share count and subscription rights",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001421876/000117184326007564/exh_991.htm"
+      },
+      {
+       "label": "Gilead release on closing the Ouro purchase",
+       "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-and-lakefront-complete-acquisition-of-ouro-medicines-to-further-expand-inflammation-pipeline"
+      },
+      {
+       "label": "Lakefront half-year report: financial highlights",
+       "url": "https://reports.lakefrontbio.com/2026/q2/en/management-report/financial-highlights.html"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT07083960, Lakefront's trial in immune blood disorders",
+       "url": "https://clinicaltrials.gov/study/NCT07083960"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT07175493, Keymed's trial in China",
+       "url": "https://clinicaltrials.gov/study/NCT07175493"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT07229144, Lakefront's trial in other autoimmune diseases",
+       "url": "https://clinicaltrials.gov/study/NCT07229144"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT04562766, the registration trial of rilzabrutinib in ITP",
+       "url": "https://clinicaltrials.gov/study/NCT04562766"
+      },
+      {
+       "label": "FDA: first drug approved for warm autoimmune hemolytic anemia",
+       "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-warm-autoimmune-hemolytic-anemia"
+      },
+      {
+       "label": "European Central Bank reference rate, dollars per euro",
+       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+      }
+     ]
+    }
+   }
   },
   {
    "reviewed": "2026-12-14",
@@ -1246,14 +1598,14 @@ window.BT.opportunities = {
    "modality": "CD38 × BCMA × CD3 trispecific",
    "stage": "Phase 1",
    "assetId": null,
-   "quickDrug": null,
+   "quickDrug": "ISB 2001",
    "idea": "Recognizing two myeloma targets could help T cells reach cancers that evade a single target. Less frequent visits could ease the treatment burden.",
    "evidence": "The ASH update included 105 patients without a control arm. In a selected expansion subgroup with no prior BCMA or T-cell-directed therapy, 26 of 27 responded. Median follow-up for that subgroup was undisclosed. Cytokine release syndrome affected 69.5% overall, including one grade 3 case.",
    "risk": "Short-lived responses, poor activity after prior BCMA therapy or infections could eliminate the advantage over existing T-cell engagers.",
    "next": "Ichnos Glenmark plans a Phase 3 study from second line onward without specifying a start date. The Phase 1 registry estimates primary completion in July 2027. Look for response duration by prior treatment and a controlled comparison.",
    "window": "Jul 2027 estimate",
    "until": "2027-07-31",
-   "impact": "A separate valuation needs adoption estimates by treatment line in AbbVie’s licensed markets of North America, Europe, Japan and Greater China. Ichnos Glenmark is eligible for tiered double-digit royalties and up to $1.225B in milestones.",
+   "impact": "AbbVie holds North America, Europe, Japan and Greater China and owes Ichnos Glenmark tiered double-digit royalties and up to $1.225B in milestones. On the quick model’s inputs the drug needs about $1.5B of peak sales to break even for AbbVie. Response duration by prior treatment and the design of the Phase 3 study would change that most.",
    "dose": "Grade 3 or 4 infections occurred in 22.9% of the monthly cohort versus 32.1% in the other expansion cohorts. Differing exposure time and patient mix could explain the difference.",
    "ai": 0,
    "scores": {
@@ -1263,6 +1615,7 @@ window.BT.opportunities = {
     "market": 4,
     "runway": 5
    },
+   "scope": "The model line covers ISB 2001 in AbbVie’s licensed markets, from AbbVie’s side of the license. Nothing else AbbVie owns is valued.",
    "funding": "AbbVie held $10.8B cash at Sept 30 and generated $14.9B operating cash over nine months. Positive cash generation supports more than eight quarters at that pace. Competing pipeline investments could affect priority.",
    "sources": [
     {
@@ -1289,10 +1642,118 @@ window.BT.opportunities = {
    "registry": [
     "NCT05862012"
    ],
-   "quick": null
+   "quick": {
+    "company": {
+     "ticker": "ABBV",
+     "profile": "profitable_commercial",
+     "market": {
+      "price": 286.58,
+      "marketCapUSDm": 506559,
+      "sharesBasicM": 1772,
+      "sharesDilutedM": 1772,
+      "cashUSDm": 10774,
+      "debtUSDm": 80903,
+      "priceDate": "2026-12-14"
+     },
+     "valuation": {
+      "otherAssetsUSDm": 0
+     },
+     "assets": [
+      {
+       "cut": 1,
+       "id": "isb-2001-1",
+       "drug": "ISB 2001",
+       "indication": "Relapsed or refractory multiple myeloma, second line onward",
+       "stage": "Phase 1",
+       "modality": "biologic",
+       "peakSalesBasis": "AbbVie's territories only. United States: 36,000 new myeloma cases a year (SEER, 2026), about 70% reach a second line (assumption), a 6% share is about 1,500 patients starting a year, 1.17 years on the drug at $300,000 a year net (today's BCMA antibodies list at about $39,000 to $48,000 a month, less about a third) is about $530M. Europe: about 40,000 cases in markets with access, 60% reach a second line, a 4% share at $150,000 a year is about $170M. Japan about $45M, Canada about $25M and Greater China about $10M on unsourced patient counts. Total about $775M. The share is hopeful for a fifth to seventh entrant and the time on the drug is short for a monthly medicine; the two roughly offset. Tecvayli, the first medicine of this kind, sold $670M in 2025.",
+       "peakSalesUSDm": 775,
+       "currentAnnualSalesUSDm": 0,
+       "launchYear": 2031.5,
+       "yearsToPeak": 6,
+       "loeYear": 2043,
+       "remainingDevCostUSDm": 575,
+       "milestonesUSDm": 0,
+       "econ": {
+        "type": "own",
+        "netMarginPct": 30
+       },
+       "pos": {
+        "approvalPct": 25,
+        "nextCatalystPct": null
+       }
+      }
+     ]
+    },
+    "id": "isb-2001-1",
+    "flags": [],
+    "from": "review",
+    "review": {
+     "date": "2026-12-14",
+     "summary": "ISB 2001 is a three-target antibody for multiple myeloma that AbbVie licensed in 2025. It is still in Phase 1 and its Phase 3 trial is planned but not registered. On these inputs the drug is worth less than nothing to AbbVie from here: the trial cost and the milestones still owed outweigh the risk-weighted profit, and it breaks even at about $1.5B of peak sales. The $700M AbbVie paid at signing is spent and is not counted. That payment suggests AbbVie expects more than this estimate.",
+     "range": "Peak sales $250M (a late entrant used mainly in combinations, with a 2% to 3% share) to $2,000M (two targets prove more durable, monthly dosing with fewer infections wins 12% to 15% of second-line patients, and use moves to newly diagnosed patients). Odds 15% to 40%. At $2,000M and 40% the drug is worth about $230M to AbbVie.",
+     "how": "Researched by one model from primary sources, checked input by input by a second, and settled by a third on 14 Dec 2026. The second check moved the odds from 30% to 25% and the launch from early to mid 2031.",
+     "notConfirmed": "The royalty tiers and the split of the $1.225B of milestones are not public, so the 30% margin and the $575M cost are assumptions. Whether AbbVie pays for the licensor's Phase 1 trial. The data cutoff, the follow-up and the results in the 56% of patients who had earlier BCMA or T-cell therapy were not released. Patient numbers for Japan, Canada and Greater China and net prices are estimates. The FDA orphan (2023) and fast track (2025) designations come from trade press. Whether the 2023 patent family covers this molecule.",
+     "price": "AbbVie closed at $286.58 on 14 Dec 2026 on the New York Stock Exchange. Only this drug is valued, so the page gives no rNPV per share for AbbVie. Its cash of $10.8B and debt of $80.9B at 30 Sep 2026 are recorded for completeness.",
+     "basis": {
+      "peak": "AbbVie's territories only. United States: 36,000 new myeloma cases a year (SEER, 2026), about 70% reach a second line (assumption), a 6% share is about 1,500 patients starting a year, 1.17 years on the drug at $300,000 a year net (today's BCMA antibodies list at about $39,000 to $48,000 a month, less about a third) is about $530M. Europe: about 40,000 cases in markets with access, 60% reach a second line, a 4% share at $150,000 a year is about $170M. Japan about $45M, Canada about $25M and Greater China about $10M on unsourced patient counts. Total about $775M. The share is hopeful for a fifth to seventh entrant and the time on the drug is short for a monthly medicine; the two roughly offset. Tecvayli, the first medicine of this kind, sold $670M in 2025.",
+      "odds": "Base rate: about 5% of cancer drugs in Phase 1 reach approval, and about 24% of blood-disease drugs (BIO, 2011 to 2020, from secondary summaries). Up: all three targets are proven in approved medicines; 105 patients have been treated; 26 of 27 patients new to BCMA and T-cell therapy responded (ASH, December 2026); a Phase 3 dose is chosen; AbbVie paid $700M at signing. Down: approval now rests on one randomized trial against strong medicines, because the single-arm route used by earlier drugs of this kind is closed to a late entrant; that trial is not registered; results in patients with earlier BCMA or T-cell therapy and the length of responses were not released; AbbVie filed its own BCMA antibody in October 2026; a rival three-target antibody is two to three years ahead in Phase 3. 25% is the top of the tracker's range for a Phase 1 drug (3% to 25%, median 8%).",
+      "launch": "No Phase 3 trial is registered and the licensor says only that one is near. A mid-2027 start and a trial of about three years, like the registered second-line trial of a rival three-target antibody (700 patients, three years to its main result), reads out in mid-2030, with filing and review into the second half of 2031. Peak six years later as use moves to earlier lines. Protection to 2043: twelve years of US biologic exclusivity from a 2031 approval, and a patent family filed in 2023 also runs to about 2043.",
+      "keeps": "AbbVie develops and sells it in North America, Europe, Japan and Greater China and owes the licensor royalties described only as tiered and double-digit. A 45% operating margin for a cancer biologic in a crowded class, less an assumed average royalty of 15%, leaves 30% of sales. Sales milestones are small at this peak and sit inside the margin. The licensor keeps the rest of the world.",
+      "cost": "Trials and filing about $400M: a randomized Phase 3 of about 650 patients against an active comparator at about $0.4M a patient is about $260M, plus finishing Phase 1, four combination studies, manufacturing and filing. Milestones to the licensor: $300M of the $1.225B is assumed to fall before or at first approval, $100M on development steps and $200M on approvals. The approval part is owed only if the drug is approved, so it is entered as $75M, which the engine's cost weighting turns into about its expected value of $50M.",
+      "milestones": ""
+     },
+     "sources": [
+      {
+       "label": "Licensor's release on the ASH 2026 data",
+       "url": "https://iginnovate.com/2026/12/13/ichnos-glenmark-innovation-igi-announces-updated-clinical-data-of-isb-2001-abbv-2001-in-patients-with-relapsed-refractory-multiple-myeloma-at-the-68th-ash-annual-meeting/"
+      },
+      {
+       "label": "AbbVie release on the license",
+       "url": "https://news.abbvie.com/2025-07-10-AbbVie-and-Ichnos-Glenmark-Innovation-IGI-Announce-Exclusive-Global-Licensing-Agreement-for-ISB-2001%2C-a-First-in-Class-CD38xBCMAxCD3-Trispecific-Antibody"
+      },
+      {
+       "label": "AbbVie quarterly report to 30 Sep 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/abbv-20260930.htm"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT05862012, the Phase 1 trial",
+       "url": "https://clinicaltrials.gov/study/NCT05862012"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT06892522, AbbVie's combination study",
+       "url": "https://clinicaltrials.gov/study/NCT06892522"
+      },
+      {
+       "label": "ClinicalTrials.gov NCT07518186, the rival's second-line Phase 3",
+       "url": "https://clinicaltrials.gov/study/NCT07518186"
+      },
+      {
+       "label": "AbbVie release on the etentamig filing",
+       "url": "https://news.abbvie.com/2026-10-27-AbbVie-Submits-Biologics-License-Application-BLA-for-Etentamig-to-U-S-FDA-for-Adults-Living-With-Relapsed-Refractory-Multiple-Myeloma"
+      },
+      {
+       "label": "SEER cancer statistics, myeloma",
+       "url": "https://seer.cancer.gov/statfacts/html/mulmy.html"
+      },
+      {
+       "label": "Cost of BCMA antibodies in the United States (summary of a 2025 paper)",
+       "url": "https://www.analysisgroup.com/Insights/publishing/cost-per-responder-for-teclistamab-and-elranatamab-in-relapsed-or-refractory-multiple-myeloma-in-the-united-states/"
+      },
+      {
+       "label": "Fast track designation (trade press)",
+       "url": "https://www.targetedonc.com/view/fda-grants-isb-2001-fast-track-designation-in-rrmm"
+      },
+      {
+       "label": "Patent family WO2023213998",
+       "url": "https://patents.google.com/patent/WO2023213998A1/en"
+      }
+     ]
+    }
+   }
   },
   {
-   "reviewed": "2026-12-14",
+   "reviewed": "2026-12-21",
    "id": "beam-304-pku",
    "ticker": "BEAM",
    "drug": "BEAM-304",
@@ -1310,7 +1771,7 @@ window.BT.opportunities = {
    "idea": "Different inherited variants can cause the same disease. Testing several variant-specific editors under one protocol could shorten the path to treating small genetic subgroups.",
    "evidence": "Beam reported that blood phenylalanine normalized in mice. The Dec 14 registry posting describes an open-label study with 86 planned participants, initially evaluating BEAM-304A. Recruitment has yet to start. Human safety, dietary flexibility and durability remain unknown.",
    "risk": "Liver toxicity, transient effects or insufficient improvement to relax diet restrictions could outweigh the appeal of a one-time treatment. Results in one genetic subgroup may not transfer to another.",
-   "next": "The registry estimates a January 7, 2027 start. Beam expects treatment to begin in early 2027. Watch for actual enrollment, safety and sustained phenylalanine control. No date for first results is confirmed.",
+   "next": "The registry still lists the trial as awaiting recruitment and estimates a Jan 7, 2027 start. Beam expects treatment to begin in early 2027. Watch for actual enrollment and sustained phenylalanine control. The first results are undated.",
    "window": "Jan 7, 2027 estimate",
    "until": "2027-01-07",
    "impact": "Beam sponsors the trial on its own platform. A PKU valuation needs variant-specific patient numbers, clinical durability and net economics after license fees. The existing Beam liver disease models cover other conditions.",
@@ -1323,8 +1784,12 @@ window.BT.opportunities = {
     "market": 3,
     "runway": 5
    },
-   "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 plus $200M of conditional borrowing. Timely FDA filing acceptance and approval each unlock a potential $100M draw.",
+   "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 and two potential $100M draws tied to FDA filing acceptance and approval of risto-cel. On Dec 16 it elected to pay a $30M Editas license fee with 1,078,036 shares due by Dec 26, preserving cash but diluting shareholders.",
    "sources": [
+    {
+     "label": "Beam · Editas share issuance · Dec 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm"
+    },
     {
      "label": "BEAM-304 · first posting · NCT07993401 · Dec 14, 2026",
      "url": "https://clinicaltrials.gov/study/NCT07993401"
@@ -1398,6 +1863,551 @@ window.BT.opportunities = {
    "scope": "Academic study only. The publication describes two embedded studies. Their exact registry links could not be confirmed, so no related trial is counted as a match.",
    "registry": [],
    "quick": null
+  },
+  {
+   "reviewed": "2026-12-21",
+   "id": "kytx-miv-cel-sps",
+   "ticker": "KYTX",
+   "drug": "Miv-cel",
+   "aliases": [
+    "Mivocabtagene autoleucel",
+    "KYV-101"
+   ],
+   "disease": "Treatment-refractory stiff person syndrome in adults",
+   "area": "immune",
+   "modality": "Autologous CD19 CAR-T",
+   "stage": "US application under priority review",
+   "assetId": "miv-cel-stiff-person-syndrome",
+   "quickDrug": null,
+   "idea": "Patients who depend on repeated immune treatment could regain mobility and spend a year or longer off chronic therapy. Walking without assistance is a practical test of benefit.",
+   "evidence": "In single-arm Phase 2 KYSA-8, 26 of 27 enrolled adults received treatment. The median time to walk 25 feet improved 45.6% from baseline at week 16 in the peer-reviewed analysis. In a later sponsor analysis at one year, the median improvement was 49% and 92% remained off chronic immunotherapy for stiff person syndrome.",
+   "risk": "Five of 26 developed severe treatment-related neutropenia. Low-grade cytokine release syndrome affected 24 and mild neurologic toxicity affected three. Without a control arm, relapses, rescue therapy or an inability to reproduce walking gains in routine care would weaken the case.",
+   "next": "Kyverna announced on December 15 that FDA accepted the application with priority review. Check the target decision, label restrictions, center readiness and post-approval evidence requirements separately.",
+   "window": "June 15, 2027 · FDA target",
+   "until": "2027-06-15",
+   "impact": "Kyverna holds exclusive worldwide rights under NIH patents, with low single-digit sales royalties and milestone obligations. ElevateBio will support US commercial supply. Referral volume and treatment-center throughput will determine how quickly the initial patient pool converts into sales.",
+   "dose": "A single treatment was studied. Longer observation is needed to see how often patients require renewed immunotherapy. The trial did not compare dosing strategies.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 5,
+    "novelty": 4,
+    "market": 3,
+    "runway": 3
+   },
+   "funding": "At September 30, Kyverna held $170.6M after $117.3M of operating cash use in nine months, about 4.4 quarters at that pace. Its forecast into 2028 includes credit. Check whether the $15M remaining Oxford Term A capacity is drawn by December 31, 2026, as subsequent borrowing terms depend on it.",
+   "sources": [
+    {
+     "label": "Kyverna · acceptance and target date · Dec 15, 2026",
+     "url": "https://ir.kyvernatx.com/node/8546/html"
+    },
+    {
+     "label": "JAMA Neurology · KYSA-8 primary analysis · Nov 9, 2026",
+     "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2856388"
+    },
+    {
+     "label": "Kyverna · one-year update · Sep 24, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526400062/kytx-ex99_1.htm"
+    },
+    {
+     "label": "ClinicalTrials.gov · KYSA-8 · updated Jul 24, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT06588491"
+    },
+    {
+     "label": "Kyverna · Q3 financial update · Nov 12, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526457040/kytx-ex99_1.htm"
+    },
+    {
+     "label": "Kyverna · NIH license, cash flow and Oxford terms · Nov 12, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm"
+    },
+    {
+     "label": "Kyverna and ElevateBio · supply agreement · Jul 27, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526316916/kytx-ex99_1.htm"
+    }
+   ],
+   "scope": "Only the stiff person syndrome line is linked. Evidence and sales for generalized myasthenia gravis are separate.",
+   "registry": [
+    "NCT06588491"
+   ],
+   "company": "Kyverna Therapeutics, Inc.",
+   "exchange": "Nasdaq",
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-21",
+   "id": "pyxs-micvo-pembro-hnscc",
+   "ticker": "PYXS",
+   "drug": "Micvotabart pelidotin + pembrolizumab",
+   "disease": "First-line recurrent or metastatic head and neck squamous cell carcinoma",
+   "area": "delivery",
+   "modality": "Tumor stroma-directed antibody-drug conjugate with PD-1 blockade",
+   "stage": "Phase 1/2",
+   "assetId": "micvotabart-pelidotin-head-and-neck-squamo-1",
+   "quickDrug": null,
+   "aliases": [
+    "PYX-201",
+    "MICVO"
+   ],
+   "scope": "The model spans head and neck cancer. This first-line combination does not establish later-line monotherapy benefit.",
+   "idea": "Binding the extra domain B of fibronectin in tumor stroma could deliver a cytotoxic payload even when tumor cells express different surface antigens.",
+   "evidence": "In its December 15 report on the combination with pembrolizumab, Pyxis recorded confirmed responses in 7 of 10 evaluable HPV-positive patients and 6 of 12 with HPV-unrelated disease in dose escalation. Seven other treated patients awaited scans on November 4. Two responses were confirmed after that cutoff. Follow-up is too short to judge durability.",
+   "risk": "Eight of 29 treated patients had grade 3 treatment-related events. Later neuropathy, early relapse or similar efficacy with pembrolizumab alone would undermine the case. There was no concurrent control.",
+   "next": "Pyxis targets about 20 HPV-positive patients in total by mid-2027 and initial durability data in the second half. Check time on treatment and outcomes for everyone enrolled.",
+   "window": "Mid-2027 · sponsor enrollment goal",
+   "until": "2027-06-30",
+   "impact": "Pyxis owes tiered royalties under its worldwide Pfizer license. Durable benefit beyond pembrolizumab and the size of the responsive HPV subgroup drive first-line sales potential.",
+   "dose": "Responses across two dose levels cannot establish which exposure optimizes benefit and cumulative toxicity.",
+   "funding": "Pyxis projected funding into the first half of 2028 including October’s $110M gross offering. Expansion and a comparative trial could require additional equity. Warrants add dilution risk.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 4,
+    "novelty": 4,
+    "market": 4,
+    "runway": 3
+   },
+   "sources": [
+    {
+     "label": "Pyxis combination data · Dec 15, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526496732/pyxs-ex99_1.htm"
+    },
+    {
+     "label": "Trial design · Sep 2, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT06795412"
+    },
+    {
+     "label": "Pyxis Q3 update · Nov 5, 2026",
+     "url": "https://ir.pyxisoncology.com/news-releases/news-release-details/pyxis-oncology-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "label": "September 2026 10-Q · financing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526448612/pyxs-20260930.htm"
+    },
+    {
+     "label": "2025 10-K · Pfizer license",
+     "url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526118532/pyxs-20251231.htm"
+    }
+   ],
+   "registry": [
+    "NCT06795412"
+   ],
+   "company": "Pyxis Oncology Inc.",
+   "exchange": "NasdaqGS",
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-21",
+   "id": "gild-anito-cel-rrmm",
+   "ticker": "GILD",
+   "company": "Gilead Sciences",
+   "exchange": "Nasdaq",
+   "drug": "Anito-cel",
+   "aliases": [
+    "Anitocabtagene autoleucel",
+    "CART-ddBCMA"
+   ],
+   "sponsorAliases": [
+    "Kite, A Gilead Company",
+    "Arcellx"
+   ],
+   "disease": "Relapsed or refractory multiple myeloma after at least three prior lines",
+   "area": "delivery",
+   "modality": "Autologous BCMA CAR-T",
+   "stage": "US application under review",
+   "assetId": null,
+   "quickDrug": null,
+   "idea": "This cell therapy uses a different BCMA-binding domain. Its potential advantage is durable disease control with fewer delayed neurologic complications. Only nine of 117 patients received outpatient treatment, so broad access beyond specialist hospitals remains unproven.",
+   "evidence": "The single-arm Phase 2 iMMagine-1 paper appeared December 12 and entered the weekly PubMed feed December 15. Among 117 evaluable treated patients, 112 responded and 89 had complete or stringent complete responses. Median follow-up was 23.5 months. At ASH, investigators estimated 69% progression-free survival at 18 months. The registry lists 136 enrolled.",
+   "risk": "Grade 3 or worse events occurred in 100 of 117, mostly low blood counts. One case of cytokine release syndrome was fatal. Nine patients developed immune effector cell-associated neurotoxicity. No parkinsonism was reported, but rare late events or similar outcomes with established alternatives would undermine differentiation.",
+   "next": "Gilead reported a December 23 FDA action target. Watch for a decision, any restrictions on treatment settings and updated follow-up for late neurologic events.",
+   "window": "Dec 23, 2026 · FDA target",
+   "until": "2026-12-23",
+   "impact": "Gilead’s acquisition of Arcellx ended the former partner profit split and gave Gilead control through Kite. A contingent payment depends on at least $6B in cumulative global net sales through 2029. A valuation needs eligible later-line volume, production capacity, net receipts and the cost of follow-up.",
+   "dose": "The study tested a single administration without a randomized dose or product comparison. Outpatient use in a selected minority cannot establish equivalent safety across treatment settings.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 4,
+    "novelty": 3,
+    "market": 4,
+    "runway": 5
+   },
+   "funding": "At September 30 Gilead held $6.4B of cash and marketable debt securities, with $11.2B of operating cash inflow over nine months. Positive cash generation supports an eight-quarter-plus funding assessment. Manufacturing and launch investment compete with other programs.",
+   "sources": [
+    {
+     "label": "Gilead · ASH data and FDA review · Dec 12, 2026",
+     "url": "https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"
+    },
+    {
+     "label": "NEJM via PubMed · Dec 12, 2026 · indexed Dec 15",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43183165/"
+    },
+    {
+     "label": "ClinicalTrials.gov · iMMagine-1 · updated Feb 11, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT05396885"
+    },
+    {
+     "label": "Gilead · acquisition closing and sales contingency · Apr 28, 2026",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-completes-acquisition-of-arcellx-ahead-of-potential-commercial-launch-of-anito-cel"
+    },
+    {
+     "label": "Gilead · Q3 cash and earnings · Oct 29, 2026",
+     "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
+    }
+   ],
+   "scope": "No matching later-line anito-cel valuation exists in the tracker. The delivery question concerns feasibility outside hospitals. Newly diagnosed myeloma data are excluded.",
+   "registry": [
+    "NCT05396885"
+   ],
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-21",
+   "id": "adct-lotis7-lbcl",
+   "ticker": "ADCT",
+   "drug": "Zynlonta + glofitamab",
+   "disease": "Second-line or later relapsed or refractory large B-cell lymphoma",
+   "area": "multispecific",
+   "modality": "CD19 antibody-drug conjugate plus CD20 × CD3 bispecific antibody",
+   "stage": "Phase 1b",
+   "assetId": "zynlonta-glofitamab-relapsed-or-refracto-2",
+   "quickDrug": null,
+   "aliases": [
+    "LOTIS-7",
+    "Loncastuximab tesirine + glofitamab"
+   ],
+   "idea": "Pairing targeted cell killing with T-cell recruitment could produce lasting remissions without waiting for individualized cell manufacturing.",
+   "evidence": "In its December 14 ASH report, ADC Therapeutics described 89% overall and 75% complete responses among 100 efficacy-evaluable patients in the selected starting-dose group. Median progression-free survival had not been reached after 14.7 months of follow-up.",
+   "risk": "Of 127 safety-evaluable patients, 54.3% had grade 3 or worse cytopenia. Four fatal events were reported, with causality unclear. Without randomization, patient selection and glofitamab alone could explain the response rate.",
+   "next": "Watch for the planned Q1 compendia submission and a confirmatory trial design. A submission does not establish coverage or regulatory approval.",
+   "window": "Q1 2027 · sponsor submission goal",
+   "until": "2027-03-31",
+   "impact": "US adoption would increase Zynlonta use. Model ADC Therapeutics’ share after HCR royalty obligations and exclude Roche’s glofitamab revenue. Severe infections could limit outpatient use.",
+   "dose": "The efficacy analysis used a selected starting dose. Compare durability and discontinuations across the full study population before generalizing.",
+   "funding": "September cash and cash equivalents of $189.2M preceded the October placement and refinancing. Management projects funding into 2029. Confirmatory trial costs and debt service remain material.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 4,
+    "novelty": 3,
+    "market": 4,
+    "runway": 5
+   },
+   "sources": [
+    {
+     "label": "LOTIS-7 at ASH · Dec 14, 2026",
+     "url": "https://ir.adctherapeutics.com/2026-12-14-ADC-Therapeutics-Highlights-Updated-LOTIS-7-Results-in-Relapsed-or-Refractory-Large-B-Cell-Lymphoma-and-ZYNLONTA-R-Monotherapy-Data-in-Marginal-Zone-Lymphoma-at-ASH?asPDF=1#page=1"
+    },
+    {
+     "label": "Phase 1 registry · Jul 17, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT04970901"
+    },
+    {
+     "label": "ADC Therapeutics Q3 update · Nov 9, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026071899/adct-20260930pressrelease.htm"
+    },
+    {
+     "label": "September 2026 10-Q · royalties and debt",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm"
+    }
+   ],
+   "registry": [
+    "NCT04970901"
+   ],
+   "company": "ADC Therapeutics SA",
+   "exchange": "NYSE",
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-21",
+   "id": "arvn-zaloblideg-aitl",
+   "ticker": "ARVN",
+   "drug": "Zaloblideg",
+   "disease": "Relapsed or refractory nodal T-follicular helper cell lymphoma, angioimmunoblastic subtype",
+   "area": "degradation",
+   "modality": "Oral BCL6 protein degrader",
+   "stage": "Phase 1",
+   "assetId": "arv-393-relapsed-b-cell-and-2",
+   "quickDrug": null,
+   "aliases": [
+    "ARV-393"
+   ],
+   "scope": "The model includes other B- and T-cell lymphomas. These results apply to one T-cell subtype on monotherapy.",
+   "idea": "Removing BCL6 could interrupt a transcriptional program that sustains this lymphoma. An effective oral monotherapy could reduce infusion visits.",
+   "evidence": "Arvinas reported responses in 53% of 15 evaluable patients at ASH on December 14. Complete or complete metabolic responses occurred in 33%. Five received treatment for over 24 weeks. Median response duration remains unclear.",
+   "risk": "There was no control group. In 58 safety-evaluable patients across lymphoma types, grade 3 or 4 treatment-related neutropenia occurred in 14% and anemia in 7%. Short responses or failure to replicate in expansion would weaken the case.",
+   "next": "Check the expanded monotherapy results by subtype and duration. Assess combination data in large B-cell lymphoma separately.",
+   "window": "Mid-2027 · sponsor data guidance",
+   "until": "2027-06-30",
+   "impact": "Arvinas leads this internally developed program. The responsive subtype is small. Broader uptake requires independent evidence in other lymphomas. No future partner split is assumed.",
+   "dose": "The exposure analysis cannot establish which regimen sustains responses without marrow toxicity.",
+   "funding": "Arvinas reported $558.9M including restricted cash at September 30 and forecasts funding into the second half of 2028. Several simultaneous expansions could accelerate spending.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 4,
+    "novelty": 5,
+    "market": 3,
+    "runway": 4
+   },
+   "sources": [
+    {
+     "label": "Arvinas ASH monotherapy data · Dec 14, 2026",
+     "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-announces-initial-data-phase-1-trial-arv-393-zaloblideg"
+    },
+    {
+     "label": "Trial design · Dec 14, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT06393738"
+    },
+    {
+     "label": "Arvinas Q3 update · Nov 3, 2026",
+     "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2026-financial-results-and/"
+    }
+   ],
+   "registry": [
+    "NCT06393738"
+   ],
+   "company": "Arvinas Inc.",
+   "exchange": "NasdaqGS",
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-21",
+   "id": "novalgen-nvg111-cll-mcl",
+   "ticker": "Unlisted",
+   "drug": "NVG-111",
+   "disease": "Relapsed or refractory chronic lymphocytic leukemia and mantle cell lymphoma",
+   "area": "multispecific",
+   "modality": "ROR1 × CD3 T-cell engager",
+   "stage": "Phase 1 results",
+   "assetId": null,
+   "quickDrug": null,
+   "company": "NovalGen Ltd",
+   "exchange": "Private · United Kingdom",
+   "idea": "ROR1 could provide a target beyond established B-cell antigens, including for patients with persistent disease on ibrutinib.",
+   "evidence": "The December 15 Blood Advances report included 14 patients for safety and 11 for efficacy, with a median of three cycles. Several responses deepened on background ibrutinib. Two patients with mantle cell lymphoma had tumor reductions, including one complete metabolic response.",
+   "risk": "Cytokine release syndrome occurred in 57% and was grade 1 or 2. Two patients experienced neurotoxicity, one grade 3. Continued ibrutinib and mixed treatment cohorts make it hard to isolate durable single-agent activity.",
+   "next": "Look for independent confirmation by disease and evidence that a less burdensome format retains activity. The registry is stale. NVG-222 is a different molecule.",
+   "window": "No confirmed NVG-111 milestone",
+   "until": null,
+   "impact": "Private sponsor NovalGen funded this study. A development commitment, disclosed licensing terms and a competitive infusion schedule would be needed to model commercial value.",
+   "dose": "Continuous infusion is a practical constraint. Bayesian escalation in this trial does not establish individualized AI dosing.",
+   "funding": "NovalGen has not disclosed a verifiable cash runway for this program. Funding for follow-on molecules may take priority.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 3,
+    "novelty": 4,
+    "market": 2,
+    "runway": null
+   },
+   "sources": [
+    {
+     "label": "Blood Advances · Dec 15, 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43192072/"
+    },
+    {
+     "label": "Phase 1 registry · Jul 7, 2023",
+     "url": "https://clinicaltrials.gov/study/NCT04763083"
+    },
+    {
+     "label": "NovalGen clinical programs · checked Dec 21, 2026",
+     "url": "https://novalgen.com/patients-families/clinical-trials/"
+    },
+    {
+     "label": "Separate NVG-222 study · Mar 17, 2026",
+     "url": "https://novalgen.com/news-publications/news/cancer-research-uk-and-novalgen-dose-the-first-patient-in-the-phase-1-trial-of-t-cell-engager-nvg-222/"
+    }
+   ],
+   "registry": [
+    "NCT04763083"
+   ],
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-21",
+   "id": "nbtx-nanoray312-hnscc",
+   "ticker": "NBTX",
+   "drug": "JNJ-1900",
+   "disease": "Cisplatin-ineligible locally advanced head and neck squamous cell carcinoma",
+   "area": "delivery",
+   "modality": "Intratumoral nanoparticle radioenhancer",
+   "stage": "Phase 3",
+   "assetId": null,
+   "quickDrug": null,
+   "company": "Nanobiotix",
+   "exchange": "Nasdaq · Euronext Paris (NANO)",
+   "aliases": [
+    "NBTXR3",
+    "JNJ-90301900",
+    "NANORAY-312"
+   ],
+   "idea": "Increasing the local effect of radiation with injected nanoparticles could benefit patients who cannot tolerate cisplatin.",
+   "evidence": "In a nonrandomized Phase 1 expansion, 80% of 44 evaluable patients responded across all lesions. Twelve others lacked assessment or did not finish radiation. In all 56 treated patients, median progression-free survival was 11.4 months after median follow-up of 33 months.",
+   "risk": "Six had grade 3 or worse related events. The early study also excluded cetuximab candidates. No improvement in centrally reviewed progression-free survival over radiation with or without cetuximab would undermine the case for adding the procedure.",
+   "next": "On December 17 Nanobiotix projected Q4 2028 primary completion based on event rates, later than the June 30 registry estimate. Follow event accrual in the randomized J&J trial. Publication may come later.",
+   "window": "Q4 2028 · revised company estimate",
+   "until": "2028-12-31",
+   "impact": "Janssen holds worldwide rights including the transferred Asian territories. A valuation needs region-specific royalties, milestone timing and the proportion of tumors accessible for injection. The longer wait discounts potential payments.",
+   "dose": "Local delivery depends on tumor access and radiation planning. Reproducibility across centers remains a practical test.",
+   "funding": "Nanobiotix projects runway into 2029 after its May 2026 offering. Further trial delays could narrow the interval between results and refinancing.",
+   "ai": 0,
+   "scores": {
+    "human": 3,
+    "advantage": 4,
+    "novelty": 5,
+    "market": 3,
+    "runway": 5
+   },
+   "sources": [
+    {
+     "label": "Nanobiotix timing update · Dec 17, 2026",
+     "url": "https://ir.nanobiotix.com/news-releases/news-release-details/nanobiotix-provides-operational-update-and-next-steps-jnj-1900"
+    },
+    {
+     "label": "NANORAY-312 · Dec 4, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT04892173"
+    },
+    {
+     "label": "JAMA Otolaryngology · Mar 2026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41609775/"
+    },
+    {
+     "label": "Phase 1 study · Dec 29, 2022",
+     "url": "https://clinicaltrials.gov/study/NCT01946867"
+    },
+    {
+     "label": "Janssen agreement · Jul 2023",
+     "url": "https://ir.nanobiotix.com/node/12646/pdf#page=1"
+    },
+    {
+     "label": "2025 20-F · regional rights",
+     "url": "https://ir.nanobiotix.com/static-files/3f272afb-e4f9-49dc-b93b-9acd5ec80fc9#page=186"
+    },
+    {
+     "label": "Half-year financing update · Sep 24, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326006217/exh_991.htm"
+    }
+   ],
+   "registry": [
+    "NCT04892173",
+    "NCT01946867"
+   ],
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-21",
+   "id": "biib-felzartamab-pmn",
+   "ticker": "BIIB",
+   "drug": "Felzartamab",
+   "disease": "Anti-PLA2R-positive primary membranous nephropathy",
+   "area": "immune",
+   "modality": "CD38-directed antibody",
+   "stage": "Phase 2 results · Phase 3 ongoing",
+   "assetId": null,
+   "quickDrug": null,
+   "company": "Biogen",
+   "exchange": "Nasdaq",
+   "aliases": [
+    "MOR202",
+    "NewPLACE"
+   ],
+   "idea": "Removing antibody-producing cells might allow durable kidney remission. Newly posted data show how little evidence supports choosing a regimen by early antibody change.",
+   "evidence": "NewPLACE randomized 24 participants between two schedules without placebo. Only 2 of 11 and 6 of 13 contributed to the primary month-three antibody analysis. Mean changes were −53.21% and +9.28%, respectively. Missing data preclude a reliable comparison.",
+   "risk": "Serious adverse events of any cause occurred in 5 of 11 and 2 of 13 over a maximum of 24 months. Antibody reduction could fail to produce sustained proteinuria remission or justify added treatment risks.",
+   "next": "Watch the broader Phase 3 trial against tacrolimus for complete remission at week 104. The registry estimates primary completion in January 2030. No readout date is confirmed.",
+   "window": "Jan 28, 2030 · registry estimate",
+   "until": "2030-01-28",
+   "impact": "Biogen obtained HI-Bio’s licensed rights outside mainland China, Hong Kong, Macau and Taiwan. Valuation requires comparative remission, relapse and retreatment data plus indication-specific licensing costs.",
+   "dose": "The randomized schedule comparison has too few primary endpoint measurements to support a dose preference or an AI dosing claim.",
+   "funding": "Biogen generated about $641M of operating cash against $40M of capital spending in Q3 2026. This supports an estimated eight or more quarters of funding capacity. Internal portfolio priorities remain a risk.",
+   "ai": 0,
+   "scores": {
+    "human": 2,
+    "advantage": 4,
+    "novelty": 3,
+    "market": 3,
+    "runway": 5
+   },
+   "sources": [
+    {
+     "label": "NewPLACE results · Dec 18, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT04733040"
+    },
+    {
+     "label": "Phase 3 study · Dec 18, 2026",
+     "url": "https://clinicaltrials.gov/study/NCT06962800"
+    },
+    {
+     "label": "Biogen Phase 3 rationale · Jun 30, 2025",
+     "url": "https://investors.biogen.com/node/29331/pdf#page=1"
+    },
+    {
+     "label": "HI-Bio license · Oct 22, 2024",
+     "url": "https://investors.biogen.com/node/28451"
+    },
+    {
+     "label": "Biogen Q3 2026 results",
+     "url": "https://investors.biogen.com/node/31086/html"
+    }
+   ],
+   "registry": [
+    "NCT04733040",
+    "NCT06962800"
+   ],
+   "quick": null
+  },
+  {
+   "reviewed": "2026-12-21",
+   "id": "yonsei-anticoagulation-af-cirrhosis",
+   "ticker": "Unlisted",
+   "company": "Yonsei University College of Medicine",
+   "exchange": "Academic research · South Korea",
+   "drug": "Oral anticoagulants",
+   "aliases": [
+    "AFLC calculator"
+   ],
+   "disease": "Atrial fibrillation with cirrhosis",
+   "area": "dosing",
+   "modality": "Machine learning for anticoagulant dose selection",
+   "stage": "Retrospective external validation",
+   "assetId": null,
+   "quickDrug": null,
+   "idea": "Patients with cirrhosis can face both stroke and major bleeding. An individualized estimate of both risks could help clinicians compare anticoagulation strategies.",
+   "evidence": "The investigators trained a model on 420 patients and tested it internally on 180. It distinguished higher from lower risk better than conventional scores, with reported c-statistics of 0.77 for major bleeding and 0.74 for ischemic stroke. They reported similar performance in an independent cohort of 787. The three-year risks were estimated from historical records.",
+   "risk": "Clinicians may have chosen different strategies for patients with risks the model missed. Predicting who bleeds cannot establish which choice would have prevented a bleed. Poor calibration elsewhere or no improvement over clinician judgment would weaken the case.",
+   "next": "Look for prospective testing against usual care with adjudicated stroke and major bleeding outcomes. No dated study of calculator-guided prescribing was verified.",
+   "window": "Unscheduled",
+   "until": null,
+   "impact": "The academic group reports a calculator covering several anticoagulation strategies. I found no disclosed listed licensee or evidence of recurring revenue. A valuation would require rights to a commercial tool, prospective utility and a paying customer.",
+   "dose": "A gradient-boosted model estimated the trade-off between bleeding and stroke across treatment strategies. Researchers externally validated risk predictions in existing records. They did not show that patients receiving AI-selected doses had better outcomes.",
+   "ai": 2,
+   "scores": {
+    "human": 2,
+    "advantage": 3,
+    "novelty": 3,
+    "market": 1,
+    "runway": null
+   },
+   "funding": "The December 15 paper acknowledges a Seokchun Caritas Foundation digital health research grant. No corporate runway applies. Funding for prospective validation is unknown.",
+   "sources": [
+    {
+     "label": "Thrombosis and Haemostasis · Dec 15, 2026",
+     "url": "https://doi.org/10.1055/a-3014-5283"
+    },
+    {
+     "label": "PubMed · Dec 15, 2026 · study design and grant",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43192815/"
+    },
+    {
+     "label": "Publisher abstract and funding via Crossref · Dec 15, 2026",
+     "url": "https://api.crossref.org/works/10.1055/a-3014-5283"
+    }
+   ],
+   "scope": "Observational analysis across oral anticoagulants. No matched interventional registry record, proprietary drug or indication-specific valuation. The AI grade reflects a published model. External testing concerned prediction, with no prospective dose-choice validation.",
+   "registry": [],
+   "quick": null
   }
  ],
  "reviews": [
@@ -1428,6 +2438,20 @@ window.BT.opportunities = {
     "abbv-2001-myeloma",
     "beam-304-pku",
     "ethz-oral-iron"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "picks": [
+    "kytx-miv-cel-sps",
+    "pyxs-micvo-pembro-hnscc",
+    "gild-anito-cel-rrmm",
+    "adct-lotis7-lbcl",
+    "arvn-zaloblideg-aitl",
+    "novalgen-nvg111-cll-mcl",
+    "nbtx-nanoray312-hnscc",
+    "biib-felzartamab-pmn",
+    "yonsei-anticoagulation-af-cirrhosis"
    ]
   }
  ]

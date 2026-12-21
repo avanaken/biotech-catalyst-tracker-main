@@ -1687,7 +1687,7 @@
     { key: 'assets', label: 'Assets', cls: 'r', tip: 'Long-term asset quality, 1 to 5: a quick read by a judge working from the first-pass notes, for the companies priced below or near the quick model. Not research. Click a row for all three scores.', get: function (r) { return r.triage && r.triage.assets ? r.triage.assets.score : null; } },
     { key: 'why', label: 'Why it may be cheap', get: function (r) { return r.whyCheap.toLowerCase(); } }
   ];
-  // First-pass prices are the close on one date (VALUE.priceDate). A record added to the list later carries the date of its own close.
+  // First-pass prices are the close on one date (VALUE.priceDate). A record added to the list later, or reviewed and repriced later, carries the date of its own close.
   function fpPriceDate(r) { return (r && has(r.priceDate) ? r.priceDate : null) || VALUE.priceDate || META.priceDate; }
   function fpLate(r) { return has(r.priceDate) && r.priceDate !== (VALUE.priceDate || META.priceDate); }
   function fpDetail(r) {
@@ -1909,7 +1909,7 @@
       var medOf = function (xs) { xs = xs.slice().sort(function (a, b) { return a - b; }); var n = xs.length; return n % 2 ? xs[(n - 1) / 2] : (xs[n / 2 - 1] + xs[n / 2]) / 2; };
       var cut = pairs.length >= 5 ? ' For the ' + pairs.length + ' companies then researched in depth, the median gap fell from ' + fmtSignedPct(medOf(pairs.map(function (x) { return x[0]; })) * 100) + ' on the first pass to ' + fmtSignedPct(medOf(pairs.map(function (x) { return x[1]; })) * 100) + ', so read a first-pass gap as a fraction of what it shows.' : '';
       var late = fp.filter(fpLate), lateDates = late.map(function (r) { return r.priceDate; }).filter(function (d, i, a) { return a.indexOf(d) === i; });
-      cut += ' Gaps in this table use the ' + fmtDate(fpPriceDate()) + ' closing prices, not live quotes' + (late.length ? '; the ' + late.length + (late.length === 1 ? ' company added later uses' : ' companies added later use') + ' the ' + (lateDates.length === 1 ? fmtDate(lateDates[0]) + ' close' : 'close on a later date') + ', marked under the name' : '') + '.';
+      cut += ' Gaps in this table use the ' + fmtDate(fpPriceDate()) + ' closing prices, not live quotes' + (late.length ? '; the ' + late.length + (late.length === 1 ? ' company added or repriced later uses' : ' companies added or repriced later use') + ' the ' + (lateDates.length === 1 ? fmtDate(lateDates[0]) + ' close' : 'close on a later date') + ', marked under the name' : '') + '.';
       var sec2 = section('First pass: the wider universe', fp.length + ' more companies with a quick model each (' + nBelow + ' priced below it). One analyst pass on a lighter model, no second check: use it to see where to look, not as a valuation.' + cut + ' Click a row for the inputs.');
       var thead = h('tr');
       FP_COLS.forEach(function (c) {
@@ -3813,6 +3813,12 @@
   var reviewView = window.createReviewView({
     h, mount, go, fmtM, fmtPrice, fmtDate, withLive, valuationOf, hasEdits, companies: COMPANIES, data: BT
   });
+
+  // Three checks beside the valuations: reported sales against what the price needs, changes to trial records, and what owners did.
+  var QUICK = (BT.value || {}).firstPass || [], CANDIDATE_ROWS = (BT.candidates || {}).companies || [];
+  var paceView = window.createPaceView({ h, mount, clickable, fmtM, fmtPrice, fmtDate, withLive, valuationOpts, hasEdits, companies: COMPANIES, data: BT.pace });
+  var trialChangesView = window.createTrialChangesView({ h, mount, fmtDate, companies: COMPANIES, quick: QUICK, data: BT.trialChanges });
+  var ownersView = window.createOwnersView({ h, mount, fmtM, fmtPrice, fmtDate, withLive, valuationOf, companies: COMPANIES, quick: QUICK, candidates: CANDIDATE_ROWS, data: BT.owners });
   // ---------- router ----------
   // Ask Claude (js/ask.js, js/ask-view.js): questions about the tracker, answered through the Claude API with the reader's own key.
   // Its figures are worked out at the snapshot's prices, so the dates it quotes hold when live quotes are on. A host that serves
@@ -3845,6 +3851,9 @@
         : parts[0] === 'predictions' ? { href: location.hash, text: '← Prediction history', tab: 'predictions' }
         : parts[0] === 'ai' ? { href: '#/ai', text: '← AI biotechs', tab: 'ai' }
         : parts[0] === 'price-check' ? { href: '#/price-check', text: '← Price check', tab: 'price-check' }
+        : parts[0] === 'pace' ? { href: '#/pace', text: '← Sales pace', tab: 'pace' }
+        : parts[0] === 'trial-changes' ? { href: '#/trial-changes', text: '← Trial record changes', tab: 'trial-changes' }
+        : parts[0] === 'owners' ? { href: '#/owners', text: '← Owners', tab: 'owners' }
         : parts[0] === 'candidates' ? { href: '#/candidates', text: '← Candidates', tab: 'candidates' }
         : parts[0] === 'ask' ? { href: location.hash, text: '← Ask Claude', tab: 'ask' }
         : parts[0] === 'catalyst' && parts[1] === 'events' ? { href: '#/catalyst/events' + (parts[2] ? '/' + encodeURIComponent(parts[2]) : ''), text: '← Event brief', tab: 'catalyst' }
@@ -3858,6 +3867,9 @@
       case 'category': viewCategory(parts[1]); break;
       case 'value': viewValue(); break;
       case 'price-check': viewPriceCheck(); break;
+      case 'pace': paceView.view(); break;
+      case 'trial-changes': trialChangesView.view(); break;
+      case 'owners': ownersView.view(); break;
       case 'watch': viewWatch(); break;
       case 'mechanisms': viewMechanisms(parts[1]); break;
       case 'ai': viewAI(); break;

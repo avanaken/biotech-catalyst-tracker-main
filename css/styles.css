@@ -403,6 +403,12 @@ table.opp-table .tag:before { flex-shrink: 0; }
 .opp-links { margin-top: 10px; }
 .opp-sources a { display: block; width: fit-content; text-decoration: underline; text-underline-offset: 2px; }
 .opp-ai { margin-bottom: 10px; border-top: 1px solid var(--rule); }
+.opp-built { margin: 12px 0 4px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.opp-built h3 { font-size: 13px; font-weight: 600; margin-bottom: 3px; }
+.opp-built p, .opp-built dd { max-width: 75ch; color: var(--ink-2); margin: 0 0 6px; }
+.opp-built dl { margin: 10px 0; }
+.opp-built dt { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: baseline; font-size: 13px; font-weight: 600; margin-top: 10px; }
+.opp-built dt .num { font-weight: 400; }
 @media (max-width: 1120px) {
   .opp-table { min-width: 1050px; }
 }

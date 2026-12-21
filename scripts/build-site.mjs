@@ -18,7 +18,7 @@ const served = (rel) => rel === 'index.html' || rel === 'manifest.webmanifest' |
 const files = ['index.html', 'manifest.webmanifest', 'sw.js', ...['css', 'js', 'data', 'icons'].flatMap((sub) => (fs.existsSync(path.join(root, sub)) ? fs.readdirSync(path.join(root, sub)) : []).map((name) => `${sub}/${name}`))]
   .filter((rel) => served(rel) && fs.existsSync(path.join(root, rel)));
 // what index.html loads: a missing file would publish a page that cannot start
-const need = ['index.html', 'css/styles.css', 'js/rnpv.js', 'js/pricecheck.js', 'js/charts.js', 'js/app.js', 'data/meta.js', 'data/companies.js', 'data/categories.js', 'data/value.js', 'data/changes.js', 'data/judgment.js', 'data/mechanisms.js', 'data/registry.js', 'data/targets.js', 'data/events.js', 'data/ai.js', 'data/candidates.js', 'data/opportunities.js', 'js/opportunities.js', 'js/opportunity-view.js',
+const need = ['index.html', 'css/styles.css', 'css/checks.css', 'js/pace.js', 'js/pace-view.js', 'js/trial-changes-view.js', 'js/owners-view.js', 'data/pace.js', 'data/trial-changes.js', 'data/owners.js', 'js/rnpv.js', 'js/pricecheck.js', 'js/charts.js', 'js/app.js', 'data/meta.js', 'data/companies.js', 'data/categories.js', 'data/value.js', 'data/changes.js', 'data/judgment.js', 'data/mechanisms.js', 'data/registry.js', 'data/targets.js', 'data/events.js', 'data/ai.js', 'data/candidates.js', 'data/opportunities.js', 'js/opportunities.js', 'js/opportunity-view.js',
   'js/implied.js', 'js/scenarios.js', 'js/readthrough.js', 'js/readthrough-news.js', 'js/analysis-view.js',
   'css/independent.css', 'data/independent.js', 'js/independent.js', 'js/independent-view.js',
   'css/mispricing.css','js/mispricing.js','js/mispricing-view.js',

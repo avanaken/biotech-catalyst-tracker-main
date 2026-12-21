@@ -10,7 +10,10 @@ A local dashboard that tracks the biotech stocks with the most significant catal
 - **Best-in-class watch**: unapproved drugs, in any class, whose reported results are in line with or ahead of the drug to beat on the class's headline measures. Phase 2 and earlier is shown first. A flag is a reason to look, not a finding.
 - **New mechanisms**: the tracked drugs that work in a way no approved medicine does, ranked by how interesting the mechanism is, with the odds of approval and the rNPV from the company models beside each. Two more views sit beside it: a scan of the trial registry for new targets at any company, and a check of every tracked drug's target against human genetics, with the results due at other companies on the same target.
 - **AI biotechs**: the US-listed drug developers that use AI the most, ranked by a score of how much they use it, each with the model's value of its pipeline; under the ranking, the drugs with AI in their design that belong to other companies, each with a quick rNPV of the drug.
-- **Candidates**: listed companies working on newer types of medicine that the tracker had no full record for when a sweep of ClinicalTrials.gov found them. Each has a quick value, a spending test, the price check, a newness score and a dose check, sorted into three groups by whether the price is below the quick value and stays below it after two years of spending. A company researched in full since then stays on the tab, which says what its full record found. Five more companies were added on request on 15 Dec 2026 under a group of their own, "Other immunotherapy"; they did not come from the sweep.
+- **Candidates**: listed companies working on newer types of medicine that the tracker had no full record for when a sweep of ClinicalTrials.gov found them. Each has a quick value, a spending test, the price check, a newness score and a dose check, sorted into three groups by whether the price is below the quick value and stays below it after two years of spending. A company researched in full since then stays on the tab, which says what its full record found.
+- **Sales pace**: for companies whose drugs on the market carry most of the value, the yearly sales the share price needs after costs, beside the quarterly sales each drug has reported.
+- **Owners**: open-market purchases by officers and directors (by role) and what twelve specialist funds held, beside the tracker's price and value.
+- **Trial record changes**: what changed in companies' trial records on ClinicalTrials.gov since the last copy, with a note on what each change at a covered company means.
 - **Method**: how the list was chosen and how each number is built.
 - **Ask Claude**: questions about the tracker in plain words, answered by Claude through the Claude API from the tracker's own records, with the reader's own API key (see "Ask Claude" below).
 
@@ -29,6 +32,17 @@ The read-through rules have limited coverage and can miss evidence, including re
 ## Scientific opportunities
 
 Open a row for the primary sources, limits of the evidence, next milestone, funding risk and model assumptions. The scenario moves one indication's approval probability up ten percentage points, capped at 100%. It uses the existing engine, including expected development spending, user edits on full models and a separate per-share calculation after financing where available. A negative change is possible. An incomplete scenario receives no sensitivity grade. Scores help prioritize research and never change the company models.
+
+**The model behind a program.** An entry links to one model line: `assetId` names a line in a full company record, `quickDrug` names a drug in a quick record. The quick record is the company's record on the Candidates tab, else a record kept for this page in `data/src/opportunities/quick/<TICKER>.json` (for a company the tracker has no other model for), else the company's first-pass row in `data/src/value/firstpass.json`. All three use the first-pass format and the same engine. A record that carries `reviewed` (a date) is a reviewed quick record: it must also give `review.summary`, `priceNote`, `sources`, and for the linked drug a reason beside each input (`peakSalesBasis`, `posReason`, `launchBasis`, `economics`, `devCostBasis`, and `milestonesBasis` when milestones are counted). `review.range` and `unverified` are optional. The page prints them under "How the value was built" and labels the model "Quick · reviewed". A record kept for this page values one drug only: the company's other products are left out, so the page shows the drug's rNPV and the approval test and never a value per share for the company. A foreign share price is converted to dollars at the rate and date in `priceNote`. For the same reason such a record stays out of the Catalyst analysis views, which show a company value per share; a reviewed first-pass row is a whole-company quick model and appears there with a link to the Value screen. The nightly price refresh does not touch these records.
+
+**Reviewed on 14 Dec 2026.** Seven programs on the Dosing evidence view had no model line. Four now have one:
+
+- **Epcoritamab (Genmab)** is linked to the full record's line for the approved lymphoma uses, $1.57B. The drug is approved, so the approval test does not apply.
+- **ISB 2001 (AbbVie)**, `data/src/opportunities/quick/ABBV.json`: about minus $151M to AbbVie on $775M of peak sales at 25% odds, after the trial cost and the milestones still owed to the licensor.
+- **Gamgertamig in ITP (Lakefront)**, the reviewed first-pass row for LKFT: about minus $101M to Lakefront on $700M of peak sales at 25% odds. Lakefront keeps about 16% of sales as a royalty and pays the early trials, half the registration trials and its share of milestones. The row's other two lines cover warm autoimmune hemolytic anemia and other autoimmune diseases.
+- **HCB101 (HanchorBio, Taiwan 7827)**, `data/src/opportunities/quick/7827.json`: about minus $13M on $200M of peak sales at 5% odds, valued as a royalty from a partner that has not signed. The share price is converted from New Taiwan dollars.
+
+Each was researched by one model, checked input by input by a second and settled by a third; the record says what the second check changed. Three programs stay unmodeled. ETH Zurich's oral iron model has no listed owner to value. BEAM-304 (Beam) and CT1182 (CARsgen) were not reviewed: the research runs for both were stopped by the research model's safeguards, and the work was not done another way.
 
 Run `npm run discover` for leads from ClinicalTrials.gov, PubMed via Europe PMC and the saved registry. Use `npm run discover -- --offline` for the backlog alone. The [weekly review guide](scripts/opportunities-weekly.md) explains verification, scoring and publication. A scheduled review is separate from the daily price refresh. The archive keeps each week's selections and displays current evidence and valuations. After editing the research, run `node scripts/build-data.mjs --strict`, `npm test` and `npm run build`.
 
@@ -163,6 +177,9 @@ data/src/ai/quick/<TICKER>.json   a quick record, in the first-pass format, for 
 data/src/ai/drugs.json            the AI tab's second section: AI-designed drugs owned by other companies, each with a quick model of the drug
 data/src/candidates/candidates.json  the Candidates tab: the registry sweep and each company's research read
 data/src/candidates/quick/<TICKER>.json  a quick record, in the first-pass format, for each company on the Candidates tab
+data/src/pace/pace.json          the Sales pace tab: reported quarterly sales of marketed drugs, a read and notes per company
+data/src/registry-watch/        the Trial record changes tab: snapshot.jsonl (the registry copy the next run compares against), events.json (what changed), read.json (what each change means)
+data/src/owners/owners.json      the Owners tab: insider purchases by role and twelve specialist funds' holdings
 data/src/rnpv-log.json           the daily update's log: one entry per day, written by scripts/rnpv-log.mjs (Daily changes and All changes tabs)
 data/src/rnpv-baseline.json      the valuation as of the last logged day: the next day's "before"
 data/src/sec-ciks.json           each company's SEC number, kept by scripts/news-scan.mjs for the daily news scan
@@ -293,6 +310,39 @@ Two figures that second reviews had been working out by hand, now computed for e
 Limits: the first figure changes only the odds and the second only the lead drug's peak sales; neither adds a drug or a use the record does not model. Both are model output, not forecasts or targets.
 
 Code: `js/pricecheck.js` (the calculation; it calls `js/rnpv.js` and does not change it; a browser script that also loads with `require` in Node). `js/app.js` shows a Price check block on each company page (after the stress test) and the `#/price-check` tab, and caches each company's result until its price or edits change. All companies take well under a second in Node.
+
+## Sales pace
+
+For companies whose drugs on the market carry most of the value, the `#/pace` tab sets the sales the share price needs beside the sales each drug has reported.
+
+- The sum: every marketed drug of the company is scaled together, from today's yearly sales (share 0) to the model's peak (share 1), and bisection finds the share at which the value per share after costs equals the share price. "The price needs 40% of the modelled growth" means each drug ends 40% of the way from today's sales to its modelled peak. Timing, margins, odds and exclusivity dates stay as modelled, and browser edits to a peak are used.
+- Costs: the engine's spending estimate where the record has one. Where the record has only a hand-built value after costs (`gapCase`), which the engine cannot re-price, the record's own cost figures are held fixed in `fixedCosts` (`offUSDm` taken off the equity value, `raiseUSDm` added, `newSharesM` added to the share count). At the model's sales these rebuild the record's headline to within six cents, except Vera, whose headline averages in lower peaks. `alt` carries a second set of costs shown beside the first (Ardelyx: the December 2026 cost cut, which its reviewed after-cost case predates).
+- The trend: the latest quarter times four, growth on the same quarter a year before, the average dollars added per quarter over the past four quarters (or the quarters there are), and the quarter in which that pace reaches what the price needs. New drugs usually slow, so the date is the generous case.
+- The read (`read`, `tone`, `why`, `watch`) is a judgment with a date and does not move with the price. The figures do.
+- The Mispricing analysis tab solves one program at a time (peak, odds or margin). This tab moves all marketed drugs together and compares the answer with reported sales.
+
+Data: `data/src/pace/pace.json`, one entry per company with `lines` keyed by the record's asset id; `quarters` are `[period, US$ millions]`, with a third value `true` when the quarter was worked out as the full year less nine months. Quarterly figures come from each company's results and were checked against the SEC's data service. A new quarter is added by hand. Code: `js/pace.js` (the sums; loads in Node), `js/pace-view.js`, `scripts/build-checks.mjs` (checks the source and writes `data/pace.js`), `test/checks.test.js`.
+
+## Trial record changes
+
+The `#/trial-changes` tab lists what changed in trial records on ClinicalTrials.gov between two copies of the registry, with a note on what each change at a covered company means.
+
+- `scripts/registry-watch.mjs` pulls every company-sponsored Phase 1 to 3 drug trial that is open (about 12,400), compares each with `data/src/registry-watch/snapshot.jsonl` and writes `events.json`: status, phase, sponsor and collaborator changes; a primary completion date that moved by 60 days or more, or was reached; a patient target that moved by 15% and at least 20 patients; a changed primary endpoint (kept as a short hash of its text); trials that closed or stopped; trials registered since. Then it replaces the snapshot. `--dry` prints the counts and writes nothing.
+- The notes in `read.json` are written after each run by reading company statements: whether the change was announced, what it means, how much it matters. The build shows notes only when they were written for the current `events.json`.
+- Nothing is scheduled. `scripts/registry-watch-weekly.md` is the guide for a run.
+- First run: 9 to 13 December 2026. The 9 December copy came from the registry scan and had no completion-date type or endpoint text, so stopped and completed trials were read from the 13 December copy alone.
+
+Limits: a record is what the company told the registry, often weeks late; a moved date is not a failed trial; sponsors are matched to covered companies by name (`data/src/registry-sponsors.json`), so a trial run by a partner under another name can be missed.
+
+## Owners
+
+The `#/owners` tab sets two public records beside the tracker's price and value: open-market purchases by officers and directors (SEC Form 4, code P) and the holdings of twelve specialist funds (13F filings, 30 September 2026 against 30 June).
+
+- Insiders are listed by role only, never by name; `scripts/build-checks.mjs` refuses a role that is not made of role words. Each purchase links to its filing. Awards, option exercises, purchases in an offering and all sales are left out.
+- Funds: for each fund its 40 largest positions plus every new or sold-out position. A fund counts as buying when a position is new or grew by 5% or more in shares, and as selling when it was sold out or cut by 5% or more.
+- "Where the two meet" is worked out in the browser: companies priced below the tracker's value (after costs for a full record, the quick value otherwise) that insiders bought or that more funds bought than sold. Full records come first.
+
+Limits: no index of insider filings could be filtered to drug companies for the whole six months, so about two dozen companies were looked up one at a time; a 13F shows US-listed shares on the quarter's last day, no short positions, and is 45 days old when filed. Data: `data/src/owners/owners.json`, gathered by hand on 13 December 2026; there is no script that refreshes it.
 
 ## Candidates
 

@@ -126,7 +126,7 @@
    "price": 34.5,
    "date": "2026-12-18",
    "week52High": 49.7,
-   "week52Low": 12.43,
+   "week52Low": 12.64,
    "name": "Definium Therapeutics, Inc.",
    "exchange": "NasdaqGS"
   },
@@ -166,7 +166,7 @@
    "price": 47.7,
    "date": "2026-12-18",
    "week52High": 90.75,
-   "week52Low": 43.81,
+   "week52Low": 43.945,
    "name": "Vaxcyte, Inc.",
    "exchange": "NasdaqGS"
   },
@@ -182,7 +182,7 @@
    "price": 77.29,
    "date": "2026-12-18",
    "week52High": 94.98,
-   "week52Low": 37.73,
+   "week52Low": 38.963,
    "name": "CG Oncology, Inc.",
    "exchange": "NasdaqGS"
   },
@@ -205,7 +205,7 @@
   "MLYS": {
    "price": 12.64,
    "date": "2026-12-18",
-   "week52High": 38.4,
+   "week52High": 38.225,
    "week52Low": 12.62,
    "name": "Mineralys Therapeutics, Inc.",
    "exchange": "NasdaqGS"
@@ -350,7 +350,7 @@
    "price": 9.8,
    "date": "2026-12-18",
    "week52High": 15.035,
-   "week52Low": 8.01,
+   "week52Low": 8.08,
    "name": "Zevra Therapeutics, Inc.",
    "exchange": "NasdaqGS"
   },
@@ -557,7 +557,7 @@
   "OCUL": {
    "price": 5.96,
    "date": "2026-12-18",
-   "week52High": 13.21,
+   "week52High": 13.06,
    "week52Low": 5.22,
    "name": "Ocular Therapeutix, Inc.",
    "exchange": "NasdaqGM"
@@ -750,7 +750,7 @@
    "price": 3.78,
    "date": "2026-12-18",
    "week52High": 5.635,
-   "week52Low": 1.77,
+   "week52Low": 1.8,
    "name": "Rezolute, Inc.",
    "exchange": "NasdaqCM"
   },
@@ -821,7 +821,7 @@
   "OLMA": {
    "price": 7.37,
    "date": "2026-12-18",
-   "week52High": 32,
+   "week52High": 29.5,
    "week52Low": 6.235,
    "name": "Olema Oncology, Inc.",
    "exchange": "NasdaqGS"
@@ -838,7 +838,7 @@
    "price": 3.98,
    "date": "2026-12-18",
    "week52High": 6.45,
-   "week52Low": 3.105,
+   "week52Low": 3.13,
    "name": "Atea Pharmaceuticals, Inc.",
    "exchange": "NasdaqGS"
   },
@@ -1046,7 +1046,7 @@
    "price": 10.81,
    "date": "2026-12-18",
    "week52High": 24.89,
-   "week52Low": 2.22,
+   "week52Low": 2.41,
    "name": "SELLAS Life Sciences Group, Inc.",
    "exchange": "NasdaqCM"
   },
@@ -1462,7 +1462,7 @@
    "price": 346.5,
    "date": "2026-12-18",
    "week52High": 382.535,
-   "week52Low": 231.905,
+   "week52Low": 235.605,
    "name": "Krystal Biotech, Inc.",
    "exchange": "NasdaqGS"
   },
@@ -1486,7 +1486,7 @@
    "price": 108.04,
    "date": "2026-12-18",
    "week52High": 130,
-   "week52Low": 70.76,
+   "week52Low": 73.82,
    "name": "Mirum Pharmaceuticals, Inc.",
    "exchange": "NasdaqGM"
   },
@@ -1661,7 +1661,7 @@
   "ALKS": {
    "price": 69.58,
    "date": "2026-12-18",
-   "week52High": 69.795,
+   "week52High": 69.8,
    "week52Low": 27,
    "name": "Alkermes plc",
    "exchange": "NasdaqGS"

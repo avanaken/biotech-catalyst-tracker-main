@@ -2239,5 +2239,47 @@ window.BT.changes = [
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "builtAt": "2026-12-19T23:41:55.550Z",
+  "checked": [
+   "ARWR",
+   "IONS",
+   "ANIP",
+   "UPB",
+   "VNDA"
+  ],
+  "summary": "No model value moved. The FDA accepted Arrowhead's plozasiran application in severe hypertriglyceridemia with priority review and a 2 May 2027 goal date, which confirms what the record already assumed; no result of ANI's offer for Egetis was found after its acceptance period was due to end on 18 Dec.",
+  "totals": {
+   "companies": 0,
+   "assets": 0,
+   "up": 0,
+   "down": 0
+  },
+  "companies": []
+ },
+ {
+  "date": "2026-12-20",
+  "builtAt": "2026-12-21T00:37:14.790Z",
+  "checked": [
+   "AVZO",
+   "CMPS",
+   "KOD",
+   "XFOR",
+   "ZYME",
+   "ARDX",
+   "HCM",
+   "RCUS",
+   "COGT"
+  ],
+  "summary": "No model value moved. A weekend with no filings, price moves or registry changes for tracked companies; five catalysts on file fell due today with no announcement found for any of them (Compass's NDA acceptance, Kodiak's Zenkuda BLA, X4's 4WARD enrollment, Zymeworks' HSR clearance, Avenzo's resale registration).",
+  "totals": {
+   "companies": 0,
+   "assets": 0,
+   "up": 0,
+   "down": 0
+  },
+  "companies": []
  }
 ];

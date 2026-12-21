@@ -8,7 +8,9 @@ window.createAnalysisView = function (ui) {
   const cases = {bear:'Bear',base:'Base',bull:'Bull'};
   const key = (c,a) => c.ticker + ':' + a.id;
   const path = (mode, row) => '#/analysis/'+mode+(row ? '/'+encodeURIComponent(row.c.ticker)+'/'+encodeURIComponent(row.a.id) : '');
-  const companyLink = r => r.quick ? '#/candidates' : '#/company/'+encodeURIComponent(r.c.ticker)+'/'+encodeURIComponent(r.a.id);
+  // A quick record lives on the Candidates tab or, for a company reviewed for the opportunities page, on the Value screen.
+  const quickHome = r => fromValue.has(r.c.ticker) ? ['#/value','Value screen →'] : ['#/candidates','Candidates →'];
+  const companyLink = r => r.quick ? quickHome(r)[0] : '#/company/'+encodeURIComponent(r.c.ticker)+'/'+encodeURIComponent(r.a.id);
   const num = Number.isFinite;
   const pct = n => fmtPct(n,1);
   const signed = (n,unit) => num(n) ? (n>=0.05?'+':n<=-0.05?'−':'')+Math.abs(n).toFixed(1)+unit : '–';
@@ -25,7 +27,9 @@ window.createAnalysisView = function (ui) {
   const tag = (label,cls='') => h('span',{class:'ax-tag '+cls,text:label});
   const measure = (title,value,info,cls='') => div('ax-stat',sub(title),div('num ax-value'+cls,value),info && sub(info));
   const seen = new Map(entries.map(r=>[r.ticker+':'+(r.assetId||r.quick?.id),r]));
-  const quick = entries.filter(r=>r.quick && !companies.some(c=>c.ticker===r.ticker));
+  // A record kept for the opportunities page values one drug and gives no company value, so it stays out of these views.
+  const quick = entries.filter(r=>r.quick && r.quick.from!=='review' && !companies.some(c=>c.ticker===r.ticker));
+  const fromValue = new Set(quick.filter(r=>r.quick.from==='value').map(r=>r.ticker));
   const universe = companies.concat([...new Map(quick.map(r=>[r.ticker,r.quick.company])).values()]);
   const catalogue = new Map(categories.map(cat=>[cat.id,cat]));
   const drafts = new Map();
@@ -429,7 +433,7 @@ window.createAnalysisView = function (ui) {
         const model=basis==='after'?y.base.spending?.perShareAfter:y.base.perShare;
         return {cells:[
           div('',h('strong',{text:y.c.ticker+' · '+a.drug}),sub(a.indication),sub(a.stage+(y.quick?' · Quick model':'')),
-            jump(companyLink(y),y.quick?'Candidates →':'Company model →'),sources(y)),
+            jump(companyLink(y),y.quick?quickHome(y)[1]:'Company model →'),sources(y)),
           div('',div('ax-inline',tag(l.strength),h('strong',{text:l.kind})),text(l.reason),sub(l.caution)),
           div('',text(l[stress.outcome]), y.k&&sub('Next · '+(y.k.dateLabel||fmtDate(y.k.date))+' · '+y.k.type),
             !y.quick && !z.approved && jump(path('scenarios',y),'Model this catalyst →')),
