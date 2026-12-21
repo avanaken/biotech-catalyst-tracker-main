@@ -1745,6 +1745,14 @@
    "week52Low": 6.53,
    "name": "Avalo Therapeutics, Inc.",
    "exchange": "NasdaqCM"
+  },
+  "RNA": {
+   "price": 7.04,
+   "date": "2026-12-21",
+   "week52High": 16.77,
+   "week52Low": 6.1,
+   "name": "Atrium Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   }
  },
  "categoryMap": {
@@ -2056,6 +2064,7 @@
   "XNCR",
   "ZLAB",
   "ZVRA",
-  "ZYME"
+  "ZYME",
+  "RNA"
  ]
 }

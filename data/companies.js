@@ -122229,6 +122229,642 @@ window.BT.companies = [
   "factChecked": true,
   "list": "value",
   "valueCase": {
+   "whyCheap": "The shares fell from a high close of $16.54 on 4 Mar 2026, the week after the spin-off, to a low close of $6.31 on 16 Dec 2026; the October 2026 placement was priced at $7.93, and those shares became freely saleable on 7 Dec 2026. At $7.04 the market value of $151.9M is about half the pro forma cash of $293.6M. Nothing in the fact files shows a setback at ATR 1072 or ATR 1086; the weight on the shares is the cost of getting to human data, the September 2026 Phase 3 miss of Avidity's lead drug on the same platform, and a holder base that turned over (T. Rowe Price and RA Capital sold most of their stakes after March 2026). The model gives $12.38 a share, a little less than the cash of $12.69 a share, but $4.55 after the overhead and research the drug lines leave out and the raise they need, so the price is above the value after costs.",
+   "marketFears": [
+    "The platform does not deliver enough siRNA to human heart muscle",
+    "The cash is spent on research before any drug proves itself",
+    "Novartis can use the same platform in heart disease, and Avidity can take the platform patents back",
+    "Small diseases with no agreed approval path",
+    "More equity at low prices from 2028"
+   ],
+   "trapRisks": [
+    "The first biopsies show little knockdown: ATR 1072 then counts for nothing and the value falls to $11.14 a share before costs and $4.25 after them.",
+    "Even with approval of ATR 1072 certain the value after costs is $6.99, just below the price, because the yearly spending to a 2034 cut-off is large against two small markets.",
+    "A raise of about $510M at today's price would be about 72M new shares, more than three times today's count; at a lower price it would be more.",
+    "BMS ends a programme at will: the $10M the record counts for its next two payments goes, and so do the later milestones the record leaves out.",
+    "Avidity asks for the platform patents after BMS's target selection, and Novartis develops rival heart medicines on the same platform."
+   ],
+   "financing": "Pro forma cash $293.6M at 30 Sep 2026 with no debt; guided through 2028. Operating cash use was $60.4M in nine months ($25.3M in Q3). The only raise since the spin-off is the October 2026 placement: $50.0M gross at $7.93 (about $46.5M net), with pre-funded warrants for Baker Bros. funds. No shelf or at-the-market programme exists; a shelf on Form S-3 needs 12 months of reporting, so about March 2027 at the earliest (my inference). On the model's inputs the company needs about $805M from 30 Sep 2026 to mid-2034 (yearly spending in cash about $515M and development of both drugs $290M), a shortfall of about $510M: about 72.4M shares at $7.04. Not counted as cash: future BMS and Lilly milestones, which are contingent; $10M for the two nearer BMS payments is in other assets.",
+   "closesGap": [
+    {
+     "event": "First annual report with cash at 31 Dec 2026 (my estimate)",
+     "date": "2027-03-31"
+    },
+    {
+     "event": "IND filing for ATR 1086 (guided 2027)",
+     "date": "2027-09-30"
+    },
+    {
+     "event": "Corventis initial proof-of-concept data, heart biopsies (guided 2H 2027)",
+     "date": "2027-10-31"
+    },
+    {
+     "event": "Corventis primary completion (registry, May 2028)",
+     "date": "2028-05-31"
+    }
+   ],
+   "verdict": "Not cheap on closer look",
+   "verdictReason": "The model's equity value is $286.4M, $12.38 per diluted share against $7.04 (+76%), but all of it is cash: $293.6M ($12.69 a share), with the two drugs at -$17.2M together after their costs and $10M for the two nearer BMS payments. After about $71M a year of overhead and research to mid-2034 and a $510M raise it is $4.55 (-35%); the stress test gives $13.12, and $4.05 with the costs as well. With approval of ATR 1072 certain the value after costs is $6.99, just below the price, and at the record's odds the price needs ATR 1072 peak sales of about $2,000M. So the discount to cash is about the cash the plan will spend, not a gap the model says will close. The read is not cheap; it changes if the 2027 biopsies show strong knockdown in human heart, which would lift the odds of ATR 1072 and of the platform."
+  },
+  "longTermAssets": {
+   "checked": true,
+   "grade": "Unproven",
+   "anchorAsset": "ATR 1072, anti-TfR1 antibody-siRNA conjugate against PRKAG2, PRKAG2 syndrome",
+   "reason": "No drug has human data: ATR 1072 dosed its first patient in October 2026 and ATR 1086 is before the clinic. If the platform reaches human heart muscle, both are first-in-disease medicines for genetic heart diseases with patents and biologic exclusivity to about 2044 to 2046, so they would last; but both markets are small, the approval path is not agreed, and Novartis may use the same platform. The partnerships with BMS and Lilly are owned and run by the partners. Graded Unproven.",
+   "exclusivityThrough": "2044",
+   "threats": [
+    "No useful delivery to human heart muscle",
+    "Novartis develops rival heart medicines on the same platform",
+    "Cash spent before a drug proves itself"
+   ]
+  },
+  "gapCase": null,
+  "spending": {
+   "date": "2026-12-21",
+   "checked": true,
+   "annualUSDm": 71,
+   "annualBasis": "From the Q3 2026 accounts, the first full quarter at the company's steady size. Research and development was $13.796M: outside costs for ATR 1072 $2.041M and ATR 1086 $3.085M, which the model charges as the drugs' development and are left out here; other programmes $0.032M, unallocated outside costs $2.084M, staff $4.543M and facilities and other $2.011M = $8.670M a quarter, about $34.7M a year, which covers the two undisclosed research programmes, platform work, the research owed to BMS and the company's own scientists on ATR 1072 and ATR 1086 (no split given; my development costs are outside costs only, so nothing is counted twice). General and administrative $8.154M a quarter, about $32.6M a year (Q1 2026's $20.3M held one-off spin-off costs and is not used). Selling, market access and medical affairs before launch: about $30M over 2030 to 2032 (my estimate), spread over the 7.6 years to mid-2034 = about $4M a year. Total $34.7M + $32.6M + $4M = about $71M a year. Stock compensation was $1.125M in Q3, about $4.5M a year; without it about $66.5M and a value after costs of $4.79. Interest on the cash (about $2.4M of other income in Q3) is not counted, as the tracker counts the cash at face value. Cross-check: at the Q3 total of $22.0M a quarter (about $88M a year, all costs including the drug programmes) $293.6M would last about 3.3 years, to about early 2030; the company guides only through 2028, which suggests spending will rise as the trials grow (my inference).",
+   "untilYear": 2034.5,
+   "untilBasis": "ATR 1072 is modelled to launch in mid-2032 (2032.5): Corventis completes in October 2028, a registrational trial would read out about 2031 and the review would follow. The tracker charges overhead to two years after the first launch, so to 2034.5, 7.6 years from the valuation date. This charges eight years of a company with no product, which is why the value after costs sits far below cash.",
+   "raiseUSDm": 510,
+   "raiseBasis": "From 30 Sep 2026, the date of the pro forma cash, to 2034.5 is 7.75 years. Spending in cash: about $66.5M a year ($71M less about $4.5M of stock compensation) x 7.75 = about $515M. Development of both drugs, not weighted by odds: ATR 1072 $140M and ATR 1086 $150M = $290M. Need about $805M against $293.6M: a shortfall of about $511M, entered as $510M. Contracted inflows: none. The BMS and Lilly milestones are contingent; the two nearer BMS payments counted in other assets (about $16M expected before discounting) are left out of the schedule, and with them the raise would be about $495M and the value after costs $4.49. On the model's even spread (about $66.5M a year of spending in cash plus about $45M a year of development) the cash lasts about 2.6 years, to about mid-2029; the company guides through 2028. At $7.04 the raise is about 72.4M new shares, about 3.1 times the diluted count; the tracker counts them at the price because it is below the model value. With no raise the value after costs is -$3.25; at twice the raise $5.62. A larger raise lifts the value after costs here, because the new shares are counted at the share price, which is above what a share is worth after the spending; so the cautious figure is the smaller raise. With development weighted by the model's odds (about $92M in place of $290M) the raise would be about $315M and the value after costs $3.53. Every version is below the price."
+  },
+  "pipelinePromise": {
+   "date": "2026-12-21",
+   "checked": true,
+   "grade": "Early signal",
+   "assetId": "atr-1072-prkag2-syndrome",
+   "drug": "ATR 1072",
+   "indication": "PRKAG2 syndrome",
+   "stage": "Phase 1",
+   "evidence": "Animal data only. In mice a single dose of the surrogate given after disease had set in reversed heart glycogen within four weeks, reduced heart weight and wall thickness and improved the PR interval; in monkeys it gave durable knockdown in heart tissue and a 9-month toxicology study found no dose-limiting toxicity. The first patient was dosed in October 2026.",
+   "vsStandard": "No drug treats PRKAG2 syndrome; care is pacemakers, arrhythmia and heart failure treatment. No other drug is in trials for it.",
+   "mechanism": "Silencing a disease gene with siRNA is proven in the liver (several approved medicines) but not in heart muscle; delivery by an anti-TfR1 antibody is proven in human skeletal muscle by Avidity but not in heart.",
+   "path": "Corventis Part A biopsies, then Part B; no registrational design or endpoint agreed. Precedents in rare heart muscle diseases rest on heart muscle mass in 12- to 26-patient trials.",
+   "risk": "The platform may not reach human heart muscle in useful amounts; the trial is small, open-label and has no control.",
+   "provesIt": {
+    "event": "Corventis initial proof-of-concept data, heart biopsies (guided 2H 2027)",
+    "date": "2027-10-31"
+   }
+  },
+  "ticker": "RNA",
+  "name": "Atrium Therapeutics, Inc.",
+  "exchange": "Nasdaq",
+  "hq": "San Diego, California",
+  "website": "https://atriumtherapeutics.com",
+  "status": "independent",
+  "statusNote": "Spun out of Avidity Biosciences on 26 Feb 2026, the day before Novartis completed its purchase of Avidity: Avidity holders received one Atrium share for every ten Avidity shares (15,514,966 shares), and Atrium began trading on the Nasdaq Global Select Market as RNA on 27 Feb 2026. Avidity, now owned by Novartis, holds no Atrium shares. No acquisition, merger, tender offer, strategic review or activist was found in the EDGAR filing list to 21 Dec 2026. The licence with Avidity limits what a buyer could do: for five years Atrium may work only on heart medicines and the BMS and Lilly products; Avidity has a ten-year right of first negotiation on anything else; Avidity can ask for the delivery platform's patents to be moved to it after BMS's target selection ends or before a change of control of Atrium (Atrium keeps a royalty-free licence for its fields); and Novartis, through Avidity, holds a non-exclusive royalty-free licence to use the platform for any heart medicine, so it can compete directly. Largest holders at 16 Nov 2026: Sessa Capital 9.5%, Sirenia Capital 8.8%, BlackRock 5.3% and abrdn funds 5.3%; Baker Bros. funds hold all 1,134,930 pre-funded warrants. The chief financial officer bought 35,000 shares on the market on 20 Nov 2026 at $7.13.",
+  "profile": "clinical_stage",
+  "oneLiner": "Atrium, spun out of Avidity in February 2026, makes antibody-siRNA conjugates aimed at the heart; its first drug, ATR 1072 for PRKAG2 syndrome, began a Phase 1/2 in October 2026, with first proof-of-concept data guided for the second half of 2027.",
+  "whyOnList": "Added on request on 21 Dec 2026. At $7.04 (the 21 Dec 2026 close; the 18 Dec close was $6.77) the market value is $151.9M on 21.57M shares ($159.9M with the pre-funded warrants), about half the company's pro forma cash of $293.6M at 30 Sep 2026, so the market gives the drugs and partnerships a value of about -$141.7M: it expects much of the cash to be spent. The model values ATR 1072 at -$1.2M and ATR 1086 at -$15.9M after their development costs, and the two nearer BMS milestone payments at $10M, so the shares come to $12.38 (+76%), a little less than the cash of $12.69 a share. After the overhead and research the drug lines leave out (present value $361.7M) and the 72.4M new shares a $510M raise would take at today's price, the value is $4.55 (-35%). The next year turns on Corventis's first heart-biopsy data in the second half of 2027.",
+  "therapeuticAreas": [
+   "Cardiovascular"
+  ],
+  "market": {
+   "price": 7.04,
+   "priceDate": "2026-12-21",
+   "marketCapUSDm": 152,
+   "sharesBasicM": 21.57,
+   "sharesDilutedM": 23.14,
+   "sharesNote": "Basic: 21,571,507 common shares at 2 Nov 2026 (Q3 10-Q cover) and the same at 16 Nov 2026 (prospectus of 7 Dec 2026): 15,514,966 distributed in the spin-off, plus 1,590,677 make-whole shares for holders of Avidity options and units, less 704,520 withheld for tax on 18 Sep 2026, plus 5,170,384 sold in the private placement that closed on 9 Oct 2026 (the 8-K of 8 Oct 2026 said 22,276,027; the 8-K/A of 9 Oct corrected it). Diluted 23.14M: the basic count, plus 1,134,930 pre-funded warrants at $0.001 (counted as shares; all held by Baker Bros. funds; the prospectus gives 22,706,437 with them exercised), plus about 433,000 restricted stock units at 30 Sep 2026 counted in full. About 967,000 options add nothing by the treasury-stock method: the grants found in Form 4s are at $14.30 and $14.75, about twice the price; the weighted exercise price of all options was not found, but the lowest close up to 30 Sep 2026 was $8.19 (24 Sep 2026; Yahoo price history), so every option granted at the market price by then has a strike of $8.19 or more. No other warrants, no convertible debt and no preferred stock. Every option and unit converted: about 24.11M.",
+   "cashUSDm": 293.6,
+   "cashDate": "2026-09-30",
+   "debtUSDm": 0,
+   "debtNote": "No borrowings or convertible notes at 30 Sep 2026. Deferred revenue of $42.37M ($9.45M current, $32.92M non-current), all from BMS's 2023 upfront payment, is not debt: it is research work owed to BMS, whose cost is in the yearly spending. Lease liability $0.68M; a new lease signed in October 2026 for the San Diego space to November 2029 has about $8.2M of payments, in the yearly spending. Nothing is owed to Avidity or Novartis under the licence, which is royalty-free both ways.",
+   "quarterlyOpexUSDm": 22,
+   "runwayGuidance": "12 Nov 2026 (Q3 release): pro forma cash of $293.6M is expected to fund operations through 2028. Earlier: 'through key clinical proof-of-concept milestones' (14 May 2026), 'through mid-2028' (13 Aug 2026) and 'through 2028' (8 Oct 2026, with the placement). The 10-Q itself says at least 12 months from filing. No at-the-market programme or shelf registration exists (EDGAR to 21 Dec 2026).",
+   "ltmRevenueUSDm": 38,
+   "consensusPriceTargetUSD": 20,
+   "analystRatingSummary": "WallStreetZen (secondary source, read 21 Dec 2026): 3 analysts with targets, average $20.00, range $15.00 to $25.00. Reported separately: Roth Capital began at $15.00 (22 Oct 2026); H.C. Wainwright cut its target from $25 to $20 on 28 Oct 2026; Cantor Fitzgerald ($25, June 2026), Wells Fargo ($25, March 2026) and Leerink Partners (May 2026, target not found) cover it, per web snippets not opened. Leerink, Cantor, Barclays and Wells Fargo were placement agents on the October 2026 placement. Pages showing 18 analysts and an average near $58 mix in Avidity's history under the same ticker and are not used. Revenue figures: the $38.0M is the nine months to 30 Sep 2026, all from BMS (two $15.0M milestones and $8.0M of research services); no forecasts found.",
+   "week52High": 16.77,
+   "week52Low": 6.1
+  },
+  "valuation": {
+   "discountRatePct": 12,
+   "otherAssetsUSDm": 10,
+   "otherAssetsNote": "Counted, $10M after tax, my estimate and kept small: the two nearer Bristol Myers Squibb (BMS) payments whose size the payments of 2026 indicate. The agreement, signed by Avidity in November 2023 and assumed by Atrium, covers up to five targets, with up to about $1.35B of research and development milestones, about $825M of commercial milestones and royalties from high single digits to low teens; BMS pays for all clinical work. Two $15.0M milestones were earned in 2026, one for delivering a development candidate (Q1) and one for delivering a lead compound (Q3), for undisclosed heart indications; neither the targets nor how many of the five have been chosen are disclosed, no filing gives the amount, trigger or date of any later milestone, and the 10-Q treats all of them as fully constrained. (1) The programme with the lead compound: a development-candidate milestone of $15.0M, the amount paid for the first programme's candidate (assuming the same schedule for each target), at 60% about early 2028, worth about $7.8M today at 12%. (2) The programme with the development candidate: a milestone when BMS starts human testing, amount not disclosed, taken at $15.0M (no more than either payment so far) at 45% about early 2029, about $5.2M; the odds are below even because BMS must first finish the preclinical work and would probably wait for the Corventis biopsies, which test the same delivery to the heart (my inference). Together about $13M before tax and $10M after 21% tax. Not counted, as in most of the tracker's records where no filing sizes or dates a partner payment (Janux's BMS and Merck milestones, for example): BMS milestones from Phase 2 on and its royalties, since the targets are not disclosed and no sales can be estimated; the three BMS targets not yet chosen, if any; and everything from Eli Lilly. Lilly's agreement (signed by Avidity in April 2019, up to six targets in immunology; per target up to $60.0M of development, $140.0M of regulatory and $205.0M of commercial milestones, and royalties from mid-single digits to low teens) has one target in the clinic, which paid $10.0M in August 2025; Lilly paid nothing in 2026, and the filings and releases read neither name the target nor report progress since, so no payment can be dated. As a guide, a $15M Lilly milestone at 50% about the end of 2028 would be worth about $4.7M after tax, $0.20 a share, and each $10M of partner value adds $0.43 a share before costs and about $0.10 after. Both partners can end a programme or the agreement at will. If Avidity takes ownership of the delivery platform, which its licence allows after BMS's target selection ends or before a change of control, Atrium keeps an exclusive royalty-free licence for the BMS and Lilly products, so that step would not remove this income. The first draft counted $55M (BMS $40M, Lilly $15M), which put $600M of peak sales and 7% odds of approval on each of two BMS programmes with no source for either; at $55M the model value would be $14.32 a share ($5.02 after costs), and at zero $11.95 ($4.44). The $15.0M milestone earned in Q3 2026 is in the pro forma cash and is not counted again. Atrium pays its own research costs for BMS (renegotiated if they are expected to pass $40.0M); they are in the yearly spending. The $42.4M of deferred revenue is not counted as an asset or a debt. Not counted: the two undisclosed rare cardiomyopathy research programmes (next candidate in 2027; their cost is in the yearly spending), and tax losses: the accumulated deficit since the spin-off was only $12.3M at 30 Sep 2026; the tracker does not value tax losses. Avidity's licence to Atrium and Atrium's licences to Avidity are royalty-free, so nothing is owed either way."
+  },
+  "thesis": {
+   "bull": [
+    "The market value is about half the pro forma cash of $293.6M, so the price gives ATR 1072, ATR 1086, two research programmes and the BMS and Lilly partnerships a value well below zero; BMS has already paid $30.0M in 2026 for two milestones.",
+    "ATR 1072 is the first drug in trials for PRKAG2 syndrome, a dominant genetic heart disease with only symptomatic care, about 1,000 to 2,000 US patients by the company's count, and a gene that can be measured directly: Part A of Corventis takes heart biopsies, so the first data in the second half of 2027 should show whether the drug reaches the heart muscle and lowers PRKAG2.",
+    "In mice ATR 1072's surrogate reversed glycogen build-up, heart thickening and ECG changes after disease had set in, and ATR 1086's surrogate kept all lethal PLN R14/R14 mice alive past 20 weeks; monkeys showed about 80% PLN knockdown for over three months and a 9-month toxicology study found no dose-limiting toxicity for ATR 1072.",
+    "Cash is guided to last through 2028, past the first ATR 1072 data, the ATR 1086 IND and the next candidate, all due in 2027."
+   ],
+   "bear": [
+    "No drug made on this platform has been measured in human heart tissue; Avidity's human data are in skeletal muscle, and its lead drug del-desiran missed the primary endpoint of its Phase 3 in myotonic dystrophy (8 Sep 2026).",
+    "Both diseases are small and the approval path is unclear: PRKAG2 syndrome is about 1% of hypertrophic cardiomyopathy, no regulator has agreed an endpoint, and the nearest precedents (Danon disease and Friedreich ataxia heart disease) rest on heart muscle mass in small trials.",
+    "Novartis, through Avidity, can use the same platform for any heart medicine royalty-free, Avidity can take the platform's patents back on request, and AstraZeneca's AZD4063 is already in a Phase 1 in PLN R14del in the Netherlands.",
+    "Human genetics warns against removing most phospholamban: both people known to have two copies of a stop mutation, and so none of the protein, developed dilated cardiomyopathy and needed transplants at 16 and 27 (Journal of Clinical Investigation, 2003), and ATR 1086 lowers the normal copy as well as the faulty one.",
+    "The company spends about $88M a year at the Q3 2026 rate; the overhead and research the drug lines leave out has a present value of $361.7M to the modelled launch plus two years, so on the model's inputs the cash runs out around 2029 and about $510M more is needed.",
+    "Shares from the October 2026 placement (6.3M with the warrants) became freely saleable on 7 Dec 2026, and the price fell to a low close of $6.31 on 16 Dec 2026, below the $7.93 placement price."
+   ],
+   "keyDebate": "Is about $151.9M for a company with $293.6M of pro forma cash a discount on cash that will be kept, or a fair price for cash that will be spent? The drug lines are worth little until human heart data exist: the model gives ATR 1072 -$1.2M and ATR 1086 -$15.9M after development costs ($231.8M and $91.2M if approval were certain). The value per share is $12.38 before costs and $4.55 after them; the first heart biopsies from Corventis in the second half of 2027 decide which way it goes."
+  },
+  "catalysts": [
+   {
+    "date": "2027-03-31",
+    "windowEnd": "2027-03-31",
+    "dateLabel": "By about 31 Mar 2027 (my estimate)",
+    "certainty": "estimated",
+    "event": "First annual report (10-K) and full-year 2026 results, with cash at 31 Dec 2026 and any change to the runway",
+    "assetId": null,
+    "type": "Financial results",
+    "importance": "low",
+    "posPct": 80,
+    "winLooksLike": "Cash at or above about $270M at 31 Dec 2026 and the runway still through 2028 or later.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526458459/d692180dex991.htm"
+   },
+   {
+    "date": "2027-06-30",
+    "windowEnd": "2027-12-31",
+    "dateLabel": "2027 (guided; no quarter given)",
+    "certainty": "guided",
+    "event": "Next development candidate chosen from two undisclosed rare cardiomyopathy programmes",
+    "assetId": null,
+    "type": "Pipeline",
+    "importance": "low",
+    "posPct": 75,
+    "winLooksLike": "A named target and disease with a genetic cause, and a path to an IND within about 18 months.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526458459/d692180dex991.htm"
+   },
+   {
+    "date": "2027-09-30",
+    "windowEnd": "2027-12-31",
+    "dateLabel": "2027 (guided; no quarter given)",
+    "certainty": "guided",
+    "event": "IND filing for ATR 1086 in PLN cardiomyopathy",
+    "assetId": "atr-1086-pln-cardiomyopathy",
+    "type": "Regulatory",
+    "importance": "medium",
+    "posPct": 70,
+    "winLooksLike": "The IND filed and cleared with no hold, and a first trial in PLN variant carriers with a heart-biopsy measure of PLN knockdown.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526458459/d692180dex991.htm"
+   },
+   {
+    "date": "2027-10-31",
+    "windowEnd": "2027-12-31",
+    "dateLabel": "2H 2027 (guided)",
+    "certainty": "guided",
+    "event": "Corventis initial proof-of-concept data for ATR 1072: Part A heart biopsies (siRNA in heart tissue, PRKAG2 mRNA) and safety across three dose levels",
+    "assetId": "atr-1072-prkag2-syndrome",
+    "type": "Phase 1 readout",
+    "importance": "high",
+    "posPct": 50,
+    "winLooksLike": "siRNA measured in human heart tissue with a clear, dose-related fall in PRKAG2 mRNA (my bar: about half or more), no serious safety signal, and early signs on heart thickness or the ECG.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526458459/d692180dex991.htm"
+   },
+   {
+    "date": "2027-11-22",
+    "windowEnd": "2027-11-22",
+    "dateLabel": "22 Nov 2027 (registry, estimated primary completion; results would follow)",
+    "certainty": "estimated",
+    "event": "AstraZeneca's PULSE Phase 1 of AZD4063 in PLN R14del carriers completes: the first human test of lowering phospholamban in the heart, with PLN mRNA measured in heart biopsies",
+    "assetId": "atr-1086-pln-cardiomyopathy",
+    "type": "Competitor readout",
+    "importance": "low",
+    "posPct": 50,
+    "winLooksLike": "A clear fall in PLN mRNA with no worsening of heart function would show that people tolerate the approach, which ATR 1086 needs as well; it would also put a rival given under the skin about two years ahead (the 50% is my estimate).",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07241104"
+   },
+   {
+    "date": "2028-03-31",
+    "windowEnd": "2028-12-31",
+    "dateLabel": "2028 (my estimate)",
+    "certainty": "estimated",
+    "event": "Equity raise: cash is guided through 2028, and on the model the company needs about $510M more before the first launch plus two years",
+    "assetId": null,
+    "type": "Financing",
+    "importance": "medium",
+    "posPct": 70,
+    "winLooksLike": "Money raised after good Corventis data at a price above the $7.93 of the October 2026 placement, or a partner paying for ATR 1072 or ATR 1086.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526458459/d692180dex991.htm"
+   },
+   {
+    "date": "2028-05-31",
+    "windowEnd": "2028-10-31",
+    "dateLabel": "May 2028 (registry, estimated primary completion; study completion October 2028)",
+    "certainty": "estimated",
+    "event": "Corventis primary completion: Part B, about 25 patients at the chosen dose for up to 48 weeks, with heart structure and function as exploratory measures",
+    "assetId": "atr-1072-prkag2-syndrome",
+    "type": "Trial milestone",
+    "importance": "medium",
+    "posPct": 40,
+    "winLooksLike": "Falls in heart muscle mass or wall thickness and steadier conduction on the ECG, enough to agree a registrational design with the FDA.",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07738107"
+   }
+  ],
+  "assets": [
+   {
+    "id": "atr-1072-prkag2-syndrome",
+    "drug": "ATR 1072",
+    "brand": "none yet",
+    "codes": "ATR 1072 (mATR 1072 is the mouse surrogate)",
+    "indication": "PRKAG2 syndrome (PRKAG2 cardiac syndrome, a glycogen-storage heart disease that mimics hypertrophic cardiomyopathy), adults",
+    "modality": "antibody-siRNA conjugate (antibody-oligonucleotide conjugate, AOC)",
+    "target": "PRKAG2 mRNA (the gamma-2 subunit of AMP-activated protein kinase, AMPK)",
+    "mechanism": "A small interfering RNA (siRNA) that silences PRKAG2 messenger RNA, joined to a monoclonal antibody against transferrin receptor 1 (TfR1) that carries it into heart muscle cells. Lowering the faulty AMPK gamma-2 subunit is meant to normalise AMPK activity and stop the build-up of glycogen that thickens the heart and disturbs its electrical conduction. Given by vein every 6 weeks at a flat dose equivalent to 0.5, 1.0 or 2.0 mg/kg.",
+    "stage": "Phase 1",
+    "stageDetail": "Corventis (NCT07738107), an open-label Phase 1/2: the FDA cleared the IND on 14 Jul 2026, Health Canada issued a No Objection Letter (date not stated), the registry gives the start as 14 Sep 2026 and the company announced the first patient dosed on 27 Oct 2026. Part A, about 12 patients, three ascending doses every 6 weeks for up to 8 doses, with heart biopsies; Part B, about 25 at the chosen dose. About 37 adults in all; four US sites recruiting on 21 Dec 2026, though the company calls the trial global. Initial proof-of-concept data are guided for the second half of 2027; the registry gives primary completion in May 2028 and completion in October 2028. Tracked as Phase 1 because no patient data exist yet. No pivotal design, filing date or regulatory endpoint has been announced.",
+    "designations": "None found: no orphan, Fast Track, Breakthrough or rare pediatric designation is mentioned in the prospectus of 7 Dec 2026 (parts read) or the releases of July, October and November 2026; the FDA designation database was not searched.",
+    "rights": "Owned worldwide by Atrium. The programme moved from Avidity at the spin-off. Avidity keeps a substantial part of the underlying intellectual property and data and licenses it to Atrium for heart medicines, non-exclusive and royalty-free; Atrium owns one granted US patent on ATR 1072. No partner, no royalty or milestone owed. Novartis, through Avidity, may use the same platform for heart medicines.",
+    "econ": {
+     "type": "owned",
+     "netMarginPct": 56,
+     "note": "My estimate. Sold by Atrium in the US (about 83% of the modelled sales) at about 62%: a rare-disease medicine for a few hundred patients managed by specialist heart centres, with the tracker's 60 to 70% range for an owned specialty drug, less a little for the cost of making an antibody conjugate (Dyne's conjugates in this tracker use 60%). Outside the US (about 17%) at about 30% through a partner or distributor, as the company has no plan there: 0.83 x 62 + 0.17 x 30 = about 56%. No royalty is owed: the licence from Avidity is royalty-free. The engine ramps the margin over the first three years on the market. At 62% on both lines the value is $12.60 a share."
+    },
+    "peakSalesUSDm": 290,
+    "peakSalesBasis": "My estimate, from the bottom up; no market size, price or forecast exists from the company or analysts. Patients: the company says 1,000 to 2,000 people in the US have PRKAG2 syndrome (launch release, 27 Feb 2026, 'at least' in the July 2026 release; method not stated) and that genetic testing laboratories have found close to 2,000 people with a PRKAG2 mutation; PRKAG2 syndrome is about 1% of hypertrophic cardiomyopathy (prospectus). Independent counts are small: a Finnish national cohort of 382 HCM patients found PRKAG2 or GLA variants in 3. I take about 2,000 diagnosed US patients, the company's upper figure. Eligible on the likely label (adults with signs of disease, ejection fraction not badly reduced, as in the trial): about 60%, 1,200 (my estimate). Treated at peak: about half, 600 (my estimate; the disease is diagnosed by genetic test, care is only symptomatic, patients are followed in specialist centres, but the drug is an infusion every 6 weeks and some carriers have mild disease). Price: about $400,000 net a year (my estimate). Amvuttra, an RNA medicine for a far larger heart disease (ATTR cardiomyopathy), lists at about $476,000 a year; Myqorzo for obstructive HCM lists at $108,400 and Camzyos launched at $89,500, but those serve tens of thousands of patients; an ultra-rare dominant disease with no treatment supports a price near the top of that range. US: 600 x $0.4M = $240M. Outside the US: about $50M, a small and clearly labelled placeholder (no European or worldwide prevalence was found, the company has no plan or partner there; about 270 patients at about $185,000). Total about $290M, about 870 patients on drug worldwide. Range $145M (half the patients or half the price) to $580M (twice either). Peak sales at half: $11.51 a share; at twice: $14.11; at a price a third lower ($210M): $11.90.",
+    "currentAnnualSalesUSDm": null,
+    "launchYear": 2032.5,
+    "yearsToPeak": 5,
+    "loeYear": 2044.5,
+    "loeBasis": "My estimate. ATR 1072 has one granted US patent on the PRKAG2 programme, expected to expire in 2044 to 2045 before any extension; the platform's 14 patent families (16 issued US patents) and pending applications run to 2037 to 2046 (prospectus). As an antibody conjugate it would most likely be licensed as a biologic, which brings 12 years of reference-product exclusivity from approval (to about 2044.5 on a launch in mid-2032); orphan exclusivity would add nothing beyond that (7 years US, 10 years EU), and no orphan designation was found. A patent term extension is capped at 14 years from approval. I set 2044.5, where the patent and the biologic exclusivity meet; the engine applies its slower decline for antibodies and RNA medicines after that. To 2046.0: $12.47 a share.",
+    "remainingDevCostUSDm": 140,
+    "milestonesUSDm": 0,
+    "pos": {
+     "nextCatalystPct": 50,
+     "approvalPct": 12,
+     "baseRatePct": 10,
+     "rationale": "Base rate for Phase 1 about 10% (the tracker's rule, scripts/rnpv-daily-prompt.md). Up, about 5 points: a single-gene dominant disease with a clear cause, a target that can be measured directly in heart biopsies, a mouse model in which a single dose reversed glycogen build-up, heart thickening and ECG changes after disease had set in, durable knockdown in monkey heart, and a 9-month monkey toxicology study with no dose-limiting toxicity; rare genetic diseases succeed more often than the average drug. Down, about 3 points: no medicine on this platform has been measured in human heart tissue (Avidity's human data are in skeletal muscle, and its lead drug missed its Phase 3 primary endpoint, a measure of hand function, in September 2026; the fact files hold nothing on delivery or knockdown in that trial); silencing PRKAG2 also lowers the normal copy of the gene; no regulator has agreed an endpoint (the nearest precedents, Danon disease and Friedreich ataxia heart disease, use heart muscle mass in trials of 12 to 26 patients); and the trial is small and open-label. Result 12%. Next catalyst: the first proof-of-concept data in the second half of 2027, 50% (my estimate) that they show siRNA in heart tissue and a clear fall in PRKAG2 mRNA without a safety problem. With 22%: $12.88 a share; with 6%: $12.08."
+    },
+    "clinical": {
+     "keyTrial": "Corventis (NCT07738107): open-label, non-randomised Phase 1/2 in adults aged 18 to 65 with a pathogenic, likely pathogenic or uncertain PRKAG2 variant and signs of disease; excludes NYHA class IV, ejection fraction below 45% and recent heart events. Part A: three ascending dose levels (about 4 evaluable a cohort), every 6 weeks for up to 8 doses (48 weeks), with an endomyocardial biopsy. Part B: about 25 at the recommended dose. Then a 42-week extension and up to 18 weeks of follow-up. Primary endpoint: adverse events to about week 48. Secondary: siRNA concentration in heart biopsy tissue through week 24 and blood levels (registry); the prospectus also names PRKAG2 mRNA reduction in the Part A biopsies. Exploratory: echocardiogram, ECG, Holter, biomarkers, heart MRI and clinical outcomes.",
+     "efficacy": "No human data. Animals (prospectus and AHA 2026 poster; percentages shown only in figures): a single 3 mg/kg dose of the mouse surrogate gave a marked fall in PRKAG2 mRNA and protein in the heart; in a PRKAG2 mouse model it improved diastolic function and restored conduction; in a second model a single dose given after disease had set in for three weeks reversed heart glycogen within 4 weeks and reduced heart weight, wall thickness and the PR interval; in monkeys a single 3 mg/kg dose gave robust, durable knockdown in heart tissue at 28 days.",
+     "safety": "No human data. A 9-month repeat-dose GLP toxicology study in cynomolgus monkeys was generally well tolerated, with no dose-limiting toxicity at the highest dose and no adverse findings on heart function. Platform history: in 2022 the FDA put a partial clinical hold on Avidity's first conjugate (del-desiran) after one serious adverse event, eased in May 2023 and lifted in October 2024 (news sources).",
+     "evidenceGaps": "No human heart-tissue data for the platform; exact knockdown figures in animals; any designation; the endpoint and size of a registrational trial; a European or worldwide patient count; the trial's cost; what share of normal PRKAG2 function patients can lose safely. Natural history is thin: in a South Asian cohort of 22 carriers followed for about 7 years, 36% needed a pacemaker and 27% had sudden cardiac death or an equivalent event."
+    },
+    "nextCatalyst": "Corventis initial proof-of-concept data (heart biopsies, safety), second half of 2027; Corventis primary completion May 2028 (registry).",
+    "competition": "No other drug is in trials for PRKAG2 syndrome: ClinicalTrials.gov shows only Duke's natural history study of rare glycogen storage diseases (NCT06795152, 200 planned, to 2034), and no gene therapy, antisense or small molecule was found. Care is symptomatic: pacemakers for heart block, ablation and drugs for arrhythmia, heart failure treatment, defibrillators. Cardiac myosin inhibitors (Camzyos, Myqorzo) treat hypertrophic cardiomyopathy from sarcomere variants, not this glycogen-storage disease. Platform rivals in heart RNA delivery named by the company: Alnylam, Arrowhead, Dyne, Ionis, Sarepta, PepGen, PeptiDream, AstraZeneca and Novartis through Avidity.",
+    "categoryId": null,
+    "categoryName": "Inherited cardiomyopathies: gene-silencing medicines",
+    "risks": [
+     "The conjugate does not reach human heart muscle in useful amounts, or the knockdown in biopsies is small",
+     "A safety problem from lowering normal AMPK gamma-2 or from the antibody, in a trial of about 37 patients",
+     "No agreed endpoint: the FDA asks for clinical outcomes in a disease too rare to power an outcomes trial easily",
+     "Too few patients are diagnosed, eligible and willing to take an infusion every 6 weeks",
+     "The company must raise money before any pivotal trial, at whatever price the shares then fetch"
+    ],
+    "sources": [
+     {
+      "name": "ClinicalTrials.gov NCT07738107 (Corventis, ATR 1072 Phase 1/2)",
+      "date": "2026.12.21",
+      "url": "https://clinicaltrials.gov/study/NCT07738107"
+     },
+     {
+      "name": "Atrium Q3 2026 results release (8-K Exhibit 99.1; pro forma cash $293.6M, runway through 2028, 2027 milestones)",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526458459/d692180dex991.htm"
+     },
+     {
+      "name": "Atrium resale prospectus (424B3; business, patents, collaborations, holders, risk factors, 58 employees)",
+      "date": "2026.12.07",
+      "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526489691/d163655d424b3.htm"
+     },
+     {
+      "name": "Atrium release: FDA clears the IND for ATR 1072 (8-K Exhibit 99.1)",
+      "date": "2026.07.14",
+      "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526303393/d132402dex991.htm"
+     },
+     {
+      "name": "Atrium release: first patient dosed in Corventis (8-K Exhibit 99.1)",
+      "date": "2026.10.27",
+      "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526432949/d134020dex991.htm"
+     },
+     {
+      "name": "Atrium 8-K: mATR 1072 poster at the AHA Scientific Sessions 2026",
+      "date": "2026.11.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526442601/d70523d8k.htm"
+     },
+     {
+      "name": "Atrium launch release (Finviz copy of PR Newswire; secondary source; US patient figures)",
+      "date": "2026.02.27",
+      "url": "https://finviz.com/news/325059/"
+     },
+     {
+      "name": "Ahamed et al., PRKAG2 cardiomyopathy cohort, Sci Rep 2020;10:20610",
+      "date": "2020.11.26",
+      "url": "https://doi.org/10.1038/s41598-020-77124-9"
+     },
+     {
+      "name": "Jaaskelainen et al., Finnish HCM cohort, ESC Heart Fail 2019;6:436-445",
+      "date": "2019.04.01",
+      "url": "https://doi.org/10.1002/ehf2.12420"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT06795152 (Duke natural history study of glycogen storage diseases incl. PRKAG2)",
+      "date": "2026.01.01",
+      "url": "https://clinicaltrials.gov/study/NCT06795152"
+     },
+     {
+      "name": "BioPharma Dive: Amvuttra list price in ATTR-CM and rivals (secondary source)",
+      "date": "2025.03.21",
+      "url": "https://www.biopharmadive.com/news/alnylam-amvuttra-price-ttr-cardiomyopathy-competition/743175/"
+     },
+     {
+      "name": "Novartis release: del-desiran Phase III HARBOR in DM1 misses its primary endpoint",
+      "date": "2026.09.08",
+      "url": "https://www.novartis.com/news/media-releases/novartis-provides-update-delpacibart-etedesiran-del-desiran-phase-iii-harbor-study-treatment-myotonic-dystrophy-type-1-dm1"
+     },
+     {
+      "name": "Rocket release: FDA alignment on the RP-A501 pivotal Phase 2 in Danon disease",
+      "date": "2023.01.01",
+      "url": "https://ir.rocketpharma.com/news-releases/news-release-details/rocket-pharmaceuticals-reaches-fda-alignment-pivotal-phase-2"
+     },
+     {
+      "name": "Lexeo release on the LX2006 primary endpoint (Finviz copy; secondary source)",
+      "date": "2026.06.15",
+      "url": "https://finviz.com/news/361600/"
+     }
+    ]
+   },
+   {
+    "id": "atr-1086-pln-cardiomyopathy",
+    "drug": "ATR 1086",
+    "brand": "none yet",
+    "codes": "ATR 1086 (mATR 1086 is the mouse surrogate)",
+    "indication": "PLN cardiomyopathy (inherited heart muscle disease from pathogenic phospholamban variants, most often R14del)",
+    "modality": "antibody-siRNA conjugate (antibody-oligonucleotide conjugate, AOC)",
+    "target": "PLN mRNA (phospholamban, an inhibitor of the SERCA2a calcium pump)",
+    "mechanism": "A small interfering RNA that silences phospholamban messenger RNA, joined to the same anti-TfR1 antibody to reach heart muscle. Faulty phospholamban (R14del and other variants) disturbs calcium handling and leads to dilated or arrhythmogenic cardiomyopathy; lowering it is meant to stop the damage. Given by vein; dose and schedule not yet set. Nothing in the sources says it spares the normal copy of the gene; in monkeys, which have only normal phospholamban, it lowered PLN mRNA by about 80%.",
+    "stage": "Preclinical",
+    "stageDetail": "Nonclinical. Manufacturing for preclinical studies was planned for 2026 and the IND is guided for 2027 (launch release of 27 Feb 2026 and Q3 release of 12 Nov 2026, unchanged). No trial is registered.",
+    "designations": "None found.",
+    "rights": "Owned worldwide by Atrium; two granted US patents (for example US 12,409,230). Same non-exclusive, royalty-free licence from Avidity as ATR 1072. No partner, nothing owed.",
+    "econ": {
+     "type": "owned",
+     "netMarginPct": 56,
+     "note": "Same build as ATR 1072: about 62% in the US and 30% outside it through a partner, weighted to about 56%; no royalty owed."
+    },
+    "peakSalesUSDm": 200,
+    "peakSalesBasis": "My estimate; no market size or price exists. Patients: the company says 2,000 to 4,000 people in the US carry a pathogenic PLN variant (launch release; method not stated). The Netherlands is the main centre: over 1,000 carriers identified by 2019 and over 1,500 by 2025, with R14del in about 12% of arrhythmogenic and 15% of dilated cardiomyopathy there; a Dutch population cohort found 6 carriers in 8,267 people. Disease begins in the fourth or fifth decade; among 295 carriers with heart data 19% had a first dangerous arrhythmia and 11% end-stage heart failure over a median 42 months. US: about 3,000 carriers, about 40% with disease or high risk who fit a label (1,200), about 40% treated with ATR 1086 at peak against AstraZeneca's AZD4063, which is ahead (480), at about $300,000 net a year (below ATR 1072's price because more patients are found and a rival is likely) = about $145M. Outside the US: about $55M, mostly the Netherlands (about 1,500 known carriers, the same shares, about 240 patients at about $230,000; the company has no plan there). Total about $200M. Twice that ($400M) adds little to the value per share because of the low odds.",
+    "currentAnnualSalesUSDm": null,
+    "launchYear": 2034,
+    "yearsToPeak": 5,
+    "loeYear": 2046,
+    "loeBasis": "My estimate. Two granted US patents expire in 2044 to 2047 before any extension (prospectus). A biologic licence brings 12 years of exclusivity from approval, to about 2046 on a 2034 launch. I set 2046.0.",
+    "remainingDevCostUSDm": 150,
+    "milestonesUSDm": 0,
+    "pos": {
+     "nextCatalystPct": 70,
+     "approvalPct": 4,
+     "baseRatePct": 5,
+     "rationale": "Base rate for a preclinical drug about 5% (the tracker's practice for drugs before the clinic; DYN and PRQR use 5% to 8%). Up, about 1 point: a genetic target; all treated humanised R14/R14 mice survived at least 20 weeks against death within 8 weeks untreated; monkeys showed about 80% knockdown for more than three months with no ECG, echo or tissue findings; and antisense medicines that lower phospholamban, from AstraZeneca and Ionis scientists, prolonged survival in R14del mice in separate work (Nature Communications, 2021). Down, about 2 points: human genetics warns against removing most of the protein. In two families, both people who inherited two copies of a phospholamban stop mutation (L39stop) developed dilated cardiomyopathy and needed heart transplants at 16 and 27, with no phospholamban protein detectable in the one explanted heart examined, and carriers of one copy had thickened hearts with normal pumping (Journal of Clinical Investigation, 2003, read on PubMed). In mice, removing the gene improves heart function, so the mouse results cannot show this risk, and the treated mice carried two faulty copies and no normal one. A human carrier has one normal copy, and nothing in the sources says ATR 1086 spares it, so the drug would remove most of the normal protein as well; the depth of knockdown that helps without harming is not known, and three months in healthy monkeys cannot rule out a harm that took years to show in people. Also against: no human data on the platform in heart, no regulator-agreed endpoint and no surrogate precedent in dilated or arrhythmogenic cardiomyopathy, and a rival (AZD4063), which also lowers PLN mRNA, already in the clinic. Result 4% (the first draft had 6%; at 6% the model value is $12.36 a share, because the drug is worth less than its cost at either figure). Next catalyst: IND filing in 2027, 70%."
+    },
+    "clinical": {
+     "keyTrial": "None yet; IND guided for 2027.",
+     "efficacy": "Animals only (prospectus): repeat 6 mg/kg dosing of the surrogate lowered human PLN mRNA in the hearts of transgenic mice; in humanised PLN R14/R14 mice, which die within 8 weeks untreated, 100% of treated mice lived at least 20 weeks with normal ejection fraction at 6 weeks; in monkeys (non-GLP) about 80% PLN mRNA knockdown lasted over 3 months.",
+     "safety": "No human data. Monkeys: no adverse ECG, echo or tissue findings (non-GLP). Human genetics: the two people known to make no phospholamban (two copies of the L39stop mutation) developed dilated cardiomyopathy and needed transplants at 16 and 27 (Journal of Clinical Investigation, 2003), so a deep, lasting knockdown of the normal copy is a risk in its own right.",
+     "evidenceGaps": "No human data, no IND, no dose. A US prevalence count other than the company's, the result of the Dutch eplerenone trial in carriers (i-PHORECAST) and the cost of the programme were not found. How far phospholamban can be lowered safely in adults, and for how long, is not known: the company's sources do not address it, and the human evidence is the 2003 report of lethal cardiomyopathy in two people with none of the protein. AZD4063's Phase 1, which measures PLN mRNA in heart biopsies after single doses, should give the first human evidence (registry completion 22 Nov 2027); the registry does not state its modality."
+    },
+    "nextCatalyst": "IND filing in 2027 (guided); AZD4063's Phase 1 completion on 22 Nov 2027 (registry), the first human test of lowering phospholamban.",
+    "competition": "AstraZeneca's AZD4063 is in a Phase 1 (PULSE, NCT07241104) in R14del carriers with reduced ejection fraction at four sites in the Netherlands: 23 planned, single ascending doses injected under the skin, with the fall in PLN mRNA in heart biopsies as a secondary measure, so it also works by lowering phospholamban; primary completion 22 November 2027 (registry, read 21 Dec 2026). The registry does not state its modality; AstraZeneca and Ionis scientists published antisense work on phospholamban in mice in 2021. PLaN Therapeutics, a nonprofit, licensed an allele-specific siRNA from UMass Chan in January 2026; academic antisense and RNAi work is preclinical. Standard care: heart failure drugs, defibrillators, ablation, transplant.",
+    "categoryId": null,
+    "categoryName": "Inherited cardiomyopathies: gene-silencing medicines",
+    "risks": [
+     "The IND slips past 2027 or the first trial is put on hold",
+     "AstraZeneca reaches the market first in PLN R14del",
+     "Lowering phospholamban too far harms the heart: the two people known to make none developed lethal dilated cardiomyopathy, unlike mice without the gene, and ATR 1086 lowers the normal copy as well as the faulty one, so the safe depth and length of knockdown are unknown",
+     "No accepted endpoint short of heart failure and arrhythmia outcomes"
+    ],
+    "sources": [
+     {
+      "name": "Atrium Q3 2026 results release (8-K Exhibit 99.1; pro forma cash $293.6M, runway through 2028, 2027 milestones)",
+      "date": "2026.11.12",
+      "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526458459/d692180dex991.htm"
+     },
+     {
+      "name": "Atrium resale prospectus (424B3; business, patents, collaborations, holders, risk factors, 58 employees)",
+      "date": "2026.12.07",
+      "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526489691/d163655d424b3.htm"
+     },
+     {
+      "name": "Atrium launch release (Finviz copy of PR Newswire; secondary source; US patient figures)",
+      "date": "2026.02.27",
+      "url": "https://finviz.com/news/325059/"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT07241104 (AstraZeneca AZD4063, PULSE Phase 1 in PLN R14del)",
+      "date": "2026.08.01",
+      "url": "https://clinicaltrials.gov/study/NCT07241104"
+     },
+     {
+      "name": "Hof et al., PLN R14del cardiomyopathy, Neth Heart J 2019;27:64-69",
+      "date": "2018.12.13",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6352623"
+     },
+     {
+      "name": "van Rijsingen et al., outcome in PLN R14del carriers, Circ Cardiovasc Genet 2014;7:455-465",
+      "date": "2014.08.01",
+      "url": "https://doi.org/10.1161/CIRCGENETICS.113.000374"
+     },
+     {
+      "name": "Haghighi et al., human phospholamban null and lethal dilated cardiomyopathy, J Clin Invest 2003;111(6):869-876 (PubMed 12639993)",
+      "date": "2003.03.01",
+      "url": "https://doi.org/10.1172/JCI17892"
+     },
+     {
+      "name": "Grote Beverborg et al., phospholamban antisense oligonucleotides in murine cardiomyopathy, Nat Commun 2021;12:5180 (PubMed 34462437)",
+      "date": "2021.08.30",
+      "url": "https://doi.org/10.1038/s41467-021-25439-0"
+     },
+     {
+      "name": "Google Patents: US 12,409,230 (PLN-targeting anti-transferrin receptor antibody conjugates; not opened)",
+      "date": "2026.12.21",
+      "url": "https://patents.google.com/patent/US12409230"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "name": "Atrium Q3 2026 Form 10-Q (balance sheet, shares at 2 Nov 2026, programme costs, BMS and Lilly notes, licence with Avidity)",
+    "date": "2026.11.12",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526458471/rna-20260930.htm"
+   },
+   {
+    "name": "Atrium Q3 2026 results release (8-K Exhibit 99.1; pro forma cash $293.6M, runway through 2028, 2027 milestones)",
+    "date": "2026.11.12",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526458459/d692180dex991.htm"
+   },
+   {
+    "name": "Atrium Q2 2026 results release (8-K Exhibit 99.1)",
+    "date": "2026.08.13",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526349482/d149126dex991.htm"
+   },
+   {
+    "name": "Atrium Q1 2026 results release (8-K Exhibit 99.1)",
+    "date": "2026.05.14",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526224238/d82207dex991.htm"
+   },
+   {
+    "name": "Atrium Q2 2026 Form 10-Q",
+    "date": "2026.08.13",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526349488/rna-20260630.htm"
+   },
+   {
+    "name": "Atrium Q1 2026 Form 10-Q",
+    "date": "2026.05.14",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526224243/rna-20260331.htm"
+   },
+   {
+    "name": "Atrium resale prospectus (424B3; business, patents, collaborations, holders, risk factors, 58 employees)",
+    "date": "2026.12.07",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526489691/d163655d424b3.htm"
+   },
+   {
+    "name": "Atrium final information statement for the spin-off (8-K Exhibit 99.1)",
+    "date": "2026.02.26",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526077105/d14901dex991.htm"
+   },
+   {
+    "name": "Atrium 8-K: completion of the spin-off from Avidity",
+    "date": "2026.02.26",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526077105/d14901d8k.htm"
+   },
+   {
+    "name": "Atrium 8-K: agreements with Avidity (licence, transition services) on the Novartis merger",
+    "date": "2026.02.27",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526083227/d87849d8k.htm"
+   },
+   {
+    "name": "Atrium 8-K: $50.0M private placement at $7.93 with pre-funded warrants",
+    "date": "2026.10.08",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526417402/d25901d8k.htm"
+   },
+   {
+    "name": "Atrium 8-K/A: corrected share count after the private placement (21,571,507)",
+    "date": "2026.10.09",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526418417/d173581d8ka.htm"
+   },
+   {
+    "name": "Atrium release: FDA clears the IND for ATR 1072 (8-K Exhibit 99.1)",
+    "date": "2026.07.14",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526303393/d132402dex991.htm"
+   },
+   {
+    "name": "Atrium release: first patient dosed in Corventis (8-K Exhibit 99.1)",
+    "date": "2026.10.27",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526432949/d134020dex991.htm"
+   },
+   {
+    "name": "Atrium 8-K: mATR 1072 poster at the AHA Scientific Sessions 2026",
+    "date": "2026.11.02",
+    "url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526442601/d70523d8k.htm"
+   },
+   {
+    "name": "Atrium launch release (Finviz copy of PR Newswire; secondary source; US patient figures)",
+    "date": "2026.02.27",
+    "url": "https://finviz.com/news/325059/"
+   },
+   {
+    "name": "Second $15M BMS milestone, 13 Aug 2026 (Finviz copy; secondary source)",
+    "date": "2026.08.13",
+    "url": "https://finviz.com/news/381745/"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07738107 (Corventis, ATR 1072 Phase 1/2)",
+    "date": "2026.12.21",
+    "url": "https://clinicaltrials.gov/study/NCT07738107"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT06795152 (Duke natural history study of glycogen storage diseases incl. PRKAG2)",
+    "date": "2026.01.01",
+    "url": "https://clinicaltrials.gov/study/NCT06795152"
+   },
+   {
+    "name": "ClinicalTrials.gov NCT07241104 (AstraZeneca AZD4063, PULSE Phase 1 in PLN R14del)",
+    "date": "2026.08.01",
+    "url": "https://clinicaltrials.gov/study/NCT07241104"
+   },
+   {
+    "name": "Hof et al., PLN R14del cardiomyopathy, Neth Heart J 2019;27:64-69",
+    "date": "2018.12.13",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6352623"
+   },
+   {
+    "name": "van Rijsingen et al., outcome in PLN R14del carriers, Circ Cardiovasc Genet 2014;7:455-465",
+    "date": "2014.08.01",
+    "url": "https://doi.org/10.1161/CIRCGENETICS.113.000374"
+   },
+   {
+    "name": "Haghighi et al., human phospholamban null and lethal dilated cardiomyopathy, J Clin Invest 2003;111(6):869-876 (PubMed 12639993)",
+    "date": "2003.03.01",
+    "url": "https://doi.org/10.1172/JCI17892"
+   },
+   {
+    "name": "Grote Beverborg et al., phospholamban antisense oligonucleotides in murine cardiomyopathy, Nat Commun 2021;12:5180 (PubMed 34462437)",
+    "date": "2021.08.30",
+    "url": "https://doi.org/10.1038/s41467-021-25439-0"
+   },
+   {
+    "name": "Ahamed et al., PRKAG2 cardiomyopathy cohort, Sci Rep 2020;10:20610",
+    "date": "2020.11.26",
+    "url": "https://doi.org/10.1038/s41598-020-77124-9"
+   },
+   {
+    "name": "Jaaskelainen et al., Finnish HCM cohort, ESC Heart Fail 2019;6:436-445",
+    "date": "2019.04.01",
+    "url": "https://doi.org/10.1002/ehf2.12420"
+   },
+   {
+    "name": "BioPharma Dive: Amvuttra list price in ATTR-CM and rivals (secondary source)",
+    "date": "2025.03.21",
+    "url": "https://www.biopharmadive.com/news/alnylam-amvuttra-price-ttr-cardiomyopathy-competition/743175/"
+   },
+   {
+    "name": "Novartis release: del-desiran Phase III HARBOR in DM1 misses its primary endpoint",
+    "date": "2026.09.08",
+    "url": "https://www.novartis.com/news/media-releases/novartis-provides-update-delpacibart-etedesiran-del-desiran-phase-iii-harbor-study-treatment-myotonic-dystrophy-type-1-dm1"
+   },
+   {
+    "name": "Rocket release: FDA alignment on the RP-A501 pivotal Phase 2 in Danon disease",
+    "date": "2023.01.01",
+    "url": "https://ir.rocketpharma.com/news-releases/news-release-details/rocket-pharmaceuticals-reaches-fda-alignment-pivotal-phase-2"
+   },
+   {
+    "name": "Lexeo release on the LX2006 primary endpoint (Finviz copy; secondary source)",
+    "date": "2026.06.15",
+    "url": "https://finviz.com/news/361600/"
+   },
+   {
+    "name": "Google Patents: US 12,409,230 (PLN-targeting anti-transferrin receptor antibody conjugates; not opened)",
+    "date": "2026.12.21",
+    "url": "https://patents.google.com/patent/US12409230"
+   },
+   {
+    "name": "Analyst targets for RNA (WallStreetZen; secondary source)",
+    "date": "2026.12.21",
+    "url": "https://www.wallstreetzen.com/stocks/us/nasdaq/rna/stock-forecast"
+   },
+   {
+    "name": "Roth Capital initiation (Cantech Letter; secondary source)",
+    "date": "2026.10.22",
+    "url": "https://www.cantechletter.com/2026/10/atrium-therapeutics-is-a-buy-this-analyst-says/"
+   },
+   {
+    "name": "Yahoo Finance daily price history for RNA (secondary source; read 21 Dec 2026)",
+    "date": "2026.12.21",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/RNA?range=1y&interval=1d"
+   },
+   {
+    "name": "SEC EDGAR filing list for Atrium Therapeutics, CIK 2093101 (read 21 Dec 2026)",
+    "date": "2026.12.21",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002093101"
+   },
+   {
+    "name": "Atrium events and presentations page (no events listed, read 21 Dec 2026)",
+    "date": "2026.12.21",
+    "url": "https://investors.atriumtherapeutics.com/events-and-presentations"
+   }
+  ],
+  "researchNotes": "Researched on request on 21 Dec 2026 from two fact files compiled that day (finances, deals and shares; drugs, trials and markets) from SEC filings (the 10-Qs for Q1 to Q3 2026, the information statement of 26 Feb 2026, 8-Ks and the 424B3 prospectus of 7 Dec 2026), company releases, ClinicalTrials.gov and PubMed. Some releases were read as copies on Finviz or BioSpace and the analyst figures come from data sites; they are marked secondary. The record follows the NervGen record of 18 Dec 2026 in form. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $7.04, the 21 Dec 2026 close; the 18 Dec close was $6.77): ATR 1072 -$1.2M ($231.8M if approval were certain), ATR 1086 -$15.9M ($91.2M), drug lines -$17.2M, plus cash $293.6M and the two nearer BMS payments $10M = equity $286.4M; $12.38 per diluted share (+76%). After costs $4.55 (-35%; spending with a present value of $361.7M, and the $510M raise counted as 72.4M new shares at the price, because the price is below the model value); stress test $13.12 (+86%; both drugs are before Phase 3, so the stress test drops them and their costs, and what is left is cash and the BMS payments); stress test after costs $4.05 (-42%; it also takes off the $64.9M of risk-weighted development the model sets against the two drugs). Sensitivities (model value per share, then after costs): ATR 1072 approval odds 22% $12.88 and $4.67, 6% $12.08 and $4.47; ATR 1072 peak sales at half ($145M) $11.51 and $4.34, at twice ($580M) $14.11 and $4.97, with the price a third lower ($210M) $11.90 and $4.43; launch a year later (2033.5, exclusivity to 2045.5, spending to 2035.5, raise $575M) $12.29 and $4.48; ATR 1072 exclusivity to 2046.0 $12.47 and $4.57; ATR 1086 at zero (no value, no cost) $13.07 and $4.71; ATR 1086 odds at the first draft's 6% $12.36 and $4.54; ATR 1086 peak at twice ($400M) $12.71 and $4.63; other assets at zero $11.95 and $4.44, at the first draft's $55M $14.32 and $5.02; margin 62% on both lines $12.60 and $4.60; ATR 1072 development $100M $12.89 and $4.67, $200M $11.61 and $4.36; discount rate 10.5% $12.66 and $4.44, 13.5% $12.16 and $4.66; yearly spending 20% higher ($85M) $3.80 after costs, 20% lower ($57M) $5.29; without stock compensation ($66.5M) $4.79; the raise at twice ($1,020M) $5.62; a raise with development weighted by the model's odds (about $315M) $3.53; no raise -$3.25. With approval certain for ATR 1072 alone $22.45 ($6.99 after costs); for both drugs $27.08 ($8.11). If the Corventis proof-of-concept succeeds (odds of approval then 24%) $12.99 ($4.70); if it fails and the rest of the trial is closed (about $30M still spent) $11.14 ($4.25). The value after costs equals the price at ATR 1072 peak sales of about $2,000M at 12% odds, or about $290M with approval certain. The main judgment calls, in order. Shares: pre-funded warrants counted as shares and restricted units in full; options out of the money add nothing (sharesNote). Cash: the company's pro forma $293.6M with the BMS receivable and the October placement; cash used since is not deducted and counts in the raise. Why the price is where it is: the shares opened at $14.75 on 27 Feb 2026, peaked at a $16.54 close on 4 Mar 2026, were sold at $7.93 in the October placement and closed at a low of $6.31 on 16 Dec 2026, after the placement shares became freely saleable on 7 Dec 2026 (a 1.71M-share day on 11 Dec 2026 has no cause found); the fact files show no adverse news on ATR 1072 or ATR 1086. On 8 Sep 2026 Avidity's del-desiran missed its Phase 3 primary endpoint, the main public test of the same delivery platform. At $7.04 the market value is $151.9M, -$141.7M against the cash: the market expects more cash to be spent than the drugs and partnerships will return, which is what the value after costs measures. For a company priced below cash, a model value above the price is not by itself a sign of mispricing, and the read here is taken after costs. Lines: one each for ATR 1072 and ATR 1086, as the writer's brief asks for every owned drug; neither has patient data, so both values are small or negative and their text carries the weight. The two undisclosed research programmes are text only. The BMS and Lilly partnerships are not lines, because the partners own the products and the targets are not disclosed; only the two nearer BMS payments are counted, in otherAssetsUSDm (arithmetic there), and the research Atrium does for BMS is in the yearly spending. Odds: Phase 1 base 10% plus 5 points for a genetic target measured in biopsies and good animal data, less 3 for an untested route to human heart and no agreed endpoint, gives 12%; ATR 1086 5% plus 1 for the animal data, less 2 because people born without phospholamban developed lethal cardiomyopathy and the drug lowers the normal copy too, gives 4%. Peak sales: bottom-up from the company's US patient figures (its own claims, method not stated), with small labelled shares outside the US. Development cost, my estimates, trial and outside costs only (the company's own scientists are in the yearly spending): ATR 1072 $140M (rest of Corventis about $30M, a registrational trial in about 60 to 80 patients with heart MRI about $80M, manufacturing scale-up and the licence application about $30M; it spent $10.4M of outside costs on ATR 1072 in the nine months to 30 Sep 2026); ATR 1086 $150M (IND-enabling work about $10M, a first trial about $40M, a registrational trial about $90M, filing about $10M). Launch: Corventis completes in October 2028; a registrational trial from about 2029 reading out about 2031 and a review give mid-2032 for ATR 1072; ATR 1086 enters the clinic about two years later, so 2034.0. Exclusivity: biologic exclusivity and the programme patents both end about 2044 to 2046. Not found and material: any human heart data for the platform; the cost of either programme; the BMS targets and how many are chosen; which Lilly target is in the clinic; a European patient count for PRKAG2 syndrome; the weighted exercise price of the options; amounts paid under the transition services agreement with Avidity (the company estimated about $3.5M a year at cost plus a profit). The tracker holds no other record in PRKAG2 or PLN disease; Rocket's and Lexeo's records value one-time gene therapies at $2M to $4M a patient, which are not comparable with a medicine given every 6 weeks. People are referred to by role. Second check, 21 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the Q3 10-Q, the prospectus, ClinicalTrials.gov and PubMed). Two inputs changed. Other assets fell from $55M to $10M: the draft valued the BMS and Lilly partnerships on milestone sizes and dates, $600M of peak sales and 7% odds that no source gives, and most of the tracker's records count a partner payment only where a filing supports its size and date (Janux's BMS and Merck milestones are at zero). What is kept is the two nearer BMS payments, sized by the two $15.0M payments of 2026; nothing is counted for Lilly, where the filings report no payment or progress since the $10.0M milestone of August 2025. ATR 1086's odds fell from 6% to 4%: a 2003 paper in the Journal of Clinical Investigation, found on PubMed for this check, reports that both people with two copies of a phospholamban stop mutation developed dilated cardiomyopathy and needed transplants at 16 and 27, where mice without the gene do well; ATR 1086 lowers the normal copy as well as the faulty one, and the risk is now stated in the drug's text. Model value $14.30 to $12.38 a share, after costs $5.01 to $4.55, stress test $15.06 to $13.12, stress test after costs $4.48 to $4.05, against $7.04. Kept: cash of $293.6M and 23.14M shares (the lowest close up to 30 Sep 2026 was $8.19, so no option granted by then is in the money); $71M a year to 2034.5 and the $510M raise (a rebuilt cash schedule gives $511.8M); ATR 1072 at Phase 1 with 12% odds, $290M of peak sales, a 56% margin, launch in 2032.5, exclusivity to 2044.5 and $140M of development; ATR 1086's other inputs; the read and both grades. Not taken: other assets at zero ($11.95 a share, $4.44 after costs), which the strictest reading of the tracker's practice would give; a raise with development weighted by the model's odds ($3.53 after costs). For the owner: the value after costs leans on the convention that the new shares sell at the share price, which is above what a share is worth after the spending, so a larger raise lifts it; with no raise it is -$3.25, and every version is below the price. Text corrected: which of Corventis's secondary measures the registry lists and which only the prospectus; the reason given for the Phase 3 miss of Avidity's lead drug; AZD4063, whose registry entry measures knockdown of PLN mRNA, so it also lowers phospholamban; and the share count of the raise (the draft had about 75M; it is 72.4M at the 21 Dec close). One catalyst added: the registry completion of AZD4063's Phase 1 on 22 Nov 2027, the first human test of lowering phospholamban. Re-checked on 21 Dec 2026 in the filings as downloaded that day: the Q3 10-Q (cash, the research cost table, general and administrative cost, the $6.3M tax reimbursement paid to Avidity before 30 Sep 2026, the constraint on the remaining milestones) and the prospectus (BMS and Lilly terms, the platform-transfer clause, the Corventis endpoints); and read afresh: the registry entries NCT07738107 and NCT07241104, and PubMed for the 2003 and 2021 phospholamban papers. All held. Not re-checked: the analyst figures, the holders' filings, the patent expiry years, the animal data beyond the fact files, the price comparisons and the natural-history papers."
+ },
+ {
+  "rank": null,
+  "factChecked": true,
+  "list": "value",
+  "valueCase": {
    "whyCheap": "What the market pays for: at $5.64 the market value is $192.9M (34.21M shares with the preferred as converted), and after $123.0M of cash less the $53.5M owed on the term loan it pays about $123M for Descartes-08, weeks before a Phase 3 readout. The shares are 49% below the 52-week high of $11.00 and fell 15% and 13% on 7 and 8 Dec 2026 with no material company news, after the largest holder's trust sold 1,000,000 shares at about $6.20 on 1 Dec. The model puts Descartes-08 in myasthenia gravis at $236M (all of the drug value), which with $69.5M of net cash gives $306M, or $8.72 per diluted share, +55% against the price. The gap closes once the costs the drug line does not carry are counted: $95M a year of overhead, research on unmodelled programmes, launch build-up and interest to the third quarter of 2030 (present value $296M), and about $330M of new equity, 58.5M new shares at $5.64, which take the value to $3.63 (-36%). The price equals the model value at about $366M of peak sales and the value after costs at about $872M, against $550M modelled. The seven analysts' mean target of $33.67 would need about $2.05B of peak sales before any cost.",
    "marketFears": [
     "AURORA fails or wins narrowly: the Phase 2b efficacy set left out the 10 community-clinic patients, and placebo responses in myasthenia gravis are high",
