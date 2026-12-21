@@ -27,45 +27,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=ask2">
+<link rel="stylesheet" href="css/styles.css?v=nav1">
 <link rel="stylesheet" href="css/independent.css?v=1">
 <link rel="stylesheet" href="css/mispricing.css?v=1">
 <link rel="stylesheet" href="css/review.css?v=1">
 <link rel="stylesheet" href="css/coverage.css?v=1">
 <link rel="stylesheet" href="css/checks.css?v=1">
 <link rel="stylesheet" href="css/ask.css?v=1">
+<link rel="stylesheet" href="css/portfolio.css?v=1">
+<link rel="stylesheet" href="css/company-nav.css?v=1">
+<link rel="stylesheet" href="css/updates.css?v=1">
+<link rel="stylesheet" href="css/research.css?v=1">
 </head>
 <body>
 <header class="top">
   <div class="top-inner">
-    <a class="brand" href="#/companies">Biotech catalyst tracker</a>
-    <!-- On a phone the section tabs fold away behind this button, which names the current section. The rules are at the end of the main stylesheet and the handlers in the app script. -->
-    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="tabs">Sections</button>
+    <a class="brand" href="#/watchlist" aria-label="Biotech Catalyst Tracker home">
+      <svg viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 8 14 2 4 8v12l10 6 10-6v-6"/><path d="m8 17 5-6 4 4 7-7"/>
+      </svg>Catalyst Tracker
+    </a>
     <nav class="tabs" id="tabs" aria-label="Sections">
-      <a class="tab" data-tab="companies" href="#/companies">Companies</a>
-      <a class="tab" data-tab="coverage" href="#/coverage/companies">Coverage</a>
-      <a class="tab" data-tab="conviction" href="#/conviction">Conviction</a>
-      <a class="tab" data-tab="independent" href="#/independent">Independent valuation</a>
-      <a class="tab" data-tab="mispricing" href="#/mispricing">Mispricing analysis</a>
-      <a class="tab" data-tab="predictions" href="#/predictions">Prediction history</a>
-      <a class="tab" data-tab="opportunities" href="#/opportunities">Scientific opportunities</a>
-      <a class="tab" data-tab="analysis" href="#/analysis/implied">Catalyst analysis</a>
-      <a class="tab" data-tab="catalyst" href="#/catalyst">Catalyst</a>
-      <a class="tab" data-tab="categories" href="#/categories">Therapeutic categories</a>
-      <a class="tab" data-tab="value" href="#/value">Value screen</a>
-      <a class="tab" data-tab="price-check" href="#/price-check">Price check</a>
-      <a class="tab" data-tab="pace" href="#/pace">Sales pace</a>
-      <a class="tab" data-tab="owners" href="#/owners">Owners</a>
-      <a class="tab" data-tab="watch" href="#/watch">Best-in-class watch</a>
-      <a class="tab" data-tab="mechanisms" href="#/mechanisms">New mechanisms</a>
-      <a class="tab" data-tab="ai" href="#/ai">AI biotechs</a>
-      <a class="tab" data-tab="candidates" href="#/candidates">Candidates</a>
-      <a class="tab" data-tab="trial-changes" href="#/trial-changes">Trial record changes</a>
-      <a class="tab" data-tab="changes" href="#/changes">Daily changes</a>
-      <a class="tab" data-tab="all-changes" href="#/all-changes">All changes</a>
-      <a class="tab" data-tab="judgment" href="#/judgment">Agent view</a>
-      <a class="tab" data-tab="method" href="#/method">Method</a>
-      <a class="tab" data-tab="ask" href="#/ask">Ask Claude</a>
+      <a class="tab" data-tab="watchlist" href="#/watchlist">Watchlist</a>
+      <a class="tab" data-tab="companies" href="#/companies">Company rNPV</a>
+      <a class="tab" data-tab="changes" href="#/changes">Daily updates</a>
+      <a class="tab" data-tab="research" href="#/research">Research</a>
     </nav>
     <div class="top-meta" id="top-meta"></div>
   </div>
@@ -118,7 +104,10 @@
 <script src="js/owners-view.js?v=1"></script>
 <script src="js/ask.js?v=1"></script>
 <script src="js/ask-view.js?v=1"></script>
-<script src="js/app.js?v=ask2"></script>
+<script src="js/portfolio.js?v=1"></script>
+<script src="js/portfolio-view.js?v=1"></script>
+<script src="js/research-view.js?v=1"></script>
+<script src="js/app.js?v=nav1"></script>
 <script>
 // Opened from a home screen the page keeps a copy of its files, so it still opens with no connection (sw.js). Not inside the terminal's frame.
 if ('serviceWorker' in navigator && window.top === window && !/\/research\/sectors\/biotech\//.test(location.pathname)) {

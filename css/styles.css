@@ -266,9 +266,6 @@ td.ev-affects { min-width: 90px; max-width: 200px; }
 .empty { padding: 40px 0; color: var(--ink-3); }
 
 @media (max-width: 760px) {
-  .top-inner { flex-wrap: wrap; gap: 4px 14px; padding: 8px 16px 0; }
-  .top-meta { width: 100%; text-align: left; padding-bottom: 6px; margin-left: 0; }
-  .tab { padding: 6px 10px; }
   .view { padding: 14px 16px 48px; }
 }
 @media print {
@@ -295,22 +292,12 @@ table.ai-crit td.why { min-width: 0; max-width: none; }
 table.ai-crit td.why .l2 { margin-top: 3px; }
 details.fp-out { margin-top: 12px; color: var(--ink-2); }
 details.fp-out summary { cursor: pointer; }
-@media (max-width: 760px) { .tabs { flex-wrap: wrap; } }   /* five tabs do not fit one row on a phone */
-
 /* best-in-class watch */
 td.watch-res { min-width: 320px; max-width: 560px; }
 .watch-line + .watch-line { margin-top: 8px; }
 details.watch-nc { margin: 14px 0 6px; }
 details.watch-nc > .note { margin: 8px 0; }
 details.watch-nc td.text { white-space: normal; min-width: 180px; max-width: 520px; }
-/* With eight tabs the brand, the tabs and the status line would need about 1,500px to share a row, more than the bar's 1,320px. So the
-   tabs take a row of their own, under the brand and the status line, and wrap there when they must. On a phone (760px and under) the
-   header still stacks brand, tabs, status line, as set above. */
-.top-inner { flex-wrap: wrap; gap: 4px 14px; padding-top: 8px; }
-.tabs { flex-wrap: wrap; order: 1; width: 100%; margin-left: -10px; }
-.tab { padding: 6px 10px; }
-@media (max-width: 760px) { .tabs { order: 0; width: auto; margin-left: 0; } }
-
 /* ---------- new mechanisms ---------- */
 .mech-proof { white-space: nowrap; }
 .mech-proof .pips { margin-right: 4px; }
@@ -413,7 +400,7 @@ table.opp-table .tag:before { flex-shrink: 0; }
   .opp-table { min-width: 1050px; }
 }
 @media (max-width: 760px) {
-  body:has(.opps) .top { position: static; }
+
   .opp-tabs { gap: 0 16px; }
   .opp-toolbar input { flex: 1 1 100%; }
   .opp-toolbar select { flex: 1 1 130px; min-width: 0; }
@@ -527,9 +514,6 @@ table.ax-table th.ax-sort { padding: 0; }
   .ax-odds,.ax-scenarios { min-width: 975px; }
 }
 @media (max-width: 850px) {
-  body:has(.analysis) .top { position: static; }
-  body:has(.analysis) .tabs { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; }
-  body:has(.analysis) .tab { padding-inline: 6px; font-size: 12px; }
   .ax-top { grid-template-columns: 1fr auto; gap: 5px 8px; }
   .ax-top label { grid-column: 1/-1; min-width: 0; }
   .ax-top .ax-seg button { padding: 6px 8px; }
@@ -557,21 +541,6 @@ table.ax-table th.ax-sort { padding: 0; }
   .ax-table tr.ax-selected > td { background: transparent; }
   .ax-table .ax-ticker { font-size:14px; }
 }
-
-/* Section menu. On a phone the section tabs wrapped over half the screen and stayed there, so at 760px and under they fold
-   away behind one button that names the current section; tapping it lists them. Wider screens never show the button. */
-.menu-btn { display: none; }
-@media (max-width: 760px) {
-  .menu-btn { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; min-height: 36px; padding: 6px 11px; font: inherit; font-weight: 600; color: var(--ink);
-    background: transparent; border: 1px solid var(--rule-2); border-radius: var(--r-2); cursor: pointer; }
-  .menu-btn::after { content: ''; width: 6px; height: 6px; margin-top: -3px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); }
-  .top.open .menu-btn::after { margin-top: 3px; transform: rotate(-135deg); }
-  .top .tabs { display: none; }
-  .top.open .tabs { display: flex; flex-wrap: wrap; order: 2; width: 100%; margin: 0 0 0 -10px; padding: 2px 0 6px; max-height: 62vh; overflow-y: auto; }
-  .top.open .tab { padding: 9px 10px; }
-  .top .top-meta { order: 3; }
-}
-@media print { .menu-btn { display: none; } }
 
 /* Opened from a phone's home screen the page runs edge to edge (viewport-fit=cover): keep it clear of the notch and the home bar. */
 @supports (padding: max(0px)) {

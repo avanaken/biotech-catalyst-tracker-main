@@ -289,7 +289,7 @@
   // The list a company page was opened from, when it was the value screen or the catalyst tab: the page's link back and its lit tab
   // follow it. From anywhere else, or on a direct link, a company page belongs to the Companies list.
   var listFrom = null;
-  function routeKey(hash) { return hash === '' || hash === '#' || hash === '#/' ? '#/companies' : hash; }
+  function routeKey(hash) { return hash === '' || hash === '#' || hash === '#/' ? '#/watchlist' : hash; }
   function go(hash) {
     if (!EMBEDDED) { location.hash = hash; return; }
     if (hash === location.hash) return;
@@ -313,7 +313,7 @@
     var sections = function () {
       var seen = Object.create(null);
       return Array.prototype.map.call(view.querySelectorAll('details'), function (d) {
-        var s = d.firstElementChild, line = s && s.tagName === 'SUMMARY' ? s.textContent : '';
+        var s = d.firstElementChild, line = d.dataset.fk || (s && s.tagName === 'SUMMARY' ? s.textContent : '');
         seen[line] = (seen[line] || 0) + 1;
         return { el: d, key: seen[line] + '|' + line };
       });
@@ -334,38 +334,32 @@
     }
     if (target) { try { target.focus({ preventScroll: true }); } catch (e) { target.focus(); } }
   }
-  // ---------- section menu (phones) ----------
-  // On a narrow screen the section tabs would fill half of it, so they fold away behind one button that names the current
-  // section (css/styles.css). On a wide screen the button is not shown and the tabs are always there.
-  var topBar = document.querySelector('.top'), menuBtn = document.getElementById('menu-btn');
-  function closeMenu() { if (topBar) topBar.classList.remove('open'); if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false'); }
-  function showSection() {
-    var cur = document.querySelector('.tab[aria-current="page"]');
-    if (menuBtn) menuBtn.textContent = cur ? cur.textContent : 'Sections';
-    closeMenu();
-  }
-  if (menuBtn && topBar) {
-    menuBtn.addEventListener('click', function () { menuBtn.setAttribute('aria-expanded', topBar.classList.toggle('open') ? 'true' : 'false'); });
-    topBar.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('.tab, .brand')) closeMenu(); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
-  }
   function clickable(tr, hash) {
     tr.className += ' click';
     tr.tabIndex = 0;
-    tr.addEventListener('click', function (e) { if (!e.target.closest('a,input,button')) go(hash); });
+    tr.addEventListener('click', function (e) { if (!e.target.closest('a,input,button,select,label,textarea,summary')) go(hash); });
     tr.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target === tr) go(hash); });
     return tr;
   }
+  // Keep sorted column labels below the sticky navigation, even when the header wraps.
+  var header = document.querySelector('.top');
+  if (window.ResizeObserver) new ResizeObserver(function () {
+    document.documentElement.style.setProperty('--nav-height', header.offsetHeight + 'px');
+  }).observe(header);
   function mount(node, tab) {
     LIVE.redraw = false;   // a full render shows the current prices
     charts.forEach(function (c) { try { c && c.destroy && c.destroy(); } catch (e) { /* chart already gone */ } });
     charts = [];
     view.textContent = '';
+    var active = window.TrackerPortfolio.mainSection(tab);
+    if (tab !== active && !location.hash.startsWith('#/company/')) {
+      var label = { companies: 'Company rNPV', changes: 'Daily updates', research: 'Research' }[active];
+      view.appendChild(h('a', { class: 'crumb', href: '#/' + active, text: '← ' + label }));
+    }
     view.appendChild(node);
     Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (t) {
-      if (t.getAttribute('data-tab') === tab) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current');
+      if (t.getAttribute('data-tab') === active) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current');
     });
-    showSection();
     renderMeta();
   }
   function renderMeta() {
@@ -377,144 +371,19 @@
     if (LIVE.on) priceTxt = (LIVE.count < COMPANIES.length ? 'live prices for ' + LIVE.count + ' of ' + COMPANIES.length : 'prices live') + ', fetched ' + LIVE.at;
     // The daily update (scripts/rnpv-daily-prompt.md) reads each evening's news after the research date: its last logged day is shown.
     var lastNews = (BT.changes || []).reduce(function (m, e) { return e && e.date > m ? e.date : m; }, '');
-    add(el, [h('span', { class: 'dot' + (LIVE.on ? ' live' : '') }), 'Research as of ' + fmtDate(META.asOf) + (lastNews ? ' · news read to ' + fmtDate(lastNews) : '') + ' · ' + priceTxt]);
-    if (LIVE.on && LIVE.source) el.title = 'Live prices: ' + LIVE.source; else el.removeAttribute('title');
+    add(el, [h('span', { class: 'dot' + (LIVE.on ? ' live' : '') }), LIVE.on ? priceTxt : 'Prices · ' + fmtDate(META.priceDate || META.asOf),
+      lastNews ? h('span', { class: 'meta-news', text: 'Updates · ' + fmtDate(lastNews) }) : null]);
+    if (late.length && !LIVE.on) el.appendChild(h('span', { text: ' · ' + late.length + ' later' }));
+    el.title = 'Research as of ' + fmtDate(META.asOf) + ' · ' + priceTxt + (LIVE.on && LIVE.source ? ' · ' + LIVE.source : '');
   }
 
-  // ---------- companies: every researched company, by upside (the home page) ----------
-  // Every company in COMPANIES has a full research record with each of its drugs valued, so each has an rNPV per share. The list is
-  // sorted by that value against the price, with the two harsher readings beside it (README, "Stress test and value after costs").
-  var homeSort = { key: 'upside', dir: -1 };
-  var homeFind = '';   // what is typed in the search box; kept while the page is open, so sorting or opening a company and coming back does not clear it
-  function homeCols() {   // built on demand: the tips and helpers it names are defined further down
-    return [
-      { key: 'name', label: 'Company', get: function (r) { return r.c.name.toLowerCase(); } },
-      { key: 'mcap', label: 'Market cap', cls: 'r', get: function (r) { return r.mcap; } },
-      { key: 'price', label: 'Price', cls: 'r', get: function (r) { return r.price; } },
-      { key: 'value', label: 'rNPV / share', cls: 'r', tip: 'Sum of risk-adjusted asset values plus net cash, per diluted share. Open a company to see and edit the inputs.', get: function (r) { return r.val.perShare; } },
-      { key: 'upside', label: 'vs price', cls: 'r', tip: 'rNPV per share against the share price. A model output, not a price target.', get: function (r) { return r.val.upside; } },
-      { key: 'costs', label: 'After costs', cls: 'r', tip: COSTS_TIP, get: function (r) { var k = afterCosts(r.val); return k ? k.upside : null; } },
-      { key: 'stress', label: 'Stress test', cls: 'r', tip: STRESS_TIP, get: function (r) { var st = r.val.stress; return st && isNum(st.upside) ? st.upside : null; } },
-      { key: 'lead', label: 'Value rests on', tip: 'The drug with the largest value in the model, and its share of the value of all the drugs.', get: function (r) { return r.lead ? r.lead.drug.toLowerCase() : null; } },
-      { key: 'next', label: 'Next major catalyst', tip: 'The next high-importance event still ahead.', get: function (r) { return r.next ? (r.next.date || '9999') : null; } }
-    ];
-  }
-  function viewCompanies() {
-    var root = h('div');
-    var rows = deepRows();   // every company with a model value, at live prices where there are any, with this browser's edits
-    var nAssets = COMPANIES.reduce(function (s, c) { return s + (c.assets || []).length; }, 0);
-    var nBelow = rows.filter(function (r) { return r.val.upside > 0; }).length, nOwn = COMPANIES.length - RANKED.length;
-    root.appendChild(h('div', { class: 'page-head' },
-      h('h1', { text: 'All ' + rows.length + ' researched companies, by upside to rNPV' }),
-      h('span', { class: 'sub', text: nAssets + ' drug programs valued · ' + nBelow + ' companies priced below rNPV' })));
-    root.appendChild(h('div',{class:'cv-shortcuts'},
-      h('a',{href:'#/coverage/companies',text:'Coverage additions →'}),
-      h('a',{href:'#/coverage/technology',text:'Next-generation medicines →'}),
-      h('a',{href:'#/coverage/commercial',text:'Commercial stage →'})));
-    if (!rows.length) { root.appendChild(h('p', { class: 'empty', text: 'No company data loaded yet.' })); return mount(root, 'companies'); }
-    add(root, eventLine());
-    root.appendChild(h('p', { class: 'prose', text: 'Every company with a full research record, each of its drugs valued, sorted by rNPV per share against the share price. After costs and Stress test are two harsher readings of the same gap; click a column heading to sort by it.' + (nOwn ? ' A positive gap is common here and is not a signal by itself: ' + nOwn + ' of these companies were added because they looked cheap.' : '') }));
-    if (rows.length < COMPANIES.length) root.appendChild(h('p', { class: 'note', text: (COMPANIES.length - rows.length) + ' tracked companies have no model value at these prices and are not listed.' }));
-    var cols = homeCols(), col = cols.filter(function (c) { return c.key === homeSort.key; })[0] || cols[4];
-    rows.sort(function (a, b) {
-      var x = col.get(a), y = col.get(b);
-      if (x == null && y == null) return 0;
-      if (x == null) return 1;
-      if (y == null) return -1;
-      return (x < y ? -1 : x > y ? 1 : 0) * homeSort.dir;
-    });
-    var thead = h('tr', null, h('th', { class: 'rank', scope: 'col', text: '#' }));
-    cols.forEach(function (c) {
-      var on = homeSort.key === c.key;
-      var th = h('th', { class: 'sortable ' + (c.cls || ''), scope: 'col', tabindex: '0', 'data-fk': 'home:' + c.key, 'aria-sort': on ? (homeSort.dir > 0 ? 'ascending' : 'descending') : null },
-        c.tip ? h('span', { class: 'has-tip', 'data-tip': c.tip, text: c.label }) : c.label,
-        h('span', { class: 'arrow', text: on ? (homeSort.dir > 0 ? '↑' : '↓') : '' }));
-      var act = function () {
-        if (on) homeSort.dir = -homeSort.dir;
-        else { homeSort.key = c.key; homeSort.dir = (c.key === 'name' || c.key === 'lead' || c.key === 'next') ? 1 : -1; }
-        rerender(viewCompanies);
-      };
-      th.addEventListener('click', act);
-      th.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(); } });
-      thead.appendChild(th);
-    });
-    var tbody = h('tbody'), items = [];
-    rows.forEach(function (r, i) {
-      var c = r.c, areas = c.therapeuticAreas || [];
-      var hit = h('div', { class: 'l2 hit', hidden: true });   // names what a search matched, when it is not in the two lines above it
-      var tr = clickable(h('tr', null,
-        h('td', { class: 'rank num', text: i + 1 }),
-        h('td', null,
-          h('div', { class: 'l1' }, c.name, ' ', h('span', { class: 'tick muted', text: c.ticker })),
-          h('div', { class: 'l2', text: areas.slice(0, 2).map(function (x) { return clip(x, 30); }).join(' · ') + (hasEdits(c.ticker) ? ' · edited' : '') + lateNote(c) }),
-          hit),
-        h('td', { class: 'r num', text: fmtM(r.mcap) }),
-        h('td', { class: 'r num', text: fmtPrice(r.price) }),
-        h('td', { class: 'r num', text: fmtPrice(r.val.perShare) }),
-        h('td', { class: 'r' }, delta(r.val.upside)),
-        h('td', { class: 'r' }, costsCell(r.val)),
-        h('td', { class: 'r' }, stressCell(r.val)),
-        h('td', { class: 'lead' }, r.lead ? [h('div', { class: 'l1', text: clip(r.lead.drug, 30) }), h('div', { class: 'l2', title: r.lead.indication, text: shortIndication(r.lead.indication) + (isNum(r.leadShare) ? ' · ' + fmtPct(r.leadShare * 100) + ' of drug value' : '') })] : '–'),
-        h('td', { class: 'when' }, r.next ? [h('div', { class: 'l1 nowrap' }, importanceDot(r.next.importance), splitLabel(r.next).main), h('div', { class: 'l2', title: r.next.event, text: clip(r.next.event, 90) })] : h('span', { class: 'muted', text: 'None dated' }))),
-        '#/company/' + encodeURIComponent(c.ticker));
-      tbody.appendChild(tr);
-      items.push({
-        tr: tr, hit: hit, c: c,
-        shown: (c.name + ' ' + c.ticker + ' ' + areas.slice(0, 2).join(' ')).toLowerCase(),   // what the row already shows
-        more: (c.assets || []).map(function (a) { return { label: clip(a.drug, 30) + ' · ' + shortIndication(a.indication), hay: [a.drug, a.brand, a.codes, a.indication, a.target].filter(Boolean).join(' ').toLowerCase() }; })
-          .concat(areas.slice(2).map(function (x) { return { label: x, hay: x.toLowerCase() }; }))
-      });
-    });
-    // The search box hides the rows that do not match and leaves the rest where they are, so # stays a company's place in the full list.
-    var wrap = h('div', { class: 'table-wrap' }, h('table', { class: 'grid' }, h('thead', null, thead), tbody));
-    var count = h('span', { class: 'muted', 'aria-live': 'polite' }), none = h('p', { class: 'note', hidden: true });
-    var find = h('input', { class: 'reg-find', type: 'search', value: homeFind, placeholder: 'Company, ticker, drug or disease', 'aria-label': 'Find a company', 'data-fk': 'home-find' });
-    var only = null;   // the one company a search leaves, when it leaves one: Enter opens it
-    var applyFind = function () {
-      var terms = homeFind.trim().toLowerCase().split(/\s+/).filter(Boolean), n = 0;
-      items.forEach(function (it) {
-        var why = null;
-        var ok = terms.every(function (t) {
-          if (it.shown.indexOf(t) >= 0) return true;
-          var m = it.more.filter(function (x) { return x.hay.indexOf(t) >= 0; })[0];
-          if (m && !why) why = m.label;
-          return !!m;
-        });
-        it.tr.hidden = !ok;
-        it.hit.hidden = !(ok && why);
-        it.hit.textContent = ok && why ? 'Match: ' + why : '';
-        if (ok) { n++; only = it; }
-      });
-      if (n !== 1 || !terms.length) only = null;
-      count.textContent = terms.length ? n + ' of ' + items.length + ' companies' : '';
-      wrap.hidden = n === 0;
-      none.hidden = n > 0;
-      if (n > 0) return;
-      var fp = (VALUE.firstPass || []).filter(function (r) { var s = ((r.name || '') + ' ' + r.ticker).toLowerCase(); return !r.deep && terms.every(function (t) { return s.indexOf(t) >= 0; }); });
-      none.textContent = 'No researched company matches “' + homeFind.trim() + '”. ';
-      if (fp.length) {
-        none.appendChild(document.createTextNode('The first-pass list on the '));
-        none.appendChild(h('a', { href: '#/value', text: 'Value screen' }));
-        none.appendChild(document.createTextNode(' has ' + fp.slice(0, 3).map(function (r) { return r.name + ' (' + r.ticker + ')'; }).join(', ') + (fp.length > 3 ? ' and ' + (fp.length - 3) + ' more' : '') + ': a quick model value, not full research.'));
-      } else {
-        // a company the first pass looked at and left out (being acquired, a shell, not a drug business): say why instead of "not covered"
-        var left = (VALUE.excluded || []).filter(function (x) { var s = ((x.name || '') + ' ' + x.ticker).toLowerCase(); return terms.every(function (t) { return s.indexOf(t) >= 0; }); });
-        if (left.length) none.appendChild(document.createTextNode(left.slice(0, 2).map(function (x) { return x.name + ' (' + x.ticker + ') was looked at for the first-pass list and left out' + (has(x.reason) ? ': ' + String(x.reason).replace(/[\s.]+$/, '') : '') + '.'; }).join(' ')));
-        else none.appendChild(document.createTextNode('The first-pass list on the Value screen has no match either, so the tracker does not cover it.'));
-      }
-    };
-    find.addEventListener('input', function () { homeFind = find.value; applyFind(); });
-    find.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' && only) go('#/company/' + encodeURIComponent(only.c.ticker));
-      else if (e.key === 'Escape' && homeFind) { e.preventDefault(); find.value = homeFind = ''; applyFind(); }
-    });
-    root.appendChild(h('div', { class: 'bar' }, h('label', null, h('span', { class: 'ctl-label', text: 'Find a company' }), find), count));
-    root.appendChild(none);
-    root.appendChild(wrap);
-    applyFind();
-    root.appendChild(h('p', { class: 'note', text: 'rNPV per share is the risk-adjusted value of the drugs plus net cash, per diluted share: this tracker\'s model estimate from the inputs on each company page. The gap to the price is a model output, not a price target, and the Value screen tab gives the reason behind each price. After costs takes off the spending the model leaves out; a dash there means the record has no cost estimate. The stress test cuts the odds of approval and the commercial value of every drug. Figures use live prices when they are available, and your edits on company pages. It is research for discussion, not investment advice.' }));
-    mount(root, 'companies');
-  }
+  // Lists share one set of prices, model edits, display helpers and star controls.
+  var portfolio = window.createPortfolioView({
+    h, mount, go, rerender, route, clickable, fmtDate, fmtM, fmtPrice, clip, shortIndication,
+    splitLabel, hasEdits, lateNote, upcoming, deepRows, companies: COMPANIES, data: BT
+  });
+  var viewCompanies = portfolio.companies;
+  var viewResearch = window.createResearchView({ h, mount, go, fmtDate, data: BT, companies: COMPANIES, portfolio, upcoming });
 
   // ---------- catalyst tab: ranked list ----------
   var sortState = { key: 'rank', dir: 1 };
@@ -866,36 +735,98 @@
 
   // ---------- company page ----------
   var openAssets = {};
+  // Keep the ticker and any open asset in the URL when navigating inside a company.
+  function companyJump(heading) {
+    var header = document.querySelector('.top');
+    var offset = header && getComputedStyle(header).position === 'sticky' ? header.offsetHeight : 0;
+    heading.tabIndex = -1;
+    heading.focus({ preventScroll: true });
+    if (heading.tagName === 'H1') window.scrollTo(0, 0);
+    else window.scrollBy(0, heading.getBoundingClientRect().top - offset - 14);
+  }
+  function companyTools(root, c, pipeline, history) {
+    var ticker = encodeURIComponent(c.ticker);
+    var sections = root.querySelectorAll(':scope > .section > h2');
+    var jump = h('select', {
+      'aria-label': 'Jump to a company section', 'data-fk': 'company-section',
+      onchange: function () {
+        var target = sections[this.value];
+        this.selectedIndex = 0;
+        if (target) companyJump(target);
+      }
+    }, h('option', { value: '', text: 'Jump to section' }));
+    sections.forEach(function (heading, index) {
+      jump.appendChild(h('option', { value: String(index), text: heading.textContent }));
+    });
+    function shortcut(label, target) {
+      return h('button', { type: 'button', text: label, onclick: function () { companyJump(target.querySelector('h2')); } });
+    }
+    var programs = (c.assets || []).filter(function (a) { return a.stage !== 'Approved'; });
+    return h('nav', { class: 'co-tools', 'aria-label': c.ticker + ' research' }, jump,
+      BT.independent[c.ticker] && h('a', { href: '#/independent/' + ticker, text: 'Independent valuation →' }),
+      programs.length === 1 ? scenarioLink(c, programs[0]) : programs.length > 1 && shortcut('Scenarios by drug ↓', pipeline),
+      shortcut('Daily updates ↓', history),
+      askView && h('a', { href: '#/ask/' + ticker, text: 'Ask Claude →' }));
+  }
+
+  function companyHistory(ticker) {
+    var updates = window.TrackerPortfolio.recentChanges(BT.changes || [], function (t) { return t === ticker; });
+    var history = section('Daily updates for ' + ticker, updates.length
+      ? 'Published model value per share before corporate costs. Personal edits are excluded.'
+      : 'No model changes for ' + ticker + ' in the published update history.');
+    updates.forEach(function (row) {
+      history.appendChild(changeRow(row, row.date, true));
+    });
+    history.appendChild(h('a', { href: '#/predictions/' + encodeURIComponent(ticker), text: 'Prediction history →' }));
+    return history;
+  }
+
   function viewCompany(ticker, focusAsset) {
     var c = byTicker[ticker];
     if (!c) return mount(h('p', { class: 'empty', text: 'Company not found: ' + (ticker || '') }), 'companies');
     if (focusAsset) openAssets[ticker + ':' + focusAsset] = true;
     var eff = withLive(c), m = eff.market, val = valuationOf(c), e = editsOf(ticker);
     var baseRate = RNPV.discountRateFor(c) * 100;
-    var root = h('div');
+    var root = h('div', { class: 'co-page' });
     var from = listFrom || { href: '#/companies', text: '← All companies', tab: 'companies' };
     root.appendChild(h('a', { class: 'crumb', href: from.href, text: from.text }));
     root.appendChild(h('div', { class: 'page-head' },
-      h('h1', null, c.name, ' ', h('span', { class: 'tick muted', text: c.ticker })),
+      portfolio.star(ticker), h('h1', null, c.name, ' ', h('span', { class: 'tick muted', text: c.ticker })),
       h('span', { class: 'sub', text: [(c.rank != null ? 'Rank ' + c.rank : 'Value screen'), c.exchange, c.hq].filter(has).join(' · ') })));
+    add(root, portfolio.editor(ticker));
+    var tools = h('div');
+    root.appendChild(tools);
     if (has(c.oneLiner)) root.appendChild(h('p', { class: 'prose', text: c.oneLiner }));
-    if (BT.independent[ticker]) root.appendChild(h('a', { class:'iv-company-link', href:'#/independent/'+encodeURIComponent(ticker), text:'Independent valuation and market expectations →' }));
-    if (askView) root.appendChild(h('a', { class: 'ask-company-link', href: '#/ask/' + encodeURIComponent(ticker), text: 'Ask Claude about ' + c.name + ' →' }));
     if (c.status && c.status !== 'independent') root.appendChild(h('p', { class: 'note', text: 'Status: ' + c.status.replace(/_/g, ' ') + (has(c.statusNote) ? '. ' + c.statusNote : '') }));
     if (c.factChecked === false) root.appendChild(h('p', { class: 'note', text: BT.independent[ticker] ? 'A separate company valuation is available. The original asset inputs still await a second fact check.' : 'This record still awaits a second fact check.' }));
 
     var ev = isNum(m.marketCapUSDm) ? m.marketCapUSDm - (m.cashUSDm || 0) + (m.debtUSDm || 0) : null;
+    var costs = afterCosts(val);
     function stat(k, v, d) { return h('div', { class: 'stat' }, h('div', { class: 'k', text: k }), h('div', { class: 'v' + (typeof v === 'string' && v.length > 12 ? ' long' : '') }, v), has(d) ? h('div', { class: 'd', text: d }) : null); }
     root.appendChild(h('div', { class: 'stats' },
       stat('Share price', fmtPrice(m.price), [has(m.priceDate) ? fmtDate(m.priceDate) : null, isNum(m.week52Low) && isNum(m.week52High) ? '52-wk ' + fmtPrice(m.week52Low) + ' to ' + fmtPrice(m.week52High) : null].filter(has).join(' · ')),
+      stat('After costs / share', costs ? fmtPrice(costs.perShare) : '–', costs ? (costs.upside > 0 ? '+' : '') + fmtPct(costs.upside * 100, 1) + ' vs price' : 'No estimate'),
+      stat('rNPV / share', fmtPrice(val.perShare), 'Before costs · ' + (val.discountRate * 100).toFixed(1) + '% discount rate'),
+      stat('rNPV vs price', [isNum(val.upside) ? h('span', { class: 'dir ' + (val.upside >= 0 ? 'up' : 'down') }) : null, fmtSignedPct(isNum(val.upside) ? val.upside * 100 : null)], hasEdits(ticker) ? 'Before costs · your edits' : 'Before costs · model estimate'),
       stat('Market cap', fmtM(m.marketCapUSDm), isNum(m.sharesBasicM) ? m.sharesBasicM.toFixed(1) + 'M shares' : ''),
       stat('Cash', fmtM(m.cashUSDm), (has(m.cashDate) ? 'at ' + fmtDate(m.cashDate) : '') + (m.debtUSDm ? ' · debt ' + fmtM(m.debtUSDm) : '')),
       stat('Enterprise value', fmtM(ev), 'market cap less net cash'),
-      stat('rNPV per share', fmtPrice(val.perShare), 'at ' + (val.discountRate * 100).toFixed(1) + '% discount rate'),
-      stat('rNPV vs price', [isNum(val.upside) ? h('span', { class: 'dir ' + (val.upside >= 0 ? 'up' : 'down') }) : null, fmtSignedPct(isNum(val.upside) ? val.upside * 100 : null)], 'model output, not a target'),
       stat('Street target', fmtPrice(m.consensusPriceTargetUSD), has(m.analystRatingSummary) ? clip(String(m.analystRatingSummary).split(/[;.]/)[0], 56) : 'consensus mean'),
       stat('Cash runway', shortRunway(m.runwayGuidance), isNum(m.quarterlyOpexUSDm) && m.quarterlyOpexUSDm > 0 ? fmtM(m.quarterlyOpexUSDm) + ' opex per quarter' : '')));
 
+
+    // Same dated company-level scenarios as the independent review. Asset edits stay separate.
+    var review = BT.independent[ticker];
+    if (review) {
+      var cases = ['Bear', 'Base', 'Bull'].map(function (name, i) {
+        var valuation = window.Independent.calc(review, window.Independent.inputs(review, i), m.price, false);
+        return h('span', null, name + ' ', h('strong', { class: 'num', text: fmtPrice(valuation.value) }));
+      });
+      root.appendChild(section('Independent review', null,
+        h('div', { class: 'co-cases' }, h('span', { class: 'soft', text: fmtDate(review.asOf) + ' · company value per share' }),
+          cases, h('a', { href: '#/independent/' + encodeURIComponent(ticker), text: 'Review assumptions →' })),
+        h('p', { class: 'prose', text: review.thesis })));
+    }
 
     // thesis
     var t = c.thesis || {};
@@ -976,7 +907,8 @@
         refresh();
       });
       var tr = h('tr', { class: 'click' + (openAssets[key] ? ' open' : ''), id: 'asset-' + a.id, tabindex: '0', 'data-fk': 'row:' + a.id, 'aria-expanded': String(!!openAssets[key]) },
-        h('td', null, h('div', { class: 'l1' }, h('span', { class: 'chev', text: openAssets[key] ? '▾ ' : '▸ ' }), a.drug), h('div', { class: 'l2', text: [a.brand, a.codes].filter(has).join(' · ') })),
+        h('td', null, h('div', { class: 'l1' }, h('span', { class: 'chev', text: openAssets[key] ? '▾ ' : '▸ ' }), a.drug),
+          h('div', { class: 'l2', text: [a.brand, a.codes].filter(has).join(' · ') }), !approved && scenarioLink(c, a)),
         h('td', { class: 'text', text: a.indication }),
         h('td', null, stageChip(a.stage)),
         h('td', { class: 'text soft', title: a.nextCatalyst || '', text: has(a.nextCatalyst) ? clip(a.nextCatalyst, 110) : '–' }),
@@ -998,7 +930,7 @@
       ptb.appendChild(tr);
       if (openAssets[key]) ptb.appendChild(h('tr', null, h('td', { class: 'detail', colspan: '11' }, assetDetail(c, a, v, val))));
     });
-    root.appendChild(section('Pipeline and drug-level value', 'One row per drug and indication. Peak sales and probability of FDA approval are editable; the valuation updates when you leave the field. Click a row for the evidence behind each number.',
+    var pipeline = root.appendChild(section('Pipeline and drug-level value', 'One row per drug and indication. Edit peak sales or approval odds to update the valuation. Open a row for evidence or test bear, base and bull cases for an unapproved indication.',
       h('div', { class: 'table-wrap' }, h('table', { class: 'grid' },
         h('thead', null, h('tr', null,
           h('th', { text: 'Drug' }), h('th', { text: 'Indication' }), h('th', { text: 'Stage' }), h('th', { text: 'Next catalyst' }),
@@ -1030,10 +962,14 @@
 
     var balance = [['Cash runway', m.runwayGuidance], ['Share count', m.sharesNote], ['Debt', m.debtNote], ['Analysts', m.analystRatingSummary], ['Other assets', c.valuation && c.valuation.otherAssetsNote]];
     if (balance.some(function (b) { return has(b[1]); })) root.appendChild(section('Balance sheet and coverage notes', null, kv(balance)));
+    var history = root.appendChild(companyHistory(ticker));
     if ((c.sources || []).length || has(c.researchNotes)) {
       root.appendChild(section('Sources and caveats', null,
         has(c.researchNotes) ? h('p', { class: 'prose', text: c.researchNotes }) : null, sourceList(c.sources)));
     }
+    tools.replaceWith(companyTools(root, c, pipeline, history));
+    root.appendChild(h('button', { type: 'button', class: 'btn co-overview', text: '↑ ' + ticker + ' overview',
+      onclick: function () { companyJump(root.querySelector('h1')); } }));
 
     // Deferred so the click or Tab that committed an edit still lands on the old DOM first;
     // rerender() then puts focus back on the matching control.
@@ -1470,7 +1406,7 @@
       h('p', { class: 'prose' }, assetTag(g), ' ', g.reason),
       kv([['Rests on', g.anchorAsset], ['Exclusivity expected to', g.exclusivityThrough], ['What could erode it', g.threats.length ? list(g.threats) : '']]));
   }
-  function deepRows() {
+  function deepRows(includeAll) {
     return COMPANIES.map(function (c) {
       var val = valuationOf(c), m = withLive(c).market, up = upcoming(c), lead = leadAsset(c, val), lv = lead ? val.byId[lead.id] : null;
       return {
@@ -1479,7 +1415,7 @@
         lead: lead, leadShare: lv ? lv.shareOfPipeline : null,
         next: up.filter(function (k) { return k.importance === 'high'; })[0] || up.filter(function (k) { return k.importance !== 'low'; })[0] || up[0] || null
       };
-    }).filter(function (r) { return isNum(r.val.upside); }).sort(function (a, b) { return b.val.upside - a.val.upside; });
+    }).filter(function (r) { return includeAll || isNum(r.val.upside); }).sort(function (a, b) { return b.val.upside - a.val.upside; });
   }
   function valueCaseSection(c) {
     var v = c.valueCase;
@@ -2939,62 +2875,103 @@
 
   // ---------- daily changes: what moved the model values, day by day ----------
   // Written by scripts/rnpv-log.mjs (data/src/rnpv-log.json -> data/changes.js): the daily session edits the research files, the script values every company before and after with this same engine.
-  // One table row per company that moved. The Daily changes tab passes the log's own rows; the All changes tab passes the same rows
-  // added up over every logged day (allChanges), where a reason is one dated line for each day (`reasons`) and not a single sentence (`why`).
+  // Keep the full history and the daily feed on the same scope. Filter before aggregating
+  // so a watchlist total never includes other companies or their research summaries.
+  function watchUpdates() {
+    var scope = location.hash.split('/')[2];
+    return scope === 'watchlist' || (scope !== 'all' && portfolio.size() > 0);
+  }
+  function updateLog() {
+    var log = BT.changes || [];
+    if (!watchUpdates()) return log.slice();
+    return log.map(function (e) {
+      return { date: e.date, checked: (e.checked || []).filter(function (t) { return portfolio.has(t); }),
+        companies: (e.companies || []).filter(function (c) { return portfolio.has(c.ticker); }) };
+    });
+  }
+  function updateHeader(lastDate, cumulative) {
+    var watch = watchUpdates(), current = cumulative ? '#/all-changes' : '#/changes';
+    var scope = watch ? '/watchlist' : '/all';
+    function link(label, href, active) {
+      return h('a', { href: href, 'aria-current': active ? 'true' : null, text: label });
+    }
+    return h('div', { class: 'page updates' },
+      h('div', { class: 'page-head' }, h('h1', { text: 'Daily updates' }),
+        lastDate ? h('span', { class: 'sub', text: 'Last review ' + fmtDate(lastDate) }) : null,
+        h('a', { href: '#/trial-changes', text: 'Trial record changes →' })),
+      h('div', { class: 'up-controls' },
+        h('nav', { 'aria-label': 'Update period' },
+          link('By date', '#/changes' + scope, !cumulative), link('Cumulative', '#/all-changes' + scope, cumulative)),
+        h('nav', { 'aria-label': 'Company selection' },
+          link('Watchlist', current + '/watchlist', watch), link('All companies', current + '/all', !watch))),
+      h('p', { class: 'soft', text: 'Model value per share before corporate costs. Stock price moves alone are excluded.' +
+        (cumulative ? ' Each row compares the first recorded value with the latest.' : '') }));
+  }
+  function noUpdates() {
+    if (!watchUpdates()) return h('p', { class: 'empty', text: 'No model changes recorded.' });
+    return h('p', { class: 'empty' }, portfolio.size() ? 'No updates recorded for your watchlist.' : 'Your watchlist is empty. ',
+      !portfolio.size() ? h('a', { href: '#/companies', text: 'Add companies →' }) : null);
+  }
   function chgSgn(x, f) { return (x > 0 ? '+' : x < 0 ? '−' : '') + f(Math.abs(x)); }
   function chgTone(x) { return x > 0 ? 'color:var(--pos)' : x < 0 ? 'color:var(--neg)' : ''; }
-  function chgLinks(src) { return (src || []).map(function (s, i) { return h('span', null, i ? ' · ' : '', h('a', { href: s.url, target: '_blank', rel: 'noreferrer', text: clip(s.title || s.url.replace(/^https?:\/\//, ''), 48) })); }); }
-  function chgReasons(x, cls) {
-    if (x.reasons) return x.reasons.map(function (r) { return h('div', { class: cls }, h('span', { class: 'muted', text: fmtDate(r.date) + ': ' }), r.text); });
-    return has(x.why) ? [h('div', { class: cls, text: x.why })] : [];
+  function chgReasons(x) {
+    if (x.reasons) return x.reasons.map(function (r) { return h('p', null, h('span', { class: 'soft', text: fmtDate(r.date) + ' · ' }), r.text); });
+    return has(x.why) ? [h('p', { text: x.why })] : [];
   }
-  function changeRow(c, nLinks) {
-    var co = byTicker[c.ticker];
-    var drugs = c.assets.filter(function (a) { return Math.abs(a.deltaM) >= 0.5 || (a.inputs && a.inputs.length) || (a.reasons && a.reasons.length); });
-    var why = chgReasons(c, null);
-    var all = (c.sources || []).concat([].concat.apply([], c.assets.map(function (a) { return a.sources || []; })));
-    return h('tr', null,
-      h('td', { class: 'lead' }, h('div', { class: 'l1' }, co ? h('a', { href: '#/company/' + encodeURIComponent(c.ticker), text: c.name }) : c.name), h('div', { class: 'l2' }, h('span', { class: 'tick', text: c.ticker })),
-        has(c.when) ? h('div', { class: 'l2', text: c.when }) : null),
-      h('td', { class: 'r num' }, h('div', { text: fmtPrice(c.perShareOld) + ' → ' + fmtPrice(c.perShareNew) }), h('div', { class: 'l2', style: chgTone(c.deltaPerShare), text: chgSgn(c.deltaPerShare, function (v) { return '$' + v.toFixed(2); }) + (isNum(c.deltaPct) ? ' (' + chgSgn(c.deltaPct, function (v) { return v.toFixed(1) + '%'; }) + ')' : '') })),
-      h('td', { class: 'text' },
-        drugs.map(function (a) {
-          return h('div', { class: 'watch-line' },
-            h('div', null, h('b', { text: a.drug }), a.indication ? h('span', { class: 'soft', text: ' · ' + clip(a.indication, 44) }) : null, ' ',
-              h('span', { class: 'num', text: (isNum(a.rNPVOldM) ? fmtM(a.rNPVOldM) : 'new') + ' → ' + (isNum(a.rNPVNewM) ? fmtM(a.rNPVNewM) : 'removed') }), ' ',
-              h('span', { class: 'num', style: chgTone(a.deltaM), text: chgSgn(a.deltaM, function (v) { return fmtM(v); }) })),
-            (a.inputs || []).length ? h('div', { class: 'l2', text: a.inputs.map(function (i) { return i.field + ': ' + (i.old == null ? '–' : i.old) + ' → ' + (i.new == null ? '–' : i.new); }).join(' · ') }) : null,
-            chgReasons(a, 'l2'));
-        }),
-        isNum(c.balanceSheetDeltaM) && Math.abs(c.balanceSheetDeltaM) >= 0.5 ? h('div', { class: 'l2', text: 'Balance sheet and other assets: ' + chgSgn(c.balanceSheetDeltaM, function (v) { return fmtM(v); }) + (c.sharesChanged ? '; share count changed' : '') }) : (c.sharesChanged ? h('div', { class: 'l2', text: 'Share count changed' }) : null)),
-      h('td', { class: 'text' }, why.length ? why : h('div', { class: 'l2', text: 'No reason recorded' }),
-        all.length ? h('div', { class: 'l2' }, chgLinks(all.slice(0, nLinks))) : h('div', { class: 'l2', text: 'No source recorded' })));
-  }
-  function changesTable(rows, nLinks) {
-    var tb = h('tbody');
-    rows.forEach(function (c) { tb.appendChild(changeRow(c, nLinks)); });
-    return h('div', { class: 'table-wrap' }, h('table', { class: 'grid' },
-      h('thead', null, h('tr', null, h('th', { text: 'Company' }), h('th', { class: 'r', text: 'Value per share' }), h('th', { text: 'Drugs (risk-adjusted NPV)' }), h('th', { text: 'Why, and where it comes from' }))), tb));
+  function changeRow(c, date, onCompanyPage) {
+    var co = byTicker[c.ticker], sources = new Map(), reasons = chgReasons(c);
+    var latest = reasons.length ? reasons[reasons.length - 1].textContent : 'No reason recorded';
+    var star = co && !onCompanyPage ? portfolio.star(c.ticker) : null;
+    if (star) star.setAttribute('data-fk', 'update-star:' + date + ':' + c.ticker);
+    var assets = c.assets || [];
+    [c].concat(assets).forEach(function (item) {
+      (item.sources || []).forEach(function (s) { if (s && s.url) sources.set(s.url, s); });
+    });
+    var more = h('details', { class: 'up-info' },
+      h('summary', null, h('span', { class: 'up-preview', text: latest }), h('span', { class: 'up-toggle', text: 'Details' })),
+      reasons.length ? reasons : h('p', { text: latest }));
+    assets.forEach(function (a) {
+      more.appendChild(h('div', { class: 'up-asset' },
+        h('b', { text: a.drug }), a.indication ? ' · ' + a.indication : null,
+        h('div', { class: 'num' }, 'rNPV ', isNum(a.rNPVOldM) ? fmtM(a.rNPVOldM) : 'new', ' → ',
+          isNum(a.rNPVNewM) ? fmtM(a.rNPVNewM) : 'removed',
+          isNum(a.deltaM) ? h('span', { style: chgTone(a.deltaM), text: ' (' + chgSgn(a.deltaM, fmtM) + ')' }) : null),
+        (a.inputs || []).map(function (i) { return h('div', { class: 'soft', text:
+          i.field + ' · ' + (i.old == null ? '–' : i.old) + ' → ' + (i.new == null ? '–' : i.new) }); }),
+        chgReasons(a)));
+    });
+    if (isNum(c.balanceSheetDeltaM) && Math.abs(c.balanceSheetDeltaM) >= 0.5)
+      more.appendChild(h('p', { text: 'Balance sheet and other assets ' + chgSgn(c.balanceSheetDeltaM, fmtM) }));
+    if (c.sharesChanged) more.appendChild(h('p', { text: 'Share count changed' }));
+    more.appendChild(h('div', { class: 'up-sources' }, sources.size ? Array.from(sources.values()).map(function (s) {
+      return h('a', { href: s.url, target: '_blank', rel: 'noreferrer', text: s.title || s.url });
+    }) : 'No source recorded'));
+    return h('article', { class: 'up-row' },
+      onCompanyPage ? h('div', { class: 'up-company', text: fmtDate(date) }) : h('div', { class: 'up-company' }, star, h('div', null,
+        h(co ? 'a' : 'span', { class: 'tick', href: co ? '#/company/' + encodeURIComponent(c.ticker) : null, text: c.ticker }),
+        h('div', { class: 'soft', text: c.name }), c.when ? h('div', { class: 'soft', text: c.when }) : null)),
+      h('div', { class: 'up-val num' }, fmtPrice(c.perShareOld) + ' → ' + fmtPrice(c.perShareNew),
+        h('div', { style: chgTone(c.deltaPerShare) }, fmtSignedPrice(c.deltaPerShare),
+          isNum(c.deltaPct) ? ' (' + chgSgn(c.deltaPct, function (v) { return v.toFixed(1) + '%'; }) + ')' : null)), more);
   }
 
   function viewChanges() {
-    var log = (BT.changes || []).slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; });
-    var root = h('div', { class: 'page' });
-    root.appendChild(h('div', { class: 'page-head' }, h('h1', { text: 'Daily changes' }),
-      h('span', { class: 'sub', text: log.length ? 'last run ' + fmtDate(log[0].date) + ' · how each day\'s results, approvals and sales updates moved the model values' : 'how each day\'s results, approvals and sales updates move the model values' })));
-    root.appendChild(h('p', { class: 'prose' }, 'Every day a session reads the news for the tracked companies (trial results, FDA decisions, quarterly sales, guidance) and, where something changes a drug\'s inputs, edits its record. The values below are the same model the rest of the tracker uses: value per share is risk-adjusted pipeline value plus cash, less debt, over diluted shares, and each drug is its risk-adjusted NPV. Prices do not enter, so a stock move alone never shows here. A change with no reason or source is flagged. ', h('a', { href: '#/all-changes', text: 'All changes' }), ' adds the days up, company by company.'));
-    if (!log.length) { root.appendChild(h('p', { class: 'empty', text: 'No day has been logged yet. The first daily run writes its entry here, including days when nothing moved.' })); mount(root, 'changes'); return; }
+    var log = updateLog().sort(function (a, b) { return b.date.localeCompare(a.date); });
+    var root = updateHeader(log.length && log[0].date, false), any = false;
     log.forEach(function (e, idx) {
-      var t = e.totals || {};
-      var head = fmtDate(e.date) + ' · ' + (t.companies ? t.companies + (t.companies === 1 ? ' company' : ' companies') + ' moved (' + t.up + ' up, ' + t.down + ' down), ' + t.assets + (t.assets === 1 ? ' drug' : ' drugs') : 'no rNPV moved') + (e.checked && e.checked.length ? ' · ' + e.checked.length + ' checked' : '');
-      var body = h('div', null);
-      if (has(e.summary)) body.appendChild(h('p', { class: 'prose', text: e.summary }));
-      if ((e.companies || []).length) body.appendChild(changesTable(e.companies, 4));
-      else body.appendChild(h('p', { class: 'empty', text: 'Nothing changed any drug\'s value that day.' }));
-      root.appendChild(idx === 0
-        ? h('section', { class: 'section' }, h('h2', { text: head }), body)
-        : h('details', { class: 'fp-out' }, h('summary', { text: head }), body));
+      var rows = e.companies || [], count = rows.length, checked = (e.checked || []).length;
+      if (idx && !count && !checked && !has(e.summary)) return;
+      if (count) any = true;
+      var heading = h('h2', null, fmtDate(e.date), h('span', { class: 'soft' },
+        count ? count + (count === 1 ? ' update' : ' updates') : 'No updates',
+        checked ? ' · ' + checked + ' checked' : null));
+      var day = h('section', { class: 'up-day' }, heading);
+      if (has(e.summary)) day.appendChild(h('details', { class: 'up-summary' },
+        h('summary', { text: 'Day summary' }), h('p', { text: e.summary })));
+      add(day, rows.map(function (c) { return changeRow(c, e.date); }));
+      root.appendChild(day);
     });
+    if (!any) root.appendChild(noUpdates());
     mount(root, 'changes');
   }
 
@@ -3083,13 +3060,9 @@
 
   var allChgState = { show: 'all', order: 'size', find: '', timer: null };
   function viewAllChanges() {
-    var w = allChanges(BT.changes || []), t = w.totals;
-    var root = h('div', { class: 'page' });
-    root.appendChild(h('div', { class: 'page-head' }, h('h1', { text: 'All changes' }),
-      h('span', { class: 'sub', text: (w.last ? 'last run ' + fmtDate(w.last) + ' · ' : '') + 'every change to a model value, company by company, added to as new data comes in' })));
-    root.appendChild(h('p', { class: 'prose' }, 'Every change on the ', h('a', { href: '#/changes', text: 'Daily changes' }), ' tab, in one list. Whenever new data changes a model value (a trial result, an FDA decision, quarterly sales, a balance sheet, a fresh review of a record), that evening\'s run adds it here. ' +
-      'A company\'s line runs from its model value before its first logged change to its value now, and a drug\'s likewise, so a change that was later reversed shows only its net effect, and each reason is listed with its date. Nothing is measured again here, and prices do not enter, so a stock move alone never shows.'));
-    if (!w.days.length) { root.appendChild(h('p', { class: 'empty', text: 'No day has been logged yet. The first daily run starts the list.' })); mount(root, 'all-changes'); return; }
+    var w = allChanges(updateLog()), t = w.totals;
+    var root = updateHeader(w.last, true);
+    if (!w.days.length) { root.appendChild(noUpdates()); mount(root, 'all-changes'); return; }
     var head = 'Since ' + fmtDate(w.first) + ' · '
       + (t.companies ? t.companies + (t.companies === 1 ? ' company' : ' companies') + ' moved (' + t.up + ' up, ' + t.down + ' down' + (t.flat ? ', ' + t.flat + ' with no net change' : '') + '), ' + t.assets + (t.assets === 1 ? ' drug' : ' drugs') : 'no rNPV moved')
       + ' · ' + t.days + (t.days === 1 ? ' day' : ' days') + ' logged' + (t.checked ? ' · ' + t.checked + ' companies checked' : '');
@@ -3123,9 +3096,9 @@
     var size = function (a, b) { return Math.abs(b.deltaPct || 0) - Math.abs(a.deltaPct || 0) || Math.abs(b.deltaPerShare) - Math.abs(a.deltaPerShare); };
     var rows = w.companies.filter(function (x) { return (allChgState.show === 'all' || x.dir === allChgState.show) && (!q || x.hay.indexOf(q) >= 0); })
       .sort(allChgState.order === 'recent' ? function (a, b) { return a.lastDay < b.lastDay ? 1 : a.lastDay > b.lastDay ? -1 : size(a, b); } : size);
-    if (!t.companies) sec.appendChild(h('p', { class: 'empty', text: 'Nothing has changed any drug\'s value yet.' }));
-    else if (!rows.length) sec.appendChild(h('p', { class: 'empty', text: 'No company in the list matches.' }));
-    else sec.appendChild(changesTable(rows, 6));
+    if (!t.companies) sec.appendChild(noUpdates());
+    else if (!rows.length) sec.appendChild(h('p', { class: 'empty', text: 'No companies match your filters.' }));
+    else add(sec, rows.map(function (c) { return changeRow(c, 'cumulative'); }));
     root.appendChild(sec);
     root.appendChild(h('details', { class: 'fp-out' }, h('summary', { text: 'The ' + (t.days === 1 ? 'day' : t.days + ' days') + ' behind this list' + (t.quiet ? ' (' + t.quiet + ' with no change)' : '') }),
       h('ul', { class: 'list prose' }, w.days.slice().reverse().map(function (e) {
@@ -3828,7 +3801,6 @@
     valuationOf: function (c) { return RNPV.valueCompany(c, valuationOpts(c)); },
     editsKey: function () { return JSON.stringify(store); }
   }) : null;
-  if (!askView) Array.prototype.forEach.call(document.querySelectorAll('.tab[data-tab="ask"]'), function (t) { t.hidden = true; });
 
   function route() {
     if (EMBEDDED && route.lastHash != null) seenScroll[routeKey(route.lastHash)] = window.scrollY;   // the view being left is still on screen here
@@ -3841,7 +3813,12 @@
     route.lastHash = location.hash;
     var oldCalendar = parts[0] === 'companies' && parts[1] === 'calendar';   // the calendar's address before the catalyst list had its own tab
     if (parts[0] !== 'company') {
-      listFrom = parts[0] === 'value' ? { href: '#/value', text: '← Value screen', tab: 'value' }
+      listFrom = !parts[0] || parts[0] === 'watchlist' ? { href: '#/watchlist', text: '← Watchlist', tab: 'watchlist' }
+        : parts[0] === 'research' ? { href: '#/research', text: '← Research', tab: 'research' }
+        : parts[0] === 'changes' ? { href: location.hash, text: '← Daily updates', tab: 'changes' }
+        : parts[0] === 'all-changes' || parts[0] === 'weekly' ? { href: location.hash, text: '← Cumulative changes', tab: 'all-changes' }
+        : parts[0] === 'watch' ? { href: location.hash, text: '← Best-in-class watch', tab: 'watch' }
+        : parts[0] === 'value' ? { href: '#/value', text: '← Value screen', tab: 'value' }
         : parts[0] === 'coverage' ? { href: location.hash, text: '← Coverage', tab: 'coverage' }
         : parts[0] === 'opportunities' ? { href: location.hash, text: '← Scientific opportunities', tab: 'opportunities' }
         : parts[0] === 'analysis' ? { href: location.hash, text: '← Catalyst analysis', tab: 'analysis' }
@@ -3861,6 +3838,8 @@
         : null;
     }
     switch (parts[0]) {
+      case '': case 'watchlist': portfolio.home(); break;
+      case 'research': viewResearch(); break;
       case 'company': viewCompany(parts[1], arrived ? parts[2] : null); break;
       case 'catalyst': viewCatalyst(parts[1], parts[2]); break;
       case 'categories': viewCategories(parts[1]); break;

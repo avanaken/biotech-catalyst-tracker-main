@@ -29,7 +29,14 @@ test('the page loads and publishes the three views', () => {
     assert.ok(html.includes('"' + f), 'index.html loads ' + f);
     assert.ok(site.includes("'" + f + "'"), 'build-site publishes ' + f);
   }
-  for (const tab of ['pace', 'trial-changes', 'owners']) assert.ok(html.includes('href="#/' + tab + '"'), 'tab ' + tab);
+  // These views moved from the main tab bar into the Research directory.
+  const hub = { window: {} }, links = [];
+  vm.runInNewContext(fs.readFileSync(path.join(root, 'js/research-view.js'), 'utf8'), hub);
+  hub.window.createResearchView({
+    data: { opportunities: { reviews: [], entries: [] } }, companies: [], mount() {},
+    h(tag, attrs) { if (tag === 'a') links.push(attrs.href); return {}; }
+  })();
+  for (const tab of ['pace', 'trial-changes', 'owners']) assert.ok(links.includes('#/' + tab), 'Research links to ' + tab);
   assert.ok(html.indexOf('js/pace.js') > html.indexOf('js/rnpv.js') && html.indexOf('js/app.js') > html.indexOf('js/owners-view.js'), 'script order');
 });
 

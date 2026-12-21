@@ -1,0 +1,38 @@
+/* Compact navigation within the current company. */
+.co-page > .page-head { align-items: center; gap: 4px 10px; margin-bottom: 8px; }
+.co-page > .page-head h1 { min-width: 0; overflow-wrap: anywhere; }
+.co-page > .stats { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); column-gap: 15px; }
+.co-tools, .co-cases { display: flex; flex-wrap: wrap; gap: 5px 18px; align-items: center; }
+.co-tools { margin: 8px 0 14px; border-bottom: 1px solid var(--rule); padding-bottom: 9px; }
+.co-tools select {
+  width: 152px; padding: 6px 8px; background: var(--bg); border: 1px solid var(--rule-2);
+  border-radius: var(--r-2); cursor: pointer;
+}
+.co-tools a, .co-tools button {
+  display: inline-flex; align-items: center; min-height: 34px; padding: 0;
+  font-weight: 500; color: var(--link); border: none; background: transparent; cursor: pointer;
+}
+.co-tools button:hover { text-decoration: underline; }
+.co-tools a:last-child { margin-left: auto; }
+.co-cases { margin: 6px 0 8px; }
+.co-cases strong { font-weight: 500; margin-left: 3px; }
+.co-page .up-row + a { display: inline-block; margin-top: 10px; }
+.co-overview { margin-top: 20px; }
+.co-page .srcs { overflow-wrap: anywhere; }
+@media (max-width: 650px) {
+  .co-page > .page-head { display: grid; grid-template-columns: auto minmax(0, 1fr); }
+  .co-page > .page-head .sub { grid-column: 2; }
+  .co-tools { gap: 2px 14px; }
+  .co-tools a:last-child { margin-left: 0; }
+  .co-tools select { width: 100%; }
+  .co-tools a, .co-tools button { font-size: 12px; }
+  .co-cases { gap: 6px 12px; }
+  .co-cases .soft { width: 100%; }
+}
+@media (pointer: coarse) {
+  .co-tools a, .co-tools button, .co-tools select, .co-overview { min-height: 44px; }
+  .co-tools select { font-size: 16px; }
+}
+@media print {
+  .co-tools, .co-overview { display: none; }
+}

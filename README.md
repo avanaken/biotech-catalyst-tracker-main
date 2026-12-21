@@ -2,7 +2,17 @@
 
 A local dashboard that tracks the biotech stocks with the most significant catalysts over the next 18 months, values each drug in their pipelines with a risk-adjusted NPV (rNPV) model, and compares each drug with the others in its therapeutic class.
 
-- **Companies** (the home page): every fully researched company, with each of its drugs valued, sorted by rNPV per share against the share price, so the largest gaps come first. Value after costs and the stress test are beside it, with the drug the value rests on and the next major catalyst; click a column heading to sort by it. The search box above the list finds a company by name, ticker, drug or disease, and says so when a name is only in the first-pass list, was looked at and left out of it (with the reason), or is not covered at all. Click a company for its pipeline, each drug's rNPV, probability of success and of FDA approval, catalysts and sources. Peak sales, probability of approval and the discount rate are editable; the valuation re-prices as you type.
+## Navigation
+
+- **Watchlist** opens at the site root and `#/watchlist`. Search by ticker or name or star a company to follow it. Set the List column to Holding or Watching. On a company page, expand Watchlist and notes to write a thesis or notes. When the list is empty the page offers recently updated companies to browse.
+- **Company rNPV** (`#/companies`) includes every modeled company. Switch among Valuation, Risk and Independent columns or filter to the watchlist. The default gap is relative to the price after subtracting estimated corporate costs from the model value. Missing estimates are left blank with a dash. Open More analysis for the full screens.
+- **Daily updates** (`#/changes`) defaults to saved companies when available. Choose All companies for the full log or Cumulative (`#/all-changes`) for net changes. Changes compare model values per share before corporate costs.
+- **Research** (`#/research`) opens the weekly science highlights, upcoming catalysts and the full directory. Existing bookmarks to individual tools still work.
+
+The list, holding labels, thesis and notes use local browser storage under `bt.portfolio.v1`. The tracker keeps these separate from model edits and excludes them from quote requests and Ask Claude. Removing a star retains the company’s notes. Clear the two text fields to erase them. A different browser or installed app may have separate storage. Clearing site data removes the list and notes.
+
+## Research tools
+
 - **[Scientific opportunities](https://avanaken.github.io/biotech-catalyst-tracker-main/#/opportunities)** connects evidence for a particular medicine and disease to the company model. Browse the weekly selections, compare immune reset approaches, check the evidence behind AI dosing claims, or test a change in approval probability across the full pipeline.
 - **Catalyst**: the ranked list of the stocks with the most significant catalysts over the next 18 months, and the catalyst calendar. This was the Companies tab until 8 Dec 2026; the calendar's old address (`#/companies/calendar`) still opens it.
 - **Therapeutic categories**: every tracked drug against the approved and pipeline drugs it competes with: mechanism, dosing, efficacy, safety, and where the tracked drug stands. The best-in-class screen names the drug to beat in each class and grades the evidence that a tracked drug beats it.
@@ -89,7 +99,7 @@ Opened from its icon the tracker runs full screen, without the browser's address
 
 - `manifest.webmanifest` gives the app its name, icons and colours. `index.html` carries the tags iOS reads in its place (`apple-touch-icon` and the `apple-mobile-web-app-*` tags).
 - `sw.js` keeps a copy of the page's files on the device (about 20 MB, nearly all of it the data). The network always comes first, so the daily update shows as it did before; the copy is used only when a file cannot be fetched. The app therefore still opens with no connection, as it was at the last visit. Live prices and Ask Claude need a connection.
-- On a screen 760px wide or less the section tabs fold away behind one button that names the current section; tapping it lists them (`css/styles.css`, `js/app.js`).
+- Four tabs stay visible on phones. The watchlist and company tables use stacked rows with a separate sort selector on small screens.
 - The icons in `icons/` are drawn by `python3 scripts/make-icons.py`, which needs no image library. Run it again after changing the drawing.
 
 `sw.js` is registered only when the page is the top window and is not inside the terminal, and the page works the same where the worker, the manifest or the Ask scripts are not served. `scripts/build-site.mjs` publishes the manifest, the worker and the icons with the page. If a change to `sw.js` means old copies must go, raise the number in its `CACHE` name.
@@ -151,7 +161,7 @@ It runs only while the app is open and the Mac is awake; a missed run starts whe
 - To undo a day: `git revert` its commit on `main`, then `node scripts/build-data.mjs` and `node scripts/rnpv-log.mjs --baseline`, and commit the result.
 - `config.json`'s `asOf` is the date of the original research pass and is not moved by the daily job.
 - The first entry (9 Dec 2026) is a catch-up: it covers the news from 25 Nov to 9 Dec 2026 for the 110 companies researched on 25 Nov, and 8 to 9 Dec for the 30 added that week. The baseline was reset that day to all 140 companies.
-- The **All changes** tab (`#/all-changes`; the old address `#/weekly` still opens it) is the same log as one running list, added up company by company in the page itself (`allChanges` in `js/app.js`): a company's line runs from its value before its first logged change to its value after its last one, a drug's likewise, a company that changed on one day repeats that day's own figures, and each day's reason is listed with its date. The list can be cut to the companies that went up or down, ordered by the size of the move or by the most recent change, and searched by company, ticker or drug. It has no job and no data file of its own, so it is always as current as the daily log: whatever a run logs is in the list as soon as the site redeploys. It replaced a Weekly changes tab on 9 Dec 2026, which added the same log up by week.
+- The **Cumulative** view in Daily updates (`#/all-changes`; the old address `#/weekly` still opens it) is the same log as one running list, added up company by company in the page itself (`allChanges` in `js/app.js`): a company's line runs from its value before its first logged change to its value after its last one, a drug's likewise, a company that changed on one day repeats that day's own figures, and each day's reason is listed with its date. The list can be cut to the companies that went up or down, ordered by the size of the move or by the most recent change, and searched by company, ticker or drug. It has no job and no data file of its own, so it is always as current as the daily log: whatever a run logs is in the list as soon as the site redeploys. It replaced a Weekly changes tab on 9 Dec 2026, which added the same log up by week.
 
 ## Agent view (the agent's own adjustments)
 

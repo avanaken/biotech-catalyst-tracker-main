@@ -28,6 +28,7 @@ const need = ['index.html', 'css/styles.css', 'css/checks.css', 'js/pace.js', 'j
   'css/independent.css', 'data/independent.js', 'js/independent.js', 'js/independent-view.js',
   'css/mispricing.css','js/mispricing.js','js/mispricing-view.js',
   'css/coverage.css','data/coverage.js','js/coverage.js','js/coverage-view.js','css/review.css','js/conviction.js','js/review-view.js','js/forecast.js','data/forecasts.js',
+  'css/portfolio.css','css/company-nav.css','css/updates.css','css/research.css','js/portfolio.js','js/portfolio-view.js','js/research-view.js',
   'css/ask.css','js/ask.js','js/ask-view.js','manifest.webmanifest','sw.js','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/apple-touch-icon.png'];
 const missing = need.filter((f) => !files.includes(f));
 if (missing.length) {
