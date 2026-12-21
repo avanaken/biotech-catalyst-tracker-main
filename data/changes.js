@@ -2258,5 +2258,28 @@ window.BT.changes = [
    "down": 0
   },
   "companies": []
+ },
+ {
+  "date": "2026-12-20",
+  "builtAt": "2026-12-21T00:37:14.790Z",
+  "checked": [
+   "AVZO",
+   "CMPS",
+   "KOD",
+   "XFOR",
+   "ZYME",
+   "ARDX",
+   "HCM",
+   "RCUS",
+   "COGT"
+  ],
+  "summary": "No model value moved. A weekend with no filings, price moves or registry changes for tracked companies; five catalysts on file fell due today with no announcement found for any of them (Compass's NDA acceptance, Kodiak's Zenkuda BLA, X4's 4WARD enrollment, Zymeworks' HSR clearance, Avenzo's resale registration).",
+  "totals": {
+   "companies": 0,
+   "assets": 0,
+   "up": 0,
+   "down": 0
+  },
+  "companies": []
  }
 ];
