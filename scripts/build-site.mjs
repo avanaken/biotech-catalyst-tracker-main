@@ -5,10 +5,15 @@
  * terminal's plugin serves (biotech-plugin.mjs at the repo root). Used when this folder is deployed on its own (vercel.json).
  *
  * It copies data/*.js as they are: run `node scripts/build-data.mjs` first if the research records changed.
+ *
+ * Before it builds, it checks that the page loads every stylesheet, script and data file it would publish
+ * (scripts/page-check.cjs) and stops if not. Nothing in public/ is touched then, and a deploy that runs this fails, so the
+ * site that is live stays up.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import pageCheck from './page-check.cjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'public');
@@ -27,6 +32,16 @@ const need = ['index.html', 'css/styles.css', 'css/checks.css', 'js/pace.js', 'j
 const missing = need.filter((f) => !files.includes(f));
 if (missing.length) {
   console.error(`build-site: missing ${missing.join(', ')} (run node scripts/build-data.mjs first)`);
+  process.exit(1);
+}
+
+// Files in css/, js/ or data/ that the page loads without a <link> or <script> line of their own. None today.
+const loadedElsewhere = [];
+const wrong = pageCheck.problems(fs.readFileSync(path.join(root, 'index.html'), 'utf8'), files, { loadedElsewhere });
+if (wrong.length) {
+  console.error('build-site: stopped before building. The page would not start:\n' + wrong.map((m) => '  - ' + m).join('\n')
+    + '\nA merge can drop lines from index.html: put each line back. A file the page loads another way goes in loadedElsewhere in scripts/build-site.mjs.'
+    + '\nUntil this is fixed, the site that is live stays as it is.');
   process.exit(1);
 }
 

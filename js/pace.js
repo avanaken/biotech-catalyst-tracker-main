@@ -8,7 +8,10 @@
  *                               Costs come from the engine when the record has a spending estimate. When the record only
  *                               has a hand-built value after costs, `fixed` carries that record's own cost arithmetic
  *                               ({ offUSDm, raiseUSDm, newSharesM }) and holds it unchanged. With neither, the value is
- *                               before costs and the result says so.
+ *                               before costs and the result says so. The result also gives today's model value per share
+ *                               (`model`) and whether it has moved since the fixed figures were worked out (`moved`).
+ *   fixedAt(fixed)              the value after costs the fixed figures give on the model value and share count they were
+ *                               worked from (`modelPerShare`, `sharesM`): the record's own value after costs.
  *   trend(quarters)             the latest quarter, its yearly rate (times four), growth on the same quarter a year before,
  *                               and the average dollars added per quarter over the past year (over the quarters there are,
  *                               when there are fewer than five).
@@ -26,6 +29,7 @@
   var STEPS = 60;        // bisection steps: far finer than a cent a share
   var MAX_SHARE = 5;     // the search stops at five times the modelled growth
   var MAX_QUARTERS = 80; // a level further off than 20 years is "not at this pace"
+  var MOVED = 0.05;      // dollars a share: a model value this far from the one the fixed figures used has moved
 
   function isNum(x) { return typeof x === 'number' && isFinite(x); }
 
@@ -46,6 +50,15 @@
     var v = RNPV.valueCompany(company, opts || {});
     return v.afterCosts && v.afterCosts.basis === 'spending' ? 'spending' : 'before';
   }
+  // A record's hand-built value after costs keeps its date, and so do the cost figures taken from it: both were worked
+  // from one model value on one share count. On those, the figures give the record's value after costs (a test holds
+  // them to it). The tab values today's model, so once the nightly update has changed an input the two differ.
+  function fixedAt(fixed) {
+    return (fixed.modelPerShare * fixed.sharesM - fixed.offUSDm + (fixed.raiseUSDm || 0)) / (fixed.sharesM + (fixed.newSharesM || 0));
+  }
+  function movedSince(fixed, model) {
+    return !!fixed && isNum(fixed.modelPerShare) && isNum(model) && Math.abs(model - fixed.modelPerShare) >= MOVED;
+  }
   // Value per share with every marketed line's peak at today's sales plus `share` of the modelled growth.
   function valueAt(company, opts, share, fixed) {
     var o = { discountRate: opts && opts.discountRate, overrides: Object.assign({}, opts && opts.overrides) };
@@ -63,7 +76,9 @@
     if (!(price > 0) || !lines.length) return null;
     var f = function (g) { return valueAt(company, opts, g, fixed); };
     var flat = f(0), full = f(1);
-    var out = { price: price, basis: basisOf(company, opts, fixed), flat: flat, full: full, share: null, status: null, lines: null };
+    var model = RNPV.valueCompany(company, opts || {}).perShare;   // before costs, at the model's sales
+    var out = { price: price, basis: basisOf(company, opts, fixed), flat: flat, full: full, model: model, moved: movedSince(fixed, model),
+      share: null, status: null, lines: null };
     if (!isNum(flat) || !isNum(full) || !(full > flat)) out.status = 'no-rise';        // the value does not rise with sales
     else if (flat >= price) { out.status = 'covered'; out.share = 0; }                 // today's sales already cover the price
     else {
@@ -118,6 +133,6 @@
   // A quarter as a decimal year at its end: 2027Q4 -> 2028.0, to set beside the engine's peak year.
   function periodYear(period) { var p = parsePeriod(period); return p ? p.y + p.q / 4 : null; }
 
-  return { STEPS: STEPS, MAX_SHARE: MAX_SHARE, marketed: marketed, modelPeak: modelPeak, peakYear: peakYear, valueAt: valueAt,
-    need: need, trend: trend, reach: reach, addQuarters: addQuarters, periodYear: periodYear };
+  return { STEPS: STEPS, MAX_SHARE: MAX_SHARE, MOVED: MOVED, marketed: marketed, modelPeak: modelPeak, peakYear: peakYear, valueAt: valueAt,
+    fixedAt: fixedAt, need: need, trend: trend, reach: reach, addQuarters: addQuarters, periodYear: periodYear };
 });

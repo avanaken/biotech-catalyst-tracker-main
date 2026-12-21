@@ -8552,7 +8552,7 @@ window.BT.value = {
      "url": "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 29,
     "picked": false,

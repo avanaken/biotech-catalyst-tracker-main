@@ -86,12 +86,50 @@ test('need: every sales pace company solves to its share price', () => {
 test('need: at the model\'s sales the value is the tracker\'s own value after costs', () => {
   for (const pc of pace.companies) {
     const c = company(pc.ticker), n = Pace.need(c, {}, pc.fixedCosts), v = RNPV.valueCompany(c, {});
-    if (!pc.fixedCosts) near(n.full, v.afterCosts.perShare, 1e-6, pc.ticker);
-    // A hand-built value after costs cannot be re-priced, so the record's own cost figures are held fixed; they must rebuild its headline.
+    near(n.model, v.perShare, 1e-9, pc.ticker + ' model value');
+    if (!pc.fixedCosts) { near(n.full, v.afterCosts.perShare, 1e-6, pc.ticker); assert.equal(n.moved, false); continue; }
+    const f = pc.fixedCosts;
+    // On today's model the fixed figures come off the equity value and the new shares join the count.
+    near(n.full, (v.equityValue - f.offUSDm + f.raiseUSDm) / (c.market.sharesDilutedM + f.newSharesM), 1e-6, pc.ticker + ' on today\'s model');
+    assert.equal(n.moved, Math.abs(v.perShare - f.modelPerShare) >= Pace.MOVED, pc.ticker + ' moved');
+    // A hand-built value after costs cannot be re-priced and keeps its date. The cost figures are the record's own, so on the
+    // model value and share count they were worked from they must rebuild its headline. Today's model is left out of this on
+    // purpose: the nightly update moves it (Syndax on 14 Dec 2026, from $22.47 to $22.70 a share) and the headline stays.
     // Vera is the stated exception: its headline averages in lower peak sales (see its note on the page).
-    else if (pc.ticker !== 'VERA') near(n.full, c.gapCase.valueAfterCosts, 0.06, pc.ticker);
-    else assert.ok(pc.watch.some((w) => /averages in lower peak sales/.test(w)), 'Vera\'s note explains the difference');
+    if (pc.ticker !== 'VERA') near(Pace.fixedAt(f), c.gapCase.valueAfterCosts, 0.06, pc.ticker);
+    else {
+      assert.ok(pc.watch.some((w) => /averages in lower peak sales/.test(w)), 'Vera\'s note explains the difference');
+      const atFullPeak = /At the full \$2\.5B peak alone it is \$(\d+(?:\.\d+)?)/.exec(c.gapCase.valueAfterCostsBasis);   // the record's own figure for the full peak
+      if (atFullPeak) near(Pace.fixedAt(f), Number(atFullPeak[1]), 0.06, 'VERA at the full peak');
+    }
   }
+});
+
+test('need: a model that has moved since the fixed cost figures were worked out is flagged, and no figure changes', () => {
+  const pc = pace.companies.find((x) => x.ticker === 'SNDX'), c = company('SNDX'), now = RNPV.valueCompany(c, {}).perShare;
+  const at = (modelPerShare) => Pace.need(c, {}, Object.assign({}, pc.fixedCosts, { modelPerShare }));
+  assert.equal(at(now).moved, false);
+  assert.equal(at(now - 0.04).moved, false);   // under five cents a share is rounding
+  assert.equal(at(now - 0.2).moved, true);
+  assert.equal(at(now + 0.2).moved, true);
+  assert.equal(at(now + 0.2).full, at(now).full);
+  assert.equal(at(now + 0.2).share, at(now).share);
+  assert.equal(Pace.need(company('ZVRA'), {}, null).moved, false);   // costs from the engine have no date to move from
+});
+
+test('the build refuses fixed cost figures that do not say what they were worked from', async () => {
+  const { buildPace } = await import('../scripts/build-checks.mjs');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'pace-'));
+  fs.mkdirSync(path.join(dir, 'pace'));
+  fs.symlinkSync(path.join(root, 'data/src/companies'), path.join(dir, 'companies'));
+  const d = JSON.parse(fs.readFileSync(path.join(root, 'data/src/pace/pace.json'), 'utf8'));
+  const write = () => fs.writeFileSync(path.join(dir, 'pace/pace.json'), JSON.stringify(d));
+  write();
+  assert.doesNotThrow(() => buildPace(dir));
+  delete d.companies.find((x) => x.ticker === 'SNDX').fixedCosts.modelPerShare;
+  write();
+  assert.throws(() => buildPace(dir), /SNDX: fixedCosts needs modelPerShare and sharesM/);
+  fs.rmSync(dir, { recursive: true, force: true });
 });
 
 test('need: covered, above the model, and a reader\'s own peak', () => {

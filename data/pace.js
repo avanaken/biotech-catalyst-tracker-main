@@ -635,6 +635,8 @@ window.BT.pace = {
     "offUSDm": 990,
     "raiseUSDm": 150,
     "newSharesM": 15,
+    "modelPerShare": 22.47,
+    "sharesM": 93.8,
     "date": "2026-11-29",
     "basis": "The record's own figures: $865M of spending the model does not charge, $125M for the Royalty Pharma payments, and $150M raised by selling 15M shares at $10."
    },
@@ -910,6 +912,8 @@ window.BT.pace = {
     "offUSDm": 529.5,
     "raiseUSDm": 0,
     "newSharesM": 0,
+    "modelPerShare": 5.19,
+    "sharesM": 265.7,
     "date": "2026-11-29",
     "basis": "The record's own figures: about $495M of cost the model does not charge and $34.5M for dilution and loan interest. They predate the December 2026 cost cut."
    },
@@ -1149,6 +1153,8 @@ window.BT.pace = {
     "offUSDm": 310.2,
     "raiseUSDm": 75,
     "newSharesM": 24.2,
+    "modelPerShare": 8.19,
+    "sharesM": 102.3,
     "date": "2026-11-29",
     "basis": "The record's own figures: $75.2M owed to ALK, $235M of losses while sales build, and $75M raised by selling 24.2M shares at $3.10."
    },
@@ -1254,6 +1260,8 @@ window.BT.pace = {
     "offUSDm": 717.5,
     "raiseUSDm": 400,
     "newSharesM": 13.6,
+    "modelPerShare": 68.14,
+    "sharesM": 77,
     "date": "2026-11-29",
     "basis": "The record's own figures: $700M of losses in the launch years, $17.5M of exit fee and European milestone, and $400M raised by selling 13.6M shares at $29.50."
    },

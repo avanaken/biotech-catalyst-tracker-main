@@ -38,6 +38,9 @@ export function buildPace(src) {
     for (const x of [c.fixedCosts, c.alt && c.alt.fixedCosts]) {
       if (x && (![x.offUSDm, x.raiseUSDm, x.newSharesM].every(isNum) || !x.basis || !ISO.test(x.date))) fail(where + 'fixedCosts needs offUSDm, raiseUSDm, newSharesM, basis and date');
     }
+    // The main figures also say what they were worked from. A test holds them to the record's own value after costs on
+    // those, and the tab says when today's model has moved away from them.
+    if (c.fixedCosts && ![c.fixedCosts.modelPerShare, c.fixedCosts.sharesM].every((x) => isNum(x) && x > 0)) fail(where + 'fixedCosts needs modelPerShare and sharesM, the model value and share count its figures were worked from');
     if (c.alt && (!c.alt.label || !c.alt.fixedCosts)) fail(where + 'alt needs a label and fixedCosts');
     if (!c.lines || !c.lines.length) fail(where + 'no lines');
     for (const l of c.lines) {
