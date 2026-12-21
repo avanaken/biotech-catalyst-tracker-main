@@ -1,0 +1,193 @@
+{
+ "ticker": "SRRK",
+ "name": "Scholar Rock Holding Corporation",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "commercial_stage",
+ "oneLiner": "ISEMBYLD is approved. The December 8 voucher sale generated $205M and is counted once as post-quarter cash.",
+ "whyOnList": "Track paid starts and persistence on background SMA medicines. Distinguish new treatment from displacement of existing regimens.",
+ "therapeuticAreas": [
+  "Spinal muscular atrophy (US approved; EU MAA resubmitted Oct 2026)"
+ ],
+ "market": {
+  "price": 47.57,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 5803.54,
+  "sharesBasicM": 122,
+  "sharesDilutedM": 135,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 414,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 203,
+  "debtNote": "",
+  "ltmRevenueUSDm": 1,
+  "runwayGuidance": "Estimated net use of $78M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 205,
+ "otherAssetsNote": "Completed $205M voucher sale after September. No recurring revenue from this sale.",
+ "thesis": {
+  "bull": [
+   "Consensus revenue of about 1.8bn in 2032 haircut slightly; SMA add-on market to Spinraza and Zolgensma patients"
+  ],
+  "bear": [
+   "Track paid starts and persistence on background SMA medicines. Distinguish new treatment from displacement of existing regimens."
+  ],
+  "keyDebate": "Track paid starts and persistence on background SMA medicines. Distinguish new treatment from displacement of existing regimens."
+ },
+ "assets": [
+  {
+   "id": "apitegromab-spinal-muscular-atro-1",
+   "drug": "Apitegromab (Isembyld)",
+   "indication": "Spinal muscular atrophy (US approved; EU MAA resubmitted Oct 2026)",
+   "modality": "biologic",
+   "target": "Latent myostatin",
+   "mechanism": "Latent myostatin",
+   "stage": "Approved",
+   "stageDetail": "ISEMBYLD is approved. The December 8 voucher sale generated $205M and is counted once as post-quarter cash.",
+   "rights": "Wholly owned; Scholar Rock sells in US, EU/Japan launches targeted 2027",
+   "econType": "owned",
+   "econNote": "Wholly owned; Scholar Rock sells in US, EU/Japan launches targeted 2027",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "Consensus revenue of about 1.8bn in 2032 haircut slightly; SMA add-on market to Spinraza and Zolgensma patients",
+   "currentAnnualSalesUSDm": 2,
+   "launchYear": 2026,
+   "yearsToPeak": 7,
+   "loeYear": 2038,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics.",
+   "keyTrial": "ISEMBYLD commercial launch and reimbursement update",
+   "efficacy": "ISEMBYLD is approved. The December 8 voucher sale generated $205M and is counted once as post-quarter cash.",
+   "safety": "",
+   "evidenceGaps": "Track paid starts and persistence on background SMA medicines. Distinguish new treatment from displacement of existing regimens.",
+   "nextCatalyst": "ISEMBYLD commercial launch and reimbursement update",
+   "competition": "Track paid starts and persistence on background SMA medicines. Distinguish new treatment from displacement of existing regimens.",
+   "risks": [
+    "Track paid starts and persistence on background SMA medicines. Distinguish new treatment from displacement of existing regimens."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526496036/srrk-20261214.htm"
+    },
+    {
+     "name": "2026 product or financial update · investors.scholarrock.com",
+     "url": "https://investors.scholarrock.com/news-releases/news-release-details/scholar-rock-announces-fda-approval-isembyldtm-apitegromab-mstn"
+    },
+    {
+     "name": "StockAnalysis SRRK statistics",
+     "url": "https://stockanalysis.com/stocks/srrk/statistics/"
+    },
+    {
+     "name": "StockAnalysis SRRK news",
+     "url": "https://stockanalysis.com/stocks/srrk/"
+    }
+   ]
+  },
+  {
+   "id": "srk-439-obesity-muscle-spari-2",
+   "drug": "SRK-439",
+   "indication": "Obesity (muscle-sparing combination with GLP-1)",
+   "modality": "biologic",
+   "target": "Myostatin",
+   "mechanism": "Myostatin",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned today; would likely be partnered, so margin set at a profit-share level",
+   "econType": "profit_share",
+   "econNote": "Wholly owned today; would likely be partnered, so margin set at a profit-share level",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "Analyst-style estimate for a muscle-preserving adjunct to incretins; highly uncertain",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 250,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 10,
+   "posRationale": "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics. No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Analyst-style estimate for a muscle-preserving adjunct to incretins; highly uncertain",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526496036/srrk-20261214.htm"
+    },
+    {
+     "name": "2026 product or financial update · investors.scholarrock.com",
+     "url": "https://investors.scholarrock.com/news-releases/news-release-details/scholar-rock-announces-fda-approval-isembyldtm-apitegromab-mstn"
+    },
+    {
+     "name": "StockAnalysis SRRK statistics",
+     "url": "https://stockanalysis.com/stocks/srrk/statistics/"
+    },
+    {
+     "name": "StockAnalysis SRRK news",
+     "url": "https://stockanalysis.com/stocks/srrk/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Q1 2027 review",
+   "certainty": "estimated",
+   "event": "ISEMBYLD commercial launch and reimbursement update",
+   "assetId": "apitegromab-spinal-muscular-atro-1",
+   "importance": "medium",
+   "type": "Commercial update",
+   "posPct": 55,
+   "winLooksLike": "Track paid starts and persistence on background SMA medicines. Distinguish new treatment from displacement of existing regimens.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526496036/srrk-20261214.htm"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 69,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $78M per quarter.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 317,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · www.sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526496036/srrk-20261214.htm"
+  },
+  {
+   "name": "2026 product or financial update · investors.scholarrock.com",
+   "url": "https://investors.scholarrock.com/news-releases/news-release-details/scholar-rock-announces-fda-approval-isembyldtm-apitegromab-mstn"
+  },
+  {
+   "name": "StockAnalysis SRRK statistics",
+   "url": "https://stockanalysis.com/stocks/srrk/statistics/"
+  },
+  {
+   "name": "StockAnalysis SRRK news",
+   "url": "https://stockanalysis.com/stocks/srrk/"
+  }
+ ],
+ "_verified": false
+}

@@ -1,0 +1,182 @@
+{
+ "ticker": "AKTS",
+ "name": "Aktis Oncology, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "A radiopharmaceutical developer with actinium-225 miniprotein conjugates against Nectin-4 and B7-H3, both in Phase 1b, and $492.9M of cash after its January 2026 IPO.",
+ "whyOnList": "It delivers an alpha emitter to Nectin-4, whereas the approved Nectin-4 medicine (enfortumab vedotin) carries a chemotherapy payload.",
+ "therapeuticAreas": [
+  "Urothelial, breast and other Nectin-4 tumours"
+ ],
+ "market": {
+  "price": 16.08,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 897.26,
+  "sharesBasicM": 55.8,
+  "sharesDilutedM": 55.8,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 492.9,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": null,
+  "runwayGuidance": "Estimated net use of $28M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Not valued: Eli Lilly discovery collaboration (terms not disclosed; $3.9M Q3 revenue).",
+ "thesis": {
+  "bull": [
+   "It delivers an alpha emitter to Nectin-4, whereas the approved Nectin-4 medicine (enfortumab vedotin) carries a chemotherapy payload."
+  ],
+  "bear": [
+   "No human efficacy data yet, and Nectin-4 is a crowded target where the alpha emitter must beat an approved antibody-drug conjugate.",
+   "Phase 1b data may show too little activity or kidney and marrow toxicity, and actinium-225 supply is tight."
+  ],
+  "keyDebate": "Look for durable responses after prior enfortumab and a credible renal and marrow safety window."
+ },
+ "assets": [
+  {
+   "id": "aky-1189-urothelial-breast-an-1",
+   "drug": "AKY-1189 ([225Ac]-Nectin-4 miniprotein)",
+   "indication": "Urothelial, breast and other Nectin-4 tumours",
+   "modality": "biologic",
+   "target": "Nectin-4 radioligand",
+   "mechanism": "Nectin-4-binding miniprotein carrying actinium-225 (alpha emitter)",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned (no outside rights named in the Q3 release)",
+   "econType": "owned",
+   "econNote": "Wholly owned (no outside rights named in the Q3 release)",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "My estimate: Nectin-4 urothelial cancer after Padcev plus breast; 10,000 US and EU patients a year x 4 doses x $30,000 = $1.2B",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 40,
+   "posRationale": "Phase 1 base 10; validated target (enfortumab vedotin) offsets no efficacy data yet",
+   "keyTrial": "",
+   "efficacy": "None yet for efficacy; AKY-2519 first-in-human imaging and dosimetry data were reported in May 2026.",
+   "safety": "",
+   "evidenceGaps": "Look for durable responses after prior enfortumab and a credible renal and marrow safety window.",
+   "nextCatalyst": "Preliminary AKY-1189 NECTINIUM-2 data",
+   "competition": "Look for durable responses after prior enfortumab and a credible renal and marrow safety window.",
+   "risks": [
+    "Look for durable responses after prior enfortumab and a credible renal and marrow safety window."
+   ],
+   "sources": [
+    {
+     "name": "Aktis Q3 2026 results release (12 Nov 2026)",
+     "url": "https://finviz.com/news/421632/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress"
+    },
+    {
+     "name": "stockanalysis.com AKTS price history (close 10 Dec 2026)",
+     "url": "https://stockanalysis.com/stocks/akts/history/"
+    },
+    {
+     "name": "stockanalysis.com AKTS statistics (shares, target)",
+     "url": "https://stockanalysis.com/stocks/akts/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "aky-2519-prostate-cancer-befo-2",
+   "drug": "AKY-2519 ([225Ac]-B7-H3)",
+   "indication": "Prostate cancer (before and after Pluvicto) and lung cancer",
+   "modality": "biologic",
+   "target": "B7-H3 radioligand",
+   "mechanism": "B7-H3 radioligand",
+   "stage": "Phase 1",
+   "stageDetail": "",
+   "rights": "Wholly owned (no outside rights named in the Q3 release)",
+   "econType": "owned",
+   "econNote": "Wholly owned (no outside rights named in the Q3 release)",
+   "netMarginPct": 60,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate: mCRPC and lung tumours with B7-H3; 12,000 patients a year x 4 doses x $30,000 = about $1.5B",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 10,
+   "posRationale": "Phase 1 base 10; imaging and dosimetry data only, no efficacy No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 1 base 10; imaging and dosimetry data only, no efficacy",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 1 base 10; imaging and dosimetry data only, no efficacy"
+   ],
+   "sources": [
+    {
+     "name": "Aktis Q3 2026 results release (12 Nov 2026)",
+     "url": "https://finviz.com/news/421632/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress"
+    },
+    {
+     "name": "stockanalysis.com AKTS price history (close 10 Dec 2026)",
+     "url": "https://stockanalysis.com/stocks/akts/history/"
+    },
+    {
+     "name": "stockanalysis.com AKTS statistics (shares, target)",
+     "url": "https://stockanalysis.com/stocks/akts/statistics/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "2027-03 estimate",
+   "certainty": "estimated",
+   "event": "Preliminary AKY-1189 NECTINIUM-2 data",
+   "assetId": "aky-1189-urothelial-breast-an-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 40,
+   "winLooksLike": "Look for durable responses after prior enfortumab and a credible renal and marrow safety window.",
+   "sourceUrl": "https://finviz.com/news/421632/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 26,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $28M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 67,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Shares 55.80M from the quote page (cover page not read). Burn estimated from the Q3 net loss of $29.9M less interest income. The quote page shows $10.8M total debt, taken as leases. Modality set to biologic for miniproteins (generic erosion uncertain).",
+ "sources": [
+  {
+   "name": "Aktis Q3 2026 results release (12 Nov 2026)",
+   "url": "https://finviz.com/news/421632/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress"
+  },
+  {
+   "name": "stockanalysis.com AKTS price history (close 10 Dec 2026)",
+   "url": "https://stockanalysis.com/stocks/akts/history/"
+  },
+  {
+   "name": "stockanalysis.com AKTS statistics (shares, target)",
+   "url": "https://stockanalysis.com/stocks/akts/statistics/"
+  }
+ ],
+ "_verified": false
+}

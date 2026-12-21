@@ -1,0 +1,193 @@
+{
+ "ticker": "ADMA",
+ "name": "ADMA Biologics Inc",
+ "exchange": "NasdaqGM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "profitable_commercial",
+ "oneLiner": "Q3 ASCENIV revenue reached $124.7M, up 31%. Overall revenue grew only 5%.",
+ "whyOnList": "Look for durable ASCENIV demand and plasma yield gains. Separate mix benefits from changes in immunoglobulin prices.",
+ "therapeuticAreas": [
+  "Primary humoral immunodeficiency"
+ ],
+ "market": {
+  "price": 12.72,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 2822.57,
+  "sharesBasicM": 221.9,
+  "sharesDilutedM": 221.9,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 124.6,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 202.8,
+  "debtNote": "",
+  "ltmRevenueUSDm": 519.2,
+  "runwayGuidance": ""
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "Consensus total revenue about $0.95B by 2032 less BIVIGAM; growth from Yield Enhancement and plasma center build-out"
+  ],
+  "bear": [
+   "Look for durable ASCENIV demand and plasma yield gains. Separate mix benefits from changes in immunoglobulin prices."
+  ],
+  "keyDebate": "Look for durable ASCENIV demand and plasma yield gains. Separate mix benefits from changes in immunoglobulin prices."
+ },
+ "assets": [
+  {
+   "id": "asceniv-primary-humoral-immu-1",
+   "drug": "ASCENIV (plus Asceniv-class RSV hyperimmune IVIG)",
+   "indication": "Primary humoral immunodeficiency",
+   "modality": "biologic",
+   "target": "Plasma immunoglobulin",
+   "mechanism": "Plasma immunoglobulin",
+   "stage": "Approved",
+   "stageDetail": "Q3 ASCENIV revenue reached $124.7M, up 31%. Overall revenue grew only 5%.",
+   "rights": "Wholly owned, plasma-derived IgG sold directly; vertically integrated plasma collection and manufacturing",
+   "econType": "owned",
+   "econNote": "Wholly owned, plasma-derived IgG sold directly; vertically integrated plasma collection and manufacturing",
+   "netMarginPct": 45,
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Consensus total revenue about $0.95B by 2032 less BIVIGAM; growth from Yield Enhancement and plasma center build-out",
+   "currentAnnualSalesUSDm": 400,
+   "launchYear": 2019,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Marketed",
+   "keyTrial": "",
+   "efficacy": "Q3 ASCENIV revenue reached $124.7M, up 31%. Overall revenue grew only 5%.",
+   "safety": "",
+   "evidenceGaps": "Look for durable ASCENIV demand and plasma yield gains. Separate mix benefits from changes in immunoglobulin prices.",
+   "nextCatalyst": "FY2026 results and 2027 guidance",
+   "competition": "Look for durable ASCENIV demand and plasma yield gains. Separate mix benefits from changes in immunoglobulin prices.",
+   "risks": [
+    "Look for durable ASCENIV demand and plasma yield gains. Separate mix benefits from changes in immunoglobulin prices."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1368514/000114036126041959/ef20084542_ex99-1.htm"
+    },
+    {
+     "name": "Q3 2026 results · admabiologics.gcs-web.com",
+     "url": "https://admabiologics.gcs-web.com/news-releases/news-release-details/adma-biologics-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "StockAnalysis ADMA overview",
+     "url": "https://stockanalysis.com/stocks/adma/"
+    },
+    {
+     "name": "StockAnalysis ADMA statistics",
+     "url": "https://stockanalysis.com/stocks/adma/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "bivigam-and-other-plasma-products-primary-humoral-immu-2",
+   "drug": "BIVIGAM and other plasma products (Nabi-HB, HyperRAB-type)",
+   "indication": "Primary humoral immunodeficiency and hyperimmune",
+   "modality": "biologic",
+   "target": "Plasma immunoglobulin",
+   "mechanism": "Plasma immunoglobulin",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 40,
+   "peakSalesUSDm": 260,
+   "peakSalesBasis": "Current run-rate with modest growth; utilization stabilizing",
+   "currentAnnualSalesUSDm": 164,
+   "launchYear": 2012,
+   "yearsToPeak": 4,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Marketed",
+   "keyTrial": "",
+   "efficacy": "Marketed",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Marketed"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1368514/000114036126041959/ef20084542_ex99-1.htm"
+    },
+    {
+     "name": "Q3 2026 results · admabiologics.gcs-web.com",
+     "url": "https://admabiologics.gcs-web.com/news-releases/news-release-details/adma-biologics-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "StockAnalysis ADMA overview",
+     "url": "https://stockanalysis.com/stocks/adma/"
+    },
+    {
+     "name": "StockAnalysis ADMA statistics",
+     "url": "https://stockanalysis.com/stocks/adma/statistics/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-02",
+   "windowEnd": "2027-03-02",
+   "dateLabel": "2027-03 estimate",
+   "certainty": "estimated",
+   "event": "FY2026 results and 2027 guidance",
+   "assetId": "asceniv-primary-humoral-immu-1",
+   "importance": "medium",
+   "type": "Commercial update",
+   "posPct": 60,
+   "winLooksLike": "Look for durable ASCENIV demand and plasma yield gains. Separate mix benefits from changes in immunoglobulin prices.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1368514/000114036126041959/ef20084542_ex99-1.htm"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 0,
+  "annualBasis": "Assume commercial margins absorb operating overhead. Additional costs would reduce equity value.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · www.sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368514/000114036126041959/ef20084542_ex99-1.htm"
+  },
+  {
+   "name": "Q3 2026 results · admabiologics.gcs-web.com",
+   "url": "https://admabiologics.gcs-web.com/news-releases/news-release-details/adma-biologics-reports-third-quarter-2026-financial-results-and"
+  },
+  {
+   "name": "StockAnalysis ADMA overview",
+   "url": "https://stockanalysis.com/stocks/adma/"
+  },
+  {
+   "name": "StockAnalysis ADMA statistics",
+   "url": "https://stockanalysis.com/stocks/adma/statistics/"
+  }
+ ],
+ "_verified": false
+}

@@ -1,0 +1,74 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Arcturus Therapeutics Holdings Inc.",
+  "drug": "ARCT-032 in cystic fibrosis",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 184.8,
+  "debt": 0,
+  "adjustment": -21,
+  "shares": 31.3,
+  "current": 0,
+  "launch": 2032,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    145,
+    797.5,
+    1740
+  ],
+  "margin": [
+    42,
+    56,
+    66
+  ],
+  "spend": 94,
+  "fixed": 105,
+  "erosion": [
+    2042,
+    2044,
+    2046
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    5,
+    19,
+    37
+  ],
+  "fallback": 138,
+  "other": [
+    0,
+    35,
+    110
+  ],
+  "unit": 145000,
+  "basis": "Cystic fibrosis maintenance years",
+  "bridge": "Starting liquidity $184.8M (2026-09), less $0M in debt and claims. Exclude operating leases from financial debt. Facility costs sit in fixed spending. I include no prospective partner payment in liquidity. I assume $21M of cash use through year-end 2026. 31.3M shares on the tracker’s share basis.",
+  "evidence": "ARCT-032 remains in clinical development. The end of the CSL collaboration changes the vaccine economics. I do not assume historical collaboration income recurs.",
+  "thesis": "Inhaled replacement therapy could fill a gap for people who cannot benefit from existing modulators. Consistent lung function benefit is the main hurdle.",
+  "watch": "Check the full cohort lung function trajectory, treatment discontinuations and tolerability. Require sustained benefit before underwriting a broad pivotal trial.",
+  "economics": "The $797.5M base peak represents about 5,500 annual units at an assumed $145,000 net each. I assume 5,500 treated patient-years in the base case with specialist distribution. The upside needs patients already eligible for modulators. Separate optional value of $35M in base covers the OTC deficiency program and vaccine rights.",
+  "method": "I use 19% odds of a commercial launch. Failure consumes $138M in present value, including work through a decision and wind-down. I model 5 years to peak, with 44% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $94M in 2027 toward $105M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1768224/000119312526449901/arct-20260930.htm"
+    ],
+    [
+      "Q3 2026 results · arcturustherapeuticsinc.gcs-web.com",
+      "https://arcturustherapeuticsinc.gcs-web.com/news-releases/news-release-details/arcturus-therapeutics-announces-third-quarter-2026-financial"
+    ],
+    [
+      "StockAnalysis ARCT news",
+      "https://stockanalysis.com/stocks/arct/"
+    ],
+    [
+      "StockAnalysis ARCT statistics",
+      "https://stockanalysis.com/stocks/arct/statistics/"
+    ]
+  ]
+}

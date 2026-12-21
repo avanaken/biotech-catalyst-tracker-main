@@ -1,0 +1,861 @@
+{
+ "ticker": "UPB",
+ "name": "Upstream Bio, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Waltham, Massachusetts",
+ "website": "https://www.upstreambio.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review, buyback or return of cash found. The EDGAR file to 18 Dec 2026 holds no Schedule 13D, only 13G filings, and no 8-K after the Q3 results of 10 Nov 2026; the only related text is a general risk factor on a possible strategic transaction (Q3 10-Q). FMR LLC's 14.6% dates from its filing of August 2025 (cited in the April 2026 proxy); amendments followed on 6 Nov and 7 Dec 2026, the second reporting 1.4% at 30 Nov 2026. Maruho holds a right of first negotiation on the verekitug assets in a liquidation until 11 Oct 2027. The chief executive said on 2 Dec 2026 that equity, debt, royalty deals and partners are all being weighed to fund the Phase 3 trials (secondary).",
+ "profile": "clinical_stage",
+ "oneLiner": "Upstream develops verekitug, an antibody that blocks the TSLP receptor, for severe asthma and nasal polyps: both Phase 2 trials were positive, but the asthma trial disappointed on twice-yearly dosing, and Phase 3 trials of about 1,500 patients start in Q1 2027 with cash guided only through 2027.",
+ "whyOnList": "Added on request on 18 Dec 2026. At $1.55 (16 Dec 2026 close) the market value is $85.0M against $207.4M of cash at 30 Sep 2026 (about $168M today on an estimate of the cash used since) and no debt, so the market pays about -$122M for the drug and the costs to come. The model values the three verekitug lines at -$265M, because each line's remaining development costs more, at its odds, than its risk-weighted sales are worth: -$1.04 a share against $1.55 (-167%), and -$6.04 after overhead. The discount to cash reflects money already committed: two Phase 3 trials, a COPD programme, overhead and a launch need about $835M more than the company had at 30 Sep 2026 before 2033, about ten times its market value.",
+ "therapeuticAreas": [
+  "Respiratory",
+  "Immunology"
+ ],
+ "market": {
+  "price": 1.55,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 85.0,
+  "sharesBasicM": 54.81,
+  "sharesDilutedM": 55.69,
+  "sharesNote": "Basic: 54,811,391 shares at 6 Nov 2026 (Q3 10-Q cover), the same as at 30 Sep 2026; no later count found; the at-the-market programme sold nothing in Q3 (10-Q), the count was unchanged at 6 Nov 2026, and no offering appears on EDGAR to 18 Dec 2026. $1.55 x 54.81M = $85.0M; at the 17 Dec 2026 close of $2.21 it is $121.1M. No preferred stock (all converted at the October 2024 listing), no warrants, pre-funded warrants or convertible notes. Diluted adds 351,691 restricted stock units and 531,250 performance units (counted although no expense has yet been recognised for them, as the rules count them when in doubt) = 55,694,332, about 55.69M. Options: 9,328,543 at a weighted average exercise price of $9.21 (5,003,192 exercisable at $6.85); the 10-Q gives no table by exercise price, and options exercised in 2026 averaged $3.79, so few if any are in the money at $1.55; I add none (not found, and the error is small: the aggregate intrinsic value was $3.2M at the 30 Sep 2026 price). At the mean analyst target of $21.83 all options average below the target: 9.33M options less $85.9M of proceeds bought back at $21.83 (3.94M shares) add 5.39M, giving about 61.08M. The 2024 plan adds 5% of the outstanding shares each 1 January (2.71M on 1 Jan 2026) for future grants; not counted. Market value at $1.55 uses the basic count.",
+  "cashUSDm": 207.4,
+  "cashDate": "2026-09-30",
+  "cashNote": "Reported at 30 Sep 2026 (Q3 10-Q): cash and cash equivalents $47.4M plus short-term investments $159.9M = $207.4M; no debt. Nothing raised since. Cash used since (about $39M to 18 Dec 2026, an estimate from the nine-month average) is not taken off, as in the tracker's other records; it sits in the raise.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings at 30 Sep 2026; total liabilities $12.0M (payables $2.4M, accruals $8.8M, operating lease $0.8M), none of them debt by the tracker's definition. A $200k line of credit tagged in XBRL appears to be a letter of credit for the lease backed by restricted cash (my inference). No contingent consideration, royalty financing or milestone due: nothing more is owed to Astellas; the Regeneron and Lonza royalties are taken off the margin.",
+  "quarterlyOpexUSDm": 43.8,
+  "runwayGuidance": "10-K (26 Mar 2026) and every 2026 release through Q3 (10 Nov 2026): cash, equivalents and short-term investments are sufficient to fund operating expenses and capital spending through 2027. The 10-Q adds that more financing will be needed. No spending, burn or Phase 3 cost guidance; the chief executive said on 2 Dec 2026 that the cash is enough to start the Phase 3 trials but not to finish them and put their cost at about $300M for about 1,500 patients (secondary). Operating cash use was $137.7M in the first nine months of 2026 ($54.2M in Q3, including $27.3M of prepayments to trial contractors).",
+  "ltmRevenueUSDm": 2.9,
+  "consensusPriceTargetUSD": 21.83,
+  "analystRatingSummary": "8 analysts (stockanalysis.com, targets to 11 Nov 2026; secondary): consensus Buy; mean target $21.83, median $21, range $9 to $40. Latest changes: H.C. Wainwright Buy, $36 to $18 (11 Nov 2026); William Blair Buy maintained (10 Nov); J.P. Morgan Hold, $8 to $9 (14 Aug); Truist Buy, $43 to $25 (11 Aug); Piper Sandler Buy $75 (25 Jun, probably stale). A MarketBeat snippet (unverified) gave Hold and $26.67. Before VALIANT the mean target was about $49 (Benzinga, 13 Feb 2026)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax: federal losses of $66.9M (no expiry, usable against 80% of taxable income), state losses of $92.9M and research credits of $5.7M federal and $1.2M state at 31 Dec 2025, under a full valuation allowance, with no Section 382 study done (10-K); the tracker taxes all profit at 21% and does not value losses, so they are unvalued upside, small against the costs ahead. Maruho's cost reimbursement for Japan ($2.2M in nine months) only offsets costs. No royalty interests, listed stakes, priority review voucher or partner payments. The $34.8M of prepaid trial costs at 30 Sep 2026 is cash already spent and is not added back. Restricted cash of $0.2M is left out.",
+ "thesis": {
+  "bull": [
+   "VALIANT, a 478-patient randomized trial, met its primary endpoint in all three arms; at 100 mg every 12 weeks attacks fell 56%, the same as Tezspire's NAVIGATOR result with a monthly injection, and 87% in patients with eosinophils of 300 or more.",
+   "In nasal polyps the polyp score improved 1.77 points more than on placebo at week 24, beside dupilumab's 1.80 to 2.06 and tezepelumab's 2.07, with 76% fewer patients needing surgery or steroids and no serious adverse events; the paper came out in the Lancet Respiratory Medicine on 16 Dec 2026.",
+   "The pathway is validated: Tezspire, which blocks the same signal, sold $538M in the US in Q3 2026 alone, growing 43%.",
+   "Phase 3 trials at a higher, quarterly home-injected dose are ready to start in Q1 2027 after End-of-Phase 2 meetings, with one filing planned for both uses and a launch as early as 2030.",
+   "At $1.55 the market value ($85.0M) is about four-tenths of the cash reported at 30 Sep 2026 ($207.4M); with every approval certain the model gives $4.56 a share ($1.36 after costs)."
+  ],
+  "bear": [
+   "The twice-yearly arm cut attacks by only 39%, below depemokimab's 48% to 58%, so the drug's planned edge (dosing twice a year) was dropped; the Phase 3 dose, 400 mg every 12 weeks, was never tested in VALIANT.",
+   "No benefit in asthma patients with eosinophils below 300 at 100 mg every 12 weeks (rate ratio 1.35), no significant reduction below 150 (investigator interview, secondary), and of four regions only the rest of the world separated from placebo (North America 0.70, 0.30 to 1.62), yet the Phase 3 enrols all comers; lung function and symptom scores were not significantly better at week 60.",
+   "51% to 61% of patients made antibodies against the drug.",
+   "A launch about 2031 would come after Tezspire, Exdensur and probably at least one twice-yearly TSLP antibody (GB-0895, SKB378).",
+   "Cash of $207.4M at 30 Sep 2026 (about $168M today, an estimate) lasts through 2027; two Phase 3 trials, a COPD programme, overhead and a launch need about $835M more before 2033 (about $116M of it for COPD), about ten times the market value, so most of the drug's value would go to new money or a partner.",
+   "The model values each line below its remaining development cost at its odds: -$1.04 a share, and -$6.04 after overhead."
+  ],
+  "keyDebate": "Does verekitug at 400 mg every 12 weeks hold VALIANT's 56% in an all-comer Phase 3, and can Upstream fund about $835M of trials, overhead and launch without handing most of the value to new shareholders or a partner? The model, on $450M of peak sales in asthma and $120M in polyps, says carrying on is worth less than the cash; the price is above it only because a positive asthma Phase 3 would be worth $1.41 a share on the model, and because a holder can lose no more than the share."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Dec 2026 to Sep 2027 (my estimate; the chief executive said financing would come soon)",
+   "certainty": "estimated",
+   "event": "Financing: equity, debt, a royalty deal or a partner (the chief executive said on 2 Dec 2026 that all are being weighed; cash is guided only through 2027)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "A partner outside the US, or a royalty or debt deal, that funds both Phase 3 trials through their readouts without selling shares near today's price; an equity raise of several hundred million dollars at about $1.55 to $2 would mean hundreds of millions of new shares.",
+   "sourceUrl": "https://www.investing.com/news/transcripts/upstream-bio-at-piper-sandler-conference-verekitug-advances-93CH-5062185"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "First patients dosed in the Phase 3 trial in chronic rhinosinusitis with nasal polyps (about 500 patients, co-primary endpoints at 48 weeks)",
+   "assetId": "verekitug-crswnp",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Registered and dosing on time with nasal polyp score and nasal congestion score as co-primary endpoints.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526377485/upb-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "First patients dosed in the Phase 3 trial in severe asthma (about 1,000 patients, 400 mg every 12 weeks, attacks over 48 weeks)",
+   "assetId": "verekitug-severe-asthma",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Both trials registered and dosing by the end of March 2027, with the asthma design (enrichment, no biomarker cut-off, 48-week endpoint) and the FDA's agreement described in the registry entry or a release.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526377485/upb-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-26",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late March 2027 (estimated from the 26 Mar 2026 filing)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results with the 10-K: year-end cash, runway, and whether a Phase 3 cost is given",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Year-end cash near $165M to $170M, runway still through 2027 or longer, and a stated cost and funding plan for the Phase 3 programme.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526126188/upb-20251231.htm"
+  },
+  {
+   "date": "2027-05-13",
+   "windowEnd": "2027-05-20",
+   "dateLabel": "Mid-May 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "First-quarter 2027 results: Phase 3 enrolment and cash",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Both Phase 3 trials enrolling, VENTURE and VALOUR on schedule for the second half of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526220578/upb-ex99_1.htm"
+  },
+  {
+   "date": "2027-10-11",
+   "windowEnd": "2027-10-11",
+   "dateLabel": "11 Oct 2027 (contract date)",
+   "certainty": "fixed",
+   "event": "Maruho's right of first negotiation on the verekitug assets in a liquidation of Upstream ends",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Passes without event; it matters only if the company winds down before then.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526126188/upb-20251231.htm"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided)",
+   "certainty": "guided",
+   "event": "VALOUR extension data in severe asthma (396 patients, lower-dose patients moved to higher exposure)",
+   "assetId": "verekitug-severe-asthma",
+   "type": "Clinical update",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Exacerbation rates kept low over a second year, a better effect after moving to higher exposure, anti-drug antibodies with no visible effect on drug levels, and no new safety signal.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526454405/upb-ex99_1.htm"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided; registry primary completion Aug 2027)",
+   "certainty": "guided",
+   "event": "VENTURE Phase 2b topline in COPD (481 patients; primary analysis in eosinophils of 150 or more); no COPD Phase 3 has been announced",
+   "assetId": "verekitug-copd",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "At least a mid-30s percentage cut in moderate or severe exacerbations in the eosinophil 150 or more group (the bar the chief executive is reported to have set; secondary), with supportive lung function, and a partner for a Phase 3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526454405/upb-ex99_1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "End of 2027 (guided runway)",
+   "certainty": "guided",
+   "event": "End of the guided cash runway ('through 2027'); unless new money has been raised the company cannot keep both Phase 3 trials running",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Funding in place well before this date, so the runway reaches the Phase 3 readouts.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526454405/upb-ex99_1.htm"
+  },
+  {
+   "date": "2028-03-25",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late March 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2027 results: Phase 3 enrolment, cash and the COPD decision",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Asthma Phase 3 more than half enrolled, cash to the readouts, and a funded COPD plan or a clear decision to stop it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526126188/upb-20251231.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "verekitug-severe-asthma",
+   "drug": "verekitug",
+   "brand": "none yet",
+   "codes": "UPB-101 (formerly Astellas ASP7266)",
+   "indication": "Severe asthma in adults with exacerbations despite inhaled controller therapy, without a biomarker restriction (the Phase 3 population)",
+   "modality": "antibody",
+   "target": "TSLP receptor",
+   "mechanism": "Fully human IgG monoclonal antibody that binds the receptor for thymic stromal lymphopoietin (TSLP) and blocks it, rather than the TSLP signal itself, as Tezspire does. TSLP is an alarm signal released by the lining of the airways that starts the allergic (type 2) and some non-allergic inflammation in asthma and nasal polyps. Injected under the skin: the formulation is 200 mg/mL, so 400 mg is a 2 mL injection; half-life about 20 days, with doses of 100 mg or more fully occupying the receptor for 24 weeks in Phase 1b. The company calls it the only antibody in clinical development against the receptor.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 complete: VALIANT (NCT06196879, 478 randomized in 15 countries, up to 60 weeks; primary completion 16 Dec 2025) read out on 11 Feb 2026 and was presented in full at ERS on 8 Sep 2026. The VALOUR extension (NCT06966479, 396 enrolled, more than 90% of eligible VALIANT patients, lower-dose patients re-randomized to higher exposure) reports in the second half of 2027. After End-of-Phase 2 meetings the company plans one placebo-controlled Phase 3 of about 1,000 patients at 400 mg every 12 weeks, primary endpoint the annualized exacerbation rate over 48 weeks, first dosing in Q1 2027 (release, 1 Sep 2026; size from the chief executive, 2 Dec 2026, secondary). The trial is not yet on ClinicalTrials.gov (searched 18 Dec 2026), so the line is modelled at its stage today, Phase 2. A US launch is guided for as early as 2030; I model mid-2031.",
+   "designations": "None found and none expected for this disease: no fast track, breakthrough or orphan designation in the 10-K, the 10-Qs or the 2026 releases. No EMA interaction found.",
+   "rights": "Upstream holds all rights outside Japan; it bought the drug (ASP7266) outright from Astellas in October 2021 for $81.1M and owes Astellas nothing more (10-K). Owed on sales: Regeneron a mid-single-digit royalty on worldwide net sales (an obligation Upstream took over from Astellas), until the later of a set number of years after launch and the last valid patent claim in each country; Lonza less than 1% to a low-single-digit royalty for 10 years from first sale in each country, plus an annual fee of about $0.5M. Japan is licensed to Maruho on an exclusive, perpetual, royalty-free basis (Maruho pays only Upstream's Japanese trial costs), so Japan brings Upstream nothing. Maruho has a right of first negotiation on the verekitug assets in a liquidation until 11 Oct 2027. WuXi Biologics makes the drug on purchase orders, with no long-term supply agreement.",
+   "econType": "owned",
+   "netMarginPct": 41,
+   "econNote": "Owned and sold by Upstream everywhere except Japan; no partner today. Margin at maturity: US sales (about 89% of the total in my peak build) at 50%, the large-salesforce benchmark the tracker uses for severe-asthma antibodies (allergists and pulmonologists, a crowded class; between specialty 60 to 70 and primary care 40 to 55), plus sales outside the US (about 11%) at about 30% through a partner or distributor at lower prices (no plan stated) = 0.89 x 50 + 0.11 x 30 = 47.8. Less the royalties owed on net sales: Regeneron mid-single-digit (I assume 5%) and Lonza less than 1% to low single digit (I assume 1%) = 6 points, giving 41.8; I use 41, the lower whole number. Generate Biomedicines' GB-0895 and Celldex's CDX-622, the tracker's other severe-asthma antibodies, use 42 with smaller royalties. The engine ramps the margin from 40% to 80% of this figure over the first three launch years, which carries the launch selling cost. Royalties at half my rates give 44 and at twice give 35 (value per share in researchNotes).",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "My estimate, worldwide less Japan, in the peak year (about 2037) if approved; no published estimate for verekitug was found. US market: the company puts US asthma market sales at about $6.0B in 2023 (read here as sales of biologics, by inference) and growth at about 5.9% a year to 2032 (10-K, third-party figures it does not source), so about $10.0B by 2032 (6.0 x 1.059^9); I hold it flat after 2032 for the Xolair biosimilar, later biosimilars of the IL-5 antibodies, Medicare negotiation and most-favoured-nation pricing. Patients: the company counts about 440,000 people on asthma biologics in the major markets, from 5% to 10% of more than 25 million US asthma patients with severe disease, about 90% of whom are eligible for a biologic and fewer than 25% of whom receive one (company claims); with the US about 80% of sales value at about twice the price elsewhere, that is about 290,000 US patients today (my arithmetic: two-thirds of 440,000), about 370,000 by the mid-2030s at 3% a year. Share: 4% of US class sales by value at peak, about $400M, or about 13,300 patient-years at about $30,000 net. That price is about half Tezspire's list of about $59,600 to $63,800 a year (13 doses at $4,587 to $4,909, a GoodRx figure seen only in a search snippet, unverified), allowing for rebates, missed doses and a later entrant's terms; the class average works out at about $27,000 ($10.0B over 370,000). Why 4%: the Phase 3 dose is every 12 weeks, not the twice-yearly schedule that was meant to set the drug apart; the drug showed no benefit in patients with eosinophils below 300 at 100 mg every 12 weeks, the group where Tezspire's all-comer label differs from the IL-5 drugs; and it would launch about mid-2031 into Tezspire (every 4 weeks, $538M of US sales in Q3 2026), Dupixent, Nucala, Fasenra and Xolair, behind Exdensur (every 26 weeks, approved 16 Dec 2025) and alongside or after GB-0895 (every 6 months, Phase 3) and SKB378/WIN378 (twice yearly, Phase 3), with felcorekibart in Phase 2 in asthma. In its favour: 87% fewer attacks in patients with eosinophils of 300 or more, a quarterly 2 mL home injection, and a label shared with nasal polyps. The evidence cannot separate 4% from 5%, and the lower is taken. Outside the US (Europe, Canada and others; not Japan): no partner or plan, so a small labelled share, about $50M. Total $450M. Range: about $250M to $1.0B (value per share in researchNotes). Against comparables: Tezspire sold $1,478M in the US in 2025 (Amgen) and the 10-K cites a third-party projection of more than $3.0B for it in severe asthma in 2032; this tracker's Generate record gives GB-0895 $1.2B (9% of a $13B to $14B global market), which I do not match because GB-0895 would be dosed twice a year; the price implies combined verekitug peak sales of about $1.46B (see researchNotes).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "12 years of US reference-product exclusivity from a first approval assumed for about mid-2031, which ends about mid-2043 (2043.5 in the model); the 12-year bar on biosimilar approval is set by US law. Uses added by supplement get no new period, so all three lines share the date. Patents (10-K, as of 20 Mar 2026): composition of matter and asthma use expire in 2034 before any extension, and an extension of up to five years (capped at 14 years from approval) would reach about 2039; formulation families run to 2037 and 2042, and method-of-use applications would run to 2046 if granted. Exclusivity, not the composition patent, sets the date; the formulation patents could add protection that the model does not count. Medicare could select a biologic for negotiation about 11 years after licensure (about 2042) with the negotiated price applying about 13 years after (about 2044.5), after the modelled loss of exclusivity, so it does not bite first. Outside the US, European data protection runs 8 + 2 (up to 11) years; those sales are a small share. With exclusivity two years shorter the value is $0.37 a share lower. Timeline (my estimate): first dosing Q1 2027 (guided); about two years of enrolment (the chief executive, secondary) to about early 2029; the 48-week primary endpoint about early 2030 and topline about the second quarter of 2030; a BLA for both uses about the third quarter of 2030; a standard 12-month review to about mid-2031. The company's 'as early as 2030' needs data in 2029, which the chief executive implied; on the model it would change little (-$1.06 a share against -$1.04, with exclusivity a year earlier too). The FDA has not agreed any date in public.",
+   "remainingDevCostUSDm": 480,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 is about 25% (scripts/rnpv-daily-prompt.md); the tracker's immunology lines start lower, at 15 (Oruka, Spyre), from which the same steps give about 30. The rule for a positive controlled Phase 2 lifts a line about halfway to the Phase 3 rate of 60: about 42. Up, 6 points: the TSLP pathway is validated in severe asthma by Tezspire's approval for all comers (NAVIGATOR: 56% fewer attacks every 4 weeks); VALIANT was randomized, placebo-controlled and large (478) and met its primary endpoint in all three arms (rate ratios 0.44, 0.61 and 0.51; p=0.0003 for 100 mg every 12 weeks), with exhaled nitric oxide down in every arm; End-of-Phase 2 meetings with the FDA are reported as productive; more than 500 people treated with no deaths. Down, 13 points: the Phase 3 regimen, 400 mg every 12 weeks, was not an arm of VALIANT (its arms were 100 mg every 12 weeks, 400 mg every 24 weeks and 100 mg every 24 weeks), and the dose response was not orderly (100 mg every 24 weeks did better on attacks than 400 mg every 24 weeks) (-3); at 100 mg every 12 weeks patients with eosinophils below 300 had no benefit (rate ratio 1.35, 0.76 to 2.42) and the investigator reported none below 150, yet the Phase 3 enrols without a biomarker cut-off (-4); one asthma Phase 3, not two, with VALIANT as the second trial (-2); of the four regions on the company's slide only the rest of the world separated from placebo (rate ratio 0.14, placebo rate 3.16, 37 and 29 patients), while North America (0.70, 0.30 to 1.62, placebo rate 0.73), Western Europe (0.54, 0.20 to 1.47) and Central and Eastern Europe (0.59, 0.28 to 1.25) did not and the chief executive's reported placebo rate of about 0.7 a year conflicts with the slide's 1.52 (-2); 51% to 61% of patients made anti-drug antibodies, which the company says had no meaningful effect (-1); lung function and the ACQ-6 score were not significantly better at week 60 (-1). Result 35. Peers: Generate's GB-0895 (Phase 3 running, no efficacy data) is at 50; Oruka's ORKA-001 (two controlled Phase 2 trials, Phase 3 not yet agreed) at 52 (55 for its next event); Spyre's colitis line at 35. Verekitug sits below Oruka because its Phase 3 dose and population were not tested as such. Next decisive event: the Phase 3 asthma trial meeting its primary endpoint (about 2030), which I put at 40%, so approval after a positive readout is about 87.5%. Funding is not in these odds; it is in the raise.",
+   "keyTrial": "VALIANT (NCT06196879): Phase 2, randomized 1:1:1:1, double-blind, placebo-controlled, dose-ranging, 15 countries; 478 adults with severe asthma on controller therapy; verekitug 100 mg every 12 weeks (121), 400 mg every 24 weeks (118), 100 mg every 24 weeks (120) or placebo (119) for 24 to 60 weeks (median about 37); primary endpoint the annualized exacerbation rate (AAER); 433 (91%) completed treatment. Planned Phase 3: about 1,000 patients, 400 mg every 12 weeks against placebo, AAER over 48 weeks, no biomarker restriction, enrichment by exacerbation history, controller therapy and geography (chief executive, secondary).",
+   "efficacy": "VALIANT, AAER over 60 weeks against placebo (placebo 1.52 a year): 100 mg every 12 weeks 0.66, rate ratio 0.44 (0.28 to 0.69), p=0.0003, 56% fewer; 400 mg every 24 weeks 0.92, rate ratio 0.61 (0.40 to 0.93), p=0.0227, 39% fewer; 100 mg every 24 weeks 0.78, rate ratio 0.51 (0.33 to 0.79), p=0.0028, which the company says did not give consistent gains on other endpoints. At 100 mg every 12 weeks: eosinophils 300 or more, rate ratio 0.13 (0.06 to 0.26), 87% fewer; below 300, 1.35 (0.76 to 2.42); exhaled nitric oxide 25 ppb or more, 0.21; below 25, 1.03; by region (four on the slide), North America 0.70 (0.30 to 1.62), Western Europe 0.54 (0.20 to 1.47), Central and Eastern Europe 0.59 (0.28 to 1.25) and rest of the world 0.14 (0.05 to 0.37; placebo rate 3.16; 37 and 29 patients), the only region to separate from placebo. Lung function (FEV1) against placebo: week 24 +112 mL (p=0.035) and +133 mL (p=0.012) on the 12-week and 400 mg arms; week 60 +122 mL (p=0.26), +139 mL (p=0.20) and +18 mL, with only 18 patients per arm measured at week 60. ACQ-6: significant at week 24 on two arms, not at week 60. Exhaled nitric oxide fell 17 to 26 ppb at week 60 (p from 0.0036 to below 0.0001). For comparison (not head to head): Tezspire's NAVIGATOR rate ratio 0.44 every 4 weeks, 0.59 with eosinophils below 300; depemokimab's SWIFT-1 and SWIFT-2 0.42 and 0.52 in eosinophilic patients every 26 weeks.",
+   "safety": "VALIANT (100 mg every 12 weeks / 400 mg every 24 weeks / 100 mg every 24 weeks / placebo): any adverse event 62.0% / 58.5% / 62.2% / 65.5%; grade 3 to 5 6.6% / 11.0% / 8.4% / 8.4%; serious 4.1% / 6.8% / 5.0% / 8.4%; leading to stopping or interruption 3.3% / 0.8% / 3.4% / 1.7%; no deaths; nasopharyngitis most common. Anti-drug antibodies, induced or boosted by treatment, in 60.3% / 50.8% / 60.5%; the company says they had no meaningful effect on safety or efficacy, but titres and drug levels by arm are not published. An interview with the lead investigator reported no grade 3 or higher events, which conflicts with the slide; I rely on the slide. More than 500 people have been treated.",
+   "evidenceGaps": "No data at 400 mg every 12 weeks, the Phase 3 regimen. No published anti-drug antibody titres or their effect on drug levels. The Phase 3 is not registered and has no name; the FDA's agreement to a single asthma trial and to an all-comer population is not stated in public. The placebo rate is reported two ways (1.52 on the slide, about 0.7 by the chief executive, secondary). Week-60 lung function rests on 18 patients per arm. The cost of the Phase 3 programme has not been given by the company (the chief executive spoke of about $200,000 a patient, about $300M for about 1,500, secondary). No peak-sales estimate by an analyst was found.",
+   "nextCatalyst": "Phase 3 first dosing in Q1 2027 (guided); VALOUR extension data in the second half of 2027 (guided); Phase 3 topline about 2030 on my timeline (the chief executive implied 2029).",
+   "competition": "Tezspire (tezepelumab, Amgen and AstraZeneca; TSLP; every 4 weeks; all comers) sold $1,478M in the US in 2025 (+52%) and $538M in Q3 2026 (+43%) (Amgen). Exdensur (depemokimab, GSK; IL-5; every 26 weeks; eosinophilic asthma) was approved by the FDA on 16 Dec 2025 and sold £56M in the first nine months of 2026. Dupixent (IL-4 receptor), Nucala (IL-5; £582M in Q3 2026), Fasenra and Xolair are established. Long-acting TSLP antibodies in development: GB-0895 (Generate; every 6 months; Phase 3 SOLAIRIA-1 and -2, about 1,600 patients), SKB378/WIN378 (Kelun-Biotech and Windward Bio; twice yearly; Phase 3 started September 2026), felcorekibart (GSK, from Aiolos; Phase 2 in asthma, Phase 3 in COPD), and others named in a September 2026 review whose stages were not established. An analyst framed the TSLP field as going to the first drug dosed every six months (Benzinga, 13 Feb 2026); verekitug's Phase 3 is dosed every three months.",
+   "categoryName": "Severe asthma",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Tezspire (tezepelumab), Exdensur (depemokimab), Dupixent (dupilumab), Nucala (mepolizumab), Fasenra (benralizumab), Xolair (omalizumab), GB-0895 (Generate Biomedicines, Phase 3), SKB378/WIN378 (Kelun-Biotech and Windward Bio, Phase 3), felcorekibart (GSK, Phase 2 in asthma).",
+   "risks": [
+    "The Phase 3 at 400 mg every 12 weeks in an all-comer population shows a smaller effect than VALIANT's 56%, because patients with low eosinophils had no benefit",
+    "Twice-yearly TSLP antibodies (GB-0895, SKB378) and Exdensur make a quarterly drug a later, less convenient choice",
+    "The company cannot fund the Phase 3 programme on acceptable terms, and the trials slow or a partner takes most of the value",
+    "Anti-drug antibodies in about half of patients prove to reduce drug levels or effect over longer treatment",
+    "Manufacturing at WuXi Biologics is disrupted by the BIOSECURE Act, which the 10-K names as a risk"
+   ],
+   "sources": [
+    {
+     "name": "VALIANT top-line slides (8-K exhibit 99.1; efficacy, subgroups, safety, anti-drug antibodies)",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526045649/d103888dex991.htm"
+    },
+    {
+     "name": "Upstream Bio 8-K: VALIANT top-line results",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526045500/d44802d8k.htm"
+    },
+    {
+     "name": "VALIANT top-line press release (Finviz copy; secondary source)",
+     "date": "2026.02.11",
+     "url": "https://finviz.com/news/306865/upstream-bio-reports-positive-top-line-results-from-the-phase-2-valiant-trial-of-verekitug-for-the-treatment-of-severe-asthma"
+    },
+    {
+     "name": "Upstream Bio release: VALIANT at the ERS Congress (Finviz copy; secondary source)",
+     "date": "2026.09.08",
+     "url": "https://finviz.com/news/389302/upstream-bio-presents-results-from-the-phase-2-valiant-trial-of-verekitug-for-the-treatment-of-severe-asthma-in-oral-presentation-at-ers-congress-2026"
+    },
+    {
+     "name": "HCPLive: interview with the VALIANT lead investigator at ERS 2026 (secondary source)",
+     "date": "2026.09.11",
+     "url": "https://www.hcplive.com/view/verekitug-reduces-asthma-exacerbations-up-to-87-with-michael-wechsler-md"
+    },
+    {
+     "name": "Upstream Bio release: pivotal Phase 3 plans in severe asthma and CRSwNP (8-K exhibit 99.1)",
+     "date": "2026.09.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526377485/upb-ex99_1.htm"
+    },
+    {
+     "name": "Chief executive at the Piper Sandler conference (Investing.com transcript summary; secondary source)",
+     "date": "2026.12.02",
+     "url": "https://www.investing.com/news/transcripts/upstream-bio-at-piper-sandler-conference-verekitug-advances-93CH-5062185"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06196879 (VALIANT)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06196879"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06966479 (VALOUR extension)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06966479"
+    },
+    {
+     "name": "Verekitug Phase 1b multiple-dose trial, Clinical Pharmacology & Therapeutics (PubMed 41439616)",
+     "date": "2025.12.24",
+     "url": "https://doi.org/10.1002/cpt.70156"
+    },
+    {
+     "name": "Upstream Bio 10-K for 2025",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526126188/upb-20251231.htm"
+    },
+    {
+     "name": "Upstream Bio 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526454422/upb-20260930.htm"
+    },
+    {
+     "name": "NAVIGATOR trial of tezepelumab, N Engl J Med",
+     "date": "2021.05.13",
+     "url": "https://doi.org/10.1056/NEJMoa2034975"
+    },
+    {
+     "name": "SWIFT-1 and SWIFT-2 trials of depemokimab, N Engl J Med",
+     "date": "2024.09.09",
+     "url": "https://doi.org/10.1056/NEJMoa2406673"
+    },
+    {
+     "name": "Amgen fourth-quarter and full-year 2025 results (Tezspire US sales)",
+     "date": "2026.02.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    {
+     "name": "Amgen third-quarter 2026 results (Tezspire US sales)",
+     "date": "2026.11.03",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "GSK third-quarter 2026 results (Nucala and Exdensur sales; Proactive RNS copy)",
+     "date": "2026.10.28",
+     "url": "https://www.proactiveinvestors.com/rns/details/1955551"
+    },
+    {
+     "name": "BioSpectrum Asia: SKB378/WIN378 enters Phase 3 (secondary source)",
+     "date": "2026.09.09",
+     "url": "https://www.biospectrumasia.com/news/48/28342/kelun-biotech-partner-advances-ultra-long-acting-asthma-antibody-into-phase-iii.html"
+    },
+    {
+     "name": "Generate Biomedicines Q1 2026 results (Barchart copy, read as a search summary; secondary source)",
+     "date": "2026.05.13",
+     "url": "https://www.barchart.com/story/news/1766166/generate-biomedicines-inc-reports-first-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+     "name": "Benzinga: analyst comment after the VALIANT sell-off (Finviz copy; secondary source)",
+     "date": "2026.02.13",
+     "url": "https://finviz.com/news/310667/upstream-bios-selloff-may-be-overdone-but-analyst-highlights-asthma-drugs-competitive-edge-concerns"
+    },
+    {
+     "name": "Clinical Trials Arena on the share fall after VALIANT (Yahoo copy; secondary source)",
+     "date": "2026.02.12",
+     "url": "https://finance.yahoo.com/news/upstream-bio-stock-drops-47-125505864.html"
+    }
+   ]
+  },
+  {
+   "id": "verekitug-crswnp",
+   "drug": "verekitug",
+   "brand": "none yet",
+   "codes": "UPB-101 (formerly Astellas ASP7266)",
+   "indication": "Chronic rhinosinusitis with nasal polyps (CRSwNP) in adults inadequately controlled on nasal steroids",
+   "modality": "antibody",
+   "target": "TSLP receptor",
+   "mechanism": "The same antibody: blocking the TSLP receptor damps the type 2 inflammation that drives nasal polyps (in VIBRANT, IL-4, IL-5 and IL-13 fell in blood and nasal secretions).",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 complete: VIBRANT (NCT06164704, 81 randomized at 44 sites in the Czech Republic, Germany, Poland, Spain and the US; 100 mg every 12 weeks for 24 weeks on top of nasal steroids) read out on 2 Sep 2025 and was published in the Lancet Respiratory Medicine on 16 Dec 2026. The company plans one placebo-controlled Phase 3 of about 500 patients at 400 mg every 12 weeks, co-primary endpoints the nasal polyp score and the nasal congestion score at 48 weeks, first dosing in Q1 2027, and one BLA for both uses (release, 1 Sep 2026; size from the chief executive, secondary). Not yet registered, so the line is modelled at Phase 2.",
+   "designations": "None found.",
+   "rights": "As for severe asthma: all rights outside Japan; the Regeneron and Lonza royalties apply to all sales; Japan belongs to Maruho royalty-free.",
+   "econType": "owned",
+   "netMarginPct": 41,
+   "econNote": "The same 41% as the severe asthma line, where the arithmetic is given (US 87% at 50 and the rest at 30, less 6 points of royalties). The same allergists and ear, nose and throat specialists would be reached by the asthma field force; the extra sales could carry a higher margin, which I do not count.",
+   "peakSalesUSDm": 120,
+   "peakSalesBasis": "My estimate, worldwide less Japan, peak about 2037 if approved. The company puts major-market CRSwNP sales above $4.0B by 2030 (not stated to be biologics only) and counts about 300,000 US adults eligible for a biologic and about 900,000 diagnosed across the US, five European countries and Japan (a Sanofi estimate) (10-K claims). US about 75% of the $4.0B, $3.0B, held flat (my estimate). Not counted twice: more than 40% of severe asthma patients have polyps and up to 70% of polyp patients have asthma (company), and a patient with both who takes verekitug is already in the asthma line's share; I take out about 35% of the polyp spending for them (half of the 70%), leaving about $1.95B. Share: about 5%, held there because the $4.0B is not stated to be biologics only and the same 10-K cites at most $1.5B for dupilumab, the leader; higher than in asthma because the polyp result is close to the best (nasal polyp score -1.77 at week 24 against dupilumab's -2.06 and -1.80 and tezepelumab's -2.07 at week 52, not head to head; depemokimab -0.6 to -0.7) and quarterly home dosing compares well with Dupixent every 2 weeks and Tezspire every 4 weeks = about $100M, about 3,300 patient-years at $30,000. Outside the US about $20M. Total about $120M. The 10-K cites a third-party projection of up to $1.5B for dupilumab in CRSwNP by 2030. With this use at zero (its own trial cost not spent) the value is $0.51 a share higher; with its sales at zero and its cost spent, $0.79 lower.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "Same molecule and the same clock as the severe asthma line (one BLA for both uses is planned): 12 years of US exclusivity under US law from a first approval assumed about mid-2031, ending about mid-2043; composition patent 2034 before extension; formulation patents to 2037 and 2042. Timeline: the 500-patient trial could read out before the asthma trial, but the company plans one filing for both, so I model the same launch.",
+   "remainingDevCostUSDm": 105,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 48,
+   "posApprovalPct": 42,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 about 25%; a positive controlled Phase 2 lifts it about halfway to 60: about 42. Up, 8 points: TSLP blockade is validated in this disease by tezepelumab's WAYPOINT (408 patients, polyp score -2.07 at week 52); VIBRANT's effect (-1.77, 95% CI -2.51 to -1.03, p<0.0001) sits beside dupilumab's (-2.06 and -1.80 at week 24), with nasal congestion -0.8 (p=0.0003) and 76% fewer patients needing surgery or systemic steroids (p=0.03); about 80% responded on polyp score; no serious adverse events; and every antibody class tested in Phase 3 in polyps that this research covered (dupilumab, tezepelumab, depemokimab) met its endpoints, on objective co-primaries of the kind the Phase 3 uses. Down, 8 points: 81 patients and 24 weeks against a 48-week Phase 3 (-2); the Phase 3 dose, 400 mg every 12 weeks, was not tested in VIBRANT, which used 100 mg only (-3); anti-drug antibodies, discontinuations and SNOT-22 were not reported (-2); one Phase 3 of about 500, not two (-1). Result 42. Peers: above the severe asthma line (35) because the effect is near the best in class on an objective endpoint and the low-eosinophil problem has not been seen here; below Oruka's 52, which rests on two controlled trials. Next decisive event: the Phase 3 polyp trial meeting both co-primary endpoints (about 2029 to 2030), 48%; approval after it about 87.5%. A failure in asthma would weigh on this line too (same drug, same filing); the model keeps the lines separate.",
+   "keyTrial": "VIBRANT (NCT06164704): Phase 2, randomized 1:1, double-blind, placebo-controlled; 81 adults with CRSwNP on nasal steroids (41 verekitug, 40 placebo); 100 mg every 12 weeks (two doses); primary endpoint the change in nasal polyp score at week 24. Planned Phase 3: about 500 patients, 400 mg every 12 weeks, co-primary endpoints the nasal polyp score and the nasal congestion score at 48 weeks.",
+   "efficacy": "Week 24 against placebo: nasal polyp score -2.05 against -0.28, difference -1.77 (95% CI -2.51 to -1.03), p<0.0001 (-1.95 with rescue treated as the worst value); nasal congestion -0.8 (p=0.0003); surgery or systemic steroids 76% fewer (p=0.03); Lund-Mackay and total symptom scores reported as significantly better without figures; responders about 80% on polyp score, 72% on congestion, 83% on total symptoms; in patients who also had asthma, ACQ-6 0.9 better (nominal p=0.014); smell better from week 4. Comparators, each in its own trial: tezepelumab -2.07 (week 52), dupilumab -2.06 and -1.80 (week 24), depemokimab -0.7 and -0.6 (week 52).",
+   "safety": "Treatment-emergent adverse events in 68% on verekitug and 65% on placebo; no serious adverse events. Anti-drug antibodies and discontinuations were not reported.",
+   "evidenceGaps": "No data at 400 mg every 12 weeks or beyond 24 weeks; anti-drug antibodies, discontinuations and SNOT-22 not reported; the Phase 3 is not registered; the FDA's view of a single polyp trial is not public; Exdensur's US status in polyps was not found.",
+   "nextCatalyst": "Phase 3 first dosing in Q1 2027 (guided); topline about 2029 to 2030 (my estimate).",
+   "competition": "Dupixent (dupilumab, every 2 weeks) is the established biologic; Tezspire (tezepelumab, every 4 weeks) showed -2.07 in WAYPOINT; depemokimab (Exdensur, every 26 weeks) was approved for polyps in the EU on 12 Feb 2026 and the UK on 15 Dec 2025 with a smaller effect (-0.6 to -0.7); its US status in polyps was not found. Nucala and Xolair are also used.",
+   "categoryName": "Chronic rhinosinusitis with nasal polyps",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Dupixent (dupilumab), Tezspire (tezepelumab), Exdensur (depemokimab), Nucala (mepolizumab), Xolair (omalizumab).",
+   "risks": [
+    "The 48-week Phase 3 at 400 mg does not repeat an effect seen in 41 treated patients over 24 weeks",
+    "Dupixent and Tezspire hold the market before 2031, and payers ask for one of them first",
+    "The polyp filing rides on the asthma filing and its manufacturing; a problem with either delays both"
+   ],
+   "sources": [
+    {
+     "name": "VIBRANT trial of verekitug in CRSwNP, Lancet Respiratory Medicine (PubMed 43198575)",
+     "date": "2026.12.16",
+     "url": "https://doi.org/10.1016/S2213-2600(26)00317-6"
+    },
+    {
+     "name": "Upstream Bio release: Lancet Respiratory Medicine publishes VIBRANT (StockTitan copy; secondary source)",
+     "date": "2026.12.17",
+     "url": "https://www.stocktitan.net/news/UPB/the-lancet-respiratory-medicine-publishes-positive-results-from-cdrg6sggghh7.html"
+    },
+    {
+     "name": "Upstream Bio 8-K exhibit 99.1: VIBRANT top-line results",
+     "date": "2025.09.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000202262625000005/upb-ex99_1.htm"
+    },
+    {
+     "name": "Upstream Bio release: pivotal Phase 3 plans in severe asthma and CRSwNP (8-K exhibit 99.1)",
+     "date": "2026.09.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526377485/upb-ex99_1.htm"
+    },
+    {
+     "name": "Chief executive at the Piper Sandler conference (Investing.com transcript summary; secondary source)",
+     "date": "2026.12.02",
+     "url": "https://www.investing.com/news/transcripts/upstream-bio-at-piper-sandler-conference-verekitug-advances-93CH-5062185"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06164704 (VIBRANT)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06164704"
+    },
+    {
+     "name": "Upstream Bio 10-K for 2025",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526126188/upb-20251231.htm"
+    },
+    {
+     "name": "WAYPOINT trial of tezepelumab in CRSwNP, N Engl J Med",
+     "date": "2025.03.27",
+     "url": "https://doi.org/10.1056/NEJMoa2414482"
+    },
+    {
+     "name": "SINUS-24 and SINUS-52 trials of dupilumab in CRSwNP, Lancet",
+     "date": "2019.11.02",
+     "url": "https://doi.org/10.1016/S0140-6736(19)31881-1"
+    },
+    {
+     "name": "ANCHOR-1 and ANCHOR-2 trials of depemokimab in CRSwNP, Lancet",
+     "date": "2025.03.01",
+     "url": "https://doi.org/10.1016/S0140-6736(25)00197-7"
+    }
+   ]
+  },
+  {
+   "id": "verekitug-copd",
+   "drug": "verekitug",
+   "brand": "none yet",
+   "codes": "UPB-101 (formerly Astellas ASP7266)",
+   "indication": "Chronic obstructive pulmonary disease (COPD) with exacerbations despite triple inhaled therapy, primary analysis in patients with blood eosinophils of 150 per microlitre or more",
+   "modality": "antibody",
+   "target": "TSLP receptor",
+   "mechanism": "The same antibody; in COPD the aim is to cut attacks driven by type 2 inflammation, which the company says 20% to 40% of patients show.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2b VENTURE (NCT06981078) is fully enrolled at 481 patients (about 670 described in the 10-K, about 800 first planned according to the chief executive); 100 mg every 12 weeks, 400 mg every 24 weeks or placebo for 60 to 108 weeks in patients aged 40 to 85 on triple inhaled therapy; primary endpoint the rate of moderate or severe exacerbations. Registry primary completion August 2027; data guided for the second half of 2027. No results yet. No COPD Phase 3 has been announced (the releases of 1 Sep and 10 Nov 2026 do not mention one), and none is funded; I assume one from about mid-2028. The chief executive is reported to have set a bar of at least a mid-30s percentage cut in exacerbations to go on (secondary).",
+   "designations": "None found.",
+   "rights": "As for severe asthma: all rights outside Japan, Regeneron and Lonza royalties on sales, Japan with Maruho royalty-free.",
+   "econType": "owned",
+   "netMarginPct": 41,
+   "econNote": "The same 41% as the severe asthma line. COPD is treated more by pulmonologists and primary care and more of it is paid by Medicare, which argues for less. The line is owned by the tracker's convention for want of a deal, though a partner is likely for a COPD Phase 3 and would cut Upstream's share of both cost and profit.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, worldwide less Japan, peak about 2039 if approved. US: the company projects about 3.5 million patients inadequately controlled on triple therapy by 2033 (10-K claim) and the chief executive puts those with eosinophils of 150 or more at about two-thirds of the patients eligible for biologics (secondary): about 2.3 million. I assume 11% of them on a biologic by the late 2030s (Dupixent and Nucala are approved in COPD; Tezspire and felcorekibart are in Phase 3), about 253,000 patient-years, at about $27,000 net (Medicare-heavy) = about $6.8B; verekitug 4% (the share used in asthma), launching after all four, about $270M. Outside the US about $30M. Total about $300M. The 10-K cites a third-party projection of more than $5.0B for tezepelumab in COPD alone in 2033, which I do not rely on. COPD and asthma overlap little in the patient counts used, so no patient is taken out. With this line at zero (none of its cost spent) the value is $1.41 a share higher ($0.37); it is negative at its odds because a COPD Phase 3 is expensive and late.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "The same clock as the first approval (asthma, about mid-2031): exclusivity ends about mid-2043 whatever the date of this use, which leaves about ten years of protected sales. Timeline (my estimate): VENTURE data in the second half of 2027 (guided); a Phase 3 of about 1,600 patients in two trials from about mid-2028, data about 2032, a supplemental filing and a 10-month review to launch about mid-2033.",
+   "remainingDevCostUSDm": 285,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate from Phase 2 about 25%, before any data. No lift: VENTURE has not read out. Down, 10 points: no COPD data of any kind for verekitug; the trial was cut from about 800 planned (about 670 in the 10-K) to 481 and its primary analysis is in the eosinophil 150 or more subgroup; in asthma the drug did nothing below 150 eosinophils; the chief executive is reported to have said that at least a mid-30s percentage cut in exacerbations is needed to go on (secondary), a high bar; no COPD Phase 3 has been announced or funded, and one would start about 2028 behind Dupixent and Nucala (approved in COPD), Tezspire (two Phase 3 trials enrolling) and felcorekibart (Phase 3 from August 2026). Result 15, early-stage odds as the line warrants. Peer: Generate's GB-0895 COPD line, Phase 1, is at 6. Next decisive event: VENTURE meeting the company's own bar in the second half of 2027, 35%.",
+   "keyTrial": "VENTURE (NCT06981078): Phase 2b, randomized 1:1:1, quadruple-blind; 481 patients aged 40 to 85 on triple inhaled therapy; 100 mg every 12 weeks, 400 mg every 24 weeks (placebo injections between) or placebo for 60 to 108 weeks; primary endpoint the annualized rate of moderate or severe exacerbations to week 108, analysed in patients with eosinophils of 150 or more; secondary FEV1 and SGRQ at week 60 and severe exacerbations.",
+   "efficacy": "None in COPD yet.",
+   "safety": "No COPD data; see the severe asthma line for VALIANT.",
+   "evidenceGaps": "No results. The 400 mg every-12-week dose that the asthma and polyp Phase 3 trials use is not an arm of VENTURE. No plan, cost or partner for a COPD Phase 3.",
+   "nextCatalyst": "VENTURE topline in the second half of 2027 (guided; registry primary completion August 2027).",
+   "competition": "Dupixent and Nucala are approved in COPD (10-K); GSK says the COPD launch helped Nucala's growth. Tezspire has two Phase 3 trials in COPD with eosinophils of 150 or more enrolling (Amgen, 4 Aug 2026). Felcorekibart (GSK, every six months) started Phase 3 PERSIST COPD-1 (624 patients) in August 2026, with dates to March 2030.",
+   "categoryName": "COPD",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Dupixent (dupilumab), Nucala (mepolizumab), Tezspire (tezepelumab, Phase 3 in COPD), felcorekibart (GSK, Phase 3 in COPD).",
+   "risks": [
+    "VENTURE misses the reported mid-30s bar, as a 481-patient trial measured in a subgroup may",
+    "A COPD Phase 3 cannot be funded alongside two other Phase 3 trials, so the use is partnered on weak terms or dropped",
+    "Four other biologics reach COPD first"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06981078 (VENTURE, COPD)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06981078"
+    },
+    {
+     "name": "Upstream Bio Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526454405/upb-ex99_1.htm"
+    },
+    {
+     "name": "Upstream Bio Q1 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.05.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526220578/upb-ex99_1.htm"
+    },
+    {
+     "name": "Chief executive at the Piper Sandler conference (Investing.com transcript summary; secondary source)",
+     "date": "2026.12.02",
+     "url": "https://www.investing.com/news/transcripts/upstream-bio-at-piper-sandler-conference-verekitug-advances-93CH-5062185"
+    },
+    {
+     "name": "Upstream Bio 10-K for 2025",
+     "date": "2026.03.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526126188/upb-20251231.htm"
+    },
+    {
+     "name": "Amgen second-quarter 2026 results (Yahoo copy; Tezspire COPD Phase 3 trials)",
+     "date": "2026.08.04",
+     "url": "https://finance.yahoo.com/healthcare/articles/amgen-reports-second-quarter-2026-200100802.html"
+    },
+    {
+     "name": "GSK study register: PERSIST COPD-1 (felcorekibart Phase 3)",
+     "date": "2026.09.08",
+     "url": "https://www.gsk-studyregister.com/trials/300629"
+    },
+    {
+     "name": "GSK third-quarter 2026 results (Nucala and Exdensur sales; Proactive RNS copy)",
+     "date": "2026.10.28",
+     "url": "https://www.proactiveinvestors.com/rns/details/1955551"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Upstream Bio 10-K for 2025",
+   "date": "2026.03.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526126188/upb-20251231.htm"
+  },
+  {
+   "name": "Upstream Bio 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526454422/upb-20260930.htm"
+  },
+  {
+   "name": "Upstream Bio Q3 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526454405/upb-ex99_1.htm"
+  },
+  {
+   "name": "Upstream Bio Q2 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526343407/upb-ex99_1.htm"
+  },
+  {
+   "name": "Upstream Bio Q1 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526220578/upb-ex99_1.htm"
+  },
+  {
+   "name": "Upstream Bio results for 2025 and Phase 3 strategy release (8-K exhibit 99.1)",
+   "date": "2026.03.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526125057/upb-ex99_1.htm"
+  },
+  {
+   "name": "Upstream Bio 8-K: VALIANT top-line results",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526045500/d44802d8k.htm"
+  },
+  {
+   "name": "Upstream Bio 8-K: preliminary cash at 31 Dec 2025 and VALIANT webcast",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526045649/d103888d8k.htm"
+  },
+  {
+   "name": "VALIANT top-line slides (8-K exhibit 99.1; efficacy, subgroups, safety, anti-drug antibodies)",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526045649/d103888dex991.htm"
+  },
+  {
+   "name": "VALIANT top-line press release (Finviz copy; secondary source)",
+   "date": "2026.02.11",
+   "url": "https://finviz.com/news/306865/upstream-bio-reports-positive-top-line-results-from-the-phase-2-valiant-trial-of-verekitug-for-the-treatment-of-severe-asthma"
+  },
+  {
+   "name": "Upstream Bio release: VALIANT at the ERS Congress (Finviz copy; secondary source)",
+   "date": "2026.09.08",
+   "url": "https://finviz.com/news/389302/upstream-bio-presents-results-from-the-phase-2-valiant-trial-of-verekitug-for-the-treatment-of-severe-asthma-in-oral-presentation-at-ers-congress-2026"
+  },
+  {
+   "name": "Upstream Bio release: pivotal Phase 3 plans in severe asthma and CRSwNP (8-K exhibit 99.1)",
+   "date": "2026.09.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526377485/upb-ex99_1.htm"
+  },
+  {
+   "name": "Upstream Bio 8-K exhibit 99.1: VIBRANT top-line results",
+   "date": "2025.09.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000202262625000005/upb-ex99_1.htm"
+  },
+  {
+   "name": "VIBRANT trial of verekitug in CRSwNP, Lancet Respiratory Medicine (PubMed 43198575)",
+   "date": "2026.12.16",
+   "url": "https://doi.org/10.1016/S2213-2600(26)00317-6"
+  },
+  {
+   "name": "Upstream Bio release: Lancet Respiratory Medicine publishes VIBRANT (StockTitan copy; secondary source)",
+   "date": "2026.12.17",
+   "url": "https://www.stocktitan.net/news/UPB/the-lancet-respiratory-medicine-publishes-positive-results-from-cdrg6sggghh7.html"
+  },
+  {
+   "name": "Verekitug Phase 1b multiple-dose trial, Clinical Pharmacology & Therapeutics (PubMed 41439616)",
+   "date": "2025.12.24",
+   "url": "https://doi.org/10.1002/cpt.70156"
+  },
+  {
+   "name": "Review of TSLP antibodies in development, J Allergy Clin Immunol",
+   "date": "2026.09.05",
+   "url": "https://doi.org/10.1016/j.jaci.2026.08.022"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06196879 (VALIANT)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06196879"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06164704 (VIBRANT)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06164704"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06981078 (VENTURE, COPD)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06981078"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06966479 (VALOUR extension)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06966479"
+  },
+  {
+   "name": "Chief executive at the Piper Sandler conference (Investing.com transcript summary; secondary source)",
+   "date": "2026.12.02",
+   "url": "https://www.investing.com/news/transcripts/upstream-bio-at-piper-sandler-conference-verekitug-advances-93CH-5062185"
+  },
+  {
+   "name": "HCPLive: interview with the VALIANT lead investigator at ERS 2026 (secondary source)",
+   "date": "2026.09.11",
+   "url": "https://www.hcplive.com/view/verekitug-reduces-asthma-exacerbations-up-to-87-with-michael-wechsler-md"
+  },
+  {
+   "name": "Clinical Trials Arena on the share fall after VALIANT (Yahoo copy; secondary source)",
+   "date": "2026.02.12",
+   "url": "https://finance.yahoo.com/news/upstream-bio-stock-drops-47-125505864.html"
+  },
+  {
+   "name": "Benzinga: analyst comment after the VALIANT sell-off (Finviz copy; secondary source)",
+   "date": "2026.02.13",
+   "url": "https://finviz.com/news/310667/upstream-bios-selloff-may-be-overdone-but-analyst-highlights-asthma-drugs-competitive-edge-concerns"
+  },
+  {
+   "name": "Upstream Bio 8-K: at-the-market sales agreement with Leerink Partners (up to $150M)",
+   "date": "2026.03.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526126572/d110609d8k.htm"
+  },
+  {
+   "name": "Upstream Bio proxy statement (DEF 14A; holders at 13 Apr 2026)",
+   "date": "2026.04.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526158966/upb-20260416.htm"
+  },
+  {
+   "name": "FMR LLC Schedule 13G/A on Upstream Bio (784,318 shares at 30 Nov 2026)",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000031506626003003/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "SEC company facts (XBRL) for Upstream Bio, CIK 2022626",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002022626.json"
+  },
+  {
+   "name": "SEC EDGAR filing list for Upstream Bio (checked 18 Dec 2026)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0002022626.json"
+  },
+  {
+   "name": "Q3 2026 10-Q note on the at-the-market sales (R9)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526454422/R9.htm"
+  },
+  {
+   "name": "Q3 2026 10-Q note on stock units and performance units (R44)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526454422/R44.htm"
+  },
+  {
+   "name": "Analyst ratings, targets and estimates (stockanalysis.com; secondary source)",
+   "date": "2026.11.11",
+   "url": "https://stockanalysis.com/stocks/upb/forecast/"
+  },
+  {
+   "name": "Trefis UPB page (share moves after the Q3 report; secondary source)",
+   "date": "2026.12.18",
+   "url": "https://www.trefis.com/data/companies/UPB"
+  },
+  {
+   "name": "StockTitan list of Upstream Bio releases (secondary source)",
+   "date": "2026.12.18",
+   "url": "https://www.stocktitan.net/news/UPB/"
+  },
+  {
+   "name": "NAVIGATOR trial of tezepelumab, N Engl J Med",
+   "date": "2021.05.13",
+   "url": "https://doi.org/10.1056/NEJMoa2034975"
+  },
+  {
+   "name": "QUEST trial of dupilumab, N Engl J Med",
+   "date": "2018.06.28",
+   "url": "https://doi.org/10.1056/NEJMoa1804092"
+  },
+  {
+   "name": "MENSA trial of mepolizumab, N Engl J Med",
+   "date": "2014.09.25",
+   "url": "https://doi.org/10.1056/NEJMoa1403290"
+  },
+  {
+   "name": "SWIFT-1 and SWIFT-2 trials of depemokimab, N Engl J Med",
+   "date": "2024.09.09",
+   "url": "https://doi.org/10.1056/NEJMoa2406673"
+  },
+  {
+   "name": "WAYPOINT trial of tezepelumab in CRSwNP, N Engl J Med",
+   "date": "2025.03.27",
+   "url": "https://doi.org/10.1056/NEJMoa2414482"
+  },
+  {
+   "name": "SINUS-24 and SINUS-52 trials of dupilumab in CRSwNP, Lancet",
+   "date": "2019.11.02",
+   "url": "https://doi.org/10.1016/S0140-6736(19)31881-1"
+  },
+  {
+   "name": "ANCHOR-1 and ANCHOR-2 trials of depemokimab in CRSwNP, Lancet",
+   "date": "2025.03.01",
+   "url": "https://doi.org/10.1016/S0140-6736(25)00197-7"
+  },
+  {
+   "name": "Amgen fourth-quarter and full-year 2025 results (Tezspire US sales)",
+   "date": "2026.02.03",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+  },
+  {
+   "name": "Amgen second-quarter 2026 results (Yahoo copy; Tezspire COPD Phase 3 trials)",
+   "date": "2026.08.04",
+   "url": "https://finance.yahoo.com/healthcare/articles/amgen-reports-second-quarter-2026-200100802.html"
+  },
+  {
+   "name": "Amgen third-quarter 2026 results (Tezspire US sales)",
+   "date": "2026.11.03",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "GSK third-quarter 2026 results (Nucala and Exdensur sales; Proactive RNS copy)",
+   "date": "2026.10.28",
+   "url": "https://www.proactiveinvestors.com/rns/details/1955551"
+  },
+  {
+   "name": "GSK to acquire Aiolos Bio (long-acting anti-TSLP antibody)",
+   "date": "2024.01.09",
+   "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-acquire-aiolos-bio/"
+  },
+  {
+   "name": "GSK study register: PERSIST COPD-1 (felcorekibart Phase 3)",
+   "date": "2026.09.08",
+   "url": "https://www.gsk-studyregister.com/trials/300629"
+  },
+  {
+   "name": "BioSpectrum Asia: SKB378/WIN378 enters Phase 3 (secondary source)",
+   "date": "2026.09.09",
+   "url": "https://www.biospectrumasia.com/news/48/28342/kelun-biotech-partner-advances-ultra-long-acting-asthma-antibody-into-phase-iii.html"
+  },
+  {
+   "name": "Generate Biomedicines Q1 2026 results (Barchart copy, read as a search summary; secondary source)",
+   "date": "2026.05.13",
+   "url": "https://www.barchart.com/story/news/1766166/generate-biomedicines-inc-reports-first-quarter-2026-financial-results-and-provides-business-update"
+  }
+ ],
+ "researchNotes": "Researched on request on 18 Dec 2026 from three fact files (finances; drugs, trials, patents and rights; markets, rivals and analysts) compiled that day from SEC filings (10-K for 2025, the three 2026 10-Qs, 8-K exhibits, XBRL company facts), company releases, ClinicalTrials.gov, PubMed papers and rivals' reports (Amgen, GSK). Copies of releases on Finviz or StockTitan, the conference transcript summary, HCPLive, Benzinga, Trefis and stockanalysis.com are secondary and marked so in the source list. The company's investor site refused automated reading, so its releases were read as SEC exhibits or copies. Model check (engine run on these inputs; valuation date 2026.9, discount rate 12%, tax 21%): severe asthma -$158.9M, nasal polyps -$28.1M, COPD -$78.2M; drugs -$265.1M; plus cash $207.4M = equity -$57.7M; -$1.04 per diluted share (55.69M), -167% against $1.55. After costs (spending $60M a year to mid-2033, present value $278.8M; the $835M raise not counted because the model value is below zero) -$6.04 (-490%). Stress test $3.72 (+140%): it drops all three lines because none is yet in Phase 3, leaving the cash; stress test after costs -$9.85, which also charges the $477.1M of development the model sets against the dropped lines. Every approval certain: $4.56. If approved: asthma $26.9M, polyps $24.9M, COPD -$5.1M; each is negative at its odds because the engine charges development at a weight above the odds of approval (about 0.81, 0.90 and 0.55 of each line's cost).\nWhat the market is paying for: at $1.55 the market value is $85.0M (54.81M basic shares) and at the 17 Dec close of $2.21 it is $121.1M; with $207.4M of cash at 30 Sep 2026 and no debt, the market pays about -$122M (about -$86M at $2.21) for verekitug and the costs ahead. The model puts the lines at -$265M and the overhead it leaves out at $279M, -$544M together. The market is therefore less pessimistic than the model, which is consistent with limited liability and the value of a good Phase 3 (the model value would be $1.41 a share after a positive asthma Phase 3, and -$2.67 after a failure).\nThe main judgment calls. (1) Shares: basic 54,811,391 at 6 Nov 2026 (Q3 10-Q cover); no preferred stock, no warrants of any kind; diluted adds 351,691 restricted stock units and 531,250 performance units in full = 55.69M; options (9.33M at an average $9.21) by the treasury method at $1.55 add nothing I can show, because the filings give no table by exercise price (not found); at the mean target of $21.83 the count is about 61.08M. (2) Cash: $207.4M at 30 Sep 2026 (cash $47.4M and short-term investments $159.9M), no proceeds since (no at-the-market sales in Q3; share count unchanged at 6 Nov; no offering on EDGAR to 18 Dec 2026). Cash used since is not taken off, as in the tracker's other records, and sits in the raise: the nine-month operating cash use of $137.7M is about $45.9M a quarter, and 79 days of it is about $39.4M, so about $168M today (an estimate). cashDate stays the balance-sheet date. The year-end figure has not been published; Q3 cash use ($54.2M) included $27.3M of prepayments to trial contractors, partly for the Phase 3, so Q4 could be lower. (3) Why the price is where it is: the 11 Feb 2026 fall (-47%) was VALIANT; 13 Feb (-32%) had no company news (a continuation, my inference); 11 Mar (+15%), 16 Oct (-18%), 16 Nov (-23%), 20 Nov (-21%) and 18 Dec (-16%) have no event found; the November falls followed the Q3 report (cash $207.4M, runway through 2027) and a target cut by H.C. Wainwright from $36 to $18; 17 Dec (+43%) was the day the VIBRANT paper was announced. The market value implies either that the cash will mostly be spent before a result, or odds and peak sales well below the analysts'. (4) Lines: three, all verekitug: severe asthma and nasal polyps (each with controlled Phase 2 data) and COPD (Phase 2b running, no data) at early-stage odds. No other drug is in the clinic; other uses (atopic dermatitis, gastrointestinal disease) are preclinical and carried in the spending. Japan is left out of every line (Maruho, royalty-free). Patients are not counted twice: the polyp line takes out about 35% of polyp spending for patients whose biologic is for severe asthma, and COPD and asthma overlap little in the counts used. (5) Odds: from the Phase 2 base rate of 25% in scripts/rnpv-daily-prompt.md, halfway to the Phase 3 rate after a positive controlled Phase 2, then the adjustments in each line's rationale; the Phase 3 regimen (400 mg every 12 weeks) was not an arm of VALIANT (arms: 100 mg every 12 weeks, 400 mg every 24 weeks, 100 mg every 24 weeks) or of VIBRANT (100 mg every 12 weeks), and that counts against both lines. The tracker's immunology lines (Oruka, Spyre) start from 15 rather than 25; from 15 the asthma line would be about 30%. (6) Peak sales: bottom-up in each line from the company's market and patient claims (it names no source for most), with net prices set against Tezspire's list price, which rests only on an unverified GoodRx snippet. No published peak-sales estimate for verekitug was found. (7) Outside the US: no partner or plan, so a small labelled share of each line (about $50M, $20M and $30M), about 11% of the total; nothing for Japan. (8) Obligations: the Regeneron mid-single-digit royalty (5% assumed) and the Lonza royalty (1% assumed) are taken off the margin once; the Lonza annual fee (about $0.5M) is in the development cost; nothing is owed to Astellas; no priority review voucher. (9) Raise: the cash schedule in raiseBasis, from the balance sheet at 30 Sep 2026, gives a shortfall of about $836M to mid-2033, $835M rounded; the tracker counts no new shares because the model value is below zero. (10) Currency: US dollars throughout (the company reports in dollars; the Lonza royalty is payable in Swiss francs, which does not matter at the size assumed). (11) Development cost: the chief executive's about $200,000 a patient (secondary) for the asthma (about 1,000 patients, $200M) and polyp (about 500, $100M) Phase 3 trials, which I treat as trial cost only. Shared cost to launch is put on the asthma line: research staff, manufacturing and other research cost at the 2026 rate, about $52M a year for 4.6 years, about $240M, plus VALOUR's remaining cost (about $10M), long-term safety follow-up (about $20M) and the BLA and fees (about $10M) = $480M. The polyp line carries what it adds: its trial and about $5M. COPD: VENTURE's remaining cash cost (about $25M), a Phase 3 of about 1,600 patients in two trials at about $150,000 a patient ($240M) and about $20M of staff and filing = $285M. A partner would cut both the cost and the profit.\nSensitivities (value per share on the model, then after costs; each changes one input from the base of -$1.04 and -$6.04). Severe asthma approval certain $2.30 and $1.15; asthma Phase 3 fails (the engine's reading) -$2.67; asthma Phase 3 positive $1.41 and $0.98. Asthma peak sales at half ($225M) -$2.28 and -$7.29; at twice ($900M) $1.46 and $1.01; at $1.0B $2.01 and $1.12. All three peaks halved -$2.94 and -$7.95. Price a third lower on all three lines -$2.31 and -$7.31. Nasal polyp use removed with its own cost not spent -$0.53 and -$5.54; its sales at zero with the cost spent -$1.83 and -$6.84. COPD line removed (no cost, no sales, raise $719M) $0.37 and $0.23 (the new shares are then counted at the model value, 1,954M of them); with only VENTURE's own cost ($25M) and no sales $0.20 and $0.13. Launch a year later on every line, with exclusivity moving with approval, -$0.97 and -$5.98; with exclusivity fixed -$1.13 and -$6.14; the company's earliest date (asthma and polyps about mid-2030, exclusivity to mid-2042) -$1.06 and -$6.07. Exclusivity two years shorter -$1.41 and -$6.42. Approval odds 10 points higher on every line -$1.26, 10 points lower -$0.77; on asthma alone -$1.19 and -$0.89 (the engine weighs a Phase 2 line's cost more as its odds rise, so higher odds lower this value). Margin 8 points higher -$0.29 and -$5.30; 8 points lower -$1.78 and -$6.79. Royalties at half my rates (margin 44) -$0.76; at twice (margin 35) -$1.59. Spending without the G&A stock compensation ($51M a year): after costs -$5.29. Raise halved or doubled: after costs unchanged at -$6.04, because the rule counts no new shares at a model value below zero. Stopping development today and keeping the cash: $3.72 a share on the reported $207.4M, about $3.02 on about $168M today ($168.0M over 55.69M), before wind-down costs (the lease to November 2027, staff and trial close-out; perhaps $15M to $25M, my estimate) that would take the latter to about $2.60 to $2.75. All three lines certain: $4.56 and $1.36. Peak sales the price needs: combined verekitug peak sales (all three lines scaled together) of about $1.11B for a model value of zero, about $1.46B for a model value of $1.55 (asthma about $756M), about $1.61B for $2.21, and about $2.61B for a value after costs of $1.55 (asthma $1,348M, polyps $359M, COPD $899M; at that level the model value is $6.56 and the $835M raise is counted at $1.55, 539M new shares), three times the $870M modelled; the mean analyst target of $21.83 needs about $6.6B on the 61.08M diluted shares at that price. No published estimate exists to quote.\nComparison with other records. The tracker has no first-pass row for Upstream in data/src/value/firstpass.json, so there is nothing to reconcile. Generate Biomedicines (GENB) values GB-0895 in severe asthma at $1.2B of peak sales, 9% of a $13B to $14B global market in 2034 (from Generate's prospectus), with a 42% margin and 50% approval in Phase 3; my market figures agree (the 10-K's $7.5B in the major markets in 2023 growing 5.9% a year gives about $12.6B in 2032), and I give verekitug less because its Phase 3 is dosed every 12 weeks, not every 6 months, and it showed no benefit at low eosinophil counts. GENB cites Tezspire at about $1.7B a year on AstraZeneca's reported line; the market file uses Amgen's US product sales ($1,478M in 2025, $538M in Q3 2026); these are different bases, not a conflict. GENB described verekitug as dosed every 24 weeks and without a registered Phase 3; the Phase 3 now uses 400 mg every 12 weeks and is still unregistered. Celldex (CLDX) carries the same $9B and $13B figures and Tezspire's $1.7B for CDX-622, taken from the GENB record. Margins: GENB and CLDX use 42 for severe-asthma antibodies; I use 41 because Upstream owes about 6 points of royalties.\nConflicts and gaps. The VALIANT placebo exacerbation rate is 1.52 a year on the company's slide and about 0.7 in the chief executive's reported words (secondary); I rely on the slide (North America's placebo rate was 0.73). An interview with the lead investigator reported no grade 3 or higher events, against 6.6% to 11.0% grade 3 to 5 on the slide; I rely on the slide. The two fact files cite slightly different HCPLive addresses for the same interview; I cite the market file's. Not found, and it matters: the cost of the Phase 3 programme from the company; options by exercise price; the FDA's agreement to the Phase 3 designs; Phase 3 registrations and names; anti-drug antibody titres and their effect on drug levels; VIBRANT anti-drug antibodies, discontinuations and SNOT-22; any analyst peak-sales estimate or consensus sales after 2027; Tezspire's verified list or net price and sales outside the US; Exdensur's US price and its US status in polyps; the GB-0895 readout date; the cause of the share moves of 13 Feb, 11 Mar, 16 Oct, 16 Nov, 20 Nov and 18 Dec 2026; headcount after March 2026 (75 employees then).\nSecond check, 18 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs and facts, and a reviewer in Fable decided between their proposals. Five inputs changed. Cash from $168.0M to $207.4M: the tracker uses the reported balance at 30 Sep 2026 ($47.4M plus $159.9M, re-opened in the 10-Q), not reduced for cash used since; nothing has been raised since (no offering on EDGAR to 18 Dec 2026, no at-the-market sales in Q3, the share count unchanged at 6 Nov). Severe asthma peak sales from $575M to $450M: 4% of a US class of about $10B rather than 5%, for a quarterly drug arriving about 2031 behind twice-yearly rivals; the evidence cannot separate the two and the lower is taken. Nasal polyps from $180M to $120M: the $4.0B market figure is not stated to be biologics only and the same 10-K cites at most $1.5B for dupilumab, the leader. COPD from $400M to $300M: the 4% now used in asthma on the $6.8B US base plus sales elsewhere, which is also about the commercial checker's own figure. The raise from $820M to $835M, because the cash schedule now starts at the balance sheet; no printed value moves with it, since the rule sells no new shares at a model value at or below zero. Not taken: the odds checker's cash of $179.2M (the overlap found is real, but the tracker takes no deduction at all); the same checker's COPD remaining cost of $233M (it fits the input to the engine's weight and raises the value without a source for the figure); and nasal polyp odds of 47% and 54% (below the bar for a change upward, and worth nothing on the final inputs); and the commercial checker's proposal to drop the COPD line and treat it as an option. No COPD Phase 3 has been announced (the releases of 1 Sep and 10 Nov 2026 do not mention one) and neither first checker would charge one, but the line stays because the tracker values every early line as owned with its whole remaining cost, as it does Generate's COPD line (-$65M), and no source supports a figure for the alternative; without the line the model value would be $0.37, not -$1.04, and with only VENTURE's own cost and no sales $0.20. Values, before and after: model value -$0.48 to -$1.04; after costs -$5.49 to -$6.04; stress test $3.02 to $3.72; stress test after costs -$10.56 to -$9.85. The sign of the model value turns on two judgments, peak sales and the COPD line (with peak sales of $575M, $180M and $400M it is +$0.23), and the value after costs jumps with it from about -$6 to about +$0.2, because above zero the whole raise is sold at the model value; all of these read as about zero or below for today's shares on the plan as modelled, not as forecasts. The engine weighs a Phase 2 line's development cost more as its odds rise, so here higher odds lower the value: all odds 10 points higher give -$1.26. With every approval certain the model gives $4.56 a share, $1.36 after costs, and the value after costs reaches the price only at combined peak sales of about $2.6B, three times the $870M modelled. The read changed from Value trap risk to Not cheap on closer look: every other record that has a read and is priced above its model value carries that read, including MapLight and Allogene, also priced below their cash, and Agenus and Inhibrx, also with a model value below zero, while the records read as Value trap risk are all priced below their model value; the trap warning stays in the risks. Both grades were kept. A partner paying for the trials is not valued: there is no deal and no comparable terms, and a first checker's rough test gave $1 to $4 a share. Corrected: the asthma population no longer names adolescents (VALIANT enrolled ages 18 to 80 and the release gives no age range); the four regions of the results slide are now given, of which only the rest of the world separated from placebo (re-opened); Oruka's ORKA-001 is at 52% and 55% in the tracker, not 45%; the lead investigator reported no significant reduction below 150 eosinophils, not none; FMR's 14.6% dates from its August 2025 filing; the at-the-market wording now rests on the 10-Q and EDGAR; the 12-year exclusivity is US law, not a 10-K statement; no COPD Phase 3 has been announced and the mid-30s bar is the chief executive's reported remark; the COPD line is owned by convention though a partner is likely. Re-opened and holding: the cash at 30 Sep 2026, the EDGAR filing list to 18 Dec 2026 (only ownership filings after 10 Nov), the regional slide, and the two releases (no age range, no COPD Phase 3). Not re-checked: the 10-Q beyond its first note (unit and option counts, cost by programme, commitments); the Phase 3 cost (only the chief executive's reported $300M); the FDA's agreement to one trial for each use; Tezspire's price; the royalty terms; the 10-K's market claims; wind-down costs; the 17 Dec close.",
+ "valueCase": {
+  "whyCheap": "The shares fell from $27.81 to $14.69 (-47%) on 11 Feb 2026, the morning VALIANT read out: attacks fell 56% at 100 mg every 12 weeks but only 39% at 400 mg every 24 weeks, and twice-yearly dosing was what was meant to set the drug apart; lung function at week 60 was not significantly better; patients with eosinophils below 300 saw no benefit; 51% to 61% made antibodies against the drug. They fell another 32% on 13 Feb with no company news. After the Q3 report of 10 Nov 2026 (cash $207.4M, runway through 2027) and a target cut by H.C. Wainwright they fell about 40% in five days, with falls of 23% on 16 Nov and 21% on 20 Nov for which no event was found, to the $1.55 close of 16 Dec 2026. On 17 Dec they rose 42.6% to $2.21, the day the nasal polyp trial was published. At $1.55 the market value is $85.0M ($121.1M at $2.21) against cash of $207.4M at 30 Sep 2026 (about $168M today on an estimate of the cash used since) and no debt, so the market pays about -$122M for verekitug and the costs to come (-$86M at $2.21). The model gives the three lines -$265M (asthma -$159M, nasal polyps -$28M, COPD -$78M) and the overhead it leaves out a present value of $279M: -$544M together. On the model, then, the market is not too low but less gloomy than the model: the price stays above zero because the shares carry the upside of a good Phase 3 (the model value would be $1.41 a share after a positive asthma Phase 3) and no holder can lose more than the share.",
+  "marketFears": [
+   "The Phase 3 dose and an all-comer population were not tested in VALIANT, and the low-eosinophil patients showed no benefit",
+   "Twice-yearly rivals (Exdensur approved; GB-0895 and SKB378 in Phase 3) make a quarterly drug a later, weaker entrant",
+   "Cash lasts only through 2027 against about $835M of costs to a launch, so a very dilutive raise or a partnership on poor terms",
+   "Anti-drug antibodies in about half of patients",
+   "A launch no earlier than 2030 and probably about 2031"
+  ],
+  "closesGap": [
+   {
+    "event": "Financing or partnership for the Phase 3 programme (estimated, December 2026 to September 2027)",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "First patients dosed in both Phase 3 trials (guided, Q1 2027)",
+    "date": "2027-02-15"
+   },
+   {
+    "event": "VENTURE COPD topline (guided, second half of 2027)",
+    "date": "2027-10-31"
+   },
+   {
+    "event": "VALOUR extension data at higher exposure (guided, second half of 2027)",
+    "date": "2027-10-31"
+   },
+   {
+    "event": "Phase 3 asthma topline (my estimate, about mid-2030; the chief executive implied 2029)",
+    "date": "2030-06-30"
+   }
+  ],
+  "trapRisks": [
+   "The cash is committed: at the 2026 pace and with two Phase 3 trials starting, $207.4M at 30 Sep 2026 (about $168M today, an estimate) lasts through 2027, and about $835M more is needed before 2033 (about $116M of it for COPD); at $1.55 that would be about 539M new shares, 9.8 times today's count, so today's holders would keep about a tenth of the company.",
+   "The Phase 3 shows a smaller effect in an all-comer population at an untested dose; with the asthma trial failing the model value is -$2.67 a share.",
+   "A partner or royalty buyer takes most of the economics in return for funding, which the model, valuing the drug as owned, does not show.",
+   "Spending on a COPD Phase 3 after VENTURE: at its odds the line is worth -$78M, and without it the model value would be $0.37 a share, not -$1.04.",
+   "Peak sales below $450M in asthma: at half, the model value is -$2.28 a share."
+  ],
+  "financing": "Cash, equivalents and short-term investments were $207.4M at 30 Sep 2026 with no debt (the figure the model uses), about $168M by 18 Dec 2026 on an estimate of the cash used since. Operating cash use was $137.7M in nine months; Q3 expenses were $43.8M (R&D $36.6M, G&A $7.2M), with $13.3M of stock compensation in nine months. The company guides cash through 2027 and gives no Phase 3 cost; the chief executive spoke of about $300M for about 1,500 patients and of weighing equity, debt, royalty deals and partners (2 Dec 2026, secondary). The at-the-market programme with Leerink Partners ($150M, March 2026) has sold only 239,797 shares for $2.1M, so about $147.8M of capacity remains, and an automatic shelf was filed on 5 Nov 2025. On my inputs the company needs about $835M before the lead drug's launch plus two years (mid-2033), including about $116M for COPD: at $1.55 that is about 539M new shares, 9.8 times today's basic count; the tracker's rule counts none, because the model value per share is below zero, so the value after costs (-$6.04) is the model value less the overhead with no money raised. Any partner, royalty sale or debt would replace part of the equity at a cost the model does not show.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The shares trade at about four-tenths of the last reported cash ($85.0M of market value against $207.4M at 30 Sep 2026, no debt), which looks cheap, but the cash is committed to a programme the model values below its cost: the three verekitug lines come to -$265M, and the model value is -$1.04 a share against $1.55 (-167%). A share cannot be worth less than nothing. A model value below zero says that on the plan as modelled (Upstream pays for both Phase 3 trials, a COPD programme and a launch itself) the drug's profits, weighted by its odds, are smaller than the cost of reaching them, so the plan uses up the cash and leaves today's shares nothing; it is not a forecast of the share price. The price stays above zero because of outcomes the model does not hold: the company stopping and keeping its cash (about $3.0 a share today on my estimate of about $168M, before wind-down costs, and about $0.8 a share less each quarter), a partner paying for the trials in return for most of the profit, or a positive asthma Phase 3 (model value $1.41). The value after costs, -$6.04, means 'nothing left' and no more: at or below zero the rule sells no new shares and only takes the spending off, while just above zero (peak sales of $575M, $180M and $400M give +$0.23, leaving out COPD +$0.37) it sells the whole $835M at that value and prints 15 to 23 cents a share. The stress test gives $3.72 only because it drops all three Phase 2 lines and keeps the cash; with their costs charged it is -$9.85. With every approval certain the model gives $4.56, and $1.36 after costs; the value after costs reaches the price only at combined peak sales of about $2.6B, three times the $870M modelled. So the read is Not cheap on closer look, as for MapLight and Allogene, also priced below their cash and above their model value: the discount to cash is not a margin of safety, because the cash is being spent."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "verekitug (UPB-101), anti-TSLP-receptor antibody, severe asthma and CRSwNP",
+  "reason": "Verekitug has controlled Phase 2 data in two diseases (VALIANT, 478 patients; VIBRANT, 81) and a pathway validated by Tezspire, and Upstream owns it outside Japan with US exclusivity to about 2043. But nothing is in Phase 3 yet, the Phase 3 dose was not tested in either trial, the asthma result showed no benefit in low-eosinophil patients and weaker twice-yearly dosing, about half of patients made antibodies against the drug, it would be a late entrant in a crowded class, and the company cannot fund its plan. The value rests mostly on drugs without controlled proof, which is the definition of Unproven: controlled proof exists only at Phase 2 and not at the Phase 3 dose (Kymera, Oruka and Spyre carry the same grade at this stage); Solid would need positive Phase 3 data or a funded, agreed Phase 3 with no question over the dose.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Twice-yearly TSLP antibodies (GB-0895, SKB378, felcorekibart) and Exdensur reach patients before or alongside it",
+   "Funding the Phase 3 trials hands most of the value to new shareholders or a partner",
+   "An all-comer Phase 3 at an untested dose falls short of the Phase 2 effect"
+  ],
+  "checked": true,
+  "_checkNote": "Grade Unproven confirmed: controlled proof exists only at Phase 2 and not at the Phase 3 dose. The reason now quotes the definition correctly (controlled proof, not pivotal proof)."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 60,
+  "annualBasis": "General and administrative cost was $22.3M in the first nine months of 2026, about $30M a year (Q3 $7.2M), including stock compensation (the company's split of the $17.8M a year of stock compensation between research and G&A was not found in this research; I assume about half, $9M, is in G&A). I take about $35M a year on average to mid-2033, rising toward about $40M as a public company prepares a launch (my estimate). Research outside the modelled lines: preclinical work on other verekitug uses (atopic dermatitis, gastrointestinal disease; 10-K) with no budget given, about $2M a year (my estimate). Selling, market access and medical affairs before launch: about $150M from 2029 to mid-2031 (about $20M, $55M and $75M; my estimate, no budget given), spread over the 6.6 years to mid-2033, about $23M a year. Total $35M + $2M + $23M = $60M a year. Without the G&A stock compensation it is about $51M and the value after costs -$5.29 a share. Not here, because the lines carry it: all development of verekitug, including research staff ($21.3M in nine months), manufacturing ($11.9M) and other research cost ($5.5M), about $52M a year together, charged to the asthma line as shared cost; and selling cost after launch, which the margin covers. Cross-check: from 2027 to mid-2031 the lines charge about $107M a year (asthma), $23M (polyps) and about $43M (COPD, spread to 2033.5), which with $60M gives about $233M a year against operating expense of about $175M a year at the 2026 rate ($184M of operating cash use, including prepayments); the gap is the two Phase 3 trials (about $300M over about three and a half years) replacing VALIANT and VIBRANT, a COPD Phase 3 that is not yet planned, and pre-launch selling.",
+  "untilYear": 2033.5,
+  "untilBasis": "Severe asthma and nasal polyps are modelled to launch about mid-2031, and the tracker charges corporate cost to a first launch plus two years, so to mid-2033. Modelled sales if approved: about $42M in 2032, $148M in 2033 and $285M in 2034 across the two uses. The company guides cash only through 2027 and says a launch could come as early as 2030.",
+  "raiseUSDm": 835,
+  "raiseBasis": "Cash schedule from the balance sheet, $207.4M at 30 Sep 2026, to mid-2033 (my arithmetic, $M): the spending in cash, $60M less about $9M of stock compensation = $51M a year; severe asthma $480M and nasal polyps $105M, the full cost, spread from 2027 to mid-2031 (about $107M and $23M a year); COPD $25M for VENTURE in 2027 plus 35% (the chance VENTURE leads to a Phase 3) of the other $260M, about $91M, spread from 2028 to mid-2033 (about $16.5M a year), so about $116M for COPD in all; model profit before tax from the two launches if approved, about $10.4M in 2032 and $24.2M in the first half of 2033. Year by year: Q4 2026 -45.9 (the nine-month average cash use); 2027 -206.0; 2028, 2029 and 2030 -197.5 each; 2031 -132.5; 2032 -57.2; first half of 2033 -9.5. Need about $1,043.8M against $207.4M of cash: shortfall about $836.4M, rounded to $835M. Not taken off, so the need may be $80M to $100M high: the prepaid trial costs ($34.8M at 30 Sep 2026), stock compensation within research staff cost, and interest income (about $9M a year now and falling). No contracted inflows (Maruho only reimburses Japanese costs; nothing is due from any partner). Capital spending is nil. The rule prices new shares at the lower of the share price and the model value per share; the model value is -$1.04, so no price on the model sells the shares and the reading counts no raise ('unsold'): the value after costs is -$6.04 whatever the raise, and halving ($417.5M) or doubling ($1,670M) it leaves that unchanged. For scale only: at $1.55 the raise would be about 539M new shares, 9.8 times the basic count.",
+  "_checkNote": "The cash schedule now starts at the balance sheet ($207.4M at 30 Sep 2026) rather than at an estimate of today's cash, which moves the raise from $820M to $835M; it includes about $116M for COPD. The $60M a year was confirmed: above today's run-rate outside the lines (about $32M), with nothing counted twice."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "verekitug-severe-asthma",
+  "drug": "verekitug",
+  "indication": "Severe asthma in adults with exacerbations despite inhaled controller therapy, without a biomarker restriction",
+  "evidence": "VALIANT, a randomized, double-blind, placebo-controlled Phase 2 in 478 patients, met its primary endpoint in all three arms: attacks fell 56% at 100 mg every 12 weeks (rate ratio 0.44, p=0.0003), 49% at 100 mg every 24 weeks (my arithmetic from the rate ratio of 0.51) and 39% at 400 mg every 24 weeks, and 87% at 100 mg every 12 weeks in patients with eosinophils of 300 or more. Against that: no benefit below 300 eosinophils at that dose, lung function and symptom scores not significantly better at week 60, anti-drug antibodies in 51% to 61%, and no arm at the Phase 3 regimen.",
+  "vsStandard": "No head-to-head trial. Tezspire cut attacks by 56% in NAVIGATOR with monthly dosing, including 41% in patients with eosinophils below 300 (rate ratio 0.59), where verekitug showed nothing; depemokimab every 26 weeks cut them by 48% to 58% in eosinophilic patients, above verekitug's twice-yearly 39%. In nasal polyps verekitug's -1.77 at week 24 is close to dupilumab and tezepelumab.",
+  "mechanism": "Validated: Tezspire blocks the same signal (the TSLP ligand rather than its receptor) and is approved for severe asthma without a phenotype limit and sells about $2B a year in the US at the Q3 2026 rate.",
+  "path": "One Phase 3 of about 1,000 patients at 400 mg every 12 weeks, no biomarker restriction, attacks over 48 weeks, first dosing in Q1 2027 after End-of-Phase 2 meetings the company calls productive; the trial is not registered and the FDA's agreement to a single trial and to the population is not public. A BLA for asthma and nasal polyps together; launch as early as 2030 (company), about mid-2031 on my timeline. Graded Early signal rather than Strong signal because the pivotal trial is not running, its design is not shown to be agreed and its dose was not tested; Strong signal would follow a registered, dosing Phase 3 with the FDA's agreement stated.",
+  "risk": "An all-comer Phase 3 at an untested dose loses part of the effect in patients with low eosinophils, and the company cannot fund the trial on terms that leave value for today's holders.",
+  "provesIt": {
+   "event": "Phase 3 asthma topline, about 2030 (my estimate; the chief executive implied 2029); before it, first dosing in Q1 2027 and VALOUR data at higher exposure in the second half of 2027",
+   "date": "2030-06-30"
+  },
+  "_checkNote": "Grade Early signal confirmed: no pivotal trial is running, its design is not shown to be agreed and the Phase 2 was mixed. The age range was corrected: VALIANT enrolled ages 18 to 80 (registry), and the company's release gives no age range, so adolescents are no longer named."
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "ticker": "DCTH",
+ "name": "Delcath Systems, Inc.",
+ "exchange": "NasdaqCM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "profitable_commercial",
+ "oneLiner": "Delcath sells HEPZATO KIT (melphalan delivered to the liver through its own filtration system, approved under an NDA in August 2023) in the US and CHEMOSAT in Europe for uveal melanoma that has spread to the liver. Q3 2026 revenue was $35.1M (+71%) at an 89% gross margin with positive operating income, $104.3M of cash and no debt, so the value rests on how far this one use can grow before the listed patents end in 2032 to 2034; Phase 2 trials in colorectal and breast cancer liver metastases are not in the model.",
+ "whyOnList": "Check procedures per center and realized net revenue after reimbursement adjustments. Compare eligibility with systemic melanoma therapies.",
+ "therapeuticAreas": [
+  "Uveal melanoma with unresectable liver metastases (liver-directed treatment)"
+ ],
+ "market": {
+  "price": 20.4,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 737.05,
+  "sharesBasicM": 36.13,
+  "sharesDilutedM": 42.98,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 104.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": 110,
+  "runwayGuidance": ""
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "My estimate: about half of the company's roughly $600M a year addressable market for this use in the US and Europe (about 800 eligible US and 1,200 European patients a year), reached around 2030; Q3 2026 sales of $35.1M annualise to $140M, up 71% on a year earlier, from 33 active centres"
+  ],
+  "bear": [
+   "Check procedures per center and realized net revenue after reimbursement adjustments. Compare eligibility with systemic melanoma therapies.",
+   "Growth stalls at the current centre base or net price per kit falls further, leaving few years of sales before orphan exclusivity (August 2030) and the Orange Book patents (2032 to 2034) run out."
+  ],
+  "keyDebate": "Check procedures per center and realized net revenue after reimbursement adjustments. Compare eligibility with systemic melanoma therapies."
+ },
+ "assets": [
+  {
+   "id": "hepzato-kit-uveal-melanoma-with-1",
+   "drug": "HEPZATO KIT (melphalan with hepatic delivery system; CHEMOSAT in Europe)",
+   "indication": "Uveal melanoma with unresectable liver metastases (liver-directed treatment)",
+   "modality": "small molecule",
+   "target": "Hepatic melphalan delivery",
+   "mechanism": "Hepatic melphalan delivery",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Owned and sold directly: HEPZATO KIT in the US under NDA 201848, CHEMOSAT in Europe as a device. Gross margin 89% in Q3 2026; only a small royalty or minimum payment to medac on CHEMOSAT. Sold at the 340B price to eligible hospitals since July 2025",
+   "econType": "owned",
+   "econNote": "Owned and sold directly: HEPZATO KIT in the US under NDA 201848, CHEMOSAT in Europe as a device. Gross margin 89% in Q3 2026; only a small royalty or minimum payment to medac on CHEMOSAT. Sold at the 340B price to eligible hospitals since July 2025",
+   "netMarginPct": 62,
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate: about half of the company's roughly $600M a year addressable market for this use in the US and Europe (about 800 eligible US and 1,200 European patients a year), reached around 2030; Q3 2026 sales of $35.1M annualise to $140M, up 71% on a year earlier, from 33 active centres",
+   "currentAnnualSalesUSDm": 140.4,
+   "launchYear": 2024,
+   "yearsToPeak": 6,
+   "loeYear": 2034,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Approved by the FDA on 14 Aug 2023; CHEMOSAT is CE-marked in Europe",
+   "keyTrial": "",
+   "efficacy": "",
+   "safety": "",
+   "evidenceGaps": "Check procedures per center and realized net revenue after reimbursement adjustments. Compare eligibility with systemic melanoma therapies.",
+   "nextCatalyst": "Q4 and full-year 2026 results with 2027 guidance (2026 revenue guided to $115M to $117M), about late February 2027; Phase 2 colorectal readout by end of 2027",
+   "competition": "Check procedures per center and realized net revenue after reimbursement adjustments. Compare eligibility with systemic melanoma therapies.",
+   "risks": [
+    "Check procedures per center and realized net revenue after reimbursement adjustments. Compare eligibility with systemic melanoma therapies."
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results · investors.delcath.com",
+     "url": "https://investors.delcath.com/node/19206"
+    },
+    {
+     "name": "10-Q for the quarter ended 30 Sep 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026071915/dcth-20260930.htm"
+    },
+    {
+     "name": "Press release of 9 Nov 2026 (Q3 2026 results and 2026 guidance)",
+     "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026071894/dcth-q32026erex991.htm"
+    },
+    {
+     "name": "FDA Orange Book, NDA 201848 patents and exclusivity",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=201848&Appl_type=N"
+    },
+    {
+     "name": "10-K for 2025 (market size, trials, pricing agreements)",
+     "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026012019/dcth-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-02-25",
+   "dateLabel": "2027-02 estimate",
+   "certainty": "estimated",
+   "event": "Q4 and full-year 2026 results with 2027 guidance (2026 revenue guided to $115M to $117M), about late February 2027; Phase 2 colorectal readout by end of 2027",
+   "assetId": "hepzato-kit-uveal-melanoma-with-1",
+   "importance": "medium",
+   "type": "Commercial update",
+   "posPct": 60,
+   "winLooksLike": "Check procedures per center and realized net revenue after reimbursement adjustments. Compare eligibility with systemic melanoma therapies.",
+   "sourceUrl": "https://investors.delcath.com/node/19206"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 0,
+  "annualBasis": "Assume commercial margins absorb operating overhead. Additional costs would reduce equity value.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "Q3 2026 results · investors.delcath.com",
+   "url": "https://investors.delcath.com/node/19206"
+  },
+  {
+   "name": "10-Q for the quarter ended 30 Sep 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026071915/dcth-20260930.htm"
+  },
+  {
+   "name": "Press release of 9 Nov 2026 (Q3 2026 results and 2026 guidance)",
+   "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026071894/dcth-q32026erex991.htm"
+  },
+  {
+   "name": "FDA Orange Book, NDA 201848 patents and exclusivity",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=201848&Appl_type=N"
+  },
+  {
+   "name": "10-K for 2025 (market size, trials, pricing agreements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/872912/000162828026012019/dcth-20251231.htm"
+  }
+ ],
+ "_verified": false
+}

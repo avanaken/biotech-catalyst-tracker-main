@@ -1,0 +1,182 @@
+{
+ "ticker": "HALO",
+ "name": "Halozyme Therapeutics Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "profitable_commercial",
+ "oneLiner": "A high-margin royalty business growing with subcutaneous launches, guiding 2026 revenue of 1.86 to 1.925bn and about 1bn of operating income, but carrying about 2.2bn net debt and facing Merck patent litigation and a post-2030 royalty cliff.",
+ "whyOnList": "Separate royalty growth from upfront fees. Assess the switch from intravenous biologics and exposure to rival delivery technologies.",
+ "therapeuticAreas": [
+  "Subcutaneous co-formulations across oncology and immunology"
+ ],
+ "market": {
+  "price": 100.95,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 11508.3,
+  "sharesBasicM": 114,
+  "sharesDilutedM": 120,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 1070,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 3280,
+  "debtNote": "",
+  "ltmRevenueUSDm": 1800,
+  "runwayGuidance": ""
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None",
+ "thesis": {
+  "bull": [
+   "Annualized Q3 2026 royalty revenue of about 1.36bn divided by an assumed blended royalty of about 4 percent gives roughly 34bn of partner sales today; growth from new launches to about 40bn before Darzalex-type patent expiries"
+  ],
+  "bear": [
+   "Separate royalty growth from upfront fees. Assess the switch from intravenous biologics and exposure to rival delivery technologies.",
+   "Merck patent challenge to the MDASE-based Keytruda subcutaneous product and royalty erosion on Darzalex Faspro after the early 2030s."
+  ],
+  "keyDebate": "Separate royalty growth from upfront fees. Assess the switch from intravenous biologics and exposure to rival delivery technologies."
+ },
+ "assets": [
+  {
+   "id": "enhanze-royalty-stream-subcutaneous-co-form-1",
+   "drug": "ENHANZE royalty stream (Darzalex Faspro, Phesgo, Ocrevus Zunovo, Vyvgart Hytrulo, Opdivo Qvantig, Rybrevant Faspro etc.)",
+   "indication": "Subcutaneous co-formulations across oncology and immunology",
+   "modality": "biologic",
+   "target": "Hyaluronidase",
+   "mechanism": "Hyaluronidase",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Partners (J&J, Roche, BMS, argenx and others) sell; Halozyme earns a blended royalty of about 4 percent of end-market sales",
+   "econType": "royalty",
+   "econNote": "Partners (J&J, Roche, BMS, argenx and others) sell; Halozyme earns a blended royalty of about 4 percent of end-market sales",
+   "netMarginPct": 3.8,
+   "peakSalesUSDm": 40000,
+   "peakSalesBasis": "Annualized Q3 2026 royalty revenue of about 1.36bn divided by an assumed blended royalty of about 4 percent gives roughly 34bn of partner sales today; growth from new launches to about 40bn before Darzalex-type patent expiries",
+   "currentAnnualSalesUSDm": 34000,
+   "launchYear": 2020,
+   "yearsToPeak": 4,
+   "loeYear": 2032,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Marketed royalty stream; Q3 2026 royalty revenue up 44 percent year on year; the Merck Keytruda Qlex patent dispute is a risk not priced into the figure",
+   "keyTrial": "",
+   "efficacy": "",
+   "safety": "",
+   "evidenceGaps": "Separate royalty growth from upfront fees. Assess the switch from intravenous biologics and exposure to rival delivery technologies.",
+   "nextCatalyst": "Q4 2026 results with 2027 guidance and Merck patent litigation updates",
+   "competition": "Separate royalty growth from upfront fees. Assess the switch from intravenous biologics and exposure to rival delivery technologies.",
+   "risks": [
+    "Separate royalty growth from upfront fees. Assess the switch from intravenous biologics and exposure to rival delivery technologies."
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results · ir.halozyme.com",
+     "url": "https://ir.halozyme.com/financials/quarterly-results/default.aspx"
+    },
+    {
+     "name": "StockAnalysis HALO statistics",
+     "url": "https://stockanalysis.com/stocks/halo/statistics/"
+    },
+    {
+     "name": "StockAnalysis HALO overview and news",
+     "url": "https://stockanalysis.com/stocks/halo/"
+    }
+   ]
+  },
+  {
+   "id": "proprietary-products-and-device-specialty-products-d-2",
+   "drug": "Proprietary products and device (Hylenex, Xyosted, auto-injectors, Elektrofi)",
+   "indication": "Specialty products, drug delivery devices and contract revenue",
+   "modality": "small molecule",
+   "target": "Drug delivery",
+   "mechanism": "Drug delivery",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Wholly owned products and device sales; non-royalty revenue is the roughly 150m a quarter above royalties (including contract revenue)",
+   "econType": "owned",
+   "econNote": "Wholly owned products and device sales; non-royalty revenue is the roughly 150m a quarter above royalties (including contract revenue)",
+   "netMarginPct": 40,
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Q3 2026 non-royalty revenue of about 152m a quarter, annualized to about 600m, with modest growth",
+   "currentAnnualSalesUSDm": 600,
+   "launchYear": 2005,
+   "yearsToPeak": 3,
+   "loeYear": 2032,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Marketed",
+   "keyTrial": "",
+   "efficacy": "",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Marketed"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results · ir.halozyme.com",
+     "url": "https://ir.halozyme.com/financials/quarterly-results/default.aspx"
+    },
+    {
+     "name": "StockAnalysis HALO statistics",
+     "url": "https://stockanalysis.com/stocks/halo/statistics/"
+    },
+    {
+     "name": "StockAnalysis HALO overview and news",
+     "url": "https://stockanalysis.com/stocks/halo/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-02-24",
+   "windowEnd": "2027-02-24",
+   "dateLabel": "2027-02 estimate",
+   "certainty": "estimated",
+   "event": "Q4 2026 results with 2027 guidance and Merck patent litigation updates",
+   "assetId": "enhanze-royalty-stream-subcutaneous-co-form-1",
+   "importance": "medium",
+   "type": "Commercial update",
+   "posPct": 60,
+   "winLooksLike": "Separate royalty growth from upfront fees. Assess the switch from intravenous biologics and exposure to rival delivery technologies.",
+   "sourceUrl": "https://ir.halozyme.com/financials/quarterly-results/default.aspx"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 0,
+  "annualBasis": "Assume commercial margins absorb operating overhead. Additional costs would reduce equity value.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "Q3 2026 results · ir.halozyme.com",
+   "url": "https://ir.halozyme.com/financials/quarterly-results/default.aspx"
+  },
+  {
+   "name": "StockAnalysis HALO statistics",
+   "url": "https://stockanalysis.com/stocks/halo/statistics/"
+  },
+  {
+   "name": "StockAnalysis HALO overview and news",
+   "url": "https://stockanalysis.com/stocks/halo/"
+  }
+ ],
+ "_verified": false
+}

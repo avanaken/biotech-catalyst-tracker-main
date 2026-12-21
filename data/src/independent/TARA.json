@@ -1,0 +1,77 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Protara Therapeutics, Inc.",
+  "drug": "TARA-002 in BCG-unresponsive bladder cancer",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 143.1,
+  "debt": 0,
+  "adjustment": -26.75,
+  "shares": 63.37,
+  "current": 0,
+  "launch": 2029,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    70,
+    315,
+    770
+  ],
+  "margin": [
+    44,
+    57,
+    66
+  ],
+  "spend": 77,
+  "fixed": 82,
+  "erosion": [
+    2039,
+    2041,
+    2043
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    16,
+    39,
+    63
+  ],
+  "fallback": 128,
+  "unit": 70000,
+  "basis": "Intravesical treatment courses",
+  "bridge": "Starting liquidity $143.1M (2026-09), less $0M in debt and claims. Deduct the $8.75M November manufacturing purchase once. I assume $18M of cash use through year-end 2026. 63.37M shares on the tracker’s share basis.",
+  "evidence": "The interim cohort showed 35 complete responses among 56 evaluable patients. The 12-month estimate of 43% uses a smaller denominator. Comparisons with LEGEND are indirect.",
+  "thesis": "A durable response could give this product a place in a crowded clinic. A later launch makes switching from established choices a serious hurdle.",
+  "watch": "Require the final registrational population, recurrence data and manufacturing readiness. Check enrollment against the planned filing timetable.",
+  "economics": "The $315M base peak represents about 4,500 annual units at an assumed $70,000 net each. The base case assumes 450 practices average ten starts per year. Wider BCG-naive use is limited to the upside. I reserve for production and licensing, with no independent choline credit.",
+  "method": "I use 39% odds of a commercial launch. Failure consumes $128M in present value, including work through a decision and wind-down. I model 5 years to peak, with 43% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $77M in 2027 toward $82M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Protara Therapeutics Announces Third Quarter 2026 Financial Results and Provides a Business ",
+      "https://protaratx.gcs-web.com/news-releases/news-release-details/protara-therapeutics-announces-third-quarter-2026-financial"
+    ],
+    [
+      "Protara 10-Q for the quarter ended 30 Sep 2026",
+      "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+    ],
+    [
+      "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+      "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+    ],
+    [
+      "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
+      "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+    ],
+    [
+      "Protara Third Quarter 2026 Financial Results and Business Update",
+      "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update"
+    ],
+    [
+      "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
+      "https://clinicaltrials.gov/study/NCT05951179"
+    ]
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Enanta Pharmaceuticals Inc.",
+  "drug": "Zelicapavir in respiratory syncytial virus",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 194.5,
+  "debt": 0,
+  "adjustment": -11,
+  "shares": 29.2,
+  "current": 0,
+  "launch": 2030,
+  "years": 5,
+  "tail": "small",
+  "peak": [
+    104,
+    624,
+    1560
+  ],
+  "margin": [
+    56,
+    69,
+    76
+  ],
+  "spend": 86,
+  "fixed": 95,
+  "erosion": [
+    2038,
+    2040,
+    2042
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    9,
+    27,
+    52
+  ],
+  "fallback": 152,
+  "other": [
+    45,
+    70,
+    105
+  ],
+  "unit": 520,
+  "basis": "Seasonal RSV treatment courses",
+  "bridge": "Starting liquidity $194.5M (2026-09), less $0M in debt and claims. The OMERS royalty transfer is captured in reduced royalty receipts. I exclude its accounting liability from borrowings and do not use future royalties as immediate cash. I assume $11M of cash use through year-end 2026. 29.2M shares on the tracker’s share basis.",
+  "evidence": "The LOTUS pediatric study and the RESOLVE high-risk adult study address different groups. AbbVie royalties remain a source of cash but OMERS receives 54.5% through mid-2032 subject to a cap.",
+  "thesis": "The key challenge is reaching high-risk patients soon enough to treat. A short diagnosis window could cap uptake even if the drug is effective.",
+  "watch": "Check pediatric symptom relief separately from viral load, and adult progression outcomes. Track the time from symptoms to treatment and the actual royalties retained.",
+  "economics": "The $624M base peak represents about 1,200,000 annual units at an assumed $520 net each. I assume 1.2M courses annually across age groups. Other value of $70M in base approximates the after-tax present value of retained receipts at a $52M starting gross pace declining about 10% annually, with partial reversion after mid-2032. No litigation award.",
+  "method": "I use 27% odds of a commercial launch. Failure consumes $152M in present value, including work through a decision and wind-down. I model 5 years to peak, with 31% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $86M in 2027 toward $95M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-K",
+      "https://ir.enanta.com/static-files/6fc546d4-0ba0-4ff9-837d-2f521a4c566c#page=75"
+    ],
+    [
+      "10-K",
+      "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/enta-20260930.htm"
+    ],
+    [
+      "Q3 2026 results · ir.enanta.com",
+      "https://ir.enanta.com/news-releases/news-release-details/enanta-pharmaceuticals-reports-financial-results-its-fiscal-48"
+    ],
+    [
+      "StockAnalysis ENTA",
+      "https://stockanalysis.com/stocks/enta/"
+    ],
+    [
+      "StockAnalysis ENTA statistics",
+      "https://stockanalysis.com/stocks/enta/statistics/"
+    ]
+  ]
+}

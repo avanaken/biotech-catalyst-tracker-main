@@ -1,0 +1,231 @@
+{
+ "ticker": "VCEL",
+ "name": "Vericel Corporation",
+ "exchange": "NasdaqGM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "profitable_commercial",
+ "oneLiner": "Q3 MACI revenue reached $67.4M, up 21% year over year.",
+ "whyOnList": "Track MACI procedure volumes, surgical access and growth relative to other cartilage repair options.",
+ "therapeuticAreas": [
+  "Cartilage defects of the knee"
+ ],
+ "market": {
+  "price": 61.15,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 3118.65,
+  "sharesBasicM": 51,
+  "sharesDilutedM": 53,
+  "sharesNote": "Diluted estimate from the underlying research. ",
+  "cashUSDm": 170.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": 324.2,
+  "runwayGuidance": ""
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "Q3 2026 growth of about 25%, company FY26 revenue guide of 344M to 346M and consensus 2032 revenue near 1B for the whole company"
+  ],
+  "bear": [
+   "Track MACI procedure volumes, surgical access and growth relative to other cartilage repair options."
+  ],
+  "keyDebate": "Track MACI procedure volumes, surgical access and growth relative to other cartilage repair options."
+ },
+ "assets": [
+  {
+   "id": "maci-cartilage-defects-of-1",
+   "drug": "MACI (knee, incl. MACI Arthro)",
+   "indication": "Cartilage defects of the knee",
+   "modality": "cell or gene therapy",
+   "target": "Autologous chondrocytes",
+   "mechanism": "Autologous chondrocytes",
+   "stage": "Approved",
+   "stageDetail": "Q3 MACI revenue reached $67.4M, up 21% year over year.",
+   "rights": "Vericel makes and sells in the US; wholly owned",
+   "econType": "owned",
+   "econNote": "Vericel makes and sells in the US; wholly owned",
+   "netMarginPct": 40,
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "Q3 2026 growth of about 25%, company FY26 revenue guide of 344M to 346M and consensus 2032 revenue near 1B for the whole company",
+   "currentAnnualSalesUSDm": 210,
+   "launchYear": 2017,
+   "yearsToPeak": 8,
+   "loeYear": 2036,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Marketed",
+   "keyTrial": "",
+   "efficacy": "Q3 MACI revenue reached $67.4M, up 21% year over year.",
+   "safety": "",
+   "evidenceGaps": "Track MACI procedure volumes, surgical access and growth relative to other cartilage repair options.",
+   "nextCatalyst": "Q4 2026 results and 2027 guidance",
+   "competition": "Track MACI procedure volumes, surgical access and growth relative to other cartilage repair options.",
+   "risks": [
+    "Track MACI procedure volumes, surgical access and growth relative to other cartilage repair options."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · investors.vcel.com",
+     "url": "https://investors.vcel.com/news-releases/news-release-details/vericel-reports-third-quarter-2026-financial-results-and-raises"
+    },
+    {
+     "name": "StockAnalysis VCEL statistics",
+     "url": "https://stockanalysis.com/stocks/vcel/statistics/"
+    },
+    {
+     "name": "StockAnalysis VCEL news",
+     "url": "https://stockanalysis.com/stocks/vcel/"
+    }
+   ]
+  },
+  {
+   "id": "maci-ankle-talar-cartilage-defe-2",
+   "drug": "MACI Ankle",
+   "indication": "Talar cartilage defects of the ankle",
+   "modality": "cell or gene therapy",
+   "target": "Autologous chondrocytes",
+   "mechanism": "Autologous chondrocytes",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 40,
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "Estimate from knee analog and ankle patient numbers; not company guidance",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 5,
+   "loeYear": 2036,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 60,
+   "posRationale": "Phase 3 (MASCOT) of an already approved product in a new joint; stage and timing from memory No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 3 (MASCOT) of an already approved product in a new joint; stage and timing from memory",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 3 (MASCOT) of an already approved product in a new joint; stage and timing from memory"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · investors.vcel.com",
+     "url": "https://investors.vcel.com/news-releases/news-release-details/vericel-reports-third-quarter-2026-financial-results-and-raises"
+    },
+    {
+     "name": "StockAnalysis VCEL statistics",
+     "url": "https://stockanalysis.com/stocks/vcel/statistics/"
+    },
+    {
+     "name": "StockAnalysis VCEL news",
+     "url": "https://stockanalysis.com/stocks/vcel/"
+    }
+   ]
+  },
+  {
+   "id": "epicel-and-nexobrid-severe-burns-3",
+   "drug": "Epicel and NexoBrid (burn care)",
+   "indication": "Severe burns",
+   "modality": "biologic",
+   "target": "Burn wound repair",
+   "mechanism": "Burn wound repair",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "Vericel sells; Epicel is a humanitarian-use device, NexoBrid is licensed from MediWound",
+   "econType": "mixed",
+   "econNote": "Vericel sells; Epicel is a humanitarian-use device, NexoBrid is licensed from MediWound",
+   "netMarginPct": 35,
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "Burn care ran at about 130M a year (FY26 revenue less MACI estimate) with double-digit growth",
+   "currentAnnualSalesUSDm": 130,
+   "launchYear": 2019,
+   "yearsToPeak": 6,
+   "loeYear": 2035,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Marketed",
+   "keyTrial": "",
+   "efficacy": "Marketed",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Marketed"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · investors.vcel.com",
+     "url": "https://investors.vcel.com/news-releases/news-release-details/vericel-reports-third-quarter-2026-financial-results-and-raises"
+    },
+    {
+     "name": "StockAnalysis VCEL statistics",
+     "url": "https://stockanalysis.com/stocks/vcel/statistics/"
+    },
+    {
+     "name": "StockAnalysis VCEL news",
+     "url": "https://stockanalysis.com/stocks/vcel/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-02-26",
+   "dateLabel": "2027-02 estimate",
+   "certainty": "estimated",
+   "event": "Q4 2026 results and 2027 guidance",
+   "assetId": "maci-cartilage-defects-of-1",
+   "importance": "medium",
+   "type": "Commercial update",
+   "posPct": 55,
+   "winLooksLike": "Track MACI procedure volumes, surgical access and growth relative to other cartilage repair options.",
+   "sourceUrl": "https://investors.vcel.com/news-releases/news-release-details/vericel-reports-third-quarter-2026-financial-results-and-raises"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 0,
+  "annualBasis": "Assume commercial margins absorb operating overhead. Additional costs would reduce equity value.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · investors.vcel.com",
+   "url": "https://investors.vcel.com/news-releases/news-release-details/vericel-reports-third-quarter-2026-financial-results-and-raises"
+  },
+  {
+   "name": "StockAnalysis VCEL statistics",
+   "url": "https://stockanalysis.com/stocks/vcel/statistics/"
+  },
+  {
+   "name": "StockAnalysis VCEL news",
+   "url": "https://stockanalysis.com/stocks/vcel/"
+  }
+ ],
+ "_verified": false
+}

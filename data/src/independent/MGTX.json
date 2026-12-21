@@ -1,0 +1,82 @@
+{
+  "asOf": "2026-12-15",
+  "name": "MeiraGTx Holdings plc",
+  "drug": "Bota-vec for X-linked retinitis pigmentosa",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 184.65,
+  "debt": 121.9,
+  "adjustment": -37,
+  "shares": 97.7,
+  "current": 0,
+  "launch": 2028,
+  "years": 4,
+  "tail": "biologic",
+  "peak": [
+    95,
+    380,
+    950
+  ],
+  "margin": [
+    39,
+    56,
+    66
+  ],
+  "spend": 143,
+  "fixed": 84,
+  "erosion": [
+    2034,
+    2036,
+    2038
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    17,
+    42,
+    66
+  ],
+  "fallback": 150,
+  "other": [
+    35,
+    180,
+    425
+  ],
+  "unit": 475000,
+  "basis": "New XLRP courses",
+  "bridge": "Starting liquidity $184.65M (2026-09), less $121.9M in debt and claims. Use the September net note liability. The old facility was repaid. Keep receivables and future milestone payments out of cash. I assume $37M of cash use through year-end 2026. 97.7M shares on the tracker’s share basis.",
+  "evidence": "The company targets an EMA filing in December and a full US application in Q1 2027. Separately, Lilly licensed AAV-AIPL1. Neither anticipated milestones nor submission plans secure a launch.",
+  "thesis": "Near-term filing plans give the eye program a chance to reach patients. The size of the referral pool and the regulator’s assessment of the functional evidence are decisive.",
+  "watch": "Confirm both filings, how regulators assess vision and mobility endpoints, and actual Hologen receipts. Review the salivary gland program as a separate opportunity.",
+  "economics": "The $380M base peak represents about 800 annual units at an assumed $475,000 net each. Base peak assumes 40 sites delivering 20 new treatment courses each year. I include $180M of other value in base, with $60M discounted for Hologen collection risk, $40M for Lilly contingencies and $80M for the remaining pipeline. None funds the launch until collected.",
+  "method": "I use 42% odds of a commercial launch. Failure consumes $150M in present value, including work through a decision and wind-down. I model 4 years to peak, with 44% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $143M in 2027 toward $84M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/mgtx-20260930x10q.htm"
+    ],
+    [
+      "MeiraGTx Reports Third Quarter 2026 Financial and Operational Results",
+      "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
+    ],
+    [
+      "Q3 2026 results · www.sec.gov",
+      "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
+    ],
+    [
+      "September SEC filing",
+      "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/0001104659-26-125914-index.htm"
+    ],
+    [
+      "StockAnalysis MGTX",
+      "https://stockanalysis.com/stocks/mgtx/"
+    ],
+    [
+      "MeiraGTx Q3 2026 results (Finviz)",
+      "https://finviz.com/news/421643/meiragtx-reports-third-quarter-2026-financial-and-operational-results"
+    ]
+  ]
+}

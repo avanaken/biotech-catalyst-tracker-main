@@ -247,5 +247,1369 @@
       ]
     ],
     "date": "2026-12-14"
+  },
+  "GERN": {
+    "driver": "I need roughly $385M peak sales at the December 15 close. The base case is $375M. I count the secured loan and charge tiered royalties against US sales as they occur.",
+    "test": "Compare new starts and repeat orders with quarterly net sales. Two quarters below $60M or annual spending still above $220M after restructuring would make the base case harder to justify.",
+    "clinical": 4,
+    "commercial": 4,
+    "competition": 3,
+    "confidence": 4,
+    "finance": 4,
+    "rationale": "In IMerge, 39.8% on imetelstat versus 15% on placebo achieved at least eight weeks of transfusion independence. Cytopenias can interrupt treatment. Q3 sales of $60.1M grew about 5% sequentially against 10% volume growth. Geron stopped the myelofibrosis program in October.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "FDA approval and IMerge endpoints",
+        "https://www.fda.gov/drugs/cancer-approvals/fda-approves-imetelstat-low-intermediate-1-risk-myelodysplastic-syndromes-transfusion-dependent"
+      ],
+      [
+        "Q3 operating results and restructuring",
+        "https://ir.geron.com/news-releases/news-release-details/geron-corporation-reports-third-quarter-2026-financial-results"
+      ],
+      [
+        "September 10-Q and financing agreements",
+        "https://www.sec.gov/Archives/edgar/data/886744/000088674426000041/gern-20260930.htm"
+      ],
+      [
+        "ASH 2026 update",
+        "https://ir.geron.com/news-releases/news-release-details/geron-corporation-announces-six-presentations-ash-2026-highlight"
+      ]
+    ]
+  },
+  "ACET": {
+    "driver": "A positive renal signal leaves manufacturing, pivotal development and years of financing ahead. The launch case alone needs about $341M in equity. A partner could change both the cost and the value retained.",
+    "test": "In Q1 2027 look for one-year outcomes across roughly 22 patients, a clear renal trial design and feedback on broader lupus development. Compare financing terms with the assumed discounted equity raise.",
+    "clinical": 2,
+    "commercial": 3,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "At the August 28 cutoff, 22 lupus patients had at least six months of follow-up and 13 had reached a year. At one year 50% of evaluable nephritis patients achieved complete renal response. The uncontrolled design and short follow-up limit confidence. Grade 3 or worse infections occurred in 8.3% of safety patients.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm"
+      ],
+      [
+        "November financial and regulatory update",
+        "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+      ],
+      [
+        "September prula-cel clinical results",
+        "https://investor.adicetbio.com/news-releases/news-release-details/adicet-bio-announces-positive-safety-and-efficacy-data-prula-cel/"
+      ]
+    ]
+  },
+  "PRQR": {
+    "driver": "I assign no value to additional platform deals. Activity in healthy volunteers is several steps from a meaningful outcome in children. The lead program faces substantial dilution even if the biomarkers improve.",
+    "test": "Compare the expected early January 2027 AX-0811 biomarkers with AX-0810. Then check the planned pediatric study in China and whether regulators support the mid-2027 Phase 2 design.",
+    "clinical": 1,
+    "commercial": 2,
+    "competition": 4,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "AX-0810 changed three bile acid biomarkers in a Phase 1 study of 33 healthy participants. AX-0811 targets the same transporter, NTCP. Two Phase 1 cohorts have enrolled, and its proposed potency advantage still needs human confirmation. Children would need meaningful clinical benefit, ideally longer survival with their own liver.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "December AX-0810 results and AX-0811 status",
+        "https://www.proqr.com/press-releases/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease"
+      ],
+      [
+        "Q3 operating update and runway",
+        "https://www.proqr.com/press-releases/proqr-announces-third-quarter-2026-operating-and-financial-results"
+      ],
+      [
+        "September financial statements",
+        "https://www.sec.gov/Archives/edgar/data/1612940/000110465926125795/prqr-20260930xex99d1.htm"
+      ],
+      [
+        "Worldwide patient estimate, slide 13",
+        "https://www.proqr.com/files/2026-05/ProQR-Corporate-Presentation_0.pdf#page=13"
+      ]
+    ]
+  },
+  "LKFT": {
+    "driver": "Projected cash covers most of the current valuation. Keymed obligations reduce the Gilead royalty retained in my base case to 16% before internal costs. Large response percentages have to translate into durable treatment demand.",
+    "test": "Look for 2027 registrational trial starts, sustained responses after B cell recovery, infections and retreatment. Reconcile actual cash use against management’s projection of at least €1.6B remaining after funding to first approval.",
+    "clinical": 3,
+    "commercial": 3,
+    "competition": 4,
+    "confidence": 3,
+    "finance": 5,
+    "rationale": "At ASH, 25 of 26 evaluable immune thrombocytopenia patients responded. Of those, 21 remained in response. Follow-up among all 29 was a median 170 days. All 11 evaluable autoimmune hemolytic anemia patients responded, six still responding. Small uncontrolled cohorts leave durability and retreatment uncertain.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "ASH 2026 follow-up and denominators",
+        "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-presents-updated-gamgertamig-data-at-the-2026-american-society-of-hematology-meeting/"
+      ],
+      [
+        "Gilead and Keymed rights and costs",
+        "https://reports.lakefrontbio.com/2026/q2/en/financial-statements/notes/summary-of-significant-transactions.html"
+      ],
+      [
+        "Q3 cash outlook and repurchases",
+        "https://lakefrontbio.com/press-releases/lakefront-biotherapeutics-reports-nine-months-2026-financial-results-and-provides-business-update/"
+      ],
+      [
+        "August share denominator",
+        "https://lakefrontbio.com/press-releases/lakefront-receives-transparency-notification-from-bank-of-america-2/"
+      ]
+    ]
+  },
+  "NKTX": {
+    "driver": "The convenience of a stocked cell product could matter. The small cohorts give limited information about retreatment, and an assumed $406M financing need absorbs much of the payoff on success.",
+    "test": "In H1 2027 check longer follow-up, rescue therapy, retreatment and the proposed registration strategy. A partner or a higher financing price could substantially reduce dilution.",
+    "clinical": 2,
+    "commercial": 3,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "In Ntrust-2, five of six myositis patients with at least three months of follow-up in the higher cohort achieved moderate or major improvement on the Total Improvement Score. One responder subsequently received steroids and immunoglobulin outside the protocol. Six of seven systemic sclerosis patients in that cohort met rCRISS-25 by day 90. Both groups were uncontrolled. No cytokine release syndrome was observed, though preconditioning caused blood count abnormalities.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q including liquidity and share counts",
+        "https://www.sec.gov/Archives/edgar/data/1787400/000178740026000021/nktx-20260930.htm"
+      ],
+      [
+        "Nkarta Ntrust-2 myositis and systemic sclerosis results",
+        "https://ir.nkartatx.com/news-releases/news-release-details/nkarta-announces-initial-clinical-data-nkx019-myositis-and/"
+      ],
+      [
+        "Nkarta November 8-K and clinical update",
+        "https://ir.nkartatx.com/static-files/c16ee7fb-190e-44d7-8a5a-687c0c5ebcda#page=35"
+      ]
+    ]
+  },
+  "FATE": {
+    "driver": "I use kidney outcomes to value FT819 and give no premium for other indications. An expansion of durable renal benefit or partner funding would matter most.",
+    "test": "Check complete renal responses at one year in RECLAIM-LN, including dropouts and patients who resumed immunosuppression.",
+    "clinical": 2,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "Both nephritis patients with six months of follow-up responded. The wider autoimmune safety series of 29 patients cannot establish renal durability.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Fate Therapeutics Reports Third Quarter 2026 Financial Results and Business Updates",
+        "https://ir.fatetherapeutics.com/news-releases/news-release-details/fate-therapeutics-reports-third-quarter-2026-financial-results"
+      ],
+      [
+        "Fate Therapeutics Q3 2026 results release (cash, shares, preferred, programmes)",
+        "https://biospace.com/press-releases/fate-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates"
+      ],
+      [
+        "StockAnalysis FATE price history (close 10 Dec 2026 $0.99)",
+        "https://stockanalysis.com/stocks/fate/history/"
+      ],
+      [
+        "StockAnalysis quote page",
+        "https://stockanalysis.com/stocks/fate/"
+      ]
+    ]
+  },
+  "SANA": {
+    "driver": "A scalable islet product is a different commercial proposition from the initial donor experience. My long development period makes financing the principal source of downside.",
+    "test": "Require human C-peptide, lower external insulin requirements and durable graft function with the intended product. Track funding before those data.",
+    "clinical": 1,
+    "commercial": 2,
+    "competition": 4,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "The early transplant experience uses donor islets. It does not establish the efficacy of manufactured SC451 cells. The separate lymphoma program has a different clinical test.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Sana Biotechnology Reports Third Quarter 2026 Financial Results and Business Updates",
+        "https://sana.gcs-web.com/news-releases/news-release-details/sana-biotechnology-reports-third-quarter-2026-financial-results"
+      ],
+      [
+        "Sana Q3 2026 results release (cash, cash use, contingent liabilities, timelines)",
+        "https://biospace.com/press-releases/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates"
+      ],
+      [
+        "StockAnalysis SANA statistics (299.63M shares)",
+        "https://stockanalysis.com/stocks/sana/statistics/"
+      ],
+      [
+        "StockAnalysis SANA price history (close 10 Dec 2026 $2.45)",
+        "https://stockanalysis.com/stocks/sana/history/"
+      ]
+    ]
+  },
+  "XNCR": {
+    "driver": "I require maintenance benefit in a competitive antibody class. Royalties and oncology support the company but do not eliminate the need for expensive pivotal trials.",
+    "test": "Compare randomized remission and endoscopic outcomes with placebo, then check durability near the end of the dosing interval.",
+    "clinical": 3,
+    "commercial": 3,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 3,
+    "rationale": "The clinical program tests TL1A blockade. Kidney cancer responses with XmAb819 are separate evidence. Five confirmed responses among 11 evaluable patients at one dose do not validate the bowel disease asset.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1326732/000132673226000063/xncr-20260930.htm"
+      ],
+      [
+        "Xencor Q3 2026 results release (5 Nov 2026)",
+        "https://biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results"
+      ],
+      [
+        "stockanalysis.com XNCR price history (close 10 Dec 2026)",
+        "https://stockanalysis.com/stocks/xncr/history/"
+      ],
+      [
+        "stockanalysis.com XNCR statistics (shares, TTM cash flow, target)",
+        "https://stockanalysis.com/stocks/xncr/statistics/"
+      ]
+    ]
+  },
+  "ACRS": {
+    "driver": "I limit dual-blockade sales until symptomatic relief is demonstrated. The separate TSLP failure reduces confidence in attributing benefit to either component.",
+    "test": "Check randomized swallowing symptoms alongside tissue response. Require a clear advantage before including substantial asthma sales.",
+    "clinical": 2,
+    "commercial": 3,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "Early dermatitis and asthma studies showed activity. The separate anti-TSLP antibody bosakitug missed its Phase 2 dermatitis endpoint. Neither result establishes efficacy in eosinophilic esophagitis.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Aclaris Therapeutics Reports Third Quarter 2026 Financial Results and Provides Corporate and",
+        "https://www.globenewswire.com/de/news-release/2026/11/05/3396210/37216/en/aclaris-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-and-clinical-update.html"
+      ],
+      [
+        "Aclaris Q3 2026 results release (5 Nov 2026)",
+        "https://finviz.com/news/416692/aclaris-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-and-clinical-update"
+      ],
+      [
+        "stockanalysis.com ACRS price history (close 10 Dec 2026)",
+        "https://stockanalysis.com/stocks/acrs/history/"
+      ],
+      [
+        "ACRS quote",
+        "https://stockanalysis.com/stocks/acrs/"
+      ]
+    ]
+  },
+  "CMPX": {
+    "driver": "I assume a meaningful chance that a survival study is required. A regulatory path based on current efficacy could shorten the launch timeline and conserve cash.",
+    "test": "Look for written regulatory agreement on the evidence required. Revisit both launch timing and capital needs if a new randomized study is needed.",
+    "clinical": 3,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 3,
+    "rationale": "COMPANION-002 reported 18.0% versus 5.3% response and longer progression-free survival. Overall survival was not statistically significant.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007258/cmpx20260930_10q.htm"
+      ],
+      [
+        "Compass Q3 2026 results release (Nov 2026)",
+        "https://biospace.com/press-releases/compass-therapeutics-reports-2026-third-quarter-financial-results-and-provides-corporate-update"
+      ],
+      [
+        "stockanalysis.com CMPX price history (close 10 Dec 2026)",
+        "https://stockanalysis.com/stocks/cmpx/history/"
+      ],
+      [
+        "stockanalysis.com CMPX statistics (shares, cash flow, target)",
+        "https://stockanalysis.com/stocks/cmpx/statistics/"
+      ]
+    ]
+  },
+  "CNTX": {
+    "driver": "The company needs to convert a small signal into sustained responses before the next equity raise. The current price leaves little room for discounted issuance.",
+    "test": "Count confirmed responses and duration in the expansion cohort alongside withdrawals for toxicity. Check runway before the next readout.",
+    "clinical": 2,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "Two of nine evaluable heavily pretreated ovarian cancer patients had confirmed responses on the weekly schedule. Durability on less frequent treatment remains unknown.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1842952/000162828026072730/cntx-20260930.htm"
+      ],
+      [
+        "Context Q3 2026 results release (10 Nov 2026)",
+        "https://biospace.com/press-releases/context-therapeutics-reports-third-quarter-2026-financial-results-and-pipeline-progress"
+      ],
+      [
+        "stockanalysis.com CNTX price history (close 10 Dec 2026)",
+        "https://stockanalysis.com/stocks/cntx/history/"
+      ],
+      [
+        "stockanalysis.com CNTX statistics (shares, cash flow, target)",
+        "https://stockanalysis.com/stocks/cntx/statistics/"
+      ]
+    ]
+  },
+  "AKTS": {
+    "driver": "I assume meaningful isotope production costs. Uptake after prior Nectin-4 therapy is uncertain despite ample cash for initial human testing.",
+    "test": "Check confirmed responses after enfortumab, duration, marrow and kidney events, and isotope supply in the next update.",
+    "clinical": 1,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 3,
+    "rationale": "NECTINIUM-2 is an early clinical test. Imaging and dosimetry for the separate B7-H3 candidate cannot establish tumor responses for AKY-1189.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Aktis Oncology Reports Third-Quarter Financial Results and Highlights Clinical Trial Progres",
+        "https://investors.aktisoncology.com/news-releases/news-release-details/aktis-oncology-reports-third-quarter-financial-results-and"
+      ],
+      [
+        "Aktis Q3 2026 results release (12 Nov 2026)",
+        "https://finviz.com/news/421632/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress"
+      ],
+      [
+        "stockanalysis.com AKTS price history (close 10 Dec 2026)",
+        "https://stockanalysis.com/stocks/akts/history/"
+      ],
+      [
+        "stockanalysis.com AKTS statistics (shares, target)",
+        "https://stockanalysis.com/stocks/akts/statistics/"
+      ]
+    ]
+  },
+  "CLRB": {
+    "driver": "A high initial response percentage comes from a narrow market. The small remaining capital base makes financing terms unusually important.",
+    "test": "Verify first dosing in the confirmatory study and regulatory acceptance of the filing strategy. Track transfusion requirements and duration of response.",
+    "clinical": 3,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "In 24 post-BTK inhibitor patients the major response rate was 79.2%. Median response duration was 16 months. The small series leaves late cytopenias and comparative benefit open.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Cellectar Biosciences Reports Third Quarter 2026 Financial Results and Provides Corporate Up",
+        "https://www.cellectar.com/investors/news-events/press-releases/detail/402/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
+      ],
+      [
+        "Cellectar Biosciences 10-Q for the quarter ended 30 Sep 2026 (cover shares, pre-funded and tranche warrants, operating cash use, going concern)",
+        "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930x10q.htm"
+      ],
+      [
+        "Cellectar Biosciences Q3 2026 results and corporate updates (BioSpace)",
+        "https://biospace.com/press-releases/cellectar-biosciences-reports-third-quarter-2026-financial-results-and-provides-corporate-updates"
+      ],
+      [
+        "September SEC filing",
+        "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/0001104659-26-124765-index.htm"
+      ]
+    ]
+  },
+  "MOLN": {
+    "driver": "I allow for both isotope distribution and partner economics. Safety in seven patients provides little information on commercial uptake.",
+    "test": "Look for confirmed responses, follow-up beyond the first scan and discontinuations. Recheck savings from the restructuring against the actual cash balance.",
+    "clinical": 2,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "The initial seven treated patients provided a small safety dataset. No dose-limiting toxicities in that group would still leave an important efficacy question.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Molecular Partners Reports Q3 2026 Financial Results, Deepens Focus on Targeted Radiotherapy",
+        "https://investors.molecularpartners.com/news-releases/news-release-details/molecular-partners-reports-q3-2026-financial-results-deepens"
+      ],
+      [
+        "Molecular Partners Q3 2026 results and radiotherapy focus, 29 Oct 2026 (finviz)",
+        "https://finviz.com/news/411092/molecular-partners-reports-q3-2026-financial-results-deepens-focus-on-targeted-radiotherapy"
+      ],
+      [
+        "stockanalysis.com MOLN statistics (shares 38.34M, operating cash flow TTM)",
+        "https://stockanalysis.com/stocks/moln/statistics/"
+      ],
+      [
+        "stockanalysis.com MOLN price history (close 10 Dec 2026 $2.70)",
+        "https://stockanalysis.com/stocks/moln/history/"
+      ]
+    ]
+  },
+  "DTIL": {
+    "driver": "The November financing improves the outlook, but functional cure remains the key evidence gap. I reserve only speculative upside for DMD.",
+    "test": "Track sustained surface antigen loss after treatment, liver safety and the share able to stop background therapy. Review DMD results independently.",
+    "clinical": 2,
+    "commercial": 3,
+    "competition": 4,
+    "confidence": 2,
+    "finance": 3,
+    "rationale": "The dose-escalation update reported viral biomarker declines in a study of 25 people. These changes do not establish a functional cure or broad eligibility for an irreversible edit.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Form 8-K for Precision Biosciences INC filed 11/05/2026",
+        "https://precisionbiosciences.gcs-web.com/static-files/d8b82b00-3f97-4a86-a6b5-8c1f942c40cc#page=2"
+      ],
+      [
+        "Precision BioSciences 10-Q for the quarter ended 30 Sep 2026 (cash, restricted cash, $22.5M loan, cover shares, operating cash use)",
+        "https://www.sec.gov/Archives/edgar/data/1357874/000162828026069092/dtil-20260930.htm"
+      ],
+      [
+        "Precision BioSciences free writing prospectus with ELIMINATE-B data, 5 Nov 2026",
+        "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026070552/precisionbio-fwp11052026.htm"
+      ],
+      [
+        "Precision BioSciences Q3 2026 earnings release (Form 8-K)",
+        "https://www.sec.gov/Archives/edgar/data/0001357874/000162828026069115/q32026earningsrelease_final.htm"
+      ]
+    ]
+  },
+  "EDIT": {
+    "driver": "A large potential market does not guarantee uptake of a permanent edit. I limit use to harder-to-treat patients and require a long safety program.",
+    "test": "Check human LDL change, liver events and persistence beyond the initial visit. Compare against the more reversible options available to these patients.",
+    "clinical": 1,
+    "commercial": 2,
+    "competition": 4,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "The large sustained LDL reductions reported in primates precede human proof. The early clinical study needs to establish both magnitude and safety.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000103/edit-20260930.htm"
+      ],
+      [
+        "Editas Medicine Q3 2026 results and business update (BioSpace)",
+        "https://biospace.com/press-releases/editas-medicine-announces-third-quarter-2026-results-and-business-updates"
+      ],
+      [
+        "ClinicalTrials.gov NCT07894887",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07894887"
+      ],
+      [
+        "September SEC filing",
+        "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000103/0001650664-26-000103-index.htm"
+      ]
+    ]
+  },
+  "SCTX": {
+    "driver": "Reversibility and duration could separate the product from permanent editing. My case leaves out unscheduled collaboration proceeds.",
+    "test": "In the first human update, look for LDL lowering at multiple visits and safety by cohort. Watch for a development partner before a large outcomes study.",
+    "clinical": 1,
+    "commercial": 2,
+    "competition": 4,
+    "confidence": 2,
+    "finance": 3,
+    "rationale": "The first human study is under way. A change in gene expression alone cannot establish a sustained reduction in cardiovascular risk.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Scribe → Scribe Therapeutics Reports Third Quarter 2026 Financial Results and Recent Corpora",
+        "https://www.scribetx.com/newsroom/scribe-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
+      ],
+      [
+        "Scribe Therapeutics 10-Q for the quarter ended 30 Sep 2026 (cover shares, convertible note retired, IPO)",
+        "https://www.sec.gov/Archives/edgar/data/1853921/000119312526458503/sctx-20260930.htm"
+      ],
+      [
+        "Scribe Therapeutics Q3 2026 results and corporate highlights (BioSpace)",
+        "https://biospace.com/press-releases/scribe-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
+      ],
+      [
+        "ClinicalTrials.gov NCT07428473",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07428473"
+      ]
+    ]
+  },
+  "KRRO": {
+    "driver": "I use annual treatment in a narrow group with ongoing crises. The lead needs human validation before the RNA editing platform can support broader value.",
+    "test": "Check whether lower ammonia translates into fewer crises and less rescue care. Durability beyond an initial biochemical change is key.",
+    "clinical": 1,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "Development of KRRO-110 ended. KRRO-121 uses a different application of RNA editing and still needs evidence in affected patients.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1703647/000119312526448550/krro-20260930.htm"
+      ],
+      [
+        "Korro Bio Q3 2026 results and corporate update (BioSpace)",
+        "https://biospace.com/press-releases/korro-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
+      ],
+      [
+        "ClinicalTrials.gov NCT07773246",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07773246"
+      ],
+      [
+        "stockanalysis.com KRRO price history (close 10 Dec 2026 $11.75)",
+        "https://stockanalysis.com/stocks/krro/history/"
+      ]
+    ]
+  },
+  "MGX": {
+    "driver": "Approved prophylaxis limits initial switching and the annual pool of new patients. I assume a short period of peak demand after backlog treatment.",
+    "test": "In INTEGR8, check factor activity, bleeding, steroid use and duration. Require a financing plan before assuming full pivotal enrollment.",
+    "clinical": 1,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "The December update remains preclinical. Clearance to begin testing does not establish sustained factor VIII expression or a reduction in bleeding in people.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Metagenomi Therapeutics Presents Latest Preclinical Data at the 68th American Society of Hem",
+        "https://www.globenewswire.com/news-release/2026/12/14/3421185/0/en/metagenomi-therapeutics-presents-latest-preclinical-data-at-the-68th-american-society-of-hematology-annual-meeting-supporting-clinical-development-of-mgx-001-as-a-potential-one-tim.html"
+      ],
+      [
+        "Metagenomi Q3 2026 results and MGX-001 IND clearance, 10 Nov 2026 (finviz)",
+        "https://finviz.com/news/420506/metagenomi-therapeutics-announces-fda-clearance-of-investigational-new-drug-application-for-mgx-001-and-reports-third-quarter-2026-financial-results"
+      ],
+      [
+        "stockanalysis.com MGX price history (close 10 Dec 2026 $0.51)",
+        "https://stockanalysis.com/stocks/mgx/history/"
+      ],
+      [
+        "stockanalysis.com MGX market cap page ($19.6M on 11 Dec 2026, implying about 37.8M shares; EV shown as -$45.8M)",
+        "https://stockanalysis.com/stocks/mgx/market-cap/"
+      ]
+    ]
+  },
+  "ATRA": {
+    "driver": "I model only retained royalties outside Europe plus the approval milestone. A regulatory setback could leave virtually no money for another filing.",
+    "test": "Check the March 31, 2027 FDA decision, label restrictions and actual timing of any $31M payment from Pierre Fabre.",
+    "clinical": 3,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "ALLELE reported 22 responses in 43 patients without a concurrent control. Two FDA setbacks make the resubmission riskier than a typical filed application.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Atara Biotherapeutics Announces Third Quarter 2026 Financial Results and Operational Progres",
+        "https://investors.atarabio.com/news-events/press-releases/detail/391/atara-biotherapeutics-announces-third-quarter-2026"
+      ],
+      [
+        "Atara 10-Q for the quarter ended 30 Sep 2026",
+        "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125192/tmb-20260930x10q.htm"
+      ],
+      [
+        "Atara Q3 2026 results release (10 Nov 2026)",
+        "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125171/tmb-ex99d1.htm"
+      ],
+      [
+        "Atara prospectus supplement for at-the-market offering (10 Dec 2026)",
+        "https://www.sec.gov/Archives/edgar/data/1604464/000110465926136275/tm2629234-3_424b3.htm"
+      ]
+    ]
+  },
+  "ADAG": {
+    "driver": "The selected colorectal subgroup is narrower than the full refractory market. I wait for comparative evidence before assuming broader use.",
+    "test": "Check response duration, immune toxicity and patient selection in the randomized data before expanding beyond the reported subgroup.",
+    "clinical": 2,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 3,
+    "rationale": "Eight of 26 patients responded at the selected higher dose in a reported nonrandomized subgroup. A randomized dose comparison is enrolled. It does not itself resolve the benefit versus standard care.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Adagene Announces Completion of Enrollment in Randomized Dose Optimization Phase 2 Trial of ",
+        "https://adagene.gcs-web.com/news-releases/news-release-details/adagene-announces-completion-enrollment-randomized-dose"
+      ],
+      [
+        "Adagene 6-K, six months 2026 results and interim financial statements (12 Aug 2026)",
+        "https://www.sec.gov/Archives/edgar/data/1818838/000110465926094468/adag-20260812xex99d2.htm"
+      ],
+      [
+        "Adagene 6-K, updated Phase 1b/2 muzastotug data, data cut 24 Jan 2026 (2 Apr 2026)",
+        "https://www.sec.gov/Archives/edgar/data/1818838/000110465926038858/tm2610619d1_ex99-2.htm"
+      ],
+      [
+        "Adagene 6-K, Phase 2 enrolment complete and Sanofi second closing (9 Nov 2026)",
+        "https://www.sec.gov/Archives/edgar/data/0001818838/000110465926124143/tm2629316d1_6k.htm"
+      ]
+    ]
+  },
+  "GNLX": {
+    "driver": "Financing is likely to matter before or near the randomized data. My case discounts the early response series and excludes the lung program.",
+    "test": "Check the OnPrime randomized progression-free survival result, then the actual terms and date of the next financing.",
+    "clinical": 3,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "VIRO-15 reported a 54% response rate in a 27-patient series that included subsequent chemotherapy. The single-arm design cannot isolate the contribution of Olvi-Vec.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Genelux Corporation",
+        "https://genelux.gcs-web.com/news-releases/news-release-details/genelux-corporation-reports-third-quarter-financial-results-and"
+      ],
+      [
+        "September balance sheet",
+        "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/0001493152-26-052359-index.htm"
+      ],
+      [
+        "Genelux 10-Q for the quarter ended 30 Sep 2026 (filed 16 Nov 2026)",
+        "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+      ],
+      [
+        "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076)",
+        "https://clinicaltrials.gov/study/NCT05281471"
+      ]
+    ]
+  },
+  "ENGN": {
+    "date": "2026-12-16",
+    "driver": "At the December 15 close of $1.88, my revised case requires about $293M peak US sales. A favorable FDA discussion helps filing readiness, while the cost of entering a competitive market and the risk of delay reduce the value to current holders.",
+    "test": "Look for the start of the US biologics application by year-end 2026, completion in H1 2027 and FDA acceptance for review. These are separate events. Check final durability and mid-2027 rinse data separately. Revisit cash use, salesforce commitments and insurance coverage before underwriting a launch.",
+    "clinical": 3,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 3,
+    "rationale": "The 12-month response landmark looks similar to one approved precedent. Adoption is uncertain because other therapies have higher response rates in separate studies. Preliminary October liquidity should help pay for filing, but even on-time commercialization can require new capital.",
+    "sources": [
+      [
+        "LEGEND results and filing guidance · Nov 11",
+        "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-to-Initiate-a-BLA-Submission-for-Detalimogene-by-Year-End-and-Reports-New-Data-from-LEGEND-Trial-Pivotal-Cohort-1-in-BCG-Unresponsive-NMIBC/default.aspx"
+      ],
+      [
+        "LEGEND slides 11–14 · exclusions and censoring",
+        "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
+      ],
+      [
+        "US market scenarios · August 2026",
+        "https://www.sec.gov/Archives/edgar/data/1980845/000119312526344559/engn-ex99_1.htm"
+      ],
+      [
+        "Preliminary October balance · 8-K",
+        "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
+      ],
+      [
+        "Shares, cash use and license terms · July 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
+      ]
+    ]
+  },
+  "TARA": {
+    "driver": "I use the longer follow-up group to constrain adoption. Later entry in bladder cancer is costly even when the initial response looks competitive.",
+    "test": "Require the final registrational population, recurrence data and manufacturing readiness. Check enrollment against the planned filing timetable.",
+    "clinical": 3,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "The interim cohort showed 35 complete responses among 56 evaluable patients. The 12-month estimate of 43% uses a smaller denominator. Comparisons with LEGEND are indirect.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Protara Therapeutics Announces Third Quarter 2026 Financial Results and Provides a Business ",
+        "https://protaratx.gcs-web.com/news-releases/news-release-details/protara-therapeutics-announces-third-quarter-2026-financial"
+      ],
+      [
+        "Protara 10-Q for the quarter ended 30 Sep 2026",
+        "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+      ],
+      [
+        "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+        "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+      ],
+      [
+        "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
+        "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+      ]
+    ]
+  },
+  "IOVA": {
+    "driver": "Sales growth has to support a labor-intensive treatment network. I exclude revenue from unapproved indications and require improving manufacturing utilization.",
+    "test": "Check actual infusions, time to treatment, cost of sales and quarterly operating cash use. Slower conversion from referral to infusion would increase funding needs even if center enrollment grows.",
+    "clinical": 4,
+    "commercial": 4,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 3,
+    "rationale": "Q3 product revenue was $121.5M against $67.5M a year ago. Cost of sales was $48.0M before separately reported depreciation. R&D and selling and administrative costs totaled $87.9M. Operations consumed $137.4M in nine months.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Q3 2026 Form 10-Q, statements and share equivalents",
+        "https://ir.iovance.com/static-files/20eb789d-73c2-4406-aa44-f511f6c36926"
+      ],
+      [
+        "FDA · Amtagvi",
+        "https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/amtagvi"
+      ],
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1425205/000119312526448809/iova-20260930.htm"
+      ]
+    ]
+  },
+  "HALO": {
+    "driver": "I shorten royalty duration as major partner products mature. Extending the best economics through new contracts would support a higher multiple.",
+    "test": "Reconcile royalty growth with partner product sales and contractual step-downs. Check the debt schedule and new device contribution separately from litigation proceeds.",
+    "clinical": 4,
+    "commercial": 5,
+    "competition": 4,
+    "confidence": 3,
+    "finance": 4,
+    "rationale": "Q3 revenue of $493M included $341M of royalties. The corresponding $1.36B annual royalty pace is ahead of the 2026 guidance midpoint. I avoid extrapolating a single quarter of growth.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000145/halo-20260930.htm"
+      ],
+      [
+        "Q3 2026 results · ir.halozyme.com",
+        "https://ir.halozyme.com/financials/quarterly-results/default.aspx"
+      ],
+      [
+        "StockAnalysis HALO statistics",
+        "https://stockanalysis.com/stocks/halo/statistics/"
+      ],
+      [
+        "StockAnalysis HALO overview and news",
+        "https://stockanalysis.com/stocks/halo/"
+      ]
+    ]
+  },
+  "KRYS": {
+    "driver": "The high commercial margin is established. My review includes ongoing research costs and gives no value to successful launches beyond the existing product.",
+    "test": "Track repeat treatment, international net revenue and whether cash generation grows with sales. Revalue the pipeline separately if the eye or skin programs establish durable benefit.",
+    "clinical": 4,
+    "commercial": 5,
+    "competition": 5,
+    "confidence": 3,
+    "finance": 5,
+    "rationale": "Global VYJUVEK sales grew 30% to $127.3M in Q3 at a 94% gross margin. R&D and selling and administrative costs together were about $49M. HALITE-1 enrolled five patients, limiting what a positive signal could establish.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Q3 2026 results and financial statements",
+        "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-third-quarter-2026-financial-and"
+      ],
+      [
+        "FDA · Vyjuvek",
+        "https://www.fda.gov/vaccines-blood-biologics/vyjuvek"
+      ],
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1711279/000171127926000071/krys-20260930.htm"
+      ]
+    ]
+  },
+  "ADMA": {
+    "driver": "I use consolidated plasma performance. Favorable product mix is important because growth across the portfolio trails the lead brand.",
+    "test": "Check total immunoglobulin sales, inventory and operating cash flow alongside ASCENIV. Debt-funded buybacks can lift earnings per share even when operating growth is modest.",
+    "clinical": 4,
+    "commercial": 5,
+    "competition": 3,
+    "confidence": 4,
+    "finance": 4,
+    "rationale": "Q3 ASCENIV sales rose 31% to $124.7M, yet consolidated sales grew only 5% to $141.1M. Gross profit of $99.9M implies a 70.8% margin, up from about 56% a year earlier.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Q3 2026 results and financial statements",
+        "https://www.sec.gov/Archives/edgar/data/1368514/000114036126041959/ef20084542_ex99-1.htm"
+      ],
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1368514/000114036126041977/0001140361-26-041977-index.htm"
+      ],
+      [
+        "FDA · Asceniv",
+        "https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/asceniv"
+      ]
+    ]
+  },
+  "VCEL": {
+    "driver": "I use full-year sales to smooth surgical seasonality and value the MACI and burn franchise together. Higher procedure throughput is the main source of upside.",
+    "test": "Compare biopsy growth with completed implants, gross margin and free cash flow. A wider physician network adds little if conversion to surgery weakens.",
+    "clinical": 4,
+    "commercial": 4,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 4,
+    "rationale": "Q3 revenue grew 26% to $85.4M. MACI contributed $67.4M, up 21%, while Epicel contributed $12.7M. Management guided to $344M–$346M in 2026 sales and approximately 75% gross margin.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Q3 2026 results and financial statements",
+        "https://investors.vcel.com/news-releases/news-release-details/vericel-reports-third-quarter-2026-financial-results-and-raises"
+      ],
+      [
+        "FDA · MACI",
+        "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/maci-autologous-cultured-chondrocytes-porcine-collagen-membrane"
+      ],
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/887359/000162828026070657/0001628280-26-070657-index.htm"
+      ]
+    ]
+  },
+  "MIRM": {
+    "driver": "The case requires expansion outside current rare indications. I count face debt and convert each tranche only when economically dilutive.",
+    "test": "Separate the VANTAGE PBC readout from a potential PSC filing. Check the growth of the existing portfolio and whether underlying expenses fall as a share of sales.",
+    "clinical": 4,
+    "commercial": 4,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 3,
+    "rationale": "Q3 net product sales were $185.7M. The nine-month acquisition charge distorts headline losses. Even excluding it, research and commercial costs remain substantial.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1759425/000175942526000062/mirm-20260930.htm"
+      ],
+      [
+        "Company update · ir.mirumpharma.com",
+        "https://ir.mirumpharma.com/news/news-details/2026/Mirum-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Update/"
+      ],
+      [
+        "StockAnalysis MIRM statistics",
+        "https://stockanalysis.com/stocks/mirm/statistics/"
+      ],
+      [
+        "Mirum Q3 2026 results (Finviz)",
+        "https://finviz.com/news/414670/mirum-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update"
+      ]
+    ]
+  },
+  "IBRX": {
+    "driver": "The larger label is uncertain. Current expense levels and a near-term related-party maturity leave little equity protection at slower uptake.",
+    "test": "Check filing acceptance, the allowed BCG regimen, persistence into maintenance, quarterly cash use and the terms of any related-party refinancing.",
+    "clinical": 4,
+    "commercial": 3,
+    "competition": 2,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "Q3 product revenue was about $49M against $71.5M in R&D alone. A new supplemental application for BCG-naive disease followed randomized data. Its eventual label remains uncertain.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm"
+      ],
+      [
+        "Company update · ir.immunitybio.com",
+        "https://ir.immunitybio.com/news-releases/news-release-details/immunitybio-announces-submission-supplemental-bla-fda-anktiva"
+      ],
+      [
+        "September SEC filing",
+        "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/0001326110-26-000099-index.htm"
+      ],
+      [
+        "StockAnalysis IBRX statistics",
+        "https://stockanalysis.com/stocks/ibrx/statistics/"
+      ]
+    ]
+  },
+  "ADCT": {
+    "driver": "The loan restructuring extends runway. Combination responses have to translate into incremental sales after the royalty obligation.",
+    "test": "Look for controlled development plans and durable remissions. Track actual royalty cash payments and whether standalone sales stabilize.",
+    "clinical": 3,
+    "commercial": 3,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "Quarterly product sales were approximately $21M. LOTIS-7 reported 89% overall and 75% complete response in a single-arm cohort with glofitamab. An incremental benefit cannot be isolated.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "ADC Therapeutics Reports Third Quarter 2026 Financial Results and Provides Operational Updat",
+        "https://ir.adctherapeutics.com/2026-11-09-ADC-Therapeutics-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Operational-Updates?asPDF=1#page=1"
+      ],
+      [
+        "Company update · ir.adctherapeutics.com",
+        "https://ir.adctherapeutics.com/2026-12-14-ADC-Therapeutics-Highlights-Updated-LOTIS-7-Results-in-Relapsed-or-Refractory-Large-B-Cell-Lymphoma-and-ZYNLONTA-R-Monotherapy-Data-in-Marginal-Zone-Lymphoma-at-ASH"
+      ],
+      [
+        "Q3 2026 results · www.sec.gov",
+        "https://www.sec.gov/Archives/edgar/data/1771910/000162828026071899/adct-20260930pressrelease.htm"
+      ],
+      [
+        "10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet, pre-funded warrants, subsequent events)",
+        "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm"
+      ]
+    ]
+  },
+  "RARE": {
+    "driver": "I include net voucher proceeds once and allow the prevalent pool to decline. I require both launch uptake and substantial operating savings.",
+    "test": "Check the launch pace and reimbursement for each new therapy, confirm net voucher proceeds and test whether research expense falls as planned.",
+    "clinical": 4,
+    "commercial": 4,
+    "competition": 4,
+    "confidence": 2,
+    "finance": 3,
+    "rationale": "Q3 revenue was $173M, including $109M of Crysvita. Fayuvi and Genglycos add new markets. Management announced job cuts and the wind-down of GTX-102 following the Aspire failure.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1515673/000119312526333233/rare-20260630.htm"
+      ],
+      [
+        "Ultragenyx Reports Third Quarter 2026 Financial Results, Announces Substantial Expense Reduc",
+        "https://ultragenyx.gcs-web.com/node/19336/pdf#page=1"
+      ],
+      [
+        "Company update · ir.ultragenyx.com",
+        "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
+      ],
+      [
+        "Company update · ir.ultragenyx.com",
+        "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-us-fda-approval-genglycostm-gene-therapy"
+      ]
+    ]
+  },
+  "SRRK": {
+    "driver": "Existing channel fill cannot determine recurring paid patients. I count the voucher sale as financing and model uptake on top of existing treatment.",
+    "test": "Count reimbursed patients, persistence and denials, separating channel fill from new prescriptions. Look for pricing and label differences outside the US.",
+    "clinical": 4,
+    "commercial": 3,
+    "competition": 4,
+    "confidence": 3,
+    "finance": 3,
+    "rationale": "Q3 product revenue of about $0.6M reflects inventory shipments around launch. It gives little information on recurring paid patients. The $205M voucher transaction closed on December 8.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1727196/000119312526454434/srrk-20260930.htm"
+      ],
+      [
+        "Voucher sale closing",
+        "https://scholarrock.gcs-web.com/static-files/8aceee26-8260-4408-b1dd-44528e9e282e#page=3"
+      ],
+      [
+        "Company update · www.sec.gov",
+        "https://www.sec.gov/Archives/edgar/data/1727196/000119312526496036/srrk-20261214.htm"
+      ],
+      [
+        "Company update · investors.scholarrock.com",
+        "https://investors.scholarrock.com/news-releases/news-release-details/scholar-rock-announces-fda-approval-isembyldtm-apitegromab-mstn"
+      ]
+    ]
+  },
+  "ARVN": {
+    "driver": "The clinical program drives incremental value. The licensed product pays a shared royalty, so my view depends on both lymphoma follow-up and commercial execution by Rigel.",
+    "test": "Look for sustained complete responses in larger cohorts and reconcile reported Veppanu royalties with end-market sales. Reassess spending if several combinations advance together.",
+    "clinical": 3,
+    "commercial": 3,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 3,
+    "rationale": "The ASH report included 53% overall response and 33% complete response in an early T-cell lymphoma subgroup. Rigel commercialization proceeds on Veppanu are shared equally with Pfizer.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069464/arvn-20260930.htm"
+      ],
+      [
+        "Company update · www.globenewswire.com",
+        "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
+      ],
+      [
+        "Q3 2026 results · ir.arvinas.com",
+        "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2026-financial-results-and/"
+      ],
+      [
+        "Arvinas Q3 2026 earnings release (SEC)",
+        "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+      ]
+    ]
+  },
+  "ARCT": {
+    "driver": "I give the cystic fibrosis program most of the operating value and exclude recurring collaboration revenue from the terminated agreement.",
+    "test": "Check the full cohort lung function trajectory, treatment discontinuations and tolerability. Require sustained benefit before underwriting a broad pivotal trial.",
+    "clinical": 2,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "ARCT-032 remains in clinical development. The end of the CSL collaboration changes the vaccine economics. I do not assume historical collaboration income recurs.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1768224/000119312526449901/arct-20260930.htm"
+      ],
+      [
+        "Q3 2026 results · arcturustherapeuticsinc.gcs-web.com",
+        "https://arcturustherapeuticsinc.gcs-web.com/news-releases/news-release-details/arcturus-therapeutics-announces-third-quarter-2026-financial"
+      ],
+      [
+        "StockAnalysis ARCT news",
+        "https://stockanalysis.com/stocks/arct/"
+      ],
+      [
+        "StockAnalysis ARCT statistics",
+        "https://stockanalysis.com/stocks/arct/statistics/"
+      ]
+    ]
+  },
+  "OCGN": {
+    "driver": "I model potential note conversion and a finite pool of patients. Results by genotype are critical for the size of the addressable market.",
+    "test": "Check the Phase 3 functional endpoint, missing visits and consistency by genotype. Review cash before a launch, including the potential note conversion.",
+    "clinical": 3,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 1,
+    "rationale": "The pivotal program is testing a modifier therapy across retinitis pigmentosa populations. Regional licensing and provisional authorization in the Bahamas leave the US efficacy test unresolved.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930.htm"
+      ],
+      [
+        "Q3 2026 results · ir.ocugen.com",
+        "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
+      ],
+      [
+        "StockAnalysis OCGN statistics",
+        "https://stockanalysis.com/stocks/ocgn/statistics/"
+      ],
+      [
+        "StockAnalysis OCGN news",
+        "https://stockanalysis.com/stocks/ocgn/"
+      ]
+    ]
+  },
+  "TRDA": {
+    "driver": "The two exon groups share delivery risk. I include the second group as conditional expansion and leave out hypothetical milestone funding.",
+    "test": "Compare dystrophin, safety and withdrawals in the next two cohorts. Treat any safety issue affecting the common delivery approach as a risk to both.",
+    "clinical": 2,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "The exon 44 and 45 programs are distinct cohorts with updates expected in early 2027. A biomarker response in one group cannot establish a functional benefit across exons.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
+      ],
+      [
+        "Company update · ir.entradatx.com",
+        "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
+      ],
+      [
+        "September SEC filing",
+        "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/0001689375-26-000064-index.htm"
+      ],
+      [
+        "StockAnalysis TRDA news",
+        "https://stockanalysis.com/stocks/trda/"
+      ]
+    ]
+  },
+  "MGTX": {
+    "driver": "I discount future partner payments and value the first eye program against limited surgical capacity. The remaining assets could change this estimate.",
+    "test": "Confirm both filings, how regulators assess vision and mobility endpoints, and actual Hologen receipts. Review the salivary gland program as a separate opportunity.",
+    "clinical": 3,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "The company targets an EMA filing in December and a full US application in Q1 2027. Separately, Lilly licensed AAV-AIPL1. Neither anticipated milestones nor submission plans secure a launch.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/mgtx-20260930x10q.htm"
+      ],
+      [
+        "MeiraGTx Reports Third Quarter 2026 Financial and Operational Results",
+        "https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational"
+      ],
+      [
+        "Q3 2026 results · www.sec.gov",
+        "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125910/mgtx-ex99d1.htm"
+      ],
+      [
+        "September SEC filing",
+        "https://www.sec.gov/Archives/edgar/data/1735438/000110465926125914/0001104659-26-125914-index.htm"
+      ]
+    ]
+  },
+  "CTMX": {
+    "driver": "The asset needs tolerable repeated administration to sustain revenue. My estimate gives no separate value to future collaborations.",
+    "test": "At the next update check confirmed response across all evaluable patients, progression-free follow-up, dose interruptions and serious gastrointestinal events.",
+    "clinical": 2,
+    "commercial": 3,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 3,
+    "rationale": "The EpCAM-targeted program is in early monotherapy development, with interim data expected at the January gastrointestinal cancers symposium. Its design alone does not establish selectivity in patients.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "CytomX Therapeutics Announces Q3 2026 Financial Results and Provides Business Update",
+        "https://ir.cytomx.com/node/13696/pdf#page=1"
+      ],
+      [
+        "Company update · ir.cytomx.com",
+        "https://ir.cytomx.com/news-releases/news-release-details/cytomx-therapeutics-present-interim-phase-1-data-varsetatug/"
+      ],
+      [
+        "Q3 2026 results · cytomx.gcs-web.com",
+        "https://cytomx.gcs-web.com/news-releases/news-release-details/cytomx-therapeutics-report-third-quarter-2026-financial-results"
+      ],
+      [
+        "stockanalysis CTMX statistics",
+        "https://stockanalysis.com/stocks/ctmx/statistics/"
+      ]
+    ]
+  },
+  "SLDB": {
+    "driver": "A faster regulatory path could materially reduce capital needs. My base still assumes a substantial wait before enough new treatments are reimbursed.",
+    "test": "Check the agency’s view on accelerated approval, liver events, functional outcomes and manufacturing consistency. A full outcomes requirement could push the launch back.",
+    "clinical": 2,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "The company scheduled an FDA discussion on preliminary INSPIRE data. IMPACT provides a separate test of function. An expression measurement cannot determine long-term patient benefit.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm"
+      ],
+      [
+        "Solid Biosciences Reports Third Quarter 2026 Financial Results and Provides Business Updates",
+        "https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+      ],
+      [
+        "Company update · solidbio.gcs-web.com",
+        "https://solidbio.gcs-web.com/news-releases/news-release-details/solid-biosciences-reports-third-quarter-2026-financial-results"
+      ],
+      [
+        "Solid Biosciences Q3 2026 results (Finviz)",
+        "https://finviz.com/news/415893/solid-biosciences-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+      ]
+    ]
+  },
+  "LYEL": {
+    "driver": "I credit the November placement and count each infusion only once. The competitive bar includes both outcomes and delivery speed.",
+    "test": "Compare pivotal complete response durability, severe neurotoxicity and the fraction infused starting with all enrolled patients. Follow actual Oxford loan draws.",
+    "clinical": 3,
+    "commercial": 3,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "The ASH update included 73% complete responses in second-line disease. The cohorts are single arm. Manufacturing delays, non-infusion and severe events can reduce benefit in the full enrolled population.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "November share placement",
+        "https://www.sec.gov/Archives/edgar/data/1806952/000119312526446317/d158628d8k.htm"
+      ],
+      [
+        "Oxford financing terms",
+        "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-secures-175-million-non-dilutive-financing"
+      ],
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1806952/000162828026070171/lyel-20260930.htm"
+      ],
+      [
+        "Company update · ir.lyell.com",
+        "https://ir.lyell.com/news-releases/news-release-details/lyell-immunopharma-presents-updated-second-line-ronde-cel"
+      ]
+    ]
+  },
+  "PYXS": {
+    "driver": "The October offering improves runway. I leave out proceeds from unexercised warrants and need confirmation of the contribution beyond pembrolizumab.",
+    "test": "Check response duration, discontinuations and results in the entire enrolled population. Inspect the warrant overhang alongside any new capital requirement.",
+    "clinical": 2,
+    "commercial": 3,
+    "competition": 3,
+    "confidence": 2,
+    "finance": 2,
+    "rationale": "On December 15 Pyxis reported confirmed responses in 7 of 10 HPV-positive and 6 of 12 HPV-unrelated evaluable patients with pembrolizumab. There was no concurrent pembrolizumab control.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "October offering and Q3 filing",
+        "https://pyxisoncology.gcs-web.com/static-files/7ff9996d-9563-4bde-ac0e-dd9b6919a1bb#page=31"
+      ],
+      [
+        "Company update · www.sec.gov",
+        "https://www.sec.gov/Archives/edgar/data/1782223/000119312526496732/pyxs-20261215.htm"
+      ],
+      [
+        "Q3 2026 results · www.sec.gov",
+        "https://www.sec.gov/Archives/edgar/data/1782223/000119312526448604/pyxs-ex99_1.htm"
+      ],
+      [
+        "September SEC filing",
+        "https://www.sec.gov/Archives/edgar/data/1782223/000119312526448612/0001193125-26-448612-index.htm"
+      ]
+    ]
+  },
+  "MBX": {
+    "driver": "The weekly endocrine therapy carries the operating case. I value obesity separately as an early, probability-weighted opportunity.",
+    "test": "Look for stable calcium without conventional supplements in oPTimize. Test longer-term weight loss, discontinuation and tolerability before raising the obesity contribution.",
+    "clinical": 3,
+    "commercial": 4,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 4,
+    "rationale": "The Phase 3 oPTimize trial is enrolling. Separately, MBX 4291 showed up to 10.6% mean weight loss at week 12 versus 0.3% on pooled placebo. This is early evidence on a different asset.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "December financing and proceeds",
+        "https://www.sec.gov/Archives/edgar/data/1776111/000119312526494446/mbx-20261210.htm"
+      ],
+      [
+        "Form 10-Q for MBX Biosciences INC filed 11/09/2026",
+        "https://investors.mbxbio.com/static-files/3cb2cce9-a953-4fb9-a64a-ab46881bf7ea#page=10"
+      ],
+      [
+        "Company update · rss.globenewswire.com",
+        "https://rss.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html"
+      ],
+      [
+        "Q3 2026 results · mbxbio.gcs-web.com",
+        "https://mbxbio.gcs-web.com/news-releases/news-release-details/mbx-biosciences-reports-third-quarter-2026-financial-results-and"
+      ]
+    ]
+  },
+  "DCTH": {
+    "driver": "I require paid treatment volume at active centers. Further tumor indications could add upside beyond the current commercial franchise.",
+    "test": "Check kits per active center and cash conversion. Separate the value of any new indication from utilization of today’s product before raising the peak.",
+    "clinical": 4,
+    "commercial": 4,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 4,
+    "rationale": "Q3 revenue reached $35.1M versus $20.6M last year. HEPZATO generated $32.7M. Operating income was $7.1M and cash from operations was $8.2M. Management guided to $115M–$117M in annual sales.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Q3 2026 results and financial statements",
+        "https://investors.delcath.com/node/19206"
+      ],
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/872912/000162828026071915/0001628280-26-071915-index.htm"
+      ],
+      [
+        "FDA · Hepzato indication",
+        "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=271708"
+      ]
+    ]
+  },
+  "ABUS": {
+    "driver": "I deduct the tender and leave incremental patent receipts out of base. A legal recovery could be more material than my drug forecast.",
+    "test": "Look for controlled functional cure rates with sustained follow-up and a tolerable regimen. For legal proceeds, check net amounts attributable to Arbutus after all sharing arrangements.",
+    "clinical": 2,
+    "commercial": 2,
+    "competition": 3,
+    "confidence": 1,
+    "finance": 2,
+    "rationale": "Phase 2a combination studies reported eight functional cures across regimens. Remaining off background therapy is a separate outcome. The $230M tender completed after quarter-end.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1447028/000144702826000064/abus-20260930.htm"
+      ],
+      [
+        "Company update · investor.arbutusbio.com",
+        "https://investor.arbutusbio.com/news-releases/news-release-details/arbutus-reports-third-quarter-2026-financial-results-and"
+      ],
+      [
+        "StockTitan ABUS news",
+        "https://www.stocktitan.net/news/ABUS/"
+      ],
+      [
+        "StockAnalysis ABUS statistics",
+        "https://stockanalysis.com/stocks/abus/statistics/"
+      ]
+    ]
+  },
+  "ENTA": {
+    "driver": "The retained hepatitis C royalties help fund development. The antiviral forecast requires early diagnosis and rapid treatment during the RSV season.",
+    "test": "Check pediatric symptom relief separately from viral load, and adult progression outcomes. Track the time from symptoms to treatment and the actual royalties retained.",
+    "clinical": 2,
+    "commercial": 3,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 3,
+    "rationale": "The LOTUS pediatric study and the RESOLVE high-risk adult study address different groups. AbbVie royalties remain a source of cash but OMERS receives 54.5% through mid-2032 subject to a cap.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "September 2026 Form 10-K",
+        "https://ir.enanta.com/static-files/6fc546d4-0ba0-4ff9-837d-2f521a4c566c#page=75"
+      ],
+      [
+        "10-K",
+        "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/enta-20260930.htm"
+      ],
+      [
+        "Q3 2026 results · ir.enanta.com",
+        "https://ir.enanta.com/news-releases/news-release-details/enanta-pharmaceuticals-reports-financial-results-its-fiscal-48"
+      ],
+      [
+        "StockAnalysis ENTA",
+        "https://stockanalysis.com/stocks/enta/"
+      ]
+    ]
+  },
+  "XERS": {
+    "driver": "I assume the growth brand must support continued development spending. Unapproved pipeline launches are excluded, so a new commercial success could change the conclusion.",
+    "test": "Monitor Recorlev refills, rebates and selling costs relative to sales. Revisit debt service if growth slows. Assess XP-8121 on its own clinical and commercial evidence.",
+    "clinical": 4,
+    "commercial": 4,
+    "competition": 3,
+    "confidence": 3,
+    "finance": 3,
+    "rationale": "Q3 Recorlev revenue rose 93% to $71.5M of $107.2M total revenue. Operating income reached $16.9M. Management raised its 2026 sales range to $395M–$405M and its company-wide 2030 outlook above $1B.",
+    "date": "2026-12-15",
+    "sources": [
+      [
+        "Q3 2026 results and financial statements",
+        "https://xerispharma.com/news-releases/news-release-details/xeris-biopharma-reports-third-quarter-2026-financial-results-and"
+      ],
+      [
+        "FDA · Recorlev indication",
+        "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=364412"
+      ],
+      [
+        "September 2026 Form 10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1867096/000186709626000117/0001867096-26-000117-index.htm"
+      ]
+    ]
   }
 }

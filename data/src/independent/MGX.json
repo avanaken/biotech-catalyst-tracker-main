@@ -1,0 +1,73 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Metagenomi Therapeutics, Inc.",
+  "drug": "MGX-001 in hemophilia A",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 101.7,
+  "debt": 0,
+  "adjustment": -19,
+  "shares": 37.8,
+  "current": 0,
+  "launch": 2034,
+  "years": 4,
+  "tail": "biologic",
+  "peak": [
+    115,
+    805,
+    1840
+  ],
+  "margin": [
+    37,
+    52,
+    63
+  ],
+  "spend": 78,
+  "fixed": 99,
+  "erosion": [
+    2041,
+    2043,
+    2045
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    2,
+    10,
+    26
+  ],
+  "fallback": 114,
+  "unit": 1150000,
+  "basis": "New one-time treatments",
+  "bridge": "Starting liquidity $101.7M (2026-09), less $0M in debt and claims. I assume $19M of cash use through year-end 2026. 37.8M shares on the tracker’s share basis.",
+  "evidence": "The December update remains preclinical. Clearance to begin testing does not establish sustained factor VIII expression or a reduction in bleeding in people.",
+  "thesis": "A one-time treatment competes with effective prophylaxis. A finite backlog can inflate early sales, so the sustainable case needs new eligible patients each year.",
+  "watch": "In INTEGR8, check factor activity, bleeding, steroid use and duration. Require a financing plan before assuming full pivotal enrollment.",
+  "economics": "The $805M base peak represents about 700 annual units at an assumed $1,150,000 net each. I assume 70 sites average ten newly treated patients each year. Net receipts include a haircut for reimbursement uncertainty. The upper case needs broad uptake outside the US.",
+  "method": "I use 10% odds of a commercial launch. Failure consumes $114M in present value, including work through a decision and wind-down. I model 4 years to peak, with 48% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $78M in 2027 toward $99M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Metagenomi Therapeutics Presents Latest Preclinical Data at the 68th American Society of Hem",
+      "https://www.globenewswire.com/news-release/2026/12/14/3421185/0/en/metagenomi-therapeutics-presents-latest-preclinical-data-at-the-68th-american-society-of-hematology-annual-meeting-supporting-clinical-development-of-mgx-001-as-a-potential-one-tim.html"
+    ],
+    [
+      "Metagenomi Q3 2026 results and MGX-001 IND clearance, 10 Nov 2026 (finviz)",
+      "https://finviz.com/news/420506/metagenomi-therapeutics-announces-fda-clearance-of-investigational-new-drug-application-for-mgx-001-and-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "stockanalysis.com MGX price history (close 10 Dec 2026 $0.51)",
+      "https://stockanalysis.com/stocks/mgx/history/"
+    ],
+    [
+      "stockanalysis.com MGX market cap page ($19.6M on 11 Dec 2026, implying about 37.8M shares; EV shown as -$45.8M)",
+      "https://stockanalysis.com/stocks/mgx/market-cap/"
+    ],
+    [
+      "Metagenomi stock quote",
+      "https://stockanalysis.com/stocks/mgx/"
+    ]
+  ]
+}

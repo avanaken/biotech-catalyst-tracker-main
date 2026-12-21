@@ -1,0 +1,71 @@
+{
+ "ticker": "ENGN",
+ "name": "enGene Therapeutics Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-10-31",
+ "cashUSDm": 245.8,
+ "debtUSDm": 25.4,
+ "sharesBasicM": 67.02,
+ "sharesDilutedM": 69.75,
+ "quarterlyBurnUSDm": 20.5,
+ "revenueTTMUSDm": 0,
+ "analystTargetUSD": 4.29,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "detalimogene voraplasmid",
+   "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
+   "stage": "Phase 3",
+   "modality": "cell or gene therapy",
+   "economics": "Wholly owned worldwide; owes a low single-digit royalty on net sales and a $0.45M approval milestone to Nature Technology Corporation (non-exclusive licence); a small company launching alone, so 55",
+   "netMarginPct": 55,
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, on the tracker's CG Oncology figures: about 15,000 US patients treated a year x 7% share (trails four approved rivals on response and durability) = about 1,050 patients x $260,000 = $273M, plus about 10% outside the US = about $300M; two brokers cut peak sales to $350M after the May 2026 data",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 5,
+   "loeYear": 2040,
+   "posApprovalPct": 50,
+   "posReason": "Pivotal single-arm Phase 2 cohort labelled Phase 3; oncology Phase 3 base 45; +10 for pre-BLA alignment with the FDA on the efficacy-evaluable population, RMAT and Fast Track, and an approved precedent at a similar response rate (Adstiladrin 51%); -5 for 12-month complete response of only 24% against four approved rivals",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Not valued: LEGEND cohorts in BCG-naive, BCG-exposed and papillary-only disease and the bladder pre-rinse cohort (no data disclosed); $100M of undrawn Hercules tranches; public warrants (8.45M at $11.50) and options (12.55M at a weighted $6.47) are out of the money.",
+ "thesis": "A Montreal developer with one drug, detalimogene, an instilled non-viral gene therapy for BCG-unresponsive bladder cancer that reached 56% complete response in 120 patients; it plans to start an application to the FDA by the end of 2026. The market value of about $139M is well below the roughly $220M of cash net of debt.",
+ "whyCheap": "On 7 May 2026 interim data showed responses fading (12-month complete response 13%), the shares fell 81% in a day, two brokers cut peak sales to $350M, and half the staff and most senior officers left in June-July 2026.",
+ "keyRisk": "Durability: 24% complete response at 12 months and a median response of 10.1 months trail Inlexzo, Anktiva and cretostimogene, so even if approved the drug may win little of the market.",
+ "nextCatalyst": "Start of the application to the FDA (by end-2026); completion in the first half of 2027",
+ "nextCatalystDate": "2026-12-31",
+ "unverified": "Cash of $245.8M at 31 Oct 2026 is a preliminary, unaudited company estimate; the annual report for the year to 31 Oct 2026 was not yet filed. Restricted stock units outstanding not read. Peak sales, launch year and margin are my estimates. Price $1.99 is to two decimals.",
+ "sources": [
+  {
+   "name": "enGene 8-K of 12 Nov 2026 (preliminary cash at 31 Oct 2026) with LEGEND release (Exhibit 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
+  },
+  {
+   "name": "enGene 10-Q for the quarter ended 31 Jul 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
+  },
+  {
+   "name": "enGene 8-K of 7 May 2026 (interim LEGEND data)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486d8k.htm"
+  },
+  {
+   "name": "stockanalysis.com ENGN price history",
+   "url": "https://stockanalysis.com/stocks/engn/history/"
+  }
+ ],
+ "price": 1.99,
+ "priceDate": "2026-12-14",
+ "addedOn": "2026-12-15",
+ "marketCapUSDm": 138.8,
+ "country": "Canada",
+ "_notes": "Financial year ends 31 Oct. Cash: preliminary $245.8M cash, equivalents and marketable securities at 31 Oct 2026 (8-K, 12 Nov 2026, unaudited); the last full balance sheet (31 Jul 2026) had $41.0M cash + $225.3M marketable securities = $266.3M. Debt: Hercules term loan, $25.0M drawn 20 Jan 2026, carrying $25.4M at 31 Jul 2026 (current $0.2M + non-current $25.2M), matures 1 Jan 2030, $27.7M repayable including the 5.95% end-of-term charge; leases ($7.9M) excluded. Burn: operating cash used $78.3M in the nine months to 31 Jul 2026 (Q1 $28.9M, Q2 $30.5M, Q3 $18.9M); cash fell $266.3M -> $245.8M = $20.5M in Aug-Oct 2026, after the June 2026 50% workforce cut; $20.5M used. Shares: 67,016,316 common at 2 Sep 2026 (10-Q cover) + 2,735,295 pre-funded warrants (exercise $0.0001, none exercised to 31 Jul 2026) = 69.75M; market cap = $1.99 x 69.75M = $138.8M. No reverse split; no ADS. Not counted: 8,449,555 public warrants at $11.50 (expire 31 Oct 2028), 103,263 lender warrants at $7.21 and $9.18, 12,545,662 options at a weighted $6.47. No shares sold under the $100M Leerink at-the-market programme to 31 Jul 2026; no financing filed on EDGAR between 31 Oct and 14 Dec 2026."
+}

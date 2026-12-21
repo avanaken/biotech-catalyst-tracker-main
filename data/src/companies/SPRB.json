@@ -1,0 +1,712 @@
+{
+ "ticker": "SPRB",
+ "name": "Spruce Biosciences, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "South San Francisco, California",
+ "website": "https://www.sprucebio.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer or activist was found in this research. Holders above 5% at their last filings: AIGH Capital 9.1%, BlackRock 6.8%, Millennium 5.8%, OrbiMed 5.6% and AWM 5.1% (Schedules 13G and 13D, Jul to Nov 2026). The only corporate change in train is the separation of CRHX-101, the preclinical antibody for congenital adrenal hyperplasia, into the subsidiary Adrenyx Biosciences (6 Nov 2026), whose shares are to be handed to Spruce stockholders in a taxable distribution in the first half of 2027; the board has not yet approved it or set a record date. No other company holds rights in tralesinidase alfa: Spruce owns it worldwide under a licence from BioMarin. The 10-Q of 9 Nov 2026 restates substantial doubt about the company's ability to continue as a going concern.",
+ "profile": "clinical_stage",
+ "oneLiner": "Spruce has one drug: tralesinidase alfa, an enzyme infused into the brain's ventricles for Sanfilippo syndrome type B (MPS IIIB), a fatal childhood disease with no approved treatment; the approval application, for accelerated approval on a spinal-fluid marker, went to the FDA on 16 Dec 2026.",
+ "whyOnList": "Researched on request on 18 Dec 2026; the tracker had no model of Spruce and the first-pass screen has no row for it (its market value was below the screen's $200M floor). At $42.68 the market value is $122.7M on 2.874M shares, and the market pays $122.7M + $16.6M - $87.7M = about $51.6M above net cash (the reported $87.7M of cash at 30 Sep 2026 less $16.6M of debt) for a drug just filed with the FDA and the priority review voucher an approval would bring; vouchers sold for $180M to $210M in 2026, and BioMarin is owed a share of the first sale under the licence. The model values the drug at $35.0M and the voucher, after BioMarin's share and net of BioMarin sales milestones, at $73M, which with net cash of $71.1M gives $59.27 per diluted share (+38.9% against the price). After about $32M a year of overhead and pre-launch cost to 2029.75 and the $125M raise a launch needs, it is $38.01 (-10.9%); the stress test gives $37.24 (-12.7%) and both together $26.82 (-37.2%). Without the voucher the model value is $32.46, below the price. The next 14 months turn on whether the FDA accepts the filing (about 14 Feb 2027), how Spruce pays for the months to a decision, and the decision itself (about 16 Aug 2027 on a priority review, my arithmetic).",
+ "therapeuticAreas": [
+  "Rare disease",
+  "Neurology"
+ ],
+ "market": {
+  "price": 42.68,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 122.7,
+  "sharesBasicM": 2.874,
+  "sharesDilutedM": 3.0216,
+  "sharesNote": "Basic: 2,874,013 shares at 5 Nov 2026 (10-Q cover for the quarter to 30 Sep 2026, after the 1-for-75 reverse split of 4 Aug 2025). No shares issued since were found: no at-the-market sales are disclosed (the $75.0M Jefferies programme was unused at 30 Sep 2026), there are no pre-funded warrants outstanding (the 50,000 of April 2026 and 233,144 of October 2025 were exercised), and of the five December 2026 Form 4s the two read are settlements of stock units net of tax withholding, shares already in the diluted count. $42.68 x 2.874013M = $122.66M. Diluted adds all 147,584 restricted stock units (no exercise price), including 38,920 performance units tied to a regulatory milestone that the company judges not probable (counted, as the tracker counts performance units when in doubt; 2,982,677 without them): 2,874,013 + 147,584 = 3,021,597. Left out at $42.68 by the treasury-stock method: 49,174 options (the last disclosed average exercise price is $244.86 for the 42,421 outstanding at 31 Dec 2025; the prices of the 6,753 net added in 2026 were not found, so a few may be in the money); 169,147 warrants of February 2023 at $297.00 (after the split, expiring about February 2028); 69,000 Avenue warrants at $50.00 (expiring 31 Mar 2031; they become shares without payment on a change of control); and the lender's right to convert $4.0M of the loan at $60.00 (66,667 shares). At the mean analyst target of $147.44 the count would be about 3.13M: plus about 45,600 from the Avenue warrants by the treasury-stock method and 66,667 from the conversion (which would also cut debt by $4.0M), and an unknown number of the 2026 options; the $297.00 warrants stay out. The engine counts any equity raised separately (see spending).",
+  "cashUSDm": 87.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "The reported balance, as the tracker's rule takes it: cash and cash equivalents of $87.7M at 30 Sep 2026 ($87,691k), held in bank deposits and money market funds; no investments (10-Q). Left out: $36k of restricted cash, and the $5.0M of secured convertible notes that Adrenyx issued on 6 Nov 2026, which cannot be used for Spruce's operations. Net proceeds received since 30 Sep 2026: none found (no 8-K or prospectus supplement after 9 Nov 2026 on the EDGAR list, no at-the-market sales; the second $15.0M Avenue tranche cannot be drawn before 1 Jan 2027 and is not cash). Cash used since is not deducted. For information, my estimate of cash used from 1 Oct to 18 Dec 2026: operating cash use was $22.1M in Q2 and $13.8M in Q3 2026, about $18M a quarter on average and rising with manufacturing (accrued R&D rose to $7.9M), so 79 days x $18M / 91.5 = about $15.5M; it counts in the raise (see spending), not here. The 30 Sep 2026 balance sheet is the last reported; cashDate keeps that date.",
+  "debtUSDm": 16.6,
+  "debtNote": "Avenue Venture Opportunities Fund II term loan of 7 Jan 2026: $15.0M of principal drawn (tranche 1), plus a final payment of $1.6M (4.0% of the committed tranches 1 to 3, owed whether drawn or not) = $16.6M; the carrying value of $7.8M is net of an $8.8M unamortised discount and is not used. Interest is the greater of prime plus 5.25% and 12.25% (12.25% at 30 Sep 2026); interest only to 31 Mar 2027 (extendable to 31 Oct 2027 and then 31 Oct 2028), then equal monthly principal to maturity on 1 Jul 2029; secured on all assets including the intellectual property; no financial covenants, but a material-adverse-effect clause that could accelerate it, which the company judges not probable. Scheduled principal and interest: $0.47M in the rest of 2026, $7.02M in 2027, $6.78M in 2028 and $5.21M in 2029 (10-Q). The lender's right to convert $4.0M at $60.00 and its warrants at $50.00, and the 2023 warrants at $297.00, are all out of the money at $42.68. A second tranche of up to $15.0M can be drawn from 1 Jan to 31 Mar 2027 if conditions are met, a third of $15.0M (less any second-tranche draw above $10.0M) from 1 Jul to 31 Dec 2027 at the lender's discretion, and $10.0M more tied to a commercial milestone; none is counted. Lease liabilities (about $0.5M of payments left on the South San Francisco office to February 2028) are left out by the tracker's definition. Owed but not on the balance sheet: BioMarin's milestones and royalties (counted in the drug line and in other assets) and $22.1M of non-cancellable purchase obligations, mostly with contract manufacturers (counted in the remaining development cost).",
+  "quarterlyOpexUSDm": 24.0,
+  "runwayGuidance": "Q3 2026 release (9 Nov 2026): cash is expected to fund planned operations and debt obligations into the second half of 2027, unchanged since the April 2026 offering; the 10-Q of the same day restates substantial doubt that cash covers operations and debt payments for twelve months, as the 10-K of March 2026 had (the Q1 and Q2 10-Qs had called cash sufficient for twelve months, before the twelve-month test moved past mid-2027). The company says research and G&A spending will keep rising as it builds a specialised US commercial organisation, and that its funding plan contemplates selling one or more priority review vouchers, if received, besides equity, licences and debt. Operating cash use was $44.6M in the nine months to 30 Sep 2026 ($8.7M, $22.1M and $13.8M by quarter); Q3 operating expenses were $24.0M (R&D $18.1M, of which manufacturing $10.3M; G&A $5.8M).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 147.44,
+  "analystRatingSummary": "9 analysts (stockanalysis.com, forecasts updated 13 Nov 2026; secondary source): 8 Strong Buy and 1 Buy; mean target $147.44, median $143, range $104 to $230. Latest named targets: H.C. Wainwright $150 (13 Nov 2026), B. Riley $160 and Oppenheimer $230 (10 Nov 2026), Craig-Hallum $140 (30 Sep 2026), Lake Street $149 (initiated 17 Sep 2026); Guggenheim cut to $104 from $123 (17 Aug 2026). The only published peak-sales figure found is Citizens JMP's $170M (28 Oct 2025), which it called possibly conservative. A 'revenue next year' consensus of $78.72M is shown without a year label."
+ },
+ "otherAssetsUSDm": 73,
+ "otherAssetsNote": "Two items, net $73M. (1) The rare pediatric disease priority review voucher an approval would bring: +$81.7M, a sale price of $175M, two thirds of it kept after BioMarin's share, times the 70% odds of approval: $175M x 2/3 x 0.70 = $81.7M, counted once, here and not in the drug line, as the tracker counts other vouchers (ARWR, BBIO, PRAX). The drug holds Rare Pediatric Disease designation, and the programme was reauthorised in February 2026 to 30 Sep 2029, so an approval of this application by then would qualify; the 10-Q warns that the FDA may find that the application does not qualify. Price: the four sales of 2026 averaged about $200M ($180M by Rocket, $205M by Cyprium/Fortress, $210M and $203M by Ultragenyx in October); I take $175M, as the BBIO record does, because a sale is about a year away and more vouchers will come to market while the programme runs. BioMarin's share: section 6.7 of the licence (Exhibit 10.27 to the 10-K filed 15 Apr 2025) gives BioMarin a percentage of the consideration for the first sale of a voucher; the percentage is redacted. I count a third, my assumption: the one company-to-company term found is Neuren's third of Acadia's voucher proceeds (Global Genes, 6 Nov 2024), and government licensors take 20%. Nothing found shows Allievex or anyone else sharing. The sale price is before tax; federal tax losses of $163.1M (after Section 382 limits) may shelter much of it. With no share to BioMarin the model value is $72.84 a share ($44.90 after costs); with half shared, $52.65 ($34.65); at a $200M sale with a third shared, $63.24 ($40.02); with no voucher, $32.46 ($21.12). (2) BioMarin sales milestones: -$8.3M, my estimate. Up to $100.0M per licensed product is owed at sales thresholds the filings do not disclose; on modelled sales of $97M in 2031 and $115M at peak I assume $20M falls due, in 2031, weighted by the 70% odds of approval and discounted at 12% (factor 0.59), before tax: $20M x 0.70 x 0.59 = about $8.3M. $81.7M - $8.3M = $73.4M, entered as $73M. Not valued: federal tax losses of $163.1M and state losses of $150.0M, and federal and state credits of $34.2M and $2.8M (10-K, after Section 382 limits; ownership changes in 2016, 2020 and 2025), held under a full valuation allowance; the engine taxes every drug's profit at 21% and does not value tax losses. CRHX-101 (preclinical, being moved into Adrenyx for distribution to stockholders) is given no value. No royalty interests, listed stakes or contracted partner payments.",
+ "thesis": {
+  "bull": [
+   "No drug is approved for MPS IIIB, and the FDA has twice backed the route Spruce is taking: in March 2024 it agreed that heparan sulfate in spinal fluid is reasonably likely to predict benefit and that the completed studies could support a filing, and in December 2025 it said the integrated treated and natural-history data could potentially serve as an adequate and well-controlled study of the effect on that marker.",
+   "The marker fell by 91.5 ng/mL from baseline at week 240 (p<0.0001) and most children were in the normal range within about eight weeks; against untreated natural-history children, cognitive scores were 10.67 points higher at age 6 and 34.66 points higher at age 10, with up to 7.3 years of treatment and no deaths.",
+   "Two precedents of 2026 are favourable: Denali's Avlayah won accelerated approval for the brain form of MPS II on the same kind of spinal-fluid marker in March, and Ultragenyx's Fayuvi won full approval for Sanfilippo type A on cognition against natural history in September. One went the other way: on 7 Feb 2026 the FDA refused Regenxbio's gene therapy RGX-121 for MPS II, questioning its spinal-fluid marker, its natural-history control and its eligibility criteria.",
+   "An approval would bring a priority review voucher; vouchers sold for $180M to $210M in 2026, more than the company's whole market value of $122.7M, though BioMarin is owed a share of the first sale (the percentage is redacted); with net cash and the drug the model value is $59.27 a share.",
+   "Breakthrough therapy, fast track, orphan and rare pediatric disease designations; US biologic exclusivity of twelve years from approval (to about 2039); excluded from Medicare price negotiation while its uses stay orphan-only; the only rival enzyme for type B is in Phase I/II."
+  ],
+  "bear": [
+   "The case rests on 22 children in open-label studies compared with an external natural-history group of 44, and the filing asks for accelerated approval on a marker; the FDA has turned down another company's accelerated-approval application in an ultra-rare brain disease partly over its marker, as the 10-K notes; on 7 Feb 2026 it refused Regenxbio's RGX-121 for MPS II, questioning a spinal-fluid marker of the same kind, the natural-history control and the eligibility criteria.",
+   "Four of 22 children stopped treatment, three because of hydrocephalus; every child vomited; the drug needs an implanted reservoir and catheter into the brain, with device infections, malfunctions and spinal-fluid leaks reported but not counted.",
+   "Manufacturing has already cost a year: the FDA required process qualification batches, which moved the filing from the first quarter to the fourth quarter of 2026; data from the second batch are still owed before the mid-cycle review, at contract manufacturers in South Korea and elsewhere that are not named. Fayuvi's first application was turned down in 2025 on manufacturing grounds.",
+   "Cash of $87.7M at 30 Sep 2026 (about $69.6M at the end of 2026 on my schedule) lasts into the second half of 2027 and the auditors' going-concern doubt stands; on my schedule about $125M more is needed to reach two years after launch, before any voucher is sold (a sale would be net of BioMarin's share), which is about the company's market value: 2.93M new shares at the price, 97% of the diluted count.",
+   "The patient count is uncertain: the company counts about 450 US patients and expects 200 to 250 on treatment five years after launch, but the published birth prevalence (0.21 per 100,000) implies far fewer, the disease is not in newborn screening, and families must accept brain surgery for a weekly infusion.",
+   "The price is not set: management has spoken of $1.5M to $2.5M a year, two to three times Brineura's and Avlayah's list prices, and in England NICE turned down Brineura for routine use on cost."
+  ],
+  "keyDebate": "Will the FDA accept and approve a 22-patient, marker-based application with a pending manufacturing batch, and can Spruce pay for the months until then without selling most of the company? If it is approved, the voucher, even after BioMarin's share, is worth about the market value; if the filing is refused or delayed, the cash runs out first. The market value implies about 51% odds of approval on this model (about 80% after costs), against my 70%."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "December 2026",
+   "certainty": "guided",
+   "event": "Second drug-product process performance qualification batch completed; its data are owed to the FDA before the mid-cycle communication",
+   "assetId": "tralesinidase-alfa-mps-iiib",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "The company confirms the batch met its release criteria and the data will reach the FDA well before the mid-cycle meeting.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526452707/sprb-ex99_1.htm"
+  },
+  {
+   "date": "2027-01-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "1 Jan to 31 Mar 2027 (the draw window)",
+   "certainty": "guided",
+   "event": "Window to draw the second Avenue tranche of up to $15.0M, subject to conditions; the interest-only period ends 31 Mar 2027 unless extended",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "The tranche is drawn and the interest-only period extended to 31 Oct 2027, which adds about $15M of cash before the FDA decision.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526452714/sprb-20260930.htm"
+  },
+  {
+   "date": "2027-02-14",
+   "windowEnd": "2027-02-16",
+   "dateLabel": "About 14 Feb 2027 (60 days from submission; my arithmetic, no company date)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the tralesinidase alfa BLA: acceptance, priority or standard review, goal date and whether an advisory committee is planned",
+   "assetId": "tralesinidase-alfa-mps-iiib",
+   "type": "Other",
+   "importance": "high",
+   "posPct": 92,
+   "winLooksLike": "Accepted with priority review, a goal date in August 2027 and no advisory committee; a refusal to file would push any decision into 2028 before cash lasts that long.",
+   "sourceUrl": "https://finviz.com/news/434097/spruce-biosciences-submits-biologics-license-application-to-us-fda-seeking-accelerated-approval-of-tralesinidase-alfa-enzyme-replacement-therapy-for-sanfilippo-syndrome-type-b"
+  },
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (estimated from the 2026 date of 9 Mar)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results and the 10-K: cash at year end, runway, the going-concern assessment and any financing",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Cash guided through the FDA decision and launch, or a financing that does so, without a going-concern paragraph.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526097561/sprb-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "Distribution of Adrenyx Biosciences shares (CRHX-101) to Spruce stockholders, with a private placement in Adrenyx alongside",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Adrenyx is funded by its own investors and takes CRHX-101's costs off Spruce, with a small tax cost to Spruce.",
+   "sourceUrl": "https://finviz.com/news/418929/spruce-biosciences-announces-separation-of-crhx-101-formerly-spr-202-program-into-adrenyx-biosciences"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Spring to summer 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise, voucher pre-sale or other financing to reach the FDA decision and launch (I assume $125M in all to 2029.75)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "Money raised after the filing is accepted, at or above today's price, or a forward sale of the voucher that funds the launch without new shares.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526452714/sprb-20260930.htm"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "About mid-2027 (my estimate; tied to a priority review)",
+   "certainty": "estimated",
+   "event": "FDA mid-cycle communication on the BLA; data from the second qualification batch due before it",
+   "assetId": "tralesinidase-alfa-mps-iiib",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "No major manufacturing or clinical issue raised, no advisory committee, and inspections of the contract manufacturers scheduled.",
+   "sourceUrl": "https://finance.yahoo.com/news/spruce-biosciences-announces-positive-type-120000056.html"
+  },
+  {
+   "date": "2027-08-16",
+   "windowEnd": "2027-12-16",
+   "dateLabel": "About 16 Aug 2027 on a priority review, about 16 Dec 2027 on a standard review (my arithmetic)",
+   "certainty": "estimated",
+   "event": "FDA decision on accelerated approval of tralesinidase alfa in MPS IIIB, and with it the priority review voucher",
+   "assetId": "tralesinidase-alfa-mps-iiib",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Accelerated approval for children with MPS IIIB without a narrow age or severity limit, with the voucher granted and TrAnsform as the confirmatory study.",
+   "sourceUrl": "https://finviz.com/news/434097/spruce-biosciences-submits-biologics-license-application-to-us-fda-seeking-accelerated-approval-of-tralesinidase-alfa-enzyme-replacement-therapy-for-sanfilippo-syndrome-type-b"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "US launch of tralesinidase alfa, with the price, and the sale of the voucher if one is granted",
+   "assetId": "tralesinidase-alfa-mps-iiib",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "A net price near $1.2M a year or more, the trial and early-access children moved onto commercial drug within months, and a voucher sold near $200M.",
+   "sourceUrl": "https://finviz.com/news/434097/spruce-biosciences-submits-biologics-license-application-to-us-fda-seeking-accelerated-approval-of-tralesinidase-alfa-enzyme-replacement-therapy-for-sanfilippo-syndrome-type-b"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "October 2027 (registry primary completion; last verified August 2023)",
+   "certainty": "estimated",
+   "event": "Primary completion of the 250-401 open-label extension (neurocognition to week 144 of every-other-week dosing)",
+   "assetId": "tralesinidase-alfa-mps-iiib",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Cognitive and adaptive scores still stable against natural history on every-other-week dosing, with no new device problems.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05492799"
+  }
+ ],
+ "assets": [
+  {
+   "id": "tralesinidase-alfa-mps-iiib",
+   "drug": "tralesinidase alfa",
+   "brand": "none yet",
+   "codes": "TA-ERT; formerly BMN 250 and AX 250",
+   "indication": "Sanfilippo syndrome type B (MPS IIIB), in children",
+   "modality": "enzyme",
+   "target": "NAGLU (alpha-N-acetylglucosaminidase), replaced",
+   "mechanism": "A fusion of human NAGLU, the enzyme missing in MPS IIIB, with a piece of IGF-2 that lets it enter cells through the mannose-6-phosphate receptor, so that heparan sulfate can be broken down. It does not cross the blood-brain barrier in useful amounts, so 300 mg is infused into a lateral ventricle of the brain through an implanted reservoir and catheter, weekly in the first studies and every other week in the extension.",
+   "stage": "Filed",
+   "stageDetail": "The BLA was submitted on 16 Dec 2026 for accelerated approval, with the fall in heparan sulfate in spinal fluid (HS-NRE) as the surrogate endpoint, and priority review requested; the FDA has not yet decided whether to accept it (within 60 days, so about 14 Feb 2027; a priority goal date of about 16 Aug 2027 is my arithmetic, not a company date). The package is three studies (250-201, 250-202, 250-401) in 22 children with up to 7.3 years of treatment, compared with the 250-901 and 250-902 natural-history studies (44 children in 902). The first drug-product qualification batch (July 2026) is in the filing; data from the second, expected in December 2026, are owed before the mid-cycle communication. The company says the confirmatory randomised trial, TrAnsform, has been initiated. The FDA's advice of March 2024 was a placebo-controlled confirmatory study under way before it acts; the registered TrAnsform compares the drug with no treatment and is listed as not yet recruiting, and whether the FDA agreed the change is not disclosed. The filing slipped once, from the first quarter of 2026 to the fourth, after the FDA's manufacturing meeting of January 2026 (the guidance of April 2025, the first half of 2026, already included the first quarter). No European filing plan was found.",
+   "designations": "FDA: Breakthrough Therapy (announced 6 Oct 2025; secondary source), Rare Pediatric Disease, Fast Track and Orphan Drug; EU: Orphan Drug. Dates of the orphan, rare pediatric disease and fast track grants were not found.",
+   "rights": "Owned by Spruce worldwide under BioMarin's exclusive licence of 22 Oct 2019, acquired with the assets of the bankrupt Allievex (agreement of October 2024 with the assignee for the benefit of creditors; $5.0M paid and $7.8M of liabilities assumed, all settled; no contingent payment to Allievex or its holders disclosed). Owed to BioMarin: up to $25.5M of development and regulatory milestones for the first MPS IIIB product (within $88.0M across all licensed products), up to $100.0M per licensed product in sales milestones at undisclosed thresholds, and tiered royalties from the high single digits to the low double digits on MPS IIIB net sales, subject to reductions and floors; the royalty term is not disclosed. Nothing has been paid yet. Manufacturing is outsourced to contract manufacturers the company does not name (the 10-K places active ingredient manufacture in South Korea and China; a conference summary names Samsung Biologics, secondary); the device supplier is not named.",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "Sold by Spruce, which plans its own small organisation in the US, EU and UK. US sales (about 86% of the total) at about 60%: cost of goods about 15% (300 mg weekly is about 16 g of protein a year at a price above $1M; the 10-K says it expects cost of goods to be competitive) and about 25% for a field team, market access, patient finding and services, medical affairs, distribution and support for the neurosurgical centres that implant the device. Sales outside the US (about 14%) at about 40%: lower prices, the same protein cost and a small team or distributors. Blend: 0.86 x 60 + 0.14 x 40 = about 57%. Less the BioMarin royalty, which I take at about 10% of net sales on average (the tiers run from the high single digits to the low double digits; at $115M of peak sales the lower tiers probably dominate, but the thresholds are not disclosed): 57 - 10 = 47%. Against other records: Brineura, an enzyme given the same way, is at 58% in the BMRN record with no royalty and a large company's spread of selling cost; Avlayah at 56% before and 46.75% after a 9.25% royalty in the DNLI record. A first launch by a 25-person company spreads its fixed selling cost over less, which is why I sit at the Avlayah figure after royalty rather than above it. With the royalty at half my rate (5%) the margin is 52% and the model value $63.96 a share; at twice (20%) it is 37% and $49.90. The BioMarin approval milestones are in the remaining development cost and the sales milestones in other assets, not in this margin.",
+   "peakSalesUSDm": 115,
+   "peakSalesBasis": "My bottom-up estimate, worldwide, in the peak year about 2032, if approved. Patients. The company's April 2026 prospectus puts the US population at about 400 to 3,000 living with MPS IIIB and 20 to 150 new cases a year; its own pool, from a conference summary (June 2026, secondary), is 450 in the US, 500 in Europe, 1,800 in Asia-Pacific and 350 in Latin America, and it expects 200 to 250 US patients on treatment five years after launch; all of these are the company's claims and its counting method was not found. The peer-reviewed meta-analysis (Kong et al. 2021) gives a birth prevalence of 0.21 per 100,000 (95% CI 0.12 to 0.30), and the company itself says fewer than 1 in 200,000 in the US; with a life expectancy of 15 to 19 years that supports a US count well below 450, though diagnosis is incomplete because the disease is not in newborn screening. The company's 450 is no ceiling: about 3.6M US births a year at the company's own 1 in 200,000 give about 18 cases a year, and with about 17 years of life at most about 300 living US patients; at the published 0.21 per 100,000, about 130. I assume about two thirds are known to treatment centres, about half of those start (the label may not limit age, but families of older children with advanced decline have less to gain and must accept brain surgery for a reservoir), 85% stay on treatment (4 of 22 stopped over a mean of 4.2 years), and a few new children start each year: about 80 US children on drug at peak, against the company's 200 to 250. The trial and early-access children (about 30) would move onto commercial drug first. Price. No price is set; management has spoken of $1.5M to $2.5M a year, centred on $2M (June 2026 conference summary, secondary, unconfirmed by a transcript). Comparables: Brineura launched in 2017 at $702,000 a year list with about $486,000 expected net, and Avlayah's list price works out to about $811,000 a year at 30 kg (DNLI record); Fayuvi, a one-time gene therapy for type A, lists at $3.95M. I take $1.5M list, the bottom of management's range, and $1.2M net after Medicaid rebates (many patients are children on Medicaid) and other discounts: about 1.5 times Avlayah's list and 2.5 times Brineura's original net, on a smaller population. US: about 80 x $1.2M = $96M. Outside the US: no filing plan was found, NICE turned down Brineura for routine use on cost, and the only rival for type B is in Phase I/II; I add a small, clearly labelled $20M (about 30 patients in Europe and the UK at about $600,000 net), modelled on the US launch date, which is early for those markets. Total about $115M (my range $60M to $170M). Against the evidence: Brineura sold $186M worldwide in 2025, nine years after launch, for a disease of similar frequency only on the companies' own figure of 1 in 200,000 (the published figure for MPS IIIB, 0.21 per 100,000, is under half that); Citizens JMP's published figure is $170M ($80.35 a share on this model); a '$1B+' figure seen in a search snippet could not be confirmed. With the treated patients at half (peak $57.5M) the model value is $37.24 a share; at twice ($230M, nearer the company's own expectation) $103.34; with the price a third lower ($76.7M) $44.60. The value after costs equals the price at peak sales of about $139M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.75,
+   "yearsToPeak": 5,
+   "loeYear": 2039.6,
+   "loeBasis": "Twelve years of US reference-product exclusivity from an approval assumed for about August 2027 run to about August 2039 (2039.6); seven years of orphan exclusivity would end in 2034. The US composition-of-matter patent is expected to expire in 2033 or 2034 before any extension (10-K; patent numbers and any extension not found), so the exclusivity, not the patent, sets the date. Medicare cannot negotiate the price while the drug is approved only for orphan uses (the 2025 law that widened the orphan exclusion); for a biologic the earliest selection would otherwise fall about the thirteenth year after approval, after 2039 in any case. Europe would give ten years of orphan market exclusivity from a later approval. After 2039.6 the engine applies its curve for biologics (80% of sales kept in the first year, 24% in the sixth); a copy of an enzyme infused into the brain is hard to make and test, so this is probably harsh. With exclusivity two years shorter (2037.6) the model value is $55.32 a share. Launch: the decision about 16 Aug 2027 on a priority review (Breakthrough and rare pediatric designations make one likely; standard review would be about mid-December 2027), with a launch in the fourth quarter of 2027, in the second half of 2027 as guided; 2027.75 in the model. Five years to peak, because the trial and early-access children convert at once and new patients are found a few at a time; with six years the model value is $56.32 and with a launch a year later $54.68.",
+   "remainingDevCostUSDm": 103,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 92,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate 90%, the daily rules' figure for a filed drug. The application was submitted on 16 Dec 2026 and is not yet accepted, which the rules count as filed. Against: 3 points because acceptance is still to come and the second process qualification batch is still to be delivered; 6 points because the efficacy case is 22 children in open-label studies against an external natural-history control, on a marker, under the accelerated route (a single-arm result, a small trial and a surrogate endpoint each count against, in my judgment), and because on 7 Feb 2026 the FDA refused Regenxbio's RGX-121 for MPS II over the same kind of spinal-fluid marker, its natural-history control and its eligibility criteria, after agreeing the protocol in principle; 6 points for manufacturing: the FDA's own demand for qualification batches already moved the filing by most of a year, the contract manufacturers are unnamed and abroad, and Fayuvi's first application was refused on manufacturing grounds in 2025; 2 points for safety: three of 22 children stopped with hydrocephalus and device complications are reported without counts; and 3 points for a first filing by a 25-person company under going-concern doubt. For, and already in the base: the FDA agreed in March 2024 that the marker is reasonably likely to predict benefit and that the completed studies could support a filing, and in December 2025 that the integrated data could serve as an adequate and well-controlled study; Breakthrough designation; the FDA granted Avlayah accelerated approval on the same kind of marker in March 2026 and Fayuvi full approval on cognition against natural history in September 2026; the marker normalised in most children within weeks and the cognitive differences against natural history (10.67 points at age 6, p=0.005; 34.66 at age 10, p<0.0001) give more than a marker alone. 90 - 3 - 6 - 6 - 2 - 3 = 70%. Against peer records: DNL126 for Sanfilippo type A (DNLI) is at 70% before filing, with a positive marker result in 20 children but a plant still to be proven and its Phase 3 not started; Avlayah was approved at first review on a larger package (47 children, with its confirmatory study over 95% enrolled); the CLDX lead, a clean Phase 3 not yet filed, is at 77%. A filed drug with FDA agreement on the route should sit at or above DNL126, and the manufacturing and safety points keep it below CLDX. Next decisive event, 92%: that the FDA accepts the filing about 14 Feb 2027 (refusals to file are uncommon after pre-filing meetings that agreed content and format, as the company says these did); approval given acceptance is then about 76% (70 / 92). Approval odds of 65%, with the voucher weighted at the same odds, give $54.78 a share ($35.73 after costs). With approval certain the model value is $78.16 (the engine keeps the voucher at 70%), and $86.38 with the voucher and BioMarin's payments in full; if it is refused, little is left beyond cash less the development spent to the decision (no voucher, no milestones); if the filing is not accepted in February 2027 (my case: a one-year delay to a 2028.75 launch and approval odds of 55%), $44.14.",
+   "keyTrial": "250-201 (NCT02754076): Phase 1/2, open label, dose escalation (30, 100 and 300 mg) then 48 weeks at 300 mg weekly; 22 children treated in part 2, 21 completed, 20 moved to 250-202 (NCT03784287), the long-term extension (primary completion January 2025). 250-401 (NCT05492799): Phase 3b/4 open-label extension of up to 144 more weeks every other week, about 15 children, primary completion October 2027. Controls: natural-history studies 250-901 (96 weeks) and 250-902 (up to 192 weeks, 44 children). Confirmatory: TrAnsform (NCT07579910), Phase 3, randomised, single-blind (blinded raters), about 14 children aged 1 to 5 with severe non-attenuated disease and a BSID-III cognitive raw score under 70, against standard care; primary endpoint the difference in change in that score at week 260; registry start December 2026 and primary completion August 2033. Expanded access (NCT07733856): about 10 US children from November 2026.",
+   "efficacy": "Integrated five-year analysis (10-K): HS-NRE in spinal fluid fell by 91.5 ng/mL from baseline at week 240 (95% CI -102.10 to -80.90; p<0.0001), most children reaching the normal range by about week 8 (no percentage fall given). Cognition (BSID-III cognitive score) against untreated age-matched natural-history children: 10.67 points higher at age 6 (95% CI 3.23 to 18.11; p=0.005) and 34.66 at age 10 (95% CI 24.38 to 44.93; p<0.0001); the number of untreated children in each comparison is not given. Untreated children lost about 32 mL of cortical grey matter over 48 weeks; in treated children it was stable from week 48 to week 240. Liver and spleen volumes normalised (part 2 means: liver 1.40 to 0.87 L/m2, spleen 0.23 to 0.17; JCI 2023). Communication and motor skills (VABS-II) were described as stable on treatment while untreated children declined, without figures (February 2026).",
+   "safety": "Integrated (10-K): exposure up to 7.3 years, mean 4.2 years; no deaths; vomiting in all 22 children, fever in 90.9%, upper respiratory infections in 77.3%; 4 of 22 (18%) stopped, 3 (14%) because of hydrocephalus, which the company calls a known complication of the disease. Device events were described as consistent with other therapies given into the ventricles; in the Phase 1/2 paper device-related serious events included infection, malfunction, spinal-fluid leak and wound infection, without counts. Eight hypersensitivity events in five children, no anaphylaxis; antibodies against the drug were common (JCI 2023).",
+   "evidenceGaps": "No randomised or blinded efficacy data: the control is external. Not disclosed: counts of serious adverse events and of device infections and revisions; the percentage fall in the marker; the number of untreated children in each cognitive comparison; the label wording sought (the confirmatory trial enrols ages 1 to 5); whether the submission was rolling; any advisory committee plan; the second qualification batch's results; the names of the manufacturers and the device supplier; a European filing plan. The registry still lists TrAnsform as not yet recruiting (verified September 2026); the company said on 16 Dec 2026 it had been initiated, with no patient dosed found.",
+   "nextCatalyst": "FDA filing decision about 14 Feb 2027; decision on approval about 16 Aug 2027 on a priority review; launch in the second half of 2027 as guided.",
+   "competition": "No approved drug for MPS IIIB; care is supportive. JR-446 (JCR Pharmaceuticals, with MEDIPAL outside Japan) is a NAGLU enzyme engineered to cross the blood-brain barrier and given into a vein, which would spare children the brain reservoir: Phase I/II in Japan (NCT06488924, 10 patients, primary completion April 2030) and a global Phase I/II in children under 6 (NCT07640984, first patient dosed September 2026); no efficacy data and no dated readout. NeuroGT's AAV9 NAGLU gene therapy (NCT07818759) is to start in January 2027. In Sanfilippo type A, Fayuvi (Ultragenyx, one-time gene therapy, $3.95M) has full approval, and the tracker's RARE record carries $400M of peak sales for it; Denali's DNL126 and JCR's JR-441 are in early trials. None treats type B.",
+   "categoryName": "Sanfilippo syndrome type B (MPS IIIB)",
+   "categoryArea": "Rare disease",
+   "categoryComparators": "JR-446 (JCR/MEDIPAL, intravenous brain-penetrating NAGLU enzyme, Phase I/II), NeuroGT AAV9 NAGLU gene therapy (Phase I/II, not yet recruiting); for comparison Brineura (BioMarin, enzyme given into the ventricles, CLN2), Avlayah (Denali, MPS II, accelerated approval on spinal-fluid heparan sulfate), Fayuvi (Ultragenyx, MPS IIIA gene therapy).",
+   "risks": [
+    "The FDA refuses to file or asks for more manufacturing data, delaying any decision into 2028 when cash lasts only into the second half of 2027",
+    "The FDA judges 22 open-label children against an external control too little for accelerated approval, or limits the label to young children with preserved function",
+    "Inspection findings at unnamed contract manufacturers abroad, or a problem with the second qualification batch",
+    "A raise of about $125M at or below today's price before the decision, near the whole market value (2.93M new shares at $42.68, 97% of the diluted count); a voucher sale would be net of BioMarin's share",
+    "Fewer patients than the company counts, families declining brain surgery, and payers resisting a price above $1M a year",
+    "No voucher (the FDA finds the application does not qualify), or a larger share of the sale owed to BioMarin than the third assumed: the licence gives it a percentage of the first sale, which is redacted",
+    "A brain-penetrating intravenous enzyme (JR-446) reaches the market in the 2030s"
+   ],
+   "sources": [
+    {
+     "name": "Spruce release: BLA submitted to the FDA seeking accelerated approval of tralesinidase alfa (Business Wire, read as the Finviz copy; secondary copy)",
+     "date": "2026.12.16",
+     "url": "https://finviz.com/news/434097/spruce-biosciences-submits-biologics-license-application-to-us-fda-seeking-accelerated-approval-of-tralesinidase-alfa-enzyme-replacement-therapy-for-sanfilippo-syndrome-type-b"
+    },
+    {
+     "name": "Spruce 10-K for 2025",
+     "date": "2026.03.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526097558/sprb-20251231.htm"
+    },
+    {
+     "name": "Spruce 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526452714/sprb-20260930.htm"
+    },
+    {
+     "name": "Spruce Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526452707/sprb-ex99_1.htm"
+    },
+    {
+     "name": "Spruce release: Type B meetings with the FDA (Yahoo copy)",
+     "date": "2026.02.18",
+     "url": "https://finance.yahoo.com/news/spruce-biosciences-announces-positive-type-120000056.html"
+    },
+    {
+     "name": "Spruce 8-K of 5 Feb 2026 (WORLDSymposium data)",
+     "date": "2026.02.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526039399/sprb-20260205.htm"
+    },
+    {
+     "name": "Preliminary prospectus supplement (patient numbers)",
+     "date": "2026.04.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526163919/sprb-424b5-2026-april.htm"
+    },
+    {
+     "name": "Phase I/II study of intracerebroventricular tralesinidase alfa, J Clin Invest (PMID 36413418)",
+     "date": "2023.01.17",
+     "url": "https://www.jci.org/articles/view/165076"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07579910 (TrAnsform)",
+     "date": "2026.09.01",
+     "url": "https://clinicaltrials.gov/study/NCT07579910"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT02754076 (250-201)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT02754076"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05492799 (250-401 extension)",
+     "date": "2023.08.01",
+     "url": "https://clinicaltrials.gov/study/NCT05492799"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07733856 (expanded access)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07733856"
+    },
+    {
+     "name": "Kong et al., global birth prevalence of the mucopolysaccharidoses, J Pediatr Endocrinol Metab",
+     "date": "2021.10.01",
+     "url": "https://doi.org/10.1515/jpem-2020-0742"
+    },
+    {
+     "name": "Quartr summary of Spruce at the Jefferies Global Healthcare Conference (patient pool and price framing; secondary, AI summary)",
+     "date": "2026.06.04",
+     "url": "https://quartr.com/events/spruce-biosciences-inc-sprb-jefferies-global-healthcare-conference-2026_Fk6zSR1U"
+    },
+    {
+     "name": "BiopharmaDive: Brineura approved at $702,000 a year",
+     "date": "2017.04.27",
+     "url": "https://www.biopharmadive.com/news/biomarins-batten-disease-drug-gets-a-yes-at-a-cost-of-702k/441528/"
+    },
+    {
+     "name": "BioMarin Q3 2026 results release (Brineura sales; BioSpace copy)",
+     "date": "2026.11.02",
+     "url": "https://biospace.com/press-releases/biomarin-reports-third-quarter-2026-financial-and-operating-results"
+    },
+    {
+     "name": "FDA press release: Avlayah approved for the neurologic manifestations of Hunter syndrome",
+     "date": "2026.03.25",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-drug-treat-neurologic-manifestations-hunter-syndrome"
+    },
+    {
+     "name": "Ultragenyx release: Fayuvi approved for Sanfilippo syndrome type A (Finviz copy)",
+     "date": "2026.09.17",
+     "url": "https://finviz.com/news/393307/ultragenyx-announces-approval-of-fayuvi-gene-therapy-the-first-ever-fda-approved-treatment-for-sanfilippo-syndrome-type-a-mps-iiia"
+    },
+    {
+     "name": "TipRanks/The Fly: Citizens JMP upgrade with $170M peak sales (secondary)",
+     "date": "2025.10.28",
+     "url": "https://www.tipranks.com/news/the-fly/spruce-biosciences-upgraded-to-outperform-from-market-perform-at-citizens-jmp-thefly"
+    },
+    {
+     "name": "Cure Sanfilippo Foundation: JCR to run a trial of JR-446 in the US and Europe",
+     "date": "2026.06.01",
+     "url": "https://curesanfilippofoundation.org/2026/06/jcr-to-run-clinical-trial-for-jr-446-for-sanfilippo-type-b-in-u-s-and-europe/"
+    },
+    {
+     "name": "Jones Day: Congress expands orphan drug exemptions from Medicare price negotiation",
+     "date": "2025.07.01",
+     "url": "https://www.jonesday.com/en/insights/2025/07/congress-expands-orphan-drug-exemptions-from-medicare-price-negotiations"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Spruce 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526452714/sprb-20260930.htm"
+  },
+  {
+   "name": "Spruce Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526452707/sprb-ex99_1.htm"
+  },
+  {
+   "name": "Spruce 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526345876/sprb-20260630.htm"
+  },
+  {
+   "name": "Spruce Q2 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.08.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526345874/sprb-ex99_1.htm"
+  },
+  {
+   "name": "Spruce 10-Q for the quarter ended 31 Mar 2026",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526221605/sprb-20260331.htm"
+  },
+  {
+   "name": "Spruce Q1 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526220648/sprb-ex99_1.htm"
+  },
+  {
+   "name": "Spruce 10-K for 2025",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526097558/sprb-20251231.htm"
+  },
+  {
+   "name": "Spruce full-year 2025 results release (8-K Exhibit 99.1)",
+   "date": "2026.03.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526097561/sprb-ex99_1.htm"
+  },
+  {
+   "name": "SEC company facts (XBRL) for Spruce, CIK 1683553",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001683553.json"
+  },
+  {
+   "name": "SEC filing index for Spruce, CIK 1683553",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001683553.json"
+  },
+  {
+   "name": "Spruce release: BLA submitted to the FDA seeking accelerated approval of tralesinidase alfa (Business Wire, read as the Finviz copy; secondary copy)",
+   "date": "2026.12.16",
+   "url": "https://finviz.com/news/434097/spruce-biosciences-submits-biologics-license-application-to-us-fda-seeking-accelerated-approval-of-tralesinidase-alfa-enzyme-replacement-therapy-for-sanfilippo-syndrome-type-b"
+  },
+  {
+   "name": "RTTNews: Spruce submits BLA, targets a 2027 US launch (secondary)",
+   "date": "2026.12.16",
+   "url": "https://www.rttnews.com/3723736/spruce-biosciences-sprb-submits-bla-for-ta-ert-targets-potential-2027-u-s-launch-stock-up.aspx?type=qf"
+  },
+  {
+   "name": "Spruce release: separation of CRHX-101 into Adrenyx Biosciences (Finviz copy)",
+   "date": "2026.11.09",
+   "url": "https://finviz.com/news/418929/spruce-biosciences-announces-separation-of-crhx-101-formerly-spr-202-program-into-adrenyx-biosciences"
+  },
+  {
+   "name": "Spruce release: Type B meetings with the FDA (Yahoo copy)",
+   "date": "2026.02.18",
+   "url": "https://finance.yahoo.com/news/spruce-biosciences-announces-positive-type-120000056.html"
+  },
+  {
+   "name": "Briefglance: FDA meetings and the move of the BLA to Q4 2026 (secondary)",
+   "date": "2026.02.18",
+   "url": "https://briefglance.com/companies/spruce-biosciences-inc/pulses/33031"
+  },
+  {
+   "name": "Spruce 8-K of 5 Feb 2026 (WORLDSymposium data)",
+   "date": "2026.02.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526039399/sprb-20260205.htm"
+  },
+  {
+   "name": "Preliminary prospectus supplement for the April 2026 offering (patient numbers; last sale before pricing)",
+   "date": "2026.04.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000119312526163919/sprb-424b5-2026-april.htm"
+  },
+  {
+   "name": "Spruce 8-K of 8 Feb 2023 (private placement warrants at $3.96 before the reverse split)",
+   "date": "2023.02.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000095017023002369/sprb-20230208.htm"
+  },
+  {
+   "name": "Global Genes RARE Daily: Spruce acquires the MPS IIIB enzyme in liquidation (secondary)",
+   "date": "2025.04.15",
+   "url": "https://globalgenes.org/raredaily/spruce-biosciences-acquires-mps-iiib-ert-in-liquidation/"
+  },
+  {
+   "name": "Investing.com: FDA grants Breakthrough Therapy designation (secondary)",
+   "date": "2025.10.06",
+   "url": "https://ng.investing.com/news/company-news/fda-grants-breakthrough-therapy-designation-to-spruces-mps-iiib-drug-93CH-2133061"
+  },
+  {
+   "name": "Phase I/II study of intracerebroventricular tralesinidase alfa, J Clin Invest (PMID 36413418)",
+   "date": "2023.01.17",
+   "url": "https://www.jci.org/articles/view/165076"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07579910 (TrAnsform)",
+   "date": "2026.09.01",
+   "url": "https://clinicaltrials.gov/study/NCT07579910"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT02754076 (250-201)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT02754076"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03784287 (250-202)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT03784287"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05492799 (250-401 extension)",
+   "date": "2023.08.01",
+   "url": "https://clinicaltrials.gov/study/NCT05492799"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07733856 (expanded access)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07733856"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06488924 (JR-446, Japan)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06488924"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07640984 (JR-446, global)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07640984"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07818759 (NeuroGT AAV9 NAGLU gene therapy)",
+   "date": "2026.09.01",
+   "url": "https://clinicaltrials.gov/study/NCT07818759"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05368038 (ScreenPlus newborn screening pilot)",
+   "date": "2026.07.01",
+   "url": "https://clinicaltrials.gov/study/NCT05368038"
+  },
+  {
+   "name": "Kong et al., global birth prevalence of the mucopolysaccharidoses, J Pediatr Endocrinol Metab",
+   "date": "2021.10.01",
+   "url": "https://doi.org/10.1515/jpem-2020-0742"
+  },
+  {
+   "name": "Quartr summary of Spruce at the Jefferies Global Healthcare Conference (patient pool and price framing; secondary, AI summary)",
+   "date": "2026.06.04",
+   "url": "https://quartr.com/events/spruce-biosciences-inc-sprb-jefferies-global-healthcare-conference-2026_Fk6zSR1U"
+  },
+  {
+   "name": "Quartr summary of Spruce at the Leerink Global Healthcare Conference (launch plans, manufacturer; secondary, AI summary)",
+   "date": "2026.03.09",
+   "url": "https://quartr.com/events/spruce-biosciences-inc-sprb-leerink-global-healthcare-conference-2026_Fk6zC8xb"
+  },
+  {
+   "name": "BioMarin Q3 2026 results release (Brineura sales; BioSpace copy)",
+   "date": "2026.11.02",
+   "url": "https://biospace.com/press-releases/biomarin-reports-third-quarter-2026-financial-and-operating-results"
+  },
+  {
+   "name": "BioMarin Q2 2026 results release (Finviz copy)",
+   "date": "2026.08.06",
+   "url": "https://finviz.com/news/378858/biomarin-reports-second-quarter-2026-financial-and-operating-results"
+  },
+  {
+   "name": "BiopharmaDive: Brineura approved at $702,000 a year",
+   "date": "2017.04.27",
+   "url": "https://www.biopharmadive.com/news/biomarins-batten-disease-drug-gets-a-yes-at-a-cost-of-702k/441528/"
+  },
+  {
+   "name": "MedPath: NICE and Brineura (secondary)",
+   "date": "2025.05.16",
+   "url": "https://trial.medpath.com/news/4fb60a8ce9f57fc9/nice-extends-access-to-brineura-for-cln2-batten-disease-while-seeking-long-term-solution"
+  },
+  {
+   "name": "FDA press release: Avlayah approved for the neurologic manifestations of Hunter syndrome",
+   "date": "2026.03.25",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-drug-treat-neurologic-manifestations-hunter-syndrome"
+  },
+  {
+   "name": "Ultragenyx release: Fayuvi approved for Sanfilippo syndrome type A (Finviz copy)",
+   "date": "2026.09.17",
+   "url": "https://finviz.com/news/393307/ultragenyx-announces-approval-of-fayuvi-gene-therapy-the-first-ever-fda-approved-treatment-for-sanfilippo-syndrome-type-a-mps-iiia"
+  },
+  {
+   "name": "MedCity News: Fayuvi approval (secondary)",
+   "date": "2026.09.18",
+   "url": "https://medcitynews.com/2026/09/ultragenyx-gene-therapy-fda-approval-sanfilippo-syndrome-type-a-fayuvi-mps-iiia-rare-disease/"
+  },
+  {
+   "name": "PharmExec: Ultragenyx to sell a rare pediatric disease voucher for $210M (secondary)",
+   "date": "2026.10.08",
+   "url": "https://www.pharmexec.com/view/ultragenyx-sell-rare-pediatric-disease-priority-review-voucher-210-million"
+  },
+  {
+   "name": "MedCity News: Ultragenyx sells a second voucher (secondary)",
+   "date": "2026.10.14",
+   "url": "https://medcitynews.com/2026/10/ultragenyx-rare-pediatric-disease-priority-review-voucher-prv/"
+  },
+  {
+   "name": "Global Genes RARE Daily: Ultragenyx sells a voucher for $203M (secondary)",
+   "date": "2026.10.14",
+   "url": "https://globalgenes.org/raredaily/ultragenyx-agrees-to-sell-rare-pediatric-disease-voucher-for-203-million/"
+  },
+  {
+   "name": "PharmExec: Rocket agrees to sell a voucher for $180M (secondary)",
+   "date": "2026.04.29",
+   "url": "https://www.pharmexec.com/view/rocket-enters-180-definitive-agreement-sell-priority-review-voucher"
+  },
+  {
+   "name": "MedCity News: Rocket voucher sale (secondary)",
+   "date": "2026.06.14",
+   "url": "https://medcitynews.com/2026/06/rocket-pharmaceuticals-rare-disease-priority-review-voucher-prv-rckt/"
+  },
+  {
+   "name": "TipRanks/The Fly: Citizens JMP upgrade with $170M peak sales (secondary)",
+   "date": "2025.10.28",
+   "url": "https://www.tipranks.com/news/the-fly/spruce-biosciences-upgraded-to-outperform-from-market-perform-at-citizens-jmp-thefly"
+  },
+  {
+   "name": "Finviz: shares rise after positive pre-BLA meetings (secondary)",
+   "date": "2026.08.27",
+   "url": "https://finviz.com/news/386148/spruce-biosciences-stock-gains-after-analyst-backs-regulatory-progress"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com; secondary)",
+   "date": "2026.11.13",
+   "url": "https://stockanalysis.com/stocks/sprb/forecast/"
+  },
+  {
+   "name": "Cure Sanfilippo Foundation: JCR to run a trial of JR-446 in the US and Europe",
+   "date": "2026.06.01",
+   "url": "https://curesanfilippofoundation.org/2026/06/jcr-to-run-clinical-trial-for-jr-446-for-sanfilippo-type-b-in-u-s-and-europe/"
+  },
+  {
+   "name": "Jones Day: Congress expands orphan drug exemptions from Medicare price negotiation",
+   "date": "2025.07.01",
+   "url": "https://www.jonesday.com/en/insights/2025/07/congress-expands-orphan-drug-exemptions-from-medicare-price-negotiations"
+  },
+  {
+   "name": "Gibson Dunn: the GLOBE final rule (orphan-only drugs excluded)",
+   "date": "2026.10.14",
+   "url": "https://www.gibsondunn.com/the-globe-final-rule-a-narrow-model-that-may-be-a-bellwether-for-most-favored-nation-pricing/"
+  },
+  {
+   "name": "Spruce licence agreement with BioMarin, Exhibit 10.27 to the 10-K (section 6.7: share of the first voucher sale, percentage redacted)",
+   "date": "2025.04.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1683553/000095017025053945/sprb-ex10_27.htm"
+  },
+  {
+   "name": "Regenxbio release: regulatory update on the RGX-121 BLA for MPS II (complete response letter of 7 Feb 2026; Finviz copy)",
+   "date": "2026.02.09",
+   "url": "https://finviz.com/news/304881/regenxbio-announces-regulatory-update-on-rgx-121-bla-for-mps-ii"
+  },
+  {
+   "name": "Global Genes: Acadia sells its rare pediatric disease voucher for $150M (a third of net proceeds to Neuren)",
+   "date": "2024.11.06",
+   "url": "https://globalgenes.org/raredaily/acadia-sells-rare-pediatric-disease-priority-review-voucher-for-150-million/"
+  }
+ ],
+ "researchNotes": "Researched on request on 18 Dec 2026 from three fact files (finances; drugs, trials and regulation; markets, rivals and analysts) compiled that day from SEC filings, company releases (the 16 Dec 2026 BLA release read as a Finviz copy, because Business Wire refused the fetch and no 8-K was filed for it), ClinicalTrials.gov, the J Clin Invest paper, FDA and rival companies' releases and PubMed. Conference summaries (Quartr, AI-generated), stockanalysis.com and trade press are secondary sources and are marked so. The first-pass screen has no row for Spruce (its market value was below the $200M floor), so there is nothing to reconcile with it. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): tralesinidase alfa $35.0M (the only line; $92.1M if approved, before the $103M of development and milestones); other assets $73M (voucher $81.7M after BioMarin's share, less BioMarin sales milestones $8.3M); net cash $71.1M; equity $179M; $59.27 per diluted share (+38.9% against $42.68). After costs $38.01 (-10.9%; present value of the spending $77.9M, $125M raised as 2.93M shares at $42.68); stress test $37.24 (-12.7%); stress test after costs $26.82 (-37.2%). The engine's figure with every approval certain, $78.16, keeps the voucher at 70%; with the voucher and BioMarin's payments in full as well it is $86.38. At the closes of 17 Dec ($43.28) and 18 Dec ($42.41, possibly intraday) the gap barely moves. What the market pays for: $122.7M of market value plus $16.6M of debt less $87.7M of cash = about $51.6M, against $35.0M for the drug and $73M for the voucher after BioMarin's share and net of sales milestones in the model, less $77.9M of spending the model leaves out. The model value equals the price at about $72M of peak sales (with the voucher) or about 51% odds of approval (drug and voucher scaled together); the value after costs equals the price at about $139M of peak sales or about 80% odds. The analysts' mean target of $147.44 needs about $345M of peak sales. Sensitivities (model value per share, value after costs where given): approval certain $78.16 ($47.60), and with the voucher and BioMarin's payments in full $86.38 ($51.77); refused: little beyond cash less the development to the decision of about $55M, no voucher, no milestones; filing not accepted in February 2027, my case of a 2028.75 launch and 55% odds with the voucher weighted the same, $44.14 ($26.64); approval at 65% $54.78 ($35.73) (voucher weighted at the same odds); launch a year later (2028.75) $54.68 ($35.67); exclusivity two years shorter (2037.6) $55.32 ($36.00); peak at half ($57.5M) $37.24 ($25.02), at twice ($230M) $103.34 ($60.38), at Citizens JMP's $170M $80.35 ($48.71), at $140M $68.85 ($42.87), at $85M $47.78 ($32.17); price a third lower (peak $76.7M) $44.60 ($30.55); margin 8 points higher (55%) $66.77 and lower (39%) $51.77; royalty at half my 10% (margin 52%) $63.96 and at twice (37%) $49.90; BioMarin's share of the voucher none $72.84 ($44.90) and half $52.65 ($34.65); voucher at $200M with a third shared $63.24 ($40.02) and at zero $32.46 ($21.12); six years to peak $56.32; spending without stock compensation ($29M) $39.24 after costs. Decisions on the lead's points. Shares: the 5 Nov 2026 cover count of 2,874,013, no pre-funded warrants left, all 147,584 stock units counted including the 38,920 performance units, options and all warrants out of the money at $42.68 (the 2026 option prices were not found), the Avenue conversion at $60.00 out of the money. Cash: $87.7M at 30 Sep 2026 as reported, no proceeds since; about $15.5M used to 18 Dec 2026 at the Q2 and Q3 average rate is not deducted, by the tracker's rule, and counts in the raise. Debt: $15.0M plus the $1.6M final payment; the second tranche is shown only as possible funding. Lines: one, tralesinidase alfa in MPS IIIB; CRHX-101 has no patient data and is leaving for Adrenyx, so it is text only; tildacerfont is discontinued. Odds: base 90% for a filed drug, 20 points off for acceptance still to come, a small open-label package on a marker (with the FDA's refusal of RGX-121 on a marker of the same kind), manufacturing, safety and a first-time sponsor, nothing added above the base for the FDA's agreements and the 2026 precedents (they are why the base is not cut further). Peak sales: bottom-up from birth prevalence (at most about 300 living US patients at the company's own 1 in 200,000, about 130 at the published figure), not from the company's claim of 450, which is no ceiling; the company's own expectation (200 to 250 treated US patients) is higher; outside the US a small labelled $20M, as no filing plan exists although the 10-K names an own organisation in the EU and UK. Obligations: the BioMarin royalty off the margin (assumed 10%), the $25.5M of development and regulatory milestones in the remaining cost weighted at 70% ($17.9M), an assumed $20M of the up to $100M of sales milestones as a dated negative item in other assets; nothing to Allievex. Voucher: $175M, two thirds kept after BioMarin's share, x 70%, once, in other assets; it does not enter the cash schedule because it is not contracted and comes only after approval. Raise: $125M from the cash schedule in the spending basis, covering the launch to 2029.75 as the going-concern doubt requires. Currency: US dollars throughout. Remaining development cost, $103M (my estimate): to approval, about $35M of manufacturing (the second qualification batch, validation, launch stock; the $22.1M of purchase obligations falls largely here) and about $15M of clinical, regulatory and review work; after approval, about $30M for TrAnsform (14 children for five years with blinded raters and neurosurgical sites, about $17.5M at $0.25M a patient-year plus about $12M of fixed cost) and about $5M for the extension and registry follow-up; $85M in all, plus the BioMarin approval milestones weighted at 70% ($17.9M). The engine charges it in full before the 2027.75 launch, which is earlier than the cash would go out; the cost is not risk-weighted at the filed stage, so it is charged in full even though about $25M of it would not be spent if approval were refused. Q3 R&D was $18.1M, of which manufacturing $10.3M and clinical $5.5M; the company gives no cost by programme. Against other tracker records. Brineura (BMRN) carries a 58% margin with no royalty, $202M of current sales and a $240M peak; my price of $1.2M net is about 2.5 times Brineura's expected net at launch and about 1.5 times Avlayah's list price at 30 kg (about $811,000 a year, DNLI record), justified by a smaller population and management's own range, and tested at a third lower. Avlayah (DNLI) is at 46.75% after a 9.25% royalty, the same as my 47%. DNL126 for MPS IIIA (DNLI) is at 70% approval before filing; mine is 70% after filing. Figures that differ from the fact files: the DNLI record takes MPS IIIA birth prevalence at about 0.7 to 1 per 100,000, while the meta-analysis in the market file gives a pooled 0.52 (Kong et al. 2021), which would mean fewer type A patients than DNLI assumes; the RARE record carries Fayuvi's peak at $400M, where the market file has William Blair at $325M (MedCity News, 18 Sep 2026) and Cantor's '$400M opportunity'; the BMRN record has no Brineura price, and the market file gives $702,000 a year at the 2017 launch and £522,782 a year list in England. Unresolved or not found, and where it matters: the US patient count and how the company counts (it drives the peak; the treated-patient sensitivities cover half and twice); the price (management's range is from an AI summary of a talk); the BioMarin royalty tiers and sales-milestone thresholds (margin and other assets); BioMarin's percentage of a voucher sale, which the licence gives it but redacts (other assets); counts of device events and serious adverse events (odds); whether any patient has been dosed in TrAnsform (the registry said not yet recruiting in September 2026); the result of the second qualification batch; a share count after 5 Nov 2026 (of the five December Form 4s, two were read: settlements of stock units net of tax withholding; three were not); the prices of options granted in 2026; the outcome of the Neurocrine patent case over tildacerfont ($1.9M accrued at 31 Dec 2025); the date of the Rocket voucher sale (April or June 2026); causes of the share moves of 9 Mar, 31 Mar and 6 Apr 2026. The Leerink conference summary names Samsung Biologics as the manufacturer; the 10-K names no manufacturer. Engine limits that shape the inputs: sales follow an S-curve from the launch date, so the model has $7.0M in 2028 although about 30 trial and early-access children could move onto paid drug at once (five years to peak partly makes up for it); the margin steps up from 40% of its value in the launch year; the stress test cuts the drug's odds by a third but leaves other assets whole, so the voucher counts in full at 70% under the stress test (cut by a third as well, the stress test would be about $29 a share). Second check, 18 Dec 2026 (two first checks, then a review in Fable). Five inputs, one grade and the read changed. (1) The licence gives BioMarin a share of the first sale of a priority review voucher (section 6.7, Exhibit 10.27 to the 10-K filed 15 Apr 2025, read by the reviewer); the percentage is redacted, so the draft was wrong to say no sharing was found. Counted: a $175M sale (draft $200M), two thirds kept, at the odds of approval, less sales milestones: other assets $135M to $73M. The third is my assumption (Neuren's licence to Acadia gives the licensor a third; the NIH takes 20%). (2) Peak sales $140M to $115M: the company's own 1 in 200,000 births allows at most about 300 living US patients, not 450. (3) Odds of approval 72% to 70%: the FDA refused Regenxbio's RGX-121 on 7 Feb 2026 over the same kind of marker and a natural-history control. (4) Cash restored to the reported $87.7M at 30 Sep 2026, the tracker's rule; the draft had taken off $15.5M used since. (5) Raise $120M to $125M, from a schedule starting at the balance sheet. Pipeline grade Strong signal to Early signal; read Cheap for a reason to Not cheap on closer look. Model value $85.77 to $59.27 a share; after costs $51.64 to $38.01; stress test $58.18 to $37.24; both $37.35 to $26.82, against $42.68. The raise is 2.93M new shares, 97% of today's count. Under the stress test the drug is worth less than its remaining cost; what is left is net cash and the voucher, which the engine leaves at 70% (cut by a third as well, about $29). Not confirmed: BioMarin's percentage, the milestone triggers and royalty tiers (all redacted), Notes 6 to 13 of the 10-Q, and the FDA's own letter on RGX-121. Not re-checked at source: the Avenue terms, the warrant count (64,000 or 69,000; out of the money either way), the $22.1M of purchase obligations, the award tables and Adrenyx's notes (Notes 6 to 13 of the 10-Q); voucher prices, the NIH's 20%, the company's deck and its 16 Dec release; the TrAnsform registry entry; Brineura's US sales.",
+ "valueCase": {
+  "whyCheap": "The shares have fallen from a highest close of $90.70 on 2 Jan 2026 to $42.68, and the market value of $122.7M is about $51.6M above net cash ($122.7M + $16.6M of debt - $87.7M of cash reported at 30 Sep 2026). The steps down: -10.6% on 5 Feb 2026, the day of the WORLDSymposium data (a link not confirmed); -20.1% on 13 Feb and -12.1% on 17 Feb, after the FDA's manufacturing minutes of 12 Feb, which the company announced on 18 Feb had moved the filing from the first to the fourth quarter of 2026 (the link to the two falls is an inference, as no disclosure on those days was found); and -26.0% on 21 Apr 2026, when $69.0M of shares were sold at $50.00 against a last sale of $70.30. The shares rose 13.7% on 24 Aug (no cause found; a secondary headline of 27 Aug on positive pre-filing meetings is a possible link) and then drifted to a lowest close of $38.00 on 20 Nov 2026 (no cause found), while the 10-Q of 9 Nov restated the going-concern doubt. So the market pays about $51.6M for the drug and the voucher together. The model puts the drug at $35.0M after $103M of remaining development and milestones and the voucher, after BioMarin's share and net of BioMarin sales milestones, at $73M, $108M in all; less the present value of the spending it leaves out ($77.9M), about $30M. With net cash of $71.1M that gives $59.27 per diluted share (+39%), and $38.01 (-11%) after the spending and the raise. On this model the price implies odds of approval of about 51%, against my 70%, or peak sales of about $72M with the voucher counted, against my $115M; without the voucher the model value is $32.46, so the market gives the voucher less than the model does. Two reasons fit: the cash runs short in the second half of 2027, about when the FDA would decide, so the company must raise money at a depressed price before the result, and the whole value hangs on one decision on a small, open-label package with a manufacturing batch still owed. The nine analysts' mean target of $147.44 needs peak sales of about $345M on this model, more than the company's own expectation of 200 to 250 US patients would bring at $1.2M a year.",
+  "marketFears": [
+   "The FDA refuses to file the application or asks for more manufacturing data, pushing a decision into 2028",
+   "A raise near the whole market value before the decision, at or below today's price, under a going-concern warning",
+   "A 22-child open-label package with an external control is not enough for accelerated approval, or the label is narrowed to young children",
+   "Hydrocephalus and device complications, and families' reluctance to accept brain surgery for weekly infusions",
+   "Fewer patients than the company counts and payer resistance to a price above $1M a year",
+   "The voucher is not granted, or BioMarin's redacted share of its sale is larger than assumed"
+  ],
+  "closesGap": [
+   {
+    "event": "Second process qualification batch completed (guided for December 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "FDA filing decision: acceptance, review type and goal date (about 14 Feb 2027; my arithmetic from the 60-day rule)",
+    "date": "2027-02-14"
+   },
+   {
+    "event": "Year-end results: cash, runway and the going-concern assessment (estimated March 2027)",
+    "date": "2027-03-10"
+   },
+   {
+    "event": "Financing to reach the decision and launch (my estimate)",
+    "date": "2027-04-30"
+   },
+   {
+    "event": "FDA mid-cycle communication (estimated mid-2027)",
+    "date": "2027-05-31"
+   },
+   {
+    "event": "FDA decision on accelerated approval and the voucher (about 16 Aug 2027 on a priority review; my arithmetic)",
+    "date": "2027-08-16"
+   },
+   {
+    "event": "US launch and price, and the voucher sale (second half of 2027, guided)",
+    "date": "2027-10-01"
+   }
+  ],
+  "trapRisks": [
+   "The filing is not accepted in February 2027: on my case of a one-year delay and 55% odds the model value is $44.14 a share and $26.64 after costs, and the company would need money before any decision.",
+   "Approval is refused: with no voucher and the development to the decision spent, little is left beyond the remaining cash, before the costs of winding down.",
+   "The raise is larger or cheaper than assumed: $125M at $42.68 is 2.93M new shares, 97% of today's diluted count; the stress test after costs is $26.82, 37.2% below the price.",
+   "The voucher is not granted, or BioMarin's share of its sale (redacted in the licence) is larger than the third assumed: at zero the model value is $32.46 and the value after costs $21.12; with half shared, $52.65 and $34.65.",
+   "Uptake is slow: at half the treated patients (peak $57.5M) the model value is $37.24 and $25.02 after costs; with the price a third lower, $44.60 and $30.55.",
+   "Hydrocephalus or device problems shape the label or deter families, and an intravenous enzyme (JR-446) follows in the 2030s."
+  ],
+  "financing": "Cash was $87.7M at 30 Sep 2026 with no investments, about $69.6M at the end of 2026 on my schedule, against $16.6M owed to Avenue. The company guides cash into the second half of 2027 and the 10-Q restates going-concern doubt. Operating cash use was $44.6M in nine months and Q3 operating expenses were $24.0M, rising with manufacturing and launch preparation. Sources available: up to $15.0M more from Avenue between 1 Jan and 31 Mar 2027 if conditions are met, a further $15.0M at the lender's discretion in the second half of 2027, the unused $75.0M at-the-market programme, and, only after an approval, a voucher (vouchers sold for $180M to $210M in 2026), net of BioMarin's share of the first sale. On my schedule the company needs about $127M more than it has to reach 2029.75, two years after a launch, before any voucher sale; I assume a $125M raise (about 2.93M shares at $42.68, 97% of the diluted count). If the voucher is granted and sold, even net of BioMarin's share most of the launch would be paid for and much of the raise would not be needed; but the money is short before the decision, so at least a bridge of $50M or more is likely first, and the record must and does assume the raise covers a launch.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $179M, or $59.27 per diluted share (3.02M shares), against the $42.68 price, a gap of +39%. But after $32M a year of overhead and pre-launch cost to 2029.75 and the $125M raise a launch needs (2.93M new shares at the price, almost as many as exist today) it is $38.01 (-11%); the stress test gives $37.24 (-13%) and both together $26.82 (-37%). The tracker takes the read after costs, and after costs the shares are not below the model value: not cheap on closer look. The margin is thin and rests on three inputs. BioMarin's share of a voucher sale is in the licence but its size is redacted: I count a third of a $175M sale; with no share the value after costs is $44.90 (+5%), and it equals the price at a share of about 11%. Peak sales are $115M, about 80 US children at $1.2M a year; at about $139M the value after costs equals the price. The odds of approval are 70%. Without the voucher the model value is $32.46. The whole value hangs on one FDA decision on a 22-child open-label package with a manufacturing batch still owed, and the cash runs out about when that decision comes."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "tralesinidase alfa (TA-ERT), enzyme given into the brain's ventricles, Sanfilippo syndrome type B (MPS IIIB)",
+  "reason": "Tralesinidase alfa has a large effect on the disease marker and cognitive differences against natural history over up to seven years, the FDA has agreed the marker route, and Spruce owns it worldwide with US biologic exclusivity to about 2039 and no approved rival for type B. But it is not approved, the efficacy evidence is open-label in 22 children against an external control, it needs brain surgery for a reservoir and weekly or fortnightly infusions, and it serves a few hundred patients at most, with a royalty to BioMarin. Graded Unproven: a real asset that could last a decade if approved, resting on one decision and on a small, uncontrolled data set; Solid would need an approval and the confirmatory trial under way.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "The FDA refuses to file or approve, or narrows the label to young children with preserved function",
+   "The company runs out of cash before the decision and sells most of itself to fund the launch",
+   "A brain-penetrating intravenous enzyme (JR-446) or a one-time gene therapy reaches type B in the 2030s",
+   "The confirmatory TrAnsform trial, reading out about 2033, fails to confirm benefit and the approval is withdrawn"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven: the drug is not approved, its efficacy rests on open-label data in 22 children against an external control, and it serves a few hundred patients at most. Exclusivity to about 2039 is confirmed; Solid would need an approval and the confirmatory trial under way."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 32,
+  "annualBasis": "My estimate, $32M a year, three parts. (1) General and administrative cost: $5.8M in Q3 2026, of which $0.8M was a one-off for the Adrenyx separation, so about $5.0M a quarter or $20M a year, including $3.0M a year of stock compensation (Q3 $0.76M); the company says it will keep rising as it builds a commercial organisation, so I take $24M a year. (2) Research outside the drug the model values: CRHX-101 goes to Adrenyx in the first half of 2027 with its own funding, and the company has no other programme in people or in the laboratory, so about $1M a year. (3) Selling, market access and patient-finding before launch: a chief commercial officer was appointed in March 2026 and the company plans a modest specialist field team; my estimate is about $20M before the launch at about 2027.75, spread over the 2.85 years to 2029.75, about $7M a year. $24M + $1M + $7M = $32M. Selling cost after launch is left to the model's stepped margin and is not charged here. The development of tralesinidase alfa ($85M) and the BioMarin approval milestones (weighted, $18M) are charged by the model in the drug line and are not in this figure. Cross-check: the model charges $103M + $32M x 2.85 = about $194M from now to 2029.75, against about $200M that the company would spend on my schedule over the same period (development about $83M, BioMarin milestones $25.5M if approved, G&A about $70M, pre-launch selling about $20M); today's annual rate of operating expense is $96M (Q3 x 4), about $72M of it R&D, which falls after the launch as manufacturing moves into cost of goods. Without stock compensation (about $3M a year in G&A) the figure is $29M, which gives $39.24 a share after costs and $28.05 for the stress test after costs.",
+  "untilYear": 2029.75,
+  "untilBasis": "The drug is modelled to launch at 2027.75, and the tracker charges corporate cost until two years after a first launch, when sales should cover it: 2029.75. The model's sales are $7.0M in 2028, $32.4M in 2029 and $66.1M in 2030, so on the model's own path sales would cover overhead only from about 2030; the extra half-year is not charged, which is generous.",
+  "raiseUSDm": 125,
+  "raiseBasis": "Cash schedule from the balance sheet of 30 Sep 2026, all my estimates except where a filing is named. Start: $87.7M (reported). Q4 2026: about $18.1M used, leaving about $69.6M at the end of 2026. 2027: development of tralesinidase alfa about $62M (the second qualification batch, validation and launch stock, including most of the $22.1M of purchase obligations, review support, the start of TrAnsform, the extension and early-access studies), BioMarin's $25.5M of approval milestones in full on a US approval about August 2027 (cautious; the split between US and European approval is not disclosed), the spending above in cash of $29M ($32M less stock compensation), and $7.0M of Avenue principal and interest (10-Q schedule): out $123.5M; about $3M is left at mid-August 2027, before the payment to BioMarin. 2028: development $13M (TrAnsform, extension, post-approval commitments), spending $29M, Avenue $6.8M, less about $2.0M of contribution from the model's $7.0M of sales: out $46.8M. 2029 to October (0.75 year): development $8M, spending $21.8M, Avenue $5.2M including the $1.6M final payment, less about $9.1M of contribution from sales: out $25.9M. Shortfall to 2029.75: about $127M. Not counted: the second Avenue tranche (up to $15.0M, only if its conditions are met), the at-the-market programme, interest income, and a voucher sale (not contracted, only after an approval, and net of BioMarin's share). I assume a $125M raise, rounded down. The model value ($59.27) is above the price, so the new shares are counted at the $42.68 price: 2.93M shares, 97% of today's diluted count. A voucher sold after an approval would, net of BioMarin's share, pay for much of the launch and make part of this raise unnecessary; but the money is short before the decision, so a bridge would still come first.",
+  "_checkNote": "The charge of $32M a year to 2029.75 was confirmed, with nothing charged twice with the drug line. The raise rises from $120M to $125M on a cash schedule that now starts at the reported balance of 30 Sep 2026: 2.93M new shares at the price, 97% of the diluted count, and the cash runs out about when the FDA would decide."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "tralesinidase-alfa-mps-iiib",
+  "drug": "tralesinidase alfa",
+  "indication": "Sanfilippo syndrome type B (MPS IIIB), in children",
+  "evidence": "Open-label studies in 22 children with up to 7.3 years of treatment: heparan sulfate in spinal fluid fell by 91.5 ng/mL at week 240 (p<0.0001), normal in most children within about eight weeks, and cognitive scores were 10.67 points (p=0.005) and 34.66 points (p<0.0001) above untreated natural-history children at ages 6 and 10, with grey matter stable from week 48 and liver and spleen volumes normalised.",
+  "vsStandard": "There is no approved treatment for MPS IIIB, only supportive care, so the comparison is with untreated natural history (44 children in study 902). No randomised comparison exists; the confirmatory trial TrAnsform, against standard care, reads out about 2033. Against the closest precedents: Avlayah won accelerated approval for MPS II on a 91% mean fall in the same kind of marker in 47 children, and Fayuvi full approval for type A on a 23.5-point cognitive gain against natural history in 17.",
+  "mechanism": "Enzyme replacement is proven in the body's tissues for several mucopolysaccharidoses, and the FDA has accepted lowering of heparan sulfate in spinal fluid as reasonably likely to predict benefit in the brain form of MPS II (Avlayah) and agreed it for this drug in March 2024; Brineura shows that an enzyme given into the ventricles can be approved and sold for a childhood brain disease. Against that, on 7 Feb 2026 the FDA refused Regenxbio's RGX-121 for MPS II, questioning a marker of the same kind, the natural-history control and the eligibility criteria.",
+  "path": "BLA submitted 16 Dec 2026 for accelerated approval with priority review requested; FDA filing decision about 14 Feb 2027 and, on a priority review, a decision about 16 Aug 2027 (my arithmetic). The FDA agreed the marker and the adequacy of the integrated data in 2024 and 2025 and that the confirmatory trial may start during review; it required a second qualification batch's data before the mid-cycle communication. Its March 2024 advice was a placebo-controlled confirmatory study; the registered TrAnsform compares the drug with no treatment and is not yet recruiting, and agreement on the change is not disclosed.",
+  "risk": "The evidence is open-label in 22 children against an external control, three stopped with hydrocephalus, device complications are not counted, manufacturing at unnamed contractors has already delayed the filing, and cash runs short about when the FDA would decide. Graded Early signal: open-label data in 22 children on a marker against an external control, and no pivotal trial running on a design the FDA is known to have agreed.",
+  "provesIt": {
+   "event": "FDA decision on accelerated approval (about 16 Aug 2027 on a priority review, after the filing decision about 14 Feb 2027)",
+   "date": "2027-08-16"
+  },
+  "_checkNote": "Lowered from Strong signal to Early signal: the evidence is open-label in 22 children, on a marker against an external control, and no pivotal trial is running on a design the FDA is known to have agreed; peers filed on data of this kind are graded Early signal. The FDA's refusal of RGX-121 in February 2026 is now named beside the favourable precedents, and the confirmatory trial's change from the advised placebo control is noted."
+ }
+}

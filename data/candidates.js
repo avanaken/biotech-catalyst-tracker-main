@@ -54,6 +54,23 @@ window.BT.candidates = {
    }
   ]
  },
+ "added": [
+  {
+   "key": "other_immunotherapy",
+   "label": "Other immunotherapy",
+   "short": "Immunotherapy",
+   "date": "2026-12-15",
+   "priceDate": "2026-12-14",
+   "note": "from a review of companies working to make immunotherapy safer or more effective, not from the registry sweep",
+   "companies": [
+    "ADAG",
+    "ATRA",
+    "ENGN",
+    "GNLX",
+    "TARA"
+   ]
+  }
+ ],
  "spendingTest": {
   "years": 2
  },
@@ -63,9 +80,481 @@ window.BT.candidates = {
   "Going-concern statements were looked for on 11 Dec 2026: read in the filing for twelve companies, in search excerpts of the filing for three, and in results releases for eight. Each row says which.",
   "Newness was scored on 11 Dec 2026 with the Target evidence method. The weekly scan does not rescore these lines.",
   "The dose check looked for trials that compare doses, doses changed after a safety problem, and sponsors that say a model chose the dose. No source said AI chose a dose for any of these drugs.",
-  "Where the Value screen's first pass already holds a quick record for a company, both values are shown. They come from different analysts on different dates and can differ twofold."
+  "Where the Value screen's first pass already holds a quick record for a company, both values are shown. They come from different analysts on different dates and can differ twofold.",
+  "Five companies were added on request on 15 Dec 2026 (Atara Biotherapeutics, Adagene, Genelux, enGene and Protara Therapeutics), from a review of companies working to make immunotherapy safer or more effective and not from the registry sweep. Each quick value is one analyst pass made that day at the 14 Dec 2026 close. A second reader checked the share count, cash, debt and going-concern statement of all five against filings; four agreed and one was corrected (Adagene: an $8.0M payment from Sanofi that no filing confirms, and its shares, were taken out). Newness was scored with the tracker's own code for the one drug with a single human gene target (Adagene's); the other four have none. The dose line of each is the same analyst's reading of the company's own reports: a dose question is on file for one (Adagene), and nothing was noted for two (Atara and Genelux)."
  ],
  "companies": [
+  {
+   "ticker": "TARA",
+   "name": "Protara Therapeutics, Inc.",
+   "exchange": "Nasdaq",
+   "area": "other_immunotherapy",
+   "areaLabel": "Other immunotherapy",
+   "areaShort": "Immunotherapy",
+   "drug": "TARA-002",
+   "mechanism": "Killed Streptococcus pyogenes bacterial cell preparation put into the bladder to provoke a local immune response against the tumour",
+   "whatIsNew": "A bacterial immunotherapy from the same source cell bank as OK-432 (Picibanil, used in Japan), given in the bladder as an alternative to BCG; it is also being developed as an injection into cysts for children's lymphatic malformations.",
+   "stage": "Registrational cohort of a Phase 2 trial in BCG-unresponsive bladder cancer, enrolment to complete by the end of 2026; licence application planned for mid-2028",
+   "humanData": "In patients with BCG-unresponsive carcinoma in situ (79 treated, 56 evaluable; data cut 4 Nov 2026), complete response was 63% at any time (35 of 56), 70% at 6 months (31 of 44) and 43% at 12 months (15 of 35); 68% of 6-month responders (15 of 22) still had a complete response at 12 months, and the Kaplan-Meier estimate of complete response at 12 months was 49%. There is no comparison group. No treatment-related side effects of grade 3 or worse, no serious treatment-related events and no stops for treatment-related events were reported; the common effects were painful urination, bladder spasm, tiredness and urgency.",
+   "nextEvent": "Registrational cohort enrolment complete by the end of 2026; licence application in bladder cancer mid-2028. Separately, STARBORN-1 enrolment complete early Q1 2027 and a rolling licence application for lymphatic malformations in the second half of 2027 (company, 30 Nov 2026).",
+   "doseNote": "Six weekly bladder instillations, a second six-dose course for patients not in complete response at 3 months, then three weekly instillations every 3 months as maintenance; no dose comparison or dose change for safety reported.",
+   "mainRisk": "The 12-month complete response of 43% trails the approved Inlexzo and the coming cretostimogene, and the drug would reach a market with five or six options no earlier than 2029.",
+   "otherProgrammes": "TARA-002 in children's lymphatic malformations (STARBORN-1, registrational Phase 2; clinical success in 14 of 16 evaluable, data cut 15 Oct 2026; Breakthrough Therapy, Fast Track, Orphan Drug and Rare Pediatric Disease designations); intravenous choline chloride for patients fed through a vein (THRIVE-3, Phase 2b/3, interim results guided for Q4 2026); TARA-002 in BCG-naive patients, where the randomised Phase 3 ADVANCED-3 is being redesigned as an exploratory open-label trial from the first half of 2027.",
+   "trials": [
+    {
+     "nct": "NCT05951179",
+     "phase": "Phase 2",
+     "status": "Recruiting",
+     "note": "ADVANCED-2, single-arm; Cohort B (BCG-unresponsive, 75 to 100 patients) is registrational; 131 estimated in the registry; primary completion Oct 2031"
+    },
+    {
+     "nct": "NCT07480356",
+     "phase": "Phase 3",
+     "status": "Recruiting",
+     "note": "ADVANCED-3, TARA-002 against intravesical chemotherapy in BCG-naive disease, 284 planned; the company said on 30 Nov 2026 it is being redesigned as an exploratory open-label trial (registry last verified Jun 2026, not yet updated)"
+    },
+    {
+     "nct": "NCT05871970",
+     "phase": "Phase 2",
+     "status": "Recruiting",
+     "note": "STARBORN-1, children with macrocystic or mixed cystic lymphatic malformations, 38 planned; primary completion Apr 2027"
+    },
+    {
+     "nct": "NCT06910943",
+     "phase": "Phase 2/Phase 3",
+     "status": "Recruiting",
+     "note": "THRIVE-3, IV choline chloride in intestinal failure on long-term parenteral support, 129 planned; primary completion Mar 2028"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "TARA-002",
+     "disease": "bladder cancer that no longer responds to BCG (a killed bacterial preparation that rouses the immune system broadly: no single human gene target)",
+     "type": "bacterial immunotherapy",
+     "score": null,
+     "label": "Not ranked",
+     "reason": "Not ranked: no human gene target on file.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "ClinicalTrials.gov NCT05951179",
+       "date": "",
+       "url": "https://clinicaltrials.gov/study/NCT05951179"
+      },
+      {
+       "name": "Protara 8-K: updated ADVANCED-2 and STARBORN-1 interim results",
+       "date": "2026-11-30",
+       "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+      }
+     ]
+    }
+   ],
+   "newnessTop": {
+    "drug": "TARA-002",
+    "disease": "bladder cancer that no longer responds to BCG (a killed bacterial preparation that rouses the immune system broadly: no single human gene target)",
+    "type": "bacterial immunotherapy",
+    "score": null,
+    "label": "Not ranked",
+    "reason": "Not ranked: no human gene target on file.",
+    "caveat": "",
+    "sources": [
+     {
+      "name": "ClinicalTrials.gov NCT05951179",
+      "date": "",
+      "url": "https://clinicaltrials.gov/study/NCT05951179"
+     },
+     {
+      "name": "Protara 8-K: updated ADVANCED-2 and STARBORN-1 interim results",
+      "date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+     }
+    ]
+   },
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "The 10-Q for the quarter ended 30 Sep 2026 (Note 1, page 5) says current financial resources are sufficient for the company's estimated liquidity needs for at least 12 months from the date of issue, and that it will need to raise more capital to fully carry out its plans; it does not state substantial doubt. The Q3 release of 6 Nov 2026 guides a cash runway into 2028.",
+    "sources": [
+     {
+      "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+     }
+    ]
+   },
+   "check": {
+    "date": "2026-12-15",
+    "verdict": "confirmed",
+    "note": "The 10-Q gives 61,570,351 shares at 3 Nov 2026 and 3,400,272 pre-funded warrants at 30 Sep 2026, of which 1,600,128 were exercised after it (leaving 1,800,144). It also agrees on cash of $25.15M plus $117.93M of marketable debt securities ($143.1M; $0.745M restricted left out), no debt, no at-the-market sales, and nine-month operating cash use of $55.17M (about $18.4M a quarter). The Novex manufacturing-asset purchase of 4 Nov 2026 was $8.75M, subject to credits and adjustments, and closed at signing. The 10-Q states no substantial doubt."
+   },
+   "sources": [
+    {
+     "name": "Protara 8-K: updated ADVANCED-2 and STARBORN-1 interim results",
+     "date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+    },
+    {
+     "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+    },
+    {
+     "name": "Protara Third Quarter 2026 Financial Results and Business Update",
+     "date": "2026-11-06",
+     "url": "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
+     "date": "2026-12-15",
+     "url": "https://clinicaltrials.gov/study/NCT05951179"
+    },
+    {
+     "name": "TARA quote",
+     "date": "2026-12-15",
+     "url": "https://stockanalysis.com/stocks/tara/"
+    }
+   ],
+   "price": 2.47,
+   "priceDate": "2026-12-14",
+   "perShare": 9.847288291026352,
+   "gap": 2.9867563931280774,
+   "deep": true,
+   "belowOneDollar": false,
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "runwayQuarters": 7.301630434782609,
+   "spend": {
+    "years": 2,
+    "annualUSDm": 73.6,
+    "cashUSDm": 134.35,
+    "raiseUSDm": 12.849999999999994,
+    "perShare": 7.366846729791341,
+    "gap": 1.9825290404013525,
+    "newSharesM": 5.2024291497975685,
+    "issueBasis": "price"
+   },
+   "priceCheck": {
+    "certain": 23.225967834659045,
+    "reading": "at",
+    "readingLabel": "At or below the model value",
+    "lead": {
+     "drug": "TARA-002 (BCG-unresponsive bladder cancer)",
+     "peakUSDm": 430
+    },
+    "needed": {
+     "status": "covered",
+     "peakUSDm": null,
+     "multiple": null
+    }
+   },
+   "group": "holds",
+   "groupWhy": "Priced below the quick value, and still below it after two years of spending; no going-concern statement was found.",
+   "firstPass": null,
+   "quick": {
+    "ticker": "TARA",
+    "name": "Protara Therapeutics, Inc.",
+    "businessType": "clinical-stage developer",
+    "profile": "clinical_stage",
+    "price": 2.47,
+    "marketCapUSDm": 157,
+    "cashUSDm": 134.35,
+    "debtUSDm": 0,
+    "evUSDm": 22,
+    "netCashPct": 0.8584664536741213,
+    "quarterlyBurnUSDm": 18.4,
+    "balanceSheetDate": "2026-09-30",
+    "perShare": 9.847288291026352,
+    "gap": 2.9867563931280774,
+    "pipelineUSDm": 490,
+    "otherUSDm": 0,
+    "drugs": [
+     {
+      "drug": "TARA-002 (BCG-unresponsive bladder cancer)",
+      "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
+      "stage": "Phase 3",
+      "peakSalesUSDm": 430,
+      "approvalPct": 50,
+      "rNPVUSDm": 305,
+      "share": 0.622605089374318,
+      "peakSalesBasis": "My estimate on the CG Oncology record's figures: 15,000 US BCG-unresponsive patients treated a year x 10% share (a later, fifth or sixth entrant with 43% complete response at 12 months) = 1,500 patients x $260,000 = $390M US, plus 10% ex-US = about $430M"
+     },
+     {
+      "drug": "IV choline chloride",
+      "indication": "Choline deficiency in adolescents and adults with intestinal failure on long-term parenteral support",
+      "stage": "Phase 3",
+      "peakSalesUSDm": 200,
+      "approvalPct": 50,
+      "rNPVUSDm": 97,
+      "share": 0.19886743709785543,
+      "peakSalesBasis": "My estimate: about 30,000 US patients on long-term parenteral support x 78% choline deficient (THRIVE-1, per 2025 annual report) = 23,400 x 20% treated = about 4,700 x $40,000 a year (price my assumption) = about $190M, plus a little ex-US = $200M"
+     },
+     {
+      "drug": "TARA-002 (lymphatic malformations)",
+      "indication": "Macrocystic and mixed cystic lymphatic malformations in children",
+      "stage": "Phase 3",
+      "peakSalesUSDm": 60,
+      "approvalPct": 60,
+      "rNPVUSDm": 80,
+      "share": 0.1632809993554493,
+      "peakSalesBasis": "My estimate: 1,400 to 1,800 US cases a year (company, 2025 annual report) x about 40% treated with TARA-002 = about 640 x $75,000 a course (price my assumption) = $48M, plus older patients and ex-US = $60M"
+     },
+     {
+      "drug": "TARA-002 (BCG-naive and papillary bladder cancer)",
+      "indication": "High-risk non-muscle invasive bladder cancer in patients who have not had BCG or had it long ago, and papillary-only disease",
+      "stage": "Phase 2",
+      "peakSalesUSDm": 300,
+      "approvalPct": 12,
+      "rNPVUSDm": 7,
+      "share": 0.015246474172377221,
+      "peakSalesBasis": "My estimate: about half the 3,500 treated patients in the CG Oncology record's BCG-naive line (later entry, no randomised trial now planned) = 1,500 x $200,000 = $300M"
+     }
+    ],
+    "analystTargetUSD": 25.33,
+    "thesis": "A New York company whose main drug, TARA-002, is put into the bladder for bladder cancer that no longer responds to BCG; the registrational cohort finishes enrolling at the end of 2026 and a licence application is planned for mid-2028. It also has a near-registration child lymphatic malformation use and intravenous choline in a Phase 2b/3 trial, with about $134M of cash (after an $8.75M purchase of manufacturing assets in November 2026) and no debt.",
+    "whyCheap": "The 12-month complete response of 43% (15 of 35) trails the approved Inlexzo and the coming cretostimogene, an application is not expected before mid-2028 in a market that will already have five or six drugs, the randomised trial in BCG-naive patients was dropped for an exploratory design, and the chief executive changed on 30 Nov 2026.",
+    "keyRisk": "Durability: if the 12-month complete response in the full registrational cohort stays in the 40s, TARA-002 enters a crowded market late with little to set it apart beyond its clean safety record.",
+    "nextCatalyst": "Interim dose-confirmation results of the THRIVE-3 trial of IV choline chloride (guided Q4 2026); then STARBORN-1 enrolment complete early Q1 2027 and a rolling licence application for lymphatic malformations in H2 2027",
+    "nextCatalystDate": "2026-12-31",
+    "confidence": "medium",
+    "unverified": "All four peak sales figures are my estimates; prices for IV choline and the lymphatic malformation use are my assumptions. The voucher value (100) is my estimate and the voucher programme ends for approvals after 30 Sep 2029. Chugai royalty, if any, not found. Whether the 3 Nov 2026 share count includes the 1,599,447 shares from pre-funded warrants exercised after 30 Sep is my reading (59,967,669 at 30 Sep + 1,599,447 = 61,567,116, close to 61,570,351). THRIVE-3 interim results not found as of 15 Dec 2026.",
+    "flags": [],
+    "sources": [
+     {
+      "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+     },
+     {
+      "name": "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+     },
+     {
+      "name": "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+     },
+     {
+      "name": "stockanalysis.com TARA quote (shares, analyst target)",
+      "date": "",
+      "url": "https://stockanalysis.com/stocks/tara/"
+     }
+    ],
+    "deep": true,
+    "triage": null,
+    "priceDate": "2026-12-14",
+    "addedOn": "2026-12-15"
+   }
+  },
+  {
+   "ticker": "ENGN",
+   "name": "enGene Therapeutics Inc.",
+   "exchange": "Nasdaq",
+   "area": "other_immunotherapy",
+   "areaLabel": "Other immunotherapy",
+   "areaShort": "Immunotherapy",
+   "drug": "detalimogene voraplasmid (EG-70)",
+   "mechanism": "Non-viral gene therapy put into the bladder that makes two things in the bladder lining, the immune signalling protein interleukin-12 and a component that activates RIG-I (a sensor of the innate immune system), to rouse an immune attack on the tumour",
+   "whatIsNew": "It would be the first non-viral gene therapy for bladder cancer that no longer responds to BCG (Bacillus Calmette-Guerin), given into the bladder without a virus, BCG or a device; the only approved gene therapy in this setting, Adstiladrin, uses a virus.",
+   "stage": "Pivotal cohort of a Phase 2 trial complete; application to the FDA to start by the end of 2026",
+   "humanData": "In the pivotal Cohort 1 of LEGEND (125 patients treated, 120 assessable for efficacy, BCG-unresponsive carcinoma in situ, single arm with no comparison group; data cut 29 Oct 2026), 56% had a complete response at any time and 24% were in complete response at 12 months (of 110 assessed); median duration of response was 10.1 months. Treatment-related side effects occurred in 59% of 125, grade 3 in 4%, none of grade 4 or 5; serious treatment-related events 2% and 1% stopped treatment for side effects. Three per cent of assessable patients progressed to muscle-invasive disease and 86% have kept their bladder. The interim cut of 21 Apr 2026 had shown 54% at any time and 13.3% at 12 months (of 98).",
+   "nextEvent": "Biologics License Application to start by the end of 2026 and finish in the first half of 2027, with possible approval in 2027; update on the bladder pre-rinse cohort in mid-2027 (company release, 11 Nov 2026).",
+   "doseNote": "No dose comparison reported; the schedule is induction followed by maintenance, and patients without a response may be re-treated (in the April 2026 cut, 6 of 43 re-treated patients converted to complete response).",
+   "mainRisk": "Its 24% complete response at 12 months trails Inlexzo, Anktiva and cretostimogene in the same setting, so even with approval it may take only a small share of the market.",
+   "otherProgrammes": "Other LEGEND cohorts: BCG-naive and inadequately BCG-treated carcinoma in situ (Cohorts 2a and 2b), papillary-only BCG-unresponsive disease (Cohort 3), and detalimogene after a surfactant bladder pre-rinse; no data disclosed for these. No other drug in the clinic.",
+   "trials": [
+    {
+     "nct": "NCT04752722",
+     "phase": "Phase 1/2",
+     "status": "Recruiting",
+     "note": "LEGEND: detalimogene in BCG-unresponsive and high-risk BCG-naive or incompletely treated non-muscle invasive bladder cancer; 350 planned; primary completion est. Apr 2028 (registry, verified Aug 2026)"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "Detalimogene voraplasmid (EG-70)",
+     "disease": "bladder cancer that no longer responds to BCG (a plasmid that makes interleukin-12, a protein built from two genes: not one gene target)",
+     "type": "gene therapy",
+     "score": null,
+     "label": "Not ranked",
+     "reason": "Not ranked: no human gene target on file.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "ClinicalTrials.gov NCT04752722",
+       "date": "",
+       "url": "https://clinicaltrials.gov/study/NCT04752722"
+      },
+      {
+       "name": "enGene 8-K and LEGEND Cohort 1 release (11 Nov 2026)",
+       "date": "2026-11-11",
+       "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+      }
+     ]
+    }
+   ],
+   "newnessTop": {
+    "drug": "Detalimogene voraplasmid (EG-70)",
+    "disease": "bladder cancer that no longer responds to BCG (a plasmid that makes interleukin-12, a protein built from two genes: not one gene target)",
+    "type": "gene therapy",
+    "score": null,
+    "label": "Not ranked",
+    "reason": "Not ranked: no human gene target on file.",
+    "caveat": "",
+    "sources": [
+     {
+      "name": "ClinicalTrials.gov NCT04752722",
+      "date": "",
+      "url": "https://clinicaltrials.gov/study/NCT04752722"
+     },
+     {
+      "name": "enGene 8-K and LEGEND Cohort 1 release (11 Nov 2026)",
+      "date": "2026-11-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+     }
+    ]
+   },
+   "dose": null,
+   "goingConcern": {
+    "stated": false,
+    "basis": "The 10-Q for the quarter ended 31 Jul 2026 (Note 1, Description of Business, liquidity paragraph) says cash, equivalents and marketable securities at 31 Jul 2026 will be sufficient for at least the next 12 months from issue, so no substantial doubt is stated, while noting the company will need more funding and that the runway relies on savings from the June 2026 workforce cut.",
+    "sources": [
+     {
+      "name": "enGene 10-Q for the quarter ended 31 Jul 2026, Note 1",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/R9.htm"
+     }
+    ]
+   },
+   "check": {
+    "date": "2026-12-15",
+    "verdict": "confirmed",
+    "note": "The 8-K of 12 Nov 2026 gives about $245.8M of cash, cash equivalents and marketable securities at 31 Oct 2026, preliminary and unaudited; the annual report had not been filed by 15 Dec 2026. The 10-Q to 31 Jul 2026 agrees on 67,016,316 shares (2 Sep 2026), 2,735,295 pre-funded warrants at $0.0001, no at-the-market sales and the $25.0M Hercules loan (carried at $25.4M including accrued interest; $27.7M repayable with the end charge). Operating cash use was $78.3M in the nine months to 31 Jul 2026 (Q3 $18.9M); the $20.5M a quarter used is the fall in cash from 31 Jul to 31 Oct. The 10-Q states no substantial doubt."
+   },
+   "sources": [
+    {
+     "name": "enGene 8-K and LEGEND Cohort 1 release (11 Nov 2026)",
+     "date": "2026-11-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+    },
+    {
+     "name": "enGene 10-Q for the quarter ended 31 Jul 2026",
+     "date": "2026-09-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
+    },
+    {
+     "name": "enGene interim LEGEND results release (7 May 2026)",
+     "date": "2026-05-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486dex991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04752722",
+     "date": "2026-08",
+     "url": "https://clinicaltrials.gov/study/NCT04752722"
+    }
+   ],
+   "price": 1.99,
+   "priceDate": "2026-12-14",
+   "perShare": 6.639950866483401,
+   "gap": 2.336658726876081,
+   "deep": true,
+   "belowOneDollar": false,
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "runwayQuarters": 11.990243902439024,
+   "spend": {
+    "years": 2,
+    "annualUSDm": 82,
+    "cashUSDm": 245.8,
+    "raiseUSDm": 0,
+    "perShare": 4.536119860476499,
+    "gap": 1.279457216319849,
+    "newSharesM": 0,
+    "issueBasis": "none"
+   },
+   "priceCheck": {
+    "certain": 10.793573450986822,
+    "reading": "at",
+    "readingLabel": "At or below the model value",
+    "lead": {
+     "drug": "detalimogene voraplasmid",
+     "peakUSDm": 300
+    },
+    "needed": {
+     "status": "covered",
+     "peakUSDm": null,
+     "multiple": null
+    }
+   },
+   "group": "holds",
+   "groupWhy": "Priced below the quick value, and still below it after two years of spending; no going-concern statement was found.",
+   "firstPass": null,
+   "quick": {
+    "ticker": "ENGN",
+    "name": "enGene Therapeutics Inc.",
+    "businessType": "clinical-stage developer",
+    "profile": "clinical_stage",
+    "price": 1.99,
+    "marketCapUSDm": 139,
+    "cashUSDm": 245.8,
+    "debtUSDm": 25.4,
+    "evUSDm": -82,
+    "netCashPct": 1.5878962536023054,
+    "quarterlyBurnUSDm": 20.5,
+    "balanceSheetDate": "2026-10-31",
+    "perShare": 6.639950866483401,
+    "gap": 2.336658726876081,
+    "pipelineUSDm": 243,
+    "otherUSDm": 0,
+    "drugs": [
+     {
+      "drug": "detalimogene voraplasmid",
+      "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
+      "stage": "Phase 3",
+      "peakSalesUSDm": 300,
+      "approvalPct": 50,
+      "rNPVUSDm": 243,
+      "share": 1,
+      "peakSalesBasis": "My estimate, on the tracker's CG Oncology figures: about 15,000 US patients treated a year x 7% share (trails four approved rivals on response and durability) = about 1,050 patients x $260,000 = $273M, plus about 10% outside the US = about $300M; two brokers cut peak sales to $350M after the May 2026 data"
+     }
+    ],
+    "analystTargetUSD": 4.29,
+    "thesis": "A Montreal developer with one drug, detalimogene, an instilled non-viral gene therapy for BCG-unresponsive bladder cancer that reached 56% complete response in 120 patients; it plans to start an application to the FDA by the end of 2026. The market value of about $139M is well below the roughly $220M of cash net of debt.",
+    "whyCheap": "On 7 May 2026 interim data showed responses fading (12-month complete response 13%), the shares fell 81% in a day, two brokers cut peak sales to $350M, and half the staff and most senior officers left in June-July 2026.",
+    "keyRisk": "Durability: 24% complete response at 12 months and a median response of 10.1 months trail Inlexzo, Anktiva and cretostimogene, so even if approved the drug may win little of the market.",
+    "nextCatalyst": "Start of the application to the FDA (by end-2026); completion in the first half of 2027",
+    "nextCatalystDate": "2026-12-31",
+    "confidence": "low",
+    "unverified": "Cash of $245.8M at 31 Oct 2026 is a preliminary, unaudited company estimate; the annual report for the year to 31 Oct 2026 was not yet filed. Restricted stock units outstanding not read. Peak sales, launch year and margin are my estimates. Price $1.99 is to two decimals.",
+    "flags": [],
+    "sources": [
+     {
+      "name": "enGene 8-K of 12 Nov 2026 (preliminary cash at 31 Oct 2026) with LEGEND release (Exhibit 99.3)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
+     },
+     {
+      "name": "enGene 10-Q for the quarter ended 31 Jul 2026",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
+     },
+     {
+      "name": "enGene 8-K of 7 May 2026 (interim LEGEND data)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486d8k.htm"
+     },
+     {
+      "name": "stockanalysis.com ENGN price history",
+      "date": "",
+      "url": "https://stockanalysis.com/stocks/engn/history/"
+     }
+    ],
+    "deep": true,
+    "triage": null,
+    "priceDate": "2026-12-14",
+    "addedOn": "2026-12-15"
+   }
+  },
   {
    "ticker": "NBP",
    "name": "NovaBridge Biosciences (formerly I-Mab)",
@@ -1711,7 +2200,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 8.821107481024185,
    "gap": 11.424095043696036,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -1800,7 +2289,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/clrb/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -1939,7 +2428,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 17.422933746289374,
    "gap": 7.257314571701125,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -2048,10 +2537,257 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/acet/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
+   }
+  },
+  {
+   "ticker": "GNLX",
+   "name": "Genelux Corporation",
+   "exchange": "Nasdaq",
+   "area": "other_immunotherapy",
+   "areaLabel": "Other immunotherapy",
+   "areaShort": "Immunotherapy",
+   "drug": "Olvi-Vec (olvimulogene nanivacirepvec)",
+   "mechanism": "Oncolytic vaccinia virus given into the abdomen to kill tumour cells and stimulate an immune response, followed by platinum chemotherapy and bevacizumab",
+   "whatIsNew": "Aims to make tumours that no longer respond to platinum chemotherapy respond to it again, using a single two-day course of a cancer-killing virus before chemotherapy; no oncolytic virus is approved for ovarian cancer.",
+   "stage": "Phase 3 (OnPrime/GOG-3076, randomised, about 186 patients); topline results guided for the second half of 2026 and not announced as of 15 Dec 2026",
+   "humanData": "In the single-arm Phase 2 VIRO-15 trial, 27 heavily pretreated patients with platinum-resistant (14) or platinum-refractory (13) ovarian cancer, a median of four prior lines, received Olvi-Vec then platinum chemotherapy with or without bevacizumab: the response rate was 54% (95% confidence interval 33-74%), median progression-free survival 11.0 months and median overall survival 15.7 months (data cut 31 Mar 2022). Treatment-related grade 3 side effects were fever in 3.7% and abdominal pain in 7.4%; there were no grade 4 events and no one stopped treatment because of side effects. There was no comparison group.",
+   "nextEvent": "Topline progression-free survival results from the Phase 3 OnPrime/GOG-3076 trial, guided for the second half of 2026 (company report of 16 Nov 2026); the FDA has recommended a pre-licence-application meeting once the results are in. Updated lung cancer dose-finding data were also guided for the end of 2026.",
+   "doseNote": "",
+   "mainRisk": "Everything rests on one Phase 3 readout backed by a 27-patient single-arm trial, and cash of $15.5M pro forma lasts only into the first quarter of 2027, with the company stating substantial doubt about continuing as a going concern.",
+   "otherProgrammes": "Olvi-Vec given into a vein in lung cancer: a Phase 1b/2 trial in small cell lung cancer run in China by the licensee Newsoara (9 evaluable patients, 3 partial responses, data cut 23 Dec 2025) and the Phase 2 VIRO-25 trial in non-small cell lung cancer in the United States (5 evaluable patients, disease controlled in 3, no responses reported, data cut 31 Dec 2025). Newsoara holds the rights in mainland China, Taiwan, Hong Kong and Macau; it has paid $11.0M and could pay up to $160.5M more in milestones plus mid-single-digit to mid-teens per cent royalties.",
+   "trials": [
+    {
+     "nct": "NCT05281471",
+     "phase": "Phase 3",
+     "status": "Recruiting",
+     "note": "OnPrime/GOG-3076: Olvi-Vec then platinum doublet and bevacizumab versus physician's choice of chemotherapy and bevacizumab, randomised 2 to 1, about 186 patients after at least three prior lines; primary endpoint progression-free survival by blinded central review, analysed at 127 events; primary completion estimated Dec 2026"
+    },
+    {
+     "nct": "NCT02759588",
+     "phase": "Phase 2",
+     "status": "Completed",
+     "note": "VIRO-15: single-arm, 27 patients, response rate 54%, median progression-free survival 11.0 months (JAMA Oncology 2023)"
+    },
+    {
+     "nct": "NCT07136285",
+     "phase": "Phase 1b/2",
+     "status": "Ongoing (registry status not read)",
+     "note": "Small cell lung cancer, Olvi-Vec into a vein with platinum and etoposide, run by Newsoara in China; 3 of 9 evaluable patients responded (data cut 23 Dec 2025)"
+    },
+    {
+     "nct": "NCT06463665",
+     "phase": "Phase 2",
+     "status": "Ongoing (registry status not read)",
+     "note": "VIRO-25, non-small cell lung cancer after platinum and a checkpoint inhibitor, United States; disease controlled in 3 of 5 evaluable patients (data cut 31 Dec 2025)"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "Olvi-Vec (olvimulogene nanivacirepvec)",
+     "disease": "platinum-resistant ovarian cancer (a cancer-killing vaccinia virus: no single human gene target)",
+     "type": "oncolytic virus",
+     "score": null,
+     "label": "Not ranked",
+     "reason": "Not ranked: no human gene target on file.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "ClinicalTrials.gov NCT05281471",
+       "date": "",
+       "url": "https://clinicaltrials.gov/study/NCT05281471"
+      },
+      {
+       "name": "Genelux 10-Q for the quarter ended 30 Sep 2026",
+       "date": "2026-11-16",
+       "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+      }
+     ]
+    }
+   ],
+   "newnessTop": {
+    "drug": "Olvi-Vec (olvimulogene nanivacirepvec)",
+    "disease": "platinum-resistant ovarian cancer (a cancer-killing vaccinia virus: no single human gene target)",
+    "type": "oncolytic virus",
+    "score": null,
+    "label": "Not ranked",
+    "reason": "Not ranked: no human gene target on file.",
+    "caveat": "",
+    "sources": [
+     {
+      "name": "ClinicalTrials.gov NCT05281471",
+      "date": "",
+      "url": "https://clinicaltrials.gov/study/NCT05281471"
+     },
+     {
+      "name": "Genelux 10-Q for the quarter ended 30 Sep 2026",
+      "date": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+     }
+    ]
+   },
+   "dose": null,
+   "goingConcern": {
+    "stated": true,
+    "basis": "The 10-Q for the quarter ended 30 Sep 2026 (Note 1, Liquidity and Capital Resources) says recurring losses and cash use 'raise substantial doubt about the Company's ability to continue as a going concern'; cash is expected to last into the first quarter of 2027. The auditor's report on the 2025 accounts also carried a going-concern paragraph.",
+    "sources": [
+     {
+      "name": "Genelux 10-Q for the quarter ended 30 Sep 2026",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+     }
+    ]
+   },
+   "check": {
+    "date": "2026-12-15",
+    "verdict": "confirmed",
+    "note": "The 10-Q gives 48,064,184 shares at 11 Nov 2026 (45,488,978 at 30 Sep plus the 2,552,458 sold in Oct-Nov), $9.445M of cash including $2.0M restricted, $1.0M of marketable securities, no debt, and nine-month operating cash use of $18.43M (about $6.1M a quarter). The $5.1M net from at-the-market sales in October and November is in Note 13. Sales after 11 Nov 2026 could not be checked because none is filed until the next report. An equipment finance lease with up to $6.2M of payments starts about Q1 2027 and is left out as a lease. The 10-Q states substantial doubt about continuing as a going concern."
+   },
+   "sources": [
+    {
+     "name": "Genelux 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026-11-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+    },
+    {
+     "name": "Genelux 10-K for 2025",
+     "date": "2026-03-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05281471",
+     "date": "2026-08",
+     "url": "https://clinicaltrials.gov/study/NCT05281471"
+    },
+    {
+     "name": "VIRO-15 Phase 2 trial, JAMA Oncology 2023;9(7):903-908",
+     "date": "2023-07-01",
+     "url": "https://doi.org/10.1001/jamaoncol.2023.1007"
+    },
+    {
+     "name": "Genelux 8-K: interim lung cancer data",
+     "date": "2026-01-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226000270/ex99-1.htm"
+    },
+    {
+     "name": "Genelux Q3 2026 results release (finviz copy)",
+     "date": "2026-11-16",
+     "url": "https://finviz.com/news/423535/genelux-corporation-reports-third-quarter-financial-results-and-provides-business-updates"
+    }
+   ],
+   "price": 1.99,
+   "priceDate": "2026-12-14",
+   "perShare": 2.8956781966325904,
+   "gap": 0.45511467167466857,
+   "deep": true,
+   "belowOneDollar": false,
+   "cashSinceUSDm": 5.1,
+   "cashSinceNote": "the net proceeds of at-the-market share sales in October and November 2026 (2,552,458 shares; 10-Q Note 13)",
+   "runwayQuarters": 2.2131147540983607,
+   "spend": {
+    "years": 2,
+    "annualUSDm": 24.4,
+    "cashUSDm": 13.5,
+    "raiseUSDm": 35.3,
+    "perShare": 2.0386993796189827,
+    "gap": 0.024472050059790362,
+    "newSharesM": 17.73869346733668,
+    "issueBasis": "price"
+   },
+   "priceCheck": {
+    "certain": 12.818206828056441,
+    "reading": "at",
+    "readingLabel": "At or below the model value",
+    "lead": {
+     "drug": "Olvi-Vec (ovarian cancer)",
+     "peakUSDm": 600
+    },
+    "needed": {
+     "status": "found",
+     "peakUSDm": 468.75,
+     "multiple": 0.78125
+    }
+   },
+   "group": "fails",
+   "groupWhy": "Priced below the quick value, but the latest filing has a going-concern statement.",
+   "firstPass": null,
+   "quick": {
+    "ticker": "GNLX",
+    "name": "Genelux Corporation",
+    "businessType": "clinical-stage developer",
+    "profile": "clinical_stage",
+    "price": 1.99,
+    "marketCapUSDm": 96,
+    "cashUSDm": 8.4,
+    "debtUSDm": 0,
+    "evUSDm": 87,
+    "netCashPct": 0.08786610878661089,
+    "quarterlyBurnUSDm": 6.1,
+    "balanceSheetDate": "2026-09-30",
+    "perShare": 2.8956781966325904,
+    "gap": 0.45511467167466857,
+    "pipelineUSDm": 137,
+    "otherUSDm": 5.1,
+    "drugs": [
+     {
+      "drug": "Olvi-Vec (ovarian cancer)",
+      "indication": "Platinum-resistant or platinum-refractory ovarian cancer after at least three prior lines",
+      "stage": "Phase 3",
+      "peakSalesUSDm": 600,
+      "approvalPct": 40,
+      "rNPVUSDm": 179,
+      "share": 1,
+      "peakSalesBasis": "My estimate: about 16,000 US and EU patients a year with platinum-resistant ovarian cancer at third line or later x 25% share = 4,000 x $150,000 = $600M (below the tracker's $1,200M for Corcept's relacorilant, which has a broader label)"
+     },
+     {
+      "drug": "Olvi-Vec (lung cancer, systemic)",
+      "indication": "Small cell and non-small cell lung cancer after platinum",
+      "stage": "Phase 2",
+      "peakSalesUSDm": 500,
+      "approvalPct": 10,
+      "rNPVUSDm": -42,
+      "share": 0,
+      "peakSalesBasis": "My estimate: about 10,000 US and EU platinum-relapsed small cell lung cancer patients x 25% share = 2,500 x $150,000 = $375M, plus a small non-small cell share = $500M"
+     }
+    ],
+    "analystTargetUSD": 18.83,
+    "thesis": "A Californian company whose oncolytic virus Olvi-Vec, given into the abdomen before platinum chemotherapy, is in a 186-patient randomised Phase 3 in heavily pretreated platinum-resistant ovarian cancer with topline progression-free survival guided for the second half of 2026.",
+    "whyCheap": "Cash of $15.5M pro forma lasts only into the first quarter of 2027 and the company states substantial doubt about continuing as a going concern; the only efficacy evidence is a 27-patient single-arm trial, and the shares fell 37% on 8 Dec 2026 with no announcement found.",
+    "keyRisk": "A binary Phase 3 readout: if progression-free survival is not clearly better, or overall survival trends worse, there is little else to fund the company, and it must raise money either way.",
+    "nextCatalyst": "Topline results of the Phase 3 OnPrime/GOG-3076 trial (guided for the second half of 2026; not out as of 15 Dec 2026)",
+    "nextCatalystDate": "2026-12-31",
+    "confidence": "low",
+    "unverified": "No cause found for the 8 Dec 2026 fall. Phase 3 enrolment status and the 24 Nov 2026 presentation (images only) not read. Peak sales, margin, development cost and launch year are my estimates. Analyst target from a secondary site. Shares sold under the at-the-market agreement after 11 Nov 2026, if any, not found.",
+    "flags": [],
+    "sources": [
+     {
+      "name": "Genelux 10-Q for the quarter ended 30 Sep 2026 (filed 16 Nov 2026)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076)",
+      "date": "",
+      "url": "https://clinicaltrials.gov/study/NCT05281471"
+     },
+     {
+      "name": "Genelux 10-K for 2025 (filed 19 Mar 2026)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
+     },
+     {
+      "name": "VIRO-15 Phase 2, JAMA Oncology 2023",
+      "date": "",
+      "url": "https://doi.org/10.1001/jamaoncol.2023.1007"
+     }
+    ],
+    "deep": true,
+    "triage": null,
+    "priceDate": "2026-12-14",
+    "addedOn": "2026-12-15"
    }
   },
   {
@@ -2216,7 +2952,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 1.1793424730237163,
    "gap": 0.7602126463040542,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -2323,7 +3059,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/cmpx/statistics/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -2457,7 +3193,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 3.4528317199400886,
    "gap": 1.7187651338110932,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -2564,10 +3300,272 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/nktx/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
+   }
+  },
+  {
+   "ticker": "ADAG",
+   "name": "Adagene Inc.",
+   "exchange": "Nasdaq (American depositary shares; 1 ADS = 1.25 ordinary shares)",
+   "area": "other_immunotherapy",
+   "areaLabel": "Other immunotherapy",
+   "areaShort": "Immunotherapy",
+   "drug": "Muzastotug (ADG126)",
+   "mechanism": "Masked anti-CTLA-4 antibody, given with the PD-1 antibody pembrolizumab",
+   "whatIsNew": "A CTLA-4 antibody designed to be active mainly inside tumours, so that it can be given at doses 10 to 20 times higher than first-generation CTLA-4 drugs with fewer immune side effects; it is aimed at colorectal cancer that is microsatellite stable, a form in which checkpoint drugs usually do not work.",
+   "stage": "Phase 2: a randomised dose-optimisation trial of 60 patients finished enrolling on 9 Nov 2026; the FDA has agreed the main elements of a later Phase 3 (company account).",
+   "humanData": "In 67 patients with late-line microsatellite-stable colorectal cancer without liver metastases (data cut 24 Jan 2026), the confirmed response rate was 31% (8 of 26) at 20 mg/kg, including one complete response, and 13% (5 of 39) at 10 mg/kg; median progression-free survival was 6.7 and 4.8 months, and median overall survival was 19.8 months at 10 mg/kg (41 patients, 23.8 months follow-up) and not reached at 20 mg/kg. The study had no control group. Side effects of grade 3 linked to treatment affected 24% (16 of 67): 15% at 10 mg/kg and 38% at 20 mg/kg (50% in the loading-dose group); there were no grade 4 or 5 events and no dose-limiting toxicity, 4% stopped treatment, colitis occurred in 10% and about 10% needed infliximab for bowel side effects.",
+   "nextEvent": "Initial results of the randomised Phase 2 dose-optimisation trial in the first half of 2027, then a planned registration trial with an overall-survival endpoint in 2027 (company guidance, 9 Nov 2026).",
+   "doseNote": "The randomised Phase 2 compares 10 mg/kg every three weeks for four doses then every six weeks with 20 mg/kg every six weeks for two doses then 15 mg/kg, after the higher dose gave more responses but more grade 3 side effects (38% against 15%); designed under the FDA's Project Optimus dose-selection programme.",
+   "mainRisk": "The response rate at the higher dose comes from 26 patients without a control group, CTLA-4 plus PD-1 combinations have a poor record in microsatellite-stable colorectal cancer (the FDA declined a rival's single-arm package and asked for a randomised trial), and a survival-based Phase 3 will need a partner or new money.",
+   "otherProgrammes": "ADG138 (a double-masked HER2 x CD3 T-cell engager, first patient dosed in Phase 1 on 19 Nov 2026); muzastotug combinations sponsored by others: Sanofi (with SAR445877, Phase 1/2), Incyte (with INCA33890, Phase 1), Roche (with atezolizumab and bevacizumab in liver cancer, 4 of 6 responses), City of Hope (with ivonescimab, up to 36 patients) and a neoadjuvant trial in Singapore; platform deals with Sanofi, Exelixis (XB404 antibody-drug conjugate, $2.0M milestone in Sept 2026), Third Arc Bio (up to $840M in milestones) and ConjugateBio.",
+   "trials": [
+    {
+     "nct": "NCT05405595",
+     "phase": "Phase 1b/2",
+     "status": "Recruiting",
+     "note": "Sponsor Adagene with Merck supplying pembrolizumab; includes the 60-patient randomised dose-optimisation part (enrolment complete Nov 2026) and triplets with fruquintinib or trifluridine/tipiracil plus bevacizumab; primary completion est. 30 Jun 2027"
+    },
+    {
+     "nct": "NCT06846268",
+     "phase": "Phase 2",
+     "status": "Recruiting",
+     "note": "Investigator-led neoadjuvant muzastotug plus pembrolizumab in locally advanced colorectal cancer, National University Hospital Singapore, 20 patients; primary completion est. Dec 2027"
+    },
+    {
+     "nct": "NCT04524871",
+     "phase": "Phase 1b/2",
+     "status": "Active, not recruiting",
+     "note": "Roche Morpheus-Liver umbrella study with a muzastotug plus atezolizumab and bevacizumab arm in first-line liver cancer (6 patients in that arm)"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "Muzastotug (ADG126)",
+     "disease": "colorectal cancer (microsatellite-stable, given with pembrolizumab)",
+     "type": "antibody",
+     "score": 0,
+     "label": "Follow-on",
+     "reason": "Two approved medicines already block CTLA4 in the same or a related disease (Ipilimumab). 15 other drugs in trials do the same.",
+     "caveat": "The score counts precedent on the target only. What is new in muzastotug is its mask, which is meant to keep the antibody inactive until it reaches the tumour so that higher doses can be given; the score does not see that. Scored on 15 Dec 2026 with the tracker's newness code on its 9 Dec 2026 target data, with the target and disease of the Agenus colorectal line.",
+     "sources": [
+      {
+       "name": "Open Targets: CTLA4",
+       "date": "",
+       "url": "https://platform.opentargets.org/target/ENSG00000163599"
+      },
+      {
+       "name": "ClinicalTrials.gov NCT05405595",
+       "date": "",
+       "url": "https://clinicaltrials.gov/study/NCT05405595"
+      },
+      {
+       "name": "Adagene Reports Six Months 2026 Financial Results (6-K)",
+       "date": "2026-08-12",
+       "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926094468/adag-20260812xex99d1.htm"
+      }
+     ]
+    }
+   ],
+   "newnessTop": {
+    "drug": "Muzastotug (ADG126)",
+    "disease": "colorectal cancer (microsatellite-stable, given with pembrolizumab)",
+    "type": "antibody",
+    "score": 0,
+    "label": "Follow-on",
+    "reason": "Two approved medicines already block CTLA4 in the same or a related disease (Ipilimumab). 15 other drugs in trials do the same.",
+    "caveat": "The score counts precedent on the target only. What is new in muzastotug is its mask, which is meant to keep the antibody inactive until it reaches the tumour so that higher doses can be given; the score does not see that. Scored on 15 Dec 2026 with the tracker's newness code on its 9 Dec 2026 target data, with the target and disease of the Agenus colorectal line.",
+    "sources": [
+     {
+      "name": "Open Targets: CTLA4",
+      "date": "",
+      "url": "https://platform.opentargets.org/target/ENSG00000163599"
+     },
+     {
+      "name": "ClinicalTrials.gov NCT05405595",
+      "date": "",
+      "url": "https://clinicaltrials.gov/study/NCT05405595"
+     },
+     {
+      "name": "Adagene Reports Six Months 2026 Financial Results (6-K)",
+      "date": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926094468/adag-20260812xex99d1.htm"
+     }
+    ]
+   },
+   "dose": {
+    "drug": "Muzastotug",
+    "question": "Does 20 mg/kg every six weeks then 15 mg/kg give more responses than 10 mg/kg every three weeks then every six weeks, with acceptable grade 3 side effects?",
+    "due": "Initial randomised Phase 2 results 1H 2027",
+    "dueDate": "2027-06-30",
+    "why": "Efficacy and safety (FDA Project Optimus dose selection for Phase 3)",
+    "material": true,
+    "signals": [
+     {
+      "type": "B",
+      "evidence": "Grade 3 treatment-related side effects 38% at 20 mg/kg against 15% at 10 mg/kg, with a confirmed response rate of 31% against 13% (data cut 24 Jan 2026)",
+      "source": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926038858/tm2610619d1_ex99-2.htm"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Adagene 6-K, Phase 2 enrolment complete (9 Nov 2026)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926124143/tm2629316d1_ex99-1.htm"
+     },
+     {
+      "name": "Adagene 6-K, updated Phase 1b/2 data (2 Apr 2026)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926038858/tm2610619d1_ex99-2.htm"
+     }
+    ]
+   },
+   "goingConcern": {
+    "stated": false,
+    "basis": "The unaudited interim financial statements for the six months ended 30 Jun 2026 (6-K of 12 Aug 2026, Note 1 Organisation and basis of presentation, and Note 2) contain no going-concern or substantial-doubt statement; the release gives a cash runway into late 2028. The liquidity section of the 2025 annual report on Form 20-F could not be reached with the page tool; the parts read (risk factors, Item 4) contain no substantial-doubt statement.",
+    "sources": [
+     {
+      "name": "Adagene interim financial statements, six months ended 30 Jun 2026",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926094468/adag-20260812xex99d2.htm"
+     },
+     {
+      "name": "Adagene XBRL note: Organisation and basis of presentation",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926094468/R8.htm"
+     }
+    ]
+   },
+   "check": {
+    "date": "2026-12-15",
+    "verdict": "corrected",
+    "note": "Corrected. The record had counted an $8.0M second closing with Sanofi, expected on or around 20 Nov 2026, and its 3.03M ADS-equivalents; no later filing or release says it closed, so both were taken out (other value 10.0 to 2.0, share count 78.67M to 75.64M ADSs), which moves the quick value from $1.37 to $1.32 per ADS. Cash of $127.9M at 30 Jun 2026, bank loans of $5.7M, 83,929,180 ordinary shares (67.14M ADSs at 1.25 ordinary shares each), the Sanofi preferred converting into 10 ordinary shares each, and half-year operating cash use of $14.7M (about $7.4M a quarter) agree with the interim financial statements, which contain no going-concern statement."
+   },
+   "sources": [
+    {
+     "name": "Adagene Reports Six Months 2026 Financial Results (6-K)",
+     "date": "2026-08-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926094468/adag-20260812xex99d1.htm"
+    },
+    {
+     "name": "Updated Data from Phase 1b/2 Study of Muzastotug with KEYTRUDA (6-K)",
+     "date": "2026-04-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926038858/tm2610619d1_ex99-2.htm"
+    },
+    {
+     "name": "Adagene completes enrolment of randomised Phase 2; Sanofi second closing (6-K)",
+     "date": "2026-11-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001818838/000110465926124143/tm2629316d1_6k.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05405595",
+     "date": "2026-12-15",
+     "url": "https://clinicaltrials.gov/study/NCT05405595"
+    }
+   ],
+   "price": 1.3,
+   "priceDate": "2026-12-14",
+   "perShare": 1.321033613017535,
+   "gap": 0.01617970232118071,
+   "deep": true,
+   "belowOneDollar": false,
+   "cashSinceUSDm": 2,
+   "cashSinceNote": "a $2.0M preclinical milestone from Exelixis, announced on 9 Sep 2026 (a second closing of $8.0M with Sanofi, expected around 20 Nov 2026, is not counted because no filing confirms it)",
+   "runwayQuarters": 17.554054054054053,
+   "spend": {
+    "years": 2,
+    "annualUSDm": 29.6,
+    "cashUSDm": 129.9,
+    "raiseUSDm": 0,
+    "perShare": 0.6207380062599398,
+    "gap": -0.5225092259538925,
+    "newSharesM": 0,
+    "issueBasis": "none"
+   },
+   "priceCheck": {
+    "certain": 3.6417970860009676,
+    "reading": "at",
+    "readingLabel": "At or below the model value",
+    "lead": {
+     "drug": "Muzastotug (ADG126, masked anti-CTLA-4) with pembrolizumab",
+     "peakUSDm": 400
+    },
+    "needed": {
+     "status": "found",
+     "peakUSDm": 380.859375,
+     "multiple": 0.9521484375
+    }
+   },
+   "group": "fails",
+   "groupWhy": "Priced below the quick value, but it falls below the price after two years of spending.",
+   "firstPass": null,
+   "quick": {
+    "ticker": "ADAG",
+    "name": "Adagene Inc.",
+    "businessType": "clinical-stage developer",
+    "profile": "clinical_stage",
+    "price": 1.3,
+    "marketCapUSDm": 98,
+    "cashUSDm": 127.9,
+    "debtUSDm": 5.7,
+    "evUSDm": -24,
+    "netCashPct": 1.2431332655137335,
+    "quarterlyBurnUSDm": 7.4,
+    "balanceSheetDate": "2026-06-30",
+    "perShare": 1.321033613017535,
+    "gap": 0.01617970232118071,
+    "pipelineUSDm": -24,
+    "otherUSDm": 2,
+    "drugs": [
+     {
+      "drug": "Muzastotug (ADG126, masked anti-CTLA-4) with pembrolizumab",
+      "indication": "Late-line microsatellite-stable metastatic colorectal cancer without liver metastases",
+      "stage": "Phase 2",
+      "peakSalesUSDm": 400,
+      "approvalPct": 15,
+      "rNPVUSDm": -24,
+      "share": 0,
+      "peakSalesBasis": "My estimate, matched to the tracker's Agenus third-line line ($350M): about 14,000 US third-line patients without active liver metastases x 25% share x $110,000 = $385M, less a haircut for a crowded CTLA-4 field, plus about $50M ex-US (Europe, China, Korea) = about $400M"
+     }
+    ],
+    "analystTargetUSD": 9.91,
+    "thesis": "A Suzhou and San Diego antibody company whose lead drug, muzastotug, is a masked CTLA-4 antibody given with pembrolizumab in late-line microsatellite-stable colorectal cancer; a 60-patient randomised dose trial reads out in the first half of 2027 and the FDA has agreed the main elements of a Phase 3 with an overall-survival endpoint.",
+    "whyCheap": "The ADS has fallen about 70% since 1 July with no single dated cause found; the evidence is still single-arm (31% confirmed response in 26 patients at 20 mg/kg), CTLA-4 combinations have a poor record in this cancer, and a Phase 3 will need a partner or more money.",
+    "keyRisk": "The randomised dose trial may not confirm the 20 mg/kg response rate, the higher dose carries more grade 3 side effects (38% against 15%), and a survival-based Phase 3 is long and costly.",
+    "nextCatalyst": "Initial results of the randomised Phase 2 dose-optimisation trial (NCT05405595), then a Phase 3 start in 2027",
+    "nextCatalystDate": "2027-06-30",
+    "confidence": "low",
+    "unverified": "No balance sheet after 30 Jun 2026 (foreign issuer; half-year reporting). ATM sales after June not confirmed. The Sanofi second closing (expected 20 Nov 2026) is not confirmed by any filing and is left out. Going-concern: none found in the half-year notes; the 2025 annual report's liquidity section could not be read. Peak sales, cost and launch year are my estimates.",
+    "flags": [],
+    "sources": [
+     {
+      "name": "Adagene 6-K, six months 2026 results and interim financial statements (12 Aug 2026)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926094468/adag-20260812xex99d2.htm"
+     },
+     {
+      "name": "Adagene 6-K, updated Phase 1b/2 muzastotug data, data cut 24 Jan 2026 (2 Apr 2026)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926038858/tm2610619d1_ex99-2.htm"
+     },
+     {
+      "name": "Adagene 6-K, Phase 2 enrolment complete and Sanofi second closing (9 Nov 2026)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001818838/000110465926124143/tm2629316d1_6k.htm"
+     },
+     {
+      "name": "Nasdaq ADAG historical prices (close 14 Dec 2026)",
+      "date": "",
+      "url": "https://www.nasdaq.com/market-activity/stocks/adag/historical"
+     }
+    ],
+    "deep": true,
+    "triage": null,
+    "priceDate": "2026-12-14",
+    "addedOn": "2026-12-15"
    }
   },
   {
@@ -2724,7 +3722,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 1.031889298153931,
    "gap": 0.3061889850049757,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -2818,7 +3816,7 @@ window.BT.candidates = {
       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -2958,7 +3956,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 1.5146802028217765,
    "gap": 0.5299800028502792,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -3060,7 +4058,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/fate/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -3210,7 +4208,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 0.32486590023218287,
    "gap": 0.9109758837187225,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -3307,7 +4305,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/cntx/statistics/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -3420,7 +4418,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 2.2212711121982136,
    "gap": 3.3554335533298305,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": true,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -3509,7 +4507,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/mgx/market-cap/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -3629,7 +4627,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 12.087822739962368,
    "gap": -0.2496696002506289,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -3732,10 +4730,245 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/akts/statistics/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
+   }
+  },
+  {
+   "ticker": "ATRA",
+   "name": "Atara Biotherapeutics, Inc.",
+   "exchange": "Nasdaq",
+   "area": "other_immunotherapy",
+   "areaLabel": "Other immunotherapy",
+   "areaShort": "Immunotherapy",
+   "drug": "Tabelecleucel (tab-cel; sold as Ebvallo in Europe)",
+   "mechanism": "Ready-made (allogeneic) T cells from donors that recognise Epstein-Barr virus, matched in part to the patient's tissue type",
+   "whatIsNew": "A ready-to-use immune-cell treatment for lymphoma-like disease driven by Epstein-Barr virus after a transplant, for which there is no approved medicine in the United States once rituximab has failed; it has been approved in Europe since 2022.",
+   "stage": "Resubmitted to the FDA (application held by partner Pierre Fabre); approved in Europe",
+   "humanData": "In the Phase 3 single-arm ALLELE trial, 22 of 43 patients (51%) responded: 7 of 14 after a stem-cell transplant and 15 of 29 after an organ transplant (patients enrolled June 2018 to 5 November 2021, Lancet Oncology 2024). The most common side effects of grade 3 or worse were disease progression (29% and 28%) and low neutrophil counts (29% and 14%); serious adverse events occurred in 23 of 43 (53%) and five deaths (12%) were judged unrelated to treatment, with no graft-versus-host disease or organ rejection linked to the drug. A later analysis of 75 patients reported a 50.7% response rate (28.0% complete) and median survival of 18.4 months (data cut not stated in the secondary report read).",
+   "nextEvent": "FDA decision on the resubmitted application, target date 31 March 2027 (Class 2 resubmission accepted in October 2026); Atara is due $31M from Pierre Fabre on approval.",
+   "doseNote": "",
+   "mainRisk": "The FDA rejected the application twice, the second time (9 January 2026) because it no longer judged the single-arm trial adequate; a third rejection would leave Atara, with $9.9M of cash, little to live on.",
+   "otherProgrammes": "Allogeneic CAR-T programmes ATA3219 and ATA3431 were paused in March 2025 and their trials ended; Atara keeps the patents. ATA188 and an Epstein-Barr virus vaccine were returned to their academic licensor in May 2025. Pierre Fabre runs the EBVision Phase 2 trial of tab-cel in other Epstein-Barr virus diseases.",
+   "trials": [
+    {
+     "nct": "NCT03394365",
+     "phase": "Phase 3",
+     "status": "Recruiting",
+     "note": "ALLELE, single-arm trial in Epstein-Barr virus-positive post-transplant lymphoproliferative disease after rituximab failure; now sponsored by Pierre Fabre; 115 planned; primary completion estimated May 2030"
+    },
+    {
+     "nct": "NCT04554914",
+     "phase": "Phase 2",
+     "status": "Active, not recruiting",
+     "note": "EBVision, several cohorts of other Epstein-Barr virus diseases; sponsored by Pierre Fabre; 190 planned; primary completion estimated June 2027"
+    }
+   ],
+   "newness": [
+    {
+     "drug": "Tabelecleucel (tab-cel)",
+     "disease": "Epstein-Barr virus-positive lymphoma-like disease after a transplant (donor T cells that recognise Epstein-Barr virus proteins: the target is on a virus, not a human gene)",
+     "type": "cell therapy",
+     "score": null,
+     "label": "Not ranked",
+     "reason": "Not ranked: no human gene target on file.",
+     "caveat": "",
+     "sources": [
+      {
+       "name": "ClinicalTrials.gov NCT03394365",
+       "date": "",
+       "url": "https://clinicaltrials.gov/study/NCT03394365"
+      },
+      {
+       "name": "Atara 10-Q for the quarter ended 30 Sep 2026",
+       "date": "2026-11-10",
+       "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125192/tmb-20260930x10q.htm"
+      }
+     ]
+    }
+   ],
+   "newnessTop": {
+    "drug": "Tabelecleucel (tab-cel)",
+    "disease": "Epstein-Barr virus-positive lymphoma-like disease after a transplant (donor T cells that recognise Epstein-Barr virus proteins: the target is on a virus, not a human gene)",
+    "type": "cell therapy",
+    "score": null,
+    "label": "Not ranked",
+    "reason": "Not ranked: no human gene target on file.",
+    "caveat": "",
+    "sources": [
+     {
+      "name": "ClinicalTrials.gov NCT03394365",
+      "date": "",
+      "url": "https://clinicaltrials.gov/study/NCT03394365"
+     },
+     {
+      "name": "Atara 10-Q for the quarter ended 30 Sep 2026",
+      "date": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125192/tmb-20260930x10q.htm"
+     }
+    ]
+   },
+   "dose": null,
+   "goingConcern": {
+    "stated": true,
+    "basis": "The 10-Q for the quarter ended 30 September 2026 (Note 2, liquidity) says cash, equivalents and short-term investments of $9.9M will not fund planned operations for at least 12 months and that the company has concluded substantial doubt exists about its ability to continue as a going concern; the 2025 10-K says the same. The results release guides cash into mid-2027.",
+    "sources": [
+     {
+      "name": "Atara 10-Q for the quarter ended 30 Sep 2026",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125192/tmb-20260930x10q.htm"
+     },
+     {
+      "name": "Atara Q3 2026 results release",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125171/tmb-ex99d1.htm"
+     }
+    ]
+   },
+   "check": {
+    "date": "2026-12-15",
+    "verdict": "confirmed",
+    "note": "Shares (10,236,398 common on the 10 Dec 2026 prospectus supplement cover plus 5,233,873 pre-funded warrants), cash ($4.055M plus $5.862M short-term investments at 30 Sep 2026), no bank borrowings and nine-month operating cash use of $7.29M (about $2.4M a quarter) agree with the 10-Q and the prospectus supplement. The $9.0M owed to HealthCare Royalty on 1 Jan 2028 is part of the $40.7M royalty-sale liability and is owed only if a certain Pierre Fabre milestone is not reached by that date, so counting it as debt is a cautious reading; the 400,000-share warrant to HealthCare Royalty is probably inside the pre-funded count but no filing says so. No sales under the new at-the-market programme had been reported by 15 Dec 2026. The 10-Q states substantial doubt about continuing as a going concern."
+   },
+   "sources": [
+    {
+     "name": "Atara 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026-11-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125192/tmb-20260930x10q.htm"
+    },
+    {
+     "name": "Atara Q3 2026 results release",
+     "date": "2026-11-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125171/tmb-ex99d1.htm"
+    },
+    {
+     "name": "Atara prospectus supplement (at-the-market offering)",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926136275/tm2629234-3_424b3.htm"
+    },
+    {
+     "name": "Atara 10-K for 2025",
+     "date": "2026-03-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526108361/atra-20251231.htm"
+    },
+    {
+     "name": "Complete response letter release",
+     "date": "2026-01-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526010342/d34257dex991.htm"
+    },
+    {
+     "name": "Type A meeting outcome release",
+     "date": "2026-05-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526210413/atra-ex99_1.htm"
+    },
+    {
+     "name": "ALLELE results, Lancet Oncology (PubMed 38309282)",
+     "date": "2024-01-31",
+     "url": "https://doi.org/10.1016/S1470-2045(23)00649-6"
+    }
+   ],
+   "price": 8.36,
+   "priceDate": "2026-12-14",
+   "perShare": 4.77542856020791,
+   "gap": -0.42877648801340784,
+   "deep": true,
+   "belowOneDollar": false,
+   "cashSinceUSDm": null,
+   "cashSinceNote": "",
+   "runwayQuarters": 4.125,
+   "spend": {
+    "years": 2,
+    "annualUSDm": 9.6,
+    "cashUSDm": 9.9,
+    "raiseUSDm": 9.299999999999999,
+    "perShare": 3.7890868633813324,
+    "gap": -0.5467599445716109,
+    "newSharesM": 1.9474691920833804,
+    "issueBasis": "model"
+   },
+   "priceCheck": {
+    "certain": 6.79710775015388,
+    "reading": "beyond",
+    "readingLabel": "Beyond the modelled drugs",
+    "lead": {
+     "drug": "Tabelecleucel (Ebvallo), US and other non-European royalties",
+     "peakUSDm": 150
+    },
+    "needed": {
+     "status": "found",
+     "peakUSDm": 287.933349609375,
+     "multiple": 1.9195556640625
+    }
+   },
+   "group": "above",
+   "groupWhy": "Priced at or above the quick value.",
+   "firstPass": null,
+   "quick": {
+    "ticker": "ATRA",
+    "name": "Atara Biotherapeutics, Inc.",
+    "businessType": "platform or royalty",
+    "profile": "clinical_stage",
+    "price": 8.36,
+    "marketCapUSDm": 129,
+    "cashUSDm": 9.9,
+    "debtUSDm": 9,
+    "evUSDm": 128,
+    "netCashPct": 0.006960556844547566,
+    "quarterlyBurnUSDm": 2.4,
+    "balanceSheetDate": "2026-09-30",
+    "perShare": 4.77542856020791,
+    "gap": -0.42877648801340784,
+    "pipelineUSDm": 73,
+    "otherUSDm": 0,
+    "drugs": [
+     {
+      "drug": "Tabelecleucel (Ebvallo), US and other non-European royalties",
+      "indication": "Epstein-Barr virus-positive post-transplant lymphoproliferative disease after at least one prior therapy, adults and children aged 2 and over",
+      "stage": "Filed",
+      "peakSalesUSDm": 150,
+      "approvalPct": 70,
+      "rNPVUSDm": 73,
+      "share": 1,
+      "peakSalesBasis": "My estimate: about 300 US patients a year after rituximab failure (10-K: 'several hundred') x $500,000 per patient = $150M; other non-European countries not added"
+     }
+    ],
+    "analystTargetUSD": null,
+    "thesis": "A shell of about ten staff whose value is the royalty and $31M approval payment on tabelecleucel in the United States, which Pierre Fabre has resubmitted with an FDA decision due 31 Mar 2027.",
+    "whyCheap": "The FDA has rejected the application twice, Atara has $9.9M of cash and states substantial doubt about continuing as a going concern, and its European income is pledged to a royalty fund.",
+    "keyRisk": "A third rejection would leave Atara with little income and cash only into mid-2027; it has no influence over the review, which Pierre Fabre runs.",
+    "nextCatalyst": "FDA decision on the resubmitted tabelecleucel application (Class 2 resubmission)",
+    "nextCatalystDate": "2027-03-31",
+    "confidence": "low",
+    "unverified": "Royalty rates and the licensor's royalty are not disclosed: 15% net is my estimate. US price and patient numbers are my estimate. Whether the 400,000-share warrant to HealthCare Royalty is inside the 5,233,873 pre-funded warrants is not confirmed. Price from the brief (close 14 Dec 2026), not checked against a quote page.",
+    "flags": [],
+    "sources": [
+     {
+      "name": "Atara 10-Q for the quarter ended 30 Sep 2026",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125192/tmb-20260930x10q.htm"
+     },
+     {
+      "name": "Atara Q3 2026 results release (10 Nov 2026)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125171/tmb-ex99d1.htm"
+     },
+     {
+      "name": "Atara prospectus supplement for at-the-market offering (10 Dec 2026)",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926136275/tm2629234-3_424b3.htm"
+     },
+     {
+      "name": "Atara 10-K for 2025",
+      "date": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526108361/atra-20251231.htm"
+     }
+    ],
+    "deep": true,
+    "triage": null,
+    "priceDate": "2026-12-14",
+    "addedOn": "2026-12-15"
    }
   },
   {
@@ -3883,7 +5116,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 17.928676234755944,
    "gap": -0.5511097587692553,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -4004,7 +5237,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/xncr/statistics/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -4123,7 +5356,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 4.329241575090962,
    "gap": -0.45884480311362974,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": 116.5,
    "cashSinceNote": "the estimated net proceeds of the 5 Nov 2026 share offering (about $125M gross less about 7% in fees)",
@@ -4231,7 +5464,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/dtil/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -4357,7 +5590,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 1.6513715472219672,
    "gap": -0.5400079255649116,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": 46.5,
    "cashSinceNote": "the net proceeds of the October 2026 share offering ($50.0M gross, net assumed at 93%)",
@@ -4455,7 +5688,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/acrs/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -4578,7 +5811,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 6.792195228204518,
    "gap": -0.41345464350565475,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -4671,7 +5904,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/sctx/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -4805,7 +6038,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 8.357563918892144,
    "gap": -0.28871796434960484,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -4889,7 +6122,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/krro/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -5002,7 +6235,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 2.1730105077376702,
    "gap": -0.1951812934304925,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -5091,7 +6324,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/moln/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -5197,7 +6430,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 0.7338564933705147,
    "gap": -0.7004667373997899,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": null,
    "cashSinceNote": "",
@@ -5298,7 +6531,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/sana/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"
@@ -5426,7 +6659,7 @@ window.BT.candidates = {
    "priceDate": "2026-12-10",
    "perShare": 0.9473265704022384,
    "gap": -0.4460078535659424,
-   "deep": false,
+   "deep": true,
    "belowOneDollar": false,
    "cashSinceUSDm": 1.8,
    "cashSinceNote": "the net proceeds of at-the-market share sales between 30 Sep and 6 Nov 2026",
@@ -5519,7 +6752,7 @@ window.BT.candidates = {
       "url": "https://stockanalysis.com/stocks/edit/history/"
      }
     ],
-    "deep": false,
+    "deep": true,
     "triage": null,
     "priceDate": "2026-12-10",
     "addedOn": "2026-12-11"

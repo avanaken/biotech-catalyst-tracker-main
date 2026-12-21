@@ -1,0 +1,1020 @@
+{
+ "ticker": "PVLA",
+ "name": "Palvella Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Wayne, Pennsylvania",
+ "website": "https://www.palvellatx.com",
+ "status": "independent",
+ "statusNote": "No acquisition, merger, tender offer, strategic review or activist was found in the fact files of 18 Dec 2026 (SEC filings and releases to 15 Dec 2026); the largest holders file the passive Schedule 13G (the largest, 7.7% at 30 Sep 2026). Palvella became listed through a reverse merger with Pieris Pharmaceuticals that closed on 13 Dec 2024; the contingent value right left to former Pieris holders relates only to Pieris legacy deals and German tax credits, paid about $2.0M in January 2026 and carries no liability at 30 Sep 2026. No other company holds rights in QTORIN rapamycin; Ligand Pharmaceuticals holds a royalty on it. A new chief medical officer starts on 21 Dec 2026, and the chief scientific officer adopted a plan in July 2026 to sell up to 50,000 shares by October 2027. Under that plan the chief scientific officer exercised options and sold 12,500 shares on 7 and 8 Dec 2026 (Form 4 filed 9 Dec 2026).",
+ "profile": "clinical_stage",
+ "oneLiner": "Palvella develops QTORIN rapamycin, a once-daily 3.9% sirolimus gel applied to the skin, for rare vascular malformations: the FDA is reviewing it in microcystic lymphatic malformations under priority review with a goal date of 28 Feb 2027, a Phase 3 in cutaneous venous malformations dosed its first patient on 15 Dec 2026, and a Phase 2 in angiokeratomas reads out in the second half of 2027.",
+ "whyOnList": "Researched in full on 18 Dec 2026 in place of the first-pass row of late November 2026. At $181.20 the market value is $2.87B on 15.84M basic shares and $3.36B on 18.55M diluted shares, against about $200M of cash and no debt, so the market pays about $3.16B (diluted) for one gel in three uses, none yet approved. The model values the drugs at $755M (microcystic lymphatic malformations $603M, cutaneous venous malformations $148M, angiokeratomas $4M) and the shares at $51.50, -72% against the price, or $39.15 after overhead, launch selling cost and a small raise. The price equals the model value only at about $2.2B of peak sales in the first use alone, against the $450M modelled; the 28 Feb 2027 FDA decision and the first year of sales are the next tests.",
+ "therapeuticAreas": [
+  "Dermatology",
+  "Rare disease",
+  "Vascular anomalies"
+ ],
+ "market": {
+  "price": 181.2,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 2871.1,
+  "sharesBasicM": 15.84,
+  "sharesDilutedM": 18.55,
+  "sharesNote": "Basic: 14,618,457 shares at 2 Nov 2026 (10-Q cover) plus 1,226,258 pre-funded warrants at 30 Sep 2026 (exercise price $0.001, classified as equity, so counted as shares) = 15,844,715; $181.20 x 15.84M = $2,871M. No preferred stock or convertible debt is outstanding. Diluted adds by the treasury-stock method the 3,344,918 options outstanding at 30 Sep 2026 at a weighted average exercise price of $35.80: proceeds $119,748,064, which buy back 660,861 shares at $181.20, so 2,684,057 net new shares; plus 19,418 restricted and 6,500 performance units counted in full (25,918). Diluted = 15,844,715 + 2,684,057 + 25,918 = 18,554,690, which checks the finance file; $181.20 x 18.55M = $3,362M. The 10-Q does not split the options by exercise price; using one average is close here, because the highest recent grant price ($139.99 for options forfeited in 2026) is below $181.20 and the 52-week high was $181.58, so every tranche is very likely in the money. At the mean analyst target of $233.88 the options add 2,832,912 net shares and the diluted count is 18,703,545 (18.70M). Not counted: options granted after 30 Sep 2026 (not found) and the 11,213 shares issued between 30 Sep and 2 Nov 2026, which are already in the cover count. The 424B5 of 26 Feb 2026 gave 2,466,456 pre-funded warrants at 30 Sep 2025; the 10-Q figure is used.",
+  "cashUSDm": 200.3,
+  "cashDate": "2026-09-30",
+  "cashNote": "Pro forma to the research date of 18 Dec 2026, not reported as one figure. Reported: cash and cash equivalents of $193.3M plus short-term investments (available-for-sale debt securities) of $43.4M = $236.7M at 30 Sep 2026 (10-Q); no restricted cash shown. Deducted, my estimate of the cash used from 1 Oct to 18 Dec 2026: the company guided full-year 2026 cash expenses of $85M to $95M (4 Aug 2026; on the 5 Nov 2026 call the finance chief said the year would come in below that guidance, with the fourth quarter still the largest so far and the saving moved into early 2027; no figure was given). Cash expenses in the first nine months were about $45.0M (operating expenses $59.0M less $13.9M of stock compensation), so the midpoint of $90M leaves $45.0M for the fourth quarter; 79 of its 92 days to 18 Dec is $38.6M, less about $2.2M of interest income for the same days (Q3 interest income $2.55M) = about $36.4M. $236.7M - $36.4M = $200.3M. The ends of the guidance give $196.0M to $204.6M. Below $85M for the year means under $40M for the quarter, so cash on 18 Dec 2026 is probably $4M to $17M above the figure used ($204.6M with the quarter just under $40M, about $217M with it near $25M). The second check kept $200.3M because the statement gives no figure and the saving is spent in early 2027, inside the period the cost charge covers; with $204.6M the model value would be $51.74 and with $208.8M, the odds checker's figure, $51.96. The fourth quarter implied by the guidance is more than twice the third quarter ($17.3M of cash expenses), presumably the field force hired before the goal date and launch stock; if spending stays nearer the third-quarter rate, cash is about $15M to $20M higher. Not deducted: any Ligand milestone paid in the quarter (whether the NDA acceptance triggered one was not found; the $5.0M still due is charged in the first use's remaining cost). The engine values from 25 Nov 2026 and charges overhead from that date, so about three weeks of spending (about $6M, $0.3 a share) is counted both here and in the cost charge; I left it, as the cautious side.",
+  "debtUSDm": 0,
+  "debtNote": "No bank loan, bonds or convertible notes at 30 Sep 2026 (10-Q). Not counted as debt, on purpose: the $24.9M royalty agreement liability to Ligand and the $3.9M derivative liability for Ligand's milestones. Ligand paid $15.0M to fund development under an agreement of 2018 (amended in 2020 and 2023) and is owed tiered royalties of 8.0% to 9.8% of worldwide net sales of QTORIN rapamycin products, by country until the latest of the last patent, regulatory exclusivity or 15 years from first sale, plus up to $5.0M of milestones on regulatory events. The accounts treat this as debt (effective interest rate 50.2% at 30 Sep 2026), but it is repaid only out of sales, so the record takes the royalty off each line's margin (about 9.5 points) and puts the $5.0M of milestones, weighted by the 85% odds of approval, in the remaining cost of the first use. Counting the liability as debt as well would charge the same royalty twice. Operating leases ($0.5M) are left out by the tracker's definition.",
+  "quarterlyOpexUSDm": 22.7,
+  "runwayGuidance": "Q3 2026 10-Q (5 Nov 2026): cash, equivalents and short-term investments of $236.7M at 30 Sep 2026 are expected to fund operating expenses for at least the next twelve months; no runway year is given. The presentations of 2026 say the cash could fund the NDA, approval and, if approved, the US launch in microcystic lymphatic malformations, an NDA in cutaneous venous malformations and several Phase 2 readouts; the Q3 presentation calls the launch and pipeline well funded. 2026 cash expenses guided at $85M to $95M (4 Aug 2026); on 5 Nov 2026 the finance chief said the year would come in below that range (call transcript, secondary). Operating cash use was $38.1M in the first nine months of 2026 and $14.4M in Q3, with no capital spending. About $70M of the $300M shelf of January 2026 remains after the $230M offering of February 2026 (my arithmetic; no at-the-market programme was found).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 233.88,
+  "analystRatingSummary": "17 analysts (S&P Global data on stockanalysis.com, updated 16 Dec 2026; secondary source), all Strong Buy; mean target $233.88, median $232, range $207 to $267. Latest named targets: BTIG $215 (16 Dec 2026), LifeSci Capital $255 (15 Dec), Craig-Hallum $230 and Canaccord Genuity $250 (raised from $243; both 11 Dec), William Blair Buy without a target shown (15 Dec). Consensus revenue for 2027 is $22.31M (the year is not labelled on the page; probably 2027); later years are behind a paywall."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Tax: a full valuation allowance; US federal tax losses of $129.4M and state losses of $113.3M at 31 Dec 2025, orphan drug credits of $0.2M, and about $219.4M of German corporate tax losses in the former Pieris subsidiary, which can be used only against German profits within annual limits and may be lost on changes of ownership (10-K). The tracker taxes every drug's profit at 21% and does not value tax losses, so the US losses are unvalued upside of roughly $27M at 21% (my arithmetic). Not valued for lack of patient data: QTORIN rapamycin in mTOR-driven epidermal nevi (Phase 2 to start mid-2027), QTORIN pitavastatin in disseminated superficial actinic porokeratosis (Phase 2 start guided for Q4 2026, not confirmed by 18 Dec 2026) and QTORIN docetaxel in extramammary Paget disease (preclinical, FDA meeting planned for the first half of 2027); their research cost is in the spending charge. The contingent value right of former Pieris holders passes through only money Palvella itself receives from Pieris legacy deals, so it is neither an asset nor a debt here. No royalty interest, listed stake or priority review voucher was found; the FDA orphan products grant (up to $2.6M, netted in research cost) is small.",
+ "thesis": {
+  "bull": [
+   "The Phase 3 SELVA trial met all six efficacy endpoints with p<0.001: the clinician-rated score improved by 2.13 points (95% CI 1.88 to 2.38) against a pre-set bar of 1.0, the blinded photo rating fell 3.36 points, 95% of completers improved and 86% were much or very much improved, after an 8-week run-in in which the disease did not change.",
+   "Rapamycin is a known drug and the gel keeps blood levels below 2 ng/mL; treatment-related side effects were mild or moderate in 34% of patients and only one patient stopped for one. 43 of 44 eligible patients chose to continue in the extension.",
+   "There is no approved drug for microcystic lymphatic malformations. The FDA granted Breakthrough Therapy, Fast Track and orphan designations and accepted the NDA for filing with priority review, and after the pre-NDA meeting in June 2026 the company said it would file on the existing evidence with no further efficacy study planned (the company's account; the FDA's minutes are not public).",
+   "One product with several uses: a Phase 3 in cutaneous venous malformations started on 15 Dec 2026 after a Phase 2 in which 11 of 15 improved and none worsened, a Phase 2 in angiokeratomas reads out in the second half of 2027, and a fourth use and two more QTORIN drugs are planned.",
+   "Wholly owned worldwide apart from Ligand's royalty, with about $200M of cash, no debt and a small, targeted launch: about 400 centres treat about 15,000 patients, and every planned use is a rare disease, which keeps the drug out of Medicare price-setting under the law of 4 Jul 2025."
+  ],
+  "bear": [
+   "The approval would rest on one open-label trial of 49 patients with no placebo or comparator arm, and on a scale rated by the treating clinician, although the FDA had recommended a static scale as the primary measure; the blinded photo rating, which is a static scale, supports it, but there is no controlled evidence.",
+   "The patient count is soft: the company's more than 30,000 diagnosed US patients rests on unpublished claims analyses and on a survey Palvella paid for, and no independent count exists. How many patients use a daily gel for years at $100,000 or more a year is unknown.",
+   "The active substance is old and cheap: oral sirolimus costs about $1 a tablet, compounded topical sirolimus is already used, and Hyftor, a 0.2% sirolimus gel sold for another disease at about $1,290 a tube (about $28,000 to $38,000 a year at its top dose), has a maker that holds a US orphan designation in lymphatic malformations. Payers can point to all three.",
+   "There is no new-chemical-entity exclusivity: protection is seven years of orphan exclusivity from approval (to about February 2034) and formulation patents to January 2038, which a rival formulation could try to design around.",
+   "Palvella has never sold a drug, had 29 employees in March 2026, relies on unnamed contract manufacturers and a sole-source pump supplier, and will launch on cash that, on the model's costs, runs out in the second half of 2028, before the product pays for itself.",
+   "Relay's pill zovegalisib may seek accelerated approval in PIK3CA-driven overgrowth and lymphatic malformations from data due by the end of 2027, and earlier QTORIN rapamycin trials in Gorlin syndrome and pachyonychia congenita missed their primary endpoints."
+  ],
+  "keyDebate": "Is QTORIN rapamycin a specialty orphan drug that a few thousand patients use for years at about $100,000 net (the model: about 4,500 patient-years and $450M at peak in the first use, $850M across three uses), or does it become the standard for most of the 15,000 treated patients and grow into venous malformations, as the company's $1B to $3B claim implies? The share price needs about $2.2B of peak sales in the first use alone, or about $3.4B across the three uses at the modelled odds."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-21",
+   "windowEnd": "2026-12-21",
+   "dateLabel": "21 Dec 2026",
+   "certainty": "fixed",
+   "event": "New chief medical officer starts (announced 5 Nov 2026)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "Starts as announced, ahead of the FDA decision and the venous malformation trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526448594/pvla-ex99_1.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "Q4 2026 (guided; not announced by 18 Dec 2026)",
+   "certainty": "guided",
+   "event": "Start of the QTORIN pitavastatin Phase 2 in disseminated superficial actinic porokeratosis (about 10 to 20 patients per a secondary summary; no registry entry found; no line in the model)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "First patient dosed by year end with a registry entry; a slip into 2027 would be the second delay (guided for the second half of 2026, then Q4).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526448594/pvla-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "28 Feb 2027 (PDUFA goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on QTORIN rapamycin in microcystic lymphatic malformations (NDA under priority review; nothing from the FDA on an advisory committee, inspections or the label was found; the company expects a broad label)",
+   "assetId": "qtorin-rapamycin-microcystic-lm",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Approval by the goal date. A good label would be: ages 3 and up (the company's aim; the efficacy population was 6 and up), no boxed warning, no blood-level monitoring, no limit to severe disease and no required controlled trial after approval; the 85% is for approval, not for each of these.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526435113/pvla-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "About 31 Mar 2027 (estimated from the 2025 report date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and 2026 results: year-end cash, 2027 spending guidance, launch price if approved",
+   "assetId": "qtorin-rapamycin-microcystic-lm",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 70,
+   "winLooksLike": "Year-end cash of about $200M to $215M (2026 cash expenses below the $85M low end of the August guidance, as the finance chief said on 5 Nov 2026), 2027 guidance that the cash lasts until sales cover costs, and a list price in the $100,000 to $200,000 range without large discounts announced.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526133372/pvla-20251231.htm"
+  },
+  {
+   "date": "2027-04-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided, if approved)",
+   "certainty": "guided",
+   "event": "US launch of QTORIN rapamycin in microcystic lymphatic malformations with its own field force of more than 70 people, about 40 of them sales representatives, aimed at about 400 centres",
+   "assetId": "qtorin-rapamycin-microcystic-lm",
+   "type": "Launch",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Product in specialty pharmacies within weeks of approval, early payer policies without a step through oral or compounded sirolimus, and the list price announced at approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526448594/pvla-ex99_1.htm"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "FDA meetings on QTORIN docetaxel (extramammary Paget disease) and QTORIN pitavastatin (porokeratosis); neither has a line in the model",
+   "assetId": "",
+   "type": "Regulatory meeting",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "Agreement on a Phase 2 design and a 505(b)(2) route for each, with trial starts in 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526467823/pvla-ex99_1.htm"
+  },
+  {
+   "date": "2027-05-12",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "Early to mid-May 2027 (estimated from the 7 May 2026 date)",
+   "certainty": "estimated",
+   "event": "First-quarter 2027 results: first weeks of launch, patients enrolled, payer coverage",
+   "assetId": "qtorin-rapamycin-microcystic-lm",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Several hundred prescription enrolment forms and early coverage from large commercial plans; revenue is expected to lag demand while coverage is set up, so a small sales figure is not itself a miss.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/05/palvella-pvla-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "Phase 2 start of QTORIN rapamycin in mTOR-driven epidermal nevi (no design given; no line in the model)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "A registered trial of 15 to 20 patients, started on time.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526492652/pvla-ex99_1.htm"
+  },
+  {
+   "date": "2027-08-10",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Early August 2027 (estimated from the 2026 date)",
+   "certainty": "estimated",
+   "event": "Second-quarter 2027 results: first full quarter of sales",
+   "assetId": "qtorin-rapamycin-microcystic-lm",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Sales on course for the $22.31M consensus for 2027, net price close to list, and steady growth in patients on drug, as management promised (no early bolus).",
+   "sourceUrl": "https://stockanalysis.com/stocks/pvla/forecast/"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided; registry primary completion August 2027)",
+   "certainty": "guided",
+   "event": "Topline from the LOTU Phase 2 of QTORIN rapamycin in clinically significant angiokeratomas (about 15 patients, open label, 3 months)",
+   "assetId": "qtorin-rapamycin-angiokeratomas",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Most patients much or very much improved on the investigator scale with less bleeding, side effects as in SELVA, and a plan for a single pivotal trial agreed with the FDA.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07552077"
+  },
+  {
+   "date": "2027-11-10",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Early November 2027 (estimated from the 2026 date)",
+   "certainty": "estimated",
+   "event": "Third-quarter 2027 results: launch trend and VIRTA enrolment",
+   "assetId": "qtorin-rapamycin-microcystic-lm",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Patients on drug rising every quarter, Medicaid coverage in place in the large states, and VIRTA enrolment near complete.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526448594/pvla-ex99_1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "By end of 2027 (Relay guidance)",
+   "certainty": "guided",
+   "event": "Topline registrational data for Relay's oral zovegalisib in PIK3CA-related overgrowth and lymphatic malformations (single arm, about 60 patients aged 12 and up), aimed at accelerated approval",
+   "assetId": "qtorin-rapamycin-microcystic-lm",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For Palvella: modest responses in the lymphatic malformation patients, or dose reductions as frequent as in Phase 2, which would keep the pill for deep or extensive disease and leave skin disease to the gel. The posPct is the chance of that.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526495912/rlay-ex99_1.htm"
+  },
+  {
+   "date": "2028-03-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "March 2028 (estimated)",
+   "certainty": "estimated",
+   "event": "Full-year 2027 results: first year of sales against the $22.31M consensus, VIRTA enrolment and timing, cash",
+   "assetId": "qtorin-rapamycin-microcystic-lm",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Sales of $20M or more in 2027 with a quarterly run-rate that points to $50M or more in 2028 (the model has $2M in 2027 and $50M in 2028 if approved), and a VIRTA readout guided for 2028.",
+   "sourceUrl": "https://stockanalysis.com/stocks/pvla/forecast/"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (my estimate; no raise announced)",
+   "certainty": "estimated",
+   "event": "Equity raise or sales under the remaining shelf before the product covers its costs (the model's cash schedule runs out late in 2028 and is about $24M short by early 2029 with the model's own launch profit credited, about $57M short without it)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "None needed because sales run ahead of the model, or a small raise above today's price after a good first year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526448638/pvla-20260930.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "qtorin-rapamycin-microcystic-lm",
+   "drug": "QTORIN rapamycin",
+   "brand": "none yet",
+   "codes": "PTX-022 (QTORIN 3.9% rapamycin anhydrous gel)",
+   "indication": "Microcystic lymphatic malformations (with a skin component), children and adults; the company aims at a label from age 3",
+   "modality": "small molecule (topical gel)",
+   "target": "mTOR",
+   "mechanism": "Rapamycin (sirolimus) blocks mTOR, the growth signal switched on by the PIK3CA and related mutations behind these malformations. The QTORIN anhydrous gel, applied once a day to the lesion, delivers it to the skin while blood levels stay below 2 ng/mL (mean 0.12 ng/mL in Phase 2), far below those of oral sirolimus.",
+   "stage": "Filed",
+   "stageDetail": "NDA under section 505(b)(2) completed by rolling submission in August 2026; acceptance for filing with priority review was announced on 28 Oct 2026 (the release gives no acceptance date); FDA goal date 28 Feb 2027. It rests on the Phase 3 SELVA trial (49 patients aged 6 and up in the efficacy analysis), the 12-patient Phase 2 and published real-world use of sirolimus. After the pre-NDA meeting (June 2026) the company said no further efficacy study was planned. Nothing from the FDA on an advisory committee, inspections or the label was found; the company expects a broad label (children and adults, every severity). US launch planned for the first half of 2027 if approved; no filing outside the US is planned or announced.",
+   "designations": "Breakthrough Therapy (announced November 2023), Fast Track and orphan drug designations in the US; priority review. The company also cites an EU orphan designation (its number was not found).",
+   "rights": "Wholly owned worldwide; no partner or out-licence. Owed to Ligand Pharmaceuticals: tiered royalties of 8.0% to 9.8% of worldwide net sales of QTORIN rapamycin products (tier thresholds not disclosed) until the latest of patent expiry, exclusivity or 15 years from first sale, and up to $5.0M of milestones on regulatory events. Contract manufacturers are not named; drug substance comes from three sources and the pump from a sole supplier.",
+   "econType": "owned",
+   "netMarginPct": 56,
+   "econNote": "My estimate. Sold by Palvella itself in the US with a field force of more than 70 (about 40 sales representatives) aimed at about 400 centres; no sales outside the US in the base case. An owned orphan specialty drug sold to a concentrated group of prescribers earns about 66% before royalties at maturity (the tracker uses 62% to 66% for comparable owned rare-disease drugs, for example deucrictibant and bezuclastinib before their royalties); a topical gel in a pump has a low cost of goods. Less Ligand's royalty, about 9.5 points (the top of the 8.0% to 9.8% tiers, which sales of several hundred million dollars probably reach) = 56.5%, rounded to 56%. The royalty runs at least 15 years from first sale, past the 2038 patents, so it applies for the whole modelled life. The $5.0M of Ligand milestones is in the remaining cost, not the margin, and the royalty liability on the balance sheet is not counted as debt. The model takes the full margin from the fourth year on the market; a first launch by a company that has never sold a drug may take longer.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "My estimate, built from patients; no published broker estimate by product was found. Diagnosed US patients: the company says more than 30,000, from two claims analyses and a physician survey; it quotes claims ranges of about 45,000 to just over 90,000 and anchors on the low end. The survey (79,920 managed patients with microcystic or mixed lymphatic malformations with a skin component) was funded by Palvella with a Palvella author, and no independent count exists, so I take 30,000. Troubled enough to treat with a daily drug: the company says about 15,000 (about half) are treated at about 400 centres; I take those 15,000. Share on QTORIN at peak: about 40% (6,000 patients). Treatment today is procedures, oral sirolimus (about $1 a tablet as a generic; slow, needs monitoring) and compounded topical sirolimus (cost not found); the gel is the first approved option and the trial effect is large, but mild disease, patients happy with procedures, adults (about a quarter of managed patients), and patients with deep or extensive disease suited to a pill limit uptake. Relay's zovegalisib, if approved from about 2028, would suit patients aged 12 and up with deep, extensive or mixed disease and overgrowth, where a gel cannot reach; I give the pill about 10% of the 15,000 (about 1,500, many on oral sirolimus today), which sits outside the 40% share I give QTORIN, and the two could be combined. Patient-years: about 75% of patients on drug in a year are paid for a full year (stops when the lesion settles, gaps in supply, Medicaid set-up; symptoms return after stopping and 98% of eligible SELVA patients chose to continue) = 4,500 patient-years. Net price: the company plans $100,000 to $200,000 a year, a range, not a price. I assume a list price of about $125,000 in the lower half, because payers can point to oral sirolimus, compounded gels and off-label Hyftor (0.2% sirolimus at a Federal Supply Schedule price of $1,290 per 10 g tube; at the label's maximum dose, 600 mg of gel a day at ages 6 to 11 and 800 mg from age 12, that is 22 to 29 tubes and about $28,000 to $38,000 a year, arithmetic from the label for scale; the list price was not found), and about 20% off it: Medicaid, which covers many of these children, takes at least 23.1% of the price for perhaps a third of patients (the statutory minimum rebate for a brand drug; my addition, not from the fact files), about 8 points, and commercial rebates, copay support and specialty pharmacy fees about 12 points. Net about $100,000. 4,500 x $100,000 = $450M in the US. Outside the US: none in the base case; no filing plan, partner or patient count exists (EU orphan designation claimed, European formulation patent to 2038); this is upside. Comparison: the company claims more than $1B in this use (about 5,000 to 10,000 patients at its price range); the consensus for 2027 is $22.31M of revenue; the first-pass row had $800M at 90%. Precedents: Vyjuvek, a topical gene therapy for a rarer skin disease at about $631,000 a year, sells about $127M a quarter with more than 760 US reimbursement approvals; Vijoice (oral alpelisib in overgrowth) lists at $32,500 per 28 days, about $422,500 a year (my arithmetic), but its sales are not reported separately. Range I think plausible: $225M (fewer than 2,500 patient-years, or a price pressed by compounded alternatives) to $900M (the claims-based count of about 60,000 diagnosed, or most treated patients on drug at a higher price).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.25,
+   "yearsToPeak": 6,
+   "loeYear": 2038.0,
+   "loeBasis": "Sirolimus is an old molecule (Rapamune; Hyftor in 2022), so there is no new-chemical-entity exclusivity. Protection: seven years of US orphan exclusivity from approval, to about 28 Feb 2034 if approved on the goal date (my arithmetic), possibly three years of new clinical investigation exclusivity (not claimed by the company), and six issued US patents on anhydrous gel formulations with claims to January 2038 (no term extension identified). Method-of-use applications for this use would run to September 2042 if granted; they are pending and not counted. loeYear 2038.0 rests on the formulation patents, which are weaker than a compound patent: a rival topical formulation that avoids them could enter after the orphan period. Hyftor, already approved for another disease, is a gel made with alcohol and water and so lies outside claims to anhydrous gels; its maker holds the US orphan designation in lymphatic malformations, and doctors can prescribe it off label today. With exclusivity ending at the orphan date (2034.2 for all three lines) the model value is $34.37 a share and $22.17 after costs; with exclusivity two years shorter (2036) it is $43.31 and $31.02. Erosion follows the engine's small-molecule curve. Medicare: a drug approved only for rare diseases is excluded from Medicare price-setting under the law of 4 Jul 2025, and most patients are children and young adults, so no Medicare price is assumed before 2038; the exclusion would end if a use without orphan designation were approved (none of the later uses has a designation found), and even then a price could apply only about nine years after that approval, after 2038. Launch 2027.25: approval on 28 Feb 2027 and the guided launch in the first half of 2027. Years to peak 6 (2033): no approved drug, diagnosis to be built, Medicaid access slow and persistence on a daily gel unknown.",
+   "remainingDevCostUSDm": 25,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for a filed drug is about 90% (rnpv-daily-prompt.md). Up: Breakthrough Therapy, Fast Track, orphan designation and priority review; all six efficacy endpoints met with p<0.001, including the blinded photo rating (-3.36, 95% CI -4.34 to -2.38), after an 8-week run-in with no change (-0.1), which gives each patient an untreated baseline; a known substance with blood levels below 2 ng/mL and side effects that were mild or moderate; safety data beyond SELVA's 50 patients, because the same product was given in five earlier studies in adults with pachyonychia congenita or Gorlin syndrome (registry enrolment of 73, 36, 87, 45 and 73, some on vehicle or placebo; their safety results were not read for this record); the FDA's orphan products office co-funded SELVA; and after the pre-NDA meeting the company said no further efficacy study was planned. Down: the FDA is asked to approve on one open-label, single-arm trial of 49 patients with no placebo or comparator, on a clinician-rated primary scale where it had recommended a static scale as the primary measure (the company kept its scale and made the blinded static scale the key secondary); the FDA also recommended a relative bioavailability study for the bridge to oral sirolimus, where the company planned a comparison across studies, and how either point was settled is not public (10-K for 2025); this is a first filing and first launch for the company, with unnamed contract manufacturers and a sole-source pump, so inspections matter; and nothing from the FDA on an advisory committee, the inspections or the label was found (the company expects a broad label). Earlier QTORIN rapamycin trials in other skin diseases missed, which says nothing about this use but shows the gel does not work everywhere. Net 5 points down: 85%, the floor of the tracker's range after a positive pivotal trial (85 to 92), level with the tracker's UGN-103 (UroGen, single-arm pivotal, 85%), a little above miv-cel (Kyverna, 26-patient single-arm, 82%) and below bezuclastinib in advanced mastocytosis (Cogent, 81-patient single-arm with an already approved molecule, 90). Not above 90, as the rules allow. Next catalyst, the FDA decision on 28 Feb 2027: 85%, the same figure, by the tracker's convention that the decision carries the whole approval risk. The second check's own estimate of approval on the day itself is 75% to 80%, because a first application that relies on contract manufacturers can slip for manufacturing, inspection or the bioavailability bridge; under the tracker's rule such a delay would leave 50% to 60% and move the launch by half a year to a year (with the first use at 55% and a year late the model value is $35.83).",
+   "keyTrial": "SELVA (NCT06239480): Phase 3, open label, single arm with each patient compared with their own baseline after an 8-week run-in, 15 US sites; 51 enrolled, 50 dosed, 49 aged 6 and up in the efficacy analysis; once-daily QTORIN 3.9% rapamycin gel for 24 weeks; primary endpoint the change in the 7-point clinician-rated mLM-IGA scale at week 24 (pre-set success bar a mean of +1.0); key secondary the blinded mLM-MCSS photo rating by independent reviewers. Phase 2 (NCT05050149): open label, 12 patients aged 6 and up, 12 weeks. 43 of 44 eligible SELVA patients entered the open-label extension.",
+   "efficacy": "SELVA, week 24: mLM-IGA +2.13 (95% CI 1.88 to 2.38, p<0.001); blinded mLM-MCSS -3.36 (95% CI -4.34 to -2.38, p<0.001) (both intervals from the April and July 2026 presentations; the topline release gives the means and p-values), from 9.9 to 6.6, against -0.1 during the run-in; the four other efficacy endpoints also p<0.001 (patient global change +1.9, live MCSS -4.6, clinician severity -1.7, patient severity -1.0). Of 43 completers aged 6 and up, 95% (41) improved and 86% (37) were much or very much improved. Ages 6 to 11 (n=13): all 13 improved by 2 or 3 points. Patients with moderate or worse leaking or bleeding (n=23): +2.48, 87% improved by 2 or 3 points. Phase 2: clinician global change +2.42 at week 12, every patient much or very much improved.",
+   "safety": "SELVA (n=50): adverse events in 70%; treatment-related in 34%, all mild or moderate, most often application-site acne, discoloration and itching (6% each); 4 patients had serious adverse events, all judged unrelated; one severe event; no deaths reported. 88% completed 24 weeks; one patient stopped for a possibly related event (lymphorrhea). Blood rapamycin below 2 ng/mL in every patient at every visit; the company says exposure is at least 40-fold lower than with oral sirolimus. Phase 2: no discontinuations. Outside SELVA, the same product was given in five earlier studies in adults with pachyonychia congenita or Gorlin syndrome (ClinicalTrials.gov: 73, 36, 87, 45 and 73 enrolled, some on vehicle or placebo); their safety results were not read for this record.",
+   "evidenceGaps": "No controlled trial and no peer-reviewed publication of SELVA. Results are given only to week 24; durability on long-term use, and what happens after stopping, are not published. Only one child aged 3 to 5 was treated, although the company wants a label from age 3. Nothing from the FDA on an advisory committee, inspections or the label (the company expects a broad label). How the FDA's two recommendations at the design stage, a static scale as the primary measure and a relative bioavailability study for the bridge to oral sirolimus, were settled is not public. No independent count of patients, no price and no gross-to-net guidance; the cost of compounded topical sirolimus was not found.",
+   "nextCatalyst": "FDA decision by 28 Feb 2027 (priority review), then a US launch in the first half of 2027 and the first sales in the Q1 and Q2 2027 results.",
+   "competition": "No drug is approved for microcystic lymphatic malformations in the US. Today's options are procedures (sclerotherapy, laser, surgery), oral sirolimus off label (slow, needs blood monitoring, symptoms return after stopping) and compounded topical sirolimus (variable strength and response; cost not found). Nobelpharma, maker of Hyftor (0.2% sirolimus gel approved for facial angiofibroma in tuberous sclerosis), holds a US orphan designation for sirolimus in lymphatic malformations (23 Sep 2024) and co-authored a 2026 Chinese study in which 29 of 30 children with superficial microcystic disease responded to its gel; no US trial was found. Hyftor is a gel made with alcohol and water, not an anhydrous gel, and doctors can prescribe it off label for lymphatic malformations today. Relay's oral zovegalisib reported volumetric responses in 6 of 8 patients with lymphatic malformations and plans registrational topline by the end of 2027 for accelerated approval in overgrowth plus lymphatic malformations (ages 12 and up; MRI volume, not a skin score, so not comparable). Novartis's Vijoice (alpelisib) is approved for overgrowth, not isolated lymphatic malformations. Protara's TARA-002 is for macrocystic and mixed disease, not microcystic.",
+   "categoryName": "Vascular malformations (topical)",
+   "categoryArea": "Dermatology and rare disease",
+   "categoryComparators": "Oral sirolimus (off label), compounded topical sirolimus, Hyftor 0.2% sirolimus gel (Nobelpharma; orphan designation in lymphatic malformations), zovegalisib (Relay, oral, registrational), Vijoice (alpelisib, approved in overgrowth), TARA-002 (Protara, macrocystic lymphatic malformations).",
+   "risks": [
+    "A complete response letter because one uncontrolled trial is not enough, a request for the bioavailability study the FDA recommended, or a delay for manufacturing or inspection findings at unnamed contractors or the sole-source pump supplier",
+    "Payers set the price against oral or compounded sirolimus, or ask patients to try them first, so fewer patients start and net price falls",
+    "Fewer patients than the company says: no independent count exists and the larger figure comes from a survey Palvella funded",
+    "A rival sirolimus gel (Nobelpharma) or a formulation that avoids the 2038 patents after the orphan period, and Relay's pill for deeper disease",
+    "Patients stop once lesions settle, so paid treatment-years are well below patients treated"
+   ],
+   "sources": [
+    {
+     "name": "Palvella release: NDA accepted with priority review, goal date 28 Feb 2027 (8-K exhibit 99.1)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526435113/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella release: Phase 3 SELVA topline in microcystic lymphatic malformations (8-K exhibit 99.1)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526065159/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella release: SELVA and TOIVA data at ISSVA (8-K exhibit 99.1)",
+     "date": "2026.05.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526232717/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella corporate presentation, April 2026 (8-K exhibit 99.1)",
+     "date": "2026.04.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526144540/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella corporate presentation, July 2026 (8-K exhibit 99.1)",
+     "date": "2026.07.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526303307/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella corporate presentation, January 2026 (8-K exhibit 99.1)",
+     "date": "2026.01.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526029341/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella corporate presentation, January 2026 (8-K exhibit 99.1, Phase 2 mLM data)",
+     "date": "2026.01.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526009724/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella release: pre-NDA meeting completed (BioSpace copy; secondary source)",
+     "date": "2026.06.03",
+     "url": "https://www.biospace.com/press-releases/palvella-therapeutics-announces-completion-of-fda-pre-nda-meeting-for-qtorin-rapamycin-in-microcystic-lymphatic-malformations"
+    },
+    {
+     "name": "Palvella release: rolling NDA submission completed (Finviz copy; secondary source)",
+     "date": "2026.08.31",
+     "url": "https://finviz.com/news/386797/palvella-therapeutics-completes-rolling-submission-of-new-drug-application-to-fda-for-qtorin-rapamycin-for-the-treatment-of-microcystic-lymphatic-malformations"
+    },
+    {
+     "name": "Rare Daily: FDA Breakthrough Therapy designation for QTORIN in microcystic LMs (secondary source)",
+     "date": "2023.11.17",
+     "url": "https://globalgenes.org/raredaily/fda-grants-breakthrough-therapy-designation-to-palvellas-qtorin-for-the-treatment-of-microcystic-lms/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06239480 (SELVA)",
+     "date": "2026.03.01",
+     "url": "https://clinicaltrials.gov/study/NCT06239480"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05050149 (Phase 2 in microcystic LMs)",
+     "date": "2024.12.01",
+     "url": "https://clinicaltrials.gov/study/NCT05050149"
+    },
+    {
+     "name": "Palvella 10-K for 2025",
+     "date": "2026.03.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526133372/pvla-20251231.htm"
+    },
+    {
+     "name": "Palvella 10-Q for the quarter ended 30 Sep 2026",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526448638/pvla-20260930.htm"
+    },
+    {
+     "name": "Palvella Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526448594/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Q3 2026 earnings call transcript (Motley Fool; secondary source)",
+     "date": "2026.11.05",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/palvella-pvla-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "SELVA topline call transcript (stockanalysis.com; secondary source)",
+     "date": "2026.02.24",
+     "url": "https://stockanalysis.com/stocks/pvla/transcripts/567613-study-result/"
+    },
+    {
+     "name": "Real-world occurrence study of lymphatic malformations with a skin component, Orphanet J Rare Dis 2022;17:192 (funded by Palvella)",
+     "date": "2022.05.12",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9097327/"
+    },
+    {
+     "name": "DrugPatentWatch: sirolimus prices, including Hyftor Federal Supply Schedule price (secondary source)",
+     "date": "2026.12.18",
+     "url": "https://www.drugpatentwatch.com/p/drug-price/drugname/SIROLIMUS"
+    },
+    {
+     "name": "FDA Orange Book: Hyftor (sirolimus gel 0.2%), NDA 213478, patents and exclusivity",
+     "date": "2026.12.18",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213478&Appl_type=N"
+    },
+    {
+     "name": "FDA orphan designation database: Nobelpharma sirolimus for lymphatic malformations",
+     "date": "2026.12.18",
+     "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=1027924"
+    },
+    {
+     "name": "Topical sirolimus 0.2% gel in superficial microcystic LMs in children, Vasc Health Risk Manag 2026",
+     "date": "2026.09.04",
+     "url": "https://doi.org/10.2147/VHRM.S636544"
+    },
+    {
+     "name": "Relay Therapeutics release: zovegalisib ReInspire update and FDA path in vascular anomalies (8-K exhibit 99.1)",
+     "date": "2026.12.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526495912/rlay-ex99_1.htm"
+    },
+    {
+     "name": "Benecard: Vijoice wholesale acquisition cost (secondary source)",
+     "date": "2022.04.06",
+     "url": "https://www.benecard.com/?p=3467"
+    },
+    {
+     "name": "BioPharma Dive: Vyjuvek approval and price",
+     "date": "2023.05.22",
+     "url": "https://www.biopharmadive.com/news/krystal-fda-approval-gene-therapy-epidermolysis-bullosa/650844/"
+    },
+    {
+     "name": "Krystal Biotech Q3 2026 results release (Vyjuvek sales; 8-K exhibit 99.1)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001711279/000171127926000072/exhibit991-3q26pressrelease.htm"
+    },
+    {
+     "name": "Jones Day: Congress expands orphan drug exemptions from Medicare price negotiation",
+     "date": "2025.07.01",
+     "url": "https://www.jonesday.com/en/insights/2025/07/congress-expands-orphan-drug-exemptions-from-medicare-price-negotiations"
+    },
+    {
+     "name": "Dermatology Times: fifth US patent for QTORIN rapamycin (secondary source)",
+     "date": "2025.04.22",
+     "url": "https://dermatologytimes.com/view/palvella-secures-new-us-patent-for-qtorin-rapamycin-in-microcystic-lymphatic-malformations"
+    },
+    {
+     "name": "MyChesCo: European patent 3565520 granted for QTORIN rapamycin (secondary source)",
+     "date": "2026.03.24",
+     "url": "https://www.mychesco.com/a/news/business/european-patent-office-grants-palvella-patent-for-qtorin-rapamycin"
+    },
+    {
+     "name": "Analyst ratings, targets and revenue consensus (stockanalysis.com, S&P Global data; secondary source)",
+     "date": "2026.12.16",
+     "url": "https://stockanalysis.com/stocks/pvla/forecast/"
+    },
+    {
+     "name": "Hyftor (sirolimus topical gel 0.2%) label on DailyMed, revised May 2025: doses, 10 g tube and ingredients",
+     "date": "2026.12.18",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=edb3ea90-5adc-48ec-99f5-ab963e302f18"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03920228 (PTX-022, Phase 2/3 with placebo in pachyonychia congenita, 73 enrolled)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT03920228"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04520750 (PTX-022, VALO-2 open-label extension in pachyonychia congenita, 36 enrolled)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT04520750"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05180708 (QTORIN 3.9% rapamycin gel, VAPAUS Phase 3 with vehicle in pachyonychia congenita, 87 enrolled)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT05180708"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05643872 (QTORIN 3.9% rapamycin gel, open-label safety and blood-level study in pachyonychia congenita, 45 enrolled)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT05643872"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04893486 (QTORIN 3.9% sirolimus gel, Phase 2b with vehicle in Gorlin syndrome, 73 enrolled)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT04893486"
+    }
+   ]
+  },
+  {
+   "id": "qtorin-rapamycin-cutaneous-vm",
+   "drug": "QTORIN rapamycin",
+   "brand": "none yet",
+   "codes": "PTX-022 (QTORIN 3.9% rapamycin anhydrous gel)",
+   "indication": "Cutaneous venous malformations, ages 3 and up",
+   "modality": "small molecule (topical gel)",
+   "target": "mTOR",
+   "mechanism": "The same gel. Venous malformations, like lymphatic ones, are driven by mutations that switch on the PI3K and mTOR pathway (the company's rationale); blocking mTOR in the skin lesion aims to reduce swelling, engorgement, bleeding and colour.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 VIRTA dosed its first patient on 15 Dec 2026: about 40 patients aged 3 and up, single arm with each patient compared with their own baseline, 24 weeks, primary endpoint the change in the clinician-rated cVM-IGA scale, key secondary a blinded photo rating. No registry number and no readout date have been given. An End-of-Phase 2 meeting was held before it started. The company plans a supplemental NDA after approval in microcystic lymphatic malformations and the VIRTA results.",
+   "designations": "Fast Track for venous malformations (date not found). The FDA declined Breakthrough Therapy designation in July 2026; the company plans to apply again. No orphan designation for this use was found.",
+   "rights": "Wholly owned worldwide; the same Ligand royalty applies to all QTORIN rapamycin sales. The Ligand milestones are charged once, in the first use.",
+   "econType": "owned",
+   "netMarginPct": 56,
+   "econNote": "The same 56% as the first use (about 66% for an owned US orphan specialty drug, less about 9.5 points of Ligand royalty), where the build-up is given. The same field force and centres would sell both uses, so the added sales could carry a higher margin; not counted.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate; no independent patient count exists. The company says more than 75,000 diagnosed US patients, from published work it does not cite; an independent review gives an incidence of venous malformations of 1 to 2 in 10,000 and no share that involves the skin. I take about 50,000, two-thirds of the company's figure. On about 3.6 million US births a year and a normal lifespan that incidence gives roughly 27,000 to 56,000 people with any venous malformation (the second check's arithmetic; the births figure is not from the fact files), fewer with a skin component, so 50,000 is at the high end of what it supports. The same review also quotes a prevalence of 1%, which would be millions. The two cannot both be right, so the count is unknown within a factor of several; the second check's range for this peak is $150M to $600M ($47.05 and $60.41 a share). Troubled enough to treat with a daily gel and with a component a gel can reach: about 30% (15,000); sclerotherapy remains first line and much of a venous malformation lies below the skin. Share on QTORIN at peak: about 27% (4,000 patients), lower than in the first use because the Phase 2 effect was smaller (+1.5 against +2.4 at week 12) and procedures are the habit. Paid for a full year: 75%, as in the first use = 3,000 patient-years at the same net price of about $100,000 (one product, one price) = $300M, US only. Mixed lymphatic-venous lesions are counted in the first use only. Relay's pill has 2 patients with venous malformations in its randomized group and no result of its own; I give it no share here. The company claims about $2B for this use (a conference write-up) and $1B to $3B for the two uses together; the first-pass row had $500M at 30%.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 6,
+   "loeYear": 2038.0,
+   "loeBasis": "The same patents as the first use: formulation claims to January 2038 (2038.0). No orphan designation for this use was found, so the orphan period of the first use does not protect it; three years of new clinical investigation exclusivity may apply from its approval. If approved without orphan status, this use would end the drug's exclusion from Medicare price-setting, but a price could apply only about nine years after that approval, after 2038. Timeline, my estimate: VIRTA started on 15 Dec 2026; SELVA took about 11 months to enrol 51 patients, so enrolment ends about late 2027, the last week-24 visit about mid-2028, topline about the third quarter of 2028, a supplemental filing about the end of 2028 and approval after a standard 10-month review about late 2029; launch 2030.0. Nothing about the timing has been agreed with the FDA beyond the trial design.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 is about 60% (rnpv-daily-prompt.md). Up about 5 points: the same gel and the same kind of single-arm, baseline-controlled design on which the first use's NDA was accepted for filing, an End-of-Phase 2 meeting before VIRTA, and a Phase 2 in which 73% (11/15) improved, 67% were much or very much improved and none worsened, with effects that held to week 24. Down about 5 points: the Phase 2 had 15 patients, open label, with nominal p-values; the FDA declined Breakthrough Therapy in July 2026, so it did not see a substantial improvement on that evidence; the effect was smaller than in the first use; and the supplemental filing depends on the first approval and its manufacturing. Net 60%. Peers: the tracker's barzolvolimab in inducible urticaria (Celldex, Phase 3 after a controlled Phase 2, 62%) and zovegalisib in vascular anomalies (Relay, Phase 2, 47%). Next decisive event, the VIRTA topline: 75% for a clear effect on the primary endpoint, which leaves 80% for approval after a good readout (60/75).",
+   "keyTrial": "VIRTA (registry number not found): Phase 3, single arm, about 40 patients aged 3 and up, once-daily gel for 24 weeks with an optional extension; primary endpoint the change from day 1 to week 24 in the overall cVM-IGA (clinician live rating against day-1 photos); key secondary a blinded photo rating by an independent committee. Phase 2 TOIVA (NCT06653842): open label, 16 enrolled and 15 analysed, aged 6 and up, 12 weeks plus a 12-week extension.",
+   "efficacy": "TOIVA, week 12 (nominal p-values, no multiplicity adjustment): overall cVM-IGA +1.5 (p<0.001), height and engorgement +1.3, appearance +1.5, bleeding +0.7 (p=0.045); 73% (11/15) improved, 67% (10/15) much or very much improved, none worse, median +2.0; the company's internal bar for going to Phase 3 was about 30%. Week 24: photo-rated height -1.50 and appearance -1.43 (n=14, p<0.001). Bleeding subgroup (n=4): +2.5, all much or very much improved.",
+   "safety": "TOIVA: no drug-related serious adverse events; application-site redness the most common event (25%); related events mild or moderate; rapamycin below the 2 ng/mL limit of quantification in every patient. Total serious events and deaths were not given.",
+   "evidenceGaps": "Only 15 patients analysed in Phase 2, with no control. No registry entry or readout date for VIRTA. No orphan designation found. No independent count of patients with a skin component, and the company's 75,000 has no stated derivation. Whether the FDA will accept a single-arm trial for this use, and the reasons it declined Breakthrough Therapy, are not public. The one independent source gives an incidence and a prevalence that do not agree.",
+   "nextCatalyst": "VIRTA enrolment and a readout date (not guided); topline about the third quarter of 2028 on my estimate, after the 31 May 2028 horizon of the catalyst list.",
+   "competition": "No approved drug for cutaneous venous malformations. Care today is compression, sclerotherapy (the usual first line, most often with ethanol), laser and surgery, with oral sirolimus off label. Relay's zovegalisib includes venous malformations in its Phase 2 but has given no result for them; the tracker's RLAY record also lists a preclinical TIE2 inhibitor from Relay aimed at them (Relay's pipeline page, read on 9 Dec 2026 for that record; not re-opened here). No other drug in Phase 2b or later was found.",
+   "categoryName": "Vascular malformations (topical)",
+   "categoryArea": "Dermatology and rare disease",
+   "categoryComparators": "Sclerotherapy and laser (procedures), oral sirolimus (off label), zovegalisib (Relay, oral, Phase 2 includes venous malformations).",
+   "risks": [
+    "VIRTA shows a smaller or less consistent effect than TOIVA in a larger, younger group",
+    "The FDA asks for a controlled trial in this use, having declined Breakthrough Therapy",
+    "The supplemental filing waits on the first approval; a refusal or delay there delays this use too",
+    "Sclerotherapy stays the habit and payers restrict a $100,000 gel to patients procedures cannot help"
+   ],
+   "sources": [
+    {
+     "name": "Palvella release: first patient dosed in Phase 3 VIRTA (8-K exhibit 99.1)",
+     "date": "2026.12.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella release: Phase 2 TOIVA topline in cutaneous venous malformations (8-K exhibit)",
+     "date": "2025.12.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000110465925120789/tm2533458d1_ex99-2.htm"
+    },
+    {
+     "name": "Palvella release: SELVA and TOIVA data at ISSVA (8-K exhibit 99.1)",
+     "date": "2026.05.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526232717/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella release: TOIVA data at SID (8-K exhibit 99.1)",
+     "date": "2026.05.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526225317/pvla-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06653842 (TOIVA)",
+     "date": "2026.03.01",
+     "url": "https://clinicaltrials.gov/study/NCT06653842"
+    },
+    {
+     "name": "Palvella corporate presentation, July 2026 (8-K exhibit 99.1)",
+     "date": "2026.07.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526303307/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella Q2 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.08.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526331556/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella 10-K for 2025",
+     "date": "2026.03.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526133372/pvla-20251231.htm"
+    },
+    {
+     "name": "Venous malformation review, Cardiovasc Diagn Ther 2016;6(6)",
+     "date": "2016.12.29",
+     "url": "https://doi.org/10.21037/cdt.2016.11.10"
+    },
+    {
+     "name": "Investing.com: Palvella at the Chardan conference (secondary source)",
+     "date": "2026.10.20",
+     "url": "https://za.investing.com/news/stock-market-news/palvella-at-chardan-conference-raredisease-push-nears-launch-93CH-4514785"
+    },
+    {
+     "name": "SELVA topline call transcript (stockanalysis.com; secondary source)",
+     "date": "2026.02.24",
+     "url": "https://stockanalysis.com/stocks/pvla/transcripts/567613-study-result/"
+    },
+    {
+     "name": "Relay Therapeutics release: zovegalisib ReInspire update and FDA path in vascular anomalies (8-K exhibit 99.1)",
+     "date": "2026.12.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526495912/rlay-ex99_1.htm"
+    }
+   ]
+  },
+  {
+   "id": "qtorin-rapamycin-angiokeratomas",
+   "drug": "QTORIN rapamycin",
+   "brand": "none yet",
+   "codes": "PTX-022 (QTORIN 3.9% rapamycin anhydrous gel)",
+   "indication": "Clinically significant angiokeratomas, ages 6 and up",
+   "modality": "small molecule (topical gel)",
+   "target": "mTOR",
+   "mechanism": "The same gel, applied to angiokeratomas: small vascular lesions of the skin that bleed and thicken, in which the company sees mTOR activation.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 LOTU (NCT07552077) started in April 2026: about 15 patients aged 6 and up, open label, single group; primary endpoints adverse events, the AK-IGA scale and patient global change at 3 months; registry primary completion August 2027; topline guided for the second half of 2027. No results yet. A supplemental NDA is planned if it works; a pivotal trial would come first (my inference: no pivotal plan has been given).",
+   "designations": "Fast Track (December 2025). No orphan designation found.",
+   "rights": "Wholly owned; the same Ligand royalty applies. A US provisional application on this use would run to September 2046 if it issued; not counted.",
+   "econType": "owned",
+   "netMarginPct": 56,
+   "econNote": "The same 56% as the first use, where the build-up is given; sold by the same field force, mostly through dermatologists.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "My estimate, low confidence. The company says more than 50,000 diagnosed US patients with clinically significant angiokeratomas and gives no derivation; no independent count was found. Most lesions are treated with laser or removal, so I take about 10% (5,000) with extensive or recurrent bleeding lesions that procedures do not manage, about a quarter of them on the gel at peak (1,250) and about 75% paid for a full year = about 1,000 patient-years at about $100,000 net (one price for the product) = about $100M, US only. Payers may resist a $100,000 gel where laser removes the lesion, which is the main risk to this figure. No published estimate was found.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2038.0,
+   "loeBasis": "The same formulation patents to January 2038 (2038.0); no orphan designation found. Timeline, my estimate: LOTU topline in the second half of 2027, an FDA meeting in early 2028, a pivotal single-arm trial of about 50 patients from mid-2028 with about a year of enrolment and 24 weeks of treatment, topline early 2030, a supplemental filing about mid-2030 and approval after a standard review about mid-2031; launch 2031.5. None of this is agreed with the FDA.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 22,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 is about 25% (rnpv-daily-prompt.md), and there are no results yet. Up about 3 points: the gel itself is through a Phase 3 and filed, its safety in skin is known, and the use has Fast Track. Down about 6 points: an open-label 15-patient trial with a new scale, a pivotal trial still needed after it, and a supplemental filing that depends on the first approval. Net 22%. Next decisive event, LOTU topline in the second half of 2027: 55% that it shows a clear effect with a path to a pivotal trial. Above the tracker's Phase 2 drugs with no data yet in diseases where nothing has been filed (for example ORKA-002 in hidradenitis suppurativa, 17%), because the gel itself is filed.",
+   "keyTrial": "LOTU (NCT07552077): Phase 2, open label, single group, about 15 patients aged 6 and up, once-daily gel; primary endpoints adverse events, the AK-IGA scale and patient global change at 3 months; start April 2026, primary completion August 2027, completion September 2027 (registry).",
+   "efficacy": "No data yet.",
+   "safety": "No data in this use; the gel's safety in SELVA and TOIVA (mild or moderate skin reactions, blood levels below 2 ng/mL) is the guide.",
+   "evidenceGaps": "No results, no pivotal design and no independent patient count; how the FDA will judge a single-arm trial in a disease that procedures already treat is unknown.",
+   "nextCatalyst": "LOTU topline in the second half of 2027 (guided).",
+   "competition": "No approved drug. Laser, cryotherapy, electrocautery and excision are the usual treatments. No drug rival in Phase 2 or later was found.",
+   "categoryName": "Vascular malformations (topical)",
+   "categoryArea": "Dermatology and rare disease",
+   "categoryComparators": "Laser and surgical removal (procedures).",
+   "risks": [
+    "LOTU shows no clear effect, or only in a few patients",
+    "Payers will not pay about $100,000 a year for lesions that laser can remove",
+    "The pivotal trial and filing take longer than estimated"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07552077 (LOTU, angiokeratomas)",
+     "date": "2026.04.01",
+     "url": "https://clinicaltrials.gov/study/NCT07552077"
+    },
+    {
+     "name": "Palvella Q2 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.08.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526331556/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella Q3 2026 results press release (8-K exhibit 99.1)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526448594/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella corporate presentation, July 2026 (8-K exhibit 99.1)",
+     "date": "2026.07.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526303307/pvla-ex99_1.htm"
+    },
+    {
+     "name": "Palvella 10-K for 2025",
+     "date": "2026.03.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526133372/pvla-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Palvella 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526448638/pvla-20260930.htm"
+  },
+  {
+   "name": "Palvella 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526331574/pvla-20260630.htm"
+  },
+  {
+   "name": "Palvella 10-K for 2025",
+   "date": "2026.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526133372/pvla-20251231.htm"
+  },
+  {
+   "name": "Palvella 10-K for 2024 (earlier QTORIN trials that missed)",
+   "date": "2025.03.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000095017025047212/pvla-20241231.htm"
+  },
+  {
+   "name": "Palvella Q3 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526448594/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella Q2 2026 results press release (8-K exhibit 99.1)",
+   "date": "2026.08.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526331556/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella Q2 2026 results presentation (8-K exhibit 99.2; 2026 cash-expense guidance)",
+   "date": "2026.08.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526331556/pvla-ex99_2.htm"
+  },
+  {
+   "name": "Palvella corporate presentation, July 2026 (8-K exhibit 99.1)",
+   "date": "2026.07.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526303307/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella corporate presentation, April 2026 (8-K exhibit 99.1)",
+   "date": "2026.04.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526144540/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella corporate presentation, January 2026 (8-K exhibit 99.1)",
+   "date": "2026.01.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526029341/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella corporate presentation, January 2026 (8-K exhibit 99.1, Phase 2 mLM data)",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526009724/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella prospectus supplement (424B5) for the February 2026 offering",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000110465926020659/tm2534019-7_424b5.htm"
+  },
+  {
+   "name": "SEC company facts (XBRL) for Palvella, CIK 1583648",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001583648.json"
+  },
+  {
+   "name": "SEC EDGAR submissions for Palvella (CIK 1583648)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001583648.json"
+  },
+  {
+   "name": "Palvella release: NDA accepted with priority review, goal date 28 Feb 2027 (8-K exhibit 99.1)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526435113/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella release: Phase 3 SELVA topline in microcystic lymphatic malformations (8-K exhibit 99.1)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526065159/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella release: SELVA and TOIVA data at ISSVA (8-K exhibit 99.1)",
+   "date": "2026.05.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526232717/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella release: TOIVA data at SID (8-K exhibit 99.1)",
+   "date": "2026.05.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526225317/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella release: Phase 2 TOIVA topline in cutaneous venous malformations (8-K exhibit)",
+   "date": "2025.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000110465925120789/tm2533458d1_ex99-2.htm"
+  },
+  {
+   "name": "Palvella release: first patient dosed in Phase 3 VIRTA (8-K exhibit 99.1)",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella release: QTORIN rapamycin in mTOR-driven epidermal nevi (8-K exhibit 99.1)",
+   "date": "2026.12.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526492652/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella release: QTORIN docetaxel for extramammary Paget disease (8-K exhibit 99.1)",
+   "date": "2026.11.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526467823/pvla-ex99_1.htm"
+  },
+  {
+   "name": "Palvella release: pre-NDA meeting completed (BioSpace copy; secondary source)",
+   "date": "2026.06.03",
+   "url": "https://www.biospace.com/press-releases/palvella-therapeutics-announces-completion-of-fda-pre-nda-meeting-for-qtorin-rapamycin-in-microcystic-lymphatic-malformations"
+  },
+  {
+   "name": "Palvella release: rolling NDA submission completed (Finviz copy; secondary source)",
+   "date": "2026.08.31",
+   "url": "https://finviz.com/news/386797/palvella-therapeutics-completes-rolling-submission-of-new-drug-application-to-fda-for-qtorin-rapamycin-for-the-treatment-of-microcystic-lymphatic-malformations"
+  },
+  {
+   "name": "Rare Daily: FDA Breakthrough Therapy designation for QTORIN in microcystic LMs (secondary source)",
+   "date": "2023.11.17",
+   "url": "https://globalgenes.org/raredaily/fda-grants-breakthrough-therapy-designation-to-palvellas-qtorin-for-the-treatment-of-microcystic-lms/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06239480 (SELVA)",
+   "date": "2026.03.01",
+   "url": "https://clinicaltrials.gov/study/NCT06239480"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06653842 (TOIVA)",
+   "date": "2026.03.01",
+   "url": "https://clinicaltrials.gov/study/NCT06653842"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07552077 (LOTU, angiokeratomas)",
+   "date": "2026.04.01",
+   "url": "https://clinicaltrials.gov/study/NCT07552077"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05050149 (Phase 2 in microcystic LMs)",
+   "date": "2024.12.01",
+   "url": "https://clinicaltrials.gov/study/NCT05050149"
+  },
+  {
+   "name": "Q3 2026 earnings call transcript (Motley Fool; secondary source)",
+   "date": "2026.11.05",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/palvella-pvla-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "SELVA topline call transcript (stockanalysis.com; secondary source)",
+   "date": "2026.02.24",
+   "url": "https://stockanalysis.com/stocks/pvla/transcripts/567613-study-result/"
+  },
+  {
+   "name": "Investing.com: Palvella at the Chardan conference (secondary source)",
+   "date": "2026.10.20",
+   "url": "https://za.investing.com/news/stock-market-news/palvella-at-chardan-conference-raredisease-push-nears-launch-93CH-4514785"
+  },
+  {
+   "name": "Real-world occurrence study of lymphatic malformations with a skin component, Orphanet J Rare Dis 2022;17:192 (funded by Palvella)",
+   "date": "2022.05.12",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9097327/"
+  },
+  {
+   "name": "Venous malformation review, Cardiovasc Diagn Ther 2016;6(6)",
+   "date": "2016.12.29",
+   "url": "https://doi.org/10.21037/cdt.2016.11.10"
+  },
+  {
+   "name": "Relay Therapeutics release: zovegalisib ReInspire update and FDA path in vascular anomalies (8-K exhibit 99.1)",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526495912/rlay-ex99_1.htm"
+  },
+  {
+   "name": "EMA: Vijoice (alpelisib) EPAR page",
+   "date": "2026.08.26",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vijoice"
+  },
+  {
+   "name": "Benecard: Vijoice wholesale acquisition cost (secondary source)",
+   "date": "2022.04.06",
+   "url": "https://www.benecard.com/?p=3467"
+  },
+  {
+   "name": "FDA Orange Book: Hyftor (sirolimus gel 0.2%), NDA 213478, patents and exclusivity",
+   "date": "2026.12.18",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=213478&Appl_type=N"
+  },
+  {
+   "name": "DrugPatentWatch: sirolimus prices, including Hyftor Federal Supply Schedule price (secondary source)",
+   "date": "2026.12.18",
+   "url": "https://www.drugpatentwatch.com/p/drug-price/drugname/SIROLIMUS"
+  },
+  {
+   "name": "FDA orphan designation database: Nobelpharma sirolimus for lymphatic malformations",
+   "date": "2026.12.18",
+   "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=1027924"
+  },
+  {
+   "name": "Topical sirolimus 0.2% gel in superficial microcystic LMs in children, Vasc Health Risk Manag 2026",
+   "date": "2026.09.04",
+   "url": "https://doi.org/10.2147/VHRM.S636544"
+  },
+  {
+   "name": "Protara release: STARBORN-1 interim results for TARA-002 in lymphatic malformations (Finviz copy; secondary source)",
+   "date": "2026.11.30",
+   "url": "https://finviz.com/news/427822/100-of-evaluable-patients-achieved-clinical-success-in-interim-analysis-of-the-starborn-1-trial-of-tara-002-in-lymphatic-malformations"
+  },
+  {
+   "name": "Krystal Biotech Q3 2026 results release (Vyjuvek sales; 8-K exhibit 99.1)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001711279/000171127926000072/exhibit991-3q26pressrelease.htm"
+  },
+  {
+   "name": "BioPharma Dive: Vyjuvek approval and price",
+   "date": "2023.05.22",
+   "url": "https://www.biopharmadive.com/news/krystal-fda-approval-gene-therapy-epidermolysis-bullosa/650844/"
+  },
+  {
+   "name": "Jones Day: Congress expands orphan drug exemptions from Medicare price negotiation",
+   "date": "2025.07.01",
+   "url": "https://www.jonesday.com/en/insights/2025/07/congress-expands-orphan-drug-exemptions-from-medicare-price-negotiations"
+  },
+  {
+   "name": "Analyst ratings, targets and revenue consensus (stockanalysis.com, S&P Global data; secondary source)",
+   "date": "2026.12.16",
+   "url": "https://stockanalysis.com/stocks/pvla/forecast/"
+  },
+  {
+   "name": "Dermatology Times: fifth US patent for QTORIN rapamycin (secondary source)",
+   "date": "2025.04.22",
+   "url": "https://dermatologytimes.com/view/palvella-secures-new-us-patent-for-qtorin-rapamycin-in-microcystic-lymphatic-malformations"
+  },
+  {
+   "name": "MyChesCo: European patent 3565520 granted for QTORIN rapamycin (secondary source)",
+   "date": "2026.03.24",
+   "url": "https://www.mychesco.com/a/news/business/european-patent-office-grants-palvella-patent-for-qtorin-rapamycin"
+  },
+  {
+   "name": "Palvella release: Yale-licensed US patent for QTORIN pitavastatin (BioSpace copy; secondary source)",
+   "date": "2026.05.27",
+   "url": "https://www.biospace.com/press-releases/palvella-therapeutics-strengthens-qtorin-pitavastatin-intellectual-property-with-yale-licensed-u-s-patent-providing-protection-into-2043"
+  },
+  {
+   "name": "Hyftor (sirolimus topical gel 0.2%) label on DailyMed, revised May 2025: doses, 10 g tube and ingredients",
+   "date": "2026.12.18",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=edb3ea90-5adc-48ec-99f5-ab963e302f18"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03920228 (PTX-022, Phase 2/3 with placebo in pachyonychia congenita, 73 enrolled)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT03920228"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04520750 (PTX-022, VALO-2 open-label extension in pachyonychia congenita, 36 enrolled)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT04520750"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05180708 (QTORIN 3.9% rapamycin gel, VAPAUS Phase 3 with vehicle in pachyonychia congenita, 87 enrolled)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT05180708"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05643872 (QTORIN 3.9% rapamycin gel, open-label safety and blood-level study in pachyonychia congenita, 45 enrolled)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT05643872"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04893486 (QTORIN 3.9% sirolimus gel, Phase 2b with vehicle in Gorlin syndrome, 73 enrolled)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT04893486"
+  },
+  {
+   "name": "Form 4 of 9 Dec 2026, chief scientific officer",
+   "date": "2026.12.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583648/000110465926135951/tm2631535-1_4seq1.xml"
+  }
+ ],
+ "researchNotes": "Researched on 18 Dec 2026 from three fact files (finances and corporate position; drugs, trials, regulatory path and patents; markets, rivals, prices and analysts) compiled that day from SEC filings (the 10-K for 2025, the three 10-Qs of 2026, 8-K exhibits with releases and presentations, the February 2026 prospectus), ClinicalTrials.gov, the FDA Orange Book and orphan database, PubMed and Relay's and Krystal's filings. Call transcripts, analyst figures and some release copies are secondary and marked so in the source lists. The Palvella investor site refused automated reading, three late-2026 presentations are filed only as images and could not be read, and only the first part of the Q3 10-Q was read. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): microcystic lymphatic malformations $603M (80% of the positive lines; $713M if approved), cutaneous venous malformations $148M (20%; $259M if approved), angiokeratomas $4M (under 1%; $47M if approved); drugs $755M; plus pro forma cash $200.3M = equity $955M; $51.50 per diluted share (18.55M shares; -71.6% against $181.20). After costs (present value of $114M a year to 2029.25, $235M; a $25M raise counted at the model value of $51.50, 0.49M new shares) $39.15 (-78.4%); stress test $29.94 (-83.5%); stress test after costs $17.61 (-90.3%). With every approval certain the model value is $65.74 and $53.32 after costs. At the 18 Dec 2026 price of $183.49 the gaps are -71.9% and -78.7%; at the 17 Dec close of $180.87, -71.5%. The new shares are counted at the model value because it is below the price; sold at the share price the $25M would be 0.14M shares and the value after costs $39.88. The stress test after costs counts the same 0.49M new shares, as the tracker's rule has it; sold at the stressed value of $29.94 they would be 0.84M and the figure about $17.30 instead of $17.61. The stress test cuts the odds of the two later-stage uses by a third (85% to 57%, 60% to 40%) and their commercial value by a quarter, and drops the angiokeratoma line because it is before Phase 3 (its $4.0M of value; its $9.8M of development cost is charged in the reading with costs). Cash is left as it is and there is no debt. What is left: first use $289M, venous malformations $66M, drugs $355M, equity $555M, $29.94 a share (-83.5%), and $17.61 after costs (-90.3%). The read was already the cautious one, so the stress test does not change it: the price is about six times the stress test and about ten times the stress test after costs. What the market pays for: at $181.20 the market value is $3,362M on diluted shares ($2,871M basic), less $200M of cash and no debt = $3,162M ($2,671M basic) for the drugs, against $755M of model value for the three uses and $235M of present cost the model leaves out. Holding the other inputs, the price equals the model value at about $2.18B of peak sales in microcystic lymphatic malformations alone (mine $450M) and the value after costs at about $2.35B; the mean analyst target of $233.88 needs about $2.90B (on 18.70M shares, the count at that price). Scaling all three uses together at the modelled odds, the price needs about 4.0 times my peaks ($1.79B, $1.20B and $0.40B, $3.39B in all); with every approval certain, about 3.0 times ($1.35B, $0.90B and $0.30B, $2.54B), which is the company's own $1B-plus in the first use and the upper half of its $1B to $3B for the first two uses. For the value after costs to equal the price the factor is about 4.3 ($1.92B, $1.28B and $0.43B, $3.64B in all), and about 3.2 with every approval certain ($2.73B in all). Sensitivities, one input changed at a time (model value, then value after costs): approval on 28 Feb 2027 certain $57.47 and $45.08; refused (first use at 0%, the other uses unchanged) $17.71 and $5.92, and with all three uses failing $8.29 and -$2.61 (the later uses depend on the first approval, so after a refusal the value would lie between these two cases). Approval odds 95%: $55.48 and $43.10; 75%: $47.53 and $35.20. First-use peak at half ($225M) $34.60 and $22.40; at twice ($900M) $85.30 and $72.82; at the company's $1B $92.81 and $80.32. Treated patients at half in all three uses $29.78 and $17.65; at twice $94.95 and $82.45. Net price a third lower in all three uses $37.02 and $24.79. Venous malformation use certain $57.44 and $45.05; failing (0%) $42.60 and $30.31; that line at zero $43.50 and $31.20; the angiokeratoma line at zero $51.29 and $38.93. Launch one year later in the first use $45.68 and $33.37; in all three uses $43.54 and $31.24. Margin 64% in all three uses $57.71 and $45.32; 48% $45.30 and $32.98. Exclusivity two years shorter (2036) $43.31 and $31.02; ending at the first use's orphan date (2034.2) $34.37 and $22.17. Five years to peak in the first use instead of six: $54.24 and $41.87. Without stock compensation in the cost charge ($94M a year) the value after costs is $41.32. No royalty rate was assumed (Ligand's tiers are disclosed), so no royalty sensitivity applies; the tier thresholds are not disclosed and the gap between 8.0% and 9.8% is under 2 margin points. Remaining development cost, my estimates (the company gives none by programme): first use $25M = manufacturing validation, launch batches and pre-approval stock to approval about $10M (the QTORIN manufacturing line ran $2.9M to $3.3M a quarter in Q2 and Q3 2026) + NDA support and the SELVA extension about $3M + a post-approval study (long-term safety or ages 3 to 5) of about 50 patients at about $150,000 each, about $8M + the Ligand milestones, $5.0M x 85% = $4.25M. Venous malformations $20M = VIRTA, 40 patients at about $300,000 each all-in, $12M (the venous line cost $2.2M in 2025 and $1.3M in nine months of 2026 for the 16-patient TOIVA, about $220,000 a patient) + extension and safety follow-up about $3M + the supplemental filing about $2M + manufacturing work for the label about $3M. Angiokeratomas $20M = the rest of LOTU about $2M (the line cost $2.0M in nine months of 2026) + a pivotal single-arm trial of about 50 patients at about $250,000, $12.5M + extension and filing about $5M. Every line is positive whether or not approval is certain, so none needed a second look on that test. Choices that follow the tracker's conventions: the Ligand royalty is taken off the margin and its balance-sheet liability is not debt; the $5.0M of Ligand milestones (x 85% = $4.25M) is in the first use's remaining cost, once; tax losses are not valued; stock compensation is a cost; the drugs not yet in patients (epidermal nevi, pitavastatin, docetaxel) have no line and their cost is in the spending charge, as in the IAM and RXRX records. All three lines are one product, QTORIN rapamycin, in different diseases with their own trials, timing and odds; no patient is counted in two lines (mixed lymphatic-venous lesions sit in the first use only), and the venous and angiokeratoma lines depend on the first approval, which their odds allow for. Each line's 56% margin applies to US sales only; no sales outside the US are modelled. Against the first-pass row of late November 2026 (one analyst pass, low confidence, no costs): that row had the first use at $800M peak and 90% odds with a 65% margin, loss of exclusivity in 2040 and $60M of remaining cost; venous malformations at Phase 2, $500M and 30%; the Ligand liability as $25M of debt; and 14.6M basic shares. This record has $450M and 85% (patients built from the company's treated count, and a single uncontrolled trial), 56% (Ligand's royalty taken off the margin, not counted as debt), 2038 (the formulation patents; no compound patent or new-chemical exclusivity exists), $25M; venous malformations at Phase 3 (VIRTA started 15 Dec 2026), $300M and 60%; an angiokeratoma line; and 15.84M basic and 18.55M diluted shares with the pre-funded warrants and options. Against the tracker's RLAY record: its zovegalisib line in vascular anomalies starts from about 15,000 US patients with moderate to severe overgrowth or lymphatic malformation (Relay management's figure), puts about 15% on a systemic drug at peak and prices it at about $280,000 net. My 15,000 is a different group (Palvella's treated count for microcystic lymphatic malformations, mostly skin disease that a pill would not be used for), so the two do not contradict each other: the RLAY record already assumes topical sirolimus takes part of the lymphatic malformations, and I give the pill about 10% of the microcystic candidates, outside the gel's share. No market figure in this record is taken from the RLAY record. Not found, and it matters: any independent count of patients in any of the three uses; the price, gross-to-net and payer policies; the cost of compounded topical sirolimus; the VIRTA registry number and readout date; whether the pitavastatin Phase 2 has started; consensus revenue after 2027 (the first-pass row carried 2028 $94.8M, 2030 $570M and 2032 $1,313.9M from an unverified origin; not used); plans for Europe and Japan; the manufacturers' names; whether the NDA acceptance triggered a Ligand milestone; the Ligand tier thresholds; options granted after 30 Sep 2026; any FDA statement on an advisory committee, inspections or the label (the company expects a broad label). Unresolved: the 10 Dec 2026 presentation as read appeared to place the goal date and a Fast Track against later QTORIN programmes; every other source contradicts it and it is treated as a misreading of a slide table. The large share-price moves of 2026 match company news: +37.1% on 24 Feb 2026 (SELVA topline), +12.2% on 6 Nov 2026 (the day after the Q3 results, following the NDA acceptance announced on 28 Oct). Second check, 18 Dec 2026 (two first checks, then a review in Fable): two independent checkers went through the draft, one on the commercial case and one on odds, timing, costs, shares and facts, and a reviewer in Fable decided on their proposals and added changes of his own. Changes: the cost charge rises from $98M to $114M a year, because the draft sized launch selling cost at about $40M above what the stepped margin covers to 2029.25 and carried it nowhere, so $16M a year for 2.35 years is now charged, as the Achieve record charges the same cost; the assumed raise rises from $20M to $25M, the shortfall of the cash schedule with that cost in and the model's own launch profit credited, as the tracker's other first-launch schedules do; and the pipeline promise is now Early signal (below). Corrected: what followed the pre-NDA meeting is the company's account, not an FDA statement; the release on the acceptance gives no acceptance date (it was announced on 28 Oct 2026); the FDA accepted the NDA for filing, which is not agreement that one single-arm trial is enough; the first use's odds note no longer says a delay would end within the modelled launch year, because under the tracker's rule a complete response letter for manufacturing, inspection or labelling leaves 50% to 60% and moves the launch by half a year to a year; the cash guidance was spoken to again on 5 Nov 2026, when the finance chief said the year would come in below it; a year of Hyftor at its top dose costs about $28,000 to $38,000, not about $15,500; the venous malformation count is less certain than the text said; and with the first use refused the value now lies between two cases, because the later uses depend on the first approval. Added: the FDA's two recommendations at the design stage recorded in the 10-K for 2025 (a static scale as the primary measure, and a relative bioavailability study for the bridge to oral sirolimus); the five earlier studies of the same product in pachyonychia congenita and Gorlin syndrome; the company's expectation of a broad label; Hyftor as a rival doctors can prescribe off label today; and the chief scientific officer's sale of 12,500 shares under the trading plan on 7 and 8 Dec 2026. Grades and read: both checkers and the review kept the read (Not cheap on closer look) and the long-term grade (Unproven); the reviewer moved the pipeline promise from Strong signal to Early signal against the odds checker, because the case rests on one open-label, single-arm trial of 49 patients with no public FDA agreement on that design, and every Strong signal in the tracker rests on a randomized trial. The first draft's values were $51.50 a share, $40.83 after costs, $29.94 under the stress test and $19.18 under the stress test after costs; the final ones are $51.50, $39.15, $29.94 and $17.61. Not taken (model value, then value after costs): cash of $208.8M on the finance chief's statement, because it gives no figure and the saving is spent in early 2027 ($51.96 and $39.60; $39.49 with the odds checker's $118M a year and $50M raise); a raise of about $50M, proposed by both checkers from the schedule without the launch profit ($39.46 after costs); five years to peak in the first use ($54.24 and $41.87); the venous malformation launch at 2029.75 with five years to peak ($53.28 and $40.91), and both together ($56.02 and $43.64), each of which raises the value on less than medium confidence; odds of 82% on the first use, below the floor of the written rule ($50.31 and $37.96); and Strong signal for the pipeline promise. New since the draft: nothing was filed after the 8-K of 15 Dec 2026 (SEC filing list, read 18 Dec 2026), and a web search found no company news after that release. With every approval certain the value is $65.74 ($53.32 after costs); the value after costs equals the price only at 4.28 times the model's peaks, $1.92B, $1.28B and $0.43B, $3.64B a year in all (3.99 times and $3.39B for the model value before costs). The review found that the gap to the price rests on patients and price far above what the company's own treated count supports, not on an input error: with every input at the high end of the reviewer's ranges the value is $124.07 ($156.28 with the pending use patents). Checked again at the source on 18 Dec 2026, all held: the finance chief's statement on the 5 Nov 2026 call, the field force of about 70 with about 40 sales representatives and the expected broad label (call transcript, secondary); the two FDA recommendations in the 10-K for 2025; the Hyftor label (doses, tube and ingredients); the releases of 28 Oct 2026 and 3 Jun 2026; the registry entries of SELVA and the five earlier studies; and the Form 4 of 9 Dec 2026. Not re-checked: the notes of the Q3 10-Q, which the reading tool cut off (whether the NDA acceptance triggered a Ligand milestone, the option table, the pre-funded warrant note and events after the balance sheet; the share and option counts were checked against the cover and the tagged figures only); how the FDA's two recommendations were settled, whether it agreed the single-arm design, and anything on inspections, an advisory committee or the label; the safety results of the five earlier studies of the product; any independent count of patients in any of the three uses; the birth figures for lymphatic malformations (seen in search summaries only); the venous malformation review (read at the research stage only); the price, the discounts and payer policies; Hyftor's list price (only the federal price was seen); the cost of compounded sirolimus; the SELVA, TOIVA and VIRTA releases and the presentations with the confidence intervals (re-read by one checker only); Relay's pipeline page (the TIE2 programme is taken from the tracker's RLAY record); Krystal's sales; the analysts' consensus; the patents themselves (dates from the 10-K; no register was opened); options granted after 30 Sep 2026. The company's own press-release page refused the request and was not read.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares have risen from a 52-week low of $72.22 to $181.20, a record close, after the positive SELVA results (24 Feb 2026, +37% that day), the NDA acceptance with priority review (announced 28 Oct 2026) and the start of the venous malformation Phase 3 (15 Dec 2026). The market pays about $3.16B above cash (diluted; $2.67B on basic shares) for a gel that is not yet approved. The model puts the three uses at $755M (microcystic lymphatic malformations $603M, cutaneous venous malformations $148M, angiokeratomas $4M), which with about $200M of cash gives $51.50 per diluted share, -72% against the price, before overhead the model does not charge. The 17 analysts have a mean target of $233.88, which on this model needs about $2.90B of peak sales in the first use alone.",
+  "marketFears": [
+   "Approval rests on one open-label trial of 49 patients with no control arm",
+   "Payers set the price against cheap oral and compounded sirolimus and off-label Hyftor",
+   "The patient count is the company's own, partly from a survey it paid for",
+   "A first launch by a company with about 30 staff in March 2026, unnamed contract manufacturers and a sole-source pump",
+   "No compound patent: orphan exclusivity to about 2034 and formulation patents to 2038",
+   "Relay's pill for overgrowth and lymphatic malformations reads out by the end of 2027"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA decision in microcystic lymphatic malformations (goal date)",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Launch price announced at approval (the company says it will name the price then)",
+    "date": "2027-03-01"
+   },
+   {
+    "event": "First quarterly sales and patient numbers (Q1 2027 results, estimated date)",
+    "date": "2027-05-12"
+   },
+   {
+    "event": "LOTU Phase 2 topline in angiokeratomas (guided for the second half of 2027)",
+    "date": "2027-10-15"
+   },
+   {
+    "event": "Relay's zovegalisib registrational topline (guided by end of 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "First full year of sales against the $22.31M consensus (estimated date)",
+    "date": "2028-03-15"
+   }
+  ],
+  "trapRisks": [
+   "The FDA asks for a controlled trial or delays approval over manufacturing at the unnamed contractors or the sole-source pump supplier: with approval refused the model value is $17.71 a share and $5.92 after costs, and less if the later uses go with it ($8.29 with all three failing).",
+   "Payers hold the net price well below $100,000 or ask patients to try compounded or oral sirolimus first: a net price a third lower gives $37.02 and $24.79.",
+   "Fewer patients stay on a daily gel for years than the model assumes: at half the treated patients the model value is $29.78 and $17.65 after costs.",
+   "A sirolimus gel from Nobelpharma (Hyftor, already approved for another disease and usable off label today), which holds the orphan designation in lymphatic malformations, or a formulation that avoids the 2038 patents: with exclusivity ending at the orphan date (2034) the model value is $34.37.",
+   "Launch selling cost is in the cost charge at $16M a year on a rough sizing; if the launch costs more, the charge could be $124M a year ($38.06 after costs), and the company raises equity before sales cover costs."
+  ],
+  "financing": "Cash, equivalents and short-term investments were $236.7M at 30 Sep 2026 with no debt; I estimate about $200M on 18 Dec 2026 after the fourth-quarter spending the August guidance implied, and probably $4M to $17M more, because the finance chief said on 5 Nov 2026 that 2026 cash expenses would come in below that guidance. The company raised $230M gross at $125.00 in February 2026 (1,840,000 shares; $215.8M net) and has about $70M left on its shelf; no at-the-market programme was found. Operating cash use was $14.4M in Q3 2026; the August guidance of $85M to $95M of 2026 cash expenses implied about $40M to $50M in the fourth quarter as the field force is hired, and the finance chief said the fourth quarter would still be the largest so far, with the saving moved into early 2027. The launch needs more than 70 field staff (about 40 sales representatives) for about 400 centres: about $21M a year for the field force at about $300,000 each fully loaded, plus about $15M to $20M of marketing, patient services and market access, about $35M to $40M a year from launch (my estimate; no budget was given). With that launch cost counted, the cash runs out late in 2028 and is about $24M short by early 2029 if the model's own launch profit is credited, about $57M short before any sales. The record assumes a $25M raise, counted at the model value of $51.50 (0.49M new shares, 2.6% of the diluted count) because that is below the share price.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $955M, or $51.50 per diluted share (18.55M shares), against the $181.20 price, a gap of -72%; after $114M a year of overhead, unmodelled research and selling cost before and just after the launch to 2029.25 and a $25M raise it is $39.15 (-78%), and the stress test gives $29.94 (-83%), $17.61 with the costs (-90%). Even with every approval certain the model value is $65.74. The price equals the model value at about $2.2B of peak sales in microcystic lymphatic malformations alone, about five times the $450M modelled from the company's own treated count, or at about $3.4B across the three uses at the modelled odds ($3.6B for the value after costs). That needs most of the 15,000 treated patients on drug for years at a net price near the top of the planned range, against cheap sirolimus alternatives, with no independent patient count and no controlled trial behind it. Twice my treated patients in all three uses gives $94.95 a share; the company's $1B claim in the first use gives $92.81. The gap does not come from harsh inputs: the second check's own figures match the record's on the odds, the first-use peak and the margin, and with every input at the high end of its ranges at once the model value is $124.07 ($156.28 if the pending use patents are also granted). The stress test, which cuts the odds of the two later-stage uses by a third and their value by a quarter and drops the Phase 2 use, does not change the read: the price is about six times that figure. The shares look cheap on this model only if the drug reaches several times the patients the evidence supports, or the company is bought."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "QTORIN 3.9% rapamycin gel (PTX-022), microcystic lymphatic malformations, then cutaneous venous malformations",
+  "reason": "The value rests on one product with no controlled proof: SELVA is a single-arm, open-label trial of 49 patients, strongly positive on a clinician scale and on a blinded photo rating, and the FDA has accepted the filing with priority review, but no use has been approved and the second use has a 15-patient Phase 2. Palvella owns the product apart from Ligand's royalty of 8.0% to 9.8%. Against a higher grade: the molecule is old and cheap in other forms, there is no compound patent or new-chemical exclusivity (orphan exclusivity to about 2034 for the first use, formulation patents to January 2038), the patient count is the company's own, and the market is small at the price the evidence supports. Approval in February 2027 and a good first year of sales would argue for Solid, as one real product with a single-product weakness; failure in VIRTA or a payer fight over compounded sirolimus would argue for Short-lived.",
+  "exclusivityThrough": "2037",
+  "threats": [
+   "Compounded, oral and off-label sirolimus (Hyftor) as cheap alternatives that payers can point to",
+   "A rival sirolimus gel (Nobelpharma holds the US orphan designation in lymphatic malformations) or a formulation that avoids the 2038 patents once the orphan period ends",
+   "Relay's oral zovegalisib for deeper and more extensive disease, with registrational data due by the end of 2027"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by the second check, as the odds checker agreed: one product, no controlled trial and no approved use; the 2037 date rests on formulation patents that a rival gel could avoid once orphan exclusivity ends about February 2034."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 114,
+  "annualBasis": "Built from the Q3 2026 10-Q at the Q3 rate (x4), the latest and highest quarter; the company has given no cost figure since August (on 5 Nov 2026 the finance chief said only that 2026 cash expenses would come in below the August guidance). General and administrative: $11.9M in Q3 = about $48M a year (it includes stock compensation and the first commercial planning; the 10-Q gives $15.0M of G&A staff cost and stock compensation in nine months). Research that belongs to none of the three modelled lines: the unallocated research lines (staff and stock compensation $4.4M, consultants $1.1M, other $1.5M in Q3) = about $28M a year, which carries the platform and the early work on pitavastatin, docetaxel and epidermal nevi; plus about $12M a year for the trials those three now need (a pitavastatin Phase 2 guided to start in Q4 2026, an epidermal nevi Phase 2 from mid-2027, docetaxel through IND-enabling work to Phase 2; my estimate) = $40M. Selling cost before launch beyond what G&A already holds: hiring the field force of more than 70 ahead of the goal date (about five months at about $25,000 a person a month, about $9M) and launch marketing, market access and patient services (about $15M), about $24M in all, spread over the 2.35 years to 2029.25 = about $10M a year. Selling cost after launch beyond what the model's margin covers, added by the second check: $16M a year. The engine credits 40%, 60% and 80% of the margin in the first three years on the market and never lets a year's profit go below zero, so on its own sales (about $2M in 2027, $50M in 2028 and $142M in 2029) the margin leaves room for about $40M of selling cost up to 2029.25, while a field force of about 70 with marketing, market access and patient services costs about $35M to $50M a year from launch, $70M to $100M over the two years. $37.6M of the gap is charged ($16M a year for 2.35 years): the first draft's own sizing in full, or the second check's larger sizing weighted by the 85% odds of approval, as the Achieve record does. Total $48M + $40M + $10M + $16M = $114M a year; the second check's range is $106M to $124M ($40.01 and $38.06 after costs), and at the first draft's $98M the figure would be $40.88. Stock compensation, about $20M a year ($13.9M in nine months of 2026), is a cost here; without it the figure is $94M and the value after costs $41.32 instead of $39.15. Not here: the development the model charges to the three lines ($25M, $20M and $20M) and the part of selling cost after launch that the stepped margin covers. Cross-check: in 2027 this charge plus the development the model spreads into that year is about $114M + $25M + $6.5M + $2.8M = $148M, against 2026 guidance of $85M to $95M of cash expenses (about $105M to $115M with stock compensation), which the year is now expected to come in below; the difference is the launch, which starts in 2027.",
+  "untilYear": 2029.25,
+  "untilBasis": "The lead use is modelled to launch at 2027.25 (approval on the 28 Feb 2027 goal date and a launch guided for the first half of 2027), and the tracker charges corporate cost for two years after a first launch: 2029.25. Modelled sales of the first use, if approved, are about $2M in 2027, $50M in 2028 and $142M in 2029; at the stepped margin they do not cover $114M a year of costs before about 2030, so the cut-off is generous rather than harsh. The company gives no profitability date. A year longer (2030.25) would give $34.81 after costs.",
+  "raiseUSDm": 25,
+  "raiseBasis": "Followed year by year from the pro forma $200.3M on 18 Dec 2026 to 2029.25 (my arithmetic, redone by the second check with the launch selling cost in). Out each year: the spending above in cash, $94M a year ($114M less about $20M of stock compensation); the development the model charges, spread evenly to each launch at the model's weight: the first use $25M by 2027.25, venous malformations $20M to 2030.0 (about $6.5M a year), angiokeratomas $20M at the engine's 64% weight for a Phase 2 drug at 22% odds ($12.7M) to 2031.5 (about $2.8M a year). In: no contracted inflows (no partner, licence income or committed funding; the FDA grant is small and not counted); the model's own launch profit if approved ($0.5M in 2027, $17.0M in 2028 and $15.9M in the first quarter of 2029, pre-tax at the stepped margin), which the tracker's other first-launch schedules also credit. Cash at the end of 2027: $200.3M - $94M - $25M - $6.5M - $2.8M + $0.5M = $72.5M; end of 2028: $72.5M - $94M - $6.5M - $2.8M + $17.0M = -$13.8M, so the cash runs out late in 2028; at 2029.25: -$13.8M - $23.5M - $1.6M - $0.7M + $15.9M = -$23.7M. The shortfall is about $24M (about $27M if the last two weeks of December 2026 are counted), entered as $25M. Without the launch profit it would be about $57M and the cash would run out about September 2028; interest income ($5.6M in nine months of 2026) is not counted either. If cash today is $4M to $17M above the figure used, as the finance chief's statement of 5 Nov 2026 suggests, the company says the saving is spent in early 2027, so the shortfall is about the same. A raise is therefore likely before the product pays for itself unless sales run ahead of the model; the remaining shelf of about $70M would cover it. The tracker counts the new shares at the model value of $51.50 a share, because that is below the $181.20 price: 0.49M new shares, 2.6% of the diluted count. A larger raise at that price would lift, not lower, the value after costs (none: $38.82; $50M, which both checkers proposed from the schedule without the launch profit: $39.46; $100M: $40.03), so the smaller figure is the cautious one.",
+  "_checkNote": "Raised from $98M to $114M a year by the second check, for launch selling cost above what the stepped margin covers, which the first draft sized and left out (both checkers; the Achieve record's convention). The raise goes from $20M to $25M: the cash schedule with that cost in and the model's own launch profit credited, as the tracker's other first-launch schedules do. Both checkers proposed about $50M, from the schedule without the launch profit; it is not taken because a larger raise at the model value lifts the value after costs ($39.46 at $50M against $39.15). Cash is kept at $200.3M although the finance chief said on 5 Nov 2026 that 2026 cash expenses would come in below guidance, because no figure was given and the saving is spent in early 2027."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "qtorin-rapamycin-microcystic-lm",
+  "drug": "QTORIN rapamycin (3.9% anhydrous gel)",
+  "indication": "Microcystic lymphatic malformations",
+  "evidence": "SELVA, a registrational single-arm Phase 3 of 49 patients aged 6 and up on which the NDA rests (the FDA accepted the NDA for filing under priority review, which is not agreement that one single-arm trial is enough), improved the clinician-rated score by 2.13 points (95% CI 1.88 to 2.38) against a pre-set bar of 1.0 and the blinded photo rating by 3.36 points, after an 8-week run-in with no change; all six efficacy endpoints had p<0.001 and 86% of completers were much or very much improved.",
+  "vsStandard": "No approved drug and no head-to-head trial. Oral sirolimus, used off label, takes 12 to 18 months to reach its full effect and needs blood monitoring; compounded topical sirolimus gives variable and usually incomplete responses (an investigator, on the SELVA call). A Nobelpharma-backed Chinese study of a 0.2% sirolimus gel reported response in 29 of 30 children with superficial disease on a different scale. Relay's pill measures MRI volume (6 of 8 lymphatic malformation patients responded), so it cannot be compared.",
+  "mechanism": "Validated by human genetics: PIK3CA and related mutations drive these malformations through the PI3K and mTOR pathway, and oral sirolimus and the PI3K-alpha inhibitor alpelisib act on that pathway in related conditions (alpelisib is approved in overgrowth). Rapamycin is an approved mTOR inhibitor; the gel is new.",
+  "path": "NDA accepted for filing with priority review, goal date 28 Feb 2027; Breakthrough Therapy, Fast Track and orphan designations; after the pre-NDA meeting the company said no further efficacy study was planned. Nothing from the FDA on an advisory committee, inspections or the label was found; the company expects a broad label. Not Proven in a controlled trial, because there is no randomized control. Early signal, not Strong signal: the case rests on one open-label, single-arm trial of 49 patients, and what is public is that the FDA accepted the application for review, not that it agreed the design; the 10-K for 2025 records that it recommended a static scale as the primary measure and a relative bioavailability study for the bridge to oral sirolimus, and no agreement has been disclosed. The blinded key secondary, a mechanism backed by genetics and priority review argue for more; the decision due on 28 Feb 2027 settles it.",
+  "risk": "Approval on one uncontrolled open-label trial, with a clinician-rated primary scale where the FDA had recommended a static scale, and a bridge to oral sirolimus by comparison across studies where the FDA had recommended a relative bioavailability study (how either was settled is not public); a first filing by a company relying on unnamed contract manufacturers and a sole-source pump supplier.",
+  "provesIt": {
+   "event": "FDA decision on the NDA in microcystic lymphatic malformations (goal date)",
+   "date": "2027-02-28"
+  },
+  "_checkNote": "Downgraded from Strong signal to Early signal by the reviewer (the odds checker would have kept Strong signal): one open-label, single-arm trial of 49 patients; the FDA accepted the application for review but no agreement on the design is public, and the 10-K records two FDA recommendations the company did not follow as given; no other record grades single-arm evidence as a Strong signal. The mechanism condition is met (genetics; alpelisib approved in overgrowth). The wording on what the FDA accepted and on the pre-NDA meeting was corrected."
+ }
+}

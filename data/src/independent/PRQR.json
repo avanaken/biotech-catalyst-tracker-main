@@ -1,0 +1,91 @@
+{
+  "asOf": "2026-12-15",
+  "name": "ProQR Therapeutics",
+  "drug": "AX-0811 · biliary atresia",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 110.75,
+  "debt": 5.47,
+  "adjustment": -16,
+  "shares": 147,
+  "current": 0,
+  "launch": 2032,
+  "years": 6,
+  "erosion": [
+    2039,
+    2042,
+    2045
+  ],
+  "tail": "small",
+  "peak": [
+    240,
+    540,
+    960
+  ],
+  "odds": [
+    4,
+    10,
+    22
+  ],
+  "margin": [
+    72,
+    80,
+    84
+  ],
+  "spend": [
+    75,
+    68,
+    62
+  ],
+  "fixed": [
+    90,
+    100,
+    125
+  ],
+  "rate": [
+    17,
+    14,
+    12
+  ],
+  "other": [
+    0,
+    0,
+    0
+  ],
+  "buffer": 25,
+  "fallback": [
+    90,
+    65,
+    45
+  ],
+  "unit": 240000,
+  "basis": "paid patient-years",
+  "bridge": "At $1.0754 per euro, September cash of €102.99M less €5.09M debt and $16M assumed Q4 use leaves $89M. I allow 147M diluted shares against 143.47M outstanding. Q3 operating cash use of €13.59M implies $58M annually. Management sees funding into mid-2028, well short of my 2032 launch. The success case issues equity to retain a $25M cushion.",
+  "thesis": "The first human signal is from a different molecule. Even if AX-0811 works, today's shareholders could own a small fraction of the commercial business. A partnership could reduce dilution while giving up future sales.",
+  "evidence": "AX-0810 changed three bile acid biomarkers in a Phase 1 study of 33 healthy participants. AX-0811 targets the same transporter, NTCP. Two Phase 1 cohorts have enrolled, and its proposed potency advantage still needs human confirmation. Children would need meaningful clinical benefit, ideally longer survival with their own liver.",
+  "economics": "ProQR estimates 20,000 patients worldwide. That includes people outside reimbursed markets and potentially outside the treatment window. I test 1,000, 2,250 and 4,000 paid patient-years globally at an assumed $240,000 each. Base requires 11% of the entire estimate each year. Transplant timing and international pricing make that demanding.",
+  "method": "I assume ProQR retains commercial rights, with 20% of base sales for production, distribution and any licensing burden. Spending rises from $68M to $100M with clinical development and launch. My 10% launch chance reflects two unresolved steps, human activity and pediatric benefit. I assume rapid competition from 2042. Failure consumes roughly one year of spending in base, more if recognition is late. I assign no separate value to AX-0810, Lilly milestones or other programs. In bear, even launch fails to cover costs and the equity value falls to zero.",
+  "watch": "Compare the expected early January 2027 AX-0811 biomarkers with AX-0810. Then check the planned pediatric study in China and whether regulators support the mid-2027 Phase 2 design.",
+  "sources": [
+    [
+      "December AX-0810 results and AX-0811 status",
+      "https://www.proqr.com/press-releases/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease"
+    ],
+    [
+      "Q3 operating update and runway",
+      "https://www.proqr.com/press-releases/proqr-announces-third-quarter-2026-operating-and-financial-results"
+    ],
+    [
+      "September financial statements",
+      "https://www.sec.gov/Archives/edgar/data/1612940/000110465926125795/prqr-20260930xex99d1.htm"
+    ],
+    [
+      "Worldwide patient estimate, slide 13",
+      "https://www.proqr.com/files/2026-05/ProQR-Corporate-Presentation_0.pdf#page=13"
+    ],
+    [
+      "December 14 ECB exchange rate",
+      "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261214.pdf#page=1"
+    ]
+  ]
+}

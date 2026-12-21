@@ -1,0 +1,72 @@
+{
+  "asOf": "2026-12-15",
+  "lane": "Commercial",
+  "path": "franchise",
+  "debt": 195.857,
+  "adjustment": 0,
+  "launch": 2027,
+  "odds": [
+    100,
+    100,
+    100
+  ],
+  "tail": "biologic",
+  "noRaise": true,
+  "buffer": 0,
+  "name": "ADMA Biologics",
+  "drug": "ASCENIV and other plasma products",
+  "cash": 124.555,
+  "shares": 225.821,
+  "current": 530,
+  "years": 5,
+  "peak": [
+    595,
+    900,
+    1250
+  ],
+  "margin": [
+    56,
+    66,
+    71
+  ],
+  "spend": [
+    142,
+    140,
+    145
+  ],
+  "fixed": [
+    165,
+    185,
+    230
+  ],
+  "erosion": [
+    2035,
+    2040,
+    2043
+  ],
+  "rate": [
+    12,
+    10,
+    8.5
+  ],
+  "bridge": "September cash of $124.6M less $195.9M of current and long-term debt at carrying value gives $71.3M net debt. I use 225.82M Q3 diluted shares and assume debt rolls over. No additional buybacks, equity financing or Q4 cash generation are modeled.",
+  "thesis": "The key question is whether ASCENIV growth increases total sales and cash flow after the product mix shifts. Applying its growth rate to the whole plasma portfolio would overstate demand.",
+  "evidence": "Q3 ASCENIV sales rose 31% to $124.7M, yet consolidated sales grew only 5% to $141.1M. Gross profit of $99.9M implies a 70.8% margin, up from about 56% a year earlier.",
+  "economics": "Starting at management’s $530M full-year revenue floor, $900M by 2031 needs 11% annual growth. A 66% contribution margin and $185M of overhead yield $409M before taxes and reinvestment. The downside restores the prior-year gross margin.",
+  "method": "I aggregate the existing plasma business, give no credit to SG-001 and model gradual competition from 2040. The standard 2% reinvestment allowance may understate the cost of building inventories or expanding capacity.",
+  "watch": "Check total immunoglobulin sales, inventory and operating cash flow alongside ASCENIV. Debt-funded buybacks can lift earnings per share even when operating growth is modest.",
+  "sources": [
+    [
+      "Q3 2026 results and financial statements",
+      "https://www.sec.gov/Archives/edgar/data/1368514/000114036126041959/ef20084542_ex99-1.htm"
+    ],
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1368514/000114036126041977/0001140361-26-041977-index.htm"
+    ],
+    [
+      "FDA · Asceniv",
+      "https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/asceniv"
+    ]
+  ]
+}

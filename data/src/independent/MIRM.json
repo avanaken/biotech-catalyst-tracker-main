@@ -1,0 +1,72 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Mirum Pharmaceuticals Inc.",
+  "drug": "Livmarli, bile acids and expansion sales",
+  "lane": "Commercial",
+  "path": "franchise",
+  "cash": 500.5,
+  "debt": 749,
+  "adjustment": -37,
+  "shares": 66.5,
+  "current": 742.8,
+  "launch": 2027,
+  "years": 6,
+  "tail": "small",
+  "peak": [
+    940,
+    1650,
+    2850
+  ],
+  "margin": [
+    69,
+    77,
+    81
+  ],
+  "spend": 635,
+  "fixed": 550,
+  "erosion": [
+    2037,
+    2039,
+    2041
+  ],
+  "rate": [
+    13,
+    11,
+    9
+  ],
+  "converts": [
+    [
+      59,
+      1.85894
+    ],
+    [
+      690,
+      4.965999
+    ]
+  ],
+  "liquidity": 463.5,
+  "bridge": "Starting liquidity $500.5M (2026-09), less $749M in debt and claims. Use $749M face value. Roughly 65.3M common plus 1.2M estimated awards. Test conversion of the $59M and $690M tranches separately at $31.74 and $138.94. No capped-call benefit. I assume $37M of cash use through year-end 2026. 66.5M shares before modeled financing.",
+  "evidence": "Q3 net product sales were $185.7M. The nine-month acquisition charge distorts headline losses. Even excluding it, research and commercial costs remain substantial.",
+  "thesis": "Existing products support the company while investors wait for new cholestatic indications. Sustained value requires material growth beyond the current rare disease franchise.",
+  "watch": "Separate the VANTAGE PBC readout from a potential PSC filing. Check the growth of the existing portfolio and whether underlying expenses fall as a share of sales.",
+  "economics": "Begin with four times Q3 product sales. The base peak combines $1.2B of existing franchise growth and $450M of risk-adjusted expansion revenue. The high case needs broader approval. I exclude acquisition accounting charges from fixed expense.",
+  "method": "I model 6 years to peak, with 23% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $635M in 2027 toward $550M at peak. The erosion dates stress competition and exclusivity. No takeover premium.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1759425/000175942526000062/mirm-20260930.htm"
+    ],
+    [
+      "Company update · ir.mirumpharma.com",
+      "https://ir.mirumpharma.com/news/news-details/2026/Mirum-Pharmaceuticals-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Update/"
+    ],
+    [
+      "StockAnalysis MIRM statistics",
+      "https://stockanalysis.com/stocks/mirm/statistics/"
+    ],
+    [
+      "Mirum Q3 2026 results (Finviz)",
+      "https://finviz.com/news/414670/mirum-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    ]
+  ]
+}

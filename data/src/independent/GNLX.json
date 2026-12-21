@@ -1,0 +1,77 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Genelux Corporation",
+  "drug": "Olvi-Vec in resistant ovarian cancer",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 9.445,
+  "debt": 0,
+  "adjustment": -0.9,
+  "shares": 51.96,
+  "current": 0,
+  "launch": 2029,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    80,
+    400,
+    880
+  ],
+  "margin": [
+    42,
+    55,
+    64
+  ],
+  "spend": 31,
+  "fixed": 62,
+  "erosion": [
+    2039,
+    2041,
+    2043
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    10,
+    31,
+    55
+  ],
+  "fallback": 22,
+  "unit": 80000,
+  "basis": "Ovarian cancer courses",
+  "bridge": "Starting liquidity $9.445M (2026-09), less $0M in debt and claims. Include $5.1M from post-quarter sales with the additional shares already counted. I assume $6M of cash use through year-end 2026. 51.96M shares on the tracker’s share basis.",
+  "evidence": "VIRO-15 reported a 54% response rate in a 27-patient series that included subsequent chemotherapy. The single-arm design cannot isolate the contribution of Olvi-Vec.",
+  "thesis": "Very short funding runway gives negotiating leverage to the next investor. Trial success alone may leave substantial dilution ahead of a launch.",
+  "watch": "Check the OnPrime randomized progression-free survival result, then the actual terms and date of the next financing.",
+  "economics": "The $400M base peak represents about 5,000 annual units at an assumed $80,000 net each. The base case assumes 100 specialist centers delivering 50 courses per year. Administration complexity limits uptake in the downside. No lung cancer option credit.",
+  "method": "I use 31% odds of a commercial launch. Failure consumes $22M in present value, including work through a decision and wind-down. I model 5 years to peak, with 45% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $31M in 2027 toward $62M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Genelux Corporation",
+      "https://genelux.gcs-web.com/news-releases/news-release-details/genelux-corporation-reports-third-quarter-financial-results-and"
+    ],
+    [
+      "September balance sheet",
+      "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/0001493152-26-052359-index.htm"
+    ],
+    [
+      "Genelux 10-Q for the quarter ended 30 Sep 2026 (filed 16 Nov 2026)",
+      "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+    ],
+    [
+      "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076)",
+      "https://clinicaltrials.gov/study/NCT05281471"
+    ],
+    [
+      "Genelux 10-K for 2025 (filed 19 Mar 2026)",
+      "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
+    ],
+    [
+      "VIRO-15 Phase 2, JAMA Oncology 2023",
+      "https://doi.org/10.1001/jamaoncol.2023.1007"
+    ]
+  ]
+}

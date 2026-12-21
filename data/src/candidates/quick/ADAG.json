@@ -1,0 +1,71 @@
+{
+ "ticker": "ADAG",
+ "name": "Adagene Inc.",
+ "exclude": false,
+ "businessType": "clinical-stage developer",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-06-30",
+ "cashUSDm": 127.9,
+ "debtUSDm": 5.7,
+ "sharesBasicM": 67.14,
+ "sharesDilutedM": 75.64,
+ "quarterlyBurnUSDm": 7.4,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": 9.91,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "Muzastotug (ADG126, masked anti-CTLA-4) with pembrolizumab",
+   "indication": "Late-line microsatellite-stable metastatic colorectal cancer without liver metastases",
+   "stage": "Phase 2",
+   "modality": "biologic",
+   "economics": "Wholly owned worldwide (Merck supplies pembrolizumab only); a small company likely to partner before a Phase 3 with an overall-survival endpoint, so profit-share level margin",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate, matched to the tracker's Agenus third-line line ($350M): about 14,000 US third-line patients without active liver metastases x 25% share x $110,000 = $385M, less a haircut for a crowded CTLA-4 field, plus about $50M ex-US (Europe, China, Korea) = about $400M",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "posApprovalPct": 15,
+   "posReason": "Oncology Phase 2 base 15; +5 for FDA-agreed Phase 3 elements (population, standard-of-care control, overall-survival endpoint) and Fast Track; -5 for single-arm data in 26 patients at the higher dose and the history of CTLA-4 plus PD-1 failures in microsatellite-stable colorectal cancer (FDA declined Agenus's single-arm package)",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0
+  }
+ ],
+ "otherValueUSDm": 2.0,
+ "otherValueNote": "Cash in after 30 Jun 2026: the $2.0M Exelixis milestone (9 Sep 2026). Not counted: a second closing with Sanofi ($8.0M for 378,788 Series A Preferred, about 3.03M ADS-equivalents) that was expected on or around 20 Nov 2026; no later filing or release says it closed, so neither the cash nor the shares are in the record. Burn since June is not deducted. Platform deals (Sanofi, Exelixis, Third Arc up to $840M milestones, ConjugateBio), ADG138 and other muzastotug combinations are not valued.",
+ "thesis": "A Suzhou and San Diego antibody company whose lead drug, muzastotug, is a masked CTLA-4 antibody given with pembrolizumab in late-line microsatellite-stable colorectal cancer; a 60-patient randomised dose trial reads out in the first half of 2027 and the FDA has agreed the main elements of a Phase 3 with an overall-survival endpoint.",
+ "whyCheap": "The ADS has fallen about 70% since 1 July with no single dated cause found; the evidence is still single-arm (31% confirmed response in 26 patients at 20 mg/kg), CTLA-4 combinations have a poor record in this cancer, and a Phase 3 will need a partner or more money.",
+ "keyRisk": "The randomised dose trial may not confirm the 20 mg/kg response rate, the higher dose carries more grade 3 side effects (38% against 15%), and a survival-based Phase 3 is long and costly.",
+ "nextCatalyst": "Initial results of the randomised Phase 2 dose-optimisation trial (NCT05405595), then a Phase 3 start in 2027",
+ "nextCatalystDate": "2027-06-30",
+ "unverified": "No balance sheet after 30 Jun 2026 (foreign issuer; half-year reporting). ATM sales after June not confirmed. The Sanofi second closing (expected 20 Nov 2026) is not confirmed by any filing and is left out. Going-concern: none found in the half-year notes; the 2025 annual report's liquidity section could not be read. Peak sales, cost and launch year are my estimates.",
+ "sources": [
+  {
+   "name": "Adagene 6-K, six months 2026 results and interim financial statements (12 Aug 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926094468/adag-20260812xex99d2.htm"
+  },
+  {
+   "name": "Adagene 6-K, updated Phase 1b/2 muzastotug data, data cut 24 Jan 2026 (2 Apr 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926038858/tm2610619d1_ex99-2.htm"
+  },
+  {
+   "name": "Adagene 6-K, Phase 2 enrolment complete and Sanofi second closing (9 Nov 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001818838/000110465926124143/tm2629316d1_6k.htm"
+  },
+  {
+   "name": "Nasdaq ADAG historical prices (close 14 Dec 2026)",
+   "url": "https://www.nasdaq.com/market-activity/stocks/adag/historical"
+  }
+ ],
+ "price": 1.3,
+ "priceDate": "2026-12-14",
+ "addedOn": "2026-12-15",
+ "marketCapUSDm": 98.3,
+ "country": "Cayman Islands (operations in China and the United States)",
+ "_notes": "All share counts per ADS (1 ADS = 1.25 ordinary shares; no reverse split found). Basic: 83,929,180 ordinary at 30 Jun 2026 / 1.25 = 67.14M ADS (price x basic = $87.3M). Diluted 75.64M ADS = 67.14 + Sanofi Series A Preferred as converted: 1,062,500 x 10 = 10,625,000 ordinary = 8.50M ADS (issued July 2025, converts at no further cost, treated like pre-funded warrants). The expected second closing (378,788 x 10 = 3,787,880 ordinary = 3.03M ADS for $8.0M) is left out, shares and cash alike, because no filing confirms it; the first pass had counted both (78.67M ADS, other value 10.0), and the second reader's check on 15 Dec 2026 took them out. Market cap = $1.30 x 75.64M = $98.3M. Not counted: options 15,120,754 ordinary (12.10M ADS) at a weighted $2.20 per ordinary ($2.75 per ADS), 2026 grants at $2.03-3.20 per ordinary, all above the price; warrants 1,000,000 ordinary (0.8M ADS) at $5.00 per ADS. Cash: cash and cash equivalents $127,909,840 at 30 Jun 2026, no short-term investments, all unrestricted. Debt: RMB bank loans $5,726,115 (China Zheshang Bank short-term $4.40M; Shanghai Pudong Development Bank $1.32M); leases excluded. Burn: H1 2026 net cash used in operating activities $14,719,786 / 2 = $7.4M a quarter. Runway guided into late 2028."
+}

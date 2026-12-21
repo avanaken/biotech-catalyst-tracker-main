@@ -1,0 +1,69 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Aktis Oncology, Inc.",
+  "drug": "AKY-1189 in Nectin-4 positive tumors",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 492.9,
+  "debt": 0,
+  "adjustment": -28,
+  "shares": 55.8,
+  "current": 0,
+  "launch": 2032,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    310,
+    1550,
+    3410
+  ],
+  "margin": [
+    43,
+    55,
+    65
+  ],
+  "spend": 122,
+  "fixed": 152,
+  "erosion": [
+    2042,
+    2044,
+    2046
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    4,
+    16,
+    36
+  ],
+  "fallback": 330,
+  "unit": 155000,
+  "basis": "Radioligand courses",
+  "bridge": "Starting liquidity $492.9M (2026-09), less $0M in debt and claims. I assume $28M of cash use through year-end 2026. 55.8M shares on the tracker’s share basis.",
+  "evidence": "NECTINIUM-2 is an early clinical test. Imaging and dosimetry for the separate B7-H3 candidate cannot establish tumor responses for AKY-1189.",
+  "thesis": "The commercial question is whether a radioligand can still work after prior Nectin-4 therapy at a scale clinics can deliver.",
+  "watch": "Check confirmed responses after enfortumab, duration, marrow and kidney events, and isotope supply in the next update.",
+  "economics": "The $1,550M base peak represents about 10,000 annual units at an assumed $155,000 net each. The base case needs 200 capable centers averaging 50 courses a year. I reserve more for isotope production and distribution than for a standard antibody. No separate Lilly milestone or B7-H3 value.",
+  "method": "I use 16% odds of a commercial launch. Failure consumes $330M in present value, including work through a decision and wind-down. I model 5 years to peak, with 45% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $122M in 2027 toward $152M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "Aktis Oncology Reports Third-Quarter Financial Results and Highlights Clinical Trial Progres",
+      "https://investors.aktisoncology.com/news-releases/news-release-details/aktis-oncology-reports-third-quarter-financial-results-and"
+    ],
+    [
+      "Aktis Q3 2026 results release (12 Nov 2026)",
+      "https://finviz.com/news/421632/aktis-oncology-reports-third-quarter-financial-results-and-highlights-clinical-trial-progress"
+    ],
+    [
+      "stockanalysis.com AKTS price history (close 10 Dec 2026)",
+      "https://stockanalysis.com/stocks/akts/history/"
+    ],
+    [
+      "stockanalysis.com AKTS statistics (shares, target)",
+      "https://stockanalysis.com/stocks/akts/statistics/"
+    ]
+  ]
+}

@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "kind": "event",
+    "key": "PRAX/relutrigine-scn2a-scn8a-dee/FDA decision/2026-12-27",
+    "date": "2026-12-15",
+    "outcome": "no",
+    "source": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-regulatory-and-clinical-gp8acjm5rl1p.html",
+    "note": "Praxis announced on 15 Dec 2026 that the FDA issued a complete response letter for the relutrigine NDA in SCN2A and SCN8A DEEs, so the approval criterion was not met at this decision."
+  }
+]

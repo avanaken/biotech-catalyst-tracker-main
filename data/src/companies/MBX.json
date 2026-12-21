@@ -1,0 +1,263 @@
+{
+ "ticker": "MBX",
+ "name": "MBX Biosciences Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "December 9 Phase 1 readout showed up to 10.6% mean weight loss at 12 weeks, versus 0.3% with pooled placebo. This does not establish a long-term advantage.",
+ "whyOnList": "Compare sustained weight loss, gastrointestinal tolerability and adherence against weekly incretins over longer follow-up.",
+ "therapeuticAreas": [
+  "Obesity (monthly GLP-1/GIP prodrug)"
+ ],
+ "market": {
+  "price": 80.33,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 4407.31,
+  "sharesBasicM": 54.87,
+  "sharesDilutedM": 54.87,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. Assume base December offering closes at the announced terms, with $375.6M net proceeds and 5.265M shares. No overallotment.",
+  "cashUSDm": 482,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "Assume base December offering closes at the announced terms, with $375.6M net proceeds and 5.265M shares. No overallotment.",
+  "ltmRevenueUSDm": 0,
+  "runwayGuidance": "Estimated net use of $40M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 375.6,
+ "otherAssetsNote": "Assume base December offering closes at the announced terms, with $375.6M net proceeds and 5.265M shares. No overallotment.",
+ "thesis": {
+  "bull": [
+   "Share of obesity market; analog incretin franchises, heavily haircut"
+  ],
+  "bear": [
+   "Compare sustained weight loss, gastrointestinal tolerability and adherence against weekly incretins over longer follow-up."
+  ],
+  "keyDebate": "Compare sustained weight loss, gastrointestinal tolerability and adherence against weekly incretins over longer follow-up."
+ },
+ "assets": [
+  {
+   "id": "canvuparatide-hypoparathyroidism-1",
+   "drug": "Canvuparatide (MBX 2109)",
+   "indication": "Hypoparathyroidism",
+   "modality": "biologic",
+   "target": "PTH replacement",
+   "mechanism": "PTH replacement",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned PTH prodrug, once-weekly; company sells",
+   "econType": "owned",
+   "econNote": "Wholly owned PTH prodrug, once-weekly; company sells",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Analog Yorvipath (PTH replacement) and consensus 2032 revenue $1.15B still ramping; conservative vs patients x price",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 65,
+   "posRationale": "Phase 3 oPTimize (about 160 patients) started; PTH replacement validated by approved Yorvipath No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 3 oPTimize (about 160 patients) started; PTH replacement validated by approved Yorvipath",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 3 oPTimize (about 160 patients) started; PTH replacement validated by approved Yorvipath"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · rss.globenewswire.com",
+     "url": "https://rss.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html"
+    },
+    {
+     "name": "2026 product or financial update · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526494446/mbx-20261210.htm"
+    },
+    {
+     "name": "Q3 2026 results · mbxbio.gcs-web.com",
+     "url": "https://mbxbio.gcs-web.com/news-releases/news-release-details/mbx-biosciences-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "StockAnalysis MBX",
+     "url": "https://stockanalysis.com/stocks/mbx/"
+    },
+    {
+     "name": "StockAnalysis MBX balance sheet",
+     "url": "https://stockanalysis.com/stocks/mbx/financials/balance-sheet/?p=quarterly"
+    }
+   ]
+  },
+  {
+   "id": "mbx-4291-obesity-monthly-glp-2",
+   "drug": "MBX 4291",
+   "indication": "Obesity (monthly GLP-1/GIP prodrug)",
+   "modality": "biologic",
+   "target": "GLP-1 and GIP",
+   "mechanism": "GLP-1 and GIP",
+   "stage": "Phase 1",
+   "stageDetail": "December 9 Phase 1 readout showed up to 10.6% mean weight loss at 12 weeks, versus 0.3% with pooled placebo. This does not establish a long-term advantage.",
+   "rights": "Wholly owned; likely to be partnered",
+   "econType": "owned",
+   "econNote": "Wholly owned; likely to be partnered",
+   "netMarginPct": 45,
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "Share of obesity market; analog incretin franchises, heavily haircut",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 7,
+   "loeYear": 2044,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 600,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 65,
+   "posRationale": "December 9 Phase 1 readout showed up to 10.6% mean weight loss at 12 weeks, versus 0.3% with pooled placebo. This does not establish a long-term advantage.",
+   "keyTrial": "MBX 4291 Phase 2b initiation",
+   "efficacy": "December 9 Phase 1 readout showed up to 10.6% mean weight loss at 12 weeks, versus 0.3% with pooled placebo. This does not establish a long-term advantage.",
+   "safety": "",
+   "evidenceGaps": "Compare sustained weight loss, gastrointestinal tolerability and adherence against weekly incretins over longer follow-up.",
+   "nextCatalyst": "MBX 4291 Phase 2b initiation",
+   "competition": "Compare sustained weight loss, gastrointestinal tolerability and adherence against weekly incretins over longer follow-up.",
+   "risks": [
+    "Compare sustained weight loss, gastrointestinal tolerability and adherence against weekly incretins over longer follow-up."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · rss.globenewswire.com",
+     "url": "https://rss.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html"
+    },
+    {
+     "name": "2026 product or financial update · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526494446/mbx-20261210.htm"
+    },
+    {
+     "name": "Q3 2026 results · mbxbio.gcs-web.com",
+     "url": "https://mbxbio.gcs-web.com/news-releases/news-release-details/mbx-biosciences-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "StockAnalysis MBX",
+     "url": "https://stockanalysis.com/stocks/mbx/"
+    },
+    {
+     "name": "StockAnalysis MBX balance sheet",
+     "url": "https://stockanalysis.com/stocks/mbx/financials/balance-sheet/?p=quarterly"
+    }
+   ]
+  },
+  {
+   "id": "mbx-1416-post-bariatric-hypog-3",
+   "drug": "MBX 1416",
+   "indication": "Post-bariatric hypoglycemia",
+   "modality": "biologic",
+   "target": "GLP-1 antagonism",
+   "mechanism": "GLP-1 antagonism",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Rare/specialty niche, patients x price estimate from memory",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 100,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 20,
+   "posRationale": "Phase 2 base rate No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Phase 2 base rate",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Phase 2 base rate"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · rss.globenewswire.com",
+     "url": "https://rss.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html"
+    },
+    {
+     "name": "2026 product or financial update · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526494446/mbx-20261210.htm"
+    },
+    {
+     "name": "Q3 2026 results · mbxbio.gcs-web.com",
+     "url": "https://mbxbio.gcs-web.com/news-releases/news-release-details/mbx-biosciences-reports-third-quarter-2026-financial-results-and"
+    },
+    {
+     "name": "StockAnalysis MBX",
+     "url": "https://stockanalysis.com/stocks/mbx/"
+    },
+    {
+     "name": "StockAnalysis MBX balance sheet",
+     "url": "https://stockanalysis.com/stocks/mbx/financials/balance-sheet/?p=quarterly"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "H2 2027",
+   "certainty": "guided",
+   "event": "MBX 4291 Phase 2b initiation",
+   "assetId": "mbx-4291-obesity-monthly-glp-2",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 65,
+   "winLooksLike": "Compare sustained weight loss, gastrointestinal tolerability and adherence against weekly incretins over longer follow-up.",
+   "sourceUrl": "https://rss.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 36,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $40M per quarter.",
+  "untilYear": 2031,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · rss.globenewswire.com",
+   "url": "https://rss.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html"
+  },
+  {
+   "name": "2026 product or financial update · www.sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526494446/mbx-20261210.htm"
+  },
+  {
+   "name": "Q3 2026 results · mbxbio.gcs-web.com",
+   "url": "https://mbxbio.gcs-web.com/news-releases/news-release-details/mbx-biosciences-reports-third-quarter-2026-financial-results-and"
+  },
+  {
+   "name": "StockAnalysis MBX",
+   "url": "https://stockanalysis.com/stocks/mbx/"
+  },
+  {
+   "name": "StockAnalysis MBX balance sheet",
+   "url": "https://stockanalysis.com/stocks/mbx/financials/balance-sheet/?p=quarterly"
+  }
+ ],
+ "_verified": false
+}

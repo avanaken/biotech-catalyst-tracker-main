@@ -1,0 +1,78 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Arbutus Biopharma Corporation",
+  "drug": "Imdusiran and hepatitis B combinations",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 337.5,
+  "debt": 0,
+  "adjustment": -248,
+  "shares": 153.3,
+  "current": 0,
+  "launch": 2032,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    145,
+    870,
+    2320
+  ],
+  "margin": [
+    44,
+    58,
+    69
+  ],
+  "spend": 79,
+  "fixed": 117,
+  "erosion": [
+    2042,
+    2044,
+    2046
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    5,
+    18,
+    40
+  ],
+  "fallback": 99,
+  "other": [
+    0,
+    0,
+    400
+  ],
+  "unit": 29000,
+  "basis": "Annual imdusiran courses",
+  "bridge": "Starting liquidity $337.5M (2026-09), less $0M in debt and claims. Deduct the $230M tender payment against the reduced share count. The September balance already reflects distributions received from Genevant. I assume $18M of cash use through year-end 2026. 153.3M shares on the tracker’s share basis.",
+  "evidence": "Phase 2a combination studies reported eight functional cures across regimens. Remaining off background therapy is a separate outcome. The $230M tender completed after quarter-end.",
+  "thesis": "A cash return reduced the balance available for hepatitis B development. The separate patent litigation could dominate the equity outcome and is difficult to price.",
+  "watch": "Look for controlled functional cure rates with sustained follow-up and a tolerable regimen. For legal proceeds, check net amounts attributable to Arbutus after all sharing arrangements.",
+  "economics": "The $870M base peak represents about 30,000 annual units at an assumed $29,000 net each. I assume 30,000 courses at peak, with the net price limited to the Arbutus component. Future patent receipts are zero in bear and base. Bull includes an illustrative $400M net legal recovery in present value. The prior settlement is already in starting cash.",
+  "method": "I use 18% odds of a commercial launch. Failure consumes $99M in present value, including work through a decision and wind-down. I model 5 years to peak, with 42% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $79M in 2027 toward $117M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1447028/000144702826000064/abus-20260930.htm"
+    ],
+    [
+      "Company update · investor.arbutusbio.com",
+      "https://investor.arbutusbio.com/news-releases/news-release-details/arbutus-reports-third-quarter-2026-financial-results-and"
+    ],
+    [
+      "StockTitan ABUS news",
+      "https://www.stocktitan.net/news/ABUS/"
+    ],
+    [
+      "StockAnalysis ABUS statistics",
+      "https://stockanalysis.com/stocks/abus/statistics/"
+    ],
+    [
+      "StockAnalysis ABUS news",
+      "https://stockanalysis.com/stocks/abus/"
+    ]
+  ]
+}

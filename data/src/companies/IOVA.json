@@ -1,0 +1,247 @@
+{
+ "ticker": "IOVA",
+ "name": "Iovance Biotherapeutics Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "commercial_stage",
+ "oneLiner": "Combined Q3 Amtagvi and Proleukin revenue reached $121.47M. The business still requires substantial operating funding.",
+ "whyOnList": "Check treated patients, manufacturing turnaround and cancellations. Reconcile product shipments with completed infusions and checkpoint use.",
+ "therapeuticAreas": [
+  "Advanced melanoma after PD-1"
+ ],
+ "market": {
+  "price": 6.3,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 2915.01,
+  "sharesBasicM": 462.7,
+  "sharesDilutedM": 462.7,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 376.3,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": 379,
+  "runwayGuidance": "Estimated net use of $48M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Sarcoma and other TIL programmes not valued.",
+ "thesis": {
+  "bull": [
+   "Q3 2026 combined revenue about 122m (annualised about 490m); FY2026 guide 410-420m; peak assumes the second-line US/EU market only"
+  ],
+  "bear": [
+   "Check treated patients, manufacturing turnaround and cancellations. Reconcile product shipments with completed infusions and checkpoint use."
+  ],
+  "keyDebate": "Check treated patients, manufacturing turnaround and cancellations. Reconcile product shipments with completed infusions and checkpoint use."
+ },
+ "assets": [
+  {
+   "id": "amtagvi-proleukin-advanced-melanoma-af-1",
+   "drug": "Amtagvi + Proleukin (melanoma, 2L)",
+   "indication": "Advanced melanoma after PD-1",
+   "modality": "cell or gene therapy",
+   "target": "Tumor-infiltrating lymphocytes",
+   "mechanism": "Tumor-infiltrating lymphocytes",
+   "stage": "Approved",
+   "stageDetail": "Combined Q3 Amtagvi and Proleukin revenue reached $121.47M. The business still requires substantial operating funding.",
+   "rights": "Wholly owned, Iovance sells via authorised treatment centres; gross margin about 60% so lower net margin than a small molecule",
+   "econType": "owned",
+   "econNote": "Wholly owned, Iovance sells via authorised treatment centres; gross margin about 60% so lower net margin than a small molecule",
+   "netMarginPct": 40,
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "Q3 2026 combined revenue about 122m (annualised about 490m); FY2026 guide 410-420m; peak assumes the second-line US/EU market only",
+   "currentAnnualSalesUSDm": 480,
+   "launchYear": 2024,
+   "yearsToPeak": 4,
+   "loeYear": 2036,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Marketed",
+   "keyTrial": "",
+   "efficacy": "Combined Q3 Amtagvi and Proleukin revenue reached $121.47M. The business still requires substantial operating funding.",
+   "safety": "",
+   "evidenceGaps": "Check treated patients, manufacturing turnaround and cancellations. Reconcile product shipments with completed infusions and checkpoint use.",
+   "nextCatalyst": "Q4/FY2026 results and 2027 lung sBLA timing update",
+   "competition": "Check treated patients, manufacturing turnaround and cancellations. Reconcile product shipments with completed infusions and checkpoint use.",
+   "risks": [
+    "Check treated patients, manufacturing turnaround and cancellations. Reconcile product shipments with completed infusions and checkpoint use."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.iovance.com",
+     "url": "https://ir.iovance.com/static-files/20eb789d-73c2-4406-aa44-f511f6c36926#page=41"
+    },
+    {
+     "name": "StockAnalysis IOVA statistics",
+     "url": "https://stockanalysis.com/stocks/iova/statistics/"
+    },
+    {
+     "name": "StockAnalysis IOVA balance sheet (quarterly)",
+     "url": "https://stockanalysis.com/stocks/iova/financials/balance-sheet/?p=quarterly"
+    },
+    {
+     "name": "StockAnalysis IOVA news page",
+     "url": "https://stockanalysis.com/stocks/iova/"
+    }
+   ]
+  },
+  {
+   "id": "amtagvi-frontline-melanoma-untreated-advanced-m-2",
+   "drug": "Amtagvi frontline melanoma (TILVANCE-301)",
+   "indication": "Untreated advanced melanoma with pembrolizumab",
+   "modality": "cell or gene therapy",
+   "target": "Tumor-infiltrating lymphocytes",
+   "mechanism": "Tumor-infiltrating lymphocytes",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 40,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "Incremental to second-line; my estimate",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 5,
+   "loeYear": 2038,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 45,
+   "posRationale": "Oncology Phase 3 base rate No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Oncology Phase 3 base rate",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Oncology Phase 3 base rate"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.iovance.com",
+     "url": "https://ir.iovance.com/static-files/20eb789d-73c2-4406-aa44-f511f6c36926#page=41"
+    },
+    {
+     "name": "StockAnalysis IOVA statistics",
+     "url": "https://stockanalysis.com/stocks/iova/statistics/"
+    },
+    {
+     "name": "StockAnalysis IOVA balance sheet (quarterly)",
+     "url": "https://stockanalysis.com/stocks/iova/financials/balance-sheet/?p=quarterly"
+    },
+    {
+     "name": "StockAnalysis IOVA news page",
+     "url": "https://stockanalysis.com/stocks/iova/"
+    }
+   ]
+  },
+  {
+   "id": "lifileucel-nsclc-previously-treated-n-3",
+   "drug": "Lifileucel NSCLC (IOV-LUN-202)",
+   "indication": "Previously treated non-small-cell lung cancer",
+   "modality": "cell or gene therapy",
+   "target": "Tumor-infiltrating lymphocytes",
+   "mechanism": "Tumor-infiltrating lymphocytes",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned; sBLA planned 2027",
+   "econType": "owned",
+   "econNote": "Wholly owned; sBLA planned 2027",
+   "netMarginPct": 40,
+   "peakSalesUSDm": 1200,
+   "peakSalesBasis": "Consensus 2032 revenue of 3.1bn implies a large lung contribution; I take less, and only the biomarker-enriched subset (ORR 59%) is credible vs 24.6% overall",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 25,
+   "posRationale": "Oncology Phase 2 base 15 plus 10 for registrational single-arm data aimed at an sBLA No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Oncology Phase 2 base 15 plus 10 for registrational single-arm data aimed at an sBLA",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Oncology Phase 2 base 15 plus 10 for registrational single-arm data aimed at an sBLA"
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · ir.iovance.com",
+     "url": "https://ir.iovance.com/static-files/20eb789d-73c2-4406-aa44-f511f6c36926#page=41"
+    },
+    {
+     "name": "StockAnalysis IOVA statistics",
+     "url": "https://stockanalysis.com/stocks/iova/statistics/"
+    },
+    {
+     "name": "StockAnalysis IOVA balance sheet (quarterly)",
+     "url": "https://stockanalysis.com/stocks/iova/financials/balance-sheet/?p=quarterly"
+    },
+    {
+     "name": "StockAnalysis IOVA news page",
+     "url": "https://stockanalysis.com/stocks/iova/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-02-26",
+   "windowEnd": "2027-02-26",
+   "dateLabel": "2027-02 estimate",
+   "certainty": "estimated",
+   "event": "Q4/FY2026 results and 2027 lung sBLA timing update",
+   "assetId": "amtagvi-proleukin-advanced-melanoma-af-1",
+   "importance": "medium",
+   "type": "Commercial update",
+   "posPct": 55,
+   "winLooksLike": "Check treated patients, manufacturing turnaround and cancellations. Reconcile product shipments with completed infusions and checkpoint use.",
+   "sourceUrl": "https://ir.iovance.com/static-files/20eb789d-73c2-4406-aa44-f511f6c36926#page=41"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 46,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $48M per quarter.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 200,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · ir.iovance.com",
+   "url": "https://ir.iovance.com/static-files/20eb789d-73c2-4406-aa44-f511f6c36926#page=41"
+  },
+  {
+   "name": "StockAnalysis IOVA statistics",
+   "url": "https://stockanalysis.com/stocks/iova/statistics/"
+  },
+  {
+   "name": "StockAnalysis IOVA balance sheet (quarterly)",
+   "url": "https://stockanalysis.com/stocks/iova/financials/balance-sheet/?p=quarterly"
+  },
+  {
+   "name": "StockAnalysis IOVA news page",
+   "url": "https://stockanalysis.com/stocks/iova/"
+  }
+ ],
+ "_verified": false
+}

@@ -1,0 +1,71 @@
+{
+  "asOf": "2026-12-15",
+  "name": "ADC Therapeutics SA",
+  "drug": "Zynlonta monotherapy and combination use",
+  "lane": "Commercial",
+  "path": "franchise",
+  "cash": 189.2,
+  "debt": 50,
+  "adjustment": -18.3,
+  "shares": 236.4,
+  "current": 84,
+  "launch": 2027,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    84,
+    262.5,
+    630
+  ],
+  "margin": [
+    45,
+    58,
+    68
+  ],
+  "spend": 136,
+  "fixed": 105,
+  "erosion": [
+    2037,
+    2039,
+    2041
+  ],
+  "rate": [
+    13,
+    11,
+    9
+  ],
+  "unit": 105000,
+  "basis": "Zynlonta full-course equivalents",
+  "bridge": "Starting liquidity $189.2M (2026-09), less $50M in debt and claims. The October placement and loan reduction add about $6.7M net. I use the remaining $50M loan and post-financing share estimate. I assume $25M of cash use through year-end 2026. 236.4M shares on the tracker’s share basis.",
+  "evidence": "Quarterly product sales were approximately $21M. LOTIS-7 reported 89% overall and 75% complete response in a single-arm cohort with glofitamab. An incremental benefit cannot be isolated.",
+  "thesis": "The combination needs to add durable benefit over an active partner. High response rates alone do not establish how much value belongs to Zynlonta.",
+  "watch": "Look for controlled development plans and durable remissions. Track actual royalty cash payments and whether standalone sales stabilize.",
+  "economics": "The $262.5M base peak represents about 2,500 annual units at an assumed $105,000 net each. I model 2,500 annual full-course equivalents in the base including 1,500 from a risk-adjusted combination opportunity. The blended contribution absorbs HCR royalties, direct costs and partner economics. I exclude the deferred royalty balance to avoid charging it twice.",
+  "method": "I model 5 years to peak, with 42% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $136M in 2027 toward $105M at peak. The erosion dates stress competition and exclusivity. No takeover premium.",
+  "sources": [
+    [
+      "ADC Therapeutics Reports Third Quarter 2026 Financial Results and Provides Operational Updat",
+      "https://ir.adctherapeutics.com/2026-11-09-ADC-Therapeutics-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Operational-Updates?asPDF=1#page=1"
+    ],
+    [
+      "Company update · ir.adctherapeutics.com",
+      "https://ir.adctherapeutics.com/2026-12-14-ADC-Therapeutics-Highlights-Updated-LOTIS-7-Results-in-Relapsed-or-Refractory-Large-B-Cell-Lymphoma-and-ZYNLONTA-R-Monotherapy-Data-in-Marginal-Zone-Lymphoma-at-ASH"
+    ],
+    [
+      "Q3 2026 results · www.sec.gov",
+      "https://www.sec.gov/Archives/edgar/data/1771910/000162828026071899/adct-20260930pressrelease.htm"
+    ],
+    [
+      "10-Q for the quarter ended 30 Sep 2026 (cover share count, balance sheet, pre-funded warrants, subsequent events)",
+      "https://www.sec.gov/Archives/edgar/data/1771910/000162828026072178/adc-20260930.htm"
+    ],
+    [
+      "Third quarter 2026 results press release, 9 Nov 2026",
+      "https://biospace.com/press-releases/adc-therapeutics-reports-third-quarter-2026-financial-results-and-provides-operational-updates"
+    ],
+    [
+      "10-Q for the quarter ended 30 Jun 2026 (LOTIS-5 results and FDA feedback)",
+      "https://www.sec.gov/Archives/edgar/data/0001771910/000162828026056711/adc-20260630.htm"
+    ]
+  ]
+}

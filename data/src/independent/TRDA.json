@@ -1,0 +1,73 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Entrada Therapeutics Inc.",
+  "drug": "ENTR-601 exon skipping in Duchenne",
+  "lane": "Clinical",
+  "path": "franchise",
+  "cash": 193,
+  "debt": 0,
+  "adjustment": -32,
+  "shares": 39.1,
+  "current": 0,
+  "launch": 2031,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    186,
+    930,
+    1953
+  ],
+  "margin": [
+    48,
+    61,
+    70
+  ],
+  "spend": 139,
+  "fixed": 126,
+  "erosion": [
+    2041,
+    2043,
+    2045
+  ],
+  "rate": [
+    16,
+    13,
+    11
+  ],
+  "odds": [
+    5,
+    20,
+    40
+  ],
+  "fallback": 186,
+  "unit": 310000,
+  "basis": "Annual treatment equivalents for eligible exons",
+  "bridge": "Starting liquidity $193M (2026-09), less $0M in debt and claims. I assume $32M of cash use through year-end 2026. 39.1M shares on the tracker’s share basis.",
+  "evidence": "The exon 44 and 45 programs are distinct cohorts with updates expected in early 2027. A biomarker response in one group cannot establish a functional benefit across exons.",
+  "thesis": "More efficient delivery could support fewer infusions. The product needs a durable muscle benefit at an exposure that can be maintained safely.",
+  "watch": "Compare dystrophin, safety and withdrawals in the next two cohorts. Treat any safety issue affecting the common delivery approach as a risk to both.",
+  "economics": "The $930M base peak represents about 3,000 annual units at an assumed $310,000 net each. I assume 3,000 annual patients across exon groups including a risk-adjusted contribution from the second program. The shared platform has one launch probability. No separate Vertex milestones.",
+  "method": "I use 20% odds of a commercial launch. Failure consumes $186M in present value, including work through a decision and wind-down. I model 5 years to peak, with 39% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $139M in 2027 toward $126M at peak. The erosion dates stress competition and exclusivity. Financing assumes equity on the successful path. A partner could reduce dilution in exchange for economics.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
+    ],
+    [
+      "Company update · ir.entradatx.com",
+      "https://ir.entradatx.com/news-releases/news-release-details/entrada-therapeutics-reports-third-quarter-2026-financial"
+    ],
+    [
+      "September SEC filing",
+      "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/0001689375-26-000064-index.htm"
+    ],
+    [
+      "StockAnalysis TRDA news",
+      "https://stockanalysis.com/stocks/trda/"
+    ],
+    [
+      "StockAnalysis TRDA statistics",
+      "https://stockanalysis.com/stocks/trda/statistics/"
+    ]
+  ]
+}

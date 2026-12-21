@@ -1,0 +1,74 @@
+{
+  "asOf": "2026-12-15",
+  "name": "ImmunityBio Inc.",
+  "drug": "Anktiva across bladder cancer settings",
+  "lane": "Commercial",
+  "path": "franchise",
+  "cash": 334.3,
+  "debt": 906.34,
+  "adjustment": -70,
+  "shares": 1064,
+  "current": 195.4,
+  "launch": 2027,
+  "years": 6,
+  "tail": "biologic",
+  "peak": [
+    330,
+    1080,
+    2520
+  ],
+  "margin": [
+    60,
+    72,
+    80
+  ],
+  "spend": 482,
+  "fixed": 422,
+  "erosion": [
+    2038,
+    2040,
+    2042
+  ],
+  "rate": [
+    13,
+    11,
+    9
+  ],
+  "unit": 120000,
+  "basis": "Full Anktiva treatment equivalents",
+  "converts": [
+    [
+      480,
+      88.44665
+    ]
+  ],
+  "liquidity": 264.3,
+  "bridge": "Starting liquidity $334.3M (2026-09), less $906.34M in debt and claims. Use $480M note principal with conversion at $5.427 and $426.34M for the revenue interest. I assume rollover if the 2027 note remains outstanding. Failure to refinance is an additional risk. I assume $70M of cash use through year-end 2026. 1064M shares on the tracker’s share basis.",
+  "evidence": "Q3 product revenue was about $49M against $71.5M in R&D alone. A new supplemental application for BCG-naive disease followed randomized data. Its eventual label remains uncertain.",
+  "thesis": "Expanding into earlier bladder cancer could change the number of eligible patients. Costs and senior claims leave little equity protection if use stays narrow.",
+  "watch": "Check filing acceptance, the allowed BCG regimen, persistence into maintenance, quarterly cash use and the terms of any related-party refinancing.",
+  "economics": "The $1,080M base peak represents about 9,000 annual units at an assumed $120,000 net each. The base is 9,000 full treatment equivalents, including 3,000 risk-adjusted earlier-line equivalents. The upside requires broad expansion. No lung cancer credit. I reserve for the Oberland claim in the balance sheet and keep it out of margin.",
+  "method": "I model 6 years to peak, with 28% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $482M in 2027 toward $422M at peak. The erosion dates stress competition and exclusivity. No takeover premium.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm"
+    ],
+    [
+      "Company update · ir.immunitybio.com",
+      "https://ir.immunitybio.com/news-releases/news-release-details/immunitybio-announces-submission-supplemental-bla-fda-anktiva"
+    ],
+    [
+      "September SEC filing",
+      "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/0001326110-26-000099-index.htm"
+    ],
+    [
+      "StockAnalysis IBRX statistics",
+      "https://stockanalysis.com/stocks/ibrx/statistics/"
+    ],
+    [
+      "StockAnalysis IBRX news summary",
+      "https://stockanalysis.com/stocks/ibrx/"
+    ]
+  ]
+}

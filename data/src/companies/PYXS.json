@@ -1,0 +1,131 @@
+{
+ "ticker": "PYXS",
+ "name": "Pyxis Oncology Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "December 15 interim data showed confirmed responses in 7 of 10 HPV-positive and 6 of 12 HPV-unrelated evaluable patients in selected combination cohorts. No randomized comparator.",
+ "whyOnList": "Compare response duration by HPV status, treatment discontinuations and incremental benefit over pembrolizumab alone.",
+ "therapeuticAreas": [
+  "Head and neck squamous cell carcinoma"
+ ],
+ "market": {
+  "price": 2.18,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 260.73,
+  "sharesBasicM": 119.6,
+  "sharesDilutedM": 119.6,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 57,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 17,
+  "debtNote": "",
+  "ltmRevenueUSDm": 11,
+  "runwayGuidance": "Estimated net use of $17M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 40,
+ "otherAssetsNote": "Royalty on retifanlimab (Zynyz) from Incyte; about 11M annual revenue capitalised at roughly 4x (estimate)",
+ "thesis": {
+  "bull": [
+   "Estimate: R/M HNSCC and sarcoma; consensus 2032 revenue 481M and rising"
+  ],
+  "bear": [
+   "Compare response duration by HPV status, treatment discontinuations and incremental benefit over pembrolizumab alone."
+  ],
+  "keyDebate": "Compare response duration by HPV status, treatment discontinuations and incremental benefit over pembrolizumab alone."
+ },
+ "assets": [
+  {
+   "id": "micvotabart-pelidotin-head-and-neck-squamo-1",
+   "drug": "Micvotabart pelidotin (PYX-201, EDB+FN ADC)",
+   "indication": "Head and neck squamous cell carcinoma",
+   "modality": "biologic",
+   "target": "EDB fibronectin ADC",
+   "mechanism": "EDB fibronectin ADC",
+   "stage": "Phase 1",
+   "stageDetail": "December 15 interim data showed confirmed responses in 7 of 10 HPV-positive and 6 of 12 HPV-unrelated evaluable patients in selected combination cohorts. No randomized comparator.",
+   "rights": "Wholly owned",
+   "econType": "owned",
+   "econNote": "Wholly owned",
+   "netMarginPct": 65,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "Estimate: R/M HNSCC and sarcoma; consensus 2032 revenue 481M and rising",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 300,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 12,
+   "posBaseRatePct": 10,
+   "posNextCatalystPct": 40,
+   "posRationale": "December 15 interim data showed confirmed responses in 7 of 10 HPV-positive and 6 of 12 HPV-unrelated evaluable patients in selected combination cohorts. No randomized comparator.",
+   "keyTrial": "MICVO expansion enrollment and response durability",
+   "efficacy": "December 15 interim data showed confirmed responses in 7 of 10 HPV-positive and 6 of 12 HPV-unrelated evaluable patients in selected combination cohorts. No randomized comparator.",
+   "safety": "",
+   "evidenceGaps": "Compare response duration by HPV status, treatment discontinuations and incremental benefit over pembrolizumab alone.",
+   "nextCatalyst": "MICVO expansion enrollment and response durability",
+   "competition": "Compare response duration by HPV status, treatment discontinuations and incremental benefit over pembrolizumab alone.",
+   "risks": [
+    "Compare response duration by HPV status, treatment discontinuations and incremental benefit over pembrolizumab alone."
+   ],
+   "sources": [
+    {
+     "name": "2026 product or financial update · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526496732/pyxs-20261215.htm"
+    },
+    {
+     "name": "Q3 2026 results · www.sec.gov",
+     "url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526448604/pyxs-ex99_1.htm"
+    },
+    {
+     "name": "StockAnalysis PYXS statistics",
+     "url": "https://stockanalysis.com/stocks/pyxs/statistics/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Mid-2027 review",
+   "certainty": "estimated",
+   "event": "MICVO expansion enrollment and response durability",
+   "assetId": "micvotabart-pelidotin-head-and-neck-squamo-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 40,
+   "winLooksLike": "Compare response duration by HPV status, treatment discontinuations and incremental benefit over pembrolizumab alone.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526496732/pyxs-20261215.htm"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 18,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $17M per quarter.",
+  "untilYear": 2031.9,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 243,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "2026 product or financial update · www.sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526496732/pyxs-20261215.htm"
+  },
+  {
+   "name": "Q3 2026 results · www.sec.gov",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526448604/pyxs-ex99_1.htm"
+  },
+  {
+   "name": "StockAnalysis PYXS statistics",
+   "url": "https://stockanalysis.com/stocks/pyxs/statistics/"
+  }
+ ],
+ "_verified": false
+}

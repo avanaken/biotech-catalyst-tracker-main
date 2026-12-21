@@ -1,0 +1,70 @@
+{
+  "asOf": "2026-12-15",
+  "name": "Ultragenyx Pharmaceutical Inc.",
+  "drug": "Crysvita, other products and two gene therapy launches",
+  "lane": "Commercial",
+  "path": "franchise",
+  "cash": 401,
+  "debt": 1202,
+  "adjustment": 300,
+  "shares": 102.1,
+  "current": 745,
+  "launch": 2027,
+  "years": 5,
+  "tail": "biologic",
+  "peak": [
+    950,
+    1650,
+    2600
+  ],
+  "margin": [
+    66,
+    74,
+    80
+  ],
+  "spend": 675,
+  "fixed": 585,
+  "erosion": [
+    2034,
+    2036,
+    2038
+  ],
+  "rate": [
+    13,
+    11,
+    9
+  ],
+  "liquidity": 701,
+  "bridge": "Starting liquidity $401M (2026-09), less $1,202M in debt and claims. Model $350M estimated net from the two voucher agreements, contingent on both settling. Deduct $1,202M carrying value of sold royalty obligations once against gross recognized revenue. This is a present value proxy, with no immediate cash repayment assumed. I assume $50M of cash use through year-end 2026. 102.1M shares on the tracker’s share basis.",
+  "evidence": "Q3 revenue was $173M, including $109M of Crysvita. Fayuvi and Genglycos add new markets. Management announced job cuts and the wind-down of GTX-102 following the Aspire failure.",
+  "thesis": "Two approved therapies put the focus on timely reimbursement and new treatment starts. The prior backlog cannot sustain peak revenue indefinitely.",
+  "watch": "Check the launch pace and reimbursement for each new therapy, confirm net voucher proceeds and test whether research expense falls as planned.",
+  "economics": "I start at the $745M guidance midpoint. Base peak includes $1.05B from established products and $600M from new gene therapies. I assume a shorter peak as the prevalent pool clears. No Aspire program or separate voucher revenue is modeled.",
+  "method": "I model 5 years to peak, with 26% of base revenue going to direct costs, partners and variable selling. Fixed expenses move from $675M in 2027 toward $585M at peak. The erosion dates stress competition and exclusivity. No takeover premium.",
+  "sources": [
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1515673/000119312526333233/rare-20260630.htm"
+    ],
+    [
+      "Ultragenyx Reports Third Quarter 2026 Financial Results, Announces Substantial Expense Reduc",
+      "https://ultragenyx.gcs-web.com/node/19336/pdf#page=1"
+    ],
+    [
+      "Company update · ir.ultragenyx.com",
+      "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
+    ],
+    [
+      "Company update · ir.ultragenyx.com",
+      "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-us-fda-approval-genglycostm-gene-therapy"
+    ],
+    [
+      "Company update · ir.ultragenyx.com",
+      "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-phase-3-aspire-results-angelman-syndrome"
+    ],
+    [
+      "Q3 2026 results · ir.ultragenyx.com",
+      "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-reports-third-quarter-2026-financial-results"
+    ]
+  ]
+}

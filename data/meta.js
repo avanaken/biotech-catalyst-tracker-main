@@ -2,19 +2,19 @@
 window.BT = window.BT || {};
 window.BT.meta = {
  "asOf": "2026-11-25",
- "priceDate": "2026-12-11",
+ "priceDate": "2026-12-18",
  "windowEnd": "2028-05-31",
- "builtAt": "2026-12-12T05:53:50.568Z",
+ "builtAt": "2026-12-21T00:37:14.925Z",
  "notes": [
   "Company research and its second check were run at full depth; the class comparisons were drafted and checked with a lighter model to fit usage limits, so treat competitor figures as a first read and follow the source links before relying on one.",
   "Web search was rationed during research; most facts come from pages read directly (company filings and releases, ClinicalTrials.gov, FDA labels, PubMed).",
-  "Every company record has had an independent second check.",
+  "Company records still single-pass (no second check yet): ABUS, ACET, ACRS, ADAG, ADCT, ADMA, AKTS, ARCT, ARVN, ATRA, CLRB, CMPX, CNTX, CTMX, DCTH, DTIL, EDIT, ENGN, ENTA, FATE, GNLX, HALO, IBRX, IOVA, KRRO, KRYS, LKFT, LYEL, MBX, MGTX, MGX, MIRM, MOLN, NKTX, OCGN, PRQR, PYXS, RARE, SANA, SCTX, SLDB, SRRK, TARA, TRDA, VCEL, XERS, XNCR.",
   "34 of 54 class comparisons have had a second check; the rest are single-pass and marked on their pages."
  ],
  "bench": [],
  "counts": {
-  "companies": 147,
-  "assets": 512,
+  "companies": 214,
+  "assets": 691,
   "categories": 54
  }
 };

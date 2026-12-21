@@ -55,7 +55,7 @@
     ]
   },
   {
-    "reviewed": "2026-12-11",
+    "reviewed": "2026-12-21",
     "id": "beam-302-aatd",
     "ticker": "BEAM",
     "drug": "BEAM-302",
@@ -75,8 +75,10 @@
     "dose": "The 29-person analysis excluded repeat treatment and expansion cohorts. One patient with underlying liver disease had a transient grade 3 liver enzyme elevation.",
     "ai": 0,
     "scores": {"human": 2, "advantage": 4, "novelty": 5, "market": 4, "runway": 5},
-    "funding": "Beam reported about $1B at September 2026 and expects funding into mid-2029.",
+    "funding": "Beam’s mid-2029 runway assumes $1.0B at September 2026 and two potential $100M draws tied to FDA filing acceptance and approval of risto-cel. On Dec 16 it elected to pay a $30M Editas license fee with 1,078,036 shares due by Dec 26, preserving cash but diluting shareholders.",
     "sources": [
+      {"label": "Beam · Editas share issuance · Dec 2026", "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/d109001d8k.htm"},
+      {"label": "BEAM-302 · NCT06389877 · Oct 5, 2026", "url": "https://clinicaltrials.gov/study/NCT06389877"},
       {"label": "Beam · Q3 2026 filing, pp. 23–24", "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm"},
       {"label": "Beam · Q3 2026 update", "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444454/beam-ex99_1.htm"}
     ]

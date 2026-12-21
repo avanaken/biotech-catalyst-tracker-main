@@ -1,0 +1,72 @@
+{
+  "asOf": "2026-12-15",
+  "lane": "Commercial",
+  "path": "franchise",
+  "debt": 0,
+  "adjustment": 0,
+  "launch": 2027,
+  "odds": [
+    100,
+    100,
+    100
+  ],
+  "tail": "biologic",
+  "noRaise": true,
+  "buffer": 0,
+  "name": "Krystal Biotech",
+  "drug": "VYJUVEK",
+  "cash": 1194.152,
+  "shares": 30.838,
+  "current": 509.2,
+  "years": 5,
+  "peak": [
+    700,
+    1125,
+    1800
+  ],
+  "margin": [
+    88,
+    92,
+    94
+  ],
+  "spend": [
+    230,
+    225,
+    230
+  ],
+  "fixed": [
+    245,
+    275,
+    335
+  ],
+  "erosion": [
+    2033,
+    2037,
+    2041
+  ],
+  "rate": [
+    12,
+    10,
+    8.5
+  ],
+  "bridge": "September cash and investments include $282.3M long term, bringing the total to $1.19B. I assume no funded debt and use the Q3 diluted average of 30.84M shares. Q4 earnings and future buybacks are excluded.",
+  "thesis": "How much of Krystal’s value can wound treatment alone support? Continued treatment and access outside the US matter more here than another point of gross margin. The biggest omission is the value of additional indications.",
+  "evidence": "Global VYJUVEK sales grew 30% to $127.3M in Q3 at a 94% gross margin. R&D and selling and administrative costs together were about $49M. HALITE-1 enrolled five patients, limiting what a positive signal could establish.",
+  "economics": "From $509M annualized, $1.125B in 2031 requires about 17% annual growth. A 92% contribution margin allows for a less lucrative geographic mix. At $275M mature overhead that leaves $760M before taxes and reinvestment.",
+  "method": "All scenarios assume ongoing sales of the approved product. I retain research spending but assign zero proceeds to KB803, KB111 and other development programs. That makes this a conservative test of the existing franchise. Erosion in 2037 is an economic assumption.",
+  "watch": "Track repeat treatment, international net revenue and whether cash generation grows with sales. Revalue the pipeline separately if the eye or skin programs establish durable benefit.",
+  "sources": [
+    [
+      "Q3 2026 results and financial statements",
+      "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-third-quarter-2026-financial-and"
+    ],
+    [
+      "FDA · Vyjuvek",
+      "https://www.fda.gov/vaccines-blood-biologics/vyjuvek"
+    ],
+    [
+      "September 2026 Form 10-Q",
+      "https://www.sec.gov/Archives/edgar/data/1711279/000171127926000071/krys-20260930.htm"
+    ]
+  ]
+}

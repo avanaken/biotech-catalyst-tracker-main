@@ -1101,13 +1101,14 @@ ai.otherDrugs = buildAIDrugs();
 // Listed companies working on newer types of medicine that a sweep of ClinicalTrials.gov found and that the tracker has no full research
 // record for. candidates.json holds the sweep and, per company, the research read (what is new, human data, dose, newness, going concern,
 // a second reader's check, cash raised since the balance sheet); quick/<TICKER>.json holds a quick record in the first-pass format, valued here by the same quickModel() as
-// the first pass. Three figures are added to each: a rough spending test (the engine's own spending mechanism, with the quarterly burn
+// the first pass. Companies put on the list later, on request and not by the sweep, sit under a group named in "added" (its key is their
+// area); the sweep's own counts and areas stay as the sweep left them. Three figures are added to each: a rough spending test (the engine's own spending mechanism, with the quarterly burn
 // charged for spendingTest.years and the shortfall raised in new shares), the price check (js/pricecheck.js on the same company object)
 // and a group. Nothing here reads today's date or the price snapshot, so two builds give the same file. Nothing here feeds a valuation.
 // No candidates folder gives an empty view.
 const CANDIDATE_GROUPS = ['holds', 'fails', 'above'];
 function buildCandidates() {
-  const empty = { asOf: '', priceDate: null, sweep: null, spendingTest: { years: 2 }, notes: [], companies: [], notScreened: [] };
+  const empty = { asOf: '', priceDate: null, sweep: null, added: [], spendingTest: { years: 2 }, notes: [], companies: [], notScreened: [] };
   const f = path.join(src, 'candidates', 'candidates.json');
   if (!fs.existsSync(f)) return empty;
   const rel = path.relative(root, f), raw = readJSON(f);
@@ -1116,9 +1117,18 @@ function buildCandidates() {
   const num = (x) => (isNum(x) ? x : null);
   const areas = [].concat(sw.areas || []).map((a) => ({ key: str(a && a.key), label: str(a && a.label), short: str(a && a.short), trials: num(a && a.trials), sponsors: num(a && a.sponsors) })).filter((a) => a.key);
   const areaLabel = new Map(areas.map((a) => [a.key, a.label || a.key])), areaShort = new Map(areas.map((a) => [a.key, a.short || a.label || a.key]));
+  // Groups added after the sweep, on request: { key, label, short, date, priceDate, note }. A company belongs to one by its area key.
+  const added = [];
+  for (const a of [].concat(raw.added || [])) {
+    const key = str(a && a.key);
+    if (!key) { warn(rel, 'an added group has no key; left out'); continue; }
+    if (areaLabel.has(key)) { warn(rel, `added group "${key}" has the key of a sweep area or of another added group; left out`); continue; }
+    const g = { key, label: str(a.label) || key, short: str(a.short) || str(a.label) || key, date: isISO(str(a.date)) ? str(a.date) : null, priceDate: isISO(str(a.priceDate)) ? str(a.priceDate) : null, note: str(a.note) };
+    added.push(g); areaLabel.set(key, g.label); areaShort.set(key, g.short);
+  }
   const areaOf = (key, where) => {
     const k = str(key);
-    if (!areaLabel.has(k)) warn(where, `area "${k}" is not one of the sweep's areas`);
+    if (!areaLabel.has(k)) warn(where, `area "${k}" is not one of the sweep's areas or an added group`);
     return { area: k, areaLabel: areaLabel.get(k) || k, areaShort: areaShort.get(k) || k };
   };
   const years = isNum(raw.spendingTest && raw.spendingTest.years) && raw.spendingTest.years > 0 ? raw.spendingTest.years : 2;
@@ -1220,6 +1230,7 @@ function buildCandidates() {
   return {
     asOf: isISO(raw.asOf) ? str(raw.asOf) : '', priceDate: isISO(raw.priceDate) ? str(raw.priceDate) : null,
     sweep: { source: str(sw.source), startedSince: isISO(str(sw.startedSince)) ? str(sw.startedSince) : null, trials: num(sw.trials), found: num(sw.found), screened: num(sw.screened), areas },
+    added: added.map((g) => ({ ...g, companies: list.filter((r) => r.area === g.key).map((r) => r.ticker).sort() })),
     spendingTest: { years }, notes: [].concat(raw.notes || []).map(str).filter(Boolean), companies: list,
     notScreened: [].concat(raw.notScreened || []).filter((x) => x && str(x.ticker)).map((x) => {
       const T = str(x.ticker).toUpperCase();
@@ -1251,6 +1262,8 @@ companies.forEach((c) => delete c._summary);
 
 console.table(summary);
 if (warnings.length) console.log(`\n${warnings.length} warning(s):\n  - ${warnings.join('\n  - ')}`);
+const coverage = { ...readJSON(path.join(src,'coverage.json')), launches:readJSON(path.join(src,'launches.json')), financials:readJSON(path.join(src,'financials.json')) };
+require('../js/coverage.js').validate(coverage,companies,opportunities.entries);
 if (errors.length) console.log(`\n${errors.length} ERROR(S):\n  - ${errors.join('\n  - ')}`);
 if (strict && errors.length) stop('errors found and --strict is set; data files were not written');
 
@@ -1291,6 +1304,7 @@ fs.writeFileSync(path.join(out, 'changes.js'), `${banner}window.BT = window.BT |
 fs.writeFileSync(path.join(out, 'mechanisms.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.mechanisms = ${JSON.stringify(mechanisms, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'events.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.events = ${JSON.stringify(events, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'ai.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.ai = ${JSON.stringify(ai, null, 1)};\n`);
+fs.writeFileSync(path.join(out,'coverage.js'), banner+'window.BT = window.BT || {};\nwindow.BT.coverage = '+JSON.stringify(coverage,null,1)+';\n');
 fs.writeFileSync(path.join(out, 'opportunities.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.opportunities = ${JSON.stringify(opportunities, null, 1)};\n`);
 fs.writeFileSync(path.join(out, 'candidates.js'), `${banner}window.BT = window.BT || {};\nwindow.BT.candidates = ${JSON.stringify(candidates, null, 1)};\n`);
 // one drug to a line, so a new scan changes only the lines of the drugs that changed

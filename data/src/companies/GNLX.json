@@ -1,0 +1,228 @@
+{
+ "ticker": "GNLX",
+ "name": "Genelux Corporation",
+ "exchange": "NasdaqCM",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "clinical_stage",
+ "oneLiner": "A Californian company whose oncolytic virus Olvi-Vec, given into the abdomen before platinum chemotherapy, is in a 186-patient randomised Phase 3 in heavily pretreated platinum-resistant ovarian cancer with topline progression-free survival guided for the second half of 2026.",
+ "whyOnList": "Aims to make tumours that no longer respond to platinum chemotherapy respond to it again, using a single two-day course of a cancer-killing virus before chemotherapy; no oncolytic virus is approved for ovarian cancer.",
+ "therapeuticAreas": [
+  "Platinum-resistant or platinum-refractory ovarian cancer after at least three prior lines"
+ ],
+ "market": {
+  "price": 1.99,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 95.64,
+  "sharesBasicM": 48.06,
+  "sharesDilutedM": 51.96,
+  "sharesNote": "Diluted estimate from the underlying research.  September cash and equivalents use the consolidated SEC amount.",
+  "cashUSDm": 9.445,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 0,
+  "debtNote": "",
+  "ltmRevenueUSDm": 0,
+  "runwayGuidance": "Estimated net use of $6.1M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 5.1,
+ "otherAssetsNote": "Net $5.1M from at-the-market share sales in Oct-Nov 2026 (after the balance-sheet date; the 2.55M shares are in the share count). Not valued: Newsoara China royalties (mid-single-digit to mid-teens %) and up to $160.5M of China milestones; unbooked VIRO-25 cost reimbursements from Newsoara.",
+ "thesis": {
+  "bull": [
+   "Aims to make tumours that no longer respond to platinum chemotherapy respond to it again, using a single two-day course of a cancer-killing virus before chemotherapy; no oncolytic virus is approved for ovarian cancer."
+  ],
+  "bear": [
+   "Everything rests on one Phase 3 readout backed by a 27-patient single-arm trial, and cash of $15.5M pro forma lasts only into the first quarter of 2027, with the company stating substantial doubt about continuing as a going concern.",
+   "A binary Phase 3 readout: if progression-free survival is not clearly better, or overall survival trends worse, there is little else to fund the company, and it must raise money either way."
+  ],
+  "keyDebate": "Look for randomized progression-free survival benefit versus chemotherapy. A single-arm response signal is inadequate."
+ },
+ "assets": [
+  {
+   "id": "olvi-vec-platinum-resistant-o-1",
+   "drug": "Olvi-Vec (ovarian cancer)",
+   "indication": "Platinum-resistant or platinum-refractory ovarian cancer after at least three prior lines",
+   "modality": "biologic",
+   "target": "Oncolytic vaccinia",
+   "mechanism": "Oncolytic vaccinia virus given into the abdomen to kill tumour cells and stimulate an immune response, followed by platinum chemotherapy and bevacizumab",
+   "stage": "Phase 3",
+   "stageDetail": "",
+   "rights": "Wholly owned outside Greater China (Newsoara holds China, Taiwan, Hong Kong and Macau and pays royalties); with $15.5M pro forma cash Genelux will likely need a partner or heavy financing to launch, so profit-share level margin",
+   "econType": "profit_share",
+   "econNote": "Wholly owned outside Greater China (Newsoara holds China, Taiwan, Hong Kong and Macau and pays royalties); with $15.5M pro forma cash Genelux will likely need a partner or heavy financing to launch, so profit-share level margin",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: about 16,000 US and EU patients a year with platinum-resistant ovarian cancer at third line or later x 25% share = 4,000 x $150,000 = $600M (below the tracker's $1,200M for Corcept's relacorilant, which has a broader label)",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.75,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 40,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 55,
+   "posNextCatalystPct": 45,
+   "posRationale": "Phase 3 base 45 (oncology); -10 for a single-arm 27-patient Phase 2 as the only efficacy evidence and an open-label trial; +5 for FDA's March 2025 statement that a meaningful PFS gain without an overall survival decrement could support traditional approval",
+   "keyTrial": "",
+   "efficacy": "In the single-arm Phase 2 VIRO-15 trial, 27 heavily pretreated patients with platinum-resistant (14) or platinum-refractory (13) ovarian cancer, a median of four prior lines, received Olvi-Vec then platinum chemotherapy with or without bevacizumab: the response rate was 54% (95% confidence interval 33-74%), median progression-free survival 11.0 months and median overall survival 15.7 months (data cut 31 Mar 2022). Treatment-related grade 3 side effects were fever in 3.7% and abdominal pain in 7.4%; there were no grade 4 events and no one stopped treatment because of side effects. There was no comparison group.",
+   "safety": "",
+   "evidenceGaps": "Look for randomized progression-free survival benefit versus chemotherapy. A single-arm response signal is inadequate.",
+   "nextCatalyst": "Topline results of the Phase 3 OnPrime/GOG-3076 trial (guided for the second half of 2026; not out as of 15 Dec 2026)",
+   "competition": "Look for randomized progression-free survival benefit versus chemotherapy. A single-arm response signal is inadequate.",
+   "risks": [
+    "Look for randomized progression-free survival benefit versus chemotherapy. A single-arm response signal is inadequate."
+   ],
+   "sources": [
+    {
+     "name": "Genelux 10-Q for the quarter ended 30 Sep 2026 (filed 16 Nov 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076)",
+     "url": "https://clinicaltrials.gov/study/NCT05281471"
+    },
+    {
+     "name": "Genelux 10-K for 2025 (filed 19 Mar 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
+    },
+    {
+     "name": "VIRO-15 Phase 2, JAMA Oncology 2023",
+     "url": "https://doi.org/10.1001/jamaoncol.2023.1007"
+    },
+    {
+     "name": "Genelux 8-K: interim lung cancer data",
+     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226000270/ex99-1.htm",
+     "date": "2026-01-05"
+    },
+    {
+     "name": "Genelux Q3 2026 results release (finviz copy)",
+     "url": "https://finviz.com/news/423535/genelux-corporation-reports-third-quarter-financial-results-and-provides-business-updates",
+     "date": "2026-11-16"
+    }
+   ]
+  },
+  {
+   "id": "olvi-vec-small-cell-and-non-s-2",
+   "drug": "Olvi-Vec (lung cancer, systemic)",
+   "indication": "Small cell and non-small cell lung cancer after platinum",
+   "modality": "biologic",
+   "target": "Oncolytic vaccinia",
+   "mechanism": "Oncolytic vaccinia",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned outside Greater China; Newsoara runs the small cell trial in China and pays for VIRO-25; would need a partner, so profit-share level margin",
+   "econType": "profit_share",
+   "econNote": "Wholly owned outside Greater China; Newsoara runs the small cell trial in China and pays for VIRO-25; would need a partner, so profit-share level margin",
+   "netMarginPct": 30,
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate: about 10,000 US and EU platinum-relapsed small cell lung cancer patients x 25% share = 2,500 x $150,000 = $375M, plus a small non-small cell share = $500M",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 10,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 10,
+   "posRationale": "Oncology Phase 2 base 15; -5 for 9 and 5 evaluable patients only, dose not yet set and no adverse-event figures published No separate interim event is priced. The next modeled decision is approval.",
+   "keyTrial": "",
+   "efficacy": "Oncology Phase 2 base 15; -5 for 9 and 5 evaluable patients only, dose not yet set and no adverse-event figures published",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Oncology Phase 2 base 15; -5 for 9 and 5 evaluable patients only, dose not yet set and no adverse-event figures published"
+   ],
+   "sources": [
+    {
+     "name": "Genelux 10-Q for the quarter ended 30 Sep 2026 (filed 16 Nov 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076)",
+     "url": "https://clinicaltrials.gov/study/NCT05281471"
+    },
+    {
+     "name": "Genelux 10-K for 2025 (filed 19 Mar 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
+    },
+    {
+     "name": "VIRO-15 Phase 2, JAMA Oncology 2023",
+     "url": "https://doi.org/10.1001/jamaoncol.2023.1007"
+    },
+    {
+     "name": "Genelux 8-K: interim lung cancer data",
+     "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226000270/ex99-1.htm",
+     "date": "2026-01-05"
+    },
+    {
+     "name": "Genelux Q3 2026 results release (finviz copy)",
+     "url": "https://finviz.com/news/423535/genelux-corporation-reports-third-quarter-financial-results-and-provides-business-updates",
+     "date": "2026-11-16"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year end 2026",
+   "certainty": "estimated",
+   "event": "Topline results of the Phase 3 OnPrime/GOG-3076 trial (guided for the second half of 2026; not out as of 15 Dec 2026)",
+   "assetId": "olvi-vec-platinum-resistant-o-1",
+   "importance": "high",
+   "type": "Clinical update",
+   "posPct": 45,
+   "winLooksLike": "Look for randomized progression-free survival benefit versus chemotherapy. A single-arm response signal is inadequate.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 7,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $6.1M per quarter.",
+  "untilYear": 2030.75,
+  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
+  "raiseUSDm": 79,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. No cause found for the 8 Dec 2026 fall. Phase 3 enrolment status and the 24 Nov 2026 presentation (images only) not read. Peak sales, margin, development cost and launch year are my estimates. Analyst target from a secondary site. Shares sold under the at-the-market agreement after 11 Nov 2026, if any, not found.",
+ "sources": [
+  {
+   "name": "September balance sheet",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/0001493152-26-052359-index.htm"
+  },
+  {
+   "name": "Genelux 10-Q for the quarter ended 30 Sep 2026 (filed 16 Nov 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05281471 (OnPrime/GOG-3076)",
+   "url": "https://clinicaltrials.gov/study/NCT05281471"
+  },
+  {
+   "name": "Genelux 10-K for 2025 (filed 19 Mar 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226011616/form10-k.htm"
+  },
+  {
+   "name": "VIRO-15 Phase 2, JAMA Oncology 2023",
+   "url": "https://doi.org/10.1001/jamaoncol.2023.1007"
+  },
+  {
+   "name": "Genelux 8-K: interim lung cancer data",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226000270/ex99-1.htm",
+   "date": "2026-01-05"
+  },
+  {
+   "name": "Genelux Q3 2026 results release (finviz copy)",
+   "url": "https://finviz.com/news/423535/genelux-corporation-reports-third-quarter-financial-results-and-provides-business-updates",
+   "date": "2026-11-16"
+  }
+ ],
+ "_verified": false
+}

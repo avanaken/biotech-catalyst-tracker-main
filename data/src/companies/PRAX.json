@@ -51,30 +51,17 @@
  },
  "catalysts": [
   {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "Q4 2026",
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
    "certainty": "guided",
-   "event": "EMERALD Phase 3 topline: relutrigine versus placebo in broad developmental and epileptic encephalopathies (about 200 patients, more than 50 etiologies). The registry lists primary completion in December 2026, so a slip into January 2027 is possible.",
+   "event": "EMERALD Phase 3 unblinding and topline: relutrigine versus placebo in broad developmental and epileptic encephalopathies (about 200 patients); moved from Q4 2026, and now also the evidence the FDA named for the SCN2A/SCN8A resubmission",
    "assetId": "relutrigine-broad-dee",
    "type": "Phase 3 readout",
    "importance": "high",
    "posPct": 52,
    "winLooksLike": "Statistically significant reduction in monthly motor seizure frequency over 16 weeks with a placebo-adjusted effect of 20% or more, consistent across etiologies, and no new safety signal; supports a supplemental filing in 2027.",
-   "sourceUrl": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-corporate-update-and-reports-3ii9bw6am0kw.html"
-  },
-  {
-   "date": "2026-12-27",
-   "windowEnd": "2026-12-27",
-   "dateLabel": "27 Dec 2026",
-   "certainty": "fixed",
-   "event": "FDA decision (target action date) on relutrigine for SCN2A and SCN8A developmental and epileptic encephalopathies; priority review, extended from 27 Sep 2026. The date is a Sunday and 25 Dec is a federal holiday, so action may come by Thursday 24 Dec.",
-   "assetId": "relutrigine-scn2a-scn8a-dee",
-   "type": "FDA decision",
-   "importance": "high",
-   "posPct": 88,
-   "winLooksLike": "Approval covering both SCN2A and SCN8A patients without a boxed warning or restrictive age limits, plus grant of a rare pediatric disease priority review voucher.",
-   "sourceUrl": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-corporate-update-and-reports-3ii9bw6am0kw.html"
+   "sourceUrl": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-regulatory-and-clinical-gp8acjm5rl1p.html"
   },
   {
    "date": "2027-01-29",
@@ -88,19 +75,6 @@
    "posPct": 82,
    "winLooksLike": "First-cycle approval for adults with essential tremor with no boxed warning, no controlled-substance scheduling surprise and no requirement in the label to fail propranolol first.",
    "sourceUrl": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-corporate-update-and-reports-3ii9bw6am0kw.html"
-  },
-  {
-   "date": "2027-02-15",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027 (estimated)",
-   "certainty": "estimated",
-   "event": "US launch of relutrigine and price disclosure, if approved in December 2026 (commercial team fully hired; no launch date guided)",
-   "assetId": "relutrigine-scn2a-scn8a-dee",
-   "type": "Launch",
-   "importance": "medium",
-   "posPct": 85,
-   "winLooksLike": "Product available within weeks of approval at a list price inside the $400K to $600K corridor shown at the Investor Day, with first patient starts reported from the top 200 accounts.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/praxis_investorxdayx2026.htm"
   },
   {
    "date": "2027-02-18",
@@ -390,7 +364,7 @@
    "target": "Voltage-gated sodium channels (persistent sodium current)",
    "mechanism": "Oral sodium channel blocker that preferentially inhibits the persistent sodium current that is overactive in gain-of-function SCN2A and SCN8A epilepsies.",
    "stage": "Filed",
-   "stageDetail": "New drug application accepted with priority review on 30 Mar 2026; on 29 Jun 2026 the FDA treated added sensitivity analyses as a major amendment and moved the target date from 27 Sep to 27 Dec 2026 (a Sunday). The mid-cycle meeting raised no major issues, no advisory committee is planned and the site inspection closed with no Form 483. No label on DailyMed as of 26 Nov 2026.",
+   "stageDetail": "The FDA issued a complete response letter on the relutrigine NDA for SCN2A and SCN8A DEEs (announced 15 Dec 2026): it found EMBOLD could not serve as an adequate and well-controlled study, particularly in its design and analysis, and said EMERALD might serve as that evidence on resubmission. No safety or CMC issues were identified. Praxis disputes the findings and will engage with the FDA; no resubmission date was given.",
    "designations": "Breakthrough Therapy, Orphan Drug and Rare Pediatric Disease designations (FDA); Orphan designation (EMA); eligible for a priority review voucher on approval",
    "rights": "Praxis owns worldwide rights; no licensor royalty disclosed.",
    "econType": "owned",
@@ -399,14 +373,14 @@
    "peakSalesUSDm": 650,
    "peakSalesBasis": "More than 10,000 prevalent and about 5,000 diagnosed US patients, of whom about 1,900 are visible in claims and genetic data (Investor Day); 1,500 on therapy at peak x $330K net (list corridor $400K-$600K, about 45% Medicaid) = $0.5B US, plus $0.15B ex-US. The company illustrates $1B from 2,500 patients, and its Bloomberg-derived consensus for relutrigine across all indications is $5.0B.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2027.2,
+   "launchYear": 2028.2,
    "yearsToPeak": 5,
    "loeYear": 2040.9,
    "loeBasis": "Composition-of-matter and method patents expire 2039 (10-K); patent term extension is capped at 14 years from a December 2026 approval, so about December 2040. Orphan exclusivity runs seven years to late 2033.",
    "remainingDevCostUSDm": 5,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 88,
-   "posApprovalPct": 88,
+   "posNextCatalystPct": 52,
+   "posApprovalPct": 25,
    "posBaseRatePct": 90,
    "posRationale": "Base rate about 90% for filed programs. The registrational cohort was stopped early for efficacy (53% placebo-adjusted reduction, p<0.0002), no therapy is approved, the drug has Breakthrough status and priority review, and the FDA cited no safety or manufacturing concerns when it extended the review. I shade slightly for a single small dataset (53 patients) stopped at an interim and for the three-month extension to review sensitivity analyses.",
    "keyTrial": "EMBOLD (NCT05818553), Phase 2/3, randomized double-blind placebo-controlled, 16 weeks, then open-label extension; registrational Cohort 2 had 28 patients on relutrigine 1 mg/kg/day and 25 on placebo (Cohort 1: 8 per arm at 0.5 mg/kg/day). The registry lists 77 enrolled overall.",
@@ -476,7 +450,7 @@
    "target": "Voltage-gated sodium channels (persistent sodium current)",
    "mechanism": "Oral sodium channel blocker that preferentially inhibits persistent sodium current, tested here across more than 50 genetic and structural causes of severe childhood-onset epilepsy.",
    "stage": "Phase 3",
-   "stageDetail": "EMERALD enrollment closed above target at about 200 patients (registry still lists 160); the Q3 2026 release (9 Nov 2026) calls the study in its final stages with topline in Q4 2026 and a supplemental application in 2027 if positive. The registry lists primary completion in December 2026. No result reported as of 25 Nov 2026.",
+   "stageDetail": "EMERALD enrollment closed above target at about 200 patients; unblinding moved to Q1 2027 (company release, 15 Dec 2026). The FDA said in the SCN2A/SCN8A complete response letter that EMERALD might serve as the adequate and well-controlled study on resubmission. Primary analysis: rank ANCOVA of log seizure-frequency ratios vs placebo, two-sided alpha 5%.",
    "designations": "Orphan Drug and Rare Pediatric Disease designations cover SCN2A-DEE, SCN8A-DEE and Dravet syndrome only",
    "rights": "Praxis owns worldwide rights; no licensor royalty disclosed.",
    "econType": "owned",
@@ -767,9 +741,14 @@
    "name": "Praxis 2026 outlook press release (company peak sales claims, original 2026 timelines)",
    "date": "2026.01.12",
    "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-enters-its-next-chapter-following-a-4hkpj3e7d8jk.html"
+  },
+  {
+   "name": "Praxis release: regulatory and clinical update, relutrigine complete response letter (GlobeNewswire via StockTitan, 2026-12-15)",
+   "date": "2026.12.16",
+   "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-regulatory-and-clinical-gp8acjm5rl1p.html"
   }
  ],
- "researchNotes": "Access: the company investor site returned 403. EDGAR browse pages, sec.gov/Archives documents, StockTitan, Finviz, stockanalysis.com, ClinicalTrials.gov, PubMed and DailyMed all loaded. No EMERALD result, FDA action, financing or deal appears in filings (through 16 Nov 2026) or headlines (through 24 Nov 2026). The company said in August 2026 it will give no regulatory updates before the target dates.\n\nValuation: my inputs give roughly $7.8B of risk-weighted asset value (ulixacaltamide about $4.9B, relutrigine SCN2A/SCN8A about $1.4B, relutrigine broad DEE about $1.4B, elsunersen about $0.2B, vormatrigine about nil) plus $1.29B cash and $0.12B for the voucher, about $9.2B or roughly $297 per diluted share against $347.09 (about 15% below) and a $678.82 mean target. The gap to the Street is peak sales: the Investor Day slides 8 and 9 cite Bloomberg consensus 2035 sales assuming approval of $10.0B for ulixacaltamide, $5.0B for relutrigine, $4.0B for vormatrigine and $1.0B for elsunersen, which the company derives by dividing consensus by consensus probabilities of 80%, 70%, 60% and 60%. I could not check Bloomberg directly, the bracketed increments on the slide are undefined, and a $4.0B vormatrigine figure after a failed pivotal suggests stale inputs, so I kept bottom-up estimates ($3.5B, $2.15B combined, $0.8B, $0.35B). Ingrezza at $2.9B of guided 2026 sales is my analog ceiling check for a first-in-class movement-disorder drug. I did not bend inputs toward the price or the target.\n\nConflicts and unverified items: (1) POWER2: January 2026 guidance was topline in 2027; after the POWER1 miss and restart the company gives no date and has not disclosed the design changes; the registry (primary completion January 2027) predates the restart, so my H2 2027 to Q1 2028 window is an estimate. (2) US essential tremor prevalence is about 7 million in the 10-K and about 9 million at the Investor Day; I use the 2 million seeking treatment. (3) EMBRAVE3: 30 patients in the December 2025 release, 40 on the registry; the Investor Day deck reconciles this as about 30 aged 2 to 18 plus about 10 younger children. EMERALD is 160 on the registry versus about 200 enrolled per the Q2 release. (4) EMBOLD registrational cohort: 28 versus 25 patients in the Investor Day deck; the December 2025 8-K and 10-K cite n=51, probably the interim analysis set. The registry arm description (drug with a 4-week placebo period) does not match the parallel placebo design shown in the deck; the deck is more recent and I follow it. (5) POWER1 numerical results were never disclosed. (6) The ulixacaltamide review type is not stated; standard review is my inference from the 12-month clock. (7) Controlled-substance scheduling for ulixacaltamide is not addressed in any document I opened; euphoric mood occurred in 10% or more of patients, and scheduling would add roughly three months between approval and launch. (8) Voucher sale value ($140M), device comparators in essential tremor, ganaxolone ownership and the sponsor of ACP-711 rest on prior knowledge and are unverified this session. (9) Analyst count is 21 in the ratings table and 22 in the page text; Finviz shows 17. (10) Tenacia royalty rates and Remagine terms are undisclosed. (11) Ingrezza and azetukalner facts come from StockTitan index summaries, not the full releases. (12) Slippage: POWER3 start moved from H1 2026 to 2027; EMBRAVE3 topline moved from 2026 to 2027; EMERALD has held Q4 2026 but the registry shows primary completion in December 2026.\n\nPrograms left out of asset lines: ulixacaltamide in Parkinson's disease, restless legs syndrome and autism (studies start 2027, no efficacy data), a transdermal patch with Remagine Labs and two follow-on T-type molecules (first-in-human 2027), PRAX-215 pan-sodium blocker for pain (Phase 1, readout 2027), PRAX-110 NaV1.8 (clinic 2028), PRAX-206 for KCNT1 epilepsy (clinic early 2027; the UCB option agreement terminated 31 May 2026) and six preclinical antisense programs. An elsunersen FDA decision would fall in mid-2028, just outside the window. The ulixacaltamide loss-of-exclusivity year (2038.5) is a blend because the composition patent expires in 2029; treat it as a key sensitivity, since a 2034-2035 generic entry would cut that line's value by roughly a third.",
+ "researchNotes": "Access: the company investor site returned 403. EDGAR browse pages, sec.gov/Archives documents, StockTitan, Finviz, stockanalysis.com, ClinicalTrials.gov, PubMed and DailyMed all loaded. No EMERALD result, FDA action, financing or deal appears in filings (through 16 Nov 2026) or headlines (through 24 Nov 2026). The company said in August 2026 it will give no regulatory updates before the target dates.\n\nValuation: my inputs give roughly $7.8B of risk-weighted asset value (ulixacaltamide about $4.9B, relutrigine SCN2A/SCN8A about $1.4B, relutrigine broad DEE about $1.4B, elsunersen about $0.2B, vormatrigine about nil) plus $1.29B cash and $0.12B for the voucher, about $9.2B or roughly $297 per diluted share against $347.09 (about 15% below) and a $678.82 mean target. The gap to the Street is peak sales: the Investor Day slides 8 and 9 cite Bloomberg consensus 2035 sales assuming approval of $10.0B for ulixacaltamide, $5.0B for relutrigine, $4.0B for vormatrigine and $1.0B for elsunersen, which the company derives by dividing consensus by consensus probabilities of 80%, 70%, 60% and 60%. I could not check Bloomberg directly, the bracketed increments on the slide are undefined, and a $4.0B vormatrigine figure after a failed pivotal suggests stale inputs, so I kept bottom-up estimates ($3.5B, $2.15B combined, $0.8B, $0.35B). Ingrezza at $2.9B of guided 2026 sales is my analog ceiling check for a first-in-class movement-disorder drug. I did not bend inputs toward the price or the target.\n\nConflicts and unverified items: (1) POWER2: January 2026 guidance was topline in 2027; after the POWER1 miss and restart the company gives no date and has not disclosed the design changes; the registry (primary completion January 2027) predates the restart, so my H2 2027 to Q1 2028 window is an estimate. (2) US essential tremor prevalence is about 7 million in the 10-K and about 9 million at the Investor Day; I use the 2 million seeking treatment. (3) EMBRAVE3: 30 patients in the December 2025 release, 40 on the registry; the Investor Day deck reconciles this as about 30 aged 2 to 18 plus about 10 younger children. EMERALD is 160 on the registry versus about 200 enrolled per the Q2 release. (4) EMBOLD registrational cohort: 28 versus 25 patients in the Investor Day deck; the December 2025 8-K and 10-K cite n=51, probably the interim analysis set. The registry arm description (drug with a 4-week placebo period) does not match the parallel placebo design shown in the deck; the deck is more recent and I follow it. (5) POWER1 numerical results were never disclosed. (6) The ulixacaltamide review type is not stated; standard review is my inference from the 12-month clock. (7) Controlled-substance scheduling for ulixacaltamide is not addressed in any document I opened; euphoric mood occurred in 10% or more of patients, and scheduling would add roughly three months between approval and launch. (8) Voucher sale value ($140M), device comparators in essential tremor, ganaxolone ownership and the sponsor of ACP-711 rest on prior knowledge and are unverified this session. (9) Analyst count is 21 in the ratings table and 22 in the page text; Finviz shows 17. (10) Tenacia royalty rates and Remagine terms are undisclosed. (11) Ingrezza and azetukalner facts come from StockTitan index summaries, not the full releases. (12) Slippage: POWER3 start moved from H1 2026 to 2027; EMBRAVE3 topline moved from 2026 to 2027; EMERALD has held Q4 2026 but the registry shows primary completion in December 2026.\n\nPrograms left out of asset lines: ulixacaltamide in Parkinson's disease, restless legs syndrome and autism (studies start 2027, no efficacy data), a transdermal patch with Remagine Labs and two follow-on T-type molecules (first-in-human 2027), PRAX-215 pan-sodium blocker for pain (Phase 1, readout 2027), PRAX-110 NaV1.8 (clinic 2028), PRAX-206 for KCNT1 epilepsy (clinic early 2027; the UCB option agreement terminated 31 May 2026) and six preclinical antisense programs. An elsunersen FDA decision would fall in mid-2028, just outside the window. The ulixacaltamide loss-of-exclusivity year (2038.5) is a blend because the composition patent expires in 2029; treat it as a key sensitivity, since a 2034-2035 generic entry would cut that line's value by roughly a third. 2026-12-16 (daily update): The FDA issued a complete response letter for relutrigine in SCN2A and SCN8A DEEs: EMBOLD could not serve as an adequate and well-controlled study (design and analysis), EMERALD might on resubmission; no safety or CMC issues; Praxis disputes it. EMERALD unblinding moved to Q1 2027; ulixacaltamide remains on track for 29 Jan 2027; Praxis entered a quiet period (company release, 15 Dec 2026). Under the daily rules (complete response letter asking for new clinical data) relutrigine SCN2A/SCN8A approval odds went from 88% to 25%, launch from 2027.2 to 2028.2, next-catalyst odds to the 52% on file for the EMERALD readout; stage stays Filed. The FDA-decision and launch catalysts were removed and the EMERALD catalyst moved to Q1 2027 (a delayed readout: no change to the broad-DEE odds).",
  "_verified": true,
  "longTermAssets": {
   "grade": "Solid",

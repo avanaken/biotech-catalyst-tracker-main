@@ -1,0 +1,182 @@
+{
+ "ticker": "ENTA",
+ "name": "Enanta Pharmaceuticals Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "United States",
+ "status": "independent",
+ "profile": "commercial_stage",
+ "oneLiner": "Small RSV antiviral developer sitting on a declining Maviret royalty, with net cash close to zero. Value is mostly zelicapavir, which is now in a registrational trial.",
+ "whyOnList": "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care.",
+ "therapeuticAreas": [
+  "RSV in high-risk adults and children"
+ ],
+ "market": {
+  "price": 9.38,
+  "priceDate": "2026-12-14",
+  "marketCapUSDm": 273.9,
+  "sharesBasicM": 29.2,
+  "sharesDilutedM": 29.2,
+  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
+  "cashUSDm": 195,
+  "cashDate": "2026-09-30",
+  "debtUSDm": 178,
+  "debtNote": "",
+  "ltmRevenueUSDm": 63,
+  "runwayGuidance": "Estimated net use of $11M per quarter before new funding. This is a scenario input."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "",
+ "thesis": {
+  "bull": [
+   "My estimate; no approved RSV antiviral for adults, a small and seasonal market; consensus revenue $221M in 2032"
+  ],
+  "bear": [
+   "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care.",
+   "Zelicapavir fails to show a benefit in high-risk adults, and cash burn with debt service forces dilution."
+  ],
+  "keyDebate": "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care."
+ },
+ "assets": [
+  {
+   "id": "zelicapavir-rsv-in-high-risk-adu-1",
+   "drug": "Zelicapavir (RSV N-protein inhibitor)",
+   "indication": "RSV in high-risk adults and children",
+   "modality": "small molecule",
+   "target": "RSV N protein",
+   "mechanism": "RSV N protein",
+   "stage": "Phase 2",
+   "stageDetail": "",
+   "rights": "Wholly owned; Phase 2b/3 RESOLVE in high-risk adults started Oct 2026; pediatric LOTUS data Q1 2027",
+   "econType": "owned",
+   "econNote": "Wholly owned; Phase 2b/3 RESOLVE in high-risk adults started Oct 2026; pediatric LOTUS data Q1 2027",
+   "netMarginPct": 45,
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "My estimate; no approved RSV antiviral for adults, a small and seasonal market; consensus revenue $221M in 2032",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 200,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 20,
+   "posNextCatalystPct": 40,
+   "posRationale": "Phase 2 base 20 plus 5 for End-of-Phase 2 alignment and earlier clinical data",
+   "keyTrial": "",
+   "efficacy": "Phase 2 base 20 plus 5 for End-of-Phase 2 alignment and earlier clinical data",
+   "safety": "",
+   "evidenceGaps": "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care.",
+   "nextCatalyst": "LOTUS pediatric zelicapavir data",
+   "competition": "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care.",
+   "risks": [
+    "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care."
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results · ir.enanta.com",
+     "url": "https://ir.enanta.com/news-releases/news-release-details/enanta-pharmaceuticals-reports-financial-results-its-fiscal-48"
+    },
+    {
+     "name": "StockAnalysis ENTA",
+     "url": "https://stockanalysis.com/stocks/enta/"
+    },
+    {
+     "name": "StockAnalysis ENTA statistics",
+     "url": "https://stockanalysis.com/stocks/enta/statistics/"
+    }
+   ]
+  },
+  {
+   "id": "maviret-hepatitis-c-2",
+   "drug": "Maviret (glecaprevir) royalty",
+   "indication": "Hepatitis C",
+   "modality": "small molecule",
+   "target": "HCV protease",
+   "mechanism": "HCV protease",
+   "stage": "Approved",
+   "stageDetail": "",
+   "rights": "AbbVie sells; Enanta receives a tiered royalty, about 4% effective on end-market sales",
+   "econType": "royalty",
+   "econNote": "AbbVie sells; Enanta receives a tiered royalty, about 4% effective on end-market sales",
+   "netMarginPct": 4,
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "FY2026 revenue $63M mostly royalties; assumed end-market sales of about $1.5B at about 4% effective rate",
+   "currentAnnualSalesUSDm": 1500,
+   "launchYear": 2017,
+   "yearsToPeak": 1,
+   "loeYear": 2032,
+   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posNextCatalystPct": 100,
+   "posRationale": "Marketed",
+   "keyTrial": "",
+   "efficacy": "",
+   "safety": "",
+   "evidenceGaps": "",
+   "nextCatalyst": "",
+   "competition": "",
+   "risks": [
+    "Marketed"
+   ],
+   "sources": [
+    {
+     "name": "Q3 2026 results · ir.enanta.com",
+     "url": "https://ir.enanta.com/news-releases/news-release-details/enanta-pharmaceuticals-reports-financial-results-its-fiscal-48"
+    },
+    {
+     "name": "StockAnalysis ENTA",
+     "url": "https://stockanalysis.com/stocks/enta/"
+    },
+    {
+     "name": "StockAnalysis ENTA statistics",
+     "url": "https://stockanalysis.com/stocks/enta/statistics/"
+    }
+   ]
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "2027-03 estimate",
+   "certainty": "estimated",
+   "event": "LOTUS pediatric zelicapavir data",
+   "assetId": "zelicapavir-rsv-in-high-risk-adu-1",
+   "importance": "medium",
+   "type": "Clinical update",
+   "posPct": 40,
+   "winLooksLike": "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care.",
+   "sourceUrl": "https://ir.enanta.com/news-releases/news-release-details/enanta-pharmaceuticals-reports-financial-results-its-fiscal-48"
+  }
+ ],
+ "spending": {
+  "date": "2026-12-15",
+  "checked": false,
+  "annualUSDm": 12,
+  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $11M per quarter.",
+  "untilYear": 2029.9,
+  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
+  "raiseUSDm": 0,
+  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
+ },
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
+ "sources": [
+  {
+   "name": "Q3 2026 results · ir.enanta.com",
+   "url": "https://ir.enanta.com/news-releases/news-release-details/enanta-pharmaceuticals-reports-financial-results-its-fiscal-48"
+  },
+  {
+   "name": "StockAnalysis ENTA",
+   "url": "https://stockanalysis.com/stocks/enta/"
+  },
+  {
+   "name": "StockAnalysis ENTA statistics",
+   "url": "https://stockanalysis.com/stocks/enta/statistics/"
+  }
+ ],
+ "_verified": false
+}

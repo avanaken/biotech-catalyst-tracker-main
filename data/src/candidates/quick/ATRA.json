@@ -1,0 +1,71 @@
+{
+ "ticker": "ATRA",
+ "name": "Atara Biotherapeutics, Inc.",
+ "exclude": false,
+ "businessType": "platform or royalty",
+ "confidence": "low",
+ "profitable": false,
+ "balanceSheetDate": "2026-09-30",
+ "cashUSDm": 9.9,
+ "debtUSDm": 9.0,
+ "sharesBasicM": 10.24,
+ "sharesDilutedM": 15.47,
+ "quarterlyBurnUSDm": 2.4,
+ "revenueTTMUSDm": null,
+ "analystTargetUSD": null,
+ "consensusRevenue2028USDm": null,
+ "consensusRevenue2030USDm": null,
+ "consensusRevenue2032USDm": null,
+ "assets": [
+  {
+   "name": "Tabelecleucel (Ebvallo), US and other non-European royalties",
+   "indication": "Epstein-Barr virus-positive post-transplant lymphoproliferative disease after at least one prior therapy, adults and children aged 2 and over",
+   "stage": "Filed",
+   "modality": "cell or gene therapy",
+   "economics": "Pierre Fabre holds the US application and sells worldwide; Atara receives 'significant double-digit tiered royalties' (rates not disclosed) and owes its licensor (Memorial Sloan Kettering) royalties at undisclosed rates; my estimate 15% net. $31M due on FDA approval. European royalties and milestones go mainly to HealthCare Royalty until its cap and are not modelled.",
+   "netMarginPct": 15,
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate: about 300 US patients a year after rituximab failure (10-K: 'several hundred') x $500,000 per patient = $150M; other non-European countries not added",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.4,
+   "yearsToPeak": 5,
+   "loeYear": 2039,
+   "posApprovalPct": 70,
+   "posReason": "Filed base 88; -18 for two complete response letters, the latest (9 Jan 2026) judging the single-arm ALLELE trial inadequate; resubmission follows a Type A meeting where the FDA accepted a single-arm study with a historical control",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 31
+  }
+ ],
+ "otherValueUSDm": 0,
+ "otherValueNote": "Not valued: European royalties and milestones (largely owed to HealthCare Royalty until its cap of 185-250% of $31M is met), a $15M commercial milestone with an undisclosed trigger, further sales milestones (up to $556M headline outside Europe), and paused CAR-T patents. Debt is the $9.0M one-time payment owed to HealthCare Royalty on 1 Jan 2028; the rest of the $40.7M royalty-sale liability is repaid from European royalties not modelled here.",
+ "thesis": "A shell of about ten staff whose value is the royalty and $31M approval payment on tabelecleucel in the United States, which Pierre Fabre has resubmitted with an FDA decision due 31 Mar 2027.",
+ "whyCheap": "The FDA has rejected the application twice, Atara has $9.9M of cash and states substantial doubt about continuing as a going concern, and its European income is pledged to a royalty fund.",
+ "keyRisk": "A third rejection would leave Atara with little income and cash only into mid-2027; it has no influence over the review, which Pierre Fabre runs.",
+ "nextCatalyst": "FDA decision on the resubmitted tabelecleucel application (Class 2 resubmission)",
+ "nextCatalystDate": "2027-03-31",
+ "unverified": "Royalty rates and the licensor's royalty are not disclosed: 15% net is my estimate. US price and patient numbers are my estimate. Whether the 400,000-share warrant to HealthCare Royalty is inside the 5,233,873 pre-funded warrants is not confirmed. Price from the brief (close 14 Dec 2026), not checked against a quote page.",
+ "sources": [
+  {
+   "name": "Atara 10-Q for the quarter ended 30 Sep 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125192/tmb-20260930x10q.htm"
+  },
+  {
+   "name": "Atara Q3 2026 results release (10 Nov 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926125171/tmb-ex99d1.htm"
+  },
+  {
+   "name": "Atara prospectus supplement for at-the-market offering (10 Dec 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604464/000110465926136275/tm2629234-3_424b3.htm"
+  },
+  {
+   "name": "Atara 10-K for 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604464/000119312526108361/atra-20251231.htm"
+  }
+ ],
+ "price": 8.36,
+ "priceDate": "2026-12-14",
+ "addedOn": "2026-12-15",
+ "marketCapUSDm": 129.3,
+ "country": "United States",
+ "_notes": "Shares: 10,236,398 outstanding (prospectus supplement cover, 10 Dec 2026) + 5,233,873 pre-funded warrants at $0.0001-$0.0025 = 15.47M; Q3 weighted average 15.33M agrees. Market cap = $8.36 x 15.47M = $129.3M. Not counted: 57,507 options (exercise price printed garbled, deep out of the money) and 338,217 restricted stock units; no other warrants listed. 1-for-25 reverse split on 20 Jun 2024. Cash: $4.055M cash and equivalents + $5.862M short-term investments at 30 Sep 2026 = $9.9M; no restricted cash line. Debt: no loans; $9.0M one-time payment to HealthCare Royalty due 1 Jan 2028 counted; the $40.7M sale-of-future-revenues liability is otherwise repaid from European royalties (not modelled); $9.6M operating leases left out. Burn: operating cash used $7.29M in nine months 2026 / 3 = $2.4M a quarter (Q3 alone $0.9M). No cash raised after 30 Sep found (share count 10.19M on 6 Nov; new $22.1M at-the-market programme filed 10 Dec). Going concern: 10-Q Note 2 states substantial doubt."
+}

@@ -1,0 +1,759 @@
+{
+ "ticker": "RMTX",
+ "name": "Remix Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Watertown, Massachusetts",
+ "website": "https://www.remixtx.com",
+ "status": "independent",
+ "statusNote": "Remix became a listed company by a reverse merger into Passage Bio, Inc. (agreement 24 Jun 2026, amended and restated 2 Sep 2026, approved by Passage holders 5 Nov 2026, closed 24 Nov 2026). Passage did a 1-for-6 reverse split the same day, the company took the Remix name and the shares have traded as RMTX since 25 Nov 2026; Remix is the accounting acquirer. Former Passage holders received one contingent value right per share, paid only from Passage's old Gemma Biotherapeutics sublicences (not from REM-422). No acquisition proposal, tender offer or activist was found in this research. Holders of about 99% of Remix's former stock are locked up for 180 days from closing (to about 23 May 2027), and a resale registration of 6,473,785 shares for selling holders was filed on 18 Dec 2026. Five funds each hold close to 10% (Citadel, Foresite, Atlas Venture, The Column Group and Decheng Capital affiliates, counts capped by 9.99% blockers on the pre-funded warrants).",
+ "profile": "clinical_stage",
+ "oneLiner": "Remix develops REM-422, a once-daily pill that makes cancer cells destroy the messenger RNA of the MYB gene: in adenoid cystic carcinoma, a rare salivary-gland cancer with no approved drug, 4 of 7 biomarker-positive patients at the chosen dose responded, and a single-arm Phase 2 of about 50 patients that may support a US filing reports about mid-2027.",
+ "whyOnList": "Added on request on 18 Dec 2026 from a list of nine smaller companies; the tracker had no first-pass row for it, because the shares only began trading as RMTX on 25 Nov 2026. At $38.94 the market value is $280.8M on 7.21M shares (common plus pre-funded warrants), about $188.3M above the $92.5M of cash at closing, for one drug in a single-arm registration trial. The model puts adenoid cystic carcinoma at -$34.5M and leukaemia at -$3.0M after their development cost, so the shares are worth $7.48 on the model (-81%), $3.90 after overhead and the raise a launch needs, and $5.10 under the stress test. The price equals the model value at about $664M of peak sales in adenoid cystic carcinoma against the $100M modelled, or at about $199M if approval were certain. The next 18 months turn on the Phase 2 response rate by central review about mid-2027, the first leukaemia data and the filing.",
+ "therapeuticAreas": [
+  "Oncology"
+ ],
+ "market": {
+  "price": 38.94,
+  "priceDate": "2026-12-16",
+  "marketCapUSDm": 280.8,
+  "sharesBasicM": 7.211,
+  "sharesDilutedM": 7.35,
+  "sharesNote": "Basic: 3,092,543 common shares outstanding at 24 Nov 2026 after the 1-for-6 split (closing 8-K of 30 Nov 2026 and the 424B3 of the same date; no later count found, because the S-1 of 18 Dec 2026 could not be opened in full) plus 4,118,234 pre-funded warrants at $0.0001 (S-1 fee exhibit, 18 Dec 2026), counted as shares = 7,210,777 (the pro forma statements give 7,210,874). The pieces add up: former Remix holders about 1,414,326 shares and 3,131,361 pre-funded warrants, financing investors about 1,139,416 shares and 986,873 pre-funded warrants, former Passage holders 538,802 shares; 1,414,326 + 1,139,416 + 538,802 = 3,092,544 and 3,131,361 + 986,873 = 4,118,234. The convertible preferred, the 2025 and 2026 convertible notes ($30.0M each) and the 2025 preferred warrants all converted or were exercised at closing into these shares and warrants, and the Series B warrants were cancelled, so no preferred stock or notes remain; a small warrant of 2024 (the Letter Warrant) was assumed in the merger, its number not stated and its value carried with the 2023 warrants at $0.354M (pro forma statements, exhibit 99.4; S-1 notes). Market value: $38.94 x 7.2108M = $280.8M ($120.4M on the common shares alone). Diluted adds options by the treasury method at $38.94: Remix's 19,371,301 options at 30 Sep 2026 at a weighted average of $0.85 (pre-exchange) convert at about 0.0290 to about 561,768 options at about $29.31 (my arithmetic; the post-closing figures are not given), worth 561,768 x (1 - 29.31/38.94) = about 138,922 net shares; Passage's options (about 84,878 at about $159 after the split) are out of the money; about 2,500 Passage restricted units ignored. Diluted = 7,210,777 + 138,922 = about 7,349,699 (7.35M). At the mean analyst target of $55 the options add about 262,400, for about 7.47M. Doubts: the exchange ratio is given only as approximately 0.0290, options granted at or after closing under the new 2026 plan (962,083 shares reserved) are not known, and no share count after 24 Nov 2026 was found. Twelve Forms 4 filed on 25 Nov 2026 were not opened.",
+  "cashUSDm": 92.5,
+  "cashDate": "2026-09-30",
+  "cashNote": "Position at closing, the tracker's measure (balance-sheet cash at 30 Sep 2026 adjusted for the financing and one-off payments): Remix's cash of $29.264M + $65.226M of net proceeds from the $70.0M financing of 24 Nov 2026 + $10.6M of net cash from Passage at closing - $10.587M of Remix deal costs - $2.046M of note costs = $92.457M, about $92.5M (closing 8-K, exhibits 99.3 and 99.4). The two figures in the filing reconcile with it: the pro forma table's $96.862M (exhibit 99.4: $29.264M + $20.160M - $2.046M - $10.587M - $5.155M + $65.226M) counts Passage at its 30 Sep 2026 cash less its deal costs ($15.005M) rather than the $10.6M it brought at closing, and the MD&A's about $105.1M (exhibit 99.3: $29.3M + $65.2M + $10.6M) leaves out Remix's deal and note costs; $92.5M is the lowest of the three and the one at closing. Spending since 30 Sep 2026 is not deducted; at about $76M of cash by the end of 2026 the model value would be $5.24 a share. Remix's operating cash use of about $13M a quarter in 2026 is flattered by a $9.3M rise in payables and accruals and $8.0M received from Roche; cost less stock compensation, depreciation and about $4M of merger fees is about $16.5M a quarter (exhibits 99.2 and 99.3). Restricted cash of $2.366M (a letter of credit for the Watertown lease) is left out.",
+  "debtUSDm": 0,
+  "debtNote": "No borrowings after closing: the 2025 notes ($30.0M, related party, 8%) and the 2026 notes ($30.0M, 8%) converted into equity at closing, the warrant and pre-funded warrant liabilities were eliminated, and the bank line of credit was ended in January 2026 (pro forma statements; S-1 notes). Operating leases ($22.3M on the pro forma balance sheet, $30.5M of remaining payments) are left out of debt by the tracker's definition, and the $36.4M of deferred revenue from Roche is not cash owed. No royalty or milestone that Remix owes others on REM-422 is disclosed (no in-licence found).",
+  "quarterlyOpexUSDm": 18.9,
+  "runwayGuidance": "Remix's MD&A in the closing 8-K (30 Nov 2026): existing cash should fund the combined company's operations into the first quarter of 2028. The company says it will need substantially more money to launch REM-422 if it is approved, and that its current resources will not fund the launch. Remix's operating cash use was $64.1M in 2025 and $38.9M in the nine months to 30 Sep 2026 (about $13M a quarter, flattered by a $9.3M rise in payables and accruals and $8.0M received from Roche; cost less stock compensation, depreciation and about $4M of merger fees is about $16.5M a quarter). Operating expenses in those nine months were $56.8M (R&D $40.9M, G&A $15.9M including merger fees), about $18.9M a quarter. No dollar guidance for spending, and no revenue or sales guidance, was found.",
+  "ltmRevenueUSDm": 47,
+  "consensusPriceTargetUSD": 55,
+  "analystRatingSummary": "Two analysts since the merger (stockanalysis.com, secondary, updated 15 Dec 2026): Jefferies started at Buy with a $55 target on 9 Dec 2026 and Canaccord Genuity at Buy with $55 on 15 Dec 2026; mean and median $55. The earlier Hold ratings the page lists (TD Cowen and Chardan, 21 Apr 2026; Guggenheim, 10 Jun 2026) were on Passage Bio. Consensus revenue of $48.71M for 2026 and $10.56M for 2027 is collaboration revenue, not product sales. No published peak-sales estimate for REM-422 was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Roche (December 2023) holds an exclusive licence to compounds against undisclosed collaboration targets found with Remix's platform; it has paid $50.0M ($30.0M upfront, $12.0M in June 2024, $8.0M in July 2026) and could pay up to $1.0B more in preclinical, clinical, commercial and sales milestones plus tiered royalties at undisclosed rates. No single payment is stated with an amount and a date, and the programmes are preclinical, so the tracker's rule leaves them out; the $36.4M of Roche deferred revenue on the balance sheet is not cash. The Janssen collaboration ended on 30 Aug 2026 with nothing more due; its $36.8M of revenue in 2026 was a non-cash release of deferred revenue. Passage's old Gemma Biotherapeutics sublicences belong in substance to the former Passage holders: the contingent value rights pass through all MLD upfront fees received before 31 Dec 2027 and 80% of the GM1 product purchase fee received before 31 Jul 2028; any later Gemma milestones (up to $114.0M) and single-digit royalties outside the rights may stay with the company, but no amount or timing is given, so nothing is counted (a further $5.0M due from Gemma in March 2026 had not been received). Tax: federal net operating losses of about $124.8M (no expiry), state losses of about $62.0M, federal credits of about $7.1M and state credits of about $6.2M at 31 Dec 2025, under a full valuation allowance of $89.0M and subject to limits after ownership changes (S-1 notes); the merger and financing may bring another limit (my inference). The tracker taxes all profit at 21% and does not value tax losses, so this is unvalued upside. Not valued for lack of data: the MYC-regulator degrader (a development candidate is due in 2027), the other cancer and brain-disease discovery work, and REM-422 in other cancers (activity in mice only).",
+ "thesis": {
+  "bull": [
+   "Nothing is approved for recurrent or metastatic adenoid cystic carcinoma, and the drugs used off label do poorly: confirmed response rates of 0% to 18% for lenvatinib, rivoceranib, axitinib with avelumab, regorafenib and others, and 9.7% for rivoceranib by blinded central review.",
+   "REM-422 shrank tumours by at least 30% in 4 of 7 biomarker-positive patients (3 confirmed) at the chosen 24 mg dose and in 8 of 19 at 24 mg and above, and in none of 25 biomarker-negative patients, so the biomarker separates responders cleanly; responses have lasted up to 19 months and more, with the median not reached.",
+   "Median progression-free survival was 21 months in biomarker-positive patients against 9 months in biomarker-negative ones (not reached against 9 months at 24 mg and above), though the slides call the comparison descriptive.",
+   "At 24 mg only 1 of 15 patients had a grade 3 or worse treatment-related side effect and 2 of 15 had related serious events; none stopped for side effects, against grade 3 or worse effects in 79% of patients with the rival antibody-drug conjugate Emi-Le.",
+   "The FDA agreed to a single-arm Phase 2 at 24 mg for potential registration, with response rate as the sole primary endpoint and the biomarker as a potential companion diagnostic; the drug has Fast Track and orphan designation, enrolment was due to finish by the end of 2026, and an NDA could follow as early as the second half of 2027.",
+   "Remix owns REM-422 worldwide with no royalty or milestone owed to anyone that the filings disclose."
+  ],
+  "bear": [
+   "The case rests on 7 patients at the chosen dose, read by the investigators: of the 4 responses, 2 were confirmed at the cut-off, a third was confirmed later, and the fourth, unconfirmed, lasted 2 months. Blinded central review in the Phase 2 may read lower, as it did for rivoceranib (15.3% by investigators, 9.7% centrally).",
+   "The FDA only did not reject the possibility that the single-arm trial supports an NDA; no agreement on accelerated approval or on a confirmatory trial is disclosed, while Rgenta plans a 150-patient placebo-controlled Phase 3 of a drug on the same target from the first quarter of 2027 (primary endpoint progression-free survival, survival secondary), which could raise the bar.",
+   "The market is small: on the lower outside counts about 1,300 new US cases a year, of which about 60% recur or spread and 60% to 65% carry the biomarker; my estimate is about 305 patient-years of treatment at peak, about $100M of sales.",
+   "Servier's Emi-Le has a similar response rate (46.9% in aggressive disease), FDA breakthrough designation and the resources of a large company.",
+   "The main US patent is still an application; without it the drug would rely on seven years of orphan exclusivity from approval, to about 2036.",
+   "Cash of about $92.5M at closing lasts into early 2028, before any approval; on my estimate the company must raise about $260M before sales cover its costs, about 93% of today's $280.8M market value, and 90% of the shares have just been registered for resale, with a lock-up ending about 23 May 2027."
+  ],
+  "keyDebate": "Is REM-422 a small rare-cancer drug that a single-arm trial of about 50 patients can get approved, worth about $61M to the company if it is (a $100M peak, on a 45% share of the US patients who are treated and carry the marker), or the first of a class of RNA-degrading pills with a franchise beyond salivary-gland cancer? The share price needs about $664M of peak sales in adenoid cystic carcinoma at 30% odds, or about $199M with approval certain."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026",
+   "certainty": "guided",
+   "event": "Enrolment of the Phase 2 cohort of ARIA (about 40 to 50 biomarker-positive patients with adenoid cystic carcinoma at 24 mg) complete",
+   "assetId": "rem-422-adenoid-cystic-carcinoma",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Full enrolment confirmed in January 2027 with about 50 patients, and the readout kept at about mid-2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001787297/000119312526482130/d191677dex991.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By 31 Mar 2027 (estimated: the first annual report of the combined company, due 90 days after year end for a non-accelerated filer)",
+   "certainty": "estimated",
+   "event": "First 10-K of Remix as a listed company: 2026 results, cash at 31 Dec 2026, share and option counts after the merger, and updated runway",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Cash at 31 Dec 2026 at or above about $75M, runway still into 2028, and an option count close to the 0.56M assumed here.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001787297/000119312526482130/d191677dex993.htm"
+  },
+  {
+   "date": "2027-05-23",
+   "windowEnd": "2027-05-23",
+   "dateLabel": "About 23 May 2027 (180 days after closing; my arithmetic)",
+   "certainty": "estimated",
+   "event": "Lock-up ends for holders of about 99% of Remix's former stock; 6,473,785 shares are registered for resale",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "The large holders keep their positions through the Phase 2 readout.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677d8k.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "About mid-2027 (guided; one passage of the S-4/A says the second half of 2027)",
+   "certainty": "guided",
+   "event": "Response rate and duration of response from the Phase 2 cohort of ARIA in adenoid cystic carcinoma, by blinded central review",
+   "assetId": "rem-422-adenoid-cystic-carcinoma",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A confirmed response rate by central review of about 30% or more in about 50 patients, with a lower confidence bound clearly above the 10% to 18% of today's drugs, most responses lasting six months or more, and grade 3 or worse side effects near the 7% seen at 24 mg.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1787297/000114036126044811/ef20085895_ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "About mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "Recommended dose and top-line data from the Phase 1 of REM-422 in relapsed or refractory AML and higher-risk MDS",
+   "assetId": "rem-422-aml-hr-mds",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Complete remissions (with or without full blood count recovery) in 20% or more of patients at the chosen dose, counted and published, with differentiation syndrome manageable, and a plan for an expansion that could support registration.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001787297/000114036126039151/ny20077915x12_s4a.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; no quarter given)",
+   "certainty": "guided",
+   "event": "Development candidate named for the MYC-regulator mRNA degrader (preclinical; not modelled)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "A candidate named with a date for the first human study, without a rise in research spending beyond the figure assumed here.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001787297/000114036126039151/ny20077915x12_s4a.htm"
+  },
+  {
+   "date": "2027-07-31",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "31 Jul 2027 (registry primary completion date)",
+   "certainty": "estimated",
+   "event": "Primary completion of the AML and MDS Phase 1 (NCT06297941) on ClinicalTrials.gov",
+   "assetId": "rem-422-aml-hr-mds",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "The date holds and the dose-expansion part (up to 125 patients) starts.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06297941"
+  },
+  {
+   "date": "2027-07-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise after the Phase 2 readout (cash lasts into the first quarter of 2028; I assume about $260M is needed before sales cover costs)",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Money raised after a good readout at or above today's price, or a partner outside the US paying a meaningful sum up front.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001787297/000119312526482130/d191677dex993.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "30 Sep 2027 (registry primary and study completion date)",
+   "certainty": "estimated",
+   "event": "Primary completion of ARIA (NCT06118086) on ClinicalTrials.gov",
+   "assetId": "rem-422-adenoid-cystic-carcinoma",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "The date holds, consistent with a filing late in 2027.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06118086"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "As early as the second half of 2027 (guided); a slip into early 2028 is my estimate",
+   "certainty": "guided",
+   "event": "NDA submission for REM-422 in biomarker-positive recurrent or metastatic adenoid cystic carcinoma, with the Tempus companion diagnostic",
+   "assetId": "rem-422-adenoid-cystic-carcinoma",
+   "type": "Regulatory submission",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Submitted by the end of 2027 for accelerated approval, with the diagnostic filed alongside and a confirmatory trial agreed with the FDA and under way.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001787297/000119312526482130/d191677dex991.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "31 Dec 2027 (fixed in the rights agreement)",
+   "certainty": "fixed",
+   "event": "End date for MLD payments under the contingent value rights held by former Passage holders (Passage legacy; no value to Remix)",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Nothing to Remix either way; any Gemma payment received before the date passes to former Passage holders.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1787297/000114036126039280/ny20077915x14_424b3.htm"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-05-31",
+   "dateLabel": "About 60 days after submission (estimated)",
+   "certainty": "estimated",
+   "event": "FDA filing decision on the NDA: acceptance, priority or standard review and the goal date",
+   "assetId": "rem-422-adenoid-cystic-carcinoma",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Accepted with priority review and no advisory committee planned, which would put a decision in the second half of 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001787297/000114036126039151/ny20077915x12_s4a.htm"
+  },
+  {
+   "date": "2028-03-30",
+   "windowEnd": "2028-03-30",
+   "dateLabel": "30 Mar 2028 (registry study completion date)",
+   "certainty": "estimated",
+   "event": "Study completion of the AML and MDS Phase 1 (NCT06297941) on ClinicalTrials.gov",
+   "assetId": "rem-422-aml-hr-mds",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Replaced by a registered expansion or registrational trial in relapsed or refractory AML.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06297941"
+  }
+ ],
+ "assets": [
+  {
+   "id": "rem-422-adenoid-cystic-carcinoma",
+   "drug": "REM-422",
+   "brand": "none yet",
+   "codes": "REM-422",
+   "indication": "Recurrent, metastatic or unresectable adenoid cystic carcinoma whose tumours carry MYB transcripts with the poison exon (biomarker-positive)",
+   "modality": "small molecule (oral)",
+   "target": "MYB mRNA",
+   "mechanism": "An oral small molecule taken once a day that helps the splicing machinery (the U1 snRNP) recognise a weak splice site, so that a 'poison exon' is kept in the MYB messenger RNA. The faulty message is then destroyed by the cell's quality control (nonsense-mediated decay), and less MYB protein is made. MYB drives adenoid cystic carcinoma: about 75% of tumours carry a MYB translocation, mostly the MYB-NFIB fusion, and more than 90% show MYB activation.",
+   "stage": "Phase 3",
+   "stageDetail": "Staged as pivotal, as the tracker does for the like case of Zai Lab's single-arm registration cohort, enrolled and not yet read (Cellectar's cohort, also staged so, has read out; Verastem's, ORIC's and Cullinan's are kept at Phase 2); as Phase 2 the model value would be $10.15 a share and the stress test $12.59: the Phase 1 dose escalation of ARIA (NCT06118086, Phase 1/2 on the registry, 125 patients estimated) is complete, and its Phase 2 cohort of about 40 to 50 biomarker-positive patients at 24 mg, which the company calls potentially registrational, was more than 60% enrolled on 8 Oct 2026, with full enrolment guided by the end of 2026. Primary endpoint: response rate by blinded independent central review (RECIST 1.1). Response and duration data are guided for about mid-2027 (one passage of the S-4/A says the second half of 2027) and an NDA for as early as the second half of 2027, with commercial readiness in 2028. The registry gives primary and study completion on 30 Sep 2027; it calls the Phase 2 part a confirmatory cohort, does not name central review, and was last verified in June 2026. The protocol's progression window is 12 months before entry in the company's slides and 6 months on the registry; I take the company's newer slide.",
+   "designations": "FDA orphan drug designation in adenoid cystic carcinoma; FDA Fast Track for recurrent or metastatic disease with the MYB poison exon (dates not found). No breakthrough designation, no EMA designation and no priority review found.",
+   "rights": "Wholly owned worldwide; the patent families are exclusively Remix's and no in-licence, royalty or milestone owed on REM-422 is disclosed (the S-1 notes list no in-licence). The companion diagnostic, a central assay, is developed with Tempus AI under a master agreement of August 2023. Supply comes from single-source contractors: Anthem Biosciences for the active ingredient, Catalent for the capsules and Fisher Clinical Services for packaging.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "Sold by Remix itself in the US (it says it will build its own sales capability and has no partner). US sales, about 90% of the total, at about 55%: a pill with a cost of goods of a few per cent of sales, sold through a small oncology field force, medical affairs and the diagnostic to the head-and-neck and salivary-gland cancer centres, which at about $100M of sales costs about $40M a year. Sales outside the US, about 10%, at about 25% through a distributor or partner (no plan stated). 0.9 x 55% + 0.1 x 25% = 52%. No royalty owed is disclosed. The tracker's comparable margins are 60% for Kura's darlifarnib in HRAS-mutant salivary gland cancer, 50% for Relay's zovegalisib in vascular anomalies, 50% to 55% for Olema, 46% for Celcuity and 44% for Iambic; I sit below Kura because Remix has no products and must build a sales force for one small drug.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "My estimate, built from patients; no published estimate found. US new cases: about 1,300 a year (Day One, citing the ACC Research Foundation), the lower of the counts (Remix claims more than 1,500; Rgenta gives about 11,000 people living with the disease against Remix's 13,000 to 15,000). Recurrence or spread: Remix says 50% to 75% recur after surgery and up to 70% become recurrent or metastatic; I take 60%, about 780 patients a year. Biomarker-positive: 60% to 65% by Remix's own claim (32 of 60 evaluable trial patients, 53%, were positive, though a trial is not a population survey); I take 62%, about 485. Tested and treated with a drug at some point: about 80% (Remix says nearly all eventually need systemic treatment; testing uptake is not known), about 390. Share won by REM-422: about 45%, given Emi-Le (an intravenous antibody-drug conjugate with breakthrough designation for aggressive or solid-type disease, which overlaps the biomarker group) and Rgenta's oral RGT-61159 on the same target, whose placebo-controlled Phase 3 starts in early 2027 and could reach the market a few years after REM-422: about 174 patients starting a year. Servier said the first patients were dosed in a pivotal cohort of EMBLEM-1 in aggressive disease (OncoDaily, 20 Oct 2026, a secondary source), so Emi-Le may launch at about the same time as REM-422. Time on treatment: about 1.75 years (the 10 responders were treated for 5 to 27 months or more, 9 of them for 10 months or more; median progression-free survival was 21 months in biomarker-positive patients at all doses): about 305 patient-years. Net price about $300,000 a patient-year: Ojemda, an oral drug for a rare childhood brain tumour, launched at $33,916 per 28 days (about $441,000 a year at list) and Komzifti, an oral drug for a form of AML, at $48,500 a month (about $582,000); a pill for an indolent cancer taken for years is likelier to price near Ojemda than Komzifti, and I take about $35,000 a month at list, less about 20% to payers and about 10% for doses held or interrupted (two-thirds of patients at 24 mg had a dose interruption). 387 x 45% x 1.75 x $0.30M = about $91M in the US, plus about 10% outside the US (Remix has French trial sites and is seeking European marking for the diagnostic, but no plan or partner) = about $100M. Patients already living with spread disease when the drug launches would add to the first years; I have not counted them in the peak. Range: about $50M (half the treated patients) to about $200M (Remix's own counts of more than 1,500 cases, 70% recurrence and 65% positive, two years on treatment and the backlog); a rebuild with slightly different steps gives about $110M. Cross-checks: Day One's purchase of Mersana for Emi-Le, with adenoid cystic carcinoma as the lead use, set sales milestones at $100M by 2032, $200M by 2035 and $300M by 2037 for that drug in all its uses; Ojemda sold $155.4M in 2025, its first full year, in a larger population. Kura's darlifarnib record in this tracker prices a salivary-gland cancer pill at about $170,000 a year net, a blend of US and five large European markets; at that price my estimate would be about $57M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 4,
+   "loeYear": 2039,
+   "loeBasis": "My blend of two cases. The composition-of-matter patent on REM-422 is issued only in Japan and Saudi Arabia (expiring 2041); in the US seven applications are pending, which would expire in 2041 to 2047 if granted (S-4/A and S-1, as of 16 Jul 2026). If a US patent issues from the family whose foreign members expire in 2041, sales would fall from about 2041, before any extension. If none issues, the drug relies on seven years of orphan exclusivity from approval (assumed at the start of 2029), to about 2036; the five-year new-chemical-entity exclusivity runs inside it. I put about 60% on a grant, because the family is already issued in Japan and Saudi Arabia and seven US applications are pending: 0.6 x 2041 + 0.4 x 2036 = 2039, the cautious figure. With 2041 the model value would be $8.19 a share, and with 2036 (both lines on orphan exclusivity alone) $5.94. Medicare could set a price for a small molecule from about the ninth year after approval (about 2038), but a drug approved only for rare diseases is excluded under the 2025 law, and both REM-422's uses are orphan (my inference; the company's view was not found), so I take no earlier date for it. Timeline: Phase 2 data about mid-2027 (guided), NDA as early as the second half of 2027 (guided), and a decision in 2028 on priority review or early 2029 on a standard one (my estimate; no FDA date). I take a launch at the start of 2029, which allows for the diagnostic to be approved with the drug; at 2030 the model value is $7.08 a share. Years to peak: 4, because patients are concentrated at a few centres and many are waiting for a drug.",
+   "remainingDevCostUSDm": 85,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 15,
+   "posRationale": "Base rate: 15, the tracker's base for a cancer cohort that has not yet read out (as on Zai Lab's, Verastem's and ORIC's lines); the tracker's cancer records at 45 to 48 (Celcuity, Bicara, Immatics, ORIC, Relay) are randomised Phase 3 trials, and halfway from 15 to them is about 31. Up: no approved drug; 4 of 7 biomarker-positive patients responded at 24 mg and 8 of 19 at 24 mg and above, against confirmed rates of 0% to 18% for the drugs used today, and none of 25 biomarker-negative patients, so the biomarker separates; responses are durable (median not reached, up to 19 months and more); progression-free survival 21 against 9 months by biomarker; only 7% grade 3 or worse effects at the dose; and the FDA agreed the single-arm design for potential registration, the dose, the response-rate endpoint and the biomarker as a potential companion diagnostic, with Fast Track and orphan designation. Down: seven patients at the chosen dose, of whom 4 responded: 2 confirmed at the cut-off, 1 confirmed after it and 1 unconfirmed that lasted 2 months; investigator-read in Phase 1 while the Phase 2 is read centrally, which cut rivoceranib's rate from 15.3% to 9.7%; response rate is a surrogate and the FDA only did not reject the possibility of an NDA, with no accelerated-approval or confirmatory-trial agreement disclosed, while a rival plans a placebo-controlled Phase 3 on the same target from the first quarter of 2027 (primary endpoint progression-free survival, survival secondary); the companion diagnostic must be approved with the drug; and a first filing by a small company with single-source makers. Result 30%. Against peers: Zai Lab's zocilurtatug (55%, a 60-patient registrational single-arm cohort at 40% with an FDA-supported path) has more patients and a firmer path; Relay's zovegalisib in vascular anomalies (47%) has no agreed path; Cellectar's iopofosine (40%, 24 patients, the FDA asking for a further trial) has read out. Next decisive event: the Phase 2 readout about mid-2027 showing a central-review response rate that clears today's drugs (about 30% or more with durable responses), which I put at 50%; approval after a good readout is then 60% (30/50). This line is -$34.5M on the model because it carries $85M of development cost at full weight; with approval certain it is worth $61.1M.",
+   "keyTrial": "ARIA (NCT06118086): Phase 1/2, open label, single arm, 7 US and 2 French sites, started 20 Dec 2023. Phase 1 dose escalation from 3 to 48 mg once daily in 69 patients (cut-off 24 Aug 2026); Phase 2 cohort of about 40 to 50 biomarker-positive patients (central assay for the MYB poison exon) with recurrent, metastatic or unresectable disease, measurable and progressing, at 24 mg; primary endpoint response rate by blinded independent central review (RECIST 1.1); secondary progression-free survival, duration of response, overall survival, disease control and safety; patient-reported outcomes in a subset at the FDA's suggestion.",
+   "efficacy": "Cut-off 24 Aug 2026 (ENA meeting, 19 Nov 2026; investigator-read, confirmed and unconfirmed partial responses counted): 24 mg biomarker-positive 4 of 7 (57%: 3 confirmed, one of them confirmed after the cut-off, and 1 unconfirmed that lasted 2 months); 24 mg and above 8 of 19 (42%); all doses 10 of 32 (31%), 8 of them confirmed; biomarker-negative 0 of 25. Median duration of response not reached, longest 19 months and ongoing; 9 of 10 responders treated 10 months or more. Progression-free survival, biomarker-positive against negative: median 21 against 9 months at all doses; at 24 mg and above not reached against 9 months, and 61% against 22% at 12 months (descriptive). Earlier cut-offs: 3 of 7 at 24 mg (43%, 2 confirmed) at 24 Apr 2026, the figure in many summaries; the ASCO abstract (cut-off 7 Jan 2026) gave the same 3 of 7 as 42%.",
+   "safety": "Phase 1, 69 patients: at 24 mg (n=15) every patient had a treatment-related side effect, 1 (7%) of grade 3 or worse (peripheral motor neuropathy), 2 (13%) related serious events, dose interruptions in 10 (67%), reductions in 1 and no discontinuations; at 38 and 48 mg grade 3 or worse effects rose to 67% and every patient starting at 30 mg or more was reduced to 24 mg. Across doses 5 of 69 stopped for side effects; the commonest grade 3 to 4 effects were low lymphocytes (10%) and anaemia (9%); grade 4 in 2 patients; no grade 5 effects and no dose-limiting toxicity. At 24 mg the most common effects were nosebleeds, fatigue and anaemia, all grade 1 to 2 (ASCO abstract).",
+   "evidenceGaps": "Seven patients at the chosen dose; no central review yet; no control group (progression-free survival is compared only with biomarker-negative patients); the Phase 2 enrolment beyond more than 60% on 8 Oct 2026 is not given; the date and minutes of the End-of-Phase-1 meeting, any agreement on accelerated approval and any confirmatory trial are not disclosed; no issued US patent; dates of the orphan and Fast Track designations not found; the share of patients with recurrent or spread disease who are tested and treated is not known; no peak-sales estimate by an analyst found.",
+   "nextCatalyst": "Phase 2 response and duration data about mid-2027, then an NDA as early as the second half of 2027 and a decision in 2028 or early 2029.",
+   "competition": "No drug is approved. Off-label drugs: lenvatinib 15.6% confirmed (5/32), rivoceranib 15.3% by investigators and 9.7% centrally (n=72, grade 3 or worse effects 70%), axitinib with avelumab 18%, axitinib alone 0% in a randomised trial, regorafenib 0%, dovitinib 6%, nivolumab with ipilimumab 5%, chemotherapy about 13%; apatinib's 46% in a Chinese trial is an outlier. Servier's Emi-Le (emiltatug ledadotin, a B7-H4 antibody-drug conjugate given by vein every four weeks, bought through Day One's purchase of Mersana): 46.9% in 32 patients with aggressive disease, all responses confirmed, median response 6.4 months and median progression-free survival 7.8 months, grade 3 or worse effects in 79%; breakthrough designation in May 2026 for solid or high-grade disease; the registry gives February 2027 as the primary completion of the whole Phase 1/2. Rgenta's RGT-61159 (private), an oral MYB splicing modulator like REM-422: 3 partial responses and 84.6% disease control in 39 patients with adenoid cystic or colorectal cancer; a 150-patient placebo-controlled Phase 3 with progression-free survival as its endpoint starts in the first quarter of 2027. Earlier: HitGen's HG146, AstraZeneca-supported puxitatug samrotecan, sacituzumab tirumotecan, enfortumab vedotin, zanzalintinib and others in investigator-led Phase 2 trials.",
+   "categoryName": "Adenoid cystic carcinoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Emi-Le (emiltatug ledadotin, Servier, Phase 2, breakthrough designation), RGT-61159 (Rgenta, Phase 3 from 2027), lenvatinib, rivoceranib and axitinib (off label), HG146 (HitGen, Phase 2), puxitatug samrotecan (AstraZeneca-supported, Phase 2).",
+   "risks": [
+    "Central review in the 50-patient Phase 2 gives a response rate well below the 57% seen in 7 patients",
+    "The FDA asks for a randomised trial, as Rgenta plans, before approval",
+    "Emi-Le reaches the market first in aggressive disease, or Rgenta's same-target pill, in a placebo-controlled Phase 3 planned from the first quarter of 2027, wins a label on progression-free survival",
+    "No US composition-of-matter patent issues, leaving seven years of orphan exclusivity",
+    "Testing for the biomarker is slow to spread, so fewer patients are found than the counts suggest",
+    "A raise of about $260M before launch at a low price"
+   ],
+   "sources": [
+    {
+     "name": "Remix release: REM-422 data at the EORTC-NCI-AACR (ENA) symposium (8-K exhibit 99.1)",
+     "date": "2026.11.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1787297/000114036126044811/ef20085895_ex99-1.htm"
+    },
+    {
+     "name": "ENA 2026 late-breaking oral presentation slides (cut-off 24 Aug 2026)",
+     "date": "2026.11.19",
+     "url": "https://www.remixtx.com/wp-content/uploads/2023/11/ENA26-0415.pdf"
+    },
+    {
+     "name": "Passage Bio Form S-4/A Amendment No. 4 (Remix's business, FDA meeting, patents)",
+     "date": "2026.10.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001787297/000114036126039151/ny20077915x12_s4a.htm"
+    },
+    {
+     "name": "Remix Form S-1 (resale registration)",
+     "date": "2026.12.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/rmtx-20261218.htm"
+    },
+    {
+     "name": "ASCO 2026 abstract: REM-422 final dose-escalation results (Tempus publication page)",
+     "date": "2026.05.21",
+     "url": "https://www.tempus.com/publications/clinical-activity-of-rem-422-a-myb-mrna-degrader-in-recurrent-metastatic-adenoid-cystic-carcinoma-final-results-from-the-phase-1-2-dose-escalation-cohort/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06118086 (ARIA)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06118086"
+    },
+    {
+     "name": "Remix release: merger closed (8-K exhibit 99.1)",
+     "date": "2026.11.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001787297/000119312526482130/d191677dex991.htm"
+    },
+    {
+     "name": "OncLive: Emi-Le in aggressive adenoid cystic carcinoma at ASCO 2026 (secondary source)",
+     "date": "2026.06.16",
+     "url": "https://www.onclive.com/view/emiltatug-ledadotin-elicits-responses-in-aggressive-adenoid-cystic-carcinoma"
+    },
+    {
+     "name": "Targeted Oncology: Rgenta aligns with the FDA on a Phase 3 of RGT-61159 (secondary source)",
+     "date": "2026.10.22",
+     "url": "https://www.targetedonc.com/view/rgenta-phase-3-alignment-rgt-61159-adenoid-cystic-carcinoma"
+    },
+    {
+     "name": "Day One acquisition of Mersana (8-K exhibit 99.2, CVR terms)",
+     "date": "2025.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1845337/000110465925110812/tm2531072d1_ex99-2.htm"
+    },
+    {
+     "name": "Day One 8-K: Ojemda approval and price",
+     "date": "2024.04.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1845337/000119312524108544/d812370d8k.htm"
+    },
+    {
+     "name": "Kura 8-K: Komzifti approval and price",
+     "date": "2025.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312525280255/d159173d8k.htm"
+    },
+    {
+     "name": "Lenvatinib in adenoid cystic carcinoma, J Clin Oncol",
+     "date": "2019.06.20",
+     "url": "https://doi.org/10.1200/JCO.18.01859"
+    },
+    {
+     "name": "Rivoceranib in recurrent or metastatic adenoid cystic carcinoma, Clin Cancer Res",
+     "date": "2023.10.01",
+     "url": "https://doi.org/10.1158/1078-0432.CCR-23-1030"
+    },
+    {
+     "name": "Adenoid cystic carcinoma of the head and neck in SEER, Cancer",
+     "date": "2012.09.15",
+     "url": "https://doi.org/10.1002/cncr.27408"
+    }
+   ]
+  },
+  {
+   "id": "rem-422-aml-hr-mds",
+   "drug": "REM-422",
+   "brand": "none yet",
+   "codes": "REM-422",
+   "indication": "Relapsed or refractory acute myeloid leukaemia and higher-risk myelodysplastic syndromes",
+   "modality": "small molecule (oral)",
+   "target": "MYB mRNA",
+   "mechanism": "The same pill: it lowers MYB, which the company says is overexpressed in nearly all AML with the poison exon present, so no biomarker selection is planned. Bone-marrow MYB messenger RNA fell as the dose rose.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 dose escalation (NCT06297941, open label, single arm, 5 US and 4 French sites, started 26 Apr 2024, 100 patients estimated) is ongoing: 62 patients treated at 1 to 30 mg by 22 Feb 2026. A recommended dose and top-line data are guided for about mid-2027, followed by a dose expansion of up to 125 patients. The registry gives primary completion on 31 Jul 2027 and study completion on 30 Mar 2028. No registrational trial is planned yet.",
+   "designations": "FDA orphan drug designation in AML (date not found); nothing found for MDS.",
+   "rights": "Wholly owned worldwide, as for the adenoid cystic carcinoma use; no royalties or milestones owed are disclosed.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "US only (see the peak-sales basis), sold by Remix: a pill with a low cost of goods, but leukaemia is treated by haematologists, a different audience from the salivary-gland cancer centres, so it needs its own small field force. I use 50%, the margin this tracker uses for Syndax's revumenib in the same setting; Kura's ziftomenib is at 28% because Kura shares profits with Kyowa Kirin.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate; no published figure. Remix says about 25,000 US patients with AML or high-blast MDS are treatable (its own claim; Kura's record in this tracker uses about 21,000 US AML cases a year). REM-422 would first be used in relapsed or refractory disease after other drugs; I assume it reaches about 1,500 US patients a year, about 6% of Remix's count, for about five months at about $40,000 a month net (Komzifti lists at $48,500 a month; Syndax's record uses about $300,000 a patient-year for revumenib): 1,500 x 5 x $0.04M = $300M. Against the evidence: the two menin inhibitors sold in the same relapsed setting run at about $243M (Revuforj, third quarter of 2026 times four) and about $56M (Komzifti) a year, both in genetically defined groups; REM-422 needs no marker but has shown no response counts. Outside the US left out (no plan or partner; French sites only). Launch about mid-2031: a recommended dose in mid-2027, an expansion of up to 125 patients to 2029 and a filing about 2030 if the expansion is registrational (my estimate). Five years to peak.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 5,
+   "loeYear": 2039,
+   "loeBasis": "Same molecule and patents as the adenoid cystic carcinoma line; orphan exclusivity in AML would run seven years from a 2031 approval, to about 2038, so the line takes the same blended year, 2039. The rare-disease exclusion from Medicare price-setting would apply only while every approved use is an orphan use (my inference).",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 7,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate from Phase 1 about 10% (rnpv-daily-prompt.md). Up: complete remissions (with and without full count recovery) and marrow responses were seen at several doses in heavily treated patients; the marrow MYB message fell with dose; one dose-limiting toxicity in 62 patients; orphan designation. Down: the response counts are not disclosed in text and the data have not been presented at a meeting; no recommended dose; single-agent drugs in unselected relapsed AML have rarely succeeded; related serious events included differentiation syndrome and colitis, and 19% had grade 3 or worse related effects; the menin inhibitors and venetoclax combinations already serve much of this setting. I put approval at 7%. Next decisive event: the recommended dose and top-line data about mid-2027, which I put at 45% to show counted remissions that justify a registrational expansion; approval after that is about 16%. The line is -$3.0M on the model because the engine charges $80M of development at its weight for an early drug; with approval certain it is worth $158.6M. The stress test counts it at nothing.",
+   "keyTrial": "NCT06297941: Phase 1, open label, single arm, dose escalation in relapsed or refractory AML and higher-risk MDS (62 patients at 1 to 30 mg by 22 Feb 2026), then expansion of up to 125 patients; secondary endpoints complete remission, response and its duration (AML by modified IWG 2003, MDS by IWG 2023).",
+   "efficacy": "Cut-off 22 Feb 2026 (S-4/A): responses of the types complete remission, complete remission with incomplete count recovery, morphologic complete remission with incomplete recovery and morphologic leukaemia-free state were seen at various doses; the counts appear only in a table image that the researchers could not read. MYB messenger RNA in the marrow fell with dose.",
+   "safety": "62 patients: one dose-limiting toxicity (raised ALT at 6 mg; the cohort was expanded without another); grade 3 or worse related effects in 12 (19.4%), most in the 30 mg starting group; related serious events in 2 (colitis and differentiation syndrome, both grade 3); no deaths judged related. Effects in more than 10%: fatigue, diarrhoea, nosebleeds, pneumonia, low appetite, breathlessness, febrile neutropenia and nausea.",
+   "evidenceGaps": "No response counts by dose; no recommended dose; no meeting presentation; no data in MDS on their own; no comparison with menin inhibitors or venetoclax regimens; no regulatory discussion of a registrational path disclosed.",
+   "nextCatalyst": "Recommended dose and top-line data about mid-2027.",
+   "competition": "Relapsed or refractory AML: menin inhibitors Revuforj (revumenib, Syndax; $60.7M of net sales in the third quarter of 2026) and Komzifti (ziftomenib, Kura; $13.9M in the third quarter), venetoclax combinations, FLT3 and IDH inhibitors and hypomethylating agents. Remix names Kura, Syndax, Taiho, Janssen, Ipsen and Aptose as competitors.",
+   "categoryName": "Relapsed or refractory AML",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Revuforj (revumenib, Syndax), Komzifti (ziftomenib, Kura), venetoclax with azacitidine, gilteritinib, ivosidenib and olutasidenib.",
+   "risks": [
+    "Response rates at the recommended dose too low to justify a registrational expansion",
+    "Differentiation syndrome or infections limit dosing",
+    "Money is short: the expansion competes with the adenoid cystic carcinoma launch for cash"
+   ],
+   "sources": [
+    {
+     "name": "Passage Bio Form S-4/A Amendment No. 4 (Remix's business, AML data to 22 Feb 2026)",
+     "date": "2026.10.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001787297/000114036126039151/ny20077915x12_s4a.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06297941 (AML and higher-risk MDS Phase 1)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT06297941"
+    },
+    {
+     "name": "Syndax 10-Q for the quarter ended 30 Sep 2026 (Revuforj sales)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/sndx-20260930.htm"
+    },
+    {
+     "name": "Kura 10-Q for the quarter ended 30 Sep 2026 (Komzifti sales)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455455/kura-20260930.htm"
+    },
+    {
+     "name": "Kura 8-K: Komzifti approval and price",
+     "date": "2025.11.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312525280255/d159173d8k.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Remix 8-K: completion of the merger with Passage Bio (share count, holders, lock-ups, auditor change)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677d8k.htm"
+  },
+  {
+   "name": "Remix release: merger closed (8-K exhibit 99.1)",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001787297/000119312526482130/d191677dex991.htm"
+  },
+  {
+   "name": "Remix interim financial statements to 30 Sep 2026 (8-K exhibit 99.2)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677dex992.htm"
+  },
+  {
+   "name": "Remix MD&A for the nine months to 30 Sep 2026 (8-K exhibit 99.3; runway, R&D by programme)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001787297/000119312526482130/d191677dex993.htm"
+  },
+  {
+   "name": "Unaudited pro forma combined financial information (8-K exhibit 99.4; pro forma cash and shares)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677dex994.htm"
+  },
+  {
+   "name": "Prospectus supplement no. 1 (424B3) attaching the closing 8-K",
+   "date": "2026.12.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482852/d191677d424b3.htm"
+  },
+  {
+   "name": "Merger prospectus (424B3; contingent value rights, Remix 2025 statements)",
+   "date": "2026.10.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000114036126039280/ny20077915x14_424b3.htm"
+  },
+  {
+   "name": "Passage Bio Form S-4/A Amendment No. 4 (Remix's business, FDA meeting, patents, AML data)",
+   "date": "2026.10.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001787297/000114036126039151/ny20077915x12_s4a.htm"
+  },
+  {
+   "name": "Passage Bio Form S-4/A Amendment No. 1 (fairness opinion and deal comparisons)",
+   "date": "2026.09.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001787297/000114036126035517/ny20077915x3_s4a.htm"
+  },
+  {
+   "name": "Remix Form S-1 (resale registration; business, risk factors)",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/rmtx-20261218.htm"
+  },
+  {
+   "name": "Remix Form S-1 filing fee exhibit (6,473,785 shares, 4,118,234 pre-funded warrants)",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/rmtx-exfiling_fees.htm"
+  },
+  {
+   "name": "Remix Form S-1 financial notes (XBRL report page: going concern, merger, financings)",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/R7.htm"
+  },
+  {
+   "name": "Remix Form S-1 financial notes (XBRL report page: Roche and Janssen collaborations)",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/R15.htm"
+  },
+  {
+   "name": "Remix Form S-1 financial notes (XBRL report page: income taxes and loss carryforwards)",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/R23.htm"
+  },
+  {
+   "name": "Remix Form S-1 financial notes (XBRL report page: stock options)",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/R75.htm"
+  },
+  {
+   "name": "Passage Bio 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000110465926124783/pasg-20260930x10q.htm"
+  },
+  {
+   "name": "Passage Bio 8-K: FDA requires a randomised trial for PBFT02; strategic review",
+   "date": "2026.04.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000110465926045219/tm2612152d1_8k.htm"
+  },
+  {
+   "name": "Passage Bio 8-K: preliminary cash and runway",
+   "date": "2026.01.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000110465926002696/tm262847d1_8k.htm"
+  },
+  {
+   "name": "Schedule 13G filed for one of the large holders (example of the filings of 2 Dec 2026)",
+   "date": "2026.12.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000201554526000002/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "SEC EDGAR filing list for CIK 1787297 (formerly Passage Bio)",
+   "date": "2026.12.18",
+   "url": "https://data.sec.gov/submissions/CIK0001787297.json"
+  },
+  {
+   "name": "Remix release: REM-422 data at the EORTC-NCI-AACR (ENA) symposium (8-K exhibit 99.1)",
+   "date": "2026.11.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000114036126044811/ef20085895_ex99-1.htm"
+  },
+  {
+   "name": "ENA 2026 late-breaking oral presentation slides (cut-off 24 Aug 2026)",
+   "date": "2026.11.19",
+   "url": "https://www.remixtx.com/wp-content/uploads/2023/11/ENA26-0415.pdf"
+  },
+  {
+   "name": "ASCO 2026 abstract: REM-422 final dose-escalation results (Tempus publication page)",
+   "date": "2026.05.21",
+   "url": "https://www.tempus.com/publications/clinical-activity-of-rem-422-a-myb-mrna-degrader-in-recurrent-metastatic-adenoid-cystic-carcinoma-final-results-from-the-phase-1-2-dose-escalation-cohort/"
+  },
+  {
+   "name": "Remix ASCO 2026 data release (BioSpace copy; secondary source)",
+   "date": "2026.05.21",
+   "url": "https://www.biospace.com/press-releases/remix-therapeutics-announces-positive-data-from-phase-1-2-aria-study-of-first-in-class-myb-mrna-degrader-rem-422-in-patients-with-adenoid-cystic-carcinoma-acc-at-the-american-society-of-clinical-oncology-annual-meeting-2026"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06118086 (ARIA)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06118086"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06297941 (AML and higher-risk MDS Phase 1)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT06297941"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05377996 (Emi-Le Phase 1/2, EMBLEM-1)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT05377996"
+  },
+  {
+   "name": "OncLive: Emi-Le in aggressive adenoid cystic carcinoma at ASCO 2026 (secondary source)",
+   "date": "2026.06.16",
+   "url": "https://www.onclive.com/view/emiltatug-ledadotin-elicits-responses-in-aggressive-adenoid-cystic-carcinoma"
+  },
+  {
+   "name": "Targeted Oncology: breakthrough designation for Emi-Le in adenoid cystic carcinoma (secondary source)",
+   "date": "2026.05.12",
+   "url": "https://www.targetedonc.com/view/fda-grants-breakthrough-therapy-designation-to-emiltatug-ledadotin-for-adenoid-cystic-carcinoma"
+  },
+  {
+   "name": "Rgenta release: RGT-61159 data at ASCO 2026 (BioSpace copy)",
+   "date": "2026.05.21",
+   "url": "https://www.biospace.com/press-releases/rgenta-therapeutics-presents-positive-preliminary-data-from-ongoing-phase-1a-b-clinical-trial-of-rgt-61159-in-patients-with-adenoid-cystic-carcinoma-and-colorectal-cancer-at-the-2026-asco-meeting"
+  },
+  {
+   "name": "Targeted Oncology: Rgenta aligns with the FDA on a Phase 3 of RGT-61159 (secondary source)",
+   "date": "2026.10.22",
+   "url": "https://www.targetedonc.com/view/rgenta-phase-3-alignment-rgt-61159-adenoid-cystic-carcinoma"
+  },
+  {
+   "name": "Day One acquisition of Mersana (8-K exhibit 99.2, CVR terms)",
+   "date": "2025.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1845337/000110465925110812/tm2531072d1_ex99-2.htm"
+  },
+  {
+   "name": "BioPharma Dive: Day One to buy Mersana for its ACC drug (secondary source)",
+   "date": "2025.11.13",
+   "url": "https://www.biopharmadive.com/news/day-one-acquire-mersana-adc-adenoid-cystic-carcinoma/805392/"
+  },
+  {
+   "name": "BioSpace: Servier to buy Day One for $2.5B (secondary source; Ojemda 2025 sales)",
+   "date": "2026.03.06",
+   "url": "https://www.biospace.com/business/servier-adds-to-childhood-brain-tumor-portfolio-with-2-5b-day-one-buy"
+  },
+  {
+   "name": "Day One 8-K: Ojemda approval and price",
+   "date": "2024.04.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1845337/000119312524108544/d812370d8k.htm"
+  },
+  {
+   "name": "Kura 8-K: Komzifti approval and price",
+   "date": "2025.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312525280255/d159173d8k.htm"
+  },
+  {
+   "name": "SpringWorks 8-K: Gomekli approval and price",
+   "date": "2025.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1773427/000110465925011644/tm256289d1_8k.htm"
+  },
+  {
+   "name": "Kura 10-Q for the quarter ended 30 Sep 2026 (Komzifti sales)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455455/kura-20260930.htm"
+  },
+  {
+   "name": "Syndax 10-Q for the quarter ended 30 Sep 2026 (Revuforj sales)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/sndx-20260930.htm"
+  },
+  {
+   "name": "Lenvatinib in adenoid cystic carcinoma, J Clin Oncol",
+   "date": "2019.06.20",
+   "url": "https://doi.org/10.1200/JCO.18.01859"
+  },
+  {
+   "name": "Rivoceranib in recurrent or metastatic adenoid cystic carcinoma, Clin Cancer Res",
+   "date": "2023.10.01",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-23-1030"
+  },
+  {
+   "name": "Axitinib with avelumab in adenoid cystic carcinoma, J Clin Oncol",
+   "date": "2023.01.01",
+   "url": "https://doi.org/10.1200/JCO.22.02221"
+  },
+  {
+   "name": "Axitinib against observation in adenoid cystic carcinoma (randomised Phase 2), Clin Cancer Res",
+   "date": "2021.01.01",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-21-1061"
+  },
+  {
+   "name": "Regorafenib in adenoid cystic carcinoma, Clin Cancer Res",
+   "date": "2024.01.01",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-24-1064"
+  },
+  {
+   "name": "Adenoid cystic carcinoma of the head and neck in SEER, Cancer",
+   "date": "2012.09.15",
+   "url": "https://doi.org/10.1002/cncr.27408"
+  },
+  {
+   "name": "Rare salivary gland cancers in Europe (RARECARE), Eur J Cancer",
+   "date": "2012.01.01",
+   "url": "https://doi.org/10.1016/j.ejca.2011.08.021"
+  },
+  {
+   "name": "Analyst ratings and targets (stockanalysis.com; secondary source)",
+   "date": "2026.12.15",
+   "url": "https://stockanalysis.com/stocks/rmtx/forecast/"
+  },
+  {
+   "name": "StockTitan RMTX news list (secondary source)",
+   "date": "2026.12.18",
+   "url": "https://www.stocktitan.net/news/RMTX/"
+  }
+ ],
+ "researchNotes": "Researched on request on 18 Dec 2026 from three fact files (finances; drugs, trials, regulation and patents; markets, rivals and prices) compiled that day from SEC filings of Remix and of Passage Bio, its legal predecessor, Remix releases and meeting slides, ClinicalTrials.gov, rivals' filings and releases, and PubMed. Trade-press and data-aggregator pages are secondary sources and are marked so. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%): adenoid cystic carcinoma -$34.5M ($61.1M if approved), AML and MDS -$3.0M ($158.6M if approved); drugs -$37.5M; plus cash $92.5M = equity $55.0M; $7.48 per diluted share (-81% against $38.94; -78% against the 17 Dec close of $34.03 and -77% against $32.90 on 18 Dec). After costs $3.90 (-90%); stress test $5.10 (-87%); stress test after costs $3.05 (-92%); every approval certain $42.47 ($30.04 after costs). Sensitivities (value per share: model, after costs, stress test, both): adenoid cystic carcinoma certain $20.49, $12.96, $11.61, $8.79; failing $1.91, $0.86, $2.32, $0.75; odds 38% $8.97, $4.82, $5.85, $3.68; odds 20% $5.63, $2.81, $4.18, $2.27; peak $50M $4.70, $2.29, $3.71, $1.88; peak $125M $8.88, $4.76, $5.80, $3.64; peak $200M $13.06, $7.52, $7.89, $5.46; development cost $100M $5.67, $2.84, $3.29, $2.16; staged Phase 2 $10.15, $5.58, $12.59, $3.87; exclusivity 2041 in adenoid cystic carcinoma $8.19, $4.33, $5.46, $3.35; 2036 (both lines on orphan exclusivity alone) $5.94, $2.99, $4.40, $2.41; cash $96.9M $8.08, $4.26, $5.70, $3.35; cash $105.1M $9.20, $4.96, $6.82, $3.95; cash $76M $5.24, $2.59, $2.86, $1.96. Model value only: leukaemia line at zero $7.89; launch a year later $7.08 (both lines a year later $6.74); margin 8 points higher $8.34 and lower $6.63; no published peak-sales estimate exists to test, and no royalty is assumed. The price equals the model value at about $664M of peak sales in adenoid cystic carcinoma and the value after costs at about $1,033M; the mean analyst target of $55 needs about $952M; with approval certain the price needs about $199M. Decisions on the points set for this record, in order. (1) Shares: the 3,092,543 common shares come from the closing 8-K and the 424B3 of 30 Nov 2026 (count at 24 Nov 2026) and the 4,118,234 pre-funded warrants from the S-1 fee exhibit of 18 Dec 2026; the pieces issued to former Remix holders, the financing investors and former Passage holders add up to both figures, and the preferred stock and notes converted into them at closing, so I take 7,210,777 basic and about 7.35M diluted. The doubt that remains is small: no count after 24 Nov 2026 was found, the option exchange ratio is approximate and grants made at closing are unknown. (2) Cash: $92.5M, the position at closing on the 30 Sep 2026 balance sheet adjusted for the financing and one-off payments ($29.264M + $65.226M + $10.6M - $10.587M - $2.046M); the pro forma table's $96.9M and the MD&A's $105.1M reconcile with it and are given as sensitivities; spending since 30 Sep 2026 is not deducted. No debt. (3) Price history: every price before 25 Nov 2026 is Passage Bio's, adjusted for the 1-for-6 split; the 52-week high of $120.00 (January 2026), the low of $19.74, the 46% fall on 20 Apr 2026 (the FDA asked Passage for a randomised trial of its gene therapy) and the other large 2026 moves say nothing about Remix. Since listing the shares rose from $26.31 on 30 Nov to $38.94 on 16 Dec 2026, including 27.9% on 2 Dec (cause not found) and two analyst initiations at $55 (9 and 15 Dec), then fell to $34.03 on 17 Dec and $32.90 on 18 Dec, around the filing of a resale registration for 6.47M shares, 90% of the count (the link is my inference). The float is small: 3.09M common shares, most held by funds under lock-up. (4) What is not Remix's: the Gemma proceeds that feed the former Passage holders' rights get no value; the 2026 revenue of $46.2M is mostly a non-cash release of Janssen deferred revenue ($36.8M) and Roche deferred revenue ($9.4M); the Roche deal covers only undisclosed platform targets, not REM-422, and no payment can be dated, so nothing is counted. (5) Results: the latest cut-off is 24 Aug 2026 (4 of 7 at 24 mg, 8 of 19 at 24 mg and above, 0 of 25 biomarker-negative); the 43% in many summaries is the April cut-off. The odds are set for a single-arm trial of about 50 patients read centrally. (6) Patients and price: built from patients whose cancer has recurred or spread and who carry the biomarker, on the lower outside incidence count (about 1,300 against Remix's more than 1,500), priced near Ojemda rather than Komzifti. (7) Protection: no US composition-of-matter patent has issued; the loss-of-exclusivity year blends 2041 (if granted) and 2036 (orphan exclusivity alone). (8) Rivals: Emi-Le and RGT-61159 are in the share REM-422 wins and in the odds. How nothing is counted twice: the leukaemia line uses only patients with AML or MDS, none of whom are in the salivary-gland line; the two lines share the patent clock but not patients or development cost; the confirmatory trial, NDA, validation and diagnostic work are in the adenoid cystic carcinoma line's $85M and not in the yearly spending; the REM-422 share of unallocated research staff and facilities (about 40%) is in the lines and the rest in the spending; selling cost after launch is in the margin and only pre-launch selling is in the spending; the risk that the trial fails is in the odds, not in the peak; stock compensation is charged once, in the spending. First-pass screen: there is no row for Remix or Passage Bio in data/src/value/firstpass.json, so there is nothing to compare. The list the tracker's owner gave on 18 Dec 2026 put the market value at about $229M; at $38.94 it is $280.8M with the pre-funded warrants and $120.4M on common shares alone, and $229M matches about $31.8 a share on the full count. Small disagreements between sources: the S-1 is dated 17 Dec 2026 in one fact file and 18 Dec in another (its file name carries 18 Dec); the registry calls ARIA Phase 1/2 and gives a 6-month progression window where the company's slide gives 12 months; the ASCO abstract gives 3 of 7 as 42% (it is 43%); the MD&A once says the Janssen agreement ended in July (it ended on 30 Aug 2026); and the S-4/A says patent term extension has been awarded on REM-422, which cannot be true before approval and looks like a drafting error. Not found, and it matters: response counts by dose in AML; the date and minutes of the End-of-Phase-1 meeting and any agreement on accelerated approval or a confirmatory trial; Phase 2 enrolment after 8 Oct 2026; an issued US patent and the company's view of when exclusivity ends; the number of US patients living with recurrent or spread disease and the share tested; any analyst peak-sales estimate; Remix's quarterly figures and a share count after closing; management's projections in the merger prospectus (not reached by the reader). Second check, 18 Dec 2026 (two first checks, then a review in Fable): two checkers, one on the commercial inputs and one on the odds, costs and cash, went through the record, and a reviewer on a different model weighed their findings and opened the closing 8-K of 30 Nov 2026 and its exhibits 99.3 and 99.4. The rule: the more cautious figure wins a tie, and a change that raises the value needs at least medium confidence and an opened source that supports the figure itself. Changed: cash from $81.3M to $92.5M, the position at closing on the tracker's measure ($29.264M + $65.226M of net financing + $10.6M of net cash from Passage - $10.587M of Remix deal costs - $2.046M of note costs); the pro forma table's $96.9M and the MD&A's $105.1M reconcile with it, and the earlier deduction for spending since 30 Sep 2026 is dropped because the tracker makes none. Odds of approval in adenoid cystic carcinoma from 38% to 30% and of a good readout from 55% to 50% (base rate now 15, the tracker's base for a cancer cohort not yet read; the earlier 45 came from randomised Phase 3 records; the filing catalyst from 50% to 45%). Peak sales from $125M to $100M (a 45% share in place of 55%). Yearly spending from $44M to $46M (general cost about $20M). Raise from $230M to $260M (a schedule from 30 Sep 2026 with no launch profit credited). Values: model $9.21 to $7.48, after costs $4.75 to $3.90, stress test $5.21 to $5.10, both $3.27 to $3.05. Text corrected: the 4 responders at 24 mg are three confirmed (one after the cut-off) and one unconfirmed; 1 of 15 had a grade 3 or worse related effect and 2 of 15 related serious events; the FDA's words are a potential companion diagnostic and a design for potential registration; Rgenta's Phase 3 is planned for the first quarter of 2027, not running, with progression-free survival primary; Cellectar, not Clarus, and Relay's path is not agreed; a small Letter Warrant of 2024 was assumed; the quarterly cash use of about $13M is flattered by payables and a Roche payment (about $16.5M underlying); Emi-Le's pivotal cohort has started dosing. Not taken: exclusivity to 2041 ($8.19 a share), because no opened source shows a US grant; development cost of $100M in adenoid cystic carcinoma ($5.67), because a rebuild gives about $80M; cash of $78M after spending since September ($5.51), because the tracker does not deduct it. Costs: nothing is counted twice or left out; stock compensation is charged at a private company's $1.6M a year and will rise (at $54M a year in all, $3.28 after costs). Dilution: 34.7M new shares at the model value of $7.48, 4.7 times today's count. Stress test: the leukaemia line is dropped and adenoid cystic carcinoma taken at 20% odds with its cost in full (-$55.0M), leaving $37.5M of the cash. With every approval certain the value is $42.47 (+9%), $30.04 after costs. The value after costs equals the price only at 7.78 times both peaks ($778M and $2,333M). The engine charges the adenoid cystic carcinoma cost in full, though about $63M of the $85M is spent only after a good readout; at the expected cost the value would be near $11; this was not worked around. Checked again at the primary source on 18 Dec 2026, when the changes were applied: the pro forma cash table (exhibit 99.4: $29,264K, $20,160K, -$2,046K, $65,226K, -$10,587K, -$5,155K, total $96,862K), the MD&A's $105.1M and its parts and the runway into the first quarter of 2028 (exhibit 99.3), the 3,092,543 common shares and the 3,131,361 and 986,873 pre-funded warrants (closing 8-K), and the 4 of 7 responders with three confirmed, one after the cut-off (ENA release of 19 Nov 2026). All held. Not re-checked: the S-1 of 18 Dec 2026 (over 10 MB: no share, option or cash figure after closing and no enrolment update read); option grants at closing and the option count after the merger; the FDA meeting's wording in the S-4/A and the ENA slides (read through the fact files only); US patent status; Servier's own release and Rgenta's Phase 3 (secondary sources); whether Passage's net cash at closing was the assumed $10.6M; twelve Forms 4 of 25 Nov 2026. No web search was used, and the filings were read with a page-fetch tool.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares have traded as RMTX only since 25 Nov 2026; the 52-week high of $120 and the falls earlier in 2026 belong to Passage Bio. At $38.94 the market value is $280.8M on 7.21M shares (common and pre-funded warrants), $188.3M more than the $92.5M of cash at closing, and the company will also spend money the drug lines do not carry, which the model puts at $150.9M in present value. The market therefore pays about $339M for REM-422. The model puts the adenoid cystic carcinoma use at -$34.5M (it would be worth $61.1M if approval were certain) and the leukaemia use at -$3.0M, which with cash gives $7.48 per diluted share, -81% against the price. The price needs about $664M of peak sales in adenoid cystic carcinoma at 30% odds, or about $199M with approval certain, against the $100M estimated from patients. The two analysts' $55 target needs about $952M.",
+  "marketFears": [
+   "The 57% response rate rests on 7 patients and may fall when the Phase 2 is read by central review",
+   "The FDA may not grant accelerated approval on a single-arm trial while a rival plans a placebo-controlled Phase 3 on the same target from the first quarter of 2027",
+   "The market is small: about 1,300 to 1,500 new US cases a year, of which about 60% recur and 60% to 65% carry the biomarker",
+   "Servier's Emi-Le has a similar response rate and breakthrough designation",
+   "Cash lasts only into early 2028 and a launch needs much more; 90% of the shares are registered for resale and the lock-up ends about May 2027"
+  ],
+  "closesGap": [
+   {
+    "event": "Phase 2 enrolment complete (guided by the end of 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "Lock-up ends for about 99% of former Remix holders (my arithmetic)",
+    "date": "2027-05-23"
+   },
+   {
+    "event": "Phase 2 response and duration data by central review (guided about mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "AML and MDS recommended dose and top-line data (guided about mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Equity raise after the readout (my estimate)",
+    "date": "2027-07-15"
+   },
+   {
+    "event": "NDA submission (guided as early as the second half of 2027)",
+    "date": "2027-11-30"
+   },
+   {
+    "event": "FDA filing decision and review type (estimated)",
+    "date": "2028-01-31"
+   }
+  ],
+  "trapRisks": [
+   "The central-review response rate in about 50 patients comes in near 20%: with approval odds of 20% the model value is $5.63 a share, and with the use failing $1.91.",
+   "The FDA asks for a randomised trial, which would push a launch out by several years: a launch only one year later already takes the model value to $7.08.",
+   "The raise of about $260M is made at or below today's price before any approval; on the model the new shares would outnumber today's several times over.",
+   "No US composition-of-matter patent issues and sales fall at the end of orphan exclusivity, about 2036.",
+   "Selling by holders after the lock-up ends about May 2027, with 6.47M shares registered for resale against 3.09M common shares outstanding."
+  ],
+  "financing": "Cash is about $92.5M at closing (Remix's $29.3M at 30 Sep 2026, plus $65.2M net from the $70.0M financing of 24 Nov 2026 and $10.6M of net cash from Passage, less $10.6M of Remix deal costs and $2.0M of note costs), with no debt; spending since 30 Sep 2026 is not deducted. The financing investors paid about $47.5 a share after the merger ($1.3861 a share before it, at the exchange ratio of 0.0292; closing 8-K). The company says the cash lasts into the first quarter of 2028 and that a launch needs substantially more. Remix's operating cash use was $64.1M in 2025 and about $13M a quarter in 2026, but that figure is flattered by a $9.3M rise in payables and accruals and $8.0M received from Roche; cost less stock compensation, depreciation and about $4M of merger fees is about $16.5M a quarter. On the inputs the company needs about $350.7M from 30 Sep 2026 to the start of 2031 (corporate cost and research outside REM-422 of $44.4M a year without stock compensation for 4.25 years, development of $85M in adenoid cystic carcinoma and about $71.3M in leukaemia by then, and $5.7M of REM-422 cost before the valuation date), against $92.5M of cash: a gap of about $258M, taken as $260M, with no launch profit credited. Roche's milestones could reduce it but none can be dated. The tracker counts the new shares at the model value of $7.48 a share, because that is below the price: about 34.7M new shares, 4.7 times today's diluted count (about 6.7M at $38.94).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $55.0M, or $7.48 per diluted share (7.35M shares), against the $38.94 price, a gap of -81%; after $46M a year of corporate cost, outside research and pre-launch selling to the start of 2031 and a $260M raise it is $3.90 (-90%); the stress test gives $5.10 (-87%) and both together $3.05 (-92%). Even with adenoid cystic carcinoma approval certain the model value is $20.49 (-47%), and with twice the modelled sales $13.06. Only with every approval certain does the model reach $42.47, and $21.57 of that is the leukaemia use, still in dose-finding. The price needs about $664M of peak sales in a cancer where the bottom-up count gives $100M and Remix's own higher counts about $200M, so the market is paying for more than the evidence in 7 patients supports, for the leukaemia use or for the platform, which the tracker does not value. The shares are not below cash ($12.59 a share); at the later closes of $34.03 and $32.90 the gap is about -78% and -77%."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "REM-422, oral MYB mRNA degrader, biomarker-positive adenoid cystic carcinoma",
+  "reason": "The value rests on one drug without controlled proof: REM-422's case is 7 patients at the chosen dose in a single-arm Phase 1, with a cleaner signal than any drug used today and a biomarker that separates responders, but no randomised data, no central read and no agreed accelerated-approval path. The market is small (a few hundred patients a year in the US on my count), two rivals are close, no US composition-of-matter patent has issued, and the second use, in leukaemia, is still in dose-finding. Graded Unproven; Short-lived was considered because exclusivity may end about 2036 if no patent issues, but the pending US applications run to 2041 to 2047.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "A central-review response rate in the Phase 2 well below the 57% seen in 7 patients",
+   "Emi-Le (Servier) first to market in aggressive disease, and Rgenta's same-target pill, with a placebo-controlled Phase 3 planned from the first quarter of 2027 (primary endpoint progression-free survival, survival secondary)",
+   "No US composition-of-matter patent, leaving seven years of orphan exclusivity from approval",
+   "Dilution: about $260M to raise before launch against a market value of $281M"
+  ],
+  "checked": true,
+  "_checkNote": "Kept at Unproven by both checks: the value rests on one drug without controlled proof, 7 patients at the chosen dose read by the investigators. Exclusivity stays at 2039, the cautious blend; 2041 was proposed and not taken because no US composition-of-matter patent has issued. Rgenta's Phase 3 is now described as planned from the first quarter of 2027, with progression-free survival as its primary endpoint, and the raise as $260M."
+ },
+ "spending": {
+  "date": "2026-12-18",
+  "checked": true,
+  "annualUSDm": 46,
+  "annualBasis": "My estimate, from Remix's statements in the closing 8-K. General and administrative: $15.1M in 2025 and $15.9M in the first nine months of 2026, which included merger and financing fees; about $20M a year as a listed company (the 2026 rate without merger fees, about $15.9M a year, plus about $4M of listing, insurance and reporting cost; Passage's own costs end). Research outside the modelled drugs: other preclinical programmes $4.3M in nine months, about $5.7M a year, plus about 60% of the unallocated research staff and facilities ($7.6M and $5.8M in nine months, about $17.8M a year), about $10.7M, for the platform, the MYC-regulator degrader, the brain-disease work and the discovery Remix owes Roche = about $16.4M; the other 40% is charged to REM-422 in the two lines. Selling before launch: about $10M in 2027 and $30M in 2028 for a sales force, market access and the diagnostic launch (my estimate; the company says only that it expects significant expenses), $40M over the 4.1 years to the start of 2031, about $9.8M a year. Total about $20M + $16.4M + $9.8M = $46M a year, including about $1.6M a year of stock compensation ($2.1M in 2025, $1.2M in nine months of 2026); without it $44.4M and a value after costs of $4.02. With the development the lines carry ($85M in adenoid cystic carcinoma to the start of 2029, about $40.5M a year, and $80M in leukaemia to mid-2031, about $17.4M a year), the model's yearly cost in 2027 and 2028 is about $102M, against operating cash use of $64.1M in 2025, about $52M a year in 2026 and about $70M a year implied by the runway guidance. The difference, about $30M a year, is the confirmatory trial, the filing and validation work and the pre-launch selling that today's spending does not yet include, and the engine's even spread of development, which loads 2027 more heavily than the company plans. Selling cost after launch is in the 52% margin, not here.",
+  "untilYear": 2031,
+  "untilBasis": "The lead use is modelled to launch at the start of 2029, and the tracker charges corporate cost to two years after a first launch: the start of 2031. Modelled sales in adenoid cystic carcinoma are about $4M in 2029, $32M in 2030 and $68M in 2031, so the product covers its own selling cost but not the corporate cost before about 2032; the charge stops at 2031 by the rule.",
+  "raiseUSDm": 260,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to the start of 2031, on the convention of the Spyre and Oruka records (every line goes ahead, development in full, no inflow that is not contracted). Cash $92.5M. Out: $44.4M a year of spending without stock compensation for 4.25 years, $188.7M; development of $85M in adenoid cystic carcinoma and $71.3M in leukaemia to the start of 2031; and $5.7M of REM-422 cost before the valuation date: $350.7M in all, a shortfall of $258.2M, taken as $260M. No launch profit is credited, as none is contracted, and the leukaemia cost is not weighted by its odds. On the model's even spread cash runs out about September 2027; the company says the first quarter of 2028, because it spends more slowly than the even spread. No contracted inflow can be dated: Roche's milestones are undisclosed in timing and amount, and the Gemma proceeds go to former Passage holders. The raise would be about $70M smaller if the leukaemia work stopped after the mid-2027 data. The engine counts the new shares at the lower of the price and the model value per share; the model value of $7.48 is lower, so the $260M makes about 34.7M new shares, 4.7 times today's diluted count (at the $38.94 price it would be about 6.7M). Because new shares are priced at the model value, a smaller raise gives a lower value after costs: $230M gives $3.52.",
+  "_checkNote": "Changed: the yearly figure is $46M, not $44M, because general cost as a listed company is about $20M (the 2026 rate without merger fees, about $15.9M, plus about $4M), not $18M; the raise is $260M, not $230M, on a cash schedule from 30 Sep 2026 that starts from $92.5M of cash, carries development in full and credits no launch profit. Nothing is counted twice or left out, but stock compensation is charged at a private company's $1.6M a year and will rise: at $54M a year in all the value after costs would be $3.28."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-18",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "rem-422-adenoid-cystic-carcinoma",
+  "drug": "REM-422",
+  "indication": "Biomarker-positive recurrent or metastatic adenoid cystic carcinoma",
+  "evidence": "Phase 1 dose escalation of ARIA, cut-off 24 Aug 2026, investigator-read: at the chosen 24 mg dose 4 of 7 biomarker-positive patients had a partial response (3 confirmed, one of them after the cut-off); at 24 mg and above 8 of 19; at all doses 10 of 32, 8 confirmed; and 0 of 25 biomarker-negative patients. Median duration of response not reached, longest 19 months and more; median progression-free survival 21 months in biomarker-positive against 9 months in biomarker-negative patients (descriptive). Grade 3 or worse treatment-related effects in 1 of 15 at 24 mg.",
+  "vsStandard": "No approved drug and no head-to-head trial. Off-label drugs gave confirmed response rates of 0% to 18% (lenvatinib 15.6%, rivoceranib 9.7% by central review, axitinib with avelumab 18%, regorafenib 0%) with median progression-free survival of about 7 to 9 months in most trials. Servier's Emi-Le gave 46.9% in 32 patients with aggressive disease, a similar rate, with responses lasting a median 6.4 months and grade 3 or worse effects in 79%; Rgenta's same-target pill had 3 partial responses in 39 patients.",
+  "mechanism": "New: lowering MYB by making cells destroy its messenger RNA has no approved precedent. MYB is the main driver of adenoid cystic carcinoma (translocated in about 75%, activated in more than 90%), and the absence of responses in biomarker-negative patients supports the biomarker; Rgenta's drug tests the same biology.",
+  "path": "The FDA agreed at an End-of-Phase-1 meeting (date not disclosed) to a single-arm Phase 2 at 24 mg for potential registration, response rate as the sole primary endpoint and the biomarker as a potential companion diagnostic, and did not reject the possibility that it could support an NDA; no accelerated-approval or confirmatory-trial agreement is disclosed. Fast Track and orphan designation. Data about mid-2027 and an NDA as early as the second half of 2027 (guided); a decision in 2028 or early 2029 (my estimate).",
+  "risk": "Seven patients at the dose: a central read in 50 patients may come in much lower, and the FDA may want randomised evidence of the kind Rgenta plans to generate.",
+  "provesIt": {
+   "event": "Phase 2 response rate and duration by blinded central review in about 50 biomarker-positive patients (guided about mid-2027)",
+   "date": "2027-06-30"
+  },
+  "_checkNote": "Kept at Early signal by both checks: open-label and small, and the registrational cohort has shown nothing yet. The response count was confirmed at the company's release (4 of 7 at 24 mg: three confirmed, one of them after the cut-off, and one unconfirmed), and the FDA's agreement is now described as a design for potential registration with a potential companion diagnostic."
+ }
+}
