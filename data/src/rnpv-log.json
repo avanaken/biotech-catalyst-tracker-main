@@ -2280,6 +2280,235 @@
     "down": 0
    },
    "companies": []
+  },
+  {
+   "date": "2026-12-21",
+   "builtAt": "2026-12-21T22:15:24.861Z",
+   "checked": [
+    "ARCT"
+   ],
+   "summary": "Full review of Arcturus on request: the single-pass record of 15 Dec was rewritten from three fact files and reviewed in Fable. Model value $16.17 to $6.82 a share against $8.26; $2.66 after costs.",
+   "totals": {
+    "companies": 1,
+    "assets": 3,
+    "up": 0,
+    "down": 1
+   },
+   "companies": [
+    {
+     "ticker": "ARCT",
+     "name": "Arcturus Therapeutics Holdings Inc.",
+     "perShareOld": 16.17,
+     "perShareNew": 6.82,
+     "deltaPerShare": -9.35,
+     "deltaPct": -57.8,
+     "pipelineOldM": 343.1,
+     "pipelineNewM": -10.8,
+     "balanceSheetDeltaM": 61.3,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "arct-032-cystic-fibrosis-inha-1",
+       "drug": "ARCT-032",
+       "indication": "Cystic fibrosis in people who cannot benefit from CFTR modulators (mainly Class I, nonsense or other null mutations), adults first",
+       "rNPVOldM": 150.1,
+       "rNPVNewM": -5.7,
+       "deltaM": -155.8,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 800,
+         "new": 250
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 20,
+         "new": 10
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 45,
+         "new": 30
+        },
+        {
+         "field": "launch year",
+         "old": 2031,
+         "new": 2031.5
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2043,
+         "new": 2043.5
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 250,
+         "new": 90
+        }
+       ],
+       "why": "Odds of approval 20% to 10% and peak sales $800M to $250M. The only patient data, from six adults on 10 mg for 28 days, missed the planned Day 1 to Day 28 lung-function comparison; the 3.8-point gain comes from a later analysis that the company itself places within natural variability; no efficacy numbers were given for the 5 mg and 15 mg cohorts; and three earlier inhaled genetic medicines for cystic fibrosis failed or were stopped (MRT5005, VX-522, BI 3720931). On Vertex's figures about 5,000 people in its main markets cannot benefit from modulators, about 1,800 of them in the US: about 600 treated in the US at $300,000 a year, plus $70M abroad, is $250M. Remaining development $250M to $90M (Thermo Fisher provides up to $40.0M of manufacturing for the Phase 3), margin 65% to 48% (the CF Foundation royalty, and a partner's share abroad), launch 2031 to mid-2031.",
+       "sources": [
+        {
+         "title": "Arcturus release of 21 Oct 2025: ARCT-032 Phase 2 interim data (8-K Exhibit 99.2)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119380525001499/e664913_ex99-2.htm"
+        },
+        {
+         "title": "Arcturus Form 10-Q for Q3 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119312526449901/arct-20260930.htm"
+        },
+        {
+         "title": "Arcturus Form 10-Q for Q2 2026 (Thermo Fisher agreement)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119312526338090/arct-20260630.htm"
+        },
+        {
+         "title": "Vertex Form 10-K for 2025 (people with cystic fibrosis in its markets)",
+         "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+        },
+        {
+         "title": "Journal of Cystic Fibrosis 2023;22(4):656-664: inhaled mRNA therapy for cystic fibrosis, interim results (MRT5005)",
+         "url": "https://doi.org/10.1016/j.jcf.2023.04.008"
+        }
+       ]
+      },
+      {
+       "id": "arct-810-ornithine-transcarba-2",
+       "drug": "ARCT-2601 (successor to ARCT-810)",
+       "indication": "Ornithine transcarbamylase (OTC) deficiency, ages 12 and over first; young children later",
+       "rNPVOldM": 116.3,
+       "rNPVNewM": -8.1,
+       "deltaM": -124.4,
+       "added": false,
+       "inputs": [
+        {
+         "field": "stage",
+         "old": "Phase 2",
+         "new": "Phase 1"
+        },
+        {
+         "field": "peak sales ($M)",
+         "old": 400,
+         "new": 200
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 25,
+         "new": 12
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 25,
+         "new": 50
+        },
+        {
+         "field": "launch year",
+         "old": 2031,
+         "new": 2032
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2043,
+         "new": 2044
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 120,
+         "new": 115
+        }
+       ],
+       "why": "The line now stands for ARCT-2601, which replaces ARCT-810 and has not yet been given to a person (first dosing is planned for Q1 2027), so the stage is Phase 1 and the odds of approval 12%, from 25%. ARCT-810's own results come from 3 to 8 patients per analysis with no placebo comparison, and its only placebo-controlled study was ended early for slow enrolment. Peak sales $400M to $200M: about 350 US patients on repeat infusions at $400,000 a year, plus $60M abroad, behind Ultragenyx's one-time gene therapy DTX301, which met its first Phase 3 endpoint in March 2026. Launch 2031 to 2032, margin 65% to 52%, remaining development $120M to $115M.",
+       "sources": [
+        {
+         "title": "Arcturus release of 23 Sep 2026: ARCT-810 final US cohort data and the switch to ARCT-2601 (8-K Exhibit 99.2)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119380526001277/e665798_ex99-2.htm"
+        },
+        {
+         "title": "Arcturus release of 30 Jun 2025: ARCT-810 Phase 2 interim data (8-K Exhibit 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119380525000946/e664658_ex99-1.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT05526066 (ARCT-810 placebo-controlled Phase 2, terminated)",
+         "url": "https://clinicaltrials.gov/study/NCT05526066"
+        },
+        {
+         "title": "Ultragenyx release of 12 Mar 2026: DTX301 Phase 3 36-week data",
+         "url": "https://www.biospace.com/press-releases/ultragenyx-announces-positive-36-week-data-from-phase-3-study-of-dtx301-aav8-gene-therapy-for-the-treatment-of-ornithine-transcarbamylase-otc-deficiency"
+        },
+        {
+         "title": "Arcturus Q3 2026 results release (8-K Exhibit 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119380526001439/e665874_ex99-1.htm"
+        }
+       ]
+      },
+      {
+       "id": "kostaive-covid-19-vaccine-jap-3",
+       "drug": "Kostaive (zapomeran, ARCT-154)",
+       "indication": "COVID-19 vaccine, adults 18 and over (Japan, EU and UK; not filed in the US)",
+       "rNPVOldM": 76.6,
+       "rNPVNewM": 3,
+       "deltaM": -73.6,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 150,
+         "new": 20
+        },
+        {
+         "field": "current annual sales ($M)",
+         "old": 10,
+         "new": null
+        },
+        {
+         "field": "launch year",
+         "old": 2024,
+         "new": 2027
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2035,
+         "new": 2031
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 0,
+         "new": 5
+        }
+       ],
+       "why": "Sales counted fall from $150M to $20M, a token: no source reports any Kostaive sales, the company says demand in Japan has been weak, CSL keeps the 2026-27 season, no arrangement exists yet for later seasons, and the 10-K says the vaccine might never be sold in Europe. Arcturus's share is taken at 15%, from 2027 to 2031.",
+       "sources": [
+        {
+         "title": "Arcturus Form 10-Q for Q3 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119312526449901/arct-20260930.htm"
+        },
+        {
+         "title": "Arcturus Form 10-K for 2025",
+         "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119312526088391/arct-20251231.htm"
+        }
+       ]
+      }
+     ],
+     "why": "Full review on request, replacing the single-pass record of 15 Dec 2026; each drug's reasons are below. Balance sheet: cash $184.8M to $229.8M (Meiji's $50.0M share purchase of 16 Nov 2026, less $5.0M paid for myNEO); the $21.9M of debt is removed, because the company has no borrowings; $5.6M is counted for half of the refund owed to Meiji if no pandemic licence is signed by 31 May 2027. The discount rate moves from 10.5% to 12%, the rate for a company with no product sales of its own. Yearly spending rises from $22M to $89M, to mid-2033, and the raise from $55M to $465M, so the value after costs is $2.66 a share.",
+     "sources": [
+      {
+       "title": "Arcturus Form 10-Q for Q3 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119312526449901/arct-20260930.htm"
+      },
+      {
+       "title": "Arcturus Form 8-K of 16 Nov 2026: Meiji Seika Pharma share purchase",
+       "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119380526001485/e665891_8k-arct.htm"
+      },
+      {
+       "title": "Arcturus Form S-3/A of 7 Dec 2026 (shares outstanding)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119380526001576/e665730_s3a-arct.htm"
+      },
+      {
+       "title": "Arcturus Q3 2026 results release (8-K Exhibit 99.1)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119380526001439/e665874_ex99-1.htm"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
