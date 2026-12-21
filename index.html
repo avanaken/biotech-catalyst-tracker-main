@@ -27,18 +27,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=ask1">
+<link rel="stylesheet" href="css/styles.css?v=ask2">
 <link rel="stylesheet" href="css/independent.css?v=1">
 <link rel="stylesheet" href="css/mispricing.css?v=1">
 <link rel="stylesheet" href="css/review.css?v=1">
 <link rel="stylesheet" href="css/coverage.css?v=1">
+<link rel="stylesheet" href="css/checks.css?v=1">
 <link rel="stylesheet" href="css/ask.css?v=1">
 </head>
 <body>
 <header class="top">
   <div class="top-inner">
     <a class="brand" href="#/companies">Biotech catalyst tracker</a>
-    <!-- On a phone the section tabs fold away behind this button, which names the current section (css/styles.css, js/app.js). -->
+    <!-- On a phone the section tabs fold away behind this button, which names the current section. The rules are at the end of the main stylesheet and the handlers in the app script. -->
     <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="tabs">Sections</button>
     <nav class="tabs" id="tabs" aria-label="Sections">
       <a class="tab" data-tab="companies" href="#/companies">Companies</a>
@@ -108,9 +109,16 @@
 <script src="data/coverage.js"></script>
 <script src="js/coverage.js?v=1"></script>
 <script src="js/coverage-view.js?v=1"></script>
+<script src="data/pace.js"></script>
+<script src="data/trial-changes.js"></script>
+<script src="data/owners.js"></script>
+<script src="js/pace.js?v=1"></script>
+<script src="js/pace-view.js?v=1"></script>
+<script src="js/trial-changes-view.js?v=1"></script>
+<script src="js/owners-view.js?v=1"></script>
 <script src="js/ask.js?v=1"></script>
 <script src="js/ask-view.js?v=1"></script>
-<script src="js/app.js?v=ask1"></script>
+<script src="js/app.js?v=ask2"></script>
 <script>
 // Opened from a home screen the page keeps a copy of its files, so it still opens with no connection (sw.js). Not inside the terminal's frame.
 if ('serviceWorker' in navigator && window.top === window && !/\/research\/sectors\/biotech\//.test(location.pathname)) {
