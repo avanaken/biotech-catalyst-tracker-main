@@ -15576,7 +15576,7 @@ window.BT.value = {
    "nextCatalyst": "FDA decision on obexelimab in IgG4-RD (PDUFA)",
    "nextCatalystDate": "2027-05-27",
    "confidence": "medium",
-   "unverified": "Xencor and InnoCare royalty rates; cause of the $301M debt (may include synthetic royalty financing); exact balance sheet date; SLE trial phase.",
+   "unverified": "Xencor and InnoCare royalty rates; cause of the $301M debt (may include synthetic royalty financing); exact balance sheet date; SLE trial phase. Out of date as of 13 Dec 2026: Zenas reported in November 2026 that SunStone, the Phase 2 lupus trial, missed its main goal (read in a copy of the company's release). The quick value still counts lupus at its earlier odds.",
    "flags": [
     "basic shares used (no diluted count found)"
    ],
@@ -16085,7 +16085,7 @@ window.BT.value = {
    "nextCatalyst": "Volixibat PBC VANTAGE Phase 2b topline",
    "nextCatalystDate": "2027-03-31",
    "confidence": "medium",
-   "unverified": "Segment split of sales (Livmarli versus bile acids) is estimated; cash and debt are from stockanalysis, not the 10-Q; diluted shares estimated.",
+   "unverified": "Segment split of sales (Livmarli versus bile acids) is estimated; cash and debt are from stockanalysis, not the 10-Q; diluted shares estimated. Out of date as of 13 Dec 2026: this quick record leaves out Atebrioz (zilurgisertib), approved for fibrodysplasia ossificans progressiva on 25 Sep 2026, and brelovitug, which had two positive Phase 3 trials in hepatitis delta (reported 28 Sep and 10 Nov 2026). The quick value counts neither.",
    "flags": [
     "share count 10% away from the market cap"
    ],
@@ -17723,8 +17723,8 @@ window.BT.value = {
    "thesis": "IMCIVREE is a fast-growing wholly owned MC4R franchise (Q3 sales $92M, +29% q/q) after the March 2026 US approval in acquired hypothalamic obesity, with bivamelagon and RM-718 adding Prader-Willi and congenital HO optionality. Most of the base value is already in the stock, so the upside depends on the pipeline.",
    "whyCheap": "Not obviously cheap: the market is already paying for HO launch success; consensus 2032 revenue of about $2.4B is well ahead of my risk-adjusted view.",
    "keyRisk": "Hypothalamic obesity uptake may plateau after the initial patient backlog is cleared (a two-week prescription limit runs to Nov 2027), and bivamelagon pivotal trials may fail or be outcompeted in Prader-Willi.",
-   "nextCatalyst": "Start of pivotal Phase 3 of bivamelagon in acquired HO (guided by year-end 2026)",
-   "nextCatalystDate": "2026-12-31",
+   "nextCatalyst": "Start of pivotal Phase 3 of bivamelagon in acquired HO (guided by year-end 2026; the trial's registry record, NCT07989774, gives 25 Jan 2027)",
+   "nextCatalystDate": "2027-01-25",
    "confidence": "high",
    "unverified": "Cash and debt are pro forma for the 2 Nov 2026 events: $320.9M at 30 Sep plus $250M term loan draw less $70M paid to LG Chem; debt is $102.7M deferred royalty obligation plus $250M loan plus about $280M remaining fixed LG Chem payments (my treatment). Diluted shares, options and warrants not checked.",
    "flags": [
