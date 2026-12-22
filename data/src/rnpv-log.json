@@ -2283,7 +2283,7 @@
   },
   {
    "date": "2026-12-21",
-   "builtAt": "2026-12-22T00:52:30.883Z",
+   "builtAt": "2026-12-22T03:30:38.479Z",
    "checked": [
     "ARCT",
     "MLYS",
@@ -2296,16 +2296,476 @@
     "IMCR",
     "PVLA",
     "EDIT",
-    "TVTX"
+    "TVTX",
+    "CLRB",
+    "ACET",
+    "OCGN",
+    "ENGN",
+    "TRDA",
+    "TARA"
    ],
-   "summary": "Full review of Arcturus on request: the single-pass record of 15 Dec was rewritten from three fact files and reviewed in Fable. Model value $16.17 to $6.82 a share against $8.26; $2.66 after costs. Later the same day: The evening run: the FDA approved Mineralys's lorundrostat (Lohypto) a day before its PDUFA date, lifting the model value from $20.00 to $21.25 a share, and Autolus's preliminary 2026 revenue of about $160M raised the AUCATZYL sales rate. The two are unrelated.",
+   "summary": "Full review of Arcturus on request: the single-pass record of 15 Dec was rewritten from three fact files and reviewed in Fable. Model value $16.17 to $6.82 a share against $8.26; $2.66 after costs. Later the same day: The evening run: the FDA approved Mineralys's lorundrostat (Lohypto) a day before its PDUFA date, lifting the model value from $20.00 to $21.25 a share, and Autolus's preliminary 2026 revenue of about $160M raised the AUCATZYL sales rate. The two are unrelated. Later the same day: Six single-pass records (Cellectar, Adicet, Ocugen, enGene, Entrada and Protara) were given a full review on 21 Dec 2026, and none of the six is clearly below the model value once costs are counted: five trade above their value after costs, and enGene is level with it ($1.96 against $1.97).",
    "totals": {
-    "companies": 3,
-    "assets": 5,
+    "companies": 9,
+    "assets": 22,
     "up": 2,
-    "down": 1
+    "down": 7
    },
    "companies": [
+    {
+     "ticker": "CLRB",
+     "name": "Cellectar Biosciences, Inc.",
+     "perShareOld": 8.82,
+     "perShareNew": 0.15,
+     "deltaPerShare": -8.67,
+     "deltaPct": -98.3,
+     "pipelineOldM": 129.8,
+     "pipelineNewM": -22,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "iopofosine-i-131-relapsed-or-refracto-1",
+       "drug": "Iopofosine I 131",
+       "indication": "Relapsed or refractory Waldenstrom macroglobulinaemia after a BTK inhibitor",
+       "rNPVOldM": 129.8,
+       "rNPVNewM": -22,
+       "deltaM": -151.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 300,
+         "new": 70
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 40,
+         "new": 45
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 60,
+         "new": 70
+        },
+        {
+         "field": "launch year",
+         "old": 2028,
+         "new": 2028.75
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2040,
+         "new": 2035.75
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 60,
+         "new": 57
+        }
+       ],
+       "why": "Peak sales fall from $300M to $70M a year, because far fewer patients reach a third treatment each year than the old record assumed; the share of sales kept falls from 50% to 40%, and exclusivity ends in 2035.75, not 2040. The odds of approval rise from 40% to 45%, but at these sales the remaining trials cost more than the drug is worth.",
+       "sources": [
+        {
+         "title": "Cellectar 2025 Form 10-K (trial results, safety, FDA meeting, patents, exclusivity, patients)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926023167/clrb-20251231x10k.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT07766421 (Phase 3, iopofosine against rituximab, cyclophosphamide and dexamethasone)",
+         "url": "https://clinicaltrials.gov/study/NCT07766421"
+        }
+       ]
+      }
+     ],
+     "why": "The full review found a much smaller market for iopofosine than the old record assumed, and a randomised Phase 3 trial that has no patient yet. The model value falls from $8.82 to $0.15 a share, mostly because the tracker's estimate of peak sales falls from $300M to $70M a year. After costs the value is $0.06 a share against a price of $0.47, with yearly spending now estimated at $27M, not $7M.",
+     "sources": [
+      {
+       "title": "Cellectar Q3 2026 Form 10-Q (balance sheet, shares at 6 Nov 2026, warrants, going concern, Phase 3 needed before the US application)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930x10q.htm"
+      },
+      {
+       "title": "Cellectar 2025 Form 10-K (trial results, safety, FDA meeting, patents, exclusivity, patients)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926023167/clrb-20251231x10k.htm"
+      },
+      {
+       "title": "ClinicalTrials.gov NCT07766421 (Phase 3, iopofosine against rituximab, cyclophosphamide and dexamethasone)",
+       "url": "https://clinicaltrials.gov/study/NCT07766421"
+      }
+     ]
+    },
+    {
+     "ticker": "OCGN",
+     "name": "Ocugen, Inc.",
+     "perShareOld": 5.27,
+     "perShareNew": 0.73,
+     "deltaPerShare": -4.54,
+     "deltaPct": -86.1,
+     "pipelineOldM": 1793.4,
+     "pipelineNewM": 306.9,
+     "balanceSheetDeltaM": -43.2,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "ocu400-retinitis-pigmentosa-1",
+       "drug": "OCU400",
+       "indication": "Retinitis pigmentosa, any gene (liMeliGhT Phase 3)",
+       "rNPVOldM": 976.3,
+       "rNPVNewM": 274.5,
+       "deltaM": -701.8,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 1000,
+         "new": 650
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 55,
+         "new": 30
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 55,
+         "new": 45
+        },
+        {
+         "field": "launch year",
+         "old": 2028,
+         "new": 2028.5
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2040,
+         "new": 2040.5
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 120,
+         "new": 45
+        }
+       ],
+       "why": "The odds of approval fall from 55% to 30% and peak sales from $1,000M to $650M a year, because the evidence so far is a small open-label study and the main Phase 3 test is the company's own maze test. The share of sales kept falls from 60% to 51% after two royalties and partner territories; the development cost left falls from $120M to $45M because the trial is fully enrolled.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT06388200 (OCU400 Phase 3)",
+         "url": "https://clinicaltrials.gov/study/NCT06388200"
+        },
+        {
+         "title": "Ocugen 2025 Form 10-K (data, patents, partners, markets)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026014435/ocgn-20251231.htm"
+        }
+       ]
+      },
+      {
+       "id": "ocu410-geographic-atrophy-a-2",
+       "drug": "OCU410",
+       "indication": "Geographic atrophy from dry macular degeneration (ArMaDa3 Phase 3)",
+       "rNPVOldM": 557.5,
+       "rNPVNewM": 27.8,
+       "deltaM": -529.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 1500,
+         "new": 600
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 30,
+         "new": 15
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 30,
+         "new": 22
+        },
+        {
+         "field": "launch year",
+         "old": 2030,
+         "new": 2031
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2041,
+         "new": 2043
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 150,
+         "new": 85
+        }
+       ],
+       "why": "The odds of approval fall from 30% to 15% and peak sales from $1,500M to $600M a year, because the full Phase 2 slowed lesion growth by 18% overall, about what approved injections do. The launch moves from 2030 to 2031, because the trial registry lists the main endpoint at Month 24.",
+       "sources": [
+        {
+         "title": "Ocugen slides: OCU410 Phase 2 full 12-month topline",
+         "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926033724/tm269664d1_ex99-2.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT07770828 (OCU410 Phase 3, ArMaDa3)",
+         "url": "https://clinicaltrials.gov/study/NCT07770828"
+        }
+       ]
+      },
+      {
+       "id": "ocu410st-stargardt-disease-3",
+       "drug": "OCU410ST",
+       "indication": "Stargardt disease (GARDian3 Phase 2/3)",
+       "rNPVOldM": 259.7,
+       "rNPVNewM": 4.7,
+       "deltaM": -255,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 300,
+         "new": 150
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 50,
+         "new": 5
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 50,
+         "new": 8
+        },
+        {
+         "field": "launch year",
+         "old": 2028,
+         "new": 2029
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2040,
+         "new": 2041
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 60,
+         "new": 8
+        }
+       ],
+       "why": "The odds of approval fall from 50% to 5%, because at an interim look at 26 patients the treatment effect ran in the negative direction and the monitoring committee noted that futility could be considered. Peak sales fall from $300M to $150M a year.",
+       "sources": [
+        {
+         "title": "Ocugen 8-K: OCU410ST interim review; OCU410 Phase 3 first dose",
+         "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926105968/tm2624985d1_8k.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT05956626 (OCU410ST Phase 1 and Phase 2/3)",
+         "url": "https://clinicaltrials.gov/study/NCT05956626"
+        }
+       ]
+      }
+     ],
+     "why": "The full review found weaker evidence behind all three eye drugs than the old record assumed: OCU400 has no controlled result yet, OCU410 slowed lesion growth by 18% in the full Phase 2, and OCU410ST ran in the negative direction at an interim look. The model value falls from $5.27 to $0.73 a share, as the drugs go from $1,793M to $307M and debt is counted at its face value of $131.5M, not $89M. After costs the value falls from $3.88 to $0.49 a share against a price of $0.80, with yearly spending now estimated at $60M, not $16M.",
+     "sources": [
+      {
+       "title": "Ocugen Q3 2026 Form 10-Q (balance sheet, notes, shares, going concern, programme costs)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930.htm"
+      },
+      {
+       "title": "Ocugen 8-K: OCU410ST interim review; OCU410 Phase 3 first dose",
+       "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926105968/tm2624985d1_8k.htm"
+      },
+      {
+       "title": "Ocugen slides: OCU410 Phase 2 full 12-month topline",
+       "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926033724/tm269664d1_ex99-2.htm"
+      },
+      {
+       "title": "Ocugen 2025 Form 10-K (data, patents, partners, markets)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026014435/ocgn-20251231.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "TRDA",
+     "name": "Entrada Therapeutics, Inc.",
+     "perShareOld": 13.66,
+     "perShareNew": 3.43,
+     "deltaPerShare": -10.23,
+     "deltaPct": -74.9,
+     "pipelineOldM": 341.1,
+     "pipelineNewM": -38,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "entr-601-44-duchenne-muscular-dy-1",
+       "drug": "ENTR-601-44",
+       "indication": "Duchenne muscular dystrophy (exon 44)",
+       "rNPVOldM": 152,
+       "rNPVNewM": -28.7,
+       "deltaM": -180.6,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 600,
+         "new": 200
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 20,
+         "new": 12
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 50,
+         "new": 45
+        },
+        {
+         "field": "launch year",
+         "old": 2029,
+         "new": 2031
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2041,
+         "new": 2042
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 120,
+         "new": 150
+        }
+       ],
+       "why": "The odds of approval fall from 20% to 12% and peak sales from $600M to $200M a year, because the first dose raised dystrophin by only 2.36 points and a rival exon 44 drug that reported about 25 points is under FDA priority review. The launch moves from 2029 to 2031; the value is below zero because the trials still to be paid for ($150M) cost more than the profit the model expects at these odds.",
+       "sources": [
+        {
+         "title": "Entrada release: ENTR-601-44 cohort 1 data (8-K exhibit)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000027/entradatherapeuticscohort1.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT07037862 (ELEVATE-44-201)",
+         "url": "https://clinicaltrials.gov/study/NCT07037862"
+        }
+       ]
+      },
+      {
+       "id": "entr-601-45-duchenne-muscular-dy-2",
+       "drug": "ENTR-601-45",
+       "indication": "Duchenne muscular dystrophy (exon 45)",
+       "rNPVOldM": 129.9,
+       "rNPVNewM": -21.6,
+       "deltaM": -151.5,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 700,
+         "new": 300
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 18,
+         "new": 6
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 18,
+         "new": 35
+        },
+        {
+         "field": "launch year",
+         "old": 2030,
+         "new": 2032
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 150,
+         "new": 130
+        }
+       ],
+       "why": "The odds of approval fall from 18% to 6%, because the first dose raised dystrophin by 0.10 points, below what the assay can reliably measure. Peak sales fall from $700M to $300M a year, since Amondys 45, the only exon 45 drug sold, brings in about $288M a year; at these odds the $130M of trials still to be paid for cost more than the profit the model expects.",
+       "sources": [
+        {
+         "title": "Entrada release: ENTR-601-45 cohort 1 data (8-K exhibit)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000057/entradatherapeuticselevate.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT07038824 (ELEVATE-45-201)",
+         "url": "https://clinicaltrials.gov/study/NCT07038824"
+        }
+       ]
+      },
+      {
+       "id": "vx-670-myotonic-dystrophy-t-3",
+       "drug": "VX-670",
+       "indication": "Myotonic dystrophy type 1 (DM1)",
+       "rNPVOldM": 59.2,
+       "rNPVNewM": 12.3,
+       "deltaM": -46.9,
+       "added": false,
+       "inputs": [
+        {
+         "field": "stage",
+         "old": "Phase 1",
+         "new": "Phase 2"
+        },
+        {
+         "field": "peak sales ($M)",
+         "old": 2000,
+         "new": 900
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 10,
+         "new": 8
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 10,
+         "new": 45
+        },
+        {
+         "field": "launch year",
+         "old": 2031,
+         "new": 2033
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2043,
+         "new": 2044
+        }
+       ],
+       "why": "The royalty is entered at 6% of sales, not 12%, because the filing puts it in the mid to high single digits, and peak sales fall from $2,000M to $900M a year. The odds of approval fall from 10% to 8%, because the data of 21 Dec 2026 showed a splicing effect only at 12 mg/kg, in three people; the move from Phase 1 to Phase 2 is a label and does not change the value.",
+       "sources": [
+        {
+         "title": "Entrada 8-K relaying Vertex's VX-670 interim data",
+         "url": "https://www.sec.gov/Archives/edgar/data/1689375/000110465926139617/tm2632498d1_8k.htm"
+        },
+        {
+         "title": "Entrada and Vertex licence agreement (redacted exhibit)",
+         "url": "https://www.sec.gov/Archives/edgar/data/0001689375/000168937524000016/ex1016entrada-vertexlicens.htm"
+        }
+       ]
+      }
+     ],
+     "why": "The full review found weak first-dose results for both Duchenne drugs and a splicing effect for VX-670 only at 12 mg/kg, in three people. The model value falls from $13.66 to $3.43 a share, because the three drugs go from $341M to -$38M in total and the share count rises from 39.1M to 45.2M with pre-funded warrants and stock units. After costs the value falls from $6.69 to $1.31 a share against a price of $4.26, with yearly spending now estimated at $123M, not $31M; that price is from just before the VX-670 data of 21 Dec 2026.",
+     "sources": [
+      {
+       "title": "Entrada Q3 2026 Form 10-Q (balance sheet, shares at 31 Oct 2026, going-concern statement, research cost by programme)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm"
+      },
+      {
+       "title": "Entrada 8-K relaying Vertex's VX-670 interim data",
+       "url": "https://www.sec.gov/Archives/edgar/data/1689375/000110465926139617/tm2632498d1_8k.htm"
+      },
+      {
+       "title": "Entrada release: ENTR-601-44 cohort 1 data (8-K exhibit)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000027/entradatherapeuticscohort1.htm"
+      },
+      {
+       "title": "Entrada release: ENTR-601-45 cohort 1 data (8-K exhibit)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000057/entradatherapeuticselevate.htm"
+      }
+     ]
+    },
     {
      "ticker": "ARCT",
      "name": "Arcturus Therapeutics Holdings Inc.",
@@ -2516,6 +2976,574 @@
       {
        "title": "Arcturus Q3 2026 results release (8-K Exhibit 99.1)",
        "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119380526001439/e665874_ex99-1.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "TARA",
+     "name": "Protara Therapeutics, Inc.",
+     "perShareOld": 6.94,
+     "perShareNew": 3.65,
+     "deltaPerShare": -3.29,
+     "deltaPct": -47.4,
+     "pipelineOldM": 489.7,
+     "pipelineNewM": 170.9,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "tara-002-high-risk-non-muscle-1",
+       "drug": "TARA-002 (BCG-unresponsive bladder cancer)",
+       "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
+       "rNPVOldM": 304.9,
+       "rNPVNewM": 48.2,
+       "deltaM": -256.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 430,
+         "new": 170
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 50,
+         "new": 45
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 50,
+         "new": 70
+        },
+        {
+         "field": "launch year",
+         "old": 2029.5,
+         "new": 2029.75
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2041.5,
+         "new": 2041.25
+        }
+       ],
+       "why": "Peak sales fall from $430M to $170M a year, because the trial covers only patients with carcinoma in situ and the drug would be the seventh to reach them. The share of sales kept falls from 60% to 46% for a small company selling it alone, and the odds of approval fall from 50% to 45%, with 12-month results in only 35 patients.",
+       "sources": [
+        {
+         "title": "Protara 8-K: ADVANCED-2 and STARBORN-1 data and timetable",
+         "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+        },
+        {
+         "title": "Protara corporate presentation (8-K Exhibit 99.4; patient numbers, prices of comparable products)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea031384701ex99-4.htm"
+        }
+       ]
+      },
+      {
+       "id": "iv-choline-chloride-choline-deficiency-i-3",
+       "drug": "IV choline chloride",
+       "indication": "Choline deficiency in adolescents and adults with intestinal failure on long-term parenteral support",
+       "rNPVOldM": 97.4,
+       "rNPVNewM": 46,
+       "deltaM": -51.4,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 200,
+         "new": 150
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 50,
+         "new": 55
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 65,
+         "new": 80
+        },
+        {
+         "field": "launch year",
+         "old": 2029.5,
+         "new": 2030.25
+        }
+       ],
+       "why": "Peak sales fall from $200M to $150M a year on a lower independent patient count, the launch moves from mid-2029 to early 2030, and the share of sales kept falls from 55% to 46% after royalties to two licensors. The odds of approval rise from 50% to 55%, which offsets only part of this; the price is the tracker's own assumption.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT06910943 (THRIVE-3)",
+         "url": "https://clinicaltrials.gov/study/NCT06910943"
+        },
+        {
+         "title": "Protara 2025 Form 10-K: commitments note (royalty rates)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/R19.htm"
+        }
+       ]
+      },
+      {
+       "id": "tara-002-high-risk-non-muscle-2",
+       "drug": "TARA-002 (BCG-naive and papillary bladder cancer)",
+       "indication": "High-risk non-muscle invasive bladder cancer in patients who have not had BCG or had it long ago, and papillary-only disease",
+       "rNPVOldM": 7.5,
+       "rNPVNewM": -1.7,
+       "deltaM": -9.2,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 300,
+         "new": 200
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 12,
+         "new": 5
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 12,
+         "new": 35
+        },
+        {
+         "field": "launch year",
+         "old": 2031.5,
+         "new": 2032.5
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2043.5,
+         "new": 2041.25
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 100,
+         "new": 30
+        }
+       ],
+       "why": "The randomised trial was replaced by an exploratory one and no trial meant to support approval is planned, so the odds of approval fall from 12% to 5%, peak sales from $300M to $200M a year, and the launch moves from 2031.5 to 2032.5. Only the $30M exploratory trial is charged, not $100M.",
+       "sources": [
+        {
+         "title": "Protara Q2 2026 results release (ADVANCED-3 redesign)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026087506/ea029923601ex99-1.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT07480356 (ADVANCED-3, old design still shown)",
+         "url": "https://clinicaltrials.gov/study/NCT07480356"
+        }
+       ]
+      },
+      {
+       "id": "tara-002-macrocystic-and-mixe-4",
+       "drug": "TARA-002 (lymphatic malformations)",
+       "indication": "Macrocystic and mixed cystic lymphatic malformations in children",
+       "rNPVOldM": 80,
+       "rNPVNewM": 78.4,
+       "deltaM": -1.6,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 60,
+         "new": 50
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 60,
+         "new": 65
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 60,
+         "new": 85
+        },
+        {
+         "field": "launch year",
+         "old": 2028.8,
+         "new": 2029.25
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2040.8,
+         "new": 2041.25
+        }
+       ],
+       "why": "Peak sales fall from $60M to $50M a year and the launch moves from 2028.8 to 2029.25. The odds of approval rise from 60% to 65% on 14 successes in 16 patients, and a possible priority review voucher is entered at $140M, not $100M, so the value is almost unchanged.",
+       "sources": [
+        {
+         "title": "Protara 8-K: ADVANCED-2 and STARBORN-1 data and timetable",
+         "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT05871970 (STARBORN-1)",
+         "url": "https://clinicaltrials.gov/study/NCT05871970"
+        }
+       ]
+      }
+     ],
+     "why": "The full review found a smaller market for TARA-002 in bladder cancer than the old record assumed, with the drug likely to be the seventh to reach these patients. The model value falls from $6.94 to $3.65 a share, mostly because the main bladder line falls from $304.9M to $48.2M. After costs the value falls from $4.69 to $2.00 a share against a price of $2.25, with yearly spending now estimated at $50M, not $19M.",
+     "sources": [
+      {
+       "title": "Protara Q3 2026 Form 10-Q (balance sheet, shares, costs by programme, Novex purchase)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+      },
+      {
+       "title": "Protara 8-K: ADVANCED-2 and STARBORN-1 data and timetable",
+       "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+      },
+      {
+       "title": "Protara prospectus supplement: $75.0M offering of shares, pre-funded warrants and warrants",
+       "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm"
+      },
+      {
+       "title": "Protara 2025 Form 10-K (licences, patents, patients, earlier data)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "ENGN",
+     "name": "enGene Therapeutics Inc.",
+     "perShareOld": 6.64,
+     "perShareNew": 4.49,
+     "deltaPerShare": -2.15,
+     "deltaPct": -32.4,
+     "pipelineOldM": 242.7,
+     "pipelineNewM": 98,
+     "balanceSheetDeltaM": -2.3,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+       "drug": "detalimogene voraplasmid",
+       "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
+       "rNPVOldM": 242.7,
+       "rNPVNewM": 98,
+       "deltaM": -144.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "stage",
+         "old": "Phase 2",
+         "new": "Phase 3"
+        },
+        {
+         "field": "peak sales ($M)",
+         "old": 300,
+         "new": 170
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 50,
+         "new": 60
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 65,
+         "new": 85
+        },
+        {
+         "field": "launch year",
+         "old": 2028,
+         "new": 2028.5
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2040,
+         "new": 2040.2
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 50,
+         "new": 60
+        }
+       ],
+       "why": "Peak sales fall from $300M to $170M a year on about 600 US patients a year, not 1,050, and the share of sales kept falls from 55% to 45% on higher selling costs; only 24% of patients were in complete response at 12 months. This outweighs odds of approval raised from 50% to 60% now that the pivotal results are in.",
+       "sources": [
+        {
+         "title": "enGene release: LEGEND Cohort 1 data and BLA plan (8-K Exhibit 99.3)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+        },
+        {
+         "title": "enGene LEGEND slides (8-K Exhibit 99.2; exclusions, censoring, patients, price assumption)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
+        }
+       ]
+      }
+     ],
+     "why": "The full review found that the pivotal results support higher odds of approval, but that the drug's sales are likely to be smaller than the old record assumed. The model value falls from $6.64 to $4.49 a share, because the drug's value falls from $242.7M to $98.0M on peak sales of $170M a year, not $300M. After costs the value falls from $5.50 to $1.97 a share, level with the price of $1.96, because yearly spending is now estimated at $60M, not the $25M of overhead alone.",
+     "sources": [
+      {
+       "title": "enGene 8-K: preliminary cash at 31 Oct 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
+      },
+      {
+       "title": "enGene 10-Q for the quarter ended 31 Jul 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
+      },
+      {
+       "title": "enGene release: LEGEND Cohort 1 data and BLA plan (8-K Exhibit 99.3)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+      },
+      {
+       "title": "enGene LEGEND slides (8-K Exhibit 99.2; exclusions, censoring, patients, price assumption)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "ACET",
+     "name": "Adicet Bio, Inc.",
+     "perShareOld": 14.23,
+     "perShareNew": 10.02,
+     "deltaPerShare": -4.21,
+     "deltaPct": -29.6,
+     "pipelineOldM": 52.3,
+     "pipelineNewM": 7.7,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "prula-cel-lupus-nephritis",
+       "drug": "Prula-cel",
+       "indication": "Refractory lupus nephritis",
+       "rNPVOldM": 56.3,
+       "rNPVNewM": 3.5,
+       "deltaM": -52.8,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 600,
+         "new": 250
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 15,
+         "new": 5
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 50,
+         "new": 30
+        },
+        {
+         "field": "launch year",
+         "old": 2030,
+         "new": 2032.5
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2042,
+         "new": 2044.5
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 170,
+         "new": 0
+        }
+       ],
+       "why": "Adicet stopped paying for the drug on 16 Dec 2026, so the line now rests on an estimated 30% chance of a partner and a 10% share of sales, not 52%. The odds of approval fall from 15% to 5%, peak sales from $600M to $250M a year, and the launch moves from 2030 to 2032.5; no development cost is left on the company.",
+       "sources": [
+        {
+         "title": "Adicet 8-K: suspension of prula-cel and ADI-212, job cuts, cash guidance",
+         "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
+        },
+        {
+         "title": "Adicet release: prula-cel lupus data",
+         "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000060/acet-ex99_1.htm"
+        }
+       ]
+      },
+      {
+       "id": "prula-cel-extrarenal-sle",
+       "drug": "Prula-cel",
+       "indication": "Refractory systemic lupus without nephritis",
+       "rNPVOldM": 12.8,
+       "rNPVNewM": 1,
+       "deltaM": -11.8,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 300,
+         "new": 150
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 9,
+         "new": 3
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 40,
+         "new": 30
+        },
+        {
+         "field": "launch year",
+         "old": 2031,
+         "new": 2033.5
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2042,
+         "new": 2044.5
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 70,
+         "new": 0
+        }
+       ],
+       "why": "The line now depends on a partner, as in lupus nephritis, and there are results in only six such patients. The odds of approval fall from 9% to 3%, peak sales from $300M to $150M a year and the share of sales kept from 52% to 10%.",
+       "sources": [
+        {
+         "title": "Adicet 8-K: suspension of prula-cel and ADI-212, job cuts, cash guidance",
+         "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
+        },
+        {
+         "title": "Adicet release: prula-cel lupus data",
+         "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000060/acet-ex99_1.htm"
+        }
+       ]
+      },
+      {
+       "id": "prula-cel-systemic-sclerosis",
+       "drug": "Prula-cel",
+       "indication": "Severe systemic sclerosis",
+       "rNPVOldM": -8.8,
+       "rNPVNewM": 0.4,
+       "deltaM": 9.2,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 210,
+         "new": 100
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 7,
+         "new": 2
+        },
+        {
+         "field": "launch year",
+         "old": 2032,
+         "new": 2034.5
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2042,
+         "new": 2044.5
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 105,
+         "new": 0
+        }
+       ],
+       "why": "A partner, not Adicet, would now pay for the trials, so the $105M of development cost that made this line negative is gone. The odds of approval fall from 7% to 2%, peak sales from $210M to $100M a year and the share of sales kept from 52% to 10%, which leaves the line just above zero.",
+       "sources": [
+        {
+         "title": "Adicet 8-K: suspension of prula-cel and ADI-212, job cuts, cash guidance",
+         "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT06375993 (prula-cel, autoimmune diseases, Phase 1)",
+         "url": "https://clinicaltrials.gov/study/NCT06375993"
+        }
+       ]
+      },
+      {
+       "id": "adi-212-mcrpc",
+       "drug": "ADI-212",
+       "indication": "Metastatic castration-resistant prostate cancer",
+       "rNPVOldM": -8,
+       "rNPVNewM": 0.3,
+       "deltaM": 8.3,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 450,
+         "new": 200
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 5,
+         "new": 1
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 75,
+         "new": 20
+        },
+        {
+         "field": "launch year",
+         "old": 2033,
+         "new": 2036
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2045,
+         "new": 2048
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 165,
+         "new": 0
+        }
+       ],
+       "why": "The trial was paused before any patient was dosed and Adicet no longer plans to pay for it, so the $165M of development cost that made this line negative is gone. The odds of approval fall from 5% to 1%, peak sales from $450M to $200M a year and the share of sales kept from 52% to 8%, which leaves the line just above zero.",
+       "sources": [
+        {
+         "title": "Adicet 8-K: suspension of prula-cel and ADI-212, job cuts, cash guidance",
+         "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT07793435 (ADI-212, prostate cancer, Phase 1/2)",
+         "url": "https://clinicaltrials.gov/study/NCT07793435"
+        }
+       ]
+      },
+      {
+       "id": "in-vivo-bcma-dual-car-myeloma",
+       "drug": "In vivo BCMA dual CAR (unnamed lead programme)",
+       "indication": "Relapsed or refractory multiple myeloma",
+       "rNPVOldM": null,
+       "rNPVNewM": 2.5,
+       "deltaM": 2.5,
+       "added": true,
+       "inputs": [],
+       "why": "New line: this is the preclinical programme Adicet now spends its money on, with a first trial due in the second half of 2027. The tracker's estimates are $600M of peak sales a year, 4% odds of approval, 20% of sales kept, $35M of development cost and a launch in 2034.",
+       "sources": [
+        {
+         "title": "Adicet release: reprioritisation to in vivo CAR-T (8-K Exhibit 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+        },
+        {
+         "title": "Adicet presentation: in vivo CAR-T pipeline and milestones (8-K Exhibit 99.2)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_2.htm"
+        }
+       ]
+      }
+     ],
+     "why": "On 16 Dec 2026 Adicet suspended its own development of prula-cel and ADI-212 and turned to a preclinical in vivo CAR-T programme. The four suspended lines now rest on finding a partner, and all the drug lines together are worth about $8M, down from about $52M, so the model value falls from $14.23 to $10.02 a share; most of that is cash of $100.9M. After costs the value falls from $1.66 to $0.68 a share against a price of $1.50, because yearly spending is now estimated at $43M to 2036, not $28M to 2032.",
+     "sources": [
+      {
+       "title": "Adicet 8-K: suspension of prula-cel and ADI-212, job cuts, cash guidance",
+       "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
+      },
+      {
+       "title": "Adicet release: reprioritisation to in vivo CAR-T (8-K Exhibit 99.1)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+      },
+      {
+       "title": "Adicet Q3 2026 Form 10-Q (balance sheet, costs, 9,361,596 shares at 3 Nov 2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm"
+      },
+      {
+       "title": "Adicet Q3 2026 Form 10-Q: liquidity and going concern note",
+       "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/R10.htm"
       }
      ]
     },

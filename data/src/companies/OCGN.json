@@ -1,232 +1,751 @@
 {
  "ticker": "OCGN",
- "name": "Ocugen Inc.",
+ "name": "Ocugen, Inc.",
  "exchange": "NasdaqCM",
- "hq": "United States",
+ "hq": "Malvern, Pennsylvania",
+ "website": "https://ocugen.com",
  "status": "independent",
+ "statusNote": "No merger, tender offer or strategic review was found in the 2026 8-K list to 15 Dec 2026 (read 21 Dec 2026). The acting chief medical officer was made permanent on 11 Jun 2026; the chief accounting officer resigned in late May 2026 and the chief financial officer took over that role. A securities class action was sent back to the trial court in September 2026; nothing is accrued for it.",
  "profile": "clinical_stage",
- "oneLiner": "Three late-stage gene therapies with a binary Phase 3 for OCU400 in Q1 2027; cash of $85M plus $89M debt is thin against the cost of three BLAs.",
- "whyOnList": "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population.",
+ "oneLiner": "Ocugen has three one-time gene therapies for the retina: OCU400 for retinitis pigmentosa, with Phase 3 results due in Q1 2027; OCU410 for geographic atrophy, just into Phase 3; and OCU410ST for Stargardt disease, which ran in the wrong direction at an interim look. It owes $131.5M against $84.3M of cash, and its 10-Q doubts that it can last a year without new money.",
+ "whyOnList": "Full review on request on 21 Dec 2026, replacing the single-pass record of 15 Dec 2026. At $0.80 (21 Dec 2026 close) the market value is $273.0M. Add $131.5M owed and take off $84.3M of cash and the market is paying $320.2M for the drugs. The model gives them $306.9M: OCU400 $274.5M, OCU410 $27.8M and OCU410ST $4.7M. After the net debt the shares come to $0.73 (-9%). The overhead, staff and pre-launch costs the drug lines leave out have a present value of $177.4M; after them, and a $280M raise, the value is $0.49 (-39%). Nearly all the value is OCU400: if its Phase 3 fails, the notes rank ahead of the shares for more than the cash there is.",
  "therapeuticAreas": [
-  "Retinitis pigmentosa (liveSIGHT Phase 3)"
+  "Ophthalmology",
+  "Gene therapy"
  ],
  "market": {
-  "price": 0.812,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 275.51,
-  "sharesBasicM": 339.3,
-  "sharesDilutedM": 339.3,
-  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
-  "cashUSDm": 85,
+  "price": 0.8046,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 273.0,
+  "sharesBasicM": 339.307,
+  "sharesDilutedM": 353.78,
+  "sharesNote": "Basic: 339,306,603 common shares at 30 Oct 2026 (Q3 10-Q cover). Diluted 353.78M: plus 2,634,242 restricted units and 11,838,639 performance units at 30 Sep 2026. All the performance units are counted, which is cautious: most are the chief executive's 2026 grant (9,369,604), two-thirds of it tied to regulatory milestones and a third to market value (10-Q), goals that would be met in the cases where the shares have value. If no share increase is approved by 31 Dec 2026 some of them may be settled in cash instead (proxy). The tracker's checked records differ on such units, and several count them in full. Without them the model value is $0.76 a share. The 29,864,704 options (average exercise price $1.55), the 10,628,664 warrants (about $1.78) and the notes (about $2.68) are out of the money on average at $0.80 and add nothing. Some low-priced options are in the money, but the options' whole intrinsic value was only $2.4M at 30 Sep, and no price table was found to size them; they would add about 1% at most. The notes would convert into 48.5M shares at the basic rate, 67.6M at the cap. Authorised: 390.0M, so 50.7M are unissued, against 55.0M of options, units and warrants.",
+  "cashUSDm": 84.3,
   "cashDate": "2026-09-30",
-  "debtUSDm": 89,
-  "debtNote": "",
-  "ltmRevenueUSDm": 5,
-  "runwayGuidance": "Estimated net use of $16M per quarter before new funding. This is a scenario input."
+  "cashNote": "As reported: cash $24.632M and short-term corporate debt securities $59.625M at 30 Sep 2026 = $84.257M. Restricted cash of $0.321M is left out. Nothing is taken off for cash used since, as in the tracker's other records; on my path about $64.2M is left at the end of 2026. No share sale or new borrowing after 30 Sep was found. Upfront money from the Roots (October) and Celairis (November) licences is not disclosed apart; it is part of OCU400's milestones here, not of cash.",
+  "debtUSDm": 131.5,
+  "debtNote": "At face value: $130.0M of 6.75% convertible senior notes plus a $1.5M EB-5 loan. The single-pass record's $89M was close to a carrying value: the notes stand in the accounts at $83.1M, after a discount and a separately booked conversion right. Terms: due 15 May 2034; convertible at about $2.68 a share (372.7866 shares per $1,000), 3.3 times today's price; $8.8M of interest a year, paid on 15 May and 15 November; holders can ask for their money at par on 15 May 2032; the company can call them from 15 May 2029 only if the stock is at 130% of the conversion price. If the shares cease to be listed on Nasdaq or the NYSE, holders can demand par plus interest in cash. Early repayment can also follow a default: interest unpaid for 30 days, a default on other debt above $10M, or insolvency. A failed share vote or a going-concern doubt is not itself a default (indenture). The notes stay in current liabilities until more shares are authorised. They are treated as debt because conversion is far out of the money. Left out: accrued interest of $4.5M at 30 Sep on both loans, and leases ($4.7M of future rent, inside the yearly spending). At the notes' fair value of $91.0M the model value would be $0.84 a share.",
+  "quarterlyOpexUSDm": 19.7,
+  "runwayGuidance": "4 Nov 2026 release: cash 'with expected runway into 2028'. The 10-Q of the same day concludes that there is substantial doubt about the company's ability to continue as a going concern within one year; the release does not mention that. My path at the third quarter's operating use ($15.7M a quarter) plus half a year's interest ($4.4M) each November and May: $64.2M at the end of 2026, $48.4M at 31 Mar 2027, $28.3M at 30 Jun and $12.6M at 30 Sep, running out in the fourth quarter of 2027. On that path the cash falls about $7.6M short of 1 Jan 2028, so 'into 2028' needs spending to stay flat and the licence fees to arrive (up to $6.1M from Celairis on signing and on good Phase 3 data, up to $4.0M from Roots), or new money; it leaves nothing for a growing OCU410 trial. The 10-Q's first note gives as reasons for its doubt the recurring losses, the cash used in operations, the spending ahead and uncertainty in its financing, including the notes' conversion terms; it names no date to which the cash lasts (read through a page tool; the discussion section could not be opened).",
+  "ltmRevenueUSDm": 4.8,
+  "consensusPriceTargetUSD": 12.17,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 21 Dec 2026): 6 analysts, average $12.17, range $8 to $22, all positive. Revenue is the twelve months to 30 Sep 2026 ($4.4M for 2025, less $4.6M and plus $5.0M for the nine-month periods): collaboration income from CanSinoBIO, mostly non-cash, not product sales."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "",
+ "otherAssetsNote": "Zero. The licence payments for OCU400 are on that drug's line. Text only, no line: OCU200 (a protein for diabetic macular oedema; Phase 1 enrolment finished in early 2026, no efficacy data found, about $0.05M spent in Q3 2026, in effect parked) and OCU500 (an inhaled COVID-19 vaccine; Phase 1 run and paid for by the US infectious disease institute). The company pays no income tax; the engine taxes each line's profit at 21%. Tax losses are not valued: $350.3M federal ($297.6M that do not expire) and $348.6M state at 31 Dec 2025, with no study yet of limits after ownership changes.",
  "thesis": {
   "bull": [
-   "Estimate: patients times gene-therapy price; consensus 2032 about $2.6B is far higher"
+   "OCU400's Phase 3 is fully enrolled (140) and reads out in Q1 2027. If it succeeds the model value is $1.82 a share.",
+   "OCU400 is meant to treat retinitis pigmentosa whatever the gene; most patients have no approved drug.",
+   "Licences for South Korea, the Middle East and Australia with South-East Asia, signed since September 2025, pay royalties of up to 25% or half of gross profit.",
+   "OCU410's medium dose slowed lesion growth by 31% in Phase 2 with one treatment, and the FDA accepts a single pivotal trial."
   ],
   "bear": [
-   "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population.",
-   "OCU400 Phase 3 fails or financing is needed first, since cash is about five quarters of burn despite stated runway into 2028."
+   "The company owes $131.5M against $84.3M of cash, and its own 10-Q doubts that it can last a year.",
+   "It has almost no shares left to sell: 50.7M unissued against 55.0M of options, units and warrants. The vote to authorise more was put off three times and cancelled on 14 Dec 2026.",
+   "OCU410ST ran in the negative direction at its interim look; the same gene is in OCU410.",
+   "OCU410's Phase 2 effect fell from 46% in January 2026 to 18% pooled in the full data, about what approved injections do.",
+   "Nasdaq's deadline to get back above $1.00 is 18 May 2027, and a delisting would let noteholders demand $130.0M in cash.",
+   "OCU400's main endpoint is the company's own maze test, with patients who know what they received; a rival missed on a similar test."
   ],
-  "keyDebate": "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population."
+  "keyDebate": "Does OCU400 work well enough, on a test regulators accept, to pay off the notes and carry the company? The model puts approval at 30% and the drug at $274.5M, of $306.9M for all three. If the topline is good the model value is $1.82 a share before new shares; if it is not, -$0.16, and the noteholders come first."
  },
+ "catalysts": [
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided; 7 Dec 2026)",
+   "certainty": "guided",
+   "event": "OCU400 Phase 3 topline in retinitis pigmentosa (liMeliGhT, 140 patients)",
+   "assetId": "ocu400-retinitis-pigmentosa-1",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "A clear gain over untreated controls on the maze test at 52 weeks in both gene groups, backed by low-light visual acuity.",
+   "sourceUrl": "https://finviz.com/news/430530/ocugen-receives-full-approval-under-the-bahamas-longevity-and-regenerative-therapies-act-to-supply-ocu400-for-treatment-of-retinitis-pigmentosa-patients"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (company intention, if it judges it necessary)",
+   "certainty": "guided",
+   "event": "Shareholder vote on 199 million more authorised shares",
+   "assetId": "",
+   "type": "Shareholder vote",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "A majority of all shares in favour, so that the company can sell shares at all. The odds are my estimate: the September meeting drew 47.3% of the shares, fewer than the proposal needs.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026079322/ocgn-20261214.htm"
+  },
+  {
+   "date": "2027-05-12",
+   "windowEnd": "2027-05-12",
+   "dateLabel": "12 May 2027 (FDA date for a rival; trade reports)",
+   "certainty": "guided",
+   "event": "FDA decision on tinlarebant, a rival pill for Stargardt disease",
+   "assetId": "ocu410st-stargardt-disease-3",
+   "type": "Competitor decision",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "For Ocugen, a delay or rejection; approval would put a pill on the market first (the odds are my estimate of approval).",
+   "sourceUrl": "https://www.fightingblindness.org/news/fda-decision-on-stargardt-drug-tinlarebant-extended-by-three-months-4996"
+  },
+  {
+   "date": "2027-05-18",
+   "windowEnd": "2027-05-18",
+   "dateLabel": "18 May 2027 (deadline)",
+   "certainty": "fixed",
+   "event": "Nasdaq minimum bid deadline: ten straight business days at $1.00 or more, or a request for a second 180 days",
+   "assetId": "",
+   "type": "Listing",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Compliance regained or a second period granted, so that noteholders gain no right to repayment. The odds are my estimate; a second period needs every initial listing standard but price to be met on that day (8-K).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026075968/ocgn-20261119.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (guided)",
+   "certainty": "guided",
+   "event": "OCU400 US application (BLA) filed",
+   "assetId": "ocu400-retinitis-pigmentosa-1",
+   "type": "Regulatory filing",
+   "importance": "medium",
+   "posPct": 25,
+   "winLooksLike": "Filing complete by the end of June, after a meeting on the topline. The odds are my estimate: a good result and no slip; the model assumes the third quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926122401/tm2628896d1_ex99-2.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (guided)",
+   "certainty": "guided",
+   "event": "OCU410ST Phase 2/3 topline in Stargardt disease (63 patients)",
+   "assetId": "ocu410st-stargardt-disease-3",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 8,
+   "winLooksLike": "At least a quarter less lesion growth than in untreated patients at 12 months, reversing the interim direction.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926122401/tm2628896d1_ex99-2.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "By the end of 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "New money: share sale, partner or debt change before the cash runs out in Q4 2027",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A raise after a good OCU400 result, well above today's price, or a partner that pays for OCU410.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930.htm"
+  },
+  {
+   "date": "2028-04-30",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "About Q2 2028 (my estimate; the company said Q4 2027 in August)",
+   "certainty": "estimated",
+   "event": "FDA decision on OCU400",
+   "assetId": "ocu400-retinitis-pigmentosa-1",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Approval for retinitis pigmentosa whatever the gene. The odds given assume a good Phase 3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026054057/ocgn-20260630.htm"
+  }
+ ],
  "assets": [
   {
    "id": "ocu400-retinitis-pigmentosa-1",
    "drug": "OCU400",
-   "indication": "Retinitis pigmentosa (liveSIGHT Phase 3)",
-   "modality": "cell or gene therapy",
-   "target": "NR2E3 gene modifier",
-   "mechanism": "NR2E3 gene modifier",
+   "brand": "none yet",
+   "codes": "AAV5-hNR2E3",
+   "indication": "Retinitis pigmentosa, any gene (liMeliGhT Phase 3)",
+   "modality": "AAV gene therapy (one injection under the retina of each eye)",
+   "target": "NR2E3",
+   "mechanism": "A modified virus (AAV5) carries a working NR2E3 gene into the retina. NR2E3 controls many genes in light-sensing cells, and the idea is that extra NR2E3 steadies those cells whichever gene is faulty. That gene-agnostic claim has not been shown in a controlled trial.",
    "stage": "Phase 3",
-   "stageDetail": "",
-   "rights": "Wholly owned in US/EU; regional licenses (MENA, Australia, ASEAN) for small payments",
+   "stageDetail": "Phase 3 liMeliGhT (NCT06388200) is fully enrolled at 140 and no longer recruiting; registry primary completion 12 Feb 2027. Topline is guided for the first quarter of 2027 and the application for the second (one slide of the November deck says the first half for the topline). A rolling filing planned for Q3 2026 did not start: under FDA policy the company must first bring topline data to a meeting. In August it spoke of possible approval in Q4 2027; the November release and slides, as read, do not repeat that.",
+   "designations": "FDA orphan drug and RMAT designations; EMA orphan designation. RMAT covers retinitis pigmentosa with NR2E3 and RHO mutations.",
+   "rights": "Ocugen keeps the US, Europe and Japan. Greater China belongs to CanSinoBIO (royalty to Ocugen in the mid to high single digits). South Korea: Kwangdong (25% of net sales, up to $6.5M of development and regulatory payments, $1.5M per $15M of sales). Middle East and North Africa: Roots (22%, up to $4.0M upfront and in milestones, up to $255.0M of sales milestones). Australia, New Zealand and six South-East Asian countries: Celairis (high single digits plus half of gross profit; up to $7.1M, of which $6.1M is the upfront and a fee on positive Phase 3 data). Ocugen owes two layers of royalty on its own sales: low to mid single digits to CanSinoBIO (on sales outside Greater China) and a low single-digit rate to the Schepens institute (2019 terms, which may have changed). I take 6 points for both, once, in the share kept.",
    "econType": "owned",
-   "econNote": "Wholly owned in US/EU; regional licenses (MENA, Australia, ASEAN) for small payments",
-   "netMarginPct": 60,
-   "peakSalesUSDm": 1000,
-   "peakSalesBasis": "Estimate: patients times gene-therapy price; consensus 2032 about $2.6B is far higher",
+   "netMarginPct": 51,
+   "econNote": "Blended on end-market sales. Ocugen's own territory ($580M of the peak): 55% = 100 less about 12 for making it, 22 for a small specialist sales and medical team (50 to 100 centres), 5 for access and distribution and 6 for royalties. Partner territories ($70M): about 20% (royalties of 22% to 25%, or a royalty plus half of gross profit; China lower). (580 x 55% + 70 x 20%) / 650 = 51%. No cost of goods or supply price has been published, so 55% is my estimate. Ocugen owes two layers of royalty on its own sales: low to mid single digits to CanSinoBIO (on sales outside Greater China) and a low single-digit rate to the Schepens institute (2019 terms, which may have changed). I take 6 points for both, once, in the share kept. At 60% kept the value is $0.89 a share.",
+   "peakSalesUSDm": 650,
+   "peakSalesBasis": "My estimate of a yearly average, because a one-time treatment uses up its patients. US: about 720 patients a year (about 70 centres treating about ten each) at about $600,000 net for both eyes = $430M. Europe and Japan: about 500 at about $300,000 = $150M. Partner territories $70M. Total $650M, about 1,220 patients a year in Ocugen's own markets; over twelve years about 15,000, or 5% of the roughly 300,000 patients the company counts in the US and Europe (conference summary). Yardsticks: Luxturna, the one approved gene therapy for an inherited retinal disease, treats a single rare gene. It listed at $425,000 an eye in 2018, peaked at about $52M a year (company slide) and sold about CHF 18M in 2024, down 59% (trade press, search extract). So $650M is more than twelve times that drug's best year, for a group of patients the company counts in hundreds of thousands; no gene therapy for the retina has sold on that scale. The figure also assumes a label for any gene: the RMAT designation names only NR2E3 and RHO mutations, and a label held to those would be worth a fraction of it. Management speaks of $1 million to $2 million a treatment. The published revenue estimate held in the tracker's first-pass row is far higher ($2,580M for the whole company in 2032). The single-pass record had $1,000M, which would give $1.21 a share. Half: $0.29.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028,
+   "launchYear": 2028.5,
    "yearsToPeak": 6,
-   "loeYear": 2040,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 120,
-   "milestonesUSDm": 0,
-   "posApprovalPct": 55,
-   "posBaseRatePct": 55,
-   "posNextCatalystPct": 55,
-   "posRationale": "Phase 3 rare disease base 65 less 10: gene-agnostic modifier mechanism not validated",
-   "keyTrial": "",
-   "efficacy": "Phase 3 rare disease base 65 less 10: gene-agnostic modifier mechanism not validated",
-   "safety": "",
-   "evidenceGaps": "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population.",
-   "nextCatalyst": "OCU400 Phase 3 topline",
-   "competition": "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population.",
+   "loeYear": 2040.5,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval in mid-2028 = 2040.5. It bars copies, not a different gene therapy. A licensed US patent on nuclear hormone receptor genes expires in March 2034 (search extract) and the company's issued patents run out between 2025 and 2038. If sales began to fade in mid-2035 the value would be $0.52 a share.",
+   "remainingDevCostUSDm": 45,
+   "milestonesUSDm": 15,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. OCU400 has no controlled result behind it, so I use 30% = about 45% that the Phase 3 meets its endpoint x about 70% that an approval follows, rounded down. How the earlier trial measured benefit: open-label, each treated eye against the same person's untreated eye, on tests that depend on effort, in 18 people, of whom 10 were assessed at two years and 8 at three; and the headline counts are of patients 'improved or preserved', so one who only held steady counts as a success. What the Phase 3 must show is harder: a better result in treated than in untreated patients at 52 weeks on a maze test the company developed itself (registry), in a trial sized on patients who gain two light levels (conference summary). Down: J&J's X-linked gene therapy missed a maze-type primary endpoint in Phase 3 (May 2025); the gene-agnostic idea is unproven; and both of the company's other drugs did worse in controlled or fuller data than in their first small sets (OCU410 from 46% to 18%; OCU410ST from 54% against the other eye in Phase 1 to a negative direction at its interim look). Up: 140 patients, randomised two to one, with 99% stated power if half of treated patients respond against 10% of controls (conference summary); RMAT designation; no approved drug for most patients. For the 70%: the FDA cleared this trial, and it approved Luxturna on a maze test from an open-label trial of 31 people with untreated controls and masked graders (1.8 light levels gained against 0.2; Lancet 2017). Against that, patients know what they received, the application would come from a company whose own accounts doubt the next year, and who will make US commercial supply is not known. The tracker's checked records put two Phase 3 eye drugs that do have randomised Phase 2 results at 30% (Annexon's vonaprument) and 35% (Tarsus's gildeuretinol); the first draft of this record had OCU400 at 35%. The decisive event is the topline in Q1 2027. Each point of odds is worth about $0.03 a share. At 20%: $0.44 a share; at 25%: $0.59; at 35%: $0.88; at 45%: $1.18; at the plain base rate of 60%: $1.63.",
+   "keyTrial": "liMeliGhT, NCT06388200: 140 people, two to one against untreated controls, assessor-masked, one arm with RHO mutations and one with any gene. Primary endpoint (registry): change in functional vision at week 52 on the Luminance Dependent Navigation Assessment, both arms pooled. The company's September slides put low-light visual acuity first and the maze second; the registry is followed here. Controls may be treated after 12 months.",
+   "efficacy": "Phase 1/2, open-label, against the untreated eye: at two years low-light visual acuity better (p=0.005; 10 of 10 improved or preserved); at three years 7 of 8 improved or preserved, with a gain of about two lines; 16 of 18 stable or better on at least one measure. A conference summary gives 71% responders against 0% on the maze test, without patient numbers.",
+   "safety": "No new treatment-related serious adverse event over three years (10-K). Surgery under the retina carries its own risk.",
+   "evidenceGaps": "No controlled data. Whether the benefit holds across genes; how much a change on the company's own maze test means to regulators and payers; price; cost of goods; who will make US commercial supply.",
+   "nextCatalyst": "Phase 3 topline, guided for Q1 2027; application guided for Q2 2027.",
+   "competition": "Mogenry (Nanoscope), a light-sensing gene therapy for severe loss from any gene: filed, FDA date in the first half of 2027. Laru-zova (Beacon), X-linked disease: pivotal trial won in September 2026. Bota-vec (MeiraGTx), X-linked: filing planned after a missed Phase 3. N-acetylcysteine, a pill: Phase 3 to 2029. Luxturna covers RPE65 mutations only.",
+   "categoryName": "Retinitis pigmentosa: gene therapies",
+   "categoryArea": "Ophthalmology (rare genetic)",
+   "categoryComparators": "Mogenry (Nanoscope), laru-zova (Beacon), bota-vec (MeiraGTx), Luxturna (Roche), RTx-015 (Ray).",
    "risks": [
-    "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population."
+    "The maze-test endpoint misses, as it did for a rival",
+    "Regulators discount an effort-based test in patients who know what they received",
+    "The company cannot fund the filing and launch without shares it is not yet allowed to issue",
+    "Rival Mogenry is approved first",
+    "Payers resist about $600,000 a patient"
    ],
    "sources": [
     {
-     "name": "Q3 2026 results · ir.ocugen.com",
-     "url": "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
+     "name": "ClinicalTrials.gov NCT06388200 (OCU400 Phase 3)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06388200"
     },
     {
-     "name": "StockAnalysis OCGN statistics",
-     "url": "https://stockanalysis.com/stocks/ocgn/statistics/"
+     "name": "Ocugen 2025 Form 10-K (data, patents, partners, markets)",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026014435/ocgn-20251231.htm"
     },
     {
-     "name": "StockAnalysis OCGN news",
-     "url": "https://stockanalysis.com/stocks/ocgn/"
+     "name": "Ocugen 2025 Form 10-K: licence agreements note",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026014435/R10.htm"
+    },
+    {
+     "name": "Ocugen Q2 2026 Form 10-Q (rolling filing, possible approval in Q4 2027)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026054057/ocgn-20260630.htm"
+    },
+    {
+     "name": "Ocugen Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926122401/tm2628896d1_ex99-1.htm"
+    },
+    {
+     "name": "Ocugen Q3 2026 results slides (8-K Exhibit 99.2; timing of data and filings)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926122401/tm2628896d1_ex99-2.htm"
+    },
+    {
+     "name": "Ocugen 8-K: OCU410ST interim review; OCU410 Phase 3 first dose",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926105968/tm2624985d1_8k.htm"
+    },
+    {
+     "name": "Ocugen release on the Bahamas approval, with OCU400 timing (Finviz copy)",
+     "date": "2026.12.07",
+     "url": "https://finviz.com/news/430530/ocugen-receives-full-approval-under-the-bahamas-longevity-and-regenerative-therapies-act-to-supply-ocu400-for-treatment-of-retinitis-pigmentosa-patients"
+    },
+    {
+     "name": "Quartr summary of the company at the Piper Sandler conference (machine-made; price range, patients, trial power)",
+     "date": "2026.12",
+     "url": "https://quartr.com/events/ocugen-inc-ocgn-piper-sandler-38th-annual-healthcare-conference_3Yi3F7tB"
+    },
+    {
+     "name": "Ocugen 8-K: Kwangdong licence, South Korea",
+     "date": "2025.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465925090113/tm2526167d1_8k.htm"
+    },
+    {
+     "name": "Ocugen 8-K: Roots licence, Middle East and North Africa",
+     "date": "2026.10.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926115921/tm2627592d1_8k.htm"
+    },
+    {
+     "name": "Ocugen 8-K: Celairis licence, Australia, New Zealand and South-East Asia",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926124836/tm2629434d1_8k.htm"
+    },
+    {
+     "name": "Ocugen 2019 filing: Schepens and Colorado licence terms (may have changed)",
+     "date": "2019.09.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465919053261/a19-19180_1ex99d1.htm"
+    },
+    {
+     "name": "American Academy of Ophthalmology: Luxturna list price $850,000 (search extract)",
+     "date": "2018.01.05",
+     "url": "https://www.aao.org/headline/spark-unveils-850-000-price-tag-luxturna"
+    },
+    {
+     "name": "Lancet 2017: Efficacy and safety of voretigene neparvovec (AAV2-hRPE65v2) in patients with RPE65-mediated inherited retinal dystrophy: a randomised, controlled, open-label, phase 3 trial (abstract read on PubMed, PMID 28712537)",
+     "date": "2017.08.26",
+     "url": "https://doi.org/10.1016/S0140-6736(17)31868-8"
+    },
+    {
+     "name": "Fierce Pharma: Roche overhauls its Spark gene therapy unit; Luxturna sales in 2024 (search extract; undated in the fact file, dated here to the 2024 results season)",
+     "date": "2025.01",
+     "url": "https://www.fiercepharma.com/pharma/roche-overhauls-spark-gene-therapy-unit-recording-24b-full-impairment"
+    },
+    {
+     "name": "Foundation Fighting Blindness: J&J's X-linked gene therapy missed its primary endpoint (search extract)",
+     "date": "2025.05",
+     "url": "https://www.fightingblindness.org/news/j-j-s-xlrp-gene-therapy-didn-t-meet-primary-endpoint-in-phase-3-clinical-trial-2290"
+    },
+    {
+     "name": "Ophthalmology Times: FDA accepts the Mogenry filing (search extract)",
+     "date": "2026.09",
+     "url": "https://www.ophthalmologytimes.com/view/fda-accepts-bla-for-mogenry-in-retinitis-pigmentosa"
     }
    ]
   },
   {
    "id": "ocu410-geographic-atrophy-a-2",
    "drug": "OCU410",
-   "indication": "Geographic atrophy (ArMaDa3)",
-   "modality": "cell or gene therapy",
-   "target": "Gene modifier",
-   "mechanism": "Gene modifier",
+   "brand": "none yet",
+   "codes": "AAV5-hRORA",
+   "indication": "Geographic atrophy from dry macular degeneration (ArMaDa3 Phase 3)",
+   "modality": "AAV gene therapy (one injection under the retina)",
+   "target": "RORA",
+   "mechanism": "AAV5 carries the RORA gene into the retina. RORA is said to act on fat handling, inflammation, oxidative stress and complement, so one dose is meant to slow the spread of dead retina that approved drugs slow with injections every month or two.",
    "stage": "Phase 3",
-   "stageDetail": "",
-   "rights": "Wholly owned",
+   "stageDetail": "ArMaDa3 (NCT07770828): first patient dosed, announced 1 Sep 2026; recruiting at 27 sites, 240 planned, two to one against no treatment. The registry's primary endpoint is lesion growth at Month 24; the company speaks of 12 months. Registry primary completion 30 Jul 2028, less than 24 months after the trial began on 11 Aug 2026, which fits a 12-month endpoint better than a 24-month one; the model keeps the later reading. The company expects enrolment to finish in 2027 (conference summary) and targets an application in 2028. One trial is agreed with the FDA as the basis for an application.",
+   "designations": "FDA RMAT designation (July 2026).",
+   "rights": "Ocugen holds the world outside Greater China, which belongs to CanSinoBIO (royalty to Ocugen in the mid to high single digits, not valued). Ocugen owes two layers of royalty on its own sales: low to mid single digits to CanSinoBIO (on sales outside Greater China) and a low single-digit rate to the Schepens institute (2019 terms, which may have changed). I take 6 points for both, once, in the share kept. No patent is listed as issued for this drug, only applications. No partner pays for the Phase 3.",
    "econType": "owned",
-   "econNote": "Wholly owned",
-   "netMarginPct": 60,
-   "peakSalesUSDm": 1500,
-   "peakSalesBasis": "Estimate: large market but Syfovre and Izervay set a price anchor",
+   "netMarginPct": 45,
+   "econNote": "45% of sales = 100 less about 15 for making a vector sold at a far lower price than a rare-disease gene therapy, 34 for a national retina sales force and access, and 6 for royalties. The tracker's Annexon record uses 50% for its drug in this disease, with no royalty. The model charges the whole trial to Ocugen, which cannot pay for it from the cash it has. If a partner paid for it and Ocugen kept a 15% royalty, the model value would be $0.75 a share, about the same. Below about $425M of peak sales the line is worth less than nothing at these odds, because the trial's cost is charged in full. Ocugen owes two layers of royalty on its own sales: low to mid single digits to CanSinoBIO (on sales outside Greater China) and a low single-digit rate to the Schepens institute (2019 terms, which may have changed). I take 6 points for both, once, in the share kept.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate: about 6,000 US patients a year at about $90,000 net ($540M) and about 1,500 elsewhere at about $40,000 ($60M) = $600M. The price is a few years of the approved drugs: at launch list prices of $2,190 (Syfovre) and $2,100 (Izervay) a vial, six to twelve doses a year cost $13,000 to $26,000. Management speaks of $300,000 to $600,000, which I do not use: the drug would be bought mostly for people on Medicare, beside two approved drugs. Share: the two approved drugs sell about $1.5 billion a year (Syfovre $191M in Q3 2026; Izervay JPY 56.2 billion for April to September 2026, about $370M at an assumed 152 yen to the dollar; both from search extracts), so $600M is about 40% of today's market and 15% of the $4 billion the Annexon record assumes for the mid-2030s. It needs surgery, where rivals need an office injection. The single-pass record had $1,500M. Half: $0.60 a share; twice: $1.00.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2030,
+   "launchYear": 2031.0,
    "yearsToPeak": 6,
-   "loeYear": 2041,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 150,
+   "loeYear": 2043.0,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval around the end of 2030 = 2043.0. No issued patent is listed for this drug, and the exclusivity does not bar a different gene therapy.",
+   "remainingDevCostUSDm": 85,
    "milestonesUSDm": 0,
-   "posApprovalPct": 30,
-   "posBaseRatePct": 55,
-   "posNextCatalystPct": 30,
-   "posRationale": "Phase 3 just started in a hard indication; below base rate No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Phase 3 just started in a hard indication; below base rate",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posNextCatalystPct": 22,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. I use 15% = about 22% that the trial succeeds x about 70% that one trial is enough and accepted. The full Phase 2 (51 randomised) slowed lesion growth by 31% at the medium dose (16 treated against 12 controls, p<0.05), 16% at the high dose (11 against 12, no p-value given) and 18% pooled (42 patients, no p-value seen). In January 2026 the company had shown 46% on 23 patients. The high dose did less than the medium one in the main group; in larger lesions (5 to 17.5 mm2) the two were close, 33% and 31%. An effect of about 18% is close to what the approved drugs show (15% at 12 months and 22% at 24, as the company cites them; not head to head), and 240 patients are few to prove it. The same gene in Stargardt disease ran in the negative direction at an interim look. The trial is not funded to its end. At 10%: $0.64 a share; at 25%: $0.91; at the plain base rate of 60%: $1.54.",
+   "keyTrial": "ArMaDa3, NCT07770828: 240 people aged 55 and over, two to one against no treatment (no sham), assessor-masked, one 200 microlitre dose of 1 x 10^10 vector genomes. Primary endpoint (registry): slope of the square root of lesion area at Month 24.",
+   "efficacy": "Phase 2, 12 months, lesion growth against control: medium dose 31% slower (16 against 12, p<0.05), high dose 16% (11 against 12), pooled 18% (N=42). Loss of the light-sensing layer 27% slower at the medium dose (exploratory). No vision benefit was found in what was read.",
+   "safety": "No drug-related serious adverse event reported in Phase 2.",
+   "evidenceGaps": "Whether the primary endpoint is at 12 or 24 months; why the high dose did less; the high-dose p-value; any vision benefit; who pays for the trial.",
+   "nextCatalyst": "Enrolment complete in 2027; Phase 3 data in 2028 (company), or about late 2029 if the registry's Month 24 endpoint holds.",
+   "competition": "Syfovre (Biogen, formerly Apellis) and Izervay (Astellas) are approved injections. In trials: vonaprument (Annexon, data in Q3 2027), tinlarebant (Belite, a pill, primary completion June 2027), pozelimab with cemdisiran (Regeneron, July 2028), elamipretide (August 2027) and a J&J gene therapy.",
+   "categoryName": "Geographic atrophy",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Syfovre (Biogen), Izervay (Astellas), vonaprument (Annexon), tinlarebant (Belite Bio), pozelimab/cemdisiran (Regeneron), JNJ-81201887 (J&J).",
    "risks": [
-    "Phase 3 just started in a hard indication; below base rate"
+    "The effect is no larger than that of the approved injections",
+    "The trial is too small to prove a modest effect",
+    "The Month 24 endpoint moves data to 2029",
+    "No partner and no cash to finish the trial",
+    "Surgery under the retina deters doctors and patients"
    ],
    "sources": [
     {
-     "name": "Q3 2026 results · ir.ocugen.com",
-     "url": "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
+     "name": "ClinicalTrials.gov NCT07770828 (OCU410 Phase 3, ArMaDa3)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07770828"
     },
     {
-     "name": "StockAnalysis OCGN statistics",
-     "url": "https://stockanalysis.com/stocks/ocgn/statistics/"
+     "name": "ClinicalTrials.gov NCT06018558 (OCU410 Phase 1/2, ArMaDa)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06018558"
     },
     {
-     "name": "StockAnalysis OCGN news",
-     "url": "https://stockanalysis.com/stocks/ocgn/"
+     "name": "Ocugen slides: OCU410 Phase 2 full 12-month topline",
+     "date": "2026.03.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926033724/tm269664d1_ex99-2.htm"
+    },
+    {
+     "name": "Ocugen 2025 Form 10-K (data, patents, partners, markets)",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026014435/ocgn-20251231.htm"
+    },
+    {
+     "name": "Ocugen 2025 Form 10-K: licence agreements note",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026014435/R10.htm"
+    },
+    {
+     "name": "Ocugen 8-K: OCU410ST interim review; OCU410 Phase 3 first dose",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926105968/tm2624985d1_8k.htm"
+    },
+    {
+     "name": "Ocugen Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926122401/tm2628896d1_ex99-1.htm"
+    },
+    {
+     "name": "Ocugen Q3 2026 results slides (8-K Exhibit 99.2; timing of data and filings)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926122401/tm2628896d1_ex99-2.htm"
+    },
+    {
+     "name": "Apellis 2025 results (Syfovre sales; search extract)",
+     "date": "2026.02",
+     "url": "https://investors.apellis.com/node/16891"
+    },
+    {
+     "name": "Astellas half-year results script (Izervay sales; search extract)",
+     "date": "2026.11.04",
+     "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_script_en.pdf"
+    },
+    {
+     "name": "Annexon: vonaprument Phase 3 continues to Month 24 (Finviz copy; search extract)",
+     "date": "2026.12.15",
+     "url": "https://finviz.com/news/433867/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-atrophy-continues-to-month-24-primary-endpoint"
     }
    ]
   },
   {
    "id": "ocu410st-stargardt-disease-3",
    "drug": "OCU410ST",
-   "indication": "Stargardt disease",
-   "modality": "cell or gene therapy",
-   "target": "Gene modifier",
-   "mechanism": "Gene modifier",
+   "brand": "none yet",
+   "codes": "AAV5-hRORA",
+   "indication": "Stargardt disease (GARDian3 Phase 2/3)",
+   "modality": "AAV gene therapy (one injection under the retina)",
+   "target": "RORA",
+   "mechanism": "The same RORA gene therapy as OCU410, given to people with Stargardt disease, an inherited loss of central vision. It is meant to slow the loss of retina, not to repair the faulty gene.",
    "stage": "Phase 3",
-   "stageDetail": "",
-   "rights": "Wholly owned",
+   "stageDetail": "Phase 2/3 GARDian3 (NCT05956626), 63 patients, dosing complete (announced 1 Apr 2026). On 3 Sep 2026 the monitoring committee reviewed 26 patients (16 treated, 10 control) after eight months. By the 8-K of 8 Sep it noted that futility could be considered, because the treatment effect ran in the negative direction in that sample and because of other interim results. It recommended a modification, to obtain eight-month data on all patients, with the study otherwise going on under its existing protocol (the filing speaks both of modifying and continuing the study and of continuing under the existing protocol). Its reason: lesion sizes at the start were unbalanced in the 26, and the filing says that imbalance does not exist in the whole group at eight months. No effect size was given, and the Q3 results release does not mention the review. Eight-month data on all 63 should exist by about now (my arithmetic); no result was found.",
+   "designations": "FDA orphan drug and rare paediatric disease designations; EMA orphan designation.",
+   "rights": "Ocugen holds the world outside Greater China, which belongs to CanSinoBIO (royalty to Ocugen in the mid to high single digits, not valued). Ocugen owes two layers of royalty on its own sales: low to mid single digits to CanSinoBIO (on sales outside Greater China) and a low single-digit rate to the Schepens institute (2019 terms, which may have changed). I take 6 points for both, once, in the share kept.",
    "econType": "owned",
-   "econNote": "Wholly owned",
-   "netMarginPct": 60,
-   "peakSalesUSDm": 300,
-   "peakSalesBasis": "Estimate: small rare-disease population",
+   "netMarginPct": 50,
+   "econNote": "50% of sales: OCU400's 55% in its own territory less 5 points for fixed selling cost over a small product. Ocugen owes two layers of royalty on its own sales: low to mid single digits to CanSinoBIO (on sales outside Greater China) and a low single-digit rate to the Schepens institute (2019 terms, which may have changed). I take 6 points for both, once, in the share kept.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate: about 250 US patients a year at about $500,000 ($125M) and about 100 in Europe at about $250,000 ($25M) = $150M, about 350 a year of the roughly 100,000 patients in the US and Europe (10-K). By launch a pill, tinlarebant, may have been sold for more than a year. The tracker's Tarsus record puts another pill for this disease at $500M; a surgical one-time treatment behind pills gets less. The single-pass record had $300M. Twice: $0.77 a share.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028,
+   "launchYear": 2029.0,
    "yearsToPeak": 5,
-   "loeYear": 2040,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 60,
+   "loeYear": 2041.0,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval around the end of 2028 = 2041.0. No issued patent is listed for this drug.",
+   "remainingDevCostUSDm": 8,
    "milestonesUSDm": 0,
-   "posApprovalPct": 50,
-   "posBaseRatePct": 55,
-   "posNextCatalystPct": 50,
-   "posRationale": "Phase 2/3 rare disease; unvalidated mechanism No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Phase 2/3 rare disease; unvalidated mechanism",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posNextCatalystPct": 8,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. I use 5% = about 8% that the final result succeeds x about 65% that 63 patients are enough. The independent committee raised futility because the effect ran in the negative direction in 26 patients, two in five of the whole trial, so the other 37 would have to do very well. The trial can only show a large effect: it is powered for a 25% difference (search extract). Kept above zero because the committee did not stop the trial, pointed to unbalanced lesions at the start and wants the full set. Phase 1 gave 54% slower growth in the few patients assessed (10-K; the registry says 48%), against their own other eye. The single-pass record had 50% and did not mention the review. At 15%: $0.80 a share; with the drug left out: $0.72; at the plain base rate of 60%: $1.10.",
+   "keyTrial": "GARDian3, NCT05956626: 63 patients, two to one against no treatment, assessor-masked. Primary endpoint: change in the area of atrophic lesions at 12 months.",
+   "efficacy": "Phase 1: lesion growth 54% slower than in the untreated eye at 12 months and about six letters gained (9 dosed, 6 evaluable on one measure). Phase 2/3 interim: negative direction in 26 patients, size not disclosed.",
+   "safety": "No drug-related serious adverse event reported in Phase 1. The interim 8-K, as read, gives no safety comment.",
+   "evidenceGaps": "The size of the interim effect; what the other interim results were; what was modified; the outcome of the eight-month review of all patients.",
+   "nextCatalyst": "Eight-month data on all 63 patients to the committee (undated), then topline guided for Q2 2027.",
+   "competition": "Tinlarebant (Belite, a daily pill) slowed lesion growth by 36% against placebo in Phase 3 and has an FDA date of 12 May 2027. Gildeuretinol (Tarsus, a pill) is in Phase 3. Several genetic medicines are in Phase 1/2.",
+   "categoryName": "Stargardt disease",
+   "categoryArea": "Ophthalmology (rare genetic)",
+   "categoryComparators": "tinlarebant (Belite Bio), gildeuretinol (Tarsus), AAVB-039, SB-007, ACDN-01, VG801.",
    "risks": [
-    "Phase 2/3 rare disease; unvalidated mechanism"
+    "The full data confirm the negative direction and the trial is stopped",
+    "A pill is approved first",
+    "A failure here weakens OCU410, which carries the same gene"
    ],
    "sources": [
     {
-     "name": "Q3 2026 results · ir.ocugen.com",
-     "url": "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
+     "name": "Ocugen 8-K: OCU410ST interim review; OCU410 Phase 3 first dose",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926105968/tm2624985d1_8k.htm"
     },
     {
-     "name": "StockAnalysis OCGN statistics",
-     "url": "https://stockanalysis.com/stocks/ocgn/statistics/"
+     "name": "ClinicalTrials.gov NCT05956626 (OCU410ST Phase 1 and Phase 2/3)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT05956626"
     },
     {
-     "name": "StockAnalysis OCGN news",
-     "url": "https://stockanalysis.com/stocks/ocgn/"
+     "name": "Ocugen 2025 Form 10-K (data, patents, partners, markets)",
+     "date": "2026.03.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026014435/ocgn-20251231.htm"
+    },
+    {
+     "name": "Ocugen Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926122401/tm2628896d1_ex99-1.htm"
+    },
+    {
+     "name": "Ocugen Q3 2026 results slides (8-K Exhibit 99.2; timing of data and filings)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926122401/tm2628896d1_ex99-2.htm"
+    },
+    {
+     "name": "Foundation Fighting Blindness: FDA decision on tinlarebant moved to 12 May 2027",
+     "date": "2026.11.25",
+     "url": "https://www.fightingblindness.org/news/fda-decision-on-stargardt-drug-tinlarebant-extended-by-three-months-4996"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2027-03-31",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "2027-03 estimate",
-   "certainty": "estimated",
-   "event": "OCU400 Phase 3 topline",
-   "assetId": "ocu400-retinitis-pigmentosa-1",
-   "importance": "high",
-   "type": "Clinical update",
-   "posPct": 55,
-   "winLooksLike": "Require a meaningful prespecified functional benefit over control. Genotype-specific therapies have a different eligible population.",
-   "sourceUrl": "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 16,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $16M per quarter.",
-  "untilYear": 2030,
-  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-  "raiseUSDm": 113,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
  "sources": [
   {
-   "name": "Q3 2026 results · ir.ocugen.com",
-   "url": "https://ir.ocugen.com/news-releases/news-release-details/ocugen-provides-business-update-third-quarter-2026-financial"
+   "name": "Ocugen Q3 2026 Form 10-Q (balance sheet, notes, shares, going concern, programme costs)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930.htm"
   },
   {
-   "name": "StockAnalysis OCGN statistics",
-   "url": "https://stockanalysis.com/stocks/ocgn/statistics/"
+   "name": "Ocugen Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926122401/tm2628896d1_ex99-1.htm"
   },
   {
-   "name": "StockAnalysis OCGN news",
-   "url": "https://stockanalysis.com/stocks/ocgn/"
+   "name": "Ocugen Q3 2026 results slides (8-K Exhibit 99.2; timing of data and filings)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926122401/tm2628896d1_ex99-2.htm"
+  },
+  {
+   "name": "Ocugen 8-K: 6.75% convertible senior notes due 2034",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926057138/tm2613898d1_8k.htm"
+  },
+  {
+   "name": "Ocugen indenture for the 2034 notes (delisting, share covenant)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926057138/tm2613898d1_ex4-1.htm"
+  },
+  {
+   "name": "Ocugen proxy statement: request for 250,000,000 more authorised shares",
+   "date": "2026.07.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000114036126030258/ny20077846x2_def14a.htm"
+  },
+  {
+   "name": "Ocugen 8-K: special meeting cancelled; smaller request planned",
+   "date": "2026.12.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026079322/ocgn-20261214.htm"
+  },
+  {
+   "name": "Ocugen 8-K: Nasdaq minimum bid price notice",
+   "date": "2026.11.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026075968/ocgn-20261119.htm"
+  },
+  {
+   "name": "Ocugen 8-K: OCU410ST interim review; OCU410 Phase 3 first dose",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926105968/tm2624985d1_8k.htm"
+  },
+  {
+   "name": "Ocugen slides: OCU410 Phase 2 full 12-month topline",
+   "date": "2026.03.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926033724/tm269664d1_ex99-2.htm"
+  },
+  {
+   "name": "Ocugen Q2 2026 Form 10-Q (rolling filing, possible approval in Q4 2027)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026054057/ocgn-20260630.htm"
+  },
+  {
+   "name": "Ocugen 2025 Form 10-K (data, patents, partners, markets)",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026014435/ocgn-20251231.htm"
+  },
+  {
+   "name": "Ocugen 2025 Form 10-K: licence agreements note",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026014435/R10.htm"
+  },
+  {
+   "name": "Ocugen 2025 Form 10-K: statement of operations",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026014435/R5.htm"
+  },
+  {
+   "name": "Ocugen 2025 Form 10-K: income taxes note",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026014435/R21.htm"
+  },
+  {
+   "name": "Ocugen 8-K: Kwangdong licence, South Korea",
+   "date": "2025.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465925090113/tm2526167d1_8k.htm"
+  },
+  {
+   "name": "Ocugen 8-K: Roots licence, Middle East and North Africa",
+   "date": "2026.10.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926115921/tm2627592d1_8k.htm"
+  },
+  {
+   "name": "Ocugen 8-K: Celairis licence, Australia, New Zealand and South-East Asia",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465926124836/tm2629434d1_8k.htm"
+  },
+  {
+   "name": "Ocugen 2019 filing: Schepens and Colorado licence terms (may have changed)",
+   "date": "2019.09.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000110465919053261/a19-19180_1ex99d1.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06388200 (OCU400 Phase 3)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06388200"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07770828 (OCU410 Phase 3, ArMaDa3)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07770828"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06018558 (OCU410 Phase 1/2, ArMaDa)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06018558"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05956626 (OCU410ST Phase 1 and Phase 2/3)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT05956626"
+  },
+  {
+   "name": "Ocugen release on the Bahamas approval, with OCU400 timing (Finviz copy)",
+   "date": "2026.12.07",
+   "url": "https://finviz.com/news/430530/ocugen-receives-full-approval-under-the-bahamas-longevity-and-regenerative-therapies-act-to-supply-ocu400-for-treatment-of-retinitis-pigmentosa-patients"
+  },
+  {
+   "name": "Quartr summary of the company at the Piper Sandler conference (machine-made; price range, patients, trial power)",
+   "date": "2026.12",
+   "url": "https://quartr.com/events/ocugen-inc-ocgn-piper-sandler-38th-annual-healthcare-conference_3Yi3F7tB"
+  },
+  {
+   "name": "American Academy of Ophthalmology: Luxturna list price $850,000 (search extract)",
+   "date": "2018.01.05",
+   "url": "https://www.aao.org/headline/spark-unveils-850-000-price-tag-luxturna"
+  },
+  {
+   "name": "Lancet 2017: Efficacy and safety of voretigene neparvovec (AAV2-hRPE65v2) in patients with RPE65-mediated inherited retinal dystrophy: a randomised, controlled, open-label, phase 3 trial (abstract read on PubMed, PMID 28712537)",
+   "date": "2017.08.26",
+   "url": "https://doi.org/10.1016/S0140-6736(17)31868-8"
+  },
+  {
+   "name": "Fierce Pharma: Roche overhauls its Spark gene therapy unit; Luxturna sales in 2024 (search extract; undated in the fact file, dated here to the 2024 results season)",
+   "date": "2025.01",
+   "url": "https://www.fiercepharma.com/pharma/roche-overhauls-spark-gene-therapy-unit-recording-24b-full-impairment"
+  },
+  {
+   "name": "Foundation Fighting Blindness: J&J's X-linked gene therapy missed its primary endpoint (search extract)",
+   "date": "2025.05",
+   "url": "https://www.fightingblindness.org/news/j-j-s-xlrp-gene-therapy-didn-t-meet-primary-endpoint-in-phase-3-clinical-trial-2290"
+  },
+  {
+   "name": "Ophthalmology Times: FDA accepts the Mogenry filing (search extract)",
+   "date": "2026.09",
+   "url": "https://www.ophthalmologytimes.com/view/fda-accepts-bla-for-mogenry-in-retinitis-pigmentosa"
+  },
+  {
+   "name": "Foundation Fighting Blindness: FDA decision on tinlarebant moved to 12 May 2027",
+   "date": "2026.11.25",
+   "url": "https://www.fightingblindness.org/news/fda-decision-on-stargardt-drug-tinlarebant-extended-by-three-months-4996"
+  },
+  {
+   "name": "Apellis 2025 results (Syfovre sales; search extract)",
+   "date": "2026.02",
+   "url": "https://investors.apellis.com/node/16891"
+  },
+  {
+   "name": "Astellas half-year results script (Izervay sales; search extract)",
+   "date": "2026.11.04",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_script_en.pdf"
+  },
+  {
+   "name": "Annexon: vonaprument Phase 3 continues to Month 24 (Finviz copy; search extract)",
+   "date": "2026.12.15",
+   "url": "https://finviz.com/news/433867/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-atrophy-continues-to-month-24-primary-endpoint"
+  },
+  {
+   "name": "StockAnalysis: OCGN analyst targets (secondary source; read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/ocgn/forecast/"
+  },
+  {
+   "name": "StockAnalysis: OCGN daily price history (secondary source)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/ocgn/history/"
+  },
+  {
+   "name": "Finviz: OCGN performance figures (secondary source; read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://finviz.com/quote.ashx?t=OCGN"
+  },
+  {
+   "name": "SEC EDGAR filing list for Ocugen, CIK 1372299 (read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1372299"
   }
  ],
- "_verified": false
+ "researchNotes": "Researched on request on 21 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source. SEC filings were read through a page-reading tool, not as raw text; the discussion section of the Q3 10-Q could not be opened. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $0.80, the 21 Dec 2026 close): OCU400 $274.5M ($1011.0M if approval were certain; $2.2M of the $274.5M is licence payments), OCU410 $27.8M ($566.9M), OCU410ST $4.7M ($228.1M), drugs $306.9M, plus cash $84.3M less debt $131.5M = equity $259.7M; $0.73 per diluted share (-9%). After costs $0.49 (-39%; spending with a present value of $177.4M, and the $280M raise counted as 381M new shares at $0.73, the model value per share, because it is below the price). Stress test $0.14 (-83%); stress test after costs $0.21 (-74%). The second is the higher because the engine gives it the same $280M raised and the same 381M new shares as the value after costs: the stressed equity of $48.5M, less $177.4M of spending, plus the $280M, over the larger share count. The money raised is more than the spending charged, because it also pays for the trials, which the drug lines carry, and for the notes' interest, which the face value of the debt stands for; and the buyers are counted as paying $0.73 for a share the stress test puts at $0.14. With the new shares counted at the stressed value the figure would be $0.06. Sensitivities (model value per share, then after costs): OCU400 succeeds in Phase 3 $1.82 and $1.07; fails -$0.16 and -$0.66; approval certain $2.82 and $1.57; odds 20% $0.44 and $0.26, 25% $0.59 and $0.37, 35% $0.88 and $0.59, 45% $1.18 and $0.74, the plain base rate of 60% $1.63 and $0.97; peak sales at half $0.29 and $0.16, at $1,000M $1.21 and $0.76; share kept 60% $0.89 and $0.60; launch and exclusivity a year later $0.65 and $0.42. OCU410 left out altogether $0.66 and $0.43; approval certain $2.26 and $1.28; odds 10% $0.64 and $0.42, 25% $0.91 and $0.61, 60% $1.54 and $0.92; launch in 2029.5, as a 12-month endpoint would allow, $0.77 and $0.52; licensed to a partner that pays for the trial, for 15% of sales, with the raise $80M smaller, $0.75 and $0.46. OCU410ST at 15% $0.80 and $0.55. Every approval certain $4.97 and $2.65; if the notes then converted, adding 48.5M shares and leaving nothing to repay, $4.70 before costs. Discount rate 10.5%, the rate for a company that sells products at a loss, $0.90 and $0.59; 13.5% $0.59 and $0.38. Yearly spending a fifth higher $0.44 after costs, a fifth lower $0.54, with the raise unchanged; with the raise moved by $45M to match $0.47 and $0.52. Without stock compensation $0.52. Charging the notes' interest as spending as well as deducting the notes at face value would give $0.46. The raise at half the share price (696M new shares) $0.35; no raise $0.23. The OCU400 peak sales at which the model value equals the price: $702M at 30% odds; or odds of 32% at $650M. After costs the price needs peak sales of $1070M, or odds of 49%. Main judgment calls. Why the price is where it is: the shares are down 40% in 2026 and 70% from their 52-week high of $2.72 (data site). They stood at $1.85 on 4 May 2026, before the notes were priced (8-K). They closed below $1.00 on every day read from 12 Oct to 3 Dec, and Nasdaq's notice of 19 Nov followed 30 business days under $1.00. They rose to $1.16 on 7 Dec, the day of the Bahamas approval, then fell 10% on 11 Dec and 17% on 14 Dec, the day the company cancelled its share vote. No source found states the cause of any of these moves, and the daily list read starts on 12 Oct. Notes: deducted at face value, so their interest is not in the yearly spending (at par, face value already stands for the interest still to come); it is in the cash schedule behind the raise. Stage of OCU410ST: a Phase 2/3 meant to support approval, valued as Phase 3. Development costs, my estimates, outside costs only (staff are in the yearly spending): OCU400 $45M = about $21M to finish the trial and follow patients (seven quarters at the third quarter's $3.0M), $12M for US and European filings, $7M of long-term follow-up and $5M of licensor milestones (2019 terms: up to $6.0M on development and $10.5M on sales owed to Schepens; the sales part is not counted). OCU410 $85M = 240 patients at about $200,000 ($48M), $25M for manufacturing work, filing and licensor milestones, and $12M of follow-up to 2031; CanSinoBIO bears the cost of clinical supply. OCU410ST $8M = the rest of the trial and follow-up; filing (about $12M) would be paid only if the data are good and is left out. The engine charges these in full, whatever the odds, because the drugs are in Phase 3. Launch dates: OCU400 topline in Q1 2027, filing complete in the third quarter after an FDA meeting (guided for the second), about eight months of priority review and a few weeks to launch = mid-2028. OCU410: enrolment to about the third quarter of 2027, 24 months to the registry's endpoint, filing in early 2030 and approval at about the end of that year. OCU410ST: topline in Q2 2027, filing about the end of 2027, approval by the end of 2028. OCU400 milestones, $15M of a possible $17.6M: Kwangdong $6.5M, Roots $4.0M, Celairis $7.1M; the engine weights them by 30% and pays half at launch and half at peak. Sales milestones (up to $255.0M from Roots) are not counted. Counted once: royalties owed are only in the share kept; partner royalties only in OCU400's blended share; licence payments only in milestones; trial costs only on the drug lines; notes only in debt. Consistency with the tracker: the first-pass row has $85M of cash, $89M of debt, 339.3M shares, 60% kept on every drug, OCU400 at $1,000M and 55%, OCU410 at $1,500M and 30%, OCU410ST at $300M and 50%; every one of those drug figures is lower here, for the reasons on each line, and it names the trial liveSIGHT where the company says liMeliGhT. Annexon's record has vonaprument at $1,200M and 30% in geographic atrophy: OCU410 is at half the sales because it needs surgery and shows no vision benefit, and at half the odds because its effect faded in the full data. Tarsus's record puts gildeuretinol at $500M and 35% and counts 36,000 diagnosed US patients, against Ocugen's figure of 100,000 for the US and Europe together. MeiraGTx's record, a single-pass one that has not been checked, has bota-vec (X-linked disease) at 30% after its missed Phase 3. Not found and material: the assumptions behind 'into 2028'; any at-the-market share programme; the company's own count of reserved shares; the size of the OCU410ST interim effect and any later review; exact royalty rates to CanSinoBIO and Schepens; cost of goods; diagnosed and treated patient numbers. Resting on secondary sources: rivals' data and dates, sales of the approved drugs, conference remarks on price and trial power, and the price history. People are referred to by role. Second check, 21 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the Nasdaq notice and the 10-Q's notes read again through the page tool, and one paper found on PubMed). One input changed. OCU400's odds of approval fell from 35% to 30%, and the odds of a good Phase 3 from 50% to 45%. The draft's 35% stood level with or above the two Phase 3 eye drugs in the tracker's checked records that have randomised Phase 2 results behind them (Annexon's vonaprument at 30%, Tarsus's gildeuretinol at 35%). OCU400 has no controlled result, both of the company's other drugs did worse in controlled or fuller data than in their first small sets, and a rival missed on a maze test. The 70% that an approval follows a good result is kept: the FDA approved Luxturna on a maze test from an open-label trial with untreated controls (Lancet 2017), the design used here. With that change the model value went from $0.88 to $0.73 a share, the value after costs from $0.59 to $0.49, the stress test from $0.21 to $0.14 and the stress test after costs from $0.25 to $0.21. The model value is now below the price, so the engine counts the new shares at the model value ($0.73) and not at the price; the read does not change. Each point of OCU400's odds is worth about $0.03 a share, and the price sits between the value at 30% and the value at 35% ($0.88): before the costs the shares are priced about where the model puts them, and after the costs well above it. Kept: cash of $84.3M at 30 Sep 2026 with nothing added or taken off since; debt at face value, $131.5M; 353.78M shares with every performance unit counted; $60M a year of spending to 2030.5 (rebuilt from the third quarter: 12.500 - 2.986 - 2.834 + 7.204 = 13.884 a quarter, $55.5M a year, against $58.3M on the nine months, plus pre-launch cost at about half; the outside trial costs are on the drug lines, and the notes' interest is in neither, because the face value of the debt stands for it) and the $280M raise (rebuilt: $52.2M x 3.75 years, plus $133M of trials and $35.1M of interest, less $84.3M); OCU400's $650M, 51% kept, launch in 2028.5, exclusivity to 2040.5, $45M of development and $15M of licence payments; OCU410 at 15%, $600M, 45%, 2031.0 and $85M; OCU410ST at 5%; the three stage labels (each trial is meant to support approval, and the Stargardt one is described as the Phase 2/3 it is); other assets at zero; the read and both grades. Judged and left: OCU400's $650M is more than twelve times Luxturna's best year and assumes a label for any gene, but it needs only about 1,220 patients a year in Ocugen's own markets, 5% of the company's patient count over twelve years; OCU410's launch follows the registry's Month 24 endpoint although the registry's own completion date fits 12 months (a launch in 2029.5 gives $0.77 a share); OCU410's $85M of development stands up against the company's own cost of the 140-patient OCU400 trial (outside costs of $7.5M and $6.5M in the first nine months of 2025 and 2026, about $9M to $10M a year, or roughly $200,000 a patient over a trial of about 2.7 years, on my arithmetic), though Ocugen cannot pay it from the cash it has; OCU410's line is worth nothing below about $425M of peak sales, and a partner paying for its trial would leave the value about the same ($0.75). Text corrected: the room that a vote for 199 million shares would leave now takes off the 67.6M shares the notes can claim (127M, where the draft said 195M); the stress test after costs is explained as the engine works it out; the Stargardt committee's recommendation is given in both of the filing's wordings; Luxturna's 2024 sales and the trial behind its approval are added; the runway text says how far the company's 'into 2028' is from the path here (about $7.6M) and what the 10-Q's note gives as its reasons; the conditions for a second Nasdaq period are stated; and the odds on three dated events that are not readouts are marked as estimates and lowered (the share vote from 50% to 40%, the Nasdaq deadline from 65% to 55%, an application by June from 35% to 25%). Checked against a filing: the head office (11 Great Valley Parkway, Malvern, in the SEC's filer data). Not confirmed from a primary source: the 10-Q's discussion section and Part II, which the page tool again did not reach, so the assumptions behind 'into 2028', any at-the-market programme and the company's own count of reserved shares; Nasdaq's rulebook, which refused access, so whether a company with a stockholders' deficit ($17.7M at 30 Sep 2026) can be given a second 180 days; the website address (the fact files name only the investor site on the same domain); the size of the OCU410ST interim effect; the conference remarks on price, trial power and the 71% responder rate; rivals' data, dates and sales; the analyst targets and the price history, which come from data sites.",
+ "valueCase": {
+  "whyCheap": "The shares have lost 40% in 2026 and trade under $1.00. The company borrowed $130.0M in May at 6.75%, has $84.3M left, and said in November both that its cash runs into 2028 and that there is substantial doubt about the next year. It cannot sell many shares until holders authorise more. One of its three drugs ran the wrong way at an interim look, and another's early result shrank by more than half. What the market pays for the drugs, $320.2M, compares with $306.9M in the model. The model gives $0.73 a share before the costs the drug lines leave out and $0.49 after them.",
+  "marketFears": [
+   "OCU400's Phase 3 misses in Q1 2027 and nothing is left for the shares",
+   "New shares at under $1.00, or a reverse split, whatever the result",
+   "A delisting that lets noteholders demand their money at once",
+   "OCU410ST is stopped, and OCU410 with the same gene follows",
+   "OCU410 needs a costly trial that no partner has offered to fund"
+  ],
+  "closesGap": [
+   {
+    "event": "OCU400 Phase 3 topline (guided)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Vote on 199 million more authorised shares (planned for Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Nasdaq minimum bid deadline",
+    "date": "2027-05-18"
+   },
+   {
+    "event": "OCU410ST topline (guided Q2 2027)",
+    "date": "2027-06-30"
+   }
+  ],
+  "trapRisks": [
+   "If the trials fail the shares have nothing under them: cash of $84.3M less $131.5M owed is -$47.2M, or -$0.13 a share, before any wind-down cost. On my cash path the $48.4M left at 31 Mar 2027 would cover 37% of the debt. The notes rank ahead of the shares, so the shares would be worth nothing.",
+   "Even good data bring dilution. The $280M the model says is needed would take 381M new shares at $0.73, and the charter leaves 50.7M, already less than the 55.0M of options, units and warrants.",
+   "The planned vote for 199 million more would leave about 127M to sell after the options, units and warrants and the 67.6M shares the notes can claim, worth about $102M at today's price, far short of the need.",
+   "A second 180 days at Nasdaq is not assured. It needs the market-value test and every other initial listing standard except price to be met on 18 May 2027 (8-K), and the company had a stockholders' deficit of $17.7M at 30 Sep 2026. Whether that rules a second period out could not be checked: Nasdaq's rulebook refused access.",
+   "Holders cannot take shares for their notes until more are reserved or 15 May 2027 comes, and until they are reserved the company settles in cash.",
+   "The registry's Month 24 endpoint for OCU410 puts its data about two years after the cash runs out."
+  ],
+  "financing": "Cash and securities $84.3M at 30 Sep 2026; $131.5M owed at face value. Operations used $49.7M in nine months and $15.7M in the third quarter; note interest adds $8.8M a year. My path: $64.2M at the end of 2026, $48.4M at 31 Mar 2027, $28.3M at 30 Jun, $12.6M at 30 Sep and nothing by the end of 2027, before OCU410's Phase 3 costs rise. In 2026 the company raised about $20.7M net from 15.0M shares at $1.50 (January), $14.2M from warrants (March) and $112.5M net from the notes (May), of which about $32.7M repaid a loan. No sale after 30 Sep was found. To mid-2030 the model needs $364M against that cash, a shortfall of about $280M. A raise after a good OCU400 result would come at a higher price and hurt less, but still needs holders to authorise shares or approve a reverse split.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $259.7M, $0.73 per diluted share against $0.80 (-9%): drugs $306.9M, plus $84.3M of cash, less $131.5M of debt. Before the costs the model leaves out, the price is about what the model gives, and the answer turns on one input: each point of OCU400's odds is worth about $0.03 a share ($0.88 at 35%, $0.59 at 25%). After $60M a year of costs the drug lines leave out, to mid-2030, and a $280M raise it is $0.49 (-39%); the stress test gives $0.14 (-83%), and $0.21 with the costs as well. That last figure is the higher of the two only because the engine carries over the same $280M and the same 381M new shares, so that buyers are counted as paying $0.73 for a share the stress test puts at $0.14; with the new shares at the stressed value it would be $0.06. The single-pass record's $5.27 a share rested on far higher odds and sales, a carrying value for the notes and a yearly cost that was really one quarter's. The shares are a leveraged call on one readout: $1.82 a share on the model if OCU400's Phase 3 succeeds and -$0.16 if it fails, or $1.07 and -$0.66 after the costs. A figure below zero means the debt is larger than everything else: the notes rank first and the shares would be worth nothing. A strong topline and more authorised shares would change the read."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "OCU400, gene-agnostic gene therapy, retinitis pigmentosa",
+  "reason": "No drug here has succeeded in a trial meant to support approval. OCU400 has only open-label data against the untreated eye; OCU410's Phase 2 effect was modest and did not rise with dose; OCU410ST ran in the negative direction at an interim look. If OCU400 works it would have US biologic exclusivity to about 2040, but issued patents end by 2038, a licensed one in 2034, and one-time treatments use up their patients. Graded Unproven.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "OCU400 misses its Phase 3 endpoint",
+   "Lenders take control before launch",
+   "Other gene-agnostic therapies reach patients first"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 60,
+  "annualBasis": "From the Q3 2026 accounts. Research and development $12.500M less outside costs of OCU400 ($2.986M) and of OCU410 with OCU410ST ($2.834M), which are the drugs' development = $6.680M (staff $5.284M, OCU200 and other); general and administrative $7.204M. Total $13.9M a quarter, $55.5M a year. Pre-launch selling cost for OCU400: about $30M over the period (my estimate), spent only if the Phase 3 succeeds, so counted at about half = $4.2M a year. Total about $60M a year. The nine months to 30 Sep 2026 give a higher base ($58.3M a year against $55.5M), so the third quarter was not a dear one. Stock compensation was $1.955M in Q3, $7.8M a year; without it the value after costs is $0.52. The CanSinoBIO revenue ($2.0M in Q3) is mostly non-cash and not netted. The notes' interest ($8.8M a year) is not here, because the notes are deducted at face value; counting both would give $0.46. The single-pass record charged $16M a year, which is one quarter's cash use.",
+  "untilYear": 2030.5,
+  "untilBasis": "Two years after the modelled launch of OCU400 (mid-2028), the lead drug, which carries nearly all the value: to 2030.5, 3.6 years from the valuation date.",
+  "raiseUSDm": 280,
+  "raiseBasis": "From 30 Sep 2026, the balance-sheet date, to 2030.5 is 3.75 years. Spending in cash: $52.2M a year ($60M less $7.8M of stock compensation; depreciation was not found and is not taken off) x 3.75 = $196M. Development, not weighted by odds: OCU400 $45M, OCU410 $80M of its $85M, OCU410ST $8M = $133M. Interest on the notes, eight payments of $4.39M from November 2026 to May 2030, $35.1M. Need $364M against $84.3M of cash: a shortfall of $280M, entered as $280M. The notes' repayment falls after the period (the holders' first ordinary date is 15 May 2032). Left out: OCU400's first sales in 2028 to 2030, licence payments (contingent) and interest income. Against the company's statement: it says cash lasts into 2028; at the third quarter's rate plus interest it runs out in the fourth quarter of 2027, sooner as OCU410's trial grows. At $0.73 the raise is 381M new shares, 1.1 times the diluted count, counted at the model value per share, because it is below the price. That is the tracker's convention, not a forecast, and it could not be carried out today: the charter allows 390.0M shares, 50.7M are unissued, and 55.0M of options, units and warrants have a call on them. Holders would have to approve far more than the 199 million the company plans to ask for, or a reverse split, or the price would have to rise first. The convention also flatters: buyers are counted as paying more than a share is worth after the spending. At half the price (696M new shares) the value after costs is $0.35; with no raise $0.23, a figure that spends money the company does not have: the present cash pays for about a year.",
+  "_checkNote": "Checked on 21 Dec 2026 (second check); none of the three figures changed. Yearly figure: rebuilt from the third quarter, research 12.500 less the outside costs of OCU400 (2.986) and of OCU410 with OCU410ST (2.834), plus general costs 7.204 = 13.884 a quarter, $55.5M a year; the nine months give $58.3M, so the quarter is not a dear one. The outside trial costs are on the three drug lines and not here; staff, stock compensation and rent are here, once. The notes' interest ($8.8M a year) is in neither the yearly figure nor a drug line: the notes are deducted at face value, which at their own 6.75% is what the interest and the repayment together are worth today, so charging it again would count it twice. It is in the cash schedule behind the raise, where it adds shares and takes nothing more off the value. End year: OCU400 carries the most value, so 2028.5 plus two years. Raise: $52.2M x 3.75 years = $196M, plus $133M of trials not weighted by odds and $35.1M of interest, less $84.3M = $280M, entered as $280M. Against the company's statement: at the third quarter's cash use plus interest the cash falls about $7.6M short of 1 Jan 2028, so 'into 2028' holds only with flat spending and the licence fees, and the 10-Q of the same day doubts the next twelve months. After the review the model value ($0.73) is below the price, so the engine counts the new shares at the model value: 381M at $0.73. Not confirmed: the 10-Q's discussion section, so the assumptions behind 'into 2028' and any at-the-market programme. The pre-launch cost ($30M) is an estimate and depreciation was not found."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-21",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "ocu400-retinitis-pigmentosa-1",
+  "drug": "OCU400",
+  "indication": "Retinitis pigmentosa",
+  "evidence": "Open-label Phase 1/2 against the untreated eye: low-light visual acuity better at two years (p=0.005; 10 of 10 improved or preserved) and 7 of 8 improved or preserved at three years. No controlled data yet; the Phase 3 reads out in Q1 2027.",
+  "vsStandard": "No drug is approved for most people with the disease; Luxturna treats one rare gene. Mogenry, for severe loss, is under FDA review.",
+  "mechanism": "Adding NR2E3 to steady light-sensing cells whichever gene is faulty is unproven in a controlled trial. The company's other modifier gene, RORA, ran in the negative direction at an interim look in Stargardt disease.",
+  "path": "One 140-patient Phase 3 against untreated controls on a maze test at 52 weeks, then a US application guided for Q2 2027; the EMA accepts the same trial (search extract).",
+  "risk": "The endpoint is the company's own effort-based test in patients who know what they received, and a rival gene therapy missed on a similar one.",
+  "provesIt": {
+   "event": "OCU400 Phase 3 topline (guided)",
+   "date": "2027-03-31"
+  }
+ }
 }

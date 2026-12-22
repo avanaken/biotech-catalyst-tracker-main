@@ -8659,7 +8659,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/bhvn/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 97,
     "picked": false,
@@ -9795,7 +9795,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/pepg/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 108,
     "picked": false,
@@ -13473,7 +13473,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/iron/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -15607,7 +15607,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/zbio/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16869,7 +16869,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/tyra/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17309,7 +17309,7 @@ window.BT.value = {
      "url": "https://www.ophthalmologytimes.com/view/fda-grants-priority-review-to-tinlarebant-nda-for-stargardt-disease-type-1"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17909,7 +17909,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ptgx/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18577,7 +18577,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ewtx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -20164,7 +20164,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/pbls/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null

@@ -382,11 +382,15 @@ window.BT.events = [
    {
     "company": "Disc Medicine",
     "ticker": "IRON",
-    "tracked": "firstpass",
+    "tracked": "researched",
     "tier": "Medium",
     "drug": "DISC-3405, selcodebart and bitopertin",
     "setting": "Polycythemia vera; anemia of myelofibrosis; erythropoietic protoporphyria",
-    "assetIds": [],
+    "assetIds": [
+     "bitopertin-epp",
+     "selcodebart-myelofibrosis-anemia",
+     "disc-3405-polycythemia-vera"
+    ],
     "place": "The lead drug and both Phase 2 drugs",
     "newData": "New cut or new patients",
     "headline": "First results for monthly dosing in polycythemia vera, and the lead drug's Phase 3 in the late-breaking session",
@@ -1149,11 +1153,13 @@ window.BT.events = [
    {
     "company": "Protagonist Therapeutics",
     "ticker": "PTGX",
-    "tracked": "firstpass",
+    "tracked": "researched",
     "tier": "Lower",
     "drug": "Rusfertide",
     "setting": "Polycythemia vera (approved August 2026, with Takeda)",
-    "assetIds": [],
+    "assetIds": [
+     "rusfertide-polycythemia-vera"
+    ],
     "place": "Approved and partnered; not the largest part of the company",
     "newData": "A rival's results",
     "headline": "Two less frequently dosed rivals show their first mid-stage results back to back",
@@ -1594,7 +1600,7 @@ window.BT.events = [
     "drug": "Bitopertin (APOLLO)",
     "owner": "Disc Medicine",
     "ticker": "IRON",
-    "tracked": "firstpass",
+    "tracked": "researched",
     "setting": "Erythropoietic protoporphyria",
     "presentations": [
      {
@@ -1612,8 +1618,8 @@ window.BT.events = [
     "affects": [
      {
       "ticker": "IRON",
-      "tracked": "firstpass",
-      "name": "Disc Medicine Inc.",
+      "tracked": "researched",
+      "name": "Disc Medicine, Inc.",
       "note": "Its own lead drug"
      }
     ],
@@ -1931,8 +1937,8 @@ window.BT.events = [
    {
     "drug": "INCA033989 and JNJ-88549968",
     "owner": "Incyte; Johnson & Johnson",
-    "ticker": "",
-    "tracked": "",
+    "ticker": "INCY",
+    "tracked": "researched",
     "setting": "Myelofibrosis and essential thrombocythemia with a calreticulin mutation",
     "presentations": [
      {
@@ -2018,14 +2024,14 @@ window.BT.events = [
     "affects": [
      {
       "ticker": "PTGX",
-      "tracked": "firstpass",
-      "name": "Protagonist Therapeutics Inc.",
+      "tracked": "researched",
+      "name": "Protagonist Therapeutics, Inc.",
       "note": "Rusfertide, the approved drug, is a weekly injection"
      },
      {
       "ticker": "IRON",
-      "tracked": "firstpass",
-      "name": "Disc Medicine Inc.",
+      "tracked": "researched",
+      "name": "Disc Medicine, Inc.",
       "note": "DISC-3405's first monthly-dosing results are the next talk"
      },
      {

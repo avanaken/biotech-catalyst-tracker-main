@@ -1,0 +1,827 @@
+{
+ "ticker": "TYRA",
+ "name": "Tyra Biosciences, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Carlsbad, California",
+ "website": "https://tyra.bio",
+ "status": "independent",
+ "statusNote": "No takeover approach, merger, strategic review or activist was found in the SEC filing list to 21 Dec 2026. The largest known holder is an investment firm affiliated with a director; it bought all 9,078,529 pre-funded warrants of the September 2026 offering, about $200M, and its warrants cannot be used to pass 19.99% of the shares. Tyra has no partner and owns its patents outright.",
+ "profile": "clinical_stage",
+ "oneLiner": "Tyra is developing dabogratinib, a daily pill that blocks FGFR3, in low-grade bladder cancer, low-grade cancer of the upper urinary tract and achondroplasia; all three uses are in Phase 2 and the next results in each are guided only to 2027.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $25.47 (the 21 Dec 2026 close) the market value is $2,153.3M on 84.54M shares, counting 15.46M pre-funded warrants that quote pages leave out. Less cash of $700.5M and with no debt, the market pays $1,452.8M for one drug in three uses. The model values those uses at -$57.2M together after their development costs, which is less than nothing, because the trials still to pay cost more than the sales they could bring are worth today once weighted by the odds: bladder cancer -$10.9M, achondroplasia -$25.8M and upper tract cancer -$20.5M. With the cash that is $7.08 a share (-72%). After the overhead and research the drug lines leave out (present value $778.1M) and a $620M raise it is $2.72 (-89%).",
+ "therapeuticAreas": [
+  "Oncology",
+  "Rare genetic disease"
+ ],
+ "market": {
+  "price": 25.47,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 2153.3,
+  "sharesBasicM": 84.543,
+  "sharesDilutedM": 90.84,
+  "sharesNote": "Basic 84.54M: 69,082,747 common shares at 6 Nov 2026 (Q3 10-Q cover) plus 15,460,479 pre-funded warrants at $0.001 (30 Sep 2026; they do not expire), counted as shares. Common stock alone is $1,759.5M at this price, the figure most quote pages show. Diluted 90.84M: plus 549,841 restricted units, all counted, plus 5.75M for options by the treasury-stock method. There were 14,415,645 options at an average $16.92 at 30 Sep 2026. Of them 3,085,746 were granted in the first nine months of 2026 at an average $33.00 (10-Q) and are above the price, so they add nothing. Taking them out leaves 11.33M at an average of about $12.54 (my arithmetic from the two averages, taking none of the 2026 grants as forfeited; the 10-Q gives no price bands). The split fits what the 10-Q reports: at the $21.87 close of 30 Sep 2026 those options were worth $105.7M more than their cost, against $105.4M of intrinsic value reported. 11.33M x (1 - 12.54 / 25.47) = 5.75M. The simple method at the overall average would give 4.84M. With every option and unit turned into shares: about 99.5M. No other warrants, preferred stock or convertible notes. The common count is five weeks later than the warrant and option counts, so a few options used in October may be counted twice (common stock rose by 100,509 in that time).",
+  "cashUSDm": 700.5,
+  "cashDate": "2026-09-30",
+  "cashNote": "As reported at 30 Sep 2026: cash and equivalents $456.0M plus US Treasury and agency securities $244.5M = $700.5M; restricted cash of $1.0M left out. It already holds the $376.2M net from the September 2026 offering. No financing since was found in the filing list; any sales under the at-the-market programme ($250.0M unused at 30 Sep) would first show in the annual report. Cash used since is not deducted, as in all the tracker's records; operating cash use was $32.2M in Q3 and $95.9M in nine months.",
+  "debtUSDm": 0,
+  "debtNote": "No loans, notes or royalty financing. Left out: lease liabilities of $5.5M (Carlsbad, to November 2033); the rent is in the yearly spending.",
+  "quarterlyOpexUSDm": 54.9,
+  "runwayGuidance": "10 Nov 2026: current resources fund planned operations \"through 2030\". Earlier in 2026: \"through at least 2027\" (March), \"into the second half of 2028\" (May and August). The release does not say whether that covers every Phase 3 trial.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": null,
+  "analystRatingSummary": "No analyst target is quoted: the only figures found were on data sites read as undated search extracts, which cannot be dated or checked, and the second check of 22 Dec 2026 took them out. The first-pass screen's data service had consensus revenue of $198.4M in 2030 and $1,090.2M in 2032; no primary source was found, and on the registry dates a 2030 sale is not possible."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Nothing counted. There is no partner and so no payment due. A priority review voucher is not counted: dabogratinib has a rare pediatric disease designation for achondroplasia, but the FDA may not award vouchers under the programme after 30 Sep 2029 and this record has approval in 2033. If Congress extended it, a voucher sold for $150M (my figure; a sale at a reported $200M in January 2026 was not confirmed) would lift the value from $7.08 to $7.24 a share. TYRA-430 (liver cancer) and TYRA-200 (bile duct cancer) are in Phase 1 with no data; they are text only, and their cost is in the yearly spending. Tax losses at 31 Dec 2025 were about $188.7M federal and $67.3M state; the tracker does not value tax losses.",
+ "thesis": {
+  "bull": [
+   "The target is proven in both diseases. A less selective FGFR pill, infigratinib, added 1.74 cm a year of growth over placebo in Phase 3, and Johnson & Johnson's bladder device that releases an FGFR inhibitor beat chemotherapy in a Phase 3 in December 2026.",
+   "At 60 mg a day, 11 of 14 bladder cancer patients responded and 9 had a complete response at some point; no patient on 60 mg needed a dose cut and no clinically significant rise in phosphate, nail or eye harm was reported, the problems that limit older FGFR pills.",
+   "A pill would spare bladder cancer patients repeated catheter treatments, and about 70% of them get no treatment after surgery today (third-party data quoted by the company).",
+   "Tyra owns the drug outright, owes no royalty, has $700.5M and no debt, and says its cash lasts through 2030, past the main 2027 and 2028 results."
+  ],
+  "bear": [
+   "The bladder result was below the bar management had reportedly set: a complete response in 57% at three months (8 of 14), the trial's main measure, against a hoped-for 70%. Zusduri, already on sale, has 78%.",
+   "Rivals moved ahead within three weeks. Cretostimogene cut the risk of recurrence by 68% in Phase 3 (16 Nov 2026), J&J's device met its Phase 3 goal in FGFR-altered patients (3 Dec 2026), and Lilly has registered its own FGFR3 pill in the same two cancers.",
+   "No growth figure in children has been shown. The first data have slipped from the second half of 2026 to \"2027\", and a sixth, higher dose has been opened.",
+   "In achondroplasia dabogratinib would be the fourth drug and the second pill, arriving about when generic infigratinib could.",
+   "The Phase 3 in bladder cancer has no agreed design and the overhead and research outside the drug lines have a present value of $778.1M, against -$57.2M for the drugs."
+  ],
+  "keyDebate": "Is $1,452.8M for one drug in three Phase 2 uses a fair price for a best-in-class FGFR3 pill, or does it assume sales the rivals have already taken? The model gives the three uses -$57.2M. Even with every approval certain the shares come to $12.20, so the gap is mainly about how much the drug could sell, not about the odds alone. At the record's odds the price needs peak sales of $8,950M across the three uses, 9.8 times what the model has."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-04",
+   "windowEnd": "2027-02-04",
+   "dateLabel": "4 Feb 2027 (FDA date)",
+   "certainty": "fixed",
+   "event": "FDA decision on BridgeBio's infigratinib, the first daily pill for achondroplasia",
+   "assetId": "dabogratinib-achondroplasia",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "For Tyra, a delay or a narrow label would keep the pill market open; approval, the likely result, proves the route but gives a rival about six years' start. The 90% is the chance of approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000033/bbio-20260930xex991.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "About the start of March 2027 (my estimate, from last year's 2 March)",
+   "certainty": "estimated",
+   "event": "Annual report and full-year results: cash at year-end, 2027 timings and any news on the Phase 3 bladder design",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "winLooksLike": "Cash near $665M, a quarter named for the achondroplasia data, and an FDA view on the bladder Phase 3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526085399/tyra-ex99_1.htm"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Q2 2027 (guided by CG Oncology)",
+   "certainty": "guided",
+   "event": "CG Oncology files cretostimogene for intermediate-risk bladder cancer",
+   "assetId": "dabogratinib-ir-nmibc",
+   "type": "Competitor filing",
+   "importance": "low",
+   "winLooksLike": "A delay would give Tyra's Phase 3 more time to enrol against observation alone.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; no quarter given)",
+   "certainty": "guided",
+   "event": "First achondroplasia results from BEACH301: six-month growth rate and safety in about 25 children",
+   "assetId": "dabogratinib-achondroplasia",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A clear dose response, with growth at the top doses near 7 cm a year or a gain of about 2.5 cm a year or more from each child's own start (my bar), and no harm to phosphate, eyes or bones.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454474/tyra-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; no quarter given)",
+   "certainty": "guided",
+   "event": "More SURF302 results: longer follow-up at 60 mg and the first at 70 mg",
+   "assetId": "dabogratinib-ir-nmibc",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A complete response at three months near 70% in 30 patients at 70 mg or in the full 60 mg group, with most responses lasting a year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454474/tyra-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; no quarter given)",
+   "certainty": "guided",
+   "event": "First SURF303 results in low-grade upper tract cancer",
+   "assetId": "dabogratinib-lg-utuc",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Complete responses in about 60% or more of up to 25 patients, level with Jelmyto's 58%, with no blockage of the ureter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454474/tyra-ex99_1.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided, subject to regulators' feedback; no quarter given, and the model assumes late in the year)",
+   "certainty": "guided",
+   "event": "Start of the Phase 3 in bladder cancer after surgery, at 60 mg",
+   "assetId": "dabogratinib-ir-nmibc",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "First patient treated in 2027 in a trial whose comparator and main measure the FDA has accepted. The 65% is my estimate that the trial starts with an agreed design and nothing in the longer SURF302 follow-up stops it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454474/tyra-ex99_1.htm"
+  },
+  {
+   "date": "2028-02-28",
+   "windowEnd": "2028-02-29",
+   "dateLabel": "February 2028 (registry, estimated primary completion)",
+   "certainty": "estimated",
+   "event": "SURF302 primary completion",
+   "assetId": "dabogratinib-ir-nmibc",
+   "type": "Trial milestone",
+   "importance": "low",
+   "winLooksLike": "All three dose groups complete and a dose settled for treating tumours left in place.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06995677"
+  }
+ ],
+ "assets": [
+  {
+   "id": "dabogratinib-ir-nmibc",
+   "drug": "Dabogratinib",
+   "brand": "none yet",
+   "codes": "TYRA-300",
+   "indication": "Low-grade, intermediate-risk bladder cancer that has not grown into the muscle (NMIBC) and carries an FGFR3 change, planned as treatment after surgery to prevent its return; not the high-risk, BCG-unresponsive disease of the enGene and Protara records",
+   "modality": "small molecule (oral)",
+   "target": "FGFR3",
+   "mechanism": "A pill that blocks fibroblast growth factor receptor 3 (FGFR3) and is designed to spare its relatives FGFR1 and FGFR2. About 70% of these tumours carry a change that keeps FGFR3 switched on (company figure).",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2, SURF302: randomised between doses, open-label, no control group; 60 mg group full, 70 mg group enrolling. A Phase 3 after surgery at 60 mg is guided to start in 2027, \"subject to regulatory feedback\". Its size, comparator and main measure are not public, so the line stays at Phase 2.",
+   "designations": "None found for this use.",
+   "rights": "Owned worldwide by Tyra. The 10-K says \"We do not license any material patent rights from any third party\", and no partner, milestone or royalty was found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate. In the US (about 90% of sales) about 63%: making the pill about 5%, selling to urologists about 18% (about $74M on $410M), medical, safety and overhead about 14%. Elsewhere about 30% through a partner. 0.9 x 63 + 0.1 x 30 = about 60%. Nothing is owed to a licensor. The enGene record keeps 45% on smaller sales of a drug that costs more to make; the CG Oncology record 53%. With ten points less on all three lines the value is $6.73 a share, ten more $7.43.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "My estimate. Patients: the company counts about 35,000 US patients a year with intermediate-risk disease and an FGFR3 change (10-K). Treated with any branded drug after surgery: 45%, 15,750 (my estimate; about 70% get nothing after surgery today, but three strong options should be on sale before this one). Dabogratinib's share: 20%, 3,150 patients (my estimate). Why 20%. Cretostimogene has randomised proof (hazard ratio 0.32) and the tracker's CG Oncology record gives it 10,000 of 50,000 patients; if 70% of those carry an FGFR3 change, that is about 7,000, or 44% of my 15,750. J&J's erda-iDRS hits the same target in the same patients, is placed in the bladder every 12 weeks, keeps the drug out of the blood and will have Phase 3 data about four years sooner: I leave about 20%. Lilly's vepugratinib, another FGFR3 pill, Zusduri and the rest: about 16%. A daily pill is easier than a catheter, but healthy older people must take it for months to prevent a tumour that rarely kills. Price: about $130,000 net a patient (my estimate; about nine months at $14,500 a month). Yardsticks: a Zusduri course is $129,300 at list (six doses at $21,550), and the CG Oncology record uses $175,000 for a year of cretostimogene, but a pill falls under Medicare's drug plan, where the maker pays a fifth of the cost above the patient cap. 3,150 x $130,000 = $410M, plus about 10% abroad = about $450M. The company's \"greater than $5 billion\" assumes every one of the 35,000 is treated with a branded drug. Zusduri sold $68.0M in Q3 2026, about $272M a year, five quarters after launch. At half the peak $6.51 a share; at twice $8.22.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.25,
+   "yearsToPeak": 6,
+   "loeYear": 2042.0,
+   "loeBasis": "The two granted US patents on the drug's composition run to 30 Dec 2041, and no extension is counted: 2042.0. The second check of 22 Dec 2026 matched them to the drug. US 12,071,428 and US 12,264,149, both \"Indazole compounds as kinase inhibitors\" and both Tyra's, belong to a family filed on 30 Dec 2021; the text of the first gives dabogratinib's chemical name as Example 46, and a patent database shows both expiring on 30 Dec 2041 (Google Patents, a secondary source; the claims and any term adjustment were not read at the patent office). That fits the 10-K: three US patents granted in the FGFR3 programme, two of them on the lead drug's composition, expiring between 2040 and 2046 before any extension. The third, US 12,441,707, is from an earlier family (filed 30 Dec 2020, shown as expiring 25 Aug 2042); whether its claims reach the drug was not established. An extension for time spent in trials and review is granted only after approval. On this record's dates it could add about four years, to about 2046, the limit of 14 years from a first approval in 2032. None is counted, as in the tracker's Tango and Nurix records (the Relay record counts part of one). Against an extension: a pill used mostly by people on Medicare can be picked for price negotiation seven years after approval, with the lower price from about the ninth year, 2042 for the two cancer uses; that is not modelled either. With 2046.0 on all three lines the value is $7.70 a share; with 2043.0, the first draft's year, $7.26. ",
+   "remainingDevCostUSDm": 230,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: 25%. Up 10: the target is proven in these patients. J&J's erda-iDRS, which releases an FGFR inhibitor in the bladder, beat chemotherapy in a Phase 3 on 3 Dec 2026, and oral erdafitinib gave complete responses in 89% of 18 patients. Dabogratinib shrank tumours in 11 of 14 at 60 mg and was easier to take than older FGFR pills. Down 10: the complete response at three months was 57% (8 of 14), below the 70% management had reportedly tied its Phase 3 plan to; patients with two or more tumours did worse (4 of 10 at both doses); there is no control group; shrinking a tumour left in place is not proof that the drug prevents new ones; and with one or two drugs approved for use after surgery by 2028, observation may no longer be accepted as the comparator, so the trial could be larger, slower or harder to win. Result 25%: about 65% that an agreed Phase 3 starts, times about 38% that it succeeds and is approved. At 15% $6.87 a share; at 35% $7.30.",
+   "keyTrial": "SURF302 (NCT06995677): about 90 adults with FGFR3-altered, low-grade, intermediate-risk disease and one or more tumours of 3 to 12 mm in all left in place; 60, 50 or 70 mg once a day; main measure complete response at three months. Recruiting; primary completion February 2028.",
+   "efficacy": "Cut-off 31 Aug 2026. At 60 mg (14 patients): response 79% (11), complete response at three months 57% (8), best complete response 64% (9). At 50 mg (12): 67% (8) and 33% (4). With a single tumour (16, both doses): response 94%, complete response 50%. All five patients in complete response at three months who had reached six months were still in response; the first was still in complete response at 12 months. A talk on 2 Dec 2026 used the same cut-off and the same 26 patients: no new efficacy.",
+   "safety": "44 patients. Grade 3 events in 3 of 22 at 60 mg and 2 of 22 at 50 mg; two were judged related to the drug, both at 50 mg; none of grade 4 or 5. No dose cuts at 60 mg; no clinically significant change in phosphate, nails or eyes. At 60 mg: fatigue 36%, dry eye 23%, and treatment paused in 18% (trade press report of the talk).",
+   "evidenceGaps": "The Phase 3 design and any FDA view on it; how long responses last; any result against a control; a figure for prevention after surgery; price; patients outside the US; results at 70 mg.",
+   "nextCatalyst": "Phase 3 start and more SURF302 results, both guided only to 2027.",
+   "competition": "Cretostimogene (CG Oncology), put into the bladder after surgery: hazard ratio 0.32 against observation; 75.1% against 41.7% free of recurrence at 12 months; filing guided for Q2 2027. Erda-iDRS (J&J), a device changed every 12 weeks: Phase 3 met its goal early against chemotherapy in about 561 FGFR-altered patients, no figures yet; Phase 1 complete response 89% (n=62). Vepugratinib (Lilly), an FGFR3 pill: Phase 2 of 161 patients in the same two cancers, due to start December 2026. Zusduri (UroGen): approved, dissolves tumours in place, 78% complete response at three months; its successor UGN-103 has an FDA date of 14 Jun 2027. Only 39.0% of low-grade patients under observation in the cretostimogene trial were free of recurrence at 12 months, so there is room for a benefit to show, but fewer patients will accept observation.",
+   "categoryName": "Low-grade intermediate-risk NMIBC",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Cretostimogene (CG Oncology), erda-iDRS (Johnson & Johnson), vepugratinib (Lilly), Zusduri and UGN-103 (UroGen), generic mitomycin and gemcitabine, surgery and observation",
+   "risks": [
+    "The FDA asks for a comparison with an active drug, making the trial longer and harder to win",
+    "J&J's device and cretostimogene are standard care before this drug files",
+    "Responses at 57% do not turn into fewer recurrences",
+    "Lilly's FGFR3 pill catches up with far greater means",
+    "Patients stop a daily pill taken for a disease that rarely kills"
+   ],
+   "sources": [
+    {
+     "name": "Tyra 8-K: SURF302 bladder cancer data, cut-off 31 Aug 2026",
+     "date": "2026.09.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526385886/d167841d8k.htm"
+    },
+    {
+     "name": "Tyra Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454474/tyra-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06995677 (SURF302, bladder cancer)",
+     "date": "2026.10.27",
+     "url": "https://clinicaltrials.gov/study/NCT06995677"
+    },
+    {
+     "name": "OncLive report of the December 2026 SURF302 talk (trade press)",
+     "date": "2026.12.03",
+     "url": "https://www.onclive.com/view/surf302-data-back-60-mg-dabogratinib-dose-in-fgfr3-altered-low-grade-intermediate-risk-nmibc"
+    },
+    {
+     "name": "Tyra 2025 Form 10-K (programmes, patients, patents, rivals, tax losses)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526085490/tyra-20251231.htm"
+    },
+    {
+     "name": "News report of the March 2026 call: bladder cancer bar and growth target (secondary source)",
+     "date": "2026.03.02",
+     "url": "https://finance.yahoo.com/news/tyra-biosciences-narrows-dabogratinib-focus-071159431.html"
+    },
+    {
+     "name": "BioPharma Dive on the September bladder cancer data (trade press)",
+     "date": "2026.09.09",
+     "url": "https://www.biopharmadive.com/news/tyra-bladder-cancer-dabogratinib-study-results/829917/"
+    },
+    {
+     "name": "CG Oncology release: PIVOT-006 Phase 3 of cretostimogene (8-K Exhibit 99.1)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_1.htm"
+    },
+    {
+     "name": "OncLive on PIVOT-006: 12-month and low-grade figures (trade press)",
+     "date": "2026.12.03",
+     "url": "https://www.onclive.com/view/adjuvant-cretostimogene-grenadenorepvec-improves-rfs-vs-surveillance-in-intermediate-risk-nmibc"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06111235 (PIVOT-006)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06111235"
+    },
+    {
+     "name": "Johnson & Johnson release: erda-iDRS (TAR-210) meets the MoonRISe-1 Phase 3 endpoint",
+     "date": "2026.12.03",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-idrs-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer"
+    },
+    {
+     "name": "Johnson & Johnson release: erda-iDRS Phase 1 results",
+     "date": "2026.03.13",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-highlights-promising-first-in-human-erda-idrs-formerly-tar-210-results-in-intermediate-risk-non-muscle-invasive-bladder-cancer"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07827612 (Lilly, vepugratinib in low-grade bladder and upper tract cancer)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/study/NCT07827612"
+    },
+    {
+     "name": "UroGen: Zusduri list price disclosure",
+     "date": "2026.07.01",
+     "url": "https://www.urogen.com/download/pdf/zusduri-colorado-and-connecticut-disclosure-july-2026.pdf"
+    },
+    {
+     "name": "UroGen Q3 2026 Form 10-Q (Zusduri and Jelmyto sales)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
+    },
+    {
+     "name": "UroGen Q3 2026 release (copy; UGN-103 FDA date and Jelmyto guidance)",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415340/urogen-reports-680-million-of-zusduri-revenue-and-provides-third-quarter-2026-financial-results-and-highlights"
+    },
+    {
+     "name": "Google Patents: US 12,071,428 B2, Indazole compounds as kinase inhibitors (Tyra; Example 46 is dabogratinib; shown as expiring 30 Dec 2041; secondary source)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US12071428B2/en"
+    },
+    {
+     "name": "Google Patents: US 12,264,149 B2, same family (filed 30 Dec 2021; shown as expiring 30 Dec 2041; secondary source)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US12264149B2/en"
+    },
+    {
+     "name": "Google Patents: US 12,441,707 B2, Indazole compounds (earlier Tyra family, filed 30 Dec 2020; shown as expiring 25 Aug 2042; secondary source)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US12441707B2/en"
+    },
+    {
+     "name": "PubChem: dabogratinib, compound 170647464 (chemical name, matched to Example 46)",
+     "date": "2026.12.22",
+     "url": "https://pubchem.ncbi.nlm.nih.gov/compound/170647464"
+    }
+   ]
+  },
+  {
+   "id": "dabogratinib-achondroplasia",
+   "drug": "Dabogratinib",
+   "brand": "none yet",
+   "codes": "TYRA-300",
+   "indication": "Achondroplasia, children with open growth plates (Phase 2 in ages 3 to 10)",
+   "modality": "small molecule (oral)",
+   "target": "FGFR3",
+   "mechanism": "A pill that blocks fibroblast growth factor receptor 3 (FGFR3) and is designed to spare its relatives FGFR1 and FGFR2. In about 99% of achondroplasia an overactive FGFR3 slows bone growth; blocking it directly should let bones grow.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2, BEACH301: open-label, rising doses. Five dose levels (0.125 to 0.625 mg/kg) have passed safety review in about 25 children and a sixth, 0.875 mg/kg, is authorised. No growth data released. The larger groups of untreated and previously treated children follow. No Phase 3 is registered.",
+   "designations": "FDA orphan drug (July 2023) and rare pediatric disease (January 2024).",
+   "rights": "Owned worldwide by Tyra. The 10-K says \"We do not license any material patent rights from any third party\", and no partner, milestone or royalty was found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate. US (about 43% of sales) about 66%, a children's rare-disease drug sold to few centres with no royalty; elsewhere about 55%, at lower prices and with more country offices or a partner. 0.43 x 66 + 0.57 x 55 = about 60%. The BridgeBio record keeps 50% for infigratinib after a royalty of about 11%; the Ascendis record 60%.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "My estimate, on the tracker's own patient pool, for the late 2030s. US: about 2,600 children with open growth plates (Ascendis's count; Tyra gives about 3,000 under 18), of whom the Ascendis record has 1,650 on treatment by 2031; I take 1,800. Outside the US: the BioMarin record has 5,575 treated in 2030; I take 6,500. Dabogratinib would be the fourth drug and the second pill. What share it takes depends on growth. Infigratinib adds 1.74 cm a year over placebo and brings growth to 5.96 cm a year; Voxzogo adds 1.57 and Yuviwel 1.49. To take children off a pill their doctors know, dabogratinib needs to show clearly more: about 7 cm a year, or about 2.5 cm a year over placebo (my bar; about 7 cm a year is also management's reported target). If it does, I give it 35% of treated US children; if it only matches, about 15%; the middle, 25%, is used, 450 children. Outside the US 18%, 1,170 children, because it would arrive later in most countries. Prices: about $330,000 net in the US, the BridgeBio record's figure, and $170,000 elsewhere, below the $185,000 to $200,000 of the rival records because it comes last. 450 x $330,000 = $149M; 1,170 x $170,000 = $199M; about $350M. Two things hold it down: infigratinib could face generics from about 2034.6 and Voxzogo from 2035.45 (the BridgeBio and BioMarin records), so by its peak dabogratinib would compete with a cheap copy of the first pill. Upside not counted: hypochondroplasia, where Tyra has no trial registered. At half the peak $6.74 a share; at twice $7.77.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 6,
+   "loeYear": 2042.0,
+   "loeBasis": "The two granted US patents on the drug's composition run to 30 Dec 2041, and no extension is counted: 2042.0. The second check of 22 Dec 2026 matched them to the drug. US 12,071,428 and US 12,264,149, both \"Indazole compounds as kinase inhibitors\" and both Tyra's, belong to a family filed on 30 Dec 2021; the text of the first gives dabogratinib's chemical name as Example 46, and a patent database shows both expiring on 30 Dec 2041 (Google Patents, a secondary source; the claims and any term adjustment were not read at the patent office). That fits the 10-K: three US patents granted in the FGFR3 programme, two of them on the lead drug's composition, expiring between 2040 and 2046 before any extension. The third, US 12,441,707, is from an earlier family (filed 30 Dec 2020, shown as expiring 25 Aug 2042); whether its claims reach the drug was not established. An extension for time spent in trials and review is granted only after approval. On this record's dates it could add about four years, to about 2046, the limit of 14 years from a first approval in 2032. None is counted, as in the tracker's Tango and Nurix records (the Relay record counts part of one). Against an extension: a pill used mostly by people on Medicare can be picked for price negotiation seven years after approval, with the lower price from about the ninth year, 2042 for the two cancer uses; that is not modelled either. With 2046.0 on all three lines the value is $7.70 a share; with 2043.0, the first draft's year, $7.26. Seven years of US orphan exclusivity from 2033.5 would end in 2040.5 and adds nothing.",
+   "remainingDevCostUSDm": 190,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 25,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: 25%. Up 10: the target causes the disease, a less selective pill of the same class won its Phase 3, and growth over 12 months is an accepted measure for approval. Down 10: not one growth figure has been released; the first data have been put back three times since March 2026; the company has gone to 0.875 mg/kg although the dose it matched to its mouse result was about 0.5 mg/kg, which may mean the lower doses fell short (my inference; the company gives safety as the reason it could go higher); and with three drugs on sale a placebo trial will be hard to run, so it may have to beat an active drug. Result 25%: about 55% that the 2027 data support going on, times about 45% for the rest. At 15% $6.99 a share; at 35% $7.17.",
+   "keyTrial": "BEACH301 (NCT06842355): about 92 children aged 3 to 10; a safety group of three or more per dose, then untreated children (Cohort 1) and previously treated children (Cohort 2). Main measures: treatment-related events and change in growth rate at 12 months in Cohort 1. Recruiting; primary completion January 2030.",
+   "efficacy": "No human growth data. In mice with the disease, body length rose 17.9%, the thigh bone 22.6% and the shin bone 33.0% at 1.2 mg/kg, which the company equates to about 0.5 mg/kg in children.",
+   "safety": "No figures. The safety committee allowed the sixth dose, citing \"favorable safety data seen to date across dose levels 1 through 5\". Adults on 60 mg a day had no clinically significant change in phosphate or eyes.",
+   "evidenceGaps": "Any growth or side-effect figure in children; why the first data slipped again in November; how many children are enrolled; a Phase 3 plan; long-term safety of blocking FGFR3 in growing children. US list prices of Voxzogo and Yuviwel were not confirmed at a primary source, so the tracker's own net prices are used.",
+   "nextCatalyst": "First results from about 25 children (six-month growth rate, safety), guided to 2027.",
+   "competition": "Voxzogo (BioMarin), daily injection: $245M in Q3 2026, full US approval due 28 Feb 2027. Yuviwel (Ascendis), weekly injection: approved in the US in February 2026 and in the EU in December 2026. Infigratinib (BridgeBio), daily pill: FDA date 4 Feb 2027. Behind them BioMarin's long-acting BMN 333 (Phase 2/3, primary completion June 2029), Yuviwel with growth hormone (Phase 3, September 2028), which reached about 8.7 cm a year in a small Phase 2, and Abbisko's oral ABSK061. The growth hormone combination could raise the bar above what any single drug reaches.",
+   "categoryName": "Achondroplasia and hypochondroplasia",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Infigratinib (BridgeBio), Voxzogo and BMN 333 (BioMarin), Yuviwel alone and with growth hormone (Ascendis), ABSK061 (Abbisko)",
+   "risks": [
+    "Growth no better than infigratinib, leaving no reason to switch",
+    "A safety problem in growing children at the higher doses",
+    "Cheap copies of infigratinib within about a year of launch",
+    "A combination with growth hormone resets the standard",
+    "More delay: the first data have already slipped by up to a year"
+   ],
+   "sources": [
+    {
+     "name": "Tyra Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454474/tyra-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06842355 (BEACH301, achondroplasia)",
+     "date": "2026.11.18",
+     "url": "https://clinicaltrials.gov/study/NCT06842355"
+    },
+    {
+     "name": "Tyra 2025 Form 10-K (programmes, patients, patents, rivals, tax losses)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526085490/tyra-20251231.htm"
+    },
+    {
+     "name": "Tyra Q2 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.08.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526332752/tyra-ex99_1.htm"
+    },
+    {
+     "name": "Tyra Q1 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.05.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526220638/tyra-ex99_1.htm"
+    },
+    {
+     "name": "Tyra full-year 2025 results release (8-K Exhibit 99.1)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526085399/tyra-ex99_1.htm"
+    },
+    {
+     "name": "News report of the March 2026 call: bladder cancer bar and growth target (secondary source)",
+     "date": "2026.03.02",
+     "url": "https://finance.yahoo.com/news/tyra-biosciences-narrows-dabogratinib-focus-071159431.html"
+    },
+    {
+     "name": "BridgeBio Q3 2026 release (infigratinib FDA date and EU timing)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000033/bbio-20260930xex991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06164951 (infigratinib PROPEL 3)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06164951"
+    },
+    {
+     "name": "BioMarin Q3 2026 release (Voxzogo sales, guidance and FDA dates)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm"
+    },
+    {
+     "name": "Ascendis Q3 2026 release (Yuviwel)",
+     "date": "2026.11.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526456989/d80569dex991.htm"
+    },
+    {
+     "name": "Ascendis release: European approval of Yuviwel (wire copy)",
+     "date": "2026.12.10",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15343198/ascendis-pharma-llc?publisherId=90446"
+    },
+    {
+     "name": "FDA: rare pediatric disease priority review voucher programmes",
+     "date": "2026.12.22",
+     "url": "https://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/rare-pediatric-disease-designation-and-priority-review-voucher-programs"
+    },
+    {
+     "name": "Google Patents: US 12,071,428 B2, Indazole compounds as kinase inhibitors (Tyra; Example 46 is dabogratinib; shown as expiring 30 Dec 2041; secondary source)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US12071428B2/en"
+    },
+    {
+     "name": "Google Patents: US 12,264,149 B2, same family (filed 30 Dec 2021; shown as expiring 30 Dec 2041; secondary source)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US12264149B2/en"
+    },
+    {
+     "name": "Google Patents: US 12,441,707 B2, Indazole compounds (earlier Tyra family, filed 30 Dec 2020; shown as expiring 25 Aug 2042; secondary source)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US12441707B2/en"
+    },
+    {
+     "name": "PubChem: dabogratinib, compound 170647464 (chemical name, matched to Example 46)",
+     "date": "2026.12.22",
+     "url": "https://pubchem.ncbi.nlm.nih.gov/compound/170647464"
+    }
+   ]
+  },
+  {
+   "id": "dabogratinib-lg-utuc",
+   "drug": "Dabogratinib",
+   "brand": "none yet",
+   "codes": "TYRA-300",
+   "indication": "Low-grade cancer of the upper urinary tract (the ureter and the lining of the kidney), FGFR3-altered",
+   "modality": "small molecule (oral)",
+   "target": "FGFR3",
+   "mechanism": "A pill that blocks fibroblast growth factor receptor 3 (FGFR3) and is designed to spare its relatives FGFR1 and FGFR2. About 85% of these tumours carry an FGFR3 change (company figure).",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2. SURF303 is in the company's words \"a Phase 2a/b, multicenter, open-label study designed with pivotal intent\" and one of its \"three Phase 2 clinical trials\" (Q3 release, 10 Nov 2026); the registry lists Phase 2. Phase 2a, which began on 22 Dec 2025, randomises patients one to one to 60 or 80 mg to pick the dose (up to 25 patients in the 10-K). Phase 2b is the part the 10-K says \"was designed as a potential registrational trial\" (up to 100 patients there; the registry now shows 285 in all, and the reason was not found). It has not begun: the registry says patients may be added at the chosen dose \"prior to the official initiation of Phase 2B enrollment\", and no dose has been chosen. The tracker enters a trial meant to support approval as Phase 3 once it is running. Here the part meant to support approval has yet to start and one patient has been reported, so the line is Phase 2 and moves to Phase 3 when Phase 2b enrols. No statement that the FDA has agreed the trial can support approval was found. Entered as Phase 3 today with the same odds, the engine would charge the whole trial cost and the line would be worth -$48.2M: $6.78 a share, and $7.05 under the stress test.",
+   "designations": "None found for this use.",
+   "rights": "Owned worldwide by Tyra. The 10-K says \"We do not license any material patent rights from any third party\", and no partner, milestone or royalty was found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, the same build as the bladder line: about 63% in the US and 30% through a partner elsewhere, about 60%. The same urology sales force would sell both.",
+   "peakSalesUSDm": 110,
+   "peakSalesBasis": "My estimate. The company counts about 3,000 US patients a year with an FGFR3 change (10-K); the UroGen record has up to 7,000 upper tract cases a year, 40% of new ones low grade. Drug treatment instead of surgery: half, 1,500 (my estimate; more than today, because a pill needs no kidney catheter). Dabogratinib: half of those, 750, against Jelmyto, its successor UGN-104 and Lilly's pill. At the bladder line's $130,000 net = $97.5M, plus about 13% abroad = about $110M. Check: Jelmyto, the only drug approved for this disease, is guided to about $90M in 2026 after six years and is falling, so the figure assumes the pill widens a small market. At twice the peak $7.33 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.0,
+   "yearsToPeak": 5,
+   "loeYear": 2042.0,
+   "loeBasis": "The two granted US patents on the drug's composition run to 30 Dec 2041, and no extension is counted: 2042.0. The second check of 22 Dec 2026 matched them to the drug. US 12,071,428 and US 12,264,149, both \"Indazole compounds as kinase inhibitors\" and both Tyra's, belong to a family filed on 30 Dec 2021; the text of the first gives dabogratinib's chemical name as Example 46, and a patent database shows both expiring on 30 Dec 2041 (Google Patents, a secondary source; the claims and any term adjustment were not read at the patent office). That fits the 10-K: three US patents granted in the FGFR3 programme, two of them on the lead drug's composition, expiring between 2040 and 2046 before any extension. The third, US 12,441,707, is from an earlier family (filed 30 Dec 2020, shown as expiring 25 Aug 2042); whether its claims reach the drug was not established. An extension for time spent in trials and review is granted only after approval. On this record's dates it could add about four years, to about 2046, the limit of 14 years from a first approval in 2032. None is counted, as in the tracker's Tango and Nurix records (the Relay record counts part of one). Against an extension: a pill used mostly by people on Medicare can be picked for price negotiation seven years after approval, with the lower price from about the ninth year, 2042 for the two cancer uses; that is not modelled either. With 2046.0 on all three lines the value is $7.70 a share; with 2043.0, the first draft's year, $7.26. ",
+   "remainingDevCostUSDm": 95,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: 25%. Up 5: Jelmyto was approved on a single-arm trial with a complete response of 58%, the same kind of design, and most of these tumours depend on FGFR3. Down 10: one patient has been reported (a complete response at three months on 60 mg), no FDA agreement on the design was found, and the drug's 57% in the bladder leaves little margin over Jelmyto. Result 20%. At 10% $7.06 a share; at 30% $7.11.",
+   "keyTrial": "SURF303 (NCT07265947): open-label, 60 or 80 mg once a day, about 285 patients; main measure complete response within six months in FGFR3-positive patients; also kidney kept, and response at 12 and 24 months. Recruiting; primary completion October 2030.",
+   "efficacy": "One patient, on 60 mg: complete response at three months.",
+   "safety": "No treatment-emergent event in that patient. For the drug at 60 mg see the bladder line.",
+   "evidenceGaps": "Everything beyond one patient; why the trial grew from 125 to 285; whether Part B can support approval.",
+   "nextCatalyst": "First SURF303 results, guided to 2027.",
+   "competition": "Jelmyto (UroGen): the only approved drug, put into the kidney through a catheter; complete response 58%, blockage of the ureter in 58%; $64.7M in nine months of 2026, guidance cut to about $90M. UGN-104 (UroGen): Phase 3, primary completion March 2027. Vepugratinib (Lilly): a group in its Phase 2. Surgery, including removal of the kidney.",
+   "categoryName": "Low-grade upper tract urothelial cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Jelmyto and UGN-104 (UroGen), vepugratinib (Lilly), endoscopic surgery, removal of the kidney",
+   "risks": [
+    "Complete responses no better than Jelmyto's",
+    "The FDA wants a controlled trial",
+    "Lilly's pill arrives at about the same time",
+    "A small market that has not grown past about $100M"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07265947 (SURF303, upper tract cancer)",
+     "date": "2026.12.02",
+     "url": "https://clinicaltrials.gov/study/NCT07265947"
+    },
+    {
+     "name": "Tyra 2025 Form 10-K (programmes, patients, patents, rivals, tax losses)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526085490/tyra-20251231.htm"
+    },
+    {
+     "name": "Tyra Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454474/tyra-ex99_1.htm"
+    },
+    {
+     "name": "Tyra 8-K: SURF302 bladder cancer data, cut-off 31 Aug 2026",
+     "date": "2026.09.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526385886/d167841d8k.htm"
+    },
+    {
+     "name": "UroGen Q3 2026 Form 10-Q (Zusduri and Jelmyto sales)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
+    },
+    {
+     "name": "UroGen Q3 2026 release (copy; UGN-103 FDA date and Jelmyto guidance)",
+     "date": "2026.11.04",
+     "url": "https://finviz.com/news/415340/urogen-reports-680-million-of-zusduri-revenue-and-provides-third-quarter-2026-financial-results-and-highlights"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07827612 (Lilly, vepugratinib in low-grade bladder and upper tract cancer)",
+     "date": "2026.11.25",
+     "url": "https://clinicaltrials.gov/study/NCT07827612"
+    },
+    {
+     "name": "Google Patents: US 12,071,428 B2, Indazole compounds as kinase inhibitors (Tyra; Example 46 is dabogratinib; shown as expiring 30 Dec 2041; secondary source)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US12071428B2/en"
+    },
+    {
+     "name": "Google Patents: US 12,264,149 B2, same family (filed 30 Dec 2021; shown as expiring 30 Dec 2041; secondary source)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US12264149B2/en"
+    },
+    {
+     "name": "Google Patents: US 12,441,707 B2, Indazole compounds (earlier Tyra family, filed 30 Dec 2020; shown as expiring 25 Aug 2042; secondary source)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US12441707B2/en"
+    },
+    {
+     "name": "PubChem: dabogratinib, compound 170647464 (chemical name, matched to Example 46)",
+     "date": "2026.12.22",
+     "url": "https://pubchem.ncbi.nlm.nih.gov/compound/170647464"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Tyra Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454474/tyra-ex99_1.htm"
+  },
+  {
+   "name": "Tyra Q3 2026 Form 10-Q (cover share count)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454481/tyra-20260930.htm"
+  },
+  {
+   "name": "Tyra Q3 2026 Form 10-Q: equity note (offering, warrants, at-the-market programme)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454481/R13.htm"
+  },
+  {
+   "name": "Tyra Q3 2026 Form 10-Q: stock compensation note (options, units, intrinsic value)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454481/R14.htm"
+  },
+  {
+   "name": "Tyra Q3 2026 Form 10-Q: segment note (research cost by programme)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526454481/R18.htm"
+  },
+  {
+   "name": "Tyra structured financial data (SEC)",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001863127.json"
+  },
+  {
+   "name": "Tyra filing list (SEC EDGAR, read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/submissions/CIK0001863127.json"
+  },
+  {
+   "name": "Tyra 2025 Form 10-K (programmes, patients, patents, rivals, tax losses)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526085490/tyra-20251231.htm"
+  },
+  {
+   "name": "Tyra 8-K: SURF302 bladder cancer data, cut-off 31 Aug 2026",
+   "date": "2026.09.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526385886/d167841d8k.htm"
+  },
+  {
+   "name": "Tyra 8-K: September 2026 offering of shares and pre-funded warrants",
+   "date": "2026.09.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526390951/d102025d8k.htm"
+  },
+  {
+   "name": "Tyra 8-K: sale of 4,000,000 shares at $31.50 under the at-the-market programme",
+   "date": "2026.03.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526091880/d48655d8k.htm"
+  },
+  {
+   "name": "Tyra Q2 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.08.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526332752/tyra-ex99_1.htm"
+  },
+  {
+   "name": "Tyra Q1 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526220638/tyra-ex99_1.htm"
+  },
+  {
+   "name": "Tyra full-year 2025 results release (8-K Exhibit 99.1)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312526085399/tyra-ex99_1.htm"
+  },
+  {
+   "name": "Tyra 8-K: SURF301 metastatic bladder cancer data",
+   "date": "2024.10.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1863127/000119312524243475/d898462d8k.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06995677 (SURF302, bladder cancer)",
+   "date": "2026.10.27",
+   "url": "https://clinicaltrials.gov/study/NCT06995677"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07265947 (SURF303, upper tract cancer)",
+   "date": "2026.12.02",
+   "url": "https://clinicaltrials.gov/study/NCT07265947"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06842355 (BEACH301, achondroplasia)",
+   "date": "2026.11.18",
+   "url": "https://clinicaltrials.gov/study/NCT06842355"
+  },
+  {
+   "name": "OncLive report of the December 2026 SURF302 talk (trade press)",
+   "date": "2026.12.03",
+   "url": "https://www.onclive.com/view/surf302-data-back-60-mg-dabogratinib-dose-in-fgfr3-altered-low-grade-intermediate-risk-nmibc"
+  },
+  {
+   "name": "News report of the March 2026 call: bladder cancer bar and growth target (secondary source)",
+   "date": "2026.03.02",
+   "url": "https://finance.yahoo.com/news/tyra-biosciences-narrows-dabogratinib-focus-071159431.html"
+  },
+  {
+   "name": "BioPharma Dive on the September bladder cancer data (trade press)",
+   "date": "2026.09.09",
+   "url": "https://www.biopharmadive.com/news/tyra-bladder-cancer-dabogratinib-study-results/829917/"
+  },
+  {
+   "name": "CG Oncology release: PIVOT-006 Phase 3 of cretostimogene (8-K Exhibit 99.1)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_1.htm"
+  },
+  {
+   "name": "OncLive on PIVOT-006: 12-month and low-grade figures (trade press)",
+   "date": "2026.12.03",
+   "url": "https://www.onclive.com/view/adjuvant-cretostimogene-grenadenorepvec-improves-rfs-vs-surveillance-in-intermediate-risk-nmibc"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06111235 (PIVOT-006)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06111235"
+  },
+  {
+   "name": "Johnson & Johnson release: erda-iDRS (TAR-210) meets the MoonRISe-1 Phase 3 endpoint",
+   "date": "2026.12.03",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-idrs-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer"
+  },
+  {
+   "name": "Johnson & Johnson release: erda-iDRS Phase 1 results",
+   "date": "2026.03.13",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-highlights-promising-first-in-human-erda-idrs-formerly-tar-210-results-in-intermediate-risk-non-muscle-invasive-bladder-cancer"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07827612 (Lilly, vepugratinib in low-grade bladder and upper tract cancer)",
+   "date": "2026.11.25",
+   "url": "https://clinicaltrials.gov/study/NCT07827612"
+  },
+  {
+   "name": "UroGen: Zusduri list price disclosure",
+   "date": "2026.07.01",
+   "url": "https://www.urogen.com/download/pdf/zusduri-colorado-and-connecticut-disclosure-july-2026.pdf"
+  },
+  {
+   "name": "UroGen Q3 2026 Form 10-Q (Zusduri and Jelmyto sales)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm"
+  },
+  {
+   "name": "UroGen Q3 2026 release (copy; UGN-103 FDA date and Jelmyto guidance)",
+   "date": "2026.11.04",
+   "url": "https://finviz.com/news/415340/urogen-reports-680-million-of-zusduri-revenue-and-provides-third-quarter-2026-financial-results-and-highlights"
+  },
+  {
+   "name": "BridgeBio Q3 2026 release (infigratinib FDA date and EU timing)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000033/bbio-20260930xex991.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06164951 (infigratinib PROPEL 3)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06164951"
+  },
+  {
+   "name": "BioMarin Q3 2026 release (Voxzogo sales, guidance and FDA dates)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.htm"
+  },
+  {
+   "name": "Ascendis Q3 2026 release (Yuviwel)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526456989/d80569dex991.htm"
+  },
+  {
+   "name": "Ascendis release: European approval of Yuviwel (wire copy)",
+   "date": "2026.12.10",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15343198/ascendis-pharma-llc?publisherId=90446"
+  },
+  {
+   "name": "FDA: rare pediatric disease priority review voucher programmes",
+   "date": "2026.12.22",
+   "url": "https://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/rare-pediatric-disease-designation-and-priority-review-voucher-programs"
+  },
+  {
+   "name": "Yahoo Finance daily closes for TYRA (secondary source)",
+   "date": "2026.12.22",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/TYRA?range=1y&interval=1d"
+  },
+  {
+   "name": "Google Patents: US 12,071,428 B2, Indazole compounds as kinase inhibitors (Tyra; Example 46 is dabogratinib; shown as expiring 30 Dec 2041; secondary source)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US12071428B2/en"
+  },
+  {
+   "name": "Google Patents: US 12,264,149 B2, same family (filed 30 Dec 2021; shown as expiring 30 Dec 2041; secondary source)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US12264149B2/en"
+  },
+  {
+   "name": "Google Patents: US 12,441,707 B2, Indazole compounds (earlier Tyra family, filed 30 Dec 2020; shown as expiring 25 Aug 2042; secondary source)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US12441707B2/en"
+  },
+  {
+   "name": "PubChem: dabogratinib, compound 170647464 (chemical name, matched to Example 46)",
+   "date": "2026.12.22",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/170647464"
+  }
+ ],
+ "researchNotes": "Researched on request on 22 Dec 2026 from two fact files compiled that day (finances; drugs, trials and markets) and a separate check of 50 figures at the source, which confirmed nearly all of them; its five corrections are applied. SEC filings were read as page extracts and the management discussion sections of the 10-Q and 10-K could not be opened; the company's own site refused access. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $25.47): bladder -$10.9M ($245.0M if approval were certain), achondroplasia -$25.8M ($119.1M), upper tract -$20.5M ($43.4M); together -$57.2M, plus cash $700.5M = $643.3M, $7.08 a diluted share (-72%). All three drug lines are below zero because the model charges 61% to 68% of the trial costs, the share likely to be spent before a use fails, against odds of 20% to 25%; without the drug at all the cash is $7.71 a share. Taking out a use therefore raises the value a little: without bladder cancer $7.20, without achondroplasia $7.37, without upper tract cancer $7.31. After costs $2.72 (-89%); stress test $7.71 (-70%); stress test after costs $1.66 (-93%), which also takes off $246.3M of development on the dropped lines. What the market is paying for: $2,153.3M less $700.5M = $1,452.8M, or $15.99 a diluted share, against -$57.2M of modelled drug value ($414.8M, $249.8M and $114.6M of after-tax profit in today's money before odds) and $778.1M of spending the drug lines leave out. Sensitivities (model value a share, then after costs). Bladder certain $9.90 and $4.83, failing at its next step $6.55 and $2.35. Achondroplasia certain $8.68 and $3.88, failing $6.86 and $2.57. Upper tract certain $7.79 and $3.22, failing $7.03 and $2.69. All three certain $12.20 and $6.71. Bladder use alone $7.59 and $3.08. Launches a year later, with a year more spending and a larger raise, $6.83 and $2.56. All peak sales halved $6.04 and $2.02; doubled $9.16 and $4.25. Exclusivity to 2043.0, the first draft's year, $7.26 and $2.85; to 2046.0, with a full patent extension, $7.70 and $3.16. Margins ten points lower $6.73, higher $7.43. Discount rate 10.5%, also the rate of the neighbouring class, companies that sell at a loss, $7.33 and $2.70; 13.5% $6.88 and $2.76. Yearly spending 20% higher $1.85 after costs, 20% lower $3.59. The price equals the model value with bladder peak sales of $7,700M, or achondroplasia of $9,710M, or all three at 9.8 times the record ($8,950M in total); with every approval certain, at 2.5 times ($2,320M). Judgment calls, in order. (1) Peak sales. The bladder and achondroplasia figures are far below what the market seems to use: the first-pass data service had revenue of $1,090.2M in 2032. The two decisive things are what rivals leave. In bladder cancer three companies have or will have randomised data or greater means in the same FGFR3 patients; in achondroplasia the first pill has a start of about six years. (2) Odds. Phase 2 base 25% each; bladder and achondroplasia +10 and -10, upper tract +5 and -10. The size of the slice each drug wins is in the share, not in the odds. The odds are judged separately for each use, although one molecule links them. (3) Timing from the registry. Bladder: Phase 3 from late 2027; cretostimogene's trial took 2.9 years from start (December 2023) to result, then about 1.4 years to file and be reviewed = 2032.25. Achondroplasia: BEACH301's main measure, which picks the dose, completes in January 2030; infigratinib took 3.2 years from the start of its Phase 3 (November 2023) to its FDA date; a start about spring 2030 gives 2033.5. A Phase 3 begun on early Cohort 1 data could save about a year. Upper tract: primary completion October 2030, filing in the first half of 2031, approval about 2032.0. (4) Stage: all three are Phase 2, so the stress test drops them and leaves only cash. The upper tract trial is designed with pivotal intent, but the part meant to support approval has not begun (see the line). Development costs, my estimates, outside costs only: bladder $230M (rest of SURF302 $25M; a Phase 3 of about 400 to 500 patients with FGFR3 screening $165M; the gene test $15M; manufacturing scale-up and filing $25M), achondroplasia $190M (rest of BEACH301 $70M, at 2026's pace of about $23M a year for three years; a Phase 3 of about 120 to 150 children $80M; follow-on study, children's formulation and filing $40M), upper tract $95M (285 patients to 2030 at about $20M a year, $80M, and filing $15M). The company gives no figure for any of them. Nothing is counted twice: bladder and upper tract patients are separate counts in the 10-K; the outside trial costs are only in the drug lines and staff costs only in the yearly spending; the September offering is in the cash and its shares and warrants in the count; no voucher is counted. Against the first-pass row (26 Nov 2026): it used 69.1M shares and left out 15.46M pre-funded warrants; peak sales of $1,200M, $800M and $300M against $350M, $450M and $110M here; launches in 2030 and 2031, before the registry dates allow; odds of 22%, 15% and 15%; and exclusivity to 2042. On its drug inputs and its share count the value would be $12.83 a share; on its drug inputs and the full count $9.76. Against other records. The BridgeBio record has infigratinib at $1,400M on about 5,700 children, 45% of all treated; the Ascendis record gives it 40% of 1,650 US children, a smaller count. This record uses the Ascendis and BioMarin pools, and on the BridgeBio record's view of the market dabogratinib's room would be smaller still in the US. The CG Oncology record gives cretostimogene 10,000 patients at $175,000; here they are assumed to take 44% of treated FGFR3 patients. The UroGen record counts 82,000 treatable low-grade intermediate-risk patients a year (59,000 of them recurrent), a wider count than CG Oncology's 50,000, of which Tyra's 35,000 is the 70% with an FGFR3 change; this record uses the narrower one. The UroGen record lists dabogratinib as a rival by its old code. The enGene and Protara records cover a different disease, after BCG has failed, and share no patient with this one. The Ascendis record and the achondroplasia comparison were written before the European approval of Yuviwel on 10 Dec 2026. Metastatic bladder cancer is text only: SURF301 showed partial responses in 6 of 11 FGFR3-positive patients at 90 mg or more in 2024, but the company has stopped there. Not found and material: the FDA's view on the bladder Phase 3; the claims of the two composition patents and any term adjustment, at the patent office; any growth figure in children; the reason for the November delay; at-the-market sales since 30 Sep; the date of J&J's full data. Management's 70% bar and its 7 cm growth target rest on a news report of the March call. The effective tax rate is nil, as the company has only losses; the engine taxes profits at 21%. People are referred to by role. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the saved registry entry of SURF303, the Q3 release opened again, patent pages for the three US patents, and the tracker's CG Oncology, UroGen, BridgeBio, Ascendis and BioMarin records). Five things changed. (1) Exclusivity, 2043.0 to 2042.0 on all three lines. The draft took the middle of the company's 2040 to 2046 range because no patent had been matched to the drug. The check matched the two granted composition patents (dabogratinib is Example 46 of their text), which run to 30 Dec 2041; no extension is counted, since none can be granted before approval. This is the largest change, about $0.18 a share. A full extension, to about 2046, would give $7.70. (2) Options. The 10-Q gives 3,085,746 options granted in 2026 at $33.00, so 11.33M are in the money at about $12.54 (the draft had 11.42M at $12.69); diluted shares are 90.84M, not 90.82M. (3) The analyst target is out: it came from an undated search extract. (4) Two results guided only to \"2027\" had been dated October and November; they are now dated mid-year with the window to the year-end, as in the tracker's other records. (5) Wording: the upper tract stage note quotes the registry and the company, the verdict says in plain words that the drug lines are worth less than nothing, the $147.9M raised in Q1 is set against all 4,690,532 shares sold and not only the block, and the $67.3M of tax losses is the state figure of the 10-K (the draft said California). Result: model value $7.27 to $7.08 a share, value after costs $2.85 to $2.72, stress test unchanged at $7.71 (cash only), stress test after costs $1.68 to $1.66. Kept after a rebuild of each: cash, debt and the basic share count; the yearly spending, its end year and the raise; all three stages; the odds (25%, 25% and 20%); peak sales ($450M, $350M and $110M); margins; launch years; development costs. Why the drug lines stay below zero. The costs are outside costs only (the staff are in the yearly spending, once) and are sized on each programme's own 2026 pace ($29M, $23M and $18M a year at the Q3 rate) and on trials the size of the rivals'; on the model's schedule the cash lasts to about 2030.3 where the company says \"through 2030\", so the model spends about a tenth more a year than the company's own plan implies once interest is counted. The engine sets 61% to 68% of those costs against odds of 20% to 25% and against sales that start in 2032 and 2033 and lose their patents in 2042. Bladder cancer: the pool is the CG Oncology record's (about 50,000 intermediate-risk patients, 35,000 of them with an FGFR3 change by Tyra's count). The price of $130,000 is level with a Zusduri course at list and below the $175,000 that record gives cretostimogene, and 3,150 patients are 9% of the FGFR3 pool against cretostimogene's 20%. For the fourth drug to arrive, with no controlled data, the check could not defend more, and at twice the peak the value is still $8.22. Achondroplasia: the pool and the prices are those of the three rival records. A quarter of treated US children is defensible only as a mix of a clear win on growth and a draw; at half the peak the value is $6.74. Upper tract stage: Phase 2 is kept because the part of SURF303 meant to support approval has not begun. The Protara record enters a combined trial as Phase 3 before its second part has started, but there the company calls the trial registrational and its 10-Q calls it Phase 3; here the registry and the company both say Phase 2. As Phase 3 the value would be $6.78. Not confirmed from a primary source: the patent dates (a patent database, not the patent office; the claims were not read); management's 70% bar and 7 cm growth target (a news report of a call); the subgroup and side-effect figures of the December talk and cretostimogene's 12-month figures (trade press); UGN-103's FDA date (a copy of the release). Not opened: the management discussion of the 10-Q and 10-K. Sales under the at-the-market programme since 30 Sep 2026 cannot be ruled out.",
+ "valueCase": {
+  "whyCheap": "It is not cheap. The shares are close to where they began the year ($26.29 on 31 Dec 2025), but they have been through a rise and a fall. They reached a high close of $39.61 on 2 Apr 2026. They closed at $26.73 on 8 Sep and at $22.01 on 9 Sep, down 18%, after the bladder cancer data showed a complete response of 57% at three months where management had reportedly looked for 70% (from the $28.65 close of 4 Sep the fall was 23%). The company sold $400M of shares and warrants at $22.03 a week later. The low close was $18.52 on 16 Oct. They rose from $22.99 to $26.91 on 3 and 4 Dec, the days when J&J reported that its FGFR device had met its Phase 3 goal (the link is my inference). At $25.47 the market value of $2,153.3M less $700.5M of cash leaves $1,452.8M for the drug. The model gives -$57.2M, so $1,509.7M is paid for more than the model can support.",
+  "marketFears": [
+   "The bladder response is not good enough for a drug that comes third or fourth",
+   "Cretostimogene and J&J's device take the patients first",
+   "Growth in children does not beat infigratinib",
+   "Further delay: both lead programmes now have only a year, 2027",
+   "A large Phase 3 programme that needs more shares after 2030"
+  ],
+  "closesGap": [
+   {
+    "event": "First achondroplasia growth data (guided 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "SURF302 follow-up and 70 mg results (guided 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "First upper tract results (guided 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Bladder cancer Phase 3 start with an agreed design (guided 2027)",
+    "date": "2027-09-30"
+   }
+  ],
+  "trapRisks": [
+   "If the bladder use fails at its next step the value is $6.55 a share ($2.35 after costs); if achondroplasia does, $6.86 ($2.57).",
+   "With all three approvals certain the value is $12.20 a share, $6.71 after costs, so success alone does not reach the price at these sales.",
+   "All three uses are one molecule: a safety problem in one would hurt the others, which the model, treating them as separate, does not show.",
+   "The overhead and research outside the drug lines have a present value of $778.1M, more than the cash.",
+   "Pre-funded warrants hide 18% of the share count from most quote pages."
+  ],
+  "financing": "Cash $700.5M at 30 Sep 2026, no debt; the company says it lasts through 2030. Raised in 2026: $147.9M net from the at-the-market programme in Q1 (4,690,532 shares, 4,000,000 of them in one block at $31.50) and $376.2M net in September at $22.03. A further $250.0M can be sold under the programme at any time. On the model's inputs the plan needs $1,320M from 30 Sep 2026 to 2034.25, a shortfall of about $620M, which falls after 2029.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $643.3M, $7.08 a diluted share against $25.47 (-72%). Cash alone is $7.71 a share. The three uses of the drug take $0.63 a share off it: in the model they are worth less than nothing, because the trials still to pay cost more than the sales they could bring are worth today once weighted by the odds. After the spending the drug lines leave out the value is $2.72 (-89%). The stress test counts nothing for a drug before Phase 3, neither sales nor cost, so it leaves only the cash, $7.71 (-70%), a little above the model value; with the costs as well it gives $1.66 (-93%). With every approval certain the value is $12.20, and the price needs $8,950M of peak sales across the three uses at the record's odds. Growth clearly above infigratinib's in the 2027 data, or a bladder Phase 3 with an agreed design and longer responses, would raise the inputs; neither would reach the price on these sales."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Dabogratinib, FGFR3-selective pill, bladder cancer and achondroplasia",
+  "reason": "One molecule in three Phase 2 uses, wholly owned, with granted composition patents to the end of 2041 before any extension (the company gives 2040 to 2046 for the programme's patents). If it proves the best FGFR3 pill it would last into the 2040s. But no controlled data exist, no growth figure in children has been shown, and in each use a stronger company is ahead or level. Graded Unproven.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Johnson & Johnson's bladder device and Lilly's FGFR3 pill",
+   "Generic infigratinib from about 2034.6",
+   "Medicare price negotiation from about 2042"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 156,
+  "annualBasis": "From the Q3 2026 accounts. Research and development was $43.144M; the outside costs of the three modelled uses (upper tract $4.508M, bladder $7.318M, achondroplasia $5.868M = $17.694M) are in the drug lines and are left out. What remains is $25.450M: the company's own research staff $16.991M, TYRA-430 $2.304M, TYRA-200 $0.622M, discovery $2.245M, other programmes $0.774M, buildings and other $2.219M, and $0.295M on metastatic bladder cancer, which is ending. General and administrative cost was $11.741M. Together $37.191M a quarter, $148.8M a year. Selling before launch: about $50M in 2031 and early 2032 (my estimate), spread over 7.35 years = about $7M a year. Total $156M a year. Stock compensation ($12.156M in Q3, $48.6M a year) is in it; without it the value after costs is $4.08. Staff who run the three trials are counted here and not in the drug lines, whose costs are outside costs only, so nothing is counted twice. Interest income ($3.8M in Q3) is not counted. No one-off item was found, but the management discussion in the 10-Q could not be opened.",
+  "untilYear": 2034.25,
+  "untilBasis": "The bladder line carries the most value and is modelled to launch in 2032.25; plus two years is 2034.25, 7.35 years from the valuation date.",
+  "raiseUSDm": 620,
+  "raiseBasis": "A cash schedule from the 30 Sep 2026 balance sheet to 2034.25, 7.50 years. Yearly spending in cash $107.4M ($156M less $48.6M of stock compensation) x 7.50 = $806M. Development of the three uses, not weighted by odds: $230M + $190M + $95M = $515M. Need $1,320M against $700.5M: a shortfall of $620M, entered as $620M. Left out: profit on first sales, interest and money from options. On an even spread the cash lasts to about 2030, close to the company's \"through 2030\". The engine sells the new shares at the model value of $7.08, because the price is above it: 87.6M shares. With no raise the value after costs is -$1.48; with twice the raise $4.16. If the company simply stopped at the end of 2030, with no raise, it is $1.45.",
+  "_checkNote": "Confirmed by the review of 22 Dec 2026; nothing changed: $156M a year to 2034.25 and a raise of $620M. The yearly figure was rebuilt from the Q3 2026 research cost by programme and the general cost, which an independent checker confirmed at the source the same day: 43.144 - 4.508 - 7.318 - 5.868 + 11.741 = 37.191 a quarter, $148.8M a year, plus about $7M a year of selling cost before launch. Out: the outside costs of the three modelled uses, which are in the drug lines and nowhere else. In: the company's own research staff (the 10-Q does not split them by programme), the two Phase 1 drugs, discovery, the rent (once, and not in debt) and stock compensation. The end year follows the rule, the lead drug's modelled launch plus two years: the bladder line is the lead (the largest commercial value and the largest value with approval certain; at the record's odds all three lines are below zero), and 2032.25 + 2 = 2034.25. The cash schedule from 30 Sep 2026: $107.4M a year in cash x 7.50 years = $806M, plus $515M of development, less $700.5M = $620M. On an even spread the cash lasts to about 2030.3, where the company says \"through 2030\". About half of that gap is interest on the cash, which the schedule leaves out; the rest means the model spends about a tenth more a year than the company's plan implies (about $195M against about $180M, my arithmetic), or that the plan does not hold every Phase 3, which the release does not say. Not checked: the management discussion of the 10-Q, which could not be opened, so a one-off item in the quarter cannot be ruled out; any sales under the at-the-market programme since 30 Sep 2026."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "dabogratinib-ir-nmibc",
+  "drug": "Dabogratinib",
+  "indication": "Low-grade intermediate-risk bladder cancer with an FGFR3 change",
+  "evidence": "Uncontrolled Phase 2, cut-off 31 Aug 2026: at 60 mg 11 of 14 patients responded, 8 of 14 (57%) had a complete response at three months and 9 of 14 at best. Five of five with a six-month check were still in response.",
+  "vsStandard": "Below Zusduri's 78% complete response at three months and erda-iDRS's 89% in Phase 1, across separate trials; the attraction is a pill with few of the usual FGFR side effects.",
+  "mechanism": "Proven in these patients: an FGFR inhibitor released in the bladder beat chemotherapy in a Phase 3 (December 2026, figures not yet published).",
+  "path": "A Phase 3 after surgery, guided to start in 2027 once regulators have commented; design not public. Rivals' trials took about three years from start to result.",
+  "risk": "Two or three drugs will have randomised proof in the same patients before this one files, and shrinking a tumour in place does not show that a pill prevents the next one.",
+  "provesIt": {
+   "event": "Phase 3 start with an agreed design, and longer SURF302 follow-up (guided 2027)",
+   "date": "2027-09-30"
+  }
+ }
+}

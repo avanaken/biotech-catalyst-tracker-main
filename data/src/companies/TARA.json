@@ -2,361 +2,701 @@
  "ticker": "TARA",
  "name": "Protara Therapeutics, Inc.",
  "exchange": "NasdaqGM",
- "hq": "United States",
+ "hq": "New York, New York",
+ "website": "https://protaratx.com",
  "status": "independent",
+ "statusNote": "Independent. No merger, strategic review, job cuts or Nasdaq notice was found in the 2026 filings read, to 18 Dec. The chief executive left on 30 Nov 2026; a director since 2020 took over, on a contract that ends when a successor starts. The chief medical officer resigned on 26 Jun 2026. Janus Henderson reported no shares at 30 Sep 2026.",
  "profile": "clinical_stage",
- "oneLiner": "A New York company whose main drug, TARA-002, is put into the bladder for bladder cancer that no longer responds to BCG; the registrational cohort finishes enrolling at the end of 2026 and a licence application is planned for mid-2028. It also has a near-registration child lymphatic malformation use and intravenous choline in a Phase 2b/3 trial, with about $134M of cash (after an $8.75M purchase of manufacturing assets in November 2026) and no debt.",
- "whyOnList": "A bacterial immunotherapy from the same source cell bank as OK-432 (Picibanil, used in Japan), given in the bladder as an alternative to BCG; it is also being developed as an injection into cysts for children's lymphatic malformations.",
+ "oneLiner": "Protara is developing TARA-002, a killed-bacteria immunotherapy, for bladder cancer that no longer responds to BCG and for cysts of the lymph system in children, and intravenous choline for people fed by vein.",
+ "whyOnList": "Full review of 21 Dec 2026, replacing a single-pass record. At $2.25 the market value is $224.9M, against $204.4M of cash after the December 2026 share sale and no debt, so the market pays about $20.5M for all the drugs. The model puts them at $170.9M, and the overhead and research it leaves out at $186.6M, a net -$15.7M: the apparent discount is the company's own costs. The value is $3.65 a share before those costs (+62%) and $2.00 after them (-11%).",
  "therapeuticAreas": [
-  "Choline deficiency in adolescents and adults with intestinal failure on long-term parenteral support"
+  "Oncology",
+  "Rare disease",
+  "Gastroenterology"
  ],
  "market": {
-  "price": 2.47,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 152.08,
-  "sharesBasicM": 98.17,
-  "sharesDilutedM": 99.97,
-  "sharesNote": "Diluted estimate from the underlying research. Update 18 Dec 2026 (daily update): plus 27,002,473 common shares at $2.05 and pre-funded warrants for 9,597,527 shares ($0.001 strike) in the offering priced 16 Dec 2026 (closed 18 Dec), 36.6M added to both counts. Not counted: the 18,300,000 common warrants sold with them, struck at $2.05, which would bring about $37.5M if all were exercised. Cash = $134.35M plus $70.1M expected net proceeds = $204.45M (balance-sheet date kept at 30 Sep 2026).",
-  "cashUSDm": 204.45,
+  "price": 2.25,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 224.9,
+  "sharesBasicM": 99.97,
+  "sharesDilutedM": 102.809,
+  "sharesNote": "Basic 99.97M, with pre-funded warrants ($0.001 strike) counted as shares: 61,570,351 common at 3 Nov 2026 (Q3 10-Q cover) + 27,002,473 sold on 18 Dec 2026 = 88.57M common; + 1,800,144 older pre-funded warrants (3,400,272 at 30 Sep less 1,600,128 exercised) + 9,597,527 new ones. The old record's 98.17M left out the older ones. Diluted 102.81M: plus 1,155,783 stock units at 30 Sep, 56,250 units for the new chief executive, and 1.63M for the 18,300,000 warrants struck at $2.05, by the treasury-stock method at $2.25: 18.3M x (1 - 2.05/2.25). Those warrants expire on 18 Dec 2029, or 30 days after the company announces that the FDA has accepted the lymphatic malformations application, if sooner; all exercised, they bring $37.5M. At the model's own value they would add 7.4M shares, not 1.63M, and the model value would be $3.45. The 7,869,566 options (average strike $5.96) and the new chief executive's 337,500 are taken as out of the money.",
+  "cashUSDm": 204.4,
   "cashDate": "2026-09-30",
+  "cashNote": "$143.081M of cash and securities reported at 30 Sep 2026, plus $70.1M net from the offering closed on 18 Dec 2026 ($75.0M gross, less $4.5M of underwriting discount and about $0.4M of costs; the net figure is the company's estimate), less $8.75M paid on 4 Nov 2026 for the Novex manufacturing assets = $204.4M. Operating cash used since 30 Sep (about $18.4M a quarter) is not taken off, as in every record here: the yearly spending charges it. The Novex payment is taken off because it is a fixed amount, reported in the 10-Q, paid after the balance sheet date, and nothing else in this record charges it; the tracker takes off fixed one-off amounts of that kind elsewhere (the Sarepta record does so for a settlement). It bought the operation that has made TARA-002 since 2019: staff, stock, know-how, contracts, equipment and permits, with a lease of the site from a Novex affiliate. The $8.75M is before credits and adjustments that are not disclosed, and the plant's running cost and rent are not disclosed either. Without the deduction the value is $3.74 a share. Restricted cash of $0.7M is left out.",
   "debtUSDm": 0,
-  "debtNote": "",
+  "debtNote": "No loan, note or royalty financing on the balance sheet at 30 Sep 2026, and none found since. Lease payments of $2.6M are left out; rent is in the yearly spending.",
+  "quarterlyOpexUSDm": 23.2,
+  "runwayGuidance": "6 and 30 Nov 2026: cash lasts 'into 2028'. That was on $143.1M, before the offering; no newer statement was found. At the average of $18.4M a quarter used in 2026, $204.4M lasts from 30 Sep 2026 to about mid-2029 (my arithmetic), less if launch preparation and the plant add cost.",
   "ltmRevenueUSDm": 0,
-  "runwayGuidance": "Estimated net use of $18.4M per quarter before new funding. This is a scenario input."
+  "consensusPriceTargetUSD": 25.33,
+  "analystRatingSummary": "Average target $25.33 (StockAnalysis, secondary source, as in the tracker's quick record of 15 Dec 2026; not reopened, and older than the December offering)."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "Nothing outside the lines. The $8.75M paid on 4 Nov 2026 (after the balance-sheet date) for the TARA-002 manufacturing assets bought from Novex Innovations is taken off the cash figure. Subcutaneous TARA-002 (preclinical) not valued.",
+ "otherAssetsNote": "Zero. A priority review voucher would come only with approval in lymphatic malformations, so it is on that line and not here. Tax losses are not valued: about $300.1M of federal and state operating losses at 31 Dec 2025 ($177.4M of the federal ones never expire) and $9.1M of research credits, all fully reserved; no study has been made of whether changes of ownership limit them. The company pays no income tax; the engine taxes each line's profit at 21%. Subcutaneous TARA-002 has mouse data only and is not valued.",
  "thesis": {
   "bull": [
-   "A bacterial immunotherapy from the same source cell bank as OK-432 (Picibanil, used in Japan), given in the bladder as an alternative to BCG; it is also being developed as an injection into cysts for children's lymphatic malformations."
+   "Cash of $204.4M ($1.99 a diluted share) covers most of the $2.25 price, with no debt.",
+   "TARA-002 had no treatment-related event of grade 3 or worse in 79 bladder cancer patients, and its 12-month response rose from 33% to 43% as patients were added.",
+   "In lymphatic malformations 14 of 16 children succeeded, nothing is approved, and approval by September 2029 could bring a voucher; vouchers sold for $180M to $210M in 2026 (news reports)."
   ],
   "bear": [
-   "The 12-month complete response of 43% trails the approved Inlexzo and the coming cretostimogene, and the drug would reach a market with five or six options no earlier than 2029.",
-   "Durability: if the 12-month complete response in the full registrational cohort stays in the 40s, TARA-002 enters a crowded market late with little to set it apart beyond its clean safety record."
+   "TARA-002 would reach bladder cancer in 2029, behind four approved drugs and two more on their way.",
+   "The 43% rests on 35 patients in one uncontrolled group, and allows a second course of treatment.",
+   "The randomised trial in BCG-naive disease was dropped for an exploratory one.",
+   "About $50M a year of overhead and shared research runs ahead of any sale, and new shares were just sold at $2.05.",
+   "The company has a new chief executive on a contract that ends when a successor starts."
   ],
-  "keyDebate": "Assess correction of choline deficiency and clarity on the pivotal endpoint. Model the bladder business separately against BCG and new competitors."
+  "keyDebate": "Is $20.5M for four uses of two drugs too little, or is it what is left once the company's own costs are paid? The model gives $170.9M for the drugs and $186.6M for the costs. The answer turns on whether the bladder response holds near 43% in the full cohort, and on lymphatic malformations being approved in time for a voucher."
  },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q4 2026 (guided; not found by 21 Dec 2026, so my window allows a slip)",
+   "certainty": "guided",
+   "event": "Dose-confirmation result of THRIVE-3 (IV choline, 24 patients)",
+   "assetId": "iv-choline-chloride-choline-deficiency-i-3",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "One dose brings choline levels to normal without a safety problem, and the placebo-controlled part starts.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "By the end of 2026 (guided)",
+   "certainty": "guided",
+   "event": "ADVANCED-2 registrational cohort fully enrolled",
+   "assetId": "tara-002-high-risk-non-muscle-1",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "winLooksLike": "75 to 100 patients enrolled, so 12-month data are complete about early 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "STARBORN-1 enrolment complete, with an update",
+   "assetId": "tara-002-macrocystic-and-mixe-4",
+   "type": "Trial milestone",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Clinical success stays above 80% with about 30 children.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+  },
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; last year 10 March)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results: first cash runway statement after the offering",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "A runway into 2029 with the cost of the new plant stated.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116607/ea030956701ex99-1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Redesigned ADVANCED-3 begins enrolling",
+   "assetId": "tara-002-high-risk-non-muscle-2",
+   "type": "Trial milestone",
+   "importance": "low",
+   "winLooksLike": "A design that says what a registrational step would need.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Rolling application for lymphatic malformations begins",
+   "assetId": "tara-002-macrocystic-and-mixe-4",
+   "type": "Regulatory filing",
+   "importance": "high",
+   "winLooksLike": "A completion date in the first half of 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "March 2028 (registry, estimated)",
+   "certainty": "estimated",
+   "event": "THRIVE-3 primary completion",
+   "assetId": "iv-choline-chloride-choline-deficiency-i-3",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "winLooksLike": "The placebo-controlled part finishes on time.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06910943"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Mid-2028 (guided)",
+   "certainty": "guided",
+   "event": "Bladder cancer application submitted",
+   "assetId": "tara-002-high-risk-non-muscle-1",
+   "type": "Regulatory filing",
+   "importance": "high",
+   "winLooksLike": "Filed with a 12-month response of about 40% or better in the full cohort.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+  }
+ ],
  "assets": [
   {
    "id": "tara-002-high-risk-non-muscle-1",
    "drug": "TARA-002 (BCG-unresponsive bladder cancer)",
+   "brand": "none yet",
+   "codes": "TARA-002 (same cell bank as OK-432, Picibanil)",
    "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
    "modality": "biologic",
    "target": "Local immunotherapy",
-   "mechanism": "Killed Streptococcus pyogenes bacterial cell preparation put into the bladder to provoke a local immune response against the tumour",
+   "mechanism": "Killed Streptococcus pyogenes bacteria put into the bladder through a catheter to provoke a local immune response against the tumour.",
    "stage": "Phase 3",
-   "stageDetail": "",
-   "rights": "Wholly owned worldwide except Japan and Taiwan (licensed from Chugai); Chugai is owed low single-digit millions at approval and per extra indication; no royalty to Chugai found",
+   "stageDetail": "Registrational cohort of a single-arm trial that the registry lists as Phase 2. It is entered as Phase 3 by the tracker's convention for a trial meant to support approval (as in the Autolus, Cabaletta, Immix, Lexeo and Rocket records), so the stress test counts it. Cohort B of ADVANCED-2 plans 75 to 100 patients and follows the FDA's August 2024 draft guidance; 79 had been treated at 4 Nov 2026, and enrolment is guided to finish by the end of 2026. The application is guided for mid-2028.",
+   "designations": "None found for bladder cancer; the FDA designations are for lymphatic malformations.",
+   "rights": "Owned by Protara worldwide except Japan and Taiwan, where Chugai has a right of first refusal. Chugai supplies starting material and know-how and will not support a competing product in the territory until 17 Jun 2030; it is owed low single-digit millions of dollars, most of it on the first FDA approval, and a similar fee for each further use. No royalty to Chugai was found.",
    "econType": "owned",
-   "econNote": "Wholly owned worldwide except Japan and Taiwan (licensed from Chugai); Chugai is owed low single-digit millions at approval and per extra indication; no royalty to Chugai found",
-   "netMarginPct": 60,
-   "peakSalesUSDm": 430,
-   "peakSalesBasis": "My estimate on the CG Oncology record's figures: 15,000 US BCG-unresponsive patients treated a year x 10% share (a later, fifth or sixth entrant with 43% complete response at 12 months) = 1,500 patients x $260,000 = $390M US, plus 10% ex-US = about $430M",
+   "netMarginPct": 46,
+   "econNote": "My estimate, built as in the tracker's enGene record, which keeps 45% on the same sales. At peak sales of $170M: making and shipping the drug about 12% (my assumption; the company gives no figure and has just taken on its own plant), selling about $46M a year or 27% (the enGene record's figure for a field force at the low end of 40 to 60 representatives, plus marketing and payer support), medical, safety and overhead about 13%, and royalty about 2%. That leaves 46%. A field force is a fixed cost: at the $55M a year this review took at first, selling would be 32% of sales and the share kept 41%, and the value $3.55 a share. The CG Oncology record keeps 53% on peak sales of $1,000M in the same use; the first draft had 55%, at which the value is $3.82 a share. The University of Iowa is owed a tiered royalty: up to 1.75% of net sales to $25M, 2.25% from $25M to $50M and 2.5% above $50M (10-K note). The note does not limit the royalty to lymphatic malformations and the agreement itself was not read, so it is taken off bladder sales too (2.4% at $170M); without it the share kept is 48% and the value $3.69 a share. Payments to Chugai are in the development cost.",
+   "peakSalesUSDm": 170,
+   "peakSalesBasis": "My estimate, on the same pool, price and share as the tracker's enGene record. About 4,000 US patients a year have carcinoma in situ that no longer responds to BCG (Johnson & Johnson's figure in the tracker's bladder cancer comparison, read as a yearly number), and each has about 1.5 drug treatments before bladder removal (the enGene record's estimate): 6,000 treatment starts a year. TARA-002 takes 10% (my estimate): 600 patients a year at about $260,000 net each (the CG Oncology record's figure; rivals list at $200,000 to $690,000 a year) = $156M, plus about 10% abroad = about $170M. Why 10%: the enGene record gives detalimogene 10%, as the sixth drug to arrive and the one with the lowest 12-month response (24%). TARA-002's response so far is higher (43%), but it rests on 35 patients, and the drug would arrive more than a year later still, the seventh, from the smallest company. I let those cancel and keep the two records on the same footing. An equal split among seven drugs would be 14%. The first draft had 14.5% and $250M, the single-pass record $430M, and this review at first 12% and $210M, the figures in enGene's draft before its own review cut them. The company's deck of 30 Nov 2026 counts about 6,500 new cases a year of carcinoma in situ of every kind, and 25,000 'addressable' BCG-unresponsive patients, which is not a yearly figure. The CG Oncology record gives cretostimogene about 3,500 US patients from a wider pool of 15,000 that includes papillary-only disease, which this trial does not cover. Yardstick: Anktiva sold $48.7M in Q3 2026, about $195M a year. Half: $3.21 a share; twice: $4.53; at 12% of starts ($210M): $3.86; at $250M: $4.07.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2029.5,
+   "launchYear": 2029.75,
    "yearsToPeak": 6,
-   "loeYear": 2041.5,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "loeYear": 2041.25,
+   "loeBasis": "My estimate. US biologic exclusivity runs 12 years from the first licence of the product, and the first TARA-002 approval in this model is lymphatic malformations at 2029.25, so 2041.25 for every use of it. No patent covering the drug alone was found; one US patent, to 2044, covers its use with a checkpoint inhibitor. If lymphatic malformations is not approved first, the 12 years start later. A bladder approval in 2029.75 does not start a new period.",
    "remainingDevCostUSDm": 50,
    "milestonesUSDm": 0,
-   "posApprovalPct": 50,
-   "posBaseRatePct": 55,
-   "posNextCatalystPct": 50,
-   "posRationale": "Registrational single-arm Phase 2 cohort labelled Phase 3: oncology Phase 3 base 45; +10 for the single-arm complete-response design that supported four approvals in this setting and no grade 3 or worse related events; -5 for a 12-month complete response of 43% (15/35) with the cohort still enrolling No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "In patients with BCG-unresponsive carcinoma in situ (79 treated, 56 evaluable; data cut 4 Nov 2026), complete response was 63% at any time (35 of 56), 70% at 6 months (31 of 44) and 43% at 12 months (15 of 35); 68% of 6-month responders (15 of 22) still had a complete response at 12 months, and the Kaplan-Meier estimate of complete response at 12 months was 49%. There is no comparison group. No treatment-related side effects of grade 3 or worse, no serious treatment-related events and no stops for treatment-related events were reported; the common effects were painful urination, bladder spasm, tiredness and urgency.",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 60,
+   "posRationale": "The line is entered as Phase 3, for which the base rate is about 60%; that rate comes mostly from trials with a control group. Down 10 for the evidence: the 12-month response rests on 35 patients and the cohort is not complete; 23 patients were given a second induction course, which raises the figure against trials without one; the lower end of the 95% range on the company's time-to-event estimate is 33%; and in January 2026 the figure was 33% (5 of 15). Down 10 for what lies between here and approval: the application is guided for mid-2028, by when six drugs may be on the market and another single-arm file meets a harder question; manufacturing has just moved in-house; and the company must raise money first. Up 5: no treatment-related event of grade 3 or worse, and a response so far above the level the FDA has accepted (Adstiladrin was approved on 51% at any time and about 24% at 12 months), with patients who progressed or failed earlier counted as failures. Result 45%: about 70% that the full cohort holds and the application goes in, times about 65% that it is then approved. The tracker gives cretostimogene, whose application is under way, 82%. Next: the full cohort's 12-month data, 70% (my estimate) that the response stays at about 40% or better. At the plain 60%: $3.94 a share; at 25%, the rate for a Phase 2 drug: $3.26.",
+   "keyTrial": "ADVANCED-2 (NCT05951179): open label, single arm, 131 planned in all, recruiting. Cohort B: carcinoma in situ with or without papillary tumours after BCG has failed. Primary endpoint: high-grade complete response at any time from month 3 to month 60.",
+   "efficacy": "79 treated, 56 evaluable at 4 Nov 2026: complete response at any time 63% (35 of 56), 70% at 6 months (31 of 44) and 43% at 12 months (15 of 35). The 12-month count includes patients who progressed or failed earlier as failures, and leaves out those who have not yet reached month 12. Of those in response at 6 months, 68% (15 of 22) still were at 12. The time-to-event estimate at 12 months is 49% (95% range 32.8% to 64.5%). In January 2026 the 12-month figure was 33% (5 of 15). There is no comparison group.",
+   "safety": "No treatment-related event of grade 3 or worse, no serious one, and no one stopped for one. Most common: painful urination, bladder spasm, tiredness, urgency and blood in the urine.",
+   "evidenceGaps": "The 12-month response once the whole cohort has reached a year; the result with second-induction patients counted as failures; durability past a year; the net price; FDA views on a further single-arm file.",
+   "nextCatalyst": "Enrolment complete (guided by the end of 2026); full 12-month data about early 2028 (my estimate); application in mid-2028 (guided).",
+   "competition": "Approved: Inlexzo (82% response at any time), Anktiva with BCG (62%, now also for papillary-only disease), Adstiladrin (51%) and Keytruda. Ahead of TARA-002: cretostimogene (75%; 46.4% at 12 months, 51 of 110) and detalimogene (56%; 24% at 12 months). The 12-month figures come from separate single-arm trials with different rules on second courses, and TARA-002's cohort is not complete, so they are not like for like. A published recount with reinduced patients as failures cut cretostimogene from 45% to 38%.",
+   "categoryName": "Non-muscle invasive bladder cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Inlexzo (J&J), Anktiva plus BCG (ImmunityBio), Adstiladrin (Ferring), Keytruda (Merck), cretostimogene (CG Oncology), detalimogene (enGene).",
    "risks": [
-    "Registrational single-arm Phase 2 cohort labelled Phase 3: oncology Phase 3 base 45; +10 for the single-arm complete-response design that supported four approvals in this setting and no grade 3 or worse related events; -5 for a 12-month complete response of 43% (15/35) with the cohort still enrolling"
+    "The 12-month response falls as the cohort fills, or the FDA discounts reinduced patients",
+    "It arrives in 2029 behind six drugs",
+    "New in-house manufacturing delays the file",
+    "The company must raise money before launch"
    ],
    "sources": [
     {
-     "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
-     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
-    },
-    {
-     "name": "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+     "name": "Protara 8-K: ADVANCED-2 and STARBORN-1 data and timetable",
+     "date": "2026.11.30",
      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
     },
     {
-     "name": "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+     "name": "Protara prospectus supplement: $75.0M offering of shares, pre-funded warrants and warrants",
+     "date": "2026.12.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm"
     },
     {
-     "name": "stockanalysis.com TARA quote (shares, analyst target)",
-     "url": "https://stockanalysis.com/stocks/tara/"
-    },
-    {
-     "name": "Protara Third Quarter 2026 Financial Results and Business Update",
-     "url": "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update",
-     "date": "2026-11-06"
+     "name": "Protara Q3 2026 Form 10-Q (balance sheet, shares, costs by programme, Novex purchase)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
     },
     {
      "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
-     "url": "https://clinicaltrials.gov/study/NCT05951179",
-     "date": "2026-12-15"
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT05951179"
+    },
+    {
+     "name": "Protara 2025 Form 10-K (licences, patents, patients, earlier data)",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+    },
+    {
+     "name": "Protara 2025 Form 10-K: commitments note (royalty rates)",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/R19.htm"
+    },
+    {
+     "name": "CG Oncology presentation, November 2026 (8-K Exhibit 99.2; a rival's slides: 12-month responses, list prices)",
+     "date": "2026.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_2.htm"
+    },
+    {
+     "name": "BJU International 2027;139:12-20: 12-month response recounted without reinduced patients (abstract; read 21 Dec 2026)",
+     "date": "2026.12.21",
+     "url": "https://doi.org/10.1111/bju.70463"
+    },
+    {
+     "name": "Protara corporate presentation (8-K Exhibit 99.4; patient numbers, prices of comparable products)",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea031384701ex99-4.htm"
     }
    ]
   },
   {
    "id": "tara-002-high-risk-non-muscle-2",
    "drug": "TARA-002 (BCG-naive and papillary bladder cancer)",
+   "brand": "none yet",
+   "codes": "TARA-002 (same cell bank as OK-432, Picibanil)",
    "indication": "High-risk non-muscle invasive bladder cancer in patients who have not had BCG or had it long ago, and papillary-only disease",
    "modality": "biologic",
    "target": "Local immunotherapy",
-   "mechanism": "Local immunotherapy",
+   "mechanism": "Killed Streptococcus pyogenes bacteria put into the bladder to provoke a local immune response.",
    "stage": "Phase 2",
-   "stageDetail": "",
-   "rights": "Wholly owned as above",
+   "stageDetail": "Exploratory. ADVANCED-3 started in mid-2026 as a randomised Phase 3 of 284 patients against chemotherapy; in August 2026 the company said it would become an exploratory, open-label trial of several groups, enrolling in the first half of 2027. No trial meant to support approval is now described. ClinicalTrials.gov still shows the old design. Entered as Phase 2, so the stress test leaves the line out.",
+   "designations": "None found.",
+   "rights": "Owned by Protara worldwide except Japan and Taiwan, where Chugai has a right of first refusal. Chugai supplies starting material and know-how and will not support a competing product in the territory until 17 Jun 2030; it is owed low single-digit millions of dollars, most of it on the first FDA approval, and a similar fee for each further use. No royalty to Chugai was found.",
    "econType": "owned",
-   "econNote": "Wholly owned as above",
-   "netMarginPct": 60,
-   "peakSalesUSDm": 300,
-   "peakSalesBasis": "My estimate: about half the 3,500 treated patients in the CG Oncology record's BCG-naive line (later entry, no randomised trial now planned) = 1,500 x $200,000 = $300M",
+   "netMarginPct": 46,
+   "econNote": "As for the first bladder line, where the build-up is given: 46%. The same field force would sell both uses, so added sales could carry more; that is not counted.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate: about 1,000 patients a year at about $200,000 net = $200M, the price in the CG Oncology record's line for the same patients, which has 3,500. Lower because this drug comes later, has no randomised trial, and Imfinzi with BCG is approved and Anktiva with BCG has been filed in BCG-naive disease. Patients on the first bladder line (carcinoma in situ after BCG has failed) are not counted here.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2031.5,
+   "launchYear": 2032.5,
    "yearsToPeak": 6,
-   "loeYear": 2043.5,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 100,
+   "loeYear": 2041.25,
+   "loeBasis": "My estimate. US biologic exclusivity runs 12 years from the first licence of the product, and the first TARA-002 approval in this model is lymphatic malformations at 2029.25, so 2041.25 for every use of it. No patent covering the drug alone was found; one US patent, to 2044, covers its use with a checkpoint inhibitor. If lymphatic malformations is not approved first, the 12 years start later. A launch in 2032.5 therefore leaves under nine years.",
+   "remainingDevCostUSDm": 30,
    "milestonesUSDm": 0,
-   "posApprovalPct": 12,
-   "posBaseRatePct": 20,
-   "posNextCatalystPct": 12,
-   "posRationale": "Oncology Phase 2 base 15; -3 because the randomised Phase 3 (ADVANCED-3) was redesigned on 30 Nov 2026 as an exploratory open-label trial, so no registrational path is set No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Oncology Phase 2 base 15; -3 because the randomised Phase 3 (ADVANCED-3) was redesigned on 30 Nov 2026 as an exploratory open-label trial, so no registrational path is set",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 25,
+   "posRationale": "The Phase 2 base rate is 25%. Down 20. No registrational trial is described or paid for: the randomised trial the FDA had supported was set aside within three months of starting, and this record charges only the exploratory trial the company has committed to, so the odds must also carry the chance that the larger trial is never run. Rivals have positive randomised trials with BCG, and the groups treated so far are small. I do not go to zero, because early responses were good (58% at 12 months, 11 of 19) and the FDA widened Anktiva's label to papillary-only disease on single-arm evidence. Result 5%: 35% (my estimate) that the exploratory data lead to a registrational trial, times about 15% that it is then paid for, succeeds and is approved. The line is worth -$1.7M, about nothing either way. The first draft had 10% and charged a $70M registrational trial as well; entered that way the line is worth -$20.2M and the company $3.47 a share. At 10% with only the exploratory trial charged: $3.71 a share.",
+   "keyTrial": "ADVANCED-3 (NCT07480356), being redesigned. ADVANCED-2 Cohort A is complete at 31 patients.",
+   "efficacy": "ADVANCED-2 Cohort A, 29 evaluable at 28 Jan 2026: complete response at any time 72% (21 of 29), 67% at 6 months (18 of 27) and 58% at 12 months (11 of 19). One group, no comparison.",
+   "safety": "Company data for the BCG-unresponsive cohort show no treatment-related event of grade 3 or worse; figures for this group alone were not found.",
+   "evidenceGaps": "The new design, its size and cost; how many joined under the old one; what the FDA would accept; any papillary data.",
+   "nextCatalyst": "Redesigned ADVANCED-3 begins enrolling in the first half of 2027 (guided).",
+   "competition": "BCG alone; Imfinzi with BCG (approved in 2026 for BCG-naive disease); Anktiva with BCG (beat BCG alone in a randomised trial; filed 30 Nov 2026); Inlexzo against BCG in a 1,135-patient trial due in 2029; cretostimogene.",
+   "categoryName": "Non-muscle invasive bladder cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "BCG, Imfinzi plus BCG (AstraZeneca), Anktiva plus BCG (ImmunityBio), Inlexzo (J&J), cretostimogene (CG Oncology).",
    "risks": [
-    "Oncology Phase 2 base 15; -3 because the randomised Phase 3 (ADVANCED-3) was redesigned on 30 Nov 2026 as an exploratory open-label trial, so no registrational path is set"
+    "No registrational trial follows",
+    "Randomised rivals fix the standard first",
+    "A registrational trial of about $70M, not charged here, would cost more than the line is worth on these odds"
    ],
    "sources": [
     {
-     "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
-     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+     "name": "Protara Q2 2026 results release (ADVANCED-3 redesign)",
+     "date": "2026.08.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026087506/ea029923601ex99-1.htm"
     },
     {
-     "name": "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+     "name": "Protara 8-K: ADVANCED-2 and STARBORN-1 data and timetable",
+     "date": "2026.11.30",
      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
     },
     {
-     "name": "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
+     "name": "ClinicalTrials.gov NCT07480356 (ADVANCED-3, old design still shown)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07480356"
+    },
+    {
+     "name": "Protara 2025 Form 10-K (licences, patents, patients, earlier data)",
+     "date": "2026.03.10",
      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
     },
     {
-     "name": "stockanalysis.com TARA quote (shares, analyst target)",
-     "url": "https://stockanalysis.com/stocks/tara/"
+     "name": "Protara 2025 Form 10-K: commitments note (royalty rates)",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/R19.htm"
     },
     {
-     "name": "Protara Third Quarter 2026 Financial Results and Business Update",
-     "url": "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update",
-     "date": "2026-11-06"
-    },
-    {
-     "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
-     "url": "https://clinicaltrials.gov/study/NCT05951179",
-     "date": "2026-12-15"
+     "name": "CG Oncology presentation, November 2026 (8-K Exhibit 99.2; a rival's slides: 12-month responses, list prices)",
+     "date": "2026.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_2.htm"
     }
    ]
   },
   {
    "id": "iv-choline-chloride-choline-deficiency-i-3",
    "drug": "IV choline chloride",
+   "brand": "none yet",
+   "codes": "none",
    "indication": "Choline deficiency in adolescents and adults with intestinal failure on long-term parenteral support",
    "modality": "small molecule",
    "target": "Choline replacement",
-   "mechanism": "Choline replacement",
+   "mechanism": "Replaces choline, a nutrient many people fed by vein lack; the shortage is linked to liver damage.",
    "stage": "Phase 3",
-   "stageDetail": "",
-   "rights": "Wholly owned; royalties of 5.0% to 10.5% of net sales owed to licensors (2025 annual report), so owned margin less about 8",
+   "stageDetail": "THRIVE-3 is a combined Phase 2b/3 trial that the company calls registrational (the registry lists Phase 2/3, the 10-Q Phase 3). It is entered as Phase 3 by the tracker's convention for a trial meant to support approval. The 24-patient open-label part that picks the dose finished enrolling in October 2026; the placebo-controlled part of about 100 patients has not been reported as started. The first part's result was guided for Q4 2026 and was not found by 21 Dec 2026.",
+   "designations": "FDA orphan drug (long-term parenteral nutrition) and Fast Track (October 2024).",
+   "rights": "Owned, under two exclusive worldwide licences: one from an individual physician and one from the Feinstein Institute, which covers fatty liver disease.",
    "econType": "owned",
-   "econNote": "Wholly owned; royalties of 5.0% to 10.5% of net sales owed to licensors (2025 annual report), so owned margin less about 8",
-   "netMarginPct": 55,
-   "peakSalesUSDm": 200,
-   "peakSalesBasis": "My estimate: about 30,000 US patients on long-term parenteral support x 78% choline deficient (THRIVE-1, per 2025 annual report) = 23,400 x 20% treated = about 4,700 x $40,000 a year (price my assumption) = about $190M, plus a little ex-US = $200M",
+   "netMarginPct": 46,
+   "econNote": "My estimate: about 55% before royalties for a specialist product with few patients, less about 9 points: 5.0% to 10.5% of net sales to the first licensor and 1% (first $100M) to 1.5% to Feinstein, whose licence may not apply to every sale. Result 46%. Approval payments of up to $775,000 and $275,000 are in the development cost.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate: 25,000 US patients on long-term support x 78% choline deficient (the company's observational study) x 20% treated = about 3,900 patients x $35,000 net = $137M, plus about 10% abroad = $150M. The price is the tracker's own assumption, about $40,000 a year before discounts: the company has given none. Its deck of 30 Nov 2026 shows other companies' products for these and similar patients at $25,000 to more than $400,000 a year. I stay near the low end because the trial tests a blood level and not a liver outcome, and payers may see a nutrient. At $25,000: $3.36 a share; at $100,000 with the same patients: $4.80. The company counts about 30,000 long-term patients; an independent count found 25,011 on home parenteral nutrition in all in 2013.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2029.5,
+   "launchYear": 2030.25,
    "yearsToPeak": 6,
-   "loeYear": 2041,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "loeYear": 2041.0,
+   "loeBasis": "US patents on the composition and on treating the deficiency both run to 2041 (10-K); a licensed one runs to 2035. Orphan exclusivity of seven years would end earlier.",
    "remainingDevCostUSDm": 40,
    "milestonesUSDm": 0,
-   "posApprovalPct": 50,
-   "posBaseRatePct": 55,
-   "posNextCatalystPct": 65,
-   "posRationale": "Seamless Phase 2b/3 (THRIVE-3): Phase 3 base 55; +5 for orphan and Fast Track designations and a blood-level primary endpoint; -10 because the dose-confirmation interim results (due Q4 2026) were not found and pricing for a nutrient replacement is untested",
-   "keyTrial": "",
-   "efficacy": "Seamless Phase 2b/3 (THRIVE-3): Phase 3 base 55; +5 for orphan and Fast Track designations and a blood-level primary endpoint; -10 because the dose-confirmation interim results (due Q4 2026) were not found and pricing for a nutrient replacement is untested",
-   "safety": "",
-   "evidenceGaps": "Assess correction of choline deficiency and clarity on the pivotal endpoint. Model the bladder business separately against BCG and new competitors.",
-   "nextCatalyst": "Interim dose-confirmation results of the THRIVE-3 trial of IV choline chloride (guided Q4 2026); then STARBORN-1 enrolment complete early Q1 2027 and a rolling licence application for lymphatic malformations in H2 2027",
-   "competition": "Assess correction of choline deficiency and clarity on the pivotal endpoint. Model the bladder business separately against BCG and new competitors.",
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 60,
+   "posRationale": "The line is entered as Phase 3, for which the base rate is about 60%. Up 10: the main endpoint is the level of choline in the blood after giving choline, which is very likely to move if the dose is right; the company says the FDA indicated that one trial on that endpoint could support an application; and a small controlled trial (7 on drug, 8 on placebo) had normalised it. Down 15: the placebo-controlled part has not started; the dose result, guided for Q4 2026, had not appeared by 21 Dec; 15 patients are thin evidence on the liver; and a small company short of money may slow its third programme. Result 55%. Next: the dose result, 80% (my estimate). If the drug fails: $2.88 a share.",
+   "keyTrial": "THRIVE-3 (NCT06910943): 129 planned. Part 1: 24 patients, three doses, open label. Part 2: about 100 patients, two doses against placebo for 24 weeks. Primary endpoint: change in plasma choline at week 8. Registry primary completion March 2028, completion January 2029.",
+   "efficacy": "Phase 2, 24 weeks, 15 patients: normal choline levels and better liver fat and bile-flow measures. An observational study of 80 found 78% of patients on support were deficient.",
+   "safety": "No hold or stop was found. The dose-confirmation safety data are not out.",
+   "evidenceGaps": "The dose result; what price payers would accept; the start of the placebo-controlled part; patient numbers today.",
+   "nextCatalyst": "Dose-confirmation result, guided for Q4 2026 and not found by 21 Dec 2026.",
+   "competition": "No approved intravenous choline and no other trial of one in these patients was found.",
+   "categoryName": "Intestinal failure and parenteral nutrition support",
+   "categoryArea": "Gastroenterology and metabolism",
+   "categoryComparators": "None approved for choline deficiency.",
    "risks": [
-    "Assess correction of choline deficiency and clarity on the pivotal endpoint. Model the bladder business separately against BCG and new competitors."
+    "Payers refuse the price",
+    "The placebo-controlled part starts late",
+    "Blood levels rise but the liver does not improve, which limits use",
+    "Fewer patients than the company counts"
    ],
    "sources": [
     {
-     "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
-     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
+     "name": "THRIVE-3 dose-confirmation part fully enrolled (Finviz copy of the release; secondary source)",
+     "date": "2026.10.15",
+     "url": "https://finviz.com/news/402955/protara-therapeutics-completes-enrollment-of-the-phase-2b-open-label-dose-confirmation-phase-of-the-thrive-3-registrational-trial-of-iv-choline-chloride-in-patients-on-parenteral-support"
     },
     {
-     "name": "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
+     "name": "ClinicalTrials.gov NCT06910943 (THRIVE-3)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06910943"
     },
     {
-     "name": "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
+     "name": "Protara 2025 Form 10-K (licences, patents, patients, earlier data)",
+     "date": "2026.03.10",
      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
     },
     {
-     "name": "stockanalysis.com TARA quote (shares, analyst target)",
-     "url": "https://stockanalysis.com/stocks/tara/"
+     "name": "Protara 2025 Form 10-K: commitments note (royalty rates)",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/R19.htm"
     },
     {
-     "name": "Protara Third Quarter 2026 Financial Results and Business Update",
-     "url": "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update",
-     "date": "2026-11-06"
+     "name": "Protara corporate presentation (8-K Exhibit 99.4; patient numbers, prices of comparable products)",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea031384701ex99-4.htm"
     },
     {
-     "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
-     "url": "https://clinicaltrials.gov/study/NCT05951179",
-     "date": "2026-12-15"
+     "name": "Protara prospectus supplement: $75.0M offering of shares, pre-funded warrants and warrants",
+     "date": "2026.12.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm"
+    },
+    {
+     "name": "Nutrition in Clinical Practice 2017: US home parenteral nutrition patients in 2013 (abstract)",
+     "date": "2017",
+     "url": "https://doi.org/10.1177/0884533617718472"
     }
    ]
   },
   {
    "id": "tara-002-macrocystic-and-mixe-4",
    "drug": "TARA-002 (lymphatic malformations)",
+   "brand": "none yet",
+   "codes": "TARA-002 (same cell bank as OK-432, Picibanil)",
    "indication": "Macrocystic and mixed cystic lymphatic malformations in children",
    "modality": "biologic",
    "target": "Local immunotherapy",
-   "mechanism": "Local immunotherapy",
+   "mechanism": "Killed Streptococcus pyogenes bacteria injected into the cysts; the inflammation that follows makes them shrink.",
    "stage": "Phase 3",
-   "stageDetail": "",
-   "rights": "Wholly owned as above; milestonesUSDm holds my estimate of a rare paediatric disease priority review voucher sale",
+   "stageDetail": "Registrational single-arm trial (STARBORN-1) that the registry lists as Phase 2. It is entered as Phase 3 by the tracker's convention for a trial meant to support approval: the application is to rest on this trial, with older US data on the same strain in support. Enrolment is guided to finish early in Q1 2027. A rolling application is guided to begin in the second half of 2027; in August the wording was 'submit', and no completion date is given.",
+   "designations": "FDA Breakthrough Therapy and Fast Track (December 2025), Rare Pediatric Disease (July 2020), Orphan Drug (April 2026); EU orphan designation (May 2022).",
+   "rights": "Owned by Protara worldwide except Japan and Taiwan, where Chugai has a right of first refusal. Chugai supplies starting material and know-how and will not support a competing product in the territory until 17 Jun 2030; it is owed low single-digit millions of dollars, most of it on the first FDA approval, and a similar fee for each further use. No royalty to Chugai was found. The University of Iowa licensed the study data.",
    "econType": "owned",
-   "econNote": "Wholly owned as above; milestonesUSDm holds my estimate of a rare paediatric disease priority review voucher sale",
-   "netMarginPct": 60,
-   "peakSalesUSDm": 60,
-   "peakSalesBasis": "My estimate: 1,400 to 1,800 US cases a year (company, 2025 annual report) x about 40% treated with TARA-002 = about 640 x $75,000 a course (price my assumption) = $48M, plus older patients and ex-US = $60M",
+   "netMarginPct": 55,
+   "econNote": "My estimate. At peak sales of $50M: making the drug about 12% (my assumption, in the plant shared with the bladder use), a small specialist team about $9M a year or 18% (my assumption), medical, safety and overhead about 13%, and the University of Iowa royalty about 2%. That leaves 55%. The University of Iowa is owed a tiered royalty: up to 1.75% of net sales to $25M, 2.25% from $25M to $50M and 2.5% above $50M (10-K note). Its approval payment and Chugai's are in the development cost.",
+   "peakSalesUSDm": 50,
+   "peakSalesBasis": "My estimate: about 1,500 US cases a year (company) x 75% macrocystic or mixed x 40% treated = 450, plus about 150 older cases a year from the 20,000 the company says seek treatment = 600 patients x $75,000 a course = $45M, plus a little abroad = $50M. The price is my assumption; no comparable was found, and the drugs used off label are not approved for this. The old record had $60M. Half: $3.39 a share.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028.8,
+   "launchYear": 2029.25,
    "yearsToPeak": 5,
-   "loeYear": 2040.8,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "loeYear": 2041.25,
+   "loeBasis": "My estimate. US biologic exclusivity runs 12 years from the first licence of the product, and the first TARA-002 approval in this model is lymphatic malformations at 2029.25, so 2041.25 for every use of it. No patent covering the drug alone was found; one US patent, to 2044, covers its use with a checkpoint inhibitor. If lymphatic malformations is not approved first, the 12 years start later. ",
    "remainingDevCostUSDm": 20,
-   "milestonesUSDm": 100,
-   "posApprovalPct": 60,
-   "posBaseRatePct": 55,
-   "posNextCatalystPct": 60,
-   "posRationale": "Registrational single-arm Phase 2 (STARBORN-1) labelled Phase 3: rare disease Phase 3 base 65; +5 for Breakthrough Therapy designation and clinical success in 14 of 16; -10 for 20 treated patients only and a manufacturing transfer in-house (Novex purchase, Nov 2026) No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Registrational single-arm Phase 2 (STARBORN-1) labelled Phase 3: rare disease Phase 3 base 65; +5 for Breakthrough Therapy designation and clinical success in 14 of 16; -10 for 20 treated patients only and a manufacturing transfer in-house (Novex purchase, Nov 2026)",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "milestonesUSDm": 140,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 65,
+   "posBaseRatePct": 60,
+   "posRationale": "The line is entered as Phase 3, for which the base rate is about 60%. Up 15: 14 of 16 treated children succeeded, and all 14 who reached the 8-week check did; all 9 followed to 32 weeks held the response; the FDA granted Breakthrough status; and in an older US trial of the same strain 69% responded when treated at once against 7.5% when treatment was delayed. Down 10: 20 patients so far, no control group, two of the 14 successes later diagnosed with a ranula, a different cyst, and manufacturing moved in-house in November 2026. Result 65%. Next: the full trial result in 2027, 85% (my estimate). If it fails: $2.72 a share.",
+   "keyTrial": "STARBORN-1 (NCT05871970): open label, single arm, ages 6 months to 17 years, 38 planned on the registry (the company says about 30). Primary endpoint: clinical success 8 weeks after the last injection. Registry primary completion April 2027.",
+   "efficacy": "At 15 Oct 2026, 20 treated: clinical success (cyst volume down by at least 60%) in 14 of 16 evaluable (88%), a number that matches those who finished treatment, and in 14 of 14 (100%) assessed at 8 weeks. The two without that assessment were a misdiagnosed patient who did not respond and one who withdrew after a marked improvement. Two of the 14 successes were later diagnosed with a ranula, not a lymphatic malformation. At 32 weeks all 9 evaluable children held the response. 12 of 14 needed one or two doses.",
+   "safety": "No treatment-related serious events; swelling and tiredness most common. In the older US programme 4.1% had serious events, the worst airway obstruction.",
+   "evidenceGaps": "When the rolling application will be complete; how the FDA will count the misdiagnosed patients; the price.",
+   "nextCatalyst": "Enrolment complete with an update (guided early Q1 2027); rolling application begins (guided second half of 2027).",
+   "competition": "No drug is approved. Surgery is standard; doxycycline, bleomycin, ethanol and other injections are used off label. Alpelisib (Novartis) is in Phase 2/3 for one genetic type. Palvella's topical rapamycin is for microcystic disease, a different group.",
+   "categoryName": "Lymphatic malformations (macrocystic and mixed)",
+   "categoryArea": "Rare disease",
+   "categoryComparators": "Surgery and off-label injections; alpelisib (Novartis, Phase 2/3).",
    "risks": [
-    "Registrational single-arm Phase 2 (STARBORN-1) labelled Phase 3: rare disease Phase 3 base 65; +5 for Breakthrough Therapy designation and clinical success in 14 of 16; -10 for 20 treated patients only and a manufacturing transfer in-house (Novex purchase, Nov 2026)"
+    "Approval slips past 30 Sep 2029 and the voucher is lost",
+    "The new plant is not ready",
+    "Off-label injections hold the market",
+    "A small single-arm trial is not enough"
    ],
    "sources": [
     {
-     "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
-     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
-    },
-    {
-     "name": "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+     "name": "Protara 8-K: ADVANCED-2 and STARBORN-1 data and timetable",
+     "date": "2026.11.30",
      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
     },
     {
-     "name": "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
+     "name": "ClinicalTrials.gov NCT05871970 (STARBORN-1)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT05871970"
+    },
+    {
+     "name": "Protara 2025 Form 10-K (licences, patents, patients, earlier data)",
+     "date": "2026.03.10",
      "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
     },
     {
-     "name": "stockanalysis.com TARA quote (shares, analyst target)",
-     "url": "https://stockanalysis.com/stocks/tara/"
+     "name": "Protara 2025 Form 10-K: commitments note (royalty rates)",
+     "date": "2026.03.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/R19.htm"
     },
     {
-     "name": "Protara Third Quarter 2026 Financial Results and Business Update",
-     "url": "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update",
-     "date": "2026-11-06"
+     "name": "Protara prospectus supplement: $75.0M offering of shares, pre-funded warrants and warrants",
+     "date": "2026.12.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm"
     },
     {
-     "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
-     "url": "https://clinicaltrials.gov/study/NCT05951179",
-     "date": "2026-12-15"
+     "name": "Laryngoscope 2009: OK-432 immunotherapy of lymphatic malformations (abstract)",
+     "date": "2009",
+     "url": "https://doi.org/10.1002/lary.20041"
+    },
+    {
+     "name": "Protara corporate presentation (8-K Exhibit 99.4; patient numbers, prices of comparable products)",
+     "date": "2026.11.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea031384701ex99-4.htm"
+    },
+    {
+     "name": "Fierce Pharma: two priority review vouchers sold for $210M and $203M, October 2026 (search extract; secondary source)",
+     "date": "2026.10",
+     "url": "https://www.fiercepharma.com/pharma/ultragenyx-makes-swift-413m-return-fda-review-vouchers-after-summer-gene-therapy-nods"
+    },
+    {
+     "name": "Fierce Pharma: priority review voucher sold for $205M, February 2026 (search extract; secondary source)",
+     "date": "2026.02",
+     "url": "https://www.fiercepharma.com/pharma/fortress-sells-fda-voucher-205m-after-zycubo-approval-last-month"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2026-12-31",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "By year end 2026",
-   "certainty": "estimated",
-   "event": "Interim dose-confirmation results of the THRIVE-3 trial of IV choline chloride (guided Q4 2026); then STARBORN-1 enrolment complete early Q1 2027 and a rolling licence application for lymphatic malformations in H2 2027",
-   "assetId": "iv-choline-chloride-choline-deficiency-i-3",
-   "importance": "high",
-   "type": "Clinical update",
-   "posPct": 65,
-   "winLooksLike": "Assess correction of choline deficiency and clarity on the pivotal endpoint. Model the bladder business separately against BCG and new competitors.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 19,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $18.4M per quarter.",
-  "untilYear": 2030.8,
-  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-  "raiseUSDm": 153,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. All four peak sales figures are my estimates; prices for IV choline and the lymphatic malformation use are my assumptions. The voucher value (100) is my estimate and the voucher programme ends for approvals after 30 Sep 2029. Chugai royalty, if any, not found. Whether the 3 Nov 2026 share count includes the 1,599,447 shares from pre-funded warrants exercised after 30 Sep is my reading (59,967,669 at 30 Sep + 1,599,447 = 61,567,116, close to 61,570,351). THRIVE-3 interim results not found as of 15 Dec 2026. 2026-12-18 (daily update): Protara closed a $75.0M offering at $2.05: 27,002,473 shares, pre-funded warrants for 9,597,527 and 18,300,000 warrants struck at $2.05; about $70.1M net (prospectus supplement, 16 Dec 2026, and 8-K, 18 Dec 2026). Cash $134.35M to $204.45M and both share counts up 36.6M. THRIVE-3 interim results are still guided for the fourth quarter of 2026.",
  "sources": [
   {
-   "name": "Protara 10-Q for the quarter ended 30 Sep 2026",
+   "name": "Protara Q3 2026 Form 10-Q (balance sheet, shares, costs by programme, Novex purchase)",
+   "date": "2026.11.06",
    "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116612/ea0309353-10q_protara.htm"
   },
   {
-   "name": "Protara 8-K, ADVANCED-2 and STARBORN-1 update (30 Nov 2026)",
+   "name": "Protara Q3 2026 results release (8-K Exhibit 99.1; runway into 2028)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026116607/ea030956701ex99-1.htm"
+  },
+  {
+   "name": "Protara Q2 2026 results release (ADVANCED-3 redesign)",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026087506/ea029923601ex99-1.htm"
+  },
+  {
+   "name": "Protara 8-K: ADVANCED-2 and STARBORN-1 data and timetable",
+   "date": "2026.11.30",
    "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm"
   },
   {
-   "name": "Protara 10-K for 2025 (Chugai terms, patients, royalties)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+   "name": "Protara corporate presentation (8-K Exhibit 99.4; patient numbers, prices of comparable products)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea031384701ex99-4.htm"
   },
   {
-   "name": "stockanalysis.com TARA quote (shares, analyst target)",
-   "url": "https://stockanalysis.com/stocks/tara/"
+   "name": "Protara 8-K: change of chief executive",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea0313847-8k_protara.htm"
   },
   {
-   "name": "Protara Third Quarter 2026 Financial Results and Business Update",
-   "url": "https://biospace.com/press-releases/protara-therapeutics-announces-third-quarter-2026-financial-results-and-provides-a-business-update",
-   "date": "2026-11-06"
-  },
-  {
-   "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
-   "url": "https://clinicaltrials.gov/study/NCT05951179",
-   "date": "2026-12-15"
-  },
-  {
-   "name": "Protara prospectus supplement: $75M offering of shares, pre-funded warrants and warrants, about $70.1M net",
-   "date": "2026.12.16",
+   "name": "Protara prospectus supplement: $75.0M offering of shares, pre-funded warrants and warrants",
+   "date": "2026.12.18",
    "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130655/ea0315838-424b5_protara.htm"
   },
   {
    "name": "Protara 8-K: offering closed",
    "date": "2026.12.18",
    "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130921/ea0315933-8k_protara.htm"
+  },
+  {
+   "name": "Protara form of common warrant (8-K Exhibit 4.2)",
+   "date": "2026.12.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026130921/ea031593301ex4-2.htm"
+  },
+  {
+   "name": "Protara 2025 Form 10-K (licences, patents, patients, earlier data)",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/ea0277639-10k_protara.htm"
+  },
+  {
+   "name": "Protara 2025 Form 10-K: commitments note (royalty rates)",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/R19.htm"
+  },
+  {
+   "name": "Protara 2025 Form 10-K: income taxes note",
+   "date": "2026.03.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026025433/R22.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05951179 (ADVANCED-2)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT05951179"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07480356 (ADVANCED-3, old design still shown)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07480356"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05871970 (STARBORN-1)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT05871970"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06910943 (THRIVE-3)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06910943"
+  },
+  {
+   "name": "CG Oncology presentation, November 2026 (8-K Exhibit 99.2; a rival's slides: 12-month responses, list prices)",
+   "date": "2026.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526462199/ck0001991792-ex99_2.htm"
+  },
+  {
+   "name": "BJU International 2027;139:12-20: 12-month response recounted without reinduced patients (abstract; read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://doi.org/10.1111/bju.70463"
+  },
+  {
+   "name": "Laryngoscope 2009: OK-432 immunotherapy of lymphatic malformations (abstract)",
+   "date": "2009",
+   "url": "https://doi.org/10.1002/lary.20041"
+  },
+  {
+   "name": "Nutrition in Clinical Practice 2017: US home parenteral nutrition patients in 2013 (abstract)",
+   "date": "2017",
+   "url": "https://doi.org/10.1177/0884533617718472"
+  },
+  {
+   "name": "THRIVE-3 dose-confirmation part fully enrolled (Finviz copy of the release; secondary source)",
+   "date": "2026.10.15",
+   "url": "https://finviz.com/news/402955/protara-therapeutics-completes-enrollment-of-the-phase-2b-open-label-dose-confirmation-phase-of-the-thrive-3-registrational-trial-of-iv-choline-chloride-in-patients-on-parenteral-support"
+  },
+  {
+   "name": "Fierce Pharma: two priority review vouchers sold for $210M and $203M, October 2026 (search extract; secondary source)",
+   "date": "2026.10",
+   "url": "https://www.fiercepharma.com/pharma/ultragenyx-makes-swift-413m-return-fda-review-vouchers-after-summer-gene-therapy-nods"
+  },
+  {
+   "name": "Fierce Pharma: priority review voucher sold for $205M, February 2026 (search extract; secondary source)",
+   "date": "2026.02",
+   "url": "https://www.fiercepharma.com/pharma/fortress-sells-fda-voucher-205m-after-zycubo-approval-last-month"
+  },
+  {
+   "name": "SEC EDGAR filing list for Protara, CIK 1359931 (read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1359931"
+  },
+  {
+   "name": "StockAnalysis: TARA quote and analyst target (secondary source; not reopened for this review)",
+   "date": "2026.12.15",
+   "url": "https://stockanalysis.com/stocks/tara/"
   }
  ],
- "_verified": false
+ "researchNotes": "Full review on 21 Dec 2026, on request, replacing a record written in one pass on 15 Dec 2026. It rests on two fact files compiled that day from SEC filings, company releases, ClinicalTrials.gov and journals, with the main figures opened again by a separate checker; two notes of the 10-K were also read for this record. sec.gov filings were read through a page-reading tool, not as raw text. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $2.25, the close of 21 Dec 2026): bladder cancer after BCG $48.2M, BCG-naive and papillary -$1.7M, IV choline $46.0M, lymphatic malformations $78.4M (of which the voucher $43.2M); drugs $170.9M, plus cash $204.4M = equity $375.3M; $3.65 per diluted share (+62%). After costs $2.00 (-11%; spending with a present value of $186.6M, and a $155M raise counted as 69M new shares at the price). Stress test $2.37 (+6%): the three lines entered as Phase 3 count, at two thirds of their odds and three quarters of their value, and the BCG-naive line is left out. Stress test after costs $1.19 (-47%); it also takes off $9.1M of development on the line the stress test leaves out. The 12% rate is the tracker's for a company with no product sales. Stage labels: the tracker enters a trial meant to support approval as Phase 3 even where the registry lists Phase 2 (the Autolus, Cabaletta, Immix, Lexeo and Rocket records), so that the stress test counts it. That is done here for bladder cancer after BCG (the registrational cohort of ADVANCED-2), choline (THRIVE-3, registered as Phase 2/3) and lymphatic malformations (STARBORN-1); each stageDetail gives the registry's phase. The BCG-naive line is exploratory and stays Phase 2. With all four entered as Phase 2, as the first draft had them, the model value would be $3.68, and the stress test would leave only cash: $1.99, and $0.43 after costs. Sensitivities (model value a share, then after costs): bladder cancer after BCG: peak sales halved $3.21 and $1.74, doubled $4.53 and $2.53, at 12% of treatment starts ($210M) $3.86 and $2.13, at the first draft's $250M $4.07 and $2.25, at the single-pass record's $430M $5.00 and $2.81; launch a year later $3.54 and $1.94; odds at the plain 60% for its stage $3.94 and $2.18, at 25% $3.26 and $1.77, zero $2.77 and $1.47, certain $4.73 and $2.65; share of sales kept 55% $3.82 and $2.11, 41% $3.55 and $1.94. BCG-naive line left out $3.67 and $2.01; at 10% with a $70M registrational trial charged as well, the first draft's entry, $3.47 and $1.89; at 10% with only the exploratory trial $3.71 and $2.04. Choline at $25,000 a year $3.36 and $1.83, at $100,000 $4.80 and $2.69; peak halved $3.27 and $1.77; failing $2.88 and $1.54. Lymphatic malformations failing $2.72 and $1.44; no voucher $3.23 and $1.75; voucher entered at $200M $3.83 and $2.11. Three main lines at 25%, the rate for a Phase 2 drug, $2.26 and $1.17. Every approval certain $7.10 and $4.07. Discount rate 10.5% $3.98 and $2.17, 13.5% $3.37 and $1.87. Yearly spending a fifth higher $1.78 after costs, a fifth lower $2.22, with the raise unchanged; with the raise moved by $44M to match $1.83 and $2.22. Without stock compensation $2.14. Raise at half the share price $1.43; no raise $1.84; raise with a $70M registrational trial in the BCG-naive line added $2.04. The 18.3M warrants counted at the model value and not at the price: 7.4M shares, not 1.63M, and a model value of $3.45. What the price needs: before costs the model value stays above the price even with the main bladder line at zero odds and its trial still paid for ($2.77 a share), so no peak sales figure brings it down to the price; all the drugs together would have to be worth $26.9M, 16% of the model's figure. After costs the value equals the price at bladder peak sales of $250M, against $170M entered, or at odds of 66%, against 45%. Counted once: patients with carcinoma in situ after BCG failure are only on the first bladder line, all others on the second; the voucher is only on the lymphatic malformations line; royalties are only in the share kept and one-time payments to licensors only in the development cost; the direct trial costs of the three programmes are in the drugs' development and not in the yearly spending; the 18.3M warrants are net shares, so their $37.5M is in neither cash nor the raise. Voucher: entered as $140M: a $175M sale, the figure the tracker's Spruce record uses (2026 sales: $180M to $210M, from news reports), times 80% for the chance that approval, if it comes, comes by 30 Sep 2029, when the programme ends. The engine then weights it by the 65% odds, taxes it and pays half at launch and half five years later, which is slower than a real sale: $43.2M in all. The Spruce record's method (sale price times odds, no tax, no delay) would give $91M on the same inputs, so this entry is the more cautious; an approval only six months before the programme ends is the reason. The drug has held Rare Pediatric Disease designation for this use since July 2020, and the 10-K says no voucher can be awarded after 30 Sep 2029. Development cost (my estimates, from direct programme costs of $6.9M, $0.7M and $3.0M in Q3 2026): bladder cancer after BCG $50M (about $30M of trial and follow-up to filing, $12M of manufacturing and filing work, $5M of later follow-up, $3M to Chugai); BCG-naive and papillary $30M, an estimate for the exploratory trial, the only one the company has committed to (the engine charges $9.1M of it at present value; a registrational trial, about $70M more, is not charged and is the reason the odds are 5%); choline $40M; lymphatic malformations $20M. Launch dates: lymphatic malformations 2029.25 (rolling application complete about mid-2028, my estimate, then a priority review); bladder cancer 2029.75 (mid-2028 filing, a standard review of about 12 months and a quarter's slip); choline 2030.25 (registry primary completion March 2028; the last controlled visits about July 2028, a filing in the first half of 2029 and a review of 8 to 12 months, all my estimates; the first draft had 2030.0); BCG-naive 2032.5. Consistency with the tracker: the CG Oncology record's $260,000 and $200,000 prices are used. The first bladder line stands on the same footing as the enGene record reviewed the same day: 4,000 patients a year with carcinoma in situ after BCG has failed (the J&J figure in the tracker's bladder cancer comparison) times 1.5 treatments = 6,000 starts a year, 10% of them for each drug (600 patients, $170M), and the same selling cost of about $46M a year; this record keeps 46% of sales and that one 45%, because its royalty is a point higher. The two lines should move together. The CG Oncology record's 15,000 includes papillary-only disease. The company's deck puts BCG-unresponsive patients at 25,000 and BCG-naive at 10,000, against 25,000 BCG-naive in the CG Oncology record. The Candidates tab's quick record has $430M, $300M, $200M and $60M of peak sales, 61.57M shares and $134.35M of cash; it predates the offering and this review. No first-pass row exists. The CG Oncology record gives TARA-002 a 55% 12-month response in BCG-naive patients; the 10-K has 58% (11 of 19). Not found or not settled: the THRIVE-3 dose result; whether ADVANCED-2 enrolment is complete; the design and cost of the new ADVANCED-3; the running cost and staff of the Novex plant, which is not in the yearly spending; when the lymphatic malformations application will be complete; net prices; a runway statement after the offering; whether the University of Iowa royalty covers bladder sales, and its approval payment (up to $1M in the body of the 10-K as read, up to $1.75M in the note). The separation cost of the former chief executive falls after 30 Sep and is not counted. Second check, 21 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the tracker's CG Oncology record and bladder cancer comparison, the enGene record reviewed the same day, and two company documents opened again: the commitments note of the 10-K and the deck of 30 Nov 2026). Four things changed. (1) Stage. The draft entered all four lines as Phase 2, the registry's label, so the stress test left only cash. The tracker enters a trial meant to support approval as Phase 3, and three lines are that: the registrational cohort of ADVANCED-2, THRIVE-3 and STARBORN-1. Their odds are unchanged; only the label moved, and the base rate the odds are measured from (60%, not 25%). (2) Bladder cancer after BCG: peak sales $250M to $170M and the share of sales kept 55% to 46%. The draft's 14.5% share was more than an equal split among seven drugs for the last to arrive. The review first set 12% ($210M) and 47%, the footing of enGene's draft; enGene's own review then cut detalimogene to 10% (600 patients, $170M), and this record followed: TARA-002's 12-month response so far is higher (43% against 24%), but it rests on 35 patients and the launch is more than a year later, behind six drugs. The draft's 55% was two points below the 60% used for large oncology companies; a build-up on the selling cost the enGene record takes for the same sales (about $46M a year, 27%) leaves 46%, against 45% there and 53% in the CG Oncology record on sales several times larger. The odds stay at 45%. (3) BCG-naive and papillary: the draft charged $100M of trials, $70M of it for a registrational trial the company has not described, and the line came to -$17.3M. Only the exploratory trial ($30M, an estimate) is now charged, and the odds fall from 10% to 5% because the trial that approval needs is neither planned nor paid for. The line is worth -$1.7M. (4) Choline: launch 2030.0 to 2030.25, from the registry dates. Kept after checking: cash $204.4M, with the $8.75M Novex payment taken off (a fixed, filed amount paid after the balance sheet); the share count and the treasury-stock arithmetic for the 18.3M warrants; spending of $50M a year to 2031.75 and the $155M raise, rebuilt from the third-quarter accounts; lymphatic malformations at 65% and $50M; the voucher at $140M, which the engine's timing values at $43.2M; choline at 55% and $150M. The University of Iowa royalty stays in the bladder lines: the 10-K note gives the rates by band of net sales without limiting them to one use. Result: model value $4.22 to $3.65 a share; value after costs $2.34 to $2.00; stress test $1.99 to $2.37; stress test after costs $0.27 to $1.19. The two stress readings rose because three lines now count in them; the model value and the value after costs fell on the lower bladder sales and margin. Not confirmed from a primary source: the exact wording of filings, which were read through a page-reading tool; the University of Iowa agreement itself; the price of any of the three products, all of them assumptions; the cost and design of the new ADVANCED-3; the running cost of the Novex plant; voucher sale prices (news reports); and whether the THRIVE-3 dose result or the end of ADVANCED-2 enrolment has been announced.",
+ "valueCase": {
+  "whyCheap": "The shares traded as high as $7.50 in the past year and closed at $2.55 on 15 Dec 2026, before the company sold $75.0M of shares and warrants at $2.05. In the month before that it changed its chief executive, and in August it had turned its randomised trial into an exploratory one. At $2.25 the market value is $224.9M against $204.4M of cash. The market pays about $20.5M for the drugs; the model gives them $170.9M, but the spending it leaves out has a present value of $186.6M.",
+  "marketFears": [
+   "A seventh drug in a crowded bladder cancer market",
+   "A 12-month response that shrinks as the cohort fills",
+   "More share sales before the first launch in 2029",
+   "Payers treating choline as a nutrient, not a drug",
+   "A leadership gap before two applications"
+  ],
+  "closesGap": [
+   {
+    "event": "THRIVE-3 dose result (guided Q4 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "STARBORN-1 enrolment complete, with an update",
+    "date": "2027-01-31"
+   },
+   {
+    "event": "Rolling lymphatic malformations application begins",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "Bladder cancer application submitted",
+    "date": "2028-06-30"
+   }
+  ],
+  "trapRisks": [
+   "The cash is spent at about $18M a quarter, about $0.18 a share, whatever the data show.",
+   "The voucher ($0.42 a share here) is lost if approval comes after 30 Sep 2029; the model has it six months earlier.",
+   "18.3M warrants at $2.05 give up part of any rise: at the model value they add 7.4M shares.",
+   "The BCG-naive line is carried at about nothing; a registrational trial there, about $70M, is in neither the costs nor the raise."
+  ],
+  "financing": "Cash and securities $204.4M after the December 2026 offering, no debt. Operating cash use was $21.3M, $15.4M and $18.4M in the first three quarters of 2026. The company's 'into 2028' dates from before the offering; $143.1M less the Novex payment at $18.4M a quarter lasts to about mid-2028, in line with it, and $204.4M to about mid-2029. The first launches in the model fall in 2029, so I count a further $155M. The 18.3M warrants would bring $37.5M if exercised by 30 days after the FDA accepts the lymphatic malformations application. An at-the-market programme of up to $100M was unused at 30 Sep 2026.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $3.65 a share against $2.25 (+62%), of which $1.99 is cash. After $50M a year of overhead and shared research to 2031.75 and a $155M raise it is $2.00 (-11%), below the price. The stress test, which counts the three lines whose trials are meant to support approval, gives $2.37 (+6%), and $1.19 (-47%) with the costs as well. So the discount to the model value is the cost of getting to 2029: once that is charged, nothing is left. It would take bladder peak sales of $250M, against $170M here, or odds of 66%, against 45%, for the value after costs to equal the price, and counting the 18.3M warrants at the model value takes the value before costs to $3.45. What would change the read is evidence: a bladder response that holds near 43% in the full cohort (though at 60% odds alone the value after costs is $2.18, still below the price), or a lymphatic malformations file complete early enough to secure the voucher."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "TARA-002, bladder cancer that no longer responds to BCG",
+  "reason": "Neither drug is approved. TARA-002 would have 12 years of US exclusivity and a cell bank shared only with Chugai, but no patent on the drug alone, and it enters a crowded market late. Choline has patents to 2041 and a small market. Graded Unproven.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "Six earlier bladder cancer drugs",
+   "No patent on TARA-002 alone",
+   "Payers resisting a price for choline"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 50,
+  "annualBasis": "From the Q3 2026 accounts: general and administrative $6.349M, plus research and development $16.805M less the direct cost of the modelled programmes ($10.641M: bladder cancer $6.927M, lymphatic malformations $0.700M, choline $3.014M) = $12.513M a quarter, $50M a year. It covers overhead, research staff and shared research. Stock compensation of $1.587M a quarter is in it; without it $43.7M. No one-off was found in the quarter. No separate launch cost is reported, and the running cost of the Novex plant, bought on 4 Nov 2026, is not disclosed and not counted. Interest income ($1.5M in the quarter) is left out. Cross-check: operating cash use was $18.4M in Q3; $12.513M less stock compensation plus direct programme costs is $21.6M; interest income explains $1.5M of the gap and working capital presumably the rest. The old record had $19M a year, below overhead alone.",
+  "untilYear": 2031.75,
+  "untilBasis": "Two years after the modelled launch (2029.75) of the lead drug, TARA-002, in bladder cancer after BCG, its use with the largest sales ($48.2M): 2031.75. Its lymphatic malformations line is worth more ($78.4M, over half of it the voucher) and launches half a year earlier, but sales of $50M a year at the peak, with about half of that kept, could not carry $50M a year of spending. Charged only to 2031.25, two years after that earlier launch, with the raise rebuilt to match ($130M), the value after costs would be $2.08.",
+  "raiseUSDm": 155,
+  "raiseBasis": "From the 30 Sep 2026 balance sheet to 2031.75 is 5.0 years x $43.7M in cash = $218.5M. Development not weighted by odds: $50M, $40M, $20M and the $30M exploratory part of the BCG-naive line = $140M; its $70M registrational part would follow only on good data. Need $358.5M, less $204.4M = $154.1M, entered as $155M. Left out: product profit, a voucher sale, interest and the $37.5M the warrants could bring. At $2.25 that is 69M new shares. With the $70M added the value after costs is $2.04; at half the price $1.43. Against the company's statement: before the offering $143.1M less the Novex payment, at the $18.4M a quarter used in 2026, lasts to about mid-2028, which fits 'into 2028'.",
+  "_checkNote": "Confirmed by the review of 21 Dec 2026 and unchanged: $50M a year to 2031.75 and a $155M raise. The yearly figure was rebuilt from the third-quarter accounts, which an independent checker confirmed at the source the same day: general and administrative $6.349M plus research and development $16.805M, less the direct costs of the three modelled programmes ($10.641M, which are in the drugs' development and nowhere else) = $12.513M a quarter. What is left of research is $5.676M that the company assigns to no programme and $0.488M of stock compensation. Stock compensation is in the yearly figure and out of the cash schedule. The end year is the bladder launch plus two years. TARA-002 is the lead drug; its lymphatic malformations line is worth more ($78.4M, over half of it the voucher) and launches half a year earlier, but bladder cancer is the use whose sales could carry the company. On the earlier launch the end year would be 2031.25, the raise $130M and the value after costs $2.08. Cash schedule from 30 Sep 2026: $43.7M x 5.0 years = $218.5M, plus $140M of development ($50M, $40M, $20M and the $30M exploratory trial), less $204.4M = $154.1M, entered as $155M. Against the company's own statement: $143.1M less the Novex payment, at $18.4M a quarter, lasts to about mid-2028, which fits 'into 2028'; no statement made after the offering was found. Not in the figure, because not disclosed: the running cost and rent of the Novex plant, and the cost of preparing a launch."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-21",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "tara-002-high-risk-non-muscle-1",
+  "drug": "TARA-002",
+  "indication": "Bladder cancer that no longer responds to BCG",
+  "evidence": "Single-arm Phase 2 cohort, 79 treated: complete response 63% at any time (35 of 56) and 43% at 12 months (15 of 35), with no treatment-related event of grade 3 or worse. Company figures, cohort not complete.",
+  "vsStandard": "Response at any time is near Anktiva's 62% and below Inlexzo's 82% and cretostimogene's 75%. The 12-month figure is close to cretostimogene's 46.4%, on a third as many patients. No head-to-head trial.",
+  "mechanism": "Like BCG, it uses bacteria to provoke a local immune attack, but killed ones. The same strain is sold in Japan as Picibanil.",
+  "path": "Finish enrolment, follow for a year, file in mid-2028, possible approval in 2029.",
+  "risk": "The response at 12 months falls in the full cohort, or the market is taken by the time it launches.",
+  "provesIt": {
+   "event": "Bladder cancer application with full 12-month data (guided mid-2028)",
+   "date": "2028-06-30"
+  }
+ }
 }
