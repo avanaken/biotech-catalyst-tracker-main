@@ -2,262 +2,970 @@
  "ticker": "RARE",
  "name": "Ultragenyx Pharmaceutical Inc.",
  "exchange": "NasdaqGS",
- "hq": "United States",
+ "hq": "Novato, California",
+ "website": "https://www.ultragenyx.com",
  "status": "independent",
+ "statusNote": "No bid, merger or strategic review was found in the 2026 filings read to 7 Dec 2026. The chief executive retired on 4 Dec 2026; the chief financial officer is interim chief executive and a search is under way. About 20% of jobs are being cut, mostly by the end of 2026, after about 10% in February.",
  "profile": "commercial_stage",
- "oneLiner": "After the 2026 US approvals of Fayuvi and Genglycos, the key risk shifts to adoption. The Aspire trial missed both main endpoints. GTX-102 receives zero value.",
- "whyOnList": "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care.",
+ "oneLiner": "Ultragenyx sells medicines for very rare genetic diseases, led by Crysvita, and won US approval for two one-time gene therapies, Fayuvi and Genglycos, in the third quarter of 2026.",
+ "whyOnList": "Full review of 22 Dec 2026. At $19.49 (21 Dec 2026 close) the market value is $1,986M on 101.9M shares; with share units counted ($2,161M) and $725M of cash, the price puts $1,436M on the products. The model gives them $2,904M, or $32.72 a share (+68%), but $1.63 (-92%) after research, selling and head-office costs that the product lines do not carry, charged at the rate reported for the third quarter of 2026 (present value $3,448M). If the cuts guided for 2027 are delivered that figure is $11.85 (-39%); no reported quarter shows them yet. What to watch: the first launch figures for both gene therapies in early January 2027, fourth-quarter costs and 2027 revenue guidance in February, and the second Phase 3 endpoint of DTX301 in the first half of 2027.",
  "therapeuticAreas": [
-  "Sanfilippo syndrome MPS IIIA"
+  "Rare genetic disease",
+  "Gene therapy",
+  "Metabolic"
  ],
  "market": {
-  "price": 18.41,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 1870.46,
-  "sharesBasicM": 101.6,
-  "sharesDilutedM": 102.1,
-  "sharesNote": "Diluted estimate from the underlying research. ",
-  "cashUSDm": 401,
+  "price": 19.49,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 1986.5,
+  "sharesBasicM": 101.924,
+  "sharesDilutedM": 110.9,
+  "sharesNote": "Basic: 101,924,068 shares at 29 Oct 2026 (Q3 2026 10-Q cover); x $19.49 = $1,986M. All pre-funded warrants were exercised in September 2026 and are in that count. Diluted 110.9M = the basic count + 8.8M share units + 0.17M of retention units granted from 15 Dec 2026 ($3.37M at $19.49); options count as zero. The 8.8M: 18.5M options and units were left out of the Q3 loss per share, less the 9.7M options held at the end of 2025 (average exercise price $60.87, and $67.37 for performance options), all far above the price. The split at 30 Sep 2026 was not found, so this is my estimate and on the high side: any options granted in 2026 are inside the 8.8M. At the end of 2025 there were 6.6M units; on 108.5M shares the model value is $33.45.",
+  "cashUSDm": 725,
   "cashDate": "2026-09-30",
-  "debtUSDm": 1186,
-  "debtNote": "",
-  "ltmRevenueUSDm": 690,
-  "runwayGuidance": "Estimated net use of $45M per quarter before new funding. This is a scenario input."
+  "cashNote": "$725M = $401M of cash and securities at 30 Sep 2026 ($150M cash, $116M current and $135M longer-term securities) + $164M expected net from the Genglycos voucher ($210M gross, closed 30 Oct 2026, after $42M to the US National Institutes of Health and fees) + $185M expected net from the Fayuvi voucher ($203M gross, closed 20 Nov 2026, after $16M to a licensor and fees) - $25M of charges for the job cuts announced on 3 Nov 2026, mostly paid in the fourth quarter. The net figures are the company's expectations in the 10-Q; both closings are confirmed. The $25M is a one-off left out of the yearly cost estimate, so it is taken off here, once (without it $32.95). Ordinary spending since September is not deducted. Restricted cash of $14M and $4M of Solid Biosciences shares are left out. Without the voucher money and the charge the model value would be $29.80.",
+  "debtUSDm": 0,
+  "debtNote": "None: no bank loan, note or convertible is on the balance sheet. The $1,186M that the earlier record called debt ($80M current, $1,106M longer term) is the carrying value of Crysvita royalties already sold: $425M and $405M to OMERS and $356M to Royalty Pharma. It is repaid only from those royalties, up to caps. This record counts Crysvita net of what was sold, so taking the liability off as well would count it twice ($22.03 a share). The reverse method, all royalties counted and the liability taken off, gives $28.98: lower because the liability is carried before tax and at low rates (3.6% on the European deal), while the model taxes the royalties and discounts them at 10.5%. Also left out: leases ($36M present value at the end of 2025, inside operating costs), milestones on Fayuvi (in its margin) and Evkeeza (in its margin), up to $245M to Mereo on setrusumab (no value is given to the drug), and $10M of convertible instruments at an affiliate, Amlogenyx, which turn into the affiliate's shares.",
+  "quarterlyOpexUSDm": 283,
+  "runwayGuidance": "3 Nov 2026: the company expects a full-year GAAP profit in 2027, research costs below $350M and selling and administrative costs below $375M; on the call it said it needs no further fundraising (secondary). A company release of 7 Dec 2026 repeated 2026 revenue of $730M to $760M, the 2027 profit and positive operating cash flow (read in a copy on a news site; the 8-K of that day does not repeat it). Operations used $337M in nine months of 2026 ($197M, $97M and $43M by quarter).",
+  "ltmRevenueUSDm": 730,
+  "analystRatingSummary": "No consensus figure with a December 2026 date was found. After the Q3 results Guggenheim went to $24, Citi to $22, Barclays to $32, Canaccord to $34 and Wells Fargo to $45 (secondary, through a search summary)."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "No incremental value assigned to failed Aspire or any unmodeled program.",
+ "otherAssetsNote": "None counted. The two voucher sales have closed and are in cash. Setrusumab, UX016, GTX-102 and UX701 get no value (see the notes). Tax losses are not valued: a data site's copy of the 10-K tax note gives about $2,104M of federal losses, $936M of state losses and $379M of federal orphan drug credits at the end of 2025, with a full valuation allowance; the filing's own page was not opened, so these are unconfirmed. The company pays almost no income tax ($4M in 2025), while the model taxes every line at 21%, so the losses could be worth several dollars a share if it becomes profitable.",
  "thesis": {
   "bull": [
-   "Ultra-rare population times gene-therapy price; analog rare-disease gene therapies"
+   "The Crysvita royalty and the four product lines on sale before 2026 are worth $2,282M in the model, more than the $1,436M the price puts on the whole business before its uncharged costs.",
+   "Costs are falling: research spending is guided below $350M in 2027 from $750M in 2025 and was $154M in the third quarter of 2026 against $216M a year earlier. If the guidance is met, $725M of cash and no loans carry the company without a share sale."
   ],
   "bear": [
-   "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care."
+   "Costs the product lines do not carry are worth $3,448M, $31.09 a share, at the rate reported for the third quarter of 2026, and still $2,314M, $20.87 a share, at the ceilings guided for 2027.",
+   "Both gene therapies are given once to a small, fixed group of patients, no sales or patient count has been published, and three programmes failed or stopped within a year."
   ],
-  "keyDebate": "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care."
+  "keyDebate": "Can two one-time gene therapies and slower growth from older products carry the company's costs? Research, selling and administration ran at $1,004M a year in the third quarter of 2026 and are guided below $725M for 2027. The model gives $32.72 a share before the costs its lines leave out, $1.63 after them at the reported rate and $11.85 at the guided one. For the value after costs to equal the price, uncharged costs would have to fall to about $373M a year, from $876M at the reported rate and $588M at the guided one; or, on the guided costs, both therapies would have to sell 2.4 times what this record assumes."
  },
+ "catalysts": [
+  {
+   "date": "2027-01-04",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Early January 2027",
+   "certainty": "guided",
+   "event": "2026 launch revenue, start forms and other figures for Fayuvi and Genglycos",
+   "assetId": "fayuvi-sanfilippo-syndrome-2",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Start forms that support more than 28 US children treated with Fayuvi and 18 patients with Genglycos in 2027, the numbers in this model.",
+   "sourceUrl": "https://www.webull.com/news/15866225088830464"
+  },
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-02-04",
+   "dateLabel": "31 Jan to 4 Feb 2027 (WORLDSymposium; Denali's guidance)",
+   "certainty": "guided",
+   "event": "Full pivotal data on Denali's DNL126, a weekly rival in Sanfilippo type A",
+   "assetId": "fayuvi-sanfilippo-syndrome-2",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "winLooksLike": "Best for Ultragenyx: a marker effect with no sign of a cognitive gain, or a delay to the 2027 filing.",
+   "sourceUrl": "https://globalgenes.org/raredaily/denalis-experimental-sanfilippo-drug-cut-a-key-brain-disease-marker/"
+  },
+  {
+   "date": "2027-02-11",
+   "windowEnd": "2027-02-26",
+   "dateLabel": "February 2027 (my estimate from last year's dates)",
+   "certainty": "estimated",
+   "event": "Full-year results and 2027 revenue guidance",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Fourth-quarter research costs falling toward the guided $350M a year, and revenue guidance consistent with a full-year GAAP profit. At the guided cost ceilings that takes about $980M; this model has about $900M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445342/rare-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027",
+   "certainty": "guided",
+   "event": "DTX301 second primary endpoint: patients off scavenger drugs and diet limits up to week 64",
+   "assetId": "dtx301-otc-deficiency",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "A clear share of treated patients fully off scavengers and diet limits with ammonia controlled, and a filing date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445342/rare-ex99_1.htm"
+  },
+  {
+   "date": "2027-08-01",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "August 2027 (registry)",
+   "certainty": "estimated",
+   "event": "Dojolvi Phase 3 in children: primary completion",
+   "assetId": "dojolvi-lc-faod",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Fewer major events than on medium-chain oil. Results would come some months later.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05933200"
+  },
+  {
+   "date": "2027-11-03",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "November 2027",
+   "certainty": "fixed",
+   "event": "The option to buy back the 2025 Crysvita royalty sale for $540M ends",
+   "assetId": "crysvita-x-linked-hypophospha-1",
+   "type": "Financing",
+   "importance": "medium",
+   "winLooksLike": "The company uses it only if it can pay without selling shares.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R17.htm"
+  },
+  {
+   "date": "2028-01-01",
+   "windowEnd": "2028-01-01",
+   "dateLabel": "1 Jan 2028",
+   "certainty": "fixed",
+   "event": "The buyer's share of the US and Canada Crysvita royalty rises from 30% to 55%",
+   "assetId": "crysvita-x-linked-hypophospha-1",
+   "type": "Other",
+   "importance": "medium",
+   "winLooksLike": "Already in the model: the royalty kept falls from 70% to 45%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R17.htm"
+  }
+ ],
  "assets": [
   {
    "id": "crysvita-x-linked-hypophospha-1",
-   "drug": "Crysvita (burosumab)",
-   "indication": "X-linked hypophosphatemia and tumor-induced osteomalacia",
-   "modality": "biologic",
+   "drug": "Crysvita (burosumab), US and Canada royalty",
+   "brand": "Crysvita",
+   "codes": "KRN23, UX023",
+   "indication": "X-linked hypophosphatemia and tumor-induced osteomalacia: royalty on Kyowa Kirin's sales in the US and Canada",
+   "modality": "monoclonal antibody",
    "target": "FGF23",
-   "mechanism": "FGF23",
+   "mechanism": "An antibody that blocks FGF23, the hormone whose excess makes the kidney waste phosphate.",
    "stage": "Approved",
-   "stageDetail": "",
-   "rights": "Partnered with Kyowa Kirin: 50/50 profit share in the US, Ultragenyx sells in Europe/LatAm with royalty back; reported revenue about 100m+ per quarter",
-   "econType": "profit_share",
-   "econNote": "Partnered with Kyowa Kirin: 50/50 profit share in the US, Ultragenyx sells in Europe/LatAm with royalty back; reported revenue about 100m+ per quarter",
-   "netMarginPct": 40,
-   "peakSalesUSDm": 700,
-   "peakSalesBasis": "Company-reported Crysvita revenue run-rate of about 450 to 500m growing slowly (my estimate, not re-verified)",
-   "currentAnnualSalesUSDm": 480,
-   "launchYear": 2018,
-   "yearsToPeak": 4,
-   "loeYear": 2033,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "stageDetail": "Approved in the US in April 2018. Kyowa Kirin sells it in the US, Canada and Europe; Ultragenyx sells it in Latin America and Türkiye, which has its own line. No Ultragenyx-led trial is running beyond two monitoring programmes.",
+   "designations": "US biologic exclusivity to April 2030; US orphan exclusivity in tumor-induced osteomalacia to June 2027 (10-K).",
+   "rights": "Kyowa Kirin pays Ultragenyx a tiered share of US and Canada revenue, from the mid-20% range up to 30%; the 50/50 profit split ended in April 2023. Ultragenyx has sold 30% of that royalty to OMERS since April 2023 and sells a further 25% from 1 Jan 2028. The European royalty (up to 10%) is wholly sold to Royalty Pharma.",
+   "econType": "royalty",
+   "netMarginPct": 18.5,
+   "econNote": "18.5% of end-market sales = a 29% royalty (my estimate: the top tier is 30% and the first tier mid-20%) x 64% kept. The kept share moves: 70% to the end of 2027, 45% from 1 Jan 2028, and 100% once both OMERS deals reach their caps ($725M, of which $264M was paid by 30 Sep 2026, and $620M). On the sales modelled here the first cap is reached about 2031.3 and the second about 2032.9. The engine takes one margin for all years, so I entered the level share, 64%, that gives the same present value as that path. Yearly cash to Ultragenyx: $209M in 2027, $144M in 2028, $166M in 2030 and $362M in 2033. The $1,186M balance-sheet liability is the sold part, repaid only from royalties, so nothing is taken off as debt. With the kept share held at today's 70% for good the model value would be $33.67, and at 45% for good $29.85. A royalty has no selling cost.",
+   "peakSalesUSDm": 1300,
+   "peakSalesBasis": "These are Kyowa Kirin's end-market sales, not Ultragenyx revenue. Today about $1,000M: the royalty was $291M over the twelve months to 30 Sep 2026 ($97M + $194M), divided by 29%. The royalty grew about 10% in 2025 and 10% in the first nine months of 2026. I let sales reach $1,300M in 2031, about 5% a year, as growth slows. At about $250,000 net a patient a year (my estimate; a Canadian public page gives about $454,000 at list, unconfirmed) that is about 5,200 patients; the 10-K counts about 48,000 people with the disease in the developed world, and no US count was found. No analyst peak for the US was found. Held at $1,000M the model value is $30.32 a share; at half the peak $27.76.",
+   "currentAnnualSalesUSDm": 1000,
+   "launchYear": 2018.3,
+   "yearsToPeak": 12.7,
+   "loeYear": 2033.8,
+   "loeBasis": "The middle of two US patent dates in the 10-K: the antibody itself, April 2032, and methods of treating these two diseases, May 2035. The method patents matter because the label has no other use to carve out, but they are easier to challenge. 2032.3 gives $30.62 a share and 2035.4 $34.69 (both Crysvita lines moved). No company document gives a date for a copy, and no copy in trials was found. How long Kyowa Kirin must pay the royalty was not found; $463M of this line's value comes after 2032, when all of the royalty is kept again. No company document says whether Medicare price negotiation will reach Crysvita, which is approved only for these two rare diseases; none is modelled.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posNextCatalystPct": 100,
-   "posRationale": "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics.",
-   "keyTrial": "",
-   "efficacy": "Company-reported Crysvita revenue run-rate of about 450 to 500m growing slowly (my estimate, not re-verified)",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posRationale": "Approved in 2018, so 100%. The risk is in sales, copies and the sold share.",
+   "keyTrial": "Monitoring programmes only: NCT03651505 (782 people, to December 2032) and NCT04783428 (23 people, to February 2032).",
+   "efficacy": "Raises blood phosphate and heals rickets in X-linked hypophosphatemia; approved on controlled trials. A 2026 real-world comparison in 109 adults favoured it over phosphate and vitamin D (secondary report).",
+   "safety": "No new safety finding was found in the fact files.",
+   "evidenceGaps": "US patient count, the tier break-points, the length of the royalty term, and whether Ultragenyx has any share in Kyowa Kirin's next version, KK8123.",
+   "nextCatalyst": "The option to buy back the 2025 royalty sale for $540M ends in November 2027; the buyer's share rises to 55% on 1 Jan 2028.",
+   "competition": "Phosphate and vitamin D. The 10-K knows of no rival programme. Kyowa Kirin's own KK8123 is in Phase 1/2 in adults (NCT06525636).",
+   "categoryName": "X-linked hypophosphatemia",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Phosphate and active vitamin D; KK8123 (Kyowa Kirin)",
    "risks": [
-    "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics."
+    "A copy arrives when the antibody patent ends in April 2032",
+    "Growth stops while more than half of the royalty goes to the buyer",
+    "KK8123 replaces Crysvita with no economics for Ultragenyx"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
+     "name": "10-Q note: licence agreements (Kyowa Kirin, Regeneron, Mereo)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R16.htm"
     },
     {
-     "name": "2026 product or financial update · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-us-fda-approval-genglycostm-gene-therapy"
+     "name": "10-Q note: liabilities for sales of future royalties",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R17.htm"
     },
     {
-     "name": "2026 product or financial update · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-phase-3-aspire-results-angelman-syndrome"
+     "name": "8-K: second royalty sale to OMERS",
+     "date": "2025.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312525264707/rare-20251103.htm"
     },
     {
-     "name": "Q3 2026 results · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-reports-third-quarter-2026-financial-results"
+     "name": "10-Q note: revenue by product",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R14.htm"
     },
     {
-     "name": "Artemis warehouse: fundamentals, estimates, market cap (25 Nov 2026)",
-     "url": "https://app.artemisanalytics.com"
+     "name": "Ultragenyx 10-K for 2025",
+     "date": "2026.02.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526057329/rare-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "crysvita-latin-america-turkiye",
+   "drug": "Crysvita (burosumab), Latin America and Türkiye",
+   "brand": "Crysvita",
+   "codes": "KRN23, UX023",
+   "indication": "X-linked hypophosphatemia and tumor-induced osteomalacia: Ultragenyx's own sales in Latin America and Türkiye",
+   "modality": "monoclonal antibody",
+   "target": "FGF23",
+   "mechanism": "An antibody that blocks FGF23, the hormone whose excess makes the kidney waste phosphate.",
+   "stage": "Approved",
+   "stageDetail": "Sold by Ultragenyx. More than 1,050 patients in Latin America on paid treatment and about 60 new starts in Q3 2026 (call, secondary).",
+   "designations": "Not found by country.",
+   "rights": "Ultragenyx books the sales and pays Kyowa Kirin 30% of net sales as a transfer price plus a low single-digit royalty in Latin America. Kyowa Kirin has an option to take over Türkiye.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "45% = 100 less 35 for the drug and royalty (reported: $50M of cost on $141M of sales in nine months of 2026), less about 15 for selling through a small field force and distributors, less about 5 for medical and patient services (both my estimates).",
+   "peakSalesUSDm": 220,
+   "peakSalesBasis": "Sales were $181M over the twelve months to 30 Sep 2026 ($40M + $141M) and $177M in 2025. Growth slowed to about 3% in the first nine months of 2026. I let them reach $220M in 2031: about 1,280 patients at today's $172,000 or so each. Orders are lumpy. Held flat the model value is $32.19 a share. No analyst figure was found.",
+   "currentAnnualSalesUSDm": 181,
+   "launchYear": 2018.9,
+   "yearsToPeak": 12.1,
+   "loeYear": 2033.8,
+   "loeBasis": "The same date as the US line, 2033.8, for want of patent dates by country. Copies may come earlier or later here.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On the market, so 100%.",
+   "keyTrial": "None running.",
+   "efficacy": "As in the US line.",
+   "safety": "As in the US line.",
+   "evidenceGaps": "Türkiye's share of these sales, patents by country, net prices.",
+   "nextCatalyst": "2027 revenue guidance, early 2027.",
+   "competition": "Phosphate and vitamin D.",
+   "categoryName": "X-linked hypophosphatemia",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Phosphate and active vitamin D",
+   "risks": [
+    "Kyowa Kirin takes over Türkiye",
+    "Government buyers delay orders or cut prices",
+    "Currency"
+   ],
+   "sources": [
+    {
+     "name": "Ultragenyx Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445342/rare-ex99_1.htm"
+    },
+    {
+     "name": "10-Q note: revenue by product",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R14.htm"
+    },
+    {
+     "name": "10-Q note: licence agreements (Kyowa Kirin, Regeneron, Mereo)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R16.htm"
+    },
+    {
+     "name": "Q3 2026 call transcript (secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15866225088830464"
+    }
+   ]
+  },
+  {
+   "id": "dojolvi-lc-faod",
+   "drug": "Dojolvi (triheptanoin)",
+   "brand": "Dojolvi",
+   "codes": "UX007",
+   "indication": "Long-chain fatty acid oxidation disorders",
+   "modality": "small molecule (triglyceride oil, taken by mouth)",
+   "target": "Energy metabolism (odd-carbon fatty acids)",
+   "mechanism": "A purified seven-carbon oil that gives patients fuel their enzyme defect lets them burn.",
+   "stage": "Approved",
+   "stageDetail": "US approval 30 Jun 2020; listed and launched in Japan in May 2026; UK conditional authorisation 30 Oct 2026 (search summary of the UK agency page). A Phase 3 in children against medium-chain oil (NCT05933200, 69 enrolled) completes in August 2027.",
+   "designations": "US orphan exclusivity to June 2027.",
+   "rights": "Owned.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "60% = 100 less about 18 for making the drug and royalties, less about 16 for selling and 6 for medical and patient services. My estimates: the company reports one cost of sales, $96M in nine months; Crysvita takes $50M of it and Evkeeza $21M, which leaves $25M on $102M of Dojolvi and Mepsevii sales.",
+   "peakSalesUSDm": 145,
+   "peakSalesBasis": "Sales were $107M over the twelve months to 30 Sep 2026; 2026 guidance is $100M to $110M, after $96M in 2025. I let them reach $145M in 2031 (6% a year) as Japan and the UK add to nearly 700 paid patients in North America (call, secondary). That is about 950 to 1,000 patients at today's average. The 10-K counts 8,000 to 14,000 people with these disorders in the developed world.",
+   "currentAnnualSalesUSDm": 107,
+   "launchYear": 2020.5,
+   "yearsToPeak": 10.5,
+   "loeYear": 2033,
+   "loeBasis": "1 Jan 2033: the date on which generics may launch under the settlements with Esjay and Navinta (Somerset 181 days later). It becomes 1 Jul 2033 with paediatric exclusivity ($32.87 a share). Suits against other filers go on; the composition patent ends in April 2029 and only the purity patent runs to November 2034, so a loss in court could bring generics about 2029 ($31.34).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On the market, so 100%.",
+   "keyTrial": "NCT05933200: Phase 3 in children against medium-chain triglyceride oil, 69 enrolled, primary completion August 2027.",
+   "efficacy": "Approved in 2020 as a source of calories and fatty acids. No controlled result in children yet.",
+   "safety": "No new safety finding was found in the fact files.",
+   "evidenceGaps": "Whether the trial in children shows an advantage over a cheap oil; which other generic filers remain.",
+   "nextCatalyst": "Phase 3 in children, primary completion August 2027.",
+   "competition": "Medium-chain triglyceride oil and diet; generics from 2033 under the settlements.",
+   "categoryName": "Long-chain fatty acid oxidation disorders",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Medium-chain triglyceride oil",
+   "risks": [
+    "A generic wins in court before 2033",
+    "The trial in children misses, which could hurt payment and the UK authorisation"
+   ],
+   "sources": [
+    {
+     "name": "Ultragenyx Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445342/rare-ex99_1.htm"
+    },
+    {
+     "name": "8-K: Dojolvi settlement with Esjay",
+     "date": "2026.08.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526343525/rare-20260807.htm"
+    },
+    {
+     "name": "8-K: Dojolvi settlement with Navinta",
+     "date": "2026.10.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526424739/rare-20261019.htm"
+    },
+    {
+     "name": "8-K: Dojolvi settlement with Somerset",
+     "date": "2026.12.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526487035/rare-20261202.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05933200 (Dojolvi in children)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05933200"
+    },
+    {
+     "name": "Ultragenyx 10-K for 2025",
+     "date": "2026.02.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526057329/rare-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "evkeeza-hofh-ex-us",
+   "drug": "Evkeeza (evinacumab), outside the US",
+   "brand": "Evkeeza",
+   "codes": "REGN1500",
+   "indication": "Homozygous familial hypercholesterolemia, outside the US",
+   "modality": "monoclonal antibody",
+   "target": "ANGPTL3",
+   "mechanism": "An antibody that blocks ANGPTL3 and lowers LDL cholesterol without needing the LDL receptor.",
+   "stage": "Approved",
+   "stageDetail": "Sold by Ultragenyx in more than 20 countries to more than 500 patients (call, secondary). Regeneron keeps the US.",
+   "designations": "European data exclusivity to June 2031.",
+   "rights": "Licensed from Regeneron in January 2022. Ultragenyx buys the drug at a price from the low 20% range up to 40% of net sales; $33M of milestones have been recognised and up to $31M more may be owed.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "40% = 100 less about 37 for supply at peak (33% of sales in nine months of 2026, up from 19% a year earlier; the contract goes up to 40%), less about 1 for the remaining $31M of milestones, less about 16 for selling and 6 for medical and patient services (my estimates).",
+   "peakSalesUSDm": 190,
+   "peakSalesBasis": "Sales were $63M in nine months of 2026, 50% up; Q3 at a yearly rate is $96M. I let them reach $190M in 2032: about 1,050 patients at about $180,000, a quarter of the 3,000 to 5,000 patients the 10-K counts outside the US. Growth has added $3M a quarter. Held at $96M the model value is $31.43 a share. No analyst figure was found. The tracker's Arrowhead record values a rival quarterly RNA medicine against the same target.",
+   "currentAnnualSalesUSDm": 96,
+   "launchYear": 2022.5,
+   "yearsToPeak": 9.5,
+   "loeYear": 2036.5,
+   "loeBasis": "The European antibody patent, June 2036 with its extension (10-K). Regulatory exclusivity ends earlier, in June 2031, and dates elsewhere were not found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On the market, so 100%.",
+   "keyTrial": "None run by Ultragenyx.",
+   "efficacy": "Halves LDL cholesterol in patients whose LDL receptors do not work (tracker cholesterol page).",
+   "safety": "No new safety finding was found in the fact files.",
+   "evidenceGaps": "Sales by country, net price, the supply-price steps.",
+   "nextCatalyst": "2027 revenue guidance, early 2027.",
+   "competition": "Lomitapide, PCSK9 antibodies, statins and apheresis; ANGPTL3 programmes at Arrowhead, Lilly, Novo Nordisk and CRISPR.",
+   "categoryName": "LDL cholesterol lowering",
+   "categoryArea": "Cardiometabolic",
+   "categoryComparators": "Repatha, Praluent, Leqvio, lomitapide, zodasiran (Arrowhead)",
+   "risks": [
+    "A quarterly injection takes patients from a monthly infusion",
+    "The supply price rises to its ceiling"
+   ],
+   "sources": [
+    {
+     "name": "Ultragenyx Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445342/rare-ex99_1.htm"
+    },
+    {
+     "name": "10-Q note: licence agreements (Kyowa Kirin, Regeneron, Mereo)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R16.htm"
+    },
+    {
+     "name": "Ultragenyx 10-K for 2025",
+     "date": "2026.02.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526057329/rare-20251231.htm"
+    },
+    {
+     "name": "Q3 2026 call transcript (secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15866225088830464"
+    }
+   ]
+  },
+  {
+   "id": "mepsevii-mps-vii",
+   "drug": "Mepsevii (vestronidase alfa)",
+   "brand": "Mepsevii",
+   "codes": "UX003",
+   "indication": "Mucopolysaccharidosis VII (Sly syndrome)",
+   "modality": "enzyme replacement (recombinant protein)",
+   "target": "Beta-glucuronidase",
+   "mechanism": "Replaces the missing enzyme by infusion every two weeks.",
+   "stage": "Approved",
+   "stageDetail": "On the market since late 2017. A monitoring programme (NCT03604835, 50 planned) is recruiting.",
+   "designations": "US biologic exclusivity to November 2029.",
+   "rights": "Licensed from Saint Louis University; a low single-digit royalty is owed in Europe and Japan.",
+   "econType": "owned",
+   "netMarginPct": 40,
+   "econNote": "40% = 100 less about 42 for making the enzyme and royalties, less about 18 for selling, medical and patient services. My estimates; the build-up of cost of sales is in the Dojolvi line.",
+   "peakSalesUSDm": 40,
+   "peakSalesBasis": "Sales were $40M over the twelve months to 30 Sep 2026 and $37M in 2025. The 10-K counts about 200 patients in the developed world, so I hold sales flat at $40M.",
+   "currentAnnualSalesUSDm": 40,
+   "launchYear": 2017.9,
+   "yearsToPeak": 5,
+   "loeYear": 2035.2,
+   "loeBasis": "US patent to March 2035 (10-K). No rival is known in the clinic, so sales may outlast it.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "On the market, so 100%.",
+   "keyTrial": "Monitoring only.",
+   "efficacy": "Lowers stored sugar chains in urine; approved in 2017 on a small trial.",
+   "safety": "No new safety finding was found in the fact files.",
+   "evidenceGaps": "Patients on treatment and cost of sales are not disclosed.",
+   "nextCatalyst": "None dated.",
+   "competition": "None known (10-K).",
+   "categoryName": "Mucopolysaccharidoses",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "None for type VII",
+   "risks": [
+    "Very few patients; the loss of a few moves sales"
+   ],
+   "sources": [
+    {
+     "name": "Ultragenyx Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445342/rare-ex99_1.htm"
+    },
+    {
+     "name": "Ultragenyx 10-K for 2025",
+     "date": "2026.02.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526057329/rare-20251231.htm"
+    },
+    {
+     "name": "10-K note: licences (Abeona, Nationwide Children's, REGENXBIO)",
+     "date": "2026.02.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526057329/R19.htm"
     }
    ]
   },
   {
    "id": "fayuvi-sanfilippo-syndrome-2",
    "drug": "Fayuvi (UX111)",
-   "indication": "Sanfilippo syndrome MPS IIIA",
-   "modality": "cell or gene therapy",
-   "target": "SGSH gene replacement",
-   "mechanism": "SGSH gene replacement",
+   "brand": "Fayuvi",
+   "codes": "UX111, ABO-102 (rebisufligene etisparvovec-hopf)",
+   "indication": "Sanfilippo syndrome type A (MPS IIIA)",
+   "modality": "gene therapy (AAV9 vector, one infusion)",
+   "target": "SGSH gene",
+   "mechanism": "One infusion of an AAV9 vector carries a working SGSH gene to the brain and body, so cells can break down heparan sulfate.",
    "stage": "Approved",
-   "stageDetail": "After the 2026 US approvals of Fayuvi and Genglycos, the key risk shifts to adoption. The Aspire trial missed both main endpoints. GTX-102 receives zero value.",
-   "rights": "Wholly owned; BLA resubmission after the 2025 CRL on CMC (status in 2026 not confirmed)",
+   "stageDetail": "Full FDA approval on 17 Sep 2026 for neurologic manifestations in children with preserved neurodevelopmental function; no age limit is written. Not recommended with anti-AAV9 titres of 1:100 or more. European and UK applications are under review (search summaries of company releases). No patient count or revenue has been published.",
+   "designations": "European PRIME and orphan status. Its US priority review voucher was sold for $203M.",
+   "rights": "Licensed, not wholly owned. Abeona is owed tiered royalties (up to 8% in its Q3 2026 release; up to 10% in the Ultragenyx 10-K) and commercial milestones of up to $30M; Nationwide Children's is owed low single digits. A further patent licence was signed on 26 Oct 2026 for $16M; whether it carries a royalty was not found.",
    "econType": "owned",
-   "econNote": "Wholly owned; BLA resubmission after the 2025 CRL on CMC (status in 2026 not confirmed)",
-   "netMarginPct": 65,
-   "peakSalesUSDm": 400,
-   "peakSalesBasis": "Ultra-rare population times gene-therapy price; analog rare-disease gene therapies",
+   "netMarginPct": 58,
+   "econNote": "58% = 100 less about 12 for making and shipping, about 10 for royalties (Abeona about 7, Nationwide about 2, 1 left for the October 2026 licence), 2 for the $30M of Abeona milestones spread over sales, and 18 for selling, treatment centres and long-term follow-up. My estimates; no unit cost has been published. The engine credits 40%, 60% and 80% of this margin in 2026, 2027 and 2028, its allowance for launch selling costs. The $30M: the 10-K calls it commercial and contingent on approval, and Abeona, on 9 Nov 2026, still listed it as money it may receive, so I do not treat it as due now. If it were due at once and in addition, the model value would be $32.45 a share.",
+   "peakSalesUSDm": 135,
+   "peakSalesBasis": "$135M is a level figure, not a peak: a one-time treatment first works through the children already waiting and then lives on new cases, which a flat line cannot show. I wrote a schedule of children treated and entered the flat sales with the same present value ($137M, rounded). The schedule: $93M in 2027, $158M in 2028, $174M in 2029, $157M in 2030, $136M in 2031, $110M in 2032, $102M in 2033, then level. US: the company counts about 300 to 400 identified patients (press, and it may include other types). About 45% are young and well enough and about 85% of those lack antibodies, roughly 130; three quarters treated is about 100 by 2032. New cases: 25 to 35 US births a year (Denali record), of which about 20 are treated. That is 173 US children in 2027 to 2031, 42 in the best year, at $3.1M net (my estimate: the $3.95M list price less about a fifth for Medicaid and other discounts). Elsewhere up to 26 a year at $2.0M, from 2028. The highest published estimates are Cantor's $400M opportunity (quoted in the tracker's Spruce record) and William Blair's $325M (press), the lowest \"up to $250M\"; at $3.1M, $325M is about 105 children every year, more than three times all US births with the disease. At $200M level the model value is $34.47, at $80M $31.24. Launch figures are promised for January 2027.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2026.75,
-   "yearsToPeak": 5,
-   "loeYear": 2040,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "launchYear": 2026.7,
+   "yearsToPeak": 3,
+   "loeYear": 2038.7,
+   "loeBasis": "September 2038: twelve years of US biologic exclusivity from approval, by law and not a company statement. The only patent the 10-K lists is a pending US application that would run to 2032. The exclusivity stops a copy, not a different treatment such as Denali's DNL126. The engine then lets sales fall slowly, as for all gene therapies.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posNextCatalystPct": 100,
-   "posRationale": "US approved in September 2026. Pricing, commercial uptake and durability remain uncertain.",
-   "keyTrial": "Fayuvi and Genglycos commercial launch update",
-   "efficacy": "FDA approved. Track real-world launch and durability.",
-   "safety": "",
-   "evidenceGaps": "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care.",
-   "nextCatalyst": "Fayuvi and Genglycos commercial launch update",
-   "competition": "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care.",
+   "posRationale": "Fully approved, so 100%. Uptake, payment and rival risk are in the sales schedule.",
+   "keyTrial": "NCT02716246 (Phase 1/2/3): 17 treated children, mean age 21.8 months, against 27 natural-history children.",
+   "efficacy": "Bayley-III cognitive raw score from 24 to 60 months: +16.0 against -7.6, a difference of 23.5 points (95% CI 17.2 to 29.9; p<0.0001); median follow-up 4.2 years (label).",
+   "safety": "In 27 at the label dose: raised liver enzymes 85%, vomiting 67%. Warnings for liver toxicity, low platelets, thrombotic microangiopathy, infusion reactions and malignancy; no boxed warning seen on the highlights page.",
+   "evidenceGaps": "Children on the label in the US, treated patients, net price, durability beyond about eight years, results in older children.",
+   "nextCatalyst": "Launch figures, early January 2027.",
+   "competition": "Denali's weekly DNL126: spinal-fluid heparan sulfate down more than 90% at week 49 in 20 patients; filing planned for 2027. JR-441 (JCR) and GC1130A (GC Biopharma) are earlier. Supportive care otherwise.",
+   "categoryName": "Mucopolysaccharidoses",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "DNL126 (Denali), JR-441 (JCR), GC1130A (GC Biopharma)",
    "risks": [
-    "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care."
+    "The waiting patients are fewer or too advanced",
+    "DNL126 takes new cases from about 2028",
+    "Payment case by case delays infusions",
+    "A serious liver or clotting event"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
+     "name": "8-K: Fayuvi approval",
+     "date": "2026.09.17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000151567326000006/rare-20260917.htm"
     },
     {
-     "name": "2026 product or financial update · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-us-fda-approval-genglycostm-gene-therapy"
+     "name": "FDA label: Fayuvi",
+     "date": "2026.09",
+     "url": "https://www.fda.gov/media/194920/download"
     },
     {
-     "name": "2026 product or financial update · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-phase-3-aspire-results-angelman-syndrome"
+     "name": "10-K note: licences (Abeona, Nationwide Children's, REGENXBIO)",
+     "date": "2026.02.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526057329/R19.htm"
     },
     {
-     "name": "Q3 2026 results · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-reports-third-quarter-2026-financial-results"
+     "name": "Abeona Q3 2026 results: what it is owed on Fayuvi",
+     "date": "2026.11.09",
+     "url": "https://biospace.com/press-releases/abeona-therapeutics-reports-third-quarter-2026-financial-results-and-zevaskyn-commercial-progress"
     },
     {
-     "name": "Artemis warehouse: fundamentals, estimates, market cap (25 Nov 2026)",
-     "url": "https://app.artemisanalytics.com"
+     "name": "10-Q note: events after the quarter (voucher sales, licence of 26 Oct 2026)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R23.htm"
+    },
+    {
+     "name": "MedCity News: Fayuvi approval, price, analyst peak (secondary)",
+     "date": "2026.09",
+     "url": "https://medcitynews.com/2026/09/ultragenyx-gene-therapy-fda-approval-sanfilippo-syndrome-type-a-fayuvi-mps-iiia-rare-disease/"
+    },
+    {
+     "name": "EMJ: Fayuvi list price and forecast (secondary)",
+     "date": "2026.09",
+     "url": "https://www.emjreviews.com/emj-gold/news/ultragenyx-sets-3-95m-list-price-for-fatal-rare-disease-therapy/"
+    },
+    {
+     "name": "Global Genes: Denali DNL126 result (secondary)",
+     "date": "2026.12",
+     "url": "https://globalgenes.org/raredaily/denalis-experimental-sanfilippo-drug-cut-a-key-brain-disease-marker/"
+    },
+    {
+     "name": "Q3 2026 call transcript (secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15866225088830464"
     }
    ]
   },
   {
    "id": "genglycos-glycogen-storage-dis-3",
    "drug": "Genglycos (DTX401)",
-   "indication": "Glycogen storage disease Ia",
-   "modality": "cell or gene therapy",
-   "target": "G6PC gene replacement",
-   "mechanism": "G6PC gene replacement",
+   "brand": "Genglycos",
+   "codes": "DTX401 (pariglasgene brecaparvovec-opnr)",
+   "indication": "Glycogen storage disease type Ia",
+   "modality": "gene therapy (AAV8 vector, one infusion)",
+   "target": "G6PC gene",
+   "mechanism": "One infusion of an AAV8 vector gives liver cells a working G6PC gene, so they can release glucose between meals.",
    "stage": "Approved",
-   "stageDetail": "",
-   "rights": "Wholly owned",
+   "stageDetail": "Accelerated FDA approval on 19 Aug 2026, from age 8, to reduce daily cornstarch intake alongside diet. Continued approval may depend on a confirmatory study: two years of data in 50 commercial patients and 20 antibody-positive controls. No patient count or revenue has been published. No European filing was found.",
+   "designations": "Its US priority review voucher was sold for $210M.",
+   "rights": "Licensed, not wholly owned: low to mid single-digit royalties and fees to REGENXBIO (a licence partly ended in November 2025 for uses the filing does not name), and a non-exclusive patent licence from the US National Institutes of Health.",
    "econType": "owned",
-   "econNote": "Wholly owned",
-   "netMarginPct": 65,
-   "peakSalesUSDm": 350,
-   "peakSalesBasis": "Rare-disease gene therapy analog; patients times price",
+   "netMarginPct": 56,
+   "econNote": "56% = 100 less about 14 for making and shipping, 5 for royalties, 22 for selling, treatment centres and follow-up, and 3 for the confirmatory study. My estimates; no unit cost has been published. The engine credits 40%, 60% and 80% of this margin in 2026, 2027 and 2028, its allowance for launch selling costs.",
+   "peakSalesUSDm": 70,
+   "peakSalesBasis": "$70M is a level figure, worked out as for Fayuvi: the flat sales with the same present value as a schedule of patients ($70M, rounded). The schedule: $38M in 2027, $67M in 2028, $89M in 2029, $93M in 2030, $78M in 2031, $70M in 2032, $61M in 2033, $53M in 2034, falling to about $33M. US: the company estimates 1,500 to 2,500 patients; I take 2,000, about 86% aged 8 or over (my estimate from about 36 births a year), and 62% of those without AAV8 antibodies (my estimate; no figure was found), about 1,070. 288 of them, 27%, are treated by 2037, 40 in the best years, at $2.1M net (the $2.7M list price less about a fifth). Why not more: the benefit is about one fewer cornstarch dose a day, low glucose readings rose, and a one-time infusion with safety monitoring is a big step for people who are stable on diet. Up to 10 a year elsewhere at $1.5M from 2029. From 2031 sales are cut by 10%, my odds that the confirmatory study fails and the approval is withdrawn: kept for certain $32.82 a share, lost for certain from 2031 $31.79, with no sales at all $30.99. William Blair's $362M (press) needs about 170 US patients every year. S&P notes put 2027 at $53M to $61M (search text), above my $38M.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2026.75,
-   "yearsToPeak": 5,
-   "loeYear": 2040,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "launchYear": 2026.6,
+   "yearsToPeak": 4,
+   "loeYear": 2038.6,
+   "loeBasis": "August 2038: twelve years of US biologic exclusivity from approval, by law and not a company statement. The licensed patent runs to 2034 before any extension and is not exclusive. A different product such as Beam's BEAM-301 is not blocked.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posNextCatalystPct": 100,
-   "posRationale": "US approved in September 2026. Pricing, commercial uptake and durability remain uncertain.",
-   "keyTrial": "",
-   "efficacy": "US approval in September 2026. Adoption and duration of benefit drive the remaining risk.",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posRationale": "Approved, so 100% in the engine. The accelerated-approval risk (10%) is in the sales, once.",
+   "keyTrial": "NCT05139316: Phase 3, placebo-controlled, 48 weeks, 46 treated in the label's analysis.",
+   "efficacy": "Daily cornstarch fell 41.1% (n=21) against 10.2% on placebo (n=25), a difference of 30.9 points (95% CI 20.9 to 40.8). At week 96, 60.8% lower in the 15 of 21 with data (label).",
+   "safety": "Low glucose readings rose 3.1 points more than on placebo (0.9 to 5.2). Seven serious events in 48 weeks, among them two anaphylaxis or infusion reactions and two cases of adrenal insufficiency. Not for severe liver fibrosis or cirrhosis.",
+   "evidenceGaps": "Clinical benefit beyond less cornstarch; the share of patients with antibodies; treated patients; net price.",
+   "nextCatalyst": "Launch figures, early January 2027.",
+   "competition": "Cornstarch and diet. BEAM-301 (Beam) for the R83C variant: six patients so far, primary completion December 2027. mRNA-3745 (Moderna): primary completion 30 Nov 2026, no result found.",
+   "categoryName": "Glycogen storage disease type Ia",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "BEAM-301 (Beam), mRNA-3745 (Moderna), cornstarch",
    "risks": [
-    "US approved in September 2026. Pricing, commercial uptake and durability remain uncertain."
+    "The confirmatory study fails and the approval is withdrawn",
+    "Patients who are stable on diet wait",
+    "BEAM-301 shows a larger effect"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
+     "name": "8-K: Genglycos accelerated approval",
+     "date": "2026.08.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526357185/rare-20260819.htm"
     },
     {
-     "name": "2026 product or financial update · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-us-fda-approval-genglycostm-gene-therapy"
+     "name": "FDA label: Genglycos",
+     "date": "2026.08",
+     "url": "https://www.fda.gov/media/194364/download"
     },
     {
-     "name": "2026 product or financial update · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-phase-3-aspire-results-angelman-syndrome"
+     "name": "10-K note: licences (Abeona, Nationwide Children's, REGENXBIO)",
+     "date": "2026.02.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526057329/R19.htm"
     },
     {
-     "name": "Q3 2026 results · ir.ultragenyx.com",
-     "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-reports-third-quarter-2026-financial-results"
+     "name": "MedCity News: Genglycos approval, patients, analyst peak (secondary)",
+     "date": "2026.08",
+     "url": "https://medcitynews.com/2026/08/ultragenyx-gene-therapy-genglycos-gsdia-cornstarch-enzyme-deficiency-ultra-rare-disease/"
     },
     {
-     "name": "Artemis warehouse: fundamentals, estimates, market cap (25 Nov 2026)",
-     "url": "https://app.artemisanalytics.com"
+     "name": "BioPharma Dive: Genglycos price (secondary)",
+     "date": "2026.08.20",
+     "url": "https://www.biopharmadive.com/news/ultragenyx-fda-approve-genglycos-GSDIa-gene-therapy/828369/"
+    },
+    {
+     "name": "BEAM-301 first data (secondary copy)",
+     "date": "2026.08.17",
+     "url": "https://www.webull.com/news/15819892397060096"
+    },
+    {
+     "name": "Q3 2026 call transcript (secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15866225088830464"
+    }
+   ]
+  },
+  {
+   "id": "dtx301-otc-deficiency",
+   "drug": "DTX301 (avalotcagene ontaparvovec)",
+   "brand": "none yet",
+   "codes": "DTX301",
+   "indication": "Ornithine transcarbamylase deficiency, late onset, age 12 and over",
+   "modality": "gene therapy (AAV8 vector, one infusion)",
+   "target": "OTC gene",
+   "mechanism": "One infusion of an AAV8 vector gives liver cells a working OTC gene, so they can clear ammonia.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT05345171, 37 patients, placebo-controlled to week 36, then open label). The first of two primary endpoints was met in March 2026. The second, patients off scavenger drugs and diet limits up to week 64, is guided for the first half of 2027. The registry gives September 2027 as primary completion. No filing date has been given.",
+   "designations": "US and EU orphan status, US Fast Track. No rare paediatric disease designation was found, so no voucher is counted.",
+   "rights": "Penn patents sublicensed through REGENXBIO: fees, milestones and royalties at rates not found.",
+   "econType": "owned",
+   "netMarginPct": 57,
+   "econNote": "57% = 100 less about 14 for making and shipping, 5 for royalties and milestones, and 24 for selling and follow-up through the treatment centres built for Genglycos. My estimates.",
+   "peakSalesUSDm": 65,
+   "peakSalesBasis": "$65M is a level figure, worked out as for Fayuvi ($66M, rounded). The schedule: $25M in 2029, $56M in 2030, $79M in 2031, $85M in 2032, $77M in 2033, $68M in 2034, then falling to about $37M. US: about 1,250 people aged 12 or over whose disease needs more than diet (the tracker's Arcturus record), 62% without AAV8 antibodies (my estimate), about 775; 217 treated by 2038, 28%, 32 in the best years, at $2.1M net (the Genglycos figure). Elsewhere up to 12 a year at $1.5M. The 10-K counts about 10,000 patients in the developed world, about 80% late onset. No analyst figure was found. Cheap generics of the main scavenger drug since October 2025 weaken the cost argument. At $200M a year the model value is $34.42; at half $32.31.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.8,
+   "yearsToPeak": 4,
+   "loeYear": 2040.8,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval in about October 2028. The three US patents end in 2035.",
+   "remainingDevCostUSDm": 70,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 62,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. Up: a placebo-controlled trial met its first primary endpoint (24-hour ammonia 18% lower, p=0.018), crises needing hospital were 1 against 5, and the sister product Genglycos was approved from the same plant. Down: 37 patients, half of them with normal ammonia at the start; the second endpoint is open label and no success threshold has been published; no FDA agreement on the package was found; one treatment-related serious hepatitis. Result 62%. Next event, the second endpoint: 70%; a success would put approval at about 89%. A miss might still allow a filing on ammonia, which the engine does not credit.",
+   "keyTrial": "NCT05345171 (Enh3ance): 18 on DTX301 and 19 on placebo; primary endpoints 24-hour ammonia at week 36 and complete response up to 64 weeks.",
+   "efficacy": "Week 36: ammonia 18% lower than placebo (p=0.018); 8 of 9 treated patients with raised ammonia reached normal; scavenger use down 27% on average.",
+   "safety": "Mostly mild to moderate liver reactions treated with steroids; one treatment-related serious event, an acute hepatitis that resolved. One death, on placebo.",
+   "evidenceGaps": "No confidence interval; the responder threshold; the filing plan; diagnosed US patients. Development cost still to pay: $70M, my estimate for finishing the trial, long-term follow-up, plant validation and the filing; no figure was published.",
+   "nextCatalyst": "Second primary endpoint, first half of 2027 (guided).",
+   "competition": "Scavenger drugs (now generic), low-protein diet, liver transplant. ECUR-506 (iECURE) is for newborn boys; ARCT-810 (Arcturus), CMP-CPS-001 (CAMP4) and KRRO-121 (Korro) are earlier.",
+   "categoryName": "Ornithine transcarbamylase deficiency",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "ARCT-810 (Arcturus), ECUR-506 (iECURE), KRRO-121 (Korro), nitrogen scavengers",
+   "risks": [
+    "Few patients come off scavengers and diet",
+    "The FDA asks for another trial",
+    "Patients stable on cheap generics do not take a one-time therapy"
+   ],
+   "sources": [
+    {
+     "name": "8-K: DTX301 Phase 3 week 36 data",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526103167/rare-20260312.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05345171 (DTX301 Phase 3)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05345171"
+    },
+    {
+     "name": "Ultragenyx Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445342/rare-ex99_1.htm"
+    },
+    {
+     "name": "Ultragenyx 10-K for 2025",
+     "date": "2026.02.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526057329/rare-20251231.htm"
+    },
+    {
+     "name": "10-K note: licences (Abeona, Nationwide Children's, REGENXBIO)",
+     "date": "2026.02.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526057329/R19.htm"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2027-03-31",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027 review",
-   "certainty": "estimated",
-   "event": "Fayuvi and Genglycos commercial launch update",
-   "assetId": "fayuvi-sanfilippo-syndrome-2",
-   "importance": "high",
-   "type": "Commercial update",
-   "posPct": 55,
-   "winLooksLike": "Check treated patients and payer approvals for both gene therapy launches. Compare clinical durability with continuing supportive care.",
-   "sourceUrl": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 46,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $45M per quarter.",
-  "untilYear": 2029.9,
-  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
-  "raiseUSDm": 139,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
  "sources": [
   {
-   "name": "2026 product or financial update · ir.ultragenyx.com",
-   "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-approval-fayuvitm-gene-therapy-first-ever"
+   "name": "Ultragenyx Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445342/rare-ex99_1.htm"
   },
   {
-   "name": "2026 product or financial update · ir.ultragenyx.com",
-   "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-us-fda-approval-genglycostm-gene-therapy"
+   "name": "Ultragenyx 10-Q for 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/rare-20260930.htm"
   },
   {
-   "name": "2026 product or financial update · ir.ultragenyx.com",
-   "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-announces-phase-3-aspire-results-angelman-syndrome"
+   "name": "10-Q note: revenue by product",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R14.htm"
   },
   {
-   "name": "Q3 2026 results · ir.ultragenyx.com",
-   "url": "https://ir.ultragenyx.com/news-releases/news-release-details/ultragenyx-reports-third-quarter-2026-financial-results"
+   "name": "10-Q note: licence agreements (Kyowa Kirin, Regeneron, Mereo)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R16.htm"
   },
   {
-   "name": "Artemis warehouse: fundamentals, estimates, market cap (25 Nov 2026)",
-   "url": "https://app.artemisanalytics.com"
+   "name": "10-Q note: liabilities for sales of future royalties",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R17.htm"
+  },
+  {
+   "name": "10-Q note: shares left out of the loss per share",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R19.htm"
+  },
+  {
+   "name": "10-Q note: events after the quarter (voucher sales, licence of 26 Oct 2026)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445718/R23.htm"
+  },
+  {
+   "name": "8-K: Genglycos voucher sale closed; job cuts",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526445342/rare-20261030.htm"
+  },
+  {
+   "name": "8-K: Fayuvi voucher sale closed",
+   "date": "2026.11.23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526472306/rare-20261120.htm"
+  },
+  {
+   "name": "Ultragenyx 10-K for 2025",
+   "date": "2026.02.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526057329/rare-20251231.htm"
+  },
+  {
+   "name": "10-K note: licences (Abeona, Nationwide Children's, REGENXBIO)",
+   "date": "2026.02.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526057329/R19.htm"
+  },
+  {
+   "name": "8-K: second royalty sale to OMERS",
+   "date": "2025.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312525264707/rare-20251103.htm"
+  },
+  {
+   "name": "8-K: Genglycos accelerated approval",
+   "date": "2026.08.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526357185/rare-20260819.htm"
+  },
+  {
+   "name": "8-K: Fayuvi approval",
+   "date": "2026.09.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000151567326000006/rare-20260917.htm"
+  },
+  {
+   "name": "FDA label: Genglycos",
+   "date": "2026.08",
+   "url": "https://www.fda.gov/media/194364/download"
+  },
+  {
+   "name": "FDA label: Fayuvi",
+   "date": "2026.09",
+   "url": "https://www.fda.gov/media/194920/download"
+  },
+  {
+   "name": "8-K: DTX301 Phase 3 week 36 data",
+   "date": "2026.03.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526103167/rare-20260312.htm"
+  },
+  {
+   "name": "8-K: GTX-102 Phase 3 result",
+   "date": "2026.09.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526380165/rare-20260902.htm"
+  },
+  {
+   "name": "8-K: retirement of the chief executive",
+   "date": "2026.12.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526488949/rare-20261204.htm"
+  },
+  {
+   "name": "8-K: Dojolvi settlement with Esjay",
+   "date": "2026.08.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526343525/rare-20260807.htm"
+  },
+  {
+   "name": "8-K: Dojolvi settlement with Navinta",
+   "date": "2026.10.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526424739/rare-20261019.htm"
+  },
+  {
+   "name": "8-K: Dojolvi settlement with Somerset",
+   "date": "2026.12.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526487035/rare-20261202.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05345171 (DTX301 Phase 3)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05345171"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05933200 (Dojolvi in children)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05933200"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07511556 (UX016)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07511556"
+  },
+  {
+   "name": "Mereo BioPharma corporate presentation (setrusumab data and terms)",
+   "date": "2026.11",
+   "url": "https://www.mereobiopharma.com/media/cxeh3dlw/mereo-corporate-presentation.pdf"
+  },
+  {
+   "name": "Abeona Q3 2026 results: what it is owed on Fayuvi",
+   "date": "2026.11.09",
+   "url": "https://biospace.com/press-releases/abeona-therapeutics-reports-third-quarter-2026-financial-results-and-zevaskyn-commercial-progress"
+  },
+  {
+   "name": "Q3 2026 call transcript (secondary)",
+   "date": "2026.11.03",
+   "url": "https://www.webull.com/news/15866225088830464"
+  },
+  {
+   "name": "MedCity News: Fayuvi approval, price, analyst peak (secondary)",
+   "date": "2026.09",
+   "url": "https://medcitynews.com/2026/09/ultragenyx-gene-therapy-fda-approval-sanfilippo-syndrome-type-a-fayuvi-mps-iiia-rare-disease/"
+  },
+  {
+   "name": "MedCity News: Genglycos approval, patients, analyst peak (secondary)",
+   "date": "2026.08",
+   "url": "https://medcitynews.com/2026/08/ultragenyx-gene-therapy-genglycos-gsdia-cornstarch-enzyme-deficiency-ultra-rare-disease/"
+  },
+  {
+   "name": "BioPharma Dive: Genglycos price (secondary)",
+   "date": "2026.08.20",
+   "url": "https://www.biopharmadive.com/news/ultragenyx-fda-approve-genglycos-GSDIa-gene-therapy/828369/"
+  },
+  {
+   "name": "EMJ: Fayuvi list price and forecast (secondary)",
+   "date": "2026.09",
+   "url": "https://www.emjreviews.com/emj-gold/news/ultragenyx-sets-3-95m-list-price-for-fatal-rare-disease-therapy/"
+  },
+  {
+   "name": "Global Genes: Denali DNL126 result (secondary)",
+   "date": "2026.12",
+   "url": "https://globalgenes.org/raredaily/denalis-experimental-sanfilippo-drug-cut-a-key-brain-disease-marker/"
+  },
+  {
+   "name": "BEAM-301 first data (secondary copy)",
+   "date": "2026.08.17",
+   "url": "https://www.webull.com/news/15819892397060096"
+  },
+  {
+   "name": "BioWorld: share price after the GTX-102 miss (secondary)",
+   "date": "2026.09.03",
+   "url": "https://www.bioworld.com/articles/733863-angelman-wings-clipped-by-ultragenyx-phase-iii-bust"
   }
  ],
- "_verified": false
+ "researchNotes": "Full review of 22 Dec 2026, from three fact files compiled that day (finances; products on the market; drugs in trials) and a separate check of 50 main figures at the source. It replaces a rough single-pass record of 15 Dec 2026. SEC pages were read through a tool that summarises, so wording is paraphrased. The investor site refused access and the 10-Q's discussion and risk sections were not read. Prices, patient numbers at launch, call remarks and analyst figures are secondary.\n\nModel check (valuation date 2026.9, discount rate 10.5%, tax 21%, price $19.49): Crysvita royalty $1,082M, Crysvita in Latin America and Türkiye $453M, Dojolvi $307M, Evkeeza $357M, Mepsevii $84M, Fayuvi $403M, Genglycos $192M, DTX301 $27M; $2,904M in all, plus $725M of cash and no debt = $3,629M, $32.72 a share (+68%). After costs $1.63 (-92%); stress test $25.83 (+33%); stress test after costs -$5.26 (-127%).\n\nSensitivities (model value a share, then after costs with the yearly spending unchanged). Crysvita royalty: peak halved $27.76 and -$3.33; no royalty at all $22.97 and -$8.13, so no level of this line alone brings the model value down to the price; after costs, peak sales of $4,466M would match it. Fayuvi: halved $30.91 and -$0.18; a year later $32.26 and $1.17; no sales $29.09 and -$2.00. Genglycos: halved $31.86 and $0.77; no sales $30.99 and -$0.10. Neither gene therapy sells $27.36 and -$3.73; both at William Blair's figures held level ($325M and $362M) $45.05 and $13.96, and at the earlier record's $400M and $350M $46.77 and $15.68. DTX301: approval certain $33.22 and $2.13 (every approval certain, as it is the only unapproved line); left out $32.48 and $1.39; at the 60% base rate $32.70 and $1.61; peak halved $32.31 and $1.22; a year later $32.65 and $1.55. Discount rate 9%, also the rate for a profitable company, $34.68 and $2.59; 12% $30.98 and $0.83. Yearly spending 20% higher -$4.59 after costs, 20% lower $7.85. No raise is modelled; if $100M had to be raised at half the share price the value after costs would be $2.32. On the costs guided for 2027 in place of the reported rate: $588M a year, $11.85 after costs and $4.96 with the stress test as well.\n\nProfile: on its 2026 figures the company sells products at a loss (an operating loss of $354M in nine months), so commercial_stage and 10.5%. A 2027 profit is guidance, not a result.\n\nCounted once. The sold Crysvita royalties are out of the Crysvita line and not in debt. The European royalty, wholly sold, has no line: $152M of its cap ($608M before the end of 2030, otherwise $800M) had been paid by 30 Sep 2026, at about $31M a year, so it does not come back within the life of the patents. The voucher money is in cash, not in other assets. The job-cut charge is off cash and out of the yearly costs. Accelerated-approval risk is in Genglycos's sales, not its odds. Milestones to Abeona and Regeneron are in the margins. The patients Fayuvi treats in the first years are not counted again as new cases.\n\nLeft at zero. Setrusumab (osteogenesis imperfecta): both Phase 3 trials missed their primary endpoints in December 2025 (fracture rate ratio 1.28, p=0.305, against placebo, the wrong way; 0.79, p=0.338, against bisphosphonates). Only subgroups chosen afterwards look positive. Talks with the FDA continue with no timeline, and more prospective data will probably be needed. No new trial has been announced, so it has no line; its cost is in the yearly spending. For scale, 15% odds of $300M of sales from 2031 after $100M of trials would change the model value to $32.50. GTX-102 (Angelman syndrome) missed its primary and key secondary endpoints on 2 Sep 2026 and is being wound down. UX701 (Wilson disease) was ended on 3 Nov 2026. UX016 (GNE myopathy) is in a 24-patient Phase 1/2 paid for by a patient group, with first data unlikely before 2028. Preclinical work and the Amlogenyx affiliate are text only.\n\nAgainst the owner's separate valuation (base case $13.63 a share, mid-December 2026). It counts the voucher money once, about $350M less $50M of cash use; the facts support that, and both sales it called contingent have closed. It lets the pool of waiting patients run down; the facts support that too, and I now do the same with a yearly schedule. It takes $1,202M off as a claim against all recognised Crysvita revenue; I count only the royalties kept and take nothing off. Either is right on its own; the balance sheet figure is $1,186M. It assumes $600M of peak sales from the new gene therapies within $1,650M in all, a 74% contribution margin, $585M to $675M of fixed costs, erosion from 2036 and 11%. Patient numbers support less for the therapies: $263M in my best year, against its $600M. It needs large savings: its fixed costs are $675M in 2027, falling to $585M, which is the company's guidance of 3 Nov 2026 and not yet a reported result. Its $13.63 is close to this record's $11.85 on the same guided costs, by a different route; on the costs reported for the third quarter this record gives $1.63. So the two now differ mainly on whether to count the cuts before a quarter shows them.\n\nAgainst the rest of the tracker. The first-pass row (low confidence by its own mark) has the same errors as the old record: $1,186M as debt, a 50/50 profit split, Fayuvi at $400M and Genglycos at $350M, no Dojolvi, Evkeeza or Mepsevii. Denali: its record takes 25 to 35 US births a year and has Fayuvi treating about 60% of newly diagnosed eligible children; I use the same births and about 20 a year, close to 70%, in the years before a rival is established. Beam: BEAM-301 has $300M of peak sales at 12% odds on about 150 patients a year at $2M in one variant; my Genglycos peaks at 40 US patients a year in all variants, so one of the two is wrong on demand, and the launch figures will show which. Arcturus: same US patient pool for OTC deficiency; it assumes about 350 on its own chronic drug. The Spruce record quotes Fayuvi at $400M from the old record. Arrowhead: about 500 to 700 patients treated worldwide with its rival to Evkeeza at $400,000 or more, against my 1,050 outside the US at $180,000.\n\nThe share price. The shares closed at $14.84 on 3 Sep 2026, down 44% in a day, after GTX-102 missed (BioWorld); the 52-week range is $12.73 to $36.57 (the tracker's price feed). They have since recovered to $19.49 with the Fayuvi approval, two voucher sales and the November cost plan.\n\nNot found or not confirmed at a primary source, and material: patients treated or start forms for either gene therapy; net prices; children on the Fayuvi label; the share of patients with AAV antibodies; tier break-points and length of the Crysvita royalty; units outstanding at 30 Sep 2026; whether and when the $30M to Abeona falls due; royalties under the October 2026 licence; cost of sales by product; a securities class action over setrusumab (no amount stated).\n\nSecond check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the 50 figures an independent checker opened again at the source that day, the engine's code and the cost calculator; opened again for this check: the 8-K of 3 Nov 2026 and the third-quarter release). What it changed. (1) The cost base of the yearly spending, from the ceilings the company guided for 2027 to the rate it reported for the third quarter of 2026: $588M to $876M a year, so the value after costs went from $11.85 to $1.63 a share and the stress test after costs from $4.96 to -$5.26. The tracker's rule takes reported costs, its other records quote announced savings beside the figure, and no filing gives the saving in dollars: the 8-K sizes the job cuts (about 20%, about $25M of charges) and the release gives the ceilings. The charge is more likely too high than too low, because two programmes and a fifth of the jobs have gone since that quarter, so both figures are given wherever the value after costs is quoted, and it should be read again at the fourth-quarter results in February 2027. (2) The long-term asset grade, from Solid to Short-lived: the tracker's test is ownership, and Crysvita in the US and Canada belongs to Kyowa Kirin, with more than half of Ultragenyx's royalty sold from 2028 until about 2033. (3) Text only: a 2024 sales figure for Latin America that no fact file holds and a web address that named a person were taken out, the source of the 52-week range was added, and the date of Denali's rival data is marked as guided, as in the tracker's Denali record, not as fixed. No drug line changed, so the model value and the stress test are as drafted. What it kept, after rebuilding each. Cash of $725M: the voucher money is the net figure the company expected in its 10-Q; the 8-Ks confirm both closings and the gross sums, and no filed figure of what was received exists yet. The $25M for job cuts is a filed estimate, not a fixed amount. No debt, with Crysvita net of the royalties sold and the caps recomputed (the first reached about 2031.3, the second about 2032.9); $463M of that line's $1,082M comes after 2032. 110.9M shares, a high-side count. Crysvita's exclusivity at the middle of its two patent dates. The patient schedules of both gene therapies, which sit below every published estimate; the softest parts are Fayuvi's sales outside the US and its share of new US cases (with the first halved and the second at 10 a year from 2032, not 20, the model value would be $31.69). Evkeeza, Dojolvi, Mepsevii and Crysvita in Latin America. DTX301 at 62% and its grade: a placebo-controlled trial met a primary endpoint, with the second still to come. The five-year end of the spending, no raise, the profile and the verdict. Against the owner's separate valuation ($13.63): the facts support it on counting the voucher money once and on letting the pool of waiting patients run down; on gene therapy sales the patient counts support this record's lower figures, not its $600M; on the sold royalties the two methods are each right alone; on costs it assumes the guided savings, as the first draft did, and this check does not until a quarter shows them, which is most of the distance between $13.63 and $1.63. Not confirmed from a primary source: the 10-Q's discussion, liquidity and risk sections (the page is cut off), so no twelve-month cash statement was read; whether the 2027 ceilings include stock pay (read here as included, because $350M is more than 50% below 2025's reported $750M of research, as the release says); the release of 7 Dec 2026 that repeats the guidance (read in a copy; not found on sec.gov); share units outstanding at 30 Sep 2026; how long the Crysvita royalty runs; list prices and every launch figure.",
+ "valueCase": {
+  "whyCheap": "What the market pays for: $19.49 x 110.9M diluted shares = $2,161M, less $725M of cash and with no debt = $1,436M for the products and pipeline, net of the running costs. The model gives the products on sale before 2026 $2,282M, the two new gene therapies $595M and DTX301 $27M: $2,904M in all, $1,468M more than the price asks. The costs left out are worth $3,448M at the rate reported for the third quarter of 2026 (the lines are worth $2,904M), and $2,314M at the ceilings guided for 2027, which would leave $590M, $847M less than the price asks. So the market assumes that the guided cuts are delivered, and then better launches or still lower costs than this record has. The shares fell 44% on 3 Sep 2026 after GTX-102 failed, having fallen after setrusumab's double miss in December 2025.",
+  "marketFears": [
+   "The gene therapy launches are slow or the pool of patients is small",
+   "The 2027 profit target slips under an interim chief executive",
+   "The buyer's share of the Crysvita royalty rises to 55% in 2028",
+   "More pipeline failures after setrusumab, GTX-102 and UX701"
+  ],
+  "closesGap": [
+   {
+    "event": "First launch figures for Fayuvi and Genglycos",
+    "date": "2027-01-15"
+   },
+   {
+    "event": "Full-year results and 2027 revenue guidance (my date)",
+    "date": "2027-02-26"
+   },
+   {
+    "event": "DTX301 second primary endpoint",
+    "date": "2027-06-30"
+   }
+  ],
+  "trapRisks": [
+   "The model value of $32.72 leaves out most of the running costs: after them it is $1.63 at the reported third-quarter rate, and $11.85 only if the cuts guided for 2027 are delivered.",
+   "Neither gene therapy sells: $27.36 a share before costs, and even at the guided 2027 costs cash would be about $89M short by the end of 2031.",
+   "Generic Dojolvi about 2029 after a court loss: $31.34 before costs.",
+   "The guidance ceilings are for one year; research spending could rise again with a new chief executive or a new setrusumab trial."
+  ],
+  "financing": "No raise is entered: the raise is the equity the company will probably have to sell, and on its own plan it sells none. The cash schedule on that plan, from $725M: research, selling and administrative costs at the guided 2027 ceilings less about $109M of stock pay ($616M in cash), growing 3% a year, $15M a year of equipment and tax, the royalty actually kept each year, gross profit on the model's product sales and on the yearly gene therapy schedules. 2026 (fourth quarter): $124M in, $221M out, cash $628M; 2027: $615M in, $631M out, cash $611M; 2028: $650M in, $649M out, cash $612M; 2029: $723M in, $669M out, cash $667M; 2030: $752M in, $688M out, cash $731M; 2031: $745M in, $708M out, cash $767M. That fits the company's statements of positive operating cash flow in 2027 and no need for fundraising. With no gene therapy sales cash would reach -$89M at the end of 2031. The yearly charge in this record is on the costs reported for the third quarter, not on that plan. If costs really stayed there ($868M a year in cash), cash would run out in 2029, and $302M (costs flat) to $571M (growing 3%) would be missing by the end of 2031. Entered as a raise, the larger sum would lift the value after costs to $5.36, because the engine counts new shares at the share price; the figure without it is the harsher one. Not included: interest earned, a buy-back of the 2025 royalty sale ($540M until November 2027, which would take most of the cash), a setrusumab trial, or $30M to Abeona. About $270M is unused under the at-the-market share programme.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $32.72 a share, +68% against $19.49, and the stress test $25.83 (+33%), but the value after costs is $1.63 (-92%) and -$5.26 with the stress test as well. That charge is on the costs reported for the third quarter of 2026, as the tracker's rule asks. If the company delivers the cuts it has guided for 2027, the value after costs is $11.85 (-39%) and $4.96 with the stress test as well; with another $100M a year of savings $15.54, with $200M $19.20, about the price; with William Blair's sales for both therapies at the guided costs $24.18. So on this model the value after costs reaches the price only if the guided cuts are delivered and, beyond them, the launches run at more than twice this record's numbers or costs fall well below the guided ceilings. None of that has been shown yet."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Crysvita, US and Canada royalty",
+  "reason": "The grade follows the tracker's ownership test, as in its other royalty-led records, not the length of the patents. The largest asset, Crysvita in the US and Canada, belongs to Kyowa Kirin: Ultragenyx is paid up to 30% of revenue, has sold 30% of that and sells 55% from 2028 until about 2033, the year the model has copies arriving (antibody patent April 2032, method patents May 2035), and no share in Kyowa Kirin's next version was found. In Latin America and Türkiye it sells Crysvita itself but buys the drug from Kyowa Kirin. What it owns outright is smaller: Dojolvi meets generics in 2033, Mepsevii sells $40M a year, Evkeeza outside the US is licensed from Regeneron to 2036, and the two gene therapies, protected to 2038, are given once and use up their patients. The first draft graded Solid on the patent dates; the second check lowered it.",
+  "exclusivityThrough": "2033",
+  "threats": [
+   "A copy of Crysvita after April 2032",
+   "Kyowa Kirin's next version, KK8123",
+   "Denali's DNL126 in Sanfilippo type A",
+   "The pool of untreated gene therapy patients runs down"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 876,
+  "annualBasis": "$876M a year, from the tracker's cost calculator on this record's lines, with the costs the company reported for the third quarter of 2026 taken at a yearly rate, as the README's rule asks. Revenue on the same basis as the lines, $609M a year: Crysvita royalty kept $185M (the level share; a royalty nets out of both sides), Crysvita in Latin America and Türkiye $181M, Dojolvi $107M, Evkeeza $96M, Mepsevii $40M. Royalty income already sold is left out, as is the interest booked on it. Costs, $1,136M: research $154M and selling and administration $97M in the quarter, x 4 = $1,004M, plus $132M of cost of sales (the quarter's $32M x 4 = $128M). The release names no one-off item in the quarter, and the nine months without the first quarter's $30M of restructuring give the same rate, $1,001M. Stock pay of $136M a year is counted. Operating result -$527M. At today's sales the model credits $385M of profit before tax and charges $37M of development on DTX301 in the next twelve months, so $875M a year is not charged. Followed along the model's sales: with costs flat $875M in 2026, $857M in 2027, $831M in 2028, $848M in 2029, $835M in 2030, $829M in 2031 (present value $3,314M); growing 3% a year $875M in 2026, $875M in 2027, $878M in 2028, $926M in 2029, $944M in 2030, $968M in 2031 ($3,585M). The midpoint, $3,450M, is $876M a year. This charge is more likely too high than too low. The quarter holds costs that have since ended or are ending: GTX-102 was stopped after its Phase 3 missed on 2 Sep 2026, UX701 was ended on 3 Nov 2026, and about 20% of jobs go by the end of 2026 (8-K of 3 Nov 2026, about $25M of charges, taken off cash). The same day's release guides 2027 research below $350M and selling and administration below $375M. It does not say whether those ceilings include stock pay. They are read here as reported figures, because $350M is more than 50% below 2025's reported $750M of research, which fits the release's \"at least a 50% reduction\"; with about $109M of stock pay on top the guided figures below would be $700M a year and $7.88. Research was already $154M in the quarter against $216M a year earlier. On the ceilings the calculator gives $588M a year and $11.85 a share after costs ($4.96 with the stress test as well), the figure the first draft of this record used. The second check moved to the reported rate: no filing gives a saving in dollars, no reported quarter shows the lower rate, and the tracker's other records take reported or current-year costs and quote announced savings beside them. Read it again at the fourth-quarter results in February 2027. Between the two: the reported rate less a fifth $669M and $8.98; $100M below the ceilings $484M and $15.54; $200M below $381M and $19.20. Without stock pay, at the reported rate, $736M and $6.60. The company's 2027 profit target needs about $980M of revenue at the ceilings (sold royalties and their interest included); this model has about $900M, so it falls a little short.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, the longest the README allows: to 2031.9, before the largest line loses exclusivity (2033.8). The gap has not closed by then: about $829M a year with costs flat and $968M with costs growing ($550M and $649M on the guided costs), and nothing is charged after it. Two more years at the same rate would give -$7.06 a share.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None entered. The raise is the equity the company will probably have to sell, and on its guided costs it needs none: on the cash schedule in the value case cash stays above $611M, and the company says it needs no further fundraising. The yearly charge above is on the reported rate. If costs stayed there, $302M to $571M would be missing by the end of 2031; entering the larger sum would lift the value after costs to $5.36, because new shares are counted at the share price. If neither gene therapy sold, on the guided costs, about $89M would be missing by the end of 2031.",
+  "_method": "Worked out on 2026-12-22 by the rule in README, \"Stress test and value after costs\" (cost estimates for companies with drugs on the market): the gap between what the company spends, stock pay counted and one-off items left out, and what the model charges, followed along the model's own sales with the cost base flat and growing 3% a year, midpoint taken, for five years at most. Costs are the third quarter of 2026 at a yearly rate; the figure on the ceilings guided for 2027 is in the basis.",
+  "_checkNote": "Second check, 22 Dec 2026. Changed: the cost base moved from the ceilings the company guided for 2027 (research below $350M, selling and administration below $375M, which gave $588M a year and $11.85 a share after costs) to the rate reported for the third quarter of 2026 ($1,004M a year of research, selling and administration: $876M a year and $1.63). That is what the rule's wording asks and what the tracker's other records do, with announced savings quoted beside the figure. The 8-K of 3 Nov 2026 sizes the job cuts (about 20%, about $25M of charges, by the end of 2026), but no filing gives a saving in dollars and no reported quarter shows the lower rate. The figure is more likely too high than too low and should be read again at the fourth-quarter results in February 2027. Checked and kept: revenue on the lines' basis, with the sold royalties out of both sides; cost of sales by line against the reported $32M a quarter; stock pay counted; no one-off item in the quarter; the five-year end, with the gap still open; and no raise, on a cash schedule rebuilt at the guided costs and set against the company's statement that it needs no fundraising, with the shortfall at the reported rate given beside it."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "dtx301-otc-deficiency",
+  "drug": "DTX301",
+  "indication": "Ornithine transcarbamylase deficiency",
+  "evidence": "In a placebo-controlled Phase 3 (18 against 19), 24-hour ammonia was 18% lower at week 36 (p=0.018), the first of two primary endpoints. Crises needing hospital: 1 against 5.",
+  "vsStandard": "Given on top of scavenger drugs and diet; use of scavengers fell by 27% on average. Whether patients can stop them is the second endpoint. No comparison with other new drugs.",
+  "mechanism": "Proven: the disease is the lack of one liver enzyme, and liver transplant corrects it. Durability of an AAV8 therapy in the liver is less certain.",
+  "path": "Second endpoint in the first half of 2027, then a filing; approval about late 2028 by my estimate. The company has given no filing date and no FDA agreement was found.",
+  "risk": "A small trial; half the patients had normal ammonia at the start; the second endpoint is open label with no published threshold.",
+  "provesIt": {
+   "event": "Second primary endpoint: patients off scavenger drugs and diet limits up to week 64",
+   "date": "2027-06-30"
+  }
+ }
 }

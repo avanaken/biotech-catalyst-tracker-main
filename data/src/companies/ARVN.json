@@ -2,262 +2,689 @@
  "ticker": "ARVN",
  "name": "Arvinas Inc.",
  "exchange": "NasdaqGS",
- "hq": "United States",
+ "hq": "New Haven, Connecticut",
+ "website": "https://www.arvinas.com",
  "status": "independent",
- "profile": "commercial_stage",
- "oneLiner": "Zaloblideg showed 53% response and 33% complete response in an early T-cell lymphoma subgroup. Later cohorts must establish durability.",
- "whyOnList": "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup.",
+ "statusNote": "Independent. No merger, strategic review or activist campaign was found to 22 Dec 2026. A new chief executive and board chair took office in February 2026. The chief medical officer left on 3 July 2026 and no successor was found. A former head of research at a large neuroscience company joined the board on 2 Dec 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Arvinas makes PROTACs, pills that destroy a disease protein. Its first, the breast cancer drug Veppanu, is sold by Rigel and pays a royalty shared with Pfizer; the lead drug it owns is zaloblideg for lymphoma, in Phase 1.",
+ "whyOnList": "Full review on 22 Dec 2026 of a rough record from 15 Dec. At $6.71 the market value is $439.4M, against $558.9M of cash and securities at 30 Sep 2026 and $46.4M owed to Pfizer. The market therefore values the drugs at about -$93M: it expects the cash to be spent. The model gives the drugs $93.4M (Veppanu $68.1M, luxdegalutamide $41.2M, zaloblideg -$11.1M, ARV-102 -$4.7M) and the shares $9.09 (+35%). Spending outside those drugs has a present value of $912M; after it the value is $3.09 (-54%).",
  "therapeuticAreas": [
-  "Relapsed B-cell and T-cell lymphoma"
+  "Oncology",
+  "Neurology"
  ],
  "market": {
-  "price": 7.04,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 461.12,
-  "sharesBasicM": 65.5,
-  "sharesDilutedM": 65.5,
-  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
-  "cashUSDm": 559,
+  "price": 6.71,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 439.4,
+  "sharesBasicM": 65.485,
+  "sharesDilutedM": 68.834,
+  "sharesNote": "Basic: 65,485,006 common shares at 30 Oct 2026 (10-Q cover). Diluted: plus all 3,348,658 unvested stock units at 30 Sep 2026 = 68.834M. The 8,808,130 options have an average exercise price of $33.05 and had only $0.8M of intrinsic value at 30 Sep, when the shares stood higher; they add nothing at $6.71 (at most about 0.1M shares). No warrants, preferred or convertible shares were found. At-the-market sales since September would not show before the 10-K.",
+  "cashUSDm": 558.9,
   "cashDate": "2026-09-30",
-  "debtUSDm": 0,
-  "debtNote": "",
-  "ltmRevenueUSDm": 2,
-  "runwayGuidance": "Estimated net use of $55M per quarter before new funding. This is a scenario input."
+  "cashNote": "As reported: cash $88.0M, marketable securities $470.4M and restricted cash $0.5M. Nothing is taken off for spending since. No financing or deal after that date was found (filing list read 22 Dec 2026).",
+  "debtUSDm": 46.8,
+  "debtNote": "$46.4M is the liability to Pfizer on the balance sheet at 30 Sep 2026 ($28.2M current, $18.2M later): Arvinas's half of the Veppanu development Pfizer is finishing, booked when the Rigel licence was signed. It is entered here once, as a filed amount owed, and is in neither the yearly spending nor Veppanu's costs. $0.4M is a State of Connecticut loan (3.25%, due September 2028). Rigel repays part of the Pfizer cost; that is in other assets. Left out: lease payments of $8.1M (in the yearly spending) and up to $15.0M contingently due to Yale on product approvals.",
+  "quarterlyOpexUSDm": 59.5,
+  "runwayGuidance": "3 Nov 2026: cash is enough for the plan \"into the second half of 2028\", unchanged since February 2026. Operating cash use was $127.9M in nine months and $10.4M in the third quarter, when the $50.0M approval milestone was collected; without it the quarter used about $60M (my arithmetic).",
+  "ltmRevenueUSDm": 275.3,
+  "consensusPriceTargetUSD": 14,
+  "analystRatingSummary": "StockAnalysis (secondary source, 22 Dec 2026): 15 analysts, average target $14.00. Two targets were cut in early November, to $15 and $13. Revenue of $275.3M over four quarters is nearly all one-off accounting for the Pfizer and Rigel deals; recurring revenue is the royalty, $0.5M in the third quarter."
  },
- "otherAssetsUSDm": 0,
- "otherAssetsNote": "",
+ "otherAssetsUSDm": 20,
+ "otherAssetsNote": "$20M: money Rigel is due to pay Arvinas under the Veppanu licence, weighted for risk. The balance sheet shows $22.6M of contract assets at 30 Sep 2026. The second check read the 10-Q's revenue note again: it books Arvinas's $20.0M share of Rigel's development reimbursement in these balance sheet lines, and the $27.5M added to contract assets in 2026 is that $20.0M plus Arvinas's $7.5M half of the transition payment. The $4.9M taken off since is half of what Rigel has booked as owed ($7.3M and $2.5M). What is left is about $16.3M of reimbursement, paid under yearly limits to 2029 (weighted 95%), and about $6.3M of transition money that depends on work still to be done (weighted 75%). The table of contract assets does not itself name Rigel, so the last step is arithmetic, but it ties to the first decimal. Without it the model value is $8.80. Set against the $46.4M owed to Pfizer, the net amount owed is about $23.8M before weighting. Not valued: tax losses ($533.6M federal, $563.2M state and local, and credits of $44.7M and $22.3M at 31 Dec 2025); the company pays little or no income tax, while the engine taxes each line at 21%. Also at zero: ARV-027 (spinal and bulbar muscular atrophy, healthy volunteers only so far), ARV-6723 (HPK1, first patients in July 2026, no data), ARV-806 (KRAS G12D, trial completed, no own spending on further trials, no partner and no data found), a preclinical pan-KRAS drug, and Rigel's possible foreign sublicences. The first two are too early for a line under the tracker's rule, but their cost is in the yearly spending, so the after-costs value charges them and credits nothing.",
  "thesis": {
   "bull": [
-   "Estimate; early 44% ORR in 9 evaluable T-cell lymphoma patients"
+   "Cash and securities of $558.9M exceed the market value of $439.4M, with almost no borrowings.",
+   "Zaloblideg shrank tumours in 8 of 15 patients with a hard-to-treat T-cell lymphoma, five of them completely, and has Fast Track.",
+   "Partners pay for two drugs: Rigel sells Veppanu and Novartis runs three trials of luxdegalutamide.",
+   "Costs have fallen: research was $159.8M in nine months of 2026 against $224.1M a year earlier."
   ],
   "bear": [
-   "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup."
+   "At the third quarter's pace, spending outside the modelled drugs is about $187M a year, several times what the royalties can bring.",
+   "Veppanu pays Arvinas about 7.5% of sales, and three stronger or earlier rivals were approved between September and November 2026.",
+   "The lymphoma subtype with data has about 1,800 US cases a year; no response rates were given for the larger B-cell uses.",
+   "ARV-102 is still on hold in the US, has slipped by about a year, and a rival drug against the same target failed in Parkinson's disease.",
+   "A shelf for up to $400M, with $200M of at-the-market sales, was filed on 3 Nov 2026."
   ],
-  "keyDebate": "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup."
+  "keyDebate": "Is a company priced below its cash cheap, or will the cash be spent before a drug can pay its way? The model gives $9.09 before the spending and $3.09 after it. The answer turns on whether the mid-2027 lymphoma data are good enough to earn a partner or a higher share price."
  },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Guided for Q4 2026; not found by 22 Dec",
+   "certainty": "guided",
+   "event": "Dose-escalation data for ARV-806 (KRAS G12D), offered for licence",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 25,
+   "winLooksLike": "Responses good enough to bring a partner. The record gives the drug no value.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069464/arvn-20260930.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By about March 2027 (my estimate; last year 24 February)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results: cash, runway and 2027 plan",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Cash near $510M at 31 Dec 2026 and a runway still into the second half of 2028 or later.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+  },
+  {
+   "date": "2027-03-02",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By about March 2027 (estimated)",
+   "certainty": "estimated",
+   "event": "Rigel's fourth-quarter results: first full quarter of Veppanu sales and perhaps 2027 guidance",
+   "assetId": "vepdegestrant-esr1-mutant-er-her2-1",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "Quarterly sales above about $15M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "UK trial application for ARV-102 in PSP",
+   "assetId": "arv-102-parkinson-s-disease-3",
+   "type": "Regulatory filing",
+   "importance": "low",
+   "winLooksLike": "Application filed, and the EU one confirmed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "ARV-027: muscle data in healthy volunteers and first patients with spinal and bulbar muscular atrophy",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Clear loss of the target protein in muscle and a decision to start a registrational trial. The record gives the drug no value.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027 (guided; my window)",
+   "certainty": "guided",
+   "event": "Zaloblideg: more single-drug data in B- and T-cell lymphoma, and first data with glofitamab",
+   "assetId": "arv-393-relapsed-b-cell-and-2",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Responses that last six months or more, numbers in B-cell lymphoma, and a registrational plan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+  },
+  {
+   "date": "2027-07-16",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "16 July 2027 (registry); results later",
+   "certainty": "estimated",
+   "event": "Primary completion of Novartis's Phase 2 of luxdegalutamide with 177Lu-PSMA-617",
+   "assetId": "luxdegalutamide-prostate-cancer-4",
+   "type": "Trial milestone",
+   "importance": "low",
+   "winLooksLike": "Completion on time and a Phase 3 decision.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07047118"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided)",
+   "certainty": "guided",
+   "event": "First dosing of ARV-102 in PSP, in the EU and UK",
+   "assetId": "arv-102-parkinson-s-disease-3",
+   "type": "Trial milestone",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Both authorities allow the trial and the first patient is dosed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "First single-drug data for ARV-6723 (HPK1) in solid tumours",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "Responses without the immune side effects of older drugs. The record gives the drug no value.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+  }
+ ],
  "assets": [
   {
    "id": "vepdegestrant-esr1-mutant-er-her2-1",
-   "drug": "Vepdegestrant (ER PROTAC)",
-   "indication": "ESR1-mutant ER+/HER2- breast cancer",
+   "drug": "Vepdegestrant",
+   "brand": "Veppanu",
+   "codes": "ARV-471, PF-07850327",
+   "indication": "ESR1-mutated ER+/HER2- advanced breast cancer, after at least one line of endocrine therapy",
    "modality": "small molecule",
-   "target": "Estrogen receptor degradation",
-   "mechanism": "Estrogen receptor degradation",
+   "target": "Estrogen receptor (degrader)",
+   "mechanism": "An oral PROTAC: one end holds the estrogen receptor and the other calls in the cell's own disposal system, so the receptor is destroyed instead of blocked.",
    "stage": "Approved",
-   "stageDetail": "",
-   "rights": "Licensed to Rigel in Q2 2026; Arvinas receives royalties (rate not confirmed, assumed low-teens)",
+   "stageDetail": "FDA approval 1 May 2026; launched by Rigel on 13 Aug 2026. Net sales $6.6M to 30 Sep 2026, the only period reported. VERITAC-3 (first line, with palbociclib) will not go beyond its lead-in, and the ribociclib and samuraciclib combination trials were terminated for strategic reasons, so the present label is the only late-stage use being pursued.",
+   "designations": "NCCN Category 2A (8 May 2026). New-chemical-entity exclusivity to 1 May 2031.",
+   "rights": "Rigel holds exclusive worldwide rights from Arvinas and Pfizer (signed 11 May 2026, effective 11 June 2026). Rigel pays tiered royalties from the mid-teens to the mid-twenties per cent, up to $320.0M of milestones ($60.0M regulatory, $260.0M on sales), up to $15.0M for transition work and up to $40.0M of development cost through 2029. Every payment is shared evenly between Arvinas and Pfizer. Rigel sells the drug, Pfizer makes it. Tier thresholds, milestone triggers and the royalty term are redacted.",
    "econType": "royalty",
-   "econNote": "Licensed to Rigel in Q2 2026; Arvinas receives royalties (rate not confirmed, assumed low-teens)",
-   "netMarginPct": 12,
-   "peakSalesUSDm": 400,
-   "peakSalesBasis": "Estimate: ESR1m 2L market analog to elacestrant; consensus Arvinas revenue of $149m in 2030 and $280m in 2032 is consistent with royalties plus pipeline",
-   "currentAnnualSalesUSDm": 20,
-   "launchYear": 2026,
+   "netMarginPct": 7.5,
+   "econNote": "7.5% of end-market sales, my estimate at the modelled sales. The two ends of the royalty range, halved, are about 7.5% and 12.5% (my arithmetic; the filing gives no exact rates). At sales up to $200M most of the royalty should fall in the lower tiers: about 17% blended, 8.5% for Arvinas, less about one point for Yale, which takes a low single-digit royalty. Check: $0.5M of royalty on $6.6M of sales in the third quarter is about 7.6% (6.8% to 8.3% with rounding), before $0.1M for Yale; after Yale about 6%, both figures heavily rounded. That quarter sat in the first tier, so 7.5% needs part of the sales to reach a higher one. Seen from the payer's side, the tracker's Rigel record assumes about 20% in all at $300M of sales, which would be 10% for Arvinas before Yale. With a full 1.5 points for Yale, as the rounded third-quarter figures suggest, the rate would be 7% and the model value $9.03. The old record's 12% needs nearly all sales in the top tier. At 6% of sales the model value is $8.92 a share, at 10% $9.36. Milestones: $19M is Arvinas's half, weighted by my own odds because the engine treats an approved drug as certain: $30M of regulatory payments at 20% (no filing abroad was found) and $130M of sales payments at about 10% (the triggers are secret and sales here peak at $200M). With no milestones $8.91; with the full $160M $10.37.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "$200M, my estimate, half of the old record's $400M. The company counts about 20,000 US patients with ESR1-mutated disease in second line or later. The list price is $29,400 for 30 days; at about seven months of treatment and a quarter off for discounts, a patient brings about $150,000. $200M is about 1,330 patients, 6.7% of the pool. Why no more: three rival approvals came in ten weeks (camizestrant on 4 Sep 2026, imlunestrant with abemaciclib on 18 Sep, giredestrant with everolimus on 16 Nov). The two combinations given after endocrine therapy showed median progression-free survival of about 10 to 11 months, against 5.0 for Veppanu alone (separate trials, not a direct comparison), and camizestrant is used earlier, so some patients will arrive having had such a drug. Yardsticks: Lilly's Inluriyo sold $73M in Q3 2026 and $183M in nine months; if that is about 40% of prescriptions, the whole class sells about $730M a year (rough). The tracker's Rigel record has $250M: it weighs the abemaciclib combination, says the status of camizestrant was not checked and does not mention giredestrant with everolimus, so $200M is the figure on today's facts. At $250M the model value is $9.28 a share, at $400M $9.86, at $100M $8.70. The drug keeps its odds of 100%; a withdrawal would take off its whole value, $0.99 a share.",
+   "currentAnnualSalesUSDm": 26,
+   "launchYear": 2026.6,
    "yearsToPeak": 5,
-   "loeYear": 2040,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "loeYear": 2038,
+   "loeBasis": "Orange Book patents run to 1 Dec 2037 and 30 Jan 2038. An extension could reach 1 May 2040 (14 years from approval) and has been applied for, by the tracker's Rigel record, but is not granted; pending families would run 2040 to 2046. At 2040.3 the model value is $9.18. A small-molecule negotiated Medicare price could start about nine years after approval, so about 2036, for a drug with high Medicare spending; at $200M of sales it is unlikely to be chosen.",
    "remainingDevCostUSDm": 0,
-   "milestonesUSDm": 0,
+   "milestonesUSDm": 19,
+   "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posNextCatalystPct": 100,
-   "posRationale": "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics.",
-   "keyTrial": "",
-   "efficacy": "Estimate: ESR1m 2L market analog to elacestrant; consensus Arvinas revenue of $149m in 2030 and $280m in 2032 is consistent with royalties plus pipeline",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posRationale": "Approved, so 100%. The risk is commercial and sits in peak sales, the royalty rate and the weights on the milestones.",
+   "keyTrial": "VERITAC-2 (NCT05654623): Phase 3, open label, 624 patients (270 with an ESR1 mutation), against fulvestrant.",
+   "efficacy": "With an ESR1 mutation: median progression-free survival 5.0 months against 2.1, hazard ratio 0.57 (95% CI 0.42 to 0.77), response 19% against 4%. Survival immature (16% deaths). All patients together: not significant.",
+   "safety": "Serious adverse reactions 9%, fatal 1.0%, stopped for good 2.9%. QTc prolongation 10% (grade 3 1.6%): an ECG is needed before starting and at about four weeks.",
+   "evidenceGaps": "Royalty tiers, milestone triggers and royalty term; how much of the $6.6M was stocking; sales after 30 Sep 2026; net price; no trial against another oral estrogen-receptor drug.",
+   "nextCatalyst": "First full-quarter sales with Rigel's fourth-quarter results, by about early March 2027.",
+   "competition": "Orserdu (elacestrant), Inluriyo (imlunestrant, alone and with abemaciclib), Etcamah (camizestrant), Wilserdly (giredestrant with everolimus), and fulvestrant with PI3K or AKT drugs. Wilserdly lists at $22,500 a month, Veppanu at $29,400 for 30 days.",
+   "categoryName": "ESR1-mutated ER+/HER2- breast cancer: oral SERDs and degraders",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Orserdu/elacestrant (Menarini Stemline), Inluriyo/imlunestrant (Lilly), Etcamah/camizestrant (AstraZeneca), Wilserdly/giredestrant (Roche), Faslodex/fulvestrant (AstraZeneca)",
    "risks": [
-    "US launch or existing royalty stream. Commercial risk is reflected in modeled sales and retained economics."
+    "Combinations with longer control of the disease take most patients",
+    "Rigel may promote other drugs first, and can end the licence",
+    "Royalties can be reduced and the tiers are not public",
+    "Heart-rhythm monitoring at the start of treatment"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · www.globenewswire.com",
-     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
+     "name": "FDA approval notice for vepdegestrant (VERITAC-2 results)",
+     "date": "2026.05.01",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-vepdegestrant-er-positive-her2-negative-esr1-mutated-advanced-or-metastatic-breast"
     },
     {
-     "name": "Q3 2026 results · ir.arvinas.com",
-     "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2026-financial-results-and/"
+     "name": "Veppanu label (DailyMed)",
+     "date": "2026.06.30",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=484e21ba-8fe1-4c6d-b923-8ba4cf5b2f20"
     },
     {
-     "name": "StockAnalysis ARVN overview and news",
-     "url": "https://stockanalysis.com/stocks/arvn/"
+     "name": "Arvinas 8-K: Rigel licence effective, payments shared evenly with Pfizer",
+     "date": "2026.06.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026043559/arvn-20260611.htm"
     },
     {
-     "name": "Arvinas Q3 2026 earnings release (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
+     "name": "Rigel Form 10-Q, quarter to 30 Sep 2026 (licence terms, milestone split, reimbursement)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
     },
     {
-     "name": "StockAnalysis ARVN statistics",
-     "url": "https://stockanalysis.com/stocks/arvn/statistics/"
+     "name": "Rigel Q3 2026 results release (Veppanu sales)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+    },
+    {
+     "name": "Arvinas Form 10-Q, quarter to 30 Sep 2026 (balance sheet, shares, partners, research cost by programme)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069464/arvn-20260930.htm"
+    },
+    {
+     "name": "Arvinas 2025 Form 10-K (patents, patient numbers, programmes)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026011226/arvn-20251231.htm"
+    },
+    {
+     "name": "FDA Orange Book patents for Veppanu",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=002&Appl_No=219835&Appl_type=N"
+    },
+    {
+     "name": "FDA accelerated approval of camizestrant (search extract)",
+     "date": "2026.09.04",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-camizestrant-cdk46-inhibitor-esr1-mutated-hr-positive-her2-negative"
+    },
+    {
+     "name": "ONS: giredestrant plus everolimus approved (secondary source)",
+     "date": "2026.11.17",
+     "url": "https://www.ons.org/publications-research/voice/news-views/11-2026/fda-approves-giredestrant-combination-everolimus-er-positive-her2-negative-esr1-variant-locally"
+    },
+    {
+     "name": "Lilly Q3 2026 results (Inluriyo sales; search extract)",
+     "date": "2026.10.29",
+     "url": "https://investor.lilly.com/node/55191"
     }
    ]
   },
   {
    "id": "arv-393-relapsed-b-cell-and-2",
-   "drug": "ARV-393 (BCL6 PROTAC)",
-   "indication": "Relapsed B-cell and T-cell lymphoma",
+   "drug": "Zaloblideg",
+   "brand": "none yet",
+   "codes": "ARV-393",
+   "indication": "Relapsed or refractory lymphoma: angioimmunoblastic T-cell type (nTFHL-AI), and large B-cell and follicular lymphoma",
    "modality": "small molecule",
-   "target": "BCL6 degradation",
-   "mechanism": "BCL6 degradation",
+   "target": "BCL6 (degrader)",
+   "mechanism": "An oral PROTAC that destroys BCL6, a protein that keeps certain lymphoma cells growing.",
    "stage": "Phase 1",
-   "stageDetail": "Zaloblideg showed 53% response and 33% complete response in an early T-cell lymphoma subgroup. Later cohorts must establish durability.",
-   "rights": "Wholly owned",
+   "stageDetail": "Phase 1, NCT06393738: recruiting, 329 planned, started September 2024, primary completion estimated December 2028. Alone in B-cell and T-cell lymphoma, and with glofitamab in large B-cell lymphoma. Dose escalation continues. No registrational trial or filing date has been announced.",
+   "designations": "FDA Fast Track for relapsed or refractory nTFHL-AI (3 Dec 2026).",
+   "rights": "Wholly owned, worldwide. No partner.",
    "econType": "owned",
-   "econNote": "Wholly owned",
-   "netMarginPct": 60,
-   "peakSalesUSDm": 1000,
-   "peakSalesBasis": "Estimate; early 44% ORR in 9 evaluable T-cell lymphoma patients",
+   "netMarginPct": 55,
+   "econNote": "55% of sales kept, my estimate for a small product sold by its owner: cost of goods about 8%, a specialist sales and medical team about 28% ($125M at the peak), support trials and expected ex-US partner share about 9%. The old record had 60% on $1,000M; fixed costs weigh more at this size. At 65% the model value is $9.24.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "$450M, my estimate, built from the uses in the trial. (1) T-cell subtype (AITL): about 1,800 US cases a year; I assume half reach a second treatment, 900 patients. At 35% of them and $180,000 net a course (about eight months at $22,500), about 315 patients and $57M, plus about $43M abroad: $100M. Treating every one of the 900 would bring only $162M. (2) Large B-cell lymphoma with a bispecific antibody: about 960 of roughly 8,000 US patients in third line or not fit for intensive second-line care (12%), $173M, plus $77M abroad: $250M. (3) Follicular lymphoma: about 400 US patients (10% of about 4,000 in third line), $72M, plus $28M abroad: $100M. Total about 1,675 US patients a year. The AITL incidence is sourced; the line-of-therapy numbers, shares, price and foreign sales are my estimates. Four fifths of the total rests on B-cell lymphoma, where Arvinas has given no response rates. The old $1,000M was out of reach of the T-cell data it cited. Half: $8.66 a share; $1,000M: $10.14.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2031,
+   "launchYear": 2032,
    "yearsToPeak": 6,
-   "loeYear": 2043,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 400,
+   "loeYear": 2044,
+   "loeBasis": "Patent families run 2042 to 2045. 2044 assumes the compound family at the early end with part of an extension. Not confirmed which family covers the compound.",
+   "remainingDevCostUSDm": 220,
    "milestonesUSDm": 0,
-   "posApprovalPct": 10,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 13,
    "posBaseRatePct": 10,
-   "posNextCatalystPct": 40,
-   "posRationale": "Zaloblideg showed 53% response and 33% complete response in an early T-cell lymphoma subgroup. Later cohorts must establish durability.",
-   "keyTrial": "Zaloblideg monotherapy and combination update",
-   "efficacy": "Zaloblideg showed 53% response and 33% complete response in an early T-cell lymphoma subgroup. Later cohorts must establish durability.",
-   "safety": "",
-   "evidenceGaps": "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup.",
-   "nextCatalyst": "Zaloblideg monotherapy and combination update",
-   "competition": "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup.",
+   "posRationale": "Base rate for Phase 1 about 10%. Up 3 points: eight of 15 evaluable AITL patients responded (53%) and five completely (33%), the drug removed more than 90% of BCL6 in paired biopsies at 25 mg and above, a rival degrader (BMS-986458) reported 65% responses, which supports the target, and Fast Track was granted. Held there because: there was no control group; no duration was given and only five patients were treated for more than 24 weeks; duvelisib, an older drug, showed 62% responses and 51% complete in 37 such patients and is in a Phase 3 trial all the same, so a filing on response rates alone cannot be counted on (my inference); B-cell responses were mentioned with no numbers; and the rival is ahead in B-cell lymphoma. The 13% blends about 22% for the T-cell use (a fifth of sales) and the plain base rate of 10% for the B-cell uses (four fifths), where Arvinas has published no response rate: 12.7%, entered as 13%. The first draft had 15%, with 13% for the B-cell uses; the second check took that uplift out. The decisive next event is mid-2027: response duration, B-cell rates and the first glofitamab combination data, 50% to be good enough to start a registrational trial. At the base rate of 10%: $9.04 a share; at 15%: $9.12; at 24%, the owner's figure: $9.25.",
+   "keyTrial": "NCT06393738: open-label Phase 1, dose escalation and optimisation alone, then with glofitamab in large B-cell lymphoma. 58 patients enrolled at the December 2026 report, 5 to 60 mg once a day.",
+   "efficacy": "nTFHL-AI, 15 evaluable patients: 53% response, 33% complete response (eight and five patients, my arithmetic). Five were treated for more than 24 weeks, three of them still on study. No median duration. Read from a repost of the company release, not the poster.",
+   "safety": "Fatigue 24%. Grade 3 or 4 treatment-related neutropenia 14%, anaemia 7%. The earlier meeting abstract (39 patients) reported two dose-limiting rises in liver enzymes, by the tracker's ASH brief; the December release does not mention them.",
+   "evidenceGaps": "Duration of response; response rates in B-cell lymphoma; earlier treatments; the dose to be taken forward; whether the FDA would accept a single-arm trial.",
+   "nextCatalyst": "More single-drug data and the first glofitamab combination data, both guided for mid-2027.",
+   "competition": "T-cell subtype: duvelisib (Phase 3 TERZO, primary completion February 2028), golidocitinib (Phase 3, November 2027), pralatrexate. BCL6: BMS-986458 (Phase 1/2, 580 planned; 65% response at ASH 2025), TLN-121 (Treeline). B-cell: bispecific antibodies and cell therapies.",
+   "categoryName": "Relapsed lymphoma: BCL6 degraders",
+   "categoryArea": "Oncology",
+   "categoryComparators": "BMS-986458 (Bristol Myers Squibb), TLN-121 (Treeline), duvelisib (Secura Bio), golidocitinib (Dizal), glofitamab and epcoritamab",
    "risks": [
-    "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup."
+    "Responses may be short",
+    "The one subtype with data is too small to carry the drug",
+    "A larger rival is ahead with the same target",
+    "A randomised trial in B-cell lymphoma would need money the company does not have"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · www.globenewswire.com",
-     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
+     "name": "Arvinas release: first zaloblideg data at ASH (Finviz repost; the original refused access)",
+     "date": "2026.12.14",
+     "url": "https://finviz.com/news/433191/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic-type-ntfhl-ai"
     },
     {
-     "name": "Q3 2026 results · ir.arvinas.com",
-     "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2026-financial-results-and/"
+     "name": "OncLive: FDA Fast Track for zaloblideg (secondary source)",
+     "date": "2026.12.03",
+     "url": "https://www.onclive.com/view/fda-grants-fast-track-designation-to-zaloblideg-in-relapsed-refractory-ntfhl-ai"
     },
     {
-     "name": "StockAnalysis ARVN overview and news",
-     "url": "https://stockanalysis.com/stocks/arvn/"
+     "name": "ClinicalTrials.gov NCT06393738 (zaloblideg Phase 1)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06393738"
     },
     {
-     "name": "Arvinas Q3 2026 earnings release (SEC)",
+     "name": "Arvinas Q3 2026 results release (runway, programme timing)",
+     "date": "2026.11.03",
      "url": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
     },
     {
-     "name": "StockAnalysis ARVN statistics",
-     "url": "https://stockanalysis.com/stocks/arvn/statistics/"
+     "name": "Arvinas Form 10-Q, quarter to 30 Sep 2026 (balance sheet, shares, partners, research cost by programme)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069464/arvn-20260930.htm"
+    },
+    {
+     "name": "Arvinas 2025 Form 10-K (patents, patient numbers, programmes)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026011226/arvn-20251231.htm"
+    },
+    {
+     "name": "Blood Advances 2024: pooled pralatrexate analysis (AITL incidence and responses)",
+     "date": "2024.06.01",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11157204"
+    },
+    {
+     "name": "Targeted Oncology: duvelisib in peripheral T-cell lymphoma (secondary source)",
+     "date": "2026.05.06",
+     "url": "https://www.targetedonc.com/view/oral-duvelisib-yields-deep-responses-in-relapsed-refractory-ptcl"
+    },
+    {
+     "name": "Bristol Myers Squibb at ASH 2025: BMS-986458 (search extract)",
+     "date": "2025.12.08",
+     "url": "https://www.businesswire.com/news/home/20251208095739/en/Bristol-Myers-Squibb-Advances-Lymphoma-Research-with-New-Targeted-Protein-Degradation-and-Cell-Therapy-Data-at-ASH-2025"
     }
    ]
   },
   {
    "id": "arv-102-parkinson-s-disease-3",
-   "drug": "ARV-102 (LRRK2 PROTAC)",
-   "indication": "Parkinson's disease / PSP",
+   "drug": "ARV-102",
+   "brand": "none yet",
+   "codes": "ARV-102",
+   "indication": "Progressive supranuclear palsy (PSP); Parkinson's disease has no scheduled trial",
    "modality": "small molecule",
-   "target": "LRRK2 degradation",
-   "mechanism": "LRRK2 degradation",
+   "target": "LRRK2 (degrader)",
+   "mechanism": "An oral PROTAC that enters the brain and destroys LRRK2, a protein tied to lysosome function and, by genetics, to Parkinson's disease and PSP.",
    "stage": "Phase 1",
-   "stageDetail": "",
-   "rights": "Wholly owned; likely needs a partner (assumed 50% share of value)",
+   "stageDetail": "Phase 1 done in healthy volunteers and people with Parkinson's disease. The lead use is now PSP. The FDA has the US application on clinical hold and asked for more information and final long-term primate toxicology; the company says the studies are complete and talks continue. A Phase 1b in PSP is planned in the EU and UK in 2027 (EU application guided for Q4 2026, not confirmed as filed; UK Q1 2027). In March 2026 the start had been guided for Q2 2026.",
+   "designations": "None found.",
+   "rights": "Wholly owned, worldwide. No partner.",
    "econType": "owned",
-   "econNote": "Wholly owned; likely needs a partner (assumed 50% share of value)",
-   "netMarginPct": 50,
-   "peakSalesUSDm": 1500,
-   "peakSalesBasis": "Estimate: Parkinson's disease-modifying analog; no efficacy shown",
+   "netMarginPct": 55,
+   "econNote": "55% of sales kept, my estimate for a specialist neurology product sold by its owner, with a partner abroad. PSP is small enough to launch alone, so the old record's assumed 50% partner split is dropped.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "$500M, my estimate, for PSP only. The company counts 20,000 to 25,000 US patients. At 22,500 and one in six treated, 3,750 patients at $100,000 net bring $375M, plus $125M abroad. The price is my assumption; no treatment that slows PSP is approved. The old $1,500M was a Parkinson's figure: no Parkinson's trial is scheduled, and BIIB122, a rival drug against LRRK2, failed there in May 2026. Twice: $9.34 a share.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2034,
    "yearsToPeak": 6,
    "loeYear": 2044,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 600,
+   "loeBasis": "Granted families run 2041 to 2044, pending ones 2044 to 2045; 2044 assumes a modest extension or a later family.",
+   "remainingDevCostUSDm": 130,
    "milestonesUSDm": 0,
-   "posApprovalPct": 7,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 5,
    "posBaseRatePct": 10,
-   "posNextCatalystPct": 7,
-   "posRationale": "Phase 1 CNS rate cut because of the US clinical hold and delays; EU/UK Phase 1b planned No separate interim event is priced. The next modeled decision is approval.",
-   "keyTrial": "",
-   "efficacy": "Phase 1 CNS rate cut because of the US clinical hold and delays; EU/UK Phase 1b planned",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posRationale": "Base rate for Phase 1 about 10%, halved. Down: the US hold is not lifted and its date and cause are only partly disclosed; no controlled trial has shown a clinical effect; no drug has slowed PSP; and BIIB122 missed every endpoint in 648 people with early Parkinson's. Held at 5% rather than lower because ARV-102 lowered LRRK2 in spinal fluid by about half or more at every dose, deeper than the marker change reported for BIIB122, and was well tolerated for 28 days. The hold is in the odds, not also in the spending. Next event: a European or UK go-ahead and first dosing in 2027, 65%. At 10%: $9.21; with the programme at zero and no cost $9.16.",
+   "keyTrial": "Placebo-controlled 28-day Phase 1 in Parkinson's disease at 20, 40 and 80 mg. The planned PSP Phase 1b is not on a registry that was found.",
+   "efficacy": "Spinal-fluid LRRK2 down about 50% or more at all doses by day 14, held to day 28. In October 2026 the company reported a dose-related gain in an eye-movement measure in 24 patients, with no effect sizes; the study was not designed to test benefit.",
+   "safety": "All events mild in the 28-day study, none serious, no lung-function change. Final long-term primate toxicology is with the FDA question.",
+   "evidenceGaps": "What the FDA needs to lift the hold; whether the EU application was filed; any evidence that lowering LRRK2 slows PSP.",
+   "nextCatalyst": "UK trial application (guided Q1 2027), then first PSP dosing in 2027.",
+   "competition": "PSP: NIO752 (Novartis, tau antisense, Phase 3, 300 patients, primary completion July 2029) and a platform trial (440 patients). LRRK2: BIIB122 (Biogen, Denali), dropped in ordinary Parkinson's, with a carrier study due in the first half of 2027.",
+   "categoryName": "Progressive supranuclear palsy: disease-modifying drugs",
+   "categoryArea": "Neurology",
+   "categoryComparators": "NIO752 (Novartis), BIIB122 (Biogen, Denali; LRRK2 inhibitor in Parkinson's disease)",
    "risks": [
-    "Phase 1 CNS rate cut because of the US clinical hold and delays; EU/UK Phase 1b planned"
+    "The US hold stays",
+    "LRRK2 may not drive PSP",
+    "The start has already slipped by a year",
+    "A tau drug may reach PSP patients first"
    ],
    "sources": [
     {
-     "name": "2026 product or financial update · www.globenewswire.com",
-     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
+     "name": "Arvinas Form 10-Q, quarter to 30 Sep 2026 (balance sheet, shares, partners, research cost by programme)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069464/arvn-20260930.htm"
     },
     {
-     "name": "Q3 2026 results · ir.arvinas.com",
-     "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2026-financial-results-and/"
-    },
-    {
-     "name": "StockAnalysis ARVN overview and news",
-     "url": "https://stockanalysis.com/stocks/arvn/"
-    },
-    {
-     "name": "Arvinas Q3 2026 earnings release (SEC)",
+     "name": "Arvinas Q3 2026 results release (runway, programme timing)",
+     "date": "2026.11.03",
      "url": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
     },
     {
-     "name": "StockAnalysis ARVN statistics",
-     "url": "https://stockanalysis.com/stocks/arvn/statistics/"
+     "name": "Arvinas 2025 Form 10-K (patents, patient numbers, programmes)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026011226/arvn-20251231.htm"
+    },
+    {
+     "name": "Arvinas 8-K: ARV-102 Phase 1 data in Parkinson's disease",
+     "date": "2026.03.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026019026/arvn-20260318.htm"
+    },
+    {
+     "name": "Arvinas release: ARV-102 eye-movement data (Finviz repost)",
+     "date": "2026.10.07",
+     "url": "https://finviz.com/news/399696/arvinas-shares-novel-oculomotor-and-biomarker-data-from-phase-1-clinical-trial-of-arv-102-in-patients-with-parkinsons-disease"
+    },
+    {
+     "name": "Biogen and Denali: BIIB122 missed in Phase 2b LUMA (search extract)",
+     "date": "2026.05.21",
+     "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-and-denali-therapeutics-provide-update-phase-2b-luma"
+    }
+   ]
+  },
+  {
+   "id": "luxdegalutamide-prostate-cancer-4",
+   "drug": "Luxdegalutamide",
+   "brand": "none yet",
+   "codes": "ARV-766, JSB462",
+   "indication": "Metastatic prostate cancer (licensed to Novartis)",
+   "modality": "small molecule",
+   "target": "Androgen receptor (degrader)",
+   "mechanism": "An oral PROTAC that destroys the androgen receptor, including mutated forms that resist today's hormone drugs.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2, run and paid for by Novartis: NCT06991556 with abiraterone in hormone-sensitive disease (168 patients, primary completion 30 Dec 2027), NCT07047118 with 177Lu-PSMA-617 (138 patients, 16 Jul 2027) and NCT07206056 with tulmimetostat (Phase 1/2, 188 patients, November 2029). No Phase 3 found.",
+   "designations": "None found.",
+   "rights": "Novartis holds worldwide rights (licence of April 2024, $150.0M upfront). Up to $1.01B of milestones under the agreement, of which $20.0M was received in 2025, and tiered royalties that can be reduced. None received in 2026. The filings used the same $1.01B before and after the $20.0M, so what remains may be about $0.99B (inference). The royalty rates are not disclosed in what was read.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "10% royalty, my estimate: the rates are not public, and 10% is a middling figure for a drug licensed after Phase 1/2. At 6% the model value is $8.93 a share, at 15% $9.28. Milestones $250M, about a quarter of the maximum, my estimate of what one approved use with sales near the figure here would trigger; the engine weights them by the odds of approval and pays half at launch and half at the peak. The filings size only the total: no single payment or trigger is disclosed, so this share is an estimate and not a filed figure. With none: $8.88. Any small share due to Yale is not deducted because it is not disclosed.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "$1,000M, my estimate; no forecast was found. It stands for about 8,000 patients worldwide a year at about $125,000 net, in one main use, probably with a radioligand or in hormone-sensitive disease. The market is large, but it has cheap generic abiraterone and strong established pills, and a rival degrader from Bristol Myers Squibb (BMS-986365) is already in a trial against standard treatment (NCT06764485, registry read 22 Dec 2026). Half: $8.89; twice: $9.48.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "The composition patent runs to 2040 (10-K). 2042 assumes about two years of a possible five-year extension. The royalty term was not found.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 250,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 18,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Down 7 points: the only activity data are open label (about 42% to 43% of patients with receptor mutations had their PSA fall by half, 2024, read from search extracts); the new trials combine it with other drugs in wider groups where no result has been shown; and Novartis has not announced a Phase 3. At 10%: $8.82; at the base rate of 25%: $9.32. Next: Phase 2 results, from late 2027 on, 45% to lead to a Phase 3.",
+   "keyTrial": "NCT06991556 and NCT07047118 (Phase 2, Novartis).",
+   "efficacy": "2024 Phase 1/2 data in heavily treated patients: PSA down by half or more in about 43% of 47 patients with mutations in the receptor's binding domain (search extract).",
+   "safety": "In 123 treated patients, 7% had a dose cut and 8% stopped because of adverse events (search extract, 2024).",
+   "evidenceGaps": "Royalty rates; next milestone and its trigger; any data from Novartis's trials; Novartis's filing plan.",
+   "nextCatalyst": "Phase 2 primary completions in July and December 2027; results later.",
+   "competition": "Abiraterone, enzalutamide, apalutamide, darolutamide, Pluvicto, and other androgen-receptor degraders in development.",
+   "categoryName": "Metastatic prostate cancer: androgen-receptor degraders",
+   "categoryArea": "Oncology",
+   "categoryComparators": "BMS-986365 (Bristol Myers Squibb), enzalutamide, darolutamide, Pluvicto (Novartis)",
+   "risks": [
+    "Novartis may drop or delay it",
+    "Royalty rates are unknown",
+    "No proof yet beyond patients with receptor mutations"
+   ],
+   "sources": [
+    {
+     "name": "Arvinas Form 10-Q, quarter to 30 Sep 2026 (balance sheet, shares, partners, research cost by programme)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069464/arvn-20260930.htm"
+    },
+    {
+     "name": "Arvinas 2025 Form 10-K (patents, patient numbers, programmes)",
+     "date": "2026.02.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026011226/arvn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06991556 (luxdegalutamide with abiraterone)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06991556"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07047118 (luxdegalutamide with 177Lu-PSMA-617)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07047118"
+    },
+    {
+     "name": "OncLive: ARV-766 in prostate cancer with receptor mutations, 2024 (search extract)",
+     "date": "2024.06.01",
+     "url": "https://onclive.com/view/arv-766-demonstrates-clinical-activity-in-ar-lbd-mutated-metastatic-crpc"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2027-06-30",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "Mid-2027",
-   "certainty": "guided",
-   "event": "Zaloblideg monotherapy and combination update",
-   "assetId": "arv-393-relapsed-b-cell-and-2",
-   "importance": "high",
-   "type": "Clinical update",
-   "posPct": 40,
-   "winLooksLike": "Test durable responses across lymphoma subtypes against available targeted treatments. Check whether benefit extends beyond the small initial subgroup.",
-   "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 42,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $55M per quarter.",
-  "untilYear": 2029.9,
-  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
-  "raiseUSDm": 101,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Latest update is reflected in the lead assumptions. Check the share count and instrument terms against subsequent filings before relying on the model.",
  "sources": [
   {
-   "name": "2026 product or financial update · www.globenewswire.com",
-   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420736/0/en/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic.html"
+   "name": "Arvinas Form 10-Q, quarter to 30 Sep 2026 (balance sheet, shares, partners, research cost by programme)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069464/arvn-20260930.htm"
   },
   {
-   "name": "Q3 2026 results · ir.arvinas.com",
-   "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-reports-third-quarter-2026-financial-results-and/"
-  },
-  {
-   "name": "StockAnalysis ARVN overview and news",
-   "url": "https://stockanalysis.com/stocks/arvn/"
-  },
-  {
-   "name": "Arvinas Q3 2026 earnings release (SEC)",
+   "name": "Arvinas Q3 2026 results release (runway, programme timing)",
+   "date": "2026.11.03",
    "url": "https://www.sec.gov/Archives/edgar/data/0001655759/000162828026069101/q32026earningsrelease.htm"
   },
   {
-   "name": "StockAnalysis ARVN statistics",
-   "url": "https://stockanalysis.com/stocks/arvn/statistics/"
+   "name": "Arvinas Form 10-Q, quarter to 30 Jun 2026 (Pfizer liability, receivables)",
+   "date": "2026.08.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026052554/arvn-20260630.htm"
+  },
+  {
+   "name": "Arvinas 2025 Form 10-K (patents, patient numbers, programmes)",
+   "date": "2026.02.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026011226/arvn-20251231.htm"
+  },
+  {
+   "name": "Arvinas Form S-3 (shelf and at-the-market programme)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026069595/arvinas-sx3.htm"
+  },
+  {
+   "name": "Arvinas 8-K: Rigel licence effective, payments shared evenly with Pfizer",
+   "date": "2026.06.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026043559/arvn-20260611.htm"
+  },
+  {
+   "name": "Rigel Form 10-Q, quarter to 30 Sep 2026 (licence terms, milestone split, reimbursement)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000061/rigl-20260930.htm"
+  },
+  {
+   "name": "Rigel Q3 2026 results release (Veppanu sales)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001034842/000103484226000062/rigl-20261105xex991q32026r.htm"
+  },
+  {
+   "name": "FDA approval notice for vepdegestrant (VERITAC-2 results)",
+   "date": "2026.05.01",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-vepdegestrant-er-positive-her2-negative-esr1-mutated-advanced-or-metastatic-breast"
+  },
+  {
+   "name": "Arvinas release: first zaloblideg data at ASH (Finviz repost; the original refused access)",
+   "date": "2026.12.14",
+   "url": "https://finviz.com/news/433191/arvinas-announces-initial-data-from-phase-1-trial-of-arv-393-zaloblideg-showing-53-orr-and-33-cr-rate-in-patients-with-nodal-t-follicular-helper-cell-lymphoma-of-angioimmunoblastic-type-ntfhl-ai"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06393738 (zaloblideg Phase 1)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06393738"
+  },
+  {
+   "name": "Blood Advances 2024: pooled pralatrexate analysis (AITL incidence and responses)",
+   "date": "2024.06.01",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11157204"
+  },
+  {
+   "name": "Targeted Oncology: duvelisib in peripheral T-cell lymphoma (secondary source)",
+   "date": "2026.05.06",
+   "url": "https://www.targetedonc.com/view/oral-duvelisib-yields-deep-responses-in-relapsed-refractory-ptcl"
+  },
+  {
+   "name": "Biogen and Denali: BIIB122 missed in Phase 2b LUMA (search extract)",
+   "date": "2026.05.21",
+   "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-and-denali-therapeutics-provide-update-phase-2b-luma"
+  },
+  {
+   "name": "Arvinas 8-K: pipeline review, no further own spending on ARV-806 trials",
+   "date": "2026.06.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1655759/000162828026039818/arvn-20260602.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07749586 (ARV-6723 Phase 1/2)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07749586"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06991556 (luxdegalutamide with abiraterone)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06991556"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07047118 (luxdegalutamide with 177Lu-PSMA-617)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07047118"
+  },
+  {
+   "name": "StockAnalysis: ARVN price history and analyst average (secondary source)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/arvn/history/"
   }
  ],
- "_verified": false
+ "researchNotes": "Full review of 22 Dec 2026, replacing a single-pass record of 15 Dec. It rests on two fact files compiled that day and a separate source check. SEC filings were read through a page-reading tool, not as raw text. The zaloblideg figures come from a repost of the company release; the poster was not seen. Items marked \"search extract\" were not opened at the source. Model check (valuation date 2026.9, 12%, tax 21%, price $6.71): Veppanu $68.1M, luxdegalutamide $41.2M, zaloblideg -$11.1M, ARV-102 -$4.7M; drugs $93.4M, plus cash $558.9M and other assets $20.0M, less $46.8M = $625.5M, $9.09 a share (+35%). After costs $3.09 (-54%); stress test $8.47 (+26%); both $2.44 (-64%). The two drugs Arvinas owns come out below zero: the trials the model charges cost more than their risk-weighted sales are worth today. If certain, zaloblideg would be worth $290M and ARV-102 $264M. Sensitivities (model value a share, then after costs). Zaloblideg, the lead owned drug: peak sales halved $8.66 and $2.95; launch a year later $9.01 and $3.06; odds at the Phase 1 base rate of 10% $9.04 and $3.07; certain $13.46 and $4.55; at zero with no cost $9.25 and $3.14. Veppanu: peak halved $8.70 and $2.96; at the old $400M and 12% $10.81 and $3.66. Luxdegalutamide removed $8.49 and $2.89. Every approval certain $20.09 and $6.75. Discount rate 10.5% $9.40 and $3.00, 13.5% $8.83 and $3.18. Yearly spending a fifth higher $2.21 after costs, a fifth lower $3.97, with the raise unchanged. Raise priced at half the share price $1.85; no raise -$4.16. The zaloblideg peak at which the model value equals the price: none, because the other parts are worth more than the price without it; cash would have to be about $395M for the two to meet. After costs the price needs zaloblideg sales of about $6.1 billion at 13% odds. At $450M no odds are enough: certain approval gives $4.55. Profile: clinical stage, 12%. Arvinas has no product sales of its own; Rigel sells Veppanu. The tracker's Protagonist record is commercial stage because royalties on two approved drugs are most of its value. Here the approved drug's royalty is 11% of the value and brought $0.5M in its first quarter, and the plan and the spending are those of a clinical company. At the commercial-stage rate of 10.5% the model value is $9.40 and $3.00 after costs, so the choice does not change the read. Lines. The three old ids are kept. Luxdegalutamide is new: Novartis is running three trials and the filing sizes the milestones, though only in total. The royalty rate, peak sales and $250M of milestones are my estimates, so this $0.60 a share is the softest part of the model value. ARV-027, ARV-6723 and ARV-806 have no line (see other assets). Counted once. The Pfizer liability is in debt only; Rigel's reimbursement and transition money are in other assets only; Veppanu carries no development cost. Milestones are Arvinas's half, after Pfizer. Yale's royalty is in Veppanu's 7.5%. The modelled drugs' outside trial costs are in their development and not in the yearly spending. Leases are in the spending, not debt. Development costs, outside costs only, my estimates. Zaloblideg $220M: the rest of the 329-patient Phase 1 ($65M; $14.4M was spent in nine months of 2026 and it is rising), a single-arm trial of about 125 patients ($25M), a randomised trial of about 400 in B-cell lymphoma ($100M), manufacturing and filing ($30M). ARV-102 $130M: Phase 1b ($25M), a controlled trial of about 400 in PSP ($80M), toxicology and filing ($25M). Launch dates: zaloblideg 2032.0 is a blend of a single-arm T-cell approval in about 2031 and B-cell approval in about 2033; Phase 1 ends in December 2028 and no pivotal trial is announced. ARV-102 2034.0 follows a Phase 1b in 2027 and 2028 and a controlled trial from 2029 to 2032. Luxdegalutamide 2032.5 follows Phase 2 results in 2028 and a Phase 3 to about 2031. The owner's separate valuation (base case $6.08 a share, below the price, where the old record gave $9.30 after costs) uses $558.4M of cash less $47M of spending to the end of 2026 and no debt, a 10% net royalty on $400M of Veppanu sales worth $160M, zaloblideg at $1,125M (about 9,000 courses a year at $125,000), 24% odds and launch in 2031, fixed costs falling from $214M to $172M a year, new shares only if the drug succeeds, and no value for ARV-102. Each difference on today's facts. Direction: the evidence supports the owner's side. The old record charged $42M a year; the accounts show $187M outside the modelled drugs, close to the owner's figure, and the royalty is shared with Pfizer as the owner says. Veppanu: the evidence supports this record. A 10% rate and a $400M peak are too high after a third-quarter royalty of about 7.6% before Yale and three rival approvals in the autumn ($68.1M here against $160M). Zaloblideg patients and price: this record. About 9,000 courses a year is more than the uses under trial can supply (about 1,675 US patients a year here, plus sales abroad, at $180,000 a course against the owner's $125,000), and four fifths even of that rests on B-cell uses with no published response rate. Odds: this record. 24% is about the base rate for a drug in Phase 2, given to one in Phase 1 with 15 evaluable patients; 13% here. Launch: this record. 2031 needs a filing on a single-arm study that is not yet planned; 2032.0 here. Cash and debt: the tracker takes the reported $558.9M and takes nothing off for spending since, and it counts the $46.4M owed to Pfizer, which the owner's file leaves out. Money to be raised: the owner raises it only on success; this record charges $925M on the tracker's rule, which is a convention. The owner's main point, that the value depends on the lymphoma drug, holds: at $1,125M and 24% this record would read $11.63 and $3.94. Both put the shares below today's price once the spending is counted. Consistency with the tracker. Rigel's record has Veppanu at $250M peak and exclusivity to 2038; I use $200M because that record says the status of camizestrant was not checked and does not mention giredestrant with everolimus, and the same 2038. On today's facts the Rigel figure is out of date. That record also assumes Rigel pays about 20% in all at $300M of sales; this one assumes about 17% at $200M, a lower tier. Olema's record gives a sixth entrant to this class $200M. The first-pass row for Arvinas has the old record's inputs ($400M at 12%, $1,000M, $1,500M, 65.5M shares, no debt); it is out of date for the reasons above. The ASH brief quotes the abstract (4 of 9 responding); the December release has 8 of 15. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day and the engine's code; the 10-Q's notes, the third-quarter release and a price history were opened again for this check). One input changed. Zaloblideg's odds fell from 15% to 13%: the draft gave the B-cell uses, four fifths of the modelled sales, 13% although Arvinas has published no response rate for them; at the plain base rate of 10%, with about 22% for the T-cell use, the blend is 12.7%. The model value moved from $9.12 to $9.09 a share and the value after costs from $3.10 to $3.09; the stress test stays at $8.47, because it gives a drug before Phase 3 nothing either way; the stress test after costs moved from $2.40 to $2.44, up because a smaller development charge is dropped with the drug. Kept, each set against the facts: cash of $558.9M as reported, with no financing since; debt of $46.8M, where the Pfizer liability is counted once; 68.834M shares; other assets of $20M, which the 10-Q's revenue note now supports as Rigel's money (see other assets); Veppanu at $200M and 7.5%, against $250M in the tracker's Rigel record, which did not weigh two of the three rival approvals (at $250M the model value would be $9.28); ARV-102 at 5% and $500M; luxdegalutamide at 18%, a 10% royalty, $1,000M and $250M of milestones. For luxdegalutamide the filings support the right itself (up to $1.01B of milestones under the agreement, $20.0M of it received, and tiered royalties) and the registry supports the three trials. The rate, the peak and the share of the milestones counted are estimates, because neither the rates nor the triggers are public, so the line is the softest part of the value: without the milestones the model value is $8.88, without the line $8.49, and the stress test gives it nothing. Spending: $187M a year stands (46.9 - 5.8 - 3.1 - 3.4 - 0.5 + 12.6 = 46.7 a quarter) and leaves out the trial costs charged on the drug lines; the release puts the fall in general costs down to fewer staff, the end of the company's own selling preparations and lower fees, so the quarter is a fair base. The end year stays 2034.0. The rule's date is set by a drug the company owns: the tracker's Voyager record passes over a partner's royalty line that carries more value than the owned drug, and the Biohaven record words the rule as the owned drug that carries the most value. A royalty of about $15M a year at its peak cannot pay for $187M of spending. The raise, rebuilt on the same schedule, is unchanged ($927M, entered as $925M). On the other readings: with Veppanu as the lead drug (to 2028.6, no raise) the value after costs is $4.89; on the rule for companies with drugs on the market, as the Protagonist and Zymeworks records apply it to royalties ($206M a year to 2031.9, raise $450M), it is $2.13. All three are below the price, so the read does not turn on the choice. The profile stays clinical stage: the company books no product sales and its royalty was $0.5M in a quarter that cost $59.5M, while the Protagonist and Zymeworks records are commercial stage because royalties on approved drugs carry most of their value. The head office (10-Q cover) and the website (third-quarter release) were confirmed, and the closing prices quoted in the value case were read again at the price history. Not confirmed from a primary source: the zaloblideg results (a repost of the company's release; the poster was not seen); the approvals of camizestrant and of imlunestrant with abemaciclib and Lilly's sales, read as search extracts, and the giredestrant approval, read at a secondary source; the 2024 luxdegalutamide data; the Novartis royalty rates and the trigger of every milestone, which are not public; whether the EU application for ARV-102 was filed; and the 10-Q after the start of its table of research costs (the discussion of general costs, liquidity and legal proceedings), which did not come through on a second attempt. SEC pages were read through a page-reading tool, not as raw text. Not found and material: royalty tiers and milestone triggers; Novartis's royalty rates; Veppanu sales since September; response duration and B-cell results for zaloblideg; whether the ARV-102 EU application was filed; ARV-806 data, which were due in the fourth quarter of 2026. The later sections of the 10-Q (cash-flow discussion, legal proceedings) could not be read. Share prices before October 2026 were not checked beyond the 52-week range of $6.33 to $14.51.",
+ "valueCase": {
+  "whyCheap": "The shares are at $6.71, near the bottom of a 52-week range of $6.33 to $14.51. They closed at $7.52 on 2 Nov 2026 and $6.55 on 5 Nov, after third-quarter results, a $400M shelf filing and the meeting abstract on zaloblideg; rose to $8.35 on 7 Dec after the Fast Track notice; fell to $7.15 the next day (no cause found); and closed at $7.04 on 14 Dec, the day of the full data, and $6.66 two days later. The market value of $439.4M is $120M below the reported cash. After the $46.4M owed to Pfizer and the money due from Rigel, the market puts the drugs at about -$93M. It expects the cash to go on early drugs that will not repay it.",
+  "marketFears": [
+   "The cash is spent before any owned drug is approved",
+   "Veppanu stays small against combinations that work for longer",
+   "The lymphoma responses do not last, or are limited to a rare subtype",
+   "The US hold on ARV-102 stays",
+   "New shares under the $400M shelf"
+  ],
+  "closesGap": [
+   {
+    "event": "First full quarter of Veppanu sales (estimated)",
+    "date": "2027-03-02"
+   },
+   {
+    "event": "Full-year results: cash and runway (estimated)",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Zaloblideg duration, B-cell and combination data (guided mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "First dosing of ARV-102 in PSP (guided 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Cash falls by about $0.74 a share each quarter in 2027 on my path.",
+   "On the tracker's rule the company needs about $925M more before a drug it owns could pay its way: 138M new shares at today's price, against 68.8M now. The charter allows 200M in all.",
+   "Good zaloblideg data would start larger trials and speed up the spending.",
+   "Four fifths of the lymphoma sales modelled rest on uses with no published response rate."
+  ],
+  "financing": "Cash and securities $558.9M at 30 Sep 2026; no borrowings to speak of; $46.4M owed to Pfizer. The company says cash lasts into the second half of 2028. My path from today's cost base: Q4 2026: use $49M, leaving $510M; 2027: use $203M, leaving $307M; 2028: use $216M, leaving $90M. It would run out about mid-2029, two to four quarters after the company's statement. The gap means the company plans to spend more than it does today: to run out in the third or fourth quarter of 2028 it must use about $62M to $70M a quarter, against about $51M here. That fits its plans for ARV-6723 (499 patients) and ARV-027, and with third-quarter use of about $60M before the one-off receipt. The spending charged here may therefore be low. A $400M shelf with $200M of at-the-market sales was filed on 3 Nov 2026; no sale has been reported.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $9.09 a share (+35%), but $7.73 of it is net cash and the drugs add $1.36. After $187M a year of spending to 2034 and a $925M raise it is $3.09 (-54%); the stress test gives $8.47, and $2.44 with the costs. With spending a fifth lower it is $3.97. So the shares are below the cash and above what the plan leaves. For scale, stopping today would leave about $489M, $7.11 a share, after the Pfizer liability, leases and unpaid bills and before severance and closing costs, plus royalties the model puts at $109M; by the end of 2026 it would be about $6.40. No such plan is announced. A deep cost cut, a partner for zaloblideg, or lasting responses in B-cell lymphoma would change the read."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Vepdegestrant (Veppanu), royalty shared with Pfizer",
+  "reason": "The one approved drug belongs to a licensee, pays Arvinas about 7.5% of sales and faces five rivals in the same use. The drugs Arvinas owns have patents into the 2040s but only early open-label or biomarker data. The PROTAC method is proven to give an approved drug, which counts for something; no owned drug has shown that it helps patients in a controlled trial.",
+  "exclusivityThrough": "2038 (Veppanu); 2044 (zaloblideg, if approved)",
+  "threats": [
+   "Longer-lasting combinations in ESR1-mutated breast cancer",
+   "A larger rival with the same lymphoma target",
+   "Partners decide the fate of two of the four drugs"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 187,
+  "annualBasis": "The rule for companies with no product sales of their own is used, because Arvinas has only a royalty and no selling cost: the rule for marketed drugs would compare a $2M-a-year royalty with the whole cost base and stop after five years, before any owned drug could launch. From the Q3 2026 accounts: research and development $46.9M, less outside costs of the modelled drugs (zaloblideg $5.8M, ARV-102 $3.1M) and of ARV-806 and bavdegalutamide, which are ending ($3.4M and $0.5M) = $34.1M; plus general and administrative $12.6M = $46.7M a quarter, $187M a year. It covers staff ($15.1M a quarter), research not tied to a programme ($9.0M), other research ($2.0M), ARV-027 ($4.7M), ARV-6723 ($3.3M) and overhead. Stock compensation is in it ($5.9M a quarter); without it about $163M, and $3.65 a share after costs. The old record charged $42M. The Pfizer payments are in debt, not here. Interest income ($5.5M in the quarter) is not counted. Research cost by programme was read through a page tool; the second check saw four of its rows again (vepdegestrant nil, ARV-393, ARV-806 and ARV-102), which match. General costs fell by $8.4M on a year earlier through fewer staff, the end of the company's own selling preparations and lower fees (release), so the quarter is taken as a fair base.",
+  "untilYear": 2034,
+  "untilBasis": "Two years after the modelled launch of zaloblideg (2032.0), the lead drug among those Arvinas owns: of its two it has the larger risk-weighted sales value ($59M against $18M for ARV-102), though both are below zero after their trial costs. Veppanu and luxdegalutamide are worth more in the model, but neither can pay for the company: Veppanu's royalty peaks at about $15M a year and Novartis's at about $100M if approved, against $187M of spending. The tracker's Voyager record settles the same question the same way: the date is set by a drug the company owns, although the partner's royalty line there carries more value. The second check tried the two other readings. (1) Veppanu as the lead drug, because its line carries the most value: two years after its launch is 2028.6, the cash lasts that long, nothing is raised, and the value after costs is $4.89. That reading stops the charge about when the company says its cash runs out and leaves no one to run the trials the model keeps to 2032 and 2034. (2) The tracker's rule for companies with drugs on the market, as the Protagonist and Zymeworks records apply it to royalties: the whole cost base, less what the model itself charges, for five years. The calculator gives $206M a year to 2031.9 on a cost base of $222.4M (the third quarter times four, without the two ended programmes), and a cash schedule to that date gives a raise of $450M: $2.13 after costs. Every reading is below the price of $6.71. If the spending stopped at the end of September 2028, with no raise, the value would be $4.55.",
+  "raiseUSDm": 925,
+  "raiseBasis": "From 30 Sep 2026 to 2034 is 7.25 years. Spending in cash $163.4M a year (without stock compensation) = $1,185M; development of zaloblideg and ARV-102, not weighted by odds, $350M; Pfizer and the loan $46.8M: need $1,581M. Against it: cash $558.9M, Rigel's payments $20M and modelled Veppanu royalties to 2033 of $75M = $654M. Shortfall $927M, entered as $925M. Milestones, interest and Novartis royalties are left out. At $6.71 it is 138M new shares, 2.0 times the present count. It is a convention, not a forecast: the charter allows 200M shares in all, so holders would have to approve more. In practice the company would cut the plan, find a partner, or raise after good data. The convention is also kind: new holders pay $6.71 for shares worth $3.09 after the spending. At half the price the value is $1.85.",
+  "_method": "No calculator was used for the figures entered. Third-quarter cost lines less outside costs of modelled and ended programmes; end year from the tracker's launch-plus-two rule; raise from the cash schedule above. The calculator (costgap.js on calc-inputs.json) was run only for the other reading quoted in untilBasis.",
+  "_checkNote": "Kept by the review of 22 Dec 2026: $187M a year to 2034.0 and a raise of $925M. The yearly figure was set against the third-quarter cost lines that an independent checker confirmed at the source the same day (research 46.9, general 12.6) and against the table of research cost by programme: 46.9 - 5.8 (zaloblideg) - 3.1 (ARV-102) - 3.4 (ARV-806) - 0.5 (bavdegalutamide) + 12.6 = 46.7 a quarter. The outside costs of the two modelled drugs are out because the drug lines charge them; those of the two ended programmes are out; the Pfizer liability is in debt and not here; staff, leases and stock compensation are in. The check read the programme table again through the page tool: the rows for vepdegestrant (nil), ARV-393, ARV-806 and ARV-102 came through and match, the others did not come through. The release explains the fall in general costs by fewer staff, the end of the company's own selling preparations and lower fees, so the third quarter is a fair base. More likely low than high: the company says its cash lasts into the second half of 2028, and this path lasts to about mid-2029. The end year follows the rule as the tracker's Voyager and Biohaven records read it, two years after the launch of the lead drug the company owns; the two other readings are in untilBasis with their values ($4.89 and $2.13), and all three are below the price. The cash schedule was rebuilt from the balance sheet of 30 Sep 2026: $163.4M x 7.25 years = $1,185M, plus $350M of development and $46.8M of debt, less cash of $558.9M, $20M due from Rigel and $75M of modelled royalties = $927M, entered as $925M. The engine charges the yearly spending from the valuation date, so the weeks between the balance sheet and that date are counted in the raise but taken off neither the cash nor the value, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "arv-393-relapsed-b-cell-and-2",
+  "drug": "Zaloblideg (ARV-393)",
+  "indication": "Relapsed or refractory nTFHL-AI and B-cell lymphoma",
+  "evidence": "Open-label Phase 1: 53% response and 33% complete response in 15 evaluable patients with one T-cell subtype. Five were treated for more than 24 weeks. No B-cell rates.",
+  "vsStandard": "Duvelisib showed 62% response and 51% complete response in 37 such patients in Phase 2, with more serious side effects. No direct comparison.",
+  "mechanism": "Destroying BCL6 has produced responses for two different drugs, this one and BMS-986458.",
+  "path": "Phase 1 to December 2028. A single-arm trial in the T-cell subtype and a randomised trial in B-cell lymphoma are my assumptions; neither is announced.",
+  "risk": "Responses may be short, and the proven subtype is small.",
+  "provesIt": {
+   "event": "Duration, B-cell and glofitamab combination data (guided mid-2027)",
+   "date": "2027-06-30"
+  }
+ }
 }
