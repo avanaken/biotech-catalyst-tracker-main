@@ -1753,6 +1753,30 @@
    "week52Low": 6.1,
    "name": "Atrium Therapeutics, Inc.",
    "exchange": "NasdaqGS"
+  },
+  "ONC": {
+   "price": 447.76,
+   "date": "2026-12-21",
+   "week52High": 457.8,
+   "week52Low": 253.948,
+   "name": "BeOne Medicines AG",
+   "exchange": "NasdaqGS"
+  },
+  "SRPT": {
+   "price": 13.6,
+   "date": "2026-12-21",
+   "week52High": 24.68,
+   "week52Low": 12.89,
+   "name": "Sarepta Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "VYGR": {
+   "price": 1.04,
+   "date": "2026-12-21",
+   "week52High": 5.48,
+   "week52Low": 0.95,
+   "name": "Voyager Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
   }
  },
  "categoryMap": {
@@ -2065,6 +2089,9 @@
   "ZLAB",
   "ZVRA",
   "ZYME",
-  "RNA"
+  "RNA",
+  "ONC",
+  "SRPT",
+  "VYGR"
  ]
 }

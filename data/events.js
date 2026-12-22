@@ -1395,8 +1395,8 @@ window.BT.events = [
    {
     "drug": "Zanubrutinib with rituximab (MANGROVE)",
     "owner": "BeOne Medicines",
-    "ticker": "",
-    "tracked": "",
+    "ticker": "ONC",
+    "tracked": "researched",
     "setting": "Untreated mantle cell lymphoma in older patients",
     "presentations": [
      {
@@ -1893,8 +1893,8 @@ window.BT.events = [
    {
     "drug": "Tacabrutideg (BGB-16673)",
     "owner": "BeOne Medicines",
-    "ticker": "",
-    "tracked": "",
+    "ticker": "ONC",
+    "tracked": "researched",
     "setting": "Relapsed or refractory CLL (BTK degrader)",
     "presentations": [
      {
