@@ -1,0 +1,1044 @@
+{
+ "ticker": "BHVN",
+ "name": "Biohaven Ltd.",
+ "exchange": "NYSE",
+ "hq": "New Haven, Connecticut",
+ "website": "https://www.biohaven.com",
+ "status": "independent",
+ "statusNote": "Independent. Incorporated in the British Virgin Islands and spun out in 2022 when Pfizer bought the earlier Biohaven. No merger, tender offer or strategic review was found in the SEC filing list to 22 Dec 2026. An entity affiliated with a director bought 1,250,000 shares on 4, 7 and 8 Dec 2026 at average prices of $14.24, $14.91 and $14.62, and then held 7,500,000, about 5% of the shares.",
+ "profile": "clinical_stage",
+ "oneLiner": "Biohaven has no product on the market. Troriluzole for spinocerebellar ataxia is before the FDA for the second time, with an advisory committee on 8 Feb 2027; its epilepsy drug opakalim is licensed to SK Biopharmaceuticals; and BHV-1300, which clears IgG antibodies through the liver, is in Phase 3 in Graves' disease.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $13.38 the market value is $2,021M on 151.06M shares, or $2,089M on 156.12M diluted. Add $295M for the notes, take off $594M of cash and $40.1M for the last SK payment, and the market pays about $1,750M for the drugs before any uncharged running costs. The model gives them $599M (troriluzole $308M, opakalim $84M, BHV-1300 $135M, BHV-1400 $83M, BHV-8000 -$5M and BHV-1530 -$5M). The running costs the lines leave out, charged to 2029.3, have a present value of $714M. The model value is $6.01 a share (-55%), $3.34 after those costs and a raise of about $670M, and $1.43 if no shares are sold. Two events fall within about three months: the RISE 3 epilepsy result and the FDA decision on troriluzole.",
+ "therapeuticAreas": [
+  "Neurology",
+  "Immunology",
+  "Oncology"
+ ],
+ "market": {
+  "price": 13.38,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 2021.2,
+  "sharesBasicM": 151.06,
+  "sharesDilutedM": 156.12,
+  "sharesNote": "Basic: 151,058,781 common shares at 26 Oct 2026 (Q3 10-Q cover). Diluted 156.12M: plus 888,236 unvested stock units, plus about 4.18M shares for options by the treasury-stock method. The 20,264,906 options at 30 Sep 2026 have an average exercise price of $18.70, but the 10-Q gives $55.762M of value in those below the market price; divided by that day's close of $13.35 (Yahoo) that is 4.18M net shares, and the close of 21 Dec, $13.38, is almost the same. No warrants, preferred shares or convertible debt. At-the-market sales since 30 Sep, if any, would not show until the 10-K. Up to 381,912 shares may go to a licensor on milestones; not counted.",
+  "cashUSDm": 594,
+  "cashDate": "2026-09-30",
+  "cashNote": "$594.0M = $164.0M of cash, marketable securities and restricted cash at 30 Sep 2026 (Q3 release; $2.9M of it restricted) + $80.0M received from Ono on 20 Oct 2026 + $350.0M received from SK Biopharmaceuticals on 3 Dec 2026. Both came after the balance sheet date and neither is in the $164.0M. The tracker does not deduct cash used since; operations used $106.9M in Q3, so roughly $500M is likely to be on hand now (my estimate). The repayment of some pre-closing costs by SK is not sized and not counted. A low single-digit share of the Ono payment may be owed to Yale (a few million dollars; not deducted). Tax on the upfronts is not disclosed.",
+  "debtUSDm": 295,
+  "debtNote": "$295M: my estimate of the present value, at the model's 12%, of everything the notes require. They were sold in April 2025 to an affiliate of Oberland Capital for $250.0M and are the only borrowing; the accounts carry them at a fair value of $264.3M (at that figure the model value is $6.21 a share). The terms make one capped sum, paid in several ways: 6.25% of troriluzole's net sales each quarter; $87.5M (35% of the principal) in instalments to 31 Dec 2030 once the FDA or EMA first approves any company product, opakalim under SK included; a payment on 31 Dec 2030 that brings the total paid to $250M (the approval payment counts toward it only if troriluzole is approved); and after that date the rest of a total of 1.60 to 1.95 times the principal if at least half of it had been paid by then (1.95 times, $487.5M, on the model's sales), or 2.10 times ($525.0M) if less, due by 28 Apr 2035, or by 28 Apr 2033 if nothing is approved by the end of 2030 (2.25 times, $562.5M, if paid after April 2033). Because the total is capped, what troriluzole pays does not add to it; it only brings the payments forward. Present value by case: nothing approved ($250M at the end of 2030 and $275M in April 2033) $290M; opakalim alone approved $288M; troriluzole approved $279M to $328M. In that last case the model's sales pay $127.0M, 51% of the principal, by the end of 2030, right at the line between the two multiples: the low figure has 1.95 times, the 6.25% rate unchanged and about $105M left to fall due in April 2035; the high one has 2.10 times paid within two years of that date at the raised rate the agreement then allows. Weighted by the model's odds, with the middle of that range for troriluzole, the three cases come to $294.9M, entered as $295M. The whole sum is here and nowhere else: troriluzole's margin and the costs of troriluzole and opakalim carry none of it. The first draft entered the $250M principal, took 6.25 points off troriluzole's margin as well and charged the approval payment in two lines' costs: about $329M in expectation, but $402M if troriluzole is approved and $250M if nothing is. At $280M the model value is $6.11 and at $330M $5.79. Early repayment today would cost 175%, $437.5M ($5.10). A going-concern note in the 2026 audit, due 1 Mar 2027, would breach the notes. Two further tranches lapsed unused on 30 Jun 2026. Leases of $36.2M are not counted.",
+  "quarterlyOpexUSDm": 126.4,
+  "runwayGuidance": "29 Oct 2026 (Q3 10-Q): cash plus the upfront payments from the new licences is expected to last at least one year. No later year or quarter is given.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 25.13,
+  "analystRatingSummary": "Average target $25.13 from a data service (November 2026; secondary source, not checked). The same service showed revenue forecasts of $170.7M in 2028, $769.3M in 2030 and $1,992.5M in 2032, which assume several approvals."
+ },
+ "otherAssetsUSDm": 40.1,
+ "otherAssetsNote": "$40.1M: the last $50M of SK's $400M upfront fee, due on the first business day one year after closing (about 3 Dec 2027), weighted 90% and discounted at 12% for a year. The licence calls the fee non-creditable and non-refundable and sets no condition on the second instalment (section 7.1), and nothing ties it to the hold or to RISE 3. It is weighted because SK may end the licence at will on notice (section 13.2; the period is redacted) and the survival clause keeps payments \"accrued\" before termination (section 13.11): an instalment that has not yet fallen due could be argued not to have accrued, though the wording of section 7.1 points the other way. Counted in full it would be $44.5M (model value $6.04). It is counted before tax, as the $350M is: this year's losses should cover the income, but no filing says so. What Biohaven may owe SK for trial overruns and the hold, up to $50M, can be netted against it; that is charged in opakalim's costs, not here. Not counted: a royalty from Pfizer on US sales of its two migraine drugs above $5.25B a year (up to $400M a year, to 2040), because Pfizer's Nurtec sold about $547M worldwide in Q3 2026 (secondary source), far below that; and tax losses, which the tracker does not value (the valuation allowance was $313.4M at 31 Dec 2025; the effective tax rate in 2025 was 0.2%).",
+ "thesis": {
+  "bull": [
+   "Two decisive events fall within about three months: RISE 3 in focal epilepsy and the FDA decision on troriluzole, which would be the first approved medicine for a progressive disease with about 15,000 US patients.",
+   "Licences signed in August and October 2026 brought in $430M in cash, with $50M more due in December 2027, and moved most of the cost of the epilepsy programme to SK Biopharmaceuticals.",
+   "BHV-1300 cut IgG by up to 87% in volunteers, and lowering IgG is known to work in Graves' disease.",
+   "BHV-1530 shrank tumours in 6 of the first 10 patients with FGFR3 changes at active doses, with only mild side effects."
+  ],
+  "bear": [
+   "Troriluzole failed both randomised comparisons and was turned down in November 2025; the resubmission holds new analyses, not a new trial.",
+   "Opakalim is under a partial FDA hold, has no controlled epilepsy result, failed in bipolar disorder and depression, and follows a rival of the same class with an FDA date in September 2027.",
+   "Operations used $106.9M in Q3 2026; at that rate the $594M and SK's last $50M run out about the first quarter of 2028.",
+   "The notes, sold for $250M, must return $487.5M to $525M in all, whatever the drugs sell; $250M of it is due by the end of 2030.",
+   "The lead degrader went to Phase 3 with hormone data from three patients, behind two larger companies."
+  ],
+  "keyDebate": "The market pays about $1,750M for the drugs against $599M in the model. Two good results would not close the gap on their own: with troriluzole approved and RISE 3 positive the model value is $9.76 ($6.58 after costs); with both failing it is $3.14 ($1.20 after costs). The rest would have to come from BHV-1300 or from larger products than modelled."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Guided for 2H 2026; no result found by 22 Dec 2026 (my window allows a slip into Q1 2027)",
+   "certainty": "guided",
+   "event": "RISE 3 topline: opakalim 50 mg and 75 mg against placebo in focal epilepsy, change in seizure frequency",
+   "assetId": "opakalim-focal-epilepsy",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Both doses beat placebo with a placebo-adjusted fall in seizures near the 35 to 43 points azetukalner showed at its top dose, and few patients stopping for dizziness.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000093/a2026q3bhvnearningsprex991.htm"
+  },
+  {
+   "date": "2027-02-08",
+   "windowEnd": "2027-02-08",
+   "dateLabel": "8 Feb 2027",
+   "certainty": "fixed",
+   "event": "FDA advisory committee on troriluzole in spinocerebellar ataxia (NDA 210862)",
+   "assetId": "troriluzole-spinocerebellar-ataxia",
+   "type": "Regulatory meeting",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "A clear majority says the external-control study and the new analyses show a benefit, in spite of the missed Phase 3.",
+   "sourceUrl": "https://www.federalregister.gov/documents/full_text/text/2026/12/15/2026-25515.txt"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (exact day not disclosed)",
+   "certainty": "guided",
+   "event": "FDA decision on troriluzole (second review)",
+   "assetId": "troriluzole-spinocerebellar-ataxia",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Full approval in all types of spinocerebellar ataxia, not only type 3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm"
+  },
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-03-01",
+   "dateLabel": "1 Mar 2027 (deadline for the audited accounts under the notes)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results and audited accounts: cash at 31 Dec 2026, how the SK and Ono money is booked, and whether the audit carries a going-concern note",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "A clean audit opinion and cash close to $500M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/bhvn-20260930.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (my window; the company said in the coming weeks on 29 Oct 2026)",
+   "certainty": "estimated",
+   "event": "Metabolite studies on opakalim and the FDA's answer on the partial hold",
+   "assetId": "opakalim-focal-epilepsy",
+   "type": "Regulatory",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "The hold is lifted and RISE 2 enrols again.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000099/ex991skclosingpr.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Guided for 4Q 2026; start not confirmed, my window to mid-2027",
+   "certainty": "estimated",
+   "event": "First patient in the BHV-1400 Phase 3 in IgA nephropathy",
+   "assetId": "bhv-1400-iga-nephropathy",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "The trial opens on a urine-protein endpoint the FDA accepts for accelerated approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000093/a2026q3bhvnearningsprex991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "As early as 1H 2027 (guided)",
+   "certainty": "guided",
+   "event": "Start of the BHV-1530 pivotal study in FGFR3-altered urothelial cancer",
+   "assetId": "bhv-1530-fgfr3-urothelial",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "A single-arm or randomised design agreed with the FDA for accelerated approval.",
+   "sourceUrl": "https://finviz.com/news/425107/"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Primary completion August 2027 on the registry; my window runs to mid-2028, because the trial was still recruiting on 20 Nov 2026 and follows patients for up to 48 weeks",
+   "certainty": "estimated",
+   "event": "BHV-8000 Phase 2/3 result in early Parkinson's disease: time to worsening on MDS-UPDRS Part II",
+   "assetId": "bhv-8000-early-parkinsons",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 12,
+   "winLooksLike": "A clear delay in worsening at either dose against placebo, with no infection or clotting signal.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06976268"
+  },
+  {
+   "date": "2027-09-17",
+   "windowEnd": "2027-09-17",
+   "dateLabel": "17 Sep 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on azetukalner (Xenon), the Kv7 drug ahead of opakalim",
+   "assetId": "opakalim-focal-epilepsy",
+   "type": "Competitor decision",
+   "importance": "low",
+   "winLooksLike": "For opakalim: approval confirms that the FDA accepts the mechanism, but gives the rival a lead of about two years.",
+   "sourceUrl": "https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date"
+  },
+  {
+   "date": "2027-10-08",
+   "windowEnd": "2027-10-08",
+   "dateLabel": "Within a year of 8 Oct 2026 (company expectation)",
+   "certainty": "guided",
+   "event": "Ono decides whether to continue after stability tests; $20M is due if it does",
+   "assetId": "bhv-1300-graves-disease",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "Ono continues and pays $20M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000080/bhvn-20261008.htm"
+  },
+  {
+   "date": "2027-12-03",
+   "windowEnd": "2027-12-03",
+   "dateLabel": "About 3 Dec 2027",
+   "certainty": "fixed",
+   "event": "SK Biopharmaceuticals pays the last $50M of the upfront fee",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "winLooksLike": "Paid in full, with no reduction for trial overruns or the cost of answering the hold.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000099/ex991skclosingpr.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided; moved from 2H 2026)",
+   "certainty": "guided",
+   "event": "Taldefgrobep alfa Phase 2 topline in obesity (no drug line in the model)",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "low",
+   "posPct": 30,
+   "winLooksLike": "Weight loss with muscle kept, alone or with a GLP-1 medicine, good enough for a partner to pay for the next trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000093/a2026q3bhvnearningsprex991.htm"
+  },
+  {
+   "date": "2028-01-31",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Primary completion January 2028 (registry); results in the first half of 2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "BHV-1300 Phase 3 in Graves' disease: normal thyroid hormones off antithyroid drugs at week 26",
+   "assetId": "bhv-1300-graves-disease",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A clear win over placebo at a response rate close to imeroprubart's, with no liver or infection signal.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07661056"
+  }
+ ],
+ "assets": [
+  {
+   "id": "troriluzole-spinocerebellar-ataxia",
+   "drug": "Troriluzole",
+   "brand": "Vyglxia (proposed)",
+   "codes": "BHV-4157",
+   "indication": "Spinocerebellar ataxia (SCA), all types, adults",
+   "modality": "small molecule (oral)",
+   "target": "Glutamate signalling (prodrug of riluzole)",
+   "mechanism": "A tablet taken once a day that the body turns into riluzole, the older ALS medicine. It is meant to lower excess glutamate, which is thought to damage the cerebellum.",
+   "stage": "Filed",
+   "stageDetail": "Filed, second review. The FDA refused to file the first application in July 2023. A second application, resting on a comparison with external controls (206-RWE), was accepted in February 2025 with priority review and turned down in a complete response letter of 4 Nov 2025. As the company describes it, the letter named bias, design flaws, lack of prespecification and unmeasured confounding in that study. The company resubmitted; the FDA accepted it as a complete response (disclosed 22 Oct 2026), with a goal date in the first quarter of 2027 (no exact day given). The new part is described only as \"new positive supportive analyses\". An advisory committee meets on 8 Feb 2027.",
+   "designations": "FDA Fast Track and Orphan Drug; EMA Orphan. The European application was withdrawn in March 2025 over new-active-substance status.",
+   "rights": "Owned worldwide. Owes low single-digit royalties to Yale and to ALS Biopharma and up to $6M of regulatory milestones (Yale $2M, ALS Biopharma $4M). The noteholders take 6.25% of net sales until their capped sum is paid; that sum is counted in debt, not in this line.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate. About 65% for a rare-disease tablet sold by the company's own small neurology force, less about 5 points for two low single-digit royalties = 60%. The noteholders' 6.25% of sales is not taken off: it is one of the ways their capped sum is paid, and the whole of that sum is in debt. The first draft took it off here as well (54%). Development of $17M = $15M for the review, supply and follow-up work, plus 40% (the odds) of $6M of Yale and ALS Biopharma milestones. The engine does not weight a filed drug's cost, so the odds are applied here. The $87.5M the noteholders are due after a first approval is part of their capped sum and is in debt, not here (the first draft charged it here, $45M in all).",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "My estimate; no price is known. The 10-K gives about 15,000 people with SCA in the US and 24,000 in Europe and the UK. US: about 60% diagnosed and still able to walk with some help (9,000), about 30% on drug at peak after insurers' limits and drop-outs (2,700), at about $185,000 net a year = $500M. The price is set at half the $370,000 list price of Skyclarys in Friedreich ataxia, because the evidence is weaker. Nothing is counted for Europe, where the application was withdrawn. Some analysts are reported to project more than $1B (trade press). At half ($250M) the model value is $4.97 ($2.52 after costs); at twice ($1,000M) $8.09 ($5.10 after costs).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.3,
+   "yearsToPeak": 5,
+   "loeYear": 2036.1,
+   "loeBasis": "Launch 2027.3, just after the goal date. The compound patent (US 10,485,791) runs to February 2036 before any extension. Orphan exclusivity would end about March 2034, seven years after an approval in early 2027. A formulation patent runs to November 2038 and an SCA3 use patent to May 2043 if granted; neither is relied on. A patent-term extension of up to five years is possible but not certain: to 2041.1 the model value is $6.76 ($3.96 after costs). As an orphan drug for one disease it is outside Medicare negotiation.",
+   "remainingDevCostUSDm": 17,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 90,
+   "posRationale": "Filed base about 90%. Down 50 points. Both randomised comparisons failed: Study 206 (48 weeks) gave f-SARA scores of 5.1 against 5.2 on placebo (n=213), and Study 201 (8 weeks) had p=0.52. The case rests on 206-RWE, a three-year comparison with matched external controls, which the FDA has already turned down once for its design, and no new controlled trial has been run. What keeps it at 40%: no approved treatment, a signal in type 3 (difference -0.56, p=0.0450, post hoc), fewer falls, a clean record in about 2,000 people, and an advisory committee where the new analyses can be argued. The first-pass screen had 78%, which gives too little weight to the failed trials. With approval certain $9.10 ($5.99 after costs); refused $3.95 ($1.75 after costs).",
+   "keyTrial": "Study 206 (NCT03701399): 48-week randomised, placebo-controlled Phase 3, 299 enrolled, primary endpoint change in f-SARA. 206-RWE (NCT06529146): treated patients followed for three years against matched external controls, 909 in the registry entry.",
+   "efficacy": "Study 206 missed: 5.1 against 5.2 (n=213). In SCA3 (41% of patients), post hoc, -0.56 (95% CI -1.11 to -0.01, p=0.0450). Falls about 53% lower (p=0.005). 206-RWE: company reports 50% to 70% slower decline, or 1.5 to 2.2 years, over three years; 63 treated patients completed three years; odds ratio 4.1 (95% CI 2.1 to 8.1) for a two-point worsening in a sensitivity analysis.",
+   "safety": "About 2,000 people dosed across studies. Riluzole itself carries warnings on liver enzymes and low white cells, so monitoring is likely (general knowledge, not from the fact files).",
+   "evidenceGaps": "What the new analyses are; the exact goal date; the planned price; diagnosed and treated patient numbers; how many people are in expanded access.",
+   "nextCatalyst": "Advisory committee 8 Feb 2027; FDA decision in Q1 2027.",
+   "competition": "No approved treatment. VO659 (Vico) is in Phase 1/2 in SCA1 and SCA3; levacetylleucine (IntraBio) is in Phase 3 in CACNA1A disorders including SCA6; rovatirelin (Kissei) has a new Phase 3 in Japan (trade press). Generic riluzole is sold cheaply and could be used in its place.",
+   "categoryName": "Spinocerebellar ataxia",
+   "categoryArea": "Neurology",
+   "categoryComparators": "No approved treatment; generic riluzole off label; VO659 (Vico), levacetylleucine (IntraBio)",
+   "risks": [
+    "The committee or the FDA again rejects the external-control evidence",
+    "A label limited to type 3, 30% to 50% of patients",
+    "Insurers refuse a high price for a prodrug of a cheap generic",
+    "Approval starts $87.5M of instalments to the noteholders, who also take 6.25% of sales until their capped sum is paid"
+   ],
+   "sources": [
+    {
+     "name": "Biohaven 2025 Form 10-K (trial results, patents, patient numbers)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000020/bhvn-20251231.htm"
+    },
+    {
+     "name": "Biohaven 8-K: FDA accepts the troriluzole resubmission",
+     "date": "2026.10.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm"
+    },
+    {
+     "name": "Federal Register: FDA advisory committee on troriluzole, NDA 210862, 8 Feb 2027",
+     "date": "2026.12.15",
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/15/2026-25515.txt"
+    },
+    {
+     "name": "NeurologyLive: troriluzole resubmission accepted (trade press)",
+     "date": "2026.10.22",
+     "url": "https://www.neurologylive.com/view/fda-accepts-troriluzole-nda-resubmission-spinocerebellar-ataxia"
+    },
+    {
+     "name": "Note purchase agreement with the Oberland affiliate (10-Q exhibit 10.1)",
+     "date": "2025.04.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597925000026/exhibit101notepurchaseagre.htm"
+    },
+    {
+     "name": "Biohaven Q3 2026 Form 10-Q (balance sheet, notes payable, shares, agreements)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/bhvn-20260930.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03701399 (Study 206, troriluzole)",
+     "date": "2026.11.12",
+     "url": "https://clinicaltrials.gov/study/NCT03701399"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06529146 (206-RWE, troriluzole against external controls)",
+     "date": "2026.10.29",
+     "url": "https://clinicaltrials.gov/study/NCT06529146"
+    },
+    {
+     "name": "BioPharma Dive: troriluzole resubmission; some analysts project more than $1B (trade press; October 2026, day not checked)",
+     "date": "2026.10",
+     "url": "https://www.biopharmadive.com/news/biohaven-troriluzole-vyglxia-sca-fda-accept-application/833703/"
+    },
+    {
+     "name": "Drug Discovery Trends: Skyclarys priced at $370,000 a year (trade press; search extract; 2023, month not checked)",
+     "date": "2023",
+     "url": "https://www.drugdiscoverytrends.com/reata-sets-370000-annual-cost-for-new-nerve-disorder-drug/"
+    }
+   ]
+  },
+  {
+   "id": "opakalim-focal-epilepsy",
+   "drug": "Opakalim",
+   "brand": "none yet",
+   "codes": "BHV-7000",
+   "indication": "Focal onset seizures in adults, add-on treatment",
+   "modality": "small molecule (oral)",
+   "target": "Kv7.2/7.3 potassium channels",
+   "mechanism": "Opens Kv7.2/7.3 potassium channels, which calms over-active nerve cells. The mechanism is proven in epilepsy by ezogabine (withdrawn) and azetukalner.",
+   "stage": "Phase 3",
+   "stageDetail": "Two placebo-controlled trials meant to support approval (registered as Phase 2/3). RISE 3 (50 and 75 mg, 390 planned) finished enrolling in June 2026; its result was guided for the second half of 2026 and had not been found by 22 Dec 2026. RISE 2 (390 planned) is short of its number: since 4 Sep 2026 an FDA partial hold stops new enrolment because there is too little information on a metabolite (M250) seen in rodents. More than 600 randomised patients stay on treatment. The hold was still in force on 3 Dec 2026.",
+   "designations": "None found.",
+   "rights": "Licensed worldwide to SK Biopharmaceuticals (signed 26 Aug, closed 3 Dec 2026). Biohaven has received $350M; $50M follows about 3 Dec 2027; up to $150M more on two US regulatory events (events and split redacted); royalties from the mid-teens to the low twenties in the US and mid-single digits elsewhere. SK took over up to $245M of milestones and the royalty owed to Knopp. Biohaven still runs RISE 2 and RISE 3 and files the US application. SK can end the licence at will on notice (the period is redacted).",
+   "econType": "royalty",
+   "netMarginPct": 14,
+   "econNote": "Royalty, before tax. The tiers are redacted. I use 16% on US sales and 5% elsewhere: (900 x 16% + 200 x 5%) / 1,100 = 14%. The lowest US tier, \"mid-teens\", applies to the first sales of each year, so it sets the rate through the launch years, and only the top slice of a peak year would earn more. The first draft used 17% in every year (15% overall). The royalty lasts ten years from first sale or to the end of the patents, whichever is later. Generic entry, price cuts and third-party licences can reduce it. The noteholders' 6.25% applies to troriluzole only. Development of $50M = the full $50M cap on what Biohaven may owe for half of the RISE 2 overruns and half of the hold work (SK pays the rest of the plan). The noteholders' $87.5M, which an approval of opakalim would also trigger if troriluzole had been refused, is in debt and not here (the first draft charged part of it here, $71M in all).",
+   "peakSalesUSDm": 1100,
+   "peakSalesBasis": "My estimate. The tracker's Xenon record takes 1.8M US adults with focal seizures, 35% uncontrolled (630,000), and about $17,000 net a year. Opakalim would be the second Kv7 drug, about two years behind azetukalner: 8.4% of the 630,000, about 53,000 patients, = $900M in the US, plus $200M elsewhere = $1,100M, against $1,600M for azetukalner in that record. The tracker's Praxis and Rapport records take 50,000 and 72,000 US patients for their own epilepsy drugs. SK already sells Xcopri in the US, guided to $550M to $580M in 2026 (press). The first-pass screen's $2,500M would make it one of the largest branded epilepsy drugs.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030,
+   "yearsToPeak": 6,
+   "loeYear": 2039.2,
+   "loeBasis": "Launch 2030.0: hold lifted by mid-2027, RISE 2 completed in 2028, filing late in 2028 and a review of ten to twelve months, so approval late in 2029 and first sales at the start of 2030. The first draft had 2029.5, half a year after its own filing date. Compound patent US 10,851,067 to March 2039 before any extension. The royalty can run longer, ten years from first sale.",
+   "remainingDevCostUSDm": 50,
+   "milestonesUSDm": 150,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base about 60%. Down 25 points, to 35% (the first draft had 40%). The mechanism works in focal epilepsy, but opakalim itself has no controlled epilepsy result. Its 54% responder rate comes from patients who stayed at least six months in an open-label study. It missed in bipolar mania (March 2025) and depression (December 2025). Approval needs the hold lifted and in all likelihood a second completed trial. I split it as 55% that RISE 3 works and about 65% that approval follows: the hold lifted in the end (about 80%; it has stood since 4 Sep 2026, and the studies said on 29 Oct to be weeks away were still running on 3 Dec), RISE 2 or a replacement positive (about 85%) and the review (about 95%). The first draft had 73% for that second step. If RISE 3 works the model value is $6.67 ($3.89 after costs); with approval certain $7.51 ($4.60 after costs); if it fails $5.20 ($2.69 after costs).",
+   "keyTrial": "RISE 3 (NCT06309966): 50 and 75 mg against placebo in adults with at least four seizures a month on one to three drugs; change in 28-day seizure frequency over weeks 8 to 16. RISE 2 (NCT06132893): 25 and 50 mg, then 75 mg; weeks 8 to 20 in its second part.",
+   "efficacy": "No controlled result in epilepsy. Open-label extension at 75 mg: 54% of more than 100 six-month completers had seizures cut by at least half over some six-month stretch. Generalised epilepsy study stopped early at 27 patients: median time to a second seizure 141 against 47 days, not formally tested.",
+   "safety": "More than 1,200 people dosed. Dizziness 5.0% in the open-label study, low for the class. The open question is the metabolite M250 seen in rodents.",
+   "evidenceGaps": "The RISE 3 result; how many patients RISE 2 has; the metabolite studies; the royalty tiers and milestone events; the development budget and what SK repaid at closing.",
+   "nextCatalyst": "RISE 3 topline (guided for 2H 2026, not found by 22 Dec 2026); the FDA's answer on the hold.",
+   "competition": "Azetukalner (Xenon), same mechanism, has an FDA date of 17 Sep 2027: at 25 mg seizures fell 53.2% against 10.4% on placebo, and 14.5% stopped for side effects. Xcopri (SK), Briviact, Fycompa, generics. Behind or alongside: RAP-219 (Rapport) and vormatrigine (Praxis).",
+   "categoryName": "Focal epilepsy",
+   "categoryArea": "Neurology",
+   "categoryComparators": "azetukalner (Xenon, filed); cenobamate (Xcopri, SK); brivaracetam; RAP-219 (Rapport); vormatrigine (Praxis)",
+   "risks": [
+    "RISE 3 misses or the effect is small",
+    "The hold lasts, or the metabolite proves a human risk",
+    "RISE 2 has to be completed or replaced, and approval slips beyond 2030",
+    "SK ends the licence or puts Xcopri first",
+    "Azetukalner takes the class"
+   ],
+   "sources": [
+    {
+     "name": "Biohaven 8-K: Kv7 licence to SK Biopharmaceuticals",
+     "date": "2026.08.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000072/bhvn-20260826.htm"
+    },
+    {
+     "name": "Licence agreement with SK Biopharmaceuticals (8-K Exhibit 10.1, redacted; sections 1.4, 7.1, 11.4, 13.2 and 13.11)",
+     "date": "2026.08.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000072/exhibit101-licenseagreemen.htm"
+    },
+    {
+     "name": "Biohaven 8-K: SK Biopharmaceuticals closing and cost-sharing letter ($50M cap)",
+     "date": "2026.12.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000099/bhvn-20261201.htm"
+    },
+    {
+     "name": "Biohaven release: SK Biopharmaceuticals closing, $350M received (8-K Exhibit 99.1)",
+     "date": "2026.12.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000099/ex991skclosingpr.htm"
+    },
+    {
+     "name": "Biohaven 8-K: FDA partial clinical hold on opakalim",
+     "date": "2026.09.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000077/bhvn-20260904.htm"
+    },
+    {
+     "name": "Biohaven release: opakalim open-label and generalised epilepsy data (8-K Exhibit 99.1)",
+     "date": "2026.05.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000048/exhibit991may26thpressrele.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06309966 (RISE 3, opakalim)",
+     "date": "2026.08.13",
+     "url": "https://clinicaltrials.gov/study/NCT06309966"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06132893 (RISE 2, opakalim)",
+     "date": "2026.09.30",
+     "url": "https://clinicaltrials.gov/study/NCT06132893"
+    },
+    {
+     "name": "Biohaven 2025 Form 10-K (trial results, patents, patient numbers)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000020/bhvn-20251231.htm"
+    },
+    {
+     "name": "Biohaven Q3 2026 results release (8-K Exhibit 99.1; $164.0M of cash, Ono payment received, timelines)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000093/a2026q3bhvnearningsprex991.htm"
+    },
+    {
+     "name": "Xenon release: azetukalner Phase 3 X-TOLE2 results (Finviz copy; search extract)",
+     "date": "2026.03.09",
+     "url": "https://finviz.com/news/333393/xenon-announces-positive-topline-data-from-phase-3-x-tole2-study-of-azetukalner-in-focal-onset-seizures-fos"
+    },
+    {
+     "name": "NeurologyLive: FDA date of 17 Sep 2027 for azetukalner (trade press)",
+     "date": "2026.12.01",
+     "url": "https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date"
+    },
+    {
+     "name": "Asia Business Daily: Xcopri US sales in Q3 2026 and 2026 guidance (press; search extract)",
+     "date": "2026.11.05",
+     "url": "https://view.asiae.co.kr/en/article/2026110510232958840"
+    }
+   ]
+  },
+  {
+   "id": "bhv-1300-graves-disease",
+   "drug": "BHV-1300",
+   "brand": "none yet",
+   "codes": "BHV-1300 (MoDE IgG degrader)",
+   "indication": "Graves' disease",
+   "modality": "bispecific small-molecule degrader (MoDE platform), weekly injection under the skin",
+   "target": "Circulating IgG antibodies, except IgG3",
+   "mechanism": "A two-ended molecule, which the company describes as a small molecule, given under the skin once a week in the studies so far. One end holds IgG antibodies, the other the liver's asialoglycoprotein receptor, which pulls them into the liver to be broken down. That includes the antibodies that drive the thyroid in Graves' disease.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 (NCT07661056): about 300 adults, 2 to 1 against placebo, recruiting since June 2026, primary completion January 2028 (registry). It went from Phase 1 to Phase 3 with no Phase 2. A second open-label study for safety (NCT07901244, 356 planned) was not yet recruiting and is due to finish in December 2028.",
+   "designations": "None found.",
+   "rights": "Owned, outside Asia. Ono holds Japan, South Korea, Taiwan and ASEAN (October 2026): $80M received, $20M more only if Ono elects to continue after stability tests, and a royalty of about 20% there. A low single-digit royalty goes to Yale, which also has a low single-digit share of licence income. Consulting agreements with Moda carry up to $31.2M of development, $22.0M of regulatory and $104.6M of commercial milestones across the degrader programmes (at 31 Mar 2026); none is charged, because the filings read do not say which drug or event each belongs to.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "My estimate. About 61% for a weekly injection sold to endocrinologists, less about 3 points for Yale = 58%. The tracker's Immunovant record uses 63% before royalties for a like product. Ono's royalty is not counted: no sales in its territory are estimated. Development of $220M: the Phase 3, the 356-patient safety study, manufacturing with an autoinjector and the filing, after Ono's share (my estimate; $20.8M was spent in nine months of 2026, per a search extract). The tracker has $300M left for imeroprubart and $120M for efgartigimod in this disease.",
+   "peakSalesUSDm": 850,
+   "peakSalesBasis": "My estimate. The tracker's Immunovant record uses 330,000 US patients who are relapsed, uncontrolled or intolerant and about $120,000 net a year. BHV-1300 would be the third IgG-lowering drug here, behind imeroprubart (IMVT-1402) and no earlier than efgartigimod, whose maker already sells it in other diseases. The tracker's argenx record gives efgartigimod 6,000 US patient-years in Graves' disease, and BHV-1300 is held to the same: 6,000 x $120,000 = $720M, plus about $130M in Europe and other own territories = $850M. The first draft had 7,000 patient-years and $1,000M. Imeroprubart carries $3,200M and efgartigimod $900M in those records. The company's own figure is $7.6B of gross potential (an internal assessment). At half the model value is $5.00 ($2.54 after costs); at twice $8.02 ($5.04 after costs).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.2,
+   "yearsToPeak": 6,
+   "loeYear": 2039.3,
+   "loeBasis": "Launch 2030.2: results in the first half of 2028, the open-label study ends in December 2028, filing early in 2029. The platform patents (US 11,767,301 family) run to April 2039 before any extension, and that is the date used. The company describes BHV-1300 as a small molecule (corporate presentation of 16 Nov 2026, the slide on its autoinjector), and the tracker's Graves' disease comparison says the same, so after 2039 the model uses the faster fall in sales it applies to small molecules. The first draft's wording put the line, by accident, on the slower fall of a biologic; with that slower fall the model value is $6.34 ($3.61 after costs). Copies of an injected two-ended molecule may come more slowly than copies of a tablet, and a patent-term extension is possible; neither is counted. The parts of the 10-K read do not say which approval route applies.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 20,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base about 60%. Down 25 points, to 35% (the first draft had 42%). Lowering IgG works in Graves' disease (batoclimab: 76% responders at week 12, from search extracts), and BHV-1300 cuts IgG by up to 87%. But its hormone data in patients cover three people, all on antithyroid drugs. No Phase 2 was run, lowering IgG through the liver is new, and no one has shown the drug holds hormones normal once those drugs stop, which is what the Phase 3 asks at week 26; in the tracker's Graves' disease comparison 31.3% of batoclimab patients were off antithyroid drugs with normal or low hormones at week 24, in an open-label study. I split it as 50% that the trial succeeds and about 70% that approval follows on one controlled trial of about 300 patients and an open-label safety study. The tracker gives imeroprubart 58% and efgartigimod, a marketed drug with two Phase 3 trials in this disease, 40%; a drug with less evidence than either should not sit above both. With approval certain $9.78 ($6.60 after costs); if it fails $3.98 ($1.78 after costs). With the first draft's odds, peak and slower fall in sales the model value would be $7.30 ($4.42 after costs).",
+   "keyTrial": "NCT07661056: about 300 adults, BHV-1300 or placebo, 2 to 1; primary endpoint normal T3, T4 and TSH without an antithyroid drug at week 26.",
+   "efficacy": "Healthy volunteers: 1,000 mg a week cut IgG by up to 87%, median maximum 83%. Patients: TSH-receptor IgG1 down more than 80% by week 12; free T4 normal at a median of 3 weeks and free T3 at 5 weeks, on top of antithyroid drugs (n=3).",
+   "safety": "No serious adverse events through 12 weeks in Graves' patients. No significant change in albumin, cholesterol or liver enzymes in volunteers. Long dosing in large groups is untested, and the drug works through the liver.",
+   "evidenceGaps": "Any controlled patient data; remission after stopping; the Phase 3 dose; the approval route; trial cost; how much of it Ono pays; what is owed to Moda on this drug.",
+   "nextCatalyst": "Ono's decision on stability tests by about October 2027; Phase 3 primary completion January 2028.",
+   "competition": "Imeroprubart (IMVT-1402, Immunovant): two trials reading out in 2027. Efgartigimod (argenx): two Phase 3 trials to June 2028. Standard care is cheap antithyroid drugs, radioiodine or surgery.",
+   "categoryName": "Graves' disease",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "imeroprubart (Immunovant), efgartigimod (argenx), methimazole (generic), radioiodine",
+   "risks": [
+    "The Phase 3 misses: there is no Phase 2 to rest on",
+    "A liver or infection signal with long dosing",
+    "Two larger rivals arrive first or together",
+    "Insurers require cheap antithyroid drugs first",
+    "The product is not stable enough for an autoinjector"
+   ],
+   "sources": [
+    {
+     "name": "Biohaven release: BHV-1300 and BHV-1400 patient data (8-K Exhibit 99.2)",
+     "date": "2026.05.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000048/exhibit992may27thpressrele.htm"
+    },
+    {
+     "name": "Biohaven 2025 Form 10-K (trial results, patents, patient numbers)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000020/bhvn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07661056 (BHV-1300 Phase 3, Graves' disease)",
+     "date": "2026.12.18",
+     "url": "https://clinicaltrials.gov/study/NCT07661056"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07901244 (BHV-1300 open-label Phase 2/3)",
+     "date": "2026.10.28",
+     "url": "https://clinicaltrials.gov/study/NCT07901244"
+    },
+    {
+     "name": "Biohaven 8-K: Ono licence for IgG degraders in Japan, South Korea, Taiwan and ASEAN",
+     "date": "2026.10.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000080/bhvn-20261008.htm"
+    },
+    {
+     "name": "Biohaven Q3 2026 results release (8-K Exhibit 99.1; $164.0M of cash, Ono payment received, timelines)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000093/a2026q3bhvnearningsprex991.htm"
+    },
+    {
+     "name": "Biohaven corporate presentation (8-K exhibit; slide 13 calls BHV-1300 a small molecule given by autoinjector)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000096/biohavencorporatepresent.htm"
+    },
+    {
+     "name": "Immunovant release for the quarter to 30 Sep 2026 (Finviz copy; November 2026, day not checked)",
+     "date": "2026.11",
+     "url": "https://finviz.com/news/418908/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026"
+    },
+    {
+     "name": "Biohaven Q1 2026 Form 10-Q (research cost by programme)",
+     "date": "2026.05.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000045/bhvn-20260331.htm"
+    }
+   ]
+  },
+  {
+   "id": "bhv-1400-iga-nephropathy",
+   "drug": "BHV-1400",
+   "brand": "none yet",
+   "codes": "BHV-1400 (TRAP degrader)",
+   "indication": "IgA nephropathy",
+   "modality": "Gd-IgA1 degrader (TRAP platform), injection under the skin",
+   "target": "Galactose-deficient IgA1 (Gd-IgA1)",
+   "mechanism": "A two-ended molecule the company calls a TRAP degrader, given under the skin. It binds the faulty IgA1 that starts the kidney damage and carries it to the liver to be broken down, and leaves other antibodies alone. The sources read do not say what kind of molecule it is.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1b in patients (NCT07054684, 20 planned, recruiting), with repeated doses and measures of the faulty IgA1, urine protein and kidney function. A Phase 3 is registered (NCT07642050: 420 patients, 2 to 1, 52 weeks) but was not yet recruiting on its last update of 11 June 2026; the guided start moved from Q1 2026 to mid-2026 to Q4 2026, and no first patient had been announced by 22 Dec 2026. Kept at Phase 1 until it starts. Listed as a line because that trial is about to start.",
+   "designations": "None found.",
+   "rights": "Owned worldwide, on the Yale platform (low single-digit royalty).",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "Same build as BHV-1300: about 61% less about 3 points for Yale. Development of $220M: the 420-patient trial, supply and filing (my estimate).",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "My estimate. The company counts about 133,000 patients (an internal assessment). US: about 2,700 patients on drug at peak, 2% of them, at about $230,000 net a year, below ICER's $292,500 net estimate for Voyxact because four branded drugs are ahead = $620M; plus $80M elsewhere = $700M. The tracker carries $2,500M for atacicept (Vera) and $1,300M for sparsentan (Travere), both on the market.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "Launch 2031.0: start early in 2027, last patient's week 52 about the end of 2029, filing in 2030. Its own patent family runs to April 2044 if granted; twelve years of exclusivity from a launch in 2031 would give 2043.0 if it is licensed as a biologic. 2043.0 is used. The first draft called it an antibody conjugate; no source read says so, and the approval route is not known. The fall in sales after 2043 is the engine's default, the slower one.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 10,
+   "posRationale": "Phase 1 base about 10%. Up 10 points: the target is the accepted cause, it can be measured in blood and fell about 70% within a month in patients, and urine protein is an endpoint the FDA has used for accelerated approval of several rivals. Held at 20% because the patient release gave no numbers for urine protein or kidney function and only about ten patients are in the safety set. The slipping start of the Phase 3 is not counted against the odds: if it waits for money, that belongs in the raise.",
+   "keyTrial": "NCT07642050: 420 patients, 2 to 1 against placebo, 52 weeks; urine protein-to-creatinine ratio at week 52. Primary completion September 2028 on the registry, which assumed a June 2026 start.",
+   "efficacy": "Healthy volunteers: one 500 mg dose cut Gd-IgA1 by up to 81% (median 66%). Patients on 500 mg every two weeks: down more than 60% in 48 hours and 70% within a month. Better urine protein and eGFR are claimed without figures.",
+   "safety": "Ten patients: no serious events and no one stopped.",
+   "evidenceGaps": "Urine protein figures; whether the Phase 3 has started; what kind of molecule it is; an independent US patient count.",
+   "nextCatalyst": "First patient in the Phase 3 (guided for Q4 2026, not confirmed).",
+   "competition": "Crowded: Voyxact (Otsuka, list $390,000), Trutakna (atacicept, Vera, list $425,000, 42% cut in urine protein against placebo), Fabhalta (Novartis, full approval July 2026) and Filspari (Travere).",
+   "categoryName": "IgA nephropathy",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "sibeprenlimab (Voyxact), atacicept (Trutakna), iptacopan (Fabhalta), sparsentan (Filspari)",
+   "risks": [
+    "Removing only Gd-IgA1 cuts urine protein less than the APRIL drugs do",
+    "Slow enrolment against four approved drugs",
+    "The trial waits for money"
+   ],
+   "sources": [
+    {
+     "name": "Biohaven release: BHV-1300 and BHV-1400 patient data (8-K Exhibit 99.2)",
+     "date": "2026.05.27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000048/exhibit992may27thpressrele.htm"
+    },
+    {
+     "name": "Biohaven 2025 Form 10-K (trial results, patents, patient numbers)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000020/bhvn-20251231.htm"
+    },
+    {
+     "name": "Biohaven corporate presentation (8-K exhibit; slide 13 calls BHV-1300 a small molecule given by autoinjector)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000096/biohavencorporatepresent.htm"
+    },
+    {
+     "name": "Biohaven Q3 2026 results release (8-K Exhibit 99.1; $164.0M of cash, Ono payment received, timelines)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000093/a2026q3bhvnearningsprex991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07642050 (BHV-1400 Phase 3, IgA nephropathy)",
+     "date": "2026.06.11",
+     "url": "https://clinicaltrials.gov/study/NCT07642050"
+    },
+    {
+     "name": "ICER final report on IgA nephropathy medicines (net price estimate for Voyxact; March 2026, day not checked)",
+     "date": "2026.03",
+     "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-final-evidence-report-on-therapies-for-iga-nephropathy/"
+    },
+    {
+     "name": "Fierce Pharma: atacicept approved in IgA nephropathy, list prices (trade press; July 2026, day not checked)",
+     "date": "2026.07",
+     "url": "https://www.fiercepharma.com/pharma/fda-approves-vera-therapeutics-atacicept-setting-igan-market-battle-novartis-otsuka"
+    }
+   ]
+  },
+  {
+   "id": "bhv-8000-early-parkinsons",
+   "drug": "BHV-8000",
+   "brand": "none yet",
+   "codes": "BHV-8000",
+   "indication": "Early Parkinson's disease, to slow worsening",
+   "modality": "small molecule (oral)",
+   "target": "TYK2 and JAK1",
+   "mechanism": "A brain-penetrant tablet that blocks TYK2 and JAK1 to calm inflammation in the brain.",
+   "stage": "Phase 3",
+   "stageDetail": "One Phase 2/3 trial (NCT06976268): 10 mg, 20 mg or placebo in 550 planned patients, randomised and double-blind, recruiting since May 2025 and still recruiting on 20 Nov 2026, primary completion August 2027 (registry). Entered as Phase 3 because its registry phase, its size and its clinical endpoint are those of a trial meant to support approval. The Q3 2026 release and the November 2026 presentation call it a Phase 2/3 study and do not call it pivotal, as the first draft did. It is also the drug's first test in patients. The 10-K speaks of \"a more focused execution of the ongoing study\".",
+   "designations": "None found.",
+   "rights": "Licensed from Highlightll outside China: up to $60M of development, $37.5M of regulatory and $837.5M of commercial milestones, and royalties from mid-single digits to the low teens.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate. About 60% less about 10 points of royalty. The Highlightll milestones are not charged: at these odds the regulatory part is worth about $3M. Development of $110M: the rest of the 550-patient trial and a filing (my estimate; the first quarter of 2026 cost $5.2M).",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate and a loose one: about 100,000 US patients at about $13,000 net a year = $1,300M, plus $200M elsewhere. No drug has been approved to slow Parkinson's disease, so there is no precedent. At these odds the line is worth about nothing whatever the figure within reason.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.5,
+   "yearsToPeak": 6,
+   "loeYear": 2037.7,
+   "loeBasis": "Launch 2030.5: results in 2028, filing in 2029. US RE49834 to September 2037 before any extension. Medicare negotiation could apply from about nine years after approval, later than that.",
+   "remainingDevCostUSDm": 110,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 12,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base about 60%. Down 52 points: no efficacy data in patients, no Phase 2, and no drug has yet been shown to slow Parkinson's disease. This is Phase 1 evidence with a Phase 3 bill.",
+   "keyTrial": "NCT06976268: time to a worsening of at least two points on MDS-UPDRS Part II, up to 48 weeks.",
+   "efficacy": "None in patients. Phase 1 showed the drug reaches spinal fluid.",
+   "safety": "No serious events in Phase 1. JAK inhibitors as a class carry warnings on infection, clots and cancer (general knowledge).",
+   "evidenceGaps": "Any patient efficacy; how many are enrolled; what the more focused execution means; whether the FDA would accept this one trial.",
+   "nextCatalyst": "Primary completion August 2027 on the registry; likely later, since the trial was still recruiting in November 2026.",
+   "competition": "No approved drug slows Parkinson's disease; levodopa and other symptom treatments are cheap generics.",
+   "categoryName": "Parkinson's disease",
+   "categoryArea": "Neurology",
+   "categoryComparators": "No approved disease-slowing drug; generic levodopa",
+   "risks": [
+    "The biology does not slow the disease",
+    "Class warnings limit use in older patients",
+    "One trial may not be enough for approval"
+   ],
+   "sources": [
+    {
+     "name": "Biohaven 2025 Form 10-K (trial results, patents, patient numbers)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000020/bhvn-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06976268 (BHV-8000 Phase 2/3, early Parkinson's disease)",
+     "date": "2026.11.20",
+     "url": "https://clinicaltrials.gov/study/NCT06976268"
+    },
+    {
+     "name": "Biohaven Q3 2026 Form 10-Q (balance sheet, notes payable, shares, agreements)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/bhvn-20260930.htm"
+    },
+    {
+     "name": "Biohaven Q3 2026 results release (8-K Exhibit 99.1; $164.0M of cash, Ono payment received, timelines)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000093/a2026q3bhvnearningsprex991.htm"
+    },
+    {
+     "name": "Biohaven corporate presentation (8-K exhibit; slide 13 calls BHV-1300 a small molecule given by autoinjector)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000096/biohavencorporatepresent.htm"
+    }
+   ]
+  },
+  {
+   "id": "bhv-1530-fgfr3-urothelial",
+   "drug": "BHV-1530",
+   "brand": "none yet",
+   "codes": "BHV-1530",
+   "indication": "FGFR3-altered urothelial cancer, with head and neck cancer to follow",
+   "modality": "antibody-drug conjugate",
+   "target": "FGFR3",
+   "mechanism": "An antibody against FGFR3 that carries a topoisomerase 1 poison into tumour cells.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 dose escalation in solid tumours (NCT06874335; 30 patients treated by 19 Oct 2026). After a Type C meeting with the FDA in Q4 2026 the company guides to a pivotal study \"as early as\" the first half of 2027. Listed as a line for that reason; kept at Phase 1.",
+   "designations": "None found.",
+   "rights": "Worldwide, from GeneQuantum and Aimed Bio. Remaining milestones and royalty not found.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate. About 58% less about 8 points for a royalty that the facts do not state. Development of $180M: a pivotal and a confirming study and supply (my estimate).",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "My estimate. US second-line urothelial cancer with FGFR3 changes: about 650 patients a year at about $200,000 of treatment = $130M; $70M elsewhere; $150M for head and neck cancer and earlier use = $350M. Patient counts are mine and not sourced.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "Launch 2031.0: pivotal start in 2027, results about 2029 to 2030. Twelve years of biologic exclusivity from 2031 gives 2043.0; the patent family runs to June 2043 if granted.",
+   "remainingDevCostUSDm": 180,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 14,
+   "posBaseRatePct": 10,
+   "posRationale": "Phase 1 base about 10%. Up 4 points: partial responses in 6 of 10 patients with activating FGFR3 changes at active doses, a proven target, and mild side effects so far. The responses mix confirmed and unconfirmed, only five of the ten had urothelial cancer, and FGFR3 tablets are ahead.",
+   "keyTrial": "NCT06874335 (Phase 1). The pivotal design is not disclosed.",
+   "efficacy": "6 of 10 partial responses, confirmed and unconfirmed mixed: 3 of 5 urothelial, 3 of 3 HPV-positive head and neck.",
+   "safety": "No dose-limiting toxicity or related serious event; nausea 43% and fatigue 37%, all Grade 1 or 2.",
+   "evidenceGaps": "Confirmed responses; how long they last; the pivotal design; what is owed to the licensors.",
+   "nextCatalyst": "Pivotal study start, as early as 1H 2027.",
+   "competition": "Erdafitinib (Balversa) is approved (35.3% response). Vepugratinib (Lilly) is in Phase 3. Enfortumab vedotin with pembrolizumab leads first-line care (general knowledge).",
+   "categoryName": "FGFR3-altered cancers",
+   "categoryArea": "Oncology",
+   "categoryComparators": "erdafitinib (Balversa), vepugratinib (Lilly), enfortumab vedotin",
+   "risks": [
+    "Unconfirmed responses fade",
+    "FGFR3 tablets fill the small market",
+    "No money for the pivotal study"
+   ],
+   "sources": [
+    {
+     "name": "Biohaven release: BHV-1530 data at ENA 2026 (Finviz copy; secondary source)",
+     "date": "2026.11.19",
+     "url": "https://finviz.com/news/425107/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06874335 (BHV-1530 Phase 1)",
+     "date": "2026.12.09",
+     "url": "https://clinicaltrials.gov/study/NCT06874335"
+    },
+    {
+     "name": "Biohaven 2025 Form 10-K (trial results, patents, patient numbers)",
+     "date": "2026.03.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000020/bhvn-20251231.htm"
+    },
+    {
+     "name": "OncLive: vepugratinib in FGFR3-altered urothelial cancer (trade press; search extract)",
+     "date": "2025.10.29",
+     "url": "https://www.onclive.com/view/vepugratinib-based-therapy-displays-potential-in-metastatic-fgfr3-urothelial-cancer"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Biohaven Q3 2026 Form 10-Q (balance sheet, notes payable, shares, agreements)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/bhvn-20260930.htm"
+  },
+  {
+   "name": "Biohaven Q3 2026 results release (8-K Exhibit 99.1; $164.0M of cash, Ono payment received, timelines)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000093/a2026q3bhvnearningsprex991.htm"
+  },
+  {
+   "name": "Biohaven Q2 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000067/a2026q2bhvnearningsprex991.htm"
+  },
+  {
+   "name": "Biohaven Q1 2026 Form 10-Q (research cost by programme)",
+   "date": "2026.05.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000045/bhvn-20260331.htm"
+  },
+  {
+   "name": "Biohaven 2025 Form 10-K (trial results, patents, patient numbers)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000020/bhvn-20251231.htm"
+  },
+  {
+   "name": "Note purchase agreement with the Oberland affiliate (10-Q exhibit 10.1)",
+   "date": "2025.04.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597925000026/exhibit101notepurchaseagre.htm"
+  },
+  {
+   "name": "Biohaven 8-K: Kv7 licence to SK Biopharmaceuticals",
+   "date": "2026.08.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000072/bhvn-20260826.htm"
+  },
+  {
+   "name": "Licence agreement with SK Biopharmaceuticals (8-K Exhibit 10.1, redacted; sections 1.4, 7.1, 11.4, 13.2 and 13.11)",
+   "date": "2026.08.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000072/exhibit101-licenseagreemen.htm"
+  },
+  {
+   "name": "Biohaven 8-K: SK Biopharmaceuticals closing and cost-sharing letter ($50M cap)",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000099/bhvn-20261201.htm"
+  },
+  {
+   "name": "Biohaven release: SK Biopharmaceuticals closing, $350M received (8-K Exhibit 99.1)",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000099/ex991skclosingpr.htm"
+  },
+  {
+   "name": "Biohaven 8-K: Ono licence for IgG degraders in Japan, South Korea, Taiwan and ASEAN",
+   "date": "2026.10.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000080/bhvn-20261008.htm"
+  },
+  {
+   "name": "Biohaven 8-K: FDA partial clinical hold on opakalim",
+   "date": "2026.09.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000077/bhvn-20260904.htm"
+  },
+  {
+   "name": "Biohaven 8-K: FDA accepts the troriluzole resubmission",
+   "date": "2026.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm"
+  },
+  {
+   "name": "Federal Register: FDA advisory committee on troriluzole, NDA 210862, 8 Feb 2027",
+   "date": "2026.12.15",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/15/2026-25515.txt"
+  },
+  {
+   "name": "Biohaven release: opakalim open-label and generalised epilepsy data (8-K Exhibit 99.1)",
+   "date": "2026.05.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000048/exhibit991may26thpressrele.htm"
+  },
+  {
+   "name": "Biohaven release: BHV-1300 and BHV-1400 patient data (8-K Exhibit 99.2)",
+   "date": "2026.05.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000048/exhibit992may27thpressrele.htm"
+  },
+  {
+   "name": "Biohaven corporate presentation (8-K exhibit; slide 13 calls BHV-1300 a small molecule given by autoinjector)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000096/biohavencorporatepresent.htm"
+  },
+  {
+   "name": "Biohaven release: BHV-1530 data at ENA 2026 (Finviz copy; secondary source)",
+   "date": "2026.11.19",
+   "url": "https://finviz.com/news/425107/"
+  },
+  {
+   "name": "Biohaven 8-K: at-the-market programme renewed for up to $350M",
+   "date": "2026.05.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000162828026030579/bhvn-20260504.htm"
+  },
+  {
+   "name": "Biohaven Research information statement (Pfizer royalty above $5.25B a year)",
+   "date": "2022.09.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000162828022025178/a2022biohavenresearchltdin.htm"
+  },
+  {
+   "name": "SEC structured data for Biohaven, CIK 1935979 (accounts, shares, options)",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001935979.json"
+  },
+  {
+   "name": "SEC filing list for Biohaven (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/submissions/CIK0001935979.json"
+  },
+  {
+   "name": "Yahoo Finance daily price history for BHVN (secondary source; read 22 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/BHVN?range=1y&interval=1d"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03701399 (Study 206, troriluzole)",
+   "date": "2026.11.12",
+   "url": "https://clinicaltrials.gov/study/NCT03701399"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06529146 (206-RWE, troriluzole against external controls)",
+   "date": "2026.10.29",
+   "url": "https://clinicaltrials.gov/study/NCT06529146"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06309966 (RISE 3, opakalim)",
+   "date": "2026.08.13",
+   "url": "https://clinicaltrials.gov/study/NCT06309966"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06132893 (RISE 2, opakalim)",
+   "date": "2026.09.30",
+   "url": "https://clinicaltrials.gov/study/NCT06132893"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07661056 (BHV-1300 Phase 3, Graves' disease)",
+   "date": "2026.12.18",
+   "url": "https://clinicaltrials.gov/study/NCT07661056"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07901244 (BHV-1300 open-label Phase 2/3)",
+   "date": "2026.10.28",
+   "url": "https://clinicaltrials.gov/study/NCT07901244"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07642050 (BHV-1400 Phase 3, IgA nephropathy)",
+   "date": "2026.06.11",
+   "url": "https://clinicaltrials.gov/study/NCT07642050"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06976268 (BHV-8000 Phase 2/3, early Parkinson's disease)",
+   "date": "2026.11.20",
+   "url": "https://clinicaltrials.gov/study/NCT06976268"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06874335 (BHV-1530 Phase 1)",
+   "date": "2026.12.09",
+   "url": "https://clinicaltrials.gov/study/NCT06874335"
+  },
+  {
+   "name": "NeurologyLive: troriluzole resubmission accepted (trade press)",
+   "date": "2026.10.22",
+   "url": "https://www.neurologylive.com/view/fda-accepts-troriluzole-nda-resubmission-spinocerebellar-ataxia"
+  },
+  {
+   "name": "BioPharma Dive: troriluzole resubmission; some analysts project more than $1B (trade press; October 2026, day not checked)",
+   "date": "2026.10",
+   "url": "https://www.biopharmadive.com/news/biohaven-troriluzole-vyglxia-sca-fda-accept-application/833703/"
+  },
+  {
+   "name": "Drug Discovery Trends: Skyclarys priced at $370,000 a year (trade press; search extract; 2023, month not checked)",
+   "date": "2023",
+   "url": "https://www.drugdiscoverytrends.com/reata-sets-370000-annual-cost-for-new-nerve-disorder-drug/"
+  },
+  {
+   "name": "Xenon release: azetukalner Phase 3 X-TOLE2 results (Finviz copy; search extract)",
+   "date": "2026.03.09",
+   "url": "https://finviz.com/news/333393/xenon-announces-positive-topline-data-from-phase-3-x-tole2-study-of-azetukalner-in-focal-onset-seizures-fos"
+  },
+  {
+   "name": "NeurologyLive: FDA date of 17 Sep 2027 for azetukalner (trade press)",
+   "date": "2026.12.01",
+   "url": "https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date"
+  },
+  {
+   "name": "Asia Business Daily: Xcopri US sales in Q3 2026 and 2026 guidance (press; search extract)",
+   "date": "2026.11.05",
+   "url": "https://view.asiae.co.kr/en/article/2026110510232958840"
+  },
+  {
+   "name": "Immunovant release for the quarter to 30 Sep 2026 (Finviz copy; November 2026, day not checked)",
+   "date": "2026.11",
+   "url": "https://finviz.com/news/418908/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026"
+  },
+  {
+   "name": "ICER final report on IgA nephropathy medicines (net price estimate for Voyxact; March 2026, day not checked)",
+   "date": "2026.03",
+   "url": "https://icer.org/news-insights/press-releases/institute-for-clinical-and-economic-review-publishes-final-evidence-report-on-therapies-for-iga-nephropathy/"
+  },
+  {
+   "name": "Fierce Pharma: atacicept approved in IgA nephropathy, list prices (trade press; July 2026, day not checked)",
+   "date": "2026.07",
+   "url": "https://www.fiercepharma.com/pharma/fda-approves-vera-therapeutics-atacicept-setting-igan-market-battle-novartis-otsuka"
+  },
+  {
+   "name": "OncLive: vepugratinib in FGFR3-altered urothelial cancer (trade press; search extract)",
+   "date": "2025.10.29",
+   "url": "https://www.onclive.com/view/vepugratinib-based-therapy-displays-potential-in-metastatic-fgfr3-urothelial-cancer"
+  }
+ ],
+ "researchNotes": "Researched on request on 22 Dec 2026 from two fact files and a source check compiled that day from SEC filings, company releases, ClinicalTrials.gov and the Federal Register. sec.gov pages were read through a tool that returns extracts; the balance sheet, costs and shares were checked against the SEC's structured data. Model check (valuation date 2026.9, 12%, tax 21%, price $13.38, the 21 Dec 2026 close): troriluzole $308M, opakalim $84M, BHV-1300 $135M, BHV-1400 $83M, BHV-8000 -$5M and BHV-1530 -$5M; together $599M, plus cash $594M and the SK payment $40.1M, less $295M for the notes = equity $938M, $6.01 a share (-55%). After costs $3.34 (-75%); $1.43 with no raise. Stress test $2.78 (-79%); with costs $0.84 (-94%). Sensitivities (model value, then after costs, the raise held at $670M). Troriluzole: approved $9.10 ($5.99 after costs); refused $3.95 ($1.75 after costs); peak at half $4.97 ($2.52 after costs), twice $8.09 ($5.10 after costs); exclusivity to 2041.1 $6.76 ($3.96 after costs). The troriluzole peak at which the model value equals the price is about $2,280M at 40% odds and about $910M with approval certain. Opakalim: RISE 3 positive $6.67 ($3.89 after costs); approval certain $7.51 ($4.60 after costs); RISE 3 fails $5.20 ($2.69 after costs). Both near events positive (troriluzole approved, RISE 3 positive) $9.76 ($6.58 after costs); both negative $3.14 ($1.20 after costs). Every unpaid partner milestone at zero $5.85 ($3.21 after costs). BHV-1300: certain $9.78 ($6.60 after costs); fails $3.98 ($1.78 after costs); peak at half $5.00 ($2.54 after costs), twice $8.02 ($5.04 after costs); with a biologic's slower fall in sales after 2039 $6.34 ($3.61 after costs). Its peak at which the model value equals the price is about $3,960M. Every approval certain $26.62 ($19.94 after costs). Without the three lines before a proven trial (BHV-1400, BHV-8000, BHV-1530) $5.55 ($2.97 after costs). Discount rate 10.5% $6.81 ($3.96 after costs), 13.5% $5.33 ($2.83 after costs). Yearly spending a fifth higher $2.81 after costs, a fifth lower $3.87. Notes at the accounts' fair value of $264.3M $6.21 ($3.50 after costs); at the cost of early repayment, $437.5M, $5.10 ($2.61 after costs). SK's last $50M at nothing $5.75 ($3.13 after costs). Spending charged to 2032.2 with a $1,850M raise $6.01 ($3.09 after costs), and -$2.67 after costs with no raise. Main judgment calls. Profile: clinical stage at 12%, because there are no product sales and never have been; the neighbouring commercial-stage rate is 10.5%. Cash on the reported footing with both upfronts added. Troriluzole at 40%: two missed trials and one refusal outweigh the usual odds of a filed drug. Opakalim as a royalty at 14% of $1,100M. Two early drugs, BHV-1400 and BHV-1530, are lines because each has repeated dosing in patients with measures of effect and a trial meant to support approval is guided to start within months; both stay at the Phase 1 label. BHV-8000 is in a 550-patient Phase 2/3 trial on a clinical endpoint, so it is a line at the Phase 3 label although it has no patient data; it is worth about its cost. No drug line: BHV-1510 (TROP2 conjugate; confirmed response in 52.2% of 23 patients with cemiplimab, search extract), taldefgrobep alfa (obesity Phase 2, result moved to 2H 2027; it missed in spinal muscular atrophy, and Bristol Myers Squibb is owed up to $200M and royalties in the high teens to low twenties), BHV-8100, BHV-1310, BHV-1320, BHV-1600 and intranasal oxytocin; their cost is in the yearly spending. Counted once: everything owed to the noteholders is in debt and in no drug line; the SK overrun cap in opakalim's cost, the SK $50M in other assets, SK's $150M and Ono's $20M as milestones. The $245M owed to Knopp passed to SK and is not deducted. Not charged: the Moda consulting milestones (up to $31.2M of development, $22.0M of regulatory and $104.6M of commercial payments across the degraders at 31 Mar 2026), Yale's smaller ones and Highlightll's on BHV-8000. The model pays Ono's $20M as if it came with approval and half of SK's $150M only at peak sales; both are understated by a few million dollars. Shares in 2026: they closed 2025 at $11.29, fell to $8.09 on 30 Mar 2026, rose 17.9% to $16.95 on 26 Aug (the SK licence), fell 14.7% to $12.79 on 10 Sep (the FDA hold), rose 25.0% to $14.69 on 22 Oct (the resubmission accepted) and closed at $13.38 on 21 Dec (Yahoo). No cause was found for some moves, among them +15.6% on 17 Sep and -9.2% on 20 Nov. Against the first-pass screen row: the notes are $250M of principal, entered at $295M for all they require, not $300M; cash is $594M with both upfronts, not $164M plus $400M; troriluzole's odds are 40%, not 78%, and its exclusivity ends in 2036, not 2038; opakalim's peak is $1,100M, not $2,500M, and its launch 2030, not 2028; BHV-1300's peak is $850M, not $1,500M, and BHV-1400's $700M, not $1,500M, in a market with four branded drugs. Against other records: patients and prices in focal epilepsy follow the Xenon record and those in Graves' disease the Immunovant record. Opakalim (35%) sits below azetukalner (85%, filed); the tracker's other focal epilepsy lines are RAP-219 at 45% and vormatrigine at 20%. BHV-1300 (35%) sits below imeroprubart (58%) and efgartigimod (40%), and its US patient-years are held to the argenx record's 6,000. The Xenon record and both comparison files still say the SK deal had not closed; it closed on 3 Dec 2026, and Biohaven had received $430M by then. Not found: the RISE 3 result, any lifting of the hold, a first patient in the BHV-1400 Phase 3, what is new in the troriluzole resubmission, its price, SK's royalty tiers and milestone events, the 10-Q's table of research cost by programme (figures from search extracts are marked), and cash after 30 Sep 2026. Rival data and prices marked as search extracts or trade press were not confirmed at a primary source. People are referred to by role. Second check, 22 Dec 2026 (a second reviewer went through the draft input by input against the two fact files and the source check, read the SK licence, the Q3 2026 release and the 16 Nov 2026 presentation again at sec.gov and the registry records the checker saved that day, and rebuilt the cash, the shares, the notes and the cash schedule). The model value went from $7.38 to $6.01 a share, the value after costs from $3.72 to $3.34, the stress test from $3.48 to $2.78 and the stress test after costs from $1.63 to $0.84. Changed. The notes: they are one capped sum, and the draft counted parts of it in three places (the $250M principal in debt, 6.25 points of troriluzole's margin, the approval payment in the costs of two lines). The whole sum is now in debt at its present value, $295M, and in no line: troriluzole's margin went from 54% to 60% and its cost from $45M to $17M, opakalim's cost from $71M to $50M. BHV-1300: odds 42% to 35%, because the tracker gives efgartigimod 40% and imeroprubart 58% on far more evidence; peak $1,000M to $850M, the argenx record's 6,000 US patient-years; and the faster fall in sales of a small molecule after 2039, which is what the company calls it. Opakalim: odds 40% to 35% (more weight on the hold), royalty 15% to 14% (the lowest tier through the launch years), launch 2029.5 to 2030.0 (the draft's own filing date plus a review). SK's last $50M: weighted 90%, $44.5M to $40.1M. Spending: troriluzole is now the owned line with the most value ($308M against $135M for BHV-1300), so by the tracker's rule the period ends in 2029.3, not 2032.2, and the raise, rebuilt on contracted inflows only, is $670M, not $1,580M. The rule is kind here, and the spending note gives the figures to 2032.2. For the same reason the lead drug graded for its evidence is troriluzole (Contested), not BHV-1300 (Early signal). Wording: the BHV-8000 trial is not called pivotal in the release or the presentation; no source read says what kind of molecule BHV-1400 is; a BHV-8000 catalyst was added; five trade-press dates known only to the month or the year are marked so. Kept: cash $594.0M (164.0 + 80.0 + 350.0); 156.12M diluted shares (no share sale appears in the filing list since the 10-Q); the 12% rate; troriluzole's 40%, $500M, launch and 2036.1; opakalim's $1,100M and the $150M of milestones; BHV-1300's stage (the registry shows the Phase 3 recruiting since 26 Jun 2026), margin, launch, $220M of cost and Ono's $20M; BHV-1400, BHV-8000 and BHV-1530 as entered, with BHV-8000 at the Phase 3 label on its registry phase, size and endpoint; $340M a year of spending. Not confirmed at a primary source by this check: the 10-Q's table of research cost by programme (the Kv7 and BHV-1300 figures come from search extracts); the redacted parts of the SK licence (royalty tiers, milestone events, notice period, the cost-sharing section); how far the noteholders' rate on troriluzole sales rises after the 2030 test, which sets the range given for the notes; whether the 10-K calls the BHV-8000 trial pivotal; the approval route for BHV-1300; the BHV-1530 data (a reposted release); and the rival data and prices marked as search extracts or trade press.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. At $13.38 the market value is $2,021M on 151.06M shares, or $2,089M on 156.12M diluted. Add $295M for the notes, take off $594M of cash and $40.1M for the last SK payment, and the market pays about $1,750M for the drugs before any uncharged running costs. The model gives them $599M (troriluzole $308M, opakalim $84M, BHV-1300 $135M, BHV-1400 $83M, BHV-8000 -$5M and BHV-1530 -$5M). The running costs the lines leave out, charged to 2029.3, have a present value of $714M. The shares closed 2025 at $11.29, fell to $8.09 on 30 Mar 2026, and rose to $16.95 on 26 Aug when SK licensed the epilepsy drugs. The FDA hold took them down 14.7% on 10 Sep, and the accepted resubmission up 25.0% on 22 Oct. At $13.38 the price is 123% above the model value.",
+  "marketFears": [
+   "The FDA turns troriluzole down again after the 8 Feb 2027 committee",
+   "RISE 3 disappoints, or the hold on opakalim drags on",
+   "New shares are sold to pay for four late-stage programmes",
+   "The notes take the first money from any approval",
+   "The degraders arrive behind Immunovant and argenx"
+  ],
+  "closesGap": [
+   {
+    "event": "RISE 3 topline in focal epilepsy (guided 2H 2026, not found by 22 Dec)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "FDA advisory committee on troriluzole",
+    "date": "2027-02-08"
+   },
+   {
+    "event": "FDA decision on troriluzole (Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "SK Biopharmaceuticals pays the last $50M",
+    "date": "2027-12-03"
+   },
+   {
+    "event": "BHV-1300 Phase 3 primary completion (registry)",
+    "date": "2028-01-31"
+   }
+  ],
+  "trapRisks": [
+   "Troriluzole refused: $3.95 ($1.75 after costs).",
+   "RISE 3 fails: $5.20 ($2.69 after costs). Both fail: $3.14 ($1.20 after costs).",
+   "Even with BHV-1300 certain to be approved the value after costs is $6.60, and with troriluzole certain $5.99, because about $340M a year of running costs is not in the drug lines.",
+   "The running costs are charged only to 2029.3. Charged to 2032.2, two years after BHV-1300's modelled launch, with the $1,850M raise that schedule gives, the value after costs would be $3.09, and -$2.67 with no raise.",
+   "A good result may be followed at once by a share sale: a $350M at-the-market programme is unused.",
+   "Whatever is approved, the noteholders are due $250M by the end of 2030 and $487.5M to $525M in all ($562.5M if paid late). The model carries this at $295M."
+  ],
+  "financing": "$594M on the reported footing, notes sold for $250M, $50M due from SK in December 2027. Operations used $341.9M in nine months of 2026 ($42.7M of it a one-off payment to Knopp) and $106.9M in Q3; at that rate the $594M and SK's $50M last about six quarters from 30 Sep 2026, to about the first quarter of 2028, and cash at the end of 2026 is likely to be a little under $500M (my estimate). A going-concern note in the audit due 1 Mar 2027 would breach the notes, and the 10-Q's own statement reaches only one year. In 2026 the company sold 17.2M shares for $178.9M net, about $10.42 each, all in Q1; up to $350M more can be sold the same way. From 30 Sep 2026 to 2029.3 the model's plan needs about $1,312M and has $644M in hand or contracted, a shortfall of about $670M. To 2032.2, with all six drugs' costs and the $250M due to the noteholders at the end of 2030, the shortfall is about $1,850M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $6.01 a share against $13.38 (-55%); $3.34 after costs ($1.43 with no shares sold); $2.78 under the stress test and $0.84 with both. Even with troriluzole approved and RISE 3 positive it is $9.76, below the price. The price needs either much larger products than modelled or success in most of the pipeline: with all six approvals certain the model gives $26.62 before costs and $19.94 after. The costs are charged lightly: about $340M a year for 2.4 years, to two years after troriluzole's modelled launch, as the tracker's rule has it, although troriluzole alone would not pay them. Charged to 2032.2, two years after BHV-1300's modelled launch, with the $1,850M raise that schedule gives, the value after costs would be $3.09, and -$2.67 with no raise."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Troriluzole, filed for spinocerebellar ataxia; behind it the degraders BHV-1300 and BHV-1400",
+  "reason": "Nothing is approved, and no owned drug has controlled proof. Troriluzole, the largest line in the model, failed its randomised trials, has been refused once, and its main patent ends in 2036. Opakalim is a royalty on a second-in-class drug. The degraders could last (patents to 2039 and beyond) and suit common diseases, but the lead one has hormone data in three patients, strong rivals and, as a small molecule by the company's description, no biologic exclusivity to fall back on.",
+  "exclusivityThrough": "2036 for troriluzole, before any extension; 2039 for BHV-1300",
+  "threats": [
+   "A second FDA refusal of troriluzole",
+   "Immunovant and argenx in Graves' disease",
+   "No proof yet in a controlled trial for any owned drug",
+   "Money: the plan needs far more than the company holds"
+  ],
+  "checked": true,
+  "_checkNote": "Second check of 22 Dec 2026: the grade is kept at Unproven. The anchor moved from BHV-1300 to troriluzole, now the largest line, with the degraders behind it; the reason no longer counts on biologic exclusivity for BHV-1300, which the company describes as a small molecule."
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 340,
+  "annualBasis": "Research on no modelled drug: nine-month research cost was $306.5M. Less direct cost of the modelled drugs: Kv7 $52.9M, troriluzole $15.9M and BHV-1300 $20.8M (nine months; search extracts of the 10-Q, the first and last not confirmed), and BHV-1400, BHV-8000 and BHV-1530 at three times their Q1 figures, $34.5M (my estimate; nine-month figures not found). That leaves $182.4M, $243M a year: staff for all programmes, taldefgrobep, BHV-1510, preclinical work. Less $12M a year because staff cost was heavier in Q1 (stock awards) than since = $232M. From the first-quarter table alone, which the fact file took from the 10-Q itself, the same sum comes to about $223M a year. General and administrative at the Q3 rate, $24.6M x 4 = $98M. Selling costs before launch, about $9M a year (my estimate: $15M for troriluzole before its launch and the first few million for BHV-1300). Total $339M, entered as $340M. Stock compensation is in it: $18.6M in Q3, $74M a year; leaving it out, the value after costs is $3.92. Cross-check: cash used in Q3 at a yearly rate is $427M; less about $165M of direct cost on the modelled drugs that is $262M, against $266M here in cash. Staff time that SK repays is not disclosed and not taken off.",
+  "untilYear": 2029.3,
+  "untilBasis": "Two years after the modelled launch of troriluzole (2027.3), the owned drug that carries the most value after the second check ($308M against $135M for BHV-1300): to 2029.3, 2.4 years from the valuation date. The first draft charged to 2032.2, two years after BHV-1300's launch, when BHV-1300 was the larger line. The rule is kind here. Troriluzole is at 40%; if it is approved the model has about $205M of sales and $99M of profit before tax from it in 2029, and $300M a year at its peak, against $340M a year of spending, and nothing else is launched before 2030. Charged to 2032.2, two years after BHV-1300's modelled launch, with the $1,850M raise that schedule gives, the value after costs would be $3.09, and -$2.67 with no raise; under the stress test it would be $1.65.",
+  "raiseUSDm": 670,
+  "raiseBasis": "Cash schedule from 30 Sep 2026 to 2029.3, 2.55 years, contracted inflows only. Out: running costs in cash, $266M a year (the yearly figure less stock compensation) = $677M; development of the modelled drugs inside the period, at full cost and not weighted by the odds, $635M (troriluzole $15M, opakalim $50M, BHV-1300 $220M and BHV-8000 $110M in full, because their trials end before 2029.3, and BHV-1400 $132M and BHV-1530 $108M in proportion to time). Total $1,312M. In: cash $594M and SK's $50M. Shortfall $668M, entered as $670M. Nothing is due to the noteholders in the period unless a drug is approved; $250M falls due to them on 31 Dec 2030, about twenty months after it ends. SK's and Ono's milestones are contingent and left out. If troriluzole is approved the picture inside the period hardly changes: about $56M of profit before tax comes in, and about $55M goes to the noteholders and $6M to licensors (shortfall $673M). The first draft's schedule ran to 2032.2 and counted profit from troriluzole and opakalim by their odds: $1,580M. On contracted inflows the schedule to 2032.2 needs $2,492M (all six drugs' costs and the $250M) against $644M: $1,850M, or about $1,240M if troriluzole is approved. The new shares are counted at the model value of $6.01, because it is below the price: $670M is 111M shares. A larger raise flatters the figure, since buyers pay the model value for shares worth less after the costs: with no raise it is $1.43, with half $2.64. A raise at the share price would need 50M shares.",
+  "_checkNote": "Changed by the second check of 22 Dec 2026: the yearly figure is kept at $340M, the end year moved from 2032.2 to 2029.3 and the raise from $1,580M to $670M. The end year follows the tracker's rule, the modelled launch of the owned drug that carries the most value plus two years. In the first draft that drug was BHV-1300. After the check it is troriluzole, because the noteholders' claim was taken out of troriluzole's line and counted once in debt, and because BHV-1300's odds, peak and fall in sales after 2039 were corrected. The rule is kind here, and the basis says so and gives the figures to 2032.2. The yearly figure was rebuilt from the fact files' figures (nine-month research cost $306.5M, third-quarter general and administrative cost $24.6M and stock compensation $18.6M) and holds: the direct costs of the six modelled drugs are out, because they are the drugs' development; everything else is in once; stock compensation is in the charge and out of the cash schedule. The nine-month programme figures for the Kv7 drugs and BHV-1300 come from search extracts and were not confirmed in the 10-Q; the first-quarter table gives about $223M a year for the research part against $232M here. The raise was rebuilt on contracted inflows only, as in the tracker's other checked records with no sales; the first draft also counted profit from troriluzole and opakalim by their odds."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "troriluzole-spinocerebellar-ataxia",
+  "drug": "Troriluzole",
+  "indication": "Spinocerebellar ataxia",
+  "evidence": "Both randomised comparisons missed: Study 206 over 48 weeks (f-SARA 5.1 against 5.2 on placebo, n=213) and Study 201 over 8 weeks (p=0.52). The case rests on a three-year comparison with matched external controls (206-RWE: 50% to 70% slower decline, company figures), a post hoc signal in type 3 (-0.56, p=0.0450) and fewer falls. The FDA refused to file the first application in 2023 and turned the second down in November 2025, naming bias and design flaws in the external-control study; the resubmission adds analyses, not a trial. BHV-1300, the next owned line by value, would grade as Early signal: hormone data in three patients and no controlled result.",
+  "vsStandard": "No treatment is approved for spinocerebellar ataxia, which worsens steadily; a drug that slowed it would fill a real gap. Generic riluzole, which troriluzole becomes in the body, is cheap and could be used in its place.",
+  "mechanism": "The body turns troriluzole into riluzole, which lowers glutamate. Whether that slows ataxia has not been shown in a controlled trial of this drug.",
+  "path": "Second FDA review: advisory committee on 8 Feb 2027 and a decision in the first quarter of 2027 (exact day not disclosed).",
+  "risk": "The FDA has already judged the external-control study inadequate once, and the committee will be asked about the same evidence.",
+  "provesIt": {
+   "event": "FDA decision on troriluzole (Q1 2027)",
+   "date": "2027-03-31"
+  },
+  "_checkNote": "Changed by the second check of 22 Dec 2026 from BHV-1300 (Early signal) to troriluzole (Contested): after the check troriluzole is the line that carries the most value, and it is the nearest to a decision."
+ }
+}

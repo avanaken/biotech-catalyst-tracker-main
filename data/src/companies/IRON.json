@@ -1,0 +1,826 @@
+{
+ "ticker": "IRON",
+ "name": "Disc Medicine, Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "Watertown, Massachusetts",
+ "website": "https://www.discmedicine.com",
+ "status": "independent",
+ "statusNote": "Independent. No merger agreement, strategic review or activist was found in the SEC filing index to 22 Dec 2026. The company came to the market through its merger with Gemini Therapeutics. Access Industries reported 2,943,410 shares (204,081 of them pre-funded warrants), 6.6%, on 26 Oct 2026. Atlas Venture funds linked to a director sold 57,431 shares between 27 Nov and 3 Dec 2026 at about $90 to $91 under a plan set in July 2026; an officer gave notice on 21 Dec 2026 of a 5,000-share sale, also under a plan.",
+ "profile": "clinical_stage",
+ "oneLiner": "Disc develops drugs that act on heme and iron: bitopertin, a daily tablet for the light-pain disease EPP, won its Phase 3 in October 2026 and is due back at the FDA, with a decision guided for mid-2027; two antibodies for blood disorders are in Phase 2.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $83.51 (the 21 Dec 2026 close) the market value is $3,803M on 45.541M shares, or $4,084M diluted. Less $1,109M of cash net of debt, the market pays about $2,976M for the drugs. The model gives them $636.3M: bitopertin $616.2M, selcodebart $19.3M and DISC-3405 $0.7M. With the cash that is $35.68 a share (-57%), and $26.17 (-69%) after the overhead, research and launch cost the drug lines leave out. The price equals the model value only at about $2,450M of bitopertin peak sales, against $550M here. The next tests are the rival tablet's FDA date at the end of February 2027 and bitopertin's own decision by mid-2027.",
+ "therapeuticAreas": [
+  "Hematology",
+  "Rare disease",
+  "Dermatology"
+ ],
+ "market": {
+  "price": 83.51,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 3803.1,
+  "sharesBasicM": 45.54,
+  "sharesDilutedM": 48.91,
+  "sharesNote": "Basic: 45,540,842 common shares at 29 Oct 2026 (Q3 10-Q cover), which include the 6,900,000 sold in October 2026. Diluted 48.91M: plus 445,422 pre-funded warrants at $0.0001, counted as shares; plus 1.551M net from options by the treasury-stock method at $83.51 (3,487,422 at an average $46.48 and 18,165 granted later at $60.48); plus 1.369M stock units (1,351,975 at 30 Sep 2026 and 17,395 granted later) in full. Left out: 12,639 shares under the purchase plan, and anything sold under the at-the-market programme of 5 Nov 2026 (up to $189.9M; no sales are reported). The options are counted at one average price, so any above the market price make the count slightly low. No other warrants, preferred stock or convertible debt were found, and no reverse split in 2025 or 2026.",
+  "cashUSDm": 1168.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "$682.8M of cash and marketable securities at 30 Sep 2026 (89.983 + 592.833 = 682.816) plus about $485.9M net from the October 2026 offering: 6,900,000 shares at $75.00, the 900,000-share option included (8-K of 22 Oct and Q3 release of 5 Nov 2026) = $1,168.7M, or $23.89 a diluted share. Spending since 30 Sep 2026 is not deducted, as in the tracker's other records. Restricted cash of $0.2M is left out.",
+  "debtUSDm": 60.0,
+  "debtNote": "The principal owed on the Hercules term loan, $60.0M: $30.0M drawn in November 2024 and $30.0M in June 2026. $4.4M of it is due in 2028 and $55.6M in 2029; the loan matures on 1 Dec 2029 and pays interest only until November 2028, at the greater of 8.25% or prime plus 1.75%. The balance sheet of 30 Sep 2026 carries the loan at $59.745M (the principal less $1.28M of unamortized costs, plus $1.025M of the end-of-term charge accrued so far); the tracker enters the principal, as the second check decided. The end-of-term charge is separate and is not in this figure: 6.75% of the principal ($4.1M) if the loan is repaid on or after 6 Nov 2028, and 5.85% ($3.5M) if it is repaid between 6 Nov 2026 and that date. Counting the $4.1M would take about $0.08 a share off. More can be drawn: $50.0M at the company's option to 30 April 2027, up to $65.0M on milestones and up to $25.0M more. Left out: operating leases of $1.3M, and licence milestones, which are contingent (Roche's $15.0M on US approval is in bitopertin's remaining cost).",
+  "quarterlyOpexUSDm": 64.2,
+  "runwayGuidance": "5 Nov 2026 (Q3 release), repeated on 16 Dec 2026: cash and the offering proceeds fund operations and debt service into 2030; before the offering, into 2029. No going-concern doubt is raised.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 128.08,
+  "analystRatingSummary": "StockAnalysis (secondary source, dated 17 Dec 2026): 14 analysts, average target $128.08, range $104 to $175; revenue forecast for 2027 $43.5M. Other sites give averages from about $100 to $113, on older data. Reported as facts, not used as inputs."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. Nothing with a filed size and date lies outside the three lines. Not counted: the national priority voucher, which the company does not describe as something it can sell and whose remaining benefit it calls unclear; up to $202.0M of contingent milestones on old Gemini assets licensed to Oak Bay Biosciences, none achieved or probable; the preclinical antibody DISC-0998; selcodebart in inflammatory bowel disease and DISC-3405 in sickle cell disease, whose cost is only partly in the figures (see researchNotes). Tax losses are not valued: at 31 Dec 2025 the filings report $342.9M of federal losses, $331.8M of state losses and $32.1M of federal research credits, under a full allowance and with no study of ownership-change limits. The company pays no tax today; the model taxes every profit at 21%.",
+ "thesis": {
+  "bull": [
+   "APOLLO met both co-primary and every secondary endpoint in 183 patients: 12.2 more hours in light without pain in month 6 and 71% fewer phototoxic reactions, the clinical proof the FDA asked for in February 2026.",
+   "The rejection letter raised only efficacy; nothing on safety or manufacturing.",
+   "Cash of $1,168.7M against $60.0M of loan principal, guided to last into 2030, pays for the launch and the planned Phase 3 trials; no raise is needed in the model.",
+   "Two antibodies on proven iron biology: selcodebart has a Phase 3 plan agreed with the FDA, and rusfertide's approval supports the approach behind DISC-3405."
+  ],
+  "bear": [
+   "At $83.51 the market pays about $2,976M for the drugs, which would need about 4.4 times the bitopertin peak sales modelled here.",
+   "How many people have EPP is disputed: the company counts 14,000 diagnosed in the US, Clinuvel 5,000 to 10,000 in the world. The approved implant sells $64.3M a year.",
+   "Dersimelagon, another tablet, has its FDA date four months earlier.",
+   "Bitopertin has no composition patent after 2026, and Roche takes a royalty of up to the high teens.",
+   "The two antibodies enter Phase 3 behind rivals; at the odds here they add $19.3M and $0.7M."
+  ],
+  "keyDebate": "How many patients will take a daily tablet for EPP, and at what price. Approval is the smaller question: with it certain the value is only $38.13 a share. The price needs about $2,450M of peak sales at the record's odds, about 12,000 US patients in place of 2,700 at the same price and mix."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By end of 2026 (guided)",
+   "certainty": "guided",
+   "event": "Bitopertin application resubmitted to the FDA with the APOLLO data",
+   "assetId": "bitopertin-epp",
+   "type": "Regulatory filing",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "A release saying the resubmission is in, followed by the FDA's action date.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-01",
+   "dateLabel": "Late February 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Annual report for 2026: cash at year-end, any at-the-market sales, spending plans for the Phase 3 trials",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "winLooksLike": "Cash of about $1.1B and the runway still into 2030.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448711/iron-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "End of February 2027 (FDA action date)",
+   "certainty": "fixed",
+   "event": "FDA decision on LEO's dersimelagon, the rival tablet for EPP and XLP",
+   "assetId": "bitopertin-epp",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "The percentage is the chance that the FDA approves the rival on its date (priority review; its Phase 3 met its primary endpoint). An approval is not a win for Disc: it puts a tablet on the market about four months ahead, and it sets the first US price for a tablet in EPP. A delay, or a label that does not claim fewer phototoxic reactions, would help Disc.",
+   "sourceUrl": "https://via.ritzau.dk/pressemeddelelse/15168872/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma?publisherId=12353927"
+  },
+  {
+   "date": "2027-05-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "RESTORE-PV topline for DISC-3405 in polycythemia vera",
+   "assetId": "disc-3405-polycythemia-vera",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "About 70% or more free of phlebotomy on monthly dosing as well, few anemia events, and a Phase 3 design.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "FDA decision on bitopertin in EPP",
+   "assetId": "bitopertin-epp",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Traditional approval for patients aged 12 and over, with the light-time and phototoxic-reaction results in the label.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "First patients in ELEVATE-nTD and ELEVATE-TD, the two Phase 3 trials of selcodebart",
+   "assetId": "selcodebart-myelofibrosis-anemia",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Both trials recruiting, with the size and endpoints agreed with the EMA too.",
+   "sourceUrl": "https://www.biospace.com/press-releases/disc-medicine-provides-update-on-selcodebart-development-program-and-registrational-pathway-following-positive-end-of-phase-2-fda-meeting"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "European application for bitopertin",
+   "assetId": "bitopertin-epp",
+   "type": "Regulatory filing",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "An application on APOLLO alone, with orphan status kept.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Phase 3 start for DISC-3405 in polycythemia vera",
+   "assetId": "disc-3405-polycythemia-vera",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "A placebo-controlled trial on monthly dosing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided; no quarter given)",
+   "certainty": "guided",
+   "event": "First data for selcodebart in the anemia of inflammatory bowel disease (RALLY-IBD) and more sickle cell data for DISC-3405",
+   "assetId": "",
+   "type": "Early readout",
+   "importance": "low",
+   "winLooksLike": "Hemoglobin gains in most of about 21 patients; neither use is counted in the model.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "bitopertin-epp",
+   "drug": "Bitopertin",
+   "brand": "none yet",
+   "codes": "DISC-1459",
+   "indication": "Erythropoietic protoporphyria (EPP) and X-linked protoporphyria (XLP), age 12 and older",
+   "modality": "oral small molecule",
+   "target": "Glycine transporter 1 (GlyT1)",
+   "mechanism": "Blocks the transporter that brings glycine into developing red cells. Glycine is the first ingredient of heme, so less of it means less protoporphyrin IX (PPIX), the light-sensitive molecule that builds up in EPP and burns the skin in sunlight. A 60 mg tablet once a day.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 complete and positive (APOLLO, NCT06910358, 183 patients, primary completion 8 Sep 2026). Resubmission of the US application is guided for the end of 2026 and an FDA decision for mid-2027; no filing or release to 22 Dec 2026 says it has been sent in, so the stage is Phase 3 and not Filed (the SEC filing index, read again on 22 Dec 2026, shows nothing after the 8-K of 16 Dec 2026 but a Form 144). The regulatory path: the first application, for accelerated approval on the PPIX biomarker, went in in September 2025 with a national priority voucher and was turned down on 13 Feb 2026. The letter (read in full) names one deficiency, efficacy: the FDA agreed that bitopertin lowers PPIX, but called about 40% relatively modest and saw no association with the sunlight endpoints in the two Phase 2 trials. It asked for evidence from an adequate and well-controlled trial on a clinical endpoint, and named the then running Phase 3 as one way to a traditional approval. It raised no safety or manufacturing deficiency. APOLLO answers that request: it won on a clinical co-primary endpoint, time in light without pain (12.2 hours more in month 6 than placebo, p=0.0010), as well as on PPIX (-41.4%, p<0.0001). After a Type A meeting the company said APOLLO, if successful, can be the basis of the response and could support traditional approval. A full response of this kind normally gets a six-month review (my reading of FDA practice; the class has not been announced), so late December 2026 leads to about the end of June 2027. The letter gives one year to respond, to about 13 Feb 2027, and allows a request for more time.",
+   "designations": "FDA orphan designation for EPP; positive opinion from the EU orphan committee for EPP (10-K). A Commissioner's National Priority Voucher was granted in October 2025; the 10-K says it is unclear what benefit remains, and no value is given to it. No Fast Track or rare pediatric designation was seen in the parts read.",
+   "rights": "Licensed from Roche in May 2021, worldwide and exclusive. Owed: tiered royalties from high single digits to high teens for at least 12 years from first sale in each country (cut by 25% without a valid claim and by up to 50% with generics); up to $50.0M of milestones for a first use, of which $10.0M is paid and $15.0M falls due on US approval; up to $35.0M for a second use; up to $120.0M on yearly sales thresholds.",
+   "econType": "owned",
+   "netMarginPct": 49,
+   "econNote": "My estimate; no company figure exists. In the US Disc sells the drug itself: about 68% before the royalty, the upper half of the tracker's 60 to 70% for an owned specialty drug (a tablet made in four steps, a small group of prescribers), less about 13 points of Roche royalty (the middle of a high-single-digit to high-teens scale; the tiers are not public) = 55%. Outside the US about 25% after the same royalty, at lower prices. Weighted on the sales below that is 50.2%, less about one point for Roche's sales milestones of up to $120.0M, whose thresholds are not public: 49%. The $15.0M due on US approval is in the remaining cost, not here. The rest of the first-use cap (up to $25.0M more, if the $10.0M paid counts toward the $50.0M) has no filed trigger or size and is not counted. At 60% the value is $38.79 a share, at 40% $33.13.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "My estimate, built from patients; the result leans on it more than on any other input. US: the company counts about 20,000 people from genetics, about 14,000 diagnosed aged 12 and over and about 6,000 \"engaged\" in care, from claims of 2016 to 2022. Those are the company's own counts and they are disputed. Clinuvel, which has sold the only approved drug for years, puts the world total at 5,000 to 10,000 (its 20-F). The 10-K's own range of 1 in 75,000 to 1 in 200,000 gives about 1,700 to 4,500 people in the US (my arithmetic on about 340 million people). A published European rate for diagnosed people (0.00092%, about 9 per million) gives about 3,000. A UK genetic study (about 59 per million) supports the 20,000. The pool used here is the company's 6,000 in care, which is already above every independent count of diagnosed patients. The draft took 8,000 (the 6,000 plus a quarter of the other 8,000 diagnosed); the second check took the extra 2,000 out, because no source supports patients beyond the company's own count. Share on bitopertin at the peak: 45%, 2,700 patients. That is 19% of the 14,000 the company calls diagnosed, 45% of its engaged count, and about nine in ten of all the diagnosed patients the European rate would give. The rest of the pool: dersimelagon about 25% (1,500 patients), the implant about 5% (300) and about 25% on no drug. Dersimelagon, LEO's tablet, has an FDA date at the end of February 2027, about four months before bitopertin's, so it reaches the same patients first. Bitopertin gets the larger share because it lowers the cause of the disease and cut phototoxic reactions by 71%, where dersimelagon's Phase 3 did not show a significant fall in them (trade press); dizziness (49% against 11%) and arriving second hold it back. Three in four patients in care on a drug is a generous share. The implant's whole revenue of $64.3M would pay for at most about 440 US patients a year, at about $49,000 an implant and three implants each (my arithmetic; the US part of its sales is not disclosed), seven years after its US approval and with more than 100 trained US centres (20-F). Tablets need no trained centre and can be given from age 12, which is the reason to expect many more patients on them. Paid for a full year: 85%, 2,295 patient-years. Price: no company figure exists. The implant costs about $49,000 to $56,000 each (pricing sites and a Medicaid document, not a primary source), so three to four a year list at about $148,000 to $225,000; the company's \"$2B+\" US market works out at $143,000 per diagnosed or $333,000 per engaged patient. I assume a list price of about $250,000 and $200,000 net. US: $459M. Europe is counted: about 4,800 diagnosed (9 per million on about 520 million people in the EU and UK; Italy's own count is only 3 per million, where 56% of the 179 patients had tried the implant), 30% on the drug, 1,440 patients at about $60,000 = $73M; an EU application is planned for the second half of 2027. Elsewhere about $15M. Total $547M, entered as $550M. For comparison: Scenesse sold $64.3M worldwide in the year to June 2026; LEO agreed to pay up to $435M upfront and near-term, plus royalties, for dersimelagon; data-service consensus for the whole company is $176M in 2028, $744M in 2030 and $1,464M in 2032 (secondary, in the tracker's first-pass row), against bitopertin sales here of $33M, $261M and $501M before the odds. Range: about $320M if the US holds only the 3,000 diagnosed patients of the European rate, at the same shares and price ($29.87 a share), to $1,460M, the 2032 consensus for the whole company ($58.64 a share). Half the treated patients: $28.74 a share; twice: $49.55.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.6,
+   "yearsToPeak": 6,
+   "loeYear": 2039.0,
+   "loeBasis": "A judgement, not a date, weighted in the open. Roche's composition patent expires in 2026, before the drug is approved, and its crystal-form patents end in 2027 with none listed for the US. What protects bitopertin: seven years of US orphan exclusivity from approval (to about mid-2034; it bars the same drug, not dersimelagon), five years as a new chemical entity inside that, ten years of EU orphan exclusivity if approved there, and Disc's own patents on treating EPP and on solid forms, to 2041, with one granted US patent expected to run to 2042. Method and solid-form patents are easier to challenge than a composition patent. I give them two chances in three of holding to about 2041.5 and one in three of failing at the orphan date: 0.67 x 2041.5 + 0.33 x 2034.6 = about 2039. The two in three is my judgement; no source gives it. For it: the patents claim the treatment of EPP, the only use the label will have, so a copy could not leave that use off its label (my reading), and one US patent is granted. Against it: Roche had filed on the drug's use in blood disorders years earlier (a family to 2035), the kind of earlier work a challenger would cite. Ending at the orphan date (2034.6) gives $30.72 a share, at 2041.5 $37.55, and at even odds (2038.0) $34.76. A drug approved only for orphan diseases is exempt from Medicare price negotiation (conditions apply), so no negotiated price is assumed. Launch 2027.6: a decision about the end of June 2027 and first sales about August. Sales then fall on the engine's small-molecule curve.",
+   "remainingDevCostUSDm": 65,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 85,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 is about 60% and for a filed drug about 90%. Bitopertin sits between: the pivotal trial is done and positive, the application is not yet in. Up from 60: APOLLO was randomized and double-blind with placebo in 183 patients and won on both co-primary endpoints and every secondary one, including phototoxic reactions (rate ratio 0.29); it is the trial the FDA itself named as a way out of the February 2026 letter; the letter raised nothing on safety or manufacturing, so the rest of the file has been through one review; no related serious event was seen. The size of the gain is within what the FDA has accepted in this disease: it approved the implant in 2019 on a median of 64.1 against 40.5 hours in direct sunlight on days without pain over 180 days in one trial, and 6.0 against 0.75 hours over 270 days in another (Scenesse label). Bitopertin's 12.2 more hours in month 6 and 58.6 more over six months are measured differently and cannot be set beside those directly, but they are not small next to them. Held below 90: not filed yet; the FDA refused the first application ten months ago and called a PPIX fall of about 40% relatively modest; one pivotal trial; the light-time endpoint is reported by patients and dizziness in half of them could have shown some who was on the drug (my point, not the FDA's); the 95% interval for the gain runs from 5.0 to 19.5 hours (trade press); a company that has never had a drug approved or launched one, with single-source contract makers. Result 85%. The tracker's rule after a positive pivotal readout with no safety signal that threatens approval is 85% to 92%, and the draft took 87%. The second check set the bottom of that range: a refusal ten months ago and no filing yet are more than most drugs in the range carry. It did not go below the range, as some records do when a filing rests on part of a trial, because the trial is the one the FDA named, the gain meets the bar it has used, and the dizziness is short (a median of 4 days) and not a safety signal that threatens approval. Next catalyst, the FDA decision guided for mid-2027, carries the same 85%. At 90%, the base rate for a filed drug: $36.49 a share; at 75%: $34.04.",
+   "keyTrial": "APOLLO (NCT06910358): age 12 and over, EPP or XLP, 1:1 bitopertin 60 mg or placebo for 6 months, US, Canada, Europe and Australia; 91 and 92 patients. Co-primary: change in whole-blood metal-free PPIX, and time in light without pain in month 6. HELIOS (NCT05883748), the open-label extension, runs to June 2028; 97% of APOLLO patients joined it.",
+   "efficacy": "APOLLO: PPIX -41.4% against placebo (-45.7% against -4.4%, p<0.0001); 12.2 more hours in light without pain in month 6 (p=0.0010; 41.1 against 28.9 hours by arm, trade press); 58.6 more hours over six months (p<0.0001); phototoxic reactions down 71% (71 in 24 patients against 231 in 52); 56 minutes longer to the first warning symptom in adults (p=0.0077); gains in adults (+11.67 hours) and under-18s (+9.39). Earlier: AURORA (75 adults) cut PPIX by 41.7% at 60 mg but did not show a significant gain in sunlight time.",
+   "safety": "APOLLO: any adverse event 85% against 75%; dizziness 49% against 11%, median 4 days; nausea 20% against 11%; Grade 3 events 7% against 3%; no related serious event; one patient stopped for a raised liver enzyme. Exposure of more than 2.5 years in the extension.",
+   "evidenceGaps": "Whether the application has been resubmitted and its review class; the price; an independent count of US patients (3,000 to 20,000 on the sources read); a trial against dersimelagon or the implant; whether lower PPIX protects the liver, the disease's rare but gravest harm; the journal paper itself was not opened.",
+   "nextCatalyst": "Resubmission by the end of 2026 (guided); FDA decision by mid-2027 (guided).",
+   "competition": "Afamelanotide implant (Scenesse, Clinuvel): approved in the US in 2019 for adults, every two months, darkens the skin and does not lower PPIX; sales $64.3M in the year to June 2026; its US orphan exclusivity ended in October 2026. Dersimelagon (LEO, tablet, age 12 and over): priority review, FDA date end of February 2027; in INSPIRE (165 patients, 16 weeks) 23 minutes longer to the first symptom (p=0.004), phototoxic reactions numerically fewer but not significant, skin darkening common; LEO agreed to pay up to $435M upfront and near-term. The 56 and 23 minutes come from different trials and cannot be compared directly. PORT-77 (Portal, tablet): Phase 2b/3, 225 patients, to March 2029; plasma PPIX fell 79% over four days in a small Phase 2a (search extract).",
+   "categoryName": "Erythropoietic protoporphyria",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Afamelanotide (Scenesse); dersimelagon (LEO, under FDA review); PORT-77 (Portal).",
+   "risks": [
+    "A second refusal, or a delay past mid-2027, or a label narrower than age 12 and over",
+    "Dersimelagon arrives first and holds the patients who most want a tablet",
+    "Far fewer US patients than the 14,000 the company counts",
+    "Payers hold the price near the implant's",
+    "The method and solid-form patents fail and generics enter about 2034",
+    "Dizziness at the start of treatment makes patients stop"
+   ],
+   "sources": [
+    {
+     "name": "Disc 8-K: APOLLO topline",
+     "date": "2026.10.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526424649/d156263d8k.htm"
+    },
+    {
+     "name": "Disc presentation at ASH (8-K Exhibit 99.1; APOLLO, RALLY-MF, RESTORE-PV, 2027 milestones, markets)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+    },
+    {
+     "name": "FDA complete response letter, NDA 220707 (FDA copy, read in full)",
+     "date": "2026.02.13",
+     "url": "https://download.open.fda.gov/crl/CRL_NDA220707_20260213.pdf"
+    },
+    {
+     "name": "FDA complete response letter (SEC copy, 8-K Exhibit 99.2)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526051504/iron-ex99_2.htm"
+    },
+    {
+     "name": "Disc APOLLO presentation, slide 17 (US patients: 20,000 predicted, 14,000 diagnosed, 6,000 engaged)",
+     "date": "2026.10.19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526424649/g156263ex99_2s17g1.jpg"
+    },
+    {
+     "name": "Disc 2025 Form 10-K (licences, patents, designations, rivals, tax losses)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526073602/iron-20251231.htm"
+    },
+    {
+     "name": "Disc Q3 2026 Form 10-Q: licence agreements note (Roche, AbbVie, Mabwell)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448729/R16.htm"
+    },
+    {
+     "name": "Disc Q2 2026 results release (BioSpace copy; Type A meeting outcome)",
+     "date": "2026.07.30",
+     "url": "https://www.biospace.com/press-releases/disc-medicine-reports-second-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06910358 (APOLLO, bitopertin Phase 3)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06910358"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05883748 (HELIOS, bitopertin extension)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05883748"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07820085 (PORT-77 Phase 2b/3 in EPP)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07820085"
+    },
+    {
+     "name": "LEO Pharma release: dersimelagon NDA accepted, priority review, action date end of February 2027",
+     "date": "2026.09.18",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15168872/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma?publisherId=12353927"
+    },
+    {
+     "name": "Practical Dermatology: dersimelagon INSPIRE Phase 3 (trade press)",
+     "date": "2026.03.31",
+     "url": "https://practicaldermatology.com/news/dersimelagon-improves-sunlight-tolerance-in-epp-and-xlp/2486452/"
+    },
+    {
+     "name": "Dermatology Times: APOLLO in the journal and at ASH (trade press; light time by arm)",
+     "date": "2026.12.15",
+     "url": "https://www.dermatologytimes.com/view/phase-3-apollo-trial-finds-bitopertin-improves-light-tolerance-in-protoporphyria"
+    },
+    {
+     "name": "Clinuvel Form 20-F, year to June 2026 (Scenesse sales, US orphan exclusivity, patient estimate, trained US centres)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001290877/000149315226049364/form20-f.htm"
+    },
+    {
+     "name": "Scenesse (afamelanotide) prescribing information on DailyMed (pivotal trial results; label version of 13 May 2026)",
+     "date": "2026.05.13",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=94f53286-11dd-7fbb-e053-2a95a90a7c48"
+    },
+    {
+     "name": "Drugs.com: Scenesse price guide, about $49,248 an implant (secondary source; search extract)",
+     "date": "2026.12.22",
+     "url": "https://www.drugs.com/price-guide/scenesse"
+    },
+    {
+     "name": "Missouri Medicaid: Scenesse review, $56,330 an implant average wholesale price (search extract; undated)",
+     "date": "2026.12.22",
+     "url": "https://dss.mo.gov/mhd/cs/advisory/rdac/pdf/scenesse-ndfb.pdf"
+    },
+    {
+     "name": "Evidence in the UK Biobank for the underdiagnosis of EPP, Genet Med 2021;23:140-148 (abstract, PubMed 32873934)",
+     "date": "2020.09.02",
+     "url": "https://doi.org/10.1038/s41436-020-00951-8"
+    },
+    {
+     "name": "Clinical and molecular epidemiology of EPP in Italy, Eur J Dermatol 2020;30:532-540 (abstract, PubMed 33021473)",
+     "date": "2020.10.01",
+     "url": "https://doi.org/10.1684/ejd.2020.3880"
+    }
+   ]
+  },
+  {
+   "id": "selcodebart-myelofibrosis-anemia",
+   "drug": "Selcodebart",
+   "brand": "none yet",
+   "codes": "DISC-0974",
+   "indication": "Anemia of myelofibrosis",
+   "modality": "monoclonal antibody",
+   "target": "Hemojuvelin",
+   "mechanism": "Blocks hemojuvelin, a co-receptor the liver needs to make hepcidin. In myelofibrosis inflammation keeps hepcidin high and locks iron away; lowering it releases iron for new red cells. Injected under the skin every 4 weeks.",
+   "stage": "Phase 2",
+   "stageDetail": "RALLY-MF (NCT05320198), open-label Phase 1b/2 with no control arm: 84 enrolled, 66 evaluable at 15 Oct 2026. After an end-of-Phase 2 meeting in November 2026 two Phase 3 trials are due to start by mid-2027, both 1:1, double-blind and against placebo, 50 mg every 4 weeks for 6 months: ELEVATE-nTD (about 350 patients without transfusions) and ELEVATE-TD (about 200 with transfusions). Neither is on the registry yet, so the stage is Phase 2. In ELEVATE-nTD the FDA would count success only if both the primary endpoint and the fatigue score are met.",
+   "designations": "EU orphan designation for myelofibrosis. US orphan or Fast Track status was not found.",
+   "rights": "Licensed from AbbVie in September 2019, worldwide except neuroscience. Owed: a low single-digit royalty; up to $18.0M of development, $45.0M of commercial and $87.5M of sales milestones; $3.0M was paid in January 2025. The next trigger was not found.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "My estimate. US about 59%: 62% for an owned antibody sold to hematologists less about 3 points for AbbVie's royalty. Outside the US about 27% through a partner or a small own team. Weighted 48.5%, entered as 48% to leave a little for AbbVie's commercial milestones. Its development milestones (up to $18.0M, of which $3.0M is paid) have no filed trigger or size for the next payment and are not counted.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "My estimate. The company counts about 25,000 US patients with myelofibrosis, 87% of them anemic, about 22,000 it could treat, and a market above $4B (about $182,000 a patient). I take half, 11,000, as needing a drug for anemia at any time; 25% of them on selcodebart at the peak (2,750 patients), because Ojjaara already treats both the disease and the anemia (about $171M a quarter in the US at about $1.33 to the pound) and Takeda's elritercept started its Phase 3 first; 80% paid for a full year; $140,000 net. US $308M. Outside the US about $150M (about 3,000 patients at about $50,000). Total about $450M. The tracker's Keros record gives elritercept $350M in the same disease from 12,000 treated patients worldwide at about $95,000; I use a wider pool because selcodebart is being tested with and without a JAK inhibitor. No price or broker figure for this drug was found. At twice the peak: $38.78 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.0,
+   "yearsToPeak": 6,
+   "loeYear": 2044.0,
+   "loeBasis": "The later of the composition patent (2041 before any extension) and 12 years of US biologic exclusivity from approval: 2032.0 plus 12 = 2044.0. Launch, my estimate, moved from 2031.5 to 2032.0 by the second check. The trials start by mid-2027. The draft allowed 18 to 24 months to enrol 550 patients, but the rival elritercept's Phase 3 in the same disease is registered at 39 months from its start to primary completion for 324 patients (September 2026 to December 2029). Taking about three years for trials of 350 and 200 patients gives readouts in the second half of 2030, a filing about the start of 2031 and approval about the start of 2032.",
+   "remainingDevCostUSDm": 220,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 42,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Up about 15 points: a clear response in 66 patients (major responses in 54%, 77% and 43% of the three groups; hemoglobin does not rise by this much on its own), responses lasting about a year so far, the same results with and without a JAK inhibitor, no related serious event, and a Phase 3 design agreed with the FDA. Down about 5 points: no control arm in any patient trial; the FDA wants fatigue to improve as well as hemoglobin in the larger trial; the high-transfusion group slipped from 50% to 43%; and luspatercept, with good earlier data, missed its Phase 3 in this disease (23.1% against 13.3%, p=0.067). Result 35%, below the tracker's 42% for elritercept, which is already in Phase 3. The next decisive event is the ELEVATE-nTD readout, in the second half of 2030 on the timing used here: 42% that it meets both endpoints. At 25%: $35.23 a share.",
+   "keyTrial": "RALLY-MF now; next ELEVATE-nTD (primary, on the 16 Dec 2026 deck: the share of patients whose hemoglobin rises by a mean of 1.5 g/dL or more over any 12 weeks without transfusions; the 11 Dec release words it as mean hemoglobin improvement; key secondary: FACIT-Fatigue) and ELEVATE-TD (primary: free of transfusions, with a mean gain of at least 1 g/dL, over the final 16 weeks).",
+   "efficacy": "Cutoff 15 Oct 2026. No transfusions (35 evaluable): major response 54%, any response 71%. Low transfusion burden (17): 77% transfusion-free for 16 weeks, any response 82%. High burden (14): 43% transfusion-free for 12 weeks, any response 71%. Longest major response so far averages 384, 333 and 312 days.",
+   "safety": "84 patients: any event 83%, serious 20.2%, Grade 3 or higher 31.0%, none serious and related; muscle spasms 21%, fatigue 16%, diarrhea 14%.",
+   "evidenceGaps": "No controlled data; the myelodysplastic patients in RALLY-MF have not been reported; the size of the trials still depends on the EMA; the next AbbVie milestone.",
+   "nextCatalyst": "Start of ELEVATE-nTD and ELEVATE-TD by mid-2027 (guided).",
+   "competition": "Ojjaara (momelotinib, GSK), a JAK inhibitor for myelofibrosis with anemia: Q3 2026 sales of 195M pounds, 129M in the US. Elritercept (Takeda, from Keros): Phase 3 with ruxolitinib since September 2026, 324 patients, to December 2029. Reblozyl (luspatercept) missed its Phase 3 here. Off label: erythropoietin-type drugs, steroids, danazol.",
+   "categoryName": "Anemia of myelofibrosis",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Momelotinib (Ojjaara), elritercept, luspatercept (missed), danazol and erythropoietin-type drugs.",
+   "risks": [
+    "The uncontrolled Phase 2 result shrinks against placebo",
+    "Hemoglobin rises but fatigue does not, which the FDA would count as a failure",
+    "Elritercept arrives first or Ojjaara becomes the default",
+    "Enrolling about 550 patients in a rare disease takes longer than planned"
+   ],
+   "sources": [
+    {
+     "name": "Disc presentation at ASH (8-K Exhibit 99.1; APOLLO, RALLY-MF, RESTORE-PV, 2027 milestones, markets)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+    },
+    {
+     "name": "Disc release: selcodebart end-of-Phase 2 meeting and Phase 3 plan (BioSpace copy)",
+     "date": "2026.12.11",
+     "url": "https://www.biospace.com/press-releases/disc-medicine-provides-update-on-selcodebart-development-program-and-registrational-pathway-following-positive-end-of-phase-2-fda-meeting"
+    },
+    {
+     "name": "Disc release: RALLY-MF at ASH (Finviz copy)",
+     "date": "2026.12.12",
+     "url": "https://finviz.com/news/432928/disc-medicine-presents-updated-positive-phase-2-rally-mf-data-of-selcodebart-in-anemia-of-myelofibrosis-at-68th-american-society-of-hematology-ash-annual-meeting-demonstrating-robust-hematologic-responses-across-patient-subgroups"
+    },
+    {
+     "name": "Disc release: 2026 objectives (Finviz copy; selcodebart composition patent to 2041)",
+     "date": "2026.01.12",
+     "url": "https://finviz.com/news/273444/disc-medicine-highlights-recent-achievements-and-key-business-objectives-and-milestones-for-2026"
+    },
+    {
+     "name": "Disc 2025 Form 10-K (licences, patents, designations, rivals, tax losses)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526073602/iron-20251231.htm"
+    },
+    {
+     "name": "Disc Q3 2026 Form 10-Q: licence agreements note (Roche, AbbVie, Mabwell)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448729/R16.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05320198 (RALLY-MF, selcodebart)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05320198"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07623161 (elritercept Phase 3 in myelofibrosis anemia)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07623161"
+    },
+    {
+     "name": "OncLive: luspatercept misses in myelofibrosis anemia (trade press)",
+     "date": "2026.06.13",
+     "url": "https://www.onclive.com/view/luspatercept-misses-primary-rbc-ti-end-point-but-shows-clinically-meaningful-improvement-for-anemia-in-myelofibrosis"
+    },
+    {
+     "name": "GSK Q3 2026 results: Ojjaara sales (release copy)",
+     "date": "2026.10.28",
+     "url": "https://www.proactiveinvestors.com/rns/details/1955551"
+    }
+   ]
+  },
+  {
+   "id": "disc-3405-polycythemia-vera",
+   "drug": "DISC-3405",
+   "brand": "none yet",
+   "codes": "DISC-3405",
+   "indication": "Polycythemia vera",
+   "modality": "monoclonal antibody",
+   "target": "TMPRSS6 (matriptase-2)",
+   "mechanism": "Blocks TMPRSS6, a liver enzyme that holds hepcidin down. More hepcidin means less iron for red cells, so the blood count falls without bleeding the patient. The opposite direction to selcodebart. Injected under the skin every 2 or 4 weeks.",
+   "stage": "Phase 2",
+   "stageDetail": "RESTORE-PV (NCT06985147), open-label, 40 patients dosed at 300 mg every 2 or every 4 weeks (the registry still says 60). Topline is guided for the first half of 2027 and a Phase 3 start for the second half of 2027. A 24-patient Phase 1b in sickle cell disease is recruiting; it is text only and nothing is counted for it.",
+   "designations": "None found.",
+   "rights": "Licensed from Mabwell in January 2023 for all territories except Greater China and Southeast Asia. Owed: tiered royalties from low to high single digits; up to $127.5M of development and regulatory milestones over up to three uses and up to $275.0M of commercial ones. $30.0M is paid, the last $5.0M in April 2026. The next trigger was not found.",
+   "econType": "owned",
+   "netMarginPct": 47,
+   "econNote": "My estimate. US about 56%: 62% for an owned antibody less about 6 points for Mabwell's royalty. Outside the US about 24% through a partner. Weighted 47.3%, entered as 47%. Mabwell's development and regulatory milestones (up to $127.5M over up to three uses) have no filed trigger or size for the next payment and are not counted.",
+   "peakSalesUSDm": 330,
+   "peakSalesBasis": "My estimate. The company counts about 150,000 US patients and 75,000 on treatment, and a market above $7B. About half of the treated still need bleeding or are poorly controlled (37,500, my assumption); 45% of those take a hepcidin-pathway drug at the peak (about 16,900); DISC-3405 gets 12% of them (2,025 patients), because rusfertide (Mimrylo) is approved, sapablursen is in Phase 3 and divesiran, which is dosed every 6 to 12 weeks, should start its Phase 3 earlier in 2027. Paid for a full year 85%; $140,000 net, about a third below Mimrylo's list price of about $218,400. US $241M. Outside the US about $90M, without China and Southeast Asia. Total about $330M. Held against the tracker's other records. Pool: the comparison file gives 100,000 to 160,000 US patients, and the Agios record takes a third of 100,000 as still needing bleeding (about 33,000); the 37,500 here is about an eighth above that and rests on the company's count of 75,000 treated. Price and share: the Agios record gives AG-236, which would arrive a little after this drug but is dosed every three to six months, 4,000 US patients at $90,000 net ($360M) plus $140M elsewhere = $500M; this record gives DISC-3405 2,025 patients at $140,000 ($241M) plus $90M. The price differs for a reason: the Agios figure was set before a Mimrylo price was in the tracker, the list price is about $218,400, and $140,000 is about a third below it. The patients are fewer because a monthly antibody arriving fourth has no dosing edge. At the Agios price of $90,000 the peak would be about $245M and the value $35.11 a share. At twice the peak: $37.86 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.8,
+   "yearsToPeak": 6,
+   "loeYear": 2043.8,
+   "loeBasis": "Two US antibody patents to 2041, or 12 years of biologic exclusivity from approval, whichever is later: 2031.8 plus 12 = 2043.8. Launch, my estimate: Phase 3 starts in the second half of 2027, enrols about 250 patients by early 2029, reads out about early 2030 and is approved in the second half of 2031.",
+   "remainingDevCostUSDm": 180,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 33,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Up about 13 points: raising hepcidin is proven in this disease by an approved drug (76.9% against 32.9%), two rivals on the same target have positive Phase 2 data, and the first 40 patients behave as expected (12 of 17 on the two-weekly dose and 5 of 6 on the monthly dose needed no bleeding). Down about 5 points: open-label, with results from only 23 patients through the maintenance period; a Phase 3 that must enrol while an approved drug and two rivals compete for the same patients; and three anemia or low-hematocrit events that led to dose changes. Result 33%. Next catalyst: RESTORE-PV topline in the first half of 2027, 80% that it supports a Phase 3. At 25%: $35.44 a share.",
+   "keyTrial": "RESTORE-PV (NCT06985147): open-label, two groups of 20.",
+   "efficacy": "Cutoff 26 Oct 2026: 12 of 17 (71%) on the two-weekly dose stayed free of phlebotomy through the 20-week maintenance period and 5 of 6 (83%) on the monthly dose over 26 weeks; phlebotomies fell from 3.8 to 0.6; mean hematocrit stayed below 45%.",
+   "safety": "No related serious events, no stops for side effects and no clots; 5% had a serious event; three anemia or low-hematocrit events led to dose changes.",
+   "evidenceGaps": "No control arm; no Phase 3 design published; the monthly group is small; the next Mabwell milestone.",
+   "nextCatalyst": "RESTORE-PV topline, first half of 2027 (guided).",
+   "competition": "Rusfertide (Mimrylo, Takeda, weekly): approved 28 Aug 2026. Divesiran (Silence, being bought by Merck KGaA; the same target): 88% against 19% in Phase 2, every 6 or 12 weeks. Sapablursen (Ono; the same target): Phase 3, 250 patients, to September 2028. AG-236 (Agios; the same target): not yet in patients.",
+   "categoryName": "Polycythemia vera",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Rusfertide (Mimrylo), divesiran, sapablursen, AG-236, ruxolitinib, ropeginterferon.",
+   "risks": [
+    "Four hepcidin-pathway drugs for one market, with DISC-3405 behind at least two",
+    "Rivals dosed every 6 to 12 weeks or longer",
+    "Iron deficiency or anemia with long use",
+    "Enrolment slows because patients can get an approved drug"
+   ],
+   "sources": [
+    {
+     "name": "Disc presentation at ASH (8-K Exhibit 99.1; APOLLO, RALLY-MF, RESTORE-PV, 2027 milestones, markets)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+    },
+    {
+     "name": "Disc release: RESTORE-PV at ASH (Finviz copy)",
+     "date": "2026.12.14",
+     "url": "https://finviz.com/news/433405/disc-medicine-shares-update-from-phase-2-restore-pv-trial-of-disc-3405-at-68th-american-society-of-hematology-ash-annual-meeting-highlighting-consistent-clinical-activity-and-differentiated-profile-in-polycythemia-vera"
+    },
+    {
+     "name": "Disc 2025 Form 10-K (licences, patents, designations, rivals, tax losses)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526073602/iron-20251231.htm"
+    },
+    {
+     "name": "Disc Q3 2026 Form 10-Q: licence agreements note (Roche, AbbVie, Mabwell)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448729/R16.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06985147 (RESTORE-PV, DISC-3405)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06985147"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07429266 (sapablursen Phase 3 in polycythemia vera)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07429266"
+    },
+    {
+     "name": "FDA approves Mimrylo (rusfertide) for polycythemia vera",
+     "date": "2026.08.28",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-its-kind-polycythemia-vera-rare-blood-disorder"
+    },
+    {
+     "name": "MedCity News: Mimrylo list price $4,200 a vial (news)",
+     "date": "2026.08.31",
+     "url": "https://medcitynews.com/2026/08/takeda-protagonist-rusfertide-mimrylo-polycythemia-vera-blood-cancer-mpn-pv-tak-pgtx/"
+    },
+    {
+     "name": "OncLive: divesiran Phase 2 (trade press)",
+     "date": "2026.08.10",
+     "url": "https://www.onclive.com/view/divesiran-meets-primary-response-end-point-in-phlebotomy-dependent-polycythemia-vera"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Disc Q3 2026 Form 10-Q (balance sheet, 45,540,842 shares at 29 Oct 2026)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448729/iron-20260930.htm"
+  },
+  {
+   "name": "Disc Q3 2026 Form 10-Q: loan note (Hercules)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448729/R17.htm"
+  },
+  {
+   "name": "Disc Q3 2026 Form 10-Q: licence agreements note (Roche, AbbVie, Mabwell)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448729/R16.htm"
+  },
+  {
+   "name": "Disc Q3 2026 Form 10-Q: segment note (cost by programme)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448729/R22.htm"
+  },
+  {
+   "name": "Disc Q3 2026 Form 10-Q: equity note (pre-funded warrants)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448729/R18.htm"
+  },
+  {
+   "name": "Disc Q3 2026 results release (8-K Exhibit 99.1; cash, offering proceeds, runway into 2030)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526448711/iron-ex99_1.htm"
+  },
+  {
+   "name": "Disc prospectus supplement (424B5; options, units, at-the-market programme)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526450184/d187305d424b5.htm"
+  },
+  {
+   "name": "Disc 8-K: October 2026 offering at $75.00",
+   "date": "2026.10.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526429105/d457786d8k.htm"
+  },
+  {
+   "name": "Disc Q2 2026 Form 10-Q, Exhibit 10.1: loan amendment (tranche conditions, end-of-term charge)",
+   "date": "2026.07.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526325034/iron-ex10_1.htm"
+  },
+  {
+   "name": "Access Industries Schedule 13D/A",
+   "date": "2026.10.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526432228/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Disc 8-K: about 20% of staff cut",
+   "date": "2026.02.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526082855/iron-20260226.htm"
+  },
+  {
+   "name": "Disc 2025 Form 10-K: income taxes note",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526073602/R21.htm"
+  },
+  {
+   "name": "StockAnalysis: analyst targets for IRON (secondary source)",
+   "date": "2026.12.17",
+   "url": "https://stockanalysis.com/stocks/iron/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily price history for IRON (secondary source; read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/IRON?range=1y&interval=1d"
+  },
+  {
+   "name": "SEC EDGAR filing index for Disc Medicine, CIK 1816736 (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/submissions/CIK0001816736.json"
+  },
+  {
+   "name": "Disc 8-K: APOLLO topline",
+   "date": "2026.10.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526424649/d156263d8k.htm"
+  },
+  {
+   "name": "Disc presentation at ASH (8-K Exhibit 99.1; APOLLO, RALLY-MF, RESTORE-PV, 2027 milestones, markets)",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526498524/iron-ex99_1.htm"
+  },
+  {
+   "name": "FDA complete response letter, NDA 220707 (FDA copy, read in full)",
+   "date": "2026.02.13",
+   "url": "https://download.open.fda.gov/crl/CRL_NDA220707_20260213.pdf"
+  },
+  {
+   "name": "FDA complete response letter (SEC copy, 8-K Exhibit 99.2)",
+   "date": "2026.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526051504/iron-ex99_2.htm"
+  },
+  {
+   "name": "Disc APOLLO presentation, slide 17 (US patients: 20,000 predicted, 14,000 diagnosed, 6,000 engaged)",
+   "date": "2026.10.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526424649/g156263ex99_2s17g1.jpg"
+  },
+  {
+   "name": "Disc 2025 Form 10-K (licences, patents, designations, rivals, tax losses)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526073602/iron-20251231.htm"
+  },
+  {
+   "name": "Disc Q2 2026 results release (BioSpace copy; Type A meeting outcome)",
+   "date": "2026.07.30",
+   "url": "https://www.biospace.com/press-releases/disc-medicine-reports-second-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06910358 (APOLLO, bitopertin Phase 3)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06910358"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05883748 (HELIOS, bitopertin extension)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05883748"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07820085 (PORT-77 Phase 2b/3 in EPP)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07820085"
+  },
+  {
+   "name": "LEO Pharma release: dersimelagon NDA accepted, priority review, action date end of February 2027",
+   "date": "2026.09.18",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15168872/leo-pharma-announces-fda-acceptance-of-dersimelagon-nda-with-priority-review-and-closes-acquisition-from-tanabe-pharma?publisherId=12353927"
+  },
+  {
+   "name": "Practical Dermatology: dersimelagon INSPIRE Phase 3 (trade press)",
+   "date": "2026.03.31",
+   "url": "https://practicaldermatology.com/news/dersimelagon-improves-sunlight-tolerance-in-epp-and-xlp/2486452/"
+  },
+  {
+   "name": "Dermatology Times: APOLLO in the journal and at ASH (trade press; light time by arm)",
+   "date": "2026.12.15",
+   "url": "https://www.dermatologytimes.com/view/phase-3-apollo-trial-finds-bitopertin-improves-light-tolerance-in-protoporphyria"
+  },
+  {
+   "name": "Clinuvel Form 20-F, year to June 2026 (Scenesse sales, US orphan exclusivity, patient estimate, trained US centres)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001290877/000149315226049364/form20-f.htm"
+  },
+  {
+   "name": "Scenesse (afamelanotide) prescribing information on DailyMed (pivotal trial results; label version of 13 May 2026)",
+   "date": "2026.05.13",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=94f53286-11dd-7fbb-e053-2a95a90a7c48"
+  },
+  {
+   "name": "Drugs.com: Scenesse price guide, about $49,248 an implant (secondary source; search extract)",
+   "date": "2026.12.22",
+   "url": "https://www.drugs.com/price-guide/scenesse"
+  },
+  {
+   "name": "Missouri Medicaid: Scenesse review, $56,330 an implant average wholesale price (search extract; undated)",
+   "date": "2026.12.22",
+   "url": "https://dss.mo.gov/mhd/cs/advisory/rdac/pdf/scenesse-ndfb.pdf"
+  },
+  {
+   "name": "Evidence in the UK Biobank for the underdiagnosis of EPP, Genet Med 2021;23:140-148 (abstract, PubMed 32873934)",
+   "date": "2020.09.02",
+   "url": "https://doi.org/10.1038/s41436-020-00951-8"
+  },
+  {
+   "name": "Clinical and molecular epidemiology of EPP in Italy, Eur J Dermatol 2020;30:532-540 (abstract, PubMed 33021473)",
+   "date": "2020.10.01",
+   "url": "https://doi.org/10.1684/ejd.2020.3880"
+  },
+  {
+   "name": "Disc release: selcodebart end-of-Phase 2 meeting and Phase 3 plan (BioSpace copy)",
+   "date": "2026.12.11",
+   "url": "https://www.biospace.com/press-releases/disc-medicine-provides-update-on-selcodebart-development-program-and-registrational-pathway-following-positive-end-of-phase-2-fda-meeting"
+  },
+  {
+   "name": "Disc release: RALLY-MF at ASH (Finviz copy)",
+   "date": "2026.12.12",
+   "url": "https://finviz.com/news/432928/disc-medicine-presents-updated-positive-phase-2-rally-mf-data-of-selcodebart-in-anemia-of-myelofibrosis-at-68th-american-society-of-hematology-ash-annual-meeting-demonstrating-robust-hematologic-responses-across-patient-subgroups"
+  },
+  {
+   "name": "Disc release: 2026 objectives (Finviz copy; selcodebart composition patent to 2041)",
+   "date": "2026.01.12",
+   "url": "https://finviz.com/news/273444/disc-medicine-highlights-recent-achievements-and-key-business-objectives-and-milestones-for-2026"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05320198 (RALLY-MF, selcodebart)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05320198"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07623161 (elritercept Phase 3 in myelofibrosis anemia)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07623161"
+  },
+  {
+   "name": "OncLive: luspatercept misses in myelofibrosis anemia (trade press)",
+   "date": "2026.06.13",
+   "url": "https://www.onclive.com/view/luspatercept-misses-primary-rbc-ti-end-point-but-shows-clinically-meaningful-improvement-for-anemia-in-myelofibrosis"
+  },
+  {
+   "name": "GSK Q3 2026 results: Ojjaara sales (release copy)",
+   "date": "2026.10.28",
+   "url": "https://www.proactiveinvestors.com/rns/details/1955551"
+  },
+  {
+   "name": "Disc release: RESTORE-PV at ASH (Finviz copy)",
+   "date": "2026.12.14",
+   "url": "https://finviz.com/news/433405/disc-medicine-shares-update-from-phase-2-restore-pv-trial-of-disc-3405-at-68th-american-society-of-hematology-ash-annual-meeting-highlighting-consistent-clinical-activity-and-differentiated-profile-in-polycythemia-vera"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06985147 (RESTORE-PV, DISC-3405)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06985147"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07429266 (sapablursen Phase 3 in polycythemia vera)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07429266"
+  },
+  {
+   "name": "FDA approves Mimrylo (rusfertide) for polycythemia vera",
+   "date": "2026.08.28",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-its-kind-polycythemia-vera-rare-blood-disorder"
+  },
+  {
+   "name": "MedCity News: Mimrylo list price $4,200 a vial (news)",
+   "date": "2026.08.31",
+   "url": "https://medcitynews.com/2026/08/takeda-protagonist-rusfertide-mimrylo-polycythemia-vera-blood-cancer-mpn-pv-tak-pgtx/"
+  },
+  {
+   "name": "OncLive: divesiran Phase 2 (trade press)",
+   "date": "2026.08.10",
+   "url": "https://www.onclive.com/view/divesiran-meets-primary-response-end-point-in-phlebotomy-dependent-polycythemia-vera"
+  }
+ ],
+ "researchNotes": "Researched on request on 22 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets), a source check made the same day that opened 59 figures again (its four corrections are applied), and the FDA's rejection letter, read in full for this record. Model check (valuation date 2026.9, 12%, tax 21%, $83.51): bitopertin $616.2M ($736.0M if approval were certain), selcodebart $19.3M ($269.4M), DISC-3405 $0.7M ($187.8M); drugs $636.3M; plus cash $1,168.7M less debt $60.0M = equity $1,745.0M, $35.68 a diluted share (-57%). After costs $26.17 (-69%; the spending has a present value of $465.2M and there is no raise). Stress test $28.33 (-66%); stress test after costs $13.93 (-83%; it also takes off $238.9M of development for the two Phase 2 drugs). What the market pays for: market value $4,084M diluted ($3,803M on common shares) plus debt less cash = $2,976M for the drugs, against $636.3M in the model; the spending the drug lines leave out has a present value of $465.2M, which widens the gap. Sensitivities, model value then after costs. Bitopertin certain $38.13, $28.61; refused (the $15.0M due to Roche on approval then falls away) $22.10, $12.58; a year later $33.44, $21.08; half the treated patients $28.74, $19.23; twice $49.55, $40.04; net price a quarter lower $32.21, $22.70; peak at the 2032 consensus for the whole company ($1,460M) $58.64, $49.12; exclusivity to 2034.6 $30.72, $21.21, to 2041.5 $37.55, $28.04, at even odds (2038.0) $34.76, $25.25; margin 60% $38.79, 40% $33.13. Selcodebart at nothing (no value, no cost) $35.28, $25.77; certain $40.79. DISC-3405 at nothing $35.66, $26.15; certain $39.50. Both at nothing $35.27, $25.76. Every approval certain $47.06, $37.55. Discount rate 10.5% $37.95, $28.27; 13.5% $33.75, $24.39. Yearly spending 20% higher $24.26, 20% lower $28.07, without stock compensation $28.92, a year longer $23.32 after costs. The price equals the model value at bitopertin peak sales of about $2,450M ($2,080M with approval certain) and the value after costs at about $2,820M. Profile: clinical stage at 12%, because there are no sales; 10.5% would apply after a launch. Nothing counted twice: Roche's royalty is in the margin and its $15.0M on US approval in bitopertin's remaining cost, once; the outside cost of the three programmes is in the drug lines and the company's own research staff in the yearly spending; the October shares are in the count and the proceeds in the cash; the risk of refusal is in the odds only. Remaining cost, my estimates: bitopertin $65M (HELIOS to June 2028, the filings and the paediatric plan about $50M; Roche $15.0M on US approval, the one payment a filing sizes); selcodebart $220M (two trials in about 550 patients about $160M, manufacturing and filing about $50M, the end of RALLY-MF about $10M); DISC-3405 $180M (a Phase 3 in about 250 patients about $120M, manufacturing and filing about $50M, the end of RESTORE-PV about $10M). Milestones to AbbVie and Mabwell are not counted, because no filing sizes the next payment. As a cross-check, the outside cost of bitopertin was $58.8M in 2025, the year APOLLO started; these figures give selcodebart about $43M a year and DISC-3405 about $37M a year to their launches. Outside spending on the three was $7.0M, $8.4M and $4.9M in Q3 2026. Early trials in inflammatory bowel and sickle cell disease are recorded in those programme lines and are small. Why the price is where it is: the shares fell 22% to $55.95 on 13 Feb 2026 on the rejection, stood at $56.84 on 16 Oct, rose 39% to $78.93 on 19 Oct on APOLLO, and after the $75.00 offering reached a high close of $89.95 on 27 Nov; a 15% rise on 24 Nov has no company news behind it that was found. The tracker's first-pass row (26 Nov 2026) had bitopertin at $1,400M, 65% margin, 75% odds, the end of exclusivity in 2040, no debt and 45.5M shares; on its drug inputs, debt and share count, with this record's cash and engine, the value is $78.54 a share before costs, close to the price. This record differs because the 65% left out Roche's royalty, the $1,400M was the consensus for the whole company, the loan is a loan and not leases, and options and units are counted; the odds are higher because the trial is the one the FDA asked for. The row's selcodebart ($800M) and DISC-3405 ($1,000M) peaks are cut for the rivals ahead. Other tracker records: AGIO.json mentions the February rejection of bitopertin, which agrees; KROS.json and AGIO.json are compared in the peak-sales notes; the first-pass row for Clinuvel puts Scenesse at a $85M peak with exclusivity to 2032, while its 20-F says US orphan exclusivity ended in October 2026. polycythemia-vera.json says no patient data for DISC-3405 were found, lists the ticker as DISC and 60 patients; there are now data in 40, given above. Not confirmed from a primary source: that the resubmission is in; any price for bitopertin; the implant's US price; the light time by arm and its interval; the consensus figures; dersimelagon's phototoxicity result (trade press); the European patient counts (paper abstracts read on PubMed, not the full papers). The management discussion in the Q3 10-Q could not be read. Tranche 2 of the loan can open on a registrational bitopertin trial meeting its primary endpoints; whether the lender accepts APOLLO is not known. People are referred to by role. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the 59 figures an independent checker opened again at the source that day, the engine's code, the SEC filing index, Clinuvel's 20-F and the Scenesse label). What changed. Debt is the principal owed, $60.0M, not the $59.7M carrying amount; the end-of-term charge is separate. Bitopertin's odds went from 87% to 85%, the bottom of the tracker's range of 85% to 92% after a positive pivotal trial: the drug was refused ten months ago, rests on one trial with an endpoint reported by patients, and is not filed. The size of the gain is not the weak point: the label shows that the FDA approved the implant on a gain of similar or smaller size, measured differently. Bitopertin's US patients went from 3,600 to 2,700 and its peak sales from $700M to $550M: the draft's pool of 8,000 put 2,000 patients on top of the company's own count of 6,000 in care, with no source, when every independent count is lower. The 2,700 rest on the company's count: 19% of its 14,000 diagnosed and 45% of its 6,000 engaged. The margin went from 50% to 49% with the mix of regions. Bitopertin's remaining cost went from $90M to $65M: a filing sizes only Roche's $15.0M on US approval, and the other $25M was an inference. On the same rule the allowances for AbbVie's and Mabwell's milestones came out of the two antibodies (selcodebart $230M to $220M, DISC-3405 $200M to $180M); those payments are likely but unsized, so the two lines are a little flattered. Selcodebart's launch moved from 2031.5 to 2032.0 and its exclusivity to 2044.0, on the registered length of the rival trial in the same disease. The yearly spending rose from $195M to $200M on the writer's own formula, because lower sales leave less room in the margin for the launch cost. Result: model value $39.53 to $35.68 a share; after costs $30.26 to $26.17; stress test $30.13 to $28.33; stress test after costs $15.52 to $13.93. What was kept. Cash: the reported balance plus the October proceeds, once. Shares: the October shares are in the cover count, pre-funded warrants count as shares, options by the treasury-stock method. Stage: Phase 3, since the filing index read on 22 Dec 2026 shows nothing after the 8-K of 16 Dec but a Form 144. Exclusivity: the 2039 blend, now stated as a judgement with both ends and even odds quoted; the tracker's records for drugs that rest on patents of this kind are no harsher (Axsome's AXS-12, an old molecule, at its patent claims of 2039; Palvella's gel at its formulation patents; Praxis's ulixacaltamide on a blend). The $200,000 net price and the split of the pool (45% bitopertin, 25% dersimelagon, 5% implant, 25% no drug). The odds and peak sales of the two antibodies and the launch of DISC-3405, whose pool and price were held against polycythemia-vera.json and AGIO.json (the reasons are in its peak-sales note). The spending end year, no raise and no other assets. The checker's four corrections are in the record (the ELEVATE-nTD endpoint, the one-year limit that can be extended, the loan charge, the $60.0M drawn and Mabwell's paid $5.0M); the 5.85% charge that applies before 6 Nov 2028 was added to the debt note. The percentage on the dersimelagon catalyst is now explained as the chance of the rival's approval. Not confirmed from a primary source by this check either: the US share of Scenesse sales and the implant's US price (the 20-F gives neither), the share-price history (a price feed), and the items listed above.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares stood at $56.84 before APOLLO read out on 19 Oct 2026 and close at $83.51 now, 7% below the high close of $89.95 on 27 Nov 2026. The market pays about $2,976M for the drugs on diluted shares; the model gives them $636.3M, of which bitopertin is $616.2M. With cash that is $35.68 a share (-57%), and $26.17 after costs. The gap is mostly patients and price: consensus has the whole company at about $1.46B of sales in 2032, about 2.9 times what this record gives bitopertin in that year.",
+  "marketFears": [
+   "Another refusal or a delay at the FDA",
+   "Dersimelagon reaching patients first",
+   "Fewer patients with EPP than the company counts",
+   "Generic entry once orphan exclusivity ends, about 2034",
+   "Three new Phase 3 trials lifting the yearly spending"
+  ],
+  "closesGap": [
+   {
+    "event": "Resubmission confirmed (guided by the end of 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "FDA date for dersimelagon, with the first US price for a tablet in EPP if approved",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "FDA decision on bitopertin (guided by mid-2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "First quarters of bitopertin sales and patient starts (my estimate)",
+    "date": "2028-02-28"
+   }
+  ],
+  "trapRisks": [
+   "Refusal: the value falls to $22.10 a share, and $12.58 after costs.",
+   "The diagnosed count proves too high: at half the treated patients the value is $28.74, and $19.23 after costs.",
+   "Generics from about mid-2034: $30.72 a share.",
+   "Even with every drug certain to be approved the value is $47.06 a share on these sales."
+  ],
+  "financing": "$1,168.7M of cash with the October 2026 offering, $60.0M of loan principal, no convertible debt. Guided into 2030. On the model's schedule to 2029.6 the company spends about $684M and keeps about $485M ($421M after repaying the loan with its charge), so no raise is counted. It may still sell shares: the programme of November 2026 allows up to $189.9M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $35.68 a share against $83.51 (-57%); $26.17 after costs, $28.33 under the stress test and $13.93 with both. No single approval closes the gap: with bitopertin certain it is $38.13. The price needs about $2,450M of bitopertin peak sales, 4.4 times the estimate here and above the consensus for the whole company in 2032. The read would change with evidence of many more treated patients or a much higher price than assumed."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Bitopertin, oral GlyT1 inhibitor, erythropoietic protoporphyria",
+  "reason": "Bitopertin has a clean controlled Phase 3 win and would treat the cause of a lifelong disease, so patients who benefit should stay on it for years. But it has no composition patent after 2026, a rival tablet is likely to be on the market first, and it owes a royalty of up to the high teens. The two antibodies have patents and biologic exclusivity into the 2040s but no controlled data and rivals ahead. Graded Solid and not higher: a drug with pivotal proof, but not first to market and with thin patent cover.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Dersimelagon and later PORT-77",
+   "Generics after orphan exclusivity if the method patents fail",
+   "A patient pool smaller than claimed"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 200,
+  "annualBasis": "From the Q3 2026 segment table (10-Q). Outside costs of bitopertin ($7.0M), selcodebart ($8.4M) and DISC-3405 ($4.9M) are left out, because the drug lines carry them. In: internal and other research $11.8M, other outside research $4.6M, commercial $4.1M, general and administrative $8.7M, and stock compensation $14.6M, which the table shows apart = $43.9M a quarter, about $175M a year. Launch cost the margin does not cover: about $20M before approval and $75M a year for two years (my estimate, for a field force of a few dozen, patient finding and support) = $170M; less $44M already in the commercial line, less $52M that the model's stepped margin leaves for selling in the first two years = $73M, weighted by the 85% odds and spread over 2.7 years = $23M a year. Total about $200M. Without stock compensation (about $58M a year) it is about $142M and the value after costs $28.92. Interest on the cash ($6.5M in Q3) and on the loan ($1.7M) are both left out.",
+  "untilYear": 2029.6,
+  "untilBasis": "Bitopertin carries almost all the drug value and is modelled to launch at 2027.6; the tracker charges these costs to two years after the lead drug's launch: 2029.6, 2.7 years from the valuation date. Modelled sales by then are $33M in 2028 and $131M in 2029 if approved, which would not yet cover the company's costs, so the cut-off is generous. A year longer gives $23.32 after costs.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. From 30 Sep 2026 to 2029.6 is 2.85 years. Out: $142M a year in cash ($200M less $58M of stock compensation) = $404M, and the drugs' own development on the model's even spread, unweighted, about $281M: $684M in all. In: $1,168.7M and no contracted income; launch profit is not credited. Left at 2029.6: about $485M, or $421M after the loan and its charge ($64.1M) are repaid. That also covers the $184M of development still to come after it. The company guides into 2030, which agrees.",
+  "_checkNote": "Checked on 22 Dec 2026. The yearly figure was rebuilt from the Q3 2026 segment table, which the independent checker confirmed at the source: 11.848 + 4.643 + 4.117 + 8.654 + 14.605 = 43.867 a quarter, $175M a year. The outside costs of the three modelled drugs (6.992, 8.422 and 4.880) are out, because the drug lines carry them, and the eight lines add to the $64.2M of operating cost in the quarter, so nothing is in twice or missing. The launch top-up is the writer's estimate and formula. It rose from $19M to $23M a year, and the total from $195M to $200M, because the review lowered bitopertin's peak sales and the stepped margin then leaves less room for selling cost. The end year follows the rule: the lead drug's modelled launch (2027.6) plus two years. The cash schedule was rebuilt from the balance sheet of 30 Sep 2026: $142M a year in cash over 2.85 years, plus $281M of development on the three drugs, is $684M against $1,168.7M, which leaves $485M ($421M after the loan and its charge). No raise is counted; every cost could rise by half and cash would still be left. Stock compensation ($58M a year) is a cost in the yearly figure and is left out of the cash schedule, as the README says."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "bitopertin-epp",
+  "drug": "Bitopertin",
+  "indication": "Erythropoietic protoporphyria",
+  "evidence": "APOLLO, 183 patients, double-blind against placebo: both co-primary and all secondary endpoints met. 12.2 more hours in light without pain in month 6 (p=0.0010), PPIX down 41.4% (p<0.0001), phototoxic reactions down 71%.",
+  "vsStandard": "The approved implant lowers light sensitivity but not PPIX, and has to be placed every two months by a trained clinic. Dersimelagon, under FDA review, gained 23 minutes to the first symptom and did not significantly cut phototoxic reactions in its Phase 3. No head-to-head trial exists.",
+  "mechanism": "Lowers the light-sensitive molecule that causes the disease, by limiting glycine for heme production. The biomarker fall was seen in every trial; the clinical gain only in the largest.",
+  "path": "Resubmission guided by the end of 2026, FDA decision by mid-2027 for traditional approval; European application in the second half of 2027.",
+  "risk": "A second refusal or delay, dizziness in about half of patients at the start, a rival tablet four months ahead, and a disputed patient count.",
+  "provesIt": {
+   "event": "FDA decision on bitopertin (guided by mid-2027)",
+   "date": "2027-06-30"
+  }
+ }
+}

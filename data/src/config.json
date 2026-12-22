@@ -1777,6 +1777,86 @@
    "week52Low": 0.95,
    "name": "Voyager Therapeutics, Inc.",
    "exchange": "NasdaqGS"
+  },
+  "INCY": {
+   "price": 116.26,
+   "date": "2026-12-21",
+   "week52High": 132.6,
+   "week52Low": 89.25,
+   "name": "Incyte Corporation",
+   "exchange": "NasdaqGS"
+  },
+  "PTGX": {
+   "price": 147.39,
+   "date": "2026-12-21",
+   "week52High": 160.81,
+   "week52Low": 77,
+   "name": "Protagonist Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "BLTE": {
+   "price": 129.65,
+   "date": "2026-12-21",
+   "week52High": 200,
+   "week52Low": 120.001,
+   "name": "Belite Bio, Inc",
+   "exchange": "NasdaqGS"
+  },
+  "IRON": {
+   "price": 83.51,
+   "date": "2026-12-21",
+   "week52High": 91.41,
+   "week52Low": 40,
+   "name": "Disc Medicine, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "EWTX": {
+   "price": 43.77,
+   "date": "2026-12-21",
+   "week52High": 49.915,
+   "week52Low": 21.02,
+   "name": "Edgewise Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "TYRA": {
+   "price": 25.47,
+   "date": "2026-12-21",
+   "week52High": 40.65,
+   "week52Low": 18.25,
+   "name": "Tyra Biosciences, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "BHVN": {
+   "price": 13.38,
+   "date": "2026-12-21",
+   "week52High": 18.24,
+   "week52Low": 8.03,
+   "name": "Biohaven Ltd.",
+   "exchange": "NYSE"
+  },
+  "ZBIO": {
+   "price": 25.89,
+   "date": "2026-12-21",
+   "week52High": 44.6,
+   "week52Low": 13.5,
+   "name": "Zenas BioPharma, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "PEPG": {
+   "price": 4.38,
+   "date": "2026-12-21",
+   "week52High": 7.8,
+   "week52Low": 1.31,
+   "name": "PepGen Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "PBLS": {
+   "price": 38.73,
+   "date": "2026-12-21",
+   "week52High": 42.49,
+   "week52Low": 22.66,
+   "name": "Parabilis Medicines, Inc.",
+   "exchange": "NasdaqGS"
   }
  },
  "categoryMap": {
@@ -2092,6 +2172,16 @@
   "RNA",
   "ONC",
   "SRPT",
-  "VYGR"
+  "VYGR",
+  "INCY",
+  "PTGX",
+  "BLTE",
+  "IRON",
+  "EWTX",
+  "TYRA",
+  "BHVN",
+  "ZBIO",
+  "PEPG",
+  "PBLS"
  ]
 }

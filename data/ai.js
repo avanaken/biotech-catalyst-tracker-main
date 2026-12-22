@@ -1306,7 +1306,7 @@ window.BT.ai = {
      "url": "https://stockanalysis.com/stocks/pbls/"
     }
    ],
-   "model": "firstpass",
+   "model": "full",
    "quick": null,
    "quickNote": "",
    "rank": 14

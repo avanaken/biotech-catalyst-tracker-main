@@ -1,0 +1,815 @@
+{
+ "ticker": "EWTX",
+ "name": "Edgewise Therapeutics, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Boulder, Colorado",
+ "website": "https://edgewisetx.com",
+ "status": "independent",
+ "statusNote": "Independent. In 2026 Edgewise sold its muscular dystrophy business (sevasemten), not itself, to Servier: agreed 31 May, closed 10 Jul, $1,550.0M at closing of which $1,396.1M was received and $153.9M went into escrow. Sevasemten then missed its primary and secondary endpoints in Becker muscular dystrophy (3 Nov 2026), and Servier says it is stopping the Becker and Duchenne studies. Edgewise may not work on Becker, Duchenne or other muscular dystrophy medicines for five years, except for the heart disease they cause. SEC's filing list, read on 22 Dec 2026, shows no offering, merger or strategic review since the November results. No change among senior officers was found in the last six months.",
+ "profile": "clinical_stage",
+ "oneLiner": "Edgewise is now a heart-drug company with $1.7 billion of cash and no sales: EDG-7500 for hypertrophic cardiomyopathy is due to enter Phase 3, and EDG-15400 is in a Phase 2 trial in heart failure.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $43.77 the market value is $4,792M. Cash less unpaid tax is $1,635.0M, so the market pays about $3,154M for EDG-7500 and EDG-15400. The model gives EDG-7500 $664.4M after its odds and costs and EDG-15400 -$63.0M, and the shares $18.11 (-59%); after the overhead and research the drug lines leave out, $12.98 (-70%). Even with approval of EDG-7500 certain in both forms of the disease the value is $27.04. Sevasemten, sold to Servier in July 2026, failed in November and counts for nothing here.",
+ "therapeuticAreas": [
+  "Cardiovascular",
+  "Hypertrophic cardiomyopathy",
+  "Heart failure"
+ ],
+ "market": {
+  "price": 43.77,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 4792.1,
+  "sharesBasicM": 109.483,
+  "sharesDilutedM": 123.7,
+  "sharesNote": "Basic: 109,482,763 shares at 31 Oct 2026 (Q3 10-Q cover). Diluted 123.7M by the treasury-stock method at $43.77. Options in the last full table (31 Dec 2025): 18,161,238 at an average of $10.85; exercises brought in $29.4M in the nine months to 30 Sep 2026, about 2.7M shares at that average, which leaves about 15.4M, adding 11.6M net. Founder options, reported on a separate page: 1,077,717 at $0.18 at 30 Sep 2026, adding 1.1M. The review of 22 Dec 2026 counts them on top of the table, which the first draft did not: the company's own count of options averaged 18.4M in the second quarter of 2026 (Q2 10-Q, as read by the checker), more than a million above what the table less the first quarter's exercises can give, and the 2026 grants can explain little of that, because the stock units granted in the nine months were valued at $43.36 each on average ($28.4M for 654,948), a price the shares first closed above in July 2026. This is an inference. If the founder options are inside the table the count is 122.6M and the value $18.27 a share; if the gap is options under the 2024 inducement plan instead (about 1.3M shares of that plan have been used, for options and units), the count lies between the two, because those were granted at higher prices. The 1,382,848 options granted in 2026 are taken at a strike of that $43.36 and add only about 13,000 shares. Stock units, about 1.5M (1,274,952 at the end of 2025, plus 654,948 granted, less about 0.4M vested, my estimate), are counted in full. The company's own Q3 figure is 12.0M added shares (11.4M for options, 0.6M for units), already net of exercise proceeds. It is lower because it is an average over the quarter at that quarter's average share price (about $42.50) and because its method also credits stock cost not yet expensed; on that figure (121.5M) the value is $18.44 a share. The count and average strike at 30 Sep 2026 were not found. No warrants, pre-funded warrants, preferred stock or convertible notes were found.",
+  "cashUSDm": 1743.9,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and cash equivalents $68.680M and marketable securities $1,675.213M at 30 Sep 2026 = $1,743.9M (Q3 10-Q). It includes the $1,396.1M received from Servier and not the escrow. $108.9M of tax still to be paid is taken off once, in debtUSDm. No financing has closed since. Spending since the balance sheet date is not deducted, as in every record. The company called its balance '$2,010.7 million before taxes and transaction related costs' in August; that counted the whole $1,550.0M, escrow included, and is not used.",
+  "debtUSDm": 108.9,
+  "debtNote": "No loans, notes or royalty financing. The $108.9M is accrued tax at 30 Sep 2026, mostly on the sevasemten sale: a fixed amount still owed, entered here and not taken off the cash. It equals the year's tax expense of $155.3M less the $46.4M already paid. The company has also committed to buy $40.0M more of federal tax credits by January 2027; it says it uses such credits to offset its estimated federal tax, so I read this as a way of paying the same tax and do not count it again (my inference; the filing does not state the overlap). Left out: the operating lease ($3.4M), which is in the yearly spending.",
+  "quarterlyOpexUSDm": 46.1,
+  "runwayGuidance": "1 Jun and 13 Jul 2026: the company believes the sale proceeds and existing cash 'will fully fund EDG-7500 development through potential approval'. The Q3 10-Q says only at least 12 months; the Q3 release gives no runway or spending guidance.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 57.86,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 22 Dec 2026; figures as of 14 Dec 2026): 15 analysts, consensus rating Strong Buy, average target $57.86, median $55.50, range $36 to $85. Latest actions listed there: Leerink raised its target from $52 to $65, Citi began at Hold with $50 (11 Dec), Canaccord Genuity began at Buy with $73 (23 Nov) and J.P. Morgan raised its target from $60 to $69 (20 Nov). The first draft's $50.25 came from a search summary of another data site and was dropped."
+ },
+ "otherAssetsUSDm": 3.5,
+ "otherAssetsNote": "Counted: the general escrow of $3.875M from the sevasemten sale, due about 10 Jul 2027 less any claims, at 90% = $3.5M; the company has recognised it as an asset. Not counted: about $150.0M (153.9 less 3.9), the special indemnity escrow. The company has not recognised it, because it is subject to the buyers' indemnity. It covers a matter named only in a schedule that was not filed. It is released at an undisclosed date or about 10 Jul 2028, whichever is earlier, and later if the matter is still open. The Q3 10-Q says the company knows of no claims, and, in the sentence after the one on this unrecognised amount, that it is 'continuing to evaluate potential resolution alternatives'; the filing does not explain the phrase, and linking it to the escrow is an inference. Counted in full it adds $1.21 a share before tax (model value $19.32, after costs $14.19); taxed at 21%, $19.07. Not counted: the $1,100.0M of milestones. They need US approval of sevasemten in Becker ($200M, or $100M for adults only) or Duchenne ($600M), or US sales above $550M a year ($300M). The drug has failed and its studies are being stopped, so they look worth close to nothing (my inference), and the company has recorded none. Tax losses are not valued either: $319.7M federal and $333.3M state at the end of 2025, before the sale; what is left was not found. The effective tax rate was 12.8% for the nine months, on the gain; the engine taxes every drug's profit at 21%.",
+ "thesis": {
+  "bull": [
+   "EDG-7500 improved every measure reported at 12 weeks in the 53 people who completed them, in both forms of the disease, with no ejection fraction below 50% (Phase 2, open-label).",
+   "The Phase 3 plan has no echo-guided dosing. If that reaches the label, EDG-7500 would be simpler to use than Camzyos and Myqorzo, which both carry a boxed warning and a REMS.",
+   "The class sells: Camzyos made $1,149M in nine months of 2026, against about $714M a year earlier, and Myqorzo's sales rose each quarter of its launch year.",
+   "Cash of $1,743.9M less $108.9M of tax pays for both Phase 3 groups, a launch and EDG-15400 on the model's schedule, with no new shares.",
+   "If the undisclosed matter behind the special escrow is settled in Edgewise's favour, about $150.0M more comes in, $1.21 a share before tax."
+  ],
+  "bear": [
+   "The market pays about $3,154M for two drugs with no controlled patient data. The model value is $18.11 a share, and $27.04 even if EDG-7500 were certain to be approved.",
+   "The non-obstructive half of the Phase 3 is sized for a gain of 1.0 in peak oxygen uptake. The best result so far is about 0.67 (aficamten), and mavacamten missed at 0.47.",
+   "Atrial fibrillation appeared in both parts of the Phase 2: two serious cases among 29 people at 4 weeks and two new cases among 53 at 12 weeks.",
+   "By a launch at the start of 2031 Camzyos will have had almost nine years on the market and Myqorzo five. Rivals are also cutting their echo checks.",
+   "No Phase 3 start had been confirmed by 22 Dec 2026, and no readout date has been given; mine is early 2029 for the obstructive form."
+  ],
+  "keyDebate": "Is EDG-7500 worth the roughly $3,154M the market pays for the pipeline after cash? On the model it is worth $664.4M at 50% and 35% odds and $1,835M of combined peak sales. The price needs peak sales near $8,300M at those odds, or about $3,700M if approval were certain, against about $1.9 billion a year for the whole class today. STRATUS-HCM settles it, but probably not before 2029."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By 31 Dec 2026 (guided); my window allows a slip into Q1 2027",
+   "certainty": "guided",
+   "event": "STRATUS-HCM Phase 3 of EDG-7500 starts",
+   "assetId": "edg-7500-ohcm",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "First patient dosed and a registry entry that confirms peak oxygen uptake as the primary endpoint and no echo-guided dosing.",
+   "sourceUrl": "https://edgewisetx.com/science/posters-presentations/"
+  },
+  {
+   "date": "2027-02-25",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Late February 2027 (my estimate; last year 26 February)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results: cash after the tax payment, first 2027 spending and anything on the escrow",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Cash and securities of about $1.6 billion after tax, a readout date for STRATUS-HCM, and progress on the special indemnity matter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926122654/tm2628556d1_ex99-1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (Lexicon's guidance; seen in search results only)",
+   "certainty": "guided",
+   "event": "Rival: SONATA-HCM Phase 3 topline for sotagliflozin in both forms of the disease",
+   "assetId": "edg-7500-nhcm",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "For Edgewise, a miss leaves the non-obstructive form open; a win would put a simple oral drug with no heart-function risk in front of patients years earlier (the 50% is my estimate that the rival wins).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06481891"
+  },
+  {
+   "date": "2027-07-10",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "About 10 Jul 2027 (12 months after closing)",
+   "certainty": "estimated",
+   "event": "General escrow of $3.875M from the sevasemten sale is released",
+   "assetId": "",
+   "type": "Other",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Paid in full with no claim by Servier.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926091670/ewtx-20260630xex2d1.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (the tracker's estimate)",
+   "certainty": "estimated",
+   "event": "Rival: FDA decision on aficamten in non-obstructive HCM",
+   "assetId": "edg-7500-nhcm",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "The first approval in this form would confirm the market and the endpoint, but with a head start of three or more years for the rival (the odds are those of the tracker's Cytokinetics record).",
+   "sourceUrl": "https://biospace.com/press-releases/cytokinetics-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "date": "2028-02-29",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "Early 2028 (my estimate; registry primary completion December 2027)",
+   "certainty": "estimated",
+   "event": "EQUINOX-HFpEF Phase 2 readout for EDG-15400",
+   "assetId": "edg-15400-hfpef",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "A clear fall in NT-proBNP against placebo with no fall in ejection fraction and no excess of atrial fibrillation.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07795814"
+  },
+  {
+   "date": "2028-07-10",
+   "windowEnd": "2028-07-31",
+   "dateLabel": "By about 10 Jul 2028 (24 months after closing; an earlier date is redacted, and it can be held longer)",
+   "certainty": "estimated",
+   "event": "Special indemnity escrow of about $150.0M is due for release",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "All or most of it is paid to Edgewise. The 50% is a placeholder: the matter is not disclosed and the model counts nothing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926091670/ewtx-20260630xex2d1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "edg-7500-ohcm",
+   "drug": "EDG-7500",
+   "brand": "none yet",
+   "codes": "EDG-7500",
+   "indication": "Symptomatic obstructive hypertrophic cardiomyopathy (oHCM), adults",
+   "modality": "small molecule",
+   "target": "Cardiac sarcomere (myosin regulatory light chain)",
+   "mechanism": "Once-daily oral cardiac sarcomere modulator, meant to calm an over-contracting heart and improve its relaxation while leaving pumping strength intact. It is not a cardiac myosin inhibitor of the Camzyos and Myqorzo kind: the company says it acts on the myosin regulatory light chain 'without directly inhibiting myosin motor head function'.",
+   "stage": "Phase 2",
+   "stageDetail": "Entered as Phase 2. The tracker counts a drug as Phase 3 once the company has announced that the trial has started or the registry shows it recruiting, and neither had happened by 22 Dec 2026. STRATUS-HCM, the Phase 3 meant to support approval, is planned: the company guided its start for the end of 2026 (results release of 4 Nov and poster of 7 to 9 Dec 2026), but ClinicalTrials.gov, searched on 22 Dec 2026, lists six studies of EDG-7500 and none in Phase 3, and no start notice was found. The Phase 2 (CIRRUS-HCM, open-label, 79 planned) is complete to week 12 and its extension runs to week 72. STRATUS-HCM is planned as one trial with two separately randomised and tested groups; the obstructive group is about 200 adults, 2:1 against placebo, 24 weeks, with peak oxygen uptake as the primary endpoint, and may grow to 300 after an interim look. Once a start is confirmed and both lines are entered as Phase 3 on the same odds, the model value is $17.82 a share, the stress test $14.68 and the stress test after costs $8.60.",
+   "designations": "None found in the 10-K extracts or releases (no orphan, Fast Track or Breakthrough designation). No clinical hold found.",
+   "rights": "Owned worldwide by Edgewise; no licence, royalty or milestone owed was found in the filings read. The company plans its own US sales force and will consider partners elsewhere.",
+   "econType": "owned",
+   "netMarginPct": 54,
+   "econNote": "My estimate. US sales (about 84%) at 60%, the bottom of the tracker's 60% to 70% range for an owned specialty drug: a focused heart-specialist sales force and no royalty owed. Cytokinetics' record uses 55% before royalties, because Myqorzo carries a safety programme (REMS) and heavy selling costs; a drug without echo-guided dosing should cost a little less to sell. Outside the US (about 16%) at 25%, through a partner or a small force. 0.84 x 60 + 0.16 x 25 = about 54%. At 60% on both forms the value is $18.97 a share, at 47% (the Cytokinetics figure after royalties) $17.20.",
+   "peakSalesUSDm": 1100,
+   "peakSalesBasis": "My estimate, on the pool, class reach and price of the tracker's Cytokinetics record. US: about 120,000 people with symptomatic oHCM who could take a drug of this class (Cytokinetics' figure, as in that record; not re-opened at the source), of whom 55% are treated in the end; that record gives aficamten 45% of those treated. EDG-7500 is given 20%: 120,000 x 55% x 20% = 13,200 people, at about $70,000 net a year (the same assumption as that record; Myqorzo lists at $108,400 and net prices are not published) = $924M. Outside the US about $176M, the same 16% of the total as in that record (the company has no plan or partner there yet). Total $1,100M. Why one in five for a drug that would be third or fourth to market: Myqorzo took about 45% of new class prescriptions within a year of launch, so doctors do move to an easier drug; but by the start of 2031 Camzyos will have had almost nine years and Myqorzo five, stable patients seldom change, Camzyos's echo checks for stable patients were already cut to every six months in 2025 (search summary of a heart failure society page), BHB-1893 may arrive as well, and all the patient data so far are open-label, from 20 people in this form. With aficamten at 45% the two drugs would hold 65% of treated patients and leave 35% for Camzyos and the rest. The first draft had a quarter of treated patients and a class reach of 60%, $1,500M; the review of 22 Dec 2026 cut both. To earn even this share the Phase 3 must show no fall in ejection fraction that matters without echo-guided dosing, no excess of atrial fibrillation, and a label with no boxed warning or REMS. Published estimates: only an undated Truist note was found, seen in a search summary, with $500M adjusted against a $700M consensus, probably from 2024. The two forms at half: $14.45 a share; at twice: $25.41; at the first draft's $1,500M and $1,100M: $21.06.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.0,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "The one issued US patent (the compound and its use) is expected to expire in 2043, before any extension (10-K; the month is not given, so I use mid-2043). No issued patent outside the US was listed. No extension is counted: an approval at about the end of 2030 could bring one, capped at 14 years from approval, to about the end of 2044, and at that date on both lines the value is $18.61 a share. Medicare can choose a small molecule once it has been approved for about seven years, with the price taking effect about two years later, so about 2040 on this launch; a drug whose only uses are in one orphan disease is exempt, but no orphan designation for EDG-7500 was found. The model takes no cut for this. As a harsh bound, ending exclusivity in 2040 gives $16.44. Newer rivals, not patents, are the nearer limit on price.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 58,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25% (the tracker's rule). The line is Phase 2 only because the Phase 3 is not confirmed as started. The Phase 2 has read out and the end-of-Phase 2 meeting has been held, so the odds are set on what still stands between the drug and approval, the Phase 3 itself, for which the tracker's base rate is about 60%. Up from there, about 5 points: lowering the outflow gradient has led to better exercise capacity in both approved drugs' trials (peak oxygen uptake +1.4 for mavacamten, +1.7 for aficamten), and EDG-7500 cut the gradient by 55% at rest and 51% under strain with no ejection fraction below 50%. Down, about 15 points: that comes from 20 people who completed 12 weeks, with no placebo group; no peak oxygen uptake result, the measure that decides the Phase 3, has been reported; the mechanism is new and no drug that works this way is approved; atrial fibrillation appeared in both parts of the Phase 2; the trial has not been confirmed as started; and only the company's account of the FDA's view exists. Result 50%, twice the Phase 2 base rate and near the top of what the tracker's reviewed records give a drug whose Phase 2 is finished and positive (35% to 52%). The review of 22 Dec 2026 kept it after a rough sum of its own, set out in the research notes. The group is sized for a difference of 1.6. My arithmetic from the stated design (90% power, a two-sided 5% test, normal approximation): if the true effect were 1.4, mavacamten's, 200 people would show it 81% of the time, and at 1.7, aficamten's, 93%. Next event: the obstructive readout, which I put at early 2029, 58% to succeed; approval after success about 86%.",
+   "keyTrial": "Planned Phase 3, not confirmed as started. STRATUS-HCM: double-blind, 2:1, 24 weeks; NYHA class II to III, ejection fraction 60% or higher; 50 mg, then 100 mg at week 4 and 150 mg at week 8 on the investigator's view of tolerability; echo only at baseline, week 12 and week 24; then open treatment for up to 5 years. The obstructive group (about 200) has over 90% power for a difference of 1.6 mL/kg/min.",
+   "efficacy": "CIRRUS-HCM Part D, 12 weeks, open-label, 20 people with oHCM: gradient -55% at rest and -51% under strain; 90% reached a rest gradient below 30 or a strain gradient below 50 mmHg; NT-proBNP -56%; KCCQ overall score +24 points from 61; 70% improved at least one NYHA class. KCCQ and NYHA are open to placebo effect.",
+   "safety": "Part D, the 53 people who completed 12 weeks (the number who started or dropped out is not given): any adverse event 34 (64%), 23 mild, 9 moderate and 2 severe; serious events in 5 (9.4%), none judged related; no ejection fraction below 50%, no heart failure; new atrial fibrillation or flutter in 2 (3.8%), both judged unrelated by the investigator. In the earlier 4-week parts two of 29 people had serious atrial fibrillation that needed cardioversion and one stopped for dizziness; the total count of atrial fibrillation there is not given. The 25 mg groups added later had none.",
+   "evidenceGaps": "No placebo-controlled data in patients; no peak oxygen uptake result; how many people started Part D and left; efficacy beyond 12 weeks; total atrial fibrillation in the 4-week parts; whether the FDA has agreed the endpoint or a label without echo checks; the cost of the Phase 3; readout and filing dates.",
+   "nextCatalyst": "STRATUS-HCM start (guided for the end of 2026; not confirmed). Readout: no date given; my estimate is early 2029 for the obstructive group.",
+   "competition": "Camzyos (mavacamten, Bristol Myers Squibb) sold $420M worldwide in Q3 2026 ($299M in the US, down from about $310M in Q2) and $1,149M in nine months. Myqorzo (aficamten, Cytokinetics) sold $44.5M in Q3 2026, its third quarter on sale. It held about 45% of new class prescriptions leaving Q3 2026 (the tracker's Cytokinetics record). Both carry a boxed warning for heart failure and a REMS. BHB-1893 (Braveheart) is in Phase 3 against metoprolol, with an interim in the second half of 2027. Sotagliflozin (Lexicon) reads out in both forms in Q1 2027.",
+   "categoryName": "Hypertrophic cardiomyopathy: cardiac myosin inhibitors",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Camzyos (mavacamten, Bristol Myers Squibb), Myqorzo (aficamten, Cytokinetics), BHB-1893 / HRS-1893 (Braveheart / Hengrui), sotagliflozin (Lexicon), metoprolol and disopyramide (generic)",
+   "risks": [
+    "The controlled trial shows less than the open-label Phase 2, or misses on peak oxygen uptake",
+    "Atrial fibrillation or a fall in ejection fraction appears in a larger trial without echo-guided dosing, and the label ends up like its rivals'",
+    "Two entrenched rivals, and possibly a third, hold most patients by a launch at the start of 2031",
+    "The Phase 3 starts late or enrols slowly against approved drugs"
+   ],
+   "sources": [
+    {
+     "name": "STRATUS-HCM design poster, CVCT 2026 (on the company's posters and presentations page)",
+     "date": "2026.12.09",
+     "url": "https://edgewisetx.com/science/posters-presentations/"
+    },
+    {
+     "name": "Edgewise release on the end-of-Phase 2 meeting (Finviz copy)",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/416926/edgewise-therapeutics-announces-productive-end-of-phase-2-meeting-with-fda-for-edg-7500-in-hcm-phase-3-protocol-features-tolerability-based-dose-escalation-without-safety-echo-monitoring"
+    },
+    {
+     "name": "Edgewise Q3 2026 results release (BioSpace copy; Phase 3 on track to start by year-end 2026)",
+     "date": "2026.11.04",
+     "url": "https://www.biospace.com/press-releases/edgewise-therapeutics-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "ClinicalTrials.gov search for EDG-7500 (six studies, none in Phase 3; read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/search?intr=EDG-7500"
+    },
+    {
+     "name": "CIRRUS-HCM Part D 12-week slides, ESC 2026 (on the company's posters and presentations page)",
+     "date": "2026.08.31",
+     "url": "https://edgewisetx.com/science/posters-presentations/"
+    },
+    {
+     "name": "Edgewise release on Part D topline (BioSpace copy)",
+     "date": "2026.06.16",
+     "url": "https://www.biospace.com/press-releases/edgewise-therapeutics-announces-positive-top-line-data-from-12-week-phase-2-cirrus-hcm-trial-with-edg-7500-in-obstructive-and-nonobstructive-hypertrophic-cardiomyopathy-hcm"
+    },
+    {
+     "name": "Edgewise release on the 4-week parts of CIRRUS-HCM (BioSpace copy)",
+     "date": "2025.04",
+     "url": "https://www.biospace.com/press-releases/edgewise-therapeutics-announces-positive-top-line-results-from-phase-2-cirrus-hcm-four-week-trial-of-edg-7500-in-hypertrophic-cardiomyopathy-hcm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06347159 (CIRRUS-HCM)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06347159"
+    },
+    {
+     "name": "Edgewise 2025 Form 10-K (patents, rights, market, manufacturing)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926020112/ewtx-20251231x10k.htm"
+    },
+    {
+     "name": "Bristol Myers Squibb Q3 2026 results (Camzyos sales)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm"
+    },
+    {
+     "name": "Cytokinetics Q3 2026 results (BioSpace copy; Myqorzo sales, filing plan in non-obstructive HCM)",
+     "date": "2026.11.04",
+     "url": "https://biospace.com/press-releases/cytokinetics-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+     "name": "Braveheart Bio Q3 2026 results (BioSpace copy)",
+     "date": "2026.11.10",
+     "url": "https://biospace.com/press-releases/braveheart-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07755904 (LIONHEART-HCM, BHB-1893)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07755904"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06481891 (SONATA-HCM, sotagliflozin)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06481891"
+    },
+    {
+     "name": "Managed Healthcare Executive: Myqorzo list price $108,400 a year (trade press)",
+     "date": "2026.02.01",
+     "url": "https://www.managedhealthcareexecutive.com/view/myqorzo-is-now-available-for-rare-heart-condition-at-a-108-400-annual-price"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05186818 (SEQUOIA-HCM, aficamten: start 1 Feb 2022, primary completion 10 Nov 2023)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05186818"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03470545 (EXPLORER-HCM, mavacamten: start 29 May 2018, primary completion 14 Mar 2020)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT03470545"
+    }
+   ]
+  },
+  {
+   "id": "edg-7500-nhcm",
+   "drug": "EDG-7500",
+   "brand": "none yet",
+   "codes": "EDG-7500",
+   "indication": "Symptomatic non-obstructive hypertrophic cardiomyopathy (nHCM), adults",
+   "modality": "small molecule",
+   "target": "Cardiac sarcomere (myosin regulatory light chain)",
+   "mechanism": "Once-daily oral cardiac sarcomere modulator, meant to calm an over-contracting heart and improve its relaxation while leaving pumping strength intact. It is not a cardiac myosin inhibitor of the Camzyos and Myqorzo kind: the company says it acts on the myosin regulatory light chain 'without directly inhibiting myosin motor head function'.",
+   "stage": "Phase 2",
+   "stageDetail": "Entered as Phase 2. The tracker counts a drug as Phase 3 once the company has announced that the trial has started or the registry shows it recruiting, and neither had happened by 22 Dec 2026. STRATUS-HCM, the Phase 3 meant to support approval, is planned: the company guided its start for the end of 2026 (results release of 4 Nov and poster of 7 to 9 Dec 2026), but ClinicalTrials.gov, searched on 22 Dec 2026, lists six studies of EDG-7500 and none in Phase 3, and no start notice was found. The Phase 2 (CIRRUS-HCM, open-label, 79 planned) is complete to week 12 and its extension runs to week 72. The non-obstructive group of STRATUS-HCM is planned at about 400 adults on the same design, and may grow to 600 after an interim look that only sets the size.",
+   "designations": "None found in the 10-K extracts or releases (no orphan, Fast Track or Breakthrough designation). No clinical hold found.",
+   "rights": "Owned worldwide by Edgewise; no licence, royalty or milestone owed was found in the filings read. The company plans its own US sales force and will consider partners elsewhere.",
+   "econType": "owned",
+   "netMarginPct": 53,
+   "econNote": "Same build as the obstructive line: 60% on US sales (about 80%) and 25% elsewhere (about 20%) = 53%. The two forms share one sales force, so the second could earn more; I keep the same rate, as the Cytokinetics record does.",
+   "peakSalesUSDm": 735,
+   "peakSalesBasis": "My estimate, on the pool and price of the tracker's Cytokinetics record. US: about 70,000 people with symptomatic nHCM who could be treated; that record gives aficamten 25% of them at its peak. EDG-7500 is given 12%, 8,400 people, a little under half of aficamten's share as in the obstructive form, at about $70,000 net = $588M; the two drugs together would then treat 37% of the pool. Outside the US about $147M, 20% of the total as in that record. Total $735M. The first draft had 18% of the pool, $1,100M, because the Phase 3 aims at a larger gain than aficamten's (1.0 against 0.67). The review of 22 Dec 2026 cut it. That aim is a design assumption: on my arithmetic from the stated design the trial succeeds on an observed gain of about 0.6 with 400 people or 0.5 with 600, so success need not mean a better drug than aficamten. Aficamten would have about three and a half years' start. Mavacamten's new trial (SOLSTICE-HCM) is due to complete in July 2029 and BHB-1893's (NOBLEHEART-HCM) in December 2029, so both could launch at about the same time. What could earn more: no ejection fraction fell below 50% in the Phase 2, against 10.5% on aficamten in its trial, and the Phase 3 has no echo-guided dosing. No patient is counted on both lines: the two forms are separate groups of people.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.3,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "The one issued US patent (the compound and its use) is expected to expire in 2043, before any extension (10-K; the month is not given, so I use mid-2043). No issued patent outside the US was listed. No extension is counted: an approval at about the end of 2030 could bring one, capped at 14 years from approval, to about the end of 2044, and at that date on both lines the value is $18.61 a share. Medicare can choose a small molecule once it has been approved for about seven years, with the price taking effect about two years later, so about 2040 on this launch; a drug whose only uses are in one orphan disease is exempt, but no orphan designation for EDG-7500 was found. The model takes no cut for this. As a harsh bound, ending exclusivity in 2040 gives $16.44. Newer rivals, not patents, are the nearer limit on price.",
+   "remainingDevCostUSDm": 230,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 42,
+   "posApprovalPct": 35,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25% (the tracker's rule). The line is Phase 2 only because the Phase 3 is not confirmed as started; as on the obstructive line the odds are set on the Phase 3 that decides it, for which the base rate is about 60%. Down 25 points from there, to 35%. The bar is the main reason. The non-obstructive group is sized for a gain of 1.0 mL/kg/min in peak oxygen uptake, but aficamten's was about 0.67 in 517 people and mavacamten's 0.47, which missed. My arithmetic from the stated design (90% power, a two-sided 5% test, normal approximation): if EDG-7500 does as well as aficamten, 400 people would show it only 58% of the time, and 600 76%; if it does as well as mavacamten, 33%. Only an effect near 1.0 makes success likely. Also against: the Phase 2 had 33 people and no placebo group, its 13-point KCCQ gain has to be read beside the 8.4 points placebo patients gained in aficamten's trial, no peak oxygen uptake result exists, the mechanism is new and the start is not confirmed. In favour: aficamten has shown that calming the over-active heart muscle helps in this form; NT-proBNP fell 65% and a measure of relaxation (lateral e') rose 37%; the interim look can enlarge the group to 600; and no ejection fraction fell below 50%, where aficamten had 10.5%. Next event: the readout, which I put at mid to late 2029, 42% to succeed; approval after success about 83%.",
+   "keyTrial": "Planned Phase 3, not confirmed as started. STRATUS-HCM, non-obstructive group: about 400 adults, 2:1 against placebo, 24 weeks, same doses and visits as the obstructive group; over 90% power for a difference of 1.0 mL/kg/min; may be raised to 600 at an interim look when about half have week-24 data.",
+   "efficacy": "CIRRUS-HCM Part D, 12 weeks, open-label, 33 people with nHCM: NT-proBNP -65%, troponin I -33%, KCCQ overall score +13 points from 61, 64% improved at least one NYHA class, lateral e' +1.6 cm/s (+37%).",
+   "safety": "Part D, the 53 people who completed 12 weeks (the number who started or dropped out is not given): any adverse event 34 (64%), 23 mild, 9 moderate and 2 severe; serious events in 5 (9.4%), none judged related; no ejection fraction below 50%, no heart failure; new atrial fibrillation or flutter in 2 (3.8%), both judged unrelated by the investigator. In the earlier 4-week parts two of 29 people had serious atrial fibrillation that needed cardioversion and one stopped for dizziness; the total count of atrial fibrillation there is not given. The 25 mg groups added later had none.",
+   "evidenceGaps": "As for the obstructive line. Also: whether a gain of 1.0 is realistic when the best result so far is about 0.67, and whether the FDA will want a clear symptom benefit as well.",
+   "nextCatalyst": "STRATUS-HCM start (guided for the end of 2026; not confirmed). Readout: no date given; my estimate is mid to late 2029. Before that, the FDA's decision on aficamten in this form, probably in the second half of 2027.",
+   "competition": "No drug is approved for nHCM. Aficamten met both primary endpoints in ACACIA-HCM (peak oxygen uptake +0.67 and KCCQ +3.0 points against placebo; ejection fraction below 50% in 10.5% against 0.8%), with a US filing planned for Q4 2026. Mavacamten missed in ODYSSEY-HCM and a second trial, SOLSTICE-HCM (500 people), is due to start on 29 Dec 2026. BHB-1893's NOBLEHEART-HCM (600, recruiting since December 2026 on the registry) and sotagliflozin's SONATA-HCM (readout Q1 2027) also include this form, and ninerafaxstat (Imbria) is in Phase 2.",
+   "categoryName": "Hypertrophic cardiomyopathy: cardiac myosin inhibitors",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Aficamten (Cytokinetics; filing planned), mavacamten (Bristol Myers Squibb; second Phase 3), BHB-1893 (Braveheart), sotagliflozin (Lexicon), ninerafaxstat (Imbria)",
+   "risks": [
+    "The true effect is close to aficamten's and the trial, sized for 1.0, misses",
+    "Aficamten is three or more years ahead in this form",
+    "A win on exercise capacity without a clear symptom gain",
+    "The interim look enlarges the trial and pushes the readout into 2030"
+   ],
+   "sources": [
+    {
+     "name": "STRATUS-HCM design poster, CVCT 2026 (on the company's posters and presentations page)",
+     "date": "2026.12.09",
+     "url": "https://edgewisetx.com/science/posters-presentations/"
+    },
+    {
+     "name": "Edgewise release on the end-of-Phase 2 meeting (Finviz copy)",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/416926/edgewise-therapeutics-announces-productive-end-of-phase-2-meeting-with-fda-for-edg-7500-in-hcm-phase-3-protocol-features-tolerability-based-dose-escalation-without-safety-echo-monitoring"
+    },
+    {
+     "name": "Edgewise Q3 2026 results release (BioSpace copy; Phase 3 on track to start by year-end 2026)",
+     "date": "2026.11.04",
+     "url": "https://www.biospace.com/press-releases/edgewise-therapeutics-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "ClinicalTrials.gov search for EDG-7500 (six studies, none in Phase 3; read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/search?intr=EDG-7500"
+    },
+    {
+     "name": "CIRRUS-HCM Part D 12-week slides, ESC 2026 (on the company's posters and presentations page)",
+     "date": "2026.08.31",
+     "url": "https://edgewisetx.com/science/posters-presentations/"
+    },
+    {
+     "name": "Edgewise release on Part D topline (BioSpace copy)",
+     "date": "2026.06.16",
+     "url": "https://www.biospace.com/press-releases/edgewise-therapeutics-announces-positive-top-line-data-from-12-week-phase-2-cirrus-hcm-trial-with-edg-7500-in-obstructive-and-nonobstructive-hypertrophic-cardiomyopathy-hcm"
+    },
+    {
+     "name": "ACACIA-HCM in the New England Journal of Medicine (PubMed; from the tracker's HCM comparison)",
+     "date": "2026.08.28",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42663312/"
+    },
+    {
+     "name": "TCTMD: ACACIA-HCM, aficamten in non-obstructive HCM (trade press)",
+     "date": "2026.08.28",
+     "url": "https://www.tctmd.com/news/aficamten-wins-nonobstructive-hypertrophic-cardiomyopathy-acacia-hcm"
+    },
+    {
+     "name": "ODYSSEY-HCM in the New England Journal of Medicine (PubMed; from the tracker's HCM comparison)",
+     "date": "2025.08.30",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40888717/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07940777 (SOLSTICE-HCM, mavacamten in non-obstructive HCM)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07940777"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07946107 (NOBLEHEART-HCM, BHB-1893 in non-obstructive HCM; recruiting)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07946107"
+    },
+    {
+     "name": "Braveheart Bio Q3 2026 results (BioSpace copy)",
+     "date": "2026.11.10",
+     "url": "https://biospace.com/press-releases/braveheart-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06481891 (SONATA-HCM, sotagliflozin)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06481891"
+    },
+    {
+     "name": "Cytokinetics Q3 2026 results (BioSpace copy; Myqorzo sales, filing plan in non-obstructive HCM)",
+     "date": "2026.11.04",
+     "url": "https://biospace.com/press-releases/cytokinetics-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+     "name": "Edgewise 2025 Form 10-K (patents, rights, market, manufacturing)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926020112/ewtx-20251231x10k.htm"
+    }
+   ]
+  },
+  {
+   "id": "edg-15400-hfpef",
+   "drug": "EDG-15400",
+   "brand": "none yet",
+   "codes": "EDG-15400",
+   "indication": "Heart failure with preserved ejection fraction (HFpEF)",
+   "modality": "small molecule",
+   "target": "Cardiac sarcomere",
+   "mechanism": "A second once-daily oral cardiac sarcomere modulator, meant to ease the stiffness of the heart in heart failure where pumping strength is normal.",
+   "stage": "Phase 2",
+   "stageDetail": "EQUINOX-HFpEF (NCT07795814), placebo-controlled, recruiting: about 90 adults, 25 mg, 50 mg or placebo for 12 weeks. First patient dosed announced on 8 Oct 2026; last visit expected in Q4 2027. It has a line because it has been given to patients in a Phase 2 trial.",
+   "designations": "None found.",
+   "rights": "Owned worldwide by Edgewise; nothing owed was found.",
+   "econType": "owned",
+   "netMarginPct": 41,
+   "econNote": "My estimate: US sales (about two thirds) at 50% and the rest at about 22% through a partner = about 41%. HFpEF needs a large heart-failure sales force; the tracker's Cytokinetics record uses 45% before royalties for ulacamten.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "My estimate, low confidence. About 3.3 million people in the US have HFpEF (half of 6.7 million with heart failure, 10-K). As in the tracker's ulacamten line, about 1 million have the high ejection fraction this kind of drug suits, at about $30,000 net a year. I take 3.3% of them, about 33,000 people, against 5% for ulacamten, which is ahead: about $1.0B, plus $0.5B elsewhere. Total $1,500M, against $2,500M for ulacamten.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.5,
+   "yearsToPeak": 7,
+   "loeYear": 2044.5,
+   "loeBasis": "The one issued US patent is expected to expire in 2044, before any extension (10-K). None is counted.",
+   "remainingDevCostUSDm": 400,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25% (the tracker's rule). Down 17 points, to 8%: no efficacy data in people exist, EQUINOX is a 12-week safety study too small to prove benefit, a larger dose-finding trial and a large Phase 3 must follow, HFpEF trials have failed often, and no drug of this kind has yet shown a result in it. The tracker gives ulacamten 10%, a drug with more patient experience. At 15% the company's value is $18.31 a share.",
+   "keyTrial": "EQUINOX-HFpEF: ejection fraction 50% or higher, NYHA class II to III, 1:1:1, 12 weeks. Primary endpoint safety; NT-proBNP and troponin secondary; walk test and KCCQ also assessed.",
+   "efficacy": "None in people.",
+   "safety": "Phase 1, healthy adults, 14 days at 10 to 80 mg (preliminary): 6 of 24 on drug and 2 of 8 on placebo had an adverse event; the company reports 'no significant decrease in LVEF'.",
+   "evidenceGaps": "No patient data. The later trials, their endpoints and their cost are my assumptions.",
+   "nextCatalyst": "EQUINOX-HFpEF primary completion December 2027 (registry); readout probably early 2028 (my estimate).",
+   "competition": "MYK-224 (Bristol Myers Squibb; AURORA-HFpEF, 227 people, primary completion 14 Dec 2026) and ulacamten (Cytokinetics; AMBER-HFpEF) are ahead in the same idea. Standard care includes SGLT2 inhibitors and mineralocorticoid antagonists.",
+   "categoryName": "Heart failure",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Ulacamten (Cytokinetics), MYK-224 (Bristol Myers Squibb), SGLT2 inhibitors, finerenone",
+   "risks": [
+    "No sign of benefit in EQUINOX, or a fall in ejection fraction",
+    "Rivals show first whether the approach works",
+    "A large, long and costly Phase 3"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07795814 (EQUINOX-HFpEF)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07795814"
+    },
+    {
+     "name": "Edgewise release: first patient dosed in EQUINOX-HFpEF (Finviz copy)",
+     "date": "2026.10.08",
+     "url": "https://finviz.com/news/400280/edgewise-therapeutics-doses-first-patient-in-phase-2-equinox-hfpef-trial-of-edg-15400"
+    },
+    {
+     "name": "EQUINOX-HFpEF design poster, HFSA 2026 (on the company's posters and presentations page)",
+     "date": "2026.10.12",
+     "url": "https://edgewisetx.com/science/posters-presentations/"
+    },
+    {
+     "name": "EDG-15400 Phase 1 slides, HFSA 2026 (on the company's posters and presentations page)",
+     "date": "2026.10.12",
+     "url": "https://edgewisetx.com/science/posters-presentations/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT08000343 (EDG-15400 mass balance)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT08000343"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06122779 (AURORA-HFpEF, MYK-224)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06122779"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06793371 (AMBER-HFpEF, ulacamten)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06793371"
+    },
+    {
+     "name": "Edgewise 2025 Form 10-K (patents, rights, market, manufacturing)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926020112/ewtx-20251231x10k.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Edgewise Q3 2026 Form 10-Q (balance sheet, share count, sale of sevasemten; readable to Note 7)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926122653/ewtx-20260930x10q.htm"
+  },
+  {
+   "name": "Edgewise Q3 2026 Form 10-Q: note on the sevasemten sale (cash, escrow, milestones, trial failure)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926122653/R17.htm"
+  },
+  {
+   "name": "Edgewise Q3 2026 Form 10-Q: commitments note (indemnity, tax credit purchases)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926122653/R12.htm"
+  },
+  {
+   "name": "Edgewise Q3 2026 Form 10-Q: income tax note",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926122653/R18.htm"
+  },
+  {
+   "name": "Edgewise Q3 2026 Form 10-Q: diluted share count",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926122653/R38.htm"
+  },
+  {
+   "name": "Edgewise Q3 2026 Form 10-Q: 2024 inducement plan (shares reserved and still available)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926122653/R33.htm"
+  },
+  {
+   "name": "Edgewise Q3 2026 Form 10-Q: options and units left out of the diluted count",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926122653/R39.htm"
+  },
+  {
+   "name": "Edgewise Q3 2026 Form 10-Q: costs by type",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926122653/R42.htm"
+  },
+  {
+   "name": "Edgewise Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926122654/tm2628556d1_ex99-1.htm"
+  },
+  {
+   "name": "Edgewise Q3 2026 results release (BioSpace copy; Phase 3 on track to start by year-end 2026)",
+   "date": "2026.11.04",
+   "url": "https://www.biospace.com/press-releases/edgewise-therapeutics-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Edgewise Q2 2026 Form 10-Q",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926091670/ewtx-20260630x10q.htm"
+  },
+  {
+   "name": "Asset purchase agreement with Servier (exhibit to the Q2 10-Q; schedules not filed)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926091670/ewtx-20260630xex2d1.htm"
+  },
+  {
+   "name": "Edgewise 8-K: agreement to sell sevasemten to Servier",
+   "date": "2026.06.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000119312526249951/d24037d8k.htm"
+  },
+  {
+   "name": "Edgewise release on closing the sale (\"fully fund EDG-7500 development through potential approval\")",
+   "date": "2026.07.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926082902/tm2620181d1_ex99-1.htm"
+  },
+  {
+   "name": "Edgewise pro forma statements without sevasemten (8-K/A)",
+   "date": "2026.07.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926084088/tm2620181d2_ex99-1.htm"
+  },
+  {
+   "name": "Edgewise 2025 Form 10-K (patents, rights, market, manufacturing)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926020112/ewtx-20251231x10k.htm"
+  },
+  {
+   "name": "Edgewise 2025 Form 10-K: option table",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926020112/R37.htm"
+  },
+  {
+   "name": "Edgewise 2025 Form 10-K: income taxes",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1710072/000110465926020112/R48.htm"
+  },
+  {
+   "name": "SEC filing list for Edgewise, CIK 1710072 (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/submissions/CIK0001710072.json"
+  },
+  {
+   "name": "Servier: GRAND CANYON topline and the decision to stop the sevasemten studies (updated 13 Nov 2026)",
+   "date": "2026.11.13",
+   "url": "https://servier.com/en/newsroom/topline-pivotal-results-sevasemten-becker/"
+  },
+  {
+   "name": "CIRRUS-HCM Part D 12-week slides, ESC 2026 (on the company's posters and presentations page)",
+   "date": "2026.08.31",
+   "url": "https://edgewisetx.com/science/posters-presentations/"
+  },
+  {
+   "name": "Edgewise release on Part D topline (BioSpace copy)",
+   "date": "2026.06.16",
+   "url": "https://www.biospace.com/press-releases/edgewise-therapeutics-announces-positive-top-line-data-from-12-week-phase-2-cirrus-hcm-trial-with-edg-7500-in-obstructive-and-nonobstructive-hypertrophic-cardiomyopathy-hcm"
+  },
+  {
+   "name": "Edgewise release on the 4-week parts of CIRRUS-HCM (BioSpace copy)",
+   "date": "2025.04",
+   "url": "https://www.biospace.com/press-releases/edgewise-therapeutics-announces-positive-top-line-results-from-phase-2-cirrus-hcm-four-week-trial-of-edg-7500-in-hypertrophic-cardiomyopathy-hcm"
+  },
+  {
+   "name": "STRATUS-HCM design poster, CVCT 2026 (on the company's posters and presentations page)",
+   "date": "2026.12.09",
+   "url": "https://edgewisetx.com/science/posters-presentations/"
+  },
+  {
+   "name": "Edgewise release on the end-of-Phase 2 meeting (Finviz copy)",
+   "date": "2026.11.05",
+   "url": "https://finviz.com/news/416926/edgewise-therapeutics-announces-productive-end-of-phase-2-meeting-with-fda-for-edg-7500-in-hcm-phase-3-protocol-features-tolerability-based-dose-escalation-without-safety-echo-monitoring"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06347159 (CIRRUS-HCM)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06347159"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07795814 (EQUINOX-HFpEF)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07795814"
+  },
+  {
+   "name": "Edgewise release: first patient dosed in EQUINOX-HFpEF (Finviz copy)",
+   "date": "2026.10.08",
+   "url": "https://finviz.com/news/400280/edgewise-therapeutics-doses-first-patient-in-phase-2-equinox-hfpef-trial-of-edg-15400"
+  },
+  {
+   "name": "EQUINOX-HFpEF design poster, HFSA 2026 (on the company's posters and presentations page)",
+   "date": "2026.10.12",
+   "url": "https://edgewisetx.com/science/posters-presentations/"
+  },
+  {
+   "name": "EDG-15400 Phase 1 slides, HFSA 2026 (on the company's posters and presentations page)",
+   "date": "2026.10.12",
+   "url": "https://edgewisetx.com/science/posters-presentations/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT08000343 (EDG-15400 mass balance)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT08000343"
+  },
+  {
+   "name": "Bristol Myers Squibb Q3 2026 results (Camzyos sales)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm"
+  },
+  {
+   "name": "Cytokinetics Q3 2026 results (BioSpace copy; Myqorzo sales, filing plan in non-obstructive HCM)",
+   "date": "2026.11.04",
+   "url": "https://biospace.com/press-releases/cytokinetics-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "ACACIA-HCM in the New England Journal of Medicine (PubMed; from the tracker's HCM comparison)",
+   "date": "2026.08.28",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42663312/"
+  },
+  {
+   "name": "TCTMD: ACACIA-HCM, aficamten in non-obstructive HCM (trade press)",
+   "date": "2026.08.28",
+   "url": "https://www.tctmd.com/news/aficamten-wins-nonobstructive-hypertrophic-cardiomyopathy-acacia-hcm"
+  },
+  {
+   "name": "ODYSSEY-HCM in the New England Journal of Medicine (PubMed; from the tracker's HCM comparison)",
+   "date": "2025.08.30",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40888717/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07940777 (SOLSTICE-HCM, mavacamten in non-obstructive HCM)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07940777"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07755904 (LIONHEART-HCM, BHB-1893)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07755904"
+  },
+  {
+   "name": "Braveheart Bio Q3 2026 results (BioSpace copy)",
+   "date": "2026.11.10",
+   "url": "https://biospace.com/press-releases/braveheart-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06481891 (SONATA-HCM, sotagliflozin)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06481891"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06122779 (AURORA-HFpEF, MYK-224)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06122779"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06793371 (AMBER-HFpEF, ulacamten)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06793371"
+  },
+  {
+   "name": "Managed Healthcare Executive: Myqorzo list price $108,400 a year (trade press)",
+   "date": "2026.02.01",
+   "url": "https://www.managedhealthcareexecutive.com/view/myqorzo-is-now-available-for-rare-heart-condition-at-a-108-400-annual-price"
+  },
+  {
+   "name": "ClinicalTrials.gov search for EDG-7500 (six studies, none in Phase 3; read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/search?intr=EDG-7500"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07946107 (NOBLEHEART-HCM, BHB-1893 in non-obstructive HCM; recruiting)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07946107"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05186818 (SEQUOIA-HCM, aficamten: start 1 Feb 2022, primary completion 10 Nov 2023)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT05186818"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03470545 (EXPLORER-HCM, mavacamten: start 29 May 2018, primary completion 14 Mar 2020)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT03470545"
+  },
+  {
+   "name": "StockAnalysis analyst forecast page for EWTX (secondary source; read 22 Dec 2026, figures as of 14 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/ewtx/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily price history for EWTX (secondary source; read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/EWTX?range=1y&interval=1d"
+  }
+ ],
+ "researchNotes": "Written on 22 Dec 2026 from two fact files gathered that day (finances and deals; drugs, trials and markets) and a separate source check of the main figures, then reviewed input by input the same day (see 'Second check' at the end; every figure below is after that review). sec.gov was read through a page-reading tool; the Q3 10-Q could be read only to Note 7 and through its data pages, so its management discussion and risk factors are unread. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $43.77, the 21 Dec 2026 close): EDG-7500 obstructive $532.5M ($1,160.1M if approval were certain), non-obstructive $131.9M ($609.8M), EDG-15400 -$63.0M ($428.6M); drug lines $601.4M, plus cash $1,743.9M, less tax owed $108.9M, plus the general escrow $3.5M = equity $2,239.9M; $18.11 per diluted share (-59%). After costs $12.98 (-70%; spending with a present value of $634.1M, $5.13 a share, and no raise). Stress test $13.25 (-70%); stress test after costs $5.23 (-88%; it also takes off $357.5M of development on all three lines, which the stress test drops because none is confirmed as in Phase 3; the stress test is therefore the cash less the tax owed, plus the escrow counted). What the market pays for: $4,792M on basic shares ($5,414M diluted), less net cash of $1,635.0M ($13.22 a diluted share) and the $3.5M escrow, leaves $3,154M ($3,776M diluted) for the drugs, before the $634.1M of spending they also have to cover. The model has $601.4M. Sensitivities (model value per share, then after costs). EDG-7500 certain in both forms $27.04 and $21.92; certain in the obstructive form only $23.18 and $18.05; failing in both with the trial paid for $10.52 and $5.39; failing in the non-obstructive form only $15.59 and $10.47; every approval certain, EDG-15400 included, $31.02 and $25.89. EDG-7500 peak sales halved ($917M for both forms) $14.45 and $9.33; doubled $25.41 and $20.29. Escrow of $150.0M counted $19.32 and $14.19 (taxed at 21%, $19.07 and $13.94); no escrow at all $18.08 and $12.95. Launch a year later with patents unchanged and spending a year longer $17.06 and $11.39. The obstructive form launched in September 2030 and spending ended in 2032.7, as in the first draft, $18.44 and $13.49. Peak sales as in the first draft ($1,500M and $1,100M) $21.06 and $15.93. Both EDG-7500 lines entered as Phase 3 on the same odds $17.82 and $12.70, stress test $14.68, stress test after costs $8.60. Odds ten points higher in both forms $19.57 and $14.45; ten lower $16.74 and $11.62; the plain 60% base rate for both $20.43 and $15.31. Exclusivity to 2044.9 with an extension $18.61 and $13.49; to 2040 $16.44 and $11.32. Share kept 60% $18.97 and $13.84; 47% $17.20 and $12.07. Phase 3 cost 50% higher $17.14 and $12.01. EDG-15400 left out $18.62 and $13.49; its peak sales doubled $18.55 and $13.43. Discount rate 10.5% (the rate for a company with sales) $19.30 and $13.98; 13.5% $17.12 and $12.18. Yearly spending 20% higher $11.96 after costs, 20% lower $14.01. The EDG-7500 peak sales at which the model value equals the price: about $8,300M for both forms together at the record's odds, 4.5 times my figure ($9,550M after costs); about $3,700M if approval were certain ($4,250M after costs). Why the shares moved in 2026 (Yahoo closes): $24.82 at the end of 2025; up 21% on 5 May to $38.01, the day aficamten's trial in non-obstructive HCM succeeded; up 18% on 1 June to $40.26 when the sale was announced; up 16% on 4 August, with no cause found; $38.11 to $37.53 between 2 and 4 November, when sevasemten failed, so the market had put little on the milestones; up 16% on 6 November to $45.04, the day after the end-of-Phase 2 release; a high close of $48.95 on 2 December; $43.77 on 21 December. Main judgment calls. Lines: two for EDG-7500, because the odds and dates of the two forms differ; one for EDG-15400, because it has been given to patients in a Phase 2 trial; none for sevasemten or the preclinical EDG-003. Stage: both EDG-7500 lines are Phase 2, because the tracker counts a drug as Phase 3 only once the company has announced the start of the trial or the registry shows it recruiting, and neither had happened by 22 Dec 2026; the first draft had Phase 3. Entered as Phase 3 on the same odds the model value is $17.82 (the engine then charges the non-obstructive trial in full), the stress test $14.68 and the stress test after costs $8.60. The odds of the two forms are linked: a safety problem would hit both, which the model does not show. Dates, my estimates from the two approved drugs. Their Phase 3 trials in the obstructive form each took about 21 months from start to primary completion (EXPLORER-HCM, 251 people, May 2018 to March 2020; SEQUOIA-HCM, 282 people, February 2022 to November 2023; registry), and each drug was approved about 25 months after that (April 2022 and 19 Dec 2025, as in the tracker's HCM comparison and Cytokinetics record). A start around the turn of the year gives a primary completion in late 2028 and a result in early 2029 for the obstructive group, and a launch at about the start of 2031 (2031.0); the first draft had September 2030, about three months less than either rival took, with nothing allowed for a start after 1 Jan 2027. The non-obstructive group (400 to 600 people; mavacamten's new trial plans about 31 months for 500) should report in mid to late 2029 and is taken to follow as a second use at about April 2031 (2031.3), about 19 months after its result, the gap the tracker's Cytokinetics record has for aficamten in that form. Costs, my estimates, outside costs only: STRATUS-HCM with its long extension, manufacturing and filing $350M ($120M obstructive, $230M non-obstructive). Basis: 600 people for 24 weeks, with exercise tests and heart scans read centrally, at about $0.25M to $0.3M each (my estimate) is $150M to $180M, and $225M to $270M if the interim looks raise the trial to 900; open treatment for up to five years, the remaining small studies, manufacturing for launch and the filing make up the rest. As a check, all contracted research was $15.0M in Q3 2026, $60M a year, with two Phase 2 trials of 79 and 90 people and Phase 1 studies running; $350M over about four years to filing is $88M a year for EDG-7500 alone. No Phase 3 cost has been published by Edgewise, and neither rival reports the cost of a single trial. EDG-15400 $400M for the rest of EQUINOX, a dose-finding trial and a Phase 3 (the tracker's Cytokinetics record has $300M for ulacamten at the same stage; the higher figure is kept as the cautious one). How double counting is avoided: tax is in debt and not also off the cash, and the tax-credit commitment is not added; the escrow is outside reported cash and only the recognised $3.9M is counted; no patient is on two lines; the founder options are added to the share count once; the company's own scientists are in the yearly spending and outside trial costs are in the drugs; nothing is taken for financing risk in the odds, since no raise is needed. Consistency with the tracker. Cytokinetics' record: same pools (120,000 and 70,000 US patients), same class reach in the obstructive form (55%), same net price ($70,000) and the same split between the US and elsewhere; aficamten's shares there are not lowered. If both records came true, the two drugs would have 65% of treated obstructive patients, leaving 35% for Camzyos and others, and would treat 37% of the non-obstructive pool. The HCM comparison lists EDG-7500 as Phase 2, as this record does. The heart failure comparison and this record agree on EQUINOX. The Keros record says Edgewise was acquired by Servier in July 2026: only the muscular dystrophy business was. The Satellos record leaves sevasemten's Duchenne status open, and the Duchenne comparison lists it as Edgewise's: Servier's page, updated 13 Nov 2026, says the Becker and Duchenne studies are being stopped. None of these files was edited. First-pass row (26 Nov 2026): it had one EDG-7500 line at 33% with $2,500M of peak sales ($1,835M for the two lines here), launch in 2030, exclusivity to 2041, a 60% margin and $700M of cost, and EDG-15400 at 12% on $2,000M. This record splits EDG-7500 at 50% and 35%, moves the patent to 2043, takes the margin to about 54% and the cost to $350M, and gives EDG-15400 8% on $1,500M. It also takes off the unpaid tax, which the row left in its cash, uses 123.7M diluted shares where the row had 109.5M basic, and drops the row's $3M of debt, which was a lease. Not found and material: the special indemnity matter and its earlier release date; any peak oxygen uptake result for EDG-7500; how many people left Part D; a STRATUS-HCM start notice, readout date or cost; net prices in the class; research spending by programme; options at 30 Sep 2026. People are referred to by role. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, ClinicalTrials.gov and the tracker's Cytokinetics record and HCM comparison). The first draft gave $21.39 a share, $16.37 after costs, $16.50 under the stress test and $10.52 with both; the record now gives $18.11, $12.98, $13.25 and $5.23. What changed. (1) Stage: both EDG-7500 lines moved from Phase 3 to Phase 2. No start of STRATUS-HCM is confirmed: on 22 Dec 2026 the registry listed six studies of EDG-7500, none in Phase 3, and none of the seven Phase 3 trials in the disease listed as recruiting or about to was Edgewise's, though mavacamten's and BHB-1893's new trials were both there; two web searches found nothing after the release of 5 Nov 2026, and the company's news page did not load. The odds stay at 50% and 35%. The review's rough sum for the obstructive form, with the arithmetic of the odds note: a true gain of 1.0 to 1.2 mL/kg/min, a little under the two approved drugs' because the gradient fell a little less, gives 200 to 300 people a 53% to 85% chance of showing it; times 0.93 for finishing the trial without a safety stop and 0.87 for approval after it (my estimates), that is 43% to 68%, and 50% sits in the lower half. For the non-obstructive form a true gain between the two rivals' 0.47 and 0.67 gives 400 to 600 people a chance of 33% to 76%; times 0.93 and 0.83, that is 26% to 59%, and 35% sits below the middle. The label still matters: the stress test now counts no drug, only the cash. (2) Peak sales: obstructive $1,500M to $1,100M, non-obstructive $1,100M to $735M. The draft let the class reach 60% of obstructive patients where the Cytokinetics record has 55%, and gave EDG-7500 a quarter of them, on open-label data from 20 people and a launch almost nine years after Camzyos; it gave it 18% of the non-obstructive pool because the trial is sized for a larger gain than aficamten's, which is a design assumption and not a result. The review takes the Cytokinetics record's reach and gives EDG-7500 20% of treated obstructive patients and 12% of the non-obstructive pool, a little under half of aficamten's share in each form. At the draft's peaks the model value would be $21.06. (3) Launch of the obstructive form: 2030.7 to 2031.0, on the two approved drugs' own timelines (at the draft's date the model value would be $18.44); the yearly spending therefore runs to 2033.0, and the yearly figure is $144M, not the first draft's $145M, because the $120M of selling cost before launch is spread over the longer period. (4) Shares: 122.8M to 123.7M. The 1,077,717 founder options at $0.18 are now counted on top of the option table (the evidence is in the share note; it is an inference), and the 2026 options are taken at a strike of $43.36, not $39. (5) The analyst average of $50.25, seen only in a search summary, was replaced by the figures on a page that was opened (StockAnalysis: $57.86, 15 analysts). What was kept: cash of $1,743.9M at 30 Sep 2026, with the $108.9M of accrued tax taken off once, as debt, and the $40.0M of tax-credit purchases not added (the tax paid in the nine months already included $23.2M of such credits, so they are a way of paying the same tax); only the recognised $3.875M of escrow, at 90%; the EDG-15400 line, since EQUINOX-HFpEF is a randomised, placebo-controlled Phase 2 trial in patients (registry) whose first patient was dosed by 8 Oct 2026; the share of sales kept, the patent years, the $350M of Phase 3 cost (now with its basis) and the 2029 readouts; the yearly spending built from the Q3 costs and ending two years after the lead line's launch; and no raise (about $199M is left on the cash schedule). Three of the checker's corrections were confirmed in the text: the 53 people are those who completed 12 weeks, STRATUS-HCM is one trial with two groups, and the 12.0M of added shares is net of exercise proceeds. Not confirmed from a primary source: whether the trial has started; the option count and strikes at 30 Sep 2026, and whether the founder options sit inside the option table; the special indemnity matter; net prices in the class; the Phase 3 cost; the 10-Q's management discussion and risk factors, which could not be opened; and the analyst figures, which rest on a data site.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares have about doubled from a low close of $20.94 a year ago to $43.77. The market value of $4,792M is $1,635.0M of cash after tax plus about $3,154M for the drugs, and the model gives the drugs $601.4M. The market is paying for a high chance that EDG-7500 works in both forms of hypertrophic cardiomyopathy and becomes the easiest drug in its class to use.",
+  "marketFears": [
+   "The Phase 3 result falls short of the open-label Phase 2",
+   "Atrial fibrillation, seen in a few patients, turns into a pattern",
+   "Aficamten is approved and established in the non-obstructive form first",
+   "A long wait: no controlled data before about 2029",
+   "The $150.0M in special escrow is not returned"
+  ],
+  "closesGap": [
+   {
+    "event": "STRATUS-HCM start (guided by the end of 2026)",
+    "date": "2026-12-31"
+   },
+   {
+    "event": "FDA decision on aficamten in non-obstructive HCM (estimated)",
+    "date": "2027-10-15"
+   },
+   {
+    "event": "EQUINOX-HFpEF readout for EDG-15400 (my estimate)",
+    "date": "2028-02-29"
+   },
+   {
+    "event": "STRATUS-HCM obstructive readout (my estimate, early 2029)",
+    "date": "2029-02-28"
+   }
+  ],
+  "trapRisks": [
+   "If EDG-7500 fails in both forms, about $10.52 a share is left before overhead and $5.39 after it, nearly all cash.",
+   "Certain approval in both forms gives $27.04 a share, still below the price at my peak sales; the price needs about $3,700M of peak sales even then.",
+   "The non-obstructive trial could miss with a drug as good as aficamten: at that effect 400 people would show it only 58% of the time.",
+   "The cash earns interest now, but the plan spends $144M a year on overhead and research beyond the modelled trials."
+  ],
+  "financing": "None needed on the model. Cash of $1,743.9M at 30 Sep 2026 against about $1,545M to 2033.0: $686M of overhead and research in cash, $350M for EDG-7500, $400M for EDG-15400 and $108.9M of tax, which leaves about $199M. Interest (about $16.5M in Q3 2026) is not counted. An unused programme to sell up to $175.0M of shares at market prices exists. The last offering was in April 2025 at $20.13.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $18.11 a share against $43.77 (-59%), $12.98 after costs (-70%), $13.25 under the stress test and $5.23 with both. No reading reaches the price, and certain approval of EDG-7500 does not either ($27.04). The stress test counts no drug, because none is confirmed as in Phase 3, so it is the cash less the tax owed. The gap comes from what the drug could sell, not from an error in the cash. For the price to hold on these odds, EDG-7500 must sell about $8,300M a year at its peak, about 4.4 times what the whole class sells today. The read would change with controlled data showing a gain near or above 1.0 in the non-obstructive form, or a label without the heart-failure warning its rivals carry."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "EDG-7500, oral cardiac sarcomere modulator, hypertrophic cardiomyopathy",
+  "reason": "EDG-7500 is wholly owned, has a US patent to 2043 and aims at a growing market, but all its patient data are open-label and at most 12 weeks long, and its mechanism has not been proven in a controlled trial. Two rivals are on the market. EDG-15400 has no patient results. The cash can pay for the proof. Graded Unproven.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "A controlled trial that misses",
+   "Myqorzo and Camzyos with lighter monitoring",
+   "Atrial fibrillation or loss of pumping strength in larger trials"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 144,
+  "annualBasis": "From the Q3 2026 accounts, the first quarter mostly without sevasemten. Research and development was $31.575M, of which contracted research was $14.989M; the other $16.586M is the company's own scientists, facilities and stock compensation. I add $3.0M a quarter of the contracted research as work on no modelled drug (EDG-003 and discovery; my estimate, no split is published): $19.586M a quarter, $78.3M a year. General and administrative $14.568M a quarter, $58.3M a year. Less $12.3M a year for work done for Servier under the transition agreement, which Servier's payments (other income of $3.065M in Q3) show will end. Selling costs before launch: about $120M over 2029 and 2030 (my estimate), $20M a year when spread over 6.1 years. Total about $144M a year. Stock compensation is included, $34.3M a year; without it the value after costs is $14.19. Interest on the cash is not counted, as the tracker takes cash at face value; at the Q3 rate it would cover close to half of this for now.",
+  "untilYear": 2033.0,
+  "untilBasis": "The lead drug, EDG-7500 in the obstructive form, is modelled to launch in 2031.0; plus two years is 2033.0, 6.1 years from the valuation date.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. From 30 Sep 2026 to 2033.0 is 6.25 years. Spending in cash $110M a year ($144M less stock compensation) x 6.25 = $686M; trials and filing, not weighted by odds, $350M for EDG-7500 and $400M for EDG-15400 (all of it, though part falls after 2033.0); tax owed $108.9M. Total about $1,545M against $1,743.9M: about $199M is left. Not counted: interest, the special escrow and sales after launch. The company also says it is funded through a possible approval of EDG-7500.",
+  "_checkNote": "Checked in the review of 22 Dec 2026. The yearly figure was rebuilt from the third-quarter costs that an independent checker confirmed at the source (research and development 31.575, less contracted research 14.989, plus 3.0 of contracted research on no modelled drug; general and administrative 14.568; less 3.065 of work repaid by Servier: 31.089 a quarter, $124.4M a year) plus the selling cost before launch, and kept as built. The end year follows the rule, two years after the modelled launch of the lead line (EDG-7500 in the obstructive form, the line that carries the most value), and moved from 2032.7 to 2033.0 with that launch; the yearly figure is $144M, not the first draft's $145M, because the $120M of selling cost before launch is spread over the longer period. The raise stays zero: the cash schedule in the basis sentence was rebuilt and leaves about $199M. The company's own scientists are in this figure and the outside cost of the three modelled lines is in the drugs, so neither is counted twice. Estimates that no filing supports: the $3.0M a quarter of contracted research on no modelled drug and the $120M of selling cost before launch."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "edg-7500-ohcm",
+  "drug": "EDG-7500",
+  "indication": "Obstructive hypertrophic cardiomyopathy",
+  "evidence": "Open-label Phase 2, 12 weeks: in 20 people with the obstructive form the outflow gradient fell 55% at rest and 51% under strain, NT-proBNP fell 56% and 70% improved a NYHA class, with no ejection fraction below 50%. No placebo group and no peak oxygen uptake result.",
+  "vsStandard": "Camzyos and Myqorzo have controlled Phase 3 wins (peak oxygen uptake +1.4 and +1.7) but need echo checks and carry a heart-failure warning. EDG-7500 has not been compared with placebo or with either drug.",
+  "mechanism": "Calming an over-contracting heart is proven by two approved drugs. Doing it through the regulatory light chain, without blocking the myosin head, is not.",
+  "path": "One Phase 3, STRATUS-HCM, about 200 obstructive and 400 non-obstructive patients, 24 weeks against placebo; the company reports favourable FDA feedback. Not confirmed as started.",
+  "risk": "The effect shrinks against placebo, or atrial fibrillation appears once more people are treated without echo-guided dosing.",
+  "provesIt": {
+   "event": "STRATUS-HCM obstructive readout (my estimate; the company gives no date)",
+   "date": "2029-02-28"
+  }
+ }
+}
