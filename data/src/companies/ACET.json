@@ -1,462 +1,896 @@
 {
  "ticker": "ACET",
  "name": "Adicet Bio, Inc.",
- "exchange": "Nasdaq",
- "hq": "Redwood City, California, US",
+ "exchange": "NasdaqCM",
+ "hq": "Boston, Massachusetts (laboratories in Redwood City, California)",
  "website": "https://www.adicetbio.com/",
  "status": "independent",
- "statusNote": "Clinical-stage company as of December 15, 2026.",
+ "statusNote": "No merger, tender offer, strategic review or wind-down was found in the SEC filing list to 21 Dec 2026. On 16 Dec 2026 the company suspended its two drugs in development, prula-cel and ADI-212, to look for partners, and said it would cut about 40 jobs (about 43%) by the end of March 2027. Its 10-Q of 5 Nov 2026 states substantial doubt about continuing as a going concern; no later document read says whether the new plan removes it. The chief medical officer has left and a director fills the role for now (August 2026); another director resigned on 13 Nov 2026. The shares moved to the Nasdaq Capital Market in October 2025 and had a 1-for-16 reverse split on 30 Dec 2025; no document confirming that the minimum-bid rule was met again was found.",
  "profile": "clinical_stage",
+ "oneLiner": "Adicet stopped paying for its two donor-cell medicines on 16 Dec 2026, prula-cel for lupus and ADI-212 for prostate cancer, and now works on a preclinical treatment that would turn a myeloma patient's own T cells into CAR-T cells inside the body.",
+ "whyOnList": "Reviewed in full on 21 Dec 2026. At $1.50 the market value is $16.1M on 10.76M shares (common plus pre-funded warrants), about a sixth of the $100.9M of cash and Treasuries reported at 30 Sep 2026, with no debt. So the market puts the drugs and the spending to come at -$84.8M. The model puts the myeloma programme at $2.5M and the four suspended lines at $5.1M together, and with the cash the shares come to $10.02 (+568%). The spending the drug lines leave out has a present value of $244.1M; after it and a $260M raise at today's price the value is $0.68 (-55%). If the company stopped today I estimate that about $38.5M ($3.56 a share) would be left after the bills, the rent, severance and the cost of closing, more than twice the price; on the company's plan that figure falls below today's price between the end of March 2027 ($2.13) and the end of June ($1.22).",
  "therapeuticAreas": [
-  "Autoimmunity",
-  "Rheumatology",
-  "Nephrology",
-  "Oncology"
+  "Oncology",
+  "Autoimmune disease",
+  "Cell therapy"
  ],
  "market": {
-  "priceDate": "2026-12-14",
-  "cashDate": "2026-09-30",
-  "debtUSDm": 0,
-  "debtNote": "No financial borrowings in the September balance sheet. Operating leases remain in expenses.",
-  "ltmRevenueUSDm": 0,
-  "consensusPriceTargetUSD": null,
-  "analystRatingSummary": "No consensus input used.",
-  "price": 2.11,
-  "sharesBasicM": 9.361596,
-  "marketCapUSDm": 19.75,
-  "sharesDilutedM": 10.764429,
-  "sharesNote": "November 3 common count plus 1.402833M nominal-strike pre-funded warrants outstanding September 30. Excludes contingent equity awards. Basic capitalization understates economic ownership.",
+  "price": 1.5,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 16.1,
+  "sharesBasicM": 10.764429,
+  "sharesDilutedM": 10.82989,
+  "sharesNote": "Basic 10.764M: 9,361,596 common shares at 3 Nov 2026 (Q3 10-Q cover) plus 1,402,833 pre-funded warrants at 30 Sep 2026 (exercise price $0.0016 or less; none exercised in 2026), counted as shares. Diluted 10.830M: plus 65,461 unvested stock units. The 1,594,979 options (average exercise price $19.91; those granted in 2026 averaged $7.10) are far above $1.50 on average and add nothing by the treasury-stock method; their individual strikes were not read. Basis checked: the 1-for-16 reverse split took effect at the open on 30 Dec 2025 and took the common from about 153.3 million shares to about 9.6 million, so every count here is after it, and so is the price. Three cross-checks: the Q3 net loss of $18.878M over the reported 10,745,696 average shares is the reported $1.76 a share; a Form 4 shows sales at $6.29 to $6.53 in April 2026, after the split; and the SEC filing list shows no later split. On common shares alone the market value would be $14.0M.",
   "cashUSDm": 100.9,
-  "quarterlyOpexUSDm": 19.796,
-  "runwayGuidance": "Management guides into H2 2027. The 10-Q flags substantial doubt about continuing as a going concern. Operations used $59.2M in nine months."
+  "cashDate": "2026-09-30",
+  "cashNote": "As reported: $27.111M of cash and equivalents and $73.834M of short-term Treasuries, $100.945M, at 30 Sep 2026. Restricted cash of $2.574M is left out. Nothing is taken off for cash used since, as in the tracker's other records. My estimate for 21 Dec 2026 is $84.9M ($17.9M a quarter of operating cash use, 82 of 92 days), on which the model value would be $8.55 a share. No share sale or loan since 30 Sep was found.",
+  "debtUSDm": 0,
+  "debtNote": "No loan, note or royalty financing at 30 Sep 2026. Left out: lease liabilities of $12.1M ($14.0M of payments before discounting, mostly to early 2030), because the rent is inside the yearly spending.",
+  "quarterlyOpexUSDm": 19.8,
+  "runwayGuidance": "16 Dec 2026: the plan is expected to extend the cash into the second half of 2028, subject to completing the cuts in the first quarter of 2027. On 5 Nov 2026 the guidance was into the second half of 2027, and the 10-Q filed that day states substantial doubt about continuing as a going concern; the documents of 16 Dec do not say whether that doubt is lifted. Operations used $59.2M in the first nine months of 2026 ($21.5M, $19.8M and $17.9M by quarter).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 22,
+  "analystRatingSummary": "StockAnalysis (data site, updated 17 Dec 2026): 6 analysts, average $22, median $13.50, range $6 to $55; the high ones date from before the suspension. After it H.C. Wainwright, Wedbush (target $28 to $8) and JonesTrading cut to hold."
  },
  "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No payment due to the company has a filed size and date. Regeneron owes a high single-digit royalty on ADI-002 if it is ever sold; no current clinical status was found, so it is not valued. A partner's upfront payment for prula-cel would add to this, but none is agreed. The company pays no income tax; the engine taxes each line's profit at 21%. Tax losses are not valued: about $472.7M of federal losses at 31 Dec 2025, which a change of ownership could limit.",
  "catalysts": [
-  {
-   "date": "2027-02-15",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
-   "certainty": "guided",
-   "event": "One-year lupus data in about 22 patients and an update on the pivotal renal study",
-   "assetId": "prula-cel-lupus-nephritis",
-   "type": "Clinical data",
-   "importance": "high",
-   "posPct": 50,
-   "winLooksLike": "Complete renal response remains near 50% in a larger evaluable kidney subgroup without renewed immunosuppression or worsening infection burden.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
-  },
-  {
-   "date": "2027-02-15",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
-   "certainty": "guided",
-   "event": "Regulatory feedback on expanding pivotal enrollment to nonrenal lupus",
-   "assetId": "prula-cel-extrarenal-sle",
-   "type": "Regulatory update",
-   "importance": "medium",
-   "posPct": 40,
-   "winLooksLike": "A defined route to enroll nonrenal lupus patients with interpretable remission endpoints.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
-  },
-  {
-   "date": "2027-02-28",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
-   "certainty": "guided",
-   "event": "Expected first enrollment in the ADI-212 study",
-   "assetId": "adi-212-mcrpc",
-   "type": "Trial start",
-   "importance": "low",
-   "posPct": 75,
-   "winLooksLike": "Patient enrollment begins on schedule.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
-  },
   {
    "date": "2027-03-15",
    "windowEnd": "2027-03-31",
-   "dateLabel": "March 2027 estimate",
+   "dateLabel": "March 2027 (my estimate; last year 12 March)",
    "certainty": "estimated",
-   "event": "Year-end cash and financing update",
+   "event": "Full-year 2026 results: cash at year end, the going-concern statement after the cuts, and any news on partners",
    "assetId": "",
    "type": "Financial results",
-   "importance": "medium",
-   "posPct": null,
-   "winLooksLike": "A funded plan through pivotal enrollment with manageable dilution.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm"
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Cash of about $83.0M or more at 31 Dec 2026, no going-concern doubt and the 2028 cash date repeated.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
   },
   {
-   "date": "2027-05-15",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "Q2 2027",
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By the end of Q1 2027 (guided 16 Dec 2026)",
    "certainty": "guided",
-   "event": "Initial prula-cel systemic sclerosis cohort results",
-   "assetId": "prula-cel-systemic-sclerosis",
-   "type": "Clinical data",
+   "event": "Job cuts complete and the myeloma programme handed to an outside manufacturer",
+   "assetId": "in-vivo-bcma-dual-car-myeloma",
+   "type": "Manufacturing",
    "importance": "medium",
-   "posPct": 30,
-   "winLooksLike": "Several participants have sustained skin and functional improvement with acceptable tolerability.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+   "posPct": 75,
+   "winLooksLike": "Both done on time, with charges near the $3.3M announced.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_2.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-15",
+   "dateLabel": "15 June 2027 (FDA action date, news report)",
+   "certainty": "fixed",
+   "event": "FDA decision on Kyverna's miv-cel in stiff person syndrome, which could be the first CAR-T approved in an autoimmune disease",
+   "assetId": "prula-cel-lupus-nephritis",
+   "type": "Competitor decision",
+   "importance": "low",
+   "posPct": 82,
+   "winLooksLike": "Approval and a disclosed price, which would give a partner for prula-cel a first yardstick (the odds are those of the tracker's Kyverna record).",
+   "sourceUrl": "https://www.neurologylive.com/view/fda-accepts-bla-grants-priority-review-miv-cel-car-t-cell-therapy-stiff-person-syndrome"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided 16 Dec 2026)",
+   "certainty": "guided",
+   "event": "First trial of the in vivo BCMA dual CAR in multiple myeloma starts",
+   "assetId": "in-vivo-bcma-dual-car-myeloma",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "A regulator clears the trial and the first patient is dosed in 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (the slides say second half)",
+   "certainty": "guided",
+   "event": "Second in vivo candidate chosen, for lymphoma or a solid tumour",
+   "assetId": "",
+   "type": "Pipeline update",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "A named candidate that does not shorten the cash runway.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Mid-2028 (guided; my window allows a slip)",
+   "certainty": "guided",
+   "event": "First patient data for the in vivo myeloma programme",
+   "assetId": "in-vivo-bcma-dual-car-myeloma",
+   "type": "Phase 1 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "Responses in most patients, no severe cytokine release or death, and CAR-T cells that last beyond a few months.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+  },
+  {
+   "date": "2028-07-01",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Second half of 2028 (company cash guidance)",
+   "certainty": "guided",
+   "event": "Present cash runs out: new shares or a partner needed by then",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A partner pays for the myeloma drug, in place of new shares near today's price.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
   }
  ],
  "assets": [
   {
-   "brand": "",
-   "codes": "ADI-001, prulacabtagene leucel",
-   "stage": "Phase 1",
-   "designations": "No designation premium modeled.",
-   "econType": "owned",
-   "netMarginPct": 52,
-   "econNote": "Assumed pretax contribution after cell production, distribution, royalties and commercial support. The actual cost per course is uncertain.",
-   "currentAnnualSalesUSDm": 0,
-   "yearsToPeak": 6,
-   "loeYear": 2042,
-   "loeBasis": "Model assumes economic erosion twelve years after the first modeled launch of the product. Patent dates and competing technology could change this.",
-   "milestonesUSDm": 0,
-   "posBaseRatePct": 10,
-   "categoryArea": "Autoimmunity",
-   "categoryComparators": "Kidney-directed immunosuppression, B-cell biologics and patient-derived CD19 CAR-T.",
-   "sources": [
-    {
-     "name": "Prula-cel lupus results",
-     "url": "https://investor.adicetbio.com/news-releases/news-release-details/adicet-bio-announces-positive-safety-and-efficacy-data-prula-cel/",
-     "date": "2026-09-28"
-    },
-    {
-     "name": "Third quarter business and financial update",
-     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-     "date": "2026-11-05"
-    },
-    {
-     "name": "September 2026 Form 10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm",
-     "date": "2026-11-05"
-    },
-    {
-     "name": "Trial registration NCT06375993",
-     "url": "https://clinicaltrials.gov/study/NCT06375993",
-     "date": "2026-12-15"
-    }
-   ],
-   "drug": "Prula-cel",
-   "modality": "Allogeneic gamma delta CAR-T cell therapy",
-   "target": "CD20",
-   "mechanism": "Engineered donor gamma delta T cells recognize CD20 on B cells. The aim is durable remission after B cells return.",
-   "stageDetail": "Internal development suspended on 16 Dec 2026 (strategic reprioritization to in vivo CAR-T); Adicet intends to seek a partner to advance prula-cel. Phase 1 data on file; the planned pivotal study is not proceeding internally.",
-   "rights": "Adicet-led. Model assumes retained product sales and an allowance for licenses in the margin. Product-specific obligations remain uncertain.",
-   "keyTrial": "NCT06375993, open-label Phase 1 autoimmune study.",
-   "safety": "In the 24-person lupus safety group, 25% had grade 1–2 cytokine release syndrome. Grade 3 or worse infections occurred in 8.3%. No immune effector cell neurotoxicity or graft-versus-host disease was reported.",
-   "id": "prula-cel-lupus-nephritis",
-   "indication": "Refractory lupus nephritis",
-   "categoryName": "Lupus nephritis",
-   "peakSalesUSDm": 600,
-   "peakSalesBasis": "2,000 refractory kidney patients annually across major markets at an assumed $300,000 net per course. Excludes lupus without renal involvement.",
-   "launchYear": 2030,
-   "remainingDevCostUSDm": 170,
-   "posNextCatalystPct": 50,
-   "posApprovalPct": 15,
-   "posRationale": "10% early clinical starting point plus five points for one-year kidney responses and a defined pivotal pathway. Limited follow-up and single-arm evidence constrain confidence.",
-   "efficacy": "Of 22 evaluable lupus patients, 16 had nephritis. Only 13 across both groups reached one year. At that point half the evaluable renal subgroup had complete renal response. The denominator is smaller than the initial cohort.",
-   "evidenceGaps": "An uncontrolled series cannot separate treatment effect from patient selection and background care. The next cohort needs durable renal responses off immunosuppressants.",
-   "competition": "Kidney-directed immunosuppression, B-cell biologics and patient-derived CD19 CAR-T.",
-   "risks": [
-    "Kidney relapse after B-cell recovery",
-    "Serious infection during immune depletion",
-    "A pivotal trial may require a large equity raise"
-   ],
-   "nextCatalyst": "Q1 2027 · One-year lupus data in about 22 patients and an update on the pivotal renal study"
-  },
-  {
-   "brand": "",
-   "codes": "ADI-001, prulacabtagene leucel",
-   "stage": "Phase 1",
-   "designations": "No designation premium modeled.",
-   "econType": "owned",
-   "netMarginPct": 52,
-   "econNote": "Assumed pretax contribution after cell production, distribution, royalties and commercial support. The actual cost per course is uncertain.",
-   "currentAnnualSalesUSDm": 0,
-   "yearsToPeak": 6,
-   "loeYear": 2042,
-   "loeBasis": "Model assumes economic erosion twelve years after the first modeled launch of the product. Patent dates and competing technology could change this.",
-   "milestonesUSDm": 0,
-   "posBaseRatePct": 10,
-   "categoryArea": "Autoimmunity",
-   "categoryComparators": "B-cell biologics, interferon blockade and other B-cell directed cell therapies.",
-   "sources": [
-    {
-     "name": "Prula-cel lupus results",
-     "url": "https://investor.adicetbio.com/news-releases/news-release-details/adicet-bio-announces-positive-safety-and-efficacy-data-prula-cel/",
-     "date": "2026-09-28"
-    },
-    {
-     "name": "Third quarter business and financial update",
-     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-     "date": "2026-11-05"
-    },
-    {
-     "name": "September 2026 Form 10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm",
-     "date": "2026-11-05"
-    },
-    {
-     "name": "Trial registration NCT06375993",
-     "url": "https://clinicaltrials.gov/study/NCT06375993",
-     "date": "2026-12-15"
-    }
-   ],
-   "drug": "Prula-cel",
-   "modality": "Allogeneic gamma delta CAR-T cell therapy",
-   "target": "CD20",
-   "mechanism": "Engineered donor gamma delta T cells recognize CD20 on B cells. The aim is durable remission after B cells return.",
-   "stageDetail": "Internal development suspended on 16 Dec 2026 (strategic reprioritization to in vivo CAR-T); Adicet intends to seek a partner to advance prula-cel. Phase 1 data on file; the planned pivotal study is not proceeding internally.",
-   "rights": "Adicet-led. Model assumes retained product sales and an allowance for licenses in the margin. Product-specific obligations remain uncertain.",
-   "keyTrial": "NCT06375993, open-label Phase 1 autoimmune study.",
-   "safety": "In the 24-person lupus safety group, 25% had grade 1–2 cytokine release syndrome. Grade 3 or worse infections occurred in 8.3%. No immune effector cell neurotoxicity or graft-versus-host disease was reported.",
-   "id": "prula-cel-extrarenal-sle",
-   "indication": "Refractory systemic lupus without nephritis",
-   "categoryName": "Systemic lupus erythematosus",
-   "peakSalesUSDm": 300,
-   "peakSalesBasis": "1,000 nonrenal patients annually at $300,000 net per course, incremental to nephritis.",
-   "launchYear": 2031,
-   "remainingDevCostUSDm": 70,
-   "posNextCatalystPct": 40,
-   "posApprovalPct": 9,
-   "posRationale": "Slightly below 10% because a wider registration pathway remains uncertain despite the overall remission signal.",
-   "efficacy": "54% of evaluable lupus patients reached DORIS remission at 12 months. Only six of the original 22 lacked nephritis. The pooled rate cannot establish the response in these six.",
-   "evidenceGaps": "Need separate sustained remission data and regulatory agreement for nonrenal disease.",
-   "competition": "B-cell biologics, interferon blockade and other B-cell directed cell therapies.",
-   "risks": [
-    "The pivotal cohort could remain kidney-only",
-    "Symptoms may recur after B-cell recovery"
-   ],
-   "nextCatalyst": "Q1 2027 · Regulatory feedback on expanding pivotal enrollment to nonrenal lupus"
-  },
-  {
-   "brand": "",
-   "codes": "ADI-001, prulacabtagene leucel",
-   "stage": "Phase 1",
-   "designations": "No designation premium modeled.",
-   "econType": "owned",
-   "netMarginPct": 52,
-   "econNote": "Assumed pretax contribution after cell production, distribution, royalties and commercial support. The actual cost per course is uncertain.",
-   "currentAnnualSalesUSDm": 0,
-   "yearsToPeak": 6,
-   "loeYear": 2042,
-   "loeBasis": "Model assumes economic erosion twelve years after the first modeled launch of the product. Patent dates and competing technology could change this.",
-   "milestonesUSDm": 0,
-   "posBaseRatePct": 10,
-   "categoryArea": "Autoimmunity",
-   "categoryComparators": "Immunosuppression and experimental CD19 CAR-T and CAR-NK therapies.",
-   "sources": [
-    {
-     "name": "Prula-cel lupus results",
-     "url": "https://investor.adicetbio.com/news-releases/news-release-details/adicet-bio-announces-positive-safety-and-efficacy-data-prula-cel/",
-     "date": "2026-09-28"
-    },
-    {
-     "name": "Third quarter business and financial update",
-     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-     "date": "2026-11-05"
-    },
-    {
-     "name": "September 2026 Form 10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm",
-     "date": "2026-11-05"
-    },
-    {
-     "name": "Trial registration NCT06375993",
-     "url": "https://clinicaltrials.gov/study/NCT06375993",
-     "date": "2026-12-15"
-    }
-   ],
-   "drug": "Prula-cel",
-   "modality": "Allogeneic gamma delta CAR-T cell therapy",
-   "target": "CD20",
-   "mechanism": "Engineered donor gamma delta T cells recognize CD20 on B cells. The aim is durable remission after B cells return.",
-   "stageDetail": "Internal development suspended on 16 Dec 2026 (strategic reprioritization to in vivo CAR-T); Adicet intends to seek a partner to advance prula-cel. Phase 1 data on file; the planned pivotal study is not proceeding internally.",
-   "rights": "Adicet-led. Model assumes retained product sales and an allowance for licenses in the margin. Product-specific obligations remain uncertain.",
-   "keyTrial": "NCT06375993, open-label Phase 1 autoimmune study.",
-   "safety": "Lupus safety data are indirect. Lung and vascular involvement may complicate tolerability in systemic sclerosis.",
-   "id": "prula-cel-systemic-sclerosis",
-   "indication": "Severe systemic sclerosis",
-   "categoryName": "Systemic sclerosis",
-   "peakSalesUSDm": 210,
-   "peakSalesBasis": "700 unique annual courses at $300,000 net across major markets, excluding lupus patients.",
-   "launchYear": 2032,
-   "remainingDevCostUSDm": 105,
-   "posNextCatalystPct": 30,
-   "posApprovalPct": 7,
-   "posRationale": "Below 10% while disease-specific evidence is pending. Established fibrosis can limit reversibility.",
-   "efficacy": "No clinical benefit assumed from the lupus readout. The company plans to report cohort data in Q2 2027.",
-   "evidenceGaps": "Look for skin score changes alongside lung function and freedom from rescue treatment.",
-   "competition": "Immunosuppression and experimental CD19 CAR-T and CAR-NK therapies.",
-   "risks": [
-    "Fibrosis may progress despite B-cell depletion",
-    "Pulmonary complications"
-   ],
-   "nextCatalyst": "Q2 2027 · Initial prula-cel systemic sclerosis cohort results"
-  },
-  {
-   "brand": "",
-   "codes": "",
+   "id": "in-vivo-bcma-dual-car-myeloma",
+   "drug": "In vivo BCMA dual CAR (unnamed lead programme)",
+   "brand": "none yet",
+   "codes": "no code disclosed",
+   "indication": "Relapsed or refractory multiple myeloma",
+   "modality": "In vivo CAR-T gene therapy (one lentiviral-vector infusion)",
+   "target": "BCMA and a second, undisclosed antigen",
+   "mechanism": "One infusion of a lentiviral vector that enters T cells inside the body and gives them a receptor for BCMA and a second myeloma antigen. No cells are collected, nothing is made for one patient, and no chemotherapy is given first.",
    "stage": "Preclinical",
-   "designations": "FDA Fast Track, September 2026.",
-   "econType": "owned",
-   "netMarginPct": 52,
-   "econNote": "Assumed pretax contribution after cell production, distribution, royalties and commercial support. The actual cost per course is uncertain.",
+   "stageDetail": "Preclinical. The programme moves to an outside manufacturer in Q1 2027; a first trial is due to start in the second half of 2027, with first patient data in mid-2028 and a dose expansion in the second half of 2028, which depends on financing among other things (16 Dec 2026). In September 2026 the company still expected first in vivo patient data in 2027. The company has given the programme no name or code.",
+   "designations": "None found.",
+   "rights": "Adicet's own, no partner. No licence fee on it was found in the filings read.",
+   "econType": "mixed",
+   "netMarginPct": 20,
+   "econNote": "20% of end-market sales, my estimate. The cash lasts into the second half of 2028 and cannot pay for a registrational trial, so I assume the drug is licensed out after the first patient data and the partner pays for everything after the first trial. The 20% stands for royalties, upfront and milestones together, the figure the tracker uses for Voyager's VY1706 on the same assumption; it is at the generous end for a company that would be selling rights with its cash nearly gone. No such deal exists or is guided. At 12% the model value is $9.73 a share, at 30% $10.40.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "My estimate; no published forecast was found. About 1,500 US patients a year at $300,000 net ($450M) and about 1,000 elsewhere at $150,000 ($150M) = $600M, 2,500 patients a year. The US has about 36,000 new cases and 10,850 deaths a year, so 1,500 is about 4% of new cases or 14% of the people who reach the end of the disease each year. The market is proven: Carvykti sold about $710M in Q3 2026, and the company says only 10% to 20% of eligible patients receive a CAR-T today. The price is set below Carvykti's list price of about $555,000 because nothing is made for one patient. The share is small because two rival in vivo products have already treated patients and two more are in Phase 1; Lilly agreed to buy the maker of one for $3.25 billion upfront. At half the peak the model value is $9.65 a share, at twice $10.77.",
    "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034,
    "yearsToPeak": 6,
-   "loeYear": 2045,
-   "loeBasis": "Model assumes economic erosion twelve years after the first modeled launch of the product. Patent dates and competing technology could change this.",
+   "loeYear": 2046,
+   "loeBasis": "My estimate: 12 years of US biologic exclusivity from a 2034.0 approval gives 2046.0. The patent position is a provisional application; patents that follow it would expire in 2047 (10-K).",
+   "remainingDevCostUSDm": 35,
    "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 4,
    "posBaseRatePct": 5,
-   "categoryArea": "Oncology",
-   "categoryComparators": "PSMA radioligands, taxanes and experimental T-cell engagers.",
+   "posRationale": "Base rate before the clinic about 5%. Up about 1 point: BCMA is the target of approved CAR-T products, and a rival in vivo product, KLN-1010, had a response in all 18 patients treated, though with a median follow-up of 2.8 months (news report). Down about 2 points: the company's own evidence is cells and mice only; another in vivo product, ESO-T01, had Grade 3 cytokine release in 3 of its first 5 patients and one death (news report); the vector is Adicet's first; the second antigen is undisclosed; first patient data have slipped from 2027 to mid-2028; and the company cannot pay for a trial after the first. Result 4%. Cross-check: 65% that the trial starts, 40% that its first data are good (the odds on this record's two catalysts) and about 15% from there, as the tracker gives funded CAR-Ts with early results in patients (15% for Fate's, 20% for Autolus's), come to 3.9%. Next event: the trial starts by the end of 2027, 65% (my estimate; the company's dates have slipped before). The decisive event is the first patient data in mid-2028. At the plain base rate of 5% the model value is $10.16 a share; at 8% $10.58.",
+   "keyTrial": "None registered. A first trial is planned to start in the second half of 2027; its size and design are not disclosed.",
+   "efficacy": "No human data. The company's December 2026 slides show its own cell and mouse work, with claims of better activity than cilta-cel in models.",
+   "safety": "No human data. The class risk is a severe immune reaction to the vector or to T cells that expand in the body; one death was reported among the first five patients given ESO-T01.",
+   "evidenceGaps": "Whether the vector reaches enough T cells in people; the dose; the second antigen; the trial design; the cost; any partner interest. No animal toxicology has been published.",
+   "nextCatalyst": "Transfer to an outside manufacturer in Q1 2027, then the start of the first trial in the second half of 2027.",
+   "competition": "In vivo rivals in Phase 1, the first two with patients treated: KLN-1010 (Kelonia, which Lilly agreed to buy in April 2026), ESO-T01 (AstraZeneca), UB-VV500 (Umoja) and VV169 (Vyriad). Approved: Carvykti and Abecma, made for each patient, and bispecific antibodies. Adicet would start one to two years behind.",
+   "categoryName": "Multiple myeloma: BCMA-directed therapies",
+   "categoryArea": "Oncology (hematology)",
+   "categoryComparators": "Carvykti (J&J, Legend), Abecma (Bristol Myers Squibb), KLN-1010 (Kelonia, Lilly), ESO-T01 (AstraZeneca).",
+   "risks": [
+    "The vector does not work, or harms, in people",
+    "Rivals with patient data and large owners take the market first",
+    "The first data arrive about when the cash runs out",
+    "The trial start slips again"
+   ],
    "sources": [
     {
-     "name": "Third quarter business and financial update",
-     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-     "date": "2026-11-05"
+     "name": "Adicet release: reprioritisation to in vivo CAR-T (8-K Exhibit 99.1)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
     },
     {
-     "name": "September 2026 Form 10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm",
-     "date": "2026-11-05"
+     "name": "Adicet presentation: in vivo CAR-T pipeline and milestones (8-K Exhibit 99.2)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_2.htm"
+    },
+    {
+     "name": "Adicet corporate presentation, September 2026",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000056/acet-ex99_1.htm"
+    },
+    {
+     "name": "Adicet 2025 Form 10-K (patents, licences, tax losses)",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000008/acet-20251231.htm"
+    },
+    {
+     "name": "SEER: myeloma statistics (36,000 new US cases, 10,850 deaths, 2026)",
+     "date": "2026.12.21",
+     "url": "https://seer.cancer.gov/statfacts/html/mulmy.html"
+    },
+    {
+     "name": "Legend Q3 2026 results (Carvykti about $710M; search extract)",
+     "date": "2026.11.10",
+     "url": "https://biospace.com/press-releases/legend-biotech-reports-third-quarter-2026-results-and-recent-highlights"
+    },
+    {
+     "name": "Health Management, Policy and Innovation: CAR-T list prices (search extract)",
+     "date": "2026.02.18",
+     "url": "https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/"
+    },
+    {
+     "name": "Targeted Oncology: KLN-1010 in vivo CAR-T in myeloma (news)",
+     "date": "2026.06.11",
+     "url": "https://www.targetedonc.com/view/kln-1010-in-vivo-car-achieves-100-mrd-negativity-in-r-r-myeloma"
+    },
+    {
+     "name": "Lilly to acquire Kelonia (search extract)",
+     "date": "2026.04.20",
+     "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-kelonia-therapeutics-advance-vivo-car-t-cell"
+    },
+    {
+     "name": "Fierce Biotech: AstraZeneca's ESO-T01, first five patients and one death (news; search extract)",
+     "date": "2026.12.21",
+     "url": "https://www.fiercebiotech.com/biotech/astrazenecas-vivo-car-t-bet-eradicates-cancer-3-5-patients-death-mars-dataset"
     }
+   ]
+  },
+  {
+   "id": "prula-cel-lupus-nephritis",
+   "drug": "Prula-cel",
+   "brand": "none yet",
+   "codes": "prulacabtagene leucel, ADI-001",
+   "indication": "Refractory lupus nephritis",
+   "modality": "Allogeneic gamma delta CAR-T cell therapy",
+   "target": "CD20",
+   "mechanism": "Gamma delta T cells from healthy donors, engineered to recognise CD20 on B cells, made in batches and given once after chemotherapy that makes room for them. The aim is to clear the B cells that drive the disease and let new, healthy ones return.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 data on file; Adicet suspended its own development on 16 Dec 2026 and is looking for a partner. No safety reason or regulator's hold was given; the reason given is the financing climate for donor-derived cell therapies and the cost of later trials. Before that the FDA had agreed to a single-arm trial of up to 90 patients with an interim look in 2028 and the main result in 2029. NCT06375993 still reads enrolling by invitation; it was last updated in March 2026.",
+   "designations": "FDA Fast Track (relapsed or refractory class III or IV lupus nephritis, June 2024). No orphan or RMAT designation found.",
+   "rights": "Adicet owns it and is seeking a partner; none is named. The 10-K says Regeneron is owed royalties (mid-single to low double digit, below the teens) on immune cell products to targets for which Adicet took exclusive rights, and names no product, so whether prula-cel owes one is not confirmed.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "Partner terms, my estimate; none exist. A royalty of about 12% of sales, less about 2 points for a possible royalty to Regeneron, leaves 10%. Payments from the partner are set apart: $60M in milestones, weighted by the 5% odds and paid half at launch and half at peak. The partner is assumed to pay for every further trial, so no development cost is charged. At 5% of sales the model value is $9.91 a share, at 15% $10.14. An upfront payment is not valued: $20M at a 30% chance would add about $0.44 a share after tax.",
+   "peakSalesUSDm": 250,
+   "peakSalesBasis": "My estimate; no published forecast was found. About 650 US patients a year at $300,000 net ($195M) and about 275 elsewhere at $200,000 ($55M) = $250M, about 925 patients a year. The company counts about 35,000 addressable US patients; the tracker's Autolus record puts the truly refractory at about 10,600 and has about 750 a year receiving any cell therapy. I allow about 2,000 a year by the late 2030s, since a stored product given to outpatients widens access, and a share of about a third. The price is an assumption: no CAR-T is approved in an autoimmune disease, and Lupkynis, a daily pill for a wider group, is guided to $310M to $315M in 2026. The old record had $600M on 2,000 patients a year for this drug alone. At half the peak the model value is $9.91 a share, at twice $10.26.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.5,
+   "loeBasis": "My estimate: 12 years of US biologic exclusivity from a 2032.5 approval gives 2044.5. Patents: constructs 2039, autoimmune use 2045 if issued, before any extension (10-K).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 60,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 10,
+   "posRationale": "Two steps, both my estimates. First, a partner takes the drug: 30%. The kidney data and an agreed single-arm trial help; the company itself says money for this kind of product is scarce, large drug makers have put their money into CAR-Ts made inside the body, and Fate's rival product is already in its potentially registrational trial. Second, approval once a partner pays: 17%, from a Phase 1 base rate of about 10%, up for complete renal responses in 5 of 10 patients at a year off immunosuppressants and an agreed trial design, held down because the 95% range on 5 of 10 runs from about 19% to 81%, there is no control group and no CAR-T is approved in this disease. 30% of 17% is 5%. The tracker's records have 20% for Autolus and 15% for Fate in the same disease, both for funded trials. Next event: a partner, 30%, no date given. If one signed for all three prula-cel lines (17%, 10% and 7%) the model value would be $11.09 a share; with none it is $9.58.",
+   "keyTrial": "NCT06375993: open-label Phase 1 in autoimmune diseases, 180 planned. The planned pivotal trial (single arm, up to 90 patients, complete renal response at 12 months) has not started.",
+   "efficacy": "Data to 28 Aug 2026, from the company, not peer reviewed: complete renal response in 3 of 15 patients at month 3, 5 of 16 at month 6, 6 of 16 at month 9 and 5 of 10 at month 12. Only 10 of the 16 had reached month 12, so the last two figures come from different groups. The 12-month responses were still going at 12 to 21 months in all but one patient. All had stopped immunosuppressants. For a rough scale, Gazyva plus standard care reached 46.4% against 33.1% in a randomised trial of less heavily treated patients.",
+   "safety": "24 lupus patients: cytokine release in 25%, none above Grade 2; infections in 54%, Grade 3 or higher in 8.3% (2 patients); no ICANS, IEC-HS or graft-versus-host disease. Patients still need chemotherapy before the dose.",
+   "evidenceGaps": "No control group; 10 patients at a year; whether remission holds past two years; whether a partner exists; the FDA's reading of a single-arm trial after a change of sponsor.",
+   "nextCatalyst": "A partnership. The company gives no date, and does not repeat the Q1 2027 data and regulatory update it had guided to in November.",
+   "competition": "Fate's FT819 is the closest rival, also from donor-type stored cells: its 53-patient single-arm trial has been recruiting since July 2026. CAR-Ts made from the patient's own cells: Novartis (179 patients) and Bristol Myers Squibb (89), both no longer recruiting, and Autolus. The tracker's Autolus record notes that Novartis and Bristol Myers paused autoimmune trials from late August 2026. Approved drugs: Gazyva, Lupkynis, Benlysta.",
+   "categoryName": "Refractory lupus nephritis",
+   "categoryArea": "Autoimmune (nephrology)",
+   "categoryComparators": "FT819 (Fate), rapcabtagene autoleucel (Novartis), zola-cel (Bristol Myers Squibb), obe-cel (Autolus), Gazyva, Lupkynis, Benlysta.",
+   "risks": [
+    "No partner is found and the drug ends here",
+    "A partner takes most of the value",
+    "The kidney responses fade or do not repeat in a larger trial",
+    "FT819 and patient-derived CAR-Ts arrive first"
    ],
+   "sources": [
+    {
+     "name": "Adicet 8-K: suspension of prula-cel and ADI-212, job cuts, cash guidance",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
+    },
+    {
+     "name": "Adicet release: reprioritisation to in vivo CAR-T (8-K Exhibit 99.1)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+    },
+    {
+     "name": "Adicet release: prula-cel lupus data",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000060/acet-ex99_1.htm"
+    },
+    {
+     "name": "Adicet presentation: prula-cel lupus data and pivotal plan",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000060/acet-ex99_2.htm"
+    },
+    {
+     "name": "Adicet Q3 2026 results release",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+    },
+    {
+     "name": "Adicet 2025 Form 10-K (patents, licences, tax losses)",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000008/acet-20251231.htm"
+    },
+    {
+     "name": "Adicet Q3 2026 Form 10-Q: third-party agreements note (Regeneron, CRISPR, City of Hope, Twist)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/R17.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06375993 (prula-cel, autoimmune diseases, Phase 1)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06375993"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07570862 (Fate FT819, lupus nephritis, Phase 2)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07570862"
+    },
+    {
+     "name": "Fate Q3 2026 results (BioSpace copy; search extract)",
+     "date": "2026.11.05",
+     "url": "https://biospace.com/press-releases/fate-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates"
+    },
+    {
+     "name": "Roche: Gazyva approved in lupus nephritis (search extract)",
+     "date": "2025.10.20",
+     "url": "https://www.roche.com/media/releases/med-cor-2025-10-20"
+    },
+    {
+     "name": "Aurinia Q3 2026 release (Lupkynis sales and guidance; search extract, read 21 Dec 2026)",
+     "date": "2026.12.21",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001600620/000160062026000074/exhibit991_q32026earningsr.htm"
+    },
+    {
+     "name": "BioPharma Dive: autoimmune cell therapy safety after the Novartis and Bristol Myers pause (as cited in the tracker's Autolus record)",
+     "date": "2026.09.02",
+     "url": "https://www.biopharmadive.com/news/autoimmune-cell-therapy-safety-novartis-bristol-kyverna-cabaletta/829413/"
+    }
+   ]
+  },
+  {
+   "id": "prula-cel-extrarenal-sle",
+   "drug": "Prula-cel",
+   "brand": "none yet",
+   "codes": "prulacabtagene leucel, ADI-001",
+   "indication": "Refractory systemic lupus without nephritis",
+   "modality": "Allogeneic gamma delta CAR-T cell therapy",
+   "target": "CD20",
+   "mechanism": "Gamma delta T cells from healthy donors, engineered to recognise CD20 on B cells, made in batches and given once after chemotherapy that makes room for them. The aim is to clear the B cells that drive the disease and let new, healthy ones return.",
+   "stage": "Phase 1",
+   "stageDetail": "Phase 1 data on file in a handful of patients; Adicet suspended its own development on 16 Dec 2026 and is looking for a partner. A discussion with the FDA about adding these patients to the pivotal trial was due in Q4 2026; the December release speaks of constructive interactions and does not say what was agreed.",
+   "designations": "FDA Fast Track (refractory lupus with disease outside the kidney, February 2025).",
+   "rights": "Adicet owns it and is seeking a partner; none is named. The 10-K says Regeneron is owed royalties (mid-single to low double digit, below the teens) on immune cell products to targets for which Adicet took exclusive rights, and names no product, so whether prula-cel owes one is not confirmed.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "As for lupus nephritis: 10% of sales on assumed partner terms, plus $20M of milestones for a second use, weighted by the 3% odds. No development cost is charged to Adicet.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate. About 400 US patients a year at $300,000 net ($120M) and about 150 elsewhere at $200,000 ($30M) = $150M, about 550 patients a year, on top of the nephritis patients. The company counts about 35,000 addressable US patients; I take fewer than in nephritis because milder drugs work for more of them and no trial path is agreed. The old record had $300M on 1,000 patients. At half the peak the model value is $9.99 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.5,
+   "loeBasis": "Same product as the nephritis line, so the same end date: 12 years from the first approval, 2044.5.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 20,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 3,
+   "posBaseRatePct": 10,
+   "posRationale": "The same partner as for nephritis, 30%, times 10% once a partner pays, the plain base rate for Phase 1: remission rates are good but rest on 6 evaluable patients without nephritis, 3 of them at a year, and no trial path was announced. 30% of 10% is 3%. The partner is one event for all three prula-cel lines; it is counted in each line's odds because each needs it, and no line adds another.",
+   "keyTrial": "NCT06375993 (the same Phase 1 as for nephritis).",
+   "efficacy": "DORIS remission in all lupus patients together, with or without nephritis: 2 of 21 at month 3, 7 of 22 at months 6 and 9, 7 of 13 at month 12. Three of the 13 did not have nephritis; their result apart from the others is not given in what was read.",
+   "safety": "As for nephritis: the 24-patient safety group includes 8 without nephritis.",
+   "evidenceGaps": "Separate results for patients without nephritis; an agreed trial; a partner.",
+   "nextCatalyst": "A partnership; no date given.",
+   "competition": "Patient-derived CAR-Ts from Novartis, Bristol Myers Squibb and Cabaletta, AstraZeneca's AZD0120, stored-cell products from CRISPR Therapeutics and Allogene, and Bristol Myers's BMS-986553, made inside the body. Approved: Benlysta and Saphnelo.",
+   "categoryName": "Systemic lupus erythematosus",
+   "categoryArea": "Autoimmune (rheumatology)",
+   "categoryComparators": "rapcabtagene autoleucel (Novartis), zola-cel (Bristol Myers Squibb), rese-cel (Cabaletta), AZD0120 (AstraZeneca), Benlysta, Saphnelo.",
+   "risks": [
+    "No partner is found",
+    "The FDA asks for a controlled trial",
+    "Other drugs control the disease well enough"
+   ],
+   "sources": [
+    {
+     "name": "Adicet 8-K: suspension of prula-cel and ADI-212, job cuts, cash guidance",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
+    },
+    {
+     "name": "Adicet release: reprioritisation to in vivo CAR-T (8-K Exhibit 99.1)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+    },
+    {
+     "name": "Adicet release: prula-cel lupus data",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000060/acet-ex99_1.htm"
+    },
+    {
+     "name": "Adicet presentation: prula-cel lupus data and pivotal plan",
+     "date": "2026.09.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000060/acet-ex99_2.htm"
+    },
+    {
+     "name": "Adicet Q3 2026 results release",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+    },
+    {
+     "name": "Adicet 2025 Form 10-K (patents, licences, tax losses)",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000008/acet-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06375993 (prula-cel, autoimmune diseases, Phase 1)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06375993"
+    }
+   ]
+  },
+  {
+   "id": "prula-cel-systemic-sclerosis",
+   "drug": "Prula-cel",
+   "brand": "none yet",
+   "codes": "prulacabtagene leucel, ADI-001",
+   "indication": "Severe systemic sclerosis",
+   "modality": "Allogeneic gamma delta CAR-T cell therapy",
+   "target": "CD20",
+   "mechanism": "Gamma delta T cells from healthy donors, engineered to recognise CD20 on B cells, made in batches and given once after chemotherapy that makes room for them. The aim is to clear the B cells that drive the disease and let new, healthy ones return.",
+   "stage": "Phase 1",
+   "stageDetail": "Patients have been enrolled in the Phase 1 but no efficacy result has been published; Adicet suspended its own development on 16 Dec 2026 and is looking for a partner. The first data slipped from the second half of 2026 to Q2 2027 over five updates, and the December release does not repeat that date.",
+   "designations": "FDA Fast Track (February 2025).",
+   "rights": "Adicet owns it and is seeking a partner; none is named. The 10-K says Regeneron is owed royalties (mid-single to low double digit, below the teens) on immune cell products to targets for which Adicet took exclusive rights, and names no product, so whether prula-cel owes one is not confirmed.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "As for lupus nephritis: 10% of sales on assumed partner terms, plus $20M of milestones, weighted by the 2% odds. No development cost is charged to Adicet.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "My estimate, with no sourced patient count: about 250 US patients a year at $300,000 net ($75M) and about 125 elsewhere at $200,000 ($25M) = $100M, 375 patients a year. The old record had $210M on 700 patients. At half the peak the model value is $10.01 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.5,
+   "loeBasis": "Same product as the nephritis line: 2044.5.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 20,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 2,
+   "posBaseRatePct": 10,
+   "posRationale": "The same partner as for nephritis, 30%, times 7% once a partner pays: below the Phase 1 base rate of 10% because no efficacy data have been shown and a rival is starting a Phase 3. 30% of 7% is 2%.",
+   "keyTrial": "NCT06375993 (the same Phase 1). No pivotal plan was announced.",
+   "efficacy": "None published.",
+   "safety": "No separate figures. Across 48 patients dosed in all autoimmune diseases, no cytokine release above Grade 2.",
+   "evidenceGaps": "Any efficacy result; the number of patients treated; a trial plan; a partner.",
+   "nextCatalyst": "A partnership; no date given. The Q2 2027 data guided in November are not repeated.",
+   "competition": "Zola-cel (Bristol Myers Squibb) has a 92-patient Phase 3 due to start in February 2027. Rapcabtagene (Novartis, 96-patient Phase 2) no longer recruits, and rese-cel (Cabaletta) is recruiting.",
+   "categoryName": "Systemic sclerosis",
+   "categoryArea": "Autoimmune (rheumatology)",
+   "categoryComparators": "zola-cel (Bristol Myers Squibb), rapcabtagene autoleucel (Novartis), rese-cel (Cabaletta).",
+   "risks": [
+    "No partner is found",
+    "No sign yet that it works in this disease",
+    "Rivals are a full stage ahead"
+   ],
+   "sources": [
+    {
+     "name": "Adicet 8-K: suspension of prula-cel and ADI-212, job cuts, cash guidance",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
+    },
+    {
+     "name": "Adicet Q3 2026 results release",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+    },
+    {
+     "name": "Adicet 2025 Form 10-K (patents, licences, tax losses)",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000008/acet-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06375993 (prula-cel, autoimmune diseases, Phase 1)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06375993"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07335562 (zola-cel, systemic sclerosis, Phase 3)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07335562"
+    }
+   ]
+  },
+  {
    "id": "adi-212-mcrpc",
    "drug": "ADI-212",
+   "brand": "none yet",
+   "codes": "ADI-212",
    "indication": "Metastatic castration-resistant prostate cancer",
-   "categoryName": "Prostate cancer",
-   "modality": "Allogeneic gene-edited CAR-T cell therapy",
+   "modality": "Allogeneic gamma delta CAR-T cell therapy",
    "target": "PSMA",
-   "mechanism": "Modified donor cells recognize PSMA on prostate cancer cells. Additional engineering is intended to sustain activity in solid tumors.",
-   "stageDetail": "Phase 1 paused before any patient was dosed (16 Dec 2026), despite US and EU clearance; Adicet intends to seek a partner.",
-   "rights": "Assume retained commercialization with underlying licensing costs in margin. Exact terms unconfirmed.",
-   "peakSalesUSDm": 450,
-   "peakSalesBasis": "1,500 annual treatment courses at $300,000 net for a subset of late-line patients across major markets.",
-   "launchYear": 2033,
-   "remainingDevCostUSDm": 165,
-   "posNextCatalystPct": 75,
-   "posApprovalPct": 5,
-   "posRationale": "Baseline 5% for a pre-enrollment oncology program. Fast Track and IND clearance do not establish efficacy.",
-   "keyTrial": "Planned first-in-human Phase 1 in metastatic castration-resistant prostate cancer.",
-   "efficacy": "No human efficacy credit.",
-   "safety": "Human tolerability remains unknown.",
-   "evidenceGaps": "Need human activity, feasibility and safety after enrollment.",
-   "competition": "PSMA radioligands, taxanes and experimental T-cell engagers.",
+   "mechanism": "Donor gamma delta T cells with a receptor for PSMA on prostate cancer cells, a membrane-bound form of the immune signal IL-12, and the MED12 gene switched off with CRISPR to make the cells last longer.",
+   "stage": "Preclinical",
+   "stageDetail": "Never given to a patient. The US and European regulators had cleared a first trial; on 16 Dec 2026 the company suspended its own development, pausing the trial before anyone was dosed, and said it would look for a partner. The registry entry (12 patients planned, not yet recruiting) dates from before the pause.",
+   "designations": "FDA Fast Track (September 2026).",
+   "rights": "Adicet owns it and is seeking a partner. CRISPR Therapeutics declined its option to share costs and profits half and half, and is owed milestones (low double-digit $ millions each for development and sales) and a royalty of up to low single digits. City of Hope is owed low single-digit royalties, milestones and a share of licence income.",
+   "econType": "royalty",
+   "netMarginPct": 8,
+   "econNote": "Partner terms, my estimate; none exist: a royalty of about 12% less about 4 points owed to CRISPR Therapeutics and City of Hope leaves 8%, and $40M of milestones after their share, weighted by the 1% odds. No development cost is charged to Adicet.",
+   "peakSalesUSDm": 200,
+   "peakSalesBasis": "My estimate. About 500 US patients a year at $300,000 net ($150M) and about 250 elsewhere at $200,000 ($50M) = $200M, 750 patients, about 1% of the 75,000 second- and third-line patients the 10-K counts in the US, five European countries, China and Japan. Six doses of Pluvicto come to about $307,000 at list. The old record had $450M on 1,500 patients. At twice the peak the model value is $10.04 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2036,
+   "yearsToPeak": 6,
+   "loeYear": 2048,
+   "loeBasis": "My estimate: 12 years of US biologic exclusivity from a 2036.0 approval gives 2048.0. The patent family runs to 2044 if issued (10-K).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 40,
+   "posNextCatalystPct": 20,
+   "posApprovalPct": 1,
+   "posBaseRatePct": 5,
+   "posRationale": "A partner takes it on: 20%, lower than prula-cel because there are no human data, and T-cell engagers in Phase 3 lead the field. Approval after that: 5%, the base rate before the clinic; earlier PSMA CAR-T trials were ended. 20% of 5% is 1%.",
+   "keyTrial": "NCT07793435: Phase 1/2, 12 patients planned, paused before the first.",
+   "efficacy": "No human data; a mouse model only.",
+   "safety": "No human data.",
+   "evidenceGaps": "Everything in people; whether a partner exists.",
+   "nextCatalyst": "A partnership; no date given. The first patient had been due in Q1 2027.",
+   "competition": "Pluvicto (Novartis, approved). In Phase 3: xaluritamig (Amgen) and pasritamig (J&J), both T-cell engagers.",
+   "categoryName": "Metastatic castration-resistant prostate cancer",
+   "categoryArea": "Oncology (solid tumours)",
+   "categoryComparators": "Pluvicto (Novartis), xaluritamig (Amgen), pasritamig (J&J).",
    "risks": [
-    "Limited activity in solid tumors",
-    "Toxicity related to healthy tissue expressing PSMA"
+    "No partner is found and it never reaches a patient",
+    "CAR-T cells fail in prostate cancer, as earlier ones did",
+    "T-cell engagers settle the field first"
    ],
-   "nextCatalyst": "Q1 2027 · Expected first enrollment in the ADI-212 study"
+   "sources": [
+    {
+     "name": "Adicet 8-K: suspension of prula-cel and ADI-212, job cuts, cash guidance",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
+    },
+    {
+     "name": "Adicet release: reprioritisation to in vivo CAR-T (8-K Exhibit 99.1)",
+     "date": "2026.12.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+    },
+    {
+     "name": "Adicet Q3 2026 results release",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+    },
+    {
+     "name": "Adicet corporate presentation, September 2026",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000056/acet-ex99_1.htm"
+    },
+    {
+     "name": "Adicet Q3 2026 Form 10-Q: third-party agreements note (Regeneron, CRISPR, City of Hope, Twist)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/R17.htm"
+    },
+    {
+     "name": "Adicet 2025 Form 10-K (patents, licences, tax losses)",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000008/acet-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07793435 (ADI-212, prostate cancer, Phase 1/2)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT07793435"
+    },
+    {
+     "name": "Pluvicto list price (search extract)",
+     "date": "2026.12.21",
+     "url": "https://us.pluvicto.com/pluvicto-cost-information"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06691984 (xaluritamig, prostate cancer, Phase 3)",
+     "date": "2026.12.21",
+     "url": "https://clinicaltrials.gov/study/NCT06691984"
+    }
+   ]
   }
  ],
- "sources": [
-  {
-   "name": "September 2026 Form 10-Q",
-   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm",
-   "date": "2026-11-05"
-  },
-  {
-   "name": "Third quarter business and financial update",
-   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm",
-   "date": "2026-11-05"
-  },
-  {
-   "name": "Prula-cel lupus results",
-   "url": "https://investor.adicetbio.com/news-releases/news-release-details/adicet-bio-announces-positive-safety-and-efficacy-data-prula-cel/",
-   "date": "2026-09-28"
-  },
-  {
-   "name": "Stock Analysis daily closing prices",
-   "url": "https://stockanalysis.com/stocks/acet/history/",
-   "date": "2026-12-14"
-  },
-  {
-   "name": "Trial registration NCT06375993",
-   "url": "https://clinicaltrials.gov/study/NCT06375993",
-   "date": "2026-12-15"
-  },
-  {
-   "name": "Adicet release: strategic reprioritization to focus on in vivo CAR-T pipeline (GlobeNewswire via StockTitan, 2026-12-16)",
-   "date": "2026.12.16",
-   "url": "https://www.stocktitan.net/news/ACET/adicet-announces-strategic-reprioritization-to-focus-on-in-vivo-car-fvkupz3i9n2p.html"
-  }
- ],
- "researchNotes": "Reviewed December 15, 2026. Patient volumes, net prices, economics, probabilities, funding, development costs and launch timing are estimates. Related programs can fail together. Catalyst dates within company windows are calendar placeholders. The dilution calculation assumes equity remains available. 2026-12-16 (daily update): Adicet suspended internal development of prula-cel and paused the ADI-212 Phase 1 before dosing, to focus on in vivo CAR-T (BCMA dual CAR clinical start 2H 2027); it will seek partners for both; workforce cut about 43% by Q1 2027 with about $3.3M of charges; cash $100.9M at 30 Sep 2026 with runway into 2H 2028 (company release, 16 Dec 2026). Stopped for a business reason the company states, so under the daily rules no odds were changed; the value of programs now unfunded went to the owner. Stage texts were corrected.",
- "_verified": false,
- "oneLiner": "Adicet uses donor gamma delta T cells to target disease-driving B cells in lupus and other autoimmune diseases.",
- "whyOnList": "One-year kidney responses could support a single-arm trial. Funding terms may matter as much as clinical performance.",
- "otherAssetsNote": "No incremental credit for the proposed in vivo platform, additional exploratory diseases or collaborations. A first in vivo program is targeted for H2 2027.",
  "thesis": {
   "bull": [
-   "Early renal responses continued after immunosuppressants were withdrawn.",
-   "A banked product could reduce manufacturing delays."
+   "The market value of $16.1M is about a sixth of the $100.9M of cash and Treasuries reported at 30 Sep 2026, with no debt.",
+   "By my estimate about $38.5M, $3.56 a share, would be left if the company closed now, after the bills, the rent, severance and closing costs.",
+   "Prula-cel gave complete renal responses in 5 of 10 nephritis patients at a year, off immunosuppressants, with no cytokine release above Grade 2: something a partner could pay for.",
+   "CAR-Ts made inside the body are where large drug makers are spending: Lilly agreed to pay $3.25 billion upfront for one with 18 patients treated."
   ],
   "bear": [
-   "Only 13 lupus patients had reached one year at the August cutoff.",
-   "Capital needs are large relative to market capitalization."
+   "The company has stopped funding both drugs it had brought to or near patients. What it now pays for has never been in a person.",
+   "The present cash lasts to about when the first myeloma data are due (mid-2028), so the company must raise money or sign a deal before it knows whether the drug works.",
+   "On the tracker's rule it needs about $260M before its drugs could pay for it. At $1.50 that is 173M new shares, 16 times today's count.",
+   "Two rival in vivo myeloma products have already treated patients and two more are in Phase 1.",
+   "No partner is named for either drug, and the company itself says money for donor-derived cell therapy is scarce.",
+   "The last 10-Q (5 Nov 2026) states substantial doubt about continuing as a going concern, and nothing read since says it is lifted."
   ],
-  "keyDebate": "Can kidney remissions persist long enough to justify one-time treatment, and can Adicet fund confirmation?"
+  "keyDebate": "Will the cash be kept or spent? At $1.50 the shares cost less than half of what I estimate would be left on a closure today ($3.56). But no closure is planned, and each quarter of the new plan takes about $1.00 a share. After the model's spending and raise a share is worth $0.68. A partner's cheque, a deeper cut or a return of cash would help holders; the plan as announced does not."
  },
+ "sources": [
+  {
+   "name": "Adicet Q3 2026 Form 10-Q (balance sheet, costs, 9,361,596 shares at 3 Nov 2026)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/acet-20260930.htm"
+  },
+  {
+   "name": "Adicet Q3 2026 Form 10-Q: cover page data",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/R1.htm"
+  },
+  {
+   "name": "Adicet Q3 2026 Form 10-Q: liquidity and going concern note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/R10.htm"
+  },
+  {
+   "name": "Adicet Q3 2026 Form 10-Q: accrued liabilities note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/R16.htm"
+  },
+  {
+   "name": "Adicet Q3 2026 Form 10-Q: third-party agreements note (Regeneron, CRISPR, City of Hope, Twist)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/R17.htm"
+  },
+  {
+   "name": "Adicet Q3 2026 Form 10-Q: leases note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/R18.htm"
+  },
+  {
+   "name": "Adicet Q3 2026 Form 10-Q: equity note (pre-funded warrants, October 2025 offering)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/R19.htm"
+  },
+  {
+   "name": "Adicet Q3 2026 Form 10-Q: stock compensation note",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000066/R20.htm"
+  },
+  {
+   "name": "Adicet 8-K: 1-for-16 reverse split effective 30 Dec 2025",
+   "date": "2025.12.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000119312525332343/acet-20251226.htm"
+  },
+  {
+   "name": "Adicet reverse split release (153.3 million shares to 9.6 million)",
+   "date": "2025.12.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000119312525332343/acet-ex99_1.htm"
+  },
+  {
+   "name": "Adicet 8-K: 250,000 common shares exchanged for pre-funded warrants",
+   "date": "2026.04.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000023/acet-20260427.htm"
+  },
+  {
+   "name": "Adicet 8-K: suspension of prula-cel and ADI-212, job cuts, cash guidance",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-20261211.htm"
+  },
+  {
+   "name": "Adicet release: reprioritisation to in vivo CAR-T (8-K Exhibit 99.1)",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_1.htm"
+  },
+  {
+   "name": "Adicet presentation: in vivo CAR-T pipeline and milestones (8-K Exhibit 99.2)",
+   "date": "2026.12.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000071/acet-ex99_2.htm"
+  },
+  {
+   "name": "Adicet Q3 2026 results release",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000065/acet-ex99_1.htm"
+  },
+  {
+   "name": "Adicet release: prula-cel lupus data",
+   "date": "2026.09.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000060/acet-ex99_1.htm"
+  },
+  {
+   "name": "Adicet presentation: prula-cel lupus data and pivotal plan",
+   "date": "2026.09.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000060/acet-ex99_2.htm"
+  },
+  {
+   "name": "Adicet corporate presentation, September 2026",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000056/acet-ex99_1.htm"
+  },
+  {
+   "name": "Adicet 2025 Form 10-K (patents, licences, tax losses)",
+   "date": "2026.03.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000008/acet-20251231.htm"
+  },
+  {
+   "name": "Adicet 8-K: director resignation",
+   "date": "2026.11.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000069/acet-20261111.htm"
+  },
+  {
+   "name": "Adicet Q2 2026 results release (interim chief medical officer)",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720580/000172058026000049/acet-ex99_1.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06375993 (prula-cel, autoimmune diseases, Phase 1)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06375993"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07793435 (ADI-212, prostate cancer, Phase 1/2)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07793435"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07100873 (prula-cel, rheumatoid arthritis, Phase 1)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07100873"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07570862 (Fate FT819, lupus nephritis, Phase 2)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07570862"
+  },
+  {
+   "name": "Fate Q3 2026 results (BioSpace copy; search extract)",
+   "date": "2026.11.05",
+   "url": "https://biospace.com/press-releases/fate-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07335562 (zola-cel, systemic sclerosis, Phase 3)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT07335562"
+  },
+  {
+   "name": "Roche: Gazyva approved in lupus nephritis (search extract)",
+   "date": "2025.10.20",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-10-20"
+  },
+  {
+   "name": "Aurinia Q3 2026 release (Lupkynis sales and guidance; search extract, read 21 Dec 2026)",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001600620/000160062026000074/exhibit991_q32026earningsr.htm"
+  },
+  {
+   "name": "BioPharma Dive: autoimmune cell therapy safety after the Novartis and Bristol Myers pause (as cited in the tracker's Autolus record)",
+   "date": "2026.09.02",
+   "url": "https://www.biopharmadive.com/news/autoimmune-cell-therapy-safety-novartis-bristol-kyverna-cabaletta/829413/"
+  },
+  {
+   "name": "NeurologyLive: FDA priority review for miv-cel, action date 15 June 2027 (news)",
+   "date": "2026.12.15",
+   "url": "https://www.neurologylive.com/view/fda-accepts-bla-grants-priority-review-miv-cel-car-t-cell-therapy-stiff-person-syndrome"
+  },
+  {
+   "name": "SEER: myeloma statistics (36,000 new US cases, 10,850 deaths, 2026)",
+   "date": "2026.12.21",
+   "url": "https://seer.cancer.gov/statfacts/html/mulmy.html"
+  },
+  {
+   "name": "Legend Q3 2026 results (Carvykti about $710M; search extract)",
+   "date": "2026.11.10",
+   "url": "https://biospace.com/press-releases/legend-biotech-reports-third-quarter-2026-results-and-recent-highlights"
+  },
+  {
+   "name": "Targeted Oncology: KLN-1010 in vivo CAR-T in myeloma (news)",
+   "date": "2026.06.11",
+   "url": "https://www.targetedonc.com/view/kln-1010-in-vivo-car-achieves-100-mrd-negativity-in-r-r-myeloma"
+  },
+  {
+   "name": "Lilly to acquire Kelonia (search extract)",
+   "date": "2026.04.20",
+   "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-kelonia-therapeutics-advance-vivo-car-t-cell"
+  },
+  {
+   "name": "Fierce Biotech: AstraZeneca's ESO-T01, first five patients and one death (news; search extract)",
+   "date": "2026.12.21",
+   "url": "https://www.fiercebiotech.com/biotech/astrazenecas-vivo-car-t-bet-eradicates-cancer-3-5-patients-death-mars-dataset"
+  },
+  {
+   "name": "Health Management, Policy and Innovation: CAR-T list prices (search extract)",
+   "date": "2026.02.18",
+   "url": "https://hmpi.org/2026/02/18/car-t-therapy-escalating-costs-in-an-expanding-market/"
+  },
+  {
+   "name": "Pluvicto list price (search extract)",
+   "date": "2026.12.21",
+   "url": "https://us.pluvicto.com/pluvicto-cost-information"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06691984 (xaluritamig, prostate cancer, Phase 3)",
+   "date": "2026.12.21",
+   "url": "https://clinicaltrials.gov/study/NCT06691984"
+  },
+  {
+   "name": "StockAnalysis: ACET daily prices (data site)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/acet/history/"
+  },
+  {
+   "name": "StockAnalysis: ACET analyst targets (data site)",
+   "date": "2026.12.17",
+   "url": "https://stockanalysis.com/stocks/acet/forecast/"
+  },
+  {
+   "name": "SEC EDGAR filing list for Adicet, CIK 1720580",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001720580"
+  },
+  {
+   "name": "SEC structured data for Adicet (depreciation, restricted cash, prepaid items, lease payments)",
+   "date": "2026.12.21",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001720580.json"
+  }
+ ],
+ "researchNotes": "Reviewed in full on 21 Dec 2026 from two fact files compiled that day (finances; drugs and markets) and a separate check of the main figures at the source; it replaces a single-pass record of 15 Dec 2026. sec.gov was read through a page-reading tool, not as raw text; the discussion section and risk factors of the Q3 10-Q could not be opened. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% for a company with no product sales, tax 21%, price $1.50): myeloma $2.5M, prula-cel in nephritis $3.5M, in lupus without nephritis $1.0M, in systemic sclerosis $0.4M, ADI-212 $0.3M; drug lines $7.7M, plus cash $100.9M = equity $108.6M; $10.02 per diluted share (+568%). After costs $0.68 (-55%; spending with a present value of $244.1M, and the $260M raise counted as 173M new shares at the price). Stress test $9.32 (+521%; every drug is before Phase 3, so only the cash is left); stress test after costs $0.60 (-60%). What the market pays for: $16.1M of market value less $100.9M of cash = -$84.8M for the drugs and all future spending, against $7.7M for the drugs and -$244.1M for the spending in this model. Sensitivities (model value per share, then after costs): the four suspended lines at zero $9.55 and $0.65; the myeloma drug left out, value and cost $9.79 and $0.66; every line at zero $9.32 and $0.63. Myeloma peak sales at half $9.65 and $0.65; launch and exclusivity a year later $9.97 and $0.67; odds at the plain base rate of 5% $10.16 and $0.68; certain $26.16 and $1.62. Nephritis peak at half $9.91 and $0.67; a year later $9.99 and $0.67; at the plain Phase 1 rate of 10%, as if a partner were already paying, $10.35 and $0.69; certain $16.14 and $1.04. All five lines at their plain base rates $10.95 and $0.73. A partner signed for prula-cel, before any upfront, $11.09 and $0.74. Every approval certain $39.70 and $2.42. Discount rate 10.5% $10.25 and $0.62, 13.5% $9.84 and $0.73. Cash as estimated for 21 Dec 2026 $8.55 and $0.59. Yearly spending a fifth higher $0.41 after costs, a fifth lower $0.94, with the raise unchanged. The raise at half the share price $0.35; no raise -$12.52. On this record's cash path about $0.4M is left at 30 Sep 2028, so a stop then would leave holders only what the drugs fetched, with about $5.5M of rent still owed. The myeloma peak sales at which the model value equals the price: none, because the cash alone is $9.32 a share. Main judgment calls. Partner: no terms exist, so the chance of one (30% for prula-cel, 20% for ADI-212), the 10% and 8% shares and the milestones are my estimates; prula-cel's three lines share one partner event, so they stand or fall together. Launch dates: nephritis 2032.5 assumes a partner by the end of 2027, a pivotal trial from 2028 and its 12-month result in 2031, about two years later than the plan before the suspension; the other prula-cel uses follow by one and two years; ADI-212 2036.0; myeloma 2034.0, from a first trial in late 2027, a registrational trial from about 2030 and a review in 2033. Myeloma line: the rules ask for a line only for a drug already in patients or at a pivotal trial; it has one because it is what the money is spent on, on the pattern of VY1706 in the tracker's Voyager record. Its $35M of development, my estimate, is outside cost only: making the vector (about $15M), about 30 patients at about $0.5M each ($15M) and follow-up ($5M). Spending: worked back from the company's cash statement, since the filings read give no cost by programme. Counted once: the partner pays all later costs of the suspended drugs; closing the old trials is in the yearly spending; the myeloma drug's outside cost is on its line and out of the yearly figure; rent is in the spending and not in debt; severance is in the spending. The closing value ($38.5M) is for comparison only and is in no other figure. Filed lines: cash, restricted cash, payables, accruals and the lease payments. My estimates: the cash used since 30 Sep 2026, severance for all 93 or so staff at the announced $3.3M for 40, $8M for the trials and up to 15 years of follow-up, and $6M for the wind-down itself. No prepaid item, equipment sale or drug value is added. Text only, no line: the other in vivo programmes (lymphoma, solid tumours); prula-cel in rheumatoid arthritis (25 planned, no longer recruiting; no result found and not mentioned by the company since May 2026; its registry update posted on 17 Dec was submitted on 10 Dec, before the decision), and in myositis, vasculitis and stiff person syndrome; ADI-002 (Regeneron). ADI-270 in kidney cancer and prula-cel in lymphoma were ended in 2025. Consistency with the tracker: the Candidates tab's quick record (11 Dec 2026) has $600M, $500M and $500M of peak sales, a 55% margin and 15%, 10% and 6% odds, and calls the pivotal trial Phase 2; it predates the suspension. Its 10.76M shares and $100.9M of cash agree. The immunotherapy page already describes the suspension. Autolus's record has $120M and 20% in nephritis at $450,000 a patient; Fate's single-pass record $500M and 15% at $300,000; this record's $250M lies between, at the lower price of a stored product. Kyverna's record assumes $500,000 to $550,000 for a CAR-T made for one patient. No first-pass row exists. Not found and material: any partner or terms; whether prula-cel owes Regeneron a royalty; the cost of closing the trials; a budget after the cuts; a going-concern view after 16 Dec 2026; proof that Nasdaq's bid rule was met again. Not confirmed from a primary source: share prices and analyst figures (a data site), the KLN-1010 and ESO-T01 results, rivals' sales and CAR-T prices (news or search extracts). People are referred to by role. Second check, 21 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the SEC's structured data and the engine's code). No model input changed: the model value stays $10.02 a share, the value after costs $0.68, the stress test $9.32 and the stress test after costs $0.60. What changed is the money left on a stop today, the figure a reader sets against the price: $41.9M ($3.87 a share) in the draft, $38.5M ($3.56) now. Its filed lines match the balance sheet of 30 Sep 2026: cash and Treasuries $100.945M; payables $2.700M, accruals $11.449M and lease liabilities of $12.100M, which together are the whole of the $26.249M of liabilities; lease payments of $13.011M and $1.000M before discounting. Two lines were missing. Restricted cash of $2.574M is added: it is collateral for the company's bank services and would come back on a closure, and the rent is deducted in full. And $6.0M is deducted for the wind-down itself (a small staff for about six months, insurance, advisers and clearing the laboratories), my estimate with no source; the draft charged nothing for it. Severance for all staff stays at the rate announced for the 40 jobs cut, which is likely to be low for senior staff. The text now says which lines are filed and which are estimates, and that on the company's plan the closing value falls below today's price in the second quarter of 2027. Text corrected: a sentence that gave $2.51 a share for a stop at the end of September 2028 was removed, because it rested on the engine's discounted spending and the cash of September 2026 and contradicted this record's own cash path, which has about $0.4M left on that date; the cash guidance is given in my words and not as a quotation, because the wording was read through a page-reading tool only; the reason for the end year now says that prula-cel in nephritis is worth more in the model than the myeloma drug after its cost, and why the myeloma drug is still the lead; the yearly spending is also given without the items that use no cash. Kept, each rebuilt: cash of $100.9M and no debt; 10.830M diluted shares (9,361,596 + 1,402,833 + 65,461, all after the reverse split; the options average $19.91 and those granted in 2026 averaged $7.10, so none is counted); other assets at zero; $43M a year of spending, charged to 2036.0; the $260M raise. On the four suspended lines no development cost is charged to the company, every launch is two and a half to three years later than in the old record, the text says suspended, and the two uses with little or no data of their own stand at or below the plain Phase 1 rate once a partner pays (10% and 7%), not on the nephritis result (17%). The chance of a partner (30% for prula-cel, 20% for ADI-212) has no source and is at the hopeful end, since the company stopped for want of money and names no partner; at 20% for prula-cel the model value would be $9.85 a share, and the read does not turn on it. ADI-212 is entered at 1% because the build takes nothing lower. The myeloma drug keeps 4%, a point above the 3% that the tracker's Voyager record gives VY1706, a gene therapy cleared for trials and not yet given to a patient: BCMA is the target of approved CAR-Ts and rival in vivo products have produced responses in patients, which no tau gene therapy has, and the odds on this record's own catalysts come to about the same (3.9%). Its $600M of peak sales, 20% share on assumed partner terms, launch in 2034.0 and $35M of cost are estimates with nothing published to set against them; each is given with its sensitivity. The read and both grades are kept: the price is below the model value, the cash and the closing value, and above the value after the plan's spending. Read again for this check: the SEC's structured data for depreciation, restricted cash, prepaid items and the lease payments; the data site for the closes of 12 Oct, 5 Nov and 15, 16 and 21 Dec 2026 and for the analyst figures, all as the record gives them; the tracker's Kyverna, Autolus and Fate records for the odds and peak sales quoted from them. Not confirmed from a primary source: the share prices and analyst figures (a data site); whether Nasdaq's bid rule was met again; whether prula-cel owes Regeneron a royalty; any going-concern view, cash balance or budget later than the 10-Q of 5 Nov 2026, whose discussion section and risk factors could not be opened; what senior staff would be owed on a closure and any contract-ending charges; the Form 4 sales of April 2026, which the writer read and this check did not reopen; and rivals' results, sales and prices (news and search extracts). Words taken from SEC filings were read through a page-reading tool, not as raw text.",
  "valueCase": {
-  "whyCheap": "The apparent cash discount partly reflects annualized cash use near $79M and a going-concern warning.",
+  "whyCheap": "The shares closed at $5.53 on 12 Oct 2026, $2.92 on 5 Nov, when the 10-Q stated the going-concern doubt, and $2.00 on 15 Dec. On 16 Dec the company suspended both drugs and the shares fell 26% to $1.48; they closed at $1.50 on 21 Dec. The market value of $16.1M against $100.9M of reported cash says that holders expect almost all of the cash to be spent, and give nothing for the drugs. The model gives $10.02 a share before that spending and $0.68 after it.",
   "marketFears": [
-   "Only 13 lupus patients had reached one year at the August cutoff.",
-   "Capital needs are large relative to market capitalization."
+   "The cash is spent on a drug that has not yet been in a person",
+   "No partner takes prula-cel or ADI-212",
+   "Large rivals settle in vivo myeloma treatment first",
+   "A share sale at about today's price, many times the present count"
   ],
   "closesGap": [
    {
-    "event": "One-year lupus data in about 22 patients and an update on the pivotal renal study",
-    "date": "2027-02-15"
+    "event": "A partner for prula-cel (no date given)",
+    "date": null
+   },
+   {
+    "event": "Full-year results: year-end cash and the going-concern statement (my estimate)",
+    "date": "2027-03-15"
+   },
+   {
+    "event": "First in vivo myeloma trial starts (guided second half of 2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "First in vivo patient data (guided mid-2028)",
+    "date": "2028-06-30"
    }
   ],
   "trapRisks": [
-   "Kidney relapse after B-cell recovery",
-   "Serious infection during immune depletion",
-   "A pivotal trial may require a large equity raise"
+   "The money a closure would leave shrinks with each quarter: about $3.56 a share now, $2.13 at the end of March 2027, $1.22 at the end of June and $0.30 at the end of September, on my estimates. It falls below today's price in the second quarter of 2027.",
+   "A $260M raise at $1.50 would be 173M new shares. The charter allows 300M in all and about 287M are free, so the charter would allow it; finding buyers is another matter.",
+   "The first patient data are due about when the cash ends, so a slip of two quarters would leave the company without money before the result.",
+   "A long run below $1.00 would again break Nasdaq's minimum-bid rule, as in 2025."
   ],
-  "financing": "Management guides into H2 2027. The 10-Q flags substantial doubt about continuing as a going concern. Operations used $59.2M in nine months. Illustrative net funding need through 2031. Five years of roughly $80M annual cash use including development, less $40M of initial commercial contribution and $101M cash, leaves about $260M. Equity availability is uncertain.",
-  "verdict": "Value trap risk",
-  "verdictReason": "Even a successful trial may leave little equity for existing holders if financing comes at distressed prices."
+  "financing": "Cash and Treasuries $100.9M at 30 Sep 2026, no debt; about $84.9M by 21 Dec on my estimate. My path: $17.9M used in Q4 2026, $14.5M plus $3.3M of severance in Q1 2027, then $10.8M a quarter: $83.0M at the end of 2026, $65.2M at 31 Mar 2027, $54.4M at 30 Jun, $43.6M at 30 Sep, $32.8M at the end of 2027, $22.0M at 31 Mar 2028, $11.2M at 30 Jun and $0.4M at 30 Sep 2028, in line with the company's guidance of cash into the second half of 2028. The $10.8M is set so that the path fits that statement; the company gives no yearly budget. It is 40% below the third quarter's use, so it needs the cuts to be made in full. A $100M at-the-market programme exists, with nothing sold under it by 30 Sep 2026; the last raise was $74.8M net at $16.00 a share in October 2025.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $108.6M, $10.02 a diluted share against $1.50 (+568%), but $9.32 of it is the cash reported at 30 Sep 2026 and the drugs add only $7.7M. After $43M a year of spending to 2036 and a $260M raise it is $0.68 (-55%); the stress test gives $9.32, all cash, and $0.60 with the costs as well. So the shares are below the model value and below the cash, and above what is left after the plan's spending: not cheap on the plan as announced. What the price says: the company is worth $16.1M. If it stopped today about $38.5M ($3.56 a share) would be left, with nothing for the drugs. From the filing: cash and Treasuries of $100.9M and restricted cash of $2.6M at 30 Sep 2026, less $14.1M of payables and accruals at that date and the lease payments still due, about $13.2M before discounting. My estimates: $16.0M of cash used from 1 Oct to 21 Dec at the third quarter's rate, $7.7M of severance for all staff at the rate announced for the 40 jobs cut, $8.0M to close the trials and follow the treated patients, and $6.0M for the months a wind-down takes, insurance and advisers. Not counted: $2.5M of prepaid items, any sale of equipment or sublet, and contract-ending charges, which are not disclosed. So the price is less than half of the closing value and more than twice the value after the plan's spending: the market appears to expect the plan to go ahead. That makes this a question of what management does, not of what the drugs are worth. A decision to stop, a deep further cut or a partner's upfront payment would change the read, and none has been announced."
  },
+ "_verified": true,
  "longTermAssets": {
   "grade": "Unproven",
-  "anchorAsset": "Prula-cel in Refractory lupus nephritis",
-  "reason": "Can kidney remissions persist long enough to justify one-time treatment, and can Adicet fund confirmation?",
-  "exclusivityThrough": "Economic decline modeled from 2042 if approved. No verified patent cutoff.",
+  "anchorAsset": "In vivo BCMA dual CAR, multiple myeloma",
+  "reason": "The only programme the company still pays for has no human data and no candidate name. Prula-cel has a promising early signal in lupus but no funding, and any partner would keep most of it. Protection could run into the mid-2040s if either reached the market.",
+  "exclusivityThrough": "2046",
   "threats": [
-   "Kidney relapse after B-cell recovery",
-   "Serious infection during immune depletion",
-   "A pivotal trial may require a large equity raise"
+   "Rival in vivo products from larger companies are ahead",
+   "No partner for prula-cel",
+   "The cash runs out before the platform is tested"
   ],
-  "checked": false
+  "checked": true
  },
  "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 28,
-  "annualBasis": "Q3 general and administrative cost of $4.17M annualizes to $16.7M. Add $11.3M for platform work outside modeled indications and launch preparation. Drug development is charged separately.",
-  "untilYear": 2032,
-  "untilBasis": "Two years beyond assumed first commercial sales.",
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 43,
+  "annualBasis": "Costs after the announced cuts, because the third quarter's $19.8M (research $15.6M, administration $4.2M; $79M a year) still held the work on two drugs the company has stopped funding; the filings read give no split by programme. The company gives no budget either, so this is worked back from its cash statement. Cash use of $10.8M a quarter from Q2 2027 makes the $100.9M last to about the end of September 2028. Add back about $0.5M of interest and take out about $3.0M a quarter of outside cost for the myeloma drug (charged on its line): $8.3M a quarter, $33.2M a year. Add stock compensation of $3.4M a year (the third quarter's $1.506M cut by 43%) and depreciation of $4.2M: $40.8M a year. The winding-down between 25 Nov 2026 and 31 Mar 2027, with $3.3M of severance, costs about $13.3M more than that rate; spread over the whole period it is $2.3M a year. Total $43.1M, entered as $43M. It covers staff, buildings, administration, the other in vivo programmes and closing the old trials. Interest is not counted. Without the two items that use no cash, stock compensation and depreciation ($7.6M a year), the figure would be about $35M and the value after costs $0.91 with the raise unchanged. At today's rate of $79M a year, which the company says it is leaving, the value after costs would be -$0.43 with the raise unchanged.",
+  "untilYear": 2036,
+  "untilBasis": "Two years after the modelled launch of the in vivo myeloma drug (2034.0): 2036.0, 9.1 years from the valuation date. It is taken as the lead drug because it is the one programme the company owns and pays for. After its own development cost the model has it at $2.5M, less than prula-cel in nephritis ($3.5M); before that cost it is $8.0M. The second check kept it as the lead, as the tracker's Voyager record does for the one drug that company owns: the rule asks when the company can fund itself. Royalties on prula-cel would be about $25M a year at peak in nephritis and $50M on all three uses, and only if a partner is found and the drug approved (odds of 5% or less), against $43M a year of spending; on its assumed partner terms the myeloma drug would bring about $120M a year at its peak. Charged only to 2034.5, two years after prula-cel's modelled launch, the value after costs would be $0.81 with the raise unchanged.",
   "raiseUSDm": 260,
-  "raiseBasis": "Illustrative net funding need through 2031. Five years of roughly $80M annual cash use including development, less $40M of initial commercial contribution and $101M cash, leaves about $260M. Equity availability is uncertain."
+  "raiseBasis": "From 30 Sep 2026 to 2036.0. Cash used in Q4 2026 $17.9M and in Q1 2027 $17.8M, then $8.3M a quarter for 35 quarters ($290.5M), plus $35M of outside cost for the myeloma drug, not weighted by odds: $361.2M against $100.9M of cash, a shortfall of $260.3M, entered as $260M. Stock compensation, depreciation and interest are left out. At $1.50 it is 173M new shares, 16 times the diluted count, which fits inside the charter's 300M shares (about 287M free). That is the tracker's convention, not a forecast: a sale of sixteen times the market value could not be made at today's price. It also flatters the result, because each new share is counted as sold at $1.50 and would be worth $0.68. At half the price the value after costs is $0.35; with no raise -$12.52, which means the plan cannot be paid for from the present cash.",
+  "_checkNote": "Kept by the second check of 21 Dec 2026: $43M a year, to 2036.0, and a $260M raise. The yearly figure was rebuilt from the company's cash statement of 16 Dec 2026, which an independent checker confirmed at the source that day. $100.9M less $17.9M in Q4 2026 and $17.8M in Q1 2027 leaves $65.2M, which lasts six quarters, to 30 Sep 2028, at $10.8M a quarter. 10.8 + 0.5 of interest - 3.0 for the myeloma drug = 8.3 a quarter, $33.2M a year; plus stock compensation $3.4M, depreciation $4.2M (the third quarter's $1.039M, matched to the SEC's structured data) and $2.3M a year for the dearer months to March 2027 = $43.1M. Three parts are the writer's estimates with no source: the $3.0M a quarter given to the myeloma drug, the 43% cut in stock compensation, and the end of September 2028 as the day the cash ends (the company says only the second half of 2028: ending on 30 June the steady use would be $13.0M a quarter, on 31 December $9.3M). The rent is in the yearly figure once and not in debt; severance is in it once. The end year follows the tracker's rule with the myeloma drug as the lead, as the Voyager record does for the one drug that company owns. The raise was rebuilt on the cash schedule from the balance sheet of 30 Sep 2026: 17.9 + 17.8 + 35 x 8.3 + 35 - 100.9 = 260.3, with stock compensation, depreciation and interest left out. The engine charges the yearly spending from 25 Nov 2026, so the cash used between the balance sheet and that date is counted in the raise but taken off neither the cash nor the value, as in the tracker's other records. Not confirmed: any budget after the cuts and any cost by programme (the discussion section of the 10-Q could not be opened)."
  },
  "pipelinePromise": {
-  "date": "2026-12-15",
-  "checked": false,
+  "date": "2026-12-21",
+  "checked": true,
   "grade": "Early signal",
-  "assetId": "prula-cel-lupus-nephritis",
-  "drug": "Prula-cel",
-  "indication": "Refractory lupus nephritis",
-  "evidence": "Of 22 evaluable lupus patients, 16 had nephritis. Only 13 across both groups reached one year. At that point half the evaluable renal subgroup had complete renal response. The denominator is smaller than the initial cohort.",
-  "vsStandard": "No direct comparison with chronic immunosuppression or autologous cell therapy.",
-  "mechanism": "Engineered donor gamma delta T cells recognize CD20 on B cells. The aim is durable remission after B cells return.",
-  "path": "Phase 1 evidence. Pivotal single-arm study in start-up, with complete renal response at 12 months as the proposed primary endpoint.",
-  "risk": "An uncontrolled series cannot separate treatment effect from patient selection and background care. The next cohort needs durable renal responses off immunosuppressants.",
+  "assetId": "in-vivo-bcma-dual-car-myeloma",
+  "drug": "In vivo BCMA dual CAR",
+  "indication": "Relapsed or refractory multiple myeloma",
+  "evidence": "The company's own cell and mouse work only; no patient treated. The company's other drug, prula-cel, has the human data (complete renal response in 5 of 10 nephritis patients at a year) but is suspended.",
+  "vsStandard": "Carvykti sets a high bar and must be made for each patient. In vivo rivals already have patients: KLN-1010 had a response in all 18, with short follow-up.",
+  "mechanism": "BCMA is a proven target and rivals have shown that CAR-T cells can be made inside the body. Whether this vector does it safely is untested.",
+  "path": "First trial in the second half of 2027, data in mid-2028, then a registrational trial that needs a partner.",
+  "risk": "The vector may not work or may harm, and the cash ends about when the first data arrive.",
   "provesIt": {
-   "event": "Larger one-year cohort confirms complete kidney responses with manageable serious infections.",
-   "date": "2027-02-15"
+   "event": "First in vivo patient data (guided mid-2028)",
+   "date": "2028-06-30"
   }
  }
 }

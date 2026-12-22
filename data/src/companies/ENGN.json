@@ -2,210 +2,563 @@
  "ticker": "ENGN",
  "name": "enGene Therapeutics Inc.",
  "exchange": "NasdaqCM",
- "hq": "Canada",
+ "hq": "Montreal, Quebec, Canada, and Boston, Massachusetts",
+ "website": "https://investors.engene.com",
  "status": "independent",
+ "statusNote": "No merger, strategic review, wind-down or Nasdaq deficiency notice was found in the EDGAR list read on 21 Dec 2026. The company cut about half its staff in June 2026. The chief medical, finance, legal and strategy officers and the board chair left between June and July, and the chief scientific officer was due to leave on 30 Sep. New medical and legal chiefs started on 9 Nov 2026; the finance chief was not replaced in title. Perceptive held 8.9% including the pre-funded warrants and Eventide 5.1% at 30 Sep 2026.",
  "profile": "clinical_stage",
- "oneLiner": "enGene plans a US filing for detalimogene in high-risk bladder cancer. Early responses support the case, while durability, financing and competition limit the commercial outlook.",
- "whyOnList": "Community practices could favor a bladder-directed treatment that requires neither a viral vector nor an indwelling device. Uptake depends on durability, reimbursement and staffing demands.",
+ "oneLiner": "enGene has one drug in the clinic, detalimogene, a non-viral gene therapy put into the bladder. In its pivotal cohort 56% of patients had a complete response at some point, but only 24% were in one at 12 months. It plans to start its FDA application by the end of 2026.",
+ "whyOnList": "Reviewed in full on 21 Dec 2026, replacing a quick single-pass record, and checked a second time that day. At $1.96 the market value is $136.8M, against $245.8M of cash (preliminary, 31 Oct 2026) and a loan that costs $27.7M to repay. So the market gives the drug a value of -$81.3M: it expects the cash to be spent for little return. The model gives detalimogene $98.0M and, with the cash, $4.49 a share (+129%). The overhead, own staff and selling before launch that the drug line leaves out have a present value of $177.4M. After them, and a raise of $80M, the value is $1.97 (+0%), about level with the price; with the stress test as well it is $1.28.",
  "therapeuticAreas": [
-  "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG"
+  "Bladder cancer",
+  "Gene therapy"
  ],
  "market": {
-  "price": 1.99,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 133.37,
-  "sharesBasicM": 67.02,
-  "sharesDilutedM": 69.75,
-  "sharesNote": "September 2 common shares plus July pre-funded warrants. The independent analysis also includes restricted units.",
+  "price": 1.96,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 136.8,
+  "sharesBasicM": 69.809,
+  "sharesDilutedM": 70.425,
+  "sharesNote": "Basic 69.809M: 67,016,316 common shares on 2 Sep 2026 (10-Q cover), plus 2,735,295 pre-funded warrants (exercise price $0.0001, issued in November 2025), plus 57,142 options exercised on 15 and 16 Dec 2026. Diluted 70.425M: plus 428,900 restricted units (366,400 at 31 Jul and 62,500 granted in December) and 188 thousand net shares, by the treasury-stock method, for 1,696,625 options at $1.75 and 141,050 at $1.88. The $1.75 options vest only if the FDA accepts and approves the application on time; all are counted. Not counted, because out of the money on average: the other options (12.5M in all at an average $6.47; a few more may be just in the money), 8,449,555 public warrants at $11.50 (to October 2028) and 103,263 lender warrants at $7.21 and $9.18. With every option exercised: about 82.7M. No share sale since 31 Jul 2026 was disclosed; the $100M at-the-market programme was unused at that date, and sales under it since then cannot be ruled out until the annual report.",
   "cashUSDm": 245.8,
   "cashDate": "2026-10-31",
-  "debtUSDm": 25.4,
-  "debtNote": "",
+  "cashNote": "About $245.8M of cash, equivalents and marketable securities at 31 Oct 2026: a preliminary company figure, not audited or reviewed, from the 8-K of 12 Nov 2026. The last filed balance sheet had $266.3M at 31 Jul 2026; the later figure is used because the company reported it and it is lower (on the filed one the model value would be $0.29 a share higher). The annual report for the year to 31 Oct 2026 was not on EDGAR at 03:02 UTC on 22 Dec 2026, the evening of 21 Dec in New York, and could replace this figure any day. Nothing is taken off for cash used since; at my rate of use about $235M was left on 21 Dec.",
+  "debtUSDm": 27.7,
+  "debtNote": "The Hercules loan at what must be repaid: $25.0M drawn plus end-of-term charges, $27.7M in all ($1.2M in 2028, $19.0M in 2029, $7.5M on 1 Jan 2030), as reported at 31 Jul 2026. The balance sheet carries it at $25.4M. Interest is the higher of 9.25% and prime plus 2.25%. The loan is secured on nearly all assets and needs at least $10.0M of unrestricted cash. Up to $100M more is undrawn: $35M tied to the LEGEND endpoints (to 31 Mar 2027), $20M to approval, $20M to sales and $25M at the lender's choice. No further draw was found, and none is counted. Left out: lease payments of $11.5M, which are in the yearly spending.",
+  "quarterlyOpexUSDm": 34.0,
+  "runwayGuidance": "8 Sep 2026 (10-Q): cash is enough for at least the next 12 months, and more funding will be needed. In December 2025 and March 2026 the company said \"into the second half of 2028\"; that statement is missing from its June, September and November documents. My schedule: $81M used in 2027 and the money gone in about mid-2029 with no new funds.",
   "ltmRevenueUSDm": 0,
-  "runwayGuidance": "Estimated net use of $20.5M per quarter before new funding. This is a scenario input."
+  "consensusPriceTargetUSD": 4.17,
+  "analystRatingSummary": "Data site, not a primary source (read 21 Dec 2026): Leerink $5, Wells Fargo $6, Piper Sandler $4, H.C. Wainwright $4, UBS $2 and Raymond James $4, an average of about $4.17; two more brokers give no target. After the May data Jefferies cut its peak sales forecast from $1.7 billion to $350M and Leerink from $1 billion to $350M, before any weighting for risk (news report)."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "Not valued: LEGEND cohorts in BCG-naive, BCG-exposed and papillary-only disease and the bladder pre-rinse cohort (no data disclosed); $100M of undrawn Hercules tranches; public warrants (8.45M at $11.50) and options (12.55M at a weighted $6.47) are out of the money.",
+ "otherAssetsNote": "Zero: no contracted payment is due. Text only, not valued: detalimogene after a surfactant bladder rinse (up to 80 patients, enrolling, six-month data due mid-2027, no human results yet); the cohorts in BCG-naive, BCG-exposed and papillary-only disease, where enrolment stopped in June 2026 at 30, 46 and 47 patients and no results have been given; and the early delivery platform. The undrawn loan is not an asset. The company pays no income tax; the engine taxes the drug's profit at 21%. Tax losses are not valued: at 31 Oct 2025 $220.5M Canadian federal (expiring 2026 to 2045), $214.3M provincial and $11.7M US federal, all fully reserved.",
  "thesis": {
   "bull": [
-   "Community practices could favor a bladder-directed treatment that requires neither a viral vector nor an indwelling device. Uptake depends on durability, reimbursement and staffing demands."
+   "Cash less the loan is $218.1M, or $3.10 a share, against a price of $1.96.",
+   "The FDA has approved a very similar result before. Adstiladrin won approval in December 2022 with a 51% complete response and 46% of responses lasting 12 months or more; detalimogene has 56% and an estimated 43% (at most 40% as observed).",
+   "It is easy to handle: no virus, no BCG and no device. Treatment-related serious events were 2% and 1% of patients stopped for side effects.",
+   "The company says a pre-BLA meeting reached alignment on key parts of the application, and the drug holds RMAT and Fast Track status."
   ],
   "bear": [
-   "The 12-month complete response landmark resembles the published Adstiladrin figure and trails investigational cretostimogene across separate trials. No head-to-head results are available.",
-   "Two years of delay could require substantial new equity before the franchise can fund itself."
+   "Only 24% of patients were in complete response at 12 months, against 46.4% for cretostimogene and 43% for TARA-002 in separate trials.",
+   "Four drugs are already approved for these patients and a fifth, cretostimogene, is due to finish its filing at about the same time.",
+   "The company uses about $80M a year and still has to hire a sales force.",
+   "Half the staff and most of the senior officers left in 2026, just before the filing."
   ],
-  "keyDebate": "Can simpler use in community practices support enough paid starts to fund a US launch despite mixed durability evidence?"
+  "keyDebate": "Is an approvable drug with weak durability worth launching? The model says the drug is worth $98.0M, while the overhead, staff and selling before launch come to $177.4M on top of its development, and selling in its first two years on sale would run about $78M ahead of what the first sales can carry. The answer turns on whether doctors use it as a later choice after stronger drugs, and at what price."
  },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-01-31",
+   "dateLabel": "By 31 Dec 2026 (guided; my window allows a short slip)",
+   "certainty": "guided",
+   "event": "Start of the rolling application to the FDA for detalimogene",
+   "assetId": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+   "type": "Regulatory filing",
+   "importance": "medium",
+   "posPct": 90,
+   "winLooksLike": "A company statement that the first part has gone in. None was found by 21 Dec 2026.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-01-29",
+   "dateLabel": "By late January 2027 (my estimate; last year 22 December)",
+   "certainty": "estimated",
+   "event": "Annual report for the year to 31 Oct 2026: audited cash, year-end costs, share count and any new statement on how long the cash lasts",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "Cash near $245.8M, quarterly use below $20M and a dated runway beyond the FDA decision.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1980845/000119312525328743/engn-20251031.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By 31 Mar 2027 (loan agreement)",
+   "certainty": "guided",
+   "event": "Last date to claim the $35M loan part tied to the LEGEND primary endpoints",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "winLooksLike": "The lender accepts the endpoints as met, which would add borrowing room but also debt.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526017945/engn-20260120.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "By the end of March 2027 (CG Oncology guidance)",
+   "certainty": "guided",
+   "event": "CG Oncology completes its application for cretostimogene, the strongest rival not yet approved",
+   "assetId": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+   "type": "Competitor event",
+   "importance": "medium",
+   "winLooksLike": "For enGene, a delay would leave more room; completion on time puts a stronger drug on the market at about the same time.",
+   "sourceUrl": "https://finviz.com/news/423335/cg-oncology-reports-68-reduction-in-bladder-cancer-recurrence-risk-in-phase-3-pivot-006-trial"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Detalimogene application completed",
+   "assetId": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+   "type": "Regulatory filing",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "Completed by June 2027 and accepted about two months later with priority review.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "Six-month data from the surfactant rinse cohort",
+   "assetId": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "A six-month complete response clearly above the 43% seen without the rinse in April 2026, in about 20 patients.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
+  },
+  {
+   "date": "2028-02-29",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "About early 2028 (my estimate; the company says potential approval in 2027)",
+   "certainty": "estimated",
+   "event": "FDA decision on detalimogene",
+   "assetId": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 71,
+   "winLooksLike": "Approval at first review with a label that states 12-month durability no worse than Adstiladrin's.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-09-30",
+   "dateLabel": "Mid-2028 (Protara guidance)",
+   "certainty": "guided",
+   "event": "Protara files TARA-002, another bladder-instilled rival",
+   "assetId": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+   "type": "Competitor event",
+   "importance": "low",
+   "winLooksLike": "A slip would give detalimogene more time on the market first.",
+   "sourceUrl": "https://finviz.com/news/427823/protara-reports-updated-interim-advanced-2-results-tara-002-demonstrates-a-landmark-43-complete-response-rate-at-12-months-in-bcg-unresponsive-nmibc"
+  }
+ ],
  "assets": [
   {
    "id": "detalimogene-voraplasmid-high-risk-non-muscle-1",
    "drug": "detalimogene voraplasmid",
+   "brand": "none yet",
+   "codes": "EG-70",
    "indication": "High-risk non-muscle invasive bladder cancer with carcinoma in situ that no longer responds to BCG",
-   "modality": "cell or gene therapy",
+   "modality": "non-viral gene therapy (plasmid put into the bladder)",
    "target": "Local IL-12 and RIG-I signaling",
-   "mechanism": "The non-viral plasmid therapy aims to stimulate immune activity locally in the bladder through IL-12 and RIG-I signaling. The pivotal cohort tests whether that approach can clear high-risk disease while avoiding bladder removal.",
-   "stage": "Phase 2",
-   "stageDetail": "Pivotal Phase 2 · LEGEND Cohort 1, single arm",
-   "rights": "enGene holds worldwide rights. The non-exclusive NTC license includes a $0.45M FDA approval milestone and a low single-digit royalty on qualifying sales. The original model assumes a 55% net margin.",
+   "mechanism": "A plasmid packed in chitosan particles is put into the bladder through a catheter. Cells of the bladder lining take it up and make interleukin-12 and a trigger of RIG-I, an alarm sensor, so that the immune system attacks the tumour on the spot. It uses no virus.",
+   "stage": "Phase 3",
+   "stageDetail": "Pivotal cohort read out; application not yet filed. LEGEND (NCT04752722) is registered as a Phase 1/2 trial: open label, one arm, no control group. Its Cohort 1 (125 patients, fully enrolled) is the cohort meant to support approval. It is staged as Phase 3 by the tracker's convention for a single-arm trial meant to support approval, as in its CG Oncology record; the old record had Phase 2. The company plans to start a rolling application by the end of 2026 and finish it in the first half of 2027; no start had been announced by 21 Dec 2026.",
+   "designations": "RMAT and Fast Track; FDA manufacturing readiness pilot (company release, 11 Nov 2026). No orphan designation found.",
+   "rights": "Wholly owned, worldwide. Nature Technology (now part of Aldevron) is owed $0.45M on FDA approval and a low single-digit royalty on net sales under a non-exclusive licence. The company plans to sell in the US itself and find partners elsewhere.",
    "econType": "owned",
-   "econNote": "enGene holds worldwide rights. The non-exclusive NTC license includes a $0.45M FDA approval milestone and a low single-digit royalty on qualifying sales. The original model assumes a 55% net margin.",
-   "netMarginPct": 55,
-   "peakSalesUSDm": 300,
-   "peakSalesBasis": "Original asset scenario. Assume 1,050 US starts at $260,000 per course and roughly 10% more sales abroad. The original 15,000 opportunity estimate includes later lines. The independent review separately tests US starts and net receipts.",
+   "netMarginPct": 45,
+   "econNote": "My estimate, at peak sales of $170M: royalty about 3% of sales, making and shipping the drug about 12% (the company calls it cheap to make but gives no figure), selling about $46M a year or 27% (a field force at the low end of the company's plan of 40 to 60 representatives, plus marketing and payer support), and medical, safety and overhead about 13%. That leaves 45%. It is below the 53% of the tracker's CG Oncology record because fixed selling costs weigh more on small sales. The old record had 55%. The engine credits 60% and 80% of this margin in 2029 and 2030, which is the tracker's only allowance for selling after launch (see the spending note). At 55% the value is $4.97 a share, at 35% $4.01.",
+   "peakSalesUSDm": 170,
+   "peakSalesBasis": "My estimate. US treatment starts: 4,000 patients a year with BCG-unresponsive carcinoma in situ (Johnson & Johnson's population figure, also in the tracker's bladder cancer comparison, read here as a yearly number) x 1.5 drug treatments each before bladder removal (my estimate; urologists told the company they would use three to four lines) = 6,000 starts a year. Detalimogene takes 10% (my estimate; the first draft had 12%): 600 patients a year, about 5% of first treatments and 20% of later ones. Price: $260,000 a patient, the figure in the tracker's CG Oncology record. It can be read as $400,000 net for a full first year (my estimate), about midway between what Medicare pays for a year of Adstiladrin (about $261,000) and the $545,000 the company assumes for a full patient-year, which rests on a guideline listing it calls unknown, times the 65% of a year's doses that a starter uses on the response rates seen (all in the first quarter, about 75% in the second with repeat treatment, 43% in the third, 33% in the fourth, and little after month 12). 600 x $260,000 = $156M in the US, plus 10% elsewhere = about $170M (rounded to the nearest $10M). The 10% is where weak durability is charged. Detalimogene would be the sixth drug to arrive if cretostimogene is approved first, and its 24% of patients in complete response at 12 months is the lowest of the bladder-instilled drugs, level with Adstiladrin. Cretostimogene lasts longer and also reports no treatment-related event of grade 3 or worse, so simple handling in community practices is detalimogene's main edge, mostly as a later choice. Yardsticks: Anktiva, with longer responses, sold $48.7M in Q3 2026, about $195M a year, two and a half years after launch; Adstiladrin, the closest match on data, sold about EUR 173M worldwide in 2025, up from EUR 70M (news extract, not confirmed at Ferring), before Inlexzo's first full year; Inlexzo sold over $90M in Q3 2026. $156M in the US puts detalimogene at its peak below what Anktiva sells today; the draft's 12% ($187M in the US) put it about level, as the last of six to arrive. The tracker gives cretostimogene 23% of a wider pool. Two brokers cut their forecasts to $350M in May, before the better November data. Not used: the company's slide showing $1 billion from about 2,000 patients, which needs every patient to stay about a full year at $545,000. Low case: a December 2026 conference poster puts new US cases at only about 1,330 a year, all types; the same lines, share and price then give $55M and $3.02 a share. At 12% of starts ($210M) the value is $5.00 a share and $2.29 after costs; at 8% ($140M) $4.11 and $1.72; at $350M $6.79; at half the peak $3.40.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028,
+   "launchYear": 2028.5,
    "yearsToPeak": 5,
-   "loeYear": 2040,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 50,
+   "loeYear": 2040.2,
+   "loeBasis": "US biologic exclusivity of 12 years from an approval in about the first quarter of 2028. This rests on the law, not on a patent. Patents are weaker: the granted core delivery patents end in 2033 and 2034 before any extension, and the later families (2040 to 2046) were applications when last reported, in the December 2025 annual report; the US status of the 2040 coating family was not confirmed in the check. Biologic exclusivity does not stop a rival with its own data. Medicare price negotiation starts no sooner than 11 years after approval for a biologic, so it falls near the end of this period and is not modelled.",
+   "remainingDevCostUSDm": 60,
    "milestonesUSDm": 0,
-   "posApprovalPct": 50,
-   "posBaseRatePct": 55,
-   "posNextCatalystPct": 65,
-   "posRationale": "The original asset model uses a 50% judgment for a pivotal Phase 2 cohort. The pre-BLA meeting supports a filing and Adstiladrin provides a precedent. The trial lacks a randomized comparison and durability remains uncertain.",
-   "keyTrial": "LEGEND (NCT04752722), pivotal Cohort 1",
-   "efficacy": "In the pivotal Cohort 1 of LEGEND (125 patients treated, 120 assessable for efficacy, BCG-unresponsive carcinoma in situ, single arm with no comparison group; data cut 29 Oct 2026), 56% had a complete response at any time and 24% were in complete response at 12 months (of 110 assessed); median duration of response was 10.1 months. Treatment-related side effects occurred in 59% of 125, grade 3 in 4%, none of grade 4 or 5; serious treatment-related events 2% and 1% stopped treatment for side effects. Three per cent of assessable patients progressed to muscle-invasive disease and 86% have kept their bladder. The interim cut of 21 Apr 2026 had shown 54% at any time and 13.3% at 12 months (of 98).",
-   "safety": "Among 125 patients, treatment-related grade 3 events occurred in 4%, serious related events in 2% and discontinuation due to related events in 1%. No grade 4 or 5 related events were reported.",
-   "evidenceGaps": "The 24% landmark rate counts patients in response at month 12 from starting treatment. The 43% Kaplan–Meier estimate starts the clock at first response and considers responders only. enGene warns that censoring patients who start another therapy can inflate that estimate. With nine assessments pending, its maximum potential observed proportion was 40% at the cutoff. Use caution when comparing this estimate with observed responder proportions.",
-   "nextCatalyst": "Start of the application to the FDA (by end-2026); completion in the first half of 2027",
-   "competition": "The 12-month result is numerically close to published Adstiladrin data and below investigational cretostimogene. The FDA and publication used different Adstiladrin populations. Follow-up, definitions, prior treatment and biopsy practices differ across studies. Dashes mean the cited analysis does not supply the comparable measure.",
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60% for a drug in its pivotal study. The tracker normally lifts a drug to about 85% after a positive pivotal result. I take all of that lift back. About 10 points for durability: 24% in complete response at 12 months, and the patients added after November 2025 did worse (39% ever responded). About 5 for the evidence: one single-arm trial, a primary endpoint changed in 2025 from response at 48 weeks to response at any time, and four approved drugs to be measured against. About 5 because the application is not yet filed and rests on contract makers and single-source materials. About 5 because half the staff and most senior officers have just left. What stops me going lower is precedent. The FDA has approved four drugs for these patients, each on a single-arm trial, and its guidance (draft update of August 2024) accepts that design. Responses lasting a year, as a share of all patients treated, come to about 19% for Keytruda (approved 2020), 24% for Adstiladrin (2022; 25 of 103 in the published trial), about 36% for Anktiva (2024) and about 42% for Inlexzo (2025), from the label figures in the tracker's bladder cancer comparison (my arithmetic). Detalimogene's 24% matches the lowest of the bladder-instilled precedents, but the two approvals since 2022 were well above it, and nothing has been approved at this level since better drugs became available. Of the drugs filed since, the FDA has asked for more patient groups in the same file (papillary-only disease for cretostimogene, as CG Oncology reports); no request for a randomised trial has been reported. The company says the pre-BLA meeting went well, but no FDA minutes are public, and agreement on contents is not a view on approval; its annual report warns that the FDA may change the guidance or not accept reliance on it. The 60% is 85% that the application is completed and accepted, times 71% that it is then approved. The tracker gives cretostimogene 82%. The weak durability also cuts the share of patients, which is a separate effect: the odds say whether it is approved, the 10% how much it is used. At 50% the value is $4.13 a share; at 75% $5.03.",
+   "keyTrial": "LEGEND (NCT04752722), Phase 1/2, open label, no control group. Pivotal Cohort 1: 125 patients with BCG-unresponsive carcinoma in situ. Four instillations per 12-week cycle for up to four cycles, then two per cycle. Primary endpoint: complete response at any time. Registry: 350 planned in all cohorts, primary completion April 2028, last updated 7 Aug 2026.",
+   "efficacy": "Cohort 1 at 29 Oct 2026: complete response at any time 56% of 120 (95% CI 47 to 65), about 67 patients on my estimate; in complete response at 12 months 24% of 110 (16 to 33), about 26 patients on my estimate (the company gives no counts); median response 10.1 months; an estimated 43% of responses last 12 months or more (30 to 55), or at most 40% as observed (28 to 53). 86% had kept their bladder and 97% had not progressed to muscle-invasive disease. Earlier cuts: 63% at any time and 62% at six months (October 2025); 54%, 43% and 13% at 12 months (April 2026, still immature).",
+   "safety": "In 125 patients: treatment-related events in 59%, mostly fatigue (21%), painful urination and frequent urination (16% each); grade 3 in 4%, serious in 2%, stopping treatment in 1%; no grade 4 or 5. The May release had counted one grade 4 event, since resolved, and 2.4% stopping; the change is not explained.",
+   "evidenceGaps": "Five of 125 patients are left out of the efficacy count; the count fell from 124 to 120 between readouts, which by itself lifts 54% to about 56%. The 43% estimate counts only responders and leaves out those who missed checks or took another cancer drug, which the company warns overstates it; its own ceiling, if all nine pending patients hold, is 40%. No comparison with any other drug, no published paper on Cohort 1 found, and no results from the other cohorts.",
+   "nextCatalyst": "Start of the application (by 31 Dec 2026), then completion in the first half of 2027.",
+   "competition": "Separate trials, so not a direct comparison. Approved: Inlexzo (82% ever in complete response; 51% of responses last 12 months or more), Anktiva with BCG (62%; 58%), Adstiladrin (51%; 46%) and Keytruda (41%; 46%). In the published Adstiladrin trial 25 of 103 patients, 24%, were in complete response at 12 months, the same as detalimogene. Coming: cretostimogene (75.5% ever, 46.4% at 12 months) and TARA-002 (63% of 56 ever, 43% of 35 at 12 months).",
+   "categoryName": "BCG-unresponsive non-muscle invasive bladder cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Inlexzo / TAR-200 (Johnson & Johnson), Anktiva + BCG (ImmunityBio), Adstiladrin (Ferring), Keytruda (Merck), cretostimogene (CG Oncology), TARA-002 (Protara)",
    "risks": [
-    "The 12-month complete response landmark resembles the published Adstiladrin figure and trails investigational cretostimogene across separate trials. No head-to-head results are available.",
-    "Two years of delay could require substantial new equity before the franchise can fund itself."
+    "The FDA finds 24% at 12 months, or a single-arm trial, not enough now that four drugs are approved",
+    "Doctors choose longer-lasting drugs first and use detalimogene rarely",
+    "The application slips after the staff cuts",
+    "Insurers pay less than the price the company is planning",
+    "A single-source supplier or contract maker fails an inspection"
    ],
    "sources": [
     {
-     "name": "enGene 8-K of 12 Nov 2026 (preliminary cash at 31 Oct 2026) with LEGEND release (Exhibit 99.3)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
+     "name": "enGene release: LEGEND Cohort 1 data and BLA plan (8-K Exhibit 99.3)",
+     "date": "2026.11.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
     },
     {
-     "name": "enGene 10-Q for the quarter ended 31 Jul 2026",
-     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
-    },
-    {
-     "name": "enGene 8-K of 7 May 2026 (interim LEGEND data)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486d8k.htm"
-    },
-    {
-     "name": "stockanalysis.com ENGN price history",
-     "url": "https://stockanalysis.com/stocks/engn/history/"
-    },
-    {
-     "name": "enGene 8-K and LEGEND Cohort 1 release (11 Nov 2026)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm",
-     "date": "2026-11-11"
-    },
-    {
-     "name": "enGene interim LEGEND results release (7 May 2026)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486dex991.htm",
-     "date": "2026-05-07"
-    },
-    {
-     "name": "ClinicalTrials.gov NCT04752722",
-     "url": "https://clinicaltrials.gov/study/NCT04752722",
-     "date": "2026-08"
-    },
-    {
-     "name": "LEGEND results and filing guidance · Nov 11",
-     "url": "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-to-Initiate-a-BLA-Submission-for-Detalimogene-by-Year-End-and-Reports-New-Data-from-LEGEND-Trial-Pivotal-Cohort-1-in-BCG-Unresponsive-NMIBC/default.aspx"
-    },
-    {
-     "name": "LEGEND slides 11–14 · exclusions and censoring",
+     "name": "enGene LEGEND slides (8-K Exhibit 99.2; exclusions, censoring, patients, price assumption)",
+     "date": "2026.11.12",
      "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
     },
     {
-     "name": "Published Adstiladrin trial",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/33253641/"
+     "name": "enGene release: interim LEGEND data (8-K Exhibit 99.1)",
+     "date": "2026.05.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486dex991.htm"
     },
     {
-     "name": "BOND-003 · month 12 results",
-     "url": "https://cgoncology.com/wp-content/uploads/2026/10/NEAUA_2026_BOND-003_CohortC_Durable_24Mo_Outcomes_Podium.pdf#page=6"
+     "name": "ClinicalTrials.gov NCT04752722 (LEGEND)",
+     "date": "2026.08.07",
+     "url": "https://clinicaltrials.gov/study/NCT04752722"
     },
     {
-     "name": "Mechanism and patent portfolio · 2025 10-K",
+     "name": "enGene 10-K for the year to 31 Oct 2025 (patents, licence, manufacturing)",
+     "date": "2025.12.22",
      "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312525328743/engn-20251031.htm"
+    },
+    {
+     "name": "enGene second-quarter 2026 release (8-K Exhibit 99.1; staff cut, cohorts stopped)",
+     "date": "2026.06.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526270384/engn-ex99_1.htm"
+    },
+    {
+     "name": "enGene third-quarter 2026 release (8-K Exhibit 99.1)",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384380/engn-ex99_1.htm"
+    },
+    {
+     "name": "enGene at the Jefferies conference, transcript article (secondary source)",
+     "date": "2026.11",
+     "url": "https://www.investing.com/news/transcripts/engene-therapeutics-at-jefferies-global-healthcare-conference-bla-path-advances-93CH-5038388"
+    },
+    {
+     "name": "Johnson & Johnson third-quarter 2026 call, transcript (secondary source; Inlexzo sales, 4,000 and 15,000 patients)",
+     "date": "2026.10",
+     "url": "https://www.tradingkey.com/news/transcripts/262214754-tradingkey"
+    },
+    {
+     "name": "ImmunityBio third-quarter 2026 release (Anktiva sales, label addition)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001326110/000132611026000097/ibrx-2026119x8kexhibit991.htm"
+    },
+    {
+     "name": "Lancet Oncology 2021: nadofaragene firadenovec Phase 3",
+     "date": "2021",
+     "url": "https://doi.org/10.1016/S1470-2045(20)30540-4"
+    },
+    {
+     "name": "Fierce Pharma on Adstiladrin (EUR 173 million in 2025, EUR 70 million in 2024; search extract, page refused access)",
+     "date": "2026",
+     "url": "https://www.fiercepharma.com/manufacturing/ferring-pharmaceuticals-launches-first-dtc-bladder-cancer-drug-adstiladrin"
+    },
+    {
+     "name": "Medicare payment limits, October 2026 (third-party copy; search extract, page refused access)",
+     "date": "2026.10",
+     "url": "https://hcpcs.codes/drugs/10-2026/?page=26"
+    },
+    {
+     "name": "UroToday: annual incidence of BCG-unresponsive disease, SUO 2026 (search extract, page refused access)",
+     "date": "2026.12",
+     "url": "https://www.urotoday.com/conference-highlights/suo-2026/suo-2026-bladder-cancer/173663-suo-2026-estimating-the-annual-incidence-of-bcg-unresponsive-non-muscle-invasive-bladder-cancer-in-the-united-states.html"
+    },
+    {
+     "name": "CG Oncology: BOND-003 Cohort C 24-month data",
+     "date": "2026.10.23",
+     "url": "https://cgoncology.com/wp-content/uploads/2026/10/NEAUA_2026_BOND-003_CohortC_Durable_24Mo_Outcomes_Podium.pdf"
+    },
+    {
+     "name": "Protara release: TARA-002 interim data (Finviz copy)",
+     "date": "2026.11.30",
+     "url": "https://finviz.com/news/427823/protara-reports-updated-interim-advanced-2-results-tara-002-demonstrates-a-landmark-43-complete-response-rate-at-12-months-in-bcg-unresponsive-nmibc"
+    },
+    {
+     "name": "FDA: approval of Inlexzo",
+     "date": "2025.09.09",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer"
+    },
+    {
+     "name": "FDA: approval of Anktiva",
+     "date": "2024.04.22",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-nogapendekin-alfa-inbakicept-pmln-bcg-unresponsive-non-muscle-invasive-bladder-cancer"
+    },
+    {
+     "name": "GEN StockWatch on the May 2026 share fall and the brokers' forecasts (news)",
+     "date": "2026.05.10",
+     "url": "https://www.genengnews.com/topics/cancer/stockwatch-engene-shares-crater-on-declines-in-complete-response-rates-to-bladder-cancer-therapy/"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2026-12-31",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "By year end 2026",
-   "certainty": "estimated",
-   "event": "Start of the application to the FDA (by end-2026); completion in the first half of 2027",
-   "assetId": "detalimogene-voraplasmid-high-risk-non-muscle-1",
-   "importance": "high",
-   "type": "Clinical update",
-   "posPct": 65,
-   "winLooksLike": "Company confirmation of the first submission. Look separately for completion and FDA acceptance in 2027.",
-   "sourceUrl": "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-to-Initiate-a-BLA-Submission-for-Detalimogene-by-Year-End-and-Reports-New-Data-from-LEGEND-Trial-Pivotal-Cohort-1-in-BCG-Unresponsive-NMIBC/default.aspx"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 25,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $20.5M per quarter.",
-  "untilYear": 2030,
-  "untilBasis": "Through two years after first modeled launch, capped at five years. Further losses would need more financing.",
-  "raiseUSDm": 8,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "Reviewed December 16, 2026. LEGEND is a single-arm pivotal Phase 2 trial. The October cash amount is preliminary. The original asset case keeps its sales, share and probability assumptions. See the independent valuation for separate delay, dilution and pricing scenarios.",
  "sources": [
   {
-   "name": "enGene 8-K of 12 Nov 2026 (preliminary cash at 31 Oct 2026) with LEGEND release (Exhibit 99.3)",
+   "name": "enGene 8-K: preliminary cash at 31 Oct 2026",
+   "date": "2026.11.12",
    "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-20261111.htm"
   },
   {
    "name": "enGene 10-Q for the quarter ended 31 Jul 2026",
+   "date": "2026.09.08",
    "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/engn-20260731.htm"
   },
   {
-   "name": "enGene 8-K of 7 May 2026 (interim LEGEND data)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486d8k.htm"
+   "name": "enGene 10-Q: note 1, liquidity",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/R9.htm"
   },
   {
-   "name": "stockanalysis.com ENGN price history",
-   "url": "https://stockanalysis.com/stocks/engn/history/"
+   "name": "enGene 10-Q: loan note (Hercules)",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/R16.htm"
   },
   {
-   "name": "enGene 8-K and LEGEND Cohort 1 release (11 Nov 2026)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm",
-   "date": "2026-11-11"
+   "name": "enGene 10-Q: share note",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/R17.htm"
   },
   {
-   "name": "enGene interim LEGEND results release (7 May 2026)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486dex991.htm",
-   "date": "2026-05-07"
+   "name": "enGene 10-Q: awards note",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/R18.htm"
   },
   {
-   "name": "ClinicalTrials.gov NCT04752722",
-   "url": "https://clinicaltrials.gov/study/NCT04752722",
-   "date": "2026-08"
+   "name": "enGene 10-Q: segment note (research and overhead by type)",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/R23.htm"
   },
   {
-   "name": "LEGEND results and filing guidance · Nov 11",
-   "url": "https://investors.engene.com/English/investor/press-releases/news-details/2026/enGene-to-Initiate-a-BLA-Submission-for-Detalimogene-by-Year-End-and-Reports-New-Data-from-LEGEND-Trial-Pivotal-Cohort-1-in-BCG-Unresponsive-NMIBC/default.aspx"
+   "name": "enGene 10-Q: restructuring note",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384383/R24.htm"
   },
   {
-   "name": "LEGEND slides 11–14 · exclusions and censoring",
+   "name": "enGene third-quarter 2026 release (8-K Exhibit 99.1)",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526384380/engn-ex99_1.htm"
+  },
+  {
+   "name": "enGene second-quarter 2026 release (8-K Exhibit 99.1; staff cut, cohorts stopped)",
+   "date": "2026.06.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526270384/engn-ex99_1.htm"
+  },
+  {
+   "name": "enGene 8-K: amended Hercules loan",
+   "date": "2026.01.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526017945/engn-20260120.htm"
+  },
+  {
+   "name": "enGene 10-K for the year to 31 Oct 2025 (patents, licence, manufacturing)",
+   "date": "2025.12.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312525328743/engn-20251031.htm"
+  },
+  {
+   "name": "enGene 10-K: income tax note",
+   "date": "2025.12.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312525328743/R21.htm"
+  },
+  {
+   "name": "enGene release: LEGEND Cohort 1 data and BLA plan (8-K Exhibit 99.3)",
+   "date": "2026.11.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm"
+  },
+  {
+   "name": "enGene LEGEND slides (8-K Exhibit 99.2; exclusions, censoring, patients, price assumption)",
+   "date": "2026.11.12",
    "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm"
   },
   {
-   "name": "Published Adstiladrin trial",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/33253641/"
+   "name": "enGene corporate presentation (8-K Exhibit 99.1)",
+   "date": "2026.11.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_1.htm"
   },
   {
-   "name": "BOND-003 · month 12 results",
-   "url": "https://cgoncology.com/wp-content/uploads/2026/10/NEAUA_2026_BOND-003_CohortC_Durable_24Mo_Outcomes_Podium.pdf#page=6"
+   "name": "enGene release: interim LEGEND data (8-K Exhibit 99.1)",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526210316/d335486dex991.htm"
   },
   {
-   "name": "Mechanism and patent portfolio · 2025 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312525328743/engn-20251031.htm"
+   "name": "enGene Form 4 (57,142 options exercised at $1.75)",
+   "date": "2026.12.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000155278126000578/xslF345X06/ownership.xml"
+  },
+  {
+   "name": "Schedule 13G/A: Perceptive (holds the pre-funded warrants)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526463806/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "enGene inducement grants (StockTitan copy; secondary source)",
+   "date": "2026.12.17",
+   "url": "https://www.stocktitan.net/news/ENGN/en-gene-reports-inducement-grants-under-nasdaq-listing-rule-5635-c-cf9fiq2nz86z.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04752722 (LEGEND)",
+   "date": "2026.08.07",
+   "url": "https://clinicaltrials.gov/study/NCT04752722"
+  },
+  {
+   "name": "enGene at the Jefferies conference, transcript article (secondary source)",
+   "date": "2026.11",
+   "url": "https://www.investing.com/news/transcripts/engene-therapeutics-at-jefferies-global-healthcare-conference-bla-path-advances-93CH-5038388"
+  },
+  {
+   "name": "Johnson & Johnson third-quarter 2026 call, transcript (secondary source; Inlexzo sales, 4,000 and 15,000 patients)",
+   "date": "2026.10",
+   "url": "https://www.tradingkey.com/news/transcripts/262214754-tradingkey"
+  },
+  {
+   "name": "ImmunityBio third-quarter 2026 release (Anktiva sales, label addition)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001326110/000132611026000097/ibrx-2026119x8kexhibit991.htm"
+  },
+  {
+   "name": "Lancet Oncology 2021: nadofaragene firadenovec Phase 3",
+   "date": "2021",
+   "url": "https://doi.org/10.1016/S1470-2045(20)30540-4"
+  },
+  {
+   "name": "Fierce Pharma on Adstiladrin (EUR 173 million in 2025, EUR 70 million in 2024; search extract, page refused access)",
+   "date": "2026",
+   "url": "https://www.fiercepharma.com/manufacturing/ferring-pharmaceuticals-launches-first-dtc-bladder-cancer-drug-adstiladrin"
+  },
+  {
+   "name": "Medicare payment limits, October 2026 (third-party copy; search extract, page refused access)",
+   "date": "2026.10",
+   "url": "https://hcpcs.codes/drugs/10-2026/?page=26"
+  },
+  {
+   "name": "UroToday: annual incidence of BCG-unresponsive disease, SUO 2026 (search extract, page refused access)",
+   "date": "2026.12",
+   "url": "https://www.urotoday.com/conference-highlights/suo-2026/suo-2026-bladder-cancer/173663-suo-2026-estimating-the-annual-incidence-of-bcg-unresponsive-non-muscle-invasive-bladder-cancer-in-the-united-states.html"
+  },
+  {
+   "name": "CG Oncology: BOND-003 Cohort C 24-month data",
+   "date": "2026.10.23",
+   "url": "https://cgoncology.com/wp-content/uploads/2026/10/NEAUA_2026_BOND-003_CohortC_Durable_24Mo_Outcomes_Podium.pdf"
+  },
+  {
+   "name": "CG Oncology release: filing now due by end of March 2027 (Finviz copy)",
+   "date": "2026.11.16",
+   "url": "https://finviz.com/news/423335/cg-oncology-reports-68-reduction-in-bladder-cancer-recurrence-risk-in-phase-3-pivot-006-trial"
+  },
+  {
+   "name": "Protara release: TARA-002 interim data (Finviz copy)",
+   "date": "2026.11.30",
+   "url": "https://finviz.com/news/427823/protara-reports-updated-interim-advanced-2-results-tara-002-demonstrates-a-landmark-43-complete-response-rate-at-12-months-in-bcg-unresponsive-nmibc"
+  },
+  {
+   "name": "FDA: approval of Inlexzo",
+   "date": "2025.09.09",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer"
+  },
+  {
+   "name": "FDA: approval of Anktiva",
+   "date": "2024.04.22",
+   "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-nogapendekin-alfa-inbakicept-pmln-bcg-unresponsive-non-muscle-invasive-bladder-cancer"
+  },
+  {
+   "name": "GEN StockWatch on the May 2026 share fall and the brokers' forecasts (news)",
+   "date": "2026.05.10",
+   "url": "https://www.genengnews.com/topics/cancer/stockwatch-engene-shares-crater-on-declines-in-complete-response-rates-to-bladder-cancer-therapy/"
+  },
+  {
+   "name": "StockAnalysis: ENGN price history (secondary source)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/engn/history/"
+  },
+  {
+   "name": "StockAnalysis: ENGN analyst ratings (secondary source)",
+   "date": "2026.12.21",
+   "url": "https://stockanalysis.com/stocks/engn/ratings/"
+  },
+  {
+   "name": "SEC EDGAR filing list for enGene, CIK 1980845",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1980845"
   }
  ],
- "_verified": false
+ "researchNotes": "Researched on 21 Dec 2026 to replace a single-pass record, from two fact files compiled that day from SEC filings, company releases, ClinicalTrials.gov and news, with the main figures opened again by an independent checker. sec.gov documents were read through a page-reading tool, not as raw text, and the discussion section of the 10-Q could not be opened. Model check (valuation date 2026.9, discount rate 12% because the company has no sales, tax 21%, price $1.96): detalimogene $98.0M ($199.9M if approval were certain) plus cash $245.8M less $27.7M = equity $316.1M, $4.49 a share (+129%). After costs $1.97 (+0%). Stress test $3.40 (+74%); stress test after costs $1.28 (-35%). Sensitivities (model value, then after costs): peak sales at half $3.40 and $1.28; at $350M $6.79 and $3.42; at the low patient count ($55M) $3.02 and $1.04; launch a year later, exclusivity unchanged, $4.23 and $1.80; odds 50% $4.13 and $1.74, 75% $5.03 and $2.31, approval certain $5.94 and $2.88; the plain base rate, 60%, is what the model uses; without the drug and its development $3.10 and $1.09; share kept 35% $4.01 and $1.66, 55% $4.97 and $2.27; discount rate 10.5% $4.77 and $2.11, 13.5% $4.25 and $1.85. Yearly spending 20% higher $1.65 after costs, 20% lower $2.29, with the raise unchanged. Raise at half the share price $1.44. No peak sales figure brings the model value down to the price, because cash less debt alone is $3.10. After costs the value is about level with the price: peak sales of about $170M or odds of about 60% make the two equal. With selling in the first two years on sale charged beyond what the margin allows, the value after costs is $1.38. At 12% of treatment starts ($210M) $5.00 and $2.29; at 8% ($140M) $4.11 and $1.72. On the last filed cash balance, $266.3M, $4.78 and $2.15. What the old record had wrong: the $25M of yearly spending covered overhead only, with nothing for the company's own scientists or for selling; the loan was at its book value; enrolment in three cohorts had stopped; and $260,000 a course was a full year of Adstiladrin. Where the figures differ from the tracker's other files: the CG Oncology record counts about 15,000 treated US patients a year at about $260,000 per patient-year, of whom cretostimogene gets 23%. That count includes papillary-only disease, which detalimogene's first filing does not cover, so I start from the 4,000 with carcinoma in situ in the tracker's bladder cancer comparison and allow 1.5 treatments each. My $260,000 is per patient started, at the time patients really stay on treatment, not per full year. The comparison file has Adstiladrin at about $75M, a 2024 figure; the 2025 figure used here is later, but it comes from a news extract. The Candidates tab's quick record is from the same first pass as the old record, which had 1,050 US patients at $260,000 for $300M, 50% odds and 55% kept; this record has 600 at $260,000 for $170M, 60% and 45%. Other published counts of US patients: about 20,000 (company slides), 20,000 to 40,000 (management, including later lines), 15,000 recurring after BCG (Johnson & Johnson). Counted once: outside trial, manufacturing and filing costs are in development and not in the spending; own staff, rent and overhead are in the spending; selling before launch is in the spending, and selling after launch is left to the drug's margin, as other checked records in the tracker do (the cash schedule behind the raise counts it, net of the gross profit on the first sales); the loan is in debt, and its repayment only in the cash schedule. Durability is charged in the odds (approval) and in the share (use), which are different risks. Development, $60M, my estimate of outside costs: manufacturing and clinical work ran at $9.1M in the latest quarter; $6M to the end of 2026, $32M in 2027, $17M in 2028 and $5M after, for follow-up, the rinse cohort, filing fees and commercial supply set-up. Launch in mid-2028: an application finished in June 2027 with priority review, which has not been granted, leads to about the end of February 2028, and a billing code follows later that year; approval in 2027 would need completion by about April. Not found: the annual report; any start of the application; Adstiladrin sales from Ferring itself; whether the loan's $35M part was claimed; savings from the job cuts; the exact royalty rate. The Medicare payment limits come from a third-party copy. Second check, 21 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the tracker's bladder cancer comparison and its CG Oncology record, and EDGAR's filing list, read again at 03:02 UTC on 22 Dec 2026, which still showed no annual report). Three inputs changed. Peak sales fell from $210M to $170M: 10% of treatment starts, 600 US patients a year, in place of 12% and 720. No source fixes the share. The draft's figure put the last of six drugs to arrive, the one with the lowest share of patients in response at 12 months among the bladder-instilled drugs, about level with what Anktiva sells today with longer responses; the pool of 6,000 starts and the $260,000 a patient are kept, because they agree with the tracker's CG Oncology record. The yearly spending fell from $83M to $60M. The draft also charged selling after launch, net of what the margin allows on the first sales (about $73M). The tracker's rule charges selling before launch and leaves selling after launch to the drug's margin, and other checked records do the same (for example Celldex, Bicycle and Avalo); that selling is spent only if the drug is approved, while the charge is not weighted by the odds. Own staff and overhead fell from $56M to $53M a year: the draft took $12M of stock pay off a midpoint that held about $15M. The raise, rebuilt on a cash schedule that still counts selling after launch, moved from $85M to $80M. With those changes: model value $5.00 to $4.49 a share; value after costs $1.68 to $1.97; stress test $3.66 to $3.40; stress test after costs $0.86 to $1.28. The two changes pull in opposite directions. With the draft's 12% share and the tracker's spending rule the value after costs would be $2.29, above the price; with 10% and selling after launch charged as the draft charged it, $1.38. The read is unchanged: after costs the value is about level with the price and every harsher reading is below it. Kept: cash of $245.8M, the company's preliminary figure for 31 Oct 2026, which is later and lower than the $266.3M of the last filed balance sheet; debt of $27.7M; 70.425M shares; the Phase 3 stage for a single-arm pivotal cohort; odds of 60% (four approvals in this disease on single-arm trials and no reported request for a randomised trial from the drugs filed since, against responses lasting a year in 24% of patients here and in about 36% and 42% for the two drugs approved since 2022); the 45% kept; launch in mid-2028; exclusivity to 2040.2 under the 12-year rule for biologics, which does not depend on the pending patents; $60M of development; other assets at zero; both grades. Not confirmed from a primary source: the audited year-end figures; Adstiladrin's sales; the Medicare payment limits; the patient counts; the savings from the job cuts and the outside costs of the October quarter; whether shares were sold under the at-the-market programme or the $35M loan part was claimed after 31 Jul 2026; the US status of the 2040 coating patent family; the discussion section of the 10-Q; and the exact wording of sec.gov documents, which were read through a summarising tool.",
+ "valueCase": {
+  "whyCheap": "On Thursday 7 May 2026 the shares fell 81% in a day, from $8.85 to $1.72, and to $1.50 the next day. The company had reported that 13% of patients in the pivotal cohort were in complete response at 12 months, that the six-month figure was 43% where it had been 62% in November 2025, and that the newest patients did worse than the earlier ones. Two brokers cut their peak sales forecasts to $350M. In June the company cut about half its staff. The November data were better (24% at 12 months): the shares rose from $1.67 on 10 Nov to $2.41 on 13 Nov, then fell 22% on 16 Nov, the day CG Oncology reported a strong trial (the link is my reading), and closed at $1.96 on 21 Dec. The market value of $136.8M is below cash less debt ($218.1M).",
+  "marketFears": [
+   "Weak durability in a field with four approved drugs and stronger ones coming",
+   "The cash is spent on a launch that never pays for itself",
+   "The FDA asks for more than one single-arm trial",
+   "New shares sold near $2"
+  ],
+  "closesGap": [
+   {
+    "event": "Annual report: audited cash and a dated runway",
+    "date": "2027-01-29"
+   },
+   {
+    "event": "Application completed (guided first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "Six-month rinse cohort data (mid-2027)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "FDA decision (my estimate, early 2028)",
+    "date": "2028-02-29"
+   }
+  ],
+  "trapRisks": [
+   "Approval alone does not pay for the launch: the drug has to sell enough to cover a sales force and overhead. At half the modelled sales the value after costs is $1.28, even at the same odds.",
+   "Selling in the first two years on sale runs about $78M ahead of what the model's margin allows on the first sales. The value after costs leaves that to the margin, as the tracker's rule does; charged as well, it is $1.38.",
+   "About $81M goes out in 2027 on my schedule, $1.15 a share, before the FDA decides.",
+   "Rivals with longer responses set what doctors and insurers expect.",
+   "The loan is secured on nearly everything the company owns."
+  ],
+  "financing": "Cash $245.8M at 31 Oct 2026 (preliminary; $266.3M at 31 Jul). Operating cash use was $78.3M in the nine months to 31 Jul 2026, and cash fell $20.5M in the next quarter. My schedule with no new money: $233M at the end of 2026, $152M at the end of 2027, $51M at the end of 2028, and nothing left by about mid-2029, as the loan falls due. The filed statement promises only 12 months. The older one, \"into the second half of 2028\", was made with twice the staff and is no longer repeated. The company would have to raise well before 2029, most likely around an approval. If it stopped now, about $171M would be left ($2.43 a share) after the loan, payables and accruals of $24.8M (as filed for 31 Jul 2026, when they still held $4.7M of severance) and lease payments of $11.5M, before severance and the cost of ending contracts and the trial, which are not disclosed. Each further quarter takes about $18M ($0.26 a share) off that: a stop at the end of March 2027 would leave about $151M ($2.14 a share). No such plan has been announced.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $316.1M, $4.49 a share against $1.96 (+129%), and $3.10 of it is cash less debt. After $60M a year of overhead, own staff and selling before launch to 2030.5, and a raise of $80M, it is $1.97 (+0%): about level with the price, and a margin this small is inside the error of a cost estimate. Every harsher reading is below the price: $1.38 if selling in the first two years on sale is charged beyond what the first sales can carry (about $78M, spent only on approval), and $1.28 with the stress test and the costs together ($3.40 under the stress test alone). So the shares are below the model value and below net cash, but not below what is left once the plan is paid for. The read turns on estimates: at 12% of treatment starts in place of 10% the value after costs is $2.29, at odds of 75% $2.31, with spending 20% higher $1.65. What the price says: if the company stopped today about $171M would be left ($2.43 a share) after the loan, the bills and the leases, before severance and closing costs. That is above the price, and each further quarter of spending takes about $0.26 a share off it. So the market prices the shares as cash that will mostly be spent, and gives the drug little beyond that. No stop is planned. What would change the read is a decision more than a model input: a partner that pays for the launch, a sale of the company, or a smaller plan."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "detalimogene, bladder-instilled non-viral gene therapy",
+  "reason": "One drug, not yet filed, with weak durability in a crowded field. Approval would bring 12 years of US biologic exclusivity, but that stops only copies, not better drugs. The granted core patents end in 2033 and 2034 and most later ones were pending when last reported. The delivery platform has no other drug in people.",
+  "exclusivityThrough": "2040",
+  "threats": [
+   "Longer-lasting rivals: Inlexzo, Anktiva, cretostimogene",
+   "Later patents are not granted",
+   "Money runs out before the launch pays for itself"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-21",
+  "checked": true,
+  "annualUSDm": 60,
+  "annualBasis": "Two parts. (1) Overhead and own staff, $53M a year: $41M in cash plus about $12M of stock pay. The cash figure, two ways. From the accounts: operating costs of $34.0M in the quarter to 31 Jul 2026, less $5.15M of severance, $7.8M of stock pay and $9.1M of outside manufacturing and clinical cost (in the drug's development) = $12.0M. From the fall in cash: $20.5M in the quarter to 31 Oct, less $4.7M of severance then unpaid (taken as all paid in the quarter), plus $1.6M of net interest received, less the same $9.1M = $8.4M. The first quarter is half before the June job cuts and the second after them; the midpoint is used, because the company has not given the savings: $41M a year. Stock pay was $4.4M in the July quarter without the part speeded up by the cuts; about $3M a quarter is assumed for half the staff. (2) Selling before launch, my estimate from the company's plan for 40 to 60 representatives: $8M in the second half of 2027 and $17M in the first half of 2028, $25M in all, or $6.9M a year over the 3.6 years. Total $60M. Not in this figure, by the tracker's rule: outside development ($60M, on the drug's line) and selling after launch, which is left to the drug's margin. That is light for a first launch with small sales: about $100M of selling in the first two years on sale, against the $22M that the margin allows on the modelled sales, leaves about $78M uncovered. It would be spent only if the drug is approved. Charged in full as well, the yearly figure would be $82M and the value after costs $1.38. The old record's $25M matched overhead alone ($25.7M a year without stock pay and severance).",
+  "untilYear": 2030.5,
+  "untilBasis": "Two years after the modelled launch of detalimogene (mid-2028), the only modelled drug. The model has $60M of sales in 2030, so the company would still not cover all its costs then: the charge is on the light side.",
+  "raiseUSDm": 80,
+  "raiseBasis": "A cash schedule from 31 Oct 2026 to mid-2030, 3.67 years. It counts all the cash the plan needs, including selling after launch, which the yearly figure leaves to the drug's margin. Own staff and overhead in cash $41M a year = $150M; selling $125M ($25M before launch and $100M after); development $60M; loan repayment $27.7M, counted here once; less $35M of gross profit on the first sales ($42M of sales less 15% for making the drug and the royalty) = $328M. Against $245.8M of cash the shortfall is $82M, entered as $80M. Loan interest and interest on the cash are taken to cancel out. The filed statement says only that the cash lasts at least 12 months from September 2026; on this schedule it lasts to about mid-2029 with no new money. The undrawn loan is not counted; if the $35M and $20M parts were drawn, less stock would be sold but the debt would rise by the same amount. At $1.96 the raise is 41M new shares, 0.6 times today's count. At half the price the value after costs is $1.44.",
+  "_checkNote": "Changed by the review of 21 Dec 2026: the yearly figure from $83M to $60M and the raise from $85M to $80M; the end year, 2030.5, follows the tracker's rule and is kept. The draft also charged selling after launch, net of what the margin allows on the first sales (about $73M of its $299M). The tracker's rule charges selling before launch and leaves selling after launch to the drug's margin, and other checked records do the same (for example Celldex, Bicycle and Avalo); that selling is spent only if the drug is approved, while this charge is not weighted by the odds. It is now out of the yearly figure and stays in the cash schedule behind the raise. Own staff and overhead fell from $56M to $53M: the draft took $12M of stock pay off a midpoint that held about $15M, so its cash figure was about $3M a year too high. Rebuilt from the same filed figures: $12.0M a quarter from the July accounts and $8.4M from the fall in cash to October, midpoint $41M a year in cash, plus $12M of stock pay. Checked and kept: the outside costs are on the drug's line and not here; the margin's allowance on the first sales is credited once; the loan is in debt and its repayment only in the cash schedule; the schedule runs out in about mid-2029, which fits the filed statement of at least 12 months from September 2026. Not confirmed: the savings from the June job cuts, how much severance was paid by 31 Oct 2026 and the outside costs of the October quarter; the annual report will show them. With selling after launch charged in full the value after costs would be $1.38."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-21",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "detalimogene-voraplasmid-high-risk-non-muscle-1",
+  "drug": "detalimogene voraplasmid",
+  "indication": "BCG-unresponsive bladder cancer with carcinoma in situ",
+  "evidence": "Single-arm pivotal cohort: 56% of 120 ever in complete response, 24% of 110 at 12 months, median response 10.1 months; 2% serious related events.",
+  "vsStandard": "About level with Adstiladrin, and behind Inlexzo, Anktiva and cretostimogene on durability, in separate trials.",
+  "mechanism": "The drug clears tumours in over half of patients, but most of the responses fade within a year.",
+  "path": "Application to start by the end of 2026 and finish in the first half of 2027; decision in 2027 on the company's view, about early 2028 on mine.",
+  "risk": "It may be approved and still be little used.",
+  "provesIt": {
+   "event": "FDA decision (my estimate, early 2028)",
+   "date": "2028-02-29"
+  }
+ }
 }

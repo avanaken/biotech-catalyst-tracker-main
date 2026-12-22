@@ -560,7 +560,7 @@ window.BT.opportunities = {
     "NCT06375993"
    ],
    "company": "Adicet Bio, Inc.",
-   "exchange": "Nasdaq",
+   "exchange": "NasdaqCM",
    "quick": null
   },
   {
