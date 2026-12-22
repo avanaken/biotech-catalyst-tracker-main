@@ -4520,7 +4520,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/srpt/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 75,
     "picked": false,
