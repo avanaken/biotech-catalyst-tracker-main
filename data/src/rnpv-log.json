@@ -2283,15 +2283,26 @@
   },
   {
    "date": "2026-12-21",
-   "builtAt": "2026-12-21T22:15:24.861Z",
+   "builtAt": "2026-12-22T00:52:30.883Z",
    "checked": [
-    "ARCT"
+    "ARCT",
+    "MLYS",
+    "AUTL",
+    "ANIP",
+    "ALKS",
+    "PRAX",
+    "VKTX",
+    "ADAG",
+    "IMCR",
+    "PVLA",
+    "EDIT",
+    "TVTX"
    ],
-   "summary": "Full review of Arcturus on request: the single-pass record of 15 Dec was rewritten from three fact files and reviewed in Fable. Model value $16.17 to $6.82 a share against $8.26; $2.66 after costs.",
+   "summary": "Full review of Arcturus on request: the single-pass record of 15 Dec was rewritten from three fact files and reviewed in Fable. Model value $16.17 to $6.82 a share against $8.26; $2.66 after costs. Later the same day: The evening run: the FDA approved Mineralys's lorundrostat (Lohypto) a day before its PDUFA date, lifting the model value from $20.00 to $21.25 a share, and Autolus's preliminary 2026 revenue of about $160M raised the AUCATZYL sales rate. The two are unrelated.",
    "totals": {
-    "companies": 1,
-    "assets": 3,
-    "up": 0,
+    "companies": 3,
+    "assets": 5,
+    "up": 2,
     "down": 1
    },
    "companies": [
@@ -2505,6 +2516,104 @@
       {
        "title": "Arcturus Q3 2026 results release (8-K Exhibit 99.1)",
        "url": "https://www.sec.gov/Archives/edgar/data/1768224/000119380526001439/e665874_ex99-1.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "AUTL",
+     "name": "Autolus Therapeutics plc",
+     "perShareOld": 0.13,
+     "perShareNew": 0.14,
+     "deltaPerShare": 0.01,
+     "deltaPct": 11.1,
+     "pipelineOldM": 154.6,
+     "pipelineNewM": 158.4,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "obe-cel-adult-b-all",
+       "drug": "obecabtagene autoleucel (obe-cel)",
+       "indication": "Adults with relapsed or refractory B-cell precursor acute lymphoblastic leukaemia (US label 18 and over; UK 18 and over; EU 26 and over, not launched)",
+       "rNPVOldM": 204.2,
+       "rNPVNewM": 208,
+       "deltaM": 3.8,
+       "added": false,
+       "inputs": [
+        {
+         "field": "current annual sales ($M)",
+         "old": 165,
+         "new": 188
+        }
+       ],
+       "why": "Current annual sales $165M to $188M (implied Q4 of about $46.9M times four, from a preliminary figure).",
+       "sources": [
+        {
+         "title": "Autolus release, 21 Dec 2026",
+         "url": "https://autolus.gcs-web.com/news-releases/news-release-details/autolus-therapeutics-reports-anticipated-full-year-2026"
+        }
+       ]
+      }
+     ],
+     "why": "Autolus expects unaudited 2026 AUCATZYL net revenue of about $160M. Less $113.1M in the first three quarters, the implied fourth quarter is about $46.9M; times four, current annual sales $165M to $188M. Peak sales unchanged.",
+     "sources": [
+      {
+       "title": "Autolus Therapeutics Reports Anticipated Full-Year 2026 AUCATZYL Revenue, 21 Dec 2026",
+       "url": "https://autolus.gcs-web.com/news-releases/news-release-details/autolus-therapeutics-reports-anticipated-full-year-2026"
+      }
+     ]
+    },
+    {
+     "ticker": "MLYS",
+     "name": "Mineralys Therapeutics, Inc.",
+     "perShareOld": 20,
+     "perShareNew": 21.25,
+     "deltaPerShare": 1.25,
+     "deltaPct": 6.2,
+     "pipelineOldM": 1309.4,
+     "pipelineNewM": 1423.7,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "lorundrostat-hypertension",
+       "drug": "lorundrostat",
+       "indication": "Hypertension in adults, in combination with other antihypertensive drugs (uncontrolled and treatment-resistant hypertension)",
+       "rNPVOldM": 1309.4,
+       "rNPVNewM": 1423.7,
+       "deltaM": 114.3,
+       "added": false,
+       "inputs": [
+        {
+         "field": "stage",
+         "old": "Filed",
+         "new": "Approved"
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 92,
+         "new": 100
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 92,
+         "new": 100
+        }
+       ],
+       "why": "Approved 21 Dec 2026, cleared the bar on file (on time, broad indication, labelled down to an eGFR of 30); stage Approved, approval odds 92% to 100%.",
+       "sources": [
+        {
+         "title": "Mineralys press release, 21 Dec 2026",
+         "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
+        }
+       ]
+      }
+     ],
+     "why": "The FDA approved lorundrostat as Lohypto on 21 Dec 2026 for adults with hypertension not adequately controlled, in combination with other drugs. Stage Filed to Approved, odds 92% to 100%; peak sales and launch year unchanged (the label matches the file; availability guided for early January 2027).",
+     "sources": [
+      {
+       "title": "FDA Approves Mineralys Therapeutics' Lohypto (lorundrostat), press release, 21 Dec 2026",
+       "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
       }
      ]
     }

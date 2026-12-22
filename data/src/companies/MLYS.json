@@ -65,19 +65,6 @@
    "sourceUrl": "https://icer.org/assessment/hypertension-2026/"
   },
   {
-   "date": "2026-12-22",
-   "windowEnd": "2026-12-22",
-   "dateLabel": "22 Dec 2026",
-   "certainty": "fixed",
-   "event": "FDA decision (PDUFA target date) on the lorundrostat NDA for hypertension in combination with other antihypertensive drugs",
-   "assetId": "lorundrostat-hypertension",
-   "type": "FDA decision",
-   "importance": "high",
-   "posPct": 92,
-   "winLooksLike": "On-time approval with no boxed warning and an indication as broad as Baxfendy's. Upside: kidney-function language down to an eGFR of 30, Advance-HTN alongside Launch-HTN in the clinical studies section, and no outcomes-trial requirement.",
-   "sourceUrl": "https://ir.mineralystx.com/news-events/press-releases/detail/127/mineralys-therapeutics-reports-third-quarter-2026-financial"
-  },
-  {
    "date": "2027-02-09",
    "windowEnd": "2027-02-12",
    "dateLabel": "Early February 2027 (estimate; AstraZeneca reported FY2025 on 10 Feb 2026)",
@@ -91,17 +78,17 @@
    "sourceUrl": "https://www.astrazeneca.com/investor-relations/results-and-presentations.html"
   },
   {
-   "date": "2027-02-15",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027 (estimate; company says 2027, as soon as possible after approval)",
-   "certainty": "estimated",
+   "date": "2027-01-04",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "Early January 2027 (company guidance, 21 Dec 2026)",
+   "certainty": "guided",
    "event": "US commercial launch of lorundrostat with disclosure of list price, access strategy and launch metrics",
    "assetId": "lorundrostat-hypertension",
    "type": "Launch",
    "importance": "medium",
    "posPct": 75,
    "winLooksLike": "Product in pharmacies within about eight weeks of approval, a list price near Baxfendy's $10,950 a year, and early payer policies that mirror Baxfendy's look-back on two or three prior drugs.",
-   "sourceUrl": "https://stockanalysis.com/stocks/mlys/transcripts/793461-stifel-2026-healthcare-conference-2026/"
+   "sourceUrl": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
   },
   {
    "date": "2027-02-25",
@@ -238,14 +225,14 @@
   {
    "id": "lorundrostat-hypertension",
    "drug": "lorundrostat",
-   "brand": "",
+   "brand": "Lohypto",
    "codes": "MT-4129, MLS-101",
    "indication": "Hypertension in adults, in combination with other antihypertensive drugs (uncontrolled and treatment-resistant hypertension)",
    "modality": "small molecule",
    "target": "Aldosterone synthase (CYP11B2)",
    "mechanism": "Oral once-daily selective inhibitor of aldosterone synthase that lowers aldosterone production, reducing sodium and water retention and blood pressure.",
-   "stage": "Filed",
-   "stageDetail": "NDA submitted 22 December 2025, acceptance announced 9 March 2026, PDUFA target date 22 December 2026. The 4 November 2026 10-Q says an advisory committee is not currently anticipated, and on 10 November 2026 the CEO said label discussions with the FDA were under way.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA on 21 December 2026 as Lohypto (lorundrostat) 25 mg and 50 mg tablets, in combination with other antihypertensive medications, for adults whose hypertension is not adequately controlled; the company says it is the only approved aldosterone synthase inhibitor labelled down to an eGFR of 30 mL/min/1.73 m². US commercial availability expected in early January 2027 (company release, 21 Dec 2026). NDA submitted 22 December 2025, accepted 9 March 2026.",
    "designations": "None disclosed; standard review. Five-year new chemical entity exclusivity expected on approval.",
    "rights": "Mineralys owns worldwide rights. Tanabe Pharma assigned the patents and know-how on 27 October 2026 after a $200M royalty buyout in June 2026; Tanabe keeps a right of first negotiation for Japan and is owed up to $255M of commercial milestones plus up to $10M for a second indication. No commercial partner; management says it will not launch outside the US on its own.",
    "econType": "mixed",
@@ -260,15 +247,15 @@
    "loeBasis": "Estimate. The 10-K gives nominal expiries of 2035 to about 2042 for the patents licensed from Tanabe (now assigned) and does not say which is the composition patent. I assume composition expiry in 2035 plus about 3.25 years of patent term extension: half of the US testing period (first US trial started July 2021, NDA December 2025) plus the 12-month review. The legal maximum (five years, capped at 14 years after approval) would give 2040. Later formulation and method patents (to 2042 to 2046) are upside. Five-year regulatory exclusivity ends in late 2031.",
    "remainingDevCostUSDm": 5,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 92,
-   "posApprovalPct": 92,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
    "posBaseRatePct": 90,
    "posRationale": "Base rate for filed applications is about 90%. Adjusted up for two positive pivotal trials on the accepted blood-pressure endpoint, 48-week extension data with no new safety findings, no planned advisory committee, label discussions under way, and the 2026 approval of same-class baxdrostat with no boxed warning or contraindications. Held back by a second pivotal trial that was a 285-patient Phase 2, a single third-party manufacturer with undisclosed inspection status, and the company's own warning about FDA staffing or shutdown delays.",
    "keyTrial": "Launch-HTN (Phase 3, n=1,083, randomized double-blind, lorundrostat 50 mg or 50 to 100 mg vs placebo for 12 weeks on top of two to five antihypertensives) and Advance-HTN (pivotal Phase 2, n=285, vs placebo on a standardized regimen, 24-hour ambulatory endpoint). Transform-HTN open-label extension (632 Launch-HTN patients) supplies 48-week data.",
    "efficacy": "Launch-HTN: automated office systolic pressure fell 16.9 mmHg on 50 mg vs 7.9 mmHg on placebo at week 6 (difference -9.1 mmHg, 95% CI -13.3 to -4.9, P<0.001); the week 12 difference was -11.6 mmHg (p<0.0001) and 46% reached below 130 mmHg. Advance-HTN: 24-hour ambulatory systolic pressure fell 15.4 mmHg at week 12, -7.9 mmHg vs placebo (97.5% CI -13.3 to -2.6, p=0.001). Transform-HTN: -17.8 mmHg at week 48 (n=504) with 56% below 130 mmHg.",
    "safety": "Launch-HTN: potassium above 6.0 mmol/L at scheduled visits in 1.1% (50 mg) and 1.5% (50 to 100 mg), confirmed on repeat in 0.6% and 1.1%; serious adverse events 2.2% and 0.7% vs 3.0% on placebo; 0.37% stopped for hyperkalemia. Advance-HTN: potassium above 6.0 in 5.3% and 7.4% (confirmed 2.1% and 3.2%) vs none on placebo; serious adverse events 6.4% and 8.4% vs 2.1%. Transform-HTN over 48 weeks: 5.9% stopped for adverse events (1.6% for hyperkalemia) and 5.1% had a dose reduction, interruption or discontinuation for hyperkalemia. Hyponatremia and an early eGFR decline also occur. No clinical hold disclosed.",
    "evidenceGaps": "No cardiovascular or kidney outcomes trial and none planned. No head-to-head data against baxdrostat or spironolactone; cross-trial potassium comparisons use different definitions. Placebo-controlled exposure is limited to 12 weeks. Kidney disease data come from a 59-patient, four-week crossover trial (Explore-CKD). The sleep apnea trial missed its apnea endpoint.",
-   "nextCatalyst": "FDA decision on 22 December 2026 (PDUFA target date).",
+   "nextCatalyst": "US commercial availability in early January 2027 (company release, 21 Dec 2026).",
    "competition": "AstraZeneca launched Baxfendy (baxdrostat) in the US in Q2 2026 at a list price of $10,950 a year; it sold $9M in Q3 2026, its first full quarter, with about 12,000 patient starts. Its label shows -9.8 mmHg placebo-adjusted at week 12 on 2 mg, hyperkalemia in 10.2% vs 2.5% on placebo, and no data for starting below an eGFR of 45. Lorundrostat shows a similar or slightly larger blood pressure effect and a shorter half-life but arrives about nine months later against a far larger salesforce; ICER rated both drugs \"promising but inconclusive\" against generic spironolactone. Boehringer Ingelheim's vicadrostat is in Phase 3 outcome trials with empagliflozin.",
    "categoryName": "Hypertension: aldosterone synthase inhibitors and other add-on agents for uncontrolled or resistant hypertension",
    "categoryArea": "Cardiovascular",
@@ -364,6 +351,11 @@
      "name": "ClinicalTrials.gov: lorundrostat studies (accessed 25 Nov 2026)",
      "date": "2026.11.25",
      "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=lorundrostat&pageSize=30&fields=NCTId,BriefTitle,OverallStatus,Phase,EnrollmentCount,PrimaryCompletionDate,CompletionDate,StartDate,LeadSponsorName,Condition"
+    },
+    {
+     "name": "FDA approval of Lohypto (lorundrostat), Mineralys press release",
+     "date": "2026.12.21",
+     "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
     }
    ]
   }
@@ -458,9 +450,14 @@
    "name": "stockanalysis.com MLYS quote page (52-week range $13.57 to $43.89, UBS target cut, no news after 8 Nov)",
    "date": "2026-11-27",
    "url": "https://stockanalysis.com/stocks/mlys/"
+  },
+  {
+   "name": "FDA approves Lohypto (lorundrostat), Mineralys press release",
+   "date": "2026.12.21",
+   "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
   }
  ],
- "researchNotes": "Model check: the draft inputs gave about $23.50 per diluted share, 53% above the $15.41 price. Three input corrections lower that to about $20 (rNPV about $1.3B, equity value about $1.85B, 30% above the price): loss of exclusivity moved from 2040 to 2038.5, peak sales cut from $1,400M to $1,300M on a 50% gross-to-net assumption against the verified $10,950 list price, and margin cut from 41% to 39% for Tanabe milestones. The rest of the gap stays open. The model applies a steady-state margin from the first dollar of sales, while operating expenses already run at $60M a quarter before launch; I estimate launch-phase losses of roughly $500M in present value (my estimate, not a model input), about $5 to $6 per share. The market also appears to price a slow class ramp after Baxfendy's $9M first full quarter and ICER's low price benchmark. Analyst targets ($43.56 mean) sit far above both figures.\n\nShare price fall: the two largest daily declines (14.4% on 30 Oct and 14.5% on 2 Nov 2026, $21.24 to $15.55) came before the Q3 results of 4 Nov. They follow ICER's 29 Oct public meeting and AstraZeneca's 30 Oct results showing $9M of Baxfendy sales. The link is my inference from timing; I found no article stating the cause. The draft's Q3 EPS consensus of -$0.54 is unverified (reported EPS was -$0.64) and the 52-week low of $13.57 came after the results.\n\nUnverified or partly verified: (1) Baxfendy's exact approval date; DailyMed shows initial US approval in 2026 and AstraZeneca reports a Q2 2026 US launch. (2) Patent detail: the 10-K gives only a 2035 to about 2042 range; the composition expiry year and the patent term extension length are my estimates, and the loss-of-exclusivity year could fall anywhere from 2038 to 2040. (3) Option dilution: the 10-Q gives no strike prices, so the 1.2M net option shares are an estimate (range 1.0M to 1.3M). (4) Launch month, salesforce size, list price and gross-to-net are not disclosed; management will guide after approval. (5) The Tanabe milestone due at first commercial sale is not broken out. (6) The \"early 2027\" guideline update is one management comment (Wells Fargo conference, 9 Sep 2026). (7) The JAMA Launch-HTN paper has an erratum dated 10 Feb 2026 that I did not review. (8) No consensus peak sales figure was found. (9) Earnings dates in 2027 and 2028, the AstraZeneca results date and the Medicare formulary date are inferred from prior-year patterns. (10) The draft's 2-to-1 physician preference for lorundrostat over baxdrostat: the November 2026 deck text confirms a company-commissioned survey of 102 physicians (Sept 2025) but I could not confirm the ratio. (11) Manufacturing inspection status is not disclosed.\n\nSource conflicts: (a) Launch-HTN serious adverse events are 2.2% (50 mg) vs 3.0% (placebo) in the 10-K results section but 2.4% vs 3.3% in the 10-K overview and the deck; I use the results section. (b) Advance-HTN placebo serious adverse events are 2.1% in the 10-K and appear as 3.2% in the deck; the 10-K is used. (c) Advance-HTN potassium above 6.0 mmol/L is 5% and 7% in the NEJM abstract (scheduled visits) and 2.1% and 3.2% after repeat testing per the 10-K; both are shown. (d) Explore-CKD enrolment is 60 on ClinicalTrials.gov and 59 randomized in company documents. (e) Share counts: 10-Q cover 88,557,097; the deck shows 89,106,852 including pre-funded warrants; Finviz shows 88.53M.\n\nSource access: filings were read from ir.mineralystx.com copies and the EDGAR filing index; the company events page returned 404. Transcripts were read through page summaries, so short quotes should be checked before publication.\n\nPrograms folded in, not modelled separately: hypertension with chronic kidney disease (Explore-CKD Phase 2, n=59, four weeks: -7.5 mmHg vs placebo, p=0.0024; albuminuria down 30.5% from baseline and 25.6% vs placebo; published in Kidney International, Oct 2026) and with obstructive sleep apnea (Explore-OSA Phase 2, n=48: no effect on the apnea-hypopnea index; blood pressure fell). Management is evaluating further studies, has ruled out a 5,000 to 10,000 patient outcomes trial and has announced no new trial, so there are no company clinical readouts in the window; Transform-HTN completes in May 2027 per ClinicalTrials.gov. Undated events that could matter: an ex-US partnership, a sale of the company, an equity raise, and AstraZeneca's baxdrostat plus dapagliflozin kidney trial (primary completion Feb 2028). Other: director Derek DiRocco resigns from the board on 31 Dec 2026; a fireside chat at the Evercore conference is set for 1 Dec 2026.",
+ "researchNotes": "Model check: the draft inputs gave about $23.50 per diluted share, 53% above the $15.41 price. Three input corrections lower that to about $20 (rNPV about $1.3B, equity value about $1.85B, 30% above the price): loss of exclusivity moved from 2040 to 2038.5, peak sales cut from $1,400M to $1,300M on a 50% gross-to-net assumption against the verified $10,950 list price, and margin cut from 41% to 39% for Tanabe milestones. The rest of the gap stays open. The model applies a steady-state margin from the first dollar of sales, while operating expenses already run at $60M a quarter before launch; I estimate launch-phase losses of roughly $500M in present value (my estimate, not a model input), about $5 to $6 per share. The market also appears to price a slow class ramp after Baxfendy's $9M first full quarter and ICER's low price benchmark. Analyst targets ($43.56 mean) sit far above both figures.\n\nShare price fall: the two largest daily declines (14.4% on 30 Oct and 14.5% on 2 Nov 2026, $21.24 to $15.55) came before the Q3 results of 4 Nov. They follow ICER's 29 Oct public meeting and AstraZeneca's 30 Oct results showing $9M of Baxfendy sales. The link is my inference from timing; I found no article stating the cause. The draft's Q3 EPS consensus of -$0.54 is unverified (reported EPS was -$0.64) and the 52-week low of $13.57 came after the results.\n\nUnverified or partly verified: (1) Baxfendy's exact approval date; DailyMed shows initial US approval in 2026 and AstraZeneca reports a Q2 2026 US launch. (2) Patent detail: the 10-K gives only a 2035 to about 2042 range; the composition expiry year and the patent term extension length are my estimates, and the loss-of-exclusivity year could fall anywhere from 2038 to 2040. (3) Option dilution: the 10-Q gives no strike prices, so the 1.2M net option shares are an estimate (range 1.0M to 1.3M). (4) Launch month, salesforce size, list price and gross-to-net are not disclosed; management will guide after approval. (5) The Tanabe milestone due at first commercial sale is not broken out. (6) The \"early 2027\" guideline update is one management comment (Wells Fargo conference, 9 Sep 2026). (7) The JAMA Launch-HTN paper has an erratum dated 10 Feb 2026 that I did not review. (8) No consensus peak sales figure was found. (9) Earnings dates in 2027 and 2028, the AstraZeneca results date and the Medicare formulary date are inferred from prior-year patterns. (10) The draft's 2-to-1 physician preference for lorundrostat over baxdrostat: the November 2026 deck text confirms a company-commissioned survey of 102 physicians (Sept 2025) but I could not confirm the ratio. (11) Manufacturing inspection status is not disclosed.\n\nSource conflicts: (a) Launch-HTN serious adverse events are 2.2% (50 mg) vs 3.0% (placebo) in the 10-K results section but 2.4% vs 3.3% in the 10-K overview and the deck; I use the results section. (b) Advance-HTN placebo serious adverse events are 2.1% in the 10-K and appear as 3.2% in the deck; the 10-K is used. (c) Advance-HTN potassium above 6.0 mmol/L is 5% and 7% in the NEJM abstract (scheduled visits) and 2.1% and 3.2% after repeat testing per the 10-K; both are shown. (d) Explore-CKD enrolment is 60 on ClinicalTrials.gov and 59 randomized in company documents. (e) Share counts: 10-Q cover 88,557,097; the deck shows 89,106,852 including pre-funded warrants; Finviz shows 88.53M.\n\nSource access: filings were read from ir.mineralystx.com copies and the EDGAR filing index; the company events page returned 404. Transcripts were read through page summaries, so short quotes should be checked before publication.\n\nPrograms folded in, not modelled separately: hypertension with chronic kidney disease (Explore-CKD Phase 2, n=59, four weeks: -7.5 mmHg vs placebo, p=0.0024; albuminuria down 30.5% from baseline and 25.6% vs placebo; published in Kidney International, Oct 2026) and with obstructive sleep apnea (Explore-OSA Phase 2, n=48: no effect on the apnea-hypopnea index; blood pressure fell). Management is evaluating further studies, has ruled out a 5,000 to 10,000 patient outcomes trial and has announced no new trial, so there are no company clinical readouts in the window; Transform-HTN completes in May 2027 per ClinicalTrials.gov. Undated events that could matter: an ex-US partnership, a sale of the company, an equity raise, and AstraZeneca's baxdrostat plus dapagliflozin kidney trial (primary completion Feb 2028). Other: director Derek DiRocco resigns from the board on 31 Dec 2026; a fireside chat at the Evercore conference is set for 1 Dec 2026. Daily update 21 Dec 2026: the FDA approved lorundrostat as Lohypto on 21 Dec 2026, a day before the PDUFA date, for adults with hypertension not adequately controlled on other drugs, in combination with them; this cleared the bar on file (on time, as broad as Baxfendy, with labelling down to an eGFR of 30; boxed warning not stated in the release). Stage Filed to Approved, odds 92% to 100%; launch year 2027.2 and peak sales left as they were (the label matches the indication the file assumes; availability guided for early January 2027). The FDA-decision catalyst is removed and the launch catalyst dated early January 2027 (Mineralys release, 21 Dec 2026).",
  "_verified": true,
  "valueCase": {
   "whyCheap": "The stock fell 27% in two sessions (14.4% on 30 Oct, 14.5% on 2 Nov 2026; $21.24 to $15.55), after ICER's 29 Oct public meeting on its 1 Oct benchmark of $760 to $1,600 a year for lorundrostat and AstraZeneca's 30 Oct report of only $9M of Baxfendy sales in its first full quarter. It then hit $13.66 on 20 Nov and closed $15.31 on 27 Nov, 65% below its 52-week high; the timing link to ICER and AstraZeneca is an inference, since no article gives a cause. The market is pricing a slow, rebate-heavy launch by a single-product company that arrives second (PDUFA 22 Dec 2026, no advisory committee planned, so approval failure is not the issue), while carrying a financing overhang: $187.2M of a $300M at-the-market (ATM) program is still open, an S-3 shelf is on file, and quarterly operating expenses have risen to $60.1M. The model's $20 also charges no corporate overhead, so part of the 30% gap is the model, not the market.",
