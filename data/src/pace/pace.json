@@ -167,12 +167,13 @@
   },
   {
    "ticker": "ACAD",
-   "read": "Covered near today's sales",
-   "tone": "good",
-   "readDate": "2026-12-13",
-   "why": "The price needs Nuplazid about where it is and Daybue a little higher. Daybue grew 39% in a year.",
+   "read": "On pace, but past the model's peaks",
+   "tone": "mid",
+   "readDate": "2026-12-22",
+   "why": "Daybue grew 39% in a year and Nuplazid 14%. Since the record's full review of 22 Dec 2026, though, the value after costs is below the price even at the peak sales the model assumes ($825M a year for Nuplazid and $750M for Daybue), so the price needs both drugs to pass those peaks: Nuplazid by a little, Daybue by more. At the pace of the past year both would get there by late 2028.",
    "watch": [
-    "If generic Nuplazid arrives in October 2030 (the patent appeal was argued on 9 November 2026), the price needed Nuplazid at about $829M and Daybue at about $678M on 13 December.",
+    "The record counts Nuplazid's protection to mid-2031: even odds between generic capsules in October 2030, if the capsule patent falls on the appeal argued on 9 November 2026, and a settled generic in April 2032.",
+    "The value after costs is about 9% below the price, a margin thinner than the spread between the cost bases the record gives ($13.44 to $17.87 a share), so this reading is not firm.",
     "In November the company cut the top end of its 2026 Nuplazid guidance and raised Daybue's."
    ],
    "fixedCosts": null,
@@ -390,11 +391,12 @@
   },
   {
    "ticker": "URGN",
-   "read": "Ahead of what the price needs",
-   "tone": "good",
-   "readDate": "2026-12-13",
-   "why": "Zusduri has added about $17M a quarter. At that pace it reaches what the price needs years before the model's date.",
+   "read": "On pace, but past the model's peak",
+   "tone": "mid",
+   "readDate": "2026-12-22",
+   "why": "Zusduri has added about $17M a quarter. At that pace it reaches what the price needs in about two years. Since the record's full review of 22 Dec 2026, though, what the price needs is above the peak sales the model assumes for Zusduri ($650M a year, from $700M), so the price counts on sales beyond the model's peak.",
    "watch": [
+    "The review counts Zusduri's protection from copies to late 2033, from 2038: it gives one-in-three odds that the 2044 patent holds, and otherwise a generic from January 2031. The result turns on those odds.",
     "Receivables rose from $33.1M to $117.3M during 2026, against third-quarter revenue of $89.0M.",
     "Jelmyto is 18% below a year ago and its 2026 guidance was cut to about $90M. The model holds it flat.",
     "Zusduri's growth from one quarter to the next slowed from 72% to 35%."
@@ -562,13 +564,14 @@
   },
   {
    "ticker": "PGEN",
-   "read": "Ahead, but growth is slowing",
+   "read": "Sales above the model's long-run level",
    "tone": "mid",
-   "readDate": "2026-12-13",
-   "why": "Papzimeos added $18M, $32M and $20M in its last three quarters. At that pace it reaches what the price needs well before the model's date.",
+   "readDate": "2026-12-22",
+   "why": "Papzimeos added $18M, $32M and $20M in its last three quarters, and its yearly rate is already above the level the model settles at ($250M). Since the record's full review of 22 Dec 2026 the model treats it as a one-time treatment working through the adults who already have the disease: sales of about $410M in 2027 and $430M in 2028, then a fall. On that path the value does not rise from today's sales, so no share of it is solved here. The record's own sum puts the level of yearly sales that matches the price at about $575M.",
    "watch": [
+    "The pace of new patients is the figure to watch: roughly 200 started in the 12 weeks to 4 November 2026, about 900 a year, and the model has more than 1,000 a year starting on Papzimeos in 2027 and 2028.",
     "Growth from one quarter to the next slowed from 146% to 37%.",
-    "A rival, Inovio's VOCERYQ, was approved on 30 October 2026.",
+    "A rival, Inovio's VOCERYQ, was approved on 30 October 2026. The model gives it 15% of the patients who start treatment in 2027, 25% in 2028 and 35% after.",
     "Receivables were $96.5M against third-quarter sales of $72.9M."
    ],
    "fixedCosts": null,
@@ -1132,22 +1135,14 @@
    "ticker": "SPRY",
    "read": "Not supported by the pace",
    "tone": "weak",
-   "readDate": "2026-12-13",
-   "why": "neffy's third quarter was 7% above the same quarter a year before, and the price needs sales to more than triple.",
+   "readDate": "2026-12-22",
+   "why": "neffy's third quarter was 7% above the same quarter a year before. Since the record's full review of 22 Dec 2026 the model's US peak is $250M a year, and even at that level the value after costs is far below the price: the price needs more sales than the model holds.",
    "watch": [
     "Sales swing by quarter: $31.3M in the third quarter of 2025, then $20.3M and $17.5M, with no reason given. The last four quarters total $97M, below the $134M used as today's sales.",
-    "Costs are held at the record's own figures, so slower sales would also mean larger losses and more new shares than counted here.",
-    "Lupin and Cipla have filed to sell generic versions, and the company has sued both."
+    "The costs do not move with sales here, so slower sales would also mean larger losses than counted. The record's own sum, which works the cost charge and the raise again at each level of sales, puts the US sales that match the price at about $540M a year.",
+    "Lupin and Cipla have filed to sell generic versions, and the company has sued both. The record gives 35% odds to copies from 2030."
    ],
-   "fixedCosts": {
-    "offUSDm": 310.2,
-    "raiseUSDm": 75,
-    "newSharesM": 24.2,
-    "modelPerShare": 8.19,
-    "sharesM": 102.3,
-    "date": "2026-11-29",
-    "basis": "The record's own figures: $75.2M owed to ALK, $235M of losses while sales build, and $75M raised by selling 24.2M shares at $3.10."
-   },
+   "fixedCosts": null,
    "alt": null,
    "lines": [
     {

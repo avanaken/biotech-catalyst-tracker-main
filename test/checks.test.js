@@ -72,8 +72,11 @@ test('need: every sales pace company solves to its share price', () => {
   for (const pc of pace.companies) {
     const c = company(pc.ticker), n = Pace.need(c, {}, pc.fixedCosts);
     assert.ok(n, pc.ticker);
-    assert.ok(n.full > n.flat, pc.ticker + ': value rises with sales');
-    assert.ok(['covered', 'needs-growth', 'above-model', 'beyond'].includes(n.status), pc.ticker + ' ' + n.status);
+    // The value rises with sales, except where the model has a drug's sales settling below today's (a one-time treatment working
+    // through its existing patients, as Precigen's record has had Papzimeos since 22 Dec 2026): then no share is solved.
+    if (n.status === 'no-rise') assert.ok(n.lines.some((m) => m.modelPeak < m.now), pc.ticker + ': the value falls along the path only where a modelled peak is below today\'s sales');
+    else assert.ok(n.full > n.flat, pc.ticker + ': value rises with sales');
+    assert.ok(['covered', 'needs-growth', 'above-model', 'beyond', 'no-rise'].includes(n.status), pc.ticker + ' ' + n.status);
     assert.equal(n.basis, pc.fixedCosts ? 'fixed' : 'spending', pc.ticker + ': costs are counted');
     if (n.status === 'needs-growth') {
       assert.ok(n.share > 0 && n.share <= 1, pc.ticker);
@@ -102,15 +105,15 @@ test('need: at the model\'s sales the value is the tracker\'s own value after co
     // A hand-built value after costs cannot be re-priced and keeps its date. The cost figures are the record's own, so on the
     // model value and share count they were worked from they must rebuild its headline. Today's model is left out of this on
     // purpose: the nightly update moves it and the headline stays.
-    // Fixed figures are only for a record with no spending estimate of its own (Syndax and Vera had them until their full
-    // reviews of 22 Dec 2026 gave each record one).
+    // Fixed figures are only for a record with no spending estimate of its own (Syndax, Vera and ARS had them until their full
+    // reviews of 22 Dec 2026 gave each record one; Ardelyx still has them).
     assert.ok(!c.spending, pc.ticker + ': a record with a spending estimate uses it, not fixed cost figures');
     near(Pace.fixedAt(f), c.gapCase.valueAfterCosts, 0.06, pc.ticker);
   }
 });
 
 test('need: a model that has moved since the fixed cost figures were worked out is flagged, and no figure changes', () => {
-  const pc = pace.companies.find((x) => x.ticker === 'SPRY'), c = company('SPRY'), now = RNPV.valueCompany(c, {}).perShare;
+  const pc = pace.companies.find((x) => x.ticker === 'ARDX'), c = company('ARDX'), now = RNPV.valueCompany(c, {}).perShare;
   const at = (modelPerShare) => Pace.need(c, {}, Object.assign({}, pc.fixedCosts, { modelPerShare }));
   assert.equal(at(now).moved, false);
   assert.equal(at(now - 0.04).moved, false);   // under five cents a share is rounding
@@ -130,9 +133,9 @@ test('the build refuses fixed cost figures that do not say what they were worked
   const write = () => fs.writeFileSync(path.join(dir, 'pace/pace.json'), JSON.stringify(d));
   write();
   assert.doesNotThrow(() => buildPace(dir));
-  delete d.companies.find((x) => x.ticker === 'SPRY').fixedCosts.modelPerShare;
+  delete d.companies.find((x) => x.ticker === 'ARDX').fixedCosts.modelPerShare;
   write();
-  assert.throws(() => buildPace(dir), /SPRY: fixedCosts needs modelPerShare and sharesM/);
+  assert.throws(() => buildPace(dir), /ARDX: fixedCosts needs modelPerShare and sharesM/);
   fs.rmSync(dir, { recursive: true, force: true });
 });
 
