@@ -14,10 +14,10 @@
   "price": 2.23,
   "priceDate": "2026-12-14",
   "marketCapUSDm": 668.17,
-  "sharesBasicM": 299.63,
-  "sharesDilutedM": 307,
-  "sharesNote": "Diluted estimate from the underlying research. ",
-  "cashUSDm": 121.7,
+  "sharesBasicM": 343.878,
+  "sharesDilutedM": 351.248,
+  "sharesNote": "Diluted estimate from the underlying research.  22 Dec 2026 registered direct offering (424B5 of 21 Dec 2026): 29,735,314 common shares at $2.26 and pre-funded warrants for 14,513,114 shares at $2.2599 (exercise $0.0001), about $100.0M gross with no placement agent and about $0.47M expenses, so about $99.5M net; all 44,248,428 new shares added to both counts, keeping the earlier diluted-minus-basic gap. Cash is the 30 Sep 2026 balance plus these net proceeds.",
+  "cashUSDm": 221.2,
   "cashDate": "2026-09-30",
   "debtUSDm": 0,
   "debtNote": "",
@@ -173,7 +173,7 @@
   "raiseUSDm": 604,
   "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
  },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Pre-funded warrants taken from the Q3 weighted basic count (307.0M) less 299.6M common; period-end count and any ATM sales after 30 Sep were not read. Peak sales and odds are my estimates and very uncertain. Contingent liabilities not deducted.",
+ "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Pre-funded warrants taken from the Q3 weighted basic count (307.0M) less 299.6M common; period-end count and any ATM sales after 30 Sep were not read. Peak sales and odds are my estimates and very uncertain. Contingent liabilities not deducted. 22 Dec 2026 (daily update): Sana sold about $100M of shares and pre-funded warrants at $2.26 to RA Capital, Sirenia and others (424B5 and 8-K of 21 Dec 2026); cash and share counts updated. The same day the FDA cleared the SC451 IND for a Phase 1/2 trial in type 1 diabetes with a first US site open, and SG293 initial data are guided for 2027 (8-K item 8.01, 21 Dec 2026); stage and odds left unchanged, as the rules move them only on results.",
  "sources": [
   {
    "name": "Sana Q3 2026 results release (cash, cash use, contingent liabilities, timelines)",
@@ -191,6 +191,16 @@
    "name": "StockAnalysis quote page",
    "url": "https://stockanalysis.com/stocks/sana/",
    "date": "2026-12-11"
+  },
+  {
+   "name": "Sana 424B5 prospectus supplement: $100M registered direct offering",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526505312/d206605d424b5.htm",
+   "date": "2026-12-21"
+  },
+  {
+   "name": "Sana 8-K item 8.01: SC451 IND cleared",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm",
+   "date": "2026-12-21"
   }
  ],
  "_verified": false

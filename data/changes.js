@@ -3650,8 +3650,28 @@ window.BT.changes = [
  },
  {
   "date": "2026-12-22",
-  "builtAt": "2026-12-22T16:39:46.601Z",
+  "builtAt": "2026-12-23T00:59:13.812Z",
   "checked": [
+   "SANA",
+   "AUTL",
+   "CGEM",
+   "TRDA",
+   "ARQT",
+   "EIKN",
+   "ENTA",
+   "OMER",
+   "RMTX",
+   "SRRK",
+   "ZLAB",
+   "SRPT",
+   "ABVX",
+   "ALLO",
+   "BNTX",
+   "HELP",
+   "RIGL",
+   "ALNY",
+   "FDMT",
+   "AURA",
    "MLYS",
    "LRMR",
    "CELC",
@@ -3663,11 +3683,11 @@ window.BT.changes = [
    "RZLT",
    "APMD"
   ],
-  "summary": "Ten company records (Mineralys, Larimar, Celcuity, Arvinas, Syndax, Ultragenyx, Vera, Agios, Rezolute and Apnimed) were given a full review on 22 Dec 2026, each checked by a second model. All ten trade above their value after costs, and the model value fell for nine of them and rose only for Ultragenyx, whose value after costs fell the most in percentage terms (94%).",
+  "summary": "Two companies moved on primary-sourced news: Sana's $100M share sale lifted its cash, and Cullinan's updated CLN-978 lupus, arthritis and Sjogren's data raised that drug's approval odds by 5 points. Mineralys's lorundrostat approval (21 Dec) was already in its record. Later the same day: Ten company records (Mineralys, Larimar, Celcuity, Arvinas, Syndax, Ultragenyx, Vera, Agios, Rezolute and Apnimed) were given a full review on 22 Dec 2026, each checked by a second model. All ten trade above their value after costs, and the model value fell for nine of them and rose only for Ultragenyx, whose value after costs fell the most in percentage terms (94%).",
   "totals": {
-   "companies": 10,
-   "assets": 34,
-   "up": 1,
+   "companies": 12,
+   "assets": 35,
+   "up": 3,
    "down": 9
   },
   "companies": [
@@ -4769,6 +4789,30 @@ window.BT.changes = [
     ]
    },
    {
+    "ticker": "SANA",
+    "name": "Sana Biotechnology, Inc.",
+    "perShareOld": 0.73,
+    "perShareNew": 0.92,
+    "deltaPerShare": 0.19,
+    "deltaPct": 26,
+    "pipelineOldM": 103.6,
+    "pipelineNewM": 103.6,
+    "balanceSheetDeltaM": 99.5,
+    "sharesChanged": true,
+    "assets": [],
+    "why": "Sana sold about $100M of shares and pre-funded warrants at $2.26 in a registered direct offering closing about 22 Dec 2026; about $99.5M net added to cash and 44.2M new shares to both counts. The FDA also cleared the SC451 IND, which the rules do not price.",
+    "sources": [
+     {
+      "title": "Sana 424B5 prospectus supplement, 21 Dec 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526505312/d206605d424b5.htm"
+     },
+     {
+      "title": "Sana 8-K: securities purchase agreement and release, 21 Dec 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526505350/sana-20261221.htm"
+     }
+    ]
+   },
+   {
     "ticker": "ARVN",
     "name": "Arvinas Inc.",
     "perShareOld": 11.55,
@@ -5332,6 +5376,55 @@ window.BT.changes = [
      {
       "title": "Mineralys Form 10-K for 2025",
       "url": "https://ir.mineralystx.com/sec-filings/all-sec-filings/content/0001933414-26-000056/mlys-20251231.htm"
+     }
+    ]
+   },
+   {
+    "ticker": "CGEM",
+    "name": "Cullinan Therapeutics, Inc.",
+    "perShareOld": 7.65,
+    "perShareNew": 7.93,
+    "deltaPerShare": 0.28,
+    "deltaPct": 3.6,
+    "pipelineOldM": 219.6,
+    "pipelineNewM": 238.9,
+    "balanceSheetDeltaM": 0,
+    "sharesChanged": false,
+    "assets": [
+     {
+      "id": "cln-978-autoimmune-sle-ra-sjd",
+      "drug": "CLN-978",
+      "indication": "Autoimmune disease: systemic lupus erythematosus, rheumatoid arthritis, Sjogren's disease (OUTRACE Phase 1 program)",
+      "rNPVOldM": -0.7,
+      "rNPVNewM": 18.6,
+      "deltaM": 19.3,
+      "added": false,
+      "inputs": [
+       {
+        "field": "probability of approval (%)",
+        "old": 10,
+        "new": 15
+       },
+       {
+        "field": "probability of the next catalyst (%)",
+        "old": 65,
+        "new": 75
+       }
+      ],
+      "why": "SLE 36% DORIS remission single dose (n=22), 50% multi-dose (n=6); RA 60% and 80% DAS28-CRP remission; Sjogren's 73% meaningful improvement; one grade 3 ICANS. Approval odds 10% to 15%; next-catalyst odds 65% to 75% (Phase 2a start in 2027).",
+      "sources": [
+       {
+        "title": "Cullinan 8-K exhibit 99.1, 22 Dec 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm"
+       }
+      ]
+     }
+    ],
+    "why": "Updated Phase 1 OUTRACE data for CLN-978: responses held and first Sjogren's responses came, but one grade 3 ICANS falls short of the clean-safety part of the bar on file; partly positive, so approval odds raised 10% to 15% under the mixed-result rule.",
+    "sources": [
+     {
+      "title": "Cullinan release: CLN-978 OUTRACE update (8-K exhibit 99.1), 22 Dec 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm"
      }
     ]
    }
