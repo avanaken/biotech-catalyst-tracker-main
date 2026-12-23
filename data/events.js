@@ -1786,8 +1786,8 @@ window.BT.events = [
     "affects": [
      {
       "ticker": "AAPG",
-      "tracked": "firstpass",
-      "name": "Ascentage Pharma Group International American Depository Shares",
+      "tracked": "researched",
+      "name": "Ascentage Pharma Group International (Ascentage Pharma)",
       "note": "Lisaftoclax competes in the same fixed-length combinations"
      }
     ],
@@ -2077,8 +2077,8 @@ window.BT.events = [
      },
      {
       "ticker": "AAPG",
-      "tracked": "firstpass",
-      "name": "Ascentage Pharma Group International American Depository Shares",
+      "tracked": "researched",
+      "name": "Ascentage Pharma Group International (Ascentage Pharma)",
       "note": "Olverembatinib competes for the same later-line patients; a talk on its heart and blood-vessel side effects follows"
      }
     ],

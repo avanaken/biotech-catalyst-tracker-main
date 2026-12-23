@@ -1,0 +1,812 @@
+{
+ "ticker": "LXRX",
+ "name": "Lexicon Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "The Woodlands, Texas",
+ "website": "https://www.lexpharma.com",
+ "status": "independent",
+ "statusNote": "Independent. No merger, strategic review, going-concern statement or current listing deficiency was found in the filings read to 22 Dec 2026; the last filings on the SEC list are of 5 and 9 Nov 2026. One investor group (Invus) was expected to hold about 50.6% after its preferred shares converted on 30 Apr 2026, with rights to name directors, to buy into new issues and to consent to some actions (10-K); another holder reported 15.0% at 30 Sep 2026. A chief commercial officer was appointed from within in autumn 2026.",
+ "profile": "commercial_stage",
+ "oneLiner": "Lexicon sells Inpefa (sotagliflozin) for heart failure at about $4M a year and is testing the same pill in hypertrophic cardiomyopathy, with the Phase 3 result due in Q1 2027.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $1.79 the market value is $797M. After $124.8M of net cash the market pays $672M for the drugs. The model gives them $96.3M, of which $55.6M is sotagliflozin in hypertrophic cardiomyopathy, and the shares $0.48 (-73%); after the costs the drug lines leave out and a raise, $0.12 (-93%). The Phase 3 result is due in Q1 2027. Approval certain in that disease gives $0.72, because the model allows a net price of $15,000 a year, 2.0 times what the same tablet costs today, and a patent that ends in 2033.",
+ "therapeuticAreas": [
+  "Cardiovascular",
+  "Metabolic",
+  "Pain"
+ ],
+ "market": {
+  "price": 1.79,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 797.0,
+  "sharesBasicM": 445.235,
+  "sharesDilutedM": 464.7,
+  "sharesNote": "Basic: 445,234,571 shares at 2 Nov 2026 (Q3 10-Q cover); x $1.79 = $797M. This includes the 20,421,735 shares from the preferred stock converted on 30 Apr 2026; no preferred is left, and no pre-funded warrants and no reverse split were found. Diluted 464.7M: plus 15.101M stock units counted in full; plus 4.3M for options and 0.08M for the lender's 691,823 warrants at $1.59, by the treasury-stock method at $1.79. Options: 24.944M outstanding at an average of $1.81, of which 12.150M exercisable at $2.47 (counted as out of the money). That leaves 12.794M not yet exercisable at $1.18 (my subtraction), which are in the money. No table by exercise price was read. Not counted: 828,625 warrants of the former lender at $1.95 to $2.38, listed at 31 Dec 2025, out of the money and of unconfirmed status; up to 566,037 more Hercules warrants that come only with further loan draws.",
+  "cashUSDm": 183.2,
+  "cashDate": "2026-09-30",
+  "cashNote": "$44.081M of cash and equivalents plus $139.122M of short-term investments at 30 Sep 2026, none restricted. No share sale, loan draw or milestone since then was found; use of the $75M at-the-market programme, unused at 30 Sep, would not show before the 10-K. Ordinary spending since then is not deducted.",
+  "debtUSDm": 58.4,
+  "debtNote": "Hercules term loan: $55.0M of principal plus the 6.25% final payment, $3.44M; the scheduled payments ($3.5M in 2027, $21.3M in 2028, $21.3M in 2029, $12.3M in 2030) add to the same $58.4M. Carried at $51.9M. Rate prime + 3.10%, 10.10% at 30 Sep 2026; interest-only for 18 months, longer if SONATA-HCM wins. A minimum-cash covenant starts on 1 Jun 2027; the amount is not disclosed. The next $20M needs FDA approval in both forms of HCM and must be drawn by 15 Jun 2028; on a Q4 2027 filing that date will probably be missed, so it is not counted. Left out: leases ($7.6M present value) and contingent payments to Bristol Myers Squibb.",
+  "quarterlyOpexUSDm": 25.7,
+  "runwayGuidance": "The Q3 10-Q says resources cover currently planned operations for at least the next 12 months. The finance chief said on 1 Dec 2026 that cash lasts through the end of 2027 and that a full HCM launch will need more funding (third-party transcript). Cash used in operations was $32.0M in nine months, but $30M of Novo Nordisk milestones came in; without them about $62.0M, or $20.7M a quarter. Cost guidance for 2026: $100M to $110M (call transcript).",
+  "ltmRevenueUSDm": 38.5,
+  "consensusPriceTargetUSD": 4.52,
+  "analystRatingSummary": "Average target $4.52 and revenue estimates of $81.4M (2028), $244.1M (2030) and $665.3M (2032), from a data service read for the tracker's first-pass screen between 25 Nov and 7 Dec 2026; not checked at a source. The estimates imply far higher HCM sales than this record."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. Milestones from Novo Nordisk and Viatris are contingent and sit on the drug lines. Tax: the model taxes every line at 21%; the company makes losses and pays no meaningful income tax. The 10-K reports about $1.5 billion of federal tax losses ($940.1M without expiry), $171.6M of state losses, $35.2M of research credits and $24.5M of orphan credits at 31 Dec 2025. They are not valued. With a majority holder and repeated share sales a limit on their use is possible; the filing extract read says nothing on it.",
+ "thesis": {
+  "bull": [
+   "One controlled trial of 542 patients reports by the end of March 2027. If it wins, the model value rises from $0.48 to $0.66 a share on my price and patent life.",
+   "Sotagliflozin has already improved the same type of symptom score in heart failure (+4.1 points in SOLOIST-WHF), and these patients start lower than those in rival trials.",
+   "It needs no heart scans and does not weaken the heart, so it could be given with a myosin inhibitor or by a general cardiologist.",
+   "If use patents hold into the 2040s and HCM commands $70,000 a year net, the value is $2.90 a share at today's odds, $2.03 after costs.",
+   "Novo Nordisk pays for LX9851; it has paid $75M, and up to $930M more is possible."
+  ],
+  "bear": [
+   "The patent on the molecule ends in 2033 (10-K; the FDA list still shows 2028 and 2030), about four and a half years after an HCM launch.",
+   "The same 400 mg tablet is sold as Inpefa at about $628 a month at retail, about $7,600 a year, and generic SGLT2 pills have arrived. A high HCM price has to survive that.",
+   "The trial was sized for 4 to 5 points; the two best rival drugs gained 3.0 and 2.7 in the non-obstructive form, which is 81% of these patients.",
+   "Costs of about $105M a year stand against $4.0M of product sales. Cash lasts to the end of 2027 on management's account, and a launch needs more money.",
+   "The FDA has refused the type 1 diabetes use twice, and two of three pain trials missed."
+  ],
+  "keyDebate": "What is a win in hypertrophic cardiomyopathy worth when the same tablet is already on sale cheaply and its patent ends in 2033? At my odds the share price needs HCM peak sales of about $2,800M, 8.0 times my figure, which is a net price of about $119,000 for the same patients, or $1,200M with approval certain."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided); March on management's account",
+   "certainty": "guided",
+   "event": "SONATA-HCM: Phase 3 topline of sotagliflozin in obstructive and non-obstructive hypertrophic cardiomyopathy",
+   "assetId": "sotagliflozin-hcm",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "A gain of 4 points or more on KCCQ-CSS over placebo with p below 0.05, the same direction in both forms and better NYHA class. On the model a win is worth $0.66 a share before costs, a miss $0.29.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000124/pressreleaseearningsq311-0.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided; slipped from mid-2026 and Q4 2026)",
+   "certainty": "guided",
+   "event": "Zynquista (type 1 diabetes) application resubmitted to the FDA",
+   "assetId": "sotagliflozin-t1d",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Resubmission accepted for a six-month review, with the dose and patient group stated.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000124/pressreleaseearningsq311-0.htm"
+  },
+  {
+   "date": "2027-03-04",
+   "windowEnd": "2027-03-15",
+   "dateLabel": "Early March 2027 (my estimate; last year 5 March)",
+   "certainty": "estimated",
+   "event": "Full-year 2026 results: cash, 2027 cost guidance and any statement on funding a launch",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Cash of about $155M or more at the end of 2026 and costs for 2027 at or below the 2026 range of $100M to $110M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000128/lxrx-20260930.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "LX9851 Phase 1 completes at Novo Nordisk; management put data in the second half of 2027",
+   "assetId": "lx9851-obesity",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Novo Nordisk moves the drug to Phase 2 and pays a further milestone.",
+   "sourceUrl": "https://www.biospace.com/press-releases/lexicon-pharmaceuticals-reports-second-quarter-2026-financial-results-and-provides-clinical-updates"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-10-31",
+   "dateLabel": "About Q3 2027 (my estimate: six months after resubmission)",
+   "certainty": "estimated",
+   "event": "FDA decision on Zynquista in type 1 diabetes",
+   "assetId": "sotagliflozin-t1d",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 47,
+   "winLooksLike": "Approval for adults without a restricted distribution programme.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000128/lxrx-20260930.htm"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Q4 2027 (management, third-party report)",
+   "certainty": "guided",
+   "event": "Application for sotagliflozin in hypertrophic cardiomyopathy, if the trial wins",
+   "assetId": "sotagliflozin-hcm",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": 45,
+   "winLooksLike": "A separate application covering both forms of the disease.",
+   "sourceUrl": "https://in.investing.com/news/stock-market-news/lexicon-at-piper-sandler-healthcare-conference-2027-catalysts-in-focus-93CH-5738480"
+  }
+ ],
+ "assets": [
+  {
+   "id": "sotagliflozin-hcm",
+   "drug": "sotagliflozin",
+   "brand": "",
+   "codes": "LX4211",
+   "indication": "Symptomatic hypertrophic cardiomyopathy (HCM), obstructive and non-obstructive",
+   "modality": "small molecule",
+   "target": "SGLT1 and SGLT2 (sodium-glucose cotransporters)",
+   "mechanism": "Blocks both the kidney glucose transporter SGLT2, as Farxiga and Jardiance do, and the gut transporter SGLT1. In HCM the idea is better energy use and relaxation of a stiff heart, without weakening its pumping as a myosin inhibitor can.",
+   "stage": "Phase 3",
+   "stageDetail": "SONATA-HCM (NCT06481891) is one randomised, double-blind, placebo-controlled trial, 400 mg once daily for 26 weeks. It enrolled 542 patients (440 non-obstructive, 102 obstructive) against a target of 500. The registry shows it active and no longer recruiting, with primary completion in January 2027. The company expects the topline in Q1 2027; management said March, and a filing in Q4 2027 (third-party report of a talk).",
+   "designations": "None found for HCM (no breakthrough, fast track or orphan designation).",
+   "rights": "Lexicon in the US and Europe; Viatris elsewhere (October 2024 licence: $25M received, up to $12M of regulatory and $185M of sales milestones, royalties from low double digits to upper teens). No royalty owed to anyone on heart use was found.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate. Cost of goods is under 10% of sales (10-K). Lexicon says it no longer has a significant commercial infrastructure and would have to rebuild it, so a new heart-specialist sales force is carried by short-lived sales of a few hundred million dollars: 50% at steady state, below the 55% before royalties in the Cytokinetics record. The engine starts at 40% of that margin in the launch year. At 60% the value is $0.51 a share.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "My estimate; the company has given no price, patient or peak-sales figure for HCM. US patients on the pools of the tracker's Cytokinetics and Edgewise records: 120,000 obstructive who could take a specialist drug, 8% on this one = 9,600; 70,000 non-obstructive, 20% = 14,000. Total 23,600 people. The obstructive share is low because two myosin inhibitors work well there and only 102 such patients are in the trial; the non-obstructive share is above the 12% given to EDG-7500 because this pill needs no heart scans and can be added to a myosin inhibitor. Net price: $15,000 a year, the most uncertain input and the one that decides this record. What limits it: the HCM product would be a tablet that is already on sale. Inpefa's label has 200 mg and 400 mg tablets and a target dose of 400 mg once a day, the dose tested in HCM (the trial gives it as two 200 mg tablets). Both strengths are quoted at about $628 for 30 at retail (search extract), so the HCM dose costs about $7,600 a year as one 400 mg tablet, or $15,300 as two of 200 mg. Inpefa's label already covers adults with heart failure, and the HCM trial enrols people with heart failure symptoms (NYHA class II or III), so an insurer can point to the cheaper tablet or to a rival SGLT2 pill. Those cost Medicare about $2,000 to $2,400 a year, generic dapagliflozin is approved, and the 10-K lists SGLT2 pills among the drugs already used off-label in HCM. What the company has said: the chief executive said on 1 Dec 2026 that HCM would get a new application, a new product code and a new name, that this allows a very different price discussion with insurers, and that what happens to Inpefa is not decided (third-party transcript). No figure was given. My reading: Lexicon can reprice or withdraw Inpefa, which sells $4M a year, so its own tablet need not hold the price down before 2033. It cannot do that to other SGLT2 pills, and nothing yet shows that blocking SGLT1 adds to them in HCM; the academic trial of empagliflozin in HCM (234 patients, finished in October 2026, no result posted) will bear on that. I weigh three outcomes: insurers hold the price to the class, about $4,000 (40%); a premium that stands, about $12,500 (35%); a specialty price of about $37,500 net, about half the $70,000 the Cytokinetics record uses for a myosin inhibitor (25%). That gives $15,350, entered as $15,000: 2.0 times the retail price of the same 400 mg tablet today. Myqorzo lists at $108,400. The first draft had $20,000, set a little above the cost of two 200 mg tablets; the second check lowered it because one 400 mg tablet gives the same dose at half that cost. Sales never reach the peak before the patent ends: the model has $85M in 2030, $185M in 2031 and $283M in 2032. At a class-level price, taken as $3,000, the peak is $71M and the value is $0.33 a share; at the draft's $20,000, $0.54; at $40,000, $0.79; at $70,000, $1.17. The share price needs about $119,000 for the same patients at today's odds, or about $59,000 after a trial win. No sales are counted in Europe, where Lexicon has no plan, or from Viatris.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.9,
+   "yearsToPeak": 5,
+   "loeYear": 2033.3,
+   "loeBasis": "The earliest normal US expiry is 2028. A five-year extension moves the composition patent to 2033, according to the company's 10-K, and management said on 3 Dec 2026 that composition of matter runs to 2033 with the extension (third-party report). The FDA's Orange Book still lists 4 May 2028, 29 May 2028 and 7 October 2030 for both tablet strengths; all three patents were submitted in June 2023 and none has been added since. I take May 2033 (4 May 2028 plus five years, my reading). New chemical entity exclusivity ends on 26 May 2028, and generic makers can file challenges from 26 May 2027. Beyond 2033: management says a number of method-of-use patents run into the 2040s (3 Dec 2026, third-party report; formulation patents were named in a talk of 18 Nov 2026). None is in the Orange Book, which lists patents on approved uses only, and no patent number was found. They are not counted, and the reason would hold even if one is granted and listed after an HCM approval: the HCM product would be the same 400 mg tablet as Inpefa. A use patent can keep HCM off a generic maker's label; it does not stop a doctor prescribing, or an insurer asking for, a generic copy of the heart failure tablet (my reading of how such patents work; no filing says so). A new use also earns three years of US exclusivity for that use alone, which would end before 2033 and adds nothing, and no orphan designation was found. What would change this: a tablet or strength for HCM that a generic Inpefa could not replace, with patents listed on it. A launch in late 2028 therefore has about four and a half protected years. With exclusivity to 2038 the value is $0.72 a share, to 2042 $0.84. A longer patent life at my price does not reach the share price even after a trial win ($1.39 with exclusivity to 2042); the price matters more than the date.",
+   "remainingDevCostUSDm": 35,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 43,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. The trial was powered on a 4 to 5 point gain in the symptom score (KCCQ-CSS), while the two myosin inhibitors gained 3.0 (aficamten, p=0.02) and 2.7 (mavacamten, p=0.06, a miss) in non-obstructive disease. My arithmetic, with the spread of scores seen in aficamten's trial (about 14.5 points): 542 patients give a standard error of about 1.25, so about 2.4 points is enough to win. A true gain of 1.5 would win 22% of the time, 3.0 67% and 4.5 95%. I weigh these 20%, 35% and 30%, with 15% on no effect: 57%. For it: sotagliflozin itself gained 4.1 points in worsening heart failure, dapagliflozin 5.8 in stiff-heart failure, and patients here start lower (59 against about 65 in ACACIA-HCM), which leaves room. Against it: no controlled result in HCM was found for any drug of this class; in the large EMPEROR-Preserved trial in stiff-heart failure empagliflozin gained only 1.0 to 1.5 points on the same score (search extract); and placebo patients in the two rival trials gained 8 to 10 points. I shade that sum to 50% for the trial, because nothing shows the effect carries over to HCM, and use 86% for approval after it (one trial, a small effect on a questionnaire, but a known drug with outcome trials behind it): 43%. The second check kept both figures: with a wider spread of scores than in aficamten's trial (17 points) the same sum gives 49%, and with five points of weight moved from the largest effect to the smallest 45% (my arithmetic); the Edgewise record also puts this readout at 50%.",
+   "keyTrial": "SONATA-HCM: Phase 3, 542 patients, one primary endpoint (KCCQ clinical summary score at week 26) tested on the whole population, not by form of disease. Secondary: NYHA class and total symptom score. Exercise capacity is not measured as an endpoint.",
+   "efficacy": "No controlled efficacy data in HCM. Indirect: +4.1 points on KCCQ-12 at four months in SOLOIST-WHF (95% CI 1.3 to 7.0; 1,113 patients with data). A small company-reported trial in preserved-ejection-fraction heart failure without diabetes (SOTA-P-CARDIA) improved heart mass, walking distance and KCCQ, but not peak oxygen uptake; effect sizes were not found.",
+   "safety": "Known from heart failure and kidney trials of more than 11,000 patients: urinary infection, volume depletion, diarrhoea, low blood sugar, ketoacidosis. It does not lower pumping strength by design. Low blood pressure matters in the obstructive form.",
+   "evidenceGaps": "No HCM efficacy data; full statistical plan and assumed spread not disclosed; no price guidance; result of the completed empagliflozin trial in HCM (NCT05182658, 234 patients) not found.",
+   "nextCatalyst": "SONATA-HCM topline, Q1 2027 (management: March).",
+   "competition": "Aficamten won in the non-obstructive form (+3.0 points) and a US filing was guided for Q4 2026; mavacamten missed and is being tested again (to July 2029). EDG-7500 and BHB-1893 are behind. The class threat is cheaper: empagliflozin's academic HCM trial finished in October 2026 and a 440-patient dapagliflozin trial starts in January 2027, with generic dapagliflozin approved in April 2026.",
+   "categoryName": "Hypertrophic cardiomyopathy: obstructive and non-obstructive",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Camzyos mavacamten (Bristol Myers Squibb), Myqorzo aficamten (Cytokinetics), EDG-7500 (Edgewise), BHB-1893 (Braveheart), empagliflozin and dapagliflozin (off-label)",
+   "risks": [
+    "The trial misses",
+    "Insurers refuse a price above other SGLT2 pills, or substitute Inpefa",
+    "Only about four and a half years of patent life after launch",
+    "Approval in one form of HCM only"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06481891 (SONATA-HCM)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06481891"
+    },
+    {
+     "name": "Lexicon release on baseline patients in SONATA-HCM (repost)",
+     "date": "2026.10.23",
+     "url": "https://finviz.com/news/407236/lexicon-pharmaceuticals-provides-update-on-baseline-patient-characteristics-for-pivotal-phase-3-sonata-hcm-study-of-sotagliflozin-in-symptomatic-hypertrophic-cardiomyopathy"
+    },
+    {
+     "name": "Q1 2026 call transcript (third party): how the trial was powered",
+     "date": "2026.06.01",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/06/01/lexicon-lxrx-q1-2026-earnings-transcript/"
+    },
+    {
+     "name": "Report of a conference talk by management, 3 Dec 2026 (third party)",
+     "date": "2026.12.03",
+     "url": "https://in.investing.com/news/stock-market-news/lexicon-at-piper-sandler-healthcare-conference-2027-catalysts-in-focus-93CH-5738480"
+    },
+    {
+     "name": "Report of a conference talk by management, 1 Dec 2026 (third party)",
+     "date": "2026.12.02",
+     "url": "https://ph.investing.com/news/stock-market-news/lexicon-at-citi-annual-global-healthcare-conference-2026-hcm-readout-looms-93CH-2729044"
+    },
+    {
+     "name": "Report of a conference talk by management, 18 Nov 2026 (third party)",
+     "date": "2026.11.18",
+     "url": "https://za.investing.com/news/stock-market-news/lexicon-at-jefferies-conference-sotagliflozin-pipeline-takes-center-stage-93CH-4582857"
+    },
+    {
+     "name": "NEJM 2026: aficamten in non-obstructive HCM (ACACIA-HCM), PubMed abstract",
+     "date": "2026.08.28",
+     "url": "https://doi.org/10.1056/NEJMoa2603021"
+    },
+    {
+     "name": "NEJM 2025: mavacamten in non-obstructive HCM (ODYSSEY-HCM), PubMed abstract",
+     "date": "2025.08.30",
+     "url": "https://doi.org/10.1056/NEJMoa2505927"
+    },
+    {
+     "name": "JACC 2024: sotagliflozin and health status in SOLOIST-WHF, PubMed abstract",
+     "date": "2024.09.17",
+     "url": "https://doi.org/10.1016/j.jacc.2024.06.036"
+    },
+    {
+     "name": "Nature Medicine 2021: dapagliflozin in preserved-ejection-fraction heart failure, PubMed abstract",
+     "date": "2021.10.28",
+     "url": "https://doi.org/10.1038/s41591-021-01536-x"
+    },
+    {
+     "name": "Circulation 2022: empagliflozin and health status in EMPEROR-Preserved (seen in a search extract)",
+     "date": "2022.01",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8763045"
+    },
+    {
+     "name": "Lexicon 10-K for 2025 (patents, partners, trials, competition)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000050/lxrx-20251231.htm"
+    },
+    {
+     "name": "DailyMed: Inpefa label",
+     "date": "2026.11.13",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a46614e-05f6-421a-b6f4-d6f8760d643a"
+    },
+    {
+     "name": "FDA Orange Book, Inpefa: patents and exclusivity as listed",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216203&Appl_type=N"
+    },
+    {
+     "name": "FDA Orange Book, Inpefa 400 mg tablet: patents and exclusivity as listed",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=002&Appl_No=216203&Appl_type=N"
+    },
+    {
+     "name": "Drugs.com price guide: Inpefa (seen in a search extract)",
+     "date": "2026.12.22",
+     "url": "https://www.drugs.com/price-guide/inpefa"
+    },
+    {
+     "name": "Managed Healthcare Executive: Myqorzo list price",
+     "date": "2026.02.01",
+     "url": "https://www.managedhealthcareexecutive.com/view/myqorzo-is-now-available-for-rare-heart-condition-at-a-108-400-annual-price"
+    },
+    {
+     "name": "FDA: first generic dapagliflozin approved (seen in a search extract)",
+     "date": "2026.04.07",
+     "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-first-generic-dapagliflozin-tablets"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05182658 (empagliflozin in HCM)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT05182658"
+    }
+   ]
+  },
+  {
+   "id": "sotagliflozin-t1d",
+   "drug": "sotagliflozin",
+   "brand": "Zynquista",
+   "codes": "LX4211",
+   "indication": "Type 1 diabetes in adults, added to insulin",
+   "modality": "small molecule",
+   "target": "SGLT1 and SGLT2 (sodium-glucose cotransporters)",
+   "mechanism": "Blocks both the kidney glucose transporter SGLT2, as Farxiga and Jardiance do, and the gut transporter SGLT1.",
+   "stage": "Phase 3",
+   "stageDetail": "The Phase 3 trials (inTandem 1, 2 and 3) are finished. The FDA refused the drug in March 2019 and December 2024. It is not resubmitted: the company guided to mid-2026, then Q4 2026, and now Q1 2027. Entered as Phase 3 because no application is under review. A second-class (six-month) review is expected by management.",
+   "designations": "None found.",
+   "rights": "Lexicon in the US and Europe; Viatris elsewhere (October 2024 licence: $25M received, up to $12M of regulatory and $185M of sales milestones, royalties from low double digits to upper teens). No royalty owed to anyone on heart use was found. On approval in a major market Lexicon owes $4.5M in three yearly payments; the payee is not named.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "My estimate: a small product sold to diabetes specialists, alone or through a partner (management is open to one), at a class price. The $4.5M owed is in the cost line.",
+   "peakSalesUSDm": 110,
+   "peakSalesBasis": "My estimate. 1.8M US adults have diagnosed type 1 diabetes (CDC); 2% = 36,000 people at $3,000 net a year, above the $2,000 to $2,400 Medicare pays for the leading SGLT2 pills. The share is low because the drug raises ketoacidosis, needs trained patients and competes with off-label SGLT2 pills. The model's best year is $107M. At three times the peak the value is $0.58 a share. An approval would also put a low-priced sotagliflozin tablet beside the HCM brand.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.0,
+   "yearsToPeak": 5,
+   "loeYear": 2033.3,
+   "loeBasis": "The earliest normal US expiry is 2028. A five-year extension moves the composition patent to 2033, according to the company's 10-K, and management said on 3 Dec 2026 that composition of matter runs to 2033 with the extension (third-party report). The FDA's Orange Book still lists 4 May 2028, 29 May 2028 and 7 October 2030 for both tablet strengths; all three patents were submitted in June 2023 and none has been added since. I take May 2033 (4 May 2028 plus five years, my reading). New chemical entity exclusivity ends on 26 May 2028, and generic makers can file challenges from 26 May 2027.",
+   "remainingDevCostUSDm": 17,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 60,
+   "posRationale": "Filed drugs get about 90% and Phase 3 about 60%. This one has been refused twice and is not yet filed, so I start at 60% and go down 20. What the FDA has said, on the company's account: it agreed on the patient exposure and safety data needed, and STENO1 has met them; its benchmark is the ketoacidosis rate of the 400 mg inTandem arm, about 3.5 per 100 patient-years. STENO1 shows about 1 per 100, but on 496 patients and a little over 200 patient-years, which is about two cases (my arithmetic), open-label. The registry gives 200 mg, not 400 mg, for limited groups who are not on insulin pumps, so the rate should not be set beside the 400 mg efficacy; the dose to be filed was not found. The outside panel voted 11 to 3 against in October 2024 (search extract). The FDA's hearing notice is still open. 40%.",
+   "keyTrial": "inTandem1 and inTandem2 (24 weeks, blinded; 52-week follow-up) for efficacy. Safety support from STENO1 (NCT06082063), an investigator-run open-label Danish trial of several drugs.",
+   "efficacy": "Long-term blood sugar (HbA1c) against placebo at 24 weeks, 400 mg: -0.41 points in inTandem1 (-0.31 at 52 weeks) and -0.35 in inTandem2.",
+   "safety": "Ketoacidosis at 400 mg: 4.2% against 0.4% in inTandem1; 9 of 263 (3.4%) against none of 258 in inTandem2.",
+   "evidenceGaps": "Proposed dose and label; the exposure the FDA requires; inTandem3 figures were not retrieved.",
+   "nextCatalyst": "Resubmission, guided Q1 2027; a decision about Q3 2027 on a six-month review (my estimate).",
+   "competition": "Insulin alone is standard. Dapagliflozin and empagliflozin are used off-label. Lexicon would have the first oral add-on approved in the US.",
+   "categoryName": "Type 1 diabetes: oral add-on to insulin",
+   "categoryArea": "Metabolic",
+   "categoryComparators": "Insulin, dapagliflozin and empagliflozin (off-label)",
+   "risks": [
+    "A third refusal",
+    "A further slip in the filing",
+    "A label with strict ketone monitoring"
+   ],
+   "sources": [
+    {
+     "name": "Lexicon Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000124/pressreleaseearningsq311-0.htm"
+    },
+    {
+     "name": "Lexicon 10-Q for Q3 2026 (balance sheet, costs, share count, loan, partners)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000128/lxrx-20260930.htm"
+    },
+    {
+     "name": "Lexicon 10-K for 2025 (patents, partners, trials, competition)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000050/lxrx-20251231.htm"
+    },
+    {
+     "name": "Q3 2026 call transcript (third party)",
+     "date": "2026.11.05",
+     "url": "https://www.earningswhispers.com/transcript/LXRX/Q32026"
+    },
+    {
+     "name": "Report of a conference talk by management, 3 Dec 2026 (third party)",
+     "date": "2026.12.03",
+     "url": "https://in.investing.com/news/stock-market-news/lexicon-at-piper-sandler-healthcare-conference-2027-catalysts-in-focus-93CH-5738480"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06082063 (STENO1)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06082063"
+    },
+    {
+     "name": "Diabetes Care 2018: inTandem1",
+     "date": "2018.09",
+     "url": "https://doi.org/10.2337/dc18-0343"
+    },
+    {
+     "name": "Diabetes Care 2018: inTandem2",
+     "date": "2018.09",
+     "url": "https://doi.org/10.2337/dc18-0342"
+    },
+    {
+     "name": "CDC: people with diagnosed type 1 diabetes (seen in a search extract)",
+     "date": "2026.12.22",
+     "url": "https://www.cdc.gov/diabetes/php/data-research/index.html"
+    }
+   ]
+  },
+  {
+   "id": "sotagliflozin-hf",
+   "drug": "sotagliflozin",
+   "brand": "Inpefa",
+   "codes": "LX4211",
+   "indication": "Heart failure, and type 2 diabetes with kidney disease and other heart risks",
+   "modality": "small molecule",
+   "target": "SGLT1 and SGLT2 (sodium-glucose cotransporters)",
+   "mechanism": "Blocks both the kidney glucose transporter SGLT2, as Farxiga and Jardiance do, and the gut transporter SGLT1.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA on 26 May 2023. Promotion was cut back in late 2024; a small contract sales force remains.",
+   "designations": "None that matters to the value.",
+   "rights": "Lexicon in the US and Europe; Viatris elsewhere (October 2024 licence: $25M received, up to $12M of regulatory and $185M of sales milestones, royalties from low double digits to upper teens). No royalty owed to anyone on heart use was found.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "My estimate for a product with almost no promotion: cost of sales was 8% of sales in nine months of 2026, and sales and marketing of $3.1M in the same period was larger than sales of $3.0M, part of it preparation for HCM. The rest of the loss is in the yearly spending.",
+   "peakSalesUSDm": 5,
+   "peakSalesBasis": "Reported sales: $6.0M in 2024, $4.6M in 2025, $1.090M, $0.680M and $1.181M in the first three quarters of 2026; $4.0M in the last four quarters. A flat product at best: Farxiga is generic and Jardiance has a Medicare price of $197 a month. The $5M includes a little growth from the new commercial team. Royalties from Viatris were $0.09M or less in nine months and are not modelled apart.",
+   "currentAnnualSalesUSDm": 4.0,
+   "launchYear": 2023.5,
+   "yearsToPeak": 5,
+   "loeYear": 2033.3,
+   "loeBasis": "The earliest normal US expiry is 2028. A five-year extension moves the composition patent to 2033, according to the company's 10-K, and management said on 3 Dec 2026 that composition of matter runs to 2033 with the extension (third-party report). The FDA's Orange Book still lists 4 May 2028, 29 May 2028 and 7 October 2030 for both tablet strengths; all three patents were submitted in June 2023 and none has been added since. I take May 2033 (4 May 2028 plus five years, my reading). New chemical entity exclusivity ends on 26 May 2028, and generic makers can file challenges from 26 May 2027.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 4,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so 100% in the engine. Milestones: $4M, a third of the $12M of regulatory milestones Viatris can owe for approvals outside the US and Europe (my haircut); the $185M of sales milestones is not counted, because sales there have barely begun.",
+   "keyTrial": "SOLOIST-WHF (1,222 patients) and SCORED (10,584).",
+   "efficacy": "Heart failure events and cardiovascular death: hazard ratio 0.67 (0.53 to 0.85) in SOLOIST and 0.75 (0.63 to 0.88) in SCORED.",
+   "safety": "Urinary infection, volume depletion, diarrhoea, low blood sugar; ketoacidosis warning, notably in type 1 diabetes.",
+   "evidenceGaps": "List price and prescription counts not found.",
+   "nextCatalyst": "Q4 2026 sales with the annual results, about March 2027.",
+   "competition": "Farxiga and its generics, Jardiance, Entresto, Verquvo.",
+   "categoryName": "Heart failure: SGLT inhibitors",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Farxiga dapagliflozin, Jardiance empagliflozin",
+   "risks": [
+    "Generic dapagliflozin",
+    "Patent challenges from May 2027"
+   ],
+   "sources": [
+    {
+     "name": "Lexicon 10-Q for Q3 2026 (balance sheet, costs, share count, loan, partners)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000128/lxrx-20260930.htm"
+    },
+    {
+     "name": "Lexicon 10-Q for Q2 2026",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000117/lxrx-20260630.htm"
+    },
+    {
+     "name": "Lexicon 10-Q for Q1 2026",
+     "date": "2026.05.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000101/lxrx-20260331.htm"
+    },
+    {
+     "name": "Lexicon 10-K for 2025 (patents, partners, trials, competition)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000050/lxrx-20251231.htm"
+    },
+    {
+     "name": "DailyMed: Inpefa label",
+     "date": "2026.11.13",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a46614e-05f6-421a-b6f4-d6f8760d643a"
+    },
+    {
+     "name": "FDA: first generic dapagliflozin approved (seen in a search extract)",
+     "date": "2026.04.07",
+     "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-first-generic-dapagliflozin-tablets"
+    },
+    {
+     "name": "FDA Orange Book, Inpefa: patents and exclusivity as listed",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216203&Appl_type=N"
+    }
+   ]
+  },
+  {
+   "id": "pilavapadin-dpnp",
+   "drug": "pilavapadin",
+   "brand": "",
+   "codes": "LX9211",
+   "indication": "Diabetic peripheral neuropathic pain",
+   "modality": "small molecule",
+   "target": "AAK1 (adaptor-associated kinase 1)",
+   "mechanism": "Blocks AAK1, a kinase in nerve cells that pain signalling uses; not an opioid.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2 is complete and the FDA raised no objection to Phase 3 (end-of-Phase 2 meeting, Q4 2025). The plan is two 12-week placebo-controlled trials of 10 mg. None has a start date: the 10-Q says the company does not have enough capital, and it is looking for a partner.",
+   "designations": "Fast Track (diabetic peripheral neuropathic pain).",
+   "rights": "Lexicon, under a licence from Bristol Myers Squibb: $5M on the first Phase 3 patient, up to $34.5M for the first use, up to $40M of commercial milestones and a single-digit royalty.",
+   "econType": "royalty",
+   "netMarginPct": 10,
+   "econNote": "My estimate of what is left if a partner pays for Phase 3: a royalty of about 15% less about 5% owed to Bristol Myers Squibb. No deal exists. No upfront payment is counted.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "My estimate: 300,000 people, about 3% of the 9 million the company cites or 5% of about 5.5 million on a narrower count, at $3,000 net a year. Duloxetine and pregabalin are generic. Vertex has two large suzetrigine trials reporting in 2027.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2040.0,
+   "loeBasis": "The 10-K says only that no US patent claiming it expires before 2035. I take 2040, a five-year extension on 2035; the extension is my assumption.",
+   "remainingDevCostUSDm": 5,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 8,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%. Down 17: two of three Phase 2 trials missed, including the largest (496 patients, p=0.11); the 10 mg result against placebo was 0.43 points on an 11-point scale (my arithmetic) and significant only after leaving out another dose group; and Phase 3 cannot start until someone else pays. The next step, a partner by the end of 2027, I put at 40%. The $5M cost is the payment due at the first Phase 3 dose.",
+   "keyTrial": "PROGRESS (NCT06203002), Phase 2b, 496 patients, 8 weeks.",
+   "efficacy": "Pain score change at week 8: -1.74 (10 mg), -1.70 (20 mg, then 10), -1.37 (20 mg), -1.31 (placebo); primary endpoint missed. RELIEF-DPN-1 (319 patients) met at the low dose: -1.39 against -0.72, p=0.007. RELIEF-PHN-1 (79 patients, pain after shingles) missed, p=0.120.",
+   "safety": "Dizziness, nausea, constipation; two drug-related serious events in PROGRESS (toxic encephalopathy, urinary infection).",
+   "evidenceGaps": "No partner, Phase 3 date or cost.",
+   "nextCatalyst": "A partnership; no date is given.",
+   "competition": "Generic duloxetine and pregabalin; suzetrigine (Vertex) in Phase 3, first completions April and May 2027.",
+   "categoryName": "Diabetic peripheral neuropathic pain",
+   "categoryArea": "Pain",
+   "categoryComparators": "Duloxetine, pregabalin, suzetrigine (Vertex)",
+   "risks": [
+    "No partner is found",
+    "Phase 3 misses, as two Phase 2 trials did"
+   ],
+   "sources": [
+    {
+     "name": "Lexicon 10-K for 2025 (patents, partners, trials, competition)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000050/lxrx-20251231.htm"
+    },
+    {
+     "name": "Lexicon 10-Q for Q3 2026 (balance sheet, costs, share count, loan, partners)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000128/lxrx-20260930.htm"
+    },
+    {
+     "name": "Lexicon Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000124/pressreleaseearningsq311-0.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06203002 (PROGRESS, pilavapadin)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06203002"
+    }
+   ]
+  },
+  {
+   "id": "lx9851-obesity",
+   "drug": "LX9851",
+   "brand": "",
+   "codes": "LX9851",
+   "indication": "Obesity and overweight (licensed to Novo Nordisk)",
+   "modality": "small molecule",
+   "target": "ACSL5 (acyl-CoA synthetase 5)",
+   "mechanism": "Oral blocker of ACSL5, an enzyme that handles dietary fat in the gut.",
+   "stage": "Phase 1",
+   "stageDetail": "Novo Nordisk started Phase 1 in March 2026 (single and repeated doses in people with overweight or obesity; 96 planned, search extract). The company expects it to finish in Q1 2027; management later spoke of data in the second half of 2027. The registry number was not confirmed.",
+   "designations": "None found.",
+   "rights": "Novo Nordisk, exclusive and worldwide (March 2025). Received: $45M at signing and three $10M milestones in 2026. Still possible: up to $455M regulatory and launch and up to $475M sales milestones, and royalties from single digits to low double digits.",
+   "econType": "royalty",
+   "netMarginPct": 7,
+   "econNote": "Royalty of about 7%, the lower half of the disclosed range, with no cost to Lexicon.",
+   "peakSalesUSDm": 2000,
+   "peakSalesBasis": "A round placeholder, my estimate: $2,000M for an oral obesity drug that would arrive after several others. No human data and no published estimate.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2034.5,
+   "yearsToPeak": 7,
+   "loeYear": 2045.0,
+   "loeBasis": "The 10-K gives 2045 as the earliest normal expiry (applications, not yet granted).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 228,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 6,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate for Phase 1 about 10%. Down 4: a new target with animal data only and no efficacy result in people. Milestones: $228M, half of the $455M of regulatory and launch milestones, paid in the model only if the drug is approved; the size and trigger of each are not disclosed. The $475M of sales milestones is not counted. The next one or two payments could come much earlier (three $10M payments came during Phase 1), but none has a disclosed size, so none is in other assets; $10M in hand would add about $0.02 a share. With no milestones the value is $0.47 a share; with all $930M at the same odds $0.50; without this line $0.44.",
+   "keyTrial": "Phase 1, single and multiple ascending doses.",
+   "efficacy": "None in people.",
+   "safety": "None published.",
+   "evidenceGaps": "Registry entry, next milestone and its trigger.",
+   "nextCatalyst": "Phase 1 completion, guided Q1 2027; data 2H 2027 (management, third-party report).",
+   "competition": "GLP-1 drugs, several of them oral.",
+   "categoryName": "Obesity: oral drugs outside GLP-1",
+   "categoryArea": "Metabolic",
+   "categoryComparators": "Wegovy semaglutide (Novo Nordisk), Zepbound tirzepatide and orforglipron (Eli Lilly)",
+   "risks": [
+    "Novo Nordisk can end the licence on notice",
+    "No effect on weight in people"
+   ],
+   "sources": [
+    {
+     "name": "Lexicon 10-Q for Q3 2026 (balance sheet, costs, share count, loan, partners)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000128/lxrx-20260930.htm"
+    },
+    {
+     "name": "Lexicon 8-K: LX9851 licence to Novo Nordisk",
+     "date": "2025.03.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282225000019/lxrx-20250327.htm"
+    },
+    {
+     "name": "Lexicon Q3 2026 results release (8-K exhibit)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000124/pressreleaseearningsq311-0.htm"
+    },
+    {
+     "name": "Lexicon Q2 2026 results release (repost)",
+     "date": "2026.08.06",
+     "url": "https://www.biospace.com/press-releases/lexicon-pharmaceuticals-reports-second-quarter-2026-financial-results-and-provides-clinical-updates"
+    },
+    {
+     "name": "Report of a conference talk by management, 3 Dec 2026 (third party)",
+     "date": "2026.12.03",
+     "url": "https://in.investing.com/news/stock-market-news/lexicon-at-piper-sandler-healthcare-conference-2027-catalysts-in-focus-93CH-5738480"
+    },
+    {
+     "name": "Lexicon release: first Phase 1 dosing of LX9851 (seen in a search extract)",
+     "date": "2026.03.23",
+     "url": "https://finviz.com/news/339154/"
+    },
+    {
+     "name": "Lexicon 10-K for 2025 (patents, partners, trials, competition)",
+     "date": "2026.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000050/lxrx-20251231.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lexicon 10-Q for Q3 2026 (balance sheet, costs, share count, loan, partners)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000128/lxrx-20260930.htm"
+  },
+  {
+   "name": "Lexicon Q3 2026 results release (8-K exhibit)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000124/pressreleaseearningsq311-0.htm"
+  },
+  {
+   "name": "Lexicon 10-K for 2025 (patents, partners, trials, competition)",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000050/lxrx-20251231.htm"
+  },
+  {
+   "name": "Lexicon 10-Q for Q2 2026",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000117/lxrx-20260630.htm"
+  },
+  {
+   "name": "Lexicon 10-Q for Q1 2026",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000101/lxrx-20260331.htm"
+  },
+  {
+   "name": "Lexicon 8-K: Hercules loan agreement",
+   "date": "2026.05.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000094/lxrx-20260504.htm"
+  },
+  {
+   "name": "Lexicon 8-K: preferred shares converted, authorised shares raised",
+   "date": "2026.04.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000065/lxrx-20260430.htm"
+  },
+  {
+   "name": "Lexicon 8-K: LX9851 licence to Novo Nordisk",
+   "date": "2025.03.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282225000019/lxrx-20250327.htm"
+  },
+  {
+   "name": "SEC filing list for Lexicon, read 22 Dec 2026",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1062822"
+  },
+  {
+   "name": "Schedule 13G/A: a 15.0% holder",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1062822/000031506626002771/xslSCHEDULE_13G_X02/primary_doc.xml"
+  },
+  {
+   "name": "FDA Orange Book, Inpefa: patents and exclusivity as listed",
+   "date": "2026.12.22",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=216203&Appl_type=N"
+  },
+  {
+   "name": "FDA Orange Book, Inpefa 400 mg tablet: patents and exclusivity as listed",
+   "date": "2026.12.22",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=002&Appl_No=216203&Appl_type=N"
+  },
+  {
+   "name": "DailyMed: Inpefa label",
+   "date": "2026.11.13",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a46614e-05f6-421a-b6f4-d6f8760d643a"
+  },
+  {
+   "name": "Drugs.com price guide: Inpefa (seen in a search extract)",
+   "date": "2026.12.22",
+   "url": "https://www.drugs.com/price-guide/inpefa"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06481891 (SONATA-HCM)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06481891"
+  },
+  {
+   "name": "Lexicon release on baseline patients in SONATA-HCM (repost)",
+   "date": "2026.10.23",
+   "url": "https://finviz.com/news/407236/lexicon-pharmaceuticals-provides-update-on-baseline-patient-characteristics-for-pivotal-phase-3-sonata-hcm-study-of-sotagliflozin-in-symptomatic-hypertrophic-cardiomyopathy"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06082063 (STENO1)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06082063"
+  },
+  {
+   "name": "NEJM 2026: aficamten in non-obstructive HCM (ACACIA-HCM), PubMed abstract",
+   "date": "2026.08.28",
+   "url": "https://doi.org/10.1056/NEJMoa2603021"
+  },
+  {
+   "name": "NEJM 2025: mavacamten in non-obstructive HCM (ODYSSEY-HCM), PubMed abstract",
+   "date": "2025.08.30",
+   "url": "https://doi.org/10.1056/NEJMoa2505927"
+  },
+  {
+   "name": "JACC 2024: sotagliflozin and health status in SOLOIST-WHF, PubMed abstract",
+   "date": "2024.09.17",
+   "url": "https://doi.org/10.1016/j.jacc.2024.06.036"
+  },
+  {
+   "name": "Nature Medicine 2021: dapagliflozin in preserved-ejection-fraction heart failure, PubMed abstract",
+   "date": "2021.10.28",
+   "url": "https://doi.org/10.1038/s41591-021-01536-x"
+  },
+  {
+   "name": "Circulation 2022: empagliflozin and health status in EMPEROR-Preserved (seen in a search extract)",
+   "date": "2022.01",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8763045"
+  },
+  {
+   "name": "Report of a conference talk by management, 18 Nov 2026 (third party)",
+   "date": "2026.11.18",
+   "url": "https://za.investing.com/news/stock-market-news/lexicon-at-jefferies-conference-sotagliflozin-pipeline-takes-center-stage-93CH-4582857"
+  },
+  {
+   "name": "Report of a conference talk by management, 1 Dec 2026 (third party)",
+   "date": "2026.12.02",
+   "url": "https://ph.investing.com/news/stock-market-news/lexicon-at-citi-annual-global-healthcare-conference-2026-hcm-readout-looms-93CH-2729044"
+  },
+  {
+   "name": "Report of a conference talk by management, 3 Dec 2026 (third party)",
+   "date": "2026.12.03",
+   "url": "https://in.investing.com/news/stock-market-news/lexicon-at-piper-sandler-healthcare-conference-2027-catalysts-in-focus-93CH-5738480"
+  },
+  {
+   "name": "Q3 2026 call transcript (third party)",
+   "date": "2026.11.05",
+   "url": "https://www.earningswhispers.com/transcript/LXRX/Q32026"
+  },
+  {
+   "name": "Q1 2026 call transcript (third party): how the trial was powered",
+   "date": "2026.06.01",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/06/01/lexicon-lxrx-q1-2026-earnings-transcript/"
+  }
+ ],
+ "researchNotes": "Written on 22 Dec 2026 from two fact files gathered that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source, and reviewed the same day (the second check is the last paragraph). sec.gov was read through a page-reading tool that returns extracts; the runway to the end of 2027, the March 2027 topline, the Q4 2027 HCM filing, the trial's powering and the 2026 cost guidance rest on third-party transcripts. Model check (valuation date 2026.9, discount rate 10.5%, tax 21%, price $1.79, the 22 Dec 2026 close): HCM $55.6M ($171.3M if approval were certain), type 1 diabetes $7.8M, Inpefa $8.8M, pilavapadin $8.3M, LX9851 $15.9M; drugs $96.3M, plus cash $183.2M, less debt $58.4M = equity $221.1M; $0.48 per diluted share (-73%). After costs $0.12 (-93%): spending with a present value of $366.1M and a raise of $270M, counted at $0.48 a share, the model value, because that is below the price (567M new shares). Stress test $0.30 (-83%); stress test after costs $0.04 (-98%). What the market pays for: $797M on basic shares ($832M diluted), less net cash of $124.8M, leaves $672M ($707M diluted) for drugs the model puts at $96.3M, before $366.1M of costs they also have to carry. The shares ranged from $1.10 to $2.68 in 52 weeks; February 2026 shares were sold at $1.30. Profile: commercial stage (10.5%), by the rule, because the company sells a product at a loss, although nearly all the value is in trials; at the 12% rate for a company without sales $0.45 ($0.12 after costs), at 9% $0.50 ($0.13). Sensitivities (model value per share, then after costs). SONATA-HCM wins: $0.66 and $0.24. HCM approval certain: $0.72 and $0.29. HCM fails, its costs spent: $0.29 and $0.03. HCM net price at the SGLT2 class level ($3,000, sales of $71M): $0.33 and $0.04; at the draft's $20,000 ($472M): $0.54 and $0.16; at $40,000 ($944M): $0.79 and $0.34; at $70,000, the myosin-inhibitor figure ($1,652M): $1.17 and $0.65, or $2.35 and $1.62 with approval certain. HCM exclusivity to 2038: $0.72 and $0.29; to 2042: $0.84 and $0.38, and $1.57 and $1.00 with approval certain; to 2042 with a $70,000 price: $2.90 and $2.03. After a trial win: $70,000 with the patent ending in 2033 $2.06 and $1.40; exclusivity to 2042 at my price $1.39 and $0.84; both $5.51 and $4.00. The net price, for the same patients, at which the model value equals the share price: $119,000 at today's odds, $59,000 after a trial win, $20,000 after a win with exclusivity to 2042. HCM peak halved $0.38 and $0.07; doubled $0.66 and $0.24. HCM odds 60%: $0.55 and $0.17; 33%: $0.43 and $0.10. HCM launch a year later, patent unchanged: $0.41 and $0.08. Margin 60%: $0.51 and $0.14. Pilavapadin worth nothing: $0.46 and $0.11. No type 1 diabetes line: $0.46 and $0.11. LX9851 without milestones $0.47 and $0.12; with all $930M $0.50 and $0.14; line left out $0.44 and $0.10. Every approval certain $1.58 and $1.00. HCM peak sales at which the model value equals the price: $2,800M (8.0 times my figure); $1,200M with approval certain; $950M with exclusivity to 2042; $4,250M for the value after costs to equal it. Yearly spending 20% higher $0.05 after costs, 20% lower $0.19; charged to two years after the HCM launch instead $0.18; no raise -$0.31. Main judgment calls. (1) Price in HCM, $15,000 net: a weighted figure between the class ($2,000 to $2,400 at Medicare) and the myosin inhibitors ($70,000 net in the Cytokinetics record), 2.0 times today's retail price of the same 400 mg tablet. (2) Exclusivity to 2033; the use patents that management mentions are not counted. (3) Trial odds of 50% from a weighted sum of possible effects. (4) One HCM line, not two, because the trial tests one result on the whole population. (5) Launch in late November 2028: filing in December 2027 and a ten-month review. How double counting is avoided: HCM and type 1 diabetes patients are separate from Inpefa's; launch selling costs are in the HCM margin; trial costs the lines carry are taken off the yearly spending by the calculator; the final loan payment is in debt once; the need for money is in the raise and not in the HCM odds (for pilavapadin the lack of a partner is in the odds, and no cost is charged for a Phase 3). Consistency with the tracker. The Cytokinetics and Edgewise records give the same pools (120,000 and 70,000) and $70,000 net for their drugs; mine is $15,000 because the same tablet is already on sale at a low price. Beside aficamten (25%) and EDG-7500 (12%) of the non-obstructive pool, 20% here would treat 57% of it; some patients would take two drugs. The Cytokinetics record already names sotagliflozin as a possible cheaper option, and the Edgewise record gives this trial the same 50%. The hypertrophic cardiomyopathy comparison agrees on 542 patients (440 and 102), on Q1 2027 and on the trial's dose of two 200 mg tablets. First-pass row: Inpefa at $15M today and a $100M peak (reported: $4.0M over four quarters); HCM at 45% on $1,000M to 2036; type 1 diabetes at 60% on $300M; pilavapadin at 15% on $1,500M to 2043, with a 35% margin and $350M of cost; LX9851 left out. This record has 43% on $350M to 2033, 40% on $110M, 8% on $900M with a partner paying, adds LX9851, counts $58.4M of debt for $60M and 464.7M diluted shares for 445.2M basic, and charges burn without the Novo Nordisk receipts. Not found or not confirmed: an HCM price or sales estimate from the company; Inpefa's list price; numbers of the later patents; the FDA list still shows no extension to 2033; the covenant amount; the size of the next Novo Nordisk milestone; guidance for 2027; the dose to be filed in type 1 diabetes; the result of the completed empagliflozin trial in HCM. People are referred to by role. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine and the cost calculator; for the two inputs the draft could not source, the Inpefa label, the FDA's Orange Book page for the 400 mg tablet, the two conference reports and the trial registry were read again). Three things changed. (1) The HCM net price, from $20,000 to $15,000, and with it peak sales from $470M to $350M. The draft set the price a little above the cost of two 200 mg Inpefa tablets, $15,300 a year. The label also has a 400 mg tablet, quoted at the same price per tablet (search extract), so the dose tested in HCM costs about $7,600 a year today and the draft's own reasoning leads to a lower figure. The new price weighs three outcomes, set out on the drug line. (2) The cost calculator was run again without two payments that fall due only on an event ($4.5M on a type 1 diabetes approval and $5M at the first Phase 3 dose of pilavapadin). They are not in today's costs, so the development the model charges covers less of those costs: yearly spending $92M to $93M. (3) The raise was rebuilt on the same cash schedule with the lower HCM sales and is rounded to the nearest $5M, not up to the next $10M: $260M to $270M. The model value moved from $0.54 to $0.48 a share, the value after costs from $0.16 to $0.12, the stress test from $0.33 to $0.30 and the stress test after costs from $0.05 to $0.04. Kept: cash of $183.2M at 30 Sep 2026 with nothing closed since; debt of $58.4M with the final payment and without the second loan tranche; 464.7M diluted shares, rebuilt by the treasury-stock method; exclusivity to May 2033; trial odds of 50% and approval odds of 43%; the patient pools and shares; the 50% margin and the launch in late 2028; the other four lines, which together carry $40.7M of the $96.3M of drug value; the dated events and the grades. What decides, and on what evidence. The patent date rests on the 10-K and on management's statement of 3 Dec 2026, against an FDA list that has not been updated; a later use patent is not counted because the HCM product would be the tablet already sold for heart failure. The price rests on no company figure: only on the tablet's present price, the class price and the chief executive's statement that HCM will have a new name and a different price. After a trial win the share price needs a net price of about $59,000; a longer patent life alone does not reach it. Limits stated and not changed: the cost rule holds the cost base flat after the trial ends and sets no HCM profit against it (charged to two years after the HCM launch the value after costs would be $0.18); pilavapadin is valued as if a partner will pay for Phase 3, and none exists (without the line $0.46); LX9851's peak sales are a placeholder (without the line $0.44). Not confirmed from a primary source: the runway to the end of 2027, the March 2027 topline, the Q4 2027 filing, the trial's powering, the 2026 cost guidance and the chief executive's statements on a new name and price (third-party transcripts); the price of the 400 mg tablet and the EMPEROR-Preserved figures (search extracts; the price page refused automated reading); the patent extension in the patent office's own list (its lists are spreadsheets and were not opened); the numbers of the later patents.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. At $1.79 the market pays $672M for the drugs, and the model gives them $96.3M. The shares have traded between $1.10 and $2.68 in the past year. They are low in dollars because there are 445 million of them. The market is paying for a win in hypertrophic cardiomyopathy at a far higher price than this record allows; a longer patent life alone would not be enough.",
+  "marketFears": [
+   "SONATA-HCM misses",
+   "Insurers treat sotagliflozin as one more SGLT2 pill",
+   "Generic sotagliflozin from 2033, or earlier if a challenge succeeds",
+   "A share sale soon after the result",
+   "A third FDA refusal in type 1 diabetes"
+  ],
+  "closesGap": [
+   {
+    "event": "SONATA-HCM topline (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Zynquista resubmission (guided Q1 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "FDA decision on Zynquista (my estimate)",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "HCM filing, with a price plan and patents to list (Q4 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "If the HCM trial fails the model value is $0.29 a share, close to the net cash of $0.27 a share, and $0.03 after costs.",
+   "A win alone does not carry the price on these inputs: $0.66 a share, $0.24 after costs.",
+   "At a class-level price HCM adds almost nothing: $0.33 a share.",
+   "The minimum-cash covenant starts on 1 Jun 2027 while cash is running down, and loan repayments of $21.3M a year follow in 2028 and 2029.",
+   "One holder with about half the shares can shape any financing or sale."
+  ],
+  "financing": "A raise of $270M is assumed. My schedule from $183.2M at 30 Sep 2026 holds cash costs at $91.9M a year ($105M guided for 2026 less stock compensation), adds Inpefa sales and the profit of the new uses at their odds, and pays the loan and its interest. Q4 2026: costs $23M, Inpefa $1M, new drugs $0M, loan $1M, cash $160M; 2027: costs $92M, Inpefa $4M, new drugs $0M, loan $9M, cash $63M; 2028: costs $92M, Inpefa $4M, new drugs $0M, loan $26M, cash -$51M; 2029: costs $92M, Inpefa $4M, new drugs $4M, loan $24M, cash -$159M; 2030: costs $92M, Inpefa $4M, new drugs $21M, loan $13M, cash -$239M; 2031 to late November: costs $83M, Inpefa $4M, new drugs $47M, loan $0M, cash -$271M. The $271M short at the end is rounded to the nearest $5M. Interest earned and milestones are not counted. The schedule has $63M at the end of 2027, in line with the finance chief's statement, but close to a covenant of unknown size. A trial win would probably be followed by a share sale at a higher price; a miss would probably bring cost cuts, which the schedule does not assume. The $75M at-the-market programme was unused at 30 Sep 2026.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $0.48 a share against $1.79 (-73%), $0.12 after costs (-93%), $0.30 under the stress test (-83%) and $0.04 with both (-98%). No reading reaches the price, and certain approval in HCM gives $0.72. The gap rests on two inputs: a net price of $15,000 a year and a patent that ends in 2033. The second check went through both. The patent date stands on the 10-K and on management's own words, and a later use patent would not protect a tablet that is already sold for heart failure. The price decides. After a trial win, patents to 2042 at my price give $1.39, still below the share price; a net price of $70,000 with the patent ending in 2033 gives $2.06, above it; the net price that matches the share price after a win is about $59,000. With both in the company's favour and no win yet, exclusivity to 2042 and $70,000, the value is $2.90 and $2.03 after costs. The company has said HCM will have its own name and price but has given no figure, and the same 400 mg tablet costs about $7,600 a year today. The read would change with a trial win of 4 points or more and a price near the myosin inhibitors that insurers accept."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "sotagliflozin, hypertrophic cardiomyopathy",
+  "reason": "The value rests on a use with no controlled proof yet. Even if it works, the patent on the molecule ends in 2033 according to the 10-K. That is close to Short-lived, a grade for assets that lose exclusivity before 2032. LX9851, with patents to about 2045, belongs mostly to Novo Nordisk, and pilavapadin has no money for Phase 3.",
+  "exclusivityThrough": "2033",
+  "threats": [
+   "A miss in SONATA-HCM",
+   "Generic SGLT2 pills and the low price of Inpefa",
+   "Generic challenges to sotagliflozin from May 2027"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 93,
+  "annualBasis": "$93M a year, from the tracker's cost calculator, by the README's rule for companies with drugs on the market. Revenue $4.0M (Inpefa, last four quarters; Novo Nordisk's milestones left out). Costs $105M, the middle of the 2026 guidance of $100M to $110M, stock compensation of $13.1M included ($9.8M in nine months); the third quarter at a yearly rate is $103.0M. Operating result -$101.0M. At today's sales the model credits $1.2M of profit and charges $28.9M of trials in the next twelve months (HCM $35M to its launch and type 1 diabetes $12.5M to its own; the $4.5M owed only on a type 1 diabetes approval and the $5M owed at the first Phase 3 dose of pilavapadin are left out, because they are not in today's costs), so $73.3M a year is not charged. Followed along Inpefa's sales the gap is $73M in 2026, $73M in 2027, $86M in 2028, $102M in 2029, $102M in 2030, $102M in 2031 with costs flat (present value $357M) and $73M in 2026, $74M in 2027, $90M in 2028, $108M in 2029, $110M in 2030, $112M in 2031 with costs growing 3% a year ($378M). The midpoint, $367M, is $93M a year. The rule holds the cost base where it is although SONATA-HCM ends in early 2027: I leave that in, because the money would go to the HCM filing, launch preparation and a new sales force before any sale. After the launch it is cautious, because part of this money and the selling cost inside the HCM margin may be the same. As a low bound, overhead alone ($39.5M a year, the middle of the guided selling and administrative range) would give $0.33 after costs with the same raise. Without stock compensation $80M a year.",
+  "untilYear": 2031.9,
+  "untilBasis": "The five-year limit from the valuation date. Inpefa, the only marketed drug, keeps exclusivity to 2033 and the gap is still open at the limit in both cases, so the charge stops by rule. The rule follows marketed and filed drugs only, so profit from an HCM launch in late 2028 is not set against it. Charged to 2030.9, two years after that launch, the value after costs would be $0.18.",
+  "raiseUSDm": 270,
+  "raiseBasis": "The shortfall of the cash schedule in the value case: $271M at late November 2031, rounded to $270M. It includes $58.4M of loan repayments and leaves out stock compensation. Without any raise the value after costs is -$0.31. The finance chief has said a full HCM launch needs more funding.",
+  "_checkNote": "Checked on 22 Dec 2026 (second check). The calculator's inputs were set against the fact files and the source check: revenue $4.0M (1.055 + 2.951 of Inpefa sales, Novo Nordisk's milestones out), costs $105M (the middle of the 2026 guidance, which rests on a call transcript; the third quarter at a yearly rate, $103.0M, would give about $2M a year less), stock compensation $13.1M (9.797 in nine months), cost of sales 8% of Inpefa sales. Changed: the calculator was run again without the two payments that fall due only on an event ($4.5M on a type 1 diabetes approval, $5M at the first Phase 3 dose of pilavapadin), which raised the yearly figure from $92M to $93M; the raise was rebuilt on the cash schedule with the lower HCM sales of the reviewed line and rounded to the nearest $5M, from $260M to $270M. The end year is the rule's five-year limit and was kept. The schedule was rebuilt by hand from the loan terms and the engine's sales path and agrees: $63M at the end of 2027 and $271M short in late 2031. Kept as a stated limit: the rule holds the cost base flat after SONATA-HCM ends and sets no HCM profit against it; charged to two years after the HCM launch the value after costs would be $0.18.",
+  "_method": "Worked out on 2026-12-22 by the rule in README, \"Stress test and value after costs\" (cost estimates for companies with drugs on the market), with the tracker's calculator: the gap between what the company spends, stock compensation counted, and what the model charges, followed along the model's sales with the cost base flat and growing 3% a year, midpoint taken, for five years at most."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "sotagliflozin-hcm",
+  "drug": "sotagliflozin",
+  "indication": "Hypertrophic cardiomyopathy",
+  "evidence": "No controlled result in hypertrophic cardiomyopathy. In worsening heart failure sotagliflozin gained 4.1 points over placebo on KCCQ-12 at four months.",
+  "vsStandard": "Aficamten gained 3.0 points in the non-obstructive form and mavacamten 2.7 (a miss). Sotagliflozin has not been compared with either, but needs no heart scans.",
+  "mechanism": "SGLT2 blockade is proven in heart failure, not in hypertrophic cardiomyopathy. What SGLT1 adds is not shown.",
+  "path": "One Phase 3 trial, 542 patients, fully enrolled; topline Q1 2027, filing Q4 2027, launch about the end of 2028 (my estimate).",
+  "risk": "The gain falls below the roughly 2.4 points needed for significance, or it wins and cannot hold a price above other SGLT2 pills.",
+  "provesIt": {
+   "event": "SONATA-HCM topline",
+   "date": "2027-03-31"
+  }
+ }
+}

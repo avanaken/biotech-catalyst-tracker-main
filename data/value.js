@@ -1813,7 +1813,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ino/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 61,
     "picked": false,
@@ -2965,7 +2965,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/aapg/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 66,
     "picked": false,
@@ -5303,7 +5303,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/prta/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 40,
     "picked": false,
@@ -9373,7 +9373,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/lxrx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 104,
     "picked": false,
@@ -9458,7 +9458,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/lbrx/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 105,
     "picked": false,
@@ -12002,7 +12002,7 @@ window.BT.value = {
      "url": "https://finviz.com/news/297117/replimune-reports-fiscal-third-quarter-2026-financial-results-and-provides-corporate-update"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 120,
     "picked": false,
@@ -12345,7 +12345,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/svra/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 123,
     "picked": false,
@@ -14835,7 +14835,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/brve/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -15669,7 +15669,7 @@ window.BT.value = {
      "url": "https://sec.gov/cgi-bin/browse-edgar?action=getcompany&company=amylyx"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -16710,7 +16710,7 @@ window.BT.value = {
      "url": "https://finviz.com/news/415760/dianthus-therapeutics-highlights-recent-business-achievements-and-reports-q3-2026-financial-results"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
