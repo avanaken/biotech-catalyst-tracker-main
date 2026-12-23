@@ -15,7 +15,8 @@ window.createPaceView = function (ui) {
   const shareText = (n) => n.status === 'covered' ? 'None: today\'s sales cover the price'
     : n.status === 'needs-growth' ? Math.round(n.share * 100) + '% of the modelled growth'
     : n.status === 'above-model' ? Math.round(n.share * 100) + '%: more than the model assumes'
-    : n.status === 'beyond' ? 'More than ' + P.MAX_SHARE + ' times the modelled growth' : 'Not computed';
+    : n.status === 'beyond' ? 'More than ' + P.MAX_SHARE + ' times the modelled growth'
+    : n.status === 'no-rise' ? 'Not solved: the model has sales at or below today\'s' : 'Not computed';
   // Fixed cost figures and the record's own value after costs keep one date. When the model has moved since, the values
   // here are on today's model and no longer match that figure, so the note says so.
   const movedText = (pc, n, c) => {
@@ -106,6 +107,8 @@ window.createPaceView = function (ui) {
 
   function view() {
     const all = (data.companies || []).map(study).filter(Boolean);
+    const readDates = all.map((s) => s.pc.readDate || data.asOf).sort(), firstRead = readDates[0] || data.asOf, lastRead = readDates[readDates.length - 1] || data.asOf;
+    const oneDate = firstRead === lastRead;
     const summary = all.map((s) => clickable(h('tr', null,
       td(null, h('span', { class: 'tick', text: s.c.ticker }), ' ', s.c.name),
       td('num ck-r', fmtPrice(s.n.price)),
@@ -116,14 +119,15 @@ window.createPaceView = function (ui) {
       td(null, h('span', { class: 'chip ck-' + s.pc.tone, text: s.pc.read }))), '#/company/' + encodeURIComponent(s.c.ticker)));
     const root = h('div', { class: 'ck' },
       h('div', { class: 'page-head' }, h('h1', { text: 'Sales pace' }),
-        h('span', { class: 'sub', text: all.length + ' companies · sales reported to ' + qLabel(data.latestQuarter) + ' · reads of ' + fmtDate(data.asOf) })),
+        h('span', { class: 'sub', text: all.length + ' companies · sales reported to ' + qLabel(data.latestQuarter) + ' · reads of ' + (oneDate ? fmtDate(firstRead) : fmtDate(firstRead) + ' to ' + fmtDate(lastRead)) })),
       h('p', { class: 'lede', text: 'For companies whose drugs on the market carry most of the value: the yearly sales at which the model\'s value after costs equals the share price, set beside the sales each drug has reported. A price that needs little of the modelled growth rests on sales already made. A price that needs most of it rests on the launch going to plan.' }),
       table([th('Company'), th('Price', 'ck-r'), th('Value at today\'s sales', 'ck-r'), th('Value at the model\'s sales', 'ck-r'), th('Growth the price needs'), th('Yearly sales now → needed'), th('Read')], summary),
-      h('p', { class: 'note', text: 'Prices and values follow the rest of the tracker and move with it. The reads are a judgment made on ' + fmtDate(data.asOf) + ' and do not move. This is model output beside reported sales, not a forecast.' }),
+      h('p', { class: 'note', text: 'Prices and values follow the rest of the tracker and move with it. ' + (oneDate ? 'The reads are a judgment made on ' + fmtDate(firstRead) : 'The reads are judgments made from ' + fmtDate(firstRead) + ' to ' + fmtDate(lastRead) + ', and each company\'s note gives its date. They') + ' do not move. This is model output beside reported sales, not a forecast.' }),
       all.map(section),
       h('div', { class: 'section' }, h('h2', { text: 'How this is worked out' }), h('ul', { class: 'ck-list' }, [
         'Every drug the company sells is scaled together, from today\'s yearly sales (the latest quarter times four) up to the model\'s peak. "The price needs 40% of the modelled growth" means the value after costs equals the share price when each drug ends up 40% of the way from today\'s sales to its modelled peak. The model\'s timing, margins, odds and exclusivity dates are not changed.',
-        'Costs come from the record\'s spending estimate. Four records have only a value after costs built by hand, which the engine cannot re-price: for those the record\'s own cost figures are held unchanged, and each company\'s note says what they are.',
+        'Costs come from the record\'s spending estimate. A record that has only a value after costs built by hand, which the engine cannot re-price, keeps its own cost figures unchanged, and the company\'s note says what they are.',
+        'Where the model has a drug\'s sales settling below today\'s, as with a one-time treatment working through the patients who already have the disease, the value does not rise along the path and no share is solved. The company\'s note says what the record\'s own sum gives.',
         '"Added" is the average rise in quarterly sales over the past four quarters, or over the quarters there are for a newer drug. "Reaches what the price needs" assumes each quarter keeps adding that many dollars. New drugs usually slow, so read it as the generous case.',
         'The Mispricing analysis tab asks a related question one program at a time: the peak sales, odds or margin of a single program that match the price. This tab moves all marketed drugs together and sets the answer beside reported sales.',
         'Quarterly sales are from each company\'s own results. Every quarterly total was checked against the SEC\'s data service. A new quarter is added by hand to data/src/pace/pace.json.'
