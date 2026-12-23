@@ -7715,6 +7715,101 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "builtAt": "2026-12-23T23:42:28.502Z",
+   "checked": [
+    "CGEM",
+    "AGEN",
+    "BCAX",
+    "CABA",
+    "CLRB",
+    "IONS",
+    "TRDA",
+    "AAPG",
+    "LEGN",
+    "LKFT",
+    "PHAR",
+    "SVRA",
+    "NKTR"
+   ],
+   "summary": "The FDA placed a clinical hold on all of Cabaletta's rese-cel trials after the patient death disclosed on 14 Dec, cutting its approval odds by the rules' 10-point default. Elsewhere Gilead's anito-cel was approved as a 4L+ competitor to Legend's CARVYKTI and Ionis disclosed new eplontersen terms with AstraZeneca, neither applied by the rules.",
+   "totals": {
+    "companies": 1,
+    "assets": 2,
+    "up": 0,
+    "down": 1
+   },
+   "companies": [
+    {
+     "ticker": "CABA",
+     "name": "Cabaletta Bio, Inc.",
+     "perShareOld": 1.17,
+     "perShareNew": 0.98,
+     "deltaPerShare": -0.19,
+     "deltaPct": -16.4,
+     "pipelineOldM": -40.6,
+     "pipelineNewM": -83,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": false,
+     "assets": [
+      {
+       "id": "rese-cel-myositis",
+       "drug": "rese-cel (resecabtagene autoleucel)",
+       "indication": "Dermatomyositis and antisynthetase syndrome in adults (juvenile dermatomyositis data to be filed with the adult BLA), refractory to standard care",
+       "rNPVOldM": -15,
+       "rNPVNewM": -42.3,
+       "deltaM": -27.4,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 45,
+         "new": 35
+        }
+       ],
+       "why": "Clinical hold on all RESET trials: approval odds 45% to 35% (10-point default).",
+       "sources": [
+        {
+         "title": "Cabaletta Bio 8-K, 23 Dec 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/d140504d8k.htm"
+        }
+       ]
+      },
+      {
+       "id": "rese-cel-ssc-ild",
+       "drug": "rese-cel (resecabtagene autoleucel)",
+       "indication": "Systemic sclerosis with interstitial lung disease in adults",
+       "rNPVOldM": -25.6,
+       "rNPVNewM": -40.7,
+       "deltaM": -15.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 15,
+         "new": 5
+        }
+       ],
+       "why": "Clinical hold on all RESET trials: approval odds 15% to 5% (10-point default).",
+       "sources": [
+        {
+         "title": "Cabaletta Bio 8-K, 23 Dec 2026",
+         "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/d140504d8k.htm"
+        }
+       ]
+      }
+     ],
+     "why": "On 22 Dec 2026 the FDA verbally placed a clinical hold on all rese-cel INDs (every RESET trial) after the fatal adverse event in RESET-Myositis, pending its investigation and a final risk mitigation plan; a formal letter is due within 30 days. Clinical hold rule, 10-point default because the source says nothing about odds: myositis approval odds 45% to 35%, systemic sclerosis-ILD 15% to 5%.",
+     "sources": [
+      {
+       "title": "Cabaletta Bio 8-K (item 8.01), 23 Dec 2026: FDA clinical hold on rese-cel INDs",
+       "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/d140504d8k.htm"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
