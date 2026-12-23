@@ -1,0 +1,685 @@
+{
+ "ticker": "BRVE",
+ "name": "Braveheart Bio, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "San Francisco, California",
+ "website": "https://braveheartbio.com",
+ "status": "independent",
+ "statusNote": "Independent. Listed on 6 Aug 2026 at $18.00 a share. SEC's filing list, read on 22 Dec 2026, shows no offering, merger or strategic review since; the last company report is of 10 Nov 2026 (third-quarter results). A 180-day lock-up on holders from the IPO ends about 1 Feb 2027 (my count from the prospectus date; early-release terms not found). The licence has a resale clause until 3 Mar 2027, but a sale of the whole company now would owe Hengrui 0% under it. Only a sublicence for the US, Europe or Japan could owe 15% of proceeds above 250% of the Series A valuation, and that part may already have ended with the start of LIONHEART-HCM. No change among senior officers was found in the last six months.",
+ "profile": "clinical_stage",
+ "oneLiner": "Braveheart has one drug, BHB-1893, a heart-muscle calming pill licensed from Hengrui of China and now in Phase 3 for both forms of hypertrophic cardiomyopathy. It has $503.5M of cash and no sales.",
+ "whyOnList": "Added on request on 22 Dec 2026. At $35.34 the market value is $3,176M. Net cash is $502.5M, so the market pays about $2,674M for one drug. The model gives BHB-1893 $361.9M in the obstructive form and $54.1M in the non-obstructive form, after odds and costs, and the shares $9.81 (-72%); after the overhead and staff cost the drug lines leave out, $6.60 (-81%). With approval certain in both forms the value is $14.18.",
+ "therapeuticAreas": [
+  "Cardiovascular",
+  "Hypertrophic cardiomyopathy"
+ ],
+ "market": {
+  "price": 35.34,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 3176,
+  "sharesBasicM": 89.87,
+  "sharesDilutedM": 93.6,
+  "sharesNote": "Basic: 89,870,352 shares at 6 Nov 2026 (Q3 10-Q cover). That count already holds the unvested restricted shares (7,798,660 at 30 Sep 2026), so they are not added again; 82,069,077 were outstanding without them. About 1.7M of the restricted shares vest only on share price hurdles (6 and 7.5 times the Series A price, about $26.28 and $32.85 after the share split on my arithmetic, both below this close) and are counted in full. Diluted 93.6M: 5,680,186 options at an average of $12.13 add 5,680,186 x (1 - 12.13 / 35.34) = 3.73M by the treasury-stock method. No warrants, pre-funded warrants, preferred stock or stock units were found. Grants since 30 Sep 2026 are not known. Without the unvested shares the value would be $10.71 a share.",
+  "cashUSDm": 503.5,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $121.291M, short-term US Treasuries $227.981M and long-term US Treasuries (under two years) $154.248M = $503.520M at 30 Sep 2026 (Q3 10-Q). It includes the IPO (24,437,500 shares at $18.00, about $404.4M net). No financing has been reported since. Spending since that date is not deducted, as in every record.",
+  "debtUSDm": 1,
+  "debtNote": "No loans, notes or royalty financing. The $1.0M is a technology-transfer milestone to Hengrui, reached in August 2026 and accrued but unpaid at 30 Sep 2026: a fixed amount owed for the licence. Left out: the office lease ($0.5M), which is in the yearly spending, and a $6.1M liability for changed executive share awards, which is settled in shares already in the count.",
+  "quarterlyOpexUSDm": 30.1,
+  "runwayGuidance": "10 Nov 2026: existing cash and investments are expected to fund the current operating plan 'into 2029' (Q3 release; the same on 8 Sep 2026).",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 43.4,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 22 Dec 2026): six analysts, average target $43.40, median $45, range $35 to $49. No revenue estimate was confirmed at a source."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Nothing counted. Tax losses are not valued: $4.3M federal and none for the states at the end of 2025 (Q3 10-Q; the accumulated deficit was $122.4M at 30 Sep 2026). The company pays no tax; the engine taxes the drug's profit at 21%. Hengrui's heart failure trial is not counted: Braveheart holds the rights outside Greater China but has announced no trial of its own.",
+ "thesis": {
+  "bull": [
+   "The class works: Camzyos and Myqorzo both raised exercise capacity in Phase 3, and Myqorzo beat metoprolol, the comparator in LIONHEART-HCM, by 2.3 mL/kg/min.",
+   "In 42 people, 79% had a gradient below 30 mmHg at 52 weeks and 67% had it by week 1, with at most one dose step planned in Phase 3.",
+   "Two Phase 3 trials cover the obstructive form: a finished-enrolling China trial of 228 people (results in the first half of 2027) and LIONHEART-HCM (interim in the second half of 2027).",
+   "The class sells: Camzyos made $1,149M in nine months of 2026, up from $714M.",
+   "Cash of $503.5M lasts into 2029 on the company plan, past the first three data events."
+  ],
+  "bear": [
+   "The market pays about $2,674M for one licensed drug that would be the third or fourth of its kind. The model value is $9.81 a share, and $14.18 even with approval certain.",
+   "The obstructive data come from 42 people in China with no control group.",
+   "It is taken twice a day; both rivals are taken once. A safety programme with heart scans (REMS) may be required, as for them.",
+   "Hengrui takes 5% to 10% of sales and up to $1.0B of sales milestones.",
+   "No US patent on the molecule is granted yet, and generic Camzyos could arrive in 2036, about when this drug would peak."
+  ],
+  "keyDebate": "Is one more myosin inhibitor worth $2,674M? On my inputs BHB-1893 reaches $1,435M of peak sales in both forms. The price needs about $6,750M at the record's odds, or about $4,150M if approval were certain, against about $1.86 billion a year for the whole class today. The first test is the China Phase 3 in the first half of 2027."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-01",
+   "windowEnd": "2027-02-05",
+   "dateLabel": "About 1 Feb 2027 (my count: 180 days from 5 Aug 2026)",
+   "certainty": "estimated",
+   "event": "IPO lock-up on earlier holders ends",
+   "assetId": "",
+   "type": "Other",
+   "importance": "medium",
+   "winLooksLike": "Large holders keep their shares. Five holders and the licensor report about two thirds of the company between them.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1055951/000094787126000860/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (Lexicon's guidance, as in the tracker's HCM comparison)",
+   "certainty": "guided",
+   "event": "Rival: SONATA-HCM Phase 3 topline for sotagliflozin in both forms of the disease",
+   "assetId": "bhb-1893-nhcm",
+   "type": "Competitor readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "For Braveheart, a miss. A win would put a simple pill with no heart-function risk in front of patients years earlier (the 50% is my estimate that the rival wins).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06481891"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Study 301: topline of Hengrui's Phase 3 in obstructive HCM in China (228 people, against placebo)",
+   "assetId": "bhb-1893-ohcm",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 85,
+   "winLooksLike": "A clear win on the 24-week response rate, few people with an ejection fraction below 50%, and a gain in exercise capacity close to Myqorzo (+1.7).",
+   "sourceUrl": "https://biospace.com/press-releases/braveheart-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "52-week extension data in non-obstructive HCM",
+   "assetId": "bhb-1893-nhcm",
+   "type": "Phase 2 data",
+   "importance": "medium",
+   "posPct": 65,
+   "winLooksLike": "Symptom gains hold for a year and few ejection fractions fall below 50% (7% did for a time in the first 12 weeks).",
+   "sourceUrl": "https://biospace.com/press-releases/braveheart-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "By 30 Jun 2027 (company: first half of 2027; the registry has listed it as recruiting since 18 Dec 2026)",
+   "certainty": "guided",
+   "event": "First patient in NOBLEHEART-HCM (Phase 3, non-obstructive form)",
+   "assetId": "bhb-1893-nhcm",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 95,
+   "winLooksLike": "A dosing notice early in 2027.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07946107"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "TRUEHEART-HCM starts (Phase 2b, one fixed dose with no titration visits, obstructive form)",
+   "assetId": "bhb-1893-ohcm",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "A registry entry with a size and endpoint large enough to support a fixed-dose label.",
+   "sourceUrl": "https://biospace.com/press-releases/braveheart-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (the tracker's estimate)",
+   "certainty": "estimated",
+   "event": "Rival: FDA decision on aficamten in non-obstructive HCM",
+   "assetId": "bhb-1893-nhcm",
+   "type": "Competitor decision",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Approval would confirm that the FDA accepts this class and these endpoints in the non-obstructive form, but gives the rival a start of about four years (the odds are those of the tracker's Cytokinetics record).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "LIONHEART-HCM interim: outflow gradient and ejection fraction at 12 weeks in about 60 people",
+   "assetId": "bhb-1893-ohcm",
+   "type": "Phase 3 interim",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "A large fall in the gradient against metoprolol with almost no ejection fraction below 50%, and an FDA that agrees to an early filing. It does not test the main endpoint, exercise capacity.",
+   "sourceUrl": "https://biospace.com/press-releases/braveheart-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "date": "2029-02-15",
+   "windowEnd": "2029-03-31",
+   "dateLabel": "Early 2029 (my estimate; registry primary completion October 2028)",
+   "certainty": "estimated",
+   "event": "LIONHEART-HCM result on peak oxygen uptake at 24 weeks",
+   "assetId": "bhb-1893-ohcm",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "A gain near the 2.3 mL/kg/min that Myqorzo had over metoprolol.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07755904"
+  }
+ ],
+ "assets": [
+  {
+   "id": "bhb-1893-ohcm",
+   "drug": "BHB-1893",
+   "brand": "none yet",
+   "codes": "BHB-1893; HRS-1893 (Hengrui)",
+   "indication": "Symptomatic obstructive hypertrophic cardiomyopathy (oHCM), adults",
+   "modality": "small molecule",
+   "target": "Cardiac myosin",
+   "mechanism": "Oral, twice-daily cardiac myosin inhibitor: it reduces the number of motor proteins pulling at once, which calms an over-contracting heart. Same class as Camzyos and Myqorzo.",
+   "stage": "Phase 3",
+   "stageDetail": "LIONHEART-HCM, the company's own global Phase 3 (NCT07755904), started on 2 Sep 2026 and is recruiting: about 210 adults, double-blind, 2:1 against metoprolol (the ratio is from a search extract of the S-1), 24 weeks, primary completion October 2028. That trial, not the China one, puts the line in Phase 3. Hengrui's Study 301 (NCT07021976; 228 people in China, placebo-controlled) is fully enrolled. A Phase 2b with one fixed dose, TRUEHEART-HCM, is planned for the first half of 2027.",
+   "designations": "None found (no orphan, Fast Track or Breakthrough designation). No clinical hold found.",
+   "rights": "Licensed from Jiangsu Hengrui on 3 Sep 2025: worldwide rights except mainland China, Hong Kong, Macau and Taiwan, with the right to sublicense. Braveheart paid $32.5M in cash and $32.5M in shares at face value (booked at $25.7M), and pays for all further work in its territory. It owes royalties of 5% to 10% of annual net sales in ten tiers, up to $1.0B of commercial milestones on annual sales (nine payments) and up to $13.0M more of development milestones (my arithmetic: $23.0M in all less $10.0M reached; the 10-Q does not state the balance); the triggers and tier limits are redacted. Hengrui may end the licence for an uncured breach, insolvency or a patent challenge.",
+   "econType": "owned",
+   "netMarginPct": 39,
+   "econNote": "My estimate. US sales (84%) at 55%, the rate of the tracker's Cytokinetics record before royalties, because a REMS is likely here too; outside the US (16%) at 25%, through a partner or a small force: 0.84 x 55 + 0.16 x 25 = 50.2%. Less 8 points of royalty to Hengrui (range 5% to 10%; the tier limits are redacted, and 8% is my estimate at about $1,435M of yearly sales). Less 3 points for the commercial milestones: I assume about $350M of the $1.0B falls due on sales of about $12 billion over the drug's life. 50.2 - 8 - 3 = 39%. Both are taken here and nowhere else. A royalty one point higher in both forms: $9.64 a share; at the top rate of 10%, $9.46; with no milestones, $10.35.",
+   "peakSalesUSDm": 825,
+   "peakSalesBasis": "My estimate, on the pool, class reach and price of the tracker's Cytokinetics and Edgewise records. US: about 120,000 people with symptomatic oHCM who could take this class (Cytokinetics' figure, not opened again), of whom 55% are treated in the end. BHB-1893 is given 15%: 120,000 x 55% x 15% = 9,900 people, at about $70,000 net a year (an assumption; Myqorzo lists at $108,400) = $693M. Outside the US about $132M, 16% of the total. Total $825M. Why 15%: those records give aficamten 45% and EDG-7500 20%, so a third myosin inhibitor has to share what Camzyos leaves. For it: it could arrive before EDG-7500, it reaches its effect in days with one planned dose step, and a trial against metoprolol supports first use. Against it: Camzyos will have had about eight years and Myqorzo four; it is taken twice a day; a REMS is likely; and generic Camzyos may come in 2036. To earn more it must show a fixed dose with few heart scans, or a lighter REMS. The three at their full shares leave 20% for Camzyos, less than its share today, so not every record can come true; at each record's odds they can. With EDG-7500's figures in both forms ($1,100M and $735M) the value is $11.90. The company counts more patients: about 196,000 diagnosed with oHCM in the US in 2026, growing about 10% a year; many have mild disease or do well on beta-blockers. Both forms at half: $6.36 a share; at twice: $16.72.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.4,
+   "yearsToPeak": 6,
+   "loeYear": 2041.5,
+   "loeBasis": "No granted US patent on the molecule was found. Two families cover it, both still applications in the US, with expected ends in 2041 and about 2042 if granted (registration statements, seen in search extracts and not confirmed in the filing itself; the company says its portfolio is at an early stage). A third covers crystal forms (2043, seen in one draft only) and two cover the uses (about 2045 and 2046). I use mid-2041, the earlier family, and count no extension. Odds of grant, my estimate: 85%, because the first family has granted patents in some of 15 other jurisdictions. If neither were granted, a new drug still has five years of data protection and usually a stay of up to 30 months once a generic is challenged, so about 2037.9 on this launch: $7.64 a share. Weighing that at 15% against the first family alone gives $9.49, and against the second family $9.88, on either side of the record's $9.81. An extension, capped at 14 years from approval, could run to about 2044.4: $11.03. Medicare can choose a small molecule about seven years after approval, with the price in force about two years later, so about 2039; the model takes no cut, and ending exclusivity in 2039.5 as a harsh bound gives $8.71. No orphan designation was found. The nearer limit is generic Camzyos: Bristol Myers Squibb gives 2036 for its US exclusivity (2025 10-K, read on a data site), about when this drug would reach its peak.",
+   "remainingDevCostUSDm": 153,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 85,
+   "posApprovalPct": 72,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate about 60%. Up 12 points. The class is proven: mavacamten and aficamten both raised peak oxygen uptake over placebo (+1.4 and +1.7), and aficamten beat metoprolol by 2.3 (95% interval 1.5 to 3.1) in 175 people, the design LIONHEART-HCM follows. My arithmetic from that interval: 210 people at 2:1 would show a true gain of 1.5 97% of the time, 1.2 86% and 1.0 72%. BHB-1893 brings the gradient down as its rivals do, with no serious event judged related in what was read. Held back by: 42 people, all in China, with no control group; a gain in peak oxygen uptake of only +1.0 at 12 weeks in the best group (+2.7 at 52 weeks); two brief falls of ejection fraction below 50%; a move of manufacturing out of China; and a company that says it has not fully audited Hengrui's data. A rough sum: 0.93 for the effect x 0.92 for finishing without a safety stop x 0.85 for approval = 73%. What China can support: a placebo-controlled win there raises the odds that the drug works and adds safety data, and one trial plus confirmatory evidence can in law support a US filing. What it cannot: the FDA expects results that apply to US patients, its main measure is a response rate and not LIONHEART's, and management said the FDA asked for drug-level data across ancestries. The company sees potential for Study 301 with the LIONHEART interim to support a US filing (Q3 release); that is its hope, and no FDA statement accepting it was found. Next event: Study 301, 85% to succeed; approval after success about 85%. At the plain 60% in both forms the value is $9.67.",
+   "keyTrial": "LIONHEART-HCM: Phase 3, about 210 adults, 2:1 against metoprolol, double-blind, 24 weeks; 40 mg twice daily with one possible step to 60 mg at week 4; primary endpoint peak oxygen uptake. A blinded interim in about 60 people (size from a search extract of the S-1 and a third-party transcript) looks at gradient and ejection fraction at 12 weeks. Study 301 (China): 228 people, double-blind against placebo, response rate at 24 weeks.",
+   "efficacy": "Study 201 (Phase 2, open-label, 42 people in three dose groups, China), 12 weeks: gradient below 30 mmHg in 50% to 86%; in the best group of 14, peak oxygen uptake +1.0 mL/kg/min, KCCQ +10.5 points, NT-proBNP -88%, 57% improved at least one NYHA class. At 52 weeks in the extension: gradient below 30 mmHg in 79% (33 of 42; 88% at week 39), peak oxygen uptake +2.7, KCCQ +17.3 points, 60% in NYHA class I. No control group, so the symptom and exercise gains include any placebo effect.",
+   "safety": "Extension to 52 weeks, 42 people: two brief falls of ejection fraction below 50% (48% and 49%), both back on a lower dose; no severe or serious adverse event on treatment; nobody stopped for good because of one.",
+   "evidenceGaps": "No controlled result in this form. No patient data outside China. Whether the FDA would take Study 301 and the LIONHEART interim as enough. The share of people needing the dose step in practice. The size of TRUEHEART-HCM. A dossier made with drug from a plant outside China.",
+   "nextCatalyst": "Study 301 topline, first half of 2027 (guided); LIONHEART-HCM interim, second half of 2027 (guided).",
+   "competition": "Camzyos (mavacamten, Bristol Myers Squibb) sold $420M in Q3 2026 against $296M a year earlier. Myqorzo (aficamten, Cytokinetics), on the market since January 2026, sold $44.5M and took about 45% of new class prescriptions leaving Q3 (the tracker's Cytokinetics record). Both are once daily, with a boxed warning for heart failure and a REMS. EDG-7500 (Edgewise) plans a Phase 3 with no echo-guided dosing. Sotagliflozin (Lexicon) reads out in Q1 2027.",
+   "categoryName": "Hypertrophic cardiomyopathy: cardiac myosin inhibitors",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Camzyos (mavacamten, Bristol Myers Squibb), Myqorzo (aficamten, Cytokinetics), EDG-7500 (Edgewise), sotagliflozin (Lexicon), metoprolol (generic)",
+   "risks": [
+    "A third drug of the class with nothing a doctor would switch for",
+    "The FDA wants the full LIONHEART result, so no filing before 2029",
+    "US patents on the molecule are refused or narrowed",
+    "Twice-daily dosing and a REMS like its rivals",
+    "Supply rests on one maker in China until a second plant is ready"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07755904 (LIONHEART-HCM)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07755904"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07021976 (Study 301, China Phase 3)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07021976"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06516068 (Study 201, Phase 2 in obstructive HCM)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06516068"
+    },
+    {
+     "name": "Braveheart Bio 52-week data in obstructive HCM (8-K exhibit)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026071586/brve-ex991pr110626.htm"
+    },
+    {
+     "name": "Hengrui and Braveheart: Phase 2 results in obstructive HCM",
+     "date": "2026.03.30",
+     "url": "https://forbion.com/news-insights/news/hengrui-pharma-and-braveheart-bio-announce-positive-phase-2-results-with-hrsbhb-1893-in-obstructive-hypertrophic-cardiomyopathy/"
+    },
+    {
+     "name": "Braveheart Bio Q3 2026 results (BioSpace copy)",
+     "date": "2026.11.10",
+     "url": "https://biospace.com/press-releases/braveheart-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+     "name": "Braveheart Bio Form S-1 (trial design, patents, rivals)",
+     "date": "2026.07.14",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026048213/braveheartbioinc-sx1.htm"
+    },
+    {
+     "name": "Braveheart Bio Form S-1/A (use of the China Phase 3 at the FDA; seen in search extracts)",
+     "date": "2026.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026050756/braveheartbioinc-sx1a.htm"
+    },
+    {
+     "name": "Braveheart Bio investor update transcript (third party)",
+     "date": "2026.11",
+     "url": "https://stockanalysis.com/stocks/brve/transcripts/796657-investor-update/"
+    },
+    {
+     "name": "Investing.com on a 30 Sep 2026 investor forum (secondary source; the article has date errors)",
+     "date": "2026.09.30",
+     "url": "https://za.investing.com/news/stock-market-news/braveheart-at-stifel-cardiometabolic-forum-cashrich-push-in-hcm-93CH-4485015"
+    },
+    {
+     "name": "Exclusive licence agreement with Jiangsu Hengrui, 3 Sep 2025 (S-1 exhibit 10.8, redacted)",
+     "date": "2026.07.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026048213/exhibit108-sx1.htm"
+    },
+    {
+     "name": "Braveheart Bio Q3 2026 Form 10-Q (balance sheet, share count, licence terms, options)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/bhb-20260930.htm"
+    },
+    {
+     "name": "Braveheart Bio IPO prospectus (424B4; use of proceeds, manufacturing)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026054354/braveheartbioinc-sx1a2.htm"
+    },
+    {
+     "name": "MAPLE-HCM in the New England Journal of Medicine (PubMed; from the tracker's HCM comparison)",
+     "date": "2025.08.30",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40888697/"
+    },
+    {
+     "name": "Bristol Myers Squibb Q3 2026 Form 10-Q (Camzyos sales)",
+     "date": "2026.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
+    },
+    {
+     "name": "Bristol Myers Squibb 2025 Form 10-K (Camzyos US exclusivity to 2036; copy on a data site)",
+     "date": "2026.02.11",
+     "url": "https://www.boardroomalpha.com/sec/bmy-10-k-2026-02-11-0000014272-26-000004"
+    },
+    {
+     "name": "Cytokinetics Q3 2026 results (Myqorzo sales; filing plan in non-obstructive HCM)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+    },
+    {
+     "name": "Myqorzo label (DailyMed)",
+     "date": "2026.11",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd778507-1274-4d1a-a659-5431d55c543a"
+    },
+    {
+     "name": "Managed Healthcare Executive: Myqorzo list price $108,400 a year (trade press)",
+     "date": "2026.02.01",
+     "url": "https://www.managedhealthcareexecutive.com/view/myqorzo-is-now-available-for-rare-heart-condition-at-a-108-400-annual-price"
+    },
+    {
+     "name": "Edgewise release on the end-of-Phase 2 meeting for EDG-7500 (Finviz copy)",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/416926/edgewise-therapeutics-announces-productive-end-of-phase-2-meeting-with-fda-for-edg-7500-in-hcm-phase-3-protocol-features-tolerability-based-dose-escalation-without-safety-echo-monitoring"
+    }
+   ]
+  },
+  {
+   "id": "bhb-1893-nhcm",
+   "drug": "BHB-1893",
+   "brand": "none yet",
+   "codes": "BHB-1893; HRS-1893 (Hengrui)",
+   "indication": "Symptomatic non-obstructive hypertrophic cardiomyopathy (nHCM), adults",
+   "modality": "small molecule",
+   "target": "Cardiac myosin",
+   "mechanism": "Oral, twice-daily cardiac myosin inhibitor: it reduces the number of motor proteins pulling at once, which calms an over-contracting heart. Same class as Camzyos and Myqorzo.",
+   "stage": "Phase 3",
+   "stageDetail": "NOBLEHEART-HCM (NCT07946107), the company's own Phase 3, is listed as recruiting at three US sites (registry update of 18 Dec 2026): about 600 adults, double-blind against placebo, 36 weeks, primary completion December 2029. The tracker counts a drug as Phase 3 once the registry shows the trial recruiting. The company still guides the start to the first half of 2027, and no first dosing has been announced.",
+   "designations": "None found.",
+   "rights": "Licensed from Jiangsu Hengrui on 3 Sep 2025: worldwide rights except mainland China, Hong Kong, Macau and Taiwan, with the right to sublicense. Braveheart paid $32.5M in cash and $32.5M in shares at face value (booked at $25.7M), and pays for all further work in its territory. It owes royalties of 5% to 10% of annual net sales in ten tiers, up to $1.0B of commercial milestones on annual sales (nine payments) and up to $13.0M more of development milestones (my arithmetic: $23.0M in all less $10.0M reached; the 10-Q does not state the balance); the triggers and tier limits are redacted. Hengrui may end the licence for an uncured breach, insolvency or a patent challenge.",
+   "econType": "owned",
+   "netMarginPct": 38,
+   "econNote": "Same build as the obstructive line: 55% on US sales (80%) and 25% elsewhere (20%) = 49%, less 8 points of royalty and 3 of commercial milestones = 38%. Royalties and milestones run on the total sales of the drug, so both lines carry the same rates.",
+   "peakSalesUSDm": 610,
+   "peakSalesBasis": "My estimate, on the pool and price of the tracker's Cytokinetics record. US: about 70,000 people with symptomatic nHCM who could be treated. BHB-1893 is given 10%, 7,000 people, at about $70,000 net = $490M. Outside the US about $120M, 20% of the total. Total $610M. Those records give aficamten 25% and EDG-7500 12%, so the three would treat 47% of the pool if all came true. Lower than EDG-7500 because this is a second drug of aficamten's own class, taken twice a day, about four years later. Mavacamten's new trial (primary completion July 2029) could bring a fourth. The company puts diagnosed US patients at about 145,000 in 2026. No patient is on both lines: the two forms are separate groups.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.8,
+   "yearsToPeak": 6,
+   "loeYear": 2041.5,
+   "loeBasis": "No granted US patent on the molecule was found. Two families cover it, both still applications in the US, with expected ends in 2041 and about 2042 if granted (registration statements, seen in search extracts and not confirmed in the filing itself; the company says its portfolio is at an early stage). A third covers crystal forms (2043, seen in one draft only) and two cover the uses (about 2045 and 2046). I use mid-2041, the earlier family, and count no extension. Odds of grant, my estimate: 85%, because the first family has granted patents in some of 15 other jurisdictions. If neither were granted, a new drug still has five years of data protection and usually a stay of up to 30 months once a generic is challenged, so about 2037.9 on this launch: $7.64 a share. Weighing that at 15% against the first family alone gives $9.49, and against the second family $9.88, on either side of the record's $9.81. An extension, capped at 14 years from approval, could run to about 2044.4: $11.03. Medicare can choose a small molecule about seven years after approval, with the price in force about two years later, so about 2039; the model takes no cut, and ending exclusivity in 2039.5 as a harsh bound gives $8.71. No orphan designation was found. The nearer limit is generic Camzyos: Bristol Myers Squibb gives 2036 for its US exclusivity (2025 10-K, read on a data site), about when this drug would reach its peak.",
+   "remainingDevCostUSDm": 138,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 42,
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate about 60%. Down 18 points, to 42%. The bar is hard: aficamten won with small gains (KCCQ 3.0 points, peak oxygen uptake 0.67) in 517 people and mavacamten missed with almost the same (2.7 and 0.47) in 580. My arithmetic from the published intervals, scaled to 600 people split evenly (the registry does not give the ratio): if BHB-1893 does as well as aficamten, it shows the symptom gain 72% of the time and the exercise gain 89%, about 64% for both if they are independent; at mavacamten's effect 63% and 61%, about 38% for both. How the trial shares its error rate between the two is not published. I take 50% for the readout and 84% for approval after it. In favour: this form has placebo-controlled Phase 2 data, with KCCQ +5.5 points over placebo at the high dose and large falls in NT-proBNP. Against: those are 28 people a group, no p value was seen for KCCQ or oxygen uptake, and the headline oxygen gain (+0.9) is for people who reached 60 mg, while the whole high-dose group shows +0.5, close to what mavacamten had when it missed. The odds of the two forms are linked: a safety problem would hit both.",
+   "keyTrial": "NOBLEHEART-HCM: Phase 3, about 600 adults aged 18 to 75, NYHA class II or III, twice daily against placebo; two primary endpoints at 36 weeks, KCCQ clinical score and peak oxygen uptake.",
+   "efficacy": "Study 202 (Phase 2, placebo-controlled, 84 people, China), 12 weeks. High dose against placebo: KCCQ +5.5 points; 52% gained 20 points or more against 21%. Peak oxygen uptake +0.5 mL/kg/min over placebo in the high-dose group (draft registration statement); the +0.9 in the company release is only for people who reached 60 mg. NT-proBNP -68% to -69%.",
+   "safety": "Study 202: ejection fraction below 50% for a time in 4 of 56 treated (7%; lows of 46% to 49%), all recovered. Four serious events, all judged unrelated: three on drug, among them one atrial fibrillation, and one on placebo.",
+   "evidenceGaps": "P values for symptoms and exercise in Phase 2; the split between groups and the error plan of NOBLEHEART-HCM; confirmed first dosing; how the FDA reads small gains in this form.",
+   "nextCatalyst": "52-week extension data, first half of 2027 (guided). NOBLEHEART-HCM result about spring 2030 (my estimate).",
+   "competition": "No drug is approved for nHCM. Aficamten met both main endpoints in ACACIA-HCM, with a US filing planned for Q4 2026 (not seen by 22 Dec). Mavacamten missed in ODYSSEY-HCM; a second trial, SOLSTICE-HCM (500 people), is due to start on 29 Dec 2026. EDG-7500 (about 400 people planned) and sotagliflozin (Q1 2027) also test this form.",
+   "categoryName": "Hypertrophic cardiomyopathy: cardiac myosin inhibitors",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Aficamten (Cytokinetics; filing planned), mavacamten (Bristol Myers Squibb; second Phase 3), EDG-7500 (Edgewise), sotagliflozin (Lexicon), ninerafaxstat (Imbria)",
+   "risks": [
+    "A true effect like mavacamten's and a trial that just misses",
+    "Aficamten is about four years ahead",
+    "Falls in ejection fraction are more common in this form",
+    "The trial costs more than the line is worth if peak sales are lower"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07946107 (NOBLEHEART-HCM; recruiting)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07946107"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06816251 (Study 202, Phase 2 in non-obstructive HCM)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06816251"
+    },
+    {
+     "name": "Hengrui and Braveheart: Phase 2 results in non-obstructive HCM",
+     "date": "2026.05.11",
+     "url": "https://forbion.com/news-insights/news/hengrui-pharma-and-braveheart-bio-announce-positive-phase-2-results-with-hrsbhb-1893-in-non-obstructive-hypertrophic-cardiomyopathy/"
+    },
+    {
+     "name": "Braveheart Bio Q3 2026 results (BioSpace copy)",
+     "date": "2026.11.10",
+     "url": "https://biospace.com/press-releases/braveheart-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+     "name": "Braveheart Bio amended draft registration statement (patients, patents)",
+     "date": "2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162827926000717/filename1.htm"
+    },
+    {
+     "name": "Exclusive licence agreement with Jiangsu Hengrui, 3 Sep 2025 (S-1 exhibit 10.8, redacted)",
+     "date": "2026.07.15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026048213/exhibit108-sx1.htm"
+    },
+    {
+     "name": "Braveheart Bio IPO prospectus (424B4; use of proceeds, manufacturing)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026054354/braveheartbioinc-sx1a2.htm"
+    },
+    {
+     "name": "ACACIA-HCM in the New England Journal of Medicine (PubMed; from the tracker's HCM comparison)",
+     "date": "2026.08.28",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42663312/"
+    },
+    {
+     "name": "ODYSSEY-HCM in the New England Journal of Medicine (PubMed; from the tracker's HCM comparison)",
+     "date": "2025.08.30",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40888717/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07940777 (SOLSTICE-HCM, mavacamten in non-obstructive HCM)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07940777"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06481891 (SONATA-HCM, sotagliflozin)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06481891"
+    },
+    {
+     "name": "Cytokinetics Q3 2026 results (Myqorzo sales; filing plan in non-obstructive HCM)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+    },
+    {
+     "name": "Edgewise release on the end-of-Phase 2 meeting for EDG-7500 (Finviz copy)",
+     "date": "2026.11.05",
+     "url": "https://finviz.com/news/416926/edgewise-therapeutics-announces-productive-end-of-phase-2-meeting-with-fda-for-edg-7500-in-hcm-phase-3-protocol-features-tolerability-based-dose-escalation-without-safety-echo-monitoring"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Braveheart Bio Q3 2026 Form 10-Q (balance sheet, share count, licence terms, options)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/bhb-20260930.htm"
+  },
+  {
+   "name": "Braveheart Bio Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072702/brve-q3268xkex991xearnings.htm"
+  },
+  {
+   "name": "Braveheart Bio Q3 2026 results (BioSpace copy)",
+   "date": "2026.11.10",
+   "url": "https://biospace.com/press-releases/braveheart-bio-reports-third-quarter-2026-financial-results-and-provides-business-update"
+  },
+  {
+   "name": "Braveheart Bio Q2 2026 Form 10-Q",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026060905/bhb-20260630.htm"
+  },
+  {
+   "name": "Exclusive licence agreement with Jiangsu Hengrui, 3 Sep 2025 (S-1 exhibit 10.8, redacted)",
+   "date": "2026.07.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026048213/exhibit108-sx1.htm"
+  },
+  {
+   "name": "Braveheart Bio IPO prospectus (424B4; use of proceeds, manufacturing)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026054354/braveheartbioinc-sx1a2.htm"
+  },
+  {
+   "name": "Braveheart Bio Form S-1 (trial design, patents, rivals)",
+   "date": "2026.07.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026048213/braveheartbioinc-sx1.htm"
+  },
+  {
+   "name": "Braveheart Bio Form S-1/A (use of the China Phase 3 at the FDA; seen in search extracts)",
+   "date": "2026.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026050756/braveheartbioinc-sx1a.htm"
+  },
+  {
+   "name": "Braveheart Bio amended draft registration statement (patients, patents)",
+   "date": "2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162827926000717/filename1.htm"
+  },
+  {
+   "name": "Braveheart Bio 52-week data in obstructive HCM (8-K exhibit)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026071586/brve-ex991pr110626.htm"
+  },
+  {
+   "name": "Braveheart Bio investor update transcript (third party)",
+   "date": "2026.11",
+   "url": "https://stockanalysis.com/stocks/brve/transcripts/796657-investor-update/"
+  },
+  {
+   "name": "SEC filing list for Braveheart Bio, CIK 2131524 (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002131524&type=&dateb=&owner=include&count=100"
+  },
+  {
+   "name": "OrbiMed Schedule 13D (180-day lock-up)",
+   "date": "2026.09.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055951/000094787126000860/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "name": "Hengrui and Braveheart: Phase 2 results in obstructive HCM",
+   "date": "2026.03.30",
+   "url": "https://forbion.com/news-insights/news/hengrui-pharma-and-braveheart-bio-announce-positive-phase-2-results-with-hrsbhb-1893-in-obstructive-hypertrophic-cardiomyopathy/"
+  },
+  {
+   "name": "Hengrui and Braveheart: Phase 2 results in non-obstructive HCM",
+   "date": "2026.05.11",
+   "url": "https://forbion.com/news-insights/news/hengrui-pharma-and-braveheart-bio-announce-positive-phase-2-results-with-hrsbhb-1893-in-non-obstructive-hypertrophic-cardiomyopathy/"
+  },
+  {
+   "name": "Investing.com on a 30 Sep 2026 investor forum (secondary source; the article has date errors)",
+   "date": "2026.09.30",
+   "url": "https://za.investing.com/news/stock-market-news/braveheart-at-stifel-cardiometabolic-forum-cashrich-push-in-hcm-93CH-4485015"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07755904 (LIONHEART-HCM)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07755904"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07946107 (NOBLEHEART-HCM; recruiting)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07946107"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07021976 (Study 301, China Phase 3)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07021976"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06516068 (Study 201, Phase 2 in obstructive HCM)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06516068"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06816251 (Study 202, Phase 2 in non-obstructive HCM)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06816251"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07269717 (Hengrui Phase 2 in heart failure)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07269717"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06481891 (SONATA-HCM, sotagliflozin)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06481891"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07940777 (SOLSTICE-HCM, mavacamten in non-obstructive HCM)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07940777"
+  },
+  {
+   "name": "Bristol Myers Squibb Q3 2026 Form 10-Q (Camzyos sales)",
+   "date": "2026.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
+  },
+  {
+   "name": "Bristol Myers Squibb 2025 Form 10-K (Camzyos US exclusivity to 2036; copy on a data site)",
+   "date": "2026.02.11",
+   "url": "https://www.boardroomalpha.com/sec/bmy-10-k-2026-02-11-0000014272-26-000004"
+  },
+  {
+   "name": "Cytokinetics Q3 2026 results (Myqorzo sales; filing plan in non-obstructive HCM)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+  },
+  {
+   "name": "Myqorzo label (DailyMed)",
+   "date": "2026.11",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd778507-1274-4d1a-a659-5431d55c543a"
+  },
+  {
+   "name": "MAPLE-HCM in the New England Journal of Medicine (PubMed; from the tracker's HCM comparison)",
+   "date": "2025.08.30",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40888697/"
+  },
+  {
+   "name": "ACACIA-HCM in the New England Journal of Medicine (PubMed; from the tracker's HCM comparison)",
+   "date": "2026.08.28",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42663312/"
+  },
+  {
+   "name": "ODYSSEY-HCM in the New England Journal of Medicine (PubMed; from the tracker's HCM comparison)",
+   "date": "2025.08.30",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40888717/"
+  },
+  {
+   "name": "Managed Healthcare Executive: Myqorzo list price $108,400 a year (trade press)",
+   "date": "2026.02.01",
+   "url": "https://www.managedhealthcareexecutive.com/view/myqorzo-is-now-available-for-rare-heart-condition-at-a-108-400-annual-price"
+  },
+  {
+   "name": "Edgewise release on the end-of-Phase 2 meeting for EDG-7500 (Finviz copy)",
+   "date": "2026.11.05",
+   "url": "https://finviz.com/news/416926/edgewise-therapeutics-announces-productive-end-of-phase-2-meeting-with-fda-for-edg-7500-in-hcm-phase-3-protocol-features-tolerability-based-dose-escalation-without-safety-echo-monitoring"
+  },
+  {
+   "name": "StockAnalysis analyst page for BRVE (secondary source)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/brve/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily price history for BRVE (secondary source; read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/BRVE?range=1y&interval=1d"
+  }
+ ],
+ "researchNotes": "Written on 22 Dec 2026 from two fact files gathered that day (finances and deals; drugs, trials and markets) and a separate source check of the main figures, then reviewed input by input the same day (see 'Second check' at the end; every figure below is after that review). sec.gov was read through a page-reading tool that returns extracts, so quotations have not been compared with the raw filings; parts of the prospectus (patents, trial design, manufacturing) were seen only in search extracts. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $35.34, the 22 Dec 2026 close): BHB-1893 obstructive $361.9M ($551.5M if approval were certain), non-obstructive $54.1M ($273.3M); drug lines $416.1M, plus cash $503.5M, less $1.0M owed = equity $918.6M; $9.81 per diluted share (-72%). After costs $6.60 (-81%; spending with a present value of $376.5M and a raise of $230M). Stress test $6.36 (-82%); stress test after costs $3.84 (-89%). What the market pays for: $3,176M on basic shares ($3,308M diluted), plus $1.0M owed, less $503.5M of cash, leaves $2,674M ($2,805M diluted) for one drug, before the $376.5M of spending it also has to cover. The model has $416.1M. Peak sales at which the model value equals the price, both forms together: about $6,750M at the record's odds, 4.7 times my $1,435M ($7,600M after costs); about $4,150M if approval were certain ($4,650M after costs). Sensitivities (model value per share, then after costs). BHB-1893 certain in both forms, which is every approval certain, $14.18 and $10.75; certain in the obstructive form only $11.84 and $8.51; failing in both with the trials paid for $2.91 and $0.73; failing in the non-obstructive form only $8.12 and $5.03; the non-obstructive line left out with its cost $9.24 and $5.60. Peak sales halved $6.36 and $3.46; doubled $16.72 and $13.21; at the Edgewise record's figures $11.90 and $8.56. Launch a year later in both forms, with spending a year longer, $8.75 and $5.47. Obstructive launch in 2029.5, the early filing route, $10.64 and $7.61; in 2030.9, the full LIONHEART route, $9.45 and $6.17. Royalty one point higher $9.64 and $6.43; at 10%, $9.46 and $6.26; no commercial milestones $10.35 and $7.10; 55% kept, as in the first-pass row, $12.71 and $9.34. Odds ten points higher in both $10.94 and $7.66; ten lower $8.69 and $5.55; 60% for both $9.67 and $6.46. Exclusivity to 2042.5 $10.28 and $7.03; to 2044.4 with an extension $11.03 and $7.74; to 2037.9 with no patent granted $7.64 and $4.60; to 2039.5 $8.71 and $5.58. Trial cost 50% higher $8.59 and $5.46. Discount rate 10.5% (the rate for a company with sales) $10.78 and $7.39; 13.5% $9.00 and $5.94. Yearly spending 20% higher $6.23 after costs, 20% lower $7.03 (the raise moved with it). Why the shares moved (Yahoo closes): $29.80 on the first day, 6 August; a slide to $18.58 by 7 October; $17.42 on 5 November, down 13% on the day Edgewise reported its FDA meeting on EDG-7500 (the link is my inference); $18.60 on 6 November with the 52-week data; $27.53 on 11 December; up 24% on 14 December to $34.26, with no cause found; a high close of $39.92 on 17 December; $35.34 on 22 December. Main judgment calls. Lines: two, one for each form, because odds and dates differ; none for heart failure, where only Hengrui has a trial (48 people, China). Stage: both Phase 3; LIONHEART-HCM started on 2 Sep 2026, and NOBLEHEART-HCM is shown as recruiting although no dosing is confirmed. Entered as Phase 3, the non-obstructive line is charged its full trial cost, which leaves it worth only $54.1M. Dates, my estimates. Obstructive: LIONHEART completes in October 2028; Camzyos and Myqorzo were each approved about 25 months after that point, so about 2030.9. The company hopes to file earlier on Study 301 plus the LIONHEART interim; I put that route at 2029.5 and 35% likely. The weighted date is 2030.4, which I use. Non-obstructive: primary completion December 2029, a result about spring 2030, and a launch about 19 months later, the gap in the tracker's Cytokinetics record for aficamten, 2031.8. Costs. The prospectus gives about $90 million of the IPO money to advance the drug in the obstructive form, including a Phase 3 trial through its completion, and about $100 million on the same words for the non-obstructive form (read as an extract; it does not say the amounts reach approval). Obstructive $153M: LIONHEART $63M (210 people at about $0.3M) and the long-term extension $22M, which together sit inside the filed $90M; TRUEHEART $30M (announced after the listing; size not published); manufacturing transfer, small studies and filing $25M; and the $13.0M of development milestones to Hengrui, taken in full although their triggers are redacted. All but the milestones are my estimates. Non-obstructive $138M: the filed $100M for NOBLEHEART-HCM through its completion, and $38M (my estimate) for the extension, supply and filing that follow. The first draft priced that trial at $162M, 600 people at about $0.27M each. The Edgewise record takes $350M for one trial of about 600 people with a long extension, manufacturing and filing; no filing sizes that, and here one does. How double counting is avoided: royalties and commercial milestones come out of the margin only, development milestones out of the drug's cost only, the accrued $1.0M is in debt only; the unvested restricted shares are in the cover count and not added again; staff are in the yearly spending and outside trial costs in the drugs; no patient is on two lines; financing risk is in the raise and not in the odds; Study 301 is used for the odds and the chance of an early filing, and is not charged as a cost because Hengrui pays for it. Consistency with the tracker. Cytokinetics and Edgewise records: same pools (120,000 and 70,000), same class reach (55%), same net price ($70,000) and the same US split. Those records take no account of generic Camzyos in 2036; here it is one reason for the lower share. The Edgewise record gives EDG-7500 larger peaks for a later launch, because its plan has no echo-guided dosing; its obstructive odds are lower (50%) because its mechanism is new. The HCM comparison says no data exist for BHB-1893, shows NOBLEHEART as not yet recruiting and names Shandong Suncadia as licensor: data were released in March, May and November 2026, the registry changed on 18 Dec 2026, and the licence is with Jiangsu Hengrui (Suncadia is the group company that runs the China trials). The Cytokinetics record names Suncadia too. The heart failure comparison agrees on Hengrui's trial. None was edited. First-pass row: 82.1M shares (it leaves out the unvested shares; 93.6M here), $2,200M of peak sales ($1,500M and $700M) against $1,435M, 55% kept (no royalty rate was known) against 38% to 39%, odds of 65% and 15% against 72% and 42% (it had the non-obstructive form in Phase 2), launches in 2029 and 2031 against 2030.4 and 2031.8, trial cost of $650M against $291M, and $0.5M of debt that was the lease. Its revenue consensus ($1,342M in 2032) was not confirmed at a source. A separate check of the main figures at the source that day confirmed the cash, shares, costs, milestones, trial data and registry entries used here, and corrected the resale clause and the oxygen uptake figure in the non-obstructive form. It could not confirm at the filing the patent years, the 2:1 ratio or the interim size. A search extract of the prospectus also says some rights to the drug were licensed to Hengrui by third parties; terms were not found. Not found and material: the royalty tier limits and milestone triggers; an FDA statement on the early filing; US patent grants; net prices in the class; TRUEHEART's size; the cause of the December rise; whether the first NOBLEHEART patient has been dosed. People are referred to by role. Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the use-of-proceeds section of the prospectus, the engine's output and the tracker's Cytokinetics and Edgewise records). The first draft gave $9.31 a share, $6.29 after costs, $5.86 under the stress test and $3.70 with both; the record now gives $9.81, $6.60, $6.36 and $3.84. The reading is unchanged: no figure comes near the price. What changed. (1) The trial cost left in the non-obstructive form, $200M to $138M. The draft priced NOBLEHEART-HCM at $162M, 600 people at about $0.27M each, the writer's own estimate, and set the prospectus aside because it does not say its amounts reach approval. Read again in the review, the prospectus gives about $100 million to advance the drug in this form, including a Phase 3 trial 'through the completion of such trial', and about $90 million on the same words for the obstructive form. A filed figure outranks an estimate, so the trial is taken at $100M, and the draft's $38M for the extension, supply and filing after it is kept. The obstructive form's $153M stands: its trial and extension ($85M) fit inside the filed $90M, and TRUEHEART-HCM, announced after the listing, the manufacturing move, the filing and the $13.0M of milestones come on top. (2) The raise, $290M to $230M, on the same cash schedule with the lower trial cost. What was tested and kept. Cash, the $1.0M owed and the share count, rebuilt from the balance sheet, the cover count and the option table: the unvested restricted shares are in the cover count once, and the liability for changed executive awards is settled in shares already counted. Both lines as Phase 3: the registry shows both trials recruiting, which is the tracker's test, though no first dose in NOBLEHEART-HCM has been announced. Odds of 72% and 42%. Among the tracker's reviewed records a Phase 3 drug with no pivotal result of its own has 70% where the target is proven and the drug has a controlled Phase 2 of its own (icotrokinra in ulcerative colitis), and more only on stronger evidence, so 72% is near the top for a drug whose data in this form are open-label. It stands because both approved drugs of the class won their Phase 3 trials in this form, one of them against metoprolol in the design LIONHEART-HCM follows, and because its factors for finishing the trial and for approval (0.92 and 0.85) are close to the Edgewise record's (0.93 and 0.87). At 68% the value is $9.52. Peak sales: the same pool, class reach, price and US split as the Cytokinetics and Edgewise records, with shares of 15% and 10% set below EDG-7500's 20% and 12%. The three drugs' full shares would leave Camzyos a fifth of treated patients, well below its share today, so they cannot all come true; this record puts generic Camzyos from 2036 into the share and not into the end year, and the peak sales and exclusivity notes of the two rival records do not mention it. At a 12% share in the obstructive form the value is $8.77. The 39% and 38% kept: eight points of royalty and three of milestones are on the cautious side of a contract whose tiers and triggers are redacted. Exclusivity to mid-2041 with no extension, as the Edgewise record counts none, on patents that are still applications in the US. Launch dates: 2030.4 weighs the early filing the company hopes for at 35%, with no FDA statement behind it; on the full trial alone, 2030.9, the value is $9.45. Yearly spending of $92M, above the Q3 rate, for the reason in its check note, and the end year, which follows the rule. One sentence was corrected: the note on tax losses no longer says why the losses are small, which no source gave. Not confirmed from a primary source: the patent families, their years and the pending status of the US applications (search extracts of the registration statements; a web search for the patent family found nothing); the 2:1 ratio and the size of the interim in LIONHEART-HCM; whether the prospectus means its amounts together with the cash then held (the sentence that introduces them was not in the extract read) and whether NOBLEHEART-HCM had 600 people when they were set; the royalty tiers and milestone triggers (redacted); the year generic Camzyos can arrive (read on a data site); net prices; whether a first NOBLEHEART-HCM patient has been dosed; and the cause of the 24% rise of 14 Dec 2026 (two more searches found no company or rival news for that day, and the company's news page refuses automated reading). sec.gov was read through a page-reading tool, so no quotation here has been compared with the raw filing.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares listed at $18.00 in August 2026, closed as low as $17.42 on 5 November and have doubled since, to $35.34. The market value of $3,176M is $502.5M of net cash plus about $2,674M for one drug, and the model gives that drug $416.1M. The market is paying for a third myosin inhibitor that takes a large share of a growing class.",
+  "marketFears": [
+   "The China Phase 3 disappoints or the FDA gives it little weight",
+   "EDG-7500 reaches the market with no echo-guided dosing",
+   "The lock-up ends about 1 Feb 2027 with early holders far ahead",
+   "Aficamten is approved and settled in the non-obstructive form first"
+  ],
+  "closesGap": [
+   {
+    "event": "Study 301 topline from China (guided, first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "LIONHEART-HCM interim (guided, second half of 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "LIONHEART-HCM result on exercise capacity (my estimate)",
+    "date": "2029-02-15"
+   }
+  ],
+  "trapRisks": [
+   "If BHB-1893 fails in both forms after the trials are paid for, about $2.91 a share is left, and $0.73 after overhead.",
+   "Certain approval in both forms gives $14.18, well below the price at my peak sales.",
+   "A win in China may lift the shares without bringing a US filing nearer.",
+   "The royalty and sales milestones to Hengrui grow with success."
+  ],
+  "financing": "Needed on the model, though not soon. Cash of $503.5M at 30 Sep 2026 against about $733M to 2032.4: $441M of overhead, staff and launch preparation in cash, $291M for the trials, filings and development milestones and $1.0M owed. The shortfall is about $230M. The company says its cash lasts into 2029. Interest ($3.7M in Q3 2026) is not counted. No programme to sell shares at market prices is on file.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $9.81 a share against $35.34 (-72%), $6.60 after costs (-81%), $6.36 under the stress test and $3.84 with both. No reading reaches the price, and certain approval does not either ($14.18). For the price to hold at these odds, BHB-1893 must sell about $6,750M a year at its peak, about 3.6 times what the whole class sells today. The read would change with controlled data showing a fixed dose that needs few heart scans, or with proof that the class will treat far more people than 55% of the obstructive pool."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "BHB-1893, oral cardiac myosin inhibitor, hypertrophic cardiomyopathy",
+  "reason": "One licensed drug in a class that works and is growing, but its own data in the lead form are from 42 people with no control group, it would be third or fourth to market, its US patents on the molecule are not granted, and the licensor takes 5% to 10% of sales. Graded Unproven.",
+  "exclusivityThrough": "2041 if the US patent is granted",
+  "threats": [
+   "Myqorzo and Camzyos with lighter monitoring",
+   "EDG-7500 without echo-guided dosing",
+   "Generic Camzyos from 2036",
+   "US patents not granted"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 92,
+  "annualBasis": "From the Q3 2026 accounts, then raised for growth already announced. Research staff $4.842M, outside services $1.896M and facilities $0.307M = $7.0M a quarter; the clinical ($7.2M), manufacturing ($2.2M) and licence milestone ($1.0M) lines are in the drugs or already paid or owed. General and administrative $12.607M, less about $6.1M booked for changed executive share awards (the liability at 30 Sep; I take it as all booked in Q3, which the stock compensation in this line bears out: $7.8M in Q3 against $2.3M in the six months before), = $6.5M. Together $13.5M a quarter, $54M a year. I use $70M, above that rate: Q3 held the start of only one of three planned company trials and under two months as a listed company, and research staff cost $4.8M in the quarter against $5.0M in the six months before. The prospectus supports it: about $135 million of the IPO money is for research staff and overhead, which is $40M to $56M a year if spent over the 2.4 to 3.4 years the cash is said to last, against $28M a year in Q3 for research staff, outside services and facilities; with general and administrative cost at the Q3 rate of $26M that is $66M to $82M a year. At the Q3 rate alone ($54M, or $76M with the selling cost) the value after costs would be $6.97. Cross-check: cash spending of $78M a year plus the $291M of trial cost, spread evenly to the two launches, would use the $503.5M by about early 2030, and trial costs fall earlier than that, so the total fits the company's 'into 2029'. Plus selling and medical preparation before launch, about $120M (my estimate, the figure in the Edgewise record), $22M a year over 5.5 years. Total $92M. It includes about $14M a year of stock compensation; without it the value after costs is $7.09. The $21.9M still to be expensed on the changed awards is left out: no cash, and the shares are in the count. Interest is not counted.",
+  "untilYear": 2032.4,
+  "untilBasis": "The lead line, BHB-1893 in the obstructive form, is modelled to launch in 2030.4; plus two years is 2032.4, 5.5 years from the valuation date.",
+  "raiseUSDm": 230,
+  "raiseBasis": "From 30 Sep 2026 to 2032.4 is 5.65 years. Spending in cash $78M a year ($92M less $14M of stock compensation) x 5.65 = $441M; trials, filings and development milestones, not weighted by odds, $153M and $138M; owed $1.0M. Total $733M against $503.5M: short by about $229M, entered as $230M. Not counted: interest, and sales after launch. The model counts the new shares at the lower of the share price and the model value, here $9.81, so it assumes 23.4M new shares; at $35.34 it would be 6.5M.",
+  "_checkNote": "Checked in the review of 22 Dec 2026. The yearly figure was rebuilt from the third-quarter costs that an independent checker confirmed at the source (research staff 4.842, outside services 1.896, facilities 0.307, general and administrative 12.607 less 6.145 for changed executive awards: 13.507 a quarter, $54.0M a year) and kept at $92M. Its $70M of overhead is above that rate, which the tracker's rule would take. It stands because the prospectus sets about $135 million of the IPO money aside for research staff and overhead, $40M to $56M a year over the time the cash is said to last, against $28M a year in Q3, and because research staff cost in Q3 was almost twice the quarterly average of the first half; at the Q3 rate the value after costs would be $6.97. The other $22M a year is selling cost before launch, the Edgewise record's $120M spread over the period. The end year follows the rule: the obstructive line carries the most value, and its modelled launch plus two years is 2032.4. The raise changed from $290M to $230M with the trial cost of the non-obstructive form ($200M to $138M): $78M x 5.65 years = $441M, plus $291M of trials, plus $1.0M owed, less $503.5M of cash = $229M. Staff are in this figure and outside trial costs are in the drugs, so neither is counted twice; the charge for changed executive awards is left out because those shares are in the count. Estimates that no filing supports: the $120M of selling cost before launch and the $14M a year of stock compensation."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "bhb-1893-ohcm",
+  "drug": "BHB-1893",
+  "indication": "Obstructive hypertrophic cardiomyopathy",
+  "evidence": "Open-label Phase 2 in 42 people in China: at 52 weeks 79% had an outflow gradient below 30 mmHg, peak oxygen uptake was up 2.7 mL/kg/min and 60% were in NYHA class I. No control group. A placebo-controlled Phase 2 in the other form showed falls in NT-proBNP and a gain in symptoms.",
+  "vsStandard": "Camzyos and Myqorzo have controlled Phase 3 wins (peak oxygen uptake +1.4 and +1.7). BHB-1893 has not been compared with either. Its case is faster effect and fewer dose changes; it is taken twice a day.",
+  "mechanism": "Proven by two approved drugs of the same class in this form, and by one Phase 3 win and one miss in the non-obstructive form.",
+  "path": "LIONHEART-HCM against metoprolol, recruiting, primary completion October 2028. The company hopes to file earlier on the China Phase 3 plus the interim; no FDA agreement has been published.",
+  "risk": "The effect is real but no better than the drugs already sold, or the FDA waits for the full US trial.",
+  "provesIt": {
+   "event": "Study 301 topline from China (guided, first half of 2027)",
+   "date": "2027-06-30"
+  }
+ }
+}

@@ -1,0 +1,612 @@
+{
+ "ticker": "INO",
+ "name": "Inovio Pharmaceuticals, Inc.",
+ "exchange": "NasdaqCM",
+ "hq": "Plymouth Meeting, Pennsylvania",
+ "website": "https://www.inovio.com",
+ "status": "independent",
+ "statusNote": "Independent. No merger, tender offer or strategic review was found. The last 8-K is dated 17 Nov 2026 (a new director). The last share sale closed on 9 Nov 2026.",
+ "profile": "clinical_stage",
+ "oneLiner": "Inovio has one approved product, VOCERYQ (INO-3107), a four-dose DNA medicine for adults with recurrent respiratory papillomatosis (RRP), a rare disease of repeated growths in the airway. It won accelerated approval on 30 Oct 2026 and has not yet reported a sale.",
+ "whyOnList": "At $1.39 the diluted market value is $292M. Less $139.8M of cash the market pays $153M for the drug. The model gives it $225M, but leaves out spending with a present value of $95M. That is $1.73 a share (+25%) before those costs and $1.29 (-7%) after them. VOCERYQ is given once and arrives more than a year after a rival with the higher response rate. The model has $73M of sales in 2027, a peak of $196M in 2029 and $92M by 2033.",
+ "therapeuticAreas": [
+  "Rare disease (RRP)",
+  "Immunotherapy (HPV)",
+  "DNA medicines"
+ ],
+ "market": {
+  "price": 1.39,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 278,
+  "sharesBasicM": 199.988,
+  "sharesDilutedM": 210.37,
+  "sharesNote": "Basic 199.988M: 187,306,884 common shares at 10 Nov 2026 (10-Q cover) plus 12,681,337 pre-funded warrants at $0.001. The cover count already holds the 69,461,520 shares of the November offering and 7,663,857 shares from warrants exercised by 9 Nov: 110,181,507 + 69,461,520 + 7,663,857 = 187,306,884. Diluted 210.37M by the treasury-stock method at $1.39: 41,274,314 warrants at $1.10 add 8.61M; 1,766,354 stock units are added in full. Not in the money, and not counted: 24,285,714 warrants at $1.40, one cent above the price (11.8M of them lapse on 6 Apr 2027), 10,857,144 at $1.75 and 10,000,000 at $3.76. The 3,674,528 options have an average strike of $14.79 and none is counted; the filing read gives no strike bands. The warrants hold a rising price back: counted at the model's own value the shares are 219.5M and the value $1.66, not $1.73. The split of the exercises comes from a copy of the 10-Q. Exercises after 9 Nov are not known.",
+  "cashUSDm": 139.8,
+  "cashDate": "2026-09-30",
+  "cashNote": "$139.8M: $48.36M of cash and short-term investments at 30 Sep 2026, plus about $80.5M net from the offering closed on 9 Nov and about $10.9M from warrants exercised from 1 Oct to 9 Nov. The shares from both are in the count. Ordinary spending since 30 Sep is not taken off, as in the tracker's other records; the company expects to use about $21.0M in the fourth quarter, which would leave about $119M at year end; on that footing the value is $1.63, or $1.20 after costs. The warrants at $1.10 would bring $45.4M if all were exercised; the share count nets that off, so it is not in cash.",
+  "debtUSDm": 0,
+  "debtNote": "No loan, note or royalty debt is on the balance sheet. Left out: leases ($7.3M), a grant liability of $1.4M, and a warrant liability of $70.0M, which is an accounting value and not cash; those warrants are in the share count where they are in the money.",
+  "quarterlyOpexUSDm": 19.8,
+  "runwayGuidance": "10 Nov 2026: funds last \"into late fourth quarter 2027\". That counts the November money, about $21.0M of cash use in the fourth quarter of 2026, and no VOCERYQ sales. The 10-Q finds substantial doubt about the company's ability to continue beyond the fourth quarter of 2027.",
+  "ltmRevenueUSDm": 0.3,
+  "consensusPriceTargetUSD": 6.33,
+  "analystRatingSummary": "StockAnalysis (secondary, estimates of 30 Nov 2026, read 22 Dec 2026): 3 analysts, average target $6.33, range $5 to $8, consensus Strong Buy; average sales forecast for 2027 $83.9M. Reported as facts, not used as inputs. The company gives no sales guidance."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None counted. (1) In October 2026 a court awarded the company about $80.4M against a former supplier and its parent. Nothing is booked, because the 10-Q calls collection highly uncertain. Paid in full, before tax, it would be worth $0.38 a share. (2) ApolloBio's VGX-3100 in China met its Phase 3 endpoint in May 2026. It would bring up to $20.0M less taxes on approval, and royalties in the low to mid teens. No filing was found and no date is given, so nothing is counted; the $20.0M in full would be $0.10 a share. (3) Stakes in Geneos and Plumbline are carried at zero. (4) Tax: the company pays none. It had about $1.2B of federal tax losses at 31 Dec 2025, which share sales may have limited. The engine still taxes profit at 21%, and the losses are not valued.",
+ "thesis": {
+  "bull": [
+   "VOCERYQ is approved and has no partner, and the company has no debt.",
+   "It needs surgery only before the first dose, against repeat removal during dosing for PAPZIMEOS, and it is kept in a refrigerator. The FDA called the first point a meaningful benefit.",
+   "The effect seems to deepen: half of 28 patients needed no surgery in year two (a small study that looked back).",
+   "The rival has shown the demand: $72.9M of PAPZIMEOS sales in the third quarter of 2026 at the same list price.",
+   "With half of patients from 2029 instead of 35% the value is $2.22 ($1.73 after costs)."
+  ],
+  "bear": [
+   "The response is lower: no surgery for a year in 7 of 26 patients (27%) against 18 of 35 (51%) for PAPZIMEOS, in separate trials.",
+   "Each patient is treated once, and the rival will have treated the first 565 or so before VOCERYQ starts.",
+   "The pool rests on the two companies' own counts. On the only published count the value is $1.15 ($0.75 after costs).",
+   "Approval depends on a study that reports in August 2032 and could be withdrawn.",
+   "Shares outstanding rose from 110M to 187M in six weeks, and about 86M ordinary warrants remain. Money lasts to late 2027 without sales."
+  ],
+  "keyDebate": "What share of patients can a second, less effective but easier treatment win? The model gives VOCERYQ 35% from 2029. The price equals the model value at about 24%, and the value after costs at about 38%."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-29",
+   "windowEnd": "2027-01-15",
+   "dateLabel": "About 29 Dec 2026",
+   "certainty": "guided",
+   "event": "VOCERYQ can be ordered and shipped (about 60 days after approval)",
+   "assetId": "voceryq-rrp-us",
+   "type": "Launch",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "A release that says the first doses have shipped. None had been found by 22 Dec 2026.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1055726/000105572626000030/ino-93026x8kex991.htm"
+  },
+  {
+   "date": "2026-12-30",
+   "windowEnd": "2026-12-30",
+   "dateLabel": "30 Dec 2026",
+   "certainty": "fixed",
+   "event": "Draft plan for the confirmatory study due at the FDA",
+   "assetId": "voceryq-rrp-us",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "Filed on time, with an outside comparison group the FDA accepts.",
+   "sourceUrl": "https://www.fda.gov/media/196199/download"
+  },
+  {
+   "date": "2027-03-11",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Mid-March 2027 (last year: 12 Mar)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter and full-year 2026 results: cash, first orders, spending plan",
+   "assetId": "voceryq-rrp-us",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "First patients started, insurers covering a large share of patients, and a 2027 spending figure.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1055726/000105572626000008/ino-20251231.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027",
+   "certainty": "guided",
+   "event": "Full US launch with 20 sales territories",
+   "assetId": "voceryq-rrp-us",
+   "type": "Launch",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "The field force in place and the list price set at the planned $460,000 a course.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1055726/000105572626000030/ino-93026x8kex991.htm"
+  },
+  {
+   "date": "2027-05-12",
+   "windowEnd": "2027-05-31",
+   "dateLabel": "May 2027 (my date)",
+   "certainty": "estimated",
+   "event": "First-quarter 2027 results: the first reported sales",
+   "assetId": "voceryq-rrp-us",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "Orders on a path to about 182 courses in 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1055726/000105572626000030/ino-93026x8kex991.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "30 Jun 2027",
+   "certainty": "fixed",
+   "event": "Final plan for the confirmatory study due, with device and test reports",
+   "assetId": "voceryq-rrp-us",
+   "type": "Regulatory submission",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "A design of 50 patients or a few more, with no control group to recruit.",
+   "sourceUrl": "https://www.fda.gov/media/196199/download"
+  },
+  {
+   "date": "2027-07-30",
+   "windowEnd": "2027-07-31",
+   "dateLabel": "By about end of July 2027",
+   "certainty": "guided",
+   "event": "Company goal: insurers covering about 80% of patients have a policy",
+   "assetId": "voceryq-rrp-us",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Policies that ask for no failure on PAPZIMEOS first.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/11/10/inovio-ino-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-08-11",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "August 2027 (my date)",
+   "certainty": "estimated",
+   "event": "Second-quarter 2027 results: the first full quarter after launch",
+   "assetId": "voceryq-rrp-us",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "About $15M to $20M of sales in the quarter, and money past the end of 2027.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1055726/000105572626000030/ino-93026x8kex991.htm"
+  },
+  {
+   "date": "2028-05-15",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (my estimate; no date given)",
+   "certainty": "estimated",
+   "event": "Opinion of the European regulator on the conditional application (submitted November 2026)",
+   "assetId": "voceryq-rrp-ex-us",
+   "type": "Regulatory decision",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "A positive opinion and a partner that pays an upfront sum.",
+   "sourceUrl": "https://ir.inovio.com/news/news-details/2026/INOVIO-Submits-Conditional-Marketing-Authorization-Application-to-European-Medicines-Agency-for-VOCERYQ-in-Adults-with-Recurrent-Respiratory-Papillomatosis/default.aspx"
+  },
+  {
+   "date": "2032-08-30",
+   "windowEnd": "2032-08-30",
+   "dateLabel": "30 Aug 2032",
+   "certainty": "fixed",
+   "event": "Final report of the confirmatory study",
+   "assetId": "voceryq-rrp-us",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "Far fewer surgeries over three years than in the comparison group, which would make the approval permanent.",
+   "sourceUrl": "https://www.fda.gov/media/196199/download"
+  }
+ ],
+ "assets": [
+  {
+   "id": "voceryq-rrp-us",
+   "drug": "doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd (INO-3107)",
+   "brand": "VOCERYQ",
+   "codes": "INO-3107",
+   "indication": "Recurrent respiratory papillomatosis (RRP) in adults, United States",
+   "modality": "DNA immunotherapy (gene therapy)",
+   "target": "HPV 6 and HPV 11 antigens, with IL-12",
+   "mechanism": "Two DNA plasmids injected into muscle, followed by short electrical pulses from the CELLECTRA device, make the body produce HPV 6 and 11 proteins and IL-12, which trains T cells to attack infected airway cells.",
+   "stage": "Approved",
+   "stageDetail": "Accelerated approval on 30 Oct 2026, to reduce how often adults with RRP need surgery to remove growths. No committee was held. A confirmatory study is owed: at least 50 adults and children with three or more surgeries in the prior year, followed for at least three years and compared with an outside control group or a justified threshold. Draft plan due 30 Dec 2026, final plan 30 Jun 2027, study complete 30 Dec 2031, report 30 Aug 2032. The FDA may withdraw the approval if it fails or is not pursued. No patient start or sale has been reported; the company expects sales from 2027, and none is put in 2026.",
+   "designations": "US orphan drug (exclusivity to 30 Oct 2033, FDA database). Breakthrough therapy (August 2023).",
+   "rights": "Owned by Inovio. A 2007 University of Pennsylvania licence, exclusive and worldwide, names HPV DNA vaccines and carries a royalty on net sales at a redacted rate, plus $1.5M at a first approval. Whether VOCERYQ falls under it was not established, and the filings read disclose no royalty owed. The amount is unknown, not zero. Sold through Syneos Health's contract sales force.",
+   "econType": "owned",
+   "netMarginPct": 45,
+   "econNote": "My estimate; the company gives no cost of goods and has no sales. 100, less 14 for making the drug and the single-use part of the device, 4 as an allowance for a possible University of Pennsylvania royalty (an assumption: the rate is redacted), and 37 for selling, medical support and a share of overhead = 45. The 37 points are about $41M a year on average sales of $110M from 2027 to 2037. The Precigen record keeps 55 on sales about twice as large. With no royalty: $1.83 ($1.38 after costs). With 8 points: $1.63 ($1.20 after costs). Margin 35%: $1.48 ($1.06 after costs); 55%: $1.98 ($1.52 after costs). The engine phases the margin in (40%, 60% and 80% of it in 2027 to 2029). The $1.5M licence milestone is not counted apart.",
+   "peakSalesUSDm": 110,
+   "peakSalesBasis": "A level figure, not a peak. VOCERYQ is given once, so sales rise while waiting patients are treated and then fall. The engine can only hold sales flat, so I built the path year by year and entered the flat level with the same present value at the same margin ($111M, entered as $110M). The pool, the share treated, the split between the two drugs and the price are the same as in the tracker's Precigen record, so each patient is counted once across the two. (1) Pool: 25,000 US adults living with the disease. That rests on the two companies' own unpublished counts: at least 25,000 (Inovio, which cited about 14,000 in March 2026) and about 27,000 (Precigen). The only published count is 9,015 adults, in 1993-94. New cases: about 1,000 a year (FDA), falling 5% a year. (2) Treated with either drug, ever: 38%, or 9,513 people. This is an estimate and no data stand behind it. (3) Speed: 565 courses by the end of 2026, all PAPZIMEOS, then 13% of those waiting in 2027, 17% in 2028 and 19% a year after. That gives 1,213 patients on either drug in 2027, 1,441 in 2028 and 1,402 in 2029. (4) VOCERYQ's share: 15% in 2027, 25% in 2028 and 35% from 2029. That is 182, 360, 491, 419 and 360 patients in 2027 to 2031 and about 3,190 by 2037. Against it: about half the response rate, a conditional approval and a start more than a year later. For it: no further surgery during dosing and no freezer. (5) Net price $400,000 a course, against a planned list price of $460,000. Patients times price: $73M in 2027, $144M in 2028, $196M in 2029, $168M in 2030, $125M in 2032 and $66M in 2037. (6) Withdrawal: I give the confirmatory study 85% odds and count 85% of sales from 2033, so $92M in 2033 and $56M in 2037. The entered level holds that cut; on the full path it would be $116M. Published: an average forecast of $83.9M for 2027 (StockAnalysis); H.C. Wainwright's peak of $450M a year (a news report of 2 Nov 2026; the broker's note was not read), which would be about 1,100 courses a year at this net price, against 491 in the best year here.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027,
+   "yearsToPeak": 2,
+   "loeYear": 2041,
+   "loeBasis": "The first of the issued RRP patents ends in about 2041; the group runs to about 2043 (10-K). Orphan exclusivity ends on 30 Oct 2033 and blocks only the same drug for the same use. Twelve years of biologic exclusivity, if it applies, would run to 30 Oct 2038; no FDA finding was seen. The date matters little, because the path is down to $41M by 2040. Ending in 2033: $1.62 ($1.19 after costs); in 2038: $1.71 ($1.27 after costs).",
+   "remainingDevCostUSDm": 25,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so the engine counts it as certain. The approval is conditional, so the risk of losing it is in the sales: 85% odds that the confirmatory study succeeds, applied to sales from 2033. The odds are my estimate. In favour: 26 of 32 patients had fewer surgeries, and the gain held in year two. Against: 32 patients, no control group and a response of 27% whose range starts at 12%. If the study succeeds: $1.79 ($1.34 after costs). If it fails and the drug leaves the market in 2033: $1.40 ($0.99 after costs). With the drug gone today the cash is worth $0.66 a share before any wind-down cost.",
+   "keyTrial": "RRP-001 (NCT04398433), Phase 1/2, open label, one group, 11 US sites: 32 adults, of whom 26 had three or more surgeries in the year before (median 4.5). Four doses over nine weeks. No control group. The registered main endpoint was safety.",
+   "efficacy": "No surgery needed for 12 months: 7 of 26 (27%, 95% CI 12 to 48), from the label. Fewer surgeries than the year before: 26 of 32 (81%). Severity score down 12.1 points (95% CI 5.2 to 19.0). Follow-up study of 28 of the 32, looking back: mean surgeries 4.1 a year before, 1.7 in year one and 0.9 in year two; no surgery in 9 of 32 in year one and 14 of 28 in year two. The second-year figures are not in the label.",
+   "safety": "Label, 32 patients: injection-site reaction 34%, headache 19%, fatigue 16%, high blood pressure 13%, nausea 6%, dizziness 6%. Related events were low grade. One of 32 had a serious event on the registry; the papers report none related to treatment.",
+   "evidenceGaps": "One single-arm trial in 32 patients. No comparison with PAPZIMEOS. Not disclosed: net price, cost of goods, royalties owed, the cost of the confirmatory study, how the 25,000 was counted, how many of them have three or more surgeries a year.",
+   "nextCatalyst": "First orders about 29 Dec 2026; full launch in the first quarter of 2027.",
+   "competition": "PAPZIMEOS (Precigen), full approval in August 2025: no surgery for a year in 18 of 35 (51%); four injections under the skin with no device; removal of visible growths at later doses; ultra-cold storage; the same $460,000 list price; $151M sold since launch, well over 500 patients started. The RRP patient foundation recommends it first for adults who want fewer surgeries. The trials were separate and no direct comparison exists. Off-label bevacizumab must be repeated.",
+   "categoryName": "Recurrent respiratory papillomatosis (adults)",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "PAPZIMEOS (Precigen), bevacizumab off label, surgery",
+   "risks": [
+    "Doctors prefer the drug with the higher response rate.",
+    "The pool is smaller than the companies say.",
+    "Insurers ask for PAPZIMEOS first, or play the two prices against each other.",
+    "The confirmatory study fails, or starts late.",
+    "The device slows use in clinics."
+   ],
+   "sources": [
+    {
+     "name": "VOCERYQ label, FDA",
+     "date": "2026.10",
+     "url": "https://www.fda.gov/media/196198/download"
+    },
+    {
+     "name": "FDA approval letter, VOCERYQ (confirmatory study and dates)",
+     "date": "2026.10.30",
+     "url": "https://www.fda.gov/media/196199/download"
+    },
+    {
+     "name": "FDA review memo, VOCERYQ",
+     "date": "2026.10.30",
+     "url": "https://www.fda.gov/media/196983/download"
+    },
+    {
+     "name": "Form 8-K: accelerated approval of VOCERYQ",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1055726/000119312526442648/d150457d8k.htm"
+    },
+    {
+     "name": "FDA orphan drug database: exclusivity to 30 Oct 2033",
+     "date": "2026.12.22",
+     "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=751220"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04398433 (RRP-001)",
+     "date": "2026.03",
+     "url": "https://clinicaltrials.gov/study/NCT04398433"
+    },
+    {
+     "name": "RRP-001 results (Nature Communications 2025)",
+     "date": "2025.02.12",
+     "url": "https://doi.org/10.1038/s41467-025-56729-6"
+    },
+    {
+     "name": "Longer follow-up, RRP-002 (The Laryngoscope 2025)",
+     "date": "2025.08.09",
+     "url": "https://doi.org/10.1002/lary.32416"
+    },
+    {
+     "name": "Prospectus supplement, November 2026 offering",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1055726/000119312526451932/d141720d424b5.htm"
+    },
+    {
+     "name": "Inovio third-quarter 2026 results release",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1055726/000105572626000030/ino-93026x8kex991.htm"
+    },
+    {
+     "name": "Inovio Form 10-K for 2025",
+     "date": "2026.03.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1055726/000105572626000008/ino-20251231.htm"
+    },
+    {
+     "name": "Third-quarter 2026 call, transcript on a news site (secondary)",
+     "date": "2026.11.10",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/inovio-ino-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Conference report, Investing.com (secondary)",
+     "date": "2026.12.01",
+     "url": "https://ca.investing.com/news/stock-market-news/inovio-at-piper-sandler-conference-launch-of-first-drug-reshapes-outlook-93CH-4988722"
+    },
+    {
+     "name": "University of Pennsylvania licence of 2007, contract-library copy (rate redacted)",
+     "date": "2007",
+     "url": "https://lawinsider.com/contracts/2LTLKQyLnVB"
+    },
+    {
+     "name": "Inovio release: licence with the University of Pennsylvania widened",
+     "date": "2011.07.07",
+     "url": "https://www.biospace.com/inovio-pharmaceuticals-expands-dna-vaccine-intellectual-property-license-with-the-university-of-pennsylvania"
+    },
+    {
+     "name": "Precigen third-quarter 2026 results release (PAPZIMEOS)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001356090/000095010326016970/dp256359_ex9901.htm"
+    },
+    {
+     "name": "US survey of 1993-94: 9,015 adults with active disease (Arch Otolaryngol Head Neck Surg 1995)",
+     "date": "1995",
+     "url": "https://doi.org/10.1001/archotol.1995.01890120044008"
+    },
+    {
+     "name": "FDA announcement: about 1,000 new US cases a year",
+     "date": "2025.08.15",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-immunotherapy-recurrent-respiratory-papillomatosis"
+    },
+    {
+     "name": "StockAnalysis: targets and sales estimates (secondary)",
+     "date": "2026.12.22",
+     "url": "https://stockanalysis.com/stocks/ino/forecast/"
+    },
+    {
+     "name": "News report of H.C. Wainwright's sales forecast for VOCERYQ, kapitalmarktexperten.de (secondary, in German)",
+     "date": "2026.11.02",
+     "url": "https://www.kapitalmarktexperten.de/inovio-pharmaceuticals-aktie-voceryq-start-mit-haken/"
+    }
+   ]
+  },
+  {
+   "id": "voceryq-rrp-ex-us",
+   "drug": "INO-3107, outside the US",
+   "brand": "VOCERYQ",
+   "codes": "INO-3107",
+   "indication": "Recurrent respiratory papillomatosis (RRP) in adults, Europe",
+   "modality": "DNA immunotherapy (gene therapy)",
+   "target": "HPV 6 and HPV 11 antigens, with IL-12",
+   "mechanism": "The same two plasmids and device as in the US.",
+   "stage": "Filed",
+   "stageDetail": "Conditional marketing application submitted to the European regulator, announced on 18 Nov 2026. Acceptance for review was not found, and no decision date is given. No partner, price or patient count exists, so every input but the filing itself is an assumption. Timing is set one year behind the rival's: PAPZIMEOS was filed in November 2025, and the Precigen record assumes an opinion in 2027 and first sales in 2028; so an opinion in 2028 and first sales in 2029 here. No sales outside Europe are modelled.",
+   "designations": "EU orphan designation; European certificate for advanced therapies (2023). The CE mark covers the device only.",
+   "rights": "Owned by Inovio, which wants a European partner instead of selling there alone (conference report). Modelled as partnered.",
+   "econType": "royalty",
+   "netMarginPct": 20,
+   "econNote": "My assumption: a partner sells it and pays Inovio 20% of sales, after any royalty Inovio owes. The Precigen record uses 25% for the stronger drug. No deal exists, so no upfront or milestone money is counted.",
+   "peakSalesUSDm": 40,
+   "peakSalesBasis": "My estimate, a level figure: about 200 patients a year x $200,000 a course. It matches the Precigen record, which has about 400 a year on PAPZIMEOS at the same price: a 65 to 35 split of the two together gives about 215. No European patient count or price was found. Without this line: $1.68 ($1.24 after costs).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029,
+   "yearsToPeak": 4,
+   "loeYear": 2039,
+   "loeBasis": "Ten years of EU market protection from an approval assumed in late 2028 (my reading of the EU orphan rules).",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 90,
+   "posRationale": "A filed drug starts at about 90%. Cut to 40% because the file rests on 32 patients with no control group and a 27% response; because PAPZIMEOS filed a year earlier, and a conditional approval must meet a need that approved drugs leave open; and because acceptance for review was not found. The Precigen record gives PAPZIMEOS 70%.",
+   "keyTrial": "RRP-001 (NCT04398433), Phase 1/2, open label, one group, 11 US sites: 32 adults, of whom 26 had three or more surgeries in the year before (median 4.5). Four doses over nine weeks. No control group. The registered main endpoint was safety.",
+   "efficacy": "The same trial as in the US. No surgery needed for 12 months: 7 of 26 (27%, 95% CI 12 to 48), from the label. Fewer surgeries than the year before: 26 of 32 (81%). Severity score down 12.1 points (95% CI 5.2 to 19.0). Follow-up study of 28 of the 32, looking back: mean surgeries 4.1 a year before, 1.7 in year one and 0.9 in year two; no surgery in 9 of 32 in year one and 14 of 28 in year two. The second-year figures are not in the label.",
+   "safety": "Label, 32 patients: injection-site reaction 34%, headache 19%, fatigue 16%, high blood pressure 13%, nausea 6%, dizziness 6%. Related events were low grade. One of 32 had a serious event on the registry; the papers report none related to treatment.",
+   "evidenceGaps": "Acceptance, timetable, price, partner and patient numbers are all unknown.",
+   "nextCatalyst": "European opinion, no date given (assumed 2028).",
+   "competition": "PAPZIMEOS, under European review since November 2025. Surgery and off-label bevacizumab are today's care.",
+   "categoryName": "Recurrent respiratory papillomatosis (adults)",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "PAPZIMEOS (Precigen), bevacizumab off label, surgery",
+   "risks": [
+    "Refusal, or a request for controlled data.",
+    "PAPZIMEOS is approved first and fills the need.",
+    "No partner is found."
+   ],
+   "sources": [
+    {
+     "name": "Inovio release: European application submitted",
+     "date": "2026.11.18",
+     "url": "https://ir.inovio.com/news/news-details/2026/INOVIO-Submits-Conditional-Marketing-Authorization-Application-to-European-Medicines-Agency-for-VOCERYQ-in-Adults-with-Recurrent-Respiratory-Papillomatosis/default.aspx"
+    },
+    {
+     "name": "Conference report, Investing.com (secondary)",
+     "date": "2026.12.01",
+     "url": "https://ca.investing.com/news/stock-market-news/inovio-at-piper-sandler-conference-launch-of-first-drug-reshapes-outlook-93CH-4988722"
+    },
+    {
+     "name": "RRP-001 results (Nature Communications 2025)",
+     "date": "2025.02.12",
+     "url": "https://doi.org/10.1038/s41467-025-56729-6"
+    },
+    {
+     "name": "Longer follow-up, RRP-002 (The Laryngoscope 2025)",
+     "date": "2025.08.09",
+     "url": "https://doi.org/10.1002/lary.32416"
+    },
+    {
+     "name": "Precigen third-quarter 2026 results release (PAPZIMEOS)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001356090/000095010326016970/dp256359_ex9901.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Inovio Form 10-Q for 30 Sep 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055726/000105572626000029/ino-20260930.htm"
+  },
+  {
+   "name": "Same 10-Q, copy on a data site (warrant exercises, research by programme)",
+   "date": "2026.11.10",
+   "url": "https://www.boardroomalpha.com/sec/ino-10-q-2026-11-10-0001055726-26-000029"
+  },
+  {
+   "name": "Inovio third-quarter 2026 results release",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055726/000105572626000030/ino-93026x8kex991.htm"
+  },
+  {
+   "name": "Inovio Form 10-K for 2025",
+   "date": "2026.03.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055726/000105572626000008/ino-20251231.htm"
+  },
+  {
+   "name": "Prospectus supplement, November 2026 offering",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055726/000119312526451932/d141720d424b5.htm"
+  },
+  {
+   "name": "Form 8-K: closing of the November 2026 offering",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055726/000119312526452658/d192373d8k.htm"
+  },
+  {
+   "name": "Form 8-K: July 2026 offering and warrants",
+   "date": "2026.07.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055726/000119312526326785/d253972d8k.htm"
+  },
+  {
+   "name": "Form 8-K: accelerated approval of VOCERYQ",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055726/000119312526442648/d150457d8k.htm"
+  },
+  {
+   "name": "FDA approval letter, VOCERYQ (confirmatory study and dates)",
+   "date": "2026.10.30",
+   "url": "https://www.fda.gov/media/196199/download"
+  },
+  {
+   "name": "VOCERYQ label, FDA",
+   "date": "2026.10",
+   "url": "https://www.fda.gov/media/196198/download"
+  },
+  {
+   "name": "FDA review memo, VOCERYQ",
+   "date": "2026.10.30",
+   "url": "https://www.fda.gov/media/196983/download"
+  },
+  {
+   "name": "FDA orphan drug database: exclusivity to 30 Oct 2033",
+   "date": "2026.12.22",
+   "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=751220"
+  },
+  {
+   "name": "University of Pennsylvania licence of 2007, contract-library copy (rate redacted)",
+   "date": "2007",
+   "url": "https://lawinsider.com/contracts/2LTLKQyLnVB"
+  },
+  {
+   "name": "Third-quarter 2026 call, transcript on a news site (secondary)",
+   "date": "2026.11.10",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/inovio-ino-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Conference report, Investing.com (secondary)",
+   "date": "2026.12.01",
+   "url": "https://ca.investing.com/news/stock-market-news/inovio-at-piper-sandler-conference-launch-of-first-drug-reshapes-outlook-93CH-4988722"
+  },
+  {
+   "name": "Inovio release: European application submitted",
+   "date": "2026.11.18",
+   "url": "https://ir.inovio.com/news/news-details/2026/INOVIO-Submits-Conditional-Marketing-Authorization-Application-to-European-Medicines-Agency-for-VOCERYQ-in-Adults-with-Recurrent-Respiratory-Papillomatosis/default.aspx"
+  },
+  {
+   "name": "Inovio release: VGX-3100 Phase 3 in China met its endpoint",
+   "date": "2026.05.21",
+   "url": "https://www.biospace.com/press-releases/positive-topline-results-from-a-phase-3-trial-for-vgx-3100-in-cervical-dysplasia-patients-announced-by-apollobio-inovios-partner-in-china"
+  },
+  {
+   "name": "Precigen third-quarter 2026 results release (PAPZIMEOS)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001356090/000095010326016970/dp256359_ex9901.htm"
+  },
+  {
+   "name": "US survey of 1993-94: 9,015 adults with active disease (Arch Otolaryngol Head Neck Surg 1995)",
+   "date": "1995",
+   "url": "https://doi.org/10.1001/archotol.1995.01890120044008"
+  },
+  {
+   "name": "FDA announcement: about 1,000 new US cases a year",
+   "date": "2025.08.15",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-immunotherapy-recurrent-respiratory-papillomatosis"
+  },
+  {
+   "name": "SEC list of Inovio 8-K filings",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1055726&type=8-K&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "StockAnalysis: daily closes (secondary)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/ino/history/"
+  },
+  {
+   "name": "StockAnalysis: targets and sales estimates (secondary)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/ino/forecast/"
+  },
+  {
+   "name": "News report of H.C. Wainwright's sales forecast for VOCERYQ, kapitalmarktexperten.de (secondary, in German)",
+   "date": "2026.11.02",
+   "url": "https://www.kapitalmarktexperten.de/inovio-pharmaceuticals-aktie-voceryq-start-mit-haken/"
+  }
+ ],
+ "researchNotes": "Second check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's reviewed Precigen record; opened again for this check: the daily closes from 20 Oct to 22 Dec 2026, the analysts' page, the 8-K on the July 2026 warrants and a news report of one broker's forecast). One input changed. The European line now runs a year behind the rival's application, as the Precigen record times PAPZIMEOS: first sales in 2029 in place of mid-2028, protection to 2039 in place of mid-2038, and the regulator's opinion expected in 2028 in place of late 2027. The draft had the later and weaker file reaching patients sooner than the rival's. The values per share are $1.73, $1.29 after costs, $1.42 under the stress test and $1.01 with both; the draft had $1.73, $1.29, $1.43, $1.01. Two sentences were corrected: the 37 margin points are about $41M a year, not $43M, and the broker behind the $450M peak is named with its source. Kept, with the reasons. (1) Cash of $139.8M: $48.36M at 30 Sep 2026, $80.5M net from the offering closed on 9 Nov and $10.9M from warrants exercised from 1 Oct to 9 Nov, none of it in the September balance; no debt. (2) 210.37M diluted shares, recounted: the cover count of 10 Nov holds the offering and the 7,663,857 exercised warrant shares, and the exercise money ties to them (3,521,000 at $1.10, 714,286 at $1.40 and 3,428,571 at $1.75 are $10.9M); the 12,681,337 pre-funded warrants are added in full and the $1.10 warrants net. The 8-K on the July 2026 warrants describes no cut in their exercise price after a cheaper share sale. (3) The path. It matches the Precigen record year by year: 1,213, 1,441, 1,402, 1,198, 1,029, 889, 774, 677, 596, 529, 471 patients on either drug and 182, 360, 491, 419, 360, 311, 271, 237, 209, 185, 165 on VOCERYQ from 2027 to 2037. Rebuilt by hand under the engine's margin steps, tax and discounting, the path with the 85% cut has a present value of $240M, which a flat $110.6M a year reproduces; $110M is entered. (4) The 85% odds on the confirmatory study, applied to sales from 2033. The engine counts an approved drug as certain, so the tracker's rule puts the risk of withdrawal into the sales, and the report is due on 30 Aug 2032. The figure is an estimate. It is kept because the study repeats the design that won the approval, one group set against an outside comparison or a threshold, in a disease where 26 of 32 patients had fewer surgeries; against it, the study is to enrol children as well as adults, and the drug has not been tested in children. It takes $0.06 a share off. (5) The European line itself. A filing is in, by the company's release of 18 Nov 2026, and the Precigen record values its own application the same way. Nothing else stands behind it: acceptance for review was not found and there is no partner, price or date, so the odds stay at 40% and the size at a 35% share of the Precigen record's European patients. It is worth $0.05 a share. (6) The 45% kept, with 4 points for a University of Pennsylvania royalty as a labelled assumption: the rate is redacted and no filing says that the licence covers VOCERYQ. (7) Development of $25M, exclusivity in 2041, no other assets (the court award is unbooked, and ApolloBio's payment has no filing or date behind it) and the catalysts, each against the fact files. (8) The yearly spending, its end year and the raise, rebuilt step by step; the note in the spending block gives the steps. (9) The grades: Early signal, because the data are open-label and small and the design of the confirmatory study is not yet agreed; Short-lived, because on the record's own path sales peak in 2029 and halve by 2033, as in the Precigen record. The read stays Not cheap on closer look. The shared split is the softest input and leans in VOCERYQ's favour as a first choice: on 10%, 18% and then 25% the value is $1.41 ($0.99 after costs). It stays because the two records must move together, and because patients who try VOCERYQ after the rival has failed are left out of both records, which works the other way. Not confirmed from a primary source, beyond the list in the last paragraph: the analysts' figures and the broker's peak rest on data and news sites, and the warrant forms themselves were not read. SEC pages were read through a page-reading tool.\n\nModel check (valuation date 2026.9, 12%, tax 21%, $1.39): VOCERYQ in the US $214.2M, in Europe $10.3M; drugs $224.6M, plus cash $139.8M and no debt = $364.4M, or $1.73 a share (+25%). After costs $1.29 (-7%); stress test $1.42 (+2%); both $1.01 (-27%).\n\nWhat the market is paying for. 210.37M diluted shares at $1.39 are $292M; less $139.8M of cash = $153M for the drug ($138M on basic shares, as the site shows it). The model gives the drug $225M, or $129M once the uncharged spending of $95M is set against it. So on the full reckoning the market pays a little more than the model gives.\n\nThe shares in 2026 (daily closes, StockAnalysis). $1.01 on 20 Oct, $0.77 on 29 Oct and $0.60 on 30 Oct, the day of the approval, down 22%. On Monday 2 Nov, up 214% to $1.89. An offering at $1.05 was priced on 5 Nov; the shares closed at $1.22 on 6 Nov. They reached $1.81 on 25 Nov and closed at $1.39 on 22 Dec. The 52-week range is $0.56 to $2.37. No reason for the falls before the approval was looked for.\n\nThe path is the main input. The pool, the share treated, the split between the two drugs and the price are the same as in the tracker's Precigen record, so each patient is counted once across the two: 25,000 adults, 38% ever treated, 15%, 25% and then 35% on VOCERYQ, $400,000 net. Both records should move together. The two drugs treat 10,219 people from 2027 to 2037, 3,190 of them on VOCERYQ. A person who takes the second drug after the first fails is not counted, and neither is a repeat course. The site draws the flat level, not the path, so sales it shows for 2027 to 2032 are lower than I expect and those after that are higher. The present value is the same.\n\nShare of patients. A quarter from 2029, with 2027 and 2028 in proportion: $1.41 ($1.00 after costs). A half: $2.22 ($1.73 after costs). Three quarters: $3.03 ($2.46 after costs). The price equals the model value at about 24% and the value after costs at about 38%. My own reading of the facts is lower than the shared split: 10% in 2027, 18% in 2028 and 25% after. The rival's response is about twice as high, its approval is full, the patient foundation recommends it first and its billing code and cover are in place, while VOCERYQ also needs a device. On that split the value is $1.41 ($0.99 after costs). It is not used, because the Precigen record would have to move with it.\n\nLow case, the published count of 9,015 adults: $1.15 ($0.75 after costs). A quarter of patients treated by either drug: $1.29 ($0.89 after costs); about half: $2.16 ($1.68 after costs). Half the speed: $1.45 ($1.03 after costs). Net price $350,000: $1.59 ($1.16 after costs); $450,000: $1.87 ($1.42 after costs). Repeat courses adding 15% from 2030: $1.85 ($1.39 after costs). The FDA letter lets the study explore a repeat course only beyond 36 months, so none is in the base.\n\nConfirmatory study. Fails, with sales ending at the start of 2033: $1.40 ($0.99 after costs). Succeeds for certain: $1.79 ($1.34 after costs). At 70% odds: $1.67 ($1.24 after costs). The patients in the path are unchanged; only the expected sales from 2033 carry the 85%.\n\nOther sensitivities. Level sales halved: $1.17 ($0.76 after costs); doubled: $2.87 ($2.32 after costs). The price equals the model value at a level of $77M a year, the value after costs at $121M, and the stress test after costs at $164M, against $110M here. Launch a year later, with a year more of spending: $1.59 ($1.00 after costs). Discount rate 10.5%, the rate for a company with product sales: $1.86 ($1.40 after costs); 13.5%: $1.62 ($1.20 after costs). Every approval certain (Europe only, since the US is approved): $1.81 ($1.36 after costs). Yearly spending 20% higher: $1.21 after costs; 20% lower: $1.37. Raise doubled to $60M: $1.30; none: $1.28; at half the share price: $1.18. Development of $60M, the first-pass figure: $1.57 ($1.14 after costs). The discount-rate cases hold the entered level fixed.\n\nDevelopment, $25M (my estimate; no cost is published): about $18M for a study of some 60 patients followed for three years, at about $300,000 each with sites, drug, devices and an outside comparison group, and about $7M for six manufacturing and two device commitments and European filing work. The engine spends it by mid-2027, though much of it falls in 2028 to 2032, so the charge is a little heavy.\n\nCross-check by profit and loss. Take the path, 18% of sales for goods and royalty, and the whole company's costs: $116M in 2027, $108M in 2028, $100M in 2029, then cut by $10M or so a year to $38M by 2037, my assumption, plus $5M a year for the study to 2031, with no tax. The present value is $68M, against $119M for the US drug less the uncharged spending in the record. The gap, $0.24 a share, is mostly the costs after 2028 that the spending rule leaves out. So the value after costs leans high, not low.\n\nNothing counted twice. US and European sales are separate lines. The November shares and the exercised warrants are in the cover count, and their money is in cash. The $1.10 warrants are counted net, so their $45.4M is not in cash. The study is in development and out of the yearly spending. Selling after launch is charged only where the margin does not pay for it. The risk of withdrawal is in the sales, not in the odds. The doubt about funding is in the raise, not in the odds. The royalty allowance is in the margin only.\n\nProgrammes not modelled, because none is in a trial meant to support approval: INO-5401 and INO-5412 in glioblastoma (with Regeneron's and Akeso's PD-1 drugs), INO-3112 in throat cancer (Phase 3 design agreed, not started, not funded), VGX-3100 with ApolloBio in China (above), INO-4201 for Ebola and the DNA-encoded antibodies. Their cost is in the yearly spending.\n\nProfile. Clinical stage at 12%, because no product sale has been reported. It moves to commercial stage at 10.5% with the first reported sales.\n\nAgainst the rest of the tracker. The Precigen record uses the same patients, split and price; it values PAPZIMEOS at 9% and 55% kept, because that company is profitable and its sales are larger. Its text says the FDA found VOCERYQ a meaningful benefit, as this record does. The first-pass row had $400M of peak sales held to 2038, 55% kept, $60M of development, $120M of cash and 187.3M shares. This record has a level of $110M, because a one-time drug cannot hold $400M: that is 1,000 courses a year. It counts the pre-funded and $1.10 warrants, which the row leaves out, and $139.8M of cash on the tracker's footing.\n\nNot found or not confirmed. Any order, shipment or sale; net price; cost of goods; royalties owed; the cost of the confirmatory study; Syneos fees; the method behind the 25,000. From secondary sources only: the split of warrant exercises and research by programme (a copy of the 10-Q), the licence terms (a contract-library copy), insurer timing and the word \"adult\" for the 25,000 (a call transcript), the plan for a European partner (a conference report). The trial record names an older version of the device than the FDA memo does; no value effect is assumed. Shareholder suits over the filing timeline are pending and nothing is set aside for them.",
+ "_verified": true,
+ "valueCase": {
+  "whyCheap": "Before costs the shares look a little cheap: $1.73 a share against $1.39. After the launch and overhead that the drug line does not carry, the value is $1.29. The shares more than tripled on 2 Nov 2026, the next trading day after the approval, to $1.89. The company then sold stock at $1.05, and the price has slipped from $1.81 on 25 Nov.",
+  "marketFears": [
+   "A second drug with half the response rate wins few patients",
+   "The waiting patients are treated within a few years and sales then fall",
+   "More share sales: money lasts to late 2027 without sales, and about 86M warrants remain",
+   "The patient pool is well below 25,000",
+   "The confirmatory study fails and the approval is withdrawn"
+  ],
+  "closesGap": [
+   {
+    "event": "First orders",
+    "date": "2026-12-29"
+   },
+   {
+    "event": "Full launch",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "First reported sales (my date)",
+    "date": "2027-05-12"
+   },
+   {
+    "event": "First full quarter after launch (my date)",
+    "date": "2027-08-11"
+   }
+  ],
+  "trapRisks": [
+   "At a quarter of patients from 2029: $1.41 ($1.00 after costs).",
+   "On the published patient count: $1.15 ($0.75 after costs).",
+   "Costs the sales do not cover from 2029 to 2031 would take a further $0.20 a share off, on my budget.",
+   "In a takeover, holders of the July 2026 warrants can demand their option value in cash, which would come out of what other holders get.",
+   "A rally brings more shares: 24.3M warrants at $1.40 and 10.9M at $1.75."
+  ],
+  "financing": "$139.8M on the record's footing, no debt, about $119M expected at the end of 2026. With no sales at all it is used up around the end of 2027, as the company says. On the modelled sales my schedule leaves about $35M at the end of 2027 and $18M at the end of 2028, too thin a margin, so a sale of $30M is assumed. At half those sales the company would be $45M short by the end of 2028 and need about $95M. The $1.10 warrants could bring $45.4M. Company and insiders may not sell until early February 2027 (my count of the 90 days).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $1.73 a share (+25%), but $1.29 after costs (-7%), $1.42 in the stress test (+2%) and $1.01 with both (-27%). After costs the price needs about 38% of patients from 2029, more than the 35% here, for a drug with the lower response rate and no sales yet. The read would change if first orders show it winning about 40% or more of the patients who start treatment, at a net price near $400,000."
+ },
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "VOCERYQ (INO-3107)",
+  "reason": "It is approved, owned and patented to about 2041. But each patient is treated once, so sales on this record peak at $196M in 2029 and are about half that by 2033. A rival with the higher response rate is already on sale, and the approval waits on a study that reports in 2032. No other drug is in a funded late-stage trial.",
+  "exclusivityThrough": "2041",
+  "threats": [
+   "PAPZIMEOS, with a year's start and the higher response rate",
+   "The pool of waiting patients empties",
+   "A failed confirmatory study",
+   "Fewer new cases as HPV vaccination spreads"
+  ],
+  "checked": true
+ },
+ "_valueCaseDate": "2026-12-22",
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 51,
+  "annualBasis": "The rule for a company with no sales: the drug is approved but nothing has been sold, so the calculator for companies with sales has nothing to work from. Third quarter of 2026 at an annual rate: selling, general and administrative $36.8M, and research outside INO-3107 $26.3M (engineering, other programmes, unallocated staff) = $63M, stock pay of about $3.4M included. The launch is still ahead, so I build the period up. December 2026: $9M (a tenth of a year at the company's $21.0M a quarter, plus stock pay). 2027: $116M. The company's own statement gives it: about $119M at the end of 2026 lasts to late in the fourth quarter of 2027 with no sales, so about $118M of cash cost, less $5M of confirmatory study that sits on the drug line, plus stock pay. 2028: $108M, my estimate, with launch set-up costs gone. The modelled margin already leaves room for part of this: a year's sales, less 18% for goods and the royalty allowance, less the profit the engine credits (40% and then 60% of the 45% margin). That is $47M in 2027 and $79M in 2028. Net: $9M + $70M + $29M = $108M over 2.1 years, $51M a year. At the plain third-quarter rate, $63M, the value after costs is $1.19.",
+  "untilYear": 2029,
+  "untilBasis": "Modelled launch at the start of 2027 plus two years. VOCERYQ in the US carries the value. Sales do not cover all costs after that: on my budget (costs of $100M in 2029, then cut to $90M and $80M) $10M, $28M, $27M a year would be unpaid in 2029, 2030 and 2031, a present value of $42M or $0.20 a share.",
+  "raiseUSDm": 30,
+  "raiseBasis": "Cash schedule without stock pay, USD millions. 139.8 less 21.0 in the fourth quarter = 119 at the end of 2026. 2027: costs 118 with the study, gross profit 60, unpaid bills of customers 25 (127 days of sales, Precigen's terms) = 35 left. 2028: 110, 118 and 25 = 18 left. A company with this going-concern warning needs a cushion, set at $50M, under half a year of costs: $30M. With no sales the cash runs out at the end of 2027 (1 left), which is what the company says. Doubled, at the same price: $1.30 after costs; at half the share price: $1.18.",
+  "_method": "README, spending rule for companies with no product sales (launch plus two years), with selling after launch charged only where the modelled margin does not already pay for it, as in the Mineralys record.",
+  "_checkNote": "Kept by the second check of 22 Dec 2026: $51M a year to 2029.0 and a raise of $30M. The yearly figure is the writer's launch budget less what the drug's margin pays for, the method of the Mineralys record, and the check rebuilt each step. The third-quarter costs behind it were confirmed at the source by an independent checker (research 10.618 and selling, general and administrative 9.206 in the quarter); the 4.031 of research on INO-3107 comes from a copy of the 10-Q only. 2027: the company says that about $119M lasts to late in the fourth quarter of 2027 with no sales, so about $118M of cash cost; $5M of that is the confirmatory study, which the drug line carries, and $3.4M of stock pay is added: $116.4M. The room is measured after the 18% of sales that goods and the royalty allowance take: 73 x (0.82 - 0.45 x 0.4) = $46.6M in 2027 and 144 x (0.82 - 0.45 x 0.6) = $79.3M in 2028. Net 8.7 + 69.8 + 29.1 = $107.7M over 2.1 years. The 2028 budget ($108M) is an estimate with nothing published behind it. The plain third-quarter rate of $63M a year is not used, because it dates from before the launch; at that rate the value after costs is $1.19. The end year follows the rule for a company with no sales: launch at the start of 2027 plus two years. The cash schedule was rebuilt from $139.8M: $118.8M at the end of 2026, $35.1M at the end of 2027 and $18.4M at the end of 2028 on the modelled sales, so the cash does not run out on the path. The $30M comes from the writer's cushion of $50M. It is kept because the 10-Q warns about the company's ability to continue beyond 2027 and the path's first-year sales are unproven: at half the sales the need is about $95M. The raise moves the value after costs by a cent ($1.28 without it). Not in the figure, by the rule: the costs that sales do not cover from 2029, about $0.20 a share on the writer's budget."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "voceryq-rrp-us",
+  "drug": "VOCERYQ (INO-3107)",
+  "indication": "Recurrent respiratory papillomatosis in adults (accelerated approval in the US, October 2026)",
+  "evidence": "Inovio has no unapproved drug in a trial meant to support approval, so this block stays on its one product. One single-arm trial: no surgery for a year in 7 of 26 (27%, 95% CI 12 to 48) and fewer surgeries in 26 of 32. In a look back at 28 patients, half needed none in year two. No control group. Graded Early signal and not Strong signal: the data are open-label and small, the approval is conditional, and the design of the confirmatory study is not yet agreed.",
+  "vsStandard": "PAPZIMEOS shows 51% (18 of 35) on the same measure in a separate trial, and has full approval. VOCERYQ needs surgery only before the first dose. No direct comparison exists.",
+  "mechanism": "The same idea as PAPZIMEOS: train T cells against HPV 6 and 11. Two approvals support it. Responses to VOCERYQ went with T-cell responses.",
+  "path": "Full launch in the first quarter of 2027. Confirmatory study of 50 or more patients, to report by 30 Aug 2032.",
+  "risk": "The study does not confirm the benefit, or doctors choose the rival.",
+  "provesIt": {
+   "event": "Final report of the confirmatory study",
+   "date": "2032-08-30"
+  }
+ }
+}

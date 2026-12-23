@@ -1857,6 +1857,86 @@
    "week52Low": 22.66,
    "name": "Parabilis Medicines, Inc.",
    "exchange": "NasdaqGS"
+  },
+  "REPL": {
+   "price": 23.44,
+   "date": "2026-12-22",
+   "week52High": 27.23,
+   "week52Low": 1.5,
+   "name": "Replimune Group, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "INO": {
+   "price": 1.39,
+   "date": "2026-12-22",
+   "week52High": 2.37,
+   "week52Low": 0.56,
+   "name": "Inovio Pharmaceuticals, Inc.",
+   "exchange": "NasdaqCM"
+  },
+  "SVRA": {
+   "price": 4.21,
+   "date": "2026-12-22",
+   "week52High": 6.64,
+   "week52Low": 3.74,
+   "name": "Savara Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "AAPG": {
+   "price": 15.77,
+   "date": "2026-12-22",
+   "week52High": 28.81,
+   "week52Low": 11.87,
+   "name": "Ascentage Pharma Group Internat",
+   "exchange": "NasdaqGM"
+  },
+  "DNTH": {
+   "price": 100,
+   "date": "2026-12-22",
+   "week52High": 117.88,
+   "week52Low": 35.84,
+   "name": "Dianthus Therapeutics, Inc.",
+   "exchange": "NasdaqCM"
+  },
+  "AMLX": {
+   "price": 32.71,
+   "date": "2026-12-22",
+   "week52High": 41.14,
+   "week52Low": 10.83,
+   "name": "Amylyx Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "BRVE": {
+   "price": 35.34,
+   "date": "2026-12-22",
+   "week52High": 40.48,
+   "week52Low": 16.7,
+   "name": "Braveheart Bio, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "LXRX": {
+   "price": 1.79,
+   "date": "2026-12-22",
+   "week52High": 2.68,
+   "week52Low": 1.1,
+   "name": "Lexicon Pharmaceuticals, Inc.",
+   "exchange": "NasdaqCM"
+  },
+  "LBRX": {
+   "price": 42.41,
+   "date": "2026-12-22",
+   "week52High": 50.16,
+   "week52Low": 18.43,
+   "name": "LB Pharmaceuticals Inc",
+   "exchange": "NasdaqGM"
+  },
+  "PRTA": {
+   "price": 7.7,
+   "date": "2026-12-22",
+   "week52High": 11.8,
+   "week52Low": 7.55,
+   "name": "Prothena Corporation plc",
+   "exchange": "NasdaqGS"
   }
  },
  "categoryMap": {
@@ -2182,6 +2262,16 @@
   "BHVN",
   "ZBIO",
   "PEPG",
-  "PBLS"
+  "PBLS",
+  "REPL",
+  "INO",
+  "SVRA",
+  "AAPG",
+  "DNTH",
+  "AMLX",
+  "BRVE",
+  "LXRX",
+  "LBRX",
+  "PRTA"
  ]
 }

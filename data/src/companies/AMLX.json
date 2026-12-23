@@ -1,0 +1,618 @@
+{
+ "ticker": "AMLX",
+ "name": "Amylyx Pharmaceuticals, Inc.",
+ "exchange": "Nasdaq Global Select",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://www.amylyx.com",
+ "status": "independent",
+ "statusNote": "Independent. No merger, tender offer or strategic review was found in the EDGAR list to 22 Dec 2026. The last two 8-Ks were the Q3 results (5 Nov) and a supply agreement (24 Nov). The company sold one drug before, RELYVRIO for ALS, and withdrew it in 2024 after its Phase 3 trial failed.",
+ "profile": "clinical_stage",
+ "oneLiner": "Amylyx has no product on the market and one that matters: avexitide, a once-daily injection for low blood sugar after stomach surgery, which succeeded in Phase 3 in August 2026 and was submitted to the FDA in December.",
+ "whyOnList": "The shares rose 64% on 18 Aug 2026, when the Phase 3 trial of avexitide cut low-blood-sugar events by 55%. At $32.71 the market value is $4,205.3M ($4,596.1M diluted). Less $738.1M of cash, the market pays $3,467.2M ($3,858.0M diluted) for the pipeline. The model gives avexitide $1,687.5M on $1,140M of peak US sales, for $17.26 a share with the cash (-47%). After overhead, other research and the launch build-up it is $14.68 (-55%). The price needs about $2,510M of peak sales. The next events are the FDA's acceptance, due about February 2027, and its decision: about December 2027 on a standard review, which this record assumes, or about August 2027 if the FDA grants a priority review.",
+ "therapeuticAreas": [
+  "Post-bariatric hypoglycemia",
+  "Endocrinology",
+  "Rare disease"
+ ],
+ "market": {
+  "price": 32.71,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 4205.3,
+  "sharesBasicM": 128.563,
+  "sharesDilutedM": 140.51,
+  "sharesNote": "Basic: 128,562,904 common shares on 26 Oct 2026 (10-Q cover). Diluted 140.51M, by the treasury-stock method at $32.71: 10,894,850 options at an average $13.10 add 6.53M net shares, 3,864,220 restricted units add 3.86M and 1,552,407 performance units add 1.55M. All the performance units are counted, though the 10-Q did not think their remaining conditions probable at 30 Sep. No warrants, pre-funded warrants, preferred or convertible notes were found. The 16,203,500 shares sold in August are in the count and their proceeds are in the cash.",
+  "cashUSDm": 738.1,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $240.1M plus marketable securities $528.0M = $768.1M at 30 Sep 2026 (10-Q), less $30.0M = $738.1M. The $30.0M is a non-refundable capacity prepayment to a supplier, PolyPeptide, made in November 2026 (8-K of 24 Nov). It is a filed, fixed payment, so it comes off. Part of it may be credited against later purchases, at a rate the filing blacks out; nothing is counted for that ($17.48 a share with the $30.0M left in). $738.1M is arithmetic, not a reported balance. Cash used since 30 Sep is not deducted, as in every record; operations used $33.7M in Q3.",
+  "debtUSDm": 0,
+  "debtNote": "None. The balance sheet has no loan, note, convertible or royalty financing. Left out: leases of $4.9M; about $30.0M of purchase orders with contract manufacturers ($18.8M due within 12 months), which are in the drug's costs; minimum yearly purchases from two suppliers from 2028, whose amounts are blacked out; and up to $49.5M of milestones to Gubra on a drug not yet in people.",
+  "quarterlyOpexUSDm": 49.7,
+  "runwayGuidance": "No end date has been given since the August 2026 share sale. The Q3 release (5 Nov 2026) says only that the money lets the company \"enter 2027 well-funded to commercialize avexitide, if approved\". The last dated statement, \"into 2028\" (6 Aug 2026), was made before the sale and is out of date.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 41,
+  "analystRatingSummary": "Data site, not a primary source (read 22 Dec 2026): average target $41 from eight analysts. Peak US sales estimates in the press: TD Cowen $1.5B (August 2026; a later report says $2.2B), Mizuho up to $1.3B risk-adjusted by 2040. The first-pass data service had consensus revenue of $212M in 2028, $787M in 2030 and $1,444M in 2032 (not checked)."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No voucher is counted: the rare pediatric disease designation covers congenital hyperinsulinism only, and the application is for adults after stomach surgery. Three programmes are not valued because none is in a trial meant to support approval: AMX0035 in Wolfram syndrome (Phase 2, 12 patients), AMX0114 in ALS (Phase 1) and AMX0318, a longer-acting follow-on to avexitide (preclinical). Their cost is in the yearly spending. Tax losses are not valued: at 31 Dec 2025 federal $362.1M and state $306.5M, credits of $19.4M, and a $67.6M deferred tax asset for capitalised research, all fully reserved. The company pays no income tax; the engine taxes profit at 21%.",
+ "thesis": {
+  "bull": [
+   "LUCIDITY, a double-blind placebo-controlled Phase 3, cut the events that matter by 55% (0.55 against 1.24 a week, p=0.0000034). Severe events fell 47%.",
+   "Nothing is approved for the condition, and the FDA gave the drug Breakthrough status. A code-list site shows a diagnosis code for the condition from October 2026 (read through a search summary; the official file was not opened).",
+   "The company estimates 160,000 US patients from insurance claims. At $150,000 a year after discounts (this record's assumption; no price is announced), 5% of them on the drug is $1.2 billion a year.",
+   "$738.1M of cash after a supply prepayment, no debt, and no partner to share profits with.",
+   "A comparable first drug for a rare hormone disease, Crenessity, reached $211M a quarter in under two years."
+  ],
+  "bear": [
+   "The price already needs about $2,510M of peak sales, 2.2 times the figure here.",
+   "Hospital records find far fewer patients than the company does: 0.5% to 2.6% of those operated on, against its 8%. In one of them 73% managed without medicine.",
+   "Only gastric bypass patients were in the Phase 3 trial, so the label may leave out sleeve patients, about a quarter of the company's count.",
+   "The US patents found end in 2036 and 2037. The drug is a peptide filed as a new drug, so it gets no 12-year biologic protection.",
+   "The trial lasted 16 weeks. How long people stay on a daily injection timed an hour before breakfast is unknown.",
+   "No price has been given."
+  ],
+  "keyDebate": "How many of the 160,000 people the company counts are ill enough, and known to a doctor, to take a daily injection at a rare-disease price? The trial result is not in doubt. The model takes $1,140M of peak US sales, 7,600 people on the drug all year at $150,000 net, and gives $17.26 a share. The market pays for about 16,800."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-16",
+   "windowEnd": "2027-03-05",
+   "dateLabel": "About mid-February 2027 (my estimate: 60 days after the 18 Dec 2026 announcement)",
+   "certainty": "estimated",
+   "event": "FDA decides whether to accept avexitide's application, and whether the review is priority or standard",
+   "assetId": "avexitide-post-bariatric-hypoglycemia",
+   "type": "Regulatory acceptance",
+   "importance": "high",
+   "posPct": 95,
+   "winLooksLike": "Accepted with priority review, a goal date in about August 2027 and no advisory committee.",
+   "sourceUrl": "https://finviz.com/news/435134/amylyx-pharmaceuticals-announces-submission-of-new-drug-application-to-the-us-fda-for-avexitide-for-adults-with-post-bariatric-hypoglycemia"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Study completion February 2027 (registry); results later in the first half (my estimate)",
+   "certainty": "estimated",
+   "event": "LUCIDITY open-label extension: do the effect and the patients last to 48 weeks?",
+   "assetId": "avexitide-post-bariatric-hypoglycemia",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Event rates stay down and at least four in five patients remain on the drug.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06747468"
+  },
+  {
+   "date": "2027-03-03",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early March 2027 (last year: 3 Mar)",
+   "certainty": "estimated",
+   "event": "Annual report: launch spending, cash outlook, any goal date",
+   "assetId": "",
+   "type": "Commercial update",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "A stated spending range and a cash end date well past the launch.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526086645/amlx-20251231.htm"
+  },
+  {
+   "date": "2027-08-18",
+   "windowEnd": "2027-12-18",
+   "dateLabel": "About mid-December 2027 on a standard review, which this record assumes; about mid-August 2027 if the FDA grants a priority review (my arithmetic from the 18 Dec 2026 announcement)",
+   "certainty": "estimated",
+   "event": "FDA decision on avexitide in post-bariatric hypoglycemia",
+   "assetId": "avexitide-post-bariatric-hypoglycemia",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 88,
+   "winLooksLike": "Approval for the condition after any stomach surgery, not only gastric bypass.",
+   "sourceUrl": "https://finviz.com/news/435134/amylyx-pharmaceuticals-announces-submission-of-new-drug-application-to-the-us-fda-for-avexitide-for-adults-with-post-bariatric-hypoglycemia"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to early 2028 (the company plans a 2027 launch; the model has about February 2028, after a standard review; my estimate)",
+   "certainty": "estimated",
+   "event": "Launch and list price of avexitide",
+   "assetId": "avexitide-post-bariatric-hypoglycemia",
+   "type": "Launch",
+   "importance": "high",
+   "posPct": 80,
+   "winLooksLike": "A list price of $185,000 or more a year and health plans that cover it after diet has failed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526448525/amlx-ex99_1.htm"
+  },
+  {
+   "date": "2027-10-31",
+   "windowEnd": "2028-01-31",
+   "dateLabel": "October 2027 (registry estimate)",
+   "certainty": "estimated",
+   "event": "Rival trial: primary completion of mizagliflozin's Phase 2b, a pill (36 patients)",
+   "assetId": "avexitide-post-bariatric-hypoglycemia",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For Amylyx, a weak result: a pill would be easier to take than a daily injection.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07760961"
+  }
+ ],
+ "assets": [
+  {
+   "id": "avexitide-post-bariatric-hypoglycemia",
+   "drug": "avexitide",
+   "brand": "",
+   "codes": "exendin (9-39)",
+   "indication": "Post-bariatric hypoglycemia (United States)",
+   "modality": "peptide",
+   "target": "GLP-1 receptor (blocker)",
+   "mechanism": "A 31-amino-acid peptide injected under the skin once a day. After some stomach operations food reaches the gut fast, the gut hormone GLP-1 surges, and the pancreas releases too much insulin. Avexitide blocks the GLP-1 receptor and so holds back that insulin.",
+   "stage": "Filed",
+   "stageDetail": "The company announced on 18 Dec 2026 that it had submitted the application (a new drug application, for adults); the release was read in a repost, and no 8-K was filed for it. Acceptance has not been announced, and the release gives no review type and no goal date. In a December conference talk (secondary source) management said it planned to ask for priority review; no filing or release says it was requested, and none says it was granted. If the FDA received the file about 18 Dec and treats it as a new molecule, acceptance is due about mid-February 2027 and a decision about mid-August (priority) or mid-December (standard) 2027: my arithmetic. The model assumes a standard review and a launch about February 2028. Breakthrough status makes the drug eligible for a priority review, but none is counted before the FDA grants it.",
+   "designations": "Breakthrough Therapy (this use and congenital hyperinsulinism), US orphan drug (hyperinsulinemic hypoglycemia, which covers both), and rare pediatric disease (congenital hyperinsulinism only).",
+   "rights": "Bought from Eiger's bankruptcy in July 2024 for $35.1M in cash. Amylyx keeps worldwide rights and has no partner. It owes royalties of 4% to 7% of sales to academic institutions and individuals (2025 10-K). Eiger's 2020 filing describes several low single-digit royalties, to Stanford, two sellers and Penn with its children's hospital; they are most likely the parts of that 4% to 7%, so they are counted once.",
+   "econType": "owned",
+   "netMarginPct": 64,
+   "econNote": "My estimate at peak, as a share of sales: royalties 6% (10-K: 4% to 7%), making and shipping 7% (no cost found; two contract makers, 90 mg a day), selling, patient support and medical staff 20% (about $230M a year), and studies after approval 3%. That leaves 64%. At ten points less: $15.26 a share; ten more: $19.26.",
+   "peakSalesUSDm": 1140,
+   "peakSalesBasis": "My estimate, US only: 7,600 people on the drug all year at $150,000 net = $1,140M. Patients who need a drug. (1) The company's count is about 160,000 (8% of those operated on in ten years), from its own reading of insurance claims, about 120,000 of them after gastric bypass. It gives no number diagnosed. In a 31-year US hospital series 27% of patients were given medicine (24 of 90; in the two other US series, 53% of 32 confirmed cases and 13% of 60 people referred); the rest managed on diet. That is 32,400 bypass patients and 10,800 others; I count half the others, as the label may not cover them: 37,800. (2) That hospital series found the condition in 2.6% of 3,487 operated patients. On the more than 2 million operations the company cites, that is 52,000 people, of whom 27% is 14,000. The middle of the two is about 26,000. I assume 45% start and 65% of the time is spent on paid drug: 7,600. That is 4.8% of the company's count. Other counts: 0.5% with after-meal low blood sugar in a second US series; 2.4% referred for symptoms at a third; 5.5% in Dubai (2026); 35% by 18 months in Iran (2025); 12% after bypass and 5% after sleeve (trade press). Analysts have put the severe group at 30,000, or 50,000 to 100,000 (secondary; not confirmed by the company). In the first US series 79% of cases resolved in time, which limits years on treatment. Price: none is announced. The company says it will look at rare hormone drugs with a similar number of patients (conference talk, secondary source). Yardsticks: one analyst used $144,000 a year (August 2025; data-site summary); the company's own RELYVRIO listed at about $158,000 in 2022 (trade press); Crenessity, the first drug for a rare hormone disease that its seller puts at about 20,000 US patients (call transcript, secondary source), sold $211M in the third quarter of 2026, its seventh full quarter (the release gives no patient count, so no price per patient is worked out here). $150,000 net stands for a list price of about $185,000 less a fifth; both are my estimates. Range (model value a share): hospital count only, $610M: $11.31; company count only, $1,660M: $23.11; bypass label only, $940M: $15.02; price a third lower, $760M: $12.99; price $200,000: $21.53. Nothing is counted outside the US, where no filing plan or patient count was found. The first-pass row had $1,200M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.1,
+   "yearsToPeak": 6,
+   "loeYear": 2037.9,
+   "loeBasis": "The molecule was first described decades ago, so no patent on the molecule itself was found. What protects the product in the US: eight method-of-use patents licensed from Stanford for treating this condition, to May 2036 (the 10-K prints \"May 23, 2026\"; the patent was filed on 23 May 2016 and shows an expiry of 23 May 2036, so the print looks wrong, though it appears in two 10-Ks and has not been corrected); two patents on the liquid formulation, to 21 Nov 2037; and orphan exclusivity, seven years from approval, to about late 2034. The formulation patents set the date used. They are the weakest kind: a rival can try a different liquid. The 2039 family has no US patent. A new molecule can get up to five more years on one patent, but not past 14 years from approval: about 2041. It has not been granted and is not counted. As a peptide filed as a new drug it does not get 12-year biologic exclusivity, and a generic copy is possible. The 10-K also warns that it may get three years of data protection, not five. While its only uses are orphan ones it is outside Medicare price negotiation. Value a share at other dates: orphan date (2035.0) $14.60; use patents (2036.4) $15.98; with an extension (2041.4) $19.51. The engine lets peptide sales fade slowly after exclusivity, as for a biologic; on the faster fall of a pill it is $15.68.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 95,
+   "posApprovalPct": 88,
+   "posBaseRatePct": 90,
+   "posRationale": "Base rate for a filed drug about 90%; I take 88%. For: a randomised, double-blind trial that met its main goal and every secondary one, on events patients feel, with a tight range (rate ratio 0.45, 0.32 to 0.63; trade press); two earlier trials that point the same way; Breakthrough status; no approved treatment; no serious event tied to the drug. Against: one Phase 3 trial of 78 people over 16 weeks, so the long-term safety record is small; the product to be sold is one 90 mg injection where the trial used two of 45 mg (company talk, secondary source); and two outside plants must pass inspection. A label limited to bypass patients is a sales risk and is counted there, not here. Not yet accepted for review. At 80%: $16.10 a share; at 95%: $18.28; certain: $19.01; refused: $4.46, which is the cash less the development spent.",
+   "keyTrial": "LUCIDITY (NCT06747468): 78 adults at 21 US sites, at least a year after gastric bypass, with three or more events in three weeks despite a managed diet; 3:2 to avexitide 90 mg a day or placebo for 16 weeks, then an open-label extension of 32 weeks. Primary completion 8 Jul 2026; study completion February 2027.",
+   "efficacy": "Level 2 and 3 events, the main goal: 0.55 a week on avexitide, 1.24 on placebo, 55% fewer (p=0.0000034). Severe (level 3) events: 47% fewer (p=0.0016). Level 2 by finger-stick meter: 63% fewer; by continuous monitor: 42% fewer. Against their own start, events fell 72.9% on the drug and 37.8% on placebo, so careful diet and attention do a good part of the work. Earlier: a 16-patient open-label Phase 2b cut level 2 events 53% and level 3 events 66%. What this means: the effect is real and large, but people are not free of events, and it is measured to 16 weeks only. Sources: the 55% and its p value are in the company's 8-K; the weekly rates, the other results and the changes from the start are from its ObesityWeek release, read in a repost.",
+   "safety": "No deaths and no serious event tied to the drug. 45 of 47 on avexitide and 28 of 31 on placebo finished the 16 weeks. Drug-related side effects 57% against 47% (trade press): diarrhea 34%, redness at the injection site 19%, bruising 17%, pain 13%. Weight and fasting glucose did not change meaningfully.",
+   "evidenceGaps": "The price; how many patients are diagnosed; results past 16 weeks; how long people stay on it; antibodies; sleeve patients in a controlled trial; whether priority review was requested; the supply minimums from 2028; the cost of goods.",
+   "nextCatalyst": "FDA acceptance and review type, about mid-February 2027.",
+   "competition": "Nothing is approved. Doctors use diet, then acarbose, octreotide, diazoxide or calcium channel blockers off-label. Pasireotide (Recordati), injected before meals, met a glucose goal in Phase 2 but its fall in level 2 and 3 events was not significant; a Phase 3 plan was due by the end of 2026. Mizagliflozin (Vogenx), a pill three times a day, began a 36-patient Phase 2b in October 2026. Imapextide (MBX), once a week, raised the lowest glucose in Phase 2a, and MBX has stopped investing in it. Ersodetug (Rezolute) has only been discussed with regulators for this use. Amylyx's own once-weekly AMX0318 is to enter trials from 2027.",
+   "categoryName": "Post-bariatric hypoglycemia",
+   "categoryArea": "Endocrinology",
+   "categoryComparators": "Pasireotide (Recordati), mizagliflozin (Vogenx), imapextide (MBX Biosciences), ersodetug (Rezolute; not yet in patients for this use), AMX0318 (Amylyx, preclinical)",
+   "risks": [
+    "Fewer patients need or stay on a daily injection than the market assumes",
+    "The label covers gastric bypass patients only",
+    "Health plans ask for diet and cheap off-label drugs first, or push the price down",
+    "A generic or reformulated copy arrives in 2036 or 2037",
+    "A pill or a weekly injection takes the market",
+    "Inspection of an outside plant delays approval"
+   ],
+   "sources": [
+    {
+     "name": "Amylyx release: application submitted to the FDA (Finviz copy)",
+     "date": "2026.12.18",
+     "url": "https://finviz.com/news/435134/amylyx-pharmaceuticals-announces-submission-of-new-drug-application-to-the-us-fda-for-avexitide-for-adults-with-post-bariatric-hypoglycemia"
+    },
+    {
+     "name": "Amylyx release: LUCIDITY topline (8-K exhibit 99.1)",
+     "date": "2026.08.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526354716/d180533dex991.htm"
+    },
+    {
+     "name": "Amylyx release: LUCIDITY at ObesityWeek (Finviz copy)",
+     "date": "2026.11.15",
+     "url": "https://finviz.com/news/422842/amylyx-pharmaceuticals-presents-results-from-phase-3-lucidity-clinical-trial-of-avexitide-in-post-bariatric-hypoglycemia-at-obesityweek-2026-annual-meeting"
+    },
+    {
+     "name": "Healio: LUCIDITY rate ratios, side effects, prevalence by operation (trade press)",
+     "date": "2026.11.15",
+     "url": "https://www.healio.com/news/endocrinology/20261115/glp1-receptor-antagonist-reduces-postbariatric-hypoglycemia-after-gastric-bypass"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06747468 (LUCIDITY)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06747468"
+    },
+    {
+     "name": "Amylyx 10-K for 2025 (patents, rights, risk factors)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526086645/amlx-20251231.htm"
+    },
+    {
+     "name": "Amylyx 10-K for 2025, acquisition note (avexitide royalties of 4% to 7%)",
+     "date": "2026.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526086645/R19.htm"
+    },
+    {
+     "name": "Eiger 10-K for 2020 (older avexitide licence terms; dated by its share count of 5 Mar 2021)",
+     "date": "2021.03.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1305253/000156459021011758/eigr-10k_20201231.htm"
+    },
+    {
+     "name": "US patent 10,639,354 (Google Patents; expiry is its estimate)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US10639354B2/en"
+    },
+    {
+     "name": "US patent 11,020,484 (Google Patents; expiry is its estimate)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US11020484B2/en"
+    },
+    {
+     "name": "Q3 2026 results call (StockAnalysis transcript page; secondary)",
+     "date": "2026.11.05",
+     "url": "https://stockanalysis.com/stocks/amlx/transcripts/726264-q3-2026/"
+    },
+    {
+     "name": "Guggenheim conference talk (StockAnalysis; secondary)",
+     "date": "2026.11.09",
+     "url": "https://stockanalysis.com/stocks/amlx/transcripts/795471-3rd-annual-guggenheim-healthcare-innovation-conference/"
+    },
+    {
+     "name": "Citi conference talk (StockAnalysis; secondary)",
+     "date": "2026.12.02",
+     "url": "https://stockanalysis.com/stocks/amlx/transcripts/812711-citi-annual-global-healthcare-conference-2026/"
+    },
+    {
+     "name": "Obesity Surgery 2017: Hypoglycemia Following Bariatric Surgery: Our 31-Year Experience (PubMed abstract)",
+     "date": "2017.12.01",
+     "url": "https://doi.org/10.1007/s11695-017-2734-2"
+    },
+    {
+     "name": "Surgery for Obesity and Related Diseases 2018: Clinical features of symptomatic hypoglycemia observed after bariatric surgery (PubMed abstract)",
+     "date": "2018.09.01",
+     "url": "https://doi.org/10.1016/j.soard.2018.02.022"
+    },
+    {
+     "name": "Obesity Surgery 2022: Evaluation and management of patients referred for post-bariatric surgery hypoglycemia (PubMed abstract)",
+     "date": "2022.05.01",
+     "url": "https://doi.org/10.1007/s11695-022-05986-1"
+    },
+    {
+     "name": "Obesity Surgery 2026: Post-bariatric hypoglycaemia in a Middle Eastern tertiary population (PubMed abstract)",
+     "date": "2026.11.16",
+     "url": "https://doi.org/10.1007/s11695-026-09037-x"
+    },
+    {
+     "name": "Endocrinology, Diabetes & Metabolism 2025: Predictors of post-bariatric surgery hypoglycemia (PubMed abstract)",
+     "date": "2025.11.01",
+     "url": "https://doi.org/10.1002/edm2.70123"
+    },
+    {
+     "name": "TipRanks: H.C. Wainwright model (price of $144,000 a year)",
+     "date": "2025.08.08",
+     "url": "https://www.tipranks.com/news/ratings/promising-market-potential-and-financial-outlook-for-amylyx-pharmaceuticals-inc-driven-by-avexitides-advancements-ratings"
+    },
+    {
+     "name": "BioPharma Dive: LUCIDITY result and analyst sales estimates",
+     "date": "2026.08.18",
+     "url": "https://www.biopharmadive.com/news/amylyx-glp1-avexitide-clinical-trial-results-blood-sugar/828099/"
+    },
+    {
+     "name": "Neurocrine Q3 2026 results (Crenessity sales; BioSpace copy)",
+     "date": "2026.11.02",
+     "url": "https://biospace.com/press-releases/neurocrine-biosciences-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Neurocrine Q4 2025 call transcript (20,000 patients; retention)",
+     "date": "2026.02.11",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/02/11/neurocrine-nbix-q4-2025-earnings-call-transcript/"
+    },
+    {
+     "name": "Amylyx 8-K: PolyPeptide supply agreement and $30M prepayment",
+     "date": "2026.11.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526475608/d159212d8k.htm"
+    },
+    {
+     "name": "Amylyx 8-K: Bachem supply agreement",
+     "date": "2026.09.08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526385331/d160615d8k.htm"
+    },
+    {
+     "name": "Recordati nine-month 2026 results (pasireotide plan; BioSpace copy)",
+     "date": "2026.11.10",
+     "url": "https://biospace.com/press-releases/recordati-first-nine-months-2026-net-revenue-7-5-ebitda-7-7-adjusted-net-income-6-4"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07760961 (mizagliflozin Phase 2b)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07760961"
+    },
+    {
+     "name": "MBX Q1 2026 release (imapextide; Finviz copy)",
+     "date": "2026.05.11",
+     "url": "https://finviz.com/news/352783/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Amylyx 10-Q for the quarter to 30 Sep 2026 (cash, costs, share count)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526448529/amlx-20260930.htm"
+  },
+  {
+   "name": "Amylyx 10-Q, stock compensation note (options and stock units)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526448529/R15.htm"
+  },
+  {
+   "name": "Amylyx 10-Q, equity note (August 2026 offering)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526448529/R16.htm"
+  },
+  {
+   "name": "Amylyx 10-Q, commitments note (purchase obligations, legal)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526448529/R18.htm"
+  },
+  {
+   "name": "Amylyx 10-Q, licence note (Gubra)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526448529/R19.htm"
+  },
+  {
+   "name": "Amylyx 10-Q, segment note (research cost by programme)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526448529/R20.htm"
+  },
+  {
+   "name": "Amylyx Q3 2026 results (8-K exhibit 99.1)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526448525/amlx-ex99_1.htm"
+  },
+  {
+   "name": "Amylyx Q2 2026 results (8-K exhibit 99.1; runway before the raise)",
+   "date": "2026.08.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526336670/amlx-ex99_1.htm"
+  },
+  {
+   "name": "Amylyx 10-K for 2025 (patents, rights, risk factors)",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526086645/amlx-20251231.htm"
+  },
+  {
+   "name": "Amylyx 10-K for 2025, acquisition note (avexitide royalties of 4% to 7%)",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526086645/R19.htm"
+  },
+  {
+   "name": "Amylyx 10-K for 2025, tax note",
+   "date": "2026.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526086645/R22.htm"
+  },
+  {
+   "name": "Amylyx release: LUCIDITY topline (8-K exhibit 99.1)",
+   "date": "2026.08.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526354716/d180533dex991.htm"
+  },
+  {
+   "name": "Amylyx release: LUCIDITY at ObesityWeek (Finviz copy)",
+   "date": "2026.11.15",
+   "url": "https://finviz.com/news/422842/amylyx-pharmaceuticals-presents-results-from-phase-3-lucidity-clinical-trial-of-avexitide-in-post-bariatric-hypoglycemia-at-obesityweek-2026-annual-meeting"
+  },
+  {
+   "name": "Amylyx release: application submitted to the FDA (Finviz copy)",
+   "date": "2026.12.18",
+   "url": "https://finviz.com/news/435134/amylyx-pharmaceuticals-announces-submission-of-new-drug-application-to-the-us-fda-for-avexitide-for-adults-with-post-bariatric-hypoglycemia"
+  },
+  {
+   "name": "Healio: LUCIDITY rate ratios, side effects, prevalence by operation (trade press)",
+   "date": "2026.11.15",
+   "url": "https://www.healio.com/news/endocrinology/20261115/glp1-receptor-antagonist-reduces-postbariatric-hypoglycemia-after-gastric-bypass"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06747468 (LUCIDITY)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06747468"
+  },
+  {
+   "name": "Amylyx 8-K: PolyPeptide supply agreement and $30M prepayment",
+   "date": "2026.11.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526475608/d159212d8k.htm"
+  },
+  {
+   "name": "Amylyx 8-K: Bachem supply agreement",
+   "date": "2026.09.08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526385331/d160615d8k.htm"
+  },
+  {
+   "name": "Amylyx prospectus supplement (August 2026 offering)",
+   "date": "2026.08.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526359416/d180581d424b5.htm"
+  },
+  {
+   "name": "EDGAR filing list for Amylyx (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/submissions/CIK0001658551.json"
+  },
+  {
+   "name": "Q3 2026 results call (StockAnalysis transcript page; secondary)",
+   "date": "2026.11.05",
+   "url": "https://stockanalysis.com/stocks/amlx/transcripts/726264-q3-2026/"
+  },
+  {
+   "name": "Guggenheim conference talk (StockAnalysis; secondary)",
+   "date": "2026.11.09",
+   "url": "https://stockanalysis.com/stocks/amlx/transcripts/795471-3rd-annual-guggenheim-healthcare-innovation-conference/"
+  },
+  {
+   "name": "Citi conference talk (StockAnalysis; secondary)",
+   "date": "2026.12.02",
+   "url": "https://stockanalysis.com/stocks/amlx/transcripts/812711-citi-annual-global-healthcare-conference-2026/"
+  },
+  {
+   "name": "Obesity Surgery 2017: Hypoglycemia Following Bariatric Surgery: Our 31-Year Experience (PubMed abstract)",
+   "date": "2017.12.01",
+   "url": "https://doi.org/10.1007/s11695-017-2734-2"
+  },
+  {
+   "name": "Surgery for Obesity and Related Diseases 2018: Clinical features of symptomatic hypoglycemia observed after bariatric surgery (PubMed abstract)",
+   "date": "2018.09.01",
+   "url": "https://doi.org/10.1016/j.soard.2018.02.022"
+  },
+  {
+   "name": "Obesity Surgery 2022: Evaluation and management of patients referred for post-bariatric surgery hypoglycemia (PubMed abstract)",
+   "date": "2022.05.01",
+   "url": "https://doi.org/10.1007/s11695-022-05986-1"
+  },
+  {
+   "name": "Obesity Surgery 2026: Post-bariatric hypoglycaemia in a Middle Eastern tertiary population (PubMed abstract)",
+   "date": "2026.11.16",
+   "url": "https://doi.org/10.1007/s11695-026-09037-x"
+  },
+  {
+   "name": "Endocrinology, Diabetes & Metabolism 2025: Predictors of post-bariatric surgery hypoglycemia (PubMed abstract)",
+   "date": "2025.11.01",
+   "url": "https://doi.org/10.1002/edm2.70123"
+  },
+  {
+   "name": "BioPharma Dive: LUCIDITY result and analyst sales estimates",
+   "date": "2026.08.18",
+   "url": "https://www.biopharmadive.com/news/amylyx-glp1-avexitide-clinical-trial-results-blood-sugar/828099/"
+  },
+  {
+   "name": "TipRanks: H.C. Wainwright model (price of $144,000 a year)",
+   "date": "2025.08.08",
+   "url": "https://www.tipranks.com/news/ratings/promising-market-potential-and-financial-outlook-for-amylyx-pharmaceuticals-inc-driven-by-avexitides-advancements-ratings"
+  },
+  {
+   "name": "Neurocrine Q3 2026 results (Crenessity sales; BioSpace copy)",
+   "date": "2026.11.02",
+   "url": "https://biospace.com/press-releases/neurocrine-biosciences-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Neurocrine Q4 2025 call transcript (20,000 patients; retention)",
+   "date": "2026.02.11",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/02/11/neurocrine-nbix-q4-2025-earnings-call-transcript/"
+  },
+  {
+   "name": "US patent 10,639,354 (Google Patents; expiry is its estimate)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US10639354B2/en"
+  },
+  {
+   "name": "US patent 11,020,484 (Google Patents; expiry is its estimate)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US11020484B2/en"
+  },
+  {
+   "name": "Eiger 10-K for 2020 (older avexitide licence terms; dated by its share count of 5 Mar 2021)",
+   "date": "2021.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1305253/000156459021011758/eigr-10k_20201231.htm"
+  },
+  {
+   "name": "Recordati nine-month 2026 results (pasireotide plan; BioSpace copy)",
+   "date": "2026.11.10",
+   "url": "https://biospace.com/press-releases/recordati-first-nine-months-2026-net-revenue-7-5-ebitda-7-7-adjusted-net-income-6-4"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07760961 (mizagliflozin Phase 2b)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT07760961"
+  },
+  {
+   "name": "MBX Q1 2026 release (imapextide; Finviz copy)",
+   "date": "2026.05.11",
+   "url": "https://finviz.com/news/352783/"
+  },
+  {
+   "name": "Amylyx slides: HELIOS week 96 in Wolfram syndrome",
+   "date": "2026.05.28",
+   "url": "https://www.amylyx.com/document/WSUK-2026-HELIOS-AMX0035.pdf"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06665165 (LUMINA)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06665165"
+  },
+  {
+   "name": "American Society for Metabolic and Bariatric Surgery release: operations fall below 200,000 (EurekAlert)",
+   "date": "2026.05.05",
+   "url": "https://www.eurekalert.org/news-releases/1126342"
+  },
+  {
+   "name": "Public.com analyst summary (secondary source)",
+   "date": "2026.12.22",
+   "url": "https://public.com/stocks/amlx/forecast-price-target"
+  },
+  {
+   "name": "Yahoo Finance daily closes for AMLX (secondary source; read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMLX?range=13mo&interval=1d"
+  }
+ ],
+ "researchNotes": "Researched on 22 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source, which found none wrong. sec.gov was read through a page-fetch tool that returns extracts, so quotes should be checked before they are reused. The management discussion in the Q3 10-Q could not be opened.\n\nSecond check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, and sources opened for the check: the five hospital papers on PubMed, a copy of Neurocrine's Q3 2026 release and a web search for any statement on the review type). Two inputs changed. (1) Launch, 2027.8 to 2028.1. The draft assumed a priority review, with a decision in August 2027. No filing or release says one was requested or granted, and the FDA has not yet accepted the application, so the base case is now a standard review: a decision about mid-December 2027 and a launch about February 2028. A priority review would give $18.14 a share. (2) The yearly spending is charged to 2030.1, not 2029.8, because the rule is the launch plus two years. The yearly figure stays at $135M, and the cash schedule rebuilt on the later launch still needs no share sale. With those changes: model value $18.14 to $17.26 a share; value after costs $15.77 to $14.68; stress test $11.29 to $10.86; stress test after costs $8.92 to $8.28. Wording changed: a list price of $183,333 that was seen only in a search extract is no longer a yardstick; a price per patient for Crenessity, worked out from figures of different dates, is out; and the diagnosis code is marked as unconfirmed. Kept: cash (the reported $768.1M less the filed $30.0M prepayment), no debt, 140.51M diluted shares (recomputed), the royalty counted once at 6% within the 10-K's 4% to 7%, the 64% margin, odds of 88%, exclusivity to 2037.9, development of $120M and peak sales of $1,140M. The patient count was tested at the source. The three US hospital papers say what this record says of them: in the 31-year series 90 of 3,487 operated patients (2.6%) had the condition, 24 of them (27%) were given medicine and 69 (79%) resolved; the two others found 0.5% and 2.4%. The 7,600 treated patients remain an estimate between those counts and the company's, and the net price of $150,000 remains an estimate close to the one analyst figure found ($144,000); at $200,000 the value is $21.53, still below the price. Not confirmed from a primary source: the review type and any goal date; any price; the number of diagnosed patients; the split of 118,000 and 48,000 by operation and management's remarks on price, priority review and the single injection (transcript pages); the rate ratios and side-effect rates (trade press); the diagnosis code (two code-list sites refused the page reader); the fall in US operations (a copy of the surgeons' release, not reopened); the Q3 10-Q's management discussion and the 10-K's liquidity section; the supply minimums from 2028. Nothing is valued outside the US, where the company holds the rights but has given no filing plan.\n\nModel check (valuation date 2026.9, discount rate 12% because nothing is sold, tax 21%, price $32.71): avexitide $1,687.5M ($1,933.0M if approval were certain), cash $738.1M, no debt = equity $2,425.6M, or $17.26 a share (-47%). After costs $14.68 (-55%). Stress test $10.86 (-67%); stress test after costs $8.28 (-75%). The model has US sales of $15M in 2028, $157M in 2029 and $940M in 2032; the first-pass data service's consensus was $212M, $787M in 2030 and $1,444M in 2032, so the model's climb is slower as well as lower.\n\nWhat the market is paying for: $4,596.1M of diluted market value less $738.1M of cash is $3,858.0M, against $1,687.5M for avexitide, nothing for the three earlier programmes, and $362.3M (present value) of spending the line leaves out. On the model's other inputs the price needs peak sales of about $2,510M: some 16,800 people on the drug all year at $150,000, or 10% of the company's 160,000. After costs it needs about $2,740M. With approval certain it needs $2,210M; with a patent extension to 2041.4, $2,140M.\n\nSensitivities (model value, then after costs): approval certain $19.01 and $16.43; refused $4.46 and $1.88; treated patients halved ($570M) $10.86 and $8.28, doubled ($2,280M) $30.07 and $27.49; hospital count only ($610M) $11.31 and $8.73; company count only ($1,660M) $23.11 and $20.53; bypass label only ($940M) $15.02 and $12.44; price a third lower ($760M) $12.99 and $10.42; price $200,000 $21.53 and $18.95; TD Cowen's $1.5B $21.31 and $18.73, and $2.2B $29.17 and $26.59; exclusivity ending at the orphan date (2035.0) $14.60 and $12.02, at the use patents (2036.4) $15.98 and $13.40, with an extension (2041.4) $19.51 and $16.93; the faster sales fall of a pill after 2037 $15.68 and $13.11; launch in October 2027 after a priority review, with the yearly spending charged for 0.3 years less, $18.14 and $15.77; peak in four years, not six, $19.19 and $16.62; margin 54% $15.26 and $12.68, 74% $19.26 and $16.69; odds 80% $16.10 and $13.52, 95% $18.28 and $15.70; discount rate 10.5% (also the rate for a company with sales) $18.75 and $16.12, 13.5% $15.97 and $13.44; yearly spending 20% higher $14.17 after costs, 20% lower $15.20. A favourable set together, approval certain, $1.5B and an extension to 2041.4: $26.96 and $24.38.\n\nPatient count. It decides the value and is the least certain input. The company's 160,000 comes from its own claims analysis: people operated on, with a low-blood-sugar diagnosis and no diabetes, plus signs such as emergency visits. The method is not published. On the Q3 call it gave about 118,000 after bypass and 48,000 after sleeve, which add to 166,000. Three US hospital series find much less, but they catch only patients who came back to that hospital and were tested. The record takes the middle of the two routes.\n\nPrice and diagnosis. Neither a price nor a count of diagnosed patients was found in any source. A search extract seen for the first draft showed a list price of $183,333 in an analyst model; it was not on the page when opened, so it is not used as a yardstick.\n\nNew cases. US stomach operations fell below 200,000 in 2024, by more than a fifth in a year, as weight-loss drugs spread (surgeons' society release). The condition starts a year or more after surgery, so fewer new patients would show from about 2027. The model takes nothing off for this.\n\nLaunch. The model launches at 2028.1, about February 2028: a standard-review decision about mid-December 2027 plus about two months to set the price and ship. Breakthrough status makes the drug eligible for a priority review, and the company plans a 2027 launch, but no filing or release says a priority review was requested or granted. With one, and a launch about October 2027, the value is $18.14 a share. Part of that gap is the engine's rule: it counts the lower margin of the first three years by calendar year, so a launch that slips from late 2027 into early 2028 moves the whole build-up of the margin by a year.\n\nThe label. LUCIDITY enrolled only bypass patients, so that is the use it supports. The company will argue for all stomach surgery, on shared biology and a Phase 2b that included other operations; it says the FDA could limit the use and that more trials would then be needed (company talk, secondary source).\n\nCounted once: the royalties of 4% to 7% are in the margin, and the older low single-digit terms are not added. The $30.0M prepayment is off the cash and not in development; the margin still charges the full cost of making the drug, so this may count some of it twice, on the cautious side ($17.48 with it left in). A label limited to bypass patients is in the sales, not in the odds. Selling before launch is in the spending and selling after it in the margin. All avexitide research, with its share of the scientists, is in the drug's development; the other programmes' research is in the spending. Eiger's 2020 filing had up to $20.5M of milestones to Penn and its children's hospital and up to $1.0M to each seller. Amylyx's 10-K says the purchase left no other contingent obligations than the royalties, so they are not treated as owed; $5M of the development figure is an allowance for them.\n\nDevelopment, $120M: $85M for five quarters from 1 Oct 2026 at $17M ($10.7M of direct avexitide cost in Q3 2026 plus $6.3M for 59% of the research staff, its share of direct programme cost), $30M for a study in sleeve patients or other work after approval (my estimate; none is announced), and the $5M allowance.\n\nThe price in 2026: $12.08 at the end of 2025; $21.43 on 17 Aug; $35.11 on 18 Aug, up 64%, on the Phase 3 result; a high close of $39.66 on 20 Aug; 16.2M shares sold at $35.50 that week ($544.6M net); down 8% on 16 Nov, the day after the full data were shown, with no cause found; $26.02 on 20 Nov; $32.71 on 22 Dec, up 171% in 2026.\n\nOther programmes, not valued. AMX0035 in Wolfram syndrome (about 3,000 US patients): in 12 people without a control group, C-peptide and blood sugar held or improved, with a smaller change at week 96 than at week 48; the company talks to the FDA about a Phase 3, with no design or date. AMX0114 in ALS: Phase 1, no consistent change in blood or spinal fluid markers at the lowest dose; the registry's February 2027 completion looks out of date, because the fourth group had only begun by November. AMX0318: preclinical, first human trial application targeted for 2027. Avexitide in congenital hyperinsulinism has designations but no company trial.\n\nAgainst the first-pass row (November to December 2026, never checked): it had avexitide in Phase 3 at 75%, a 2027 launch, $1,200M, a 65% margin and exclusivity to 2039, and Wolfram syndrome as a second line at $250M. This record has the drug as filed at 88%, a launch in early 2028, $1,140M, 64% and exclusivity to 2037.9, because no US patent supports 2039, and no Wolfram line, because no trial meant to support approval exists. It called the drug a biologic; it is a peptide filed as a new drug.\n\nAgainst other records: the Rezolute record says Amylyx filed its rival avexitide in December 2026, which agrees with this one; its prices are for other forms of hyperinsulinism with far fewer patients. The MBX record still carries its weekly GLP-1 blocker for this disease in Phase 2 at $500M of peak sales, though MBX said in May 2026 that it would not invest further.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. The shares nearly tripled in 2026, most of it on one day, when the Phase 3 trial succeeded. At $32.71 the market pays $3,858.0M for the drug after the cash, against $1,687.5M here.",
+  "marketFears": [
+   "The number of patients who need a drug is well below 160,000",
+   "The label leaves out sleeve patients",
+   "Health plans resist a rare-disease price for a condition many manage by diet",
+   "Patents that end in 2036 and 2037"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA acceptance and review type",
+    "date": "2027-02-16"
+   },
+   {
+    "event": "FDA decision, and how wide the label is (about August 2027 with a priority review)",
+    "date": "2027-12-18"
+   },
+   {
+    "event": "List price at launch",
+    "date": "2028-02-15"
+   },
+   {
+    "event": "First year of sales: the first real count of patients on the drug (my estimate)",
+    "date": "2028-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Refusal leaves $4.46 a share, mostly the cash of $5.25.",
+   "Approval is largely in the price: with it certain the model value is $19.01.",
+   "If the hospital counts are right and the company's is not, the value is $11.31.",
+   "If only orphan exclusivity holds, to 2034, the value is $14.60.",
+   "Minimum purchases from two suppliers start in 2028 whether or not the drug sells, and their size is not disclosed."
+  ],
+  "financing": "$738.1M of cash after the November prepayment, no debt. Operations used $33.7M in Q3 2026, and launch costs will raise that. On this record's schedule about $607M is needed to early 2030, which leaves about $131M, so no share sale is modelled. If the drug sold nothing in that time it would be about $53M short. The company sold $575.2M of shares at $35.50 in August 2026 and has an automatic shelf.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $17.26 a share (-47%), $14.68 after costs (-55%), $10.86 in the stress test and $8.28 with both. No single input closes the gap: approval certain gives $19.01, the company's own patient count $23.11, a patent extension to 2041 $19.51. The price needs about 2.2 times the peak sales modelled here. The read would change with a net price well above $150,000, a label for all stomach surgery, and evidence in the first year of sales that patients are found quickly and stay on the drug."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Avexitide, once-daily GLP-1 receptor blocker, post-bariatric hypoglycemia",
+  "reason": "One drug carries everything. It has a positive controlled Phase 3 and would be the first for its disease, but it is not approved or priced, and the market has not been tested. The US patents found end in 2036 and 2037, on the use and the liquid and not on the molecule. The rest of the pipeline is early. An approval, a good launch and a patent extension to about 2041 would support a higher grade.",
+  "exclusivityThrough": "2037 (orphan exclusivity to about 2034; about 2041 with an extension not yet granted)",
+  "threats": [
+   "Generic or reformulated copies in 2036 or 2037",
+   "A pill or weekly injection from a rival",
+   "Fewer patients than the company counts",
+   "Fewer stomach operations as weight-loss drugs spread"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 135,
+  "annualBasis": "The rule for a company with no product sales, from the Q3 2026 accounts. Until launch (1.2 years): selling, general and administrative cost of $21.3M a quarter, $85M a year; research on programmes this record does not value, $47M a year ($7.4M a quarter of direct cost and $4.4M for 41% of the research staff); and $50M in all for hiring the field force and preparing the launch (my estimate; no budget or headcount was found). For two years after launch: overhead of $63M a year, the 2025 rate before the launch build-up, and the same $47M of research. (1.2 x 132 + 50 + 2 x 110) / 3.2 = about $134M a year; $135M is entered. It includes stock compensation of about $41M a year at the Q3 rate. Selling after launch is left to the drug's margin. The $4.0M Gubra milestone of Q1 2026 and interest on the cash ($4.2M in Q3) are not in it.",
+  "untilYear": 2030.1,
+  "untilBasis": "Two years after the modelled launch of avexitide in early 2028 (2028.1), the company's only valued drug.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. A cash schedule from 30 Sep 2026 to early 2030, on approval: overhead and other research without stock compensation, $123M to launch (1.35 years at $91M a year) and $138M in the two years after ($69M a year); launch build-up $50M; development $120M; selling after launch $180M a year, $360M (my estimate). Total $791M, less $184M of gross profit (87% of sales on the model's path) = $607M, against $738.1M. That leaves about $131M. Stock built for launch and the supply minimums are not in it, because no size is disclosed.",
+  "_checkNote": "Checked on 22 Dec 2026. The yearly figure is kept at $135M; the end year moved from 2029.8 to 2030.1, two years after the launch now modelled (2028.1, after a standard review); no raise, as before. The parts were rebuilt from the Q3 2026 accounts, which an independent checker confirmed at the source: selling, general and administrative cost $21.3M a quarter ($85M a year); research on no modelled drug $7.4M of direct cost plus 41% of the $10.7M of research staff, $11.8M a quarter ($47M a year); and after launch the 2025 overhead of $62.9M a year, because selling after launch is left to the drug's margin, as the tracker's rule has it. (1.2 x 132 + 50 + 2 x 110) / 3.2 = $134M. The $50M of launch build-up is the writer's estimate and is kept. Avexitide's own research ($17.0M a quarter) is in the drug's development, not here. The cash schedule was rebuilt from 30 Sep 2026 on the later launch: $791M of cash costs to early 2030, less $184M of gross profit, uses $607M of the $738.1M and leaves about $131M; with no sales at all the shortfall would be $53M. Not in it, because not disclosed: the supply minimums from 2028 and stock built for launch. Interest on the cash ($4.2M in Q3 2026) is not counted either."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "avexitide-post-bariatric-hypoglycemia",
+  "drug": "Avexitide",
+  "indication": "Post-bariatric hypoglycemia",
+  "evidence": "LUCIDITY, a double-blind, placebo-controlled Phase 3 of 78 adults over 16 weeks: 55% fewer level 2 and 3 events (0.55 against 1.24 a week, p=0.0000034) and 47% fewer severe ones (p=0.0016). The grade covers patients after gastric bypass only.",
+  "vsStandard": "Nothing is approved. Both groups followed a managed diet, and events fell 37.8% on placebo. There is no trial against the off-label drugs in use. Pasireotide's Phase 2 did not show a significant fall in events.",
+  "mechanism": "Blocks the gut-hormone signal that drives the insulin surge after meals. Three trials point the same way, and MBX's weekly blocker of the same receptor raised the lowest glucose too.",
+  "path": "Application announced as submitted on 18 Dec 2026; acceptance about mid-February 2027; decision about mid-December 2027 on a standard review, or about August with a priority review; the company plans a 2027 launch and the model has early 2028.",
+  "risk": "One small trial of 16 weeks, a label that may cover bypass patients only, and an unknown number who will stay on a daily injection.",
+  "provesIt": {
+   "event": "FDA decision on avexitide",
+   "date": "2027-12-18"
+  }
+ }
+}

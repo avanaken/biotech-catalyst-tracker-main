@@ -1,0 +1,630 @@
+{
+ "ticker": "REPL",
+ "name": "Replimune Group, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Woburn, Massachusetts",
+ "website": "https://www.replimune.com",
+ "status": "independent",
+ "statusNote": "Independent. No merger, tender offer, strategic review or partner for its drugs was found in the filings read; the SEC list to 22 Dec 2026 shows no 8-K after 28 Oct 2026. The company investor site refused automated reading, so a December release could have been missed.",
+ "profile": "commercial_stage",
+ "oneLiner": "Replimune makes cancer-killing herpes viruses that are injected into tumours. Tudriqev (RP1) won US accelerated approval on 6 Aug 2026, with nivolumab, for advanced melanoma after PD-1 treatment and went on sale on 1 Oct 2026; RP2 is in a Phase 2/3 trial in uveal melanoma.",
+ "whyOnList": "At $23.44 the market value is $2,222.1M, or $2,851M on diluted shares. Adding $97.9M of loan and taking off $307.8M of cash, the market pays about $2,641M for the drugs. The model gives them $1,106.9M: $1,112.7M for Tudriqev and -$5.8M for RP2. That is $10.83 a share (-54%). The costs left out of those lines have a present value of $346.4M; after them and the shares likely to be sold the value is $8.18 (-65%). Tudriqev's first sales figure is due in early February 2027.",
+ "therapeuticAreas": [
+  "Melanoma",
+  "Uveal melanoma"
+ ],
+ "market": {
+  "price": 23.44,
+  "priceDate": "2026-12-22",
+  "marketCapUSDm": 2222.1,
+  "sharesBasicM": 94.800404,
+  "sharesDilutedM": 121.63,
+  "sharesNote": "Basic: 94,800,404 common shares at 23 Oct 2026 (10-Q cover, repeated in the 10-Q/A of 6 Nov). Added: 16,794,493 pre-funded warrants at $0.0001 or $0.001, which count as shares; 4,946,984 stock units, performance units included; and 11,273,533 options at an average $12.86, which add 5.09M by the treasury-stock method at $23.44. 94.80 + 16.79 + 4.95 + 5.09 = 121.63M. The average exercise price is used, so options above $23.44 make the count slightly low. The SEC data file shows how wide the spread is: at 30 Sep 2026 the 7.52M exercisable options, at an average $14.82, held only $19.5M of intrinsic value, and the 3.75M not yet exercisable, at an average $8.93 (my arithmetic), held $17.4M, which puts that day's share price near $13.6; so a block of the exercisable options sits far above the average. How many are above $23.44 is not disclosed. If 1.5M are, at an average $32 (a guess), the count is 0.55M higher and the value $10.78 ($8.14) after costs in brackets. All the pre-funded warrants are held by one specialist fund group, whose ownership caps block exercise for now; they do not expire. No convertible notes.",
+  "cashUSDm": 307.8,
+  "cashDate": "2026-09-30",
+  "cashNote": "$307.8M of cash and equivalents at 30 Sep 2026 (10-Q; no securities). It already holds the August 2026 share sale (about $141.0M net) and the $15.0M loan draw of 29 Sep. $1.7M of restricted cash is left out. No financing or fixed payment since then was found. Ordinary spending since September is not taken off.",
+  "debtUSDm": 97.9,
+  "debtNote": "Hercules term loan, $97.9M of principal at 30 Sep 2026 (carried at $99.8M). Interest is the greater of 8.50% or prime plus 1.75%, plus 1.50% added to principal; no repayments until September 2029; due 1 Oct 2029, moved from October 2027 on approval. Covenants: free cash of at least 35% of the loan at all times, and once principal reaches $100M one of three tests: a minimum of product sales (amount not found), a market value above $1.2B with cash of half the loan, or cash of 85% of the loan. The added interest alone takes principal past $100M in about a year and a half (my arithmetic). Up to $15.0M more can be drawn to 31 Mar 2027. Left out: the end-of-term charge ($4.7M) and leases ($27.4M, mostly the plant); with both the value is $10.56 ($7.92) after costs in brackets.",
+  "quarterlyOpexUSDm": 56.3,
+  "runwayGuidance": "28 Oct 2026, 10-Q: cash \"will be sufficient to fund our operations and capital expenditure requirements for greater than twelve months\", launch included. No end date is given. Before the approval and the August share sale the auditor had raised going-concern doubt.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 27.83,
+  "analystRatingSummary": "StockAnalysis (secondary, checked 17 Dec 2026): 8 analysts, average target $27.83, range $19 to $34; 7 positive ratings, 1 strong sell. Average sales forecasts: $38.0M for the year to March 2027 (range $2.0M to $75.0M) and $208.8M for the year to March 2028. The company gives no sales guidance."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No royalty income, partner payment, voucher or stake was found. The engine taxes profit at 21%; the company makes losses and pays almost no tax (a $0.6M benefit in the year to March 2026). At 31 Mar 2026 it reported $267.2M of deferred tax assets from past losses (tax value, not the losses themselves), and a $312.0M allowance against all its tax assets (SEC data page). The tracker does not value them.",
+ "thesis": {
+  "bull": [
+   "A one-of-a-kind product that can be given in a clinic: no surgery, no cell manufacture and no interleukin-2, unlike the approved cell therapy Amtagvi.",
+   "A usable effect in patients with few options: 24.2% responded in the label group (91 patients), for a median of 14.1 months; the company counts 33.6% of all 140.",
+   "Early orders look good: 17 accounts by October, on track to more than double by year-end, and over 70% had given repeat doses (1 Dec 2026, secondary summary).",
+   "Owned worldwide, made in its own plant, with a low single-digit royalty as the only one found.",
+   "If the confirmatory trial were certain to work the value would be $14.59 ($11.89) after costs in brackets."
+  ],
+  "bear": [
+   "No sales have been reported. The price needs about 2,780 US patients a year at peak even with the approval safe, 28% of those the company counts, against 1,700 here.",
+   "The approval is conditional. The FDA refused the drug twice, and it can withdraw it if IGNYTE-3 does not show longer survival (completion September 2030, report March 2031).",
+   "The FDA found that 53% of responders had no uninjected tumour to judge, and counted only 15.7% on uninjected target tumours alone.",
+   "Rivals for the same patients: Amtagvi (about $102M of US sales in the third quarter), then anzu-cel and tebentafusp, with Phase 3 results in the first half of 2027.",
+   "RP2 has 17 uveal melanoma patients behind it, and a rival pill may be approved by 30 May 2027.",
+   "More shares are likely: on this model cash runs close to the loan covenants by 2028."
+  ],
+  "keyDebate": "How many melanoma patients get a course, what each course brings in, and whether the approval lasts beyond 2031. The market pays about $2,641M for the drugs and the model gives $1,106.9M. The price needs peak sales of about $1,480M if the approval is kept ($1,670M after costs), at the same 40% odds of losing it, against $660M here. The highest published peak found is $1.3 billion in 2035."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-03",
+   "windowEnd": "2027-02-15",
+   "dateLabel": "early February 2027 (my date; none announced)",
+   "certainty": "estimated",
+   "event": "First Tudriqev sales figure (quarter to 31 Dec 2026)",
+   "assetId": "tudriqev-melanoma-after-pd1",
+   "type": "Commercial update",
+   "importance": "high",
+   "posPct": null,
+   "winLooksLike": "Sales well above first stocking, with patients or repeat orders disclosed. The average forecast is $38.0M for the two quarters to March 2027.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/10/28/replimune-repl-q2-2027-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "first quarter of 2027",
+   "certainty": "guided",
+   "event": "REVEAL (RP2) moves from its Phase 2 part to its Phase 3 part",
+   "assetId": "rp2-uveal-melanoma",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "The trial goes on at the planned size, with some view of the Phase 2 data. What triggers the step is not disclosed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1737953/000162828026067722/repl-20260930.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "first quarter of 2027 (slipped from end of 2026)",
+   "certainty": "guided",
+   "event": "First RP2 data in liver and biliary cancer (not modelled)",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Responses in second-line liver cancer clearly above atezolizumab with bevacizumab given again.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1737953/000162828026067722/repl-20260930.htm"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "April 2027 (call); first half of 2027 (10-Q)",
+   "certainty": "guided",
+   "event": "Permanent billing code (J-code) for Tudriqev",
+   "assetId": "tudriqev-melanoma-after-pd1",
+   "type": "Other",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "In force by April, so community clinics find it easier to be paid.",
+   "sourceUrl": "https://www.fool.com/earnings/call-transcripts/2026/10/28/replimune-repl-q2-2027-earnings-call-transcript/"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "first half of 2027",
+   "certainty": "guided",
+   "event": "Rival: Phase 3 result of anzu-cel (SUPRAME, Immatics) in melanoma after PD-1",
+   "assetId": "tudriqev-melanoma-after-pd1",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "For Replimune, a modest benefit or hard side effects. A clear win would take HLA-A*02:01 patients.",
+   "sourceUrl": "https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update"
+  },
+  {
+   "date": "2027-04-01",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "second quarter of 2027",
+   "certainty": "guided",
+   "event": "Rival: survival result of tebentafusp in melanoma after PD-1 (TEBE-AM, Immunocore)",
+   "assetId": "tudriqev-melanoma-after-pd1",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "For Replimune, a miss. A survival gain would be the first in this setting and would raise the bar for IGNYTE-3.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001671927/000167192726000034/pressrelease-q32026.htm"
+  },
+  {
+   "date": "2027-05-30",
+   "windowEnd": "2027-05-30",
+   "dateLabel": "30 May 2027",
+   "certainty": "fixed",
+   "event": "Rival: FDA decision on darovasertib with crizotinib in HLA-A*02:01-negative uveal melanoma (IDEAYA)",
+   "assetId": "rp2-uveal-melanoma",
+   "type": "Other",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "For RP2, a delay. Approval, which is likely, would leave RP2 a later or combined use.",
+   "sourceUrl": "https://www.onclive.com/view/fda-accepts-nda-grants-priority-review-to-darovasertib-plus-crizotinib-in-metastatic-uveal"
+  }
+ ],
+ "assets": [
+  {
+   "id": "tudriqev-melanoma-after-pd1",
+   "drug": "vusolimogene oderparepvec",
+   "brand": "Tudriqev",
+   "codes": "RP1; vusolimogene oderparepvec-wtpg; BLA 125827",
+   "indication": "Unresectable advanced cutaneous melanoma that progressed on a PD-1 antibody-based regimen, with nivolumab",
+   "modality": "biologic",
+   "target": "Tumour cells (engineered herpes simplex virus 1)",
+   "mechanism": "A weakened herpes virus injected into tumours. It kills cancer cells and makes a fusion protein and GM-CSF, which draw an immune response meant to reach tumours that were not injected.",
+   "stage": "Approved",
+   "stageDetail": "FDA accelerated approval on 6 Aug 2026, based on response rate and duration, after two refusals (July 2025 and April 2026) and a 10 to 3 committee vote. On sale from 1 Oct 2026, first deliveries 6 Oct; revenue to 30 Sep was zero and no sales figure exists yet. What the FDA requires: IGNYTE-3 (NCT06264180), about 400 patients, survival as the main measure, completion September 2030, final report March 2031; if benefit is not verified, or the trial is not run with due diligence, \"we may withdraw this approval\". 40 patients had been randomised in the data sent to the FDA in October 2025; no later count was found, and the company said in October 2026 that the trial \"remains on track\" and that it is opening more sites in Europe. Development left: about $130M, my estimate ($6.8M a quarter now, x 16 quarters = $109M, plus a fifth as enrolment grows). $110M is entered, because the engine charges an approved drug's cost within six months and this one falls over four years; the two have about the same present value.",
+   "designations": "Breakthrough Therapy; priority review.",
+   "rights": "Owned worldwide. A low single-digit royalty on net sales is owed to Amgen where a valid Amgen patent would otherwise be infringed (settlement of August 2023); the rate, the end date and whether Tudriqev pays it are not disclosed. Bristol Myers Squibb supplies nivolumab for other trials, not for IGNYTE-3. No partner and no filing outside the US were found.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "My estimate; the company gives no margin and no cost of goods. Of each 100 of sales: about 7 to make it in its own plant, 3 for the Amgen royalty, and 35 for selling, medical support and a share of overhead and later research, leaving 55. At $660M of sales the 35 points are about $230M a year, close to the whole company's cost today ($225M a year at the September-quarter rate), because once the yearly charge in the spending estimate stops nothing else pays for overhead. Compare 40% for Amtagvi, a cell therapy, 45% for anzu-cel and 60% for tebentafusp in melanoma in the tracker's records. At 45%: $9.00 ($6.39) after costs in brackets; at 65%: $12.65 ($9.98). The engine credits 40%, 60% and 80% of the margin in the first three calendar years.",
+   "peakSalesUSDm": 480,
+   "peakSalesBasis": "My estimate, in two steps. Step 1, sales if the approval is kept: $660M. Patients: the 10-K counts about 13,000 US patients a year whose melanoma progresses on or after PD-1 treatment, about 80% of them suitable; the company's slides say about 10,000, which I use. Share: 17% = 1,700 patients. For scale, Amtagvi, on the market since February 2024, sells about $102M a quarter in the US, about 800 patients a year at my guess of $500,000 net. Tudriqev needs no surgery or hospital stay, so about twice as many is reachable; but only about a quarter respond, tumours must be reached with a needle, the virus is kept at -70C or colder, and two more drugs may arrive by 2028. Dose: the company's $450,000 list price is for 18 mL, the trial median, which is $25,000 per mL (my arithmetic); the trial mean was 24 mL. I use 20 mL, because some clinics book four or five cycles and then look again: $500,000 at list. Discounts: 22%, my estimate, since many large centres buy at federal 340B discounts and the company says its net price will improve only about a year in = $390,000 a patient. 1,700 x $390,000 = $663M, entered as $660M. Nothing outside the US: no filing or plan. Step 2, the risk that the approval is lost. I put IGNYTE-3 at 45% to show longer survival (base rate for cancer Phase 3 about 48%; no controlled data, and patients on the control arm can now get the drug elsewhere) and withdrawal at about three in four if it fails: 40%. In that case sales halve in 2031 and are nil from 2032, and the line keeps 33% of its worth, the same as a level peak of $218M. Weighted: 60% x $660M + 40% x $218M = $483M, entered as $480M. Kept for certain: $14.59 ($11.89) after costs in brackets; lost for certain: $5.34 ($2.87). The weighting understates sales before 2031 and overstates them after in the worse case; the present value is the same. Published: BMO Capital Markets $1.3 billion in 2035 (press); average forecast about $750M for 2032 (the tracker's first-pass row, unchecked). At $1.3 billion if kept, with the same odds of loss: $20.68 ($17.94); with no risk of loss: $27.96 ($25.06).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2026.75,
+   "yearsToPeak": 4,
+   "loeYear": 2038.6,
+   "loeBasis": "August 2038: twelve years of US biologic exclusivity from first licensure on 6 Aug 2026 (my arithmetic, assuming the drug counts as a new reference product). The company's filings give no patent expiry. Four of its 13 named US patents show 9 January 2037 on Google Patents, before any extension; none was found applied for. With exclusivity to January 2037 only: $10.13 ($7.49) after costs in brackets. Medicare price-setting can reach a biologic only after 11 years on the licence, so not before about 2040 (my reading of the law).",
+   "remainingDevCostUSDm": 110,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved, so the engine counts it as certain. The approval is conditional, and the 40% odds that it is withdrawn after 2031 are in the peak sales, in the open, and not here. At 20% odds: $12.74 ($10.06) after costs in brackets; at 60%: $9.04 ($6.43).",
+   "keyTrial": "IGNYTE (NCT03767348), melanoma group: open-label, single arm, 140 patients after PD-1 treatment, with nivolumab; the label counts the 91 who had at least one tumour that was not injected. Confirmatory: IGNYTE-3 (NCT06264180), randomised 1:1 against physician's choice (nivolumab with relatlimab, PD-1 antibody alone or chemotherapy), in patients who have also had a CTLA-4 antibody or cannot take one, a narrower group than the label.",
+   "efficacy": "Label (91 patients): response 24.2% (95% CI 15.8 to 34.3), median duration 14.1 months, 54.6% of responses lasting a year or more. Company count (all 140): response 33.6% and complete response 16.4% (data to 15 Oct 2024), median duration 24.8 months and median survival 32.9 months (data to 8 Mar 2026); 47.8% alive at three years. FDA reading on uninjected target tumours only: 15.7%.",
+   "safety": "Label (140 patients): fatigue 59%, fever 39%, chills 32%; treatment stopped for side effects in 16%. Two serious reactions led to death (heart attack; organ failure). None of the common reactions was grade 4 or 5.",
+   "evidenceGaps": "No controlled result: the FDA said in April 2026 that the virus's part could not be separated from nivolumab's. No sales, patient count, net price or cost of goods. No enrolment count for IGNYTE-3 since October 2025. The median duration has moved from 33.7 months (10-K) to 24.8 (July slides) without an explanation found.",
+   "nextCatalyst": "First sales figure, early February 2027.",
+   "competition": "Amtagvi (Iovance): one-time cell therapy, response 31.5% in 73 patients, about $561,000 at list (my arithmetic), but needs surgery, chemotherapy and interleukin-2. Opdualag and ipilimumab with a PD-1 antibody are used after PD-1 failure (9% to 12% and 28% response on the company's comparison, the second with 57% severe side effects). Coming: anzu-cel (56% in Phase 1b) and tebentafusp, both only for HLA-A*02:01 patients. These come from separate trials.",
+   "categoryName": "Advanced melanoma after PD-1 treatment",
+   "categoryArea": "Oncology",
+   "categoryComparators": "lifileucel (Amtagvi, Iovance), nivolumab plus relatlimab (Opdualag, Bristol Myers Squibb), ipilimumab plus nivolumab (Bristol Myers Squibb), talimogene laherparepvec (Imlygic, Amgen), anzutresgene autoleucel (anzu-cel, Immatics), tebentafusp (Kimmtrak, Immunocore)",
+   "risks": [
+    "IGNYTE-3 fails or enrols slowly now that the drug is on sale, and the approval is withdrawn",
+    "Few clinics take on injections into deep tumours",
+    "Courses are shorter than in the trial, so each patient brings in less",
+    "Anzu-cel or tebentafusp wins in Phase 3 in 2027",
+    "One plant makes everything"
+   ],
+   "sources": [
+    {
+     "name": "Replimune Form 10-Q for the quarter ended 30 Sep 2026 (read through a page-reading tool; its last pages could not be read)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1737953/000162828026067722/repl-20260930.htm"
+    },
+    {
+     "name": "Replimune Form 10-K for the year ended 31 Mar 2026",
+     "date": "2026.06.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1737953/000162828026045886/repl-20260331.htm"
+    },
+    {
+     "name": "TUDRIQEV label (DailyMed)",
+     "date": "2026.08.06",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26627b8d-91ac-4f76-a213-7e25efd024d1"
+    },
+    {
+     "name": "FDA approval letter for Tudriqev (confirmatory trial and dates)",
+     "date": "2026.08.06",
+     "url": "https://www.fda.gov/media/194128/download"
+    },
+    {
+     "name": "FDA complete response letter, BLA 125827",
+     "date": "2026.04.10",
+     "url": "https://download.open.fda.gov/crl/CRL_BLA125827_20260410.pdf"
+    },
+    {
+     "name": "Company advisory committee slides (8-K exhibit)",
+     "date": "2026.07.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926088481/tm2621663d1_ex99-1.htm"
+    },
+    {
+     "name": "Company approval slides (8-K exhibit; about 10,000 US patients)",
+     "date": "2026.08.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926092246/tm2622487d1_ex99-2.htm"
+    },
+    {
+     "name": "Company release: three-year survival in IGNYTE, ASCO 2026 (Finviz copy)",
+     "date": "2026.05.30",
+     "url": "https://finviz.com/news/358243/replimune-presents-3-year-landmark-overall-survival-analysis-from-ignyte-clinical-trial-during-oral-presentation-at-the-2026-american-society-of-clinical-oncology-annual-meeting"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06264180, IGNYTE-3 (read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06264180"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03767348, IGNYTE (read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT03767348"
+    },
+    {
+     "name": "Replimune fiscal second-quarter 2027 results release (8-K exhibit)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001737953/000110465926119354/tm2628395d1_ex99-1.htm"
+    },
+    {
+     "name": "Replimune results call of 28 Oct 2026 (third-party transcript)",
+     "date": "2026.10.28",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/replimune-repl-q2-2027-earnings-call-transcript/"
+    },
+    {
+     "name": "Piper Sandler conference, 1 Dec 2026 (secondary summary)",
+     "date": "2026.12.01",
+     "url": "https://quartr.com/events/replimune-group-inc-repl-piper-sandler-38th-annual-healthcare-conference_FeJwYugu"
+    },
+    {
+     "name": "BioSpace: launch plans, share moves, BMO peak estimate",
+     "date": "2026.08.07",
+     "url": "https://biospace.com/business/replimune-to-ride-wave-of-physician-support-to-launch-advanced-melanoma-therapy"
+    },
+    {
+     "name": "Google Patents: US 11,427,810 (expiry shown as 9 Jan 2037)",
+     "date": "2026.12.22",
+     "url": "https://patents.google.com/patent/US11427810B2/en"
+    },
+    {
+     "name": "Iovance Q3 2026 results (8-K exhibit; Amtagvi sales)",
+     "date": "2026.11.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001425205/000110465926123030/tm2628901d1_ex99-1.htm"
+    },
+    {
+     "name": "Iovance Q4 2025 call (third-party transcript; Amtagvi price rise)",
+     "date": "2026.02.24",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/02/24/iovance-iova-q4-2025-earnings-call-transcript"
+    },
+    {
+     "name": "Immunocore Q3 2026 results (Kimmtrak sales; TEBE-AM timing)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001671927/000167192726000034/pressrelease-q32026.htm"
+    },
+    {
+     "name": "Immatics Q3 2026 results (Finviz copy; search extract)",
+     "date": "2026.11.12",
+     "url": "https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update"
+    }
+   ]
+  },
+  {
+   "id": "rp2-uveal-melanoma",
+   "drug": "sturlimogene erparepvec",
+   "brand": "",
+   "codes": "RP2",
+   "indication": "Metastatic uveal melanoma not yet treated with a checkpoint antibody, with nivolumab",
+   "modality": "biologic",
+   "target": "Tumour cells (engineered herpes simplex virus 1 that also makes a CTLA-4 antibody)",
+   "mechanism": "The RP1 virus with one more gene, for an antibody against CTLA-4, so that this immune brake is blocked inside the tumour rather than in the whole body.",
+   "stage": "Phase 2",
+   "stageDetail": "REVEAL (NCT06581406), a randomised Phase 2/3 of about 280 patients meant to support approval, recruiting since 17 Dec 2024. The company expects the step from Phase 2 to Phase 3 in the first quarter of 2027; until then the line is entered as Phase 2, as the tracker does for Eikon's and Tyra's trials of this kind. The registry has primary completion in January 2030. Launch in early 2031: results in the first half of 2030, filing by the autumn, a priority review. Development left, $85M (my estimate): about 250 patients at $300,000 = $75M, plus $10M to file. All RP2 work cost $9.4M in the September quarter, liver cancer included.",
+   "designations": "None found.",
+   "rights": "Owned worldwide, on the same Amgen terms where they apply. Bristol Myers Squibb supplies nivolumab for REVEAL; Roche supplies its drugs for the liver group.",
+   "econType": "owned",
+   "netMarginPct": 50,
+   "econNote": "My estimate: as for Tudriqev, less five points for lower prices in Europe. The same plant and sales force.",
+   "peakSalesUSDm": 130,
+   "peakSalesBasis": "My estimate of world sales if REVEAL shows longer survival. The 10-K gives about 1,700 new US diagnoses a year (4,800 worldwide). It uses the short form for metastatic disease, but its wording describes all uveal melanoma, and the tracker's IDEAYA record has the same 1,700 for all of it, about half of which spreads. So I use about 900 metastatic patients in the US. Of these 30% = 270, at the same net price as Tudriqev ($390,000) = $105M. Europe: 1,300 patients (my estimate) x 12% x $150,000 = $23M. Total about $130M. The share is low because two drugs will be there first: Kimmtrak in HLA-A*02:01-positive patients, with proven longer survival and $324.8M of sales in nine months, and darovasertib with crizotinib in the rest (FDA date 30 May 2027). REVEAL compares RP2 with ipilimumab and nivolumab, which neither group would then use first. The first pass had $400M. The company gives no figure.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.2,
+   "yearsToPeak": 4,
+   "loeYear": 2043.2,
+   "loeBasis": "Twelve years of US biologic exclusivity from approval in early 2031, if RP2 counts as a product of its own. The filings give no patent expiry; the four patents checked end in January 2037.",
+   "remainingDevCostUSDm": 85,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 18,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%, about 11% for cancer drugs. Up: a randomised trial that can support approval is already recruiting, and a control arm made up mostly of the same two drugs responded in only 5.8% of patients in IDEAYA's trial. Down: the evidence is 5 responses in 17 patients, with no control; the sister virus missed both main goals in its one randomised trial (CERPASS); survival is a main measure. 18%. The next event is the step to Phase 3 (75%). The line is worth less than nothing here (-$5.8M): the trial costs about as much as the odds-weighted sales bring. At 25%: $10.88 ($8.24) after costs in brackets; at 11%: $10.77 ($8.12). Entered as Phase 3, where the engine charges the whole trial: $10.59 ($7.95).",
+   "keyTrial": "REVEAL (NCT06581406): RP2 with nivolumab against ipilimumab with nivolumab, about 280 patients of any HLA type; main measures are survival and time without progression.",
+   "efficacy": "First-in-human trial: 5 of 17 uveal melanoma patients responded (29.4%), median duration 11.47 months (10-Q). The ASCO release of May 2026 has 33.3% pooled, without the number of patients. Across all tumours 19% responded, alone or with nivolumab.",
+   "safety": "No grade 4 or 5 treatment-related events in 85 patients with mixed tumours (company release).",
+   "evidenceGaps": "17 patients and no control. The rule for moving to Phase 3 and the enrolment so far are not disclosed. No comparison with Kimmtrak or darovasertib.",
+   "nextCatalyst": "Step to the Phase 3 part, first quarter of 2027.",
+   "competition": "Kimmtrak (Immunocore) for HLA-A*02:01-positive patients; darovasertib with crizotinib (IDEAYA) for the rest, 6.9 against 3.1 months without progression; Hepzato (Delcath) for tumours in the liver.",
+   "categoryName": "Metastatic uveal melanoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "tebentafusp (Kimmtrak, Immunocore), darovasertib plus crizotinib (IDEAYA), melphalan liver delivery (Hepzato, Delcath), ipilimumab plus nivolumab (Bristol Myers Squibb)",
+   "risks": [
+    "REVEAL stops at the Phase 2 step",
+    "Darovasertib and Kimmtrak take first-line patients before RP2 reports",
+    "Injecting liver tumours limits it to large centres"
+   ],
+   "sources": [
+    {
+     "name": "Replimune Form 10-Q for the quarter ended 30 Sep 2026 (read through a page-reading tool; its last pages could not be read)",
+     "date": "2026.10.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1737953/000162828026067722/repl-20260930.htm"
+    },
+    {
+     "name": "Replimune Form 10-K for the year ended 31 Mar 2026",
+     "date": "2026.06.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1737953/000162828026045886/repl-20260331.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06581406, REVEAL (read 22 Dec 2026)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06581406"
+    },
+    {
+     "name": "Company release: final first-in-human RP2 data, ASCO 2026 (Finviz copy)",
+     "date": "2026.05.31",
+     "url": "https://finviz.com/news/358254/replimune-presents-final-first-in-human-data-for-rp2-in-advanced-solid-tumors-during-oral-presentation-at-the-2026-american-society-of-clinical-oncology-annual-meeting"
+    },
+    {
+     "name": "Immunocore Q3 2026 results (Kimmtrak sales; TEBE-AM timing)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001671927/000167192726000034/pressrelease-q32026.htm"
+    },
+    {
+     "name": "OncLive: FDA accepts darovasertib plus crizotinib, decision by 30 May 2027",
+     "date": "2026.11.30",
+     "url": "https://www.onclive.com/view/fda-accepts-nda-grants-priority-review-to-darovasertib-plus-crizotinib-in-metastatic-uveal"
+    },
+    {
+     "name": "OncLive: CERPASS misses both primary endpoints (search extract; date not confirmed)",
+     "date": "2023.12.05",
+     "url": "https://www.onclive.com/view/rp1-plus-cemiplimab-misses-response-end-points-in-locally-advanced-or-metastatic-cscc"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Replimune Form 10-Q for the quarter ended 30 Sep 2026 (read through a page-reading tool; its last pages could not be read)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737953/000162828026067722/repl-20260930.htm"
+  },
+  {
+   "name": "SEC data page for Replimune (reported figures, read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001737953.json"
+  },
+  {
+   "name": "Replimune Form 10-Q for the quarter ended 30 Jun 2026",
+   "date": "2026.08.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737953/000162828026057099/repl-20260630.htm"
+  },
+  {
+   "name": "Form 10-Q/A (share count repeated; no change to the accounts)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926123850/tm2629174d1_10qa.htm"
+  },
+  {
+   "name": "Replimune Form 10-K for the year ended 31 Mar 2026",
+   "date": "2026.06.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737953/000162828026045886/repl-20260331.htm"
+  },
+  {
+   "name": "Prospectus supplement: August 2026 share and pre-funded warrant sale",
+   "date": "2026.08.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926093040/tm2622669-1_424b5.htm"
+  },
+  {
+   "name": "Form S-3ASR (pre-funded warrants by series)",
+   "date": "2026.08.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926097309/tm2621843-1_s3asr.htm"
+  },
+  {
+   "name": "Form 8-K: amended Hercules loan",
+   "date": "2026.02.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926009510/tm264822d1_8k.htm"
+  },
+  {
+   "name": "SEC filing list for Replimune (read 22 Dec 2026: no 8-K after 28 Oct 2026)",
+   "date": "2026.12.22",
+   "url": "https://data.sec.gov/submissions/CIK0001737953.json"
+  },
+  {
+   "name": "Replimune fiscal second-quarter 2027 results release (8-K exhibit)",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001737953/000110465926119354/tm2628395d1_ex99-1.htm"
+  },
+  {
+   "name": "Replimune results call of 28 Oct 2026 (third-party transcript)",
+   "date": "2026.10.28",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/replimune-repl-q2-2027-earnings-call-transcript/"
+  },
+  {
+   "name": "Piper Sandler conference, 1 Dec 2026 (secondary summary)",
+   "date": "2026.12.01",
+   "url": "https://quartr.com/events/replimune-group-inc-repl-piper-sandler-38th-annual-healthcare-conference_FeJwYugu"
+  },
+  {
+   "name": "TUDRIQEV label (DailyMed)",
+   "date": "2026.08.06",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26627b8d-91ac-4f76-a213-7e25efd024d1"
+  },
+  {
+   "name": "FDA approval letter for Tudriqev (confirmatory trial and dates)",
+   "date": "2026.08.06",
+   "url": "https://www.fda.gov/media/194128/download"
+  },
+  {
+   "name": "FDA complete response letter, BLA 125827",
+   "date": "2026.04.10",
+   "url": "https://download.open.fda.gov/crl/CRL_BLA125827_20260410.pdf"
+  },
+  {
+   "name": "Company advisory committee slides (8-K exhibit)",
+   "date": "2026.07.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926088481/tm2621663d1_ex99-1.htm"
+  },
+  {
+   "name": "Form 8-K: advisory committee vote, 10 to 3",
+   "date": "2026.07.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926088857/tm2621708d1_ex99-1.htm"
+  },
+  {
+   "name": "Company approval slides (8-K exhibit; about 10,000 US patients)",
+   "date": "2026.08.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926092246/tm2622487d1_ex99-2.htm"
+  },
+  {
+   "name": "Company release: three-year survival in IGNYTE, ASCO 2026 (Finviz copy)",
+   "date": "2026.05.30",
+   "url": "https://finviz.com/news/358243/replimune-presents-3-year-landmark-overall-survival-analysis-from-ignyte-clinical-trial-during-oral-presentation-at-the-2026-american-society-of-clinical-oncology-annual-meeting"
+  },
+  {
+   "name": "Company release: final first-in-human RP2 data, ASCO 2026 (Finviz copy)",
+   "date": "2026.05.31",
+   "url": "https://finviz.com/news/358254/replimune-presents-final-first-in-human-data-for-rp2-in-advanced-solid-tumors-during-oral-presentation-at-the-2026-american-society-of-clinical-oncology-annual-meeting"
+  },
+  {
+   "name": "OncLive: CERPASS misses both primary endpoints (search extract; date not confirmed)",
+   "date": "2023.12.05",
+   "url": "https://www.onclive.com/view/rp1-plus-cemiplimab-misses-response-end-points-in-locally-advanced-or-metastatic-cscc"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06264180, IGNYTE-3 (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06264180"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03767348, IGNYTE (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT03767348"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06581406, REVEAL (read 22 Dec 2026)",
+   "date": "2026.12.22",
+   "url": "https://clinicaltrials.gov/study/NCT06581406"
+  },
+  {
+   "name": "Google Patents: US 11,427,810 (expiry shown as 9 Jan 2037)",
+   "date": "2026.12.22",
+   "url": "https://patents.google.com/patent/US11427810B2/en"
+  },
+  {
+   "name": "BioSpace: launch plans, share moves, BMO peak estimate",
+   "date": "2026.08.07",
+   "url": "https://biospace.com/business/replimune-to-ride-wave-of-physician-support-to-launch-advanced-melanoma-therapy"
+  },
+  {
+   "name": "StockAnalysis: analyst averages (secondary, checked 17 Dec 2026)",
+   "date": "2026.12.17",
+   "url": "https://stockanalysis.com/stocks/repl/forecast/"
+  },
+  {
+   "name": "Yahoo Finance: shares collapse 64% after second FDA refusal (search extract)",
+   "date": "2026.04.13",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/replimune-stock-collapses-64-following-180300879.html"
+  },
+  {
+   "name": "TIKR: shares rise 17% on first launch update (search extract)",
+   "date": "2026.10.29",
+   "url": "https://www.tikr.com/blog/replimune-soars-17-as-tudriqev-melanoma-launch-draws-enthusiastic-response-from-physicians"
+  },
+  {
+   "name": "Iovance Q3 2026 results (8-K exhibit; Amtagvi sales)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001425205/000110465926123030/tm2628901d1_ex99-1.htm"
+  },
+  {
+   "name": "Iovance Q4 2025 call (third-party transcript; Amtagvi price rise)",
+   "date": "2026.02.24",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/02/24/iovance-iova-q4-2025-earnings-call-transcript"
+  },
+  {
+   "name": "Immunocore Q3 2026 results (Kimmtrak sales; TEBE-AM timing)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001671927/000167192726000034/pressrelease-q32026.htm"
+  },
+  {
+   "name": "Immatics Q3 2026 results (Finviz copy; search extract)",
+   "date": "2026.11.12",
+   "url": "https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update"
+  },
+  {
+   "name": "OncLive: FDA accepts darovasertib plus crizotinib, decision by 30 May 2027",
+   "date": "2026.11.30",
+   "url": "https://www.onclive.com/view/fda-accepts-nda-grants-priority-review-to-darovasertib-plus-crizotinib-in-metastatic-uveal"
+  },
+  {
+   "name": "Form 4: director sales of 15 and 16 Dec 2026",
+   "date": "2026.12.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1737953/000110465926138601/xslF345X06/tm2632219-1_4seq1.xml"
+  }
+ ],
+ "researchNotes": "New record of 22 Dec 2026, written by one model from two fact files compiled that day and then checked input by input by a second (the last paragraph says what the check changed). SEC filings were read through a page-reading tool, and the end of the September 10-Q could not be read; the label, both FDA letters and the registry were read directly. Call and conference statements come from third-party copies.\n\nModel check (valuation date 2026.9, discount rate 10.5%, tax 21%, price $23.44, the close of 22 Dec 2026): Tudriqev $1,112.7M, RP2 -$5.8M; drug lines $1,106.9M, plus cash $307.8M less debt $97.9M = $1,316.8M, $10.83 a share (-54%) on 121.63M shares. After costs $8.18 (-65%); stress test $8.37 (-64%); both $5.59 (-76%), which also takes off $40.1M of RP2 development.\n\nWhat the market is paying for. 121.63M diluted shares at $23.44 = $2,851M, plus $97.9M of loan, less $307.8M of cash = about $2,641M for the drugs. The model's lines are worth $1,106.9M, or $761M after the $346.4M of spending they leave out, about $1,881M short. RP2 closes little of that: certain to succeed, it gives $11.88 ($9.21) (value a share, after costs in brackets, here and below).\n\nThe shares in 2026. They fell about 64% after the FDA's second refusal of 10 Apr 2026, to a low of $1.70 that month (press; the price feed has a 52-week low of $1.50). They closed near $12.86 on the approval, 6 Aug 2026, up more than 8% that day. The company sold shares at $12.06 on 10 Aug. They rose 17% on the first launch update in late October (press) and closed at $23.44 on 22 Dec; the 52-week high is $27.23. So the price has nearly doubled since the approval on order counts, before any sales figure. A director sold 288,119 shares at about $23.28 to $23.83 on 15 and 16 Dec under a plan adopted in August.\n\nLaunch evidence, all of it: over 15 institutions had prescribed and 17 to 20 accounts had ordered by late October; on 1 Dec accounts were on track to more than double from 17, over 70% had given repeat doses and over half had treated more than one patient (secondary summary). No patient count and no sales. The share used here is not drawn from these eight weeks.\n\nSales path in the engine: $44M in 2027, $195M in 2028, $369M in 2029, $475M in 2030, already weighted for the risk of withdrawal; with the approval kept, $61M in 2027, $268M in 2028, $507M in 2029, $653M in 2030. The average forecasts ($38.0M to March 2027, $208.8M to March 2028) are ahead of this in the first two years, because the engine starts every launch slowly. Three years to peak in place of four: $11.44 ($8.78); five: $10.21 ($7.58); the whole curve a year later: $9.50 ($6.87).\n\nWithdrawal. 40% odds are weighted into peak sales, as the BeOne and Sarepta records do. Trial certain to succeed: $14.59 ($11.89); certain to fail and the approval withdrawn: $5.34 ($2.87). Odds of 20%: $12.74 ($10.06); 60%: $9.04 ($6.43). If Tudriqev were gone at once: $1.68 (-$0.23). A miss would show by early 2031.\n\nSensitivities. Tudriqev peak halved $5.81 ($3.32); doubled $20.86 ($18.12). Share of patients 12% $7.92 ($5.34); 25% $15.64 ($12.93); 30% $18.61 ($15.88). Dose 18 mL $9.88 ($7.25); 24 mL $12.91 ($10.23). A fifth more sales from outside the US $12.91 ($10.23). Margin 45% $9.00 ($6.39); 65% $12.65 ($9.98). Exclusivity to January 2037 $10.13 ($7.49). IGNYTE-3 at $160M $10.43 ($7.79). RP2 worth nothing (line removed) $10.87 ($8.23). Every approval certain, confirmatory trial included $15.64 ($12.93). Discount rate 9% $11.87 ($9.12); 12% $9.92 ($7.37). Yearly spending 20% higher $10.83 ($7.65); 20% lower $10.83 ($8.71). No raise $10.83 ($7.98); $200M $10.83 ($8.35). The value equals the price at an entered Tudriqev peak of about $1,080M ($1,220M after costs), which is $1,480M ($1,670M) with the approval kept: 3,800 patients a year at this net price, 38% of the company's 10,000.\n\nProfile. Commercial stage, 10.5%: it has sold its own product since 1 Oct 2026, at a loss, though the first sales are not yet reported. At 12%, the rate for a company without sales, $9.92 ($7.37); at 9%, $11.87 ($9.12).\n\nSpending rule. Tudriqev is on sale, so the rule for companies with drugs on the market is used: $88M a year to 2031.9, a present value of $346.4M. It is worked on a cost base of $230M a year: the September quarter's rate, less a one-off stock charge booked on approval, plus $45M of selling cost that the quarter does not yet hold. And it is worked on sales with the approval kept until 2030, because the engine's level peak would bring the risk of withdrawal into the years before the confirmatory trial is due to finish (September 2030). On the engine's own path the same rule gives $123M a year and $7.13 after costs; without the added selling cost, $75M a year to 2030.0 and $9.30. The rule for a company with no sales, used for Celcuity, gives $175M a year to 2028.75, $296M, and $10.83 ($8.57). The first is larger because the modelled sales do not cover the cost base within five years. If the company cuts older research faster than it adds selling cost, the charge is too high.\n\nNot modelled. RP1 in skin squamous cell cancer: CERPASS, a randomised trial of 231 patients, missed both main goals (complete response 38.1% against 25%, p=0.040 against a limit of 0.025; response 52.5% against 51.4%) and is closed; no filing plan was found. RP1 in other skin cancers after PD-1 (response 15% to 38% in groups of 8 to 33) and in transplant patients (34.6%): enrolment closed. RP2 in liver and biliary cancer: no data yet; its cost is in the yearly spending. RP3: not being pursued.\n\nNothing counted twice. No melanoma patient is in both lines (skin and eye). The royalty is in the margin only. IGNYTE-3 and REVEAL are in the lines and taken out of the yearly spending. The withdrawal risk is in peak sales only. The pre-funded warrants are shares and the August money is in cash. The need for money is in the raise and not in the odds.\n\nAgainst the rest of the tracker. Iovance's record has $900M of peak sales for Amtagvi in the US and Europe with no patient count, about 1,800 patients at $500,000. With my 1,700 here and about 900 US patients for anzu-cel in the Immatics record, the three would treat roughly 4,000 of 13,000 US patients a year; some would have more than one. Immunocore's record counts up to 4,000 HLA-A*02:01-positive patients in the US and Europe after both PD-1 and ipilimumab, a later group; Immatics' has about 10,000 HLA- and PRAME-positive in the US and Europe in 2028. Both fit a US pool of 10,000 to 13,000. For uveal melanoma I follow the IDEAYA record's reading of 1,700 US diagnoses, all stages, half of them spreading. Kimmtrak is 58% margin there, RP2 50% here.\n\nAgainst the first-pass row. It had Tudriqev at $700M and 60% with the confirmatory risk \"handled in peak\"; here $660M before that risk and $480M after it, at 55%. It had RP1 in squamous skin cancer as a Phase 3 at 40% and $300M: there is no such trial, so it is removed. RP2 had $400M at 15% from 2030; here $130M at 18% from 2031. It counted 94.8M shares and left out 16.8M pre-funded warrants, and its $127.2M of debt included $27.4M of leases. Its consensus figures probably belong to years ending in March.\n\nWhere the facts disagree. The loan falls due on 1 Oct 2029, not October 2027: the 10-K's date moved on approval. Price: $450,000 is for the median dose, so the average patient may bring in more; a price guide's per-vial figures could not be used. Duration of response has three values (33.7, 24.8 and 14.1 months); the label's is the cautious one.\n\nNot found or not confirmed. Any sales or patient count; net price; cost of goods; IGNYTE-3 enrolment since October 2025; REVEAL's rule for moving to Phase 3; patent expiries from the company; the Amgen rate; the sales level in the loan covenant; the tax losses by country and their expiry; the cost of the April 2026 job cuts; any European plan; any company release after 6 Nov 2026. The $450,000 price and the launch counts rest on call transcripts, summaries and press, not on a filing.\n\nSecond check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the 51 figures an independent checker opened again at the source that day, the SEC's data file for the company saved that day, the notes and the discussion of results in the September 10-Q, the engine's code and the cost calculator's, and two of the draft's secondary sources opened again: the press article of 7 Aug 2026 and the summary of the 1 Dec 2026 conference). One input changed, and by little: the yearly spending, rebuilt, moved from $90M to $88M a year, still to 2031.9. Three corrections nearly cancel. The draft multiplied by four a one-off stock charge of about $3.2M, booked when performance units vested on approval; it left out about $45M a year of selling cost that its own cash schedule counted; and it followed the engine's sales path, which is cut for the risk of withdrawal from the first year although the confirmatory trial is not due to finish until September 2030. Without the first correction the figure would be $104M a year, without the second $75M to 2030.0, without the third $123M. With the change the value after costs moved from $8.12 to $8.18 a share and the stress test after costs from $5.53 to $5.59; the model value ($10.83) and the stress test ($8.37) did not move. Two sentences were corrected: the company says IGNYTE-3 \"remains on track\", not that it is enrolling very well, and the 5.8% response in IDEAYA's trial belongs to a control arm that was mostly, not only, ipilimumab with nivolumab. Kept, each rebuilt or read again. Cash of $307.8M, and the loan at its $97.9M of principal, with the $4.7M end charge and the leases left out as the note says; with both in, $10.56 ($7.92) (value a share, after costs in brackets, here and below). 121.63M shares: the pre-funded warrants are all in, and the one soft spot is the options, counted at their average price; the SEC data show a block far above the average, and a guess of 1.5M options above the share price would take about $0.05 off: $10.78 ($8.14). Tudriqev's $660M with the approval kept: 1,700 patients a year at $390,000, about twice what Amtagvi treats in its third year, and below the average forecast of about $750M for 2032 (from the first-pass row, unchecked); every factor is an estimate and is marked as one. The 40% odds of withdrawal: they rest on 45% odds that IGNYTE-3 shows longer survival, a little under the base rate for cancer Phase 3 trials, which fits a drug with no controlled result and two refusals on that ground, and on withdrawal in three cases of four after a failure. Their place in peak sales: the engine counts an approved drug as certain, so the tracker's rule puts the risk in the sales, as the BeOne record does; the present value is right, the timing is not, and that is why the spending is no longer worked on that path. The 55% margin, four years to peak, exclusivity to August 2038 and $110M for IGNYTE-3. RP2 as Phase 2 at 18% until its Phase 3 part begins, as the Tyra record does; entered as Phase 3 it gives $10.59 ($7.95), and the line is worth about nothing either way. The $100M raise, with the cash schedule rebuilt. Commercial stage at 10.5%, as for Celcuity, which also sells a drug and has reported no sales. The seven catalysts, each in the facts; the read and both grades. Not confirmed from a primary source: any sales figure, patient count or net price; that the $450,000 list price is for 18 mL (a conference summary); the $45M of added selling cost; IGNYTE-3's enrolment since October 2025; the sales level in the loan covenant (the 10-Q's note on the loan gives none) and the 10-Q's liquidity section, which the reading tool cuts off; the options' exercise prices; the CERPASS figures (trade press); and any release of December 2026, since the company's investor site refuses automated reading (the SEC list of 22 Dec 2026 shows no 8-K after 28 Oct 2026).",
+ "_verified": true,
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model: $10.83 a share against $23.44, and $8.18 after costs. The shares rose from under $2 in April to $23.44 on the approval and early orders, before any sales figure.",
+  "marketFears": [
+   "The first sales figures fall short of the order counts",
+   "IGNYTE-3 shows no survival gain and the FDA withdraws the approval",
+   "Cell therapies and tebentafusp win the same patients in 2027",
+   "Another share sale, with the loan covenants tightening once principal passes $100M"
+  ],
+  "closesGap": [
+   {
+    "event": "First Tudriqev sales figure (my date)",
+    "date": "2027-02-03"
+   },
+   {
+    "event": "REVEAL step to Phase 3 and first RP2 liver data (window to 31 Mar 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Rival Phase 3 results, anzu-cel and tebentafusp (window to 30 Jun 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "IGNYTE-3 completion",
+    "date": "2030-09-30"
+   }
+  ],
+  "trapRisks": [
+   "The confirmatory trial fails and the approval is withdrawn: $5.34 ($2.87) after costs in brackets.",
+   "Tudriqev reaches half its modelled peak: $5.81 ($3.32).",
+   "RP2 does not rescue the case: certain success gives $11.88 ($9.21).",
+   "With no meaningful sales, cash runs out in early 2028 and the loan covenants bind before that."
+  ],
+  "financing": "Cash $307.8M at 30 Sep 2026 against a $97.9M loan due in October 2029. Operations used $47.7M in the September quarter and $179.6M in the nine months to September. On the model's sales with the approval kept, cash is $252M at the end of 2026, $50M at the end of 2027, $2M at the end of 2028, $153M at the end of 2029. At half those sales: $252M at the end of 2026, $28M at the end of 2027, -$126M at the end of 2028, -$185M at the end of 2029. The covenants need about $50M. I assume $100M of new shares. $67.9M is left on the at-the-market programme and an open shelf was filed in August.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The price of $23.44 is above the model value ($10.83), the value after costs ($8.18), the stress test ($8.37) and both together ($5.59). It needs about $1,480M of peak sales with the approval kept, about 38% of all suitable US patients, against $660M here. Even with the confirmatory trial certain to work the value is $14.59 ($11.89) after costs in brackets. The first sales figure in February 2027 is the first real test."
+ },
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Tudriqev (RP1) with nivolumab, melanoma after PD-1 treatment",
+  "reason": "Owned worldwide, with biologic exclusivity to August 2038 if the approval holds. But the approval rests on one uncontrolled trial that the FDA twice refused, a survival trial decides by March 2031 whether it stays, and the only randomised trial of the virus so far missed. RP2 has 17 patients behind it. So the value rests on drugs without controlled proof, which is the definition of this grade.",
+  "exclusivityThrough": "2038",
+  "threats": [
+   "Withdrawal of the approval if IGNYTE-3 fails, from about 2031",
+   "Cell therapies and tebentafusp in the same patients from 2027 to 2028",
+   "The patents checked end in January 2037, before the exclusivity date"
+  ],
+  "checked": true
+ },
+ "_valueCaseDate": "2026-12-22",
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 88,
+  "annualBasis": "The rule for companies with drugs on the market, worked with the tracker's calculator, since Tudriqev has been on sale since 1 Oct 2026. September-quarter 2026 costs at a yearly rate: research $137.5M and selling and overhead $87.7M, $225.1M in all. Less IGNYTE-3, $27.3M a year, which the Tudriqev line pays for: $198M. Less a one-off (taken out by the second check): about $3.2M of stock expense was booked on 7 Aug 2026, when performance units vested on approval, which is $12.8M at a yearly rate. That leaves $185M, of which about $29M is stock pay. Plus $45M a year of selling cost that the September quarter does not yet hold (my estimate, added by the second check): the whole sales team was let go in April 2026 and hiring began again only late in the quarter, for about 50 people; the 10-Q expects selling and overhead to keep rising for the launch; and they ran at $130M a year in the June 2025 quarter, when the company last stood ready to launch, against $88M now. Cost base: $230M. No sales today. Making the drug and the royalty take 10% of sales. The model charges $11.5M of RP2 development in the next twelve months, so the gap today is about $218M a year. It then narrows as sales grow. Sales are taken with the approval kept to 2030 ($61M in 2027, $268M in 2028, $507M in 2029, $653M in 2030) and at 80% of the kept level in 2031, the year a failed trial would show (60% odds kept in full, 40% odds halved). The engine's own path is weighted for withdrawal from the first year, and following it here would count that risk in the years before the confirmatory trial is due to finish (September 2030). Costs flat: $218M, $184M, $95M, $41M, -$10M and $43M in 2026 to 2031; growing 3% a year: $218M, $188M, $106M, $58M, $15M and $74M in 2026 to 2031. With costs flat the gap closes in 2030 and the rule charges nothing after that, so the $43M that opens again in 2031 is left out; with costs growing it stays open to 2031.9. The midpoint of the two present values, $347M, is $88M a year to 2031.9. Without stock pay the present value is $241M ($91M a year to 2030.0). Other readings, each with the value a share after costs: on the engine's weighted path $123M a year ($483M), $7.13; without the added selling cost $75M a year to 2030.0 ($199M), $9.30; with the one-off left in $104M a year ($408M), $7.70; the first draft, which kept the one-off, added no selling cost and followed the engine's path, $90M a year ($353M), $8.12. September was also a low quarter for research, because some making cost moved into stock after approval. Cross-check, the rule for a company with no sales, as used for Celcuity: overhead $76M (the June quarter's $19.0M x 4, before the sales team was rebuilt) plus research on no modelled drug $99M ($137.5M less IGNYTE-3 and $11.5M of REVEAL) = $175M a year to 2028.75, $296M of present value, and $10.83 ($8.57) after costs in brackets. The larger figure is used.",
+  "untilYear": 2031.9,
+  "untilBasis": "The later of the rule's two cases: with costs growing 3% a year the gap is still open at the five-year limit ($74M in the last year), and with costs flat it closes in 2030. The later end is used, as the rule says. Exclusivity runs to 2038. If the approval is lost, the costs after 2031 are charged nowhere: the rule stops at five years.",
+  "raiseUSDm": 100,
+  "raiseBasis": "Cash schedule from $307.8M at 30 Sep 2026, stock pay left out. Out: $56M in the December quarter, then $243M in 2027, $255M in 2028 and $265M in 2029, plus $4M a year of net interest. The 2027 figure is the cost base behind the yearly charge ($230M) less $29M of stock pay, plus about $32M for IGNYTE-3 and about $10M for stock of the drug and equipment (my estimate); the later years grow by 4% to 5%. In: Tudriqev sales with the approval kept, less 10% for goods and royalty, with 15% of each year's growth tied up in unpaid bills and stock. Year-end cash: $252M at the end of 2026, $50M at the end of 2027, $2M at the end of 2028, $153M at the end of 2029. At half the sales: $252M at the end of 2026, $28M at the end of 2027, -$126M at the end of 2028, -$185M at the end of 2029. With none: $252M at the end of 2026, $5M at the end of 2027, -$254M at the end of 2028, -$523M at the end of 2029. The loan needs cash of at least 35% of principal, and half of it once principal passes $100M: about $50M. Holding $50M takes about $48M on the model's sales and about $235M at half of them. $100M is entered, between the two. The loan itself is not in these year-end figures: $102.5M with the interest added, plus a $4.7M charge, falls due on 1 Oct 2029. On the model's sales the cash covers it; at half the sales it would have to be renewed. It is already in debt. The company's \"greater than twelve months\" fits.",
+  "_method": "README, \"Cost estimates for companies with drugs on the market\": the tracker's calculator (costmodel2.js), run by gen/spend.js on gen/calc.json along the sales with the approval kept to 2030 and the odds-weighted sales of 2031; cross-checked with costgap.js on the engine's own path and with the lead-launch-plus-two-years rule.",
+  "_checkNote": "Rebuilt by the second check of 22 Dec 2026: the yearly figure moved from $90M to $88M; the end year, 2031.9, and the raise, $100M, are kept. Three corrections, which nearly cancel. (1) A one-off came out of the cost base: about $3.2M of stock expense booked on 7 Aug 2026, when performance units vested on approval (10-Q, note on stock awards), which the draft had multiplied by four. (2) About $45M a year of selling cost went in. The draft's own cash schedule for the raise counted it, and the September quarter does not hold a full sales team: the team was let go in April 2026, hiring began again only late in the quarter, and the 10-Q expects selling and overhead to keep rising for the launch (they were $32.6M in the June 2025 quarter, when the company last stood ready to launch, against $21.9M). The same $230M now stands behind the yearly figure and the raise. (3) Sales path. The draft followed the engine's level peak, which is weighted for withdrawal from the first year, so the 40% odds cut the sales that pay for costs in 2027 to 2030, before the confirmatory trial is due to finish (September 2030): the risk was counted in the drug line and again here. The calculator is now run on sales with the approval kept to 2030 and on 80% of them in 2031. Without the first step the figure would be $104M a year, without the second $75M a year to 2030.0, without the third $123M. Checked and kept: the quarter's cost lines (research 34.365 and selling and overhead 21.916, confirmed at the source by an independent checker that day; IGNYTE-3 6.818, read again in the 10-Q's segment note; stock pay 10.545, read in the SEC's data file); IGNYTE-3 out of the costs and out of the model's charge; stock pay in; 10% of sales for goods and royalty; this rule in place of the rule for a company with no sales, because it gives the larger figure (the Celcuity record, in the same position, kept the larger of the two as well); and the cash schedule behind the raise, rebuilt from the balance sheet of 30 Sep 2026 and found to agree. Not confirmed: the $45M itself, an estimate until the December-quarter accounts are filed; the 10-Q was read through a page-reading tool."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "rp2-uveal-melanoma",
+  "drug": "RP2 (sturlimogene erparepvec)",
+  "indication": "Metastatic uveal melanoma not yet treated with a checkpoint antibody, with nivolumab",
+  "evidence": "Open-label: 5 of 17 patients with uveal melanoma responded (29.4%), for a median of 11.47 months. A later pooled figure of 33.3% has no patient number.",
+  "vsStandard": "Ipilimumab with nivolumab is the control in REVEAL. A control arm made up mostly of those two drugs responded in 5.8% in IDEAYA's trial. Darovasertib with crizotinib reached 37.1% there, and Kimmtrak lengthens survival in HLA-A*02:01-positive patients. No trial compares RP2 with either.",
+  "mechanism": "The sister virus is approved in skin melanoma on uncontrolled data and missed its one randomised trial, in squamous skin cancer. Whether the added CTLA-4 antibody helps has not been shown.",
+  "path": "REVEAL, randomised Phase 2/3, about 280 patients; step to Phase 3 in the first quarter of 2027; primary completion January 2030.",
+  "risk": "Two rivals hold the first-line patients before it reports, and survival is hard to show in a small trial.",
+  "provesIt": {
+   "event": "REVEAL primary completion (registry)",
+   "date": "2030-01-31"
+  }
+ }
+}
