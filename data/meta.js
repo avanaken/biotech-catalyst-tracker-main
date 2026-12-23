@@ -4,17 +4,17 @@ window.BT.meta = {
  "asOf": "2026-11-25",
  "priceDate": "2026-12-22",
  "windowEnd": "2028-05-31",
- "builtAt": "2026-12-22T23:44:07.795Z",
+ "builtAt": "2026-12-23T00:59:13.952Z",
  "notes": [
   "Company research and its second check were run at full depth; the class comparisons were drafted and checked with a lighter model to fit usage limits, so treat competitor figures as a first read and follow the source links before relying on one.",
   "Web search was rationed during research; most facts come from pages read directly (company filings and releases, ClinicalTrials.gov, FDA labels, PubMed).",
-  "Company records still single-pass (no second check yet): ABUS, ACRS, ADAG, ADCT, ADMA, AKTS, ARVN, ATRA, CMPX, CNTX, CTMX, DCTH, DTIL, EDIT, ENTA, FATE, GNLX, HALO, IBRX, IOVA, KRRO, KRYS, LKFT, LYEL, MBX, MGTX, MGX, MIRM, MOLN, NKTX, PRQR, PYXS, RARE, SANA, SCTX, SLDB, SRRK, VCEL, XERS, XNCR.",
+  "Company records still single-pass (no second check yet): ABUS, ACRS, ADAG, ADCT, ADMA, AKTS, ATRA, CMPX, CNTX, CTMX, DCTH, DTIL, EDIT, ENTA, FATE, GNLX, HALO, IBRX, IOVA, KRRO, KRYS, LKFT, LYEL, MBX, MGTX, MGX, MIRM, MOLN, NKTX, PRQR, PYXS, SANA, SCTX, SLDB, SRRK, VCEL, XERS, XNCR.",
   "34 of 54 class comparisons have had a second check; the rest are single-pass and marked on their pages."
  ],
  "bench": [],
  "counts": {
   "companies": 228,
-  "assets": 753,
+  "assets": 760,
   "categories": 54
  }
 };

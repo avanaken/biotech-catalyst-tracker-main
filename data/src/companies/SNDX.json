@@ -5,246 +5,221 @@
  "hq": "New York, New York",
  "website": "https://www.syndax.com",
  "status": "independent",
- "statusNote": "No acquisition, merger or tender offer found. Stock Titan and Finviz press-release lists run through 2026.11.25 with only conference, inducement-grant and ASH items after the 2026.11.02 results; EDGAR 8-K list ends 2026.11.02. Listed on Nasdaq under SNDX (10-Q cover).",
+ "statusNote": "No takeover offer, merger or strategic review was found in the filings read to 22 Dec 2026; the last filings on the SEC list are ownership forms of 10 and 12 Nov 2026. The chief financial officer retired on 9 Nov 2026 and an outside successor took the role the same day. Listed on Nasdaq under SNDX (10-Q cover).",
  "profile": "commercial_stage",
  "oneLiner": "Commercial-stage cancer company that sells Revuforj (revumenib), a menin inhibitor for relapsed or refractory NPM1-mutated and KMT2A-rearranged acute leukemia, and shares U.S. profit on Niktimvo (axatilimab-csfr), a chronic graft-versus-host disease antibody sold by Incyte.",
- "whyOnList": "The stock trades at $9.77, 62% below its 52-week high of $25.59, after the failed MAXPIRe idiopathic pulmonary fibrosis trial (12 Oct) and a 27% one-day drop on 4 Nov, the day American Society of Hematology (ASH) abstracts posted (Kura fell 23% the same day). The next 18 months test whether Revuforj keeps growing against ziftomenib: seven revumenib oral presentations and an investor event at ASH (12-15 Dec 2026), quarterly sales prints, Niktimvo plus ruxolitinib Phase 2 data (Q1 2027) and Niktimvo Phase 3 topline (early 2028).",
+ "whyOnList": "Full review on 22 Dec 2026. At $8.06 (the 21 Dec 2026 close) the market value is $726M on 90.0M shares. The price puts $912M on two marketed drugs, Revuforj and a share of Niktimvo, and their first-line trials, once $708M of debt and royalty financing and $551M of cash are counted. The model gives them $1,560M, or $14.97 a share (+86%), but $5.40 (-33%) after research and overhead that the drug lines do not carry. The shares closed at $18.22 on 1 Oct 2026; they fell 15.7% on 13 Oct after a lung-fibrosis trial missed and 26.9% on 4 Nov, the day rival leukemia data were published in the ASH abstracts. The next tests are fourth-quarter sales in February 2027 and the first-line trials of Niktimvo's drug: Phase 2 in early 2027, Phase 3 in early 2028.",
  "therapeuticAreas": [
   "Oncology",
   "Hematology",
   "Transplant immunology"
  ],
  "market": {
-  "price": 9.77,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 879.6,
-  "sharesBasicM": 90.03,
-  "sharesDilutedM": 93.8,
-  "sharesNote": "Basic: 90,028,256 shares on the 10-Q cover at 29 Oct 2026. Diluted adds 3.12M unvested RSUs (3,123,422 per 10-Q Note 13) and about 0.6M net shares from in-the-money options (13.30M options outstanding; strike table not retrieved, so the 0.6M is an estimate and unverified). The $250M 2.25% convertible notes convert at $24.76 (10,097,350 shares), far out of the money, so they are excluded and kept in debt. The 10-Q dilutive-securities table lists no pre-funded warrants (285,711 shares were issued on a cashless exercise in Q3 2026). Cash: $551.1M (cash, short- and long-term investments, 10-Q Note 7) plus $10.2M of short-term deposits that the company headline leaves out = $561.2M at 30 Sep 2026; no financing since (no offering in the 8-K or press-release lists through 25 Nov). Stock Analysis shows $437M because it excludes $124.0M of long-term investments but includes the deposits.",
-  "cashUSDm": 561.2,
+  "price": 8.06,
+  "priceDate": "2026-12-21",
+  "marketCapUSDm": 725.6,
+  "sharesBasicM": 90.028,
+  "sharesDilutedM": 93.75,
+  "sharesNote": "Basic: 90,028,256 shares at 29 Oct 2026 (Q3 10-Q cover); x $8.06 = $725.6M. Diluted 93.75M: basic plus 3,123,422 unvested stock units (counted in full) plus an allowance of 0.6M for options in the money. The allowance is my estimate: 13,302,121 options were outstanding at 30 Sep 2026 and the last average exercise price found is $17.74 (31 Dec 2025, 13,128,306 options), so nearly all are out of the money at $8.06, and no table by exercise price was found. With no options the model value is $15.07 ($5.43 after costs). No pre-funded warrants are left (the last were exercised in September 2026). The $250.0M convertible notes convert at about $24.76 (10,097,350 shares); they are far out of the money and counted as debt.",
+  "cashUSDm": 551.1,
   "cashDate": "2026-09-30",
-  "debtUSDm": 600,
-  "debtNote": "$250.0M 2.25% convertible senior notes due 15 Jun 2031 (face; carrying $244.2M) plus $350.0M Royalty Pharma financing liability (face upfront; carrying $344.1M). The Royalty Pharma deal (4 Nov 2024) takes 13.8% of U.S. Niktimvo net sales, subject to adjustments, until payments reach an $822.5M cap, so the present value of what Syndax still owes is above the $350M face (rough estimate $100-150M higher). Stock Analysis shows total debt of $589.4M on carrying values. No term loan.",
+  "cashNote": "$551.1M = cash and equivalents $135.9M + short-term investments $291.2M + long-term investments $124.0M at 30 Sep 2026, the company's own figure. The earlier record had $561.2M because it added $10.2M of short-term deposits, a separate line that the company leaves out of cash and whose nature was not found. No financing, deal payment or receipt after 30 Sep 2026 was found in the SEC filing list to 22 Dec 2026. Ordinary spending since then is not deducted. The $10.0M owed to AbbVie at that date is in debt.",
+  "debtUSDm": 707.8,
+  "debtNote": "$707.8M in three parts. (1) $250.0M of 2.25% convertible senior notes due 15 Jun 2031, at face value (carried at $244.2M). (2) $10.0M owed to AbbVie: the sales milestone triggered in September 2026 when Revuforj passed $150.0M in a calendar year, accrued and not yet paid at 30 Sep; it is left out of the yearly costs as a one-off. (3) $447.8M for the Royalty Pharma financing. Royalty Pharma paid $350.0M on 4 Nov 2024 for 13.8% of US Niktimvo net sales until it has received $822.5M. The earlier record counted the $350.0M received, which is below what is owed. I count the present value, at the model's 10.5%, of 13.8% of the model's own US Niktimvo sales (first-line sales at their odds) until the cap: about $9.3M accrued for the third quarter plus $776.4M still to accrue. The $776.4M is my subtraction: $822.5M less 13.8% of all Niktimvo sales so far ($334.4M). The $9.3M is 13.8% of third-quarter sales; the filing also shows $9.3M of accrued royalties, which appear to be a different item, owed to the licensors. On the model's sales the cap is reached in 2038. The 13.8% is therefore not taken off Niktimvo's margin. The rate rises if sales in the 12 months to 31 Mar 2028 miss thresholds that the filed agreement redacts, and a second, redacted rate can apply from April 2029; that is not priced (at 18% from April 2028, an invented rate for scale, the model value is $14.54 ($4.97 after costs)). At the $350.0M face $16.02 ($6.44 after costs); at the book claim of $381.8M, accrued interest included, $15.68 ($6.10 after costs). Taking the 13.8% off the margin for the whole life of the drug instead, with no debt entry, gives $15.94 ($6.37 after costs): higher, because the engine then taxes the payment as a cost and ramps it with the launch margin. The counted sum is before tax and does not fall in the stress test, both cautious. No bank loan. Left out: leases ($1.1M).",
   "quarterlyOpexUSDm": 125.2,
-  "runwayGuidance": "Management expects existing cash, investments, product and collaboration revenue and interest income to enable the company to reach profitability; no runway figure or date given (Q3 2026 release). Full-year 2026 R&D plus SG&A guided to about $400M excluding about $50M non-cash stock compensation.",
+  "runwayGuidance": "No dated runway. The company says cash, investments, product and collaboration revenue and interest will take it to profitability, with no date (release of 2 Nov 2026); the 10-Q expects significant losses for at least the next couple of years. Guidance for 2026: research plus selling and overhead of about $400M before about $50M of stock compensation. In February and April 2026 it said its cost base should stay stable over the next couple of years. The $125.2M of third-quarter costs includes the one-off $10.0M AbbVie milestone and $15.3M of stock compensation.",
   "ltmRevenueUSDm": 289.7,
-  "consensusPriceTargetUSD": 32.1,
-  "analystRatingSummary": "9 Strong Buy, 2 Buy, 0 Hold, 0 Sell (11 analysts); mean target $32.10, median $31, range $17-$57, per stockanalysis.com, Nov 2026 (target data last updated 24 Nov, so recent cuts may not be fully in the mean). Finviz shows 12 Buy, 1 Hold. Recent target cuts: Mizuho $43 to $25, UBS $33 to $31, H.C. Wainwright $38 to $36 (Nov 2026)."
+  "consensusPriceTargetUSD": 31.44,
+  "analystRatingSummary": "10 analysts (StockAnalysis, updated 15 Dec 2026, secondary): 7 Strong Buy, 2 Buy, 1 Hold; average target $31.44, median $31, range $10 to $57. Revenue estimates: $314.3M for 2026 and $453.3M for 2027."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "None. Entinostat (China, Eddingpharm) carries a $3.7M milestone receivable that the company fully reserved in 2025 (10-Q Note 6); no listed stakes or priority review vouchers found.",
+ "otherAssetsNote": "None counted. Incyte may still owe up to $207.5M of development and approval milestones and $225.0M of sales milestones on axatilimab (my subtraction from the filed totals); they are not counted, because larger sums go the other way to UCB (see the Niktimvo line). Eddingpharm's $3.7M for entinostat in China is unpaid and fully reserved. Tax: the model taxes every line at 21%; the company makes losses and pays no meaningful income tax. The 10-K reports federal tax losses of $585.3M and state losses of $227.7M at 31 Dec 2025; the tracker does not value them. No priority review voucher or listed stake was found.",
  "thesis": {
   "bull": [
-   "Revuforj reaches $550M or more in relapsed/refractory leukemia: Q3 2026 net sales were $60.7M (up 90% year over year, up 11% sequentially), new patients rose about 20% and prescriptions about 13% from Q2, and management reports a dominant share of new menin-inhibitor starts.",
-   "Post-transplant restart and maintenance (about 50% of relapsed KMT2Ar and 40% of NPM1m patients reach transplant; about 60% and 50% of those resume therapy) lengthen treatment duration, the main lever on revenue per patient.",
-   "Niktimvo keeps compounding: Incyte net sales of $67.4M in Q3 (up 47% year over year, up 12% sequentially) and Syndax's 50% profit share booked $22.6M, a 33.5% share of sales.",
-   "The frontline Phase 3 trials (revumenib with venetoclax/azacitidine, and with intensive chemotherapy) succeed and add a much larger newly diagnosed population.",
-   "Cash of about $561M covers 12 or more quarters of burn, so no raise is needed before the 2028 catalysts."
+   "Revuforj sold $60.7M in Q3 2026, up 11% on the quarter and 90% on the year, with about 300 new patients. At the earlier record's $550M peak the model value would be $20.21 a share, $10.64 after costs.",
+   "Patients stay on longer: at least nine months on average after a transplant, more than seven for responders without one, against four to six months in 2025 (company, on calls).",
+   "Niktimvo sold $67.4M in Q3 2026, up 47% on the year. Syndax booked 33.5% of that as its share, helped by a one-time adjustment; Incyte's accounts put the share at 30.1%. Management expects the low to middle 30s (call transcript, secondary); each point above the 30% modelled adds about $0.28 a share.",
+   "The placebo-controlled first-line trials in AML are both recruiting, and the uncontrolled combination data are strong: 67% complete remission in 66 older NPM1 patients.",
+   "Cash of $551.1M covers my cash schedule to the end of 2031 without a share sale, with the convertible notes repaid: $249M is left with costs held flat and $79M with costs growing 3% a year."
   ],
   "bear": [
-   "Ziftomenib (Kura/Kyowa Kirin) is growing faster off a smaller base (Q3 sales $13.9M, up 53% sequentially, and a majority of new relapsed NPM1m starts by Kura's account) and guides frontline Phase 3 topline for 2028; J&J's bleximenib has two frontline Phase 3 trials with primary completion in 2029-30, and Sumitomo's enzomenib is in Phase 1/2.",
-   "Revuforj's label carries a boxed warning (differentiation syndrome 25%, QTc prolongation 36%) and the relapsed response durability is short (median 4.6-6.5 months), which caps duration and sales.",
-   "Royalty Pharma takes 13.8% of U.S. Niktimvo sales until $822.5M is paid, the $250M convertible matures in 2031, and book equity is already negative ($17.2M deficit).",
-   "Frontline revumenib launches around 2030-31 at best, leaving about 8 years of exclusivity, and two large placebo-controlled trials must beat strong backbones.",
-   "Sentiment and execution: the MAXPIRe failure, a CFO change, a 27% drop on ASH abstract day and 19-21% short interest show how fragile the story is."
+   "Two newer menin inhibitors report far higher response rates in relapsed disease, in separate trials: bleximenib (J&J) 51.2% in KMT2A and 40.4% in NPM1, enzomenib (Sumitomo) 55.4% and 43%, against 21% and 23% on Revuforj's label.",
+   "Company costs that the drug lines do not carry are worth $897M, more than half the drugs' value; after them the shares are worth $5.40.",
+   "Royalty Pharma still has about $776M to collect from Niktimvo, and its rate can rise if sales disappoint. With the $250.0M of convertible notes, claims of $708M rank ahead of shareholders.",
+   "Revumenib in first-line AML is worth less than its remaining cost in the model (-$127M): Kura guides to a first result in 2028, before either Syndax trial completes in 2029, and exclusivity ends about eight years after launch.",
+   "Revuforj's label warns of differentiation syndrome (25%) and heart-rhythm changes (36%), and the responses on it are short (medians of 6.4 and 4.5 months)."
   ],
-  "keyDebate": "Can Revuforj hold its lead in relapsed menin-inhibitor use against ziftomenib and J&J's bleximenib long enough to reach frontline AML, while Niktimvo profits first repay Royalty Pharma?"
+  "keyDebate": "Can Revuforj keep growing once better-responding rivals arrive, fast enough to cover about $450M a year of costs? With the yearly charge unchanged, the price equals the value after costs at a relapsed peak of about $452M, against $350M modelled and $243M today."
  },
  "catalysts": [
   {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "Q4 2026",
-   "certainty": "guided",
-   "event": "Starts of the RAVEN Phase 2 (frontline KMT2Ar AML, fit patients) and the revumenib myelofibrosis Phase 1/2 trial.",
-   "assetId": "",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 85,
-   "winLooksLike": "Both trials begin dosing on the guided schedule.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
-  },
-  {
    "date": "2026-12-31",
    "windowEnd": "2026-12-31",
-   "dateLabel": "By end of 2026",
+   "dateLabel": "By end of 2026 (guided)",
    "certainty": "guided",
-   "event": "IND submission for SNDX-4321, a mutant-selective EGFR inhibitor (Phase 1 in EGFR-mutant lung cancer planned for 2027).",
+   "event": "Application to start human trials of SNDX-4321, an EGFR inhibitor for lung cancer, and starts of the RAVEN trial and the myelofibrosis trial of revumenib. None was confirmed by 22 Dec 2026.",
    "assetId": "",
    "type": "Regulatory submission",
    "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "IND filed and cleared without a clinical hold.",
+   "posPct": 75,
+   "winLooksLike": "All three confirmed on time. None has a line in the model; their cost is in the yearly spending.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
   },
   {
    "date": "2027-01-12",
    "windowEnd": "2027-01-14",
-   "dateLabel": "Mid Jan 2027",
+   "dateLabel": "Mid-January 2027 (my estimate, from last year)",
    "certainty": "estimated",
-   "event": "Likely preliminary Q4 2026 Revuforj sales and 2027 outlook at the J.P. Morgan Healthcare Conference, based on last year's 8-K of 12 Jan 2026 (Items 2.02 and 7.01; content not opened).",
+   "event": "Possible first figure for Q4 2026 Revuforj sales: on 12 Jan 2026 the company filed an 8-K under the results item (filing list; its text was not opened)",
    "assetId": "revumenib-rr-npm1m-kmt2ar-leukemia",
    "type": "Commercial update",
    "importance": "medium",
-   "posPct": 65,
-   "winLooksLike": "Revuforj Q4 net sales of about $65M or more (7% sequential growth or better) and 2027 spending guidance that holds at or below 2026.",
+   "posPct": 60,
+   "winLooksLike": "Revuforj at $65M or more for the quarter. The sales path behind the modelled peak has about $286M for 2027, about $71M a quarter.",
    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SNDX&type=8-K&dateb=&owner=include&count=10"
   },
   {
    "date": "2027-02-05",
-   "windowEnd": "2027-02-17",
-   "dateLabel": "Late Jan to mid Feb 2027",
+   "windowEnd": "2027-02-15",
+   "dateLabel": "Early to mid February 2027 (my estimate)",
    "certainty": "estimated",
-   "event": "Incyte Q4 2026 results with Niktimvo net sales (Incyte does not give the date in its Q3 release).",
+   "event": "Incyte Q4 2026 results, with Niktimvo sales",
    "assetId": "axatilimab-cgvhd-third-line",
    "type": "Commercial update",
-   "importance": "low",
-   "posPct": 70,
-   "winLooksLike": "Niktimvo net sales above $73M (about 8% sequential growth or better).",
-   "sourceUrl": "https://www.stocktitan.net/news/INCY/incyte-reports-third-quarter-2026-financial-results-and-provides-yp60duvg1y6x.html"
+   "importance": "medium",
+   "posPct": 55,
+   "winLooksLike": "Niktimvo at $70M or more for the quarter. The model needs about $291M in 2027.",
+   "sourceUrl": "https://biospace.com/press-releases/incyte-reports-third-quarter-2026-financial-results-and-provides-business-updates"
   },
   {
    "date": "2027-02-14",
    "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
+   "dateLabel": "Q1 2027 (guided; slipped from Q4 2026)",
    "certainty": "guided",
-   "event": "Topline Phase 2 data for axatilimab plus ruxolitinib in newly diagnosed chronic GVHD, to be presented at a medical meeting.",
+   "event": "Phase 2 result for axatilimab with ruxolitinib in newly diagnosed chronic graft-versus-host disease (130 patients, open label)",
    "assetId": "axatilimab-cgvhd-frontline",
    "type": "Phase 2 readout",
    "importance": "medium",
-   "posPct": 60,
-   "winLooksLike": "High overall and complete response rates versus historical ruxolitinib or steroid-based frontline results with steroid-sparing evidence, supporting the ongoing Phase 3 design.",
-   "sourceUrl": "https://www.stocktitan.net/news/INCY/incyte-reports-third-quarter-2026-financial-results-and-provides-yp60duvg1y6x.html"
+   "posPct": 55,
+   "winLooksLike": "Response at six months clearly above the steroid arm, for which management cites about 40%. It would raise the odds on the first-line use; at certain approval the model value is $16.24, and $14.32 with none.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
   },
   {
    "date": "2027-02-15",
    "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
+   "dateLabel": "Q1 2027 (guided)",
    "certainty": "guided",
-   "event": "Start of the MenTain Phase 2 (randomized, placebo-controlled post-transplant maintenance with revumenib).",
+   "event": "Start of MenTain, a placebo-controlled trial of revumenib after transplant (146 patients)",
    "assetId": "revumenib-rr-npm1m-kmt2ar-leukemia",
-   "type": "Other",
+   "type": "Trial milestone",
    "importance": "low",
-   "posPct": 85,
-   "winLooksLike": "Trial starts on schedule; it extends treatment duration if positive years later.",
+   "posPct": 80,
+   "winLooksLike": "First patient treated. The use after transplant is off label today and some payers delay it; the registry puts completion in June 2031.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
   },
   {
    "date": "2027-02-25",
    "windowEnd": "2027-03-05",
-   "dateLabel": "Late Feb 2027",
+   "dateLabel": "Late February 2027 (my estimate)",
    "certainty": "estimated",
-   "event": "Q4 and full-year 2026 results with first 2027 expense guidance (FY2025 results were reported 26 Feb 2026); Revuforj and Niktimvo Q4 sales.",
+   "event": "Q4 2026 results and first 2027 guidance for costs",
    "assetId": "revumenib-rr-npm1m-kmt2ar-leukemia",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 70,
-   "winLooksLike": "Revuforj net revenue above $65M (about 7% sequential growth or better) with new patients still growing sequentially.",
+   "type": "Financial results",
+   "importance": "high",
+   "posPct": 50,
+   "winLooksLike": "Research, selling and overhead at or below $400M before stock compensation, and Revuforj still growing against rivals. Each $100M a year less of uncharged spending adds about $4.20 a share after costs.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
   },
   {
    "date": "2027-05-03",
    "windowEnd": "2027-05-10",
-   "dateLabel": "Late Apr to early May 2027",
+   "dateLabel": "Early May 2027 (my estimate)",
    "certainty": "estimated",
-   "event": "Q1 2027 results (Q1 2026 was reported 30 Apr).",
+   "event": "Q1 2027 results",
    "assetId": "revumenib-rr-npm1m-kmt2ar-leukemia",
-   "type": "Commercial update",
+   "type": "Financial results",
    "importance": "medium",
-   "posPct": 70,
-   "winLooksLike": "Revuforj sequential growth stays near or above 8% despite ziftomenib growth; Niktimvo sales above $75M.",
+   "posPct": 55,
+   "winLooksLike": "Revuforj growing by 5% or more on the quarter, new patients at 300 or more, and Niktimvo profit share above 30% of sales.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
   },
   {
    "date": "2027-08-03",
    "windowEnd": "2027-08-10",
-   "dateLabel": "Early Aug 2027",
+   "dateLabel": "Early August 2027 (my estimate)",
    "certainty": "estimated",
-   "event": "Q2 2027 results (Q2 2026 was reported 4 Aug).",
+   "event": "Q2 2027 results",
    "assetId": "revumenib-rr-npm1m-kmt2ar-leukemia",
-   "type": "Commercial update",
+   "type": "Financial results",
    "importance": "medium",
-   "posPct": 65,
-   "winLooksLike": "Revuforj annualised run-rate above $320M and continued share of new menin-inhibitor starts.",
+   "posPct": 50,
+   "winLooksLike": "Revuforj near $75M for the quarter. A stall near today's rate would point to a peak near $300M: $13.66, $4.09 after costs.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
   },
   {
    "date": "2027-10-01",
    "windowEnd": "2027-12-31",
-   "dateLabel": "2H 2027",
+   "dateLabel": "Second half of 2027 (guided)",
    "certainty": "guided",
-   "event": "Initial clinical data from the revumenib Phase 1/2 trial in myelofibrosis.",
+   "event": "First data for revumenib in myelofibrosis (32 patients planned)",
    "assetId": "",
    "type": "Phase 1 readout",
    "importance": "low",
-   "posPct": 45,
-   "winLooksLike": "Spleen volume or symptom responses with revumenib alone or with a JAK inhibitor that justify a pivotal design.",
+   "posPct": 40,
+   "winLooksLike": "Clear spleen and symptom responses. No line in the model.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
   },
   {
    "date": "2027-11-02",
    "windowEnd": "2027-11-09",
-   "dateLabel": "Early Nov 2027",
+   "dateLabel": "Early November 2027 (my estimate)",
    "certainty": "estimated",
-   "event": "Q3 2027 results (Q3 2026 was reported 2 Nov).",
+   "event": "Q3 2027 results",
    "assetId": "revumenib-rr-npm1m-kmt2ar-leukemia",
-   "type": "Commercial update",
+   "type": "Financial results",
    "importance": "medium",
-   "posPct": 65,
-   "winLooksLike": "Revuforj run-rate of $340-360M and Syndax collaboration revenue from Niktimvo above $30M a quarter.",
+   "posPct": 50,
+   "winLooksLike": "Revuforj still growing, and an enrolment update on the two first-line AML trials.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
   },
   {
    "date": "2027-11-15",
    "windowEnd": "2027-12-31",
-   "dateLabel": "Q4 2027",
+   "dateLabel": "Q4 2027 (guided)",
    "certainty": "guided",
-   "event": "IND and Phase 1 start for SNDX-62122, a next-generation menin inhibitor for myelofibrosis.",
+   "event": "Application and Phase 1 start for SNDX-62122, a second menin inhibitor, in myelofibrosis",
    "assetId": "",
    "type": "Regulatory submission",
    "importance": "low",
-   "posPct": 80,
-   "winLooksLike": "IND cleared and first patient dosed on schedule.",
+   "posPct": 70,
+   "winLooksLike": "Trial cleared and started. No line in the model.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
   },
   {
    "date": "2028-02-15",
    "windowEnd": "2028-03-31",
-   "dateLabel": "Early 2028",
+   "dateLabel": "Early 2028 (guided)",
    "certainty": "guided",
-   "event": "Topline Phase 3 (AXemplify-357) data for axatilimab plus corticosteroids as initial treatment of chronic GVHD; primary endpoint event-free survival (registry primary completion Sep 2027, estimated).",
+   "event": "AXemplify-357: Phase 3 result for axatilimab with steroids in newly diagnosed chronic graft-versus-host disease (240 patients, event-free survival)",
    "assetId": "axatilimab-cgvhd-frontline",
    "type": "Phase 3 readout",
-   "importance": "medium",
-   "posPct": 40,
-   "winLooksLike": "Statistically significant improvement in event-free survival over placebo plus corticosteroids, with lower steroid exposure and acceptable infection and liver-enzyme safety.",
+   "importance": "high",
+   "posPct": 41,
+   "winLooksLike": "Longer event-free survival than placebo with steroids. With approval then certain the model value is $16.24 ($6.67 after costs); a miss leaves $14.32 ($4.75).",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
   },
   {
-   "date": "2028-02-25",
-   "windowEnd": "2028-03-03",
-   "dateLabel": "Late Feb 2028",
-   "certainty": "estimated",
-   "event": "Q4 and full-year 2027 results with 2028 guidance.",
-   "assetId": "revumenib-rr-npm1m-kmt2ar-leukemia",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 65,
-   "winLooksLike": "Full-year 2027 total revenue at or above the $457M consensus and a path to company profitability.",
-   "sourceUrl": "https://stockanalysis.com/stocks/sndx/forecast/"
-  },
-  {
-   "date": "2028-05-02",
-   "windowEnd": "2028-05-09",
-   "dateLabel": "Early May 2028",
-   "certainty": "estimated",
-   "event": "Q1 2028 results.",
-   "assetId": "revumenib-rr-npm1m-kmt2ar-leukemia",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 65,
-   "winLooksLike": "Revuforj run-rate above $400M with ziftomenib not taking share in NPM1 AML.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
+   "date": "2028-07-01",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (rival; guided by Kura)",
+   "certainty": "guided",
+   "event": "First result from KOMET-017, ziftomenib in newly diagnosed AML",
+   "assetId": "revumenib-frontline-aml",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A win would support the class but give Kura about a year's lead; a miss would lower the odds here. Without first-line revumenib, its trial cost included, the model value is $16.33.",
+   "sourceUrl": "https://biospace.com/press-releases/kura-oncology-reports-third-quarter-2026-financial-results-and-corporate-update"
   }
  ],
  "assets": [
@@ -258,69 +233,89 @@
    "target": "Menin-KMT2A interaction",
    "mechanism": "Blocks the menin-KMT2A protein interaction that drives leukemia in KMT2A-rearranged and NPM1-mutated cells, causing differentiation and cell death.",
    "stage": "Approved",
-   "stageDetail": "FDA approved 15 Nov 2024 for relapsed or refractory KMT2A-translocated acute leukemia and in Oct 2025 for relapsed or refractory NPM1-mutated AML; Q3 2026 net sales $60.7M, up 11% sequentially and 90% year over year.",
-   "designations": "KMT2A indication: priority review, Breakthrough and orphan designations (FDA approval page); fast track not listed. NPM1m designations not verified (unverified). Boxed warning for differentiation syndrome and QTc prolongation.",
-   "rights": "Wholly owned worldwide, in-licensed from Vitae (AbbVie subsidiary). Syndax owes Vitae low single to low double digit royalties (subject to reductions), up to $99M of development and regulatory milestones ($38M expensed to date) and up to $70M of sales milestones ($10M recognized Sep 2026 for sales above $150M in a year).",
+   "stageDetail": "FDA approval on 15 Nov 2024 for relapsed or refractory acute leukemia with a KMT2A translocation (age 1 and up) and in October 2025 for relapsed or refractory AML with an NPM1 mutation and no satisfactory alternative. Q3 2026 net sales $60.7M (Q1 $48.9M, Q2 $54.7M; $124.8M in 2025). Not approved outside the US; no European filing was found.",
+   "designations": "Three orphan exclusivities to 15 Nov 2031 and new-chemical-entity exclusivity to 15 Nov 2029 (third-party copy of the FDA Orange Book, 8 Oct 2026). The earlier record lists priority review and breakthrough status for the KMT2A use; not read again.",
+   "rights": "Owned worldwide under a licence from Vitae (AbbVie). Syndax owes a low single-digit to low double-digit royalty, up to $61.0M more of development and approval milestones ($99.0M less $38.0M expensed) and up to $60.0M more of sales milestones ($70.0M less the $10.0M triggered in September 2026).",
    "econType": "owned",
    "netMarginPct": 50,
-   "econNote": "Guide for wholly owned oncology is 60; less about 8 points for the Vitae royalty (blended rate assumed within the disclosed range; H1 2026 cost of product sales was only $5.8M on $103.7M of Revuforj sales, so the royalty may be lower today) and about 2 points for lifecycle R&D = 50. Royalty Pharma's deal is on Niktimvo, not Revuforj, so no financing drag here.",
-   "peakSalesUSDm": 550,
-   "peakSalesBasis": "Run-rate is $243M after eight quarters of sales. Patients x duration x price: about 4,000 U.S. relapsed NPM1/KMT2A patients a year, rising use of transplant restart, share split with ziftomenib and bleximenib. Cross-check: 2027 consensus total company revenue of $457M less roughly $125M of Niktimvo collaboration revenue implies about $330M of Revuforj in 2027. Frontline excluded and modelled separately; no published analyst peak found.",
+   "econNote": "My estimate, 50%: 100 less cost of sales and AbbVie royalty 14, selling and medical 20, a share of overhead 10, research on the marketed uses 5, and AbbVie sales milestones 1. Behind it: cost of sales, royalty included, was $4.0M in Q3 2026 without the one-off milestone, 6.6% of sales; I allow twice that, because the royalty is tiered and stock made before approval was free. Commercial cost was $10.6M in Q3, 17% of Revuforj sales. The remaining $60.0M of AbbVie sales milestones sits in the 1 point (their thresholds are not disclosed), so it is charged once. At 45% the model value is $13.96 ($4.38 after costs), at 55% $15.99 ($6.41 after costs).",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "US sales, relapsed disease only, as a level figure held to the end of exclusivity. The company counts about 6,500 relapsed patients a year in the US: 2,000 with KMT2A and 4,500 with NPM1. The first draft took 70% and 50% of them as treated with a menin inhibitor at peak, about 3,650, and gave Revuforj 41%, about 1,500 patients a year, at about $267,000 each: $400M, reached at the end of 2028. The second check keeps that as the level for 2029: sales run at $243M a year and grew by $5M to $6M a quarter in 2026, a pace that reaches a yearly rate of $400M during 2028. Today: about 300 new patients in the quarter, 1,200 a year, and about $202,000 of revenue for each. Why not the earlier $550M: that needs about 2,050 patients, 56% of the class, while bleximenib reports complete responses, with full or partial blood recovery, in 51.2% (KMT2A) and 40.4% (NPM1) and enzomenib in 55.4% (KMT2A) and 43% (NPM1), against 21% and 23% on this label. These are different trials with different patients, but the gap is wide, and new NPM1 patients already split about evenly with Komzifti (about 150 each in Q3, my arithmetic). What the second check takes off: the engine holds the peak flat to 2038.9, and the draft took nothing off for first-line use, although the first-line line counts the same patients before they relapse. If a menin inhibitor is approved in first-line AML (65%, my estimate: the tracker has 50% each for ziftomenib and revumenib, and J&J runs two more trials) and half the newly diagnosed patients are given one (the first-line line's own figure), half the relapsed patients will already have had the class, a third after those odds. Phased in from 2031 to 2036, that is 11.7% of the line's present value, the same as a level peak of $349M, entered as $350M. If a quarter of those patients were treated again at relapse the level would be $362M; at odds of 50% or 75%, $361M or $341M. A level figure understates sales before 2031 and overstates them after: the model has $272M in 2027 and $350M in 2029, where the path behind it has $286M and $400M. Both are below the 2026 pace, which would give about $327M in 2027 ($6M more each quarter, my arithmetic): the engine's curve starts slowly. With the peak reached a year earlier the model value would be $15.17 ($5.60 after costs). The yearly spending and the cash schedule follow the path behind it. With $87M from Niktimvo the model's 2027 revenue is $360M, against estimates of $453.3M (secondary), so I am well below them. Published views of the peak: the company's more than $2B includes first-line use (its call names Revuforj; the slide may cover both drugs); one bank estimate of $1.1B for relapsed use was seen without a date. At $550M $20.21 ($10.64 after costs), $450M $17.59 ($8.02 after costs), $400M $16.28 ($6.71 after costs), $300M $13.66 ($4.09 after costs).",
    "currentAnnualSalesUSDm": 242.8,
    "launchYear": 2024.9,
-   "yearsToPeak": 5,
+   "yearsToPeak": 4,
    "loeYear": 2038.9,
-   "loeBasis": "Vitae compound patents expire Jun-Sep 2037 (10-K); Syndax is seeking patent term extension, capped at 14 years from the 15 Nov 2024 approval = Nov 2038 (extension not yet confirmed; without it about 2037.5). Five-year new chemical entity exclusivity ends Nov 2029.",
+   "loeBasis": "The compound patents (10,683,302 and 11,479,557) end on 8 Jun 2037. The FDA notice of 26 Feb 2026 shows a 525-day extension sought on the first, which runs to 15 Nov 2038, fourteen years after approval. No grant was found. Without it (2037.4) the model value is $14.01 ($4.44 after costs). A patent on use with CYP3A4 inhibitors is listed to 18 Dec 2042 and is not counted, because a generic could leave that use off its label; if it held, $16.92 ($7.35 after costs). Medicare price negotiation is not modelled: I assume the orphan-drug exemption applies, which neither the company nor Medicare has confirmed.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Marketed with two approved indications; the open risk is commercial share, not approval.",
-   "keyTrial": "AUGMENT-101 (NCT04065399), Phase 1/2, single-arm, KMT2Ar acute leukemia n=104 and NPM1m AML n=65 in the label efficacy sets; no comparator.",
-   "efficacy": "CR+CRh 21.2% (22/104; 95% CI 13.8-30.3) in KMT2Ar, median duration 6.5 months; 23.1% (15/65; 95% CI 13.5-35.2) in NPM1m, median duration 4.6 months (median follow-up 5.7 and 3.8 months). 23% (KMT2Ar) and 11% (NPM1m) went to transplant.",
-   "safety": "Boxed warning: differentiation syndrome (25% of 241, fatal in 2) and QTc prolongation (36%; QTcF above 500 ms in 10%). Serious reactions 76%, fatal reactions 4%, dose interruption 49%, permanent discontinuation 20%; hemorrhage 48%, febrile neutropenia 37%, liver enzyme elevations about 40-44%; embryo-fetal toxicity warning.",
-   "evidenceGaps": "No randomized relapsed data; short response durability; no head-to-head against ziftomenib; real-world duration of therapy not disclosed; absolute new-patient counts not disclosed.",
-   "nextCatalyst": "ASH data 12-15 Dec 2026 (post-transplant, real-world and frontline abstracts), then Q4 2026 sales in late Feb 2027 (possible preliminary figure at J.P. Morgan in mid Jan).",
-   "competition": "Ziftomenib (Komzifti, Kura/Kyowa Kirin) is approved in relapsed NPM1m AML with Q3 2026 sales of $13.9M, about 150 new starts and more than 420 prescriptions, versus Revuforj at $60.7M. Syndax claims a dominant share of new menin-inhibitor starts across ages; Kura claims a majority of new relapsed NPM1m starts. J&J's bleximenib and Sumitomo's enzomenib are still in development.",
+   "posRationale": "On the market, so the engine counts it as certain. The risk is in the sales path: rivals, short responses and payers' cover for use after transplant.",
+   "keyTrial": "AUGMENT-101 (NCT04065399), single arm: 104 patients with KMT2A and 65 with NPM1 in the label's efficacy sets.",
+   "efficacy": "Label: complete response, with full or partial blood recovery, in 21% (22 of 104) with KMT2A, median duration 6.4 months, and 23% (15 of 65) with NPM1, 4.5 months. 23% of KMT2A patients went on to transplant. Real-world study at ASH 2026: 6 of 15 alone and 13 of 24 in combination. After transplant, survival at 24 months was 80% (NPM1) and 61% (KMT2A) in 59 patients.",
+   "safety": "Boxed warning. In 241 patients: differentiation syndrome 25% (two deaths), QT prolongation 36% (grade 3 15%, grade 4 2%), fatal adverse events 4%, four of them sudden deaths.",
+   "evidenceGaps": "No randomised trial in relapsed disease and no head-to-head with a rival. Net price is not stated. Use after transplant is off label. The two companies' claims on share conflict.",
+   "nextCatalyst": "Q4 2026 sales, late February 2027 (possibly a first figure in mid-January).",
+   "competition": "Ziftomenib (Komzifti, Kura; approved November 2025 for NPM1): 21.4% complete response, $13.9M in Q3 2026, up 53%, about 150 new patients. Bleximenib (J&J): Phase 2 met its endpoint, two breakthrough designations, no filing found. Enzomenib (Sumitomo): pivotal Phase 2, breakthrough designation October 2026.",
    "categoryName": "Menin inhibitors: relapsed or refractory NPM1m and KMT2Ar acute leukemia",
    "categoryArea": "Oncology",
    "categoryComparators": "Komzifti ziftomenib (Kura/Kyowa Kirin), bleximenib (Johnson & Johnson), enzomenib (Sumitomo Pharma), Xospata gilteritinib (Astellas), Tibsovo ivosidenib (Servier), Venclexta venetoclax (AbbVie)",
    "risks": [
-    "Ziftomenib or bleximenib take share of new patients",
-    "Boxed-warning toxicity and short response duration limit treatment length",
-    "Patent term extension not yet confirmed"
+    "Bleximenib or enzomenib is approved and takes new patients",
+    "Heart-rhythm and differentiation warnings limit use in community clinics",
+    "The patent extension is not granted"
    ],
    "sources": [
     {
-     "name": "Revuforj prescribing information (DailyMed, revised Feb 2026)",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6eb3cdbc-0e74-477d-82d6-3bb172d3f63f",
-     "date": "2026.02.04"
+     "name": "Syndax 10-Q for Q3 2026 (balance sheet, costs, share count)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/sndx-20260930.htm"
     },
     {
-     "name": "FDA approval page: revumenib for KMT2A-translocated acute leukemia",
-     "url": "http://www.fda.gov/drugs/cancer-approvals/fda-approves-revumenib-relapsed-or-refractory-acute-leukemia-kmt2a-translocation",
-     "date": "2024.11.15"
+     "name": "Syndax Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
     },
     {
-     "name": "Syndax Q3 2026 results press release (8-K Ex. 99.1)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm",
-     "date": "2026.11.02"
+     "name": "Syndax 10-Q for Q3 2026, licence agreements note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R12.htm"
     },
     {
-     "name": "Syndax 10-Q Note 4 (Vitae, UCB, Incyte terms)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R12.htm",
-     "date": "2026.11.02"
+     "name": "Federal Register: FDA review period for Revuforj patent extension",
+     "date": "2026.02.26",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-26/html/2026-03847.htm"
     },
     {
-     "name": "Syndax FY2025 10-K (patents, royalties, competitors)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526076536/sndx-20251231.htm",
-     "date": "2026.02.26"
+     "name": "Syndax release on ASH 2026 data",
+     "date": "2026.12.14",
+     "url": "https://www.biospace.com/press-releases/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026"
     },
     {
-     "name": "Kura Oncology Q3 2026 results (Komzifti sales)",
-     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html",
-     "date": "2026.11.10"
+     "name": "Syndax Q2 2026 call transcript (third party; secondary)",
+     "date": "2026.08.04",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/syndax-sndx-q2-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Syndax Q3 2026 call transcript (third party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15858006883001344"
+    },
+    {
+     "name": "Kura Oncology Q3 2026 results release",
+     "date": "2026.11",
+     "url": "https://biospace.com/press-releases/kura-oncology-reports-third-quarter-2026-financial-results-and-corporate-update"
+    },
+    {
+     "name": "J&J release on bleximenib at ASH 2026",
+     "date": "2026.12.13",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor"
+    },
+    {
+     "name": "OncoDaily: enzomenib at ASH 2026 (secondary)",
+     "date": "2026.12.13",
+     "url": "https://oncodaily.com/hematology/enzomenib-653440"
     }
    ]
   },
@@ -334,64 +329,74 @@
    "target": "Menin-KMT2A interaction",
    "mechanism": "Same menin inhibition, added to standard frontline backbones to deepen remission and delay relapse.",
    "stage": "Phase 3",
-   "stageDetail": "Two double-blind placebo-controlled Phase 3 trials are recruiting (EVOLVE-2 started 5 May 2025, REVEAL-ND 25 Nov 2025); the company gives no readout date and registry primary completion is Jun 2029 (REVEAL-ND) and Dec 2029 (EVOLVE-2), both estimated.",
+   "stageDetail": "Two placebo-controlled Phase 3 trials, both recruiting on the registry, read 22 Dec 2026. EVOLVE-2 (NCT06652438, with azacitidine and venetoclax, 448 planned) started on 5 May 2025; the sponsor is the Dutch HOVON group; primary completion December 2029. REVEAL-ND (NCT07211958, with intensive chemotherapy, NPM1, 468 planned) started on 25 Nov 2025; primary completion June 2029. The company has given no date for either result.",
    "designations": "None found for the frontline setting.",
-   "rights": "Wholly owned worldwide; Vitae royalty applies. EVOLVE-2 is sponsored by the HOVON academic group with Syndax-supplied drug (supply arrangement not verified); REVEAL-ND is Syndax-sponsored.",
+   "rights": "Owned worldwide; the AbbVie royalty and milestones apply. How the cost of EVOLVE-2 is split with HOVON is not disclosed.",
    "econType": "owned",
    "netMarginPct": 50,
-   "econNote": "Same as relapsed line: 60 guide less about 8 for the Vitae royalty less about 2 for lifecycle R&D = 50.",
-   "peakSalesUSDm": 450,
-   "peakSalesBasis": "Incremental to the relapsed line. About 3,000 treatable U.S. newly diagnosed NPM1/KMT2A patients a year, about 40% menin penetration at peak after sharing with ziftomenib and bleximenib, about $300K net per patient-year after dose-duration, less overlap with relapsed use. Own estimate; no published analyst frontline figure found.",
+   "econNote": "The same 50% as the relapsed line, built the same way.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "US sales on top of the relapsed line. About 6,800 new NPM1 patients a year (22,720 AML cases x 30%) and about 500 with KMT2A in reach of these trials (my estimate), 7,300 in all. Half are treated with a menin inhibitor, 3,650; Revuforj takes 30%, about 1,100, at about $270,000 for ten months: $300M. The earlier $450M gave no split by rival. The tracker's Kura record gives ziftomenib 55% of this market; J&J runs two first-line Phase 3 trials (1,475 patients), so 30% is already generous. First-line use will also shrink the relapsed pool; since the second check that is taken off the relapsed line, in its level peak. At $150M $14.21 ($4.64 after costs), at $600M $16.50 ($6.93 after costs).",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2030.9,
    "yearsToPeak": 5,
    "loeYear": 2038.9,
-   "loeBasis": "Same as relapsed line: expected patent extension to about Nov 2038, so only about 8 years of exclusivity after launch.",
-   "remainingDevCostUSDm": 300,
+   "loeBasis": "As the relapsed line, 2038.9 with the extension sought. That leaves about eight years on the market.",
+   "remainingDevCostUSDm": 330,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 50,
+   "posNextCatalystPct": 55,
    "posApprovalPct": 50,
-   "posBaseRatePct": 50,
-   "posRationale": "Start at the 50% oncology Phase 3 base rate; add 5 for a validated biomarker-selected target and class activity in relapsed disease; subtract 10 because both trials are add-on designs against strong backbones (venetoclax/azacitidine, 7+3) with only uncontrolled combination data so far.",
-   "keyTrial": "EVOLVE-2 (NCT06652438, also HOVON HO177; n=448 estimated, revumenib or placebo plus venetoclax/azacitidine, unfit NPM1m/KMT2Ar; primary endpoints overall survival and complete remission in NPM1m) and REVEAL-ND NPM1 (NCT07211958, n=468 estimated, revumenib or placebo plus 7+3, NPM1m; primary endpoints event-free survival and MRD-negative complete remission).",
-   "efficacy": "No randomized data. Company describes the Phase 1b BEAT AML, SAVE and Phase 1/2 intensive-chemotherapy results as showing high remission and MRD-negativity rates; numbers appear at ASH 12-15 Dec 2026.",
-   "safety": "Label risks apply (differentiation syndrome, QTc prolongation). Combination myelosuppression and infection rates not disclosed.",
-   "evidenceGaps": "No controlled efficacy data; combination safety numbers undisclosed; registry primary completion dates are estimates; Syndax spending split with HOVON on EVOLVE-2 not disclosed.",
-   "nextCatalyst": "ASH frontline data 13-14 Dec 2026; RAVEN Phase 2 start Q4 2026; Phase 3 readouts not before 2029.",
-   "competition": "Ziftomenib's frontline Phase 3 (KOMET-017, NCT07007312, n=1,300, started Sep 2025) has company-guided initial topline in 2028 although the registry lists primary completion Nov 2031. J&J's bleximenib has two frontline Phase 3 trials (NCT06852222, n=600, primary completion Jun 2029; NCT07223814, n=875, Jun 2030), so J&J reads out about when Syndax does. Standard care is venetoclax/azacitidine for unfit and 7+3 for fit patients.",
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. Up 5 for a target proven by two approved drugs. Down 15: both trials add revumenib to strong standard treatment, the supporting data have no control arm, and one co-primary endpoint in each trial is slow (survival, event-free survival). 50%, as the tracker has for ziftomenib in the same setting. Remaining cost $330M: $300M for the two trials and filing to late 2030 (my estimate, about half of today's $139M a year of revumenib research; the rest is in the yearly spending), plus $30M for AbbVie: the $61.0M of development milestones still open, at the 50% odds. The filing does not say what triggers them.",
+   "keyTrial": "EVOLVE-2 (survival and complete remission in NPM1) and REVEAL-ND (event-free survival and remission with no measurable disease). Each has an early endpoint that might allow an earlier filing; no company date exists.",
+   "efficacy": "No controlled data. With azacitidine and venetoclax: complete remission in 44 of 66 with NPM1 (67%), two-year survival 67% at the chosen dose; 12 of 16 with KMT2A, median survival 14.7 months. All-oral regimen: composite remission in 22 of 28 (79%). With intensive chemotherapy: 34 of 36 (NPM1) and 19 of 19 (KMT2A), four months of follow-up.",
+   "safety": "The label's risks apply. No new safety signal was reported in the ASH 2026 release; combination rates were not found.",
+   "evidenceGaps": "No control arm in any data so far; no readout dates; cost split with HOVON unknown.",
+   "nextCatalyst": "Enrolment update in 2027. Before it, KOMET-017 (rival) in 2028; own results not before 2029 on the registry dates.",
+   "competition": "Ziftomenib: KOMET-017 (1,300 patients), first result guided for 2028. Bleximenib: 600 patients to June 2029 and 875 to June 2030. No first-line Phase 3 of enzomenib was found.",
    "categoryName": "Menin inhibitors: newly diagnosed NPM1m and KMT2Ar AML",
    "categoryArea": "Oncology",
    "categoryComparators": "Komzifti ziftomenib (Kura/Kyowa Kirin), bleximenib (Johnson & Johnson), enzomenib (Sumitomo Pharma), Venclexta venetoclax (AbbVie), Vanflyta quizartinib (Daiichi Sankyo), Xospata gilteritinib (Astellas)",
    "risks": [
-    "Phase 3 fails against strong backbones",
-    "Ziftomenib reads out frontline about a year earlier",
-    "Remaining exclusivity is short after a 2030-31 launch"
+    "The trials miss against strong standard treatment",
+    "Kura and J&J arrive first or with better data",
+    "About eight years of exclusivity after launch"
    ],
    "sources": [
     {
-     "name": "ClinicalTrials.gov NCT06652438 (EVOLVE-2 / HO177)",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06652438",
-     "date": "2026.11.18"
+     "name": "ClinicalTrials.gov NCT06652438 (EVOLVE-2)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06652438"
     },
     {
-     "name": "ClinicalTrials.gov NCT07211958 (REVEAL-ND NPM1)",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07211958",
-     "date": "2026.11.25"
+     "name": "ClinicalTrials.gov NCT07211958 (REVEAL-ND)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07211958"
     },
     {
-     "name": "ClinicalTrials.gov bleximenib studies",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=bleximenib&pageSize=20",
-     "date": "2026.11.28"
+     "name": "Syndax release on ASH 2026 data",
+     "date": "2026.12.14",
+     "url": "https://www.biospace.com/press-releases/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026"
     },
     {
-     "name": "Syndax ASH 2026 abstract announcement",
-     "url": "https://www.stocktitan.net/news/SNDX/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-2hlg3tggm8hj.html",
-     "date": "2026.11.04"
+     "name": "Syndax 10-Q for Q3 2026, licence agreements note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R12.htm"
     },
     {
-     "name": "Kura Oncology Q3 2026 results (KOMET-017 timing)",
-     "url": "https://www.stocktitan.net/news/KURA/kura-oncology-reports-third-quarter-2026-financial-results-and-uto3g0c308vu.html",
-     "date": "2026.11.10"
+     "name": "Kura Oncology Q3 2026 results release",
+     "date": "2026.11",
+     "url": "https://biospace.com/press-releases/kura-oncology-reports-third-quarter-2026-financial-results-and-corporate-update"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06852222 (bleximenib)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06852222"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07223814 (bleximenib)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT07223814"
     }
    ]
   },
@@ -405,59 +410,89 @@
    "target": "CSF-1R",
    "mechanism": "Blocks colony-stimulating factor 1 receptor to deplete the monocytes and macrophages that drive inflammation and fibrosis in chronic GVHD.",
    "stage": "Approved",
-   "stageDetail": "FDA approved 14 Aug 2024; launched early 2025; Incyte reported Q3 2026 net sales of $67.4M (up 47% year over year, up 12% sequentially; $182.8M for nine months).",
+   "stageDetail": "FDA approval 14 Aug 2024; US launch in early 2025. Incyte books the sales: $67.4M in Q3 2026, up 12% on the quarter and 47% on the year, $151.6M in 2025. Australia approved it on 28 Apr 2026 (search extract). The European Phase 3 (NCT06821542) stopped enrolling at 9 patients, no reason given, so I expect no European filing from it.",
    "designations": "Priority review, orphan and Fast Track designations (FDA approval page); Breakthrough not listed.",
-   "rights": "Incyte books U.S. sales and co-commercializes; Syndax receives 50% of U.S. net commercial profit, funds 45% of global and additional U.S. trial costs (Incyte 55%), and Incyte holds ex-U.S. rights (royalties to Syndax mid-teens in Europe and Japan, low double digit elsewhere). Incyte may pay Syndax up to $220M development/regulatory milestones ($12.5M received) and $230M commercialization milestones ($5M received). Syndax owes UCB a low double digit royalty plus up to $119.5M development and $250M sales milestones, and Royalty Pharma 13.8% of U.S. net sales (capped at $822.5M).",
+   "rights": "US profit and loss shared 50:50 with Incyte. Outside the US Incyte pays a mid-teens royalty in Europe and Japan and low double digits elsewhere. UCB, the licensor, is owed a low double-digit royalty and up to $318.5M of milestones: $78.5M for development and approvals, $240.0M on sales. Incyte may still owe Syndax up to $207.5M and $225.0M. Royalty Pharma takes 13.8% of US sales up to $822.5M in all.",
    "econType": "profit_share",
-   "netMarginPct": 22,
-   "econNote": "Syndax collaboration revenue $22.6M on $67.4M net sales = 33.5%. Less UCB royalty assumed 11% (low double digit) = about 22. Royalty Pharma's 13.8% is excluded because its $350M liability is counted in debt. Unresolved: Syndax cost of product sales shows no sign of the UCB royalty (H1 2026 total $5.8M), so it may already be netted inside the 33.5%; if so the margin is nearer 33 and this line is worth about $400M more. Kept at 22 as the conservative case.",
-   "peakSalesUSDm": 600,
-   "peakSalesBasis": "Q3 run-rate $270M growing about 12% a quarter; U.S. prevalence of third-line-plus chronic GVHD and share against Rezurock, Jakafi and Imbruvica. Own estimate; no published analyst peak found. Treated as U.S. sales (ex-U.S. not approved).",
+   "netMarginPct": 30,
+   "econNote": "30% of US sales, the same figure as the tracker's Incyte record, which holds the other half of the same profit. Two sets of accounts report it. Syndax booked $22.6M on $67.4M in Q3 2026, 33.5%, and $56.6M on $182.8M in nine months, 31.0%. Incyte's 10-Q for the same quarter gives Syndax's half as $20.3M, 30.1%, and $54.9M in nine months, 30.0% (opened in the second check). The $2.3M between the two in Q3 fits the one-time adjustment that management named on its call without a size (my subtraction), and over the first nine months of 2025 and of 2026 together the two sets of accounts add to nearly the same sum, $79.7M and $79.5M. On Incyte's figures the share was 31.2% in Q3 2025, on $45.8M of sales, and 30.1% a year later on $67.4M: it has not risen with sales. Management expects the low to middle 30s (call transcript, secondary). The first draft took 33 on that guidance, less 1 point for milestones; the second check does not count the guidance until a filing shows it. At 32% the model value is $15.52 ($5.95 after costs), at 34% $16.08 ($6.50 after costs). The UCB royalty is already inside the share. The 10-Q's management discussion and its policy note both strike the share after licence royalties. One other note says royalties under both licences go to cost of product sales, but that does not fit the sizes for UCB: 10% of Niktimvo's Q3 sales is $6.7M, and even half of it is $3.4M, against a whole cost line of $4.0M that also holds Revuforj's own costs and the AbbVie royalty. The earlier record's 22% took the royalty off twice; at 22% the model value is $12.77 ($3.19 after costs). Milestones: UCB's $240.0M and Incyte's $225.0M both turn on sales, at thresholds not disclosed; the one pair known, at $150.0M of sales, cost $10.0M and brought in $5.0M. In all Syndax may still owe UCB up to $318.5M and receive up to $432.5M from Incyte. I set them against each other and count neither. Royalty Pharma's 13.8% of US sales is counted in debt, once, and not here.",
+   "peakSalesUSDm": 480,
+   "peakSalesBasis": "US sales after two or more treatments, on the same basis as the tracker's Incyte record: about 6,250 patients x 38% share (about a third today) x 80% of a year on drug = 1,900 patient-years x $250,000 net = $480M. Growth slowed to 12% a quarter and Rezurock (about EUR 165M worldwide in Q3, secondary) holds much of the rest. The earlier $600M had no patient count behind it; at $600M $16.24 ($6.67 after costs), and flat at today's $270M $13.52 ($3.94 after costs). Royalties from abroad are not counted.",
    "currentAnnualSalesUSDm": 269.6,
-   "launchYear": 2025.15,
-   "yearsToPeak": 5,
+   "launchYear": 2025.05,
+   "yearsToPeak": 6,
    "loeYear": 2036.6,
-   "loeBasis": "12 years of biologic exclusivity from the 14 Aug 2024 approval = Aug 2036; in-licensed composition patents expire Aug 2034 or later with extension, formulation patent Feb 2036 or later.",
+   "loeBasis": "Twelve years of US biologic exclusivity from approval, to August 2036 (the legal rule; the date was not found in the filings read). UCB's composition patents run to August 2034 or later, the formulation patent to February 2036 or later and a Syndax patent to January 2039. The Incyte record uses the same year. Medicare negotiation is not modelled; the orphan exemption is assumed, not confirmed.",
    "remainingDevCostUSDm": 0,
-   "milestonesUSDm": 225,
+   "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Marketed for this indication.",
+   "posRationale": "On the market. The risk is in the sales path.",
    "keyTrial": "AGAVE-201 (NCT04710576), Phase 2, randomized open-label three-dose trial with no control arm; n=79 in the approved 0.3 mg/kg every-2-weeks cohort.",
-   "efficacy": "Overall response rate 75% (59/79; 95% CI 64-84) through Cycle 7 Day 1, all partial responses (0% complete); median time to response 1.5 months; median duration of response 1.9 months (95% CI 1.6-3.5); 60% of responders had no death or new systemic therapy for 12 months or more.",
-   "safety": "Serious adverse reactions 44%; permanent discontinuation 10%; dose interruption 44%; infections 57% (14% grade 3-4), viral infection 43%; infusion reactions 18%; AST increase 61%, ALT 51%; hypersensitivity 26% in patients with neutralizing antibodies versus 4% without; embryo-fetal toxicity warning.",
-   "evidenceGaps": "No randomized comparator data; zero complete responses; short label duration of response; limited long-term durability data (5 ASH abstracts on long-term results due Dec 2026).",
-   "nextCatalyst": "Q4 2026 sales (Incyte, then Syndax late Feb 2027).",
-   "competition": "Rezurock (belumosudil, Sanofi), Imbruvica (AbbVie/J&J) and Jakafi (Incyte) are approved in chronic GVHD. Niktimvo's 75% response rate is a single-dose-cohort result from a trial with no control arm and no head-to-head data exist.",
+   "efficacy": "Response in 75% of 79 patients at the approved dose within six months; 60% of responders alive without new treatment at 12 months; 56% had a meaningful gain in symptoms. No control arm.",
+   "safety": "In 79 patients: serious adverse reactions 44%, stopped treatment 10%, infusion reactions 18%.",
+   "evidenceGaps": "No randomised data. UCB, Incyte and Royalty Pharma thresholds are not public.",
+   "nextCatalyst": "Q4 2026 sales, February 2027.",
+   "competition": "Rezurock (belumosudil, Sanofi), Jakafi (ruxolitinib, Incyte) and Imbruvica (ibrutinib). No head-to-head trial.",
    "categoryName": "Chronic graft-versus-host disease, refractory",
    "categoryArea": "Immunology and inflammation",
    "categoryComparators": "Rezurock belumosudil (Sanofi), Imbruvica ibrutinib (AbbVie/Johnson & Johnson), Jakafi ruxolitinib (Incyte), Niktimvo axatilimab (Syndax/Incyte)",
    "risks": [
-    "Royalty Pharma and UCB royalties compress the profit Syndax keeps",
-    "Competition from Rezurock and Jakafi",
-    "Remaining sales milestones ($225M ceiling) depend on undisclosed thresholds"
+    "Share stalls near a third",
+    "A missed sales threshold raises Royalty Pharma's rate",
+    "UCB milestones fall due before Incyte's"
    ],
    "sources": [
     {
-     "name": "Niktimvo prescribing information (DailyMed, revised Sep 2026)",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6dba23-e7a6-4765-a1e6-b9e277ce0381",
-     "date": "2026.09.25"
+     "name": "Incyte Q3 2026 results release (Niktimvo sales)",
+     "date": "2026.10.29",
+     "url": "https://biospace.com/press-releases/incyte-reports-third-quarter-2026-financial-results-and-provides-business-updates"
     },
     {
-     "name": "FDA approval page: axatilimab-csfr for chronic GVHD",
-     "url": "http://www.fda.gov/drugs/cancer-approvals/fda-approves-axatilimab-csfr-chronic-graft-versus-host-disease",
-     "date": "2024.08.14"
+     "name": "Incyte 10-Q for Q3 2026, collaborations note (Syndax's half of the Niktimvo profit)",
+     "date": "2026.10.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R16.htm"
     },
     {
-     "name": "Syndax 10-Q Note 4 (Incyte, UCB terms)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R12.htm",
-     "date": "2026.11.02"
+     "name": "Syndax 10-Q for Q3 2026, licence agreements note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R12.htm"
     },
     {
-     "name": "Incyte Q3 2026 results (Niktimvo net sales)",
-     "url": "https://www.stocktitan.net/news/INCY/incyte-reports-third-quarter-2026-financial-results-and-provides-yp60duvg1y6x.html",
-     "date": "2026.10.29"
+     "name": "Syndax 10-Q for Q3 2026, accounting policies (how the Niktimvo share is struck)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R11.htm"
+    },
+    {
+     "name": "Syndax 10-Q for Q3 2026, commitments note (royalties)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R24.htm"
+    },
+    {
+     "name": "Syndax 10-Q for Q3 2026, royalty financing note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R20.htm"
+    },
+    {
+     "name": "Royalty Pharma purchase and sale agreement (rates and thresholds redacted)",
+     "date": "2025.03.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000095017025030394/sndx-ex10_43.htm"
+    },
+    {
+     "name": "Syndax Q3 2026 call transcript (third party; secondary)",
+     "date": "2026.11.02",
+     "url": "https://www.webull.com/news/15858006883001344"
+    },
+    {
+     "name": "Syndax Form 10-K for 2025",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526076536/sndx-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06821542 (European Phase 3)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06821542"
     }
    ]
   },
@@ -471,167 +506,231 @@
    "target": "CSF-1R",
    "mechanism": "Same CSF-1R blockade used earlier in the disease alongside steroids to improve response and cut steroid exposure.",
    "stage": "Phase 3",
-   "stageDetail": "AXemplify-357 Phase 3 (n=240, Incyte-sponsored, recruiting since 21 Jan 2025, registry primary completion 28 Sep 2027 est.); company guides topline early 2028; Phase 2 with ruxolitinib (NCT06388564) reads out Q1 2027 at a medical meeting.",
+   "stageDetail": "AXemplify-357 (NCT06585774), Phase 3 with steroids against placebo with steroids: 240 planned, recruiting on the registry (read 22 Dec 2026) since 21 Jan 2025, primary completion 28 Sep 2027, result guided for early 2028. A Phase 2 with ruxolitinib (NCT06388564, 130 enrolled) completed its primary period on 1 Oct 2026; result guided for Q1 2027.",
    "designations": "None found.",
-   "rights": "Same as the third-line indication: 50% U.S. profit share with Incyte, Syndax funds 45% of shared trial costs; UCB and Royalty Pharma royalties apply.",
+   "rights": "As the approved use: half the US profit, 45% of trial costs.",
    "econType": "profit_share",
-   "netMarginPct": 22,
-   "econNote": "Same arithmetic as third-line: 33.5% profit-share margin less about 11% UCB royalty = 22; Royalty Pharma counted in debt.",
+   "netMarginPct": 30,
+   "econNote": "30%, as the approved use. Royalty Pharma's 13.8% of US sales is counted in debt, once, and not here.",
    "peakSalesUSDm": 300,
-   "peakSalesBasis": "Incremental to third-line sales: about 6,000 newly treated U.S. patients a year, 25-30% penetration, about $200K net per patient-year, partly overlapping third-line use. Own estimate.",
+   "peakSalesBasis": "US sales on top of the approved use, the figure the tracker's Incyte record also uses: about 6,000 newly treated patients a year, a quarter of them on axatilimab, about $200,000 each. My estimate; no published figure was found. The Incyte record folds this use into its one Niktimvo line at 37%; here it has its own line. Entered once in each record.",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2029.5,
    "yearsToPeak": 5,
    "loeYear": 2036.6,
-   "loeBasis": "Same biologic exclusivity as the approved indication (Aug 2036), leaving about 7 years after launch.",
-   "remainingDevCostUSDm": 50,
+   "loeBasis": "As the approved use, August 2036: about seven years after launch.",
+   "remainingDevCostUSDm": 46,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 40,
+   "posNextCatalystPct": 41,
    "posApprovalPct": 37,
-   "posBaseRatePct": 55,
-   "posRationale": "Start at the 55% Phase 3 base rate; add 5 for efficacy in third-line disease; subtract 20 because frontline steroid-combination trials have failed before in chronic GVHD (ibrutinib plus steroids, from memory and not re-verified) and the Phase 2 data are not yet out. Next decisive event is the Phase 3 readout, so approval equals about 90% of that.",
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. Up 5 for the effect in later disease. Down 28: ibrutinib with prednisone missed in the same setting (48-week response 41% against 37%, P = .54), event-free survival is a hard endpoint, belumosudil with steroids was stopped for futility in the same setting (Sanofi, 31 July 2025), and no first-line data have been shown. 37%, as in the Incyte record. Launch in mid-2029: result in early 2028, filing in mid-2028, ten to twelve months of review. Remaining cost $46M: $41M is Syndax's 45% of the running trials, on the footing of the Incyte record's $50M for 55%, and $5M is a UCB approval payment of $15.0M (the size of the last one, Q3 2024) at the odds. Incyte's payment at that approval was $12.5M; a second one is not counted. If every Incyte milestone still open were paid, and UCB's development milestones at the odds: $16.68 ($7.10 after costs).",
    "keyTrial": "AXemplify-357 (NCT06585774), Phase 3, n=240, axatilimab plus corticosteroids vs placebo plus corticosteroids, double-blind; primary endpoint event-free survival (up to 3 years).",
-   "efficacy": "No frontline efficacy data yet. The approved indication showed 75% overall response in the AGAVE-201 0.3 mg/kg cohort.",
+   "efficacy": "None yet in first-line disease.",
    "safety": "Third-line label profile (infusion reactions 18%, infections 57%, liver-enzyme elevations); no frontline-specific safety data.",
-   "evidenceGaps": "Event-free survival is a stringent primary endpoint; ruxolitinib Phase 2 has not read out; no steroid-sparing evidence yet. Registry secondary endpoints include steroid reduction and taper-off at 6 months.",
-   "nextCatalyst": "Phase 2 axatilimab plus ruxolitinib topline, Q1 2027 (guided); Phase 3 topline early 2028.",
-   "competition": "Standard frontline care is corticosteroids; ruxolitinib and ibrutinib are approved later-line. No approved frontline steroid-combination exists.",
+   "evidenceGaps": "No first-line data at all. Why the Phase 2 result slipped a quarter was not stated.",
+   "nextCatalyst": "Phase 2 with ruxolitinib, Q1 2027; Phase 3, early 2028.",
+   "competition": "Steroids are standard; no drug is approved first line. Sanofi said on 31 July 2025 that it would stop its Phase 3 trial of belumosudil (Rezurock) with steroids in newly diagnosed patients (NCT06143891) after a planned interim look for futility; the registry still lists that trial as active, not recruiting. With ibrutinib's miss, two drugs have now failed to add to steroids in this setting.",
    "categoryName": "Chronic graft-versus-host disease, frontline",
    "categoryArea": "Immunology and inflammation",
    "categoryComparators": "Jakafi ruxolitinib (Incyte), Imbruvica ibrutinib (AbbVie/Johnson & Johnson), Rezurock belumosudil (Sanofi), corticosteroids (generic)",
    "risks": [
-    "Phase 3 event-free survival endpoint is missed",
-    "Phase 2 ruxolitinib data in Q1 2027 disappoint",
-    "Short exclusivity after a 2029 launch"
+    "Event-free survival is missed",
+    "Rezurock's first-line trial was stopped for futility",
+    "About seven years of exclusivity"
    ],
    "sources": [
     {
      "name": "ClinicalTrials.gov NCT06585774 (AXemplify-357)",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06585774",
-     "date": "2026.11.13"
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06585774"
     },
     {
-     "name": "Syndax Q3 2026 results press release (8-K Ex. 99.1)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm",
-     "date": "2026.11.02"
+     "name": "ClinicalTrials.gov NCT06388564 (Phase 2 with ruxolitinib)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06388564"
     },
     {
-     "name": "Syndax Q3 2026 results (Stock Titan copy, MAXPIRe miss and timelines)",
-     "url": "https://www.stocktitan.net/news/SNDX/syndax-reports-third-quarter-2026-financial-results-and-provides-8h6dl8mw8vtt.html",
-     "date": "2026.11.02"
+     "name": "ClinicalTrials.gov NCT06143891 (belumosudil with steroids; still listed as active, not recruiting)",
+     "date": "2026.12.22",
+     "url": "https://clinicaltrials.gov/study/NCT06143891"
     },
     {
-     "name": "Incyte Q3 2026 results (Phase 2 ruxolitinib timing)",
-     "url": "https://www.stocktitan.net/news/INCY/incyte-reports-third-quarter-2026-financial-results-and-provides-yp60duvg1y6x.html",
-     "date": "2026.10.29"
+     "name": "Sanofi Q2 2025 results release (the first-line Phase 3 trial of Rezurock to be stopped after a futility interim analysis)",
+     "date": "2025.07.31",
+     "url": "https://www.sanofi.com/assets/dotcom/pressreleases/2025/2025-07-31-05-30-00-3124660-en.pdf"
+    },
+    {
+     "name": "Syndax Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
+    },
+    {
+     "name": "ASCO Post: ibrutinib with prednisone in first-line chronic GVHD (search extract)",
+     "date": "2023.02",
+     "url": "https://ascopost.com/articles/2023/02-february/ibrutinib-in-the-first-line-treatment-of-chronic-gvhd/"
+    },
+    {
+     "name": "Syndax 10-Q for Q3 2026, licence agreements note",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R12.htm"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "Syndax Form 10-Q for the quarter ended 30 Sep 2026",
-   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/sndx-20260930.htm",
-   "date": "2026.11.02"
+   "name": "Syndax 10-Q for Q3 2026 (balance sheet, costs, share count)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/sndx-20260930.htm"
   },
   {
-   "name": "Syndax Q3 2026 financial results (8-K Ex. 99.1)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm",
-   "date": "2026.11.02"
+   "name": "Syndax Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
   },
   {
-   "name": "Syndax 8-K: $250M 2.25% convertible notes due 2031",
-   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526256458/d65010d8k.htm",
-   "date": "2026.06.04"
+   "name": "Syndax Form 10-K for 2025",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526076536/sndx-20251231.htm"
   },
   {
-   "name": "Syndax FY2025 Form 10-K",
-   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526076536/sndx-20251231.htm",
-   "date": "2026.02.26"
+   "name": "Syndax 10-Q for Q3 2026, licence agreements note",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R12.htm"
   },
   {
-   "name": "Syndax ASH 2026 abstracts and investor event announcement",
-   "url": "https://www.stocktitan.net/news/SNDX/syndax-highlights-acceptance-of-19-revuforj-revumenib-and-niktimvo-2hlg3tggm8hj.html",
-   "date": "2026.11.04"
+   "name": "Syndax 10-Q for Q3 2026, accounting policies (how the Niktimvo share is struck)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R11.htm"
   },
   {
-   "name": "Syndax December investor conferences announcement",
-   "url": "https://www.stocktitan.net/news/SNDX/syndax-announces-participation-in-december-investor-97m0zjr4z71k.html",
-   "date": "2026.11.25"
+   "name": "Syndax 10-Q for Q3 2026, commitments note (royalties)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R24.htm"
   },
   {
-   "name": "Stock Analysis SNDX statistics and analyst forecast",
-   "url": "https://stockanalysis.com/stocks/sndx/forecast/",
-   "date": "2026.11.28"
+   "name": "Syndax 10-Q for Q3 2026, royalty financing note",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443625/R20.htm"
   },
   {
-   "name": "Stock Analysis SNDX price history",
-   "url": "https://stockanalysis.com/stocks/sndx/history/",
-   "date": "2026.11.28"
+   "name": "Royalty Pharma purchase and sale agreement (rates and thresholds redacted)",
+   "date": "2025.03.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000095017025030394/sndx-ex10_43.htm"
   },
   {
-   "name": "Corporate presentation: not retrieved (ir.syndax.com returned HTTP 403, syndax.com investor page 404)",
-   "url": "https://ir.syndax.com/",
-   "date": "2026.11.28"
+   "name": "Syndax 8-K: $250.0M of 2.25% convertible notes due 2031",
+   "date": "2026.06.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526256458/d65010d8k.htm"
   },
   {
-   "name": "Syndax release: Revuforj clinical and real-world data across the acute leukemia treatment continuum at ASH 2026 (GlobeNewswire via BioSpace, 2026-12-14)",
+   "name": "Syndax Q3 2026 call transcript (third party; secondary)",
+   "date": "2026.11.02",
+   "url": "https://www.webull.com/news/15858006883001344"
+  },
+  {
+   "name": "Syndax Q2 2026 call transcript (third party; secondary)",
+   "date": "2026.08.04",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/syndax-sndx-q2-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Syndax release on ASH 2026 data",
    "date": "2026.12.14",
    "url": "https://www.biospace.com/press-releases/syndax-showcases-breadth-and-depth-of-revuforj-revumenib-clinical-and-real-world-data-across-the-acute-leukemia-treatment-continuum-at-ash-2026"
+  },
+  {
+   "name": "Incyte Q3 2026 results release (Niktimvo sales)",
+   "date": "2026.10.29",
+   "url": "https://biospace.com/press-releases/incyte-reports-third-quarter-2026-financial-results-and-provides-business-updates"
+  },
+  {
+   "name": "Incyte 10-Q for Q3 2026, collaborations note (Syndax's half of the Niktimvo profit)",
+   "date": "2026.10.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000066/R16.htm"
+  },
+  {
+   "name": "Kura Oncology Q3 2026 results release",
+   "date": "2026.11",
+   "url": "https://biospace.com/press-releases/kura-oncology-reports-third-quarter-2026-financial-results-and-corporate-update"
+  },
+  {
+   "name": "J&J release on bleximenib at ASH 2026",
+   "date": "2026.12.13",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor"
+  },
+  {
+   "name": "OncoDaily: enzomenib at ASH 2026 (secondary)",
+   "date": "2026.12.13",
+   "url": "https://oncodaily.com/hematology/enzomenib-653440"
+  },
+  {
+   "name": "Federal Register: FDA review period for Revuforj patent extension",
+   "date": "2026.02.26",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-26/html/2026-03847.htm"
+  },
+  {
+   "name": "StockAnalysis: SNDX price history (secondary)",
+   "date": "2026.12.22",
+   "url": "https://stockanalysis.com/stocks/sndx/history/"
+  },
+  {
+   "name": "StockAnalysis: SNDX forecasts (secondary)",
+   "date": "2026.12.15",
+   "url": "https://stockanalysis.com/stocks/sndx/forecast/"
   }
  ],
- "researchNotes": "VALUATION CHECK. The draft inputs give $22.36 per diluted share against $9.77 (+129%). My edits move the model little (cash +$10.2M, about +$0.1 a share), and the gap survives. I checked the inputs that drive it and found no defect large enough to close it. Pieces that point lower and are not in the numbers: (1) the Royalty Pharma stream (13.8% of U.S. Niktimvo sales to an $822.5M cap) has a present value of roughly $450-500M on the draft's Niktimvo sales path versus $350M carried as debt, a $100-150M (about $1.1-1.6 a share) overstatement of equity; (2) company costs not allocated to the four lines (preclinical EGFR and myelofibrosis programs, G&A; 2026 R&D plus SG&A guided to $400M) are only partly covered by the margin haircuts; (3) the price implies Revuforj relapsed sales peaking nearer $300M than $550M, because of ziftomenib, J&J's menin inhibitor and short therapy duration. Even at a $300M Revuforj peak, no frontline value and the full Royalty Pharma drag, my rough value stays above the price. Pieces that point higher: UCB royalty may already be netted in Niktimvo profit share (see econNote), Vitae royalty may be below 8%, and ex-U.S. Niktimvo royalties and about $207M of remaining Incyte development and regulatory milestones are not modelled. Sell-side mean target $32 is stale after November cuts (Mizuho $25, UBS $31, H.C. Wainwright $36). The unexplained 27% and 10% drops on 4-5 Nov, with Kura down 23% and 11%, point to class-wide news I could not identify, so the gap is not fully explained.\n\nCORRECTIONS MADE TO THE DRAFT. Removed or flagged unsupported claims: Niktimvo contribution margin guide of low-to-mid 30s (not in the Q3 release or Stock Titan copy), Revuforj 'about 300 new starts' (company discloses no absolute count), 'Q2 dip in new patients', 'slipped from Q4 2026' for the ruxolitinib Phase 2, J.P. Morgan $24 target, and consensus revenue of $604M, $1.0B and $1.42B for 2028-2032 (only 2026 $315.7M and 2027 $456.6M seen). Niktimvo designations corrected to priority review, orphan and Fast Track (FDA page; Breakthrough not listed). AGAVE-201 is a randomized three-dose open-label trial, not single-arm; label median duration of response 1.9 months added. Cash raised to $561.2M to include $10.2M of short-term deposits; Stock Analysis' $437M includes the deposits and excludes the $124.0M of long-term investments (draft said only the latter). EVOLVE-2 link confirmed: NCT06652438 eligibility text names EVOLVE-2 (HO177); sponsor is HOVON. Q1 2027 results date moved to follow the 30 Apr pattern; win thresholds for later sales prints lowered to match a decelerating growth path.\n\nSOURCE CONFLICTS. Cash: company $551.1M excludes deposits; Stock Analysis $437M; I used 10-Q lines. Debt: Stock Analysis $589M is carrying value; I used $600M face. Analyst count: Stock Analysis 11 (9 Strong Buy, 2 Buy), Finviz 13 (12 Buy, 1 Hold); I used Stock Analysis. Menin-inhibitor share: Syndax says dominant share of new patients across age groups; Kura says majority of new relapsed NPM1m starts; both can hold. Ziftomenib frontline timing: Kura guides initial topline 2028 while the registry (NCT07007312, n=1,300) lists primary completion Nov 2031; I used company guidance. Stock Titan alert quoting a $1.29B market cap is the 4 Nov intraday peak figure, not the current $880M.\n\nPRICE ACTION (verified on Stock Analysis history). Close $18.22 on 1 Oct; $13.95 on 13 Oct (-15.7% after MAXPIRe missed); $14.29 on 3 Nov (+9.1%); $10.45 on 4 Nov (-26.9%, 15.1M shares); $9.37 on 5 Nov (-10.3%); $9.77 on 25 Nov; $10.03 on 27 Nov. Kura closed -23.0% on 4 Nov and -10.6% on 5 Nov. H.C. Wainwright called the move an overreaction after the ASH abstract release; the abstract content that drove it is not identified (unverified). Short interest is 17.3M shares, about 19% of shares outstanding.\n\nUNVERIFIED. Option strike prices (diluted option shares are an estimate); Revuforj NPM1m designations (FDA NPM1 approval page returned 404); exact Oct 2025 NPM1 approval date; Royalty Pharma rate-adjustment tiers; location of the UCB royalty in the income statement; whether 10-Q MD&A contains going-concern or ATM usage language (text not retrievable; the FY2025 10-K says cash funds operations for at least 12 months and no going-concern language was seen); content of the 12 Jan 2026 8-K used as the basis for a mid-Jan 2027 preliminary sales catalyst; Incyte Q4 2026 results date; EVOLVE-2 funding split with HOVON; 145-patient size and no-numbers detail of MAXPIRe (not in the filings I read); shareholder litigation (none seen in 10-Q or filings lists); any ex-U.S. Niktimvo approval (none in Incyte's Q3 release); ibrutinib-plus-steroids frontline GVHD failure cited from memory. Remaining Niktimvo commercial milestones of $225M assume only the $5M threshold was hit; thresholds are not disclosed.\n\nPROGRAMS LEFT OUT. Revumenib post-transplant maintenance (MenTain Phase 2 starts Q1 2027), RAVEN Phase 2 in fit KMT2Ar AML (starts Q4 2026), revumenib in myelofibrosis (Phase 1/2 starts Q4 2026, data 2H 2027), SNDX-62122 menin inhibitor for myelofibrosis (IND and Phase 1 Q4 2027), SNDX-4321 EGFR inhibitor (IND by end 2026, Phase 1 2027), axatilimab in idiopathic pulmonary fibrosis (Phase 2 MAXPIRe missed its primary endpoint in Oct 2026; no further IPF development), and entinostat (China; no value). Not listed as catalysts: Evercore (2 Dec) and Citi (3 Dec) fireside chats, and Kura's KOMET-017 topline (2028, date unspecified). No revumenib frontline Phase 3 readout falls inside the 18-month window. 2026-12-14 (daily update): ASH 2026 revumenib data (company release, 14 Dec 2026): BEAT AML final analysis with venetoclax and azacitidine in NPM1-mutant AML (n=66) ORR 91%, CR 67%, 2-year overall survival 67% at the recommended dose; SAVE all-oral regimen (n=28) CRc 79%; 7+3 combination at the REVEAL dose CRc 94% in NPM1-mutant and 100% in KMT2A-rearranged patients (4 months' follow-up); no new safety signal. Against the bar on file the data side was met but the release gives no Phase 3 (EVOLVE-2, REVEAL) enrolment or timing, so it is partly positive: frontline approval odds went from 45% to 50%; peak sales unchanged.",
- " valueCase": null,
+ "researchNotes": "Full review on 22 Dec 2026, from two fact files gathered that day and further reading of the 10-Q notes, the trial registry and the price history. It replaces a record written in late November 2026. SEC pages were read through a tool that returns extracts, so figures are preferred to quotations. A separate source check the same day confirmed the balance sheet, sales, costs, licence terms and trial starts. Call remarks, analyst figures and share prices are secondary.\n\nSecond check, 22 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the tracker's cost calculator, and two sources opened again: Incyte's 10-Q for Q3 2026 and J&J's release of 13 Dec 2026 on bleximenib). Two inputs changed; the yearly spending was rebuilt and did not move. First, Niktimvo's share kept fell from 32% to 30% on both of its lines. Incyte's 10-Q gives Syndax's half of the profit as $20.3M in Q3 and $54.9M in nine months, 30.1% and 30.0% of sales; Syndax booked $22.6M and $56.6M, and the difference in Q3 fits the one-time adjustment named on its call. The draft's 32% rested on guidance known only from a call transcript, and on Incyte's figures the share has not risen with sales in a year. The two halves of one profit now carry one figure in the two records. Second, Revuforj's relapsed peak fell from $400M to a level $350M. The draft said that first-line use would shrink the relapsed pool and took nothing off, so the same patients stood in both revumenib lines. The deduction is sized on the first-line line's own inputs and is 11.7% of the line's present value; the arithmetic is on the line. The $400M itself was tested against the sales trend, the rivals and the label and stands as the level for 2029: the 2026 pace reaches it during 2028, and no filing was found for either rival with higher response rates; but an even split of the class among the drugs for each mutation would leave Revuforj about 1,000 new patients a year, against 1,200 now (my arithmetic), so nothing is added above it. Third, the yearly spending was rebuilt with the calculator and stays at $228M. It is followed along the relapsed path behind the level peak, where the lower Niktimvo share moves the gap by about $2M a year in 2026 and 2027 only; on the level peak itself the calculator gives $245M ($4.69 after costs). Checked and kept: cash of $551.1M; debt, with the Royalty Pharma claim at its present value on the model's own sales, the method of the tracker's Geron record ($785.7M is still to be paid in cash, $9.3M of it for the third quarter); 93.75M diluted shares; no other assets; the stage, odds, launch years and costs of both first-line uses, each with a registrational trial recruiting; Niktimvo's $480M; the exclusivity years; Revuforj's four years to peak, although the engine's curve then puts 2027 below the 2026 pace (a year fewer would add $0.20 a share); no raise. J&J's release confirms the bleximenib figures. With the changes: model value $16.83 to $14.97 a share; after costs $7.26 to $5.40; stress test $10.77 to $9.39; stress test after costs $1.20 to -$0.19. The read stays Not cheap on closer look. Not confirmed from a primary source: the margin guidance and the one-time item in Syndax's third quarter (transcript only); Royalty Pharma's redacted thresholds and stepped-up rates; the enzomenib figures (secondary); exercise prices of options, so the 0.6M allowance is an estimate; a grant of the patent extension; the cause of the fall on 4 Nov 2026.\n\nWhat the market pays for. $8.06 x 93.75M diluted shares = $756M, plus $708M of debt less $551M of cash = $912M for the drugs, net of costs they do not carry. The model has $952M for Revuforj in relapsed disease, $696M for Niktimvo's approved use, -$127M for revumenib in first-line AML and $40M for axatilimab in first-line disease: $1,560M. The uncharged costs are worth $897M, which leaves $663M, $249M less than the price asks.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): drugs $1,560M, plus cash $551.1M less debt $707.8M = equity $1,404M, $14.97 a share (+86%). After costs $5.40 (-33%); stress test $9.39 (+16%); stress test after costs -$0.19 (-102%). Sales in the model: Revuforj relapsed $272M in 2027, $325M in 2028 and $350M from 2029; Niktimvo approved use $291M, $342M, $404M and $480M in 2031.\n\nSensitivities (model value, then after costs with the yearly spending unchanged). Revuforj relapsed peak halved to $175M $10.39 and $0.81; $300M $13.66 and $4.09; $400M, the level before the first-line deduction, $16.28 and $6.71; $450M $17.59 and $8.02; $550M $20.21 and $10.64. Its peak a year later $14.78 and $5.21; a year earlier, nearer the 2026 pace, $15.17 and $5.60. It is approved, so its odds stay at 100%. The peak at which the value equals the price: $86M before costs, $452M after. First-line AML at the plain 60% base rate $15.28 and $5.70, certain $16.50 and $6.93, failing with the trials paid for $13.44 and $3.87, launch a year later $14.80 and $5.23, a year earlier $15.17 and $5.60, dropped with its cost saved $16.33 and $6.75. First-line graft-versus-host disease at 60% $15.42 and $5.85, certain $16.24 and $6.67, failing $14.32 and $4.75. Every approval certain $17.77 and $8.20; both failing $12.79 and $3.22. Better case (Revuforj $550M, Niktimvo $600M) $21.49 and $11.91; worse case ($300M and $360M) $12.70 and $3.13. Patent extension a year longer $15.53 and $5.96. Niktimvo's share at 32% $15.52 and $5.95; at 34% $16.08 and $6.50. Discount rate 12% $13.88 and $4.60; 9%, the rate for a profitable company, $16.22 and $6.34. Yearly spending 20% higher $3.48 after costs, 20% lower $7.31; $100M lower $9.60; without stock compensation $7.54; followed along the level peak ($245M a year) $4.69; charged to 2036.9 and not five years -$0.41. No raise is assumed; for scale, $100M of new shares at the price would give $5.71 and at half the price $5.11. In these runs the Royalty Pharma debt is worked out again on each sales path.\n\nNiktimvo's share, settled from the filing. The management discussion in the Q3 10-Q says collaboration revenue is recorded net of commercial expenses, including royalties owed on licence agreements, and the accounting policy note says the same. Only the commitments note, which gives no amounts, puts royalties under both licences in cost of product sales. The sizes agree with the first two: the whole cost line, without the $10.0M AbbVie milestone, was $4.0M in Q3, less than a 10% royalty on Niktimvo's $67.4M. The 22% in the earlier record was a double deduction.\n\nNo double counting. Royalty Pharma is in debt and not in the margin. The UCB royalty is inside the profit share. The $10.0M AbbVie milestone is in debt and out of the yearly costs. Remaining AbbVie milestones: $60.0M on sales in the Revuforj margin, $61.0M on development in the first-line line at its odds. UCB: sales milestones set against Incyte's and neither counted, one approval payment in the first-line cost. The two fact files agree on what is owed: $121.0M to AbbVie and $318.5M to UCB in all, of which $300.0M turns on sales. These are ceilings, not forecasts. If half of the $300.0M were counted as a debt today and nothing came in from Incyte, the model value would be $13.37 ($3.80 after costs). First-line and relapsed patients: a patient given a menin inhibitor in first line is taken out of the relapsed line's later years, through its level peak.\n\nThe fall on 4 Nov 2026. The shares closed at $14.29 on 3 Nov, $10.45 on 4 Nov (-26.9%) and $9.37 on 5 Nov. No source found states the cause. What the facts show: the company's results had come two days earlier; its own release that day only listed ASH presentations; Kura, the other menin company, fell about 23% and 11% on the same two days, which points to news about the class; and the ASH abstracts published that day carried the first pivotal results for bleximenib and enzomenib. That fits a fear of better rivals but does not prove it. Earlier, the shares fell 15.7% to $13.95 on 13 Oct after the lung-fibrosis trial missed, and later another 7.7% on 14 Dec, the first trading day after the rivals' full data.\n\nAgainst the owner's separate valuation in this tracker (12 Dec 2026, base case $8.12 a share). It assumes a Revuforj peak of $450M reached in 2031 (about 4,000 relapsed patients a year at $200,000 a course, both called illustrative), Niktimvo at $525M with a 31% share, $100M and $60M of first-line sales already weighted for odds and net of overlap, fixed costs falling from $440M to $320M a year by 2032, a 12% rate, $250M of debt with the Royalty Pharma payments taken from sales up to $775M, no new shares, and $35M less cash for the fourth quarter. This record has a level $350M for Revuforj ($400M by 2029, less first-line overlap from 2031), $480M at 30%, $150M and $111M at the odds, costs held flat or growing and charged for five years, 10.5%, no new shares, and reported cash. Point by point, on today's facts. Revuforj's peak: the evidence supports the lower figure. The rivals' full data came on 13 Dec, the day after that work was dated, and its $200,000 a course is today's revenue for each new patient, where the $267,000 here rests on patients staying on longer, which the company reports. Its peak comes in 2031, later than here. Both take first-line overlap off once: there from the added sales, here from the relapsed line. Niktimvo's peak: neither figure is contradicted by sales of $270M a year; the $480M is built from patients, share and price in the tracker's Incyte record, and nothing found supports $525M over it. Share kept: Incyte's accounts show 30.0% for nine months and Syndax's 31.0%, so the two inputs are a point apart and the filings support either. First-line sales: its figures are the lower ones; the odds here are the tracker's base rates with stated adjustments, and nothing settles the difference before the trials read out. Costs: the company says its base stays stable for the next couple of years, and no filing supports a fall to $320M; charging the full base for only five years, as the tracker's rule does, is lenient in another way. Rate and cash: 10.5% and the reported balance are the tracker's rules for every record. Money to be raised: none on either side. Both treat Royalty Pharma once and both read the UCB royalty as already deducted, which the filings of both companies support against the earlier record. After costs the owner's valuation is the higher: $8.12 against $5.40 here. The two largest differences are Revuforj's peak, where the evidence supports the lower figure, and the path of costs, where the company's own statement supports a stable base and not a falling one.\n\nAgainst other records. Incyte (reviewed today): the same patients, share, price, first-line peak and odds, launch and exclusivity, and since the second check the same 30% of sales kept. Its text says that Rezurock's first-line trial failed, and that is right: Sanofi said with its results of 31 July 2025 that the trial (NCT06143891) would be stopped after a planned interim look for futility, although the registry still lists it as active, not recruiting. The lead corrected this record's first-line text on that point after the second check (competition, risks, the reason for the odds and one source); no input changed. Kura: ziftomenib at 50% odds in first-line AML, as here; its $350M relapsed and $1,100M first-line peaks date from November, before the rivals' full data, and with the figures here they leave little room for J&J and Sumitomo. Remix uses the 50% margin from this record, which stands; its $300,000 a patient-year is above the $267,000 a patient used here. The ASH brief says the first-line use carries no value yet; it is below zero here. First-pass screen (late November, no second check): Revuforj peaks of $800M relapsed and $800M first line, Niktimvo $700M and $400M; its patient basis is not given and both look high on today's evidence.\n\nThe lead unapproved use on the pipeline view is revumenib in first-line AML, the largest by reach, although it is worth -$127M here after its trial costs; axatilimab in first-line disease is worth $40M but has shown no first-line data.\n\nLeft out of the lines, with their cost in the yearly spending: SNDX-4321 (EGFR, lung cancer; licensor and terms not disclosed), SNDX-62122 (myelofibrosis), revumenib in myelofibrosis, RAVEN (88 patients, not yet recruiting) and MenTain (not yet recruiting). Stopped: axatilimab in lung fibrosis (MAXPIRe, 145 patients, missed its primary endpoint in October 2026) and revumenib in colorectal cancer. Entinostat is sold in China by a partner, with nothing counted.\n\nNot found: dates for the two AML results; the exact AbbVie and UCB royalty rates and the next milestone thresholds; Royalty Pharma's stepped-up rates; the stated size of the one-off in Niktimvo's Q3 share (about $2.3M by subtraction from Incyte's accounts); exercise prices of options; grant of the patent extension; a filing date for bleximenib or enzomenib.",
  "valueCase": {
-  "whyCheap": "The shares fell 46% from $18.22 on 1 Oct to $9.77 after the MAXPIRe failure (13 Oct), a 27% drop on 4 Nov when ASH abstracts posted (Kura fell 23% the same day, so the move looks class-wide), and target cuts citing menin-inhibitor competition. Balance-sheet leverage adds pressure: $600M of convertible and royalty-financing liabilities, a $17.2M stockholders' deficit and 19% short interest. The IPF failure carries no value in my model, so it explains little of the gap.",
+  "whyCheap": "The price puts $912M on the drugs ($756M of market value on diluted shares, plus $708M of debt, less $551M of cash). The model gives the two marketed drugs $1,648M and the two first-line uses -$87M, $1,560M in all. The costs the lines do not carry are worth $897M. After them the drugs are worth $663M, $249M less than the price asks. The shares went from $18.22 on 1 Oct 2026 to $8.06: down 15.7% on 13 Oct when the lung-fibrosis trial missed, 26.9% on 4 Nov and 10.3% on 5 Nov; Kura fell about 23% and 11% on the same two days. No source found states the cause of the November fall; rival menin data were in the ASH abstracts published that day.",
   "marketFears": [
-   "Ziftomenib and J&J's bleximenib take share and cap Revuforj below $400M",
-   "Short therapy duration and boxed-warning toxicity limit relapsed revenue",
-   "Frontline Phase 3 trials fail or arrive no earlier than ziftomenib and bleximenib, leaving Revuforj relapsed-only",
-   "Royalty Pharma and convertible obligations absorb Niktimvo profit and force a dilutive raise"
+   "Bleximenib and enzomenib, with about twice the response rates in their own trials, cap Revuforj",
+   "Costs of about $450M a year outlast the growth",
+   "Royalty Pharma's claim on Niktimvo grows if sales miss its thresholds",
+   "Kura reads out first in first-line AML"
   ],
   "closesGap": [
    {
-    "event": "ASH oral data and Syndax investor event (BEAT AML, SAVE, post-transplant, competitor data)",
-    "date": "2026-12-14"
-   },
-   {
-    "event": "Axatilimab plus ruxolitinib Phase 2 frontline GVHD topline",
+    "event": "Axatilimab with ruxolitinib, Phase 2 result (Q1 2027)",
     "date": "2027-02-14"
    },
    {
-    "event": "Q4 2026 results: Revuforj sales and new-patient growth",
+    "event": "Q4 2026 sales and 2027 cost guidance (my date)",
     "date": "2027-02-25"
    },
    {
-    "event": "Q2 2027 results: Revuforj run-rate vs ziftomenib growth",
+    "event": "Q2 2027 results: Revuforj against Komzifti (my date)",
     "date": "2027-08-03"
    },
    {
-    "event": "Axatilimab plus corticosteroids Phase 3 topline",
+    "event": "AXemplify-357, Phase 3 (early 2028)",
     "date": "2028-02-15"
+   },
+   {
+    "event": "KOMET-017, the rival first-line AML trial (2028)",
+    "date": "2028-07-01"
    }
   ],
   "trapRisks": [
-   "Royalty Pharma's $822.5M cap and the $250M convertible mean Niktimvo profit and cash reach shareholders slowly; the royalty stream is worth more than its $350M face",
-   "Revuforj peaks near $350M if ziftomenib and bleximenib split the market, cutting the relapsed value by about 35%",
-   "Cash goes to preclinical programs (EGFR, myelofibrosis) and large frontline trials with no near-term revenue",
-   "A sub-$12 equity raise or a take-under would hand the upside to new holders"
+   "The model value of $14.97 leaves out most of the company's running costs; after them it is $5.40, and -$0.41 if they ran for ten years and not five.",
+   "Revuforj peaks near $300M: $13.66, $4.09 after costs.",
+   "The first-line AML trials cost more than they are worth on these inputs; if both first-line uses fail the value is $3.22 after costs.",
+   "The convertible notes fall due in June 2031, while Royalty Pharma is still being paid."
   ],
-  "financing": "Cash of about $561M against net use of about $30-45M a quarter (9-month 2026 change in cash excluding $243M of net convertible proceeds, and trailing operating cash flow of -$177M per Stock Analysis) gives roughly 12-19 quarters of runway. No raise is needed before the 2028 readouts; the 2023 at-the-market program exists and the first convertible coupon (about $2.8M) is due 15 Dec 2026. A $250M raise at $10 would add 25M shares (about 28% of basic shares); the convertible ($24.76 conversion) matures 15 Jun 2031.",
-  "verdict": "Cheap for a reason",
-  "verdictReason": "A skeptical challenge cut the model's $22.47 to about $13 to $14 a share, 33% to 41% above the price. The model leaves out roughly $160M a year of spending and understates the Royalty Pharma stream, and its $550M Revuforj peak looks high against a $243M run-rate while Komzifti takes most new patients. A gap remains, but the weak launch explains most of it."
+  "financing": "No raise is assumed. My schedule from $551.1M at 30 Sep 2026 holds cash costs at $400M a year (the 2026 guidance, before stock compensation), takes gross profit on the relapsed path behind the level peak ($400M by 2029, about 5% less in 2031) and on the model's other sales, with the first-line uses at their odds, and pays Royalty Pharma, the coupon, the $10.0M owed to AbbVie, my guess of $30M of further milestones and, in 2031, the $250.0M of notes. Q4 2026: gross profit and Niktimvo share $77M, cash costs $100M, Royalty Pharma $19M, interest and milestones $13M, interest earned $6M, cash $502M; 2027: gross profit and Niktimvo share $353M, cash costs $400M, Royalty Pharma $40M, interest and milestones $6M, interest earned $20M, cash $429M; 2028: gross profit and Niktimvo share $430M, cash costs $400M, Royalty Pharma $47M, interest and milestones $6M, interest earned $17M, cash $424M; 2029: gross profit and Niktimvo share $481M, cash costs $400M, Royalty Pharma $56M, interest and milestones $11M, interest earned $17M, cash $456M; 2030: gross profit and Niktimvo share $488M, cash costs $400M, Royalty Pharma $65M, interest and milestones $31M, interest earned $18M, cash $467M; 2031: gross profit and Niktimvo share $490M, cash costs $400M, Royalty Pharma $72M, interest and milestones $6M, interest earned $19M, convertible repaid $250M, cash $249M. With costs growing 3% a year cash at the end of 2031 is $79M. On the level $350M from 2029 it would be $76M, or -$93M with growing costs; with Revuforj peaking at $300M, -$115M or -$285M. In the cases that end below zero the notes would need refinancing or new shares. The schedule fits the company's statement that its resources take it to profitability; the statement gives no date, and the 10-Q expects significant losses for at least the next couple of years. New shares sold at today's price would not lower the value after costs, which is below that price. Operating cash use was $27.3M in Q3 2026. $157.9M remains under the at-the-market programme, unused in 2026.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $14.97 a share, +86% against $8.06, but $5.40 (-33%) after costs. The stress test gives $9.39 (+16%), and -$0.19 (-102%) with the costs as well. The running costs that the drug lines leave out are worth more than the whole gap between the price and the model value, so the gap needs no other explanation. To bring the value after costs level with the price would take a level Revuforj peak of $452M in place of $350M, with the yearly charge unchanged, or uncharged costs of $165M a year in place of $228M. Costs charged beyond five years would push the value lower."
  },
  "_verified": true,
  "longTermAssets": {
   "grade": "Solid",
   "anchorAsset": "revumenib (Revuforj)",
-  "reason": "Revuforj is an approved, first-in-class menin inhibitor with $242.8M in current sales and loss of exclusivity in 2038.9, and Niktimvo adds a second approved product, but the company keeps only about 50% of Revuforj profit and about 22% of Niktimvo profit. The clear weakness is a crowded and fast-forming class, with ziftomenib already at $13.9M in Q3 sales (up 53% sequentially) and J&J's bleximenib behind it, while relapsed responses are short (median 4.6-6.5 months) and the frontline AML expansion has only uncontrolled data so far (45% approval probability).",
+  "reason": "Two approved drugs with exclusivity to about 2038 (Revuforj, if the patent extension is granted) and 2036 (Niktimvo). The clear weakness is that neither is held free: rivals in the menin class report better responses, and Niktimvo is shared with Incyte, with Royalty Pharma taking 13.8% of US sales until about 2038. Revuforj is $952M of the $1,560M of drug value. It would fall to Unproven if bleximenib were approved and took most new patients.",
   "exclusivityThrough": "2038",
   "threats": [
-   "Ziftomenib (Kura/Kyowa Kirin) is taking a majority of new relapsed NPM1m starts by Kura's account and guides frontline Phase 3 topline for 2028, and J&J's bleximenib has two frontline Phase 3 trials finishing in 2029-30, so Revuforj could lose both its relapsed lead and the frontline market.",
-   "The boxed warning (differentiation syndrome 25%, QTc prolongation 36%) and short response durability (median 4.6-6.5 months) cap how long patients stay on Revuforj and how much it can sell.",
-   "Leverage and shared economics: $600M of convertible and royalty-financing liabilities, a negative book equity, Royalty Pharma taking 13.8% of U.S. Niktimvo sales until $822.5M is repaid, and a Niktimvo profit share of only about 22% to Syndax with Incyte holding the commercial lead."
+   "Bleximenib (J&J) and enzomenib (Sumitomo) in relapsed disease, and Kura and J&J in first-line AML",
+   "The label's warnings on heart rhythm and differentiation syndrome",
+   "Claims ahead of shareholders: Royalty Pharma, the convertible notes, and milestones to AbbVie and UCB"
   ],
   "checked": true
  },
@@ -702,7 +801,7 @@
   "dilutionPct": 0,
   "resolved12Pct": 5,
   "resolved24Pct": 10,
-  "newsSince": "None found as of 2026-11-29. The latest Syndax item on Stock Titan is dated 2026-11-25 (Evercore 2 Dec and Citi 3 Dec investor conferences), and the latest 8-K on EDGAR is dated 2026-11-02 (Q3 results and CFO change), with none since 25 Nov. The ASH investor event is still 14 Dec 2026 (7:00-8:30 CT), with orals on 12-14 Dec. No date change, financing or data release found.",
+  "newsSince": "Full review, 22 Dec 2026: the model value went from $22.70 to $14.97 a share and the value after costs from $11.70 to $5.40; the figures in this case predate the review. None found as of 2026-11-29. The latest Syndax item on Stock Titan is dated 2026-11-25 (Evercore 2 Dec and Citi 3 Dec investor conferences), and the latest 8-K on EDGAR is dated 2026-11-02 (Q3 results and CFO change), with none since 25 Nov. The ASH investor event is still 14 Dec 2026 (7:00-8:30 CT), with orals on 12-14 Dec. No date change, financing or data release found.",
   "objection": "Even if every Revuforj event goes well, the model's value after costs is about $11.7, only about 20% above the $9.77 price, and the good outcomes (about $65M in Q4, a $320M run-rate by Q2 2027) are close to what analysts already expect, so most of the discount may be fair. At the record's full $160M a year of uncharged spending the value is about $9.8, which is the price, and no dated Revuforj event tests the class-wide fear behind the 4 Nov fall or the bleximenib launch.",
   "sources": [
    {
@@ -735,5 +834,34 @@
    }
   ],
   "_editorNote": "Cut the value after costs from $13.8 to $11.7 (uncharged spend $130M a year, not $100M, and a raise at $10, not $12), re-based the event values to it with the Q4 and Q2 2027 good outcomes marked as consensus-level, and cut the resolution odds from 40/45% to 5/10%. Reframed the cause (Revuforj grew 11% q/q, so fear of ziftomenib and the class-wide 4 Nov fall rather than an observed slowdown), set the ASH good-side move to +0.2, and labelled the early-2028 AXemplify date an estimate."
+ },
+ "spending": {
+  "date": "2026-12-22",
+  "checked": true,
+  "annualUSDm": 228,
+  "annualBasis": "$228M a year, from the tracker's cost calculator, by the README's rule for companies with drugs on the market. Revenue on the same basis as the lines, $323.7M a year: Revuforj $242.8M (Q3 2026 x 4) and Niktimvo $80.9M (30% of $269.6M). Costs $466M: the 2026 guidance of about $400M for research, selling and overhead, plus about $50M of stock compensation, plus $16M of cost of sales (Q3 x 4 without the one-off $10.0M AbbVie milestone). Operating result -$142M. At today's sales the model credits $146M of profit before tax and charges $91M of trials in the next twelve months, so $197M a year is not charged. Contingent milestones ($30M to AbbVie and $5M to UCB) are left out of that trial figure, because they are not in the company's costs. The gap is then followed along Revuforj's relapsed path behind the level peak ($400M by 2029; see that line) and along the model's own sales for Niktimvo: the level $350M stands for sales lost after 2031 and would understate sales in these five years. On that path the gap is $197M in 2026, $218M in 2027, $201M in 2028, $193M in 2029, $209M in 2030, $276M in 2031 with costs flat (present value $849M) and $197M in 2026, $224M in 2027, $219M in 2028, $222M in 2029, $249M in 2030, $328M in 2031 with costs growing 3% a year ($950M). It rises in 2031 because the model stops charging the AML trials at launch while the cost base is held. The midpoint, $899M, is $228M a year, $9.59 a share. The first-line deduction itself begins in 2031 and would add about $1M a year, inside the rounding of this method; it is not added. Followed along the level peak, as the rule is worded, the calculator gives $245M a year and the value after costs would be $4.69. The guided year is used, as in the tracker's other records of companies that guide their costs. The Q3 rate gives nearly the same: $461M of costs and $223M a year. Without stock compensation $177M, $7.54 a share after costs. 20% more or less: $3.48 and $7.31. Interest and Royalty Pharma are not in it; they are in debt. A profit on the first-line uses inside five years is not set against it, as the rule has it.",
+  "untilYear": 2031.9,
+  "untilBasis": "The five-year limit from the valuation date. Revuforj, the largest marketed drug, keeps exclusivity to 2038.9, and the gap is still open at the limit in both cases, so the charge stops by rule and not because the company has closed it. Charged at the same rate to 2036.9 the value after costs would be -$0.41.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. On the cash schedule in the value case, which follows the same relapsed path as the yearly figure, cash is lowest at $249M at the end of 2031, after the convertible notes are repaid; with costs growing 3% a year it is $79M. The company says its resources take it to profitability, with no date. On the level peak the schedule would end 2031 at $76M, or -$93M with growing costs, and with Revuforj peaking at $300M at -$115M or -$285M: in the cases below zero the notes would need refinancing or new shares. New shares sold at today's price would not lower the value after costs, so no raise is the cautious entry for that figure.",
+  "_method": "Worked out on 2026-12-22 by the rule in README, \"Stress test and value after costs\" (cost estimates for companies with drugs on the market): the gap between what the company spends, stock compensation counted and one-off items left out, and what the model charges, followed along the model's sales (for Revuforj the relapsed path behind its level peak, as the basis explains) with the cost base flat and growing 3% a year, midpoint taken, for five years at most. Until this review the record had no such block and its value after costs came from the hand-built case of 29 Nov 2026.",
+  "_checkNote": "Second check, 22 Dec 2026. The calculator was run again on the reviewed lines. The yearly figure stays at $228M. Niktimvo's booked share is now 30% of sales, so revenue on the lines' basis is $323.7M a year and not $329.1M; from 2028 the model credits less profit by the same sum, so the gap moves only in 2026 and 2027, by about $2M a year. The check also lowered Revuforj's relapsed peak to a level $350M that stands for sales lost after 2031; the gap is followed along the path behind that level ($400M by 2029), because the level would understate sales inside the five years. As the rule is worded, on the level peak, the calculator gives $245M a year and $4.69 after costs. Checked and kept: the cost base ($400M guided, $50M of stock compensation, $16M of cost of sales; the third quarter x 4 gives $461M and nine months at a yearly rate $439M), the one-off $10.0M milestone left out here and counted in debt, the trials the model charges ($300M and $41M) taken off once, contingent milestones kept out, and the five-year limit, with the gap still open in 2031 in both cases. The raise was rebuilt on a cash schedule: no shortfall to the end of 2031 with the notes repaid ($249M left, $79M with costs growing 3% a year). Not confirmed: any guidance for 2027; research, selling and overhead before stock compensation were $275.9M in nine months, so the guided $400M needs about $124M in the fourth quarter against $95.9M in the third."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-22",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "revumenib-frontline-aml",
+  "drug": "revumenib (Revuforj)",
+  "indication": "Newly diagnosed AML with an NPM1 mutation or KMT2A rearrangement",
+  "evidence": "With azacitidine and venetoclax, complete remission in 44 of 66 older NPM1 patients (67%) and two-year survival of 67% at the chosen dose. With intensive chemotherapy, composite remission in 34 of 36. All open label, with no control arm.",
+  "vsStandard": "The company sets its survival data beside a historical 18 months for azacitidine and venetoclax in NPM1 disease. That is not a randomised comparison. Ziftomenib and bleximenib show combination data of the same kind.",
+  "mechanism": "Menin inhibition is proven in relapsed disease by two approved drugs.",
+  "path": "Two placebo-controlled Phase 3 trials recruiting; registry completion June and December 2029; launch about late 2030 (my estimate).",
+  "risk": "Standard treatment already gives high remission rates, and Kura guides to a result in 2028.",
+  "provesIt": {
+   "event": "REVEAL-ND, registry primary completion (no company date)",
+   "date": "2029-06-15"
+  }
  }
 }
