@@ -5,65 +5,53 @@
  "hq": "Durham, North Carolina",
  "website": "https://www.biocryst.com",
  "status": "independent",
- "statusNote": "No sale of BioCryst is pending. The EDGAR 8-K list shows nothing after 4 Nov 2026 (earnings), and the StockTitan and finviz headline lists through 27 Nov 2026 show no deal. BioCryst is the acquirer: it closed the Astria Therapeutics merger on 23 Jan 2026 (0.59 BCRX share plus $8.55 cash per Astria share; total purchase price $874.3M per the 10-Q, including $14.0M of transaction costs).",
- "profile": "commercial_stage",
- "oneLiner": "Durham-based rare-disease company that sells ORLADEYO, an oral once-daily preventive for hereditary angioedema (HAE), and is running the Phase 3 trial of navenibart, a long-acting injectable antibody for the same disease.",
- "whyOnList": "The stock is $7.61, 32% below its 52-week high of $11.22 and 63% below the $20.45 mean analyst target after rival Pharvaris reported oral HAE prevention data in September 2026. The next 18 months hold 2027 ORLADEYO guidance (late Feb 2027), two competitor FDA decisions (10 Mar and 23 Apr 2027) and the navenibart Phase 3 readout (Q3 2027). At my inputs the model value is only about 10% above the price, so the screen flag reflects analyst targets more than a large model discount.",
+ "statusNote": "No sale of BioCryst is pending. The SEC filing list to 23 Dec 2026 shows no deal, offering or 8-K after the results of 4 Nov 2026. BioCryst was the buyer in its last deal: it closed the purchase of Astria Therapeutics, which brought navenibart, on 23 Jan 2026.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Rare-disease company that sells ORLADEYO, a once-daily capsule that prevents attacks of hereditary angioedema (HAE), and is running the Phase 3 trial of navenibart, an injection given every three or six months for the same disease.",
+ "whyOnList": "At $7.10 (23 Dec 2026) the market value is $1,943M on 273.6M diluted shares, or $2,353M with $785.2M of debt and royalties owed less $375.0M of cash. The shares are 37% below the 52-week high of $11.22: a rival pill with stronger trial results reported on 8 Sep 2026. The model gives $5.54 a share (-22.0%) and $2.64 (-62.8%) after costs the drug lines do not charge. Next: 2027 guidance in late February, two FDA decisions on rivals (10 March and 23 April 2027) and navenibart's Phase 3 result in the third quarter of 2027.",
  "therapeuticAreas": [
   "Hereditary angioedema",
   "Rare disease",
   "Immunology"
  ],
  "market": {
-  "price": 7.61,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 1958.1,
-  "sharesBasicM": 257.3,
-  "sharesDilutedM": 268.3,
-  "sharesNote": "Basic: 257,299,269 shares on the 10-Q cover at 30 Oct 2026 (256.118M at 30 Sep 2026). Diluted adds about 11.0M for unvested RSUs (12.17M outstanding) and in-the-money options (36.43M outstanding at $7.89 Incentive Plan and $8.59 Inducement Plan weighted average strikes) by the treasury method at $7.61. This is my estimate, calibrated to the 10-Q EPS test, which added 11.99M dilutive shares at the Q3 average price. The draft counted RSUs in full plus 4.6M options (16.8M), which overstated dilution. No pre-funded warrants or convertible notes. Cash excludes any financing since 30 Sep: none found in the 8-K list or headlines. Prior-quarter weighted diluted shares were 267.6M.",
-  "cashUSDm": 375,
+  "price": 7.1,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 1826.8,
+  "sharesBasicM": 257.299,
+  "sharesDilutedM": 273.6,
+  "sharesNote": "Basic: 257,299,269 shares at 30 Oct 2026 (10-Q cover). Added: 12.172M restricted stock units at 30 Sep 2026, counted in full; 0.630M units granted to five officers in December (Form 4 summaries, secondary); and 3.5M net from options, my allowance. Sum 273.6M. The 36.434M options have average prices of $7.89 and $8.59, above the share price, and no price bands were found. In the third quarter 16.519M of them were out of the money. I take 14M in the money today at an average of about $5.30 (my assumption): 14 x (1 - 5.30 / 7.10) = 3.5M. No warrants, preferred shares or convertible notes. The old record had 268.3M, with the units cut down as the accounts do for earnings per share; on that count $5.65 ($2.70 after costs).",
+  "cashUSDm": 375.0,
   "cashDate": "2026-09-30",
-  "debtUSDm": 821.7,
-  "debtNote": "Blackstone secured term loan $400.0M face (carrying $395.6M; matures 23 Jan 2031; three-month SOFR with a 1.75% floor plus 4.50%; up to $150M more by mutual agreement) plus royalty financing obligations to RPI and OMERS at $421.7M carrying value (face not disclosed). Leases excluded. No convertible notes. The loan has a minimum liquidity covenant; amount not found (unverified). stockanalysis shows total debt $828.2M including leases.",
-  "quarterlyOpexUSDm": 127,
-  "runwayGuidance": "10-Q: resources at 30 Sep 2026 are expected to fund operations for at least the next 12 months. Q3 2026 cash flow was positive (9M operating cash flow $75.5M). On the Q2 call the CFO said BioCryst is cash-generating and does not need large capital raises to fund business development or R&D.",
+  "cashNote": "Cash $96.971M plus short-term investments $278.027M = $374.998M (10-Q). No financing or deal payment since then was found. Ordinary cash flow since September is not counted. Left out: restricted cash of $1.5M, and about $8M of closure and severance pay still owed.",
+  "debtUSDm": 785.2,
+  "debtNote": "$785.2M in four parts. (1) Blackstone loan at face, $400.0M: due 23 Jan 2031, interest only, three-month SOFR (floor 1.75%) plus 4.50%; a cash floor applies but its size is blacked out. (2) OMERS royalty, $104.3M: its payments stop at 155% of the $150M it paid, $232.5M, of which $128.2M was paid or payable at 30 Sep 2026. (3) Royalty Pharma (RPI), $263.5M: my present value at 9% of its two royalties (9.5% of direct sales to $350M, 4.5% from there to $550M, nothing above) on this model's Orladeyo sales; no cap or end date is stated. (4) $17.4M of royalties for the third quarter, paid in the fourth. The accounts carry the royalty financing at $421.7M, or $821.7M with the loan; at that figure $5.41 ($2.51 after costs). The royalties are therefore not taken off Orladeyo's margin. Royalties on European sales are left out on both sides, because the buyer of that business pays BioCryst the same amount. When OMERS is paid off, about the first half of 2029 on my arithmetic, some $41M a year is freed; counting only the amount left already gives the value of that. The $104.3M is not discounted, and part of it will be met by what the European buyer passes through, so it is on the cautious side. Leases ($10.9M) are left out.",
+  "quarterlyOpexUSDm": 127.0,
+  "runwayGuidance": "10-Q (4 Nov 2026): resources at 30 Sep 2026 will be sufficient to fund operations for at least the next 12 months. Operations brought in $75.5M in nine months, including the $70M received from Neopharmed. 2026 guidance: ORLADEYO $625M to $645M, total revenue $715M to $730M, costs before stock pay and one-off items $415M to $425M. No 2027 figures; the finance chief expects costs to fall further in 2027 (call transcript).",
   "ltmRevenueUSDm": 961.5,
-  "consensusPriceTargetUSD": 20.45,
-  "analystRatingSummary": "7 Strong Buy, 2 Buy, 2 Hold (11 analysts); mean target $20.45, median $17, range $11 to $32 per stockanalysis.com, Nov 2026 (finviz shows 7 Buy, 4 Hold and a $19.30 mean). RBC cut to Sector Perform with an $11 target on 2026.09.10 and kept it on 5 Nov."
+  "consensusPriceTargetUSD": 20.55,
+  "analystRatingSummary": "11 analysts (stockanalysis.com, updated 17 Dec 2026, secondary): 7 strong buy, 2 buy, 2 hold; mean target $20.55, median $17, range $11 to $32. Average revenue estimates: $719.6M for 2026 and $724.7M for 2027. Reported revenue for the last twelve months ($961.5M) holds about $298M of one-off licence income."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "No priority review vouchers or listed equity stakes found. BCX17725 (Netherton syndrome, Phase 1) is left out of the model. European ORLADEYO payments from Neopharmed's Irish affiliate ($7.2M in 9M 2026) only reimburse BioCryst's RPI and OMERS royalties on European sales, so they carry no extra value.",
+ "otherAssetsNote": "None. The buyer of the European business owes up to $14.0M if sales marks are met by the end of 2032; not counted. Navenibart's partner milestones are in its line. Not valued: tax losses and credits. At 31 Dec 2025 the annual report shows federal losses of $351.3M, state losses of $154.6M and credits of $99.8M, all reserved, with limits after ownership changes possible. The model taxes profit at 21%; BioCryst pays little tax today. RAPIVAB (peramivir, for flu) is not reported apart; its sales look like about $1M a year outside government orders and are not valued.",
  "thesis": {
   "bull": [
-   "ORLADEYO is on track for $625M to $645M in 2026 (Q3 $174.8M, up 10%, up 24% excluding Europe), and the company is cash-flow positive after $33.7M of Q3 royalty financing payments.",
-   "ALPHA-ORBIT tests a validated mechanism: plasma kallikrein inhibition worked for lanadelumab, and garadacimab (factor XIIa) cut attacks about 87% versus placebo. Open-label navenibart data show an 86% mean attack reduction in Phase 1b/2 and 90% to 92% in the ALPHA-SOLAR extension.",
-   "Dosing every 6 months would differentiate navenibart in a market where rivals dose every 2 to 8 weeks or daily.",
-   "Non-GAAP operating margin was 48% in Q3 and 2026 non-GAAP opex guidance was cut to $415M to $425M; the Birmingham closure and discovery wind-down add $30M to $35M of annualized savings.",
-   "Six ORLADEYO patents expiring in 2035 are not challenged by Annora; the four challenged patents expire in 2039, so generic entry looks distant."
+   "Orladeyo sold $481.4M in nine months of 2026, and the company makes a profit from operations: $253.9M before stock pay and one-off items, $55.7M of it from the sale of navenibart's European rights.",
+   "No generic can use the six patents that end in September and October 2035 as they stand: the one known challenger does not dispute them, and its suit over the later patents is stayed until 2031.",
+   "Six preventives that act on this pathway have beaten placebo in Phase 3, and navenibart cut attacks by 86% to 92% in open-label studies, with two to four injections a year.",
+   "If the rival pill failed, Orladeyo's level sales would be about $670M, not $485M: $6.73 ($3.84 after costs).",
+   "OMERS's royalty ends once $104.3M more is paid, which frees about $41M a year from about 2029."
   ],
   "bear": [
-   "Pharvaris' once-daily oral deucrictibant XR cut attacks 83% versus placebo (87% in type 1 and 2) against ORLADEYO's 44% in APeX-2 (different trials), with a US filing in H1 2027; it could take the oral segment from 2028.",
-   "Q3 ORLADEYO revenue included a one-time inventory build at the new specialty pharmacy; unchanged ORLADEYO guidance of $625M to $645M implies Q4 revenue of $144M to $164M, below Q3.",
-   "$822M of debt-like obligations against $375M of cash leaves the equity as a thin residual, and a minimum liquidity covenant limits flexibility.",
-   "Navenibart enters a crowded injectable field (Takhzyro, Andembry, Dawnzera) just as Intellia's one-time gene editing therapy lonvo-z (FDA date 10 Mar 2027) launches.",
-   "Management is hunting for mid-stage rare-disease assets, which risks spending ORLADEYO cash on new projects."
+   "A rival daily pill, deucrictibant, cut attacks by 83% in its trial against 44% on Orladeyo's label (separate trials). Its US filing is due in the first half of 2027.",
+   "Third-quarter sales held a one-time stocking gain in the upper teens of millions of dollars. Without it they were slightly below the second quarter, and the chief executive now speaks of a plateau.",
+   "The company's costs are larger than the drug lines carry: $195M a year more, which takes the value to $2.64.",
+   "Navenibart has no controlled data yet and would be at least the seventh modern preventive; a second drug with the same dosing reports in the second half of 2027.",
+   "$785M is owed to lenders and royalty holders against $375M of cash, and the $400M loan falls due in January 2031, when Orladeyo's sales are falling on this model."
   ],
-  "keyDebate": "Can ORLADEYO hold about $700M of worldwide sales through 2035 against a stronger oral rival and gene editing, while navenibart wins a place in a crowded injectable market, enough to cover $822M of debt-like claims?"
+  "keyDebate": "How much of Orladeyo's base stays when a stronger pill arrives, and can navenibart replace it? The model has the rival taking 40% of patients by 2033 if approved, and navenibart at $270M: $5.54 before the uncharged costs and $2.64 after them, against $7.10."
  },
  "catalysts": [
-  {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "By year-end 2026",
-   "certainty": "guided",
-   "event": "BCX17725 (KLK5 inhibitor, Netherton syndrome) initial Phase 1 Part 4 patient data",
-   "assetId": "",
-   "type": "Phase 1 readout",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "Skin-barrier and biomarker improvement in treated patients with a clean safety profile; the program is outside the model, so any move is sentiment only.",
-   "sourceUrl": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-third-quarter-2026-financial-sn10jlhx8zxh.html"
-  },
   {
    "date": "2027-02-25",
    "windowEnd": "2027-03-05",
@@ -74,60 +62,86 @@
    "type": "Commercial update",
    "importance": "high",
    "posPct": 55,
-   "winLooksLike": "Q4 ORLADEYO at or above $155M and 2027 ORLADEYO guidance at or above about $660M, showing the Q3 inventory build did not hide demand erosion. Consensus 2027 total revenue is $736M.",
-   "sourceUrl": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-full-year-2025-financial-results-and-provides-bw4l20ok8fbb.html"
+   "winLooksLike": "Orladeyo guidance for 2027 at or above about $657M with costs below the 2026 guide of $415M to $425M. The model has $642M; analysts have $724.7M for all revenue (secondary).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882796/000117184326001119/exh_991.htm"
   },
   {
    "date": "2027-03-10",
    "windowEnd": "2027-03-10",
    "dateLabel": "10 Mar 2027",
    "certainty": "fixed",
-   "event": "FDA target action date for Intellia's lonvo-z (one-time CRISPR therapy for HAE; BLA accepted with Priority Review in Sep 2026; no advisory committee planned). Competitor event: posPct is the chance it is delayed or rejected, the outcome favorable to BioCryst.",
+   "event": "FDA decision on Intellia's lonvo-z, a one-time gene-editing treatment for HAE. Rival event: the odds shown are for a delay or rejection, the outcome that helps BioCryst.",
    "assetId": "orladeyo-hae-prophylaxis",
    "type": "FDA decision",
    "importance": "medium",
-   "posPct": 10,
-   "winLooksLike": "A complete response letter or delay. Approval is the base case and adds a one-time cure option for ORLADEYO and navenibart patients; Intellia plans a Q1 2027 launch.",
-   "sourceUrl": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-announces-third-quarter-2026-financial-results-0lw7d0llcqp3.html"
+   "posPct": 15,
+   "winLooksLike": "A rejection or a delay. Approval is the base case and removes some patients from yearly treatment for good.",
+   "sourceUrl": "https://www.hcplive.com/view/lonvo-z-bla-accepted-fda-priority-review-hae"
   },
   {
    "date": "2027-04-01",
    "windowEnd": "2027-06-30",
    "dateLabel": "H1 2027",
    "certainty": "guided",
-   "event": "Pharvaris US NDA submission for deucrictibant XR once-daily prophylaxis, the direct oral rival to ORLADEYO. Competitor event: posPct is the chance the filing slips past H1 2027.",
+   "event": "US filing of Pharvaris's deucrictibant extended-release tablet for prevention, the direct rival to Orladeyo. Rival event: the odds shown are for a slip past the first half of 2027.",
    "assetId": "orladeyo-hae-prophylaxis",
    "type": "Regulatory submission",
    "importance": "medium",
    "posPct": 15,
-   "winLooksLike": "A filing slip beyond mid-2027 pushes the likely approval later into 2028; an on-time filing keeps a 2028 oral competitor in play.",
-   "sourceUrl": "https://www.stocktitan.net/news/PHVS/pharvaris-reports-third-quarter-2026-financial-results-and-provides-kys1vznacslm.html"
+   "winLooksLike": "A slip would push the launch beyond mid-2028, which the model assumes.",
+   "sourceUrl": "https://biospace.com/press-releases/pharvaris-reports-third-quarter-2026-financial-results-and-provides-business-update"
   },
   {
    "date": "2027-04-23",
    "windowEnd": "2027-04-23",
    "dateLabel": "23 Apr 2027",
    "certainty": "fixed",
-   "event": "FDA target action date (PDUFA) for Pharvaris' deucrictibant immediate-release on-demand pill. Competitor event: posPct is the chance it is delayed or rejected, the outcome favorable to BioCryst.",
+   "event": "FDA decision on Pharvaris's deucrictibant capsule for treating attacks. Rival event: the odds shown are for a delay or rejection.",
    "assetId": "orladeyo-hae-prophylaxis",
    "type": "FDA decision",
    "importance": "low",
    "posPct": 10,
-   "winLooksLike": "A delay or rejection weakens Pharvaris' franchise before its prophylaxis filing; approval is the base case and signals FDA comfort with the molecule.",
-   "sourceUrl": "https://www.stocktitan.net/news/PHVS/pharvaris-reports-third-quarter-2026-financial-results-and-provides-kys1vznacslm.html"
+   "winLooksLike": "A delay or rejection would also cloud the prevention tablet, which is the same molecule.",
+   "sourceUrl": "https://biospace.com/press-releases/pharvaris-reports-third-quarter-2026-financial-results-and-provides-business-update"
   },
   {
    "date": "2027-05-05",
    "windowEnd": "2027-05-12",
    "dateLabel": "Early May 2027",
    "certainty": "estimated",
-   "event": "Q1 2027 results: first clean ORLADEYO print after the specialty pharmacy transition and inventory build (date not announced; Q1 2026 came on 6 May)",
+   "event": "Q1 2027 results: the first quarter free of the stocking gain and the change of pharmacy (date not announced; Q1 2026 came on 6 May)",
    "assetId": "orladeyo-hae-prophylaxis",
    "type": "Commercial update",
    "importance": "medium",
    "posPct": 55,
-   "winLooksLike": "ORLADEYO revenue of $150M or more with a stable paid rate near 84% and prescriber additions of at least 60 per month.",
-   "sourceUrl": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-first-quarter-2026-financial-results-and-provides-2h3glav6wpct.html"
+   "winLooksLike": "Orladeyo at $155M or more with 82% or more of patients on paid drug. Early sales each year are held back by insurance renewals.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882796/000117184326003052/exh_991.htm"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027",
+   "certainty": "guided",
+   "event": "Update on BCX17725 in Netherton syndrome: more patients and the dose choice",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 50,
+   "winLooksLike": "Skin scores hold or improve on the 32.4% mean fall seen in nine patients, at a chosen dose. The drug has no value in the model.",
+   "sourceUrl": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-positive-early-clinical-data-from-ongoing-study-of-xkxx1gwjf5pm.html"
+  },
+  {
+   "date": "2027-07-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027",
+   "certainty": "guided",
+   "event": "ADARx's Phase 3 result for onvuzosiran, an RNA-silencing injection given every three or six months, the same dosing as navenibart (101 patients). Rival event: the odds shown are for a weak or late result.",
+   "assetId": "navenibart-hae-prophylaxis",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "A weaker result than navenibart's. A strong one gives doctors a second drug with the same schedule at about the same time.",
+   "sourceUrl": "https://www.biospace.com/press-releases/adarx-completes-enrollment-in-phase-3-clinical-trial-for-onvuzosiran-in-hereditary-angioedema"
   },
   {
    "date": "2027-08-04",
@@ -139,21 +153,21 @@
    "type": "Commercial update",
    "importance": "low",
    "posPct": 55,
-   "winLooksLike": "ORLADEYO revenue at or above $150M with the first pediatric pellet and 12-and-older pellet uptake visible, ahead of the navenibart readout.",
-   "sourceUrl": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-second-quarter-2026-financial-sxg7s6g0hra5.html"
+   "winLooksLike": "Orladeyo at $160M or more, against $158.2M a year earlier.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882796/000117184326005223/exh_991.htm"
   },
   {
    "date": "2027-08-15",
    "windowEnd": "2027-09-30",
    "dateLabel": "Q3 2027",
    "certainty": "guided",
-   "event": "ALPHA-ORBIT Phase 3 topline results for navenibart (6-month primary endpoint and 12-month data; arms dosed every 3 and every 6 months). ClinicalTrials.gov lists primary completion as Dec 2026 (estimated).",
+   "event": "ALPHA-ORBIT Phase 3 result for navenibart, six and twelve months together (157 patients; dosing every three and every six months)",
    "assetId": "navenibart-hae-prophylaxis",
    "type": "Phase 3 readout",
    "importance": "high",
-   "posPct": 75,
-   "winLooksLike": "At least 80% fewer time-normalized attacks than placebo in both the every-3-month and every-6-month arms (p<0.001), in line with Takhzyro and Andembry at about 87%, with no new safety signal.",
-   "sourceUrl": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-third-quarter-2026-financial-sn10jlhx8zxh.html"
+   "posPct": 80,
+   "winLooksLike": "At least 80% fewer attacks than placebo when given every three months, a clear effect when given every six months, and no new safety finding. Rival injections showed 81% to 87%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882796/000117184326007097/exh_991.htm"
   },
   {
    "date": "2027-11-04",
@@ -165,60 +179,60 @@
    "type": "Commercial update",
    "importance": "low",
    "posPct": 55,
-   "winLooksLike": "ORLADEYO revenue stable year over year despite lonvo-z launch, and navenibart BLA timing reaffirmed.",
-   "sourceUrl": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-third-quarter-2026-financial-sn10jlhx8zxh.html"
+   "winLooksLike": "Orladeyo level on the underlying $157M or so of a year earlier, and the date of navenibart's filing confirmed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882796/000117184326007097/exh_991.htm"
   },
   {
    "date": "2027-12-15",
    "windowEnd": "2027-12-31",
    "dateLabel": "By end of 2027",
    "certainty": "guided",
-   "event": "Navenibart US BLA submission (company guided in Feb and May 2026 to support a US filing by the end of 2027; not restated in the Q3 2026 release summary I read)",
+   "event": "US filing of navenibart (company guidance, last given on 6 May 2026; not repeated in the Q2 and Q3 releases)",
    "assetId": "navenibart-hae-prophylaxis",
    "type": "Regulatory submission",
    "importance": "medium",
-   "posPct": 85,
-   "winLooksLike": "BLA submitted by 31 Dec 2027 with a request for Priority Review; a slip into 2028 pushes launch beyond 2029.",
-   "sourceUrl": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-first-quarter-2026-financial-results-and-provides-2h3glav6wpct.html"
+   "posPct": 75,
+   "winLooksLike": "Filing by 31 Dec 2027. The model allows a slip of about a quarter.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882796/000117184326003052/exh_991.htm"
   },
   {
    "date": "2028-02-20",
    "windowEnd": "2028-03-15",
    "dateLabel": "Q1 2028",
    "certainty": "estimated",
-   "event": "FDA acceptance and filing review of the navenibart BLA (about 60 days after submission; my inference)",
+   "event": "FDA acceptance of the navenibart filing (about 60 days after submission; my inference)",
    "assetId": "navenibart-hae-prophylaxis",
    "type": "Regulatory submission",
    "importance": "low",
    "posPct": 90,
-   "winLooksLike": "Acceptance without a refuse-to-file, with a PDUFA date in H2 2028 (Priority Review) or Q4 2028 (standard review).",
-   "sourceUrl": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-first-quarter-2026-financial-results-and-provides-2h3glav6wpct.html"
+   "winLooksLike": "Accepted, with a decision date around the end of 2028.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882796/000117184326003052/exh_991.htm"
   },
   {
    "date": "2028-02-24",
    "windowEnd": "2028-03-03",
    "dateLabel": "Late Feb 2028",
    "certainty": "estimated",
-   "event": "Q4 and full-year 2027 results with 2028 guidance and BLA status (date not announced)",
+   "event": "2027 results and 2028 guidance (date not announced)",
    "assetId": "orladeyo-hae-prophylaxis",
    "type": "Commercial update",
    "importance": "medium",
    "posPct": 55,
-   "winLooksLike": "2027 ORLADEYO sales at or above 2026 with 2028 guidance flat or up despite Intellia's launch.",
-   "sourceUrl": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-full-year-2025-financial-results-and-provides-bw4l20ok8fbb.html"
+   "winLooksLike": "2028 guidance level or up (the model has $653M) before the rival pill launches.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882796/000117184326001119/exh_991.htm"
   },
   {
-   "date": "2028-04-01",
+   "date": "2028-04-15",
    "windowEnd": "2028-06-30",
-   "dateLabel": "H1 2028 (estimated)",
+   "dateLabel": "H1 2028 (est.)",
    "certainty": "estimated",
-   "event": "FDA decision on Pharvaris deucrictibant XR prophylaxis NDA (my inference: filing in H1 2027 plus a 10-month review if the on-demand pill is approved first, or 12 months otherwise; the draft placed this outside the window). Competitor event: posPct is the chance it is delayed or rejected.",
+   "event": "FDA decision on Pharvaris's prevention tablet (an estimate, on the window the tracker's Pharvaris record uses: a filing in the second quarter of 2027 and a review of 10 to 12 months). Rival event: the odds shown are for a delay or rejection.",
    "assetId": "orladeyo-hae-prophylaxis",
    "type": "FDA decision",
    "importance": "medium",
    "posPct": 15,
-   "winLooksLike": "A delay, rejection or narrow label keeps ORLADEYO's oral exclusivity intact; approval at 83% attack reduction is the base case and starts the oral competition the market already fears.",
-   "sourceUrl": "https://www.stocktitan.net/news/PHVS/pharvaris-announces-positive-topline-data-from-chapter-3-pivotal-ptov42j06p7l.html"
+   "winLooksLike": "A delay, a rejection or a narrow label. Approval is the base case; the tracker's Pharvaris record has it at 85%.",
+   "sourceUrl": "https://biospace.com/press-releases/pharvaris-reports-third-quarter-2026-financial-results-and-provides-business-update"
   }
  ],
  "assets": [
@@ -232,90 +246,100 @@
    "target": "Plasma kallikrein",
    "mechanism": "Oral once-daily plasma kallikrein inhibitor that reduces bradykinin production and so the frequency of HAE swelling attacks.",
    "stage": "Approved",
-   "stageDetail": "Approved in the US in December 2020; pediatric pellets for ages 2 to under 12 were approved in December 2025 and their launch began in August 2026; FDA approved 150 mg pellets for ages 12 and older on 21 Oct 2026 (company release); Japan approved pediatric use on 25 Aug 2026. Q3 2026 ORLADEYO revenue was $174.8M and 9M revenue $481.4M.",
-   "designations": "Orphan Drug designation for HAE is not confirmed in the sources I opened (unverified). No other designations found.",
-   "rights": "BioCryst owns it worldwide except Europe, sold to Neopharmed Gentili on 1 Oct 2025 ($243.3M of 2025 license revenue). Europe pays BioCryst only an amount equal to the RPI and OMERS royalties on European sales ($1.3M in Q3 2026, $7.2M in 9M), so Europe adds no margin. Japan: OrphanPacific holds the marketing authorization; terms undisclosed. RPI and OMERS hold tiered royalty rights on ORLADEYO sales, with no royalty due on direct sales above $550M per the 10-K; these are carried as debt.",
+   "stageDetail": "US approval 3 Dec 2020 (capsules, ages 12 and older). Pellets for ages 2 to under 12: approved 11 Dec 2025, on sale since August 2026. Pellets of 150 mg for ages 12 and older: approved in October 2026. Sales: $148.3M, $158.2M and $174.8M in the first three quarters of 2026, the last with a one-time stocking gain.",
+   "designations": "Orphan drug: exclusivity to 3 Dec 2027, or 3 June 2028 with the extension for studies in children (Orange Book).",
+   "rights": "BioCryst sells it in the US. The European business was sold to Neopharmed Gentili on 1 Oct 2025 for $250.0M plus up to $14.0M; its royalties to BioCryst equal what BioCryst owes on those sales. In Japan BioCryst receives 20% of net sales below a threshold and 80% above it. RPI and OMERS hold royalties on sales; they are counted as debt.",
    "econType": "mixed",
-   "netMarginPct": 56,
-   "econNote": "BioCryst books about 93% of end-market sales (the US was about 96% of ORLADEYO revenue in 2026 periods). Europe (about 7%, about $50M a year, my estimate) is a pass-through that earns about zero. Q3 non-GAAP SG&A ($36.0M + $19.1M) plus cost of product sales ($1.6M) was $56.7M, 31% of $180.3M revenue, so about 69% before R&D; less about 9 points for lifecycle R&D and medical affairs gives 60% on owned sales. Blend: 0.93 x 60 + 0.07 x 0 = 55.8, rounded to 56. Royalty financing payments are treated as debt, not subtracted here.",
-   "peakSalesUSDm": 700,
-   "peakSalesBasis": "2026 worldwide end-market sales are about $685M: BioCryst-booked ORLADEYO guidance of $625M to $645M (midpoint $635M) plus about $50M of European sales booked by Neopharmed (my estimate from the 2025 comparison). I use $700M as the 2027 to 2035 plateau average: pediatric and pellet growth and price offset switching to injectables and oral and gene-editing rivals from 2028. Consensus 2027 total revenue is $736M (stockanalysis, summary card); RBC's long-term view is $400M to $450M. The draft used $650M, below 2026 end-market sales.",
-   "currentAnnualSalesUSDm": 699,
+   "netMarginPct": 60,
+   "econNote": "60%, my estimate, before the royalties, which are in debt. Cost of sales 2 (Orladeyo $8.0M on $481.4M in nine months). Sales and marketing 23 ($107.4M on $481.4M, before stock pay). About 15 for its share of head office, medical work and upkeep studies. The tracker's rival records use 54% to 62%. The company as a whole earns less than this line credits; the yearly spending charge makes up the difference. At 55% $5.03 ($2.13 after costs); at 65% $6.05 ($3.16 after costs).",
+   "peakSalesUSDm": 485,
+   "peakSalesBasis": "$485M is a level that stands for a falling path, worked out below; the engine draws a straight line from today's $627M to it in 2033 and holds it to 2035. Sales booked by BioCryst only: European sales, now Neopharmed's, earn it nothing. Start: about 1,600 US patients on the drug (company), a third of the 4,900 on preventive treatment. US sales of about $602M are $376,000 a patient, or about $453,000 for each of the 83% on paid drug; list is about $632,000 a year. Before the rival, average patients go from 1,640 in 2027 to a high of 1,730 in 2029 and 2030 (children, new forms), then ease to 1,590 in 2035 as longer-acting injections and gene editing take some. The rival pill: launch in mid-2028; if approved it takes 2% of Orladeyo's patients in 2028, 10% in 2029, 20% in 2030, 29% in 2031, 36% in 2032 and 40% from 2033, about 660 patients. Why not more: about 60% of starters reach a year and about half five years (company; TD Cowen, secondary), so those who stay are settled. Why not less: new patients replace the ones who leave, and most would start on the stronger pill. Weighted by the 85% odds in the tracker's Pharvaris record, the loss is 34%, about 560 patients. Price is held level. With $25M a year from Japan and other markets, sales are $642M in 2027, $653M in 2028, $565M in 2030 and $434M in 2033. RBC's long-term view is $400M to $450M; TD Cowen's is $600M to $800M or more; the company spoke of $1 billion in June 2026 and of a plateau in November (all secondary). If the rival fails the level is $670M: $6.73 ($3.84 after costs). If it is certain, $455M: $5.35 ($2.46 after costs). If it takes 25% or 60%: $5.98 ($3.08 after costs) or $4.99 ($2.10 after costs). At the old record's $700M $7.01 ($4.11 after costs). A Medicare price is not modelled: the drug is approved for one rare disease only, which the law leaves out (my reading).",
+   "currentAnnualSalesUSDm": 627,
    "launchYear": 2020.9,
-   "yearsToPeak": 4,
-   "loeYear": 2035.5,
-   "loeBasis": "The 10-K says Annora's notice letters challenge four Orange Book patents expiring in 2039 and that six other ORLADEYO patents expiring in 2035 are not challenged; the Delaware suit (filed 10 Mar 2025) is in early stages. I take mid-2035 as US generic entry. The exact month of the 2035 expiry and the draft's statement that the case is stayed until 2031 are unverified (I could not find them in the 10-Q text I could read).",
+   "yearsToPeak": 12.1,
+   "loeYear": 2035.8,
+   "loeBasis": "October 2035. The Orange Book lists five patents to 9 Mar 2035 and one to 7 Apr 2035, each with six months more for studies in children: 9 September and 7 October 2035. The one known generic applicant (Annora) does not dispute these. It disputes four patents that end on 1 Nov 2039 (May 2040 with the extension); six more with the same date were listed in 2026. The 10-Q says the suit is stayed until 2031 and gives no reason. A stay is not a settlement: it sets no entry date and leaves the later patents untested, so nothing after October 2035 is counted. If they held to spring 2040: $6.69 ($3.80 after costs). A new challenger could still attack the 2035 patents; none was found.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Marketed since December 2020; no approval risk. Commercial risk (competition and the Annora patent challenge) sits in peak sales and loeYear.",
-   "keyTrial": "APeX-2 (NCT03485911), Phase 3, n=120 treated (121 randomized: 41 on 110 mg, 40 on 150 mg, 39 on placebo), double-blind, once daily for 24 weeks, HAE type 1 or 2, ages 12 and older.",
-   "efficacy": "150 mg cut the attack rate 44% versus placebo (1.31 versus 2.35 attacks per month; p<0.001); 110 mg cut it 30% (1.65 per month; p=0.024). Real-world switching data at ACAAI in November 2026 (n=78) show 30% fewer angioedema-related visits per patient-year after switching (p=0.039), with no significant change in hospitalizations.",
+   "posRationale": "Approved, so 100%. The risks from rivals are in the sales path and the patent risk in the exclusivity year.",
+   "keyTrial": "APeX-2 (NCT03485911): Phase 3, 121 patients, placebo-controlled, 24 weeks.",
+   "efficacy": "On the US label 150 mg cut attacks by 44.2% against placebo (1.31 against 2.35 per 28 days; 95% CI 23.0 to 59.5; p<0.001); 110 mg by 30.0% (p=0.024). In children the approval rests on adult data, drug levels and a 29-patient open-label study.",
    "safety": "No boxed warning and no contraindications. At 150 mg: abdominal pain 23% (10% placebo), vomiting 15% (3%), diarrhea 15% (0%). Discontinuation for adverse reactions 3% versus 3% on placebo. QTc prolongation was seen in adults above 150 mg once daily.",
-   "evidenceGaps": "Efficacy of 44% is about half that of the injectables (about 87% for lanadelumab and garadacimab in placebo-controlled trials), and no head-to-head data exist. Real-world evidence is retrospective. Durability of the 84% paid rate and the effect of the specialty pharmacy change are untested.",
-   "nextCatalyst": "Q4 and full-year 2026 results with 2027 guidance, late Feb 2027 (estimated; not yet announced).",
-   "competition": "Injectable preventives (Takhzyro from Takeda, Andembry from CSL, Dawnzera from Ionis, plus Haegarda and Cinryze) offer 80%+ attack reductions on dosing every 2 to 8 weeks, and management says some patients are switching away from ORLADEYO. ORLADEYO's edge is being the only approved oral preventive; Pharvaris' deucrictibant XR (83% reduction, US filing H1 2027, decision likely H1 2028 by my inference) and Intellia's one-time lonvo-z (FDA date 10 Mar 2027) both target that edge.",
+   "evidenceGaps": "No head-to-head trial against any rival. How many settled patients would change pill is not known. Paid use fell from 84% to 82% or 83% during the change of pharmacy (call transcripts).",
+   "nextCatalyst": "2026 results and 2027 guidance, late February 2027 (date not announced).",
+   "competition": "On sale: Takhzyro (Takeda), Andembry (CSL), Dawnzera (Ionis; $37M in Q3 2026) and older C1 inhibitors, all injected, with 81% to 87% fewer attacks than placebo for the first three. Coming: deucrictibant (Pharvaris), a daily pill with 83% fewer attacks in Phase 3 and a US filing in the first half of 2027; lonvo-z (Intellia), a one-time treatment with an FDA date of 10 March 2027; onvuzosiran (ADARx).",
    "categoryName": "Hereditary angioedema: long-term prophylaxis",
    "categoryArea": "Rare genetic disease",
-   "categoryComparators": "Takhzyro (lanadelumab; Takeda), Andembry (garadacimab; CSL), Dawnzera (donidalorsen; Ionis), Haegarda and Cinryze (C1-INH; CSL and Takeda), deucrictibant XR (Pharvaris), lonvo-z (Intellia), navenibart (BioCryst)",
+   "categoryComparators": "Takhzyro (lanadelumab; Takeda), Andembry (garadacimab; CSL), Dawnzera (donidalorsen; Ionis), Haegarda (CSL) and Cinryze (Takeda), deucrictibant XR (Pharvaris), lonvo-z (Intellia), onvuzosiran (ADARx), navenibart (BioCryst)",
    "risks": [
-    "Pharvaris' oral deucrictibant XR showed a larger attack reduction in its trial and could be approved in H1 2028.",
-    "Q3 sales included a one-time inventory build at the new specialty pharmacy; implied Q4 revenue is $144M to $164M.",
-    "Annora's generic filing challenges four patents expiring in 2039; six 2035 patents are unchallenged, so the earliest generic entry is uncertain.",
-    "Royalty financing payments ($33.7M in Q3) limit cash conversion until the obligations are paid down."
+    "The rival pill takes more than 40% of patients, or takes them sooner.",
+    "Health plans may prefer a cheaper or stronger drug; paid use is near its 85% goal, so that source of growth is almost used up.",
+    "One pharmacy now dispenses the drug and one manufacturer makes it.",
+    "A new challenge to the 2035 patents."
    ],
    "sources": [
     {
-     "name": "BioCryst 10-Q for Q3 2026 (SEC EDGAR; cover, R2 balance sheet, R4 income statement, R45 revenue, R61 to R67 equity awards)",
+     "name": "BioCryst 10-Q for Q3 2026 (balance sheet, share awards, royalty rates, licences, generic suit)",
      "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026070112/bcrx-20260930.htm",
      "date": "2026.11.04"
     },
     {
-     "name": "BioCryst Q3 2026 results release (StockTitan)",
-     "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-third-quarter-2026-financial-sn10jlhx8zxh.html",
+     "name": "BioCryst Q3 2026 results release",
+     "url": "https://www.sec.gov/Archives/edgar/data/882796/000117184326007097/exh_991.htm",
      "date": "2026.11.04"
     },
     {
-     "name": "ORLADEYO label, DailyMed",
+     "name": "ORLADEYO US label (DailyMed)",
      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3527ece1-e7e0-40b1-b0c5-6baeb0deabeb",
-     "date": "2026.10.28"
+     "date": "2026.10"
     },
     {
-     "name": "BioCryst release: FDA approves ORLADEYO 150 mg pellets for ages 12 and older",
-     "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-announces-u-s-fda-approval-of-orladeyo-150-mg-oral-pellets-m2eyhx1ua8j7.html",
-     "date": "2026.10.21"
+     "name": "FDA Orange Book, ORLADEYO capsules",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=214094&Appl_type=N",
+     "date": "2026.12.23"
     },
     {
-     "name": "BioCryst release: Japan approves pediatric ORLADEYO",
-     "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-announces-approval-of-orladeyo-for-pediatric-hae-patients-nbed4j4jhjf1.html",
-     "date": "2026.08.25"
-    },
-    {
-     "name": "BioCryst release: ACAAI 2026 real-world evidence",
-     "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-presents-new-real-world-evidence-showing-reduced-ue1jdu7kc57c.html",
-     "date": "2026.11.13"
-    },
-    {
-     "name": "J Allergy Clin Immunol: APeX-2 abstract (PubMed 33098856)",
-     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=33098856",
-     "date": "2020.10.21"
-    },
-    {
-     "name": "BioCryst 10-K for 2025 (patents, Annora, royalty terms)",
+     "name": "BioCryst annual report for 2025",
      "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026012240/bcrx-20251231.htm",
      "date": "2026.02.26"
     },
     {
-     "name": "Yahoo Finance: RBC downgrade after Pharvaris data",
+     "name": "ORLADEYO list price disclosure (company)",
+     "url": "https://www.biocryst.com/wp-content/uploads/Connecticut-WAC-Disclosure-ORLADEYO.pdf",
+     "date": "2026.10"
+    },
+    {
+     "name": "BioCryst Q2 2026 call transcript (patients, paid rate, retention)",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/08/12/biocryst-bcrx-q2-2026-earnings-call-transcript/",
+     "date": "2026.08.05"
+    },
+    {
+     "name": "BioCryst Q3 2026 call transcript (stocking gain)",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/biocryst-bcrx-q3-2026-earnings-call-transcript/",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "Jefferies conference transcript (plateau, 1,600 patients)",
+     "url": "https://stockanalysis.com/stocks/bcrx/transcripts/796217-jefferies-global-healthcare-conference/",
+     "date": "2026.11.18"
+    },
+    {
+     "name": "Investing.com: TD Cowen on Orladeyo and navenibart (secondary)",
+     "url": "https://www.investing.com/news/analyst-ratings/td-cowen-initiates-biocryst-stock-with-buy-rating-on-hae-drug-outlook-93CH-4892036",
+     "date": "2026.09.08"
+    },
+    {
+     "name": "Yahoo Finance: RBC downgrade (secondary)",
      "url": "https://finance.yahoo.com/markets/stocks/articles/bcrx-stock-heads-fifth-straight-155242341.html",
      "date": "2026.09.10"
     },
     {
-     "name": "Yahoo Finance: Q2 2026 call summary",
-     "url": "https://finance.yahoo.com/healthcare/articles/biocryst-pharmaceuticals-inc-bcrx-q2-210540664.html",
-     "date": "2026.08.05"
+     "name": "Pharvaris Q3 2026 results",
+     "url": "https://biospace.com/press-releases/pharvaris-reports-third-quarter-2026-financial-results-and-provides-business-update",
+     "date": "2026.11.12"
     }
    ]
   },
@@ -329,257 +353,269 @@
    "target": "Plasma kallikrein",
    "mechanism": "Extended-half-life monoclonal antibody that inhibits plasma kallikrein, dosed by subcutaneous injection every 3 or 6 months.",
    "stage": "Phase 3",
-   "stageDetail": "Pivotal ALPHA-ORBIT (n=157) completed enrollment in June 2026; topline at 6 and 12 months guided to Q3 2027, and BioCryst guided in Feb and May 2026 to support a US filing by the end of 2027. The long-term extension (ORBIT-EXPANSE) is enrolling.",
+   "stageDetail": "ALPHA-ORBIT, the trial meant to support approval, is fully enrolled (157 patients). Results at six and twelve months are due together in the third quarter of 2027, a US filing by the end of 2027 and, by a call summary, approval by late 2028. The long-term study, ORBIT-EXPANSE, is enrolling.",
    "designations": "FDA Fast Track and Orphan Drug; European Commission Orphan Medicinal Product Designation (10-K).",
-   "rights": "BioCryst owns it via the Astria acquisition (closed 23 Jan 2026) except Europe, licensed to an Irish affiliate of Neopharmed Gentili on 4 May 2026 ($70M upfront received, up to $275M milestones, 18% to 30% tiered royalties), and Japan, licensed by Astria to Kaken ($16M upfront received, up to $16M more in milestones, royalties from the mid-teens to 30%).",
+   "rights": "BioCryst owns it through Astria (closed 23 Jan 2026). Europe is licensed to a Neopharmed affiliate ($70M received, up to $275M of milestones, 18% to 30% royalties) and Japan to Kaken ($16M received, up to $16M more, 15% to 30%). No royalty owed was found.",
    "econType": "mixed",
-   "netMarginPct": 54,
-   "econNote": "Assume 80% of end-market sales are US, owned: 62% margin (specialty biologic, slightly below the small-molecule ORLADEYO because of manufacturing cost). Europe and Japan (20%) are royalty-only at about 22% average. Blend: 0.8 x 62 + 0.2 x 22 = 54. The only Ichnos license in the 10-K covers the OX40 program (STAR-0310), not navenibart; no licensor royalty on navenibart found.",
-   "peakSalesUSDm": 750,
-   "peakSalesBasis": "US prophylaxis market of about 5,500 treated patients at about $550K net per year is about $3.0B, growing to about $4B by 2032 (my estimate, not sourced). Navenibart takes about 15% (about $600M) as a late, but twice-yearly, entrant; add about $150M of Europe and Japan partner sales. No company or consensus peak figure found.",
+   "netMarginPct": 52,
+   "econNote": "52% = US $211M of the $270M at 62% plus $59M abroad at a royalty of 18%, the lowest steps of the two licences (18% in Europe, about 15% in Japan), where sales of this size would sit. US 62%: 100 less about 9 to make the antibody, 21 for selling and patient support by the team that sells Orladeyo, and 8 for overhead and follow-up studies, all my estimates. The merger proxy's forecasts imply a gross margin of about 95%, with licence income in it. Development left, $155M: about $50M to finish ALPHA-ORBIT by mid-2027 at the third quarter's $18.0M a quarter, easing as patients finish; about $65M for the long-term study, the injector pen and other work to launch; $26M for filing and first commercial batches; and $13.6M of milestones owed under a research agreement. These are my estimates, and staff cost is in the yearly spending. Milestones, $60M of the $291M that the filings size (up to $275M from Neopharmed for approvals and sales, up to $16M from Kaken for launch and sales). No filing splits either total and the company declined to split them, so the amount is an estimate: what is paid on approval and launch, and little of what is tied to sales, because payments in a deal sized at $275M need far more than $59M a year abroad. The first draft counted $100M with $93M of sales abroad; the second check cut it in step with those sales. With none $5.46 ($2.56 after costs), with $100M $5.59 ($2.70 after costs), with all $5.85 ($2.96 after costs).",
+   "peakSalesUSDm": 270,
+   "peakSalesBasis": "My estimate. US: 10% of the 4,900 patients on preventive treatment, 490 patients, at $430,000 net = $211M. The pool: 7,000 to 7,500 treated patients, 65% to 70% of them on prevention; the same as in the Ionis and Pharvaris records. Why 10%: it would launch in 2029 as about the seventh modern preventive, after three injections already on sale, a one-time treatment and a stronger pill. Its one clear advantage, a dose every three or six months, is shared with onvuzosiran on the same timetable, and the six-month schedule rests on a handful of patients. With every drug approved, the shares in the tracker's other records (Dawnzera 20%, deucrictibant 25%, Orladeyo 20%, the one-time treatment 11%) leave 24% for navenibart and for Takhzyro, Andembry, the C1 inhibitors and onvuzosiran, which treat more than half of the pool today. 10% is half of Dawnzera's share and leaves that group 14%; the first draft's 16% (784 patients) left it 8%. For a larger share: a sales team already in this disease and about 1,600 Orladeyo patients to offer it to; if onvuzosiran failed, about 14% would be within reach on my estimate, which is not counted. Against: no trial against placebo yet. Price: Andembry lists at $685,200 a year; a quarter off, and one patient in six on free drug, gives about $430,000, which is also the Ionis record's figure for Dawnzera. Abroad $59M: about 490 patients at $120,000, cut in step with the US share. Published figures are far higher: Astria's own forecasts in the merger proxy run from $118M in 2029 to $679M in 2035 and $926M in 2041, with no word on whether they are weighted for risk; TD Cowen has 20% of patients and $1 billion (secondary). At 12% of the pool ($325M) $5.81 ($2.92 after costs); at the first draft's 16% ($430M) $6.33 ($3.44 after costs); at the old record's $750M $7.92 ($5.02 after costs); at $1,000M $9.16 ($6.26 after costs). The old record had 5,500 patients at $550,000 and a market growing to $4 billion.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2029,
+   "launchYear": 2029.2,
    "yearsToPeak": 6,
-   "loeYear": 2041,
-   "loeBasis": "12 years of biologic exclusivity from an assumed approval in Q4 2028; no US patents had issued for the program at 31 Dec 2025 (about 12 pending applications across navenibart and the OX40 program).",
-   "remainingDevCostUSDm": 200,
-   "milestonesUSDm": 291,
-   "posNextCatalystPct": 75,
-   "posApprovalPct": 68,
-   "posBaseRatePct": 58,
-   "posRationale": "Phase 3 base rate is about 58%. Raised because lanadelumab and garadacimab reached about 87% attack reductions versus placebo, a donidalorsen antisense also worked, and the open-label Phase 1b/2 showed an 86% mean reduction. Held below the draft's 80% because the Phase 2 was open-label with 29 patients, the every-6-month arm needs durability, and the guide for a Phase 3 after an open-label Phase 2 is lower than for one after a controlled Phase 2. Approval conditional on a positive readout is about 90%.",
-   "keyTrial": "ALPHA-ORBIT (NCT06842823), Phase 3, n=157, randomized, quadruple-masked, placebo-controlled; adults get 600 mg every 3 months, 600 mg then 300 mg every 3 months, 600 mg every 6 months, or placebo; adolescents get one active regimen. Primary endpoint: time-normalized investigator-confirmed attacks over 6 months (Day 1 to 181).",
-   "efficacy": "No Phase 3 data yet. Open-label Phase 1b/2 (n=29, JACI 2026): monthly attacks fell from 2.23 to 0.31, mean reduction 86.3% and median 95.4%. ALPHA-SOLAR open-label long-term data (company, Feb 2026): mean reduction 92% every 3 months and 90% every 6 months, median 97%, up to 24 months.",
-   "safety": "Phase 1b/2: no severe or serious treatment-emergent adverse events and no discontinuations; most common were headache, nasopharyngitis and urinary tract infection. No holds or warnings found.",
-   "evidenceGaps": "No placebo-controlled efficacy yet; the every-6-month arm is the key claim and rests on open-label data; the ALPHA-SOLAR poster at ACAAI on 15 Nov 2026 was not summarized in the pages I read; no head-to-head comparison against lanadelumab or garadacimab; manufacturing comparability status is not disclosed in the pages I read (unverified).",
-   "nextCatalyst": "ALPHA-ORBIT topline, Q3 2027 (guided); BLA submission by end of 2027.",
-   "competition": "Takhzyro (about 87% reduction versus placebo), Andembry and Dawnzera already sell injectables dosed every 2 to 8 weeks; navenibart's pitch is dosing every 3 or 6 months. Pharvaris' oral deucrictibant XR (filing H1 2027) and Intellia's one-time lonvo-z (FDA date 10 Mar 2027) attack the same patients from the convenience side.",
+   "loeYear": 2041.1,
+   "loeBasis": "Twelve years of US protection for a biologic from an approval in early 2029. Patents on the antibody would run to 2042 if granted; none had issued in the US at 31 Dec 2025. With protection to mid-2042 $5.63 ($2.73 after costs).",
+   "remainingDevCostUSDm": 155,
+   "milestonesUSDm": 60,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 72,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 is 60%. Raised to 72%: 80% that the trial works, then 90% for approval. Up, because the target is proven (Takhzyro hits the same enzyme and cut attacks by 87%), and garadacimab, donidalorsen, berotralstat, deucrictibant and lonvo-z all beat placebo in Phase 3; because attacks fell 86% on average in 29 patients and 90% to 92% in the extension; and because the trial, with 157 patients, is larger than those of deucrictibant, lonvo-z and onvuzosiran (80 to 101). Held down, because no navenibart study has had a placebo group for efficacy, dosing every six months rests on a handful of patients, and a first biologic filing by this company can slip. The tracker has deucrictibant at 85% with its Phase 3 already won and onvuzosiran at 65% on three patients. At 60% $5.30 ($2.41 after costs); certain $6.09 ($3.20 after costs); if it fails with its cost paid $4.12 ($1.22 after costs).",
+   "keyTrial": "ALPHA-ORBIT (NCT06842823): Phase 3, 157 patients, randomised, placebo-controlled. Adults: 600 mg every three months, 600 mg then 300 mg every three months, 600 mg every six months, or placebo. Main measure: confirmed attacks from day 1 to day 181.",
+   "efficacy": "Open-label only. ALPHA-STAR (29 patients): attacks fell from 2.23 to 0.31 a month, a mean of 86.3% and a median of 95.4%. ALPHA-SOLAR extension: mean falls of 92% (every three months) and 90% (every six months), up to 24 months.",
+   "safety": "No serious or severe drug-related events and no one stopped for side effects in ALPHA-STAR; four drug-related events, none severe, three of them at the injection site.",
+   "evidenceGaps": "No comparison with placebo or a rival yet. The six-month schedule is the main claim and the least tested. No statement on price, cost to make or the maker was found.",
+   "nextCatalyst": "ALPHA-ORBIT result, third quarter of 2027 (guided).",
+   "competition": "Takhzyro (every two to four weeks), Andembry (monthly) and Dawnzera (every four or eight weeks) are on sale. ADARx's onvuzosiran is an RNA-silencing drug with the same three- and six-month schedule and a Phase 3 result due in the second half of 2027. Lonvo-z is one-time; deucrictibant and Orladeyo are pills.",
    "categoryName": "Hereditary angioedema: long-term prophylaxis",
    "categoryArea": "Rare genetic disease",
-   "categoryComparators": "Takhzyro (lanadelumab; Takeda), Andembry (garadacimab; CSL), Dawnzera (donidalorsen; Ionis), Haegarda and Cinryze (C1-INH; CSL and Takeda), ORLADEYO (BioCryst), deucrictibant XR (Pharvaris), lonvo-z (Intellia)",
+   "categoryComparators": "Takhzyro (lanadelumab; Takeda), Andembry (garadacimab; CSL), Dawnzera (donidalorsen; Ionis), Haegarda (CSL) and Cinryze (Takeda), ORLADEYO (BioCryst), deucrictibant XR (Pharvaris), lonvo-z (Intellia), onvuzosiran (ADARx)",
    "risks": [
-    "Phase 3 could miss on the every-6-month arm even if the every-3-month arm works.",
-    "A crowded field with three approved injectable preventives and oral or gene-editing rivals compresses share and price.",
-    "Biologic manufacturing and BLA timing could slip a launch beyond 2029.",
-    "No issued patents; exclusivity rests on biologic data protection."
+    "The six-month schedule could fall short even if the three-month one works.",
+    "Onvuzosiran could match it at about the same time.",
+    "A crowded market could push prices down.",
+    "No US patent has been granted."
    ],
    "sources": [
     {
-     "name": "ClinicalTrials.gov record NCT06842823 (ALPHA-ORBIT), last updated 2026-06-30",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06842823",
-     "date": "2026.06.30"
+     "name": "ClinicalTrials.gov NCT06842823 (ALPHA-ORBIT)",
+     "url": "https://clinicaltrials.gov/study/NCT06842823",
+     "date": "2026.06"
     },
     {
-     "name": "BioCryst Q1 2026 results (US filing by end of 2027; Neopharmed terms)",
-     "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-first-quarter-2026-financial-results-and-provides-2h3glav6wpct.html",
+     "name": "ALPHA-STAR final results, J Allergy Clin Immunol 2026",
+     "url": "https://doi.org/10.1016/j.jaci.2026.02.034",
+     "date": "2026.05"
+    },
+    {
+     "name": "BioCryst Q3 2026 results release",
+     "url": "https://www.sec.gov/Archives/edgar/data/882796/000117184326007097/exh_991.htm",
+     "date": "2026.11.04"
+    },
+    {
+     "name": "BioCryst Q1 2026 release (filing by end of 2027)",
+     "url": "https://www.sec.gov/Archives/edgar/data/882796/000117184326003052/exh_991.htm",
      "date": "2026.05.06"
     },
     {
-     "name": "BioCryst Q2 2026 results (enrollment complete; Q3 2027 topline; royalties 18% to 30%)",
-     "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-second-quarter-2026-financial-sxg7s6g0hra5.html",
-     "date": "2026.08.05"
-    },
-    {
-     "name": "BioCryst Q3 2026 results (topline Q3 2027 reaffirmed)",
-     "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-third-quarter-2026-financial-sn10jlhx8zxh.html",
+     "name": "BioCryst 10-Q note on licences (Neopharmed, Kaken)",
+     "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026070112/R18.htm",
      "date": "2026.11.04"
     },
     {
-     "name": "BioCryst full-year 2025 results (ALPHA-SOLAR interim data)",
-     "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-full-year-2025-financial-results-and-provides-bw4l20ok8fbb.html",
+     "name": "Astria merger proxy (management forecasts)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1454789/000114036125046047/ny20061309x1_defm14a.htm",
+     "date": "2025.12"
+    },
+    {
+     "name": "Astria annual report for 2024 (patents)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1454789/000141057825000309/atxs-20241231x10k.htm",
+     "date": "2025.03.11"
+    },
+    {
+     "name": "HCPLive: ALPHA-SOLAR at ACAAI 2026",
+     "url": "https://www.hcplive.com/view/navenibart-cuts-hae-attacks-90-percent-banerji",
+     "date": "2026.11.15"
+    },
+    {
+     "name": "Q4 2025 call summary (approval by late 2028; secondary)",
+     "url": "https://finance.yahoo.com/news/biocryst-pharmaceuticals-q4-earnings-call-170634121.html",
      "date": "2026.02.26"
     },
     {
-     "name": "PubMed 42550203 and related: open-label Phase 1b/2 trial of navenibart, J Allergy Clin Immunol",
-     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&id=42550203",
-     "date": "2026.03.05"
+     "name": "Missouri Medicaid brief on Andembry (list price)",
+     "url": "https://dss.mo.gov/sites/mydss/files/media/file/2025/12/6a%20-%20Andembry%20NDFB.docx",
+     "date": "2025.12"
     },
     {
-     "name": "BioCryst 10-K for 2025 (designations, patents, Kaken license)",
-     "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026012240/bcrx-20251231.htm",
-     "date": "2026.02.26"
+     "name": "ADARx: onvuzosiran Phase 3 fully enrolled",
+     "url": "https://www.biospace.com/press-releases/adarx-completes-enrollment-in-phase-3-clinical-trial-for-onvuzosiran-in-hereditary-angioedema",
+     "date": "2026.12.21"
     },
     {
-     "name": "BioCryst 10-Q for Q3 2026 (R40 Astria purchase price; R67 Kaken and Neopharmed terms)",
-     "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026070112/bcrx-20260930.htm",
-     "date": "2026.11.04"
-    },
-    {
-     "name": "Pharvaris CHAPTER-3 topline release",
-     "url": "https://www.stocktitan.net/news/PHVS/pharvaris-announces-positive-topline-data-from-chapter-3-pivotal-ptov42j06p7l.html",
+     "name": "Investing.com: TD Cowen on navenibart (secondary)",
+     "url": "https://www.investing.com/news/analyst-ratings/td-cowen-initiates-biocryst-stock-with-buy-rating-on-hae-drug-outlook-93CH-4892036",
      "date": "2026.09.08"
-    },
-    {
-     "name": "Pharvaris Q3 2026 results (PDUFA 23 Apr 2027; XR NDA H1 2027)",
-     "url": "https://www.stocktitan.net/news/PHVS/pharvaris-reports-third-quarter-2026-financial-results-and-provides-kys1vznacslm.html",
-     "date": "2026.11.12"
-    },
-    {
-     "name": "Intellia Q3 2026 results (lonvo-z PDUFA 10 Mar 2027)",
-     "url": "https://www.stocktitan.net/news/NTLA/intellia-therapeutics-announces-third-quarter-2026-financial-results-0lw7d0llcqp3.html",
-     "date": "2026.11.05"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "BioCryst 10-Q for the quarter ended 30 Sep 2026 (cover, balance sheet, income statement, equity awards via XBRL R pages)",
+   "name": "BioCryst 10-Q for Q3 2026 (balance sheet, share awards, royalty rates, licences, generic suit)",
    "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026070112/bcrx-20260930.htm",
    "date": "2026.11.04"
   },
   {
-   "name": "BioCryst Q3 2026 financial results (press release summary on StockTitan)",
-   "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-third-quarter-2026-financial-sn10jlhx8zxh.html",
+   "name": "BioCryst Q3 2026 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/882796/000117184326007097/exh_991.htm",
    "date": "2026.11.04"
   },
   {
-   "name": "BioCryst 10-K for 2025",
+   "name": "BioCryst Q2 2026 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/882796/000117184326005223/exh_991.htm",
+   "date": "2026.08.05"
+  },
+  {
+   "name": "BioCryst Q1 2026 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/882796/000117184326003052/exh_991.htm",
+   "date": "2026.05.06"
+  },
+  {
+   "name": "BioCryst full-year 2025 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/882796/000117184326001119/exh_991.htm",
+   "date": "2026.02.26"
+  },
+  {
+   "name": "BioCryst annual report for 2025",
    "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026012240/bcrx-20251231.htm",
    "date": "2026.02.26"
   },
   {
-   "name": "BioCryst full-year 2025 results and 2026 guidance",
-   "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-full-year-2025-financial-results-and-provides-bw4l20ok8fbb.html",
-   "date": "2026.02.26"
-  },
-  {
-   "name": "BioCryst Q1 2026 results",
-   "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-first-quarter-2026-financial-results-and-provides-2h3glav6wpct.html",
-   "date": "2026.05.06"
-  },
-  {
-   "name": "BioCryst Q2 2026 results",
-   "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-second-quarter-2026-financial-sxg7s6g0hra5.html",
-   "date": "2026.08.05"
-  },
-  {
-   "name": "BioCryst investor conference notice (Jefferies 18 Nov, Evercore 1 Dec 2026)",
-   "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-to-present-at-upcoming-investor-32wb3oyuxlge.html",
+   "name": "10-Q note on royalty financing",
+   "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026070112/R13.htm",
    "date": "2026.11.04"
   },
   {
-   "name": "stockanalysis.com BCRX analyst forecast",
+   "name": "10-Q note on the secured loan",
+   "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026070112/R14.htm",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "10-Q note on the generic suit",
+   "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026070112/R21.htm",
+   "date": "2026.11.04"
+  },
+  {
+   "name": "SEC filing list",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000882796&type=&dateb=&owner=exclude&count=40",
+   "date": "2026.12.23"
+  },
+  {
+   "name": "BioCryst release on BCX17725 (copy)",
+   "url": "https://www.stocktitan.net/news/BCRX/bio-cryst-reports-positive-early-clinical-data-from-ongoing-study-of-xkxx1gwjf5pm.html",
+   "date": "2026.12.16"
+  },
+  {
+   "name": "Intellia lonvo-z filing accepted (HCPLive)",
+   "url": "https://www.hcplive.com/view/lonvo-z-bla-accepted-fda-priority-review-hae",
+   "date": "2026.09.08"
+  },
+  {
+   "name": "stockanalysis.com analyst figures",
    "url": "https://stockanalysis.com/stocks/bcrx/forecast/",
-   "date": "2026.11.27"
+   "date": "2026.12.17"
   },
   {
-   "name": "stockanalysis.com BCRX statistics (shares, cash, debt, LTM revenue)",
-   "url": "https://stockanalysis.com/stocks/bcrx/statistics/",
-   "date": "2026.11.27"
-  },
-  {
-   "name": "stockanalysis.com BCRX price history",
+   "name": "stockanalysis.com price history",
    "url": "https://stockanalysis.com/stocks/bcrx/history/",
-   "date": "2026.11.27"
+   "date": "2026.12.23"
   },
   {
-   "name": "finviz BCRX quote and headline list",
-   "url": "https://finviz.com/quote.ashx?t=BCRX",
-   "date": "2026.11.27"
-  },
-  {
-   "name": "Yahoo Finance: BCRX worst day after Pharvaris win",
+   "name": "Yahoo Finance: the fall after the Pharvaris result (secondary)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/bcrx-stock-posts-worst-day-232404249.html",
    "date": "2026.09.08"
   },
   {
-   "name": "Yahoo Finance: RBC downgrade",
+   "name": "Yahoo Finance: RBC downgrade (secondary)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/bcrx-stock-heads-fifth-straight-155242341.html",
    "date": "2026.09.10"
-  },
-  {
-   "name": "Yahoo Finance: Q2 2026 call summary",
-   "url": "https://finance.yahoo.com/healthcare/articles/biocryst-pharmaceuticals-inc-bcrx-q2-210540664.html",
-   "date": "2026.08.05"
-  },
-  {
-   "name": "SEC EDGAR 8-K filing list",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BCRX&type=8-K&dateb=&owner=include&count=10",
-   "date": "2026.11.04"
   }
  ],
- "researchNotes": "VALUATION CHECK. The draft read-out was $8.00 per diluted share (+5%). My corrections (ORLADEYO peak $700M and margin 56%, navenibart approval probability 68%, diluted shares 268.3M) scale it to about ORLADEYO $1.88B plus navenibart $0.81B, less $822M debt plus $375M cash, or about $2.24B equity and about $8.4 per diluted share (+10% versus $7.61). This is my scaling of the draft read-out, not a model rerun. It passes the half-to-double check. Risk-weighted navenibart partner milestones (up to $291M, mostly Neopharmed regulatory and sales milestones) may not be in the read-out and would add up to about $0.4 per share. Sensitivity: each $50M of ORLADEYO plateau sales is about $0.55 per share; a failed ALPHA-ORBIT removes about $0.8B (about $3 per share).\n\nGAP TO ANALYSTS. The $20.45 mean target (range $11 to $32; median $17) cannot be reproduced without an ORLADEYO plateau well above $700M through 2035 and a navenibart peak above $1.5B. Consensus 2027 total revenue is $736M (stockanalysis summary card; 2028 and later are behind a paywall, so the draft's 2028 to 2032 consensus figures remain unverified). I did not move inputs toward analyst targets.\n\nERRORS FOUND IN THE DRAFT. (1) Europe is not a royalty-only stream with a 10% rate: BioCryst Ireland pays BioCryst only the amounts BioCryst owes RPI and OMERS on European sales (10-Q), so Europe adds no margin; margin falls from 57% to 56% on a corrected blend. (2) Diluted shares counted RSUs in full plus options, 16.8M; the 10-Q EPS test shows 11.99M dilutive shares at the Q3 average price, so I use about 11.0M at $7.61. (3) ORLADEYO peak of $650M sat below 2026 end-market sales of about $685M and below consensus 2027 revenue; raised to $700M. (4) Navenibart approval probabilities of 80% and 72% were above the stated range for a Phase 3 after an open-label Phase 2; set to 75% and 68%. The rationale also cited three antibodies when only lanadelumab and garadacimab are antibodies (donidalorsen is antisense). (5) The valueCase said a failed ALPHA-ORBIT would leave equity near zero; the draft's own numbers leave about $1.4B. (6) Deucrictibant XR approval was placed outside the window; a 10-month review after an H1 2027 filing puts a decision in H1 2028, so I added it. (7) Q2 2027 and Q3 2027 result dates were missing and were added. (8) Several unverifiable details were removed: the APeX-2 confidence interval and the 58% versus 25% responder figures, a PK comparability study, and a stock fall of more than 20% over five sessions. (9) The navenibart PubMed ID list included an ID that did not appear in the PubMed search; replaced with 42550203. (10) The Phase 1b/2 data were described as every 3 or 6 months dosing; the cohorts were single-dose and day 1 plus day 28 or day 84 regimens, and only ALPHA-SOLAR covers every 3 and every 6 months.\n\nSOURCE CONFLICTS AND UNVERIFIED ITEMS. (a) Q3 revenue split: the press release shows ORLADEYO $174.8M (product sales plus royalties) and license and other $5.5M; the income statement shows product sales $172.3M and license and other $8.0M; the totals both equal $180.3M. I use the press release for ORLADEYO. (b) Annora patents expire in 2039 in the 10-K; the 10-K confirms six unchallenged 2035 patents. The draft's statement that the Delaware case is stayed until 2031 and the exact 2035 expiry month are unverified. (c) The 150 mg pellet approval is dated 21 Oct 2026 by the company release (finviz lists 5 Oct, the DailyMed label version is 28 Oct); I use the release. (d) Analyst ratings: stockanalysis shows 9 Buy and 2 Hold with a $20.45 mean; finviz shows 7 Buy and 4 Hold with $19.30. I use stockanalysis. (e) Options strike distribution and the Europe end-market figure of about $50M are my estimates. (f) Minimum liquidity covenant amount, ATM or shelf usage, 2027 ORLADEYO guidance, ORLADEYO orphan designation and the RPI and OMERS tier rates were not verified; the draft's tier rates (8.75%, 2.75%, 10%, 3%) were not found in the filings I could read. (g) ALPHA-ORBIT primary completion is listed as Dec 2026 on ClinicalTrials.gov while the company guides topline to Q3 2027; I use the company guide. (h) Lonvo-z and deucrictibant dates come from StockTitan copies of company releases.\n\nCLASSIFICATION. commercial_stage (10.5% discount) because the 9M 2026 net loss is $605.5M after a $697.8M Astria in-process R&D charge, although Q2 and Q3 were GAAP-profitable. At 9% the model value would rise about 8%.\n\nLEFT OUT. BCX17725 (Netherton syndrome, Phase 1); STAR-0310 (OX40, discontinued); avoralstat; internal discovery (wound down June 2026); RAPIVAB (small). Annora case milestones: none dated.\n\nCATALYST PROBABILITIES for competitor events (lonvo-z 10 Mar 2027, deucrictibant IR 23 Apr 2027, XR filing H1 2027, XR decision H1 2028) express the chance of the outcome favorable to BioCryst (rejection, delay or slip), not the chance the competitor succeeds.",
+ "researchNotes": "Full review on 23 Dec 2026 of a record first written in November 2026, from three fact files gathered that day (finances; the product on sale; drugs in trials) and a separate check at the source, whose corrections are applied. SEC pages were read through a tool that returns extracts; the 10-Q's management discussion and risk factors could not be opened. A second model then checked the draft (next paragraph).\n\nSecond check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the table of figures a separate checker opened again at the source, the cost calculator and the engine's own sales schedules). Five things changed. (1) Navenibart's US share, 16% to 10% of the 4,900 patients (784 to 490). With every drug approved the draft's shares came to more than the whole pool; 10% is what the shares in the tracker's Ionis and Pharvaris records leave once the older injections and onvuzosiran keep 14% between them, and it is half of Dawnzera's share for a drug that would launch four years later with a rival on the same dosing. Sales abroad were cut in step ($93M to $59M) and the royalty on them set at the lowest steps (22% to 18%), so peak sales go from $430M to $270M and the share kept from 53% to 52%. (2) Partner milestones counted, $100M to $60M of the $291M, in step with the sales abroad; no filing splits them. (3) The rival pill's odds, 82% to 85%, as in the Pharvaris record reviewed the same day: Orladeyo's level sales go from $495M to $485M and the debt, through the royalty, from $786.3M to $785.2M. (4) Yearly spending, run again on the changed Orladeyo line: $193M to $195M. (5) Odds shown for two rival events: a delay or rejection of lonvo-z 10% to 15% (the Intellia record's 85% turned round) and of the rival's prevention tablet 18% to 15% (the Pharvaris record's 85%), with that record's window for the decision, April to June 2028, which is an estimate. The long-term grade moved from the draft's Unproven to Short-lived: most of the value is in an approved drug with a controlled trial, so Unproven does not fit, but the model has that drug shrinking from 2029. Result: model value $6.49 to $5.54 a share, value after costs $3.63 to $2.64, stress test $3.79 to $3.30, stress test after costs $0.92 to $0.40. Kept after testing: cash of $375.0M (the closure pay still owed is an accrual at the balance sheet date and stays out, as working capital does in every record); the debt in four parts, with OMERS's capped royalty counted once, as the $104.3M left, and RPI's at present value on the model's own sales, neither in the margin; 273.6M shares; Orladeyo's patients, price, 60% share kept and October 2035; the 40% of Orladeyo's patients that the rival pill takes, which the Pharvaris record shares; navenibart's 72%, its launch at 2029.2, $155M of cost and 2041.1; the 9% rate; the cost base and the five-year charge; no raise. Not confirmed from a primary source: the split of the $291M of milestones; how many options are in the money (14M at $5.30 is the writer's assumption); whether the 1.2M shares issued in October came from stock units that are also counted in the 12.172M; the size of the stocking gain; and the patient pool, where the company's own count is higher. The second check opened no source beyond the fact files and the checker's table.\n\nWhat the market pays: 273.6M diluted shares x $7.10 = $1,943M, plus $785.2M of debt and royalties owed, less $375.0M of cash = $2,353M. Against that the model has $1,677M for Orladeyo and $248M for navenibart, $1,926M in all, less $792M for spending outside the two lines: $1,134M.\n\nModel check (valuation date 2026.9, 9%, tax 21%): Orladeyo $6.13 a share, navenibart $0.91; drugs $1,926M less $410M of net debt = $1,516M. Model value $5.54 a share (-22.0% against the price); after costs $2.64 (-62.8%); stress test $3.30 (-53.6%); stress test after costs $0.40 (-94.4%). The old record gave $8.33, $7.95, $4.75 and $4.36.\n\nOne market. This record uses the pool of the Ionis and Pharvaris records: about 4,900 US patients on long-term preventive treatment. At $430,000 each that is about $2.1 billion a year. Orladeyo has about 1,600 of them, 33%; the company's own 22% to 23% is a share of all treated patients. Patients out of today's 4,900 in 2033 if each drug is approved, with its odds beside it. The one-time treatment lonvo-z takes 540 out of the pool for good, 11% (odds 85%; the Intellia record has about 200 US patients a year, about 720 by mid-2033, three quarters of them from this pool, as the Pharvaris record works it out). Dawnzera 980, 20% (on sale; the Ionis record). Deucrictibant 1,225, 25% (odds 85%). Orladeyo 990, 20% (on sale; 1,650 if the rival pill fails). Navenibart 490, 10% (odds 72%; reached in 2035). With every drug approved these five take 4,225 patients, 86%, and leave 675, 14%, for Takhzyro, Andembry, the C1 inhibitors and onvuzosiran (65% in the ADARx record) together. Weighted by the odds they take 3,922, 80%, and leave 978, 20%. That last group treats more than half of the pool today, so even these figures need the older injections to lose most of their patients. The first draft gave navenibart 16% and listed Takhzyro at 7%, Andembry at 8%, onvuzosiran at 8% and the C1 inhibitors at 1.5%: with every drug approved that came to 105% of the pool before the one-time treatment and 116% with it. Navenibart gives way: 10%, the figure the Pharvaris record's table reached on its own. The pool may be low: the company's chief executive counts about 5,000 patients on injected prevention alone (conference transcript, secondary), which with Orladeyo's 1,600 would be about 6,600. Every tracker record in this market uses 4,900, so a larger pool would lift them together. Net price a patient: Orladeyo $376,000; Dawnzera, deucrictibant and navenibart $430,000.\n\nThe rival pill. Deucrictibant reported 0.35 attacks per four weeks against 2.06 on placebo. Pharvaris plans to file in the first half of 2027; I assume a launch in mid-2028. If approved it takes 40% of Orladeyo's patients by 2033 (about 660 of 1,650; the Pharvaris record counts about 640 of 1,600), weighted at 85% odds to about 560. That is about half of the 1,225 US patients (25% of the pool) this record allows it; the rest come from injections and new patients. The two records agree on the 40% but not on the way there: this one has about 170 patients gone in 2029 and 350 in 2030, the Pharvaris record's own sales curve about 70 and 230. On that slower curve the level would be $505M: $5.67 ($2.78 after costs). The levels that each case implies: rival fails $670M, base $485M, rival certain $455M.\n\nSensitivities, model value and value after costs, with the yearly spending and the debt held. Orladeyo, the lead drug by value: peak halved $3.88 ($0.98 after costs); it is on sale, so a later launch and base-rate odds do not apply. The model value equals the price at a level of $714M, the value after costs at $1,142M. Navenibart: peak halved $4.87 ($1.97 after costs); a year later $5.38 ($2.48 after costs); at the 60% base rate $5.30 ($2.41 after costs); certain, which is every approval certain here, $6.09 ($3.20 after costs); failed, with its cost paid $4.12 ($1.22 after costs). The model value equals the price at a navenibart peak of $585M, the value after costs at $1,169M. A generous case, Orladeyo level at $700M and navenibart at $1,000M: $10.63 ($7.73 after costs). Discount rate 7.5% $6.09 ($3.10 after costs); 10.5%, the rate for a company that sells at a loss, $5.05 ($2.24 after costs). Yearly spending 20% higher $2.07 after costs, 20% lower $3.22. No raise is modelled; $200M sold at half the share price would give $2.80 after costs.\n\nProfile: profitable_commercial (9%). Before one-off items the company earned $253.9M from operations in nine months of 2026, or about $153M after stock pay and without the $55.7M booked from Neopharmed in the second quarter. The reported nine-month loss of $605.5M comes from the $697.8M charge for the Astria purchase. The old record used 10.5% because of that loss.\n\nCounted once. The royalties owed are in debt and not in Orladeyo's margin, and the calculator's costs leave them out too, as they sit in interest expense. The rival pill is in Orladeyo's sales path only. The generic risk is in the exclusivity year only. Patients who move from Orladeyo to navenibart are inside the one pool. Partner milestones are in navenibart's line; the upfronts already received are not counted again.\n\nText only, no value. BCX17725 for Netherton syndrome, a rare skin disease: on 16 Dec 2026 the company reported that a skin score fell 32.4% on average in nine patients who finished 12 weeks, of 13 enrolled, with no control group; 5 of 9 improved by 30% or more. There is no approved treatment, and the company counts about 1,600 diagnosed US patients. The next update is due in the second half of 2027. It cost $3.8M in the third quarter, which is in the yearly spending. Stopped: avoralstat for diabetic eye disease (first quarter of 2026), STAR-0310 for eczema, and all early research, with the Birmingham laboratory closing by the end of 2026.\n\nThe share price. The shares closed at $7.10 on 23 Dec 2026 (52-week range $6.23 to $11.22). They fell more than 20% over five sessions to 10 September, when the rival pill's result came and RBC cut its long-term Orladeyo view (secondary), and 7.4% on 5 November, the day after the third-quarter results. They closed at $7.16 on 16 December, down 1.2%, on the Netherton data.\n\nAgainst the rest of the tracker. The Pharvaris record, rewritten and reviewed on the same day, uses the same pool, 85% odds, a launch in mid-2028, 1,225 US patients at $430,000 and the same 40% of Orladeyo's patients; its own second check changed none of these, and its table has navenibart at 10%, as here, and Orladeyo at 960 patients where this record has 990. The Ionis record dates navenibart's result to early 2027; the company says the third quarter. The Intellia record's 200 patients a year and 85% are used here. The ADARx record has $700M of peak sales for onvuzosiran, far more than its place in the last group of the table above would give. The first-pass row has Orladeyo at $850M to 2036 and navenibart at $800M from 2028, 60% margins, 267.6M shares and $830M of debt; it says BioCryst sells in Europe, which ended in October 2025.\n\nCorrections to the old record. It said the generic suit was in its early stages and that the stay to 2031 could not be verified; the 10-Q states it. It listed the BCX17725 result as still to come. It found no published navenibart forecast; the merger proxy has one. It left out onvuzosiran and OMERS's cap. It counted all $291M of navenibart milestones and used $821.7M of debt at book value.\n\nNot found or not confirmed at a primary source: the reason for the stay; the size of the loan's cash floor; an end date for RPI's royalties; the split of navenibart's milestones; rivals' net prices; option price bands; 2027 guidance; the size of the patient pool, where the sources differ. From call transcripts or press reports only: the size of the stocking gain, patient counts, paid use, the plateau remark, approval by late 2028 and all analyst figures.",
  "valueCase": {
-  "whyCheap": "The stock fell from a 52-week high of $11.22 (July) to $7.61 mainly because Pharvaris' oral deucrictibant XR showed an 83% attack reduction on 8 Sep 2026 (BCRX fell about 9% that day and declined five straight sessions) and RBC cut its ORLADEYO long-term view to $400M to $450M. A further 7.4% drop followed Q3 results on 5 Nov because ORLADEYO guidance stayed at $625M to $645M despite a one-time inventory build, implying a weaker Q4. About $822M of debt-like claims against $375M of cash leaves the equity thin.",
+  "whyCheap": "The shares closed at $7.10, 37% below the 52-week high. A rival pill's trial result on 8 Sep 2026 did most of it, and a third quarter flattered by a stocking gain did the rest. The market pays $2,353M for the business once debt and royalties owed are added. The model has the two drugs at $1,926M, less $792M for spending outside them: $1,134M. So once all costs are charged the model has $1,219M less than the market pays. The price already assumes a better outcome than this model: Orladeyo level at about $714M, or navenibart at about $585M, before those costs.",
   "marketFears": [
-   "ORLADEYO erodes from 2028 as an oral rival with a larger trial effect launches, and from injectable and one-time therapy switching.",
-   "Q3 sales were lifted by a one-time pharmacy inventory build, and Q4 will fall to $144M to $164M.",
-   "Navenibart arrives late into a crowded injectable market and could miss on the every-6-month arm.",
-   "Leverage and royalty financing limit flexibility, and management wants to buy mid-stage assets."
+   "Pharvaris's pill takes Orladeyo's patients from 2028",
+   "Orladeyo has stopped growing",
+   "Navenibart arrives late in a full market, or its six-month dosing falls short",
+   "A one-time gene-editing treatment removes patients for good",
+   "Debt and royalties stand ahead of shareholders"
   ],
   "closesGap": [
    {
-    "event": "Q4 2026 results and first 2027 ORLADEYO guidance",
+    "event": "2026 results and first 2027 guidance (my estimate of the date)",
     "date": "2027-02-25"
    },
    {
-    "event": "FDA decision on Intellia's lonvo-z (one-time HAE therapy)",
+    "event": "FDA decision on Intellia's lonvo-z",
     "date": "2027-03-10"
    },
    {
-    "event": "FDA decision on Pharvaris deucrictibant immediate-release pill",
-    "date": "2027-04-23"
+    "event": "Pharvaris files its prevention tablet in the US (end of the guided window)",
+    "date": "2027-06-30"
    },
    {
-    "event": "ALPHA-ORBIT navenibart Phase 3 topline",
-    "date": "2027-08-15"
+    "event": "Navenibart Phase 3 result (end of the guided window)",
+    "date": "2027-09-30"
    },
    {
-    "event": "Navenibart BLA submission",
-    "date": "2027-12-15"
+    "event": "ADARx's onvuzosiran Phase 3 result (end of the guided window)",
+    "date": "2027-12-31"
    }
   ],
   "trapRisks": [
-   "ORLADEYO plateau falls below $500M if deucrictibant XR launches in 2028 with a strong label and payers prefer it.",
-   "Cash is redirected to acquisitions of mid-stage assets rather than debt paydown or the navenibart launch.",
-   "A weak ALPHA-ORBIT result (below 75% attack reduction or a failed every-6-month arm) removes about $0.8B of value, leaving equity near $1.4B, or about $5.3 per diluted share.",
-   "A raise at a low price: a $200M equity offering at $7.61 would add about 26M shares (about 10% dilution), and the $400M term loan floats at SOFR plus 4.5% with a minimum liquidity covenant."
+   "Navenibart fails: $4.12 ($1.22 after costs).",
+   "The rival pill takes 60% of patients, not 40%: $4.99 ($2.10 after costs).",
+   "Costs outside the drug lines run ten years, not five: $0.76 after costs.",
+   "Cash goes to buying another drug, as it did with Astria in January 2026.",
+   "The $400M loan falls due in January 2031."
   ],
-  "financing": "The company is cash-flow positive (9M operating cash flow $75.5M; Q3 positive after $33.7M of royalty financing payments), so runway is not a constraint (10-Q: sufficient for at least 12 months; no going-concern language found). The $400M Blackstone loan matures Jan 2031 and is interest-only; I estimate about $8M a quarter of cash interest (unverified). No financing need is disclosed and management says no large raise is required. Dilution risk comes from deals: at $7.61, each $100M of new equity is about 13M shares (5% of basic).",
+  "financing": "No need for new shares on this model. Operations brought in $75.5M in nine months, $70M of it the Neopharmed payment. On the schedule in the spending note cash is about $855M at the end of 2030 and $455M after the $400M loan is repaid in January 2031. The company says its cash lasts at least twelve months. A purchase of a drug would change this.",
   "verdict": "Not cheap on closer look",
-  "verdictReason": "At my inputs the equity is worth about $8.4 per diluted share, only about 10% above the $7.61 price, so the price already reflects the debt load and the ORLADEYO competition. Most of the gap to the $20 analyst target comes from analysts assuming a larger ORLADEYO plateau and a bigger navenibart peak than I can support."
+  "verdictReason": "The model gives $5.54 a share against $7.10 (-22.0%), $2.64 after costs (-62.8%), $3.30 under the stress test (-53.6%) and $0.40 with both (-94.4%). The price is above all four. Two changes did it: navenibart's sales are now set inside one shared count of patients, and Orladeyo's path carries the loss to the rival pill. At $700M for Orladeyo and $1,000M for navenibart the value would be $10.63 ($7.73 after costs)."
  },
  "_verified": true,
  "longTermAssets": {
-  "grade": "Solid",
+  "grade": "Short-lived",
   "anchorAsset": "berotralstat (ORLADEYO)",
-  "reason": "ORLADEYO is an approved oral HAE preventive with about $699M of sales, a 56% pre-tax keep rate and exclusivity expected to last to 2035.5 (six 2035 patents are unchallenged, the four patents Annora challenges run to 2039), with navenibart (Phase 3, 68% approval chance, biologic exclusivity to 2041, no issued patents) as an unproven second leg. The clear weakness is that value rests mostly on one product that is not best in class (44% attack reduction versus 80%+ for injectables and 83% for Pharvaris' oral deucrictibant XR) and navenibart has only open-label Phase 2 data in 29 patients, with $822M of debt-like claims against $375M of cash.",
-  "exclusivityThrough": "2035",
+  "reason": "Short-lived, set by the second check; the first draft had Unproven and the old record Solid. Most of the value is in Orladeyo, an approved drug with a controlled trial, six years of sales and patents to October 2035 that no one is known to dispute, so the value does not rest on unproven assets. But its 44% cut in attacks is about half that of its rivals, its growth has stalled, a stronger pill is likely from 2028, and the model has its sales down by about 31% by 2033: the main asset shrinks inside the ten years. What follows it is navenibart, which has no controlled data and no granted US patent. A good Phase 3 result in 2027, or a failure of the rival pill, would move the grade up.",
+  "exclusivityThrough": "October 2035 (Orladeyo); early 2041 for navenibart if approved",
   "threats": [
-   "Pharvaris' once-daily oral deucrictibant XR (83% attack reduction, US filing H1 2027) could take the oral preventive segment from about 2028 and push ORLADEYO's roughly $700M plateau toward RBC's $400M to $450M long-term view, while management already sees patients switching to injectables.",
-   "Injectable preventives (Takhzyro, Andembry, Dawnzera) and Intellia's one-time gene editing therapy lonvo-z are already taking patients and will crowd navenibart's launch, which has only open-label Phase 2 data and no issued patents.",
-   "The Annora generic suit (Delaware, early stage) leaves the earliest generic entry uncertain, and $822M of debt-like claims with a minimum liquidity covenant leave little room to absorb a sales miss."
+   "Deucrictibant, a daily pill with 83% fewer attacks in Phase 3, from about 2028",
+   "Longer-acting injections and the one-time treatment lonvo-z",
+   "The later Orladeyo patents (2039) are under a stayed challenge, so nothing after 2035 is safe"
   ],
   "checked": true
  },
  "spending": {
-  "date": "2026-11-29",
+  "date": "2026-12-23",
   "checked": true,
-  "annualUSDm": 45,
-  "annualBasis": "The record has no G&A versus R&D split. Total SG&A is already inside the 56% ORLADEYO margin (Q3 non-GAAP SG&A plus cost of product $56.7M, 31% of $180.3M revenue, plus 9 points of R&D), so G&A is not added separately. Q3 non-GAAP cost is about $94M a quarter (48% margin), about $375M a year, against model cover of about $260M (40% of $651M owned sales) plus $95M of navenibart development, about $355M. The gap is about $20M at the Q3 run-rate and about $65M at the $415M to $425M 2026 guidance. I take about $30M of that, since the discovery wind-down (June) and Birmingham savings are largely in Q3 already, plus about $15M a year for the 2027 to 2028 navenibart selling build (launch margins only start in 2029) and the BCX17725 Phase 1 program (neither sized in the record, so assumed). Stock compensation (non-cash) and interest are not added, because the model subtracts the debt itself.",
-  "untilYear": 2029.5,
-  "untilBasis": "The model launches navenibart in 2029 and steps its margin up 40%, 60% and 80% from then, which covers launch costs, and ORLADEYO already makes the company cash-positive (9M operating cash flow +$75.5M), so I stop half a year after launch, not at launch plus two years.",
+  "annualUSDm": 195,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator. Costs $446.7M: the middle of 2026 guidance, $420M before stock pay and one-off items, plus $59.2M of stock pay (nine months of 2026 plus one more quarter), less $32.5M a year of savings, the middle of the $30M to $35M the company gives for closing its Birmingham laboratory. Sales $628M: Orladeyo at the third-quarter rate without the stocking gain, plus $1M of peramivir; licence income is left out. Operating result $181M. The model credits $376M of profit at today's sales and charges $67M of navenibart development over the next twelve months, so $128M a year is not charged. Along the model's sales: 2026 $128M, 2027 $135M, 2028 $143M, 2029 $205M, 2030 $226M, 2031 $234M with costs flat (present value $737M), and 2026 $128M, 2027 $142M, 2028 $161M, 2029 $234M, 2030 $267M, 2031 $287M with costs growing 3% a year ($845M). The midpoint equals $195M a year, $2.90 a share. It rises as Orladeyo's sales fall while costs are held, and again in 2029, when the model stops charging navenibart's development. That last step is hard on the company: by the rule navenibart's own sales are not followed, though its trial cost should end by then. Interest and royalties are not in it; they are in debt. Cross-checks: on third-quarter costs ($432M a year with stock pay) $180M and $2.87 after costs; on the 2026 guide with no savings ($479M) $228M and $2.15; without stock pay $133M and $3.56. The third quarter is the cheapest of the year: guidance leaves $114M to $124M for the fourth, against $93.7M. 20% higher $2.07, 20% lower $3.22.",
+  "untilYear": 2031.9,
+  "untilBasis": "The rule's five-year limit. The gap is still open then in both cases, and Orladeyo's modelled exclusivity ends later. Charged at the same figure to 2036.9 the value after costs would be $0.76.",
   "raiseUSDm": 0,
-  "raiseBasis": "Cash $375M plus positive operating cash flow (Q3 positive even after $33.7M of royalty financing payments); no debt falls due before mid-2029, since the $400M Blackstone loan is interest-only and matures January 2031. Even with higher 2028 spending and ORLADEYO erosion the record supports no net burn to 2029.5, which fits the 10-Q's 12-month runway and the CFO's no-large-raise statement; up to $291M of partner milestones is extra support.",
-  "_checkNote": "Raised annualUSDm from 35 to 45: the colleague netted the $30M to $35M of savings against a guidance-based gap although Q3 already reflects most of them, and charged nothing firm for the 2028 navenibart pre-launch build or BCX17725, which the model's launch margins (from 2029) do not cover. The self-funding year and the zero raise stand."
+  "raiseBasis": "No raise. Cash schedule from $375.0M at 30 Sep 2026: Orladeyo's modelled sales, less costs without stock pay ($387.5M a year, navenibart's development included), $33.7M a year of loan interest, the royalties to RPI and OMERS, and $20M a year of tax (my allowance). Cash at year end: 2026 $409M; 2027 $527M; 2028 $657M; 2029 $773M; 2030 $855M. After the $400M loan is repaid in January 2031: $455M. Navenibart's sales and milestones are not in it. This fits the company's statement that its cash lasts at least twelve months.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record: revenue 628, costs 446.7, stock pay 59.2; share booked 1, cost of sales 1.7% for Orladeyo; end year 2031.9. Navenibart is not on sale, so only its development enters.",
+  "_checkNote": "Second check, 23 Dec 2026: the method, the cost base and the five-year end are kept, and the calculator was run again on the built record after Orladeyo's line changed: $195M a year to 2031.9, where the draft had $193M. Rebuilt by hand from the figures the independent checker confirmed at the source. Costs of $446.7M (420 + 59.2 - 32.5) against $628M of sales leave $181M. The lines charge 40% of Orladeyo's $627M and $67M of navenibart development in twelve months; what the company spends beyond that, less $1M of sales with no line, is the $128M gap. Nothing is charged twice: the calculator takes off what the margin and the development line already charge; royalties and loan interest are on neither side, because the royalties are in debt and the loan is at face; and the guided costs already hold cost of sales. The cost base sits between the rule's letter (the third quarter x 4, $432M, which gives $180M a year) and the 2026 guidance with no savings ($479M, $228M). Guidance implies a fourth quarter about a quarter dearer than the third, so the results due in February will show which holds. The step in 2029, when the model stops charging navenibart's development and the cost base is held, follows the rule and is hard on the company: about $67M a year for the last three years. No raise: operations brought in $75.5M in nine months with $70M from Neopharmed in it and about $41M of one-off Astria costs against it, the schedule in the raise note builds cash every year, and the $400M loan can be repaid from it in January 2031."
  },
  "pipelinePromise": {
-  "date": "2026-11-29",
+  "date": "2026-12-23",
   "checked": true,
   "grade": "Early signal",
   "assetId": "navenibart-hae-prophylaxis",
   "drug": "navenibart",
   "indication": "Prevention of hereditary angioedema attacks, adults and adolescents 12 and older",
-  "evidence": "No controlled result yet: Phase 3 ALPHA-ORBIT (NCT06842823, n=157, randomized, quadruple-masked, placebo-controlled; primary endpoint time-normalized investigator-confirmed attacks over 6 months) completed enrollment in June 2026 and has not read out. The efficacy case is open-label: Phase 1b/2 (n=29) cut monthly attacks from 2.23 to 0.31 (mean 86.3%, median 95.4%), and ALPHA-SOLAR long-term company data show 92% (every 3 months) and 90% (every 6 months) mean reductions.",
-  "vsStandard": "Open-label reductions of 86% to 92% look similar to about 87% versus placebo for Takhzyro and Andembry, and above ORLADEYO's 44% and Pharvaris' oral deucrictibant XR at 83%, but the comparison is uncontrolled and across different trials, with no head-to-head. The pitch is dosing every 3 or 6 months against every 2 to 8 weeks for the injectables.",
-  "mechanism": "Plasma kallikrein inhibition is validated in HAE by approved lanadelumab (Takhzyro), and the pathway by garadacimab (factor XIIa, about 87% versus placebo) and donidalorsen (antisense), so the target is proven; the every-3 and every-6-month antibody format is not.",
-  "path": "Pivotal ALPHA-ORBIT is fully enrolled with FDA Fast Track and Orphan designations (EC orphan too); topline is guided to Q3 2027 and a US filing by end of 2027, but the record shows no controlled Phase 2 and no FDA agreement on the pivotal design or the filing package.",
-  "risk": "The every-6-month arm, the main differentiator, rests on open-label data and could miss or lose durability in the placebo-controlled trial, leaving navenibart a late entrant against three marketed injectables, an oral rival and gene editing.",
+  "evidence": "Open-label data only. In 29 patients attacks fell from 2.23 to 0.31 a month, a mean of 86.3%; in the extension by 92% (every three months) and 90% (every six months). The Phase 3 trial, 157 patients against placebo, is fully enrolled and has not reported.",
+  "vsStandard": "The falls look like the 81% to 87% that Takhzyro, Andembry and Dawnzera showed against placebo, but they are measured against each patient's own past. The advantage is two to four injections a year against 6 to 26.",
+  "mechanism": "Proven: Takhzyro blocks the same enzyme, plasma kallikrein.",
+  "path": "Result in the third quarter of 2027, US filing by the end of 2027, approval by early 2029 on my estimate.",
+  "risk": "Dosing every six months, the main claim, is the least tested; onvuzosiran may offer the same.",
   "provesIt": {
-   "event": "ALPHA-ORBIT Phase 3 topline results (6-month primary endpoint and 12-month data, every-3 and every-6-month arms); the company puts a 75% chance on a good outcome.",
-   "date": "2027-08-15"
-  },
-  "_checkNote": "The grade stays Early signal. Every condition for a higher grade fails: no randomized controlled data exist (Phase 3 unread, Phase 2 was open-label with n=29) and no regulator agreement on the pivotal design or package is recorded. I only tightened text: \"design is set\" and \"regulator has not commented\" now say the record shows no FDA agreement, and the cross-trial comparisons are labelled uncontrolled."
+   "event": "ALPHA-ORBIT Phase 3 result, six and twelve months",
+   "date": "2027-09-30"
+  }
  }
 }

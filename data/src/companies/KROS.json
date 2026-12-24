@@ -1,477 +1,713 @@
 {
- "ticker": "KROS",
- "name": "Keros Therapeutics Inc.",
- "exchange": "Nasdaq",
- "hq": "Lexington, Massachusetts",
- "website": "https://www.kerostx.com",
- "status": "independent",
- "statusNote": "No acquisition, merger or tender offer found in the Nov 2026 8-Ks, the Q3 2026 10-Q or the stocktitan and finviz headline lists through 25 Nov 2026. Keros returned $375M of capital in late 2025 (10,176,595 shares at $17.75 for $180.6M in a private repurchase in Oct 2025, plus 10,950,165 shares at $17.75 for about $194.4M in a Nov 2025 tender offer) and plans to distribute 25% of net cash proceeds received on or before 2028-12-31 to stockholders, so far through two $5M buyback authorizations (Sept and Nov 2026).",
- "profile": "clinical_stage",
- "oneLiner": "Keros develops TGF-beta family ligand-trap proteins: elritercept (licensed to Takeda for anemia in myelodysplastic syndromes and myelofibrosis) and wholly owned rinvatercept (Duchenne muscular dystrophy; an ALS trial is being designed).",
- "whyOnList": "The market cap ($260.6M) sits below pro forma cash of about $279.5M (including the $20M Takeda milestone received in Nov 2026), while Takeda funds three elritercept Phase 3 trials with $1.06B of remaining milestones and low-double-digit to high-teen royalties. The one hard catalyst in the next 18 months is the first open-label rinvatercept Duchenne Phase 2 data (H1 2027), a binary event that could move the stock 20% or more either way.",
- "therapeuticAreas": [
-  "Hematology",
-  "Neuromuscular"
- ],
- "market": {
-  "price": 13.28,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 260.6,
-  "sharesBasicM": 19.624,
-  "sharesDilutedM": 20.3,
-  "sharesNote": "Basic: 19,624,374 shares on the 10-Q cover as of 2026-10-30 (one class, no ADRs); finviz shows 19.83M, which does not match the cover and is not used. Diluted: basic plus 0.572M restricted stock units (572,263 outstanding at 9/30, counted in full) plus about 0.1M estimated in-the-money options (4.38M options carry a $33.90 weighted-average strike, so nearly all are out of the money at $13.28); no warrants, pre-funded warrants or convertibles. Q3 diluted EPS of $0.70 on $14.2M net income implies about 20.2M weighted diluted shares, which supports about 20.3M. Cash: $259.5M at 2026-09-30 plus the $20.0M Takeda milestone received in Nov 2026 (a $20.0M receivable at 9/30) = $279.5M; this is an operating receipt, not a financing, and it is before Q4 burn of about $25M and before open-market buybacks (about $3.4M of the Sept program planned before 2027-02-28 plus the new $5M), whose shares are not removed from the count. No ATM sales in 2026; 4.29M shares were sold under the ATM in earlier years for about $228.6M net.",
-  "cashUSDm": 279.5,
-  "cashDate": "2026-09-30",
-  "debtUSDm": 0,
-  "debtNote": "No borrowings on the 9/30/2026 balance sheet. stockanalysis.com shows $15.1M total debt, which is operating lease liabilities; excluded as not financial debt. Restricted cash of $1.4M is excluded from cash. The 10-Q XBRL tags mention a term loan amendment, but no loan balance appears in the balance sheet text I read (unverified).",
-  "quarterlyOpexUSDm": 27.2,
-  "runwayGuidance": "Nov 16, 2026 8-K: cash, after the November Takeda milestone and the $5M repurchase program, funds operating expenses and capital expenditures \"into 2029\". The Nov 5 10-Q (before the $20M receipt) said \"into the second half of 2028\".",
-  "ltmRevenueUSDm": 40.8,
-  "consensusPriceTargetUSD": 20,
-  "analystRatingSummary": "4 Strong Buy, 3 Hold, 0 Sell (7 analysts); mean target $20, median $19, range $16 to $25; stockanalysis.com / S&P Global, Nov 2026"
- },
- "otherAssetsUSDm": 0,
- "otherAssetsNote": "None. Cibotercept (KER-012) is deprioritized after the TROPOS Phase 2 PAH trial stopped in Jan 2025 on pericardial effusions; no value assigned. Hansoh (Greater China elritercept) royalties and up to $23.5M development and $144M sales milestones are not modelled (small, long-dated).",
- "thesis": {
-  "bull": [
-   "Takeda funds and runs three elritercept Phase 3 trials (RENEW second-line MDS, ELRiSE MDS first-line versus epoetin alfa, ELRiSE MF), so Keros collects tiered royalties of low double digits to high teens plus up to $1.06B of further milestones ($40M development, $280M commercial, $740M sales) with no development spend.",
-   "Phase 2 in lower-risk MDS showed 39.1% transfusion independence of 8 weeks or more in the first 24 weeks (27/69) with a median response duration of 134.1 weeks, and the ligand-trap mechanism is already validated in this disease by Reblozyl; a positive RENEW would put the stock on a royalty-stream footing.",
-   "The balance sheet carries about $279.5M of cash pro forma for the November Takeda milestone, no financial debt and no ATM use in 2026, and management plans to return 25% of Takeda cash received through 2028 to stockholders.",
-   "Rinvatercept Phase 1 in healthy volunteers showed more muscle mass and bone density and less fat mass with no dose-limiting toxicities or serious adverse events, so early DMD body-composition data could re-rate the shares."
+  "ticker": "KROS",
+  "name": "Keros Therapeutics Inc.",
+  "exchange": "Nasdaq",
+  "hq": "Lexington, Massachusetts",
+  "website": "https://www.kerostx.com",
+  "status": "independent",
+  "statusNote": "Independent. No merger, tender offer or open strategic review was found in the SEC filing list to 23 Dec 2026. A review announced in April 2025 ended with $375M returned to holders in October and November 2025 at $17.75 a share (21.1M shares). The rights plan of April 2025 expired in April 2026.",
+  "profile": "clinical_stage",
+  "oneLiner": "Keros makes protein drugs that trap growth signals of the TGF-beta family: elritercept, licensed to Takeda for anemia in two blood cancers, and its own rinvatercept, in a first trial in Duchenne muscular dystrophy.",
+  "whyOnList": "At $11.61 the diluted market value is $238.3M, less than the $277.2M of cash, so the market pays nothing for the drugs (-$38.9M). The model gives them $233.9M: elritercept in MDS $223.7M, in myelofibrosis $33.0M, and rinvatercept in Duchenne -$22.8M after its trial costs. But the spending the model leaves out has a present value of $489.0M, more than all of them. The shares come to $24.90 (+114%) before those costs and $8.47 (-27%) after them. Takeda pays for the three Phase 3 trials; the first reads out about the end of 2028.",
+  "therapeuticAreas": [
+    "Hematology",
+    "Neuromuscular"
   ],
-  "bear": [
-   "Keros owns no elritercept sales: it holds a royalty and milestones, and no elritercept Phase 3 data arrive before the end of 2028 (RENEW primary completion Sept 2028, ELRiSE MDS Apr 2029, ELRiSE MF Dec 2029).",
-   "Rinvatercept DMD data in H1 2027 are open-label and safety-primary; the myostatin class has failed in DMD before (Pfizer domagrozumab Phase 2 terminated in 2018 for lack of efficacy), and a Phase 3 would cost an estimated $150M that Keros does not have.",
-   "Burn of about $25M a quarter spends most of the cash by 2029; a $350M shelf (effective 2026-09-16) and $100M of ATM capacity are in place, and a $150M raise at $13.28 would add about 11.3M shares, a 58% increase.",
-   "ELRiSE MDS compares elritercept with epoetin alfa in ESA-naive patients with a stricter primary endpoint (12 weeks of transfusion independence plus a hemoglobin rise of 1.5 g/dL or more), where Reblozyl already holds a first-line label, and Phase 2 data were single-arm."
-  ],
-  "keyDebate": "Does the market owe anything for a royalty and milestone stream that starts around 2030, given that about $100M a year of cash burn runs ahead of it and a financing is likely before the first elritercept Phase 3 readout?"
- },
- "catalysts": [
-  {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "2H 2026",
-   "certainty": "guided",
-   "event": "Keros plans to engage regulators on the design of a rinvatercept Phase 2 trial in ALS (company guidance in the Nov 2026 presentation and 10-Q; the ALS trial is being designed with Massachusetts General Hospital under the Healey ALS MyMatch program)",
-   "assetId": "",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 70,
-   "winLooksLike": "Company confirms a regulator-agreed ALS Phase 2 design and start timing without needing new financing.",
-   "sourceUrl": "https://www.stocktitan.net/sec-filings/KROS/8-k-keros-therapeutics-inc-reports-material-event-ffb07f240a71.html"
+  "market": {
+    "price": 11.61,
+    "priceDate": "2026-12-23",
+    "marketCapUSDm": 227.8,
+    "sharesBasicM": 19.624,
+    "sharesDilutedM": 20.527,
+    "sharesNote": "Basic: 19,624,374 shares at 30 Oct 2026 (10-Q cover). Diluted 20.527M: plus 572,263 stock units, all counted, and about 0.33M net shares for options by the treasury-stock method. The 4,379,499 options have an average price of $33.90, but a few are very cheap: their intrinsic value was $3.7M at 30 Sep 2026, when the share closed at $11.40, which is 0.32M shares, in line with the 316,990 in the company's own third-quarter count. No warrants or pre-funded warrants. The old record allowed 0.1M for options (20.3M in all). The count fell by a net 206,297 in October 2026, probably buybacks, whose cost is not disclosed; see the cash note. This is the count after the 2025 tender offer (19,543,706 at 31 Dec 2025) and the buybacks to 30 Oct 2026; shares bought since then are not known.",
+    "cashUSDm": 277.2,
+    "cashDate": "2026-09-30",
+    "cashNote": "$259.464M of cash at 30 Sep 2026 (no securities; restricted cash of $1.4M left out) plus the $20.0M Takeda milestone for the first myelofibrosis patient, a receivable at that date and received in November 2026, less about $2.3M for the shares bought back in October = $277.2M. The milestone is counted here once and is not in the milestones below. The October figure is the second check's estimate, not a filed amount: the share count fell by a net 206,297 between 30 Sep and the cover date of 30 Oct, $3.4M of the first $5M buyback was unspent at 30 Sep, and the average close in October was $11.30. The share count used here already has those shares gone, so their cost comes off the cash too; the draft kept the money and took the smaller count ($25.01 a share on that basis). The estimate assumes no shares were issued in October; if some were, more were bought, for at most the $3.4M. Not deducted: spending since September, as in the tracker's other records, and any buybacks after 30 Oct, which are in neither the cash nor the share count. Keros plans to hand holders 25% of net Takeda cash received by 31 Dec 2028. So far that has been two buybacks of up to $5M each (8 Sep and 16 Nov 2026), a quarter of each $20M milestone (the link is my inference). That is money returned to owners, not a cost, so it is not taken off the value; the $6.1M of the two programmes not yet spent after October is in the cash schedule for the raise.",
+    "debtUSDm": 0,
+    "debtNote": "No loan, note or royalty financing at 30 Sep 2026. Operating leases of $15.1M, which data sites show as debt, are left out: the rent is in the yearly spending.",
+    "quarterlyOpexUSDm": 27.2,
+    "runwayGuidance": "16 Nov 2026 (8-K): cash is enough \"into 2029\", counting the November milestone and the buyback. On 5 Nov, before it, the 10-Q said \"into the second half of 2028\". No going-concern doubt.",
+    "ltmRevenueUSDm": 40.8,
+    "consensusPriceTargetUSD": 20,
+    "analystRatingSummary": "StockAnalysis (secondary, November 2026, not re-checked): 7 analysts, average $20, median $19, range $16 to $25. Revenue is the last four quarters; $40.0M of the $40.8M is two one-off Takeda milestones."
   },
-  {
-   "date": "2027-03-04",
-   "windowEnd": "2027-03-20",
-   "dateLabel": "Early Mar 2027",
-   "certainty": "estimated",
-   "event": "FY2026 results and 10-K: year-end cash, 2027 burn, runway wording, buyback progress and any financing or partnering plan (FY2025 results came out around 2026-03-04)",
-   "assetId": "",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 75,
-   "winLooksLike": "Burn stays near $25M a quarter, runway is reiterated into 2029, and the ATM remains unused.",
-   "sourceUrl": "https://finviz.com/news/330161/keros-therapeutics-inc-kros-reports-q4-loss-misses-revenue-estimates"
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Zero. The November milestone is in cash and later ones are on the drug lines. Not valued: elritercept in China, licensed to Hansoh ($23.5M of development and $144.0M of sales milestones, royalties from low double digits to high teens), whose trial entry has not been updated since September 2024; rinvatercept in ALS, still a plan; KER-206 for bone loss, not yet in people; and cibotercept, dropped by Keros after pericardial effusions in January 2025 and now in a 48-patient heart failure trial run by Massachusetts General Hospital. Tax: the engine takes 21% of each line's profit. Past tax losses are not valued: at 31 Dec 2025 the deferred tax asset for loss carryforwards was $35.1M, inside deferred tax assets that carry a valuation allowance of $98.0M (figures tagged in the 10-K for 2025, read on the SEC data page by the second check). A current tax liability of $0.6M was booked at 30 Sep 2026.",
+  "thesis": {
+    "bull": [
+      "Cash of $277.2M is $13.50 a share, above the price, with no debt.",
+      "Takeda pays for three Phase 3 trials and may pay up to $1,060M more in milestones, plus royalties from the low double digits to the high teens.",
+      "Elritercept works by a mechanism already proven in MDS: 39.0% of patients went eight weeks or more without transfusion, for a median of 110.9 weeks.",
+      "Takeda has spoken of $2B to $3B of peak sales; at the low end of that the model value is $33.43 a share."
+    ],
+    "bear": [
+      "Costs that no drug line carries have a present value of $489M, against $234M for the drugs.",
+      "No Phase 3 result is due before about the end of 2028, about when the cash runs low.",
+      "Luspatercept, a close relative, missed a similar Phase 3 in myelofibrosis in June 2026.",
+      "Three drugs of rinvatercept's kind have already stopped in Duchenne.",
+      "Keros controls neither the timing nor the price of elritercept, and Takeda can walk away."
+    ],
+    "keyDebate": "Will management keep spending about $90M a year until royalties start, or keep the cash? With the overhead charged to 2035.5 the shares are worth $8.47; without it $24.90."
   },
-  {
-   "date": "2027-03-31",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
-   "certainty": "guided",
-   "event": "Initial data from the open-label rinvatercept Phase 2 trial in Duchenne muscular dystrophy (late-ambulatory and early non-ambulatory cohorts; the Nov 2026 presentation says about 24 patients, ClinicalTrials.gov says 36)",
-   "assetId": "rinvatercept-duchenne-muscular-dystrophy",
-   "type": "Phase 2 readout",
-   "importance": "high",
-   "posPct": 55,
-   "winLooksLike": "No pericardial, bleeding or telangiectasia events, tolerable hemoglobin rises, and clear lean mass and bone gains by DXA or MRI, with NSAA or PUL stable or improving against expected decline in the early cohorts.",
-   "sourceUrl": "https://www.stocktitan.net/news/KROS/keros-therapeutics-announces-the-first-patient-dosing-in-the-phase-2-r40nqdy1gtq8.html"
-  },
-  {
-   "date": "2027-12-31",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "2H 2027 to H1 2028",
-   "certainty": "estimated",
-   "event": "Larger rinvatercept DMD dataset (24 to 48 week functional endpoints) and Phase 3 path or partnering decision; timing is my estimate, not company guidance (ClinicalTrials.gov lists primary completion 2028-08-26)",
-   "assetId": "rinvatercept-duchenne-muscular-dystrophy",
-   "type": "Phase 2 readout",
-   "importance": "medium",
-   "posPct": 40,
-   "winLooksLike": "Dose-dependent functional benefit on NSAA or PUL versus natural history, plus FDA agreement on a pivotal design.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT07704099"
-  },
-  {
-   "date": "2028-02-28",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "Q1-Q2 2028",
-   "certainty": "estimated",
-   "event": "Takeda Phase 2 RESTORE (elritercept in myelofibrosis) primary completion date per ClinicalTrials.gov (2028-02-28); a data update may follow but none is guided",
-   "assetId": "elritercept-myelofibrosis-anemia",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "Transfusion independence with ruxolitinib stays at or above the 37.5% seen in 6/16 Phase 2 combination patients, with manageable thrombocytopenia.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies?query.term=elritercept&pageSize=20"
-  }
- ],
- "assets": [
-  {
-   "id": "elritercept-mds-anemia",
-   "drug": "elritercept",
-   "brand": "",
-   "codes": "KER-050; TAK-226; Takeda partnered (Phase 3 trials RENEW NCT06499285, ELRiSE MDS NCT07422480)",
-   "indication": "Anemia in lower-risk myelodysplastic syndromes (second-line and ESA-naive)",
-   "modality": "protein or enzyme",
-   "target": "TGF-beta superfamily ligands (activin A/B, GDF11) via an ActRIIA-based ligand trap",
-   "mechanism": "Modified activin receptor type IIA-Fc ligand trap that binds TGF-beta ligands to restore effective red blood cell production (class description from training knowledge, unverified this session).",
-   "stage": "Phase 3",
-   "stageDetail": "Takeda runs two Phase 3 trials: RENEW (double-blind, placebo-controlled, 2:1, started May 2025, n=225, primary completion est. 2028-09-15) and ELRiSE MDS (open-label versus epoetin alfa, first patient dosed Jul 2026, n=300, primary completion est. 2029-04-30).",
-   "designations": "FDA Fast Track designation for anemia in adults with very low-, low- or intermediate-risk MDS (announced Mar 2024); no orphan designation verified",
-   "rights": "Takeda holds exclusive worldwide rights outside mainland China, Hong Kong and Macau (effective 2025-01-16); Hansoh holds Greater China. Keros keeps royalties and milestones only.",
-   "econType": "royalty",
-   "netMarginPct": 13,
-   "econNote": "Royalty only: tiered low double digits to high teens on Takeda-territory net sales, midpoint about 15%, less about 2 points for a possible Massachusetts General Hospital (MGH) royalty or sublicense share (low- to mid-single digit royalty, sub-teen double-digit share of non-royalty payments; whether the license covers elritercept is unverified) = 13%. Keros owes no development cost.",
-   "peakSalesUSDm": 700,
-   "peakSalesBasis": "My estimate, no published consensus found: about 45,000 transfusion-dependent lower-risk MDS patients treated in the US, EU5 and Japan (assumption) x 20% peak share x about $75,000 net annual price = about $675M, rounded to $700M. The draft's $1.0B did not follow from its own inputs (35,000 x 25% x $45,000 = $394M). Reblozyl is the main comparator.",
-   "currentAnnualSalesUSDm": 0,
-   "launchYear": 2030.4,
-   "yearsToPeak": 6,
-   "loeYear": 2042.4,
-   "loeBasis": "12 years of US biologic exclusivity from an assumed mid-2030 approval (RENEW primary completion Sept 2028, topline late 2028, filing mid-2029, review 8 to 12 months); composition-of-matter patent expiry not found. Royalty term is the latest of 10 years from first sale, last valid patent claim or regulatory exclusivity.",
-   "remainingDevCostUSDm": 0,
-   "milestonesUSDm": 400,
-   "posNextCatalystPct": 65,
-   "posApprovalPct": 58,
-   "posBaseRatePct": 60,
-   "posRationale": "RENEW is placebo-controlled on the same endpoint as Phase 2 (transfusion independence of 8 weeks or more through week 24) and the mechanism is validated by luspatercept, but the Phase 2 data are single-arm, so 65% for a positive readout and about 90% of that for approval (58%). Fast Track is in place.",
-   "keyTrial": "RENEW, Phase 3, n=225, randomized 2:1 elritercept versus placebo every 4 weeks (dose not stated in the ClinicalTrials.gov record), double-blind, in transfusion-dependent lower-risk MDS that is ESA-refractory, intolerant or unlikely to respond; primary endpoint transfusion independence of 8 weeks or more through week 24. ELRiSE MDS, Phase 3, n=300, open-label, elritercept 3.75 mg/kg every 4 weeks versus epoetin alfa in ESA-naive patients; primary endpoint transfusion independence of 12 weeks or more through week 24 with a hemoglobin rise of 1.5 g/dL or more.",
-   "efficacy": "Phase 2 (n=87 efficacy-evaluable, Aug 2024 data cutoff): overall erythroid response 55.2% (48/87); transfusion independence of 8 weeks or more in the first 24 weeks 39.1% (27/69); 31.4% (16/51) in high-transfusion-burden patients; median duration 134.1 weeks (responses ongoing). Phase 3 results not available.",
-   "safety": "Phase 2 safety set n=95: generally well tolerated; 4 fatal adverse events, all judged unrelated; one progression to AML. Discontinuation rate not reported. No clinical hold or boxed warning found.",
-   "evidenceGaps": "No randomized data yet; results by ring sideroblast status not reported; first-line comparison with epoetin untested; RENEW and ELRiSE MDS exclude prior luspatercept, so no data after luspatercept; no head-to-head against luspatercept.",
-   "nextCatalyst": "RENEW primary completion est. 2028-09-15 (outside the window); no dated elritercept readout inside the window",
-   "competition": "Reblozyl (luspatercept, Bristol Myers Squibb) is approved for lower-risk MDS anemia (label scope not re-verified this session); Rytelo (imetelstat, Geron) reached $60.1M of Q3 2026 sales; ESAs remain the first-line standard. Phase 2 was single-arm, so cross-trial comparison with luspatercept's randomized rates is unreliable; differentiation must come from non-ring-sideroblast patients and durability.",
-   "categoryName": "Lower-risk MDS anemia",
-   "categoryArea": "Hematology",
-   "categoryComparators": "Reblozyl (luspatercept, Bristol Myers Squibb/Merck), Rytelo (imetelstat, Geron), epoetin alfa (Amgen/J&J), darbepoetin alfa (Amgen), lenalidomide (Bristol Myers Squibb), elritercept (Keros/Takeda)",
-   "risks": [
-    "RENEW misses or shows a transfusion independence rate no better than luspatercept",
-    "Royalty tier or MGH payments lower the net rate",
-    "Takeda deprioritizes or delays filing",
-    "Reblozyl and Rytelo entrench in first line"
-   ],
-   "sources": [
+  "catalysts": [
     {
-     "name": "Keros Q3 2026 10-Q (StockTitan copy)",
-     "url": "https://www.stocktitan.net/sec-filings/KROS/10-q-keros-therapeutics-inc-quarterly-earnings-report-9b443ab1ccc9.html",
-     "date": "2026.11.05"
+      "date": "2027-03-04",
+      "windowEnd": "2027-03-31",
+      "dateLabel": "Early March 2027 (estimated; the 2025 results came on 4 Mar 2026)",
+      "certainty": "estimated",
+      "event": "Full-year 2026 results: cash, spending plan for 2027, buybacks and any news on the ALS trial",
+      "assetId": "",
+      "type": "Financial results",
+      "importance": "medium",
+      "winLooksLike": "Costs held near $27M a quarter and cash still said to last into 2029.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm"
     },
     {
-     "name": "ClinicalTrials.gov RENEW NCT06499285",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06499285",
-     "date": "2026.11.26"
+      "date": "2027-06-30",
+      "windowEnd": "2027-06-30",
+      "dateLabel": "First half of 2027 (guided)",
+      "certainty": "guided",
+      "event": "First data from the open-label Phase 2 of rinvatercept in Duchenne",
+      "assetId": "rinvatercept-duchenne-muscular-dystrophy",
+      "type": "Phase 2 readout",
+      "importance": "high",
+      "posPct": 55,
+      "winLooksLike": "No bleeding, blood-vessel or heart signals, and clear gains in lean mass and bone density at the higher doses.",
+      "sourceUrl": "https://finviz.com/news/417586/keros-therapeutics-reports-recent-business-highlights-and-third-quarter-2026-financial-results"
     },
     {
-     "name": "ClinicalTrials.gov ELRiSE MDS NCT07422480",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07422480",
-     "date": "2026.11.26"
+      "date": "2027-06-30",
+      "windowEnd": "2027-06-30",
+      "dateLabel": "By mid-2027 (guided by Disc Medicine)",
+      "certainty": "guided",
+      "event": "Rival selcodebart starts two Phase 3 trials in anemia of myelofibrosis",
+      "assetId": "elritercept-myelofibrosis-anemia",
+      "type": "Competitor trial start",
+      "importance": "low",
+      "winLooksLike": "A delay, which would keep elritercept's lead of about two years.",
+      "sourceUrl": "https://www.onclive.com/view/fda-feedback-clears-path-for-phase-3-trials-of-selcodebart-in-myelofibrosis"
     },
     {
-     "name": "Keros ASH 2024 data release (BioSpace)",
-     "url": "https://www.biospace.com/press-releases/keros-therapeutics-presents-clinical-data-from-its-elritercept-program-at-the-66th-american-society-of-hematology-annual-meeting-and-exposition",
-     "date": "2024.12.10"
+      "date": "2028-02-28",
+      "windowEnd": "2028-06-30",
+      "dateLabel": "28 Feb 2028 (registry estimate)",
+      "certainty": "estimated",
+      "event": "Primary completion of RESTORE, the Phase 2 of elritercept in myelofibrosis",
+      "assetId": "elritercept-myelofibrosis-anemia",
+      "type": "Phase 2 completion",
+      "importance": "low",
+      "winLooksLike": "The 45% transfusion-free rate with ruxolitinib holds in more patients.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT05037760"
     },
     {
-     "name": "Elritercept Fast Track designation (CURE Today)",
-     "url": "https://www.curetoday.com/view/elritercept-receives-fda-fast-track-designation-for-mds-treatment",
-     "date": "2024.03.22"
+      "date": "2028-08-26",
+      "windowEnd": "2028-12-31",
+      "dateLabel": "26 Aug 2028 (registry estimate)",
+      "certainty": "estimated",
+      "event": "Primary completion of the rinvatercept Phase 2 in Duchenne, and a decision on Phase 3",
+      "assetId": "rinvatercept-duchenne-muscular-dystrophy",
+      "type": "Phase 2 completion",
+      "importance": "medium",
+      "winLooksLike": "Function better than expected from past patients, and a Phase 3 design agreed with the FDA or paid for by a partner.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07704099"
     },
     {
-     "name": "Geron Q3 2026 results (Rytelo)",
-     "url": "https://www.stocktitan.net/news/GERN/geron-corporation-reports-third-quarter-2026-financial-results-and-4j6gughlngsn.html",
-     "date": "2026.11.04"
+      "date": "2028-09-15",
+      "windowEnd": "2029-03-31",
+      "dateLabel": "Primary completion 15 Sep 2028 (registry); results by early 2029 (my estimate)",
+      "certainty": "estimated",
+      "event": "RENEW Phase 3 results: elritercept against placebo in second-line lower-risk MDS",
+      "assetId": "elritercept-mds-anemia",
+      "type": "Phase 3 readout",
+      "importance": "high",
+      "posPct": 70,
+      "winLooksLike": "Transfusion-free rate near 39% against about 15% on placebo, with a gain in patients without ring sideroblasts.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT06499285"
+    },
+    {
+      "date": "2029-04-30",
+      "windowEnd": "2029-10-31",
+      "dateLabel": "Primary completion 30 Apr 2029 (registry estimate); results later in 2029 (my estimate)",
+      "certainty": "estimated",
+      "event": "ELRiSE MDS Phase 3 results: elritercept against epoetin alfa in first-line lower-risk MDS",
+      "assetId": "elritercept-mds-anemia",
+      "type": "Phase 3 readout",
+      "importance": "medium",
+      "winLooksLike": "More patients free of transfusion for 12 weeks with a hemoglobin rise than on epoetin alfa, as Reblozyl showed (59% v 31%). The model counts this use inside the MDS peak sales at 70%.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07422480"
+    },
+    {
+      "date": "2029-12-07",
+      "windowEnd": "2030-06-30",
+      "dateLabel": "Primary completion 7 Dec 2029 (registry estimate); results in the first half of 2030 (my estimate)",
+      "certainty": "estimated",
+      "event": "ELRiSE MF Phase 3 results: elritercept against placebo, added to ruxolitinib, in myelofibrosis",
+      "assetId": "elritercept-myelofibrosis-anemia",
+      "type": "Phase 3 readout",
+      "importance": "high",
+      "posPct": 42,
+      "winLooksLike": "A clear gain over placebo in patients free of transfusion for 12 weeks; luspatercept showed 23.1% v 13.3% and missed.",
+      "sourceUrl": "https://clinicaltrials.gov/study/NCT07623161"
     }
-   ]
-  },
-  {
-   "id": "elritercept-myelofibrosis-anemia",
-   "drug": "elritercept",
-   "brand": "",
-   "codes": "KER-050; TAK-226; Takeda partnered (Phase 3 ELRiSE MF NCT07623161; Phase 2 RESTORE NCT05037760)",
-   "indication": "Anemia in myelofibrosis patients on ruxolitinib",
-   "modality": "protein or enzyme",
-   "target": "TGF-beta superfamily ligands (activin A/B, GDF11) via an ActRIIA-based ligand trap",
-   "mechanism": "Modified activin receptor type IIA-Fc ligand trap that binds TGF-beta ligands to improve anemia and platelet counts (class description from training knowledge, unverified this session).",
-   "stage": "Phase 3",
-   "stageDetail": "ELRiSE MF (double-blind, placebo-controlled, n=324 est.) dosed its first patient on 2026-09-10; primary completion est. 2029-12-07.",
-   "designations": "None found",
-   "rights": "Takeda holds exclusive worldwide rights outside mainland China, Hong Kong and Macau; Keros receives royalties and milestones only.",
-   "econType": "royalty",
-   "netMarginPct": 13,
-   "econNote": "Same royalty terms as the MDS line: about 15% midpoint of low double digits to high teens, less about 2 points for a possible MGH royalty or sublicense share = 13%.",
-   "peakSalesUSDm": 350,
-   "peakSalesBasis": "My estimate, no published consensus found: about 12,000 anemic myelofibrosis patients on a JAK inhibitor in the US, EU5 and Japan (assumption) x 30% peak share x about $95,000 net = about $342M, rounded to $350M. The draft's 40% to 45% share was too high for an add-on to ruxolitinib with thrombocytopenia risk and Ojjaara already on the market.",
-   "currentAnnualSalesUSDm": 0,
-   "launchYear": 2031.3,
-   "yearsToPeak": 6,
-   "loeYear": 2043.3,
-   "loeBasis": "12 years of US biologic exclusivity from an assumed early-2031 approval (primary completion Dec 2029, filing mid-2030); patent expiry not found.",
-   "remainingDevCostUSDm": 0,
-   "milestonesUSDm": 150,
-   "posNextCatalystPct": 50,
-   "posApprovalPct": 42,
-   "posBaseRatePct": 55,
-   "posRationale": "Placebo-controlled add-on to ruxolitinib with a transfusion independence endpoint, but the Phase 2 evidence is small and non-randomized (37.5% TI in 6/16 combination patients, 24.4% in 10/41 transfused patients) and 12 patients had grade 3 or higher treatment-related thrombocytopenia. A Phase 3 after a small non-randomized Phase 2 sits at 35% to 50%, so 50% for the readout and 42% for approval.",
-   "keyTrial": "ELRiSE MF, Phase 3, n=324 est., double-blind, elritercept 3.75 mg/kg every 4 weeks (up-titration to 5.0 mg/kg) versus placebo in anemic myelofibrosis patients on ruxolitinib; primary endpoint RBC transfusion independence for any 12 consecutive weeks in the 36-week blinded period",
-   "efficacy": "Phase 2 RESTORE (Aug 2024 cutoff): hemoglobin rise in 82.8% (24/29) of non-transfused patients over 12 weeks; transfusion independence 24.4% (10/41) in transfused patients; combination at 3.0 mg/kg or higher TI 37.5% (6/16); spleen volume reduction at week 24 in 40% (8/20) of patients with baseline spleen of 450 cm3 or more.",
-   "safety": "Safety set n=73: 6 fatal adverse events, all judged unrelated; thrombocytopenia and diarrhea were the most common events; 12 patients had grade 3 or higher treatment-related thrombocytopenia. Discontinuation rate not reported.",
-   "evidenceGaps": "Small non-randomized Phase 2 with mixed monotherapy and combination arms; no placebo control; durability and platelet effects need Phase 3 confirmation.",
-   "nextCatalyst": "Phase 2 RESTORE primary completion est. 2028-02-28; Phase 3 primary completion est. 2029-12-07 (outside the window)",
-   "competition": "Ojjaara (momelotinib, GSK) is approved for MF with anemia and Vonjo (pacritinib, Sobi) for low platelets; Reblozyl and Disc Medicine's DISC-0974 are being tested for MF anemia (trial status not re-verified this session). Add-ons to ruxolitinib have so far shown incremental benefit.",
-   "categoryName": "Myelofibrosis anemia",
-   "categoryArea": "Hematology",
-   "categoryComparators": "Ojjaara (momelotinib, GSK), Vonjo (pacritinib, Sobi), Jakafi (ruxolitinib, Incyte), Inrebic (fedratinib, Bristol Myers Squibb), Reblozyl (luspatercept, Bristol Myers Squibb), DISC-0974 (Disc Medicine)",
-   "risks": [
-    "Thrombocytopenia limits dosing",
-    "Small Phase 2 overstates effect",
-    "Crowded JAK-inhibitor market with Ojjaara",
-    "Takeda prioritizes MDS first"
-   ],
-   "sources": [
+  ],
+  "assets": [
     {
-     "name": "Keros Q3 2026 10-Q (StockTitan copy)",
-     "url": "https://www.stocktitan.net/sec-filings/KROS/10-q-keros-therapeutics-inc-quarterly-earnings-report-9b443ab1ccc9.html",
-     "date": "2026.11.05"
+      "id": "elritercept-mds-anemia",
+      "drug": "elritercept",
+      "brand": "",
+      "codes": "KER-050, TAK-226",
+      "indication": "Anemia in lower-risk myelodysplastic syndromes (second-line and ESA-naive)",
+      "modality": "protein or enzyme",
+      "target": "Activin A, activin B, GDF8 and GDF11",
+      "mechanism": "A modified activin receptor type IIA fused to an antibody tail. It soaks up signalling proteins of the TGF-beta family that hold back the making of red cells and platelets. Luspatercept (Reblozyl) works in a related way, on a different receptor.",
+      "stage": "Phase 3",
+      "stageDetail": "Two Phase 3 trials run by Takeda, both recruiting. RENEW (NCT06499285): second line, double-blind against placebo, 225 patients, first patient July 2025, primary completion 15 Sep 2028. ELRiSE MDS (NCT07422480): first line, open-label against epoetin alfa, 300 patients, first patient July 2026, primary completion 30 Apr 2029. Dates are registry estimates.",
+      "designations": "FDA Fast Track for anemia in lower-risk MDS. No orphan designation was found.",
+      "rights": "Takeda holds exclusive rights worldwide outside mainland China, Hong Kong and Macau (effective 16 Jan 2025) and pays for and runs all development. It may end the agreement for convenience. Hansoh holds China, Hong Kong and Macau. Keros keeps royalties and milestones only.",
+      "econType": "royalty",
+      "netMarginPct": 13,
+      "econNote": "13%, my estimate of the average royalty at the modelled sales. The 10-Q gives only the ends: from the low double digits to the high teens on Takeda's net sales, tiered, with reductions whose size is not disclosed. The bands and thresholds are not published: in the agreement as filed (Exhibit 10.24 to the 10-K for 2024, opened by the second check through a page tool) the royalty table is blacked out. I run the rate in a straight line from 12% on the first dollar to 18% at $3.0B, the top of Takeda's own peak range. That averages 12.8% on the first $750M and 13.8% on the next $250M, 13.0% on the $1.0B of the two lines together, and 13% is used on both. Nothing is taken off for Massachusetts General Hospital. The old record took 2 points in case its licence covers this drug. Keros's 10-K for 2022 describes the licensed patents as one family on ALK2 inhibitors, the class of its older drug KER-047, and says Keros itself owns the patents on elritercept. The patent list in the filed hospital agreement is redacted and the newer filings do not say, so this rests on that earlier filing, which the second check read again, and on one more fact: the hospital's licence takes a share of what licensees pay, Keros has been paid $250.0M by Takeda, and the filings show only $350,000 ever paid to the hospital ($50,000 in 2020 for a first trial application and $300,000 in 2021 for a finished Phase 1). With 2 points off both lines the model value is $23.59. Each point of royalty on both lines is worth $0.66 a share. Reductions the model does not apply: the filed agreement lowers the royalty, by amounts that are blacked out and down to a floor that is blacked out, in a country where no valid patent claim covers the drug, once copies take a set share of sales, on US sales under a clause tied to the Inflation Reduction Act, and for payments Takeda makes to third parties. The model keeps 13% on the sales it leaves after 2042.4; the royalties it counts from 2043 on are worth $0.84 a share. Milestones on the two elritercept lines. The 10-Q leaves $40.0M of development, up to $280.0M of commercial and up to $740.0M of sales milestones; $50.0M has been earned and is not counted again. What triggers the rest is not disclosed: in the agreement as filed the three milestone tables (development, approval and commercial, and sales) are blacked out, events and amounts alike, as the second check read the exhibit through a page tool. Of the $320.0M that does not depend on sales I put $210M on this line and $80M on myelofibrosis and leave $30M out, as it may need countries or uses not modelled. Of the $740.0M I count $75M, all here. Takeda's agreement with Protagonist is the nearest guide: there $75M of $775M falls due by $500M of yearly sales and $175M by $1.0B. The $75M is what the drug would earn once approved, before the odds of approval, which the engine applies: this line alone then peaks at $750M, past $500M and short of $1.0B, and the next step would need myelofibrosis approved as well and both lines at their full peaks. That is $285M here and $80M there, $365M in all, against $550M in the old record. The engine weights them by the odds of each drug use, taxes them and pays half at launch and half at peak.",
+      "peakSalesUSDm": 750,
+      "peakSalesBasis": "My estimate, Takeda's worldwide sales. Takeda counts about 22,000 newly diagnosed patients a year with lower-risk MDS in the US, four large EU countries and Japan (December 2026), and said in 2024 that about 40% do not respond to first-line treatment and progress within a year: about 8,800. Second line: 30% of those, 2,640 a year. First line: 14% of the 22,000, 3,080 a year, times 70% odds that ELRiSE MDS succeeds once the drug is approved in second line = 2,156. Together 4,796 starts a year. Time on drug about 1.4 years on average: 39% respond, with a median of 110.9 weeks, and the rest stop within about half a year. That gives 6,714 patients on drug. Net price about $100,000 a year: about $140,000 in the US, as in the tracker's Disc Medicine record, on 55% of patients, and about $50,000 elsewhere (no net price for Reblozyl was found). 6,714 x $100,000 = $671M, plus a tenth for other countries = about $750M. Yardsticks: Takeda gave $2B to $3B for the drug in all uses in December 2024, not adjusted for risk and \"not a forecast\"; the two lines add to $1.0B, half the low end. Reblozyl sold $750M in Q3 2026 in all its uses. Why not more: Reblozyl holds first line and beat epoetin head to head (59% v 31% at the interim analysis); its US exclusivity is put at about 2031 with a use patent to 2033, so cheaper copies may be on sale before elritercept peaks. Why not less: elritercept worked in 28% of patients without ring sideroblasts, where Reblozyl is weak, and Rytelo, the second-line choice there, needs close blood counts. At half: $21.20 a share; with both lines doubled, the low end of Takeda's range: $33.43. The old record had $700M from 45,000 treated patients at $75,000, a pool with no source.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2030.4,
+      "yearsToPeak": 6,
+      "loeYear": 2042.4,
+      "loeBasis": "12 years of US biologic exclusivity from the first approval, 2030.4 plus 12. The clock starts once for the drug, with its first use, so the myelofibrosis line ends on the same date. Patents: Keros said in 2021 that the composition patent on the drug runs to November 2037 at the earliest; US law can add up to five years for time lost in trials and review, about late 2042 at most, close to the same date; whether an extension will be granted is not known. The 10-K gives November 2037 to February 2045 for all elritercept patents issuing from its applications. The royalty runs in each country to the latest of ten years from first sale, patent expiry or regulatory exclusivity. If it ended in 2045: $25.74; in 2040.4, ten years from launch: $24.08. Medicare price-setting would reach a biologic only about 13 years after approval, after this date (my reading of the law).",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 285,
+      "posNextCatalystPct": 70,
+      "posApprovalPct": 63,
+      "posBaseRatePct": 60,
+      "posRationale": "Phase 3 base rate about 60%. Readout of RENEW 70%: up 10 points because the class is proven in this disease (luspatercept beat placebo and then epoetin alfa), the endpoint is the one used in Phase 2, and 39.0% of 77 patients met it, against about 13% to 15% on placebo in the luspatercept and imetelstat trials. That gap is large for a 225-patient trial. Held back by a Phase 2 with no control group, only 28.0% in patients without ring sideroblasts and 29.3% in heavily transfused ones, and no safety figures with the 2026 data. Then 90% for approval after a win = 63%. The old record had 65% and 58%. These odds are for second line; the first-line trial, with a harder endpoint against an active drug, has its own 70% inside the peak sales. Next decisive event: RENEW, primary completion 15 Sep 2028, results by early 2029 (my estimate). At the plain base rate of 60%: $24.38.",
+      "keyTrial": "RENEW: transfusion-free for 8 weeks or more by week 24, against placebo. ELRiSE MDS: transfusion-free for 12 weeks or more in the first 24 weeks with a mean hemoglobin rise of 1.5 g/dL or more, against epoetin alfa.",
+      "efficacy": "Phase 2 (NCT04419649; ASH abstract 809, 14 Dec 2026; cutoff 3 Apr 2026; 97 treated, 77 evaluable): transfusion-free for 8 weeks or more in 39.0%, for 24 weeks or more in 31.8%; median duration 110.9 weeks overall and 134.1 weeks in heavily transfused patients; red-cell response 52.6% (50 of 95). By group: 46.0% with ring sideroblasts, 28.0% without, 29.3% with high transfusion burden. The rate is level with 39.1% (27 of 69) at the 2024 cutoff. The old record gave 134.1 weeks as the overall median, the figure at that earlier cutoff.",
+      "safety": "December 2024 data, 95 patients: four deaths, all judged unrelated, and one progression to acute leukemia. The 2026 abstract gives no safety figures.",
+      "evidenceGaps": "No randomised data. No comparison with luspatercept; RENEW's share of patients without ring sideroblasts is not known to me. Safety at the 2026 cutoff. Milestone triggers and royalty bands.",
+      "nextCatalyst": "RENEW primary completion 15 Sep 2028; results by early 2029 (my estimate).",
+      "competition": "Reblozyl (luspatercept, Bristol Myers Squibb): first line and second line, $750M in Q3 2026. Rytelo (imetelstat, Geron): second line, $60.1M in Q3 2026. Epoetin-type drugs in first line. Coming: ofirnoflast (Bristol Myers Squibb) and R289 (Rigel). Rates from separate trials cannot be compared directly.",
+      "categoryName": "Lower-risk MDS anemia",
+      "categoryArea": "Hematology",
+      "categoryComparators": "Reblozyl (luspatercept, Bristol Myers Squibb/Merck), Rytelo (imetelstat, Geron), epoetin alfa (Amgen/J&J), darbepoetin alfa (Amgen), lenalidomide (Bristol Myers Squibb), elritercept (Keros/Takeda)",
+      "risks": [
+        "RENEW misses, or wins with a rate no better than luspatercept",
+        "Cheaper copies of Reblozyl arrive in the early 2030s",
+        "Takeda delays, narrows or ends the programme",
+        "Royalty reductions and milestone triggers are not disclosed"
+      ],
+      "sources": [
+        {
+          "name": "ASH 2026 abstract 809: elritercept in lower-risk MDS",
+          "date": "2026.12.14",
+          "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=694860"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT06499285 (RENEW)",
+          "date": "2026.12.04",
+          "url": "https://clinicaltrials.gov/study/NCT06499285"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT07422480 (ELRiSE MDS)",
+          "date": "2026.12.09",
+          "url": "https://clinicaltrials.gov/study/NCT07422480"
+        },
+        {
+          "name": "Keros 10-Q for the quarter ended 30 Sep 2026 (read through page extracts; main figures checked on the SEC data page)",
+          "date": "2026.11.05",
+          "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm"
+        },
+        {
+          "name": "Keros 10-K for 2025 (patents, licences, competition)",
+          "date": "2026.03.04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm"
+        },
+        {
+          "name": "Keros and Takeda exclusive licence agreement as filed (Exhibit 10.24 to the 10-K for 2024; royalty and milestone tables redacted; read through a page tool)",
+          "date": "2025.02.26",
+          "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471025000018/exhibit1024form10-kfy2024.htm"
+        },
+        {
+          "name": "Keros 10-K for 2022 (the hospital licence relates to ALK2 inhibitors; Keros owns the KER-050 patents)",
+          "date": "2023.03.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471023000021/kros-20221231.htm"
+        },
+        {
+          "name": "Keros release of 25 May 2021: composition patent on KER-050, to November 2037 at the earliest (search extract)",
+          "date": "2021.05.25",
+          "url": "https://www.benzinga.com/node/21274390"
+        },
+        {
+          "name": "Takeda capital markets day: filing years and patient numbers",
+          "date": "2026.12.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/a2026_cmd.htm"
+        },
+        {
+          "name": "Takeda R&D day: $2B to $3B peak potential for elritercept, not risk-adjusted",
+          "date": "2024.12.13",
+          "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506424000172/a2024-rd_day.htm"
+        },
+        {
+          "name": "COMMANDS trial of luspatercept against epoetin alfa, Lancet interim analysis (PubMed abstract)",
+          "date": "2023.06.10",
+          "url": "https://doi.org/10.1016/S0140-6736(23)00874-7"
+        },
+        {
+          "name": "Bristol Myers Squibb Q3 2026 call transcript: Reblozyl $750M (secondary)",
+          "date": "2026.10",
+          "url": "https://singjupost.com/bristol-myers-squibb-bmy-q3-2026-earnings-call-transcript/"
+        },
+        {
+          "name": "Bristol Myers Squibb 10-K for 2025 (Reblozyl exclusivity; as cited in the tracker's Geron record)",
+          "date": "2026.02.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm"
+        },
+        {
+          "name": "Geron Q3 2026 results: Rytelo $60.1M (search extract)",
+          "date": "2026.11.04",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000886744/000119312526446203/d188608dex991.htm"
+        },
+        {
+          "name": "Keros ASH 2024 data release (BioSpace copy)",
+          "date": "2024.12.10",
+          "url": "https://www.biospace.com/press-releases/keros-therapeutics-presents-clinical-data-from-its-elritercept-program-at-the-66th-american-society-of-hematology-annual-meeting-and-exposition"
+        }
+      ]
     },
     {
-     "name": "Keros Sept 2026 Takeda milestone release (ELRiSE MF)",
-     "url": "https://www.stocktitan.net/news/KROS/keros-therapeutics-to-receive-additional-development-milestone-isdvxct047ax.html",
-     "date": "2026.09.29"
+      "id": "elritercept-myelofibrosis-anemia",
+      "drug": "elritercept",
+      "brand": "",
+      "codes": "KER-050, TAK-226",
+      "indication": "Anemia in myelofibrosis patients on ruxolitinib",
+      "modality": "protein or enzyme",
+      "target": "Activin A, activin B, GDF8 and GDF11",
+      "mechanism": "A modified activin receptor type IIA fused to an antibody tail. It soaks up signalling proteins of the TGF-beta family that hold back the making of red cells and platelets. Luspatercept (Reblozyl) works in a related way, on a different receptor.",
+      "stage": "Phase 3",
+      "stageDetail": "ELRiSE MF (NCT07623161), run by Takeda: added to ruxolitinib, double-blind against placebo, 324 patients, first patient September 2026, recruiting, primary completion 7 Dec 2029 (registry estimate).",
+      "designations": "None found.",
+      "rights": "Takeda holds exclusive rights worldwide outside mainland China, Hong Kong and Macau (effective 16 Jan 2025) and pays for and runs all development. It may end the agreement for convenience. Hansoh holds China, Hong Kong and Macau. Keros keeps royalties and milestones only.",
+      "econType": "royalty",
+      "netMarginPct": 13,
+      "econNote": "13%, the same average royalty as the MDS line; the reasoning is given there. These sales come on top and would earn slightly more (13.8% on my scale), which is ignored. Milestones $80M, my allocation of the $320.0M that does not depend on sales; no sales milestone is counted here. At $1.0B of combined sales a further one could fall due, but only if both uses succeed.",
+      "peakSalesUSDm": 250,
+      "peakSalesBasis": "My estimate, Takeda's worldwide sales. Takeda counts about 9,000 patients it could treat in the US, four large EU countries and Japan (December 2026). A quarter of them, 2,250, at $100,000 net a year (the blend used for MDS) = $225M, plus a tenth for other countries = about $250M. The quarter is the share the tracker's Disc Medicine record gives rival selcodebart, of a wider US pool of 11,000 that includes patients not on ruxolitinib. Against a larger share: Ojjaara treats the disease and the anemia in one pill, and selcodebart showed higher response rates in small open-label groups. The old record had $350M from 12,000 patients at a 30% share, a pool with no source. At half: $24.33 a share.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2031.6,
+      "yearsToPeak": 6,
+      "loeYear": 2042.4,
+      "loeBasis": "As for MDS, 2042.4. US biologic exclusivity runs from the first approval of the drug and does not start again for a second use; the old record gave this line its own 12 years, to 2043.3. The composition patent ends in November 2037 before any extension.",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 80,
+      "posNextCatalystPct": 42,
+      "posApprovalPct": 35,
+      "posBaseRatePct": 60,
+      "posRationale": "Phase 3 base rate about 60%, cut to 42% for the readout. The nearest precedent failed: luspatercept, of the same broad class, added to a JAK inhibitor, left 23.1% of 208 patients transfusion-free for 12 weeks against 13.3% of 105 on placebo, p=0.0674, and missed (13 Jun 2026). ELRiSE MF uses a similar 12-week measure over 36 weeks. For elritercept: 45% of 38 patients on the combination were transfusion-free for 12 weeks by week 36 in Phase 2, about twice luspatercept's Phase 3 rate, though with no control and an unclear count of dependent patients; and a much smaller true gain than that would still win with 324 patients. Then about 83% for approval after a win = 35%. The old record had 50% and 42% and did not mention the miss. The tracker gives selcodebart 35% at Phase 2. At the base rate of 60%: $26.05; at zero: $23.29.",
+      "keyTrial": "ELRiSE MF: transfusion-free for any 12 weeks in a row in a 36-week blinded period.",
+      "efficacy": "RESTORE (NCT05037760), Phase 2, with ruxolitinib at 3.75 mg/kg, 38 patients (ASH 2025): by week 36, 45% transfusion-free for 12 weeks or more and 39% for 16 weeks or more; transfusions at least halved in 65%; spleen shrunk by 35% or more in 8%. By week 24 the rate was 30.4% of dependent patients (search extract). At the August 2024 cutoff: 37.5% (6 of 16) on the combination.",
+      "safety": "August 2024 cutoff, 73 patients: 12 had grade 3 or worse low platelets linked to treatment; six deaths, all judged unrelated. In luspatercept's failed trial low platelets occurred in 27.1% v 17.1%, with six leukemia-type events v none.",
+      "evidenceGaps": "No control group. Results of the December 2026 update (ASH abstract 3801) were not found.",
+      "nextCatalyst": "RESTORE primary completion 28 Feb 2028; ELRiSE MF primary completion 7 Dec 2029.",
+      "competition": "Ojjaara (momelotinib, GSK), approved for myelofibrosis with anemia. Selcodebart (Disc Medicine): two Phase 3 trials to start by mid-2027; 77% (13 of 17) of patients with a low transfusion burden were transfusion-free for 16 weeks. Reblozyl missed its Phase 3 here; no filing was found.",
+      "categoryName": "Myelofibrosis anemia",
+      "categoryArea": "Hematology",
+      "categoryComparators": "Ojjaara (momelotinib, GSK), Vonjo (pacritinib, Sobi), Jakafi (ruxolitinib, Incyte), Inrebic (fedratinib, Bristol Myers Squibb), Reblozyl (luspatercept, Bristol Myers Squibb), DISC-0974 (Disc Medicine)",
+      "risks": [
+        "The trial misses as luspatercept's did",
+        "Low platelets limit the dose",
+        "Ojjaara or selcodebart becomes the standard",
+        "Takeda puts MDS first"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07623161 (ELRiSE MF)",
+          "date": "2026.11.06",
+          "url": "https://clinicaltrials.gov/study/NCT07623161"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT05037760 (RESTORE)",
+          "date": "2026.02.05",
+          "url": "https://clinicaltrials.gov/study/NCT05037760"
+        },
+        {
+          "name": "ASCO Post: ASH 2025 myelofibrosis round-up (RESTORE)",
+          "date": "2026.03.25",
+          "url": "https://ascopost.com/issues/march-25-2026/ash-2025-myelofibrosis-roundup/"
+        },
+        {
+          "name": "OncLive: luspatercept misses its myelofibrosis Phase 3 (trade press)",
+          "date": "2026.06.13",
+          "url": "https://www.onclive.com/view/luspatercept-misses-primary-rbc-ti-end-point-but-shows-clinically-meaningful-improvement-for-anemia-in-myelofibrosis"
+        },
+        {
+          "name": "OncLive: selcodebart Phase 3 plans (trade press)",
+          "date": "2026.12.17",
+          "url": "https://www.onclive.com/view/fda-feedback-clears-path-for-phase-3-trials-of-selcodebart-in-myelofibrosis"
+        },
+        {
+          "name": "Keros ASH 2024 data release (BioSpace copy)",
+          "date": "2024.12.10",
+          "url": "https://www.biospace.com/press-releases/keros-therapeutics-presents-clinical-data-from-its-elritercept-program-at-the-66th-american-society-of-hematology-annual-meeting-and-exposition"
+        },
+        {
+          "name": "Takeda capital markets day: filing years and patient numbers",
+          "date": "2026.12.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/a2026_cmd.htm"
+        },
+        {
+          "name": "Keros 10-Q for the quarter ended 30 Sep 2026 (read through page extracts; main figures checked on the SEC data page)",
+          "date": "2026.11.05",
+          "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm"
+        }
+      ]
     },
     {
-     "name": "ClinicalTrials.gov ELRiSE MF NCT07623161",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07623161",
-     "date": "2026.11.26"
-    },
-    {
-     "name": "ClinicalTrials.gov elritercept records (RESTORE and others)",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.term=elritercept&pageSize=20",
-     "date": "2026.11.26"
-    },
-    {
-     "name": "Keros ASH 2024 data release (BioSpace)",
-     "url": "https://www.biospace.com/press-releases/keros-therapeutics-presents-clinical-data-from-its-elritercept-program-at-the-66th-american-society-of-hematology-annual-meeting-and-exposition",
-     "date": "2024.12.10"
+      "id": "rinvatercept-duchenne-muscular-dystrophy",
+      "drug": "rinvatercept",
+      "brand": "",
+      "codes": "KER-065",
+      "indication": "Duchenne muscular dystrophy (late-ambulatory and early non-ambulatory, adjunct to steroids)",
+      "modality": "protein or enzyme",
+      "target": "Myostatin (GDF8) and activin A",
+      "mechanism": "A receptor trap, injected under the skin every four weeks, that binds myostatin and activin A, two proteins that hold back muscle and bone growth.",
+      "stage": "Phase 2",
+      "stageDetail": "Open-label Phase 2 in patients (NCT07704099), no control group. First patient September 2026, recruiting; 36 patients by the registry, about 24 in the November 2026 deck. Three groups: late ambulatory on steroids, the same with an exon skipper, and early non-ambulatory. 0.5 mg/kg rising to at most 2.0 mg/kg, 48 weeks. Primary completion 26 Aug 2028.",
+      "designations": "FDA orphan designation for Duchenne (August 2025).",
+      "rights": "Wholly owned, worldwide.",
+      "econType": "owned",
+      "netMarginPct": 54,
+      "econNote": "54%, my estimate: US sales (about three quarters) at 62%, the figure the tracker's Atrium record uses for a drug sold to a few centres, and the rest at 30% through a partner. No royalty is taken off: the hospital licence appears to cover ALK2 inhibitors only (10-K for 2022). The old record used 62% on all sales, with 3 points off for that licence.",
+      "peakSalesUSDm": 500,
+      "peakSalesBasis": "My estimate, low confidence; no company or analyst figure was found. US: about 12,000 patients, as in the tracker's Dyne record; about 35% late ambulatory or early non-ambulatory (my estimate) = 4,200; a quarter treated = 1,050, at $350,000 net a year = $368M. Europe: 16,000 patients (same record), the same 35%, 15% treated = 840, at $130,000 = $109M. Japan and others about $25M. Total about $500M, some 1,890 patients. Price: exon skippers cost about $1M a year and the tracker's Satellos Bioscience Inc record (MSLE) uses $450,000 for another add-on; I use less, as this drug would be taken with steroids and, for some, an exon skipper. The old record had $800M from 5,000 patients at $160,000. At twice the figure: $26.83 a share.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2033.5,
+      "yearsToPeak": 5,
+      "loeYear": 2045.5,
+      "loeBasis": "12 years of US biologic exclusivity from launch, 2033.5 plus 12. The 10-K gives March 2041 to May 2046 for patents issuing from its applications. Orphan exclusivity, seven years in the US, ends sooner.",
+      "remainingDevCostUSDm": 200,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 55,
+      "posApprovalPct": 8,
+      "posBaseRatePct": 25,
+      "posRationale": "Phase 2 base rate about 25%, cut to 8%. No patient data exist. The trial is open-label with safety as its main measure, so it cannot show that boys function better, and a controlled Phase 3 must follow. Three drugs of this kind have stopped in Duchenne: ACE-031, a closely related receptor trap, halted over nosebleeds and dilated blood vessels although lean mass and bone density tended to rise (Muscle & Nerve, 2017); domagrozumab (Pfizer), missed its stair-climb endpoint in 2018; and taldefgrobep, stopped for futility in 2019. For it: healthy men gained lean mass and bone density with no serious adverse event, and it blocks activin A as well as myostatin, while domagrozumab and taldefgrobep were aimed at myostatin alone. The tracker gives MSLE's Duchenne drug 10% with patient data in hand. Next event: first data in the first half of 2027, 55% that they are clean on safety and show gains in lean mass. At 25%: $27.52; dropped with nothing more spent: $26.01.",
+      "keyTrial": "NCT07704099, Phase 2, open-label; primary endpoint safety; 48 weeks of treatment.",
+      "efficacy": "None in patients. Phase 1 in healthy men: lean mass, thigh muscle and bone density rose and fat fell; the company gives no percentages in the deck or 10-K.",
+      "safety": "Phase 1: single doses to 5.0 mg/kg and repeat doses to 2.0 mg/kg; no dose-limiting toxicity and no serious adverse event; hemoglobin rises were reversible. One grade 4 rise in creatine kinase after weightlifting, judged unrelated.",
+      "evidenceGaps": "No patient data, no control group, no size of effect from Phase 1. The deck and the registry disagree on the number of patients.",
+      "nextCatalyst": "First Duchenne data, first half of 2027 (guided).",
+      "competition": "Steroids (Emflaza, Agamree), Duvyzat, four exon skippers ($240.3M in Q3 2026 for Sarepta's three) and Elevidys ($83.5M). In review or late trials: z-rostudirsen (Dyne), del-zota (Novartis), RGX-202 (Regenxbio). Servier bought Edgewise's muscular dystrophy business in 2026.",
+      "categoryName": "Duchenne muscular dystrophy",
+      "categoryArea": "Neuromuscular",
+      "categoryComparators": "Elevidys and Exondys 51/Vyondys 53/Amondys 45 (Sarepta), Duvyzat (givinostat, Italfarmaco), Agamree (vamorolone, Santhera/Catalyst), Emflaza (deflazacort, PTC), Viltepso (viltolarsen, NS Pharma), Avidity programs (Novartis), Edgewise programs (Servier)",
+      "risks": [
+        "Bleeding or blood-vessel changes, as with ACE-031",
+        "More muscle without better function, as with earlier myostatin drugs",
+        "A Phase 3 needs money the company does not have",
+        "Rivals that restore dystrophin"
+      ],
+      "sources": [
+        {
+          "name": "ClinicalTrials.gov NCT07704099 (rinvatercept in Duchenne)",
+          "date": "2026.11.13",
+          "url": "https://clinicaltrials.gov/study/NCT07704099"
+        },
+        {
+          "name": "Keros corporate presentation (8-K exhibit)",
+          "date": "2026.11.05",
+          "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000067/keros-corporatepresentat.htm"
+        },
+        {
+          "name": "Keros 10-K for 2025 (patents, licences, competition)",
+          "date": "2026.03.04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm"
+        },
+        {
+          "name": "ACE-031 in boys with Duchenne, placebo-controlled trial, Muscle & Nerve 2017 (PubMed abstract, doi 10.1002/mus.25268)",
+          "date": "2017.04",
+          "url": "https://doi.org/10.1002/mus.25268"
+        },
+        {
+          "name": "Pfizer release: domagrozumab stopped in Duchenne (search extract)",
+          "date": "2018.08.30",
+          "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer_terminates_domagrozumab_pf_06252616_clinical_studies_for_the_treatment_of_duchenne_muscular_dystrophy"
+        },
+        {
+          "name": "Taldefgrobep in Duchenne, stopped for futility (Neurology and Therapy; PubMed abstract)",
+          "date": "2024.01.08",
+          "url": "https://doi.org/10.1007/s40120-023-00570-w"
+        },
+        {
+          "name": "Sarepta Q3 2026 results (search extract)",
+          "date": "2026.11.05",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm"
+        },
+        {
+          "name": "Keros third-quarter 2026 release (Finviz copy)",
+          "date": "2026.11.05",
+          "url": "https://finviz.com/news/417586/keros-therapeutics-reports-recent-business-highlights-and-third-quarter-2026-financial-results"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "rinvatercept-duchenne-muscular-dystrophy",
-   "drug": "rinvatercept",
-   "brand": "",
-   "codes": "KER-065; NCT07704099",
-   "indication": "Duchenne muscular dystrophy (late-ambulatory and early non-ambulatory, adjunct to steroids)",
-   "modality": "protein or enzyme",
-   "target": "Myostatin and activin A (TGF-beta ligands)",
-   "mechanism": "Subcutaneous ligand trap that inhibits myostatin and activin A, negative regulators of muscle and bone mass.",
-   "stage": "Phase 2",
-   "stageDetail": "Open-label Phase 2 (n=36 est. on ClinicalTrials.gov; about 24 in the Nov 2026 presentation) dosed its first patient on 2026-09-25; initial data guided for H1 2027; primary completion est. 2028-08-26.",
-   "designations": "FDA Orphan Drug designation for DMD (Aug 2025)",
-   "rights": "Wholly owned by Keros worldwide; no partner.",
-   "econType": "owned",
-   "netMarginPct": 62,
-   "econNote": "Wholly owned rare-disease guide of 65% less about 3 points for a possible MGH royalty (low- to mid-single digit; applicability to rinvatercept unverified) = 62%.",
-   "peakSalesUSDm": 800,
-   "peakSalesBasis": "About 5,000 treated patients across the US, EU5 and Japan (a share of roughly 15,000 to 20,000 eligible ambulatory and early non-ambulatory boys, assumption) x about $160,000 net annual price = $0.8B. Sarepta's PMO franchise ran at about $240M in Q3 2026 and Elevidys at $83.5M as pricing and uptake references. No published consensus found; first-pass figure kept.",
-   "currentAnnualSalesUSDm": 0,
-   "launchYear": 2033,
-   "yearsToPeak": 5,
-   "loeYear": 2045,
-   "loeBasis": "12 years of US biologic exclusivity from an assumed 2033 approval (Phase 2 data 2027 to 2028, Phase 3 from about 2028, filing about 2032); patent expiry not found.",
-   "remainingDevCostUSDm": 200,
-   "milestonesUSDm": 0,
-   "posNextCatalystPct": 55,
-   "posApprovalPct": 8,
-   "posBaseRatePct": 15,
-   "posRationale": "Phase 2 to approval base rate is about 15%; cut to 8% because the trial is open-label, safety-primary and biomarker-driven, the myostatin class has a record of failing in DMD (domagrozumab, Pfizer), and a Phase 3 is still required. The next catalyst is scored as a clean safety and body-composition signal, not proof of benefit.",
-   "keyTrial": "NCT07704099, Phase 2, open-label, non-randomized, n=36 est. in cohorts A1 (late ambulatory, steroids), A2 (late ambulatory, steroids plus exon skipper) and N1 (early non-ambulatory, steroids); subcutaneous every 4 weeks from 0.5 mg/kg up to 2.0 mg/kg per the Nov 2026 presentation; 48 weeks; no comparator; primary endpoint safety",
-   "efficacy": "No patient data yet. Phase 1 healthy volunteers (Mar 2026 release): increased muscle mass, increased bone mineral density, decreased fat mass; no efficacy readout in DMD.",
-   "safety": "Phase 1 healthy volunteers: generally well tolerated at all dose levels; no dose-limiting toxicities or serious adverse events. Earlier draft details (two grade 3 injection-site erythema, asymptomatic reversible hemoglobin rises, no bleeding or telangiectasia) could not be confirmed this session: unverified. DMD trial excludes patients with signs or symptoms of cardiomyopathy or heart failure.",
-   "evidenceGaps": "No DMD efficacy data; open-label with no control arm; function endpoints are secondary; the effect on function of body-composition gains is unproven; ALS use not yet in the clinic.",
-   "nextCatalyst": "Initial Phase 2 DMD data, H1 2027 (guided)",
-   "competition": "DMD is served by corticosteroids, Sarepta's exon-skipping PMOs and Elevidys (Q3 2026 Elevidys sales $83.5M), givinostat, vamorolone and deflazacort; the 10-Q also cites Avidity (acquired by Novartis in Feb 2026) and Edgewise (acquired by Servier in Jul 2026) as DMD competitors. Rinvatercept would be a non-dystrophin add-on; the prior myostatin antibody domagrozumab (Pfizer) was terminated in 2018 for lack of efficacy.",
-   "categoryName": "Duchenne muscular dystrophy",
-   "categoryArea": "Neuromuscular",
-   "categoryComparators": "Elevidys and Exondys 51/Vyondys 53/Amondys 45 (Sarepta), Duvyzat (givinostat, Italfarmaco), Agamree (vamorolone, Santhera/Catalyst), Emflaza (deflazacort, PTC), Viltepso (viltolarsen, NS Pharma), Avidity programs (Novartis), Edgewise programs (Servier)",
-   "risks": [
-    "Class has failed in DMD before",
-    "Open-label data cannot show function benefit",
-    "Phase 3 of about $150M needs new funding",
-    "Class safety (bleeding, telangiectasia, cardiac) could emerge at higher doses"
-   ],
-   "sources": [
+  ],
+  "sources": [
     {
-     "name": "Keros first patient dosed in rinvatercept DMD Phase 2",
-     "url": "https://www.stocktitan.net/news/KROS/keros-therapeutics-announces-the-first-patient-dosing-in-the-phase-2-r40nqdy1gtq8.html",
-     "date": "2026.09.28"
+      "name": "Keros 10-Q for the quarter ended 30 Sep 2026 (read through page extracts; main figures checked on the SEC data page)",
+      "date": "2026.11.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm"
     },
     {
-     "name": "ClinicalTrials.gov NCT07704099 (rinvatercept)",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07704099",
-     "date": "2026.11.26"
+      "name": "SEC data page: Keros filed financial figures (XBRL)",
+      "date": "2026.12.23",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001664710.json"
     },
     {
-     "name": "Keros Nov 2026 corporate presentation (8-K)",
-     "url": "https://www.stocktitan.net/sec-filings/KROS/8-k-keros-therapeutics-inc-reports-material-event-ffb07f240a71.html",
-     "date": "2026.11.05"
+      "name": "Keros 8-K: second milestone received, $5M buyback, cash into 2029",
+      "date": "2026.11.16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000072/kros-20261116.htm"
     },
     {
-     "name": "Keros rinvatercept Phase 1 data at MDA 2026 (finviz)",
-     "url": "https://finviz.com/news/333484/keros-therapeutics-presents-additional-clinical-data-from-its-rinvatercept-program-at-the-2026-mda-clinical-scientific-conference",
-     "date": "2026.03.09"
+      "name": "Keros 8-K: first $5M buyback",
+      "date": "2026.09.08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000053/kros-20260908.htm"
     },
     {
-     "name": "Sarepta Q3 2026 results",
-     "url": "https://www.stocktitan.net/news/SRPT/sarepta-therapeutics-announces-third-quarter-2026-financial-results-3sehontfe4lj.html",
-     "date": "2026.11.05"
+      "name": "Keros third-quarter 2026 release (Finviz copy)",
+      "date": "2026.11.05",
+      "url": "https://finviz.com/news/417586/keros-therapeutics-reports-recent-business-highlights-and-third-quarter-2026-financial-results"
     },
     {
-     "name": "ClinicalTrials.gov domagrozumab extension NCT02907619",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT02907619",
-     "date": "2026.11.26"
+      "name": "Keros corporate presentation (8-K exhibit)",
+      "date": "2026.11.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000067/keros-corporatepresentat.htm"
+    },
+    {
+      "name": "Keros 10-K for 2025 (patents, licences, competition)",
+      "date": "2026.03.04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm"
+    },
+    {
+      "name": "Keros and Takeda exclusive licence agreement as filed (Exhibit 10.24 to the 10-K for 2024; royalty and milestone tables redacted; read through a page tool)",
+      "date": "2025.02.26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471025000018/exhibit1024form10-kfy2024.htm"
+    },
+    {
+      "name": "Keros 10-K for 2022 (the hospital licence relates to ALK2 inhibitors; Keros owns the KER-050 patents)",
+      "date": "2023.03.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471023000021/kros-20221231.htm"
+    },
+    {
+      "name": "Keros 8-K: rights plan of 9 Apr 2025, rights to expire on 9 Apr 2026; review of strategic alternatives",
+      "date": "2025.04.10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471025000033/kros-20250409.htm"
+    },
+    {
+      "name": "Keros release of 25 May 2021: composition patent on KER-050, to November 2037 at the earliest (search extract)",
+      "date": "2021.05.25",
+      "url": "https://www.benzinga.com/node/21274390"
+    },
+    {
+      "name": "Keros release: $375M capital return and 25% of Takeda cash to holders (Finviz copy)",
+      "date": "2025.10.15",
+      "url": "https://finviz.com/news/193055/keros-therapeutics-announces-plan-for-return-of-375-million-in-excess-capital"
+    },
+    {
+      "name": "Takeda capital markets day: filing years and patient numbers",
+      "date": "2026.12.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/a2026_cmd.htm"
+    },
+    {
+      "name": "Takeda R&D day: $2B to $3B peak potential for elritercept, not risk-adjusted",
+      "date": "2024.12.13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506424000172/a2024-rd_day.htm"
+    },
+    {
+      "name": "ASH 2026 abstract 809: elritercept in lower-risk MDS",
+      "date": "2026.12.14",
+      "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=694860"
+    },
+    {
+      "name": "Keros ASH 2024 data release (BioSpace copy)",
+      "date": "2024.12.10",
+      "url": "https://www.biospace.com/press-releases/keros-therapeutics-presents-clinical-data-from-its-elritercept-program-at-the-66th-american-society-of-hematology-annual-meeting-and-exposition"
+    },
+    {
+      "name": "ASCO Post: ASH 2025 myelofibrosis round-up (RESTORE)",
+      "date": "2026.03.25",
+      "url": "https://ascopost.com/issues/march-25-2026/ash-2025-myelofibrosis-roundup/"
+    },
+    {
+      "name": "OncLive: luspatercept misses its myelofibrosis Phase 3 (trade press)",
+      "date": "2026.06.13",
+      "url": "https://www.onclive.com/view/luspatercept-misses-primary-rbc-ti-end-point-but-shows-clinically-meaningful-improvement-for-anemia-in-myelofibrosis"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT06499285 (RENEW)",
+      "date": "2026.12.04",
+      "url": "https://clinicaltrials.gov/study/NCT06499285"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07422480 (ELRiSE MDS)",
+      "date": "2026.12.09",
+      "url": "https://clinicaltrials.gov/study/NCT07422480"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07623161 (ELRiSE MF)",
+      "date": "2026.11.06",
+      "url": "https://clinicaltrials.gov/study/NCT07623161"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT05037760 (RESTORE)",
+      "date": "2026.02.05",
+      "url": "https://clinicaltrials.gov/study/NCT05037760"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07704099 (rinvatercept in Duchenne)",
+      "date": "2026.11.13",
+      "url": "https://clinicaltrials.gov/study/NCT07704099"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT07202000 (cibotercept in heart failure, hospital-run)",
+      "date": "2026.07.09",
+      "url": "https://clinicaltrials.gov/study/NCT07202000"
+    },
+    {
+      "name": "OncLive: selcodebart Phase 3 plans (trade press)",
+      "date": "2026.12.17",
+      "url": "https://www.onclive.com/view/fda-feedback-clears-path-for-phase-3-trials-of-selcodebart-in-myelofibrosis"
+    },
+    {
+      "name": "COMMANDS trial of luspatercept against epoetin alfa, Lancet interim analysis (PubMed abstract)",
+      "date": "2023.06.10",
+      "url": "https://doi.org/10.1016/S0140-6736(23)00874-7"
+    },
+    {
+      "name": "Bristol Myers Squibb Q3 2026 call transcript: Reblozyl $750M (secondary)",
+      "date": "2026.10",
+      "url": "https://singjupost.com/bristol-myers-squibb-bmy-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "name": "Bristol Myers Squibb 10-K for 2025 (Reblozyl exclusivity; as cited in the tracker's Geron record)",
+      "date": "2026.02.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm"
+    },
+    {
+      "name": "Geron Q3 2026 results: Rytelo $60.1M (search extract)",
+      "date": "2026.11.04",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000886744/000119312526446203/d188608dex991.htm"
+    },
+    {
+      "name": "ACE-031 in boys with Duchenne, placebo-controlled trial, Muscle & Nerve 2017 (PubMed abstract, doi 10.1002/mus.25268)",
+      "date": "2017.04",
+      "url": "https://doi.org/10.1002/mus.25268"
+    },
+    {
+      "name": "Pfizer release: domagrozumab stopped in Duchenne (search extract)",
+      "date": "2018.08.30",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer_terminates_domagrozumab_pf_06252616_clinical_studies_for_the_treatment_of_duchenne_muscular_dystrophy"
+    },
+    {
+      "name": "Taldefgrobep in Duchenne, stopped for futility (Neurology and Therapy; PubMed abstract)",
+      "date": "2024.01.08",
+      "url": "https://doi.org/10.1007/s40120-023-00570-w"
+    },
+    {
+      "name": "Sarepta Q3 2026 results (search extract)",
+      "date": "2026.11.05",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000873303/000119312526449822/srpt-ex99_1.htm"
+    },
+    {
+      "name": "Summary of the 8-K on the chief financial officer's resignation (secondary)",
+      "date": "2026.07.22",
+      "url": "https://www.boardroomalpha.com/sec/kros-8-k-2026-07-22-0001664710-26-000038"
+    },
+    {
+      "name": "KROS daily closing prices (Yahoo Finance)",
+      "date": "2026.12.23",
+      "url": "https://finance.yahoo.com/quote/KROS/history/"
+    },
+    {
+      "name": "StockAnalysis KROS forecast (secondary)",
+      "date": "2026.11.16",
+      "url": "https://stockanalysis.com/stocks/kros/forecast/"
     }
-   ]
+  ],
+  "researchNotes": "Full review, 23 Dec 2026, of a record from the tracker's first build. It rests on two fact files compiled that day from SEC filings, company and Takeda releases and ClinicalTrials.gov, and on an independent check of the main figures at the source. Long filings were read through a page tool that returns extracts. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $11.61, the 23 Dec 2026 close): elritercept in MDS $223.7M, of which $71.9M is milestones; in myelofibrosis $33.0M ($9.8M milestones); rinvatercept -$22.8M; drug lines $233.9M, plus cash $277.2M = equity $511.1M, $24.90 per diluted share (+114%). After costs $8.47 (-27%; spending with a present value of $489.0M, and the $560M raise as 48.2M new shares at the price). Stress test $19.76 (+70%); stress test after costs $6.02 (-48%). What the market pays: diluted value $238.3M less cash $277.2M = -$38.9M, so the drugs and all future spending together are priced below zero. In the model they are $233.9M and -$489.0M, -$255.1M together: the model is more pessimistic than the price once the costs are in. Sensitivities (model value per share, then after costs): MDS peak sales halved $21.20 and $7.36; both elritercept peaks doubled, with royalty rate and milestones unchanged, $33.43 and $11.01; MDS launch a year later, with exclusivity a year longer on both lines and the spending and the raise unchanged, $23.78 and $8.13; MDS odds at the base rate of 60% $24.38 and $8.31; MDS approved for certain $31.30 and $10.38; MDS failing $14.00 and $5.21; myelofibrosis failing $23.29 and $7.98; every approval certain $52.83 and $16.80; no milestones at all $20.92 and $7.28; the whole $320.0M of milestones that do not depend on sales and $175M of sales ones, all on the MDS line's odds, $27.00 and $9.09; royalty 11% $23.59 and $8.07, 16% $26.87 and $9.05; rinvatercept dropped today with nothing more spent on it, its development out of the raise and the yearly spending and its end year unchanged, $26.01 and $7.86. Discount rate 10.5% $26.86 and $8.69, 13.5% $23.26 and $8.31. Yearly spending a fifth higher $7.04 after costs, a fifth lower $9.89, with the raise unchanged. Raise at half the share price $4.98. Spending charged to 2032.4, the draft's date, with its $305M raise: $9.65. If the spending ended in 2029.7 with no raise, when the money is gone: $14.54. Where the values meet the price: cash alone is $13.50 a share, so no odds on the MDS line bring the model value down to the price; after costs no odds on the MDS line reach the price ($10.38 with approval certain); it needs elritercept peak sales 2.2 times the record's (about $2.2B in both uses), or spending that stops sooner. Judgment calls. Profile: clinical_stage, 12%, because Keros sells nothing. Counted once: the November milestone is in cash only; October's buybacks are off the cash and out of the share count; rinvatercept's outside costs are on its line and its staff are in the yearly spending; elritercept's first-line risk is in the MDS peak and not in the odds. The two elritercept lines are valued apart although a class-wide safety problem would hit both. Launch dates: Takeda aims to file in second-line MDS in its fiscal 2028 to 2029 (April 2028 to March 2030) and in first-line MDS and myelofibrosis in fiscal 2029 to 2030 (to March 2031). RENEW completes in September 2028, so results by early 2029, a filing in mid-2029 and approval in 2030.4, unchanged. ELRiSE MF completes in December 2029, so a filing in the second half of 2030 and approval in 2031.6, where the old record had 2031.3. Rinvatercept: Phase 2 to August 2028, Phase 3 from 2029 to early 2032, a filing in 2032, 2033.5. Its development, $200M, my estimate of outside costs: about $45M for the Phase 2 and drug supply at today's $5.0M a quarter, $120M for a controlled Phase 3 and $35M for manufacturing and filing. The line is below zero because the model charges 45% of a cost the 8% odds do not repay. Consistency with the tracker. The Geron record has elritercept in the second line from about 2030, as here; it quotes the old figures of 45,000 patients and $75,000. The Disc Medicine record gives selcodebart $450M in anemia of myelofibrosis from 11,000 US patients and compares it with this record's old $350M and 42%; its pool is wider, since that drug is tested with and without ruxolitinib. The MSLE record counts 12,000 US Duchenne patients, as here, and quotes the old 15,000 to 20,000 eligible boys at $160,000. The first-pass row (November 2026) had $1,500M at a 40% share, from a guess that Keros kept US rights; it does not. Its Duchenne row had $1,000M at 15% odds, against 8% here for the reasons on the line. Not found: what triggers the remaining $320.0M of milestones; royalty bands; buybacks since September; results of ASH abstract 3801; percentages for rinvatercept's Phase 1 gains; Reblozyl's net price; any outcome of talks with regulators on ALS, which the company had planned for the second half of 2026; a permanent chief financial officer after the last one left on 3 Aug 2026. Second check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the registry entries saved for the review, the figures tagged in the 10-Q and the 10-K on the SEC data page, and four SEC documents read again through a page tool: the Takeda agreement as filed, the 10-K for 2025, the 10-K for 2022 and the 8-K of April 2025 on the rights plan). Three inputs changed. (1) Cash, $279.5M to $277.2M. The share count is the cover count of 30 Oct 2026, which no longer has the 206,297 shares that left it in October, so the money paid for them, about $2.3M at October's average close, comes off the cash; the draft took the smaller count and kept the money. (2) The yearly spending is charged to 2035.5, not 2032.4. The tracker's rule is two years after the launch of the company's own lead drug, and the drug Keros owns is rinvatercept (2033.5). The draft used the launch of elritercept, Takeda's drug, on the ground that its royalty could pay for the company. At its peak it could, but not two years after launch: about $29M in 2032 against $89M a year of spending, and enough only from 2034 with both uses approved or 2035 with MDS alone. Rinvatercept's line is worth less than nothing, so it is not the drug that carries the value; it sets the date as the drug the company owns and pays for, as zaloblideg does in the Arvinas record, and the royalty test lands within about a year and a half of it. (3) The raise, rebuilt on the same cash schedule to the new date, rose from $305M to $560M. With those changes: model value $25.01 to $24.90 a share; value after costs $9.70 to $8.47; stress test $19.87 to $19.76; stress test after costs $6.11 to $6.02. The value after costs fell less than three more years of spending would suggest, because the new shares are counted at the share price, which is above what a share is worth after the spending: on the new date with the draft's raise it is $6.99, and with the model's own milestones and royalties set against the raise $7.07. Every version of the charge is below the price, so the read, Not cheap on closer look, stands. It rests on the spending going on: with the spending ended at the close of 2028 and nothing raised the value would be $16.79, above the price. The long-term grade went back from the draft's Unproven to the old record's Short-lived, by the ownership test. Kept: debt of zero and 20.527M diluted shares (the count after the 2025 tender offer and the buybacks to 30 Oct 2026, with 572,263 units in full and 0.33M net option shares); $89M a year of spending; the three stages; elritercept in MDS at 63%, $750M, launch in 2030.4 and exclusivity to 2042.4; myelofibrosis at 35%, $250M and 2031.6; the 13% royalty with nothing off for the hospital; milestones of $285M and $80M; rinvatercept at 8%, $500M, 54% kept, 2033.5 and $200M of development; other assets at zero; the evidence grade, Early signal. Checked and found sound: the November milestone is in cash once and in no milestone line. The buybacks and the planned 25% distribution are returns to owners; they are taken off the value nowhere and counted once in the cash schedule. The $75M of sales milestones is what an approved drug would earn and the engine applies the odds once; the draft's sentence that sized it on odds-weighted sales was rewritten. The registry confirms the designs: RENEW is double-blind against placebo in transfusion-dependent patients for whom erythropoietin-type drugs have failed or are unlikely to work, ELRiSE MDS is open-label against epoetin alfa, ELRiSE MF is blinded against placebo and excludes patients who have had luspatercept, and the Duchenne trial is open-label in 36 patients. On the royalty and the milestone split the filed agreement settles nothing: the royalty table, the three milestone tables and the size of every reduction are blacked out, so 13% and the split remain estimates. On the hospital licence the 10-K for 2022 says that Keros owns the elritercept patents and licenses from the hospital one patent family on ALK2 inhibitors, and the filings show only $350,000 ever paid to the hospital, so no hospital royalty is taken off either drug. The rights plan's end on 9 Apr 2026 is the date set in the 8-K that announced it. Two catalysts were added from the registry: the completion dates of ELRiSE MDS and ELRiSE MF. Not confirmed from a primary source: the cost of October's buybacks and any purchases since; the royalty bands, the milestone triggers and the reductions; whether a patent term extension will be granted; the $350.0M size of the shelf (the registration statement was not opened); the luspatercept and selcodebart results and the rivals' sales (trade press, a transcript and search extracts); the results of ASH abstract 3801; the analyst figures and the share-price history (data sites). Words taken from SEC filings were read through a page-reading tool, not as raw text.",
+  "valueCase": {
+    "whyCheap": "The shares closed 2025 at $20.36, just above the $17.75 paid in the capital return, fell to $11.30 by 6 Mar 2026 after the full-year results, fell 13% to $9.45 on 5 Nov, the day of the third-quarter report, and touched a low close of $9.17 on 9 Nov. They recovered to $14.07 on 2 Dec, after the second milestone and buyback, and closed at $11.61 on 23 Dec. No source read for this review gives a cause for these moves. The market value of $238.3M is below the $277.2M of cash. The market is saying that the cash will be spent before elritercept pays anything: Keros uses about $20M a quarter and the first royalties are about four years away.",
+    "marketFears": [
+      "The cash goes on overhead, early research and Duchenne before the royalties start",
+      "Elritercept proves no better than Reblozyl, which may face cheaper copies by the time it peaks",
+      "The myelofibrosis trial fails as luspatercept's did",
+      "Rinvatercept shows more muscle but no better function"
+    ],
+    "closesGap": [
+      {
+        "event": "Full-year results and the 2027 spending plan (my estimate)",
+        "date": "2027-03-04"
+      },
+      {
+        "event": "First rinvatercept data in Duchenne (guided)",
+        "date": "2027-06-30"
+      },
+      {
+        "event": "Rinvatercept Phase 2 completes; Phase 3 decision",
+        "date": "2028-08-26"
+      },
+      {
+        "event": "RENEW completes; results by early 2029 (my estimate)",
+        "date": "2028-09-15"
+      }
+    ],
+    "trapRisks": [
+      "At $89M a year the spending costs about $4.34 a share each year.",
+      "A $560M raise would be 2.5 times today's market value.",
+      "A good first Duchenne result could lead to a costly Phase 3 on weak evidence.",
+      "A quarter of Takeda cash goes to holders only if it arrives by the end of 2028; most milestones probably fall later.",
+      "Takeda sets the timing and may end the agreement for convenience."
+    ],
+    "financing": "Cash $259.5M at 30 Sep 2026, $277.2M with the November milestone and after October's buybacks, no debt. The company says it lasts into 2029; my schedule agrees (about 2029.4). A $350.0M shelf took effect in September 2026, with $100.0M of it for sales at the market (amounts from the 10-Q as read through a page tool; the registration statement was not opened); none was used in the first nine months of 2026. Up to $40.0M of development milestones may come before the cash runs out, but their triggers are not disclosed.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model's equity value is $511.1M, $24.90 a share against $11.61 (+114%); $13.50 of it is cash. After $89M a year of costs to 2035.5 and a $560M raise it is $8.47 (-27%). The stress test gives $19.76, and $6.02 with the costs as well (-48%). So the shares are below cash and below the model value, and above what is left after the spending. The old record read \"Value trap risk\" on a value after costs just above the price; with today's costs and odds it falls below. Spending decides it. With the yearly figure a fifth lower and the raise unchanged the value after costs is $9.89; charged only to 2032.4, as in the draft of this review, $9.65: both under the price. What could change the read is spending that stops: ended at the close of 2028 with nothing raised, the value after costs would be $16.79, with the drugs kept at the model's value. A win in RENEW would not by itself: with the MDS odds at 90% and the spending unchanged the value after costs is $9.86. Nor would dropping rinvatercept alone: $7.86."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Short-lived",
+    "anchorAsset": "Elritercept, licensed to Takeda, for anemia in lower-risk MDS",
+    "reason": "Graded by the tracker's ownership test: the main asset mostly belongs to a partner. Takeda develops and sells elritercept, keeps all but a royalty of about 13% and the milestones, and may end the agreement for convenience. The length of protection is not the weakness: about 12 years from a first approval, to about 2042, and about $130M a year of royalty at peak on these figures if both uses are approved. There is also no controlled result yet, the main rival is entrenched, and Keros's own drug has no patient data, so Unproven, one step up, would fit the evidence as well. The draft of this review chose Unproven. The second check kept the old record's Short-lived: the Protagonist record grades royalties on drugs that Takeda and another partner sell the same way, and the checker is told to take the lower grade when in doubt.",
+    "exclusivityThrough": "2042",
+    "threats": [
+      "RENEW fails, or shows nothing better than Reblozyl",
+      "Copies of Reblozyl in the early 2030s",
+      "Takeda ends or narrows the programme",
+      "The spending uses up the cash that the royalty should add to"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-23",
+    "checked": true,
+    "annualUSDm": 89,
+    "annualBasis": "The rule for companies with no product sales, from the Q3 2026 accounts. Operating costs $27.191M (research $20.491M, general $6.700M) less the outside cost of rinvatercept ($5.048M, charged on its own line) = $22.14M a quarter, $88.6M a year, entered as $89M. What is in it for the quarter: research staff with stock pay $7.2M, preclinical and development work $4.4M (KER-206 and others), buildings, fees and other research $4.0M, general costs $6.7M; a small credit on closed programmes makes up the difference. Elritercept costs Keros nothing, and Takeda would do the selling. Stock pay of $4.203M is in, $16.8M a year; without it the figure is $72M and the value after costs $9.81. The nine months on the same basis give $97M a year; general costs fell in the third quarter. Dividend income ($2.220M in Q3) is not counted, as elsewhere in the tracker. How this squares with cash: cash operating costs were (27.191 - 4.203) x 4 = $92M a year with rinvatercept in, or about $83M after dividend income, both estimates; reported operating cash use in Q3 without the $20.0M milestone was $16.6M, $66M a year, helped by working capital. The old record had $75M, because it set $32.8M a year of model development against the total, much more than rinvatercept costs today.",
+    "untilYear": 2035.5,
+    "untilBasis": "Two years after the modelled launch of rinvatercept (2033.5), the one drug in trials that Keros owns: 2035.5, 8.6 years from the valuation date. The draft charged to 2032.4, two years after the launch of elritercept in MDS, which is Takeda's drug; the second check moved it. The tracker's rule asks when the company can pay its own way and, for a company with no sales, takes that as two years after the launch of its own lead drug. The Voyager and Arvinas records, where a partner's royalty line also carries more value than anything the company owns, set the date by the owned drug. Rinvatercept does not carry the most value: its line is below zero after its trial costs. It sets the date as the drug Keros owns and pays for, and the staff and laboratories in the yearly figure are there for it and for the earlier research, not for elritercept, which costs Keros nothing. The line that does carry the value gives nearly the same year when the rule's own question is put to it. On the model's sales the 13% royalty would bring about $29M in 2032 and $59M in 2033 if both uses are approved, against $89M a year of spending. It first covers the spending in 2034, or in 2035 if only MDS is approved, and reaches about $130M a year at its peak in 2037. Launch plus two years suits a drug a company sells itself, which keeps most of each sale; a royalty keeps 13%. The milestones due around approval would help in those years, but they are one-off and the drug lines already hold them. Charged to 2032.4 with the draft's $305M raise the value after costs would be $9.65; to 2035.5 with that raise, $6.99. The charge assumes today's cost base for all that time. If rinvatercept fails, as the model's odds say is likely, most of it could be cut: with the spending ended at the close of 2028, about when the Phase 2 completes and RENEW reads out, and nothing raised, the value after costs would be $16.79, with the drugs kept at the model's value.",
+    "raiseUSDm": 560,
+    "raiseBasis": "A cash schedule from 30 Sep 2026, the date of the balance sheet, to 2035.5, 8.75 years. Out: $72.2M a year in cash ($89M less $16.8M of stock pay) = $632M; rinvatercept's development, not weighted by odds, $200M, all of which falls before 2035.5; the $6.1M of buybacks still authorised after October. Total $838M. In: cash $277.2M. Shortfall $561M, entered as $560M; the draft's schedule to 2032.4 gave $305M. Left out, as in the tracker's other records: interest, unearned milestones and royalties on a drug not yet approved. Over nine years that matters: the model's own milestones and royalties before 2035.5, at the model's odds and before tax, come to about $247M, and with them the raise would be $315M and the value after costs $7.07; with no raise at all it would be $1.08. A smaller raise lowers the figure, because the rule sells new shares at $11.61, above what a share is worth after costs. The convention is kind to today's holders in that way, and the larger raise is why the value after costs fell less than three more years of spending would suggest. Against the company's statement: on this schedule cash runs out in about 2029.4, and in 2029.7 at rinvatercept's present rate, inside its \"into 2029\". $560M is 2.5 times today's market value and 48.2M new shares, 2.3 times today's count: a convention, not a forecast. The charter allows 200M shares, so the count would not stop it. In practice the company would drop or partner rinvatercept, cut costs, or raise after RENEW. At half the share price: $4.98.",
+    "_checkNote": "Changed by the review of 23 Dec 2026: the yearly figure is kept at $89M, the end year moved from 2032.4 to 2035.5 and the raise from $305M to $560M. The yearly figure was rebuilt from the third-quarter cost lines that an independent checker confirmed at the source the same day (research 20.491, general 6.700, stock pay 4.203) and from the 10-Q's research table as that checker gives it (rinvatercept 5.048, nonclinical and development 4.387, staff with stock pay 7.202, fees 1.442, buildings 2.084, other 0.484, less 0.156 of credits on closed programmes = 20.491): 27.191 - 5.048 = 22.143 a quarter, $88.6M a year. Only rinvatercept's outside cost is out, because its line charges it; staff, rent and stock pay are in; Takeda pays for elritercept; nothing is charged twice. The third quarter is the lowest of the year (the nine months on the same basis give $97M a year), and cash that lasts only \"into 2029\" implies the company expects to spend more than this, so the figure is more likely low than high. The end year follows the rule as the tracker's Voyager and Arvinas records read it, two years after the launch of the drug the company owns. Rinvatercept is that drug although its line is below zero, and the royalty on the partner's drug, which carries the value, would not cover the spending before 2034 (both uses) or 2035 (MDS alone) on the model's own sales, so the two readings end within about a year and a half of each other; untilBasis gives the value on the draft's date. The cash schedule was rebuilt from the balance sheet of 30 Sep 2026: $72.2M x 8.75 years = $632M, plus $200M of rinvatercept development and $6.1M of buybacks, less cash of $277.2M = $561M, entered as $560M. The engine charges the yearly spending from the valuation date, so the weeks between the balance sheet and that date are counted in the raise but taken off neither the cash nor the value, as in the tracker's other records. The value after costs fell from $9.70 to $8.47: the cash change takes $0.05, the longer charge with the draft's raise would bring it to $6.99, and the larger raise, counted at a share price above what a share is worth after costs, gives $1.48 back."
+  },
+  "pipelinePromise": {
+    "date": "2026-12-23",
+    "checked": true,
+    "grade": "Early signal",
+    "assetId": "elritercept-mds-anemia",
+    "drug": "Elritercept",
+    "indication": "Anemia in lower-risk MDS",
+    "evidence": "Open-label Phase 2, no control group: 39.0% of 77 patients transfusion-free for 8 weeks or more, 31.8% for 24 weeks or more, median duration 110.9 weeks. Two Phase 3 trials are recruiting.",
+    "vsStandard": "No direct comparison with Reblozyl. ELRiSE MDS tests it against epoetin alfa, which Reblozyl has already beaten. The rate without ring sideroblasts was 28.0%.",
+    "mechanism": "The approach is proven in MDS by Reblozyl, a related trap for the same family of signals. Reblozyl itself missed its Phase 3 in myelofibrosis.",
+    "path": "Fast Track. RENEW completes in September 2028; Takeda aims to file in its fiscal 2028 to 2029.",
+    "risk": "The Phase 2 rate shrinks against placebo, or the drug wins but adds little to Reblozyl.",
+    "provesIt": {
+      "event": "RENEW Phase 3 (primary completion; results by early 2029, my estimate)",
+      "date": "2028-09-15"
+    }
   }
- ],
- "sources": [
-  {
-   "name": "Keros Q3 2026 Form 10-Q (StockTitan copy)",
-   "url": "https://www.stocktitan.net/sec-filings/KROS/10-q-keros-therapeutics-inc-quarterly-earnings-report-9b443ab1ccc9.html",
-   "date": "2026.11.05"
-  },
-  {
-   "name": "Keros Q3 2026 results press release",
-   "url": "https://www.stocktitan.net/news/KROS/keros-therapeutics-reports-recent-business-highlights-and-third-pgggjegyko0l.html",
-   "date": "2026.11.05"
-  },
-  {
-   "name": "Keros Nov 2026 corporate presentation (8-K)",
-   "url": "https://www.stocktitan.net/sec-filings/KROS/8-k-keros-therapeutics-inc-reports-material-event-ffb07f240a71.html",
-   "date": "2026.11.05"
-  },
-  {
-   "name": "Keros 8-K on Nov 2026 milestone and buyback (runway into 2029)",
-   "url": "https://www.stocktitan.net/sec-filings/KROS/8-k-keros-therapeutics-inc-reports-material-event-25d2ee78e32f.html",
-   "date": "2026.11.16"
-  },
-  {
-   "name": "Keros additional $5M share repurchase release",
-   "url": "https://www.stocktitan.net/news/KROS/keros-therapeutics-announces-additional-5-million-share-repurchase-wbo3mt466qel.html",
-   "date": "2026.11.16"
-  },
-  {
-   "name": "StockAnalysis KROS statistics",
-   "url": "https://stockanalysis.com/stocks/kros/statistics/",
-   "date": "2026.11.25"
-  },
-  {
-   "name": "StockAnalysis KROS forecast",
-   "url": "https://stockanalysis.com/stocks/kros/forecast/",
-   "date": "2026.11.16"
-  },
-  {
-   "name": "Finviz KROS quote and headlines",
-   "url": "https://finviz.com/quote.ashx?t=KROS",
-   "date": "2026.11.25"
-  },
-  {
-   "name": "Market Updates on Silence Therapeutics buyout and KROS move",
-   "url": "https://www.stocktitan.net/news/SLN/a-phase-3-win-and-a-130-takeover-premium-lit-up-rare-blood-disease-7waclyumx13w.html",
-   "date": "2026.10.20"
-  },
-  {
-   "name": "Keros website",
-   "url": "https://www.kerostx.com",
-   "date": "2026.11.26"
-  }
- ],
- "researchNotes": "VERIFIED THIS SESSION: Q3 2026 10-Q (via StockTitan copy; cover address 1050 Waltham Street, Lexington, MA; 19,624,374 shares at 2026-10-30), Q3 release, Nov 5 and Nov 16 8-Ks, headline lists (stocktitan, finviz), stockanalysis statistics and forecast, ClinicalTrials.gov records for RENEW, ELRiSE MDS, ELRiSE MF, rinvatercept DMD and domagrozumab, ASH 2024 data release, Fast Track announcement coverage, Rytelo and Sarepta Q3 sales. HQ and website are now verified. UNVERIFIED: SEC originals (EDGAR and the investor site were not opened; filings read through StockTitan copies); Takeda pipeline PDFs could not be read (encrypted), so no Takeda filing-timing guidance and no confirmation of Takeda data at ASH Dec 2026; elritercept and rinvatercept patent expiries; whether the MGH license covers elritercept or rinvatercept (applied as a 2 to 3 point margin haircut); Reblozyl Q3 2026 sales and label wording; class descriptions (ActRIIA-Fc); rinvatercept Phase 1 safety details beyond no dose-limiting toxicities or serious adverse events; the XBRL term loan amendment tag. CONFLICTS: DMD Phase 2 size is 36 on ClinicalTrials.gov and about 24 in the Nov 2026 presentation (company presentation is the more current statement of intent; registry is the larger enrollment ceiling); finviz shows 19.83M shares versus 19.62M on the 10-Q cover (cover used); runway reads 'into 2H 2028' in the 10-Q and 'into 2029' in the Nov 16 8-K (later one is more credible because it counts the milestone). CORRECTIONS MADE TO THE DRAFT: MDS peak sales fell from $1.0B to $700M because the draft's inputs only produced $394M; MF peak fell from $500M to $350M (share assumption was too high); expected milestones cut from $700M to $550M because $740M of sales milestones need combined end-market sales that the haircut peaks do not reach and tier thresholds are undisclosed; approval odds lowered (MDS 63% to 58%, MF 50% to 42%) because Phase 2 data are single-arm or small; launch years pushed 0.2 to 0.5 years; RENEW dose claim removed (not in the registry record); verdict changed from 'Mispriced on the evidence'. Seed notes were too generous on elritercept peak sales and margin and on DMD peak and odds; the draft was still generous. LEFT OUT: rinvatercept in ALS (regulator engagement 2H 2026, no trial), KER-206 for bone disorders (nonclinical), cibotercept (KER-012, PAH trial stopped Jan 2025), Hansoh Greater China royalties. MODEL READ-OUT: with my inputs I estimate pipeline rNPV of roughly $300M (MDS about $220M, MF about $65M, DMD about $10M) using a rough re-creation of the stated S-curve model, plus $279.5M cash = about $580M, or about $28 per diluted share against $13.28. That still exceeds the price by more than 50%. Two items the model does not charge explain part of the gap: about $80M of present-value corporate overhead (G&A of about $27M a year to 2030) and unmodelled R&D on ALS, KER-206 and research (the run-rate R&D is about $80M a year versus $200M of DMD cost modelled). Netting those, I estimate about $22 to $25 per share, still 65% to 90% above the price. I did not force the gap shut: the remaining discount plausibly reflects 2030-plus cash flows, a likely financing before first royalties, a $375M capital return that cut cash in 2025, and the high likelihood that DMD data or spend consume value. Milestone value (about half of elritercept value) is contractual but depends on undisclosed sales tiers and approvals; excluding milestones the pipeline rNPV is about $100M and per-share value about $19 before overhead.",
- "valueCase": {
-  "whyCheap": "The shares trade just below pro forma cash because the only revenue-bearing asset, elritercept, belongs to Takeda, pays Keros royalties only after about 2030, and has no readout inside 18 months. Cash burns at about $25M a quarter with no revenue until then, the value that sits with Keros (rinvatercept in DMD) rests on open-label early data in a class that has failed before, and the 2025 cibotercept PAH failure, a 45% staff cut in May 2025, the $375M of cash returned in late 2025 and a $350M shelf with $100M of ATM capacity (effective Sept 2026) keep investors cautious. The stock is already up about 20% since Oct 19 ($11.06).",
-  "marketFears": [
-   "Cash of about $279.5M burns at about $25M a quarter and will be mostly spent by 2029, so the cash is not free",
-   "A financing before any elritercept Phase 3 data: a $150M raise at $13.28 adds about 58% to the share count",
-   "Open-label rinvatercept data in DMD will not show function benefit, and the myostatin class has failed in DMD",
-   "Elritercept shows only luspatercept-like efficacy, leaving a small royalty in a market where Reblozyl is established"
-  ],
-  "closesGap": [
-   {
-    "event": "FY2026 results: year-end cash, burn and runway wording",
-    "date": "2027-03-04"
-   },
-   {
-    "event": "Initial rinvatercept DMD Phase 2 data (H1 2027)",
-    "date": "2027-03-31"
-   },
-   {
-    "event": "Larger rinvatercept DMD dataset and Phase 3 or partnering decision (my estimate)",
-    "date": "2027-12-31"
-   },
-   {
-    "event": "RESTORE Phase 2 MF primary completion (Takeda)",
-    "date": "2028-02-28"
-   }
-  ],
-  "trapRisks": [
-   "Spending about $200M on a DMD Phase 3 with 8% approval odds would consume most of the cash and force a dilutive raise",
-   "Royalty tier and MGH sublicense payments could cut the net royalty and milestones below the model, and sales milestones ($740M) need high net sales and may not all be reached",
-   "A take-under after weak DMD data, since the stock already trades near cash",
-   "Takeda delays or narrows elritercept filings, pushing the royalty past 2030",
-   "Cash burn on ALS, KER-206 and overhead of about $100M a year erodes the pro forma cash before any royalty arrives"
-  ],
-  "financing": "About 11 quarters of cash at about $25M net burn (opex $27.2M less $2.2M of dividend income), consistent with management's 'into 2029'. A raise is likely in 2028 to fund a DMD Phase 3 unless the remaining $40M of Takeda development milestones or a DMD partner arrive; at $13.28, $150M would issue about 11.3M shares (58% of basic). The diluted share count includes only securities that exist today; no going-concern doubt is stated in the 10-Q.",
-  "verdict": "Value trap risk",
-  "verdictReason": "On my corrected inputs the model value is roughly $22 to $28 per share against $13.28, but most of it is milestones and royalties that start about 2030, while about $100M a year of burn and a likely DMD-funded raise run ahead of them. Shareholders may not capture that value if cash is spent or diluted before the royalties arrive."
- },
- "_verified": true,
- "longTermAssets": {
-  "grade": "Short-lived",
-  "anchorAsset": "elritercept (KER-050/TAK-226) in lower-risk MDS anemia, partnered with Takeda",
-  "reason": "Elritercept is in Phase 3 (RENEW placebo-controlled, no readout before late 2028) with only single-arm Phase 2 proof (39.1% transfusion independence), in a lower-risk MDS market where Reblozyl is already approved, with estimated peak sales of about $700M. Takeda holds worldwide rights outside Greater China, so Keros keeps only a low-teens to high-teens royalty (13% net margin in the record) plus milestones, and its wholly owned rinvatercept is an open-label Phase 2 in Duchenne with 8% approval odds.",
-  "exclusivityThrough": "2042",
-  "threats": [
-   "RENEW fails or shows efficacy no better than Reblozyl (luspatercept), which is already approved and entrenched, leaving a small royalty in a crowded class (Rytelo, ESAs)",
-   "Takeda controls filing timing, pricing and priorities and could delay or narrow elritercept; the royalty tier and possible MGH payments could cut Keros's net share below the modelled 13%",
-   "Cash burn of about $25M a quarter and a likely dilutive raise (a $150M raise adds about 58% to shares) before any royalty starts around 2030, while rinvatercept in DMD sits in a class that has failed before (domagrozumab) and needs a roughly $150-200M Phase 3"
-  ],
-  "checked": true
- },
- "spending": {
-  "date": "2026-11-29",
-  "checked": true,
-  "annualUSDm": 75,
-  "annualBasis": "Opex is $27.2M a quarter (about $109M a year); the record's notes put G&A at about $27M and run-rate R&D at about $80M a year, and the model charges $32.8M a year of DMD development, so about $76M a year (G&A plus about $47-49M of R&D on ALS, KER-206, research and DMD spend above the modelled charge) is uncharged. Takeda runs and funds elritercept, so there is no selling cost, and the $40.8M of LTM revenue is milestones and the $2.2M a quarter of dividend income falls as cash is spent, so nothing is netted off.",
-  "untilYear": 2032.4,
-  "untilBasis": "Elritercept is modelled to launch in 2030.4 and Keros keeps only a 13% royalty, which does not cover about $75M a year of overhead until near peak sales, so launch plus two years (2032.4) applies; the record gives no earlier self-funding date.",
-  "raiseUSDm": 200,
-  "raiseBasis": "Net burn of about $100M a year ($109M opex less $8.8M dividend income) over 5.65 years from the Sept 2026 cash date to 2032.4 is about $566M, plus about $8M of buybacks and about $80-100M for a DMD Phase 3 ($150-200M) above today's run-rate, less $279.5M cash, about $30M of the remaining $40M Takeda development milestones (25% goes back to holders), about $140M for roughly half of the $280M commercial milestones, and a few $M of early royalties; this gives about $195-200M. Debt is $0, and cash lasts to about mid-2029 at $100M a year, in line with the 'into 2029' guidance and above the record's $150M 2028 raise.",
-  "_checkNote": "The record supports the numbers: G&A about $27M plus uncharged R&D gives $75-76M a year, 2030.4 plus 2 gives 2032.4, and the raise recomputes to about $195-200M. I kept the figures and corrected the burn period to 5.65 years (from the Sept 2026 cash date) from 5.5."
- },
- "pipelinePromise": {
-  "date": "2026-11-29",
-  "checked": true,
-  "grade": "Early signal",
-  "assetId": "elritercept-mds-anemia",
-  "drug": "elritercept",
-  "indication": "Anemia in lower-risk myelodysplastic syndromes (second-line and ESA-naive)",
-  "evidence": "No randomized data exist yet: the Phase 2 was single-arm (n=87 efficacy-evaluable, Aug 2024 cutoff) with transfusion independence of 8 weeks or more through week 24 in 39.1% (27/69), erythroid response 55.2% (48/87) and median response duration 134.1 weeks; the controlled Phase 3 RENEW (n=225, 2:1 versus placebo, same endpoint) has not read out.",
-  "vsStandard": "No head-to-head or randomized comparison exists, and the record says cross-trial comparison with luspatercept's randomized rates is unreliable; Reblozyl is approved for lower-risk MDS anemia (label scope not re-verified in the record), and ELRiSE MDS versus epoetin uses a stricter endpoint (12 weeks plus a 1.5 g/dL hemoglobin rise) in first line.",
-  "mechanism": "Same ligand-trap class as luspatercept (Reblozyl, Bristol Myers Squibb), which is approved for lower-risk MDS anemia, but the record's class description of elritercept as an ActRIIA-Fc trap is unverified and no human genetics are cited.",
-  "path": "Fast Track for lower-risk MDS anemia (March 2024); Takeda runs two Phase 3 trials, RENEW (started May 2025) and ELRiSE MDS (first patient Jul 2026), but the record shows no regulator agreement on a filing package and no orphan designation.",
-  "risk": "RENEW misses or shows a transfusion independence rate no better than luspatercept, leaving the single-arm Phase 2 result without randomized confirmation and Keros with a small royalty (about 13% net) in a crowded market.",
-  "provesIt": {
-   "event": "RENEW primary completion (first randomized readout, Takeda-run); no earlier dated elritercept readout",
-   "date": "2028-09-15"
-  },
-  "_checkNote": "The grade of Early signal holds: RENEW is the only controlled trial, it is unread, and the Phase 2 is single-arm, so no higher grade is met and no safety or regulatory dispute justifies Contested. I only tightened wording the record does not fully support: Reblozyl's label scope and the ActRIIA class description are both flagged unverified in the record."
- }
 }

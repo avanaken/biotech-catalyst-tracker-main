@@ -5,232 +5,166 @@
  "hq": "Abingdon, England (US office: Conshohocken, Pennsylvania)",
  "website": "https://www.immunocore.com",
  "status": "independent",
- "statusNote": "No takeover offer, merger or tender offer found. The company site and Stock Titan press-release lists show nothing after 9 Nov 2026 (investor conference notice), and the SEC 8-K list shows no deal filing through the 6 Nov 2026 results 8-K. The Gates Foundation agreement has a conditional compensation clause: if the company defaults in ways it controls, the Foundation can sell shares back or require a buyback, and a change of control within 12 months at more than 150% of that valuation would trigger a payment of the difference (no dollar amounts disclosed in the 10-Q).",
+ "statusNote": "Independent. No offer, merger, strategic review or share sale was found in the SEC filing list or the company news list to 23 Dec 2026; the last 8-K is of 6 Nov 2026. One clause to know: under the Gates Foundation agreement, if the company defaults in certain ways the foundation may sell its shares or require a buy-back, and a change of control within 12 months at more than 150% of that value would trigger a top-up payment (no amount disclosed).",
  "profile": "commercial_stage",
  "oneLiner": "UK-based biotech that sells KIMMTRAK (tebentafusp), the only approved systemic therapy for HLA-A*02:01-positive metastatic uveal melanoma, and is developing PRAME- and gp100-directed T-cell engagers in melanoma and other solid tumors.",
- "whyOnList": "The stock trades at an enterprise value of about $1.0B (market cap $1.52B plus $402.5M convertible notes less $901.3M cash and securities), or 2.4x last-twelve-month revenue of $429M, for a franchise with about 58-60% product-level margins. TEBE-AM overall survival topline (Q2 2027) is the main binary event; a win would add a second KIMMTRAK indication in up to 4,000 US and European patients. The shares are down 26% over one year and 15% year to date after a flat Q3 and a slip in TEBE-AM timing, which is why it screens cheap.",
+ "whyOnList": "At $29.01 (23 Dec 2026) the market value is $1,567M on 54.0M diluted shares, $1,188M after $379M of cash net of the convertible notes and of a $120.0M rebate payment due by the end of December. For that a holder gets Kimmtrak, with $429.3M of sales in the last four quarters, and three cancer lines in trials. The model gives $37.79 a share (+30.3%) and $21.54 (-25.8%) after research and overhead that the drug lines do not charge. Next: 2026 results in late February, then survival results of Kimmtrak in skin melanoma (TEBE-AM) in the second quarter of 2027.",
  "therapeuticAreas": [
   "Oncology",
   "Melanoma",
   "T-cell engagers"
  ],
  "market": {
-  "price": 29.415,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 1520.2,
+  "price": 29.01,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 1499.3,
   "sharesBasicM": 51.681,
-  "sharesDilutedM": 53.5,
-  "sharesNote": "Basic: 51,681,376 ordinary shares outstanding at 31 Oct 2026 per the Q3 10-Q cover; 1 ADS = 1 ordinary share, so ADS equivalents equal shares. The 5,793,501 deferred shares (10-Q; rights not described there, assumed to carry no economic rights) are excluded. No pre-funded warrants are disclosed. Diluted adds about 0.96M for in-the-money options and 0.91M for unvested restricted stock units (RSUs). At 30 Sep 2026 there were 10.71M options at a $30.99 weighted average strike (7.86M exercisable at $29.40; 2026 grants priced at $28.52-34.71; 2026 exercises averaged $25.21) and 0.91M RSUs. The strike distribution is not disclosed, so the colleague's assumption of about 3.0M options in the money at an average strike near $20 (treasury method) is kept and flagged as an estimate. The 2.50% convertible notes convert at about $94.70 per ADS (10.5601 ADS per $1,000, 8-K), far above $29.415, so no conversion shares are included; the 10-Q and 8-K mention no capped call. No financing since the balance-sheet date; the $250M Jefferies at-the-market program has had no sales. Nine-month financing inflow of $20.9M was option exercises.",
-  "cashUSDm": 901.3,
+  "sharesDilutedM": 54.0,
+  "sharesNote": "One American depositary share is one ordinary share (10-K cover), so no conversion is needed. Basic: 51,681,376 at 31 Oct 2026 (10-Q cover). Added: 913,757 unvested stock units, counted in full, and 1.42M net from options. Sum 54.0M. The options: 10,713,054 were outstanding at 30 Sep 2026 at an average $30.99, above the share price, but the average hides a wide spread. The 10-Q gives them $46.3M of value at that date, when the shares closed at $30.29 (secondary), which is 1.53M shares by the treasury method. Moved to $29.01, with about 4M options below the price (my estimate; no price bands are published), the value is about $41M, or 1.42M shares; with 3M to 5M such options the answer is 1.4M to 1.5M. At the model value more options would count: on the average price about 54.5M shares and $37.43 ($21.33 after costs). That is a low-side count, because options priced above the model value do not offset the others. The convertible notes add nothing: they convert at about $94.70, against $29.01. Left out: 5,793,501 deferred shares, which have no vote, no dividend and no real claim on capital. No warrants were found. The old record had 53.5M.",
+  "cashUSDm": 781.3,
   "cashDate": "2026-09-30",
+  "cashNote": "Cash $512.2M plus marketable securities $389.1M = $901.3M at 30 Sep 2026 (10-Q), less the approximately $120.0M of accrued rebates and other sales deductions that the 10-Q says the company expects to pay in the three months to 31 Dec 2026 = $781.3M. No share sale, borrowing or deal since. The payment is taken off because it is a fixed amount in a filing, due after the balance sheet date for sales already booked, and nothing else in this record charges it: Kimmtrak's sales are net of rebates and the yearly spending holds none. Management tied its size to about five years of French rebates that fell due together (call); the 10-Q says the French price was agreed only in 2025. The Sarepta and Protara records take off fixed one-off amounts in the same way. Not taken off: the other $56.6M of rebates, chargebacks and returns owed at 30 Sep 2026 ($176.6M in all; $41.6M of it is not payable within 12 months), which is ordinary working capital and stands against $88.0M of receivables from customers; and ordinary spending since September. The figure is cautious by up to about $0.69 a share, because about $38M of new rebates is set aside each quarter on current sales while old ones are paid (my estimate: $112.5M set aside in nine months). With nothing taken off $40.01 ($23.76 after costs); with only the amount by which all rebates owed exceed receivables, $88.6M, $38.37 ($22.12 after costs); with all $176.6M $36.74 ($20.49 after costs). When the balance sheet of 31 Dec 2026 is filed, cash should be taken as reported, with nothing more taken off for this payment.",
   "debtUSDm": 402.5,
-  "debtNote": "2.50% convertible senior notes due 1 Feb 2030, $402.5M face (carried at $394.75M net of issuance costs; fair value $363.6M). Out of the money at a conversion price of about $94.70, so treated as debt and not in diluted shares. Company may redeem from 5 Feb 2027 only if the ADS price is at least 130% of the conversion price (about $123) for 20 of 30 trading days. Stockanalysis.com shows $435.7M of debt because it adds $41.0M of lease liabilities; leases are excluded here. The Pharmakon loans were repaid in 2024; no royalty financing found.",
+  "debtNote": "2.50% convertible senior notes at face value, $402.5M, due 1 Feb 2030 (carried at $394.8M, fair value $363.6M). They convert at 10.5601 shares per $1,000, about $94.70 a share, so they are debt. The company may redeem them from 5 Feb 2027 only if the shares trade at 130% of that price. Holders can ask for repayment at face value on a change of control. At fair value $38.51 ($22.26 after costs). Left out: leases ($41.0M present value), which run through costs, and rebates, which are not debt: the payment due in the fourth quarter of 2026 is taken off cash and the rest is working capital (see the cash note). No loan or royalty financing.",
   "quarterlyOpexUSDm": 115.8,
-  "runwayGuidance": "10-Q: cash and marketable securities plus anticipated KIMMTRAK revenue \"will enable us to fund our operating expenses and capital expenditure requirements for at least twelve months\" from the filing date. The 10-Q also says the company will need additional financing for long-term clinical development and will consider it when market terms are favorable. No going-concern language. About $120M of sales rebate accruals are payable in Q4 2026.",
+  "runwayGuidance": "10-Q (6 Nov 2026): cash, securities and expected Kimmtrak revenue \"will enable us to fund our operating expenses and capital expenditure requirements for at least twelve months\". The company also says it will consider more financing for long-term trials when market terms are favorable. No going-concern wording. Operations brought in $22.2M in nine months of 2026, helped by $34.3M of accrued costs not yet paid. No numeric sales or cost guidance.",
   "ltmRevenueUSDm": 429.3,
   "consensusPriceTargetUSD": 59.3,
-  "analystRatingSummary": "12 analysts: 6 Strong Buy, 2 Buy, 4 Hold, 0 Sell; mean target $59.30, median $57.50, range $33-$84 per stockanalysis.com, Nov 2026 (finviz shows 14 analysts, 9 Buy, 5 Hold, mean target $61.18)."
+  "analystRatingSummary": "12 analysts (stockanalysis.com, updated 16 Dec 2026; secondary): 6 strong buy, 2 buy, 4 hold; mean target $59.30, median $57.50, range $33 to $84. Revenue estimate for 2026 $436.9M ($429.6M to $444.2M).",
+  "week52High": 37.952,
+  "week52Low": 25.613
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "No royalty interests, listed stakes or priority review vouchers found. Early pipeline (IMC-R117C, IMC-S118AI type 1 diabetes, IMC-U120AI atopic dermatitis, IMC-M113V HIV, brenetafusp ovarian and lung cohorts, ATOM, DUET-UVEAL) is not valued; it also consumes R&D cash that the asset lines do not charge (see researchNotes).",
+ "otherAssetsNote": "None. Genentech holds the rights to an older drug (MAGE-A4) and would owe milestones and royalties, but no filing gives amounts and the company calls them unlikely. Not valued: tax losses of $773.7M in the UK and $113.6M in the US at 30 Sep 2026, fully reserved, and the UK patent box, which taxes qualifying profit at 10%. The model taxes every profit at 21%, so both would add value if the company earned steady profits. It pays almost no tax today.",
  "thesis": {
   "bull": [
-   "KIMMTRAK returns to double-digit growth (Q3 underlying growth was about 10% after wholesaler stocking in Q2 and one fewer US sales week) as ex-US launches mature, and sales reach about $550M by 2029-2030 on about 58-60% margins.",
-   "TEBE-AM (n=540, overall survival primary) is positive in Q2 2027, adding a second KIMMTRAK indication in up to 4,000 US and European patients and a supplemental BLA (sBLA) filing in H2 2027.",
-   "Brenetafusp plus nivolumab beats a nivolumab-based control on progression-free survival in first-line melanoma (PRISM-MEL-301, n=680), a 10,000-patient US and European population, and the PRAME target opens ovarian and lung cancer.",
-   "Net cash of about $500M after the convertible and positive nine-month operating cash flow ($22.2M) mean the Phase 3 programs are funded without new equity in the near term; the notes mature in Feb 2030 against $901M of cash."
+   "Kimmtrak doubled five-year survival in a controlled trial (16% against 8%) and is the standard first treatment in its group. Sales were $324.8M in nine months of 2026 (+10%).",
+   "It costs under 1% of sales to make, no royalty is owed, and US and European protection runs to about the second quarter of 2035.",
+   "TEBE-AM reports in the second quarter of 2027. Success would add about $4.61 a share; Kimmtrak would then be the only one of the new drugs in this setting with a survival benefit from a controlled trial.",
+   "Brenetafusp with Kimmtrak kept 70% of 17 first-line uveal patients alive at two years; a controlled trial is planned and has no value here.",
+   "Cash of $781.3M, after a $120.0M rebate payment due by the end of December, is nearly twice the notes due in 2030, and no share sale is needed on this model."
   ],
   "bear": [
-   "KIMMTRAK growth has slowed from 30% (2024) and 29% (2025) to about 9% (2026 consensus): Q3 sales fell 1.4% year on year to $102.2M and US sales fell 7.5% to $62.2M, so the uveal pool may be saturating faster than ex-US launches (Europe +4.2% in Q3) can offset.",
-   "TEBE-AM topline slipped from 'as early as end of 2026' to Q2 2027, and the post-PD-1 cutaneous melanoma setting is crowded: RP1 (Replimune) won accelerated approval on 6 Aug 2026 and Amtagvi (Iovance) sells about $400M a year. A three-arm trial against investigator's choice can miss on overall survival.",
-   "Brenetafusp's controlled-trial bar is high: the control may be nivolumab plus relatlimab, and Phase 1/2 melanoma monotherapy response was only 12%.",
-   "R&D of about $280M a year across three Phase 3 trials and early programs keeps the company near break-even (nine-month net loss $2.1M, Q3 net loss $14.2M), so cash accrues to the pipeline, not to shareholders.",
-   "Short interest is 15-17% of shares (7.7-7.8M shares; 14.6-17.2 days to cover depending on source), and the 52-week range ($25.61-$40.71) shows the stock has sold off despite a $59 analyst mean target."
+   "Research, selling and overhead run at $463M a year against $436M of sales. $223M a year of that is in no drug line; charging it for five years takes the value to $21.54.",
+   "Kimmtrak is mature: at least 70% of eligible patients are already reached, US treatment time is steady at about 14 months, and sales were flat from the second to the third quarter once stocking is evened out.",
+   "TEBE-AM rests on data without a control group: 10% to 14% of patients responded. The result slipped from as early as the end of 2026.",
+   "Brenetafusp shrank few tumours in melanoma (17% at the trial dose) and almost none in lung cancer (3%). A similar add-on, fianlimab, missed in May 2026.",
+   "A pill, darovasertib, could be approved on 30 May 2027 for uveal melanoma. Its trial had only patients who cannot take Kimmtrak, but the label may not say so."
   ],
-  "keyDebate": "Is KIMMTRAK a $550M franchise that supports the equity on its own, or has demand plateaued near its current $410-440M a year, leaving the stock a bet on TEBE-AM and brenetafusp?"
+  "keyDebate": "Does the research budget earn its cost? Kimmtrak and net cash come to $34.46 a share before costs outside the drug lines and $18.21 after them. The price sits between the two, so holders are counting on lower spending or on trial success."
  },
  "catalysts": [
   {
-   "date": "2026-12-15",
-   "windowEnd": "2026-12-31",
-   "dateLabel": "Q4 2026 (Nov deck); 'later this year' (Q3 release)",
-   "certainty": "guided",
-   "event": "Brenetafusp Phase 1/2 data from the ovarian and lung (NSCLC) cohorts at a medical conference",
-   "assetId": "brenetafusp-first-line-cutaneous-melanoma",
-   "type": "Phase 1 readout",
-   "importance": "medium",
-   "posPct": 40,
-   "winLooksLike": "Confirmed response rates of 20% or more with manageable cytokine release syndrome in either cohort, supporting a registrational path outside melanoma.",
-   "sourceUrl": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
-  },
-  {
    "date": "2026-12-31",
    "windowEnd": "2026-12-31",
-   "dateLabel": "Before end 2026",
+   "dateLabel": "By the end of 2026 (guided; no filing news by 23 Dec)",
    "certainty": "guided",
-   "event": "Clinical trial application or IND filing for IMC-U120AI (CD1a x PD1; atopic dermatitis and other skin autoimmune disease)",
+   "event": "Trial application for IMC-U120AI in atopic dermatitis (no value in the model)",
    "assetId": "",
    "type": "Regulatory submission",
    "importance": "low",
-   "posPct": 85,
-   "winLooksLike": "Filing made on time; no stock impact expected unless it signals a move into large autoimmune indications.",
+   "winLooksLike": "Filed on time.",
    "sourceUrl": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
   },
   {
    "date": "2027-02-25",
    "windowEnd": "2027-03-05",
-   "dateLabel": "Late Feb 2027 (estimated from the 25 Feb 2026 print)",
+   "dateLabel": "Late February 2027 (my estimate; 25 Feb in 2026)",
    "certainty": "estimated",
-   "event": "Q4 and full-year 2026 results: first KIMMTRAK sales print after the Q3 dip and the $120M Q4 rebate payment",
+   "event": "Fourth-quarter and 2026 results: Kimmtrak sales, cash after the $120M rebate payment, and any word on 2027 costs",
    "assetId": "kimmtrak-uveal-melanoma",
    "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 60,
-   "winLooksLike": "Q4 KIMMTRAK sales of about $112M or more (full-year consensus $437M less nine-month $324.8M) and a 2027 outlook consistent with the $480M consensus.",
-   "sourceUrl": "https://stockanalysis.com/stocks/imcr/forecast/"
-  },
-  {
-   "date": "2027-03-31",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "Early 2027 (Q3 release); 1H 2027 (Nov deck)",
-   "certainty": "guided",
-   "event": "Higher-dose results from the IMC-M113V HIV functional-cure Phase 1 (cohorts up to 1,200 mcg, enrollment completed)",
-   "assetId": "",
-   "type": "Phase 1 readout",
-   "importance": "low",
-   "posPct": 25,
-   "winLooksLike": "Clear reduction in viral reservoir or delayed rebound off antiretroviral therapy at the higher doses.",
-   "sourceUrl": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
-  },
-  {
-   "date": "2027-05-06",
-   "windowEnd": "2027-05-12",
-   "dateLabel": "Early May 2027 (estimated from the 6 May 2026 print)",
-   "certainty": "estimated",
-   "event": "Q1 2027 results",
-   "assetId": "kimmtrak-uveal-melanoma",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "KIMMTRAK sales of about $110M or more (about 3% above Q1 2026's $106.7M and near the Q4 2026 level), showing the stocking-adjusted run-rate is intact.",
-   "sourceUrl": "https://finviz.com/quote.ashx?t=IMCR"
+   "importance": "high",
+   "winLooksLike": "Quarterly sales of about $112M, which the $436.9M analysts expect for the year implies, and research spending that does not rise.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1671927/000114036126006721/ef20066378_ex99-1.htm"
   },
   {
    "date": "2027-05-15",
    "windowEnd": "2027-06-30",
-   "dateLabel": "Q2 2027 (guided; event-driven)",
+   "dateLabel": "Second quarter of 2027 (guided; depends on the number of deaths)",
    "certainty": "guided",
-   "event": "TEBE-AM Phase 3 topline overall survival (tebentafusp alone or with pembrolizumab vs investigator's choice, previously treated advanced cutaneous melanoma, n=540; about 180 per arm)",
+   "event": "TEBE-AM: survival with Kimmtrak, alone or with pembrolizumab, in previously treated skin melanoma (540 patients, Phase 3)",
    "assetId": "tebentafusp-previously-treated-cutaneous-melanoma",
    "type": "Phase 3 readout",
    "importance": "high",
    "posPct": 40,
-   "winLooksLike": "Statistically significant overall survival gain (hazard ratio of about 0.75 or better) in at least one tebentafusp arm vs investigator's choice, with cytokine release syndrome and skin toxicity in line with the uveal label.",
+   "winLooksLike": "Longer survival in at least one Kimmtrak arm. That would add about $4.61 a share; a miss would take off about $3.07.",
    "sourceUrl": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
   },
   {
-   "date": "2027-06-30",
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided by Immatics)",
+   "certainty": "guided",
+   "event": "Immatics: final result of SUPRAME, a cell therapy against PRAME in previously treated melanoma",
+   "assetId": "tebentafusp-previously-treated-cutaneous-melanoma",
+   "type": "Competitor",
+   "importance": "medium",
+   "winLooksLike": "For Immunocore: a modest result. A strong one would prove the PRAME target but put a rival in the same HLA-A*02:01-positive patients.",
+   "sourceUrl": "https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update"
+  },
+  {
+   "date": "2027-05-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "IMC-M113V in HIV: results at doses up to 1,200 mcg (no value in the model)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "posPct": 25,
+   "winLooksLike": "More patients control the virus off treatment than the 2 of 5 seen at 300 mcg.",
+   "sourceUrl": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
+  },
+  {
+   "date": "2027-05-30",
+   "windowEnd": "2027-05-30",
+   "dateLabel": "30 May 2027 (FDA goal date)",
+   "certainty": "fixed",
+   "event": "FDA decision on darovasertib with crizotinib (IDEAYA) in metastatic uveal melanoma",
+   "assetId": "kimmtrak-uveal-melanoma",
+   "type": "Competitor",
+   "importance": "medium",
+   "winLooksLike": "For Kimmtrak: a label limited to HLA-A*02:01-negative patients, the only ones in the pivotal trial.",
+   "sourceUrl": "https://finviz.com/news/427703/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma"
+  },
+  {
+   "date": "2027-12-31",
    "windowEnd": "2027-12-31",
-   "dateLabel": "2027 (Nov deck; exact timing not stated)",
+   "dateLabel": "During 2027 (management, 17 Nov 2026; transcript)",
+   "certainty": "guided",
+   "event": "PRISM-MEL-301 completes enrolment (brenetafusp with nivolumab, 680 patients)",
+   "assetId": "brenetafusp-first-line-cutaneous-melanoma",
+   "type": "Other",
+   "importance": "medium",
+   "winLooksLike": "Enrolment ends in 2027, which keeps the result in 2028.",
+   "sourceUrl": "https://stockanalysis.com/stocks/imcr/transcripts/798578-ubs-global-biopharma-conference-2026/"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 or later (the November slides say \"2027+\")",
    "certainty": "estimated",
-   "event": "Initial Phase 1 data for IMC-P115C (half-life-extended PRAME x CD3) in multiple solid tumors",
+   "event": "IMC-P115C: first patient data",
    "assetId": "imc-p115c-prame-positive-solid-tumors",
    "type": "Phase 1 readout",
    "importance": "low",
    "posPct": 30,
-   "winLooksLike": "Confirmed responses at tolerable doses with a longer half-life than brenetafusp, supporting a move to dose expansion.",
+   "winLooksLike": "Confirmed responses with dosing less often than weekly. Immatics' similar drug has 32% in PRAME-high melanoma.",
    "sourceUrl": "https://d1io3yog0oux5.cloudfront.net/_1b11c9e2c92d7fc5ab72da2993727d41/immunocore/db/2265/23007/pdf/IMCR_Corporate_Deck_November_2026.pdf"
   },
   {
-   "date": "2027-08-05",
-   "windowEnd": "2027-08-12",
-   "dateLabel": "Early Aug 2027 (estimated from the 6 Aug 2026 print)",
+   "date": "2028-08-31",
+   "windowEnd": "2028-10-31",
+   "dateLabel": "2028 (management: 6 to 10 months after enrolment ends; my estimate within that)",
    "certainty": "estimated",
-   "event": "Q2 2027 results",
-   "assetId": "kimmtrak-uveal-melanoma",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "KIMMTRAK sales of about $115M or more, on a path to the $480M full-year 2027 consensus (about $120M a quarter); company commentary on the TEBE-AM filing plan if the trial was positive.",
-   "sourceUrl": "https://www.immunocore.com/investors/news/press-releases/detail/133/immunocore-reports-second-quarter-financial-results-and-provides-a-business-update"
-  },
-  {
-   "date": "2027-10-15",
-   "windowEnd": "2027-12-31",
-   "dateLabel": "H2 2027 (estimated; not company guidance)",
-   "certainty": "estimated",
-   "event": "sBLA submission to FDA for KIMMTRAK in previously treated advanced cutaneous melanoma (only if TEBE-AM is positive)",
-   "assetId": "tebentafusp-previously-treated-cutaneous-melanoma",
-   "type": "Regulatory submission",
-   "importance": "medium",
-   "posPct": 38,
-   "winLooksLike": "Submission within 6 months of topline, with a priority review request.",
-   "sourceUrl": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
-  },
-  {
-   "date": "2027-11-05",
-   "windowEnd": "2027-11-12",
-   "dateLabel": "Early Nov 2027 (estimated from the 6 Nov 2026 print)",
-   "certainty": "estimated",
-   "event": "Q3 2027 results",
-   "assetId": "kimmtrak-uveal-melanoma",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "KIMMTRAK sales of about $118M or more (about 15% above Q3 2026's $102.2M).",
-   "sourceUrl": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
-  },
-  {
-   "date": "2028-01-15",
-   "windowEnd": "2028-02-28",
-   "dateLabel": "Q1 2028 (estimated; about 60 days after a Q4 2027 submission)",
-   "certainty": "estimated",
-   "event": "FDA acceptance of the TEBE-AM sBLA, with review type (priority or standard) and action date",
-   "assetId": "tebentafusp-previously-treated-cutaneous-melanoma",
-   "type": "Regulatory submission",
-   "importance": "medium",
-   "posPct": 37,
-   "winLooksLike": "Filing accepted with priority review, which gives a 6-month goal from receipt for an efficacy supplement and an FDA decision around Q2 2028; standard review (10 months) would put it in H2 2028.",
-   "sourceUrl": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
-  },
-  {
-   "date": "2028-02-24",
-   "windowEnd": "2028-03-02",
-   "dateLabel": "Late Feb 2028 (estimated)",
-   "certainty": "estimated",
-   "event": "Q4 and full-year 2027 results",
-   "assetId": "kimmtrak-uveal-melanoma",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "Full-year 2027 KIMMTRAK sales of about $480M or more (consensus) with a 2028 outlook above $520M.",
-   "sourceUrl": "https://stockanalysis.com/stocks/imcr/forecast/"
-  },
-  {
-   "date": "2028-05-04",
-   "windowEnd": "2028-05-11",
-   "dateLabel": "Early May 2028 (estimated)",
-   "certainty": "estimated",
-   "event": "Q1 2028 results",
-   "assetId": "kimmtrak-uveal-melanoma",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 60,
-   "winLooksLike": "KIMMTRAK sales of about $125M or more.",
-   "sourceUrl": "https://finviz.com/quote.ashx?t=IMCR"
-  },
-  {
-   "date": "2028-05-15",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "Not guided; likely 2028 or later (Nov deck: complete registrational trials '2027+'; ClinicalTrials.gov primary completion Oct 2027, last updated Feb 2026, trial still enrolling)",
-   "certainty": "estimated",
-   "event": "PRISM-MEL-301 Phase 3 topline progression-free survival (brenetafusp 160 mcg plus nivolumab vs nivolumab or nivolumab plus relatlimab, first-line cutaneous melanoma, n=680); may fall after May 2028",
+   "event": "PRISM-MEL-301: time without progression, brenetafusp with nivolumab against nivolumab with or without relatlimab",
    "assetId": "brenetafusp-first-line-cutaneous-melanoma",
    "type": "Phase 3 readout",
    "importance": "high",
-   "posPct": 35,
-   "winLooksLike": "Statistically significant progression-free survival gain by blinded central review (hazard ratio of about 0.75 or better) over the control, with a favourable overall survival trend.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT06112314"
+   "posPct": 30,
+   "winLooksLike": "A clear gain over the control on blinded review. That would add about $9.56 a share; a miss would take off about $4.10.",
+   "sourceUrl": "https://stockanalysis.com/stocks/imcr/transcripts/798578-ubs-global-biopharma-conference-2026/"
   }
  ],
  "assets": [
@@ -244,78 +178,104 @@
    "target": "gp100-HLA-A*02:01 peptide complex and CD3",
    "mechanism": "A soluble TCR-anti-CD3 bispecific that redirects T cells to melanocyte gp100 peptide presented on HLA-A*02:01.",
    "stage": "Approved",
-   "stageDetail": "FDA approval 25 Jan 2022 (BLA 761228), four weeks before the 23 Feb 2022 goal date; approved in 39 countries and launched in over 30 (Q3 2026 release); US label last revised Aug 2026; five-year overall survival data accepted by the European Medicines Agency for the European label.",
-   "designations": "Breakthrough Therapy designation (February 2021) and review under the FDA Real-Time Oncology Review pilot and Project Orbis (ASCO Post, Feb 2022). Orphan drug and priority review designations not confirmed in the sources opened (unverified). The label carries a boxed warning for cytokine release syndrome.",
-   "rights": "Immunocore owns worldwide rights and sells directly in the US and Europe; Medison (Canada, Australia, New Zealand, Israel, Central and Eastern Europe, Latin America) and Er-Kim (Turkey, Middle East, North Africa, Caucasus, CIS) distribute elsewhere; partner revenue was $9.9M in Q3 2026 (financial terms not disclosed). No royalties to licensors disclosed in the 10-K or 10-Q.",
+   "stageDetail": "FDA approved 25 Jan 2022, EU 1 Apr 2022; approved in 39 countries and on sale in more than 30. Q3 2026 sales $102.2M (-1.4%; about +10% on the company's adjusted view): US $62.2M (-7.5%), Europe $34.9M (+4.2%), elsewhere $5.1M (+77%). Nine months $324.8M (+10%). The latest US label change, 11 Dec 2026, was administrative.",
+   "designations": "FDA orphan status (10-K) and priority review; EU orphan status. The FDA also gave breakthrough status in 2021 (trade press). Boxed warning for cytokine release syndrome.",
+   "rights": "Immunocore owns the patents and sells in the US and Europe itself. Distributors: Medison (Canada, Australia, New Zealand, Israel, Central and Eastern Europe, Latin America) and Er-Kim (Turkey, Middle East, North Africa). Their sales, $30.9M in nine months of 2026, are inside the reported figure. No royalty owed was found.",
    "econType": "owned",
    "netMarginPct": 58,
-   "econNote": "100% of end-market sales booked by Immunocore, no disclosed royalty (distribution partners' sales are booked as Immunocore revenue). Steady state at $550M sales: cost of goods about 1%, SG&A about 35% (annualised $162M today, growing to about $190M), lifecycle R&D and medical about 6%, leaving about 58% pre-tax. Cross-check: Q3 2026 annualised sales $409M less annualised SG&A $162M and cost of goods $3M gives about 60% before lifecycle R&D.",
-   "peakSalesUSDm": 550,
-   "peakSalesBasis": "Company sales were $238.7M (2023), $310.0M (2024) and $400.0M (2025) per the 10-K; growth slowed from about 30% to about 9% in 2026. Consensus revenue is $437M for 2026 and $480M for 2027 (stockanalysis.com, Nov 2026); growth of 7%, 5% and 2% after 2027 gives about $550M by 2030. The draft's $600M needed growth to continue through 2031 despite a 7.5% US decline in Q3; the seed's $900M is not supported.",
-   "currentAnnualSalesUSDm": 409,
+   "econNote": "58% of net sales, unchanged and checked. At $500M: making the drug under 1% (0.7% of sales in nine months of 2026), selling and overhead about 36% ($162M a year at the Q3 rate, $180M by then), and about 5% for follow-up studies. That leaves 58%. So this margin already carries nearly all of the company's selling and overhead, and what the spending block charges is almost all research. Five points more or less: $40.16 ($23.90 after costs), $35.43 ($19.17 after costs).",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "$500M in 2029, from $550M. Start: $436M a year, the average of the second and third quarters of 2026 at a yearly rate, which evens out about $6M that US wholesalers stocked in the second quarter (call). On that basis the two quarters were $109.9M and $108.2M, so sales did not grow from one to the next, though they were about 9% up on the year. Patients: the company counts about 1,000 a year in the US and Europe, treats about 1,000 today and reaches at least 70% of those eligible (75% to 80% in Europe, more in some countries). What is left, my estimates: US from about $274M to $325M (reach from 70% to about 80% through local clinics, and 1.5% a year of net price; list rose 5.1% in July 2026); Europe from $138M to $152M; other countries from $24M to $45M as launches mature. Sum $522M, less about 4% ($22M) for darovasertib. The US part is the weak point: with the $6M of stocking moved back from the second quarter to the third, US sales were about $69M, $67M, $69M and $68M in the last four quarters, so they have not grown since late 2025, and $325M needs local clinics to add patients again. With the US held at $274M the peak would be about $452M: $35.60 ($19.34 after costs). Darovasertib was tested only in HLA-A*02:01-negative patients, whom Kimmtrak cannot treat; the IDEAYA record in this tracker counts those patients and about $20M of use in HLA-positive patients after Kimmtrak ($240M in all), about what is taken off here. But the FDA application is for metastatic uveal melanoma with no HLA limit stated, it carries data in HLA-positive patients (the IDEAYA record), that company speaks of benefit \"irrespective of HLA status\", and Kimmtrak needs weekly infusions and overnight watching at the start. Kimmtrak has a proven survival gain and darovasertib does not yet, so I expect little loss in first treatment. The larger risk is time on treatment: about 14 months in the US today against a median of 5.3 months in the trial, which a pill to move on to could shorten. No loss $38.80 ($22.54 after costs); 20% lost $34.04 ($17.79 after costs). The model has $449M in 2027, $475M in 2028 and $500M from 2030. Analysts have $436.9M for 2026; a figure of $480M for 2027 in the old record can no longer be read without payment. At $550M $40.08 ($23.83 after costs); with no growth at all $34.86 ($18.61 after costs). The old record's $550M needed 28% growth from $429M.",
+   "currentAnnualSalesUSDm": 436,
    "launchYear": 2022.1,
-   "yearsToPeak": 7.5,
-   "loeYear": 2035,
-   "loeBasis": "US patent including patent term extension expires in 2035 (10-K FY2025; month not stated); 12-year biologic exclusivity from Jan 2022 ends Jan 2034; European supplementary protection certificates run to Q2 2035 and Canada to Q2 2032. yearsToPeak of 7.5 reflects the slower-than-rare-disease ramp observed (peak about 2029-2030).",
+   "yearsToPeak": 7.4,
+   "loeYear": 2035.2,
+   "loeBasis": "2035.2, from 2035.0: a blend by region. US patent with its extension: 2035, month not given. Most of Europe and Australia: second quarter of 2035. Canada: second quarter of 2032. Other countries: 2030 (10-K). Patents of 2030 with a five-year extension end at the same time as Europe's, so I take 2035.4 for the US and Europe (95% of sales) and about 2031.5 for the rest (5%). US exclusivity for biologics, which needs no patent, ends on 25 Jan 2034: if only that held, $36.13 ($19.88 after costs). Newer patents on dosing and formulation (2037 to 2042) are pending and not counted. Medicare can negotiate a biologic's price only from 11 years after approval, 2033 here, for prices from about 2035, so no cut is modelled before protection ends.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Marketed product; the next print (Q4 2026 sales) carries no approval risk. Commercial risk is captured in peak sales, not probability.",
-   "keyTrial": "IMCgp100-202 (NCT03070392): randomized, open-label, 2:1, n=378, previously untreated HLA-A*02:01-positive metastatic uveal melanoma vs investigator's choice of pembrolizumab, ipilimumab or dacarbazine.",
-   "efficacy": "Overall survival hazard ratio 0.51 (95% CI 0.37-0.71), p<0.0001; median 21.7 vs 16.0 months (FDA approval summary). Progression-free survival hazard ratio 0.73 and response rate 9.1% vs 4.8% are carried from the draft and were not re-checked. Five-year follow-up (Annals of Oncology, online 19 May 2026): overall survival hazard ratio 0.67 (95% CI 0.54-0.85), median 21.6 vs 16.9 months, 5-year survival 16% vs 8%.",
-   "safety": "Boxed warning for cytokine release syndrome (89% any grade, 0.8% grade 3-4 in the label's 245 patients; monitor at least 16 hours after the first three infusions). Skin reactions 91%, rash 83% (18% grade 3-4), liver enzyme elevation 65% (AST 13% and ALT 9% grade 3-4), permanent discontinuation for adverse reactions 3.3% (cytokine release syndrome 1.2%). No clinical hold found.",
-   "evidenceGaps": "Open-label control; long-term survival gain is modest (16% vs 8% at five years); unknown how many HLA-A*02:01-positive patients remain untreated in the US as the early backlog clears (company cites about 1,000 uveal patients a year in the US and Europe).",
-   "nextCatalyst": "Q4 and FY2026 results, late Feb 2027 (estimated); consensus implies Q4 sales of about $112M.",
-   "competition": "KIMMTRAK is the only approved systemic therapy for HLA-A*02:01-positive metastatic uveal melanoma; alternatives are checkpoint inhibitors, chemotherapy and liver-directed therapy such as Hepzato (Delcath; not re-verified). IDEAYA's darovasertib plus crizotinib is the closest threat: IDEAYA's 3 Nov 2026 results release headline and a Stock Titan summary indicate a first approval application is complete (primary text not opened), and a Phase 3 adjuvant trial (OptimUM-11) dosed its first patient on 9 Sep 2026. Novartis DYP688 was not re-verified.",
+   "posRationale": "Approved, so 100%. No event is priced on this line; sales risk is in the peak.",
+   "keyTrial": "IMCgp100-202 (NCT03070392): Phase 3, open label, 378 untreated patients, 2 to 1 against pembrolizumab, ipilimumab or dacarbazine; overall survival.",
+   "efficacy": "First analysis: median survival 21.7 against 16.0 months, hazard ratio 0.51 (0.37 to 0.71); time without progression, hazard ratio 0.73; responses 9.1% against 4.8% (US label). Five years: 21.6 against 16.9 months, hazard ratio 0.67 (0.54 to 0.85), 16% against 8% alive.",
+   "safety": "Boxed warning for cytokine release syndrome: patients are watched for at least 16 hours after each of the first three infusions. Serious side effects in 28% (US label). In the label's 245 patients cytokine release was 89%, severe in 0.8%, and 3.3% stopped for side effects (carried from the old record).",
+   "evidenceGaps": "Net price, US insurance cover and the number of patients on treatment by country are not published. How long patients stay on it outside trials is a company estimate (about 14 months; median 5.3 months in the trial).",
+   "nextCatalyst": "2026 results, late February 2027; FDA decision on the rival darovasertib, 30 May 2027",
+   "competition": "The only drug approved for HLA-A*02:01-positive patients. Darovasertib with crizotinib (IDEAYA; FDA date 30 May 2027): in HLA-negative patients 6.9 against 3.1 months without progression and 37.1% responses, survival not mature. Hepzato (Delcath) treats liver tumours. RP2 (Replimune) is in a 280-patient trial to 2030. Immunocore's own brenetafusp combination would be added to Kimmtrak, not replace it.",
    "categoryName": "Metastatic uveal melanoma",
    "categoryArea": "Oncology",
-   "categoryComparators": "KIMMTRAK (Immunocore), Hepzato Kit melphalan hepatic delivery (Delcath), darovasertib plus crizotinib (IDEAYA, application reported complete), DYP688 (Novartis), brenetafusp plus tebentafusp DUET-UVEAL (Immunocore, planned), pembrolizumab (Merck)",
+   "categoryComparators": "Kimmtrak (Immunocore), darovasertib plus crizotinib (IDEAYA, under FDA review), Hepzato Kit (Delcath), RP2 plus nivolumab (Replimune, Phase 2/3), DYP688 (Novartis, Phase 1/2), brenetafusp plus tebentafusp (Immunocore, planned)",
    "risks": [
-    "US uveal demand may be saturating: US sales fell 7.5% year on year in Q3 2026 (stocking and an extra week explain part)",
-    "Rebate pressure: accrued revenue deductions rose to $176.6M from $132.8M at year-end 2025, with $41.6M now non-current",
-    "Darovasertib (IDEAYA) could erode share, mainly in first-line patients, after a possible approval"
+    "Sales level off near today's rate",
+    "A darovasertib label that includes HLA-A*02:01-positive patients",
+    "Rebates: $176.6M owed, and one part of the French price deal was in dispute in February 2026",
+    "One supplier makes the active ingredient"
    ],
    "sources": [
     {
-     "name": "Immunocore Q3 2026 results press release",
-     "date": "2026.11.06",
-     "url": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
-    },
-    {
-     "name": "Form 10-Q for quarter ended 30 Sep 2026 (regional sales, rebate accruals, partner revenue)",
+     "name": "Immunocore Form 10-Q for Q3 2026 (balance sheet, sales by region, costs, options, notes)",
      "date": "2026.11.06",
      "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000035/imcr-20260930.htm"
     },
     {
-     "name": "KIMMTRAK prescribing information (DailyMed)",
-     "date": "2026.08.24",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24a49f57-d2fc-4ffe-9eb1-fe0460c6b067"
+     "name": "Immunocore Q3 2026 results release",
+     "date": "2026.11.06",
+     "url": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
     },
     {
-     "name": "Form 10-K FY2025 (patent expiry, annual sales)",
+     "name": "Immunocore Form 10-K for 2025 (patents, distributors, agreements, tax losses)",
      "date": "2026.02.25",
      "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000005/imcr-20251231.htm"
     },
     {
-     "name": "Five-year survival with tebentafusp in metastatic uveal melanoma, Annals of Oncology (PubMed 42162665)",
+     "name": "Immunocore corporate presentation, November 2026 (patient numbers, trial designs, milestones)",
+     "date": "2026.11",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_1b11c9e2c92d7fc5ab72da2993727d41/immunocore/db/2265/23007/pdf/IMCR_Corporate_Deck_November_2026.pdf"
+    },
+    {
+     "name": "FDA label for Kimmtrak, supplement of 11 Dec 2026",
+     "date": "2026.12.11",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761228s007lbl.pdf"
+    },
+    {
+     "name": "Annals of Oncology: five-year survival with tebentafusp",
      "date": "2026.05.19",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/42162665/"
+     "url": "https://doi.org/10.1016/j.annonc.2026.05.695"
     },
     {
-     "name": "ASCO Post: FDA approves tebentafusp-tebn (designations, review programs)",
-     "date": "2022.02.25",
-     "url": "https://ascopost.com/news/january-2022/fda-approves-tebentafusp-tebn-for-the-treatment-of-unresectable-or-metastatic-uveal-melanoma/"
+     "name": "Kimmtrak US list price notice, $22,050 a vial from 1 Jul 2026",
+     "date": "2026.06.29",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_d0904be3368637e2a4e048b08ccc3dd9/immunocore/db/2428/22488/file/2026-07-01+IMCR+KIMMTRAK+Price+Change+Notification.pdf"
     },
     {
-     "name": "IDEAYA investor news page (Q3 2026 release headline, OptimUM-11)",
-     "date": "2026.11.03",
-     "url": "https://ir.ideayabio.com/news-releases"
+     "name": "Immunocore at a bank conference, 17 Nov 2026 (transcript, secondary)",
+     "date": "2026.11.17",
+     "url": "https://stockanalysis.com/stocks/imcr/transcripts/798578-ubs-global-biopharma-conference-2026/"
     },
     {
-     "name": "stockanalysis.com IMCR forecast",
-     "date": "2026.11.25",
+     "name": "Immunocore Q2 2026 call transcript (stocking, rebates; third party, secondary)",
+     "date": "2026.08.06",
+     "url": "https://stockanalysis.com/stocks/imcr/transcripts/640473-q2-2026/"
+    },
+    {
+     "name": "IDEAYA release: FDA accepts darovasertib with crizotinib, decision date 30 May 2027 (copy)",
+     "date": "2026.11.30",
+     "url": "https://finviz.com/news/427703/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma"
+    },
+    {
+     "name": "OncLive on the darovasertib application (OptimUM-02 results; trade press)",
+     "date": "2026.11.30",
+     "url": "https://www.onclive.com/view/fda-accepts-nda-grants-priority-review-to-darovasertib-plus-crizotinib-in-metastatic-uveal"
+    },
+    {
+     "name": "Immunocore 2025 results release (annual sales; \"moderating revenue growth in 2026\")",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1671927/000114036126006721/ef20066378_ex99-1.htm"
+    },
+    {
+     "name": "stockanalysis.com: analyst estimates (secondary)",
+     "date": "2026.12.16",
      "url": "https://stockanalysis.com/stocks/imcr/forecast/"
     }
    ]
@@ -330,70 +290,110 @@
    "target": "gp100-HLA-A*02:01 peptide complex and CD3",
    "mechanism": "Same gp100-directed T-cell engager as the uveal indication, tested alone and with pembrolizumab in cutaneous melanoma.",
    "stage": "Phase 3",
-   "stageDetail": "Registrational Phase 2/3 (ClinicalTrials.gov title; phase field Phase 3). Target enrollment of 540 reached 14 Sep 2026; event-driven overall survival topline guided to Q2 2027 in the Q3 release and Nov 2026 deck (ClinicalTrials.gov lists primary completion March 2028, last updated 25 Feb 2026).",
-   "designations": "None found in the sources opened (unverified).",
-   "rights": "Wholly owned by Immunocore, worldwide.",
+   "stageDetail": "TEBE-AM reached its 540 patients on 14 Sep 2026. The survival result is expected in the second quarter of 2027; until August it was \"as early as the end of 2026\". The registry, last updated in February 2026, still says recruiting with primary completion in March 2028.",
+   "designations": "None found for skin melanoma.",
+   "rights": "Immunocore owns worldwide rights.",
    "econType": "owned",
    "netMarginPct": 60,
-   "econNote": "Incremental sales through the existing KIMMTRAK sales force and manufacturing, no disclosed royalty. Cost of goods about 2%, selling about 25%, lifecycle R&D and medical about 13% leaves about 60% pre-tax, in line with the uveal line.",
-   "peakSalesUSDm": 350,
-   "peakSalesBasis": "Company estimates up to 4,000 HLA-A*02:01-positive previously treated advanced cutaneous melanoma patients a year in the US and Europe (Q2 release, Nov 2026 deck). About 25% penetration (1,000 patients) at about $300K net per patient (shorter treatment duration than uveal) gives $300M, plus about $50M from Japan and other markets. The draft used 30% penetration and $400M; cut because RP1 (accelerated approval 6 Aug 2026) and Amtagvi now compete in this post-PD-1 setting and the effect size is unknown.",
+   "econNote": "60%, unchanged: the same drug, sold by the same field force; about half of skin melanoma patients are treated by doctors who have used Kimmtrak (call). Making it about 1%, extra selling about 26%, follow-up research 13%. The model credits 40%, 60% and 80% of this in the first three calendar years, which is harsh for a drug already on sale.",
+   "peakSalesUSDm": 280,
+   "peakSalesBasis": "$280M, from $350M. Patients: the company says \"up to\" 4,000 HLA-A*02:01-positive patients a year get drug treatment after first-line therapy in the US and five European countries. I treat that as a ceiling and use 3,500, because the trial takes only patients who have had both PD-1 and ipilimumab. Share: 28% = 980 patients, about 390 in the US and 590 in Europe. Price: about 22 weekly doses, the 5.3-month median of the uveal trial (time on treatment in skin melanoma is not published). US $22,050 a vial at list less about 26%, my estimate of the average discount = about $355,000 a patient; Europe about $200,000, my assumption: for scale, 22 doses at the UK list price of £525,928 a year come to about £222,000 before a confidential discount. 390 x $355,000 = $138M; 590 x $200,000 = $118M; about $24M elsewhere. The old record had 1,000 patients at $300,000 everywhere. Rivals for these patients: Amtagvi (about $102M a quarter in the US), Tudriqev (approved August 2026) and Immatics' cell therapy. The tracker's records give those $900M, $480M and $800M; this drug needs no hospital stay for cell treatment, but only HLA-A*02:01-positive patients can take it. At $350M $38.56 ($22.31 after costs); at half $36.26 ($20.00 after costs).",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028.9,
-   "yearsToPeak": 5,
-   "loeYear": 2035,
-   "loeBasis": "Same molecule as the uveal indication: US patent with extension expires 2035 (10-K FY2025); a supplemental indication does not extend biologic exclusivity.",
+   "launchYear": 2028.7,
+   "yearsToPeak": 4,
+   "loeYear": 2035.4,
+   "loeBasis": "2035.4: the same patents as in uveal melanoma, for the US and Europe only. A new use adds no exclusivity for the molecule. That leaves under seven years on the market.",
    "remainingDevCostUSDm": 40,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 40,
    "posApprovalPct": 36,
    "posBaseRatePct": 48,
-   "posRationale": "Oncology Phase 3 base rate is about 48%. Positives: validated mechanism and a proven overall survival benefit in uveal melanoma, hard overall survival endpoint, two experimental arms. Negatives: no randomized data in cutaneous melanoma, presumed open-label design, heavily pretreated patients, investigator's-choice control that may now include RP1 or lifileucel, a second shot on goal that adds multiplicity, and a topline that slipped from 'as early as end of 2026' to Q2 2027. Approval is about 90% of a positive readout. Lowered from 42% and 38% for the new competitor approvals.",
-   "keyTrial": "TEBE-AM (NCT05549297): Phase 2/3, randomized 1:1:1 (about 180 per arm), three arms (tebentafusp alone, tebentafusp plus pembrolizumab, investigator's choice), n=540, primary endpoint overall survival; masking not stated in the sources opened.",
-   "efficacy": "No TEBE-AM results yet. Supporting evidence is the uveal melanoma overall survival hazard ratio of 0.51; no randomized cutaneous melanoma data were found.",
-   "safety": "Expected to match the uveal label: cytokine release syndrome 89% (0.8% grade 3-4), rash 83%, discontinuation 3.3%; combination with pembrolizumab adds checkpoint toxicity. TEBE-AM safety data not reported.",
-   "evidenceGaps": "No randomized data in cutaneous melanoma; statistical assumptions (hazard ratio, events) not disclosed; whether the pembrolizumab arm adds to monotherapy is unknown; control arm composition (investigator's choice) can include lifileucel or RP1 where available.",
-   "nextCatalyst": "Topline overall survival, Q2 2027 (guided).",
-   "competition": "Post-PD-1 melanoma options now include RP1 plus nivolumab (Tudriqev, Replimune; accelerated approval 6 Aug 2026, on sale from 1 Oct 2026; confirmatory IGNYTE-3 enrolling), lifileucel (Amtagvi, Iovance; Q3 2026 revenue $121.5M, full-year guidance $410-420M), ipilimumab plus nivolumab, targeted therapy for BRAF-mutant disease and chemotherapy. A positive result would make KIMMTRAK the first HLA-selected T-cell engager in this setting.",
+   "posRationale": "Base rate about 48% for a cancer drug in Phase 3 (the tracker's melanoma records start from 45% to 55%; 60% for all Phase 3 drugs). Up: the drug lengthens life in uveal melanoma, and responses there also understated the survival gain; two of three arms get it; in Phase 1b 75% to 76% were alive at one year. Down: that study had no control group; only 10% of patients who had progressed on PD-1 drugs responded; it used durvalumab, the trial uses pembrolizumab; the benchmark is moving, since the company first assumed 12 to 13 months for the control arm and now 10 to 11 (calls); about a third of control patients may get a PD-1 drug again; and the statistical plan is not public. The later date could mean patients are living longer, in either arm, so I give it no weight. 40% for the survival result, and 90% after that for approval: 36%, unchanged. At 25% $36.85 ($20.60 after costs); at 48% $38.82 ($22.56 after costs); at 60% $39.84 ($23.59 after costs); certain $43.26 ($27.00 after costs). The $40M of cost is follow-up, analysis and filing: outside spending on all tebentafusp work was $30.4M in nine months of 2026.",
+   "keyTrial": "TEBE-AM (NCT05549297): Phase 2/3 run as Phase 3, open label, 540 patients, three equal arms: Kimmtrak, Kimmtrak with pembrolizumab, or the doctor's choice. Patients have progressed on a PD-1 drug and had ipilimumab and, where it applies, a BRAF drug. Primary measure: overall survival.",
+   "efficacy": "No controlled data. Phase 1b with durvalumab, tremelimumab or both, 85 treated: responses in 14% of 72 and 10% of the 58 who had progressed on PD-1 drugs; median survival 18.7 months; 75% to 76% alive at one year and about 22% to 23% at two years (slides), against 55% at one year in the company's benchmark.",
+   "safety": "As in uveal melanoma. In the Phase 1b combination 40% had severe treatment-related side effects.",
+   "evidenceGaps": "No comparison with other treatment. The size of effect the trial can detect is known only from a call (about 30% lower risk of death). Launch at 2028.7: result in mid-2027, filing by the end of 2027, a US decision in the second half of 2028 and Europe in 2029, my estimate; the old record had 2028.9.",
+   "nextCatalyst": "TEBE-AM survival result, second quarter of 2027 (guided)",
+   "competition": "Tudriqev with nivolumab (24% responses, single arm) and Amtagvi both have accelerated approval on response rates. Immatics' anzu-cel reports a Phase 3 in the first half of 2027. If it works, Kimmtrak would have the only survival benefit from a controlled trial among them.",
    "categoryName": "Previously treated advanced cutaneous melanoma (post-PD-1)",
    "categoryArea": "Oncology",
-   "categoryComparators": "Amtagvi lifileucel (Iovance), Tudriqev RP1 vusolimogene oderparepvec plus nivolumab (Replimune), Yervoy plus Opdivo (Bristol Myers Squibb), Opdualag (Bristol Myers Squibb), dabrafenib plus trametinib (Novartis), encorafenib plus binimetinib (Pfizer)",
+   "categoryComparators": "Amtagvi lifileucel (Iovance), Tudriqev RP1 plus nivolumab (Replimune), anzu-cel (Immatics, Phase 3), Opdualag (Bristol Myers Squibb), ipilimumab plus nivolumab (Bristol Myers Squibb)",
    "risks": [
-    "Overall survival miss or hazard ratio too close to 1 in a heavily pretreated population",
-    "Cytokine release syndrome and skin toxicity limit use outside academic centres",
-    "Only about 6 years of exclusivity remain at launch (2035 patent expiry)",
-    "Control arm may include newly approved RP1 or lifileucel, raising the bar"
+    "No survival gain over the control arm",
+    "Under seven years of sales before the patents end",
+    "Cell and virus therapies are established first",
+    "Weekly infusions with overnight watching at the start"
    ],
    "sources": [
     {
-     "name": "Immunocore announces target enrollment in TEBE-AM (stocktitan mirror of 14 Sep 2026 press release)",
+     "name": "Immunocore release: TEBE-AM reaches 540 patients",
      "date": "2026.09.14",
-     "url": "https://www.stocktitan.net/news/IMCR/immunocore-announces-achievement-of-target-enrollment-in-kmrextwgqfm5.html"
+     "url": "https://www.immunocore.com/investors/news/press-releases/detail/135/immunocore-announces-achievement-of-target-enrollment-in-registrational-tebe-am-trial-with-kimmtrak-tebentafusp-in-previously-treated-advanced-melanoma"
     },
     {
-     "name": "ClinicalTrials.gov NCT05549297",
+     "name": "ClinicalTrials.gov NCT05549297 (TEBE-AM)",
      "date": "2026.02.25",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT05549297"
+     "url": "https://clinicaltrials.gov/study/NCT05549297"
     },
     {
-     "name": "Immunocore Q3 2026 results press release",
+     "name": "Immunocore Q3 2026 results release",
      "date": "2026.11.06",
      "url": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
     },
     {
-     "name": "Immunocore corporate presentation, November 2026 (text decoded locally from the PDF; TEBE-AM design and timing slide)",
+     "name": "Immunocore Q2 2026 results release (TEBE-AM timing before the slip; brenetafusp by dose)",
+     "date": "2026.08.06",
+     "url": "https://www.immunocore.com/investors/news/press-releases/detail/133/immunocore-reports-second-quarter-financial-results-and-provides-a-business-update"
+    },
+    {
+     "name": "Immunocore corporate presentation, November 2026 (patient numbers, trial designs, milestones)",
      "date": "2026.11",
      "url": "https://d1io3yog0oux5.cloudfront.net/_1b11c9e2c92d7fc5ab72da2993727d41/immunocore/db/2265/23007/pdf/IMCR_Corporate_Deck_November_2026.pdf"
     },
     {
-     "name": "Replimune news list (RP1 accelerated approval 6 Aug 2026; launch 1 Oct 2026)",
-     "date": "2026.10.28",
-     "url": "https://www.stocktitan.net/news/REPL/"
+     "name": "Journal for ImmunoTherapy of Cancer: tebentafusp with checkpoint inhibitors in skin melanoma, Phase 1b",
+     "date": "2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10254987/"
     },
     {
-     "name": "Iovance news list (Q3 2026 results, Amtagvi revenue)",
+     "name": "Immunocore at a bank conference, 17 Nov 2026 (transcript, secondary)",
+     "date": "2026.11.17",
+     "url": "https://stockanalysis.com/stocks/imcr/transcripts/798578-ubs-global-biopharma-conference-2026/"
+    },
+    {
+     "name": "Kimmtrak US list price notice, $22,050 a vial from 1 Jul 2026",
+     "date": "2026.06.29",
+     "url": "https://d1io3yog0oux5.cloudfront.net/_d0904be3368637e2a4e048b08ccc3dd9/immunocore/db/2428/22488/file/2026-07-01+IMCR+KIMMTRAK+Price+Change+Notification.pdf"
+    },
+    {
+     "name": "Scottish Medicines Consortium advice on tebentafusp (UK list price)",
+     "date": "2026.07.13",
+     "url": "https://scottishmedicines.org.uk/media/10462/tebentafusp-kimmtrak-resubmission-final-june-2026-for-website.pdf"
+    },
+    {
+     "name": "FDA: accelerated approval of RP1 (Tudriqev) with nivolumab",
+     "date": "2026.08.06",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-engineered-viral-immunotherapy-patients-treatment-resistant-advanced-melanoma"
+    },
+    {
+     "name": "Iovance Q3 2026 results (Amtagvi sales)",
      "date": "2026.11.05",
-     "url": "https://www.stocktitan.net/news/IOVA/"
+     "url": "https://www.sec.gov/Archives/edgar/data/0001425205/000110465926123030/tm2628901d1_ex99-1.htm"
+    },
+    {
+     "name": "Immatics Q3 2026 update (SUPRAME timing; copy)",
+     "date": "2026.11.10",
+     "url": "https://finviz.com/news/419836/immatics-announces-third-quarter-2026-financial-results-and-business-update"
+    },
+    {
+     "name": "Immunocore Form 10-K for 2025 (patents, distributors, agreements, tax losses)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000005/imcr-20251231.htm"
+    },
+    {
+     "name": "FDA label for Kimmtrak, supplement of 11 Dec 2026",
+     "date": "2026.12.11",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761228s007lbl.pdf"
     }
    ]
   },
@@ -407,74 +407,105 @@
    "target": "PRAME peptide-HLA-A*02:01 complex and CD3",
    "mechanism": "A TCR-anti-CD3 T-cell engager that targets a PRAME peptide on tumor cells, given with a PD-1 inhibitor.",
    "stage": "Phase 3",
-   "stageDetail": "PRISM-MEL-301 randomizing and still enrolling as of 6 Nov 2026 (global randomization ongoing per Nov 2026 deck); the low-dose arm closed after a November 2025 independent data monitoring committee recommendation and the 160 mcg dose continues (ClinicalTrials.gov). No company readout guidance; the deck lists completion of registrational trials under '2027+'.",
-   "designations": "None found in the sources opened (unverified).",
-   "rights": "Wholly owned by Immunocore, worldwide.",
+   "stageDetail": "PRISM-MEL-301 has been recruiting since June 2024: brenetafusp 160 mcg with nivolumab against nivolumab, with or without relatlimab by country. Management said on 17 Nov 2026 that enrolment is on track to finish in 2027 and the result should follow 6 to 10 months later, \"sometime in 2028\" (transcript). The registry's October 2027 is out of date.",
+   "designations": "None found. The FDA put a partial hold on early trials in 2020 after a death that the investigator later judged unrelated, and lifted it.",
+   "rights": "Immunocore owns worldwide rights. Bristol Myers Squibb supplies nivolumab free; Immunocore runs and pays for the trial.",
    "econType": "owned",
    "netMarginPct": 58,
-   "econNote": "Wholly owned oncology, launched through the existing KIMMTRAK infrastructure but with higher manufacturing and larger sales effort in first-line melanoma, no disclosed royalty: cost of goods about 3%, selling about 25%, lifecycle R&D about 14%, leaving about 58% pre-tax.",
-   "peakSalesUSDm": 600,
-   "peakSalesBasis": "Company estimates about 10,000 drug-treated HLA-A*02:01-positive first-line patients a year in the US and Europe (Nov 2026 deck). 25% penetration (2,500 patients) at about $200K blended net per patient is $500M, plus about $100M from Japan and other markets. Excludes ovarian and lung cancer (no registrational data). The draft's $700M assumed 30% penetration of an add-on that requires cytokine release syndrome monitoring; the seed's $1,200M used a consensus figure that could not be verified.",
+   "econNote": "58%, unchanged: making it about 3%, selling about 25%, follow-up research about 14%. No royalty was found; the 10-K says no issued patents are licensed in.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "$500M, from $600M. The company counts about 10,000 HLA-A*02:01-positive patients a year on first-line drug treatment in the US and Europe; the Eikon record in this tracker uses the same count. Share 25% = 2,500, about 1,000 in the US at $260,000 net and 1,500 in Europe at $130,000 = $455M, plus $45M elsewhere. Prices are my assumptions: Opdualag listed at about $356,000 a year at its 2022 launch, and this drug comes on top of nivolumab. The old record used $200,000 everywhere. Opdualag sells about $367M a quarter (secondary), so the market is there, but doctors would have to add a weekly infusion that causes cytokine release in more than half of patients. At $600M $38.61 ($22.36 after costs); at half $35.74 ($19.49 after costs). Ovarian and lung cancer are not in this figure.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2030,
+   "launchYear": 2030.4,
    "yearsToPeak": 6,
-   "loeYear": 2042,
-   "loeBasis": "Issued US composition-of-matter patents are estimated to expire in 2038 before any extension (10-K FY2025). Later of patent plus term extension (about 2041-2043 for an approval near late 2029) and 12 years of biologic exclusivity (2041.9) gives 2042.",
-   "remainingDevCostUSDm": 130,
+   "loeYear": 2042.4,
+   "loeBasis": "2042.4. US law gives a biologic 12 years from approval, so a 2030 launch is protected to 2042. The composition patents end in 2038 before any extension (10-K); up to five more years are possible, to 2043. Europe gives 10 years on the market, plus patents that could be extended to 2043.",
+   "remainingDevCostUSDm": 160,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 35,
-   "posApprovalPct": 32,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 27,
    "posBaseRatePct": 48,
-   "posRationale": "Oncology Phase 3 base rate is about 48%. First-line melanoma add-on trials against a nivolumab-based control have a poor record, the control may be nivolumab plus relatlimab, and melanoma monotherapy response was only 12%. Positives: PRAME is a validated target, T-cell engagers add a new mechanism, and the uveal combination looked strong (n=17, ORR 29%). No randomized data exist. Approval is about 90% of a positive readout.",
-   "keyTrial": "PRISM-MEL-301 (NCT06112314): Phase 3, randomized, brenetafusp 160 mcg plus nivolumab vs nivolumab or nivolumab plus relatlimab (control is country-specific), n=680 (estimated), primary endpoint progression-free survival by blinded independent central review; secondary overall survival and response rate.",
-   "efficacy": "No Phase 3 data. Phase 1/2 in heavily pretreated melanoma (n=66, doses 20-320 mcg): ORR 12%, disease control 52%, median overall survival 14.3 months (6-month 87%, 12-month 57%). Uveal melanoma plus KIMMTRAK (SITC, 6 Nov 2026; n=17 first-line evaluable): ORR 29%, median progression-free survival 8.1 months, estimated 2-year overall survival 70%.",
-   "safety": "Melanoma monotherapy (n=66): cytokine release syndrome 56% mostly low grade, grade 3-4 lymphocyte decrease 25%, 3 discontinuations for treatment-related events. Uveal combination: cytokine release syndrome 77% with no grade 3-4, grade 3-4 treatment-related events 38%, no treatment-related deaths or discontinuations.",
-   "evidenceGaps": "No first-line melanoma data on the brenetafusp plus nivolumab combination reported in the sources read; enrollment progress and hazard ratio assumptions not disclosed; readout timing not guided.",
-   "nextCatalyst": "PRISM-MEL-301 topline progression-free survival: not guided (ClinicalTrials.gov est. Oct 2027, likely later); ovarian and lung cohort data Q4 2026.",
-   "competition": "First-line melanoma is dominated by nivolumab, pembrolizumab, ipilimumab plus nivolumab and nivolumab plus relatlimab. Iovance's lifileucel plus pembrolizumab (TILVANCE-301 Phase 3 ongoing; 62.5% response rate in 24 patients at ESMO, Oct 2026) is the closest add-on competitor. Moderna and Merck's intismeran is an adjuvant competitor (not re-verified).",
+   "posRationale": "Base rate about 48% for a cancer drug in Phase 3 (60% for all Phase 3 drugs). Mostly down. No data in first-line melanoma have been published. Alone, in patients treated before, 12% responded, 17% at the trial dose. The control may be Opdualag, with 10.2 months without progression against 4.6 for nivolumab. A comparable add-on, fianlimab, missed in 1,546 patients in May 2026 (hazard ratio 0.845, p=0.0627). Patients are not selected for PRAME. New on 14 Dec 2026: lung cancer responses of 3% alone and 12% to 13% in combinations, \"limited\" in the company's words; ovarian maintenance looked better (4 of 11 responded, 10.8 months without progression) but had 11 patients and no control. Up: PRAME is a proven target (Immatics' bispecific has 32% responses in PRAME-high melanoma), and with Kimmtrak brenetafusp gave 29% responses that lasted 24 months. 30% for the result and 90% after it: 27%, from 32%. At 20% $36.73 ($20.48 after costs); at 48% $40.98 ($24.72 after costs); at 60% $42.80 ($26.54 after costs). The $160M of cost, from $130M, is my estimate: outside spending on the PRAME drugs was $65.5M in nine months of 2026, $87M a year, and I give this trial about 70% of it to mid-2028 ($98M), then $40M of follow-up and $22M of filing work.",
+   "keyTrial": "PRISM-MEL-301 (NCT06112314): Phase 3, open label, 680 patients on the registry; about 650 count in the main analysis, because the 40 mcg arm closed in November 2025. Primary measure: time without progression on blinded review.",
+   "efficacy": "Pretreated melanoma, alone (66 patients): responses 12%, tumour control 52%, median survival 14.3 months; at 160 mcg (24 patients) 17% and 67%. With pembrolizumab: 2 of 10 responded. First-line uveal melanoma with Kimmtrak (17 patients): 29% responses, 8.1 months without progression, 70% alive at two years.",
+   "safety": "Alone, in melanoma: cytokine release syndrome in 55%; severe treatment-related effects in 36%, and 54% at 160 mcg, mostly short falls in white cells. In ovarian cancer cytokine release was mild in all who had it, and no one stopped for side effects.",
+   "evidenceGaps": "First-line data with nivolumab, the split of control treatments and the statistical plan are not published. Launch at 2030.4: result in the second half of 2028, filing in the first half of 2029, a standard US review and Europe later in 2030. The old record had 2030.0.",
+   "nextCatalyst": "Enrolment complete during 2027; result in 2028 (management, transcript)",
+   "competition": "Nivolumab with relatlimab (Opdualag), ipilimumab with nivolumab, and pembrolizumab. Lifileucel with pembrolizumab (Iovance, 670 patients, primary completion March 2028; 62.5% responses in 24 patients). Eikon's EIK1001 is in a 740-patient Phase 3.",
    "categoryName": "First-line advanced cutaneous melanoma: PD-1-based regimens",
    "categoryArea": "Oncology",
-   "categoryComparators": "Opdivo (Bristol Myers Squibb), Opdualag nivolumab plus relatlimab (Bristol Myers Squibb), Keytruda (Merck), Yervoy plus Opdivo (Bristol Myers Squibb), lifileucel plus pembrolizumab (Iovance, Phase 3), intismeran autogene (Moderna and Merck, adjuvant)",
+   "categoryComparators": "Opdualag (Bristol Myers Squibb), ipilimumab plus nivolumab (Bristol Myers Squibb), Keytruda (Merck), lifileucel plus pembrolizumab (Iovance, Phase 3), EIK1001 plus pembrolizumab (Eikon, Phase 3)",
    "risks": [
-    "Progression-free survival miss against nivolumab plus relatlimab",
-    "Readout delayed beyond 2028 if enrollment or events accrue slowly",
-    "About half of first-line patients are HLA-A*02:01-negative and ineligible"
+    "No gain over a control arm that may include Opdualag",
+    "A result later than 2028",
+    "Other first-line combinations arrive first",
+    "Side effects of repeated immune activation in patients who are otherwise well"
    ],
    "sources": [
     {
-     "name": "Immunocore presents updated Phase 1 data of brenetafusp in heavily pretreated melanoma (stocktitan mirror)",
-     "date": "2026.05.31",
-     "url": "https://www.stocktitan.net/news/IMCR/immunocore-presents-updated-phase-1-data-of-brenetafusp-in-patients-d8okomxtu70z.html"
-    },
-    {
-     "name": "Brenetafusp plus KIMMTRAK Phase 1/2 uveal melanoma data, SITC (stocktitan mirror)",
-     "date": "2026.11.06",
-     "url": "https://www.stocktitan.net/news/IMCR/immunocore-presents-promising-data-from-phase-1-2-trial-cohort-kcvt7vofg39a.html"
-    },
-    {
      "name": "ClinicalTrials.gov NCT06112314 (PRISM-MEL-301)",
      "date": "2026.02.25",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06112314"
+     "url": "https://clinicaltrials.gov/study/NCT06112314"
     },
     {
-     "name": "Immunocore Q3 2026 results press release",
-     "date": "2026.11.06",
-     "url": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
-    },
-    {
-     "name": "Immunocore corporate presentation, November 2026 (text decoded locally from the PDF)",
+     "name": "Immunocore corporate presentation, November 2026 (patient numbers, trial designs, milestones)",
      "date": "2026.11",
      "url": "https://d1io3yog0oux5.cloudfront.net/_1b11c9e2c92d7fc5ab72da2993727d41/immunocore/db/2265/23007/pdf/IMCR_Corporate_Deck_November_2026.pdf"
     },
     {
-     "name": "Form 10-K FY2025 (brenetafusp patent estimate)",
-     "date": "2026.02.25",
-     "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000005/imcr-20251231.htm"
+     "name": "Immunocore at a bank conference, 17 Nov 2026 (transcript, secondary)",
+     "date": "2026.11.17",
+     "url": "https://stockanalysis.com/stocks/imcr/transcripts/798578-ubs-global-biopharma-conference-2026/"
     },
     {
-     "name": "Iovance news list (TILVANCE-301, ESMO data)",
-     "date": "2026.10.23",
-     "url": "https://www.stocktitan.net/news/IOVA/"
+     "name": "Immunocore release: brenetafusp in pretreated melanoma (66 patients)",
+     "date": "2026.05.31",
+     "url": "https://www.immunocore.com/investors/news/press-releases/detail/131"
+    },
+    {
+     "name": "Immunocore Q2 2026 results release (TEBE-AM timing before the slip; brenetafusp by dose)",
+     "date": "2026.08.06",
+     "url": "https://www.immunocore.com/investors/news/press-releases/detail/133/immunocore-reports-second-quarter-financial-results-and-provides-a-business-update"
+    },
+    {
+     "name": "Immunocore release: brenetafusp in ovarian and lung cancer",
+     "date": "2026.12.14",
+     "url": "https://www.immunocore.com/investors/news/press-releases/detail/142/immunocore-presents-phase-1-data-for-brenetafusp-monotherapy-and-in-combination-with-bevacizumab-in-hla-a02-01-positive-women-with-advanced-ovarian-cancer-during-an-oral-presentation-at-esmo-immuno-oncology-2026"
+    },
+    {
+     "name": "Immunocore release: brenetafusp with Kimmtrak in uveal melanoma",
+     "date": "2026.11.06",
+     "url": "https://www.immunocore.com/investors/news/press-releases/detail/139/immunocore-presents-promising-data-from-phase-12-trial-cohort-evaluating-brenetafusp-plus-kimmtrak-tebentafusp-tebn-in-metastatic-uveal-melanoma"
+    },
+    {
+     "name": "Regeneron release: fianlimab misses in first-line melanoma (copy)",
+     "date": "2026.05.15",
+     "url": "https://finviz.com/news/355040/regeneron-provides-update-on-phase-3-trial-of-fianlimab-lag-3-inhibitor-combination-in-first-line-unresectable-or-metastatic-melanoma"
+    },
+    {
+     "name": "NEJM Evidence: nivolumab with relatlimab, three-year results (read as a search extract)",
+     "date": "2024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38320023/"
+    },
+    {
+     "name": "Immatics release: IMA402 and IMA203CD8 at ESMO 2026 (copy)",
+     "date": "2026.10.24",
+     "url": "https://finviz.com/news/407442/immatics-presents-clinical-activity-of-ima402-prame-bispecific-and-ima203cd8-prame-cell-therapy-across-advanced-solid-tumors-in-two-oral-presentations-at-2026-esmo-annual-meeting"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05727904 (TILVANCE-301)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT05727904"
+    },
+    {
+     "name": "Immunocore Form 10-Q for Q3 2026 (balance sheet, sales by region, costs, options, notes)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000035/imcr-20260930.htm"
+    },
+    {
+     "name": "Immunocore Form 10-K for 2025 (patents, distributors, agreements, tax losses)",
+     "date": "2026.02.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000005/imcr-20251231.htm"
     }
    ]
   },
@@ -488,222 +519,218 @@
    "target": "PRAME-HLA-A*02:01 x CD3",
    "mechanism": "Half-life-extended TCR-CD3 bispecific (ImmTAC)",
    "stage": "Phase 1",
-   "stageDetail": "First-in-human Phase 1 (IMC-P115C-1005, NCT07156136) started 7 Nov 2024 per ClinicalTrials.gov (first patient dosed announced 23 Dec 2024); recruiting, 140 patients planned, primary completion 30 Sep 2027 (estimated), listing last updated 25 Feb 2026. The Q3 2026 release says only that dose escalation continues to enroll; the Nov 2026 deck shows initial dose-escalation data in 2027 (the FY2025 10-K had said 2H 2026, so timing slipped).",
-   "designations": "None found in the sources opened.",
-   "rights": "Wholly owned by Immunocore; the FY2025 10-K lists IMC-P115C among candidates covered by solely owned patents and applications and says Immunocore has not in-licensed any issued patents relating to its product or candidates. No licensor royalty or milestone disclosed for this program (absence of disclosure, not proof). The Gates Foundation agreement covers other programs.",
+   "stageDetail": "First trial in patients since November 2024 (140 planned), still raising the dose on 6 Nov 2026. No data. First results slipped from the second half of 2026 to \"2027+\".",
+   "designations": "None found.",
+   "rights": "Immunocore owns worldwide rights.",
    "econType": "owned",
    "netMarginPct": 58,
-   "econNote": "Wholly owned oncology, no disclosed royalty; same cost structure as brenetafusp (cost of goods about 3%, selling about 25%, lifecycle R&D about 14%) leaves about 58% pre-tax. Dosing schedule and manufacturing cost not disclosed, so no adjustment for the half-life extension. Development cost to first approval about $250M: finish Phase 1 (140 planned) about $35M, Phase 2 expansion about $50M, one randomized registrational trial about $130M (the brenetafusp line carries $130M for its Phase 3), CMC for a separate half-life-extended product and filing about $35M. Not disclosed by the company: the 10-Q reports PRAME programs external R&D of $65.5M for nine months of 2026 without a P115C split.",
-   "peakSalesUSDm": 100,
-   "peakSalesBasis": "Company gives no patient numbers or sales view for this program, so this is an analyst estimate. Sourced anchor: the Nov 2026 deck (brenetafusp ovarian slide) puts treated HLA-A*02:01-positive ovarian patients at about 16,000 a year across the US and 5 EU, of whom about 9,000 are platinum-resistant and fourth line or later; the trial enrolls patients who have exhausted standard therapy. Assumed (not company data): about half of those 9,000 are PRAME-positive and eligible (4,500), 10% penetration (450 patients) at about $200K net per patient (the brenetafusp price assumption) is $90M, plus about 20% for Japan and other markets is about $108M, rounded down to $100M because the PRAME-positive share is unsourced and standards of care are crowded (relacorilant plus nab-paclitaxel approved March 2026, mirvetuximab). Lung and other tumors get no sales: no sourced patient numbers. Not counted twice: the brenetafusp line holds only first-line cutaneous melanoma, and brenetafusp's own ovarian and lung cohorts are unvalued, so ovarian patients are counted once, here. P115C and brenetafusp share target, CD3 binder and TCR (10-K) and the company says data translate between them (Nov 2026 deck), so only one of them is likely to win any given ovarian label; if brenetafusp is later valued in ovarian, this line should be cut to avoid double counting.",
+   "econNote": "58%, as for brenetafusp: the same company, sales team and type of drug.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "$150M, from $100M; an assumption with low confidence. The line stands for ovarian cancer that no longer responds to platinum: about 9,000 HLA-A*02:01-positive patients a year on second- to fourth-line treatment in the US and five European countries (slides). About 90% of ovarian cancers carry PRAME (company), where the old record assumed half. 12% of those 8,100, about 970 patients, at $145,000 net on average = $140M, plus $10M elsewhere. Kept low because Elahere and relacorilant are approved there and Immatics' longer-acting bispecific is well ahead (3 of 6 responses in PRAME-high ovarian cancer; the tracker gives it $750M over all its uses). Melanoma is left to the brenetafusp line and nothing is counted for ovarian maintenance, so no patient is counted twice. The odds and the cost matter more: without the line $38.47 ($22.21 after costs).",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2033,
+   "launchYear": 2034,
    "yearsToPeak": 6,
-   "loeYear": 2044.8,
-   "loeBasis": "No P115C-specific patent expiry disclosed (10-K: patents and applications solely owned; brenetafusp's issued US composition patents expire about 2038 before extension). With first approval about 2032.8 (launch 2033), 12 years of biologic exclusivity gives about 2044.8, used as the later of exclusivity and the unknown patent date.",
+   "loeYear": 2046,
+   "loeBasis": "2046: 12 years from a US approval in 2034. No patent date is disclosed.",
    "remainingDevCostUSDm": 250,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 30,
    "posApprovalPct": 5,
    "posBaseRatePct": 5,
-   "posRationale": "Phase 1 with no reported data. Oncology Phase 1 to approval base rate is 5% (all-indication Phase 1 is 8%); used 5%. Not raised: the rules allow roughly double for biomarker-selected programs, but that is offset because this drug shares target, CD3 binder and TCR with brenetafusp, whose own Phase 3 is unproven (approval 32%), so outcomes are correlated rather than independent evidence; no half-life or response data exist; and the registrational path (a Phase 2 or Phase 2/3 in a tumor type not yet chosen) is undefined. The sister drug's results were used only to judge the next event: brenetafusp showed cytokine release syndrome 56% (mostly low grade) and a 12% response rate in melanoma, so confirmed responses at tolerable doses in dose escalation are plausible (30%, same as the existing catalyst entry), but that is not approval evidence.",
-   "keyTrial": "IMC-P115C-1005 (NCT07156136): Phase 1 first-in-human, non-randomized dose escalation then randomized and combination parts, IMC-P115C IV infusion alone and with standard of care agents, n=140 (estimated), HLA-A*02:01-positive, PRAME-positive metastatic or unresectable solid tumors after standard therapy; primary endpoints dose-limiting toxicity and adverse events, secondary response, duration of response, progression-free survival, overall survival and pharmacokinetics.",
-   "efficacy": "No data reported. First data guided for 2027 (Nov 2026 deck). The only sister-drug reference: brenetafusp melanoma Phase 1/2 (n=66) response rate 12%, which is not evidence for this molecule.",
-   "safety": "No data reported; no clinical hold found. Sister drug brenetafusp showed cytokine release syndrome 56% (mostly low grade) in melanoma monotherapy.",
-   "evidenceGaps": "No safety, pharmacokinetic or response data; dosing interval, doses, patients dosed and tumor types enrolled not disclosed; the registry lists only a monotherapy arm although the title includes combinations; no regulatory path or pivotal tumor type defined; company has not said how it will position this versus brenetafusp.",
-   "nextCatalyst": "Initial Phase 1 dose-escalation data in multiple solid tumors, 2027 (Nov 2026 deck; no month given).",
-   "competition": "Ovarian standard of care is crowded: relacorilant plus nab-paclitaxel was approved in platinum-resistant disease in March 2026 (ROSELLA, overall survival 16.0 vs 11.9 months) and mirvetuximab is approved for FRalpha-positive disease. In PRAME, Immatics is running a Phase 1/2 trial of a half-life-extended PRAME TCR x CD3 bispecific and PRAME cell therapies are in Phase 1 (Immatics, TScan, Replay with MD Anderson), per the 10-K. Within Immunocore, brenetafusp is ahead on the same peptide-HLA and the same patients, so P115C competes with it.",
+   "posRationale": "Base rate 5%, the tracker's starting point for a Phase 1 cancer drug (10% for all drugs). No data, so I stay there. Up: the target works in Immatics' similar drug. Down: brenetafusp, with the same binding parts, was weak in lung cancer, and the first data are late. 30% that the first data show confirmed responses. The line is worth less than nothing (-$36M), because the model charges part of $250M of trials (my estimate, unchanged) against small sales. The company can stop earlier. At 10% $37.60 ($21.35 after costs).",
+   "keyTrial": "IMC-P115C-1005 (NCT07156136): Phase 1, 140 patients planned, dose escalation; safety first, then responses. Registry primary completion September 2027.",
+   "efficacy": "No data. It uses the same target, T-cell receptor and CD3 arm as brenetafusp, with a longer half-life.",
+   "safety": "No data. No clinical hold was found.",
+   "evidenceGaps": "Everything: dose, dosing interval, responses, tumour type for a later trial. Launch at 2034, from 2033, because first data slipped by at least half a year and no later trial is planned.",
+   "nextCatalyst": "First data, \"2027+\" (November slides)",
+   "competition": "IMA402 (Immatics), the closest rival: 126 patients treated, 32% confirmed responses in PRAME-high melanoma. In ovarian cancer Elahere (AbbVie) and relacorilant with nab-paclitaxel (Corcept). Immunocore's own brenetafusp is ahead in the same patients.",
+   "categoryName": "PRAME-directed T-cell therapies in solid tumors (ovarian focus)",
+   "categoryArea": "Oncology",
+   "categoryComparators": "IMA402 (Immatics, Phase 1/2), brenetafusp (Immunocore, Phase 3 in melanoma), Elahere mirvetuximab soravtansine (AbbVie), relacorilant plus nab-paclitaxel (Corcept)",
    "risks": [
-    "No human data yet; first data may slip again (already moved from 2H 2026 to 2027)",
-    "Same target and CD3 binder as brenetafusp, so a class-level safety or efficacy failure would hit both",
-    "Overlap with brenetafusp could cannibalize rather than add sales",
-    "Half-life extension may raise cytokine release or other toxicity at longer exposure"
+    "First data slip again",
+    "No advantage over brenetafusp beyond convenience",
+    "Immatics' drug reaches patients first"
    ],
    "sources": [
     {
-     "name": "ClinicalTrials.gov NCT07156136 (IMC-P115C-1005, Phase 1): recruiting, 140 estimated, primary completion 30 Sep 2027",
+     "name": "ClinicalTrials.gov NCT07156136 (IMC-P115C)",
      "date": "2026.02.25",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07156136"
+     "url": "https://clinicaltrials.gov/study/NCT07156136"
     },
     {
-     "name": "Immunocore announces first patient dosed in the Phase 1 trial of IMC-P115C",
-     "date": "2024.12.23",
-     "url": "https://www.immunocore.com/investors/news/press-releases/detail/105/immunocore-announces-first-patient-dosed-in-the-phase-1-trial-of-imc-p115c-a-half-life-extended-hle-immtac-candidate-in-patients-with-tumors-that-express-prame"
-    },
-    {
-     "name": "Immunocore Q3 2026 results press release (P115C: continuing to enroll dose escalation)",
-     "date": "2026.11.06",
-     "url": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
-    },
-    {
-     "name": "Immunocore corporate presentation, November 2026 (text decoded locally from the PDF): pipeline slide Phase 1; PRAME-A02-HLE initial dose escalation data 2027",
+     "name": "Immunocore corporate presentation, November 2026 (patient numbers, trial designs, milestones)",
      "date": "2026.11",
      "url": "https://d1io3yog0oux5.cloudfront.net/_1b11c9e2c92d7fc5ab72da2993727d41/immunocore/db/2265/23007/pdf/IMCR_Corporate_Deck_November_2026.pdf"
     },
     {
-     "name": "Form 10-K FY2025 (P115C description, 2H 2026 data guidance, composition-of-matter patents, competitors)",
+     "name": "Immunocore Q3 2026 results release",
+     "date": "2026.11.06",
+     "url": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
+    },
+    {
+     "name": "Immunocore Q2 2026 results release (TEBE-AM timing before the slip; brenetafusp by dose)",
+     "date": "2026.08.06",
+     "url": "https://www.immunocore.com/investors/news/press-releases/detail/133/immunocore-reports-second-quarter-financial-results-and-provides-a-business-update"
+    },
+    {
+     "name": "Immunocore release: brenetafusp in ovarian and lung cancer",
+     "date": "2026.12.14",
+     "url": "https://www.immunocore.com/investors/news/press-releases/detail/142/immunocore-presents-phase-1-data-for-brenetafusp-monotherapy-and-in-combination-with-bevacizumab-in-hla-a02-01-positive-women-with-advanced-ovarian-cancer-during-an-oral-presentation-at-esmo-immuno-oncology-2026"
+    },
+    {
+     "name": "Immatics release: IMA402 and IMA203CD8 at ESMO 2026 (copy)",
+     "date": "2026.10.24",
+     "url": "https://finviz.com/news/407442/immatics-presents-clinical-activity-of-ima402-prame-bispecific-and-ima203cd8-prame-cell-therapy-across-advanced-solid-tumors-in-two-oral-presentations-at-2026-esmo-annual-meeting"
+    },
+    {
+     "name": "Immunocore Form 10-K for 2025 (patents, distributors, agreements, tax losses)",
      "date": "2026.02.25",
      "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000005/imcr-20251231.htm"
-    },
-    {
-     "name": "Form 10-Q for quarter ended 30 Sep 2026 (PRAME programs external R&D, no P115C-specific disclosure)",
-     "date": "2026.11.06",
-     "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000035/imcr-20260930.htm"
-    },
-    {
-     "name": "OncLive: FDA approves relacorilant plus nab-paclitaxel for platinum-resistant ovarian cancer (standard of care context)",
-     "date": "2026.03",
-     "url": "https://www.onclive.com/view/fda-approves-relacorilant-plus-nab-paclitaxel-for-platinum-resistant-ovarian-cancer"
     }
-   ],
-   "categoryName": "PRAME-directed T-cell therapies in solid tumors (ovarian focus)",
-   "categoryArea": "Oncology",
-   "categoryComparators": "Brenetafusp (Immunocore, Phase 3 in melanoma, Phase 1/2 in ovarian and lung), Immatics PRAME half-life-extended TCR bispecific (Phase 1/2), Lifyorli relacorilant plus nab-paclitaxel (approved, platinum-resistant ovarian), Elahere mirvetuximab soravtansine (approved, FRalpha-positive ovarian)"
+   ]
   }
  ],
  "sources": [
   {
-   "name": "Form 10-Q for quarter ended 30 Sep 2026",
+   "name": "Immunocore Form 10-Q for Q3 2026 (balance sheet, sales by region, costs, options, notes)",
    "date": "2026.11.06",
    "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000035/imcr-20260930.htm"
   },
   {
-   "name": "Q3 2026 financial results and business update (press release)",
+   "name": "Immunocore Q3 2026 results release",
    "date": "2026.11.06",
    "url": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
   },
   {
-   "name": "Q2 2026 financial results and business update (press release)",
-   "date": "2026.08.06",
-   "url": "https://www.immunocore.com/investors/news/press-releases/detail/133/immunocore-reports-second-quarter-financial-results-and-provides-a-business-update"
-  },
-  {
-   "name": "Corporate presentation, November 2026 (PDF text decoded locally; exact day not stated)",
-   "date": "2026.11",
-   "url": "https://d1io3yog0oux5.cloudfront.net/_1b11c9e2c92d7fc5ab72da2993727d41/immunocore/db/2265/23007/pdf/IMCR_Corporate_Deck_November_2026.pdf"
-  },
-  {
-   "name": "Form 8-K, 2.50% convertible notes (conversion rate 10.5601 ADS per $1,000; redemption terms)",
-   "date": "2024.02.02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1671927/000114036124005309/ef20020523_8k.htm"
-  },
-  {
-   "name": "SEC EDGAR 8-K filing list (latest 6 Nov 2026)",
-   "date": "2026.11.26",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=IMCR&type=8-K&dateb=&owner=include&count=10"
-  },
-  {
-   "name": "Immunocore investors page (events, press releases through 9 Nov 2026)",
-   "date": "2026.11.26",
-   "url": "https://www.immunocore.com/investors"
-  },
-  {
-   "name": "Stock Titan IMCR news list",
-   "date": "2026.11.26",
-   "url": "https://www.stocktitan.net/news/IMCR/"
-  },
-  {
-   "name": "stockanalysis.com IMCR statistics",
-   "date": "2026.11.25",
-   "url": "https://stockanalysis.com/stocks/imcr/statistics/"
-  },
-  {
-   "name": "stockanalysis.com IMCR quarterly financials",
-   "date": "2026.11.25",
-   "url": "https://stockanalysis.com/stocks/imcr/financials/?p=quarterly"
-  },
-  {
-   "name": "stockanalysis.com IMCR quarterly balance sheet",
-   "date": "2026.11.25",
-   "url": "https://stockanalysis.com/stocks/imcr/financials/balance-sheet/?p=quarterly"
-  },
-  {
-   "name": "finviz IMCR quote page (headline list, analyst data)",
-   "date": "2026.11.25",
-   "url": "https://finviz.com/quote.ashx?t=IMCR"
-  },
-  {
-   "name": "ClinicalTrials.gov NCT07156136 (IMC-P115C-1005, Phase 1): recruiting, 140 estimated, primary completion 30 Sep 2027",
-   "date": "2026.02.25",
-   "url": "https://clinicaltrials.gov/api/v2/studies/NCT07156136"
-  },
-  {
-   "name": "Immunocore announces first patient dosed in the Phase 1 trial of IMC-P115C",
-   "date": "2024.12.23",
-   "url": "https://www.immunocore.com/investors/news/press-releases/detail/105/immunocore-announces-first-patient-dosed-in-the-phase-1-trial-of-imc-p115c-a-half-life-extended-hle-immtac-candidate-in-patients-with-tumors-that-express-prame"
-  },
-  {
-   "name": "Form 10-K FY2025 (P115C description, 2H 2026 data guidance, composition-of-matter patents, competitors)",
+   "name": "Immunocore Form 10-K for 2025 (patents, distributors, agreements, tax losses)",
    "date": "2026.02.25",
    "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000005/imcr-20251231.htm"
   },
   {
-   "name": "OncLive: FDA approves relacorilant plus nab-paclitaxel for platinum-resistant ovarian cancer (standard of care context)",
-   "date": "2026.03",
-   "url": "https://www.onclive.com/view/fda-approves-relacorilant-plus-nab-paclitaxel-for-platinum-resistant-ovarian-cancer"
+   "name": "Immunocore corporate presentation, November 2026 (patient numbers, trial designs, milestones)",
+   "date": "2026.11",
+   "url": "https://d1io3yog0oux5.cloudfront.net/_1b11c9e2c92d7fc5ab72da2993727d41/immunocore/db/2265/23007/pdf/IMCR_Corporate_Deck_November_2026.pdf"
+  },
+  {
+   "name": "Immunocore Q2 2026 results release (TEBE-AM timing before the slip; brenetafusp by dose)",
+   "date": "2026.08.06",
+   "url": "https://www.immunocore.com/investors/news/press-releases/detail/133/immunocore-reports-second-quarter-financial-results-and-provides-a-business-update"
+  },
+  {
+   "name": "Immunocore 2025 results release (annual sales; \"moderating revenue growth in 2026\")",
+   "date": "2026.02.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1671927/000114036126006721/ef20066378_ex99-1.htm"
+  },
+  {
+   "name": "Immunocore at a bank conference, 17 Nov 2026 (transcript, secondary)",
+   "date": "2026.11.17",
+   "url": "https://stockanalysis.com/stocks/imcr/transcripts/798578-ubs-global-biopharma-conference-2026/"
+  },
+  {
+   "name": "Immunocore Q2 2026 call transcript (stocking, rebates; third party, secondary)",
+   "date": "2026.08.06",
+   "url": "https://stockanalysis.com/stocks/imcr/transcripts/640473-q2-2026/"
+  },
+  {
+   "name": "Immunocore 8-K: 2.50% convertible notes",
+   "date": "2024.02.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1671927/000114036124005309/ef20020523_8k.htm"
+  },
+  {
+   "name": "SEC filing list for Immunocore",
+   "date": "2026.12.23",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1671927&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "name": "stockanalysis.com: daily closes (secondary)",
+   "date": "2026.12.23",
+   "url": "https://stockanalysis.com/stocks/imcr/history/"
+  },
+  {
+   "name": "stockanalysis.com: analyst estimates (secondary)",
+   "date": "2026.12.16",
+   "url": "https://stockanalysis.com/stocks/imcr/forecast/"
+  },
+  {
+   "name": "stockanalysis.com: short interest and one-year change (secondary)",
+   "date": "2026.12.23",
+   "url": "https://stockanalysis.com/stocks/imcr/statistics/"
+  },
+  {
+   "name": "Immunocore release: brenetafusp in ovarian and lung cancer",
+   "date": "2026.12.14",
+   "url": "https://www.immunocore.com/investors/news/press-releases/detail/142/immunocore-presents-phase-1-data-for-brenetafusp-monotherapy-and-in-combination-with-bevacizumab-in-hla-a02-01-positive-women-with-advanced-ovarian-cancer-during-an-oral-presentation-at-esmo-immuno-oncology-2026"
+  },
+  {
+   "name": "Immunocore release: brenetafusp with Kimmtrak in uveal melanoma",
+   "date": "2026.11.06",
+   "url": "https://www.immunocore.com/investors/news/press-releases/detail/139/immunocore-presents-promising-data-from-phase-12-trial-cohort-evaluating-brenetafusp-plus-kimmtrak-tebentafusp-tebn-in-metastatic-uveal-melanoma"
+  },
+  {
+   "name": "IDEAYA release: FDA accepts darovasertib with crizotinib, decision date 30 May 2027 (copy)",
+   "date": "2026.11.30",
+   "url": "https://finviz.com/news/427703/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma"
+  },
+  {
+   "name": "Immatics release: IMA402 and IMA203CD8 at ESMO 2026 (copy)",
+   "date": "2026.10.24",
+   "url": "https://finviz.com/news/407442/immatics-presents-clinical-activity-of-ima402-prame-bispecific-and-ima203cd8-prame-cell-therapy-across-advanced-solid-tumors-in-two-oral-presentations-at-2026-esmo-annual-meeting"
+  },
+  {
+   "name": "Regeneron release: fianlimab misses in first-line melanoma (copy)",
+   "date": "2026.05.15",
+   "url": "https://finviz.com/news/355040/regeneron-provides-update-on-phase-3-trial-of-fianlimab-lag-3-inhibitor-combination-in-first-line-unresectable-or-metastatic-melanoma"
   }
  ],
- "researchNotes": "SEED CORRECTIONS KEPT. (1) Seed annualised $465M KIMMTRAK sales from Q2 2026 ($115.9M, +18%); Q2 was inflated by US wholesaler stocking. Q3 2026 was $102.2M, so the run-rate is $409M and LTM revenue $429.3M. (2) Seed debt of $436M is stockanalysis.com total debt including $41.0M of leases; the only financial debt is the $402.5M convertible notes. (3) Q3 operating loss was $13.6M and net loss $14.2M; nine-month operating cash flow was +$22.2M; Q4 includes a roughly $120M rebate payment. (4) Seed TEBE-AM and brenetafusp peaks were unsupported.\nSECOND-ANALYST CHANGES. KIMMTRAK peak cut from $600M to $550M (growth fell from about 30% to about 9% and US sales fell 7.5% in Q3) with margin 58%; TEBE-AM peak cut to $350M and probabilities to 40% and 36% because RP1 gained accelerated approval on 6 Aug 2026 and Amtagvi is selling about $400M a year; brenetafusp peak cut to $600M. Draft text contained a garbled price-change sentence, an unsupported 'France price talks' risk, an unsupported 'Europe +4% year to date' (the filing gives +4.2% for Q3 only), an unsupported claim of 'no financing need before 2030' (the 10-Q says more financing will be needed for long-term development), an unverified '90 patients' dose-selection detail, and an FDA clock error (a priority-review efficacy supplement has a 6-month goal from receipt, so a TEBE-AM decision could land around Q2 2028 if filed in Q4 2027; standard review is 10 months). Launch year of 2028.9 for TEBE-AM assumes standard review and is conservative. The new IMC-P115C Phase 1 data catalyst was added from the Nov 2026 deck; its timing is only '2027'.\nMODEL CHECK. Scaling the draft read-out for the lower peaks gives about $1.6B for KIMMTRAK (58% margin, 2035 LOE), about $0.15B for TEBE-AM and about $0.22B for brenetafusp: pipeline about $2.0B plus cash $901.3M less debt $402.5M is about $2.5B, or about $46 per diluted share (53.5M) vs $29.415 (+57%); this is a hand estimate and the model may differ. The gap survives the input checks and is explained by costs the lines do not carry: R&D runs about $280M a year (Q3 $74.7M; external $48.0M, internal $26.7M) while the lines charge only $170M of remaining Phase 3 spend, so early programs (IMC-P115C, IMC-R117C, autoimmune, HIV, type 1 diabetes, ATOM, DUET-UVEAL) burn roughly $100-140M a year before tax with no value assigned. Charging about $100M a year after tax for eight years removes about $500M (about $9 per share), leaving about $37, still about 25% above the price. KIMMTRAK plus net cash alone is about $39 before that burn and about $30 after it, so the market is pricing the franchise net of R&D and the pipeline at roughly zero. The KIMMTRAK peak is the main swing: at $480M the total falls about $0.2B (about $4 per share). The first-pass numbers in the seed and draft were too generous.\nCONFLICTS. (a) TEBE-AM timing: Q2 and 14 Sep 2026 releases said 'as early as end of 2026'; the Q3 release and Nov 2026 deck say Q2 2027; ClinicalTrials.gov lists primary completion March 2028 (updated Feb 2026). Used Q2 2027 (latest company guidance). (b) PRISM-MEL-301: ClinicalTrials.gov estimates primary completion Oct 2027 but the trial was still enrolling; the deck says only '2027+'. The 15 May 2028 placeholder is an estimate and the real readout may fall after the window. (c) Share count: 10-Q cover 51.681M (31 Oct 2026) vs finviz 51.64M (balance-sheet date count); used the 10-Q. (d) Analyst data: stockanalysis 12 analysts, mean $59.30; finviz 14 analysts, mean $61.18. (e) Short interest: finviz 15.0% of float and 17.2 days; stockanalysis 16.8% and 14.6 days. (f) HIV data timing: 'early next year' (Q3 release) vs '1H 2027' (deck); ovarian and lung data: 'later this year' (release) vs 'Q4 2026' (deck).\nUNVERIFIED. KIMMTRAK orphan and priority review designations (breakthrough confirmed only through a trade-press article); brenetafusp designations; exact month of US patent expiry; per-trial spend (the $40M and $130M are estimates); Hepzato and Novartis DYP688 status; IDEAYA's application status (only a headline and a secondary summary were seen); Moderna and Merck intismeran status; KIMMTRAK progression-free survival and response-rate figures from the pivotal trial; option strike distribution (dilution is an estimate); ATOM trial details beyond the deck (about 290 patients, 2028+). Stockanalysis.com page footers show dates after 26 Nov 2026 and were ignored.\nPROGRAMS LEFT OUT. ATOM (adjuvant uveal melanoma, EORTC-led Phase 3, about 290 patients, up to 1,200 patients a year in the market; launch after 2033 would leave about 2 years of exclusivity); DUET-UVEAL (planned Phase 2/3, brenetafusp plus KIMMTRAK); brenetafusp ovarian and lung cohorts; IMC-P115C (Phase 1 dose escalation); IMC-R117C (PIWIL1, colorectal); IMC-M113V (HIV); IMC-S118AI (type 1 diabetes, first patient dosed 15 Oct 2026); IMC-U120AI (CTA or IND by end 2026). A TEBE-AM FDA decision (about Q2 2028 on priority review, H2 2028 on standard review) is not listed as a dated catalyst because it depends on a positive readout and an unguided filing date.\nSEARCH USE. One WebSearch used, to find KIMMTRAK designations; the ASCO Post page was then fetched to confirm breakthrough designation. The deck text was decoded locally from the PDF downloaded by WebFetch.\n2026-12-07: IMC-P115C added as an asset (Phase 1, peak $100M, 5% approval, $250M development cost). Basis: ClinicalTrials.gov NCT07156136, the Q3 2026 release, the Nov 2026 deck and the FY2025 10-K; no data, dosing, patient numbers or tumor types are disclosed, so peak sales is an analyst estimate anchored on the deck's ovarian patient counts and confined to non-first-line-melanoma tumors so it does not overlap brenetafusp's melanoma line, and it carries only the oncology Phase 1 base rate; first data guided to 2027 after earlier 2H 2026 guidance. Second check: confirmed the trial record, timing and rights; cut peak sales from $150M to $100M, raised development cost from $180M to $250M and moved loss of exclusivity to 2044.8.",
+ "researchNotes": "Full review on 23 Dec 2026 of a record first written in November 2026, from three fact files and a separate source check. SEC filings were read as the company's own full-text copies and in extracts; calls and conferences only as third-party transcripts.\nWhat the market pays: 54.0M diluted shares x $29.01 = $1,567M, less $379M of cash net of the notes and of the rebate payment due in the fourth quarter = $1,188M. Against that the model has $1,482M for Kimmtrak and $180M for the three lines in trials, less $878M of spending outside them: $784M. So once the costs are charged the model has $403M less than the market pays. The market is paying for Kimmtrak and for either lower costs or success in a trial.\nModel check (valuation date 2026.9, 10.5%, tax 21%): Kimmtrak $1,482M ($27.45 a share); Kimmtrak in skin melanoma $129M ($2.40); brenetafusp $87M ($1.61); IMC-P115C -$36M (-$0.67). Under the stress test brenetafusp is worth -$24M, because its trial costs more than the reduced odds bring. Drugs $1,662M and net cash $379M: $2,041M. The model gives $37.79 a share against $29.01 (+30.3%), $21.54 after costs (-25.8%), $28.02 under the stress test (-3.4%) and $10.93 with both (-62.3%). The old record gave $44.51, $32.30, $33.26 and $20.17; its value after costs came from a hand-built case that charged research after tax, and this one follows the tracker's rule, before tax. Modelled sales of Kimmtrak in uveal melanoma $449M in 2027 and $500M in 2030; all lines at their odds $543M in 2030 and $638M in 2032.\nSensitivities, model value and value after costs, with the yearly spending held. Kimmtrak, the lead drug by value: peak halved $26.37 ($10.12 after costs); peak a year later $37.57 ($21.31 after costs) (it is on the market, so a later launch does not apply, and its odds are the base rate); no growth $34.86 ($18.61 after costs). The model value equals the price at a Kimmtrak peak of $308M; the value after costs at $663M. TEBE-AM, the lead unapproved use: launch a year later $37.25 ($21.00 after costs); peak halved $36.26 ($20.00 after costs); odds at the 48% cancer base rate $38.82 ($22.56 after costs), at 60% $39.84 ($23.59 after costs). Brenetafusp: launch a year later $37.34 ($21.09 after costs); at 48% $40.98 ($24.72 after costs). No drug in trials at all $34.46 ($18.21 after costs). Every approval certain $54.91 ($38.65 after costs); both Phase 3 lines certain $54.33 ($38.08 after costs). Discount rate 9% $40.57 ($23.80 after costs); 12% $35.36 ($19.59 after costs). Yearly spending 20% higher $18.29 after costs, 20% lower $24.79; the value after costs equals the price at $120M a year. No raise is modelled; $250M at half the share price (17.2M new shares) would give $19.84 after costs.\nProfile: commercial_stage (10.5%), because the company sells a product at a small operating loss ($9.3M in nine months of 2026, $13.6M in the third quarter). The neighbouring rates are above.\nThe share price. The shares are down 19% over one year and traded between $25.61 and $37.95 over that time (secondary). There was no single fall. They rose 9.1% on 6 Nov 2026, with third-quarter results and the uveal combination data, although the TEBE-AM date slipped the same day; fell to $26.41 by 20 Nov; stood at $32.79 on 3 Dec; and lost 1.8% on 14 Dec, the day of the ovarian and lung data. Short interest is 7.58M shares, about 16% (secondary).\nNo double counting. The uveal and skin melanoma lines are different patients. Brenetafusp has only first-line skin melanoma, TEBE-AM only later lines, and IMC-P115C only platinum-resistant ovarian cancer; a patient could take brenetafusp first and Kimmtrak later, as with other sequences. The risk from darovasertib is in Kimmtrak's peak and nowhere else. The $120.0M rebate payment due in the fourth quarter of 2026 is taken off cash, once: it is not in debt, not in the yearly spending and not in Kimmtrak's sales, which are net of rebates. The other rebates owed stay in working capital. The development the lines charge comes off the cost base before the spending is worked out.\nNo line, on purpose: the randomised trial of brenetafusp with Kimmtrak in uveal melanoma (DUET-UVEAL) and the randomised trial in ovarian maintenance are plans without a start date or a registry entry; ATOM, after surgery in uveal melanoma (290 patients, run by a European research group), has primary completion in November 2032, leaving two years of patent at best; IMC-R117C (colorectal cancer, no longer in the August and November pipeline updates but not announced as stopped), IMC-S118AI (type 1 diabetes, first patient October 2026), IMC-U120AI and IMC-M113V (HIV) are early. IMC-I109V (hepatitis B) has dropped out of the company's pipeline without an announcement. Their cost is in the spending.\nAgainst the rest of the tracker. The first-pass row has Kimmtrak at $900M from the stocked second quarter, TEBE-AM at $600M, brenetafusp at $1,200M and 40%, and leases inside $436M of debt; none of that holds on today's facts. IDEAYA: its count of HLA-negative patients (1,100 to 1,200 a year) fits the 1,000 positive patients here, and it counts about $20M of sales in HLA-positive patients after Kimmtrak, close to the $22M (about 4%) taken off Kimmtrak here; it quotes Kimmtrak's 58% margin at the old $550M. Its catalyst text describes the FDA decision as for HLA-negative patients, while its own text says the application names no HLA type and that the scope of any label is not yet known, so it is not out of date on the application itself. Immatics: about 10,000 HLA- and PRAME-positive patients after first-line treatment in the US and Europe, against up to 4,000 here; the company's count here is narrower, for five European countries and drug-treated patients. Replimune: about 10,000 US patients after PD-1 of any HLA type; at 45% positive, that is more than this record uses, because the trial needs prior ipilimumab too. Iovance has $900M for Amtagvi. Together those peaks and this one need several drugs per patient. Compugen quotes 32% odds for brenetafusp, now 27%.\nCorrections to the old record: the ovarian and lung data are out (it had them pending); the peak assumed one end of exclusivity everywhere; deferred shares are described in the 10-K; the 90 patients used to choose the dose are confirmed in the 10-K; tax losses were not mentioned.\nNot found: net price, options by price band, the TEBE-AM filing date and statistical plan, trial start dates for the two planned studies, 2027 cost plans, terms with Medison and Er-Kim. From secondary sources only: the $6M of stocking, the rebate comments (management spoke of $65M to $70M of payments in 2025, while the 10-K shows $122.9M of rebate credits and payments, so the bases differ), enrolment and result timing for PRISM-MEL-301, the control-arm assumptions, analyst figures and share prices.\nSecond check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the engine's code, the cost calculator and the tracker's records of IDEAYA, Immatics, Replimune, Iovance, Sarepta and Protara). One input changed: cash, from $901.3M to $781.3M. The 10-Q says the company expects to pay approximately $120.0M of accrued rebates and other sales deductions in the three months to 31 Dec 2026; management tied the size to about five years of French rebates falling due together (call), and the 10-Q says the French price was agreed only in 2025. It is a fixed amount in a filing, due after the balance sheet date for sales already booked, and nothing else in the record charges it, so it comes off cash once, as the Sarepta and Protara records do with fixed one-off amounts. The draft left it in because rebates are working capital. That holds for the other $56.6M owed, which stands against $88.0M of receivables, but not for a catch-up payment. Rebates are still not debt, and the payment is not taken off a second time as part of the $176.6M. With that change: model value $40.01 to $37.79 a share (+30.3%); value after costs $23.76 to $21.54 (-25.8%); stress test $30.24 to $28.02 (-3.4%); stress test after costs $13.16 to $10.93 (-62.3%). The read, Not cheap on closer look, and both grades stay. Kept after checking: 54.0M shares (the treasury method at $29.01 on the option value the 10-Q gives; the notes convert at about $94.70 and add none); debt at the notes' face value; the yearly spending, rebuilt by hand from the confirmed income statement (the arithmetic is in the spending block's check note: Kimmtrak's margin carries all of the selling and overhead, so no cost is charged twice); no raise; Kimmtrak at $500M, 58% and 2035.2; TEBE-AM at 36% and $280M; brenetafusp at 27%, $500M and 2030.4; IMC-P115C at 5%; no line for the trials that are only planned; every catalyst date; and the gap-closing case of 29 Nov 2026, unchanged but for its dated sentence. The rival: the tracker's IDEAYA record is not out of date on the application, since it says the scope of any label is not yet known, and it counts about $20M of use in HLA-positive patients after Kimmtrak, where the draft said it counted none. The $22M taken off Kimmtrak fits that. A label with no HLA limit on 30 May 2027 would call for more (20% lost: $34.04 ($17.79 after costs)). Kimmtrak's peak also leans on US growth that the last four quarters do not show; with the US held flat it is $35.60 ($19.34 after costs), which is inside the error of the estimate, and the $436.9M analysts expect for 2026 implies a fourth quarter of about $112M, more than any quarter so far once stocking is evened out. Also corrected: the melanoma records start from base rates of 45% to 55%, not from one figure. Not confirmed from a primary source: the $6M of stocking, the reason for the size of the rebate payment and the rebate level expected for 2027 (call transcripts); enrolment and result timing for PRISM-MEL-301 (transcript); the share price of 30 Sep 2026 behind the option count (secondary); the two rivals' dates (copies of their releases); the net price and the options by price band (not published).",
  "valueCase": {
-  "whyCheap": "The stock is down 26% over one year and 15% year to date after a flat Q3 (KIMMTRAK sales $102.2M, -1.4% year on year, US -7.5%), a slip in TEBE-AM timing from 'as early as end of 2026' to Q2 2027, and growth that has slowed from about 30% to about 9%. About $280M a year of R&D keeps GAAP earnings near zero (nine-month net loss $2.1M), so the market pays about 2.4x enterprise value to sales and appears to assign little to the pipeline. Short interest of 15-17% of shares adds pressure.",
+  "whyCheap": "The shares closed at $29.01 on 23 Dec 2026, 24% below the 52-week high of $37.95 and 19% down over a year. Kimmtrak's growth has slowed, from 29% in 2025 to 10% in nine months of 2026, the TEBE-AM result slipped by about half a year, and all of Kimmtrak's profit goes into research. The market pays $1,188M for the business after $379M of net cash. The model has Kimmtrak at $1,482M and the lines in trials at $180M, less $878M for spending outside them: $784M. So the shares look cheap only before those costs.",
   "marketFears": [
-   "US KIMMTRAK growth is stalling as the HLA-A*02:01-positive uveal pool is treated, leaving ex-US launches (Europe +4.2% in Q3) too small to carry growth",
-   "TEBE-AM misses on overall survival in a post-PD-1 setting where RP1 and Amtagvi are now available, removing the only near-term indication expansion",
-   "R&D spending on three Phase 3 trials and early programs keeps profits near zero and could require new capital before the 2030 convertible maturity",
-   "Brenetafusp fails to beat nivolumab plus relatlimab in first-line melanoma"
+   "Kimmtrak has little growth left",
+   "TEBE-AM misses in the second quarter of 2027",
+   "Research keeps absorbing the profit",
+   "Brenetafusp cannot beat modern first-line treatment",
+   "Darovasertib is approved without an HLA limit"
   ],
   "closesGap": [
    {
-    "event": "Brenetafusp ovarian and lung cohort data",
-    "date": "2026-12-15"
-   },
-   {
-    "event": "Q4 and FY2026 results: normalised KIMMTRAK sales of about $112M or more",
+    "event": "2026 results: Kimmtrak sales and any word on 2027 costs (my estimate of the date)",
     "date": "2027-02-25"
    },
    {
-    "event": "IMC-M113V HIV higher-dose results (low weight)",
-    "date": "2027-03-31"
+    "event": "FDA decision on darovasertib and the wording of its label",
+    "date": "2027-05-30"
    },
    {
-    "event": "TEBE-AM topline overall survival",
-    "date": "2027-05-15"
+    "event": "TEBE-AM survival result (end of the guided window)",
+    "date": "2027-06-30"
    },
    {
-    "event": "Q2 2027 results (second clean quarter after the stocking dip)",
-    "date": "2027-08-05"
-   },
-   {
-    "event": "TEBE-AM sBLA submission",
-    "date": "2027-10-15"
-   },
-   {
-    "event": "PRISM-MEL-301 topline progression-free survival (not guided; may fall after the window)",
-    "date": "2028-05-15"
+    "event": "PRISM-MEL-301 result (my estimate within management's 2028)",
+    "date": "2028-10-31"
    }
   ],
   "trapRisks": [
-   "KIMMTRAK peaks at $480M or lower (about -$4 per share) if uveal growth stalls and pricing or rebates erode",
-   "TEBE-AM misses and the company keeps spending about $280M a year on early programs that consume the cash",
-   "Cash spent on business development or new platforms (autoimmune, HIV, type 1 diabetes) instead of retained or returned",
-   "Equity raise at a low price: a $250M at-the-market sale at $29.415 would issue about 8.5M shares (about 16%), though none is needed on current cash flow",
-   "Take-under: a bidder pays for KIMMTRAK alone, valuing the pipeline at zero (a change of control could also trigger the Gates Foundation compensation clause in some default scenarios)"
+   "Kimmtrak stays at $436M and TEBE-AM fails: $31.79 ($15.53 after costs).",
+   "Costs outside the drug lines run ten years, not five: $11.67 after costs.",
+   "New trials start in uveal and ovarian cancer and raise research spending again.",
+   "The notes due in February 2030 take $402.5M of cash before brenetafusp could be on sale."
   ],
-  "financing": "Cash plus securities are $901.3M against $402.5M of convertible notes due Feb 2030. Q3 GAAP burn was about $14M and nine-month operating cash flow was +$22.2M; the $120M Q4 rebate payment is the one large outflow, so runway is well over 12 quarters even at twice the current burn. The 10-Q says more financing will be needed for long-term development; the next need is the 2030 refinancing, and the unused $250M Jefferies at-the-market program is the only dilution tool. Raising $250M at $29.415 would dilute about 16%.",
-  "verdict": "Cheap for a reason",
-  "verdictReason": "The model value of about $46 per share falls to about $37 once early-pipeline R&D of roughly $100M a year is charged, and KIMMTRAK plus net cash is about $30 after that burn, close to the $29.415 price. Decelerating KIMMTRAK growth, a crowded post-PD-1 melanoma market and near-zero profit explain most of the gap; upside needs TEBE-AM or a growth re-acceleration."
+  "financing": "No new shares needed on this model. A cash schedule on Kimmtrak alone, from the $901.3M reported at 30 Sep 2026, with costs up 3% a year, stock pay left out, 3.5% interest on cash (my assumption), the $120.0M rebate payment in the fourth quarter of 2026 less about $38M of new rebates set aside in that quarter, $41.6M of longer-dated rebates paid in 2028, interest on the notes and their repayment in 2030: end of 2026 $822M, 2027 $853M, 2028 $855M, 2029 $908M, 2030 $559M, 2031 $587M. The low point is $559M in 2030. The company says only that cash lasts at least 12 months and that it may raise money when terms are favorable. An unused share-sale programme allows up to $250M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $37.79 a share against $29.01 (+30.3%), $21.54 after costs (-25.8%), $28.02 under the stress test (-3.4%) and $10.93 with both (-62.3%). The gap to the model value is the research budget: $223M a year that no drug line carries. The value after costs would equal the price if that were $120M a year. Kimmtrak at $550M and a certain win in TEBE-AM together give $45.55 ($29.29 after costs)."
  },
- "website_note": "",
  "_verified": true,
  "longTermAssets": {
   "grade": "Solid",
-  "anchorAsset": "KIMMTRAK (tebentafusp-tebn)",
-  "reason": "KIMMTRAK is approved (Jan 2022) on a randomized, open-label Phase 3 overall survival win (HR 0.51 first analysis, 0.67 at five years, 5-year survival 16% vs 8%) and is the only approved systemic therapy for HLA-A*02:01-positive metastatic uveal melanoma, but that is a rare-cancer market of about 1,000 patients a year in the US and Europe, with annualised sales of about $409M, Q3 2026 sales down 1.4% (US down 7.5%) and a peak near $550M. Immunocore owns worldwide rights and keeps about 58% pre-tax margin with no disclosed royalty, and US patent plus extension runs to 2035 (12-year biologic exclusivity to Jan 2034; Canada to 2032); the single product is the clear weakness, because TEBE-AM and brenetafusp have no Phase 3 data yet (approval odds 36% and 32%), so no second leg is proven.",
+  "anchorAsset": "Kimmtrak (tebentafusp)",
+  "reason": "Approved on a controlled trial with a survival benefit that held for five years, owned outright with no royalty found, and protected to about the second quarter of 2035 in the US and most of Europe. Not a Franchise: it is one drug for about 1,000 patients a year, already used in most of them, and nothing behind it has worked in a controlled trial. A darovasertib label that covers its patients, or falling sales, would move the grade down.",
   "exclusivityThrough": "2035",
   "threats": [
-   "Saturation of the small HLA-A*02:01-positive uveal pool as the early patient backlog clears (US sales already down 7.5% in Q3 2026, partly stocking and an extra week), plus rising rebate accruals ($176.6M vs $132.8M at year-end 2025)",
-   "IDEAYA's darovasertib plus crizotinib (application reported complete, primary text not seen) eroding first-line uveal share, while TEBE-AM (about 40% chance of a positive readout) faces RP1 and Amtagvi in post-PD-1 melanoma and brenetafusp faces a nivolumab-based control that may include relatlimab",
-   "A 2034-2035 exclusivity cliff on a single-product company that spends about $280M a year on R&D, so failure of TEBE-AM or brenetafusp would leave little to replace KIMMTRAK"
+   "Few new patients left to reach",
+   "Darovasertib, FDA decision 30 May 2027",
+   "No proven successor before protection ends in 2035"
   ],
   "checked": true
  },
@@ -773,7 +800,7 @@
   "dilutionPct": 2,
   "resolved12Pct": 10,
   "resolved24Pct": 15,
-  "newsSince": "No company news found after 25 Nov 2026: the press-release page's latest item is the 9 Nov investor-conference notice, and no date has slipped or been pre-announced (the SEC 16 Nov Schedule 13G/A is an ownership filing whose contents I could not confirm). Price only: IMCR rose 9.1% on 6 Nov (Q3 print plus SITC brenetafusp-plus-KIMMTRAK uveal data, n=17, ORR 29%) to $30.99, fell back to $26.41 by 20 Nov, and closed $29.42 on 25 Nov and $29.31 on 27 Nov.",
+  "newsSince": "Full review, 23 Dec 2026: the model value moved from $44.51 to $37.79 a share and the value after costs from $32.30 to $21.54; the figures in this case predate the review. No company news found after 25 Nov 2026: the press-release page's latest item is the 9 Nov investor-conference notice, and no date has slipped or been pre-announced (the SEC 16 Nov Schedule 13G/A is an ownership filing whose contents I could not confirm). Price only: IMCR rose 9.1% on 6 Nov (Q3 print plus SITC brenetafusp-plus-KIMMTRAK uveal data, n=17, ORR 29%) to $30.99, fell back to $26.41 by 20 Nov, and closed $29.42 on 25 Nov and $29.31 on 27 Nov.",
   "objection": "Most of the gap is not a gap: about $13 of the $15.87 is R&D spending the model never charges, which no readout removes, and the price already pays roughly $4 of the model's $6.59 for the two Phase 3 lines. A clean TEBE-AM win adds only about $4.92 a share at about one-in-three odds, the readout is event-driven and may slip toward 2028, and the 9% rise on 6 Nov's good news was fully reversed within two weeks.",
   "sources": [
    {
@@ -806,5 +833,35 @@
    }
   ],
   "_editorNote": "Raised the uncharged R&D from about $9.5 to about $13 a share (valueAfterCosts $35.8 to $32.3, with every event value rebased), cut the odds of the brenetafusp cohort data, Q4 print, TEBE-AM and PRISM-MEL-301 to 30, 45, 33 and 30%, and made the 23 Dec date an estimate. Cut the 12 and 24-month resolution odds to 10 and 15%, and set pre-readout dilution at 2% rather than zero; the decisive event stays TEBE-AM but now settles only part of the cause."
+ },
+ "spending": {
+  "date": "2026-12-23",
+  "checked": true,
+  "annualUSDm": 223,
+  "annualBasis": "$223M a year, from the tracker's cost calculator, by the README's rule for companies with drugs on the market. Costs are the third quarter of 2026 at a yearly rate: research $74.7M, selling and overhead $40.5M and cost of sales $0.7M, x 4 = $463M, with $39M of stock pay counted. The release names no one-off item. Sales are $436M, the average of the second and third quarters at a yearly rate, the level the Kimmtrak line starts from. Operating result -$27M. At today's sales the model credits $253M of profit before tax and charges $77M of development in the next twelve months, so $203M a year is not charged. Nearly all of it is research: the early drugs, laboratories and staff, and the part of the two Phase 3 programmes above what the lines carry. Along the model's sales: $203M in 2026, $198M in 2027, $194M in 2028, $200M in 2029, $226M in 2030, $245M in 2031 with costs flat (present value $824M), and $203M in 2026, $205M in 2027, $212M in 2028, $231M in 2029, $269M in 2030, $300M in 2031 with costs growing 3% a year ($932M). The midpoint equals $223M a year, $16.25 a share. The gap widens because the model stops charging each trial at launch while costs are held. Cross-checks, value after costs: on nine months of 2026 at a yearly rate, $446M of costs, $205M a year and $22.87; on the last four quarters, $458M, $218M and $21.92; without stock pay $183M and $24.46; with $100M a year less spending $28.83. 20% more or less spending: $18.29 and $24.79.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, the longest the rule allows. The gap is still open then in both cases, and Kimmtrak's protection runs to 2035, so the charge stops by rule and not because the company has closed it. At the same figure to 2036.9 the value after costs would be $11.67.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. On the cash schedule in the value case, with the notes repaid in 2030, the lowest year-end balance is $559M (2030). A small operating loss before $39M of stock pay that uses no cash is close to break-even. The company's own statement, at least 12 months, is a legal minimum and does not conflict.",
+  "_method": "Tracker cost calculator (costmodel2.js, the engine behind costgap.js) on the built record: revenue 436; costs 463.3; stock pay 38.9; Kimmtrak share booked 1, cost of sales 0.7%. Development as the lines charge it: tebentafusp $40M to 2028.7, brenetafusp $160M to 2030.4, IMC-P115C $250M to 2034 at the model's Phase 1 weight.",
+  "_checkNote": "Second check, 23 Dec 2026: the method, the cost base, the end year and the raise are kept, and the calculator, run again on the built record, gives the same $223M a year to 2031.9. Rebuilt by hand from the income statement that the independent checker confirmed at the source. Third-quarter cost of sales 0.676, research 74.703 and selling and overhead 40.452 make 115.831; x 4 = 463.3. Stock pay in it: 2.916 + 6.814 = 9.730; x 4 = 38.9. Kimmtrak's margin of 58% leaves 42% of $436M of sales, $183M, for cost of sales ($3M), all of the company's selling and overhead ($162M) and about $18M of follow-up research. The lines charge $77M of development in the next twelve months. 463 - 183 - 77 = $203M, the gap today. So selling and overhead are charged once, in the margin, and this figure is research. Sales are taken at $436M, the average of the second and third quarters, where the rule names the latest quarter: the 10-Q puts the third quarter's fall in the US down to stocking in the second, and the third quarter with the $6M (call) added back is $433M a year. The end year is the rule's five-year limit; the gap is still open then. The cash schedule was rebuilt from the reported $901.3M: on Kimmtrak alone the lowest year-end balance is $559M, after the $402.5M of notes is repaid in 2030, so no raise; the company says only that cash lasts at least twelve months. The $120.0M rebate payment of the fourth quarter of 2026 is not in this figure: it is taken off cash, once."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-23",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "tebentafusp-previously-treated-cutaneous-melanoma",
+  "drug": "Kimmtrak (tebentafusp)",
+  "indication": "Previously treated skin melanoma",
+  "evidence": "Phase 1b with checkpoint inhibitors, 85 patients, no control group: 10% responded among those who had progressed on PD-1 drugs, 75% to 76% alive at one year, median survival 18.7 months in 72.",
+  "vsStandard": "The company's benchmark is 55% alive at one year; it expects 10 to 11 months of median survival in the control arm (transcript). No direct comparison yet. Tudriqev and Amtagvi are approved on response rates without a control group.",
+  "mechanism": "Proven in uveal melanoma, where it lengthened survival with few responses. Skin melanoma carries the same target, gp100, but whether the benefit carries over is untested.",
+  "path": "One 540-patient Phase 3 on survival, enrolled; result in the second quarter of 2027, US launch in the second half of 2028 on my estimate.",
+  "risk": "Patients who live longer because of who was chosen, not because of the drug, would explain the early data just as well.",
+  "provesIt": {
+   "event": "TEBE-AM survival result (end of the guided window)",
+   "date": "2027-06-30"
+  },
+  "_note": "Chosen because it is the unapproved use with the most value here; brenetafusp in first-line melanoma is next."
  }
 }
