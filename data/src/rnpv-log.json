@@ -9582,6 +9582,23 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "builtAt": "2026-12-24T23:40:55.290Z",
+   "checked": [
+    "CLRB",
+    "LTGO",
+    "VNDA"
+   ],
+   "summary": "No rNPV moved. Cellectar's shares more than doubled on a single-patient case report in primary CNS lymphoma, an indication the model does not value; nothing else in the window met the rules.",
+   "totals": {
+    "companies": 0,
+    "assets": 0,
+    "up": 0,
+    "down": 0
+   },
+   "companies": []
   }
  ]
 }
