@@ -2,181 +2,589 @@
  "ticker": "ENTA",
  "name": "Enanta Pharmaceuticals Inc.",
  "exchange": "NasdaqGS",
- "hq": "United States",
+ "hq": "Watertown, Massachusetts",
+ "website": "https://www.enanta.com",
  "status": "independent",
- "profile": "commercial_stage",
- "oneLiner": "Small RSV antiviral developer sitting on a declining Maviret royalty, with net cash close to zero. Value is mostly zelicapavir, which is now in a registrational trial.",
- "whyOnList": "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care.",
+ "statusNote": "No merger, tender offer, strategic review, wind-down or Nasdaq deficiency notice was found in the EDGAR filing list to 23 Dec 2026. Both top posts are changing hands: the chief executive plans to retire by 1 Feb 2027 (a successor is being sought), and the principal financial officer left the role on 17 Dec 2026, when the controller took it over. In September 2026 the company cut about one-third of its staff; 74 full-time employees remained. The patent suits against Pfizer over Paxlovid ended on 17 Dec 2026 with no payment by either side.",
+ "profile": "clinical_stage",
+ "oneLiner": "Enanta collects a shrinking royalty on AbbVie's hepatitis C drug Maviret, more than half of it sold until mid-2032, and spends it on zelicapavir, a pill for the lung virus RSV. That drug missed the main goal of both its trials in adults who caught RSV, and has begun a larger one on a new goal. Three allergy and skin drugs are at or before Phase 1.",
+ "whyOnList": "Reviewed in full on 23 Dec 2026, replacing a quick single-pass record that counted the royalty sale as debt and did not mention two missed trials. At $8.815 the diluted market value is $262.8M. Net of $193.2M of cash less a small preferred issue, the market pays $70M for everything else; the model has the royalty at $69M and zelicapavir at -$14M, or $8.30 a share in all (-6%). Overhead and research on other drugs cost about $98M a year on top, with a present value of $432M. After them and a raise of $430M the value is $3.01 (-66%).",
  "therapeuticAreas": [
-  "RSV in high-risk adults and children"
+  "Respiratory syncytial virus (RSV)",
+  "Hepatitis C",
+  "Immunology"
  ],
  "market": {
-  "price": 9.38,
-  "priceDate": "2026-12-14",
-  "marketCapUSDm": 273.9,
-  "sharesBasicM": 29.2,
-  "sharesDilutedM": 29.2,
-  "sharesNote": "Using basic shares as a proxy. Unpriced equity awards and warrants can dilute this estimate. ",
-  "cashUSDm": 195,
+  "price": 8.815,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 257,
+  "sharesBasicM": 29.159,
+  "sharesDilutedM": 29.816,
+  "sharesNote": "Basic 29.159M: 29,158,815 shares on 6 Nov 2026 (10-K cover). Diluted 29.816M: plus 0.486M unvested stock units (performance units at target) and about 0.171M net shares for options, by the treasury-stock method. The 10-K gives no split of the 6.272M options by price; their average is $32.37. I work the cheap ones out: the options not yet exercisable average $12.17, and without the 1.293M granted in the year at $13.72 the rest average about $7.80; at the $13.18 close of 30 Sep 2026 the reported $7.995M of option value then fits about 1.49M options, which are 0.171M net shares at $8.815. This is an estimate; without it the model value is $8.35. No warrants, pre-funded warrants or convertibles are shown in the 10-K. The October 2025 sale of 7.475M shares at $10.00 is in the count. Second check: SEC's structured data show 1.202M options granted in fiscal 2025 at an average of $8.63, so most of the cheap options sit just under the share price, and the true option figure is probably nearer 0.03M to 0.06M than 0.171M. Against that, the yearly awards of 1 Dec 2026 are not in the count: a Form 4 filed on 3 Dec shows stock units and options at $10.06, which is above the share price, and the total will first be published in the February 2027 report; a round like the last one would add roughly 0.1M to 0.25M units (my estimate). The two roughly cancel, so 29.816M is kept; 0.1M shares either way moves the model value by about $0.03.",
+  "cashUSDm": 194.5,
   "cashDate": "2026-09-30",
-  "debtUSDm": 178,
-  "debtNote": "",
+  "cashNote": "$194.513M at 30 Sep 2026 (10-K): $20.272M of cash and $174.241M of US Treasury notes due within a year. No financing was found after that date; a $75M at-the-market facility opened in July 2026 had sold nothing by 30 Sep, and the share count to 6 Nov leaves no room for a sizeable sale. Later sales would first show in the February 2027 report. Left out: $3.360M of restricted cash held for the landlord, and $5.855M of royalty owed to Enanta for the September quarter, set against $17.4M of payables and accruals. Nothing is taken off for ordinary spending since September.",
+  "debtUSDm": 1.3,
+  "debtNote": "Series 1 nonconvertible preferred, $1.290M at fair value ($1.93M at its redemption price). There are no loans, notes or convertibles. Two items are deliberately left out. The $121.6M royalty-sale liability is repaid only from the part of the Maviret royalty that goes to the buyer, OMERS; the royalty line here holds only what Enanta keeps, so deducting the liability would count the sale twice. Leases of $54.8M ($77.6M undiscounted, to September 2034) are paid through the yearly spending. The old record's $178M was these three items added together (my reading: 121.6 + 54.8 + 1.3 = 177.7).",
+  "quarterlyOpexUSDm": 34.9,
   "ltmRevenueUSDm": 63,
-  "runwayGuidance": "Estimated net use of $11M per quarter before new funding. This is a scenario input."
+  "runwayGuidance": "16 Nov 2026: cash and securities plus the retained part of future royalties are expected to last \"into fiscal 2029\", which starts on 1 Oct 2028. The parts of the filings that were read do not say whether this pays for the Phase 3 part of RESOLVE; on my schedule it pays for the Phase 2b part and little more. Cash and securities fell $14.9M, $15.5M and $17.0M in the last three quarters.",
+  "consensusPriceTargetUSD": 21.5,
+  "analystRatingSummary": "An average target of $21.50 and revenue of $221M in 2032 are in the tracker's first-pass screen of 28 Nov 2026 (StockAnalysis, a data site). Neither was checked at a primary source."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "",
+ "otherAssetsNote": "Zero. Not valued: EDP-323, a second RSV drug with a good infection-study result but no trial open; EDP-978, EDP-903 and EPS-5336, which are at or before Phase 1; and a 2022 licence of an antibiotic whose terms were not found. The Paxlovid patent claims are worth nothing after the settlement of 17 Dec 2026. Tax losses are not valued: at 30 Sep 2026 $196.3M federal (no expiry) and $43.6M state, plus $21.1M and $9.1M of research credits, fully reserved. The company pays little or no income tax, while the engine taxes the royalty and the drug at 21%.",
  "thesis": {
   "bull": [
-   "My estimate; no approved RSV antiviral for adults, a small and seasonal market; consensus revenue $221M in 2032"
+   "Cash less the preferred issue is $6.48 a share and the retained royalty is worth $2.30 on this model, together about the share price.",
+   "In the highest-risk patients of the last adult trial all 13 symptoms cleared in a median of 12.2 days on zelicapavir and 18.9 on placebo, and more patients overall had no detectable virus at the end of treatment.",
+   "No antiviral is approved for RSV in the United States. Gilead and Pfizer have stopped their adult programmes.",
+   "Two results are due in the first quarter of 2027 and a third, the first part of RESOLVE, during 2027."
   ],
   "bear": [
-   "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care.",
-   "Zelicapavir fails to show a benefit in high-risk adults, and cash burn with debt service forces dilution."
+   "Both trials in adults who caught RSV missed their main goal; in the last one the drug group was numerically slower on it (5.0 days against 4.1). The new trial's goal was a secondary measure there, and no p-value was given.",
+   "The company spends about $98M a year on things this model gives no value to. The royalty it keeps was $28.7M in the last year and is falling.",
+   "RESOLVE needs 860 patients who are treated within 72 hours of symptoms. The last adult trial took two and a half years to enrol 187.",
+   "Enanta has no sales force and no plan to build one, so a launch needs a partner or much more money."
   ],
-  "keyDebate": "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care."
+  "keyDebate": "Is the faster recovery seen in high-risk adults real? If the first part of RESOLVE confirms it in 2027, a partner could pay for the rest. If not, what is left is the cash not yet spent and a royalty that shrinks until 2032."
  },
+ "catalysts": [
+  {
+   "date": "2027-02-01",
+   "windowEnd": "2027-02-01",
+   "dateLabel": "By 1 Feb 2027 (stated)",
+   "certainty": "guided",
+   "event": "Chief executive retires; a successor is being sought",
+   "assetId": "",
+   "type": "Corporate",
+   "importance": "low",
+   "winLooksLike": "A named successor and no change to the RESOLVE plan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526435092/d160214d8k.htm"
+  },
+  {
+   "date": "2027-02-08",
+   "windowEnd": "2027-02-08",
+   "dateLabel": "8 Feb 2027 (stated)",
+   "certainty": "fixed",
+   "event": "Results for the December 2026 quarter: Maviret royalty, cash use after the job cuts, any share sales",
+   "assetId": "maviret-hepatitis-c-2",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "Royalty revenue of $13M or more and a fall in cash below $17M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526463508/enta-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027 (guided)",
+   "certainty": "guided",
+   "event": "LOTUS: zelicapavir in 150 children aged 28 days to 36 months, Phase 2b",
+   "assetId": "zelicapavir-rsv-in-high-risk-adu-1",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "Symptoms clear clearly sooner than on placebo on the main scale (RESOLVE-P, days 1 to 14), with a p-value, and not only a lower viral load.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526463508/enta-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027 (guided; moved from the fourth quarter of 2026)",
+   "certainty": "guided",
+   "event": "EDP-978, an oral KIT inhibitor for hives: Phase 1 data",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "A deep fall in tryptase, the blood marker of mast cells, at a dose without low blood counts, and once-daily dosing.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526463508/enta-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Second quarter of 2027 (guided; moved from the second half of 2026)",
+   "certainty": "guided",
+   "event": "EDP-903, an oral STAT6 inhibitor for eczema: application to start trials",
+   "assetId": "",
+   "type": "Regulatory filing",
+   "importance": "low",
+   "winLooksLike": "Filed on time and cleared without a hold.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526463508/enta-ex99_1.htm"
+  },
+  {
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "During 2027 (guided, no quarter given)",
+   "certainty": "guided",
+   "event": "RESOLVE, first part (Phase 2b): zelicapavir in at least 200 high-risk adults",
+   "assetId": "zelicapavir-rsv-in-high-risk-adu-1",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "All 13 symptoms clear at least two to three days sooner than on placebo with a p-value below 0.05, fewer hospital stays, and no large increase in the size of the Phase 3 part.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526463508/enta-ex99_1.htm"
+  },
+  {
+   "date": "2029-12-31",
+   "windowEnd": "2030-03-31",
+   "dateLabel": "Late 2029 (my estimate; the registry has primary completion in July 2029)",
+   "certainty": "estimated",
+   "event": "RESOLVE, full result",
+   "assetId": "zelicapavir-rsv-in-high-risk-adu-1",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 60,
+   "winLooksLike": "The main goal is met in the unvaccinated patients and hospital stays fall.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07908381"
+  }
+ ],
  "assets": [
   {
    "id": "zelicapavir-rsv-in-high-risk-adu-1",
    "drug": "Zelicapavir (RSV N-protein inhibitor)",
+   "brand": "none yet",
+   "codes": "EDP-938",
    "indication": "RSV in high-risk adults and children",
    "modality": "small molecule",
    "target": "RSV N protein",
-   "mechanism": "RSV N protein",
+   "mechanism": "A once-daily pill that blocks the N protein, which the virus needs to copy its genes. Most earlier RSV drugs blocked the virus from entering the cell.",
    "stage": "Phase 2",
-   "stageDetail": "",
-   "rights": "Wholly owned; Phase 2b/3 RESOLVE in high-risk adults started Oct 2026; pediatric LOTUS data Q1 2027",
+   "stageDetail": "RESOLVE (NCT07908381) is one randomised, placebo-controlled trial of 860 planned patients that the company calls a registrational Phase 2b/3. The registry lists it as Phase 2/Phase 3 and recruiting, and the first patient was dosed in October 2026. The part now enrolling is the Phase 2b part: at least 200 patients, \"designed to confirm the primary endpoint and treatment effect size\" (release of 18 Jun 2026), with a result during 2027. The Phase 3 part of about 660 patients follows, and the company may change its size on the Phase 2b data. No filing says whether enrolment pauses between the parts or what result would stop the trial. The tracker enters a trial meant to support approval as Phase 3 once it has started; for a two-part trial it waits for the step to the Phase 3 part, as in the Replimune, Eikon and Tyra records, so this line is entered as Phase 2 until the first part has read out. The tracker is not uniform on this: the Compass and Protara records enter a Phase 2b/3 trial as Phase 3. The cost side supports the Phase 2 entry. On this record's odds the expected spend is $55M for the first part plus 40% of the other $125M, $105M or 58% of $180M; the engine charges 61% at Phase 2 and all of it at Phase 3. Entered as Phase 3 at the same odds the model value is $6.43, the value after costs $1.97, the stress test $4.64 and the stress test after costs $1.42. The registry has primary completion in July 2029.",
+   "designations": "Fast Track.",
+   "rights": "Owned worldwide, with no licence-in and no royalty owed found in the filings read. The company says it is looking at partnerships for its RSV drugs.",
    "econType": "owned",
-   "econNote": "Wholly owned; Phase 2b/3 RESOLVE in high-risk adults started Oct 2026; pediatric LOTUS data Q1 2027",
    "netMarginPct": 45,
-   "peakSalesUSDm": 700,
-   "peakSalesBasis": "My estimate; no approved RSV antiviral for adults, a small and seasonal market; consensus revenue $221M in 2032",
+   "econNote": "My estimate at peak if Enanta sells it in the United States and a partner sells it abroad: cost of goods 10% of sales, selling to primary care, pharmacies and care homes for one season a year about 38%, medical and other costs 7%. That leaves 45%. No filing gives a cost of goods or a price. The company has no sales force and \"no fixed plans\" to build one. At 35% the model value is $7.76, at 55% $8.84. If instead a partner took over after the first part of RESOLVE for an 18% royalty, with no milestones counted, the model value is $8.78 and the raise falls to $265M. The value after costs is then $1.59: fewer new shares means that today's holders carry more of the yearly spending.",
+   "peakSalesUSDm": 450,
+   "peakSalesBasis": "My estimate, adults only. The company counts about 1.2M high-risk US adults of the kind RESOLVE enrols (75 or older, or with COPD or heart failure) out of up to 4M patients. That count rests on the top of the CDC range (6.8M outpatient visits in 2024-25; the low end is 3.6M), so I take about 0.9M. I assume 30% are tested, seen within 72 hours and given the drug: 270,000 courses. Add 50,000 in other high-risk adults, 5% of about 1M. At $1,100 net a course (Paxlovid's list price is $1,541; the discount is my estimate) that is $352M. Add $98M abroad: $450M. Treatment and testing rates have no source. The company's own market figure for the trial's patients is $1.8 billion to $2.4 billion, which would need almost all of them treated. Children are left out: LOTUS is a Phase 2b and no trial meant to support approval is planned in public. As a separate use with $150M of sales, 15% odds and $60M of cost they would move the model value to $7.98. At half the peak the model value is $7.08, at twice $10.74. The old record had $700M with children in it.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2030,
+   "launchYear": 2031,
    "yearsToPeak": 6,
-   "loeYear": 2042,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
-   "remainingDevCostUSDm": 200,
+   "loeYear": 2041,
+   "loeBasis": "The 10-K expects US patents on its RSV drugs to last until at least 2038. An extension of up to five years is possible after approval, within a limit of 14 years from approval; three of them are counted, to 2041, because none has been granted and extensions differ abroad. At 2038 the model value is $7.59, at 2043 $8.66. Medicare could negotiate the price of a pill about nine years after approval, which is near the end of this period.",
+   "remainingDevCostUSDm": 180,
    "milestonesUSDm": 0,
-   "posApprovalPct": 25,
-   "posBaseRatePct": 20,
    "posNextCatalystPct": 40,
-   "posRationale": "Phase 2 base 20 plus 5 for End-of-Phase 2 alignment and earlier clinical data",
-   "keyTrial": "",
-   "efficacy": "Phase 2 base 20 plus 5 for End-of-Phase 2 alignment and earlier clinical data",
-   "safety": "",
-   "evidenceGaps": "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care.",
-   "nextCatalyst": "LOTUS pediatric zelicapavir data",
-   "competition": "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care.",
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate 25% for Phase 2. Down 15: both trials in adults who caught RSV missed their main goal, RSVP in 2022 and RSVHR in 2025; RESOLVE's goal was a secondary measure in RSVHR, with no p-value, and the favourable group is 98 patients whose ranges overlap; the falls in virus in children were not statistically significant; and approval would rest on one trial. Up 10: a study in deliberately infected volunteers was clearly positive; in RSVHR more patients cleared the virus (p=0.0198) and patients' own rating of severity improved (p=0.0446); hospital stays were fewer (2 of 115 against 3 of 60, too few to prove anything); and the trial now running can support approval. Result 20%. Built up another way: 40% that the first part of RESOLVE supports going on, 60% for the Phase 3 part and 90% for the review make 22%. Next decisive event: the first part of RESOLVE, during 2027, 40%. At 10% the model value is $7.70, at the plain base rate of 25% $8.60, at 40% $9.49. The line is worth less than nothing here (-$14.4M): the trial costs more than the odds-weighted sales bring.",
+   "keyTrial": "RESOLVE (NCT07908381): outpatients with RSV within 72 hours of symptoms, aged 75 or older, or 18 or older with COPD or heart failure; 800 mg or placebo once a day for 7 days, 1 to 1. Main goal: time until all 13 symptoms have cleared, days 1 to 21. Hospital stays come next. Vaccinated patients are capped at 10% and analysed apart. Recruiting; 35 sites on 4 Dec 2026.",
+   "efficacy": "RSVHR (Phase 2b, 186 dosed, topline September 2025): missed its main goal, the time until four chest symptoms were mild: median 5.0 days on drug, 4.1 on placebo. All 13 symptoms cleared in 13.8 against 16.0 days overall, and in 12.2 against 18.9 days in the 98 patients analysed with heart failure, COPD or age 75 or more, the group RESOLVE enrols (registry; no p-values). Return to usual health took 8.0 days in both arms. Virus undetectable at the end of treatment in 23.5% against 10.0% (p=0.0198). RSVP (Phase 2b, 82 otherwise healthy adults, 2022): missed its main goal, a symptom score; on the registry the mean score was higher on the drug in RSV A (93.6 against 62.5) and about level in RSV B (73.8 against 78.3), with 33 analysed in each arm and no test posted. Children (96, topline December 2024): peak fall in virus 0.7 log against placebo (p=0.21) and 1.4 log in the small second part (p=0.058); no difference in symptoms on the scale used.",
+   "safety": "More than 700 people dosed. In RSVHR diarrhoea 3.3% and asthma 2.5%, and nobody on zelicapavir stopped because of side effects.",
+   "evidenceGaps": "No statistical test published for the goal RESOLVE uses. No published rule for going on after the first part, no power calculation and no account of what the FDA said beyond a \"successful\" meeting. No trial has shown fewer hospital stays with enough patients.",
+   "nextCatalyst": "LOTUS in children, first quarter of 2027; then the first part of RESOLVE during 2027.",
+   "competition": "No RSV antiviral is approved in the United States. Shionogi's S-337395 (another viral target) has a Phase 2b in 192 high-risk adults with primary completion on 30 Dec 2026. Ark's ziresovir is under review in China for infants; no approval was found. Gilead and Pfizer stopped. Vaccines (Arexvy, Abrysvo, mResvia) and infant antibodies (Beyfortus, Enflonsia) shrink the pool.",
+   "categoryName": "RSV treatment",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "S-337395 (Shionogi), ziresovir (Ark Biosciences), EDP-323 (Enanta)",
    "risks": [
-    "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care."
+    "The first part of RESOLVE does not confirm the faster recovery",
+    "Mild RSV seasons or vaccines slow enrolment",
+    "Patients are tested and treated too late",
+    "A rival antiviral arrives first",
+    "No partner is found and the Phase 3 part has to be paid for with new shares"
    ],
    "sources": [
     {
-     "name": "Q3 2026 results · ir.enanta.com",
-     "url": "https://ir.enanta.com/news-releases/news-release-details/enanta-pharmaceuticals-reports-financial-results-its-fiscal-48"
+     "name": "ClinicalTrials.gov NCT07908381 (RESOLVE)",
+     "date": "2026.12.04",
+     "url": "https://clinicaltrials.gov/study/NCT07908381"
     },
     {
-     "name": "StockAnalysis ENTA",
-     "url": "https://stockanalysis.com/stocks/enta/"
+     "name": "Enanta release: End-of-Phase 2 meeting and RESOLVE design (8-K exhibit)",
+     "date": "2026.06.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526274950/d159604dex991.htm"
     },
     {
-     "name": "StockAnalysis ENTA statistics",
-     "url": "https://stockanalysis.com/stocks/enta/statistics/"
+     "name": "Enanta slides on RESOLVE and the RSV market (8-K exhibit)",
+     "date": "2026.06.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526274950/d159604dex992.htm"
+    },
+    {
+     "name": "Enanta 8-K: RSVHR topline",
+     "date": "2025.09.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312525221527/d16388d8k.htm"
+    },
+    {
+     "name": "Enanta release: RSVHR topline (8-K exhibit)",
+     "date": "2025.09.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312525221527/d16388dex991.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05568706 (RSVHR, results posted)",
+     "date": "2026.08.19",
+     "url": "https://clinicaltrials.gov/study/NCT05568706"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04196101 (RSVP, results posted; read on this date)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT04196101"
+    },
+    {
+     "name": "Enanta release: RSVP topline (copy on BioSpace; search extract)",
+     "date": "2022.05.18",
+     "url": "https://www.biospace.com/enanta-pharmaceuticals-reports-topline-data-from-the-rsvp-study-of-edp-938-in-otherwise-healthy-adults-with-community-acquired-respiratory-syncytial-virus-rsv"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT04816721 (first trial in children, results posted; read on this date)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT04816721"
+    },
+    {
+     "name": "ContagionLive: zelicapavir misses primary endpoint (news)",
+     "date": "2026.10.22",
+     "url": "https://www.contagionlive.com/view/zelicapavir-shortens-rsv-symptoms-misses-primary-end-point"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07482657 (LOTUS)",
+     "date": "2026.12.01",
+     "url": "https://clinicaltrials.gov/study/NCT07482657"
+    },
+    {
+     "name": "Enanta 10-K for the year ended 30 Sep 2026",
+     "date": "2026.11.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/enta-20260930.htm"
+    },
+    {
+     "name": "Enanta release: results for the year to 30 Sep 2026 (8-K exhibit)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526463508/enta-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07214571 (S-337395, Shionogi; read on this date)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07214571"
+    },
+    {
+     "name": "Ark Biosciences draft listing document (ziresovir)",
+     "date": "2026.03",
+     "url": "https://www1.hkexnews.hk/app/sehk/2026/108315/a130957/sehk26031701711.pdf"
+    },
+    {
+     "name": "Paxlovid list price disclosure (Pfizer)",
+     "date": "2026.07.06",
+     "url": "https://cdn.pfizer.com/pfizercom/products/ctprescribers/PAXLOVIDCTPriceDisclosureShortForm07062026.pdf"
     }
    ]
   },
   {
    "id": "maviret-hepatitis-c-2",
    "drug": "Maviret (glecaprevir) royalty",
+   "brand": "Mavyret (US), Maviret (elsewhere)",
+   "codes": "ABT-493; glecaprevir/pibrentasvir",
    "indication": "Hepatitis C",
    "modality": "small molecule",
-   "target": "HCV protease",
-   "mechanism": "HCV protease",
+   "target": "HCV protease (glecaprevir) and NS5A (pibrentasvir)",
+   "mechanism": "Two pills in one that cure hepatitis C in eight weeks for most patients. Enanta discovered glecaprevir, one of the two; AbbVie makes and sells the drug.",
    "stage": "Approved",
-   "stageDetail": "",
-   "rights": "AbbVie sells; Enanta receives a tiered royalty, about 4% effective on end-market sales",
+   "stageDetail": "Sold by AbbVie. The US label was widened to acute hepatitis C in June 2025 (search extract). The 2017 launch year was not checked at the source and does not affect the value.",
+   "designations": "",
+   "rights": "AbbVie pays Enanta a tiered royalty on half of net sales. In April 2023 Enanta sold 54.5% of it, on sales to 30 Jun 2032, to the pension fund OMERS for $200.0M; payments to OMERS stop earlier if they reach $284.0M. No milestones remain.",
    "econType": "royalty",
-   "econNote": "AbbVie sells; Enanta receives a tiered royalty, about 4% effective on end-market sales",
-   "netMarginPct": 4,
-   "peakSalesUSDm": 1500,
-   "peakSalesBasis": "FY2026 revenue $63M mostly royalties; assumed end-market sales of about $1.5B at about 4% effective rate",
-   "currentAnnualSalesUSDm": 1500,
+   "netMarginPct": 2.22,
+   "econNote": "What Enanta keeps after OMERS's share. The royalty is 10% on the first $500M a year of the half of sales allotted to glecaprevir, 12% to $750M, then 14%, 17% and 20%. On paper that is 5.0% of AbbVie's sales while they stay below $1,000M a year, as they do in this model from 2027. What was paid is a little less: 4.85% to 4.90% of the sales AbbVie reported in each of the six quarters that fell wholly in the first tier, January to September of 2025 and of 2026 (4.86% in the last one, $12.868M on $265M; the 2025 quarters' sales are worked back from the changes on the year that AbbVie stated). The royalty seems to be counted on a slightly narrower sales base than AbbVie reports (my reading). The second check therefore uses 4.87%, where the draft used 5.0%, and Enanta keeps 45.5% of it: 2.22%. The last fiscal year was 5.10% before and 2.32% after OMERS ($63.0M and $28.7M on $1,235M), because its October to December quarter fell in the 12% tier. On these sales OMERS will have received about $250M by June 2032, under its $284.0M limit, so the date and not the limit ends the sale. The old record used 4%, which is neither figure.",
+   "peakSalesUSDm": 700,
+   "peakSalesBasis": "Not a peak: the level the model glides down to in 2032. AbbVie reported $1,317M in 2025 and $1,235M in the twelve months to September 2026. The last two quarters were $295M (-21.2%) and $265M (-15.1%), and nine months were down 8.3%. From today's $1,060M a year I assume falls of about 7% a year, to $700M, because each cure removes a patient. If sales held at $1,060M the model value would be $8.80; if they fell to $450M, $7.95. The old record held $1,500M flat.",
+   "currentAnnualSalesUSDm": 1060,
    "launchYear": 2017,
-   "yearsToPeak": 1,
-   "loeYear": 2032,
-   "loeBasis": "Model estimate for first erosion. Verify claim scope, regulatory protection and generic timing separately.",
+   "yearsToPeak": 15,
+   "loeYear": 2032.5,
+   "loeBasis": "The 10-K expects the US patent on glecaprevir to expire in 2032 (no month found). Mid-2032 is also when OMERS's share ends and the whole royalty returns to Enanta. The model does not step the rate up: it keeps 2.22% on sales that fade after mid-2032, $20M before tax from 2032 on, against about $25M if the full royalty were paid on level sales to the end of 2032 and nothing after. The two are close. Royalties end country by country, at patent expiry or ten years after first sale if later, and fall sharply where generics arrive.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posNextCatalystPct": 100,
-   "posRationale": "Marketed",
-   "keyTrial": "",
-   "efficacy": "",
-   "safety": "",
-   "evidenceGaps": "",
-   "nextCatalyst": "",
-   "competition": "",
+   "posRationale": "Approved and sold, so certain in the model. The risk is in the sales path: it is entered as a steady decline.",
+   "keyTrial": "None needed; no trial cost falls on Enanta.",
+   "efficacy": "An approved cure for hepatitis C. Trial results were not reviewed for this record, because the value rests on AbbVie's sales.",
+   "safety": "Not reviewed for this record.",
+   "evidenceGaps": "AbbVie gives no guidance, net price or patient count for the drug. The size of the royalty cut when generics arrive is not disclosed in the parts read.",
+   "nextCatalyst": "AbbVie's and Enanta's results in February 2027.",
+   "competition": "Epclusa, Harvoni and Vosevi (Gilead) and Zepatier (Merck).",
+   "categoryName": "Hepatitis C",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Epclusa (Gilead), Harvoni (Gilead), Zepatier (Merck)",
    "risks": [
-    "Marketed"
+    "Sales fall faster as fewer patients are left to treat",
+    "US price cuts",
+    "Generic entry before 2032 in some countries",
+    "AbbVie may lower the royalty for third-party licences"
    ],
    "sources": [
     {
-     "name": "Q3 2026 results · ir.enanta.com",
-     "url": "https://ir.enanta.com/news-releases/news-release-details/enanta-pharmaceuticals-reports-financial-results-its-fiscal-48"
+     "name": "Enanta 10-K for the year ended 30 Sep 2026",
+     "date": "2026.11.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/enta-20260930.htm"
     },
     {
-     "name": "StockAnalysis ENTA",
-     "url": "https://stockanalysis.com/stocks/enta/"
+     "name": "Enanta 10-K, AbbVie agreement note (SEC data page)",
+     "date": "2026.11.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/R19.htm"
     },
     {
-     "name": "StockAnalysis ENTA statistics",
-     "url": "https://stockanalysis.com/stocks/enta/statistics/"
+     "name": "Enanta 10-K, royalty sale note (SEC data page)",
+     "date": "2026.11.18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/R20.htm"
+    },
+    {
+     "name": "Enanta release: results for the year to 30 Sep 2026 (8-K exhibit)",
+     "date": "2026.11.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526463508/enta-ex99_1.htm"
+    },
+    {
+     "name": "AbbVie third-quarter 2026 release (8-K exhibit)",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
+    },
+    {
+     "name": "AbbVie second-quarter 2026 release (8-K exhibit)",
+     "date": "2026.07.31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000023/abbv-20260630xexhibit991.htm"
+    },
+    {
+     "name": "AbbVie first-quarter 2026 release (8-K exhibit)",
+     "date": "2026.04.29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000013/abbv-20260331xexhibit991.htm"
+    },
+    {
+     "name": "AbbVie full-year 2025 release (8-K exhibit)",
+     "date": "2026.02.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000004/abbv-20251231xexhibit991.htm"
     }
    ]
   }
  ],
- "catalysts": [
-  {
-   "date": "2027-03-31",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "2027-03 estimate",
-   "certainty": "estimated",
-   "event": "LOTUS pediatric zelicapavir data",
-   "assetId": "zelicapavir-rsv-in-high-risk-adu-1",
-   "importance": "medium",
-   "type": "Clinical update",
-   "posPct": 40,
-   "winLooksLike": "Look for clinically useful symptom improvements, hospitalization outcomes and pediatric safety against supportive care.",
-   "sourceUrl": "https://ir.enanta.com/news-releases/news-release-details/enanta-pharmaceuticals-reports-financial-results-its-fiscal-48"
-  }
- ],
- "spending": {
-  "date": "2026-12-15",
-  "checked": false,
-  "annualUSDm": 12,
-  "annualBasis": "Analyst allowance for annual overhead and unallocated research outside program development and product margins. Compare with estimated net spend of $11M per quarter.",
-  "untilYear": 2029.9,
-  "untilBasis": "Test three more years of unallocated spending as the launch matures.",
-  "raiseUSDm": 0,
-  "raiseBasis": "Funding stress at constant quarterly net cash use through the spending horizon, after estimated resources. No additional deal income or debt maturities assumed. This is an equity financing sensitivity."
- },
- "researchNotes": "December 15 expansion. Sales, margins, development costs, probabilities, financing and erosion dates are analyst scenarios. The calendar uses estimated review dates when management gives no exact date. Check the share count and instrument terms against subsequent filings before relying on the model.",
  "sources": [
   {
-   "name": "Q3 2026 results · ir.enanta.com",
-   "url": "https://ir.enanta.com/news-releases/news-release-details/enanta-pharmaceuticals-reports-financial-results-its-fiscal-48"
+   "name": "Enanta 10-K for the year ended 30 Sep 2026",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/enta-20260930.htm"
   },
   {
-   "name": "StockAnalysis ENTA",
-   "url": "https://stockanalysis.com/stocks/enta/"
+   "name": "Enanta 10-K, AbbVie agreement note (SEC data page)",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/R19.htm"
   },
   {
-   "name": "StockAnalysis ENTA statistics",
-   "url": "https://stockanalysis.com/stocks/enta/statistics/"
+   "name": "Enanta 10-K, royalty sale note (SEC data page)",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/R20.htm"
+  },
+  {
+   "name": "Enanta 10-K, stock awards note (SEC data page)",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/R23.htm"
+  },
+  {
+   "name": "Enanta 10-K, segment note: research cost by programme (SEC data page)",
+   "date": "2026.11.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/R28.htm"
+  },
+  {
+   "name": "Enanta release: results for the year to 30 Sep 2026 (8-K exhibit)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526463508/enta-ex99_1.htm"
+  },
+  {
+   "name": "Enanta prospectus supplement: at-the-market facility",
+   "date": "2026.07.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526294828/d17914d424b5.htm"
+  },
+  {
+   "name": "Enanta release: End-of-Phase 2 meeting and RESOLVE design (8-K exhibit)",
+   "date": "2026.06.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526274950/d159604dex991.htm"
+  },
+  {
+   "name": "Enanta slides on RESOLVE and the RSV market (8-K exhibit)",
+   "date": "2026.06.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526274950/d159604dex992.htm"
+  },
+  {
+   "name": "Enanta 8-K: RSVHR topline",
+   "date": "2025.09.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312525221527/d16388d8k.htm"
+  },
+  {
+   "name": "Enanta release: RSVHR topline (8-K exhibit)",
+   "date": "2025.09.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312525221527/d16388dex991.htm"
+  },
+  {
+   "name": "ContagionLive: zelicapavir misses primary endpoint (news)",
+   "date": "2026.10.22",
+   "url": "https://www.contagionlive.com/view/zelicapavir-shortens-rsv-symptoms-misses-primary-end-point"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07908381 (RESOLVE)",
+   "date": "2026.12.04",
+   "url": "https://clinicaltrials.gov/study/NCT07908381"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07482657 (LOTUS)",
+   "date": "2026.12.01",
+   "url": "https://clinicaltrials.gov/study/NCT07482657"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05568706 (RSVHR, results posted)",
+   "date": "2026.08.19",
+   "url": "https://clinicaltrials.gov/study/NCT05568706"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04196101 (RSVP, results posted; read on this date)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT04196101"
+  },
+  {
+   "name": "Enanta release: RSVP topline (copy on BioSpace; search extract)",
+   "date": "2022.05.18",
+   "url": "https://www.biospace.com/enanta-pharmaceuticals-reports-topline-data-from-the-rsvp-study-of-edp-938-in-otherwise-healthy-adults-with-community-acquired-respiratory-syncytial-virus-rsv"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04816721 (first trial in children, results posted; read on this date)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT04816721"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07214571 (S-337395, Shionogi; read on this date)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT07214571"
+  },
+  {
+   "name": "Ark Biosciences draft listing document (ziresovir)",
+   "date": "2026.03",
+   "url": "https://www1.hkexnews.hk/app/sehk/2026/108315/a130957/sehk26031701711.pdf"
+  },
+  {
+   "name": "Paxlovid list price disclosure (Pfizer)",
+   "date": "2026.07.06",
+   "url": "https://cdn.pfizer.com/pfizercom/products/ctprescribers/PAXLOVIDCTPriceDisclosureShortForm07062026.pdf"
+  },
+  {
+   "name": "AbbVie third-quarter 2026 release (8-K exhibit)",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
+  },
+  {
+   "name": "AbbVie second-quarter 2026 release (8-K exhibit)",
+   "date": "2026.07.31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000023/abbv-20260630xexhibit991.htm"
+  },
+  {
+   "name": "AbbVie first-quarter 2026 release (8-K exhibit)",
+   "date": "2026.04.29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000013/abbv-20260331xexhibit991.htm"
+  },
+  {
+   "name": "AbbVie full-year 2025 release (8-K exhibit)",
+   "date": "2026.02.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000004/abbv-20251231xexhibit991.htm"
+  },
+  {
+   "name": "Enanta 8-K: settlement with Pfizer",
+   "date": "2026.12.21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526505247/enta-20261217.htm"
+  },
+  {
+   "name": "Enanta 8-K: chief executive to retire",
+   "date": "2026.10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526435092/d160214d8k.htm"
+  },
+  {
+   "name": "Enanta 8-K: change of principal financial officer",
+   "date": "2026.12.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526501292/enta-20261214.htm"
+  },
+  {
+   "name": "ENTA daily closing prices (Yahoo Finance)",
+   "date": "2026.12.23",
+   "url": "https://finance.yahoo.com/quote/ENTA/history/"
+  },
+  {
+   "name": "Celldex release: barzolvolimab Phase 3 (8-K exhibit)",
+   "date": "2026.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926109465/tm2625892d1_ex99-1.htm"
+  },
+  {
+   "name": "Enanta Form 4: yearly awards of 1 Dec 2026 (one of fourteen filed on 3 and 8 Dec)",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177648/000206483226000357/xslF345X06/form4.xml"
   }
  ],
- "_verified": false
+ "researchNotes": "Researched on 23 Dec 2026 to replace a single-pass record of 15 Dec, from two fact files compiled that day (finances and deals; drugs, trials and markets) and a separate check of the main figures at the source, which added the registry's median recovery times. sec.gov documents were read through a page-reading tool, not as raw text; the company's own site refused automated reading. Model check (valuation date 2026.9, discount rate 12% because the company has royalties but no product sales of its own, tax 21%, price $8.815): Maviret royalty $68.7M, zelicapavir -$14.4M ($220.6M if approval were certain); lines $54.3M, plus cash $194.5M less $1.3M = equity $247.5M, $8.30 a share (-6%). After costs $3.01 (-66%; spending with a present value of $431.6M, and the $430M raise as 51.8M new shares at $8.30). Stress test $8.21 (-7%); stress test after costs $1.91 (-78%; it also takes off $87.0M of zelicapavir's development). The stress test is high because it drops zelicapavir, which is worth less than nothing here, and keeps the cash. Sensitivities (model value a share, after costs in brackets). Zelicapavir: peak sales at half $7.08 ($2.60), at twice $10.74 ($3.52); launch and the end of the yearly spending a year later, with exclusivity unchanged and a raise of $510M, $8.01 ($2.90); odds 10% $7.70 ($2.66), 25%, the plain base rate for Phase 2, $8.60 ($3.19), 40% $9.49 ($3.58); entered as Phase 3 at 20% $6.43 ($1.97) and at the 60% base rate for Phase 3 $11.31 ($4.27); every approval certain $16.18 ($6.12); development $120M $9.27 ($2.99), $240M $7.33 ($2.86); exclusivity to 2038 $7.59 ($2.60), to 2043 $8.66 ($3.23); an 18% royalty from a partner after the Phase 2b part $8.78 ($1.59); children added as a separate use $7.98 ($3.25); a harsher reading, odds of 15% and a $350M peak, $7.60 ($2.75). Maviret: sales level $8.80 ($3.11); falling to $450M in 2032 $7.95 ($2.96). Discount rate 10.5% (the rate for a company with product sales) $8.67 ($3.03), which is also the case one and a half points lower; 13.5% $7.99 ($3.01). Yearly spending 20% higher $1.96 after costs, 20% lower $4.07, with the raise unchanged. The raise at half the share price $1.93. Yearly spending charged only to the end of 2028, about when the company expects its cash to run out, and with no raise: $2.16 after costs. The zelicapavir peak at which the model value equals the price is about $540M, or odds of about 29%; for the value after costs the peak is about $3,200M. Main judgment calls, in order. (1) Yearly spending of $98M to 2033, not $12M to 2029.9. (2) The royalty net of OMERS on falling sales, with no royalty liability in debt. (3) Zelicapavir at 20% with $450M of peak sales in adults only. (4) The line stays at Phase 2 although the company calls RESOLVE registrational, because the part now enrolling is its Phase 2b part and the Phase 3 part follows the 2027 result. (5) Launch in 2031: primary completion in July 2029, results late in 2029, a filing in the first half of 2030 and a standard review. Counted once. The royalty: only Enanta's 45.5% is in the line, and the $121.6M liability is not debt. Rent is in the yearly spending, not in debt. RSV research is on zelicapavir's line and not in the yearly spending. Selling after launch is in the margin and, as cash only, in the raise. The financing risk is in the raise and not in the odds. Development cost, my estimate, since no filing gives a budget: $55M for the Phase 2b part, $95M for the Phase 3 part (about $145,000 to $275,000 a patient) and $30M for supporting studies, manufacturing work and the filing: $180M. For scale, all RSV research cost $86.4M, $59.8M and $25.9M in the last three fiscal years. The engine charges 61% of the present value at Phase 2. Programmes without a line. EDP-323 (RSV L protein): in a human infection study of 142 volunteers the virus fell 85% to 87% and symptoms 66% to 78% (all p<0.0001), but no trial is open. EDP-978 (oral KIT inhibitor, hives): Phase 1, 98 planned, data in the first quarter of 2027. The target is proven by Celldex's injected antibody, whose two Phase 3 trials succeeded. EDP-903 (oral STAT6 inhibitor, eczema; I read it as the renamed EPS-3903): application to start trials in the second quarter of 2027. EPS-5336 (MRGPRX2): the same in the fourth quarter of 2027. Their cost is in the yearly spending, so the value after costs charges for them and credits nothing. The owner's separate valuation (data/src/independent/ENTA.json, 15 Dec 2026) has $6.96 a share, below the price, where the old record had $9.84 after costs, above it. This record has $8.30 before costs and $3.01 after them. On the question the two disagreed about, whether the shares are priced above or below their value, the evidence supports the owner's side: the model value, the value after costs and both stress tests here are all below $8.815. Input by input. Royalty and debt: both sides count only the royalty kept and leave the liability out of debt, which the filings support; it has $70M for the royalty and this record $69M. Peak sales: $624M there, from 1.2M courses in all age groups at $520, against $450M here in adults only, at $1,100. RESOLVE enrols only the high-risk adults, which supports leaving children out; no source settles the net price. Odds: 27% for a launch there, 20% here; the owner's note does not mention the two missed trials, which support the lower figure. Launch: 2030 there, 2031 here; the registry's July 2029 supports the later year. Cash and shares: it takes off $11M for spending to the end of 2026 and divides by 29.2M shares; the last quarter used $17.0M, and this record takes nothing off by the tracker's rule and divides by 29.816M. Costs and money to be raised, the largest difference: it charges $86M to $95M a year of fixed cost, sells new shares only if the drug succeeds, and on failure spends $152M in present value and then stops; this record charges $98M a year to 2033 whatever happens and sells $430M of new shares. The accounts support a yearly rate of that size on both sides. Stopping after a failure is the more realistic path, and it explains most of the gap between the two figures: the owner's failure case alone, (194.5 - 11 - 152 + 70) / 29.2, is $3.48 a share, close to the value after costs here, and the rest of its $6.96 is a 27% chance of about $16 a share. With its peak sales, launch and odds in this model the model value is $10.74. Consistency with the tracker. The first-pass row (28 Nov 2026) has the old record's inputs: $178M of debt, $1,500M of Maviret sales at 4%, a $11M quarterly burn and 25% odds without the two missed trials. The Celldex and Kymera records cover the injected and oral rivals to EDP-978 and EDP-903; no value here rests on them. Atea's record has a hepatitis C treatment in Phase 3 that would compete with Maviret. The Protagonist record (22 Dec 2026) names Enanta beside Zymeworks as a royalty company discounted at 10.5%; that was the old record's rate. This record uses 12% by the letter of the rule, as the Arvinas record does, and at 10.5% the model value is $8.67. Not confirmed from a primary source: the price split of the options; whether the runway statement includes the Phase 3 part of RESOLVE; its budget; any saving from the job cuts; share sales after 6 Nov 2026; the total of the yearly awards of 1 Dec 2026; the p-value of the 13-symptom result; the month the glecaprevir patent ends; the royalty cut on generic entry; China's decision on ziresovir; Shionogi's infection-study result, the wording of the 2022 RSVP release and the reasons Gilead and Pfizer gave (search extracts); the analyst figures. Share prices come from a data site. Second check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the 59 figures an independent checker opened again at the source that day, the engine's code, SEC's structured data for the company and its filing list; opened again for this check: the registry records of RESOLVE and RSVP, the release of 18 Jun 2026, the 10-K up to its results-of-operations table, where the text the reading tool returns stops, and two Form 4 filings of December 2026). One valuation input changed, and by little. The share of Maviret's sales that Enanta keeps fell from 2.28% to 2.22%: the draft took the first tier's 10% on half of sales, 5.0%, but in each of the six quarters that fell wholly in that tier the royalty was 4.85% to 4.90% of the sales AbbVie reported, so 4.87% is used, of which 45.5% is kept. The model value moved from $8.36 to $8.30 a share, the value after costs from $3.05 to $3.01, the stress test from $8.25 to $8.21 and the stress test after costs from $1.94 to $1.91; the raise stays $430M. Also changed: the odds shown on the calendar for RESOLVE's full result, 65% to 60%, the figure the odds build-up already used; the stage text, which now gives the company's and the registry's own terms and the reason for the entry; the share note; the comparison with the owner's valuation; a sentence on the discount rate in the Protagonist record; and the checked marks. Stage: the company calls RESOLVE a registrational Phase 2b/3 and the registry shows it recruiting, so by the letter of the rule it could be Phase 3. It stays at Phase 2 because the part now enrolling is the Phase 2b part, the Phase 3 part follows its 2027 result at a size the company may change, the Replimune, Eikon and Tyra records treat such trials this way, and the engine's Phase 2 charge (61% of the cost) matches the expected spend (58%) where its Phase 3 charge (all of it) does not. As Phase 3 the four values are $6.43, $1.97, $4.64 and $1.42, and the read is the same. Spending: $98M a year ties to the cost lines and to reported cash use, the end year follows the rule, the tracker's other cost rule gives nearly the same present value ($431M against $432M), and the raise rebuilds to $432M, entered as $430M; the arithmetic is in the spending note. The stress test is the engine's: it drops a drug before Phase 3 with its cost, which takes out zelicapavir's -$14.4M, and it cuts the royalty from $68.7M to $51.5M; the two nearly cancel, which is why it sits so close to the model value. With costs it is ($244.7M - $431.6M + $430M - $87.0M of dropped development) / 81.6M shares. Kept, each read again. Cash of $194.5M: the filing list to 21 Dec 2026 shows no financing, and the large-holder reports of October and November are all on Schedule 13G, the passive form. Debt of $1.3M, with the royalty-sale liability and the leases left out for the reasons in the note. 29.816M shares, with two doubts that roughly cancel set out in the share note. The royalty's sales path: the last quarter at a yearly rate, $1,060M, then down $60M a year to $700M in 2032, which is 6% to 8% a year; AbbVie reported +0.4% for 2025 and -8.3% for the first nine months of 2026. Zelicapavir at 20%: the RSVP miss, which the writer added, shows on the registry (the mean symptom score was higher on the drug in RSV A and about level in RSV B), and the build-up of 40%, 60% and 90% gives 22%. The $450M peak: the 30% treated share is its least supported factor, and at 15% odds and $350M the model value is $7.60 ($2.75 after costs). Launch in 2031, exclusivity to 2041, 45% kept and $180M of development are estimates, marked as such, with their ranges above. The 12% rate, the Contested and Short-lived grades and the read stand: even with the yearly spending charged only to the end of 2028 and no new shares, $2.16 a share would be left. Not confirmed from a primary source: the liquidity section of the 10-K, which that text does not reach, so whether the \"into fiscal 2029\" plan pays for any of the Phase 3 part rests on the cash schedule; the total of the awards of 1 Dec 2026; the saving from the job cuts; the wording of the 2022 RSVP release; what the FDA said about RESOLVE.",
+ "valueCase": {
+  "whyCheap": "The shares look cheap against cash and are not cheap after costs. They ended 2025 at $15.77 and closed at $8.815 on 23 Dec 2026, down 44%. The sharpest fall was 18.6% on 17 Nov 2026, the day after results that moved the EDP-978 data from the fourth quarter of 2026 to the first of 2027 and showed the royalty at $12.9M for the quarter; no reason was stated, and the link is my reading. The diluted market value of $262.8M, plus $1.3M of preferred and less $194.5M of cash, is $70M for everything else. The model gives the retained royalty $69M and zelicapavir -$14M. So the market pays for the cash and the royalty and nothing for the pipeline, but it does not take off the $432M of present value that the company's other spending would cost to 2033.",
+  "marketFears": [
+   "The faster recovery in high-risk adults was a chance finding",
+   "Cash is spent on early drugs while the royalty shrinks",
+   "New management may change the plan",
+   "The Phase 3 part of RESOLVE is not funded"
+  ],
+  "closesGap": [
+   {
+    "event": "LOTUS in children (guided first quarter of 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "EDP-978 Phase 1 (guided first quarter of 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "RESOLVE, first part (guided 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Cash is $6.52 a share and fell by $17.0M, $0.57 a share, in the last quarter; the company expects it, with the royalties it keeps, to last only into fiscal 2029.",
+   "If the company stopped today, cash, the royalty at the model's value and nothing else, less $54.8M of leases, would be about $6.95 a share before severance and closing costs.",
+   "With approval certain and nothing else changed the value after costs is $6.12, still below the price.",
+   "The rent runs to September 2034, $77.6M in all, for a staff of 74."
+  ],
+  "financing": "$194.5M at 30 Sep 2026 and no loans. Enanta sold 7.475M shares at $10.00 in October 2025 ($69.9M net) and opened a $75M at-the-market facility in July 2026, unused to 30 Sep. It says its money lasts into fiscal 2029, which covers the first part of RESOLVE. The full trial, a filing and a launch need about $430M more on my schedule, or a partner.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model's equity value is $247.5M, $8.30 a diluted share against $8.815 (-6%): close to the price. $6.48 of it is cash. After $98M a year of spending to 2033 and a $430M raise it is $3.01 (-66%). The stress test gives $8.21 (-7%), and $1.91 with the costs as well (-78%). Zelicapavir's sales would have to peak at about $3,200M to bring the value after costs up to the price. What could change the read: a clear win in the first part of RESOLVE, a partner that pays for the rest, or a decision to spend much less."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Short-lived",
+  "anchorAsset": "Maviret royalty (AbbVie)",
+  "reason": "The only proven asset is a royalty on a shrinking drug, more than half of it sold, whose US patent ends in 2032. What could follow it is unproven: zelicapavir missed the main goal of both adult trials, and the allergy and skin drugs are at or before Phase 1. RSV patents run to at least 2038 if one of those drugs works.",
+  "exclusivityThrough": "2032",
+  "threats": [
+   "Fewer hepatitis C patients left to treat",
+   "RESOLVE fails to confirm the faster recovery",
+   "New shares before any new income"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-23",
+  "checked": true,
+  "annualUSDm": 98,
+  "annualBasis": "The rule for companies with no product sales. General costs at the September 2026 quarter's rate, $8.789M x 4 = $35.2M a year. Research on drugs without a line, from the 10-K's table by programme for the year to 30 Sep 2026: EDP-903 $25.5M, EDP-978 $17.1M, EPS-5336 $12.4M, early discovery $6.9M and other $0.8M, together $62.6M. The sum is $97.8M, entered as $98M. RSV research ($25.9M in the year) is left to zelicapavir's development cost. Check: all costs ran at $139.6M a year in the last quarter; less $98M that leaves $42M for RSV, and the model charges $180M over 4.1 years, about $44M a year. Three things are left out because no filing sizes them and they pull in different directions: the saving from the September job cuts (about 37 people; perhaps $9M a year, my estimate), the higher cost of the allergy and skin drugs as they enter trials, and preparing a launch. Stock pay of about $11M a year is included; it is a cost but uses no cash. Interest on the royalty sale ($14.1M) is left out, because the royalty line is already net of the buyer's share. The old record had $12M a year, a third of general costs alone.",
+  "untilYear": 2033,
+  "untilBasis": "Two years after the modelled launch of zelicapavir (2031), the only drug Enanta owns with a line in the model: 2033, 6.1 years from the valuation date. The royalty is worth more in the model but has no launch ahead of it. The charge assumes that today's cost base is kept all that time; if RESOLVE fails in 2027 the company would probably cut it.",
+  "raiseUSDm": 430,
+  "raiseBasis": "A cash schedule from 30 Sep 2026 to 2033, 6.25 years. Yearly spending in cash $82M ($98M less $11M of stock pay and $5M of depreciation) = $513M. RESOLVE and the filing $180M, not weighted by odds. Selling in the first two years $120M (my estimate) less $71M of gross profit on the first sales. Less $114M of royalties kept, before tax. Need $627M against $194.5M of cash: a shortfall of $432M, entered as $430M. Against the company's statement: two years at $82M, about $70M on RESOLVE and $44M of royalties leave $4M at the end of September 2028, so the cash runs out just \"into fiscal 2029\" as the company says. That covers the Phase 2b part and only the start of the Phase 3 part. Interest earned ($8.2M last year) is not counted. The new shares are counted at $8.30, the model value, because it is below the share price: 51.8M new shares, 1.7 times today's count. At half the share price the value after costs is $1.93. With a partner for RSV after the Phase 2b part the shortfall would be about $265M, because the yearly spending on other drugs goes on.",
+  "_checkNote": "Kept by the review of 23 Dec 2026: $98M a year to 2033 and a raise of $430M. The yearly figure was set against the cost lines an independent checker confirmed at the source the same day (general costs 8.789 a quarter; research by programme 25.543 + 17.067 + 12.393 + 6.869 + 0.776 = 62.648 for the year, with RSV's 25.898 left to the drug line) and against reported cash use for the year to 30 Sep 2026: costs of $125.4M, less $14.0M of stock pay and $4.8M of depreciation, less the $28.7M of royalty kept and $8.2M of interest earned, come to $69.7M; cash and securities fell by $64.3M once the $69.9M share sale of October 2025 is set aside, and payables up $2.7M with prepayments down $3.0M explain the difference. So the royalty is counted once: it is a drug line, the spending is before it, and the raise credits it. The saving from the September job cuts and from the end of the Pfizer suits is not sized in any filing and is not counted, as in the Voyager record; the 10-K expects outside research cost to rise over the next twelve months. End year by the rule: two years after the launch of the drug the company owns, as the Arvinas and Voyager records do where a royalty line carries more value. Cross-check by the tracker's other rule, the one for companies with a drug on the market. The royalty the model credits at today's sales and the royalty the company keeps are the same to within $1M a year, so the gap is all costs at the September quarter's rate, $139.6M a year, less the $26.8M a year that the zelicapavir line charges: about $113M a year for five years, to 2031.9, a present value of $431M against $432M here. The raise was rebuilt on the same schedule: 6.25 years at $82M, plus $180M, plus $120M of selling less $71M of gross profit, less $114M of royalty, less $194.5M of cash, is $432M, entered as $430M. The selling cost is the writer's estimate; without the launch years' net cost the raise would be $385M and the value after costs $2.64, lower, because the new shares are counted above what a share is worth after the spending. The company's \"into fiscal 2029\" fits the first two years of this schedule. The 10-K's sentence says only that it rests on the operating plan, and the trial's completion on the registry, July 2029, is later than the cash lasts."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-23",
+  "checked": true,
+  "grade": "Contested",
+  "assetId": "zelicapavir-rsv-in-high-risk-adu-1",
+  "drug": "Zelicapavir",
+  "indication": "RSV in high-risk adults",
+  "evidence": "Two Phase 2b trials in adults missed their main goals. A secondary measure in the second favoured the drug: in the highest-risk patients all 13 symptoms cleared in 12.2 days against 18.9, without a p-value.",
+  "vsStandard": "There is no approved antiviral to compare with; care is supportive.",
+  "mechanism": "The drug works in deliberately infected volunteers. In patients the fall in virus is smaller, and whether it makes them better sooner is the open question.",
+  "path": "First part of RESOLVE during 2027, full result late in 2029, filing in 2030, launch in 2031 (my estimates after 2027).",
+  "risk": "The benefit seen in side analyses does not repeat in a trial built around it.",
+  "provesIt": {
+   "event": "RESOLVE, first part (Phase 2b)",
+   "date": "2027-12-31"
+  }
+ }
 }

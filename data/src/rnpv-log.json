@@ -7718,7 +7718,7 @@
   },
   {
    "date": "2026-12-23",
-   "builtAt": "2026-12-23T23:42:28.502Z",
+   "builtAt": "2026-12-24T03:19:33.202Z",
    "checked": [
     "CGEM",
     "AGEN",
@@ -7732,16 +7732,1410 @@
     "LKFT",
     "PHAR",
     "SVRA",
-    "NKTR"
+    "NKTR",
+    "ANNX",
+    "OCUL",
+    "PHVS",
+    "BCRX",
+    "IMCR",
+    "ENTA",
+    "KLRA",
+    "KYTX",
+    "KROS",
+    "KURA"
    ],
-   "summary": "The FDA placed a clinical hold on all of Cabaletta's rese-cel trials after the patient death disclosed on 14 Dec, cutting its approval odds by the rules' 10-point default. Elsewhere Gilead's anito-cel was approved as a 4L+ competitor to Legend's CARVYKTI and Ionis disclosed new eplontersen terms with AstraZeneca, neither applied by the rules.",
+   "summary": "The FDA placed a clinical hold on all of Cabaletta's rese-cel trials after the patient death disclosed on 14 Dec, cutting its approval odds by the rules' 10-point default. Elsewhere Gilead's anito-cel was approved as a 4L+ competitor to Legend's CARVYKTI and Ionis disclosed new eplontersen terms with AstraZeneca, neither applied by the rules. Later the same day: Ten company records (Annexon, Ocular Therapeutix, Pharvaris, BioCryst, Immunocore, Enanta, Kailera, Kyverna, Keros and Kura) were given a full review on 23 Dec 2026, each checked by a second model. The model value fell for all ten and all ten trade above their value after costs; only Immunocore and Keros trade below their model value before those costs.",
    "totals": {
-    "companies": 1,
-    "assets": 2,
+    "companies": 11,
+    "assets": 32,
     "up": 0,
-    "down": 1
+    "down": 11
    },
    "companies": [
+    {
+     "ticker": "ANNX",
+     "name": "Annexon, Inc.",
+     "perShareOld": 4.19,
+     "perShareNew": 1.28,
+     "deltaPerShare": -2.91,
+     "deltaPct": -69.5,
+     "pipelineOldM": 713.3,
+     "pipelineNewM": 102,
+     "balanceSheetDeltaM": -2.5,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "vonaprument-geographic-atrophy",
+       "drug": "vonaprument",
+       "indication": "Geographic atrophy secondary to dry age-related macular degeneration",
+       "rNPVOldM": 419.6,
+       "rNPVNewM": 26.1,
+       "deltaM": -393.5,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 1200,
+         "new": 1150
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 30,
+         "new": 8
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 33,
+         "new": 17
+        },
+        {
+         "field": "launch year",
+         "old": 2029,
+         "new": 2029.25
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2041,
+         "new": 2041.2
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 100,
+         "new": 115
+        }
+       ],
+       "why": "The odds of approval fall from 30% to 8%. The Month 15 miss used most of the trial's statistical allowance, by trade press accounts, and a US filing also needs two sub-studies to hold up at Month 24. Peak sales move from $1,200M to $1,150M a year.",
+       "sources": [
+        {
+         "title": "Annexon release: ARCHER II continues to Month 24 (StockTitan copy)",
+         "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-vonaprument-phase-3-archer-ii-trial-in-geographic-irznuyte6xmx.html"
+        },
+        {
+         "title": "Ophthalmology Times on the Month 15 miss (trade press)",
+         "url": "https://www.ophthalmologytimes.com/view/vonaprument-misses-month-15-threshold-in-phase-3-archer-ii-geographic-atrophy-trial"
+        },
+        {
+         "title": "Form 10-K for 2025: patents, Stanford licence, FDA discussions",
+         "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526131782/annx-20251231.htm"
+        }
+       ]
+      },
+      {
+       "id": "tanruprubart-guillain-barre-syndrome",
+       "drug": "tanruprubart",
+       "indication": "Guillain-Barre syndrome (GBS)",
+       "rNPVOldM": 293.7,
+       "rNPVNewM": 63,
+       "deltaM": -230.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 300,
+         "new": 150
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 55,
+         "new": 45
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 65,
+         "new": 70
+        },
+        {
+         "field": "launch year",
+         "old": 2028,
+         "new": 2028.5
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2039.8,
+         "new": 2040.4
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 40,
+         "new": 50
+        }
+       ],
+       "why": "The line now covers the US alone: peak sales are $150M a year, where the old $300M included Europe. The odds fall from 55% to 45% after the FDA's comment on the package, the share of sales kept falls from 60% to 50%, and the launch moves from early to mid 2028 because the filing slipped to the first quarter of 2027.",
+       "sources": [
+        {
+         "title": "Annexon release: CHMP oral explanation and FDA meeting (StockTitan copy)",
+         "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
+        },
+        {
+         "title": "Form 10-K for 2025: patents, Stanford licence, FDA discussions",
+         "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526131782/annx-20251231.htm"
+        },
+        {
+         "title": "Annexon Q3 2026 results and milestones (StockTitan copy)",
+         "url": "https://www.stocktitan.net/news/ANNX/annexon-reports-third-quarter-2026-financial-results-business-haw6j6nreaka.html"
+        }
+       ]
+      },
+      {
+       "id": "tanruprubart-guillain-barre-syndrome-europe",
+       "drug": "tanruprubart",
+       "indication": "Guillain-Barre syndrome (GBS), Europe",
+       "rNPVOldM": null,
+       "rNPVNewM": 12.9,
+       "deltaM": 12.9,
+       "added": true,
+       "inputs": [],
+       "why": "New line: Europe was inside the US line, but it has its own regulator, with an opinion due in January 2027, and no named seller. The tracker's estimates are 50% odds, $50M of peak sales a year, a 25% royalty and a launch in 2028.",
+       "sources": [
+        {
+         "title": "Annexon release: CHMP oral explanation and FDA meeting (StockTitan copy)",
+         "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
+        },
+        {
+         "title": "Form 10-K for 2025: patents, Stanford licence, FDA discussions",
+         "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526131782/annx-20251231.htm"
+        },
+        {
+         "title": "Company poster, EAN 2026: tanruprubart Phase 3 results and safety",
+         "url": "https://annexonbio.com/wp-content/uploads/2026/07/EAN-2026-Safety_ePoster_v5.0_22Jun2026_Final.pdf"
+        }
+       ]
+      }
+     ],
+     "why": "The eye drug vonaprument missed its main goal at Month 15 of its Phase 3 trial, and the FDA has said the package for the nerve drug tanruprubart may not be sufficient without more patient data. The review cuts the odds and sales of both, so the model value falls from $4.19 to $1.28 a share. After costs it falls from $1.97 to $0.71, against a price of $1.65. The read stays \"Not cheap on closer look\".",
+     "sources": [
+      {
+       "title": "Form 10-Q for Q3 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526453585/annx-20260930.htm"
+      },
+      {
+       "title": "Form 8-K on the ARCHER II Month 15 assessment",
+       "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981d8k.htm"
+      },
+      {
+       "title": "Annexon release: CHMP oral explanation and FDA meeting (StockTitan copy)",
+       "url": "https://www.stocktitan.net/news/ANNX/annexon-announces-positive-regulatory-developments-with-european-vn56vjqion0g.html"
+      },
+      {
+       "title": "Form 10-K for 2025: patents, Stanford licence, FDA discussions",
+       "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526131782/annx-20251231.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "KYTX",
+     "name": "Kyverna Therapeutics, Inc.",
+     "perShareOld": 9.04,
+     "perShareNew": 2.93,
+     "deltaPerShare": -6.11,
+     "deltaPct": -67.5,
+     "pipelineOldM": 447.3,
+     "pipelineNewM": 52.9,
+     "balanceSheetDeltaM": -3.8,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "miv-cel-stiff-person-syndrome",
+       "drug": "mivocabtagene autoleucel (miv-cel)",
+       "indication": "Treatment-refractory stiff person syndrome (adults)",
+       "rNPVOldM": 309.2,
+       "rNPVNewM": 43.6,
+       "deltaM": -265.6,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 325,
+         "new": 88
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 82,
+         "new": 75
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 82,
+         "new": 75
+        },
+        {
+         "field": "launch year",
+         "old": 2027.9,
+         "new": 2027.7
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 90,
+         "new": 55
+        }
+       ],
+       "why": "Peak sales fall from $325M to $88M a year, because the treatment is given once and only about 180 new patients a year are expected after the waiting ones are treated. The odds fall from 82% to 75% after deaths and an FDA hold on rival therapies of the same type, although the FDA has accepted the application with Priority Review.",
+       "sources": [
+        {
+         "title": "Kyverna release: application accepted, Priority Review, 15 Jun 2027 (8-K exhibit)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/kytx-ex99_1.htm"
+        },
+        {
+         "title": "Neurology 2024: stiff person syndrome in a Colorado health system (abstract, via PubMed)",
+         "url": "https://doi.org/10.1212/WNL.0000000000210078"
+        },
+        {
+         "title": "Cabaletta 8-K: FDA clinical hold on rese-cel",
+         "url": "https://www.sec.gov/Archives/edgar/data/0001759138/000119312526507402/d140504d8k.htm"
+        },
+        {
+         "title": "Kyverna 10-K for 2025 (design, patients, patents, NIH licence)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm"
+        }
+       ]
+      },
+      {
+       "id": "miv-cel-generalized-myasthenia-gravis",
+       "drug": "mivocabtagene autoleucel (miv-cel)",
+       "indication": "Refractory generalized myasthenia gravis (AChR or MuSK antibody positive)",
+       "rNPVOldM": 138.2,
+       "rNPVNewM": 9.3,
+       "deltaM": -128.8,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 500,
+         "new": 260
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 60,
+         "new": 50
+        },
+        {
+         "field": "launch year",
+         "old": 2029.7,
+         "new": 2029.75
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2041.5,
+         "new": 2039.5
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 250,
+         "new": 165
+        }
+       ],
+       "why": "Peak sales fall from $500M to $260M a year, because only the roughly 12,000 US patients whom targeted drugs have failed are counted, each treated once. The odds fall from 60% to 50% on data from seven patients and the safety news from rival therapies, and exclusivity ends in 2039, not 2041.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT06193889 (KYSA-6)",
+         "url": "https://clinicaltrials.gov/study/NCT06193889"
+        },
+        {
+         "title": "Kyverna release: one-year stiff person syndrome and myasthenia gravis data (8-K exhibit)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526400062/kytx-ex99_1.htm"
+        },
+        {
+         "title": "Cabaletta 8-K: FDA clinical hold on rese-cel",
+         "url": "https://www.sec.gov/Archives/edgar/data/0001759138/000119312526507402/d140504d8k.htm"
+        }
+       ]
+      }
+     ],
+     "why": "Kyverna's miv-cel is a cell therapy given once, so the review counts the patients waiting and the new ones each year, where the old record had level yearly sales. Deaths and an FDA hold on rival therapies of the same type also lower the odds. The model value falls from $9.04 to $2.93 a share, and from $5.68 to $1.72 after costs, against a price of $5.17. The read moves from \"Value trap risk\" to \"Not cheap on closer look\".",
+     "sources": [
+      {
+       "title": "Kyverna 10-Q for the quarter ended 30 Sep 2026 (statements; the discussion section was not served)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526457043/kytx-20260930.htm"
+      },
+      {
+       "title": "Kyverna release: application accepted, Priority Review, 15 Jun 2027 (8-K exhibit)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/kytx-ex99_1.htm"
+      },
+      {
+       "title": "Kyverna 10-K for 2025 (design, patients, patents, NIH licence)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526126242/kytx-20251231.htm"
+      },
+      {
+       "title": "Cabaletta 8-K: FDA clinical hold on rese-cel",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001759138/000119312526507402/d140504d8k.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "PHVS",
+     "name": "Pharvaris N.V.",
+     "perShareOld": 39.12,
+     "perShareNew": 18.46,
+     "deltaPerShare": -20.66,
+     "deltaPct": -52.8,
+     "pipelineOldM": 2597.7,
+     "pipelineNewM": 1050.6,
+     "balanceSheetDeltaM": -7.2,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "deucrictibant-xr-hae-prophylaxis",
+       "drug": "deucrictibant",
+       "indication": "Prophylaxis of hereditary angioedema (HAE) attacks, ages 12 and older",
+       "rNPVOldM": 1639.8,
+       "rNPVNewM": 708.7,
+       "deltaM": -931,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 1100,
+         "new": 615
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 82,
+         "new": 85
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 82,
+         "new": 85
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2041.3,
+         "new": 2038.9
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 100,
+         "new": 75
+        }
+       ],
+       "why": "Peak sales fall from $1,100M to $615M a year: 1,225 of the 4,900 US patients on preventive treatment at $430,000 a year, plus $90M elsewhere. Protection ends in November 2038, not 2041, because no patent extension has been requested, while the odds rise from 82% to 85% after a positive Phase 3 trial.",
+       "sources": [
+        {
+         "title": "Corporate presentation, CHAPTER-3 topline (6-K exhibit 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1830487/000119312526384472/phvs-ex99_1.htm"
+        },
+        {
+         "title": "Form 20-F for FY2025",
+         "url": "https://www.sec.gov/Archives/edgar/data/1830487/000183048726000013/phvs-20251231.htm"
+        },
+        {
+         "title": "Intellia deck, November 2026: US patients, share on prevention, costs (a rival)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm"
+        }
+       ]
+      },
+      {
+       "id": "deucrictibant-ir-hae-on-demand",
+       "drug": "deucrictibant",
+       "indication": "On-demand treatment of hereditary angioedema (HAE) attacks, ages 12 and older",
+       "rNPVOldM": 883.5,
+       "rNPVNewM": 289,
+       "deltaM": -594.4,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 450,
+         "new": 210
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2041.3,
+         "new": 2038.9
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 20,
+         "new": 33
+        }
+       ],
+       "why": "Peak sales fall from $450M to $210M a year, now built from the number of attacks treated and a price per capsule, behind a rival pill with almost two years' start. The share of sales kept falls from 62% to 53%, protection ends in November 2038, not 2041, and the odds stay at 90%.",
+       "sources": [
+        {
+         "title": "Q3 2026 MD&A (6-K exhibit 99.2)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1830487/000119312526456847/phvs-ex99_2.htm"
+        },
+        {
+         "title": "Q2 2026 results press release (runway wording)",
+         "url": "https://www.stocktitan.net/news/PHVS/pharvaris-reports-second-quarter-2026-financial-results-and-provides-27knecf75ihz.html"
+        },
+        {
+         "title": "Healio: RAPIDe-3 in The Lancet",
+         "url": "https://www.healio.com/news/allergy-asthma/20261102/deucrictibant-capsule-shortens-time-to-symptom-relief-after-hereditary-angioedema-attack"
+        }
+       ]
+      },
+      {
+       "id": "deucrictibant-aae-c1inh",
+       "drug": "deucrictibant",
+       "indication": "Acquired angioedema due to C1 inhibitor deficiency (AAE-C1INH): prophylaxis (XR) and on-demand treatment (IR) in adults",
+       "rNPVOldM": 74.4,
+       "rNPVNewM": 52.8,
+       "deltaM": -21.6,
+       "added": false,
+       "inputs": [
+        {
+         "field": "probability of approval (%)",
+         "old": 62,
+         "new": 60
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 75,
+         "new": 70
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2041.3,
+         "new": 2038.9
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 30,
+         "new": 25
+        }
+       ],
+       "why": "The odds move from 62% to 60%, because the evidence in this rare acquired form covers four patients, not seven. Protection now ends in November 2038, not 2041, and the share of sales kept falls from 62% to 54%; peak sales of $80M a year were checked and stand.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT07266805 (CREAATE)",
+         "url": "https://clinicaltrials.gov/api/v2/studies/NCT07266805"
+        },
+        {
+         "title": "Q3 2026 results press release",
+         "url": "https://www.stocktitan.net/news/PHVS/pharvaris-reports-third-quarter-2026-financial-results-and-provides-kys1vznacslm.html"
+        },
+        {
+         "title": "Form 20-F for FY2025",
+         "url": "https://www.sec.gov/Archives/edgar/data/1830487/000183048726000013/phvs-20251231.htm"
+        }
+       ]
+      }
+     ],
+     "why": "The trials are not in doubt: both late-stage programmes of deucrictibant, a pill for the swelling disease hereditary angioedema, met their goals. The review counts 4,900 US patients on preventive treatment, the same count as in the BioCryst record, and gives the drug a quarter of them, where the old sales figure needed about half. The model value falls from $39.12 to $18.46 a share, and from $34.78 to $13.25 after costs, against a price of $31.16.",
+     "sources": [
+      {
+       "title": "Q3 2026 unaudited interim financial statements (6-K exhibit 99.3)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1830487/000119312526456847/phvs-ex99_3.htm"
+      },
+      {
+       "title": "Q3 2026 results press release",
+       "url": "https://www.stocktitan.net/news/PHVS/pharvaris-reports-third-quarter-2026-financial-results-and-provides-kys1vznacslm.html"
+      },
+      {
+       "title": "Corporate presentation, CHAPTER-3 topline (6-K exhibit 99.1)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1830487/000119312526384472/phvs-ex99_1.htm"
+      },
+      {
+       "title": "Intellia deck, November 2026: US patients, share on prevention, costs (a rival)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526460948/ntla-ex99_1.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "KLRA",
+     "name": "Kailera Therapeutics Inc.",
+     "perShareOld": 20.54,
+     "perShareNew": 10.94,
+     "deltaPerShare": -9.6,
+     "deltaPct": -46.7,
+     "pipelineOldM": 1757.7,
+     "pipelineNewM": 461.6,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "ribupatide-injection-obesity",
+       "drug": "ribupatide (injection)",
+       "indication": "Obesity and overweight (chronic weight management), ex-Greater China",
+       "rNPVOldM": 1902.3,
+       "rNPVNewM": 795.6,
+       "deltaM": -1106.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 5000,
+         "new": 3000
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 70,
+         "new": 75
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 80,
+         "new": 88
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2043,
+         "new": 2042
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 1000,
+         "new": 700
+        }
+       ],
+       "why": "Peak sales fall from $5,000M to $3,000M a year, because net prices are moving towards the $245 a month that Medicare pays, and the share kept falls from 33% to 27%. Higher odds after a positive Phase 3 trial in China (75%, not 70%) and lower remaining trial cost ($700M, not $1,000M) offset part of the cut.",
+       "sources": [
+        {
+         "title": "GEMINI-1 in JAMA",
+         "url": "https://doi.org/10.1001/jama.2026.24796"
+        },
+        {
+         "title": "CMS Medicare GLP-1 Bridge (read in search extracts)",
+         "url": "https://www.cms.gov/medicare/coverage/prescription-drug-coverage/medicare-glp-1-bridge"
+        },
+        {
+         "title": "Kailera IPO prospectus (424B4)",
+         "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526161521/d113532d424b4.htm"
+        }
+       ]
+      },
+      {
+       "id": "ribupatide-oral-obesity",
+       "drug": "ribupatide (oral tablet)",
+       "indication": "Obesity and overweight, ex-Greater China",
+       "rNPVOldM": 144,
+       "rNPVNewM": -80.7,
+       "deltaM": -224.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 2000,
+         "new": 1200
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 33,
+         "new": 40
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 36,
+         "new": 46
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2043,
+         "new": 2042
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 450,
+         "new": 360
+        }
+       ],
+       "why": "The share of sales kept falls from 32% to 18%, because the tablet needs about twenty times the drug substance of the injection, and peak sales fall from $2,000M to $1,200M a year. The odds rise from 33% to 40% on a published controlled trial, but the line now costs more than it brings in.",
+       "sources": [
+        {
+         "title": "Oral ribupatide Phase 2 in Lancet Diabetes & Endocrinology",
+         "url": "https://doi.org/10.1016/S2213-8587(26)00283-4"
+        },
+        {
+         "title": "Kailera Q3 2026 results release (8-K Exhibit 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1.htm"
+        },
+        {
+         "title": "Foundayo self-pay prices (LillyDirect)",
+         "url": "https://lilly.com/lillydirect/medicines/foundayo"
+        }
+       ]
+      },
+      {
+       "id": "kai-4729-obesity",
+       "drug": "KAI-4729",
+       "indication": "Obesity and overweight; liver fat reduction, ex-Greater China",
+       "rNPVOldM": -134.9,
+       "rNPVNewM": -60.8,
+       "deltaM": 74.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 2000,
+         "new": 1500
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2046,
+         "new": 2045
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 1000,
+         "new": 500
+        }
+       ],
+       "why": "Remaining trial cost falls from $1,000M to $500M, in line with similar early drugs in the tracker. That more than offsets lower peak sales of $1,500M a year, not $2,000M, so the line costs less than before. The odds stay at 8%.",
+       "sources": [
+        {
+         "title": "KAI-4729 Phase 1 poster, EASD",
+         "url": "https://www.kailera.com/wp-content/uploads/2026/09/HRS-4729-101_EASD-LBA_eposter_LBA-41.pdf"
+        },
+        {
+         "title": "Kailera Q3 2026 results release (8-K Exhibit 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447232/ck0002096997-ex99_1.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT07924761 (first trial outside China)",
+         "url": "https://clinicaltrials.gov/study/NCT07924761"
+        }
+       ]
+      },
+      {
+       "id": "safiglipron-obesity",
+       "drug": "safiglipron",
+       "indication": "Obesity and overweight, ex-Greater China",
+       "rNPVOldM": -153.7,
+       "rNPVNewM": -192.6,
+       "deltaM": -38.9,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 1000,
+         "new": 800
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2043,
+         "new": 2042
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 600,
+         "new": 580
+        }
+       ],
+       "why": "The share of sales kept falls from 35% to 26.5%, to allow for royalties, sales milestones and half of the up to $200.0M of milestones that the licence ties to this drug. The other half is in its cost. Peak sales fall from $1,000M to $800M a year, and the odds stay at 18%.",
+       "sources": [
+        {
+         "title": "Hengrui licence of 15 May 2024 (S-1 exhibit 10.12, redacted)",
+         "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526128952/d113532dex1012.htm"
+        },
+        {
+         "title": "10-Q licence note (milestones, royalties, amounts paid)",
+         "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/R20.htm"
+        },
+        {
+         "title": "HARBOR-1 poster, ObesityWeek",
+         "url": "https://www.kailera.com/wp-content/uploads/2026/11/Kailera_HRS7535-303_Main_Poster_11.17.pdf"
+        }
+       ]
+      }
+     ],
+     "why": "Kailera is developing four obesity drugs licensed from the Chinese company Hengrui. The review lowers sales because US prices for this class are falling, and lowers the share of sales kept for royalties and milestones owed to Hengrui. The model value falls from $20.54 to $10.94 a share, and from $15.48 to $7.66 after costs, against a price of $14.27. The read moves from \"Cheap for a reason\" to \"Not cheap on closer look\".",
+     "sources": [
+      {
+       "title": "Kailera Q3 2026 Form 10-Q (balance sheet, costs, shares)",
+       "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/ck0002096997-20260930.htm"
+      },
+      {
+       "title": "10-Q licence note (milestones, royalties, amounts paid)",
+       "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526447257/R20.htm"
+      },
+      {
+       "title": "Hengrui licence of 15 May 2024 (S-1 exhibit 10.12, redacted)",
+       "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526128952/d113532dex1012.htm"
+      },
+      {
+       "title": "Kailera IPO prospectus (424B4)",
+       "url": "https://www.sec.gov/Archives/edgar/data/2096997/000119312526161521/d113532d424b4.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "KURA",
+     "name": "Kura Oncology Inc.",
+     "perShareOld": 11.99,
+     "perShareNew": 6.83,
+     "deltaPerShare": -5.16,
+     "deltaPct": -43.1,
+     "pipelineOldM": 619.9,
+     "pipelineNewM": 156.6,
+     "balanceSheetDeltaM": -25.3,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "ziftomenib-newly-diagnosed-aml",
+       "drug": "ziftomenib",
+       "indication": "Newly diagnosed NPM1-mutated or KMT2A-rearranged AML, in combination with venetoclax/azacitidine or 7+3 chemotherapy (KOMET-017)",
+       "rNPVOldM": 186.6,
+       "rNPVNewM": -98.2,
+       "deltaM": -284.9,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 1100,
+         "new": 420
+        },
+        {
+         "field": "launch year",
+         "old": 2030,
+         "new": 2030.5
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2040,
+         "new": 2039.8
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 250,
+         "new": 270
+        }
+       ],
+       "why": "Peak sales fall from $1,100M to $420M a year, on the same patients, price and 30% share as the rival drug in the tracker's Syndax record. The $500M of partner milestones is no longer counted here, because only $180.0M has a date and it sits on the other line. The odds stay at 50%, and the line now costs more than it brings in.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT07007312 (KOMET-017)",
+         "url": "https://clinicaltrials.gov/study/NCT07007312"
+        },
+        {
+         "title": "Kura Form 10-K for 2025, Kyowa Kirin note",
+         "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526092567/R18.htm"
+        },
+        {
+         "title": "Kura and Kyowa Kirin announcement of the ziftomenib collaboration (republished)",
+         "url": "https://www.biospace.com/press-releases/kura-oncology-and-kyowa-kirin-announce-global-strategic-collaboration-to-develop-and-commercialize-ziftomenib-in-acute-leukemias"
+        }
+       ]
+      },
+      {
+       "id": "ziftomenib-rr-npm1m-aml",
+       "drug": "ziftomenib",
+       "indication": "Relapsed or refractory NPM1-mutated acute myeloid leukemia (AML)",
+       "rNPVOldM": 518,
+       "rNPVNewM": 347,
+       "deltaM": -171,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 350,
+         "new": 180
+        },
+        {
+         "field": "current annual sales ($M)",
+         "old": 55.6,
+         "new": 55.7
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2040,
+         "new": 2039.8
+        }
+       ],
+       "why": "Peak sales fall from $350M to $180M a year, because the company sizes this whole US market at $350M to $400M and rivals report higher remission rates. Milestones counted rise from $90M to $114M: the $180.0M the company expects in 2027 and 2028, weighted at 65% and net of a payment owed to the University of Michigan.",
+       "sources": [
+        {
+         "title": "Kura Q3 2026 results release (8-K exhibit 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455416/kura-ex99_1.htm"
+        },
+        {
+         "title": "Kura 10-Q for Q3 2026, Kyowa Kirin note",
+         "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455455/R17.htm"
+        },
+        {
+         "title": "Syndax Q3 2026 results release (Revuforj sales)",
+         "url": "https://www.sec.gov/Archives/edgar/data/0001395937/000119312526443613/sndx-ex99_1.htm"
+        }
+       ]
+      },
+      {
+       "id": "darlifarnib-ccrcc-cabozantinib",
+       "drug": "darlifarnib",
+       "indication": "Cabozantinib-naive clear cell renal cell carcinoma (ccRCC), with cabozantinib",
+       "rNPVOldM": -27.3,
+       "rNPVNewM": -41.1,
+       "deltaM": -13.8,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 400,
+         "new": 200
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 10,
+         "new": 6
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 45,
+         "new": 30
+        },
+        {
+         "field": "launch year",
+         "old": 2032.5,
+         "new": 2033
+        }
+       ],
+       "why": "The odds fall from 10% to 6% and peak sales from $400M to $200M a year. Cabozantinib alone, the drug it is added to, shrank tumors in 40% of patients in a 2026 Phase 3 trial and held the disease for 10.6 months, which sets a higher bar.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT06026410 (FIT-001)",
+         "url": "https://clinicaltrials.gov/study/NCT06026410"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT07011719 (PEAK-1)",
+         "url": "https://clinicaltrials.gov/study/NCT07011719"
+        },
+        {
+         "title": "Kura Q3 2026 results release (8-K exhibit 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455416/kura-ex99_1.htm"
+        }
+       ]
+      },
+      {
+       "id": "darlifarnib-kras-mutant-combinations",
+       "drug": "darlifarnib",
+       "indication": "KRAS-mutant pancreatic cancer and non-small cell lung cancer, with KRAS inhibitors (adagrasib in KRAS G12C tumors; daraxonrasib in pancreatic cancer)",
+       "rNPVOldM": -54.7,
+       "rNPVNewM": -43.7,
+       "deltaM": 10.9,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 500,
+         "new": 300
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 50,
+         "new": 35
+        },
+        {
+         "field": "launch year",
+         "old": 2033,
+         "new": 2034
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 400,
+         "new": 300
+        }
+       ],
+       "why": "Peak sales fall from $500M to $300M a year, and remaining cost from $400M to $300M, because one Phase 3 trial is assumed, not two. The launch moves from 2033 to 2034. The odds stay at 5%, and the line costs less than before.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT06026410 (FIT-001)",
+         "url": "https://clinicaltrials.gov/study/NCT06026410"
+        },
+        {
+         "title": "Kura Q2 2026 results release",
+         "url": "https://www.biospace.com/press-releases/kura-oncology-reports-second-quarter-2026-financial-results"
+        },
+        {
+         "title": "FDA approval notice, daraxonrasib",
+         "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+        }
+       ]
+      },
+      {
+       "id": "darlifarnib-hras-salivary-gland-cancer",
+       "drug": "darlifarnib",
+       "indication": "HRAS-mutant salivary gland cancer (monotherapy)",
+       "rNPVOldM": -2.8,
+       "rNPVNewM": -7.3,
+       "deltaM": -4.6,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 50,
+         "new": 25
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 15,
+         "new": 12
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 30,
+         "new": 25
+        },
+        {
+         "field": "launch year",
+         "old": 2030.3,
+         "new": 2031
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 40,
+         "new": 35
+        }
+       ],
+       "why": "Peak sales fall from $50M to $25M a year, because only about 100 US patients a year fit. The odds fall from 15% to 12%, on one response among the four patients shown, and the launch moves from 2030 to 2031.",
+       "sources": [
+        {
+         "title": "Kura poster, ESMO 2025 (darlifarnib alone)",
+         "url": "https://kuraoncology.com/wp-content/uploads/ESMO_2025_KO-2806_Monotherapy-Poster.pdf"
+        },
+        {
+         "title": "Genomic landscape of salivary gland tumors, Oncotarget",
+         "url": "https://doi.org/10.18632/oncotarget.4554"
+        },
+        {
+         "title": "Kura Q3 2026 results release (8-K exhibit 99.1)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455416/kura-ex99_1.htm"
+        }
+       ]
+      }
+     ],
+     "why": "The review lowers sales of the leukemia drug Komzifti (ziftomenib), stops counting $500M of partner milestones that have no date, and raises yearly spending outside the drug lines from $110M to $240M. The model value falls from $11.99 to $6.83 a share, and from $7.27 to $1.18 after costs, against a price of $6.92. The read moves from \"Cheap for a reason\" to \"Not cheap on closer look\".",
+     "sources": [
+      {
+       "title": "Kura 10-Q for Q3 2026 (balance sheet, costs, cover)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455455/kura-20260930.htm"
+      },
+      {
+       "title": "Kura Q3 2026 results release (8-K exhibit 99.1)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526455416/kura-ex99_1.htm"
+      },
+      {
+       "title": "Kura Form 10-K for 2025, Kyowa Kirin note",
+       "url": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526092567/R18.htm"
+      },
+      {
+       "title": "Kura and Kyowa Kirin announcement of the ziftomenib collaboration (republished)",
+       "url": "https://www.biospace.com/press-releases/kura-oncology-and-kyowa-kirin-announce-global-strategic-collaboration-to-develop-and-commercialize-ziftomenib-in-acute-leukemias"
+      }
+     ]
+    },
+    {
+     "ticker": "OCUL",
+     "name": "Ocular Therapeutix Inc.",
+     "perShareOld": 8.12,
+     "perShareNew": 5.03,
+     "deltaPerShare": -3.09,
+     "deltaPct": -38,
+     "pipelineOldM": 1445.9,
+     "pipelineNewM": 717.6,
+     "balanceSheetDeltaM": 0,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "axpaxli-wet-amd",
+       "drug": "axitinib intravitreal implant",
+       "indication": "Neovascular (wet) age-related macular degeneration",
+       "rNPVOldM": 1266.3,
+       "rNPVNewM": 642,
+       "deltaM": -624.3,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 1300,
+         "new": 810
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 72,
+         "new": 66
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 72,
+         "new": 85
+        },
+        {
+         "field": "launch year",
+         "old": 2028,
+         "new": 2028.5
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 350,
+         "new": 230
+        }
+       ],
+       "why": "Peak sales fall from $1,300M to $810M a year, which allows for a 40% chance that the trial against regular injections misses, as a rival insert did twice. The odds of approval fall from 72% to 66%, and the launch moves from early to mid 2028 because the FDA application has been started but is not complete.",
+       "sources": [
+        {
+         "title": "Ocular release: Fast Track and start of the rolling NDA (copy)",
+         "url": "https://www.stocktitan.net/news/OCUL/ocular-therapeutix-tm-announces-fda-fast-track-designation-and-95mha4qw70kk.html"
+        },
+        {
+         "title": "Ocular release: investor day, FDA position and SOL-R timing (copy)",
+         "url": "https://finviz.com/news/362355/ocular-therapeutix-investor-day-to-highlight-us-fda-alignment-on-axpaxli-nda-with-submission-planned-for-fourth-quarter-2026"
+        },
+        {
+         "title": "EyePoint release: LUGANO missed (copy)",
+         "url": "https://finviz.com/news/382673/eyepoint-announces-topline-data-from-lugano-the-first-of-two-pivotal-phase-3-clinical-trials-for-duravyu-27mg-in-wet-amd"
+        },
+        {
+         "title": "EyePoint release: LUCIA missed (copy)",
+         "url": "https://finviz.com/news/403813/eyepoint-announces-topline-results-from-lucia-the-second-pivotal-phase-3-clinical-trial-of-duravyu-in-wet-amd"
+        }
+       ]
+      },
+      {
+       "id": "axpaxli-npdr",
+       "drug": "axitinib intravitreal implant",
+       "indication": "Moderately severe to severe non-proliferative diabetic retinopathy (NPDR)",
+       "rNPVOldM": 69.1,
+       "rNPVNewM": 9.4,
+       "deltaM": -59.6,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 400,
+         "new": 270
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 50,
+         "new": 57
+        },
+        {
+         "field": "launch year",
+         "old": 2030,
+         "new": 2030.3
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 150,
+         "new": 140
+        }
+       ],
+       "why": "Peak sales fall from $400M to $270M a year, on 40,000 patients at one implant a year. The odds stay at 40%: favourable early results are set against a rival insert of the same class that missed its goal in a Phase 2 trial in this disease in 2024.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT07235085 (HELIOS-3)",
+         "url": "https://clinicaltrials.gov/study/NCT07235085"
+        },
+        {
+         "title": "Kodiak Q3 2026 results release (copy)",
+         "url": "https://biospace.com/press-releases/kodiak-sciences-announces-recent-business-highlights-and-third-quarter-2026-financial-results"
+        },
+        {
+         "title": "EyePoint release: PAVIA Phase 2 topline of Duravyu in diabetic retinopathy (copy; opened in the second check)",
+         "url": "https://glance.eyesoneyecare.com/press-releases/eyepoint-pharmaceuticals-announces-topline-data-from-the-phase-2-pavia-trial-of-duravyu-in-npdr"
+        }
+       ]
+      },
+      {
+       "id": "dextenza-ocular-inflammation",
+       "drug": "dexamethasone intracanalicular insert 0.4 mg",
+       "indication": "Post-surgical ocular inflammation and pain; itching from allergic conjunctivitis",
+       "rNPVOldM": 110.5,
+       "rNPVNewM": 66.2,
+       "deltaM": -44.3,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 52,
+         "new": 30
+        }
+       ],
+       "why": "Sales now fall to $30M a year by 2029, where the old record held them at $52M. Medicare is paying less for the drug, and its separate Medicare payment runs only through 31 Dec 2027. The share of sales kept moves from 43% to 40%.",
+       "sources": [
+        {
+         "title": "Ocular 10-Q for Q3 2026 (balance sheet, costs, loan, share count)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926124155/ocul-20260930x10q.htm"
+        },
+        {
+         "title": "CMS: non-opioid treatments for pain relief, the products that qualify and the dates (opened in the second check)",
+         "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient-pps/non-opioid-treatments-pain-relief"
+        },
+        {
+         "title": "HFMA summary of the CMS outpatient rule for 2027 (secondary)",
+         "url": "https://www.hfma.org/wp-content/uploads/2026/11/510160-CY-2027-OPPS-ASC-Final-Rule-Summary.pdf"
+        }
+       ]
+      }
+     ],
+     "why": "The review enters the full cost of running the company: $346M a year to 2031, where the old $120M left out about $104M a year of research. It also cuts sales of the eye implant Axpaxli, because a rival insert missed twice in trials against regular injections. The model value falls from $8.12 to $5.03 a share, and from $6.44 to $2.24 after costs, against a price of $5.62. The read moves from \"Cheap for a reason\" to \"Not cheap on closer look\".",
+     "sources": [
+      {
+       "title": "Ocular 10-Q for Q3 2026 (balance sheet, costs, loan, share count)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926124155/ocul-20260930x10q.htm"
+      },
+      {
+       "title": "Ocular Q3 2026 results release",
+       "url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926124151/tm2629079d2_ex99-1.htm"
+      },
+      {
+       "title": "Ocular release: investor day, FDA position and SOL-R timing (copy)",
+       "url": "https://finviz.com/news/362355/ocular-therapeutix-investor-day-to-highlight-us-fda-alignment-on-axpaxli-nda-with-submission-planned-for-fourth-quarter-2026"
+      },
+      {
+       "title": "Ocular Form 10-K for 2025 (patents, Incept, AffaMed, Barings, market)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1393434/000110465926010664/ocul-20251231x10k.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "BCRX",
+     "name": "BioCryst Pharmaceuticals Inc.",
+     "perShareOld": 8.33,
+     "perShareNew": 5.54,
+     "deltaPerShare": -2.79,
+     "deltaPct": -33.5,
+     "pipelineOldM": 2681.8,
+     "pipelineNewM": 1925.8,
+     "balanceSheetDeltaM": 36.5,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "navenibart-hae-prophylaxis",
+       "drug": "navenibart",
+       "indication": "Prevention of hereditary angioedema attacks, adults and adolescents 12 and older",
+       "rNPVOldM": 805.4,
+       "rNPVNewM": 248.3,
+       "deltaM": -557.1,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 750,
+         "new": 270
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 68,
+         "new": 72
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 75,
+         "new": 80
+        },
+        {
+         "field": "launch year",
+         "old": 2029,
+         "new": 2029.2
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2041,
+         "new": 2041.1
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 200,
+         "new": 155
+        }
+       ],
+       "why": "Peak sales fall from $750M to $270M a year. The drug is given 10% of the shared count of 4,900 US patients on preventive treatment, or 490 patients, because several rivals will be there first. Only $60M of the $291M of possible partner milestones is counted, while the odds rise from 68% to 72%.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT06842823 (ALPHA-ORBIT)",
+         "url": "https://clinicaltrials.gov/study/NCT06842823"
+        },
+        {
+         "title": "BioCryst Q3 2026 results release",
+         "url": "https://www.sec.gov/Archives/edgar/data/882796/000117184326007097/exh_991.htm"
+        },
+        {
+         "title": "BioCryst 10-Q note on licences (Neopharmed, Kaken)",
+         "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026070112/R18.htm"
+        }
+       ]
+      },
+      {
+       "id": "orladeyo-hae-prophylaxis",
+       "drug": "berotralstat",
+       "indication": "Prevention of hereditary angioedema attacks, adults and children aged 2 and older",
+       "rNPVOldM": 1876.5,
+       "rNPVNewM": 1677.5,
+       "deltaM": -199,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 700,
+         "new": 485
+        },
+        {
+         "field": "current annual sales ($M)",
+         "old": 699,
+         "new": 627
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2035.5,
+         "new": 2035.8
+        }
+       ],
+       "why": "Sales now settle at $485M a year in 2033, not $700M, because a rival daily pill with stronger trial results is expected in 2028 and would take 40% of Orladeyo's patients by 2033 if approved. A lower discount rate, 9% in place of 10.5%, now that the company makes an operating profit, offsets part of the cut.",
+       "sources": [
+        {
+         "title": "BioCryst 10-Q for Q3 2026 (balance sheet, share awards, royalty rates, licences, generic suit)",
+         "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026070112/bcrx-20260930.htm"
+        },
+        {
+         "title": "BioCryst Q3 2026 results release",
+         "url": "https://www.sec.gov/Archives/edgar/data/882796/000117184326007097/exh_991.htm"
+        },
+        {
+         "title": "Pharvaris Q3 2026 results",
+         "url": "https://biospace.com/press-releases/pharvaris-reports-third-quarter-2026-financial-results-and-provides-business-update"
+        }
+       ]
+      }
+     ],
+     "why": "BioCryst sells Orladeyo, a daily pill that prevents attacks of hereditary angioedema. The review raises the yearly spending that the drug lines leave out from $45M to $195M, and fits both drugs into one count of 4,900 US patients on preventive treatment, the same count as in the Pharvaris record. The model value falls from $8.33 to $5.54 a share, and from $7.95 to $2.64 after costs, against a price of $7.10.",
+     "sources": [
+      {
+       "title": "BioCryst 10-Q for Q3 2026 (balance sheet, share awards, royalty rates, licences, generic suit)",
+       "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026070112/bcrx-20260930.htm"
+      },
+      {
+       "title": "BioCryst Q3 2026 results release",
+       "url": "https://www.sec.gov/Archives/edgar/data/882796/000117184326007097/exh_991.htm"
+      },
+      {
+       "title": "10-Q note on the secured loan",
+       "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026070112/R14.htm"
+      },
+      {
+       "title": "BioCryst annual report for 2025",
+       "url": "https://www.sec.gov/Archives/edgar/data/882796/000162828026012240/bcrx-20251231.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "ENTA",
+     "name": "Enanta Pharmaceuticals Inc.",
+     "perShareOld": 10.91,
+     "perShareNew": 8.3,
+     "deltaPerShare": -2.61,
+     "deltaPct": -23.9,
+     "pipelineOldM": 301.5,
+     "pipelineNewM": 54.3,
+     "balanceSheetDeltaM": 176.2,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "maviret-hepatitis-c-2",
+       "drug": "Maviret (glecaprevir) royalty",
+       "indication": "Hepatitis C",
+       "rNPVOldM": 209.2,
+       "rNPVNewM": 68.7,
+       "deltaM": -140.5,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 1500,
+         "new": 700
+        },
+        {
+         "field": "current annual sales ($M)",
+         "old": 1500,
+         "new": 1060
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2032,
+         "new": 2032.5
+        }
+       ],
+       "why": "The line now holds only the 45.5% of the royalty that Enanta keeps: 2.22% of Maviret's sales, not 4%. Those sales decline from $1,060M a year to $700M in 2032, where the old record held them at $1,500M. The matching $121.6M liability came out of debt.",
+       "sources": [
+        {
+         "title": "Enanta 10-K, AbbVie agreement note (SEC data page)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/R19.htm"
+        },
+        {
+         "title": "Enanta 10-K, royalty sale note (SEC data page)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/R20.htm"
+        },
+        {
+         "title": "AbbVie third-quarter 2026 release (8-K exhibit)",
+         "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"
+        }
+       ]
+      },
+      {
+       "id": "zelicapavir-rsv-in-high-risk-adu-1",
+       "drug": "Zelicapavir (RSV N-protein inhibitor)",
+       "indication": "RSV in high-risk adults and children",
+       "rNPVOldM": 92.3,
+       "rNPVNewM": -14.4,
+       "deltaM": -106.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 700,
+         "new": 450
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 25,
+         "new": 20
+        },
+        {
+         "field": "launch year",
+         "old": 2030,
+         "new": 2031
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2042,
+         "new": 2041
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 200,
+         "new": 180
+        }
+       ],
+       "why": "Only the high-risk adults in the running trial are counted, so peak sales fall from $700M to $450M a year. The odds fall from 25% to 20% after two adult trials missed their main goals, the launch moves from 2030 to 2031, and the discount rate rises from 10.5% to 12%. The line now costs more than it brings in.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT07908381 (RESOLVE)",
+         "url": "https://clinicaltrials.gov/study/NCT07908381"
+        },
+        {
+         "title": "Enanta release: End-of-Phase 2 meeting and RESOLVE design (8-K exhibit)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526274950/d159604dex991.htm"
+        },
+        {
+         "title": "Enanta release: RSVHR topline (8-K exhibit)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312525221527/d16388dex991.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT04196101 (RSVP, results posted; read on this date)",
+         "url": "https://clinicaltrials.gov/study/NCT04196101"
+        }
+       ]
+      }
+     ],
+     "why": "This is the first full review of Enanta, replacing a lighter record. The royalty line had counted all of the royalty on the hepatitis C drug Maviret, although 54.5% of it was sold to a pension fund, and spending outside the drug lines rises from $12M to $98M a year. The model value falls from $10.91 to $8.30 a share, and from $9.84 to $3.01 after costs, against a price of $8.815. The review reads the shares as \"Not cheap on closer look\".",
+     "sources": [
+      {
+       "title": "Enanta 10-K for the year ended 30 Sep 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/enta-20260930.htm"
+      },
+      {
+       "title": "Enanta 10-K, royalty sale note (SEC data page)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526466170/R20.htm"
+      },
+      {
+       "title": "Enanta release: results for the year to 30 Sep 2026 (8-K exhibit)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526463508/enta-ex99_1.htm"
+      },
+      {
+       "title": "Enanta release: End-of-Phase 2 meeting and RESOLVE design (8-K exhibit)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526274950/d159604dex991.htm"
+      }
+     ]
+    },
     {
      "ticker": "CABA",
      "name": "Cabaletta Bio, Inc.",
@@ -7806,6 +9200,384 @@
       {
        "title": "Cabaletta Bio 8-K (item 8.01), 23 Dec 2026: FDA clinical hold on rese-cel INDs",
        "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/d140504d8k.htm"
+      }
+     ]
+    },
+    {
+     "ticker": "IMCR",
+     "name": "Immunocore Holdings plc",
+     "perShareOld": 44.51,
+     "perShareNew": 37.79,
+     "deltaPerShare": -6.72,
+     "deltaPct": -15.1,
+     "pipelineOldM": 1882.6,
+     "pipelineNewM": 1662,
+     "balanceSheetDeltaM": -120,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "brenetafusp-first-line-cutaneous-melanoma",
+       "drug": "brenetafusp",
+       "indication": "First-line advanced or metastatic HLA-A*02:01-positive cutaneous melanoma, with nivolumab",
+       "rNPVOldM": 213.3,
+       "rNPVNewM": 86.8,
+       "deltaM": -126.5,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 600,
+         "new": 500
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 32,
+         "new": 27
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 35,
+         "new": 30
+        },
+        {
+         "field": "launch year",
+         "old": 2030,
+         "new": 2030.4
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2042,
+         "new": 2042.4
+        },
+        {
+         "field": "remaining development cost ($M)",
+         "old": 130,
+         "new": 160
+        }
+       ],
+       "why": "The odds fall from 32% to 27% and peak sales from $600M to $500M a year, after a similar add-on drug missed its trial and the company's lung cancer data were weak. The launch moves from early to mid 2030, and remaining trial cost rises from $130M to $160M.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT06112314 (PRISM-MEL-301)",
+         "url": "https://clinicaltrials.gov/study/NCT06112314"
+        },
+        {
+         "title": "Immunocore release: brenetafusp in ovarian and lung cancer",
+         "url": "https://www.immunocore.com/investors/news/press-releases/detail/142/immunocore-presents-phase-1-data-for-brenetafusp-monotherapy-and-in-combination-with-bevacizumab-in-hla-a02-01-positive-women-with-advanced-ovarian-cancer-during-an-oral-presentation-at-esmo-immuno-oncology-2026"
+        },
+        {
+         "title": "Regeneron release: fianlimab misses in first-line melanoma (copy)",
+         "url": "https://finviz.com/news/355040/regeneron-provides-update-on-phase-3-trial-of-fianlimab-lag-3-inhibitor-combination-in-first-line-unresectable-or-metastatic-melanoma"
+        }
+       ]
+      },
+      {
+       "id": "kimmtrak-uveal-melanoma",
+       "drug": "tebentafusp-tebn",
+       "indication": "HLA-A*02:01-positive unresectable or metastatic uveal melanoma",
+       "rNPVOldM": 1571.2,
+       "rNPVNewM": 1482.2,
+       "deltaM": -89,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 550,
+         "new": 500
+        },
+        {
+         "field": "current annual sales ($M)",
+         "old": 409,
+         "new": 436
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2035,
+         "new": 2035.2
+        }
+       ],
+       "why": "Peak sales in this eye cancer fall from $550M to $500M a year, because more than 70% of eligible patients are already treated and sales were flat between the second and third quarters once stocking is evened out. The share of sales kept stays at 58%.",
+       "sources": [
+        {
+         "title": "Immunocore Form 10-Q for Q3 2026 (balance sheet, sales by region, costs, options, notes)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000035/imcr-20260930.htm"
+        },
+        {
+         "title": "Immunocore Q3 2026 results release",
+         "url": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
+        },
+        {
+         "title": "Immunocore corporate presentation, November 2026 (patient numbers, trial designs, milestones)",
+         "url": "https://d1io3yog0oux5.cloudfront.net/_1b11c9e2c92d7fc5ab72da2993727d41/immunocore/db/2265/23007/pdf/IMCR_Corporate_Deck_November_2026.pdf"
+        }
+       ]
+      },
+      {
+       "id": "tebentafusp-previously-treated-cutaneous-melanoma",
+       "drug": "tebentafusp-tebn",
+       "indication": "Previously treated advanced cutaneous melanoma (HLA-A*02:01-positive, after anti-PD-1 and ipilimumab, and BRAF inhibitor if applicable)",
+       "rNPVOldM": 139.2,
+       "rNPVNewM": 129.5,
+       "deltaM": -9.7,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 350,
+         "new": 280
+        },
+        {
+         "field": "launch year",
+         "old": 2028.9,
+         "new": 2028.7
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2035,
+         "new": 2035.4
+        }
+       ],
+       "why": "Peak sales in skin melanoma fall from $350M to $280M a year, because the company's count of 4,000 patients a year is an upper limit and prices are lower in Europe. The odds were checked and stay at 36%.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT05549297 (TEBE-AM)",
+         "url": "https://clinicaltrials.gov/study/NCT05549297"
+        },
+        {
+         "title": "Immunocore corporate presentation, November 2026 (patient numbers, trial designs, milestones)",
+         "url": "https://d1io3yog0oux5.cloudfront.net/_1b11c9e2c92d7fc5ab72da2993727d41/immunocore/db/2265/23007/pdf/IMCR_Corporate_Deck_November_2026.pdf"
+        },
+        {
+         "title": "Immunocore Q3 2026 results release",
+         "url": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
+        }
+       ]
+      },
+      {
+       "id": "imc-p115c-prame-positive-solid-tumors",
+       "drug": "IMC-P115C",
+       "indication": "HLA-A*02:01-positive, PRAME-positive advanced solid tumors outside first-line cutaneous melanoma (the registry names no tumor type; the company names ovarian and non-small cell lung cancer as targets for its PRAME programs)",
+       "rNPVOldM": -41,
+       "rNPVNewM": -36.4,
+       "deltaM": 4.6,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 100,
+         "new": 150
+        },
+        {
+         "field": "launch year",
+         "old": 2033,
+         "new": 2034
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2044.8,
+         "new": 2046
+        }
+       ],
+       "why": "Peak sales rise from $100M to $150M a year, because about 90% of ovarian cancers carry its target, not half. First data slipped to 2027 or later, so the launch moves from 2033 to 2034; the odds stay at 5% and the line still costs more than it brings in.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT07156136 (IMC-P115C)",
+         "url": "https://clinicaltrials.gov/study/NCT07156136"
+        },
+        {
+         "title": "Immunocore corporate presentation, November 2026 (patient numbers, trial designs, milestones)",
+         "url": "https://d1io3yog0oux5.cloudfront.net/_1b11c9e2c92d7fc5ab72da2993727d41/immunocore/db/2265/23007/pdf/IMCR_Corporate_Deck_November_2026.pdf"
+        },
+        {
+         "title": "Immunocore Q3 2026 results release",
+         "url": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
+        }
+       ]
+      }
+     ],
+     "why": "The review charges what Immunocore spends outside its drug lines, which the tracker estimates at $223M a year to 2031; the old value after costs came from an earlier hand-built case. It also takes a $120.0M rebate payment due in the fourth quarter of 2026 off cash and lowers sales of Kimmtrak. The model value falls from $44.51 to $37.79 a share, and from $32.30 to $21.54 after costs, against a price of $29.01. The read moves from \"Cheap for a reason\" to \"Not cheap on closer look\".",
+     "sources": [
+      {
+       "title": "Immunocore Form 10-Q for Q3 2026 (balance sheet, sales by region, costs, options, notes)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000035/imcr-20260930.htm"
+      },
+      {
+       "title": "Immunocore Q3 2026 results release",
+       "url": "https://www.immunocore.com/investors/news/press-releases/detail/138/immunocore-reports-third-quarter-financial-results-and-provides-a-business-update/"
+      },
+      {
+       "title": "Immunocore Form 10-K for 2025 (patents, distributors, agreements, tax losses)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1671927/000167192726000005/imcr-20251231.htm"
+      },
+      {
+       "title": "Immunocore corporate presentation, November 2026 (patient numbers, trial designs, milestones)",
+       "url": "https://d1io3yog0oux5.cloudfront.net/_1b11c9e2c92d7fc5ab72da2993727d41/immunocore/db/2265/23007/pdf/IMCR_Corporate_Deck_November_2026.pdf"
+      }
+     ]
+    },
+    {
+     "ticker": "KROS",
+     "name": "Keros Therapeutics Inc.",
+     "perShareOld": 28.57,
+     "perShareNew": 24.9,
+     "deltaPerShare": -3.67,
+     "deltaPct": -12.9,
+     "pipelineOldM": 300.4,
+     "pipelineNewM": 233.9,
+     "balanceSheetDeltaM": -2.3,
+     "sharesChanged": true,
+     "assets": [
+      {
+       "id": "rinvatercept-duchenne-muscular-dystrophy",
+       "drug": "rinvatercept",
+       "indication": "Duchenne muscular dystrophy (late-ambulatory and early non-ambulatory, adjunct to steroids)",
+       "rNPVOldM": 11.7,
+       "rNPVNewM": -22.8,
+       "deltaM": -34.6,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 800,
+         "new": 500
+        },
+        {
+         "field": "launch year",
+         "old": 2033,
+         "new": 2033.5
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2045,
+         "new": 2045.5
+        }
+       ],
+       "why": "Peak sales fall from $800M to $500M a year, on patient numbers shared with the tracker's other Duchenne records, and the share kept falls from 62% to 54%, with a partner selling outside the US. The odds stay at 8% after three related drugs failed, so the line now costs more than it brings in.",
+       "sources": [
+        {
+         "title": "ClinicalTrials.gov NCT07704099 (rinvatercept in Duchenne)",
+         "url": "https://clinicaltrials.gov/study/NCT07704099"
+        },
+        {
+         "title": "ACE-031 in boys with Duchenne, placebo-controlled trial, Muscle & Nerve 2017 (PubMed abstract, doi 10.1002/mus.25268)",
+         "url": "https://doi.org/10.1002/mus.25268"
+        },
+        {
+         "title": "Taldefgrobep in Duchenne, stopped for futility (Neurology and Therapy; PubMed abstract)",
+         "url": "https://doi.org/10.1007/s40120-023-00570-w"
+        }
+       ]
+      },
+      {
+       "id": "elritercept-myelofibrosis-anemia",
+       "drug": "elritercept",
+       "indication": "Anemia in myelofibrosis patients on ruxolitinib",
+       "rNPVOldM": 65.4,
+       "rNPVNewM": 33,
+       "deltaM": -32.4,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 350,
+         "new": 250
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 42,
+         "new": 35
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 50,
+         "new": 42
+        },
+        {
+         "field": "launch year",
+         "old": 2031.3,
+         "new": 2031.6
+        },
+        {
+         "field": "loss of exclusivity",
+         "old": 2043.3,
+         "new": 2042.4
+        }
+       ],
+       "why": "The odds fall from 42% to 35%, because a related drug missed a similar Phase 3 trial. Peak sales fall from $350M to $250M a year, because Takeda counts 9,000 patients, not 12,000, and milestones counted fall from $150M to $80M.",
+       "sources": [
+        {
+         "title": "OncLive: luspatercept misses its myelofibrosis Phase 3 (trade press)",
+         "url": "https://www.onclive.com/view/luspatercept-misses-primary-rbc-ti-end-point-but-shows-clinically-meaningful-improvement-for-anemia-in-myelofibrosis"
+        },
+        {
+         "title": "Takeda capital markets day: filing years and patient numbers",
+         "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/a2026_cmd.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT07623161 (ELRiSE MF)",
+         "url": "https://clinicaltrials.gov/study/NCT07623161"
+        }
+       ]
+      },
+      {
+       "id": "elritercept-mds-anemia",
+       "drug": "elritercept",
+       "indication": "Anemia in lower-risk myelodysplastic syndromes (second-line and ESA-naive)",
+       "rNPVOldM": 223.3,
+       "rNPVNewM": 223.7,
+       "deltaM": 0.4,
+       "added": false,
+       "inputs": [
+        {
+         "field": "peak sales ($M)",
+         "old": 700,
+         "new": 750
+        },
+        {
+         "field": "probability of approval (%)",
+         "old": 58,
+         "new": 63
+        },
+        {
+         "field": "probability of the next catalyst (%)",
+         "old": 65,
+         "new": 70
+        }
+       ],
+       "why": "The value barely moves. The odds rise from 58% to 63%, because the drug's class is proven, and peak sales rise from $700M to $750M a year on Takeda's patient numbers. Milestones counted fall from $400M to $285M, because most of them depend on sales the drug may not reach.",
+       "sources": [
+        {
+         "title": "Takeda capital markets day: filing years and patient numbers",
+         "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/a2026_cmd.htm"
+        },
+        {
+         "title": "ClinicalTrials.gov NCT06499285 (RENEW)",
+         "url": "https://clinicaltrials.gov/study/NCT06499285"
+        },
+        {
+         "title": "Keros and Takeda exclusive licence agreement as filed (Exhibit 10.24 to the 10-K for 2024; royalty and milestone tables redacted; read through a page tool)",
+         "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471025000018/exhibit1024form10-kfy2024.htm"
+        }
+       ]
+      }
+     ],
+     "why": "The review charges Keros's spending outside its drug lines at $89M a year to mid-2035, where the old record had $75M to 2032, because royalties on the partnered drug elritercept would not cover the costs before 2034. It also lowers the milestones counted and the sales of the muscle drug rinvatercept. The model value falls from $28.57 to $24.90 a share, and from $12.60 to $8.47 after costs, against a price of $11.61. The read moves from \"Value trap risk\" to \"Not cheap on closer look\".",
+     "sources": [
+      {
+       "title": "Keros 10-Q for the quarter ended 30 Sep 2026 (read through page extracts; main figures checked on the SEC data page)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm"
+      },
+      {
+       "title": "Keros 8-K: second milestone received, $5M buyback, cash into 2029",
+       "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000072/kros-20261116.htm"
+      },
+      {
+       "title": "Keros 10-K for 2025 (patents, licences, competition)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000018/kros-20251231.htm"
+      },
+      {
+       "title": "Keros and Takeda exclusive licence agreement as filed (Exhibit 10.24 to the 10-K for 2024; royalty and milestone tables redacted; read through a page tool)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471025000018/exhibit1024form10-kfy2024.htm"
       }
      ]
     }
