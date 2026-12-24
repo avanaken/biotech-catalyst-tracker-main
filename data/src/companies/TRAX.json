@@ -1,0 +1,565 @@
+{
+ "ticker": "TRAX",
+ "name": "First Tracks Biotherapeutics, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "San Diego, California",
+ "website": "https://www.firsttracksbio.com",
+ "status": "independent",
+ "statusNote": "Spun out of AnaptysBio on 20 Apr 2026. First Tracks received three drugs (ANB033, rosnilimab, ANB101), $100.0M of cash and the right to up to $35.0M of milestones from Vanda on imsidolimab. ANB101 came with its licence from Centessa (a low single-digit royalty and up to $10.0M of milestones owed); it has no line here, so nothing is counted for it or against it. AnaptysBio kept the royalties on Jemperli and imsidolimab and the liabilities from before the separation; nothing that stayed there is counted here. First Tracks promised to cover certain taxes of its own ('SpinCo Indemnified Taxes'; no amount found). No takeover approach or merger was found in the SEC filing list to 24 Dec 2026; the strategic review is of one drug, rosnilimab. On 16 Dec 2026 a director gave notice of retirement and two joined the board. One director sold 15,000 shares on 23 Nov 2026 and filed notice to sell 23,000 more on 30 Nov after exercising options.",
+ "profile": "clinical_stage",
+ "oneLiner": "First Tracks, spun out of AnaptysBio in April 2026, is testing ANB033, an injected antibody that blocks CD122, in celiac disease, where no drug is approved: it protected the gut lining in a 32-patient trial, and data on healing are due in the first quarter of 2027.",
+ "whyOnList": "Added on request on 24 Dec 2026. At $50.48 the market value is $2,121M on 42.02M shares, or $2,569M on the 50.89M diluted shares used here. Less $343.3M of cash and $3.8M for the Vanda milestones, the market pays about $2,222M for the drugs. The model values ANB033 in celiac disease at -$25.5M (15% odds, $1,000M of peak sales, launch in mid-2033): at those odds the development still to be paid for outweighs the profits it may bring. With the cash the shares come to $6.32 (-87%). The overhead and other research that the drug line leaves out have a present value of $675.8M; after them and a $795M raise the value is $2.50 (-95%). For the price to rest on ANB033 in celiac disease alone, it would have to sell about $20,500M a year at these odds, or $3,200M with approval certain. The next event is cohort 2, which tests whether the drug heals the gut, guided for the first quarter of 2027.",
+ "therapeuticAreas": [
+  "Immunology",
+  "Gastroenterology"
+ ],
+ "market": {
+  "price": 50.48,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 2121.1,
+  "sharesBasicM": 42.018,
+  "sharesDilutedM": 50.886,
+  "sharesNote": "Basic: 42,017,901 common shares at 29 Oct 2026 (10-Q cover). That includes the 6,106,870 shares of the October placement: 35,902,449 at 30 Sep plus 6,106,870 is 42,009,319. The resale registration of the same shares adds none. Diluted 50.89M: plus 5.73M for 7,009,080 options at an average $9.20 (treasury-stock method at $50.48), 2,026,901 stock units and 1,109,394 performance units (30 Sep 2026). The performance units vest on share-price hurdles whose levels after the separation were not found; all are counted, which is cautious (without them $6.46 a share, not $6.32). No warrants or pre-funded warrants were found, and both placements of 2026 were of common shares only: 6,106,870 x $32.75 and 5,791,479 x $13.81 give the $200.0M and $80.0M of gross proceeds reported. A few options exercised after 30 Sep may be counted twice.",
+  "cashUSDm": 343.3,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $155.627M at 30 Sep 2026, with no securities, plus $187.7M net from the private placement closed on 19 Oct 2026 (6,106,870 shares at $32.75, about $200M gross) = $343.3M, the company's own pro forma figure. The S-1's 'as adjusted' $355.7M starts from June's cash and is not used. Cash used since September is not deducted; it counts in the raise. Operations used $81.5M in nine months and $17.1M in the third quarter (derived), which was held down by timing and stock pay.",
+  "debtUSDm": 0,
+  "debtNote": "None: no loan, note, convertible or royalty financing. Left out, as in the other records: operating lease of $3.8M (the first-pass row's $4M of debt). Also left out: up to $10.0M of milestones that would be owed to Centessa if ANB101 advances; nothing is due now.",
+  "quarterlyOpexUSDm": 32.8,
+  "runwayGuidance": "12 Aug 2026: cash into the second quarter of 2028, including two more uses for ANB033 from the first half of 2027. That was before the October placement. The Q3 release of 3 Nov 2026 gives no new date and the 10-Q says at least 12 months. A conference transcript of 16 Nov 2026 (secondary) has management saying into the back half of 2029; no filing was found that says so.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 77.25,
+  "analystRatingSummary": "StockAnalysis (secondary source, read 24 Dec 2026): 12 analysts, average target $77.25, range $57 to $110. No published peak-sales forecast was found. No revenue: the company has no product and had booked none of the Vanda milestones by 30 Sep 2026."
+ },
+ "otherAssetsUSDm": 3.8,
+ "otherAssetsNote": "$3.8M for the Vanda milestones on imsidolimab (Quimilza), up to $35.0M in filed terms: $5.0M on US approval, $5.0M on EU approval and $25.0M when sales first pass $100.0M. Counted at the odds and dates of the tracker's Vanda record: US 55% about the start of 2028 = $2.4M; EU 30% about mid-2029 = $1.1M (my estimate; that record gives no EU date); sales 10% about 2033 = $1.3M, low because the Vanda record puts peak sales at $100M, exactly the trigger. Together $4.8M at 12%, $3.8M after 21% tax. The FDA turned the drug down on 11 Dec 2026 over a third-party plant, with no efficacy or safety fault, and no refiling date is given. The 10% royalty belongs to AnaptysBio. Not counted: a deal for rosnilimab, which has no size. Tax losses: no balance was found; none is valued.",
+ "thesis": {
+  "bull": [
+   "In a blinded, placebo-controlled trial of 32 patients ANB033 protected the gut lining from gluten (villus ratio difference +0.49, p=0.009), with fewer inflammatory cells, fewer symptoms and no serious adverse events.",
+   "argenx's FB102, on the same target, met its goal in 126 patients the same month, and argenx had paid about $2.2B for its owner. Two drugs with the same effect make a chance finding less likely.",
+   "Celiac disease has no approved drug, and by the company's account 25% to 40% of patients on the diet still have symptoms (secondary report).",
+   "About $343.3M of cash after the October placement, no debt, and no royalty found on ANB033.",
+   "Trials beyond celiac disease: eosinophilic esophagitis data in the third quarter of 2027, vitiligo and one more use entering Phase 2 in the first half of 2027."
+  ],
+  "bear": [
+   "The market pays about $2,222M for the drugs; on the model the lead one does not cover its remaining development (-$25.5M).",
+   "The proof is 32 patients over two weeks of gluten. Healing has not been shown, nor how long the effect lasts.",
+   "No drug has been approved for celiac disease, so the endpoint and length of a pivotal trial are open.",
+   "argenx is ahead on the same target with a larger trial and a commercial organisation; Teva, Novartis, Sanofi and others follow.",
+   "The second drug's class failed in systemic lupus on 3 Dec 2026, and rosnilimab, which failed in ulcerative colitis, waits for a partner."
+  ],
+  "keyDebate": "How large is a drug market that does not exist yet, and how sure is this drug to reach it? The model has 15% odds and $1,000M of peak sales, and gets -$25.5M, less than nothing once the development is paid for. The market pays $2,222M. With approval certain at the sales used here the shares are worth $16.84, 33% of the price. The price needs both much better odds and several times the sales: at 40% odds it takes $8,000M a year. Cohort 2 moves the odds; only prices and patient numbers, years away, settle the sales."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027 (guided)",
+   "certainty": "guided",
+   "event": "ANB033 celiac disease cohort 2 topline: healing of a damaged gut lining at week 12, no gluten challenge",
+   "assetId": "anb033-celiac-disease",
+   "type": "Phase 1b readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "The villus ratio rises against placebo by about 0.3 or more, with fewer lymphocytes in the lining and fewer symptoms on the diet, no new safety signal, and a dated late-stage trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445405/trax-ex99_1.htm"
+  },
+  {
+   "date": "2027-03-10",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "First annual report and full-year 2026 results: cash, runway with the October money, tax losses",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "A written runway into 2029, and cash of about $310M or more.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445405/trax-ex99_1.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (guided)",
+   "certainty": "guided",
+   "event": "ANB033 Phase 2 trials start in vitiligo and one undisclosed use",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Both start on time, with the second use named and the cost inside the stated runway.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445405/trax-ex99_1.htm"
+  },
+  {
+   "date": "2027-04-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "H1 2027 (estimated in the tracker's Vanda record)",
+   "certainty": "estimated",
+   "event": "Vanda refiles Quimilza (imsidolimab) with the FDA; approval would bring First Tracks $5.0M",
+   "assetId": "",
+   "type": "Regulatory submission",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "A refiling with the plant issues closed and a decision date.",
+   "sourceUrl": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-quimilza-citing-third-party-manufacturing-issues-302964913.html"
+  },
+  {
+   "date": "2027-07-31",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Q3 2027 (guided)",
+   "certainty": "guided",
+   "event": "ANB033 eosinophilic esophagitis Phase 1b topline (50 patients planned, 12 weeks); no line in the model",
+   "assetId": "",
+   "type": "Phase 1b readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "Eosinophil counts and swallowing both clearly better than placebo. Dupixent is approved and Tezspire's Phase 3 was positive, so a small effect would not be enough.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445405/trax-ex99_1.htm"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided, once regulators agree)",
+   "certainty": "guided",
+   "event": "ANB033 late-stage trial in celiac disease starts",
+   "assetId": "anb033-celiac-disease",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A design agreed with the FDA in which one biopsy measure and one symptom measure over no more than a year support approval.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445405/trax-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "anb033-celiac-disease",
+   "drug": "ANB033",
+   "brand": "none yet",
+   "codes": "ANB033",
+   "indication": "Celiac disease in adults on a gluten-free diet",
+   "modality": "antibody",
+   "target": "CD122 (IL-2 and IL-15 receptor beta)",
+   "mechanism": "An antibody, injected under the skin, that binds CD122, a part shared by the receptors for the immune signals IL-15 and IL-2. In celiac disease these signals drive the T cells that damage the gut lining. In healthy volunteers it cut CD8 T cells carrying CD122 by 70% to 75% and natural killer cells carrying it to below what could be measured, without an overall fall in regulatory T cells. Its half-life is two to three weeks.",
+   "stage": "Phase 2",
+   "stageDetail": "The company calls the trial Phase 1b. It is entered as Phase 2 because the tracker uses that label for a study with repeated dosing in patients: three doses over four weeks, randomised against placebo. Cohort 1 (gluten challenge) has reported. Cohort 2 (healing of a damaged gut without a challenge, week-12 biopsy; up to 40 patients planned, the actual number not disclosed) is fully enrolled, with topline data in the first quarter of 2027. A late-stage trial is planned to start in 2027, once regulators agree the design. The tracker normally gives a line only to a drug in, or about to start, a trial meant to support approval; this one has a line by exception because it carries the company. With the Phase 1 label the engine would charge a little less of its development: $6.71 a share, not $6.32.",
+   "designations": "FDA Fast Track for celiac disease in patients on a gluten-free diet. No orphan designation found.",
+   "rights": "Held by First Tracks since the separation from AnaptysBio on 20 Apr 2026. No licence, royalty or partner was found, but the filings were not read in full, so this is 'none found' and not a company statement.",
+   "econType": "owned",
+   "netMarginPct": 48,
+   "econNote": "My estimate; the company has published no price, cost of goods or sales plan, and has no sales force. US (80% of sales) at 50%: 100 less about 10 for making an injected antibody, 30 for selling to gastroenterologists in a disease with no drug habit yet, and 10 for overhead and later trials. Elsewhere (20%) at 40%, through a partner or a small organisation: 0.80 x 50 + 0.20 x 40 = 48%. The tracker uses 42% for Spyre and 41% for Upstream Bio, whose drugs owe royalties, and 60% for argenx's FB102 in this disease, sold by a company that already has a large field force. At 40%: $5.94 a share; at 60%: $6.89.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate, from patients, for about 2040. US survey data (people aged six and over) put celiac disease at about 0.7% of people; the undiagnosed part fell from 0.6% in 2009-2010 to 0.3% in 2013-2014 (small counts, wide margins), which leaves about 0.4% diagnosed. Of about 265M American adults (my figure) that is about 1.0M; the earlier survey round points to about 0.4M, and 0.4% of all Americans is about 1.3M. The company says 25% to 40% still have symptoms on the diet (secondary report), and in one centre a third of adults still had a damaged lining after five years on it; at 30% that is about 300,000. I take about 65,000 of them (22%) on any drug of this kind at maturity, because the diet is free, the disease is rarely dangerous and insurers will ask for proof of damage: about 20,000 on ANB033, 20,000 on argenx's FB102 (the figure in the tracker's argenx record) and 25,000 on the IL-15 antibodies and others. At about $40,000 net a year, ANB033 sells $800M in the US, plus about $200M elsewhere = $1,000M, the figure the argenx record has for FB102. The $40,000 is my estimate and the argenx record's: management points to the prices of Crohn's and colitis biologics (secondary report), and the Entyvio pen lists at about $94,600 a year before rebates (my arithmetic). No net price was found. The first draft gave ANB033 25,000 patients and $1,250M, more than FB102, because it is already injected under the skin where FB102's celiac trial used infusions. The second check set the two level: FB102 is ahead, has four times the trial data and a far larger seller, and argenx can bring an injected form before either drug is sold. At $1,250M the value is $6.89 a share. Range: $300M if payers do not pay for a healed biopsy, $2,500M or more with a clear effect on symptoms. Management speaks of a market well over $20B for both uses, and a secondary report gives $1.5B to $2B as Teva's hope for its own drug.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033.5,
+   "yearsToPeak": 7,
+   "loeYear": 2045.5,
+   "loeBasis": "Twelve years of US biologic exclusivity from an approval in mid-2033. The company says its ANB033 patents could protect the drug to June 2046, but all are pending: none is described as granted. At mid-2046: $6.42 a share. At 2041, the first-pass date: $5.72.",
+   "remainingDevCostUSDm": 375,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2 about 25%, the label the tracker's stage rule gives this trial; under the company's own label, Phase 1b, it would be about 10%, and the result sits between the two. Down, 14 points: the evidence is 32 patients followed for two weeks of gluten, the size of a Phase 1b; the endpoint is a biopsy measure under a gluten challenge, not health in daily life; no drug has been approved for celiac disease; the FDA's draft guidance of April 2022 for drugs added to the diet asks for at least 52 weeks against placebo with symptoms as the main endpoint (from a report of it; the document itself was not opened), and management says there is none for the prevention path, so the endpoint and length of the pivotal trials are not settled; healing, durability and long-term safety of blocking CD122 are unknown; and AMG 714, an earlier antibody against IL-15, did not beat placebo on the villus measure in a 64-patient challenge trial published in 2019. Up, 4 points: the trial was blinded and placebo-controlled, and the villus measure, the lymphocyte counts and symptoms all moved the right way; a second drug on the same target, FB102, met its goal in 126 patients over eight weeks. The result, 15%, sits below the 20% the tracker gives FB102, which has four times the patients and a longer challenge. Next event: cohort 2, 55% for a result that supports going on (management says it may not reach statistical significance); a good one would raise the odds to 27%. The risk that the money cannot be raised is in the spending and the raise, not in these odds. At two thirds of the odds (10%) the value is $5.90 a share and $2.26 after costs.",
+   "keyTrial": "Protocol ANB033-101 (ISRCTN16318446; the registry page would not open), Part 1b, against placebo 1:1. Cohort 1: 34 patients in the safety set (18 and 16), 32 completed (17 and 15); doses at weeks 0, 2 and 4, 6 g of gluten a day for 14 days, biopsy at week 6. Cohort 2: patients with a damaged lining (villus ratio 2.5 or less), no gluten challenge, biopsy at week 12.",
+   "efficacy": "Cohort 1, change to week 6, drug against placebo. Villus height to crypt depth ratio: -0.17 against -0.66, difference +0.49 (p=0.009). Lymphocytes in the gut lining: -1.20 against +18.83, difference -20.03 (p<0.001). The combined score (VCIEL): difference +3.33 (p=0.002). Symptoms were lower with statistical significance from day 1 to day 7 (moderate to severe ones to day 12); no p-values were given. Gut medicines were used by 6% against 47%. The drug prevented damage; it has not yet been shown to heal it. The biopsy was two weeks after the last dose, so nothing is known about how long the effect lasts.",
+   "safety": "Cohort 1: any adverse event 88.9% against 100% on placebo; moderate 16.7% against 75.0%; severe none against one patient; no serious events; none stopped the drug for an adverse event against one on placebo. Redness at the injection site 27.8% against 12.5%. In 80 healthy volunteers no dose-limiting toxicity. The drug lowers natural killer cells, so infections need watching in long trials.",
+   "evidenceGaps": "Not found: the actual size of cohort 2; the design, size and cost of the late-stage trial; effect sizes for FB102; a net price; cost of goods; a published sales forecast; registry pages for the ANB033 trials; whether FB102 has a form for injection under the skin. Not opened: the FDA's draft guidance itself (its web page and a report of it were read).",
+   "nextCatalyst": "Cohort 2 topline (healing at week 12), guided for the first quarter of 2027.",
+   "competition": "No drug is approved; a gluten-free diet is the only treatment, and in one centre 34% of adults had a healed lining after two years on it and 66% after five. FB102 (argenx, same target, infused in this trial): Phase 2 met its goal in 126 patients after an eight-week challenge (p=0.0176; effect size not disclosed); Phase 3 planned, no date. TEV-408 (Teva, IL-15): 50 patients, one dose, six-week challenge, villus difference 0.45 (95% CI 0.06 to 0.84). AMG 714 (Amgen, IL-15), the first antibody of that kind: in a trial of 64 patients with a ten-week challenge the villus ratio was no better than placebo (p=0.73 and p=0.34 for the two doses), though lymphocytes and diarrhoea were; published in 2019. GIA632 (Novartis, IL-15): Phase 1b. Amlitelimab (Sanofi): Phase 2, 229 patients. DONQ52 (Chugai): Phase 2, data after June 2027. ZED1227 (a pill; Dr. Falk and Takeda): Phase 2, 356 patients, primary completion August 2027. The challenges differ in length, so the results are not a ranking.",
+   "categoryName": "Celiac disease",
+   "categoryArea": "Gastroenterology",
+   "categoryComparators": "Gluten-free diet; FB102 (argenx; Phase 2 complete); TEV-408 (Teva; Phase 2); GIA632 (Novartis); amlitelimab (Sanofi; Phase 2); ZED1227 (Dr. Falk, Takeda; Phase 2)",
+   "risks": [
+    "Cohort 2 shows no healing of the gut lining",
+    "Regulators ask for long, large trials and proof on symptoms, not only on biopsy",
+    "argenx, with the same target and far more money, arrives first",
+    "Blocking CD122 for years raises infections or another safety problem",
+    "Insurers resist a costly injection for a disease managed by diet"
+   ],
+   "sources": [
+    {
+     "name": "First Tracks release: ANB033 celiac disease cohort 1 (8-K Exhibit 99.2)",
+     "date": "2026.10.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526419761/trax-ex99_2.htm"
+    },
+    {
+     "name": "First Tracks Q3 2026 results release (8-K Exhibit 99.1; dates of coming data)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445405/trax-ex99_1.htm"
+    },
+    {
+     "name": "First Tracks Q2 2026 results release (8-K Exhibit 99.1; runway, cohort 2 size)",
+     "date": "2026.08.12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526346908/trax-ex99_1.htm"
+    },
+    {
+     "name": "First Tracks Form S-1 (placement proceeds, drugs, patents, rivals, licences)",
+     "date": "2026.10.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526431033/d191573ds1.htm"
+    },
+    {
+     "name": "ISRCTN16318446 (ANB033 Phase 1; page would not open, read as a search extract)",
+     "date": "2026.12.24",
+     "url": "https://www.isrctn.com/ISRCTN16318446"
+    },
+    {
+     "name": "Investing.com transcript of a company conference talk (secondary; runway into the back half of 2029, prices, ANB101)",
+     "date": "2026.11.16",
+     "url": "https://za.investing.com/news/stock-market-news/first-tracks-biotherapeutics-at-jefferies-celiac-data-lifts-outlook-93CH-4578818"
+    },
+    {
+     "name": "Investing.com transcript of a company conference talk (secondary; what cohort 2 must show, FDA talks)",
+     "date": "2026.11.17",
+     "url": "https://www.investing.com/news/transcripts/first-tracks-biotherapeutics-at-ubs-celiac-data-lifts-profile-93CH-5032508"
+    },
+    {
+     "name": "Investing.com report on a company conference talk (secondary; symptomatic share, cohort 2 dosing)",
+     "date": "2026.12.01",
+     "url": "https://in.investing.com/news/stock-market-news/first-tracks-at-piper-sandler-conference-celiac-data-lifts-pipeline-93CH-5733428"
+    },
+    {
+     "name": "Prevalence of celiac disease in the United States, Am J Gastroenterol (PubMed)",
+     "date": "2012",
+     "url": "https://doi.org/10.1038/ajg.2012.219"
+    },
+    {
+     "name": "Less hidden celiac disease but increased gluten avoidance without a diagnosis in the USA, Mayo Clin Proc",
+     "date": "2016",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459670"
+    },
+    {
+     "name": "Mucosal recovery and mortality in adults with celiac disease, Am J Gastroenterol (PubMed)",
+     "date": "2010",
+     "url": "https://doi.org/10.1038/ajg.2010.10"
+    },
+    {
+     "name": "FDA draft guidance, Celiac Disease: Developing Drugs for Adjunctive Treatment to a Gluten-Free Diet (web page; docket FDA-2021-D-1238)",
+     "date": "2022.04.15",
+     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/celiac-disease-developing-drugs-adjunctive-treatment-gluten-free-diet"
+    },
+    {
+     "name": "RAPS report on the FDA draft guidance for celiac disease (secondary; 52 weeks, symptom endpoint)",
+     "date": "2022.04.18",
+     "url": "https://www.raps.org/resource/celiac-disease-fda-offers-guidance-on-drug-develop.html"
+    },
+    {
+     "name": "Safety and efficacy of AMG 714 in adults with coeliac disease exposed to gluten challenge, Lancet Gastroenterol Hepatol (PubMed)",
+     "date": "2019",
+     "url": "https://doi.org/10.1016/S2468-1253(19)30264-X"
+    },
+    {
+     "name": "argenx release: FB102 Phase 2 in celiac disease (GlobeNewswire; read as a search extract)",
+     "date": "2026.10.08",
+     "url": "https://www.globenewswire.com/news-release/2026/10/08/3376936/0/en/index.html"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06982963 (FB102 in celiac disease)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06982963"
+    },
+    {
+     "name": "HCPLive: TEV-408 meets its goal in celiac disease (secondary)",
+     "date": "2026.09.02",
+     "url": "https://www.hcplive.com/view/tev-408-meets-primary-endpoint-in-celiac-trial"
+    },
+    {
+     "name": "Takeda price notice for the Entyvio pen (read as a search extract)",
+     "date": "2026.06.22",
+     "url": "https://assets-dam.takeda.com/image/upload/LOC/en-us/home/corporate_responsibility/ethics_and_compliance/connecticut/Entyvio.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "First Tracks Q3 2026 Form 10-Q (balance sheet, costs, cover share count)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445430/trax-20260930.htm"
+  },
+  {
+   "name": "First Tracks Q3 2026 Form 10-Q, Centessa licence note",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445430/R35.htm"
+  },
+  {
+   "name": "First Tracks Q3 2026 Form 10-Q, Vanda milestones note",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445430/R36.htm"
+  },
+  {
+   "name": "First Tracks Q3 2026 Form 10-Q, options table",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445430/R46.htm"
+  },
+  {
+   "name": "First Tracks Q3 2026 Form 10-Q, stock units table",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445430/R48.htm"
+  },
+  {
+   "name": "First Tracks Q3 2026 Form 10-Q, research cost by programme",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445430/R57.htm"
+  },
+  {
+   "name": "First Tracks Q2 2026 Form 10-Q (first-half cash use)",
+   "date": "2026.08.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526346931/trax-20260630.htm"
+  },
+  {
+   "name": "First Tracks Form S-1 (placement proceeds, drugs, patents, rivals, licences)",
+   "date": "2026.10.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526431033/d191573ds1.htm"
+  },
+  {
+   "name": "First Tracks prospectus supplement 424B3 (reproduces the Q3 10-Q)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526447205/trax_424b3_supplement_no.htm"
+  },
+  {
+   "name": "First Tracks release: ANB033 celiac disease cohort 1 (8-K Exhibit 99.2)",
+   "date": "2026.10.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526419761/trax-ex99_2.htm"
+  },
+  {
+   "name": "First Tracks Q3 2026 results release (8-K Exhibit 99.1; dates of coming data)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526445405/trax-ex99_1.htm"
+  },
+  {
+   "name": "First Tracks Q2 2026 results release (8-K Exhibit 99.1; runway, cohort 2 size)",
+   "date": "2026.08.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526346908/trax-ex99_1.htm"
+  },
+  {
+   "name": "First Tracks Q1 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.05.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526224124/trax-ex99_1.htm"
+  },
+  {
+   "name": "First Tracks 8-K: private placement signed",
+   "date": "2026.10.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526422929/trax-20261015.htm"
+  },
+  {
+   "name": "First Tracks 8-K: private placement closed",
+   "date": "2026.10.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526426666/trax-20261019.htm"
+  },
+  {
+   "name": "First Tracks 8-K: separation from AnaptysBio (what went where)",
+   "date": "2026.04.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526164328/d78703d8k.htm"
+  },
+  {
+   "name": "First Tracks 8-K: board changes",
+   "date": "2026.12.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091349/000119312526501348/trax-20261216.htm"
+  },
+  {
+   "name": "Notice of proposed sale by a director (Form 144)",
+   "date": "2026.11.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1478916/000195004726011603/xsl144X01/primary_doc.xml"
+  },
+  {
+   "name": "AnaptysBio 8-K on the imsidolimab response letter (royalty stays with AnaptysBio)",
+   "date": "2026.12.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526495615/anab-20261214.htm"
+  },
+  {
+   "name": "Vanda release: FDA complete response letter for Quimilza",
+   "date": "2026.12.11",
+   "url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-receives-fda-complete-response-letter-for-quimilza-citing-third-party-manufacturing-issues-302964913.html"
+  },
+  {
+   "name": "argenx release: FB102 Phase 2 in celiac disease (GlobeNewswire; read as a search extract)",
+   "date": "2026.10.08",
+   "url": "https://www.globenewswire.com/news-release/2026/10/08/3376936/0/en/index.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06982963 (FB102 in celiac disease)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06982963"
+  },
+  {
+   "name": "argenx release: agreement to acquire Forte Biosciences (6-K)",
+   "date": "2026.07.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926086760/tm2621326d1_ex99-1.htm"
+  },
+  {
+   "name": "HCPLive: TEV-408 meets its goal in celiac disease (secondary)",
+   "date": "2026.09.02",
+   "url": "https://www.hcplive.com/view/tev-408-meets-primary-endpoint-in-celiac-trial"
+  },
+  {
+   "name": "Biogen release: litifilimab Phase 3 results (read as a search extract)",
+   "date": "2026.12.03",
+   "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+  },
+  {
+   "name": "AstraZeneca release: Tezspire Phase 3 in eosinophilic esophagitis (read as a search extract)",
+   "date": "2026.08.27",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/tezspire-positive-results-from-phase-iii-crossing-trial-eosinophilic-esophagitis.html"
+  },
+  {
+   "name": "Prevalence of celiac disease in the United States, Am J Gastroenterol (PubMed)",
+   "date": "2012",
+   "url": "https://doi.org/10.1038/ajg.2012.219"
+  },
+  {
+   "name": "Less hidden celiac disease but increased gluten avoidance without a diagnosis in the USA, Mayo Clin Proc",
+   "date": "2016",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459670"
+  },
+  {
+   "name": "Mucosal recovery and mortality in adults with celiac disease, Am J Gastroenterol (PubMed)",
+   "date": "2010",
+   "url": "https://doi.org/10.1038/ajg.2010.10"
+  },
+  {
+   "name": "FDA draft guidance, Celiac Disease: Developing Drugs for Adjunctive Treatment to a Gluten-Free Diet (web page; docket FDA-2021-D-1238)",
+   "date": "2022.04.15",
+   "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/celiac-disease-developing-drugs-adjunctive-treatment-gluten-free-diet"
+  },
+  {
+   "name": "RAPS report on the FDA draft guidance for celiac disease (secondary; 52 weeks, symptom endpoint)",
+   "date": "2022.04.18",
+   "url": "https://www.raps.org/resource/celiac-disease-fda-offers-guidance-on-drug-develop.html"
+  },
+  {
+   "name": "Safety and efficacy of AMG 714 in adults with coeliac disease exposed to gluten challenge, Lancet Gastroenterol Hepatol (PubMed)",
+   "date": "2019",
+   "url": "https://doi.org/10.1016/S2468-1253(19)30264-X"
+  },
+  {
+   "name": "Takeda price notice for the Entyvio pen (read as a search extract)",
+   "date": "2026.06.22",
+   "url": "https://assets-dam.takeda.com/image/upload/LOC/en-us/home/corporate_responsibility/ethics_and_compliance/connecticut/Entyvio.pdf"
+  },
+  {
+   "name": "ISRCTN16318446 (ANB033 Phase 1; page would not open, read as a search extract)",
+   "date": "2026.12.24",
+   "url": "https://www.isrctn.com/ISRCTN16318446"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06041269 (rosnilimab in rheumatoid arthritis)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06041269"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06127043 (rosnilimab in ulcerative colitis)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06127043"
+  },
+  {
+   "name": "Investing.com transcript of a company conference talk (secondary; runway into the back half of 2029, prices, ANB101)",
+   "date": "2026.11.16",
+   "url": "https://za.investing.com/news/stock-market-news/first-tracks-biotherapeutics-at-jefferies-celiac-data-lifts-outlook-93CH-4578818"
+  },
+  {
+   "name": "Investing.com transcript of a company conference talk (secondary; what cohort 2 must show, FDA talks)",
+   "date": "2026.11.17",
+   "url": "https://www.investing.com/news/transcripts/first-tracks-biotherapeutics-at-ubs-celiac-data-lifts-profile-93CH-5032508"
+  },
+  {
+   "name": "Investing.com report on a company conference talk (secondary; symptomatic share, cohort 2 dosing)",
+   "date": "2026.12.01",
+   "url": "https://in.investing.com/news/stock-market-news/first-tracks-at-piper-sandler-conference-celiac-data-lifts-pipeline-93CH-5733428"
+  },
+  {
+   "name": "Stocktwits: shares at a high after Forte vitiligo data (secondary)",
+   "date": "2026.07.10",
+   "url": "https://stocktwits.com/news-articles/markets/equity/trax-stock-hits-all-time-high-what-is-the-fbrx-connection/cZmrBF2R78O"
+  },
+  {
+   "name": "StockAnalysis forecast page (secondary; analyst targets)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/trax/forecast/"
+  },
+  {
+   "name": "Yahoo Finance daily closes for TRAX (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/TRAX?range=1y&interval=1d"
+  },
+  {
+   "name": "SEC EDGAR filing list for First Tracks, CIK 2091349",
+   "date": "2026.12.24",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002091349&owner=include&count=100&hidefilings=0"
+  }
+ ],
+ "researchNotes": "Researched on request on 24 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets), from SEC filings, company releases and ClinicalTrials.gov, and from a few pages opened by the writer. A separate source check the same day opened the main figures again; its corrections are taken in here. A second check of the record followed the same day; its paragraph is at the end. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12% because the company has no product sales, tax 21%, price $50.48, the 24 Dec 2026 close): ANB033 -$25.5M ($509.6M if approval were certain; present value of profits $767.6M, of which 15% is $115.1M; of development $258.0M, or $140.6M at the model's 54% weight, so the line is below zero), plus cash $343.3M and Vanda milestones $3.8M = equity $321.6M; $6.32 per diluted share (-87%). After costs $2.50 (-95%; spending with a present value of $675.8M, and the $795M raise counted as 125.8M new shares at $6.32, the model value, because the price is above it). Stress test $6.82 (-86%), which is the cash and the Vanda milestones alone, because that test gives nothing for a drug before Phase 3 and drops its cost with it, so here it is above the model value; stress test after costs $1.84 (-96%). What the market pays for. The diluted shares are worth $2,569M; less cash and the Vanda milestones the drugs are priced at $2,222M ($1,774M on basic shares). On the model ANB033 in celiac disease explains none of it (-$25.5M). A holder also pays for the spending the model leaves out ($675.8M), so the drugs have to be worth about $2,897M to support the price. Read as ANB033 in celiac disease alone, the price needs peak sales of about $20,500M at 15% odds, 21 times the figure used and about 410,000 US patients at $40,000; $11,500M at the 27% a good cohort 2 would support (about 230,000 US patients); $8,000M at 40%; and $3,200M with approval certain, 3.2 times the figure used (about 65,000). After costs it needs $26,400M at 15% and $14,700M at 27%. At the sales used no odds close the gap: approval certain gives $16.84. With peak sales of $2,500M no odds are enough; with $5,000M it takes 65%. Sensitivities (value per share, then after costs): ANB033 certain $16.84 and $9.95; failing, with its development spent at the model's weight, $4.06 and $1.32; odds 10% $5.90 and $2.26, 20% $6.75 and $2.74, 25% $7.17 and $2.99, 40% $8.44 and $3.78; peak sales halved $5.19 and $1.88, at the first draft's $1,250M $6.89 and $2.82, doubled $8.58 and $3.87, doubled at 40% odds $14.48 and $8.09, doubled with approval certain $31.92 and $23.00; launch two years later (2035.5, spending to 2037.5, raise $970M) $6.16 and $2.52 with exclusivity moving too, $5.98 and $2.42 with it fixed at 2045.5; one year earlier (mid-2032, the first draft's date; raise $710M) $6.43 and $2.55; Vanda milestones not counted $6.25 and $2.45, all $35.0M in full $6.93 and $2.85; exclusivity to 2041 $5.72 and $2.16, to mid-2046 $6.42 and $2.55; margin 40% $5.94 and $2.28, 60% $6.89 and $2.82; development $250M $7.24 and $3.04 (raise unchanged), $500M $5.40 and $2.35 (raise $920M); discount rate 10.5% (the commercial-stage rate) $6.68 and $2.50, 13.5% $6.05 and $2.51; yearly spending 20% higher ($148M, raise $1,010M) $2.47 after costs, 20% lower ($98M, raise $580M) $2.53; no raise -$6.96. If cohort 2 is good the model value is $7.36 ($3.11 after costs); if it is poor the engine gives $5.05, because it still charges $90.3M of development, at its lowest weight (35%); if the later trials were then not run at all the value would be about $6.62, the cash and the Vanda milestones less about $10M to finish the cohort. ANB033 is the only drug with a line, so 'every approval certain' is the same as ANB033 certain. What drives the result: the cash ($6.75 a share, more than the whole model value of $6.32), ANB033's odds and its peak sales; after costs, the yearly spending. What the model leaves out, so that the gap is read fairly. ANB033 in eosinophilic esophagitis (Phase 1b, 50 patients planned, no data; topline in the third quarter of 2027) and in vitiligo and one more use (Phase 2 due to start in the first half of 2027) have no line, while their cost is in the spending. If the first-pass row's rough line for them were added ($1,000M of sales at 10% odds) it would be worth $56.6M and the shares $7.43. FB102's positive vitiligo trial (July 2026) supports the target there; Teva's IL-15 antibody is already in a 1,020-patient trial and Rinvoq was approved in November 2026. ANB101 (BDCA2 antibody, licensed from Centessa with a low single-digit royalty and up to $10.0M of milestones owed) finished Phase 1a in August 2026; Biogen's litifilimab, on the same target, missed both Phase 3 trials in systemic lupus on 3 Dec 2026 and met its goal in cutaneous lupus (p=0.0001). First Tracks has not been found to comment since. Rosnilimab: in a 424-patient Phase 2b in rheumatoid arthritis the disease score fell by 2.06 to 2.12 against 1.69 on placebo, a small gap against a strong placebo response; it failed in ulcerative colitis (registry 132 patients, company release 136) in November 2025. The company seeks a partner or outside money for it; no signed deal, so no value. Shares in 2026 (daily closes, secondary source): $18.60 on 20 Apr, the day of the separation, when new shares were sold at $13.81; a low of $15.32 on 3 Jun; $20.77 on 8 Jul and $32.40 on 9 Jul (up 56%), when Forte Biosciences reported that FB102 worked in vitiligo; $42.03 on 27 Jul (up 18%), when argenx agreed to buy Forte for about $2.2B; back to $30.59 on 7 Oct; $34.05 on 12 Oct (up 7%) on cohort 1; $41.25 on 20 Oct (up 14%), the day after the placement at $32.75 closed; $49.13 on 24 Nov (up 12%; no company news was found and no reason is offered); $50.48 on 24 Dec. There were unexplained rises of 18% on 29 Apr and 19% on 4 Jun as well. The largest move came from a rival's data and another large one from that rival's takeover, not from the company's own results. How double counting was avoided: the October money is in the cash once and its shares in the count once; ANB033's outside celiac cost is in its development and nowhere else, while the company's own staff, the other uses of ANB033 and the other drugs are in the yearly spending; the Vanda milestones are in other assets only, and the royalty that stayed with AnaptysBio nowhere; one count of patients covers ANB033, FB102 and the IL-15 drugs. Development cost, my estimate because the company gives none: the end of cohort 2 and follow-up $10M; two late-stage trials with about 800 patients and biopsies at about $250,000 each $200M; long-term extension and safety numbers $60M; scaling up manufacture and an injector $60M; other human and animal studies $20M; filing $25M = $375M. The argenx record has $350M for FB102 and the first-pass row $450M. Launch: a late-stage start about the end of 2027 (guided for 2027, once regulators agree), two years to enrol, a year of treatment (the FDA's draft guidance asks for at least 52 weeks against placebo), results early in 2031, a first licence application in the second half of 2031 and a standard review: about the start of 2033 if nothing slips. Mid-2033 is entered, half a year later, because the design is not agreed. If a trial to choose the dose has to come first, the launch would be about mid-2035 (see the sensitivities). The first draft had mid-2032, which its own steps did not reach. The argenx record has FB102 at mid-2031. Differences from the tracker. First-pass row (25 Nov to 7 Dec 2026, one unchecked pass): $2,000M of celiac sales at 25% odds, 65% margin, launch 2031, exclusivity 2041, $450M of development; with that line in this record the value would be $14.16 ($7.85 after costs). The row based its sales on 300,000 patients at $7,000 a year; no support was found for either, and the company points to prices many times higher. It also had lines for eosinophilic esophagitis and vitiligo and for ANB101, which the tracker's rule for early drugs leaves out; $4M of debt that is a lease; 47M diluted shares (50.89M here); and quarterly cash use of $28M ($17.1M in the third quarter; the nine-month average is about $27M). It left out rosnilimab and the Vanda milestones. Its cash of $343M was right, but it is net of costs, not gross, and the 42.0M shares include the placement. argenx record: same disease, target, US patients, price and peak sales ($1,000M); this record gives ANB033 lower odds (15% against 20%), a lower margin (48% against 60%), a launch two years later and $25M more development. With argenx's inputs for FB102 ANB033 would give $8.32 a share. That record says its patient count had no source and it names no rivals; the survey and symptom figures and the list of rivals here could be carried over to it. Vanda record: the same $35.0M of milestones and the same 55% odds. It still says they are owed to AnaptysBio; since 20 Apr 2026 the milestones belong to First Tracks and only the royalty to AnaptysBio. It charges Vanda with the $5.0M for US approval and leaves the other $30.0M out of Vanda's costs; the EU and sales parts counted here are small ($1.1M and $1.3M before tax). Could not be confirmed from a primary source: the wording of the FDA's draft guidance (its web page was opened; the 52 weeks and the symptom endpoint are from a report of it), the runway into 2029, the ANB101 presentation in 2027, the symptomatic share and prices management quoted at conferences, the size of cohort 2, the registry entries for ANB033, argenx's and Biogen's releases beyond search extracts, the analyst targets, and the daily prices. Not found: the management discussion and risk sections of the 10-Q, the exact Centessa royalty, the hurdles of the performance units, purchase commitments, tax loss balances. SEC filings were read through a page tool that returns extracts, so wording should be checked before it is quoted. People are referred to by role. Second check, 24 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the tracker's argenx and Vanda records, PubMed and the FDA's guidance page). Two inputs of the ANB033 line changed, and the end year of the line's exclusivity, the yearly spending, its end year and the raise with them. Peak sales fell from $1,250M to $1,000M. The draft gave ANB033 25,000 US patients against the 20,000 the argenx record gives FB102, because ANB033 is already injected under the skin; but FB102 is ahead, has four times the trial data and a far larger seller, and argenx can bring an injected form before either drug is sold, so the two are set level at the same patients and price. Launch moved from mid-2032 to mid-2033, and with it exclusivity (2044.5 to 2045.5) and the end of the spending (2034.5 to 2035.5): the draft's own steps reach only about the start of 2033, the FDA's draft guidance of April 2022 asks for at least 52 weeks against placebo with symptoms as the main endpoint, and the design is not agreed. The yearly spending went from $125M to $123M, because its two one-off parts are spread over the longer period, and the raise, rebuilt on the same cash schedule, from $725M to $795M. With these changes ANB033's value moved from $12.4M to -$25.5M, the model value from $7.06 to $6.32 a share and the value after costs from $2.92 to $2.50; the stress test stayed at $6.82 and the stress test after costs moved from $1.87 to $1.84. With approval certain the value is $16.84 (the draft: $22.57). Kept after checking: cash of $343.3M ($155.627M plus $187.7M net; the S-1's $355.7M is not used) and no debt; 50.886M diluted shares (the 42,017,901 on the cover include the October placement; 5.73M for options by the treasury-stock method at $50.48; every stock and performance unit; no pre-funded warrants, since shares times price gives the gross proceeds of both placements); the Phase 2 label, which the tracker's stage rule gives a placebo-controlled trial with repeated dosing in patients, and the 15% odds, between the base rates for the company's label (10%) and the tracker's (25%) and below the 20% for FB102; the 48% margin, in line with the tracker's other self-sold immunology antibodies (US sales at 50% to 55% before royalties at Spyre, Oruka, Kymera and Upstream Bio); $375M of development, all outside cost and charged nowhere else; $3.8M for the Vanda milestones, rebuilt from the amounts in the 10-Q and the odds and dates of the Vanda record; the third of ANB033's outside cost given to eosinophilic esophagitis, which no filing splits (at one half the yearly spending would be about $6M higher); every catalyst date (the March 2027 date of the first annual report is an estimate, no date has been announced); both grades; and the read, Not cheap on closer look. Added to the text: the FDA's draft guidance, which the draft did not have (management's remark that there is no guidance is about the prevention path); the miss of AMG 714, the first IL-15 antibody, in 2019; the arithmetic behind the 1.0M diagnosed adults, checked against the survey paper; the Centessa terms beside the debt; and the value at two thirds of the odds. Could not be confirmed from a primary source in this check: the wording of the FDA's draft guidance; whether FB102 has an injected form; the price hurdles of the performance units; how ANB033's outside cost splits between its two trials; and the 10-Q's management discussion, risk factors and note on later events, which neither the fact-finders nor the checker could open.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model: the price is 8.0 times the model value of $6.32 a share, and that value is less than the cash ($6.75 a share). The shares have more than tripled from $15.32 on 3 Jun 2026. Two of the largest moves came when a rival's drug on the same target worked in vitiligo (9 Jul) and when argenx agreed to pay about $2.2B for that rival (27 Jul). At $50.48 the market pays about $2,222M for the drugs, about what argenx paid for the owner of FB102. On the model ANB033 in celiac disease does not cover its remaining development (-$25.5M). The rest of the price rests on a much larger celiac market than assumed here, on the wider uses of ANB033, which have no data, or on a takeover, which the model does not count.",
+  "marketFears": [
+   "Cohort 2 shows protection but not healing",
+   "argenx reaches the market first with the same target",
+   "The FDA asks for long trials with a proven effect on symptoms",
+   "Insurers resist a costly injection for a disease managed by diet"
+  ],
+  "closesGap": [
+   {
+    "event": "ANB033 celiac disease cohort 2 (healing), guided Q1 2027",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "ANB033 eosinophilic esophagitis Phase 1b, guided Q3 2027",
+    "date": "2027-09-30"
+   },
+   {
+    "event": "Late-stage celiac trial starts with an agreed design (guided for 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "If ANB033 fails in celiac disease the model value is $4.06 a share before costs and $1.32 after them; cash is $6.75 a share.",
+   "A good cohort 2 lifts the model value only to $7.36, far short of the price.",
+   "Approval certain at the sales used here gives $16.84, 33% of the price; the price needs $3,200M a year even then.",
+   "The price moves with rivals: a setback for FB102 would hit a drug with the same target.",
+   "Spending outside the celiac programme has a present value of $675.8M, more than the cash."
+  ],
+  "financing": "Pro forma cash $343.3M, no debt. Raised in 2026: about $74.8M net at the separation, at $13.81 a share, and $187.7M net in October at $32.75. The last runway in a company document (into the second quarter of 2028) is from before the October money. On this record's schedule, which charges the late-stage trials evenly, the cash lasts to about February 2029, before those trials report, and the company needs about $795M more by mid-2035. The model counts those shares at its own value, which makes 125.8M of them; at today's price it would take 15.7M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $6.32 a share against $50.48 (-87%). After $123M a year of other spending and a $795M raise it is $2.50 (-95%); the stress test gives $6.82 (-86%), and $1.84 with the costs as well. Even with approval certain the value is $16.84, 33% of the price. The data are good for their size, but the price already assumes likely approval in a market several times larger than the one used here, or success in uses that have no data yet."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ANB033, CD122 antibody, celiac disease",
+  "reason": "One 32-patient trial supports ANB033. If it works it would be among the first drugs for a common lifelong disease, with no royalty found and biologic exclusivity to about 2045 or patents to 2046 if they are granted. But healing, durability and long-term safety are untested, no drug has yet met a regulator's bar, and a rival on the same target is ahead. The other drugs wait for a partner or a decision.",
+  "exclusivityThrough": "2045",
+  "threats": [
+   "argenx's FB102 on the same target",
+   "IL-15 antibodies from Teva and Novartis, and a pill (ZED1227)",
+   "ANB033's patents are all still pending"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-24",
+  "checked": true,
+  "annualUSDm": 123,
+  "annualBasis": "From the Q3 2026 accounts, times four. General and administrative cost $8.998M a quarter = $36.0M. The company's own research staff and other internal research $11.598M = $46.4M. Outside research on ANB101 and on no named drug $0.170M and $2.932M = $12.4M. ANB033's outside cost was $9.158M; about a third of it, my estimate, is eosinophilic esophagitis, which has no line = $12.2M; the celiac part is in the drug line. That is $107M a year. Added, my estimates: the two Phase 2 trials due to start in the first half of 2027, about $60M over the 8.6 years = $7M a year; and preparing to sell before a mid-2033 launch, about $75M = $9M a year. Total $123M. Stock pay of $8.9M a quarter ($35.6M a year) is in it; without it the value after costs is $3.60. Not included: a Phase 3 of ANB033 outside celiac disease, any further rosnilimab trial, or interest on the cash ($1.5M in the quarter).",
+  "untilYear": 2035.5,
+  "untilBasis": "ANB033 in celiac disease is modelled to launch at 2033.5, and the tracker charges these costs to two years after the lead drug's launch: 2035.5, 8.6 years from the valuation date.",
+  "raiseUSDm": 795,
+  "raiseBasis": "From 30 Sep 2026 to 2035.5 is 8.75 years. Yearly spending in cash $87.4M ($123M less $35.6M of stock pay) x 8.75 = about $765M, plus $375M of ANB033 development not weighted by odds = $1,140M, against $343.3M of cash: short by about $795M. On an even spread (about $56M a year of development to launch) the cash lasts 2.4 years, to about February 2029. That is earlier than the back half of 2029 that management gave at a conference (secondary), which may not include all of the late-stage trials. Not credited: interest, the Vanda milestones, sales in the first two years, a partner's money. The new shares are counted at $6.32, the model value, because the price is above it: 125.8M of them. At the share price it would take 15.7M.",
+  "_checkNote": "Changed by the second check of 24 Dec 2026: the yearly figure from $125M to $123M, the end year from 2034.5 to 2035.5 and the raise from $725M to $795M, all because the launch moved a year later. The yearly figure was rebuilt from the third-quarter lines that an independent checker confirmed at the source the same day: (8.998 + 11.598 + 0.170 + 2.932 + 9.158 / 3) x 4 = $107.0M, plus $60M and $75M of one-off costs over 8.6 years ($15.7M a year) = $122.7M. Nothing sits in two places: two thirds of ANB033's outside cost ($24.4M a year at the third-quarter rate) is left to the drug line's $375M, and the staff, the other uses of ANB033 and the other drugs are here. The figure is a little below the third quarter's whole operating cost at a yearly rate ($131.4M). It is nearly twice the quarter's cash use at a yearly rate ($68.2M) because $35.6M of it is stock pay, which uses no cash, and because timing held the quarter's cash use down (the nine-month rate is $108.7M a year). The raise: ($123M - $35.6M) x 8.75 years = $765M, plus $375M, less $343.3M = $796M, entered as $795M. Not confirmed: how ANB033's outside cost splits between celiac disease and eosinophilic esophagitis; no filing gives it, and at one half the yearly figure would be about $6M higher."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-24",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "anb033-celiac-disease",
+  "drug": "ANB033",
+  "indication": "Celiac disease",
+  "evidence": "A blinded, placebo-controlled cohort of 32 patients over a two-week gluten challenge: villus ratio difference +0.49 (p=0.009), lymphocytes in the lining -20.03 (p<0.001), fewer symptoms in the first week, no serious adverse events. Small, short and on a biopsy measure.",
+  "vsStandard": "No drug is approved; the diet is the only treatment. FB102, on the same target, met its goal in 126 patients over eight weeks; Teva's IL-15 antibody showed a difference of 0.45 after six. The trials cannot be ranked against each other.",
+  "mechanism": "IL-15 drives the T cells that damage the gut lining. Three drugs that block its signal, two through CD122, have now protected the lining in placebo-controlled trials; the first IL-15 antibody, AMG 714, did not in a trial published in 2019. None has been approved.",
+  "path": "Cohort 2 (healing) in the first quarter of 2027, then a late-stage trial in 2027 if regulators agree a design; launch about mid-2033 (my estimate).",
+  "risk": "Protection against a short gluten load may not become better health for people on a gluten-free diet, which is what a regulator and an insurer will ask for.",
+  "provesIt": {
+   "event": "Late-stage trial results in celiac disease (my estimate: first half of 2031)",
+   "date": "2031-06-30"
+  }
+ }
+}

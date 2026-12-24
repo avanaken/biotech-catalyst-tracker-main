@@ -1584,7 +1584,7 @@ window.BT.ai = {
      "url": "https://stockanalysis.com/stocks/anro/"
     }
    ],
-   "model": "firstpass",
+   "model": "full",
    "quick": null,
    "quickNote": "",
    "rank": 17

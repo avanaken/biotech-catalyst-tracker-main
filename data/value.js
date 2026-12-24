@@ -6119,7 +6119,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/bioa/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": {
     "rank": 20,
     "picked": false,
@@ -16988,7 +16988,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/coag/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -19305,7 +19305,7 @@ window.BT.value = {
      "url": "https://app.artemis.xyz"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -19958,7 +19958,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/trax/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null

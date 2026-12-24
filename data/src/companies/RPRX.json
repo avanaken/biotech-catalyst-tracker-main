@@ -1,0 +1,1770 @@
+{
+ "ticker": "RPRX",
+ "name": "Royalty Pharma plc",
+ "exchange": "NasdaqGS",
+ "hq": "New York, New York, USA",
+ "website": "https://www.royaltypharma.com",
+ "status": "independent",
+ "statusNote": "No offer for the company was seen in the pages read. It bought its outside manager on 16 May 2025.",
+ "profile": "profitable_commercial",
+ "oneLiner": "Royalty Pharma buys royalties on other companies' drugs: more than 35 approved products, led by the cystic fibrosis medicines of Vertex, and 15 drugs still in trials or under review; it makes and sells nothing itself.",
+ "whyOnList": "Added on request on 24 Dec 2026. At $67.37 the market value is $38.6B on 573.6M shares. With debt, less cash and loans held, the market pays $47.5B for the royalties. The tracker values only the royalties the company owns today, at a 9% discount rate and with the 21% tax it applies to every company, and gives nothing for deals not yet made. On that footing they are worth $20.3B and the shares $19.83 (-70.6%), or $15.89 after costs. The company books no income tax: with no tax the same model gives $29.34 a share, $25.41 after costs. The company's own fair value for the royalties is $24.7B before the part that belongs to older investors. On either footing the rest of the price is for deals not yet made.",
+ "therapeuticAreas": [
+  "Royalties",
+  "Rare disease",
+  "Immunology",
+  "Oncology",
+  "Neurology"
+ ],
+ "market": {
+  "price": 67.37,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 38643.8,
+  "sharesBasicM": 573.605,
+  "sharesDilutedM": 573.605,
+  "sharesNote": "445,265,805 Class A plus 128,339,498 Class B shares at 30 Oct 2026 (10-Q cover) = 573.605M. Class B stands for interests in the operating company that swap one for one into Class A, so both are counted and no minority share is taken off. The Class E interests given to the former manager's owners appear to be inside the Class B count: the ownership split in the filing (78%, 18%, 4%) fits only that way; the filing does not say so. The company's own diluted average for Q3 is 557.0M: it leaves out about 18M Class E interests not yet vested. No option table was found; stock units add about 0.3M and are left out. Buybacks count only as completed (3.5M shares for $183M in nine months of 2026). Awards that staff and the founder earn on deal profits are settled about half in new Class A shares; those are issued at settlement and are not in this count: the $774.4M booked for the staff's awards is in debt.",
+  "cashUSDm": 263.7,
+  "cashDate": "2026-09-30",
+  "cashNote": "$513.7M at 30 Sep 2026 less the $250.0M lent to Revolution Medicines in October 2026; the loan is in other assets. The dividend of $0.235 a share paid on 10 Dec 2026 is not taken off, and receipts since September (guidance implies $912M to $962M for Q4) are not added: every record stands on the reported balance sheet. Not taken off either: $71.1M of distributions payable to minority holders at 30 Sep 2026, which is working capital, as is the quarter of royalties earned and not yet received.",
+  "debtUSDm": 10282.9,
+  "debtNote": "Notes at face value $8,800M (3.75% on average, due 2027 to 2055), plus $708.5M of firm sums still owed: JNJ-4804 funding $375.0M (to Q1 2028), TEV-'408 funding $58.5M, cliramitug $125M (Q1 2027), Mimrylo $50M (about August 2027) and a last Trelegy milestone of $100M (likely in Q1 2027). They are not discounted. Added too: $774.4M that the company books for awards its staff have already earned on deals already made. The awards are 20% of the profit on each two-year group of deals and are settled in about equal parts of cash and new Class A shares (10-Q). The new shares are issued only at settlement, so they are not in the 573.6M and nothing is counted twice; the share part is counted at its dollar value, because the tracker never counts new shares at more than the model value. Without the $774.4M the value is $21.18 a share. Not counted, because no filing sizes them: the founder's own part of the same awards ($29.6M of the $62.5M earned in nine months of 2026). The $140.8M still to be expensed on the staff's awards is covered by the yearly cost. The $1.8B credit line is undrawn. Left out: sums that depend on success, which sit in the line they buy; and up to $500M of royalty funding and $500M of loans that Revolution Medicines may call. The notes had a fair value of $7.4B at 30 September because their interest is low; at that figure the value is $22.27 a share.",
+  "quarterlyOpexUSDm": 150.1,
+  "runwayGuidance": "Profitable. Operations brought in $2,132.8M in nine months of 2026. 2026 guidance (4 Nov 2026): Portfolio Receipts of $3,500M to $3,550M, operating costs of 5.5% to 6.0% of them, interest paid of $350M to $360M. No guidance for 2027 was found. Target for 2030: at least $4.7B. The 10-K says resources are enough for the foreseeable future; the wording in the 10-Q could not be read. Quarterly costs are general and administrative costs, $105.1M of them stock compensation.",
+  "ltmRevenueUSDm": 2616.8
+ },
+ "otherAssetsUSDm": 1136.5,
+ "otherAssetsNote": "Loans and holdings that no line covers. The loan to Revolution Medicines, $250.0M at face (funded October 2026; SOFR plus 5.75%; nothing suggests it is impaired). Funding to Cytokinetics at its filed fair value, $381.2M, less the $29.2M liability for what may still be drawn: it is repaid at 1.9 times over 34 quarters, and the omecamtiv part comes back even if the trial fails. This funding is separate from the royalties on Cytokinetics' drugs: the 4.5% on aficamten has two lines of its own, and the 5.5% on omecamtiv is named in the notes and not valued. The Ziihera note, $258.2M, the sum at which Zymeworks carries it (repaid from 30% of the Ziihera royalties up to $412.5M or $481.3M). Listed shares, $196.3M at 30 Sep 2026. Teva's repayment of $100M over five years after the approval of Weltruza in October 2026, about $80M today at 9% (terms from a search extract). Total $1,137M; without all of it $17.85 a share. Not added: equity-method holdings of $262.3M, whose payments are already inside receipts; goodwill; tax items. The company books no income tax, so it reports no tax losses of value to it.",
+ "thesis": {
+  "bull": [
+   "Receipts grow without research or sales forces: $2,588M in nine months of 2026, up 9%, and guidance was raised in November.",
+   "Tremfya (+61% in Q3), Voranigo (+65%) and Imdelltra are growing fast; Imdelltra cut the risk of death by 58% in first-line maintenance.",
+   "A win against Vertex would double the rate on Alyftrek.",
+   "No income tax is booked. The engine takes 21%; at zero the value is $29.34 a share."
+  ],
+  "bear": [
+   "The price needs more than the portfolio: the market pays $47.5B, the model finds $20.3B.",
+   "Large royalties end soon: Xtandi in 2027 to 2028, Trelegy in 2029 to 2030, Tremfya in 2031 to 2032. Approved products pay $3,790M in 2030 and $2,359M in 2035 in the model.",
+   "Vertex pays 4% on Alyftrek against slightly over 9% on Trikafta, and patients are moving.",
+   "Three drugs in trials failed in 2026: ampreloxetine, pelacarsen ($150.4M written off) and litifilimab in systemic lupus."
+  ],
+  "keyDebate": "Whether new deals can earn enough to fill the price. On $2.5B of new deals a year for 15 years, the price needs each dollar spent to be worth about $2.4, a return near 35% a year. The tracker values only what the company owns today."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "1 Jan 2027",
+   "certainty": "fixed",
+   "event": "Medicare prices start for Trelegy (-73% from list) and Xtandi (-48%)",
+   "assetId": "trelegy",
+   "type": "Other",
+   "importance": "medium",
+   "winLooksLike": "Net sales fall much less than the list-price cut, because rebates were already large.",
+   "sourceUrl": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Q1 2027",
+   "certainty": "guided",
+   "event": "Payments of $125M for cliramitug and, if 2026 Trelegy sales reached about $3.5B, $100M",
+   "assetId": "cliramitug",
+   "type": "Financing",
+   "importance": "low",
+   "winLooksLike": "Both are already counted as owed here.",
+   "sourceUrl": "https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/"
+  },
+  {
+   "date": "2027-02-10",
+   "windowEnd": "2027-02-24",
+   "dateLabel": "Mid-February 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter 2026 results and first guidance for 2027",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "high",
+   "winLooksLike": "2026 receipts at or above $3,550M and growth guided for 2027. The model has a small fall.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000026/rprx-20260930rpplcpressxre.htm"
+  },
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Late Q1 2027",
+   "certainty": "guided",
+   "event": "FDA decision on ecopipam in Tourette syndrome (Teva)",
+   "assetId": "",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 85,
+   "winLooksLike": "Approval; the royalty is 6% to 10%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000026/rprx-20260930rpplcpressxre.htm"
+  },
+  {
+   "date": "2027-04-23",
+   "windowEnd": "2027-04-23",
+   "dateLabel": "23 Apr 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on deucrictibant for attacks of hereditary angioedema (Pharvaris)",
+   "assetId": "",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 90,
+   "winLooksLike": "Approval; the royalty is small.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000026/rprx-20260930rpplcpressxre.htm"
+  },
+  {
+   "date": "2027-05-27",
+   "windowEnd": "2027-05-27",
+   "dateLabel": "27 May 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on obexelimab in IgG4-related disease (Zenas); approval costs Royalty Pharma $75M",
+   "assetId": "",
+   "type": "FDA decision",
+   "importance": "low",
+   "posPct": 88,
+   "winLooksLike": "Approval; the royalty is 5.5%.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000026/rprx-20260930rpplcpressxre.htm"
+  },
+  {
+   "date": "2027-05-06",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "From May 2027",
+   "certainty": "guided",
+   "event": "FREXALT Phase 3 results: frexalimab in relapsing multiple sclerosis",
+   "assetId": "frexalimab",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "Fewer relapses than teriflunomide, with no clotting signal.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06141473"
+  },
+  {
+   "date": "2027-06-01",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "About mid-2027 (press reports only)",
+   "certainty": "estimated",
+   "event": "Arbitration result on the Alyftrek royalty: about 4% or about 8%",
+   "assetId": "cf-alyftrek",
+   "type": "Other",
+   "importance": "high",
+   "winLooksLike": "The panel backs about 8%: $22.93 a share in the model, against $19.83.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/R21.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027",
+   "certainty": "guided",
+   "event": "RASolve 301 results: daraxonrasib in lung cancer",
+   "assetId": "rasonque",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 70,
+   "winLooksLike": "Longer life than docetaxel. The tiers limit what it adds here.",
+   "sourceUrl": "https://www.royaltypharma.com/news/royalty-pharma-and-revolution-medicines-enter-into-funding-agreements-for-up-to-2-billion/"
+  },
+  {
+   "date": "2027-01-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (the company; the registry lists May 2029 for the add-on trial)",
+   "certainty": "guided",
+   "event": "Seltorexant pivotal data in depression with insomnia (J&J)",
+   "assetId": "",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "A clear gain when added to an antidepressant.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+  },
+  {
+   "date": "2027-09-01",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "September 2027",
+   "certainty": "fixed",
+   "event": "$1,000M of 1.75% notes fall due",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "low",
+   "winLooksLike": "Repaid from receipts or replaced; at 5.2% the interest would rise by about $34M a year.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R35.htm"
+  },
+  {
+   "date": "2027-10-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (the tracker's Cytokinetics record's estimate)",
+   "certainty": "estimated",
+   "event": "FDA decision on aficamten in non-obstructive hypertrophic cardiomyopathy (Cytokinetics)",
+   "assetId": "aficamten-nhcm",
+   "type": "FDA decision",
+   "importance": "medium",
+   "posPct": 80,
+   "winLooksLike": "Approval for patients with symptoms, with no new limit beyond the existing warning.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+  },
+  {
+   "date": "2027-12-06",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (registry: 6 Dec 2027)",
+   "certainty": "guided",
+   "event": "DepleTTR-CM Phase 3 results: cliramitug",
+   "assetId": "cliramitug",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 48,
+   "winLooksLike": "Fewer deaths and heart events on top of standard care.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06183931"
+  },
+  {
+   "date": "2028-02-14",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "First half of 2028",
+   "certainty": "guided",
+   "event": "TRONTIER 1 and 2 Phase 3 results: trontinemab in Alzheimer's disease",
+   "assetId": "trontinemab",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "Slower decline than placebo in both trials.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07169578"
+  },
+  {
+   "date": "2028-03-31",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (registry: 31 Mar 2028)",
+   "certainty": "estimated",
+   "event": "OCEAN(a)-Outcomes results: olpasiran",
+   "assetId": "olpasiran",
+   "type": "Phase 3 readout",
+   "importance": "medium",
+   "posPct": 35,
+   "winLooksLike": "Fewer heart events than placebo, where pelacarsen failed.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT05581303"
+  },
+  {
+   "date": "2028-06-12",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "Second half of 2028 (registry)",
+   "certainty": "estimated",
+   "event": "DUET ENCORE Phase 3 results: JNJ-4804",
+   "assetId": "jnj-4804",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "A clear gain over guselkumab.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07577843"
+  }
+ ],
+ "assets": [
+  {
+   "id": "cf-trikafta",
+   "drug": "elexacaftor, tezacaftor and ivacaftor, with the older ivacaftor medicines (royalty)",
+   "brand": "Trikafta, Kaftrio, Symdeko, Orkambi, Kalydeco",
+   "codes": "VX-445",
+   "indication": "Cystic fibrosis",
+   "modality": "oral small molecule",
+   "target": "CFTR protein",
+   "mechanism": "Pills that repair the faulty salt channel in cystic fibrosis. Vertex sells them; Royalty Pharma is paid a share of sales.",
+   "stage": "Approved",
+   "stageDetail": "Approved in 2019. Trikafta sold $2,436.9M in Q3 2026 (-8%) and the older medicines $130.5M (-6%), as patients move to Alyftrek.",
+   "designations": "Not gathered.",
+   "rights": "A perpetual royalty from the Cystic Fibrosis Foundation deals. Royalty Pharma keeps 86.8%; older investors have the rest.",
+   "econType": "royalty",
+   "netMarginPct": 8.13,
+   "econNote": "8.13% of sales. The company says \"slightly over 9%\" on Trikafta; it keeps 86.8%. The rate steps up through each calendar year, so it is measured over four quarters. Receipts of $923M from the fourth quarter of 2025 to the third of 2026 were paid on the $12,272M sold in the four quarters to June 2026; Alyftrek's $1,625M at 3.47% explains $56M, and the other $867M is 8.14% of the $10,647M of Trikafta and the older medicines. Calendar 2025 gives 8.13% the same way, and so does Vertex's own royalty cost (9.33% on Trikafta and about 10% on the older medicines, in the tracker's Vertex record, x 86.8%). The first draft had 7.94%, fitted to three quarters that leave out a high-rate one. One caution: the contract's tiers were not read. If they are counted on Trikafta's own yearly sales, the average rate falls as patients move to Alyftrek, to about 7.5% at $5,250M on the rates of the first two quarters of 2025 (my arithmetic). At 7.5% from the start the value is $19.42 a share. The flat rate is kept because management's own figure for 2030, about $800M if it loses, is close to the $825M these two lines pay. No cost is set against it: Royalty Pharma makes and sells nothing.",
+   "peakSalesUSDm": 5250,
+   "peakSalesBasis": "End-market sales, on the path of the tracker's Vertex record, reviewed the same day: $10,270M today (the third quarter of 2026 x 4: Trikafta $2,436.9M and the older medicines $130.5M), falling in a straight line to $5,250M by 2031 as patients move to Alyftrek; then level to the patents. Patients stay in one franchise: a patient counted here is not in the Alyftrek line. The first draft had $10,220M falling to $5,000M.",
+   "currentAnnualSalesUSDm": 10270,
+   "launchYear": 2019.8,
+   "yearsToPeak": 11.2,
+   "loeYear": 2037.5,
+   "loeBasis": "Vertex gives 2037 as the basic patent year in the US and Europe; I use the middle of that year. The contract is perpetual and Royalty Pharma expects the franchise to pay to 2039 to 2041. With the end three years later the line is worth $3,369M, three years earlier $2,598M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "Complete.",
+   "efficacy": "The standard of care; about 95% of US patients can take a Vertex medicine.",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The exact rate and the rates on the older medicines.",
+   "nextCatalyst": "Vertex Q4 results, February 2027.",
+   "competition": "Alyftrek, from the same company. The nearest rival, SION-719 from Sionna, failed a Phase 2a in August 2026.",
+   "categoryName": "Cystic fibrosis",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Alyftrek (Vertex), SION-451 (Sionna)",
+   "risks": [
+    "A faster switch to Alyftrek at a lower rate",
+    "Generics in 2037 that also take Alyftrek patients"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Vertex 10-K for 2025 (patent years)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+    },
+    {
+     "name": "Royalty Pharma pre-quarterly communication (rates and tiers)",
+     "date": "2026.09.30",
+     "url": "https://www.royaltypharma.com/wp-content/uploads/2026/09/RPRX_Pre-Quarterly-2026-Q3vFinal-1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cf-alyftrek",
+   "drug": "vanzacaftor, tezacaftor and deutivacaftor (royalty)",
+   "brand": "Alyftrek",
+   "codes": "VX-121",
+   "indication": "Cystic fibrosis",
+   "modality": "oral small molecule",
+   "target": "CFTR protein",
+   "mechanism": "A once-daily successor to Trikafta. Vertex sells it and pays about 4% of sales; Royalty Pharma claims about 8%.",
+   "stage": "Approved",
+   "stageDetail": "Approved in December 2024. Sales $424.4M, $573.6M and $705.8M in the first three quarters of 2026. Reimbursed in 32 countries.",
+   "designations": "Not gathered.",
+   "rights": "In arbitration since 10 Oct 2025. Royalty Pharma says deutivacaftor is ivacaftor and carries a royalty; Vertex pays only on tezacaftor and has booked no material loss.",
+   "econType": "royalty",
+   "netMarginPct": 3.47,
+   "econNote": "3.47% = the 4% that Vertex pays x the 86.8% kept. At the claimed 8% (6.94% kept) the value is $22.93 a share. Unpaid sums to date would add about $87M before interest (4 points of about $2.5B of sales x 86.8%), or $0.15 a share. No cost is set against it: Royalty Pharma makes and sells nothing.",
+   "peakSalesUSDm": 9850,
+   "peakSalesBasis": "End-market sales, on the path of the tracker's Vertex record: start $705.8M x 4 = $2,823M; peak $9,850M in 2031, 65% of a franchise of $15.1B. The franchise grew 8% in Q3 2026 and grows 2.9% a year to 2031 in that record (about 7,000 more patients, and 1.7% a year from price and longer use). The first draft had $10,000M.",
+   "currentAnnualSalesUSDm": 2823,
+   "launchYear": 2024.97,
+   "yearsToPeak": 6.03,
+   "loeYear": 2039.5,
+   "loeBasis": "Vertex gives 2039 as the basic patent year; I use the middle of that year. Royalty Pharma expects payment to 2039 to 2041. With the end three years later the line is worth $2,004M, three years earlier $1,485M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "SKYLINE 102 and 103, complete.",
+   "efficacy": "As good as Trikafta on lung function, with one dose a day and lower sweat chloride.",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The date and the result of the arbitration. Mid-2027 rests on press reports of the May 2026 call.",
+   "nextCatalyst": "Arbitration result, about mid-2027.",
+   "competition": "Trikafta, from the same company.",
+   "categoryName": "Cystic fibrosis",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Trikafta (Vertex), SION-451 (Sionna)",
+   "risks": [
+    "The arbitration is lost, which is the base case",
+    "Generic Trikafta from 2037"
+   ],
+   "sources": [
+    {
+     "name": "Vertex 10-Q note on the arbitration",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/R21.htm"
+    },
+    {
+     "name": "Vertex Q3 2026 results release",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "Vertex 10-K for 2025 (patent years)",
+     "date": "2026.02.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "trelegy",
+   "drug": "fluticasone, umeclidinium and vilanterol (royalty)",
+   "brand": "Trelegy Ellipta",
+   "codes": "",
+   "indication": "COPD and asthma",
+   "modality": "inhaled small molecule",
+   "target": "Three inhaled drug classes",
+   "mechanism": "One inhaler with three medicines. GSK sells it.",
+   "stage": "Approved",
+   "stageDetail": "On the market since 2017. Q3 2026 sales GBP 787M (+8%); nine months GBP 2,208M (search extract).",
+   "designations": "Not gathered.",
+   "rights": "85% of the royalty goes back to GSK on sales outside the US after 30 Jun 2029 and in the US after 31 Dec 2030.",
+   "econType": "royalty",
+   "netMarginPct": 8.67,
+   "econNote": "Tiers of 6.5% to $750M, 8% to $1.25B, 9% to $2.25B and 10% above; all kept. The input, 8.67%, is the flat rate that has the same present value as the tiers on this sales path. A last $100M is owed to Theravance's successor in the right (the tracker's Zymeworks record expects to receive it) if 2026 sales reach about $3.5B, which is likely; it is in debt, not here.",
+   "peakSalesUSDm": 3400,
+   "peakSalesBasis": "End-market sales, $3,950M in 2026 (Q1 $873M, Q2 $1,031M, then my conversion). Falling to $3,400M: Medicare pays $175 for 30 days from 1 Jan 2027, 73% below the 2024 list price, though rebates already took part of that.",
+   "currentAnnualSalesUSDm": 3950,
+   "launchYear": 2017.7,
+   "yearsToPeak": 9.8,
+   "loeYear": 2030.1,
+   "loeBasis": "The contract path: a third of sales outside the US pays in full to mid-2029, two thirds in the US to the end of 2030, and 15% of the royalty goes on, which I stop at the end of 2032. The input (2030.1) is set so that the line is worth what the contract path is worth, because the engine lets sales fade after its end date and a royalty that stops does not fade. Listed patents run to about November 2030 and a generic maker has filed a challenge. With the contract end three years later the line is worth $1,229M, three years earlier $251M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "Complete.",
+   "efficacy": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The US share of sales; what the Medicare price does to net sales.",
+   "nextCatalyst": "GSK full-year results, February 2027.",
+   "competition": "Breztri (AstraZeneca); Dupixent in COPD.",
+   "categoryName": "COPD maintenance",
+   "categoryArea": "Respiratory",
+   "categoryComparators": "Breztri (AstraZeneca), Dupixent, Ohtuvayre",
+   "risks": [
+    "Medicare price from 2027",
+    "Generic challenge"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "CMS: negotiated Medicare prices for 2027",
+     "date": "2025.11",
+     "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf"
+    },
+    {
+     "name": "Theravance Q1 2026 results release (Trelegy milestone)",
+     "date": "2026.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001583107/000110465926056733/tm2613884d1_ex99-1.htm"
+    },
+    {
+     "name": "Royalty Pharma Q3 2026 results release",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000026/rprx-20260930rpplcpressxre.htm"
+    }
+   ]
+  },
+  {
+   "id": "tysabri",
+   "drug": "natalizumab (royalty)",
+   "brand": "Tysabri",
+   "codes": "",
+   "indication": "Multiple sclerosis and Crohn's disease",
+   "modality": "monoclonal antibody",
+   "target": "Alpha-4 integrin",
+   "mechanism": "An antibody that keeps immune cells out of the brain. Biogen sells it.",
+   "stage": "Approved",
+   "stageDetail": "On the market since 2004. Q3 2026 sales $437.1M.",
+   "designations": "Not gathered.",
+   "rights": "A perpetual royalty; Royalty Pharma keeps 82.4%.",
+   "econType": "royalty",
+   "netMarginPct": 14.8,
+   "econNote": "14.8% = 18% on sales to $2B x the 82.4% kept. The 25% tier above $2B is out of reach. No cost is set against it: Royalty Pharma makes and sells nothing.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "End-market sales, $1,760M in 2026 (nine months $1,329.4M, helped by US pricing adjustments that may not repeat), falling to $1,000M by 2033. A copy, Tyruko, is sold in Europe since 2023 and in the US since November 2025.",
+   "currentAnnualSalesUSDm": 1760,
+   "launchYear": 2006.5,
+   "yearsToPeak": 26.5,
+   "loeYear": 2035,
+   "loeBasis": "The contract has no end. Royalty Pharma's books stop in 2035 and I let sales fade from there. The loss to biosimilars before that is in the sales path. With the end three years later the line is worth $1,170M, three years earlier $886M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "Complete.",
+   "efficacy": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The US share of Tyruko.",
+   "nextCatalyst": "Trial set for 26 Apr 2027, Biogen against Sandoz (search extract).",
+   "competition": "Tyruko (Sandoz); Ocrevus, Kesimpta, Briumvi.",
+   "categoryName": "Relapsing multiple sclerosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Ocrevus, Kesimpta, Briumvi, Tyruko",
+   "risks": [
+    "Faster loss to the US biosimilar"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "Biogen Q3 2026 results release",
+     "date": "2026.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+    },
+    {
+     "name": "10-Q note: financial royalty assets",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R16.htm"
+    }
+   ]
+  },
+  {
+   "id": "evrysdi",
+   "drug": "risdiplam (royalty)",
+   "brand": "Evrysdi",
+   "codes": "",
+   "indication": "Spinal muscular atrophy",
+   "modality": "oral small molecule",
+   "target": "SMN2 splicing",
+   "mechanism": "A daily medicine by mouth that raises a missing nerve protein. Roche sells it.",
+   "stage": "Approved",
+   "stageDetail": "Nine-month 2026 sales CHF 1,470M (+18%); more than 27,000 patients treated (search extract).",
+   "designations": "Not gathered.",
+   "rights": "All of the royalty, since PTC sold its last share in December 2025 for $240M plus up to $60M.",
+   "econType": "royalty",
+   "netMarginPct": 11.92,
+   "econNote": "Tiers of 8% to $500M, 11% to $1B, 14% to $2B and 16% above. I take 94% of what the tiers give, because reported receipts of $198M in nine months of 2026 came to 94% of that sum on the sales behind them. The input, 11.92%, is the flat rate that has the same present value as the tiers on this sales path. The $60M still open to PTC is due only if royalties pass $347M in 2027, $363M in 2028 and $379M in 2029 (PTC record); this path stays below.",
+   "peakSalesUSDm": 2900,
+   "peakSalesBasis": "End-market sales: $2,440M in 2026 (Q1 $592M, Q2 $638M, then my estimate) to $2,900M in 2031. Growth slows: high-dose Spinraza, a one-time gene therapy for older patients and once-yearly salanersen all compete.",
+   "currentAnnualSalesUSDm": 2440,
+   "launchYear": 2020.6,
+   "yearsToPeak": 10.4,
+   "loeYear": 2035.5,
+   "loeBasis": "Royalty Pharma expects the end in 2035 to 2036; key US patents run to 2035 (older 10-K, search extract). With the end three years later the line is worth $1,991M, three years earlier $1,249M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "Complete.",
+   "efficacy": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Q3 2026 sales in dollars.",
+   "nextCatalyst": "Roche full-year results, late January 2027.",
+   "competition": "Spinraza (Biogen; Royalty Pharma is paid on both), Itvisma, salanersen (Phase 3).",
+   "categoryName": "Spinal muscular atrophy",
+   "categoryArea": "Neuromuscular",
+   "categoryComparators": "Spinraza (nusinersen), Itvisma, salanersen",
+   "risks": [
+    "Salanersen, dosed once a year"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma pre-quarterly communication (rates and tiers)",
+     "date": "2026.09.30",
+     "url": "https://www.royaltypharma.com/wp-content/uploads/2026/09/RPRX_Pre-Quarterly-2026-Q3vFinal-1.pdf"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "Roche nine-month 2026 report (search extract)",
+     "date": "2026.10.22",
+     "url": "https://assets.roche.com/f/176343/x/cb5207798e/221026_ir_q3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "tremfya",
+   "drug": "guselkumab (royalty)",
+   "brand": "Tremfya",
+   "codes": "",
+   "indication": "Psoriasis, psoriatic arthritis and inflammatory bowel disease",
+   "modality": "monoclonal antibody",
+   "target": "Interleukin-23",
+   "mechanism": "An antibody that blocks one signal behind skin and gut inflammation. J&J sells it.",
+   "stage": "Approved",
+   "stageDetail": "Sales $1,608M, $2,046M and about $2,400M in the first three quarters of 2026 (the last +68%, news report). Receipts $80M in Q3, up 61%.",
+   "designations": "Not gathered.",
+   "rights": "About 4%, from the MorphoSys deal of 2021; all kept.",
+   "econType": "royalty",
+   "netMarginPct": 3.9,
+   "econNote": "3.9%. The company says about 4%; nine-month receipts of $201M were 3.8% of the sales behind them. No cost is set against it: Royalty Pharma makes and sells nothing.",
+   "peakSalesUSDm": 13500,
+   "peakSalesBasis": "End-market sales. Start $2,400M x 4 = $9,600M. Peak $13,500M in 2030: growth slows as J&J's own pill Icotyde, Skyrizi and Medicare prices press. My estimate.",
+   "currentAnnualSalesUSDm": 9600,
+   "launchYear": 2017.5,
+   "yearsToPeak": 12.5,
+   "loeYear": 2029.4,
+   "loeBasis": "Royalty Pharma expects the end in 2031 to 2032; the US composition patent ends in 2031. I stop the royalty at the end of 2031. The input (2029.4) is set so that the line is worth what the contract path is worth, because the engine lets sales fade after its end date and a royalty that stops does not fade. So the yearly figures of this line are lower than the contract path from 2029; the present value is the same. With the contract end three years later the line is worth $2,249M, three years earlier $638M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "Head-to-head trial against Skyrizi in Crohn's disease (NCT07499232), 2028.",
+   "efficacy": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The exact end date by country.",
+   "nextCatalyst": "J&J Q4 results, January 2027.",
+   "competition": "Skyrizi (AbbVie), Icotyde (J&J), Omvoh, Cosentyx.",
+   "categoryName": "Psoriasis and inflammatory bowel disease",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Skyrizi, Icotyde, Omvoh",
+   "risks": [
+    "The royalty ends while sales are still high"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma Q3 2026 results release",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000026/rprx-20260930rpplcpressxre.htm"
+    },
+    {
+     "name": "News report on J&J Q3 2026 (Tremfya sales)",
+     "date": "2026.10.13",
+     "url": "https://www.nasdaq.com/articles/jj-q3-earnings-beat-estimates-sales-miss-view-raised-stock-down"
+    },
+    {
+     "name": "Royalty Pharma pre-quarterly communication (rates and tiers)",
+     "date": "2026.09.30",
+     "url": "https://www.royaltypharma.com/wp-content/uploads/2026/09/RPRX_Pre-Quarterly-2026-Q3vFinal-1.pdf"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "voranigo",
+   "drug": "vorasidenib (royalty, United States)",
+   "brand": "Voranigo",
+   "codes": "AG-881",
+   "indication": "Grade 2 glioma with an IDH mutation",
+   "modality": "oral small molecule",
+   "target": "IDH1 and IDH2",
+   "mechanism": "A daily pill that slows a slow-growing brain tumor. Servier sells it.",
+   "stage": "Approved",
+   "stageDetail": "Approved in August 2024. Receipts $47M, $46M and $55M in the first three quarters of 2026. Servier publishes no sales.",
+   "designations": "Not gathered.",
+   "rights": "Bought from Agios for $905M in 2024; US sales only.",
+   "econType": "royalty",
+   "netMarginPct": 13.38,
+   "econNote": "15% of US sales to $1B, 12% above; all kept. The input, 13.38%, is the flat rate that has the same present value as the tiers on this sales path.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "US sales. Start $1,700M: the tracker's Agios record puts Q3 2026 at about $425M, from the 3% that Agios earns above $1B. Peak $2,500M in 2031, about 6,600 patients at about $380,000 net (my estimate; list price from one secondary page). The Agios record holds sales flat at $1.7B, as a cautious reading of a small item; receipts here grew 65% in a year, so I let them grow.",
+   "currentAnnualSalesUSDm": 1700,
+   "launchYear": 2024.6,
+   "yearsToPeak": 6.4,
+   "loeYear": 2038,
+   "loeBasis": "Royalty Pharma expects 2038; a solid-form patent runs to January 2039 (secondary). With the end three years later the line is worth $2,053M, three years earlier $1,475M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "INDIGO (NCT04164901), 331 patients.",
+   "efficacy": "Median time without progression 44.1 months at longer follow-up (secondary).",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Sales, patients on treatment and net price.",
+   "nextCatalyst": "Royalty Pharma Q4 results, February 2027.",
+   "competition": "Watchful waiting; radiation and chemotherapy; Tibsovo off label.",
+   "categoryName": "IDH-mutant glioma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Tibsovo (off label), radiation and chemotherapy",
+   "risks": [
+    "Fewer patients than modelled",
+    "Medicare price talks in the 2030s"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma pre-quarterly communication (rates and tiers)",
+     "date": "2026.09.30",
+     "url": "https://www.royaltypharma.com/wp-content/uploads/2026/09/RPRX_Pre-Quarterly-2026-Q3vFinal-1.pdf"
+    },
+    {
+     "name": "Royalty Pharma Q3 2026 results release",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000026/rprx-20260930rpplcpressxre.htm"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "xtandi",
+   "drug": "enzalutamide (royalty)",
+   "brand": "Xtandi",
+   "codes": "",
+   "indication": "Prostate cancer",
+   "modality": "oral small molecule",
+   "target": "Androgen receptor",
+   "mechanism": "A pill that blocks the hormone signal in prostate cancer. Pfizer and Astellas sell it.",
+   "stage": "Approved",
+   "stageDetail": "Sales $1,457M and $1,736M in the first two quarters of 2026. Astellas expects a fall of 3.2% in its year to March 2027.",
+   "designations": "Not gathered.",
+   "rights": "Slightly under 4%; Royalty Pharma keeps 82.4%.",
+   "econType": "royalty",
+   "netMarginPct": 3.1,
+   "econNote": "3.1%. 82.4% of just under 4% is about 3.2%; nine-month receipts were 3.0% of the sales behind them. No cost is set against it: Royalty Pharma makes and sells nothing.",
+   "peakSalesUSDm": 5200,
+   "peakSalesBasis": "End-market sales, $6,350M in 2026, $5,200M in 2027: the Medicare price is $7,004 a month from 1 Jan 2027, 48% lower.",
+   "currentAnnualSalesUSDm": 6350,
+   "launchYear": 2012.7,
+   "yearsToPeak": 14.3,
+   "loeYear": 2027.3,
+   "loeBasis": "The US compound patent ends on 13 Aug 2027 and Europe in 2028 (secondary); Royalty Pharma expects 2027 to 2028. I let half of the royalty stop in August 2027 and half in mid-2028. The input (2027.3) is set so that the line is worth what the contract path is worth, because the engine lets sales fade after its end date and a royalty that stops does not fade. With the contract end three years later the line is worth $444M, three years earlier $0M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "Complete.",
+   "efficacy": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The date of US generics.",
+   "nextCatalyst": "US compound patent ends, August 2027.",
+   "competition": "Erleada and Nubeqa; generics.",
+   "categoryName": "Prostate cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Erleada (apalutamide), Nubeqa (darolutamide)",
+   "risks": [
+    "US generics in 2027"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "Astellas half-year supplement (search extract)",
+     "date": "2026.10",
+     "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_sup_en.pdf"
+    },
+    {
+     "name": "Royalty Pharma Q2 2026 results release",
+     "date": "2026.08.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000014/rprx-20260630rpplcpressxre.htm"
+    }
+   ]
+  },
+  {
+   "id": "imbruvica",
+   "drug": "ibrutinib (royalty)",
+   "brand": "Imbruvica",
+   "codes": "",
+   "indication": "Chronic lymphocytic leukemia and other blood cancers",
+   "modality": "oral small molecule",
+   "target": "BTK",
+   "mechanism": "A pill that blocks a growth signal in B cells. AbbVie and J&J sell it.",
+   "stage": "Approved",
+   "stageDetail": "Q3 2026 US sales $340M (-33%). A Medicare price 38% lower applies since 1 Jan 2026.",
+   "designations": "Not gathered.",
+   "rights": "Mid-single digit, falling as sales rise; Royalty Pharma keeps 82.4%.",
+   "econType": "royalty",
+   "netMarginPct": 4.07,
+   "econNote": "4.07%: nine-month receipts of $105M over the $2,582M of sales behind them. No cost is set against it: Royalty Pharma makes and sells nothing.",
+   "peakSalesUSDm": 900,
+   "peakSalesBasis": "End-market sales, falling: $3,000M today to $900M by 2031, a fall of about a fifth a year.",
+   "currentAnnualSalesUSDm": 3000,
+   "launchYear": 2013.9,
+   "yearsToPeak": 17.1,
+   "loeYear": 2032.2,
+   "loeBasis": "No US generic is expected before 30 Mar 2032 (secondary); Royalty Pharma expects 2027 to 2032 by country. With the end three years later the line is worth $306M, three years earlier $184M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "Complete.",
+   "efficacy": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The tiers; the end by country.",
+   "nextCatalyst": "AbbVie Q4 results, late January 2027.",
+   "competition": "Brukinsa (BeOne), Calquence (AstraZeneca), Jaypirca (Lilly).",
+   "categoryName": "Chronic lymphocytic leukemia",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Brukinsa, Calquence, Jaypirca",
+   "risks": [
+    "Faster loss to Brukinsa and Calquence"
+   ],
+   "sources": [
+    {
+     "name": "AbbVie Q3 2026 results release",
+     "date": "2026.10.30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm"
+    },
+    {
+     "name": "Royalty Pharma Q3 2026 results release",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000026/rprx-20260930rpplcpressxre.htm"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "imdelltra",
+   "drug": "tarlatamab (royalty)",
+   "brand": "Imdelltra",
+   "codes": "AMG 757",
+   "indication": "Extensive-stage small cell lung cancer",
+   "modality": "bispecific T-cell engager antibody",
+   "target": "DLL3 and CD3",
+   "mechanism": "An antibody that ties immune cells to tumor cells. Amgen sells it.",
+   "stage": "Approved",
+   "stageDetail": "Approved in second-line disease. Q3 2026 sales $406M (+128%), nine months $952M (search extract). First-line maintenance data came in October 2026; that use is not yet approved.",
+   "designations": "Not gathered.",
+   "rights": "Bought from BeOne in August 2025 for $885M, plus $26M since. China is excluded. BeOne shares in the royalty on yearly sales above $1.5B; the split is not disclosed.",
+   "econType": "royalty",
+   "netMarginPct": 4.88,
+   "econNote": "About 7% to $1.5B. Above that I let Royalty Pharma keep half, 3.5%, because the split is not published. The input, 4.88%, is the flat rate that has the same present value as the tiers on this sales path. If it kept all 7% on every sale the value would be $20.68 a share.",
+   "peakSalesUSDm": 4500,
+   "peakSalesBasis": "Sales outside China. Start $406M x 4 = $1,624M. Peak $4,500M in 2031: $5,000M, less a tenth for the chance that first-line use is refused or narrowed. The odds sit in the peak because the engine treats an approved drug as certain. My estimate.",
+   "currentAnnualSalesUSDm": 1624,
+   "launchYear": 2024.4,
+   "yearsToPeak": 6.6,
+   "loeYear": 2036.9,
+   "loeBasis": "Royalty Pharma expects 2038 to 2041; I stop the royalty in the middle, 2039.5. BeOne's filing ends it, country by country, with the last patent, exclusivity or a term of years. The input (2036.9) is set so that the line is worth what the contract path is worth, because the engine lets sales fade after its end date and a royalty that stops does not fade. With the contract end three years later the line is worth $1,274M, three years earlier $934M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "DeLLphi-305 (NCT06211036), 563 patients, first-line maintenance with durvalumab.",
+   "efficacy": "Risk of death down 58% (hazard ratio 0.42, 0.32 to 0.54); median survival 21.1 against 12.7 months. Interim look, open label.",
+   "safety": "Severe treatment-related events 20.9% against 10.8%.",
+   "evidenceGaps": "The split above $1.5B; patents.",
+   "nextCatalyst": "FDA filing in first-line maintenance (not dated).",
+   "competition": "Lurbinectedin; B7-H3 drugs in trials.",
+   "categoryName": "Small cell lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Zepzelca (lurbinectedin), ifinatamab deruxtecan",
+   "risks": [
+    "BeOne's share above $1.5B is larger than half"
+   ],
+   "sources": [
+    {
+     "name": "Amgen release: DeLLphi-305",
+     "date": "2026.10.24",
+     "url": "https://www.amgen.com/newsroom/press-releases/2026/10/imdelltra-in-combination-with-imfinzi-reduced-risk-of-death-by-an-unprecedented-58-in-firstline-extensive-stage-small-cell-lung-cancer"
+    },
+    {
+     "name": "BeOne 8-K: Imdelltra royalty sale",
+     "date": "2025.08.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828025041082/bgne-20250825.htm"
+    },
+    {
+     "name": "Royalty Pharma pre-quarterly communication (rates and tiers)",
+     "date": "2026.09.30",
+     "url": "https://www.royaltypharma.com/wp-content/uploads/2026/09/RPRX_Pre-Quarterly-2026-Q3vFinal-1.pdf"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "rasonque",
+   "drug": "daraxonrasib (royalty)",
+   "brand": "Rasonque",
+   "codes": "RMC-6236",
+   "indication": "Pancreatic cancer after earlier treatment; later uses added at their odds",
+   "modality": "oral small molecule",
+   "target": "RAS(ON)",
+   "mechanism": "A pill that blocks active RAS, the signal behind most pancreatic cancers. Revolution Medicines sells it.",
+   "stage": "Approved",
+   "stageDetail": "FDA approval in August 2026; positive EU opinion in October 2026. First-line pancreatic and lung trials are in Phase 3.",
+   "designations": "Not gathered.",
+   "rights": "Two of five funding tranches are paid ($500M). Revolution declined the third in October 2026.",
+   "econType": "royalty",
+   "netMarginPct": 3.84,
+   "econNote": "Tiers of 4.55% to $2B, 2.50% to $4B, 1.00% to $8B and nothing above, so never more than $181M a year. The headline 7.80% needs tranches that were declined or not drawn. The input, 3.84%, is the flat rate that has the same present value as the tiers on this sales path. The first-line use (73%) and lung cancer (62%) from the Revolution Medicines record are run through the tiers at those odds; they can add at most $35M a year, too little for lines of their own.",
+   "peakSalesUSDm": 4500,
+   "peakSalesBasis": "The Revolution Medicines record's second-line figures: $790M today, $4,500M at peak. That record has $11.5B for all three uses, but royalties stop at $8B.",
+   "currentAnnualSalesUSDm": 790,
+   "launchYear": 2026.65,
+   "yearsToPeak": 3,
+   "loeYear": 2040.9,
+   "loeBasis": "15 years from first sale (Revolution Medicines record), so August 2041. The input (2040.9) is set so that the line is worth what the contract path is worth, because the engine lets sales fade after its end date and a royalty that stops does not fade. With the contract end three years later the line is worth $1,093M, three years earlier $858M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "RASolute 302, complete; RASolute 303 (first line) and RASolve 301 (lung) running.",
+   "efficacy": "Risk of death cut 60% against chemotherapy in second-line disease (Revolution Medicines record).",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The sales level below which the first rate may rise from 2030.",
+   "nextCatalyst": "RASolve 301 in lung cancer, 2027.",
+   "competition": "Chemotherapy; setidegrasib and zoldonrasib in trials.",
+   "categoryName": "Pancreatic cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Chemotherapy, zoldonrasib (Revolution)",
+   "risks": [
+    "Competition within RAS"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma 8-K: Revolution Medicines tranche terms",
+     "date": "2026.04.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000119312526152145/d871473d8k.htm"
+    },
+    {
+     "name": "Royalty Pharma and Revolution Medicines funding release",
+     "date": "2025.06.24",
+     "url": "https://www.royaltypharma.com/news/royalty-pharma-and-revolution-medicines-enter-into-funding-agreements-for-up-to-2-billion/"
+    },
+    {
+     "name": "10-Q note: commitments and contingencies",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R23.htm"
+    }
+   ]
+  },
+  {
+   "id": "myqorzo",
+   "drug": "aficamten (royalty)",
+   "brand": "Myqorzo",
+   "codes": "CK-274",
+   "indication": "Obstructive hypertrophic cardiomyopathy",
+   "modality": "oral small molecule",
+   "target": "Cardiac myosin",
+   "mechanism": "A pill that eases the over-strong squeeze of a thickened heart muscle. Cytokinetics sells it; Royalty Pharma is paid a share of sales.",
+   "stage": "Approved",
+   "stageDetail": "Approved by the FDA in December 2025 (Royalty Pharma 10-K) and sold in the US since late January 2026; also approved in China, the EU, the UK and Canada, (the tracker's Cytokinetics record). Cytokinetics booked $44.5M of Myqorzo sales in the third quarter of 2026 and $74.6M in nine months (its release of 4 Nov 2026), so about $178M a year.",
+   "designations": "Not gathered.",
+   "rights": "4.5% of the first $5.0B of worldwide yearly sales of aficamten and 1% above, \"subject to reduction in certain circumstances\" (Cytokinetics 10-K for 2025; terms of 2022 as changed in 2024). This line was added at the second check: the fact files did not have this royalty.",
+   "econType": "royalty",
+   "netMarginPct": 4.5,
+   "econNote": "4.5%. The two uses together stay below $5.0B a year on these sales, so the 1% step is not reached. The cases in which the rate is reduced were not read. Cytokinetics' filing names the buyer as the newer Royalty Pharma entity, not the older trust in which older investors hold a part, so nothing is taken off for them (my reading; the company does not list this royalty apart). No payment still owed for this royalty appears in the 10-Q's lists. No cost is set against it: Royalty Pharma makes and sells nothing.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "The Cytokinetics record's figures for this use, unchanged: $178M today and $2,500M at peak in 2032. That is about 120,000 US patients who can take such a drug, 55% of them treated with one, 45% of those on this drug, at about $70,000 net a year, plus about $0.4B outside the US. The first drug of this kind, Camzyos, sells about $1.7B a year. Receipts so far are a few million dollars and sit in the company's \"other products\".",
+   "currentAnnualSalesUSDm": 178,
+   "launchYear": 2026.07,
+   "yearsToPeak": 6,
+   "loeYear": 2039.9,
+   "loeBasis": "2039.9, as in the Cytokinetics record: the US compound patent with the extension requested on 4 Feb 2026. The end of the royalty itself was not found, so the product's date is used. With the end three years later the line is worth $598M, three years earlier $433M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "Complete for this use.",
+   "efficacy": "Approved. The label has carried a comparison with metoprolol since November 2026 (Cytokinetics record).",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "The end date of the royalty; the cases in which the rate is reduced; receipts to date.",
+   "nextCatalyst": "Cytokinetics Q4 results, about late February 2027 (estimate).",
+   "competition": "Camzyos (Bristol Myers Squibb).",
+   "categoryName": "Hypertrophic cardiomyopathy",
+   "categoryArea": "Cardiology",
+   "categoryComparators": "Camzyos (Bristol Myers Squibb)",
+   "risks": [
+    "Slower uptake against Camzyos",
+    "New rivals from about 2029"
+   ],
+   "sources": [
+    {
+     "name": "Cytokinetics 10-K for 2025, note on the Royalty Pharma agreements (aficamten and omecamtiv royalties)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/R12.htm"
+    },
+    {
+     "name": "Cytokinetics Q3 2026 results release (Myqorzo sales; filing plan for the second use)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "smaller-approved",
+   "drug": "Smaller royalties on approved products, taken together",
+   "brand": "Cabometyx, Spinraza, Trodelvy, Promacta, Erleada, Amvuttra, Niktimvo, Orladeyo, Yorvipath, Skytrofa, Rytelo, Avlayah, Crysvita, Mimrylo, Zoryve and others",
+   "codes": "Several",
+   "indication": "Several approved uses",
+   "modality": "mixed: antibodies, proteins, RNA medicines and small molecules (biologic fade)",
+   "target": "Several",
+   "mechanism": "A group of smaller payments. No product here is counted in another line.",
+   "stage": "Approved",
+   "stageDetail": "The company's row \"other products\" ($368M in nine months of 2026) plus the products it names that pay under about $100M a year: Cabometyx $70M, Trodelvy $43M, Spinraza $37M, Promacta $34M and Amvuttra $27M.",
+   "designations": "Not gathered.",
+   "rights": "Many contracts, several with caps: Spinraza stops at $550M in all, Niktimvo at $822.5M, Yorvipath at $300M, Skytrofa at $288.75M.",
+   "econType": "royalty",
+   "netMarginPct": 3,
+   "econNote": "The rate of 3% is only a carrier: receipts by product and year are set out in researchNotes, and the line is sized to match their sum. Costs still to come are deducted here: $160M that may be owed on the Nuvalent drugs (counted in full, because whether any has been paid was not found) and $22M for the $75M Denali payment due on EU approval, at the 30% used in the Denali record.",
+   "peakSalesUSDm": 28750,
+   "peakSalesBasis": "Receipts of $745M in 2026 and $863M in 2030, divided by 3%. Partner sales come from the tracker's records for Ascendis, BioCryst, Syndax, Incyte, Geron, Denali, Alnylam, Arcutis, Protagonist and Ionis. About $211M a year cannot be split; I let it fall to nothing by 2038. The second check took about $4M a year out of it for Myqorzo, which now has a line of its own.",
+   "currentAnnualSalesUSDm": 24850,
+   "launchYear": 2016,
+   "yearsToPeak": 14,
+   "loeYear": 2032.5,
+   "loeBasis": "The input (2032.5) makes the line worth the same as the product-by-product schedule. With the end three years later the line is worth $4,579M, three years earlier $2,540M.",
+   "remainingDevCostUSDm": 182,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved: 100%. The open points are how much and how long.",
+   "keyTrial": "None that matters for value alone.",
+   "efficacy": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "safety": "Not gathered for this record: Royalty Pharma is paid on sales and does not sell the product; see the label.",
+   "evidenceGaps": "Receipts inside \"other products\"; rates for Prevymis, Adstiladrin, Cobenfy, IDHIFA, Emgality and Nelkarmi; the end date for Zoryve, whose 3% rests on a call transcript.",
+   "nextCatalyst": "Royalty Pharma Q4 results, February 2027.",
+   "competition": "Differs by product.",
+   "categoryName": "Royalty portfolio (small items)",
+   "categoryArea": "Other",
+   "categoryComparators": "None",
+   "risks": [
+    "The part that is not split out falls faster"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma Q3 2026 results release",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000026/rprx-20260930rpplcpressxre.htm"
+    },
+    {
+     "name": "Royalty Pharma pre-quarterly communication (rates and tiers)",
+     "date": "2026.09.30",
+     "url": "https://www.royaltypharma.com/wp-content/uploads/2026/09/RPRX_Pre-Quarterly-2026-Q3vFinal-1.pdf"
+    },
+    {
+     "name": "Royalty Pharma release: pelacarsen and the Spinraza cap",
+     "date": "2026.09.04",
+     "url": "https://www.royaltypharma.com/news/royalty-pharma-announces-update-on-novartis-phase-3-topline-results-for-pelacarsen/"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "Royalty Pharma Q3 2026 call transcript (third party)",
+     "date": "2026.11.04",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/royalty-pharma-rprx-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "aficamten-nhcm",
+   "drug": "aficamten in the non-obstructive form (royalty)",
+   "brand": "Myqorzo (not yet approved for this use)",
+   "codes": "CK-274",
+   "indication": "Non-obstructive hypertrophic cardiomyopathy",
+   "modality": "oral small molecule",
+   "target": "Cardiac myosin",
+   "mechanism": "The same pill, for patients whose thickened heart muscle does not block the flow of blood.",
+   "stage": "Phase 3",
+   "stageDetail": "The Phase 3 trial ACACIA-HCM met both main goals (first results 5 May 2026, full results 28 Aug 2026). Cytokinetics expected to file in the US in the fourth quarter of 2026 (its release of 4 Nov 2026); the tracker's Cytokinetics record found the filing still planned on 24 Nov 2026, and it was not confirmed in the pages read here.",
+   "designations": "Not gathered.",
+   "rights": "The same royalty as on the approved use: 4.5% of the first $5.0B of worldwide yearly sales of aficamten, both uses together, and 1% above (Cytokinetics 10-K for 2025). Added at the second check.",
+   "econType": "royalty",
+   "netMarginPct": 4.5,
+   "econNote": "4.5%; the two uses together stay below $5.0B a year here. No cost is set against it: Royalty Pharma makes and sells nothing.",
+   "peakSalesUSDm": 1500,
+   "peakSalesBasis": "The Cytokinetics record's figures, unchanged: $1,500M at peak. That is about 70,000 US patients with symptoms, a quarter of them treated, at about $70,000 net a year ($1.2B), plus about $0.3B elsewhere. Separate from the approved use: no patient is in both lines.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.9,
+   "yearsToPeak": 6,
+   "loeYear": 2039.9,
+   "loeBasis": "2039.9, the same patent as the approved use (Cytokinetics record). With the end three years later the line is worth $236M, three years earlier $157M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 80,
+   "posApprovalPct": 80,
+   "posBaseRatePct": 60,
+   "posRationale": "80%, as in the Cytokinetics record, above the 60% base rate: the trial met both main goals (p=0.021 and p=0.003) and the drug is already approved in the obstructive form. Not higher, because the filing is not confirmed, the gain in the symptom score was small (3.0 points), and serious heart failure events were 12 against 3 on placebo.",
+   "keyTrial": "ACACIA-HCM, complete.",
+   "efficacy": "Both main goals met (p=0.021 and p=0.003); 3.0 points more than placebo on the symptom score (Cytokinetics record).",
+   "safety": "Serious heart failure events in 12 patients (4.7%) against 3 (1.2%) on placebo; 7.0% stopped treatment against 1.9% (Cytokinetics record).",
+   "evidenceGaps": "Whether the US filing is in; the FDA's type of review.",
+   "nextCatalyst": "FDA decision, second half of 2027 (the Cytokinetics record's estimate).",
+   "competition": "No drug is approved for this form.",
+   "categoryName": "Hypertrophic cardiomyopathy",
+   "categoryArea": "Cardiology",
+   "categoryComparators": "Camzyos (Bristol Myers Squibb)",
+   "risks": [
+    "A narrow label or an advisory committee",
+    "Slow uptake because the gain in symptoms is small"
+   ],
+   "sources": [
+    {
+     "name": "Cytokinetics 10-K for 2025, note on the Royalty Pharma agreements (aficamten and omecamtiv royalties)",
+     "date": "2026.02.26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/R12.htm"
+    },
+    {
+     "name": "Cytokinetics Q3 2026 results release (Myqorzo sales; filing plan for the second use)",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": "frexalimab",
+   "drug": "frexalimab (royalty)",
+   "brand": "None yet",
+   "codes": "SAR441344",
+   "indication": "Multiple sclerosis",
+   "modality": "monoclonal antibody",
+   "target": "CD40 ligand",
+   "mechanism": "An antibody that blocks a signal between immune cells without removing B cells. Sanofi owns it.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials, both fully enrolled: FREXALT in relapsing disease (1,655) and FREVIVA in progressive disease (943).",
+   "designations": "Not gathered.",
+   "rights": "Bought from ImmuNext in 2024 for about $525M. All of the royalty to $2.0B of sales; a minority is shared above. To about 2041.",
+   "econType": "royalty",
+   "netMarginPct": 8.81,
+   "econNote": "High single to low double digit. I use 9.5% to $2.0B and 7.5% above, after the shared part (both my estimates). The input, 8.81%, is the flat rate that has the same present value as the tiers on this sales path.",
+   "peakSalesUSDm": 3500,
+   "peakSalesBasis": "My estimate, $3,500M. At about $55,000 net a year that is about 64,000 patients in a market of about $25B (2023). Sanofi spoke of more than EUR 5B in December 2023; the company's own $400M-plus of peak royalty needs about that. Antibodies against CD20 are well set, and copies of Ocrevus may come later in the decade (general knowledge, not sourced).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.8,
+   "yearsToPeak": 6,
+   "loeYear": 2038.9,
+   "loeBasis": "The company estimates 2041. The input (2038.9) is set so that the line is worth what the contract path is worth, because the engine lets sales fade after its end date and a royalty that stops does not fade. With the contract end three years later the line is worth $746M, three years earlier $498M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 65,
+   "posApprovalPct": 60,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate 60%, kept. For it: a controlled Phase 2 with a strong effect on new lesions, relapse rates that stayed low for three years, and two separate trials. Against it: the Phase 2 had 129 people and 12 weeks of control, and this target has not yet been proven in Phase 3.",
+   "keyTrial": "FREXALT (NCT06141473), primary completion 6 May 2027; FREVIVA (NCT06141486), 24 Mar 2028.",
+   "efficacy": "Phase 2: 89% fewer new active lesions than placebo at 12 weeks; 0.11 relapses a year at three years, without a control (secondary).",
+   "safety": "Not gathered in figures.",
+   "evidenceGaps": "The tiers; Sanofi filing dates.",
+   "nextCatalyst": "FREXALT results, 2027.",
+   "competition": "Ocrevus, Kesimpta, Briumvi; tolebrutinib and fenebrutinib.",
+   "categoryName": "Relapsing multiple sclerosis",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Ocrevus, Kesimpta, Briumvi",
+   "risks": [
+    "A crowded class",
+    "Clotting was a problem for older drugs of this type"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma release: frexalimab royalty",
+     "date": "2024.05.09",
+     "url": "https://www.royaltypharma.com/news/royalty-pharma-to-acquire-royalty-interest-in-sanofis-frexalimab/"
+    },
+    {
+     "name": "10-Q note: financial royalty assets",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R16.htm"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "FREXALT, NCT06141473 (registry)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06141473"
+    }
+   ]
+  },
+  {
+   "id": "olpasiran",
+   "drug": "olpasiran (royalty)",
+   "brand": "None yet",
+   "codes": "AMG 890",
+   "indication": "Heart disease with high lipoprotein(a)",
+   "modality": "siRNA",
+   "target": "LPA messenger RNA",
+   "mechanism": "An injection that stops the liver from making lipoprotein(a). Amgen owns it.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 outcomes trial in 7,297 people, fully enrolled.",
+   "designations": "Not gathered.",
+   "rights": "Bought from Arrowhead in 2022 for $250M; $50M paid since; up to $110M more (my subtraction).",
+   "econType": "royalty",
+   "netMarginPct": 9,
+   "econNote": "Up to low double digit. I use 9%. Of the $110M that may still be owed, $35M is deducted, which is the sum at the 32% odds.",
+   "peakSalesUSDm": 2500,
+   "peakSalesBasis": "My estimate, $2,500M: about 400,000 patients at $6,300 net. The company showed more than $250M of peak royalty in November 2026 (secondary; another article has $375M in August).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.7,
+   "yearsToPeak": 6,
+   "loeYear": 2040,
+   "loeBasis": "2040, my estimate; no end date was found. With the end three years later the line is worth $241M, three years earlier $151M.",
+   "remainingDevCostUSDm": 35,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 35,
+   "posApprovalPct": 32,
+   "posBaseRatePct": 60,
+   "posRationale": "Cut from 60% to 32%. Pelacarsen, the first drug of this kind with an outcomes trial, cut lipoprotein(a) by most of its level and did not cut heart events (September 2026). The tracker's Arrowhead record gives this trial 35%. Olpasiran lowers lipoprotein(a) further, which is the case for it.",
+   "keyTrial": "OCEAN(a)-Outcomes (NCT05581303), primary completion 31 Mar 2028.",
+   "efficacy": "No outcomes data yet.",
+   "safety": "Pelacarsen had 19 cases of anaphylaxis against none (search extract); it is another type of molecule.",
+   "evidenceGaps": "Tiers and end date.",
+   "nextCatalyst": "OCEAN(a) results, 2028.",
+   "competition": "Lepodisiran (Lilly), also in an outcomes trial.",
+   "categoryName": "Lipoprotein(a)",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Lepodisiran (Lilly), pelacarsen (failed)",
+   "risks": [
+    "The target may not cut heart events"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma release: olpasiran royalty",
+     "date": "2022.11.09",
+     "url": "https://www.royaltypharma.com/news/royalty-pharma-agrees-acquire-royalty-interest-olpasiran/"
+    },
+    {
+     "name": "American Heart Association: pelacarsen outcomes trial (search extract)",
+     "date": "2026.11.07",
+     "url": "https://newsroom.heart.org/news/lp-a-horizon-trial-lp-a-fell-by-78-but-cardiovascular-outcomes-unexpectedly-neutral"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "OCEAN(a)-Outcomes, NCT05581303 (registry)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT05581303"
+    }
+   ]
+  },
+  {
+   "id": "cliramitug",
+   "drug": "cliramitug (royalty)",
+   "brand": "None yet",
+   "codes": "ALXN2220",
+   "indication": "Transthyretin amyloid cardiomyopathy",
+   "modality": "monoclonal antibody",
+   "target": "Misfolded transthyretin",
+   "mechanism": "An antibody meant to clear amyloid from the heart. AstraZeneca owns it.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 in 1,181 people, fully enrolled.",
+   "designations": "Not gathered.",
+   "rights": "Bought from Neurimmune in July 2026: $125M paid, $125M due in Q1 2027, up to $175M on milestones.",
+   "econType": "royalty",
+   "netMarginPct": 3.75,
+   "econNote": "3.75% (the call; the release says 3% to 4%). The $125M due in Q1 2027 is in debt. Of the $175M of milestones, $79M is deducted here, the sum at the 45% odds.",
+   "peakSalesUSDm": 3000,
+   "peakSalesBasis": "$3,000M, the low end of AstraZeneca's target of $3B to $5B. At about $150,000 net that is 20,000 patients, on top of a stabiliser or silencer; the tracker's Alnylam record expects 75,000 treated in the US by 2031.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.2,
+   "yearsToPeak": 6,
+   "loeYear": 2041,
+   "loeBasis": "2041, my estimate; no end date was found. With the end three years later the line is worth $139M, three years earlier $82M.",
+   "remainingDevCostUSDm": 79,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 48,
+   "posApprovalPct": 45,
+   "posBaseRatePct": 60,
+   "posRationale": "Cut from 60% to 45%: clearing amyloid has not yet been shown to help patients with this disease in a controlled Phase 3.",
+   "keyTrial": "DepleTTR-CM (NCT06183931), primary completion 6 Dec 2027.",
+   "efficacy": "No controlled outcome data found.",
+   "safety": "Not gathered.",
+   "evidenceGaps": "The end date; milestones by trigger.",
+   "nextCatalyst": "DepleTTR-CM results, 2028.",
+   "competition": "Vyndamax, Attruby and Amvuttra; coramitug (Novo Nordisk, Phase 3).",
+   "categoryName": "Transthyretin amyloidosis",
+   "categoryArea": "Cardiovascular",
+   "categoryComparators": "Vyndamax, Attruby, Amvuttra, coramitug",
+   "risks": [
+    "An add-on that payers resist"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma release: cliramitug royalty",
+     "date": "2026.07.22",
+     "url": "https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/"
+    },
+    {
+     "name": "Royalty Pharma 10-K for 2025",
+     "date": "2026.02.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+    },
+    {
+     "name": "DepleTTR-CM, NCT06183931 (registry)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06183931"
+    }
+   ]
+  },
+  {
+   "id": "trontinemab",
+   "drug": "trontinemab (royalty)",
+   "brand": "None yet",
+   "codes": "RG6102",
+   "indication": "Early Alzheimer's disease",
+   "modality": "monoclonal antibody (brain shuttle)",
+   "target": "Amyloid, through the transferrin receptor",
+   "mechanism": "An antibody with a shuttle that carries it into the brain, where it clears amyloid. Roche owns it.",
+   "stage": "Phase 3",
+   "stageDetail": "Two Phase 3 trials, 1,101 and 1,060 people, fully enrolled in September 2026.",
+   "designations": "Not gathered.",
+   "rights": "From the MorphoSys deal of 2021. No payment is still owed as far as was found.",
+   "econType": "royalty",
+   "netMarginPct": 3.8,
+   "econNote": "Tiers of 3.3% to 4.2%; I use 3.8%.",
+   "peakSalesUSDm": 4000,
+   "peakSalesBasis": "My estimate, $4,000M: about 200,000 patients at $20,000 net. The two approved rivals sell far less today (general knowledge, not sourced).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.5,
+   "yearsToPeak": 7,
+   "loeYear": 2041.5,
+   "loeBasis": "2041.5, my estimate; no end date was found. With the end three years later the line is worth $323M, three years earlier $232M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 60,
+   "posRationale": "55%. Two antibodies that clear amyloid slowed the disease in Phase 3, and this one clears more, with less swelling. There is no clinical benefit shown yet.",
+   "keyTrial": "TRONTIER 1 and 2 (NCT07169578, NCT07170150), primary completion 14 Feb 2028.",
+   "efficacy": "91% (49 of 54) fell below the amyloid threshold after 28 weeks.",
+   "safety": "Brain swelling in 4 of 149.",
+   "evidenceGaps": "Tier steps; end date.",
+   "nextCatalyst": "TRONTIER results, first half of 2028.",
+   "competition": "Leqembi (lecanemab), Kisunla (donanemab), remternetug.",
+   "categoryName": "Alzheimer's disease",
+   "categoryArea": "Neurology",
+   "categoryComparators": "Leqembi, Kisunla, remternetug",
+   "risks": [
+    "No benefit over approved antibodies"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma 8-K: rates on the MorphoSys royalties",
+     "date": "2024.02.05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000119312524024761/d105575d8k.htm"
+    },
+    {
+     "name": "Royalty Pharma Q3 2026 results release",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000026/rprx-20260930rpplcpressxre.htm"
+    },
+    {
+     "name": "TRONTIER 1, NCT07169578 (registry)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07169578"
+    }
+   ]
+  },
+  {
+   "id": "jnj-4804",
+   "drug": "guselkumab plus golimumab in one product (royalty)",
+   "brand": "None yet",
+   "codes": "JNJ-78934804",
+   "indication": "Crohn's disease and ulcerative colitis",
+   "modality": "antibody combination",
+   "target": "Interleukin-23 and TNF",
+   "mechanism": "Two antibodies that block two inflammation signals at once. J&J owns it.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 in both diseases since May 2026.",
+   "designations": "Not gathered.",
+   "rights": "Royalty Pharma pays $500M in eight quarterly parts. What it gets in return is not published.",
+   "econType": "royalty",
+   "netMarginPct": 5,
+   "econNote": "The return is not disclosed. I assume a royalty of 5% so that the $375M still owed (in debt) is not charged with nothing against it. With no return the value is $19.33 a share, with 10% $20.33.",
+   "peakSalesUSDm": 3000,
+   "peakSalesBasis": "My estimate, $3,000M: patients who have failed other drugs, about 60,000 at $50,000 net. Part of this would come from Tremfya, whose royalty ends in 2031 to 2032.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2029.8,
+   "yearsToPeak": 6,
+   "loeYear": 2041.5,
+   "loeBasis": "2041.5, my estimate: twelve years of US exclusivity from approval. With the end three years later the line is worth $325M, three years earlier $235M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 60,
+   "posApprovalPct": 55,
+   "posBaseRatePct": 60,
+   "posRationale": "55%, just under the base rate: both parts are approved and the Phase 2b had active controls, but in colitis the gain over guselkumab was only numerical, and the Phase 3 must beat it.",
+   "keyTrial": "DUET ENCORE-CD (NCT07577843) and ENCORE-UC (NCT07577856), June and August 2028.",
+   "efficacy": "Remission at week 48, high dose: Crohn's 50.8% against 42.5% on guselkumab and 25.4% on golimumab; colitis 41.0% against 34.0% and 11.5%.",
+   "safety": "Not gathered.",
+   "evidenceGaps": "The royalty rate, milestones and any cap.",
+   "nextCatalyst": "Phase 3 results, second half of 2028.",
+   "competition": "Skyrizi, Rinvoq, tulisokibart, duvakitug.",
+   "categoryName": "Crohn's disease and ulcerative colitis",
+   "categoryArea": "Gastroenterology and hepatology",
+   "categoryComparators": "Skyrizi, Rinvoq, tulisokibart (Merck)",
+   "risks": [
+    "No clear gain over guselkumab alone",
+    "The return may be capped"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma release: JNJ-4804 funding",
+     "date": "2026.03.30",
+     "url": "https://www.royaltypharma.com/news/royalty-pharma-announces-rd-funding-collaboration-for-chronic-immune-mediated-diseases/"
+    },
+    {
+     "name": "J&J release: DUET-CD and DUET-UC",
+     "date": "2026.05.05",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-investigational-co-antibody-therapy-jnj-4804-shows-potential-to-raise-the-bar-for-clinical-efficacy-in-treating-refractory-inflammatory-bowel-disease"
+    },
+    {
+     "name": "10-Q note: research funding still to be paid",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R19.htm"
+    },
+    {
+     "name": "DUET ENCORE-CD, NCT07577843 (registry)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07577843"
+    }
+   ]
+  },
+  {
+   "id": "litifilimab-cle",
+   "drug": "litifilimab (royalty)",
+   "brand": "None yet",
+   "codes": "BIIB059",
+   "indication": "Cutaneous lupus",
+   "modality": "monoclonal antibody",
+   "target": "BDCA2",
+   "mechanism": "An antibody that quiets the immune cells that make interferon. Biogen owns it.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3 met its goal in cutaneous lupus on 3 Dec 2026. Both trials in systemic lupus failed the same day and that use has no value here.",
+   "designations": "Breakthrough Therapy in cutaneous lupus.",
+   "rights": "For $250M, all paid: a mid-single-digit royalty and up to $250M on approvals in the US and certain major markets.",
+   "econType": "royalty",
+   "netMarginPct": 5,
+   "econNote": "5% (the filing says mid-single digit). Milestones: none counted. The filing gives \"up to $250M\" on approvals for litifilimab as a whole and does not say what cutaneous lupus alone would pay, and the tracker counts only milestones that a filing sizes. With half of the sum the value is $19.91 a share, with all of it $20.00.",
+   "peakSalesUSDm": 1000,
+   "peakSalesBasis": "My estimate, $1,000M: 25,000 patients at $40,000 net, 8% of the 300,000 US patients Biogen cites. The company showed about $95M of peak royalty before the failure in systemic lupus.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2028.3,
+   "yearsToPeak": 6,
+   "loeYear": 2040.3,
+   "loeBasis": "2040.3: twelve years of US exclusivity from approval. With the end three years later the line is worth $159M, three years earlier $116M.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 70,
+   "posBaseRatePct": 60,
+   "posRationale": "70%, above the 60% base rate: the Phase 3 met its main goal (p=0.0001) and every key secondary goal, and the drug has Breakthrough Therapy status in this disease. Not higher: both trials in systemic lupus failed the same day, response rates are not published, nothing is filed, no filing date is given, and whether the FDA will accept this one trial is not known. The first draft had 80%, which the tracker gives aficamten in its second use, where the results are published in full and a filing was announced.",
+   "keyTrial": "AMETHYST (NCT05531565).",
+   "efficacy": "Main goal met at week 24 (CLASI-70, p=0.0001); rates not published.",
+   "safety": "Not gathered.",
+   "evidenceGaps": "Response rates; filing date; milestone triggers.",
+   "nextCatalyst": "Filing, 2027 (not dated).",
+   "competition": "Hydroxychloroquine and steroids; anifrolumab in trials.",
+   "categoryName": "Cutaneous lupus",
+   "categoryArea": "Immunology",
+   "categoryComparators": "Hydroxychloroquine, anifrolumab (AstraZeneca)",
+   "risks": [
+    "Small effect size",
+    "Few patients treated by injection"
+   ],
+   "sources": [
+    {
+     "name": "Royalty Pharma 8-K: litifilimab results",
+     "date": "2026.12.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000119312526485934/d149199d8k.htm"
+    },
+    {
+     "name": "10-Q note: research funding still to be paid",
+     "date": "2026.11.04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R19.htm"
+    },
+    {
+     "name": "AMETHYST, NCT05531565 (registry)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT05531565"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Royalty Pharma 10-Q for the quarter ended 30 Sep 2026",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000028/rprx-20260930.htm"
+  },
+  {
+   "name": "Royalty Pharma Q3 2026 results release",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000026/rprx-20260930rpplcpressxre.htm"
+  },
+  {
+   "name": "Royalty Pharma Q2 2026 results release",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000014/rprx-20260630rpplcpressxre.htm"
+  },
+  {
+   "name": "Royalty Pharma Q1 2026 results release",
+   "date": "2026.05.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000180276826000008/rprx-20260331rpplcpressxre.htm"
+  },
+  {
+   "name": "Royalty Pharma 10-K for 2025",
+   "date": "2026.02.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000003/rprx-20251231.htm"
+  },
+  {
+   "name": "10-Q note: fair values of royalty assets and funding",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R15.htm"
+  },
+  {
+   "name": "10-Q note: financial royalty assets",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R16.htm"
+  },
+  {
+   "name": "10-Q note: research funding still to be paid",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R19.htm"
+  },
+  {
+   "name": "10-Q note: commitments and contingencies",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R23.htm"
+  },
+  {
+   "name": "10-Q note: notes by maturity",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R35.htm"
+  },
+  {
+   "name": "Royalty Pharma pre-quarterly communication (rates and tiers)",
+   "date": "2026.09.30",
+   "url": "https://www.royaltypharma.com/wp-content/uploads/2026/09/RPRX_Pre-Quarterly-2026-Q3vFinal-1.pdf"
+  },
+  {
+   "name": "Royalty Pharma Q3 2026 call transcript (third party)",
+   "date": "2026.11.04",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/royalty-pharma-rprx-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "Vertex Q3 2026 results release",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+  },
+  {
+   "name": "Vertex 10-Q note on the arbitration",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/R21.htm"
+  },
+  {
+   "name": "Vertex 10-K for 2025 (patent years)",
+   "date": "2026.02.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+  },
+  {
+   "name": "Biogen Q3 2026 results release",
+   "date": "2026.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000875045/000087504526000094/exhibit991-q32026pressrele.htm"
+  },
+  {
+   "name": "Theravance Q1 2026 results release (Trelegy milestone)",
+   "date": "2026.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001583107/000110465926056733/tm2613884d1_ex99-1.htm"
+  },
+  {
+   "name": "CMS: negotiated Medicare prices for 2027",
+   "date": "2025.11",
+   "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf"
+  },
+  {
+   "name": "Roche nine-month 2026 report (search extract)",
+   "date": "2026.10.22",
+   "url": "https://assets.roche.com/f/176343/x/cb5207798e/221026_ir_q3.pdf"
+  },
+  {
+   "name": "News report on J&J Q3 2026 (Tremfya sales)",
+   "date": "2026.10.13",
+   "url": "https://www.nasdaq.com/articles/jj-q3-earnings-beat-estimates-sales-miss-view-raised-stock-down"
+  },
+  {
+   "name": "AbbVie Q3 2026 results release",
+   "date": "2026.10.30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm"
+  },
+  {
+   "name": "Amgen release: DeLLphi-305",
+   "date": "2026.10.24",
+   "url": "https://www.amgen.com/newsroom/press-releases/2026/10/imdelltra-in-combination-with-imfinzi-reduced-risk-of-death-by-an-unprecedented-58-in-firstline-extensive-stage-small-cell-lung-cancer"
+  },
+  {
+   "name": "BeOne 8-K: Imdelltra royalty sale",
+   "date": "2025.08.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828025041082/bgne-20250825.htm"
+  },
+  {
+   "name": "Royalty Pharma 8-K: Revolution Medicines tranche terms",
+   "date": "2026.04.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000119312526152145/d871473d8k.htm"
+  },
+  {
+   "name": "Royalty Pharma and Revolution Medicines funding release",
+   "date": "2025.06.24",
+   "url": "https://www.royaltypharma.com/news/royalty-pharma-and-revolution-medicines-enter-into-funding-agreements-for-up-to-2-billion/"
+  },
+  {
+   "name": "Astellas half-year supplement (search extract)",
+   "date": "2026.10",
+   "url": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_sup_en.pdf"
+  },
+  {
+   "name": "Royalty Pharma release: frexalimab royalty",
+   "date": "2024.05.09",
+   "url": "https://www.royaltypharma.com/news/royalty-pharma-to-acquire-royalty-interest-in-sanofis-frexalimab/"
+  },
+  {
+   "name": "Royalty Pharma release: olpasiran royalty",
+   "date": "2022.11.09",
+   "url": "https://www.royaltypharma.com/news/royalty-pharma-agrees-acquire-royalty-interest-olpasiran/"
+  },
+  {
+   "name": "Royalty Pharma release: cliramitug royalty",
+   "date": "2026.07.22",
+   "url": "https://www.royaltypharma.com/news/royalty-pharma-acquires-royalty-interest-in-astrazenecas-cliramitug-for-up-to-425-million-from-neurimmune/"
+  },
+  {
+   "name": "Royalty Pharma 8-K: rates on the MorphoSys royalties",
+   "date": "2024.02.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802768/000119312524024761/d105575d8k.htm"
+  },
+  {
+   "name": "Royalty Pharma release: JNJ-4804 funding",
+   "date": "2026.03.30",
+   "url": "https://www.royaltypharma.com/news/royalty-pharma-announces-rd-funding-collaboration-for-chronic-immune-mediated-diseases/"
+  },
+  {
+   "name": "J&J release: DUET-CD and DUET-UC",
+   "date": "2026.05.05",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-investigational-co-antibody-therapy-jnj-4804-shows-potential-to-raise-the-bar-for-clinical-efficacy-in-treating-refractory-inflammatory-bowel-disease"
+  },
+  {
+   "name": "Royalty Pharma 8-K: litifilimab results",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001802768/000119312526485934/d149199d8k.htm"
+  },
+  {
+   "name": "Royalty Pharma release: pelacarsen and the Spinraza cap",
+   "date": "2026.09.04",
+   "url": "https://www.royaltypharma.com/news/royalty-pharma-announces-update-on-novartis-phase-3-topline-results-for-pelacarsen/"
+  },
+  {
+   "name": "Zymeworks 8-K exhibit: $250M note",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937653/000119312526084082/d118476dex991.htm"
+  },
+  {
+   "name": "Cytokinetics 10-K for 2025, note on the Royalty Pharma agreements (aficamten and omecamtiv royalties)",
+   "date": "2026.02.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526076495/R12.htm"
+  },
+  {
+   "name": "Cytokinetics Q3 2026 results release (Myqorzo sales; filing plan for the second use)",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001061983/000119312526447198/cytk-ex99_1.htm"
+  },
+  {
+   "name": "10-Q note: shareholders' equity and the awards paid on deal profits",
+   "date": "2026.11.04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802768/000180276826000028/R13.htm"
+  },
+  {
+   "name": "American Heart Association: pelacarsen outcomes trial (search extract)",
+   "date": "2026.11.07",
+   "url": "https://newsroom.heart.org/news/lp-a-horizon-trial-lp-a-fell-by-78-but-cardiovascular-outcomes-unexpectedly-neutral"
+  }
+ ],
+ "researchNotes": "Researched on request on 24 Dec 2026 from three fact files (finance, approved products, drugs in trials) and a separate source check of the same day. A second check followed; see the last paragraph. What the market pays. 573.6M shares x $67.37 = $38,644M, plus $10,283M of notes, sums owed and staff awards already earned, less $263.7M of cash and $1,137M of loans and holdings = $47,526M. Against that the model has $20,256M: approved products $18,391M, drugs not yet approved $1,865M. The costs outside the lines take off $2,259M. Model check (valuation date 2026.9, 9%, tax 21%): Trikafta $3,033M ($5.29); Alyftrek $1,778M ($3.10); Trelegy Ellipta $791M ($1.38); Tysabri $1,047M ($1.83); Evrysdi $1,668M ($2.91); Tremfya $1,541M ($2.69); Voranigo $1,801M ($3.14); Xtandi $139M ($0.24); Imbruvica $261M ($0.45); Imdelltra $1,125M ($1.96); Rasonque $991M ($1.73); Myqorzo $526M ($0.92); smaller approved products $3,690M ($6.43); aficamten's second use $201M ($0.35); frexalimab $638M ($1.11); olpasiran $202M ($0.35); cliramitug $114M ($0.20); trontinemab $283M ($0.49); JNJ-4804 $286M ($0.50); litifilimab $140M ($0.24). Less net debt, plus other assets: $19.83 (-70.6%). After costs $15.89 (-76.4%); stress test $10.02 (-85.1%); stress test after costs $6.08 (-91.0%). Check against receipts. In the first modelled year the approved lines pay $3,611M. Guidance for 2026 is $3,500M to $3,550M of Portfolio Receipts, about $65M of it milestones, so royalties of about $3,440M to $3,470M (10% to 11% growth on $3,127M). The model is 2.4% above the middle of guidance and 4.5% above the royalties in it. By product, model against my estimate for 2026 (nine months reported plus a fourth quarter): cystic fibrosis $933M, $930M; Trelegy $342M, $342M; Tysabri $260M, $259M; Evrysdi $291M, $278M; Tremfya $374M, $297M; Voranigo $227M, $208M; Xtandi $197M, $197M; Imbruvica $122M, $135M; Imdelltra $79M, $81M; smaller products $746M, $775M; Rasonque $30M, almost nothing paid yet; Myqorzo $8M, a few million so far. Tremfya and Voranigo stand higher because the lines start at the latest quarter's sales, and receipts follow sales by a quarter. That lag is not modelled: it delays each payment but also means that a quarter of past sales is still to be paid. Receipts by year on the contract paths (tiers and end dates applied): approved products $3,533M in 2027, $3,790M in 2030, $3,466M in 2031, $2,359M in 2035; drugs in trials at their odds $89M in 2030 and $554M in 2035. The company targets at least $4.7B in 2030, a figure that assumes it loses against Vertex (transcript extract); whether it counts deals not yet made was not checked. Cystic fibrosis path: the same as in the tracker's Vertex record, reviewed the same day (Trikafta and the older medicines $10,270M today, falling to $5,250M by 2031; Alyftrek $2,823M, rising to $9,850M; exclusivity to mid-2037 and mid-2039). Franchise sales and the share that is Alyftrek are 2026 $13.1B (22%), 2027 $12.8B (28%), 2028 $13.6B (39%), 2029 $14.6B (50%), 2030 $15.4B (59%), 2031 $15.1B (65%); then level near $15.1B. The engine draws a straight fall and an S-shaped rise, so the franchise reads low in 2027 and high in 2030; over five years the sum is right (Vertex record). The two lines pay $825M in 2030, against management's figure of about $800M if it loses (transcript extracts); at 8% it would pay $1,141M, against \"north of $1 billion\" if it wins. Sales in 2025 were $11,795M; the $11,725M in the company's 10-K used projections. The middle of 2027 for the result rests on press reports only. The base case is what Vertex pays today, not a forecast of the ruling. Sensitivities, each with the value after costs in brackets. Alyftrek at the claimed rate $22.93 ($18.99). Ending two years earlier: Trelegy $19.19 ($15.26), Xtandi (worth nothing then) $19.58 ($15.65), Imbruvica $19.75 ($15.82), all three $18.88 ($14.94). The three largest growing royalties each halved: Tremfya $18.48 ($14.55), Voranigo $18.26 ($14.32), Evrysdi $18.37 ($14.44), all three $15.46 ($11.52). Every drug in trials worth nothing (the firm payments stay owed) $16.58 ($12.64); every approval certain $22.83 ($18.89). Every end date three years earlier $10.66 ($6.73), three years later $27.27 ($23.34). The smaller products halved $16.46 ($12.52). Discount rate 6% $25.41 ($21.20), 7.5% $22.44 ($18.38), 10.5% $17.51 ($13.69). Without the two aficamten lines $18.56 ($14.62). Yearly spending 20% higher $15.10, 20% lower $16.68 after costs. Tax at zero, which is what the company books, $29.34 ($25.41). Notes at their fair value $22.27 ($18.33). What would make the model equal the price. All royalties, approved and in trials, would have to be 2.35 times as large. Portfolio Receipts in 2030 would then be $9,100M, against $3,878M here and the company's target of at least $4,700M; after costs $9,532M. Cystic fibrosis alone would have to pay 6.7 times as much, for as long. Tax. The engine takes 21% of every line's profit, as it does for every company, and it is not changed for this record. Royalty Pharma booked no income tax in any period of the 10-Q. So two sets of values stand side by side. On the engine's tax: $19.83, $15.89 after costs, $10.02 under the stress test and $6.08 with both. With no tax: $29.34, $25.41, $16.93 and $12.99. The read rests on the first set, the tracker's own footing; the reviewed Ligand and Innoviva records also stand on the 21%, and Ligand's quotes its value at zero tax beside it. The read is the same on the second set: the highest of the eight figures, $29.34, is 56% below the price. With no tax and a 7.5% discount rate together the value is $32.66 ($28.59). Whether the company's low tax will last was not looked into. Deals not yet made. The company puts most of its cash flow into new royalties ($2,596M in 2025, $1,239M in nine months of 2026). The tracker values only what the company owns today, at 9%, the rate its rule sets for a profitable company, and gives nothing for deals not yet made. A lower rate does not fill the price: at 7.5% the model value is $22.44 and at 6% $25.41. What the price asks of them, on my arithmetic: the price exceeds the value after costs by $29,529M in all. If $2.5B a year goes into new deals for 15 years (present value $21,046M), each dollar must be worth $2.40 when spent. On deals that pay a level sum for 13 years that is a return of about 35% a year before tax, where 9% would only earn its keep. With tax at zero and the Vertex case won, the same sum gives $2.04 for each dollar and about 28% a year. A check that owes nothing to my sales figures. The 10-Q gives a fair value for the royalty assets of $24.7B ($0.9B current and $23.8B other), 6% to 7% of which belongs to older investors, so about $23.1B, before tax. With my net debt and other assets that is $24.79 a share. My model with tax at zero gives $29.34. Both are far below $67.37. Rates and shares kept. On six of the royalties the company names it keeps 82.4% to 86.8%; the rest goes to older investors. Reported receipts are already net of that, so the rates here are net too and nothing is taken off again. On Erleada the share kept is 86.2% and the royalty ends in 2032 (10-K, per the source check); its schedule starts from reported receipts ($46.2M in 2025), which are already net, so the share is not applied again. Where tiers apply, one flat rate with the same present value is entered. Where a contract stops dead (Trelegy, Tremfya, Xtandi, Imdelltra, Rasonque, frexalimab), the end year is set so that the present value is that of the contract, because the engine lets sales fade for six years. The smaller approved products, by my schedule: Cabometyx (US ended Sept 2026) $94M in 2026, $6M in 2030; Promacta $40M in 2026, $0M in 2030; Spinraza (stops at $550M in all) $53M in 2026, $95M in 2030; Trodelvy $60M in 2026, $93M in 2030; Amvuttra $41M in 2026, $72M in 2030; Erleada $50M in 2026, $39M in 2030; Niktimvo $36M in 2026, $76M in 2030; Yorvipath (US) $30M in 2026, $70M in 2030; Skytrofa (US) $21M in 2026, $22M in 2030; Orladeyo $42M in 2026, $41M in 2030; Rytelo $19M in 2026, $29M in 2030; Avlayah $9M in 2026, $20M in 2030; Crysvita (Europe) $35M in 2026, $38M in 2030; Mimrylo $0M in 2026, $12M in 2030; Zoryve $4M in 2026, $32M in 2030; Jideytro and Nelkarmi $0M in 2026, $36M in 2030; Weltruza (royalty part) $0M in 2026, $16M in 2030; Not split out by the company $211M in 2026, $166M in 2030. The last item is what is left of the company's \"other products\" after the named ones; nothing published says what it is. Checks against the partners' records, present value at 9% before tax: Niktimvo $456M (Syndax record $447.8M at 10.5%), Orladeyo $265M (BioCryst record $263.5M at 9%), Rytelo $147M (Geron record $149.5M at 10.5%). Zoryve's 3% comes from a call transcript. Nelkarmi's rate is not published; I use about 1.5%, as on Jideytro. Promacta is in this group although it once had a line of its own: it paid $9M in Q3 2026. Partners' records. Rasonque follows the Revolution Medicines record's sales, odds and dates, with the royalty at 4.55%, 2.50% and 1.00% by tier. Olpasiran follows the Arrowhead record's view of the trial (35% to read out well). Voranigo grows here and is held flat in the Agios record, for the reason given in the line. Myqorzo and aficamten's second use follow the Cytokinetics record line for line (sales, odds, launch and patent year). Spinraza, Orladeyo, Niktimvo, Yorvipath, Skytrofa, Rytelo, Avlayah, Amvuttra and Mimrylo use the partners' sales. The Zymeworks record expects the $100M Trelegy milestone that is owed here. Omecamtiv: the comparison file on heart failure and the Cytokinetics record put the final result after May 2028, later than Royalty Pharma's 10-K. Not given a line, because each is worth less than 1% of the value: seltorexant about $56M, obexelimab about $43M, ecopipam about $60M, deucrictibant about $36M, pelabresib about $19M, omecamtiv about $44M, ulacamten about $5M. Together $263M, or $0.46 a share, at the partners' or my own inputs; this is not in the value. Omecamtiv is the 5.5% royalty in the Cytokinetics 10-K, at that record's 40% odds and $900M of peak sales, before the older investors' part of this royalty of 2017; the separate funding is in other assets. Obexelimab: the lupus Phase 2 missed, so only IgG4-related disease counts, and the $75M due on its approval is taken off; the $75M payment tied to INDIGO appears not to have been made by 30 Sep 2026 (an inference). Also without value: TEV-'408 in vitiligo (Phase 2b; rate not published; its $58.5M of funding is in debt), tulmimetostat (Phase 1/2), and options to fund TEV-'408 ($425M) and ulacamten (up to $150M). Costs and interest. The engine nets the notes at face value, so interest is not charged as well. Research funding ($200.8M in nine months) is money paid for royalties: what is still owed is in debt, once. Profile: profitable_commercial (9%), because operating income was $1,107.0M in nine months of 2026 even after $219.8M of write-downs; the neighbouring rate is 10.5%. The $774.4M booked for staff awards already earned is in debt, as a claim that past work has created; the yearly cost covers new awards. Without it the value is $21.18 ($17.24). Could not be confirmed from a primary source: the discussion section of the 10-Q; the month of the arbitration result; the Zoryve rate; the return on JNJ-4804; the split on Imdelltra above $1.5B; the split of the litifilimab milestones; end dates for olpasiran, cliramitug and trontinemab; Q3 2026 sales of Tremfya, Trelegy, Evrysdi and Imdelltra (search extracts or news). Also not confirmed: the end date of the aficamten royalty and the cases in which its rate is reduced; whether the US filing for aficamten's second use is in; the size of the founder's part of the awards. Patient counts and net prices for the drugs in trials are my estimates. Second check, 24 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the source checker's table, the engine's code, the tracker's cost calculator and the tracker's records of the partners; the reviewer also opened, that day, the 10-Q's note on shareholders' equity and awards, Royalty Pharma's 10-K for 2025, the note on the Royalty Pharma agreements in Cytokinetics' 10-K for 2025 and Cytokinetics' results release of 4 Nov 2026). Seven things changed. (1) A royalty that the draft and the fact files had missed: 4.5% of the first $5.0B of yearly sales of aficamten, sold as Myqorzo since January 2026 (Cytokinetics' 10-K; $44.5M of sales in the third quarter). Two lines were added on the Cytokinetics record's inputs: the approved use, $526M, and the second use at 80% odds, $201M, together $1.27 a share. About $4M a year came out of the unsplit small products so that nothing is counted twice, and omecamtiv's 5.5% royalty joined the drugs that are named and not valued. (2) Cystic fibrosis sales now follow the reviewed Vertex record: Trikafta and the older medicines $10,270M falling to $5,250M by 2031 (the draft had $10,220M to $5,000M) and Alyftrek rising to $9,850M (the draft had $10,000M). (3) The rate kept on Trikafta and the older medicines is 8.13%, not 7.94%. The rate climbs through each calendar year, and the draft measured it on three quarters that left out a high one; four quarters of receipts give 8.13% to 8.14%, and so does Vertex's own royalty cost. The rate is held flat; if the contract's tiers are counted on Trikafta's own falling sales it would drift down, and at 7.5% throughout the value is $19.42. The two cystic fibrosis lines moved from $4,675M to $4,811M. (4) Litifilimab: odds 80% to 70%, and the $125M of milestones taken out, because the filing sizes $250M for litifilimab as a whole and not what cutaneous lupus alone would pay; the line moved from $216M to $140M. (5) Trontinemab's launch moved from early 2029 to mid-2029, since results are due in the first half of 2028 and filing and review follow ($295M to $283M). (6) Yearly spending $529M to $556M: the calculator had set $46.8M a year of the contingent payments on olpasiran and cliramitug against the cost base, but those are payments for royalties, not operating costs. (7) The seltorexant event now cites the company's 10-K, and a dated event was added for aficamten's second use. Per share: model value $18.51 to $19.83; after costs $14.76 to $15.89; stress test $9.08 to $10.02; stress test after costs $5.33 to $6.08. The read does not change. Kept after checking. Cash: $513.7M less the $250M lent in October, which is counted once, in other assets. Debt: the notes at face value and the $708.5M of firm sums owed, none of which is also in a line; sums that depend on success are in the lines, at the odds. The $774.4M for staff awards stays in debt, with the reason corrected: the 10-Q says the awards are settled about half in cash and half in new Class A shares issued at settlement, so they are not in the 573.6M shares and nothing is counted twice. The other assets, none of which is also a line. The end of every royalty. It is the contract's date for Trelegy and Rasonque. It is the company's own expected end of the royalty for Evrysdi, Tremfya, Voranigo, Xtandi, Imdelltra and frexalimab. It is the product's date for the cystic fibrosis medicines (Vertex's patent years, which are earlier than the 2039 to 2041 the company expects; the contract has no end), Imbruvica (first US copies), Myqorzo (patent), JNJ-4804 and litifilimab (twelve years of exclusivity). It is 2035, where the company's schedule stops, for Tysabri, whose contract has no end. For olpasiran, cliramitug and trontinemab no date was found and the writer's estimates stand. The grouped line: its schedule for the company's \"other products\" row comes to $457M for 2026 without Myqorzo, against $368M reported in nine months, about $491M at a yearly rate, so it is not above what is reported; the five small products the company names match their receipts. The first modelled year of the approved lines, $3,611M, is 2.4% above the middle of the 2026 guidance, because the lines start at the latest quarter's sales. The odds and peak sales of the other drugs in trials. The stock cost in the yearly spending, on the tracker's rule, with the figure for awards already made beside it. The grades and the read. Not confirmed from a primary source, and for the owner to know: the return on JNJ-4804 (the 5% royalty is an assumption; the line is worth $286M against $375M still owed); Royalty Pharma's part of the Imdelltra royalty above $1.5B of sales (half is assumed); what is in the unsplit small products ($211M a year, a guess that falls to nothing by 2038); the month of the arbitration ruling (press only); the end dates of the royalties on olpasiran, cliramitug, trontinemab and aficamten; the schedule of the $100M Teva repays on Weltruza (a search extract); the founder's part of the awards, a claim on the same royalties that no filing sizes and the value leaves out; the cases in which the aficamten rate is reduced; the contract's tiers on the cystic fibrosis royalty; the 10-Q's discussion section. The record has 20 lines against an aim of about sixteen: each passes the tracker's tests for a line, and none was folded to make room.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The shares closed at $67.37, near the top of a 52-week range of $38.29 to $73.86. The market pays $47.5B for the royalties; the model has $20.3B, and the company's own fair value is $24.7B before the older investors' part. Two values stand side by side. With the 21% tax the tracker applies to every company: $19.83 (-70.6%), $15.89 after costs. With no tax, which is what the company books: $29.34 (-56.4%), $25.41 after costs. The read rests on the first, the tracker's own footing, and it is the same on the second.",
+  "marketFears": [
+   "Vertex wins and pays 4% on Alyftrek for good.",
+   "Xtandi, Trelegy and Tremfya end between 2027 and 2032.",
+   "More failures among drugs in trials, after three in 2026.",
+   "Medicare prices on Trelegy, Xtandi and Erleada."
+  ],
+  "closesGap": [
+   {
+    "event": "Q4 results and first guidance for 2027",
+    "date": "2027-02-24"
+   },
+   {
+    "event": "Arbitration on the Alyftrek royalty (press reports only)",
+    "date": "2027-08-31"
+   },
+   {
+    "event": "FREXALT results for frexalimab",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Portfolio Receipts are not profit: much of each payment is the return of what was paid for the royalty.",
+   "Without new deals receipts run down, to $2,359M from approved products in 2035.",
+   "Stock and award costs are large: $334.8M in nine months of 2026, left out of the company's headline cost ratio."
+  ],
+  "financing": "$8.8B of notes with an average life of about 12 years, $513.7M of cash at 30 Sep 2026 and an undrawn $1.8B credit line. $1,000M falls due in September 2027. No share sale is modelled: the company buys shares back and pays a dividend.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value of $19.83 is far below $67.37, the value after costs is $15.89, and with both the costs and the stress test it is $6.08. That is on the tracker's 21% tax. With no tax, as the company books, the same three figures are $29.34, $25.41 and $12.99, so the read is the same on both. No single input closes the gap: the claimed rate on Alyftrek gives $22.93, every approval certain $22.83, a 6% discount rate $25.41. No tax, a 7.5% rate, the Vertex case won and every approval certain, all at once, give $41.31. The tracker values only what the company owns today and gives nothing for deals not yet made; the price needs each dollar of new deals to be worth about $2.4, a return near 35% a year."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "Royalties on the cystic fibrosis medicines of Vertex",
+  "reason": "Cystic fibrosis pays to about 2039, Voranigo to 2038 and Imdelltra to 2038 to 2041, across many sellers, so no single drug decides the outcome. The weakness: Trelegy, Xtandi and Tremfya end by 2032, the cystic fibrosis rate is falling, and receipts shrink unless new royalties are bought.",
+  "exclusivityThrough": "2037 (Trikafta), 2039 (Alyftrek)",
+  "threats": [
+   "Alyftrek at 4% for good",
+   "Tremfya and Trelegy royalties end between 2029 and 2032",
+   "Copies of Tysabri"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-24",
+  "checked": true,
+  "annualUSDm": 556,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator. Cost base $537M a year: cash operating costs of about $203M (5.75%, the middle of guidance, of $3,525M of receipts) and stock compensation of about $334M. That is $334.8M in nine months, $446M at a yearly rate, less about $112M for the Class E interests ($538.9M over 4.8 years), which are already in the share count. A cross-check from the balance sheet: the liability for staff awards rose by $196.6M in nine months and $32.9M was settled, $229.4M in all, about $306M a year. The lines carry no operating cost, so all of the $537M is charged; with growth of 0% to 3% a year the calculator gives $556M a year, $2,259M in present value or $3.94 a share. The sums that depend on success and are set against the olpasiran, cliramitug and smaller-product lines are payments for royalties, not operating costs, so the calculator does not net them against this cost base. Without stock compensation it is $210M a year and the value after costs $18.34. Left out: research funding (a purchase of royalties), write-downs and interest. Most of the stock cost is the staff's 20% share of the profit on each two-year group of deals. What they have already earned ($774.4M) is in debt; the yearly figure stands for what they earn from now on, at today's rate, which is the tracker's rule. That may be too much for a portfolio that only runs down, as the model has it: on awards already made only $140.8M is still to be expensed (10-Q), and awards on later deals are paid out of profits that the model does not count. With the cash costs and that $140.8M alone the value after costs would be $18.11.",
+  "untilYear": 2031.9,
+  "untilBasis": "The rule charges the gap for up to five years, to 2031.9. The overhead goes on as long as deals are made; charged for ten years the value after costs would be $13.33.",
+  "raiseUSDm": 0,
+  "raiseBasis": "None. Operations brought in $2,132.8M in nine months of 2026, and $1.8B of credit is undrawn.",
+  "_method": "costgap.js with gen/gap.json in the company folder: rev0 the sum of the approved lines, cost0 537, stock compensation 334; share equal to each royalty rate, cost of sales nil; devAmount 0 for olpasiran, cliramitug and the smaller products, whose contingent payments are not in the cost base.",
+  "_checkNote": "Second check, 24 Dec 2026: the yearly figure moved from $529M to $556M. The cost base is kept at $537M: cash costs at the middle of guidance, $203M, and $334M of stock cost (the movement in the award liability gives about $306M a year). Changed: the calculator no longer sets the contingent payments on olpasiran and cliramitug ($46.8M a year to 2029) against that cost base, because they are payments for royalties and are not in it. Checked against the 10-Q: general and administrative costs of $471.5M in nine months, $334.8M of it stock compensation; the liability for staff awards ($774.4M, in debt, settled about half in cash and half in new shares) and the $140.8M still to be expensed on them. Interest is not in the figure, because the engine nets the notes at face value; research funding is not either, because what is owed is in debt. No raise: operations brought in $2,132.8M in nine months of 2026. The stock cost follows the tracker's rule, under which today's expense stands for awards still to be made; the basis sentence gives the value without it and on the awards already made alone."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-24",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "frexalimab",
+  "drug": "frexalimab",
+  "indication": "Multiple sclerosis",
+  "evidence": "A controlled Phase 2 in 129 people: 89% fewer new active lesions than placebo at 12 weeks (79% with the shot under the skin). At three years, without a control, 0.11 relapses a year and 86% free of relapse (secondary source).",
+  "vsStandard": "Not compared with antibodies against CD20, the standard. FREXALT compares it with an older pill.",
+  "mechanism": "Blocks CD40 ligand, a signal between T cells and other immune cells; it does not remove B cells. No drug with this target is approved, and the controlled evidence is on scans in a small group, which is why the grade is not higher.",
+  "path": "FREXALT results in 2027 and FREVIVA in 2028; Sanofi would file and sell.",
+  "risk": "No Phase 3 proof yet, and a crowded market that already has strong drugs.",
+  "provesIt": {
+   "event": "FREXALT Phase 3 results",
+   "date": "2027-12-31"
+  },
+  "_note": "Royalty Pharma owns a royalty, not the drug. The line is worth $638M, $1.11 a share. It is graded because it is the largest line among the drugs not yet approved. Aficamten's second use, a smaller line ($201M), is proven in a controlled Phase 3 trial."
+ }
+}

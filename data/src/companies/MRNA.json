@@ -1,0 +1,975 @@
+{
+ "ticker": "MRNA",
+ "name": "Moderna, Inc.",
+ "exchange": "Nasdaq",
+ "hq": "Cambridge, Massachusetts",
+ "website": "https://www.modernatx.com",
+ "status": "independent",
+ "statusNote": "No offer for the company or strategic review was found. The chief legal officer leaves on 31 Mar 2027; a chief operating officer started on 5 Oct 2026 and a chief commercial officer on 15 Jun 2026.",
+ "profile": "commercial_stage",
+ "oneLiner": "Moderna sells COVID-19, RSV and flu vaccines (about $2.3B of revenue guided for 2026) and shares with Merck a cancer treatment made for each patient, intismeran, which cut the risk of melanoma coming back, or of death, by 42% in a Phase 3 trial and is before the FDA for a decision by 28 Jun 2027.",
+ "whyOnList": "Added on request on 24 Dec 2026; there was no first-pass row. At $250.86 the market value is $101.5B ($109.8B diluted). The market pays $105.9B for the products and drugs. The model has $8.5B: vaccines $4.8B, intismeran $3.7B. That is $28.39 a share (-88.7%), and $5.32 after spending the drug lines do not carry.",
+ "therapeuticAreas": [
+  "Infectious disease",
+  "Oncology"
+ ],
+ "market": {
+  "price": 250.86,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 101503.2,
+  "sharesBasicM": 404.621,
+  "sharesDilutedM": 437.59,
+  "sharesNote": "Basic: 404,620,975 shares at 30 Oct 2026 (10-Q cover). Diluted at $250.86. Awards: the last full table, 31 Dec 2025, has 27.18M options at $38.63 and 11.20M stock units. Shares issued since then are already in the basic count, so I use the later total in the Q3 10-Q, 37M awards left out of the nine-month count, split as at year-end: 26.2M options, which add 22.2M by the treasury method, and 10.8M units in full = 437.59M. The split, and the old average price for awards made in 2026, are assumptions; on the year-end table instead the value is $28.31. Convertible notes ($3.0B, 0%, due 2032): 14.2461M shares at $210.58, below the share price. The principal is counted as debt. The excess over $210.58 would be 2.3M shares, and the capped call bought with the notes pays that back up to about $392.62, so no shares are added. Without the capped call the value would be $28.25. The other way round, with all 14.2M shares counted and no debt for the notes, it is $34.14; that is higher only because it has holders take shares worth far less, on this model, than the $3.0B they are owed. No warrants, preferred shares or later share sale were found.",
+  "cashUSDm": 7976.0,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash $1,195M, current investments $3,976M and longer investments $2,805M at 30 Sep 2026 (10-Q). The $950M paid to Arbutus and Genevant in July 2026 has already left, and the notes' proceeds of about $2.6B, after the capped call, are in. Nothing was raised or paid since that changes it. The company guides to $8.1B to $8.3B at the end of 2026, helped by collecting $1.4B of receivables; that is not used.",
+  "debtUSDm": 3600.0,
+  "debtNote": "At face value: $3,000M of convertible notes due 1 Mar 2032 and the $600M term loan (about 9.23% at 30 Sep 2026; margin since cut and maturity moved to 24 Nov 2031). Left out: $653M of operating leases, and $900M of loans not drawn. The finance chief says those have no contingency since the November amendment; the 8-K says \"applicable conditions\" remain.",
+  "quarterlyOpexUSDm": 865,
+  "runwayGuidance": "No statement on how long the cash lasts was found; the liquidity sections of the 10-Q and 10-K could not be opened. Guidance for 2026: revenue up 15% to 25%, cost of sales about $1.7B with $0.9B of settlement charge, research about $2.7B, selling and administration about $1.0B. Cash costs: about $4B in 2027 and $4.0B to $4.5B a year through 2030. In November 2025 the company aimed at cash breakeven in 2028. On 12 Nov 2026 it spoke of that only in the past tense and named no new year; no formal withdrawal was found. Quarterly costs shown are Q3 research ($583M) and selling and administration ($282M).",
+  "ltmRevenueUSDm": 2525,
+  "consensusPriceTargetUSD": 169.89,
+  "analystRatingSummary": "23 analysts, average target $169.89, median $175, from $45 to $305; consensus Hold (stockanalysis.com, 18 Dec 2026; secondary). Forecast revenue $2.41B for 2026, $2.69B for 2027 and $3.72B for 2028 (TIKR, 3 Dec 2026; secondary). The average target is itself about a third below the share price."
+ },
+ "otherAssetsUSDm": -489.8,
+ "otherAssetsNote": "-$490M: the further payment that may be owed in the lipid nanoparticle cases. Up to $1.3B falls due within 90 days if the appeals court finds that the US government-contractor law does not shield the doses; part of it if the shield covers some. Argued 5 Nov 2026, no ruling found on 24 Dec 2026 (the docket was not opened). Moderna has booked nothing because it does not think a loss probable. $1,300M paid in about 0.6 years, at 10.5%, is $1,224M; x 40% odds. It sits here as a negative, not in debt, because it is uncertain. The odds and the date are those of the Roivant record, which counts the receiving side at 40%; the Arbutus record carries $100M for all its patent cases, which fits. Those records take 21% tax off what is received. I take no tax relief here, because Moderna pays almost no tax. Owed in full the value is $26.71; not at all $29.51. No amount is set aside for the other patent suits (BioNTech, CureVac, Sanofi units, Northwestern, Bayer, mNG Bio): none is sized in a filing. Not valued: tax losses (at 31 Dec 2025, $4.1B federal and $3.3B state, with $111M of research credits), damages Moderna may win from Pfizer and BioNTech in Germany, the UK or the US, and milestones from Recordati. The company guides to negligible tax for 2026; the engine takes 21% on every line.",
+ "thesis": {
+  "bull": [
+   "Intismeran cut recurrence or death by 42% against pembrolizumab alone in a double-blind trial of 1,137 patients, and the earlier Phase 2b result has held for five years.",
+   "FDA priority review, decision by 28 Jun 2027. Nine Phase 2 and 3 trials are running, three of them Phase 3 in lung cancer.",
+   "COVID-19 sales grew 28% in Q3 2026 while Comirnaty's fell 29%. EU countries can buy more freely from 2027.",
+   "Four vaccines are approved in the EU, and mFLUSIVA was approved in the US in August 2026.",
+   "$8.0B of cash and investments against $3.6B of debt, most of it at 0% interest."
+  ],
+  "bear": [
+   "At $250.86 the market pays $101.1B for intismeran after the vaccines at model value, which takes 23 times my sales figures.",
+   "Merck takes half of the profit, and a product made one patient at a time is dear to make.",
+   "Survival is not yet significant, and nothing controlled has been reported outside melanoma.",
+   "Cash costs of $4.0B to $4.5B a year through 2030, against about $2.3B of revenue. The breakeven target for 2028 is no longer repeated.",
+   "Up to $1.3B more may be owed over lipid nanoparticle patents, and six other suits are open."
+  ],
+  "keyDebate": "How large can intismeran be? For the model value to reach the price, its uses would need $144.8B of peak sales a year at my odds, against $6.2B here, and $110.8B even if every approval were certain. Keytruda, the best-selling cancer medicine, sold $31.7B in 2025 (Merck's figure as this tracker's BioNTech record quotes it; not opened again here). At that level for intismeran, with every approval certain, the model gives $84.96 a share."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Guided for late 2026; no result found on 24 Dec 2026",
+   "certainty": "guided",
+   "event": "Pivotal data for mRNA-3927 in propionic acidemia (open label, each patient compared with the year before)",
+   "assetId": "",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": 55,
+   "winLooksLike": "Clearly fewer metabolic crises than in the year before. Recordati holds the commercial rights, so the gain to Moderna is milestones of up to $110M and a royalty.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001682852/000168285226000194/exhibit9912026q3pressrelea.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Year-end 2026 or 2027 (company, on a call)",
+   "certainty": "guided",
+   "event": "INTerpath-004: interim look in kidney cancer after surgery (Phase 2, 272 patients)",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 35,
+   "winLooksLike": "A significant gain in disease-free survival. The company says a filing would need a very strong result.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06307431"
+  },
+  {
+   "date": "2027-01-28",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Registry primary completion 28 Jan 2027",
+   "certainty": "estimated",
+   "event": "H5 pandemic flu vaccine Phase 3 completes (antibody goals)",
+   "assetId": "",
+   "type": "Phase 3 readout",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "Antibody goals met; sales would depend on government orders.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07496450"
+  },
+  {
+   "date": "2027-02-12",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "February 2027 (my estimate from last year's date)",
+   "certainty": "estimated",
+   "event": "Fourth-quarter results with the first 2027 revenue guidance",
+   "assetId": "covid-19-vaccines",
+   "type": "Earnings",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Revenue growth in vaccines without intismeran, with cash costs held at about $4B.",
+   "sourceUrl": "https://www.biospace.com/press-releases/moderna-outlines-next-phase-of-growth-at-analyst-day"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Registry primary completion 15 Feb 2027",
+   "certainty": "estimated",
+   "event": "Norovirus vaccine Phase 3: next step after the missed interim",
+   "assetId": "",
+   "type": "Regulatory",
+   "importance": "low",
+   "posPct": null,
+   "winLooksLike": "Regulators accept a route forward. No value is counted.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06592794"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "2027 (est.)",
+   "certainty": "estimated",
+   "event": "Appeals court ruling on up to $1.3B more owed to Arbutus and Genevant (No. 26-1581, argued 5 Nov 2026; the court gives no date)",
+   "assetId": "",
+   "type": "Legal",
+   "importance": "medium",
+   "posPct": 60,
+   "winLooksLike": "The court holds that the government-contractor law shields the doses, and nothing more is owed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000047/mrna-20260303.htm"
+  },
+  {
+   "date": "2027-04-23",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Registry primary completion 23 Apr 2027; the company says 2027",
+   "certainty": "guided",
+   "event": "INTerpath-005: final analysis in bladder cancer after surgery (Phase 2)",
+   "assetId": "",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "A formal gain in disease-free survival. The December 2026 threshold was not a formal test and no figures were given.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06305767"
+  },
+  {
+   "date": "2027-06-16",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Registry primary completion 16 Jun 2027",
+   "certainty": "estimated",
+   "event": "COVID-19 vaccines against placebo in 30,000 people aged 50 to 64 without high-risk conditions",
+   "assetId": "covid-19-vaccines",
+   "type": "Phase 4 readout",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "Clear protection, which could support a wider US label (my inference).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07266558"
+  },
+  {
+   "date": "2027-06-28",
+   "windowEnd": "2027-06-28",
+   "dateLabel": "28 Jun 2027",
+   "certainty": "fixed",
+   "event": "FDA decision on intismeran with pembrolizumab in resected melanoma",
+   "assetId": "intismeran-melanoma",
+   "type": "FDA decision",
+   "importance": "high",
+   "posPct": 93,
+   "winLooksLike": "Approval for stage IIB to IV with the Marlborough plant cleared; the price comes with it.",
+   "sourceUrl": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/"
+  },
+  {
+   "date": "2027-09-01",
+   "windowEnd": "2027-11-30",
+   "dateLabel": "Autumn 2027",
+   "certainty": "estimated",
+   "event": "First full season for mFLUSIVA in the US and first combination vaccine sales in Europe",
+   "assetId": "mflusiva-influenza",
+   "type": "Commercial",
+   "importance": "medium",
+   "posPct": null,
+   "winLooksLike": "US pharmacy contracts and European tenders that point to several million doses.",
+   "sourceUrl": "https://www.biospace.com/press-releases/moderna-outlines-next-phase-of-growth-at-analyst-day"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (my estimate; registry completion June 2030)",
+   "certainty": "estimated",
+   "event": "INTerpath-002: first interim in lung cancer after surgery",
+   "assetId": "intismeran-lung",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 45,
+   "winLooksLike": "A significant gain in disease-free survival against pembrolizumab alone.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06077760"
+  }
+ ],
+ "assets": [
+  {
+   "id": "covid-19-vaccines",
+   "drug": "Spikevax and mNEXSPIKE (COVID-19 vaccines)",
+   "brand": "Spikevax, mNEXSPIKE",
+   "codes": "mRNA-1273, mRNA-1283",
+   "indication": "Prevention of COVID-19 (US: everyone 65 and over, and younger people with a high-risk condition, from 6 months for Spikevax and 12 years for mNEXSPIKE)",
+   "modality": "mRNA vaccine",
+   "target": "SARS-CoV-2 spike protein",
+   "mechanism": "mRNA in a lipid nanoparticle that makes the body show the spike protein (mNEXSPIKE: only parts of it, at one-fifth of the Spikevax mRNA dose), updated each year.",
+   "stage": "Approved",
+   "stageDetail": "On the market. The 2026-27 US versions (XFG strain) were announced as approved on 27 Aug 2026. mNEXSPIKE was approved in the US on 31 May 2025 and in the EU on 12 Feb 2026, for ages 12 and over. One line, because the company does not split the two.",
+   "designations": "",
+   "rights": "Moderna owns and sells it. It owes low single-digit royalties to Cellscript and to the US National Institutes of Health. The Arbutus and Genevant licence is paid up, with no future royalty. Multi-year government purchase commitments in the UK, Canada and Australia; a five-year supply agreement in Mexico.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "42% before tax, my estimate. Cost of sales 35% of sales, royalties included: the 2026 guidance is $1.7B less the $0.9B settlement charge, about $0.8B on about $2.3B of revenue. Selling and medical cost about 23%: the guidance has $1.0B of selling and administration, of which I give about half to selling; the company does not split it. Research and head office are left to the spending estimate. Because that estimate is worked out as the gap between these margins and reported costs, a different margin changes the value after costs much less than the model value.",
+   "peakSalesUSDm": 1900,
+   "peakSalesBasis": "My estimate of a settled level, below today. Today $2,100M: 2026 guidance of 15% to 25% growth on $1,944M gives about $2.3B at the middle, less about $170M of other revenue and $65M of RSV and flu vaccine. Nine-month COVID-19 sales were $1,680M. Settled at $1,900M by 2029. US about $1,040M: 40M doses a season x 45% x $58 net. The doses are those of the BioNTech record (15% of adults, against 17.5% in 2025-26). That record has 47% for Pfizer and BioNTech, which leaves about 8% for Novavax. The price is my estimate: US sales of the 2025-26 season, $1,119M in the three quarters from July 2025, over about 19M doses. Other countries about $860M: about $1,000M today, plus $150M as EU countries can buy from 2027, less $100M for narrower age groups (England moves to 80 and over in autumn 2027), less $190M that moves to the flu and COVID-19 combination, which has its own line. All my estimates. Path from 2027: $2,033M, $1,967M, $1,900M, $1,900M, $1,900M, $1,900M, $1,900M.",
+   "currentAnnualSalesUSDm": 2100,
+   "launchYear": 2020.95,
+   "yearsToPeak": 8.05,
+   "loeYear": 2034.0,
+   "loeBasis": "2034.0, not a patent date. The 10-K projects patents to 2041 in the US and 2036 in Europe. Copies are not the threat; rival brands and combinations are. The BioNTech record starts the fade of Comirnaty in 2032 for that reason. I use two more years here because Moderna already has an approved combination and a newer COVID-19 vaccine, so part of what Comirnaty loses may come here. With 2032.0 the value is $27.18. Medicare price setting comes at the earliest about 13 years after licensure, inside the fade; no Moderna vaccine has been selected.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved. The $150M of development is my estimate for the 30,000-person placebo trial at ages 50 to 64, the children's trials and strain updates over the next year or two.",
+   "keyTrial": "NextCOVE (NCT05815498): mNEXSPIKE against Spikevax, 11,454 people compared.",
+   "efficacy": "mNEXSPIKE against Spikevax: 9.3% better (99.4% interval -6.6% to 22.8%), which met non-inferiority and does not show superiority. A company-paid comparison of US veterans aged 65 and over found 35.9% fewer medically attended cases than with Comirnaty (20.4% to 49.7%); it was not randomised.",
+   "safety": "The class carries a warning for inflammation of the heart, mainly in young men (general knowledge; the current label was not opened).",
+   "evidenceGaps": "No split between the two vaccines, no net price per dose, no value for the UK, Canada and Australia contracts, and no 2027 revenue guidance.",
+   "nextCatalyst": "2027 guidance with the fourth-quarter results; autumn 2027 orders from EU countries.",
+   "competition": "Comirnaty (Pfizer and BioNTech), down 29% in Q3 2026 on an operational basis while Moderna's sales rose 28%; Nuvaxovid.",
+   "categoryName": "COVID-19 vaccines",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Comirnaty (Pfizer and BioNTech), Nuvaxovid (Novavax and Sanofi)",
+   "risks": [
+    "US demand falls further: eligibility is limited to people 65 and over or at high risk, and the federal vaccine committee is stayed by a court",
+    "The EU opening depends on a rival's contract ending, reported for the end of 2026 but not confirmed from a contract",
+    "Government contracts are not public in value or length",
+    "Open patent suits by BioNTech, CureVac, Sanofi units, Northwestern, Bayer and mNG Bio"
+   ],
+   "sources": [
+    {
+     "name": "Moderna Q3 2026 10-Q, sales note",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/R11.htm"
+    },
+    {
+     "name": "Moderna Q3 2026 results release",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001682852/000168285226000194/exhibit9912026q3pressrelea.htm"
+    },
+    {
+     "name": "Moderna Form 10-K for 2025 (read in part)",
+     "date": "2026.02.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm"
+    },
+    {
+     "name": "Moderna release: 2026-27 COVID-19 vaccines approved in the US (repost)",
+     "date": "2026.08.27",
+     "url": "https://www.biospace.com/press-releases/moderna-receives-u-s-fda-approval-for-updated-2026-2027-covid-19-vaccines"
+    },
+    {
+     "name": "EMA: mNEXSPIKE",
+     "date": "2026.02.12",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mnexspike"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07266558: COVID-19 vaccines against placebo, ages 50-64",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07266558"
+    },
+    {
+     "name": "Moderna Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.06",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/moderna-mrna-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "mresvia-rsv",
+   "drug": "mRESVIA (RSV vaccine)",
+   "brand": "mRESVIA",
+   "codes": "mRNA-1345",
+   "indication": "Prevention of RSV lung disease in adults 60 and over, and in adults 18 to 59 at raised risk (US)",
+   "modality": "mRNA vaccine",
+   "target": "RSV F protein, prefusion form",
+   "mechanism": "mRNA in a lipid nanoparticle that shows the body the RSV fusion protein.",
+   "stage": "Approved",
+   "stageDetail": "On the market since 2024. Approved in more than 40 countries.",
+   "designations": "",
+   "rights": "Moderna owns and sells it. It owes royalties to Cellscript and, on a tiered scale, to the US National Institutes of Health.",
+   "econType": "owned",
+   "netMarginPct": 35,
+   "econNote": "35% before tax, my estimate: cost of sales 40% (small volumes; royalties to two licensors) and selling cost 25%.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "$150M in 2030, my estimate. Today $50M: $39M in nine months of 2026. US $60M. EU $54M: a framework contract for six countries covers up to 24M doses over up to four years with no minimum; I take 1.2M doses a year at $45. Other countries $36M. One dose is recommended, not one a year, so the group left to vaccinate shrinks. Path from 2027: $63M, $93M, $126M, $148M, $150M, $150M, $150M.",
+   "currentAnnualSalesUSDm": 50,
+   "launchYear": 2024.4,
+   "yearsToPeak": 6.0,
+   "loeYear": 2036.0,
+   "loeBasis": "2036.0: the 10-K projects patents to 2041 in the US and 2036 in Europe. I use the earlier year for the whole line.",
+   "remainingDevCostUSDm": 20,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved.",
+   "keyTrial": "NCT05127434 (Phase 2/3), 36,814 people.",
+   "efficacy": "78.7% protection over 3.7 months, 47.4% over 18.8 months. In the second year alone it was 30%.",
+   "safety": "The US label was changed on 6 Aug 2026 for more severe RSV disease in infants vaccinated in a trial; the vaccine is not approved for infants.",
+   "evidenceGaps": "Prices under the EU contract; US share.",
+   "nextCatalyst": "Orders under the EU contract.",
+   "competition": "Arexvy (GSK) and Abrysvo (Pfizer), which lead the market.",
+   "categoryName": "RSV vaccines",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Arexvy (GSK), Abrysvo (Pfizer)",
+   "risks": [
+    "Protection fades faster than rivals' in separate trials",
+    "Two larger sellers are first with pharmacies"
+   ],
+   "sources": [
+    {
+     "name": "Moderna Q3 2026 10-Q, sales note",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/R11.htm"
+    },
+    {
+     "name": "Moderna Form 10-K for 2025 (read in part)",
+     "date": "2026.02.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm"
+    },
+    {
+     "name": "Pharmaphorum: EU framework contract for mRESVIA (trade press)",
+     "date": "2026.07.09",
+     "url": "https://pharmaphorum.com/news/modernas-mresvia-gets-shot-arm-eu-contract"
+    }
+   ]
+  },
+  {
+   "id": "mflusiva-influenza",
+   "drug": "mFLUSIVA (flu vaccine)",
+   "brand": "mFLUSIVA",
+   "codes": "mRNA-1010",
+   "indication": "Prevention of seasonal flu in adults 50 and over (US)",
+   "modality": "mRNA vaccine",
+   "target": "Influenza hemagglutinin",
+   "mechanism": "mRNA in a lipid nanoparticle that shows the body the flu surface protein of the season's strains.",
+   "stage": "Approved",
+   "stageDetail": "FDA approval 5 Aug 2026: full at ages 50 to 64, accelerated at 65 and over. Approved in Canada. An EU committee gave a positive opinion on 10 Dec 2026 for ages 50 and over; the Commission's decision was pending. Small US launch in 2026-27 (more than 110,000 doses by 12 Nov 2026), wider launch in 2027-28.",
+   "designations": "",
+   "rights": "Moderna owns and sells it. Blackstone paid for up to $750M of development and is owed low single-digit royalties and up to $750M of sales milestones on the flu and combination vaccines. None had been booked at 30 Sep 2026.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "30% before tax, my estimate: cost of sales with licence royalties 38%, Blackstone's royalty 3%, its milestones about 4% (their triggers are not public), selling cost 25%.",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "$500M, my estimate. US $350M: people 65 and over, 42M vaccinated a year x 8% = 3.4M; ages 50 to 64, 28M x 7% = 2.0M; 5.4M doses x $65 net. The vaccinated numbers are my estimates. Medicare pays $171.21 a dose, against $122.52 for Fluzone High-Dose; the company keeps about half of gross sales across its vaccines, and I assume less here. Other countries $150M: 6M doses at $25, only where the combination is not used. The share is low because older Americans mostly get high-dose or other enhanced vaccines already, and this vaccine's efficacy was shown against a standard dose. Path from 2027: $44M, $119M, $220M, $327M, $422M, $485M, $500M.",
+   "currentAnnualSalesUSDm": 15,
+   "launchYear": 2026.7,
+   "yearsToPeak": 6.0,
+   "loeYear": 2038.6,
+   "loeBasis": "2038.6: twelve years of US biologic exclusivity from August 2026, if it counts as a first licensure. No patent year was found.",
+   "remainingDevCostUSDm": 150,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved. The use at 65 and over rests on antibody levels and needs a confirmatory trial. I see about a 10% chance of losing it, and that is inside the low share. Development of $150M is my estimate for that trial, whose size was not found.",
+   "keyTrial": "P304 (NCT06602024), 40,805 people, against a standard-dose vaccine.",
+   "efficacy": "26.6% fewer flu cases than a standard dose (16.7% to 35.4%); 27.4% at 65 and over (12.1% to 40.0%). Against high-dose there are antibody data only.",
+   "safety": "Pain at the injection site in 62.9% to 68.7%, fatigue in 42.1% to 48.1%.",
+   "evidenceGaps": "No federal committee recommendation was found; the committee has been stayed by a court since March 2026. The family physicians' academy recommends it at 65 and over.",
+   "nextCatalyst": "EU decision; 2027-28 contracts.",
+   "competition": "Fluzone High-Dose and Flublok (Sanofi), Fluad (CSL).",
+   "categoryName": "Seasonal flu vaccines",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Fluzone High-Dose and Flublok (Sanofi), Fluad (CSL)",
+   "risks": [
+    "More side effects than the vaccines it must replace",
+    "Accelerated approval at 65 and over",
+    "No committee recommendation"
+   ],
+   "sources": [
+    {
+     "name": "DailyMed: mFLUSIVA label",
+     "date": "2026.08.05",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3dd1c6d2-b054-4803-bb21-460b1b090d4c"
+    },
+    {
+     "name": "EMA: mFLUSIVA",
+     "date": "2026.12.10",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mflusiva"
+    },
+    {
+     "name": "Moderna Q3 2026 results release",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001682852/000168285226000194/exhibit9912026q3pressrelea.htm"
+    },
+    {
+     "name": "Moderna Q3 2026 10-Q, collaboration note (Merck, Blackstone, Recordati)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/R12.htm"
+    },
+    {
+     "name": "CMS: Medicare vaccine payment allowances, 2026-27",
+     "date": "2026.12.24",
+     "url": "https://www.cms.gov/medicare/payment/part-b-drugs/vaccine-pricing"
+    },
+    {
+     "name": "AAFP: respiratory vaccine recommendations for adults",
+     "date": "2026.10.01",
+     "url": "https://www.aafp.org/afp/2026/1000/editorials-respiratory-vaccine-recommendations-adults"
+    },
+    {
+     "name": "Moderna Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.06",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/moderna-mrna-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Moderna analyst day transcript (third-party; secondary)",
+     "date": "2026.11.12",
+     "url": "https://stockanalysis.com/stocks/mrna/transcripts/673573-analyst-day-2026/"
+    }
+   ]
+  },
+  {
+   "id": "mcombriax-flu-covid",
+   "drug": "mCOMBRIAX (flu and COVID-19 vaccine)",
+   "brand": "mCOMBRIAX",
+   "codes": "mRNA-1083",
+   "indication": "Prevention of flu and COVID-19 in one injection, adults 50 and over (EU)",
+   "modality": "mRNA vaccine",
+   "target": "Influenza hemagglutinin and SARS-CoV-2 spike",
+   "mechanism": "The company's flu vaccine and its newer COVID-19 vaccine in one dose.",
+   "stage": "Approved",
+   "stageDetail": "Approved in the EU on 20 Apr 2026 and in Canada in 2026; under review in Japan, the UK, Australia and Switzerland. Not on sale at 30 Sep 2026. In the US the first filing was withdrawn in May 2025 and the company awaits guidance from the FDA on filing again.",
+   "designations": "",
+   "rights": "Moderna owns and sells it. Blackstone's royalty and milestones cover it too.",
+   "econType": "owned",
+   "netMarginPct": 30,
+   "econNote": "30% before tax, my estimate: cost of sales with royalties 41% and selling cost 29%, the milestones to Blackstone included.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "$400M, my estimate, outside the US only. Europe with the UK $275M: the company counts nearly 90M doses a year there for COVID-19, flu and RSV vaccines in its target groups; 8% x $38. Canada, Japan and Australia $125M. About half replaces Moderna's own COVID-19 doses and has been taken out of that line. No US sales are counted: there is no filing. Launch in autumn 2027, as the company hopes. Path from 2027: $0M, $35M, $113M, $210M, $305M, $376M, $400M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.4,
+   "yearsToPeak": 6.0,
+   "loeYear": 2036.3,
+   "loeBasis": "2036.3: ten years of EU protection from April 2026. No patent year was found.",
+   "remainingDevCostUSDm": 80,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 100,
+   "posApprovalPct": 100,
+   "posBaseRatePct": 100,
+   "posRationale": "Approved in the EU and Canada. The $80M of development is my estimate of the 410,000-person Danish trial and other studies.",
+   "keyTrial": "NCT06097273, 8,061 people, against separate vaccines.",
+   "efficacy": "Antibody levels no lower than with separate vaccines, and higher for most strains. No efficacy result.",
+   "safety": "Side effects in 83.5% against 78.1% at 65 and over.",
+   "evidenceGaps": "Price; which countries will pay for it.",
+   "nextCatalyst": "First tenders in 2027.",
+   "competition": "Separate flu and COVID-19 vaccines; a Sanofi combination in Phase 3.",
+   "categoryName": "Flu and COVID-19 combination vaccines",
+   "categoryArea": "Infectious disease",
+   "categoryComparators": "Separate vaccines; Sanofi combination (Phase 3)",
+   "risks": [
+    "Countries buy the two vaccines apart at lower prices",
+    "No US route yet"
+   ],
+   "sources": [
+    {
+     "name": "EMA: mCOMBRIAX",
+     "date": "2026.04.20",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mcombriax"
+    },
+    {
+     "name": "Moderna Q3 2026 results release",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001682852/000168285226000194/exhibit9912026q3pressrelea.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07790523: flu and COVID-19 combination, Denmark",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07790523"
+    },
+    {
+     "name": "Moderna analyst day transcript (third-party; secondary)",
+     "date": "2026.11.12",
+     "url": "https://stockanalysis.com/stocks/mrna/transcripts/673573-analyst-day-2026/"
+    },
+    {
+     "name": "Moderna Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.06",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/moderna-mrna-q3-2026-earnings-call-transcript/"
+    }
+   ]
+  },
+  {
+   "id": "intismeran-melanoma",
+   "drug": "intismeran autogene",
+   "brand": "",
+   "codes": "mRNA-4157, V940",
+   "indication": "Melanoma removed by surgery, stage IIB to IV, with pembrolizumab",
+   "modality": "individualized mRNA cancer therapy",
+   "target": "Up to 34 mutated proteins of the patient's own tumour",
+   "mechanism": "A tumour sample is sequenced and one batch of mRNA is made for each patient. It codes for up to 34 of the tumour's mutations, to raise T cells against cancer cells left after surgery.",
+   "stage": "Filed",
+   "stageDetail": "Filed. The FDA accepted the application with priority review; decision date 28 Jun 2027. Phase 3 INTerpath-001 met its goal at the first interim look. No EU filing was found.",
+   "designations": "FDA Breakthrough Therapy (February 2023), EMA PRIME (April 2023), FDA priority review.",
+   "rights": "Merck and Moderna share costs and profits \"generally\" equally worldwide, with exceptions the filings read do not describe. No milestones or royalties between them were found. Moderna makes the product and sells it to Merck, which distributes it. Both promote it in the US; Merck leads elsewhere.",
+   "econType": "profit_share",
+   "netMarginPct": 27,
+   "econNote": "27% of end-market sales before tax: half of a joint profit of 54%. Per $100 of price: making it $25, licence royalties $3, selling and medical work $16, other $2, profit $54 (my estimates). $25 is about $55,000 a patient. The company has given no cost; it says it will be better than cell therapy. Its own remark points to a low figure: the finance chief said Moderna will book \"something like 60%\" of the price, being half plus a markup on its making cost (transcript; auditors still reviewing). If Moderna is paid back its making cost and half of what is left, 60% means a making cost of no more than about 20%. Analysts put the gross margin at 50% to 75% (secondary). Why 27% and not 60%: the 60% is revenue, and out of it Moderna pays the making cost and its half of selling. Pembrolizumab sales are Merck's and are not in this line. At 34% (a joint profit of 68%) for both uses the value is $30.97; at 20% it is $25.81.",
+   "peakSalesUSDm": 3600,
+   "peakSalesBasis": "$3,600M a year worldwide in 2032, all my estimates except the 22,000. US $2,625M: 22,000 eligible patients a year (a company speaker, transcript) x 72% who take drug treatment after surgery x 85% with enough tissue x 65% who get intismeran = about 8,750 patients, 40% of those eligible, x $300,000 net. Europe $715M: 5,500 patients at $130,000. Other countries $260M: 2,000 patients. In all about 16,250 patients a year; the plant can now make \"several thousands\", and tens of thousands when built out. Price: none is set. The press expects $400,000 (unattributed, and it may or may not include pembrolizumab); I take a quarter off. For scale, this tracker has Tudriqev at about $390,000 net a patient and Amtagvi at about $500,000, both for later disease and few patients, and nine doses of pembrolizumab list at about $221,000. A conference poster put the cost-effective price at $33,878 (search extract), which is why Europe is low. Survival: the trend is right (hazard ratio 0.77) but not significant. I expect little effect on US use, since pembrolizumab won this use on recurrence, and slower and cheaper reimbursement in Europe. Published figures: GlobalData above $1B by 2031, Leerink $1.4B in 2032, William Blair $5.4B at peak (described as from the 50-50 split, so perhaps only Moderna's part), Morningstar $16.8B by 2035 for all uses. Path from 2027: $0M, $374M, $1,267M, $2,333M, $3,226M, $3,600M, $3,600M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2027.5,
+   "yearsToPeak": 5.0,
+   "loeYear": 2039.5,
+   "loeBasis": "2039.5: twelve years of US biologic exclusivity from a mid-2027 approval. It rests on that law and not on a patent: the 10-K gives no expiry year for intismeran and says only that most company patents end in 2033 at the earliest. A product made for one patient is hard to copy, so sales may last longer. With 2044.5 for both uses the value is $30.25. Medicare price setting would come at the earliest about 13 years after approval, so after this date.",
+   "remainingDevCostUSDm": 120,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 93,
+   "posApprovalPct": 93,
+   "posBaseRatePct": 90,
+   "posRationale": "93%, against a base of 90% for a filed drug. For: a randomised, double-blind trial of 1,137 patients, a large effect, agreement with the Phase 2b, breakthrough status and priority review. Against: a first of its kind, a new plant that must pass inspection, and survival not yet significant. The second check kept 93%: the trial evidence is as strong as a filed drug's gets, and what is left is the review of how a product made afresh for each patient is manufactured, where a refusal would more likely delay the launch than end it (a judgement). At the base rate of 90% the value is $28.12 a share; with the launch a year later, $27.61. The $120M of development is my estimate of Moderna's half of the follow-up and the next steps in melanoma.",
+   "keyTrial": "INTerpath-001 (NCT05933577): 1,137 patients, double-blind, intismeran with pembrolizumab against placebo with pembrolizumab, 2 to 1.",
+   "efficacy": "Recurrence or death: hazard ratio 0.58 (0.45 to 0.75); at two years 82.2% against 70.0% were free of recurrence. Distant spread or death: 0.62 (0.45 to 0.85; two-sided p 0.002 in the journal). No difference in the first six months (0.99), then 0.42. Overall survival 0.77 (0.45 to 1.31), not significant; this figure is from a trade report of the talk. Phase 2b at five years: 0.51 (0.294 to 0.887).",
+   "safety": "Severe events 23.6% against 20.3%. Eight deaths from side effects (1.1%) against none; five came before any intismeran was given, and none was judged related to it. Fever in 52.2%.",
+   "evidenceGaps": "Price, cost per patient, patent years, an EU filing, the exceptions to the equal split, and how either partner may leave.",
+   "nextCatalyst": "FDA decision, 28 Jun 2027.",
+   "competition": "Pembrolizumab or nivolumab alone. Opdualag failed in this use (1.01). Fianlimab with cemiplimab is in Phase 3. BioNTech's similar product failed in first-line melanoma. More patients are treated before surgery: about 20% of those with visible stage III disease.",
+   "categoryName": "Adjuvant melanoma",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Keytruda (Merck), Opdivo (Bristol Myers Squibb), fianlimab with cemiplimab (Regeneron, Phase 3)",
+   "risks": [
+    "Price or payers hold use below 40% of eligible patients",
+    "Survival never becomes significant",
+    "Treatment moves to before surgery, where little tumour is left to sequence",
+    "Making cost stays high",
+    "Merck markets a rival to its own next products and leads outside the US"
+   ],
+   "sources": [
+    {
+     "name": "Merck and Moderna release: FDA priority review of intismeran",
+     "date": "2026.12.22",
+     "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/"
+    },
+    {
+     "name": "N Engl J Med 2026;395:2401-2411: intismeran with pembrolizumab in resected melanoma (abstract)",
+     "date": "2026.11.11",
+     "url": "https://doi.org/10.1056/NEJMoa2609762"
+    },
+    {
+     "name": "OncLive: INTerpath-001 at ESMO 2026 (trade press; the survival figure rests on this)",
+     "date": "2026.10.24",
+     "url": "https://www.onclive.com/view/adjuvant-intismeran-autogene-plus-pembrolizumab-improves-rfs-and-dmfs-in-melanoma"
+    },
+    {
+     "name": "Merck and Moderna release: five-year KEYNOTE-942 data",
+     "date": "2026.06.01",
+     "url": "https://www.merck.com/news/moderna-and-merck-present-5-year-data-for-intismeran-autogene-in-combination-with-keytruda-pembrolizumab-in-patients-with-high-risk-stage-iii-iv-melanoma-following-complete-resection-at-the-20/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05933577: INTerpath-001, melanoma",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT05933577"
+    },
+    {
+     "name": "Moderna Q3 2026 10-Q, collaboration note (Merck, Blackstone, Recordati)",
+     "date": "2026.11.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/R12.htm"
+    },
+    {
+     "name": "Moderna Form 10-K for 2025 (read in part)",
+     "date": "2026.02.20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm"
+    },
+    {
+     "name": "Moderna analyst day transcript (third-party; secondary)",
+     "date": "2026.11.12",
+     "url": "https://stockanalysis.com/stocks/mrna/transcripts/673573-analyst-day-2026/"
+    },
+    {
+     "name": "Moderna analyst day release (repost)",
+     "date": "2026.11.12",
+     "url": "https://www.biospace.com/press-releases/moderna-outlines-next-phase-of-growth-at-analyst-day"
+    },
+    {
+     "name": "BioPharma Dive: analysts on the August result (trade press)",
+     "date": "2026.08.20",
+     "url": "https://www.biopharmadive.com/news/moderna-merck-intismeran-melanoma-vaccine-stock-reaction/828332/"
+    },
+    {
+     "name": "Managed Healthcare Executive: expected intismeran price (press; secondary)",
+     "date": "2026.10.26",
+     "url": "https://www.managedhealthcareexecutive.com/view/5-things-you-should-know-about-intismeran-the-moderna-merck-cancer-vaccine"
+    }
+   ]
+  },
+  {
+   "id": "intismeran-lung",
+   "drug": "intismeran autogene",
+   "brand": "",
+   "codes": "mRNA-4157, V940",
+   "indication": "Non-small cell lung cancer removed by surgery, stage II to IIIB, with pembrolizumab",
+   "modality": "individualized mRNA cancer therapy",
+   "target": "Up to 34 mutated proteins of the patient's own tumour",
+   "mechanism": "As in melanoma.",
+   "stage": "Phase 3",
+   "stageDetail": "Phase 3. INTerpath-002 (868 patients planned) is fully enrolled; INTerpath-009 (680, patients with tumour left after drug treatment and surgery) and INTerpath-014 (876, stage I) are recruiting.",
+   "designations": "",
+   "rights": "As in melanoma: shared equally with Merck, with exceptions.",
+   "econType": "profit_share",
+   "netMarginPct": 27,
+   "econNote": "27%, as in melanoma.",
+   "peakSalesUSDm": 2600,
+   "peakSalesBasis": "$2,600M a year worldwide, my estimate. US $1,890M: about 230,000 new lung cancers a year, 85% non-small cell; I take 25,000 operated at stage II to III (no source found), 56% with a PD-1 drug and enough tumour left = 14,000, and 45% of those = 6,300 patients at $300,000. Other countries $740M: 5,700 patients at $130,000. Stage I is not counted: that trial ends in 2034. No patient is in the melanoma line. Path from 2030: from $0M, $0M, $0M, $51M, $406M, $978M, $1,622M (2027 to 2033).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2030.0,
+   "yearsToPeak": 6.0,
+   "loeYear": 2039.5,
+   "loeBasis": "2039.5: the same product, so the same US exclusivity from first approval. This leaves less than ten years of sales.",
+   "remainingDevCostUSDm": 600,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 45,
+   "posApprovalPct": 40,
+   "posBaseRatePct": 60,
+   "posRationale": "40%, against a base of 60% for Phase 3. No controlled lung result exists for intismeran, lung tumours have answered vaccines poorly in the past, and pembrolizumab after lung surgery itself adds less than in melanoma. For: the melanoma result, many mutations in lung cancer, and a double-blind design close to that of melanoma. 45% for the first trial, then most of the way to approval. Development of $600M is my estimate of Moderna's half. Its net cost for all of intismeran was $407M in 2025 and $293M in nine months of 2026; I give lung about $155M a year to a 2030 launch, about $490M, plus $110M for the two later trials and filing.",
+   "keyTrial": "INTerpath-002 (NCT06077760): disease-free survival, double-blind, registry completion June 2030.",
+   "efficacy": "None reported in this use.",
+   "safety": "As in melanoma.",
+   "evidenceGaps": "Eligible patients outside melanoma have not been disclosed. An automated summary of a company talk has the first result in late 2027 or 2028; on its call the company said it was too soon to say.",
+   "nextCatalyst": "First interim of INTerpath-002, 2028 on my estimate. The 2030 launch assumes a win at that interim, as in melanoma, where the first look came three years before the registry's completion date. A result only at the registry date of June 2030 would mean a launch in 2031 or later.",
+   "competition": "Pembrolizumab, nivolumab, durvalumab and atezolizumab around surgery; osimertinib and alectinib in tumours with their mutations.",
+   "categoryName": "Resected lung cancer",
+   "categoryArea": "Oncology",
+   "categoryComparators": "Keytruda (Merck), Opdivo (Bristol Myers Squibb), Imfinzi (AstraZeneca), Tecentriq (Roche)",
+   "risks": [
+    "The effect does not carry over from melanoma",
+    "Drug treatment before surgery leaves fewer patients for treatment after it"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06077760: INTerpath-002, lung",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06077760"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06623422: INTerpath-009, lung after surgery",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06623422"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07513376: INTerpath-014, stage I lung",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07513376"
+    },
+    {
+     "name": "Moderna Q3 2026 call transcript (third-party; secondary)",
+     "date": "2026.11.06",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/moderna-mrna-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "Moderna analyst day transcript (third-party; secondary)",
+     "date": "2026.11.12",
+     "url": "https://stockanalysis.com/stocks/mrna/transcripts/673573-analyst-day-2026/"
+    },
+    {
+     "name": "Moderna analyst day release (repost)",
+     "date": "2026.11.12",
+     "url": "https://www.biospace.com/press-releases/moderna-outlines-next-phase-of-growth-at-analyst-day"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Moderna Q3 2026 results release",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001682852/000168285226000194/exhibit9912026q3pressrelea.htm"
+  },
+  {
+   "name": "Moderna Form 10-Q for Q3 2026 (management discussion could not be opened)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm"
+  },
+  {
+   "name": "Moderna Q3 2026 10-Q, sales note",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/R11.htm"
+  },
+  {
+   "name": "Moderna Q3 2026 10-Q, collaboration note (Merck, Blackstone, Recordati)",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/R12.htm"
+  },
+  {
+   "name": "Moderna Q3 2026 10-Q, debt note",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/R18.htm"
+  },
+  {
+   "name": "Moderna Q3 2026 10-Q, commitments and legal note",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/R19.htm"
+  },
+  {
+   "name": "Moderna Q3 2026 10-Q, earnings per share note",
+   "date": "2026.11.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/R22.htm"
+  },
+  {
+   "name": "Moderna Form 10-K for 2025 (read in part)",
+   "date": "2026.02.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm"
+  },
+  {
+   "name": "Moderna 2025 10-K, share awards note",
+   "date": "2026.02.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/R21.htm"
+  },
+  {
+   "name": "Moderna 8-K: 0% convertible notes due 2032 and capped call",
+   "date": "2026.09.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001682852/000119312526378505/d108896d8k.htm"
+  },
+  {
+   "name": "Moderna 8-K: term loan amendment",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000208/mrna-20261109.htm"
+  },
+  {
+   "name": "Moderna 8-K: settlement with Arbutus and Genevant",
+   "date": "2026.03.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000047/mrna-20260303.htm"
+  },
+  {
+   "name": "Knobbe: the appeal over the government-contractor law (law firm)",
+   "date": "2026.11.11",
+   "url": "https://www.knobbe.com/blog/federal-circuit-to-consider-scope-of-patent-infringement-liability-for-government-contractors-in-arbutus-v-moderna/"
+  },
+  {
+   "name": "Merck and Moderna release: FDA priority review of intismeran",
+   "date": "2026.12.22",
+   "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/"
+  },
+  {
+   "name": "N Engl J Med 2026;395:2401-2411: intismeran with pembrolizumab in resected melanoma (abstract)",
+   "date": "2026.11.11",
+   "url": "https://doi.org/10.1056/NEJMoa2609762"
+  },
+  {
+   "name": "OncLive: INTerpath-001 at ESMO 2026 (trade press; the survival figure rests on this)",
+   "date": "2026.10.24",
+   "url": "https://www.onclive.com/view/adjuvant-intismeran-autogene-plus-pembrolizumab-improves-rfs-and-dmfs-in-melanoma"
+  },
+  {
+   "name": "Merck and Moderna release: five-year KEYNOTE-942 data",
+   "date": "2026.06.01",
+   "url": "https://www.merck.com/news/moderna-and-merck-present-5-year-data-for-intismeran-autogene-in-combination-with-keytruda-pembrolizumab-in-patients-with-high-risk-stage-iii-iv-melanoma-following-complete-resection-at-the-20/"
+  },
+  {
+   "name": "UroToday: joint release on the bladder cancer cohort",
+   "date": "2026.12.17",
+   "url": "https://www.urotoday.com/recent-abstracts/urologic-oncology/bladder-cancer/174027-merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-r-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cancer-met-criteria-to-support-clinical-program-expansion.html"
+  },
+  {
+   "name": "Moderna analyst day release (repost)",
+   "date": "2026.11.12",
+   "url": "https://www.biospace.com/press-releases/moderna-outlines-next-phase-of-growth-at-analyst-day"
+  },
+  {
+   "name": "Moderna analyst day transcript (third-party; secondary)",
+   "date": "2026.11.12",
+   "url": "https://stockanalysis.com/stocks/mrna/transcripts/673573-analyst-day-2026/"
+  },
+  {
+   "name": "Moderna Q3 2026 call transcript (third-party; secondary)",
+   "date": "2026.11.06",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/moderna-mrna-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05933577: INTerpath-001, melanoma",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT05933577"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06077760: INTerpath-002, lung",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06077760"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06623422: INTerpath-009, lung after surgery",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06623422"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07513376: INTerpath-014, stage I lung",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07513376"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06307431: INTerpath-004, kidney",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06307431"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06305767: INTerpath-005, bladder",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06305767"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT04159103: propionic acidemia",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT04159103"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06592794: norovirus",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06592794"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07266558: COVID-19 vaccines against placebo, ages 50-64",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07266558"
+  },
+  {
+   "name": "DailyMed: mFLUSIVA label",
+   "date": "2026.08.05",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3dd1c6d2-b054-4803-bb21-460b1b090d4c"
+  },
+  {
+   "name": "EMA: mFLUSIVA",
+   "date": "2026.12.10",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mflusiva"
+  },
+  {
+   "name": "EMA: mNEXSPIKE",
+   "date": "2026.02.12",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mnexspike"
+  },
+  {
+   "name": "EMA: mCOMBRIAX",
+   "date": "2026.04.20",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mcombriax"
+  },
+  {
+   "name": "Moderna release: 2026-27 COVID-19 vaccines approved in the US (repost)",
+   "date": "2026.08.27",
+   "url": "https://www.biospace.com/press-releases/moderna-receives-u-s-fda-approval-for-updated-2026-2027-covid-19-vaccines"
+  },
+  {
+   "name": "CMS: Medicare vaccine payment allowances, 2026-27",
+   "date": "2026.12.24",
+   "url": "https://www.cms.gov/medicare/payment/part-b-drugs/vaccine-pricing"
+  },
+  {
+   "name": "stockanalysis.com: daily closing prices (secondary)",
+   "date": "2026.12.24",
+   "url": "https://stockanalysis.com/stocks/mrna/history/"
+  },
+  {
+   "name": "stockanalysis.com: analyst targets (secondary)",
+   "date": "2026.12.18",
+   "url": "https://stockanalysis.com/stocks/mrna/forecast/"
+  },
+  {
+   "name": "TIKR: Deutsche Bank downgrade and consensus figures (secondary)",
+   "date": "2026.12.03",
+   "url": "https://www.tikr.com/blog/moderna-sinks-6-as-deutsche-bank-cuts-to-sell-sees-no-realistic-scenario-for-upside"
+  },
+  {
+   "name": "BioPharma Dive: analysts on the August result (trade press)",
+   "date": "2026.08.20",
+   "url": "https://www.biopharmadive.com/news/moderna-merck-intismeran-melanoma-vaccine-stock-reaction/828332/"
+  },
+  {
+   "name": "Axios: Moderna and Merck shares on 19 Aug 2026 (search extract)",
+   "date": "2026.08.19",
+   "url": "https://www.axios.com/2026/08/19/moderna-merck-mrna-cancer-vaccine"
+  },
+  {
+   "name": "EMJ: Moderna shares after the ESMO data leak (trade press)",
+   "date": "2026.10.27",
+   "url": "https://www.emjreviews.com/en-us/amj/emj-gold/news/moderna-shares-steady-after-esmo-data-leak-crash/"
+  },
+  {
+   "name": "Managed Healthcare Executive: expected intismeran price (press; secondary)",
+   "date": "2026.10.26",
+   "url": "https://www.managedhealthcareexecutive.com/view/5-things-you-should-know-about-intismeran-the-moderna-merck-cancer-vaccine"
+  }
+ ],
+ "researchNotes": "Researched on request on 24 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts.\n\nWhat the market pays: 437.59M diluted shares x $250.86 = $109,774M, plus $3,600M of debt less $7,976M of cash = $105,398M, plus $490M set aside here for the patent appeal = $105,888M for the products and drugs. Against that the model has $8,538M: vaccines $4,815M, intismeran in melanoma $3,527M, intismeran in lung cancer $196M. Spending the lines leave out is $10,096M. Take the vaccines at model value and the price holds $101,072M for intismeran.\n\nThe share price in 2026. The close of $250.86 is 8.6 times the 52-week low of $29.06 (price feed). What happened, in order. On 19 Aug 2026 Merck and Moderna announced that the Phase 3 melanoma trial had met its goal at the first interim look, and the shares rose about 177% in a day (trade press; no price record for August was opened). They closed at $142.77 on 27 Aug, when the convertible notes were priced (8-K). On 22 Oct the detailed figures leaked ahead of the meeting (trade press): 42% fewer recurrences, against 49% in the Phase 2b, and the shares fell 17.6% to $202.63. They rose 13.1% on 4 Nov (no cause found), fell 7.0% to $231.35 on 12 Nov, the day of the analyst meeting that raised the cost guidance, closed as low as $195.00 on 20 Nov, and rose 8.8% and 7.2% on 23 and 24 Nov (no cause found). On 17 Dec, the day of the bladder cancer news, they rose 9.6% and touched the 52-week high of $282.50; on 22 Dec, the day of the priority review, 1.5%. The closes from 21 Oct are from a daily price record, a secondary source that the second check opened again. This says which news each move followed, not why buyers paid these prices.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): COVID-19 vaccines $3,829M ($8.75 a share); mRESVIA $222M ($0.51); mFLUSIVA $462M ($1.06); mCOMBRIAX $303M ($0.69); intismeran in melanoma $3,527M ($8.06); intismeran in lung cancer $196M ($0.45). Products and drugs $8,538M, net cash $4,376M, patent appeal -$490M: $12,424M, $28.39 a share (-88.7%). After costs $5.32 (-97.9%); stress test $20.44 (-91.9%); stress test after costs -$2.63 (-101.0%). A figure below zero says that, on this model, the spending is worth more than the drugs and the cash; shares cannot fall below zero.\n\nSensitivities, value a share (after costs in brackets; the yearly spending is held). Melanoma approval certain $29.02 ($5.95); refused $20.07 (-$3.00), and $18.44 if lung falls with it. At the 90% base rate $28.12 ($5.05); launch a year later $27.61 ($4.54). Melanoma peak halved $24.23 ($1.16), doubled $36.72 ($13.65). Lung cancer worth nothing $27.94 ($4.87), certain $30.83 ($7.76). Kidney and bladder cancer have no line, because their trials are Phase 2 and no trial meant for approval has started; added with peaks of $1,200M and $1,000M at 35% odds they give $28.63 ($5.55), and with all uses certain $33.47 ($10.40). COVID-19 sales falling 10% a year from 2027 $26.13 ($3.06); flat at $2,100M $29.18 ($6.11). Both flu products worth nothing $26.65. The further $1.3B owed in full $26.71 ($3.64), not at all $29.51 ($6.44). Cash costs level at $4.0B a year give $6.59 after costs, level at $4.5B $2.09. Yearly spending 20% higher $0.71, 20% lower $9.94. Discount rate 9% $30.41 ($6.60), 12% $26.63 ($4.26). Every approval certain $31.45 ($8.38). A generous set (every use certain, kidney and bladder added, every intismeran peak doubled) $49.53 ($26.46).\n\nSales the price needs: $144.8B a year at peak from intismeran in all its uses, against $6.2B here; $99.8B from melanoma alone; $110.8B with every approval certain; $159.2B after costs.\n\nA ceiling case, in plain words. Suppose intismeran came to sell as much as Keytruda, today's best-selling cancer medicine, sold in 2025: $31.7B a year, about five times the peak modelled here. Suppose also that every use were certain to be approved. The model would then give $84.96 a share ($61.89 after costs, the yearly spending held), against a price of $250.86; and $98.34 if those sales also lasted to 2044.5. The reason lies in the model's terms: Moderna keeps 27% of the sales, the sales are counted for twelve years from first approval, and each year is discounted at 10.5%.\n\nWhat the model may be missing. It gives no value to: intismeran in kidney cancer, in two kinds of bladder cancer, in first-line melanoma, in squamous lung cancer and in stage I lung cancer, none of which has a controlled result yet; sales of intismeran after 2039.5, though a product made for one patient has no copy route; a lower making cost as the plant is automated; the earlier cancer drugs, the vaccines still in trials and whatever the mRNA platform yields after them, while the value after costs charges their research in full for five years; $4.1B of federal tax losses, though every line is taxed at 21%; and any damages won from Pfizer and BioNTech. The record sizes the first three: kidney and bladder cancer added at 35% odds give $28.63 a share, sales lasting to 2044.5 give $30.25, and 34% of sales kept in place of 27% gives $30.97. Whether these explain the price is not something this record can say.\n\nProfile: commercial_stage (10.5%). Moderna sells products at a loss: a net loss of $1,963M in nine months of 2026, about $1.1B without the settlement charge. The third quarter alone made $162M, because most vaccines ship then.\n\nNo double counting. The combination's sales are outside the US, and half of them were taken out of the COVID-19 line. Flu sales abroad are counted only where the combination is not used. Pembrolizumab sales are Merck's. The $950M settlement is out of the cash and nowhere else; the further payment is in other assets only. The notes are debt and not shares. Blackstone's royalty and milestones are in the flu margins only.\n\nOther uses of intismeran in trials, none with a line. Kidney cancer after surgery (INTerpath-004, Phase 2, 272 patients; interim at year-end 2026 or in 2027). Bladder cancer that has invaded muscle (INTerpath-005, Phase 1/2, 230 patients; the December 2026 threshold was not a formal test; final analysis in 2027). High-risk bladder cancer that has not invaded muscle, with BCG (INTerpath-011, Phase 2, open label, 308 patients; registry completion 2031). First-line advanced melanoma (INTerpath-012, Phase 2, 160 patients; 2028). First-line squamous lung cancer (INTerpath-013, Phase 2, 180 patients; 2029). Pancreatic cancer (Phase 1; immune responses only). The reason is the tracker's rule: a line needs a trial meant to support approval that has started, and these are Phase 1 or Phase 2 with no such trial announced; the company itself says a kidney filing would need a very strong result. Stage I lung cancer (INTerpath-014, Phase 3, 876 patients) is among the lung line's trials but not in its sales, because the registry puts its result in 2034. The trial in skin squamous cell cancer was stopped in May 2026.\n\nLeft out, with the reason. Propionic acidemia (mRNA-3927): Recordati sells it, the royalty rate is not public and no patient count or price was found. At a generous $400M of sales, a 15% royalty, the $110M of milestones and 55% odds it would add about $106M, under 1% of the model value. Norovirus vaccine: missed at its interim, no new group enrolled. H5 flu vaccine: depends on government orders. Early drugs, text only: mRNA-4359 (Phase 1/2; 10 of 12 first-line melanoma patients responded), mRNA-2808 in myeloma (10 of 22 responded), and vaccines against Lyme disease and Epstein-Barr virus (Phase 2). Stopped: the vaccine against cytomegalovirus passed to babies, the cystic fibrosis drug with Vertex, the shingles vaccine, and intismeran in skin squamous cell cancer.\n\nAgainst other records. The AI biotechs tab has a quick row for intismeran in melanoma, written before the filing was accepted: $2,200M of peak sales (15,000 eligible US patients, half treated, $175,000 net). This record has $3,600M, because the company now speaks of 22,000 eligible patients and the press expects a price near $400,000, and it counts the drug as filed. BioNTech: the same US COVID-19 market (40M doses) with shares that add up; its fade starts in 2032, this one in 2034, for the reason given in the line. It cites a 42% US retail share for Moderna in October 2025; I use 45% for the whole US market. One difference stands: that record settles Comirnaty at about $53 net a US dose, below the $58 its own 2025-26 arithmetic gives, while this one keeps $58; at $53 the COVID-19 line would lose about $90M of settled sales. It says England is supplied mainly by Moderna, which is why the move to 80 and over is charged here. Roivant: the same 40% odds, date and sum. Arbutus: that record holds $100M as a placeholder for all its patent cases, close to what 40% odds give on its part. Replimune, Iovance, Immatics and Immunocore treat melanoma that has spread or come back, not melanoma just removed, so no patient is shared; if intismeran works, fewer patients will reach their drugs, which none of those records counts. The Vaxcyte record lists a Moderna strep A vaccine in Phase 1; the strep A comparison file found no such trial, and neither did this research. The Ultragenyx record waits for mRNA-3745, whose registry completion was 30 Nov 2026; no result was found.\n\nNot found or unsure: the price, making cost and patent years of intismeran; the exceptions to the equal split; an EU filing; award counts after 31 Dec 2025; 2027 revenue guidance; the value of government contracts; the end date of Pfizer's EU contract from a primary source. Resting on a transcript or trade report: 60% of the price as revenue, 22,000 eligible patients, and the overall survival figure. Margins by product and patient numbers outside the US are my estimates.\n\nSecond check, 24 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the saved company texts, the engine and the cost calculator). No drug line changed, so the model value stays $28.39 a share and the stress test $20.44. Two things changed. (1) The yearly spending fell from $2,946M to $2,565M. The draft set the cost base at the company's guided cash costs and then let the calculator add cost of sales on every added dose, which took total cash costs to about $4.8B to $5.2B in 2030, above the guided $4.0B to $4.5B. The company's release defines cash costs as reported expenses less stock pay, depreciation and amortisation, so cost of sales is inside the guided figure, and the finance chief said intismeran is provided for in it (transcript). The guided total is now the whole cost base. The value after costs moved from $1.89 to $5.32 a share and the stress test after costs from -$6.05 to -$2.63. The draft's reading is kept beside it ($2,946M a year, $1.89), with the rule's letter on 2026 costs ($2,781M, $3.38). (2) The long-term grade moved from Unproven to Solid. The tracker keeps Unproven for value resting mostly on assets without controlled proof, and intismeran has a double-blind Phase 3 win; the grade says nothing about the price. Text: the bull case said that no cancer vaccine had won a late trial before, which no source here supports, and that is gone; every other use of intismeran is now named with its stage; a ceiling case and a list of what the model leaves out were added; the share-price history now says which moves rest on a price record and which on trade press. Kept, with the reason. Shares 437.59M: awards by the treasury method on the 37M in the 10-Q, and no shares for the notes, because the capped call returns the excess over $210.58 up to $392.62, and at the model value the notes are plain debt of $3,000M. Cash $7,976M and debt $3,600M at face: the $950M settlement was paid before the balance sheet date and the notes' proceeds arrived before it, so neither is counted again. Melanoma: 93% (the trial evidence earns more than the 90% base and the first review of a product made for each patient takes some back; 90% gives $28.12); $3,600M of peak sales (22,000 x 72% x 85% x 65% = 8,750 US patients at $300,000, and 7,500 abroad at $130,000), between the published figures for melanoma ($1.4B in 2032 at the low end, $5.4B at peak at the high end); 27% kept, half of a joint 54%, with a making cost near the low end of what the company's 60% remark allows; 2039.5, twelve years of US exclusivity by law, because no patent year was found. Lung cancer: $2,600M, 40%, 2030, on an interim win in 2028. COVID-19: $2,100M today (nine months $1,680M and a fourth quarter of about $420M on guidance) settling at $1,900M; the US doses and shares add up with the BioNTech record's (45%, 47% and 8% of 40M doses); the fade from 2034 sits between that record's 2032 and the patent years of 2036 and 2041. No person is counted in two vaccine lines: the combination is sold outside the US only, half of it comes out of the COVID-19 line, and flu sales abroad are counted only where the combination is not used. The patent appeal: 1,300 / 1.105^0.6 x 40% = $490M, the same sum, date and odds as the Roivant record, and the $950M already paid is counted nowhere else. Every catalyst date was checked against the fact files; four are estimates and say so (the fourth-quarter results, the appeal ruling, the autumn 2027 season and the first lung interim). The independent checker's corrections were already in the draft. Not confirmed from a primary source: the 60% of price booked as revenue, the 22,000 patients, the overall survival figure, the kidney timing and the state of the appeal (transcripts, trade press or a law firm); intismeran's price, making cost and patent years (none published); the exceptions to the equal split with Merck; the liquidity wording of the 10-Q and 10-K; daily share prices (a secondary price record; the August rise is from trade press); Keytruda's 2025 sales (quoted from the BioNTech record; Merck's release did not open); and how much intismeran volume the guided cost range assumes.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on the model. The market pays $105.9B for the products and drugs; the model has $8.5B, or $28.39 a share (-88.7%), and $5.32 after $10.1B of spending the lines leave out. Take the vaccines at model value and the price holds $101.1B for intismeran, where the model has $3.7B for melanoma and lung cancer. The price pays for a success across many cancers that has so far been shown in one.",
+  "marketFears": [
+   "The lung, kidney and bladder trials fail to repeat the melanoma result",
+   "A price or making cost that leaves little profit after Merck's half",
+   "US vaccine policy narrows further",
+   "Costs of more than $4B a year with no breakeven year",
+   "A ruling that $1.3B more is owed"
+  ],
+  "closesGap": [
+   {
+    "event": "FDA decision on intismeran in melanoma, and its price",
+    "date": "2027-06-28"
+   },
+   {
+    "event": "Bladder cancer final analysis (company: 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "Kidney cancer interim (year-end 2026 or 2027)",
+    "date": "2027-12-31"
+   },
+   {
+    "event": "First lung cancer interim (my estimate)",
+    "date": "2028-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Melanoma refused: $20.07 a share.",
+   "Melanoma sales half my figure: $24.23.",
+   "COVID-19 sales falling 10% a year: $26.13.",
+   "Cash costs level at $4.5B a year: $2.09 after costs.",
+   "The further $1.3B owed in full: $26.71."
+  ],
+  "financing": "No share sale is needed in the period on the cash schedule: about $3.1B is left at the end of 2031 if the guided cash costs hold every cost, and about $1.1B if the cost of making intismeran comes on top of them. The $600M loan falls due on 24 Nov 2031 and the $3.0B of notes on 1 Mar 2032, so on either figure the notes could not all be repaid from cash. If the shares stay above $210.58 the notes would probably turn into shares. $900M of loans is undrawn and can be drawn until 24 Nov 2029.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $28.39 a share against $250.86 (-88.7%), $5.32 after costs (-97.9%), $20.44 under the stress test and -$2.63 with both. With every approval certain it is $31.45; with kidney and bladder cancer added, all of it certain and every intismeran peak doubled, $49.53. No change to a single input closes the gap: intismeran would need $144.8B of yearly sales at peak, and at Keytruda's 2025 sales of $31.7B a year, with every approval certain, the model gives $84.96. The melanoma result is real, and the price already counts far more than it."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Solid",
+  "anchorAsset": "intismeran autogene, resected melanoma",
+  "reason": "A real long-lived asset with clear weaknesses. Intismeran won a double-blind Phase 3 trial in melanoma (hazard ratio 0.58, 1,137 patients), the Phase 2b has held for five years, and the application is before the FDA with priority review; the law gives twelve years of US exclusivity, and a product made for one patient has no copy route. The weaknesses: Merck holds half, it is not yet approved and has no price, its making cost is not known, and nothing controlled exists outside melanoma. The products sold today are seasonal vaccines: patents run to 2041 in the US and 2036 in Europe, but the largest market has shrunk from $6.7B of company sales in 2023 to about $2.1B. The first draft graded this Unproven. The tracker keeps that grade for value resting mostly on assets without controlled proof, which is not the case here, so the second check of 24 Dec 2026 moved it to Solid. The grade is about the assets and not the price, which is 8.8 times the model value.",
+  "exclusivityThrough": "2039",
+  "threats": [
+   "Failure of intismeran outside melanoma",
+   "Rival COVID-19 and combination vaccines",
+   "US vaccine policy",
+   "Treatment before surgery replacing treatment after it"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-24",
+  "checked": true,
+  "annualUSDm": 2565,
+  "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator, on the company's own guidance for cash costs. Cost base $4,670M: $4,000M of cash costs guided for 2027, plus $470M of stock pay ($351M in nine months) and $200M for depreciation, set equal to guided capital spending. The company defines cash costs as its reported expenses less stock pay, depreciation and amortisation. Cost of sales is in them: the $3.8B its finance chief gave for 2026 (transcript) adds up only with it ($0.8B of cost of sales, $2.7B of research and $1.0B of selling and administration, less about $0.7B). Its finance chief said intismeran \"has been provided for\" in the range (transcript). So the guided figure is taken as the whole cost base and the calculator adds no cost of sales on top of it. The two cases are costs level at $4.0B, and costs growing 3% a year, which reaches about $4.4B in 2030 and $4.6B in 2031, the top of the guided range. Revenue base $2,335M: today's sales of the lines plus $170M of other income, mostly payments for standby plants, which no line carries. Operating result -$2,335M. The model credits $898M of profit at today's sales and charges $714M of development in the next 12 months. The gap from 2026 to 2031: $2,039M, $2,630M, $2,833M, $2,431M, $2,210M, $1,801M (present value $9,542M) with costs level; $2,039M, $2,700M, $3,025M, $2,747M, $2,654M, $2,371M ($10,651M) with costs growing. The midpoint equals $2,565M a year. The gap narrows from 2029 because intismeran brings Moderna 60% of its sales as revenue while the line credits 27%; the other 33% is intismeran's own making and selling cost, which the guided total holds and the line already carries. What the lines carry, and is therefore not charged here: cost of sales and about $0.5B of selling cost for the vaccines, Moderna's share of the making and selling cost of intismeran, and the development of the modelled uses. What is left is head office, research on vaccines and early drugs, the Phase 2 intismeran trials, idle plants and stock pay. The first draft let the calculator add cost of sales on every added dose on top of the guided base. That took total cash costs to about $4.8B to $5.2B in 2030, above the company's range, and charged the making cost of intismeran a second time; on that reading the figure is $2,946M a year and the value after costs $1.89. By the rule's letter, on the 2026 guidance for reported costs ($4,510M without the settlement) with cost of sales following sales, it is $2,781M and $3.38. Without stock pay it is $2,078M and $9.70. 20% higher or lower: $0.71 or $9.94. The charge is before tax, as the rule has it. After intismeran this is the input that matters most. It pays for drugs that have no value in the model, so it is hard on the company if they work.",
+  "untilYear": 2031.9,
+  "untilBasis": "Five years, to 2031.9, the rule's limit. The gap does not close: in 2031 it is still $1,801M a year with costs level and $2,371M with costs growing, and nothing is charged after that. The company's guidance ends in 2030. Charged at the same figure to 2036.9 the value after costs would be -$8.68.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise, on this schedule: $8,200M at the end of 2026 (middle of guidance). Each year add modelled revenue at the odds, $2.3B, $2.6B, $3.2B, $4.1B, $4.8B from 2027 to 2031, and 3.5% interest; take off cash costs of $4.0B rising to $4.5B, $200M of capital spending and $55M of loan interest; and $520M in 2027 for the patent appeal at its odds. Year-end cash 2027 to 2031: $6,023M, $4,447M, $3,333M, $2,888M, $3,079M. With the cost of making intismeran on top of the guided costs, as the first draft had it, the last figure would be $1,098M: still no shortfall. The $600M loan falls due on 24 Nov 2031 and the $3.0B of notes on 1 Mar 2032, just past the period. If the notes had to be paid in cash the company would need new money then; $900M of loans is undrawn. Owing the $1.3B in full would take off $780M more.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted. Inputs in gen/cg.json: revenue 2,335, costs 4,670; intismeran in melanoma books 60% of its sales; the cost-of-sales share is zero on every line, because the cost base is the company's guided total, which already holds cost of sales (second check, 24 Dec 2026). gen/cgr.json holds the first draft's inputs (cost of sales by line: COVID-19 35%, mRESVIA 40%, mFLUSIVA and mCOMBRIAX 41%, intismeran 46.7% of booked revenue, which is 28% of the price), gen/cgq.json the 2026 guidance with those shares, gen/cg45.json costs level at $4.5B. mCOMBRIAX has no sales yet and enters from its launch, which is why the calculator prints a warning for it. Lung cancer is not filed, so the calculator counts its development and not its profit.",
+  "_checkNote": "Changed by the second check of 24 Dec 2026: $2,946M a year became $2,565M, to the same year, with no raise as before. Checked: the cost base against the company's release of 12 Nov 2026 (cash costs of about $4B in 2027 and $4.0B to $4.5B a year through 2030, defined as reported expenses less stock pay, depreciation and amortisation) and against 2026 (reported costs of about $4.5B without the settlement and cash costs of about $3.8B, so about $0.7B of stock pay and depreciation, against $670M here); stock pay ($351M in nine months); the revenue base (the middle of the 2026 guidance, $2,333M); the development the model charges; and what each line's margin carries. What changed: the draft took the guided figure as its base and then let the calculator add cost of sales on every added dose, so its total cash costs passed the guided range by 2030 and the making cost of intismeran sat in the guided total and again on top. The guided total is now the whole cost base. Kept: stock pay as a cost, the five-year limit, no raise, and the 60% of intismeran's sales booked as revenue, which rests on a transcript; at 50% the charge would be about $0.2B a year higher in 2030 and $0.3B in 2031. Not confirmed: how much intismeran volume the company's range assumes. The range was given after the Phase 3 result, and the finance chief said a move above $4.5B would probably come from outside intismeran (transcript)."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-24",
+  "checked": true,
+  "grade": "Proven in a controlled trial",
+  "assetId": "intismeran-melanoma",
+  "drug": "intismeran autogene",
+  "indication": "Resected melanoma, stage IIB to IV, with pembrolizumab",
+  "evidence": "Double-blind Phase 3, 1,137 patients: recurrence or death down 42% (hazard ratio 0.58, 0.45 to 0.75); distant spread or death down 38%. The Phase 2b holds at five years (0.51).",
+  "vsStandard": "Tested on top of the standard drug, pembrolizumab, and better than it alone. Survival is not yet significant (0.77, 0.45 to 1.31; trade report).",
+  "mechanism": "One batch of mRNA for each patient, coding for up to 34 of the tumour's mutations. The effect appears after six months, as expected from a treatment that has to raise T cells first.",
+  "path": "FDA decision by 28 Jun 2027; three Phase 3 trials in lung cancer.",
+  "risk": "Proven in melanoma only, a cancer that answers immune treatment well.",
+  "provesIt": {
+   "event": "FDA decision on resected melanoma",
+   "date": "2027-06-28"
+  }
+ }
+}

@@ -2017,6 +2017,86 @@
    "week52Low": 20.781,
    "name": "Roivant Sciences Ltd.",
    "exchange": "NasdaqGS"
+  },
+  "MRNA": {
+   "price": 250.86,
+   "date": "2026-12-24",
+   "week52High": 282.5,
+   "week52Low": 29.06,
+   "name": "Moderna, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "VRTX": {
+   "price": 525.41,
+   "date": "2026-12-24",
+   "week52High": 571.75,
+   "week52Low": 412.27,
+   "name": "Vertex Pharmaceuticals Incorporated",
+   "exchange": "NasdaqGS"
+  },
+  "RPRX": {
+   "price": 67.37,
+   "date": "2026-12-24",
+   "week52High": 73.86,
+   "week52Low": 38.29,
+   "name": "Royalty Pharma plc",
+   "exchange": "NasdaqGS"
+  },
+  "NBIX": {
+   "price": 164.42,
+   "date": "2026-12-24",
+   "week52High": 186.12,
+   "week52Low": 122.14,
+   "name": "Neurocrine Biosciences, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "EXEL": {
+   "price": 67.57,
+   "date": "2026-12-24",
+   "week52High": 73.69,
+   "week52Low": 39.71,
+   "name": "Exelixis, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "REGN": {
+   "price": 1049.51,
+   "date": "2026-12-24",
+   "week52High": 1068,
+   "week52Low": 591.52,
+   "name": "Regeneron Pharmaceuticals, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "COAG": {
+   "price": 49.04,
+   "date": "2026-12-24",
+   "week52High": 55.42,
+   "week52Low": 23,
+   "name": "Hemab Therapeutics Holdings, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "TRAX": {
+   "price": 50.48,
+   "date": "2026-12-24",
+   "week52High": 54.78,
+   "week52Low": 14.72,
+   "name": "First Tracks Biotherapeutics, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "BIOA": {
+   "price": 5.21,
+   "date": "2026-12-24",
+   "week52High": 25.955,
+   "week52Low": 4.21,
+   "name": "BioAge Labs, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "ANRO": {
+   "price": 34.23,
+   "date": "2026-12-24",
+   "week52High": 37.48,
+   "week52Low": 13.912,
+   "name": "Alto Neuroscience, Inc.",
+   "exchange": "NYSE"
   }
  },
  "categoryMap": {
@@ -2362,6 +2442,16 @@
   "MAZE",
   "GHRS",
   "ELVN",
-  "ROIV"
+  "ROIV",
+  "MRNA",
+  "VRTX",
+  "RPRX",
+  "NBIX",
+  "EXEL",
+  "REGN",
+  "COAG",
+  "TRAX",
+  "BIOA",
+  "ANRO"
  ]
 }

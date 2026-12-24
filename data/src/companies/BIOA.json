@@ -1,0 +1,463 @@
+{
+ "ticker": "BIOA",
+ "name": "BioAge Labs, Inc.",
+ "exchange": "NasdaqGS",
+ "hq": "Emeryville, California",
+ "website": "https://bioagelabs.com",
+ "status": "independent",
+ "statusNote": "No merger, tender offer, strategic review or listing notice was found in the SEC filing list to 22 Dec 2026. A class action over the 2024 listing and the failed obesity drug azelaprag was dismissed with prejudice on 2 Mar 2026; the plaintiff has appealed and argument, if held, is likely in early 2027. The risk factors of the Q3 10-Q could not be opened.",
+ "profile": "clinical_stage",
+ "oneLiner": "BioAge's one drug in trials is BGE-102, a once-daily NLRP3 inhibitor pill: it lowered blood markers of inflammation in a 157-person Phase 2 reported on 22 December 2026, and a Phase 2 in diabetic macular edema, its lead use, reports in the second half of 2027.",
+ "whyOnList": "Added on request on 24 Dec 2026. At $5.21 the market value is $239.4M on 45.96M shares, against $352.3M of cash and securities at 30 Sep 2026 and no debt, so the market gives the drugs -$112.9M: it is deducting spending to come. The model puts BGE-102 in diabetic macular edema at -$32.0M after its development cost, so the shares come to $6.90 (+32%), a little less than the cash of $7.59 a share. Overhead and research outside that line, about $91M a year to 2035, have a present value of $482M; after them and a $515M raise the value is $2.43 (-53%). If the eye trial failed in late 2027 and the company stopped there, about $198M of cash would be left, $4.25 a share before closing costs.",
+ "therapeuticAreas": [
+  "Ophthalmology",
+  "Immunology",
+  "Metabolic"
+ ],
+ "market": {
+  "price": 5.21,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 239.4,
+  "sharesBasicM": 45.959,
+  "sharesDilutedM": 46.44,
+  "sharesNote": "Basic: 45,958,509 common shares at 30 Oct 2026 (Q3 10-Q cover). Diluted 46.44M by the treasury-stock method; the 0.48M added for options is an estimate. The 9,058,130 options average $10.19, above the price, but not all are out of the money: at 30 Sep 2026, when the shares closed at $7.09 (price site), the 10-Q gives them $8.226M of intrinsic value, and the 2,964,646 options granted in 2025 had an average exercise price of $4.38. $8.226M / ($7.09 - $4.38) is about 3.04M options near $4.38 (an inference; the filings give no price bands). At $5.21 they add 3.04M x (5.21 - 4.38) / 5.21 = 0.48M shares. The limits of the estimate: none added if all of them are priced above $5.21, and 1.16M ($8.226M / $7.09) if they cost nothing to exercise; the model value would be $6.97 or $6.80 a share. Of 31,690 warrants, 6,722 at $3.22 add under 0.01M and 24,968 at about $10.26 add none (these exercise prices were not confirmed in the source check and are immaterial). No stock units, pre-funded warrants, preferred stock or convertible notes. Every option and warrant converted: about 55.05M.",
+  "cashUSDm": 352.3,
+  "cashDate": "2026-09-30",
+  "cashNote": "As reported at 30 Sep 2026: cash $52.666M, current securities $230.971M and long-term securities $68.680M. No share sale since was found: the count rose by 7,431 in October and no prospectus supplement was filed; at-the-market sales after 30 Oct cannot be ruled out. Nothing is taken off for ordinary spending since, as in the tracker's other records; at the third quarter's $31.0M of operating cash use about $29M has probably gone by 24 Dec (my estimate). In 2026 the company raised $107.4M net in January and $16.2M in February at $19.50 a share, and about $16M net from 1,000,000 at-the-market shares (the 2,400,000 shares and $33.9M gross in the filings are that programme's total since October 2025).",
+  "debtUSDm": 0,
+  "debtNote": "None. The term loan was repaid in full at maturity on 1 Apr 2026. Left out: a lease liability of $2.7M, a warrant liability of $0.2M and $4.6M of deferred Novartis revenue, which is research owed, not borrowing.",
+  "quarterlyOpexUSDm": 37.7,
+  "runwayGuidance": "5 Nov 2026: cash \"will be sufficient to fund operations and capital expenses through 2029\" on the current plan; the 10-Q itself says at least one year. A conference write-up of 12 Nov 2026 (secondary) says the plan covers both Phase 2 trials, one more BGE-102 use and the APJ programme to proof of concept. No filing says it covers a pivotal trial, so this record charges one on top.",
+  "ltmRevenueUSDm": 8.6,
+  "consensusPriceTargetUSD": 28.4,
+  "analystRatingSummary": "The $28.40 average target is from the tracker's first-pass data service (25 Nov to 7 Dec 2026, unchecked) and predates QUELL-CV; no analyst change after 22 Dec 2026 was found. It may include targets set before the 31 July fall."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. Novartis (16 Dec 2024) covers target discovery, not the APJ drugs: up to $21.0M of upfront and research funding, up to $530.0M of milestones with no triggers published, and tiered royalties that run both ways. About $2.5M of the $21.0M cap is still to come (my estimate) and pays for work done. No milestone is counted because no filing sizes one by event. No financial terms were found for the Lilly antibody work. Tax losses are not valued: federal $204.1M and state $15.9M at 31 Dec 2025, with credits of $9.0M and $5.9M, under a full valuation allowance and possible ownership-change limits.",
+ "thesis": {
+  "bull": [
+   "The market value of $239.4M is about 68% of the $352.3M of cash and securities, with no debt and cash said to last through 2029.",
+   "BGE-102 clearly hits its target: in 157 people it cut median hsCRP by 71% to 78% at week 12 against 10% on placebo, with no serious adverse events and no stops for adverse events.",
+   "An injected IL-6 antibody, vamikibart, added about 3 to 3.5 letters to ranibizumab at 48 weeks in a 187-patient Phase 2 (12.8 against 9.4 letters, p = 0.063 against a pre-set level of 0.1; trade-press coverage, secondary), so adding an anti-inflammatory to anti-VEGF has some support in this disease.",
+   "Large companies still pay for the pathway: Bristol Myers Squibb agreed on 10 Dec 2026 to pay $1.8B for Halia, whose oral inflammasome drug is aimed at a blood disease (secondary source, as in the Geron record of this tracker)."
+  ],
+  "bear": [
+   "No one has shown that BGE-102 does anything in the human eye; a blood marker says nothing direct about swelling or vision.",
+   "The heart use is on pause (conference write-ups, secondary) after ZEUS: ziltivekimab lowered hsCRP but not heart events (hazard ratio 0.99).",
+   "Vamikibart alone gained 4.6 to 7.1 letters against 13.0 for ranibizumab in a 394-patient Phase 2 (secondary), which weighs against the drug without injections, the more valuable claim.",
+   "The costs outside the drug line have a present value of $482M, more than the whole cash balance.",
+   "HitGen, whose library gave the starting molecule, was owed a milestone at the Phase 1 start; later payments and any royalty are undisclosed."
+  ],
+  "keyDebate": "Is $239.4M for a company with $352.3M a discount on cash that will be kept or a fair price for cash that will be spent? About $91M a year outside the drug line for 8.1 years has a present value of $482M, and the model gives the drug -$32.0M. The value is $6.90 a share before those costs and $2.43 after them; a failed eye trial in late 2027 followed by a stop would leave about $4.25 a share of cash."
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-31",
+   "windowEnd": "2026-12-31",
+   "dateLabel": "By year-end 2026 (guided)",
+   "certainty": "guided",
+   "event": "First IND filing for an APJ agonist in obesity (not found as filed by 24 Dec 2026; the 22 Dec release does not mention it)",
+   "assetId": "",
+   "type": "Regulatory",
+   "importance": "low",
+   "posPct": 40,
+   "winLooksLike": "The IND filed and cleared without a hold (the 40% is my estimate of filing on time).",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526450008/bioa-ex99_1.htm"
+  },
+  {
+   "date": "2027-01-21",
+   "windowEnd": "2027-01-21",
+   "dateLabel": "21 Jan 2027 (registry primary completion; results would follow)",
+   "certainty": "estimated",
+   "event": "Boehringer Ingelheim's 48-week, 152-patient Phase 2 of oral BI 1815368 in diabetic macular edema (THULITE; the pill alone against placebo) completes, ahead of QUELL-DME",
+   "assetId": "bge-102-diabetic-macular-edema",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 30,
+   "winLooksLike": "More patients gaining 10 letters or more than on placebo would show a pill can work in this disease, but would put a rival about a year ahead (30% is my estimate).",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06962839"
+  },
+  {
+   "date": "2027-03-24",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "About late March 2027 (my estimate)",
+   "certainty": "estimated",
+   "event": "Annual report and full-year results: year-end cash and any change to the runway",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "About $320M of cash or more at 31 Dec 2026 and the runway still through 2029.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526450008/bioa-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided in slides; the release says 2027)",
+   "certainty": "guided",
+   "event": "BioAge names a new peripheral inflammatory disease for BGE-102",
+   "assetId": "",
+   "type": "Pipeline",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "A disease where blocking IL-1 or IL-6 already works on an endpoint regulators accept, with a trial ready to start.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "1H 2027 (guided by Novo Nordisk)",
+   "certainty": "guided",
+   "event": "Novo Nordisk's HERMES (heart failure) and ARTEMIS (heart attack) trials of ziltivekimab read out",
+   "assetId": "",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 25,
+   "winLooksLike": "A clear cut in heart events in ARTEMIS, which BioAge has said it would need before reopening heart disease (25% is my estimate, low after ZEUS).",
+   "sourceUrl": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916587"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2H 2027 (guided; registry primary completion November 2027)",
+   "certainty": "guided",
+   "event": "QUELL-DME Phase 2 topline: vision at week 12 for BGE-102 with and without anti-VEGF injections, about 180 patients",
+   "assetId": "bge-102-diabetic-macular-edema",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 30,
+   "winLooksLike": "About four letters more than anti-VEGF alone in the combination arm, the difference the trial is powered for, with less swelling on the scan.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm"
+  },
+  {
+   "date": "2028-06-30",
+   "windowEnd": "2028-12-31",
+   "dateLabel": "2028 (my estimate)",
+   "certainty": "estimated",
+   "event": "Equity raise or partner before a pivotal programme in diabetic macular edema, which no filing says is funded",
+   "assetId": "",
+   "type": "Financing",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Money raised after a positive QUELL-DME, or a partner that pays for the pivotal trials.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526450008/bioa-ex99_1.htm"
+  }
+ ],
+ "assets": [
+  {
+   "id": "bge-102-diabetic-macular-edema",
+   "drug": "BGE-102",
+   "brand": "none yet",
+   "codes": "BGE-102",
+   "indication": "Diabetic macular edema involving the centre of the retina",
+   "modality": "small molecule",
+   "target": "NLRP3 inflammasome",
+   "mechanism": "A once-daily pill that blocks the NLRP3 inflammasome, the switch that releases IL-1 beta and, downstream, IL-6. It enters the brain in people (spinal fluid ratio about 0.7). The aim is to calm the inflammation that makes retinal vessels leak, alone or on top of anti-VEGF injections.",
+   "stage": "Phase 2",
+   "stageDetail": "QUELL-DME (NCT07812090): recruiting, 180 planned at 16 US sites; registry start 21 Aug 2026, first participant dosed in September 2026, primary completion November 2027. Topline guided for the second half of 2027. The March 2026 plan was a trial of about 90 with an eye-fluid marker as the endpoint and results in mid-2027; it was doubled and moved to vision. No pivotal design has been announced.",
+   "designations": "None found.",
+   "rights": "No partner holds rights in any document read, but 'wholly owned' is not settled. The drug came from a hit in HitGen's library; one patent family is co-owned with HitGen under BioAge's exclusive control; and HitGen says the Phase 1 start triggered an undisclosed milestone. Later milestones and any royalty are undisclosed. The Novartis and Lilly agreements cover other targets, not BGE-102, in what was read.",
+   "econType": "owned",
+   "netMarginPct": 52,
+   "econNote": "My estimate. US sales (about 79%) at 62%, inside the tracker's 60 to 70% for an owned specialty drug: retina specialists are few and the drug is a cheap-to-make pill. Outside the US (21%) at 30% through a partner. That gives 55%, less 3 points as an allowance for undisclosed payments to HitGen = 52%. The allowance is an estimate, not a disclosed term: HitGen has confirmed one undisclosed milestone, at the Phase 1 start, and nothing else is published. Without it: $6.99 and $2.46 after costs. With a mid-single-digit royalty of 5% of sales in its place (50%): $6.84 and $2.41. The Kodiak and Ocular records use 50% to 58% for eye drugs their owners would sell themselves.",
+   "peakSalesUSDm": 600,
+   "peakSalesBasis": "An estimate; no company or published forecast was found. The second check rebuilt it on the pool the tracker's other eye records use and kept the figure. US patients: about 1 million by the company's count (10-K); a 2014 survey paper gives 746,000 adults over 40; the tracker's retinal comparison says several hundred thousand (unverified). On anti-VEGF injections: about 35%, 350,000 (an estimate; no count was found). It fits the Kodiak record's diabetic macular edema market of about $4.5B worldwide, itself an estimate: about 60% of that in the US (US Eylea sales are about 65% of the worldwide figure in the retinal comparison) is $2.7B, which is 210,000 to 300,000 people on branded injections at $9,000 to $13,000 a year (the Ocular record's figures: $9,000 a patient-year for its implant, and aflibercept 2 mg every eight weeks at a list price of about $2,039 a dose, $13,250 a year in one eye), plus those on low-cost bevacizumab. Beside injections: about 45% of treated patients respond poorly (company figure) = 157,500, and BGE-102 is added in 20% of them (estimate) = about 31,500 patients, 9% of those on injections, at about $15,000 net a year (estimate: a little above a year of aflibercept at list in one eye; the vial prices of $2,190 to $2,678 for the newer drugs rest on search summaries) = $473M. Outside the US about $128M. Total about $600M, about 13% of the $4.5B market. Kodiak's KSI-501, which would replace the injection, has $350M with a non-inferiority label and $1.8B with a superiority label. From injections: nothing is counted for the pill used alone, because vamikibart alone trailed ranibizumab by 6 to 8 letters and Boehringer's pill is being tested against placebo, not against injections. Rival pills: BI 1815368 (Boehringer Ingelheim, Phase 2, 152 patients, due to complete first), CU06-1004 (Curacle, Phase 2b) and Kamuvudine-9 (Phase 1/2, 10 patients). Longer-acting injections and biosimilars also hold the share down. At the Ocular record's $9,000 a year the total is about $360M: $6.28 and $2.23 after costs. With the pill added in 35% of poor responders, about $1,050M: $8.06 and $2.80.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "My estimate. Issued US NLRP3 patents expire on 23 Mar 2042 (five), 27 Jan 2043 (two) and 25 Mar 2045 (one), before any extension; the 10-K says protection runs through 2045, but what was read does not say which patent covers BGE-102. 2044.0 is a middle case that also allows for a Medicare negotiated price, which could apply about nine years after approval, from about 2042. No patent extension is counted. New-chemical exclusivity (five years) would end first. At 2042.2: $6.68 and $2.36 after costs; at 2045.2: $7.01 and $2.47.",
+   "remainingDevCostUSDm": 270,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 30,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: 25%; for Phase 1, 10%. In this disease BGE-102 sits between the two: it has finished Phase 1 and a placebo-controlled Phase 2 in another group of people, but QUELL-DME is its first test in the eye. Up about 4 points from 25%: strong, repeated target engagement in blood (hsCRP down 71% to 78% in a placebo-controlled trial), clean 12-week safety, and an injected IL-6 antibody, vamikibart, that added about 3.4 letters to ranibizumab in a 187-patient Phase 2 (secondary; p = 0.063 against a pre-set level of 0.1). Down about 14 points: nothing yet shown in the eye; no pill is approved for this disease; the trial is powered for about four letters at 12 weeks, more than vamikibart added in 48; the same antibody alone trailed ranibizumab by 6 to 8 letters; 12 weeks is short against the one-year endpoints pivotal trials use; and no dosing beyond 12 weeks or long animal safety study was found. Result 15%: about 30% that QUELL-DME succeeds, then about 50% from there to approval. The second check kept 15% as the top of a fair range. At two thirds of those odds, 10%: $6.65 and $2.35 after costs; at 35%: $7.90 and $2.75.",
+   "keyTrial": "QUELL-DME: randomised, double-masked, 12 weeks, three arms of about 60. BGE-102 90 mg plus anti-VEGF every four weeks; placebo plus anti-VEGF; BGE-102 90 mg plus sham injection. Primary endpoint: change in best-corrected vision at week 12. Patients may be new to treatment or previously treated.",
+   "efficacy": "No data in this disease. In QUELL-CV (obesity, hsCRP above 3 mg/L, 157 dosed, 156 analysed) median hsCRP at week 12 fell 71%, 78% and 71% at 30, 60 and 90 mg against 10% on placebo (p<0.0001 each); 50%, 65% and 59% were below 2 mg/L against 3%; IL-6 fell 58% to 63% against a 2% rise. The effect did not grow with dose.",
+   "safety": "QUELL-CV: any adverse event 43.6%, 45.0% and 52.6% against 60.0% on placebo; no serious or severe events and no stops for adverse events. Diarrhoea 17.9% at 30 mg against 5.0%; upper respiratory infection 10.5% at 90 mg against 5.0%.",
+   "evidenceGaps": "Any effect in the human eye; dosing beyond 12 weeks and six- or nine-month animal safety; FDA feedback; the pivotal design; what HitGen is owed; which patent covers the drug; the share of US patients on injections; net prices.",
+   "nextCatalyst": "QUELL-DME topline, second half of 2027.",
+   "competition": "Anti-VEGF injections are the standard: Eylea HD, Vabysmo, Eylea and biosimilars, and bevacizumab. Rival pills: Boehringer Ingelheim's BI 1815368 (Phase 2 THULITE, 152 patients, the pill alone against placebo for 48 weeks, primary completion 21 Jan 2027), Curacle's CU06-1004 (Phase 2b, primary completion January 2028) and Kamuvudine-9 (Phase 1/2, 10 patients). Injected or implanted: Roche's vamikibart (IL-6 antibody, Phase 2 in this disease), Merck's remigromig (Phase 2/3), and in Phase 3 Kodiak's KSI-501, EyePoint's EYP-1901 and 4D Molecular's 4D-150. Oculis's OCS-01 eye drop failed two Phase 3 trials in 2026 (secondary).",
+   "categoryName": "Diabetic macular edema",
+   "categoryArea": "Ophthalmology",
+   "categoryComparators": "Eylea HD, Vabysmo, Eylea and biosimilars; BI 1815368 (oral, Phase 2); vamikibart (Roche, IL-6 antibody, injected); KSI-501 (Kodiak).",
+   "risks": [
+    "Lowering inflammation in the blood does not improve swelling or vision",
+    "A rival pill reads out first and does better",
+    "Injections that last longer leave less room for an added pill",
+    "Infection or other harm with long dosing",
+    "Pivotal trials that the present cash plan does not name"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07812090 (QUELL-DME)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07812090"
+    },
+    {
+     "name": "BioAge 8-K: first participant dosed in QUELL-DME, design",
+     "date": "2026.10.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526412300/bioa-20261002.htm"
+    },
+    {
+     "name": "BioAge release: QUELL-CV topline (8-K Exhibit 99.1)",
+     "date": "2026.12.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm"
+    },
+    {
+     "name": "BioAge slides: QUELL-CV topline and next steps (8-K Exhibit 99.2)",
+     "date": "2026.12.22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm"
+    },
+    {
+     "name": "BioAge 2025 Form 10-K (business, patents, market)",
+     "date": "2026.03.24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/bioa-20251231.htm"
+    },
+    {
+     "name": "HitGen release: BGE-102 Phase 1 start triggers an undisclosed milestone",
+     "date": "2025.09.15",
+     "url": "https://en.prnasia.com/releases/global/hitgen-partner-bioage-labs-initiates-phase-1-clinical-study-of-bge-102-a-novel-brain-penetrant-nlrp3-inhibitor-503551.shtml"
+    },
+    {
+     "name": "Ophthalmology Times: vamikibart trials at ARVO 2026, ALLUVIUM and BARDENAS (secondary source; opened in the second check)",
+     "date": "2026.05.06",
+     "url": "https://www.ophthalmologytimes.com/view/arvo-2026-vamikibart-trials-advance-il-6-inhibition-in-retinal-disease"
+    },
+    {
+     "name": "Eyetube: IL-6 inhibition in diabetic macular edema, ARVO 2026 (secondary source; opened in the second check)",
+     "date": "2026.05.13",
+     "url": "https://eyetube.net/meeting-coverage/arvo-2026/il-6-inhibition-in-diabetic-macular-edema"
+    },
+    {
+     "name": "JAMA Ophthalmology 2014: prevalence of diabetic macular edema in the United States (seen as a search summary)",
+     "date": "2014.11.01",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4576994/"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06962839 (Boehringer Ingelheim oral BI 1815368 in diabetic macular edema)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06962839"
+    },
+    {
+     "name": "Investing.com write-up of the Stifel conference, 12 Nov 2026 (secondary source; heart work on pause, what the cash covers)",
+     "date": "2026.11.12",
+     "url": "https://www.investing.com/news/transcripts/bioage-labs-at-stifel-2026-healthcare-conference-2026-pivot-to-eye-disease-93CH-5023013"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "BioAge Q3 2026 Form 10-Q (balance sheet, 45,958,509 shares at 30 Oct 2026)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/bioa-20260930.htm"
+  },
+  {
+   "name": "BioAge Q3 2026 Form 10-Q, stock compensation note (options)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R14.htm"
+  },
+  {
+   "name": "BioAge Q3 2026 Form 10-Q, segment note (direct programme costs, indirect research, overhead)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R20.htm"
+  },
+  {
+   "name": "BioAge Q3 2026 Form 10-Q, cash flow statement",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R6.htm"
+  },
+  {
+   "name": "BioAge Q3 2026 Form 10-Q, term loan note (repaid 1 Apr 2026)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R12.htm"
+  },
+  {
+   "name": "BioAge Q3 2026 Form 10-Q, collaboration note (Novartis)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R16.htm"
+  },
+  {
+   "name": "BioAge Q3 2026 Form 10-Q, commitments note (lease, class action)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526450023/R15.htm"
+  },
+  {
+   "name": "BioAge Q3 2026 results release (8-K Exhibit 99.1; cash through 2029)",
+   "date": "2026.11.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526450008/bioa-ex99_1.htm"
+  },
+  {
+   "name": "BioAge release: QUELL-CV topline (8-K Exhibit 99.1)",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm"
+  },
+  {
+   "name": "BioAge slides: QUELL-CV topline and next steps (8-K Exhibit 99.2)",
+   "date": "2026.12.22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm"
+  },
+  {
+   "name": "BioAge 8-K: first participant dosed in QUELL-DME, design",
+   "date": "2026.10.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526412300/bioa-20261002.htm"
+  },
+  {
+   "name": "BioAge 2025 Form 10-K (business, patents, market)",
+   "date": "2026.03.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/bioa-20251231.htm"
+  },
+  {
+   "name": "BioAge 2025 Form 10-K, stock compensation note (2025 grants at $4.38)",
+   "date": "2026.03.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R17.htm"
+  },
+  {
+   "name": "BioAge 2025 Form 10-K, income tax note",
+   "date": "2026.03.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526120873/R20.htm"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07812090 (QUELL-DME)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07812090"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07656727 (QUELL-CV)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07656727"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06962839 (Boehringer Ingelheim oral BI 1815368 in diabetic macular edema)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06962839"
+  },
+  {
+   "name": "HitGen release: BGE-102 Phase 1 start triggers an undisclosed milestone",
+   "date": "2025.09.15",
+   "url": "https://en.prnasia.com/releases/global/hitgen-partner-bioage-labs-initiates-phase-1-clinical-study-of-bge-102-a-novel-brain-penetrant-nlrp3-inhibitor-503551.shtml"
+  },
+  {
+   "name": "Investing.com write-up of the Stifel conference, 12 Nov 2026 (secondary source; heart work on pause, what the cash covers)",
+   "date": "2026.11.12",
+   "url": "https://www.investing.com/news/transcripts/bioage-labs-at-stifel-2026-healthcare-conference-2026-pivot-to-eye-disease-93CH-5023013"
+  },
+  {
+   "name": "Investing.com write-up of the Jefferies conference (secondary source; outcomes trial impractical)",
+   "date": "2026.11.19",
+   "url": "https://uk.investing.com/news/stock-market-news/bioage-labs-at-jefferies-healthcare-conference-pivot-to-eye-disease-93CH-4992936"
+  },
+  {
+   "name": "Novo Nordisk release: ZEUS (ziltivekimab) misses, hazard ratio 0.99",
+   "date": "2026.07.31",
+   "url": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916587"
+  },
+  {
+   "name": "Ophthalmology Times: vamikibart trials at ARVO 2026, ALLUVIUM and BARDENAS (secondary source; opened in the second check)",
+   "date": "2026.05.06",
+   "url": "https://www.ophthalmologytimes.com/view/arvo-2026-vamikibart-trials-advance-il-6-inhibition-in-retinal-disease"
+  },
+  {
+   "name": "Eyetube: IL-6 inhibition in diabetic macular edema, ARVO 2026 (secondary source; opened in the second check)",
+   "date": "2026.05.13",
+   "url": "https://eyetube.net/meeting-coverage/arvo-2026/il-6-inhibition-in-diabetic-macular-edema"
+  },
+  {
+   "name": "JAMA Ophthalmology 2014: prevalence of diabetic macular edema in the United States (seen as a search summary)",
+   "date": "2014.11.01",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4576994/"
+  },
+  {
+   "name": "BioAge release: Phase 1 results in obesity (Lifespan.io copy; secondary source)",
+   "date": "2026.04.21",
+   "url": "https://lifespan.io/?p=157286"
+  },
+  {
+   "name": "BioPharma Dive: Bristol Myers Squibb to buy Halia for $1.8B (secondary source, seen as a search summary)",
+   "date": "2026.12.10",
+   "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/"
+  },
+  {
+   "name": "Lilly release: agreement to buy Ventyx for about $1.2B",
+   "date": "2026.01.07",
+   "url": "https://investor.lilly.com/node/53636"
+  },
+  {
+   "name": "Yahoo Finance daily closes for BIOA (secondary source; closes of 30 Sep, 23 Nov and 21 to 24 Dec 2026)",
+   "date": "2026.12.24",
+   "url": "https://finance.yahoo.com/quote/BIOA/history/"
+  }
+ ],
+ "researchNotes": "Researched on request on 24 Dec 2026 from two fact files (finances; pipeline) and a source check done that day. SEC pages were read through a page-reading tool, not as raw text; the management discussion and risk factors of the Q3 10-Q and the management discussion of the 10-K could not be opened. Model check (valuation date 2026.9, 12% as a clinical-stage company with no sales, tax 21%; the company pays no income tax today): BGE-102 -$32.0M ($289.8M if approval were certain), plus cash $352.3M = equity $320.3M; $6.90 per diluted share (+32%). After costs $2.43 (-53%). Stress test $7.59 (+46%): the only drug is before Phase 3, so just the cash is left. Stress test after costs $1.93 (-63%).\n\nThe cash in the open. Market value $239.4M less cash $352.3M = -$112.9M. Against that the model sets the drug at -$32.0M and the spending it leaves out at $482M of present value: $91M a year for 8.1 years. So the market deducts less than the model does. Two cases bracket what the cash is worth to a holder. (1) The tracker's rule: the company keeps spending to 2035, two years after the modelled launch, and raises $515M: $2.43 a share. (2) QUELL-DME fails in the second half of 2027 and spending stops there: five quarters from 30 Sep 2026 at the third quarter's $31.0M of operating cash use leave about $198M, $4.25 a share; at the slower pace the guidance implies (the cash spread over the 13 quarters to the end of 2029, $27.1M a quarter) about $217M, $4.67. Both figures are before closing costs: each $10M is $0.22 a share, and with the $21.2M of balance-sheet liabilities taken off they are $3.80 and $4.21. Both cases are below the price. No plan to stop has been announced, and the company has other programmes it would probably go on paying for. A stop today would leave about $302M, $6.51 a share: the reported cash less all $21.2M of liabilities and about $29M used since September, before closing costs and with nothing for the drugs. That is above the price, but each quarter at the third-quarter rate takes about $0.67 a share off it.\n\nSensitivities (value per share, then after costs; the raise held at $515M unless stated): BGE-102 certain $13.83 and $4.64, which is also every approval certain; QUELL-DME succeeding (the odds then 50%) $8.65 and $2.99; QUELL-DME failing as the engine has it, with 35% of the development still charged, $6.15 and $2.19; the line removed $7.59 and $2.65; odds at two thirds, 10%, $6.65 and $2.35, at 35% $7.90 and $2.75; peak sales halved $6.12 and $2.18, doubled $8.45 and $2.93; a 5% royalty in place of the 3-point allowance $6.84 and $2.41; development $200M $7.48 and $2.62, $350M $6.23 and $2.22; launch and exclusivity a year later $6.85 and $2.42; discount rate 10.5% $7.09 and $2.33, 13.5% $6.75 and $2.53. Yearly spending 20% higher ($109M) $1.77 after costs, or $2.34 with the raise moved to $665M; 20% lower ($73M) $3.09, or $2.56 with a $365M raise. The peak sales at which the model value equals the price: none, because with no sales at all the value is still $5.34. After costs the price needs peak sales of about $4,000M at 15% odds; with approval certain at $600M the value after costs is $4.64, still below the price. The line is worth more than it costs only above about 29% odds, or above about $870M of peak sales.\n\nHeart disease has no line, because no company plan for a trial meant to support approval was found. QUELL-CV met its endpoint, but that is a blood marker. Conference write-ups (secondary; nothing in a filing or release) say heart work is on pause and that the company finds an outcomes trial impractical, and the 22 Dec release names no heart Phase 3. The first-pass row's $2,500M rested on a large inflammatory heart market with a haircut for ZEUS; it had no company plan behind it. As a sensitivity only, not the base case: a line of that row's size (40% margin, 2032 launch, $500M of development) gives $10.04 and $3.43 at the 25% Phase 2 base rate, or $4.14 after costs with its $500M added to the raise, and $5.98 and $2.14 at the row's 8%. All of these are below the price after costs. The Monte Rosa record gives its rival heart line 3% odds and a 2036 launch, which is nearer this record's view.\n\nThe fall of 22 Dec 2026. The shares went from $6.73 to $4.94 (-26.6%) the day the trial was reported as meeting its endpoint, and closed at $5.21 on 24 Dec. No company or analyst explanation was found, so the cause is not established and this record offers none. What is known about the day: the shares had risen from a $4.26 close on 23 Nov; the reported fall in hsCRP was no larger at 90 mg than at 30 mg (71% each); and the release named no heart Phase 3 and left the drug's next use to be named in 2027. The larger fall, $24.85 to $9.04 on 31 Jul 2026, came the day ZEUS failed.\n\nMain judgment calls. One Phase 2 line for diabetic macular edema although there is no efficacy in the disease, because without it the record would value only the cash. Development of $270M, my estimate: the rest of QUELL-DME about $25M, two pivotal trials of about 400 to 500 patients with one-year endpoints about $200M, and long animal studies, manufacturing and filing about $45M. Launch in 2033: topline at the end of 2027, pivotal trials from early 2029, readout in 2031 and a filing and review in 2032. Kodiak's one-year Phase 3 in this disease takes two years to primary completion. Counted once: QUELL-DME and pivotal costs are in the line; staff, overhead, APJ and the new use are in the yearly spending; financing risk is in the raise and not in the odds; HitGen is in the margin. QUELL-CV's remaining cost is in neither figure because it is not disclosed.\n\nText only: the APJ agonists for obesity (preclinical, with an option on JiKang's antibody whose terms are undisclosed), the unnamed inflammatory use, the Lilly antibodies and Novartis. Two deals mark interest in the pathway but are not used for value: Lilly agreed to pay about $1.2B for Ventyx on 7 Jan 2026, before ZEUS, and Bristol Myers Squibb $1.8B for Halia on 10 Dec 2026, for a blood disease.\n\nAgainst the tracker. First-pass row: it had $3M of debt (repaid on 1 Apr 2026), $26M of quarterly cash use ($31.0M in the third quarter), QUELL-CV as Phase 1 (it was Phase 2), a 2031 launch with $800M of peak sales, a 55% margin and $200M of cost in diabetic macular edema (mine are later, smaller and dearer for the reasons above; the 15% odds agree), and called Novartis an APJ deal (it is not). Kodiak's KSI-501 has $800M of peak sales at 35% odds in the same disease: it is in Phase 3 and replaces the standard injection, where BGE-102 is an added pill. The retinal comparison puts US diabetic macular edema at several hundred thousand people (its own note says from memory, unverified); the company's 1 million is the higher figure, and the 350,000 on injections used here fits the Kodiak record's $4.5B market. The Kodiak and Ocular records price an injection at about $2,039 to $3,000 and a patient-year at $9,000 to $20,000; the $15,000 here for an added pill is inside that range but is an estimate. PTC lists its own NLRP3 pill (PTC612, Phase 1) without a value.\n\nSecond check, 24 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, ClinicalTrials.gov and the pages named here). No input changed, so the four values are the draft's: model $6.90, after costs $2.43, stress test $7.59, stress test after costs $1.93. Rebuilt and kept: cash, debt and the share count (the 0.48M shares added for options is an estimate; the $8,226 thousand of intrinsic value, the $7.09 close of 30 Sep 2026 and the 2025 grants at $4.38 behind it were opened again and agree); the yearly spending, its end year under the tracker's rule and the raise (72.4 x 8.25 + 270 - 352.3 = 515; the $270M of development sits in the line and once in the raise, and not in the yearly figure); the line's odds, timing, margin and cost; and peak sales, rebuilt on the pool the Kodiak and Ocular records use and left at $600M. Added: the two cases for the cash, with what is left if QUELL-DME fails and spending stops at the end of 2027 ($4.25 a share before closing costs, below the price); the value at two thirds of the odds, with a 5% royalty and with pre-launch selling weighted by its chance; the heart line as a sensitivity with its cost in the raise; the vamikibart trials as the two trade-press pages give them (the added 3.4 letters had p = 0.063 against a pre-set level of 0.1); the designs of QUELL-DME and of Boehringer's rival trial as the registry gives them; and a plainer statement that the fall of 22 Dec 2026 is unexplained. Not confirmed from a primary source: the management discussion and risk factors of the 10-Q and the management discussion of the 10-K (not readable), so the split of direct cost between BGE-102 and other programmes is an estimate; the pause in heart work and what the cash plan covers (conference write-ups only); the vamikibart results (trade press); what HitGen is owed beyond one milestone; which patent covers BGE-102; the number of US patients on injections and any net price; the warrant exercise prices; and whether the APJ application was filed.",
+ "valueCase": {
+  "whyCheap": "The shares fell 64% on 31 Jul 2026, when Novo Nordisk's ziltivekimab failed to cut heart events, and 26.6% on 22 Dec 2026, when QUELL-CV met its endpoint; the cause of the second fall is not established. At $5.21 the market value of $239.4M is $112.9M below the cash. The company used $74.3M of cash in nine months, $31.0M of it in the third quarter, and its lead use has no efficacy data.",
+  "marketFears": [
+   "The cash is spent before any drug proves itself",
+   "Lower blood markers of inflammation do not become better vision or fewer heart events",
+   "The heart market, once the main case, is closed for now",
+   "A pivotal trial needs new money at a low share price"
+  ],
+  "closesGap": [
+   {
+    "event": "New inflammatory disease named for BGE-102 (guided 1H 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "QUELL-DME Phase 2 topline (guided 2H 2027)",
+    "date": "2027-12-15"
+   }
+  ],
+  "trapRisks": [
+   "QUELL-DME fails: the model value falls to $6.15 a share before the costs left out; if spending stopped there, about $4.25 a share of cash would be left, and less for each quarter it did not.",
+   "The company widens its spending: $482M of present value outside the line already exceeds the cash.",
+   "The $515M raise at $5.21 would be 99M new shares, 2.1 times today's count; at a lower price it would be more.",
+   "HitGen turns out to be owed more than the 3 points of margin allowed here."
+  ],
+  "financing": "Cash and securities of $352.3M at 30 Sep 2026, no debt, guided through 2029. On the model's inputs the company needs $867M from 30 Sep 2026 to the start of 2035, a shortfall of about $515M, and the cash lasts to about late 2029, close to the guidance. An at-the-market programme had about $41M unsold (my arithmetic).",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value of $6.90 is above the price (+32%), but all of it is cash: $7.59 a share, with the drug at -$32.0M. After $91M a year of other spending to 2035 and a $515M raise it is $2.43 (-53%), and $1.93 under the stress test as well. Even with approval certain the value after costs is $4.64. If instead QUELL-DME failed in late 2027 and the company stopped there, about $4.25 a share of cash would be left before closing costs, also below the price. The discount to cash is smaller than the spending ahead. The read would change if the company cut its spending sharply, found a partner to pay for the pivotal trials, or showed a clear gain in vision in late 2027."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "BGE-102, oral NLRP3 inhibitor, diabetic macular edema",
+  "reason": "The drug has patents into the 2040s and clearly lowers inflammation in blood, but has shown no benefit in any disease. The heart use is on pause and the eye use has no data. Graded Unproven.",
+  "exclusivityThrough": "2044",
+  "threats": [
+   "No effect on vision",
+   "Rival pills and longer-acting injections",
+   "Cash spent before the drug proves itself"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-24",
+  "checked": true,
+  "annualUSDm": 91,
+  "annualBasis": "From the Q3 2026 accounts at a yearly rate: general and administrative $7.476M a quarter = $29.9M; indirect research (mostly staff) $7.990M = $32.0M; direct cost of programmes other than BGE-102 about $3M a quarter = $12.0M (my estimate: the $22.2M of direct cost is not split by programme). Plus my estimates for work to come: $60M to take the APJ programme and one new BGE-102 use to proof of concept and $80M of selling cost before launch, spread over 8.1 years = $7.4M and $9.9M a year. Total about $91M. BGE-102's own trial and manufacturing costs are left out: QUELL-DME is in the drug line and QUELL-CV is ending. Stock compensation is $18.6M of the total; without it the value after costs is $3.11. Novartis research funding ($4.4M in nine months, near its cap) and interest ($3.4M in the third quarter) are not counted. The $80M of selling cost is charged in full, as in the tracker's other records, although it would be spent only if the pivotal trials succeed: weighted at about an 18% chance (QUELL-DME succeeding, then the Phase 3 base rate) the yearly figure would be $83M, the raise $450M and the value after costs $2.49.",
+  "untilYear": 2035,
+  "untilBasis": "BGE-102 is modelled to launch at the start of 2033; the tracker charges overhead to two years after the lead drug's launch, so to 2035, 8.1 years from the valuation date. The rule charges today's cost base for all that time whatever the trials show. The other case: if QUELL-DME failed in the second half of 2027 and spending stopped there, about $198M of cash would be left, $4.25 a share before closing costs ($217M and $4.67 at the slower pace the company's guidance implies); the research notes give the arithmetic. Both figures are below the price.",
+  "raiseUSDm": 515,
+  "raiseBasis": "From 30 Sep 2026 to the start of 2035 is 8.25 years. Spending in cash $72.4M a year ($91M less $18.6M of stock compensation) x 8.25 = $597M, plus BGE-102 development of $270M, not weighted by odds = $867M. Less cash of $352.3M: a shortfall of $515M, entered as $515M. No contracted inflow is counted. On an even spread the schedule spends $28.9M a quarter at first, against $31.0M of operating cash use in the third quarter of 2026, and the cash lasts to about late 2029; the company says through 2029. At $5.21 the raise is 98.8M new shares. The new shares are counted at the price, which is more than a share is worth after the spending, so a larger raise lifts the figure; with no raise it is -$3.49, which means the plan cannot be paid for from the present cash.",
+  "_checkNote": "Kept by the review of 24 Dec 2026: $91M a year to 2035 and a $515M raise. The yearly figure was rebuilt from the third-quarter segment note, whose figures an independent checker confirmed at the source that day: general and administrative 7.476 and indirect research 7.990 a quarter, x 4 = 61.9. The $12M a year for programmes other than BGE-102 is an estimate, because the management discussion that would split direct cost by programme could not be opened; the release gives only the changes on a year earlier (BGE-102 up $13.2M, other programmes down $3.3M, total direct cost $22.2M). The $60M and $80M of work to come are estimates too. BGE-102's own trials, manufacturing and filing are in none of it: they are the $270M in the drug line, which the raise counts once and the yearly figure does not. The end year is the tracker's rule: the modelled launch of the only modelled drug (2033.0) plus two years. The raise is the shortfall of the cash schedule from the balance sheet of 30 Sep 2026: 72.4 x 8.25 = 597, plus 270, less 352.3 = 515. The schedule's first years spend $28.9M a quarter against $31.0M of operating cash use in the third quarter, and the cash runs out in late 2029, close to the company's guidance of through 2029. Added by the review: the case the rule does not hold, a failed QUELL-DME and a stop at the end of 2027 ($4.25 a share of cash left before closing costs), in the end-year note and the research notes; and the yearly figure with pre-launch selling weighted by its chance."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-24",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "bge-102-diabetic-macular-edema",
+  "drug": "BGE-102",
+  "indication": "Diabetic macular edema",
+  "evidence": "No data in this disease. In a placebo-controlled Phase 2 in 157 people with obesity it cut median hsCRP by 71% to 78% at week 12 against 10% on placebo, with no serious adverse events.",
+  "vsStandard": "Anti-VEGF eye injections improve vision in most patients. BGE-102 would first be added to them; no pill is approved.",
+  "mechanism": "NLRP3 blockade is proven to lower blood inflammation but not to help any disease. An injected IL-6 antibody added about 3 to 3.5 letters to ranibizumab in a Phase 2 (p = 0.063 against a pre-set level of 0.1) and, given alone, did worse than ranibizumab (secondary sources).",
+  "path": "QUELL-DME in the second half of 2027, then, on my estimate, two one-year pivotal trials. No pivotal plan or FDA feedback has been published.",
+  "risk": "A fall in blood markers may not reach the eye or improve vision.",
+  "provesIt": {
+   "event": "QUELL-DME Phase 2 topline (guided 2H 2027)",
+   "date": "2027-12-15"
+  }
+ }
+}
