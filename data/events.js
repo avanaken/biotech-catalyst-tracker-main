@@ -1194,11 +1194,13 @@ window.BT.events = [
    {
     "company": "Enliven Therapeutics",
     "ticker": "ELVN",
-    "tracked": "firstpass",
+    "tracked": "researched",
     "tier": "Lower",
     "drug": "Relcobatinib (ELVN-001)",
     "setting": "Chronic myeloid leukemia",
-    "assetIds": [],
+    "assetIds": [
+     "relcobatinib-previously-treated-cml"
+    ],
     "place": "Only clinical drug; nothing of its own at the meeting",
     "newData": "A rival's results",
     "headline": "No data of its own; the closest rival, now Merck's, gives an update",
@@ -2071,8 +2073,8 @@ window.BT.events = [
     "affects": [
      {
       "ticker": "ELVN",
-      "tracked": "firstpass",
-      "name": "Enliven Therapeutics Inc.",
+      "tracked": "researched",
+      "name": "Enliven Therapeutics, Inc.",
       "note": "Closest rival to relcobatinib, its only clinical drug"
      },
      {

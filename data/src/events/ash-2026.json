@@ -1124,6 +1124,9 @@
    "tier": "Lower",
    "drug": "Relcobatinib (ELVN-001)",
    "setting": "Chronic myeloid leukemia",
+   "assetIds": [
+    "relcobatinib-previously-treated-cml"
+   ],
    "place": "Only clinical drug; nothing of its own at the meeting",
    "newData": "A rival's results",
    "headline": "No data of its own; the closest rival, now Merck's, gives an update",

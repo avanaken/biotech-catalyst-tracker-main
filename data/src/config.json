@@ -1937,6 +1937,86 @@
    "week52Low": 7.38,
    "name": "Prothena Corporation plc",
    "exchange": "NasdaqGS"
+  },
+  "CORT": {
+   "price": 80.07,
+   "date": "2026-12-23",
+   "week52High": 126.38,
+   "week52Low": 28.66,
+   "name": "Corcept Therapeutics Incorporated",
+   "exchange": "NasdaqCM"
+  },
+  "ERAS": {
+   "price": 19.64,
+   "date": "2026-12-23",
+   "week52High": 24.28,
+   "week52Low": 3.355,
+   "name": "Erasca, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "MANE": {
+   "price": 153.34,
+   "date": "2026-12-23",
+   "week52High": 156.63,
+   "week52Low": 32,
+   "name": "Veradermics, Incorporated",
+   "exchange": "NYSE"
+  },
+  "LGND": {
+   "price": 289.43,
+   "date": "2026-12-23",
+   "week52High": 326.63,
+   "week52Low": 175.89,
+   "name": "Ligand Pharmaceuticals Incorporated",
+   "exchange": "NasdaqGM"
+  },
+  "JAZZ": {
+   "price": 238.895,
+   "date": "2026-12-23",
+   "week52High": 266.38,
+   "week52Low": 156.95,
+   "name": "Jazz Pharmaceuticals plc",
+   "exchange": "NasdaqGS"
+  },
+  "SEPN": {
+   "price": 54.13,
+   "date": "2026-12-23",
+   "week52High": 55,
+   "week52Low": 22.78,
+   "name": "Septerna, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "MAZE": {
+   "price": 33.36,
+   "date": "2026-12-23",
+   "week52High": 53.65,
+   "week52Low": 21.95,
+   "name": "Maze Therapeutics, Inc.",
+   "exchange": "NasdaqGM"
+  },
+  "GHRS": {
+   "price": 18.61,
+   "date": "2026-12-23",
+   "week52High": 31.439,
+   "week52Low": 12.242,
+   "name": "GH Research PLC",
+   "exchange": "NasdaqGM"
+  },
+  "ELVN": {
+   "price": 50.48,
+   "date": "2026-12-23",
+   "week52High": 62.32,
+   "week52Low": 14.785,
+   "name": "Enliven Therapeutics, Inc.",
+   "exchange": "NasdaqGS"
+  },
+  "ROIV": {
+   "price": 43.24,
+   "date": "2026-12-23",
+   "week52High": 47.64,
+   "week52Low": 20.781,
+   "name": "Roivant Sciences Ltd.",
+   "exchange": "NasdaqGS"
   }
  },
  "categoryMap": {
@@ -2272,6 +2352,16 @@
   "BRVE",
   "LXRX",
   "LBRX",
-  "PRTA"
+  "PRTA",
+  "CORT",
+  "ERAS",
+  "MANE",
+  "LGND",
+  "JAZZ",
+  "SEPN",
+  "MAZE",
+  "GHRS",
+  "ELVN",
+  "ROIV"
  ]
 }

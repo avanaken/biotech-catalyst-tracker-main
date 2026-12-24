@@ -1,0 +1,703 @@
+{
+  "ticker": "CORT",
+  "name": "Corcept Therapeutics Incorporated",
+  "exchange": "NasdaqCM",
+  "hq": "Redwood City, California",
+  "website": "https://corcept.com",
+  "status": "independent",
+  "statusNote": "No offer for the company or strategic review was found. A director became chief financial officer with effect from 14 Dec 2026; the previous one becomes chief investment officer and no disagreement was stated.",
+  "profile": "profitable_commercial",
+  "oneLiner": "Corcept sells Korlym and its own generic of it for hypercortisolism (Cushing's syndrome; $249.1M in Q3 2026) and, since April 2026, Lifyorli (relacorilant) for platinum-resistant ovarian cancer ($91.4M). The FDA refused relacorilant in hypercortisolism in December 2025; a second decision is due on 17 Mar 2027.",
+  "whyOnList": "Added on request on 23 Dec 2026. At $80.07 the market value is $9.8B on 122.7M diluted shares, $9.2B after cash. The model values the three drug lines at $7.0B and the shares at $62.57 (-21.9%), or $52.41 after costs the lines do not carry. For the model to equal the price, Lifyorli would have to peak at $1.5B a year in place of $0.8B, or relacorilant in hypercortisolism at $2.4B in place of $1.25B. The model counts a patent extension to May 2038 that is applied for and not yet granted; without it the model gives $48.32.",
+  "therapeuticAreas": [
+    "Endocrinology",
+    "Oncology"
+  ],
+  "market": {
+    "price": 80.07,
+    "priceDate": "2026-12-23",
+    "marketCapUSDm": 8763.1,
+    "sharesBasicM": 109.44,
+    "sharesDilutedM": 122.7,
+    "sharesNote": "Basic: 109,443,109 shares at 22 Oct 2026 (10-Q cover). Diluted by the treasury method at $80.07. The last option count is old: 25,830,684 at an average $25.97 on 28 Feb 2026 (proxy). Options with an exercise value of $74.3M were exercised in nine months of 2026 (SEC data); at an assumed $14 each (2025 average: $11.42) about 5M have gone since February and are already in the basic count. That leaves about 20.8M at about $28.90, my estimate, which add 13.3M net: 122.7M. The reported third-quarter diluted count was 123.2M on a basic average of 106.6M; the 16.6M between them is mostly old, cheap options, and the shares then traded well above today. About 2.2M unvested restricted shares seem to be in the outstanding count already (it is 2.8M above the basic average), so they are not added. Counting all February options on top of October shares would give 126.9M, which counts exercised options twice; on that count the model value is $60.50. No warrants or convertibles were seen. Only $5.7M of stock was bought back in 2026, out of the count already; the rest of the reported $43.7M was tax paid on employee awards.",
+    "cashUSDm": 662.3,
+    "cashDate": "2026-09-30",
+    "cashNote": "Cash $98.7M plus marketable securities $272.0M short term and $291.6M long term at 30 Sep 2026 (10-Q). No financing, deal or buyback since was found.",
+    "debtUSDm": 0,
+    "debtNote": "No loans, notes, convertibles or royalty financing. Left out: $9.0M of operating leases, which the first-pass row had as debt, and $34.0M of commitments to purchase drug substance, which are ordinary supply.",
+    "quarterlyOpexUSDm": 225.7,
+    "runwayGuidance": "Profitable. The Q3 10-Q says cash funds operations for the next 12 months and beyond without raising money. 2026 revenue guidance is $1.1B to $1.2B, raised twice and held on 3 Nov 2026; the middle implies about $388M in the fourth quarter. No 2027 guidance was found.",
+    "ltmRevenueUSDm": 963.6,
+    "consensusPriceTargetUSD": 142.6,
+    "analystRatingSummary": "5 analysts (stockanalysis.com, updated 14 Dec 2026, secondary): mean target $142.60, median $164, range $50 to $173. The tracker's first-pass row holds revenue estimates of $2,143M for 2028 and $2,737M for 2030 (data service, unchecked)."
+  },
+  "otherAssetsUSDm": 0,
+  "otherAssetsNote": "Nothing is counted. Tax losses are not valued: at 31 Dec 2025 the company reported federal losses of $397.8M, state losses of $182.5M and research credits of $43.6M. It booked a tax benefit of $16.5M in nine months of 2026, on pre-tax income of $121.5M, mainly from deductions on stock awards; the model charges 21%. The lawsuits by Teva (antitrust) and Aetna, the securities class action and the whistleblower case are not deducted, because no court or filing has sized them. A win for Corcept at the Supreme Court on the Korlym patents is given no value.",
+  "thesis": {
+    "bull": [
+      "Lifyorli sold $47.6M in its first quarter and $91.4M in its second, with more than 2,300 patients and 1,700 prescribers. Median survival was 16.0 months against 11.9 on chemotherapy alone (hazard ratio 0.65).",
+      "Korlym with its generic still grows on volume: $249.1M in Q3 2026, up 20%, nearly three years after Teva's generic arrived.",
+      "By the company's account the FDA itself asked for the re-analysis in the resubmitted hypercortisolism application, and label talks had run for several weeks when it extended the review.",
+      "Corcept has applied to extend a substance patent of relacorilant from May 2033 by up to five years; four requests are on record at the FDA. The model counts the extension in full, although it is not granted yet.",
+      "Hypercortisolism is under-diagnosed: 23.8% of 1,057 patients with hard-to-control diabetes had it in the company's own study, and a diabetes consensus report of October 2026 recommends screening (company account).",
+      "No debt, $662.3M of cash and investments, and $159.7M of operating cash flow in nine months."
+    ],
+    "bear": [
+      "The FDA's refusal letter said effectiveness was not shown, asked for new clinical data and counted four probable drug-induced liver injuries among 303 patients. The resubmission holds no new trial.",
+      "Korlym has no protection. Sun and Hikma may sell generics once the FDA approves them, and the patent case is lost short of the Supreme Court.",
+      "Rina-S cut the risk of death by 57% against chemotherapy in the same ovarian setting (hazard ratio 0.43) and could launch in 2028. Lifyorli's figure is 0.65, in a different trial.",
+      "Relacorilant's substance patents end in May 2033. The model runs to May 2038 on an extension that is applied for and not yet granted; without it the model gives $48.32 a share.",
+      "The other new drugs have disappointed: miricorilant did not beat placebo on liver fat and dazucorilant missed its main goal in ALS."
+    ],
+    "keyDebate": "Can one molecule, relacorilant, grow faster than Korlym fades? In the model Korlym falls from $996M today to about $440M in 2031, while relacorilant peaks at $0.8B in ovarian cancer and $1.25B, before odds, in hypercortisolism, with copies from 2038 if the patent extension applied for is granted. The price needs more than that from both."
+  },
+  "catalysts": [
+    {
+      "date": "2027-02-12",
+      "windowEnd": "2027-06-30",
+      "dateLabel": "Teva's response due 12 Feb 2027; the Court then decides whether to hear the case",
+      "certainty": "fixed",
+      "event": "Supreme Court petition on the Korlym patents (No. 26-673)",
+      "assetId": "korlym-hypercortisolism",
+      "type": "Other",
+      "importance": "low",
+      "winLooksLike": "The Court agrees to hear the case. No value is given to it.",
+      "sourceUrl": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-673.html"
+    },
+    {
+      "date": "2027-02-23",
+      "windowEnd": "2027-03-05",
+      "dateLabel": "Late February 2027 (my estimate; last year 24 Feb)",
+      "certainty": "estimated",
+      "event": "Fourth-quarter results and 2027 guidance",
+      "assetId": "lifyorli-proc-us",
+      "type": "Financial results",
+      "importance": "high",
+      "winLooksLike": "Fourth-quarter revenue above $388M (the middle of guidance) and Lifyorli above $120M.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm"
+    },
+    {
+      "date": "2027-03-17",
+      "windowEnd": "2027-03-17",
+      "dateLabel": "17 Mar 2027 (FDA goal date, extended by 90 days; from the company's release of 11 Dec 2026, seen only as a repost)",
+      "certainty": "fixed",
+      "event": "FDA decision on relacorilant in hypercortisolism",
+      "assetId": "relacorilant-hypercortisolism",
+      "type": "FDA decision",
+      "importance": "high",
+      "posPct": 70,
+      "winLooksLike": "Approval without a boxed liver warning or a restricted programme. Worth $68.42 a share if approved and $49.04 if refused, with the Korlym path changed to match.",
+      "sourceUrl": "https://finviz.com/news/432705/corcept-receives-extension-of-fda-review-period-for-its-new-drug-application-for-relacorilant-to-treat-patients-with-hypercortisolism"
+    },
+    {
+      "date": "2027-03-31",
+      "windowEnd": "2027-04-30",
+      "dateLabel": "March 2027 (scheduled)",
+      "certainty": "guided",
+      "event": "Teva's antitrust case against Corcept goes to trial, unless settled or decided first",
+      "assetId": "korlym-hypercortisolism",
+      "type": "Other",
+      "importance": "medium",
+      "winLooksLike": "Judgment for Corcept or a small settlement. The result of the hearing of 16 Dec 2026 was not found.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm"
+    },
+    {
+      "date": "2027-12-31",
+      "windowEnd": "2028-01-31",
+      "dateLabel": "By the end of 2027 (company)",
+      "certainty": "guided",
+      "event": "BELLA parts B and C (platinum-sensitive ovarian and endometrial cancer), Phase 2 results",
+      "assetId": "lifyorli-proc-us",
+      "type": "Phase 2 readout",
+      "importance": "medium",
+      "posPct": 45,
+      "winLooksLike": "Results good enough to start a Phase 3 in an earlier setting. No value is given to these uses.",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm"
+    }
+  ],
+  "assets": [
+    {
+      "id": "korlym-hypercortisolism",
+      "drug": "mifepristone 300 mg, with the company's own generic",
+      "brand": "Korlym",
+      "codes": "",
+      "indication": "United States: high blood sugar caused by hypercortisolism (Cushing's syndrome) in adults with diabetes or glucose intolerance when surgery failed or is not possible",
+      "modality": "oral small molecule",
+      "target": "Glucocorticoid receptor (and progesterone receptor)",
+      "mechanism": "Blocks the receptor through which cortisol acts. It also blocks the progesterone receptor, which causes bleeding and thickening of the womb lining, and it can lower potassium.",
+      "stage": "Approved",
+      "stageDetail": "Approved by the FDA in 2012. Corcept has sold its own generic version since June 2024. Teva's generic has been sold since January 2024.",
+      "designations": "Its orphan exclusivity has run out (seven years from 2012, my arithmetic).",
+      "rights": "Corcept owns the product and sells it directly through one specialty pharmacy, Curant (contract to June 2028; Corcept may end it on 180 days' notice). No royalty on this use was found.",
+      "econType": "owned",
+      "netMarginPct": 70,
+      "econNote": "My estimate, 70% before research and head office: 100 less cost of sales of about 1.5 (group: 1.4% in Q3 2026) less selling and medical cost of about 28. Behind it: selling, general and administrative cost was $164.4M in Q3, not split by product; I give this line about $70M of it, Lifyorli about $50M and head office, legal cost and stock pay the rest. At 65%: $61.41 a share.",
+      "peakSalesUSDm": 440,
+      "peakSalesBasis": "Not a peak: $440M is the level the line falls to in 2031 from $996M today (Q3 2026, $249.1M x 4). The engine cannot link two lines, so I wrote two paths and weighted them by the odds of relacorilant's approval (70%). If approved, new patients start on relacorilant (management's stated focus) and Korlym runs $940M in 2027, $800M, $600M, $440M and $320M in 2031. If refused: $980M, $1,060M, $1,060M, $900M and $720M in 2031. Both assume Sun or Hikma arrive by about 2029 (my assumption; neither has an approval that I found). The line has the same present value as the weighted mix, $1,990M ($1,689M if approved, $2,706M if refused); it runs lower than the mix to 2030 and higher after. Starting point: Q3 is the strongest quarter, and the last twelve months were $824.7M; volume grew about 15% in Q3 and price turned slightly up after falling 17.7% in 2025, when patients moved to the company's own generic (78% of prescriptions in February 2026). Patients: at about $250,000 net a year (my estimate: about $530 a tablet, two tablets a day, less a third for Medicaid, missed doses and part years) today's sales are about 4,000 people. Management's aim is at least $2B a year from hypercortisolism by the end of the decade. Halving the time it takes to fall gives $56.21 a share.",
+      "currentAnnualSalesUSDm": 996.3,
+      "launchYear": 2012.3,
+      "yearsToPeak": 18.7,
+      "loeYear": 2034.3,
+      "loeBasis": "Not a patent date: there is no exclusivity to lose. 2034.3 is the date at which the engine's line has the same value as the weighted paths above. The facts: the substance patent has expired. The use patents run from 2028 to 2038 (10-K), but a court found in December 2023 that Teva's product does not infringe those asserted; the appeal was lost on 19 Feb 2026 and rehearing refused on 10 Jul 2026. A petition is before the Supreme Court (No. 26-673; Teva's response is due on 12 Feb 2027) and is given no value. Sun and Hikma may enter once their products are approved, if Teva's stays on sale. The first-pass date of 2029 has no source. Medicare: no negotiated price is modelled; the 10-Q says orphan drugs such as this one are exempt.",
+      "remainingDevCostUSDm": 0,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved: 100%. The risk to sales is in the path, not in the odds.",
+      "keyTrial": "CATALYST (NCT05772169), Phase 4: 136 patients with hard-to-control diabetes and hypercortisolism, Korlym against placebo.",
+      "efficacy": "In CATALYST HbA1c fell 1.32 points more than on placebo at 24 weeks (95% CI 0.83 to 1.81; search extract, not opened).",
+      "safety": "Low potassium in 44% of patients in the pivotal trial, a leading reason to stop; womb-lining changes; ends pregnancy.",
+      "evidenceGaps": "Not disclosed: patients on treatment, net price, Teva's share, the split between Korlym and the company's generic since February 2026.",
+      "nextCatalyst": "Teva's response at the Supreme Court, 12 Feb 2027; antitrust trial, March 2027.",
+      "competition": "Teva's generic. Recorlev (Xeris) sold $71.5M in Q3 2026, up 93%. Isturisa (Recordati) sold EUR 285.9M worldwide in nine months, up 54.8%. Crinetics' atumelnant is in Phase 2/3.",
+      "categoryName": "Hypercortisolism (Cushing's syndrome)",
+      "categoryArea": "Endocrinology",
+      "categoryComparators": "Recorlev (levoketoconazole), Isturisa (osilodrostat), Signifor (pasireotide), generic mifepristone.",
+      "risks": [
+        "Sun and Hikma bring the price down sooner",
+        "Payers move patients to Teva's generic",
+        "Damages or limits on distribution from the antitrust case",
+        "Recorlev and Isturisa take new patients"
+      ],
+      "sources": [
+        {
+          "name": "Corcept Q3 2026 results release (8-K exhibit 99.1)",
+          "date": "2026.11.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm"
+        },
+        {
+          "name": "Corcept Form 10-Q for Q3 2026",
+          "date": "2026.11.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm"
+        },
+        {
+          "name": "Corcept Form 10-K for 2025",
+          "date": "2026.02.24",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026011091/cort-20251231.htm"
+        },
+        {
+          "name": "Corcept: Korlym price filing (Connecticut)",
+          "date": "2026.02",
+          "url": "https://corcept.com/wp-content/uploads/US-ADM-26-0018-02-26-Connecticut-State-Marketing-Disclosures.pdf"
+        },
+        {
+          "name": "Q4 2025 call, third-party transcript (secondary)",
+          "date": "2026.02.24",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/05/04/corcept-cort-q4-2025-earnings-transcript/"
+        },
+        {
+          "name": "Q3 2026 call, third-party write-up (secondary)",
+          "date": "2026.11.04",
+          "url": "https://www.tradingkey.com/news/transcripts/262272411-"
+        },
+        {
+          "name": "Supreme Court docket 26-673",
+          "date": "2026.12.21",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-673.html"
+        },
+        {
+          "name": "Xeris Q3 2026 results release (Recorlev sales)",
+          "date": "2026.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1867096/000186709626000114/exh991q32026earningsrelease.htm"
+        },
+        {
+          "name": "Recordati nine-month 2026 release (reposted)",
+          "date": "2026.11",
+          "url": "https://biospace.com/press-releases/recordati-first-nine-months-2026-net-revenue-7-5-ebitda-7-7-adjusted-net-income-6-4"
+        }
+      ]
+    },
+    {
+      "id": "lifyorli-proc-us",
+      "drug": "relacorilant with nab-paclitaxel",
+      "brand": "Lifyorli",
+      "codes": "CORT125134",
+      "indication": "United States: platinum-resistant ovarian cancer after one to three regimens, one of them with bevacizumab",
+      "modality": "oral small molecule",
+      "target": "Glucocorticoid receptor",
+      "mechanism": "Cortisol helps tumour cells survive chemotherapy. Relacorilant, taken the day before, on the day of and the day after nab-paclitaxel, blocks that signal.",
+      "stage": "Approved",
+      "stageDetail": "Approved by the FDA on 25 Mar 2026, ahead of its goal date; on sale from 1 Apr 2026. EU approval was announced on 4 Dec 2026 (trade press; the Commission's decision date was not found).",
+      "designations": "EU orphan status in ovarian cancer; whether it was kept at approval was not found. No US orphan exclusivity is listed.",
+      "rights": "Corcept owns the drug worldwide. It owes \"customary\" royalties to the University of Chicago on patents in breast and prostate cancer (to 2031 and 2033); the rate, and whether it touches ovarian cancer, is not disclosed.",
+      "econType": "owned",
+      "netMarginPct": 65,
+      "econNote": "My estimate at peak, 65%: 100 less 3 for making and distribution less about 32 for selling and medical cost ($256M a year at $800M of sales, against my reading of about $200M a year today). No royalty is charged, because none is disclosed for this use. The engine credits 40%, 60% and 80% of that margin in 2026, 2027 and 2028. At 55%: $59.18 a share.",
+      "peakSalesUSDm": 800,
+      "peakSalesBasis": "US only, my estimate: patients x cycles x net price. Patients: about 20,000 women a year with platinum-resistant disease are candidates for a new treatment (company, all lines) x 30% = 6,000 courses. Cycles: 4.5 a course; the trial median was 4.7 months on treatment, about five four-week cycles, and 72% of patients interrupted a dose. Net price: list $37,900 a cycle less 22% (my assumption) = $29,600. So 6,000 x 4.5 x $29,600 = $800M, or $133,000 a course. The share table for the same 20,000 starts: Lifyorli 30% here; Rina-S 33% by about 2033 in the tracker's Genmab record, if approved; Elahere for the 35% to 40% with high folate receptor alpha; Keytruda with paclitaxel for PD-L1 positive disease since February 2026. The shares can pass 100% only because a patient takes several of these in turn; Lifyorli and Keytruda both come with a taxane, so few patients will take both (my reading). The label asks for earlier bevacizumab, so the pool is smaller than 20,000 and the share within it higher. Uptake so far: more than 2,300 patients in about seven months, about 3,900 a year, which at $133,000 a course is about $520M; the peak needs about half as many starts again. Path in the model: $366M today (Q3 x 4), $478M in 2027, $687M in 2028, $800M from 2029. The 2027 figure is probably low, given growth of 92% in one quarter, though a new launch also fills stock. I hold the peak flat although Rina-S, with much the larger effect in its own trial, could arrive in 2028. Published: UBS $550M and Clarivate about $150M by 2031 (both March 2026, before the launch); the company more than $1B in the US by the end of the decade. Half the peak gives $52.03 a share, twice $83.66. Europe has no sales here: Corcept's own Dutch subsidiary holds the approval, but no launch plan, price or partner was found. Each $100M a year sold there from 2028 at a 30% margin would add about $0.85 a share.",
+      "currentAnnualSalesUSDm": 365.6,
+      "launchYear": 2026.25,
+      "yearsToPeak": 2.75,
+      "loeYear": 2038.4,
+      "loeBasis": "2038.4: the substance patents as listed (24 May 2033) plus the patent extension Corcept has applied for, counted in full. The extension is applied for and not yet granted, and the length asked for was not read. On record: in 2026 Corcept applied to extend each of the four substance patents for time lost in development (FDA dockets FDA-2026-E-8228, 8229, 8230 and 8232, opened 30 Jul 2026, each with the patent office's letter and the application). Only one patent can be extended, by up to five years, so 24 May 2038 is the most it can reach; the limit of 14 years from approval (March 2040) does not bind (my reading of the law). The tracker counts an extension where a request is on record, as its Cytokinetics and Kura records do, and counts none where no request is on record, as in its Ionis record. The draft had a weighted 2037.0 on an extension it had not found. Without the extension this line would end in 2033.4 and the hypercortisolism use in 2034.2, and the model would give $48.32 a share ($38.16 after costs); on the draft's 2037.0 for both lines it gives $58.82. Also listed in the FDA's Orange Book: formulation patents to December 2039 and April 2040, use with paclitaxel to May 2041, and five years of new-drug exclusivity to 25 Mar 2031. The formulation and use patents are untested, a copy need not use the same formulation, and patents on a way of using Korlym did not keep Teva's copy out, so they add nothing beyond 2038.4. Medicare: the drug is not orphan-only in the US, so a negotiated price could apply from 2036 (the list of February 2034, seven years after approval, my reading). Nothing is taken off for it; the draft took half a year, which is part of the gap to its 2037.0. The proposed GUARD rebate model for 2027 to 2031 could cost some price and is not modelled.",
+      "remainingDevCostUSDm": 20,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 100,
+      "posApprovalPct": 100,
+      "posBaseRatePct": 100,
+      "posRationale": "Approved: 100%. The $20M is follow-up of ROSELLA and commitments after approval, my estimate. The BELLA trials that could widen the use are charged in the yearly spending.",
+      "keyTrial": "ROSELLA (NCT05257408), Phase 3, open label, 381 patients: relacorilant with nab-paclitaxel against nab-paclitaxel.",
+      "efficacy": "Survival 16.0 against 11.9 months (hazard ratio 0.65, 95% CI 0.51 to 0.83). Time without progression 6.5 against 5.5 months (0.70, 0.54 to 0.91). Response 36.9% against 30.1%, not significant (trade press).",
+      "safety": "Serious side effects 35%, fatal 2.1%. Low white cells and infection, and adrenal insufficiency. Not for patients who need steroids. No boxed or liver warning.",
+      "evidenceGaps": "No trial against pembrolizumab with paclitaxel, Elahere or Rina-S. Net price, stock in the channel and time on treatment in practice are not disclosed.",
+      "nextCatalyst": "Fourth-quarter sales and 2027 guidance, about February 2027.",
+      "competition": "Pembrolizumab with paclitaxel (approved February 2026 for PD-L1 positive disease; survival 18.2 against 14.0 months); Elahere ($224M worldwide in Q3 2026); Rina-S (Phase 3 positive, October 2026: progression 0.29, survival 0.43); raludotatug deruxtecan in Phase 3.",
+      "categoryName": "Platinum-resistant ovarian cancer",
+      "categoryArea": "Oncology",
+      "categoryComparators": "Elahere (mirvetuximab soravtansine), Keytruda with paclitaxel, Rina-S (rinatabart sesutecan), raludotatug deruxtecan.",
+      "risks": [
+        "Rina-S pushes it to later lines from 2028",
+        "The patent extension is not granted: copies from 2033",
+        "Growth in the first quarters was partly stocking",
+        "Medicare rebates under the GUARD model"
+      ],
+      "sources": [
+        {
+          "name": "Corcept Q3 2026 results release (8-K exhibit 99.1)",
+          "date": "2026.11.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm"
+        },
+        {
+          "name": "Corcept Form 10-Q for Q3 2026",
+          "date": "2026.11.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm"
+        },
+        {
+          "name": "FDA: Lifyorli label",
+          "date": "2026.03.25",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220641s000lbl.pdf"
+        },
+        {
+          "name": "FDA Orange Book: Lifyorli patents and exclusivity",
+          "date": "2026.12.23",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220641&Appl_type=N"
+        },
+        {
+          "name": "FDA dockets FDA-2026-E-8228, 8229, 8230 and 8232: applications to extend four Lifyorli patents (regulations.gov)",
+          "date": "2026.07.30",
+          "url": "https://www.regulations.gov/docket/FDA-2026-E-8228"
+        },
+        {
+          "name": "Corcept 8-K exhibit: 20,000 US candidates a year in platinum-resistant disease",
+          "date": "2026.01.22",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526018704/d96058dex991.htm"
+        },
+        {
+          "name": "Corcept: Lifyorli price filing (Colorado)",
+          "date": "2026.04",
+          "url": "https://corcept.com/wp-content/uploads/US-REL-26-0099-04-26-LIFYORLI-State-Pricing-Disclosure-Form-CO.pdf"
+        },
+        {
+          "name": "pharmaphorum: approval, list price and analyst estimates (secondary)",
+          "date": "2026.03.26",
+          "url": "https://pharmaphorum.com/news/corcept-gets-fda-ok-first-class-ovarian-cancer-drug"
+        },
+        {
+          "name": "Q1 2026 call, third-party transcript (secondary)",
+          "date": "2026.04.30",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/05/04/corcept-cort-q1-2026-earnings-transcript/"
+        },
+        {
+          "name": "Q3 2026 call, third-party write-up (secondary)",
+          "date": "2026.11.04",
+          "url": "https://www.tradingkey.com/news/transcripts/262272411-"
+        },
+        {
+          "name": "OncLive: Rina-S Phase 3 in platinum-resistant ovarian cancer (secondary)",
+          "date": "2026.10.26",
+          "url": "https://www.onclive.com/view/rinatabart-sesutecan-improves-survival-in-platinum-resistant-ovarian-cancer"
+        },
+        {
+          "name": "OncLive: EU approval of relacorilant with nab-paclitaxel (secondary)",
+          "date": "2026.12.07",
+          "url": "https://onclive.com/view/european-commission-approves-relacorilant-nab-paclitaxel-platinum-resistant-ovarian-cancer"
+        },
+        {
+          "name": "EMA: Lifyorli page",
+          "date": "2026.12.23",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lifyorli"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT05257408 (ROSELLA)",
+          "date": "2026.12.23",
+          "url": "https://clinicaltrials.gov/study/NCT05257408"
+        }
+      ]
+    },
+    {
+      "id": "relacorilant-hypercortisolism",
+      "drug": "relacorilant",
+      "brand": "",
+      "codes": "CORT125134",
+      "indication": "Hypercortisolism (Cushing's syndrome), United States",
+      "modality": "oral small molecule",
+      "target": "Glucocorticoid receptor",
+      "mechanism": "Blocks cortisol at its receptor, as Korlym does, but does not bind the progesterone receptor, so it should spare patients the bleeding; low potassium was not seen in its trials (company).",
+      "stage": "Filed",
+      "stageDetail": "Filed on 30 Dec 2024, refused on 30 Dec 2025, filed again on 17 Jun 2026. The goal date moved from 17 Dec 2026 to 17 Mar 2027.",
+      "designations": "Orphan status in the US and EU. No EU application in this use was found.",
+      "rights": "Corcept owns it. No royalty is owed on this use as far as the 10-K says.",
+      "econType": "owned",
+      "netMarginPct": 70,
+      "econNote": "My estimate, the same 70% as Korlym: the same sales force and pharmacy, and cost of sales of about 1.5%. The engine credits 40%, 60% and 80% of it in the first three years.",
+      "peakSalesUSDm": 1250,
+      "peakSalesBasis": "US, if approved, my estimate: 5,000 patients x $250,000 net a year, today's Korlym revenue per patient by my estimate, reached in about 2032. Liver monitoring would limit use, and I assume no premium over Korlym because generics of it are for sale. No patient twice: this peak goes with the approved path of the Korlym line. If approved, the two drugs together treat about 3,800 patients in 2027, 3,900 in 2028, 4,500 in 2029, 5,300 in 2030, 5,900 in 2031 and 5,900 in 2032. If refused, Korlym alone at the same $250,000 is about 3,900 patients in 2027 and 4,200 in 2028 and 2029; its fall after that is price, as more generics arrive, not patients. Against that: about 4,000 on Korlym today, volume growing about 15% a year, and about 20,000 US patients with Cushing's syndrome (an old company estimate, 2013). So no year in either case holds more patients than today's count growing at well under its present pace; in 2027 and 2028 the approved case holds slightly fewer than the refused one, because the engine starts a launch slowly. Relacorilant adds about 2,000 patients to the franchise by 2031 and otherwise replaces Korlym. The tracker's Xeris record gives Recorlev a peak of $350M in the same disease, which still leaves room. Management speaks of $3B to $5B of revenue in 2030 once relacorilant is available, a company ambition from a call write-up and not a forecast for this drug alone. A net price a third lower with the same selling cost gives $53.35 a share.",
+      "currentAnnualSalesUSDm": 0,
+      "launchYear": 2027.3,
+      "yearsToPeak": 5,
+      "loeYear": 2038.4,
+      "loeBasis": "2038.4, the same year as Lifyorli. It is the same molecule, and the extension Corcept has applied for on a substance patent would, if granted, cover this use too (my reading), to 24 May 2038 at most. The extension is applied for and not yet granted, and the length asked for was not read (FDA dockets FDA-2026-E-8228, 8229, 8230 and 8232, opened 30 Jul 2026). The draft had a weighted 2037.0. Without the extension this use would be held by seven years of orphan exclusivity from the modelled approval, to about March 2034 (2034.2), and Lifyorli would end in 2033.4: the model would then give $48.32 a share ($38.16 after costs). Even that leans on the orphan exclusivity, because copies of Lifyorli could be on sale from mid 2033 and be prescribed outside their label: with both lines ending in 2033.4 the model gives $46.68. On the draft's 2037.0 for both lines: $58.82. The paclitaxel patents do not help here; the formulation patents to 2039 and 2040 might, if the capsule is the same, and add nothing in the model. A Medicare price could apply from 2036 and is not taken off.",
+      "remainingDevCostUSDm": 40,
+      "milestonesUSDm": 0,
+      "posNextCatalystPct": 70,
+      "posApprovalPct": 70,
+      "posBaseRatePct": 90,
+      "posRationale": "A filed application starts at 90%. This one has been refused once, and the second check moved the draft's 75% to 70%. What the FDA asked for: its letter of 30 Dec 2025 said two Phase 3 trials did not show effectiveness, that it had warned the company before filing, and that \"new clinical data\" were needed, with a plan for liver injury. GRADIENT failed (-0.85 mm Hg, p 0.77), GRACE lost 39% of its hypertensive patients before the randomized part, and the FDA counted four probable liver injuries in 303 patients. The tracker's daily rule puts an application at 15% to 30% on the day of a letter that asks for new clinical data. What the resubmission adds: no new trial. It holds further analyses of the existing data (a combined statistical test, in the trade press), which by the company's account in its 10-Q the FDA asked for at a meeting in April 2026 and which the company calls positive; the figures are not public. Since then: the FDA took the resubmission for a six-month review, and the company's release of 11 Dec 2026 says label talks had run for several weeks when the FDA took 90 more days. Label talks are the strongest sign, since the FDA seldom negotiates a label for a drug it means to refuse (my reading). Against that: every favourable fact is the company's own account; its account of the first review was contradicted by the FDA's letter and is the subject of a securities class action; the release was seen only as a repost; and under the tracker's rules an extended review changes no odds. Result 70%, level with the tracker's Atara record, where the FDA also accepted a path at a meeting after refusing on the evidence. At even odds the model gives $58.73 a share. The $40M is launch-related filing work and liver-safety follow-up after approval, my estimate.",
+      "keyTrial": "GRACE (NCT03697109), 152 patients, randomized withdrawal; GRADIENT (NCT04308590), 137 patients, against placebo.",
+      "efficacy": "GRACE met its goal: odds ratio for losing blood-pressure control 0.17 (p=0.02), 62 randomized. GRADIENT did not: 5.8 against 5.0 mm Hg. In 33 patients with Cushing's syndrome the company found a 10.4 mm Hg gap, the FDA 4.9 (p 0.36). The FDA was \"not persuaded\" on weight or blood sugar.",
+      "safety": "Four probable drug-induced liver injuries in 303 patients; one liver enzyme reading more than 50 times normal; none met the criteria for severe injury. The company disputes the link.",
+      "evidenceGaps": "The re-analysis figures, the draft label and the reason for the extension are not public.",
+      "nextCatalyst": "FDA decision, 17 Mar 2027.",
+      "competition": "Korlym and its generics, Recorlev, Isturisa; atumelnant (Crinetics) in Phase 2/3.",
+      "categoryName": "Hypercortisolism (Cushing's syndrome)",
+      "categoryArea": "Endocrinology",
+      "categoryComparators": "Korlym and generic mifepristone, Recorlev, Isturisa, Signifor, atumelnant.",
+      "risks": [
+        "A second refusal",
+        "A boxed liver warning or a restricted programme",
+        "Payers insist on generic mifepristone first",
+        "The patent extension is not granted"
+      ],
+      "sources": [
+        {
+          "name": "FDA complete response letter, NDA 219398 (openFDA)",
+          "date": "2026.01.28",
+          "url": "https://api.fda.gov/transparency/crl.json?search=company_name:corcept"
+        },
+        {
+          "name": "Corcept Form 10-Q for Q3 2026",
+          "date": "2026.11.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm"
+        },
+        {
+          "name": "Corcept release: application resubmitted (8-K exhibit)",
+          "date": "2026.06.17",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526274258/d159941dex991.htm"
+        },
+        {
+          "name": "Corcept release on the review extension (reposted by Finviz)",
+          "date": "2026.12.11",
+          "url": "https://finviz.com/news/432705/corcept-receives-extension-of-fda-review-period-for-its-new-drug-application-for-relacorilant-to-treat-patients-with-hypercortisolism"
+        },
+        {
+          "name": "HCPLive: review of relacorilant extended (secondary)",
+          "date": "2026.12.11",
+          "url": "https://hcplive.com/view/fda-extends-relacorilant-review-for-hypercortisolism-to-march-2027"
+        },
+        {
+          "name": "Corcept Form 10-K for 2025",
+          "date": "2026.02.24",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026011091/cort-20251231.htm"
+        },
+        {
+          "name": "FDA Orange Book: Lifyorli patents and exclusivity",
+          "date": "2026.12.23",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220641&Appl_type=N"
+        },
+        {
+          "name": "FDA dockets FDA-2026-E-8228, 8229, 8230 and 8232: applications to extend four Lifyorli patents (regulations.gov)",
+          "date": "2026.07.30",
+          "url": "https://www.regulations.gov/docket/FDA-2026-E-8228"
+        },
+        {
+          "name": "Corcept Form 10-K for 2012 (US patient estimate; read as a search extract)",
+          "date": "2013.03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312513110085/d440304d10k.htm"
+        },
+        {
+          "name": "Q3 2026 call, third-party write-up (secondary)",
+          "date": "2026.11.04",
+          "url": "https://www.tradingkey.com/news/transcripts/262272411-"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT03697109 (GRACE)",
+          "date": "2026.12.23",
+          "url": "https://clinicaltrials.gov/study/NCT03697109"
+        },
+        {
+          "name": "ClinicalTrials.gov NCT04308590 (GRADIENT)",
+          "date": "2026.12.23",
+          "url": "https://clinicaltrials.gov/study/NCT04308590"
+        },
+        {
+          "name": "Xeris Q3 2026 results release (Recorlev sales)",
+          "date": "2026.11",
+          "url": "https://www.sec.gov/Archives/edgar/data/1867096/000186709626000114/exh991q32026earningsrelease.htm"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Corcept Q3 2026 results release (8-K exhibit 99.1)",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069494/cort110326ex991pressrelease.htm"
+    },
+    {
+      "name": "Corcept Form 10-Q for Q3 2026",
+      "date": "2026.11.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026069501/cort-20260930.htm"
+    },
+    {
+      "name": "SEC company data for Corcept (XBRL)",
+      "date": "2026.12.23",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001088856.json"
+    },
+    {
+      "name": "Corcept Form 10-K for 2025",
+      "date": "2026.02.24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026011091/cort-20251231.htm"
+    },
+    {
+      "name": "Corcept 2026 proxy statement (options at 28 Feb 2026)",
+      "date": "2026.04.17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026025735/cort-20260417.htm"
+    },
+    {
+      "name": "FDA complete response letter, NDA 219398 (openFDA)",
+      "date": "2026.01.28",
+      "url": "https://api.fda.gov/transparency/crl.json?search=company_name:corcept"
+    },
+    {
+      "name": "FDA: Lifyorli label",
+      "date": "2026.03.25",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220641s000lbl.pdf"
+    },
+    {
+      "name": "FDA Orange Book: Lifyorli patents and exclusivity",
+      "date": "2026.12.23",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=220641&Appl_type=N"
+    },
+    {
+      "name": "FDA dockets FDA-2026-E-8228, 8229, 8230 and 8232: applications to extend four Lifyorli patents (regulations.gov)",
+      "date": "2026.07.30",
+      "url": "https://www.regulations.gov/docket/FDA-2026-E-8228"
+    },
+    {
+      "name": "Corcept release on the review extension (reposted by Finviz)",
+      "date": "2026.12.11",
+      "url": "https://finviz.com/news/432705/corcept-receives-extension-of-fda-review-period-for-its-new-drug-application-for-relacorilant-to-treat-patients-with-hypercortisolism"
+    },
+    {
+      "name": "Corcept release: application resubmitted (8-K exhibit)",
+      "date": "2026.06.17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526274258/d159941dex991.htm"
+    },
+    {
+      "name": "Q3 2026 call, third-party write-up (secondary)",
+      "date": "2026.11.04",
+      "url": "https://www.tradingkey.com/news/transcripts/262272411-"
+    },
+    {
+      "name": "Q4 2025 call, third-party transcript (secondary)",
+      "date": "2026.02.24",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/04/corcept-cort-q4-2025-earnings-transcript/"
+    },
+    {
+      "name": "Q1 2026 call, third-party transcript (secondary)",
+      "date": "2026.04.30",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/04/corcept-cort-q1-2026-earnings-transcript/"
+    },
+    {
+      "name": "Supreme Court docket 26-673",
+      "date": "2026.12.21",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-673.html"
+    },
+    {
+      "name": "OncLive: EU approval of relacorilant with nab-paclitaxel (secondary)",
+      "date": "2026.12.07",
+      "url": "https://onclive.com/view/european-commission-approves-relacorilant-nab-paclitaxel-platinum-resistant-ovarian-cancer"
+    },
+    {
+      "name": "EMA: Lifyorli page",
+      "date": "2026.12.23",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lifyorli"
+    },
+    {
+      "name": "Corcept: Lifyorli price filing (Colorado)",
+      "date": "2026.04",
+      "url": "https://corcept.com/wp-content/uploads/US-REL-26-0099-04-26-LIFYORLI-State-Pricing-Disclosure-Form-CO.pdf"
+    },
+    {
+      "name": "Corcept: Korlym price filing (Connecticut)",
+      "date": "2026.02",
+      "url": "https://corcept.com/wp-content/uploads/US-ADM-26-0018-02-26-Connecticut-State-Marketing-Disclosures.pdf"
+    },
+    {
+      "name": "Corcept 8-K exhibit: 20,000 US candidates a year in platinum-resistant disease",
+      "date": "2026.01.22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526018704/d96058dex991.htm"
+    },
+    {
+      "name": "Corcept Form 10-K for 2012 (US patient estimate; read as a search extract)",
+      "date": "2013.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312513110085/d440304d10k.htm"
+    },
+    {
+      "name": "pharmaphorum: approval, list price and analyst estimates (secondary)",
+      "date": "2026.03.26",
+      "url": "https://pharmaphorum.com/news/corcept-gets-fda-ok-first-class-ovarian-cancer-drug"
+    },
+    {
+      "name": "OncLive: Rina-S Phase 3 in platinum-resistant ovarian cancer (secondary)",
+      "date": "2026.10.26",
+      "url": "https://www.onclive.com/view/rinatabart-sesutecan-improves-survival-in-platinum-resistant-ovarian-cancer"
+    },
+    {
+      "name": "Fierce Biotech: Genmab release of 23 Oct 2026 (secondary)",
+      "date": "2026.10.23",
+      "url": "https://www.fiercebiotech.com/biotech/esmo-genmabs-phase-3-win-elahere-rival-ahead-very-interesting-data-merus-buyout"
+    },
+    {
+      "name": "Xeris Q3 2026 results release (Recorlev sales)",
+      "date": "2026.11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1867096/000186709626000114/exh991q32026earningsrelease.htm"
+    },
+    {
+      "name": "Recordati nine-month 2026 release (reposted)",
+      "date": "2026.11",
+      "url": "https://biospace.com/press-releases/recordati-first-nine-months-2026-net-revenue-7-5-ebitda-7-7-adjusted-net-income-6-4"
+    },
+    {
+      "name": "HCPLive: review of relacorilant extended (secondary)",
+      "date": "2026.12.11",
+      "url": "https://hcplive.com/view/fda-extends-relacorilant-review-for-hypercortisolism-to-march-2027"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT05257408 (ROSELLA)",
+      "date": "2026.12.23",
+      "url": "https://clinicaltrials.gov/study/NCT05257408"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT03697109 (GRACE)",
+      "date": "2026.12.23",
+      "url": "https://clinicaltrials.gov/study/NCT03697109"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT04308590 (GRADIENT)",
+      "date": "2026.12.23",
+      "url": "https://clinicaltrials.gov/study/NCT04308590"
+    },
+    {
+      "name": "ClinicalTrials.gov NCT06906341 (BELLA)",
+      "date": "2026.12.23",
+      "url": "https://clinicaltrials.gov/study/NCT06906341"
+    },
+    {
+      "name": "NeurologyLive: dazucorilant two-year survival (secondary)",
+      "date": "2026.11.07",
+      "url": "https://www.neurologylive.com/view/als-agent-dazucorilant-associated-lower-2-year-mortality-exploratory-dazals-analysis"
+    },
+    {
+      "name": "Corcept 8-K: change of finance chief",
+      "date": "2026.12.09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1088856/000119312526492071/d156863d8k.htm"
+    },
+    {
+      "name": "Corcept 2025 10-K, income tax note",
+      "date": "2026.02.24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1088856/000162828026011091/R55.htm"
+    },
+    {
+      "name": "StockAnalysis: analyst targets (secondary; updated 14 Dec 2026)",
+      "date": "2026.12.23",
+      "url": "https://stockanalysis.com/stocks/cort/forecast/"
+    },
+    {
+      "name": "Yahoo Finance: daily closes",
+      "date": "2026.12.23",
+      "url": "https://finance.yahoo.com/quote/CORT/history"
+    }
+  ],
+  "researchNotes": "Researched on request on 23 Dec 2026 from three fact files (finance, marketed products, pipeline) and a separate source check. SEC pages were read through a tool that returns extracts; the XBRL data, the FDA letter, the label and the trial registry were read directly. What the market pays: 122.7M diluted shares x $80.07 = $9,825M, less $662.3M of cash = $9,162M. Against that the model has $7,015M of drugs (Korlym $1,990M, Lifyorli $2,688M, relacorilant in hypercortisolism $2,338M) less $1,247M of costs outside them: $5,768M. The shares in 2026: they fell 50.4% to $34.80 on 31 Dec 2025 on the refusal, rose 19.7% on 25 Mar 2026 on the Lifyorli approval and 27.3% to $118.32 on 30 Jul after second-quarter results, and fell 20.1% to $85.86 on 23 Oct, the day Genmab reported that Rina-S beat chemotherapy in the same cancer. The link is my inference; no report naming the cause was found. They fell again after third-quarter results and rose 8.0% on 11 Dec, when the FDA extended the review and label talks became known (daily closes, Yahoo Finance). Model check (valuation date 2026.9, 9%, tax 21%): Korlym $1,990M ($16.22 a share); Lifyorli $2,688M ($21.91); relacorilant in hypercortisolism $2,338M ($19.05). Drugs $7,015M plus cash $662.3M = $7,678M, $62.57 a share (-21.9%). After costs $52.41 (-34.5%); stress test $43.32 (-45.9%); stress test after costs $33.15 (-58.6%). Modelled revenue at the odds used: $1,367M in 2027, $1,588M in 2028, $1,968M in 2030, against estimates of $2,143M for 2028 and $2,737M for 2030 in the first-pass row (data service, unchecked). The analysts expect much more than I do. The decision of 17 Mar 2027, with the Korlym path changed to match: approved $68.42 a share ($58.26 after costs), refused $49.04 ($38.88). If only the odds are moved, as the page does, the figures are $70.87 and $43.20; they leave Korlym on the mixed path and overstate the swing. Relacorilant adds $3,356M before odds and takes $1,017M from Korlym, 30% of it. Every approval certain is the approved case above. At even odds, with the Korlym line weighted to match: $58.73 ($48.57 after costs). Lifyorli: peak halved $52.03, doubled $83.66; gone altogether $40.66. Relacorilant in hypercortisolism: net price a third lower $53.35. Korlym: falling twice as fast (its 2031 level reached in 2029 and the later drop brought forward to match) $56.21; worth nothing $46.36. Exclusivity both ways: the model runs both relacorilant lines to 2038.4 on a patent extension that is applied for and not yet granted ($62.57). Without it, Lifyorli ending in 2033.4 and the hypercortisolism use in 2034.2: $48.32 (-39.6% against the price), $38.16 after costs. On the draft's weighted 2037.0 for both: $58.82. With no extension and no orphan exclusivity, both ending in 2033.4: $46.68. With no extension and a second refusal: $41.74. What the price asks for: with all else unchanged Lifyorli must peak at $1,464M (1.8 times mine), or $1,850M after costs; or relacorilant in hypercortisolism at $2,379M (1.9 times), $3,035M after costs; or both at 1.4 times my peaks (Lifyorli $1,146M, hypercortisolism $1,791M), 1.7 times after costs. Discount rate 10.5% (also the rate for companies selling at a loss) $58.53 ($48.68 after costs), 7.5% $67.11 ($56.61). Yearly spending 20% higher $50.38, 20% lower $54.44 after costs. Profile: profitable_commercial (9%). Operating profit was $106.4M in nine months of 2026 and $114.7M in the third quarter, with no one-off items named; the tax benefit is not used in this test. Royalties: if the University of Chicago were owed 3% of Lifyorli sales the value would be $61.55. No double counting: each line is a separate use or product; Korlym and relacorilant share patients only through the weighted path; the company's own generic is inside the Korlym line; BELLA and the other trials are in the yearly spending and carry no sales; the buyback is out of the September cash. Against the first-pass row: it had 115M diluted shares (reported 123.2M in Q3), $9M of debt (leases), Korlym at $1,000M to a 2029 end with no source, Lifyorli at $1,200M (mine $800M, because of Rina-S and the bevacizumab condition), 78% odds and $700M in hypercortisolism with no link to Korlym, and a decision date that has moved. Against other records: Genmab uses the same 20,000 US patients and 33% of starts for Rina-S; my 30% leaves room for both only because patients take several drugs in turn. PMV Pharma uses the same list price and sales. Genelux quotes $1,200M for relacorilant in ovarian cancer as the tracker's figure; that was the first-pass row, and this record replaces it with $800M. Immunocore mentions the approval only. Xeris has Recorlev at $140M a year today; Xeris reported $71.5M for Q3 2026 alone, so that record looks out of date. Text only, no value: dazucorilant in ALS (Phase 2 missed its main goal in about 250 patients; the two-year survival hazard ratio of 0.13 compares with 18 placebo patients who did not cross over, and by original group deaths were 26.5% on 300 mg against 39.0% on placebo; Phase 3 planned for 2027, 2026 before); miricorilant in fatty liver disease (no significant difference from placebo on liver fat; a new Phase 2 is planned); nenocorilant with nivolumab (Phase 1b/2); relacorilant in platinum-sensitive ovarian, endometrial, cervical, pancreatic and prostate cancer (Phase 2). No trial meant to support approval is running in any of them. BELLA part A, relacorilant with nab-paclitaxel and bevacizumab, showed 7.2 months without progression and a 59% response in 95 patients without a control group. Not found: option count at 30 Sep 2026, patients on Korlym, net prices, Teva's share, the University of Chicago rate, the length asked for in the patent extension requests, EU launch plans, 2027 guidance, the outcome of the antitrust hearing of 16 Dec 2026, the re-analysis figures. From secondary sources only: remarks from calls, the reposted release on the extension, the date of the EU approval, Rina-S data and analyst estimates. Second check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the figures an independent checker opened again at the source that day, the engine's code, the tracker's cost calculator and the FDA's public dockets). Three inputs changed. (1) Exclusivity of both relacorilant lines, from a weighted 2037.0 to 2038.4. The draft gave 80% to a patent extension it had not found and took half a year off for a Medicare price. The check found the requests: four FDA dockets opened on 30 Jul 2026, one for each substance patent, each holding the patent office's letter and Corcept's application. The extension is applied for and not yet granted, and the length asked for was not read. The review first left it out of the base, which gave a model value of $48.32 a share (Lifyorli to 2033.4, the hypercortisolism use to 2034.2 on orphan exclusivity). The lead then put it in, because the tracker counts an extension where a request is on record, as its Cytokinetics and Kura records do: 2038.4 is the most one patent can reach (24 May 2038). On the draft's 2037.0 the model gives $58.82. The formulation and use patents listed to 2039 to 2041 are untested and add nothing. (2) The odds of approval in hypercortisolism, from 75% to 70%: the FDA refused on the evidence and asked for new clinical data, the resubmission holds none, and each favourable sign since (the analyses the FDA is said to have asked for, the label talks) is the company's own account; 70% is where the tracker holds Atara's application after a similar meeting. (3) The Korlym line follows the odds: its 2031 level moved from $420M to $440M. The yearly spending, run again by the calculator on the new lines, moved from $302M to $307M. Model value $59.70 to $62.57 a share; after costs $49.70 to $52.41; stress test $41.36 to $43.32; stress test after costs $31.36 to $33.15. The read (Not cheap on closer look) and both grades stay. Kept after checking: cash of $662.3M and no debt (confirmed at the source); 122.7M diluted shares (the roll-forward leaves 20.8M options at about $28.90, which add 13.3M shares at $80.07; that fits the 16.6M the company reported for the third quarter at a higher share price, and the $5.7M buyback came before the cover date); the two Korlym paths, which with relacorilant hold between 3,800 and 5,900 patients in every year to 2031 against about 4,000 today; Lifyorli at $800M (6,000 courses x 4.5 cycles x $29,600; today's pace of starts supports about $520M, and the peak is held flat although Rina-S may arrive in 2028); the three margins, which the cost block cannot charge twice because it is only the gap between the profit the lines credit and the reported result; the 9% rate (an operating profit of $106.4M in nine months of 2026); every catalyst date. Not confirmed from a primary source: the length asked for in the extension requests and which patent Corcept will choose (the documents are files that were not opened); the release of 11 Dec 2026 with the new goal date and the label talks (the company's site refused automated reading, no 8-K was filed, and the text rests on a repost); the figures of the re-analysis; the option count after February 2026; net prices and patient counts; the outcome of the antitrust hearing of 16 Dec 2026; the University of Chicago royalty.",
+  "valueCase": {
+    "whyCheap": "It is not cheap on the model. The shares closed at $80.07 on 23 Dec 2026, inside a 52-week range of $28.66 to $126.38. The market pays $9.2B for the business after cash. The model has the drugs at $7.0B: Korlym $1,990M, Lifyorli $2,688M and relacorilant in hypercortisolism $2,338M at 70% odds. With cash that is $62.57 a share (-21.9%), and $52.41 (-34.5%) after costs the lines do not carry. The model already counts a patent extension to May 2038 that is applied for and not yet granted. Beyond that the price asks for an approval in March and for larger sales than I model.",
+    "marketFears": [
+      "A second FDA refusal on 17 Mar 2027",
+      "Rina-S taking ovarian patients from 2028",
+      "More generics of Korlym",
+      "A liver warning on the hypercortisolism label",
+      "The antitrust trial with Teva in March 2027"
+    ],
+    "closesGap": [
+      {
+        "event": "Fourth-quarter results and 2027 guidance (my estimate of the date)",
+        "date": "2027-02-23"
+      },
+      {
+        "event": "FDA decision on relacorilant in hypercortisolism",
+        "date": "2027-03-17"
+      },
+      {
+        "event": "Phase 2 results in earlier ovarian and endometrial cancer",
+        "date": "2027-12-31"
+      }
+    ],
+    "trapRisks": [
+      "A second refusal: $49.04 a share, $38.88 after costs, with Korlym kept on its higher path.",
+      "Korlym falls twice as fast: $56.21.",
+      "Lifyorli peaks at half my figure: $52.03.",
+      "The patent extension is not granted: $48.32 a share, $38.16 after costs.",
+      "No extension and a second refusal: $41.74.",
+      "Approval odds of one in two: $58.73.",
+      "Relacorilant's net price in hypercortisolism a third lower: $53.35."
+    ],
+    "financing": "No need for new shares. Cash and investments of $662.3M, no debt, and $159.7M of operating cash flow in nine months of 2026. Stock pay was $81.9M in the same nine months, and old options add about 12% to the share count.",
+    "verdict": "Not cheap on closer look",
+    "verdictReason": "The model gives $62.57 a share against $80.07 (-21.9%), $52.41 after costs (-34.5%), $43.32 under the stress test (-45.9%) and $33.15 with both (-58.6%). With the hypercortisolism approval certain it is $68.42. All of these count a patent extension that is applied for and not yet granted; without it the model gives $48.32. The business is profitable and free of debt; the price asks for about 1.4 times the relacorilant sales I model in both uses, before the costs outside the lines."
+  },
+  "_verified": true,
+  "longTermAssets": {
+    "grade": "Solid",
+    "anchorAsset": "relacorilant (Lifyorli), glucocorticoid receptor blocker, ovarian cancer and, if approved, hypercortisolism",
+    "reason": "Relacorilant is approved on a survival benefit in a randomized trial and wholly owned. Its substance patents run to May 2033 as listed. Corcept has applied to extend one of them by up to five years, to May 2038 at most; the extension is applied for and not yet granted, and the length asked for was not read. The model counts it in full ($62.57 a share); without it the model gives $48.32, and on the draft's 2037.0 $58.82. The clear weakness is that nearly everything rests on this one molecule: Korlym, the largest product today, has generics and shrinks in the model; a stronger rival in ovarian cancer is close; and the second use has been refused once. The second check kept the grade: with the extension the molecule is protected for more than eleven years, and without it protection on the listed patents still runs past 2032, the line the grades draw. A second refusal together with a launch of Rina-S, or a refused extension, would move the grade down.",
+    "exclusivityThrough": "May 2038 if the extension applied for is granted in full (counted in the model); May 2033 on the patents as listed",
+    "threats": [
+      "Rina-S and other antibody-drug conjugates in ovarian cancer",
+      "The patent extension is not granted",
+      "Generic mifepristone holding down prices in hypercortisolism",
+      "Liver safety"
+    ],
+    "checked": true
+  },
+  "spending": {
+    "date": "2026-12-23",
+    "checked": true,
+    "annualUSDm": 307,
+    "annualBasis": "The tracker's rule for companies with drugs on the market, worked with its calculator on the third quarter of 2026 at an annual rate. Costs $903.0M: cost of sales $4.6M, research $56.7M and selling, general and administrative $164.4M, x 4; stock pay of $117.8M is counted and no one-off items were named. Revenue $1,361.9M. Operating result $458.9M. At today's sales the model credits $792M of pre-tax profit and charges $60M of development in the next twelve months, a gap of $274M. The last weeks of 2026 carry less because development is charged at that period's own rate. Along the model's sales the gap runs $214M in 2026, $296M in 2027, $272M in 2028, $275M in 2029, $284M in 2030, $260M in 2031 (present value $1,126M) with costs flat and $214M in 2026, $310M in 2027, $312M in 2028, $341M in 2029, $377M in 2030, $379M in 2031 ($1,367M) with costs growing 3% a year. The midpoint, $1,247M, equals $307M a year, $10.16 a share. It pays for research outside the three lines (about $227M a year in all: other cancers, ALS, liver disease), head office, legal cost and the launch cost the ramped margins leave out. Without stock pay $185M a year. 20% higher $50.38 a share after costs, 20% lower $54.44. Fourth-quarter costs may be higher: the company guides 2026 research to about the $254.9M of 2025, which leaves $78M for the quarter against $57M in the third. On that research rate the charge would be $336M a year and the value after costs $51.45.",
+    "untilYear": 2031.9,
+    "untilBasis": "Five years, to 2031.9, the limit of the rule. The gap does not close in either case, and the largest marketed drug, Korlym, is modelled past that date. When the charge stops the gap is still $260M a year with costs flat and $379M with costs growing; nothing is charged after that, although research would go on. Charged at the same figure to 2036.9 the value after costs would be $45.80.",
+    "raiseUSDm": 0,
+    "raiseBasis": "No raise. $662.3M of cash and investments, no debt, and operating cash flow of $159.7M in nine months. Modelled revenue at the odds used less the same cost base growing 3% a year, before tax: $437M in 2027, $630M in 2028, $835M in 2029, $951M in 2030, $1,008M in 2031. Cash does not run short in that period.",
+    "_method": "Tracker cost calculator (costgap.js) on the built record, stock pay counted, no end year set by hand. Cost of sales by line: Korlym 1.2%, Lifyorli 1.8%, relacorilant in hypercortisolism 1.5%; at today's sales they add to the $18.4M in the base.",
+    "_checkNote": "Second check, 23 Dec 2026: the method is kept and the calculator was run again on the built record after the review moved the odds to 70%, the Korlym line with them, and the end of exclusivity of both relacorilant lines. The yearly figure moved from $302M to $307M; the end year stays at 2031.9, the five-year limit. Checked: the base is the third quarter at an annual rate (costs $903.0M and revenue $1,361.9M, both confirmed at the source by the independent checker). The block and the margins do not charge a cost twice: the block is only the gap between the pre-tax profit the lines credit ($792M at today's sales) and the reported operating result ($458.9M), after the $60M of development the lines carry themselves. Cost of sales by line adds to the reported $18.4M. Stock pay is counted, as the rule says. The profile follows the rule on 2026 figures: an operating profit of $106.4M in nine months, so 9%. No raise: revenue at the odds used covers the cost base in every year of the schedule. Left as the rule has it: the charge stops after five years with the gap still open, and the text gives the figure for ten years."
+  },
+  "pipelinePromise": {
+    "date": "2026-12-23",
+    "checked": true,
+    "grade": "Contested",
+    "assetId": "relacorilant-hypercortisolism",
+    "drug": "relacorilant",
+    "indication": "Hypercortisolism (Cushing's syndrome)",
+    "evidence": "Two Phase 3 trials. GRACE met its goal (odds ratio 0.17 for losing blood-pressure control, p=0.02), but only 46 of 102 hypertensive patients reached the randomized part. GRADIENT failed (-0.85 mm Hg against placebo, p 0.77). The FDA refused the application on 30 Dec 2025.",
+    "vsStandard": "No comparison with Korlym or the cortisol synthesis blockers. Its case is fewer side effects than Korlym: no low potassium or bleeding reported in GRADIENT (company).",
+    "mechanism": "The same receptor as Korlym, which is approved, without its effect on the progesterone receptor.",
+    "path": "FDA decision due 17 Mar 2027 on a re-analysis of existing data that, by the company's account, the FDA asked for in April 2026. No new trial was added.",
+    "risk": "A second refusal, or a label narrowed by the four probable liver injuries in 303 patients.",
+    "provesIt": {
+      "event": "FDA decision",
+      "date": "2027-03-17"
+    }
+  }
+}

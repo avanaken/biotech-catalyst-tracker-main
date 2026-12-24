@@ -1,0 +1,684 @@
+{
+ "ticker": "MAZE",
+ "name": "Maze Therapeutics, Inc.",
+ "exchange": "NasdaqGM",
+ "hq": "South San Francisco, California",
+ "website": "https://mazetx.com",
+ "status": "independent",
+ "statusNote": "Listed on Nasdaq. No takeover approach, merger, strategic review, job cut or listing warning was found in the filings and releases read to 23 Dec 2026. On 15 Oct 2026 funds of Frazier Life Sciences swapped 2,776,007 common shares for the same number of pre-funded warrants; no cash moved. Two directors joined the board in August 2026. Trusts tied to the chief executive sell about 34,500 shares a month, mostly under pre-set plans (filing list on a reposting site).",
+ "profile": "clinical_stage",
+ "oneLiner": "Maze makes pills aimed at genetic causes of disease: MZE829 for APOL1 kidney disease, with final Phase 2 data due early in 2027, and MZE782 for phenylketonuria, in Phase 2; a third drug, for Pompe disease, is licensed to Shionogi.",
+ "whyOnList": "Added on request on 23 Dec 2026. At $33.36 the market value is $2,090M on 62.64M shares and pre-funded warrants, or $2,246M on the 67.3M diluted shares used here. Less $464.8M of cash net of debt, the market pays about $1,781M for the drugs. The model gives them $174.7M: MZE829 $109.0M, MZE782 $41.8M and the Pompe rights $23.9M. With the cash that is $9.50 a share (-72%). After the overhead and research that the drug lines leave out (present value $850.8M) and a $900M raise it is $4.25 (-87%). The price needs MZE829 to sell about $6,250M a year at its peak, 7.6 times the figure used. Two results early in 2027 will test this: the final Phase 2 data for MZE829, and the pivotal interim result of Vertex's inaxaplin, which has the same target.",
+ "therapeuticAreas": [
+  "Nephrology",
+  "Rare disease",
+  "Metabolic disease"
+ ],
+ "market": {
+  "price": 33.36,
+  "priceDate": "2026-12-23",
+  "marketCapUSDm": 2090,
+  "sharesBasicM": 62.64,
+  "sharesDilutedM": 67.33,
+  "sharesNote": "Basic: 54,683,345 common shares on 4 Nov 2026 (cover of the Q3 10-Q) plus 7,957,097 pre-funded warrants at $0.001 (4,331,090 from September 2025, 850,000 from April 2026 and 2,776,007 from the October 2026 exchange) = 62,640,442. The two older warrant counts are of 30 Sep 2026; the share count leaves no room for a large exercise since. Diluted 67.33M: plus 3.97M for 6,091,978 options at 30 Sep 2026 by the treasury-stock method at $33.36 and an average price of $11.62 (6.092M x (1 - 11.62 / 33.36)), plus all 717,543 stock units. The $11.62 is of 31 Dec 2025, the last one found; options granted in 2026 probably cost more, so the count is on the high side. On the basic count alone the value would be $10.21 a share.",
+  "cashUSDm": 504.8,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $154.156M, current securities $235.502M and non-current securities $87.324M at 30 Sep 2026 = $476.982M, plus $27.8M net from 942,370 shares sold at the market after that date at an average $30.42 (10-Q, subsequent events) = $504.8M. Those shares are in the count above. Restricted cash of $1.1M is left out. Later share sales would not be public yet; $156.3M of the programme was unused. Cash spent since 30 Sep is not deducted; it counts in the raise. Cash used in operations was $32.8M in Q3 and $87.0M in nine months; without the $20.0M Shionogi milestone, nine months would be about $107.0M, or $35.7M a quarter. In April 2026 the company raised about $144.6M net at $23.50 a share; that is in the reported cash.",
+  "debtUSDm": 40.0,
+  "debtNote": "Hercules term loan, $40.0M at face value (carried at $39.1M), drawn on 4 Feb 2026 and due 1 Feb 2031; interest follows the prime rate, with an effective rate of 9.77%. Up to $160.0M more is available on conditions. Left out: the end charge of up to 6.45% (about $2.6M; $9.46 a share with it) and operating leases of $20.5M. Loan plus leases come to about $60M, the likely source of the $60M in the first-pass row.",
+  "quarterlyOpexUSDm": 51.5,
+  "runwayGuidance": "9 Nov 2026 (Q3 release): current cash and securities are expected to fund operations into 2029 on the current plan, unchanged since the April 2026 offering. That covers the start of the pivotal trial, not a launch.",
+  "ltmRevenueUSDm": 20,
+  "consensusPriceTargetUSD": 61.5,
+  "analystRatingSummary": "Yahoo Finance (secondary, search extract; date of the snapshot not clear): average target $61.50, range $46.00 to $110.00. The tracker's first-pass row had $60.71. No published peak-sales estimate for MZE829 was found. The $20.0M of revenue in the last four quarters is one Shionogi milestone."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. The Shionogi rights have their own line. Trace Neuroscience (ALS, March 2024) could pay up to $80.0M for development and approval and $250.0M for sales, plus royalties, but the work is preclinical and no payment has a date. Neurocrine gave notice in August 2026 to end its ATXN2 licence, effective November 2026, so its milestones are worth nothing. Maze also held about 48% of Broadwing Bio, a private company, at the end of 2025; no value was found. Tax losses are not valued: $283.6M federal, $2.1M state and $15.4M of federal research credits at 31 Dec 2025. The company pays no tax today; the model taxes product profit at 21%. Each $100M of value found outside the model adds about $1.49 a share.",
+ "thesis": {
+  "bull": [
+   "The target has strong genetic proof: two risk variants of one gene cause the disease, and Vertex's drug on the same target has cut protein in the urine in two trials.",
+   "MZE829 cut it by 48.6% in people without diabetes and 61.8% in FSGS, in the first 12 patients counted, with no serious side effect.",
+   "No drug is approved for APOL1 kidney disease. The company counts at least 250,000 Americans in its first addressable group.",
+   "MZE782 follows a drug that has worked in patients on the same target, uses an endpoint that takes weeks, and may also have a use in chronic kidney disease.",
+   "Net cash of $464.8M, guided to last into 2029, and a partner that pays for the Pompe drug and owes royalties of up to 20%."
+  ],
+  "bear": [
+   "The market pays about $1,781M for the drugs, 10.2 times the $174.7M the model gives them.",
+   "The evidence for MZE829 is 12 patients, open label, over 12 weeks. Only two of five with diabetes had a 30% cut.",
+   "Inaxaplin could be on sale more than four years earlier. If it fails instead, the target is in doubt. Neither outcome is simply good for a second drug.",
+   "No regulator feedback on the pivotal trial is public, and a launch before mid-2032 looks unlikely.",
+   "Overhead and research outside the drug lines run at about $167M a year, with a present value of $850.8M.",
+   "MZE782 is also second to a drug in Phase 3, and has no patient result yet."
+  ],
+  "keyDebate": "Is a second APOL1 drug worth billions a year? The price needs about $6,250M of peak sales for MZE829 at 32% odds, or $2,050M if approval were certain. This record finds $820M for a drug that arrives more than four years after inaxaplin. A better case needs more people tested and treated than I assume, a higher price, or proof that MZE829 is the better drug."
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-31",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Expected late 2026; not seen by 23 Dec 2026",
+   "certainty": "estimated",
+   "event": "Adult endpoint of PheORD, the Phase 3 of rival repinatrabit in phenylketonuria (same target as MZE782)",
+   "assetId": "mze782-phenylketonuria",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 75,
+   "winLooksLike": "A clear fall in blood phenylalanine with clean kidney tests would support the target. A failure would lower the odds of MZE782.",
+   "sourceUrl": "https://otsuka-us.com/news/otsuka-unveils-new-repinatrabit-open-label-extension-data-phenylketonuria-pku-signaling"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (guided)",
+   "certainty": "guided",
+   "event": "Final HORIZON data: MZE829 in more than 50 patients with APOL1 kidney disease, in three cohorts",
+   "assetId": "mze829-apol1-kidney-disease",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "A fall in uACR of at least 40% in people without diabetes, no liver signal, and an agreed pivotal design.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453590/maze-ex99_1.htm"
+  },
+  {
+   "date": "2027-02-28",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "Early 2027 (guided by Vertex)",
+   "certainty": "guided",
+   "event": "AMPLITUDE interim analysis: inaxaplin, kidney function after 48 weeks",
+   "assetId": "mze829-apol1-kidney-disease",
+   "type": "Competitor readout",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "A clear benefit on kidney function would prove the target. It would also put a rival on the market more than four years ahead.",
+   "sourceUrl": "https://biospace.com/press-releases/vertex-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "date": "2027-03-01",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; the 2025 report was filed on 25 Mar 2026)",
+   "certainty": "estimated",
+   "event": "2026 annual report: cash, share sales since November and patents",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "Cash still guided into 2029, and an issued patent on MZE782.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453619/maze-20260930.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided, subject to regulators)",
+   "certainty": "guided",
+   "event": "Start of the pivotal trial of MZE829",
+   "assetId": "mze829-apol1-kidney-disease",
+   "type": "Trial start",
+   "importance": "high",
+   "posPct": 65,
+   "winLooksLike": "A design with an interim result that could support early approval, and a first patient treated.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453590/maze-ex99_1.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "Start of a Phase 2 of MZE782 in chronic kidney disease (slipped from the second half of 2026)",
+   "assetId": "",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 75,
+   "winLooksLike": "First patient treated, with protein in the urine as the main measure.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453590/maze-ex99_1.htm"
+  },
+  {
+   "date": "2027-08-08",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "8 Aug 2027 primary completion (registry); data later",
+   "certainty": "estimated",
+   "event": "Shionogi's Phase 2 of S-606001 in late-onset Pompe disease",
+   "assetId": "mze001-pompe-disease",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 40,
+   "winLooksLike": "Better muscle or breathing measures than enzyme therapy alone, and a decision to start a Phase 3.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07123155"
+  },
+  {
+   "date": "2027-10-01",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "1 Oct 2027 primary completion (registry)",
+   "certainty": "estimated",
+   "event": "AstraZeneca's Phase 2b of AZD2373 in APOL1 kidney disease",
+   "assetId": "mze829-apol1-kidney-disease",
+   "type": "Competitor readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "For Maze the better outcome is a smaller effect than the pills, since this drug is an injection.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06824987"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided); December by the registry",
+   "certainty": "guided",
+   "event": "CIPheR topline: MZE782 against placebo in about 38 adults with phenylketonuria",
+   "assetId": "mze782-phenylketonuria",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "Blood phenylalanine down by 50% or more against placebo, with stable kidney function.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07694440"
+  }
+ ],
+ "assets": [
+  {
+   "id": "mze829-apol1-kidney-disease",
+   "drug": "MZE829",
+   "brand": "none yet",
+   "codes": "none found",
+   "indication": "Kidney disease caused by two APOL1 risk variants (AMKD), mainly in people without diabetes",
+   "modality": "small molecule, oral",
+   "target": "APOL1 (apolipoprotein L1)",
+   "mechanism": "A once-daily pill that blocks APOL1. Two copies of a risk variant of this gene, found mostly in people of African ancestry, damage the kidney filter and let protein leak into the urine. The company calls the drug a dual-mechanism inhibitor.",
+   "stage": "Phase 2",
+   "stageDetail": "HORIZON (NCT06830629) is an open-label, single-group, 12-week Phase 2 in the US, France and the UK. Enrolment is complete with more than 50 patients in three cohorts (company, 9 Nov 2026); the registry still shows two cohorts, 74 patients estimated and a primary completion of March 2027. A pivotal trial is planned for the first half of 2027, subject to feedback from regulators. It has not started, so the drug is entered as Phase 2.",
+   "designations": "None found for MZE829. The rival inaxaplin holds FDA Breakthrough and EMA PRIME status.",
+   "rights": "Described as wholly owned in the 2025 10-K. No royalty owed to a third party was found, but the full 10-K text could not be read.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "My estimate; the company gives no price, cost of goods or sales plan. A pill for a specialist market would normally leave 60% to 65%. I take 58% because a small company would sell against a far larger rival, pay for genetic testing and patient finding, and earn less outside the US. At 50% the company is worth $9.00 a share, at 65% $9.93.",
+   "peakSalesUSDm": 820,
+   "peakSalesBasis": "My estimate for about 2038; no published peak forecast was found. Patients. Maze says more than one million Americans have the disease, but calls at least 250,000 of them its first addressable group. An investor-relations officer at Vertex put the group for its pivotal trial at about 150,000 in the US and Europe together, and the trade press adds about 100,000 for the milder and diabetic groups (search extracts). The definitions differ and should not be added. I use 200,000 US patients with protein in the urine. How many have been genetically tested, diagnosed or treated was not found; every step from here is an estimate. By 2038 about 40% are tested and seen by a kidney specialist (80,000), and 55% of those take an APOL1 drug (44,000). Share of those 44,000: inaxaplin about 62% (27,500 patients), MZE829 25% (11,000), AZD2373 and any later drug about 13% (5,500). The first draft gave MZE829 30%; the second check cut it. Inaxaplin could be on sale more than four years earlier. If the class builds evenly from 2028, inaxaplin has about 19,000 US patients before MZE829 arrives, so 25% of the class in 2038 already needs more than four in ten of the patients added after that; 30% needed more than half, against a far larger seller and with no evidence that MZE829 is the better drug. Net price: $70,000 a year, about 40% below the $120,000 list price of Filspari and below the $115,000 net in the tracker's Travere record, because this group is several times larger. US: 11,000 x $70,000 = $770M. Elsewhere: about 1,875 patients at $25,000, $47M. Total $817M, entered as $820M: about 12,900 patients, in a class of about $3,300M. Half the share, 12.5%, is half the sales ($7.69 a share); a 20% share gives $8.78, the draft's 30% $10.22, and 50%, twice the sales, $13.11. The price of the shares needs $6,250M.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043,
+   "loeBasis": "The 10-K projects expiry between 2042 and 2046 for the APOL1 patent families, unless extended or adjusted, and counts two issued US patents. A patent database shows two issued US patents on APOL1 compounds in the name of Maze: US 11,976,067, filed on 17 Jan 2023, and its continuation US 12,344,610; both run to January 2043. The claims were not read, and the later years in the range belong to applications still pending. 2043 is entered; the first draft took 2044, the middle of the range. No patent extension is counted, though one is usual for a new compound and could add up to five years (to no later than 14 years after approval, about mid-2046), and no Medicare price negotiation, which could cut the US price of a pill from about its ninth year on sale (2041; general knowledge). To 2044 the value is $9.75 a share, to 2046 $10.17.",
+   "remainingDevCostUSDm": 240,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 32,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: 25%. Up 15: the cause is genetic; another pill on the same target cut protein in the urine by 47.6% in 13 patients and by 42.7% in a milder group; and MZE829 cut it by 35.6% overall and 48.6% in people without diabetes (the company does not say how many patients stand behind the second figure; seven at most). Down 8: that is 12 patients, open label, over 12 weeks, counted only if they took enough of the drug; only two of five patients with diabetes had a 30% cut; no APOL1 drug has yet shown in a controlled trial that it protects kidney function; no regulator's view of the pivotal design is public; and if inaxaplin is approved first, a placebo trial becomes harder to fill and an early approval on an interim result harder to get. Result 32%. The same figure from the other side: a 70% chance that inaxaplin's interim result supports the target, with 45% odds for MZE829 after that, and 3% if it fails. Next event: final HORIZON data early in 2027, 70% that they support the pivotal trial. At 20% the company is worth $8.55 a share, at 45% $10.52.",
+   "keyTrial": "HORIZON: more than 50 patients with two risk variants, with and without diabetes, on 250 mg once a day for 12 weeks beside stable background drugs. The first two cohorts needed a urine albumin-to-creatinine ratio (uACR) of at least 300 mg/g. The planned pivotal trial is described as covering moderate disease without diabetes, including FSGS (search extract); its size and endpoint are not public.",
+   "efficacy": "Topline of 25 Mar 2026: 15 enrolled, 12 counted for efficacy. Mean fall in uACR at week 12: 35.6% overall; 48.6% in people without diabetes; 61.8% in FSGS (five enrolled). The company does not say how many patients stand behind the last two figures. Half had a fall of 30% or more; among five with diabetes, two did. No confidence interval or later follow-up was found. The October 2026 meeting showed the same data. Inaxaplin, in other trials: urine protein down 47.6% (95% CI 31.3 to 60.0) in 13 with FSGS; uACR down 42.7% in milder disease and 17.3% (not clearly different from zero) in type 2 diabetes. Patients and rules differ, so this shows no order between the drugs.",
+   "safety": "In 15 patients: no serious adverse event and no severe one tied to treatment. Headache in two, diarrhoea in two, and one stopped just before week 12 with mild nausea. In healthy volunteers single doses up to 480 mg and seven days at up to 350 mg were tolerated.",
+   "evidenceGaps": "Not found: regulator feedback, the pivotal design and cost, the exact number enrolled, the average result in diabetes, any data past 12 weeks, any kidney-function result, how many patients have been tested or treated, a price. Filings were read through a page-reading tool that returns extracts, so attributed wording should be checked before it is quoted.",
+   "nextCatalyst": "Final HORIZON data, early 2027 (guided); inaxaplin's pivotal interim result falls in the same window.",
+   "competition": "Inaxaplin (Vertex), a once-daily pill: AMPLITUDE, 522 patients, is fully enrolled; an interim analysis of kidney function after 48 weeks is due early in 2027 and could support US accelerated approval. AZD2373 (AstraZeneca), an injection that lowers APOL1 production: Phase 2b, 81 patients, primary completion 1 Oct 2027. Filspari (Travere) is approved in FSGS. No drug is approved for APOL1 kidney disease.",
+   "categoryName": "APOL1-mediated kidney disease",
+   "categoryArea": "Nephrology",
+   "categoryComparators": "inaxaplin (Vertex), AZD2373/opemalirsen (AstraZeneca), Filspari in FSGS (Travere), SGLT2 inhibitors and blood-pressure drugs",
+   "risks": [
+    "Inaxaplin fails, which would put the target itself in doubt",
+    "Inaxaplin succeeds and is established years before MZE829",
+    "The larger HORIZON data fall short of the first 12 patients",
+    "Regulators ask for two years of kidney-function data before any approval",
+    "Too few patients are genetically tested",
+    "No second source for the bulk drug, and some suppliers are in China"
+   ],
+   "sources": [
+    {
+     "name": "Maze release: HORIZON topline (8-K exhibit 99.2)",
+     "date": "2026.03.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526122774/maze-ex99_2.htm"
+    },
+    {
+     "name": "Maze Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453590/maze-ex99_1.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06830629 (HORIZON, MZE829 Phase 2)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06830629"
+    },
+    {
+     "name": "Maze 2025 Form 10-K (patients, patents, manufacturing)",
+     "date": "2026.03.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526122778/maze-20251231.htm"
+    },
+    {
+     "name": "Google Patents: US 11,976,067 B2, APOL1 inhibitors and methods of use (Maze; filed 17 Jan 2023; patent database)",
+     "date": "2024.05.07",
+     "url": "https://patents.google.com/patent/US11976067B2/en"
+    },
+    {
+     "name": "New England Journal of Medicine 2023;388:969-979: Inaxaplin for Proteinuric Kidney Disease in Persons with Two APOL1 Variants (PubMed abstract)",
+     "date": "2023.03.16",
+     "url": "https://doi.org/10.1056/NEJMoa2202396"
+    },
+    {
+     "name": "HCPLive: inaxaplin AMPLIFIED results (trade press)",
+     "date": "2026.09.23",
+     "url": "https://www.hcplive.com/view/inaxaplin-cuts-proteinuria-in-broader-apol1-kidney-disease-population"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05312879 (AMPLITUDE, inaxaplin Phase 2/3)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT05312879"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06824987 (APPRECIATE, AZD2373 Phase 2b)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06824987"
+    },
+    {
+     "name": "Vertex Q3 2026 results release (BioSpace copy; AMPLITUDE timing)",
+     "date": "2026.11.02",
+     "url": "https://biospace.com/press-releases/vertex-reports-third-quarter-2026-financial-results"
+    },
+    {
+     "name": "Fierce Biotech: Vertex kidney market after AMPLIFIED (patient figures; search extract, page not opened)",
+     "date": "2026.09.22",
+     "url": "https://fiercebiotech.com/biotech/vertexs-midstage-data-amplify-kidney-disease-market-opportunity"
+    },
+    {
+     "name": "pharmaphorum: Filspari approved in FSGS (trade press; list price)",
+     "date": "2026.04.14",
+     "url": "https://pharmaphorum.com/news/travere-claims-first-fda-ok-rare-kidney-disease-fsgs"
+    }
+   ]
+  },
+  {
+   "id": "mze782-phenylketonuria",
+   "drug": "MZE782",
+   "brand": "none yet",
+   "codes": "none found",
+   "indication": "Phenylketonuria (PKU) in adults",
+   "modality": "small molecule, oral",
+   "target": "SLC6A19 (an amino acid transporter)",
+   "mechanism": "A pill that blocks the transporter that takes phenylalanine back from the gut and the kidney, so more of it leaves in the urine. It does not depend on the enzyme that is missing in PKU, so it could help patients who do not respond to Sephience or Kuvan.",
+   "stage": "Phase 2",
+   "stageDetail": "CIPheR (NCT07694440), a placebo-controlled Phase 2 in about 38 adults with PKU, started on 23 Jun 2026 and is recruiting. The company expects a topline in 2027; the registry has a primary completion of December 2027. A Phase 2 in chronic kidney disease has slipped from the second half of 2026 to the first half of 2027. It has not started and has no line here.",
+   "designations": "None found.",
+   "rights": "Described as wholly owned in the 2025 10-K; no royalty owed was found.",
+   "econType": "owned",
+   "netMarginPct": 58,
+   "econNote": "My estimate: 58% for a pill sold by a small specialist team, against 60% in the tracker's PTC record for Sephience.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate for about 2037, on the patient pool of the tracker's PTC record: 58,000 people with PKU worldwide (Maze says at least 60,000 in key markets). That record gives Sephience about 4,100 patients at about $365,000 a year. They stay with Sephience, and BioMarin's record keeps Palynziq's patients. I add a new group for drugs that block SLC6A19: 7% of the pool, about 4,000 patients, mostly people whom today's pills do not control. Repinatrabit, on the same target, should be on sale two to three years earlier, so MZE782 gets 25%, about 1,000, and repinatrabit the rest. The first draft gave it 30%; the second check cut it for the same reason as MZE829's share: if the group builds evenly from repinatrabit's launch, 30% needed nearly half of the patients added after MZE782 arrives. Net price $300,000, below the PTC figure because two similar pills would compete and more patients would be outside the US. That gives $300M. At half that the company is worth $8.80 a share, at twice $10.89.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.25,
+   "yearsToPeak": 5,
+   "loeYear": 2043,
+   "loeBasis": "The 10-K projects 2043 to 2047 for patents on the compound, but the extract shows only applications and no issued patent, so I take the earliest year. To 2047: $9.79 a share.",
+   "remainingDevCostUSDm": 95,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 30,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: 25%. Up 15: another pill on the same target cut blood phenylalanine by about 60% in 11 adults and by 67% in adolescents, the level in the blood is an accepted endpoint, and MZE782 raised phenylalanine in the urine 39 to 42 times in volunteers. Down 10: no patient result exists; estimated kidney filtration fell by 11.5 points in a week at the highest repeated dose, against 2.5 on placebo, which the company reads as protective but which needs watching in lifelong use; a second drug of the class must also show a reason to be used. Result 30%: about 55% that the Phase 2 supports a Phase 3, and about 55% after that. The odds would fall if repinatrabit's Phase 3 failed and rise a little if it succeeded, though the rival would then be further ahead. At 20% $9.17 a share, at 40% $9.83.",
+   "keyTrial": "CIPheR: two doses against placebo; primary endpoints are safety and the change in blood phenylalanine at weeks 2, 3 and 4.",
+   "efficacy": "No patient data. In 112 healthy volunteers, phenylalanine in the urine over 24 hours rose 39 times after one 960 mg dose and 42 times on day 7 at 240 mg twice a day. Rival repinatrabit, 150 mg twice a day: blood phenylalanine down about 60% in 11 adults over 28 days (from the tracker's PKU comparison; not adjusted for placebo).",
+   "safety": "No serious or severe event in 112 volunteers; three mild treatment-related events after single doses, none after repeated doses. Estimated filtration rate fell 11.5 mL/min/1.73m2 after seven days at 240 mg twice a day (12 people), against 2.5 on placebo (4), and recovered after dosing.",
+   "evidenceGaps": "Not found: any result in patients, long-term effects of losing other amino acids, an issued patent, a price, the design and date of a Phase 3, and the first results of repinatrabit's Phase 3.",
+   "nextCatalyst": "CIPheR topline in 2027 (guided); a result late in the year is the safer reading of the registry.",
+   "competition": "Repinatrabit (Otsuka), same target, Phase 3 with about 120 patients and an estimated primary completion of March 2028; its adult endpoint was expected late in 2026 and no result was found by 23 Dec 2026. Sephience (PTC): $181.9M in Q3 2026 and more than 2,000 patients. Palynziq and Kuvan (BioMarin). AG-181 (Agios) in Phase 1b. Gene therapies are earlier.",
+   "categoryName": "Phenylketonuria",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "repinatrabit/JNT-517 (Otsuka), Sephience (PTC), Palynziq and Kuvan (BioMarin), AG-181 (Agios)",
+   "risks": [
+    "Repinatrabit takes the patients this class can reach",
+    "Blood phenylalanine falls less in patients than the urine data suggest",
+    "The fall in kidney filtration worries regulators or doctors",
+    "No compound patent issues"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07694440 (CIPheR, MZE782 Phase 2)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07694440"
+    },
+    {
+     "name": "Maze release: MZE782 Phase 1 results (Finviz copy)",
+     "date": "2025.09.11",
+     "url": "https://finviz.com/news/163482/maze-therapeutics-announces-positive-first-in-human-results-from-phase-1-trial-of-mze782-establishing-proof-of-mechanism-for-a-potent-oral-slc6a19-inhibitor-with-potential-to-treat-phenylketonuria-pku-and-chronic-kidney-disease-ckd"
+    },
+    {
+     "name": "Maze Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453590/maze-ex99_1.htm"
+    },
+    {
+     "name": "Maze 2025 Form 10-K (patients, patents, manufacturing)",
+     "date": "2026.03.25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526122778/maze-20251231.htm"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06971731 (PheORD, repinatrabit Phase 3)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT06971731"
+    },
+    {
+     "name": "Otsuka: repinatrabit open-label extension data and Phase 3 timing",
+     "date": "2026.03.12",
+     "url": "https://otsuka-us.com/news/otsuka-unveils-new-repinatrabit-open-label-extension-data-phenylketonuria-pku-signaling"
+    },
+    {
+     "name": "PTC Q3 2026 results release (repost; Sephience sales and patients)",
+     "date": "2026.10.29",
+     "url": "https://stockhub.kr/en/newswire/prn/302924188"
+    }
+   ]
+  },
+  {
+   "id": "mze001-pompe-disease",
+   "drug": "MZE001 (S-606001)",
+   "brand": "none yet",
+   "codes": "S-606001 (Shionogi)",
+   "indication": "Late-onset Pompe disease, added to enzyme therapy",
+   "modality": "small molecule, oral",
+   "target": "GYS1 (muscle glycogen synthase)",
+   "mechanism": "A pill that slows the making of glycogen in muscle. In Pompe disease the enzyme that breaks glycogen down is missing, so it builds up. Today's treatment replaces the enzyme by infusion; this drug would be added to it.",
+   "stage": "Phase 2",
+   "stageDetail": "Shionogi runs and pays for the work. Esprit (NCT07123155), a 52-week placebo-controlled Phase 2 in 45 adults on enzyme therapy, is recruiting, with an estimated primary completion of 8 Aug 2027. A small trial of the drug alone and an extension are registered but not yet recruiting.",
+   "designations": "FDA orphan drug designation, 2022 (search extract).",
+   "rights": "Shionogi holds an exclusive worldwide licence (March 2024) and paid $150.0M upfront. It can end the licence for convenience; Maze would then get the drug back and owe Shionogi a royalty.",
+   "econType": "royalty",
+   "netMarginPct": 12,
+   "econNote": "Royalty as the margin. The filing gives tiers from a low double-digit rate to 20%; the sales levels are not public. 12% is my estimate for $400M of sales, which would sit mostly in the lower tiers. At 20% the company is worth $9.64 a share. Milestones: the note gives up to $275.0M for clinical and regulatory steps and $330.0M for sales. The $20.0M already paid is probably inside the $275.0M, because the figure did not change after the payment (an inference; the filings do not say), so I start from $255.0M and count $150M, leaving out $105M for further uses or regions. The sales milestones are left out because their levels are not public. The split is my estimate; the second check kept it, because the $255.0M is a ceiling across every use and region. The model weights the $150M by the odds and pays half at launch and half at the peak ($9.5M today). With $255M: $9.60 a share; with none: $9.36.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate: about 2,000 patients at about $200,000 net a year = $400M. For scale, the tracker's BioMarin record puts Sanofi's Pompe drugs at about EUR 1.27B a year and gives Pombiliti a $550M peak. A pill added to an infusion that is already costly would reach a part of those patients. Maze puts the disease at about 50,000 people worldwide, but far fewer are treated.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2042,
+   "loeBasis": "The only issued licensed patent runs to 2042 (Q1 2026 10-Q); others are projected to 2043. No extension is counted. The filing gives no term for the royalty in the parts read.",
+   "remainingDevCostUSDm": 0,
+   "milestonesUSDm": 150,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: 25%. Up 3: the approach attacks the build-up directly and the drug has been given to 121 volunteers. Down 8: no efficacy result in patients has been found, the trial adds the drug to a treatment that already works in part, muscle function changes slowly and is hard to show in 45 patients, and Shionogi can walk away. Result 20%. 40% is the chance that the Phase 2 leads to a Phase 3.",
+   "keyTrial": "Esprit: 45 adults with late-onset Pompe disease on enzyme therapy; S-606001 or placebo for 52 weeks; safety, drug effect and early signs of benefit.",
+   "efficacy": "No result in patients was found. The Phase 1 enrolled 121 healthy volunteers and was completed in December 2022.",
+   "safety": "Not reviewed in detail; no clinical hold was found.",
+   "evidenceGaps": "Not found: Phase 1 figures read at the source, the trigger and size of the next milestone, the royalty tiers and term, and Shionogi's plan for a Phase 3.",
+   "nextCatalyst": "Primary completion of the Phase 2, 8 Aug 2027 (registry estimate).",
+   "competition": "Nexviazyme and Lumizyme (Sanofi) and Pombiliti with Opfolda (BioMarin) are enzyme infusions. DNL952 (Denali) is an enzyme in Phase 1.",
+   "categoryName": "Pompe disease",
+   "categoryArea": "Rare genetic disease",
+   "categoryComparators": "Nexviazyme and Lumizyme (Sanofi), Pombiliti + Opfolda (BioMarin)",
+   "risks": [
+    "The Phase 2 shows no benefit on top of enzyme therapy",
+    "Shionogi ends the licence",
+    "Better enzymes leave less to add"
+   ],
+   "sources": [
+    {
+     "name": "Maze Q3 2026 Form 10-Q: licence agreements note (Shionogi, Trace, Neurocrine)",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453619/R17.htm"
+    },
+    {
+     "name": "Maze Q1 2026 Form 10-Q (repost of the filing; secondary)",
+     "date": "2026.05.12",
+     "url": "https://www.boardroomalpha.com/sec/maze-10-q-2026-05-12-0001193125-26-219430"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07123155 (Esprit, S-606001 Phase 2)",
+     "date": "2026.12.23",
+     "url": "https://clinicaltrials.gov/study/NCT07123155"
+    },
+    {
+     "name": "Shionogi release: first patients in the Phase 2 Pompe trial (search extract)",
+     "date": "2026.03.19",
+     "url": "https://www.shionogi.com/us/en/news/2026/03/shionogi-announces-first-patients-enrolled-in-global-phase-2-clinical-trial-in-adults-with-late-onset-pompe-disease.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Maze Q3 2026 Form 10-Q (balance sheet, cover share count, income statement)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453619/maze-20260930.htm"
+  },
+  {
+   "name": "Maze Q3 2026 Form 10-Q: Hercules term loan note",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453619/R19.htm"
+  },
+  {
+   "name": "Maze Q3 2026 Form 10-Q: equity note (pre-funded warrants, offerings)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453619/R15.htm"
+  },
+  {
+   "name": "Maze Q3 2026 Form 10-Q: stock compensation note",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453619/R16.htm"
+  },
+  {
+   "name": "Maze Q3 2026 Form 10-Q: licence agreements note (Shionogi, Trace, Neurocrine)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453619/R17.htm"
+  },
+  {
+   "name": "Maze Q3 2026 Form 10-Q: subsequent events (share exchange, at-the-market sales)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453619/R22.htm"
+  },
+  {
+   "name": "Maze Q3 2026 Form 10-Q: segment note (research cost by programme)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453619/R23.htm"
+  },
+  {
+   "name": "Maze 2025 Form 10-K (patients, patents, manufacturing)",
+   "date": "2026.03.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526122778/maze-20251231.htm"
+  },
+  {
+   "name": "Maze 2025 Form 10-K: stock options",
+   "date": "2026.03.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526122778/R51.htm"
+  },
+  {
+   "name": "Maze 2025 Form 10-K: tax loss carryforwards",
+   "date": "2026.03.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526122778/R68.htm"
+  },
+  {
+   "name": "Google Patents: US 11,976,067 B2, APOL1 inhibitors and methods of use (Maze; filed 17 Jan 2023; patent database)",
+   "date": "2024.05.07",
+   "url": "https://patents.google.com/patent/US11976067B2/en"
+  },
+  {
+   "name": "Maze Q1 2026 Form 10-Q (repost of the filing; secondary)",
+   "date": "2026.05.12",
+   "url": "https://www.boardroomalpha.com/sec/maze-10-q-2026-05-12-0001193125-26-219430"
+  },
+  {
+   "name": "Maze 8-K: common shares exchanged for pre-funded warrants",
+   "date": "2026.10.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001842295/000119312526424067/d445364d8k.htm"
+  },
+  {
+   "name": "Maze Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526453590/maze-ex99_1.htm"
+  },
+  {
+   "name": "Maze release: HORIZON topline (8-K exhibit 99.2)",
+   "date": "2026.03.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842295/000119312526122774/maze-ex99_2.htm"
+  },
+  {
+   "name": "BioPharma Dive: Maze shares fall on the HORIZON data (news)",
+   "date": "2026.03.25",
+   "url": "https://biopharmadive.com/news/maze-positive-data-APOL1-kidney-disease-drug-vertex/815671"
+  },
+  {
+   "name": "Maze release: MZE782 Phase 1 results (Finviz copy)",
+   "date": "2025.09.11",
+   "url": "https://finviz.com/news/163482/maze-therapeutics-announces-positive-first-in-human-results-from-phase-1-trial-of-mze782-establishing-proof-of-mechanism-for-a-potent-oral-slc6a19-inhibitor-with-potential-to-treat-phenylketonuria-pku-and-chronic-kidney-disease-ckd"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06830629 (HORIZON, MZE829 Phase 2)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06830629"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07694440 (CIPheR, MZE782 Phase 2)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT07694440"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07123155 (Esprit, S-606001 Phase 2)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT07123155"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05312879 (AMPLITUDE, inaxaplin Phase 2/3)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT05312879"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06824987 (APPRECIATE, AZD2373 Phase 2b)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06824987"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06971731 (PheORD, repinatrabit Phase 3)",
+   "date": "2026.12.23",
+   "url": "https://clinicaltrials.gov/study/NCT06971731"
+  },
+  {
+   "name": "New England Journal of Medicine 2023;388:969-979: Inaxaplin for Proteinuric Kidney Disease in Persons with Two APOL1 Variants (PubMed abstract)",
+   "date": "2023.03.16",
+   "url": "https://doi.org/10.1056/NEJMoa2202396"
+  },
+  {
+   "name": "HCPLive: inaxaplin AMPLIFIED results (trade press)",
+   "date": "2026.09.23",
+   "url": "https://www.hcplive.com/view/inaxaplin-cuts-proteinuria-in-broader-apol1-kidney-disease-population"
+  },
+  {
+   "name": "Vertex Q3 2026 results release (BioSpace copy; AMPLITUDE timing)",
+   "date": "2026.11.02",
+   "url": "https://biospace.com/press-releases/vertex-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "name": "Fierce Biotech: Vertex kidney market after AMPLIFIED (patient figures; search extract, page not opened)",
+   "date": "2026.09.22",
+   "url": "https://fiercebiotech.com/biotech/vertexs-midstage-data-amplify-kidney-disease-market-opportunity"
+  },
+  {
+   "name": "pharmaphorum: Filspari approved in FSGS (trade press; list price)",
+   "date": "2026.04.14",
+   "url": "https://pharmaphorum.com/news/travere-claims-first-fda-ok-rare-kidney-disease-fsgs"
+  },
+  {
+   "name": "Otsuka: repinatrabit open-label extension data and Phase 3 timing",
+   "date": "2026.03.12",
+   "url": "https://otsuka-us.com/news/otsuka-unveils-new-repinatrabit-open-label-extension-data-phenylketonuria-pku-signaling"
+  },
+  {
+   "name": "PTC Q3 2026 results release (repost; Sephience sales and patients)",
+   "date": "2026.10.29",
+   "url": "https://stockhub.kr/en/newswire/prn/302924188"
+  },
+  {
+   "name": "Shionogi release: first patients in the Phase 2 Pompe trial (search extract)",
+   "date": "2026.03.19",
+   "url": "https://www.shionogi.com/us/en/news/2026/03/shionogi-announces-first-patients-enrolled-in-global-phase-2-clinical-trial-in-adults-with-late-onset-pompe-disease.html"
+  },
+  {
+   "name": "Yahoo Finance daily price history for MAZE (secondary; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/MAZE?range=1y&interval=1d"
+  },
+  {
+   "name": "Yahoo Finance: analyst targets for MAZE (secondary; search extract)",
+   "date": "2026.12.23",
+   "url": "https://finance.yahoo.com/quote/maze"
+  },
+  {
+   "name": "StockTitan: list of Maze filings (secondary; read 23 Dec 2026)",
+   "date": "2026.12.23",
+   "url": "https://www.stocktitan.net/sec-filings/MAZE/"
+  }
+ ],
+ "researchNotes": "Researched on request on 23 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases, some read as copies, and ClinicalTrials.gov. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, $33.36, the 23 Dec 2026 close): MZE829 $109.0M ($584.3M if approval were certain; present value of profits $759.0M, of development $174.7M), MZE782 $41.8M ($242.2M), the Pompe rights $23.9M ($119.3M); drugs $174.7M, plus cash $504.8M less debt $40.0M = equity $639.5M; $9.50 per diluted share (-72%). After costs $4.25 (-87%; spending with a present value of $850.8M, and the $900M raise counted as 94.8M new shares at the model value, because the price is above it). Stress test $6.90 (-79%): all three drugs are before Phase 3, so it counts only the net cash. Stress test after costs $2.02 (-94%). What the market pays for. The diluted shares are worth $2,246M; less $464.8M of net cash the drugs are priced at $1,781M ($1,625M on the basic count). The model finds $174.7M, so $1,607M is not explained. A holder also pays for the spending the model leaves out, a further $850.8M. Read as MZE829 alone, the price needs peak sales of about $6,250M at 32% odds, roughly 89,000 US patients at $70,000 (more than the 44,000 I expect on the whole class), $4,500M at 45% odds, or $2,050M with approval certain; after costs it needs $9,100M. The shares in 2026: $39.77 on 2 Jan, a high close of $51.83 on 12 Mar, then $49.00 to $31.73 (-35%) on 25 Mar, the day of the first HORIZON data; news reports tie the fall to a comparison with inaxaplin and the weaker result in diabetes. New shares were sold at $23.50 in April. The low close was $22.39 on 21 Sep. On 22 Sep they rose 27% to $28.38, the day Vertex reported its AMPLIFIED trial (the link is my inference). They rose again to $37.13 on 3 Dec and closed at $33.36 on 23 Dec. No company news was found that explains the rise of October and November. Inaxaplin's interim result, both ways. If it is good, the target is proven: I would take the odds of MZE829 to about 45%, worth $10.52 a share ($4.96 after costs) with the same sales. But the rival would then be entrenched; with half the sales as well it is $7.99. If it is bad, I would take the odds to about 3%: $7.21 ($2.78). So even the good case stays far below the price. Sensitivities (value per share, then after costs): MZE829 certain $16.56 and $9.56, failing (part of its development still spent) $6.97 and $2.64; MZE782 in phenylketonuria worth nothing and not developed (raise $95M lower) $8.88 and $3.49; the Pompe rights at nothing $9.14 and $4.01; MZE829 peak sales halved $7.69 and $3.08, doubled $13.11 and $6.85; the same for its share of the class, 12.5% and 50%, because sales move one for one with share; a 20% share $8.78 and $3.77, the draft's 30% $10.22 and $4.74; all three peaks halved $6.89 and $2.59, doubled $14.71 and $8.09; every launch a year later (spending to 2035.5, raise $1,035M, patents unchanged) $8.72 and $3.79; MZE829 launched at 2033.5, if regulators want two years of kidney-function data (spending to 2035.5, raise $1,035M) $8.97 and $3.95; at 2032.0, as in the first draft (spending to 2034.0, raise $835M) $9.74 and $4.42; in 2030, as in the first-pass row (spending to 2032.0, raise $570M) $11.08 and $5.63; MZE829 exclusivity to 2044 $9.75 and $4.42, to 2046 $10.17 and $4.71; all approvals certain $20.95 and $13.24; MZE829 certain with twice the sales $27.83 and $19.29, with three times $39.10 and $28.44; MZE829 margin 50% $9.00 and $3.92, 65% $9.93 and $4.55; MZE829 development of $350M $8.59 and $3.64 (raise unchanged); discount rate 10.5% (the commercial-stage rate) $10.32 and $4.56, 13.5% $8.83 and $4.01; yearly spending 20% higher with $260M more raised $4.11 after costs, 20% lower with $260M less $4.45; no raise -$3.14, twice the raise $6.19. What drives the result: the net cash ($6.90 of the $9.50), then the yearly spending, then MZE829's peak sales and odds. Development cost, my estimates because the company gives none. MZE829 $240M: a pivotal trial of about 450 patients at $300,000 each, genetic screening included ($135M), the rest of HORIZON and its follow-up ($15M), manufacturing ($35M), supporting studies ($15M), filing ($15M) and trial follow-up before launch ($25M). MZE782 in phenylketonuria $95M: the rest of Phase 2 ($12M), a Phase 3 of about 140 patients ($35M), long-term and child studies ($20M), manufacturing and toxicology ($20M) and filing ($8M). Both are outside costs only. Launch dates, my estimates. MZE829: Vertex's trial began in March 2022 and reaches its interim early in 2027. If Maze starts by mid-2027 with the dose already chosen, about two and a half years to enrol the patients for an interim result and 48 weeks of treatment bring the last visit to the end of 2030; a few months to file and a standard review of about a year give approval in the spring of 2032 and a launch at 2032.5. The first draft had 2032.0, which needs a priority review; no designation was found for MZE829, and by then inaxaplin could be a fully approved treatment. If regulators want two years of kidney-function data, the launch moves to about 2033.5. MZE782: Phase 2 data about the end of 2027, Phase 3 from mid-2028 to the end of 2030 (repinatrabit's takes about as long), approval in the first half of 2032. Pompe: Phase 2 to August 2027, a Phase 3 from 2028, launch in mid-2032. How double counting was avoided: the later share sales are in both the cash and the shares; the exchange of October 2026 moves shares from common to warrants and changes nothing; the $20.0M milestone is in the cash and taken out of what Shionogi may still pay; staff are in the yearly spending and outside trial costs in the drug lines; chronic kidney disease is in the spending only; Sephience's and Palynziq's patients stay with the PTC and BioMarin records; financing risk is only in the raise. Text only: MZE782 in chronic kidney disease (no trial in patients has started; the case rests on a dip in kidney filtration in 12 volunteers), the Trace programme and early research. Differences from the tracker. First-pass row (one unchecked pass): MZE829 alone at $1,800M, 30% odds, 65% margin, launch 2030, patents to 2042 and $450M of development. With those inputs in this record the value would be $15.74; with the row's own cash, debt and 54.7M shares, and MZE829 alone, $17.30. This record has lower sales (a price below the FSGS drug's, a 25% share for a second drug), a later launch because the pivotal trial has not started, lower development cost because staff are in the spending, $40.0M of debt and not $60M, 7.96M pre-funded warrants that the row left out, and lines for the two drugs it left out or valued at nothing. The row's unchecked consensus revenue of $919.2M for 2032 compares with $2.2M modelled here for the two owned drugs that year. Phenylketonuria: the pool is the PTC record's 58,000 and Sephience keeps its 4,100 patients; the BioMarin record and the phenylketonuria comparison use the same 58,000, and Maze's own count is at least 60,000. The comparison lists repinatrabit but not MZE782. Travere's record uses about $115,000 net a year in FSGS; the price here is lower for a larger group, and some patients with FSGS and two risk variants could take either drug. That record names Vertex's programme but not Maze's. Vera's record uses $275,000 for an injected antibody in another kidney disease, which is no guide to a pill. Pompe: scaled against the BioMarin record. Not found or not confirmed: regulator feedback; the pivotal design, size and cost; how many people with APOL1 kidney disease are tested or treated; net prices; the average option price at 30 Sep 2026; whether the $20.0M sits inside the $275.0M; the next Shionogi milestone; share sales after 4 Nov 2026; any company release dated December 2026; the claims of the two issued APOL1 patents. Not read at the SEC: the 10-Q's management discussion, risk factors and Part II, and most of the 10-K, so manufacturing terms are unconfirmed; a copy of the 10-Q on a reposting site was read in part for the second check. From search extracts or secondary sources only: Vertex's patient figures, the planned pivotal population, Filspari's list price, analyst targets and the price history. A separate source check the same day opened the main figures again (cash, debt, shares, options, costs, the HORIZON data, licence terms and dated events) and changed no headline figure; its points on the Shionogi milestones and on patient numbers are taken in here. Second check, 23 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's records that share these markets; the patent section of the 2025 10-K and a patent database were read for it). Four drug inputs changed, and the spending with one of them. MZE829's share of the APOL1 class fell from 30% to 25% and its peak sales from $1,000M to $820M: on the draft's own patient count, 30% needed more than half of the patients added after MZE829 arrives, more than four years behind a far larger rival and with no evidence that it is the better drug. Its launch moved from 2032.0 to 2032.5: the draft's dates left one year from the last 48-week visit to approval, which needs a priority review; no designation was found for MZE829, and inaxaplin could be a fully approved treatment by then. Its exclusivity moved from 2044, the middle of the filed range, to 2043, when the two issued US patents end. MZE782's share of its class fell from 30% to 25%, for the same reason, and its peak sales from $350M to $300M. The yearly spending is now charged to 2034.5, two years after the later launch; spread over the longer period it is $167M a year, not $168M, and the raise, rebuilt on the same cash schedule, rose from $845M to $900M. Model value $11.13 to $9.50 a share; value after costs $5.41 to $4.25; stress test $6.90, unchanged, because it counts only the net cash; stress test after costs $2.10 to $2.02. Each change alone, from the draft's $11.13: the share $10.22, the launch $10.83, the patents $10.82, the phenylketonuria share $10.90. Kept: cash of $504.8M, debt of $40.0M and 67.33M shares (the cover count holds the later share sales: 56,448,850 less 2,776,007 plus 942,370 is 54,615,213, against 54,683,345 on the cover); $155.6M a year of overhead and research from the third-quarter accounts (research staff cost was $18.4M in the quarter against about $14.4M a quarter in the first half; the management discussion puts the rise down to more staff and names no one-off item), with a kidney disease trial and launch preparation added as the tracker's other records of companies without sales add them; the loan's repayment in the cash schedule, as in the Dyne record; the odds of 32%, 30% and 20% (the tracker's reviewed Phase 2 lines have a median of 18%, and nine in ten are at 35% or less; a genetic cause and a rival's results on the same target carry the upper end); $70,000 a year for MZE829; development of $240M and $95M; the Pompe line with $150M of milestones (the filings size at most $255.0M, across every use and region, and the tracker's Arvinas record also counts only the part of a ceiling that one approved use would trigger); other assets at zero; the read and both grades. Phenylketonuria uses one count with the tracker's other records of the disease, 58,000 people worldwide. Text corrected: the share table now names the rival; a rare paediatric disease designation for the Pompe drug, which no fact file supports, was taken out; the annual report is dated to March 2027. Judged and left: the launch still assumes approval on an interim result, as Vertex seeks for inaxaplin ($8.97 a share if two years of data are needed); no patent extension is counted, though one is usual ($10.17 with exclusivity to 2046); the option count uses the average price of 31 Dec 2025, which overstates dilution if the 2026 grants cost more; and the Pompe drug's 2,000 patients at $200,000 have no count of treated patients behind them, on a line worth $0.35 a share. Not confirmed from a primary source: the claims of the two issued patents (a patent database gave their dates; that they cover MZE829 rests on the 10-K's wording); the 10-Q's management discussion and legal item, which were read on a reposting site because the SEC's page is cut off (they describe no royalty owed on MZE829 or MZE782 and no material lawsuit); Vertex's patient figures, Filspari's price, the analyst targets and the share-price history (search extracts and data sites); the tax losses, which the writer added from the 10-K's data pages. People are referred to by role.",
+ "valueCase": {
+  "whyCheap": "The shares are not below the model value; they are about 3.5 times it. They fell 35% on 25 Mar 2026, when the first 12 patients looked weaker than hoped in diabetes, to a low close of $22.39 on 21 Sep. They recovered after Vertex reported a second trial of its own APOL1 drug, and closed at $33.36 on 23 Dec. The market pays about $1,781M for the drugs on top of $464.8M of net cash. The model finds $174.7M. What supports the price is a target with genetic proof, two results early in 2027, cash into 2029 and the hope that the APOL1 market becomes very large.",
+  "marketFears": [
+   "Inaxaplin fails its interim test and takes the target down with it",
+   "Inaxaplin wins and leaves little room for a second drug",
+   "The final HORIZON data are weaker than the first 12 patients",
+   "More shares are sold to pay for a pivotal trial"
+  ],
+  "closesGap": [
+   {
+    "event": "Final HORIZON data for MZE829 (guided early 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Inaxaplin AMPLITUDE interim result (guided early 2027)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "Start of the MZE829 pivotal trial (guided first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "MZE782 data in phenylketonuria (guided 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "If MZE829 fails the value is $6.97 a share before costs and $2.64 after them.",
+   "With approval of MZE829 certain and the same sales, the value is $16.56, 50% of the price.",
+   "A bad result for inaxaplin would hurt Maze before its own pivotal trial begins.",
+   "Other spending of about $167M a year has a present value of $850.8M, more than the model gives the drugs.",
+   "About $900M more is needed to reach two years past a launch on this record's schedule."
+  ],
+  "financing": "Cash $504.8M with the later share sales, a $40.0M loan due in 2031, and up to $160.0M more on conditions. On this record's schedule, about $190M a year with development, the cash lasts to about the spring of 2029, in line with the company's guidance into 2029. To 2034.5 the shortfall is about $900M. The company can sell $156.3M more at the market. At the model value the raise is 94.8M new shares; at the share price it would be 27.0M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $9.50 a share against $33.36 (-72%): $6.90 of net cash and $2.59 for the drugs. After $167M a year of other spending and a $900M raise it is $4.25 (-87%); the stress test gives $6.90 (-79%), and $2.02 with the costs. A good result for inaxaplin lifts the model to about $10.52, still far below the price. The price needs about $6,250M of peak sales from a drug that would come second. Strong final data, an agreed pivotal design with an early path to approval, and evidence that patients are being tested in large numbers would raise the figure."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "MZE829, APOL1 blocker, APOL1 kidney disease",
+  "reason": "No drug is approved and none has a controlled result in patients. MZE829 is wholly owned, has patents into the 2040s and aims at a proven genetic cause, but it is behind a much larger company. MZE782 is also second on its target. The Pompe royalty costs nothing to hold but depends on Shionogi. Graded Unproven until a controlled result.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "Inaxaplin becomes the standard before MZE829 arrives",
+   "Failure of the target in Vertex's pivotal trial",
+   "No compound patent issues on MZE782"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-23",
+  "checked": true,
+  "annualUSDm": 167,
+  "annualBasis": "From the Q3 2026 accounts. Research and development was $40.220M; the outside costs of MZE829 ($7.056M) and MZE782 ($5.551M) are in the drug lines and are left out. What remains is $27.613M: staff $18.440M, buildings, laboratory and other $5.724M, discovery $3.449M. General and administrative cost was $11.297M. Together $38.910M a quarter, $155.6M a year. Added, both my estimates: a Phase 2 of MZE782 in chronic kidney disease, about $30M, $3.9M a year; and preparation for a launch, in 2031 and 2032, about $58M, $7.6M a year; each is spread over the 7.6 years of the charge. Total about $167M a year (the first draft had $168M, over 7.1 years). Stock compensation ($8.543M in Q3, $34.2M a year) is in it; without it the value after costs is $5.32. Without the two additions it is $4.61. Interest income ($4.5M in Q3) and interest on the loan ($1.0M) are not counted. All of MZE782's cost today is treated as phenylketonuria; a part is preparation for the kidney disease trial, which the filing does not split. No one-off item was found: the management discussion, read for the second check on a copy of the filing, ties the higher staff cost to more staff.",
+  "untilYear": 2034.5,
+  "untilBasis": "MZE829, the owned drug with the most value, is modelled to launch at 2032.5; the tracker charges these costs to two years after that, 2034.5, 7.6 years from the valuation date. If the spending stopped at the start of 2029, with no raise, the value after costs would be $4.86.",
+  "raiseUSDm": 900,
+  "raiseBasis": "From 30 Sep 2026 to 2034.5 is 7.75 years. Spending in cash $132.8M a year ($167M less $34.2M of stock compensation) x 7.75 = $1,029M; development, not weighted by odds, $240M + $95M = $335M; the loan and its end charge, due in 2031, $42.6M. Total $1,407M against $504.8M: short by $902M, entered as $900M. Not counted: Shionogi milestones, which have no dates; interest; money from options; and about $70.5M of profit from the first two years of MZE829, if it is approved. The new shares are counted at the model value, because the price is above it: 94.8M. At the share price the same raise would take 27.0M. With no raise the value after costs is -$3.14.",
+  "_checkNote": "Changed by the review of 23 Dec 2026: the end year moved from 2034.0 to 2034.5, two years after MZE829's later launch (2032.5); the yearly figure from $168M to $167M, because the two one-off additions are spread over 7.6 years, not 7.1; and the raise from $845M to $900M. Rebuilt from the third-quarter figures that an independent checker confirmed at the source the same day (40.220 - 7.056 - 5.551 + 11.297 = 38.910 a quarter, $155.6M a year): the outside costs of MZE829 and MZE782 are out because the drug lines charge them, so each line's trial cost is charged once; the kidney disease trial, which has no line, is charged here only; stock compensation is in. The two additions ($30M and $58M) are estimates; the tracker's other records of companies without sales add such items in the same way. The cash schedule: $132.8M x 7.75 years = $1,029M, plus $335M of development and $42.6M for the loan, less $504.8M of cash = $902M, entered as $900M. Research staff cost was $18.4M in the quarter against about $14.4M a quarter in the first half; the management discussion (a copy of the 10-Q on a reposting site) puts the rise down to more staff and names no one-off item, so the quarter's rate stands. The $3.2M still owed to a university consortium through 2027 is research spending inside that rate, not debt. The engine charges the yearly spending from 25 Nov 2026, so the 56 days between the balance sheet and that date are counted in the raise but taken off neither the cash nor the value, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-23",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "mze829-apol1-kidney-disease",
+  "drug": "MZE829",
+  "indication": "APOL1 kidney disease",
+  "evidence": "One open-label trial: uACR down 35.6% in 12 patients at week 12, 48.6% in those without diabetes, 61.8% in FSGS. No control group and no kidney-function result, so it stays below Strong signal.",
+  "vsStandard": "No drug is approved for this disease. Inaxaplin cut urine protein by 47.6% in 13 patients with FSGS and is years ahead. Both look weaker in diabetes. No direct comparison exists.",
+  "mechanism": "Two APOL1 risk variants cause the disease, which is strong human genetic support, and a second drug on the target lowers urine protein. That this protects the kidney is not yet proven.",
+  "path": "Final Phase 2 data early in 2027; a pivotal trial from the first half of 2027 if regulators agree; launch about mid-2032 on my dates.",
+  "risk": "The first 12 patients may flatter the drug, and a rival may be approved before the pivotal trial is full.",
+  "provesIt": {
+   "event": "Final HORIZON data (guided early 2027)",
+   "date": "2027-03-31"
+  }
+ }
+}

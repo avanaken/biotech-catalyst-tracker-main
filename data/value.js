@@ -13329,7 +13329,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/cort/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17538,7 +17538,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/ghrs/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -17819,7 +17819,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/maze/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18428,7 +18428,7 @@ window.BT.value = {
      "url": "https://www.businesswire.com/news/home/20260330204835/en"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18505,7 +18505,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/sepn/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -18858,7 +18858,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/lgnd/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -19876,7 +19876,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/elvn/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
@@ -20743,7 +20743,7 @@ window.BT.value = {
      "url": "https://stockanalysis.com/stocks/eras/statistics/"
     }
    ],
-   "deep": false,
+   "deep": true,
    "triage": null,
    "priceDate": null,
    "addedOn": null
