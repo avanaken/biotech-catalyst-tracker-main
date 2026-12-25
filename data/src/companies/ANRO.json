@@ -1,0 +1,707 @@
+{
+ "ticker": "ANRO",
+ "name": "Alto Neuroscience, Inc.",
+ "exchange": "NYSE",
+ "hq": "Mountain View, California",
+ "website": "https://www.altoneuroscience.com",
+ "status": "independent",
+ "statusNote": "Independent. The SEC filing list, read on 24 Dec 2026, shows no merger, tender offer or strategic review; the last filing of substance is the third-quarter report of 10 Nov 2026. The two December releases were not filed with the SEC. A securities class action over earlier statements is open: the second complaint was dismissed on 7 Aug 2026 with leave to amend, and a motion to dismiss the third is pending. No liability is recorded.",
+ "profile": "clinical_stage",
+ "oneLiner": "Alto Neuroscience develops drugs for depression. Its lead, ALTO-207, joins two old generic medicines, pramipexole and ondansetron, in one tablet for treatment-resistant depression; two other drugs are tested in patients picked by a brain or memory marker.",
+ "whyOnList": "Added on request on 24 Dec 2026. At $34.23 the market value is $1,637M with pre-funded warrants ($1,815M on diluted shares). Add $16.3M of debt, take off $319.8M of cash, and the market pays $1,511M for the drugs. The model gives ALTO-207 -$27.8M, ALTO-300 $6.2M and ALTO-100 -$2.5M after their trial costs, so the shares come to $5.27 (-85%), against $5.72 of net cash, and $2.35 (-93%) after about $312M of other spending and a $285M share sale. ALTO-207 rests on good outside evidence for pramipexole alone and on one 32-patient trial of its own. Both ingredients cost pennies as generics, and the granted patents end in 2038.",
+ "therapeuticAreas": [
+  "Psychiatry",
+  "Treatment-resistant depression",
+  "Major depressive disorder",
+  "Bipolar depression"
+ ],
+ "market": {
+  "price": 34.23,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1637.3,
+  "sharesBasicM": 47.83,
+  "sharesDilutedM": 53.02,
+  "sharesNote": "Basic 47.83M: 40,110,620 common shares at 5 Nov 2026 (cover of the third-quarter 10-Q) plus 7,722,251 pre-funded warrants at $0.0001 (4,622,251 from October 2025 and 3,100,000 from March 2026), counted as shares. Common shares alone are worth $1,373M. Diluted 53.02M at $34.23, treasury-stock method: 6,106,000 options at an average $8.03 (30 Sep 2026) add 4.674M; 145,000 options granted later at $22.70 and $32.53 add 0.022M; the K2 warrant (35,773 at $3.71) adds 0.032M; the $1.0M of K2 loan that converts at $10.49 (95,329 shares) adds 0.066M, with the loan itself left in debt. The 397,164 vested performance awards are options too, but their exercise price was not found, so all of them are counted, the cautious reading. Options exercised between 30 Sep and 5 Nov may be counted twice (common shares rose 135,600). Left out: 168,363 warrants that K2 gets only if more is lent; the Wellcome grant's right to convert, which is in debt at fair value; and up to 5,387,353 shares that Chase could take in place of cash milestones, which are charged as cash.",
+  "cashUSDm": 319.8,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $319.344M plus $0.500M of restricted cash at 30 Sep 2026: $319.844M. No other securities are held. The three share sales since October 2025 ($49.7M, $114.8M and $94.6M net) all closed before that date and are in it. No financing since was found in the filing list. Cash used since is not deducted, as in every record.",
+  "debtUSDm": 16.3,
+  "debtNote": "Loan from K2 HealthVentures: $12.0M of principal, due by 1 Jan 2029 (carried at $13.481M), plus $1.815M of exit fees payable on top of it. Wellcome Trust convertible grant: $2.0M drawn, entered at its $2.5M fair value. Total $16.3M. Left out: operating leases of $2.040M and a new lease of about $2.3M, which are running costs; the $3.0M second half of a retention award due in August 2027; and the $69.5M that could still be owed to Chase, which is charged to ALTO-207.",
+  "quarterlyOpexUSDm": 27.2,
+  "runwayGuidance": "10 Nov 2026: cash is expected to fund planned operations \"through 2030\". The 10-Q itself promises at least twelve months. No budget by drug is published.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 47,
+  "analystRatingSummary": "Secondary source, search extract: three recent targets average $47.33, range $37 (11 Nov 2026) to $60 (19 Oct 2026). Older pages show averages of $23 to $31 over 11 analysts. The tracker's data service has consensus sales of $95M in 2028, $536M in 2030 and $1,271M in 2032; sales in 2028 do not fit the trial dates."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "None. No partner owes the company anything and no licence out was found. Tax losses at 31 Dec 2025 are $78.5M federal, $33.6M state and $3.2M foreign, with $6.6M of tax credits (10-K structured data), under a full valuation allowance; they are reported and not valued. The company pays no tax today; the engine taxes profits at 21%. ALTO-101, ALTO-203, ALTO-202 and ALTO-208 carry no value here.",
+ "thesis": {
+  "bull": [
+   "An independent UK trial (PAX-D, 150 patients) found that adding generic pramipexole to an antidepressant cut depression scores by 3.91 points more than placebo at week 12 (p<0.0001), a large effect in patients who had not responded to treatment.",
+   "ALTO-207 is meant to solve the reason pramipexole is little used: nausea and slow dose increases. In healthy volunteers both ondansetron doses cut nausea. In the running trial about 92% of those who finished the dose increase reached the top dose.",
+   "A daily pill for treatment-resistant depression would need no clinic visit, unlike Spravato and the psychedelics.",
+   "$319.8M of cash, guided to last through 2030, past the results of both main ALTO-207 trials on this record's dates.",
+   "Three Phase 2b results are due in 2027."
+  ],
+  "bear": [
+   "ALTO-207 itself has been tested for effect in 32 patients at one site, in a trial that left out patients who had failed two or more antidepressants: the group it is now meant for.",
+   "Both ingredients are generics. The separate tablets cost about $140 a year, and the best evidence is for generic pramipexole itself.",
+   "The granted patents end in 2038, about seven years after a launch. The \"mid-2040s\" that the company cites rests on applications not yet granted.",
+   "The marker approach has not worked so far: ALTO-100 missed in depression in the very group the marker picked, and ALTO-101 missed in schizophrenia.",
+   "Even with all three drugs certain to be approved, and the later trials of ALTO-300 and ALTO-100 paid for, the model gives $8.70 a share."
+  ],
+  "keyDebate": "Is ALTO-207 the next Auvelity, two old drugs in one pill now selling at a rate of about $830M a year, or a costly version of two cheap tablets? The model takes 28% odds and $550M of peak sales. The price needs about $10,950M at the same odds, or about $3,150M with approval certain."
+ },
+ "catalysts": [
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate, from last year's date)",
+   "certainty": "estimated",
+   "event": "Results for 2026 and the 10-K: trial budgets, the PACE-1 enrolment pace, how long the cash lasts",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "PACE-1 more than half enrolled, and the runway still through 2030 with PACE-2 and PACE-3 in it.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000002/alto-20251231.htm"
+  },
+  {
+   "date": "2027-03-31",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "Early 2027 (guided)",
+   "certainty": "guided",
+   "event": "First patient in PACE-2, the Phase 3 trial of ALTO-207 as an add-on in treatment-resistant depression (about 357 adults)",
+   "assetId": "alto-207-treatment-resistant-depression",
+   "type": "Trial start",
+   "importance": "medium",
+   "posPct": 85,
+   "winLooksLike": "The trial appears on the registry with the announced size and a completion date in 2028 or early 2029.",
+   "sourceUrl": "https://finviz.com/news/432165/"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided)",
+   "certainty": "guided",
+   "event": "ALTO-300 (agomelatine) Phase 2b topline as an add-on in major depression, in about 200 patients picked by a brain-wave marker",
+   "assetId": "alto-300-major-depression",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 40,
+   "winLooksLike": "A clear gain over placebo at week 6 on the MADRS in marker-positive patients, of three points or more, with clean liver tests. It would be the first win for the marker approach in a controlled trial.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000030/exhibit991-earningsrelease.htm"
+  },
+  {
+   "date": "2027-07-04",
+   "windowEnd": "2027-07-04",
+   "dateLabel": "4 Jul 2027 target date (trade press)",
+   "certainty": "guided",
+   "event": "Rival: FDA decision on Compass's COMP360 psilocybin in treatment-resistant depression",
+   "assetId": "alto-207-treatment-resistant-depression",
+   "type": "Competitor decision",
+   "importance": "low",
+   "posPct": 80,
+   "winLooksLike": "For Alto, approval shows an open door for this use, though it adds a rival about three years earlier.",
+   "sourceUrl": "https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression"
+  },
+  {
+   "date": "2027-07-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Mid-2027 (guided); the registry gives September 2027 for the last main measurement",
+   "certainty": "guided",
+   "event": "ALTO-100 Phase 2b topline as an add-on in bipolar depression (about 200 patients)",
+   "assetId": "alto-100-bipolar-depression",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 22,
+   "winLooksLike": "A significant gain on the MADRS at week 6 in the patients picked by the memory marker.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06656416"
+  },
+  {
+   "date": "2027-09-30",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided, if the FDA agrees)",
+   "certainty": "guided",
+   "event": "PACE-3, a Phase 3 trial of ALTO-207 used alone in treatment-resistant depression, to start",
+   "assetId": "alto-207-treatment-resistant-depression",
+   "type": "Trial start",
+   "importance": "low",
+   "posPct": 60,
+   "winLooksLike": "The FDA accepts the design and a win would count as one of the two trials needed.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000030/exhibit991-earningsrelease.htm"
+  },
+  {
+   "date": "2027-12-15",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (guided); November 2027 for the last main measurement on the registry, so late in the window",
+   "certainty": "guided",
+   "event": "PACE-1 Phase 2b topline: ALTO-207 as an add-on in treatment-resistant depression (178 patients)",
+   "assetId": "alto-207-treatment-resistant-depression",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 55,
+   "winLooksLike": "A gain on the MADRS at week 8 of about four points or more over placebo, with few patients stopping for nausea and no impulse-control problems.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07553637"
+  }
+ ],
+ "assets": [
+  {
+   "id": "alto-207-treatment-resistant-depression",
+   "drug": "pramipexole with ondansetron, one modified-release tablet (ALTO-207)",
+   "brand": "",
+   "codes": "ALTO-207; formerly CTC-501; trials PACE-1, PACE-2, PACE-3",
+   "indication": "Treatment-resistant depression (TRD) in adults",
+   "modality": "small molecule",
+   "target": "Dopamine D3 and D2 receptors (pramipexole); serotonin 5-HT3 receptor (ondansetron)",
+   "mechanism": "Pramipexole, a Parkinson's drug, acts on the brain's reward system. Ondansetron, a nausea drug, is added so that patients can reach a higher pramipexole dose faster.",
+   "stage": "Phase 2",
+   "stageDetail": "PACE-1 (NCT07553637), a Phase 2b trial in 178 adults who failed two to five antidepressants, is recruiting: started 20 May 2026 by the registry, last main measurement November 2027, topline guided for the second half of 2027. PACE-2, a Phase 3 trial in about 357 adults, is planned to start in early 2027 and is not yet on the registry. The company calls the plan aligned with the FDA; what it has is written responses to a meeting request, which do not bind the agency, and its release says that the FDA may still ask for changes or more data. The line stays at Phase 2 until PACE-2 starts. PACE-3, use without another antidepressant, is planned for the second half of 2027.",
+   "designations": "None found.",
+   "rights": "Owned outright, bought from Chase Therapeutics in May 2025 for $1.75M and $1.2M of expenses. Up to $71.5M of milestones in total; $2.0M was paid in May 2026 when the Phase 2b trial began, so up to $69.5M is still owed. $41.0M of the total depends on sales. From the second milestone Chase can choose shares. No royalty was seen in the contract, but the milestone events and amounts are blacked out, so whether the start of PACE-2 triggers a payment is not known. If dates are missed, Alto must prepay part or return the drug.",
+   "econType": "owned",
+   "netMarginPct": 42,
+   "econNote": "My estimate; no price, cost of goods or launch budget is public. At $550M of sales: 100 less 5 for making the tablet, 34 for selling (about $187M a year), 8 for medical and safety work, 9 for overhead and 2 for the sales milestones owed to Chase = 42. The tracker uses 47% for Auvelity at $2,300M after a 3% royalty and 40% for Helus's drug at $750M. At 35%: $5.02 a share; at 50%: $5.56.",
+   "peakSalesUSDm": 550,
+   "peakSalesBasis": "My estimate: patients, times a share, times a net price; US only. Pool: 2.8 million US adults with TRD among 8.9 million treated with drugs for depression (2021 study). The company says about 7 million and the tracker's Compass and GH Research records use Compass's 4 million. Share: about 5.5% of the 2.8 million, about 154,000 patient-years, would be given this pair in some form. About half of them would get the two generics as separate tablets, by the doctor's choice or the payer's rule. The first draft took a third. The second check takes half: both parts are old prescription generics at about 2% of this price, the best trial used generic pramipexole, and a payer can ask for the cheap tablets first. That leaves 2.75%, about 77,000 patient-years (1.9% of the 4 million). Check: Auvelity, also two known drugs in one tablet, has about 100,000 patient-years of use today, four years after launch, in all depression (302,000 prescriptions in Q3 2026). The tracker gives COMP360 50,000 patients a year and GH001 35,000 in TRD; a pill can reach more than a supervised session. Net price: $7,000 a year, about 15% below Auvelity's roughly $8,200 ($207.6M over 302,000 prescriptions is about $687 each). The discount is for substitution: pharmacies pay about 6 cents for a pramipexole tablet and 10 cents for an 8 mg ondansetron tablet, so a day's separate pills cost under 40 cents, about $140 a year (January 2026 price file; my arithmetic at 3 and 2 tablets a day), against about $1,190 for 30 days of Auvelity at pharmacy cost. The case for paying: one modified-release tablet, a tested dose schedule and a label for depression, which generic pramipexole lacks. 77,000 x $7,000 = $539M; $550M is entered. It covers use with and without another antidepressant, so PACE-3 adds cost here but no separate line. No sales abroad are counted: PAX-D was a British trial of the generic, and European payers would point to it. At the first draft's $700M: $5.69 a share; at half: $4.51; at twice: $6.80. Consensus for the whole company in 2032 is $1,271M (data service).",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.25,
+   "yearsToPeak": 6,
+   "loeYear": 2038.3,
+   "loeBasis": "The two granted US patents, on the combination (12,827,989, granted 15 Dec 2026) and on the method of use (12,521,374, January 2026), are expected to end in 2038, by the company's release. Google Patents gives 23 Apr 2038 for the combination patent, 20 years from its filing of 23 Apr 2018, so 2038.3 is entered; the first draft had mid-2038 because the month was not known ($5.32 a share). The method patent carries the same title. Its own end date, and whether its term was lengthened for delay at the patent office, were not found. The combination patent is said to cover the pair without limit to form or use, which is strong, but it is an old drug pair and the patent is untested. Applications on the tablet, dosing and use would run to 2046 and 2047 if granted. They are not counted, as the Compass and GH Research records do not count pending patents. The 10-K gives 2038 for the formulation and 2046 for use in depression; the December release is later and is used. As a new use of known drugs it would get three years of regulatory exclusivity, to about 2034 (my reading), and probably no patent extension, because both ingredients were approved long ago. Ending at the start of 2038: $5.20 a share; in 2044: $6.30; in mid-2046: $6.58. Launch: the first-quarter release of 13 May 2026 said that the cash would support planned operations through 2029, including a possible filing for approval of ALTO-207, so the company's own plan has a filing by the end of 2029. By the release of 10 Dec 2026 PACE-1 had enrolled 42 of its 178 patients, about six months after it began. PACE-2, at a faster pace, would give results in early 2029, a filing late that year and, after a ten-month review, approval in the autumn of 2030: the first draft entered 2030.75. The second check adds half a year, to 2031.25. The company's two other Phase 2b trials each slipped by half a year or more in 2026, PACE-2 is not yet on the registry, and PACE-1 must enrol about twice as fast as it has so far to finish on the registry's date (my arithmetic). If the FDA did not count PACE-1 as one of the two trials it needs, another trial would have to supply it and the launch would move back by a year or more; a year later gives $4.99 a share. No date for the PACE-2 result or the filing has been given.",
+   "remainingDevCostUSDm": 195,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 55,
+   "posApprovalPct": 28,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: about 25%, and 13% in the tracker's psychiatry records. Built in three steps. (1) PACE-1 wins: 55%. For: PAX-D, an independent double-blind trial of pramipexole added to an antidepressant in 150 patients with resistant depression, gained 3.91 points on a self-rated scale at week 12 (p<0.0001); a second trial, in 85 patients with loss of pleasure, also won; ALTO-207 at 3.2 mg gives about the exposure of 4.5 mg of pramipexole. Against: this evidence is for pramipexole alone, over 12 weeks and not 8, on another scale. ALTO-207's own evidence is one trial of 32 patients at one site, whose main goal was dose and tolerability. It gained 8.2 points on the MADRS (p=0.025), more than twice what the COMP360 Phase 3 trials showed, and small-trial effects shrink. The registry text calls it single-blind with raters unaware, though its masking field says double. It excluded people who had failed two or more antidepressants, took patients off their antidepressants and used separate quick-release drugs. The company's own last controlled trial in depression, of ALTO-100, showed no effect, and in 2026 it tightened its checks on patients and sites. The first draft had 60%. (2) PACE-2 wins after that, with PACE-1 or another trial as the second that the FDA needs: 68%. (3) Approval: 75% (first draft 81%). The FDA's advice does not bind it. Each ingredient must be shown to contribute, and PACE-2 has no group on pramipexole alone, so that proof would rest on a study in healthy volunteers (my reading). Long-term safety must be shown (impulse control, sleep attacks, heart rhythm). 55% x 68% x 75% = 28%. The second check cut this from 33% so that it fits the tracker's other depression records. COMP360, filed after two Phase 3 wins, has 80%; DT120 has 68% and HLP003 55%, each with one pivotal win; GH001 has 30%, with a blinded Phase 2b win of its own in resistant depression. ALTO-207 has no controlled win of its own in these patients, so it belongs below GH001. It stays far above the 13% of a psychiatry drug with no controlled evidence, because its active ingredient has won two independent trials. Neither the substitution risk nor the need for money is in the odds. At the first draft's 33%: $5.36 a share; at two thirds of the entered odds (19%): $5.12; at 45%: $5.56; certain: $8.38. If PACE-1 wins the model value becomes $5.70; if it misses, $4.75; if the drug fails only after all its cost is spent, $2.92.",
+   "keyTrial": "PACE-1 (NCT07553637): Phase 2b, quadruple-masked, 178 adults aged 18 to 75 in the US and UK who failed two to five antidepressants, on ALTO-207 (up to 3.2 mg with 15 mg a day) or placebo, 1:1, on top of their antidepressant. Main goal: change in the MADRS depression score at week 8.",
+   "efficacy": "ALTO-207 itself: Phase 2a, 32 patients, mean pramipexole dose 4.1 mg a day: 8.2 points better than placebo on the MADRS at week 8 (p=0.025). The 10-K and the registry give dose and tolerability as the main goal; the December release says that it met its main and secondary goals on the MADRS. Pramipexole alone: PAX-D, 150 patients, 3.91 points better on the QIDS self-rated scale at week 12 (95% CI 2.45 to 5.37); Lund, 85 patients, 4.04 points better on a pleasure scale at week 9 (p=0.006).",
+   "safety": "PACE-1 so far, both arms pooled and blinded: 42 enrolled, 36 through the dose increase, one (2.4%) stopped for a side effect, no serious events, no heart-rhythm or impulse-control problem. That says nothing about effect. In PAX-D 20% stopped pramipexole for side effects against 5% on placebo, mainly nausea, headache and sleep trouble. In healthy volunteers ondansetron cut nausea at both doses; the size was not given.",
+   "evidenceGaps": "Any controlled result of the new tablet in patients; any ALTO-207 data in people with resistant depression; a comparison with pramipexole alone; the price; the milestones owed and their triggers; the date of the PACE-2 result.",
+   "nextCatalyst": "PACE-2 starts in early 2027 (guided); PACE-1 topline in the second half of 2027, probably at the very end.",
+   "competition": "Generic pramipexole and ondansetron taken separately. Spravato (Johnson & Johnson), the main brand in TRD, about $624M in Q3 2026 (secondary source). Auvelity (Axsome), $207.6M in Q3 2026. Add-on antipsychotics, among them Caplyta. In trials: COMP360 (Compass; FDA date 4 Jul 2027 by trade press), 3.6 to 3.8 points in two Phase 3 trials; GH001 (GH Research); azetukalner (Xenon), which won its second Phase 3 in depression on 16 Dec 2026; osavampator (Neurocrine), Phase 3 results in the second half of 2027 (search extract). Navacaprant (Neumora) failed two Phase 3 trials in 2026 (search extract).",
+   "categoryName": "Treatment-resistant depression",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Spravato esketamine (Johnson & Johnson), COMP360 psilocybin (Compass Pathways), GH001 inhaled mebufotenin (GH Research), BPL-003 intranasal mebufotenin (Eli Lilly), Auvelity dextromethorphan-bupropion (Axsome), azetukalner (Xenon), osavampator (Neurocrine)",
+   "risks": [
+    "PACE-1 or PACE-2 misses: the drug has 32 patients of its own evidence",
+    "Payers and doctors use the two generics as separate tablets",
+    "Pending patents are not granted and protection ends in 2038",
+    "The FDA asks for proof that ondansetron adds to pramipexole, or for another trial",
+    "Impulse-control or sleep problems of dopamine drugs show up in larger trials",
+    "A milestone to Chase falls due earlier than assumed"
+   ],
+   "sources": [
+    {
+     "name": "Alto Neuroscience Form 10-Q, quarter to 30 Sep 2026",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000031/alto-20260930.htm"
+    },
+    {
+     "name": "Alto Neuroscience Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000030/exhibit991-earningsrelease.htm"
+    },
+    {
+     "name": "Alto Neuroscience Q1 2026 results release: both Phase 2b readouts moved back",
+     "date": "2026.05.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000011/exhibit991-earningsrelease.htm"
+    },
+    {
+     "name": "Alto Neuroscience Form 10-K for 2025",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000002/alto-20251231.htm"
+    },
+    {
+     "name": "Alto release: FDA written responses, PACE-2 plan, Phase 1 data (Finviz repost)",
+     "date": "2026.12.10",
+     "url": "https://finviz.com/news/432165/"
+    },
+    {
+     "name": "Alto release: US patent on the ALTO-207 combination (Finviz repost)",
+     "date": "2026.12.16",
+     "url": "https://finviz.com/news/434178/"
+    },
+    {
+     "name": "Google Patents: US 12,827,989 B2, Combination therapy for a dopamine agonist (expected end 23 Apr 2038)",
+     "date": "2026.12.24",
+     "url": "https://patents.google.com/patent/US12827989B2/en"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07553637 (PACE-1, ALTO-207)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07553637"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT03642964 (ALTO-207 Phase 2a, run by Chase)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT03642964"
+    },
+    {
+     "name": "Lancet Psychiatry 2025: pramipexole added to antidepressants in resistant depression, PAX-D (PubMed 40602411)",
+     "date": "2025.06.29",
+     "url": "https://doi.org/10.1016/S2215-0366(25)00194-4"
+    },
+    {
+     "name": "Nature Medicine 2026: pramipexole for anhedonic depression (PubMed 42286321)",
+     "date": "2026.06.12",
+     "url": "https://doi.org/10.1038/s41591-026-04465-9"
+    },
+    {
+     "name": "Journal of Clinical Psychiatry 2021: US treatment-resistant depression, 2.8M (PubMed 33989464)",
+     "date": "2021.03.16",
+     "url": "https://doi.org/10.4088/JCP.20m13699"
+    },
+    {
+     "name": "Medicaid NADAC pharmacy acquisition cost, 2026 file: January 2026 entries",
+     "date": "2026.01.07",
+     "url": "https://data.medicaid.gov/"
+    },
+    {
+     "name": "Axsome Q3 2026 results release (Auvelity)",
+     "date": "2026.11.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
+    },
+    {
+     "name": "Form 8-K: purchase of ALTO-207 from Chase Therapeutics",
+     "date": "2025.06.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948025000048/alto-20250531.htm"
+    },
+    {
+     "name": "Asset purchase agreement with Chase Therapeutics (redacted)",
+     "date": "2025.08.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948025000076/exhibit101-assetpurchaseag.htm"
+    },
+    {
+     "name": "Psychiatric Times: FDA accepts the COMP360 application, target date 4 Jul 2027 (trade press)",
+     "date": "2026.12.23",
+     "url": "https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression"
+    }
+   ]
+  },
+  {
+   "id": "alto-300-major-depression",
+   "drug": "agomelatine 25 mg (ALTO-300)",
+   "brand": "",
+   "codes": "ALTO-300",
+   "indication": "Major depressive disorder in adults with a brain-wave (EEG) marker, as an add-on",
+   "modality": "small molecule",
+   "target": "Melatonin MT1 and MT2 receptors (agonist); serotonin 5-HT2C receptor (antagonist)",
+   "mechanism": "Agomelatine acts on melatonin and serotonin receptors. It has been sold for depression in Europe and Australia for years and was never approved in the US. Alto adds an EEG test to pick patients.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2b (NCT05922878) recruiting: about 320 patients in all, about 200 of them marker-positive, topline guided for the first half of 2027. It was due in mid-2026; stricter checks on patients and sites delayed it, and 13% of patients were screened out by the new review. The registry still gives December 2026 for the last main measurement. An interim look at 87 marker-positive patients in February 2025 was called favourable and the target was raised from 150 to about 200; no effect size was given.",
+   "designations": "None found.",
+   "rights": "No licence or licensor for agomelatine is listed in the 10-K sections read, and how Alto got the rights was not found. The molecule comes from Servier, and Novartis once ran a US Phase 3 programme and stopped. I assume nothing is owed for the molecule, because it is old and Alto claims only the use with the EEG test. One point of margin is set aside for the very low royalty to Stanford on the marker platform.",
+   "econType": "owned",
+   "netMarginPct": 36,
+   "econNote": "My estimate: 100 less 5 for making the drug, 36 for selling, 9 for medical and safety work with liver tests, 6 for supporting the EEG test, 7 for overhead and 1 for Stanford = 36. The 10-K says that payment for the EEG may be separate from the drug's. If a partner paid for the Phase 3 trials, Alto would keep a royalty and not this margin: at 12% of sales the line would be worth $0.1M.",
+   "peakSalesUSDm": 300,
+   "peakSalesBasis": "My estimate, US only. Of 8.9 million adults treated with drugs for depression, about half respond poorly enough to need an add-on (my estimate): 4.5 million. The label would cover only patients with the marker: about half (the company's estimate; 55 of 105 in its own analysis), 2.2 million. 2% of those, about 43,000 patient-years, at $7,000 net = $300M. The share is low because every patient needs an EEG and liver tests, and generic and branded add-ons are easier. The first-pass row had $1,500M. At $600M: $5.44 a share. Overlap with ALTO-207 is small: this pool leaves the resistant patients mostly to that drug, and the two shares together are about 140,000 patient-years.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044,
+   "loeBasis": "US patent 12,226,375, on treating depression with agomelatine in patients picked by EEG, runs to 2044 (10-K; the number is from a search extract). No patent on the molecule was found. A copy would have to carry the same label, EEG included, so the use patent should bind; it is untested. As a drug never approved in the US it could also get five years as a new active ingredient, to about 2037 (my reading, not a company statement): ending there gives $5.17 a share. Launch, if a Phase 3 programme follows: trials from 2028 to early 2031, then a full new-drug review: 2032.5. The first-pass row's 2030 does not fit a Phase 2b result in 2027.",
+   "remainingDevCostUSDm": 10,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 40,
+   "posApprovalPct": 5,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: about 25%; the tracker's psychiatry records start at 13%. Four steps. (1) The Phase 2b wins in marker-positive patients: 40%. For: agomelatine is an approved antidepressant abroad, and the interim look did not stop the trial. Against: the open-label Phase 2a had no placebo group, and its response rates (58% of 55 marker-positive patients against 34% of 50 without the marker at week 6) cannot separate drug from placebo response; the company's other marker-picked trial in depression, ALTO-100, showed no effect in its marker group; Novartis gave up on the US. (2) A Phase 3 programme follows: 35% (my estimate; the second check added this step). None has been announced. On this record's sales two Phase 3 trials would cost more than the drug could earn even after a win, so they would take a partner or proof of a larger market. (3) Two Phase 3 trials win: 42%. (4) Approval with the EEG test and the liver warnings: 78%. Together 5%. The line charges only the $10M left on the trial now running, and the odds carry the chance that the larger trials never follow. That is the treatment the tracker's Protara and Alumis records give a trial that a company has not committed to. On these inputs the line is worth $6.2M, little either way. The first draft charged the Phase 3 programme too ($180M in all) at 13% odds. Entered that way the line is worth -$44.1M, and -$41.3M even after a win in the Phase 2b: it charged for trials that, on its own figures, would not then be run. If the company commits to Phase 3, the cost and the odds must be entered again. With approval certain and that cost charged the shares are worth $6.16. Without the line: $5.15 a share.",
+   "keyTrial": "Phase 2b (NCT05922878): placebo-controlled, agomelatine 25 mg added to an antidepressant for six weeks; about 320 patients. Main goal: change in the MADRS score in a group defined beforehand by the EEG marker.",
+   "efficacy": "Phase 2a, open label, no placebo: response in 55 marker-positive against 50 marker-negative patients was 47% against 28% at week 4, 58% against 34% at week 6 and 62% against 48% at week 8.",
+   "safety": "No liver enzyme rise above three times normal in the Phase 2a. In older programmes liver enzyme rises, which reversed, were more common at 50 mg than at 25 mg (10-K).",
+   "evidenceGaps": "Any placebo-controlled result with the marker; the size of the interim effect; why Novartis stopped; the rights to agomelatine; who pays for the EEG.",
+   "nextCatalyst": "Phase 2b topline in the first half of 2027 (guided).",
+   "competition": "Generic add-ons (aripiprazole, bupropion), Rexulti, Vraylar, Caplyta and Auvelity; in trials, seltorexant (Johnson & Johnson), osavampator (Neurocrine) and azetukalner (Xenon). None needs an EEG.",
+   "categoryName": "Major depressive disorder",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Auvelity dextromethorphan-bupropion (Axsome), Caplyta lumateperone (Johnson & Johnson), Rexulti brexpiprazole (Otsuka/Lundbeck), osavampator (Neurocrine), seltorexant (Johnson & Johnson), azetukalner (Xenon)",
+   "risks": [
+    "The marker does not separate responders, as with ALTO-100",
+    "High placebo response",
+    "Liver safety on a US label",
+    "Doctors do not order the EEG",
+    "No money or partner for Phase 3"
+   ],
+   "sources": [
+    {
+     "name": "Alto Neuroscience Form 10-Q, quarter to 30 Sep 2026",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000031/alto-20260930.htm"
+    },
+    {
+     "name": "Alto Neuroscience Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000030/exhibit991-earningsrelease.htm"
+    },
+    {
+     "name": "Alto Neuroscience Q1 2026 results release: both Phase 2b readouts moved back",
+     "date": "2026.05.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000011/exhibit991-earningsrelease.htm"
+    },
+    {
+     "name": "Alto Neuroscience Form 10-K for 2025",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000002/alto-20251231.htm"
+    },
+    {
+     "name": "Alto release: ALTO-300 interim analysis (BioSpace repost)",
+     "date": "2025.02.13",
+     "url": "https://www.biospace.com/press-releases/alto-neuroscience-announces-favorable-outcome-from-interim-analysis-of-alto-300-phase-2b-major-depressive-disorder-trial"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05922878 (ALTO-300 Phase 2b)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT05922878"
+    },
+    {
+     "name": "Journal of Clinical Psychiatry 2021: US treatment-resistant depression, 2.8M (PubMed 33989464)",
+     "date": "2021.03.16",
+     "url": "https://doi.org/10.4088/JCP.20m13699"
+    },
+    {
+     "name": "NIMH: major depression statistics",
+     "date": "2026.12.24",
+     "url": "https://www.nimh.nih.gov/health/statistics/major-depression"
+    }
+   ]
+  },
+  {
+   "id": "alto-100-bipolar-depression",
+   "drug": "ALTO-100",
+   "brand": "",
+   "codes": "ALTO-100",
+   "indication": "Bipolar depression in adults with a memory-based marker, as an add-on",
+   "modality": "small molecule",
+   "target": "Thought to increase the brain's plasticity; exact target not settled",
+   "mechanism": "A pill thought to help nerve cells form connections. Alto gives it to patients picked by a test of verbal memory.",
+   "stage": "Phase 2",
+   "stageDetail": "Phase 2b (NCT06656416) recruiting about 200 patients, 40 mg twice a day on top of a mood stabiliser or antipsychotic. Topline guided for mid-2027 (moved in May 2026 from the second half of 2026); the registry gives September 2027 for the last main measurement. The Phase 2b in major depression missed in October 2024, in the marker group it was planned for.",
+   "designations": "None found.",
+   "rights": "Owned, with small payments left: up to $4.5M to Palisade, one payment of several million dollars and a possible low royalty to Dow at first US sale. Wellcome funds part of the trial through a convertible grant ($2.0M drawn of up to about $11.7M).",
+   "econType": "owned",
+   "netMarginPct": 36,
+   "econNote": "My estimate, the same build as ALTO-300: 36%, with the memory test in place of the EEG and the payments to Palisade and Dow in place of Stanford.",
+   "peakSalesUSDm": 150,
+   "peakSalesBasis": "My estimate and the weakest market figure in the record. NIMH puts bipolar disorder at 2.8% of US adults in a year, about 7 million. The tracker's LB Pharmaceuticals record assumes 2.5 million take medicine for it; no sourced count was found. If half have the marker (my assumption; the share is not published), 1.25 million remain. 1.2% of them, about 15,000 patient-years, at $10,000 net = $150M. That is half of the $300M that record gives LB-102 in the same use, because the label would be limited to patients with the marker. At twice: $5.28 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2033,
+   "yearsToPeak": 6,
+   "loeYear": 2038,
+   "loeBasis": "The patent on the molecule has expired. Granted patents on how it is made end in 2029 and 2030, and use patents to 2042 and 2043 are only applied for, so they are not counted. That leaves five years as a new active ingredient (my reading): 2038. With a use patent to 2043: $5.29 a share. Launch, if a pivotal programme follows: trials from 2028 to 2031, then filing and review: 2033.",
+   "remainingDevCostUSDm": 12,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 22,
+   "posApprovalPct": 2,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: about 25%, 13% in psychiatry. Cut in the open for the miss. In major depression, 97 marker-positive patients on ALTO-100 against 99 on placebo showed an effect size of 0.05: nothing. The company blames missed doses (56% took the drug as measured in blood when it was used alone) and points to 61 patients who took it as an add-on, with an effect size of 0.47 that was not significant (p=0.09). In the bipolar trial 96% of early blood samples were positive. (1) The trial wins: 22%. (2) A pivotal programme follows: 35% (my estimate; the second check added this step). None has been announced, and on this record's sales it would cost more than the drug could earn. (3) It wins: 37%. (4) Approval: 75%. Together 2%. Only the $12M left on the running trial is charged, as for ALTO-300. On these inputs the line is worth -$2.5M. With the later programme charged too ($95M in all) at 6% odds, as in the first draft, it is worth -$26.7M, and -$37.9M even after a win. Without the line the value is $5.32 a share.",
+   "keyTrial": "Phase 2b (NCT06656416): placebo-controlled, about 200 adults with bipolar depression; main goal the MADRS score at week 6 in a group defined beforehand by the memory marker.",
+   "efficacy": "None in bipolar depression. In major depression (301 enrolled) the planned comparison in the marker group was not met: effect size 0.05, p>0.1.",
+   "safety": "No safety result from the bipolar trial has been published. Details of the earlier trial were not gathered for this record.",
+   "evidenceGaps": "Any positive controlled result; the share of bipolar patients with the marker; the number of treated patients; a price.",
+   "nextCatalyst": "Phase 2b topline, guided for mid-2027; the registry date points to the autumn.",
+   "competition": "Caplyta, Vraylar, generic quetiapine and lurasidone; in trials, LB-102 (LB Pharmaceuticals) and azetukalner (Xenon).",
+   "categoryName": "Bipolar depression",
+   "categoryArea": "Psychiatry",
+   "categoryComparators": "Caplyta lumateperone (Johnson & Johnson), Vraylar cariprazine (AbbVie), LB-102 (LB Pharmaceuticals), azetukalner (Xenon)",
+   "risks": [
+    "A second miss would end the drug",
+    "The marker has already failed once",
+    "No patent on the molecule",
+    "Another delay"
+   ],
+   "sources": [
+    {
+     "name": "Alto Neuroscience Form 10-Q, quarter to 30 Sep 2026",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000031/alto-20260930.htm"
+    },
+    {
+     "name": "Alto Neuroscience Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000030/exhibit991-earningsrelease.htm"
+    },
+    {
+     "name": "Alto Neuroscience Q1 2026 results release: both Phase 2b readouts moved back",
+     "date": "2026.05.13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000011/exhibit991-earningsrelease.htm"
+    },
+    {
+     "name": "Alto Neuroscience Form 10-K for 2025",
+     "date": "2026.03.16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000002/alto-20251231.htm"
+    },
+    {
+     "name": "Alto release: Wellcome award for ALTO-100, with the drug and its memory test described (Nasdaq repost)",
+     "date": "2024.07.25",
+     "url": "https://www.nasdaq.com/press-release/alto-neuroscience-receives-funding-award-wellcome-trust-accelerate-development-alto"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06656416 (ALTO-100, bipolar depression)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06656416"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT05712187 (ALTO-100, major depression, missed)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT05712187"
+    },
+    {
+     "name": "NIMH: bipolar disorder statistics",
+     "date": "2026.12.24",
+     "url": "https://www.nimh.nih.gov/health/statistics/bipolar-disorder"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Alto Neuroscience Form 10-Q, quarter to 30 Sep 2026",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000031/alto-20260930.htm"
+  },
+  {
+   "name": "Alto Neuroscience Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000030/exhibit991-earningsrelease.htm"
+  },
+  {
+   "name": "Alto Neuroscience Q2 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.08.12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000022/exhibit991-earningsrelease.htm"
+  },
+  {
+   "name": "Alto Neuroscience Q1 2026 results release: both Phase 2b readouts moved back",
+   "date": "2026.05.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000011/exhibit991-earningsrelease.htm"
+  },
+  {
+   "name": "Alto Neuroscience Form 10-K for 2025",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000002/alto-20251231.htm"
+  },
+  {
+   "name": "Form 10-K for 2025, structured data: income taxes",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000002/R70.htm"
+  },
+  {
+   "name": "Form 8-K: purchase of ALTO-207 from Chase Therapeutics",
+   "date": "2025.06.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948025000048/alto-20250531.htm"
+  },
+  {
+   "name": "Asset purchase agreement with Chase Therapeutics (redacted)",
+   "date": "2025.08.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948025000076/exhibit101-assetpurchaseag.htm"
+  },
+  {
+   "name": "Prospectus supplement: July 2026 offering at $26.48",
+   "date": "2026.07.14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999480/000110465926083268/tm2620333-1_424b5.htm"
+  },
+  {
+   "name": "Form 8-K: March 2026 private placement at $20.00",
+   "date": "2026.03.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999480/000110465926027953/tm268876d1_8k.htm"
+  },
+  {
+   "name": "Form 8-K: $6.0M cash retention award",
+   "date": "2026.08.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999480/000199948026000024/alto-20260826.htm"
+  },
+  {
+   "name": "Alto release: FDA written responses, PACE-2 plan, Phase 1 data (Finviz repost)",
+   "date": "2026.12.10",
+   "url": "https://finviz.com/news/432165/"
+  },
+  {
+   "name": "Alto release: US patent on the ALTO-207 combination (Finviz repost)",
+   "date": "2026.12.16",
+   "url": "https://finviz.com/news/434178/"
+  },
+  {
+   "name": "Alto release: ALTO-101 Phase 2 topline (BioSpace repost)",
+   "date": "2026.04.02",
+   "url": "https://www.biospace.com/press-releases/alto-neuroscience-reports-topline-data-from-phase-2-proof-of-concept-study-of-alto-101-and-highlights-pipeline-advancements"
+  },
+  {
+   "name": "Alto release: ALTO-300 interim analysis (BioSpace repost)",
+   "date": "2025.02.13",
+   "url": "https://www.biospace.com/press-releases/alto-neuroscience-announces-favorable-outcome-from-interim-analysis-of-alto-300-phase-2b-major-depressive-disorder-trial"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07553637 (PACE-1, ALTO-207)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07553637"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT03642964 (ALTO-207 Phase 2a, run by Chase)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT03642964"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05922878 (ALTO-300 Phase 2b)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT05922878"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06656416 (ALTO-100, bipolar depression)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06656416"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT05712187 (ALTO-100, major depression, missed)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT05712187"
+  },
+  {
+   "name": "Lancet Psychiatry 2025: pramipexole added to antidepressants in resistant depression, PAX-D (PubMed 40602411)",
+   "date": "2025.06.29",
+   "url": "https://doi.org/10.1016/S2215-0366(25)00194-4"
+  },
+  {
+   "name": "Alto release: Wellcome award for ALTO-100, with the drug and its memory test described (Nasdaq repost)",
+   "date": "2024.07.25",
+   "url": "https://www.nasdaq.com/press-release/alto-neuroscience-receives-funding-award-wellcome-trust-accelerate-development-alto"
+  },
+  {
+   "name": "Nature Medicine 2026: pramipexole for anhedonic depression (PubMed 42286321)",
+   "date": "2026.06.12",
+   "url": "https://doi.org/10.1038/s41591-026-04465-9"
+  },
+  {
+   "name": "Journal of Clinical Psychiatry 2021: US treatment-resistant depression, 2.8M (PubMed 33989464)",
+   "date": "2021.03.16",
+   "url": "https://doi.org/10.4088/JCP.20m13699"
+  },
+  {
+   "name": "NIMH: major depression statistics",
+   "date": "2026.12.24",
+   "url": "https://www.nimh.nih.gov/health/statistics/major-depression"
+  },
+  {
+   "name": "NIMH: bipolar disorder statistics",
+   "date": "2026.12.24",
+   "url": "https://www.nimh.nih.gov/health/statistics/bipolar-disorder"
+  },
+  {
+   "name": "Medicaid NADAC pharmacy acquisition cost, 2026 file: January 2026 entries",
+   "date": "2026.01.07",
+   "url": "https://data.medicaid.gov/"
+  },
+  {
+   "name": "Axsome Q3 2026 results release (Auvelity)",
+   "date": "2026.11.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001579428/000119312526442628/axsm-ex99_1.htm"
+  },
+  {
+   "name": "Psychiatric Times: FDA accepts the COMP360 application, target date 4 Jul 2027 (trade press)",
+   "date": "2026.12.23",
+   "url": "https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression"
+  },
+  {
+   "name": "SEC filing list for Alto Neuroscience",
+   "date": "2026.12.24",
+   "url": "https://data.sec.gov/submissions/CIK0001999480.json"
+  },
+  {
+   "name": "Benzinga: analyst targets for ANRO (secondary, search extract)",
+   "date": "2026.11.11",
+   "url": "https://www.benzinga.com/quote/ANRO/analyst-ratings"
+  },
+  {
+   "name": "Google Patents: US 12,827,989 B2, Combination therapy for a dopamine agonist (expected end 23 Apr 2038)",
+   "date": "2026.12.24",
+   "url": "https://patents.google.com/patent/US12827989B2/en"
+  },
+  {
+   "name": "Yahoo Finance daily closes for ANRO (secondary source)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ANRO?range=1y&interval=1d"
+  }
+ ],
+ "researchNotes": "Researched on request on 24 Dec 2026 from two fact files compiled that day from SEC filings, ClinicalTrials.gov and PubMed, and a separate source check of the main figures. SEC pages were read through a page-fetch tool as extracts. Model check (valuation date 2026.9, discount rate 12%, tax 21%, price $34.23): ALTO-207 -$27.8M, ALTO-300 $6.2M, ALTO-100 -$2.5M, together -$24.1M; plus cash $319.8M, less debt $16.3M = equity $279.4M, or $5.27 (-85%) on 53.02M diluted shares. After costs $2.35 (-93%); the spending has a present value of $312.4M, and $285M is raised at the model value. Stress test $5.72 (-83%): it gives nothing to a drug before Phase 3 and drops its trial cost too, so only net cash is left, which is why it is above the model value. Stress test after costs $1.50 (-96%); it also charges $115.0M of risk-weighted trial cost. What the market is paying for: $1,814.9M on diluted shares plus $16.3M of debt less $319.8M of cash is $1,511.4M, against $289.5M for all of ALTO-207's future profit if approval were certain, $184.4M for ALTO-300's and $34.7M for ALTO-100's, all before trial costs, and $312.4M of spending that the drug lines leave out. Sensitivities (model value, then after costs). ALTO-207: certain $8.38 and $4.79; PACE-1 won $5.70 and missed $4.75 (model value only); failing after all its cost is spent $2.92 (model value only); odds 45% $5.56 and $2.57, the first draft's 33% $5.36 and $2.42, two thirds of the entered odds (19%) $5.12 and $2.24, 20% $5.13 and $2.25; peak sales at the first draft's $700M $5.69 and $2.66, halved $4.51 and $1.82, doubled $6.80 and $3.51; launch on the company's plan (2030.75, spending to 2032.75) $5.45 and $2.65; launch a year later (2032.25, spending to 2034.25, raise $335M) $4.99 and $2.12; exclusivity to the start of 2038 $5.20 and $2.30, to mid-2038 as in the first draft $5.32 and $2.39, to 2044 $6.30 and $3.12, to mid-2046 on the pending patents $6.58 and $3.33; development $140M $5.85 and $2.78, $260M $4.59 and $1.87. Without ALTO-300 $5.15 and $2.27; without ALTO-100 $5.32 and $2.39; ALTO-207 alone $5.20 and $2.30. With the later trials of ALTO-300 and ALTO-100 charged ($180M and $95M in all) at 13% and 6% odds, as the first draft had them: $3.87, and $1.77 after costs with $371M raised. All of the first draft's inputs together: $4.81 and $2.35. All peaks halved $4.41 and $1.76, doubled $6.99 and $3.66. Every approval certain $8.70 and $5.06. Discount rate 10.5% $5.45 and $2.37, 13.5% $5.13 and $2.35. Yearly spending 20% higher $1.77 after costs, 20% lower $2.94; the raise at half $1.37. A generous case, ALTO-207 at $1,300M with patents to 2044 and 45% odds: $12.82 and $8.67. Where the model equals the price: ALTO-207 peak sales of about $10,950M at 28% odds (about $13,100M after costs), about $3,150M with approval certain, or about $6,550M at 28% with patents to 2044; no odds reach it at $550M. Main judgement calls. Profile: clinical stage, 12%; nothing is sold. Stage: Phase 2 until PACE-2 starts. Labelled Phase 3 with the same inputs the model value would be $4.45 and the stress test $3.61. Development of ALTO-207, $195.0M, my estimate because no budget is public: the rest of PACE-1 $20M; PACE-2 $47M (357 patients at about $130,000); PACE-3 $40M (about 300); long-term safety $25M; tablet manufacturing, bridging and other studies $25M; filing $9.5M; and $28.5M of development milestones to Chase ($71.5M less $41.0M tied to sales, less $2.0M paid). The sales milestones are in the margin. ALTO-300, $10M: the rest of the Phase 2b and nothing after it. ALTO-100, $12M: the rest of its trial and nothing after it. The later trials are my estimates. For ALTO-300: two trials of about 400 marker-positive patients each with an equal number screened out, about $110M, open-label and liver safety $30M, manufacturing and filing $30M, $170M in all. For ALTO-100: $83M for a pivotal trial, safety and filing. The first draft charged them, at 13% and 6% odds, and the two lines came to -$44.1M and -$26.7M, and to -$41.3M and -$37.9M even after a win in the Phase 2b. So on its own figures the company would not run those trials alone, and the draft charged for them all the same. The second check charges only the trials the company has committed to and lets the odds carry the chance that later trials never follow (5% and 2%), as the tracker's Protara and Alumis records do. The draft's way gives a model value of $3.87; this way gives $5.27 (-85%). If Alto commits to a Phase 3 trial of either drug, its cost and odds must be entered again. ALTO-207's own line is below zero as well (-$27.8M), and about nothing after a win in PACE-1 (-$5.0M). Its trials stay charged in full, because PACE-2 is the company's stated plan and starts before PACE-1 reads out: what separates it from the other two lines is the commitment, not the sign. Nothing is counted twice: money risk is in the raise only; substitution by generics is in the share and price of ALTO-207, not in its odds; markers are in the patient counts; Chase's payments are in cost or margin, once; the loan is in debt and its conversion right adds only the net shares. The later trials of ALTO-300 and ALTO-100 are in no line, not in the yearly spending and not in the raise. Text only, no value: ALTO-101 missed its main goals in schizophrenia in April 2026 (effect size 0.34, p=0.052 on its best-placed brain-wave measure) and the company seeks a partner; ALTO-203 finished an exploratory trial with no significant separation on its rating scale and spends almost nothing; ALTO-202 and ALTO-208 have no active trial. Share price in 2026: $17.80 at the end of 2025, a low close of $14.11 on 5 Feb, $24.29 on 16 Mar, the day of the $120M placement at $20.00, about $18.24 on 8 Jun, $27.80 on 14 Jul, the day of the $100M offering at $26.48, a high close of $36.64 on 2 Sep, $21.71 on 14 Oct, the low since, then $31.15 on 11 Nov, the day after third-quarter results. It fell 3% on 10 Dec, the day of the FDA news, and rose 23% from there to $35.17 on 23 Dec. The rise on the year is 92%. No single cause was found. The dated events are an ALTO-207 patent (January), the placement (March), the start of PACE-1 (April to May), the Lund trial of pramipexole (June), entry to the Russell indexes (29 Jun), the offering and the plan for PACE-3 (July), the FDA's written responses and the combination patent (December). The rises of 15% on 6 Nov and 11% on 9 Nov came before the results, with no news found. Differences from the tracker. The first-pass row values ALTO-300 and ALTO-203 and leaves out ALTO-207 and ALTO-100. Its two lines give $199.5M and $54.0M at the engine. This record gives ALTO-300 a fifth of that row's sales, 5% odds in place of 20% and a launch in 2032 in place of 2030, and gives ALTO-203 nothing: it has no next trial and spent $0.09M in nine months. The row's 46.5M shares are the quarter's weighted average, not a diluted count. The AI biotechs tab says the reason for the share price rise was not found; this record found none either. The tracker's Avalo record says that Avalo could receive up to $18.6M from Alto on ALTO-202 (Avalo's AVTX-301). Alto's 10-K puts what Alto could owe under that purchase at up to $59.1M, plus up to $15.0M of sales milestones to Merck. The two figures were not reconciled, because the text of the agreement could not be opened; they may count different payments. Nothing falls due unless ALTO-202 advances, and it has no active trial, so no value here rests on it. The Avalo record and the depression comparison file, which predates the FDA's acceptance of COMP360 and Xenon's second Phase 3 win, were left as they are. The Compass and GH Research records use 4 million TRD patients; this record starts from the 2.8 million in the 2021 study because a pill is given to patients already on drug treatment. The LB Pharmaceuticals record takes $15,000 a year net in bipolar depression; this one takes $10,000 for an add-on. Not confirmed from a primary source: the December releases and the ALTO-101 release (read as reposts); rivals' figures marked as search extracts; analyst targets. PAX-D and the Lund trial were checked on PubMed. Not found: the exercise price of the performance awards; the Chase milestones and their triggers; the rights to agomelatine; a filing date or price for any drug; a peak-sales figure from the company; PACE-2 on the registry. People are referred to by role. Second check, 24 Dec 2026 (a review by a second model of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and the tracker's reviewed Compass, GH Research, Helus, Definium, Protara and Alumis records; opened again for this check: PAX-D, the Lund trial and the 2021 patient study on PubMed, the first-quarter release of 13 May 2026 at sec.gov, the combination patent on Google Patents, and the daily closes). What changed. (1) ALTO-207's odds, 33% to 28%: 60% x 68% x 81% became 55% x 68% x 75%. A drug with no controlled win of its own in resistant depression should not stand above GH001 (30%), which has one; the company's last controlled depression trial showed nothing; and PACE-2 has no group on pramipexole alone. (2) Its peak sales, $700M to $550M: half, not a third, of the patients given this pair are assumed to get the separate generic tablets, which cost about 2% as much. (3) Its launch, 2030.75 to 2031.25: the company's plan with half a year of slippage, after both of its other Phase 2b trials slipped in 2026. (4) Its exclusivity, mid-2038 to 2038.3: Google Patents gives 23 Apr 2038 for the combination patent, and the draft had no month. (5) ALTO-300 and ALTO-100 are charged only for the trials now running ($10M and $12M in place of $180M and $95M), and their odds (13% and 6%, now 5% and 2%) carry the chance that later trials never follow. In the draft both lines lost money even after a win, so they charged for trials that would not then be run. With the draft's treatment of these two lines and every other change kept, the model value would be $3.87. (6) Spending: $70M a year to 2032.75 became $69M to 2033.25, and the raise of $330M became $285M. (7) Text: the low close after September was $21.71 on 14 Oct, not $22.09 on 13 Oct; the May statement on a filing by the end of 2029 is now cited to the release itself; both figures for ALTO-202 are stated. Values per share, first draft to now: model $4.81 to $5.27; after costs $2.35 (unchanged); stress test $5.72 (unchanged); both $0.95 to $1.50. The reading and the grades did not change. Kept after checking: cash; debt (loan principal, exit fees and the Wellcome grant, each once); 53.02M diluted shares, rebuilt from the cover page, the warrants and the option tables; the pool of 2.8 million patients and the $7,000 price; the 42% of sales kept; exclusivity on granted patents only, with 2044 and 2046 shown; ALTO-207's $195M of development, which holds the $28.5M still owed to Chase before sales, charged once; every dated event. Not confirmed from a primary source: the method patent's own end date, and whether its term was lengthened; what triggers the Chase milestones (blacked out); the price of the performance awards; the two December releases and the ALTO-101 release (read as reposts); how Avalo's $18.6M and Alto's $59.1M fit together. No budget for any trial is published, so every cost here is an estimate.",
+ "valueCase": {
+  "whyCheap": "It is not cheap on this model. The shares have risen 92% in 2026, from $17.80 to $34.23, and no single cause was found. They closed at $36.64 on 2 Sep, the year's high, and at $21.71 on 14 Oct, the low since. The company sold shares at $20.00 in March and $26.48 in July. The market now pays $1,511M for the drugs on top of the net cash. The model values them at -$24.1M together after trial costs, and all of ALTO-207's future profit, if approval were certain, at $289M.",
+  "marketFears": [
+   "PACE-1 does not repeat the large effect seen in 32 patients",
+   "Doctors and payers use generic pramipexole and ondansetron",
+   "The patents that would run to the mid-2040s are not granted",
+   "A second and third miss for the marker approach in 2027",
+   "New rivals in resistant depression arrive first"
+  ],
+  "closesGap": [
+   {
+    "event": "PACE-2 Phase 3 trial starts (guided)",
+    "date": "2027-03-31"
+   },
+   {
+    "event": "ALTO-300 Phase 2b topline (guided first half of 2027)",
+    "date": "2027-06-30"
+   },
+   {
+    "event": "ALTO-100 Phase 2b topline (guided mid-2027)",
+    "date": "2027-07-31"
+   },
+   {
+    "event": "PACE-1 Phase 2b topline (guided second half of 2027)",
+    "date": "2027-12-31"
+   }
+  ],
+  "trapRisks": [
+   "Net cash is $5.72 a share, before any spending.",
+   "Approval of ALTO-207 alone is not enough on these sales: $8.38, and $4.79 after costs.",
+   "Good trials of ALTO-207 also advertise the cheap generic.",
+   "The main result comes at the very end of 2027; until then the shares trade on two marker trials with low odds."
+  ],
+  "financing": "$319.8M of cash against $16.3M of loan, fees and grant. Operations used $67.6M in nine months of 2026, $20.8M in the third quarter. The company expects its cash to last through 2030, which allows about $75M a year before interest. This record's schedule spends about $117M a year to the end of 2030, and on it the cash lasts to about 2029.6. The schedule is dearer than the company's guidance because it prices ALTO-207's trials from its own estimates ($195M; no budget is published), pays Chase's milestones in cash, starts launch preparation two years before launch and counts no interest. It holds no later trial of ALTO-300 or ALTO-100. To 2033.25 the shortfall is about $283M, so a $285M share sale is counted: 54.1M new shares at the model value of $5.27. At today's price it would take 8.3M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $5.27 (-85%), $2.35 (-93%) after costs, $5.72 (-83%) in the stress test and $1.50 (-96%) with both. The price needs peak ALTO-207 sales of about $10,950M at these odds. Doubling sales gives $6.80, patents to 2044 give $6.30, and a generous case with larger sales, longer patents and better odds together gives $12.82. The read would change with a strong PACE-1 result, grant of the pending patents and evidence that payers will pay a brand price for this pair. A takeover is possible and is not in the model."
+ },
+ "_verified": true,
+ "_valueCaseDate": "2026-12-24",
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "ALTO-207 (pramipexole with ondansetron), treatment-resistant depression",
+  "reason": "No drug here has won a controlled trial of a size that counts. ALTO-207 has good outside support for one of its two ingredients, but 32 patients of its own evidence, generic parts and granted patents that end about seven years after launch. The marker approach has missed in its planned comparison. A win in PACE-1 together with grant of the later patents would lift the grade.",
+  "exclusivityThrough": "April 2038 (granted ALTO-207 patents; 2046 to 2047 only if pending applications are granted)",
+  "threats": [
+   "Generic pramipexole and ondansetron as separate tablets",
+   "Pending patents refused or challenged",
+   "Misses in the 2027 trials",
+   "Faster-acting rivals in resistant depression"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-24",
+  "checked": true,
+  "annualUSDm": 69,
+  "annualBasis": "The rule for a company with no product sales, from the third quarter of 2026 times four. General and administrative cost $9.064M less a $0.4M one-off lease charge: $34.7M a year. Research staff $5.917M: $23.7M. Other research not tied to a drug $1.223M: $4.9M. ALTO-101, ALTO-203 and licence costs $0.395M: $1.6M. Together $64.8M a year, with $14.1M of stock pay counted as a cost. Add $70M of launch preparation for ALTO-207 (my estimate) at the 37% chance that its trials win: $26M over 6.35 years. Total $68.9M, entered as $69M. Outside trial costs of the three modelled drugs ($10.6M in the quarter) are in their lines. How much of the $3.0M retention payment made in the quarter is in these costs was not found. Interest on the cash ($2.6M in the quarter) is not counted.",
+  "untilYear": 2033.25,
+  "untilBasis": "Two years after the modelled launch of ALTO-207 (2031.25). It is the lead drug: the nearest to the market, the one the company spends most on and the largest before trial costs ($81.0M of weighted profit against $9.2M for ALTO-300), though after those costs its line is below ALTO-300's: 2033.25, 6.35 years from the valuation date.",
+  "raiseUSDm": 285,
+  "raiseBasis": "A cash schedule from 30 Sep 2026 to 2033.25 (6.5 years). Out: running cost without stock pay $330M; ALTO-207 development $195M in full; the rest of the two running trials of ALTO-300 and ALTO-100 $22M; launch preparation $70M; repayment of the loan, its fees and the grant $16M: $633M. In: cash $319.8M and $31M of profit from the first sales at the engine's stepped margin. Short by $283M; $285M is entered. No later trial of ALTO-300 or ALTO-100 is in the schedule, because none is announced; the first draft counted $86M for them at their chances and raised $330M. Interest is left out, which is cautious: at the third-quarter rate it would be about $10M a year on today's balance and less later. The company says that its cash lasts through 2030; on this schedule it lasts to about 2029.6, for the reasons given under financing.",
+  "_checkNote": "Checked on 24 Dec 2026 by a second model. The yearly figure was rebuilt from the third-quarter costs that an independent checker confirmed at the source: $64.8M a year of overhead and of research on no modelled drug, plus launch preparation weighted by the chance that ALTO-207's trials win. It moved from $70M to $69M, because that chance fell from 41% to 37% and the period is half a year longer. The end year moved from 2032.75 to 2033.25 with ALTO-207's launch (launch plus two years). The raise was rebuilt on a cash schedule from 30 Sep 2026 and moved from $330M to $285M: the later trials of ALTO-300 and ALTO-100 left it, since the company has not committed to them, and the period grew. The trial costs of the three modelled drugs are in their lines, not in the yearly figure."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-24",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "alto-207-treatment-resistant-depression",
+  "drug": "pramipexole with ondansetron (ALTO-207)",
+  "indication": "Treatment-resistant depression (TRD) in adults",
+  "evidence": "One 32-patient trial: 8.2 points better than placebo on the MADRS at week 8 (p=0.025), with dose and tolerability as its main goal and resistant patients left out. Outside support: pramipexole alone won PAX-D (150 patients with resistant depression, p<0.0001).",
+  "vsStandard": "No trial against Spravato, an add-on antipsychotic or pramipexole alone. The 8.2 points are more than twice those of the COMP360 Phase 3 trials, from far fewer patients.",
+  "mechanism": "Dopamine stimulation of the reward system. Pramipexole is approved for Parkinson's disease, not for depression; two independent trials support it in depression.",
+  "path": "PACE-1 (178 patients) reads out in late 2027. PACE-2, a Phase 3 trial of about 357 patients, starts in early 2027 on the FDA's written, non-binding responses. Graded Early signal because the product's own evidence is one small trial and no Phase 3 trial is running; a win in PACE-1 would make it a Strong signal.",
+  "risk": "A small-trial effect that shrinks, and generic substitution if it does not.",
+  "provesIt": {
+   "event": "PACE-1 Phase 2b topline (guided second half of 2027)",
+   "date": "2027-12-31"
+  }
+ }
+}

@@ -1,0 +1,689 @@
+{
+ "ticker": "COAG",
+ "name": "Hemab Therapeutics Holdings, Inc.",
+ "exchange": "NASDAQ",
+ "hq": "Cambridge, Massachusetts, and Copenhagen, Denmark",
+ "website": "https://hemab.com",
+ "status": "independent",
+ "statusNote": "Independent. Listed on 1 May 2026 at $18.00 a share. The SEC filing list to 24 Dec 2026 shows no filing after the 10-Q of 10 Nov 2026, and no offer, merger or offering since the listing. A new outside director joined in September 2026 and one left in May. Holders of 27.4M pre-listing shares have had registration rights since about the end of October. Three specialist funds held 13.3M shares, about 28%, at 30 Sep 2026 (the tracker's owners file).",
+ "profile": "clinical_stage",
+ "oneLiner": "Hemab makes injected antibodies to prevent bleeding in rare disorders: sutacimig has just entered a single-arm Phase 3 in Glanzmann thrombasthenia, with results due about the start of 2030, and HMB-002 is in early trials in von Willebrand disease.",
+ "whyOnList": "Added on request on 24 Dec 2026. At $49.04 the 50.75M diluted shares are worth $2,489M. Less $430.2M of cash, the market pays about $2,059M for the drugs. The model puts them at $156.4M: sutacimig in Glanzmann thrombasthenia $148.0M and in Factor VII deficiency -$4.2M, and HMB-002 $12.7M. That is $11.56 a share (-76%). After the spending the drug lines leave out (present value $399.7M) and a $400M share sale it is $6.88 (-86%). The price needs sutacimig to sell about $4,200M a year at its peak, 8.4 times the figure used. The drug lowers bleeding in open-label data; the gap is about how few patients there are and how late the proof comes.",
+ "therapeuticAreas": [
+  "Hematology",
+  "Rare disease"
+ ],
+ "market": {
+  "price": 49.04,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 2291.7,
+  "sharesBasicM": 46.73,
+  "sharesDilutedM": 50.75,
+  "sharesNote": "Basic: 46,730,608 common shares at 30 Oct 2026 (cover of the Q3 10-Q). Diluted 50.75M by the treasury-stock method at $49.04: plus 3.787M for 4,297,109 warrants at an average $5.82 (4.297M x (1 - 5.82 / 49.04)) and 0.232M for 659,980 options at an average $31.81. The warrants are staff pay from the former Danish parent, not investor warrants; all are counted, though 1,807,674 could be exercised at 30 Sep. No preferred shares, pre-funded warrants or stock units were found. Not counted: 3.52M shares left for future awards and 0.42M in a staff purchase plan.",
+  "cashUSDm": 430.238,
+  "cashDate": "2026-09-30",
+  "cashNote": "Cash and equivalents $239.149M and marketable securities $191.089M at 30 Sep 2026 = $430.238M (Q3 10-Q). The IPO of 4 May 2026 (19.26M shares at $18.00, $317.2M net) is in it. No financing since was found. Cash used since is not deducted.",
+  "debtUSDm": 0,
+  "debtNote": "None: no loan, note or royalty financing on the balance sheet. Left out: operating leases of $0.965M, a new office lease from early 2027 (about $3.7M of rent and $1.4M of fitting out), Novo Nordisk's DKK 40M milestone (in sutacimig's development cost) and Gubra's milestone on HMB-003 (mid single-digit millions of euros, not valued).",
+  "quarterlyOpexUSDm": 29.8,
+  "runwayGuidance": "10 Nov 2026: cash is expected to fund operations \"into 2029\". Operating cash use was $72.5M in nine months and $28.3M in Q3 (derived). On this record's schedule the money lasts to about 2029.9, in line with that. SOLARA reads out after it.",
+  "ltmRevenueUSDm": 0,
+  "consensusPriceTargetUSD": 63,
+  "analystRatingSummary": "Average target $63 from the first-pass screen's data service (late November 2026; unchecked), which also showed company revenue of $64M in 2030 and $549M in 2032. No published peak sales estimate was found."
+ },
+ "otherAssetsUSDm": 0,
+ "otherAssetsNote": "Zero. No partner owes the company money. HMB-003 (an injected drug for heavy menstrual bleeding, in healthy volunteers since September 2026) is not valued: it has no human data. Gubra is owed a milestone, a low single-digit royalty and a share of any sale or licence income on its collaboration product; that this is HMB-003 rests on Gubra's own release. Tax losses are not valued: $170.9M was carried forward in Denmark at 31 Dec 2025, with no expiry and a full allowance against it. The company pays almost no tax today; the model taxes product profit at 21%.",
+ "thesis": {
+  "bull": [
+   "Nothing is approved to prevent bleeds in Glanzmann thrombasthenia. In Phase 2, 92% of those who bled in the run-in improved, and the low-dose weekly group had about 84% fewer treated bleeds.",
+   "The FDA gave sutacimig breakthrough status and found the data enough to start Phase 3 at 0.2 mg/kg weekly.",
+   "HMB-002 more than doubled von Willebrand factor after one dose, and eight of nine people had no treated bleed for 28 days. More data come in February 2027, the first on repeat doses by an unofficial call transcript.",
+   "Incyte paid $1.25B in July 2026 for a rival antibody in von Willebrand disease that is in Phase 3 (the tracker's Incyte record).",
+   "Cash of $430.2M, no debt, and money into 2029."
+  ],
+  "bear": [
+   "The market pays about $2,059M for drugs worth $747M on these inputs even if all three uses were certain to be approved.",
+   "The FDA recommended considering a randomised trial; the company chose a single arm. The shares fell 13% on the day that release came out.",
+   "Three of 34 patients had clots on a drug that promotes clotting.",
+   "The disease is very rare: perhaps 570 to 970 people in the US on the company's figures, and about 340 on the one in a million the literature usually gives.",
+   "SOLARA's registry completion date is November 2029, after the cash is said to run out.",
+   "Novo Nordisk and Genmab both take a share of sutacimig, and Genmab's rises to the mid-teens if another company sells it.",
+   "HMB-002 is well behind latarcibart, which is in Phase 3."
+  ],
+  "keyDebate": "Is this a platform that will own the prevention of rare bleeding, or one drug for under a thousand patients plus an early follower? The model has about 1,110 patients on sutacimig and 1,130 on HMB-002 at the peak. For the price to rest on sutacimig at these odds, about 9,300 people would have to take it at the same prices."
+ },
+ "catalysts": [
+  {
+   "date": "2027-02-01",
+   "windowEnd": "2027-02-28",
+   "dateLabel": "February 2027 (guided; EAHAD congress, days not found)",
+   "certainty": "guided",
+   "event": "HMB-002 in von Willebrand disease: more Phase 1/2 data; by an unofficial call transcript, the first repeat monthly 150 mg doses, more 300 mg single doses, Types 1 and 2A",
+   "assetId": "hmb-002-vwd",
+   "type": "Phase 1/2 update",
+   "importance": "high",
+   "posPct": 70,
+   "winLooksLike": "Treated bleeds down by at least half with monthly dosing, in Type 1 and Type 2A, and no clots.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526454414/d22670dex991.htm"
+  },
+  {
+   "date": "2027-03-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "March 2027 (my estimate; first annual report)",
+   "certainty": "estimated",
+   "event": "Annual report for 2026: SOLARA enrolment, cash and spending",
+   "assetId": "",
+   "type": "Financial results",
+   "importance": "low",
+   "winLooksLike": "SOLARA patients in the run-in, and cash still said to last into 2029.",
+   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002114044&type=&dateb=&owner=exclude&count=40"
+  },
+  {
+   "date": "2027-06-15",
+   "windowEnd": "2027-08-31",
+   "dateLabel": "Mid-2027 (guided)",
+   "certainty": "guided",
+   "event": "First HMB-003 data in healthy volunteers (heavy menstrual bleeding)",
+   "assetId": "",
+   "type": "Phase 1 readout",
+   "importance": "low",
+   "winLooksLike": "Long half-life, clear effect on clot breakdown and no clots.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526454414/d22670dex991.htm"
+  },
+  {
+   "date": "2027-08-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "Second half of 2027 (my estimate from the registry primary completion, August 2027)",
+   "certainty": "estimated",
+   "event": "Final Phase 1/2 data for sutacimig in Glanzmann thrombasthenia",
+   "assetId": "sutacimig-glanzmann",
+   "type": "Phase 1/2 update",
+   "importance": "medium",
+   "winLooksLike": "The fall in bleeding holds beyond a year at 0.2 mg/kg, with no further clots.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT06211634"
+  },
+  {
+   "date": "2027-11-30",
+   "windowEnd": "2028-03-31",
+   "dateLabel": "Late 2027 to early 2028 (my estimate from the registry primary completion, November 2027)",
+   "certainty": "estimated",
+   "event": "Sutacimig Phase 2 in Factor VII deficiency, up to 18 people",
+   "assetId": "sutacimig-fvii",
+   "type": "Phase 2 readout",
+   "importance": "medium",
+   "posPct": 50,
+   "winLooksLike": "Factor VII raised in most patients with a binding form, no clots, and an agreed pivotal design.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07347249"
+  },
+  {
+   "date": "2030-01-31",
+   "windowEnd": "2030-04-30",
+   "dateLabel": "Early 2030 (my estimate; registry primary completion November 2029)",
+   "certainty": "estimated",
+   "event": "SOLARA results: sutacimig in Glanzmann thrombasthenia",
+   "assetId": "sutacimig-glanzmann",
+   "type": "Phase 3 readout",
+   "importance": "high",
+   "posPct": 75,
+   "winLooksLike": "Treated bleeds down by more than half against the run-in, few or no clots, and an FDA that accepts the single-arm design.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07935356"
+  }
+ ],
+ "assets": [
+  {
+   "id": "sutacimig-glanzmann",
+   "drug": "Sutacimig",
+   "brand": "none yet",
+   "codes": "HMB-001",
+   "indication": "Glanzmann thrombasthenia, prevention of bleeding",
+   "modality": "bispecific antibody",
+   "target": "Factor VII(a) and TLT-1 (on activated platelets)",
+   "mechanism": "People with Glanzmann thrombasthenia have platelets that cannot stick together. Sutacimig holds on to the patient's own activated Factor VII and carries it to activated platelets, so that a clot can form where there is a bleed. It is injected under the skin once a week. Injected Factor VIIa (NovoSeven) already treats bleeds in some of these patients, which supports the idea; preventing them this way is new.",
+   "stage": "Phase 3",
+   "stageDetail": "SOLARA (NCT07935356), the trial meant to support approval: open label, single arm, about 75 people aged 12 to 70 (76 in the registry) with at least four treated bleeds in the past 12 months. Each has a 24-week run-in on usual care, then 48 weeks on 0.2 mg/kg weekly; the main measure is the yearly rate of treated bleeds against that person's own run-in. Registry start 27 Oct 2026, primary completion November 2029, end January 2030. At the last registry update one of nine US sites was recruiting. People who have taken sutacimig before, or who have had a clot, cannot enter. First entries into the run-in were expected in Q4 2026; no source confirms them. The Phase 1/2 (NCT06211634, 57 planned) has stopped recruiting and runs to August 2027.",
+   "designations": "FDA breakthrough therapy (announced 5 Mar 2026), fast track and orphan drug; EMA orphan and PRIME; UK ILAP.",
+   "rights": "Exclusive worldwide rights under two licences. Novo Nordisk (2019): DKK 40M once on a regulatory event that is not named, about $6M at 6.98 kroner to the dollar, and tiered low single-digit royalties until the later of patent expiry or ten years from first sale. Genmab (2020): a share of net profit, high single digits where Hemab sells the drug, mid-teens where a third party other than Novo Nordisk does, and low teens on any proceeds before the first sale, until the later of patent expiry or twelve years from first sale. Nothing has been paid yet. The exact percentages are not disclosed. Genmab's share also reaches value allocated to the drug in a change of control.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "My estimate; the company gives no price, cost of goods or sales budget. Before the partners: product cost 6%, selling and medical staff 24%, overhead and follow-up studies 8%, leaving 62%. Novo Nordisk's royalty is taken at 2% (disclosed: tiered, low single digits). Genmab's share is taken at 8% of net profit (disclosed: high single digits). Net profit there is revenue less specified direct costs, so I leave overhead out of its costs: about 66 cents on the dollar, and 8% of that is about 5 points. 62 - 2 - 5 = 55%. Both partners at the top of their ranges as I read them (3% and 9%) gives about 53% and $11.38 a share; at the bottom (1% and 7%) about 56% and $11.65. With no partners, 62%: $12.20. If another company sold the drug, Genmab's mid-teens share would take the margin to about 50%: $11.10.",
+   "peakSalesUSDm": 400,
+   "peakSalesBasis": "My estimate, worldwide, about 2037: about 890 patients on treatment. US: the company gives a prevalence of 1 in 350,000 to 1 in 600,000, which is 570 to 970 people at 340 million; middle 770. I assume 90% can be found and 55% of those take a weekly injection: 380 patients, about half of everyone with the disease, at $650,000 net a year = $248M. Europe: about 750 people at the same rate, 80% found, 40% treated: 240 at $300,000 = $72M. Japan, the Gulf states and elsewhere: 270 patients at $300,000 = $81M. Total $401M, entered as $400M. Price: none is set. Weekly preventive drugs for haemophilia are the reference: Hympavzi was launched at $795,600 a year at list and Qfitlia's maker put most patients at about $642,000 (both secondary). The tracker's Incyte record puts preventive treatment in von Willebrand disease today at $0.5M to $1M a year. Share: 55% is high for a new drug. For it: nothing is approved for prevention, most patients bleed severely from an early age (a review in Haematologica, 2020, https://doi.org/10.3324/haematol.2018.214239), 88% of 117 surveyed patients had bled in the past week, and only 14% of a 49-person US registry group had any prevention. Against it: anyone with a past clot is kept out of the trial, the trial needs four treated bleeds a year, and mild patients may not want a weekly injection. The company counts about 10,000 patients with this disease or Factor VII deficiency in the US, Europe, Japan, the Gulf and other chosen regions; the US prevalence figures applied to those regions would give well under half of that, so most must be in high-prevalence countries where prices are lower. No count of diagnosed or treated patients was found. The medical literature usually puts the disease at about one in a million people (two case reports indexed in PubMed: African Health Sciences, 2020, https://doi.org/10.4314/ahs.v20i2.27, and Maedica, 2023, https://doi.org/10.26574/maedica.2023.18.2.363). That would give about 340 people in the US, well under the company's range. On that rate in the US and Europe the peak would be about $220M (168 US patients at $650,000, 106 in Europe and 270 elsewhere at $300,000): $9.46 a share. No published peak sales estimate was found; the first-pass screen's data service showed company revenue of $549M in 2032 (unchecked). Sales halved: $9.23 a share; doubled: $16.22.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2031.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "Launch at 2031.5, moved from 2031.0 in the second check. The registry gives November 2029 as the primary completion and January 2030 as the end of the study, so results come early in 2030. A company that has never filed a licence application needs some months to complete one: about mid-2030. A priority review, which breakthrough status makes likely but no source confirms, takes eight months from submission and gives approval early in 2031; a standard review, twelve months, gives mid-2031 or later. Sales from the start of 2031 would need the application in by about April 2030, some two months after the results. The company gives no filing date. At 2031.0: $11.83 a share; a year later than entered, with spending to 2034.5 and a $480M raise: $10.97 and $6.33 after costs. Exclusivity: the composition patent (Novo Nordisk's) is expected to expire in April 2040, possibly 2045 with extension; an extension cannot be requested before approval, so none is counted. A new US biologic has 12 years from first approval, so to about mid-2043, the date entered (2043.5). Europe's orphan protection lasts ten years, to about 2041. A dosing patent, if granted, would run to February 2045 (read in a search extract). To the 2040 patent only: $10.73; to 2045: $11.91.",
+   "remainingDevCostUSDm": 115,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 50,
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3: 60%, cut to 50% in the second check; the first draft had 57%. Two steps. (1) SOLARA meets its goal: 75%. Up, because bleeding fell in 92% of those who bled in the Phase 2 run-in, mean rates fell in every dosing group, the low-dose weekly group fell about 84%, and patients act as their own control. Held back, because only 31 people could be assessed over three months, the fall ranged from 19% to 87% by regimen, the size of the weekly group is not published, and people picked for four or more bleeds a year tend to bleed less later whatever they take. (2) Regulators approve on it: 67%, where the first draft had 76%. Two things weigh on this step, and three points under the base rate did not pay for both. First, the FDA recommended that the company consider a randomised controlled design; the company cited feasibility and kept a single arm, and its own filings warn that the FDA may ask for another trial, including a randomised one. Regulators have accepted own-control designs for other bleeding drugs (the tracker's Incyte record), but here the advice is on record before anyone in the trial has been dosed. Second, three of 34 patients (8.8%) had grade 2 clots on a medicine that promotes clotting, one of the two described at 0.3 mg/kg, not far above the 0.2 mg/kg now used, and a trial with no control arm cannot show how many clots are too many. I put at one in three the chance that the FDA wants a randomised trial first or that clots among 75 people over 48 weeks tip the balance. For this step: breakthrough status, an FDA that found the data enough to start Phase 3 at this dose, and no approved prevention. 75% x 67% = 50%. The tracker gives Incyte's latarcibart 67% on a similar own-control design with no FDA objection on record. At the first draft's 57%: $12.21 a share; at 40%: $10.63; at two thirds of the odds (33%, the cut the stress test makes): $10.01, and $5.60 after costs. Approval certain: $16.22; failure: $6.90.",
+   "keyTrial": "SOLARA: open label, single arm, about 75 people, 24-week run-in then 48 weeks at 0.2 mg/kg weekly. Main measure: yearly rate of treated bleeds against the run-in. Primary completion November 2029.",
+   "efficacy": "Phase 2 (Part B, three months, 34 treated, 31 assessed): the mean yearly rate of treated bleeds fell 19% to 87% depending on the regimen; the mean rate of bleeds needing intensive treatment fell 100%; 92% of those who bled in the six-week run-in improved. Extension (July 2026, median 6.9 months, up to 15.9): 92% still improved, and intensive-treatment bleeds were down 62% in people who had them in the year before. In the low-dose weekly group alone, the mean rate of treated bleeds fell about 84%; its number of patients was not found. There is no control group.",
+   "safety": "No related event of grade 3 or higher. Three of 34 people had grade 2 clots, in higher-exposure groups and/or with several risk factors; all were managed and resolved or resolving. Two are described: a deep vein clot at 0.9 mg/kg, and a small lung clot at 0.3 mg/kg after a cut from 0.6. Both were reported to the FDA as unexpected serious reactions. The third one's dose was not found. SOLARA leaves out people with a past clot.",
+   "evidenceGaps": "Any controlled comparison; bleeding results by dose with patient counts; the dose and type of the third clot; what the FDA would need to accept a single arm; the EMA's view; price; diagnosed patients by country. The company's website refused access, so some releases were read as reposts.",
+   "nextCatalyst": "SOLARA results, expected early 2030 (my estimate from the registry). Before that, only longer Phase 1/2 data (primary completion August 2027).",
+   "competition": "No drug is approved for prevention. Bleeds are treated with platelet transfusions, tranexamic acid and NovoSeven, whose label carries a boxed warning on clots. The company says no other injection under the skin is in development for this use and names emicizumab as a possible entrant. An academic Phase 2 of eptacog beta (six people) is registered.",
+   "categoryName": "Glanzmann thrombasthenia",
+   "categoryArea": "Hematology",
+   "categoryComparators": "NovoSeven, platelet transfusion (no approved prevention)",
+   "risks": [
+    "The FDA asks for a randomised trial",
+    "More clots in a larger group",
+    "Fewer patients found, or fewer willing to inject weekly",
+    "Net price below haemophilia drugs",
+    "The composition patent ends in 2040 unless extended"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07935356 (SOLARA, sutacimig Phase 3 in Glanzmann thrombasthenia)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07935356"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT06211634 (sutacimig Phase 1/2 in Glanzmann thrombasthenia)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06211634"
+    },
+    {
+     "name": "Hemab release: SOLARA started; FDA advice on design (repost on Finviz)",
+     "date": "2026.11.09",
+     "url": "https://finviz.com/news/418877/hemab-therapeutics-initiates-solara-a-pivotal-phase-3-trial-of-sutacimig-in-glanzmann-thrombasthenia"
+    },
+    {
+     "name": "Hemab Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526454414/d22670dex991.htm"
+    },
+    {
+     "name": "Hemab Q2 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.08.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526343421/d180684dex991.htm"
+    },
+    {
+     "name": "Hemab release: sutacimig data at ISTH 2026 (repost on BioSpace)",
+     "date": "2026.07.14",
+     "url": "https://www.biospace.com/press-releases/hemab-therapeutics-presents-clinical-and-preclinical-data-from-sutacimig-in-glanzmann-thrombasthenia-and-factor-vii-deficiency-at-the-isth-2026-congress"
+    },
+    {
+     "name": "Hemab IPO prospectus (424B4; trial data, market, licences, use of proceeds)",
+     "date": "2026.05.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526201458/d50309d424b4.htm"
+    },
+    {
+     "name": "Hemab Form 10-Q, 30 Sep 2026: licences and commitments (Novo Nordisk, Genmab, Gubra)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526455376/R18.htm"
+    },
+    {
+     "name": "Hemab release: FDA breakthrough therapy designation",
+     "date": "2026.03.05",
+     "url": "https://www.prnewswire.com/news-releases/hemab-therapeutics-receives-fda-breakthrough-therapy-designation-for-sutacimig-in-glanzmann-thrombasthenia-302704598.html"
+    },
+    {
+     "name": "National Bleeding Disorders Foundation: sutacimig data at ASH 2025",
+     "date": "2025.12.12",
+     "url": "https://www.bleeding.org/news/trial-results-for-investigational-glanzmann-thrombasthenia-therapy-presented-at-ash"
+    },
+    {
+     "name": "Hemab Form S-1 (patent dates; read as search extracts)",
+     "date": "2026.04.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526151378/d50309ds1.htm"
+    },
+    {
+     "name": "African Health Sciences, 2020: Glanzmann's thrombasthenia: a rare bleeding disorder in a Nigerian girl (prevalence about 1 in 1,000,000; PubMed)",
+     "date": "2020.06.01",
+     "url": "https://doi.org/10.4314/ahs.v20i2.27"
+    },
+    {
+     "name": "Maedica, 2023: Hemorrhage of Upper Digestive and Respiratory Tracts in a Child with Glanzmann Thrombasthenia (about 1 per 1,000,000 births; PubMed)",
+     "date": "2023.06.01",
+     "url": "https://doi.org/10.26574/maedica.2023.18.2.363"
+    },
+    {
+     "name": "Haematologica, 2020: Glanzmann thrombasthenia: genetic basis and clinical correlates (review; PubMed)",
+     "date": "2020.04.01",
+     "url": "https://doi.org/10.3324/haematol.2018.214239"
+    },
+    {
+     "name": "AJMC: Hympavzi launch price $795,600 a year (secondary; search extract)",
+     "date": "2024.10.11",
+     "url": "https://www.ajmc.com/view/fda-approves-marstacimab-first-weekly-sub-q-option-for-hemophilia-b"
+    },
+    {
+     "name": "BioSpace: Qfitlia price (secondary; search extract)",
+     "date": "2025.12.31",
+     "url": "https://www.biospace.com/business/the-top-5-highest-priced-drugs-launched-in-2025"
+    },
+    {
+     "name": "Yahoo Finance: Danish kroner per US dollar, 6.98 (secondary)",
+     "date": "2026.12.24",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/DKK=X?range=5d&interval=1d"
+    }
+   ]
+  },
+  {
+   "id": "sutacimig-fvii",
+   "drug": "Sutacimig",
+   "brand": "none yet",
+   "codes": "HMB-001",
+   "indication": "Factor VII deficiency, prevention of bleeding",
+   "modality": "bispecific antibody",
+   "target": "Factor VII(a) and TLT-1 (on activated platelets)",
+   "mechanism": "The same antibody. Here the aim is simpler: by binding the patient's own small supply of Factor VII it makes it last longer, so the level in the blood builds up. It can work only where the patient's altered Factor VII still binds.",
+   "stage": "Phase 2",
+   "stageDetail": "NCT07347249: open label, not randomised, one dose per person, 18 planned, started March 2026, primary completion November 2027. The company calls it Phase 2b. Three adults at one UK site have been reported, with more sites to follow (no date). Kept as Phase 2 in the second check: the registry lists it as Phase 2, and the same antibody has been given weekly to 34 people with Glanzmann thrombasthenia, so it is past first dosing in patients. But each person gets one dose and the trial measures blood levels, not bleeding; that comes out of the odds.",
+   "designations": "None found for this use; those above are for Glanzmann thrombasthenia.",
+   "rights": "Exclusive worldwide rights under two licences. Novo Nordisk (2019): DKK 40M once on a regulatory event that is not named, about $6M at 6.98 kroner to the dollar, and tiered low single-digit royalties until the later of patent expiry or ten years from first sale. Genmab (2020): a share of net profit, high single digits where Hemab sells the drug, mid-teens where a third party other than Novo Nordisk does, and low teens on any proceeds before the first sale, until the later of patent expiry or twelve years from first sale. Nothing has been paid yet. The exact percentages are not disclosed. Genmab's share also reaches value allocated to the drug in a change of control.",
+   "econType": "owned",
+   "netMarginPct": 55,
+   "econNote": "The same 55% as in Glanzmann thrombasthenia: one product, one sales team, and the same two partners' shares, taken once.",
+   "peakSalesUSDm": 100,
+   "peakSalesBasis": "My estimate, worldwide: about 220 patients. The company puts prevalence at 1 in 500,000, so about 680 people in the US. I assume 90% can be found, 40% of those bleed enough to want prevention, 88% have a form that binds (22 of 25 tested by the company) and 45% of them take it: 97 patients at $650,000 net = $63M. Europe, on 660 people, 80% found and 35% taking it: 65 at $300,000 = $20M. Elsewhere: 57 at $300,000 = $17M. Total $100M. These are different patients from the Glanzmann line. The main alternative is Factor VII replacement by vein, already used for prevention in some severe patients. This use worth nothing, with its costs not spent: $11.64 a share.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2043.5,
+   "loeBasis": "Launch at 2032.5, my estimate, moved from 2032.0 in the second check: Phase 2 to November 2027, then a pivotal trial that is not yet designed or registered. With a start in the second half of 2028, a year to enrol, and a run-in and a year of treatment as in SOLARA, results come in 2031 and a supplemental approval about mid-2032. The company gives no date. The end date is that of the product, 2043.5: a second use does not restart the 12 years of US biologic exclusivity.",
+   "remainingDevCostUSDm": 55,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 50,
+   "posApprovalPct": 20,
+   "posBaseRatePct": 25,
+   "posRationale": "Base rate for Phase 2: 25%, cut to 20% in the second check; the first draft kept 25%. For it: replacing Factor VII is proven, and in the two patients whose form binds, the level rose 4.8-fold and 3.2-fold after one 0.1 mg/kg dose with no bleeds to day 57. Against it: that is two patients; the trial gives each person one dose and measures blood levels, so no repeat dosing and no bleeding trial has been run in this disease; the third patient showed no effect; no pivotal trial is designed; and the clots seen in Glanzmann thrombasthenia count against this use too, so it cannot keep the full base rate while the larger use loses ten points. At these odds the line is worth -$4.2M: the trials still to pay for cost more than the risk-weighted profit. At 25%: $11.61 a share. Certain: $12.84 a share; failure: $11.37.",
+   "keyTrial": "NCT07347249: 18 people, single dose, blood levels and safety.",
+   "efficacy": "Three adults with severe disease, one 0.1 mg/kg dose (data cut 6 Oct 2026). Two with a binding form: Factor VII peaks 4.8-fold and 3.2-fold above baseline, prothrombin time down 66% and 51%, no bleeds through day 57. One with a non-binding form: 1.07-fold, no change, eight minor untreated bleeds through day 29.",
+   "safety": "No serious, drug-related or clotting events in the three. Half-life about 15 days (preliminary).",
+   "evidenceGaps": "Repeat dosing; any measure of bleeding over time; a pivotal design; a designation for this use.",
+   "nextCatalyst": "Phase 2 data from more patients; no date given (registry primary completion November 2027).",
+   "competition": "Factor VII concentrates and NovoSeven, by vein. SR604 (Shanghai RAAS and Equilibra) is in a 12-person Phase 2.",
+   "categoryName": "Factor VII deficiency",
+   "categoryArea": "Hematology",
+   "categoryComparators": "NovoSeven, plasma-derived Factor VII, SR604",
+   "risks": [
+    "Too few patients for a trial that shows fewer bleeds",
+    "Forms of the disease that the drug cannot bind",
+    "Clots",
+    "The larger use is refused and the programme stops"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT07347249 (sutacimig Phase 2 in Factor VII deficiency)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07347249"
+    },
+    {
+     "name": "Hemab release: Factor VII deficiency data at ASH 2026 (repost on Finviz)",
+     "date": "2026.12.14",
+     "url": "https://finviz.com/news/433192/hemab-therapeutics-presents-clinical-data-for-sutacimig-in-factor-vii-deficiency-and-preclinical-data-for-hmb-003-in-menstrual-bleeding-at-the-68th-ash-annual-meeting"
+    },
+    {
+     "name": "Hemab release: sutacimig data at ISTH 2026 (repost on BioSpace)",
+     "date": "2026.07.14",
+     "url": "https://www.biospace.com/press-releases/hemab-therapeutics-presents-clinical-and-preclinical-data-from-sutacimig-in-glanzmann-thrombasthenia-and-factor-vii-deficiency-at-the-isth-2026-congress"
+    },
+    {
+     "name": "Hemab IPO prospectus (424B4; trial data, market, licences, use of proceeds)",
+     "date": "2026.05.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526201458/d50309d424b4.htm"
+    },
+    {
+     "name": "Hemab Form 10-Q, 30 Sep 2026: licences and commitments (Novo Nordisk, Genmab, Gubra)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526455376/R18.htm"
+    },
+    {
+     "name": "AJMC: Hympavzi launch price $795,600 a year (secondary; search extract)",
+     "date": "2024.10.11",
+     "url": "https://www.ajmc.com/view/fda-approves-marstacimab-first-weekly-sub-q-option-for-hemophilia-b"
+    },
+    {
+     "name": "BioSpace: Qfitlia price (secondary; search extract)",
+     "date": "2025.12.31",
+     "url": "https://www.biospace.com/business/the-top-5-highest-priced-drugs-launched-in-2025"
+    }
+   ]
+  },
+  {
+   "id": "hmb-002-vwd",
+   "drug": "HMB-002",
+   "brand": "none yet",
+   "codes": "HMB-002",
+   "indication": "Von Willebrand disease, prevention of bleeding",
+   "modality": "antibody",
+   "target": "Von Willebrand factor (C-terminal domain)",
+   "mechanism": "An antibody that binds the patient's own von Willebrand factor and slows its loss, so its level, and that of the Factor VIII it carries, goes up. It suits patients who make some factor (Type 1, and possibly Type 2A), not those who make none (Type 3).",
+   "stage": "Phase 1",
+   "stageDetail": "Velora Pioneer (NCT06754852), a first-in-human Phase 1/2 in patients: open label, 108 planned, recruiting, primary completion July 2027. Part A gives single rising doses; Part B gives repeat doses for about 21 weeks to people with Type 1 or 2A disease and at least three treated bleeds a year; Part C gives one dose alongside factor concentrate to people with almost no factor. Only single-dose results are reported (nine people assessed). Entered as Phase 1 in the second check; the first draft had Phase 2. The tracker counts a Phase 1/2 as Phase 2 once patients are being dosed repeatedly, and no filing, release or registry entry says that Part B has dosed anyone: the registry (last verified June 2026) says its dosing intervals will be set after Part A, and the results release of 10 Nov 2026 describes single doses only. An unofficial transcript of that day's call has management expecting first Part B data, monthly 150 mg, in February 2027, so repeat dosing has probably begun; the stage moves to Phase 2 when a primary source shows it. No pivotal trial is registered. The tracker's usual rule gives a line only to a drug in or near a trial meant to support approval. This one has a line because the price plainly pays for more than one very rare disease.",
+   "designations": "None found.",
+   "rights": "The company says it holds all global rights to its drugs, and the filing's commitments note shows no royalty on this one. Where the antibody came from was not found.",
+   "econType": "owned",
+   "netMarginPct": 60,
+   "econNote": "My estimate, 60%: product cost 6%, selling and medical staff 26%, overhead and follow-up studies 8%. No royalty owed was found. It matches the tracker's 60% for Incyte's latarcibart, whose own figure includes five points for payments to its seller.",
+   "peakSalesUSDm": 350,
+   "peakSalesBasis": "My estimate, worldwide, on the same patient pool as the tracker's Incyte record: about 135,000 diagnosed in the US, of whom 7,000 to 10,000 have severe or repeated bleeds (secondary, analysts); 8,500 x 8% = 680 patients x $350,000 net = $238M, plus $112M elsewhere (about 450 patients at $250,000) = $350M, about 1,130 patients. The Incyte record gives latarcibart 13% of the same pool and $550M: it is about two and a half years ahead, covers all types and has Phase 3 under way. HMB-002 gets less because it comes second and does not suit Type 3. The two records together put 21% of the pool on a new antibody, so they are not counted twice. The company's figures are wider: about 140,000 diagnosed in the US and more than 50,000 who need treatment for bleeding. Vonvendi, by vein twice a week, was cleared for prevention in all adult types in September 2025.",
+   "currentAnnualSalesUSDm": 0,
+   "launchYear": 2032.5,
+   "yearsToPeak": 6,
+   "loeYear": 2044.5,
+   "loeBasis": "Launch at 2032.5, my estimate: Phase 1/2 to July 2027, a pivotal trial from about mid-2028 with a run-in and a year of treatment, data about 2031, then filing and review. The first-pass row's 2031 looks too early. Exclusivity: 12 years for a new US biologic gives 2044.5. Patent applications, if granted, run to February 2043 and August 2044 on the antibody and February 2046 on dosing (read in search extracts).",
+   "remainingDevCostUSDm": 140,
+   "milestonesUSDm": 0,
+   "posNextCatalystPct": 70,
+   "posApprovalPct": 15,
+   "posBaseRatePct": 10,
+   "posRationale": "Base rate for Phase 1: 10%, raised to 15%; the first draft had Phase 2 and 20%. Up, 5 points: the drug has been given to patients, not volunteers; raising a patient's own von Willebrand factor and Factor VIII is what the standard treatments do, and one 150 mg dose raised both at least 2.4-fold; eight of nine people had no treated bleed for 28 days; and no clots or serious related events were seen. Held there because that part was not built to measure bleeding, 28 days is short, no repeat-dose result is out, and people with almost no factor are studied only alongside factor concentrate. The rival in Phase 3 is counted in the share of patients, not in the odds. The February 2027 data would lift the odds to about 21% if good: $11.80 a share; if poor, $11.01. As Phase 2 at 20%, as first drafted: $11.67. Certain: $17.25; failure: $11.01; left out with its costs: $11.31.",
+   "keyTrial": "Velora Pioneer, Part B: repeat doses for about 21 weeks. Management's bar is a fall in bleeding of at least 50% (third-party transcript).",
+   "efficacy": "Single dose of 150 mg, Type 1: factor levels at least 2.4-fold higher at peak. Eight of nine people assessed had no treated bleed in the 28 days after dosing; mean yearly rate 1.6 against 20.1 before. The company calls this descriptive. Doses of 20 mg and 50 mg gave rises of more than 1.5-fold.",
+   "safety": "No serious related events, no one stopped for side effects and no clots. The company says the profile supports possible monthly dosing.",
+   "evidenceGaps": "Any repeat-dose result; how many people have been dosed in all (no source gives it); Type 2A results; a pivotal design.",
+   "nextCatalyst": "Repeat-dose data at the EAHAD congress, February 2027 (guided).",
+   "competition": "Latarcibart (VGA039, bought by Incyte with Vega in July 2026 for $1.25B, by the tracker's Incyte record): Phase 3, monthly injection, bleeding down 73% to 87%, primary completion October 2028. Vonvendi and Wilate by vein. Emicizumab is in Phase 3 in Type 3 disease.",
+   "categoryName": "Von Willebrand disease",
+   "categoryArea": "Hematology",
+   "categoryComparators": "Latarcibart (Incyte), Vonvendi, Wilate, emicizumab",
+   "risks": [
+    "Bleeding does not fall with repeat doses",
+    "Latarcibart takes the market first",
+    "Clots as factor levels rise",
+    "Only some types of the disease respond"
+   ],
+   "sources": [
+    {
+     "name": "ClinicalTrials.gov NCT06754852 (HMB-002 Phase 1/2 in von Willebrand disease)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT06754852"
+    },
+    {
+     "name": "Hemab release: HMB-002 data at ISTH 2026 (repost on BioSpace)",
+     "date": "2026.07.12",
+     "url": "https://www.biospace.com/press-releases/hemab-therapeutics-presents-new-clinical-data-from-hmb-002-in-von-willebrand-disease-and-introduces-hmb-003-for-heavy-menstrual-bleeding-at-the-isth-2026-congress"
+    },
+    {
+     "name": "Hemab Q3 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.11.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526454414/d22670dex991.htm"
+    },
+    {
+     "name": "Hemab Q2 2026 results release (8-K Exhibit 99.1)",
+     "date": "2026.08.11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526343421/d180684dex991.htm"
+    },
+    {
+     "name": "Hemab IPO prospectus (424B4; trial data, market, licences, use of proceeds)",
+     "date": "2026.05.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526201458/d50309d424b4.htm"
+    },
+    {
+     "name": "Hemab Q3 2026 earnings call (third-party transcript)",
+     "date": "2026.11.10",
+     "url": "https://www.webull.com/news/15901142655102976"
+    },
+    {
+     "name": "ClinicalTrials.gov NCT07115004 (rival VGA039/latarcibart, VIVID-6 Phase 3)",
+     "date": "2026.12.24",
+     "url": "https://clinicaltrials.gov/study/NCT07115004"
+    },
+    {
+     "name": "National Bleeding Disorders Foundation: VGA039 interim data",
+     "date": "2025.12.09",
+     "url": "https://www.bleeding.org/news/interim-data-for-investigational-sub-q-vwd-therapy-presented-at-ash"
+    },
+    {
+     "name": "Hemab Form S-1 (patent dates; read as search extracts)",
+     "date": "2026.04.10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526151378/d50309ds1.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hemab Form 10-Q, 30 Sep 2026 (balance sheet, cover share count, costs)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526455376/coag-20260930.htm"
+  },
+  {
+   "name": "Hemab Form 10-Q, 30 Sep 2026: income statement",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526455376/R4.htm"
+  },
+  {
+   "name": "Hemab Form 10-Q, 30 Sep 2026: cash flow",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526455376/R7.htm"
+  },
+  {
+   "name": "Hemab Form 10-Q, 30 Sep 2026: liquidity and listing note",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526455376/R11.htm"
+  },
+  {
+   "name": "Hemab Form 10-Q, 30 Sep 2026: licences and commitments (Novo Nordisk, Genmab, Gubra)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526455376/R18.htm"
+  },
+  {
+   "name": "Hemab Form 10-Q, 30 Sep 2026: warrants and options",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526455376/R21.htm"
+  },
+  {
+   "name": "Hemab Form 10-Q, 30 Sep 2026: outside research cost by programme",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526455376/R23.htm"
+  },
+  {
+   "name": "Hemab Q3 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.11.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526454414/d22670dex991.htm"
+  },
+  {
+   "name": "Hemab Q2 2026 results release (8-K Exhibit 99.1)",
+   "date": "2026.08.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526343421/d180684dex991.htm"
+  },
+  {
+   "name": "Hemab IPO prospectus (424B4; trial data, market, licences, use of proceeds)",
+   "date": "2026.05.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526201458/d50309d424b4.htm"
+  },
+  {
+   "name": "Hemab Form S-1 (patent dates; read as search extracts)",
+   "date": "2026.04.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2114044/000119312526151378/d50309ds1.htm"
+  },
+  {
+   "name": "Hemab release: SOLARA started; FDA advice on design (repost on Finviz)",
+   "date": "2026.11.09",
+   "url": "https://finviz.com/news/418877/hemab-therapeutics-initiates-solara-a-pivotal-phase-3-trial-of-sutacimig-in-glanzmann-thrombasthenia"
+  },
+  {
+   "name": "Hemab release: sutacimig data at ISTH 2026 (repost on BioSpace)",
+   "date": "2026.07.14",
+   "url": "https://www.biospace.com/press-releases/hemab-therapeutics-presents-clinical-and-preclinical-data-from-sutacimig-in-glanzmann-thrombasthenia-and-factor-vii-deficiency-at-the-isth-2026-congress"
+  },
+  {
+   "name": "Hemab release: HMB-002 data at ISTH 2026 (repost on BioSpace)",
+   "date": "2026.07.12",
+   "url": "https://www.biospace.com/press-releases/hemab-therapeutics-presents-new-clinical-data-from-hmb-002-in-von-willebrand-disease-and-introduces-hmb-003-for-heavy-menstrual-bleeding-at-the-isth-2026-congress"
+  },
+  {
+   "name": "Hemab release: Factor VII deficiency data at ASH 2026 (repost on Finviz)",
+   "date": "2026.12.14",
+   "url": "https://finviz.com/news/433192/hemab-therapeutics-presents-clinical-data-for-sutacimig-in-factor-vii-deficiency-and-preclinical-data-for-hmb-003-in-menstrual-bleeding-at-the-68th-ash-annual-meeting"
+  },
+  {
+   "name": "Hemab Q3 2026 earnings call (third-party transcript)",
+   "date": "2026.11.10",
+   "url": "https://www.webull.com/news/15901142655102976"
+  },
+  {
+   "name": "Hemab release: FDA breakthrough therapy designation",
+   "date": "2026.03.05",
+   "url": "https://www.prnewswire.com/news-releases/hemab-therapeutics-receives-fda-breakthrough-therapy-designation-for-sutacimig-in-glanzmann-thrombasthenia-302704598.html"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07935356 (SOLARA, sutacimig Phase 3 in Glanzmann thrombasthenia)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07935356"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06211634 (sutacimig Phase 1/2 in Glanzmann thrombasthenia)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06211634"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07347249 (sutacimig Phase 2 in Factor VII deficiency)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07347249"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT06754852 (HMB-002 Phase 1/2 in von Willebrand disease)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT06754852"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07798505 (HMB-003 Phase 1)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07798505"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07115004 (rival VGA039/latarcibart, VIVID-6 Phase 3)",
+   "date": "2026.12.24",
+   "url": "https://clinicaltrials.gov/study/NCT07115004"
+  },
+  {
+   "name": "National Bleeding Disorders Foundation: VGA039 interim data",
+   "date": "2025.12.09",
+   "url": "https://www.bleeding.org/news/interim-data-for-investigational-sub-q-vwd-therapy-presented-at-ash"
+  },
+  {
+   "name": "National Bleeding Disorders Foundation: sutacimig data at ASH 2025",
+   "date": "2025.12.12",
+   "url": "https://www.bleeding.org/news/trial-results-for-investigational-glanzmann-thrombasthenia-therapy-presented-at-ash"
+  },
+  {
+   "name": "Gubra release: HMB-003 came from its collaboration with Hemab",
+   "date": "2026.09.17",
+   "url": "https://mfn.se/a/gubra/gubra-collaboration-partner-hemab-announces-first-participant-dosed-in-phase-1-clinical-trial-of-hmb-003-an-investigational-therapy-for-the-management-of-heavy-menstrual-bleeding"
+  },
+  {
+   "name": "African Health Sciences, 2020: Glanzmann's thrombasthenia: a rare bleeding disorder in a Nigerian girl (prevalence about 1 in 1,000,000; PubMed)",
+   "date": "2020.06.01",
+   "url": "https://doi.org/10.4314/ahs.v20i2.27"
+  },
+  {
+   "name": "Maedica, 2023: Hemorrhage of Upper Digestive and Respiratory Tracts in a Child with Glanzmann Thrombasthenia (about 1 per 1,000,000 births; PubMed)",
+   "date": "2023.06.01",
+   "url": "https://doi.org/10.26574/maedica.2023.18.2.363"
+  },
+  {
+   "name": "Haematologica, 2020: Glanzmann thrombasthenia: genetic basis and clinical correlates (review; PubMed)",
+   "date": "2020.04.01",
+   "url": "https://doi.org/10.3324/haematol.2018.214239"
+  },
+  {
+   "name": "AJMC: Hympavzi launch price $795,600 a year (secondary; search extract)",
+   "date": "2024.10.11",
+   "url": "https://www.ajmc.com/view/fda-approves-marstacimab-first-weekly-sub-q-option-for-hemophilia-b"
+  },
+  {
+   "name": "BioSpace: Qfitlia price (secondary; search extract)",
+   "date": "2025.12.31",
+   "url": "https://www.biospace.com/business/the-top-5-highest-priced-drugs-launched-in-2025"
+  },
+  {
+   "name": "Yahoo Finance daily closes for COAG (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/COAG?range=1y&interval=1d"
+  },
+  {
+   "name": "Yahoo Finance: Danish kroner per US dollar, 6.98 (secondary)",
+   "date": "2026.12.24",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/DKK=X?range=5d&interval=1d"
+  },
+  {
+   "name": "SEC EDGAR filing list for Hemab, CIK 0002114044",
+   "date": "2026.12.24",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002114044&type=&dateb=&owner=exclude&count=40"
+  }
+ ],
+ "researchNotes": "Researched on request on 24 Dec 2026 from two fact files compiled that day (finances and deals; drugs, trials and markets) from SEC filings, company releases and ClinicalTrials.gov, and from daily share prices. A separate source check the same day opened the main figures again and confirmed them; its corrections are taken in: the 84% fall is in all treated bleeds and only in the low-dose weekly group, and the 62% is in intensive-treatment bleeds. It did not cover market sizes, rivals or comparator prices. Filings were read through a page tool that returns extracts, so check wording before quoting it. The Q3 10-Q's discussion, risk factors and Part II, and the prospectus's licence and patent pages, were cut off.\n\nModel check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $49.04): Glanzmann thrombasthenia $148.0M (present value of profits $473.2M, of development $88.6M), Factor VII deficiency -$4.2M, HMB-002 $12.7M; together $156.4M, plus cash $430.2M = equity $586.7M; $11.56 per diluted share (-76%). After costs $6.88 (-86%; spending with a present value of $399.7M and a $400M raise). Stress test $9.06 (-82%); stress test after costs $4.55 (-91%). The stress test drops the two lines that are before Phase 3. Modelled sales before odds: $30M in 2032, $137M in 2033, $521M in 2035.\n\nWhat the market pays for. $2,489M on diluted shares ($2,292M on basic) plus no debt less $430.2M of cash = $2,059M for the drugs, 13.2 times the model's $156.4M, and the model leaves out spending worth $399.7M on top. At this record's odds the model value equals the price when sutacimig sells about $4,200M a year in both uses, 8.4 times the $500M used. At the same prices that is about 9,300 patients: 93% of the roughly 10,000 people the company counts with either disease in all its chosen regions, and 3.3 times the 2,860 this record counts with either disease in the US and Europe. Spread over all three diseases at these odds, every line's sales would have to be 7.0 times the figures used: about 15,700 patients where the model has 2,240. That is 85% of some 18,500 people: the 10,000 the company counts with the two rare diseases in its regions and the 8,500 US von Willebrand patients with severe or repeated bleeds. With only the Glanzmann line moved it takes about $3,600M; after costs, about $5,000M. With both sutacimig uses certain it still needs about $1,900M. With all three uses certain, every line's sales would have to be 2.3 times the figures used. So the price implies both near-certain approvals and far more patients or a bigger second market. My reading is that it pays for von Willebrand disease and perhaps heavy menstrual bleeding, where nothing has been proven. As a yardstick, Incyte paid $1.25B up front in July 2026 for latarcibart, a Phase 3 drug in the larger of Hemab's diseases; Hemab's drugs are priced well above that.\n\nSensitivities (value per share, then after costs). Glanzmann use certain $16.22 and $10.92; failing $6.90 and $3.22 (spending unchanged, though it would be cut); at two thirds of its odds (33%) $10.01 and $5.60; at the first draft's 57% $12.21 and $7.43; its peak sales halved $9.23 and $4.98, doubled $16.22 and $10.92, on the literature's patient count (about $220M) $9.46 and $5.17; its launch a year later (spending to 2034.5, raise $480M) $10.97 and $6.33. HMB-002 failing $11.01 and $6.42, left out with its costs $11.31 and $6.67, certain $17.25 and $11.84, as Phase 2 at 20% $11.67 and $6.97. Factor VII deficiency failing $11.37 and $6.72, certain $12.84 and $7.96. Sutacimig failing in both uses $6.71 and $3.09, certain in both $17.50 and $12.07. Partners at the top of the disclosed ranges (margin 53%) $11.38 and $6.72, at the bottom (56%) $11.65 and $6.95, drug sold by a third party (50%) $11.10 and $6.49. Every approval certain $23.19 and $17.31, 47% of the price before costs; that with all sales doubled $42.45 and $35.81. Discount rate 10.5% (also the commercial-stage rate) $12.59 and $7.55, 13.5% $10.72 and $6.35. Yearly spending 20% higher ($103M, raise $515M) $6.54 after costs, 20% lower ($69M, raise $285M) $7.31. Exclusivity on sutacimig to April 2040 $10.73 and $6.19, to 2045 $11.91 and $7.17. Development costs doubled $8.39 and $4.33. No raise $3.68 after costs.\n\nProfile: clinical stage, because the company sells nothing. What drives the result: the cash ($8.48 of the $11.56), then sutacimig's patients times price, then its odds, then yearly spending.\n\nDevelopment cost, my estimate because no budget is given. Glanzmann $115M: SOLARA about $65M, launch batches $30M, adolescents, pharmacology and the filing $14M, Novo Nordisk's milestone $6M. Factor VII deficiency $55M: the Phase 2 and a small pivotal trial. HMB-002 $140M: the rest of the Phase 1/2 $25M, a pivotal trial $70M, manufacturing and filing $45M. The prospectus set aside $120M to $130M of the IPO money for sutacimig and $60M to $70M for HMB-002, which would not reach approval. Outside cost in Q3 2026 was $7.4M and $3.7M.\n\nHow double counting was avoided: the three lines are separate patients; the partners' shares are in the margin only and Novo Nordisk's milestone in development only; the FDA's advice and the clots are in the odds, and only the exclusion of people with past clots is in the sales; outside trial cost of the three lines is in development and staff in the yearly spending; the need for money is in the raise and not in the odds.\n\nDifferences from the tracker. The Incyte record values latarcibart in von Willebrand disease on 8,500 US patients with severe or repeated bleeds; the same pool, price ($350,000 net) and margin are used here with a smaller share. The fact file still names Star/Vega as that drug's owner; the tracker has Incyte as owner since July 2026. The Genmab record does not mention its share of sutacimig's profit: at $500M of sales, 8% of net profit would be about $26M a year before odds. The Alnylam record covers Qfitlia sales, not its price. First-pass row (unchecked): $600M of sutacimig sales from 2029 at a 65% margin and 65% odds, HMB-002 $500M from 2031 at 25%, exclusivity 2041 and 2043, development $150M and $200M, debt of $1M. On this record's cash and shares that row gives $21.46. This record launches later (the registry's November 2029), takes the partners' shares out, counts patients from the prevalence the company gives, adds Factor VII deficiency, and finds no debt. The row expected HMB-002 data at ASH in December 2026; they are due in February 2027.\n\nShares in 2026: sold at $18.00, first close $34.00 on 1 May, $25.34 the next trading day; a low close of $24.98 on 12 Jun; up 10% on 14 Jul, the day of the ISTH data; a high close of $54.94 on 14 Aug; down to $28.37 on 6 Oct (no company news found that explains it); $49.02 on 6 Nov; down 13% to $42.81 on 9 Nov, the day the SOLARA release gave the FDA's advice, and 9% more on 10 Nov, the day of the results; up 10% to $46.53 on 14 Dec, the day of the ASH data; $49.04 on 24 Dec. The link between news and moves is my reading of the dates.\n\nCould not be confirmed from a primary source: patent dates of Hemab's own applications, comparator prices, the 14% prevention figure's detail, analyst figures and share prices. Not found: exact partner percentages, the event that triggers Novo Nordisk's milestone, the third clot's dose, results by dose with patient counts, the number of people given HMB-002, its origin, and any diagnosed-patient count. People are referred to by role.\n\nSecond check, 24 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code, the registry record of the HMB-002 study, and the company's second- and third-quarter results releases on sec.gov, read through a page tool). What changed. Sutacimig's odds in Glanzmann thrombasthenia fell from 57% to 50%. The draft took three points off the base rate for a single-arm trial that the FDA advised the company to reconsider and for clots in three of 34 people; the check takes ten: 75% that SOLARA meets its goal and two in three that regulators then approve. Its launch moved from 2031.0 to 2031.5, because sales from the start of 2031 would need a licence application about two months after results that are due early in 2030, and the end of its 12 years of US exclusivity moved with it, to 2043.5. HMB-002 is entered as Phase 1, not Phase 2, at 15%, not 20%: only single-dose results are reported and no primary source says that repeat dosing has begun, though an unofficial call transcript implies it has. The Factor VII deficiency line keeps Phase 2, the registry's label for a drug already given weekly in another disease, but its odds fell from 25% to 20%, because its trial gives one dose and measures no bleeding, and its launch moved from 2032.0 to 2032.5. The spending runs to 2033.5, not 2033.0; the yearly figure went from $88M to $86M, because the selling cost is weighted by the lower odds and spread over more years; and the raise went from $375M to $400M. Values per share, first draft to checked: model $12.58 to $11.56; after costs $7.77 to $6.88; stress test $9.46 to $9.06; stress test after costs $4.69 to $4.55. What was kept: cash, debt and the share count (46.731M + 3.787M + 0.232M = 50.75M); peak sales of $400M, $100M and $350M, each stated as patients times price; the 55% and 60% margins, in which each partner's share is taken once; the development costs; both grades and the verdict. Added: the literature's rate for Glanzmann thrombasthenia, about one in a million, well under the company's US range, with the value on that count ($9.46); the share of the company's 10,000 patients that the price needs (93%); and the value at two thirds of sutacimig's odds ($10.01). The first day of the February 2027 event is now 1 Feb, because the days of the congress were not found. Could not be confirmed from a primary source: that any patient has had a second dose of HMB-002; how many people were in the low-dose weekly group behind the 84% fall, and whether its dose is the Phase 3 dose; the dose of the third clot; any count of diagnosed patients; the days of the EAHAD congress; Hemab's own patent dates and the comparator prices, which still rest on search extracts. The Genmab record still omits its share of sutacimig's profit; it was not edited.",
+ "valueCase": {
+  "whyCheap": "The shares are not below the model value; they are 4.2 times it. They were sold at $18.00 in May 2026 and closed at $49.04 on 24 Dec. The market pays about $2,059M for the drugs; the model finds $156.4M. What supports the price is a first-in-disease drug with breakthrough status, early signs in a larger disease, a string of trials to come, and the $1.25B that Incyte paid for a rival.",
+  "marketFears": [
+   "The FDA asks for a randomised trial of sutacimig",
+   "More clots",
+   "Too few patients",
+   "Latarcibart takes von Willebrand disease first",
+   "More shares are sold before SOLARA reads out"
+  ],
+  "closesGap": [
+   {
+    "event": "HMB-002 repeat-dose data at EAHAD (guided)",
+    "date": "2027-02-28"
+   },
+   {
+    "event": "Sutacimig Phase 2 data in Factor VII deficiency (my estimate)",
+    "date": "2028-03-31"
+   },
+   {
+    "event": "SOLARA results (my estimate)",
+    "date": "2030-04-30"
+   }
+  ],
+  "trapRisks": [
+   "Even with all three approvals certain the model gives $23.19 a share, 47% of the price.",
+   "If sutacimig fails in both uses the value is $6.71 before costs and $3.09 after them; $8.48 a share is cash.",
+   "No result that settles sutacimig is due for three years.",
+   "Good HMB-002 data in February lift the model only to $11.80.",
+   "Genmab's share reaches value allocated to sutacimig in a takeover, so a buyer would not get all of it."
+  ],
+  "financing": "Cash $430.2M, no debt, guided \"into 2029\", before SOLARA's registry completion date. On this record's schedule the company needs about $832M from 30 Sep 2026 to 2033.5 and is short by about $402M, entered as $400M. The model counts the new shares at its own value, $11.56, which makes 34.6M; at the share price the same raise would take 8.2M.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model gives $11.56 a share against $49.04 (-76%), of which $8.48 is cash. After $86M a year of other spending and a $400M raise it is $6.88 (-86%); the stress test gives $9.06 (-82%), and $4.55 (-91%) with the costs as well. The drug seems to work, but the patients are few, two partners share it and the proof is three years off. The price needs about $4,200M a year of sutacimig sales, or a large success in a disease where the company has no proof yet."
+ },
+ "_verified": true,
+ "longTermAssets": {
+  "grade": "Unproven",
+  "anchorAsset": "Sutacimig, bispecific antibody, Glanzmann thrombasthenia",
+  "reason": "No approved drug and no controlled result. If approved, sutacimig would be alone in its disease with protection to about 2043, but the disease is very rare and Novo Nordisk and Genmab share the profit. HMB-002 is early and behind a rival.",
+  "exclusivityThrough": "2043",
+  "threats": [
+   "A demand for a randomised trial",
+   "The composition patent ends in 2040 unless extended",
+   "Latarcibart and other antibodies in von Willebrand disease"
+  ],
+  "checked": true
+ },
+ "spending": {
+  "date": "2026-12-24",
+  "checked": true,
+  "annualUSDm": 86,
+  "annualBasis": "From the Q3 2026 accounts times four. General and administrative cost $5.119M a quarter, $20.5M a year. Research staff $6.066M, $24.3M. Discovery and other outside research $4.331M, $17.3M. HMB-003 outside cost $2.163M, $8.7M. The rest of research cost, which I take to be stock pay, $0.955M, $3.8M. Together $18.634M a quarter, $74.5M a year. Selling: about $45M of preparation before a mid-2031 launch, spent only if SOLARA works (75%), and $60M a year for two years after it, less the $38M that the engine's stepped margin leaves for such costs on the first sales, at the 50% odds: $75M over 6.6 years, $11.3M a year (my estimates; no budget is published). Total $85.8M, entered as $86M. Stock compensation of $2.2M a quarter ($8.6M a year) is in it; without it the value after costs is $7.35. Not in it: outside cost of sutacimig and HMB-002, which the drug lines charge; interest, $3.4M in Q3, which is not credited; and a real HMB-003 programme in patients.",
+  "untilYear": 2033.5,
+  "untilBasis": "Sutacimig in Glanzmann thrombasthenia, the line with the most value, is modelled to launch at 2031.5; the tracker charges these costs to two years after it: 2033.5, 6.6 years from the valuation date.",
+  "raiseUSDm": 400,
+  "raiseBasis": "From 30 Sep 2026 to 2033.5 is 6.75 years. Yearly spending in cash $77.4M ($86M less $8.6M of stock compensation) x 6.75 = $522M, plus $310M of development for the three lines, not weighted by odds = $832M, against $430.2M of cash: short by $402M, entered as $400M. At about $58M a year of development the cash lasts to about 2029.9, which fits the company's \"into 2029\". Not credited: interest and profit on the first two years of sales. The new shares are counted at $11.56, the model value, because the price is above it: 34.6M of them. Fewer would be needed if a programme failed and its trials stopped.",
+  "_checkNote": "Checked in the review of 24 Dec 2026. The yearly figure was rebuilt from the third-quarter lines that an independent checker confirmed at the source (5.119 + 6.066 + 4.331 + 2.163 + 0.955 = 18.634 a quarter, $74.5M a year): the outside costs of sutacimig and HMB-002 ($7.382M and $3.742M a quarter) are left to the drug lines, HMB-003 and discovery are in, and stock compensation ($8.6M a year) is in the yearly figure and out of the cash schedule. The selling cost is kept as the draft built it: the part of a launch budget that the drug's margin does not cover, weighted by the odds. Several reviewed records leave selling after launch to the margin; on that footing the yearly figure would be $80M, the raise $360M and the value after costs $7.02. Changed: the end year from 2033.0 to 2033.5 (sutacimig's launch moved to 2031.5, and the rule is the lead drug's launch plus two years); the yearly figure from $88M to $86M (selling weighted at 50% odds, not 57%, and spread over 6.6 years, not 6.1); and the raise from $375M to $400M ($77.4M x 6.75 years = $522M, plus $310M of development, less $430.2M of cash = $402M). The development cost of the three lines is in the cash schedule once and is not in the yearly figure. The engine charges the yearly spending from 25 Nov 2026, so the 56 days from the balance sheet to that date are in the raise but are taken off neither the cash nor the value, as in the tracker's other records."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-24",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "sutacimig-glanzmann",
+  "drug": "Sutacimig",
+  "indication": "Glanzmann thrombasthenia, prevention of bleeding",
+  "evidence": "Open-label Phase 1/2 in 34 people, 31 assessed: treated bleeds fell 19% to 87% on average depending on the regimen, and 92% of those who bled in the run-in improved. No control group.",
+  "vsStandard": "No drug is approved for prevention, so there is nothing to compare with; usual care is platelets and NovoSeven after a bleed.",
+  "mechanism": "Factor VIIa treats bleeds in this disease already. Holding the patient's own supply on platelets to prevent them is new.",
+  "path": "SOLARA, single arm against each person's own run-in, primary completion November 2029; launch modelled at mid-2031.",
+  "risk": "The FDA recommended considering a randomised design, so the pivotal design is not fully agreed; and three of 34 people had clots.",
+  "provesIt": {
+   "event": "SOLARA results (my estimate)",
+   "date": "2030-04-30"
+  }
+ }
+}
