@@ -5,167 +5,174 @@
  "hq": "San Francisco, California",
  "website": "https://www.vir.bio",
  "status": "independent",
- "statusNote": "No acquisition, merger or tender offer found. The Q3 10-Q, the SEC filing index fetched 2026-11-28 (latest filing 2026-11-16) and the stocktitan headline list (latest item 2026-11-12) show none. Astellas (VIR-5500) and Gilead (PRO-XTEN T-cell engagers) are licensing partners and small shareholders (Astellas bought 7.24M shares, Gilead 1.77M), not acquirers.",
+ "statusNote": "Independent. No merger, tender offer or strategic review was found in the SEC filing list read on 25 Dec 2026, whose newest 8-K is dated 16 Nov 2026. Astellas (7.24M shares bought in April 2026) and Gilead (1.77M in October 2026) are licensing partners with small holdings, not acquirers; Gilead's shares carry a one-year standstill.",
  "profile": "clinical_stage",
- "oneLiner": "Vir is a San Francisco biotech with a Phase 3 hepatitis delta combination (tobevibart plus elebsiran) and a masked T-cell engager oncology platform partnered with Astellas and Gilead.",
- "whyOnList": "ECLIPSE 1, the first Phase 3 of tobevibart plus elebsiran in hepatitis delta, met its primary endpoint on 2026-11-08. ECLIPSE 2 and 3 read out in Q1 2027 and a US filing is planned for mid-2027, so the next 18 months cover the path to a first FDA decision around H1 2028. The stock screens only mildly cheap: the model value is about $11 to $12 per diluted share against $9.81, and cash is 62% of the $1.83B market cap.",
+ "oneLiner": "Vir is a San Francisco biotech with a Phase 3 hepatitis delta combination (tobevibart plus elebsiran) and masked T-cell engagers for cancer, one shared with Astellas and three early ones licensed to Gilead.",
+ "whyOnList": "The first Phase 3 of tobevibart plus elebsiran in hepatitis delta met its goal on 8 Nov 2026; two more trials report in the first quarter of 2027. At $8.92 the diluted market value is $1,724M. Take off $1,131.7M of cash and the market pays $593M for the drugs less all future overhead. The model gives the drugs $384M and the overhead a cost of $1,005M. The shares come to $7.89 (-12%) before those costs and $3.98 (-55%) after them.",
  "therapeuticAreas": [
   "Hepatitis delta",
   "Solid tumor oncology",
   "Infectious disease"
  ],
  "market": {
-  "price": 9.81,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 1827.3,
+  "price": 8.92,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 1661.5,
   "sharesBasicM": 186.27,
   "sharesDilutedM": 193.3,
-  "sharesNote": "Basic: 171,270,773 shares on the 10-Q cover (2026-10-28, includes 1,765,486 shares issued to Gilead in October) plus 15,000,000 shares sold at $10.00 in the offering priced 2026-11-12 = 186.27M. The 8-K and final prospectus supplement (both filed 2026-11-16) say closing was expected on 2026-11-16; no later filing confirms the closing or the underwriters' option, so closing is treated as done but unverified. The 30-day option for 2.25M more shares (expires about 2026-12-12) is excluded; the stock has traded at or below $10.09 since, so exercise is unlikely (if exercised: about $21M net cash). No pre-funded warrants. Diluted adds 6.55M RSUs (6.42M at 2026-09-30 plus 0.13M granted Oct 1 to Nov 11) and about 0.5M for in-the-money options (estimate; 9.49M options at 2026-09-30 carry a $17.30 weighted-average strike, so most are out of the money at $9.81). No convertible notes. Cash = $901.3M at 2026-09-30 (cash $218.9M, short-term investments $235.8M, long-term investments $442.9M) plus $90.0M received from Gilead on 2026-10-09 ($65.0M upfront, $25.0M equity) plus $140.4M estimated net offering proceeds per the 8-K. Restricted cash of $8.8M is excluded. Without the offering, cash would be $991.3M.",
+  "sharesNote": "Basic 186.27M: 171,270,773 shares on the 10-Q cover (28 Oct 2026, with the 1,765,486 issued to Gilead) plus the 15,000,000 sold at $10.00 in the offering priced on 12 Nov 2026. Closing was expected on 16 Nov. No filing found confirms it, so it is treated as done but unconfirmed. The underwriters' 30-day option on 2.25M more shares is left out: no filing says whether it was used, and the shares traded both above and below $10.00 while it was open. If it was used in full, cash is about $21.1M higher and the model value $7.91. If the sale had not closed at all: $7.77. Diluted 193.3M: plus 6.62M stock units (6,417,276 at 30 Sep, 128,731 granted since and 75,000 planned for the new finance chief) and about 0.4M net shares for cheap options, my estimate: the 9,487,422 options have an average price of $17.30 and their spread is not disclosed. No warrants, pre-funded warrants or convertible notes were found.",
   "cashUSDm": 1131.7,
   "cashDate": "2026-09-30",
+  "cashNote": "$901.3M at 30 Sep 2026 (cash $218.9M, short-term investments $235.8M, long-term investments $442.9M, and $3.7M of Brii shares) plus $90.0M received from Gilead in October ($65.0M upfront, $25.0M of equity) plus about $140.4M net from the November share sale = $1,131.7M. The shares of both are in the count. The old record added the $3.7M of Brii shares a second time as another asset; that is corrected. Restricted cash of $8.8M is left out. Not deducted: spending since September, as in the tracker's other records.",
   "debtUSDm": 0,
-  "debtNote": "No borrowings at 2026-09-30 (10-Q). The $90.8M that stockanalysis.com shows as debt is operating lease liabilities (about $110.4M of payments through 2035) and is excluded. A $33.0M noncurrent contingent consideration obligation (Humabs acquisition milestones) is also excluded as a contingent liability, not debt.",
+  "debtNote": "No loan, note or royalty financing at 30 Sep 2026 (10-Q). Left out: operating leases of $90.8M, which data sites show as debt and whose rent is in the yearly spending; and $33.0M of contingent payments to the former owners of Humabs, which are in the costs of the hepatitis delta line.",
   "quarterlyOpexUSDm": 104.5,
-  "runwayGuidance": "Before the Gilead payment and the offering, management said its $901.3M would fund operations into the second half of 2028 (Q3 release and 2026-11-12 prospectus). No updated runway guidance was found after the offering. The 10-Q says R&D will increase substantially in absolute dollars over time.",
+  "runwayGuidance": "4 Nov 2026: cash is expected to fund operations \"into the second half of 2028\". That is on the $901.3M at 30 Sep and leaves out the $90.0M from Gilead and the November share sale. No later statement was found.",
   "ltmRevenueUSDm": 302.8,
   "consensusPriceTargetUSD": 23.13,
-  "analystRatingSummary": "8 analysts: 5 Strong Buy, 3 Buy, 0 Hold; mean target $23.13 (range $17-30) per stockanalysis.com, Nov 2026. Finviz shows 9 analysts (6 Buy, 3 Hold) and a $23.12 mean."
+  "analystRatingSummary": "StockAnalysis (secondary, November 2026, not re-checked): 8 analysts, mean target $23.13, range $17 to $30. Revenue is the last four quarters; $303.6M of partner upfronts (Norgine $64.3M, Astellas $239.3M) explains all of it."
  },
- "otherAssetsUSDm": 3.7,
- "otherAssetsNote": "Brii Bio Parent ordinary shares at fair value $3.7M at 2026-09-30 (10-Q). No priority review voucher or royalty stream is in hand. Gilead milestones (up to $45M near term and $1.74B later) are not valued here.",
+ "otherAssetsUSDm": 10,
+ "otherAssetsNote": "$10M: the $20.0M Astellas owes when manufacturing know-how has been handed over, expected in the second or third quarter of 2027. Less Sanofi's 20% share ($4.0M), at 85% odds (my estimate), after 21% tax and a short discount. It is not in the milestones of the VIR-5500 line. Not valued: up to $45.0M of near-term preclinical milestones from Gilead, which have a size but no date, and up to $1.74B later; VIR-5818 (HER2, Phase 1/2) and VIR-5525 (EGFR, Phase 1), both wholly owned, whose cost is in the yearly spending; Brii's rights in Greater China beyond the small royalty in the hepatitis delta line; and any royalty from GSK's respiratory virus programme. Brii shares ($3.7M) are in cash. Tax: the engine takes 21% of each line's profit. Past tax losses are not valued, and the size of its loss carryforwards was not reached in the 10-K parts read.",
  "thesis": {
   "bull": [
-   "ECLIPSE 2 and 3 repeat ECLIPSE 1 (79% undetectable HDV RNA at week 48, no discontinuations), the FDA accepts a mid-2027 filing with priority review, and approval comes in H1 2028.",
-   "Cash of about $1.13B covers the launch and the oncology build, and on the Q3 burn it lasts into 2029 without another raise.",
-   "A head-to-head win against Gilead's Hepcludex in ECLIPSE 3 makes tobevibart plus elebsiran a front-line option, and finite-treatment data from SOLSTICE point to a differentiated label.",
-   "VIR-5500 pivotal trials start in 2027 with Astellas funding 60% of global clinical costs and owing up to $1.39B of milestones, and the Gilead and Astellas deals validate the PRO-XTEN platform."
+   "ECLIPSE 1 left virus undetectable in 79% of patients at week 48, against 20% for Hepcludex at week 48 and 11% to 40% for rival brelovitug at 24 or 48 weeks, all in separate trials; ECLIPSE 3 tests the edge over bulevirtide directly.",
+   "Cash of $1,131.7M is $5.85 a share, with no debt, and lasts past a first FDA decision.",
+   "US bulevirtide is said to cost about $283,000 a year. At the old record's $1,200M of peak sales the model value would be $9.87.",
+   "Astellas pays 60% of VIR-5500's global costs and could owe up to $1.39B in milestones; Gilead paid $90.0M for three preclinical engagers."
   ],
   "bear": [
-   "Hepcludex is already approved in the US (2026-05-22) and Mirum plans a brelovitug BLA in H1 2027, so Vir would be third to market.",
-   "Finite treatment would shrink the treated patient pool over time, and diagnosed hepatitis delta is a small population.",
-   "Royalties to Alnylam (low double digits to mid-teens), a Norgine royalty-only structure in Europe and Brii's Greater China rights cut the margin to roughly a third of worldwide sales.",
-   "Opex of $104.5M a quarter and rising means another equity raise around launch; the November raise was priced at $10.00, 17.5% below the prior close.",
-   "The oncology assets are Phase 1 and shared with partners, so they add little value in the model."
+   "Costs that no drug line carries run at about $340M a year. To 2030.5 their present value is $1,005M, against $384M for the drugs.",
+   "Vir would be third to market: Hepcludex is on sale in the US and Mirum aims to launch brelovitug in the fourth quarter of 2027.",
+   "Only 10% to 15% of about 61,000 US patients with active virus are diagnosed.",
+   "Liver enzymes became normal in 53% of patients, no better than brelovitug showed.",
+   "VIR-5500 rests on 17 patients with a measured PSA response, and no newer data have been shown since January 2026."
   ],
-  "keyDebate": "Will ECLIPSE 2 and 3 and the FDA review make tobevibart plus elebsiran a preferred hepatitis delta regimen against Hepcludex and brelovitug, and is that worth more than the roughly $0.7B enterprise value the market assigns today?"
+  "keyDebate": "Is the best virus clearance in hepatitis delta worth enough to carry a company that spends more than $400M a year? The market pays $593M above cash; the model finds $384M of drugs and $1,005M of costs."
  },
  "catalysts": [
   {
-   "date": "2027-02-15",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
-   "certainty": "guided",
-   "event": "ECLIPSE 2 Phase 3 topline data: tobevibart plus elebsiran versus continued bulevirtide (then switch at week 24) in patients not virally suppressed on bulevirtide (open label, n about 150)",
-   "assetId": "tobevibart-elebsiran-hepatitis-delta",
-   "type": "Phase 3 readout",
-   "importance": "high",
-   "posPct": 88,
-   "winLooksLike": "Week-24 undetectable HDV RNA clearly above the bulevirtide-continuation arm, with no new safety signal. ECLIPSE 1 reached 79% undetectable at week 48 (a longer time point).",
-   "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
-  },
-  {
-   "date": "2027-02-15",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
-   "certainty": "guided",
-   "event": "ECLIPSE 3 Phase 2b/3 topline data: head-to-head versus bulevirtide in bulevirtide-naive patients (open label, n about 100, primary endpoint undetectable HDV RNA at week 48)",
-   "assetId": "tobevibart-elebsiran-hepatitis-delta",
-   "type": "Phase 3 readout",
-   "importance": "high",
-   "posPct": 80,
-   "winLooksLike": "Undetectable HDV RNA at week 48 well above the bulevirtide arm with no new safety signal, which supports payer access in Europe and against Hepcludex.",
-   "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
-  },
-  {
-   "date": "2027-02-15",
-   "windowEnd": "2027-03-31",
-   "dateLabel": "Q1 2027",
-   "certainty": "guided",
-   "event": "Virtual research investor event on the oncology strategy and new preclinical T-cell engager candidates",
+   "date": "2027-01-06",
+   "windowEnd": "2027-01-06",
+   "dateLabel": "6 January 2027",
+   "certainty": "fixed",
+   "event": "Virtual research event on the preclinical pipeline of tumour-selective drugs",
    "assetId": "",
    "type": "Other",
    "importance": "low",
+   "winLooksLike": "New candidates with a clear difference from rivals. It does not change the model.",
+   "sourceUrl": "https://finviz.com/news/430843/vir-biotechnology-to-host-research-investor-event-highlighting-cancer-immunotherapy-strategy-and-innovative-preclinical-pipeline"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027 (guided)",
+   "certainty": "guided",
+   "event": "ECLIPSE 2 (Phase 3) first results: a switch to tobevibart plus elebsiran against staying on bulevirtide, in patients whose virus bulevirtide has not suppressed (open label, about 150)",
+   "assetId": "tobevibart-elebsiran-hepatitis-delta",
+   "type": "Phase 3 readout",
+   "importance": "high",
    "posPct": 90,
-   "winLooksLike": "New candidates with clear differentiation and partner interest; the event does not change the model value on its own.",
-   "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-provides-corporate-update-and-reports-third-v93inlttf0mp.html"
+   "winLooksLike": "Undetectable virus at week 24 in far more patients than on bulevirtide, with no new safety signal.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526461407/d178815d424b5.htm"
+  },
+  {
+   "date": "2027-02-15",
+   "windowEnd": "2027-03-31",
+   "dateLabel": "First quarter of 2027 (guided)",
+   "certainty": "guided",
+   "event": "ECLIPSE 3 (Phase 2b) first results: head to head with bulevirtide (open label, about 100; undetectable virus at week 48)",
+   "assetId": "tobevibart-elebsiran-hepatitis-delta",
+   "type": "Phase 2 readout",
+   "importance": "high",
+   "posPct": 90,
+   "winLooksLike": "Undetectable virus near ECLIPSE 1's 79% and well above bulevirtide, and liver enzymes no worse.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526461407/d178815d424b5.htm"
   },
   {
    "date": "2027-02-24",
    "windowEnd": "2027-03-05",
-   "dateLabel": "Late Feb to early Mar 2027",
+   "dateLabel": "Late February to early March 2027 (estimated; the last 10-K came on 23 Feb 2026)",
    "certainty": "estimated",
-   "event": "Q4 and full-year 2026 results with cash, spend and 2027 guidance (date not announced; Vir filed its 10-K on 2026-02-23, 2025-02-27 and 2024-02-26)",
+   "event": "Full-year 2026 results: spending plan for 2027, cash runway with the new money, and launch plans",
    "assetId": "",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 85,
-   "winLooksLike": "Cash near $1.0B at year end and 2027 spend in line with a runway into 2029.",
+   "type": "Financial results",
+   "importance": "medium",
+   "winLooksLike": "Costs held near the third quarter's $104.5M and cash said to last into 2029.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026010749/vir-20251231.htm"
   },
   {
-   "date": "2027-04-01",
+   "date": "2027-06-30",
    "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
+   "dateLabel": "First half of 2027 (guided by Mirum)",
    "certainty": "guided",
-   "event": "Competitor: Mirum plans to submit its US BLA for brelovitug in hepatitis delta (company guidance after the AZURE-4 win)",
+   "event": "Rival: Mirum files brelovitug for hepatitis delta with the FDA",
    "assetId": "tobevibart-elebsiran-hepatitis-delta",
-   "type": "Other",
+   "type": "Competitor event",
+   "importance": "medium",
+   "winLooksLike": "A delay, which would shorten brelovitug's lead over Vir.",
+   "sourceUrl": "https://biospace.com/press-releases/mirum-pharmaceuticals-announces-primary-endpoint-met-in-azure-4-phase-3-study-and-highlights-long-term-brelovitug-data-presented-at-aasld"
+  },
+  {
+   "date": "2027-06-30",
+   "windowEnd": "2027-06-30",
+   "dateLabel": "First half of 2027 (guided by Janux)",
+   "certainty": "guided",
+   "event": "Rival: more data on JANX007, a masked PSMA engager of the same kind",
+   "assetId": "vir-5500-mcrpc",
+   "type": "Competitor readout",
    "importance": "low",
-   "posPct": 85,
-   "winLooksLike": "Mirum files on schedule; the later its filing and review, the longer Vir's window as second new regimen behind Hepcludex.",
-   "sourceUrl": "https://www.stocktitan.net/news/MIRM/mirum-pharmaceuticals-announces-primary-endpoint-met-in-azure-4-s633skv6yxvo.html"
+   "winLooksLike": "Longer control of disease, which would support the class.",
+   "sourceUrl": "https://finviz.com/news/417618/janux-therapeutics-reports-third-quarter-2026-financial-results-and-business-highlights"
   },
   {
    "date": "2027-07-15",
    "windowEnd": "2027-08-31",
-   "dateLabel": "Mid-2027",
+   "dateLabel": "Mid-2027 (guided)",
    "certainty": "guided",
-   "event": "US FDA submission (BLA expected) for tobevibart plus elebsiran in chronic hepatitis delta; the company calls it a comprehensive global filing package using all three ECLIPSE trials",
+   "event": "US filing of tobevibart plus elebsiran, with all three ECLIPSE trials",
    "assetId": "tobevibart-elebsiran-hepatitis-delta",
    "type": "Regulatory submission",
    "importance": "medium",
-   "posPct": 90,
-   "winLooksLike": "Submission on schedule with all three ECLIPSE trials in the package and a request for priority review.",
-   "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
+   "winLooksLike": "Filed on time with a request for priority review.",
+   "sourceUrl": "https://finviz.com/news/418755/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-eclipse-1-trial-for-elebsiran-and-tobevibart-in-chronic-hepatitis-delta"
   },
   {
-   "date": "2027-07-01",
-   "windowEnd": "2027-12-31",
-   "dateLabel": "2027",
+   "date": "2027-09-30",
+   "windowEnd": "2027-09-30",
+   "dateLabel": "Second or third quarter of 2027 (guided)",
    "certainty": "guided",
-   "event": "First pivotal trials of VIR-5500 in prostate cancer begin with Astellas",
+   "event": "$20.0M from Astellas on finishing the transfer of manufacturing know-how for VIR-5500",
    "assetId": "vir-5500-mcrpc",
-   "type": "Other",
-   "importance": "medium",
-   "posPct": 80,
-   "winLooksLike": "At least one registrational trial dosing in 2027 and a possible Astellas development milestone.",
-   "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-provides-corporate-update-and-reports-third-v93inlttf0mp.html"
+   "type": "Partner milestone",
+   "importance": "low",
+   "winLooksLike": "Paid on time; Sanofi would take up to $4M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026010749/vir-20251231.htm"
   },
   {
-   "date": "2027-09-15",
-   "windowEnd": "2027-11-15",
-   "dateLabel": "Q3 to early Q4 2027",
-   "certainty": "estimated",
-   "event": "FDA filing acceptance and review-priority decision for the tobevibart plus elebsiran submission (60-day filing review after a mid-2027 submission)",
-   "assetId": "tobevibart-elebsiran-hepatitis-delta",
-   "type": "Regulatory submission",
+   "date": "2027-12-31",
+   "windowEnd": "2027-12-31",
+   "dateLabel": "2027 (guided, no quarter)",
+   "certainty": "guided",
+   "event": "First pivotal trials of VIR-5500 begin with Astellas",
+   "assetId": "vir-5500-mcrpc",
+   "type": "Trial start",
    "importance": "medium",
-   "posPct": 92,
-   "winLooksLike": "Filing accepted without a refuse-to-file and granted priority review, which sets a decision date in H1 2028.",
-   "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
+   "winLooksLike": "A Phase 3 trial treating patients in 2027, with data in more than 17 patients behind it.",
+   "sourceUrl": "https://biospace.com/press-releases/vir-biotechnology-provides-corporate-update-and-reports-third-quarter-2026-financial-results"
   },
   {
-   "date": "2028-03-15",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "H1 2028 (if priority review)",
+   "date": "2028-03-31",
+   "windowEnd": "2028-08-31",
+   "dateLabel": "About March to August 2028 (my estimate; priority or standard review)",
    "certainty": "estimated",
-   "event": "FDA approval decision on tobevibart plus elebsiran for chronic hepatitis delta (about 8 months after a mid-2027 submission; standard review would push it to H2 2028)",
+   "event": "FDA decision on tobevibart plus elebsiran in hepatitis delta",
    "assetId": "tobevibart-elebsiran-hepatitis-delta",
    "type": "FDA decision",
    "importance": "high",
-   "posPct": 78,
-   "winLooksLike": "Approval for adults with and without cirrhosis, with a label that does not require prior bulevirtide failure and no boxed warning.",
-   "sourceUrl": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
+   "posPct": 89,
+   "winLooksLike": "Approval with and without cirrhosis, with no need to fail bulevirtide first.",
+   "sourceUrl": "https://finviz.com/news/418755/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-eclipse-1-trial-for-elebsiran-and-tobevibart-in-chronic-hepatitis-delta"
   }
  ],
  "assets": [
@@ -177,87 +184,118 @@
    "indication": "Chronic hepatitis delta (CHD)",
    "modality": "other",
    "target": "Hepatitis B surface antigen (HBsAg)",
-   "mechanism": "Tobevibart is a monoclonal antibody that binds HBsAg and clears virions, and elebsiran is a small interfering RNA that cuts HBV transcripts, so the pair suppresses hepatitis delta virus, which depends on HBsAg.",
+   "mechanism": "Tobevibart is an antibody that binds the hepatitis B surface protein and clears virus. Elebsiran is a small interfering RNA that stops the liver making that protein. Hepatitis delta virus needs it to spread.",
    "stage": "Phase 3",
-   "stageDetail": "ECLIPSE 1 met its primary and key secondary endpoints on 2026-11-08; ECLIPSE 2 and 3 read out in Q1 2027 and a US FDA submission is planned for mid-2027.",
-   "designations": "FDA Breakthrough Therapy and Fast Track; EMA PRIME and orphan",
-   "rights": "Vir keeps the US and all markets except Norgine's (Europe, Australia, New Zealand: tiered mid-teens to high-twenties royalties to Vir, up to EUR 495M milestones, Norgine pays about 25% of external ECLIPSE costs from 2026) and Brii's (Greater China: PRC, Hong Kong, Taiwan, Macau; Brii pays Vir tiered mid-teens to high-twenties royalties per the FY2025 10-K). Vir owes Alnylam low-double-digit to mid-teens royalties on elebsiran, up to $145M of remaining development and regulatory milestones and up to $250M of sales milestones.",
+   "stageDetail": "Three registration trials, all open label and fully enrolled. ECLIPSE 1 (NCT06903338, Phase 3, 124 patients, against delayed treatment) met its goal on 8 Nov 2026. ECLIPSE 2 (NCT07128550, Phase 3, about 150, switch from bulevirtide) and ECLIPSE 3 (NCT07142811, registered as Phase 2b, about 100, head to head with bulevirtide) report in the first quarter of 2027. US filing planned for mid-2027. No application has been filed.",
+   "designations": "FDA Breakthrough Therapy and Fast Track; EMA PRIME and EU orphan. No US orphan designation was found.",
+   "rights": "Vir keeps the US and all markets outside its partners' territories. Norgine (Europe, Australia, New Zealand) paid EUR 55M, may pay up to EUR 495M more plus royalties from the mid-teens to the high twenties, and bears about 25% of outside ECLIPSE costs from 2026. Brii holds Greater China and pays royalties from the mid-teens to the high twenties. Vir owes Alnylam, for elebsiran, a royalty from the low double digits to the mid-teens, up to $145.0M of development and regulatory milestones and up to $250.0M of sales milestones; for tobevibart it owes low single digits to IRB, low to mid single digits to Xencor, and contingent payments to the former owners of Humabs.",
    "econType": "mixed",
-   "netMarginPct": 32,
-   "econNote": "Sales mix of $1,200M peak: US 58%, Norgine territory 33%, other 8%. US and Vir-booked sales: 62% operating margin less about 13% Alnylam royalty and about 2% other royalties (Xencor, assumption) = 47%. Norgine sales: Vir keeps a royalty of about 22% less about 13% Alnylam = 9%. Other 8% assumed half Vir-booked (47%) and half Brii royalty in Greater China (about 21% less 13% = 8%) = 27%. Blend: 0.58x47 + 0.33x9 + 0.08x27 = 32%. The Alnylam royalty is applied to full combination sales, which is conservative because the contract applies it to siRNA product net sales. Milestones are in milestonesUSDm, not the margin.",
-   "peakSalesUSDm": 1200,
-   "peakSalesBasis": "Own estimate, unverified: US about 4,500 treated x $150k = $700M; Norgine territory about 6,500 x $60k = $400M; rest of world $100M. Patient counts and prices are assumptions. Consensus peak sales were not found (stockanalysis.com shows 2027 and later revenue behind a paywall).",
+   "netMarginPct": 34,
+   "econNote": "34% of worldwide sales, my estimate. US (two thirds of sales): a 62% operating margin for a rare-disease drug sold by a small specialist force, carried over from the old record as an assumption, less about 10 points for Alnylam (about 13% on elebsiran's part, taken as three quarters of the pair's sales; how the sales are split is not disclosed) and about 4 points for IRB and Xencor on tobevibart = 48%. Norgine's territory (just over a quarter): an average royalty of about 20% less about 12 points passed on to licensors = 8%. Elsewhere: about 20%. Blend 35%, less one point for Alnylam's sales milestones, up to $250.0M on thresholds that are not disclosed = 34%. If Alnylam's full royalty falls on all sales the figure is about 32%: $7.70 a share. Milestones to come, $110M: Norgine may pay up to EUR 495M (about $579M at 1.169, the rate implied by the first payment), but the split is not disclosed. I count a quarter, about $145M, because Norgine's modelled sales peak near $200M and most of such a sum usually depends on larger sales, and take off about a quarter of that for the shares owed to Alnylam (percentage not disclosed) and IRB. The old record counted all $579M. With none: $7.67. Costs, $270M: about $110M to finish the trials, make the launch batches and file (my estimate, from about $70M a year at the third quarter's pace, net of Norgine's share), plus about $160M owed on success: Alnylam's $145.0M and Xencor's $17.8M at the 78% odds, and the Humabs payments at the company's own fair value of $33.0M, which already allows for the odds.",
+   "peakSalesUSDm": 750,
+   "peakSalesBasis": "My estimate, worldwide sales; no company figure was found. US: about 61,000 people have active virus (company), of whom 10% to 15% are diagnosed today, 6,100 to 9,150. I take 25% by the peak in 2034, 15,250, the level management thinks can be reached and close to the 15,000 Mirum counts as diagnosed and in care now. Half on treatment at any time (my assumption: many are not in specialist care, and Vir hopes patients can stop after about two years) = 7,625. Vir's share 40% (my assumption): third of three drugs to arrive, but with the highest rate of undetectable virus = 3,050 patients. Net price $180,000 a year: bulevirtide is quoted at about $283,000 (a transcript of Vir's second-quarter call; a retail site shows about $277,000), less about 35% for Medicaid, other rebates and three-way competition (my assumption). With 90% of doses taken: $494M. Norgine's territory: about 119,000 with active virus in the EU and UK, 25% diagnosed, 35% of those treated, 35% of those on Vir's pair = 3,644 patients at $55,000 net (European list prices run from $60,000 to $165,000) = $200M. Elsewhere about $50M. Total $745M, entered as $750M, on about 6,694 patients in the US and Europe. The US market for all drugs would be about $1,235M, which leaves about $741M for Hepcludex and brelovitug. Yardstick: Mirum puts brelovitug's worldwide chance at $750M, and says the US alone could come near that (a news summary; the page was not opened). The old record had $1,200M: $700M in the US from 4,500 patients at $150,000, about half or more of everyone diagnosed today, and $400M from Norgine's territory. Higher price, fewer patients. At half: $6.25 a share; at $1,200M: $9.87, and $5.62 after costs.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2028.4,
-   "yearsToPeak": 5,
+   "launchYear": 2028.5,
+   "yearsToPeak": 6,
    "loeYear": 2042,
-   "loeBasis": "FY2025 10-K lists US patent expiry of 2042 for tobevibart and 2039 for elebsiran, before any term extension. Twelve years of biologic exclusivity from a March 2028 approval ends 2040.2, so the later date (2042) is used; the 2039 elebsiran patent is a risk to the regimen.",
-   "remainingDevCostUSDm": 250,
-   "milestonesUSDm": 579,
+   "loeBasis": "The 10-K lists US patents to 2042 on tobevibart and 2039 on elebsiran, before any extension, and to 2039 for both in Europe. US biologic exclusivity on tobevibart, 12 years, would end about 2040. A copy of the regimen needs both drugs, so the later US date is used. If protection ended with the elebsiran patent in 2039: $7.50 a share. Medicare can set a biologic's price from about 13 years after approval, close to the same date.",
+   "remainingDevCostUSDm": 270,
+   "milestonesUSDm": 110,
    "posNextCatalystPct": 88,
    "posApprovalPct": 78,
-   "posBaseRatePct": 58,
-   "posRationale": "Start from 58% for Phase 3 to approval. Adjust up for a strong controlled ECLIPSE 1 result on the registrational endpoint (44% vs 0%, p<0.0001), Breakthrough designation, a validated mechanism (Hepcludex approved on a delayed-treatment-controlled design) and clean safety. Adjust down for an open-label delayed-treatment control, one controlled trial read out so far, a composite endpoint, and a first-in-class siRNA plus antibody combination with manufacturing and inspection risk. ECLIPSE 2 and 3 are the next test.",
-   "keyTrial": "ECLIPSE 1 (NCT06903338): Phase 3, open label, n=124, 2:1 randomization to tobevibart plus elebsiran every 4 weeks (n=83) versus delayed treatment starting at week 12 (n=41). ECLIPSE 2 (NCT07128550, n about 150) and ECLIPSE 3 (NCT07142811, n about 100) are open-label comparisons with bulevirtide.",
-   "efficacy": "Primary endpoint (undetectable HDV RNA plus ALT normalization at week 48 versus week 12 in the control arm): 44% vs 0%, p<0.0001. Key secondary (undetectable HDV RNA at week 48): 79% vs 0%, p<0.0001; 85% in cirrhotic (n=46) and 73% in non-cirrhotic (n=37) patients. ALT normalization 53% vs 5%. SOLSTICE Phase 2 at week 96: 28 of 28 completers undetectable; 10 patients stopped treatment and all 10 held SVR12 (7 reached SVR24, 1 SVR48).",
-   "safety": "One grade 3 treatment-related event (neutrophil decrease, resolved in 15 days). Flu-like symptoms after the first dose were the most common event. No treatment interruptions or discontinuations through week 48 in ECLIPSE 1; no study-drug-related discontinuations or serious adverse events in SOLSTICE. No clinical hold or boxed warning found.",
-   "evidenceGaps": "Only one controlled trial has read out and its control arm was untreated for 12 weeks. Durability off treatment (10 patients, follow-up 12 to 48 weeks, interim and exploratory), long-term safety and the head-to-head result against bulevirtide are not yet known.",
-   "nextCatalyst": "ECLIPSE 2 and ECLIPSE 3 topline data, Q1 2027 (guided); US FDA submission mid-2027",
-   "competition": "Gilead's Hepcludex (bulevirtide) was approved by the FDA on 2026-05-22 for adults without cirrhosis or with compensated cirrhosis (daily injection). Mirum's brelovitug (weekly or every-4-week subcutaneous antibody) won two Phase 3 trials (AZURE-4 combined endpoint 59% weekly and 44% every 4 weeks at week 24, n=113) with a BLA planned in H1 2027 and a Q4 2027 launch if approved. Vir's 79% undetectable HDV RNA at week 48 with monthly dosing looks favorable, but cross-trial comparisons are weak and Vir would reach market third.",
+   "posBaseRatePct": 60,
+   "posRationale": "Phase 3 base rate about 60%, raised to 78% because one of the three registration trials has already won. ECLIPSE 1: 44% at week 48 against 0% at week 12 of no treatment on undetectable virus plus normal liver enzymes, p<0.0001, and 79% against 0% on undetectable virus. Next: 88% that both ECLIPSE 2 and ECLIPSE 3 succeed. They ask for undetectable virus against bulevirtide, the pair's strongest measure, and a Phase 2 trial had 66% undetectable at week 48. Then 89% for approval after that. Bulevirtide won approval on a trial against delayed treatment, so the design has a precedent. Held back by: open-label trials, two new drugs approved together from outside makers, no public FDA view on the endpoint beyond acceptance of the design, and commercial supply contracts not confirmed as signed. The company's own accounts used 85.5% for the tobevibart payments, set before ECLIPSE 1 read out. At the plain base rate of 60%: $7.08 a share. Next decisive event: ECLIPSE 2 and 3, first quarter of 2027.",
+   "keyTrial": "ECLIPSE 1: undetectable virus plus normal liver enzymes at week 48, against week 12 of delayed treatment (83 against 41 patients), doses every four weeks. ECLIPSE 2: undetectable virus at week 24. ECLIPSE 3: undetectable virus at week 48 against bulevirtide.",
+   "efficacy": "ECLIPSE 1, week 48: undetectable virus plus normal liver enzymes 44% v 0% (the untreated group was measured at week 12); undetectable virus 79% v 0% (85% with cirrhosis, 73% without); normal liver enzymes 53% v 5%. SOLSTICE, Phase 2: at week 96 all 28 patients who completed had undetectable virus, 88% when every patient is counted (management). Ten who stopped treatment were all undetectable 12 weeks later and 7 had reached 24 weeks; the company calls this preliminary. The published trial (N Engl J Med 2026;394:343-353) had its main measure, the combined response, at week 24: 47% on the pair v 70% on tobevibart alone. At week 48: undetectable in 66% on the pair and 48% on tobevibart alone, but the combined response was 56% v 61%, so in that small trial elebsiran added virus clearance and not liver-enzyme benefit.",
+   "safety": "ECLIPSE 1: one grade 3 treatment-related event (a fall in neutrophils, resolved in 15 days); flu-like symptoms, mostly at the first dose; no treatment stopped or interrupted. No clinical hold was found in the filings read.",
+   "evidenceGaps": "No result yet against bulevirtide. The ECLIPSE 1 comparison is with 12 weeks of no treatment. Only ten patients have stopped treatment. The rate of normal liver enzymes, 53%, is no better than rivals report. No price has been given.",
+   "nextCatalyst": "ECLIPSE 2 and ECLIPSE 3 first results, first quarter of 2027 (guided); US filing mid-2027",
+   "competition": "Hepcludex (bulevirtide 8.5 mg, Gilead): a daily injection, FDA accelerated approval on 22 May 2026, boxed warning on hepatitis flares after stopping; undetectable virus in 20% at week 48, 36% at week 96 and 50% at week 144 (FDA); Gilead's third-quarter report gives no sales line for it. Brelovitug (Mirum), one antibody weekly or monthly: two Phase 3 wins, filing in the first half of 2027, possible US launch in the fourth quarter of 2027. Its undetectable rates were 14% and 11% at week 24 (AZURE-4) and 40% and 25% at week 48 (AZURE-1); normal liver enzymes 60% and 44%, then 55% and 55%. The combined responses cannot be compared: Vir's needs undetectable virus, Mirum's only a 100-fold fall. On the looser measure Vir's could be at most 53%. A head-to-head trial of brelovitug against bulevirtide completes in June 2027. Earlier: libevitug (Huahui, Phase 3), GS-4321 (Gilead) and ABI-6250 (Assembly).",
    "categoryName": "Chronic hepatitis delta",
    "categoryArea": "Infectious disease and vaccines",
    "categoryComparators": "Hepcludex/bulevirtide (Gilead), brelovitug (Mirum), pegylated interferon alfa (off label), Assembly Biosciences programs (with Gilead), Huahui Health programs",
    "risks": [
-    "Hepcludex and brelovitug reach the market first and set price and standard of care",
-    "FDA asks for more data or issues a complete response letter over the open-label delayed-treatment design or manufacturing of a biologic plus siRNA combination",
-    "Finite treatment shortens duration of therapy and caps sales",
-    "Royalty burden (Alnylam, Norgine split, Brii territory) lowers the margin"
+    "Hepcludex and brelovitug take the diagnosed patients and set the price before Vir arrives",
+    "Diagnosis stays near 10% to 15%",
+    "ECLIPSE 3 shows little edge over bulevirtide on liver enzymes",
+    "The FDA questions the open-label design or the making of two new drugs",
+    "Patients who can stop treatment shrink the pool"
    ],
    "sources": [
     {
-     "name": "Vir press release: ECLIPSE 1 primary endpoint met",
-     "date": "2026.11.08",
-     "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-n7mfa4qwjqod.html"
+     "name": "Vir Form 8-K: ECLIPSE 1 and SOLSTICE data",
+     "date": "2026.11.09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026071908/vir-20261108.htm"
     },
     {
-     "name": "Vir press release: expanded SOLSTICE data",
+     "name": "Vir release: ECLIPSE 1 met its primary endpoint (repost)",
      "date": "2026.11.08",
-     "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-expanded-phase-2-solstice-data-for-xznktpnox599.html"
+     "url": "https://finviz.com/news/418755/vir-biotechnology-announces-primary-endpoint-met-in-pivotal-phase-3-eclipse-1-trial-for-elebsiran-and-tobevibart-in-chronic-hepatitis-delta"
     },
     {
-     "name": "Vir Form 10-Q (Alnylam, Norgine, Sanofi terms)",
+     "name": "Vir Form 10-Q, quarter to 30 Sep 2026 (partner terms)",
      "date": "2026.11.04",
      "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026070273/vir-20260930.htm"
     },
     {
-     "name": "Vir FY2025 Form 10-K (Brii rights, patent expiry, competition)",
+     "name": "Vir Form 10-K for 2025 (patents, Brii, Xencor, IRB)",
      "date": "2026.02.23",
      "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026010749/vir-20251231.htm"
     },
     {
+     "name": "Second-quarter call, third-party transcript (price, diagnosis)",
+     "date": "2026.08.12",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/08/12/vir-biotechnology-vir-q2-2026-earnings-call-transcript/"
+    },
+    {
+     "name": "First-quarter call, third-party transcript (patients, European prices)",
+     "date": "2026.05.06",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/vir-vir-q1-2026-earnings-call-transcript/"
+    },
+    {
      "name": "ClinicalTrials.gov NCT06903338 (ECLIPSE 1)",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06903338"
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT06903338"
     },
     {
      "name": "ClinicalTrials.gov NCT07128550 (ECLIPSE 2)",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07128550"
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07128550"
     },
     {
      "name": "ClinicalTrials.gov NCT07142811 (ECLIPSE 3)",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07142811"
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT07142811"
     },
     {
-     "name": "FDA novel drug approvals 2026 (Hepcludex, 2026-05-22)",
+     "name": "N Engl J Med: A Phase 2 Trial of Tobevibart plus Elebsiran in Hepatitis D",
+     "date": "2025.11.09",
+     "url": "https://doi.org/10.1056/NEJMoa2508827"
+    },
+    {
+     "name": "Gilead: FDA accelerated approval of Hepcludex",
      "date": "2026.05.22",
-     "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+     "url": "https://www.gilead.com/news/news-details/2026/fda-grants-accelerated-approval-to-gileads-hepcludex-bulevirtide-gmod-the-first-and-only-approved-treatment-for-chronic-hepatitis-delta-virus-hdv"
     },
     {
-     "name": "Mirum press release: AZURE-4 met primary endpoint",
+     "name": "FDA announcement: Hepcludex approval and trial results",
+     "date": "2026.05.22",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-chronic-hepatitis-delta-virus-hdv-infection"
+    },
+    {
+     "name": "Mirum: AZURE-4 met its primary endpoint",
      "date": "2026.11.10",
-     "url": "https://www.stocktitan.net/news/MIRM/mirum-pharmaceuticals-announces-primary-endpoint-met-in-azure-4-s633skv6yxvo.html"
+     "url": "https://biospace.com/press-releases/mirum-pharmaceuticals-announces-primary-endpoint-met-in-azure-4-phase-3-study-and-highlights-long-term-brelovitug-data-presented-at-aasld"
+    },
+    {
+     "name": "Fierce Biotech on Mirum's market estimate (search summary, page not opened)",
+     "date": "2026.09.28",
+     "url": "https://www.fiercebiotech.com/biotech/mirum-posts-phase-3-hepatitis-win-commercially-differentiated-challenger-gilead-and-vir"
+    },
+    {
+     "name": "Drugs.com Hepcludex retail price (search summary)",
+     "date": "2026.12.25",
+     "url": "https://www.drugs.com/price-guide/hepcludex"
     }
    ]
   },
@@ -271,213 +309,227 @@
    "target": "PSMA x CD3",
    "mechanism": "A masked (PRO-XTEN) T-cell engager that binds PSMA on prostate tumor cells and CD3 on T cells, and is activated by tumor proteases to limit toxicity in healthy tissue.",
    "stage": "Phase 1",
-   "stageDetail": "Phase 1 monotherapy dose escalation in late-line mCRPC is complete and combination and expansion cohorts are enrolling (NCT05997615, recruiting); management reports proof of concept and plans multiple pivotal trials in 2027 with Astellas.",
-   "designations": "FDA Fast Track (late-line mCRPC, granted 2026-10-08)",
-   "rights": "Astellas collaboration (announced 2026-02-23, upfront received Q2 2026): US profits and losses split 50/50 with a Vir co-promote option; global clinical costs 40% Vir and 60% Astellas; Astellas commercializes ex-US and pays Vir tiered double-digit royalties; Vir can opt out of cost sharing and US profit sharing for milestones of up to $1.39B ($1.62B if a funding threshold is met) and royalties on global sales. Vir pays Sanofi low-single to low-double-digit tiered royalties on PRO-XTEN products and paid Sanofi $48M in June 2026 (20% of the Astellas upfront).",
+   "stageDetail": "NCT05997615, registered as Phase 1, recruiting, 347 planned; Astellas is now the lead sponsor. Six expansion groups are planned: alone in three settings, and with enzalutamide, docetaxel or darolutamide; four were enrolling in August 2026. Primary completion 30 Sep 2027 (registry, read 25 Dec 2026). Several pivotal trials are expected to begin in 2027 (company, 4 Nov 2026); none has been announced as started.",
+   "designations": "FDA Fast Track for late-line disease (announced 8 Oct 2026)",
+   "rights": "Shared with Astellas since 15 Apr 2026. Received: $240.0M upfront and $75.0M of equity. To come: $20.0M for technology transfer and up to $1.37B more. US profit and loss split equally; global development 40% Vir and 60% Astellas, US-only studies equally; outside the US Astellas sells and pays tiered double-digit royalties. Vir may opt out of sharing costs and profit in return for milestones (up to $1.39B, or $1.62B if a funding threshold is met) and royalties worldwide. Sanofi, which owned the platform, is owed royalties and milestones and takes 20% of certain Astellas money; it was paid $48.0M in June 2026.",
    "econType": "profit_share",
-   "netMarginPct": 20,
-   "econNote": "Sales mix of $1,500M peak: US 65%, ex-US 35%. US: 60% operating margin less about 5% Sanofi royalty = 55%, Vir takes half = 27.5% of US sales. Ex-US: assumed 12% royalty less 5% Sanofi = 7%. Blend: 0.65x27.5 + 0.35x7 = 20%. Milestones are in milestonesUSDm.",
-   "peakSalesUSDm": 1500,
-   "peakSalesBasis": "Own estimate by analogy to late-line prostate cancer launches ($1B to $2B); no published analyst estimate found. Speculative.",
+   "netMarginPct": 15,
+   "econNote": "15%, my estimate, after Sanofi. Sanofi keeps what it was owed before the Astellas deal (a royalty from low single digits to low double digits on sales, taken here as about 5%, my assumption, and its own milestones) and also takes 20% of what Vir receives from Astellas above that. US, two thirds of sales: a 55% operating margin, as in the tracker's Janux record, half of it Vir's = 27.5% of sales; less 5 points, then less 20% of the rest = 18%. Outside the US: a royalty of about 15% (the filing says tiered double digits), less 5 points, then less 20% of the rest = 8%. Blend 14.7%, entered as 15%. The first draft had 18%: it took Sanofi's 20% but not its own royalty in the US. Whether Astellas bears part of Sanofi's royalty is not disclosed; if it bore half in the US the figure would be about 16%. Milestones, $240M: of the $1.37B still possible after the $20.0M (in other assets), the split is not disclosed; I count about 30%, $411M, as development, approval and early sales steps at these sales, less about $108M that Sanofi is owed itself (a third of the up to $323.0M of development and approval payments across the platform), less 20% of the remaining $303M = $242M. The first draft had $300M: it left out the 20%. The old record counted all of it after Sanofi's 20%, $1,112M. The engine weights these by the 14% odds of approval, although some would fall due earlier, on trial starts; no filing sizes those. Costs, $280M: 40% of about $700M (my estimate: $100M for the expansion groups, two Phase 3 trials at $250M each, $100M for supply and filing). The split is filed: Vir pays 40% and Astellas 60% of global development, and each pays half of studies for the US only.",
+   "peakSalesUSDm": 800,
+   "peakSalesBasis": "My estimate, built on the patient pool of the tracker's Janux record: about 22,000 US men a year reach a line where an engager could be used, 85% have the target, and about 40% of those get some engager = about 7,500. VIR-5500's share 30% (my assumption; Janux's drug has 25% there): behind two engagers already in Phase 3, but with mild cytokine release so far and Astellas, which sells Xtandi, behind it = 2,250 men at $240,000 a course = $540M. Outside the US, where Astellas sells, half as much again, $270M. Total $810M, entered as $800M. Yardsticks: the tracker gives pasritamig $1.0B and JANX007 $600M; Pluvicto sold $674M in the third quarter of 2026. The old record had $1,500M by analogy, with no patient count. Use before hormone drugs fail is being tested and is not in the figure. At $1,500M: $8.05 a share.",
    "currentAnnualSalesUSDm": 0,
-   "launchYear": 2031.3,
+   "launchYear": 2031.8,
    "yearsToPeak": 6,
    "loeYear": 2044,
-   "loeBasis": "FY2025 10-K lists a US patent expiry of 2044 for VIR-5500 before any extension; 12 years of biologic exclusivity from an early-2031 approval would end 2043.",
-   "remainingDevCostUSDm": 250,
-   "milestonesUSDm": 1112,
-   "posNextCatalystPct": 80,
-   "posApprovalPct": 16,
+   "loeBasis": "The 10-K lists a US patent to 2044 before any extension. Twelve years of biologic exclusivity from a launch in 2031.8 would end late in 2043.",
+   "remainingDevCostUSDm": 280,
+   "milestonesUSDm": 240,
+   "posNextCatalystPct": 75,
+   "posApprovalPct": 14,
    "posBaseRatePct": 5,
-   "posRationale": "Start from the 5% oncology Phase 1 base rate. Adjust up for human proof of concept (PSA50 in 82% of 17 evaluable patients at the highest doses), Fast Track and a known target. Adjust down because the dataset is 17 evaluable patients, single arm and late-line only, CRS occurred in 50% of patients, and the T-cell engager class has little approved precedent in prostate cancer. The next event is the pivotal start, not a readout.",
-   "keyTrial": "NCT05997615: Phase 1, eight experimental arms in four parts (monotherapy including Japanese and Chinese cohorts; combinations with an androgen receptor signaling inhibitor with or without docetaxel), n about 347, primary completion September 2027; Astellas is lead sponsor.",
-   "efficacy": "Monotherapy Phase 1 (data cut 2026-01-09, presented at ASCO GU February 2026): at the highest dose cohorts (3,000 ug/kg every 3 weeks or more; 22 of 58 patients), PSA50 declines in 82% (14/17 PSA-evaluable), PSA90 in 53% (9/17), and objective responses in 45% (5/11 RECIST-evaluable; 4 confirmed). Patients were heavily pretreated (median 4 prior lines); 45% had visceral metastases.",
-   "safety": "Across all 58 monotherapy patients: no dose-limiting toxicities, grade 3 or higher treatment-related events in 12% (7/58), cytokine release syndrome in 50% (29/58) and generally grade 1 (fever only); prophylactic steroids not required. No clinical hold found.",
-   "evidenceGaps": "No controlled data, small evaluable numbers, no durability or survival data, and no pivotal design disclosed. The efficacy data are from a January 2026 cut and no newer update was found.",
-   "nextCatalyst": "Pivotal trial start with Astellas, 2027 (guided)",
-   "competition": "Novartis's Pluvicto is the only approved PSMA-targeted therapy in prostate cancer. Other PSMA agents in development include Janux's JANX007 (T-cell engager) and Johnson & Johnson's JNJ-8177 (antibody-drug conjugate); T-cell engagers against other prostate targets (STEAP1, KLK2) are also in the clinic, per the FY2025 10-K. Vir's masked design aims for a better safety window, but no head-to-head data exist.",
+   "posRationale": "Base rate 5%, the figure the tracker uses for a cancer drug in Phase 1 (its written rule for all diseases is about 10%). Raised to 14%: PSA fell by half or more in 14 of 17 patients at the top doses after a median of four earlier treatments, cytokine release was mostly mild, the target is proven by Pluvicto, and Astellas has committed money and plans pivotal trials. Not more: 17 patients with a PSA result and 11 with measurable tumours, no figure for how long disease was held, and no new data since the cut of 9 Jan 2026. JANX007 is the warning: its first cut had this PSA response in all 16 patients, a later one in 73% of 85. The tracker gives JANX007 12%; the gap is for the partner and the milder side effects. The old record had 16%. Next: 75% that a pivotal trial starts in 2027. At 10%: $7.92 a share; at 25%: $7.83. Higher odds lower the value here, because the engine then charges more of the trial cost. The line is worth -$48.0M, because the model charges 45% of Vir's trial costs against 14% of the profit; on these sales and terms it stays below zero at any odds under about 63%. Vir may opt out of sharing costs and profit and take milestones and a tiered double-digit royalty worldwide instead (10-Q: up to $1.39B of milestones, or $1.62B if it has funded up to a set threshold). At a royalty of about 15%, 8% after Sanofi, with the same milestones and nothing more spent, the line would be worth $30.6M and the shares $8.30. The record stays on the terms in force, because the company plans the pivotal trials with Astellas; the right to opt out limits the loss.",
+   "keyTrial": "NCT05997615: Phase 1, open label, 347 planned, alone and in combinations, including groups in Japan and China and men with hormone-sensitive disease.",
+   "efficacy": "Data cut 9 Jan 2026, 58 patients. At 3,000 ug/kg or more every three weeks: PSA down by half or more in 82% (14 of 17), by 90% or more in 53% (9 of 17); tumours shrank in 45% (5 of 11), four confirmed. Responses lasted up to 27 weeks at the cut. No median time without progression was found.",
+   "safety": "58 patients: cytokine release in 50%, mostly grade 1; grade 3 or worse related events in 12% (7); no dose-limiting toxicity; two stopped for side effects.",
+   "evidenceGaps": "No control group, 17 patients with a PSA result, no time-to-progression or survival figure, no pivotal design disclosed.",
+   "nextCatalyst": "First pivotal trials with Astellas, 2027 (guided, no quarter)",
+   "competition": "Ahead: pasritamig (Johnson & Johnson, KLK2), two Phase 3 trials, one of them with a primary completion date of November 2027; xaluritamig (Amgen, STEAP1), two Phase 3 trials, the first fully enrolled and due in January 2029. Alongside: JANX007 (Janux), the same target and a similar mask, Phase 1b, more data in the first half of 2027. On sale: Pluvicto (Novartis), $674M in the third quarter of 2026.",
    "categoryName": "Metastatic castration-resistant prostate cancer: T-cell engagers",
    "categoryArea": "Oncology",
-   "categoryComparators": "Pluvicto (Novartis), JANX007 (Janux), JNJ-8177 (Johnson & Johnson), xaluritamig (Amgen; STEAP1 target, not re-checked), Xtandi (Astellas/Pfizer)",
+   "categoryComparators": "Pluvicto (Novartis), JANX007 (Janux), pasritamig (Johnson & Johnson), xaluritamig (Amgen), Xtandi (Astellas/Pfizer)",
    "risks": [
-    "Phase 1 data may not hold in controlled trials",
-    "Cytokine release and neutropenia limit dosing",
-    "Crowded late-line prostate market with an approved PSMA radioligand",
-    "Vir funds 40% of global costs and half of US losses"
+    "The response rate falls as more patients are treated",
+    "Two rivals reach the market first with Phase 3 data",
+    "Vir pays 40% of global trial costs and half of US losses",
+    "Astellas controls the timing"
    ],
    "sources": [
     {
-     "name": "Vir FY2025 Form 10-K (VIR-5500 Phase 1 data, patents, competition)",
+     "name": "Vir Form 10-K for 2025 (Phase 1 data, patents, terms)",
      "date": "2026.02.23",
      "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026010749/vir-20251231.htm"
     },
     {
-     "name": "Vir Form 10-Q (Astellas and Sanofi terms)",
+     "name": "Vir Form 10-Q, quarter to 30 Sep 2026 (Astellas and Sanofi terms)",
      "date": "2026.11.04",
      "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026070273/vir-20260930.htm"
     },
     {
-     "name": "Vir Form 8-K (Fast Track designation)",
+     "name": "Vir Form 8-K (Fast Track)",
      "date": "2026.10.08",
      "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026065408/vir-20261008.htm"
     },
     {
-     "name": "Vir Q3 2026 results press release",
+     "name": "Vir third-quarter release",
      "date": "2026.11.04",
-     "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-provides-corporate-update-and-reports-third-v93inlttf0mp.html"
+     "url": "https://biospace.com/press-releases/vir-biotechnology-provides-corporate-update-and-reports-third-quarter-2026-financial-results"
     },
     {
      "name": "ClinicalTrials.gov NCT05997615",
-     "date": "2026.11.28",
-     "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VIR-5500&pageSize=10"
+     "date": "2026.12.25",
+     "url": "https://clinicaltrials.gov/study/NCT05997615"
+    },
+    {
+     "name": "CancerNetwork on Fast Track and trial groups (trade press)",
+     "date": "2026.10.09",
+     "url": "https://www.cancernetwork.com/view/vir-5500-receives-fda-fast-track-designation-for-late-line-metastatic-crpc"
+    },
+    {
+     "name": "Second-quarter call, third-party transcript",
+     "date": "2026.08.12",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/08/12/vir-biotechnology-vir-q2-2026-earnings-call-transcript/"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "Vir Form 10-Q for the quarter ended 2026-09-30",
+   "name": "Vir Form 10-Q for the quarter ended 30 Sep 2026",
    "date": "2026.11.04",
    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026070273/vir-20260930.htm"
   },
   {
-   "name": "Vir Q3 2026 corporate update and financial results",
+   "name": "Vir third-quarter release (repost)",
    "date": "2026.11.04",
-   "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-provides-corporate-update-and-reports-third-v93inlttf0mp.html"
+   "url": "https://biospace.com/press-releases/vir-biotechnology-provides-corporate-update-and-reports-third-quarter-2026-financial-results"
   },
   {
-   "name": "Vir FY2025 Form 10-K",
+   "name": "Vir Form 10-K for 2025",
    "date": "2026.02.23",
    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026010749/vir-20251231.htm"
   },
   {
-   "name": "Vir Form 8-K (Reg FD and ECLIPSE 1 data, AASLD)",
+   "name": "Vir Form 10-Q, second quarter 2026",
+   "date": "2026.08.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026053549/vir-20260630.htm"
+  },
+  {
+   "name": "Vir Form 10-Q, first quarter 2026",
+   "date": "2026.05.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026031471/vir-20260331.htm"
+  },
+  {
+   "name": "Vir Form 8-K (ECLIPSE 1 data)",
    "date": "2026.11.09",
    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026071908/vir-20261108.htm"
   },
   {
-   "name": "Vir offering pricing release (15M shares at $10.00)",
-   "date": "2026.11.12",
-   "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-announces-pricing-of-public-offering-of-common-qmu2b9rdr79t.html"
-  },
-  {
-   "name": "Vir Form 8-K (underwriting agreement; closing expected 2026-11-16)",
-   "date": "2026.11.16",
-   "url": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526461412/d156106d8k.htm"
-  },
-  {
-   "name": "Vir final prospectus supplement 424B5 (share counts, runway, use of proceeds)",
+   "name": "Vir final prospectus supplement (shares, options, runway)",
    "date": "2026.11.16",
    "url": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526461407/d178815d424b5.htm"
   },
   {
-   "name": "Vir and Gilead PRO-XTEN collaboration release",
+   "name": "Vir Form 8-K (underwriting agreement; closing expected 16 Nov)",
+   "date": "2026.11.16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526461412/d156106d8k.htm"
+  },
+  {
+   "name": "Vir Form 8-K (February 2026 share sale closed)",
+   "date": "2026.03.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1706431/000119312526084367/d50465d8k.htm"
+  },
+  {
+   "name": "Vir Form 8-K (Gilead agreement)",
    "date": "2026.10.14",
-   "url": "https://www.stocktitan.net/news/VIR/vir-biotechnology-enters-multi-program-collaboration-and-license-cyph5ejmh31w.html"
+   "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026065826/vir-20261009.htm"
   },
   {
-   "name": "Vir Form 8-K (interim CFO appointed after resignation)",
-   "date": "2026.07.24",
-   "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026049499/vir-20260720.htm"
+   "name": "Vir Form 8-K (new chief financial officer)",
+   "date": "2026.10.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1706431/000162828026064117/vir-20261001.htm"
   },
   {
-   "name": "stockanalysis.com VIR price history (Nov 2026 closes)",
-   "date": "2026.11.28",
-   "url": "https://stockanalysis.com/stocks/vir/history/"
+   "name": "Vir research event notice (repost)",
+   "date": "2026.12.07",
+   "url": "https://finviz.com/news/430843/vir-biotechnology-to-host-research-investor-event-highlighting-cancer-immunotherapy-strategy-and-innovative-preclinical-pipeline"
   },
   {
-   "name": "stockanalysis.com VIR forecast (analyst targets)",
+   "name": "Yahoo Finance VIR daily closes",
+   "date": "2026.12.24",
+   "url": "https://finance.yahoo.com/quote/VIR/history/"
+  },
+  {
+   "name": "StockAnalysis VIR forecast (analyst targets, not re-checked)",
    "date": "2026.11.23",
    "url": "https://stockanalysis.com/stocks/vir/forecast/"
-  },
-  {
-   "name": "finviz VIR quote (key statistics, headlines)",
-   "date": "2026.11.27",
-   "url": "https://finviz.com/quote.ashx?t=VIR"
-  },
-  {
-   "name": "SEC submissions index for CIK 0001706431",
-   "date": "2026.11.28",
-   "url": "https://data.sec.gov/submissions/CIK0001706431.json"
   }
  ],
- "researchNotes": "Verified this session against primary pages: Q3 10-Q and results release, FY2025 10-K, 8-Ks (2026-11-09, 2026-11-16, 2026-10-08, 2026-10-01, 2026-07-24, 2026-06-09), the 8-K and both 424B5 filings for the November offering, ECLIPSE 1 and SOLSTICE releases, ClinicalTrials.gov records, the FDA 2026 approvals page, Mirum's AZURE-4 release, stockanalysis.com price history and forecast, finviz and the EDGAR index. Not verified: (1) a corporate presentation (no investor site page loaded; investors.vir.bio and ir.vir.bio were not reachable); (2) the offering closing and underwriter option status, since no filing after 2026-11-16 confirms them; (3) the company's filing route (it says 'comprehensive global filing package', not BLA); (4) how much of the $145M Alnylam development and regulatory milestones falls due before approval (about $100M assumed in remainingDevCostUSDm); (5) the Q4 results date (inferred from prior 10-K dates 2024-02-26, 2025-02-27, 2026-02-23); (6) consensus peak sales and revenue by year (paywalled); (7) xaluritamig's target and status (general knowledge); (8) any VIR-5500 data newer than the January 2026 cut. Conflicts: stockanalysis.com shows cash $458M (cash plus short-term investments only; the 10-Q total is $901.3M), debt $90.8M (lease liabilities) and shares 171.27M (pre-offering); finviz shows 169.41M shares (30 Sep count). The 10-Q is the more credible. Analyst counts differ (8 all Buy vs 9 with 3 Hold); both give a $23.1 mean target. ClinicalTrials.gov lists ECLIPSE 3 primary completion as March 2029 and ECLIPSE 2 as December 2026; those are registry dates that include post-treatment follow-up, and company guidance (topline Q1 2027 for both) governs. Draft corrections: the draft said ECLIPSE 1 data lifted the stock about 22% before the offering; the price history shows +11.8% on 2026-11-09, -7.7% on 11-12 and -17.8% on 11-13 (close $9.96). The draft said the 8-K confirmed closing and an unexercised option; it did not. The draft treated Japan as royalty-only and Brii's rights as unverified; the 10-K shows Brii holds Greater China and pays Vir royalties, and Japan is Vir's. The Sanofi 20% sublicense-income clause covers deals within two years of 2024-09-09, so it applies to the Astellas deal (a $48M payment was made) but most likely not to the Gilead deal signed in October 2026. Programs left out: VIR-5818 (HER2 T-cell engager, Phase 1/2, wholly owned), VIR-5525 (EGFR, Phase 1), the three Gilead-partnered preclinical engagers (up to $45M near-term and $1.74B later milestones, plus tiered royalties) and HBV programs. At Phase 1 base rates these carry about zero rNPV after development cost, and their spend sits in the cash burn. Model gap: the draft inputs gave rNPV of $1,154M and $11.84 per diluted share (+21% versus $9.81). My edits (later patent expiry, higher Alnylam milestone cost, lower VIR-5500 probability) roughly offset, so the value stays near $11 to $12 per share; the model was not re-run here. That figure does not deduct about $100M a year of SG&A and platform R&D, which at any reasonable capitalization removes most of the 20% margin over the price. The gap to the $23.13 analyst target (about $4.5B of equity value versus the model's $2.2B to $2.3B) is not closed: analysts likely use higher hepatitis delta peak sales and probability and credit milestones and the wider oncology pipeline. Inputs were not bent toward either number. Milestones (Norgine EUR 495M at 1.169 = $579M; Astellas up to $1.39B less 20% to Sanofi = $1,112M) are listed as inputs and are mostly sales-based and uncertain.",
+ "researchNotes": "Full review, 25 Dec 2026, of a record from the tracker's first build. It rests on two fact files compiled that day from SEC filings, company and rival releases, call transcripts and ClinicalTrials.gov, and on an independent check of the main figures at the source. The US price, the diagnosis rate and the FDA's view of the endpoints come only from third-party call transcripts. SEC filings were read through a page tool that returns extracts, not raw text. Model check (engine run on these inputs, valuation date 2026.9, discount rate 12%, tax 21%, price $8.92, the 24 Dec 2026 close): tobevibart plus elebsiran $432.1M, VIR-5500 -$48.0M, drug lines $384.1M, plus cash $1,131.7M and $10M of other assets = equity $1,525.8M, $7.89 per diluted share (-12%). After costs $3.98 (-55%; spending with a present value of $1,005.1M, and the $500M raise as 63.3M new shares at $7.89, the model value, which is below the share price). Stress test $6.39 (-28%); stress test after costs $2.47 (-72%). What the market pays: diluted value $1,724M less cash $1,131.7M = $593M. In the model the drugs are $384M and the costs left out -$1,005M, -$621M together, so the model is more pessimistic than the price. Sensitivities (model value per share, then after costs, with the spending and raise unchanged unless said): hepatitis delta peak sales halved $6.25 and $2.57; at the old record's $1,200M $9.87 and $5.62; launch a year later $7.48 and $3.62; odds at the base rate of 60% $7.08 and $3.27; approved for certain $8.88 and $4.86; failing $4.38 and $1.11; margin 40% $8.47 and $4.49; exclusivity to 2039 $7.50 and $3.63; VIR-5500 dropped with nothing more spent $8.14 and $4.20; VIR-5500 opted out for royalties $8.30 and $4.34; every approval certain $9.77 and $5.55. Discount rate 10.5% $8.37 and $4.31, 13.5% $7.49 and $3.71. Yearly spending a fifth higher $3.19 after costs, a fifth lower $4.76. Raise at half the share price $3.34; no raise $2.69. Where the values meet the price: hepatitis delta peak sales of about $984M for the model value, about $2,169M after costs. No yearly spending figure, not even zero, brings the value after costs up to the price while the raise is kept, because the model value is itself below it. Judgment calls. Profile: clinical_stage, 12%, because Vir sells nothing of its own. The November sale's cash and shares are assumed together or not at all. Counted once: Gilead's $90.0M and the November sale are in cash with their shares; the Brii shares are in cash only; the $20.0M from Astellas is in other assets only; Alnylam's and Xencor's payments, and those to the former owners of Humabs, are in the drug's costs; Sanofi's own royalty and milestones, and its 20% of the rest, are out of the VIR-5500 margin and milestones. Launch: a filing in mid-2027, then about eight months under priority review or twelve under standard review; 2028.5 leans to standard, because priority is less sure when Hepcludex, and perhaps brelovitug, is already on the market. Sanofi's 20% covers deals made within two years of its own agreement, which closed on 9 Sep 2024; the Gilead deal is dated 9 Oct 2026, so by date it falls outside, and the 10-Q links none of Gilead's money to Sanofi (an inference: the signing date of the Sanofi agreement was not found, but it cannot be later than its closing). Consistency with the tracker. The Mirum record has no line for brelovitug, so there is no patient pool in it to share; the pool here ends at the figure Mirum itself gives for US patients in care (15,000). The pool is set out so that the tracker's Gilead and Mirum records can use the same one: in the US 61,000 people with active virus, 15,250 diagnosed by 2034 and 7,625 on treatment, worth $1,235M a year for all drugs at a net $180,000 with 90% of doses taken; this record gives Vir's pair 40% and leaves $741M for Hepcludex and brelovitug. In Norgine's territory about 10,400 on treatment and $573M for all drugs at $55,000, of which Vir's pair has 35%. The Janux record's patient pool and margin are used for VIR-5500; it quotes this record's old $1,500M and 16%, now $800M and 14%. The Zymeworks record gives pasritamig $1.0B. The Alnylam record values its royalty and milestones on elebsiran at $100M from a $400M peak, below the $750M here, and expects the trials in the first half of 2027; ECLIPSE 1 has since won. The first-pass row (November 2026) had $1,000M at 55% kept and 75% odds, $458M of cash (short-term money only) and a burn of $35M a quarter, about a third of the real rate. Not found: confirmation that the November sale closed or that the option was used; Hepcludex's US net price, patients or sales; the split of the Norgine, Astellas and Gilead milestones; Alnylam's share of money from partners; the face amount still owed for Humabs; research cost by programme; a transcript of the third-quarter call or the ECLIPSE 1 call; VIR-5500 data after 9 Jan 2026; signed commercial supply contracts. VIR-5818's data, once guided for the second half of 2026, now has no date: the company is adding patients after FDA feedback. Second check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the two fact files, the figures an independent checker opened again at the source that day, the engine's code and ClinicalTrials.gov). Two inputs changed, both on VIR-5500 and for one reason. Sanofi keeps the royalty and milestones it was owed before the Astellas deal and also takes 20% of what Vir receives from Astellas above them (10-Q, note 5, read again for this check: 20% of certain proceeds, among them the upfront payment and the part of milestones, profit share and royalties that exceeds what Sanofi is already owed); the draft applied only one of the two each time. What Vir keeps fell from 18% to 15% of sales and the milestones counted from $300M to $240M. The line moved from -$38.1M to -$48.0M, and the values per share: model $7.94 to $7.89; after costs $4.02 to $3.98; stress test $6.39, unchanged (it leaves out drugs before Phase 3); stress test after costs $2.48 to $2.47. A line below zero with a partner paying part of the cost was checked. The cost share is as filed: Vir pays 40% of global development and half of US-only studies, here $280M of about $700M, and the engine charges 45% of it against a 14% chance of the profit, by its rule for a Phase 1 drug. Astellas's further milestones (up to $1.37B) belong on the line, at its odds; the $20.0M for the technology transfer does not depend on trial results, has a filed size and a guided date, and stays in other assets, once. The record stays on the terms in force and does not assume that Vir opts out; if it did, the line would be worth $30.6M and the shares $8.30. Kept, cash and shares: $1,131.7M, no debt and 193.3M diluted shares, with the November 2026 sale counted as closed, cash and shares together. No filing confirms the closing. Without it cash would be $991.3M and the diluted count 178.3M: $7.77 a share, and $3.91 after costs with the raise $140M larger. Kept, spending: $340M a year to 2030.5 and a $500M raise, with the reason rewritten. The draft took the middle of the third-quarter and nine-month paces; the nine-month pace is inflated by costs of the two modelled drugs, one-off fees and staff since cut, so the figure now rests on the third-quarter lines ($313M) plus $27M a year for selling costs before launch. It is not above the company's own plan: the schedule spends about $418M a year in cash, and the statement that $901.3M lasts into the second half of 2028 implies $401M to $515M. Partner refunds are already in the third-quarter research line, the outside costs of the two drugs are in their lines only, and all research staff is in the yearly figure only. Kept, hepatitis delta: Phase 3, 78% (base 60%, one of three registration trials won), $750M, 34% kept, launch 2028.5, exclusivity to 2042, costs $270M, milestones $110M (a quarter of Norgine's total; the split is not disclosed). The price of $283,000 rests on a call transcript and the net price of $180,000 on an assumed 35% discount. Kept: other assets $10M; Gilead's up to $45.0M of near-term milestones stays out because no filing dates it; both grades; the read. Text corrected: two yardsticks for peak sales that had no source (a blog and a screener's 2032 revenue figure) were removed; the stage note no longer says that dose escalation is finished or that no pivotal trial is registered, which the facts do not show; the opt-out case now takes Sanofi's share off the royalty. Read again for this check on 25 Dec 2026: NCT05997615 (registered as Phase 1, recruiting, 347 planned, Astellas the sponsor, primary completion 30 Sep 2027) and NCT07128550 (ECLIPSE 2: Phase 3, randomised, open label, 150 planned, patients whose virus bulevirtide has not suppressed, undetectable virus at week 24); and the 10-Q's notes on Sanofi, Astellas and Gilead, through a page-reading tool, which give the equal split of US profit and loss, the 40% and 60% shares of development cost and the right to opt out, and name no payment to Sanofi out of Gilead's money. Not confirmed from a primary source: the closing of the November sale and any use of the underwriters' option; the mid-2027 filing date and the 6 January event (reposts of company releases); the $283,000 price, the 10% to 15% diagnosis rate and the FDA's acceptance of the endpoints (third-party call transcripts); the signing date of the Sanofi agreement; Mirum's $750M (a news summary); how long VIR-5500's responses last (a transcript and trade press); the share-price history and analyst figures (data sites). Words taken from SEC filings were read through a page-reading tool, not as raw text.",
  "valueCase": {
-  "whyCheap": "The stock rose 11.8% to $13.65 on 2026-11-09 after ECLIPSE 1, slipped to $12.12 by 11-12, then fell 17.8% to $9.96 on 11-13 after the $150M offering priced at $10.00. It touched $8.39 on 11-20 and closed $9.81 on 11-25, 28% below the post-data high. The market is discounting a crowded hepatitis delta field (Hepcludex approved in May 2026, brelovitug filing in H1 2027), a 44% composite response that looks modest next to competitors' composite figures, and share issuance. Cash of about $1.13B is 62% of the $1.83B market cap, so the price is not an oversold asset story.",
+  "whyCheap": "The shares ended 2025 at $6.03 and closed at $13.65 on 9 Nov 2026, the day after ECLIPSE 1 was reported. They slipped to $12.12 by 12 Nov, fell 17.8% to $9.96 on 13 Nov after 15,000,000 shares were priced at $10.00, and touched $8.39 on 20 Nov. They were back at $10.79 on 9 Dec and closed at $8.92 on 24 Dec: 35% below the November high and 48% above the start of the year. Market value is $1,724M diluted, of which cash is 66%.",
   "marketFears": [
-   "Two competitors reach the US market before Vir, one already approved",
-   "Another equity raise around launch at a price near $10",
-   "Finite-treatment regimens shrink the treated population and sales",
-   "ECLIPSE 2 and 3 fail to repeat ECLIPSE 1 or show no edge over bulevirtide"
+   "Two rivals reach US patients first, one of them already on sale",
+   "Few patients are diagnosed, and no sales figure for Hepcludex has been given",
+   "Spending above $400M a year, and another share sale around launch",
+   "ECLIPSE 3 shows no edge that payers will pay for"
   ],
   "closesGap": [
    {
-    "event": "ECLIPSE 2 and 3 topline data (Q1 2027 window)",
+    "event": "ECLIPSE 2 and 3 first results (guided)",
     "date": "2027-02-15"
    },
    {
-    "event": "US FDA submission for tobevibart plus elebsiran (mid-2027)",
+    "event": "Full-year results and the 2027 spending plan (my estimate)",
+    "date": "2027-02-24"
+   },
+   {
+    "event": "US filing (guided)",
     "date": "2027-07-15"
    },
    {
-    "event": "FDA filing acceptance and priority-review decision",
-    "date": "2027-09-15"
-   },
-   {
-    "event": "FDA approval decision (estimated, if priority review)",
-    "date": "2028-03-15"
+    "event": "FDA decision (my estimate)",
+    "date": "2028-03-31"
    }
   ],
   "trapRisks": [
-   "Peak sales fall below $1.2B if Hepcludex or brelovitug lock in payers first or finite therapy shrinks the pool",
-   "A raise of $300M to $400M at about $10 would add 30M to 40M shares (16% to 21%) around launch",
-   "Royalties to Alnylam, Norgine and Brii take a large share of worldwide sales, so the 32% margin could fall further, and Alnylam milestones of up to $395M are payable on approval and sales",
-   "Cash spent on new oncology programs and preclinical Gilead work rather than the hepatitis delta launch"
+   "At $340M a year the costs outside the two drugs take about $1.76 a share each year.",
+   "A trial win may already be in the price: the shares fell after the last one because the company sold stock.",
+   "Royalties to four licensors, and partners in Europe and China, leave Vir about a third of sales.",
+   "Money may go to early cancer drugs whose data dates keep slipping."
   ],
-  "financing": "Pro forma cash of about $1,131.7M against Q3 operating expenses of $104.5M and about $95M net burn after interest is about 12 quarters at the Q3 pace, or 9 to 10 quarters if spend rises to the pace implied by the earlier guidance of $901M lasting into H2 2028. Management has not updated its runway guidance since the offering. The next raise is likely around approval or launch in 2028, probably $300M to $400M, or 16% to 21% dilution at $9.81. No debt; the $300M TD Cowen at-the-market agreement expired in November 2026 with no shares sold, and a new automatic shelf (S-3ASR) was filed 2026-11-12, so a new at-the-market program can start at any time.",
+  "financing": "Cash $1,131.7M with the October and November money, no debt. The company said its $901.3M lasts into the second half of 2028; with the new money my schedule runs to about the first half of 2029. It has sold shares twice in 2026 ($172.5M in February at $8.50, $150.0M in November at $10.00). The $300.0M at-the-market programme expired unused in November 2026 and a new shelf was filed on 12 Nov. Insiders and the company are locked up for 60 days, to about 11 Jan 2027. The model assumes $500M more by 2030.5.",
   "verdict": "Not cheap on closer look",
-  "verdictReason": "The model value of about $11 to $12 per diluted share is only about 20% above the $9.81 price and does not deduct roughly $100M a year of SG&A and platform R&D, so it sits at or near the price. The 15M-share raise explains the recent drop, but the stock is not discounted against the evidence."
+  "verdictReason": "The model value is $7.89 a share against $8.92 (-12%), and $5.85 of it is cash. After $340M a year of costs to 2030.5 it is $3.98 (-55%). The stress test gives $6.39, and $2.47 with the costs as well. The old record had $11.65 and $9.01, just above the price, on $1,200M of peak sales, all of the possible partner milestones and $175M a year of costs. Even with $1,200M of sales the value after costs is $5.62. The drug looks real; the price already pays for it."
  },
  "_verified": true,
  "longTermAssets": {
   "grade": "Solid",
   "anchorAsset": "Tobevibart plus elebsiran (chronic hepatitis delta)",
-  "reason": "ECLIPSE 1 gave a strong controlled registrational result (44% vs 0% response, p<0.0001) with Breakthrough designation, exclusivity to 2042 and a 78% modeled approval probability, so the asset is real and long-lived. The weaknesses are a small hepatitis delta market where Vir would be third behind Hepcludex (approved May 2026) and brelovitug (BLA H1 2027), and Alnylam and Norgine royalties plus Brii's China rights that leave Vir about 32% of sales (roughly half the 62% operating margin), with the only second leg (VIR-5500) still single-arm Phase 1.",
+  "reason": "One of three registration trials has won with a large effect, the FDA has given Breakthrough status, US patents run to 2042 and Vir keeps the US. It is not a franchise: Vir would be third of three drugs in a disease where few patients are diagnosed, and royalties and partners leave it about 34% of sales. The other shared drug, VIR-5500, has no controlled data.",
   "exclusivityThrough": "2042",
   "threats": [
-   "Hepcludex is already approved and Mirum's weekly or every-4-week brelovitug won two Phase 3 trials, so Vir may be third to market with a modest 44% composite response",
-   "Finite treatment shrinks the treated pool over time in an already small diagnosed population, and royalties and partner rights cut Vir's share to about a third of sales",
-   "Opex of $104.5M a quarter means more equity dilution around launch, and the oncology T-cell engagers (CRS in 50% of patients) are unproven and shared with partners"
+   "Hepcludex and brelovitug reach the diagnosed patients first",
+   "Finite treatment and low diagnosis keep the pool small",
+   "Elebsiran's US patent ends in 2039, before tobevibart's"
   ],
   "checked": true
  },
  "spending": {
-  "date": "2026-11-29",
+  "date": "2026-12-25",
   "checked": true,
-  "annualUSDm": 175,
-  "annualBasis": "Opex is $104.5M a quarter ($418M a year) and the model charges about $223M of that for the two drugs' development, so at most about $195M is left; the record's research note puts SG&A plus platform R&D at about $100M a year, and the record says the unmodelled programs (VIR-5818, VIR-5525, three Gilead preclinical engagers, HBV) 'sit in the cash burn' and the 10-Q says R&D will rise. The record does not split G&A from R&D, so I took about $100M plus about $50M for those programs plus about $25M of pre-launch selling build; the $150M estimate was too low against the $195M ceiling. LTM revenue of $303M is one-off collaboration income, so nothing is netted off.",
-  "untilYear": 2030.4,
-  "untilBasis": "Modelled launch 2028.4 plus two years; the record gives no self-funding date, and the stepped margin (32% of a five-year ramp to $1.2B, at 40%/60%/80%) is only about $85M cumulative by 2030.4 and reaches the overhead around 2030.7, so nothing supports sooner and nothing in the record supports later.",
-  "raiseUSDm": 550,
-  "raiseBasis": "An opex path of $430M, $470M and $490M a year runs about 11 quarters, longer than the record's 9 to 10 quarters implied by guidance ($901M into H2 2028, now $1,132M); I used $450M a year to 2027.5 and $520M after, which reproduces about 9.6 quarters of runway, starts at the 2026-09-30 cash date (not 2026.9) and totals about $1,850M to 2030.4. Less cash $1,132M, about $60M interest, about $85M launch margin and about $25M of Gilead near-term milestones leaves about $550M (about 56M shares, about 30% of basic shares at $9.81, above the record's $300M to $400M); no debt falls due.",
-  "_checkNote": "The $150M overhead and $350M raise were too low: the opex left after the model's $223M of development charge is up to $195M, and the colleague's opex path implies a runway longer than the record's 9 to 10 quarters and starts from the wrong date. Self-funding year 2030.4 stands."
+  "annualUSDm": 340,
+  "annualBasis": "The rule for companies with no product sales, from the third-quarter 2026 accounts at an annual rate. Three filed lines belong to no drug line: general costs $98M, research staff $103M and buildings and other research $70M, $271M together. Outside trial and manufacturing costs were $147M a year after partners' refunds (Astellas $8.6M and Norgine $3.4M in the quarter, booked against research): about $70M of that is left to the hepatitis delta line and about $35M to VIR-5500 (both my estimates; the filings give no cost by programme), and about $42M stays here for VIR-5818, VIR-5525 and early work. That is $313M a year at the third quarter's pace. Add $27M a year, about $100M over the period, for selling costs before launch beyond what general costs hold today (my estimate; the November 2026 prospectus names pre-commercial work as a use of the money, and the tracker's Annexon, Zenas and Disc Medicine records add such a sum) = $340M. The third quarter is the base although it was the lowest of 2026 ($104.5M, against $132.3M in the first quarter and $117.5M in the second without the one-off $48.0M to Sanofi): the first half was dearer because of costs that belong to the two drug lines (validation batches, and VIR-5500 before Astellas began to refund 60% of it on 15 Apr 2026), one-off deal fees and staff since cut, so the nine-month pace of $472M a year is not today's rate. All research staff is here and none in a drug line, and the outside costs of the two drugs are in their lines only, so no trial cost is counted twice. Stock pay is in, about $42M a year; without it the value after costs is $4.46. Partner upfronts and interest are not counted. The old record had $175M, because it set $223M a year of model development against the total, far more than the lines carry now. On the third quarter's pace alone ($313M): $4.29.",
+  "untilYear": 2030.5,
+  "untilBasis": "Two years after the modelled launch of tobevibart plus elebsiran (2028.5), the lead drug because it carries all of the drug value. On the model's sales Vir would keep about $53M before tax in 2030, so the rule is kind: the drug would not cover $340M a year at its peak either (34% of $750M is $255M). Part of this spending would have to be cut or carried by other drugs. The last two years overlap a little with the launch costs inside the drug's margin. Charged a year longer, with the raise unchanged: $3.14.",
+  "raiseUSDm": 500,
+  "raiseBasis": "A cash schedule from 30 Sep 2026 to 2030.5, 3.75 years. Out: $298M a year in cash ($340M less $42M of stock pay) = $1,118M; hepatitis delta trials and filing $110M; payments to Alnylam, Xencor and Humabs' former owners on approval $196M; VIR-5500 to that date $206M. Total $1,629M. In: cash $1,131.7M. Shortfall $497M, entered as $500M. Left out, as in the tracker's other records: interest, unearned milestones and sales of a drug not yet approved. Against the company's statement: this schedule spends about $418M a year in cash before any payment on approval. On the $901.3M alone it lasts to about the end of 2028, the latest date allowed by \"into the second half of 2028\"; that statement implies $401M to $515M a year, so the company expects to spend at least as fast as this schedule. With the new money the schedule runs to about the middle of 2029, or to about the start of 2029 once the payments on approval fall due. A sale after ECLIPSE 2 and 3 or approval is the likely time. The new shares are counted at $7.89, the model value, by the tracker's rule.",
+  "_checkNote": "Kept by the second check of 25 Dec 2026: $340M a year to 2030.5 and a $500M raise; the basis of the yearly figure was rewritten. The first draft took the middle of the third-quarter pace ($418M a year) and the nine-month pace ($472M). That reason did not hold: the first half of 2026 was dearer because of costs that belong to the two modelled drugs (validation batches for hepatitis delta; VIR-5500 before Astellas began to refund 60% of it on 15 Apr 2026), one-off deal fees and staff since cut. Rebuilt from the third-quarter lines, which an independent checker confirmed at the source the same day: general 24.430 + research staff 25.797 + other research 17.555 = 67.782 a quarter, $271M a year; contract manufacturing 25.755 + clinical 22.785 less 11.852 of partner refunds and other credits = 36.688 a quarter, $147M a year, of which about $105M is left to the two drug lines (the writer's estimate; no filing splits it) and about $42M stays here: $313M. The other $27M a year is an allowance for selling costs before launch, about $100M over the 3.6 years, of the kind the tracker's Annexon, Zenas and Disc Medicine records add; the November 2026 prospectus names pre-commercial work as a use of the money. Cross-check: the schedule behind the raise spends about $418M a year in cash, and the company's statement that $901.3M lasts into the second half of 2028 implies $401M to $515M a year, so the figure is not above the company's own plan. Nothing is in twice: Astellas's and Norgine's refunds are already in the third-quarter research line; the outside costs of the two drugs are out of the yearly figure and in their lines ($110M for hepatitis delta, $280M for Vir's 40% of VIR-5500); all research staff is here and in no line. The end year follows the rule: the launch of tobevibart plus elebsiran, 2028.5, plus two years. The raise was rebuilt on the same schedule: 3.75 years x $298M, plus $110M, $196M and $206M, less cash of $1,131.7M = $497M, entered as $500M. On the third quarter's pace alone the value after costs would be $4.29."
  },
  "pipelinePromise": {
-  "date": "2026-11-29",
+  "date": "2026-12-25",
   "checked": true,
-  "grade": "Strong signal",
+  "grade": "Proven in a controlled trial",
   "assetId": "tobevibart-elebsiran-hepatitis-delta",
   "drug": "Tobevibart plus elebsiran",
   "indication": "Chronic hepatitis delta (CHD)",
-  "evidence": "ECLIPSE 1 (NCT06903338) is a randomized, open-label Phase 3 (n=124, 2:1 tobevibart plus elebsiran every 4 weeks vs delayed treatment from week 12). It met its primary endpoint (undetectable HDV RNA plus ALT normalization at week 48 vs week 12 in the control arm) at 44% vs 0%, p<0.0001, and undetectable HDV RNA was 79% vs 0% (85% in cirrhotic patients, n=46); it is the only controlled trial read out so far.",
-  "vsStandard": "No head-to-head result exists and the control arm was untreated for 12 weeks. Cross-trial, Vir's 44% composite at week 48 only equals Mirum's brelovitug every-4-week 44% at week 24 (59% weekly; AZURE-4, n=113), and Hepcludex was approved in May 2026 on a delayed-treatment-controlled design with daily dosing; Vir's 79% undetectable HDV RNA with monthly dosing looks favorable, but the record calls such comparisons weak.",
-  "mechanism": "The record treats the mechanism as validated because Hepcludex is approved in hepatitis delta (on a delayed-treatment-controlled design) and Mirum's anti-HBsAg antibody brelovitug won two Phase 3 trials, but brelovitug is not yet approved, no approved drug is recorded as sharing this HBsAg antibody plus siRNA mechanism, and no human genetics is cited.",
-  "path": "FDA Breakthrough Therapy and Fast Track, EMA PRIME and orphan; a US filing is planned for mid-2027 on all three ECLIPSE trials, with no FDA agreement on the package recorded (so not graded as proven).",
-  "risk": "The FDA asks for more data or issues a complete response letter over the open-label, untreated-control design, one controlled trial read out, or biologic-plus-siRNA manufacturing, while Hepcludex and brelovitug reach the market first.",
+  "evidence": "ECLIPSE 1, a randomised Phase 3 trial in 124 patients, met its primary endpoint: undetectable virus plus normal liver enzymes in 44% at week 48 v 0% at week 12 in the group whose treatment was delayed (p<0.0001); undetectable virus 79% v 0%. It is open label, but both measures are laboratory tests, and the US filing rests on it with two more trials. The old record graded it Strong signal.",
+  "vsStandard": "No direct comparison with bulevirtide yet; ECLIPSE 3 gives it in the first quarter of 2027. Across trials Vir leads on undetectable virus (79% v 20% for Hepcludex at week 48 and 11% to 40% for brelovitug) and not on liver enzymes (53% v 44% to 60%).",
+  "mechanism": "The virus needs the hepatitis B surface protein, which both drugs attack. Another antibody to that protein, brelovitug, has won two Phase 3 trials. No drug of this exact kind is approved.",
+  "path": "Breakthrough Therapy, Fast Track, EMA PRIME. US filing planned for mid-2027; management says the FDA accepted its endpoints (transcript).",
+  "risk": "ECLIPSE 3 shows little edge over bulevirtide, or the review of two new drugs from outside makers is delayed.",
   "provesIt": {
-   "event": "ECLIPSE 2 and ECLIPSE 3 topline data (both open-label vs bulevirtide; ECLIPSE 3 is the head-to-head), guided for Q1 2027",
+   "event": "ECLIPSE 2 and ECLIPSE 3 first results, both against bulevirtide (guided, first quarter of 2027)",
    "date": "2027-02-15"
-  },
-  "_checkNote": "The grade stays Strong signal: ECLIPSE 1 is a randomized Phase 3 that met its primary endpoint, which exceeds the Strong signal evidence bar, but it cannot be Proven because the record shows no filing yet and no FDA agreement on the package, and the open-label untreated control and unapproved exact mechanism stop me upgrading. I corrected the wording only: the mechanism text no longer claims Hepcludex validates a virologic endpoint (the record does not say that), and vsStandard now notes Vir's 44% composite equals brelovitug's every-4-week 44% at an earlier timepoint."
+  }
  }
 }

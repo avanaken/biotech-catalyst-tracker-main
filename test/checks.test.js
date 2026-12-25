@@ -106,15 +106,17 @@ test('need: at the model\'s sales the value is the tracker\'s own value after co
     // model value and share count they were worked from they must rebuild its headline. Today's model is left out of this on
     // purpose: the nightly update moves it and the headline stays.
     // Fixed figures are only for a record with no spending estimate of its own (Syndax, Vera and ARS had them until their full
-    // reviews of 22 Dec 2026 gave each record one; Ardelyx still has them).
+    // reviews of 22 Dec 2026 gave each record one, and Ardelyx until its full review of 25 Dec 2026; no record has them now).
     assert.ok(!c.spending, pc.ticker + ': a record with a spending estimate uses it, not fixed cost figures');
     near(Pace.fixedAt(f), c.gapCase.valueAfterCosts, 0.06, pc.ticker);
   }
 });
 
 test('need: a model that has moved since the fixed cost figures were worked out is flagged, and no figure changes', () => {
-  const pc = pace.companies.find((x) => x.ticker === 'ARDX'), c = company('ARDX'), now = RNPV.valueCompany(c, {}).perShare;
-  const at = (modelPerShare) => Pace.need(c, {}, Object.assign({}, pc.fixedCosts, { modelPerShare }));
+  // No record has carried fixed cost figures since Ardelyx's full review of 25 Dec 2026, so a set is made up here.
+  const c = company('ZVRA'), v = RNPV.valueCompany(c, {}), now = v.perShare;
+  const made = { offUSDm: 0.1 * v.equityValue, raiseUSDm: 0, newSharesM: 0, sharesM: c.market.sharesDilutedM, date: '2026-12-25', basis: 'Made up for this test.' };
+  const at = (modelPerShare) => Pace.need(c, {}, Object.assign({}, made, { modelPerShare }));
   assert.equal(at(now).moved, false);
   assert.equal(at(now - 0.04).moved, false);   // under five cents a share is rounding
   assert.equal(at(now - 0.2).moved, true);
@@ -133,9 +135,14 @@ test('the build refuses fixed cost figures that do not say what they were worked
   const write = () => fs.writeFileSync(path.join(dir, 'pace/pace.json'), JSON.stringify(d));
   write();
   assert.doesNotThrow(() => buildPace(dir));
-  delete d.companies.find((x) => x.ticker === 'ARDX').fixedCosts.modelPerShare;
+  // No record carries fixed cost figures now, so the first company is given a made-up set: whole, and then without what it was worked from.
+  const first = d.companies[0], made = { offUSDm: 100, raiseUSDm: 0, newSharesM: 0, modelPerShare: 10, sharesM: 50, date: '2026-12-25', basis: 'Made up for this test.' };
+  first.fixedCosts = made;
   write();
-  assert.throws(() => buildPace(dir), /ARDX: fixedCosts needs modelPerShare and sharesM/);
+  assert.doesNotThrow(() => buildPace(dir));
+  delete made.modelPerShare;
+  write();
+  assert.throws(() => buildPace(dir), new RegExp(first.ticker + ': fixedCosts needs modelPerShare and sharesM'));
   fs.rmSync(dir, { recursive: true, force: true });
 });
 
@@ -156,10 +163,20 @@ test('need: covered, above the model, and a reader\'s own peak', () => {
 });
 
 test('sales pace: a second set of costs is the same sum on other costs', () => {
-  const pc = pace.companies.find((x) => x.alt);
-  assert.ok(pc, 'one company carries a second cost case');
-  const c = company(pc.ticker), main = Pace.need(c, {}, pc.fixedCosts), alt = Pace.need(c, {}, pc.alt.fixedCosts);
-  assert.ok(pc.alt.fixedCosts.offUSDm < pc.fixedCosts.offUSDm && alt.full > main.full && alt.share < main.share);
+  // Ardelyx carried a second cost case until its full review of 25 Dec 2026 and no company carries one now, so two sets are
+  // made up here, at a share price half way between the value at today's sales and the value at the model's sales.
+  const c0 = company('ZVRA'), v = RNPV.valueCompany(c0, {});
+  const made = (part) => ({ offUSDm: part * v.equityValue, raiseUSDm: 0, newSharesM: 0, modelPerShare: v.perShare, sharesM: c0.market.sharesDilutedM, date: '2026-12-25', basis: 'Made up for this test.' });
+  const span = Pace.need(c0, {}, made(0.1));
+  const c = Object.assign({}, c0, { market: Object.assign({}, c0.market, { price: (span.flat + span.full) / 2 }) });
+  const main = Pace.need(c, {}, made(0.1)), alt = Pace.need(c, {}, made(0.05));
+  assert.equal(main.status, 'needs-growth');
+  assert.ok(alt.full > main.full && alt.share < main.share);
+  // A company that does carry a second case in the data is held to the same.
+  for (const pc of pace.companies.filter((x) => x.alt)) {
+    const k = company(pc.ticker), m = Pace.need(k, {}, pc.fixedCosts), a = Pace.need(k, {}, pc.alt.fixedCosts);
+    assert.ok(pc.alt.fixedCosts.offUSDm < pc.fixedCosts.offUSDm && a.full > m.full && a.share < m.share, pc.ticker);
+  }
 });
 
 // ---------- trial record watch ----------

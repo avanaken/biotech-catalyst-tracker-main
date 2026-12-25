@@ -5,245 +5,194 @@
  "hq": "Waltham, Massachusetts",
  "website": "https://ardelyx.com",
  "status": "independent",
- "statusNote": "No acquisition, merger or tender offer found. Checked the 10-Q (filed 2026-11-03), the EDGAR 8-K list (latest 8-K 2026-11-03), and the stocktitan and finviz headline lists through 2026-11-25 (latest company item: Jefferies conference notice 2026-11-10). Law-firm securities-suit notices appear on finviz from Sep to Nov 2026; no filed case confirmed from a primary source. Ticker ARDX confirmed on the Nasdaq Global Market (10-Q cover).",
+ "statusNote": "No merger, takeover offer or strategic review was found. SEC filing list read on 25 Dec 2026: the only 8-Ks since 30 September are the third-quarter results (3 Nov) and the reorganization (3 Dec). A securities class action (filed 17 Sep 2026) and a derivative suit (13 Oct 2026) are pending and unproven.",
  "profile": "commercial_stage",
  "oneLiner": "Ardelyx sells two US drugs built on one molecule, tenapanor: IBSRELA for irritable bowel syndrome with constipation (IBS-C) and XPHOZAH for high phosphate in dialysis patients.",
- "whyOnList": "The stock is down 44% in a year after the August 2026 cut to IBSRELA guidance ($410-430M to $350-370M) and the withdrawal of XPHOZAH long-term guidance, yet it trades at about 1.6x 2026 consensus revenue with near-zero net cash and a positive Q3 operating income of $4.0M. Q4 2026 results with first 2027 guidance (late Feb 2027) and the ACCEL Phase 3 readout in chronic idiopathic constipation (2H 2027) decide whether IBSRELA growth re-accelerates. The corrected model gives about $5.1 a share against $3.08.",
+ "whyOnList": "Full review on 25 Dec 2026. At $3.16 (the 24 Dec 2026 close) the market value is $794M, or $840M with stock units and options in the money. With $260.8M of loans and $285.3M of cash, that puts $815M on IBSRELA, XPHOZAH and one trial in chronic constipation. The model gives them $997M, or $3.85 a share (+22%), and $2.19 (-31%) after the costs that the drug lines leave out. The shares fell in August 2026, when payers' controls forced a cut in the IBSRELA sales guidance. The next tests are the first 2027 guidance, about late February, and the trial result in the second half of 2027.",
  "therapeuticAreas": [
   "Gastroenterology",
   "Nephrology"
  ],
  "market": {
-  "price": 3.08,
-  "priceDate": "2026-11-25",
-  "marketCapUSDm": 774.2,
-  "sharesBasicM": 251.37,
+  "price": 3.16,
+  "priceDate": "2026-12-24",
+  "marketCapUSDm": 794.3,
+  "sharesBasicM": 251.373,
   "sharesDilutedM": 265.7,
-  "sharesNote": "Basic 251,372,553 shares at 2026-10-27 (10-Q cover); 3.08 x 251.37 = $774.2M, which matches stockanalysis.com. Diluted adds 13.29M unvested RSUs (10-Q Note 11) and about 1.0M net shares from in-the-money options (estimate: 26.88M options carry a $5.68 average strike, above the price, so only low-strike legacy grants such as the $0.99 grants count; the in-the-money count is not disclosed). No pre-funded warrants or convertible notes found in the 10-Q text read. The $100M ATM program with Jefferies had sold no shares at 2026-09-30, and no later financing appears in the 8-K list or headline lists, so no new shares are included.",
+  "sharesNote": "Basic: 251,372,553 shares at 27 Oct 2026 (10-Q cover); x $3.16 = $794.3M. Diluted 265.7M: basic, plus 13.29M unvested stock units, plus about 1.0M net shares from options. The options (26.88M at $5.68 on average) are mostly under water. The 1.0M is my estimate, because the filing does not say how many are in the money; every 1M more takes about $0.01 off the value per share. No warrants, preferred shares or convertible notes. The $100.0M at-the-market programme was unused at 30 Sep 2026.",
   "cashUSDm": 285.3,
   "cashDate": "2026-09-30",
-  "debtUSDm": 288,
-  "debtNote": "SLR Investment term loans: $250.0M principal (Terms A-F and H; SOFR plus 4.55% with a 3.50% SOFR floor; matures 2030-07-01) plus about $10.8M of final fees, $260.8M due at maturity per the 10-Q (consistent with $252.4M carrying value plus $5.6M unaccreted final fee and issuance costs), plus the $27.2M deferred royalty obligation to HCR (carrying value; repaid from Kyowa Kirin royalties). Term G ($50M, draw by 2026-12-20) is undrawn and excluded. Lease liabilities of about $4.0M excluded. No convertible notes. Stockanalysis shows $283.6M (carrying values plus leases).",
+  "cashNote": "Cash $46.3M plus short-term investments $239.0M at 30 Sep 2026 (10-Q). No share sale or new loan since then was found in the SEC filing list to 25 Dec 2026. Not deducted here: ordinary spending since that date, and the charge of about $12M for the December job cuts, which is in the yearly spending.",
+  "debtUSDm": 260.8,
+  "debtNote": "$260.8M: what is due on the SLR term loans on 1 Jul 2030, which is $250.0M of principal and $10.8M of final fees (10-Q; carried at $252.4M). Interest is 4.55% plus the greater of one-month SOFR and 3.50%, so at least 8.05%, about $20M a year. It is not in the value. A further $50.0M could be drawn until 20 Dec 2026; no draw had been reported by 25 Dec 2026. One would add the same amount to cash and to debt. Left out: the $27.2M royalty obligation to HCR. It is repaid only from Kyowa Kirin's royalties and milestones in Japan, which this record counts for nothing. The earlier record deducted it without counting the royalties; doing so would take off $0.10 a share. Leases of $4.0M are also left out.",
   "quarterlyOpexUSDm": 123.6,
-  "runwayGuidance": "No runway statement in the release, but on the Q3 2026 call the CFO reportedly said profitability is still expected in 2027 and that cash and revenue fund operations and the pipeline (third-party transcript, secondary)",
+  "runwayGuidance": "The 10-Q says cash and investments at 30 Sep 2026 cover at least one year. The company expects profitability in 2027 (releases of 3 Nov and 3 Dec 2026) without saying on which measure. The third-quarter costs of $123.6M include $15.1M of stock pay; operations brought in about $2.2M in the quarter and used $36.5M over nine months.",
   "ltmRevenueUSDm": 468.2,
   "consensusPriceTargetUSD": 12.5,
-  "analystRatingSummary": "11 analysts: 10 Strong Buy, 1 Buy, 0 Hold, 0 Sell; mean target $12.50, median $12.00, range $8-$18 per stockanalysis.com, Nov 2026. Finviz shows 9 analysts (8 Buy, 1 Hold) with the same $12.50 mean; last rating action on finviz was Ladenburg Thalmann resuming at Buy, $16 target, on 2026-06-16."
+  "analystRatingSummary": "11 analysts (StockAnalysis, read in November 2026, secondary, not refreshed): 10 Strong Buy, 1 Buy; average target $12.50, range $8 to $18."
  },
  "otherAssetsUSDm": 0,
- "otherAssetsNote": "None counted. Kyowa Kirin (Japan) royalties are sold to HCR and sit in debt. Fosun China royalties (mid-teens to 20%, first sales March 2026) and supply revenue are small and are not valued separately. The $1.0B accumulated deficit implies tax-loss carryforwards that the model's flat 21% tax ignores (unvalued upside).",
+ "otherAssetsNote": "None counted. Japan: royalties are sold to HCR. China: Fosun began selling in March 2026; Ardelyx's licence income from it was $0.3M in nine months, and up to $100.0M of milestones have no dates or disclosed triggers. Canada ended on 31 Mar 2026. The TGR5 compounds licensed to METiS (up to $243.0M of milestones and a mid-single-digit royalty) have shown no news. Tax: the model taxes every line at 21%; Ardelyx makes losses and pays little tax. It calls its past tax losses \"substantial\" (10-K); their size was not found and the tracker does not value them.",
  "thesis": {
   "bull": [
-   "IBSRELA keeps growing: sales rose from $86.2M in Q2 to $96.3M in Q3 2026 (up 12% sequentially), and a path to $650-750M leaves room against the management goal of $1B in annual revenue, which management says remains.",
-   "Q3 2026 operating income was $4.0M on $127.7M of revenue; with 2026 operating expense capped below $500M, extra sales drop through at a high incremental margin (cost of goods is about 4% of revenue).",
-   "ACCEL (n about 692, three doses) succeeds in chronic idiopathic constipation, opening a second IBSRELA indication with an sNDA filing in early 2028.",
-   "Net debt is about zero ($285.3M cash vs $288.0M debt and royalty obligation), so enterprise value of about $777M is about 1.6x 2026 consensus revenue of $482M.",
-   "Formulation patents expiring Dec 2041 (US 12,788,750, issuance scheduled 2026-11-10, not confirmed) and Nov 2042 (US 12,539,299) could extend exclusivity well past the Aug 2033 composition-of-matter expiry if upheld."
+   "IBSRELA sales were $96.3M in the third quarter, up 23% on the year, and management keeps a $1 billion goal, though no longer with a date.",
+   "Operations earned $4.0M in the third quarter, before a cut of about 20% of staff that should save $50M to $60M a year.",
+   "Two patents on the tablet run to 2041 and 2042. If they keep copies out the model value is $6.01 ($4.35 after costs).",
+   "Cash of $285.3M is a little above the $260.8M due in 2030, and no new shares are needed on this model.",
+   "The chronic constipation trial is full, with 737 patients and three doses."
   ],
   "bear": [
-   "IBSRELA year-over-year growth slowed each quarter from Q4 2025 to Q3 2026 (61%, 58%, 33%, 23%) and could plateau near $450M if payors keep tightening step edits and prior authorization.",
-   "XPHOZAH fell sequentially to $29.2M in Q3, long-term guidance was withdrawn, the D.C. Circuit affirmed dismissal of the CMS suit on 2026-06-26, and from 2027-01-01 phosphate binders move into the ESRD base rate while a hyperphosphatemia quality measure starts in payment year 2029.",
-   "Operating expenses near $500M leave thin margins; $250M of secured term debt carries a six-month revenue-plus-cash covenant and a subjective material-adverse-change clause and matures 2030-07-01.",
-   "Tenapanor's IBS-C effect is modest (placebo-adjusted responder gain 8-13 points) and diarrhea leads to 7.6% discontinuation for any adverse reaction (6.5% for diarrhea), so ACCEL could miss.",
-   "Management credibility is damaged: guidance cut by $60M about three months after reaffirming, the chief commercial officer resigned effective 2026-08-28, officers sold shares at $3.86 on 2026-08-21, and law firms are soliciting securities-suit plaintiffs."
+   "IBSRELA growth has slowed each quarter of 2026: 58%, 33%, 23%. Payers demand more paperwork before new patients can start.",
+   "After the costs that the drug lines leave out the value is $2.19, below the price.",
+   "Rivals are getting cheaper. Linzess cut its list price by about half in January 2026, Medicare will pay $136 a month for it from January 2027, and copies are licensed from March 2029.",
+   "XPHOZAH lost Medicare Part D cover in 2025 and the lawsuit over it in June 2026. Its long-term sales target is withdrawn.",
+   "The molecule patent ends in August 2033. Both products and the trial rest on this one molecule."
   ],
-  "keyDebate": "Can IBSRELA keep growing toward $650-750M despite payor step edits, or does it stall near $450M?"
+  "keyDebate": "Can IBSRELA keep growing past today's $385M a year while payers tighten and rivals cut prices? The price needs about $600M once all costs are counted."
  },
  "catalysts": [
   {
-   "date": "2026-12-20",
-   "windowEnd": "2026-12-20",
-   "dateLabel": "20 Dec 2026",
+   "date": "2027-01-01",
+   "windowEnd": "2027-01-01",
+   "dateLabel": "1 Jan 2027",
    "certainty": "fixed",
-   "event": "Last date to draw the optional $50M Term G loan under the SLR facility.",
-   "assetId": "",
-   "type": "Other",
-   "importance": "low",
+   "event": "Medicare's price of $136 a month for Linzess, IBSRELA's main rival, takes effect",
+   "assetId": "ibsrela-ibs-c",
+   "type": "Policy",
+   "importance": "medium",
    "posPct": 50,
-   "winLooksLike": "Company lets the option lapse because operating cash flow covers needs, or draws it to extend runway; either shows no equity raise is needed.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
+   "winLooksLike": "IBSRELA keeps its coverage and new starts through the first half of 2027. The gap in price gives payers a reason to steer patients to Linzess (my inference).",
+   "sourceUrl": "https://www.boardroomalpha.com/sec/irwd-10-k-2026-02-26-0001104659-26-020489"
   },
   {
    "date": "2027-01-01",
    "windowEnd": "2027-01-01",
    "dateLabel": "1 Jan 2027",
    "certainty": "fixed",
-   "event": "CY2027 ESRD payment rule (final rule published 2026-10-30) takes effect: phosphate binders leave the separate add-on payment (TDAPA) and move into the ESRD base rate (+$12.85 per treatment); oral-only drugs such as XPHOZAH stay in the bundle with no separate payment.",
+   "event": "The 2027 dialysis payment rule starts: phosphate binders lose their separate add-on payment and move into the base rate ($12.85 of $297.52)",
    "assetId": "xphozah-hyperphosphatemia",
-   "type": "Other",
-   "importance": "medium",
+   "type": "Policy",
+   "importance": "low",
    "posPct": 50,
-   "winLooksLike": "XPHOZAH quarterly sales hold at or above the $29.2M Q3 2026 level through Q1 and Q2 2027 as binders lose their add-on payment.",
-   "sourceUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22194.txt"
+   "winLooksLike": "XPHOZAH holds at or above $29M a quarter. It never had the add-on, so the effect is indirect.",
+   "sourceUrl": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-end-stage-renal-disease-esrd-prospective-payment-system-final-rule-cms-1846-f"
   },
   {
-   "date": "2027-01-11",
-   "windowEnd": "2027-01-15",
-   "dateLabel": "Mid-Jan 2027",
-   "certainty": "estimated",
-   "event": "Preliminary unaudited Q4 and full-year 2026 net product sales and year-end cash, likely 8-K around the January healthcare conference (prior years: 2026-01-08 and 2025-01-13; not announced for 2027).",
+   "date": "2027-01-14",
+   "windowEnd": "2027-01-14",
+   "dateLabel": "14 Jan 2027",
+   "certainty": "fixed",
+   "event": "Presentation at a January healthcare conference. Preliminary yearly sales came by 8-K on 8 Jan 2026 and 13 Jan 2025 (the earlier record), so those for 2026 may come a few days before it; none is announced",
    "assetId": "ibsrela-ibs-c",
    "type": "Commercial update",
    "importance": "medium",
    "posPct": 55,
-   "winLooksLike": "Q4 IBSRELA sales at or above about $97M (the low end of the guide implies $97M and the midpoint $107M) and year-end cash above $270M.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000003/ardx-20260108.htm"
+   "winLooksLike": "Fourth-quarter IBSRELA sales of $97M or more, which the low end of guidance needs.",
+   "sourceUrl": "https://www.stocktitan.net/news/ARDX/ardelyx-to-present-at-the-45th-annual-j-p-morgan-healthcare-q9kacv2r7f2s.html"
   },
   {
    "date": "2027-02-22",
    "windowEnd": "2027-02-26",
-   "dateLabel": "Late Feb 2027",
+   "dateLabel": "Late February 2027 (my estimate, from last year)",
    "certainty": "estimated",
-   "event": "Q4 and full-year 2026 results with first 2027 guidance (date not announced; prior Q4 releases were 2026-02-19 and 2025-02-20, so the draft's 2027-02-24 is an unverified seed date).",
+   "event": "Fourth-quarter 2026 results and the first guidance for 2027",
    "assetId": "ibsrela-ibs-c",
-   "type": "Commercial update",
+   "type": "Financial results",
    "importance": "high",
-   "posPct": 55,
-   "winLooksLike": "2026 IBSRELA at or above the $350-370M guide, 2027 total revenue guidance near the roughly $608M consensus, XPHOZAH stable above $29M a quarter, and a restored timeline for the $1B IBSRELA goal.",
-   "sourceUrl": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-third-quarter-2026-financial-results-and-provides-d1opiada1j6d.html"
+   "posPct": 50,
+   "winLooksLike": "IBSRELA guided to about $402M or more, the level in the model, with total costs near $450M.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
   },
   {
-   "date": "2027-05-15",
-   "windowEnd": "2027-06-30",
-   "dateLabel": "H1 2027",
-   "certainty": "estimated",
-   "event": "Topline results of the completed Phase 3 trial of tenapanor in IBS-C ages 12 to under 18 (NCT05643534, n=180, primary completion 2026-08-20; no results posted as of the 2026-09-22 record update; no timing guided).",
-   "assetId": "ibsrela-ibs-c",
-   "type": "Phase 3 readout",
+   "date": "2027-03-25",
+   "windowEnd": "2027-03-25",
+   "dateLabel": "25 Mar 2027",
+   "certainty": "fixed",
+   "event": "FDA date for Unicycive's oxylanthanum carbonate, a rival phosphate drug refused twice before",
+   "assetId": "xphozah-hyperphosphatemia",
+   "type": "Competitor decision",
    "importance": "low",
-   "posPct": 55,
-   "winLooksLike": "Placebo-controlled 6-of-12-week abdominal pain plus stool response is met with no dehydration signal; supports a pediatric label and possible six months of added exclusivity.",
-   "sourceUrl": "https://clinicaltrials.gov/api/v2/studies/NCT05643534"
+   "posPct": 40,
+   "winLooksLike": "For Ardelyx: another refusal. The rival is a binder and would sit in the same dialysis payment.",
+   "sourceUrl": "https://finviz.com/news/405124/unicycive-therapeutics-announces-fda-acceptance-of-oxylanthanum-carbonate-new-drug-application-resubmission-and-pdufa-date-of-march-25-2027"
   },
   {
    "date": "2027-04-30",
    "windowEnd": "2027-05-06",
-   "dateLabel": "Late Apr to early May 2027",
+   "dateLabel": "Late April to early May 2027 (my estimate)",
    "certainty": "estimated",
-   "event": "Q1 2027 results (Q1 2026 was released 2026-04-30; Q1 is seasonally weak: Q1 2026 operating loss was $32.8M on $94.5M revenue).",
+   "event": "First-quarter 2027 results, the seasonal low",
    "assetId": "ibsrela-ibs-c",
-   "type": "Commercial update",
+   "type": "Financial results",
    "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "IBSRELA year-over-year growth re-accelerates above 25% off the $70.1M Q1 2026 base and the Q1 operating loss narrows.",
-   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
-  },
-  {
-   "date": "2027-06-30",
-   "windowEnd": "2027-07-15",
-   "dateLabel": "Late Jun to mid Jul 2027",
-   "certainty": "estimated",
-   "event": "CMS proposed CY2028 ESRD payment rule (the CY2027 proposed rule was published 2026-06-26); sets payment policy for oral-only dialysis drugs such as XPHOZAH.",
-   "assetId": "xphozah-hyperphosphatemia",
-   "type": "Other",
-   "importance": "low",
    "posPct": 50,
-   "winLooksLike": "No further cut to payment for oral-only drugs and no adverse change to the phosphorus quality measure.",
-   "sourceUrl": "https://www.federalregister.gov/documents/2026/06/26/2026-12925/medicare-program-cy-2027-changes-to-the-end-stage-renal-disease-esrd-prospective-payment-system"
+   "winLooksLike": "IBSRELA above $80M against $70.1M a year earlier, and a far smaller operating loss than the $32.8M of the first quarter of 2026.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
   },
   {
    "date": "2027-08-05",
-   "windowEnd": "2027-08-08",
-   "dateLabel": "Early Aug 2027",
+   "windowEnd": "2027-08-10",
+   "dateLabel": "Early August 2027 (my estimate)",
    "certainty": "estimated",
-   "event": "Q2 2027 results (Q2 2026 was released 2026-08-06).",
+   "event": "Second-quarter 2027 results",
    "assetId": "ibsrela-ibs-c",
-   "type": "Commercial update",
+   "type": "Financial results",
    "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "IBSRELA above $105M for the quarter and positive operating income (Q2 2026 was a $12.4M operating loss).",
-   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
+   "posPct": 50,
+   "winLooksLike": "IBSRELA above $98M against $86.2M, with an operating profit.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000043/ardx-20260630xexhibit991.htm"
   },
   {
    "date": "2027-10-01",
    "windowEnd": "2027-12-31",
-   "dateLabel": "2H 2027",
+   "dateLabel": "Second half of 2027 (guided)",
    "certainty": "guided",
-   "event": "ACCEL Phase 3 topline (tenapanor 5, 25, 50 mg twice daily vs placebo, 26 weeks, adults with chronic idiopathic constipation, n about 692). Enrollment completed 2026-11-03; ClinicalTrials.gov lists study completion 2027-06-04 (estimated), so data could arrive early in the window.",
+   "event": "First results of ACCEL, the Phase 3 trial of tenapanor in chronic idiopathic constipation (737 patients)",
    "assetId": "tenapanor-cic",
    "type": "Phase 3 readout",
    "importance": "high",
-   "posPct": 55,
-   "winLooksLike": "At least one dose beats placebo on durable complete spontaneous bowel movement (CSBM) response (9 of first 12 weeks and 3 of last 4) with a placebo-adjusted gain of 8 points or more and diarrhea discontinuation under 8%.",
-   "sourceUrl": "https://www.stocktitan.net/news/ARDX/ardelyx-completes-enrollment-in-phase-3-accel-clinical-trial-of-40cv2stay49a.html"
+   "posPct": 56,
+   "winLooksLike": "At least one dose beats placebo on lasting bowel-movement response by 8 points or more. A success adds about $0.09 a share in the model; a failure takes off $0.11.",
+   "sourceUrl": "https://clinicaltrials.gov/study/NCT07382167"
   },
   {
-   "date": "2027-10-30",
-   "windowEnd": "2027-11-05",
-   "dateLabel": "Late Oct to early Nov 2027",
+   "date": "2027-11-03",
+   "windowEnd": "2027-11-08",
+   "dateLabel": "Early November 2027 (my estimate)",
    "certainty": "estimated",
-   "event": "CMS final CY2028 ESRD payment rule (the CY2027 final rule was published 2026-10-30).",
-   "assetId": "xphozah-hyperphosphatemia",
-   "type": "Other",
-   "importance": "low",
-   "posPct": 50,
-   "winLooksLike": "Oral-only drug policy unchanged and no new phosphate-lowering payment cut.",
-   "sourceUrl": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22194.txt"
-  },
-  {
-   "date": "2027-11-02",
-   "windowEnd": "2027-11-05",
-   "dateLabel": "Late Oct to early Nov 2027",
-   "certainty": "estimated",
-   "event": "Q3 2027 results (Q3 2026 was released 2026-11-03).",
+   "event": "Third-quarter 2027 results",
    "assetId": "ibsrela-ibs-c",
-   "type": "Commercial update",
-   "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "IBSRELA above $115M and full-year 2027 operating profit on track.",
-   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
-  },
-  {
-   "date": "2028-02-15",
-   "windowEnd": "2028-03-31",
-   "dateLabel": "Q1 2028",
-   "certainty": "estimated",
-   "event": "sNDA submission for IBSRELA in chronic idiopathic constipation (inference: filing 4-6 months after a 2H 2027 topline if ACCEL is positive; the Q4 2025 release said an sNDA is planned pending the outcome). A December 2027 topline would push this into Q2 2028.",
-   "assetId": "tenapanor-cic",
-   "type": "Regulatory submission",
+   "type": "Financial results",
    "importance": "medium",
    "posPct": 50,
-   "winLooksLike": "sNDA submitted by end Q1 2028 on a positive ACCEL dataset.",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
+   "winLooksLike": "IBSRELA above $106M, and the year on course for an operating profit.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit991.htm"
   },
   {
-   "date": "2028-02-22",
+   "date": "2028-02-24",
    "windowEnd": "2028-03-01",
-   "dateLabel": "Late Feb 2028",
+   "dateLabel": "Late February 2028 (my estimate)",
    "certainty": "estimated",
-   "event": "Q4 and full-year 2027 results with 2028 guidance.",
+   "event": "Fourth-quarter 2027 results, the first full year after the job cuts",
    "assetId": "ibsrela-ibs-c",
-   "type": "Commercial update",
+   "type": "Financial results",
    "importance": "medium",
-   "posPct": 55,
-   "winLooksLike": "2027 revenue at or above $600M with positive operating income and 2028 guidance implying 15% or more growth.",
-   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
+   "posPct": 50,
+   "winLooksLike": "2027 IBSRELA sales of $402M or more and a profit for the year, as the company expects.",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/pressrelease120326.htm"
   },
   {
-   "date": "2028-04-20",
-   "windowEnd": "2028-05-31",
-   "dateLabel": "Q2 2028",
+   "date": "2028-04-15",
+   "windowEnd": "2028-06-30",
+   "dateLabel": "First half of 2028 (my estimate)",
    "certainty": "estimated",
-   "event": "FDA acceptance of the CIC sNDA (60-day filing review; a standard 10-month review would put the decision date in about Q1 2029, outside this window).",
+   "event": "Filing for tenapanor in chronic idiopathic constipation, if ACCEL succeeds",
    "assetId": "tenapanor-cic",
    "type": "Regulatory submission",
    "importance": "low",
-   "posPct": 45,
-   "winLooksLike": "sNDA accepted with a standard 10-month review and no advisory committee.",
+   "posPct": 56,
+   "winLooksLike": "A supplemental application filed by mid-2028, which would put a decision in early 2029.",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
-  },
-  {
-   "date": "2028-04-30",
-   "windowEnd": "2028-05-05",
-   "dateLabel": "Late Apr to early May 2028",
-   "certainty": "estimated",
-   "event": "Q1 2028 results.",
-   "assetId": "ibsrela-ibs-c",
-   "type": "Commercial update",
-   "importance": "low",
-   "posPct": 55,
-   "winLooksLike": "Q1 seasonal dip smaller than in 2026 and positive operating profit for the quarter.",
-   "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
   }
  ],
  "assets": [
@@ -257,75 +206,105 @@
    "target": "NHE3 (sodium/hydrogen exchanger 3)",
    "mechanism": "Locally acting, minimally absorbed NHE3 inhibitor that raises intestinal fluid and speeds transit.",
    "stage": "Approved",
-   "stageDetail": "FDA approved 2019 (label revised 5/2025); US launch March 2022; Q3 2026 net sales $96.3M, up 23% year over year and up 12% from Q2; 9-month sales $252.6M; 2026 guidance $350-370M, cut on 2026-08-06 from $410-430M and reiterated 2026-11-03.",
-   "designations": "None found",
-   "rights": "Ardelyx owns US rights. Fosun Pharma licensed for China (first sales March 2026; cost-plus supply plus tiered royalties of mid-teens to 20%). Canadian license with Knight Therapeutics terminated effective 2026-03-13 (sales ceased 2026-03-31). Ardelyx holds no partner for other ex-US territories.",
+   "stageDetail": "US sales, by Ardelyx itself. FDA approval in 2019, launch in March 2022. Net sales $274.2M in 2025 and $252.6M in nine months of 2026: $70.1M, $86.2M and $96.3M. Guidance for 2026 is $350M to $370M, cut on 6 Aug 2026 from $410M to $430M and repeated on 3 Dec.",
+   "designations": "None found.",
+   "rights": "Ardelyx owns all US rights and owes no royalty: AstraZeneca's was capped at $75.0M and fully paid in 2025. Fosun has China (royalty mid-teens to 20%). The Canadian licence ended on 13 Mar 2026 and sales there on 31 Mar 2026.",
    "econType": "owned",
-   "netMarginPct": 45,
-   "econNote": "Wholly owned US large-salesforce GI drug: guide 40-55, set 45. Q3 2026 cost of goods was only about $4M on $127.7M revenue, but selling and administrative cost was $93.9M a quarter and 2026 opex is guided below $500M against about $482M consensus revenue. Cross-check: at about $900M combined peak sales, about 5% cost of goods, about $400M selling cost and about $60M maintenance R&D leave roughly 44% pre-tax. No licensor royalties owed (AstraZeneca $75M cap fully paid in 2025). 45% x (1 - 21% tax) = 35.6% after tax.",
-   "peakSalesUSDm": 700,
-   "peakSalesBasis": "Growth-path analog, no consensus peak found. 2026 guide midpoint $360M, then growth fading from 23% (Q3 2026): about $450M in 2027 (consensus total revenue of about $608M implies IBSRELA near $480M), $520M in 2028, $575M in 2029 (generic linaclotide licensed from 2029-03-31), reaching about $700M by 2031-2032. The draft's $800M was a 20% haircut to the management $1B goal (originally targeted for 2029, now undated and under evaluation), not an independent estimate. CIC is a separate line and excluded.",
-   "currentAnnualSalesUSDm": 385,
+   "netMarginPct": 40,
+   "econNote": "My estimate, 40% of sales at the plateau: 100 less cost of sales 3, selling and overhead 52, research and regulatory work 5. The 3: $3.4M of cost of product sales on $125.5M in the third quarter. The 52: selling, general and administrative cost of about $330M on $630M for both products, which is the third-quarter rate ($376M a year) less most of the announced savings, held flat to 2031. The earlier record had 45%, which at this lower peak would need that cost to fall to about $300M. Today the company earns far less: the third-quarter operating margin was 3%. The yearly spending charge covers the difference for five years. At 35% for both products $3.38 ($2.15 after costs); at 45% $4.31 ($2.22 after costs).",
+   "peakSalesUSDm": 500,
+   "peakSalesBasis": "US net sales in irritable bowel syndrome with constipation: about 385,000 monthly prescriptions a year at $1,300 net = $500M, 5.5% of the nearly 7 million written for this condition each year (Q1 call, secondary). Net price: pharmacies pay $1,953 for 60 tablets, less the 31.7% to 33.9% given up in 2026 on both products together. Today's $385M (third quarter x 4) is about 296,000 prescriptions, 4.2%. The path: gains on the year before were $25.7M, $21.2M and $18.1M in the three quarters of 2026. If the yearly gain halves each year sales level off near $450M; if it fades by a quarter each year they reach about $550M. I take the middle. The model has $402M in 2027, $438M in 2028 and $499M in 2030. 2026 itself should end near $355M, because the first quarter is weak. Why not more: management told investors not to expect a sharp turn in access, and rivals are getting cheaper (Linzess costs pharmacies $271 a month, Medicare pays $136 from January 2027, copies are licensed from March 2029, and a Trulance copy could come sooner). Better cover would probably cost bigger rebates; each 10% off the net price is worth the same as a peak of $450M. Why not less: prescribers and prescriptions were still growing in the third quarter. The company's $1 billion goal has no date and needs 11.0% of all prescriptions at this price; it is a goal, not a forecast. The earlier record's $700M needs 7.7%. No independent product forecast was found. At $385M $3.34 ($1.09 after costs); at $450M $3.62 ($1.71 after costs); at $600M $4.29 ($3.15 after costs); at $700M $4.73 ($4.00 after costs); at $1 billion $6.05 ($5.66 after costs).",
+   "currentAnnualSalesUSDm": 385.1,
    "launchYear": 2022.2,
-   "yearsToPeak": 9,
+   "yearsToPeak": 8,
    "loeYear": 2033.6,
-   "loeBasis": "US Patent 8,541,448 (composition of matter) extended to 2033-08-01 (10-K); NCE exclusivity already expired. Formulation patents (12,539,299 to 2042-11-26; 12,788,750 to 2041-12-06, issuance unconfirmed) are untested and excluded. Possible six months of pediatric exclusivity (to about Feb 2034) not counted. No Paragraph IV filing found in the 10-K excerpt or 10-Q text read; 10-Q legal note not readable.",
+   "loeBasis": "The molecule patent, 8,541,448, extended to 1 Aug 2033 (FDA Orange Book; 10-K). FDA exclusivity has run out. Two patents on the tablet run to 6 Dec 2041 (12,788,750, listed on 9 Dec 2026) and 26 Nov 2042 (12,539,299, listed in February 2026). They are not in the base case. Both come from one family of applications, first filed on 4 Dec 2020, about 15 months after FDA approved IBSRELA (Google Patents, read 25 Dec 2026). The '299 patent claims a way of making the tablet, and the tablet made that way. The '750 patent has one claim, to a recipe: more than 6% of amorphous tenapanor hydrochloride with propyl gallate, tartaric acid, hydroxypropyl cellulose and stearic acid, at a set chloride content. IBSRELA's label names the same four ingredients, so a challenger would say the recipe was public before the filing (my inference: the label read is the current one, and I assume the recipe has not changed since approval in 2019). A generic tablet may also use other inactive ingredients (my understanding of FDA's rules), and one swapped ingredient would fall outside the words of the claim, though the company could argue that the swap is equivalent. No court has tested either patent. FDA has issued draft guidance on how to show that a copy of XPHOZAH is equivalent (December 2025, from a search extract; the guidance is a PDF and was not opened). Against that, FDA lists both patents, so a copier would have to defeat or avoid them; the company cites their long life as a reason to look at new uses for tenapanor (release of 3 Dec 2026); and a settlement date after 2033 is possible. No suit, ruling or settlement gives a date between 2033 and 2041, so the record counts only the molecule patent, as the tracker's Acadia, Agios, Celcuity and BioCryst records do with later patents that no court has upheld. For a reader who weighs them: with one chance in four of holding to late 2041 for all three lines, the model value is $4.39 ($2.73 after costs), the same as a single date of about 2035.2. One in four stands for a court win and for a settlement part of the way together; on the claims alone a court win looks nearer one in five (my judgement). The odds would have to be about 45% for the value after costs to reach the price. If they hold, $6.01 ($4.35). If copies come two years early, $3.00 ($1.42). No challenge was found, but FDA's full list could not be read, and a filing has been legally possible since 2023. Six more months for the studies in children are not granted and not counted; they would add $0.19 a share.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved and selling; the risk is commercial and is captured in peak sales and the ramp. yearsToPeak 9 from the 2022.2 launch makes the model curve pass near today's $385M run-rate (the draft used 10 with an $800M peak) rather than the 5-6 year default, which would overstate near-term sales.",
+   "posRationale": "On the market, so the engine counts it as certain. Payers, rivals and price are in peak sales; copies are in the year exclusivity ends. No sign of a withdrawal risk was found.",
    "keyTrial": "T3MPO-1 (TEN-01-301, NCT02621892): Phase 3, 629 randomized, 606 intention-to-treat, 12 weeks plus 4-week randomized withdrawal, tenapanor 50 mg twice daily vs placebo. T3MPO-2 (TEN-01-302, NCT02686138; label Trial 1): Phase 3, 26 weeks, 620 patients per label (293 tenapanor, 300 placebo analysed).",
    "efficacy": "Composite responder (6 of first 12 weeks): T3MPO-1 27.0% vs 18.7% (p=0.020; label difference 8 points, 95% CI 2-15); T3MPO-2 37% vs 24% (difference 13 points, 95% CI 6-20).",
    "safety": "Diarrhea 15-16% vs 2-4% placebo; severe diarrhea 2.5% vs 0.2%; discontinuation for adverse reactions 7.6% vs 0.8% (diarrhea 6.5% vs 0.7%). Boxed warning: contraindicated under 6 years, avoid at 6 to under 12, risk of serious dehydration. Also contraindicated in mechanical GI obstruction; three serious hyperkalemia events (2 tenapanor, 1 placebo) in a kidney disease and diabetes population.",
-   "evidenceGaps": "Modest placebo-adjusted effect; pediatric Phase 3 (12 to under 18, n=180, completed 2026-08-20) not yet reported; real-world persistence and payor-driven abandonment not disclosed; the one cited post hoc subgroup of prior linaclotide or lubiprostone failures could not be re-verified.",
-   "nextCatalyst": "Q4 and full-year 2026 results with 2027 guidance, estimated late Feb 2027 (preliminary sales possibly mid-Jan 2027).",
-   "competition": "Linzess (linaclotide, AbbVie/Ironwood) and Trulance (plecanatide, Salix) are the branded leaders, and generic lubiprostone is available. Generic linaclotide 145 and 290 mcg is licensed to enter on 2029-03-31 under the 2020 Teva settlement (secondary source). IBSRELA's NHE3 mechanism is distinct but its overall effect is smaller than the guanylate cyclase-C class, and payors steer to cheaper options through step edits and prior authorization.",
+   "evidenceGaps": "No count of patients, prescribers or covered lives is published, and no net price. Two trials in children finished in July and August 2026 without posted results; the company said in November that it had nothing new to report.",
+   "nextCatalyst": "Fourth-quarter 2026 results and the first 2027 guidance, about late February 2027; preliminary sales may come around 14 Jan.",
+   "competition": "Linzess (linaclotide) leads, with US sales of $324.9M in the third quarter of 2026 across all its uses. Trulance (plecanatide) and generic lubiprostone follow. Pharmacies pay about seven times as much for IBSRELA as for Linzess. Copies of linaclotide are licensed from March 2029; Trulance's maker has settled with two copiers on undisclosed dates. IBSRELA works differently and is used mostly after the others.",
    "categoryName": "IBS with constipation (IBS-C)",
    "categoryArea": "Gastroenterology and hepatology",
    "categoryComparators": "Linzess/linaclotide (AbbVie, Ironwood), Trulance/plecanatide (Salix), Amitiza/lubiprostone (Takeda and generics), Ibsrela/tenapanor (Ardelyx)",
    "risks": [
-    "Payor step edits and rebates lower volume or net price",
-    "Growth deceleration continues below 15%",
-    "Generic linaclotide entry from 2029-03-31 pulls branded pricing down",
-    "Untested patent estate if challenged before 2033"
+    "Payers tighten further or ask for bigger rebates",
+    "Growth stops near today's level",
+    "Cheap Linzess, then its copies from March 2029",
+    "A copy of tenapanor before or soon after August 2033"
    ],
    "sources": [
     {
-     "name": "Ardelyx Q3 2026 results release (stocktitan copy)",
+     "name": "Ardelyx 10-Q for Q3 2026 (balance sheet, loans, sales, share count)",
      "date": "2026.11.03",
-     "url": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-third-quarter-2026-financial-results-and-provides-d1opiada1j6d.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
     },
     {
-     "name": "Ardelyx Q2 2026 results release (stocktitan copy)",
+     "name": "Ardelyx Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit991.htm"
+    },
+    {
+     "name": "Ardelyx Q2 2026 results release (guidance cut)",
      "date": "2026.08.06",
-     "url": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-second-quarter-2026-financial-results-and-provides-w9pnaunnezh2.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000043/ardx-20260630xexhibit991.htm"
     },
     {
-     "name": "Ardelyx Q4 and FY2025 results release (EX-99.1, SEC)",
-     "date": "2026.02.19",
-     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
+     "name": "Ardelyx release: strategic reorganization",
+     "date": "2026.12.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/pressrelease120326.htm"
     },
     {
-     "name": "IBSRELA prescribing information, DailyMed",
-     "date": "2025.05.28",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2102da5f-a1a0-4ac7-a1f6-38698cf7273a"
-    },
-    {
-     "name": "T3MPO-1, Am J Gastroenterol (PubMed)",
-     "date": "2020.01.15",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/31934897/"
-    },
-    {
-     "name": "Ardelyx 10-K FY2025 (patents, competition)",
+     "name": "Ardelyx Form 10-K for 2025 (patents, licences, market)",
      "date": "2026.02.19",
      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000013/ardx-20251231.htm"
     },
     {
-     "name": "Ironwood/Allergan-Teva linaclotide settlement release (secondary; direct fetch returned 403, date from a search result)",
-     "date": "2020.01.22",
-     "url": "https://www.businesswire.com/news/home/20200122005460/en"
+     "name": "FDA Orange Book, IBSRELA patents",
+     "date": "2026.12.25",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=211801&Appl_type=N"
+    },
+    {
+     "name": "Google Patents: US 12,788,750, the tablet recipe (claim, filing dates)",
+     "date": "2026.12.25",
+     "url": "https://patents.google.com/patent/US12788750B2/en"
+    },
+    {
+     "name": "Google Patents: US 12,539,299, the way of making the tablet (claims, filing dates)",
+     "date": "2026.12.25",
+     "url": "https://patents.google.com/patent/US12539299B2/en"
+    },
+    {
+     "name": "IBSRELA label, DailyMed",
+     "date": "2025.06.05",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2102da5f-a1a0-4ac7-a1f6-38698cf7273a"
+    },
+    {
+     "name": "Medicaid pharmacy acquisition costs (NADAC), week of 23 Dec 2026",
+     "date": "2026.12.23",
+     "url": "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+    },
+    {
+     "name": "Ironwood 10-K for 2025 (copy; Linzess Medicare price, generic dates)",
+     "date": "2026.02.26",
+     "url": "https://www.boardroomalpha.com/sec/irwd-10-k-2026-02-26-0001104659-26-020489"
+    },
+    {
+     "name": "Q1 2026 call (third-party transcript, secondary)",
+     "date": "2026.04.30",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/ardelyx-ardx-q1-2026-earnings-transcript/"
+    },
+    {
+     "name": "Q3 2026 call (third-party transcript, secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15866107069242368"
     }
    ]
   },
@@ -339,70 +318,90 @@
    "target": "NHE3 (sodium/hydrogen exchanger 3)",
    "mechanism": "Blocks paracellular phosphate absorption in the gut by inhibiting NHE3, lowering serum phosphorus.",
    "stage": "Approved",
-   "stageDetail": "FDA approved October 2023 (label revised 5/2025); sales began November 2023; Q3 2026 net sales $29.2M, up 7% year over year and down from $31.9M in Q2; 9-month sales $84.4M; 2026 guidance $110-120M reiterated; long-term guidance withdrawn 2026-08-06.",
-   "designations": "None found",
-   "rights": "Ardelyx owns US rights. Kyowa Kirin has Japan (royalties and milestones sold to HCR for $15M). Fosun Pharma has China (hyperphosphatemia approved; first sales March 2026; tiered royalty mid-teens to 20%).",
+   "stageDetail": "US sales, by Ardelyx itself. FDA approval in October 2023, first sales in November 2023. Net sales $160.9M in 2024, $103.6M in 2025 after Medicare cover changed, and $84.4M in nine months of 2026: $23.3M, $31.9M and $29.2M. Guidance for 2026 is $110M to $120M. The long-term target was withdrawn on 6 Aug 2026.",
+   "designations": "None found.",
+   "rights": "Ardelyx owns all US rights and owes no royalty. Kyowa Kirin sells it in Japan; those royalties and sales milestones belong to HCR. Fosun has China (royalty mid-teens to 20%; first sales March 2026).",
    "econType": "owned",
    "netMarginPct": 40,
-   "econNote": "Wholly owned US nephrology drug; specialty guide is 60-70, set at 40 because it shares the selling cost base with IBSRELA and net price and volume were hit by the ESRD bundle (2025 sales down 36%). Blended with IBSRELA, the combined steady-state margin is about 44%. Ex-US royalties are small and mostly assigned to HCR. 40% x (1 - 21%) = 31.6% after tax.",
-   "peakSalesUSDm": 160,
-   "peakSalesBasis": "Run-rate $117M (Q3 x 4); 2026 guide $110-120M (2026 midpoint $115M, up 11% on 2025's $103.6M). Assumes about 8% a year growth from $115M, which reaches about $156M in 2030, rounded to $160M; about 550,000 US dialysis patients (company release). The draft's $200M by 2030 needed 15% a year, not the 8-9% it stated. Management's long-term target was withdrawn in August 2026.",
-   "currentAnnualSalesUSDm": 117,
+   "econNote": "My estimate, 40% of sales, the same as IBSRELA: one tablet, one supply chain, shared overhead. The parts are in IBSRELA's note. No split of selling cost between the two is published. The December reorganization is meant to make this product's operations cheaper \"to maintain its contribution\", so the margin could be higher; the effect on the total is small.",
+   "peakSalesUSDm": 130,
+   "peakSalesBasis": "US net sales. Start: third quarter x 4, $116.7M; the last four quarters add to $112.2M. $130M is about 11% above today's rate, reached by 2030. Paid prescriptions rose 22% on the year in the third quarter but sales only 7% (call, secondary), so volume is growing and price is not. More than 550,000 US adults are on dialysis and about 80% need a phosphate drug. What holds it back: since 1 Jan 2025 the drug has had no Medicare Part D cover and sits in the fixed dialysis payment; Ardelyx chose not to seek the separate add-on; its lawsuit was lost on appeal on 26 Jun 2026; and in December it chose to run the product with fewer people. From 2027 the older binders also lose their add-on, which helps cheap generics. Medicare says clinics must supply the drug whatever the maker prefers; the company says that could cut its sales. The earlier record's $160M needed 8% growth a year. At today's $117M $3.78 ($2.05 after costs); at $160M $3.99 ($2.50 after costs); at $80M $3.60 ($1.67 after costs).",
+   "currentAnnualSalesUSDm": 116.7,
    "launchYear": 2023.9,
-   "yearsToPeak": 5,
+   "yearsToPeak": 6,
    "loeYear": 2034.3,
-   "loeBasis": "Phosphorus-control use patents expire April 2034 (10-K: predicted without extension or adjustment); composition patent to 2033-08-01 also covers the molecule, but the sole indication means no carve-out, so the use-patent date is taken. Formulation patents to 2041-2042 excluded.",
+   "loeBasis": "The two patents on lowering phosphorus run to 10 Apr 2034 (10-K; Orange Book). This is the product's only use, so a copier cannot leave it off the label. The molecule patent ends on 1 Aug 2033. The tablet patents to 2041 and 2042 are treated as for IBSRELA: not in the base case, with the value if they hold given there. The three-year FDA exclusivity ended on 17 Oct 2026.",
    "remainingDevCostUSDm": 0,
    "milestonesUSDm": 0,
    "posNextCatalystPct": 100,
    "posApprovalPct": 100,
    "posBaseRatePct": 100,
-   "posRationale": "Approved and marketed; the risk is reimbursement and uptake, handled through peak sales. yearsToPeak 5 makes the curve pass near the $117M run-rate.",
+   "posRationale": "On the market, so the engine counts it as certain. The payment risk is in peak sales.",
    "keyTrial": "TEN-02-301 (PHREEDOM): 26-week open-label active-controlled period (564 randomized) then 12-week randomized withdrawal (255 re-randomized). TEN-02-201: 8-week dose-comparison, n=219, then 4-week randomized withdrawal. TEN-02-202: 4-week placebo-controlled add-on to binders, n=236.",
    "efficacy": "Randomized withdrawal: serum phosphorus rose 0.7 mg/dL more on placebo in TEN-02-301 (p=0.002) and TEN-02-201 (p=0.003). Add-on trial TEN-02-202: 0.7 mg/dL greater fall vs placebo (p=0.0004). Real-world (n over 1,400, observational, post hoc): 0.80-1.55 mg/dL reduction at six months; 60-70% still on drug at 180 days.",
    "safety": "Diarrhea in 43-53%; severe diarrhea 5%; dehydration and hyponatremia under 1%; discontinue on severe diarrhea; contraindicated under 6 years and in mechanical GI obstruction; postmarketing hypersensitivity (pruritus, rash, urticaria).",
-   "evidenceGaps": "No outcomes data on cardiovascular events or mortality; label limited to add-on or binder-intolerant patients; real-world target attainment (serum phosphate below 5.5 mg/dL) only 16-41%.",
-   "nextCatalyst": "CY2027 ESRD rule takes effect 2027-01-01; Q4 and full-year 2026 results, estimated late Feb 2027; the XPHOZAH quarterly trend is the signal.",
-   "competition": "Most binders are generic (sevelamer, lanthanum, calcium acetate); branded options are Velphoro (sucroferric oxyhydroxide) and Auryxia (ferric citrate). XPHOZAH is the only NHE3 inhibitor in the US; it competes on mechanism, but diarrhea limits tolerance and the bundle removed separate payment, while binders move into the base rate on 2027-01-01.",
+   "evidenceGaps": "No trial shows fewer deaths or heart events. The label is for patients whose binders fail or are not tolerated. The share of sales from Medicare patients is not published.",
+   "nextCatalyst": "Fourth-quarter 2026 results, about late February 2027. A rival phosphate drug has an FDA date of 25 Mar 2027.",
+   "competition": "Phosphate binders: sevelamer, lanthanum and calcium acetate as generics; Velphoro and Auryxia as brands. XPHOZAH is the only drug of its kind in the US. Unicycive's oxylanthanum carbonate has an FDA date of 25 Mar 2027 after two refusals; AP301 matched sevelamer in a Phase 3 trial of 474 patients.",
    "categoryName": "Hyperphosphatemia in dialysis: binders and NHE3 inhibitors",
    "categoryArea": "Nephrology",
    "categoryComparators": "Renvela/sevelamer (Sanofi, generics), Fosrenol/lanthanum (Takeda, generics), Auryxia/ferric citrate (Akebia), Velphoro (Fresenius Medical Care/Vifor), calcium acetate (generics), Xphozah/tenapanor (Ardelyx)",
    "risks": [
-    "Bundled payment keeps net price and volume under pressure; binders join the base rate from 2027-01-01",
-    "Sequential sales declines continue",
-    "Dialysis-provider formulary choices and the new hyperphosphatemia quality measure (payment year 2029)",
-    "Diarrhea limits persistence"
+    "Clinics avoid a costly drug inside a fixed payment",
+    "Medicare's supply guidance cuts paid sales",
+    "Fewer people behind the product after December 2026",
+    "Diarrhea: 43% to 53% of patients in trials"
    ],
    "sources": [
     {
-     "name": "Ardelyx Q3 2026 results release (stocktitan copy)",
+     "name": "Ardelyx 10-Q for Q3 2026 (balance sheet, loans, sales, share count)",
      "date": "2026.11.03",
-     "url": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-third-quarter-2026-financial-results-and-provides-d1opiada1j6d.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
     },
     {
-     "name": "XPHOZAH prescribing information, DailyMed",
-     "date": "2025.06.27",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c57e279c-0f1b-4238-81b7-4e0dc0cc60c5"
+     "name": "Ardelyx Q3 2026 results release (8-K exhibit 99.1)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit991.htm"
     },
     {
-     "name": "Ardelyx ASN Kidney Week 2026 real-world data release",
-     "date": "2026.10.23",
-     "url": "https://www.stocktitan.net/news/ARDX/ardelyx-presents-real-world-data-at-asn-kidney-week-2026-showing-butr2dd071i3.html"
+     "name": "Ardelyx Q2 2026 results release (guidance cut)",
+     "date": "2026.08.06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000043/ardx-20260630xexhibit991.htm"
     },
     {
-     "name": "CMS CY2027 ESRD PPS final rule, Federal Register",
-     "date": "2026.10.30",
-     "url": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22194.txt"
+     "name": "Ardelyx release: strategic reorganization",
+     "date": "2026.12.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/pressrelease120326.htm"
     },
     {
-     "name": "Ardelyx 10-K FY2025 (2025 XPHOZAH sales, ESRD PPS)",
+     "name": "Ardelyx 10-Q for Q3 2026, full submission (discussion and risk factors)",
+     "date": "2026.11.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/0001437402-26-000059.txt"
+    },
+    {
+     "name": "Ardelyx Form 10-K for 2025 (patents, licences, market)",
      "date": "2026.02.19",
      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000013/ardx-20251231.htm"
     },
     {
-     "name": "Ardelyx 10-Q Q3 2026 (revenue by product, licensing)",
+     "name": "XPHOZAH label, DailyMed",
+     "date": "2025.06.27",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c57e279c-0f1b-4238-81b7-4e0dc0cc60c5"
+    },
+    {
+     "name": "CMS fact sheet: 2027 dialysis payment rule",
+     "date": "2026.10.28",
+     "url": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-end-stage-renal-disease-esrd-prospective-payment-system-final-rule-cms-1846-f"
+    },
+    {
+     "name": "Unicycive release: FDA date for oxylanthanum carbonate (copy)",
+     "date": "2026.10",
+     "url": "https://finviz.com/news/405124/unicycive-therapeutics-announces-fda-acceptance-of-oxylanthanum-carbonate-new-drug-application-resubmission-and-pdufa-date-of-march-25-2027"
+    },
+    {
+     "name": "Q3 2026 call (third-party transcript, secondary)",
      "date": "2026.11.03",
-     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
+     "url": "https://www.webull.com/news/15866107069242368"
     }
    ]
   },
@@ -416,223 +415,296 @@
    "target": "NHE3 (sodium/hydrogen exchanger 3)",
    "mechanism": "Same NHE3 inhibition, increasing stool water and transit in patients without IBS pain criteria.",
    "stage": "Phase 3",
-   "stageDetail": "ACCEL Phase 3 started 2026-01-13; enrollment completed ahead of schedule, announced 2026-11-03; topline guided to 2H 2027.",
-   "designations": "None",
-   "rights": "Ardelyx owns US rights; ex-US as for IBSRELA (Fosun in China).",
+   "stageDetail": "ACCEL (NCT07382167): placebo-controlled, 26 weeks, started 13 Jan 2026, fully enrolled with 737 patients at 109 US sites. The registry lists the main measure complete on 26 Feb 2027 and the trial on 4 Jun 2027. The company guides to first results in the second half of 2027.",
+   "designations": "None found.",
+   "rights": "Ardelyx owns all US rights; no royalty is owed.",
    "econType": "owned",
-   "netMarginPct": 50,
-   "econNote": "Incremental indication sold by the existing IBSRELA salesforce and call points: large-salesforce guide is 40-55, set at 50 because little new fixed cost is needed. 50% x (1 - 21% tax) = 39.5% after tax; no royalties owed.",
-   "peakSalesUSDm": 200,
-   "peakSalesBasis": "Incremental to IBS-C; no consensus figure found, so this is an analyst-free estimate. CIC is a larger population than IBS-C but is served by generic lubiprostone and prucalopride, linaclotide (generic from 2029-03-31) and plecanatide, and launch would coincide with generic linaclotide. Cut from the draft's $250M. Five-year ramp.",
+   "netMarginPct": 40,
+   "econNote": "40%, the same as IBSRELA (50% before). It is the same tablet, but these patients are mostly seen in primary care, where Ardelyx has little reach, and management has left the size of the sales force open.",
+   "peakSalesUSDm": 120,
+   "peakSalesBasis": "My estimate: 6.0% of US adults meet today's definition, about 16 million (a 2020 survey; the company says more than 34 million with constipation). About 3% of people with constipation take a prescription drug, so about 490,000. A 3% share is 15,000 patients, each filling about six months a year at $1,300 net: about $120M. The share is low on purpose: most patients do well on over-the-counter products, guidelines put other drugs first, generic prucalopride and lubiprostone cost pharmacies $18 to $39 a month, Linzess is far cheaper, and copies of it arrive about when tenapanor would. Management does not expect first-line use. Some patients with this condition may already get IBSRELA; only added sales belong here. No outside forecast was found. At the earlier $200M $3.92 ($2.26 after costs).",
    "currentAnnualSalesUSDm": 0,
    "launchYear": 2029.3,
-   "yearsToPeak": 5,
+   "yearsToPeak": 4,
    "loeYear": 2033.6,
-   "loeBasis": "Same composition-of-matter patent (to 2033-08-01); a new-indication three-year exclusivity would run to about 2032, so the patent date governs. Formulation patents (2041-2042) would extend this if upheld and are excluded.",
+   "loeBasis": "As for IBSRELA: the molecule patent, 1 Aug 2033. That leaves little more than four years on sale. The earlier record used a five-year climb, so its peak was never reached; the climb is now four years, and the peak is what can be reached by 2033. Three years of exclusivity for the new use would end about 2032, earlier than the patent. If the tablet patents hold to late 2041 this line is worth $54M, which is where most of its worth lies.",
    "remainingDevCostUSDm": 30,
    "milestonesUSDm": 0,
-   "posNextCatalystPct": 55,
+   "posNextCatalystPct": 56,
    "posApprovalPct": 50,
-   "posBaseRatePct": 55,
-   "posRationale": "Phase 3 base rate about 55% (gastroenterology Phase 1 to approval 8%; Phase 3 to approval 50-58%). Positives: mechanism proven in IBS-C, bowel-movement endpoints are accepted in CIC, and three doses give several chances. Negatives: the IBS-C effect was modest, the durable CSBM endpoint is stringent, and no Ardelyx CIC Phase 2 data were found. 55% on readout times about 90% filed-to-approval gives 50%. Remaining cost of $30M is an unsourced estimate (Phase 3 spend of 26 weeks in 692 patients plus filing).",
-   "keyTrial": "ACCEL (NCT07382167): Phase 3, randomized, double-blind, n about 692 (estimated), tenapanor 5, 25, 50 mg twice daily vs matching placebo, 26-week treatment plus 4-week follow-up, adults aged 18-80 with Rome IV functional constipation.",
-   "efficacy": "No CIC data reported. Primary endpoint: durable CSBM response over 12 weeks (weekly response in at least 9 of the first 12 weeks and at least 3 of the last 4 of those weeks). IBS-C Phase 3 analogues (different endpoint): 27.0% vs 18.7% (p=0.020) and 37% vs 24%.",
-   "safety": "No ACCEL safety data. IBS-C program: diarrhea 15-16%, discontinuation for diarrhea about 6.5%; pediatric dehydration boxed warning.",
-   "evidenceGaps": "No verified CIC Phase 2 data. ClinicalTrials.gov lists primary completion 2027-02-26 and study completion 2027-06-04 (both estimated, last updated 2026-06-04); this fits a 12-week primary endpoint measured on the last patient, with the 26-week treatment and follow-up ending in mid-2027, so it does not conflict with the 2H 2027 company guidance.",
-   "nextCatalyst": "ACCEL topline, 2H 2027 (midpoint 2027-10-01).",
-   "competition": "Chronic constipation is served by generic lubiprostone and prucalopride, branded Linzess and Trulance, and over-the-counter laxatives. Tenapanor would be the only NHE3 inhibitor, but a modest IBS-C effect size suggests a later-line oral choice.",
+   "posBaseRatePct": 60,
+   "posRationale": "Base rate for Phase 3 about 60%. Down, because tenapanor has never been tested in this condition, and because the bowel-movement part of its two trials in irritable bowel syndrome gained 14 points in one and only 5 in the other, on an easier measure. The label does say that in both of those trials more patients on drug than on placebo responded in 9 of the first 12 weeks and 3 of the last 4, the time pattern ACCEL uses, but it gives no figures and its responder there includes pain. FDA has not been reported as accepting one trial. Up, because the mechanism works, 737 patients is large, and three doses give three chances. That comes to 56% for the result and about 90% for approval after it: 50%. Remaining cost of $30M is my estimate: research spending rose $22.8M in nine months, mostly for ACCEL, about $7.6M a quarter; three more quarters and a filing. At 60% $3.87 ($2.21 after costs).",
+   "keyTrial": "ACCEL (NCT07382167): Phase 3, double-blind; 5, 25 or 50 mg twice daily or placebo for 26 weeks, then four weeks off drug; 737 adults aged 18 to 80 with functional constipation (Rome IV). Main measure: a weekly response in at least 9 of the first 12 weeks and 3 of the last 4.",
+   "efficacy": "No data in this condition. In irritable bowel syndrome with constipation (another measure, 6 of 12 weeks) the bowel-movement part was 47% against 33% and 34% against 29%. The label also reports more lasting responders (9 of 12 weeks and 3 of the last 4) on drug than on placebo in both trials, without figures. On the measure ACCEL uses, approved drugs have beaten placebo by 4 to 18 points.",
+   "safety": "No ACCEL data. In irritable bowel syndrome: diarrhea 15% to 16% against 2% to 4%, severe 2.5% against 0.2%; 7.6% stopped for side effects against 0.8%. Boxed warning on dehydration in children.",
+   "evidenceGaps": "No earlier trial in this condition is on the registry. The 5 and 25 mg doses are not sold as IBSRELA, so a win at those doses alone could need a new tablet (my inference).",
+   "nextCatalyst": "First results of ACCEL, second half of 2027.",
+   "competition": "Linzess, Trulance, Motegrity and its generics, generic lubiprostone, and over-the-counter laxatives, which most patients use. Label data on lasting response: Linzess 72 mcg 12% to 13% against 5%; Trulance 21% against 10% and 13%.",
    "categoryName": "Chronic idiopathic constipation (CIC)",
    "categoryArea": "Gastroenterology and hepatology",
    "categoryComparators": "Linzess/linaclotide (AbbVie, Ironwood), Trulance/plecanatide (Salix), Motegrity/prucalopride (Takeda), Amitiza/lubiprostone (Takeda and generics), Ibsrela/tenapanor (Ardelyx)",
    "risks": [
-    "ACCEL misses on the durable CSBM endpoint",
-    "Diarrhea limits tolerability at higher doses",
-    "Late launch (about 2029) leaves about four years before the 2033 composition patent expires",
-    "Crowded, mostly generic market, with generic linaclotide arriving 2029-03-31"
+    "ACCEL misses its main measure",
+    "Little more than four years on sale before the molecule patent ends",
+    "Cheap rivals and copies of Linzess from March 2029",
+    "A sales force for primary care costs more than the added sales earn"
    ],
    "sources": [
     {
-     "name": "ClinicalTrials.gov NCT07382167 (ACCEL), record last updated",
-     "date": "2026.06.04",
-     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07382167"
+     "name": "ClinicalTrials.gov NCT07382167 (ACCEL)",
+     "date": "2026.12",
+     "url": "https://clinicaltrials.gov/study/NCT07382167"
     },
     {
-     "name": "Ardelyx ACCEL enrollment completion release (stocktitan copy)",
+     "name": "Ardelyx Q3 2026 results release (8-K exhibit 99.1)",
      "date": "2026.11.03",
-     "url": "https://www.stocktitan.net/news/ARDX/ardelyx-completes-enrollment-in-phase-3-accel-clinical-trial-of-40cv2stay49a.html"
+     "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit991.htm"
     },
     {
-     "name": "Ardelyx Q4 and FY2025 results release (EX-99.1; sNDA planned, ACCEL timing)",
+     "name": "Ardelyx Q4 and full-year 2025 results release",
      "date": "2026.02.19",
      "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
     },
     {
-     "name": "IBSRELA prescribing information, DailyMed (IBS-C analogue data)",
-     "date": "2025.05.28",
+     "name": "IBSRELA label, DailyMed",
+     "date": "2025.06.05",
      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2102da5f-a1a0-4ac7-a1f6-38698cf7273a"
+    },
+    {
+     "name": "Am J Gastroenterol 2023: how common chronic constipation is",
+     "date": "2023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37335135/"
+    },
+    {
+     "name": "Am J Gastroenterol 2020: what people take for constipation",
+     "date": "2020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32324606/"
+    },
+    {
+     "name": "Medicaid pharmacy acquisition costs (NADAC), week of 23 Dec 2026",
+     "date": "2026.12.23",
+     "url": "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+    },
+    {
+     "name": "Ironwood 10-K for 2025 (copy; Linzess Medicare price, generic dates)",
+     "date": "2026.02.26",
+     "url": "https://www.boardroomalpha.com/sec/irwd-10-k-2026-02-26-0001104659-26-020489"
+    },
+    {
+     "name": "Q3 2026 call (third-party transcript, secondary)",
+     "date": "2026.11.03",
+     "url": "https://www.webull.com/news/15866107069242368"
     }
    ]
   }
  ],
  "sources": [
   {
-   "name": "Ardelyx Form 10-Q, quarter ended 2026-09-30",
+   "name": "Ardelyx 10-Q for Q3 2026 (balance sheet, loans, sales, share count)",
    "date": "2026.11.03",
    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/ardx-20260930.htm"
   },
   {
-   "name": "Ardelyx Q3 2026 results release (stocktitan copy)",
+   "name": "Ardelyx 10-Q for Q3 2026, full submission (discussion and risk factors)",
    "date": "2026.11.03",
-   "url": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-third-quarter-2026-financial-results-and-provides-d1opiada1j6d.html"
+   "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/0001437402-26-000059.txt"
   },
   {
-   "name": "Ardelyx Q2 2026 results release (stocktitan copy)",
+   "name": "Ardelyx Q3 2026 results release (8-K exhibit 99.1)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit991.htm"
+  },
+  {
+   "name": "Ardelyx Q3 2026 results slides (8-K exhibit 99.2)",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000058/ardx-20260930xexhibit992.htm"
+  },
+  {
+   "name": "Ardelyx 10-Q for Q3 2026, options and stock units",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/R17.htm"
+  },
+  {
+   "name": "Ardelyx 10-Q for Q3 2026, costs by type",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/R18.htm"
+  },
+  {
+   "name": "Ardelyx 10-Q for Q3 2026, legal matters",
+   "date": "2026.11.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000059/R20.htm"
+  },
+  {
+   "name": "Ardelyx release: strategic reorganization",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/pressrelease120326.htm"
+  },
+  {
+   "name": "Ardelyx 8-K: job cuts and charge",
+   "date": "2026.12.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/ardx-20261201.htm"
+  },
+  {
+   "name": "Ardelyx Q2 2026 results release (guidance cut)",
    "date": "2026.08.06",
-   "url": "https://www.stocktitan.net/news/ARDX/ardelyx-reports-second-quarter-2026-financial-results-and-provides-w9pnaunnezh2.html"
+   "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000043/ardx-20260630xexhibit991.htm"
   },
   {
-   "name": "Ardelyx Q4 and FY2025 results release (EX-99.1)",
+   "name": "Ardelyx Q4 and full-year 2025 results release",
    "date": "2026.02.19",
    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000012/ardx-20251231xexhibit991.htm"
   },
   {
-   "name": "Ardelyx Form 10-K FY2025",
+   "name": "Ardelyx Form 10-K for 2025 (patents, licences, market)",
    "date": "2026.02.19",
    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000013/ardx-20251231.htm"
   },
   {
-   "name": "Ardelyx 8-K preliminary FY2025 sales",
-   "date": "2026.01.08",
-   "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000003/ardx-20260108.htm"
-  },
-  {
-   "name": "Ardelyx 8-K, chief commercial officer resignation",
+   "name": "Ardelyx 8-K: chief commercial officer resigns",
    "date": "2026.08.17",
    "url": "https://www.sec.gov/Archives/edgar/data/1437402/000119312526354026/d921015d8k.htm"
   },
   {
-   "name": "SEC EDGAR 8-K filing list for Ardelyx (earnings release dates)",
-   "date": "2026.11.26",
-   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ARDX&type=8-K&dateb=&owner=include&count=10"
+   "name": "FDA Orange Book, IBSRELA patents",
+   "date": "2026.12.25",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/ob/patent_info.cfm?Product_No=001&Appl_No=211801&Appl_type=N"
   },
   {
-   "name": "StockAnalysis ARDX statistics",
-   "date": "2026.11.25",
-   "url": "https://stockanalysis.com/stocks/ardx/statistics/"
+   "name": "Google Patents: US 12,788,750, the tablet recipe (claim, filing dates)",
+   "date": "2026.12.25",
+   "url": "https://patents.google.com/patent/US12788750B2/en"
   },
   {
-   "name": "StockAnalysis ARDX forecast",
+   "name": "Google Patents: US 12,539,299, the way of making the tablet (claims, filing dates)",
+   "date": "2026.12.25",
+   "url": "https://patents.google.com/patent/US12539299B2/en"
+  },
+  {
+   "name": "IBSRELA label, DailyMed",
+   "date": "2025.06.05",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2102da5f-a1a0-4ac7-a1f6-38698cf7273a"
+  },
+  {
+   "name": "XPHOZAH label, DailyMed",
+   "date": "2025.06.27",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c57e279c-0f1b-4238-81b7-4e0dc0cc60c5"
+  },
+  {
+   "name": "ClinicalTrials.gov NCT07382167 (ACCEL)",
+   "date": "2026.12",
+   "url": "https://clinicaltrials.gov/study/NCT07382167"
+  },
+  {
+   "name": "Medicaid pharmacy acquisition costs (NADAC), week of 23 Dec 2026",
+   "date": "2026.12.23",
+   "url": "https://data.medicaid.gov/dataset/fbb83258-11c7-47f5-8b18-5f8e79f7e704"
+  },
+  {
+   "name": "CMS fact sheet: 2027 dialysis payment rule",
+   "date": "2026.10.28",
+   "url": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-end-stage-renal-disease-esrd-prospective-payment-system-final-rule-cms-1846-f"
+  },
+  {
+   "name": "Ironwood 10-K for 2025 (copy; Linzess Medicare price, generic dates)",
+   "date": "2026.02.26",
+   "url": "https://www.boardroomalpha.com/sec/irwd-10-k-2026-02-26-0001104659-26-020489"
+  },
+  {
+   "name": "Unicycive release: FDA date for oxylanthanum carbonate (copy)",
+   "date": "2026.10",
+   "url": "https://finviz.com/news/405124/unicycive-therapeutics-announces-fda-acceptance-of-oxylanthanum-carbonate-new-drug-application-resubmission-and-pdufa-date-of-march-25-2027"
+  },
+  {
+   "name": "Am J Gastroenterol 2023: how common chronic constipation is",
+   "date": "2023",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37335135/"
+  },
+  {
+   "name": "Am J Gastroenterol 2020: what people take for constipation",
+   "date": "2020",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32324606/"
+  },
+  {
+   "name": "Q3 2026 call (third-party transcript, secondary)",
+   "date": "2026.11.03",
+   "url": "https://www.webull.com/news/15866107069242368"
+  },
+  {
+   "name": "Q1 2026 call (third-party transcript, secondary)",
+   "date": "2026.04.30",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/ardelyx-ardx-q1-2026-earnings-transcript/"
+  },
+  {
+   "name": "Law-firm notice (share price on 7 Aug 2026, secondary)",
+   "date": "2026",
+   "url": "https://www.webull.com/news/15866146675399680"
+  },
+  {
+   "name": "StockAnalysis ARDX forecast (analysts; November 2026)",
    "date": "2026.11.25",
    "url": "https://stockanalysis.com/stocks/ardx/forecast/"
   },
   {
-   "name": "StockAnalysis ARDX quarterly financials",
-   "date": "2026.11.25",
-   "url": "https://stockanalysis.com/stocks/ardx/financials/?p=quarterly"
+   "name": "SEC filing list for Ardelyx",
+   "date": "2026.12.25",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1437402&type=&dateb=&owner=include&count=100"
   },
   {
-   "name": "StockAnalysis ARDX quarterly balance sheet",
-   "date": "2026.11.25",
-   "url": "https://stockanalysis.com/stocks/ardx/financials/balance-sheet/?p=quarterly"
-  },
-  {
-   "name": "Finviz ARDX quote and news list",
-   "date": "2026.11.25",
-   "url": "https://finviz.com/quote.ashx?t=ARDX"
-  },
-  {
-   "name": "Stocktitan ARDX press-release list",
-   "date": "2026.11.26",
-   "url": "https://www.stocktitan.net/news/ARDX/"
-  },
-  {
-   "name": "CMS CY2027 ESRD PPS final rule, Federal Register",
-   "date": "2026.10.30",
-   "url": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22194.txt"
-  },
-  {
-   "name": "ClinicalTrials.gov tenapanor study list",
-   "date": "2026.11.26",
-   "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=tenapanor&pageSize=30"
-  },
-  {
-   "name": "Earnings Whispers Q3 2026 recap via finviz (secondary)",
-   "date": "2026.11.03",
-   "url": "https://finviz.com/news/415008/ardelyx-hits-breakeven-and-holds-its-reset-guidance-but-decelerating-growth-keeps-the-stock-pinned-near-lows"
-  },
-  {
-   "name": "Ardelyx 8-K (item 2.05) and release, 3 Dec 2026: strategic reorganization",
-   "url": "https://www.sec.gov/Archives/edgar/data/1437402/000143740226000065/pressrelease120326.htm",
-   "date": "2026.12.03"
+   "name": "January conference notice",
+   "date": "2026.12.22",
+   "url": "https://www.stocktitan.net/news/ARDX/ardelyx-to-present-at-the-45th-annual-j-p-morgan-healthcare-q9kacv2r7f2s.html"
   }
  ],
- "researchNotes": "SEED CORRECTIONS. The seed's current sales (IBSRELA $300M, XPHOZAH $170M) were wrong; Q3 2026 run-rates are $385M and $117M. Its XPHOZAH peak of $800M was too generous after management withdrew the long-term target in Aug 2026. Its burn of $4M a quarter is not supported: nine-month operating cash use was $36.5M (about $12M a quarter). Debt of $288.0M is term loans with final fees ($260.8M, cross-checked this pass against $252.4M carrying value plus $5.6M unaccreted fee) plus $27.2M HCR obligation; stockanalysis shows $283.6M on a carrying-value basis with leases. The seed's $11.20 value per share is not reproduced.\n\nSECOND-PASS CHANGES TO VALUATION INPUTS. IBSRELA peak cut from $800M to $700M (the draft's figure was a 20% haircut to an undated management goal; the original $1B goal was tied to 2029) and yearsToPeak from 10 to 9 so the curve still matches the $385M run-rate. XPHOZAH peak cut from $200M to $160M (draft arithmetic of 8-9% growth did not reach $200M by 2030) with yearsToPeak 5. CIC peak cut from $250M to $200M because launch coincides with generic linaclotide. Margins, probabilities, LOE years and cash and debt unchanged.\n\nMODEL CHECK. Scaling the draft read-out for these inputs (a proxy S-curve, not the production model) gives IBSRELA about $1.07B, XPHOZAH about $0.27B, CIC about $0.03B, plus cash minus debt of about -$3M, so equity of about $1.36B or about $5.1 per diluted share (265.7M) against $3.08, roughly 65% above the price (draft read-out: $5.65, +83%). The gap survives and is stated, not forced: the price implies IBSRELA peaking near $350M, which is about today's run-rate with no growth. A $450M IBSRELA peak gives about $3.7 a share. Upside not modelled: tax losses on a $1.0B accumulated deficit, formulation patents to 2041-2042, pediatric exclusivity. Downside not modelled: payor rebates compressing net price, and unallocated R&D for RDX10531 and other programs beyond the $60M assumed in the margin cross-check. Consensus 2027 revenue of about $608M (stockanalysis; year label ambiguous on the page) looks high against the reset 2026 guide and may be stale.\n\nUNVERIFIED OR GAPS. (1) The 10-Q text available stopped at Note 12, so MD&A liquidity, subsequent events and the legal proceedings note were not read; no going-concern language appeared in the 10-K excerpt or 10-Q notes read, and no Paragraph IV filing was found in any text read. (2) Pre-funded warrants: none found, but the 10-Q equity note was only partly visible. In-the-money option count is an estimate. (3) The size of the one-day share fall after the 2026-08-06 release (draft said 17.9%) could not be confirmed; a secondary recap says shares opened at $4.05 after the release and closed $3.03 on 2026-11-03. (4) All earnings dates after Q3 2026 are estimated from prior-year dates (Q4: 2026-02-19 and 2025-02-20; Q1: 2026-04-30; Q2: 2026-08-06; Q3: 2026-11-03). (5) Generic linaclotide entry date of 2029-03-31 comes from the 2020 Ironwood release as summarised in a search result; the page itself returned 403 and later settlements or updates were not checked. (6) US 12,788,750 issuance (scheduled 2026-11-10) not confirmed. (7) The CY2027 ESRD final rule was read only in part (phosphate binder and quality-measure sections); the rule does not name XPHOZAH in the portion read, and its commercial effect is unquantified. (8) Q3 2026 call commentary and corporate presentation not retrieved; ir.ardelyx.com was not fetched this pass. (9) Remaining ACCEL cost of $30M and the Zelnorm status (removed from the IBS-C comparator list because its US availability could not be confirmed) are unsourced. (10) Securities-suit notices from DJS Law Group, Robbins and Kaplan Fox are law-firm press releases; no filed complaint was confirmed.\n\nCONFLICTS. ClinicalTrials.gov lists ACCEL primary completion 2027-02-26 (estimated), which is consistent with a 12-week primary endpoint on the last randomized patient; the company guides topline to 2H 2027, which is used. Analyst counts differ (stockanalysis 11 with 10 Strong Buy, 1 Buy; finviz 9 with 8 Buy, 1 Hold); both show a $12.50 mean target and stockanalysis is used. Stockanalysis 251.37M shares matches the 10-Q cover; finviz 251.03M is the balance-sheet-date count. Q2 2026 product revenue was $118.1M and total revenue $120.9M; both figures appear in sources.\n\nPROGRAMS LEFT OUT. Pediatric tenapanor trials (NCT05643534 completed 2026-08-20, n=180; NCT06553547 Phase 2 ages 6 to under 12, n=72, completed 2026-07-07; NCT05905926 long-term pediatric safety to 2031) may add six months of pediatric exclusivity and are not valued. RDX10531 (next-generation NHE3 inhibitor) is in IND-enabling work. Investigator-led studies (cystic fibrosis constipation NCT06810167, synucleinopathy constipation NCT06460038, hyperoxaluria) are not valued.\n\nOTHER NOTES. Officers' sales follow a repeating monthly pattern (for example 41,666 shares on the 15th of several months), consistent with pre-set plans, and the Aug 2026 sales were small ($226K for the CEO); director David Mott bought 333,333 shares at $5.84 on 2026-02-20. Chief commercial officer Eric Foster resigned effective 2026-08-28 (8-K 2026-08-17). The SLR covenant (six-month net product revenue plus unrestricted cash at least 100% of principal) is far from binding: roughly $244M plus $285M against $250M.\n\nSkeptical re-check of the read, 27 Nov 2026: the read was changed from \"Mispriced on the evidence\" to \"Cheap for a reason\". The facts mostly hold (cash $285.3M, $250M term loan due 2030, no financing since the quarter, composition patent to 2033-08-01 confirmed in the Orange Book), with one error: a securities class action was filed on 2026-09-17 and is disclosed in the 10-Q. The read does not survive the valuation test: the model's $5.19 assumes a 45% margin from 2027 while the company is at breakeven, so after about $330M of overhead the base is $3.95 (+28%), and the record's own $450M IBSRELA plateau gives $4.08 before overhead, $2.84 after, and exactly $3.08 with a 30% IBSRELA margin. The reasons for the low price (slowing growth, rising gross-to-net, heavy cost base) are the same variables that close the gap, so the read is downgraded to \"Cheap for a reason\". Corrections found: Filed and disclosed in the 10-Q: Broadwater v. Ardelyx, Inc., et al. (D. Mass., No. 26-cv-14270), filed 2026-09-17, Sections 10(b) and 20(a), class period 2025-01-13 to 2026-08-06, defendants include the CEO, CFO, former CFO and former chief commercial officer; lead-plaintiff deadline 2026-11-16. Derivative suit Marti v. Raab (D. Mass., No. 26-cv-14635) filed 2026-10-13. Company cannot estimate a loss; no accrual stated. (10-Q Note on commitments and contingencies (XBRL page R20) lists both cases) | 10-Q: gross-to-net provisions of $172.5M in the nine months to 2026-09-30 against $337.0M net product sales (about 34% of gross, both products); rebate and fee accrual rose from $34.5M to $54.3M. Call (secondary): blended gross-to-net 31.7% in Q3, up from 30.6%, low to mid 30s expected for 2026, no comment on 2027 (Gross-to-net is disclosed and rising; the record carried no number) | Engine: $5.19 (+68%); the price is matched near a $250M IBSRELA peak ($3.19); a $385M peak gives $3.79; a $450M peak gives $4.08; all margins at 30% gives $3.49; $450M peak with IBSRELA margin 30% gives $3.08 (The prose figures came from a proxy rescaling, not the production model; re-run with RNPV.valueCompany on the published inputs) | Management reportedly attributed the roughly 9% sequential fall to the timing of customer purchases at quarter end and said demand grew (third-party transcript, secondary) (Cause was given on the Q3 call) Still unresolved: Overhead is my own estimate, not model output: model pre-tax profit (45%/40%/50% of sales from 2027) minus sales less 4% cost of goods less about $480M of flat operating cost, 2027-2032, after 21% tax at 10.5%, comes to about $330M; about $250M if costs are cut to $450M; roughly double if costs grow 3% a year. In a $450M-peak world the shortfall is larger unless costs are cut to about $380M; Tax-loss carryforwards (accumulated deficit about $1.0B) would offset part of the overhead charge; their size and usability were not verified. A rough guess is $0.3-0.4 a share; 10-Q MD&A liquidity paragraph (twelve-month sufficiency wording), Part II legal proceedings and risk factors could not be read (page fetch truncates at Note 12; direct fetch blocked). The contingencies note was read through the XBRL page; Paragraph IV: FDA's certification list downloaded as an unreadable PDF; the Orange Book shows no generic and the 10-Q contingencies note lists no patent case, and one search found no ANDA suit. Not proven absent; US 12,788,750 (to 2041-12-06) is not in the Orange Book for either NDA as of this check; issuance on 2026-11-10 remains unconfirmed. Orange Book does confirm 8,541,448 to 2033-08-01, the phosphate use patents to 2034-04-10 and 12,539,299 to 2042-11-26; Q3 call statements (2027 profitability, gross-to-net 31.7%, XPHOZAH order timing) come from a third-party transcript page, not a company document; 2027 guidance, 2027 gross-to-net and the effect of the CY2027 ESRD rule on XPHOZAH are unknown until late February 2027; Whether the $50M Term G will be drawn by 2026-12-20 is not stated; Generic linaclotide entry on 2029-03-31 still rests on a secondary source; ClinicalTrials.gov still shows ACCEL as recruiting (record last updated 2026-06-04); enrollment completion rests on the 2026-11-03 company release; Outcome and cost of the Broadwater class action and the Marti derivative suit. Daily update 9 Dec 2026: Ardelyx's 8-K and release of 3 Dec 2026 announced a reorganization approved 1 Dec: about 20% of staff cut by 31 Dec 2026, a one-time charge of about $12M in Q4 2026, annualized operating savings of about $50M to $60M, full-year 2026 revenue guidance reaffirmed and profitability still expected in 2027, and development of the preclinical NHE3 inhibitor RDX10531 discontinued (so its IND catalyst is removed). The savings are not applied to the model's cost inputs, which this update does not change. Estimate of 14 Dec 2026 (one pass, not reviewed): counting $50M a year of savings to mid-2033 (about $244M today at 10.5%) and the $12M charge would lift the value after costs from about $3.20 to about $4.07 a share. The after-cost case and its events have not been re-run, so the record's figure stays $3.20.",
+ "researchNotes": "Full review on 25 Dec 2026, from three fact files gathered that day (finances; products on the market; drugs in trials). It replaces a record written in late November 2026. SEC pages were read through a tool that returns extracts. Statements from calls rest on third-party transcripts. A second model then checked the draft (next paragraph).\n\nSecond check, 25 Dec 2026 (a review in Fable of the first draft, input by input, against the three fact files, the table of figures a separate checker opened again at the source that day, the engine and the tracker's cost calculator; opened again for this check: Google Patents for the two tablet patents, the IBSRELA label and the 10-Q's note on options). No input changed. Model value $3.85 a share, after costs $2.19, stress test $2.85, stress test after costs $1.20, as in the draft; the read stays Not cheap on closer look. Three points were settled. (1) Exclusivity stays at the molecule patent, August 2033, with April 2034 for XPHOZAH's use patents. The two tablet patents are one family, first filed on 4 Dec 2020, about 15 months after FDA approved IBSRELA. One claims a way of making the tablet. The other has a single claim, to a recipe whose ingredients IBSRELA's label already names. A challenger would say the recipe was public first, and a copier could change one ingredient (both my reading; the detail is in IBSRELA's exclusivity note). No suit, ruling or settlement gives a date between 2033 and 2041, so the record counts only the earlier protection, as the tracker's Acadia, Agios, Celcuity and BioCryst records do with later patents that no court has upheld. The draft's one chance in four is kept as the weight for the figure quoted beside the base ($4.39, and $2.73 after costs). The odds would have to be about 45% for the value after costs to reach the price. (2) Spending. The calculator, run again on the built record, gives $112M a year to 2031.9. The cost base is the more cautious of two: 2026 as the company guides it, less the middle of the announced savings ($433.2M before cost of sales). The rule's letter, the third quarter x 4 less the same savings ($421.4M), gives $99M a year and $2.38. Nothing is charged twice: the calculator charges only what the company spends beyond the 60% of sales that the lines' margins take and beyond ACCEL's cost in its own line; the $12M charge is in the spending once and not in cash; loan interest is on neither side, because the loans are at face value. The cash schedule was rebuilt and shows no shortfall, so no raise. The tracker charges this spending before tax; taxed together with the lines, the value after costs would be $2.53, still below the price. (3) The gap case of 29 Nov 2026 keeps its own figures, with one dated sentence in front; the engine now takes the value after costs from the spending block and not from that case. Kept after testing: cash of $285.3M at 30 Sep 2026 and debt of $260.8M, with the HCR obligation and the Japan royalties both left out; 265.7M shares; IBSRELA's $500M, which sits between a path on which the yearly gain halves and one on which it fades by a quarter; XPHOZAH's $130M; the constipation trial's 50%, $120M, launch in 2029.3 and $30M; no other assets; the 10.5% rate; the long-term grade Solid, because the molecule patent runs past the tracker's 2032 line and the product is still growing; the pipeline grade Early signal. The 40% share kept is an all-in figure for the plateau. It needs selling and overhead to stay flat while sales grow by about a quarter: on the cost base after the cuts, with ACCEL's cost gone and nothing else changed, it would be about 33% (my arithmetic). At 35% the figures are $3.38 ($2.15 after costs), so the read does not rest on it. Not confirmed from a primary source: how many options are in the money (2.04M were exercised in nine months at $3.26 on average, so some are; the 1.0M net shares stays an estimate, and 3.0M would take $0.03 off the value per share); FDA's list of generic challenges and its draft guidance for copies (PDF only); the base from which the company counts its savings; Medicare's price for Linzess (a copy of its maker's 10-K); the rival phosphate drug's FDA date (a repost); everything from calls.\n\nWhat the market pays for. $3.16 x 265.7M diluted shares = $840M, plus $260.8M of loans less $285.3M of cash = $815M for the drugs. The model has $772M for IBSRELA, $222M for XPHOZAH and $3M for the constipation trial: $997M, or $182M more than the price asks. The costs that the lines leave out are worth $441M. With them the drugs are worth $556M, or $259M less than the market pays.\n\nWhat happened to the shares. On 6 Aug 2026 the company cut its 2026 IBSRELA guidance from $410M to $430M down to $350M to $370M and blamed payers' controls on new prescriptions. It also withdrew the XPHOZAH target. The shares went from $4.87 to $4.00 the next day (a law firm's notice, secondary). The chief commercial officer resigned that month; no successor has been named. The 52-week range is $2.80 to $8.40.\n\nModel check (valuation date 2026.9, 10.5%, tax 21%): drugs $997M, plus cash $285.3M less debt $260.8M = equity $1,022M, $3.85 a share (+22%). After costs $2.19 (-31%); stress test $2.85 (-10%); stress test after costs $1.20 (-62%). IBSRELA sales in the model: $402M in 2027, $438M in 2028, $477M in 2029, $499M in 2030. XPHOZAH: $119M in 2027 and $130M in 2030. The rate is the one for a company that sells products at a loss: operations lost $41.2M in nine months of 2026, in spite of a $4.0M profit in the third quarter.\n\nSensitivities (model value, then after costs with the yearly charge worked again, because sales change it). IBSRELA peak halved to $250M $2.74 (-$0.22 after costs); its peak a year later $3.79 ($2.04 after costs). The IBSRELA peak at which the value equals the price: $345M before costs, below today's rate, and $600M after them. Exclusivity: $3.85 at 2033, $4.39 weighted, $6.01 if the tablet patents hold, $3.00 two years early. Constipation trial: at the plain base rate of 60% $3.87 ($2.21 after costs); certain, which is every approval certain, $3.96 ($2.30 after costs); failing with its cost paid $3.73 ($2.07 after costs); never run, $3.83 ($2.07 after costs). The launch of that use a year later $3.81 ($2.15 after costs). With the yearly charge held: discount rate 12% $3.67 and $2.06; 9%, the rate for a profitable company, $4.04 and $2.33; yearly spending 20% higher $1.85, 20% lower $2.52. No raise is assumed; if the whole $100.0M programme were sold at today's price, $2.29, and at half of it $2.07.\n\nSpending. The earlier record had no spending estimate; its value after costs, $3.20, came from a case worked by hand on 29 Nov 2026, before the job cuts. This one uses the README's rule for companies with drugs on the market. The December cuts lower the costs; the lower sales path raises the gap, because fewer sales are there to cover the same costs. The company's guide of \"below $500 million\" for 2026 very probably means research plus selling and overhead, without cost of sales: its slides show $119.1M for the third quarter on that basis. The company does not define it. If cost of sales were inside, the fourth quarter would have to be under $115.8M in all, against $123.6M in the third, and the base used here would be a little high.\n\nPatents. The tracker's Celcuity record says that the Ardelyx record leaves later formulation patents out, as that one does; this review keeps that, and the second check read the claims of the two patents (see IBSRELA's exclusivity note). The weighted figure is given for a reader who takes another view.\n\nNo double counting. IBSRELA's peak is for irritable bowel syndrome only and the constipation line holds only added sales. Japan's royalties and the debt they repay are both left out. The cost of ACCEL is in its own line and the calculator takes it off the company's costs. The $12M charge is once in the yearly spending and not in cash. Payer risk is in peak sales, patent risk in the end year.\n\nNot counted, and could come on top: the class action and the derivative suit (unproven; no reserve and no estimate); loan interest of about $20M a year, partly met by interest earned on the cash; stock of $157.6M, more than ten years of product cost at today's rate, some of which could be written off. Not modelled: tariffs and proposed Medicare rebates named in the 10-Q, and a negotiated Medicare price for tenapanor, which I do not expect at these sales (my reading).\n\nAgainst the tracker's first-pass screen (late November, no second check): $700M of peak sales for IBSRELA and $800M for XPHOZAH at 50% kept. The first is above what growth now supports. The second is about seven times today's rate, and the company withdrew its own $750M target in August. The screen's analysts' revenue of $788M in 2028 needs far faster growth than 2026 shows. Until this review the Sales pace tab took Ardelyx's costs from the November case; it now takes them from this record's spending block.\n\nStopped or ended since the first record: RDX10531, a preclinical follow-on, dropped on 3 Dec 2026 (it never had a line); the Canadian licence. Dropped from the dated events: the last day for the optional loan (passed), results in children (no date given by the company), and the 2028 dialysis rule.\n\nStudies in children (180 and 72 patients) could bring six months of extra exclusivity. FDA needs to have asked for the studies in writing for that (my understanding), and no such request was found. At least part of the work is a duty from the 2019 approval.\n\nNot found: any generic filing or settlement (FDA's list is a PDF and was not opened); patients on drug, prescribers, covered lives and net price; the size of tax losses; when the $12M is paid; how the savings split between selling and research; the split of cost between the products; the number of options in the money. Trial sizes and older trial results in the two marketed lines come from the earlier record and were not read again.\n\nChecked at the source on 25 Dec 2026 by a separate checker: cash, loans, shares, options, sales, costs, guidance, the job cuts, licences, patents, trial dates and label figures. Not confirmed from a primary source: Medicare's $136 for Linzess (a copy of its maker's 10-K; CMS confirms only the date), the 25 Mar 2027 date for the rival phosphate drug (a repost), and everything from calls.",
  "valueCase": {
-  "whyCheap": "Ardelyx cut 2026 IBSRELA guidance from $410-430M to $350-370M on 2026-08-06 and withdrew XPHOZAH long-term guidance; IBSRELA growth has slowed to 23% year over year, and 2026 operating expense of just under $500M roughly equals revenue, so nine-month operating income is about -$41M. Gross-to-net is rising (10-Q: $172.5M of provisions against $337.0M of nine-month net product sales; management reportedly said 31.7% in Q3, up from 30.6%, and declined to comment on 2027), and binders lose their add-on payment on 2027-01-01, which leaves XPHOZAH's outlook open. A securities class action (Broadwater v. Ardelyx, filed 2026-09-17) and a derivative suit (filed 2026-10-13) are now confirmed in the 10-Q, alongside $250M of secured term debt and the chief commercial officer's August departure.",
+  "whyCheap": "It is cheap only before costs. The price puts $815M on the drugs ($840M of market value on diluted shares, plus $260.8M of loans, less $285.3M of cash). The model gives them $997M, but $556M once the uncharged costs, worth $441M, are taken off. The shares fell in August 2026, when payers' controls cut the year's IBSRELA guidance by $60M, and growth has slowed each quarter since the start of the year.",
   "marketFears": [
-   "IBSRELA plateaus near $450M because payer prior authorization keeps limiting new starts; model value at a $450M peak is $4.08 before overhead and about $2.84 after it",
-   "Gross-to-net keeps rising (reportedly 31.7% in Q3 2026 from 30.6%; management reportedly expects low to mid 30s for 2026 and would not comment on 2027), so volume growth does not reach net sales",
-   "The cost base near $500M a year stays in place, so margin sits nearer 30% than 45%; model value with all margins at 30% is $3.49",
-   "XPHOZAH shrinks or stalls once binders move into the ESRD base rate on 2027-01-01; Q3 sales fell about 9% from Q2 (management reportedly blamed order timing) and long-term guidance is withdrawn",
-   "ACCEL fails in 2H 2027 or tenapanor's modest IBS-C effect caps the franchise (model value $4.99 if the CIC line is zero)",
-   "Management credibility: guidance cut by $60M about three months after it was reaffirmed, chief commercial officer gone, securities class action covering 2025-01-13 to 2026-08-06 now filed",
-   "First 2027 guidance in late February 2027 comes in below the roughly $608M consensus revenue, which looks stale"
+   "Payers keep blocking new IBSRELA patients, so sales stop near today's level",
+   "Bigger rebates eat the growth: 33.9% of gross sales went in nine months, 30.7% a year earlier",
+   "Cheap Linzess from 2027 and its copies from 2029",
+   "XPHOZAH shrinks inside the fixed dialysis payment",
+   "Fewer staff means fewer sales"
   ],
   "closesGap": [
    {
-    "event": "Preliminary Q4 and full-year 2026 net product sales (date estimated)",
-    "date": "2027-01-11"
+    "event": "Preliminary 2026 sales, around the January conference",
+    "date": "2027-01-14"
    },
    {
-    "event": "Q4 2026 results and first 2027 guidance (date estimated)",
+    "event": "First 2027 guidance (my estimate of the date)",
     "date": "2027-02-22"
    },
    {
-    "event": "Q1 2027 results: IBSRELA growth off the $70.1M Q1 2026 base",
-    "date": "2027-04-30"
-   },
-   {
-    "event": "Q2 2027 results: operating profit and IBSRELA above $105M",
+    "event": "Second-quarter 2027 results (my estimate)",
     "date": "2027-08-05"
    },
    {
-    "event": "ACCEL Phase 3 topline in chronic idiopathic constipation (2H 2027 guided)",
+    "event": "ACCEL result (second half of 2027)",
     "date": "2027-10-01"
-   },
-   {
-    "event": "CIC sNDA submission (estimated)",
-    "date": "2028-02-15"
-   },
-   {
-    "event": "Q4 2027 results and 2028 guidance (date estimated)",
-    "date": "2028-02-22"
    }
   ],
   "trapRisks": [
-   "The model credits a 45% margin from 2027 while actual operating profit is about breakeven; my estimate of the shortfall through 2032 is about $250-330M present value ($0.95-1.25 a share), which takes the base from $5.19 to $3.95-4.25. If costs grow 3% a year instead of staying flat the shortfall roughly doubles and the gap disappears (side calculation, not model output)",
-   "IBSRELA peak of $450M with IBSRELA margin of 30% gives exactly the share price ($3.08, 0% gap); with all margins at 30% it gives $2.75 (-11%). Neither needs an extreme assumption",
-   "Generic linaclotide (licensed from 2029-03-31, secondary source) and payer step edits cap IBSRELA and CIC before the 2033 composition patent expires",
-   "A patent challenge is possible at any time (the NCE-1 date passed in September 2023); loss of exclusivity two years early gives $4.08 and three years early for all products gives $3.10. No Paragraph IV filing was found, but FDA's list could not be read",
-   "Share count grows: stock compensation is $15.1M a quarter (about 7% to 8% of market value a year); 3% a year share growth for five years gives $4.47, and selling the full $100M ATM at $3.08 gives $4.96 (cash kept) or $4.62 (cash spent)",
-   "ACCEL fails and the CIC line is worth nothing ($4.99), or succeeds with only about four years of patent life after launch",
-   "Securities class action (Broadwater, D. Mass. 26-cv-14270) and derivative suit (Marti v. Raab): no loss estimate and no accrual in the 10-Q",
-   "$250M secured term loan ($260.8M due 2030-07-01) carries a revenue-plus-cash covenant and a subjective material-adverse-change clause; not close to binding today"
+   "IBSRELA stays at today's $385M a year: $3.34 ($1.09 after costs).",
+   "The savings do not come: $1.34 after costs.",
+   "Copies arrive two years early: $3.00 ($1.42 after costs).",
+   "Costs outside the drug lines run ten years, not five: $1.18 after costs.",
+   "The loans are secured on almost all assets except patents and let lenders call them on a material adverse change."
   ],
-  "financing": "Confirmed: cash and investments $285.3M at 2026-09-30 (Q3 release and 10-Q); nine-month operating cash use $36.5M and Q3 operating cash flow about +$2.2M; term loan principal $250.0M with $260.8M due 2030-07-01; $50M Term G option open to 2026-12-20; $100M at-the-market program unused at 2026-09-30; automatic shelf on file since November 2025. The EDGAR filing list shows no 424B5, S-3 or financing 8-K after the 2026-11-03 10-Q (latest filing is a Schedule 13G on 2026-11-17), so no financing since the quarter. The company gave no runway statement in the release; the 10-Q liquidity paragraph could not be read. Management reportedly said on the Q3 call that it still expects profitability in 2027 (third-party transcript). No near-term raise looks needed, but the cash is matched by debt, so net cash is about zero.",
-  "verdict": "Cheap for a reason",
-  "verdictReason": "The model gives $5.19 a share (+68%), but it applies a 45% margin from 2027 while the company is near breakeven; charging about $330M for the cost base it actually carries cuts this to $3.95 (+28%), and the $450M IBSRELA plateau the record itself names gives $4.08 before that charge and $2.84 (-8%) after it. Slowing IBSRELA growth, rising gross-to-net and a cost base near $500M are the stated reason for the price, and they account for most of the gap."
+  "financing": "No new shares are assumed. My cash schedule from $285.3M at 30 Sep 2026 takes the modelled sales less 2.7% cost of sales, cash costs of $373M a year (before stock pay, after the savings) growing 3% a year, $20M of interest, $20M a year for stock and receivables (my allowance), and the $12M charge at the end of 2026. Interest earned and tax are left out. Cash at year end: 2026 $281M; 2027 $369M; 2028 $485M; 2029 $632M; 2030 $539M, after repaying $260.8M in July 2030. With costs flat it is $631M at the end of 2030. This fits the company's statements: at least one year of cash and a profit in 2027. The loan covenant asks for six months of sales plus cash of at least $250.0M; sales alone were $243.6M. $100.0M of shares could be sold under the at-the-market programme.",
+  "verdict": "Not cheap on closer look",
+  "verdictReason": "The model value is $3.85 a share, +22% against $3.16, but $2.19 (-31%) after costs. The stress test gives $2.85 (-10%), and $1.20 (-62%) with the costs as well. To match the price after costs IBSRELA would need a peak of about $600M, 56% above today's rate and 6.6% of prescriptions in its market. That is not out of reach, and if the tablet patents keep copies out to 2041 the value after costs is $4.35; they would need about a 45% chance of doing so for the value after costs to reach the price, and the record allows them one in four at most. Neither is what the evidence now points to."
  },
  "_verified": true,
  "_challenged": true,
  "longTermAssets": {
   "grade": "Solid",
-  "anchorAsset": "IBSRELA (tenapanor) for IBS-C",
-  "reason": "IBSRELA is approved with two positive Phase 3 trials (placebo-adjusted responder gain of 8 to 13 points), Q3 2026 sales of $96.3M (up 23% year over year, $385M run-rate), and is wholly owned in the US with no royalties owed (modeled margin about 45%). The weaknesses are a modest effect in a crowded constipation market (Linzess, Trulance, generic lubiprostone, generic linaclotide licensed from 2029-03-31 per a secondary source), a composition patent that runs only to Aug 2033 (2041-42 formulation patents are untested), and a second leg that is not yet proven: XPHOZAH is the same molecule at about $117M run-rate under bundle pressure, and the CIC indication is still in Phase 3.",
-  "exclusivityThrough": "2033",
+  "anchorAsset": "IBSRELA (tenapanor)",
+  "reason": "An approved drug with two positive controlled trials, still growing, wholly owned with no royalty, and protected by a molecule patent to August 2033, past the 2032 line below which the grade would be Short-lived. The clear weakness is that everything rests on one molecule. It is a close call: the effect is modest (8 and 13 points over placebo), payers prefer cheaper rivals, and XPHOZAH is stuck in a fixed payment. A slide in IBSRELA sales would make it Short-lived.",
+  "exclusivityThrough": "August 2033 (April 2034 for XPHOZAH); 2041 to 2042 if the tablet patents hold",
   "threats": [
-   "Generic linaclotide entry from 2029-03-31 (secondary source) plus payor step edits, prior authorization and rising gross-to-net (reportedly 31.7% in Q3, up from 30.6%) could cap IBSRELA near $450M instead of the $700M modeled peak.",
-   "The composition-of-matter patent expires Aug 2033 and the 2041-42 formulation patents are untested (the 2041 patent's issuance is unconfirmed), so a Paragraph IV challenge or no extension would end exclusivity about seven years into the ten-year window; no challenge has been found, but the FDA list could not be read.",
-   "XPHOZAH faces the ESRD bundle (phosphate binders move into the base rate on 2027-01-01) and diarrhea-limited tolerance, and the ACCEL CIC Phase 3 (2H 2027, about 50% approval probability) could fail, leaving a single-molecule franchise carrying a cost base just under $500M a year and $250M of secured debt due 2030."
+   "Payers' controls and rebates",
+   "Linzess at a Medicare price of $136 a month, then its copies from March 2029",
+   "Copies of tenapanor from 2033 if the tablet patents fail or are avoided"
   ],
   "checked": true
  },
@@ -702,7 +774,7 @@
   "dilutionPct": 3,
   "resolved12Pct": 20,
   "resolved24Pct": 30,
-  "newsSince": "On 3 Dec 2026 Ardelyx announced a reorganization: about 20% of staff cut by 31 Dec 2026, a one-time charge of about $12M in Q4 2026, and operating savings of about $50M to $60M a year. The $3.20 value after costs in this case was worked out on 29 Nov 2026 and does not count it. One unreviewed estimate of 14 Dec 2026: $50M a year saved to mid-2033 is worth about $244M today at the model's 10.5% rate, which would cut the cost the model does not charge from about $495M to about $251M; less the $12M charge, that adds about $0.87 a share and would put the value after costs near $4.07. The events, odds and ranks of this case were not re-run, and fewer staff could also slow sales. Before that: none found as of 2026-11-29. EDGAR shows nothing after the 2026-11-03 10-Q and 8-K except a Schedule 13G dated 2026-11-17 and six Form 4 filings dated 2026-11-20. There is no 424B5, S-3 or financing 8-K, and no event date has moved. The Q3 release said U.S. Patent No. 12,788,750 (formulations expiring 2041-12-06) was scheduled to issue on 2026-11-10, but this is unconfirmed.",
+  "newsSince": "Full review, 25 Dec 2026: the model value moved from $5.19 to $3.85 a share and the value after costs from $3.20 to $2.19; the figures in this case predate the review. On 3 Dec 2026 Ardelyx announced a reorganization: about 20% of staff cut by 31 Dec 2026, a one-time charge of about $12M in Q4 2026, and operating savings of about $50M to $60M a year. The $3.20 value after costs in this case was worked out on 29 Nov 2026 and does not count it. One unreviewed estimate of 14 Dec 2026: $50M a year saved to mid-2033 is worth about $244M today at the model's 10.5% rate, which would cut the cost the model does not charge from about $495M to about $251M; less the $12M charge, that adds about $0.87 a share and would put the value after costs near $4.07. The events, odds and ranks of this case were not re-run, and fewer staff could also slow sales. Before that: none found as of 2026-11-29. EDGAR shows nothing after the 2026-11-03 10-Q and 8-K except a Schedule 13G dated 2026-11-17 and six Form 4 filings dated 2026-11-20. There is no 424B5, S-3 or financing 8-K, and no event date has moved. The Q3 release said U.S. Patent No. 12,788,750 (formulations expiring 2041-12-06) was scheduled to issue on 2026-11-10, but this is unconfirmed.",
   "objection": "A good outcome mostly confirms what the model already assumes (2027 sales of about $544M against a good bar near $545M), so it narrows the gap only if costs also stop growing, and costs rose 24% in 2025 and about 10% in 2026 while Q3 2026 revenue rose $17.4M with operating income slightly lower. The rest of the discount depends on a $700M IBSRELA peak after 2029 that no 2027 event tests, and a bad outcome (about $2.0 to $2.2 a share) costs more than a good one gains (about $3.75 to $4.0 against $3.08).",
   "sources": [
    {
@@ -751,5 +823,34 @@
    }
   ],
   "_editorNote": "Adopted the skeptics' sourced corrections: it dropped the January preliminary-sales event, added Q3 2027 as the decisive event, moved the dates to the record's windows (2027-02-22, 2027-08-05) and cut the dilution charge to apply to the after-cost value. Took the more cautious figure on judgments: after-cost value $3.20 (cost shortfall about $495M, not $330M), lower good and bad values, event odds of 30% to 35%, and resolution odds of 20% by 2027-11-30 and 30% by 2028-11-30."
+ },
+ "spending": {
+  "date": "2026-12-25",
+  "checked": true,
+  "annualUSDm": 112,
+  "annualBasis": "$112M a year, from the tracker's cost calculator, by the README's rule for companies with drugs on the market. Costs $446.8M: research plus selling and overhead of $488.2M for 2026 ($369.1M in nine months plus the third quarter's $119.1M again, which fits the company's \"below $500 million\"), less $55M for the savings announced on 3 Dec 2026 ($50M to $60M a year), plus $13.6M of cost of product sales. Sales $501.8M: both products, third quarter x 4. Partner supply, its cost and licence income are left out. Operating result $55M. At today's sales the model credits $201M of profit before tax and charges $13M for ACCEL in the next twelve months, so $133M a year is not charged. Year by year: $133M in 2026, $123M in 2027, $99M in 2028, $83M in 2029, $73M in 2030, $72M in 2031 with costs flat (present value $369M); $133M in 2026, $130M in 2027, $119M in 2028, $116M in 2029, $120M in 2030, $133M in 2031 with costs growing 3% a year ($487M). The midpoint, plus the one-off charge of $12M, is $440M. Other bases: savings of $50M $117M a year and $2.11; of $60M $106M a year and $2.28; none $169M a year and $1.34; the third quarter x 4 with $55M saved $99M a year and $2.38. Without stock pay ($59.7M) $50M a year and $3.10. 20% more or less: $1.85 and $2.52. Loan interest is not in it.",
+  "untilYear": 2031.9,
+  "untilBasis": "The rule's five-year limit. The gap is still open then: $72M a year with costs flat and $133M with costs growing. Charged at the same rate to 2036.9 the value after costs would be $1.18.",
+  "raiseUSDm": 0,
+  "raiseBasis": "No raise. In the cash schedule in the value case cash is lowest at $281M and is $539M at the end of 2030 after the loans are repaid. The company says its cash covers at least a year and expects a profit in 2027.",
+  "_method": "Tracker cost calculator (costgap.js) on the built record: revenue 501.8, costs 446.8, stock pay 59.7, cost of sales 2.7% on both products, extra liability 12 (job-cut charge). Inputs in the company folder's costs.json. Until this review the record had no such block and its value after costs came from the hand-built case of 29 Nov 2026.",
+  "_checkNote": "Second check, 25 Dec 2026: the method, the cost base and the five-year end are kept; nothing moved. The calculator was run again on the built record: $112M a year to 2031.9. Rebuilt by hand from the figures the separate checker confirmed at the source. Research plus selling and overhead were $369.1M in nine months and $119.1M in the third quarter; the year is taken as $488.2M, less $55M of savings, plus $13.6M of cost of product sales: $446.8M, which against $501.8M of sales leaves $55M. The lines credit 40% of those sales, $201M, and charge $13M of ACCEL in twelve months; what the company spends beyond that is the $133M gap. Nothing is charged twice: the margins' 60% and ACCEL's line are taken off before the gap is struck; the $12M job-cut charge is here once and not in cash; stock pay is in the costs once; loan interest is on neither side, because the loans are at face value. The base is the more cautious of two. The rule's letter, the third quarter x 4 less the same savings ($421.4M), gives $99M a year and $2.38. The company does not say from which base it counts its savings, and the jobs end only on 31 Dec 2026, so no quarter shows them yet. The five-year limit binds: IBSRELA's exclusivity runs to 2033.6, and the gap is still $72M to $133M a year in 2031. No raise: the cash schedule was rebuilt from the balance of 30 Sep 2026 (sales as modelled, cash costs of $373M a year growing 3%, $20M of interest, $20M for stock and receivables, the $12M charge). Cash is never below $281M, and the loans can be repaid in July 2030 out of $632M. That fits the 10-Q's statement that cash covers at least a year and the company's expectation of a profit in 2027. Not confirmed: when the $12M is paid, and how the savings split between selling and research."
+ },
+ "pipelinePromise": {
+  "date": "2026-12-25",
+  "checked": true,
+  "grade": "Early signal",
+  "assetId": "tenapanor-cic",
+  "drug": "tenapanor",
+  "indication": "Chronic idiopathic constipation in adults",
+  "evidence": "None in this condition. In two controlled trials in irritable bowel syndrome with constipation, the bowel-movement part of the response was 47% against 33% and 34% against 29% on placebo. The label says lasting responders were also more common on drug in both, without figures.",
+  "vsStandard": "Linzess, Trulance and Motegrity are approved here with gains of 4 to 18 points on the measure ACCEL uses. Nothing suggests tenapanor is better; it would be another option after they fail.",
+  "mechanism": "Proven in people: blocking NHE3 in the gut keeps water in the stool. FDA has approved the same tablet for a related condition.",
+  "path": "ACCEL result in the second half of 2027, filing in the first half of 2028, approval and launch about early 2029 (my estimates after the first).",
+  "risk": "One trial, a harder measure than before, and little more than four years on sale before the molecule patent ends. After its costs the line is worth $3M in the model.",
+  "provesIt": {
+   "event": "ACCEL Phase 3 result",
+   "date": "2027-10-01"
+  }
  }
 }
